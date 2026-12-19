@@ -17304,7 +17304,7 @@
    "access_note": "online: BNCF scans in the Internet Culturale viewer (record linked); reuse conditions of BNCF not checked",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "BNCF Autografi Palatini VI/62: internetculturale.it now answers curl with a 'Firewall Captcha' page (11 Nov), so the record and images were not opened; Lettere XVI (Giunti 2011) is not online. The record itself says words are glossed interlinear. Needs Chrome on Internet Culturale (CAPTCHA to be cleared by the user) and Lettere XVI at 22 Jan 1490."
+   "vetting_note": "BNCF Autografi Palatini VI/62: internetculturale.it magparser answers by curl (7 pages: cover, cc. 1r-3v; shelf 'Autografi Palat. 6.62', dated 22 Jan 1490) but its cacheman image store and objdownload return only 404 placeholder images; no Teca idr for this item is known, so c. 3r was not seen. Lettere XVI (Giunti 2011) not online. Needs the Teca idr or Chrome. (research/vetting_2026-12-19_wave5/vetting_H.json)"
   },
   {
    "id": 1557,
@@ -37479,7 +37479,7 @@
    "seen": "catalogue",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Cipher now seen, edition not opened. BNCF teca viewer read from the cloud on 11 Nov (idr BNCF0003827895, 'Carta: 13r'; verso BNCF0003827896): c. 13r is a strip with 4 lines all in symbol cipher, about 250 signs, no clear word and no decipherment; the verso has only the stamp and inventory no. 3423197. The neighbouring c. 16r (BNCF0003827901, 'Lettera in parte cifrata', inv. 3423213) has about a line and a half of the same symbols inside a clear letter, also unglossed. Manus 611145 gives no sender, addressee or date for c. 13. Still missing: Lorenzo de' Medici, Lettere VI (1481-82), which would print it if it is one of the two Lorenzo-to-Michelozzi pieces the Censimento lists in GC 29.137; the volume is on archive.org only as a lending copy (bwb_KU-999-229_6, no full text or search without a login), so it could not be opened. Open that volume (index of manuscripts, Ginori Conti 29, 137) to settle it."
+   "vetting_note": "Leaf seen again (BNCF Teca idr BNCF0003827870, c. 13r = image 25: strip of four lines of symbol cipher, no gloss, no letters), but the edition is not opened: Lorenzo de' Medici, Lettere VI (1481-82) is only archive.org item bwb_KU-999-229_6, a lending copy (access-restricted, djvu text 302-redirected, inside-search 'Invalid filename'), Google Books API quota exceeded on 19 Dec 2026. Needs the volume's index for Ginori Conti 29, 137 to say whether it prints or deciphers the biglietto. (research/vetting_2026-12-19_wave5/vetting_H.json)"
   },
   {
    "id": 2219,
@@ -57011,7 +57011,7 @@
    "access_note": "Wetzstein manuscripts are largely digitised and shown through Qalamos (qalamos.net); that host and orient-digital.staatsbibliothek-berlin.de reset the connection from this network, and the SBB digital portal search does not return it.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Leaf not seen. The volume is digitised, but only on Orient-Digital, which resets the connection from this network (as does Qalamos). Correct shelfmark: SBB Wetzstein II 203, not Wetzstein I 203. Ahlwardt's 'We.' is Wetzstein II, and K10plus PPN 1982423900 / Qalamos DE1Book_manuscript_00022629 give 'Wetzstein II 203', Diwan of ad-Darwish Mustafa al-Hazayini as-Sukkari, 1117 [1705], 145 Bl., digitised 2026 in 'Islamische Handschriften digital', Public Domain. Its resolver (SBB00048A9700000000) answers NOTFOUND on digital.staatsbibliothek-berlin.de, there is no METS on content.staatsbibliothek-berlin.de, and the Deutsche Digitale Bibliothek has a bot check (Anubis), which was not passed. Ahlwardt vol. 1 no. 13 note 1 (cipher 'an einigen Stellen', key on f. 103a) and no. 8012 (vol. 7) were read on archive.org: no folios for the cipher passages, no reading. known.py, DECODE ('Wetzstein', 'Sukkari') and a web search found nothing. Next: open the Orient-Digital/Qalamos copy from another network, find the cipher passages and f. 103a, and test the key. (research/vetting_2026-11-15_arabic_2/vetting.json)"
+   "vetting_note": "Orient-Digital (orient-digital.staatsbibliothek-berlin.de) answers on 19 Dec 2026 but serves a 'Sicherheitsüberprüfung' check page to receive/DE1Book_manuscript_00022629 and to search (not passed, by rule); content.staatsbibliothek-berlin.de /dc/PPN1982423900/manifest gives 404 and digital.staatsbibliothek-berlin.de werkansicht returns only a JS shell. Cipher passages and f. 103a unseen. (research/vetting_2026-12-19_wave5/vetting_H.json)"
   },
   {
    "id": 2888,
@@ -58624,7 +58624,41 @@
    "source": "Alcort series on DARA, found by the wave 9 sweep (research/sweep_2026-11-15_chrome_wave9/key_leads.json, excluded there because the decipherment is on the sheet); the tests are Brice Dudout's, issue #779, 18 Nov 2026",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Alcort D/0004 leaf not opened: DARA attachment URL returns an HTML viewer page, not images, to curl on 18 Dec 2026. DARA description and issue #779 say the decipherment of the time is in the margins, so the verdict is expected partly_read once the leaf is seen. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting": {
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (wave 5 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "DARA is in maintenance on 19 Dec 2026, so the PDF was fetched direct: opacaraimagenes.aragon.es/ad/96/FHB_CD_ALCORT_D_0004.pdf (path = first two byte pairs of SHA-1 of the file stem; the same rule reproduces the known paths for D_0041 and D_0045), 5 pages, rendered at 110 dpi",
+     "extent": "Pages 2 and 3 viewed in full (page 3 ends 'Del Rey ... 1544', signed Juan de Castillejo); pages 1, 4 and 5 not viewed.",
+     "cipher": "Pages 2 and 3: long runs of cipher signs inside the letter lines. In the left margins of both pages a contemporary hand has written the clear Spanish decipherment line by line ('Porq el remedio ...', 'Y tanto sera mayor y mas flaca ...'), next to the cipher lines."
+    },
+    "prior_art": {
+     "decode": "Not searched here; the key sheet D/0042 and this letter were tested in issue #779 (Brice Dudout, 18-19 Nov 2026), no DECODE record cited.",
+     "tomokiyo": "Not searched; the Alcort fonds is not on the cryptiana pages as far as the earlier sweep found.",
+     "lasry": "Not in GL.htm as far as the earlier sweep found.",
+     "edition": "No edition needed: the decipherment of the time is on the leaf.",
+     "literature": "Issue #779 and PR #801 report three pre-registered tests of the D/0042 key sheet against the marginal decipherment; the key is not claimed."
+    },
+    "key_check": "The marginal decipherment is the crib; Dudout's tests of key sheet D/0042 failed at the 0.85 bar (p.2 0.756, p.3 0.812).",
+    "duplicates": "This lead is the letter of issue #779 / PR #801; research/dudout_2026-11-19_benasque_d0042 holds its rows; no target folder.",
+    "searches": [
+     {
+      "query": "known.py ALCORT/D/0004",
+      "result": "Only lead 2958 and research/dudout_2026-11-19_benasque_d0042 candidates; no target."
+     },
+     {
+      "query": "opened PDF pages 2 and 3 at 110 dpi",
+      "result": "Clear Spanish written in the left margins beside the cipher lines on both pages: the letter was deciphered at the time."
+     },
+     {
+      "query": "dara.aragon.es item i=764847 by curl",
+      "result": "Returns a 'Pagina en mantenimiento' page on 19 Dec 2026; the PDF host opacaraimagenes.aragon.es answers."
+     }
+    ],
+    "verdict": "read",
+    "closed": "Contemporary marginal decipherment on pages 2 and 3 (seen 19 Dec 2026); pages 1, 4, 5 not viewed, DARA states the letter is deciphered in the margins. The reading is the margin text, not a modern one; the key is not recovered (issue #779)."
+   }
   },
   {
    "id": 3644,
@@ -58688,7 +58722,7 @@
    "access_note": "IIIF images online at digital.tcl.sc.edu (the contributor reports the library marks them public domain); the host did not answer the project on 20 Nov 2026 by script, in the app's browser or in Chrome. The Clements witness (Shelburne vol. 35) is unavailable for its physical condition.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Held by the coordinator, 19 Dec 2026: USC image 2204 shows numbers inside clear English (block kept in blocks_held_I.json), but the Papers of Henry Laurens vol. 15 was seen only in a partial Google Books preview, with no hit for the 10 Aug 1782 letter; whether the edition prints or decodes it is unanswered. (research/vetting_2026-12-19_wave5/vetting_I.json)"
+   "vetting_note": "Held by the coordinator, 19 Dec 2026: USC image 2204 shows clear English with eleven bare numbers (block in blocks_held_H.json); the Papers of Henry Laurens vol. 15 is not on archive.org and was seen only in a partial Google Books preview, so whether the edition decodes the numbers is unanswered. (research/vetting_2026-12-19_wave5/vetting_H.json)"
   },
   {
    "id": 3850,
@@ -71897,7 +71931,7 @@
    ],
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "OeNB manifest and images not reachable by curl on 19 Dec 2026: api.onb.ac.at manifest and digital.onb.ac.at reset the connection (curl code 000), iiif.onb.ac.at REPO gives 404 for 131F8C5C; the lead is also 'not established as cipher', so it needs the leaf opened in the viewer. (research/vetting_2026-12-19_wave4/vetting_F.json)"
+   "vetting_note": "Held by the coordinator, 19 Dec 2026: canvas 9 of the ÖNB manifest (api.onb.ac.at) is a lettered grid page with key rows (IDIENLCAF, IDIENOIAB), numbered reading orders and mottoes, no plaintext (block in blocks_held_H.json); the agent could not establish that it is a cipher rather than a word-square or teaching device, so it is not open. (research/vetting_2026-12-19_wave5/vetting_H.json)"
   },
   {
    "id": 6120,
