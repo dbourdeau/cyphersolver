@@ -155,6 +155,15 @@
    ],
    "what": "Cross-reference only (Brice Dudout, PR #549 comment, 2 Dec 2026; his report, not checked here): this key.tsv, frozen as published, decodes Camerarius's letter of 6/16 Jan 1627 in the Swedish correspondence (Riksarkivet R0003234 images 60-64 against the glosses of 66-70) at 0.900 of 271 gloss letters against 0.380 for shuffled keys. Recorded in camerarius1630 with a cross-reference here (decision by Daniel Bourdeau, 3 Dec 2026); nothing changes in this target.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Ten cipher lines of scan 477 (30 word groups, 175 numbers, 5 nulls) compared with transcription.txt, key.tsv and decryption.txt: numbers and outputs of all 30 groups reproduced here; his shape remarks (85, Radzivill?, animirr, 23/73, 22, 71/41, 29) not checked against the scan; no change (issue #2355, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -201,6 +210,13 @@
     "role": "pointer",
     "note": "leads review batch b71 (4 Nov 2026) vetted lead 2187 and listed the cipher scans",
     "date": "2026-11-04"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 30 word groups (175 numbers) of scan 477 compared with the transcription, key.tsv and decryption.txt; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2355"
    }
   ],
   "gaps": [

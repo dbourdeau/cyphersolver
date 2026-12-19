@@ -34,6 +34,9 @@ def main():
     args = parser.parse_args()
     positions = list(args.positions)
     signs = {r["face"] + r["line"] + "." + r["position"]: r for r in read_table("signs.tsv")}
+    for review in read_table("last-line-review.tsv"):
+        if review["revised_x"]:
+            signs[review["position"]]["x"] = review["revised_x"]
     passage_rows = []
     if args.family:
         matches = [ref for ref, exemplar in family_index(latest=True).items() if exemplar == args.family]

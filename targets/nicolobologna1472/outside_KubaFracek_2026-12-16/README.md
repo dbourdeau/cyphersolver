@@ -1,0 +1,7 @@
+# Outside material: four letters of the spy Nicolo da Bologna by Jakub Frąckiewicz (issue #2557)
+
+Files in this folder are copied unchanged from https://github.com/KubaFracek/historical-cipher-decipherment-lab (Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory), which is licensed under the MIT License, Copyright (c) 2026 Jakub Frąckiewicz. This notice is kept with the copies, as the licence asks. The sign lists and key tables are the contributor's own readings of DECODE images, made by one AI-assisted reader (Claude) who knew the earlier decodes; no blind second transcription exists and nobody has checked them against the images. No DECODE image is in this folder. Received 16 Dec 2026; added 17 Dec 2026 by a PR-review agent for the maintainers.
+
+Source commit ec7bc696513e3f07a59e23d41d087da4f8ab49df (experiments/exp23_sforza_r5528, exp24_sforza_r5579, exp25_sforza_r5488, exp26_sforza_r5581; docs/sforza_r5488.md, r5528, r5579, r5581). Files are prefixed with their record number (r5528_edition.txt for exp23 ...); the scripts import each other by the original folder names, so they run only in his layout. `r5528_key.tsv` is the key table of the archive's key sheet DECODE R5347 as he read it; the other records add `*_key_extra.tsv`.
+
+Reproduced here (17 Dec 2026): the four scripts, run in a scratch copy of his layout, reproduce each edition from its sign list with no departure.

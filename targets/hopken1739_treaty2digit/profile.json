@@ -1,0 +1,228 @@
+{
+ "schema_version": 1,
+ "target": "hopken1739_treaty2digit",
+ "title": "Höpken and Carlson, Constantinople, December 1739: a two-digit Latin cipher for the secret Swedish-Ottoman treaty (Riksarkivet R0003582, images 288L and 293LR; catalogue 1771, issue #2534)",
+ "documents": [
+  {
+   "id": "R0003582-288L",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582), image 288 (left page): Article 1 of the secret Swedish-Ottoman defensive alliance",
+   "date": "December 1739 (enclosure 2-4 to the dispatch of 2/13 Dec 1739)",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> King Frederick I of Sweden (enclosure: the secret treaty with the Porte)",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The treaty is printed: Sverges Traktater VIII:1, pp. 278-283 (Latin version), and F. A. W. Wenck, Codex iuris gentium recentissimi, vol. 1 (1781), pp. 504-518. No key or decipherment of this cipher is known; the print was not compared with the decode.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 318,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_288L.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #2534 (OrjanLax345, 16 Dec 2026): tokens listed in the issue (288L) and in his results_constantinople_1740.json (293LR); https://lbiiif.riksarkivet.se/arkis!R0003582_00288/full/max/0/default.jpg",
+    "image_quality": "unknown",
+    "notes": "Tokens equal in the issue and in his JSON; the project did not open the image. The line division is from his decoded lines."
+   },
+   "read": "read"
+  },
+  {
+   "id": "R0003582-293LR",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (R0003582), image 293 (left and right pages): closing ratification and signature clause",
+   "date": "December 1739 (enclosure 2-4 to the dispatch of 2/13 Dec 1739)",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Constantinople) -> King Frederick I of Sweden (enclosure: the secret treaty with the Porte)",
+   "language": "Latin",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "The treaty is printed: Sverges Traktater VIII:1, pp. 278-283 (Latin version), and F. A. W. Wenck, Codex iuris gentium recentissimi, vol. 1 (1781), pp. 504-518. No key or decipherment of this cipher is known; the print was not compared with the decode.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 678,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_293LR.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #2534 (OrjanLax345, 16 Dec 2026): tokens listed in the issue (288L) and in his results_constantinople_1740.json (293LR); https://lbiiif.riksarkivet.se/arkis!R0003582_00288/full/max/0/default.jpg",
+    "image_quality": "unknown",
+    "notes": "Tokens from his JSON only (not in the issue body); the project did not open the image. The line division is from his decoded lines."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "A monoalphabetic substitution of Latin letters by two-digit numbers in reversed blocks: A-F 15 down to 10, G-L 16 to 20, X 21, M-U 30 down to 22, Z 40; 22 values; U and V one value, no I/J distinction, no nulls seen, no word division.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 22,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "digit_groups": {
+   "separation": "spaces"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "The plaintext is printed (Sverges Traktater VIII:1, pp. 278-283; Wenck 1781, pp. 504-518) and targets/hopken1740_code3 had identified images 282-293 as this treaty; no key or decipherment of the cipher on the images is known. The contributor wrote 'Published before: none found'.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Vincent Johansson directed the work with an AI assistant (Antigravity / Gemini) and posted it; the project checked that the key reproduces the decode on the transcriptions, not the transcriptions against the images.",
+  "models": [
+   "Antigravity / Gemini (Vincent Johansson, issue #2534), key recovery, transcription and readings",
+   "PR review of #2534 by an AI agent for the maintainers (17 Dec 2026)"
+  ],
+  "tools": [
+   "Python 3",
+   "decode.py"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "technique": [
+    "language-model scoring",
+    "frequency analysis"
+   ],
+   "what": "Vincent Johansson (issue #2534, with an AI assistant) recovered a 22-value reversed-block substitution from images 288L and 293LR with no gloss in the enclosure: 996 two-digit groups, Latin 4-gram z +14.8 and +19.9 against 1,000 permutations, 100% re-encryption of his decode. How the key was reached is not described in detail.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #2534 and the integration (AI agent, for the maintainers): the 22-value table applied to the 318 tokens of the issue gives clean Latin (ARTICULOS SEQUENTES CONCLUDERE STATUIMUS ART PRIMUS INTER SER ET POTENT REGEM FRIDERICUM ...); his JSON tokens for 288L equal the issue's; all 678 tokens of 293LR decode to his 31 literal lines; the divided Latin equals the decode except at the three scribal slips he names. Not checked: the transcriptions against the images; the Latin against the printed treaty (Sverges Traktater VIII:1; Wenck 1781).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A 22-value substitution recovered from 996 two-digit groups of two passages by Vincent Johansson (issue #2534). The plaintext, the treaty of December 1739, is printed (Sverges Traktater VIII:1; Wenck 1781) and was available to the contributor's model and to the reviewer, so the reading is not blind; the key is new in the repository. The transcriptions are not checked against the images.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "decode.py, 17 Dec 2026: 996 of 996 transcribed groups decode (288L 318, 293LR 678); this is of the two passages, not of the enclosure (seven spreads, five not transcribed).",
+  "key_file": "key.tsv",
+  "key_evidence": "None from outside the text: the key rests on the 996 letters of Latin it gives. The substitution is regular (reversed alphabetic blocks) and the output is the treaty of December 1739, printed elsewhere; the check against the print was not made.",
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "Recovered the 22-value key from the ciphertext alone and decoded images 288L and 293LR (issue #2534; worked with an AI assistant, Antigravity / Gemini, under his direction, as disclosed). Code, ledger and plates at github.com/OrjanLax345/computational-philology-cryptanalysis.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2534"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R0003582-288L",
+    "label": "Article 1 of the secret Swedish-Ottoman defensive alliance (288L)",
+    "transcription": "transcription_288L.txt",
+    "decryption": "decryption_288L.txt",
+    "reading": "reading_288L.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "Article 1: the friendship between King Frederick of Sweden and Sultan Mahmud Khan and the Sublime Porte shall be truly, constantly and perpetually continued; the two allied parties promise to hold it at heart.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2534 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Sentence-level Latin, 318 of 318 groups; applied the table to the issue's tokens and reproduced the decode; the transcription is not checked against the image and the treaty is printed."
+    }
+   },
+   {
+    "doc": "R0003582-293LR",
+    "label": "Closing ratification and signature clause (293LR)",
+    "transcription": "transcription_293LR.txt",
+    "decryption": "decryption_293LR.txt",
+    "reading": "reading_293LR.md",
+    "translation": "translation.md",
+    "language": "la",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "Ratifications to be exchanged at Constantinople within four months or sooner; the Russian Empire to be told amicably of the defensive treaty; the envoys' seal and signature, the exchange against the Turkish copy signed by the Grand Vizier; Constantinople, December 1739.",
+    "note": "678 of 678 groups decode; the tokens are the contributor's from his JSON and were not checked against the image by anyone else.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2575 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "Read reading_293LR.md as Latin: a full ratification and signature clause in sentences (exchange of ratifications within four months, notice to Russia, the envoys' seal and signature, the exchange against the Turkish copy), matching translation.md; 678 of 678 groups decode with three named scribal slips. Graded B, not A: the tokens are the contributor's and were not checked against the image, and the formula is predictable."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the transcriptions of 288L and 293LR against the Riksarkivet images",
+    "blocker": "needs-physical-access",
+    "detail": "the images were not opened here; the 293LR tokens are not in the issue body"
+   },
+   {
+    "item": "images 287, 289, 290, 291 and 292 of the enclosure (five spreads)",
+    "blocker": "workable",
+    "detail": "not transcribed; the same key applies"
+   },
+   {
+    "item": "the decode against the printed treaty (Sverges Traktater VIII:1, Wenck 1781)",
+    "blocker": "workable",
+    "detail": "neither was opened for this target"
+   }
+  ]
+ }
+}

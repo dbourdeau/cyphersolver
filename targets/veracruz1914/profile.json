@@ -1,0 +1,280 @@
+{
+ "target": "veracruz1914",
+ "schema_version": 1,
+ "title": "Two Federal army telegrams of 28 April 1914 carrying one report from the Veracruz front, in Clave nº 99 and in the presidential table (CEHM DLXXIII.2.41.1-41 and 2.41.19-41)",
+ "documents": [
+  {
+   "id": "clave99",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo DLXXIII, DLXXIII.2.41.1-41",
+   "date": "1914-04-28",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "[Guillermo Rubio Navarrete] → the General, Secretary of War and Navy [Aureliano Blanquet]",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "No decipherment on the forms. The same report, enciphered differently in another table, is DLXXIII.2.41.19-41; its clear words give values here. The day is blank on this form; 28 April 1914 is the date of the parallel telegram."
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 42,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/clave99.groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/1-41/DLXXIII.2.41.1-41.0001.jpg (pages 0001-0003)",
+    "image_quality": "good",
+    "notes": "Pencil on three Modelo C-1 telegram forms headed 'Clave nº 99'. Transcribed by agp1p7 (PR #2592, with an AI model); checked against the three scans by the maintainers' review and intake (17 Dec 2026); no figure changed."
+   }
+  },
+  {
+   "id": "huerta",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso), Fondo DLXXIII, DLXXIII.2.41.19-41",
+   "date": "1914-04-28",
+   "year": 1914,
+   "country": "Mexico",
+   "route": "Tamarindo → México D.F., [Guillermo Rubio Navarrete] → Gral. V. Huerta, Presidente de la República",
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "No decipherment on the forms. The same report in Clave nº 99 is DLXXIII.2.41.1-41; its clear words give values here."
+   },
+   "length": {
+    "tokens": 155,
+    "distinct": 49,
+    "unit": "code groups",
+    "measured": true,
+    "file": "texts/huerta.groups.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/2/41/19-41/DLXXIII.2.41.19-41.0001.jpg (pages 0001-0003)",
+    "image_quality": "good",
+    "notes": "Pencil on three Modelo C-1 forms. Transcribed by agp1p7 (PR #2592); the intake of 17 Dec 2026 changed two figures on p.1 (151 for 141, 154 for 153) and added two struck groups and a blot the PR left out (NOTES.md, Transcription doubts)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "summary": "Two tables of numbers for single letters and syllables, joined by dashes in the plain text: Clave nº 99 (39 values recovered, groups 3-140; consonant letters in alphabetical order from 63 c to 87 z, syllables from 91) and the presidential table (46 values, groups 3-158, letters and syllables mixed).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 91,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "rubio1913/NOTES.md (Brice Dudout, 29 Oct 2026) lists both telegrams as unread ('a presidential code (1.31.29-30, 2.41.17-41, 2.41.19-41) and a Clave nº 99 (2.41.1-41) ... not read here'); no other target or research file reads them (PR review, git grep). Narváez, Criptografía diplomática, política y militar en México 1813-1926 (2019), not consulted."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "agp1p7 (Feng-Yi (Hamilton) Wang) found that the two telegrams carry one report and aligned them, with an AI model; no person checked the scans in the maintainers' review or intake.",
+  "tools": [
+   "Python (scripts/verify_rosetta.py in pr2592/)"
+  ],
+  "models": [
+   "unknown (the contributor's AI model is not named in PR #2592)",
+   "Anthropic Claude Opus 5.5 (maintainers' review and intake)"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "access",
+   "what": "PR #2592 (agp1p7): the two telegrams of 28 April 1914 in DLXXIII.2.41, listed as unread in rubio1913/NOTES.md, opened on the CEHM public viewer (six pages).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "agp1p7 transcribed both telegrams, three pages each, clear words and cipher groups (82 and 155 groups).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "crib testing"
+   ],
+   "what": "agp1p7 aligned the two telegrams: the same report, each leaving different words in clear. The clear words of each give the values of the other's groups (e.g. 2.41.1-41 'Voluntarios Veracruz' is clear where 2.41.19-41 has 150-18-141-42-41-3-14-120-48-27-128-74-109; 2.41.19-41 'Puente Nacional' is clear where 2.41.1-41 has 122-3-75-124-103-110-27-103-73). Result: 39 values of Clave nº 99, 46 of the presidential table; 79 of 82 and 152 of 155 groups given a value, open 8, 95, 106 and 33, 58, 79.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "PR review: verify_rosetta.py reproduces 79/82 and 152/155. Coverage is near-tautological (the values come from this pair, no held-out text); the evidence is consistency: Huerta 141 = n in 8 words, 48 = r in 11, 27 = a in 10+; Clave 99 51 = a in 7 words; and Clave 99 has the layout of the Clave 109 family (consonants in alphabetical order 63 c to 87 z, syllables from 91), which nobody fitted by design. Images 2.41.1-41 p.1 and 2.41.19-41 p.2 checked; the struck group on 2.41.19-41 p.2 is not in the transcription.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review and intake: the presidential table applied to DLXXIII.2.41.17-41 (Rubio to Huerta, 25 Mar 1914; blanquet1914/read_one/pres17.txt), which rubio1913 lists with 2.41.19-41 as 'presidential code', gives 23 of 101 groups a value and no Spanish; Clave nº 99 gives 28 of 101. Another table. Clave nº 109 (rubio1913/key.tsv) applied to both telegrams of this pair gives no Spanish.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Intake: all six scans checked at full size. 2.41.19-41 p.1 writes 59-151 where the transcription has 59-141 (tuvieron) and 84-154 where it has 84-153 (caballería); both are clear figures, the writer's slips (151 = ga in Vergara, 154 = da in rechazada). Added a struck group after 102-48 (p.1), the struck 128 before 113 (p.2, re-c corrected to re-ch) and an inked-out group before 98 (p.3). Doubts listed in NOTES.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "what": "Readings made from the decryptions into sentences, cipher in ⟦⟧, with the corrections marked: Clave nº 99 16 of 19 cipher words (holes [..]pla[..], d[o]s, [..]), the presidential table 26 of 32 (tuviero[n], ca[ba]llería, m[u]ertos, [..]pla[..], colu[m]na, [..]). Both under 40 cipher words with more than two holes: read in part, not read by the floor.",
+   "result": "partial"
+  },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 231 tokens, 85 types, es-modern order 4: reading -2.078 per letter; random keys -4.654 (z 6.8); key annealed onto shuffled ciphertext best -2.062 (mean -2.095, z 0.5); annealer on the real text -1.866. Verdict: underdetermined.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-17", "model": "es-modern", "file": "validation.tsv", "tokens": 231, "types": 85, "tokens_per_type": 2.72, "score": -2.078, "nulls": {"random keys": {"n": 200, "mean": -4.654, "sd": 0.377, "max": -3.714, "z": 6.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.095, "sd": 0.032, "max": -2.062, "z": 0.5, "p": 0.5714}}, "power": -1.866, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.078; polyphony 0.0; 41 unread tokens left out; annealer on the real text from random keys reached -1.866"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Each telegram's table was recovered from the clear words of the other telegram, which carries the same report in another table: a parallel plaintext outside the document.",
+  "key_file": ["clave99-key.tsv", "huerta-key.tsv"],
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.8235,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py counts the words inside ⟦⟧ in clave99-reading.txt and huerta-reading.txt; a word with [ ] (a corrected or supplied letter, or a group with no value) is a hole. 42 of 51 cipher words.",
+  "codes_open": {
+   "open": 6,
+   "total": 91,
+   "tokens_open": 6
+  },
+  "verification": ["key confirms", "historical consistency"],
+  "key_evidence": "A parallel clear text: the two telegrams carry the same report, and each table's values come from the words the other leaves in clear. The values recur consistently (Huerta 141 = n in 7 words, 48 = r in 12; Clave 99 51 = a in 7), and Clave nº 99 has the alphabetical consonant block of the Clave nº 109 family (rubio1913).",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "[..]pla[..] after 'un caballo' (Clave 99 95, 106; presidential 33, 58)",
+    "blocker": "too-short",
+    "detail": "Each group occurs once, in this word only, in both telegrams; no other text in either table is known."
+   },
+   {
+    "item": "The group between columna and Maass (Clave 99 8; presidential 79)",
+    "blocker": "too-short",
+    "detail": "One occurrence each; a word such as de or a title is wanted, not settled."
+   },
+   {
+    "item": "Writer's slips and dropped letters: d[o]s (Clave 99 91-82), tuviero[n] (151), ca[ba]llería (154), m[u]ertos, colu[m]na",
+    "blocker": "no-key-material",
+    "detail": "The figures are clear on the scans; the tables are rebuilt here, not surviving key sheets, so the one-digit-slip rule does not apply and the words stay holes. A key sheet of either table would settle them."
+   }
+  ],
+  "credits": [
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Feng-Yi (Hamilton) Wang: found that DLXXIII.2.41.1-41 and 2.41.19-41 carry one report, recovered both tables from the pair, transcribed and decoded both telegrams, with an AI model",
+    "date": "2026-12-17",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2592"
+   },
+   {
+    "who": "agp1p7",
+    "role": "transcription",
+    "note": "both telegrams, six pages; two figures changed and three struck or blotted groups added on the scans by the intake",
+    "date": "2026-12-17",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2592"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "clave99",
+    "label": "DLXXIII.2.41.1-41 · to the Secretary of War and Navy, Clave nº 99",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "clave99-transcription.txt",
+    "decryption": "clave99-decryption.tsv",
+    "reading": "clave99-reading.txt",
+    "translation": "clave99-translation.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "The report of 28 April 1914 from the Veracruz front: the Veracruz Volunteers repulse an American cavalry patrol near La Antigua; enemy forces at Vergara, repairing the Interoceanic line and landing at the bar of La Antigua; Maass's column not found.",
+    "cipher_words": 19,
+    "holes": 3,
+    "read_share": 0.8421,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2592 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read the mechanical decryptions of both telegrams against each other and against CEHM scans 2.41.1-41 p.1 and 2.41.19-41 p.2: coherent Spanish military report (Veracruz volunteers, American cavalry patrol repulsed, La Antigua, Vergara, Interoceanic railway, Maass's column). Raw decoder output (joined words) normalised in the reading. Two holes per text: ?pla? after 'Caballo' and the group before 'Maass'. Slips 91 (da/do) and 102 (me/mue) explained, not proven. Intake of 17 Dec 2026 (also an AI agent): all six scans checked; 2.41.19-41 p.1 writes 151 (ga) in tuviero[n] and 154 (da) in ca[ba]lleria, and colu[m]na and d[o]s are corrections too, so the strict counts are 16/19 and 26/32."
+    }
+   },
+   {
+    "doc": "huerta",
+    "label": "DLXXIII.2.41.19-41 · Tamarindo, 28 Apr 1914, to President Huerta, the presidential table",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "huerta-transcription.txt",
+    "decryption": "huerta-decryption.tsv",
+    "reading": "huerta-reading.txt",
+    "translation": "huerta-translation.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "The same report sent to President Huerta, enciphered in another table and with other words left in clear.",
+    "cipher_words": 32,
+    "holes": 6,
+    "read_share": 0.8125,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2592 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read the mechanical decryptions of both telegrams against each other and against CEHM scans 2.41.1-41 p.1 and 2.41.19-41 p.2: coherent Spanish military report (Veracruz volunteers, American cavalry patrol repulsed, La Antigua, Vergara, Interoceanic railway, Maass's column). Raw decoder output (joined words) normalised in the reading. Two holes per text: ?pla? after 'Caballo' and the group before 'Maass'. Slips 91 (da/do) and 102 (me/mue) explained, not proven. Intake of 17 Dec 2026 (also an AI agent): all six scans checked; 2.41.19-41 p.1 writes 151 (ga) in tuviero[n] and 154 (da) in ca[ba]lleria, and colu[m]na and d[o]s are corrections too, so the strict counts are 16/19 and 26/32."
+    }
+   }
+  ]
+ }
+}

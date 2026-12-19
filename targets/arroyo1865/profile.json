@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "target": "arroyo1865",
+ "title": "Luis de Arroyo’s confidential reports from New York, 18 and 22 January 1865 (CEHM-Carso VII-3.2.106.1, catalogue 1467)",
+ "documents": [
+  {
+   "id": "no3_dup",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo VII-3, VII-3.2.106.1, pp. 1-2 ('#38 (2 bis.) Duplicado')",
+   "date": "18 January 1865",
+   "year": 1865,
+   "country": "Mexico",
+   "route": "Luis de Arroyo, New York, to the Imperial Minister of State and Foreign Affairs, Mexico (José Fernando Ramírez, identified by office)",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel clear text of No. 3 identified in the inspected material."
+   },
+   "length": {
+    "tokens": 84,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_no3_dup.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/VII-3/2/106/1/VII-3.2.106.1.0001.jpg and .0002.jpg",
+    "image_quality": "good",
+    "notes": "Full pages including filler. First-pass files with suffix _raw precede the local transfer. See collation_diff.tsv and NOTES.md for revisions and doubtful readings."
+   }
+  },
+  {
+   "id": "no3_orig",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo VII-3, VII-3.2.106.1, pp. 3-4 ('#38 (1 bis)' Original)",
+   "date": "18 January 1865",
+   "year": 1865,
+   "country": "Mexico",
+   "route": "Luis de Arroyo, New York, to the Imperial Minister of State and Foreign Affairs, Mexico (José Fernando Ramírez, identified by office)",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No parallel clear text of No. 3 identified in the inspected material."
+   },
+   "length": {
+    "tokens": 82,
+    "distinct": 77,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_no3_orig.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/VII-3/2/106/1/VII-3.2.106.1.0003.jpg and .0004.jpg",
+    "image_quality": "good",
+    "notes": "Full pages including filler. First-pass files with suffix _raw precede the local transfer. See collation_diff.tsv and NOTES.md for revisions and doubtful readings."
+   }
+  },
+  {
+   "id": "no4",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo VII-3, VII-3.2.106.1, p. 5 ('#38 Ref. (3 bis)', Reservada No. 4)",
+   "date": "22 January 1865",
+   "year": 1865,
+   "country": "Mexico",
+   "route": "Luis de Arroyo, New York, to the Imperial Minister of State and Foreign Affairs, Mexico (José Fernando Ramírez, identified by office)",
+   "places": {
+    "from": "New York",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "CEHM-Carso, Fondo VII-3, VII-3.2.107.1 ('#38 Ref. (4)'), contemporary Ministry of Foreign Affairs decipherment of Reservada No. 4 (used strictly as training pair to recover Slots 1-63)."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 63,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_no4.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/VII-3/2/106/1/VII-3.2.106.1.0005.jpg",
+    "image_quality": "good",
+    "notes": "First-pass and collated text agree. Compare VII-3.2.107.1 with the three adjustments in NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "transposition"
+  ],
+  "summary": "The Spanish message occupies selected cells of a fixed 15-row layout, with filler between them. The inferred 77-position route is consistent with a numbered Cardan grille. The two longer copies wrap to the verso. No physical template was located.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 77,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "word_division": "partial",
+  "sibling_key": "Ministry copy VII-3.2.107.1 with page 5 for the first 63 positions. Positions 64–77 fitted jointly to pages 1 and 3.",
+  "notes": "The Imperial consulate covers identify the office and dates. Juárez and Seward on page 4 are outside the message."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "For No. 3, no complete parallel found in sources checked. Rodríguez Narváez (2019) remains unchecked in full. For No. 4 the Ministry decipherment VII-3.2.107.1 was available and used.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Craig Vander Galien directed the work. Gemini transcribed the sheets and fitted the route (Codex reconstructed the ending). OpenAI Codex checked images and controls and revised the counts. Model reviews were internal.",
+  "tools": [
+   "CEHM-Carso public images",
+   "Distinct-cell alignment, geometric extraction and paired string search",
+   "Cyphersolver es-modern orders 4 and 5 and Spanish lexicon"
+  ],
+  "models": [
+   "Gemini (Antigravity)",
+   "OpenAI Codex"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Recorded all five physical sheets and the clear copy locally before the recorded fit. Earlier attempts had already recognized fragments.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "hypothesis",
+   "what": "Page 5 against 107 after three stated adjustments permits parses of 63 or 64 cells. The shortest agrees with the final figure 63.",
+   "result": "worked",
+   "technique": [
+    "beam/DP decoding",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "what": "The fixed 63 positions transfer to both first-pass rectos. The default order 5 Spanish model gave z +5.71 and +6.01. Explicit unspaced order 4 gave +6.97 and +5.43. No shuffle in 10,000 equaled either recto on either measure. The short versos give weak evidence. No public freeze.",
+   "result": "partial",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "what": "A trial extension of eleven positions chosen from the duplicate failed on the original. Of 10,000 permutations of the extension, 4,634 tied or exceeded its default score. The table through position 74 is superseded.",
+   "result": "failed",
+   "technique": [
+    "language-model scoring"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "solver",
+   "what": "Collated both copies and fitted the final 14 positions. A search of unused pairs between the two anchors gives one exact continuation at both tolerances, conditional on the readings and final i/y. The 86-letter match is post hoc.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "what": "Checked cell boundaries and letter shapes on the scans, preserved the intervening y on page 1 and marked uncertain words in both languages. Counted the Spanish reading once per copy.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "key_file": [
+   "key.tsv"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The decipherment filed with No. 4 gives positions 1–63. No. 3 supplies the fitted extension by shifted breaks in the same words across the two copies.",
+  "key_evidence": "The initial positions produce coherent sequences on both rectos without refitting. The final order joins two overlapping transcriptions after collation. See check_order.py. No publicly registered holdout.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-14",
+   "verdict": "not applicable",
+   "notes": "Geometric transposition with filler. There is no substitution table. See check_order.py for the cell-order tests."
+  },
+  "provenance": "contributed",
+  "fraction_read": 0.95548,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "No. 3 only, both witnesses. Count letter runs in each Reading section, including initials, Santa Anna as two and pr. as one. Every bracketed word is a hole. Duplicate 144/150, original 135/142. No. 4 is existing plaintext and excluded. 42 of the 279 counted words depend on the fitted end of the grille (positions 64-77).",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1865-01",
+    "source": "CEHM-Carso, Fondo VII-3, VII-3.2.107.1 (#38 Ref. 4)",
+    "note": "Contemporary Imperial Ministry of Foreign Affairs decipherment of Reservada No. 4 (22 Jan 1865), used strictly to recover grille Slots 1-63."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-10-29",
+    "note": "Cyphersolver catalogue entry #1467."
+   },
+   {
+    "who": "vandergalien",
+    "role": "transcription",
+    "date": "2026-12-14",
+    "note": "Directed transcription and comparison of the five sheets and 107 with model assistance."
+   },
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-14",
+    "note": "Directed recovery of the route from adjacent plaintext and comparison of the two copies of No. 3."
+   }
+  ],
+  "parts": [
+   {
+    "label": "No. 3, both copies (VII-3.2.106.1 pp. 1-4)",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "complete",
+    "basis": "Grille positions 1-63 from the contemporary decipherment of No. 4 and 64-77 by collating the two copies; 279 of 292 words read; 42 of the counted words depend on the fitted end of the grille."
+   },
+   {
+    "label": "No. 4, Reservada of 22 January 1865 (VII-3.2.106.1 p. 5)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "108 of 108 words from the contemporary Ministry decipherment VII-3.2.107.1; transcribed and checked here; listed in outcome.texts but not counted in fraction_read."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "no3_dup",
+    "label": "VII-3.2.106.1 pp. 1-2 (#38 2 bis. Duplicado, 18 January 1865)",
+    "transcription": [
+     "transcription_p01.tsv",
+     "transcription_p02.tsv"
+    ],
+    "decryption": "decryption_no3_dup.txt",
+    "reading": "reading_no3_dup.md",
+    "translation": "translation_no3_dup.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Arroyo reports organizing in New York, meetings at General Benito Quijano’s house and the arrival of a reported exile. The duplicate adds a request to check the report.",
+    "cipher_words": 150,
+    "holes": 6,
+    "read_share": 0.96,
+    "note": "Holes in nunca, varios, días, Guibliesa, Binier and E.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2450 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "reading_no3_dup.md read against the translation: three paragraphs of coherent Spanish on organising against the Empire in New York (Quijano's house, named participants, Palmieri 'que se dice desterrado', verify the account); 6 holes of 150 (nunca, dias, two surnames, V. E.). Row 1 and the fragment layout compared with the scan; the route itself not independently re-derived."
+    }
+   },
+   {
+    "doc": "no3_orig",
+    "label": "VII-3.2.106.1 pp. 3-4 (#38 1 bis Original, 18 January 1865)",
+    "transcription": [
+     "transcription_p03.tsv",
+     "transcription_p04.tsv"
+    ],
+    "decryption": "decryption_no3_orig.txt",
+    "reading": "reading_no3_orig.md",
+    "translation": "translation_no3_orig.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Arroyo reports organizing in New York, meetings at General Benito Quijano’s house and the arrival of a reported exile. The original ends with the arrival.",
+    "cipher_words": 142,
+    "holes": 7,
+    "read_share": 0.9507,
+    "note": "Holes in es, Sard, otros, días, Guibliesa, Binier and Palmieri.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2450 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-15",
+     "note": "Same text from the original copy, 7 holes of 142 (0.951); the two copies agree after collation and differ only in a few words. Read against the translation; the route itself not independently re-derived."
+    }
+   },
+   {
+    "doc": "no4",
+    "label": "VII-3.2.106.1 p. 5 (Reservada No. 4, 22 January 1865); read from the Ministry decipherment",
+    "transcription": [
+     "transcription_p05.tsv"
+    ],
+    "decryption": "decryption_no4.txt",
+    "reading": "reading_no4.md",
+    "translation": "translation_no4.md",
+    "contemporary": "ref107_clear.txt",
+    "language": "es",
+    "state": "read",
+    "read_share": 1.0,
+    "summary": "Arroyo quotes the French consul: nothing to fear from the Juárez party, but people in New York work for Santa Anna and the Church party, have money and plan a newspaper against the Empire.",
+    "note": "Read from the contemporary decipherment VII-3.2.107.1; not counted in fraction_read.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "reading_no4.md read as sentences against translation_no4.md: coherent Spanish with no holes. Text compared with ref107_clear.txt as filed in the folder; images not opened."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Uncertain joins and lettering in No. 3",
+    "blocker": "illegible",
+    "detail": "See the per-copy list in Transcription doubts. Both copies leave uncertainty in the surnames, the spelling of días and individual boundary strokes. The duplicate alone has V. E."
+   },
+   {
+    "item": "Sar[d] on page 3",
+    "blocker": "no-key-material",
+    "detail": "The d comes from the duplicate. The original ends this name at r."
+   }
+  ]
+ }
+}

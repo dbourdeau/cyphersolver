@@ -1,0 +1,312 @@
+# SWET · Berlin and Moscow, April–August 1921
+
+**Read in part.** On 28 July Moscow asked Berlin to repeat an unreadable dispatch and warned against using four numbered “Svet” passwords. The name **света** is literal. Two words in the warning and one digit of the second number need repair. Earlier messages describe negotiations over the size of the Polish army, a proposed revision of the Treaty of Riga and the risk that the ship Transbalt might be seized. These are reports and opinions of the correspondents.
+
+The same Russian table gives connected passages or fragments in **115 dispatches**. The order and length hidden in the transmitted digits predicted two of them without searching. [421](texts/421/en.txt) reports that Germany has no objection to the departure of Soviet ships. [680](texts/680/en.txt) asks for warehouse space in Petrograd for 20,000 tonnes of food a month. It refers to 670–673. [671](texts/671/en.txt) describes two companies and [672](texts/672/en.txt) lists supplies. In July [645](texts/645/en.txt), [646](texts/646/en.txt) and [647](texts/647/en.txt) carry successive parts of a report on Poland. In August [726](texts/726/en.txt), [727](texts/727/en.txt) and [728](texts/728/en.txt) discuss Upper Silesia.
+
+The internal review found continuous text with local damage in 75 of the first 109 messages and partial text in 34. Nos. 528 and 458 bring the continuous group to 77, and Nos. 621, 676 and 322 to 80; No. 619 is partial. Those categories describe how far the sense can be followed. Four qualify as read, 104 as read in part and seven as decoded, not read (nos. 181, 269, 446, 0120, 240, 241 and 278 of 21 April). In the 108 counted messages **5,828 of 7,631 estimated cipher words** are literal under the stricter word count. All 1,803 doubtful or restored words and gaps in them count against it. [207](texts/207/ru.txt) has no holes. [411](texts/411/ru.txt) has one in 25. [327](texts/327/ru.txt) and [449](texts/449/ru.txt) use the short-text floor with two holes in ten and one in sixteen respectively. Order 094 recurs on 207 and 609, order 095 on 411, 449 and 180, and order 082 on 327, 147, 204 and 427. A separate image check supplies the two masked words in 327. In 207 the request to repeat numbers 365 and 257 is entirely literal. In 449 the departure of Peters for Moscow on 26 May is literal but the port is supplied. In 411 only the name at the end needs repair. These four readings use a fixed table. They were outside the blind test.
+
+## Messages and witnesses
+
+The Polish Cipher Bureau intercepts are at CAW-WBH, Warsaw, NDWP Division II, I.301.8.660 and 663. The page numbers count PDF pages including covers. The separate American receptions are in NARA RG 59, Central Decimal File 861.00, microfilm M316, digitized as RG 64. They come from the US High Commission at Constantinople. The [catalogue index](catalogue.tsv) gives both locations where identified. The [orders and scan links](wires.json) put the primary source first. One dispatch may have several receptions. The [additional receptions](copies.json) have their own [pair streams and decryptions](copies.tsv). Only primary bodies enter the word counts.
+
+The table below links to each Russian text, English translation and transcription. The order label precedes the primary width. On 627 the second order has width 26. The final column gives literal words over all estimated words. C and P mean continuous and partial in the internal review. The site classes appear separately in the index.
+
+| Dispatch · texts | Date | Catalogue | Order · width | Subject | Extent | Literal |
+|---|---|---|---|---|---|---:|
+| [170](texts/170/ru.txt) · [EN](texts/170/en.txt) · [digits](texts/170/cipher.txt) | 2 April | 669 | 091 · 22 | Soviet Ukraine’s claim to money held at the Reichsbank. | P | 26/47 |
+| [177](texts/177/ru.txt) · [EN](texts/177/en.txt) · [digits](texts/177/cipher.txt) | 4 April | 669 | 005 · 30 | Polish appointments and the London sanctions. | C | 57/80 |
+| [176](texts/176/ru.txt) · [EN](texts/176/en.txt) · [digits](texts/176/cipher.txt) | 5 April | 6464 | 018 · 30 | Dąbski’s reported assessment of Riga and trade with Russia. | C | 56/88 |
+| [181](texts/181/ru.txt) · [EN](texts/181/en.txt) · [digits](texts/181/cipher.txt) | 5 April | 6221 | 059 · 23 | A fragment about an unsettled situation and a possible nomination. | P | 2/30 |
+| [184](texts/184/ru.txt) · [EN](texts/184/en.txt) · [digits](texts/184/cipher.txt) | 5 April | 6454 | 010 · 29 | Oil interests and reports of British purchases in Baltic ports. | P | 33/55 |
+| [192](texts/192/ru.txt) · [EN](texts/192/en.txt) · [digits](texts/192/cipher.txt) | 6 April | 6222 | 067 · 17 | Entry permits for Krestinsky and others. | C | 24/38 |
+| [199](texts/199/ru.txt) · [EN](texts/199/en.txt) · [digits](texts/199/cipher.txt) | 8 April | 669 | 089 · 22 | A list of skilled workers and families travelling to Moscow via Reval. | P | 62/91 |
+| [240?](texts/240/ru.txt) · [EN](texts/240/en.txt) · [digits](texts/240/cipher.txt) | 16 April | 669 | 031 · 27 | A damaged continuation about trade and French diplomacy. | P | 33/85 |
+| [241](texts/241/ru.txt) · [EN](texts/241/en.txt) · [digits](texts/241/cipher.txt) | 16 April | 669 | 067 · 17 | Michalski’s inability to travel. | P | 7/17 |
+| [264](texts/264/ru.txt) · [EN](texts/264/en.txt) · [digits](texts/264/cipher.txt) | 19 April | 6460 | 033 · 29 | Michalski on the German response to the Entente before 1 May. | P | 42/77 |
+| [269](texts/269/ru.txt) · [EN](texts/269/en.txt) · [digits](texts/269/cipher.txt) | 19 April | 6461 | 086 · 19 | Damaged instructions about a meeting and cancellation of documents. | P | 10/54 |
+| [278](texts/278/ru.txt) · [EN](texts/278/en.txt) · [digits](texts/278/cipher.txt) | 21 April | 6458 | 006p · 26 | A traveller bound for Kyiv and a question about permission to leave. | P | 27/52 |
+| [130](texts/130/ru.txt) · [EN](texts/130/en.txt) · [digits](texts/130/cipher.txt) | 22 April | 669, 9225 | 049 · 26 | Negotiations over an electric lamp factory in Moscow. | C | 64/77 |
+| [285](texts/285/ru.txt) · [EN](texts/285/en.txt) · [digits](texts/285/cipher.txt) | 22 April | 6210 | 031 · 27 | Recognition of the Treaty of Riga during Sapieha’s visit to Paris. | P | 32/55 |
+| [147](texts/147/ru.txt) · [EN](texts/147/en.txt) · [digits](texts/147/cipher.txt) | 25 April | 669 | 082 · 19 | An enquiry about a valuable packet marked for Otto. | C | 38/43 |
+| [294](texts/294/ru.txt) · [EN](texts/294/en.txt) · [digits](texts/294/cipher.txt) | 25 April | 6462 | 018 · 30 | Conditions for three patients to enter Germany. | C | 58/70 |
+| [295](texts/295/ru.txt) · [EN](texts/295/en.txt) · [digits](texts/295/cipher.txt) | 25 April | 6463 | 080 · 21 | Missing funds and bulletins, a request to Tomsky. | C | 31/36 |
+| [0253 (sheet)](texts/0253/ru.txt) · [EN](texts/0253/en.txt) · [digits](texts/0253/cipher.txt) | 27 April (sheet) | 669 | 050 · 30 | Political consequences of new sanctions and prospects for a change of German government. No clear dispatch number. | P | 55/85 |
+| [305](texts/305/ru.txt) · [EN](texts/305/en.txt) · [digits](texts/305/cipher.txt) | 28 April | 669, 9077 | 051 · 23 | Two requests, one concerning visas and one concerning funds and accounts for the technical commission. | C | 94/101 |
+| [306](texts/306/ru.txt) · [EN](texts/306/en.txt) · [digits](texts/306/cipher.txt) | 28 April | 669, 9078 | 050 · 30 | Polish participation in sanctions, possible envoys to Moscow and French policy toward Russian émigrés. | C | 80/94 |
+| [307](texts/307/ru.txt) · [EN](texts/307/en.txt) · [digits](texts/307/cipher.txt) | 28 April | 669, 9228 | 086 · 19 | A report on French contacts with Savinkov and Chernov. | C | 67/77 |
+| [308](texts/308/ru.txt) · [EN](texts/308/en.txt) · [digits](texts/308/cipher.txt) | 28 April | 669, 9229 | 095 · 14 | Contacts with the Prague Socialist Revolutionaries and a reported dispute. | P | 19/50 |
+| [326](texts/326/ru.txt) · [EN](texts/326/en.txt) · [digits](texts/326/cipher.txt) | 2 May | 669, 6621 | 093 · 21 | Lutovinov to act as deputy from 2 May following Kopp’s recall. | C | 52/62 |
+| [327](texts/327/ru.txt) · [EN](texts/327/en.txt) · [digits](texts/327/cipher.txt) | 2 May | 6456 | 082 · 19 | Paulina’s travel date and a request to Alexandra. | C | 8/10 |
+| [322](texts/322/ru.txt) · [EN](texts/322/en.txt) · [digits](texts/322/cipher.txt) | 3 May | 11214 | 081 (searched) · 22 | Polish policy on anti-German sanctions, the Polish–Lithuanian conference, the Polish army and currency; numbers passed on to Berzin and Davydov. | C | 72/90 |
+| [329](texts/329/ru.txt) · [EN](texts/329/en.txt) · [digits](texts/329/cipher.txt) | 3 May | 6483 | 035 · 28 | German industrialists seek a meeting about Russian exports. | C | 58/76 |
+| [180](texts/180/ru.txt) · [EN](texts/180/en.txt) · [digits](texts/180/cipher.txt) | 7 May | 669, 9097 | 095 · 14 | Kobetsky’s directions for transferring funds. | C | 16/20 |
+| [346](texts/346/ru.txt) · [EN](texts/346/en.txt) · [digits](texts/346/cipher.txt) | 7 May | 669, 9099 | 018 · 30 | Upper Silesia, the Rhine and a French note on Czechoslovakia. | C | 71/91 |
+| [354](texts/354/ru.txt) · [EN](texts/354/en.txt) · [digits](texts/354/cipher.txt) | 7 May | 6485 | 089 · 22 | Dmowski’s initiative and a correction to a report about Briand. | P | 40/60 |
+| [352](texts/352/ru.txt) · [EN](texts/352/en.txt) · [digits](texts/352/cipher.txt) | 9 May | 6484 | 089 · 22 | Spelling of Bratman-Brodowski’s name and travellers to Moscow. | P | 29/66 |
+| [358](texts/358/ru.txt) · [EN](texts/358/en.txt) · [digits](texts/358/cipher.txt) | 10 May | 669 | 080 · 21 | Visa list and instructions for applying to Hilger. | C | 46/59 |
+| [360](texts/360/ru.txt) · [EN](texts/360/en.txt) · [digits](texts/360/cipher.txt) | 10 May | 669 | 011 · 26 | Lack of news from Rauscher and the Georgian representative in Berlin. | C | 34/54 |
+| [362](texts/362/ru.txt) · [EN](texts/362/en.txt) · [digits](texts/362/cipher.txt) | 10 May | 669 | 058 · 20 | A visit by Leipzig fur traders. | C | 30/37 |
+| [194](texts/194/ru.txt) · [EN](texts/194/en.txt) · [digits](texts/194/cipher.txt) | 11 May | 669, 6623 | 053 · 19 | Yakubovich asks about the Transbalt and German ports. | C | 61/86 |
+| [204](texts/204/ru.txt) · [EN](texts/204/en.txt) · [digits](texts/204/cipher.txt) | 13 May | 669 | 082 · 19 | A message from Tomsky to Maxim. | C | 17/21 |
+| [367](texts/367/ru.txt) · [EN](texts/367/en.txt) · [digits](texts/367/cipher.txt) | 13 May | 6540 | 067 · 17 | An investigation into the transmission of a message. | C | 21/30 |
+| [375](texts/375/ru.txt) · [EN](texts/375/en.txt) · [digits](texts/375/cipher.txt) | 13 May | 6538 | 010 · 29 | Visas for two Turkish travellers and a request to retain Fainshtein. | C | 24/42 |
+| [372](texts/372/ru.txt) · [EN](texts/372/en.txt) · [digits](texts/372/cipher.txt) | 14 May | 669, 6618 | 048 · 28 | A report on the Upper Silesian rising and the Allied contingent. | C | 91/102 |
+| [373](texts/373/ru.txt) · [EN](texts/373/en.txt) · [digits](texts/373/cipher.txt) | 14 May | 669 | 023 · 22 | A partition proposal for Upper Silesia and the disputed industrial districts. | C | 73/92 |
+| [374](texts/374/ru.txt) · [EN](texts/374/en.txt) · [digits](texts/374/cipher.txt) | 14 May | 669 | 051 · 23 | Two instalments about the Silesian rising, Allied policy and the Italian troops. | C | 85/108 |
+| [377](texts/377/ru.txt) · [EN](texts/377/en.txt) · [digits](texts/377/cipher.txt) | 14 May | 669, 6619 | 018 · 30 | A Polish bulletin alleging contacts with the Soviet delegation in Warsaw. | C | 57/70 |
+| [378](texts/378/ru.txt) · [EN](texts/378/en.txt) · [digits](texts/378/cipher.txt) | 14 May | 669, 6544 | 097 · 25 | A reported exchange over Upper Silesia and Vilna. | C | 80/101 |
+| [207](texts/207/ru.txt) · [EN](texts/207/en.txt) · [digits](texts/207/cipher.txt) | 16 May | 669 | 094 · 21 | A request to retransmit two unreadable messages. | C | 13/13 |
+| [0120?](texts/0120/ru.txt) · [EN](texts/0120/en.txt) · [digits](texts/0120/cipher.txt) | 17 May | 669 | 095 · 14 | A complaint about communication with Ankara. | P | 5/14 |
+| [209](texts/209/ru.txt) · [EN](texts/209/en.txt) · [digits](texts/209/cipher.txt) | 17 May | 669 | 065 · 21 | The Vienna congress of shoemakers and leather workers. | P | 22/35 |
+| [381](texts/381/ru.txt) · [EN](texts/381/en.txt) · [digits](texts/381/cipher.txt) | 17 May | 669, 6543 | 054 · 22 | A request for 24 million German marks for Hassan Izzet. | C | 71/88 |
+| [382](texts/382/ru.txt) · [EN](texts/382/en.txt) · [digits](texts/382/cipher.txt) | 17 May | 669, 6542 | 059 · 23 | Sheinman on signing agreements, reporting to Moscow and medical leave. | C | 61/76 |
+| [388](texts/388/ru.txt) · [EN](texts/388/en.txt) · [digits](texts/388/cipher.txt) | 18 May | 6546 | 055 · 23 | Competing arrangements for Soviet publishing in Germany. | C | 77/102 |
+| [402](texts/402/ru.txt) · [EN](texts/402/en.txt) · [digits](texts/402/cipher.txt) | 19 May | 6533 | 040 · 30 | Report of a Polish cabinet decision on the French trade agreement. | C | 46/87 |
+| [403](texts/403/ru.txt) · [EN](texts/403/en.txt) · [digits](texts/403/cipher.txt) | 19 May | 669 | 055 · 23 | The reported consequences of a French setback in Silesia. | P | 42/68 |
+| [404?](texts/404/ru.txt) · [EN](texts/404/en.txt) · [digits](texts/404/cipher.txt) | 19 May | 669 | 084 · 24 | German steamers and arrangements in Petrograd harbour. | P | 39/75 |
+| [410](texts/410/ru.txt) · [EN](texts/410/en.txt) · [digits](texts/410/cipher.txt) | 21 May | 6536 | 040 · 30 | Enquiries from Reval for nails and telegraph wire. | P | 63/84 |
+| [411](texts/411/ru.txt) · [EN](texts/411/en.txt) · [digits](texts/411/cipher.txt) | 21 May | 669, 6537 | 095 · 14 | Kerzhentsev advises that Brychkov’s trip can wait. | C | 24/25 |
+| [421](texts/421/ru.txt) · [EN](texts/421/en.txt) · [digits](texts/421/cipher.txt) | 23 May | 669 | 065 · 21 | The German position on shipping and an exchange of notes. | C | 27/33 |
+| [425](texts/425/ru.txt) · [EN](texts/425/en.txt) · [digits](texts/425/cipher.txt) | 24 May | 669 | 072 · 20 | A question on Russian citizens seeking German nationality. | C | 17/21 |
+| [426](texts/426/ru.txt) · [EN](texts/426/en.txt) · [digits](texts/426/cipher.txt) | 24 May | 669 | 080 · 21 | Two American engineers request visas to Russia. | C | 46/54 |
+| [427](texts/427/ru.txt) · [EN](texts/427/en.txt) · [digits](texts/427/cipher.txt) | 24 May | 669 | 082 · 19 | A thirty-kilogram order and a request for a reply. | P | 44/53 |
+| [225](texts/225/ru.txt) · [EN](texts/225/en.txt) · [digits](texts/225/cipher.txt) | 26 May | 669 | 079 · 20 | A son’s illness and two undecipherable messages. | P | 25/33 |
+| [446](texts/446/ru.txt) · [EN](texts/446/en.txt) · [digits](texts/446/cipher.txt) | 28 May | 669 | 038 · 30 | Krasin on funds, possible orders and Akashev’s discretion. | P | 19/64 |
+| [449](texts/449/ru.txt) · [EN](texts/449/en.txt) · [digits](texts/449/cipher.txt) | 28 May | 669 | 095 · 14 | Peters’s departure for Moscow. | C | 15/16 |
+| [458](texts/458/ru.txt) · [EN](texts/458/en.txt) · [digits](texts/458/cipher.txt) | 30 May | 669 | 097 · 25 | Lutovinov discounts reports of war in Poland. | C | 84/94 |
+| [464](texts/464/ru.txt) · [EN](texts/464/en.txt) · [digits](texts/464/cipher.txt) | 30 May | 6273 | 032 · 28 | Heavy industry, French capital and the London terms. | C | 88/94 |
+| [3200/S](texts/3200S/ru.txt) · [EN](texts/3200S/en.txt) · [digits](texts/3200S/cipher.txt) | 2 June | 669 | 049 · 26 | A family message and an order to suspend publication. | C | 28/34 |
+| [522](texts/522/ru.txt) · [EN](texts/522/en.txt) · [digits](texts/522/cipher.txt) | 14 June | 669 | 010 · 29 | The Modesta’s voyage and the reluctance of German shipowners to sail to Petrograd. | C | 57/77 |
+| [528](texts/528/ru.txt) · [EN](texts/528/en.txt) · [digits](texts/528/cipher.txt) | 16 June | 669 | 003r · 28 | Senator France and his secretary Watson seek entry to Russia. | C | 71/89 |
+| [533](texts/533/ru.txt) · [EN](texts/533/en.txt) · [digits](texts/533/cipher.txt) | 16 June | 6627 | 048 · 28 | Reports of an Anglo-French proposal and possible recognition of Soviet Russia. | C | 62/89 |
+| [534](texts/534/ru.txt) · [EN](texts/534/en.txt) · [digits](texts/534/cipher.txt) | 16 June | 6628 | 034 · 27 | A warning about the reliability of a bulletin on France, Japan and Siberia. | C | 58/70 |
+| [r179](texts/r179/ru.txt) · [EN](texts/r179/en.txt) · [digits](texts/r179/cipher.txt) | 16 June | 6671 | 058 · 20 | Lack of money and a request to repeat a telegram. | P | 20/29 |
+| [538](texts/538/ru.txt) · [EN](texts/538/en.txt) · [digits](texts/538/cipher.txt) | 17 June | 6669 | 047 · 28 | Brodowski reports a Greek approach and asks for a reply about an American visitor. | C | 37/44 |
+| [546](texts/546/ru.txt) · [EN](texts/546/en.txt) · [digits](texts/546/cipher.txt) | 18 June | 669 | 045 · 26 | A renewed order for paper despite lower Finnish prices. | P | 44/67 |
+| [278](texts/278M/ru.txt) · [EN](texts/278M/en.txt) · [digits](texts/278M/cipher.txt) | 19 June | 669 | 047 · 28 | A proposed American visitor and objections to intervention for prisoners. | P | 50/107 |
+| [554](texts/554/ru.txt) · [EN](texts/554/en.txt) · [digits](texts/554/cipher.txt) | 22 June | 669, 9153 | 054 · 22 | A request for reliable trade specialists and a further shipment of goods. | C | 90/96 |
+| [573](texts/573/ru.txt) · [EN](texts/573/en.txt) · [digits](texts/573/cipher.txt) | 27 June | 669, 9190 | 091 · 22 | A character sketch of Wiedenfeld and a warning about Stinnes. | C | 63/70 |
+| [588](texts/588/ru.txt) · [EN](texts/588/en.txt) · [digits](texts/588/cipher.txt) | 30 June | 6251 | 006 · 26 | Ukrainian visa requests and support for a Tatar school. | C | 36/45 |
+| [592](texts/592/ru.txt) · [EN](texts/592/en.txt) · [digits](texts/592/cipher.txt) | 1 July | 6253 | 047 · 28 | French policy towards Poland and a reported proposal on the Caucasus. | C | 66/92 |
+| [604](texts/604/ru.txt) · [EN](texts/604/en.txt) · [digits](texts/604/cipher.txt) | 5 July | 669 | 031 · 27 | A requested audience for Senator France and the forwarding of no. 605. | P | 88/104 |
+| [606](texts/606/ru.txt) · [EN](texts/606/en.txt) · [digits](texts/606/cipher.txt) | 5 July | 669, 9179 | 007 · 30 | A vessel under the Red Cross flag, followed by a personal message to Litvinov about Stinnes and France. | C | 90/102 |
+| [313](texts/313/ru.txt) · [EN](texts/313/en.txt) · [digits](texts/313/cipher.txt) | 6 July | 6342 | 064 · 19 | Prague’s apparently misdirected request for travel arrangements. | P | 27/41 |
+| [609](texts/609/ru.txt) · [EN](texts/609/en.txt) · [digits](texts/609/cipher.txt) | 6 July | 669, 6250 | 094 · 21 | Risk that the owners of three ships could obtain their seizure. | C | 46/56 |
+| [619](texts/619/ru.txt) · [EN](texts/619/en.txt) · [digits](texts/619/cipher.txt) | 8 July | 11213 | 091 · 22 | Peters’s absence holds matters up; a visa issued through Radek to a Vneshtorg employee, and a request for sanction. | P | 22/36 |
+| [621](texts/621/ru.txt) · [EN](texts/621/en.txt) · [digits](texts/621/cipher.txt) | 9 July | 11197 | 007 · 30 | For Peters from Neiman: everything depends on his early return to Germany. | C | 26/28 |
+| [628](texts/628/ru.txt) · [EN](texts/628/en.txt) · [digits](texts/628/cipher.txt) | 11 July | 669, 9027 | 030 · 28 | Skirmunt’s reported views on the Little Entente and a Baltic union. | C | 77/93 |
+| [630](texts/630/ru.txt) · [EN](texts/630/en.txt) · [digits](texts/630/cipher.txt) | 11 July | 669, 9011 | 005 · 30 | Proposed reciprocal undertakings by Poland and Czechoslovakia. | C | 81/107 |
+| [627](texts/627/ru.txt) · [EN](texts/627/en.txt) · [digits](texts/627/cipher.txt) | 12 July | 669, 9024, 6334 | 049a / 045 · 25 | Poland seeks French consent to reduce its army for financial reasons. | C | 53/69 |
+| [632](texts/632/ru.txt) · [EN](texts/632/en.txt) · [digits](texts/632/cipher.txt) | 12 July | 669 | 032 · 28 | Piłsudski’s views on Skirmunt’s policy and elections. | C | 82/101 |
+| [638](texts/638/ru.txt) · [EN](texts/638/en.txt) · [digits](texts/638/cipher.txt) | 12 July | 669, 9005 | 051 · 23 | The risk of seizure of the Transbalt and a report from the German Admiralty. | C | 61/71 |
+| [645](texts/645/ru.txt) · [EN](texts/645/en.txt) · [digits](texts/645/cipher.txt) | 14 July | 669, 9035 | 005 · 30 | The Belweder’s reported assessment of a Soviet note, continued in 646 and 647. | C | 73/84 |
+| [646](texts/646/ru.txt) · [EN](texts/646/en.txt) · [digits](texts/646/cipher.txt) | 14 July | 669, 9036 | 084 · 24 | A foreign ministry assessment of support for Poland. Continues 645. | C | 82/93 |
+| [647](texts/647/ru.txt) · [EN](texts/647/en.txt) · [digits](texts/647/cipher.txt) | 14 July | 669, 9037 | 047 · 28 | Continuation of 646 on the Red Army and the Little Entente. | C | 90/98 |
+| [649a](texts/649a/ru.txt) · [EN](texts/649a/en.txt) · [digits](texts/649a/cipher.txt) | 14 July | 669, 6333 | 048b · 28 | Turkey, the French mission in Poland and the Little Entente. | C | 60/71 |
+| [650](texts/650/ru.txt) · [EN](texts/650/en.txt) · [digits](texts/650/cipher.txt) | 14 July | 669, 9028 | 031 · 27 | A request for the credit limit on coal and food orders. | C | 42/51 |
+| [653](texts/653/ru.txt) · [EN](texts/653/en.txt) · [digits](texts/653/cipher.txt) | 15 July | 6331 | 048 · 28 | A warning that the border might close to Polish goods. | C | 56/70 |
+| [654](texts/654/ru.txt) · [EN](texts/654/en.txt) · [digits](texts/654/cipher.txt) | 15 July | 669, 6332 | 054 · 22 | Instructions on a bank guarantee and the authority to settle binding terms. | C | 70/81 |
+| [661](texts/661/ru.txt) · [EN](texts/661/en.txt) · [digits](texts/661/cipher.txt) | 18 July | 6326 | 050 · 30 | Swing’s report of a group seeking talks with Lenin, continued in 662. | P | 39/100 |
+| [662](texts/662/ru.txt) · [EN](texts/662/en.txt) · [digits](texts/662/cipher.txt) | 18 July | 6329 | 050 · 30 | Proposed American visitors, a press representative and a request for an urgent answer. | C | 86/108 |
+| [667](texts/667/ru.txt) · [EN](texts/667/en.txt) · [digits](texts/667/cipher.txt) | 18 July | 6327 | 091 · 22 | A proposed visit, a Riga correspondent and a delay over visas. | P | 38/80 |
+| [668](texts/668/ru.txt) · [EN](texts/668/en.txt) · [digits](texts/668/cipher.txt) | 19 July | 6224 | 008 · 26 | Individual photo certificates for people travelling to Russia. | C | 41/54 |
+| [671](texts/671/ru.txt) · [EN](texts/671/en.txt) · [digits](texts/671/cipher.txt) | 19 July | 669 | 017 · 27 | Information on the companies involved in a supply proposal. | C | 94/101 |
+| [672](texts/672/ru.txt) · [EN](texts/672/en.txt) · [digits](texts/672/cipher.txt) | 19 July | 669 | 005 · 30 | A damaged list of proposed supplies following no. 671. | P | 44/106 |
+| [675](texts/675/ru.txt) · [EN](texts/675/en.txt) · [digits](texts/675/cipher.txt) | 20 July | 669 | 065 · 21 | Waldman’s suitability for work in Persia and a shipment to Stettin. | P | 91/104 |
+| [676](texts/676/ru.txt) · [EN](texts/676/en.txt) · [digits](texts/676/cipher.txt) | 20 July | 11202 | 007 · 30 | Mikhalsky reports the French view that the Soviet government will not overcome the food crisis. | C | 60/70 |
+| [678](texts/678/ru.txt) · [EN](texts/678/en.txt) · [digits](texts/678/cipher.txt) | 20 July | 6223 | 084 · 24 | A possible revision of the Treaty of Riga and its implications for French policy. | C | 59/73 |
+| [680](texts/680/ru.txt) · [EN](texts/680/en.txt) · [digits](texts/680/cipher.txt) | 20 July | 669 | 055 · 23 | A request for Petrograd warehouses for 20,000 tonnes a month. | C | 69/77 |
+| [684](texts/684/ru.txt) · [EN](texts/684/en.txt) · [digits](texts/684/cipher.txt) | 21 July | 669 | 048 · 28 | German famine relief, the Red Cross and Gorky’s appeal. | P | 47/67 |
+| [686](texts/686/ru.txt) · [EN](texts/686/en.txt) · [digits](texts/686/cipher.txt) | 21 July | 669 | 005 · 30 | An attributed report about Vilna and the precedent of Żeligowski. | C | 75/95 |
+| [689](texts/689/ru.txt) · [EN](texts/689/en.txt) · [digits](texts/689/cipher.txt) | 21 July | 6336 | 068 · 25 | German coal prices and the Entente export levy. | C | 74/111 |
+| [366](texts/366/ru.txt) · [EN](texts/366/en.txt) · [digits](texts/366/cipher.txt) | 22 July | 669 | 096 · 21 | Funds for the mission and a request to acknowledge three cipher keys. | P | 41/61 |
+| [369](texts/369/ru.txt) · [EN](texts/369/en.txt) · [digits](texts/369/cipher.txt) | 23 July | 669 | 090 · 22 | Conditions for a purchase and a complaint about undelivered letters. | C | 50/71 |
+| [387](texts/387/ru.txt) · [EN](texts/387/en.txt) · [digits](texts/387/cipher.txt) | 28 July | 669 | 051 · 23 | Negotiations with representatives of Petliura. Moscow asks for a repeat and warns against four numbered SWET passwords. | C | 62/72 |
+| [724](texts/724/ru.txt) · [EN](texts/724/en.txt) · [digits](texts/724/cipher.txt) | 2 August | 669, 9184 | 038 · 30 | Visa delays and problems when spouses have different surnames. | C | 109/115 |
+| [726](texts/726/ru.txt) · [EN](texts/726/en.txt) · [digits](texts/726/cipher.txt) | 2 August | 669, 9186 | 040 · 30 | A Polish bulletin on Briand and neutralization of Upper Silesia. | C | 92/98 |
+| [727](texts/727/ru.txt) · [EN](texts/727/en.txt) · [digits](texts/727/cipher.txt) | 2 August | 669 | 018 · 30 | A damaged continuation on French policy, followed by no. 728. | P | 29/60 |
+| [728](texts/728/ru.txt) · [EN](texts/728/en.txt) · [digits](texts/728/cipher.txt) | 2 August | 669, 9188 | 018 · 30 | Upper Silesian neutrality and the cost of the French mission. | C | 63/76 |
+| [744](texts/744/ru.txt) · [EN](texts/744/en.txt) · [digits](texts/744/cipher.txt) | 4 August | 669 | 060 · 24 | Visa requests for two German press specialists. | C | 58/64 |
+| [745](texts/745/ru.txt) · [EN](texts/745/en.txt) · [digits](texts/745/cipher.txt) | 4 August | 669 | 050 · 30 | The Helsingfors conference and Finnish attitudes to Polish policy. | C | 92/111 |
+
+Catalogue 9024 calls 627 “62 K”. Part 3 pp. 40 and 50 preserve the first transmission. The Wiederholung on part 2 p. 11, catalogue 6334, has its own opening and order. The two catalogue records represent one message.
+* Catalogue 6669 says 536. The heading on part 5 p. 47 reads **538**, dated 17 June. The outer signature is Lutowinoff. The encrypted close reads Бродовский.
+* For 306 the catalogue’s shelfmark ends on p. 42. Its folio note locates the end on p. 44. For 554 the later copy on pp. 97–98 has a different count. For 654 the Polish date and heading settle the damaged American serial.
+* The heading for 645 is missing on M316-043-1203. CAW 660/3 p. 9 supplies the number and date. Both begin 80042 28106 75507. On 660/2 p. 73 the heading for catalogue 9184 gives 724 and the first twelve groups agree with the US copy. On p. 76 the heading for 9186 gives 726 with a possible correction to 722. Eleven of twelve groups agree, with 28469 against 28460. The earlier catalogue serials are doubtful. For 9188 the opening of 728 agrees on p. 78. The repeat of 130 on 663/2 p. 64 matches eleven of twelve groups for 9225.
+* The two 278s differ in date, direction and text. The June one has file label 278M. The 27 April sheet is dated by the sheet alone. The heavy ink on M316-041-0874 leaves 240 uncertain. Records 362 and 686 have Polish parallels without a separate individual catalogue attribution. The possible further copy of 308 on 660/4 p. 83 remains uncertain.
+* The material between ⟨ ⟩ abbreviates clear routing, dates and signatures where included. An arrow gives the recorded direction. Service matter is outside the cipher reading. Encrypted instructions may address someone else. In 606, France is a surname in the message for Litvinov. The Greek approach in 538 mentions Френс. Identifying either as Senator Joseph I. France is a historical inference.
+
+## How to read the files
+
+Each message has a transcription, literal output, pair ledger, word division, Russian reading and English translation. See the [table](key.tsv) and the [orders, fill lengths and scan links](wires.json). Body group 1 follows the opening group. The periodic service counters are outside the groups. The five-digit fields are rewrapped. A question mark masks an uncertain digit, a short field is masked in full and a dash in the clipped 627 copy stands for a missing field.
+
+1. Set aside the opening group. In 654 keep the first occurrence of the doubled two-group run. In 538 skip the crossed field and separate the joined pair of fields.
+2. Apply the field edits in the order file from right to left, retaining the listed sequence at ties. **Edit numbers include the opener as field 1.** D omits, R replaces and I inserts after a field. A plus gives a count. An insertion without supplied digits is masked. D and R of split fields do not imply a second transmission. In the pair files an unchanged address is body group and digit. R and I mark the edit, inserted field offset and digit. For 538 both halves use the original joined address.
+3. Remove digit three of each of the first ten body groups and the two groups immediately before the last. Keep the last group. At each recorded shift p/d skip d digits after p stripped digits, or insert −d unknown digits if d is negative. Apply from right to left. For a secondary copy the alternative alignment operates on chunks, with M for keep, D for drop and I for masked insertion. Finally strip the recorded fill.
+4. Number columns from zero. Write the transmitted digits down the columns in the recorded order, filling a grid whose last row is short on the right. Then read across. Pair the digits from the left. Both source addresses for each pair appear in `pairs.tsv`.
+5. Apply the frozen table. Its 96 letter and digraph values, quotation mark and stop leave **00 and 61 open**. Any pair with a masked digit gives one question mark. The last column of the table gives training frequency, including training texts outside this edition.
+
+The mechanical output retains every wrong-looking word. For [627](texts/627/collation.tsv) the separate [collated output](texts/627/collated.txt) takes whole attested pairs from A, the [two](texts/627/40.txt) [copies](texts/627/50.txt) and [repeat B](texts/627/B.txt). The [other decryptions](texts/627/copies.tsv) include the full retransmission. The replay checks the source for each choice. The collation came after the test.
+
+In the division, `source=word` gives [word], `source~word` gives [?word] and a bare tilde after the source gives […]. Each bare gap marks at least one word, extent unknown. Adjacent gaps estimate the minimum number of words recognizable from the broken syntax and spacing. In particular the last gaps in 604 and 684 stand for 85 and 201 pairs in a different alphabet. They count as one each, so the overall share can be too high. Empty source spans are editorial insertions and count as holes. Stops supplied as [.] and the possible colon [?:] are punctuation. Word division, capitalization, quotation marks, hyphenation, punctuation and и/й, е/ё/э are editorial. The Russian retains telegram formulas such as зпт, нр, абзац, прод след, минодел and францпра. These count as spelled words, as do individual number names. English renders their sense, expands numbers and uses punctuation. Brackets in the English can cover a phrase. They follow the uncertainty of the Russian. Names in a literal transcription need not identify the person correctly.
+
+## Recovery and checks
+
+**Key recovered from ciphertext-only.** Direct substitution trials failed. Two transmissions of 627 have different digits but nearly the same length. Aligning the columns without a language model gave widths 25 and 26. After inversion 620 of 647 comparable digits agree. There are 27 substitutions, 10 gaps and 17 comparisons involving an unknown digit. The minimum digit edit distance is 37. Keeping pairs intact during alignment costs 38. A separate refit with the same cut choices on ten random pairs and six unrelated pairs reached at most 44.1% agreement. The Polish copies on pp. 40 and 50 use the 25-column order.
+
+Repetitions and pair statistics on 374 and 638 gave a shared 23-column order. The disjoint pair 305 and 387 recovered the same order. In 387 a sequence of seventeen pairs recurs 200 digits later, crossing the columns differently. After testing alphabets and common digraphs, the internal guesses ПРОД СЛЕД, ЗПТ, ТРИ, ОДИН, ЧЕТЫРЕ and ТЫСЯЧ helped recover a mixed table. No matching plaintext supplied these guesses.
+
+### Substitution reserve
+
+The key, split, parser, scoring rule and control code were fixed locally before the evaluation. No public freeze was registered. The frozen SHA-256 of the table is `7d0a1868a08539f8b746fefc1df974ae98434e368f90f1a91cf604d671d90423`. Neither open cell changed. The entire bodies of 638 and 305 and pairs 166–235 of 627 A were withheld from substitution fitting. All corresponding copies were excluded, including the repeat. The earlier transposition work had already used these messages.
+
+| Reserve | Known pairs | Four-letter windows | Mean log score | Windows after exclusions | Score after exclusions |
+|---|---:|---:|---:|---:|---:|
+| 627 A, 166–235 | 70/70 | 92 | -2.178685 | 24 | -1.917642 |
+| 638 | 274/276 | 378 | -2.364657 | 185 | -2.658225 |
+| 305 | 430/437 | 499 | -2.432637 | 198 | -2.241027 |
+
+For example, in 627 the unamended reserve includes количеством, кавалерии, сеичас, настаивает, том, франция, разрешила, польше and ввиду. These nine also pass a narrower [support check](texts/627/support.tsv) excluding short words, editorial labels, any group with a masked digit, words using a second copy and pairs seen fewer than twice in training. Its 35 words across 627 are a subset of the 53 literal words in the reading count.
+
+No draw tied or exceeded the result in **1,999 trials of each control on each passage**, both before and after exclusions. One comparison shuffles within blocks of at most 100 pairs, preserving both digit positions modulo five, output length, immediate repeats, endpoints, gaps and punctuation. The other redistributes occupied alphabetic assignments within length. The second mask removes pairs covered by a three-pair sequence seen in training. The results concern the table. They do not test every contested word.
+
+The [test](heldout.py) reconstructs the scores from the [saved exclusion masks](novel.json), published bodies and aggregate letter counts from *Dokumenty vneshnei politiki SSSR* [II](https://dvp.sssr.su/II.pdf), [III](https://dvp.sssr.su/III.pdf) and [V](https://dvp.sssr.su/V.pdf). The masks index the reserved pairs, with 1 for keep. The compressed counts are consecutive histograms for lengths one through four, unsigned 32-bit little-endian, in the letter order given in the test. The training reference folds ё, й and ъ to е, и and ь and removes nonletters. Mask construction and the chronology cannot be proved from the scores alone.
+
+### New routes and transfer
+
+The search with the table fixed succeeded for 646. The first search on 606 failed to produce Russian. A wider retry with the same effort on shuffled groups succeeded. Before inspecting 647 the reference to 646, continued subject and unfinished ending were predicted. The text starts Прод. номера шесть четыре шесть and ends продолжение следует. Each final search beat all 19 matching searches on shuffled traffic. These were searches for orders, unlike the substitution reserve.
+
+The 22-column order of 554 also fits 654 after removing the marked echo. The 30-column order of 306 and the unnumbered April sheet fits 662. The order for 606 is different despite the same width. A fixed bank of 15 orders with compatible fills of zero to four digits was tried on 44 Polish records, excluding the repeat of 627. The orders from 646, the April sheet and 647 transferred to 678, 662 and 538 respectively. All three exceeded all 199 shuffled maxima over the full search. Only 678 and 662 read continuously on that first pass. **538 required a subsequent correction of field boundaries.** No column order or letter was refitted.
+
+### The decimal indicators
+
+[Ten rows](decimal.txt), numbered 0–9, assign each two-digit group to a decimal digit. Read any indicator quintet as two such pairs followed by a literal digit. The ten early digits usually give an order number and the number of payload digits. The late groups often reverse them. In [the ledger](indicators.tsv) a and c are the first and second early labels, e and b the first and second late labels. Choose the first complete 0xx in a, b, e order. Take c for length if even and in 40–998, otherwise try b if e equals the chosen code, else e. Suffixes like 048b mark different permutations with the same number. The digits name a family and cannot resolve every permutation.
+
+Of 123 witnesses in this edition, 115 agree with the selected order family and 113 with the final length. These figures include copies and orders chosen with the indicators in view. In 346 and 546 both fields give 008 and 046 respectively, yet 018 and 045 read the texts. The Polish 411 gives 094 against 095 at both ends of the American copy. The remaining discrepancies affect 264, 308, 645 and the Polish receptions of 609 and 382. On the locked transcription of 264 both indicators give only ?33. A later scan check is given below. The ending digits of 177 are even but its first digit looks like 9, hence 94602. In 147 and 240 the opener is masked. A single opening digit cannot prove the table.
+
+### Whole-message reserve
+
+The order bank, indicator procedure and search limits were fixed locally before scoring [sixteen whole messages](reserve.json). Earlier work had examined the structure and indicators. The heading and opening catalogue anchor for 728 had been seen. The reserve tests the later procedure only. Neither local seal has a public registry timestamp.
+
+The [predictions](predict.tsv) precede the searches in the contributor’s record. For observed length subtract the longest compatible terminal zero fill from zero through four, falling back to parity. The [permutation test](length.tsv) allows any of b, c or e, moving the three together across messages. Nine of twelve SWET lengths match, with no tie in 9,999 permutations and a maximum of six. None of four ANCHAR lengths matches. The SWET misses are 371 (196 predicted against 104 observed), 419 (582 against 554) and 728 (700 against 704).
+
+Only three SWET messages have an exact unsuffixed [bank order](pool.tsv) and a predicted length leaving zero through four fill digits. Each direct comparison uses 999 shuffles preserving endpoints, adjacent doubles, masks and chunk sizes.
+
+| Message | Order | Length | Fill | Score | Controls at least as high |
+|---|---|---:|---:|---:|---:|
+| 421 | 065 | 272 | 3 | 1.317663 | 0 |
+| 680 | 055 | 666 | 4 | 1.073176 | 0 |
+| 347 | 053 | 306 | 4 | −1.986282 | 714 |
+
+Only 421 and 680 give connected Russian directly. The [bank search](held-bank.tsv) also tested compatible fills and one possible missing or surplus stretch. It opened 728 after omitting five digits after position 485. A separate [search over widths 14–32](held.tsv) opened 369 and 671. Each width search used the same budget on 19 controls. A good rank on 422 failed to give Russian. The [later 031 order](later031.txt) from a transmission numbered 601 on film and 605 in Poland gives [a separate result](transfer.tsv) on the already examined 604. Its mean of 0.473889 beats all 999 fixed-order shuffles. The Russian explicitly forwards 605 before announcing a change to German.
+
+The score per pair combines digit frequencies, [adjacent pair counts](contacts.tsv) in the substitution training material and the gain in Russian letter probability after the two preceding pairs. The [test](indicators.py) recomputes all predictions, direct controls, the later 031 controls, observed primary scores and the 320 saved width-search outcomes. For the bank and gap searches it checks observed winners and ranks against [saved maxima](held-max.tsv). It does not rerun the optimizer. The rank in each wire’s test record is conditional on the selected transcript and search. Many comparisons were made. A high score alone cannot establish a reading.
+
+### Senator France and his secretary, 16 June
+
+[528](texts/528/en.txt) asks Litvinov for his view on a proposed visit in support of renewed trade and friendly relations. The names Иосиф Френс and Ватсоном are literal. [Krasin’s earlier telegram](PRIOR_ART.md#senator-france) supports the identification. The closing request for other travellers is less secure.
+
+The indicators give 003 and 043, with 764 digits twice. An initial 28-column order was fitted to 528. A French dispatch, 475 in the separate SWET Latin table, suggested exchanging column labels 17 and 23, then 1 and 0. This second revision is **003r**. A third exchange, 25 and 24, improves the French statistic but damages the Russian. Both texts informed the choice. The Russian substitution table is unchanged.
+
+[Repeat the comparison](check528.py) on the stripped stream with one five-digit omission starting at each offset from 40 to 755 by fives, then one terminal fill digit removed. The best score per pair at the four stages was −0.043921, 0.594990, 1.099854 and 0.732966. The last three prefer D101. None of 499 shuffles reached 1.099854 when each was offered the same four orders and all drops. The best shuffled maximum was −1.411557. The controls preserve field lengths, mask positions, ends and adjacent repeats. They condition on the four selected orders and cannot test the earlier search or establish a blind prediction.
+
+### The report on Poland, 30 May
+
+[No. 458](texts/458/en.txt) continues No. 457. Lutovinov doubts reports of war in Poland, warns Chicherin against relying on German sources and says that the views of France and England have drawn closer. The dispatch is dated 30 May. The sheet is dated 24 June. The next part on [frame 1267](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1267.jpg) refers back to 458.
+
+On the [lower telegram](https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-042/M316-042-1268.jpg), six counters 00025 through 00150 occur at physical positions 26, 52, 78, 104, 130 and 156. The 172 fields left include the opener. With this numbering the blind scan copy agreed with the OCR at 170 fields. It had 20632 at g17 with 20532 as an alternative. The edition takes 20532 (четыре) and the scan’s 10514 at g143 (pair 372 gives а). At g117 and g156 the raised 3 and 5 yield 39457 and 97455. They give н at pair 382 and ф at 380. The [baseline readings](alternatives.tsv) 29457 and 97450 would give **сяравоции** in place of **франции**. The choice of which line to apply the raised digits to takes the reading into account.
+
+The 94-word estimate follows the division of the damaged stretches **сгрманиеи** and **авантюристскихинтригани**. Each costs one hole of uncertain extent. An underscore joins the words of a tentative expansion inside one bracket. Counting each proposed word separately would give 84/96. The literal count includes the spelled telegram abbreviations and Пуанкаре. The translation of the broken first sentence is tentative.
+
+The [local screen](texts/458/reserve.json) held back fields 115–172 on the earlier OCR. With reserved digits masked, the first 114 fields selected the same 25-column order 097 as 378, with one digit of fill. The unused indicators 1908745824 and 7989415127 both give 097 and 834 digits. The original held score includes 167 mixed pairs and 56 wholly held pairs. No refit in 9,999 or a further 19,999 reached it. Only **на** and **не** were wholly held words in the earlier test. This was a local test on previously studied material. The scan corrections followed selection.
+
+[Check 458](check458.py) scores only the 56 pairs with both digits held. The preceding two letters supply context even when they came from the first part. On the corrected tape the score is 1.6234 per held pair. None of 5,000 shuffles reached it (maximum 0.5797). Only reserved groups of like parity move, preserving endpoints and immediate repeats. The model uses the first 650,000 characters of [DVP III](https://dvp.sssr.su/III.pdf) with 0.3 added to each trigram count. It scores log probability relative to uniform, with a 1.5 penalty and context break at a missing letter value. The separate mean in wires.json uses the usual whole-wire pair model on the same route and shuffles.
+
+### Whole-body validation
+
+The whole-body check scores 32,217 alphabetic pairs out of 34,637 primary pairs. With 115 message boundaries, the validator sees 34,752 slots. Its 92.7% coverage is a pair count. The profile’s 76.4% is the smaller share of literal words in the 108 counted messages. The mean is -2.545 against a best of -4.591 across 200 random keys and -4.113 across six shuffled refits. This tests the shared substitution conditional on the supplied routes. The [Russian adapter](ru_validate.py) uses the Karmen approach with the Stomoniakov Wikipedia sample and raises the shared scorer’s 5,000-token limit. Unread signs, stops, quotes and boundaries break windows.
+
+## Transcription doubts
+
+- 458 (M316-042-1268, lower telegram) - read: 20532 at g17 despite a possible 20632, 23641 on line 4, 39457 at g117, 10514 at g143, 97455 at g156 and 23819 at g166. Checked: image, decode, transcription. Count the opener. The third digit at g143 is 5, misread as 6 in OCR. At g166 the I is over an 8. The raised 3 and 5 are taken with the line below. The alternatives and their effects are recorded above.
+Group numbers are one-based after the opener. All early masks remain in the scoring copies. Later observations below explain the brackets.
+
+- 464?3, 569?0 and variants (638) - read: 46403 and 56960 in both copies; checked: image, decode, transcription. CAW p. 40 has 21126 and 08366 for American 91126 and 08266, supporting восем and совершенно. Pair 36 is damaged, but the name Ломан recurs. Neither copy resolves сзалое.
+- Overstrikes and 00 (305) - read: 12730, 39110, 62475 and 70825 probable at g103, 88, 81 and 99; checked: image, decode. The blobs in 03?87 and 8?809 remain. Literal 00 in но?р is visible. The punctuation between 39390 and 01010 separates two groups.
+- Caret and short groups (627) - read: insert 12265 after 34462 and keep the correction 81418; checked: image, decode, transcription. Mask 081??, short 6225 and ?9130. Both Polish copies support 06225. In B the short 0349 lines up with 30349. The B and A group losses are different.
+- 9?08?, ?7789 and ?8028 (646) - read: 96086, 37789 and 68028; checked: image, decode, transcription. CAW part 2 p. 9 also supports 45991 in place of 05991. The American 678111 at g145 is reduced to 67811. Several spelling and group errors remain.
+- 1?011 and 41216 (647) - read: 18011 and retain 41216; checked: image, decode. The first supports девять. Changing the second to 41260 would improve two words but is conjectural.
+- Short 5233 (606) - read: masked g130, probably 55233; checked: image, decode, transcription. Five separate pairs suggest 55, 35, 82, 93 and 23. Four printed digits survive in order. Gaps at g63, 66, 103, 131 and 170 remain marked. The Polish 36058 supports Литвинова.
+- 356?4, ?0020 and ?3028 (678) - read: leave the uncertain figures open; checked: image, decode, transcription. The weak impression and interference with adjacent strokes prevent a secure single reading.
+- Eight doubtful figures (662) - read: retain masks at g10, 61, 98, 102, 112, 152, 156 and 181; checked: image, decode, transcription. The image supports 71061 where the catalogue says 71063. The last portion of the press report is corrupt.
+- Crossed group and ten figures (538) - read: omit the cancellation between 11333 and 16130 and split 1929035730; checked: image, decode, transcription. Counters support both changes. Gaps remain at g17, 21, 45, 82 and 90.
+- 82?79, 89?62, 9601? and 693?0 (387) - read: 82579, 89862, 96013 and 69380; checked: image, decode. Join the split 313 32. The reference at the start is uncertain.
+- 9?187, 3022?, 0?291 and 754?3 (374) - read: unresolved overstrikes; checked: image, decode. Context supports some of the Silesian passage but the river name needs repair.
+- 1001 and 34142 82613 (654) - read: mask the short field and drop the second occurrence of the doubled run; checked: image, decode, transcription. Both receptions have the echo. The leading serial, g16, 22 and 62 are overtyped in the American copy.
+- 2?202 and 7233? (306) - read: keep both masks; checked: image, decode. The first is darkly overtyped. The last digit of the other may be 4. The proposed envoy’s name is unreliable even outside these positions.
+- 9?902, 745?5, 158?? and ?9981 (554) - read: keep the masks, with 94 clearly typed above g150; checked: image, decode. This gives 90 and 46 at pairs 404 and 415, supporting the stop and один. The internal date remains doubtful.
+- Dots and 3500 (0253) - read: two provisional fields beginning with 21 and one masked short field; checked: image, decode. V and N separate adjacent groups. Overstrikes at g11, 67, 137 and 157 and discrepancies in the counters leave the reconstruction uncertain.
+
+The following checks use edit numbers including the opener. The raw files preserve masks even where an enlarged scan helps. Every masked pair is visible with both addresses in the corresponding pair ledger. These checks cover selected doubts. Many other masks from optical recognition remain unchecked at native size.
+
+- 285 and 689 (660/1 p. 51 and 660/2 p. 13) - read: one missing field before the 25 counter and a split 073 06 in 285, a cancellation and split 5652 0 and 2359 0 in 689; checked: image, decode.
+- 661 and 667 (660/2 pp. 5–6) - read: only twelve fields between the 75 and 100 counters in 661. The missing thirteen are placed after field 76 by a search over 74–87 with text in view. The exact position is conjectural. Joined 83700 98038, two cancellations and the 17327 27005 division in 667 were checked together; checked: image, decode.
+- 645 (660/3 p. 9) - read: 73107 and 55027 from the Polish copy. Its 31142 corresponds to ?1142 in the replay; checked: image, decode, transcription.
+- 327 and 534 (660/4 p. 66 and 660/5 p. 52) - read: 44390, 00529 and 43480 give Передайте and среду in 327. In 534 the opener reads 28604. The readings 07183, 46218 and 52224 give пытается, препятствовать and с. Field 32 appears as just 1443; checked: image, decode. See the [separate replay](alternatives.tsv).
+- 354 (660/4 p. 123) - read: repeated 57857, then 74260 00104 00040 91373 near the counter. The scored alignment drops fields 37 and 51, hence 00104. The alternative drops 37 and 52, hence 00040. The latter gives и, ет and б at pairs 159, 170 and 181 and improves the words следует and Бриан; checked: image, decode. At native width 2637, both fields appear at y ≈ 3200. No parallel resolves their role.
+- 181 and 269 (catalogue 6221 and 6461) - read: fragments only. Respectively 65/162 and 78/259 pairs are unresolved, including a fitted gap of 60 digits in each. The translations are tentative. In 661 (6326) the figure is 70/448; checked: image, decode. In 181 the mark between 82073 and 33319 is a parenthetical interruption (660/1 p. 59, y ≈ 810). On 660/4 p. 12 the end of 269 appears to give [65796], which repeats 086. Neither page supplies the missing text.
+- 264 (6460) - read: order 033 at width 29 is sensitive to the starting permutation. A fresh search beat all 19 matched controls but missed the best order. Simons and von Simson occur separately; checked: image, decode. CAW 660/4 p. 10 dates the telegram 19 April. Keep 47?55. On p. 11 at y ≈ 3180 the late group looks like [65403], yielding 033 even without a secure early reading. The preceding [54998] would give 788 instead of the early 738. These rereadings do not change the original prediction ledger.
+- 528 (M316-043-0437, y ≈ 3520) - read: after 00100 the sheet has 4740[overstrike] 47407. The first field, filed as 47405, is g100 or D101 with the opener counted. Retain the second. The joined 57018511 is split as 57018 ??511 to restore the count at 125. The split remains conjectural. The outer signature is LUTOVINOV. The inner one is unread. Checked: image, decode.
+- 684 (M316-044-0191) - read: 260?? and 70?44, three groups masked after 45562 and another gap fitted after field 22. The last 201 pairs are masked here. For 604 the switch follows pair 405; checked: image, decode.
+
+## Remaining gaps
+
+- 458 - blocker: illegible. The damaged passage before Poincaré and the reading of Panafieu lack a second reception. No parallel settles the exact wording of the demobilization report.
+- 638, 305, 627 and 387, damaged words and references - blocker: illegible; Overstrikes and conflicting receptions remain. The four pairs in сзалое are visible, but the intended word is lost. No clear twin fixes the last repairs.
+- 646, 647 and 606, military estimates and the vessel report - blocker: illegible; A short group, typed alterations and conflicting digits interrupt the text. A clean sent copy would settle the remaining readings.
+- 678, 662 and 538, the Riga proposal, the press reference and the Greek approach - blocker: illegible; These Polish impressions have damaged figures and no matching full M316 witness in the comparison. The end of the newspaper passage is especially uncertain.
+- 374, 654, 306 and 554, Silesia, addressees, appointments and dates - blocker: illegible; Ink fills some figures. Even complete groups give damaged names. The related copies and editions have not supplied a reliable clear text.
+- Frame 0253, reference number and report on German politics - blocker: illegible; The typed dots and four-digit field do not preserve enough figures to fix the words or their exact extent.
+- 00, 61 and the derivation of the column orders - blocker: no-key-material; No matching period table or list of passwords was located. Context suggests a colon for 61. Neither that sign nor 00 is assigned.
+- Missing groups and doubtful divisions in the additional dispatches - blocker: illegible; Incomplete fields and divergent receptions leave the bracketed words uncertain. In 181 and 269 too little continuous text survives for a secure sentence reading. The 13 lost groups in 661 cannot be positioned uniquely.
+- Ends of 604 and 684 - blocker: no-key-material; The Russian table stops before the final 85 and 201 pairs. A separate Latin table (swet1921_latin) gives partial German readings of these passages. They remain masked in this Russian replay.
+- 528, firms and inner signature - blocker: illegible; No parallel resolves the joined field or verifies the last names and signature.
+- 354, the disputed field following 74260 - blocker: illegible; The image shows two adjacent possible counters. The alternative omission improves three pairs, but no second reception settles the choice.
+- 619, the segment after здесь and the surname - blocker: illegible; The pairs read де?ра и не and копиль do not give words, and the visa holder’s surname (вытьяне…) is unresolved, as is ?занова after мужа. Six words were restored after the measurement. There is no second reception and no second transcription pass.
+- 676, overstrikes in groups 16, 18, 58, 87 and 95 - blocker: illegible; The typed copy has overstruck figures that leave two possible digits each. The key chooses the digit that gives sense in продовольственного, дословно, России, странах and Россией, which the image alone does not confirm. бюль, Польминодел and поелму remain doubtful.
+- 322, restored words - blocker: illegible; Fourteen words were restored after the measurement, and the segment очин after три два is unresolved. The replay counts 18 holes in 90 words. FICHE-LECTURE.md counts 17 because it gives номер (word 79) as sure, although the table prints немер. The replay count stands. Only one transcription pass exists.
+- 11199 (No. 193) - blocker: no-key-material; The indicator 071 is not in the order bank, and an order search over widths 12 to 40 found no order that stands out. It was not measured and is not read.
+
+## Escalation
+
+- [x] siblings — searched the 660 series for successive groups, compared other receptions and separated the repeat from the first transmission.
+- [x] clear-pages — checked neighbouring intercepts, the solved books and the translation volumes. No corresponding gloss or clear copy emerged.
+- [x] known-keys — compared the CAW tables and examined the different systems under catalogue 669.
+- [x] print — checked dated editions, phrases and catalogue references. [Earlier work and outstanding archives](PRIOR_ART.md).
+- [x] key-rebuild — tested the table across dates and both directions. The initial contexts for 61 suggest punctuation only. No stable values for 00 or 61 were adopted.
+- [x] retry — applied the same table to the extra copies and reviewed short fields, overstrikes and alternatives. All supplied words still count against the reading.
+
+- [x] other-alphabet — tested the tail of 684 against a German phrase about forming a committee, without a reliable match. The later Latin reading uses different substitutions on the same transpositions.
+
+## Reproduction and credit
+
+For check458.py extract DVP III with `pdftotext -layout` to DIRECTORY/III.txt. From the repository root, with Python and NumPy, run
+
+```
+python targets/swet1921/replay.py
+python docs/_replay.py swet1921 --check
+python targets/swet1921/heldout.py
+python targets/swet1921/indicators.py
+python targets/swet1921/check528.py
+python targets/swet1921/check458.py DIRECTORY/III.txt
+python targets/swet1921/ru_validate.py
+```
+
+The first script verifies the raw pairs, the source of every divided word, the generated Russian texts, counts and file hashes. The generic comparer drops Cyrillic, so the adapter uses a reversible two-character code per letter and masks the source span of each editorial repair. It groups some holes together and separates open codes. The profile counts the divided words directly. Checksums verify the translation files, not the English interpretation.
+
+Credit Craig Vander Galien for this reading. Daniel Bourdeau and the Cyphersolver catalogue and sweep contributors identified the material. Thanks to CAW-WBH, the Internet Archive and NARA for the sources, and to tttzqw / Gemini 4 Carbon and Wikipedia contributors for the Russian reference sample. The initial word boundaries also used wordfreq 3.1.1 and the diplomatic volumes. They were edited after decipherment.
+
+AI disclosure. OpenAI Codex recovered the orders and table, transcribed and edited the messages and prepared the translations. Google Gemini independently re-decoded the material and reviewed the evidence. All model reviews were internal.
+
+Human review: Craig Vander Galien reviewed this reading. This statement applies to the earlier edition. The additional reading of 458 has had internal model review.

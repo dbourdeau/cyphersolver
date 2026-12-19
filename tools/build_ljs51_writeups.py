@@ -22,7 +22,7 @@ import _methods as methods
 
 EXISTING = {"48r.8": "ljs51f48r", "106v.6": "qaysarani1350",
             "63v.trees": "ljs51-tree-script"}
-PARTIAL_KEY = {"88v.10"}
+PARTIAL_KEY = set()   # 88v.10 moved to EXTERNAL on 13 Dec 2026 (issue #2070)
 UNALIGNED_PLAINTEXT = {"98v.10"}
 # A proposed reading that is not adopted: the outcome stays "not solved", and the HTML fragment in
 # targets/ljs51corpus/writeups/<id>.html (reading_<id>.md has the full account) goes in the Reading section.
@@ -30,7 +30,7 @@ PROPOSED = {"98v.10"}
 # Read in part from a later reader's red letters over the signs, with no written copy (reading_<id>.md and an
 # HTML fragment in targets/ljs51corpus/writeups/<id>.html, placed in the Reading section): id -> (signs read, signs)
 PARTIAL_READ = {"1r.2": (40, 76)}
-LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026"}   # a reading that landed after the pages of 29 Nov
+LANDED = {"1r.2": "1 Dec 2026", "30v.7": "2 Dec 2026", "3v.12+49r.1": "2 Dec 2026", "88v.10": "13 Dec 2026"}   # a reading that landed after the pages of 29 Nov
 CATALOGUE = {"1r.2": 3938, "98v.10": 3942}
 # Key rebuilt by the project from a passage in clear beside the cipher, before the compiler's solution was found on a
 # displaced leaf (targets/ljs51corpus/solve_30v/REPORT.md, 2 Dec 2026). Catalogue 3943 was taken out with the page.
@@ -58,8 +58,26 @@ EXTERNAL = {
               "epigram attributed to ʿAbd al-Ṣamad ibn al-Muʿadhdhal whose first verse is cipher 12v.8, by a pattern search of a verse "
               "corpus. One key fits all 34 signs (one sign serves for both ت and ث); the cipher stops before the closing repeat of the name Yaḥyā ibn Aktham.",
 }
+EXTERNAL["88v.10"] = ("All 44 signs have a value. The compiler’s copy of the answer is torn at the end; a verse in al-Durr al-farīd has "
+                      "the cipher’s pattern of repeated signs and fills it. The dots on three signs are read by eye from the scan.")
+# A cipher whose manuscript copy of the answer exists but is torn, so the verse was matched in an outside text: the
+# paragraph under the Arabic, the English block and extra source links (88v.10, issue #2070)
+EXTERNAL_READING = {
+    "88v.10": "<p>The verse as enciphered, letter for letter from the key below (44 signs, 44 letters; ة is written ه). The compiler&rsquo;s own written copy, on f. 89r l.1&ndash;2, is torn through its second line, so the end of the verse is supplied from the anthology below and is not read from the page.</p>",
+}
+EXTERNAL_ENGLISH = {
+    "88v.10": ("<h3>English translation</h3><p>Infatuated with contradicting me: if I said to her &ldquo;the day of al-Ghadīr&rdquo;, she would say &ldquo;the night of the Cave&rdquo;. The wording follows the verse as the contributor gave it; the translation has not been checked by an Arabist.</p>\n"
+               "<p>The compiler introduces the cipher on f. 88v l.7&ndash;9: he dictated this verse from memory to Shaykh Shihāb al-Dīn al-Mutarjim, who enciphered it for the master; on l.13: he solved it and sent it. His own copy of the answer, on f. 89r l.1&ndash;2, has the first line and part of the second, with the hole; as transcribed it has <span lang=\"ar\" dir=\"rtl\" translate=\"no\">العذير</span> where the cipher gives <span lang=\"ar\" dir=\"rtl\" translate=\"no\">الغدير</span>, the same letters apart from the dots, which the transcription already marked as unclear. The catchword at the foot of 88v is <span lang=\"ar\" dir=\"rtl\" translate=\"no\">مشعوف</span>.</p>\n"),
+}
+EXTRA_SOURCES = {
+    "88v.10": ['<li><a href="https://github.com/dbourdeau/cyphersolver/issues/2070">Issue #2070: the verse, the three corrections and the pattern-check script (Cameron Wendt)</a></li>',
+               '<li><a href="https://github.com/OpenITI/0725AH/blob/1c14df8ff4ca37622d678a3a7e76f915848f3f88/data/0710IbnAydamurMustacsimi/0710IbnAydamurMustacsimi.DurrFarid/0710IbnAydamurMustacsimi.DurrFarid.Sham19Y0020762-ara1">OpenITI text of al-Durr al-farīd, revision used for the match</a></li>'],
+}
 # Extra rows of the At a glance box, per cipher: (row label, text)
 GLANCE = {
+    "88v.10": [("What it says", "A love verse: she so loves to contradict him that if he said “the day of al-Ghadīr” she would say “the night of the Cave”."),
+               ("Still open", "No person has checked the dots on signs 3, 27 and 42 on the master image. Whose verse it is, and whether the compiler wrote it or quoted it, is not known."),
+               ("Credit", "Cameron Wendt (GitHub cameronswendt) found the verse and proposed the three corrections, working with ChatGPT.")],
     "30v.7": [("What it says", "A short, bawdy piece of rhymed prose about an old shaykh from Najd."),
               ("Still open", "One sign may be a second sign for د or just a loose form of it. No Arabist has checked the reading."),
               ("Credit", "Brice Dudout saw that the cipher ran on to a lost or displaced leaf, and reviewed the page.")],
@@ -86,6 +104,7 @@ CREDITED = {
     "12v.11": [{"who": "dudout", "role": "verification"}],
     "1r.2": [{"who": "dudout", "role": "verification"}],
     "98v.10": [{"who": "dudout", "role": "verification"}],
+    "88v.10": [{"who": "cameronswendt", "role": "solution"}],
 }
 CONTEMPORARY = {"who": "contemporary", "role": "key or decipherment used"}
 DATE = "29 Nov 2026"
@@ -508,6 +527,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
                        "<p>Verse 1 is 40 of the 76 signs, read from the red letters a later reader wrote over the signs, "
                        "from the sign shapes and from the sense; it is in the metre ṭawīl. Verse 2, 36 signs in 10 word "
                        "groups, is not deciphered: a proposed wording is given below with its grounds and the check it did not pass.</p>")
+        elif external_fragment and identifier in EXTERNAL_READING:
+            reading += EXTERNAL_READING[identifier]
         elif external_fragment:
             reading += ("<p>The verse as enciphered, letter for letter from the key below. The manuscript has no written "
                         "solution; the verse was found outside the volume, as told below.</p>")
@@ -522,6 +543,8 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
         key_link = f'<li><a href="{RAW}keys_eye/{key_id}.json">Sign-by-sign key record or inventory</a></li>'
     if entry["method"] == methods.NOT and identifier not in UNALIGNED_PLAINTEXT:
         english = "<p>No English translation is available because the cipher remains unread.</p>"
+    elif identifier in EXTERNAL_ENGLISH:
+        english = EXTERNAL_ENGLISH[identifier] + f'<p><a href="{RAW}{translation[2]}">Translation notes and confidence</a></p>'
     else:
         if translation is None:
             raise ValueError(f"Missing translation evidence: {identifier}")
@@ -544,6 +567,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
     from ljs51_key_tables import key_section          # the Key table (tools/ljs51_key_tables.py)
     key = "" if identifier in PARTIAL_READ else key_section(identifier)   # the fragment carries its own key
     sources_num = "04" if key else "03"
+    extra_sources = "".join("\n" + li for li in EXTRA_SOURCES.get(identifier, []))
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -589,7 +613,7 @@ def render(entry, identifier, cipher, arabic, cfile, afile, images, figures, tra
 <li><a href="{OPPENN}">University of Pennsylvania manuscript facsimile and metadata</a></li>
 <li><a href="{RAW}texts/{cfile}#{selector}">Cipher transcription</a></li>
 <li><a href="{RAW}texts/{afile}#{selector}">Arabic transcription and textual evidence</a></li>
-{key_link}
+{key_link}{extra_sources}
 </ul>
 <p class="muted">Transcriptions, keys and notes are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ljs51corpus">targets/ljs51corpus</a>.</p>
 </main>
@@ -606,8 +630,8 @@ def replace_block(text, start, end, content):
 
 
 def update_readme(rows):
-    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the README tables
-    from it. rows: {outcome method: [README table rows]}; they go at the head of their method's section."""
+    """Replace the generated LJS 51 records in the results ledger (results.json), then rewrite the RESULTS.md tables
+    from it. rows: {outcome method: [Markdown table rows]}; they go at the head of their method's section."""
     sys.path.insert(0, str(ROOT / "docs"))
     import _results
     data = _results.load()
@@ -630,7 +654,7 @@ def update_readme(rows):
             raise ValueError(f"A generated row for {method} does not fit its table")
         section["rows"][:0] = records
     _results.save(data)
-    _results.sync_readme(data)
+    _results.sync_results(data)
 
 
 def main():

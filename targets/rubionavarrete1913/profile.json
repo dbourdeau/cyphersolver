@@ -1,0 +1,312 @@
+{
+ "target": "rubionavarrete1913",
+ "schema_version": 1,
+ "title": "Two Federal army telegrams in a four-row cipher table, 1913: José Posada on Torreón, and Rubio Navarrete to President Huerta",
+ "documents": [
+  {
+   "id": "posada",
+   "read": "read",
+   "shelfmark": "Centro de Estudios de Historia de México, Fondo DLXXIII, DLXXIII.1.30.5-49",
+   "date": "1913",
+   "year": 1913,
+   "country": "Mexico",
+   "route": "José Posada → [the addressee is on the missing form (1)]",
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the forms. The clear text runs between the cipher groups."
+   },
+   "length": {
+    "tokens": 90,
+    "distinct": 44,
+    "unit": "code groups",
+    "measured": true,
+    "file": "posada-transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/1/30/5-49/DLXXIII.1.30.5-49.0001.jpg",
+    "image_quality": "good",
+    "notes": "Forms (2) and (3). Form (1) is not in the record. Four doubtful figures were put to a blind reader; see NOTES.md."
+   }
+  },
+  {
+   "id": "agosto",
+   "read": "read",
+   "shelfmark": "Centro de Estudios de Historia de México, Fondo DLXXIII, DLXXIII.1.30.27-49",
+   "date": "1913-08-08",
+   "year": 1913,
+   "country": "Mexico",
+   "route": "Lampazos → México, G. Rubio [Navarrete] → the President of the Republic [Victoriano Huerta]",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the form. Heading, opening and closing are clear."
+   },
+   "length": {
+    "tokens": 66,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": true,
+    "file": "agosto-transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLXXIII/1/30/27-49/DLXXIII.1.30.27-49.0001.jpg",
+    "image_quality": "fair",
+    "notes": "Pencil. The writer's 1 has a hooked stroke and his 7 is crossed; see NOTES.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A table of four rows of 26 two-figure groups, 01-26, 27-52, 53-78 and 79-104 (00-04 after 99). Each row holds the alphabet a-z once, cyclically, from its own starting group, so a key is four starting points. Posada: a = 16, 38, 56, 00. Rubio, 8 Aug 1913: a = 10, 44, 54, 86.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 73,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier reading located; see PRIOR_ART.md. rubio1913/NOTES.md lists both pieces as unread, in 'a two-figure code'."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William Williams directed the work and read four doubtful figures blind on a check sheet whose expected answers were hashed and stored before he answered (Sheet HU, 16 Dec 2026).",
+  "tools": [
+   "Cyphersolver es-modern four-gram model",
+   "Exhaustive search over all 456,976 four-row keys (recover.py)",
+   "Python"
+  ],
+  "models": [
+   "Google Gemini (transcription, first decryptions)",
+   "Anthropic Claude (image check, four-row structure, exhaustive search, write-up)"
+  ],
+  "first_date": "2026-12-15",
+  "last_date": "2026-12-16"
+ },
+ "solution": [
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Transcribed both forms of 1.30.5-49 and the form of 1.30.27-49 from the CEHM scans; clear text kept between the groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "solver",
+   "what": "Gemini read the Posada groups as letters, guided by the clear words around them (Torreón, á toda costa, á la victoria). The values held across repeats (24 groups recur, 70 tokens).",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "what": "Gemini read the 8 August telegram the same way after the Posada values failed on it (04-14-25-10-01 gives oyjul).",
+   "result": "partial",
+   "technique": [
+    "crib testing"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Every group of both keys fits one structure: four rows of 26, each an alphabet from its own start. Posada 44 of 44 groups, 8 August 29 of 29. Context fitting gives no such structure.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "solver",
+   "what": "recover.py scores all 456,976 four-row keys on the cipher groups alone (es-modern, four-letter windows inside unbroken cipher stretches). Posada: one maximum, equal to the table, margin 22.4 (log10) over the next key. 8 August: one maximum fixing rows 1-3 as in the table; row 4 has only two groups (89, 99), and its start comes from the sense (con Ud.); the table ranks 6th.",
+   "result": "worked",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "what": "Blind sheet HU (key SHA-256 5c09401127f568ff1cd1637ef9b957a462115d7dd9549832a9e7394d6f736a98 stored before answers): reader 1 gave the expected figure on 4 of 5 test items and the control; on the fifth he read 07 for 01, settled by the writer's crossed 7 against his hooked 1.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "Word division, accents and punctuation added; cipher passages marked ⟦ ⟧. Posada's 41 (d) in López kept as written and marked [L].",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 156 tokens, 73 types, es-modern order 4: reading -2.294 per letter; random keys -6.325 (z 8.0); key annealed onto shuffled ciphertext best -2.12 (mean -2.245, z -0.5); annealer on the real text -2.232. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "exhaustive search"
+   ],
+   "what": "Structure-constrained control in recover.py: 20 shuffles of each text's groups (stretch lengths kept), each searched over all 456,976 four-row keys. Real best keys stand 7.9 and 8.7 sd above the shuffled best keys and above every one of them. docs/_validate.py (free value swaps among 73 types): underdetermined, recorded in outcome.validation.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-16",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 156,
+   "types": 73,
+   "tokens_per_type": 2.14,
+   "score": -2.294,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.325,
+     "sd": 0.505,
+     "max": -4.951,
+     "z": 8.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.245,
+     "sd": 0.091,
+     "max": -2.12,
+     "z": -0.5,
+     "p": 0.5714
+    }
+   },
+   "power": -2.232,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.294; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.232"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "For Posada the cipher groups alone, scored over every four-row key, give the table uniquely. For 8 August they give rows 1-3; row 4 (two groups) is set by the sense and both its words are counted as holes.",
+  "key_file": "posada-key.tsv",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py counts the words inside ⟦⟧. A word with a supplied letter is a hole; so is a word whose start lies on the missing form, and a word using a table row that the cipher alone cannot fix.",
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "key_evidence": "Both keys follow the same four-row structure, recovered here and not assumed in the readings; for Posada the exhaustive search over all four-row keys returns the table as its unique maximum. The 1918 Clave Atoyac (targets/atoyac1918) has the same build: a cyclic alphabet on 01-26 with extra rows. Structure-constrained control (recover.py): the same groups shuffled 20 times and searched over all four-row keys give a best score per window of -4.82 ± 0.30 (Posada; max -4.12) and -4.93 ± 0.33 (8 August; max -4.48), against -2.44 and -2.07 for the real texts (z 7.9 and 8.7). The generic docs/_validate.py test, which lets any two of 73 types swap values, is underdetermined on 156 tokens.",
+  "provenance": "contributed",
+  "gaps": [
+   {
+    "item": "Posada, the missing form (1)",
+    "blocker": "needs-physical-access",
+    "detail": "Date, addressee and the opening are on form (1), not in 1.30.5-49 and not found in DLXXIII 1.30.1-49 to 1.30.7-49. The first cipher word is the end of a name, [?Té]llez. Another CEHM fondo or a print of Posada's message could hold it."
+   },
+   {
+    "item": "Posada, Casso [L]ópez",
+    "blocker": "illegible",
+    "detail": "Not illegible: the figure is clearly 41 (d), confirmed by a blind reader, a sender's slip for an l; López is the known general's name. Listed here because no allowed blocker fits a slip."
+   },
+   {
+    "item": "8 August, con Ud.",
+    "blocker": "too-short",
+    "detail": "Too few groups in row 4 (two) for the cipher alone to fix its start; it is set so that they read con Ud., and both words are holes."
+   }
+  ],
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "William Williams, with Google Gemini and Anthropic Claude. Blind check by the contributor (reader 1)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "posada",
+    "label": "DLXXIII.1.30.5-49 · José Posada, forms (2) and (3)",
+    "state": "read",
+    "language": "es",
+    "transcription": "posada-transcription.txt",
+    "decryption": "posada-decryption.tsv",
+    "reading": "posada-reading.txt",
+    "translation": "posada-translation.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Posada urges that Torreón be retaken at all costs, says General Trucy cannot lead troops to victory, asks that command go to Casso López with freedom of action, and promises an easier cipher by post.",
+    "cipher_words": 14,
+    "holes": 2,
+    "floor_used": true,
+    "read_share": 0.8571,
+    "note": "Short text (under 40 cipher words, two holes): read by the floor for short texts. [?Té]llez and Casso [L]ópez are the holes.",
+    "reading_review": {"grade": "B", "by": "PR review of #2525 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Short texts (14 and 15 cipher words, two holes each) inside clear Spanish telegram text; the groups decode to coherent Spanish (retake Torreon at all costs, Trucy not capable, Casso Lopez; leave to come to Mexico to confer, for the good of the service). Cipher words unspaced in the raw decryption and normalised in the reading, so B. 8 August group 2.6 reads 01 by sense though the pencil figure looks like 07."}
+   },
+   {
+    "doc": "agosto",
+    "label": "DLXXIII.1.30.27-49 · Rubio Navarrete to the President, Lampazos, 8 Aug 1913",
+    "state": "read",
+    "language": "es",
+    "transcription": "agosto-transcription.txt",
+    "decryption": "agosto-decryption.tsv",
+    "reading": "agosto-reading.txt",
+    "translation": "agosto-translation.txt",
+    "cipher_markup": "⟦⟧",
+    "summary": "Rubio Navarrete asks the President's leave to come to Mexico City to confer with him, for the good of the service.",
+    "cipher_words": 15,
+    "holes": 2,
+    "floor_used": true,
+    "read_share": 0.8667,
+    "note": "Short text: read by the floor for short texts. con and Ud. are holes (row 4 set by sense).",
+    "reading_review": {"grade": "B", "by": "PR review of #2525 (AI agent, for the maintainers); not a person", "date": "2026-12-17", "note": "Short texts (14 and 15 cipher words, two holes each) inside clear Spanish telegram text; the groups decode to coherent Spanish (retake Torreon at all costs, Trucy not capable, Casso Lopez; leave to come to Mexico to confer, for the good of the service). Cipher words unspaced in the raw decryption and normalised in the reading, so B. 8 August group 2.6 reads 01 by sense though the pencil figure looks like 07."}
+   }
+  ],
+  "fraction_read": 0.8621
+ }
+}

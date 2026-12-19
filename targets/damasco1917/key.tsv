@@ -1,0 +1,31 @@
+# Clave "Damasco" (catalogue 10815): additive polyalphabetic key, period 7 (key word D-A-M-A-S-C-O), restarting at the first group of every cipher passage.
+# Alphabet of 27 letters: a b c d e f g h i j k l m n ñ o p q r s t u v w x y z (index 0..26). Plain index = (number - 10 - shift) mod 27, shift of column j = index of the j-th key letter, j = (position of the group in its passage) mod 7.
+# Shifts: D=3 A=0 M=12 A=0 S=19 C=2 O=15. In the measurements ñ was folded onto n (the text has no ñ).
+# number	col0(D)	col1(A)	col2(M)	col3(A)	col4(S)	col5(C)	col6(O)
+10	x	a	o	a	i	y	m
+11	y	b	p	b	j	z	n
+12	z	c	q	c	k	a	ñ
+13	a	d	r	d	l	b	o
+14	b	e	s	e	m	c	p
+15	c	f	t	f	n	d	q
+16	d	g	u	g	ñ	e	r
+17	e	h	v	h	o	f	s
+18	f	i	w	i	p	g	t
+19	g	j	x	j	q	h	u
+20	h	k	y	k	r	i	v
+21	i	l	z	l	s	j	w
+22	j	m	a	m	t	k	x
+23	k	n	b	n	u	l	y
+24	l	ñ	c	ñ	v	m	z
+25	m	o	d	o	w	n	a
+26	n	p	e	p	x	ñ	b
+27	ñ	q	f	q	y	o	c
+28	o	r	g	r	z	p	d
+29	p	s	h	s	a	q	e
+30	q	t	i	t	b	r	f
+31	r	u	j	u	c	s	g
+32	s	v	k	v	d	t	h
+33	t	w	l	w	e	u	i
+34	u	x	m	x	f	v	j
+35	v	y	n	y	g	w	k
+36	w	z	ñ	z	h	x	l

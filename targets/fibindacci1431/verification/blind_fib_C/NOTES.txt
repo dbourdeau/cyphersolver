@@ -1,0 +1,83 @@
+NOTES - reader C (blind), R3764 (2 pages), 11 Dec 2026
+
+TIME: started 18:08 EST, transcription finished about 18:34, notes ~18:40 (about 35 minutes of reading).
+FILES READ: only the key page R5691/img31120.jpg, the letter R3764/img23022.jpg and img23023.jpg, and fibindacci/GLYPHS5.md.
+  Nothing else in (working folder)/ was opened. No decoding attempted; key page used for shapes only.
+
+METHOD / CROPS
+- Own enlarging crop script crop2.py (the shared crop.py only shrinks). Line positions from a row-darkness profile (lines.py),
+  checked by eye on left-margin strips.
+- Main reading crops: blocks of 3 manuscript lines x 6 horizontal pieces of 0.17 page width (x = 0.05-0.22, 0.20-0.37,
+  0.35-0.52, 0.50-0.67, 0.65-0.82, 0.80-0.97), each enlarged to 1400 px wide (about 2.07x; each block 1400 x 750-950 px).
+  0.02 overlap between pieces; duplicates in the overlap matched by x-position arithmetic and removed.
+  Page 1: 8 blocks (p1b1_*..p1b8_*), page 2: 9 blocks (p2b1_*..p2b9_*). 
+- About 44 extra zooms (z1..z44, 700-1400 px wide, 3-6x) for doubtful signs. All in crops/.
+
+SIGN COUNTS (commas excluded; ^2 included; clear text excluded)
+  Page 1: 1263 signs (29 at the ends of clear lines L01-L02; 1234 in the cipher block L20-L43, 24 lines)
+  Page 2: 1301 signs (L01-L25 cipher, L26 cipher 12 signs then clear closing)
+  Total: 2564
+  Most frequent names: 4 320, ocrosso 286, phook 259, 8cross 246, oodots 182, phi 154, odot 152, 2 150, ostem 144,
+  6 104, 7 85, 6loop 72, 8 66, Sdot 50, H 50, 5 40, oT 37, NEW:S 33, HHH 27, 9 22, lambda 17, eqo 16, dumbbell 14,
+  dots2 10, 7p 8; rare: y 3, rodo 2, caret 2, o 2, ocrossdot 2, hbar 1, Hbars 1, otail 1, xdot 1, alphax 1.
+  Line totals are in the output; full cipher lines run 43-61 signs.
+
+NAMING DECISIONS USED (so the other reader can compare like with like)
+- 4: in this hand the 4 is a loop on the LEFT of a straight stem with a thin bar to the right (q-shape with bar). Calibrated
+  on the clear "24" in P1L03 and the "4"/"1430" on page 2. All q-shapes with bar = 4.
+- 9: loop with a tail that CURVES down-left (handwritten 9). Kept separate from 4 and from ostem.
+- ostem: small circle on a straight stem. A few have the stem slightly to the right of the circle (P2L02 9th sign, crop z25);
+  I still called those ostem, not 9. This ostem/9 boundary is a doubt class.
+- 6 vs 6loop: "6" = small bowl with a slanted ascender that rises up-right from the bowl and does not run below it.
+  "6loop" = TALL upright 6 ("b"-like) whose top hooks or curls back to the right (sometimes a closed loop, e.g. P1L23, z6).
+  The key's M column has this hooked tall form. Plain tall 6 without a top hook was rare; I did not find a clear one.
+- phook: slash running from below-left of the bowl to above-right (both sides). Bowl usually on the slash's right.
+- Sdot vs 5: the G-shaped sign (open bowl with a tail running down to the lower right) almost always has a dot under it
+  -> Sdot. The hooked sign with a VERTICAL stem (like a reversed-hook "S"/"ʕ") almost never has a dot -> 5.
+  When a dot sat ambiguously I wrote 5? or Sdot? (P1L22 5?, P2L17 Sdot?).
+- NEW:S = a plain S-shaped sign (8 with both loops open), distinct from 8 (closed loops) and from 5/Sdot.
+  The S/8 boundary is soft in a few places (P1L32 8?, P2L19 NEW:S? with an ink blot).
+- 8cross = cross standing on a clover of loops (two above, one below), very common; ocrosso = heavy cross with blob/ring
+  at top and blob at foot (and usually blob at the right arm).
+- dumbbell: two small circles joined by a rising line (circle low-left, circle high-right). Common after 7 ("7 dumbbell").
+  rodo: a stroke rising to a single small circle (P1L01, P1L43).
+- oT: small circle joined to a T whose bar rises to the upper right, stem down.
+- H: two uprights with one bar (left upright often slanted, ")-(" look). HHH: three uprights with one bar.
+- caret: wide inverted-v with curled feet (P1L21, P2L10), different from lambda (tall asymmetric λ).
+
+HARD SIGNS / DOUBTS (line: sign)
+- P1L01: a short tick above the line between 4 and 6 written as ",".
+- P1L22: hooked sign (5?) with a dot well to its lower right, under the next 8cross (crop z2).
+- P1L32: "8?" upper loop open (between 8 and NEW:S), crop z12.
+- P1L34 and P2L18: a 4 with an extra heavy diagonal stroke over the stem ("4?"), looks like a correction (z14, z36).
+- P1L38: circle with a smeared mark inside (odot?), z17.
+- P1L40: horizontal fold/crease and an abrasion: "8?" crossed-top 8, "2?" half lost, then "[?]" (only a bowl left under the
+  abrasion) and "4?" (only bar + stem left), crops z18, z20.
+- P1L41: "o?" small circle with a very faint stroke to upper right (could be a faint 6), z23; "odot?" circle with an inner
+  stroke at its right, z22.
+- P1L35: a short dark dash on the baseline after a 6loop (on a ruling/crease line), not counted.
+- P2L02: "phook?" bowl that sits left of its long slash (z27).
+- P2L08: "^2" - a "2" written above the line with an insertion caret below the line between 4 and phi (z29, z30).
+  The caret is an insertion mark, not counted. Also "NEW:S?" at the line end: a small s-like sign with a heavy head (z28).
+  Line start "2" has a dot under it.
+- P2L14: clear words inside the cipher: ". E p(er)" (E plus p with crossed descender). The p could instead be the cipher
+  sign 7p with a stroke through its stem; I treated it as clear text (z33).
+- P2L23: a single isolated dot at mid-height between 4 and 6 -> NEW:dot (could be a punctus).
+- P2L26: last two cipher signs before "/ alla S. V.": a 7/y-like sign with a long looped tail (y?) and a 2/z with a bar
+  through it and a long looped tail (NEW:z-with-bar-and-looped-tail). Possibly a closing flourish rather than cipher (z41).
+- Commas: 31 comma-like ticks recorded as "," (not counted): P1L01 1, P1L31 9, P1L32 15, P1L38 1, P2L01 1, P2L02 1,
+  P2L23 1, P2L25 1, P2L26 1 (the virgula before "alla").
+- Stray marks not counted: dash above P2L01 near x 0.82; faint caret-like mark under P2L20 near x 0.81; small "25"-like
+  mark after the signature on P2L27; page 2 lower half shows show-through of page 1 cipher (ignored).
+- Faint marginal note in the left margin of page 1 beside L32-L33 (crop p1b5_1), not read.
+- Page 1 L40-L41 lie on a horizontal fold; page 1 bottom-left has a round stain (L42-L43 start indented past it).
+
+CLEAR TEXT (brief, for orientation only, not proof-read)
+- P1L01-L02 clear with cipher at the ends; P1L03-L19 wholly clear (L18-L19 contain the scribe's "ꝯ"-type abbreviation for
+  "che"/"con" in clear text - not counted as cipher).
+- Clear islands inside the cipher: P1L27 "segua ala V. S. di farlo"; P1L28 "Cu(m) quisti Signori"; P1L30 "Et aperto";
+  P2L14 ". E p(er)".
+- P2L27 signature line "E. d. V. ... Servitor Bindaccius de R..." (blotted); P2L28-L30 address on the lower panel.
+
+LINE NUMBERING: page 1 has 43 manuscript lines (cipher L20-L43 = 24 lines); page 2 has 26 text lines + signature L27 +
+  3 address lines L28-L30.

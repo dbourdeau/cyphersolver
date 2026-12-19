@@ -1,0 +1,6 @@
+line_id	pos	folio	baseline_code	candidate_code	crop_box_xywh	quarantine_reason
+HPBK_688_L02	17	HPBK_688.jpg	12	22	(45, 650, 90, 75)	Ink unambiguously shows ١< (12 = ج), not << (22 = ر); BOA witness بر implies encipherer slip on the ink, so 12 is retained and [چونبج] stays a hole.
+HPBK_688_L13	19	HPBK_688.jpg	15	45/54	(185, 1720, 85, 80)	Ink unambiguously shows ١٥ (15), not ٤٥ (45) or ٥٤ (54); singleton open code / encipherer slip for م, so 15 stays open and كچه[?15:م]ا stays a hole.
+HPBK_688_L14	6-7	HPBK_688.jpg	(none)	44	(1200, 1780, 750, 140)	Clean paper with strictly 5 evenly spaced cells (47 61 26 95 22 = تدبير); inserting 44 (ا) for plural تدابير is context-only and not on the ink, so ت[د>دا]بير stays a hole.
+HPBK_688_L16	9	HPBK_688.jpg	17	27	(1020, 1995, 95, 80)	Previously flagged in NOTES.md transcription doubts (second reader read 27 vs baseline 17); curved base of left stroke is slightly ambiguous, so baseline 17 is left unchanged (0 regressions).
+HPBK_688_L06	clear	HPBK_688.jpg	{بواسطه}	{بولنمق}	(1100, 1020, 260, 150)	Interspersed clear-text word noted in outside_witness_YMTV185-13.md; not a cipher token and does not affect cipher read_share, quarantined out of scope.

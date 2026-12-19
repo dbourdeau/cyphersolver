@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "orlyk1713 H1 (1713-1714 Bender/Chotzin key -> untouched 10-years-later Thessaloniki letter of 1/12 July 1723, R0000481 0141-0143, 455 codes)",
+ "measured_at": "2026-12-13T18:30:57Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "707d5d6f9825a7c58a08b2378a4d4c278c5298b3f158649c40fe5b90ebc6bcb2",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "f4ac2bb08c52ee4ecaefe442ecc2eaf0d5872049e96afb63fe2ddd3a9de9d25a",
+  "key_v1.tsv": "485ebcb428f63e80c2bbe34b33a2fc19e0baea542114f2c73fbd6db3e6f31b75",
+  "holdout_1723.txt": "a33d95850b0c44c83c05833d7ca089c5359aa9ba88efdd77fe275ce2dd0b4ea9",
+  "holdout_reference_1723.txt": "36ca4d046ba2a4709465ca885fbeb894c77ab41903b87683c218019ae125dbc4"
+ },
+ "git": {
+  "manifest_commit": "b07c064ee75749e0a5226ba4b71975fc11330711",
+  "manifest_commit_on_remote": [
+   "fork/orlyk1713"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T18:30:29Z"
+  },
+  "head_at_measure": "b07c064ee75749e0a5226ba4b71975fc11330711"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "char",
+ "groups": 455,
+ "coverage": 0.9604,
+ "score": 0.8676,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.2547,
+  "p95": 0.1942,
+  "mean": 0.1385,
+  "sd": 0.0367,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 19.87,
+ "criterion": {
+  "threshold": 0.8,
+  "margin": 0.3,
+  "bar": 0.8
+ },
+ "verdict": "VALIDATED"
+}

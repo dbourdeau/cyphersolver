@@ -19,8 +19,8 @@ här å orten af [?Christen] af thenna termins uthi Januarij [?infallande] Subsi
 hans Maij:t nådigst behagade migh till [?underhålld] här å orten tillsäia.
 
 Hwilcka, fast the ei giöra tillfyllest till hwad iagh skall uthläggia, doch är iagh wäl nögder och intet will spara at
-min [...] att än till hans Maij:ttz tienst tillsättia, så framt iagh inte måste see migh så obilligt att uthesluten af
-thes Kongelige Nåde, alla andra thes ministrer [...] hafwa att glorieera sigh af.
+min [...] att än till hans Maij:ttz tienst tillsättia, så framt iagh inte måste see migh så olyckelig att uthslutas af
+thes Kongelige Nåde, alla andra thes undersåtare hafwa att glorieera sigh af.
 
 Thet är wäl sant, iagh hafwer än intet [?orsak] beklaga migh [...] efter [?aftal] nu först efter förbem:te, doch
 hafwer iagh thes [...]
@@ -36,5 +36,8 @@ hafwer iagh thes [...]
 - G08 `[?infallande]`: a large loop before `fallande`, read as a prefix.
 - G10 `[?underhålld]`: one letter or flourish after `-lld`.
 - G14 `min [...]`: word not understood by Fable (`rvit` / `egit`).
-- G17 `[...]`: an unread ending after `ministrer`. G19 `[?orsak]` and `[...]`: very doubtful. G20 `[?aftal]`: first word doubtful.
+- G16-G18 corrected 17 Dec 2026 on the full-size image (R0003797_00113), as Brice Dudout proposed from the cipher
+  (PR #1432): `så olyckelig att uthslutas` (first read `så obilligt att uthesluten`), `alla andra thes undersåtare`
+  (first read `alla andra thes ministrer [...]`, the unread ending being the rest of the word) and `af thet är wäl
+  sant`. G19 `[?orsak]` and `[...]`: very doubtful. G20 `[?aftal]`: first word doubtful.
 - The sentence that ends G20 runs on into G21 (`[R]adiga förtröst[ning]ar ...`), read only by sub-agents.

@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "lindenow1675 H1 (two-stage pre-registered key_v1.tsv on virgin blind double-read 014R+015L+022L, 71 groups, 100.00% A/B agreement)",
+ "measured_at": "2026-12-15T17:04:21Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "d74fcf6f64ed9d3479d3d6f45363dd4585a77f12bb64c0578d4890053475c849",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "70195366b863d3553bf578fe9b161b199b1e975362abddb3846c1be0b6499878",
+  "key_v1.tsv": "b5c989f42ac0ba32209bb6354d3dce2854408d2074bf4c8ac8fd5bf72b8cc646",
+  "holdout_jan1675.txt": "6ebee72c3c5a6a4fb8e9a64c95738e1ebc739a8ad72c0f372f435eae3f0b2c98",
+  "lexicon_fr_v1.txt": "73ba19fb6e4b5b5fce7793449bed33182edb99f9bd3594e2e0d7fe4f661d3585"
+ },
+ "git": {
+  "manifest_commit": "7b4e85d8311f5e5d386f54d32796c3e97c9b6b07",
+  "manifest_commit_on_remote": [
+   "fork/lindenow1675-465"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-15T17:04:01Z"
+  },
+  "head_at_measure": "7b4e85d8311f5e5d386f54d32796c3e97c9b6b07"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 71,
+ "coverage": 0.7746,
+ "score": 0.2661,
+ "controls": {
+  "n": 200,
+  "seed": 20261215,
+  "best": 0.2072,
+  "p95": 0.1681,
+  "mean": 0.0862,
+  "sd": 0.0484,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 3.72,
+ "criterion": {
+  "threshold": 0.35,
+  "margin": 0.15,
+  "bar": 0.3572
+ },
+ "verdict": "NOT VALIDATED"
+}

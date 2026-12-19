@@ -1,18 +1,15 @@
 """The results ledger: ../results.json, one record per finished or attempted target, grouped by outcome method.
 
-results.json is the source. The Results tables in ../README.md are written from it, between the
-<!-- results:start --> and <!-- results:end --> markers, so the README stays readable on GitHub; nobody edits those
-rows by hand. Every script that needs the ledger (the site build, the scoreboard, the catalogue page, the write-up
-checker, the dataset export) reads it through rows() here, never from the README.
+Edit results.json and regenerate RESULTS.md. Other tools read the ledger through rows().
 
-  python docs/_results.py                 rewrite the README tables from results.json
-  python docs/_results.py --check         exit 1 when the README tables differ from results.json, or a record is malformed
+  python docs/_results.py                 rewrite the RESULTS.md tables from results.json
+  python docs/_results.py --check         exit 1 when the RESULTS.md tables differ from results.json, or a record is malformed
   python docs/_results.py --add <key> <record.json>
                                           put one record at the head of a section (key: ct extpt adjpt extkey known
                                           deciph notsolved na active); the file holds one JSON object with the
                                           section's fields ("-" reads it from stdin). Replaces the record that links
                                           the same write-up page or the same single folder, in whatever section it was.
-  python docs/_results.py --from-readme   one-way import: rebuild results.json from the README tables (the migration of
+  python docs/_results.py --from-readme   one-way import: rebuild results.json from legacy README tables (the migration of
                                           2 Dec 2026; also for a branch that still added its row to the README)
 
 Shape of results.json:
@@ -28,6 +25,7 @@ import json, pathlib, re, sys
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 PATH = ROOT / 'results.json'
+RESULTS = ROOT / 'RESULTS.md'
 README = ROOT / 'README.md'
 START, END = '<!-- results:start -->', '<!-- results:end -->'
 BANNER = '<!-- These tables are generated from results.json by docs/_results.py. Edit results.json, not this file. -->'
@@ -37,7 +35,7 @@ sys.path.insert(0, str(HERE))
 import _methods as M
 
 ACTIVE = 'active'
-KEYS = [M.KEY[m] for m in M.METHODS] + [ACTIVE]                           # section keys, in README order
+KEYS = [M.KEY[m] for m in M.METHODS] + [ACTIVE]                           # section keys, in display order
 METHOD_OF = {M.KEY[m]: m for m in M.METHODS}                              # section key -> outcome method (none for 'active')
 HEADING = {M.KEY[m]: M.SECTION[m][4:] for m in M.METHODS} | {ACTIVE: 'In progress'}
 
@@ -62,7 +60,7 @@ def line_of(sec, row):
 def rows(data=None):
     """Every record, in ledger order, with what its readers need:
     key (section key: ct ... na, active), method (outcome method or None), section (the heading), columns, cells (in
-    column order), the record's own fields, line (its README row), slugs (site pages its Where links), folders
+    column order), the record's own fields, line (its Markdown row), slugs (site pages its Where links), folders
     (targets/ folders its Where links) and dirs (any repository folder its Where links, without the targets/ prefix)."""
     out = []
     for sec in (data or load())['sections']:
@@ -71,7 +69,7 @@ def rows(data=None):
             where = r.get('where', '')
             out.append(dict(r, key=sec['key'], method=METHOD_OF.get(sec['key']), section=sec['heading'], columns=cols,
                             cells=[r.get(f, '') for f in fields(cols)], line=line_of(sec, r),
-                            slugs=set(re.findall(SITE_RE + r'([a-z0-9-]+)\.html', where)),
+                            slugs=set(re.findall(SITE_RE + r'([a-z0-9_-]+)\.html', where)),
                             folders=re.findall(r'targets/([\w.-]+)/', where),
                             dirs=set(re.findall(r'\]\((?:targets/)?([A-Za-z0-9_/]+?)/\)', where))))
     return out
@@ -102,27 +100,32 @@ def problems(data=None):
 
 
 def render(data=None):
-    """The README block between the markers: one heading, intro and table per section."""
+    """Generate the entire results document, including the navigation links."""
     data = data or load()
-    out = [START, BANNER, '']
+    out = ['# Results', '', BANNER, '',
+           '[Project overview](README.md) · [Reading conventions](README.md#conventions) · [Source data](results.json)', '',
+           'Each row covers a document or group of documents. **Date** refers to the document. '
+           '**Landed** marks the first commit that recorded the finding in this repository.', '',
+           START, '']
     for sec in data['sections']:
-        out += ['### ' + sec['heading'], '']
+        out += ['## ' + sec['heading'], '']
         if sec.get('intro'): out += [sec['intro'], '']
         out += ['| ' + ' | '.join(sec['columns']) + ' |', '|' + '---|' * len(sec['columns'])]
         out += [line_of(sec, r) for r in sec['rows']]
         out.append('')
         if sec.get('after'): out += [sec['after'], '']
-    out.append(END)
+    out.extend([END, ''])
     return '\n'.join(out)
 
 
-def sync_readme(data=None, check=False):
-    """Write the README tables from results.json. Returns True when the README was (or, with check, is) out of step."""
-    text = README.read_text(encoding='utf-8')
-    if START not in text or END not in text: raise SystemExit(f'README.md has no {START} ... {END} markers')
-    new = re.sub(re.escape(START) + r'.*?' + re.escape(END), lambda m: render(data), text, count=1, flags=re.S)
-    if new != text and not check: README.write_text(new, encoding='utf-8', newline='\n')
-    return new != text
+def sync_results(data=None, check=False):
+    """Return whether RESULTS.md needs updating and write it unless checking."""
+    new = render(data)
+    if RESULTS.exists() and RESULTS.read_text(encoding='utf-8') == new:
+        return False
+    if not check:
+        RESULTS.write_text(new, encoding='utf-8', newline='\n')
+    return True
 
 
 def add(data, key, record):
@@ -132,7 +135,7 @@ def add(data, key, record):
     sec = section(data, key)
     want = fields(sec['columns'])
     if sorted(record) != sorted(want): raise SystemExit(f'the record has fields {sorted(record)}; section {key} takes {want}')
-    links = lambda r: (set(re.findall(SITE_RE + r'([a-z0-9-]+)[.]html', r.get('where', ''))), re.findall(r'targets/([\w.-]+)/', r.get('where', '')))
+    links = lambda r: (set(re.findall(SITE_RE + r'([a-z0-9_-]+)[.]html', r.get('where', ''))), re.findall(r'targets/([\w.-]+)/', r.get('where', '')))
     slugs, folders = links(record)
     def same(r):
         s, f = links(r)
@@ -143,18 +146,19 @@ def add(data, key, record):
     return gone
 
 
-def from_readme(text=None):
-    """Parse the README Results tables (marked or not) into the results.json shape. Rows that do not have their
-    table's number of cells are reported and refused: fix them in the README first."""
-    text = text if text is not None else README.read_text(encoding='utf-8')
+def parse_tables(text):
+    """Parse RESULTS.md or a legacy README into the results.json shape. Rows that do not have their
+    table's number of cells are reported and refused: fix them in the source first."""
+    standalone = text.startswith('# Results\n')
+    heading = '## ' if standalone else '### '
     by_heading = {h: k for k, h in HEADING.items()}
-    secs, cur, bad, in_results = {}, None, [], False
+    secs, cur, bad, in_results = {}, None, [], standalone
     for line in text.splitlines():
-        if line.startswith('## '): in_results, cur = line.strip() == '## Results', None; continue
+        if not standalone and line.startswith('## '): in_results, cur = line.strip() == '## Results', None; continue
         if not in_results or line.strip() in (START, END, BANNER): continue
-        if line.startswith('### '):
-            key = by_heading.get(line[4:].strip())
-            cur = secs.setdefault(key, dict(key=key, heading=line[4:].strip(), intro=[], columns=[], rows=[], after=[])) if key else None
+        if line.startswith(heading):
+            key = by_heading.get(line.removeprefix(heading).strip())
+            cur = secs.setdefault(key, dict(key=key, heading=line.removeprefix(heading).strip(), intro=[], columns=[], rows=[], after=[])) if key else None
             continue
         if cur is None or not line.strip(): continue
         if not line.startswith('|'):
@@ -178,7 +182,9 @@ if __name__ == '__main__':
     except Exception: pass
     a = sys.argv[1:]
     if a[:1] == ['--from-readme']:
-        data, bad = from_readme()
+        data, bad = parse_tables(README.read_text(encoding='utf-8'))
+        if not any(s['rows'] for s in data['sections']):
+            raise SystemExit('No legacy results tables in README.md. Nothing written.')
         for head, n, line in bad: print(f'  {head}: a row of {n} cells does not fit its table: {line}')
         if bad: raise SystemExit(f'result: {len(bad)} row(s) refused; nothing written')
         save(data)
@@ -192,18 +198,18 @@ if __name__ == '__main__':
         for b in bad[:40]: print('  ' + b)
         if bad: raise SystemExit('result: invalid; nothing written')
         save(data)
-        sync_readme(data)
+        sync_results(data)
         for r in gone: print(f'  replaced: {r["target"][:90]}')
-        print(f'results.json: record added to "{HEADING[a[1]]}"; README.md tables rewritten')
+        print(f'results.json: record added to "{HEADING[a[1]]}"; RESULTS.md rewritten')
     else:
         data = load()
         bad = problems(data)
         for b in bad[:40]: print('  ' + b)
-        stale = sync_readme(data, check='--check' in a)
+        stale = sync_results(data, check='--check' in a)
         n = sum(len(s['rows']) for s in data['sections'])
         if '--check' in a:
-            if stale: print('  README.md Results tables differ from results.json: run python docs/_results.py')
+            if stale: print('  RESULTS.md differs from results.json: run python docs/_results.py')
             print(f'result: {"valid" if not bad and not stale else "invalid"} ({n} records)')
             sys.exit(1 if bad or stale else 0)
         if bad: raise SystemExit('result: invalid')
-        print(f'README.md Results tables {"rewritten" if stale else "already in step"} ({n} records)')
+        print(f'RESULTS.md {"rewritten" if stale else "already in step"} ({n} records)')

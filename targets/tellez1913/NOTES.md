@@ -43,8 +43,9 @@ set in the clear text of the telegram and joined by spaces. The table was rebuil
 - `candidate15.tsv`: the 71 entries plus seven values guessed from the 14 Oct telegram (20 = i, 53 = al, 108 = le,
   113 = me, 132 = pa, 140 = pu, 147 = ri). Frozen before the 15 Oct test.
 
-Two later blind readers checked twelve July glosses (`JULY_GLOSSES.md`). The period sheet DLXXIII.1.28.8-23
-("alfabeto y sílabas") has not been compared with the rebuilt table.
+Two later blind readers checked twelve July glosses (`JULY_GLOSSES.md`). DLXXIII.1.28.8-23, catalogued as "alfabeto y
+sílabas", is a letter grid ("Clave Nº 10"), not this table (checked 18 Dec 2026); the Zacatecas list DLXXIII.1.29.15-30
+has not been compared here (see the contributor packet below).
 
 ## Tests
 
@@ -111,15 +112,42 @@ with `--villa` while it is not on main; `targets/duron1911/siblings/syl.py`). It
 the input paths changed; rerun on 23 Nov 2026, its output is byte for byte the frozen run's results (SHA-256 e720c99a...
 in `run.sha256`). The full results are not committed; the script writes them.
 
+## Contributor packet (Vincent Johansson, issue #2634, 17-18 Dec 2026)
+
+Vincent Johansson (OrjanLax345; AI-assisted, as he states) proposes 24 new values of the División del Bravo table
+(plus 255 = ciento) and reads two siblings: DLXXIII.1.29.12-30 (unshifted table) and the letter of 10 July 1913
+DLXXIII.1.30.15-49 (`Clave #10`, the same table shifted by -1; 46 of 46 overlapping values agree in paragraph 3,
+his count). In answer to the round-14 review he gave, in the issue thread, group transcriptions with page and line
+for 1.29.12-30 (8 runs, 34 groups), 1.32.3-41 (16 runs, both sheets) and 1.30.15-49 paragraph 3 (33 runs, 231 groups),
+a per-value provenance list, and his slips against `oct15.runs`. **Nothing is adopted into the tables or counts yet.**
+
+Checked here on the CEHM scans:
+- 1.29.12-30 (round 14): Monclova, Casso López, Saltillo and mil ciento cincuenta come out of his table.
+- 1.32.3-41 sheet 2 (18 Dec 2026): the typed line reads `120 81 135 145 UD TROPAS`, which his table reads *no espere
+  Ud. tropas*, and `72 112 158 115 148 34` (*de Matamoros*) stands after "Y LA OPERACION". The `13 1` of sheet 1
+  (his 131 = *or*) is already in `oct8.consensus`.
+- 1.32.6-41 sheet 2, line 3: the hand writes `203 yo- Con 7-39-42-20-109-30-`. The sign after 203, transcribed as a
+  group by both blind readers (`40`) and kept as `?` in `oct15.runs`, has the descending first stroke of a *y*, unlike
+  the 4 of 42 and 34 in the same lines. It is probably the clear word *yo* (transcription doubt below).
+- DLXXIII.1.28.8-23 is catalogued by the CEHM as "Claves para desifrar los mensajes: alfabeto y sílabas", but the scan
+  (one sheet) is a 3 x 9 coordinate grid of letters titled in pencil "Clave Nº 10 ... Sria Gobernación", as
+  `../atoyac1918/NOTES.md` already says. The handwritten letter-and-syllable list is DLXXIII.1.29.15-30 (CEHM 137828,
+  "Lista de alfabetos, sílabas y números. Zacatecas"). He reports its syllables 11-15 below this table and its word
+  codes 13-14 below (118 OR / 131 or, 181 FUERZA / 195); not checked here.
+
+What would let the values in: his runs as files in this folder (a pull request), so that the four documents can be
+recounted under the README rule with the blind-reading checks of this folder; Andrew Beling's files stay as they are.
+
 ## Transcription doubts
 
 - 14 Oct, line 1, last group - read: ? (143 or 123 under the watermark); checked: image, decode, transcription (blind visual reading `october14.txt` and Apple Vision disagree); kept as one unknown group.
 - 15 Oct, six positions (`oct15_boundaries.tsv`, `oct15_visual1_ambiguities.txt`) - read: ?; checked: image, decode, transcription (two blind readers disagree or flag a cut digit); kept as unknown groups.
+- 15 Oct, sheet 2, line 3, the sign after 203 - read: ? (group 40 for both blind readers); checked: image (18 Dec 2026: written "yo-" before "Con", the first stroke descends like a y, unlike the 4 of 42 and 34 nearby; probably the clear word yo, issue #2634), decode, transcription; kept as an unknown group until a person checks it, which would make 103 groups.
 
 ## Remaining gaps
 
-- 14 Oct, 9 of 16 words - blocker: not-attempted; untried: the period sheet CEHM DLXXIII.1.28.8-23 ("alfabeto y sílabas"), in the same fonds, has not been compared with these groups; groups 20, 53, 108, 113, 132, 140 and 147 have no tested value and one group is illegible; only the July draft and the 8 Oct telegram carry glosses.
-- 15 Oct, 26 of 29 words - blocker: not-attempted; untried: the period sheet CEHM DLXXIII.1.28.8-23 ("alfabeto y sílabas"), in the same fonds, has not been compared with these groups; 28 of 104 groups have no value, and the values that would complete four more words failed their separate test.
+- 14 Oct, 9 of 16 words - blocker: not-attempted; untried: the Zacatecas list CEHM DLXXIII.1.29.15-30, in the same fonds, has not been compared with these groups (1.28.8-23 is a letter grid); the 24 values proposed in issue #2634 are not yet tested here; groups 20, 53, 108, 113, 132, 140 and 147 have no tested value and one group is illegible; only the July draft and the 8 Oct telegram carry glosses.
+- 15 Oct, 26 of 29 words - blocker: not-attempted; untried: the Zacatecas list CEHM DLXXIII.1.29.15-30, in the same fonds, has not been compared with these groups (1.28.8-23 is a letter grid); the 24 values proposed in issue #2634 are not yet tested here; 28 of 104 groups have no value, and the values that would complete four more words failed their separate test.
 
 ## Escalation
 
@@ -128,4 +156,4 @@ in `run.sha256`). The full results are not committed; the script writes them.
 - [x] known-keys: the limantour1909 key and the Villa key of #865 (not upstream) cover too few groups to test (19-31%). Jalkut's card missed on both telegrams (14 Oct: 542 and 370 of 1,000 shuffles beaten; 15 Oct: 196 and 192), but the test is void here because this folder's own table, the positive control, failed the plan's word criterion. Clave 109 (rubio1913) belongs to the War Ministry traffic and was not scored on these two telegrams.
 - [x] print: Narváez 2015, 2025 and the 2019 book (chapters VII-XI and index) checked; no reading.
 - [x] key-rebuild: table extended from the July glosses and the 8 Oct telegram; the October 14 additions tested and missed.
-- [n/a] retry: no new tested value since the 15 Oct test; the period sheet DLXXIII.1.28.8-23 is the next thing to compare.
+- [n/a] retry: no new tested value since the 15 Oct test; the Zacatecas list DLXXIII.1.29.15-30 and the values of issue #2634 (with its siblings 1.29.12-30 and 1.30.15-49) are the next things to test.

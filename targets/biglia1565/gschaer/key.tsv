@@ -1,0 +1,136 @@
+# Key used by this reading: K5d (Brice Dudout, reconstructed from the ciphertext; targets/biglia1565/key.tsv
+# at upstream 6d4b90431) with its letter and syllable values unchanged, plus what this folder adds:
+#  - the bare consonants 1 = c/p, 6 = d/f, 8 = c/b (upstream uses them as '!c' emendations; here they are key values);
+#  - the word codes (kind 'word'), each with how often the reading uses it and how often it is dotted;
+#    status 'sure' = several independent contexts and a dot; 'probable' = few contexts (a hole on the read bar);
+#  - the dotted special codes 59 qua-, 69 que-, 79 qui- that begin a word (kind 'prefix').
+# Columns: code, value(s) (alternatives separated by '/'), kind, status, note.
+code	values	kind	status	note
+0	m/g/v	letter	K5d	
+1	e/c/p	letter	K5d + added	added: c/p (bare consonant)
+2	e/s	letter	K5d	
+3	u/l	letter	K5d	
+4	i/t	letter	K5d	
+5	a/n	letter	K5d	
+7	o/r	letter	K5d	
+9	o	letter	K5d	
+00	m/g/v	syllable	K5d	
+01	me/ge/ve	syllable	K5d	
+02	me/ge/ve	syllable	K5d	
+03	mu/gu/vu	syllable	K5d	
+04	mi/gi/vi	syllable	K5d	
+05	ma/ga/va	syllable	K5d	
+06	mi/gi/vi	syllable	K5d	
+07	mo/go/vo	syllable	K5d	
+08	me/ge/ve	syllable	K5d	
+09	mo/go/vo	syllable	K5d	
+10	c/p	syllable	K5d	
+11	ce/pe	syllable	K5d	
+12	ce/pe	syllable	K5d	
+13	cu/pu	syllable	K5d	
+14	ci/pi	syllable	K5d	
+15	ca/pa	syllable	K5d	
+16	ci/pi	syllable	K5d	
+17	co/po	syllable	K5d	
+18	ce/pe	syllable	K5d	
+19	per	syllable	K5d	
+20	s	syllable	K5d	
+21	se	syllable	K5d	
+22	se	syllable	K5d	
+23	su	syllable	K5d	
+24	si	syllable	K5d	
+25	sa	syllable	K5d	
+26	si	syllable	K5d	
+27	so	syllable	K5d	
+28	se	syllable	K5d	
+29	so	syllable	K5d	
+30	l	syllable	K5d	
+31	le	syllable	K5d	
+32	le	syllable	K5d	
+33	lu	syllable	K5d	
+34	li	syllable	K5d	
+35	la	syllable	K5d	
+36	li	syllable	K5d	
+37	lo	syllable	K5d	
+38	le	syllable	K5d	
+39	lo	syllable	K5d	
+40	t	syllable	K5d	
+41	te	syllable	K5d	
+42	te	syllable	K5d	
+43	tu	syllable	K5d	
+44	ti	syllable	K5d	
+45	ta	syllable	K5d	
+46	ti	syllable	K5d	
+47	to	syllable	K5d	
+48	te	syllable	K5d	
+49	to	syllable	K5d	
+50	n	syllable	K5d	
+51	ne	syllable	K5d	
+52	ne	syllable	K5d	
+53	nu	syllable	K5d	
+54	ni	syllable	K5d	
+55	na	syllable	K5d	
+56	ni	syllable	K5d	
+57	no	syllable	K5d	
+58	ne	syllable	K5d	
+59	qua	syllable	K5d	
+60	d/f	syllable	K5d	
+61	de/fe	syllable	K5d	
+62	de/fe	syllable	K5d	
+63	du/fu	syllable	K5d	
+64	di/fi	syllable	K5d	
+65	da/fa	syllable	K5d	
+66	di/fi	syllable	K5d	
+67	do/fo	syllable	K5d	
+68	de/fe	syllable	K5d	
+69	do/fo	syllable	K5d	
+70	r	syllable	K5d	
+71	re	syllable	K5d	
+72	re	syllable	K5d	
+73	ru	syllable	K5d	
+74	ri	syllable	K5d	
+75	ra	syllable	K5d	
+76	ri	syllable	K5d	
+77	ro	syllable	K5d	
+78	re	syllable	K5d	
+79	ro	syllable	K5d	
+80	c/b	syllable	K5d	
+81	ce/be	syllable	K5d	
+82	be/ce	syllable	K5d	
+83	ciu/bu	syllable	K5d	
+84	ci/bi	syllable	K5d	
+85	cia/ba	syllable	K5d	
+86	ci/bi	syllable	K5d	
+87	bo	syllable	K5d	
+88	ce/be	syllable	K5d	
+89	cio/bo	syllable	K5d	
+90	gn	syllable	K5d	
+91	gne	syllable	K5d	
+92	gne	syllable	K5d	
+93	gnu	syllable	K5d	
+94	gni	syllable	K5d	
+95	gna	syllable	K5d	
+96	gni	syllable	K5d	
+97	che/chi	syllable	K5d	
+98	gne	syllable	K5d	
+99	gno	syllable	K5d	
+6	d/f	letter	added	added: d/f (bare consonant)
+8	c/b	letter	added	added: c/b (bare consonant)
+9	e	word	sure	e: 1 digit, dotted or not; K5d has 9 = o, never attested as a letter; used 12 times, 0 dotted
+30	questo	word	sure	questo: written 30 then 00 (the 3 keeps one zero); used 4 times, 4 dotted
+40	quel	word	sure	quel: written 40 then 00 (the 4 keeps one zero); used 8 times, 7 dotted
+97	che	word	sure	che/chi (K5d has the same value); used 30 times, 30 dotted
+19	per	word	sure	per (K5d has the same value); used 7 times, 7 dotted
+49	non	word	sure	non; used 6 times, 6 dotted
+11	S.S.	word	sure	S.S. (Sua Santità, the Pope); upstream had S.M.; used 12 times, 12 dotted
+21	Imperatore	word	sure	Imperatore; used 6 times, 6 dotted
+87	connubio	word	sure	connubio (the marriage of priests the Emperor asks for); used 2 times, 2 dotted
+89	havere	word	sure	havere; used 2 times, 2 dotted
+79	qui	word	sure	qui; used 1 time, 1 dotted
+31	Re Cattolico	word	sure	Re Cattolico; used 1 time, 1 dotted
+45	V.S. Ill.ma	word	probable	V.S. Ill.ma; used 3 times, 3 dotted
+92	mi	word	probable	mi; used 1 time, 1 dotted
+20	e	word	probable	e; used 1 time, 1 dotted
+59	qua	prefix	sure	dotted special code at the start of a word
+69	que	prefix	sure	dotted special code at the start of a word
+79	qui	prefix	sure	dotted special code at the start of a word

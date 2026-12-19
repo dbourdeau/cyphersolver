@@ -9,9 +9,9 @@ Split by key from leticia1932/reading_1932b.md in the maintainer review of 9 Dec
 
 ## P15: GARV..2.2.1 f. 15r, Florencia 15/6/1932, Coronel Rodríguez -> Telegrafista Presidencia (Presidencia (tables swapped))
 
-recibí clave y está bien entendida dígame si el {general} balcázar le llevó la traducción en mi cifrado para el dr olaya herrera ‹ef› el cual ‹intece› solo lo tiene practicarla más {para} ‹ra› llegado el caso no demorar traducción amigo y servidor «Coronel Rodríguez.»
+recibí clave y está bien entendida dígame si el general balcázar le llevó la traducción en mi cifrado para el dr olaya herrera ‹ef› el cual ‹intece› solo lo tiene practicarla más para llegado el caso no demorar traducción amigo y servidor «Coronel Rodríguez.»
 
-Notes: Faint ink: most slips are probably transcription doubts, not keying. 'rrcibi llave' = recibí clave; 'geuelal' = general (probable), then 'balcazar' = Balcázar (General Balcázar is also in reading.md); 'ef', 'intece', 'ra' unresolved; 'e llaso' = el caso. The telegraphist is asked whether General Balcázar brought Dr. Olaya Herrera the 'traducción' (decipher sheet) of Rodríguez's cipher.
+Notes: Faint ink: most slips are probably transcription doubts, not keying. 'rrcibi llave' = recibí clave; 'geuer al' = general (one slip, u for n; the 10th letter of the group re-read c, not o, on a shape sheet of 16 Dec 2026, issue #2542), then 'balcazar' = Balcázar (General Balcázar is also in reading.md); 'ef', 'intece' unresolved; 'pr ra' read as one word, 'para' (one slip; c of group 2 confirmed on the same sheet), where it was 'para' (probable) + 'ra' (unresolved); 'e llaso' = el caso. The telegraphist is asked whether General Balcázar brought Dr. Olaya Herrera the 'traducción' (decipher sheet) of Rodríguez's cipher.
 
 ## P133: GARV..2.3.2 f. 133r, n° 298, Puerto Asís 22/10/1932, General Rodríguez -> Presidente (Presidencia)
 
@@ -21,9 +21,9 @@ Notes: 'tengugobberno' = tenga su gobierno (probable, letters dropped); 'respfct
 
 ## P134: GARV..2.3.2 ff. 134r-135r, Bogotá 23/10/1932, Olaya Herrera -> Gral. Amadeo Rodríguez (Presidencia with the f. 9r correction)
 
-«Refiérome su atento telegrama de ayer.» por ahora su acción debe limitarse a mantener tropas en buen estado ánimo cuidar de la salud de ellas conservar dentro de lo posible comunicaciones con caucayá y lugares intermedios estar en contacto con ‹goberbynumb› pasto para que se haga activamente trasporte gasolina y víveres punto si usted desea ‹remar› detalles sobre situación para formar su juicio hay tiempo para que venga a bogotá como la vez pasada dejando {interinamente} encargado al coronel rico ya que seráme grato darle {informaciones} detalladas «Favor acusar recibo. Olaya Herrera. Presidente República.»
+«Refiérome su atento telegrama de ayer.» por ahora su acción debe limitarse a mantener tropas en buen estado ánimo cuidar de la salud de ellas conservar dentro de lo posible comunicaciones con caucayá y lugares intermedios estar en contacto con gobernador pasto para que se haga activamente trasporte gasolina y víveres punto si usted desea ‹remar› detalles sobre situación para formar su juicio hay tiempo para que venga a bogotá como la vez pasada dejando {interinamente} encargado al coronel rico ya que seráme grato darle {informaciones} detalladas «Favor acusar recibo. Olaya Herrera. Presidente República.»
 
-Notes: Bogotá follows the hand correction of f. 9r (T, column 2 = q). 'goberbynumb' unresolved (gobernador ... ?) before 'Pasto'; 'remar' unresolved ('si usted desea ... detalles'); one-letter slips: sstado, activamentj, jubcio, cxmo, detando, yncargado, detalladaa; interinamente and informaciones have two slips (probable).
+Notes: Bogotá follows the hand correction of f. 9r (T, column 2 = q). 'gobernador' before 'Pasto': the group read with 11 letters (tlnooobzpjo, 'goberbynumb') is 10 letters, the overstruck o/b being one (shape sheet of 16 Dec 2026, issue #2542); tlnoobzpjo decodes exactly to gobernador, which 'con gobernador Pasto' in P165 confirms; 'remar' unresolved ('si usted desea ... detalles'); one-letter slips: sstado, activamentj, jubcio, cxmo, detando, yncargado, detalladaa; interinamente and informaciones have two slips (probable).
 
 ## P165: GARV..2.3.2 f. 165r, n° 359, Puerto Asís 27/10/1932, General Rodríguez -> Presidente (Presidencia)
 
@@ -47,14 +47,16 @@ Notes: 'du' = su; 'mocoz' = Mocoa; 'peruqha' = peruana (probable); 'consuntado',
 
 | piece | words | certain | probable | restored | unresolved | % certain | letters |
 |---|---|---|---|---|---|---|---|
-| P15 | 43 | 38 | 2 | 0 | 3 | 88.4 | 195 |
+| P15 | 42 | 40 | 0 | 0 | 2 | 95.2 | 195 |
 | P133 | 24 | 18 | 4 | 0 | 2 | 75.0 | 164 |
-| P134 | 81 | 77 | 2 | 0 | 2 | 95.1 | 426 |
+| P134 | 81 | 78 | 2 | 0 | 1 | 96.3 | 425 |
 | P165 | 100 | 97 | 3 | 0 | 0 | 97.0 | 631 |
 | P168 | 20 | 19 | 1 | 0 | 0 | 95.0 | 124 |
 | P33 | 49 | 46 | 3 | 0 | 0 | 93.9 | 287 |
-| TOTAL | 317 | 295 | 15 | 0 | 7 | 93.1 | 1827 |
+| TOTAL | 316 | 298 | 13 | 0 | 5 | 94.3 | 1826 |
 
-ff. 134r-135r and 165r pass the 95% rule on their own; f. 168r is a short passage (124 letters); f. 15r (faint), f. 133r and f. 33r are read in part.
+Recount of 17 Dec 2026 (issue #2542): general (P15) and gobernador (P134) after the shape sheet, and 'pr ra' read as one word 'para' (P15, 43 -> 42 words); 295/317 -> 298/316. The contributor's further re-reads (informaciones and the P33 re-segmentation 'exteriores estudia', which need Bogotá's variant i = n, and two more words not listed in the issue) are not counted: the sheet could not confirm the variant cell, and the reader saw an n struck and replaced by u in the margin gloss.
+
+ff. 134r-135r, 165r and (after the recount of 17 Dec 2026) 15r pass the 95% rule on their own; f. 168r is a short passage (124 letters); f. 133r and f. 33r are read in part.
 
 Choice of variant (contributor's note, kept): the decoding mode of each telegram was chosen after decoding, piece by piece, as the one that gives Spanish; it was not fixed in advance, and no pre-registered test covers this key (only the worked example AMADE ORODR of the telegraphist's letter checks it independently). Bogotá's telegrams (ff. 134r-135r, 168r, 33r) are read with the hand correction of f. 9r (column 2, cipher 'q' = t: 9 occurrences, one of which may be j); Rodríguez's October telegrams (ff. 133r, 165r) with the uncorrected table (column 2, 'g' = t: 11 occurrences); his June telegram (f. 15r) with the two tables swapped.

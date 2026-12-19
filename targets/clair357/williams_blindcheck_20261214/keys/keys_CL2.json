@@ -1,0 +1,76 @@
+{
+ "sheet": "CL2",
+ "written": "2026-12-14T21:52:42",
+ "order": [
+  "d2_aussy",
+  "d1_des",
+  "d2_ret"
+ ],
+ "items": {
+  "d2_aussy": {
+   "what": "control: aussy (clear text f.167v l.15)",
+   "expected": "aussy",
+   "kind": "control"
+  },
+  "d1_des": {
+   "what": "clair357 A7a: clear 'des' before figures (envoye des ...)",
+   "expected": "des",
+   "kind": "test"
+  },
+  "d2_ret": {
+   "what": "control: retirent",
+   "expected": "retirent",
+   "kind": "control"
+  }
+ },
+ "options_as_shown": {
+  "d2_aussy": [
+   "ainsy",
+   "aussy",
+   "aussi tost",
+   "Can't tell"
+  ],
+  "d1_des": [
+   "les",
+   "ses",
+   "des",
+   "Can't tell"
+  ],
+  "d2_ret": [
+   "retournent",
+   "retiennent",
+   "retirent",
+   "Can't tell"
+  ]
+ },
+ "boxes": {
+  "d2_aussy": [
+   "d2",
+   [
+    190,
+    35,
+    155,
+    75
+   ]
+  ],
+  "d1_des": [
+   "d1",
+   [
+    445,
+    90,
+    125,
+    65
+   ]
+  ],
+  "d2_ret": [
+   "d2",
+   [
+    420,
+    40,
+    215,
+    65
+   ]
+  ]
+ },
+ "note": "v2: box for d2_ret moved left to cover whole word, before sheet sent"
+}

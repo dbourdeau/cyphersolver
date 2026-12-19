@@ -36,7 +36,7 @@ Liang Qichao, with many people, is going from Guangxi into Yunnan. Tiesheng (Niu
 
 ## 0402 | 17 March 1916 | Shanghai → “Rosamonda”, Tokyo (34 words, two forms) | JACAR B03050088200, PDF page 20
 
-Received the 110,000 in gold. Guangxi did, on the 15th, cable its break with the Central [government]. Tian [Tong] is taking on Hubei: yesterday 3,000 yuan were remitted; 15,000 are needed in all, which I shall give. Hunan, beyond its original allotment, needs another 20,000; I give it to Lin tomorrow. The Jiangxi troops need funds to rise: they are ready. In Shanghai the rival faction is very active; we intend to speed up preparations. Wang Tong[yi]'s plan: when can it be launched? Can he come to Shanghai to confer?
+Received the 210,000 in gold. Guangxi did, on the 15th, cable its break with the Central [government]. Tian [Tong] is taking on Hubei: yesterday 3,000 yuan were remitted; 15,000 are needed in all, which I shall give. Hunan, beyond its original allotment, needs another 20,000; I give it to Lin tomorrow. The Jiangxi troops need funds to rise: they are ready. In Shanghai the rival faction is very active; we intend to speed up preparations. Wang Tong[yi]'s plan: when can it be launched? Can he come to Shanghai to confer?
 
 ## 0392b | 18 March 1916 | Shanghai → “Rosamonda”, Tokyo (40 words, two forms) | JACAR B03050088200, PDF page 10
 

@@ -177,6 +177,42 @@
     "from": "Constantinople",
     "to": "Stockholm"
    }
+  },
+  {
+   "id": "r0003590_image139",
+   "read": "not read",
+   "shelfmark": "National Archives of Sweden, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24, R0003590 image 139 (catalogue 2245)",
+   "date": "Pera i Constantinopel, 1/12 July 1738",
+   "year": 1738,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson, Constantinople -> the Swedish chancery president",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The image 139 cipher paragraph has no interlinear decipherment."
+   },
+   "length": {
+    "tokens": 119,
+    "distinct": 71,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_2026-12-12_image139/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://sok.riksarkivet.se/bildvisning/R0003590_00139",
+    "image_quality": "good",
+    "corrections": 1,
+    "notes": "Two independent passes on the same image. The image review favors 1437. 1098/1998 and 1606/1608 remain disputed in the collation."
+   }
   }
  ],
  "system": {
@@ -227,16 +263,18 @@
    "cleartext context"
   ],
   "attack": "archive decipherment",
-  "human_role": "WAINUT set the task (catalogue 1771) and the rules; AI language-model agents transcribed, built the code list, ran the held-out test, read and checked. No target-specific human intervention. No human palaeographer checked the text.",
+  "human_role": "WAINUT set the task (catalogue 1771) and the rules; AI language-model agents transcribed, built the code list, ran the held-out test, read and checked. No target-specific human intervention. No human palaeographer checked the text. Andrew Beling directed the image 139 work. GPT-6.2 Sol (high) made the separate image transcriptions, applied the published values and staged the reading. GPT-6.3 Astra (high) coordinated, compared the crops and favored 1437.",
   "tools": [
    "Riksarkivet IIIF images",
    "scripts in this folder (hard-EM segmentation, held-out test with shuffled control, decode, mark check)"
   ],
   "models": [
-   "AI language-model agents (WAINUT), viewing the images"
+   "AI language-model agents (WAINUT), viewing the images",
+   "GPT-6.2 Sol (high)",
+   "GPT-6.3 Astra (high)"
   ],
   "first_date": "2026-11-03",
-  "last_date": "2026-11-24"
+  "last_date": "2026-12-12"
  },
  "solution": [
   {
@@ -373,6 +411,36 @@
    ],
    "what": "Decision by Daniel Bourdeau, 2 Dec 2026 (PR #1142): Prabal Gupta's six value corrections applied to WAINUT's reading of images 255-260 as a dated addendum (addendum_2026-12-02/rebuild.py: key_corrected.tsv = key.tsv with 1462 nce + 1143 pri, 1021 f, 1601 stra, 1624 ku, 1529 b, 1173 ny; WAINUT's decode/make_reading/check_marks run unchanged on it). check_marks: no unmarked departure; 316 glossed words, confirmed 183 (57.9%), single/mixed 47 (14.9%), gloss alone 86 (27.2%), against 186/49/81. Puissances, instances and def: now follow the key; tems, pas, honorable, redoutable (1601/1624 places, proposed by Prabal Gupta as 1501/1524 misread, not checked on the images) and the written-out 'defensive' move to the gloss. WAINUT's files and the frozen held-out key unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Two independently frozen image 139 transcriptions agree at 116 of 119 groups. One review favors 1437 over 1457. Two digit pairs remain disputed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "solver",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Replayed the corrected first-system table and Prabal Gupta's Swedish gloss values and published reconciliation on image 139. The preferred collation gives 113/119 direct groups, with 112 independent of the two disputed digits.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "reading",
+   "what": "Aligned a provisional Swedish reading and marked English translation. 39/53 cipher words are exact under the published values and reviewed ink marks. 14 include a supplied letter, expansion, weak reading or gap.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #2534 (AI agent, for the maintainers): Johansson's 'Code 1' table (225 values) compared with key.tsv on the 141 groups of the postscript 263 + 264L: 60 agree, 51 are not in our key, 21 differ (ours single, mixed or a code word), 5 fill unresolved EM fillers by sense, 4 contradict confirmed values (1084 c/ci, 1220 a/e, 1624 ku/ble, 1639 dro/d). Held as a proposal in NOTES (addendum_2026-12-17_johansson/); key.tsv, statuses and counts not changed; the postscript stays decoded, not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -396,6 +464,12 @@
     "method": "key recovered based on adjacent plaintext",
     "extent": "none",
     "basis": "Separate Swedish gloss key extension (157 swedish_gloss + 50 bare_inferred in prabal_addendum/key_swedish.tsv) beside WAINUT's key.tsv: strict Tier-1 (243 groups) decodes 1,509/1,610 groups (93.7%: 1,431 swedish_gloss + 78 WAINUT) and yields 478/643 sure Tier-1 cipher words (74.3%) by prabal_addendum/scripts/verify_reading.py. All 11 pages duplicate the glossed copy on R0003582 images 029R to 035R and remain filed decoded, not read pending maintainer review."
+   },
+   {
+    "label": "Bare Swedish paragraph, image 139, 1/12 July 1738",
+    "method": "read with known key",
+    "extent": "none",
+    "basis": "Provisional partial reading using the published first-system key already linked to this correspondence. The reading awaits maintainer review."
    }
   ],
   "first_break": false,
@@ -446,6 +520,32 @@
     "note": "Swedish gloss runs of R0003582 images 18, 34, 50 (725 groups) and 11 unglossed pages p114R to p118R, p120L to p120R (1,610 groups) with 110 diacritic marks (Issue #924)",
     "date": "2026-11-24",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/924"
+   },
+   {
+    "who": "lccompany",
+    "role": "key or decipherment used",
+    "note": "First-system list rebuilt from interlinear French glosses, applied to image 139.",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "prabal",
+    "role": "key or decipherment used",
+    "note": "Published Swedish gloss values, reconciliation and diacritic rule applied to image 139.",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/924",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Two frozen transcriptions and the collated 119-group image 139 tape, with AI agents.",
+    "source": "https://sok.riksarkivet.se/bildvisning/R0003590_00139",
+    "date": "2026-12-12"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Provisional partial reading of image 139 from the existing first-system key with AI agents. 39/53 exact cipher words pending maintainer review.",
+    "date": "2026-12-12"
    }
   ],
   "texts": [
@@ -532,6 +632,26 @@
     "state": "decoded, not read",
     "summary": "Höpken and Carlson report late November to 19/30 December 1738 events in Constantinople: following Count Bonneval's exile, the Grand Vizier releases a captain's family; Ottoman insiders warn of the Grand Vizier's temperament during Ramadan while conferences conclude with the French Ambassador and troop levies continue; on 19/30 December the Porte's Dragoman visits at dawn and the envoys warn that further delay risks being taken by the King of Sweden for coldness.",
     "note": "Filed decoded, not read pending maintainer review (no self-authored reading_review). Strict Tier-1 key (243 groups = 157 swedish_gloss + 86 WAINUT, excluding bare_inferred 1462 and 1601) decodes 1,509/1,610 groups (93.7%: 1,431 swedish_gloss + 78 WAINUT) and yields 478/643 sure Tier-1 cipher words (74.3%) by prabal_addendum/scripts/verify_reading.py; Tier 1+2 (293 groups) decodes 1,604/1,610 groups (99.6%). All 11 pages duplicate the glossed copy on R0003582 images 029R to 035R (see prabal_addendum/check.md)."
+   },
+   {
+    "doc": "r0003590_image139",
+    "label": "1/12 July 1738 dispatch, bare paragraph on Riksarkivet image 139",
+    "transcription": [
+     "addendum_2026-12-12_image139/transcription.txt",
+     "addendum_2026-12-12_image139/pair.rows.tsv",
+     "addendum_2026-12-12_image139/sol.rows.txt"
+    ],
+    "decryption": "addendum_2026-12-12_image139/decryption.txt",
+    "reading": "addendum_2026-12-12_image139/reading_sv.md",
+    "translation": "addendum_2026-12-12_image139/reading_en.md",
+    "state": "decoded, not read",
+    "language": "sv",
+    "clear_markup": "{}",
+    "cipher_words": 53,
+    "holes": 14,
+    "read_share": 0.7358490566037735,
+    "summary": "Höpken and Carlson infer that the Emperor and the Porte may make a separate peace because the French ambassador had shared nothing with the English and Dutch ambassadors.",
+    "note": "Provisional candidate partial reading, withheld from counted readings pending maintainer review. The 39/53 word audit uses the collated digits, published first-system values and observed marks. The old target-wide estimate covers the previously recorded volume."
    }
   ],
   "key_file": [
@@ -579,6 +699,21 @@
     "item": "Catalogue 1772 and 1773 (Dorffler, Poland)",
     "blocker": "not-attempted",
     "detail": "Not worked; their described 2-3 digit numbers are not this code."
+   },
+   {
+    "item": "Image 139 two disputed digit groups",
+    "blocker": "workable",
+    "detail": "Line 5 group 5 1098/1998 and line 6 group 2 1606/1608 remain open."
+   },
+   {
+    "item": "Image 139 missing and weak values",
+    "blocker": "open-codes",
+    "detail": "Preferred tape leaves 1188, 1385, 1606 and 1628 unmapped. The values 1670 = s and 1747 = ie are mixed. The 14 marked words include supplied expansions."
+   },
+   {
+    "item": "Image 139 maintainer reading",
+    "blocker": "not-attempted",
+    "detail": "Separate provisional partial reading. Maintainer reading review is pending."
    }
   ]
  }

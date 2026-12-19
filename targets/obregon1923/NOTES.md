@@ -35,6 +35,8 @@ Training-only diagnostics on Groups `G01-G21` (`N = 105`, `V = 19`, `IC = 0.0699
 ## Transcription doubts
 
 - Group 22 (`jgnvf`, line 3, char 1): heavily overstruck letter across all three carbon copies; read: `j` (`e` in `Estado`); checked: image, decode, transcription (12x zoomed 3-witness audit plate on `fol. 241` shows clear `j` hook and dot, confirmed by independent Pass A/B transcription and mechanical decode).
+- Pound-like mark (issue 2221, 14 Dec 2026): a mark like a pound sign stands after "Serrano" and below "Afectuosamente" on fol. 241 (PDF p. 43). It lies outside the cipher stream and is not in the 28 groups; the transcription has no sign for it. Seen on the scan here, meaning not known.
+- Craig Vander Galien's check (issue 2221; with Gemini and OpenAI Codex as tools, all internal): the 28 groups and 139 letters agree with the transcription; the overstruck first letter of group 22 is j (nothing legible underneath); five characters are struck out between groups 26 and 27, as recorded; all 20 key values fit his reading. The six cipher letters with no occurrence in the text (b, e, l, m, o, w by his count) are not covered by any of this. The three copies are impressions of one typing, so the check adds no independent witness. No key or reading change.
 
 ## Escalation
 
