@@ -1,4 +1,4 @@
-# R10181, Fernández Durán to the marqués de San Felipe, El Pardo, 30 Nov 1718: reading by the integration (17 Dec 2026)
+# R10181, Fernández Durán to the marqués de San Felipe, El Pardo, 1 Nov 1718: reading by the integration (17 Dec 2026)
 
 The 122-entry key of issue #2537 (Vincent Johansson, 16 Dec 2026) applied to this folder's transcription of the three cipher pages (P4, P2, P3; 520 groups).
 Each line below is the decoded syllable stream of `decryption.txt` with the syllables joined into words **by the integration (an AI agent)**: the manuscript has no

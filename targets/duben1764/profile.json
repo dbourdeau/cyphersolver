@@ -1122,6 +1122,15 @@
    "kind": "verification",
    "what": "Propose ministère at 91R16 g17 on the merged reading 439. Replayed the March and June evidence and retained the conflict at 96 L10.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "crib",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Letter 90 (catalogue 1616), 92R11 g11-13 `504 352 136` read 'partie avec' (352 = je = ie, i and j not separated in the table), giving 'elle a lié sa partie avec tous [nos] [voisins]': proposed by Avi Schuckman with GPT-6.3 Astra (issue #2650); values checked in key_c02 and in Kvant's provenance table, digits checked by the maintainer on image 92 full size (17 Dec 2026). Probable; recorded in sysA_1616/letter90/README.md; word counts not changed until the next recount.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -1232,6 +1241,13 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/2019",
     "covers": "letter 90 (90R-93L)",
     "note": "With OpenAI Codex (PR #2019): image tests of the disputed digits at 90R05, 90R13, 90R17 g10, 92R15 g10 and 90R03, and replays of 732, the 91L additions and 91R16. Proposals only; none adopted into the key or the counts."
+   },
+   {
+    "who": "schuckman",
+    "role": "identification",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2650",
+    "note": "Proposed the one-word reading 'partie' at 92R11 of letter 90 (504 352 136, probable), assisted by GPT-6.3 Astra."
    }
   ],
   "method_basis": "Main target remains unsolved; separately, an existing archival key219 was applied to the printed1771 fragments, yielding a literal decode with uncertain expansions.",

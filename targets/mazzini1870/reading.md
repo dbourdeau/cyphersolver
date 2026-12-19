@@ -1,4 +1,4 @@
-# Reading, Mazzini to Sara Nathan 1870 cipher groups (catalogue 11039, 11040, 11043-11049)
+# Reading, Mazzini to Sara Nathan 1870 cipher groups (catalogue 11039, 11040, 11043-11049), and to Giuseppe Nathan (11062)
 #
 # Each letter: the passage with the cipher words in bold, clear text as printed in the edition, then the cipher words
 # in order (the line replay.py checks), one token per cipher group. A final '.' marks a word Mazzini abbreviated
@@ -58,3 +58,11 @@ Ora sentite. Se il convegno del 15 non muta colle sue determinazioni le mie inte
 I due non hanno da parlare se non di tentativi **orsiniani** nei quali non voglio aver che fare.
 
 ⟦orsiniani⟧
+
+## 11062: VMMMDCCXXXIV, to Giuseppe Nathan, vol. LXXXVII pp. 95-96 (printed [Londra], 24 maggio [1868]; reprinted vol. LXXXIX pp. 194-195 as VMMMMCXCI, [Genova], 24 maggio [1870], a Lugano)
+
+Clear text as given by Feng-Yi (Hamilton) Wang from vol. LXXXVII (pull request #2695); the cipher groups are this folder's transcription.
+
+Voi non potete — a meno d'assoluta necessità che non vedo — accettare l'onore che gli amici vi fanno. Ho **bisogno** **di** **voi** **altrove** — e ricordatevi che m'avevate autorizzato a disporre di voi. E d'altra parte non v'è danno. Avete fra **nostri** che può **guidare** — a dovere: parmi che **cech.**, etc. — **barb.**, etc. o altro **mil.**, etc. dovrebbe essere **capo** invece **vostr.**, etc. Voi vi terreste pronto a **part.**, etc. a **mio** **avis.**, etc. che potrebbe **giungev.**, etc. il **ventot.**, etc. Quanto a **moss.**, etc. persisto — a meno di assoluta necessità — persisto a dire che non dovrebbe **aver** **luog.**, etc. se non **dop.**, etc. **moss.**, etc. di **band.**, etc. **intern.**, etc. — o d'altro che può **acad.**, etc. — **tra** — **giorn.**, etc. In fretta, vostro Giuseppe.
+
+⟦bisogno di voi altrove nostri guidare cech. barb. mil. capo vostr. part. mio avis. giungev. ventot. moss. aver luog. dop. moss. band. intern. acad. tra giorn.⟧

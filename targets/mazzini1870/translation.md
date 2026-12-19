@@ -37,3 +37,7 @@ Listen now. If the meeting of the 15th does not change my intentions, would you,
 ## 11049: to Sara Nathan, Lugano, [Genoa], July 21st, [1870]
 
 The two are to speak of nothing but **Orsini-style** attempts, with which I want nothing to do.
+
+## 11062: to Giuseppe Nathan, [Genoa], 24 May [1870]
+
+You cannot, unless out of an absolute necessity which I do not see, accept the honour that our friends are offering you. I **need you elsewhere**, and remember that you had authorized me to dispose of you. And on the other hand there is no harm done. You have among **our men** someone who can **lead** properly: it seems to me that **Cech.** (Cecchi?), **Barb.** (Barbieri?) or another **mil[itary]** man should be **chief** in **your** place. You should hold yourself ready to **depart** at **my notice**, which could **reach you** on **the 28th**. As for the **move**, I persist, barring absolute necessity, in saying that it should not **take place** except **after** the **move** of the **internal bands**, or something else that may **happen**, within **days**. In haste, your Giuseppe.

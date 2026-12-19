@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "target": "figaro1882alice",
+ "title": "Le Figaro, Alice to Henri, 2 and 7 April 1882 (catalogue 5730, 5733)",
+ "documents": [
+  {
+   "id": "5730",
+   "shelfmark": "Le Figaro, Paris, 1882-04-02, personal notices, signed Anbie, Müller crop 18820402.jpg, catalogue 5730.",
+   "year": 1882,
+   "date": "1882-04-02",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "Daniel Navarro Leiva's published reading, linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "notices/5730/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820402.jpg",
+    "image_quality": "good",
+    "notes": "Cipher letters of the body, signature Anbie left out (counted by script from the transcription). Checked letter for letter against the crop and Navarro Leiva's transcription, 18 Dec 2026."
+   },
+   "read": "read"
+  },
+  {
+   "id": "5733",
+   "shelfmark": "Le Figaro, Paris, 1882-04-07, personal notices, signed Anbie, Müller crop 18820407-G.jpg, catalogue 5733.",
+   "year": 1882,
+   "date": "1882-04-07",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "unrelated source"
+    ],
+    "source": "Daniel Navarro Leiva's published reading, linked in NOTES.md."
+   },
+   "length": {
+    "tokens": 34,
+    "distinct": 13,
+    "unit": "letters",
+    "measured": true,
+    "file": "notices/5733/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820407-G.jpg",
+    "image_quality": "good",
+    "notes": "Cipher letters of the body, signature left out; the occurrence numbers printed above the words are transcribed on their own line. Checked against the crop and Navarro Leiva's transcription, 18 Dec 2026."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic"
+  ],
+  "summary": "Key-phrase substitution: the plain letter at alphabet position k is written as the k-th letter of the phrase ALICE EST BIEN MON GENTIL ..., so a phrase letter that occurs several times stands for several plain letters; the 7 April notice prints occurrence numbers above them. Daniel Navarro Leiva's key.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "used": true,
+   "where": "Daniel Navarro Leiva, Dani-Navarr0/Ciphers, Solved/Le Figaro/1882 Alice family (both notices solved 7 Dec 2026), linked in NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "None: a maintainer's integration of the review of issue #2727; no human sign check claimed.",
+  "models": [
+   "Anthropic Claude Opus 5.5 (review and integration: crops compared, key reapplied by script)"
+  ],
+  "tools": [
+   "Python 3"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "what": "Issue #2727 (lskarada) proposed a reading of 5730; the review found Navarro Leiva's published file (solved 7 Dec 2026) with the same plaintext and the key phrase, and his 7 April file (18820407-G) reading 5733 in full. The catalogue had called the 5730 file a partial proposal.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Both Müller crops opened; the transcriptions in notices/ match them letter for letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Navarro Leiva's key phrase reapplied by script: every letter of his reading is among the letters its cipher letter allows, except ic (5730, c printed for e), mnoev (5733, v for o) and cnaoit (5733, c2 for e2); lnaci (5730) a name not read. 5730 22/24, 5733 5/7 sure words.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "first_break": false,
+  "method_basis": "Daniel Navarro Leiva published the key phrase and both readings (7 Dec 2026); checked here against the crops and replayed.",
+  "contribution": [
+   "none"
+  ],
+  "verification": [
+   "key confirms"
+  ],
+  "fraction_read": 0.871,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "notices/*/reading.txt: 27 of 31 cipher words sure (5730 22/24, 5733 5/7); each bracketed word one hole; signatures not counted.",
+  "key_file": "key.tsv",
+  "key_evidence": "Navarro Leiva's key phrase ALICE EST BIEN MON GENTIL; the 7 April notice's printed occurrence numbers agree with it (his check).",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "key or decipherment used",
+    "date": "2026-12-07",
+    "source": "https://github.com/Dani-Navarr0/Ciphers/tree/cdf17d4ce8fbdca074f8004a14957670184c1dd9/Solved/Le%20Figaro/1882%20Alice%20family",
+    "note": "Key phrase and readings of both notices, solved 7 Dec 2026 (files Dimanche 2.4.1882 - 18820402.md and Vendredi 7.4.1882 - 18820407-G.md)."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
+    "note": "Cropped and indexed the Gallica facsimiles."
+   },
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2435",
+    "note": "Pointed to Navarro Leiva's 2 April file (issue #2435)."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5730",
+    "label": "5730 · 1882-04-02",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5730/transcription.txt",
+    "decryption": "notices/5730/decryption.txt",
+    "reading": "notices/5730/reading.txt",
+    "translation": "notices/5730/english.txt",
+    "summary": "Henri, I will always love you and be faithful; I have no money and Madame [?lnaci] is asking for it; answer at once. Alice.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 24,
+    "holes": 2,
+    "read_share": 0.917,
+    "floor_used": true,
+    "note": "22/24 cipher words, 2 holes (ic misprinted, the name lnaci). Short-text floor used.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2727 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "Navarro Leiva's reading of 18820402 checked word by word against Müller's crop under the key phrase ALICE EST BIEN MON GENTIL; 23 of 24 tokens read (ic as je, misprint), name lnaci open."
+    }
+   },
+   {
+    "doc": "5733",
+    "label": "5733 · 1882-04-07",
+    "state": "read",
+    "language": "fr",
+    "transcription": "notices/5733/transcription.txt",
+    "decryption": "notices/5733/decryption.txt",
+    "reading": "notices/5733/reading.txt",
+    "translation": "notices/5733/english.txt",
+    "summary": "No way to write: it costs eight francs a line. Alice.",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 7,
+    "holes": 2,
+    "read_share": 0.714,
+    "floor_used": true,
+    "note": "5/7 cipher words, 2 holes (printer slips in moye[n] and [f]rancs). Short-text floor used.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Integration of review round 17 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-18",
+     "note": "Navarro Leiva's reading checked against Müller's crop under the same key: a whole sentence, 'Pas moyen [d']écrire, coûte huit francs [la] ligne'; two printer slips marked as holes."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "5730 ic → [je] (misprint) and the name lnaci",
+    "blocker": "too-short"
+   },
+   {
+    "item": "5733 moye[n] and [f]rancs (printer slips)",
+    "blocker": "too-short"
+   }
+  ]
+ }
+}

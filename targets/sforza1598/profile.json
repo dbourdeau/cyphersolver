@@ -1279,7 +1279,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-14",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-18"
  },
  "solution": [
   {
@@ -1587,6 +1587,26 @@
    ],
    "what": "Probably found the period key sheet for family G (catalogue 2634): Cremona, Biblioteca Statale, ms. Albertoni 97, f. 47 (DECODE R2853), 'Cum Johanne bono de Mortario', Milan 6 Feb (year unclear on the small image: 1452 or 1453 by its place in the register, 1462/63 as three blind readers lean). The letters are signed Johannes Bonus and carry the sheet's null groups and bracket signs; Prabal Gupta's ciphertext-only key agrees on 243 of 357 paired signs of R5522 (cremona_key_f47.md). Two frozen tests of the sheet as a decoding key missed (R5516 0.086, bar 0.15; R5522 0.174 and 0.041, bar 0.20).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "contextual inference"
+   ],
+   "what": "Family H (catalogue 2635; issue #2689, Jakub Frąckiewicz): 4-gram anneal on R5551, then joint with R5561, then contextual joins and splits; 46 labels. Short Italian runs only: R5551 59 read, 16 holes, 24 unresolved spans; R5561 19, 8 and 14. Review: replay exact on every row, label counts agree, 58 sample centres land on the labelled shapes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Family H sensitivity replay (issue #2689): with four splits reversed (Xs->X, Mf->M, nn->n, mc->n), posono and promeso no longer come out; they depend on the split alphabet. Decoded, not read.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -1706,6 +1726,13 @@
     "date": "2026-12-12",
     "note": "period key sheet Albertoni 97 f. 47 identified as probably the key of family G and compared with Prabal Gupta's ciphertext-only key, with AI agents; two frozen decoding tests missed",
     "covers": "family G (catalogue 2634)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2689",
+    "note": "Family H (catalogue 2635, R5551, R5561): joint working key, rows, sign table, counted segmentation and sensitivity replay; decoded, not read. With an AI assistant; one AI-assisted reader."
    }
   ],
   "texts": [

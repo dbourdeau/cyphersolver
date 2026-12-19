@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "czestochowa1944",
+ "title": "Częstochowa Home Army Inspectorate, three cipher slips, 1944 (catalogue 4889, 4890, 4891)",
+ "documents": [
+  {
+   "id": "4889",
+   "read": "not read",
+   "shelfmark": "Archiwum Państwowe w Częstochowie, Inspektorat Armii Krajowej w Częstochowie, 8/399/0/-/41, fol. 3 (public scan 5)",
+   "date": "1944, according to the folder",
+   "year": 1944,
+   "country": "Poland",
+   "route": "unknown",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 83,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "4889.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14518857",
+    "notes": "Typewritten three-digit groups; all 83 agree with the scan; 677 and 274 typed over. Transcribed by Jakub Frąckiewicz with an AI assistant (Grok 4.7), issue #2716; checked against the public scan in review, 18 Dec 2026."
+   }
+  },
+  {
+   "id": "4890",
+   "read": "not read",
+   "shelfmark": "Archiwum Państwowe w Częstochowie, Inspektorat Armii Krajowej w Częstochowie, 8/399/0/-/41, fol. 6 (public scan 8)",
+   "date": "1944, according to the folder",
+   "year": 1944,
+   "country": "Poland",
+   "route": "unknown",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 25,
+    "distinct": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "4890.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14518857",
+    "notes": "Handwritten three-digit groups; all 25 agree with the scan. Transcribed by Jakub Frąckiewicz with an AI assistant (Grok 4.7), issue #2716; checked against the public scan in review, 18 Dec 2026."
+   }
+  },
+  {
+   "id": "4891",
+   "read": "not read",
+   "shelfmark": "Archiwum Państwowe w Częstochowie, Inspektorat Armii Krajowej w Częstochowie, 8/399/0/-/41, fol. 8 (public scan 10)",
+   "date": "1944, according to the folder",
+   "year": 1944,
+   "country": "Poland",
+   "route": "unknown",
+   "language": "unknown",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 33,
+    "unit": "code groups",
+    "measured": true,
+    "file": "4891.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14518857",
+    "notes": "Handwritten dotted pairs, left edge torn, four pairs under the archival stamp. Transcribed by Jakub Frąckiewicz with an AI assistant (Grok 4.7), issue #2716; checked against the public scan in review, 18 Dec 2026."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Three- and two-digit groups; the Home Army square family (Sanatorium square, short additive, first-column window) tested and ruled out; system unknown.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 10,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found for these slips (contributor's search: Jedynak 2016, the 2004 Częstochowa reprint; catalogue vetting of 8 Dec 2026). Contamination: none found, 18 Dec 2026."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frąckiewicz ran the attempt with an AI assistant; the review checked the transcriptions against the scans.",
+  "models": [
+   "Grok 4.7 (contributor's assistant)",
+   "Anthropic Claude Opus 5.5 (review and this folder)"
+  ],
+  "tools": [
+   "Python (contributor's keyword, additive and first-column searches, not posted)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Jakub Frąckiewicz (issue #2716) transcribed the three slips from the public scans: 4889 83 groups (75 types), 4890 25 groups, 4891 35 pairs. The review checked all 83 groups of 4889 and all 25 of 4890 on the scans (agree; 677 and 274 typed over), and 4891 in outline (stamp digits 89 24 02 58 unmarked in the issue; 89 could be 19).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Contributor's test 1: keyword search on the Sanatorium square (Jedynak 2016 docs 3-4), both coordinate orders, one digit of each triple dropped or digits regrouped into pairs; the search recovers same-length Polish controls; the slips score about -14 to -15, with the null of random pairs (Polish about -9). Scripts not posted; not rerun.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Contributor's test 2: a short digit additive (periods 1-3) on the Sanatorium square; recovers the additive on a control; the slips score about -14 to -17. Not rerun.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring",
+    "key-structure hypothesis"
+   ],
+   "what": "Contributor's test 3: a first-column window of the Iskra-Dog kind widened to ten digits; recovers an 83-letter control; the slips score with the null; 4890 driven to about -11 gives no Polish words. Not rerun.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "statistics",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "Contributor's test 4: no digit position is a check digit above chance; 83 tokens and 75 types are below the unicity of an unknown codebook, so no code values guessed. Review recomputed the counts and repeats (8 groups twice in 4889; 656 the only group shared with 4890; 46 and 12 twice in 4891).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "The known Home Army square family was tested against same-length controls and does not read the slips; no key or codebook is known.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2716",
+    "note": "Transcriptions of the three slips and four negative tests (Sanatorium square, additive, first-column window, check digit), with Grok 4.7."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4889, 4890, 4891: no key",
+    "blocker": "no-key-material",
+    "detail": "the Sanatorium square, a short additive and a first-column window fail against controls"
+   },
+   {
+    "item": "an unknown codebook",
+    "blocker": "too-short",
+    "detail": "83 tokens, 75 types"
+   },
+   {
+    "item": "4891 stamp and torn edge",
+    "blocker": "illegible",
+    "detail": "89 24 02 58 under the stamp; first pair of each line torn"
+   }
+  ]
+ }
+}

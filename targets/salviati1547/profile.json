@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "salviati1547",
+ "title": "Cardinal Giovanni Salviati to Francesco Olivo, Ferrara, 14 October 1547 (catalogue 2564): three cipher lines deciphered with Meister's key no. 55",
+ "documents": [
+  {
+   "id": "2564",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 385, c. 49r (PAD 385/0106_C_049_R)",
+   "date": "1547-10-14",
+   "year": 1547,
+   "country": "Italy (Duchy of Ferrara; copy in Florence)",
+   "route": "Ferrara -> Rome",
+   "places": {
+    "from": "Ferrara",
+    "to": "Rome"
+   },
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 141,
+    "distinct": 13,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/385/0106_C_049_R.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Yassin En Naimi (issue #2706): consensus of two independent transcriptions at 2000 px made with AI agents (Google Gemini, Anthropic Claude Opus 5.5, OpenAI Codex). Figures sampled and the dotted signs checked on the image here (Anthropic Claude Opus 5.5, 18 Dec 2026). The catalogue's 'two lines, about 70 tokens' is corrected to three lines, 141 figures. Length: 141 figures (dotted figures counted as their own signs), 72 cipher units after segmentation, 27 distinct units (replay.py)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-figure homophonic substitution with a single-figure b, dotted signs for doubled letters and a nomenclator of dotted figures (Meister 1906 no. 55).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": true,
+   "note": "A dot over a sign changes its value: dotted g = ss, dotted Q = tt, dotted 87 = che; Meister also prints dotted and barred variants of plain pairs (dotted 30 = a, barred 92 = e)."
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 2,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ],
+   "entries": 1
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "digit_groups": {
+   "separation": "contiguous"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No earlier decipherment of this copy found (catalogue vetting 13 Nov 2026; issue #2706; web search 18 Dec 2026). Meister (1906) prints the key only. Contamination: the key has been in print since 1906 (Meister no. 55, for Olivo and Salviati); its match to this leaf was made by the contributor on 18 Dec 2026."
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "cleartext context"
+  ],
+  "attack": "published key",
+  "human_role": "Yassin En Naimi directed the transcription, the key search and the reading (issue #2706). Maintainer fix of the reading order here.",
+  "tools": [
+   "Python (replay.py; the contributor's segmentation, decode and controls scripts, not filed)"
+  ],
+  "models": [
+   "Google Gemini, Anthropic Claude Opus 5.5 and OpenAI Codex (the contributor's AI agents: transcription, key search, decode, controls)",
+   "Anthropic Claude Opus 5.5 (PR review: key checked on the printed page, decode reproduced, image checked; this folder)"
+  ],
+  "first_date": "2026-11-12",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-11-12",
+   "kind": "sibling key",
+   "what": "Two held keys tried unchanged on the cipher (Babbi KEY_v2 and Pagni MdP 444, catalogue vetting block).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-11-13",
+   "kind": "literature search",
+   "what": "Catalogue vetting: DECODE, Tomokiyo, Lasry, the ASF inventory and the literature searched for a decipherment of the copy.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "The contributor transcribed the three cipher lines twice, independently, at 2000 px (141 figures, three dotted signs).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Meister 1906 no. 55, 'Cifra di mons. Francesco Olivo con il cardinale Salviati' (pp. 208-209), identified by the contributor as the key of this correspondence and applied unchanged.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "Pairs with a single 8 and three dotted signs give lebassi con tutti / più potete la opinione che pensiamo al papato / vadia in su altri come vi si è: 19 of 19 words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test",
+    "simulated annealing"
+   ],
+   "what": "Contributor's controls (not rerun here): under a 5-gram model of 16th-century Italian the printed key scores 2.62 bits/char against 5.77 for random keys and 5.43 for shuffled ciphertexts (1,000 each); a blind annealing attack without the table recovers 14 of 27 values and scores worse.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "PR review: all 27 values checked on Meister's printed pp. 208-209; decode reproduced from the transcription (141 figures, 72 units, replay 19/19 words exact); figures and dots sampled on the PAD 2000 px image.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "Reading order corrected on the leaf: the clear ', et fare ogni opera perché la cosa' ends the R2 line, so R3 follows it ('... perché la cosa vadia in su altri'). The contributor agreed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "Meister's printed key no. 55 (1906) is the cipher of Francesco Olivo with Cardinal Salviati, the two correspondents of this letter; the contributor matched it to the copy and it applies unchanged, every line closing with no figure left over.",
+  "key_evidence": "A key printed for this pair in 1906, applied without change, gives 19 of 19 Italian words.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [
+   "key confirms",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "role": "solution",
+    "note": "transcription (two passes), the match with Meister's key no. 55, the decode and the reading, with AI agents; credit form confirmed in the issue",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2706"
+   },
+   {
+    "who": "meister",
+    "role": "key or decipherment used",
+    "note": "Die Geheimschrift im Dienste der päpstlichen Kurie (1906), pp. 208-209, no. 55",
+    "published": true
+   },
+   {
+    "who": "mcbratney",
+    "role": "new cipher",
+    "note": "catalogue 2564, found in his Code Breaking project's sweep of the printed Carteggio universale inventories (sweep4, 10 Nov 2026) and vetted in his later backfill sweep of 13 Nov 2026 (PR #489)",
+    "date": "2026-11-10",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/489"
+   }
+  ],
+  "key_file": "key_meister55.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py / docs/_replay.py: 19 of 19 cipher words, 72 of 72 units exact.",
+  "codes_open": {
+   "open": 0,
+   "total": 1,
+   "tokens_open": 0
+  },
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "2564",
+    "label": "The three cipher lines of c. 49r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 19,
+    "holes": 0,
+    "read_share": 1.0,
+    "cipher_markup": "⟦⟧",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2706 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-18",
+     "note": "Meister 1906 no. 55 values checked on the printed pp. 208-209; decode reproduced from the transcription (141 tokens, 19/19 words); figures sampled on the PAD 2000 px image. The decipherment holds; the reading must follow the leaf's order (R3 after 'et fare ogni opera perché la cosa')."
+    },
+    "summary": "Salviati tells his secretary in Rome to dispel, with everyone, the belief that he is aiming at the papacy, and to do everything so that the matter falls on others."
+   }
+  ],
+  "notes": "Meister lists nulls (100 ... 600 and four signs); none occurs on this leaf. Meister's homophone counts per letter are larger than the leaf shows (a has four forms in print)."
+ }
+}
