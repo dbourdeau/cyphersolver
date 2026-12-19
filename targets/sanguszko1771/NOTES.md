@@ -6,7 +6,7 @@ held-out test (11 Dec 2026); the v2 key of 19 Dec 2026 is not covered by that te
 
 **Result first.** We rebuilt the key from the decipherment written between the lines by its first reader.
 - The key was built from lines C01-C07 only and frozen before the test. The plan and the freeze list were hashed and
-  time-stamped (RFC 3161, DigiCert, 23:15:20 GMT, 11 Dec 2026). The key then reproduced the held-out lines C08-C13:
+  time-stamped (RFC 3161, DigiCert, 23:15:20 GMT, 11 Dec 2026). The key then agreed with the decipherment of the held-out lines C08-C13:
   letter agreement S = 0.881 against a maximum of 0.276 for 1,000 permuted keys (bar 0.70 and 0.30 above the
   controls). Pass.
 - 35 of the 49 gloss words of the held-out lines come out letter for letter.
@@ -37,13 +37,14 @@ another AI agent session, 19 Dec 2026. No person has checked the transcription, 
 Archiwum Narodowe w Krakowie, Archiwum Sanguszków, teka 288/5. In DECODE it is R7523: sender "Sanguszko Józef",
 receiver "Sanguszkowa Barbara", 1600-1799, 2 images.
 
-**img33987 (folio 153)**
+**img33987 (folio 153)**: DECODE file IMG_R7523_I33986_P1.jpg (2541 x 3315). The labels img33987 and img33988
+used in this folder are local labels; the DECODE record serves the two images as IMG_R7523_I33986_P1 and _P2.
 - At the top right is the date "4 9bra" (4 November).
 - The page opens in clear Polish: "Znać z listu WXMciD iaką impressią uczyniła wiadomość wojny ...".
 - Then come 13 lines of cipher in grey-brown ink, each with the decipherment written above it in black.
-- The page ends in clear Polish: "... rzeki by mi przyszło samemu wyiechać to albo do Wro. albo Krolewca".
+- The page ends in clear Polish: "... ieżeli by mi przyszło samemu wyiechać to albo do Wro: albo Krolewca".
 
-**img33988 (folio 155)** is a double page of clear Polish, with the right half blank.
+**img33988 (folio 155)**, DECODE file IMG_R7523_I33986_P2.jpg, is a double page of clear Polish, with the right half blank.
 
 **Who and when**
 - The writer is presumably Józef Paulin Sanguszko (1740-1781), writing to his mother Barbara née Dunin (1718-1791).
@@ -72,7 +73,7 @@ abbreviation mark. The main values:
 |---|---|
 | a | 5, a flattened loop with a tail, and a long knotted diagonal (twice) |
 | b | delta with a crossed ascender |
-| c | open 4 |
+| c | open 4; also [n2], the 4-shape left unsplit (3 times) |
 | d | double loop (∞) |
 | e | 2, and Y (ę?) |
 | h | delta loop |
