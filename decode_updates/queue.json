@@ -18694,6 +18694,29 @@
   },
   "mazzini1863zugni": {
    "skip": "Not a DECODE record: seven letters printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale vols. LXXIV and LXXVI (catalogue 11051-11057, no decode_ids; PRIOR_ART.md found no DECODE record), as for the other Mazzini pages; nothing on DECODE to correct. Hold: Feng-Yi (Hamilton) Wang has not been asked about DECODE use of his transcription and reading."
+  },
+  "cotta1453": {
+   "writeup": "https://cyphersolver.com/cotta1453.html",
+   "key": {
+    "file": "targets/cotta1453/key_albertoni97_f48r.tsv",
+    "lang": "IT",
+    "how": "Pietro Cotta's key of 8 March 1453 in the Milanese chancery's key register (Cremona, Biblioteca Statale, ms. Albertoni 97 f. 48r; DECODE R2853 p. 61 and R9784), matched to the slip by its heading 'per zifra petri cotte'; transcribed from the DECODE image and tested blind with a time-stamped frozen protocol"
+   },
+   "cite": null,
+   "fields": {
+    "author": "Pietro Cotta (heading 'per zifra petri cotte' and 'me Pietro' in the cipher)",
+    "plaintext_lang": "Italian",
+    "date": "undated; after 8 March 1453 (the date of the key)"
+   },
+   "records": {
+    "R5495": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Cipher enclosure of Pietro Cotta, read with his key of 8 March 1453 (Cremona, Albertoni 97 f. 48r): 58 of 63 cipher words are the key's output, 5 carry a marked emendation. Ser Leonardo asked Cotta to have the Illustrious Lord the Doge (of Genoa, inferred) send him to Your Lordship; Cotta declined. Ends in clear 'data ut in litteris'. Sibling slips of the same hand and key: R5496-R5499, R5507; Cotta's letters with the same key: R5437, R5443, R5444, R5467.",
+     "reading": "decode_updates/decryptions/R5495.txt",
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {

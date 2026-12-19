@@ -1,11 +1,11 @@
 # cotta1453: Pietro Cotta's cipher slip "per zifra petri cotte" (Milan State Archives, Carteggio Visconteo-Sforzesco cart. 1598 no. 21; DECODE R5495; catalogue 2631, family D), read with his key in Cremona, ms. Albertoni 97, f. 48r
 
-Status: in progress. **Read in part** (method: read after matching with key from external sources). Not yet checked against Lydia Cerioni's edition of Sforza keys (1970) or the printed Sforza correspondence; a printed text of the slip is therefore not excluded.
+Status: read in part, open avenues. **Read in part, open avenues** (method: read after matching with key from external sources; 58 of 63 words, 19 Dec 2026). Not yet checked against Lydia Cerioni's edition of Sforza keys (1970) or the printed Sforza correspondence; a printed text of the slip is therefore not excluded.
 
 **Result first.**
 - **Registered test.** The frozen test passed in both blind arms. Character-trigram score of the decode: reader B -2.730 (1 of 1,000 shuffled keys at or above, z 2.8), reader C -2.665 (none of 1,000, z 3.1). The pass mark, written and time-stamped by DigiCert at 06:24:37 GMT on 14 Dec 2026 before any decoding, was p <= 0.05 in both arms and p <= 0.01 in at least one.
-- **Reading.** 62 words: 57 are the key's output (91.9%), 4 carry a marked emendation and 1 is unread (5 holes) (`docs/_replay.py`: reproduces, every difference marked). Nine of the 57 rest on values settled after the test (below); without them 48 of 62 (77%).
-- **Content.** Pietro writes that Ser Leonardo asked him to get "the Illustrious Lord" to send Leonardo to "Your Lordship"; Pietro did not think it right to act on it; Leonardo now says he will come in the morning; Pietro warns that nothing has been arranged from his side and believes Leonardo was sent to learn the recipient's intention. The slip ends in clear "data ut in litteris": it was a cipher enclosure to a dated letter that is not with it.
+- **Reading.** 63 words: 58 are the key's output (92.1%), 5 carry a marked emendation, none unread (5 holes) (`docs/_replay.py`: reproduces, every difference marked; 19 Dec 2026, after the two settlements of step 8). Twelve of the 58 rest on values or sign identifications settled after the test (below); without them 46 of 63 (73%). Before step 8: 57 of 62 (91.9%), one word unread.
+- **Content.** Pietro writes that Ser Leonardo asked him to get "the Illustrious Lord" the Doge (of Genoa, inferred) to send Leonardo to "Your Lordship"; Pietro did not think it right to act on it; Leonardo now says he will come in the morning; Pietro warns that nothing has been arranged from his side and believes Leonardo was sent to learn the recipient's intention. The slip ends in clear "data ut in litteris": it was a cipher enclosure to a dated letter that is not with it.
 
 ## The documents
 - **Slip:** Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 21 (DECODE record 5495, image img30558, 1766 x 930 px). Clear heading, by another hand at the top right, "per zifra petri cotte" ("by Pietro Cotta's cipher"); six lines of cipher signs; clear ending "dat(a) ut in l(itte)ris". No date, address, signature or decipherment on the slip. In the repository it is one of six records of sign family D of cart. 1598 (catalogue 2631: R5495-R5499, R5507), split from catalogue 1311 on 14 Nov 2026 by sign hand; nothing in that family was read before.
@@ -24,29 +24,48 @@ Status: in progress. **Read in part** (method: read after matching with key from
    - values chosen with context, marked here: L3 the 7 with an upright = b (A1.02; B had a new token, C read et) giving "bon"; L3 the lambda with bar = f (as C; B read pi) giving "farne"; the reversed c with bar and two dots = er in "Ser" and "opera" (both readers saw one dot, el); the X with a ring at the foot = word sign B03 (as C), whose header is not legible, given the value "che" from its four places ("Pietro che io", "che'l mandasse", "dicto che di matina", "intenda che da noi").
 7. **Reading** (`reading_r5495.md`), translation (`translation_en.md`), replay (`replay.py`; `python3 docs/_replay.py cotta1453`: reproduces). `docs/_validate.py`: random keys z 7.0 (p 0.005); verdict "underdetermined" because a key refitted to shuffled text comes close on 205 tokens; the key here is the archive's, not fitted.
 
+8. **Second settlement from the sibling letters (19 Dec 2026, after the test, from context; images not seen again: the DECODE login of this environment had expired).**
+   - L2 `3^ Phi L@ 3^`, read "e [..]" until now: Cotta's letters of cart. 1597 with the same key (`targets/cotta1453b/`) spell "duxe" seven times as a d sign (`9h` or `3`) then `Phi L@ =` ("lo duxe", "esso duxe"). The word is *duxe*, "Doge"; both blind readers saw a bar over its first 3 (`3^`, e), so the d is marked as a corrected letter: `[d]uxe` (one hole). The outside reader of issue #2552 sees a plain 3 there.
+   - L6, the sign settled in step 6 as B04 *como*: both blind readers had given it a new token (B `{arcv-~}`, C `{arc_o_bar_wave}`: lead-in, ring, long bar with a wave beneath). Blind reader I in cotta1453b (R5437 L02, R5443 L04 and L17) and reader D in R5499 drew the same sign and took it as B09 *quando*, where the sense wants *la Signoria Vostra* ("che al tuto ___ debia essere adiutata", with a feminine participle; "che ___ habia qui quela subventione"). It is word sign B11 (arc, v and two joined minims, header "la e vra"; the outside reader's description of B11 is the same). L6 now reads "de la Signoria Vostra. Gli sia avixo." Transcription token changed from `arcz` to `arcva`.
+   - Replay: 63 words, 58 exact, 5 marked, 0 unread (92.1%). Neither change is covered by the frozen test of step 4.
+
 ## What the slip says (read vs inferred)
-- Read: "Ser Leonardo haveva richiesto me Pietro che io vedesse impetrare dal Illustre Signore e [..] che'l mandasse da Vostra Sig[n]oria. Ad noi non è parso per bon rispecto farne opera. Poi n'd ha dicto che di matina vegnirà; l'avisemo azò essa intenda che da noi non è pr[o]beduto, et crediamo sia mandato per intende[r] d[e] la intentione de como gli sia avixo. Data ut in litteris."
-- Inferred: "Pietro" is Pietro Cotta (heading and key). The date is after 8 March 1453 (the key) and before Cotta's next key or his death; the "Illustrious Lord", Ser Leonardo and the recipient are not identified. "Vostra Signoria" with "Illustre Signore" in the third person suggests the recipient is not the Duke himself, or that the Illustrious Lord is another prince; not settled.
+- Read: "Ser Leonardo haveva richiesto me Pietro che io vedesse impetrare dal Illustre Signore [d]uxe che'l mandasse da Vostra Sig[n]oria. Ad noi non è parso per bon rispecto farne opera. Poi n'd ha dicto che di matina vegnirà; l'avisemo azò essa intenda che da noi non è pr[o]beduto, et crediamo sia mandato per intende[r] d[e] la intentione de la Signoria Vostra. Gli sia avixo. Data ut in litteris."
+- Inferred: "Pietro" is Pietro Cotta (heading and key). The date is after 8 March 1453 (the key) and before Cotta's next key or his death; the "Illustrious Lord" is the Doge ("Illustre Signore duxe"), and since Cotta's other letters with this key report from Genoa on "lo duxe" (cotta1453b) he is taken to be the Doge of Genoa, Pietro Campofregoso (Doge 1450-1458, Wikipedia); that settles the earlier doubt about a prince named in the third person. Ser Leonardo and the recipient ("Vostra Signoria", presumably Francesco Sforza, whose chancery kept the slip) are not identified.
 
 ## Transcription doubts
-- The reading and the settlement are one reader's (the building agent, Claude Opus 5.5); the two blind transcriptions are independent of it and of each other.
-- Key: the alphabet's last column (header read "et", sign `ii=`), the row-3 stroke between p and q, word signs B02 (de or che), B03 (header not legible) and B11 (read la Signoria vostra); the e-syllables D1.16 (ef) and D1.23 (es) differ by one dot.
-- Slip: L1 `rc:` in "Ser" (one dot seen by both readers); L2 `Phi L@` in "uxe"; L3 `7/` in "bon" (B: new shape, C: `J+`); L3 lambda with bar or pi in "farne"; L3 `o3v` (op) against `8` (og); L3 and L5 `rc:`/`rc'` (er/el) in "opera" and "intendel"; L5 `lam@` (p) before "rbeduto".
-- Images: DECODE's images (slip 1766 x 930 px; key opening 1754 x 1197 px, about 880 px a page). DECODE records need a free DECODE account; no image is in this folder.
+Images: DECODE's (slip 1766 x 930 px; key opening 1754 x 1197 px, about 880 px a page), looked at enlarged by the building agent for the settlement of 14 Dec 2026; not looked at again on 19 Dec 2026 (the DECODE login of this environment had expired). No image is in this folder. The two blind transcriptions (B, C) are independent of the settlement and of each other; the settlement is one reader's.
+- `3^` first sign of L2 "duxe" - read: [d] (marked as corrected); checked: image (14 Dec, bar seen), decode, transcription (B and C both `3^`; outside reader plain `3`); sibling spelling of "duxe" in cotta1453b supports d. Open: the bar needs a second look.
+- L6 word sign `arcva` (B11) - read: la Signoria Vostra; checked: image (14 Dec, first taken as B04), decode, transcription (B `{arcv-~}`, C `{arc_o_bar_wave}`, both new tokens); the same sign in cotta1453b and R5499 stands where the sense wants la Signoria Vostra. Settled after the test.
+- `rc:` in "Ser" (L1) and "opera" (L3) - read: er; checked: image (two dots on enlargement), decode, transcription (B and C saw one dot, el).
+- `7/` in "bon" (L3) - read: b (A1.02); checked: image, decode, transcription (B new shape `{2/}`, C `J+`).
+- `7/` in "pr[o]beduto" (L5) - read: b (A1.02, C `7i`); checked: image, decode, transcription; reader B's catalogue gives A1.02 b and D2.14 oc the same token, and oc would give "proceduto" with no emendation (the outside reader's reading). C tells the two apart (`7i` b, `7-` oc) and saw b. Open.
+- lambda with bar in "farne" (L3) - read: f; checked: image, decode, transcription (C lambda with bar, B pi).
+- `o3v` in "opera" (L3) - read: op; checked: image, decode, transcription (B `o3v`, C `o3v`; alternative `8`, og).
+- `rc' 3` in "intende[r] d[e]" (L5) - read: el, d, with r and e marked; checked: image, decode, transcription (B `rc' 3`, C `J-' 3`; outside reader `rc: 3^`, "intendere"). Open.
+- `lam@` before "rbeduto" (L5) - read: p; checked: image, decode, transcription (B and C `lam@`).
+- `X` with a ring at the foot (`arck`, word sign B03; L1, L2, L4 twice) - read: che; checked: image (key header not legible), decode, transcription (B `{Xo}`, C `arcX`). Value from four contexts and the sibling letters.
+- key cells: the alphabet's last column (header read "et", sign `ii=`), the row-3 stroke between p and q, B02 (de or che), B11 (header "la e vra") - read: as in `key_albertoni97_f48r.tsv`; checked: image (key at DECODE resolution), decode; none of the doubtful cells except B11 is used in this slip.
 
 ## Rules of the key, as used
 - One token per sign, compound syllable signs as one token, as the readers wrote them; token to value by `key_albertoni97_f48r.tsv` (position, reader B's token, value, shape, note); the first position holding a token wins; nulls read as nothing; clear text kept apart.
 
 ## Remaining gaps
-- L2 "e uxe" (`3^ Phi L@ 3^`): "uxe" not understood - blocker: workable
-- word sign B03: header not legible at DECODE resolution; value "che" from four contexts - blocker: workable (a better image of f. 48r)
-- small marks settled after the test (er/el dots, b in "bon", f in "farne") - blocker: workable (a better image of f. 48r)
-- date, recipient, Ser Leonardo and the Illustrious Lord not identified; the covering letter ("data ut in litteris") not found - blocker: workable
+- L2 `[d]uxe`: the first sign seen with a bar (e) by both blind readers, plain (d) by the outside reader - blocker: workable (a look at the slip on the DECODE image; the login of this environment had expired on 19 Dec 2026)
+- L3 `Sig[n]oria`, L5 `pr[o]beduto` and `intende[r] d[e]`: three marked words; the slip shows no n and no o as transcribed, and `rc' 3` (el, d) where the outside reader sees `rc: 3^` ("intendere") - blocker: workable (the same image check; may be the writer's own spelling)
+- word sign B03: header not legible at DECODE resolution; value "che" from four contexts here and its use in cotta1453b; the outside reader reads the header "che" - blocker: workable (a better image of f. 48r)
+- small marks and word signs settled after the test (er/el dots, b in "bon", f in "farne", B03 che, B11 in L6) are not covered by the frozen test - blocker: workable (a better image of f. 48r, or a new held-out test on a sibling letter with `tools/holdout/`)
+- date, recipient and Ser Leonardo not identified (the Illustrious Lord is the Doge of Genoa, inferred); the covering letter ("data ut in litteris") not found - blocker: workable (the cart. 1598 covering letters and the printed Genoa dispatches)
 - the other five slips of family D (R5496-R5499, R5507): an outside reading of 16 Dec 2026 exists (issue #2552, see "Outside readings of the five further slips" below) and is not yet checked by a second reader - blocker: workable
-- printed literature not checked: Cerioni 1970 and printed Sforza correspondence - blocker: needs-physical-access
+- printed literature not checked: Cerioni 1970 and printed Sforza correspondence - blocker: needs-physical-access (in copyright, not online; archive.org search empty, HathiTrust refused a script)
 
 ## Escalation
-[x] known-keys: the period key found in Albertoni 97 and applied (frozen test passed). [ ] better image of f. 48r not yet requested. [ ] family D siblings not yet decoded. [ ] Cerioni 1970 not seen.
+- [x] siblings: Cotta's letters of cart. 1597 (cotta1453b, same key) and the five family D slips of issue #2552 opened; they settled L2 "duxe" and the L6 word sign (step 8)
+- [n/a] clear-pages: the slip's only clear words are its dating formula "data ut in litteris"; no clear copy or decipherment is on the record
+- [x] known-keys: the period key found in Albertoni 97 and applied (frozen test passed)
+- [x] print: archive.org full-text search for Cerioni and for "Pietro Cotta" with Genova, 19 Dec 2026: nothing; HathiTrust answered 403 to a script; Cerioni 1970 not online
+- [ ] key-rebuild: the lambda and ef proposals of issue #2552 not tested on the images
+- [ ] retry: the marked words to be checked on a better image
 
 ## Outside readings of the five further slips and a key revision proposal (issue #2552, Jakub Frąckiewicz, 16 Dec 2026; added 17 Dec 2026)
 
