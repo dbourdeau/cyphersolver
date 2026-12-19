@@ -1,6 +1,6 @@
 # pondichery1759 — Duval de Leyrit (probable) to the Directors of the Compagnie des Indes, Pondichéry, 11 Nov 1759 (ANOM COL C2 95)
 
-**Status: not read. Key partial, not validated.** The interlinear glosses of the time give about 36 sure and 49 probable number-to-word pairs on files 092-094 (declared counts; a mechanical recount of the transcription files gives 36 and 47, see the corrections section), and 16 of the probable pairs are labelled human-confirmed after a human re-reading that is not a strict validation (see « Human re-reading, planche 203b »). No measure was run (see below). Text only: no image or image derivative is in this folder.
+**Status: not read. Key partial, not validated.** The interlinear glosses of the time give 36 sure gloss occurrences on files 092-094 (mechanical recount of the transcription, 19 Dec 2026), plus 27 pairs labelled human-confirmed after independent human re-readings that are not a strict validation (16 on planche 203b, 11 on planche 203c; see the sections below), and 15 other probable occurrences. No measure has been run yet; a held-out test is frozen and waits for its single measurement (see « Held-out test v1 »). Text only: no image or image derivative is in this folder.
 
 ## Document
 - Archives nationales d'outre-mer (Aix-en-Provence), COL C2 95 (Inde, correspondance générale, 1759-1760). IIIF files FRANOM82_…_095_NNN; the screening-sheet view number is file − 2.
@@ -12,7 +12,8 @@ A one-part numerical nomenclator of the Compagnie des Indes: codes of 1 to 3 dig
 
 ## Files
 - `T_092-094_glossed.txt`: transcription of files 092-094 (about 440 numbers), each gloss placed over the numbers its stroke spans, graded S/P/?.
-- `K_glosses_partial.tsv`: 49 entries (codes → gloss), grade and attestations.
+- `K_glosses_partial.tsv`: 49 entries (codes → gloss), grade and attestations (79 now has two lines, « le » and « à »).
+- `verification/`: frozen protocol, key, manifest and transcription of the held-out page (see « Held-out test v1 »).
 
 ## Prior art (checked 19 Dec 2026)
 - This repository (clone 80afc1b5af5 and origin/main 07657d3edbd): no hit for C2 95, Lally, Leyrit, Vandavachy/Wandiwash; « Pondich » only in an unrelated 1777 lead. No pull request or issue.
@@ -21,18 +22,18 @@ A one-part numerical nomenclator of the Compagnie des Indes: codes of 1 to 3 dig
 - The glosses on the letter are a partial decipherment of the time; the credit for them goes to the Company's decipherer (name unknown).
 
 ## Why no measure
-The protocol set for this target required at least 60 sure gloss pairs before hashing a protocol and holding out file 095. The only available images (IIIF full resolution, 3488 × 4955) are a bitonal microfilm scan: most glosses are faint, broken or partly lost, and their span (1 to 4 numbers) is often unclear. Only 36 pairs are sure. File 095 was set aside before it was read at full resolution (hashed decision, 19 Dec 2026) and remains unread, so it can still serve as a held-out portion.
+The protocol set for this target required at least 60 sure gloss pairs before hashing a protocol and holding out file 095. The only available images (IIIF full resolution, 3488 × 4955) are a bitonal microfilm scan: most glosses are faint, broken or partly lost, and their span (1 to 4 numbers) is often unclear. Only 36 pairs are sure when counted strictly (63 with the human-confirmed pairs). File 095 was set aside before it was read at full resolution (hashed decision, 19 Dec 2026). It has since been transcribed after the key was frozen, for the held-out test below.
 
 ## Remaining gaps
-- File 095 glosses and numbers: held out, not transcribed (blocker: workable).
-- About 57 doubtful glosses on files 092-094 (blocker: illegible on the microfilm; a better image would need physical access).
+- File 095: transcribed for the held-out test only, after the key was frozen; its glosses are not part of the key (see « Held-out test v1 »).
+- About 79 doubtful glosses (marked ?) on files 092-094 (mechanical count; the earlier declared figure of about 57 is superseded) (blocker: illegible on the microfilm; a better image would need physical access).
 - Right edge of file 093 (and 095): one number per line is lost in the gutter; the IIIF file is the only view (blocker: needs-physical-access).
 - Letter 2 (files 190-199), no glosses: not transcribed (blocker: workable).
 
 ## Escalation
 - Full-resolution images: done (IIIF full/max).
 - Printed edition: Martineau t. V done (not printed); Lally trial memoirs: not done.
-- Second, independent reader of the glosses: not done.
+- Second, independent reader of the glosses: one independent human reader on planches 203b and 203c; the disagreements of 203c were arbitrated by two further independent readers (see the sections below).
 - Sibling letters in the same Company code (C2 94-97 have no cipher, per a check of 19 Dec 2026): other C2 volumes not searched.
 
 ## Corrections after a human and a blind re-reading (19 Dec 2026)
@@ -54,6 +55,34 @@ A second review sheet (planche 203b: 25 questions, 6 witnesses with a known answ
 - **Test-retest.** Three of the 16 (f092 l14 Révolte, f092 l01 révolte, f093 l16 Bengale) had been corrected from the same reader's answers to the first planche, so that agreement is not independent in the strict sense.
 - **Counts.** Declared: 36 strict sure + 16 human-confirmed = 52, below the 60 needed to measure on the held-out folio (file 095, still unopened); probable pairs 49 declared, of which these 16 are a subset. The correction of f093 l10 does not change the declared sure count, because « de » stays sure through 95 at 13 other places. Mechanical recount of `T_092-094_glossed.txt` after this change: 36 sure and 47 probable gloss occurrences (37 and 46 before; the gap with the declared counts comes from how multi-number glosses and repeated glosses are counted).
 - **Class unchanged:** not read; key partial, not validated. No measure was run and no reading_review is claimed.
+
+## Human re-reading, planche 203c (19 Dec 2026)
+A third review sheet (planche 203c) submitted 22 probable pairs, with 3 witnesses of known answer, to the same independent human reader (Brice Dudout). Text only; no image is reproduced.
+- **Witnesses.** The word was right on 2 of 3 witnesses and the numbers on 3 of 3. The one wrong witness (f093 l10, « des » read for 791) is a single error of word; the sheet is judged valid.
+- **Promoted: 11 pairs**, labelled « human-confirmed (independent human reading, planche 203c) » in the remark column of `K_glosses_partial.tsv`: 926 que (092:2); 46 en (092:17); 374 que (093:15 and 094:26); 11 à (093:5, 092:14, 094:25); 95 de (093:10, a test-retest of planche 203b: same reading de/95); 269 en (093:16); 79 le (093:26); 905 si (093:22). For the codes already graded sure (926, 46, 374, 11, 95) the grade is unchanged and the label is in the remark; 269, 79 and 905 move from probable to human-confirmed.
+- **Not promoted: 11 pairs**, because the reader's answer differed from the expected reading. The reader had not seen the expected reading.
+- **Counts.** Mechanical recount of `T_092-094_glossed.txt` and of the table after this change: 36 sure gloss occurrences (unchanged), 42 probable (47 before), 79 doubtful (78 before). The 11 promoted occurrences were checked one by one against the transcription: all 11 are probable occurrences there. Declared figure: 36 strict + 16 (203b) + 11 (203c) = 63 sure or human-confirmed; the mechanical recount gives the same 63. Table: 15 sure, 19 human-confirmed, 11 probable, 4 doubtful entries (49 entries; before: 15, 16, 15, 2 = 48).
+- **Reader.** One reader for 203b and 203c, so these confirmations are independent of the transcription but not of each other.
+
+## Arbitration of the 203c disagreements (19 Dec 2026)
+The disagreements were read again by three independent readers: Brice Dudout, a blind Opus reader (who saw neither the transcription nor the answers), and Fable API in a single request. Rule: when two of the three readers disagree with the transcription, the transcription is corrected.
+- 303 de at 092:13: the gloss is written over 293, not 303 (two of three against the transcription). The table line is now 293 de (probable); the transcription is corrected.
+- 954 en (092:6, 093:10, 093:18): « en » is not confirmed; the readers see a single letter (u or a, perhaps an abbreviated « un »). The gloss is left unread (grade doubtful in the table, no gloss in the transcription).
+- 81 la: the attestation at 093:27 is illegible for the three readers and is removed (5 attestations become 4; the grade stays sure).
+- 79: the pair 79 « le » (093:26) is human-confirmed; 79 at 092:12 (« à » in the transcription, « Les » for Brice Dudout, « a/à » for the Opus reader, « le ou a » for Fable) is undecidable and is a separate doubtful line.
+- 957 à and 136 par stay probable; 136 par was read « par » by two of three readers. 791 les was confirmed at 094:07 and 093:10 by two of three readers (grade unchanged, 094:07 stays probable).
+- 46 en is contested by one independent reader, who reads a single letter (u or a) at 093:02 and 092:17; its grade in the table is unchanged (sure for the attestation at 092:3) and the contest is recorded in the remark.
+- Still doubtful: 46 en, 79 at 092:12, and 95/96 at 092:17 (the two homophones of « de »).
+- No reading_review is claimed.
+
+## Held-out test v1
+Frozen state, then the single measurement on file 095 (19 Dec 2026).
+- **Frozen key**: 34 groups, built only on files 092-094: 15 sure, 16 from planche 203b and 3 from planche 203c (269 en, 79 le, 905 si). Files `key_v1.tsv`, `PROTOCOL_v1.md` and `.json`, `holdout_v1.txt`, `reference_raw.txt`, `reference_v1.txt` and `filter_reference.py` are in `verification/`, hashed in `MANIFEST_v1.sha256` (SHA-256 of the manifest: 881c2ee9a51547c81ca7fcb211ba30cef2ce4dace4d8b2ce1c0fc25e4163f1fd). The folder is frozen and not edited after this freeze. This follow-up changes the table in this folder (promotions and corrections above) but not the frozen key.
+- **Protocol**: one measurement, metric group, threshold 0.85, margin 0.30 above the best of 200 controls, at least 8 counted groups.
+- **Counted groups**: 6, fewer than the 8 required, so the verdict is fixed in advance as « inconclusive » whatever the score. The measurement is still run once, for the record.
+**Result (single measurement, 19 Dec 2026, 12:45 UTC, after the freeze comment of 12:44:50 UTC on pull request 2766, `RESULT_v1.json`)**: group score 0.1667 (1 of the 6 counted groups), best of 200 controls 0.3333, control mean 0.0642, z = 1.17, 73 of 200 controls at or above the score, empirical p = 0.37. The bar (0.85, and 0.30 above the best control) is not met: **not validated**. Because only 6 groups were counted (8 required), the protocol classes the outcome as inconclusive, neither a pass nor a fail; it gives no support to the key on this page, and it does not show the key wrong either.
+- The six counted groups: 79 « le » matched; 269 « en » read « ne » twice; 558 « des » read « à »; 926 « que » read « qui »; 46 « en » read « à ». Descriptive only, not used to change the key: 926 carries both « que » and « qui » in f092-f094 and the key holds one value; 46 is the code one independent reader read as a single letter (u, a or à) at f093 l02 and f092 l17, and the reading of f095 is « à »; 269 « en » rests on f093 l16 and the planche 203c.
+- Coverage: 14 of 124 groups of f095 carry a code in the key; 34 groups have a gloss read; 6 have both. The transcription of f095 was made blind to the key by one reader. File 095 is now measured and cannot be used again as held-out; a corrected key needs a new passage and a new manifest.
 
 ## Credits
 Brice Dudout directed the work and, as an independent human reader, re-read the doubtful numbers (see the corrections above); Claude agents transcribed the images, built the table and made the blind re-reading. Images: ANOM, consulted online, not reproduced.

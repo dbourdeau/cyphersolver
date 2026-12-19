@@ -105,7 +105,7 @@
    "known plaintext"
   ],
   "attack": "archive decipherment",
-  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images and built the table. After the first transcription, an independent human reader (Brice Dudout) re-read the doubtful numbers; a blind re-reading by an agent at full resolution checked those answers. Four numbers were corrected and two grades lowered. The same reader then answered a second review sheet (planche 203b) as an independent human reader: the sheet is not valid under its pre-registered rule, and 16 pairs are labelled human-confirmed after a post hoc re-scoring (not a strict validation).",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images and built the table. After the first transcription, an independent human reader (Brice Dudout) re-read the doubtful numbers; a blind re-reading by an agent at full resolution checked those answers. Four numbers were corrected and two grades lowered. The same reader then answered two further review sheets as the independent human reader: planche 203b (not valid under its pre-registered rule; 16 pairs labelled human-confirmed after a post hoc re-scoring) and planche 203c (11 pairs confirmed; 11 of the 22 probable pairs submitted were not promoted, as disagreements). One reader for both sheets. The 203c disagreements were arbitrated by two further independent readers, a blind Opus reader and Fable API (one request), under the rule that two of three readers against the transcription correct it; this corrected the glossed number of one gloss, left one gloss unread and removed one illegible attestation. Not a strict validation.",
   "models": [
    "claude-opus-5-5"
   ],
@@ -125,8 +125,26 @@
    "technique": [
     "key matching"
    ],
-   "what": "Partial key table (49 entries) from the glosses: 36 sure and 49 probable pairs. No measure: below the pre-set floor of 60 sure pairs; file 095 held out unread.",
+   "what": "Partial key table (49 entries) from the glosses: 36 sure gloss occurrences in the transcription, plus 27 pairs confirmed by independent human reading (16 on planche 203b, 11 on planche 203c) and 15 other probable occurrences (mechanical recount of the transcription). No measure: below the pre-set floor of 60 sure pairs counted strictly; file 095 held out unread.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Review sheet planche 203c: 22 probable pairs submitted to one independent human reader, with 3 witnesses of known answer (word right on 2 of 3, numbers right on 3 of 3, one wrong witness; sheet judged valid). 11 pairs confirmed and promoted to human-confirmed; 11 not promoted (disagreements).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Arbitration of the 203c disagreements by three independent readers (Brice Dudout, a blind Opus reader, Fable API in one request), rule two of three against the transcription corrects it: one gloss moved from 303 to 293, the gloss over 954 left unread, one attestation of 81 removed as illegible; 46, 79 at 092:12 and 95/96 at 092:17 remain doubtful.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "prediction",
+   "what": "Held-out test v1 prepared on file 095: frozen key of 34 groups (15 sure, 16 from planche 203b, 3 from planche 203c), protocol and transcription of f095 hashed in a manifest before any measurement. Counted groups on f095 fixed below the required minimum, so the verdict is set in advance as inconclusive. Measured once on 19 Dec 2026 after the freeze comment: group score 0.1667 (1 of 6 counted groups), best of 200 controls 0.3333, z 1.17, 73 of 200 controls at or above; not validated, and inconclusive by the protocol (6 counted groups, 8 required).",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -174,7 +192,7 @@
     "detail": "Set aside before reading so that a key built on 092-094 can be measured on it."
    },
    {
-    "item": "about 57 doubtful glosses on files 092-094",
+    "item": "about 79 doubtful glosses on files 092-094 (mechanical count)",
     "blocker": "illegible",
     "detail": "Bitonal microfilm; faint and broken glosses, unclear span."
    },
@@ -206,6 +224,6 @@
     "summary": "Pondichery to the Company, 11 Nov 1759: mutiny in the army after Vandavachy, the regiments of Lorraine and Lally, M. de Moracin, Bengal, the squadron of M. d'Ache (glossed words and the clear text only)."
    }
   ],
-  "key_evidence": "Contemporary interlinear glosses; 36 sure and 49 probable pairs, repeated pairs consistent across pages (95 de, 946.321.120 Vandavachy, 586.104 Lorraine, 721.176 Leyrit). Not measured."
+  "key_evidence": "Contemporary interlinear glosses; 36 sure occurrences and 27 pairs confirmed by independent human reading (16 + 11), repeated pairs consistent across pages (95 de, 946.321.120 Vandavachy, 586.104 Lorraine, 721.176 Leyrit). Not measured."
  }
 }
