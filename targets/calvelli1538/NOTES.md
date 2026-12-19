@@ -24,6 +24,12 @@ Recovered ciphertext-only via boundary-aware 16th-century Italian 4-gram simulat
 - **Read share (words):** 21 of 32 segmented cipher words read directly from confirmed entries (`fraction_read = 0.656`, unit `"words"`). Context-inferred words containing unmapped tokens (`{parto}`, `{u}enerdi`) are excluded from `fraction_read`.
 - **Remaining gaps:** Eleven rare/hapax figures (`0`, `2^3`, `6`, `8^2`, `23`, `26`, `28`, `30`, `33`, `34`, `39`) occur only 1–2 times on c. 570r and cannot be uniquely fixed without another letter in the same key (`blocker: too-short` / `no-key-material`).
 
+## Remaining gaps
+- **11 rare/hapax tokens (0, 2^3, 6, 8^2, 23, 26, 28, 30, 33, 34, 39; 14/178 tokens) unmapped** (`blocker: no-key-material`): 
+
+## Transcription doubts
+- `MdP 335 c. 570r`: Transcribed from 2000 px public IIIF scan (PAD id=475959&ua=377).
+
 ## Escalation
 
 - [x] siblings: neighbouring carte in `MdP 335` (cc. 568–572) checked during catalogue vetting (6 Nov 2026); all unrelated clear letters. No other Calvelli letter is online.
