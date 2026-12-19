@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "target": "frankfurt1560",
+ "title": "Dated notes in secret writing facing a table of albam-type alphabets, Frankfurt UB Ms. hebr. oct. 256, ff. 54v-55r (Eliezer ben Samuel Braunschweig, Worms, 5320 and 5324 = 1560 and 1563)",
+ "documents": [
+  {
+   "id": "f55r",
+   "read": "not read",
+   "shelfmark": "Frankfurt am Main, UB J. C. Senckenberg, Ms. hebr. oct. 256, f. 55r (key table f. 54v)",
+   "date": "9 and 22 Adar I 5320; Rosh Hodesh Marheshvan 5324",
+   "year": 1560,
+   "country": "Holy Roman Empire (Worms, Jewish community)",
+   "language": "unknown (Hebrew or Yiddish; the clear parts are Hebrew)",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": ["none"],
+    "source": "No decipherment found: Ktiv notes only 'לוח לכתב סתר (א\"ת ב\"ש ועוד) ורשימות בכתב סתר מהשנים ש\"ך ושכ\"ד'; the Roth-Prijs inventory (no. 264) does not describe f. 55r."
+   },
+   "length": {
+    "tokens": 61,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Two Sonnet subagent passes from crops (transcription_raw.txt, transcription_raw2.txt), checked and largely replaced by the main model's reading of the crops (transcription.txt)",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Ashkenazi cursive in grey and brown ink. The date words read; the probable cipher words (B1 line 2, end of B2 and B4, all of B3) are uncertain at many letters (ש/ע, ח/ה/ת, ד/ר, ו/ז/ן, נ/ג). The 61-letter count covers only the best reading of the probable cipher words (ciphertext.txt)."
+   }
+  }
+ ],
+ "system": {
+  "types": ["undetermined"],
+  "summary": "The facing key table (f. 54v) gives 11 involutory substitutions, each pairing א-כ with a rotation of ל-ת (albam family); none of them, nor atbash, atbah, achas-beta, aiq-bekar, pair swap or any Caesar shift, turns the probable cipher words into Hebrew.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 22,
+  "diacritics": {"used": false},
+  "homophones": {"used": false},
+  "nomenclator": {"present": false},
+  "nulls": {"present": "unknown"},
+  "key_order": "unknown",
+  "word_division": "kept",
+  "doubled_letters": "unknown",
+  "notes": "Key table margin labels read אב גד הו זח טי כל מנ סע פצ קר שת (row numbers by letter pairs; rows 1, 6, 7 uncertain). Ktiv calls the table 'atbash and others', but no row is atbash."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Ktiv record (NLI) and Roth-Prijs, Hebräische Handschriften Frankfurt, no. 264, checked; no reading of f. 55r found",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": ["images", "key from archive", "cleartext context"],
+  "attack": "key from archive",
+  "human_role": "Project-level: set up the agents and the catalogue entry (Codex vetting sweep, 23 Nov 2026); a coordinating agent assigned the target and asked for Sonnet transcription. No target-specific intervention.",
+  "tools": [
+   "keys.py (all key families applied to the cipher words; tests.txt)",
+   "Hebrew bigram scoring from a modern frequency list (scratch; uninformative at this length)",
+   "convertdate (Hebrew calendar check of the dates)"
+  ],
+  "models": ["claude-opus-5-5", "claude-sonnet (transcription subagent)"],
+  "sessions": 1,
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {"date": "2026-12-18", "kind": "access", "what": "Fetched ff. 54v and 55r from the Frankfurt Visual Library webcache/IIIF by curl (2000 px; native 1640 px).", "result": "worked"},
+  {"date": "2026-12-18", "kind": "transcription", "what": "Transcribed the 11 key rows of f. 54v (KEY.tsv): fixed row א-כ over a rotation of ל-ת, every rotation once (row 1 = albam).", "result": "worked"},
+  {"date": "2026-12-18", "kind": "transcription", "what": "Sonnet subagent transcribed the four blocks of f. 55r and the row labels; a check against crops found the date words badly misread, so the main model reread the key words from enlarged crops.", "result": "partial"},
+  {"date": "2026-12-18", "kind": "verification", "what": "Dates checked on the Hebrew calendar: 9 Adar I 5320 is a Tuesday (text ביום ג׳), 22 Adar I 5320 a Monday (text 'Sunday towards evening'), Rosh Hodesh Marheshvan 5324 Sun/Mon 17/18 Oct 1563 Jul.", "result": "worked"},
+  {"date": "2026-12-18", "kind": "hypothesis", "technique": ["key-structure hypothesis", "exhaustive search"], "what": "Applied each of the 11 table rows to the repeated cipher pair at the end of B2 and B4 (עחרק [ו/ז]רשו), to B1 line 2 and to the B3 tokens.", "result": "failed"},
+  {"date": "2026-12-18", "kind": "hypothesis", "technique": ["key-structure hypothesis", "exhaustive search"], "what": "Atbash, atbah, achas-beta (both directions), aiq-bekar (both directions), adjacent-pair swap, all 21 Caesar shifts, each also on reversed words.", "result": "failed"},
+  {"date": "2026-12-18", "kind": "hypothesis", "technique": ["key-structure hypothesis", "exhaustive search"], "what": "Progressive use of the 11 rows (start 0-10, step 1-10) on the 8 letters of the repeated pair.", "result": "failed"},
+  {"date": "2026-12-18", "kind": "crib", "technique": ["crib testing"], "what": "Encrypted likely words (נולד, בן, בת, אשתי, טבלה, נדה, נפטר, ונקבר, בשעה טובה, מזל טוב, names) under every row and compared with the cipher words; also pattern-matched the pair against 4+4-letter phrases.", "result": "failed"},
+  {"date": "2026-12-18", "kind": "solver", "technique": ["language-model scoring", "exhaustive search"], "what": "Lexicon lookup and bigram scoring of all decodings with the letter alternatives expanded; hits are random at this length and plain Hebrew controls do not score above them.", "result": "failed"},
+  {"date": "2026-12-18", "kind": "literature search", "what": "Ktiv record read in Chrome (403 to scripts) and the Roth-Prijs inventory PDF (pp. 175-181): no decipherment, no description of f. 55r.", "result": "worked"}
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "The key table in the volume was applied in every row and with the classical Hebrew substitutions; no mapping turns the probable cipher words into Hebrew or Yiddish, and the uncertain transcription of the cursive blocks the test.",
+  "key": "none",
+  "contribution": ["none"],
+  "class": "not read",
+  "fraction_read": 0,
+  "grades": "unknown",
+  "verification": ["none"],
+  "notes": "Clear parts read: the dates and their weekdays. The repeated three-word ending of B2 and B4 (two grey words, one later brown word) is the main clue. Reopens with a transcription of the cursive by a reader of 16th-c. Ashkenazi script."
+ }
+}
