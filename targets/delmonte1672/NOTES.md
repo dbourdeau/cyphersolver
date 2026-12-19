@@ -68,7 +68,7 @@ the words they give are marked probable.
 
 - 9142691 (f. 113, run 9) - read: 19 14 26 91 = mele; checked: image (by the main agent, not blind), decode; the blind transcriber had noted 19142691 as the alternative. Counted probable.
 - 11 59 11 91 45 (f. 130v, run 1) - read: 11 15 91 19 14 5[9] = et temer; checked: image (by the main agent, not blind), decode; last digit in the binding. "temer" counted probable.
-- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, and the original f. 110 run 2 (71 91 = xe); not checked on the image. Counted probable.
+- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, the original f. 110 run 2 (71 91 = xe), and the image of f. 113 (19 Dec 2026: Brice Dudout, blind sheet DM1-1912, one digit per question with shape options, control digit right; he read 5 5 4 7, as transcribed). The copy really has 55 47: a copyist's slip, so the hole stays and xe is restored from the original. Counted probable.
 - 420 (t. 10 f. 259r, nomenclator) - read: 420 Religione Cattolica; checked: image of the table (third digit under a blot), decode (f. 133 runs 1 and 4, "contro la nostra"), alphabetical place; 424 possible. Counted probable (f. 133 runs 1 and 4).
 - 221 (t. 10 f. 259r, nomenclator) - read: "[..]landa"; checked: image of the table, decode (f. 113 run 3, "ridotta l'"), first letters in the binding. Unresolved.
 - Struck-out run (f. 130v, run 1) - read: struck "agli nemici" replaced by 111 82 written above the line; checked: image, decode; the final form is transcribed.
@@ -77,7 +77,7 @@ the words they give are marked probable.
 
 - Nomenclator 221 "[..]landa" (f. 113, run 3): first letters lost in the binding of the microfilmed table - blocker: illegible; the original volume (not the microfilm) might show them.
 - "de" (07 88) at the end of f. 133: decoded, no sense with the clear words we have - blocker: workable; a full transcription of the clear text of f. 133 may settle it.
-- Bru{xe}lles (f. 113, run 4): the copy has 55 47 where the original f. 110 has 71 91 - blocker: workable; check on the image.
+- Bru{xe}lles (f. 113, run 4): the copy has 55 47 where the original f. 110 has 71 91 - checked on the image of f. 113 on 19 Dec 2026 (Brice Dudout, blind sheet DM1-1912): the copy does read 5 5 4 7, so this is a copyist's slip, not a misreading; xe restored from the original. No blocker left.
 - The two digit corrections made after the measurement by the main agent, who was not blind ({mele}, {temer}) - blocker: workable; a second blind reading of these two runs (a shape sheet) would settle them.
 - Nomenclator 420 Religione Cattolica, third digit under a blot (424 possible) - blocker: illegible.
 - The clear text of the four letters is not transcribed in full; no second transcription of the digits; no person has checked the transcription or read the reading - blocker: workable.
