@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no409",
+  "title": "Viktor Kopp’s SALAMBO dispatch 409, a Berlin funding request, 29 October 1920",
+  "documents": [
+    {
+      "id": "6893",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, f. 801, PDF p. 101",
+      "date": "29 October 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp, Berlin, to Georgy Chicherin, Moscow. The fitted body appears addressed to Lezhava. The surviving repeat was received by Polish radio staff on 5 January 1921.",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Heading, boundary and signature are clear. A separate dispatch of 6 November requests repetition of 409. No clear body of 409 has been found."
+      },
+      "length": {
+        "tokens": 281,
+        "distinct": 24,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=101",
+        "image_quality": "fair",
+        "notes": "57 written groups, 284 positions and three masks. The first independent rereading has 283 positions. Its reviewed 284-position transcript remains an alternative."
+      }
+    },
+    {
+      "id": "36171",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.660 part 5, f. 684, PDF p. 124",
+      "date": "19 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Karakhan to Kopp in Berlin, inner report headed From Vezhovsky",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear wrapper only. No period clear copy identified."
+      },
+      "length": {
+        "tokens": 169,
+        "distinct": 23,
+        "unit": "letters",
+        "measured": true,
+        "file": "related/9018-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124",
+        "notes": "Possible 9013. Added the detached H after separate inspection. The group-only length fails. Length counts visible letters on the working edition, excluding masks."
+      }
+    },
+    {
+      "id": "f838",
+      "read": "not read",
+      "shelfmark": "CAW-WBH I.301.8.660 part 6, f. 838, PDF p. 138",
+      "date": "6 November, probably 1920 (reception)",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Kopp closing fragment, addressee uncertain",
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Clear wrapper only. No period clear copy identified."
+      },
+      "length": {
+        "tokens": 246,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "related/838-cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=138",
+        "notes": "The 273-position reconstruction uses a fitted leading gap of 20. No first sheet was identified. Length counts visible letters on the working edition, excluding masks."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Candidate single ragged 23-column transposition over 284 positions. The fitted wire requires no missing-slot adjustment. The same order is tested separately on 36171 and on the second sheet of 362?3.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-13",
+    "human_role": "Andrew Beling directed the work with AI agents.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "The catalogue and printed editions supplied identification and context. The exact body has not been located outside the Warsaw intercept."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Russian transliteration four-gram score",
+      "Positional replay and inverse"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Froze the full repeat with 284 cipher positions, excluding the interior CCC 50 CCC. A separate cold transcription and subsequent enlarged redetermination are retained."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "partial",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screened widths 11–35 and fitted a candidate width-23 order using the literal ciphertext."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "The selected-width historical fit scores 1.051361582 per position. The highest of 39 same-width shuffled refits scores 0.236658450."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Froze a marked reading and English translation, then checked the source and compared separate October dispatches and Solomon's financial memoir."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "result": "partial",
+      "what": "Applied the fixed 409 order to 36171. Possible 9013. Added the detached H after separate inspection. The group-only length fails."
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "result": "partial",
+      "what": "Applied the fixed 409 order to 362?3. The 273-position reconstruction uses a fitted leading gap of 20. No first sheet was identified."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The provisional rank comes from the 284-position wire using a general language model. The later reading, ink alternatives and contextual sources do not enter the fit.",
+    "key_file": "key.json",
+    "key_evidence": "The fixed rank round-trips the complete fitted wire and gives similar clauses on the alternative 284-position transcription. The observed fit exceeds all 39 selected-width retrospective shuffled fits. Separate period references and financial parallels supply context only. The order also gives connected fragments on both transcriptions of 36171 after including the detached final sign. The 838 comparison depends on a fitted layout.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood ratio with 39 selected-width shuffled refits",
+      "file": "recovery/f.tsv",
+      "tokens": 284,
+      "score": 1.051361582,
+      "notes": "Highest of the 39 shuffled fits 0.236658450. The width screen and selected-width training both use the historical wire. Trial 1 is common to both."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue vetting identified the repeat, original date, serial and separate repeat request.",
+        "source": "https://cyphersolver.com/solve/6893.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, produced the full witness transcription, an independent cold reading and the subsequent image review.",
+        "source": "evidence/groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered and replayed a provisional single-message column order and recorded a damaged bilingual interpretation.",
+        "covers": "provisional order for dispatch 409",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "Prior related SALAMBO readings contribute period model training text only.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Ink alternatives and short group in the cold pass",
+        "blocker": "workable",
+        "detail": "Three masked glyphs and one known-letter conflict remain across the two equal-length transcriptions. The blind 283-position reading fails with the same rank. All alternatives are preserved."
+      },
+      {
+        "item": "Financial wording, names and quantities",
+        "blocker": "workable",
+        "detail": "The reported transfer notice, weekly request and excluded forty million are distinct. Marks in the weekly clause are supplied from context and the forty million has no expressly stated unit. CTTO remains uncertain."
+      },
+      {
+        "item": "Exact clear copy and prior decipherment",
+        "blocker": "needs-physical-access",
+        "detail": "The Soviet file copy and British decrypts have not been inspected. The separate Moscow repeat request and the memoir do not give the words of 409."
+      },
+      {
+        "item": "SALAMBO 36171, number and final letter",
+        "blocker": "workable",
+        "detail": "The closing number appears to be 9018. Retain 9013 as an alternative. The detached H may belong to the service matter. A mask in this position still gives a partial reading."
+      },
+      {
+        "item": "Folio 838, missing opening and amount",
+        "blocker": "workable",
+        "detail": "No opening sheet was located. The 20 leading slots are fitted. The proposed sum and unit require repairs and do not identify a payment in 409."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6893",
+        "label": "Kopp's SALAMBO dispatch 409, surviving Warsaw repeat",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "summary": "Kopp reports notice of a transfer in his name, requests weekly funds, and distinguishes an earlier request for purchases already made.",
+        "note": "The preferred provisional segmentation gives 26 exact lexical spans, 15 repaired and three unresolved. Seven marker spans are excluded. This diagnostic is outside the reading extent."
+      },
+      {
+        "doc": "36171",
+        "label": "SALAMBO 36171, probable dispatch 9018",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "related/9018-cipher.txt",
+        "decryption": "related/9018-decryption.txt",
+        "summary": "The sender asks for help for Vasilyev, described as an associate of Sikorsky.",
+        "note": "Possible 9013. Added the detached H after separate inspection. The group-only length fails. Tentative bilingual interpretation in related/READING.md."
+      },
+      {
+        "doc": "f838",
+        "label": "Folio 838, second sheet with indicator 362?3",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "related/838-cipher.txt",
+        "decryption": "related/838-decryption.txt",
+        "summary": "A probable request for funds to support internees. The amount is conjectural.",
+        "note": "The 273-position reconstruction uses a fitted leading gap of 20. No first sheet was identified. Tentative bilingual interpretation in related/cold-reading.md."
+      }
+    ]
+  }
+}

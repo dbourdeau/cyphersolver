@@ -1,0 +1,46 @@
+"""Verify the cold segmentation and emit source positions for every token."""
+
+import csv
+import sys
+from pathlib import Path
+
+
+HERE = Path(__file__).resolve().parent
+PROJECTION = HERE.parent / "moscow_repeats_2026-12-12/6893.projection.txt"
+EXACT = set("""
+POLUCHIL VCHERA OT SOLOMONA O PEREVODE NA MOE IMIA MILLIONOV GERMAROK DO
+VOPROSA S PROSHU RASPORIADITSIA DESIATI V ETU VHODIAT UJE SOVERSHENNYE
+""".split())
+REPAIRED = set("""
+UVEDONLENIE DESIATT OKONCHALELQNOGO VYIASNEMIIA FI?ALSOVOGO EJENEDELGNOM
+NILLIONOU NAROK STOT SUNMU ME RATREBOVANMXE SO?OK ?ILLIONOV RAKUTKI
+""".split())
+UNCERTAIN = {"LEJOVE", "CTTO", "OV"}
+
+
+def main():
+    sections = [line.split() for line in (HERE / "segmented.txt").read_text().splitlines()]
+    stream = "".join(token for section in sections for token in section)
+    assert len(stream) == 284 and stream == PROJECTION.read_text().strip()
+    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    writer.writerow(["first", "last", "section", "literal", "status"])
+    start = 1
+    for number, section in enumerate(sections, 1):
+        for token in section:
+            end = start + len(token) - 1
+            if token in {"X", "STOP"}:
+                status = "marker"
+            elif token in EXACT:
+                status = "exact"
+            elif token in REPAIRED:
+                status = "needs_repair"
+            else:
+                assert token in UNCERTAIN
+                status = "unresolved"
+            writer.writerow([start, end, number, token, status])
+            start = end + 1
+    assert start == 285
+
+
+if __name__ == "__main__":
+    main()

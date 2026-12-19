@@ -1,0 +1,28 @@
+"""Apply documented image adjudications to the frozen literal rows."""
+import csv
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def render(wire):
+    body = (HERE / f"{wire}.rows").read_text(encoding="utf-8").splitlines()
+    with (HERE / "collation.tsv").open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file, delimiter="\t"):
+            if row["wire"] != wire:
+                continue
+            index = int(row["line"]) - 1
+            original = row["cold_tokens"]
+            padded_line = " " + body[index] + " "
+            needle = " " + original + " "
+            if padded_line.count(needle) != 1:
+                raise ValueError(f"{wire} line {index + 1} has no unique {original!r}")
+            body[index] = padded_line.replace(needle, " " + row["reviewed"] + " ").strip()
+    return "\n".join(body) + "\n"
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2 or sys.argv[1] not in {"467", "468"}:
+        sys.exit("Usage: python3 -IB review.py 467|468")
+    print(render(sys.argv[1]), end="")
