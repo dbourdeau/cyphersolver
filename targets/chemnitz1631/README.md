@@ -13,8 +13,8 @@ Reconstructed strictly from the 22 glossed lines of `R0000624_00057R` (5 Nov 163
 
 - **Modular 4-row numeric table (`1–95`):** 24 letters arranged in a scrambled order across four rows with exact row strides **`+24`** (Row 1→2), **`+24`** (Row 2→3, cols 1–16; skipping 1 slot before col 17 `a`), and **`+23 / +24`** (Row 3→4):
   - e.g. `f`: `1, 25, 49, 72`; `m`: `2, 26, 50, 73`; `r`: `3, 27, 51, 74`; `t`: `4, 28, 52, 75`; `g`: `7, 31, 55, 78`; `n`: `8, 32, 56, 79`; `u/v`: `9, 33, 57, 80`; `z`: `10, 34, 58, 81`; `d`: `11, 35, 59, 82`; `h`: `12, 36, 60, 83`; `o`: `13, 37, 61, 84`; `i`: `14, 38, 62, 85`; `a`: `17, 41, 64, 88`; `e`: `18, 42, 65, 89`; `l`: `19, 43, 66, 90`; `s`: `21, 45, 68, 92`; `w`: `22, 46, 69, 93`; `b`: `24, 48, 71, 95`.
-- **Single-letter graphic signs (all witnessed on `00057R`):** `p = e` (often written with a double right leg), `m = n`, `x = b`, `y = c` (L14 *Schreiben*, L16 *nachbarschaft*; `00058L` L1–L3), `g = s` (cursive round-`s` with leftward lower loop, distinct from digit `9 = u/v`; L15 *Solms/ist*, L16 *es/nachbarschaft*, L19 *es*), `f = t` (L16 *nachbarschaft*), plus `p u l` = *E. K. M.*
-- **Inferred signs (counted honestly as holes in the bare dispatch):** `d = w` (inside `p d p = e-w-e` in `00056 L2` *ge{w}ehr* and `L7` *ungetre{w}e*) and `i` (`00056 L3` *fe{i}nd*).
+- **Single-letter graphic signs (5th row, all 10 glossed on `00057R`/`00058L`):** `x = b`, `y = c`, `z = d` (`00058L L3` *mündlich* = `2.9.m.z.19.t.y.5`), `p = e` (63x, often double-legged), `t = i` (`00058L L3` *mündlich*, matching `00056 L3` *feind* `25 p t m 35`), `u = k` (`E.K.M.` = `p u l`), `l = m` (`E.K.M.`), `m = n` (35x), `g = s` (cursive round-`s`, distinct from digit `9 = u/v`; L15 *Solms/ist*, L16 *es/nachbarschaft*, L19 *es*; `00058L` *schreiben/sende/Verreiset*), `f = t` (`00057R` L08 *dergestalt*, L16 *nachbarschaft*). Notice the systematic alphabetical runs in the 5th row: forward `x=b, y=c, z=d`, forward `p=e … t=i, u=k`, forward `l=m, m=n`, and reverse (Atbash, sum 23) `g=s, f=t, [e=u], d=w`.
+- **Inferred sign (counted honestly as hole in the bare dispatch):** `d = w` (inside `p d p = e-w-e` in `00056 L2` *ge{w}ehr* and `L7` *ungetre{w}e*). Although `d = w` fits the reverse-alphabet run `g=s, f=t, [e=u], d=w`, it is not glossed on `00057R` or `00058L` and was not pre-registered blind, so both words remain holes.
 
 ---
 
@@ -33,9 +33,10 @@ Both verification runs are committed in `verification/` with DigiCert RFC 3161 t
 
 - **Exact token replay (`verify_replay.py`):** **456 / 456 tokens (100.0%)**, **89 cipher words**, **0 mismatches**.
 - **Read-bar counts (strict 19 Nov rule; all inferred signs and scribal slips counted as holes):**
-  - **`W + S` (glossed `00057R/00058L` + holdout-v2 validated `+24/+24/+23` structural cells `46=w, 51=r, 58=z, 61=o`):** **83 / 89 cipher words (93.3%)** — Passage 1 (`00055`): **39 / 40 (97.5%)**; Passage 2 (`00056`): **44 / 49 (89.8%)**.
-  - **Pure `W` only (glossed `00057R/00058L` alone, excluding structural cells):** **75 / 89 (84.3%)**.
-  - **6 explicit holes:** `unter{w}eilen` (`00055 L2–L3`, scribal slip `21` for `22`), `ge{w}ehr` (`00056 L2`, inferred `d=w`), `da{s}` (`00056 L3`, scribal slip `p` for `s`), `fe{i}nd` (`00056 L3`, inferred `i`), `ungetre{w}e` (`00056 L7`, inferred `d=w`), `d{e}m` (`00056 L7`, scribal slip `4` for `42`).
+  - **`W + S` (glossed `00057R/00058L` + holdout-v2 validated `+24/+24/+23` structural cells `46=w, 51=r, 58=z, 61=o`):** **84 / 89 cipher words (94.4%)** — Passage 1 (`00055`): **39 / 40 (97.5%)**; Passage 2 (`00056`): **45 / 49 (91.8%)** *(or **83 / 89 = 93.3%** if holding `00056 L2` `sein` as `siin` per the 27 Nov blind plate `sign_check_2711` T6)*.
+  - **Pure `W` only (glossed `00057R/00058L` alone, excluding structural cells):** **76 / 89 (85.4%)** *(75 / 89 if holding T6)*.
+  - **5 explicit holes:** `unter{w}eilen` (`00055 L2–L3`, scribal slip `21` for `22`), `ge{w}ehr` (`00056 L2`, unwitnessed `d=w`), `da{s}` (`00056 L3`, scribal slip `p` for `s`), `ungetre{w}e` (`00056 L7`, unwitnessed `d=w`), `d{e}m` (`00056 L7`, scribal slip `4` for `42`).
+- **Volume sibling check (`R0000624`, 180 canvases, checked 13 Dec 2026):** Inspected neighboring leaves `00045–00053` and `00060–00075` around the Chemnitz folder (`00054–00059`). Images `00050–00053` are *Salomon Carsten* and `00060–00075` are *Drottning Christina d. ä.* — confirming `00054–00059` are the only Chemnitz leaves in `R0000624`. Further Chemnitz letters reside in the undigitised Riksarkivet volume `SE/RA/2106/F/XI/1392`.
 
 ### Historical Summary
 Writing from Nuremberg on **7 December 1631** (just after Tilly lifted his threat to Nuremberg and retired toward Donauwörth, while Gustav II Adolf was advancing on Mainz, where the letter was docketed *Exhibit. Maintz d. 14. Decemb. 1631*), Swedish resident **Martin Chemnitz** warns the King in two secret cipher passages:

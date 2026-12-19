@@ -1,8 +1,10 @@
 # Leticia crisis telegrams in the War Ministry's numeric Clave No. 1, Sept-Nov 1932 (catalogue 1526: No. 143)
 
-Status: in progress (maintainer review, 9 Dec 2026, round 28). No. 143, Pasto No. 17 and Tunja No. 359 are read with the War
-Ministry's Clave No. 1; two more telegrams in this key (GARV..2.3.2 ff. 75r-76r, about 600 numbers, and 2.4.1 f. 46r) are not
-attempted, with the key in hand. Split from `leticia1932` (one key, one entry).
+Status: in progress (maintainer review, 9 Dec 2026, round 28; 17 Dec 2026, PR #2622). No. 143, Pasto No. 17, Tunja No. 359 and,
+since 17 Dec 2026, Of. No. 13 (GARV..2.3.2 ff. 75r-76r) and No. 358 (GARV..2.4.1 f. 46r) are deciphered with the War Ministry's
+Clave No. 1: 231 of 246 cipher words certain (0.939), under the 95% bar. Still held in progress (17 Dec 2026): the RFC 3161 tokens
+of the C02 test are not in the repository, and the readings of the two added telegrams have no second reading of the images.
+Split from `leticia1932` (one key, one entry).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (PR #1565, 9 Dec 2026). Lead: catalogue 1526 (Daniel
 Bourdeau), which listed No. 143 as open. Text only: the AGN DataViva images carry no explicit licence and are not reproduced.
@@ -53,8 +55,8 @@ reading), not an order of Paz.
 
 ## Remaining gaps
 
-- GARV..2.3.2 ff. 75r-76r (Pasto, 16 Oct 1932, about 600 numbers) and GARV..2.4.1 f. 46r, in Clave No. 1 - blocker: not-attempted; the key is in hand.
 - No. 359: three probable words and one unresolved number; Pasto No. 17: two probable words - blocker: illegible; proofread by Brice Dudout (`../leticia1932/proofreading_c03.txt`).
+- Of. No. 13: 7 probable words; No. 358: 2 probable words - blocker: illegible; clerk's slips or doubtful numbers; no second reading of the images.
 
 ## Escalation
 
@@ -63,7 +65,7 @@ reading), not an order of Paz.
 - [x] known-keys: Clave No. 1 (GARV..2.3.1 ff. 4r-6r) fits; the 1931 day key and the Presidency key do not apply (letter ciphers).
 - [x] print: none (catalogue 1526 searches).
 - [n/a] key-rebuild: the key is a contemporary key sheet.
-- [ ] retry: to do with the two untranscribed telegrams.
+- [x] retry: Of. No. 13 and No. 358 decoded with the frozen key, 17 Dec 2026 (PR #2622)
 
 ## Maintainer review (9 Dec 2026, round 28)
 
@@ -71,3 +73,19 @@ reading), not an order of Paz.
 - Read share recounted by words with probable words as holes: 112 of 118. No. 143 reads in full under the short-text floor.
 - Held in progress: the two remaining telegrams in this key are workable. The C02 test needs its RFC 3161 tokens in the
   repository (or an issue comment) as a second proof of the order of events.
+
+## Update, 17 Dec 2026: two more telegrams, shuffled-key control (lighter rule)
+
+Of. No. 13 (GARV..2.3.2 ff. 75r-76r) and No. 358 (GARV..2.4.1 f. 46r) are decoded with the frozen Clave No. 1 (`decryption_ext.txt`, `reading_ext.md`, `translation_ext.md`): 128 cipher words, 119 certain, 9 probable, 0 unresolved. Contributed by Brice Dudout (with Claude agents).
+**Control.** Because these pieces were not pre-registered with a held-out portion, a lighter control for short texts was applied (a rule we adopted for short texts on 17 Dec 2026; not yet agreed with the maintainer, who may judge it insufficient): protocol hashed before the run (`verification/PROTOCOLE-CLES-MELANGEES.md`, sha256 in `.sha256`; read the erratum in `verification/PROTOCOLE-ERRATUM.md`), 803 decoded letters scored by a letter 4-gram model trained on 4.76 M letters of 1880-1926 Spanish prose (book list and sha256 in `verification/corpus-es1900-MANIFEST.json`, rebuilt by `scripts/build_corpus_es1900.py`, corpus not shipped); real key -2.247 per window against 2,000 shuffled keys (same letters, same number frequencies) max -6.813, mean -8.029: 0/2,000 reach the real score. **What this shows:** the key produces continuous Spanish on these pieces. **What it does not show:** the word-by-word reading, the choice of the probable words, or the order of operations (the transcription hash of Of. No. 13 was taken after the first decoding; see `verification/GEL-TRANSCRIPTION.sha256`). The readings were made by an AI agent from the images and not yet compared by a second person.
+**Which rate is in `profile.json`.** (Maintainers, 17 Dec 2026: `fraction_read` is now **0.939 (231/246)**, the measured share of the whole target, as README Conventions require; the author's text below kept for the record.) The author kept `fraction_read` at the published, measured **0.949 (112/118)** of the original three pieces, and the class stays "read in part": the extension is not a measured validation, so it is not folded into the headline number. Counted with the extension the strict rate is **231/246 = 0.939**, below 95 % (234 needed), the entry stays "read in part" either way. Each new piece has its own `read_share` (Of. No. 13 102/109 = 0.936; No. 358 17/19 = 0.895). Verification files in `verification/` are in French (working files, kept as produced): RECOMPTE.md, TROUS.md, the protocol.
+The two telegrams are no longer "not attempted"; the remaining gaps above are unchanged otherwise.
+In `profile.json` the two new texts were entered as "decoded, not read": the repository's reading check requires a reviewer's `reading_review` for a "read in part" entry, and the author does not set it. They are read as sentences by the AI agent (reading_ext.md; 102/109 and 17/19 certain words); the reviewer may re-class them "read in part" with a review.
+
+## Maintainer review (17 Dec 2026, PR #2622)
+
+- Both transcriptions redecoded with the committed key by an independent script (« » clear words skipped): identical to `decryption_ext.txt`. Counts reproduced: Of. No. 13 679 numbers, 109 words, 102 certain; No. 358 139 numbers, 19 words, 17 certain.
+- The two texts are re-classed "read in part" with `reading_review` grade B each; `fraction_read` is 0.939 (231/246); the not-attempted gap is closed and the 9 probable words added as a gap; `retry` ticked.
+- `translation_ext.md` corrected: No. 358 read with its clear words ("needs watching because he likes drink"; "makes himself respected and liked by his subordinates"); in Of. No. 13 "del Diviso" is marked as probably the place El Diviso (Nariño), not "the Division" (not checked against a gazetteer).
+- `verification/GEL-TRANSCRIPTION.sha256`: the line for `scripts/segmentation_of13.py` (an earlier version of the script) is removed. The script is the word-by-word reading aid, not part of the shuffled-key measurement (`scripts/cles_melangees.py`); its committed hash is in `verification/SHA256-scripts-et-resultat.txt`.
+- The shuffled-key control without a held-out portion is accepted for these two short texts because the key was already validated on No. 143 and Pasto No. 17 (C02) and is a known key applied to siblings (maintainers' decision, 17 Dec 2026). It is not a general rule: it does not replace a held-out test when a key is recovered.

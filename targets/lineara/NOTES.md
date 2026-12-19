@@ -77,10 +77,21 @@ Scripts and outputs in `reading/`; summary in [reading/READING.md](reading/READI
   KI-RO and three validated place names. A further 40.5% read as sound only, with a document function (entry label,
   heading, formula word, sealing mark); 66 entries tagged as probable personal names in VIR lists. Edition in
   `reading/edition.txt` (kept out of the public repository with `reading/reading.json`: the lineara.xyz texts carry no licence; rebuild with `reading/build_reading.py`). Correction applied: HT34.6 KI-RO 30 (not 37).
-- Totals: 35 KU-RO / PO-TO-KU-RO checked with exact fractions over record, rule, KI-RO, whole-object and same-commodity
-  windows; 10 balance (HT123a's olive total only in the same-commodity window). The failures are damage or the known
+- Totals: 35 KU-RO / PO-TO-KU-RO checked with exact fractions over record, rule, KI-RO, whole-object, same-commodity
+  and (since 16 Dec 2026) after-the-previous-subtotal windows; 11 balance, 10 of them in the windows fixed in advance
+  (HT123a's olive total only in the same-commodity window). The failures are damage or the known
   scribal slips (HT9a 3/4, HT13 1/2, HT94a 1, HT119 1, HT122 grand total 1). `restorations.py` proposes the missing
   amounts where an intact total covers a damaged list (HT11a 4, HT100 4, HT122a 9, HT27a 13, HT25b 8).
+- **16 Dec 2026, issue #2549 (RourkeLabs, AI-assisted replay): a window after the previous subtotal.** The window "after
+  last KU-RO" starts at the token after the previous KU-RO and so includes that subtotal's own amount; for HT 25b the
+  second KU-RO (52) read 16 + 28 + 24 = 68. `build_reading.py` now also tries a window that starts after the previous
+  subtotal's own quantity (28 + 24 = 52), beside the old ones. Reproduced here from the pinned corpus: 10 of 35 before,
+  11 of 35 after; HT 25b is the only gain, HT 127b still balances in the old window (292), no other record changes. **This
+  window was added after HT 25b was seen to fail, so it is post hoc**: the 10 -> 11 is not a gain in a window fixed in
+  advance, one more window raises the chance that some window balances by accident (no chance baseline is recorded in
+  these notes), and the `post_hoc_suffix_entries` check had already caught the record. HT 25b's first total (16 against 8,
+  with damage) still does not balance. The author cites GORILA I, p. 45 for the same reading of HT 25b and Schrijver
+  (Kadmos 2014, section 2.1) on the arithmetic of the tablets: not checked here.
 - Libation formula (`formula.py`): 14 inscriptions from 7 sites keep one slot order (77 of 78 pairs):
   A-TA-I-*301-WA-JA, place word, (J)A-SA-SA-RA-ME, U-NA-KA-NA-SI, I-PI-NA-MA, SI-RU-TE, ...-U-TI-NU. The JA-/A-/zero
   prefix moves between slots (JA-DI-KI-TU at Iouktas, A-DI-KI-TE at Palaikastro, JA-SA-U-NA-KA-NA-SI on PKZa8).
@@ -637,7 +648,7 @@ Refuted: I5.
 - fraction signs H and A, and the rare L, W, X, Y, DD - blocker: too-short; 29 written-order pairs and one clean total cannot fix them (FRACTIONS_REPORT.md)
 - damaged entries and totals (HT11a, HT27a, HT100, HT109, HT122, HT131b and others) - blocker: illegible; arithmetic restorations proposed in reading/restorations.json
 - 631 single-sign marks on nodules and roundels - blocker: too-short; one sign per object, no syntax
-- readings of the 5 totals that cannot be reconciled in any window (HT13, HT25b, HT102, HT122b, PH(?)31a) - blocker: needs-physical-access; the editions agree, only autopsy of the tablets can say whether the scribe or the transcription erred
+- readings of the totals that cannot be reconciled in any window (HT13, HT25b first total 16 against 8 with damage, HT102, HT122b, PH(?)31a; HT25b's second total, 52, balances only in the post hoc window of 16 Dec 2026) - blocker: needs-physical-access; the editions agree, only autopsy of the tablets can say whether the scribe or the transcription erred
 
 ## Escalation
 - [x] siblings: Linear B, the sibling script, used for sound values and tested against a null (soundvalues.py); Cretan Hieroglyphic is itself undeciphered and gives no key material

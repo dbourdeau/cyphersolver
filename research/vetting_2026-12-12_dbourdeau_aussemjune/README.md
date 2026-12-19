@@ -1,0 +1,9 @@
+# Vetting, dbourdeau (2026-12-12)
+
+Reviewed with Codex (GPT-6). Three separate Aussem transmissions. The April 1922 printing date on the Warsaw forms provides a lower bound for the pair. The nearby typed relay lacks a year. All three are indexed tentatively under 1922, with 1923 possible. A matching dispatch register is needed.
+
+| ID | Reference | Scope |
+|---|---|---|
+| 9205 | I.301.8.660, part 7, PDF 73–74, Aussem telegram 214 | Open. Year uncertain. Polish file, PDF 73–74, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Charlottenburg 2, service 8252, count 140. Relay to Charkow no. 30. Handwritten groups include 55445 40618 90558 and continue with 96131 46391 70208 on the signed leaf. Different service number, relay number and group stream from Aussem 212. Count the continuation once. |
+| 9206 | I.301.8.660, part 7, PDF 75–76, Aussem telegram 212 | Open. Year uncertain. Polish file, PDF 75–76, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Charlottenburg 2, service 8261, count 144. Relay to Charkow no. 29. The manuscript includes 42637 64414 85583 and closes with 83619 47485 above the signature. Distinct from 214 sent the same evening by the different count, relay number and numeric text. Both sheets belong to 212. |
+| 9207 | I.301.8.660, part 7, PDF 77, Aussem telegram 186 | Open. Year uncertain. Polish file, PDF 77, inspected at 1500 pixels across. No interlinear decipherment or associated reading identified. Typed relay to Konarskomu no. 14, with faint or letter-like zeroes. Includes 76621 30875 40597 and ends 81171 99286 17911 45827 before the repeated date and Aussem signature. Different recipient instruction, day and closing groups from the two 9 June telegrams. |

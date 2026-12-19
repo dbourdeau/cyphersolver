@@ -71,7 +71,6 @@ permission (`chrome_pass_2026-11`).
 |---|---|---|
 | BNE Digital | Rest of "cifra" (from 500 of 790), "cifras" (from 125 of 177), "nomenclator" (from 50 of 88), all of "xifrada"; needs BNE's permission | `chrome_pass_2026-11` |
 | szukajwarchiwach | 564 records of 1900-50 and 115 Radom records untriaged. **The harvest is only in that Chrome profile's localStorage (`szh`)** | `chrome_pass_2026-11` |
-| Internet Culturale | Full text, 28,624 hits for "cifra"; only the manuscripts filter was read | `chrome_pass_2026-11` |
 | RAH | OCR text probably not searched; Salazar index not reached | `chrome_pass_2026-11` |
 | PARES | Bare terms "cifra" and "descifrado" | `pares_ags` |
 | DECODE Sforzesco | R5297-R5587: 13 thumbnails and one PDF of 169 records | `venice_milan_decode` |
@@ -496,3 +495,6 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 ## WWI Cipher Repository cross-check (opened 11 Dec 2026, George Lasry's note on kobe1918)
 - **Found:** ww1ciphers.com (Lasry's "WWI Cipher Repository") lists modern decryptions, e.g. 85 Red Code messages (Mexico 1913-1919, Colombia/Panama 1917-18, Azores 1917, Japan 1918, Sweden 1917, Russia 1917 ...). kobe1918 K1, K2, K4, K5 are in it, dated October 2026.
 - **Not done:** compare the WWI-era targets in `targets/` (1914-1919 US State/War Department and Mexican-border files: e.g. auckland1918, bernstorff1917, tampico1917, eaglepass1917, visser1917, lima1917, legation1918, carranza1914/1915, villa1914) and the catalogue's WWI entries against its message list, and record each match under Prior art. The site must be opened in a browser; the vetting bar now requires it for any 1914-1919 message.
+
+## Manus Online / Ginori Conti (18 Dec 2026, `sweep_2026-12-18_internetculturale`)
+- Internet Culturale search still shows an arithmetic CAPTCHA to scripts; its full-text row was already closed by `sweep_2026-11_A_halfdone` (printed books and newspapers only). Swept its manuscript source instead: Manus Online by plain HTTP, 97 terms plus the whole BNCF Ginori Conti fund (521 records), 961 records read, 12 page images viewed. 9 new leads (11291-11299, Ginori Conti 29.79, 29.91.d/e, 29.105.b, 29.107, 29.111, 29.137, 29.140), not yet vetted. BNCF Teca images by curl. The Internet Culturale `/jmms/magparser` metadata endpoint works without a CAPTCHA for known items; no OAI-PMH endpoint answered.

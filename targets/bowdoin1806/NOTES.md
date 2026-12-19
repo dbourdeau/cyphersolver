@@ -50,9 +50,9 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
   Secretary of State Series* 12:371-72; Founders Madison/02-12-02-0530).
 
 ## Maintainer review (9 Dec 2026)
-- Images 0751-0752 opened (LoC tiles): group B four more times on 0751 (lines 1, 8, 10, 17), no code on 0752 (the end
+- Images 0751-0752 opened (LoC tiles): group B four more times on 0751 (lines 1, 8, 11, 18 after the recount of 15 Dec 2026), no code on 0752 (the end
   of the letter, signed, docketed "Bowdoin James. Paris. Aug. 22. 06. recd. Oct. 22."). 0750 was also checked: B, C, B
-  and A at lines 11, 14-15, 16 and 19-20 as in `groups.tsv`. In all, 15 occurrences: A 3, B 11, C 1.
+  and A at lines 11, 14-15, 16 and 19-20 as in `groups.tsv` at the time (lines 12, 15-16, 17 and 21-22 after the recount of 15 Dec 2026). In all, 15 occurrences: A 3, B 11, C 1.
 - `check.py` reproduces the decode and 0 of 1,000 shuffled tables.
 - Count (`reading.md`, cipher words in ⟦ ⟧, research/reading_audit/v10_relabel with cipher_markup ⟦⟧): **27 read of 30
   cipher words, 0.90**. The holes are the three occurrences of *Lau[der]dale*: the table has *der* = 828, and Bowdoin
@@ -104,8 +104,28 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
 - Maintainer review (10 Dec 2026, PR #1665): `letterbook_check.py` and `check.py` rerun with the output above; the scan
   itself was not seen at review (it is not public). Page updated with the letterbook witness; count unchanged.
 
+## Second look at the scan (issue 2359, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) checked all 15 occurrences on images 0748-0751 (LoC `mtj1.036_0745_0752`) against `groups.tsv` and the WE028 table of `codebook_M97_13_transcription.csv`. The 53 numbers agree with `groups.tsv` (the last digit of the first A group at the right edge of 0748, x 1810, y 180, is lost; the other two A groups support `50[1]`); he agrees with the notes on the damaged 4 of `1453` and the open zero of `804`, and *der* in *Lau[der]dale* is still supplied from the name. The three runs read *Lord Lau[der]dale* (A), *his Lordship* (B) and *Lord Yarmouth* (C) as before.
+
+**Line references corrected (checked on the LoC images, 15 Dec 2026).** He counted each page's first body line as 1, leaving out interlinear additions, and found that the line labels for 0749-0751 were off. The same count was made here on images 0749, 0750 and 0751, with the text each group sits beside as the anchor (a line of the page on which a group stands, taken from the quotations in `groups.tsv`): his numbers are right. The labels in `groups.tsv`, `reading.md`, `decryption.txt` and `letterbook.tsv` are corrected; the numbers and the readings are unchanged.
+
+| Image | Group | Old line | Line now |
+|---|---|---|---|
+| 0748 | A, A, B, B | 1, 19, 20, 22 | unchanged |
+| 0749 | B | 15 | 12 |
+| 0749 | B | 18 | 15 |
+| 0750 | B | 11 | 12 |
+| 0750 | C | 14-15 | 15-16 |
+| 0750 | B | 16 | 17 |
+| 0750 | A | 19-20 | 21-22 |
+| 0751 | B | 10 | 11 |
+| 0751 | B | 17 | 18 |
+
+0749 line 1 is unchanged. On 0750 the break in C follows `890` and the break in A follows `451`. On 0751 the short line ending *present* is counted and the inserted *him* is not. The rows for 0748 were not recounted here beyond the first line of the page. The letterbook column (`p90 l14` and so on) counts lines of the letterbook copy, not of these images, and is unchanged.
+
 ## Remaining gaps
-- *Lau[der]dale*, three occurrences (0748 lines 1 and 19, 0750 lines 19-20) - blocker: illegible; Bowdoin's own omission: the cipher has no group for *der*, so nothing on the leaf can supply it in the cipher (his letterbook copy writes "Lord Lauderdale" in full at the third place, p. 92, which shows the name meant but adds no group) (the checker has no blocker type for a writer's omission; fersen1677 uses the same)
+- *Lau[der]dale*, three occurrences (0748 lines 1 and 19, 0750 lines 21-22) - blocker: illegible; Bowdoin's own omission: the cipher has no group for *der*, so nothing on the leaf can supply it in the cipher (his letterbook copy writes "Lord Lauderdale" in full at the third place, p. 92, which shows the name meant but adds no group) (the checker has no blocker type for a writer's omission; fersen1677 uses the same)
 
 ## Escalation
 - [x] siblings: images 0745-0752 of the item read; the other Bowdoin letters to Jefferson and Madison of 1806 not opened
@@ -117,8 +137,8 @@ plenipotentiary in Paris; Lord Yarmouth had carried the earlier talks.
 
 ## Transcription doubts
 - 50[1] (0748 line 1, right edge) - read: 501; checked: image, decode, transcription (Founders prints 501; the other two A groups read 501)
-- 1453 (0750 lines 19-20, partly blotted) - read: 1453; checked: image, decode, transcription (Founders; the same group in the other two A occurrences)
-- 804 (0750 line 20, written with an open 0) - read: 804; checked: image, decode, transcription (Founders)
+- 1453 (0750 lines 21-22, partly blotted) - read: 1453; checked: image, decode, transcription (Founders; the same group in the other two A occurrences)
+- 804 (0750 line 22, written with an open 0) - read: 804; checked: image, decode, transcription (Founders)
 
 ## Not checked
 - Whether the Madison editors decode the same names in Bowdoin's letters to Madison of the same date (the letter says

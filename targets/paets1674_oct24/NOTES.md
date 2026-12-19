@@ -1,6 +1,8 @@
 # paets1674_oct24: Adriaan Paets to Grand Pensionary Gaspar Fagel, Madrid, 24 October 1674 (with 25 October Addendum; catalogue 4337)
 
-**Status:** Read — **349 of 351 cipher words (`0.9943`)** across **100% of all nine pages** of this completely unglossed despatch and its 25 October addendum (`scans 0124R–0128R`, 89 cipher runs, 1,818 tokens, 80 distinct tokens), including the first recovery of Paets's sixth monoalphabetic table, **Alphabet F (`indicator 1`)**, on scan `0125R`. Only two holes remain: 1 unglossed 3-digit nomenclator code (`[336]`, 1 occurrence) and 1 single-letter encipherer slip (`[h]et`). Zero untranscribed pages remain, and all 176 scans (`0001–0176`) of `inv. 385` have been inspected.
+**Status:** Read. **350 of 351 cipher words (0.9972)** across all nine pages (0124R–0128R, 89 runs, 1,818 groups, 80 distinct). Only the slip in *[h]et* remains open.
+
+In [#2055](https://github.com/dbourdeau/cyphersolver/issues/2055), CraigVG proposed two corrections. After checking the full scans, minimumnz withdrew the sixth alphabet and preferred *Paus* for 336. The [original transcription](transcription_1674-10-24.txt) is unchanged.
 
 ## Document & Provenance
 
@@ -10,7 +12,7 @@
 - **Archive:** Nationaal Archief (The Hague), *Raadpensionaris Fagel*, `NL-HaNA 3.01.18 inv. 385`, scans `0124–0128`
 - **Image conditions of use:** Nationaal Archief digitized archival scans are released under CC0 1.0 (Public Domain), allowing unrestricted reuse and automated analysis. No archive images are committed; linked only:
   - Scan `0124`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0124> (`0124L` = docket of previous 10 Oct 1674 letter, no cipher; `0124R` = page 1, 9 runs transcribed)
-  - Scan `0125`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0125> (`0125L` = page 2, 19 runs transcribed; `0125R` = page 3, 16 runs transcribed including newly recovered Alphabet F under indicator `1`)
+  - Scan `0125`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0125> (`0125L` = page 2, 19 runs transcribed; `0125R` = page 3, 16 runs transcribed including table E under indicator `4`)
   - Scan `0126`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0126> (`0126L` = page 4, 6 runs transcribed; `0126R` = page 5, 12 runs transcribed)
   - Scan `0127`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0127> (`0127L` = page 6, 8 runs transcribed; `0127R` = page 7, 10 runs transcribed)
   - Scan `0128`: <https://www.nationaalarchief.nl/onderzoeken/archief/3.01.18/invnr/%40385/file/NL-HaNA_3.01.18_385_0128> (`0128L` = page 8 + signature `24 October 1674`, 6 runs transcribed; `0128R` = addendum `25 Octob: 1674`, 3 runs transcribed)
@@ -22,10 +24,10 @@
   - Indicator `6` → Alphabet A (`10=a..32=z` forward, 23 letters without j/k/v)
   - Indicator `3` → Alphabet B (`32=a, 10=b..31=z` shifted by 1)
   - Indicator `5` → Alphabet C (`33=a..55=z` forward)
-  - Indicator `1` → **Alphabet F (newly recovered on `0125R`):** `70=a`, `100=c..109=n`, `90=o..99=y` (19 distinct letters attested across 32 consecutive Dutch cipher words from *vriendschap van den selven coning wat meer hadde gemenageert* through *alhier soo weynig sorge draegt*; unattested `92=q`, `98=x` marked `unverified`, and `b`/`z` omitted).
-  - All letter entries in `key.tsv` not attested in `transcription_1674-10-24.txt` are marked `unverified`.
-- **Sibling contemporary glosses:** Thirteen of the 14 three-digit nomenclator codes occurring in this despatch are attested by contemporary interlinear glosses on sibling 1673–1675 Paets letters in `inv. 385` (all 176 scans `0001–0176` inspected): `137` (*de Coninginne Regente*, `0017L`/`0027L`/`0071L`), `160` (*den Ambassadeur van Engelandt*, `0055R`), `255` (*Haer Ho: Mo:*, `0017L`/`0027L`/`0054L`), `263` (*syne Hoogheyt den Heere Prince van Orange*, `0094R`/`0164R`), `308` (*den Coningh van Engelandt*, `0025L`/`0055L`/`0056L`), `312` (*in't Parlement*, `0056L`), `323` (*den Coninck van Vranckryck*, `0025L`/`0054L`/`0160R`), `364` (*Coninck Sicilien*, `0159L`), `366` (*Messina*, `0158R`/`0160R`/`0162L`/`0164L`/`0166L`), `390` (*Tractaet*, `0016L`/`0023R`/`0025L`), `397` (*Vreede*, `0054L`/`0162R`/`0172R`), `401` (*voors.*, `0044R–0045L`/`0095R`), and `404` (*gemelte*, `0016L`/`0017L`/`0025L`/`0044L`). Code `336` does not appear glossed anywhere in `inv. 385`.
-- **Cipher markup (`cipher_markup`):** In `reading_1674-10-24.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 351`, `holes = 2`, and `read_share = 0.9943` are measured strictly over cipher words.
+  - Indicator `4` → **Table E** (`78=a..100=z`), as in [the March key](../paets1673_mar/key.tsv). Only on `25R-06` through `25R-14`, the decoder reads the original `1` as `4`, `70` as `78` and `100–109` as `80–89`. A genuine E `100` means *z*. The old F rows in `key.tsv` remain for comparison only.
+  - All letter entries in `key.tsv` absent after this correction are marked `unverified`.
+- **Sibling contemporary glosses:** All 14 three-digit nomenclator codes occurring in this despatch are attested by contemporary interlinear glosses on sibling 1673–1675 Paets letters in `inv. 385` (all 176 scans `0001–0176` inspected): `137` (*de Coninginne Regente*, `0017L`/`0027L`/`0071L`), `160` (*den Ambassadeur van Engelandt*, `0055R`), `255` (*Haer Ho: Mo:*, `0017L`/`0027L`/`0054L`), `263` (*syne Hoogheyt den Heere Prince van Orange*, `0094R`/`0164R`), `308` (*den Coningh van Engelandt*, `0025L`/`0055L`/`0056L`), `312` (*in't Parlement*, `0056L`), `323` (*den Coninck van Vranckryck*, `0025L`/`0054L`/`0160R`), `336` (*Paus*, `0138L–R`), `364` (*Coninck Sicilien*, `0159L`), `366` (*Messina*, `0158R`/`0160R`/`0162L`/`0164L`/`0166L`), `390` (*Tractaet*, `0016L`/`0023R`/`0025L`), `397` (*Vreede*, `0054L`/`0162R`/`0172R`), `401` (*voors.*, `0044R–0045L`/`0095R`), and `404` (*gemelte*, `0016L`/`0017L`/`0025L`/`0044L`).
+- **Cipher markup (`cipher_markup`):** In `reading_1674-10-24.md`, cipher words are enclosed in `*italics*` (with resolved nomenclator codes in `*{braces}*`, each counted as 1 cipher word) and clear text is unmarked, so `cipher_words = 351`, `holes = 1`, and `read_share = 0.9972` are measured strictly over cipher words.
 
 ## Historical Significance
 
@@ -35,7 +37,8 @@
 
 ## Transcription doubts
 
-- 336 (25L-13, `onvermengt met die van ...`) - read: `336`; checked: image, decode; 2x zoom confirms `336`; unglossed 3-digit code (contextually the Pope, matching `paets1674_oct` `23R-01`), counted as a hole.
+- Switch and hooked digits (25R-06–14) - read: 4, table E; checked: image, decode, transcription; minimumnz compared the diagonal and low crossbar with the 4 in 43 on 0125R and the switch before *schepen* on 0143R. The hooked 8s recur there. Both interpretations give the same 156 letters (19 values, 28 alphabetic words). The handwriting distinguishes them.
+- 336 (25L-13) - read: *Paus* (the Pope); checked: image, decode, transcription; the three glosses on [0138](https://service.archief.nl/api/file/v1/default/544114fa-fcff-494d-bba2-f508c3ebeddf) sit left of the figures. The descending initial, mark above the *u* and looped ending favor *Paus* over *Staat*, clearest on the left. The mediation passage on the right and the expected reply by the Italian post on 0146R support it. In *die van [den] Paus* the article is editorial.
 - 13 for 17 (28L-01, `13,14,27. 17,22,22,15,27`) - read: `det hooft` for *[h]et hooft*; checked: image, decode; 2x zoom confirms `13` (`d`) written in ink where `17` (`h`) is expected; counted as a hole.
 
 ## Reading notes
@@ -46,19 +49,21 @@ Observations on the reading that are not doubtful signs (moved from "Transcripti
 
 ## Remaining gaps
 
-- 1 unglossed 3-digit nomenclator code, 1 occurrence (`336` at `25L-13`) - blocker: open-codes; all 176 scans (`0001–0176`) of `inv. 385` inspected and `336` does not appear glossed anywhere in the inventory; probable value stays a hole.
+- [h]et (28L-01) - blocker: no-key-material. The written 13 gives *d*. No glossed duplicate settles the slip.
 
 ## Escalation
 
-- [x] siblings: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, attesting 13 of the 14 three-digit codes (`137`, `160`, `255`, `263`, `308`, `312`, `323`, `364`, `366`, `390`, `397`, `401`, `404`).
+- [x] siblings: inspected all 176 scans (`0001–0176`) of `NL-HaNA 3.01.18 inv. 385`, attesting all 14 three-digit codes (`137`, `160`, `255`, `263`, `308`, `312`, `323`, `336`, `364`, `366`, `390`, `397`, `401`, `404`).
 - [x] clear-pages: accounted for every scan (`0124L` docket of 10 Oct, `0124R–0128L` 24 Oct despatch 100% transcribed, `0128R` 25 Oct addendum 100% transcribed).
-- [x] known-keys: applied Paets's Alphabets A (`6`), B (`3`), and C (`5`) unchanged and newly recovered Alphabet F (`1`: `70=a, 100=c..109=n, 90=o..99=y`) on `0125R`.
+- [x] known-keys: applied tables A, B, C and E. The comparison in #2055 gives the same Dutch under both sets of labels.
 - [x] print: no published edition or decipherment found (web search and catalogue vetting of 6 Dec 2026).
-- [x] key-rebuild: inspected all glossed Paets letters across all 176 scans (`0001–0176`) of `inv. 385`; confirmed `336` does not appear glossed anywhere in `inv. 385` (only an offline Fagel cipher-table inventory such as `1.10.29` / `3.01.18` could resolve it).
-- [x] retry: every unread group re-run against the codes harvested in the inv. 385 sweep; none of the open codes gained a value, and the reading stands as counted (added by the maintainer review, round 23).
+- [x] key-rebuild: compared the clerk’s glosses on 0138L–R and the 5 December passage on 0146R for 336.
+- [x] retry: applied the corrected key to all 89 runs. Only 25L-13 gains a word.
 - [ ] human-check: have a human paleographer spot-check the 1,818 transcribed tokens on `0124R–0128R`.
 
 ## Maintainer review, round 23 (8 Dec 2026)
+
+This review records the original submission. The corrections above supersede its description of F, its open code and its count.
 
 - Counts: 351 cipher words, 2 holes (1 code, 1 slip), 349 sure, 0.9943, recounted from the reading; the reading-audit counter gives 393 words read and 2 holes (393 of 395), 0.995. decode.py reproduces the decryption (89 runs, 1,818 groups, 80 distinct).
 - Sweep: The inv. 385 scans could not be opened from the review (the session's network refuses nationaalarchief.nl and service.archief.nl), so the statement that all 176 scans were inspected, and the gloss locations, rest on the contributor's record and were not checked against the images. What was checked: the 29 nomenclator values used across the seven Paets folders agree with each other wherever a code recurs, and no code held open in one folder is valued in another.
@@ -68,4 +73,4 @@ Observations on the reading that are not doubtful signs (moved from "Transcripti
 
 ## Contributor
 
-Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>).
+Transcribed, decoded, and prepared by **minimumnz** (<https://github.com/minimumnz>). CraigVG used OpenAI Codex to apply the two corrections and rerun minimumnz’s comparison in #2055.

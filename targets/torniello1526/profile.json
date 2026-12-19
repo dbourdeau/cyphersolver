@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "target": "torniello1526",
+ "title": "Filippo Torniello to Francesco Guicciardini, 1526 (catalogue 4145): read, the hidden place name is Borgomanero",
+ "documents": [
+  {
+   "id": "4145",
+   "read": "read",
+   "shelfmark": "Archivio Guicciardini, Carte di F. Guicciardini XXI.11, f. 578r (Thek@ unit 3514); edition no. 3249",
+   "date": "1526-09-26",
+   "year": 1526,
+   "country": "Italy (Duchy of Milan / Monferrato)",
+   "route": "Casale Monferrato to Francesco Guicciardini, lieutenant-general of the League army in Lombardy",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 11,
+    "distinct": 8,
+    "unit": "symbols",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://teche.museogalileo.it/iiif/2/Catman__XXIb__CFG_XXI.11_000049.jpg/full/1800,/0/default.jpg",
+    "notes": "Signs named by Anthropic Claude (Duet agent), checked on the image by Anthropic Claude Opus 5.5; repeats of signs 2/5/11 and 3/10 and the sign count read blind by William L. L. Williams V on sheet TN (check item right)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One place name of 11 invented signs inside a clear Italian letter; one sign per letter.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 8,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "The 2025 critical edition says the word is not deciphered and its code is not known (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "William L. L. Williams V directed the work and read sheet TN blind (key hashed and stored first; 5 of 5 as expected, check item right).",
+  "tools": [
+   "Python (replay.py, control.py)"
+  ],
+  "models": [
+   "Anthropic Claude (Duet agent; repeat-pattern reading)",
+   "Anthropic Claude Opus 5.5 (sign check on the image, gazetteer test, blind sheet, this folder)"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "hypothesis",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "The word's repeats (A B C D B E F G H C B) were matched against place names of the Novarese, which the clear text names.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "reading",
+   "what": "ABCDBEFGHCB = BORGOMANERO, a town of the Novarese; it fits the sentence.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: of 463 Italian municipality names of 11 letters, only Borgomanero has the pattern; the looser patterns from one misread repeat give no Novarese place.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Blind sheet TN (reader 1): 5 of 5 as expected, check item right.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-17",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 11,
+   "types": 8,
+   "verdict": "not applicable",
+   "notes": "One word; control.py is the test"
+  },
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The value of each sign comes from the word's own repeat pattern, tested against a list of place names; no text from outside the leaf gave the word.",
+  "key_evidence": "Only one Italian municipality of 11 letters has the pattern, and it lies in the district the letter names.",
+  "verification": [
+   "matched control",
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "William L. L. Williams V, with Anthropic Claude; blind reader of sheet TN."
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "transcription"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "replay.py: 1 of 1 cipher words, 11 of 11 signs.",
+  "gaps": [],
+  "texts": [
+   {
+    "doc": "4145",
+    "label": "The place name on f. 578r line 5",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "cipher_words": 1,
+    "holes": 0,
+    "read_share": 1.0,
+    "reading_review": {
+    "grade": "A",
+    "by": "PR review of #2590 (AI agent, for the maintainers); not a person",
+    "date": "2026-12-17",
+    "note": "One 11-sign place name read as BORGOMANERO in the clear sentence 'andare in Novarexe et meterme in ... dove faro piu numero di gente'. Checked the run on the Museo Galileo image; control.py reproduced (1 of 463 eleven-letter comuni, the only one, in the Novarese). Signs 10 and 11 are the doubtful repeats, named in NOTES."
+    },
+    "summary": "Torniello will raise men and base himself at Borgomanero in the Novarese, to recruit; meanwhile he will stop the supplies of the Novarese.",
+    "note": "Short text: one word of 11 signs."
+   }
+  ]
+ }
+}

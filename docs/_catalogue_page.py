@@ -129,7 +129,9 @@ def md_table(entries, outcome=False):
         shelf = e['shelfmark'] + (f' ({arks})' if arks else '') + (f'; {e["folio_note"]}' if e.get('folio_note') else '')
         seen = '●' if seen_image(e) else '◇'
         lead = f"**{e['outcome']}**" if outcome else ('—' if priority(e) < 0 else f"**{priority(e)}**")
-        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']} **Open:** {e['open']}" if e.get('known') else e['status']
+        st = f"**Known ({e.get('as_of') or AS_OF}):** {e['known']}" if e.get('known') else e['status']
+        if e.get('known') and e.get('open'):
+            st += f" **Open:** {e['open']}"
         who = f": {e['correspondents']}" if e['correspondents'] else ''
         scores = ' | '.join(str(e.get(k) or '—') for k in ('importance', 'solvability', 'difficulty', 'cls'))
         rows.append(f"| {lead} | {e['id']} | {e['date']} | {e['title']}{who} | {shelf} | {st} | {e['why']} | {scores} | {seen} |")
@@ -1043,7 +1045,9 @@ def agent_text(e):
             lines.append(f'    - {t}' + (f': {h}' if h else '') + (f'  (IIIF manifest: https://gallica.bnf.fr/iiif/ark:/12148/{t}/manifest.json)' if is_ark(t) else ''))
     lines += ['', 'WHAT IS KNOWN']
     if e.get('known'):
-        lines += [f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}', f'  Still open: {e["open"]}']
+        lines.append(f'  Known so far (checked {fmt_day(e.get("as_of") or AS_OF)}): {e["known"]}')
+        if e.get('open'):
+            lines.append(f'  Still open: {e["open"]}')
     lines += [f'  {"History and prior art" if e.get("known") else "Status"}: {e["status"]}',
               f'  Outcome so far: {outcome_text(e) or "not yet attempted by the project"}']
     if e.get('prior_art'): lines.append(f'  Prior-art check: {e["prior_art"]}')
@@ -1138,7 +1142,65 @@ def frame_html(e):
     return f'<h2>Where the cipher is</h2>\n<p class="frame {st}"><b>{lab}.</b> {esc(txt)}{link}</p>\n'
 
 
+# Full cases from George Lasry's WWI Cipher Repository (his written permission of 13 Dec 2026, up to 50 messages):
+# transcript and metadata only. Keys, codebook analysis, reconstructions and decryptions stay on his site and are linked.
+# research/ww1ciphers_full_cases/CASES.md lists them; results go to him (ww1.ciphers@gmail.com).
+WW1_CASES = {}
+_wc = ROOT / 'research' / 'ww1ciphers_full_cases' / 'cases.jsonl'
+if _wc.is_file():
+    for _l in _wc.read_text(encoding='utf-8').splitlines():
+        if _l.strip():
+            _c = json.loads(_l); WW1_CASES[_c['cat_id']] = _c
+WW1_CODE = {   # one or two sentences of background per cipher, in our words, with his cipher page linked
+    'adfgx': ('ADFGX', 'The German Army field cipher of spring 1918. Each letter becomes a pair of the letters A, D, F, G and X (its row and column in a 5&times;5 square), and the pairs are then mixed by a columnar transposition. Square and transposition changed daily, so every message of one day shares one key.'),
+    'adfgvx': ('ADFGVX', 'The 6&times;6 form of ADFGX, with V added so that digits can be sent, used by the German Army from June 1918. Square and transposition changed every few days.'),
+    'double-transposition': ('&Uuml;bchi double transposition', 'A German Army transposition cipher of the first months of the war: the plaintext letters are written into rows under a keyword and read out by columns, twice. Messages sent on one day share the key, so messages of the same length from one day can be worked together.'),
+    'alachi-transposition': ('ALACHI', 'A German transposition cipher of 1918, used for telegrams between Berlin and the German delegation in the Caucasus.'),
+    'abc': ('ABC', 'The German Army field cipher that followed &Uuml;bchi: a substitution followed by a columnar transposition.'),
+    'bulgarian': ('Bulgarian five-figure code', 'A code of the Bulgarian legation in Berlin. The German Foreign Office forwarded its telegrams and filed copies, so a run of telegrams in one code survives, and code groups recur from one telegram to the next.'),
+    'georgian': ('Georgian five-figure code', 'Telegrams of the Georgian representative in Berlin, Akaki Chkhenkeli, written in Georgian clear text in Latin letters, with five-figure code groups for some words.'),
+    'turkish-diplomatic': ('Ottoman diplomatic code', 'A five-figure Ottoman code, handed by the Ottoman embassy in Berlin to the German Foreign Office to be forwarded.'),
+    '27082': ('Code 27082', 'A German Foreign Office code, named after its indicator group 27082.'),
+    'vatican': ('Vatican code', 'Groups of three to five figures sent by the Apostolic Delegate in Constantinople, forwarded by the German Embassy.'),
+    'afb': ('AFB', 'The German Navy&rsquo;s general radio code book, used with a key named by the Kenngruppe at the head of the message.'),
+    'us-war-department-code': ('War Department Telegraph Code (1915)', 'The US Army code book of 1915, sent as five-letter groups.'),
+    None: ('Not identified', 'Broadcasts from the Mexican government wireless station at Chapultepec, reported to Washington by the US Embassy in Mexico City. The system has not been identified.'),
+}
+
+
+def ww1_case_html(e):
+    c = WW1_CASES.get(e['id'])
+    if not c:
+        return ''
+    name, about = WW1_CODE[c.get('code')]
+    code = f' (<a href="https://www.ww1ciphers.com/code/{c["code"]}" rel="noopener">his page on {name}</a>)' if c.get('code') else ''
+    rows = [(k, c.get(f)) for k, f in (('Cipher', 'cipher'), ('Key', 'key_state'), ('Size', 'size'), ('From / to', 'from_to'),
+                                        ('Route', 'route'), ('Archive reference', 'archive'), ('Other copies', 'other_copies'))]
+    facts = ''.join(f'<dt>{k}</dt><dd>{esc(v)}</dd>' for k, v in rows if v)
+    texts = [(None, c.get('heading'), c['ct'])] if c.get('ct') else []
+    texts += [(f'Reception {i}', x.get('heading'), x['ct']) for i, x in enumerate(c.get('copies', []), 1)]
+    ct = ''.join((f'<p><strong>{t}</strong></p>' if t else '')
+                 + f'<pre class="ct">{esc((h + chr(10)) if h and not body.startswith(h) else "")}{esc(body)}</pre>' for t, h, body in texts)
+    notes = ''.join(f'<li>{esc(n)}</li>' for n in c.get('notes', []))
+    left = esc(c['omitted']) + '; ' if c.get('omitted') else ''
+    return f'''<h2>The case</h2>
+  {f'<p>{esc(c["summary"])}</p>' if c.get('summary') else ''}
+  <dl class="facts">{facts}</dl>
+  <h3>Ciphertext</h3>
+  {ct}
+  {f'<h3>Notes on the transcription</h3><ul>{notes}</ul>' if notes else ''}
+  <h3>The cipher</h3>
+  <p><strong>{name}.</strong> {about}{code}</p>
+  <div class="callout"><p><strong>Source and credit.</strong> Transcription and metadata by George Lasry, <a href="https://www.ww1ciphers.com/">The WWI Cipher Repository</a>, copied here with his permission (13 December 2026). The scans are not reproduced: see the archive. Not copied here, and to be read on <a href="{esc(c["url"])}" rel="noopener">his page for this message</a>: {left}the keys, codebook analysis and decryptions of this cipher. A result reported here is passed on to him, and he updates his own site.</p></div>
+'''
+
+
 def solve_page(e, shell):
+    known = ''
+    if e.get('known'):
+        known = f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p>'
+        if e.get('open'):
+            known += f'<p class="ko"><i class="o">open</i> {esc(e["open"])}</p>'
     facts = f'''<dl class="facts">
     <dt>Date</dt><dd>{esc(e["date"])}</dd>
     <dt>Correspondents</dt><dd>{people_html(e)}{esc(e["correspondents"] or "unknown")}</dd>
@@ -1175,7 +1237,8 @@ def solve_page(e, shell):
     <a href="{REPO}/issues?{reports_query}">View reports and discussion</a>
     <a class="primary" href="{report}">Report a result</a>
   </div>
-  <p>See the source case for the transcript, cipher background and archive links where available. Include your preferred credit when submitting a result.</p>
+  {ww1_case_html(e) or '<p>See the source case for the transcript, cipher background and archive links where available.</p>'}
+  <p>Include your preferred credit when submitting a result.</p>
   {scores}
 </main>
 '''
@@ -1220,7 +1283,7 @@ def solve_page(e, shell):
 <div class="agentbox"><span class="sticker{STK[help_kind(e)]}" aria-hidden="true"><span><b>{HELP[help_kind(e)][0].replace(" ", "<br>")}!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">{html.escape(agent_text(e), quote=False)}</pre></div>
 
 {frame_html(e)}{help_note(e)}<h2>What is known</h2>
-{(f'<p class="ko"><i class="k">known</i> <span class="asof">checked {fmt_day(e.get("as_of") or AS_OF)}</span> {esc(e["known"])}</p><p class="ko"><i class="o">open</i> {esc(e["open"])}</p>') if e.get("known") else ''}
+{known}
 {f'<p>{parts_html(e)}</p>' if parts_html(e) else ''}
 <p><b>{"History and prior art" if e.get("known") else "Status and prior art"}.</b> {esc(e["status"])}</p>
 <p><b>Outcome so far.</b> {esc(outcome_text(e) or "Not yet attempted by the project.")}{(" Prior-art check: " + esc(e["prior_art"]) + ".") if e.get("prior_art") else ""}</p>

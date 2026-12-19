@@ -80,6 +80,15 @@
    "kind": "verification",
    "what": "Page review. Rechecked all 23 runs of aligned.tsv against key.tsv (142 groups, 46 values, 0 mismatches) and the three slips (florse, insultads, presidnntn) against contemporary-typescript.txt, which also omits 'de este mes', inserts 'Sr.' before Presidente and has 'alguno' for 'alguien'. The key was inferred from this same letter, so the check is a fit, not an independent test. Images not recompared by this project.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "All 16 body lines (142 groups, 46 distinct) compared with transcription.txt and key.tsv: lines and decoded text reproduced here; four punctuation marks differ from transcription.txt (point after 40.000 L09, point-dash after 81 L12/L13, point between 64 and 44 L14), recorded not applied; scan not opened; no change to key or reading (issue #2346, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -120,6 +129,13 @@
     "role": "key or decipherment used",
     "source": "https://www.cehm.org.mx/Buscador/FichaBasica/120051?Tipo=A",
     "note": "The contemporary typed decipherment attests three cipher slips."
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 16 lines (142 groups) compared with the transcription and key.tsv; four punctuation marks recorded, not applied; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2346"
    }
   ],
   "texts": [

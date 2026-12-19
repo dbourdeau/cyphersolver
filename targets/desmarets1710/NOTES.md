@@ -21,7 +21,7 @@ concatenate all 471 groups and apply a variable-length table (letters with homop
 DECODE R10198 "Desmaretz_1", contributed by Alexander Pillon. Nicolas Desmarets, Controller General of Finances,
 Marly, 4 June 1710, to an unnamed "Monsieur". Three pages (590 px images, not public domain). 34 pairs of French line
 over figure line, then 22 figure lines alone, then the clear closing formula and signature.
-`transcription.txt`: 471 groups, 183 distinct, range 1–568.
+`transcription.txt`: 471 groups, 182 distinct (183 before the 189 -> 489 correction of 11 Dec 2026), range 1–568.
 
 ## The reading
 
@@ -50,13 +50,35 @@ gloss. His row-by-row alignment and co-occurrence tests find no alignment betwee
 which agrees with the out-of-step writing described above. He suggests DECODE R8753/R8754 (anonymous French letter of
 10 Feb 1710, Blencowe) as a possible sibling; not checked.
 
+## Further reading (issue #2684, 18 Dec 2026)
+
+mikaelhammarlind-spec recounted the 471-group stream and compared it with Tomokiyo's table. Checked here on
+`transcription.txt`, `tomokiyo_decode.py` and the reading files:
+
+- **559 annotated once too often (adopted).** 559 occurs twice in the stream (groups 113 and 379, counting from 1). The
+  reading also marked it in "Le pouvoir qu'on vous [559] envoie", where the stream has 209 505 116 128 35 with no 559.
+  The mark is removed from `reading.txt` and `texts/R10198_reading.md`. The open-group count (14 tokens) was already
+  right. Words of `texts/R10198_reading.md` read as sense (v2_score, explicit holes): 0.945 before, 0.949 after, still
+  under 95%.
+- **559 as a null (recorded as a hypothesis).** The same phrase "qu'on vous envoie" is 209 385 559 116 128 35 in the
+  tail and 209 505 116 128 35 earlier: the same words with and without 559. With "premiers" already complete before
+  23 559 (pos. 111-112, after 250 = *ers*), 559 behaves like a null. His wider null class (23, 65, 147, 229) is untested:
+  65 and 147 depend on the reading of 343 in "renvoyer vostre courier".
+- **94, 539, 565** were already marked clear from the context here; they stay outside the table count.
+- **189 = et** was already settled: 189 was a misread of 489 (*et*), corrected from the 1904 print (issue #1840).
+- **Two table codes are not in this letter.** The table as transcribed in `tomokiyo_decode.py` has 173 codes; 171 occur
+  in the stream, and 25 (S?) and 495 (N) never do. The stream has 182 types (183 before the 189 -> 489 correction).
+  Either Tomokiyo had a second source, or these are readings of groups transcribed otherwise here (25 for the open 23,
+  for example); not checked on the image.
+- **123** stands in "a[plan]ir" and "Le p[?]n"; Tomokiyo's cell is P, as used in both places.
+
 ## Transcription doubts
 - P1.R14 g1 (page 1, figure line 14, first group) - read: 489 (et); checked: image (590 px: leans towards 1, i.e. 189), decode (489 = et fits the gloss "necessaire et inevitable"; 189 is not in the table), transcription (1904 print, collated by mikaelhammarlind-spec, issue #1840: 489)
 - P2.R11 g2 (page 2, figure line 11, second group) - read: 4 (e); checked: image (read 1 on 21 Sept 2026), decode (4 = e gives "eclaircissements", 1 = on does not), transcription (1904 print, issue #1840: 4)
 - other digits on the 590 px images (538 or 558; 115) - read: as transcribed; checked: image, decode; better images needed
 
 ## Remaining gaps
-- groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier) and 229 are plausible only; 559 occurs twice and may be a null. (189 was a misread of 489, corrected from the 1904 print, issue #1840.)
+- groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens) - blocker: no-key-material; not in Tomokiyo's table. 94 = ce (three places), 539 = l'esper and 565 = oit are clear from the context. 179+534 (differer), 133 (aplanir), 65 and 147 (renvoyer vostre courier) and 229 are plausible only; 559 occurs twice and is probably a null: "qu'on vous envoie" is 209 385 559 116 128 35 in the tail and 209 505 116 128 35 earlier (issue #2684). Tomokiyo's codes 25 (S?) and 495 (N) never occur in this letter. (189 was a misread of 489, corrected from the 1904 print, issue #1840.)
 
 ## Escalation
 - [x] siblings: no sibling record on DECODE; the Cryptiana note is the only parallel source

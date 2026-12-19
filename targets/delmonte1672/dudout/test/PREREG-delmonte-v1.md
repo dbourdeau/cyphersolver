@@ -1,0 +1,9 @@
+# PREREG delmonte-1672 v1 — 01/12/2026, AVANT tout décodage du relevé
+Objet : Christine → marquis del Monte / Texeira, 1672 (Daniel n° 1172), H 258 t. 9 f. 110, 113, 130v, 133 (Folia 3647 vues 128, 131, 149, 151). Lettres partiellement chiffrées, sans glose ni mise en clair.
+Hypothèse : la table d'époque de H 258 t. 10 f. 261r (Folia 3634 vue 263 ; « Cifre », n° 354-358 du volume) est la clé. Clé EXTERNE, transcrite depuis la table seule (KEY-f261.json), jamais ajustée au chiffré.
+Écart déclaré : en lisant la vue 128 pour le recensement, l'agent principal a remarqué que la 1ʳᵉ suite (« in ordine 0026916569415491 ») donne « alle gioie » avec la table. Aucune autre suite n'a été décodée. Le relevé des chiffres a été fait par un sous-agent aveugle (sans table) : RELEVE-AVEUGLE-delmonte.tsv.
+Segmentation (tools/cov.py, déterministe, indépendante des valeurs) : « 3 » non suivi de « 8 » = nulle ; codes à 2 chiffres ; jeton à 3 chiffres autorisé (nomenclateur absent de la table f. 261, rendu « # ») ; programmation dynamique minimisant coût (2 chiffres assigné 0, nulle 0, 3 chiffres 1, 2 chiffres non assigné 2).
+Métrique : couverture lexicale italienne, mots ≥ 4 lettres, lexique figé LEX-it.txt (6 130 mots, = cat2946 lexique-it-2946.txt, corpus de nonciatures XVIᵉ s.) ; normalisation u=v, i=j=y ; « # » exclu du dénominateur et coupe les mots (écart déclaré).
+Étalonnage (tools/calib.py, hors relevé) : fragments d'italien en clair 0,667 ; mêmes lettres mélangées 0,091.
+Critère : RÉUSSITE si couverture ≥ 0,85 × 0,667 = 0,567 ET ≥ meilleur des 200 témoins + 0,30 (témoins : valeurs de la table permutées entre les codes assignés, graine 1672). UNE seule mesure : python3 -I tools/cov.py KEY-f261.json LEX-it.txt RELEVE-AVEUGLE-delmonte.tsv --mesure
+Après : lecture par le sens (fiche sûrs / {probables} / [restitués] / ‹irrésolus›), règle des 95 % si ≥ 300 caractères.
