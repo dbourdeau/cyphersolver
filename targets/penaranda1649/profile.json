@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "penaranda1649",
+ "title": "Count of Peñaranda's letters, Brussels 1649-1650 (AHNOB Osuna, PARES 3939339 / 3939341 / 3939349): extension K2c of the K2 cipher of albornoz1648, frozen and tested once on the letter of 5 April 1650; key extension only, not read",
+ "documents": [
+  {
+   "id": "osuna-ct12-d1-5apr1650",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA,CT.12,D.1 (PARES 3939349), item 1: cipher images 02-07, contemporary decipherment images 08-11",
+   "date": "5 April 1650",
+   "year": 1650,
+   "route": "Gaspar de Bracamonte, Count of Peñaranda (Brussels) -> Duke of the Infantado",
+   "places": {
+    "from": "Brussels",
+    "to": "Spain"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary decipherment on images 08-11 of the same item, in the hand of the decipherer.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 2080,
+    "unit": "mixed",
+    "measured": true,
+    "file": "mesure-K2c/T-0405-cipher-HOLDOUT.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader (Claude agent) on PARES images, transcribed token by token before decoding and before the plain copy was read; no image in this folder.",
+    "image_quality": "fair",
+    "notes": "Held-out portion of the single measure: 133 lines, 2080 tokens; the plain copy was transcribed afterwards with some words left out where illegible (omitted from both sides)."
+   },
+   "read": "not read",
+   "country": "Spanish Netherlands (Low Countries)",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages"
+  },
+  {
+   "id": "osuna-ct11-d4-1649",
+   "shelfmark": "Archivo Histórico de la Nobleza, OSUNA,CT.11,D.4 (PARES 3939339): four letters of the Count of Peñaranda, 13 Nov, Nov (day unread), 1 Dec and 4 Dec 1649, each with its contemporary decipherment (letter D only image 51)",
+   "date": "November - December 1649",
+   "year": 1649,
+   "route": "Gaspar de Bracamonte, Count of Peñaranda (Brussels) -> Cardinal Albornoz and the Marquis of La Fuente",
+   "places": {
+    "from": "Brussels",
+    "to": "Rome and Venice"
+   },
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "interlinear"
+    ],
+    "source": "Contemporary decipherments beside each cipher (separate copy, or marginal).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 1619,
+    "unit": "mixed",
+    "measured": true,
+    "file": "training/T-A-1113-cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader on PARES images; one agent per letter, no blind second reading.",
+    "image_quality": "fair",
+    "notes": "Training material of K2c (aligned on the decipherments, in sample); with PARES 3939341 (letters of 11, 18 and 25 Dec 1649, whose alignments of 3 Dec 2026 are not filed here)."
+   },
+   "read": "not read",
+   "country": "Spanish Netherlands (Low Countries)",
+   "language": "Spanish",
+   "cleartext_in_document": "separate passages"
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "polygraphic"
+  ],
+  "summary": "The K2 cipher of the Albornoz embassy (1648-49) of targets/albornoz1648: single letters, disguised syllables (ri = si, la = pa...), numbered five-syllable series (35-39 la..lu, 50-54 ta..tu), marks and a short nomenclator (207 señor, ran rey, 170 paz). K2c adds about thirty values from Peñaranda's letters of 1649.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 150,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Every cipher used or measured here has its contemporary decipherment in the same unit (PARES 3939349 images 08-11; 3939339 and 3939341, each letter). The base key K2 is targets/albornoz1648 (merged); catalogue lead on PARES 3939341 records the three letters as existing (research/leads.json, 5 Dec 2026). Repository (clone 87f0c4ba, 20 Dec 2026): no target on these units; issue #1215 (Brice Dudout, 3 Dec 2026) mentions them.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the letters and decipherments, built K2c and ran the single measure. No person has checked the transcriptions.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, K2c, single measure)"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-08"
+ },
+ "solution": [
+  {
+   "date": "2026-12-08",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "K2c (K2 + K2b of albornoz1648 + values aligned on the contemporary decipherments of four letters of PARES 3939339 and the letters of 3939341) frozen and timestamped (DigiCert) before PARES 3939349 was opened; one measure on the first letter of 3939349 that has a decipherment of the time (5 April 1650), against 200 controls with permuted letter values.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-08",
+   "verdict": "not applicable",
+   "notes": "Single pre-registered measure: score 0.881 (LCS over normalised plain copy, 3214 letters, 2080 tokens), best of 200 controls 0.487 (median 0.456); criterion (>= 0.85 and >= best control + 0.30) met. The measure tests the whole key K2c (K2 and K2b included), not the extension alone; a K2 + K2b baseline was not computed. Held-out transcriptions were hashed 9 seconds before the measure, locally; the key and scorer hashes are in the timestamped PREREG. Declared deviations: pages in clear were seen while inventorying the unit; the digit 4 of this hand resembles 9 and was read 4; some illegible words of the plain copy were omitted, which tends to raise the score; model reader only."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "contemporary decipherment"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "The extension values are read off the alignment of cipher and contemporary decipherment in the same units; K2 itself comes from targets/albornoz1648. The letters measured already carry their decipherment of the time, so no reading is claimed.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "K2c: key extension aligned on contemporary decipherments, frozen and tested once (Claude agents)",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The decipherments of the time that accompany each cipher letter of the Peñaranda correspondence (AHNOB, Osuna); images consulted, none reproduced here.",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3939349"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "K2c values that disagree with the K2/K2b table of albornoz1648: 74 = gu (albornoz1648: como), 57 = ja (ri), 58 = je (ro), 59 = gi (ru), 26 = fe (qui)",
+    "blocker": "workable",
+    "detail": "possibly another hand or another year of the same cipher; 74 rests on one aligned word ('seguro'); the single measure does not decide them."
+   },
+   {
+    "item": "signs left open in albornoz1648 (underlined A, 124, X11) not found in these letters; letter E (PARES 3939339, images 63-69) has no decipherment of the time",
+    "blocker": "no-key-material",
+    "detail": "letter E was read in part with the frozen key (76% sure words, post-measure, not filed here)."
+   },
+   {
+    "item": "the extension is not isolated by the measure; no second reader of the transcriptions",
+    "blocker": "workable",
+    "detail": "a baseline with K2 + K2b alone on the same held-out letter would show what K2c adds; it was not computed and the measure is not repeated."
+   }
+  ],
+  "notes": "Key extension only, not read. The measure passed for the key as a whole (0.881 against 0.487); what K2c alone adds is not isolated.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no reading claimed; every letter used carries its decipherment of the time.",
+  "key_file": "keys/K2c_penaranda1649_FROZEN.tsv",
+  "texts": [
+   {
+    "doc": [
+     "osuna-ct12-d1-5apr1650"
+    ],
+    "label": "Peñaranda to the Infantado, 5 April 1650, decoded with K2c and compared with the decipherment of the time",
+    "transcription": "mesure-K2c/T-0405-cipher-HOLDOUT.txt",
+    "decryption": "mesure-K2c/MESURE-K2c.txt",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Decoded text (normalised letters) and the plain copy side by side in MESURE-K2c.txt; the letter reports on the Duke of Lorraine and the conditions offered for peace with France."
+   }
+  ],
+  "key_evidence": "K2c applied once to the 2080 tokens of the letter of 5 April 1650 (PARES 3939349): score 0.881, best of 200 controls 0.487, PREREG timestamped by DigiCert on 8 Dec 2026 at 21:50:43 GMT before 3939349 was opened."
+ }
+}
