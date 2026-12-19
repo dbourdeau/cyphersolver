@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "target": "serristori1554",
+  "title": "Averardo Serristori, Florentine ambassador in Rome, to Cosimo I, 9 April 1554 (duplicate), figure-cipher insert (ASF, Mediceo del Principato 425, cc. 192-195; catalogue 2341): attempted, open",
+  "documents": [
+    {
+      "id": "c193",
+      "read": "not read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 425, cc. 192-195 (cipher on c. 193r-v, foot of c. 194r, a few groups on c. 195r)",
+      "date": "9 April 1554 (dateline on c. 195v, per the catalogue vetting)",
+      "year": 1554,
+      "country": "Italy",
+      "route": "Averardo Serristori, Florentine ambassador at the court of Julius III, Rome, to Cosimo I de' Medici, Florence",
+      "language": "Italian",
+      "pages": 4,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the page or the neighbouring carte (vetting 6 Nov 2026; images of cc. 192-195 seen 18 Dec 2026)."
+      },
+      "length": {
+        "tokens": 4599,
+        "distinct": 10,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF PAD IIIF images mdp_carteggio_universale/425/0430_C_193_R ... 0432_C_194_R and 0434_C_195_R (2000 x 2829 px)",
+        "image_quality": "fair",
+        "notes": "Draft by two Sonnet subagents from 3x line-third strips (tx_sonnet_A.txt, tx_sonnet_B.txt), merged by merge.py. Measured with --drop-first --width 1 (figures; the tall b counted as 6). Spot check by the session: 20 of 24 figures at the head of 193r L01; the subagent merged the tall looped b (a null) with 6 and confuses 0/8, 5/9, 1/7. Not frozen, not adjudicated. 47 lines on c. 193r-v, 3 on c. 194r, one group on c. 195r."
+      }
+    },
+    {
+      "id": "410c1006",
+      "read": "not read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 410, c. 1006r (PAD unit 1002)",
+      "date": "[end of August 1552]: headed 'Inserto che si mandava con la lettera del ultimo d'Agosto'",
+      "year": 1552,
+      "country": "Italy",
+      "route": "Averardo Serristori, Rome, to Cosimo I (per the ASF inventory, 'probabilmente di Averardo Serristori')",
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Clear interlinear decipherment in another hand over each of the three cipher lines: 'Ha mandatto il S. Ascanio ch'io scriva a V. Ecc.a et con tutto che s'abbi dato securta non mancara di romperla et servire a V. Ecc.a in quel che la giudicera a suo servitio sempre che gli sia comandato'."
+      },
+      "length": {
+        "tokens": 213,
+        "distinct": 9,
+        "unit": "symbols",
+        "measured": true,
+        "file": "tx1006_nob.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "ASF PAD IIIF 410/2026_C_1006_R.ptif, 2000 px, 4x zooms",
+        "image_quality": "good",
+        "notes": "Own reading by the session (transcription_1006r_own.txt) with the tall b and commas marked; tx1006_nob.txt is the same without them (213 figures, measured --width 1; no plain 6 occurs). The Sonnet reading of the same lines agrees 0.90-0.96."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Continuous figures 0-5 and 7-9 with a tall looped b (no plain 6 in the glossed sibling 410 c. 1006r) and occasional commas; the b, often between two equal figures, is very likely a null as in Baldovino del Monte's 1555 Rome cipher of the same chancery. Unit structure (two-figure codes, one-figure short forms, word codes) not established; types are a working assumption from the siblings, not a finding.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 11,
+    "diacritics": "unknown",
+    "homophones": "unknown",
+    "nomenclator": "unknown",
+    "nulls": {
+      "present": true,
+      "count": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "none",
+    "notes": "distinct_symbols = ten figures (6 as read by the subagent, probably all b) plus the comma; in the own reading of 1006r: nine figures, b and comma."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "None found. Catalogue vetting 6 Nov 2026: DECODE dumps, Tomokiyo, Lasry GL.htm, Canestrini's Legazioni di Averardo Serristori (1853; the Julius III legation jumps from 23 Dec 1553 to 10 May 1554), Desjardins III, inventory vol. VI p. 108 note 56 ('Duplicato, parzialmente in cifra'). Web search 18 Dec 2026 ('Serristori \"9 aprile 1554\" Roma cifra Cosimo'): Rocco's thesis and articles, CSUN Sede Vacante 1555 pages, inventory volumes; no text of this despatch.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Daniel Bourdeau's coordinator session assigned the target and supplied an Italian VPN when the archive was unreachable; no human transcription or reading.",
+    "tools": [
+      "curl and the ASF PAD IIIF server; Claude in Chrome (failed access attempt)",
+      "own Python: line segmentation and strips (PIL), merge of thirds, DP and EM/VB alignment fitters, key tester",
+      "lang/ it-cinquecento order 4 without spaces, homophonic anneal with a letter-frequency penalty"
+    ],
+    "models": [
+      "claude-opus-5-5 (agent session of 18 Dec 2026)",
+      "claude-sonnet (two transcription subagents, 18 Dec 2026; model id not recorded)"
+    ],
+    "sessions": 2,
+    "first_date": "2026-12-18",
+    "last_date": "2026-12-18"
+  },
+  "solution": [
+    {
+      "date": "2026-12-18",
+      "kind": "access",
+      "what": "Tried to download c. 193r-v (riproduzione ids 576374-576375) and the PAD unit page of filza 410 (for c. 1006, the Serristori 'informazione' with interlinear decipherment) by curl: TCP connect to archiviodistatofirenze.cultura.gov.it (2.42.229.114:443) timed out, repeatedly over several minutes; cultura.gov.it and beniculturali.it also timed out. Chrome showed an error page for the same URL. No cached copy of the 425 or 410 images exists in the repository or its worktrees.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "literature search",
+      "what": "Web search for a printed text or decipherment of Serristori's despatch of 9 April 1554: none found (Rocco, CSUN Sede Vacante 1555, inventory volumes only).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "access",
+      "what": "Polled the ASF host by curl 40 times, about 14:05-14:45 local time, every 35 s: every try timed out (000). A second Chrome try (PAD unit 410) at about 14:46 showed the error page again. Session closed with no images.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "access",
+      "what": "Second pass over the coordinator's Italian VPN: ASF answered. Found that PAD unit ids are not filza numbers (unit 410 = filza 377; filza 410 = unit 1002) and that c. 1006r is riproduzione 556334 beyond the unit page's 2,000-row listing. Downloaded 425 cc. 192r-195v and 410 cc. 1005v-1007r at 2000 px.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "sibling key",
+      "what": "Read 410 c. 1006r: an 'Inserto' sent with the letter of the end of August [1552], three lines of figures under a clear interlinear decipherment about Ascanio della Corgna. c. 1006v blank; 1005v and 1007r clear letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "transcription",
+      "what": "Two Sonnet subagents transcribed 1006r and c. 193r-v, 194r, 195r from 3x line-third strips (160 strips); merged into transcription.txt (4,599 figures, measured). Spot check by the session: 1006r 0.90-0.96 agreement, 193r L01 head 20/24; the tall b read as 6.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "transcription",
+      "what": "Own reading of 1006r from 4x zooms with the tall b and commas marked (transcription_1006r_own.txt; 213 figures without them). No plain 6 occurs: every 6-like sign is the tall b, as in Baldovino's 1555 cipher.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis"
+      ],
+      "what": "Repeats: '29209,' at 'a V. Ecc.a' in both 1006r L01 and L02 (also 3x in c. 193); '894[3]...30b2' in 1006r ('il S. Ascanio') and 193v L02; '3062' 8x in c. 193. No parity effect in two-figure IC (1.31% vs 1.28%).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "EM alignment"
+      ],
+      "what": "fit1006.py: prefix-free units (all one-figure sets S up to size 6), hard-EM alignment of 1006r to its gloss: no set stands out.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "em1006.py / em1006_pairs.py (hard EM, letters as 1-2 figure tokens, word codes, nulls; pairs with one-figure nulls) and vb1006.py (sparse variational EM, restarts) on the Sonnet and own readings of 1006r: no consistent table.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "vb1006.py on the 1006r figures reversed: log-lik -434.5 against -436.5 forwards: the alignment carries no signal.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "technique": [
+        "EM alignment"
+      ],
+      "what": "vb1006_chunks.py: tokens may stand for 1-3 letter chunks or whole words (syllable codes): best log-lik -404.1, table many-to-many.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "sibling key",
+      "technique": [
+        "key matching"
+      ],
+      "what": "keytest.py: keys of babbi1555, baldovino1555, ferrara1551, griffoli1555, pagni444, ridolfi1646, gondi1649 and others aligned to 1006r: every key scores the same forwards and reversed (Baldovino 211/203, Ferrara 224/210).",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "anneal193.py on c. 193 (6 dropped as b, two-figure units from line start, offsets 0 and 1), it-cinquecento order 4 no spaces with a letter-frequency KL penalty: -2.90 and -2.94 per char against -2.935 for shuffled units. Without the penalty the model collapses to 'iiii' (the model scores i-runs above real Italian).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "transcription",
+      "what": "Second Sonnet pass of c. 193r-v, 194r, 195r with the tall b in the legend (tx_sonnet_C/D, transcription_pass2.txt): 400 b, 17 plain 6. Agreement with pass 1 (6 read as b) 85.7% of figures (4,053/4,727); 193r L01 settled by the session on the strips (adjudicated.txt).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "crib",
+      "technique": [
+        "crib testing",
+        "plaintext matching"
+      ],
+      "what": "glosspos.py: clear words of 1006r placed over the figures by ink extents: 'Ascanio' over 7 figures, 'scriva' over 7, 'a V. Ecc.a' over 8 (the 29209 anchor), 'S.' over about 3: mixed unit lengths, V. Ecc.a a code.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "language-model scoring"
+      ],
+      "what": "hsmm_joint.py: c. 193 (pass 2) unsupervised under an Italian letter-bigram with 1-2 figure tokens and a NULL state, jointly with 1006r force-aligned to its gloss (word codes for che, V.Ecc., et, con, non, il, in, Ascanio); 6 restarts x 50 iterations.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Same joint model with the 1006r figures reversed: forced log-lik -271.5 against -274.7 forwards; hsmm193.py alone: -2.045 per figure against -2.107 for shuffled figures (sequence structure only).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "anneal193.py with the KL penalty on pass 2: -2.904 / -2.927 per char against -2.934 shuffled.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "literature search",
+      "what": "Inventory vols V (index, filze 404-415) and VI (filze 416-430) read for Serristori and cipher notes; 15 pages of Serristori letters in 408, 409, 415 opened (fetch_carte.py): all clear. Glossed cipher items of 416-430 are Camaiani, de' Rossi and intercepted Sienese letters. The original of the duplicate lies in Serristori's legation filze (Mediceo 3270s), not on PAD.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "fraction_read": 0,
+    "fraction_read_method": "estimated",
+    "fraction_read_unit": "tokens",
+    "verification": [
+      "none"
+    ],
+    "provenance": "project",
+    "contribution": [
+      "transcription"
+    ],
+    "gaps": [
+      {
+        "item": "The whole cipher of c. 193r-v, 194r, 195r (about 4,600 figures)",
+        "blocker": "workable"
+      },
+      {
+        "item": "Key from 410 c. 1006r: 213 glossed figures do not fix a homophonic table alone; more glossed Serristori cipher of 1552-54 not yet looked for",
+        "blocker": "workable"
+      },
+      {
+        "item": "The original of this duplicate",
+        "blocker": "needs-physical-access"
+      },
+      {
+        "item": "About 670 figures disputed between the two transcription passes of c. 193",
+        "blocker": "workable"
+      }
+    ]
+  }
+}
