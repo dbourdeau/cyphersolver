@@ -1800,3 +1800,4 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`sweep_2026-12-13_zarnica3101/`](sweep_2026-12-13_zarnica3101/) | 1 | Odesa dispatch 3101, ZARNICA |
 | [`sweep_2026-12-13_zlata377/`](sweep_2026-12-13_zlata377/) | 1 | Polish radio intercept review, 13 December 2026 |
 | [`issue_leads_2026-12-17_diaz1886_altkeys/`](issue_leads_2026-12-17_diaz1886_altkeys/) | 1 | Lead split off catalogue 1460 (17 Dec 2026, PR #2588) |
+| [`sweep_2026-12-18_internetculturale/`](sweep_2026-12-18_internetculturale/) | 9 | Internet Culturale sweep, continued (18 Dec 2026): blocked again; Manus route gives 9 rows from BNCF Ginori Conti |
