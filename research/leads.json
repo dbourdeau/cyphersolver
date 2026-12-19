@@ -7543,7 +7543,7 @@
    "verify": "View ff. 289-290 and 377-378.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Still blocked: calames.abes.fr gives a connection reset to curl from the cloud (11 Nov, HTTP 000) and ged.scdi-montpellier.fr/florabium45 returns HTTP 500 as before. Montpellier H 258 no. 268 (ff. 377-378) not seen; needs a browser session on the Foli@ viewer."
+   "vetting_note": "folia.scdi-montpellier.fr, 19 Dec 2026: Foli@ record 3642 is H 258 vol. 4 (423 views); its IIIF manifest lists spreads (e.g. 'Lettre 289v-290r', '376v-377r', '377v-378r') as 768 px wide microfilm images, and Mirador's main pane stayed blank while thumbnails showed pages, so nos. 233 (ff. 289-290) and 268 (ff. 377-378) were not seen at a legible size (a 768 px spread is below the 1,500 px bar). Needs a larger image of views 395 and 307 from the library. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1173,
@@ -7675,7 +7675,7 @@
    "verify": "View p. 389 and a few bulletins.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Chantilly Ms 2080: the notice shows a decipherment table only, nothing says a bulletin is enciphered. calames.abes.fr resets from this network (11 Nov), no digital copy. Needs the manuscript viewed at Chantilly."
+   "vetting_note": "Calames notice Ms 2080 read in Chrome on 19 Dec 2026: 'p. 389: Decipherment table in the hand of Gustave Macon', 502 leaves, bulletins of 1792; no cipher letter is itemised and the manuscript has no digital copy online, so no ciphertext is established. Needs the volume viewed at Chantilly. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1177,
@@ -7709,7 +7709,7 @@
    "verify": "View the table and the letters of the first months.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "No ciphertext established: the notice only names 'une table de déchiffrement' in Chantilly Ms 1905 and itemises no enciphered letter. calames.abes.fr retested from the cloud on 11 Nov 2026: connection reset (curl exit 35) on the notice URL, so nothing new could be read. Needs the volume viewed at Chantilly."
+   "vetting_note": "Calames notice Ms 1905 read in Chrome on 19 Dec 2026: the title says 'avec une table de dechiffrement', 355 leaves, 25 Sep 1697 - 28 Dec 1698; no enciphered letter is itemised and there is no digital copy, so no ciphertext is established. Needs the volume viewed at Chantilly. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1180,
@@ -7935,7 +7935,7 @@
    "verify": "View pièces 189-190.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Calames retested from the cloud on 11 Nov 2026: calames.abes.fr does not connect (curl 000, proxy 502 in headless Chromium); gallica.bnf.fr is 403 here, so the Bulletin du Comité de l'Afrique française 1893 is still unopened. One more web search (Mizon, Dalziel, dépêche chiffrée, Porto-Novo, Harry Alis) found nothing on the despatch. Institut de France Ms 5892 pièces 189-190 has no image online; the system is unseen (may be a commercial telegraph code)."
+   "vetting_note": "Calames notice Ms 5892 pieces 189-190 read in Chrome on 19 Dec 2026: 'Description: 1 letter and 1 encrypted dispatch from Louis Mizon for the Dalziel Agency, refused by the Porto-Novo telegraph', 4 May 1893, author H. Vaughan; reading restricted to academy-accredited readers and no image online. Whether the dispatch is a cipher or a commercial telegraph code is not shown. Needs the pieces consulted at the Institut de France. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1197,
@@ -7969,7 +7969,7 @@
    "verify": "Read the Calames notice in full for the decipherment.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Calames (calames.abes.fr) resets connections from this network, so the record could not be re-read on 11 Nov; no digital copy of Ste-Geneviève Ms 2571 fol. 58 is known. Needs a scan of fol. 58 to see whether a decipherment sits with the leaf."
+   "vetting_note": "Calames notice Ms. 2571 read in Chrome on 19 Dec 2026: 'Ciphered letter, unsigned, from one cleric to another; ... Moustiers, Chevalier Chappe, Masson, Cardinal de Rohan and the Marquis de la Vallière; 1713 (fol. 58)', 61 leaves; no digital copy is listed, so the leaf was not seen and a decipherment on or with it cannot be excluded. Needs a scan of fol. 58. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1198,
@@ -8003,7 +8003,7 @@
    "verify": "Open the BNU notice (and digitised copy if any) to see whether the text is enciphered or a treatise.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "BNU Strasbourg Ms.1.833 'Manuscrit cryptographique': the notice does not say enciphered text versus a treatise. calames.abes.fr resets from this network (11 Nov), no digital copy. Needs a BNU description or sample leaves."
+   "vetting_note": "Calames notice Ms.1.833 'Manuscrit cryptographique' read in Chrome on 19 Dec 2026: 19th century, 115 leaves, 203 x 168 mm, subject Cryptography, former owners Staat and Montalto; the notice does not say whether it holds enciphered text or a treatise on cryptography, and there is no digital copy. Needs sample leaves from the BNU Strasbourg. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1202,
@@ -11199,7 +11199,7 @@
    ],
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Still blocked: hollisarchives.lib.harvard.edu returns HTTP 403 to curl from the cloud (11 Nov). Only the item title 'journal pages? (in code)' is known; needs the Schlesinger Library to look at the folder."
+   "vetting_note": "hollisarchives.lib.harvard.edu, 19 Dec 2026: the URL given for sch01461_sch01461c0021 and a keyword search both return 'We can't find this page' from the browser; only the item title 'journal pages? (in code), 1919' is known and no image is reachable. Needs the current HOLLIS record or the Schlesinger Library. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1298,
@@ -15495,7 +15495,7 @@
    "scored": "sweep",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: ...hed in the Greek-manuscript literature. View the scan (NYPL IIIF); compare with known Byzantine cryptographic colophon alpha...)",
-   "vetting_note": "iiif.nypl.org retested from the cloud on 11 Nov 2026: answers, but info.json gives the native size of psnypl_spn_649 as 538x760 px and images.nypl.org serves the same file, so no larger image exists there; digitalcollections.nypl.org still returns the Incapsula script shell. On the 538 px leaf a single line of about 25 cryptographic signs is visible in the bottom margin under the two text columns, too small to transcribe. Still unopened: Kavrus-Hoffmann, Catalogue of Greek Medieval and Renaissance Manuscripts in the Collections of the USA, Part II: NYPL, Manuscripta 50.1 (2006) pp. 21-76 (Spencer MSS at pp. 51-68; the manuscript is Spencer Greek MS 2), which normally transcribes and resolves scribal cryptograms. Needs that article and a larger image from NYPL."
+   "vetting_note": "digitalcollections.nypl.org item 9205bfb0-... opened in Chrome on 19 Dec 2026 (Incapsula no longer blocks): the leaf of Spencer Greek MS 2 shows a line of about 25 signs under the two columns, but the image is the native 538 x 760 px (psnypl_spn_649), too small to transcribe and below the 1,500 px bar; Kavrus-Hoffmann, Manuscripta 50.1 (2006), pp. 51-68 is still unopened. Needs that article (it normally resolves scribal cryptograms) or a larger image. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1439,
@@ -15641,7 +15641,7 @@
    "scored": "sweep",
    "access": "online",
    "access_note": "online (backfilled 28 Oct 2026 from the entry: ...woman whose name is always written in code'. A tiny cipher; online images. Not on DECODE. View the diary; read the repeated word. op...)",
-   "vetting_note": "Diary pages unseen, coded name not located. id.lib.harvard.edu and iiif.lib.harvard.edu retested from the cloud on 11 Nov 2026: plain '403 Forbidden' to curl and to headless Chromium. Needs Harvard's viewer from another network; then read the repeated coded name in the Elias Mann diary (HUD 800.5)."
+   "vetting_note": "curiosity.lib.harvard.edu and viewer.lib.harvard.edu opened in Chrome on 19 Dec 2026 (the earlier 403 is gone): the 64-view diary is legible at full size (August 1796 spread seen), and the catalogue says only that the woman's 'name is always written in code', so the cipher is a recurring name, not a text; I did not find the coded name in the two spreads I looked at, so its form is unseen. Needs a page-by-page pass of the 64 views to locate the coded name and judge whether it is more than a name-code. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1442,
@@ -15675,7 +15675,7 @@
    "prior_art": "open (checked 28 Oct 2026: web search, Cipherbrain/Schmeh blog, catalogue description; no decipherment found)",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Still blocked: id.lib.harvard.edu/curiosity returns HTTP 403 to curl from the cloud (11 Nov). The symbol pages of the William Parker daybooks are unseen, so shorthand versus cipher is undecided; needs a browser session on Harvard's viewer."
+   "vetting_note": "curiosity.lib.harvard.edu record opened in Chrome on 19 Dec 2026: the digitised item is 'William Parker legal daybooks ... v.1' (the unidentified lawyer's ledger of 1720-22) and the catalogue says 'The volume includes several pages filled with unidentified symbols, possibly a cipher' without saying which of the four volumes; so the symbol pages were not located and shorthand versus cipher is undecided. Needs the other volume records (v.2-v.4) and a page pass. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1443,
@@ -18340,7 +18340,7 @@
    "access_note": "BNE Digital viewer, free; BNE blocked this session",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Still blocked: bnedigital.bne.es returns HTTP 403 with a Cloudflare page to curl from the cloud (11 Nov). Cluster of nine Villagarcía volumes with no identified cipher document; needs the BNE record behind the 'cifrado' hit or a sampled volume."
+   "vetting_note": "bnedigital.bne.es, 19 Dec 2026: same route as lead 3983 (Cloudflare wait clears; the cards give only blob PDFs that could not be captured); the nine Villagarcia tomos (3, 4, 8, 9, 11, 13, 14, 17, 18) were not opened, so no cipher document in them is identified. Needs the BNE record behind the 'cifrado' hit or a tomo viewed as images. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 1607,
@@ -35817,7 +35817,7 @@
    "access_note": "no digitisation listed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Leaves 264r-265r unseen and the catalogue's own wording is hedged ('Geheimschrift (?)'). digital.staatsbibliothek-berlin.de retested from the cloud on 11 Nov 2026 with headless Chromium (the page is JavaScript-only): the search for \"theol. lat. oct. 184\" gives 0 hits and the looser query only full-text hits in printed books, so Ms. theol. lat. oct. 184 is not digitised. Needs images of ff. 264r-265r from the Staatsbibliothek."
+   "vetting_note": "handschriftenportal.de record for Berlin SBB Ms. theol. lat. oct. 184 opened in Chrome on 19 Dec 2026 via the resolver: 'Gebet- und Andachtsbuch', 16th c. first decade, Magdeburg, 266 + I leaves, 'Digital images: 0', so ff. 264r-265r cannot be seen; the catalogue's wording is hedged ('Geheimschrift (?)'). Needs images of those leaves from the Staatsbibliothek. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 2177,
@@ -62942,7 +62942,7 @@
    "access_note": "BNE Digital (Biblioteca Digital Hispánica), free, no login; BNE asks not to be scraped, so page views one by one",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at bnedigital.bne.es: needs Chrome. The viewer page for Mss/2408 (id c8c4fef0-4231-43f0-9270-c8a6f84a4215) returns 403 to curl, so ff. 375-377 (1679) and Mss/2409 ff. 1-3 (20 Dec 1673) were not seen. No target exists for Borja's system (condestable1675 and monterrey1675 cover the other two Villahermosa systems); DECODE 'Villahermosa' and 'Borja': 0 records; GL.htm has no Villahermosa item. (research/vetting_2026-12-05_spanish/vetting.json)"
+   "vetting_note": "bnedigital.bne.es, 19 Dec 2026: Cloudflare 'Verificacion de seguridad' cleared by waiting, and card oid=0000010219 (Villahermosa Flanders correspondence, MSS/2408-2415, 8 volumes) opens, but it offers only per-volume PDF links that open as blob: pages Chrome would not let me capture, and the old viewer URL (id c8c4fef0-...) did not load; so Mss/2409 ff. 1-3 (1673) and Mss/2408 ff. 375-377 (1679) were not seen. Needs a viewer session where the PDF/images can be read, or the PDF downloaded by the contributor. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 3984,
@@ -63721,7 +63721,7 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at memoirevive.besancon.fr: needs Chrome (record page loads, but the image viewer is a JavaScript app behind reCAPTCHA; no IIIF route found, 5 Dec 2026). The Mémoire vive notice of Ms 1591-1595 (fetched 5 Dec 2026) confirms cipher: \"Fol. 218 De Grammont-Fallon au meme ; Anvers, 28 mars 1642 ... Autogr. Passages chiffres\"; fol. 224 Grammont-Fallon, \"du camp, ce 20 juin 1642\", and later Grammont letters (fols. 233-312, 1643-1649) carry no cipher note. The lead reports period glosses on views 338, 348-349 and 448: each leaf must be checked for which passages are glossed (glossed = partly_read). Prior art: DECODE Besançon, Girardot, Grammont 0 records; Cryptiana unsolved/GL no Girardot; Longin 1912 (used in target dole1636) and Crestin's edition of Girardot's Histoire not opened for these letters. known.py: only target dole1636 (Ms 1595 f. 389, another system). (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "memoirevive.besancon.fr, 19 Dec 2026: the Anubis proof-of-work page cleared by itself and record 'Volume V' (Ms 1595, 627 media) opens, but its image viewer opens on a 'Conditions of reuse' modal with an Accept button (no distribution to third parties, no modification), and accepting terms is the contributor's step, not mine; views 338, 348-349, 448 were therefore not opened, so which Grammont passages carry period glosses is still unknown. Needs the contributor to accept the reuse conditions in a session and open those views. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4001,
@@ -63758,7 +63758,7 @@
    "needs_archive_scan": "yes",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at www.siv.archives-nationales.culture.gouv.fr (the FRAN_IR_003828 inventory is loaded by JavaScript; francearchives.gouv.fr answers with a JS/cookie redirect), 5 Dec 2026: needs Chrome to quote the AN description of AF/IV/1684/B pp. 465-467, 476-478, 413-421. Not digitised. The lead paraphrases the inventory (\"intercepted and ministry letters in cipher\"); whether the pieces are ciphertext or the cabinet noir's deciphered copies is not shown. DECODE: Archives nationales, Campochiaro 0 records; \"Gallo\" gives only Naples 1790-93 and BL Add MS 32301 (1814) records, not these. Cryptiana unsolved/GL: no Campochiaro, Gallo or Lebzeltern. known.py \"AF/IV/1684\", \"Campochiaro\": only this lead; \"Lebzeltern\": lead 1726 (Madrid 1765-68), another item. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "Held by the coordinator, 19 Dec 2026: the Chrome pass quoted the AN inventory (AF/IV/1684/B pp. 413-421, 465-467, 476-478, 'lettres chiffrées', Campochiaro to Gallo, Lebzeltern, Roumiantsev and others; not digitised; block kept in 4001_4002_blocks_held.json). Not promoted: the lot pools several correspondents (one key per entry), and AF/IV intercepts often carry the cabinet's decipherment; nothing shows the pieces are bare ciphertext. Needs the leaves seen or an inventory that says so. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4002,
@@ -63795,7 +63795,7 @@
    "needs_archive_scan": "yes",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at www.siv.archives-nationales.culture.gouv.fr (FRAN_IR_053856 is a JavaScript page), 5 Dec 2026: needs Chrome to quote the AN description of AB/XIX/5538 dossier 9 (the lead's \"alphabet of the cipher and three ciphered letters\" is a paraphrase), and Champollion-Figeac, Captivite du roi Francois Ier (1847) was searched only in OCR by the finder; its text must be opened at the Selve letters of Jun 1525 - Feb 1526. Web searches 5 Dec 2026 (\"AB/XIX/5538\"; Selve Madrid 1525 alphabet chiffre Maigret 2013): nothing on the lot. DECODE \"Selve\": R9474, R4245, R4232, R3697 (Georges de Selve, Venice 1535-36, target selve1535), none of 1525. Cryptiana GL.htm has Georges de Selve 1535 only. known.py \"AB/XIX/5538\", \"Jean de Selve\": only this lead. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "Held by the coordinator, 19 Dec 2026: AN AB/XIX/5538 dossier 9 holds 'alphabet du chiffre et 3 lettres chiffrées' (Jean de Selve, Madrid 1525-26; block kept in 4001_4002_blocks_held.json). Not promoted: the cipher alphabet is in the dossier, nothing shows the letters are not deciphered in it, and Champollion-Figeac, Captivité du roi François Ier (1847), prints Selve's letters of 1525-26, perhaps in clear; the edition has to be opened at the letters and compared. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4003,
@@ -63832,7 +63832,7 @@
    "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "HAB manuscript database (diglib.hab.de) timed out from here and from WebFetch on 5 Dec 2026, so the Otte description could not be quoted at first hand; and the lead's own quotation (\"In den ersten Jahren der Korrespondenz haufiger Geheimschriftpassagen, zum grossten Teil vom Empfanger uber der Zeile dechiffriert\") says most passages carry the recipient's interlinear decipherment, so the lead is partly_read unless unglossed passages are shown; about 860 letters in three volumes, a series rather than one document. The finder has ordered sample scans from the HAB (Nov 2026). DECODE Forstenheuser, \"Herzog August\", Wolfenbüttel: no record of these volumes; Cryptiana: no Forstenheuser; web search: none. known.py \"Forstenheuser\", \"90 Novi\": only this lead. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "diglib.hab.de, 19 Dec 2026: the home page loads but the manuscript database pages (db=mss, 90 Novi) never finished loading in two attempts, so the Otte description of Cod. Guelf. 90-92 Novi was not read at first hand; the lead's own quotation says most Geheimschrift passages are deciphered above the line by the recipient (partly_read territory) and the 860 letters are a series. Needs the HAB database or scans of unglossed passages. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4004,
@@ -63869,7 +63869,7 @@
    "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "HAB manuscript database (diglib.hab.de) timed out on 5 Dec 2026, so the catalogue entry for 409 Novi was not read at first hand. Its wording as the lead gives it, \"dechiffrirte Depesche in chiffre Hertzberg an Beulwitz, 29 Oct 1785\", points to a deciphered dispatch (a decipherment filed with it would make it read); and the Furstenbund literature (Ranke, Die deutschen Machte und der Furstenbund; Runge 1931 on Hanover in the Furstenbund; Wittichen on Hertzberg) was not opened at 29 Oct 1785. Needs HAB scans. DECODE Beulwitz 0, Hertzberg 1 (BL Add MS 32276, 1762, unrelated); Cryptiana: no Beulwitz or Hertzberg. known.py \"409 Novi\", \"Beulwitz\": only this lead. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "diglib.hab.de, 19 Dec 2026: manuscript database pages (db=mss, 409 Novi) never finished loading, so the Heinemann entry 'dechiffrirte Depesche in chiffre Hertzberg an Beulwitz, 29 Oct 1785' was not read at first hand; its wording points to a deciphered dispatch, which would make it read rather than open. Needs the HAB record or a scan of the piece. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4005,
@@ -63977,7 +63977,7 @@
    "access_note": "AI analysis was not raised with the archive; the project's method was not presented to it at the time.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at www.archives57.com (Anubis \"Making sure you're not a bot\" proof-of-work page, 5 Dec 2026): needs Chrome to quote the AD Moselle inventory of D 9 at first hand. The item is a later copy in a made-up file; the heading as the finder read it (\"ecrite en partie en chiffres\") may describe the original only, so it is not shown that ciphertext survives in the copy. Printed edition checked: Berger de Xivrey, Recueil des lettres missives de Henri IV, t. III (archive.org recueildeslettre03henr, letters of 1, 16, 20, 22, 29 Jan 1593) and t. VIII supplement (recueildeslettre08henruoft, 11, 21, 29, 30, 31 Jan 1593): no letter of 25 Jan 1593 to Sobole; t. IX index has Sobole only for other letters. DECODE Metz, Moselle, Sobole: 0. Cryptiana: no Sobole. known.py \"Sobolle\", \"Sobole\": only this lead and an unrelated ostermann1737 mention. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "archives57.com, 19 Dec 2026: Anubis wait cleared, search 'Sobolle' in the AD Moselle inventory gives D 9 verbatim: 'Copy of a letter, partly written in numbers, dated Chartres, January 25, 1593, by which Henry IV informs Mr. de Sobolle ...' (French original 'copie de lettre, en partie ecrite en chiffres'); no digitised images exist online. It is a later copy in a made-up file, so whether the copy keeps the numbers or only the clear text is not shown, and no ciphertext can be said to survive. Needs the file consulted at the Archives departementales or a scan. (research/vetting_2026-12-19_wave4/vetting_E.json)"
   },
   {
    "id": 4008,
