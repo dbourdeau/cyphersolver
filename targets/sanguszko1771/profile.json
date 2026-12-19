@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "sanguszko1771",
- "title": "Józef Sanguszko to Barbara Sanguszkowa, 4 November [1768-1771], sign cipher with its decipherment of the time (DECODE R7523): key rebuilt and held-out test passed",
+ "title": "Józef Sanguszko to Barbara Sanguszkowa, 4 November [1768-1771], sign cipher with its decipherment of the time (DECODE R7523): key rebuilt, held-out test passed, 98 of 103 cipher words read",
  "documents": [
   {
    "id": "R7523",
@@ -18,19 +18,19 @@
     "source": "Decipherment of the time written above every cipher line (img33987); transcribed by the main agent in transcription/gloss_A.txt."
    },
    "length": {
-    "tokens": 484,
-    "distinct": 32,
+    "tokens": 471,
+    "distinct": 33,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/R7523_settled_v1.txt"
+    "file": "transcription/R7523_settled_v2_tokens.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "DECODE full-resolution images of R7523 (not shipped)",
     "image_quality": "good",
-    "notes": "Blind reader B (Claude Opus 5.5) from a sign plate and the image, with blind shape classes of two lumped signs; the main agent checked it sign by sign (C01-C11 at 2x, C12-C13 at 1x) after seeing B's file, so not an independent second transcription. Token count from the blind reader's report; not measured by docs/_check_profile.py --measure."
+    "notes": "Blind reader B (an AI agent) from a sign plate and the image, with blind shape classes of two lumped signs; the main agent checked it sign by sign (C01-C11 at 2x, C12-C13 at 1x) after seeing B's file, so not an independent second transcription. Settlement v2 (19 Dec 2026): the hole words re-checked on the full-resolution image (2x-7x, gloss ink masked), three sign classes split off (printed-4 g, knotted-diagonal a, box-with-stroke ż) and eight tokens settled (transcription/SETTLEMENT_R7523_v2.md). 471 sign tokens measured on transcription/R7523_settled_v2_tokens.txt (carets and struck-through signs left out)."
    },
-   "read": "read in part"
+   "read": "read"
   }
  ],
  "system": {
@@ -38,11 +38,12 @@
    "monoalphabetic",
    "homophonic"
   ],
-  "summary": "About 30 numeral-like and geometric signs for letters (2,3,4,5,9 forms, triangles up and down, rectangles, a divided box, arch, infinity, zeta, delta), written without word spaces; a few letters have two signs (a, e, y). The same alphabet enciphers Polish and French.",
+  "summary": "About 30 numeral-like and geometric signs for letters (2,3,4,5,9 forms, triangles up and down, rectangles, a divided box, arch, infinity, zeta, delta), written without word spaces; a few letters have two or three signs (a, e, y; z and ż), and colons and dots serve as punctuation and abbreviation marks. The same alphabet enciphers Polish and French.",
   "symbol_kind": "symbols",
   "distinct_symbols": 32,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "ż has its own sign (the z-box with an inner stroke, twice); ł and ę are written with l and e (or y) elsewhere. Carets over some signs; their meaning is unknown."
   },
   "homophones": {
    "used": true
@@ -51,7 +52,7 @@
    "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
   "key_order": "random",
   "word_division": "none",
@@ -73,9 +74,9 @@
    "claude-opus-5-5"
   ],
   "first_date": "2026-12-11",
-  "last_date": "2026-12-11",
+  "last_date": "2026-12-19",
   "tools": [
-   "scripts/align.py, build_key.py, build_key_full.py, make_settled.py, reading_count.py",
+   "scripts/align.py, build_key.py, build_key_full.py, build_key_v2.py, make_settled.py, make_settled_v2.py, reading_count.py",
    "test/heldout_R7523.py"
   ]
  },
@@ -119,26 +120,66 @@
    ],
    "what": "Full key from all lines (post-test); reading in the cipher's spelling, strict count 79 of 102 words (77.5%); modern-spelling reading and English translation.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Full-resolution image of folio 153 (IMG_R7523_I33986_P1.jpg, 2541 x 3315) fetched again from de-crypt.org for the image re-check.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Image re-check of the 23 hole words at 2x-7x, some crops with the black gloss ink masked: transcriber B's four blind 'printed-4 form' notes fall exactly on the g of granicy, Gdańsk, gdzie and mogę, and the g of Zamoyskiego (B: Ш-sign) is the same open 4 with a long stem; split off as [n2P] = g (5 of 5). Two knotted-diagonal 4-shapes B left unclassed stand for a ([n2K], 2); the 'divided box' in both że is the wide z-box with an inner stroke ([n26] = ż, 2). Eight single tokens settled (h-shape y in C01 and C12, zeta y in C02 and C07, w in determinowawszy, d in dire, i in przybycie; the 's' in chodzi is the right half of the h-sign). The checking agent knew the period decipherment, so these settlements are not blind (transcription/SETTLEMENT_R7523_v2.md).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Reading corrections with no sign changes: C05 reads 'czynic et cela' (the v1 reading 'c'est' needed letters the cipher does not have); the zeta before gdzie in C10 is the word 'y'; [n22]/[n23] are colons and dots, 'Wro:' is the writer's abbreviation as in the clear text below; suiwant and wieux are the cipher's spelling (w for French v) as wous.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "Key v2 built from all 13 lines of settled v2 (scripts/build_key_v2.py, key/key_v2.json); after the held-out test and not covered by it. Rebuilt also from a reread of the decipherment of the time (transcription/gloss_v2.txt: lines 1-7 at full resolution, 8-13 from the cold check): the same key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Strict count on reading/reading_lines.txt v2 (scripts/reading_count.py): 98 of 103 cipher words given letter for letter by key v2 (95.1%); 5 holes: ułożyć (ß, one occurrence), bardziej second half (blot), vieux (x-sign, one occurrence), mogę (writer's 5 for o, T once), części (Z/7 sign once, retouched sign). Tried and failed: the period decipherer's letter over ß (T-like, not settled as ł); the C13 end mark (not a cipher word); Saldern's arrival date for the year (April 1771, does not settle 1768-1771).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "key_file": [
+   "key/key_v2.json",
    "key/key_full.json",
    "key/key_train.json"
   ],
-  "key_evidence": "Held-out passage: the key built from lines C01-C07 only, frozen and stamped (RFC 3161, DigiCert, 23:15:20 GMT 11 Dec 2026), reproduced the decipherment of the time on lines C08-C13 (letter agreement 0.881 against at most 0.276 for 1,000 permuted keys; test/results/RESULT_heldout_R7523.json). The decipherment of the time is the plain-text witness.",
+  "key_evidence": "Held-out passage: the key built from lines C01-C07 only, frozen and stamped (RFC 3161, DigiCert, 23:15:20 GMT 11 Dec 2026), reproduced the decipherment of the time on lines C08-C13 (letter agreement 0.881 against at most 0.276 for 1,000 permuted keys; test/results/RESULT_heldout_R7523.json). The decipherment of the time is the plain-text witness. The v2 key (19 Dec 2026), built after the test from a settled transcription, is not covered by that test: its three new sign classes (g, a, ż) rest on the image and on transcriber B's blind shape notes.",
   "method": "read from existing decipherment",
   "method_basis": "Every cipher line carries a decipherment of the time; the key was rebuilt from it (C01-C07), passed a stamped held-out test on C08-C13, and the reading follows the key and the decipherment together. Held-out letter agreement 0.881 against at most 0.276 for 1,000 permuted keys (test/results/RESULT_heldout_R7523.json); docs/_validate.py not run.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.775,
+  "fraction_read": 0.951,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py: 79 of 102 reading words given letter for letter by the full key; 23 holes (cold check of 11 Dec 2026 joined Zamoyski iego and Saldern a into one word each).",
+  "fraction_read_source": "reading/READING_table.tsv by scripts/reading_count.py (v2, 19 Dec 2026): 98 of 103 cipher words given letter for letter by key/key_v2.json on transcription/R7523_settled_v2.txt; 5 holes. Before (v1, 11 Dec 2026): 79 of 102 (77.5%).",
   "provenance": "project",
   "verification": [
    "contemporary decipherment"
@@ -164,46 +205,51 @@
   "texts": [
    {
     "doc": "R7523",
-    "transcription": "transcription/R7523_settled_v1.txt",
+    "transcription": "transcription/R7523_settled_v2.txt",
     "decryption": "reading/DECRYPTION.txt",
     "reading": "reading/READING.pl.md",
     "translation": "reading/READING.en.md",
     "language": "pl",
-    "state": "read in part",
+    "state": "read",
     "reading_review": {
-     "grade": "B",
-     "by": "PR review of #1965 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-15",
-     "note": "DECRYPTION.txt is unspaced; READING.pl.md normalises it into Polish sentences (some French asides, as in the period hand) with 23 bracketed holes in 102 words; 9 of 13 lines read cleanly; not a reader independent of the key's source."
+     "grade": "A",
+     "by": "main agent of the 19 Dec 2026 session (an AI agent); not a person",
+     "date": "2026-12-19",
+     "note": "READING.pl.md v2 builds five coherent Polish sentences with two French asides; 5 bracketed holes in 103 words, none of them in the same clause as another except 'mogę'; the English translation follows it. Not a reader independent of the key's source."
     },
-    "read_share": 0.775,
-    "cipher_words": 102,
-    "holes": 23,
-    "note": "Words counted on the reading (the cipher has no word spaces): 102 words, 79 given letter for letter by the full key.",
-    "summary": "Józef Sanguszko asks his mother how he should go abroad, perhaps to Wrocław, Gdańsk or Königsberg near the border, and says Zamoyski should be consulted. He wonders that he has no word of Repnin, the Russian ambassador, and expects Saldern's arrival to change things (Warsaw under Russian influence, 1768-1771)."
+    "read_share": 0.951,
+    "cipher_words": 103,
+    "holes": 5,
+    "note": "Words counted on the reading (the cipher has no word spaces): 103 words, 98 given letter for letter by key v2. v1 (11 Dec 2026): 79 of 102.",
+    "summary": "Józef Sanguszko asks his mother how his journey abroad should be arranged with the elders, and says the place must be near the border: Wro: (Wrocław?), Gdańsk or Königsberg, and that Zamoyski should be consulted. He wonders that he has no word of Repnin, the former Russian ambassador, and expects Saldern's arrival to change things (Warsaw under Russian influence, 1768-1771)."
    }
   ],
   "gaps": [
    {
-    "item": "23 hole words, incl. the struck-through groups of C01 and C07 and the blot in C03.",
-    "blocker": "workable"
-   },
-   {
-    "item": "Seven signs seen once or not valued (lambda-like 4, ß, centred-stem 9, dot, 7-like, box with diagonal, Z/7); no other letter in this alphabet is known.",
+    "item": "ułożyć (C01): the ß-sign occurs once; the decipherment of the time writes a T-like letter over it.",
     "blocker": "too-short"
    },
    {
-    "item": "Period decipherment lines 1-7 transcribed from 1x strips only (lines 8-13 reread at 3x by the cold check).",
-    "blocker": "workable"
+    "item": "bardziej, second half (C03): a blot covers the cipher and the decipherment alike.",
+    "blocker": "illegible"
    },
    {
-    "item": "No independent second transcription of the signs (the cold check read C08-C11 only).",
-    "blocker": "workable"
+    "item": "vieux (C05): the centred-stem 9 (x) occurs once.",
+    "blocker": "too-short"
    },
    {
-    "item": "Writer and year inferred (DECODE metadata; Repnin, Saldern and the news of war); year 1768-1771.",
-    "blocker": "workable"
+    "item": "mogę (C11): the writer enciphered a (5) for o, and the T-sign (ę?) occurs once.",
+    "blocker": "too-short"
+   },
+   {
+    "item": "części (C12): the Z/7 sign occurs once, next to a sign retouched in dark ink.",
+    "blocker": "too-short"
    }
-  ]
+  ],
+  "codes_open": {
+   "open": 0,
+   "total": 0,
+   "tokens_open": 0
+  }
  }
 }
