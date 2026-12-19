@@ -231,6 +231,27 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "Round 34: re-read K1's learning text alignment (albornoz1648/keydocs/D16_alignment.txt): 25+ = qui observed twice (quiso; a quien), left out of key_K1.tsv; 25 = que unshifted in 1646 (gloss 125), 26+ = qui glossed 125 and 133. quiera in 075 now sure.",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Round 34: 075 re-segmented: re-bu-e-l-ba (subjunctive) + x 14 = el (14 = l, Kvant's witnesses); m = y from the gloss of image 133 gives 'y quiera'. ℓ glossed 'auiendo' on 133 gives no sense in 'ta ℓ ϖ ro', left open. 075 recounted 14 of 24 (58.3%; 14 of 23 if '# w' is a closing mark); together 42 of 57 (0.737).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Round 34: tried to open PARES (descriptions and images of 3939457 and sibling units) for the image doubts and new witnesses: HTTP 403 from the PARES server to curl and to a page fetch from this session; no image opened, no sibling dispatch searched. Not an outside blocker for a session that reaches PARES.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -246,10 +267,10 @@
   "key_file": "key.tsv",
   "first_break": true,
   "provenance": "project",
-  "fraction_read": 0.709,
+  "fraction_read": 0.737,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (19 Nov 2026 rule; values inferred from context or from their series are holes). 9 March 1648 letter (reading_4183.md): 28 of 33 (holes quien, Cardenales, Condestable, Excelencia, el). Image 075 (reading.md): 11 of 22 (holes mu{cho}, m, quiera, [Dios], rebuelbe, the run 14 ta ℓ ϖ ro, 99, ambos, ∇ s ϰ, n 167, 569+ and # w). Both: 39 of 55 = 0.709. Maintainer review, 9 Dec 2026; the contributors counted 14 of 22 and 33 of 33.",
+  "fraction_read_source": "Cipher words only, sure words only (19 Nov 2026 rule; values inferred from context or from their series are holes). 9 March 1648 letter (reading_4183.md): 28 of 33 (holes quien, Cardenales, Condestable, Excelencia, el). Image 075 (reading.md, round 34, 19 Dec 2026): 14 of 24 (holes mu{cho}, [Dios], rebuelba, ta‹ℓ›‹ϖ›ro, 99, ambos, ∇sϰn, 167, 569+, # w); 14 of 23 if '# w' is a closing mark (unchecked on the image). Both: 42 of 57 = 0.737. Before: 39 of 55 (round 32, whose 075 list came to 23 words, not 22).",
   "verification": [
    "none"
   ],
@@ -264,14 +285,14 @@
     "language": "es",
     "state": "read in part",
     "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, in the margin of the Barberini affair: the Pope has felt it greatly and the writer hopes it will not turn out badly; the rest is broken by unread groups.",
-    "read_share": 0.5,
-    "cipher_words": 22,
-    "holes": 11,
+    "read_share": 0.583,
+    "cipher_words": 24,
+    "holes": 10,
     "reading_review": {
      "grade": "B",
      "by": "maintainer review (Claude, for Daniel Bourdeau)",
-     "date": "2026-12-09",
-     "note": "Two short clauses read as Spanish (Su Santidad lo ha sentido mucho ... no se rebuelbe ... de mala manera, biendo ... ambos); the rest is broken by unvalued signs. Coherent where read, but raw."
+     "date": "2026-12-19",
+     "note": "Two short clauses read as Spanish (Su Santidad lo ha sentido mucho ... no se rebuelbe ... de mala manera, biendo ... ambos); the rest is broken by unvalued signs. Coherent where read, but raw. Round 34 (19 Dec 2026): y quiera ... no se rebuelba el ...: 25+ = qui (D.16), m = y (gloss 133) and the re-segmentation rebuelba|el; still raw."
     }
    },
    {
@@ -327,17 +348,17 @@
    {
     "item": "4183: 240 quien, h e (Cardenales, el), ser Conde (Condestable), 9- x (Excelencia)",
     "blocker": "workable",
-    "detail": "inferred from context or alphabetical place, no witness; other digitised K1 cipher+clear dispatches (OSUNA,CT.2; AHN ESTADO,1153) not yet searched for these signs"
+    "detail": "inferred from context or alphabetical place, no witness; other digitised K1 cipher+clear dispatches (OSUNA,CT.2; AHN ESTADO,1153) not yet searched for these signs; not yet opened here: OSUNA,CT.2,D.6, D.8, D.9, D.10 (Aug 1644), D.14 (Nov 1643), all with deciphered copies; FRIAS,C.49,D.1 (1648, marginal readings frames 10, 12, 30-33); PARES returned 403 to the round-34 session"
    },
    {
-    "item": "075: codes 121, 167, 569+, 99 and signs ∇ ϰ ϖ ℓ m # w",
+    "item": "075: codes 121, 167, 569+, 99 and signs ∇ ϰ ϖ ℓ # w",
     "blocker": "workable",
-    "detail": "no value in K1/K3 or in the glosses of images 125 and 133-134; 121 = [Dios] is only a restoration; further glossed letters of Albornoz of 1645-46 could give values"
+    "detail": "no value in K1/K3 or in the glosses of images 125 and 133-134; 121 = [Dios] is only a restoration; further glossed letters of Albornoz of 1645-46 could give values; round 34: 14 = l and m = y now read (el, y); ℓ is glossed 'auiendo' once on image 133, no sense in 075"
    },
    {
-    "item": "075: 25+ qui, hu bu, ho bo (quiera, rebuelbe, ambos)",
+    "item": "075: hu bu, ho bo (rebuelba, ambos)",
     "blocker": "workable",
-    "detail": "filled in from their series, no observed occurrence; one glossed occurrence of each would settle them"
+    "detail": "filled in from their series, no observed occurrence; one glossed occurrence of each would settle them. 25+ = qui settled in round 34 (observed twice in OSUNA,CT.2,D.16)"
    },
    {
     "item": "075: doubtful signs ʟo? and ϖ?, and an independent transcription",
@@ -348,6 +369,11 @@
     "item": "validation of the shifted series on held-out text",
     "blocker": "workable",
     "detail": "every glossed portion of ESTADO,1153 was used to draw values; a glossed K1 dispatch not used for any value would serve"
+   },
+   {
+    "item": "075: whether '# w' at the end of the block is a closing mark or a word",
+    "blocker": "workable",
+    "detail": "moves 075 between 14 of 24 (58.3%) and 14 of 23 (60.9%), which decides whether it is counted under the open-avenues tier; needs the PARES image"
    }
   ],
   "notes": "Identification of the family is weak (margin +0.104 for K1, K3 below the criterion); no human check."
