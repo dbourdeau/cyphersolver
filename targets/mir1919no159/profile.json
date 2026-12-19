@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "target": "mir1919no159",
+  "title": "MIR 95420, radio 159 for Leonid Krasin via Reval, 10 December [1919]",
+  "documents": [
+    {
+      "id": "9561",
+      "read": "not read",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665/1, PDF pp. 105–106, radio 159",
+      "date": "10 December [1919]",
+      "year": 1919,
+      "country": "Soviet Russia",
+      "route": "Via Reval to the Russian delegation, Jurieff, for Krasin",
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Service text survives. No attached decipherment identified."
+      },
+      "length": {
+        "tokens": 385,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=105",
+        "image_quality": "fair",
+        "notes": "Count of observed letters retained after the layout rules in replay.py. All received groups and service lines are transcribed separately."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Single columnar transposition of transliterated Russian, 21 columns and 420 reconstructed positions. X often delimits names.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-13",
+    "last_date": "2026-12-13",
+    "human_role": "Craig Vander Galien directed the work and reviewed the reading.",
+    "models": [
+      "OpenAI Codex",
+      "Google Gemini"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "No earlier reading of this dispatch located. Collections and limits in PRIOR_ART.md."
+    },
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "tools": [
+      "Noise-aware Russian four-gram simulated annealing, Stomoniakov likelihood ratios, positional replay and shuffled refits"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Transcribed the complete surviving block, retaining all anomalous fields and separating the service text.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "sibling key",
+      "what": "Radio 1545 (8529) gave a different 21-column order that fails here.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "solver",
+      "what": "Compare placements of a missing group and the line-end repeat on rows 0–13. Save the winning order and layout before consulting the newspaper.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "control",
+      "what": "Reproduce the original local reserve test, audit physical overlap and compare with shuffled refits. Exploratory widths could reuse reserve cells.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "transcription",
+      "what": "Recheck the Hughes strips, correct czete and leave the e/o overstrike open.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "reading",
+      "what": "The printed order matches the geography, but only one complete reserve word is exact. The text remains decoded, not read.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "verdict": "not applicable",
+      "notes": "Single columnar transposition. The whole-text position test in validate_columns.py uses this validator’s annealer on equal-length columns. See NOTES.md for refits."
+    },
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Transposition fitted on cipher letters with the length suggested by the indicator. The newspaper was located after fixing the order. The document does not read as continuous prose.",
+    "key_file": [
+      "key.json"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.16393443,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "10 literal words in 61 slots of the collated text. Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes.",
+    "verification": [
+      "matched control"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Located and catalogued the Polish intercept.",
+        "source": "https://cyphersolver.com/solve/9561.html",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "vandergalien",
+        "role": "solution",
+        "note": "Recovered the 21-column order with AI assistance. Decoded, not read. Comparison with the printed order.",
+        "source": "NOTES.md",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "vandergalien",
+        "role": "transcription",
+        "note": "Transcribed and collated the full surviving cipher block with AI assistance.",
+        "source": "transcription.txt",
+        "date": "2026-12-13"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "key or decipherment used",
+        "note": "tttzqw and Gemini 4 Carbon supplied the Stomoniakov solver precedent, Russian corpus and scoring code. The order here was fitted separately.",
+        "source": "PRIOR_ART.md",
+        "date": "2026-12-13"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Short, disputed and overstruck groups",
+        "blocker": "illegible",
+        "detail": "Tape and print cannot distinguish all letters or place the lost group uniquely."
+      },
+      {
+        "item": "Damaged personal name and xfrankax",
+        "blocker": "needs-physical-access",
+        "detail": "No matching file copy or second reception was found. The newspaper omits both."
+      },
+      {
+        "item": "Lost continuation",
+        "blocker": "no-key-material",
+        "detail": "There are no received groups for that part in this witness."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "9561",
+        "transcription": [
+          "transcription.txt",
+          "original.txt"
+        ],
+        "decryption": "decryption.tsv",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "summary": "The fragment appears to relay a printed Northwestern Army order describing the limits of a rear area. The sender and an additional string in the place list are unresolved.",
+        "state": "decoded, not read",
+        "cipher_words": 61,
+        "holes": 51,
+        "read_share": 0.16393443,
+        "note": "Measured from words.tsv, one slot per editorial word including transmitted punctuation words. Divisions are estimates. All supplies and doubtful boundaries are holes."
+      }
+    ],
+    "provenance": "contributed"
+  }
+}

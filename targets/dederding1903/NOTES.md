@@ -4,9 +4,11 @@ Status: read in part
 
 The writer asks August whether he caught cold, suggests skipping one Saturday meeting and asks him to write back. The apparent signature Ma[r]ia rests on a faint tick. The message is German, which resolves the catalogue’s language question. The strict count is 133 of 178 cipher words, with 45 holes.
 
-**Read with known key.** [JOPPA5 (Tomáš Pavuk)](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1030/NOTES.md) matched the key of [HCP 1346](https://github.com/JOPPA5/hcsolve/tree/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1346), identified the high strokes for W and Z, and read B1–4 in part. This extends the reading through the end of B4, all of B5–7, the left column A and panels C–F. Counting all of B4, which overlaps the earlier work, this area contains 647 of 771 transcribed signs (about 84%, or roughly 85% of the writing). Several stretches of A14–17 and A22–23, the end of A25 and C9 remain unread.
+**Read with known key.** [JOPPA5 (Tomáš Pavuk)](https://github.com/JOPPA5/hcsolve/blob/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1030/NOTES.md) matched the key of [HCP 1346](https://github.com/JOPPA5/hcsolve/tree/48e850e25723f701fed87fd7fec1f8c95861aee6/ciphers/hcp-1346), identified the high strokes for W and Z, and read B1–4 in part. On the 26 March card we finished B4 and read B5–7 and much of column A and panels C–F. Counting all of B4, which overlaps the earlier work, this area contains 647 of 771 transcribed signs (about 84%, or roughly 85% of the writing). Several stretches of A14–17 and A22–23, the end of A25 and C9 remain unread.
 
-The new reading joins B3–4 as *Mir geht es den Umständen nach ganz gut*. B4 ends *Wie geht es dir? [H]ast* and B5 continues *du dich nicht erkältet?* A marked zero occurs in both UMSTÄNDEN and ERKÄLTET. JOPPA5 had already suggested ä for B4. Paired upper marks also fit KÖNNTE, BEGLÜCKT and DAFÜR. The base digit assignments are unchanged. The next question, *Wie wollen wir es Samstag machen?*, connects with the request in A1–3 to write about Saturday.
+On 13 May 2015 [Norbert](https://scienceblogs.de/klausis-krypto-kolumne/2015/05/13/wer-loest-diese-verschluesselte-postkarte-aus-bonn/#comment-267268) explained that two upper marks indicate an umlaut on the Bonn card of 6 April 1904. The Bonn card uses 5 for U. The March card uses 9 with a low tick.
+
+The reading joins B3–4 as *Mir geht es den Umständen nach ganz gut*. B4 ends *Wie geht es dir? [H]ast* and B5 continues *du dich nicht erkältet?* A marked zero occurs in both UMSTÄNDEN and ERKÄLTET. JOPPA5 had already suggested ä for B4. Paired upper marks also fit KÖNNTE, BEGLÜCKT and DAFÜR. The base digit assignments are unchanged. The next question, *Wie wollen wir es Samstag machen?*, connects with the request in A1–3 to write about Saturday.
 
 [Cipher side](https://api.hcportal.eu/media/3150/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__pic.jpg) and [other side](https://api.hcportal.eu/media/3151/cpc_1903-03-26_DE_Neunkirchen_DE_Neunkirchen__adr.jpg) from the Tobias Schrödel collection, Historical Cryptology Portal. The photographs are linked. Republication rights were not verified.
 
@@ -41,13 +43,13 @@ Run `python replay.py` in this folder to check the literal output, validation pa
 
 ## Escalation
 
-- [x] siblings - Compared the related HCP 1346 edition, signed August. The common system supports the key. It does not prove the identity of the correspondents.
+- [x] siblings - HCP 1346, signed August, supports the digit key. On 6 February 2016 [Norbert](https://scienceblogs.de/klausis-krypto-kolumne/2016/02/06/wer-loest-diese-verschluesselte-weihnachtspostkarte-aus-dem-jahr-1903/#comment-658918) linked the Christmas 1903 card to the Bonn card and named August Dederding and Maria Scheck. This supports Herzensaug[ust] and Ma[r]ia here. The faint ticks in the signatures remain uncertain.
 - [n/a] clear-pages - The postal address identifies August Dederding but gives no clear copy of the message.
 - [x] known-keys - Applied JOPPA5’s table from HCP 1030 including the high W and Z strokes. No separate key was linked on the portal record.
 - [x] print - See PRIOR_ART.md for the Dederding reference and the searches for editions.
-- [n/a] key-rebuild - The published digit key already reads the Saturday question. Checked the proposed umlaut convention on other vowels.
+- [n/a] key-rebuild - The published digit key already reads the Saturday question. Checked the paired marks on other vowels.
 - [x] retry - Rechecked the turns at the margins, both possible signature ticks and the B7 blot. Compared ERKALTET and ERKÄLTET and tried the marks both ways in the signature.
 
 ## AI disclosure
 
-OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and proposed the double upper mark for umlauts. Anthropic Claude Opus 5.5 read that proposal before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission. See [earlier readings and search limits](PRIOR_ART.md).
+OpenAI GPT-6.3 Astra copied the six panels using JOPPA5’s published digit key and read paired upper marks as umlauts on this card. Anthropic Claude Opus 5.5 saw that reading before checking B4–7, parts of A and C, and D on the image and reapplying the table. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission. See [earlier readings and search limits](PRIOR_ART.md).

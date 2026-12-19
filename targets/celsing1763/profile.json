@@ -37,6 +37,40 @@
     "image_quality": "good",
     "notes": "5,802 digits in unspaced rows; codes counted after segmenting by the contributor's rule (replay/replay_celsing.py). 00177 rows 1-2 and 00189 rows 2-3 checked on the images here (11 Dec 2026)."
    }
+  },
+  {
+   "id": "dispatch_no3_1763_0016_0017",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, Gustaf Celsing, SE/RA/2119/2119.1/I/11/43 (1763), image series R0003897, images 0016, 0017L, 0017R (bare duplicate on 0019-0020)",
+   "date": "2 February 1763 (Dispatch N:o 3; received 26 March 1763)",
+   "year": 1763,
+   "country": "Ottoman Empire",
+   "route": "Gustaf Celsing (Constantinople) -> President of the Chancery, Stockholm",
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary Stockholm interlinear decipherment above each cipher row (used strictly as held-out reference in verification/RESULT_v1.json; seven skipped words on 0017L recovered independently by the blind decode)",
+    "partial": false
+   },
+   "length": {
+    "tokens": 566,
+    "distinct": 257,
+    "unit": "code groups",
+    "measured": true,
+    "file": "verification/holdout_0016_0017.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind readers on max-res R0003897 0016-0017R (2,317/2,318 digits = 99.957% exact agreement; 1 diff resolved via 4x crop and bare duplicate 0020L)",
+    "image_quality": "good"
+   }
   }
  ],
  "system": {
@@ -45,7 +79,7 @@
    "nomenclator",
    "homophonic"
   ],
-  "summary": "Unspaced digit rows. A 1 or 2 opens a four-digit code 1000-2999 (letters, syllables, words: 2750 ä, 1250 e, 1357 för, 1005 och); any other digit at a code boundary is a one-digit null, also in runs at the head and foot of a letter. One table serves Swedish and French (contributor).",
+  "summary": "Unspaced digit rows. A 1 or 2 opens a four-digit code 1000-2999 (letters, syllables, words: 2750 ä, 1250 e, 1357 för, 1005 och) plus 16 four-digit nulls (1514, 1125, 1457, 1340, 1668, 1204, 1437, 1748...); any other digit (0, 3-9) at a code boundary is a one-digit null, also in runs at the head and foot of a letter. One table serves Swedish and French.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "4",
@@ -53,7 +87,9 @@
   },
   "distinct_symbols": 435,
   "homophones": {
-   "used": "unknown"
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 5
   },
   "nomenclator": {
    "present": true,
@@ -66,7 +102,7 @@
   "nulls": {
    "present": true
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "none",
   "notes": "distinct_symbols = distinct four-digit codes over the seven pages, measured with docs/_check_profile.py --measure --digits on transcription_segmented.txt; nulls not counted.",
   "diacritics": {
@@ -95,7 +131,7 @@
    "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
   ],
   "first_date": "2026-12-05",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -177,6 +213,26 @@
     "other"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "key from source",
+   "what": "Rebuilt clean key (key_celsing_1763.tsv, 420 multi-witness entries: 404 value codes + 16 four-digit nulls such as 1514, 1125, 1457, 1340, 1668, 1204, 1437) via Soft Forward-Backward Semi-Markov EM over 22 glossed training pages (5,102 codes; contiguous pages joined, strictly excluding 0016-0018). Fixed all noisy splices flagged in NOTES.md (1029=ade 11/11, 1107=ska, 1264=efter 6/6, 2049=envoy, 2843=näm).",
+   "technique": [
+    "plaintext matching",
+    "EM alignment"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "control",
+   "what": "Pre-registered DigiCert RFC 3161 blind holdout (PROTOCOL_v1, commit 1a53edb4b62, 2026-12-13T17:55:56Z) on untouched Dispatch N:o 3 (0016-0017R, 2,317/2,318 = 99.957% dual blind agreement, 566 codes): coverage 0.9187 (520/566), char score 0.8571 vs 200 controls best 0.2708, mean 0.1649 (z = +17.42, 0/200, p <= 0.005, bar 0.80) -> VALIDATED. 446/495 value codes wholly in matching blocks; blind decode independently recovered 7 words skipped by the 1763 Stockholm decipherer on 0017L. Full 217-page audit confirmed all 21 unglossed Duplicats pair with preceding glossed originals.",
+   "technique": [
+    "statistical test",
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -184,7 +240,7 @@
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Every page worked carries the contemporary Stockholm decipherment between the rows; the contributor's key was recovered from those glosses (adjacent plaintext) and decodes the held-out Swedish pages at SM about 0.7; no unglossed text has been read with it, and the decode itself is not a reading (its only entry is 'decoded, not read'), so the class is 'not read'.",
-  "key_evidence": "Interlinear glosses on the same pages; contributor's held-out SM 0.7197 on 00177 against shuffled-key max 0.298, reproduced here; a code-level count shows at most 101 of 170 held-out codes decoded right and 39 without a value.",
+  "key_evidence": "Interlinear glosses on 22 glossed pages (adjacent plaintext); frozen RFC 3161 holdout of the rebuilt 420-entry key on the glossed N:o 3 (verification/RESULT_v1.json): char 0.8571 against the 0.80 bar, best of 200 shuffled controls 0.2708, coverage 0.9187. The test shows the key table works on a glossed page; the exclusion of 0016-0018 from training rests on the contributor's account.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -208,17 +264,25 @@
     "note": "the interlinear decipherment written in Stockholm above each cipher row",
     "date": "1764",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003897/manifest"
-   }
+   },
+    {
+      "who": "williamsv",
+      "role": "key corrected",
+      "note": "bare Duplicat 0041L transcribed, second held-out test and key v2, with Google Gemini and Claude",
+      "date": "2026-12-13",
+      "source": "https://github.com/dbourdeau/cyphersolver/pull/2251"
+    }
   ],
   "gaps": [
    {
-    "item": "partial key: 39 of 170 held-out codes on 00177 and 36 of 139 on 00189 without a value; values that carry neighbouring letters",
+    "item": "remaining 46/566 rare/proper-name codes on N:o 3 (mostly proper names like Penckler, 1747, Swerige, Considerationer) and remaining glossed pages in R0003897",
     "blocker": "workable",
-    "detail": "rebuild on all glossed pages of R0003897 with the gloss rows aligned, test on a page frozen beforehand"
+    "detail": "420-code table validated at 0.8571 char (z=+17.42); extending to remaining glossed pages of R0003897 or sibling volumes I/11/44-45 will cover rare proper-name codes"
    },
    {
-    "item": "unglossed Duplicats and any bare cipher in R0003897 not checked against the glossed originals",
-    "blocker": "workable"
+    "item": "the unglossed Duplicats and any bare cipher in R0003897",
+    "blocker": "workable",
+    "detail": "all 21 reported as copies of glossed originals; three pairs sampled code for code by a contributor (13 Dec 2026), 0038L/0041L checked in part by the contributor with Claude (13 Dec 2026); the v1 key passes on bare 0041L (SM 0.870, bar 0.80); no bare-only dispatch is known in R0003897"
    },
    {
     "item": "the 1763 key with Celsing's draft to Ekeblad (SE/RA/721512/II/II)",
@@ -231,7 +295,11 @@
     "detail": "DECODE needs a login; the others not searched"
    }
   ],
-  "key_file": "../../research/kvant_zenodo_2026-12-05/celsing1763/nyckel.tsv",
+  "key_file": [
+   "key_celsing_1763.tsv",
+   "verification/key_v1.tsv",
+   "../../research/kvant_zenodo_2026-12-05/celsing1763/nyckel.tsv"
+  ],
   "notes": "Issue #1314 (deposit celsing1763, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made in the 11 Dec 2026 replay round.",
   "texts": [
    {
@@ -243,6 +311,16 @@
     "state": "decoded, not read",
     "note": "The text of these pages is the contemporary interlinear gloss (printed after each page's decode in replay/decryption.txt); the decode with the contributor's partial key scores SM 0.72 against it on held-out 00177. Not counted word by word.",
     "summary": "Celsing reports from Constantinople on the Prussian envoy Rexin, the Danish court, the French ambassador's news and the Swedish memorials at the Porte (from the contemporary glosses)."
+   },
+   {
+    "doc": "dispatch_no3_1763_0016_0017",
+    "label": "Dispatch N:o 3 (2 Feb 1763, R0003897 images 0016-0017R): blind holdout decode with rebuilt 420-code key",
+    "transcription": "verification/holdout_0016_0017.txt",
+    "decryption": "decryption_0016_0017.txt",
+    "language": "sv",
+    "state": "decoded, not read",
+    "note": "Test page, not a new reading: N:o 3 carries a contemporary Stockholm interlinear decipherment, used here as the held-out reference. Pre-registered DigiCert RFC 3161 blind holdout of the key, passed against its own bar (coverage 0.9187, char 0.8571 vs 200 controls max 0.2708, z=+17.42); 446/495 value codes wholly in matching blocks; independently recovered 7 words skipped by the 1763 Stockholm decipherer on 0017L.",
+    "summary": "Celsing reports that Prussian envoy Rexin has prompted inquiries at the Porte regarding the 1747 Austro-Ottoman treaty negotiated by Baron Penckler, renewing his proposals for a Prussian-Ottoman defensive alliance and arguing that the Porte must either extend the truce or prepare for war against both Austria and Russia."
    }
   ]
  }

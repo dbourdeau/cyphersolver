@@ -1,0 +1,5 @@
+# R5493 (cart. 1598 no. 19), English translation
+
+The contributor's translation (Jakub Frąckiewicz, issue #2582), unchanged; the Italian, with its marks, is in `reading.md`. Bracketed tags are code signs; `[...]` is text lost or not read.
+
+Summary of the articles concluded with these [nauta]. That they be bound to serve with their person, state and company. That they are to keep the company in their own states, or where they are ordered. That they are to help with all their forces and company those who are, or will be, hired by the [pp.] or by the [X] and will have a state on this side. That they are to show their colours when the army of the [pp.] is in the enterprise, or whenever those on this side who have pay from the [pp.] or from the [X] are attacked. That, having had an advance of five pays, they be bound to ride within twenty days; and that the other pays then be given them every two months, at the rate of their wage. That they are to hold the muster where they are ordered. That they are to obey the captains of the [pp.]. That they ratify the present articles within fifteen days.

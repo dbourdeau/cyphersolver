@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "hopken1740_3digit",
+ "title": "Höpken and Carlson, Pera, 9 April 1740: dispatch with passages in a syllabic three-digit code (Riksarkivet, Diplomatica Turcica I/9/25, R0003628 images 93-95 glossed, 97-100 bare)",
+ "documents": [
+  {
+   "id": "R0003628_00093-00095",
+   "read": "read in part",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25, images R0003628_00093-00095 (glossed copy)",
+   "date": "9 April 1740",
+   "year": 1740,
+   "country": "Ottoman Empire",
+   "route": "Pera (Constantinople) -> Stockholm",
+   "places": {
+    "from": "Pera (Constantinople)",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "The chancery's Swedish gloss written over each struck-through cipher passage (1740)."
+   },
+   "length": {
+    "tokens": 717,
+    "distinct": 184,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images; two blind AI readings (reader 1: 683 groups, reader 2: 717 groups; 621 of 683 aligned groups agree), the 62 disagreements settled on enlarged crops of both copies (settlement.tsv)",
+    "image_quality": "fair"
+   }
+  },
+  {
+   "id": "R0003628_00097-00100",
+   "read": "read in part",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/25, images R0003628_00097-00100 (bare copy)",
+   "date": "9 April 1740",
+   "year": 1740,
+   "country": "Ottoman Empire",
+   "route": "Pera (Constantinople) -> Stockholm",
+   "places": {
+    "from": "Pera (Constantinople)",
+    "to": "Stockholm"
+   },
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same text with the gloss is the glossed copy, images 93-95 of the same volume (pairing by shimakaze-maker, issue #2048)."
+   },
+   "length": {
+    "tokens": 717,
+    "unit": "code groups",
+    "measured": true,
+    "file": "bare_copy.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images; one AI reading at half scale, used to settle the glossed copy (not blind for image 97); 715 of 717 groups identical to the settled glossed copy",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Three-digit groups 103-885 (184 distinct in 717) for syllables and letters, several groups for common sounds (homophones) and a few whole words (862 att, 404 oss, 726 wi); no word division. A ring over a group gives å and a double tick ä, ö or y (512° på, 167″ fö). Not the four-digit codes of hopken1740 or hopken1740_code3, nor the hopken1739_3digit letter cipher.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 184,
+  "diacritics": {
+   "used": true,
+   "note": "ring = å, double tick = ä/ö/y over a group; recorded from the bare copy only (bare_copy.tsv), not in the group columns"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The 1740 chancery gloss over every cipher passage of images 93-95 (the decipherment of the time). No key or later decipherment found in the repository or the hopken siblings; print not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Andrew Beling directed the research; the readings, the settlement, the code list and the registered test were made by AI agents.",
+  "models": [
+   "Claude Opus 5.5 (reader 1, settlement, bare copy, code list)",
+   "unknown (reader 2, a separate AI agent)"
+  ],
+  "tools": [
+   "Python crops (Pillow)",
+   "build_key.py (dynamic programming and re-estimation)"
+  ],
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-14",
+   "kind": "access",
+   "what": "Images 93-100 of I/9/25 fetched from Riksarkivet IIIF; pairing of the glossed (93-95) and bare (97-100) copies from issue #2048 (shimakaze-maker), checked by Daniel Bourdeau on 13 Dec 2026. All 463 thumbnails of the volume screened: the code occurs only in this dispatch.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Reader 1 transcribed images 93-95 (683 groups) for the registered test; reader 2 made a blind second reading of all 61 glossed passages (717 groups). They agree on 621 of 683 aligned groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Registered held-out test: code list built from reader 1's training passages (images 93-94) with build_key.py, frozen with an RFC 3161 timestamp, then tested once on image 95: 81 of 142 valued groups (57.0%) against a 60% pass mark; best of 1,000 shuffled-key controls 23.2%. A miss.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "The 62 reader disagreements settled on 2.5-5x crops of the glossed copy and of the bare copy (images 97-100, transcribed in full): reader 2 kept 58 times, reader 1 3 times, neither once; five decisions stay doubtful. The bare copy is identical to the settled glossed copy at 715 of 717 groups (two copying differences).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Code list rebuilt from the settled transcription with the same builder (not tuned to the old test): 184 groups, 19 confirmed, 97 mixed, 68 single; 68 groups with the same value at least twice cover 518 of 717 groups; settled value equals both raw-reading builds for 84 groups.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "The plain text of every cipher passage is the chancery's gloss of 1740; our work is the transcription of the groups, settled from two readings and the bare copy, and a partial code list rebuilt from the gloss.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The chancery decipherer of 1740: the Swedish gloss over every cipher passage of images 93-95.",
+    "date": "1740"
+   },
+   {
+    "who": "shimakaze-maker",
+    "role": "identification",
+    "note": "Paired the glossed copy (images 93-95) with the bare copy (images 97-99) of the 9 April 1740 dispatch; checked by Daniel Bourdeau.",
+    "date": "2026-12-13",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2048"
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Andrew Beling, with AI agents: two blind readings of the 717 groups, settled on both copies; the bare copy collated in full; a partial code list rebuilt from the gloss and a registered held-out test (a miss).",
+    "date": "2026-12-14"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "gloss words not settled between the two readers in 44 of 61 passages",
+    "blocker": "workable",
+    "detail": "reader 2's gloss used, one word corrected (R2-093-05); reader 1's glosses in transcription_reader1.tsv"
+   },
+   {
+    "item": "165 of 184 code groups not confirmed (97 mixed, 68 single)",
+    "blocker": "workable",
+    "detail": "divide abbreviated glosses by hand; record the diacritic marks; rebuild"
+   },
+   {
+    "item": "five doubtful digits (R2-093-21 g4, R2-094-11 g5, R2-094-13 g7, R2-095-02 g5, R2-095-21 g9)",
+    "blocker": "illegible",
+    "detail": "decided from both copies; listed in settlement.tsv"
+   },
+   {
+    "item": "no fresh text in this code for a new registered test",
+    "blocker": "workable",
+    "detail": "none in the 1740 volume I/9/25; the 1739 and 1741 volumes not searched"
+   },
+   {
+    "item": "no Swedish reading or English translation of the dispatch made",
+    "blocker": "workable"
+   },
+   {
+    "item": "no search of print for an edition of the dispatch or the code",
+    "blocker": "not-attempted"
+   }
+  ]
+ }
+}

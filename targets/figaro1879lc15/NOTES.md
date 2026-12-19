@@ -1,0 +1,53 @@
+# Le Figaro, L. C. 15
+
+Status: no write-up (read from existing decipherment; see Sources)
+
+The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
+
+2 notices, 10 of 13 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+
+Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.
+
+Reinhard (aureleindicia) published the [transcriptions](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/transcriptions.tsv), [readings](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md) and [key rules](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/verifier.py). The last link implements tables named in [Müller’s index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) and extensions documented by Reinhard. Parallel readings by Daniel Navarro Leiva are linked where available.
+
+Catalogue | Print | Prior work | Sure words | Reading
+---|---|---|---|---
+[5859](https://cyphersolver.com/solve/5859.html) | [18790917-LC15](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790917-LC15.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18790917) | [Reinhard](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L45) · [Navarro Leiva](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1879-1881%20L.%20C.%2015%20family/Mercredi%2017.9.1879%20-%2018790917-LC15.md) | [6/7](notices/5859/decryption.tsv) | Lu lettre, merci. [Vais] très bien. T’adore.
+[5861](https://cyphersolver.com/solve/5861.html) | [18790924-LC15](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790924-LC15.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18790924) | [Reinhard](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L46) · [Navarro Leiva](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1879-1881%20L.%20C.%2015%20family/Mercredi%2024.9.1879%20-%2018790924-LC15.md) | [4/6](notices/5861/decryption.tsv) | Bénis lett[r]es, consolent. [Vais] bien. T’adore.
+
+## Transcription doubts
+
+- 5859. read: mais → [Vais]. checked: image, decode, transcription. The 5 of 5370 gives M under Reinhard’s table. Navarro Leiva reads V instead. Navarro Leiva’s VAIS is a better fit before TRÈS BIEN. The literal output here retains MAIS and both instances of VAIS are counted as holes.
+- 5861. read: lettes → lett[r]es, mais → [Vais]. checked: image, decode, transcription. The printed form LETTES has no R. As in 5859, 5370 gives MAIS under Reinhard and VAIS under Navarro Leiva.
+
+## Remaining gaps
+
+- too-short: 5859 mais → [Vais].
+- too-short: 5861 lettes → lett[r]es, mais → [Vais].
+
+## Escalation
+
+- [x] print and known-keys. Compared the Gallica crops with the published transcriptions and reapplied the tables.
+- [x] siblings. Compared recurring groups in the published series where available.
+- [n/a] clear-pages. These are short newspaper notices.
+
+## Reproduction
+
+Run `python3 targets/figaro1879lc15/replay.py` and `python3 docs/_replay.py figaro1879lc15 --check` from the repository root.
+
+Each notice is one logical line. In print.txt braces delimit text outside the cipher, including headings and clear signatures. Line wraps, spacing and punctuation are normalized. In transcription.txt double brackets group the signs of one word, with each sign prefixed by its table. The decryption lists the literal output beside the reading. Accents, apostrophes and punctuation are editorial. A blank key value gives ?.
+
+Andrew Aymeloglu requested the checks. OpenAI Codex (GPT-6) compared the images and prior readings, wrote the code and prepared the texts and translations. Gemini 4 Neon made a blind transcription. Codex and Gemini reviewed the proposed readings. No human sign check is claimed.
+
+Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller’s public crops are linked only. No order, login, agreement to special terms or separate reuse permission.
+
+Crop SHA-256
+
+~~~
+8c25f6de76a4b9c4a07c5c6611f866d18e9041de8be10a5b636553396d61a377  18790917-LC15.jpg
+a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.jpg
+~~~
+
+## Related notices
+
+[Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.

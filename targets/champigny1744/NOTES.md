@@ -1,6 +1,8 @@
 # Champigny 1744: cipher copy of Commodore Knowles's neutrality notice to the inhabitants of Dominica (ANOM C8 A 56 fols. 57-57v)
 
-Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 142 of 155, 91.6%). Was read (Brice Dudout, 28 Oct 2026; 154 of 155 words read in their sense, 142 certain, 7 probable, 5 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
+Status: read (17 Dec 2026, sure words only: 149 of 155, 96.1%, after the fol. 73 glosses and four digits re-read on a
+blind sheet answered by one reader who knows the reading; 145 of 155, 93.5%, without the four digits; issue #2539).
+Before: read in part (18 Nov 2026, recounted over cipher words, sure words only: 142 of 155, 91.6%). Was read (Brice Dudout, 28 Oct 2026; 154 of 155 words read in their sense, 142 certain, 7 probable, 5 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Write-up (to be published when the account is restored):
 https://bdudout.github.io/europe-chiffree/en/documents.html#champigny-1744
@@ -54,3 +56,48 @@ Rule applied as written in PR #728 (owner's decision of 16 Nov 2026, README Conv
 
 From the reading's own count over the 155 cipher words: 142 certain, 7 probable {x}, 5 restored [x], 1 unresolved.
 Sure words only: **142 of 155 = 91.6%**: class **read -> read in part** (was 99.4%). No image re-read. `research/reading_audit/v10_relabel.py` (PR #728 branch) does not reproduce this count: it does not treat {x} or ‹x› as holes, and this reading declares no cipher or clear markup.
+
+## Update of 17 Dec 2026 (issue #2539, Brice Dudout)
+
+A seventh glossed letter of the same code and year, C8 A 56 fol. 73 (16 Nov 1744, 12 views on IREL, record
+ark:/61561/zn401c104yw), had not been used for K5. Its glosses, read by an AI agent for Brice Dudout, give three values,
+added to `key.tsv` after the freeze and not measured: 222 = majesté ("auprès de sa Majesté" ...239 448 222, "au nom de sa
+Mté" 280 239 448 222), 320 = ag ("chagrin" 276 / 320 335 8; "d'agir" 27 320 112 130) and 391 = br (280 alone = "nom", so
+"nombre" 280 391 e makes 391 br, not mb). The fol. 73 record and its 12 views were confirmed on IREL on 17 Dec 2026; the
+glosses themselves were not read by us (IREL answered 429 on the manifest).
+
+Words that become sure with these values: Majesté (l.2), agissent (l.43; 320 393 213 351 461 = ag-i-s-se-nt, which excludes
+obéissent) and Britannique (l.2): 142 -> **145 of 155 = 93.5%**.
+
+Four groups re-read on the image, first by an AI agent, then on a blind sheet of 16 Dec 2026 (9 questions, 6 real and 3
+controls of known value, all 3 controls answered correctly) answered by Brice Dudout, who knows the reading (a project
+member, not an independent reader; fewer than 8 target signs, so no `sign_check` record, README rule of 25 Nov 2026):
+251 -> 25 (Knowles, l.1), 296 -> 276 twice (empêcher, l.12 and l.37), 300 -> 303 (arriver, l.15). With them the key gives
+Knouls (= Knowles), empêcher twice and arriver: 145 -> **149 of 155 = 96.1%**, over the 95% bar by one word (148 needed).
+The same sheet confirmed 436 (habitans) and 433 (demande) as transcribed: no gain.
+
+Holes left (6): {habitans} (436 on the image, the glosses give 435), {armés} (180, glosses give 441), {traités} (204 183,
+glosses 204 441), {demande} (433, no compatible value), [absolument] (470 unattested), [d'eux] (no attestation).
+
+## Transcription doubts
+
+- 251 (l.1 #2) - read: 25; checked: image, decode; blind sheet 16 Dec 2026 (Q8, B. Dudout, not independent) answered 25; Knowles is 381 25 326 110 217 elsewhere.
+- 296 (l.12 #8, l.37 #6) - read: 276; checked: image, decode; blind sheet Q1, Q2 answered 276 twice; em-pe-ch-e-r.
+- 300 (l.15 #5) - read: 303; checked: image, decode; blind sheet Q7 answered 303; fol. 73 "arriver" = 13 55 335 303 130.
+- 436 (l.3 #10) - read: 436; checked: image, decode; blind sheet Q4 answered 436; the glosses would want 435, so {habitans} stays probable.
+- 433 (l.45 #3) - read: 433; checked: image, decode; blind sheet Q6 answered 433; {demande} stays probable.
+- 243 (l.36 #6) - read: 243 (on); checked: decode; an AI re-read proposes 213 (s, "aucuns"); not on the blind sheet, so the transcription keeps 243, and the reading drops the group without a mark (to settle on the next sheet).
+
+## Remaining gaps
+
+- habitans (l.19), armés (l.17), traités (l.41), demande (l.45): the groups as written give no value that fits; probable by sense - blocker: open-codes; no gloss of 435/436, 180, 183, 433 in the seven glossed letters read.
+- absolument (470) and d'eux (336 306 428) - blocker: open-codes; 470 is unattested, d'eux is restored from the grammar.
+
+## Escalation
+
+- [x] siblings: seven glossed letters of 1744 in C8 A 56 (fols. 40, 44, 54-56v, 59, 63, 67, 73) and the held-out fol. 79 used.
+- [x] clear-pages: the covering letter fols. 54-56v is glossed; the enclosure has no gloss or clear copy.
+- [x] known-keys: key1761 (mercier1761), key1765_ennery and the Guiana code compared: a different code.
+- [x] print: no edition known.
+- [ ] key-rebuild: other glossed 1744-1745 letters of C8 A 56-57 for 470, 433, 180, 183.
+- [ ] retry: an independent reader for the four re-read digits (the margin over the bar is one word).

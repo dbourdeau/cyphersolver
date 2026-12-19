@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "mediceo457_592r",
+ "title": "Informazione of 30 January 1557, ASF Mediceo del Principato 457, c. 592r",
+ "documents": [
+  {
+   "id": "2331",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 457, c. 592r (catalogue 2331)",
+   "date": "30 Jan 1556 (Florentine style, 1557)",
+   "year": 1557,
+   "country": "Florence",
+   "route": "unnamed informant (Rome?) -> Cosimo I",
+   "language": "Italian",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 399,
+    "distinct": 139,
+    "unit": "symbols",
+    "measured": false,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "shimakaze-maker, issue #2171, from the ASF PAD images (c. 592r, id 625000)",
+    "image_quality": "good",
+    "notes": "Original transcription 397 groups, 399 after a restored digit and a tentative split. Not compared with the scan by the review; nobody has read the folio a second time."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "polygraphic"
+  ],
+  "summary": "Figure cipher with superscript marks: two-digit numbers with a mark (^2, ^c, ^m, ^s, ^v, ^+, ^|, ., _) giving letters, syllables and a few whole words (Papa, Card.le), with some nulls; 139 types in the working key.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 139,
+  "diacritics": {
+   "used": true,
+   "note": "superscript marks select different values of the same number (e.g. 35^2 = ti, 35^m = che, 35^s = sa)"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "titles",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true,
+   "count": 40
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "sibling_key": "The Gianfigliazzi/Orsini cipher named by the inventory (ASF Cifrari II serie, F. III); not seen.",
+  "notes": "The contributor proposes 40 nulls among the 399 groups; whether they are nulls or other values is unverified."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None located by the contributor or the review; Simonetta's slide 15 shows part of a key table (three cells kept)."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "The contributor read the folio, the slide and the follow-up checks; no person has checked a sign against the scan.",
+  "tools": [
+   "Python 3",
+   "replay.py"
+  ],
+  "models": [
+   "Google Antigravity / Gemini 4 (shimakaze-maker): slide, first transcription",
+   "OpenAI Codex (GPT-6.3): cross-check, alignment",
+   "ChatGPT: follow-up replay",
+   "integration review (AI agent for the maintainers): replay and recount"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Both blocks transcribed from the ASF scan (397 groups, then 399 after a restored digit and a tentative split in 2.7); superscript marks kept.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "hypothesis",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "A working key of 139 types built with the inventory's summary of the letter as a crib and both blocks in view; first labelled an external key match to Simonetta's slide 15.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Retrospective replay on block 2 with block 1 entries only: 151/201 groups and 51/90 word units (95 entries), 138/201 and 42/90 (72 A entries). Not a hold-out: the map and the word division were informed by both blocks.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Slide 15 screenshot: only three cells retained (35^2 ti, 75^2 ve, 89^2 vi); applied alone to block 2 they assign 6/201 groups and 0/90 word units. The external-key label is withdrawn. Neighbouring folios 591v and 593r viewed by the contributor: no decipherment seen.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "replay.py: all 399 groups have a value; grades A 329, B 52, C 12, open 6 and 40 proposed nulls as reported; the key's output lines up with the Italian letter for letter (795 letters). Word count by the review: 155 of 171 words (0.906); 114 on A signs only. Scan not opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-15", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 393 tokens, 135 types, it-cinquecento order 4: reading -2.066 per letter; random keys -2.884 (z 12.9); key annealed onto shuffled ciphertext best -2.198 (mean -2.223, z 9.5); annealer on the real text -2.215. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-15", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 393, "types": 135, "tokens_per_type": 2.91, "score": -2.066, "nulls": {"random keys": {"n": 200, "mean": -2.884, "sd": 0.063, "max": -2.721, "z": 12.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.223, "sd": 0.017, "max": -2.198, "z": 9.5, "p": 0.1429}}, "power": -2.215, "verdict": "pass", "notes": "claimed per-occurrence score -2.066; polyphony 0.0; 6 unread tokens left out; annealer on the real text from random keys reached -2.215"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "A 139-type working key fitted to the text with both blocks and the inventory's summary in view; the slide gives three cells only; the replays on block 2 are retrospective, not held out.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["key confirms", "statistical test"],
+  "provenance": "contributed",
+  "fraction_read": 0.906,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_it.md aligned to key.tsv by the review's script: 171 words (three open nulls not counted), 16 holes (a C-grade or open sign, a bracketed group, or the key's pracheca); 114 of 171 on grade A signs only",
+  "credits": [
+   {
+    "who": "shimakaze-maker",
+    "role": "solution",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2171",
+    "note": "transcribed both blocks, built the working key and the reading with Antigravity/Gemini, OpenAI Codex and ChatGPT; withdrew the external-key label after review"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "a second reader of the 592r signs, the 12 grade-C and 6 open types",
+    "blocker": "workable",
+    "detail": "open the ASF PAD images and check against the transcription"
+   },
+   {
+    "item": "words with an open group (stiene, perche, haveva) and the 2.6 word (pracheca / pratica)",
+    "blocker": "workable",
+    "detail": "second reading of the superscripts"
+   },
+   {
+    "item": "the key sheet ASF Cifrari II serie, Chiavi delle cifre, F. III",
+    "blocker": "needs-physical-access",
+    "detail": "not online"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "2331",
+    "label": "c. 592r, blocks 1 and 2",
+    "state": "read in part",
+    "language": "it",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_it.md",
+    "translation": "translation_en.md",
+    "summary": "An informant tells Cosimo I of a visit to Cardinal Carpi and of Carafa's offer to Venice of Cervia, Ravenna and Ancona against forty galleys.",
+    "reading_review": {
+     "grade": "B",
+     "by": "integration review (AI agent for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-15",
+     "note": "Read the contributor's Italian against the key output; two blocks of coherent period Italian with 16 holes in 171 words; raw (editorial spelling)."
+    },
+    "read_share": 0.906,
+    "cipher_words": 171,
+    "holes": 16,
+    "note": "Words on C-grade or open signs count as holes; the contributor's trial words are not used."
+   }
+  ]
+ }
+}

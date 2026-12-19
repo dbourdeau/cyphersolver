@@ -1,0 +1,110 @@
+{
+ "schema_version": 1,
+ "target": "figaro1894eet",
+ "title": "A request for two hundred francs in Le Figaro, 26 August 1894",
+ "documents": [
+  {
+   "id": "7219",
+   "shelfmark": "Le Figaro, Paris, 26 August 1894, personal notices, E.e.t., Müller crop 18940826.jpg",
+   "year": 1894,
+   "date": "1894-08-26",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "none",
+   "plaintext": {"location": ["none"], "source": "No clear counterpart located."},
+   "length": {"tokens": 32, "distinct": 15, "unit": "symbols", "measured": true, "file": "notices/7219/transcription.txt"},
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/1894/18940826.jpg",
+    "image_quality": "good",
+    "notes": "The brackets enclose the whole stream. E.e.t. belongs to it. The numeral 2 moves with the letters. Stops have no cells."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": ["transposition"],
+  "summary": "Write across five columns without padding and read down successive columns from the left.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 15,
+  "diacritics": {"used": false},
+  "homophones": {"used": false},
+  "nomenclator": {"present": false},
+  "nulls": {"present": false},
+  "key_order": "not applicable",
+  "word_division": "none",
+  "sibling_key": "Andrew Epstein (ae), M.L., 22 and 29 July and 5 August 1894, published by Didier Müller as 4100 ML. The correspondents remain unidentified."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No prior reading found in the searches in PRIOR_ART.md. Daniel Navarro Leiva had suggested transposition for this notice. Andrew Epstein published the route for three other notices."
+  },
+  "inputs": ["images", "transcription", "published key"],
+  "attack": "published key",
+  "human_role": "Craig Vander Galien directed the work.",
+  "models": ["Google Gemini (proposed the reading and matched the system)", "OpenAI Codex (checked the image, route and earlier work and prepared this contribution)"],
+  "tools": ["Python transposition search and French four-letter frequencies", "replay.py", "docs/_replay.py"],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-12"
+ },
+ "solution": [
+  {"date": "2026-12-12", "kind": "transcription", "what": "Read the full printed line and checked it against the transcriptions by Epstein and Navarro Leiva.", "result": "worked"},
+  {"date": "2026-12-12", "kind": "solver", "technique": ["exhaustive search", "language-model scoring"], "what": "Tried routes with and without the apparent initials and numeral. Omitting those signs spoils the two ends. With all signs, width five gives envoie2cents and ennuyee.", "result": "worked"},
+  {"date": "2026-12-12", "kind": "key from source", "technique": ["key matching"], "what": "Replayed the published M.L. method with the three earlier examples, then applied that route unchanged to 26 August.", "result": "worked"},
+  {"date": "2026-12-12", "kind": "reading", "what": "Marked the three proposed changes in two words. The 5 August notice offers a parallel for both letter confusions.", "result": "partial"},
+  {"date": "2026-12-12", "kind": "verification", "what": "Re-enciphered the literal output and checked every position. A second AI model reviewed the crop and the alternative readings. No blind test is claimed.", "result": "worked"},
+  {"date": "2026-12-12", "kind": "literature search", "what": "Checked the dated crop, previous attempts, other notices from that issue and the catalogues in PRIOR_ART.md.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-12", "verdict": "not applicable", "notes": "This transposition reorders the 32 printed signs. A substitution test on aligned tokens cannot test it. replay.py checks the complete route and its inverse, including 2."},
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The known five-column method of Andrew Epstein (ae), Müller 4100 ML, fits this unsigned notice. Its connection with the M.L. writers has not been established.",
+  "key_evidence": "Epstein published the same width, order, direction and treatment of the short final row for the M.L. notices on 22 July, 29 July and 5 August 1894.",
+  "contribution": ["transcription"],
+  "verification": ["key confirms"],
+  "fraction_read": 0.6,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "Three of five alphabetic words in notices/7219/reading.txt are exact. Both words with supplied letters count as holes. The numeral is checked separately by replay.py. No short-text floor applied.",
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "credits": [
+   {"who": "vandergalien", "role": "solution", "date": "2026-12-12", "note": "Craig Vander Galien directed the AI-assisted reading and translation of 7219."},
+   {"who": "andrew-epstein", "role": "key or decipherment used", "source": "https://github.com/Eppie/figaro-ciphers/tree/93035394b2514fa3e2fde9ac84623779f5577761/workbench/ml", "note": "Published the five-column route for the three M.L. notices."},
+   {"who": "didier-muller", "role": "key or decipherment used", "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/codes.php", "note": "Published the method as 4100 ML and supplied the indexed crop."},
+   {"who": "daniel-navarro-leiva", "role": "pointer", "source": "https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Le%20Figaro%20Unsolved/Round%204%20notes.md#L54", "note": "Earlier suggestion of transposition for this notice, located in the prior-art check."}
+  ],
+  "texts": [
+   {
+    "doc": "7219",
+    "label": "7219 · 26 August 1894 · E.e.t.",
+    "state": "read in part",
+    "language": "fr",
+    "transcription": "notices/7219/transcription.txt",
+    "decryption": "notices/7219/decryption.txt",
+    "reading": "notices/7219/reading.txt",
+    "translation": "notices/7219/english.txt",
+    "summary": "The writer appears to ask for two hundred francs urgently and ends with the feminine form ennuyée.",
+    "cipher_words": 5,
+    "holes": 2,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2111 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Read the 32-sign print against the Müller crop (hash matches) and redid the five-column read-across: 'envoie 2 cents fraucs urgeuee ennuyee' is French and the route is Epstein's; replay.py reproduces 3/5 words exact, 2 marked. Three letter repairs are conjectural and the text is too short for a blind test. B."
+    },
+    "read_share": 0.6,
+    "note": "The entire text is in cipher. Two words require three editorial changes. The numeral 2 is exact and excluded from the word count."
+   }
+  ],
+  "gaps": [
+   {"item": "fraucs and urgeuee", "blocker": "too-short", "detail": "Neither word recurs. The crop preserves the anomalous letters, and there is no clear parallel text. Both corrections remain bracketed."}
+  ]
+ }
+}

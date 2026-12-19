@@ -1,12 +1,12 @@
 # Jacinto B. Treviño and Álvaro Obregón: five telegrams in the RBHD table, 10–11 May 1916
 
-**Read in part.** 5 telegrams of the Treviño–Obregón line, all in one four-row table, RBHD. 81 of 96 cipher words are read (84.4%); the 15 holes are listed with their blockers under Remaining gaps.
+**Read in part.** 5 telegrams of the Treviño–Obregón line, all in one four-row table, RBHD. 82 of 96 cipher words are read (85.4%); the 14 holes are listed with their blockers under Remaining gaps.
 
 | Telegram | Date | From → to | Cipher words | Holes | Read | English |
 |---|---|---|---:|---:|---:|---|
 | [5773](telegrams/5773/reading.md) | 1916-05-10 | Jacinto B. Treviño → Álvaro Obregón | 38 | 8 | 78.9% | [English](telegrams/5773/translation.md) |
 | [5775](telegrams/5775/reading.md) | 1916-05-10 | Jacinto B. Treviño → Álvaro Obregón | 9 | 0 | 100.0% | [English](telegrams/5775/translation.md) |
-| [5776](telegrams/5776/reading.md) | 1916-05-10 | Álvaro Obregón → Jacinto B. Treviño | 28 | 4 | 85.7% | [English](telegrams/5776/translation.md) |
+| [5776](telegrams/5776/reading.md) | 1916-05-10 | Álvaro Obregón → Jacinto B. Treviño | 28 | 3 | 89.3% | [English](telegrams/5776/translation.md) |
 | [5778](telegrams/5778/reading.md) | 1916-05-11 | Álvaro Obregón → Jacinto B. Treviño | 16 | 3 | 81.2% | [English](telegrams/5778/translation.md) |
 | [5779](telegrams/5779/reading.md) | 1916-05-11 | Jacinto B. Treviño → Álvaro Obregón | 5 | 0 | 100.0% | [English](telegrams/5779/translation.md) |
 
@@ -43,7 +43,7 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 - 5773: chihuahu (Chihuahua), trecientos (trescientos), ce (de) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5773: ocho, ?tos (…tos), cuatro?ientos (cuatrocientos), ?os (los?), q?inientos (quinientos) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
 - 5773: 1 loss of paper or text marked [gap] in the transcription and 1 unread stretch marked […] in the reading (extent unknown, not counted) - blocker: illegible; the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured
-- 5776: uuarnecidos (guarnecidos), movimcento (movimiento) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
+- 5776: movimcento (movimiento) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
 - 5776: trafi?o (tráfico) - blocker: illegible; a damaged, faint, overtyped or doubtful sign on the only scan; listed under Transcription doubts where the digit itself is in doubt
 - 5776: re (re…), +a (á?) - blocker: illegible; letters lost where the paper is torn, punched or cut on the only copy
 - 5778: estarados (estar listos?), emewgencia (emergencia) - blocker: needs-physical-access; slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is
@@ -63,7 +63,20 @@ The originals are in the Fondo Álvaro Obregón of the Fideicomiso Archivos Plut
 - 7? (5773, f.19, interval 6, sign 14) — read: ?; checked: image, decode; original digits unresolved.
 - ?7 (5773, f.20, interval 13, sign 1) — read: ?; checked: image, decode; original digits unresolved.
 - ?4 (5773, f.20, interval 14, sign 5) — read: ?; checked: image, decode; original digits unresolved.
-- 2? (5776, f.66, interval 6, sign 17) — read: ?; checked: image, decode; original digits unresolved.
+- 2? (5776, f.66, interval 6, sign 17) — read: ?; checked: image, decode; original digits unresolved. A human reader (Brice Dudout, shape plate, 15 Dec 2026, issue 2455) chose the shape of 28 = c, which would make "tráfico" read; not adopted yet (a maintainers' decision on plate answers for overtyped digits), so it stays a hole and the count is unchanged.
+- 7? (5773, f.19, interval 6, sign 14) — read: ?; checked: image, decode; the same plate set (issue 2455) read 74 = c (a 4 typed over the second digit) for "cuatrocientos"; not adopted, for the same reason.
+- 46 (5776, f.66, run 2, sign 1, "guarnecidos") — read: 16 (g); checked: image, decode, transcription (one human shape plate with control questions, 15 Dec 2026, issue 2455: a 1 with a foot and a reddened left edge, chosen over the 4); the file had 46 (u, "uuarnecidos"). Corrected in `telegrams/5776/transcription.txt` and its derived files; `frozen/transcriptions/5776.txt` keeps the first reading. 16 = g and 46 = u are both in the key, which now gives "guarnecidos".
+
+## Independent check (issue 2455, 14-15 Dec 2026)
+
+Brice Dudout, a maintainer, with Claude drafting, compared all five telegrams with the images (UNM 507 pp. 19, 20, 52, 66 and UNM 508 pp. 4, 35) and examined the 15 holes of 5773, 5776 and 5778 one by one; doubtful digits went to a human reader on shape plates with control questions (all controls right). **Not strictly blind:** the reader had read `replay.tsv` and the decryption before looking at the images of 5773, 5776 and 5778; the doubtful digits were re-read on the images, not before our transcription. The questions were chosen where a count could move, so agreements are informative and "change" answers are no error rate.
+
+- **Applied:** 5776, group 1 of "guarnecidos", 46 to 16 (see "Transcription doubts"); `uuarnecidos` leaves the gaps. 5776 is now 25 of 28 (89.3%), the target 82 of 96 (85.4%, was 81 of 96, 84.4%); the 95% line (92 words) is out of reach. `replay.py` and `docs/_replay.py --check` pass; `validation.tsv` has the one sign changed (RBHD/16 g for RBHD/46 u); the recorded statistical validation (-2.429 on 11 Dec) was not re-recorded, and `docs/_validate.py trevino1916` still gives verdict pass (reading -2.392 per letter, z 9.9).
+- **Not applied (held for the maintainers):** cuatrocientos (5773, 74 = c) and tráfico (5776, 28 = c), two more plate answers on overtyped digits; with them the count would be 84 of 96 (87.5%).
+- **Probable, not counted:** "mil ocho" + "?tos" and "?os" (5773), "q?inientos" (the visible half of the 0; only 04 gives u), and "reconcentrará" in 5776 (the pieces "re" + clear "concentrar" + "a" as one word, both cipher pieces the exact table output; a counting question for the maintainers, left as the profile's word-split rule has it).
+- **Holes confirmed as they are:** "ce" for "de" (5773, the sign is 12), "emewgencia" (5778, the group is 68), chihuahu, trecientos, movimcento (the c group is 28 as written, confirmed on a plate), estarados.
+
+The scans were not opened here; this is recorded from the issue and checked against the files (the key, `replay.py`, the decryption).
 
 ## Prior-art search
 

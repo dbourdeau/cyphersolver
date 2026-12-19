@@ -39,13 +39,25 @@ a possible crib, not yet aligned with the groups.
 
 ## Remaining gaps
 
-- R9586 and R9588 (different code, values 100-1100) - blocker: not-attempted; faint pencil syllabic glosses noted but not aligned; no key
+- R9586 and R9588 (different code, values 100-1100) - blocker: workable; a surviving key sheet is reported: BL Add MS 32297 ff. 76-77 ("Cifra Circolare. 1814. 1820.", DECODE R3586; companion index ff. 80-81, R3588), a 322-entry table by prabal-rje (issue #2015, 12 Dec 2026; his repo prabal-rje/branicki-1757, castelcicala-1817/). Applied to our transcriptions it decodes 528 of 537 tokens (R9586) and 416 of 432 (R9588), as he states (checked here 12 Dec 2026), and his readings are Feb 1817 (Franco- and Anglo-Neapolitan commercial conventions) and June-July 1817 (the 1667 Anglo-Spanish treaty); not checked against the sheet itself (DECODE and BL images restricted), no reading of ours is counted, and his files are not in this repository. Needs: his pull request, or a transcription of the table from DECODE R3586 by a person with access. Pencil glosses are not aligned here.
 
 ## Escalation
 
 - [ ] siblings: not done beyond the busta 2337 sweep of castelcicala1816 (no other letter in this code found there)
 - [ ] clear-pages: the pencil glosses are the only clear text; not aligned
-- [ ] known-keys: not done - the Segreteria di Stato key.tsv does not fit (other value range); no other key tried
+- [ ] known-keys: the Segreteria di Stato key.tsv does not fit (other value range); a surviving key is reported on BL Add MS 32297 ff. 76-77 (DECODE R3586, issue #2015): the table applies to our transcriptions, not verified on the sheet, so not ticked
 - [ ] print: not done
 - [ ] key-rebuild: not done - align the pencil glosses with their groups, then extend by repeats
 - [ ] retry: not done
+
+## Issue #2015 (prabal-rje, 12 Dec 2026), closed unanswered on 17 Dec 2026
+
+Four days after our comment of 12 Dec, with no reply and no pull request, so under the project's four-day rule the issue was closed. Still open:
+1. A pull request only inside `targets/r9586/` (for example `targets/r9586/prabal_1817/`) with the key table, the verbatim decodes and the readings.
+2. A small script that applies the key to `cipher/R9586.txt` and `R9588.txt` and prints the counts.
+3. A count of words read for each letter (words, not tokens; unresolved or bracketed words are holes).
+4. A note of what he opened, and the conditions of use of the images.
+5. His credit line.
+6. The pencil gloss "sol tan za" in our transcript of R9586 against "sos tan za" in his key at that place: is it one of his 34 glosses, and which way did he count it?
+
+If the pull request comes: method "read after matching with key from external sources", solution credit to prabal-rje, transcription credit to Daniel Bourdeau, DECODE queue entries for R9586, R9588, R3586 and R3588 (nothing is sent to DECODE before then). He has not been credited in the profile until the table is verified.

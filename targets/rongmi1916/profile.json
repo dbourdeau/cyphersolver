@@ -183,7 +183,8 @@
    "what": "Project, dating check for the split of numeric1916 (Dan Bourdeau's condition): Dudout's public commits (bdudout/wenmi, UTC) put the 容密 key on 19 Oct 2026 10:11 UTC; Cryptiana's mingmi section (undated; page 'first posted 18 September 2026, last modified 24 October 2026'; Wenmi cites it as 23 Oct 2026) credits the key formulas to Dudout and adds the reading as a renumbered 明密 book. Recovery predates the section; no priority for the project. Wayback holds only a 2 Oct 2026 capture. See NOTES.md, 'Dating and credit'.",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 1198 of 1306 codes (0.917); 6 of 14 telegrams under 95%; class read -> read in part.", "result": "partial"}
+  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted with sure codes only (README rule of PR #728) from the status column of decryption.txt: 1198 of 1306 codes (0.917); 6 of 14 telegrams under 95%; class read -> read in part.", "result": "partial"},
+  {"date": "2026-12-14", "kind": "verification", "what": "Issue #2176 (Jason Yao, 14 Dec 2026): ten digit re-reads of the JACAR scans proposed (N02 #21, #27, #62, #69, #70; N12 #3, #10, #11, #31; N08 #4), each re-cropped at 3.5x by the contributor; he withdrew an eleventh (N02 #30, where the scan reads 2317 as Dudout had it). The maintainers' review recomputed all ten under the key (2249 -> 3127, 4603 -> 5502 twice, 1550 -> 2480, 8764 -> 0668, 8813 -> 0712, 8654 -> 0578, 1926 -> 2894, 2081 -> 2949, 1880 -> 2750; the arithmetic is exact) and found that the old rows are exactly what the files held. The ten rows are applied to transcription.txt and decryption.txt but kept `douteux`: every change moves toward the expected word, some change two or more digits (1155 -> 1550, 0864 -> 8764, 4651 -> 8654), the re-read was made with the decoding in view (Dudout's was blind), and we have not opened the crops. A second reader must check the ten crops before the rows count as sure (then N02 would be 90/93, N12 82/82, N08 46/46, rongmi1916 1208/1306, 92.5%, and 5 of 14 telegrams under 95%). Measured share unchanged: 1198/1306.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-11-05", "verdict": "not applicable", "notes": "plaintext is Chinese telegraph code numbers, no Chinese letter model in lang; the contributor's verify.py random-key and digit-shuffle nulls were rerun here instead on 2026-10-20 (see solution steps)"}, 
   "class": "read in part",
@@ -207,7 +208,8 @@
     "item": "54 characters unresolved or illegible (55 more read as probable)",
     "blocker": "illegible",
     "detail": "One-digit uncertainties on the police copies (the clerk's 一/二/三), anomalous codes, names and date codes; marked in reading.md."
-   }
+   },
+   {"item": "Ten proposed digit re-reads (N02 x5, N12 x4, N08 x1; issue #2176) held as douteux until a second reader has checked the crops", "blocker": "workable", "detail": "The contributor's crops are in the issue, not held here. Accepting all ten would give 1208 of 1306 sure codes (92.5%) and N02 90/93, N12 82/82, N08 46/46."}
   ],
   "credits": [
    {
@@ -233,7 +235,8 @@
     "date": "2026-10-23",
     "source": "https://cryptiana.web.fc2.com/code/chinesecrypto_e2.htm",
     "published": true
-   }
+   },
+   {"who": "yao", "role": "transcription", "note": "Ten proposed digit re-reads on the JACAR scans (N02, N12, N08, issue #2176), applied as doubtful rows until a second reader has checked his crops; no change to the sure count, the key or the readings, which stay Dudout's", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2176", "published": false}
   ],
   "texts": [
    {

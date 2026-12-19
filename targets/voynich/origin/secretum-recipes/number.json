@@ -1,0 +1,479 @@
+{
+  "sha256": {
+    "secretum-number.py": "ab6219fbbfe6b4b6e6e9b6b58b4b7576bd4dc49c5fcc96276b2832fc55134a7b",
+    "secretum-number-plan.md": "badea22b13a6bd8c2d8f848ae9d13820d2956f7f51f5d9b569c1dd79dd15fd2f",
+    "letter_latin.txt": "49f0a95566771141d99f460c58f9d496d42a05b66f4971a772560c55cbdf919b",
+    "ZL3b-n-split.csv": "039b453951aa2bd3db62b6980114126f3445442882946b6d6f59ede4d047cc1f",
+    "ZL3b-n.words.tsv": "cfea790c0bedcfffaafbcc2ae7995effa8f0a133b4429143ed52cfef98f9260e",
+    "IT2a-n-split.csv": "89988c9ca21b14b26951675362c8f2ded08475aab20d0f25b051f7ba4f17dffb",
+    "IT2a-n.words.tsv": "988b021010367727dab1196501c15cb9e87eaf7f61cac574f689c123bd4e25fe"
+  },
+  "examples": {
+    "4": [
+      "d"
+    ],
+    "7": [
+      "g"
+    ],
+    "47": [
+      "dg"
+    ],
+    "475": [
+      "dge"
+    ],
+    "47511": [
+      "dgeaa",
+      "dgel"
+    ]
+  },
+  "matched": {
+    "ZL3b-n literal other18 23 ordered": {
+      "skipped": 0,
+      "digits": 109278,
+      "parse012": [
+        0,
+        492,
+        13374
+      ],
+      "known_length012": [
+        0,
+        9132,
+        4734
+      ]
+    },
+    "ZL3b-n literal other18 23 mixed": {
+      "skipped": 0,
+      "digits": 109278,
+      "parse012": [
+        3132,
+        1179,
+        9555
+      ],
+      "known_length012": [
+        8079,
+        3583,
+        2204
+      ]
+    },
+    "ZL3b-n literal other18 25 ordered": {
+      "skipped": 0,
+      "digits": 109278,
+      "parse012": [
+        0,
+        491,
+        13375
+      ],
+      "known_length012": [
+        0,
+        8855,
+        5011
+      ]
+    },
+    "ZL3b-n literal other18 25 mixed": {
+      "skipped": 0,
+      "digits": 109278,
+      "parse012": [
+        3132,
+        1108,
+        9626
+      ],
+      "known_length012": [
+        7799,
+        3600,
+        2467
+      ]
+    },
+    "ZL3b-n literal H1 23 ordered": {
+      "skipped": 0,
+      "digits": 4130,
+      "parse012": [
+        0,
+        12,
+        481
+      ],
+      "known_length012": [
+        0,
+        311,
+        182
+      ]
+    },
+    "ZL3b-n literal H1 23 mixed": {
+      "skipped": 0,
+      "digits": 4130,
+      "parse012": [
+        124,
+        26,
+        343
+      ],
+      "known_length012": [
+        309,
+        106,
+        78
+      ]
+    },
+    "ZL3b-n literal H1 25 ordered": {
+      "skipped": 0,
+      "digits": 4130,
+      "parse012": [
+        0,
+        12,
+        481
+      ],
+      "known_length012": [
+        0,
+        303,
+        190
+      ]
+    },
+    "ZL3b-n literal H1 25 mixed": {
+      "skipped": 0,
+      "digits": 4130,
+      "parse012": [
+        124,
+        24,
+        345
+      ],
+      "known_length012": [
+        296,
+        110,
+        87
+      ]
+    },
+    "ZL3b-n grouped other18 23 ordered": {
+      "skipped": 0,
+      "digits": 98059,
+      "parse012": [
+        0,
+        585,
+        13281
+      ],
+      "known_length012": [
+        0,
+        9881,
+        3985
+      ]
+    },
+    "ZL3b-n grouped other18 23 mixed": {
+      "skipped": 0,
+      "digits": 98059,
+      "parse012": [
+        2861,
+        1497,
+        9508
+      ],
+      "known_length012": [
+        7731,
+        4129,
+        2006
+      ]
+    },
+    "ZL3b-n grouped other18 25 ordered": {
+      "skipped": 0,
+      "digits": 98059,
+      "parse012": [
+        0,
+        584,
+        13282
+      ],
+      "known_length012": [
+        0,
+        9570,
+        4296
+      ]
+    },
+    "ZL3b-n grouped other18 25 mixed": {
+      "skipped": 0,
+      "digits": 98059,
+      "parse012": [
+        2861,
+        1440,
+        9565
+      ],
+      "known_length012": [
+        7462,
+        4147,
+        2257
+      ]
+    },
+    "ZL3b-n grouped H1 23 ordered": {
+      "skipped": 0,
+      "digits": 3659,
+      "parse012": [
+        0,
+        15,
+        478
+      ],
+      "known_length012": [
+        0,
+        339,
+        154
+      ]
+    },
+    "ZL3b-n grouped H1 23 mixed": {
+      "skipped": 0,
+      "digits": 3659,
+      "parse012": [
+        103,
+        42,
+        348
+      ],
+      "known_length012": [
+        281,
+        129,
+        83
+      ]
+    },
+    "ZL3b-n grouped H1 25 ordered": {
+      "skipped": 0,
+      "digits": 3659,
+      "parse012": [
+        0,
+        15,
+        478
+      ],
+      "known_length012": [
+        0,
+        331,
+        162
+      ]
+    },
+    "ZL3b-n grouped H1 25 mixed": {
+      "skipped": 0,
+      "digits": 3659,
+      "parse012": [
+        103,
+        38,
+        352
+      ],
+      "known_length012": [
+        272,
+        135,
+        86
+      ]
+    },
+    "IT2a-n literal other18 23 ordered": {
+      "skipped": 0,
+      "digits": 109699,
+      "parse012": [
+        0,
+        335,
+        13356
+      ],
+      "known_length012": [
+        0,
+        8919,
+        4772
+      ]
+    },
+    "IT2a-n literal other18 23 mixed": {
+      "skipped": 0,
+      "digits": 109699,
+      "parse012": [
+        3243,
+        961,
+        9487
+      ],
+      "known_length012": [
+        8115,
+        3378,
+        2198
+      ]
+    },
+    "IT2a-n literal other18 25 ordered": {
+      "skipped": 0,
+      "digits": 109699,
+      "parse012": [
+        0,
+        334,
+        13357
+      ],
+      "known_length012": [
+        0,
+        8640,
+        5051
+      ]
+    },
+    "IT2a-n literal other18 25 mixed": {
+      "skipped": 0,
+      "digits": 109699,
+      "parse012": [
+        3243,
+        895,
+        9553
+      ],
+      "known_length012": [
+        7830,
+        3396,
+        2465
+      ]
+    },
+    "IT2a-n literal H1 23 ordered": {
+      "skipped": 0,
+      "digits": 4128,
+      "parse012": [
+        0,
+        12,
+        483
+      ],
+      "known_length012": [
+        0,
+        314,
+        181
+      ]
+    },
+    "IT2a-n literal H1 23 mixed": {
+      "skipped": 0,
+      "digits": 4128,
+      "parse012": [
+        123,
+        30,
+        342
+      ],
+      "known_length012": [
+        297,
+        111,
+        87
+      ]
+    },
+    "IT2a-n literal H1 25 ordered": {
+      "skipped": 0,
+      "digits": 4128,
+      "parse012": [
+        0,
+        12,
+        483
+      ],
+      "known_length012": [
+        0,
+        305,
+        190
+      ]
+    },
+    "IT2a-n literal H1 25 mixed": {
+      "skipped": 0,
+      "digits": 4128,
+      "parse012": [
+        123,
+        30,
+        342
+      ],
+      "known_length012": [
+        290,
+        108,
+        97
+      ]
+    },
+    "IT2a-n grouped other18 23 ordered": {
+      "skipped": 0,
+      "digits": 98375,
+      "parse012": [
+        0,
+        426,
+        13265
+      ],
+      "known_length012": [
+        0,
+        9657,
+        4034
+      ]
+    },
+    "IT2a-n grouped other18 23 mixed": {
+      "skipped": 0,
+      "digits": 98375,
+      "parse012": [
+        2919,
+        1283,
+        9489
+      ],
+      "known_length012": [
+        7841,
+        3860,
+        1990
+      ]
+    },
+    "IT2a-n grouped other18 25 ordered": {
+      "skipped": 0,
+      "digits": 98375,
+      "parse012": [
+        0,
+        425,
+        13266
+      ],
+      "known_length012": [
+        0,
+        9340,
+        4351
+      ]
+    },
+    "IT2a-n grouped other18 25 mixed": {
+      "skipped": 0,
+      "digits": 98375,
+      "parse012": [
+        2919,
+        1216,
+        9556
+      ],
+      "known_length012": [
+        7556,
+        3872,
+        2263
+      ]
+    },
+    "IT2a-n grouped H1 23 ordered": {
+      "skipped": 0,
+      "digits": 3660,
+      "parse012": [
+        0,
+        14,
+        481
+      ],
+      "known_length012": [
+        0,
+        342,
+        153
+      ]
+    },
+    "IT2a-n grouped H1 23 mixed": {
+      "skipped": 0,
+      "digits": 3660,
+      "parse012": [
+        99,
+        36,
+        360
+      ],
+      "known_length012": [
+        288,
+        133,
+        74
+      ]
+    },
+    "IT2a-n grouped H1 25 ordered": {
+      "skipped": 0,
+      "digits": 3660,
+      "parse012": [
+        0,
+        14,
+        481
+      ],
+      "known_length012": [
+        0,
+        334,
+        161
+      ]
+    },
+    "IT2a-n grouped H1 25 mixed": {
+      "skipped": 0,
+      "digits": 3660,
+      "parse012": [
+        99,
+        34,
+        362
+      ],
+      "known_length012": [
+        278,
+        137,
+        80
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
-"""The results ledger (results.json, docs/_results.py): the README tables are written from it and stay in step."""
-import copy, pathlib, sys, unittest
+"""The results ledger (results.json, docs/_results.py): the RESULTS.md tables are written from it and stay in step."""
+import copy, pathlib, sys, tempfile, unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / 'docs'))
 import _results as R
@@ -9,14 +10,34 @@ class Ledger(unittest.TestCase):
     def test_records_are_well_formed(self):
         self.assertEqual(R.problems(), [])
 
-    def test_readme_tables_match_the_ledger(self):
-        self.assertFalse(R.sync_readme(check=True), 'README.md Results tables differ from results.json: run python docs/_results.py')
+    def test_results_tables_match_the_ledger(self):
+        self.assertFalse(R.sync_results(check=True), 'RESULTS.md differs from results.json: run python docs/_results.py')
 
-    def test_readme_round_trip(self):
-        # what the README shows parses back to the ledger: nothing is lost by writing the tables from the JSON
-        data, bad = R.from_readme()
+    def test_results_round_trip(self):
+        # what RESULTS.md shows parses back to the ledger: nothing is lost by writing the tables from the JSON
+        data, bad = R.parse_tables(R.RESULTS.read_text(encoding='utf-8'))
         self.assertEqual(bad, [])
         self.assertEqual(data, R.load())
+
+    def test_regeneration_only_writes_results(self):
+        with tempfile.TemporaryDirectory() as folder:
+            readme = pathlib.Path(folder) / 'README.md'
+            results = readme.with_name('RESULTS.md')
+            readme.write_text('# Project', encoding='utf-8')
+            with patch.object(R, 'README', readme), patch.object(R, 'RESULTS', results):
+                self.assertTrue(R.sync_results(check=True))
+                self.assertFalse(results.exists())
+                self.assertTrue(R.sync_results())
+                self.assertFalse(R.sync_results())
+                self.assertEqual(readme.read_text(encoding='utf-8'), '# Project')
+
+    def test_readme_links_to_each_section_without_embedding_tables(self):
+        text = R.README.read_text(encoding='utf-8')
+        self.assertNotIn(R.START, text)
+        self.assertNotIn('| Target | Date |', text)
+        for section in R.load()['sections']:
+            anchor = section['heading'].lower().replace(' ', '-')
+            self.assertIn(f'](RESULTS.md#{anchor})', text)
 
     def test_rows_carry_links(self):
         rows = R.rows()

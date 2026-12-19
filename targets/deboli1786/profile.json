@@ -123,6 +123,15 @@
    "kind": "reading",
    "what": "Strict re-reading group by group against the clear: 163 certain, 33 probable, 17 restored, 6 unresolved of 219 groups (89.5% without the restored).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Brice Dudout (with Claude Opus 5.5 agents; issue #2513, PR #2674): the 17 restored and 6 unresolved groups checked against the 18 other cipher/clear pairs of table 3865, Z2-146 and its clear excluded. Ten groups attested in other pieces move into the count: 1647 ViceChancelier (x2), 3778 y (x2, a null in K3), 682 egard, 1411 à la certain; 631 dimanche, 429 conçue, 2174 remis, 3527 très probable. Values in key/key3865_K3_addendum_2026-12-18.tsv, occurrences in evidence/k3_addendum_occurrences.txt, pairs in evidence/pairs_3865.tsv. 206/219 = 0.9406, still under 95%. K3 unchanged and not re-measured. A blind sheet on three doubtful digits (974, 1059, 2084) was answered by the contributor alone; not counted (209/219 would need a second reader). Counts recounted from the evidence file in the review of #2674.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -144,9 +153,9 @@
    "file": "validation.txt",
    "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): 0.645 of words vs at most 0.020 for 200 shuffled keys (margin 0.625), under the 0.85 set in advance: partial. Earlier rounds 0.591, 0.598 and 0.519 failed; on clean copies K3 levels off at 0.63-0.65 (truncated values)."
   },
-  "fraction_read": 0.895,
+  "fraction_read": 0.9406,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading/z2_146.md, counted by group: 163 certain + 33 probable = 196 of 219 groups; 17 restored from the clear and 6 unresolved not counted.",
+  "fraction_read_source": "reading/z2_146.md, counted by group: 169 certain + 37 probable = 206 of 219 groups; 8 restored from the clear and 5 unresolved not counted. 18 Dec 2026 (issue #2513, PR #2674): 10 groups formerly restored or unresolved counted on values read on 18 other cipher/clear pairs of table 3865, never on this page's clear (key/key3865_K3_addendum_2026-12-18.tsv, evidence/k3_addendum_occurrences.txt): 1647 ViceChancelier x2, 3778 y x2, 682 egard, 1411 à la certain; 631 dimanche, 429 conçue, 2174 remis, 3527 très probable. Earlier: 163 + 33 = 196 of 219 (10 Nov).",
   "provenance": "mixed",
   "credits": [
    {
@@ -158,7 +167,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "table 3865 identified; Z2-146 and the learning pieces transcribed; key K3 learnt on pairs (partial, 0.645 vs 0.020 held out); page read in part 89.5% with a strict group-by-group review",
+    "note": "table 3865 identified; Z2-146 and the learning pieces transcribed; key K3 learnt on pairs (partial, 0.645 vs 0.020 held out); page read in part with a strict group-by-group review (89.5% on 10 Nov, 94.1% on 18 Dec with the K3 addendum of eight values read on other pairs)",
     "date": "2026-11-10"
    },
    {
@@ -174,12 +183,15 @@
     "date": "2026-11-10"
    }
   ],
-  "key_file": "key/key3865_K3.tsv",
+  "key_file": [
+   "key/key3865_K3.tsv",
+   "key/key3865_K3_addendum_2026-12-18.tsv"
+  ],
   "gaps": [
    {
-    "item": "6 unresolved and 17 restored groups on the page",
+    "item": "5 unresolved and 8 restored groups on the page",
     "blocker": "open-codes",
-    "detail": "774, 3527, 77x, 1039, 2036a, 279 unresolved; restored values suggested by the clear (1647 ViceChancelier, 2255 so, 3551a uniformité, 3778 y ...) not added to K3"
+    "detail": "774, 77x, 1039, 2036a, 279 unresolved; 1602 dite, 1165 le, 2255 so, 3551a uniformité, 1162 l', 1593b ob, 106 a and 2064 (K3 put, clear que) restored from the clear, with no usable attestation in the other pairs. Three of them (974/774, 1059/1039, 2064/2084) may be digit misreadings of the transcription; one blind answer by the contributor (issue #2513, 16-18 Dec) agrees with the clear, but no second reader has checked them, so they stay uncounted (209/219 would need that check)."
    },
    {
     "item": "K3 not validated (0.645 against 0.85)",
@@ -202,13 +214,13 @@
     "translation": "translation.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.895,
+    "read_share": 0.9406,
     "summary": "Deboli has handed Vice-Chancellor Ostermann his written observations on Prince Czartoryski's memorandum and sends them to the King, with a passage added for Ambassador Stackelberg, whose agreement is the condition for success in St Petersburg; Sedler presented the memorandum only on the Sunday.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (for Brice Dudout)",
-     "date": "2026-11-10",
-     "note": "Re-read group by group as French sentences on 10 Nov 2026 against the clear of the time (AKP 269 scans 253-254), strict rule: certain = K3 value equals the clear letter by letter, sense-only readings probable; 163 certain, 33 probable, 17 restored, 6 unresolved of 219 groups (89.5%); read in part; key K3 partial (0.645 vs 0.020)."
+     "by": "PR review of #2674 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-18",
+     "note": "Read reading/z2_146.md as French sentences: Deboli's observations on Czartoryski's memorandum, the passage for Stackelberg and Sedler's Sunday presentation construe throughout. 169 certain, 37 probable, 8 restored, 5 unresolved of 219 groups (206/219 = 94.1%), read in part. The ten groups added on 18 Dec were recounted from evidence/k3_addendum_occurrences.txt (1647 51/75 exact in 15 pieces; 3778 next span starts with i in 45/54; 682 2/8; 1411 4/18; 631 0/2, both spans end in dimanche; 429 1/5; 2174 1/9; 3527 2/6); the aligner cannot be rerun from the repository because the clears are not republished. Earlier review: Claude Opus 5.5 for Brice Dudout, 10 Nov 2026, grade B, 196/219."
     }
    }
   ],

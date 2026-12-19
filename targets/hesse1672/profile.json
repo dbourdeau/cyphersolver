@@ -215,6 +215,15 @@
    "technique": ["statistical test"],
    "what": "v3 verification: reading.txt scored 0.59 (bracket notation for decipherment and codes). Written out in HCP494_reading.md: 1.0 explicit-hole, plain 0.706. Keeps read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Proposals, not applied: II for 55 and 30 for 50 in passage 2, and 670/229/602?/427 for 630/829/601/447; a crop of f. 4r and key 255 checked here is consistent with II (not 55), ct.txt kept; codes.txt and read counts unchanged (issue #2351, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -251,7 +260,8 @@
   ],
   "notes": "59 of 64 cipher tokens read as sense (92.2%), unchanged after escalation. Letter table from HCPortal key 255 (one cell differs in 1672); the nomenclature is a different, lost word list whose values come from the glosses. 625 gloss only partly legible. Writer not identified. 22 Oct 2026, reading audit: the cipher parts read (C overturned to B); fraction_read 1.0 (values given) -> 0.922 (read as sense).",
   "credits": [
-    {"who": "contemporary", "role": "key or decipherment used", "note": "Hessian chancery letter table, Secretary Lincker 1666/1676 (HStAM 4 d Nr. 1234, HCPortal key 255); code values from the contemporary glosses on the leaf"}
+    {"who": "contemporary", "role": "key or decipherment used", "note": "Hessian chancery letter table, Secretary Lincker 1666/1676 (HStAM 4 d Nr. 1234, HCPortal key 255); code values from the contemporary glosses on the leaf"},
+    {"who": "vandergalien", "role": "verification", "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: both f. 4r passages and the 26 codes compared with the scan; II for 55 (g, no slip for 53 needed; consistent with a crop checked by the maintainer pass), 30? for 50, and 670/229/602?/427 for 630/829/601/447 proposed; ct.txt and codes.txt unchanged", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2351"}
   ],
   "texts": [
    {

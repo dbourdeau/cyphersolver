@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "target": "pesqueira1917",
+ "title": "Roberto V. Pesqueira Morales to Venustiano Carranza, 27 April 1917 (sheet 2)",
+ "documents": [
+  {
+   "id": "4202",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México, CONDUMEX, Fondo MXV, Miscelánea de noticias (as cited by Museo Soumaya), form numbered 2",
+   "date": "1917-04-27",
+   "year": 1917,
+   "country": "Mexico",
+   "route": "Ciudad Juárez → Chihuahua (according to the museum)",
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The magazine quotes parts of the telegram, leaving the numbers in cipher."
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.museosoumaya.org/multimedia/2004/2004-12Diciembre/2004-12Diciembre.pdf#page=3",
+    "image_quality": "poor",
+    "notes": "Entire facsimile on printed p. 2. The CEHM original was not located online. Five partial pairs in line 2. The printed transcription differs in line 9."
+   },
+   "places": {
+    "from": "Ciudad Juárez",
+    "to": "Chihuahua"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Four cyclic rows of A–Z starting at E, M, C and tentatively K for 01, 27, 53 and 79. The table runs through 99. No 00 seen.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 99,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "partial",
+  "sibling_key": "The four-row layout follows the Carranza family. The dated 1915 and 1916 tables give different shifts."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "No earlier decipherment located. Archive coverage and print search incomplete. See PRIOR_ART.md.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Craig Vander Galien directed the work. No human sign check claimed.",
+  "tools": [
+   "Python, fit.py, replay.py, Cyphersolver checkers",
+   "PDF image extraction and enlargement"
+  ],
+  "models": [
+   "Google Gemini (first transcription, key search and proposed reading)",
+   "OpenAI Codex (internal review, image recheck, replay, translation and preparation)"
+  ],
+  "first_date": "2026-12-13",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Transcribed all six cipher runs and the interleaved clear on the signed form. Compared the lower figures with both magazine excerpts.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "exhaustive search",
+    "language-model scoring"
+   ],
+   "what": "Scored the four row starts on lines 1–8 only by bigram counts from other Mexican telegrams. EMCA came first. EMCK came third.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Divided the lower output into words. The first three rows give nine words. Trying K for row four gives Villa in place of Vilba. The name stays probable. No blind test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Internal review. With all tentative pairs taken literally the whole-sheet statistic was weak and failed with separators for clear passages. Treating every doubtful pair as unknown left too little text to test.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "transcription",
+   "what": "Rechecked the enlarged form without overlays. Left a digit unresolved in each of five pairs in line 2. Retained the other doubtful pairs with marks. Both transcriptions give EMCA on the upper runs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 110 tokens, 44 types, es-modern order 4: reading -2.134 per letter; random keys -6.253 (z 7.8); key annealed onto shuffled ciphertext best -2.474 (mean -2.593, z 4.7); annealer on the real text -2.368. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Write-up retry: divided the output of the first four runs into words (lo rodea lo hace ve[r]; amenaza; tremenda mala voluntad ya se ha exteriorizado). Words needing a supplied or changed digit are marked. The scan was not reopened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-13",
+   "model": "es-modern",
+   "file": "validation.tsv",
+   "tokens": 110,
+   "types": 44,
+   "tokens_per_type": 2.5,
+   "score": -2.134,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -6.253,
+     "sd": 0.531,
+     "max": -4.793,
+     "z": 7.8,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.593,
+     "sd": 0.098,
+     "max": -2.474,
+     "z": 4.7,
+     "p": 0.1429
+    }
+   },
+   "power": -2.368,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.134; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.368"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "No crib or paired clear in the shift search. The upper groups give EMC. K is a contextual proposal using the lower name; the write-up's word division of line 1 (rodea) depends on the same row.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "statistical test"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.72,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "replay.py counts the marked cipher portions in reading.md: 18 of 25 cipher words. Words resting on the grade-M fourth row (rodea, voluntad), words that need a digit supplied or changed, the unread stretch of run 3 (one word, extent unknown) and the probable name count as holes.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "vandergalien",
+    "role": "solution",
+    "date": "2026-12-13",
+    "note": "AI-assisted transcription, recovery of the shifts, partial reading and translation. Reviews internal."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4202",
+    "label": "4202 · Museo Soumaya facsimile of sheet 2",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "cipher_markup": "⟦⟧",
+    "cipher_words": 25,
+    "holes": 7,
+    "read_share": 0.72,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "reader_kind": "model",
+     "independent": false,
+     "note": "Read reading.md as Spanish against decryption.txt: the sheet reads as running sentences with one unread stretch and three words resting on supplied or changed digits and two on the grade-M fourth row. The word division of the first four runs was done at this review; the scan was not opened."
+    },
+    "summary": "Pesqueira reports that something makes a man see a group as a threat, that he bears great ill will and that this state of affairs has now shown itself. Someone, the name probably Villa, says that on arriving he will ask to retire.",
+    "note": "Sheet 2 only. Three words (ver, amenaza, mala) rest on supplied or changed digits and are not counted; rodea and voluntad, which depend on the grade-M fourth row, are not counted either. The upper runs were divided into words at the write-up without reopening the scan."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Lines 1–3, ver and amenaza",
+    "blocker": "illegible",
+    "detail": "One digit in the last pair of the first run and four in the second are not legible in the reproduction; the words fit the surviving digits but are conjectures."
+   },
+   {
+    "item": "Lines 3–4, first eight groups of the third run",
+    "blocker": "illegible",
+    "detail": "The groups give CONURTHA with faint digits; no word division makes sense."
+   },
+   {
+    "item": "Line 5, mala",
+    "blocker": "illegible",
+    "detail": "Needs a faint group, transcribed ?39, to stand for M."
+   },
+   {
+    "item": "Lines 10–11, probable name",
+    "blocker": "too-short",
+    "detail": "The fourth row is sampled at only four places on the sheet (83 and 98 in faint line 1, 98 in line 6, 80 in the name)."
+   },
+   {
+    "item": "The opening of the message",
+    "blocker": "needs-physical-access",
+    "detail": "Sheet 1 is not reproduced and was not located online."
+   }
+  ]
+ }
+}

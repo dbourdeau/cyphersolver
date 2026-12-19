@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "model": "ru-dvp-vi",
+  "file": "validation.tsv",
+  "tokens": 658,
+  "unread": 80,
+  "types": 47,
+  "tokens_per_type": 14.0,
+  "letters": 471,
+  "polyphony": 0.0,
+  "score": -2.072,
+  "claimed_score": -2.072,
+  "nulls": {
+    "random keys": {
+      "n": 200,
+      "mean": -4.438,
+      "sd": 0.127,
+      "max": -4.04,
+      "z": 18.7,
+      "p": 0.005
+    },
+    "shuffled refit": {
+      "n": 6,
+      "mean": -3.491,
+      "sd": 0.013,
+      "max": -3.475,
+      "z": 108.2,
+      "p": 0.1429
+    }
+  },
+  "power": -3.491,
+  "verdict": "pass"
+}

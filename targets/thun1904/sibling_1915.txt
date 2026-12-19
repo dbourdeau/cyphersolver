@@ -1,0 +1,48 @@
+# Diplomatic Transcription and Anchor Alignment of the 1915 Glossed Sibling Telegram
+# Archive: Zemsky archiv v Opave, fond Policejni reditelstvi Moravska Ostrava (NAD 67), sign. 1159, kart. 163
+# Date: 7 May 1915 | Sender: Zemsky vybor slezsky / Landesprasidium (Troppau) -> Polizeikommissariat M.-Ostrau
+# Source PDF: https://www.archives.cz/web/resources/za_opava/poctete_si_ZAO_2025-26.pdf#page=53 (SHA-256: 1f98353504f9fdfbe3f4d6f961373b2f3bbbd21d191caa733b1d2e4e717a0310)
+# Form: D. S. Nr. 769 (Deutsch-bohm.) 1914 | Eingangsnummer: 1654 | Aufgabe-Nr.: 1265 | Words: 33
+# Recto (PDF p. 53) - 28 three-digit groups across 6 lines (24 distinct):
+331 346 449 366 266
+178 357 433 918 952 451
+488 193 855 607 559
+765 073 957 679 836 607
+779 488 522 193 765
+936
+# Recto signature: Landespräsidium
+#
+# Verso (PDF p. 54) - Contemporary German decipherment and compliance docket:
+# Stamp: K. k. Polizeikommissariat M.-Ostrau / C. k. policejni komisarstvi M. Ostrava / Praes: 7. Mai 1915 / Pr. 1159
+#   Heute abends trifft deutscher
+#   Kaiser Teschen ein
+#   und reist gleich nachts
+#   zurück -
+#   Verdächtige Personen
+#   [zu] überwachen und
+#   von Reise zurückhalten.
+#   Landespräsid[ium]
+# Docket:
+#   Befolgt
+#   Ad acta
+#   M. Ostrau 8/V 1915 [initials]
+#
+# Clause and locked repeat-anchor alignment (28 triplets -> ~19 German words):
+#   Pos 01-11: 331 346 449 366 266 178 357 433 918 952 451  -> Heute abends trifft deutscher Kaiser Teschen ein
+#   Pos 12:    488                                          -> und (locked repeat: pos 12, 24)
+#   Pos 13:    193                                          -> reist (locked repeat: pos 13, 26 = stem reis-)
+#   Pos 14-16: 855 607 559                                  -> gleich nachts
+#   Pos 17:    765                                          -> zurück (locked repeat: pos 17, 27; European crossed 7)
+#   Pos 18-23: 073 957 679 836 607 779                      -> Verdächtige Personen [zu] überwachen
+#   Pos 24:    488                                          -> und (locked repeat: pos 12, 24)
+#   Pos 25:    522                                          -> von (locked between 488=und and 193=Reise)
+#   Pos 26:    193                                          -> Reise (locked repeat: pos 13, 26 = stem reis-)
+#   Pos 27:    765                                          -> zurück- (locked repeat: pos 17, 27)
+#   Pos 28:    936                                          -> -halten
+#
+# Non-alphabetical / multi-section ordering evidence:
+#   Although the four locked anchors increase numerically (193=Reise < 488=und < 522=von < 765=zurück),
+#   single-pass 000=A..999=Z alphabetical order is formally disproved by:
+#     - 918 and 952 in Clause 1 (Heute abends trifft deutscher Kaiser Teschen ein; no Z-word present),
+#     - 073 in Verdächtige Personen (V/P),
+#     - 936 at pos 28 for halten (H, immediately after 765=zurück).

@@ -227,7 +227,8 @@
    "result": "worked"
   },
   {"date": "2026-12-11", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 573 tokens, 68 types, es-modern order 4: reading -2.429 per letter; random keys -6.823 (z 9.8); key annealed onto shuffled ciphertext best -3.37 (mean -3.459, z 18.1); annealer on the real text -2.759. Verdict: pass.", "result": "worked"},
-  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (81 of 96 words) with the repository replay (86 of 97 words exact, 567 of 573 groups); built the page's decoding figure from key.tsv and the word audit of 5775.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "what": "Write-up check (11 Dec 2026): read the UNM collection record cited in NOTES (item 504, fetched by script): rights stay with FAPECFT and the digital surrogates are licensed CC BY-NC-ND 4.0, so no crop of the scans was published; compared the contributor's hole count (81 of 96 words) with the repository replay (86 of 97 words exact, 567 of 573 groups); built the page's decoding figure from key.tsv and the word audit of 5775.", "result": "worked"},
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader comparison of all five telegrams with the images and a one-by-one look at the 15 holes of 5773, 5776 and 5778 (Brice Dudout, a maintainer, with Claude drafting, issue 2455); doubtful digits put to a human reader on shape plates (controls right). Not strictly blind: replay.tsv and the decryption were read first. Applied: 5776 group 1 of guarnecidos 46 -> 16 (transcription.txt, decryption.tsv, reading, translation, validation.tsv, telegrams.tsv, profile counts; frozen/ untouched): 82/96 (85.4%). Not applied: cuatrocientos and trafico (overtyped digits, plate answers), 5 probables not counted. replay.py and docs/_replay.py --check pass.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {"validation": {"date": "2026-12-11", "model": "es-modern", "file": "validation.tsv", "tokens": 573, "types": 68, "tokens_per_type": 8.43, "score": -2.429, "nulls": {"random keys": {"n": 200, "mean": -6.823, "sd": 0.449, "max": -5.572, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.459, "sd": 0.057, "max": -3.37, "z": 18.1, "p": 0.1429}}, "power": -2.759, "verdict": "pass", "notes": "claimed per-occurrence score -2.429; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached -2.759"}, 
   "class": "read in part",
@@ -239,10 +240,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.8438,
+  "fraction_read": 0.8542,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "81 of 96 cipher words read, 15 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
+  "fraction_read_source": "82 of 96 cipher words read, 14 holes, counted per telegram from the word audits by replay.py (each word once; a bracketed word is a hole). Losses of unknown extent are listed in NOTES.md and not counted.",
   "verification": ["key confirms", "matched control", "statistical test"],
   "key_evidence": "Fitted to 5773 and held out on 5775, 5776, 5778 and 5779 (334 signs; margin 45.8 nats; 0 of 199 shuffles for three reserves and 1 of 199 for 5779, 30 signs). 00 has no value.",
   "provenance": "contributed",
@@ -252,7 +253,9 @@
     "role": "solution",
     "date": "2026-12-11",
     "note": "Craig Vander Galien directed the AI-assisted transcriptions, readings and translations."
-   }
+   },
+   {"who": "dudout", "role": "verification", "note": "Transcription comparison and decode with the published key; doubtful digits put to a human reader on shape plates with control questions (Claude for Brice Dudout). Not strictly blind: the reader had read replay.tsv and the decryption before looking at the images of 5773, 5776 and 5778.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"},
+    {"who": "dudout", "role": "transcription", "note": "Corrected one transcribed group in 5776, 'guarnecidos': 46 to 16, chosen on a human shape plate with control questions (Claude for Brice Dudout).", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"}
   ],
   "texts": [
    {
@@ -323,9 +326,9 @@
     },
     "summary": "Obregón orders Treviño to leave the relevant states garrisoned and to secure the Laguna region when moving to Chihuahua. He directs him to use the available railway rolling stock, even if rail traffic must be suspended, with an explicit exemption in clear text for passenger trains. He asks what total force Treviño will concentrate in Chihuahua. The word for traffic contains a damaged sign. The final verb crosses the cipher–clear boundary.",
     "cipher_words": 28,
-    "holes": 4,
-    "read_share": 0.8571,
-    "note": "24 of 28 cipher words read; 4 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
+    "holes": 3,
+    "read_share": 0.8929,
+    "note": "25 of 28 cipher words read; 3 holes, each listed with its blocker in NOTES.md. Counted by replay.py."
    },
    {
     "doc": "5778",
@@ -393,7 +396,7 @@
     "detail": "the paper is torn or the line is cut on the only copy, so the number of lost words cannot be measured"
    },
    {
-    "item": "5776: uuarnecidos (guarnecidos), movimcento (movimiento)",
+    "item": "5776: movimcento (movimiento)",
     "blocker": "needs-physical-access",
     "detail": "slip with no parallel: every sign is legible and the table gives a wrong letter; only another copy of the telegram (the other office’s copy, not among these scans) could show whose slip it is"
    },

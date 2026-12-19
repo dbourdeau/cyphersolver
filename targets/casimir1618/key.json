@@ -1,0 +1,14 @@
+{
+ "system": "monoalphabetic substitution of 20 letter signs, 7 null signs (mostly at word ends) and the two word signs of sheet 028",
+ "source": "recovered from the ciphertext alone by William L. L. Williams V with Google Gemini (issue #2213, 13 Dec 2026); replayed on cipher_027_v3.txt (v2 with the four sign corrections of 14 Dec 2026) by replay.py",
+ "key": {
+  "S01": "d", "S02": "e", "S03": "n", "S05": "l", "S06": "z", "S07": "t", "S09": "i", "S10": "u",
+  "S12": "b", "S13": "h", "S14": "p", "S15": "k", "S16": "o", "S18": "c", "S19": "g", "S20": "w",
+  "S21": "a", "S22": "r", "S23": "s", "S29": "m",
+  "S04": "", "S08": "", "S11": "", "S17": "", "S25": "", "S26": "", "S27": "",
+  "S28": "[staten]", "S32": "[soldaat]"
+ },
+ "nulls": ["S04", "S08", "S11", "S17", "S25", "S26", "S27"],
+ "word_signs": {"S28": "staten", "S32": "soldaat (doubled S32 S32: soldaten)"},
+ "notes": "S09 also stands for j and S10 for v, as usual in the period. S06, S14, S25 and S29 occur once each and are fixed by context."
+}

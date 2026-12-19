@@ -1,0 +1,66 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+A	29 22 05 11 22 07 15 12 23 24 12	aoaabhblaaaranbgafbdbg	##############	unread
+A	29 22 05 11 22 07 15 12 23 24 12	aoaabhblaaaranbgafbdbg	############	unread
+A	23 08 06 23 07 03 09 08 21 01 10	afapaqafarbaacapaealbb	####################	unread
+A	01 22 20 22 29 03 01 08 24 03 10	alaaahaaaobaalapbdbabb	##################	unread
+A	01 22 20 22 29 03 01 08 24 03 10	alaaahaaaobaalapbdbabb	######	unread
+A	67	{67}	##############	no-value
+A	21 23 19 26 10 29 22 21 19 22 10 08 16 08 22 06 07 23 23 26 16	aeafbfbobbaoaaaebfaabbapadapaaaqarafafboad	############################	unread
+A	21 23 19 26 10 29 22 21 19 22 10 08 16 08 22 06 07 23 23 26 16	aeafbfbobbaoaaaebfaabbapadapaaaqarafafboad	############	unread
+A	21 23 19 26 10 29 22 21 19 22 10 08 16 08 22 06 07 23 23 26 16	aeafbfbobbaoaaaebfaabbapadapaaaqarafafboad	############	unread
+A	14 20 14 14 14 01 23 07 12 23 07 12 17 01 07 23 06 07 22 14 08 28	akahakakakalafarbgafarbgbcalarafaqaraaakapag	##########	unread
+A	14 20 14 14 14 01 23 07 12 23 07 12 17 01 07 23 06 07 22 14 08 28	akahakakakalafarbgafarbgbcalarafaqaraaakapag	##############	unread
+A	14 20 14 14 14 01 23 07 12 23 07 12 17 01 07 23 06 07 22 14 08 28	akahakakakalafarbgafarbgbcalarafaqaraaakapag	######################	unread
+A	14 20 14 14 14 01 23 07 12 23 07 12 17 01 07 23 06 07 22 14 08 28	akahakakakalafarbgafarbgbcalarafaqaraaakapag	########	unread
+A	29 08 12 11 06 04	aoapbgblaqbk	############	unread
+A	05 13 22 03 05	bhamaababh	##################	unread
+A	01 08 14 29 07	alapakaoar	################	unread
+A	14 07	akar	########	unread
+A	14 07 06 07 08 01	akaraqarapal	####################	unread
+A	09 29 14 01 23 08 02 23 13 09	acaoakalafapabafamac	##########	unread
+A	08 21 09 29 21 23 09 16 10 11	apaeacaoaeafacadbbbl	########	unread
+A	08 21 09 29 21 23 09 16 10 11	apaeacaoaeafacadbbbl	############	unread
+A	23	af	##############	unread
+A	02 22 10 22 13 01 08 29 03 10	abaabbaaamalapaobabb	################	unread
+A	02 22 10 22 13 01 08 29 03 10	abaabbaaamalapaobabb	####	unread
+A	09 10 08 07 19 26	acbbaparbfbo	############	unread
+A	09 10 08 07 19 26	acbbaparbfbo	##############	unread
+A	10 27 23 10 11 26	bbbeafbbblbo	############	unread
+A	01 16 07 13 23 17 12	aladaramafbcbg	##############	unread
+A	01 08 13	alapam	######	unread
+A	01 08 15 01 08 29 07 22 20 09 23 21 12 17 01 08 09 02 23 01 22 22 18 10 14 07 23 16 14 02 07 12 29 05 10 22	alapanalapaoaraaahacafaebgbcalapacabafalaaaabmbbakarafadakabarbgaobhbbaa	########################	unread
+A	01 08 15 01 08 29 07 22 20 09 23 21 12 17 01 08 09 02 23 01 22 22 18 10 14 07 23 16 14 02 07 12 29 05 10 22	alapanalapaoaraaahacafaebgbcalapacabafalaaaabmbbakarafadakabarbgaobhbbaa	##################	unread
+A	01 08 15 01 08 29 07 22 20 09 23 21 12 17 01 08 09 02 23 01 22 22 18 10 14 07 23 16 14 02 07 12 29 05 10 22	alapanalapaoaraaahacafaebgbcalapacabafalaaaabmbbakarafadakabarbgaobhbbaa	############	unread
+A	01 08 15 01 08 29 07 22 20 09 23 21 12 17 01 08 09 02 23 01 22 22 18 10 14 07 23 16 14 02 07 12 29 05 10 22	alapanalapaoaraaahacafaebgbcalapacabafalaaaabmbbakarafadakabarbgaobhbbaa	############	unread
+A	01 08 15 01 08 29 07 22 20 09 23 21 12 17 01 08 09 02 23 01 22 22 18 10 14 07 23 16 14 02 07 12 29 05 10 22	alapanalapaoaraaahacafaebgbcalapacabafalaaaabmbbakarafadakabarbgaobhbbaa	##################	unread
+A	06 23 05	aqafbh	##########	unread
+A	22 19	aabf	##################	unread
+A	23 21 13 14 01 08 09 22 29 03 25 07 17 10 14 07 23 01 08 29 06 22 21 23 14 08 10 22 13 11 29 08 15	afaeamakalapacaaaobabnarbcbbakarafalapaoaqaaaeafakapbbaaamblaoapan	############	unread
+A	23 21 13 14 01 08 09 22 29 03 25 07 17 10 14 07 23 01 08 29 06 22 21 23 14 08 10 22 13 11 29 08 15	afaeamakalapacaaaobabnarbcbbakarafalapaoaqaaaeafakapbbaaamblaoapan	##############	unread
+A	23 21 13 14 01 08 09 22 29 03 25 07 17 10 14 07 23 01 08 29 06 22 21 23 14 08 10 22 13 11 29 08 15	afaeamakalapacaaaobabnarbcbbakarafalapaoaqaaaeafakapbbaaamblaoapan	##########	unread
+A	23 21 13 14 01 08 09 22 29 03 25 07 17 10 14 07 23 01 08 29 06 22 21 23 14 08 10 22 13 11 29 08 15	afaeamakalapacaaaobabnarbcbbakarafalapaoaqaaaeafakapbbaaamblaoapan	################	unread
+A	06 23 07 23 29	aqafarafao	##############	unread
+A	06 08 15 09 08 23	aqapanacapaf	######	unread
+A	06 08 15 09 08 23	aqapanacapaf	####################	unread
+A	15	an	################	unread
+B	29 22 05 10 28	aoaabhbbag	##########	unread
+B	01 07 18 15 07 22 04 12 28 22	alarbmanaraabkbgagaa	########	unread
+B	01 07 18 15 07 22 04 12 28 22	alarbmanaraabkbgagaa	##############	unread
+B	06 22 08 03 10 08 21 01 22	aqaaapbabbapaealaa	##################	unread
+B	03 10 07	babbar	######	unread
+B	12 22 03 22 16 21 09 26 21 19 22 10 11	bgaabaaaadaeacboaebfaabbbl	##########	unread
+B	12 22 03 22 16 21 09 26 21 19 22 10 11	bgaabaaaadaeacboaebfaabbbl	################	unread
+B	22 12 06 07 23 13 26	aabgaqarafambo	##############	unread
+B	29 23 07 03 10	aoafarbabb	##########	unread
+B	21 14 09	aeakac	##################	unread
+B	14 13	akam	##################	unread
+B			############	added
+B	29 08 12	aoapbg	##################	unread
+B	29 08 12	aoapbg	##################	unread
+B	??	{??}	##################	no-value
+B	43	{43}	################	no-value
+B	23 14 29 22 06 10 22 21 24 04 03 23 07 20 23 23 09	afakaoaaaqbbaaaebdbkbaafarahafafac	##############	unread
+B	23 14 29 22 06 10 22 21 24 04 03 23 07 20 23 23 09	afakaoaaaqbbaaaebdbkbaafarahafafac	############	unread
+B	20 11	ahbl	##############	unread
+B	05 21 14 09 16 17 07 08 09 28	bhaeakacadbcarapacag	################	unread

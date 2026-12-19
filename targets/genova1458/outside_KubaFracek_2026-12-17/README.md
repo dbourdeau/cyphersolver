@@ -1,0 +1,7 @@
+# Outside material: family L of cart. 1598 (R5564, R5565, R5582 upper slip, R5583, R5584) by Jakub Frąckiewicz (issue #2611)
+
+Files in this folder are copied unchanged from https://github.com/KubaFracek/historical-cipher-decipherment-lab (Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory), which is licensed under the MIT License, Copyright (c) 2026 Jakub Frąckiewicz. This notice is kept with the copies, as the licence asks. The sign lists and the key table are the contributor's own readings of the DECODE images, made by one AI-assisted reader (Anthropic Claude), who went over them a second time on the images knowing the text; no blind second transcription exists. No DECODE image is in this folder. Received and added 17 Dec 2026 for the maintainers; issue: https://github.com/dbourdeau/cyphersolver/issues/2611.
+
+Source commit dab8534b64d7a513f0cd1b29742c0510e8f06dbe: experiments/exp42_sforza_fiesco/ (edition.txt, key.tsv, run.py, signs_r5564.txt, signs_r5565.txt, signs_r5582.txt, signs_r5583.txt, signs_r5584.txt) and docs/sforza_fiesco.md. `run.py` imports the decoder of his experiment exp27, which is not copied, and his held-out test needs a text corpus that is not in his repository; it was not run here. `../decode.py` in the target folder is a self-contained decoder that gives his decode rows.
+
+His statement on tools (issue #2611): "Anthropic Claude: sign lists from the images, solver, reading and translations. One AI-assisted reader; a second pass over the images by the same reader, not blind; no independent second transcription."

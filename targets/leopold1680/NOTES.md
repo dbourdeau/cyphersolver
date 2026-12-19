@@ -1,8 +1,8 @@
 # leopold1680: Emperor Leopold I to Charles II of Spain, Prague, 14 April 1680 (catalogue 1599)
 
-**Outcome (4 Nov 2026): not solved; transcribed, one control failed. The cipher system is not established.**
+**Outcome (16 Dec 2026): read in part, open avenues. A key for about 94 percent of the groups (a syllabary with homophones and a separate unbarred series) was proposed by prinz-ai with GPT-6.3 Astra (issue #2501), from this project's transcription; the reading is continuous seventeenth-century Spanish. Nine unbarred word codes (seven guessed from context, two open), four silent signs and three cancellations are conjectural or inferred; the five transcription doubts below are unresolved. Earlier outcome (4 Nov 2026): not solved; transcribed, one control failed.**
 
-Status: attempted, open (relabelled 7 Dec 2026 from "in progress": not being worked)
+Status: read in part, open avenues (16 Dec 2026). Was "attempted, open"; page docs/leopold1680.html rewritten 16 Dec 2026 (claims review owed).
 
 ## Source
 
@@ -49,36 +49,118 @@ English, Spanish and German. A Huntington record that surfaced in the vetting se
 
 ## Transcription doubts
 
-Checked 7 Dec 2026 on the 1654-px scan, enlarged; no decode exists to test them against, so all stay marked.
-- 181? (line 6, group 4) - read: 181; checked: image; heavy stroke through the group, 181 or 111 possible; unresolved
-- 75? (line 11, last group) - read: 75; checked: image; struck through at the line end; unresolved
-- 45? (line 14, group 6) - read: 45; checked: image; 45 or 40; unresolved
-- 104? (line 15, group 3) - read: 104; checked: image; overwritten by the stroke; unresolved
-- 120? (line 19, group 2) - read: 120; checked: image; the middle figure is blotted; unresolved
+Checked 7 Dec 2026 on the 1654-px scan, enlarged, and against the decode of 16 Dec 2026 (`key.tsv`, `decode.py`); all five stay marked.
+- 181? (line 6, group 4) - read: 181; checked: image, decode; heavy stroke through the group, 181 or 111 possible; the key has no value for 181 and treats the group as cancelled (x); unresolved
+- 75? (line 11, last group) - read: 75; checked: image, decode; struck through at the line end; 75 = O gives MIO, which fits; unresolved
+- 45? (line 14, group 6) - read: 45; checked: image, decode; 45 or 40; 45 = Q gives QUIEN, which fits; unresolved
+- 104? (line 15, group 3) - read: 104; checked: image, decode; overwritten by the stroke; the key treats the group as cancelled (x); unresolved
+- 120? (line 19, group 2) - read: 120; checked: image, decode; the middle figure is blotted; 120 = RI fits CONCURIR; unresolved
+- 13? (line 17, group 11, position 214) - read: 13; checked: image (two full-page model passes, fauxnatty), decode, independent transcription (full_page.tsv); both passes give 43, the submitter proposes 43 = R, decode.py keeps 13; unresolved
+
+### Full-page comparison, 14 December 2026
+
+Please check **17.11 (group 214).** Both passes favor `43` where [transcription.txt](transcription.txt)
+has `13`. A faint diagonal meets a short lower bar. Compare the dotted `13` at 17.7 and the
+`43` at 11.10 and 15.11 on [BNE RES/261/58, scan 5][leopold-scan5]. This is the only
+unflagged group where both passes agree on a different number. Keep both possibilities open.
+
+fauxnatty used OpenAI Codex and Python to compare two separate runs of the same AI model.
+Each run saw the page and enlargements without the project transcription or the other run's
+answers. Both can make the same error. [full_page.tsv](full_page.tsv) records their first
+choices in page order. Count lines and groups from 1, beginning at `224` after the Spanish
+opening. The two runs agree on 246 of 250 numbers. No decipherment is available to resolve
+the remaining doubts.
+
+| Line.group | Project | A | B | What to check on the enlarged page |
+|---|---|---|---|---|
+| 1.2 | 108 | 108 | 109 | The last loop has a narrow waist and no long tail. 100 is also possible. |
+| 3.5 | 100 | 108 | 100 | The final oval narrows at the crossing. |
+| 6.4 | 181? | 181 | 181 | Two bars obscure the middle digit. Compare 111 and 101. |
+| 11.14 | 75? | 45 | 45 | A short lower bar favors 4. The upper loop also allows 95. |
+| 14.6 | 45? | 46 | 46 | A faint rising arc favors 6. Compare the end of 146 at 13.1. |
+| 15.3 | 104? | 141 | 141 | Two high dots favor 141. Overwriting also allows 14, 101 or 144. |
+| 16.13 | 102 | 152 | 102 | Ink loss interrupts the middle loop. 112 and 172 remain possible. |
+| **17.11** | **13** | **43** | **43** | Compare the first digit with 17.7 on the same line. |
+| 18.3 | 104 | 124 | 104 | Both an oval and a foot survive. The repeated `59 129 104` depends on this digit. |
+| 19.2 | 120? | 120 | 120 | A long base favors 2, though the ink could cover a 0. |
+
+Other doubts where both runs kept the project number include 10.12 (17 or 77, a raised dot),
+13.1 (146 or 140, a faint arc), 13.14 (128 or 123, two apparent loops), 14.10 (101 or 191,
+no clear tail) and 19.10 (14, 141 or 74, an undotted first digit and a possible final stroke).
+
+Both passes agree on all 250 stroke labels using the [strokes.txt](strokes.txt) convention.
+There are 237 crossed groups (`x`), 12 uncrossed (`.`) and one uncertain (`?`). The apparent
+double bars at 6.4, 15.3 and 19.10 each count as one crossed group. At **20.5** the bars of
+the two fours in `44` meet. A separate crossing cannot be distinguished, so the earlier
+`.` becomes `?` in this comparison only.
+
+Of 74 definite crop readings, 73 agree and one becomes uncertain. The full page supplies
+176 more definite labels (163 positions outside the crops and 13 previously marked `?`),
+bringing the total to 249. All four `224` groups lack a crossing, as previously reported.
+Both numbers are crossed at **all six** occurrences of the previously identified `62 39`
+pair, starting at 2.5, 15.12, 16.7, 17.13, 18.5 and 18.13. The function of the strokes is open.
+
+Run `python3 targets/leopold1680/check_full_page.py` from the repository root to compare
+the [two passes](full_page.tsv) with both existing files. The [script](check_full_page.py)
+checks alignment and counts. It cannot decide which digit was written.
+
+[leopold-scan5]: https://bnedigital.bne.es/bd/es/viewer?id=29736cc9-91f0-4f84-b38e-93bb5f93f932&page=5
 
 ## Remaining gaps
 
-- The whole letter. Blocker: no-key-material (no key matched to this exchange; [three candidate sheets and places to seek copies](key_search.md)).
+- Unbarred word codes 36 (line 2.4), 44, 48, 72, 119, 139, 150, 154, 202: nine distinct expansions are conjecture from context or open (72 and 154 have no value). Blocker: no-key-material (no nomenclator sheet; [three candidate sheets and places to seek copies](key_search.md)).
+- The unbarred 224, four times: treated as silent; function unknown. Blocker: no-key-material.
+- Three cancellations (181? line 6.4, 104? line 15.3, 14 line 19.10), position 214 (13 or 43), and the open 83, 128, 120?: need the BNE image. Blocker: workable (open viewer page 5 and look at the five doubts and 214; the BNE Digital image route exists).
 
 ## Escalation
 
-The November leads below record the starting position. The [December checks](key_search.md) update the sibling, key, print and archive searches.
+The November leads record the starting position; the [December checks](key_search.md) and the key of 16 Dec 2026 update them.
 
-- Siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a
-  cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling.
-- Known keys: Reichskanzlei numeric ciphers (Grana 1664 and 1668, in Pribram and Landwehr's Leopold-Pötting edition)
-  and the Spanish court's general cipher of the 1680s are untested candidates; no table available online.
-- Print: Auer's chapter "Die Verwendung von Chiffren in der diplomatischen Korrespondenz des Kaiserhofes im 17. und
-  18. Jahrhundert" and the Spain chapter (Navarro Bonilla, Hernández-Castro) in the same volume (Kryptologie im
-  frühneuzeitlichen Europa), not seen.
-- Archives: OeStA Spanien and AHN Estado for a key or a clear copy of this letter; not searched.
-- Structure: a syllabic or nomenclator reading of the value blocks, and the meaning of the stroke, not tried.
-- Retry: a stronger solver cannot help a homophonic letter-level reading at 250 groups; a key is needed first.
+- [x] siblings: none known. RES/261/73 (lead 1600, not catalogue 1600) is a different item in the same BNE series: a cipher letter of Diego Hurtado de Mendoza to Cardinal Granvelle from Rome, a century earlier, so not a sibling; the candidate Vienna sheets R1673, R1687 and R1688 (DECODE) have not been compared with the proposed key. mikaelhammarlind-spec (issue #2686, 13 Dec 2026) applied R1688 (f. 29), the only one with a DECODE transcription, unchanged to the 250 groups: by his count it covers 62 groups and 15 of the 85 values (50, 62, 114, 123 and 224 absent) and gives isolated German word codes, so it is not this letter's key in direct use; the transcription is behind the DECODE login and was not rechecked here. The public DECODE records (read 18 Dec 2026) date all three sheets 1650-1699 with no author, and R1687 and R1688 each call themselves a copy of the other; his 1599-1609 / Archduke Leopold V dating is not on the public view. R1673 and R1687 stay untested.
+- [x] clear-pages: the clear opening and closing of the letter itself carry the only plaintext ("Guarde Dios ..." fixes 37 = G, 126 = AR and supports 44); no other page of RES/261/58 is a decipherment.
+- [x] known-keys: the 1664 Grana excerpt, the Spanish general codes Cg.51/52, the Dörffler and Charles XI keys and the Balbases margins were tested and fail (11-12 Dec 2026, key_search.md, check_candidates.py); the Reichskanzlei tables of 1668 are untested (no table online).
+- [x] print: Tomokiyo habsburg.htm, the DECODE ledgers and web searches found no decipherment (4 Nov 2026); Auer's chapter and the Spain chapter (Kryptologie im fruehneuzeitlichen Europa) were not seen.
+- [x] key-rebuild: a key for the letter, syllable and homophone series was proposed by prinz-ai with GPT-6.3 Astra (16 Dec 2026, issue #2501); what remains is the nomenclator series (nine codes) and the function of 224, for which a nomenclator sheet of the imperial court or a second letter in the same cipher (OeStA Spanien, AHN Estado) would be needed.
+- [ ] retry: the five transcription doubts, position 214 and the three cancellations are not retried on the BNE image.
+
+## 16 Dec 2026: the key of prinz-ai (issue #2501)
+
+`prinz-ai` (credit asked: "prinz and GPT-6.3 Astra"; OpenAI ChatGPT / Codex, Python, PyTorch, NumPy, a C++ search program) sent a
+working key and a reading of the whole letter. It uses this project's `transcription.txt`, stroke observations and notes, and says so.
+Files: `key.tsv` (75 numbers), `decode.py` (regenerates the interlinear), `reading.md` (Spanish and English).
+
+- **Key.** Syllable blocks CV: 59-63 = CI CU CE CO CA, 89-93 = MA MO MI ME MU, 100-104 = TA TI TU TE TO, 10-17 PE PA PU SI SA SE SU,
+  55-58 VA VE VI, 73 FE, 84-87 LI LA LO ..., plus letters 30 A, 36 E, 37 G, 39 N, 40 I, 42 P, 43 R, 45 Q, 50 S, 51 U, 52 Y, 53 A.
+  Several numbers share a value (30 and 53 A, 36 and 153 E, 64, 147, 148 DE, 123 and 128 RE, 145 and 146 QUE): homophones. A single
+  horizontal stroke normally marks a letter or syllable; an unbarred number is a separate entry (the unbarred 36 at line 2, group 4).
+- **Reproduced.** `decode.py` applied to `transcription.txt` reproduces the 20 interlinear rows of the issue exactly (PR review, an AI
+  agent, 16 Dec 2026). The text reads, for example, "Estimare mucho si ... encargara a su [embajador] en Venecia de dar parte al mio
+  que reside en la misma villa ..." and ends with "Guarde Dios a V. Magd. ... Buen tio y hermano ... Leopoldo": continuous
+  diplomatic Spanish (support: the statistical test, not fluency; a key fitted to shuffled text scores -2.10 against -1.91).
+- **Measured.** 236 of 250 groups carry a key value (94.4 percent, by our count from `key.tsv`); 85 distinct numbers. The 14 unkeyed
+  groups: 224 four times (treated as silent, function unclear; one falls inside INTENTO), the unbarred 36 at line 2, group 4 (decode.py override [36]), and 154, 181, 72, 202, 48, 119, 150, 139, 44
+  once each. Nine unbarred word codes: seven are expanded only from context and marked ? by the submitter (cuidado, Dios, embajador, materia,
+  noticia, orden, V. Magd.), 72 and 154 are left open. 44 = Dios is supported by the clear "Guarde Dios" that follows. Three groups
+  (181? line 6.4, 104? line 15.3, 14 line 19.10) are treated as cancelled because of apparent double strokes, to make the text fit; a
+  43 (R) is proposed for the 13 at line 17, group 11 (position 214). The submitter's own count: 230 of 250 groups with a proposed unit outside four
+  disputed positions (28, 162, 214, 233); 94 of 107 word slots with no word-code gap or disputed unit (88 percent). Not recounted by us.
+  By the README read bar (95 percent, no guesses) this is not yet "read"; by the open-avenues tier it is "read in part".
+- **How the key was reached.** The submitter chose "from plaintext beside the ciphertext" on the form: that is exact for 37 = G, 126 = AR
+  and 44 in the closing; most of the key came from the structure of the syllable blocks and Spanish language statistics. We record
+  "key recovered based on adjacent plaintext" (the form's choice, the conservative one); a stricter reading would be ciphertext-only
+  with a crib. Daniel Bourdeau decides.
+- **Doubts carried over.** The reading builds on our transcription with its five doubtful places (181?, 75?, 45?, 104?, 120?) and the
+  proposed change at position 214. None has been looked at again on the BNE image (viewer page 5, CC BY 4.0). The submitter's
+  "full-page reproduction" is a twimg URL: not used here; the BNE page is the source.
+- **Overtaken.** The December checks and `solve_homophonic.py` (a key is needed first) are not wrong, but the key is now proposed. The
+  stroke observations of `strokes.txt` cover lines 1-6, 20 and three groups of line 19 by hand; `full_page.tsv` (fauxnatty, PR #2407, 14 Dec 2026) adds
+  stroke labels for all 250 groups from two model runs that agree (237 crossed, 12 uncrossed, 1 uncertain), so the claim that unbarred numbers are separate
+  entries is checked by hand only for 36 (line 2, group 4, against the barred 36 elsewhere) and not yet against the 12 uncrossed groups of the full-page labels.
 
 ## Files
 
-`transcription.txt`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
-Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day.
+`transcription.txt`, `key.tsv`, `decode.py`, `reading.md`, `profile.json`, `WORKLOG.md`, `solve_homophonic.py`, `check_candidates.py` and `key_search.md` (11 Dec 2026, PR #1783), `img/` (images, git-ignored).
+Catalogue 1599 and the DECODE queue (skip: no record) were updated the same day. `validation.tsv` is the reading aligned with the key; `python docs/_validate.py leopold1680 --write` gave a pass on 16 Dec 2026 (-1.91 per letter against -3.29 for random keys, best fit on shuffled text -2.10). No replay.py yet.
 
 ## 11 Dec 2026 — the 1664 Grana excerpt, two Spanish general codes and the Vienna key collection
 
