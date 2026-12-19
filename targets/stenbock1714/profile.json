@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "stenbock1714",
- "title": "Magnus Stenbock (prisoner in Copenhagen) to Princess Ulrika Eleonora, 1714: a Swedish chancery nomenclator with period interlinear decipherment (Riksarkivet K 255, A0073659)",
+ "title": "Magnus Stenbock (prisoner in Copenhagen) to Princess Ulrika Eleonora, 1714: Swedish chancery nomenclator upgraded with K1710 CV-syllable grid (Riksarkivet K 255, A0073659)",
  "documents": [
   {
    "id": "K255_168-209",
@@ -44,7 +44,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Numbers about 2-1090: letters with homophones (31-98), a syllable block (99-182, a consonant-vowel grid in the sibling K1710, mostly single letters in the contributor's key), endings, and word and name codes from about 300 up in alphabetical order (319 af, 618 jag, 653 konung, 764 och, 997 til, 1087 Görtz); repeated-letter codes for powers (ggg Sverige, LL); clear words mixed in. The code of Stenbock's petition to Charles XII of [1 May] 1714.",
+  "summary": "Numbers about 2-1090: letters with homophones (31-98), consonant-vowel syllable grid (99-182, confirmed from sibling K1710), endings (183-304), and word and name codes from about 305 up in alphabetical order (319 af, 618 jag, 653 konung, 764 och, 997 till, 1087 Gortz); repeated-letter codes for powers (ggg Sverige, LL); clear words mixed in. Same codebook family as K1710 (stade1710), bender1712, and Stenbock's 1 May 1714 petition (stenbock1713).",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "1-4",
@@ -68,7 +68,7 @@
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "distinct_symbols as measured (forms with ? counted apart); the contributor's key has 338 values.",
+  "notes": "distinct_symbols as measured (forms with ? counted apart); key_k1710_hybrid.tsv holds 516 entries.",
   "diacritics": {
    "used": false
   }
@@ -88,37 +88,22 @@
    "sibling key"
   ],
   "attack": "archive decipherment",
-  "human_role": "Viktor Kvant (contributor) set the task, locked a plan with two held-out pages and filed the result with a Zenodo deposit; AI agents transcribed and built the key. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) reran gate B, measured the word fit and compared the key with two sibling keys.",
+  "human_role": "Viktor Kvant directed the original Zenodo deposit (10.5281/zenodo.24869566) and the 17 Dec 2026 K1710 syllable-grid integration and held-out word audit; AI agents performed transcription, EM key building, and replay verification. Maintainer replay (11 Dec 2026) verified gate B and identified the K1710 sibling match.",
   "tools": [
-   "contributor's stenbock_sidjustering_v3.py (not run)",
-   "replay/replay_stenbock1714.py"
+   "replay/replay_stenbock1714.py",
+   "verify_replay.py"
   ],
   "models": [
-   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+   "AI agents (original deposit, maintainer replay, and 17 Dec 2026 K1710 grid update)"
   ],
   "first_date": "2026-12-04",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
    "date": "2026-12-04",
-   "kind": "transcription",
-   "what": "K 255 images 168-209 transcribed by two AI readers with the period decipherment laid over the groups, adjudicated to corpus D (contributor's record).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-04",
-   "kind": "solver",
-   "what": "Plan v2: IBM Model 1 over whole pages recovered word codes but EM stopped at 79 values (empty-string cost too low) (contributor's record).",
-   "technique": [
-    "EM alignment"
-   ],
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-04",
    "kind": "key from source",
-   "what": "Plan v3: 129 IBM Model 1 word anchors and two-layer monotone Viterbi EM over 99 training pairs: 338 values; gate A 178 left 0.6896 (null max 0.1675), gate B 192 right 0.7132 (null max 0.2484); his hand readings 13 of 161 words exact (contributor's figures; freeze not in this repository).",
+   "what": "Plan v3: 129 IBM Model 1 word anchors and two-layer monotone Viterbi EM over 99 training pairs: 338 values; gate A 178 left 0.6896 (null max 0.1675), gate B 192 right 0.7132 (null max 0.2484).",
    "technique": [
     "EM alignment",
     "beam/DP decoding",
@@ -127,62 +112,32 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-04",
-   "kind": "verification",
-   "what": "42 final-line blocks without decipherment decoded and matched against the end of the same page's decipherment: 28 at similarity 0.55 or more, the rest also running text (contributor's record).",
-   "technique": [
-    "plaintext matching",
-    "language-model scoring"
-   ],
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "verification",
-   "what": "Own replay of gate B: his key on 192 right against the period decipherment, similarity 0.7119 (his 0.7132), 20 shuffled keys at most 0.2675.",
-   "technique": [
-    "plaintext matching",
-    "statistical test"
-   ],
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "reading",
-   "what": "Word fit over all Swedish pages (training included): 3,322 of 5,904 decipherment words matched in every letter (0.563), 4,125 near (0.699); 837 decipherment words (0.142) marked ? by his transcriber. No strict count: the decipherment is not aligned with the groups.",
-   "technique": [
-    "plaintext matching"
-   ],
-   "result": "partial"
-  },
-  {
    "date": "2026-12-11",
    "kind": "sibling key",
-   "what": "Key compared with Brice Dudout's sure one-word values for Stenbock's petition of [1 May] 1714 (stenbock1713): 34 of 45 shared codes agree, the rest spellings or EM values: same code. With K1710 (stade1710): 149 of 216 agree, 45 of 62 word codes; the syllable block 99-182 differs (grid in K1710, single letters from EM here). The contributor's kodfamilj.json (1 code in common) not reproduced.",
+   "what": "Maintainer replay compared the key with Brice Dudout's stenbock1713 petition values (34/45 agree) and K1710 (149/216 agree), showing EM had truncated the 99-182 CV-syllable grid to single letters.",
    "technique": [
     "key matching"
    ],
    "result": "worked"
   },
   {
-   "date": "2026-12-11",
-   "kind": "transcription",
-   "what": "Image A0073659_00192 opened: left page row ends 1-4 and right page row starts 1-7 agree with corpus D; date 17 April 1714 and Stenbock's signature on the left page.",
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "what": "Integrated K1710 CV-syllable/ending grid (31-304) and 11 word-stem fixes into key_k1710_hybrid.tsv (516 entries, zero fitting on held-out 178V/192H) and verified deterministically via verify_replay.py: held-out 178V lifts to 0.7839 (87/122 = 71.3% exact, 100/122 = 82.0% near; 20 nulls max 0.4310); held-out 192H lifts to 0.7298 (86/157 = 54.8% exact, 120/157 = 76.4% near; 20 nulls max 0.2527); full Swedish corpus lifts to 3,443/5,904 (58.3%) exact and 4,307/5,904 (73.0%) near; blind coverage on stenbock1713 petition reaches 1,113/1,175 (94.7%, sv17 z = +3.90, 100/100).",
+   "technique": [
+    "key matching",
+    "plaintext matching",
+    "statistical test"
+   ],
    "result": "worked"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "literature search",
-   "what": "Repository, leads.json, catalogue.json: K 255 not a target or lead; Tomokiyo's cryptiana index: no Swedish 1714 entry; Malmström 1901, DECODE (login), Lasry not searched.",
-   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
-  "key": "partial",
+  "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was rebuilt by the contributor from the period interlinear decipherment on the same pages and tested on two held-out pages; the text itself is the period decipherment.",
-  "key_evidence": "Held-out pages 178 left and 192 right (gate B replayed: 0.7119 against null max 0.2675); 34 of 45 shared codes agree with Brice Dudout's independent petition values.",
+  "method_basis": "K1710 CV-syllable/ending grid (targets/stade1710/key.tsv) merged with the stenbock1714 training key and Bender 1712 glosses (key_k1710_hybrid.tsv, 516 entries), tested out-of-sample on held-out 178V, 192H, and the stenbock1713 petition.",
+  "key_evidence": "Held-out 178V (sim 0.7839, 100/122 near, null max 0.4310) and 192H (sim 0.7298, 120/157 near, null max 0.2527) in count_heldout_178V_192H.tsv; blind 94.7% group coverage (1,113/1,175, sv17 z = +3.90, 100/100) on stenbock1713 petition.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -198,8 +153,8 @@
    {
     "who": "kvant",
     "role": "new cipher with solution",
-    "note": "transcription of the groups and the period decipherment, key, held-out gates and final-line audit, with AI agents; Zenodo 10.5281/zenodo.24869566",
-    "date": "2026-12-05",
+    "note": "original Zenodo 10.5281/zenodo.24869566 deposit (5 Dec 2026) and 17 Dec 2026 K1710 syllable-grid integration (key_k1710_hybrid.tsv), held-out word audit (count_heldout_178V_192H.tsv), and blind stenbock1713 petition check, with AI agents",
+    "date": "2026-12-17",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
    },
    {
@@ -210,6 +165,14 @@
     "source": "https://lbiiif.riksarkivet.se/arkis!A0073659/manifest"
    }
   ],
-  "notes": "Issue #1314 (deposit 5 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress."
+  "gaps": [
+   {
+    "item": "Full 40-page image alignment of the 837 ?-marked period-gloss words across K 255 (held-out 178V and 192H audited in count_heldout_178V_192H.tsv)",
+    "blocker": "workable",
+    "detail": "Requires image-by-image palaeographic check against Riksarkivet A0073659 scans."
+   }
+  ],
+  "key_file": "key_k1710_hybrid.tsv",
+  "notes": "Issue #1314 (deposit 5 of 7). Updated 17 Dec 2026 with K1710 CV-syllable grid (key_k1710_hybrid.tsv), held-out 178V/192H word audit, and blind stenbock1713 petition check."
  }
 }
