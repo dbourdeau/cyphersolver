@@ -33,7 +33,7 @@ By the grace of God, 1 September 1902. O divine God.
 [Saturday, 27 September 1902] 11:15 [a.m.].
 Section 10 [Fulham Cemetery]. Wednesday [1 October 1902], 3 o'clock, by the grace of God.
 O by the grace of God, have mercy upon dear good Jessie in Your eternal peace.
-O by the grace of God, forgive me, help me; help us, holy [Lord], our dear children, O by the grace of God.
+O by the grace of God, forgive me, help me; help us, help our dear children, O by the grace of God.
 O save me from all my debts; for my good Jessie, O thanks, thanks, thanks.
 Forgive me, oh forgive all, help us.
 O forgive me, forgive me.

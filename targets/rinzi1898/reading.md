@@ -33,7 +33,7 @@ O divino Iddio tanto buono, o salvatemi, o grazie, grazie, grazie. O liberatemi 
 {Saturday 11:15 AM}.
 Section {10}, Wednesday, {3} o'clock, {Deo Gratia}.
 O {Deo Gratia}, have mercy upon dear good {Jessie} in your eternal peace.
-O {Deo Gratia}, forgive me, help me; help us, holy, our dear children, o {Deo Gratia}.
+O {Deo Gratia}, forgive me, help me; help us, help our dear children, o {Deo Gratia}.
 O salvatemi da tutti o miei debiti; per mia buona {Jessie}, o grazie, grazie, grazie.
 Forgive me, oh forgive all, help us.
 O perdonatemi, perdonatemi.

@@ -117,7 +117,7 @@
       "technique": [
         "key matching"
       ],
-      "what": "Read Italian and English passages across all 8 leaves: Rinzi's 1836 birth in Milan ('Nato a Milano l'anno 1836'), Victoria reign subtraction ('1836 - 1901 / 65'), dated entries from May 1898, 1 April 1899 (Pasqua), Thursday-Friday 3-4 October 1901, 1 September 1902, and 19 July 1904, and the full unread English confession and Italian elegies on Jessie Rinzi's Page 127 memorial ('have mercy upon dear good Jessie in your eternal peace; forgive me, help me; help us, holy, our dear children... Mori pura come un angelo di Dio').",
+      "what": "Read Italian and English passages across all 8 leaves: Rinzi's 1836 birth in Milan ('Nato a Milano l'anno 1836'), Victoria reign subtraction ('1836 - 1901 / 65'), dated entries from May 1898, 1 April 1899 (Pasqua), Thursday-Friday 3-4 October 1901, 1 September 1902, and 19 July 1904, and the full unread English confession and Italian elegies on Jessie Rinzi's Page 127 memorial ('have mercy upon dear good Jessie in your eternal peace; forgive me, help me; help us, help our dear children... Mori pura come un angelo di Dio').",
       "result": "worked"
     },
     {
@@ -144,7 +144,7 @@
     "fraction_read": 1.0,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "301/301 newly transcribed cipher words (1,249/1,249 glyph units) across the 8 selected online passages read as coherent Italian and English sentences (docs/_replay.py --check 100.0% unit match); ~162 unphotographed leaves of the ~175-page bound manuscript in Urbana-Champaign and ~6px/line compressed micro-script zones on full-page web JPEGs remain outside online scan resolution/access.",
+    "fraction_read_source": "301/301 newly transcribed cipher words (1,249/1,249 glyph units) — 1.0 is the read share of the selected calligraphic/macro passages transcribed across the 8 online leaves (docs/_replay.py --check 100.0% unit match); the dense 1.2 mm background micro-script on those 8 compressed web JPEGs (~6 px/line) is recorded under the illegible blocker, and ~162 unphotographed leaves of the ~175-page bound manuscript in Urbana-Champaign are recorded under needs-physical-access.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -163,7 +163,21 @@
         "role": "key or decipherment used",
         "date": "2019",
         "source": "https://ep.liu.se/ecp/158/011/ecp19158011.pdf",
-        "note": "Tony Gaffney (Cipherbrain, 10 Oct 2017) and Gaffney & Schmeh (HistoCrypt 2019, ECP 158:011): published 26-letter substitution key (numerals 5, 6, 7 corrected here; Tony Gaffney can be added to contributors.json on merge)."
+        "note": "Co-author with Tony Gaffney of HistoCrypt 2019 (ECP 158:011); Tony Gaffney recovered the 26-letter key (Cipherbrain, 10 Oct 2017) and should be credited under his own id once added to contributors.json on merge."
+      },
+      {
+        "who": "norbert_cb",
+        "role": "prior solution",
+        "date": "2017-10",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
+        "note": "Norbert Biermann (Cipherbrain Oct 2017 comments #4, #6, #10, #12), alongside Paolo Bonavoglia (not yet in contributors.json), refined the 7-line reading of img_21 re-checked in PRIOR_ART.md."
+      },
+      {
+        "who": "bosbach",
+        "role": "prior solution",
+        "date": "2017-10",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
+        "note": "Thomas Bosbach (Cipherbrain Oct 2017 comment #18) identified EXTRACTS on line 7 of img_21, re-checked in PRIOR_ART.md."
       }
     ],
     "validation": {
@@ -189,7 +203,7 @@
     "texts": [
       {
         "doc": "ms0668-online-selection",
-        "label": "Ernest Rinzi journal, newly read passages across 8 online leaves (1898-1904)",
+        "label": "Ernest Rinzi journal, selected newly read calligraphic/macro passages across 8 online leaves (1898-1904)",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
@@ -197,13 +211,7 @@
         "language": "it",
         "state": "read in part",
         "read_share": 1.0,
-        "reading_review": {
-          "grade": "A",
-          "by": "Gemini (automated sign-by-sign image verification + docs/_replay.py --check)",
-          "date": "2026-12-18",
-          "note": "Checked every glyph token across all 26 lines against 3x-5x contrast-enhanced crops of UIUC RBML scans; 1,249/1,249 units reproduce mechanically with 0 unmarked edits, and every encrypted weekday/date matches historical calendar arithmetic (1 April 1899 Holy Saturday/Pasqua, Thursday 3 Oct 1901, Friday 4 Oct 1901, Wednesday 1 Oct 1902, 1901-1836=65)."
-        },
-        "summary": "Dated devotional, autobiographical, and memorial entries (1898-1904) in Italian and English: Rinzi records his birth in Milan in 1836, Queen Victoria's death (1836-1901 = 65), prayers for eyesight ('buona vista'), work, vigour, and deliverance from debts on May 1898, Easter 1899, 3-4 Oct 1901, 1 Sept 1902, and 19 July 1904, and an anguished bilingual memorial on p. 127 for his wife Jessie Rinzi (died Saturday 27 Sept 1902 at 11:15 a.m., buried Fulham Cemetery Section 10 on Wednesday 1 Oct 1902 at 3 o'clock)."
+        "summary": "Selected readable passages (301/301 words = 1.0 of the transcribed selection; dense background micro-script on the 8 web JPEGs is under the illegible blocker) across 8 leaves (1898-1904) in Italian and English: Rinzi's 1836 birth in Milan, Queen Victoria's death (1836-1901 = 65), prayers for eyesight ('buona vista'), work, vigour, and deliverance from debts on May 1898, Easter 1899, 3-4 Oct 1901, 1 Sept 1902, and 19 July 1904, and an anguished bilingual memorial on p. 127 for his wife Jessie Rinzi (died Saturday 27 Sept 1902 at 11:15 a.m., buried Fulham Cemetery Section 10 on Wednesday 1 Oct 1902 at 3 o'clock)."
       }
     ],
     "key_file": "key.tsv"
