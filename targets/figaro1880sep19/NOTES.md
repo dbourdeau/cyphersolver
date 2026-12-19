@@ -6,6 +6,12 @@ Mechanically verifies Reinhard's (aureleindicia) published reading against the G
 
 [French reading](reading.md) · [English translation](translation.md) · [Key table](key.tsv) · [Prior art](PRIOR_ART.md)
 
+## Remaining gaps
+- **Telegraphic Petite Correspondance abbreviations** (`blocker: too-short`): 1880 classified notices omit silent endings to save newspaper character charges; every supplied expansion is bracketed.
+
+## Transcription doubts
+- `5571`: Visually verified character-by-character against Didier Müller's facsimile crop 18800919-LC15.jpg (27 cipher signs).
+
 ## Escalation
 - [x] siblings: checked neighbouring archival records and related Cyphersolver targets (`PRIOR_ART.md`).
 - [x] clear-pages: checked all clear headers, marginalia, and contemporary print/glosses on the scans.
