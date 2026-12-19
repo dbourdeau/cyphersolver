@@ -64,7 +64,7 @@
     "inputs": [
       "images"
     ],
-    "attack": "ciphertext-only",
+    "attack": "sibling key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel Batch-3 cryptanalysis; AI agent transcribed primary CAW-WBH scans, identified SALAMBO two-digit indicator-prefix key reuse across dispatches, aligned irregular Polish reception groups and breaks, and verified with 100-shuffle C++ SA refit and 5,000-permutation lexicon controls.",
     "models": [
       "Gemini"
@@ -120,7 +120,7 @@
     "fraction_read": 0.228916,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "19 of 83 lexical cipher words stand letter-for-letter in the received stream under the strict zero-repair rule; Morse repairs and reception breaks are marked in brackets.",
+    "fraction_read_source": "19/83 exact cipher words (22.9%), 350/831 exact units (42.1%), with 183 silent and 214 unread cells due to heavy radio-intercept garbling.",
     "verification": [
       "key confirms",
       "statistical test",

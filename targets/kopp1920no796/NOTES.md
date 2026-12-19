@@ -19,8 +19,8 @@ Matched via SALAMBO indicator prefix 05 (05903 -> 903 cells, 25 columns, shared 
 Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920no796 --check`, `python3 docs/_check_profile.py kopp1920no796`, and `python3 targets/kopp1920no796/control.py` from the repository root.
 
 ## Escalation
-- [x] siblings: checked sibling 1920 Soviet radio intercepts in `targets/kopp1920*` and `targets/bronski1920*` (each dispatch uses its own daily transposition key).
-- [x] clear-pages: checked original Polish/British archive scan headers, callsigns, and group counts.
+- [x] siblings: checked sibling 1920 Soviet radio intercepts merged on `main` (`targets/kopp1920*`, `targets/bronski1920no179`) (each dispatch uses its own daily transposition key).
+- [x] clear-pages: checked original Polish CAW-WBH archive scan headers, callsigns, and group counts.
 - [x] known-keys: tested known 1920 SALAMBO/NINA/MORZE key lengths and column patterns; recovered this dispatch's transposition key from ciphertext-only.
 - [x] print: checked published diplomatic records and prior-art references (`PRIOR_ART.md`).
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and statistical/SA refit controls (`control.py`).
