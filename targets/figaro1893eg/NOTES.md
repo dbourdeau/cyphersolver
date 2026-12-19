@@ -1,5 +1,7 @@
 # Le Figaro, E. G.
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The two final cipher groups begin 29.19, VO. The earlier Un ami constrains the verb. The proposed values for 25 through 29 run in order from R to V. This very short passage cannot independently establish the table.
 
 1 notice, 3 of 3 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

@@ -1,5 +1,7 @@
 # Le Figaro, L. C. 15
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
 
 2 notices, 10 of 13 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
