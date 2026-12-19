@@ -1,0 +1,3 @@
+# Avenant 1 au PROTOCOLE-GERMIGNY (2026-12-19, avant toute mesure ; le clair imprimé n'a été lu que pour repérer le début de la lettre, ligne 64118 de l'OCR IA)
+- Texte clair de comparaison = les 6000 premiers caractères normalisés de la lettre du 11/2/1580 telle qu'imprimée par Charrière III (OCR Internet Archive ngociationsdel03charuoft, lignes 64118 et suivantes, notes de bas de page non retirées). Raison : le texte de 50 000 caractères rend les 201 mesures trop lentes ; le chiffré mesuré est le début de la lettre. Même fenêtre pour la clé et pour les 200 témoins.
+- Réserve déclarée : l'OCR est très bruité (« iivoit coinmaiidé ») : même une lecture parfaite n'atteindrait pas 1,0 ; on ne corrige pas l'OCR.
