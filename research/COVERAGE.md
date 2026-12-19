@@ -504,5 +504,6 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **PARES:** 403 to curl and an IP-wide 429 earlier on 18 Dec; it opened in Chrome over a Spanish VPN. 16 held PARES leads vetted (`vetting_2026-12-18_pares_chrome`), 2 promoted (7043, 2705). Leads 2703, 2704, 2709, 2710, 1941 have no images on PARES (need AHNOB scans).
 - **Bot walls in Chrome** (`vetting_2026-12-18_chrome_blocked`): Alvin's Anubis clears by itself; Archives Portal Europe shows a Cloudflare checkbox (not clicked); Gotha DHB proof-of-work stays on "Verifying"; the ASF Florence MAP host timed out in curl and in Chrome on 18 Dec.
 - **WBH files never swept:** I.301.8.642 part 1 holds clear translations of decrypts and I.301.8.647 part 1 cipher-office correspondence (12-page samples each): no intercepts. 644 and 649 not sampled.
-- **Promoted on 18-19 Dec:** 7043, 2705, 7054, 7045, 11291-11294, 11296-11299.
+- **Promoted on 18-19 Dec (17):** 7043, 2705, 7054, 7045, 11291-11294, 11296-11299, 7053, 11311-11313, 11336 (R8086, split out of lead 11319).
+- **Held:** 3998 (Nolcken "Tolkade chifferbrev" not compared; split by key), Pisa R1924 (lead 11315; Bollettino storico pisano edition unopened), 3948 (Rigsarkivet hosts timed out), 2507 (414 Arcinsys images paged, no cipher seen).
 - **Still never swept:** Dubrovnik and ARSI (no item-level catalogue or images online; nothing new found).

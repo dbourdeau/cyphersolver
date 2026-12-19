@@ -44419,7 +44419,7 @@
    "access_note": "Images free on Arcinsys Hessen (microfilm scans, double pages).",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "HStAD D 4 Nr. 185/3 is online (414 images, 3500 px, reachable 18 Dec 2026) but the partly ciphered Sparr letter (about 1640) is not located and the Arcinsys text gives no folio; full-size paging not done. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "All 414 images of HStAD D 4 Nr. 185/3 downloaded and paged 19 Dec 2026 at 450 px per frame (double pages) with about 25 frames enlarged: every letter seen is plain German, French or Latin, no cipher page found. The unit is a mixed bundle (letters 1626-1661, accounts, printed sheets), the Arcinsys text gives no folio, and a short cipher passage inside a clear letter is not visible at that scale: full-size reading of the 1639-1655 letters is still needed. (research/vetting_2026-12-18_wave3/vetting_D.json)"
   },
   {
    "id": 2517,
@@ -61734,7 +61734,7 @@
    "prior_art": "Contributor: no entry for units 262319 or 261420 in catalogue.json (1 Dec 2026). Project: known.py on both unit numbers, no hits; 261420 appears only in a paging script of the 11 Nov TKUA sweep. DECODE, Tomokiyo and Lasry not searched.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Series-level lead over two units (262319, 261420; about 940 images): earlier paging (5 Dec, 1 image in 12) saw interlinear glosses at 4761 px and no unglossed despatch; not re-paged in full here, so glossed versus unglossed despatches are not listed. (research/vetting_2026-12-18_online_leads/vetting.json)"
+   "vetting_note": "Rigsarkivet hosts (api.rigsarkivet.dk, arkivalieronline.rigsarkivet.dk) did not answer from this machine on 19 Dec 2026 (curl, TCP connect timeout over IPv4 and IPv6, DNS resolves), so units 262319 and 261420 could not be paged; retry from another network or via Chrome. (research/vetting_2026-12-18_wave3/vetting_D.json)"
   },
   {
    "id": 3949,
@@ -75545,7 +75545,7 @@
    "shelfmark": "British Library, Add MS 61574 ff. 11-190 (approx.)",
    "folio_note": "36 DECODE records, 1-9 images each, viewed R8053, 8065, 8071, 8076, 8080, 8084, 8086, 8087.",
    "cls": "C",
-   "status": "Mostly glossed: on R8053, 8065, 8071, 8076 and 8084 the numbers are interlined with the contemporary French plaintext (copies made at the Foreign Ministry, partly deciphered, blanks where the clerk lacked the value). R8086 (du Bourg, Vienna 2 Feb 1718, \"part Cypher\") shows pages of bare numbers. Several keys (one per correspondent) are in play, so no open row is claimed.",
+   "status": "Mostly glossed: on R8053, 8065, 8071, 8076 and 8084 the numbers are interlined with the contemporary French plaintext (copies made at the Foreign Ministry, partly deciphered, blanks where the clerk lacked the value). R8086 (du Bourg, Vienna 2 Feb 1718, \"part Cypher\") shows pages of bare numbers. Several keys (one per correspondent) are in play, so no open row is claimed. R8086 (du Bourg, Vienna, 2 Feb 1718, bare) split out as its own lead on 18 Dec 2026 (vetting_2026-12-18_wave3).",
    "why": "Anglo-French diplomacy in the Northern War, 1717-18.",
    "importance": 2,
    "solvability": 2,
@@ -75738,7 +75738,6 @@
     8083,
     8084,
     8085,
-    8086,
     8087,
     8088
    ],
