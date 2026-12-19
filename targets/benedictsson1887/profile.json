@@ -1,0 +1,224 @@
+{
+ "schema_version": 1,
+ "target": "benedictsson1887",
+ "title": "Victoria Benedictsson’s enciphered Danish newspaper notices, August 1887",
+ "documents": [
+  {
+   "id": "two-notices",
+   "read": "read in part",
+   "shelfmark": "Family site photograph Chiffer_01.jpg, upper and lower blocks. Manuscript call number unknown.",
+   "date": "23 August 1887 (upper headline); August 1887 (lower headline)",
+   "year": 1887,
+   "country": "Sweden",
+   "language": "Danish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Lower notice: the same item is printed in Fredericia Dagblad, 22 August 1887, p. 2 (seen in Mediestream on 15 December 2026); it is not Benedictsson's exact source. Upper notice: the Politiken issue named in the heading was not seen; Skive Avis of 22 August announces the wedding in other words.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 493,
+    "unit": "symbols",
+    "measured": false,
+    "file": "signs.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Sol high, 12 December 2026. Family site photograph https://www.victoriabenedictsson.se/VB_chiffer/Chiffer_01.jpg",
+    "image_quality": "fair",
+    "notes": "Two independent image readings of twelve lines; the word after BURGTHEATERET was retranscribed on 15 December 2026 (ten signs corrected to eight). The two headings and the number 27 are in clear. One initial is unread."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Geometric letter substitution with alternate signs for D, K and T and two blind signs.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 33,
+  "diacritics": {
+   "used": true,
+   "note": "Dot placement distinguishes variants of crossed signs."
+  },
+  "homophones": {
+   "used": true,
+   "per_letter": {
+    "D": 2,
+    "K": 2,
+    "T": 2
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true,
+   "count": 2
+  },
+  "key_order": "not applicable",
+  "word_division": "kept",
+  "doubled_letters": "written twice"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "where": "The notices circulated in print. A prior published decipherment of this handwritten page has not been established.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Andrew Beling directed the research. AI agents read the images, compared the texts and applied the published key.",
+  "models": [
+   "Sol high",
+   "Claude"
+  ],
+  "first_date": "2026-12-12",
+  "last_date": "2026-12-15"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "transcription",
+   "what": "Transcribed all twelve cipher lines from the online photograph and marked doubtful sign shapes on reinspection.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Replayed the geometric key against both notices. After independent image review four gaps closed and two earlier readings became uncertain.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "what": "Checked the wedding details against Dansk Biografisk Leksikon and Wessely’s identity and the disputed rumour against the contemporary Hamburg press. Exact Danish clear texts remain unverified.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "transcription",
+   "what": "Write-up session retranscribed the word after BURGTHEATERET from an enlarged copy of the family-site photograph: eight signs, not ten.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "literature search",
+   "what": "Searched Mediestream newspapers of 1887. The lower item is printed in Fredericia Dagblad of 22 August, with the words for in vain, wife, divorce and killed; the wedding is announced in other words in Skive Avis. No Politiken page was seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-15",
+   "verdict": "not applicable",
+   "notes": "known letter-value alphabet applied; no key was recovered by the project"
+  },
+  "class": "read in part",
+  "key": "not applicable",
+  "method": "read with known key",
+  "first_break": false,
+  "method_basis": "Applied Benedictsson’s letter-to-sign key published with the cipher photograph on the family site.",
+  "key_evidence": "https://www.victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0.9479166666666666,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "91 of 96 cipher word groups equal the key output (replay.tsv). Five count as holes: the pastor's initial, unread, and four words with letters supplied in brackets (L04.2, L04.7, L05.4, L06.10). The clear number 27 is excluded.",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Victoria Benedictsson’s key, published with the cipher sample on the family site.",
+    "source": "https://www.victoriabenedictsson.se/VB_chiffer/Nyckel_01_400px.jpg",
+    "published": true
+   },
+   {
+    "who": "sbenedictsson",
+    "role": "pointer",
+    "note": "Published the photograph Chiffer_01.jpg and the modern presentation of the key on the Victoria Benedictsson family site.",
+    "source": "https://www.victoriabenedictsson.se/",
+    "published": true
+   },
+   {
+    "who": "ajbeling",
+    "role": "transcription",
+    "note": "Transcribed the signs on the two news items and recorded doubtful readings. With AI agents.",
+    "date": "2026-12-12",
+    "source": "NOTES.md"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "Applied the family’s published key to the two manuscript notices and compared their readings with contemporary accounts. With AI agents.",
+    "date": "2026-12-12",
+    "source": "NOTES.md"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "U03.3",
+    "blocker": "illegible",
+    "detail": "The pastor's initial, N. or F., is not decided by the photograph, and no print naming the pastor was found."
+   },
+   {
+    "item": "L04.2",
+    "blocker": "illegible",
+    "detail": "The sixth sign of FORGÄ?ES is not decided by the photograph; the parallel print has Forgjæves."
+   },
+   {
+    "item": "L04.7",
+    "blocker": "illegible",
+    "detail": "Two faded signs in HU??RU; the parallel print has Hustru."
+   },
+   {
+    "item": "L05.4",
+    "blocker": "illegible",
+    "detail": "D or S in SKIL?MISSE; the parallel print has Skilsmisse."
+   },
+   {
+    "item": "L06.10",
+    "blocker": "illegible",
+    "detail": "The edge clips the last sign of DRÄBT?; the parallel print has dræbte."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "two-notices",
+    "transcription": "signs.tsv",
+    "decryption": "machine-reading.tsv",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "state": "read in part",
+    "language": "da",
+    "summary": "Two enciphered news items report Peter Nansen's wedding to the actress Louise Brock and a rumour, disputed in the German press, that the Vienna actress Josephine Wessely had killed herself.",
+    "cipher_words": 96,
+    "holes": 5,
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (write-up review)",
+     "date": "2026-12-15",
+     "note": "Read as sentences: two coherent Danish notices with one unread initial and four words carrying bracketed letters; the lower one agrees with the item printed in Fredericia Dagblad apart from spelling and omitted clauses."
+    },
+    "read_share": 0.9479166666666666,
+    "note": "Upper 21 of 22, lower 70 of 74. Five holes: the pastor's initial and four words with bracketed letters, for which the parallel print in Fredericia Dagblad of 22 August 1887 suggests the word."
+   }
+  ],
+  "provenance": "mixed",
+  "key_file": "key-read.tsv"
+ }
+}

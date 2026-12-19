@@ -21,7 +21,7 @@
    },
    "length": {
     "tokens": 471,
-    "distinct": 183,
+    "distinct": 182,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -40,7 +40,7 @@
   ],
   "summary": "Numerical code of about 570 values (1-568): single letters with homophones plus syllables and a few short words; read as one continuous stream, line breaks are layout. Clear French lines sit between the figure lines, and the clear text of the last 22 figure lines is written out of sync.",
   "symbol_kind": "digits",
-  "distinct_symbols": 183,
+  "distinct_symbols": 182,
   "diacritics": {
    "used": false
   },
@@ -146,7 +146,8 @@
   },
   {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): linked transcription.txt (471 groups with the interlinear French) and reading.txt (the continuous-stream reading with Tomokiyo's table, open groups marked).", "result": "worked"},
   {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 1 of 1 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
-  {"date": "2026-12-11", "kind": "verification", "what": "Print collation by mikaelhammarlind-spec (issue #1840): L'Intermediaire des chercheurs et curieux 50 (1904), col. 835-836, 471 groups as here. Two corrections adopted: P1.R14 g1 189 -> 489 (et; gloss 'necessaire et inevitable'; fills an open group) and P2.R11 g2 1 -> 4 (e, 'eclaircissements'). Rerun of tomokiyo_decode.py: 457 of 471 groups in the table (97.0%), 11 open types (14 tokens); words of texts/R10198_reading.md 0.945 (v2_score explicit holes), still under 95%. The print was not seen in this review; the two changes are confirmed by the table and the gloss. His row-level alignment tests find no alignment, as expected from the out-of-step writing.", "result": "worked"}
+  {"date": "2026-12-11", "kind": "verification", "what": "Print collation by mikaelhammarlind-spec (issue #1840): L'Intermediaire des chercheurs et curieux 50 (1904), col. 835-836, 471 groups as here. Two corrections adopted: P1.R14 g1 189 -> 489 (et; gloss 'necessaire et inevitable'; fills an open group) and P2.R11 g2 1 -> 4 (e, 'eclaircissements'). Rerun of tomokiyo_decode.py: 457 of 471 groups in the table (97.0%), 11 open types (14 tokens); words of texts/R10198_reading.md 0.945 (v2_score explicit holes), still under 95%. The print was not seen in this review; the two changes are confirmed by the table and the gloss. His row-level alignment tests find no alignment, as expected from the out-of-step writing.", "result": "worked"},
+  {"date": "2026-12-18", "kind": "verification", "what": "Recount by mikaelhammarlind-spec (issue #2684), checked on transcription.txt and tomokiyo_decode.py: 471 groups, 182 types (183 before the 189 -> 489 fix); 559 occurs twice, so the [559] mark in 'Le pouvoir qu'on vous envoie' (stream 209 505 116 128 35) was wrong and is removed; words of texts/R10198_reading.md 0.949 (v2_score explicit holes), still under 95%. Minimal pair 209 385 559 116 128 35 / 209 505 116 128 35 makes 559 a probable null (hypothesis). Table: 173 codes, 171 in the stream, 25 and 495 absent. His 189 = et was already the 489 correction of issue #1840.", "result": "worked"}
  ],
  "outcome": {
   "class": "read in part",
@@ -162,7 +163,7 @@
   "fraction_read_source": "tomokiyo_decode.py: 457 of 471 code-group tokens have a value in Tomokiyo's table and read as sense (after the two corrections from the 1904 print, issue #1840); reading.txt",
   "codes_open": {
    "open": 11,
-   "total": 183,
+   "total": 182,
    "tokens_open": 14
   },
   "first_break": false,
@@ -175,7 +176,7 @@
    {
     "item": "groups 23, 65, 94, 133, 147, 179, 229, 534, 539, 559, 565 (14 tokens)",
     "blocker": "no-key-material",
-    "detail": "Not in Tomokiyo's table; 94 (ce), 539 (l'esper) and 565 (oit) are clear from the context, the others are plausible readings only (559 may be a null)."
+    "detail": "Not in Tomokiyo's table; 94 (ce), 539 (l'esper) and 565 (oit) are clear from the context, the others are plausible readings only. 559 is probably a null: the phrase qu'on vous envoie occurs with it (209 385 559 116 128 35) and without it (209 505 116 128 35) (issue #2684)."
    }
   ],
   "notes": "Earlier attempt (21 Sept 2026) closed as 'not decoded' after four per-line alignment models; Issue #28 corrected it. Tomokiyo's table is itself a reconstruction from this letter, so the reading is checked against the sheet's own decipherment, not independent of it.",
@@ -184,10 +185,11 @@
     {"who": "pillon", "role": "key or decipherment used", "note": "alignment behind Tomokiyo's 1710 table"},
     {"who": "contemporary", "role": "key or decipherment used", "note": "secretary's interlinear and out-of-sync clear text on the sheet"},
     {"who": "yuanyi", "role": "pointer", "note": "issue #28: Tomokiyo's 1710 table and the continuous-stream reading", "date": "2026-10-09", "source": "https://github.com/dbourdeau/cyphersolver/issues/28"},
-    {"who": "hammarlind", "role": "transcription", "note": "issue #1840: collated the transcription with the 1904 print (L'Intermediaire 50, col. 835-836); two corrections adopted", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1840"}
+    {"who": "hammarlind", "role": "transcription", "note": "issue #1840: collated the transcription with the 1904 print (L'Intermediaire 50, col. 835-836); two corrections adopted", "date": "2026-12-11", "source": "https://github.com/dbourdeau/cyphersolver/issues/1840"},
+    {"who": "hammarlind", "role": "verification", "note": "issue #2684: recount of the stream; a wrong [559] mark removed from the reading; 559 minimal pair (null hypothesis); table codes 25 and 495 not in the letter", "date": "2026-12-18", "source": "https://github.com/dbourdeau/cyphersolver/issues/2684"}
   ],
   "texts": [
-   {"doc": "R10198", "label": "R10198, Marly 4 June 1710", "transcription": "transcription.txt", "decryption": "reading.txt", "summary": "Nicolas Desmarets, Controller General of Finances, writes from Marly on 4 June 1710 to an unnamed \"Monsieur\": the King wants peace, a safe peace, but means to protect \"l'honneur du gouvernement\"; further demands must not reach \"demembrements entiers\"; the powers sent are wide enough, and the relaxation \"peut produire la paix\".", "reading": "texts/R10198_reading.md", "translation": "texts/R10198_en.md", "language": "fr", "read_share": 0.945, "state": "read in part", "note": "24 Oct 2026: 93.8% of the words of texts/R10198_reading.md read as sense (v2_score explicit holes); 94.5% after the two corrections from the 1904 print (11 Dec 2026, issue #1840); coherent sentences but under the 95% read bar, so read in part."}
+   {"doc": "R10198", "label": "R10198, Marly 4 June 1710", "transcription": "transcription.txt", "decryption": "reading.txt", "summary": "Nicolas Desmarets, Controller General of Finances, writes from Marly on 4 June 1710 to an unnamed \"Monsieur\": the King wants peace, a safe peace, but means to protect \"l'honneur du gouvernement\"; further demands must not reach \"demembrements entiers\"; the powers sent are wide enough, and the relaxation \"peut produire la paix\".", "reading": "texts/R10198_reading.md", "translation": "texts/R10198_en.md", "language": "fr", "read_share": 0.949, "state": "read in part", "note": "24 Oct 2026: 93.8% of the words of texts/R10198_reading.md read as sense (v2_score explicit holes); 94.5% after the two corrections from the 1904 print (11 Dec 2026, issue #1840); 94.9% after a wrong [559] mark was removed (18 Dec 2026, issue #2684); coherent sentences but under the 95% read bar, so read in part."}
   ]
  }
 }

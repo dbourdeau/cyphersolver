@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "vanhalen1840",
- "title": "Juan Van Halen to the acting commander of the Division auxiliar del Norte, Igualada, 6 May 1840 (catalogue 2423, AHN DIVERSOS-COLECCIONES,195,N.14): numbered homophonic alphabets, key proposed from the ciphertext; the pre-registered held-out test failed (key partial); read in part, 27 of 30 cipher words",
+ "title": "Juan Van Halen to the acting commander of the Division auxiliar del Norte, Igualada, 6 May 1840 (catalogue 2423, AHN DIVERSOS-COLECCIONES,195,N.14): numbered homophonic alphabets, key proposed from the ciphertext; the pre-registered held-out test failed (key partial); read in part, 28 of 30 cipher words",
  "documents": [
   {
    "id": "ahn-diversos-195-n14",
@@ -130,6 +130,15 @@
    "result": "partial"
   },
   {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Brice Dudout (issue #2505): on a blind shape-matching sheet of 18 Nov 2026 (selection rule hashed beforehand, two control signs both answered correctly) S2 no. 5 was answered as 3, not 13; a second, non-blind look at an enlarged crop agrees (a 3 with a flat head, like the 3 of S1). transcription.txt S2 no. 5 = 3, decryption custodiar; custodiar moves from probable to certain. S8 no. 4 read 8 (18) again, never 9, so {dichosa} stays probable; ve[n]ir stays restored (a single point, no 2). Read counts: before 27/30 = 0.900 certain; after 28/30 = 0.933. Key unchanged; not a measurement (S2 is in the training runs). Checked at review against reading.md, transcription.txt and decryption.txt; the image was not re-opened (PARES answered HTTP 403 to scripts on 17 Dec 2026).",
+   "result": "partial"
+  },
+  {
    "date": "2026-11-12",
    "kind": "verification",
    "technique": [
@@ -154,9 +163,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.9,
+  "fraction_read": 0.9333,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md, cipher words: 27 of 30 read with no correction = 90.0% (README read bar: the 2 probable words, one number read otherwise each, count as guessed and the 1 restored word, ve[n]ir, as supplied). Contributor's count with the probable words: 29/30 = 96.7%. Recounted at integration, 12 Nov 2026.",
+  "fraction_read_source": "reading.md, cipher words: 28 of 30 read with no correction = 93.3% (README read bar: the 1 probable word, {dichosa}, one number read otherwise, counts as guessed and the 1 restored word, ve[n]ir, as supplied). Contributor's count with the probable word: 29/30 = 96.7%. Recounted at integration, 12 Nov 2026 (27/30); custodiar moved to certain on 16 Dec 2026 (issue #2505, S2 no. 5 = 3 on Brice Dudout's blind sheet of 18 Nov 2026).",
   "verification": [
    "historical consistency"
   ],
@@ -219,13 +228,13 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.9,
+    "read_share": 0.9333,
     "summary": "1,503 [reales?] are to be at the paymaster's disposal at Tarragona between 10 and 12 May; as a sufficient force must come to Montblanc to guard the funds, Van Halen asks the brigadier to meet him there on the 11th, unless the march of the Barcelona convoy by Cervera brings them into contact on the road before. The forces of Llarch (Carlist bands, by the contributor's notes) have been given fifteen days' leave and Llarch and Marcó roam the Priorat; the letter ends 'on that confounded road', after clear words that are uncertain on the images.",
     "reading_review": {
      "grade": "A",
      "by": "integration reader for the project, after the contributor's AI agents",
      "date": "2026-11-12",
-     "note": "reading.md read as Spanish sentences against decryption.txt, the plain context (frozen/clair.txt) and translation.md: both cipher passages construe with the clear around them and the translation follows. Three marked holes in 30 words: {custodiar} and {dichosa} each need one number read otherwise, ve[n]ir one number supplied. No human has read the reading; not checked on the images (PARES HTTP 429)."
+     "note": "reading.md read as Spanish sentences against decryption.txt, the plain context (frozen/clair.txt) and translation.md: both cipher passages construe with the clear around them and the translation follows. Three marked holes in 30 words: {custodiar} and {dichosa} each need one number read otherwise, ve[n]ir one number supplied. No human has read the reading; not checked on the images (PARES HTTP 429). Update 16 Dec 2026: {custodiar} read directly after the blind sheet of 18 Nov 2026 (S2 no. 5 = 3); two holes remain."
     }
    }
   ],

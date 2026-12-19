@@ -85,8 +85,8 @@ use our work. No sign-by-sign comparison of the two keys is recorded.
 look-alike sets and compares the readings (`reading_<REC>.md`, built from the `read:` lines of the last pass). Before marking,
 some words the readers counted as read differed from the key output without a mark: look-alike values beyond the declared
 sets and signs read as nulls in place (D1, Q alone, "2 o", the cup u, a star typed X). `work/mark_replay.py` marked each as a
-conjecture `<reading: key output>` and each sign left out between words as `[·]`. Now: 2,702 of 4,607 words exact, 74.7 % with
-the declared sets, 231 marked, 933 unread, none unmarked ("reproduces").
+conjecture `<reading: key output>` and each sign left out between words as `[·]`. Now: 2,704 of 4,608 words exact, 74.8 % with
+the declared sets, 231 marked, 932 unread, none unmarked ("reproduces").
 
 ## Read share
 Letters inside read words, counted over the `read:` lines of the last pass (`work/assemble.py`, `counts.json`), less the
@@ -96,14 +96,14 @@ letters ([ ]) apart; clear text and nulls not counted.
 - R5502: 1165 of 2074 letters (56.2%) read under the key; 451 in conjectures, 458 unread (pass 3; the readers counted 1385 as read)
 - R5503: 1294 of 1556 letters (83.2%) read under the key; 138 in conjectures, 124 unread (pass 3; the readers counted 1355 as read)
 - R5504: 2724 of 4504 letters (60.5%) read under the key; 831 in conjectures, 949 unread (pass 3; the readers counted 3088 as read)
-- R5505: 2525 of 3398 letters (74.3%) read under the key; 483 in conjectures, 390 unread (pass 3; the readers counted 2708 as read)
+- R5505: 2525 of 3398 letters (74.3%) read under the key; 489 in conjectures, 384 unread (pass 3; the readers counted 2708 as read; p. 2 l. 1 token 32 read 6 in place of S on 18 Dec 2026, issue #2687 by Jakub Frąckiewicz, checked on the image: "da mi [Iacomo?] da Cesena", a conjecture)
 - R5506: 1072 of 1813 letters (59.1%) read under the key; 408 in conjectures, 333 unread (pass 3; the readers counted 1249 as read)
 - R5514: 1111 of 1791 letters (62.0%) read under the key; 241 in conjectures, 439 unread (pass 3; the readers counted 1200 as read)
 - R5515: 933 of 1643 letters (56.8%) read under the key; 342 in conjectures, 368 unread (pass 3; the readers counted 1069 as read)
 - R5517: 1007 of 1536 letters (65.6%) read under the key; 247 in conjectures, 282 unread (pass 3; the readers counted 1100 as read)
 - R5518: 358 of 525 letters (68.2%) read under the key; 72 in conjectures, 95 unread (pass 3; the readers counted 400 as read)
 
-All nine letters: 12,189 of 18,840 letters (64.7%) read under the key; 3,213 in conjectures, 3,438 unread;
+All nine letters: 12,189 of 18,840 letters (64.7%) read under the key; 3,219 in conjectures, 3,432 unread;
 read and conjectured together 81.8%. The readers' own count before the replay was 13,554 (71.9%).
 Below the 95% read bar: read in part. Statistical validation (`docs/_validate.py`, `validation.tsv`, the key's own values,
 it-cinquecento): pass (-2.459 per letter against -4.401 for random keys and -2.963 at best for a key annealed onto shuffled

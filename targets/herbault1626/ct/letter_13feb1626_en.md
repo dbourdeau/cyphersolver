@@ -21,7 +21,7 @@ obliged him yesterday to keep to his bed; what I have been able to do since his 
 principal points of your despatches. Private matters have been put off, which prevents me from satisfying the
 memorandum of Monsieur the Cardinal Bevilacqua in favour of the Sieur Horatio Giraldi, for that gentleman of the
 house of Anguillara. He obtained some time ago the letters of naturalisation he desired, through the mediation of
-Monsieur the Cardinal de La Valette. As for the proposal made to you by the Sieur **[cipher: de Santriny ⟨?⟩]** in the
+Monsieur the Cardinal de La Valette. As for the proposal made to you by the Sieur **[cipher: de Santiny]** in the
 name of that so-called count of **[cipher: Montembelans ⟨?⟩]**, I shall have [word] from you and shall reply by
 another particular letter before the ordinary post leaves.
 
@@ -47,7 +47,7 @@ no longer be borne. I admit that the affections of our neighbours who profess th
 greatly altered]**.
 
 You will have seen what I wrote to you before of the **[cipher: conduct of the English towards us, and how a part of
-the Dutch ships had withdrawn]**. You will now know that **[cipher: the admiral Soubise ⟨?⟩ has followed, seven or eight
+the Dutch ships had withdrawn]**. You will now know that **[cipher: the admiral Soutin has followed, seven or eight
 days since, with the rest of his fleet; the route of the first [ships] by order of the States, and without leave of
 His Majesty or of Monsieur the Admiral, and at the juncture of the conclusion of the peace]**. I even doubt, if the war
 had continued, whether the English and the others **[cipher: …]**.
@@ -62,8 +62,8 @@ know well how to take the resolution fitting to the good of his affairs]**.
 I recognise the trouble that you and I suffer from the delay of our ordinary posts, the last bearer of your despatch
 of the 26th of last month having arrived only two days ago. It is also considered that, if we changed the old route
 and took that of the Grisons, other delays and inconveniences would be found there, besides the expense. That is why
-**[cipher: so that]** we must continue this same route until **[cipher: (the) affairs are further declared]**, and we
-shall be **[cipher: … rather by extraordinary couriers … (when the) affairs require it]**.
+we must continue this same route until **[cipher: such time as the affairs are further declared]**, and we
+**[cipher: are to be served rather by extraordinary couriers if the affairs require it]**.
 
 I kiss your hands humbly, and beg you to believe me always,
 

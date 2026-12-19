@@ -14,8 +14,8 @@ to take the four thousand riksdaler which His Majesty was most graciously please
 in this place.
 
 Which (sums), though they do not suffice for what I shall have to lay out, yet I am well content and will not spare my
-[...] to devote still to His Majesty's service, provided that I need not see myself so unfairly excluded from His Royal
-Grace, of which all His other ministers [...] have to boast.
+[...] to devote still to His Majesty's service, provided that I need not see myself so unhappy as to be shut out of His Royal
+Grace, of which all His other subjects have to boast.
 
 It is true, I have as yet no [?cause] to complain [...] after [?the agreement], only now after the aforesaid; yet I have
 [...]

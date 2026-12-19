@@ -15,7 +15,25 @@ R = C / 'r29_2026-12-09'
 DOCS = {'5665': ('00007L', '00006R', '00006R_margin'), '5666': ('00349R',), '5704': ('00361R',)}
 LABEL = {'5665': 'Malmö, 15 Aug 1677 (R0003390 00007L, 00006R and its margin)',
          '5666': 'Malmö, 8 June 1678 (R0003390 00349R; the doublet 00351R carries the same groups)',
-         '5704': 'Malmö, 22 June 1678 (R0003390 00361R, doublet)'}
+         '5704': 'Malmö, 22 June 1678 (R0003390 00361R, doublet, and 00362L, its second page: 00362L transcribed for '
+                 'issue #2518 by Brice Dudout\'s AI agents and read again from the image here, 17 Dec 2026)'}
+# 00362L (folio 109, signed and dated Malmö 22 June 1678): the five-line number passage of the letter's second page, which
+# Kvant's files do not cover (issue #2518). Groups as transcribed for #2518 and re-read from the full-size image here.
+EXTRA_LINES = {'5704': [
+    ('00362L L01', '[PLAIN: ... at] 28 62 33 98 64'),
+    ('00362L L02', '35 97 67 71 31 42 34 66 101 63 27 105 76 36 114 103 37 51 30'),
+    ('00362L L03', '85 49 110 48 45 100 65 99 170 37 80 126 89 123 58 54 60 29 115'),
+    ('00362L L04', '131 75 27 71 31 104 36 85 45 73 113 54 46 80 81 206 51 [PLAIN: och hålla-]'),
+    ('00362L L05', '[PLAIN: db (unread)] 118 87 48 98 27 36 42 94 125 108 45 101 110 54'),
+]}
+# its words, in Kvant's notation ({+x} = a letter the key does not give); 206 is a null of the key
+EXTRA_WORDS = {'5704': [
+    ('de', '28 62'), ('til', '33 98 64'), ('äfventyrs', '35 97 67 71 31 42 34 66 101'), ('hafwa', '63 27 105 76 36'),
+    ('fådt', '114 103 37 51'), ('kunskap', '30 85 49 110 48 45 100'), ('om', '65 99'), ('Eders Kongl. Maj:t', '170'),
+    ('desein', '37 80 126 89 123 58'), ('at', '54 60'), ('giöra', '29 115 131 75 27'), ('en', '71 31'),
+    ('cavalcade', '104 36 85 45 73 113 54 46 80'), ('h{+i}t', '81 206 51'), ('sökia', '118 87 48 98 27'),
+    ('at', '36 42'), ('uppassa', '94 125 108 45 101 110 54'),
+]}
 
 
 def key():
@@ -54,7 +72,7 @@ def lines(doc):
             if doc == '5704' and p[1] == '00361R' and p[2] == '8':
                 body = body.replace('123 78 78 45', '123 78 [STRUCK: 78] 45')   # second 78 struck through by the writer
             out.append((f'{p[1]} L{int(p[2]):02d}', body))
-    return out
+    return out + EXTRA_LINES.get(doc, [])
 
 
 TOK = re.compile(r'(\[[A-Z]+:[^\]]*\])')
@@ -100,7 +118,7 @@ def main():
         # reading: walk the transcription, emit each reading word once its groups are used up, clear text as ⟨⟩
         rf = R / f'reading_{doc}.tsv'
         rows = [l.rstrip('\n').split('\t') for l in open(rf, encoding='utf8')][1:]
-        words = [(r[3], r[4].split()) for r in rows]
+        words = [(r[3], r[4].split()) for r in rows] + [(w, g.split()) for w, g in EXTRA_WORDS.get(doc, [])]
         wi, used, out = 0, 0, []
         for lab, body in L:
             for kind, t in tokens(body):

@@ -42,7 +42,7 @@ e desegni [·] «n» heri me ne [a] mandome ser Andrea Gualengo suo <oratore: or
 inclusa per l ultima <parte: pirte>
 {quando} poditi intendere con me v«BYG»«c»oleva ligare [ae] e «m»
 «od» obligare onde per la <mia: mii> <risposta: riosposta> vederiti como me [so] {tutte le mie gente d'arme}
-«X8» che governata e [gra] mandato da <mia: miia> [comnda] Cesena «od» suo famio [n] «2 o» «olo» con <letere: latere> de <credenzia: credenzica> <me: mEe> [efpo-]
+«X8» che governata e [gra] mandato da <mi Iacomo da: miiacomoda> Cesena «od» suo famio [n] «2 o» «olo» con <letere: latere> de <credenzia: credenzica> <me: mEe> [efpo-]
 [-stan] tre cose la prima <che: SB=che> de ogni mio honore e bene [·] «c» «u» «Eb» sempre e <voria: voeria> contento e <similiter: similater> de [lmole]
 el contrario [l] che l voglia a lasare la casone de la mia partita {non haveria mai creduto che la ... mente de la mia Sig.ria fosse possuto}
 «m» «c» da «dd» de a questo l ho <ringraciato: rigraciata> e avisato de la <casone: casona>

@@ -105,6 +105,12 @@
    "kind": "literature search",
    "what": "Compared Fachard VI, doc. 269, with Simonetta in Lettere (2022), II, pp. 834–836, 848. Simonetta identifies Giovanni da Poppi as the writer of the 17 August letter and proposes that I/3 is the letter he sent three days earlier.",
    "result": "worked"
+  },
+  {
+   "kind": "verification",
+   "date": "2026-12-16",
+   "what": "Issue #2520 (KubaFracek, with OpenAI Codex): partial image check of 131 groups on BNCF Carte Machiavelli I/3 (last two cipher lines of 1r, opening of 1v, signature), made with the printed text known, not blind, no person checked it. The eight signature signs give Luppius tuus, with the L-sign distinct from the P-sign; Fachard par. 19 poterlo / poter più stays open (two image methods disagree); raw 1v ending -bbono against printed -bbeno (provisional). Not checked here against the images.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -153,6 +159,14 @@
     "note": "Pointed to Simonetta's attribution of I/3 to ser Giovanni di Salvatore da Poppi (Lettere 2022, II no. 203 n. 1) and to the 2022 readings of the Buonaccorsi letters (PR #842, with AI agents; not checked by a person).",
     "date": "2026-11-20",
     "source": "PR #842",
+    "published": true
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "Partial image check of 131 groups of I/3 with OpenAI Codex, print known, no person checked: signature signs give Luppius tuus (L distinct from P); par. 19 poterlo / poter più left open; no key value changed.",
+    "date": "2026-12-16",
+    "source": "issue #2520",
     "published": true
    }
   ],

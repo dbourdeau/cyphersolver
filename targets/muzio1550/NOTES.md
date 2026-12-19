@@ -14,7 +14,7 @@ Catalogue entry 1564 lists five letters of Gonzaga clients to Ferrante Gonzaga. 
 | Date | Rome, 11 Jan 1550 | Rome, 12 Jan 1550 |
 | Record | https://lodovico.medialibrary.it/media/schedadl.aspx?id=3b88f5b4-35eb-4f51-a153-84c520bb5df3 | record 9af96fa2-e4c2-4980-9e60-067568443db3 |
 | IIIF manifest | https://edl-jarvis.cultura.gov.it/meta/iiif/3b88f5b4-35eb-4f51-a153-84c520bb5df3/manifest | https://edl-jarvis.cultura.gov.it/meta/iiif/9af96fa2-e4c2-4980-9e60-067568443db3/manifest |
-| Cipher | one block of 25 lines, 860 units, all the news of the letter | two passages inside clear text: 9 lines on c. 5r, 3 lines on c. 5v; 339 units |
+| Cipher | one block of 25 lines, 860 units, all the news of the letter | two passages inside clear text: 9 lines on c. 5r, 3 lines on c. 5v; 340 units (339 before the second look of 15 Dec 2026) |
 | Clear | heading and four closing lines | most of the letter |
 | Decipherment on the sheet | none | an early hand: letters over one cipher line (c. 5r) and a marginal decipherment (c. 5v) |
 | Other pages | c. 3v and c. 4r blank; c. 4v address and docket | c. 6r blank; c. 6v address and docket |
@@ -47,7 +47,7 @@ So the method is "key recovered based on adjacent plaintext": the first values c
 - **Shuffled keys** (11 Nov, on version 1 of the transcription; not repeated on version 2): Italian quadgram score of the key-only decryption of c. 3r -3.922 per character; 5,000 shuffled keys, best -6.295, none as good. Lines 21-25 with a key voted from lines 1-20 only: -3.866 against a best of -5.965, none as good (the reader of lines 21-25 knew the key). The c. 5r passage with the c. 3r key: -4.012 against -5.951, none as good.
 - **Blind second transcription** (`transcription_c3r_blind.txt`, `transcription_c3r_blind_NOTES.md`, `blind_agreement.txt`): another session, with no key and no reading, agrees with version 1 on 851 of 861 units (98.84%).
 - **Image check of 12 Nov** (`corrections_c3r.tsv`): the 10 units where the two transcriptions differ, viewed at full resolution in 1,024 px tiles and 3x crops. The blind reader was right on 9, the first reader on 1.
-- **Sister letter**: the key reads both passages (327 of 339 units by the key; `counts_c5.txt`), and the c. 5v decryption matches the early marginal decipherment word for word except for a "gli" the margin adds.
+- **Sister letter**: the key reads both passages (328 of 340 units by the key; `counts_c5.txt`; 327 of 339 before the second look of 15 Dec 2026), and the c. 5v decryption matches the early marginal decipherment word for word except for a "gli" the margin adds.
 - **Outside audit** (11 Nov, reported by the contributor, files not here): a decoder re-implemented with non-Anthropic models from the transcription and key of version 1 gave the same text. The maintainer's own decoder did the same on issue 405.
 
 ## Corrections of 12 Nov 2026 (answer to the check on issue #405)
@@ -74,6 +74,15 @@ Verification of the pull request files, before the write-up (full report in the 
 - **Catalogue.** Entry 1564 held five letters. The Muzio pair (cc. 3-4 and 5-6) is read here and the Rossi pair in `rossi1537`, a different cipher; entry 1564 now holds the Gosellini letter of 1555 only, and its vetting note about "shorter blocks on c. 4r" was wrong (c. 4r is blank).
 - **Not repeated.** The shuffled-key controls on version 2 of the transcription were not run by the contributor; `docs/_validate.py` (`validation.tsv`, c. 3r, 849 read tokens) gives the statistical test: pass (reading -1.882 per letter, random keys -4.679, key annealed onto shuffled ciphertext at best -3.187).
 - **Order of events.** That the key was frozen before the c. 5v test and before the blind transcription rests on the contributor's record (one commit, his timestamps and manifests); the token imprint and the stamped files agree with that record.
+
+## Second look at the sister letter c. 5r (issue 2369, 15 Dec 2026)
+
+Craig Vander Galien (issue #2369, 14 Dec 2026; Gemini and OpenAI Codex as tools under his direction, all model work internal; he reports reviewing the check) compared C1-C9 of c. 5r (the passage that gave the first key values) with `transcription_c5.txt`; c. 5v was not checked. He proposes two changes and no key value:
+
+- **C9, after `FF`**: a cross (r) stands between the FF sign and y, so the line reads `n FF + y g n P O`, *raffredato*, with no restored r. Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crop of C9 on the Estense IIIF image of c. 5r) : confirmed, the dotted bar, a separate cross, then y. Applied: `transcription_c5.txt` now has the cross, and `decryption_c5.txt`, `units_c5.tsv` and `counts_c5.txt` were regenerated with `scripts/decrypt.py c5` (340 units, not 339; 328 of 340 read by the key, 96.47%; the margin-confirmed count 332 of 340, 97.65%). The reading's `raff[r]edato` is now `raffredato` (`reading_c5.md`, `editorial.md`).
+- **C5, near the right end**: the divider stands after the first I of `g I / H # I 4 n`, not between the second I and 4 (a fine diagonal runs up from the tail of that I; none between the second I and 4). Our crop of C5 agrees. Applied in `transcription_c5.txt`; dividers are not units, so no letter and no count changes.
+
+The key, the reading of c. 3r and its counts are untouched. The site page quotes the sister letter as 339 units and shows the old C9 decryption line; it is owed a re-read.
 
 ## Prior art
 

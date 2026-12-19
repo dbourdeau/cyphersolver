@@ -92,11 +92,11 @@
     "source": "No decipherment on these leaves. The key comes from R0003390_00028R (21 Sept 1677) and R0003390_00354L (9 June 1678), chancery decipherments written over the numbers of other Sperling dispatches in the same volume."
    },
    "length": {
-    "tokens": 135,
-    "distinct": 77,
+    "tokens": 209,
+    "distinct": "unknown",
     "unit": "code groups",
     "measured": false,
-    "file": "contributor_kvant/sys2a_sperling_1677_78.md"
+    "file": "contributor_kvant/sys2a_sperling_1677_78.md (135 groups on 00361R) and build_texts.py EXTRA_LINES (74 groups on 00362L, issue #2518)"
    },
    "transcription": {
     "by": "llm from images",
@@ -291,6 +291,15 @@
     "plaintext matching"
    ],
    "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Issue #2518 (Brice Dudout, with Claude agents): 00362L, the second page (folio 109, signed, Malmö 22 June 1678) of the 5704 letter, five lines, 74 groups; Kvant's System 2A key applied unchanged gives 'de til äfventyrs hafwa fådt kunskap om Eders Kongl. Maj:t desein at giöra en cavalcade h·t ... sökia at uppassa'; his 3-gram score -3.028 against best of 200 permuted keys -3.422 (reported, not re-run). Re-read here from the full-size image: 74 groups, decode identical (the group after 63 on L02 read 27, as the sense and line 4's 27 want). 17 words, 16 sure, h[i]t a hole. 5704 44 of 48, folder 247 of 261 (0.946).",
+   "technique": [
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -339,7 +348,7 @@
    "contemporary decipherment"
   ],
   "provenance": "contributed",
-  "fraction_read": 0.947,
+  "fraction_read": 0.946,
   "credits": [
    {
     "who": "kvant",
@@ -354,6 +363,13 @@
     "note": "the Swedish chancery's interlinear decipherments of other Sperling dispatches in the same volume",
     "date": "1677-1679",
     "source": "https://lbiiif.riksarkivet.se/arkis!R0003390/manifest"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "found the second page of the 22 June 1678 letter (00362L, 74 groups) and decoded it with Kvant's key unchanged (issue #2518, with AI agents)",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2518"
    }
   ],
   "gaps": [
@@ -375,7 +391,7 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 195 of 205 (round 37: 195 glossed Landskrona on 00316R), 5666 8 of 8, 5704 28 of 31; every [?word] and every word with a supplied letter a hole",
+  "fraction_read_source": "reading_5665.txt, reading_5666.txt, reading_5704.txt, cipher words outside ⟨⟩, code 170 (Eders Kongl. Maj:t) counted as one word: 5665 195 of 205 (round 37: 195 glossed Landskrona on 00316R), 5666 8 of 8, 5704 44 of 48 (00361R 28 of 31, 00362L 16 of 17, issue #2518); every [?word] and every word with a supplied letter a hole",
   "codes_open": {
    "open": 1,
    "total": 6,
@@ -436,7 +452,7 @@
     "language": "sv",
     "state": "read in part",
     "clear_markup": "⟨⟩",
-    "read_share": 0.903,
+    "read_share": 0.917,
     "summary": "That the King is said to have broken camp with his army and to be on the way to Malmö, and that intelligence runs uncertain because enemy parties roam the roads.",
     "reading_review": {
      "grade": "A",
@@ -448,6 +464,6 @@
     }
    }
   ],
-  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar."
+  "notes": "Issue #1567 and PR #1610 by Viktor Kvant (Precatio). Round 31 (9 Dec 2026): all three transcriptions compared with the images, the key applied to the glossed leaves, every hole enlarged; written up as read in part (5666 read; 5665 and 5704 under the bar on writer's figures). Round 37 (10 Dec 2026): the volume paged; code 195 glossed Landskrona on 00316R, so 5665 reaches 195 of 205 (95.1%); 231 of 244 in all, 5704 still under the bar. Issue #2518 (17 Dec 2026): the letter's second page 00362L (74 groups, 17 words, 16 sure) added from Brice Dudout's report and re-read here: 5704 44 of 48, 247 of 261 in all."
  }
 }

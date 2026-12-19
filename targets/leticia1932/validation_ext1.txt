@@ -1,0 +1,13 @@
+Validation E1 (18 Dec 2026): the 1931 Sección I key (key_garv114_f44.tsv, unchanged) applied to two pieces never decoded, each measured once, without a contemporary clear.
+
+Protocol (verification/PROTOCOLE-EXTENSION.md + PROTOCOLE-EXTENSION-ADDENDUM-0.md; list of hashes PROTOCOLE-EXTENSION-ADDENDUM-0.sha256, RFC 3161 token DigiCert, "Granted", 17 Dec 2026 23:38:28 GMT, .tsq/.tsr in verification/): written and hashed before any transcription of the two pieces.
+Order: the addendum, the script and the key were hashed; the two pieces were then transcribed twice (two passes, same agent, second pass made without reopening the first); groups identical in both passes and without an unreadable letter were kept; the others became "?" (listed in ACCORD_*.md); then decoded; then measured once each.
+Alphabet of the day: the clear heading of each piece (Miercoles D for f. 7r, Sabado D for f. 11r), no other day tried.
+Measure: whole text of each piece (all kept groups, concatenated), mean log-likelihood per 4-letter window of a Witten-Bell letter model trained on 4.76 M letters of 1880-1926 Spanish prose unrelated to the target (corpus sha256 c2c3b3ec...a8ba), against 2,000 permuted tables of the same day alphabet (vowels among vowels, consonants among consonants), seed 20261218. Criterion fixed in advance: observed >= best witness + 0.30.
+
+f. 7r  (Miercoles D, 60 groups, 388 letters): observed -2.068; best of 2,000 witnesses -4.083 (mean -5.774); 0 witnesses at or above; threshold -3.783: PASS.
+f. 11r (Sabado D, 26 groups, 225 letters):    observed -3.219; best of 2,000 witnesses -4.117 (mean -6.130); 0 witnesses at or above; threshold -3.817: PASS.
+(One run each, not repeated.)
+
+What this shows: transcription plus key give continuous Spanish, far above permuted tables of the same structure. What it does not show: the word-by-word reading, the choice of the probable words, nor the groups left out. The key is a contemporary key sheet, so this checks the transcription and its application, not a recovered key. No contemporary clear text was compared. Deviations: second pass by the same agent (no second reader); no held-out portion (short text, lighter rule); the agreed-transcription files and the script were hashed after the first run of the decoding step, whose text was read only afterwards (verification/GEL-TRANSCRIPTIONS.sha256); the first ~20 groups of each piece had been transcribed by eye in an earlier triage, undecoded.
+Reproduce: python3 -I scripts/outils_1931.py compare|decode|mesure 7r|11r (paths inside the script point to the key and the corpus).

@@ -1,0 +1,5 @@
+# Outside material: R5464 read with the f. 75r key, by Jakub Frąckiewicz (issue #2581)
+
+Files in this folder are copied unchanged from https://github.com/KubaFracek/historical-cipher-decipherment-lab (Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory), which is licensed under the MIT License, Copyright (c) 2026 Jakub Frąckiewicz. This notice is kept with the copies, as the licence asks. The sign list and the key table are the contributor's own readings of DECODE images (the letter, and the key sheet Biblioteca Statale di Cremona, ms. Albertoni 97, f. 75r, DECODE R2853 image P87), made by one AI-assisted reader (Anthropic Claude) who knew the earlier partial text of R5464; no blind second transcription exists. No DECODE image is in this folder. Received and added 17 Dec 2026 by an intake agent for the maintainers.
+
+Source commit 478012f9d4fb7de094dd58d994f89d2656f8d230: experiments/exp35_sforza_r5464/ (edition.txt, key.tsv, run.py, signs_r5464.txt) and docs/sforza_r5464.md. `run.py` imports the decoder of his experiment exp27, which is not copied; `../../r5464_f75r_decode.py` is a self-contained decoder that gives the same 83 rows.

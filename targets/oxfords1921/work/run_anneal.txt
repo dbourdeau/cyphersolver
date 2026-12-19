@@ -1,0 +1,11 @@
+O1+O2last -5.226 WXZUVLCYHABDEONIKMFGRSTPQ restarts at top 1 | REFTODAYSIRISHPAPERSSTOPREPORTREFHLSINKILENFAULEAREAYAOARELIFTLYTOBACKUPDEVALERA / DOYOHMETLEAVEFROMOWNERSTOMANOEUVREOVERFIELDS
+O1+O2first -5.458 VMXGDAHLKUNBWEOYIZCFQRSTP restarts at top 1 | REDROWHATHBSTFRAPERSSTODREDORTREFUITMEGHINEDAMINASANAHBAREHIDRIKTOWAXPAKWEVAINSA / BANCIDIFNOUNDROINGNNSSTOYOVENDESNOHOCTHECASW
+O1 -4.918 PXRTODZCVWLFGEUIYMNBSQAHK restarts at top 1 | ONIREVESOACORDSARTHPROLEONELISONOTRAUMBAINRUNTINFSMISEENONMOIRVATLIEPIKEUTHMINSF
+Traceback (most recent call last):
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/run_pf.py", line 40, in <module>
+    print(k, '%.3f' % s, sq, 'restarts at top', n, '|', ' / '.join(pf.decrypt(sq, c) for c in M[k]), flush=True)
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/run_pf.py", line 40, in <genexpr>
+    print(k, '%.3f' % s, sq, 'restarts at top', n, '|', ' / '.join(pf.decrypt(sq, c) for c in M[k]), flush=True)
+  File "/Users/sharedprojects/Documents/Shared Projects/Historical Ciphers/output/irish_ciphers_2026-12-14/military1921/pf.py", line 20, in decrypt
+    (ra, ca), (rb, cb) = pos[a], pos[b]
+KeyError: 'J'

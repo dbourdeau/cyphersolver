@@ -324,3 +324,9 @@ Failures and limits of this pass:
 ## Dudout corrections, 29 Oct 2026
 - DECODE R5625 is a letter wholly in clear (Barberini to Ceva, Rome 27 Dec 1632), not a ciphertext, so the entry's count of 62 ciphered despatches is wrong. Of seven records sampled (R5625, R5626, R5630, R5640, R5655, R5670, R5686), five of the six ciphers carry a contemporary decipherment in the same record; only R5640 (Rome, Apr 1633) has none. Lasry's key (cipher.py, unchanged) decodes R5630 f. 175 at 0.84 character agreement with the 1633 interlinear. R5670 and R5686 are from Madrid, in a different system. These cipher/decipherment pairs could fill many of the 95 open nomenclator elements.
 (Brice Dudout, research/dudout_2026-10-29/; his findings, not re-checked here.)
+
+## Code 445: two readings (issue #1650, recorded 17 Dec 2026)
+- **"tanto" (1632).** R75 f. 82r, the 1632 decipherment of this letter, at `e<445> sotopo`. Jason Alan Merchant (@jasonm-ai) opened the leaf on DECODE (R75, image D1145) and reported on 13 Dec 2026 that the clerk wrote "alla quale è **tanto** sottoposto", with 304 = revolutione in the same sentence, so the alignment is secure. This is the value in `targets/francia346/key-and-key-free-read/key.tsv` (row 445, from `R75_reading.md`).
+- **"così" (1633).** Three 1633 interlinear decipherments write *così* over 445, as he reports them: R5655 f. 324r ("il maneggio di così sant'opera"), R5646 f. 269r ("col sussidio così grosso") and R5633 f. 189r ("se così giudicassero"). *Così* also fits the code's place in the alphabetical run, between 444 come and 448 esser; *tanto* does not.
+- **His reading:** 445 = *così*, and the 1632 decipherer paraphrased. Not settled here: neither leaf was seen in this session (DECODE login). Both readings are in the key notes (`key.tsv` row 445). The R75 reading keeps *tanto*, the clerk's word on the leaf; nothing in this folder's counts changes.
+

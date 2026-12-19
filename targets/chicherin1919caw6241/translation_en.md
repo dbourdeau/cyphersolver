@@ -2,9 +2,13 @@
 
 > Radio 228 · 18/12 · The most urgent. Copenhagen, representative Russian Soviet Government Litvinoff. Number eighty two stop. Renewed yours 529 and [5292 / 5992?] all your radios to last […] stop replying your 432 and refer in your previous radios stop · 41675
 
-## Opening · unread, isolated fragments
+## Opening · earlier isolated fragments, no connected reading
 
-[English] […] [stop] [exchange] […] [desirable?] […] [month?] stop […] stop […] stop […] stop […]
+[English] […] [stop] [exchange] […] [desirable?] […] [month?] stop […] stop […] stop […] [stop] […]
+
+## Opening · radio fragment (cells 566–675)
+
+[Radio station] […] […] […] […] […] [metres], [damped], [call signs] MSK […] [will be able] only […] […]
 
 > psc nrs nil qsl kk · 41675 · prodolženie pervoe · 41675
 

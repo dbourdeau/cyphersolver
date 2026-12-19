@@ -181,6 +181,12 @@ villa1914 gives 27 Jul.
 The three best controls under S, segmented, are word salad ("senor ente don ore tras P tras mi tu seal pro era ...").
 **Neither statistic rules the card in or out.**
 
+## Image check (issue 2345, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checked all 5 pencil lines (61 two-digit groups) and the ink line at the foot against `key.tsv`. Reproduced here from the files in this folder: the five lines of `transcription_CMXV.35.3492.2-3.txt` equal his table group for group (61 groups), and `key.tsv` gives his 97 letters line by line. He keeps `Sir{va}se` at the L3/L4 break as the notes have it, favours *Avila* for the ink line below the signature and leaves *Es/Ez* open; those are his shape readings, not compared with the scan here. The scan was not opened in this check. No key or reading change.
+
+His "human review" is his own check with AI tools, not a second independent reader.
+
 ## Remaining gaps
 
 - sírvase (63 45 46 61) - blocker: too-short; group 46 (ra) stands where va is wanted; the card has no va (the writer would need 31 b + 11 a); it occurs once, and no other telegram in this card is known.
