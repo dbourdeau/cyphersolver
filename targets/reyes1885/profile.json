@@ -151,7 +151,7 @@
       "date": "2026-12-18",
       "kind": "reading",
       "technique": ["plaintext matching", "manual reconstruction"],
-      "what": "Reconstructed key_1885.tsv and key_cervantes_2digit.tsv from parallel translations; decoded DLI.2.283.1 (27/35 = 77.1%), DLI.2.299.1 (26/46 = 56.5%), DLI.2.292.1 (6/33 = 18.2%), and 2 words (aprehendasele, aprehenderlo) of DLI.2.333.1.",
+      "what": "Reconstructed key_1885.tsv and key_cervantes_2digit.tsv from parallel translations; decoded 31/85 cipher words across the three 1885 codebook telegrams (DLI.2.283.1 10/19 = 52.6%, DLI.2.299.1 15/33 = 45.5%, DLI.2.292.1 6/33 = 18.2%) and 2 words (aprehendasele, aprehenderlo) of DLI.2.333.1.",
       "result": "partial"
     }
   ],
@@ -181,13 +181,13 @@
     ],
     "contribution": ["key recovered", "transcription"],
     "key_file": "key_1885.tsv",
-    "fraction_read": 0.518,
+    "fraction_read": 0.365,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "59 of 114 body code groups across the three 1885 codebook telegrams (27/35 in 2.283.1, 6/33 in 2.292.1, 26/46 in 2.299.1) verified at high+medium confidence in key_1885.tsv; DLI.4.649.1 excluded.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "31 of 85 cipher words (syllable chains joined as single words) across the three 1885 codebook telegrams (10/19 in 2.283.1, 6/33 in 2.292.1, 15/33 in 2.299.1) verified at high+medium confidence in key_1885.tsv; inferred guesses counted as holes; DLI.4.649.1 excluded.",
     "gaps": [
       {
-        "item": "Open 1885 codebook groups in DLI.2.283.1 (8), DLI.2.292.1 (27), and DLI.2.299.1 (20)",
+        "item": "Open 1885 codebook words in DLI.2.283.1 (9/19), DLI.2.292.1 (27/33), and DLI.2.299.1 (18/33)",
         "blocker": "open-codes",
         "detail": "Requires additional Nov–Dec 1885 bilingual telegrams or the 1885 edition of the Clave del Sr. Presidente."
       },
@@ -202,28 +202,28 @@
         "doc": "DLI.2.283.1",
         "label": "Reyes to Díaz, Monterrey, 10 Nov 1885",
         "transcription": "texts/DLI.2.283.1.txt",
-        "decryption": "reading.md",
+        "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
-        "cipher_words": 35,
-        "holes": 8,
-        "read_share": 0.771,
-        "summary": "Treviño and the Governor confer to keep their elements and propose Villarreal as interim governor behind his popularity to avoid opposition blows (aligned with clear minute DLI.2.283.2)."
+        "state": "decoded, not read",
+        "cipher_words": 19,
+        "holes": 9,
+        "read_share": 0.526,
+        "summary": "Treviño and the Governor plan to preserve their elements and propose Villarreal to serve in office behind his popularity to avoid opposition blows (aligned with clear minute DLI.2.283.2)."
       },
       {
         "doc": "DLI.2.299.1",
         "label": "Reyes to Díaz, Monterrey, 13 Nov 1885",
         "transcription": "texts/DLI.2.299.1.txt",
-        "decryption": "reading.md",
+        "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
         "language": "es",
-        "state": "read in part",
-        "cipher_words": 46,
-        "holes": 20,
-        "read_share": 0.565,
+        "state": "decoded, not read",
+        "cipher_words": 33,
+        "holes": 18,
+        "read_share": 0.455,
         "summary": "Instructions given to Cisneros; if he brings armed men Reyes will act; opposition threatens authority and government."
       }
     ]

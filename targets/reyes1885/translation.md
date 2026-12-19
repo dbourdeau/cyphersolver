@@ -1,14 +1,14 @@
 # English Translation: reyes1885 (catalogue 1446)
 
-## 1. DLI.2.283.1 (10 Nov 1885 — partial, 27/35 verified; aligned with DLI.2.283.2)
+## 1. DLI.2.283.1 (10 Nov 1885 — 10/19 cipher words read = 52.6%, 9 holes; aligned with DLI.2.283.2)
 
 > Monterrey, 10 November 1885. Mr. President of the Republic, Mexico City.
 >
-> I refer to the correspondence which `[251-va-N-144-vi-la-297-311?]` [to] you.
+> I refer to the correspondence which `[251-va-N-144-vi-la-297-311]` [to] you.
 >
-> Yesterday **Treviño** and this **Governor** held a long **conference**, and they agreed to **keep/guard** their few **elements** at all `[337-112-e?]` *(parallel `2.283.2`: "at all costs")*. They are going to that capital and their **policy** will be to **propose** **Villarreal** so that with the status of **interim [governor]** he may continue as `[11448?]`; but they will count on the entire `[454?]` *(parallel `2.283.2`: "Congress, municipal councils")*, and moreover, **behind** the **popularity/sympathy** enjoyed by **Villarreal**, they will remain **entrenched**, avoiding the **blows** of the **opposition**.
+> Yesterday **Treviño** and this **Governor** held a long `{conference}`, and they agreed to `{keep/guard}` their few **elements** at all `[337-112-e]` *(parallel `2.283.2`: "at all costs")*. They are going to that capital and their **policy** will be to **propose** **Villarreal** so that with the status of `{interim}` he may continue as `[11448]`; but they will count on the entire `[454]` *(parallel `2.283.2`: "Congress, municipal councils")*, and moreover, **behind** the `{sympathy/popularity}` enjoyed by **Villarreal**, they will remain in `{parapet/cover}`, avoiding the **blows** of the **opposition**.
 
-## 2. DLI.2.299.1 (13 Nov 1885 — partial, 26/46 verified)
+## 2. DLI.2.299.1 (13 Nov 1885 — 15/33 cipher words read = 45.5%, 18 holes; decoded, not read)
 
 > 13 November 1885. Mr. President:
 >
