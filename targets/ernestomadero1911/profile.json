@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "target": "ernestomadero1911",
+  "title": "Ernesto Madero to José Yves Limantour, Paris Western Union cipher telegram of 1 October 1911 (Catalogue 10757)",
+  "documents": [
+    {
+      "id": "10757",
+      "shelfmark": "CEHM-Carso, Fondo José Yves Limantour, CDLIV.2a.1910.19.90 (paired with contemporary translation CDLIV.2a.1910.19.89)",
+      "year": 1911,
+      "date": "1911-10-01",
+      "country": "Mexico",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "CEHM-Carso CDLIV.2a.1910.19.89.0001.jpg (contemporary decipherment docketed 'Recibido, París 1º 8bre 1911')"
+      },
+      "length": {
+        "tokens": 77,
+        "distinct": 62,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/19/90/CDLIV.2a.1910.19.90.0002.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed complete Western Union tape (19.90.0002.jpg), Paris envelope postmark (19.90.0001.jpg, '1 8bre 11'), and contemporary translation (19.89.0001.jpg)."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "monoalphabetic"
+    ],
+    "summary": "Hybrid Spanish telegraphic codebook mixing 1- to 5-digit numerical groups, Spanish dictionary codewords (e.g., MOLLETE=de, NUDILLO=Ud., GUISANTE=á, CIZANA=para), clear Spanish words, and a Caesar +10 (ROT-16) letter-enciphered sender signature (OBXCCDY WKNOBY = ERNESTO MADERO).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 62,
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "during attempt",
+      "used": true,
+      "where": "CEHM-Carso CDLIV.2a.1910.19.89.0001.jpg (contemporary handwritten translation); pointer noted in GitHub issue #2445."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-3 parallel cryptanalysis; AI agent transcribed both CEHM leaves (19.90 and 19.89), corrected the catalogue date from 13 April 1911 to 1 October 1911, aligned recurring codebook tokens, and cracked the Caesar +10 signature OBXCCDY WKNOBY = ERNESTO MADERO.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "CEHM archival leaf collation",
+      "Caesar/monoalphabetic signature check",
+      "docs/_replay.py",
+      "targets/ernestomadero1911/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Opened and transcribed CDLIV.2a.1910.19.90 (images 1-2) alongside preceding leaf CDLIV.2a.1910.19.89 (image 1), verifying the contemporary translation and 1 October 1911 ('1 8bre 11') Paris postmark.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned recurring numerical and Spanish dictionary codewords across the 7 clauses and discovered that the trailing groups OBXCCDY WKNOBY encipher ERNESTO MADERO via Caesar shift +10 mod 26 (12/13 letters exact).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "5,000-trial random bijection control on the 13-letter encrypted signature yields z = 13.76 (0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "first_break": false,
+    "method": "read from existing decipherment",
+    "method_basis": "Complete contemporary Spanish decipherment preserved on adjacent archival leaf CDLIV.2a.1910.19.89.0001.jpg; Caesar +10 sender signature OBXCCDY WKNOBY = ERNESTO MADERO solved directly from the tape.",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): collation of tape CDLIV.2a.1910.19.90 with contemporary decipherment 19.89 and Caesar +10 signature verification."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Contemporary handwritten decipherment in Limantour's Paris archive (CEHM-Carso CDLIV.2a.1910.19.89.0001.jpg)",
+        "date": "1911-10-01"
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Issue #2445 pointer pairing 19.90 with 19.89 and noting the 1 October 1911 date",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2445"
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "catalogue correction",
+      "key extended or corrected"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "1.0 of the telegram text is read from the verbatim contemporary decipherment sheet CDLIV.2a.1910.19.89 (method: read from existing decipherment); mechanical tape-code replay aligns 35/37 mapped words (42 remaining codebook numbers have no external codebook entry).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "5,000-trial monoalphabetic permutation null control on Caesar +10 signature OBXCCDY WKNOBY",
+      "file": "decryption.txt",
+      "tokens": 13,
+      "types": 9,
+      "tokens_per_type": 1.444,
+      "score": 12.0,
+      "nulls": {
+        "random_key": {
+          "n": 5000,
+          "mean": 0.4902,
+          "sd": 0.8364,
+          "max": 6.0,
+          "z": 13.76,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "12/13 letters of OBXCCDY WKNOBY match ERNESTO MADERO under constant shift +10 mod 26 (z = 13.76, 0/5,000 random bijections)."
+    },
+    "provenance": "mixed",
+    "texts": [
+      {
+        "doc": "10757",
+        "label": "Catalogue 10757 · 1911-10-01 · Ernesto Madero to José Yves Limantour (Paris)",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Mexican Finance Minister Ernesto Madero cables former Finance Minister José Yves Limantour in Paris on 1 October 1911 regarding revolutionary interference in the renewal of the Board of Directors of the National Railways (Ferronales), advising postponement of Limantour's appointment until the following year to avoid personal political attacks.",
+        "cipher_words": 69,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "Full text given by contemporary decipherment sheet 19.89; 26 tokens directly glossed in key.tsv including the Caesar +10 signature."
+      }
+    ]
+  }
+}
