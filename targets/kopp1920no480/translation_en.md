@@ -4,6 +4,6 @@
 
 ## Deciphered Dispatch Body
 
-Transmit to **Centroevak** [Central Evacuation Commission] and to the **Admiralty** by first radio. Stop. The steamer […] departed […] of November with interned medical/sanitary [personnel], seven hundred seventy-seven [men]. Stop. The steamer will arrive on Thursday at **Petrograd** [rendezvous point] at fifty-nine degrees thirty-two minutes north latitude, twenty-seven degrees fifteen minutes east longitude. Stop. Telegraphic callsign […]. The steamer **Saratov** [?]. Stop. With her [sails] the German steamer […] steamer **Narva** […]. Stop.
+Transmit to **Centroevak** [Central Evacuation Commission] and to the **Admiralty** by first radio. Stop. The steamer […] departed […] of November with interned medical/sanitary [personnel], seven hundred seventy-seven [men]. Stop. The steamer will arrive on Thursday at **Petrograd** [rendezvous point] at fifty degrees thirty-two minutes north latitude, twenty degrees fifteen minutes east longitude [recte 59°32′ N, 27°15′ E near Petrograd]. Stop. Telegraphic callsign […]. The steamer **Saratov** [?]. Stop. With her [sails] the German steamer […] steamer **Narva** […]. Stop.
 
 **Closing check & service repeat:** `27445 . - kopp a / bitte lesen osssx penav avsao wisko oknte gdaig gvhns ar —`
