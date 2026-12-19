@@ -1,0 +1,116 @@
+# Reader B, page 326R. Method: located each main-hand line by eye on 2x windows of page.png, then read every line from
+# slope-corrected 2.6x LANCZOS strips (4 overlapping pieces), then re-read doubtful groups from separate 4x-10x crops with
+# different edges (and BICUBIC once). First groups checked on leftedge_2x.png, last groups on rightedge_2x.png. Plain resizing only.
+# Digit forms of this hand: 1 = plain stroke, often dotted (i/j-like, e.g. 121 written "izi"/"12j"); 2 has two forms, a z-form
+# with flat base and a v/u-form that ligatures with the next digit (21 looks "ai"/"ü", 20 looks "w", 27 looks "u7");
+# 7 = short top bar with a long stroke below the baseline (distinct from z-form 2, whose base is flat on the line);
+# 4 = closed triangle with crossbar and vertical, sits on line; 9 = loop at x-height with tail below line;
+# 6 = tall ascender curving over a small bowl; 0 = small closed bowl on the line; 3 round, flat-ish top; 5 = flag top with
+# curved bowl (s-like); 8 = two stacked loops, upper smaller.
+# Interlinear (clerk) descenders often cross the digits (y/g/h/p/f/z tails); I read through them and did not count them as 1s.
+
+R01 | 35.127.94.102.28.96.22.27.14.67.58.196.138.18.156. {und hat sich von der} 142.23.34.14.28.24.121.
+R02 | 28.16.24.87.106.16.22.80.159.33.16.91.34.39.107.23.33.132.123.28.179.76.121.35.20.145.77.27.21.124.
+R03 | 33.71.28.34.65.102.32.87.81.22.122.28.215.195.77.27.128.18.77.93/53.203.18.28.178.102.38.17.87.24.201.
+R04 | 21.34.76.102.67.28.145.209.33.132.92.28.87.87.67.28.147.29.41.128.18.33.16.94.28.212.234.139.
+R05 | 16.92.28.159.67.87.22.58.132.16.93.20.122. {nebst andern} 116.118.18.122.28.35.28.209.127.92.28.
+R06 | 33.23.28.83/33.82.35.165.87.139.32.19.82.28.215.209.15.121.28.17.34.92.34.132. {Als wann} 178.
+R07 | 14.67.32.87.126.21.34.223.154.109.21.108/103.16.22.137.122.154.205.18.33.59.16.94.28.212.234.
+R08 | 139.16.92.28.87.33.16.92.92.28.76.160.156.15.123.18.20.198.735/235.241.131.87.14.25.34.137.122.174.
+R09 | 128.18.93.18.32.150.196.33.145.122.30.103.73.122.28.87.140.33.60. {Er sagte mir der Kayserl.}
+R10 | {ambassadeur, wie ich gestern bey Ihm gewesen,} 166.110.33.127.156.317.157.16.101.35.18.
+R11 | 53.145.87.86/46.16.22.132.27.15.123.18.82.91.67.28. {weil Er} 157.284.33.16.91.34.39.107.23.33.132.32.
+R12 | 76.32.150.129.165.28.63/83.34.188.145.32.122.77.127.60.142.28.80.32.18.82.54. {und segne die jenigen}
+R13 | {welche mehr als andere zu wissen verlangen, als wann} 156.284.33.16.91.39.107.23.33.
+R14 | 132.58.87.16.22.123.18.67.28.156.317.137.122.156.87.33.131.25.34.35.67.25.78.33.119.113.32.34.215.
+R15 | 14.28.157.85.33.127.28.87.33.16.22.139.25.102.28. {dass Er schwerlich} 213.233.23.40.22.58.
+R16 | 102.67.28.140.32.77.206.132.147.29.391/301.152.142.23.132.28.14.28.231.18.28.156.211.23.22.27.
+R17 | 77.117.28.78.122.28.140.32.77.87.77.28.16.97.28. {Doch sey nun wie ihm wolle; zumahl ist}
+R18 | {gewiss, dass Ihm} 156.284.33.16.91.34.39.107.23.33.132.58.196.33.90.132.33.67.140.33.60.
+R19 | 127.38.29.110.33.229/220.165.159.16.93.20/29.122.92.58.145.87.67.28.204.87.137.23.87.32.60.213.
+R20 | 158.127.28.74.28.80.23.132.23.28.159.127.58.14.20.40.23.122.204.49.44.156.106.28.209.140.28.
+R21 | 156.60. {nach dehm Er jeder Zeit} 212.231.18.28.156.24.25.35.21.33.132.28.99.30.19.82.14.
+R22 | 26.93.18.32.87.91.25.132.28.139.32.157.159.261.165.121/124.32.21.124.33.127.58.19.122.35.28.48/43.
+R23 | 215.116.32.34.23.126.28.34.165.23.18.156.142.23.60.87.137.127.28.14.25.101.32.108.122.28.204.
+R24 | 196.137.113.21.213.159.127.28.145.81.26. {Undt hat neulich der} 261.33.16.92.254.35.58.211.
+R25 | 24.124.96.35.127.23.112.116.33.128.29.54/34.129.137.113.21.67.58.87.28.99.28.112.28. {Dass}
+R26 | {Er von den Kayserl. Gesandten} 23.28.156.35.23.128.132.145.138.33.127.28.67.87.22.
+R27 | 122.34.223.166. {Damit dehm (rough)} 248.33.16.91.39.107.23.33.132.32.14.41.181.35.19.82.
+X0 | 159.16.93.20.122.211.9?
+X1 | 28.140.32.77.
+
+# NOTES (ink)
+# R03 93/53: first digit of the group has a loop crossed by a descender from the line above; no clear flag of a 5.
+# R04 4th group: middle digit is an ink blot (round, read as 0 under the blot) -> 102. A tall stroke before 29 is the
+#   descender of the clerk's "Drey" above, not a 1 (same thing before 234 in R07).
+# R05 116 is followed by a curved stroke and no dot before 118 (stroke looks like a clerk descender).
+# R06 83/33: a clerk z-descender curls into the first digit, top half looks like an 8 loop. 82 (next) has a second digit
+#   retouched/thickened.
+# R07 108/103: last digit looks like 8 with a small upper loop; could be 3 retouched.
+# R08 735/235: first digit has a straight top bar and a diagonal running below the line (this writer's 7), but 2 not excluded.
+#   Stroke ("!") between 241 and 131 is a clerk descender.
+# R11 86/46: first digit is crossed by the clerk's g-descender ("gedachten"); only a small dark lower loop is clearly main ink.
+#   53 is followed by a small comma-like clerk mark before 145. 82 has its second digit blotted/overwritten. 27 has a clerk z
+#   flourish under the 7.
+# R12 63/83: first digit crossed by a clerk z-descender. 28 (6th) has a blotted 8.
+# R13 39: the 9 looks written over another digit (6?); 9 is on top.
+# R14 78 is preceded by a vertical stroke = p-descender of clerk "disponirt".
+# R15 first two groups "14.28": 14 is small and squeezed at the line start, with a dot after it; 428 is the other reading if
+#   that dot is not a group dot.
+# R16 391/301: middle digit has a tail below the line (9), round body.
+# R18 58: first digit heavily inked, looks like a 5 written over another digit (underlying unclear, maybe 3); 5 on top.
+# R19 229/220 and 20/29: final digits crossed by clerk descenders; the 20/29 body sits on the line (0-like).
+# R21 33.132: no dot visible between 33 and 132; the 1 of 132 is crossed by the clerk's p-descender ("Köpfe").
+# R22 121/124: last digit is a vertical with a loop joining the z-form 2; 48/43 last digit has a closed top loop.
+# R24 196: the 1 is short and touched by the clerk's z-descender ("Zufalle"); 96 if that stroke is the clerk's.
+#   58 has its 8 covered by an ink blot.
+# R25 54/34: first digit crossed by the clerk's long s ("passion").
+# X0: 93 and 20 are written with no dot between them ("9320"); read as 93.20. Last visible group is a 9 at the fold edge
+#   with its tail; more digits of that group may be hidden in the fold.
+
+CLERK
+R01 | Hause holen, haben aber nicht wieder ... Zeit an Brand
+R02 | gemacht, die Schatzmeisterin ist darauf zu dem Gross Cantzler geflüch-
+R03 | ten, undt nachdem sie denselben ihr Leydt geklagt, daneben zu Ver-
+R04 | stehen gegeben, alss ob der schon vor drey wochen die begehrte chiffre
+R05 | Papieren im verschlossenen(?) ob (over the right half only)
+R06 | Sauber(?) gewesen(?) undt verbrandt hatten ... Ihr
+R07 | aber gesagt, wie dass möglich were, dass solches schon vor drey Wo-
+R08 | chen geschehen, da doch der Cantzler(?) nur vierzehen tage alt were,
+R09 | hat sie hierauf nichts zu repliciren gewusst ... &
+R10 | ... mit ... der König den Scla- (right half)
+R11 | venen zu gedachten Briefe haben ... den Cron Schatzmeister dar-
+R12 | auf so vernemblich(?) haben wurde sitzen dürfften
+R13 | der Cron Schatzmeister (above 156.284 only)
+R14 | geschrieben, der König waere der gestalt übelle disponirt undt an
+R15 | den Füssen geschwollen ... über zwey Jahr
+R16 | leben würde, solte also Frankreich bey Zeiten einen der noch
+R17 | ihm dependiren würde, gedencken
+R18 | der Cron Schatzmeister sonsten gutes bewust seyn. musste
+R19 | weil der die chiffre her zu geben sich geweigert, über dessen cont-
+R20 | duite in dieser affaire sich jedermann sehr verwundert.
+R21 | der einen der Klugsten Köpfe allhier ge-
+R22 | halten werden; dem Brandenburgischen(?) gar grosser feindt undt parti-
+R23 | san ... Zeit gemacht, allarmiren sich nicht wenig über diese
+R24 | Zufalle ... Brandenburgische Am-
+R25 | bassadeur Herr Krokaw seine passion ... Brandenburgischen Königen(?)
+R26 | in der visite zu weisen(?) begehret, wie
+R27 | Cron Schatzmeister ablaufen(?) wurde,
+
+LEAST SURE
+R08 735/235 - 7 vs z-form 2 at group start
+R11 86/46 - digit mostly hidden under clerk g-descender
+R19 229/220, 20/29 - final digits under clerk descenders
+R22 121/124, 48/43 - joined/ligatured final digits
+R03 93/53, R06 83/33, R12 63/83, R25 54/34 - first digits crossed by clerk descenders
+R07 108/103, R16 391/301 - small bowls
+R15 14.28 (vs 428) - squeezed start at fold
+R24 196 (vs 96) - 1 touched by clerk stroke
+R04 102 - middle digit under blot; R04 29, R07 234 - tall stroke before them taken as clerk descender, not 1
+R18 58 - overwritten first digit
+X0 93.20 (no dot written), final 9?
+
+GROUP COUNTS
+R01 22, R02 30, R03 30, R04 28, R05 24, R06 24, R07 26, R08 28, R09 19, R10 11, R11 27, R12 22, R13 9, R14 29,
+R15 21, R16 26, R17 15, R18 21, R19 26, R20 27, R21 19, R22 27, R23 27, R24 19, R25 24, R26 15, R27 20
+Page total (R01-R27): 616 groups in 27 rows.  X0: 7 (last partial), X1: 4
