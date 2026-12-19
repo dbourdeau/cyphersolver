@@ -13,7 +13,7 @@ the frozen reading (LECTURE-SENS) aligned on the decryption; the counts in NOTES
 
 **fol. 46v**
 
-des erzherzogens {leopolden} wilhelmens zu {ostereich} liebd [d]aruon {parte} gegeben und dieselb[e] dahin {erinert} das sie dir igleichfals selbiger impresa sobald {du} {mit} {dorsten} {fertig} sein {wirdest} nachzusezen eilende ordinan[z] z[u] schi[c][k]en {wolten} «em=» «willest du bey der Impresa gegen gedachtem Dorsten» «(: nachdem du schon mit derselben so weith gekomben bist :)» «beharren, und von derselben, wan es sich auch schon mit» «deren Ubergab etwaß [?] lenger alß zu end diß [?] Monaths» «Augusti verziehen solte, nit außzusetzen haben würdest.»
+des erzherzogens {leopolden} wilhelmens zu {ostereich} liebd [d]aruon {parte} gegeben und dieselb[e] dahin {erinert} das sie dir igleichfals selbiger impresa sobald {du} mit dorsten fertig sein {wirdest} nachzusezen eilende ordinan[z] z[u] schi[c][k]en {wolten} «em=» «willest du bey der Impresa gegen gedachtem Dorsten» «(: nachdem du schon mit derselben so weith gekomben bist :)» «beharren, und von derselben, wan es sich auch schon mit» «deren Ubergab etwaß [?] lenger alß zu end diß [?] Monaths» «Augusti verziehen solte, nit außzusetzen haben würdest.»
 
 **fol. 47r**
 

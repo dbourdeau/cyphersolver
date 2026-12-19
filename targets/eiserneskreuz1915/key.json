@@ -1,0 +1,123 @@
+{
+  "mnemonic": "EISERNES KREUZ",
+  "rule": "Fill rows from the left, read down columns by ascending rank. For two passes, append the indicated number of nulls to the first output and transpose again.",
+  "ranks": {
+    "normal": [
+      1,
+      5,
+      10,
+      2,
+      8,
+      7,
+      3,
+      11,
+      6,
+      9,
+      4,
+      12,
+      13
+    ],
+    "exchange_R": [
+      1,
+      5,
+      10,
+      2,
+      9,
+      7,
+      3,
+      11,
+      6,
+      8,
+      4,
+      12,
+      13
+    ]
+  },
+  "cases": {
+    "3133": {
+      "sha256": "25a2d5dc7af4e4d0237f4d16c9501d9a521ecdfa9424e59f6a834cf3776bcbc2",
+      "order": "normal",
+      "passes": 2,
+      "nulls": 2,
+      "division": [
+        6,
+        "X",
+        5,
+        "X",
+        6,
+        "X",
+        4,
+        "X",
+        3,
+        "X",
+        6,
+        "X",
+        13,
+        "X",
+        4,
+        "X",
+        9,
+        "X",
+        9,
+        6
+      ]
+    },
+    "3134": {
+      "sha256": "fb1497f654db5fcb89e965a6805518b41298fb168389a1208421f3a6eca89c8a",
+      "order": "normal",
+      "passes": 2,
+      "nulls": 2,
+      "division": [
+        4,
+        "X",
+        2,
+        "X",
+        10,
+        "X",
+        2,
+        "X",
+        6,
+        "O",
+        3,
+        4,
+        "X",
+        5,
+        2,
+        "X",
+        4,
+        "X",
+        3,
+        "X",
+        6,
+        "X",
+        5,
+        2,
+        "X"
+      ]
+    },
+    "3131": {
+      "sha256": "e912ba5c39121f80510c24d2416639b1864b6e4189e5ca7519468d8f312b5e8f",
+      "order": "exchange_R",
+      "passes": 1,
+      "nulls": 0,
+      "division": [
+        11,
+        15,
+        3,
+        13,
+        2,
+        3,
+        7,
+        3,
+        "X",
+        6,
+        "X",
+        8,
+        "X",
+        2,
+        "X",
+        1
+      ]
+    }
+  }
+}

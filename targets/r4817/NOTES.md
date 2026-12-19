@@ -50,6 +50,13 @@ All 79 signs and all 19 words of the reading are the key's output (100%); there 
 was added. The kept anomaly *Gefae* is the key's own output. The "Normalized German" (*Ofen*, *Waage*, *Gefä[ß]*) is
 a modernised version and is not compared.
 
+## Second look at the scan (issue 2347, 15 Dec 2026)
+
+Craig Vander Galien (with Gemini and OpenAI Codex as tools, all model work internal; he reports having reviewed the check himself, so it is an AI-assisted check, not counted as a second human reader) compared all five cipher lines (79 signs) of the flyleaf, scan 2 of e-manuscripta 1033440 (3409 x 4031), with `transcription.txt` and the 19-sign `key.json`. The 79 positions give the published German with the 19 values; he reads *GEFAE* as we do and agrees that *Gefaess* is an editorial reading. He notes that his first pass grouped some R and L shapes, and G and B, together, and that the arms of R and L vary; he follows the published distinctions.
+
+- **L5 sign 10 (the I of the final *DIE*).** Two separate dark dots over one bar (x 1495 and 1540, y 1573), against the single dot of `03` at sign 6 (x 965) and the open ring of sign 1. He counts one sign. **Checked here on the scan (15 Dec 2026):** a crop of the line shows the same: one dot over the bar at sign 6, two dots over the bar at sign 10. The transcription keeps sign 10 as `03` (I), so no count and no value changes; whether the second dot is deliberate is not known. The note is added to the description of `03` in `key.json`.
+- **L5 sign 11 (x 1715, y 1575).** He agrees with the note on the damaged E (bowl open at the top, left edge blurred; compare sign 15 and the E of *DIE* on L2). Not rechecked here.
+
 ## Remaining gaps
 
 - **GEFAE, line 3 sign 8:** E is the reproducible key output; S/ß is the likely intended character, grade M. This is a textual discrepancy, not an unassigned cipher sign. No second copy or original key was found to prove the intended spelling. A copying/enciphering error remains conjectural.

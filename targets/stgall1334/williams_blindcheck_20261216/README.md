@@ -1,0 +1,5 @@
+# Blind sign check SG, 16 Dec 2026
+
+Five boxed places on crops of the HAB max scan (00186), two of them controls, shown to reader 1 (William L. L. Williams V) with no letters, words or expected answers. Two items decided the last word of the saying (minus or manus): the second letter of the last word of line 3, compared with two lettered specimens from line 3 (the k-form and the b-form), and the dots between m and n in the last word of line 4. The answer key (`keys/keys_SG.json`, SHA-256 5f07fd0cf09587a52b02bf8913e11d3005671c7f23f62e9a75104a37281d8162) was written and stored on Google Drive before the sheet was built; answers in `answers_SG_r1.json` (SHA-256 2fa780f7195a03771d9f3b1c2ec16ba0246ffd667433f6f0505f8de25dc114c4). Sheet built and key kept by Claude (Anthropic). No image is committed.
+
+Result: both controls right (the b of dbt like the b-specimen; one dot in d•t). The first word has four dots (o). The deciding letter of line 3 is like the k-specimen (k = i) and the deciding group of line 4 has three dots (i): both give minus, against the first AI reading manus.

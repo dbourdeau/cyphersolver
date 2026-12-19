@@ -332,6 +332,23 @@ folio still needs a source image.
 [BNE authority listing for Carlos II](https://datos.bne.es/persona/XX836090.html)
 · [BNE Digital item card for the cipher](https://bnedigital.bne.es/bd/es/card?id=29736cc9-91f0-4f84-b38e-93bb5f93f932)
 
+### BNE cross-reference for RES/261/58, 14 December 2026
+
+The [original vetting][leopold-vet] already noted `18632` on the page. The
+[BNE record for RES/261/58][leopold-res] gives the fuller shelfmark `Mss/18632/45`
+in field 980, subfield d. In the other direction, the [one-leaf record for
+MSS/18632/45][leopold-mss] refers to `Res/261/58` in field 500 and gives Prague,
+14 April 1680 in field 546.
+
+The second record's title (field 245) describes a request for Spain's ambassador in
+Venice, the Marqués de Villagarcía, to share information about Italian affairs with
+the emperor's ambassador. This is a lead about the subject. The leaf itself remains
+unexamined, so its relation to the cipher and the wording of the message remain open.
+
+[leopold-vet]: ../../research/vetting_2026-11-04/vet_group2.json#L212
+[leopold-res]: https://catalogo.bne.es/primaws/rest/pub/sourceRecord?docId=alma991002369859708606&recordOwner=34BNE_INST&vid=34BNE_INST:CATALOGO
+[leopold-mss]: https://catalogo.bne.es/primaws/rest/pub/sourceRecord?docId=alma991035995779708606&recordOwner=34BNE_INST&vid=34BNE_INST:CATALOGO
+
 ### A printed report based on an October 1683 letter
 
 The University of Seville holds **A 111/101(14)**, a four-page

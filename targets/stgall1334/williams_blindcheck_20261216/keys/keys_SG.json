@@ -1,0 +1,17 @@
+{
+ "sheet": "SG",
+ "target": "catalogue 3811, HAB Cod. Guelf. 17.5 Aug. 4°, f. 91v (scan 00186, max resolution 4950x6229)",
+ "written": "2026-12-16, before the sheet was built or shown",
+ "order_on_sheet": ["K2","C2","K3","K1","C1"],
+ "controls": {
+  "C2": {"box": "1822,3712,1888,3832", "what": "2nd letter of line-3 word 'dbt'", "expected": "B (like the b-form specimen)"},
+  "C1": {"box": "1868,4015,1905,4085", "what": "dots between d and t in dot-line word 'd.t'", "expected": "1"}
+ },
+ "items": {
+  "K1": {"box": "3052,3712,3108,3822", "what": "2nd letter of the last line-3 word", "gemini": "B (b = a, manus)", "alternative": "A (k = i, minus)"},
+  "K2": {"box": "3300,4015,3362,4080", "what": "dots between m and n in the last dot-line word", "gemini": "1 (a, manus)", "alternative": "3 (i, minus); Claude's own look before the sheet leaned 3"},
+  "K3": {"box": "1415,4005,1505,4120", "what": "dots before 'mn' in the first dot-line word", "gemini": "4 (o, omnia)"}
+ },
+ "specimens": {"A": "4th letter of line-3 word 'pmnkb' (k form), 1618-1678 x 3715-3840", "B": "5th letter of 'pmnkb' (b form), 1676-1742 x 3715-3840"},
+ "note": "Shape and count check only. K1 and K2 decide manus (Gemini) vs minus (the proverb). The answers are used whatever they are."
+}

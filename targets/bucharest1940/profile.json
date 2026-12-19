@@ -89,7 +89,7 @@
       "result": "worked"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-18", "verdict": "not applicable", "notes": "No Slovak letter model in lang/, and the order has 61 letters, under the test's 80-letter minimum; the alphabet is checked instead by the amendment it was fitted on (one compatible substitution over all offsets) and by the control telegrams HCPortal 100 and 101."}, 
     "class": "read",
     "key": "recovered",
     "method": "key recovered based on adjacent plaintext",
@@ -125,7 +125,7 @@
           "reader_kind": "model",
           "independent": true,
           "date": "2026-12-11",
-          "note": "Checked the cipher lines against the HCPortal 102 photograph (all 12 groups agree). Reapplied key.json in reverse order: 9718 gives one grammatical Slovak sentence, and the same table reads all 191 letters of the amendment 10285 and the transcribed lines of 9268 and 9397, so the alphabet is right. The submitter's own review (OpenAI Codex, not independent) does not count."
+          "note": "Checked the cipher lines against the HCPortal 102 photograph (all 12 groups agree). Reapplied key.json in reverse order: 9718 gives one grammatical Slovak sentence, and the same table reads 190 of the 191 letters of the amendment 10285 (the one C, plain f in uniforme, is not attested by the fragments) and the transcribed lines of 9268 and 9397, so the alphabet is right. The submitter's own review (OpenAI Codex, not independent) does not count."
         }
       }
     ],

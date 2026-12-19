@@ -1,0 +1,40 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+K1	56	{56}	##	no-value
+K1	08	ac	##	unread
+K1	72	{72}	###	no-value
+K1	16	ak	##	unread
+K1	58	{58}	####	no-value
+K4	56	{56}	##	no-value
+K4	72	{72}	####	no-value
+K4	81 84	babb	####	unread
+K4	82	{82}	###	no-value
+K4	96	bf	##	unread
+K4	10	{10}	####	no-value
+K4	08	ac	##	unread
+K4	53	{53}	##	no-value
+K4	90	bh	##	unread
+K4	88 38	araq	#####################	unread
+K4	86 03 81 98 81 98 87	aoaababkbabkbc	##############	unread
+K4	58	{58}	#	no-value
+K4	15 03 02 03 87 07 08	anaaahaabcafac	##############	unread
+K5	58	{58}	####	no-value
+K5	93 03 96 80 04 14 87 84 37	bgaabfaqaeakbcbbbr	##################	unread
+K5	82	{82}	####	no-value
+K5	08	ac	##	unread
+K5	08 07 07 86 99	acafafaobr	##########	unread
+K5	92 38 01 04 03	boaqadaeaa	##########	unread
+K5	39	{39}	#################	no-value
+K5	88 38 15 12 98 87 03 81 86 18 14 01	araqanambkbcaabaaoaaakad	####################	unread
+K5	88 38 15 12 98 87 03 81 86 18 14 01	araqanambkbcaabaaoaaakad	####	unread
+K5	56	{56}	###	no-value
+K11	58	{58}	####	no-value
+K11	57	{57}	#	no-value
+K11	76	{76}	#	no-value
+K11	08	ac	##	unread
+K11	10	{10}	##	no-value
+K11	14	ak	##	unread
+K11	50	{50}	#	no-value
+K11	84	bb	##	unread
+K11	88 80 15 85 07 83 14 07	araqanbeafapakaf	################	unread
+K11	56	{56}	###	no-value

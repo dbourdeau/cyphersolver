@@ -20,6 +20,8 @@ Changes from read2 only; the rest of read2's English stands.
   Ferrara, not checked against any other source here).
 - P1 L37b-L38: "you can understand with me [he?] wanted to bind [...] and oblige; whence by my answer you will see how I
   [...]" ("voleva ligare ... e obligare onde").
+- P2 L01 (18 Dec 2026, issue #2687): "[...] sent by me [Iacomo?] da Cesena, his servant [...]" (token 32 read 6 = o on the
+  image, not S: "mi iacomo da"; name and syntax a conjecture, the person not identified).
 - P2 L01: "with letters of credence" ("credenzia" with the Z-sign; one extra c-sign left in the conjecture).
 - P2 L05: "the second, that he wants to inform [...] of my thought" ("che 'l voglia", the crossed sign is p, not Q:
   read2's "non" is gone).

@@ -1,0 +1,5 @@
+# Controls for 5783
+
+akmathes (PR #1893) built 24 figure values of his own from the parallel relay 5652 against the first 30 figures of 5783, with the dubious figure for F masked ([akmathes/castro_frozen.json](akmathes/castro_frozen.json)), and tested them on the last two cipher runs: 8 of 15 letters exact, against a best of 5 of 15 among 1,000 shuffled controls (none as close); a planted passage gave 12 of 15. 19 of his 24 values agree with the UTLH row rule of this folder; the five others (25, 35, 43, 63, 14) fall on figures that his first transcription misread (35 and 63, since corrected to 53 and 68) or that the reading takes as slips (25, 43, 14), so his table had absorbed the errors (checked here, 17 Dec 2026). The test is a partial, independent check of the table, made before akmathes applied the published UTLH key. [Numerical results](control.json) · [frozen replay](akmathes/decryption_5783_frozen.txt).
+
+Under the UTLH table of this folder (key.tsv), with his corrected groups 53, 68 and 28, 40 of the 45 figures give the letter of the reading; the five others are the single-letter differences bracketed in reading.md.

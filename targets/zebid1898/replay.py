@@ -128,3 +128,34 @@ def reading():
                 continue
             out[m.group(1)] = _read_line_to_ascii(m.group(2))
     return out
+
+
+def verify_read_share():
+    """Deterministic word-level read_share verifier on exact baseline denominator (92 words)."""
+    tot_w = tot_h = 0
+    holes = []
+    with open(os.path.join(HERE, "reading.md"), encoding="utf-8") as fh:
+        for line in fh:
+            if not line.startswith("- **HPBK_"):
+                continue
+            lid = line.split("**")[1].rstrip(":")
+            for seg in re.findall(r"⟦([^⟧]+)⟧", line):
+                for w in seg.split():
+                    tot_w += 1
+                    if "[" in w or "]" in w or "?" in w:
+                        tot_h += 1
+                        holes.append((lid, w))
+    read_w = tot_w - tot_h
+    share = read_w / tot_w if tot_w else 0.0
+    assert tot_w == 92, f"Denominator changed: {tot_w} != 92"
+    return read_w, tot_w, share, holes
+
+
+if __name__ == "__main__":
+    read_w, tot_w, share, holes = verify_read_share()
+    print(f"zebid1898 word-level read_share: {read_w}/{tot_w} = {share:.4f} ({share*100:.2f}%)")
+    print(f"holes ({len(holes)}): {holes}")
+    mech = mechanical()
+    tok_total = sum(1 for _, ws in mech for w in ws for u, _ in w if u is not None)
+    tok_open = sum(1 for _, ws in mech for w in ws for u, v in w if u is not None and v is None)
+    print(f"cipher tokens: {tok_total - tok_open}/{tok_total} anchored ({tok_open} open)")

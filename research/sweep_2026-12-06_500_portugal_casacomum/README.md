@@ -15,3 +15,17 @@ visual_review_followup.json records thirteen more packets and all 25 of their vi
 The Fulacunda wire and three other Guinea packets have interlinear readings and are excluded. The Dakar wire of 1961 and Andrade letter of 1973 remain held because no substantial cipher passage was securely identified. Total actual viewer coverage is now 63 images, of which 50 belong to the nineteen positive cases. The 1991 photograph result and metadata exclusions have not received a full visual pass.
 
 The parliamentary Afonso Costa PDF (8,712,686 bytes; 364 pages) was searched in memory for cipher terminology, the exact date and cota. No reading of the 1921 passages appeared. Oliveira Marques's political correspondence edition concerns 1896–1910. A separately decoded Costa telegram in Museu da Presidência CX435/0006 is dated 21 June 1920, sent to António José de Almeida, and has a different subject. It may offer a future system comparison but is not a reading of the private letter. No PDF or source images were retained.
+
+## Follow-up: 09516.022.002 to .005, code drafts with their plaintext (issue #2503, Brice Dudout, 16 Dec 2026)
+
+Brice Dudout (with AI agents, read on screen) reports four more pieces in the Rodrigo José Rodrigues fonds (7491) beside
+the held Porto police wire 09516.022.001: 09516.022.002 to .005, manuscript drafts of Interior Ministry and Porto police
+telegrams of 21 Oct 1913 with the plaintext and the five-digit groups written side by side, each group over its word.
+They are not leads: the plaintext is on the page (outcome: deciphered at the time). They are key material: 106 groups,
+93 distinct, give a word-per-group dictionary for 75 of the 93 (81%), nine confirmed by repetition (26441 *preso(s)*,
+30064 *governo*, 44189 *aí*, 27369 *prisão(ões)*, 32589 *cortadas* ...). His pre-registered test on .001 could not be
+run (one group of .001 covered, five required), so nothing is measured; .001 has been looked at and is no longer a
+hold-out. He reports that none of the 93 groups is among the 169 distinct groups of the Évora/Beja/Santarém lot
+(catalogue 4509-4520), so it is another code. Not checked here: the viewer was not opened from this session, no image
+was kept, and the dictionary has not been filed. If he files it (a `research/` table, or a target if an open telegram
+of the same code turns up), it is the key to try on any bare Porto or Interior Ministry wire of 1913 in this fonds.
