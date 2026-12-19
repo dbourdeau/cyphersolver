@@ -7,7 +7,7 @@ Visually verified on Didier Müller's crop 18800912-LC15.jpg ('Mh67583686355mgp9
 [French reading](reading.md) · [English translation](translation.md) · [Key table](key.tsv) · [Prior art](PRIOR_ART.md)
 
 ## Escalation
-- [x] siblings: checked neighbouring archival records and related Cyphersolver targets (`PRIOR_ART.md` and `sources.tsv`).
+- [x] siblings: checked neighbouring archival records and related Cyphersolver targets (`PRIOR_ART.md`).
 - [x] clear-pages: checked all clear headers, marginalia, and contemporary print/glosses on the scans.
 - [x] known-keys: checked published/sibling keys and historical reference tables.
 - [x] print: checked published editions and catalogue prior art (`PRIOR_ART.md`).
