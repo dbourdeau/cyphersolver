@@ -2,7 +2,7 @@
 
 Status: in progress
 
-Georgy Chicherin’s provisional reading tells Viktor Kopp that three cipher telegrams sent to Nauen for Leandrov, Berlin, were intended for onward transmission to Belgrade. Chicherin says a telegram in the clear is being sent to cover the matter. Roza Mavrikievna Radek asks to have a relative sent to Moscow urgently. The ending reports trouble with one cipher telegram and successful deciphering of another. [Article](WRITEUP.md) · [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
+Georgy Chicherin’s provisional reading tells Viktor Kopp that three cipher telegrams sent to Nauen for Leandrov, Berlin, were intended for onward transmission to Belgrade. Chicherin says a telegram in the clear is being sent to cover the matter. Roza Mavrikievna Radek asks to have a relative sent to Moscow urgently. The ending reports trouble with one cipher telegram and successful deciphering of another. [Literal projection](decryption.txt) · [Russian reading](reading-ru.md) · [English translation](translation.md)
 
 ## Witness and transcription doubts
 
