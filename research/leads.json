@@ -29890,7 +29890,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES is blocked from this network (not tried on 11 Nov, per the brief); FRIAS,C.1397,D.10 has no images and the sister unit proved to carry a marginal decipherment. Needs an AHNOB reproduction of the letter."
+   "vetting_note": "PARES record 3964723 (FRIAS C.1397 D.10, Milazzo, 2 Oct 1674) has no images online (checked 18 Dec 2026), so the cipher cannot be seen; needs a scan from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 1942,
@@ -29926,7 +29926,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "AHNOB MONTEALEGRE DE LA RIVERA,C.1,D.22: scope 'Cifrada.' only, no images; PARES is blocked from this network (11 Nov). A marginal decipherment cannot be ruled out. Needs an AHNOB reproduction."
+   "vetting_note": "AHNOB MONTEALEGRE DE LA RIVERA,C.1,D.22: PARES returns 403 and Archives Portal Europe a Cloudflare page on 18 Dec 2026; the record says only 'Cifrada', no images seen, a marginal decipherment cannot be ruled out. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 1943,
@@ -30446,7 +30446,7 @@
    "access_note": "Polish archive; scans not checked",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "No scans. szukajwarchiwach.gov.pl searched with headless Chromium on 11 Nov: unit 53/892/0/2/799, 'C.M.Berczeny poseł księcia Franciszka II Rakoczego', 1710-1711, is listed 'brak skanów/zdjęć' (jednostka 1197243), with no description beyond the title. 'szyfr; 6 listów' on the portal record still does not show whether ciphertext or a key survives. Archivum Rakoczianum not opened. Needs an AP Poznań scan of unit 799."
+   "vetting_note": "AP Poznan unit 799 (Berczeny, 'lacinski szyfr') is listed without scans earlier (brak skanow); szukajwarchiwach.gov.pl and Archives Portal Europe both block curl on 18 Dec 2026, and Archivum Rakoczianum is unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 1965,
@@ -30482,7 +30482,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "AP Poznan, Akta Braci Czeskich unit 987: '9 listow; szyfr' only. 11 Nov: szukajwarchiwach.gov.pl answers curl with an Incapsula script page; in headless Playwright the fonds page 53/892/0 loaded only the site shell and the search box could not be driven, so the unit and any scans were not reached. Needs szukajwarchiwach in Chrome (unit 53/892/0/-/987) or an AP Poznan scan; Tuskes/Kovacs/Kopeczi 2004 unopened."
+   "vetting_note": "AP Poznan unit 987 (O-77570, '9 listow; szyfr') not reachable: szukajwarchiwach.gov.pl serves an Incapsula bot page to curl and Archives Portal Europe a Cloudflare page on 18 Dec 2026; Tuskes/Kovacs/Kopeczi 2004 unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 1966,
@@ -30518,7 +30518,7 @@
    "access_note": "scans not checked; record is on Archives Portal Europe, the holding archive may publish images",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Addressee still unknown. SOAS archive catalogue answers an AWS WAF challenge (HTTP 202, x-amzn-waf-action: challenge) and Archives Hub a Cloudflare page on 11 Nov; neither passed. Furber's typescript (archive.org DupleixPapersFurber, Furber_bw01_djvu.txt, read 11 Nov) has three Dupleix letters of 30 May 1752 with cipher: to Bussy and to Dugrez (Arch. Vers. 3754), both printed with the number groups and their clear text, and to Dauteuil (Arch. Vers. 3750, fol. 45), where the cipher is left out as '--- code ---'. If the SOAS item (Dodwell papers MS 380667/03) is the Bussy or Dugrez letter it is read; if the Dauteuil letter it may be open. Needs the SOAS description or a photo."
+   "vetting_note": "SOAS MS 380667/03 has only a catalogue description ('Cypher letter from Dupleix, 30 May 1752', archives.soas.ac.uk, reachable 18 Dec 2026) and no images; Furber prints Bussy and Dugrez letters of that date with cipher and clear text, so it may already be read; needs a scan of the SOAS leaf. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 1967,
@@ -30678,7 +30678,7 @@
    "access_note": "whether the unit is digitised is not shown in the finding-aid text; check \"Digitalisate\" on the unit page",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "NLA Hannover Cal. Br. 15 Nr. 2225 and 2233: not digitised (Arcinsys 'Original Akte' only); interlinear decipherment cannot be ruled out. Nothing to open on 11 Nov. Needs an NLA scan."
+   "vetting_note": "NLA Hannover Cal. Br. 15 Nr. 2225 and 2233 are not digitised (Arcinsys shows 'Original Akte' only, rechecked 18 Dec 2026); an interlinear decipherment cannot be ruled out without a scan. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 1978,
@@ -35687,7 +35687,7 @@
    "access_note": "no digitisation in the Handschriftenportal record",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "SBB Ms. germ. fol. 109 is not digitised (Handschriftenportal: 0 images), so Bl. 2-10 'Wahrsagungen in Chiffreschrift' are unseen. Not retried from the cloud on 11 Nov. Needs an SBB scan of Bl. 2-10."
+   "vetting_note": "SBB Ms. germ. fol. 109 Bl. 2-10 not seen: the Handschriftenportal lists no digitisation and SBB Digital serves only a script shell; whether 'Chiffreschrift' is a cipher is unanswered. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2173,
@@ -36863,7 +36863,7 @@
    "seen": "catalogue",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Vat. lat. 14673 cc. 122r-129v: digi.vatlib.it IIIF manifest still 404 on 11 Nov (curl), so no scan; the only wording is secondhand ('copie di 8 lettere inviate in cifra'), which does not show groups on the leaves. Needs the Vatican reading room, a scan, or Piazzoni-Vian 1989 p. 7."
+   "vetting_note": "Vat. lat. 14673 cc. 122r-129v not seen: digi.vatlib.it IIIF manifest returns 404 on 18 Dec 2026 and the record is not digitised; Piazzoni-Vian 1989 p. 7 unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2202,
@@ -37515,7 +37515,7 @@
    "period": "1651-1700",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Ciphertext in Teleki Mihály levelezése VIII (Gergely 1926) pp. 290-292 and 306-307 still unseen. Retested from the cloud on 11 Nov 2026: babel.hathitrust.org 403 (and the volume is search-only), hungaricana 403; real-eod.mtak.hu answers but its search returns no Teleki volume; archive.org search finds no copy; a web search found no open PDF of vol. VIII. Needs a library copy or Arcanum ADT view of those pages."
+   "vetting_note": "Teleki Mihaly levelezese VIII (Gergely 1926) pp. 290-292, 306-307 not opened: no open copy on archive.org or MEK, Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2220,
@@ -37551,7 +37551,7 @@
    "period": "1651-1700",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Teleki Mihaly levelezese II (1906) no. 417, pp. 614-616 still not readable: 11 Nov archive.org advancedsearch (title Teleki + levelez*, Teleki + Gergely, 'Teleki Mihaly') 0 hits, Google Books API quota exhausted, hungaricana blocked (403), HathiTrust blocked from this network. Ciphertext not seen. Needs a library copy or Arcanum ADT view of those pages."
+   "vetting_note": "Teleki Mihaly levelezese II (1906) no. 417 pp. 614-616 not opened: no copy on archive.org or MEK found, Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2221,
@@ -37587,7 +37587,7 @@
    "period": "1651-1700",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Teleki Mihály levelezése IV (1908) still not opened: no copy on archive.org (title searches 11 Nov), a web search found only citations and the REAL record 192190 (a review, not the volume); HathiTrust and Hungaricana are blocked from this network. No ciphertext seen. Needs a library copy or Arcanum view of vol. IV pp. 422-426."
+   "vetting_note": "Teleki Mihaly levelezese IV (1908) pp. 422-426 not opened: no copy on archive.org (searched 18 Dec 2026), Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2222,
@@ -37663,7 +37663,7 @@
     "note": "The open cipher is tiny (four quoted code groups plus one or two words) and keyless: the session may prefer to fold it into a Teleki cluster rather than promote it alone.",
     "verdict_held": "open"
    },
-   "vetting_note": "Evidence is complete in the 6 Nov block (verdict_held open: Teleki I p. 221 prints four bare code groups, Lang C.Bor.01 'megfejtetlen'), and nothing in it could be re-seen on 11 Nov (Teleki I not on archive.org, Google Books API quota exhausted). It is held back only by the session's choice that four groups are too little for an entry; that is a decision for the user, not a missing check."
+   "vetting_note": "Teleki Mihaly levelezese I (1905) no. 191 not opened: no copy on archive.org, Google Books quota used, Hungaricana 403, HathiTrust Cloudflare; Lang 2015 p. 272 marks it 'megfejtetlen' with four bare groups. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2224,
@@ -39346,7 +39346,7 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "ASF host still unreachable: archiviodistatofirenze.cultura.gov.it gives a connection reset to curl from the cloud (11 Nov, HTTP 000; the proxy reports the tunnel closed mid-exchange). MAP filza XVII doc. 211 not re-viewed, so cipher share and attribution stay unestablished."
+   "vetting_note": "ASF MAP host does not accept connections from here (18 Dec 2026): MAP XVII doc. 211 not seen, so cipher share, sender and date are unestablished; the Lettere di Lorenzo edition does not cover 1494. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2314,
@@ -41525,7 +41525,7 @@
    "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza and document; not flagged as cipher in the MAP inventory (vol. 3, archive.org OCR); DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Date, recipient and hand are settled; the cipher is unread and the prior-art check cannot be finished yet. MAP CXXXVII doc. 504 (formerly 509), two leaves, is the original letter of Lorenzo de' Medici to Giovanni Lanfredini, Florentine orator in Rome, of 18 November 1488, written by his secretary Piero Dovizi (Del Piazzo 1956 no. 499); it is not an autograph minute. Blockers: (1) the INSR edition of Lorenzo's letters has no volume yet for August 1488 to February 1489, Del Piazzo's Protocolli (1955) p. 382 has not been opened, and the undated passages to Lanfredini about Perugia in Fabroni 1784, vol. II, pp. 319-320, n. 191, have not been compared with this letter; (2) the archive serves these leaves only 1,272 px wide, below the 1,500 px bar, and c. 509v was not examined; (3) Lanfredini's own register copies and any decipherment filed with them have not been searched. Next: test Gabbrielli keys 16 and 23 (Lanfredini, 1485-86) and the MAP LXXII 178-188 key sheets on the cipher runs. (research/vetting_2026-12-09_ajbeling_lanfredini/vetting.json) Lead fields date, title, shelfmark, folio_note, status and verify taken from the record's lead_updates at review (9 Dec 2026, round 29), after the close (c. 509 bis r, \"Tenuta insino a questo dì 18\"), the address (c. 509 bis v, stamp CXXXVII 504) and Morandini IV p. 270 (Florentie, 1488 nov. 16, n. 503; nov. 18, n. 504) were checked on the images."
+   "vetting_note": "ASF MAP host does not accept connections from here (18 Dec 2026), so MAP CXXXVII doc. 504 was not re-seen; the INSR Lettere di Lorenzo volume for Aug 1488 - Feb 1489 has not appeared and Del Piazzo's Protocolli p. 382 is unopened. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2383,
@@ -44419,7 +44419,7 @@
    "access_note": "Images free on Arcinsys Hessen (microfilm scans, double pages).",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "The cipher leaf is still not located among the 414 double-page microfilm images of HStAD D 4 Nr. 185/3 (not re-paged on 11 Nov); the Arcinsys description gives no folio. DECODE 'Sparr' and 'Georg II' return only unrelated BL and TNA rows. Needs the unit paged at full size (digitalisate-he.arcinsys.de/hstad/d_4/185--3/hstad_d_4_nr_185--3_000.jpg to _413.jpg), six or eight openings a sheet, to find the letter and see whether a decipherment is on it."
+   "vetting_note": "HStAD D 4 Nr. 185/3 is online (414 images, 3500 px, reachable 18 Dec 2026) but the partly ciphered Sparr letter (about 1640) is not located and the Arcinsys text gives no folio; full-size paging not done. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2517,
@@ -50828,7 +50828,7 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "OSUNA C.1634 D.127-132 (PARES 6063148, 16 images; 6063155, 2 images): D.133 is clear; images 13-15 of 6063148 are a fast cursive hand that reads as plain Spanish ('castylla' legible) and probably not cipher, but a cipher in disguised letterforms is not ruled out; no verdict from one hand. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2700,
@@ -50864,7 +50864,7 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "OSUNA C.1634 D.124 (PARES 6063091, 8 images) was not opened this pass; the 'cifrada' note is a series-wide cataloguer remark ('es muy probable que se trate de correspondencia cifrada') shared with 2699 and 2701. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2701,
@@ -50908,7 +50908,7 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "OSUNA C.1635 D.130-134 (PARES 5608534, 23 images): the record says D.131 and D.133 are 'cifrada', but thumbnails of all 23 images and full views of images 8 and 19 show only a fast cursive in plain Spanish (place names legible); no cipher signs seen, though the other two records (5612014, 5596134) were not opened. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2702,
@@ -50948,7 +50948,7 @@
    "access_note": "PARES description only in the hit list (no image flag); digitisation not confirmed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "PARES records 3911374 and 3911378 (OSUNA CP.56 D.4, D.8; 'Carta cifrada en parte') have no images online (checked 18 Dec 2026); needs scans from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2703,
@@ -51012,7 +51012,7 @@
    "access_note": "PARES description only in the hit list (no image flag); digitisation not confirmed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "All eight PARES records of OSUNA C.1977 D.8-33 (3941899, 3941903, 3942032, 3941896, 3941897, 3941971, 3942034, 3942039) have no images online (checked 18 Dec 2026); needs scans from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2704,
@@ -51048,51 +51048,7 @@
    "access_note": "PARES description only in the hit list (no image flag); digitisation not confirmed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
-  },
-  {
-   "id": 2705,
-   "counted": true,
-   "year": 1685,
-   "date": "22 Aug-19 Sep 1685",
-   "language": "Spanish",
-   "region": "Spain",
-   "period": "1651-1700",
-   "title": "Antonio de la Pena Zuniga on Flanders and the Hungarian war, three letters hit \"cifrado\": AHNOB Osuna CT.80 D.10-12",
-   "correspondents": "Antonio de la Pena Zuniga -> unknown (addressee not in the hit list)",
-   "place": "Brussels / Madrid",
-   "shelfmark": "AHNOB, OSUNA,CT.80,D.10; D.11; D.12",
-   "folio_note": "Three single-document records dated 22 Aug, 5 Sep and 19 Sep 1685",
-   "cls": "B",
-   "status": "Description only; images flagged online, cipher extent not seen.",
-   "why": "Three consecutive letters of one writer in 1685, images online: enough to test whether the cipher is open.",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "verify": "Open the three records; if cipher groups, note the addressee.",
-   "links": [
-    {
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970",
-     "label": "PARES 3920970"
-    },
-    {
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920971",
-     "label": "PARES 3920971"
-    },
-    {
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920972",
-     "label": "PARES 3920972"
-    }
-   ],
-   "source": "PARES (hit list research/pares_ags/hits.jsonl, 27 Oct 2026; records not reopened: PARES returned 429 to curl and to Chrome from 14 Nov 2026 18:20 on), 14 Nov 2026",
-   "score_note": "Scored from the PARES hit-list row (signatura, dates, title, hit term, image flag) on 14 Nov 2026; the record and images were not opened this sweep",
-   "prior_art": "open as far as checked (14 Nov 2026): known.py and a shelfmark grep against catalogue.json, leads.json, every candidates.json / key_leads.json / sweep README and the targets find nothing on this shelfmark; no web, Tomokiyo or Lasry search made in this sweep",
-   "seen": "catalogue",
-   "needs_archive_scan": "no",
-   "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
-   "ark": "",
-   "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "PARES record 3938963 (OSUNA CT.535 D.30) has no images online (checked 18 Dec 2026); the cipher cannot be seen without a scan from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2706,
@@ -51128,7 +51084,41 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3937262 (AHNOB OSUNA CT.260 D.151-194, dbCode 43600348), image 65 full size, images 61-80 as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+     "extent": "Images 63-66 (D.177): about 60 lines of a ciphered copy; images 67-70 a clear copy (the translation, D.178).",
+     "cipher": "D.177 is a vowel-for-numeral substitution ('b6gn3' = buena, 'g69' = que); the unit's description reads 'Copia de una carta cifrada y traduccion de la misma (D.177 y D.178)' and a clear copy follows. All other letters in the 44 documents are plain Spanish."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Tercia': 0 records.",
+     "tomokiyo": "No Cryptiana page.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "No edition of the Tercia letters.",
+     "literature": "None found."
+    },
+    "key_check": "No key needed: the cipher is a vowel-to-figure substitution and the clear copy is filed.",
+    "duplicates": "known.py 'OSUNA,CT.260' and 'Tercia': only this lead and its sweep candidate.",
+    "searches": [
+     {
+      "query": "known.py OSUNA,CT.260 Tercia",
+      "result": "lead and candidate only"
+     },
+     {
+      "query": "PARES description 3937262 scope",
+      "result": "'Copia de una carta cifrada y traduccion de la misma (D.177 y D.178)'"
+     },
+     {
+      "query": "image 65 and thumbnails 67-70",
+      "result": "cipher copy followed by clear copy"
+     }
+    ],
+    "verdict": "read",
+    "closed": "Unit CT.260 D.151-194: the only cipher is D.177 (images 63-66), and its translation D.178 (images 67-70) is filed with it."
+   }
   },
   {
    "id": 2707,
@@ -51172,7 +51162,41 @@
    "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939375 (AHNOB OSUNA CT.15 D.5, dbCode 12312008), image 2; show/3935263 (CT.18 D.45, 8 images) and show/3936479 (CT.18 D.56, 5 images) as records and thumbnails only. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+     "extent": "D.5: two lines of letter-and-number groups at the foot of image 2 (Brussels, 18 Feb 1651).",
+     "cipher": "D.5: two lines of mixed letters and numbers in a clear letter, with a margin note in the same hand block 'quiera Dios se disponga la mat.a de manera que ... un buen ano' beside them, i.e. a gloss. D.56 record: 'Carta parcialmente cifrada y descifrada'. D.45(2) record: 'parcialmente cifrado'; no cipher found in its thumbnails."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Galarreta': 0 records.",
+     "tomokiyo": "No Cryptiana page.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "No edition of the Infantado embassy letters.",
+     "literature": "targets/antequera1654 NOTES records the same hits."
+    },
+    "key_check": "No key seen.",
+    "duplicates": "known.py 'OSUNA,CT.15,D.5' and 'Galarreta': lead 2707, its sweep candidate and targets/antequera1654 (which notes the lead stays a lead).",
+    "searches": [
+     {
+      "query": "known.py OSUNA,CT.15,D.5 Galarreta",
+      "result": "lead, sweep candidate, targets/antequera1654"
+     },
+     {
+      "query": "PARES description 3936479 (CT.18 D.56)",
+      "result": "'Carta parcialmente cifrada y descifrada'"
+     },
+     {
+      "query": "PARES description 3935263 (CT.18 D.45)",
+      "result": "'parcialmente cifrado'; no signs found on thumbnails"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "D.5 has a margin gloss beside its two cipher lines (image 2) and D.56 is catalogued as deciphered; D.45(2) was not seen to carry cipher."
+   }
   },
   {
    "id": 2709,
@@ -51212,7 +51236,7 @@
    "access_note": "PARES description only in the hit list (no image flag); digitisation not confirmed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "Both records (3948294 and 3949446) have no images on PARES; record 3949446 is a different item (FRIAS C.1389 D.28, 'Cifrada en parte, con su correspondiente trascripcion'). Needs scans from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2710,
@@ -51248,7 +51272,7 @@
    "access_note": "PARES description only in the hit list (no image flag); digitisation not confirmed",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "PARES (pares.cultura.gob.es) answered HTTP 429 from about 18:20 and again at a single probe at the start of vetting on 14 Nov 2026 (curl, home page); not retried. Dates, legajo, images and filed decipherments of this AHNOB record were not opened; the row is from the hit list description only. Re-vet when PARES answers (one request at a time). (research/vetting_2026-11-14_dutch_pares/vetting.json)"
+   "vetting_note": "Record https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13363563 is not digitised (PARES shows 'No images associated to the unit of description); its contents list names no cipher item beyond the title 'remitiendo dos cifras'; needs a scan from the AHNOB. (research/vetting_2026-12-18_pares_chrome/vetting.json)"
   },
   {
    "id": 2711,
@@ -51946,7 +51970,7 @@
    "access_note": "Gallica has fr. 3374; not found for the others",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Vetting pass 14 Nov 2026 (Omont sweep): Gallica fr. 3374 (btv1b9059610x) matches (Nevers / Cabriani 1585). Views 144 and 146 (Omont ff. 143, 145) failed to download; view 5 gave no cipher. Not viewed at the cipher places; fr. 4697/4691 not online. General warning: Omont's volume numbers are OCR readings and his folio numbers an older foliation, so check each row against the Gallica title before use."
+   "vetting_note": "Cipher leaves not seen: fr. 3375 nos. 3, 61, 63, 26 and fr. 4697 / 4691 are not on Gallica (Omont folio numbers unchecked); fr. 3374 has no cipher item. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 2729,
@@ -58498,7 +58522,7 @@
    "source": "Alcort series on DARA, found by the wave 9 sweep (research/sweep_2026-11-15_chrome_wave9/key_leads.json, excluded there because the decipherment is on the sheet); the tests are Brice Dudout's, issue #779, 18 Nov 2026",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Alcort D/0004: the marginal decipherment of the time is on the sheet, and the lead is being worked in issue #779 (two pre-registered key-sheet tests by Brice Dudout); the verdict follows that work (read in part, with the key rebuilt, rather than open). Not touched by this pass. (research/vetting_2026-11-25_geniza_and_backlog/vetting.json)"
+   "vetting_note": "Alcort D/0004 leaf not opened: DARA attachment URL returns an HTML viewer page, not images, to curl on 18 Dec 2026. DARA description and issue #779 say the decipherment of the time is in the margins, so the verdict is expected partly_read once the leaf is seen. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3644,
@@ -58562,7 +58586,7 @@
    "access_note": "IIIF images online at digital.tcl.sc.edu (the contributor reports the library marks them public domain); the host did not answer the project on 20 Nov 2026 by script, in the app's browser or in Chrome. The Clements witness (Shelburne vol. 35) is unavailable for its physical condition.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Edition not opened at the item: The Papers of Henry Laurens, vol. 15 (ed. Chesnutt and Taylor, 1999) cites Bourdieu at pp. 390 and 406-435 and prints the June 1782 letter with a note on the number code; whether it prints or calendars the 10 Aug 1782 letter, and with what identifications, is unanswered (Google Books API answered 429 and the viewer redirected; HathiTrust full-text search behind Cloudflare: needs Chrome or a library copy). The leaf itself was seen 5 Dec 2026 (USC IIIF amerrevsc:2204, 2787 px, crop at 1800 px): 12 numbers (21, 19, 55, 57, 68, 36, 54, 23, 56, 19, 67, 20) in clear English, no interlinear decipherment. Partial identifications of 68, 36, 54, 23, 19 are already on record in research/laurens_bourdieu_1782/ (PR #827). (research/vetting_2026-12-05_geniza_other/vetting.json)"
+   "vetting_note": "Papers of Henry Laurens vol. 15 not opened at the item: Google Books gave a CAPTCHA and HathiTrust a Cloudflare page on 18 Dec 2026; the USC IIIF host answers, and the leaf (image 2204, 12 numbers in clear English) was seen on 5 Dec, but whether the edition identifies the numbers is unanswered. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3850,
@@ -61458,7 +61482,7 @@
    "prior_art": "Not searched by the project beyond known.py (1 Dec 2026): no entry for this leaf in catalogue.json, research/leads.json or targets/.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "ASF site archiviodistatofirenze.cultura.gov.it did not answer on 5 Dec 2026 (TCP timeout from here, connection refused to WebFetch), so the MAP LXXII c. 215 image and the filza index were not seen. The only report (issue #1124, open, a side find of the Sassetti check) says the letter has period interlinear glosses (\"Bernardo de' Rossi\", 6 April 1514): when seen, glossed = read or partly_read unless an unglossed part remains. DECODE \"Mediceo avanti\", Rossi: 0; Cryptiana GL/unsolved: no Rossi 1514 letter. known.py \"Bernardo de' Rossi\": only this lead; \"LXXII\" gives catalogue 2389 (Pandolfini docs 307-333) and others, not c. 215. (research/vetting_2026-12-05_french_misc/vetting.json)"
+   "vetting_note": "ASF MAP host archiviodistatofirenze.cultura.gov.it resolves but does not accept connections from here (curl timeout 18 Dec 2026), so filza LXXII c. 215 was not seen; the only report (issue #1124) says it carries period interlinear glosses. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3946,
@@ -61642,7 +61666,7 @@
    "prior_art": "Contributor: no entry for units 262319 or 261420 in catalogue.json (1 Dec 2026). Project: known.py on both unit numbers, no hits; 261420 appears only in a paging script of the 11 Nov TKUA sweep. DECODE, Tomokiyo and Lasry not searched.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Series-level lead over two units (TKUA Polen B 262319, 482 images; 261420, 459 images) with no image list. Paged here one image in 12 (contact sheets, 5 Dec 2026): unit 262319 images 13 and 109 at 4761 px show number cipher with period glosses written between the lines; the unglossed despatches the finder reports were not located. Needs a full paging of both units to list glossed and unglossed despatches. (research/vetting_2026-12-05_nordic_german/vetting.json)"
+   "vetting_note": "Series-level lead over two units (262319, 261420; about 940 images): earlier paging (5 Dec, 1 image in 12) saw interlinear glosses at 4761 px and no unglossed despatch; not re-paged in full here, so glossed versus unglossed despatches are not listed. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3949,
@@ -61682,7 +61706,7 @@
    "prior_art": "CSP Foreign Elizabeth vol. 19 no. 360: summary, 'Names in cipher, undeciphered' (contributor's citation, not opened here). known.py on 'SP 78/13', 'Batson', 'Aldred': only targets/stafford1586/NOTES.md (1 Dec 2026).",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "CSP Foreign vol. 19 opened at the item (BHO vol19/pp256-267, 5 Dec 2026): Stafford to Burghley, Paris, 25 Jan 1584/5, 1 p. holograph, France XIII. 16, 'Names in cipher, undeciphered', the summary naming 'Batson, Aldred, the mignons' in italics (taken from his letter to Walsingham of the same day, XIII. 14). An AI-only reading of the five runs with Stafford's Burghley key (SP 106/2 ff. 120-121) is recorded in targets/stafford1586/NOTES.md and issue #1042 (closed), and by the maintainers' decision of 1 Dec 2026 it stands only after a person checks it. The leaf is on Gale State Papers Online only: needs a reader's SPO login to check SP 78/13 f. 16r sign by sign. (research/vetting_2026-12-05_english_print/vetting.json)"
+   "vetting_note": "SP 78/13 f. 16r is on Gale State Papers Online only (subscription); CSP Foreign vol. 19 no. 360 was opened on 5 Dec ('Names in cipher, undeciphered') but the leaf and the AI-only reading by key sheet SP 106/2 still need a person with SPO access. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3950,
@@ -62381,7 +62405,41 @@
    "access_note": "Report pages are online by IIIF (no login); any enclosed cipher letter is unlocated.",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "Round-2 retry, still blocked. Three further web searches (Hume/Peerenat/Phenix 1732 cipher; Generale Indische Compagnie Felixarchief Hume cijferschrift; Peerenat Phenix intercepted) found only Ostend Company background (Prims inventories, Crossroads 2015 De Winter, Ghent Esperance journal), nothing on the cipher letter or any enclosure. The lead remains a Dutch report's mention, no ciphertext shown; an enclosure could sit in inv. 8772 bijlagen or in the Felixarchief, neither opened. Not an identifiable cipher document."
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "Nationaal Archief, VOC 1.04.02 inv. 8772, scan 389 (NL-HaNA_1.04.02_8772_0389) via service.archief.nl IIIF at 1800 px",
+     "extent": "one page of the Dutch Bengal report of 5 March 1733, folio number 384",
+     "cipher": "No ciphertext on the leaf: a Dutch paragraph says Hume wrote to Captain Philip Peerenat of the Phenix 'in de france tale, tendele in Cijffer geschreven', dated 9 Oct; the letter itself is not copied or enclosed here."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on Hume, Peerenat, Ostend returns no record for this letter (18 Dec 2026).",
+     "tomokiyo": "No page on the Ostend Company or Hume in the Cryptiana index checked 18 Dec 2026.",
+     "lasry": "GL.htm lists no Ostend Company item.",
+     "edition": "No printed edition of the VOC Bengal letters with an enclosed cipher letter found; earlier rounds searched inv. 8772 and 8765 for enclosures.",
+     "literature": "Earlier rounds searched Hume, Peerenat, Phenix, Felixarchief: only Ostend Company background."
+    },
+    "key_check": "No key: no ciphertext survives in the report, so there is nothing to test a key on.",
+    "duplicates": "known.py: no catalogue entry, lead or target for VOC 8772 or Hume.",
+    "searches": [
+     {
+      "query": "NA VOC 1.04.02 inv. 8772 scan 389 opened at 1800 px",
+      "result": "Dutch report text mentions the cipher letter only; no cipher groups on the page"
+     },
+     {
+      "query": "decode_search Hume / Peerenat / Ostend",
+      "result": "0 relevant records"
+     },
+     {
+      "query": "earlier rounds: Hume Peerenat Phenix 1732 cipher; Felixarchief Generale Indische Compagnie",
+      "result": "only Ostend Company background, no cipher letter or enclosure"
+     }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The only trace is the Dutch Bengal report's sentence that Hume's letter to Peerenat was written 'in Cijffer' (scan 389 seen at 1800 px); no ciphertext, enclosure or key is on the page or found in earlier searches of inv. 8765 and 8772.",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (online leads vetting)"
+   }
   },
   {
    "id": 3974,
@@ -62884,7 +62942,7 @@
    "needs_archive_scan": "partly",
    "ark": "",
    "scored": "sweep",
-   "vetting_note": "blocked to scripts at dhb.thulb.uni-jena.de (mod_repudiator proof-of-work page, 5 Dec 2026): needs Chrome to view Chart. A 380 f. 2r (view 3) at full size and confirm the interlinear decipherment the finder reports. Mentz, Johann Friedrich der Grossmütige vols 1-3 (archive.org full text) searched for 'Chiffre', 'Juli 1549' and Brück: it cites ciphered letters to Brück from the Weimar Registratur but not this Gotha letter. (research/vetting_2026-12-05_nordic_german/vetting.json)"
+   "vetting_note": "Gotha Chart. A 380 f. 2r not seen: dhb.thulb.uni-jena.de answers curl with the mod_repudiator proof-of-work page on 18 Dec 2026 (needs a browser, not used); Mentz edition already searched on 5 Dec without this letter. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 3986,
@@ -67636,7 +67694,6 @@
    "ark": "",
    "scored": "unvetted",
    "repository": "ahnob",
-   "vetting_note": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript.",
    "vetting_held": {
     "date": "2026-12-06",
     "by": "dbourdeau with Codex",
@@ -67662,6 +67719,42 @@
      }
     ],
     "source_correction": "Exact item-level primary cipher clause and date were not independently retrieved. PARES confirms the parent shelfmark and date range only. The project item list is a lead, not the quoted original archive description required for archive-access admission. Hold pending the exact official entry or original manuscript."
+   },
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878378 (AHNOB SANTA CRUZ C.51 D.198-215, dbCode 40351379), images 41-43; image 42 opened at full size, 38-53 viewed as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom. D.212 is placed at images 41-43 from the PARES inventory order (D.211 Villanueva 20 Dec at 38-40, D.213 envelope at 44); the leaves carry no D. number.",
+     "extent": "Three leaves (images 41-43): a letter of Philip IV, Madrid 21 Dec 1635, in clear Spanish with short runs of numeric groups.",
+     "cipher": "Short runs of numerals and signs inside the clear text. On image 42 the cipher run at the head carries a margin note 'de Santa Margarita y S. Honorato no eran menester ocho dias' and another run has the margin note 'el Estrecho en que estaban las cosas del de Milan'; an interlinear 'assistiendo la contra gente de la armada' stands over a further run."
+    },
+    "prior_art": {
+     "decode": "decode_search.py not run for 'Santa Cruz' (too broad); the Santa Cruz 1635 letters are on the site as targets/santacruz1635.",
+     "tomokiyo": "No Cryptiana page on the Santa Cruz 1635 letters.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "PARES inventory 12878378 lists D.212 as 'parcialmente cifrada' with no decipherment entry, but the leaves carry contemporary glosses.",
+     "literature": "Brackx (issue 183) and Vander Galien edited the 1635 cipher letters of this unit; D.212 is not among their readings."
+    },
+    "key_check": "Key held: the 1635 general cipher sheet in targets/santacruz1635 (key_held); not tested on D.212.",
+    "duplicates": "known.py 'SANTA CRUZ,C.51,D.212': lead 4409 and targets/santacruz1635 (which lists D.212 as not seen).",
+    "searches": [
+     {
+      "query": "known.py SANTA CRUZ,C.51,D.212",
+      "result": "lead 4409 itself and targets/santacruz1635 NOTES (D.212 not seen)"
+     },
+     {
+      "query": "PARES description 12878378 scope D.212",
+      "result": "'Carta, parcialmente cifrada' of Philip IV, Madrid 1635-12-21"
+     },
+     {
+      "query": "web search Santa Cruz 1635 Felipe IV carta cifrada Santa Margarita San Honorato",
+      "result": "no decipherment of D.212 found"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Images 41-43 (identified by order, see seen.where): at least two cipher runs on image 42 have contemporary margin glosses and a third an interlinear gloss; the remaining runs on 41 and 43 were not checked for glosses.",
+    "key_held": "1635 general cipher sheet in targets/santacruz1635 (not tested on D.212)."
    }
   },
   {
@@ -72151,46 +72244,43 @@
    ],
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 7043,
-   "counted": true,
-   "year": 1545,
-   "date": "1536-1551 (unit dates)",
-   "title": "A full page in invented signs, with no gloss, in a Simancas war-office bundle",
-   "correspondents": "unknown",
-   "place": "Spain",
-   "language": "Spanish (probable)",
-   "region": "Spain",
-   "period": "1497-1559",
-   "shelfmark": "AGS, Guerra y Marina, leg. 19 (PARES 4735509)",
-   "folio_note": "Images 367-368 (old foliation 118).",
-   "status": "Seen 3 Dec 2026 at PARES resolution (about 1100 px); not read; a better image is needed. Not found in catalogue.json, leads.json or targets/.",
-   "seen": "image",
-   "needs_archive_scan": "yes",
-   "source": "Brice Dudout (with AI agents), TAMIS visual sweep of PARES, 3 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
-   "cls": "C",
-   "why": "An unglossed page of invented signs in a Simancas war-office bundle of 1536-51.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
-   "verify": "Get a better image of images 367-368 (old f. 118); identify writer and date from the bundle; compare the signs with the Spanish sign ciphers of the 1540s.",
-   "links": [
-    {
-     "label": "PARES 4735509",
-     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1353807 (AHN Diversos-Titulos_Familias 3550 Leg.14 Exp.59, dbCode 11102020), images 24 and 26. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+     "extent": "Image 24: clear letter of Baracaldo with one numeric group of six numbers; image 26: a two-column list of code names (Espana = la familia, Francia = la vecindad, ...). The other two units (1353834, 1354008) were not opened.",
+     "cipher": "Image 24 has the cipher group '4.15.14.28.2.18' with letters written above the figures by the recipient (a period gloss); image 26 is the code-name list in the same unit."
     },
-    {
-     "label": "Issue #1519 (finder's report)",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
-    }
-   ],
-   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
-   "ark": "",
-   "access": "archive",
-   "scored": "sweep"
+    "prior_art": {
+     "decode": "decode_search.py on 'Baracaldo' and 'Riansares': 0 records.",
+     "tomokiyo": "No Cryptiana page on the Riansares papers.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "No edition of the Riansares papers' cipher letters found.",
+     "literature": "Issue 1519 and 1656 reports (Dudout) only."
+    },
+    "key_check": "Key in the unit: code-name list on 1353807 image 26 and alphabet key on 1353834 image 47 (per the lead; image 26 seen).",
+    "duplicates": "known.py 'Baracaldo': only this lead, the Dudout TAMIS files and sweep_2026-11_spain_nobility_aca (sibling unit 1353704 left out as partial existing decipherment).",
+    "searches": [
+     {
+      "query": "known.py Baracaldo",
+      "result": "lead 7042, issue 1519 files, ACA sweep README on sibling 1353704"
+     },
+     {
+      "query": "decode_search.py Baracaldo Riansares",
+      "result": "0 records each"
+     },
+     {
+      "query": "PARES description 1353807",
+      "result": "'Contiene cartas cifradas y lista de nombres en clave'"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "Period glosses written over the cipher on 1353807 image 24; per the lead the glosses cover part of the letters in all three units and the unglossed remainder is a separate question. Only image 24 and the name list on image 26 were opened here.",
+    "key_in_volume": "Code-name list on 1353807 image 26; alphabet table on 1353834 image 47 (not opened here)."
+   }
   },
   {
    "id": 7044,
@@ -72228,45 +72318,43 @@
    ],
    "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 7045,
-   "counted": true,
-   "year": 1560,
-   "date": "1559-1561",
-   "title": "Despatches of the chevalier de Seure and Jean Nicot, ambassadors in Portugal: pages in a symbol nomenclator, no interlinear decipherment seen",
-   "correspondents": "Michel de Seure, Jean Nicot → the French court",
-   "place": "Lisbon → France",
-   "language": "French",
-   "region": "Portugal",
-   "period": "1560-1589",
-   "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423)",
-   "folio_note": "Images 41 and 47-55 ('N° 5', a full page of signs).",
-   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added.",
-   "verify": "Compare the signs with the seure1558 key; if it fits, freeze and test it once on a passage not used; check Falgairolle (1897) letter by letter for clear text of the same despatches.",
-   "links": [
-    {
-     "label": "Gallica",
-     "href": "https://gallica.bnf.fr/ark:/12148/btv1b525105423"
+   "scored": "sweep",
+   "vetting": {
+    "seen": {
+     "kind": "transcription",
+     "where": "Letters and Papers Henry VIII vol. 3 pt 2, British History Online node 77680 (pp. 848-866), item 2001 'Galba, B. VIII. 10'; the BL leaf itself not opened here",
+     "extent": "Calendar entry for Spinelly to Wolsey, Brussels 29 Jan 1522, 4 pp., mutilated",
+     "cipher": "The calendar ends 'Hol., the cipher deciphered by Tuke, pp. 4, mutilated', recording a contemporary decipherment by Brian Tuke; the finder (Dudout, 4 Dec) saw two of three passages glossed on the leaf and image 34 unglossed."
     },
-    {
-     "label": "Issue #1519 (finder's report)",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
-    }
-   ],
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 7 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
-   "cls": "B",
-   "why": "Despatches of Seure and Jean Nicot from Lisbon; the seure1558 nomenclator (fr. 3151, read here) is a candidate key family.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 2,
-   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
-   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
-   "ark": "",
-   "scored": "sweep"
+    "prior_art": {
+     "decode": "decode_search.py Spinelly, Galba, Wolsey: Galba B V Spinelly letters of 1516-17 are on DECODE as decrypted; no record for Galba B VIII.",
+     "tomokiyo": "Cryptiana henryvii.htm gives Spinelly's cipher, reconstructed from Galba B III and V letters; it lists no Galba B VIII letter.",
+     "lasry": "GL.htm: no Spinelly 1522 item.",
+     "edition": "L&P III no. 2001 opened at the item: summary only, with the note that Tuke deciphered the cipher.",
+     "literature": "Dudout's TAMIS report (issue #1519) and targets/spinelly1516 already tie the key to Galba B V."
+    },
+    "key_check": "Spinelly's key reconstructed in targets/spinelly1516 and on Cryptiana; the finder's single measure on image 34 failed (0.457, 0.648), so no reading is claimed.",
+    "key_held": "spinelly1516 key held in this repository and on Cryptiana (henryvii.htm); tested by the finder on Galba B VIII without success.",
+    "duplicates": "Galba B VIII is not in catalogue.json, leads.json or targets (known.py, 8 Dec 2026).",
+    "searches": [
+     {
+      "query": "L&P III 2001 on British History Online (pp. 848-866)",
+      "result": "calendar notes the cipher deciphered by Tuke, text summarised"
+     },
+     {
+      "query": "decode_search.py Spinelly / Galba / Wolsey",
+      "result": "Galba B V Spinelly rows decrypted; none for Galba B VIII"
+     },
+     {
+      "query": "Cryptiana henryvii.htm and henryviii.htm grep Spinelly, 1522, Galba B VIII",
+      "result": "Spinelly cipher given from Galba B III and V only"
+     }
+    ],
+    "verdict": "partly_read",
+    "closed": "L&P III no. 2001 (BHO pp. 848-866) records 'the cipher deciphered by Tuke', a contemporary decipherment; the finder saw the interlinear glosses on two of the three passages, and only the passage on BL image 34 (no gloss) is left, which is too small to stand as a catalogue entry.",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (online leads vetting)"
+   }
   },
   {
    "id": 7046,
@@ -72577,46 +72665,8 @@
    "access_note": "Riksarkivet IIIF, no login",
    "prior_art": "known.py on 'K 85', 'A0073488', 'Elizabeth Stuart' (8 Dec 2026): only targets/elizabethstuart1636; the catalogue's Elizabeth Stuart entry is another series. Akkerman's edition, DECODE, Tomokiyo and Lasry not searched.",
    "ark": "",
-   "scored": "sweep"
-  },
-  {
-   "id": 7054,
-   "counted": true,
-   "year": 1659,
-   "date": "1659-05-19",
-   "title": "Francesco Maria Santinelli to Queen Christina, Vienna, 19 May 1659: Italian letter with a homophonic number cipher and nomenclator",
-   "correspondents": "Francesco Maria Santinelli -> Queen Christina of Sweden",
-   "place": "Vienna",
-   "language": "Italian",
-   "region": "Central Europe",
-   "period": "1651-1700",
-   "shelfmark": "Stockholm, Riksarkivet, Azzolino collection, SE/RA/710003/04/~/K 413 (Nr 20; R0003475)",
-   "folio_note": "Images 00194R, 00195L, 00195R; 219 cipher tokens (about 155 dot-separated groups up to 150 and 34 three-digit codes above 150). Transcribed in targets/santinelli1659.",
-   "cls": "C",
-   "status": "Reported by Viktor Kvant (GitHub Precatio), issue #1377, 6 Dec 2026, with a Zenodo deposit (10.5281/zenodo.24899817); filed as an in-progress target (targets/santinelli1659) in PR #1391. His blind test fails (z 1.60); nothing read. Date and signature in clear, checked on the image. Not vetted.",
-   "why": "Santinelli's cipher to Queen Christina in the year after Monaldeschi's execution; one letter is too short, sister letters in the Azzolino collection could break it.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 4,
-   "score_note": "Scored by the maintainers on 8 Dec 2026 from the contributor's transcription and the image check of 00195",
-   "verify": "Page the rest of K 413 and the Azzolino volumes for other Santinelli letters in the same table; DECODE, Tomokiyo, Lasry; the Santinelli literature (Bildt's studies of Christina and Azzolino).",
-   "links": [
-    {
-     "label": "Issue #1377",
-     "href": "https://github.com/dbourdeau/cyphersolver/issues/1377"
-    },
-    {
-     "label": "Riksarkivet IIIF manifest R0003475",
-     "href": "https://lbiiif.riksarkivet.se/arkis!R0003475/manifest"
-    }
-   ],
-   "seen": "image",
-   "source": "GitHub issue #1377 (Viktor Kvant, Precatio), sweep of Riksarkivet volumes; row written by the maintainers",
-   "needs_archive_scan": "no",
-   "access_note": "Riksarkivet IIIF, no login",
-   "prior_art": "known.py on 'K 413', 'R0003475', 'Santinelli' (8 Dec 2026): only targets/santinelli1659 and the 11 Nov paging sweep, which sampled K 413 by sheets and missed it. DECODE, Tomokiyo, Lasry and the literature not searched.",
-   "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting_note": "Akkerman's Correspondence of Elizabeth Stuart vol. II (CA1T_SaqiicC) not opened at the letter of 25 Apr 1636: Google Books in-book search gave a CAPTCHA on 18 Dec 2026, archive.org has no copy; DECODE has no Elizabeth Stuart / Louise Juliana record. (research/vetting_2026-12-18_online_leads/vetting.json)"
   },
   {
    "id": 7274,
@@ -72690,7 +72740,42 @@
    "difficulty": 3,
    "score_note": "Scored by hand from the finder’s report (PR #1657) and working files; the images were not opened here (maintainer review, round 32, 9 Dec 2026).",
    "ark": "",
-   "scored": "sweep"
+   "scored": "sweep",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/2210540 (AHN ESTADO,1153, dbCode 35020395), image 075. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+     "extent": "Image 075: four lines of numbers and signs (about 60 groups) inside a clear Spanish letter, Rome, early 1646.",
+     "cipher": "Four lines of numeric and sign groups in the body of the letter ('ha: 26q oc ... 20 167 569 ...'); no gloss between the lines, in the margin or on the leaf. The decipherment of images 125 and 133-134 of the same unit is a separate item."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on 'Albornoz' found no record; not on DECODE.",
+     "tomokiyo": "No Albornoz 1646 page found on Cryptiana (site and web search).",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "No edition of Albornoz's Rome letters to Castel-Rodrigo found.",
+     "literature": "Web search found no decipherment of AHN ESTADO,1153 image 075."
+    },
+    "key_check": "Key rebuilt in the repository from glossed Philip IV letters (targets/albornoz1646/NOTES.md); not required for the verdict.",
+    "duplicates": "known.py 'ESTADO,1153' and 'Albornoz': the target targets/albornoz1646 (Part 1, AHN ESTADO,1153 image 075, in progress) is this same passage.",
+    "searches": [
+     {
+      "query": "known.py ESTADO,1153 Albornoz",
+      "result": "Hits targets/albornoz1646/NOTES.md Part 1: same image 075, status in progress"
+     },
+     {
+      "query": "decode_search.py Albornoz",
+      "result": "0 records on DECODE (shallow keyword search)"
+     },
+     {
+      "query": "web search Gil de Albornoz 1646 cifra Castel-Rodrigo ESTADO 1153",
+      "result": "nothing on this letter"
+     }
+    ],
+    "verdict": "duplicate",
+    "closed": "Same passage as targets/albornoz1646 Part 1 (AHN ESTADO,1153 image 075, four cipher lines, partial decode already recorded there); not a new entry."
+   }
   },
   {
    "id": 7276,
