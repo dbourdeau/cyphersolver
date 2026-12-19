@@ -65,7 +65,7 @@ OUTCOME_LINE_SKIP = {'solved', 'highlights', 'top25', 'ljs51corpus'}   # SURVEYS
 # The famous undeciphered targets (Indus script, Voynich, Beale, Kryptos ...) are written up on the site but keep no
 # profile.json and stay out of the LLM-performance paper data (owner's rule, 23 Sept 2026).
 FAMOUS = {'indus', 'voynich', 'beale', 'kryptos', 'dorabella', 'zodiac', 'z340', 'z13', 'linear_a', 'lineara',
-          'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud'}
+          'phaistos', 'rongorongo', 'rohonc', 'goldbar', 'pigeon', 'shugborough', 'tamamshud', 'liberprimus'}
 NOT_TARGETS = {'docs', 'papers', 'mtc3', 'gallica_siblings', 'gallica_sweep', 'top50', 'oldest', 'source_headings.txt'}
 NOT_TARGETS |= {'research/' + n for n in NOT_TARGETS} | {'research', 'lang'}
 
@@ -110,6 +110,7 @@ def catalogue():
 FINISHED = re.compile(r'status:\s*\**\s*(solved|read|broken|resolved|done)\b|\bread in (full|part|substance)\b|'
                       r'\bletter is read\b|\bcipher is broken\b|\bkey (is )?recovered\b|\bdeciphered in full\b|'
                       r'\bsolved \(\d|\bsolved \d{1,2} [A-Z][a-z]+ \d{4}', re.I)
+PROFILE_FINISHED = {'read', 'read in part', 'already solved', 'not a cipher'}    # profile.schema.json outcome.class
 NOT_FINISHED = re.compile(r'status:\s*\**\s*(in progress|open|unsolved|attempted|stuck|blocked|no write-?up)', re.I)
 
 def target_dirs():
@@ -121,8 +122,14 @@ def target_dirs():
         if not notes.exists(): continue
         head = '\n'.join(read(notes).splitlines()[:40])
         m = FINISHED.search(head)
-        out[d.name] = dict(finished=bool(m) and not NOT_FINISHED.search(head),
-                           why=(m.group(0).strip() if m else ''), mtime=notes.stat().st_mtime)
+        why = m.group(0).strip() if m else ''
+        if not m:
+            # the profile's outcome counts too: contributed NOTES often say "58 of 70 cipher words read" and never
+            # use the wording above, and 34 finished targets went unflagged that way until 18 Dec 2026 (#2618)
+            try: cls = (json.loads(read(d / 'profile.json') or '{}').get('outcome') or {}).get('class')
+            except ValueError: cls = None
+            if cls in PROFILE_FINISHED: why = f'profile.json outcome.class "{cls}"'
+        out[d.name] = dict(finished=bool(why) and not NOT_FINISHED.search(head), why=why, mtime=notes.stat().st_mtime)
     return out
 
 # ---------------------------------------------------------------------------
@@ -963,7 +970,7 @@ def audit(brief=False):
     for e in cat: print(f'   #{e.get("id")} {str(e.get("title", ""))[:60]}  (outcome: {e.get("outcome")})')
     problems += len(cat)
 
-    # 4. site pages / results.json / manifest drift, and the README tables written from results.json
+    # 4. site pages / results.json / manifest drift, and the RESULTS.md tables written from results.json
     drift = []
     for s in sorted(set(pages) - SURVEYS - listed_slugs): drift.append(f'docs/{s}.html is in the manifest but results.json has no record linking it')
     # a 'This page has moved' stub left where a target was split or renamed is not a write-up
@@ -973,8 +980,8 @@ def audit(brief=False):
     for s in sorted(set(pages) - set(images) - SURVEYS): drift.append(f'{s} has no IMAGES entry (add one, or None)')
     import _results as R
     drift += [f'results.json: {x}' for x in R.problems()]
-    if R.sync_readme(check=True): drift.append('README.md Results tables differ from results.json: run python docs/_results.py')
-    print(f'D. Manifest / results.json / README / docs drift: {len(drift)}')
+    if R.sync_results(check=True): drift.append('RESULTS.md differs from results.json: run python docs/_results.py')
+    print(f'D. Manifest / results.json / RESULTS.md / docs drift: {len(drift)}')
     for x in drift: print('   ' + x)
     problems += len(drift)
 
@@ -1315,7 +1322,7 @@ if __name__ == '__main__':
             sys.exit(gate(write_baseline='--write-baseline' in args))
         elif args[:1] == ['--reviewed'] and len(args) > 1:
             sys.exit(mark_reviewed(args[1:]))
-        elif len(args) == 1 and re.fullmatch(r'[a-z0-9-]+', args[0]):
+        elif len(args) == 1 and re.fullmatch(r'[a-z0-9_-]+', args[0]):
             sys.exit(0 if check_slug(args[0]) else 1)
         else:
             print(__doc__); sys.exit(2)

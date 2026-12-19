@@ -1,0 +1,57 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "bonde1675code246 v1: Viktor Kvant's System 2 table, unchanged, on 113R cipher lines L19-L33 (301 groups, never decoded) against the period gloss of the same passage",
+ "measured_at": "2026-12-07T08:21:30Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "34d863a4656c03a80faf5eb4026a7e0f446340698f82cfc7ce54b970411db4b6",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "493b9c12ab945472846f8f4078d9cbbfbcc6b6fd5fd94a4244ec71d008bb5967",
+  "PREREG_v1.md": "93f1f03f121f956d8be70b7ab7fc0c169deb2a196af909c40b5c18df8aa411ba",
+  "key_v1.tsv": "134b00a7b6432ca2d6026eaf6b6dd6f9deb500c94e77dcb8b678b91e6eaf3e11",
+  "holdout_v1.txt": "c9ebab124e568b24d78812eb7df35e9f6abbdadc65408dcf0959cb5bc0aaac1a",
+  "reference_v1.txt": "6c65cb2ae0757ddb64eb3706fefd0133469197fbb4434c77b245fa24e64d4f31",
+  "REFERENCE-G05-G20.txt": "96e9e2715d1176f9122c8aedbea7a5058c22259e9d767bd249793e76f1bddc23",
+  "REFERENCE-G05-G20-lignes.tsv": "bcb064314b8138a224e8cd0608a43734ea1298a8f01a27fc39a9c6d20911982d",
+  "../transcriptions/113R_L19-L33_final.tsv": "d428dfd358ae68a7eb33528d96ef89c2cf1862427b789eaf77665ab64aa9e391",
+  "../transcriptions/113R_L19-L33/passA.tsv": "ff0f463447cb7512cd403466b216eba1ffe23b53be1a8c60a6b1f77fb389e274",
+  "../transcriptions/113R_L19-L33/passB.tsv": "fe05f0198b6b46425f627121395ba2230c492dd25e2cfa1042bf99e097dc4a65"
+ },
+ "git": {
+  "manifest_commit": "42a3e20f5f63106c9b52f1a4e0f0da7567f8fb38",
+  "manifest_commit_on_remote": [
+   "fork/dudout/bonde1675code246-held-out"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "42a3e20f5f63106c9b52f1a4e0f0da7567f8fb38"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 301,
+ "coverage": 0.9535,
+ "score": 0.7484,
+ "controls": {
+  "n": 200,
+  "seed": 1676000,
+  "best": 0.2893,
+  "p95": 0.239,
+  "mean": 0.1556,
+  "sd": 0.0486,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 12.19,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

@@ -1,6 +1,6 @@
 # The Times, Black Seal personal notice, 29 August 1874 (catalogue 10607)
 
-Status: decoded, not read (15 Dec 2026). A shared Vigenere key recovered from the ciphertext, with fitted phase breaks, by emelele (issue #2414, with OpenAI Codex); the text is read in fragments only. Not on the site yet: write-up owed.
+Status: in progress (18 Dec 2026). Decoded, not read: a shared Vigenere key recovered from the ciphertext, with fitted phase breaks, by emelele (issue #2414, with OpenAI Codex); the text is read in fragments only (6 of 21 words as sense, the contributor's count). Not written up yet, because workable steps remain: the sibling Black Seal notices (30 Sept, 29 Jan and 23 Jan 1875, as the contributor cites them) are in the same public OCR corpus and were not opened, and the key-rebuild (refitting the phase breaks on all notices together) and retry steps were not done. The share is under the 80% of the open-avenues tier, and the OCR gaps alone do not block those steps (write-up review, 18 Dec 2026).
 
 ## The notice
 
@@ -29,7 +29,7 @@ With the project's en-modern model alone, RICE ranks 58th on the August text and
 
 ## Escalation
 
-- [x] siblings: the other Black Seal notices (30 Sept, 29 Jan, 23 Jan 1875) are cited by the contributor; not opened here
+- [ ] siblings: the other Black Seal notices (30 Sept, 29 Jan, 23 Jan 1875) are cited by the contributor; not opened here (workable: they are in the same OCR corpus)
 - [n/a] clear-pages: newspaper notice, no clear copy exists
 - [x] known-keys: RICE is the key; no earlier solution found in the contributor's searches
 - [x] print: Palmer's Agony Column not consulted; the web search of the review found nothing but the issue

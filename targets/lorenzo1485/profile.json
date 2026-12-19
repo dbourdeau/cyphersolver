@@ -1,0 +1,234 @@
+{
+ "schema_version": 1,
+ "target": "lorenzo1485",
+ "title": "\"Magnifico Lorenzo\" cipher letter with news from Naples, c. 1485 (ASF MAP LXXII doc. 216)",
+ "documents": [
+  {
+   "id": "map72_216",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LXXII, doc. 216 (recto and verso)",
+   "date": "undated (c. 1485, from the news from Naples)",
+   "year": 1485,
+   "country": "Italy",
+   "route": "unknown -> Lorenzo de' Medici (Florence)",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 2790,
+    "distinct": 305,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "ASF MAP IIIF A0000517-518.ptif, 1272x1795 (server maximum), riproduzione 79626-79627",
+    "image_quality": "poor",
+    "notes": "Sonnet subagent, line by line on 2.5x crops; 1,094 of 2,654 cipher tokens marked uncertain; spot checks by the solving model: ~85% sign agreement on v15, ~70% on r03. --measure counts include clear words and superscript-fused tokens."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Sign cipher of digits (8, 1, 5, 7, 4, 0, 3, 9 most frequent) and cursive letter-like signs (n, m, o, b, z, y, u, a big-loop sign, a dotted circle) between clear Italian passages; small superscript letters (o, m, w, s, n, so) over some signs, not consistent per sign. About 70 distinct base shapes as transcribed (inflated by transcription noise). Homophony likely, not shown.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 72,
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No edition or web source found for this letter (catalogue vetting 6 Nov 2026; web search 18 Dec 2026). The printed inventory does not flag it as cipher.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "None on the cipher; a coordinator agent assigned the target and the transcription route.",
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18",
+  "models": [
+   "Claude Opus (solving)",
+   "Claude Sonnet (transcription subagent)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Tried to fetch the recto and verso images (IIIF A0000517/518.ptif) by curl and in Chrome: the ASF server and cultura.gov.it refused TCP connections from 13:58 to past 14:25; polled every 1-2 minutes. No cached copy in the checkout.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "technique": [
+    "other"
+   ],
+   "what": "Prior-art web search on the shelfmark, Naples and Lorenzo: nothing on this letter.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Server back; fetched 216 recto/verso (1272 px maximum), neighbours 215 and 217, LXXII 178-188 key sheets (A0000417-454), CXIX 115-127 rectos, CXXIV 184 recto.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Neighbours 215 (1514 code with its own gloss) and 217 (Latin recipes) checked for a decipherment slip: none.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Sonnet subagent transcribed both sides sign by sign to a shape legend (sign_legend.md): 52 lines, 2,654 cipher tokens, 41% marked uncertain. Spot-checked on two lines (about 85% and 70% agreement).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Compared the sign set with the alphabets of MAP LXXII 179-188, CXIX 115-127 and CXXIV 184 by eye; applied LXXII 184 (key184_K427.tsv), LXXII 179 (key179_K419.tsv, -4.34/char) and CXIX 124 (key_cxix124.tsv) by shape: no Italian from any.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "Homophonic simulated annealing on it-cinquecento 4-grams (anneal.py): without a frequency term it collapses to 'iiii'; with a unigram KL penalty best -2.938/char.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Same anneal on the shuffled tokens: -2.963/char, so the real result carries no signal at this transcription quality.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Checked the IIIF and IIP endpoints for a larger scan: Max-size 1272x1795, 6 levels; larger sizes are only upsampled.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Second blind Sonnet reader on r02-r07 and v13-v17 (transcription_b.txt); aligned with reader A by agree.py: 247 of 615 positions agree (40.2%), kept in agreed.txt.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "other"
+   ],
+   "what": "Anneal on the agreed signs, plain and seeded with keys 179, 184 and CXIX 124: -0.67 to -0.76/char, overfitting segments of 2-4 signs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "other"
+   ],
+   "what": "Shuffled control on the agreed signs: -0.722/char, no different from the real runs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Key LXXII 184 re-read with cursive shape equivalences (key184_K427_v2.tsv) and applied to the full transcription: no Italian.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "crib",
+   "technique": [
+    "other"
+   ],
+   "what": "Dragged cambino, napoli, bombarde, danari, re ferdinando and duca di calabria over the full and the agreed transcription (crib.py): hundreds of consistent positions, none selected.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "statistics",
+   "technique": [
+    "other"
+   ],
+   "what": "Nomenclator test: digits are 51% of signs with geometric run lengths (alphabet signs); the pairs 1-0, 1-1, 1-2, 1-3, 1-6 are enriched 2-4x over chance, matching key LXXII 184's code numbers for Papa, Re di Napoli, Viniziani, Fiorentini and Duca di Calabria. Recorded as a lead only.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Shape-by-shape comparison of line v15 with the key LXXII 184/188 alphabet (img/cmp_v15_k184.jpg): the letter's commonest groups (double-bowl uu sign, hanging triangle, 'n o b') have no counterpart; the shared shapes give 'iirussi?ecc r' (184) and 'fe?uppdfaccb' (179). The 10/11/16 name-code test could not be run in context. Stopped: blocked on legibility at 1272 px.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "verification": [],
+  "method_basis": "No key recovered and no external key matched; two blind readers agree on 40% of signs at the only online resolution (1272 px), too few for a ciphertext-only solve. Lead: enriched digit pairs 10, 11, 12, 13, 16 match key LXXII 184's name codes (Papa, Re di Napoli, Viniziani, Fiorentini, Duca di Calabria)."
+ }
+}

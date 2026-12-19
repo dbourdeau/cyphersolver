@@ -127,12 +127,18 @@ html:not(.js) .frontispiece {display:block;min-height:0}
   position:static;transform:none;display:flex;align-items:center;gap:3%;width:var(--spread);
   margin:auto;border:0;border-radius:0;box-shadow:none;background:none;padding:1.7rem 0;
 }
-.ledger .herostats {color:#c1cad3}
+.ledger .herostats {color:#c1cad3;display:grid;grid-template-columns:1.45fr 1fr 1fr 1fr}
+.ledger .herostats small {display:block;color:#adbaca;margin-top:.2rem;font-size:.8em}
+.progress-summary{padding:.25rem 0 1rem;margin:0 0 1.3rem;border-bottom:1px solid var(--rule)}
+.progress-summary h3{margin:.25rem 0}
+.progress-summary p{margin:.45rem 0 .7rem;max-width:70ch}
+.progress-summary meter{display:block;width:100%;height:1.25rem;accent-color:var(--gold)}
+.progress-summary summary{cursor:pointer;color:var(--gold);font-family:var(--ui)}
+
 .ledger .herostats a {
   flex:1;display:block;position:relative;padding:0 2%;text-align:center;line-height:1.45;
   white-space:normal;border-color:var(--hairline);
 }
-.ledger .herostats a:nth-child(2) {flex:1.5}
 .ledger .herostats a:first-child {padding-left:0}
 .ledger .herostats a:hover {background:none;color:white}
 .ledger .herostats b {
@@ -200,7 +206,9 @@ html:not(.js) .frontispiece {display:block;min-height:0}
   .shift {margin-top:.85rem;font-size:.65rem;gap:.36rem}
   .shift button {width:40px;height:40px}
   .ledger .herostrip {display:block;padding:1.2rem 0 .6rem;width:95%}
-  .ledger .herostats {grid-template-columns:1fr 1.35fr 1fr}
+  .ledger .herostats {grid-template-columns:1fr 1fr;row-gap:.9rem}
+  .ledger .herostats a:nth-child(even) {border-right:0}
+  .ledger .herostats a:nth-child(odd) {border-right:1px solid var(--hairline)}
   .ledger .herostats a {padding:0 .4rem;font-size:.73rem;line-height:1.3}
   .ledger .herostats b {font-size:1.75rem}
   .ledger .herostrip .randbtn {margin:.4rem auto 0}
@@ -414,9 +422,12 @@ body:has(.ms-bg) .cards.featured .card {
   padding-bottom:3.3rem;box-shadow:none;
 }
 body:has(.ms-bg) .cards.featured .card:hover {border-color:var(--gold)}
-body:has(.ms-bg) .cards.featured .card .thumb[src="perf844_print.jpg"]{object-position:left center}
 body:has(.ms-bg) .cards.featured .card .thumb {
   height:auto;aspect-ratio:1.98;object-position:center 38%;margin-bottom:1.45rem;
+}
+body:has(.ms-bg) .cards.featured .card .thumb[src="perf844_papyrus.jpg"] {
+  box-sizing:border-box;padding:.65rem;background:var(--bg2);
+  object-fit:contain;object-position:center;filter:none;transform:none;
 }
 .featured .card .eyebrow {align-items:flex-start;flex-direction:column;gap:.6rem;font:600 .7rem/1.45 var(--ui);letter-spacing:.105em;color:var(--gold)}
 .featured .card .eyebrow .st {line-height:1.3;font:500 .74rem/1.4 var(--ui);letter-spacing:0;padding:.2rem .6rem}

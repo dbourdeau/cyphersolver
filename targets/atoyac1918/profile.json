@@ -164,7 +164,8 @@
       "what": "Separated words and supplied punctuation and accents. Kept extricta as transmitted. Both copies end with a rank alone.",
       "result": "worked"
     },
-    {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.", "result": "worked"}
+    {"date": "2026-12-14", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 270 tokens, 26 types, es-modern order 4: reading -2.163 per letter; random keys -7.029 (z 7.0); key annealed onto shuffled ciphertext best -3.506 (mean -3.702, z 15.5); annealer on the real text -2.67. Verdict: pass.", "result": "worked"},
+    {"date": "2026-12-17", "kind": "verification", "what": "Issue #2633 (Vincent Johansson, OrjanLax345, AI-assisted): the incoming telegram DLXXIII.2.41.39-41 (Rodríguez to Gral. S. G. Mariscal, 21 Jan 1918, Clave atoyac) decoded with key.tsv unchanged: 58 groups, defeccionó capitán Eliseo Pacheco, pasándose, enemigas, T. G. Z. (unidentified initials, 17 = z untested by a word), des[a]rmada; 6 of 8 cipher words sure. Reproduced at the round-14 review on scans .0001 and .0003. Held-out for the key (no new value); spells Eliseo with 10; supports Mariscal as the sender of the replies. Not added to the 45 of 46 count.", "result": "worked"}
   ],
   "outcome": {
     "validation": {"date": "2026-12-14", "model": "es-modern", "file": "validation.tsv", "tokens": 270, "types": 26, "tokens_per_type": 10.38, "score": -2.163, "nulls": {"random keys": {"n": 200, "mean": -7.029, "sd": 0.698, "max": -4.987, "z": 7.0, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.702, "sd": 0.099, "max": -3.506, "z": 15.5, "p": 0.1429}}, "power": -2.67, "verdict": "pass", "notes": "claimed per-occurrence score -2.163; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.67"},
@@ -189,6 +190,13 @@
         "role": "solution",
         "date": "2026-12-13",
         "note": "Craig Vander Galien, with Gemini and Codex. The source was identified in the Cyphersolver Mexico survey, catalogue 1468."
+      },
+      {
+        "who": "johansson",
+        "role": "verification",
+        "date": "2026-12-17",
+        "note": "found and decoded the incoming telegram DLXXIII.2.41.39-41 in the same key (held-out check; Eliseo with 10; addressed to Mariscal)",
+        "source": "issue #2633"
       }
     ],
     "texts": [

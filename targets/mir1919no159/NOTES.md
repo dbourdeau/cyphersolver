@@ -28,7 +28,7 @@ The order was saved locally before scoring the reserve. Its five-letter score is
 
 ### Groups kept out of the search
 
-All six irregular fields below were replaced with blanks before the width screens. Their letters had zero exposure in these fits. Alignments and proposed spellings were chosen afterwards. The following are the internal review's spot comparisons, not new key assignments or blind word scores. The grid keeps all 30 blanks.
+All six irregular fields below were replaced with blanks before the width screens. Their letters had zero exposure in these fits. Alignments and proposed spellings were chosen afterwards. The following are the internal review's spot comparisons, not new key assignments or blind word scores. The grid keeps all 30 blanks of these six fields (35 with the lost quintet before aukvi).
 
 | Field | Column and rows, zero based | Agreement with proposed letters |
 |---|---|---|

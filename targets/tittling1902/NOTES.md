@@ -119,6 +119,17 @@ This folder follows all four. A `reading_review` (grade A, PR #1975 review by an
 - `Gstt` (line 6) - read: s, giving Gott; checked: image, decode, transcription; the second sign is not clear. Witness A has Grtt and witness B Iztl. With r the word would be Grtt, which is not a word.
 - Closing `[&|h] [N|M]. [H|X|K].` (line 6) - read: not expanded; checked: image, decode, transcription; witness A has & M H and witness B L N X. Initials, outside the count.
 
+## Verification by Brice Dudout (issue #2589, 17 Dec 2026)
+
+Blind transcription of the whole message from the 1600 x 1032 image (same file, sha256 a92e81e2...), then the key,
+then this folder (with AI agents): 139 of 148 signs agree at first reading, 145 with the doubtful signs. The three raw
+disagreements (an extra z-shaped sign in `mnglksaaln`, which is the ligature hook; `dfl` "die"; `kfaa` "kimm") were
+resolved in favour of this reading on enlargement. Word 14 stays unread: the image fits `nlih`, not `nscu` ("noch").
+Form remarks that change no word: the third sign of `Ef?bculn` (Liebchen) looks more like e than l (the writer may
+have left it unenciphered), the same weaker doubt in `Wf?`; the a/o signs in Nachmittag, besten, Hast and es all
+have the a-shape and only the sense gives o (= s); [Uhr] cannot be decided on the image; the inserted `alfn` fits a
+caret insertion; the final initials' punctuation is confirmed, not the letters. No key value changed.
+
 ## Remaining gaps
 
 - Word 6, U[h|f]r, given as [Uhr] - blocker: needs-physical-access; under the key the signs give Hur or Hir. The writer either wrote h, leaving *Uhr* in clear with a Kurrent h, or slipped. The middle sign is ambiguous in the only public image (1600 px). Only the original card or a better scan can settle it.

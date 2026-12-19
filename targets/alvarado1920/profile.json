@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "alvarado1920",
+ "title": "Salvador Alvarado to Álvaro Obregón, 8 October 1920: a telegram in the Palermo key (catalogue 5507)",
+ "documents": [
+  {
+   "id": "5507",
+   "read": "read in part",
+   "shelfmark": "FAPECFT, Fondo Álvaro Obregón, inv. 2046, Fondo Álvaro Obregón",
+   "date": "1920-10-08",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "Salvador Alvarado (Mexico City) → Álvaro Obregón, quoting a telegram in the Palermo key via the consulate at El Paso",
+   "language": "Spanish and English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No matching clear decipherment used."
+   },
+   "length": {
+    "tokens": 386,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_5507.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/2522/download#page=18",
+    "notes": "Transcribed from the UNM facsimile with AI tools under akmathes's direction (PR #1893); the other passes are in witnesses/5507.md. No person has compared it with the scan; not reopened in the integration of 17 Dec 2026.",
+    "image_quality": "fair"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Palermo: reciprocal letter substitution in thirteen pairs (card PALERMOBCDFGH over IJKNQSTUVWXYZ), sent in five-letter groups between clear phrases.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "keyword-derived",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "unknown",
+   "found": "not found",
+   "used": false,
+   "where": "No reading of this telegram in the GitHub submissions #1845, #1854, #1857, #1861, #1883 and #1902 (review of #1893, 11 Dec 2026). Fabela's Documentos históricos and Narváez (2019) not seen by the contributor or the reviewers."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "key from archive"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Allen Matheson (akmathes) directed the work and filed issue #1885 and PR #1893; Claude and ChatGPT/Codex produced and checked it under his direction. No human image-to-text audit is recorded.",
+  "tools": [
+   "replay.py (PR #1893)",
+   "counts.py",
+   "docs/_replay.py",
+   "docs/_check_profile.py"
+  ],
+  "models": [
+   "Anthropic Claude",
+   "OpenAI ChatGPT/Codex"
+  ],
+  "first_date": "2026-12-10",
+  "last_date": "2026-12-17"
+ },
+ "solution": [
+  {
+   "date": "2026-12-10",
+   "kind": "transcription",
+   "what": "akmathes: transcribed the cipher body of UNM 2522 p. 18 from the facsimile with AI tools; a second blind pass is in witnesses/5507.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring"
+   ],
+   "what": "akmathes: reciprocal substitution fit on the English-language part of 5507 alone, closed reciprocally, then scored on the 99 Spanish letters held out (-6.191 log10 per five-gram; best of 1,000 shuffles -7.119, of 1,000 random reciprocal keys -7.437; plant 381/381).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "akmathes: found the Palermo key card in the fonds (FAPECFT inv. 4064, UNM 4490 pp. 1-2); its thirteen pairs equal the fitted key (checked again by the review of #1893, 11 Dec 2026).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "reading",
+   "what": "akmathes: edited reading and translation with every repair marked; 45 of 73 cipher words read exactly.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Split from PR #1893 (head 93691b94c) into this folder, one key per folder: 5507. Files copied byte for byte (SHA256SUMS.txt); replay.py --check and docs/_replay.py --check reproduce every literal with every difference marked; counts.py recounts the readings.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Reading review of 5507 by an AI agent for the maintainers: each reading and translation read as sentences and graded B (coherent, raw literal normalised); scans not opened.",
+   "result": "worked"
+  },
+  {"date": "2026-12-18", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 385 tokens, 25 types, es-modern order 4: reading -2.933 per letter; random keys -7.954 (z 7.8); key annealed onto shuffled ciphertext best -4.44 (mean -4.513, z 26.4); annealer on the real text -3.784. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Escalation before a write-up (round 12): for each repaired word of 5507 the cipher letters the reading needs were computed under the Palermo card and compared with the transcription (replay.tsv). Most differences are pairs of shapes easily confused in reading the form (c/e four times, o/n, h/k and i/y twice each, m/n, c/k, b/k, x/z, g/y, u/q, y/r once each); the rest are missing letters. The repairs are not among the transcription doubts checked on the image, so they may be misreadings of the scan, not slips on the form. Catalogue entry 5507 also links an El Colegio de Mexico copy (repositorio.colmex.mx pdf_viewer 4t64gq62q p. 19), not opened here. Target left in progress: the 24 repaired words are workable; 62% read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Brice Dudout (with AI agents): the scan (UNM 2522, p. 18, the largest size served) re-read at the letters of the repaired words, in two passes. Seven letters corrected where both passes read the same shape and the scan shows it clearly: jwtnb > jwtmb, jocnw > joenw, w?jp > wnjp, obpcp > obpep, w?vkj > wnvkj, cnmyb > enmyb, cotyt > eotyt. declaraciones and George become the exact key output: 26 holes instead of 28, 64.4% read instead of 61.6%. In 14 of the remaining repaired words the scan shows the letter in the transcription, so they look like slips in transmission or typing and the repair stays marked. The reader knew the transcription and the reading before the passes (not blind). The El Colegio de Mexico copy is the same sheet recompressed, not a second copy. Key and controls unchanged; outcome.validation left as recorded on 17 Dec (a local re-run of docs/_validate.py on the regenerated validation.tsv also passes).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {"validation": {"date": "2026-12-18", "model": "es-modern", "file": "validation.tsv", "tokens": 385, "types": 25, "tokens_per_type": 15.4, "score": -2.933, "nulls": {"random keys": {"n": 200, "mean": -7.954, "sd": 0.646, "max": -5.936, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.513, "sd": 0.06, "max": -4.44, "z": 26.4, "p": 0.1429}}, "power": -3.784, "verdict": "pass", "notes": "claimed per-occurrence score -2.933; polyphony 0.0; 1 unread tokens left out; annealer on the real text from random keys reached -3.784"}, 
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "akmathes fitted the reciprocal key to the ciphertext of 5507 (English-only fit, Spanish held out) and then found the Palermo key card in the same fonds (UNM 4490), whose thirteen pairs equal the fit.",
+  "key_evidence": "The key card in the fonds (FAPECFT inv. 4064, UNM 4490) gives the same thirteen pairs; the Spanish letters held out of the fit score far above shuffles and random keys (controls.json).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": ["key confirms", "matched control", "statistical test"],
+  "fraction_read": 0.6438,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_5507.md cipher spans: 47 of 73 cipher words read exactly, 26 holes (counts.py); clear words and the [...] of unknown extent not counted.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "akmathes",
+    "role": "solution",
+    "date": "2026-12-11",
+    "note": "Recovered the Palermo key from the ciphertext, matched it to the key card in the fonds, transcribed, decoded, read and translated 5507 (with AI tools).",
+    "covers": "5507",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/1893"
+   }
+  ],
+  "key_file": "keys/palermo.json",
+  "texts": [
+   {
+    "doc": "5507",
+    "label": "5507 · Salvador Alvarado → Álvaro Obregón · 1920-10-08 (receipt)",
+    "state": "read in part",
+    "language": "es",
+    "transcription": "transcription_5507.txt",
+    "decryption": "decryption_5507.txt",
+    "reading": "reading_5507.md",
+    "translation": "translation_5507.md",
+    "cipher_markup": "⟦⟧",
+    "summary": "Relays a request for an Obregón interview with George Creel about U.S. relations and Article 27.",
+    "note": "The opening NPUE and several bilingual transmission slips persist. The passage in English is the sender’s own language there. The v2 reading retains an already clear repetition «de recibir». Counted by counts.py.",
+    "cipher_words": 73,
+    "holes": 26,
+    "read_share": 0.6438,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #1893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "reader_kind": "model",
+     "independent": true,
+     "note": "Read reading_5507.md and translation_5507.md as sentences: the English inside the cipher (Creel's interview, Article 27) and the Spanish clauses read as connected sentences; most holes are one or two letters; the closing clause '[decidiráse] [el] [reconocimiento] [del] gobierno' is reconstructed from a damaged literal and is the weakest part. Checked against the transcription and key by replay.py and docs/_replay.py (every difference marked). Scan not opened by the reviewer."
+    }
+   }
+  ],
+  "gaps": [
+   {
+    "item": "eibn (decoded npue) after 'de [Estados] Unidos', [...] in the reading",
+    "blocker": "needs-physical-access",
+    "detail": "legible letters with no sense under the card; only another copy (the El Paso consulate's) could show a slip or an indicator"
+   },
+   {
+    "item": "24 repaired words in the cipher spans, most of one or two letters",
+    "blocker": "workable",
+    "detail": "most needed letters differ from the transcribed ones by an easily confused shape: re-read the scan at each, and open the El Colegio de Mexico copy named in catalogue 5507"
+   },
+   {
+    "item": "w?jp, n?pvt, w?vkj and the doubtful shapes under Transcription doubts",
+    "blocker": "illegible",
+    "detail": "faint or overtyped type on the only copy"
+   },
+   {
+    "item": "[decidiráse] [el] [reconocimiento] [del]",
+    "blocker": "needs-physical-access",
+    "detail": "damaged literal with no parallel"
+   }
+  ]
+ }
+}

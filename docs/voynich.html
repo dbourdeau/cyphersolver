@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Voynich manuscript: language, cipher or meaningless text</title>
 <meta name="description" content="Statistical tests on the Voynich manuscript (Beinecke MS 408); no text was obtained. The book is a genuine 15th-century object." data-full="Statistical tests on the Voynich manuscript (Beinecke MS 408); no text was obtained. The book is a genuine 15th-century object. Plaintext, simple substitution, transposition and abjad renderings of eleven European languages are excluded by character entropy across three transliterations; a verbose encoding and slot-preserving meaningless generation remain, about even. With the statistics tables, the generator comparison, the Currier A/B analysis and five tests that would decide the question.">
-<link rel="stylesheet" href="style.css?v=5702de86">
+<link rel="stylesheet" href="style.css?v=9e902955">
 <meta name="date" content="2026-09-15">
-<meta name="last-modified" content="2026-12-15">
+<meta name="last-modified" content="2026-12-18">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -21,7 +21,7 @@
 <meta property="og:description" content="Statistical tests on the Voynich manuscript (Beinecke MS 408); no text was obtained. The book is a genuine 15th-century object.">
 <meta property="og:image" content="https://cyphersolver.com/voynich_f34r.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Voynich manuscript","description":"Statistical tests on the Voynich manuscript (Beinecke MS 408); no text was obtained. The book is a genuine 15th-century object.","url":"https://cyphersolver.com/voynich.html","mainEntityOfPage":"https://cyphersolver.com/voynich.html","inLanguage":"en","image":["https://cyphersolver.com/voynich_f34r.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-09-16T00:45:12Z","dateModified":"2026-12-15"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"The Voynich manuscript","description":"Statistical tests on the Voynich manuscript (Beinecke MS 408); no text was obtained. The book is a genuine 15th-century object.","url":"https://cyphersolver.com/voynich.html","mainEntityOfPage":"https://cyphersolver.com/voynich.html","inLanguage":"en","image":["https://cyphersolver.com/voynich_f34r.jpg"],"isPartOf":{"@type":"WebSite","name":"Cyphersolver","url":"https://cyphersolver.com/"},"author":[{"@type":"Person","name":"Daniel Bourdeau"}],"datePublished":"2026-09-16T00:45:12Z","dateModified":"2026-12-18"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Write-ups","item":"https://cyphersolver.com/writeups.html"},{"@type":"ListItem","position":3,"name":"Voynich","item":"https://cyphersolver.com/voynich.html"}]}</script>
 <!-- social:end -->
 </head>
@@ -60,7 +60,7 @@
   <p class="kicker">Beinecke MS 408 &middot; unknown script &middot; early 15th century &middot; working notes, September&ndash;October 2026</p>
   <h1>The Voynich manuscript: tests of the language, cipher and meaningless-text hypotheses</h1>
   <p class="sub">A genuine early-15th-century book. No text was obtained, and no published decipherment survives blind testing. Statistical tests on the transliteration exclude plaintext and simple substitution, transposition or abjad renderings of eleven European languages. Real ciphers used in 15th-century Italy, measured the same way, look nothing like it. What remains is an encoding of rigid glyph groups (a verbose cipher) or structured meaningless text; the evidence leans slightly to meaningless text.</p>
-  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-15">15 September 2026</time> &middot; updated <time datetime="2026-12-15">15 December 2026</time></p>
+  <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-09-15">15 September 2026</time> &middot; updated <time datetime="2026-12-18">18 December 2026</time></p>
 <p class="outcome">Method: <a href="glossary.html#notsolved" title="not solved">not solved</a> &middot; Extent: text not obtained</p><!-- /outcome -->
 <div class="seal stuck" aria-hidden="true"><span>not solved</span></div>
 </section>
@@ -82,7 +82,7 @@
 <p>This is not a decipherment. The question was whether the text is meaningless, enciphered or a language, and how far public data can push that in one session. Five literature sweeps, one per hypothesis or evidence class, produced <code translate="no">SOURCES.md</code>. Six computational tests, <code translate="no">a1</code> to <code translate="no">a6</code>, ran on the ZL transliteration against natural-language corpora and implemented hoax generators. A separate agent re-ran every test adversarially (<code translate="no">v_a1</code> to <code translate="no">v_a6</code>) and corrected several; corrected figures are quoted. Two baseline scripts written before the agents ran reproduce the a1 and a2 headlines: h2 of 2.32 bits in raw EVA without spaces, Zipf slope &minus;1.04, adjacent repeats 0.81%.</p>
 <p><strong>October 2026 update.</strong> Four follow-up analyses written in September but never folded into this page are now in it, each re-run and checked: <code translate="no">v_b1</code> to <code translate="no">v_b3</code> by separate agents, <code translate="no">v_b4</code> by its September checking script, which had never been run: <code translate="no">b1</code> re-segmentation (section 02), <code translate="no">b2</code> long-range and page-level structure (section 08), <code translate="no">b3</code> a fixed battery of 37 items run on every candidate generator (section 06), <code translate="no">b4</code> higher-order entropies and intervals (section 03). Three new analyses answer points raised by RBA&rsquo;s post <a href="https://goflaw.substack.com/p/not-deciphering-the-voynich-manuscript" rel="noopener">&ldquo;Not deciphering the Voynich manuscript&rdquo;</a> (22 September 2026) and a reader&rsquo;s note on it: <code translate="no">c1</code> adds constructed languages, the lowest-entropy natural languages and Markov chains (sections 03, 04, 06); <code translate="no">c3</code> measures real 15th-century ciphertexts from this project&rsquo;s own targets (section 07); <code translate="no">c2</code> draws the charts. Every September number was reproduced from fresh downloads of the same corpora; the Italian control had to be re-anchored, since its source file had been rebuilt in a different order (section 13).</p>
 <p><strong>(S)</strong> marks a number computed this session by a named script; <strong>(L)</strong> one quoted from the literature, with source and year. Judgement carries an asterisk.</p>
-<p><strong>Data (S).</strong> ZL3b-n, the Zandbergen&ndash;Landini EVA transliteration (voynich.nu, 13 May 2025), paragraph text only: 34,116 tokens after dropping words with unread or extended-EVA glyphs, about 10,750 in Currier A and 22,900 in B, 7,236 word types. Cross-checked on RF1b-er, IT2a, GC2a (v101) and CD2a (Currier). The 2,463 uncertain spaces were treated as breaks; joining them changes nothing material (v_a2). Language controls are single Gutenberg books and an OCR&rsquo;d 16th-century Italian corpus; since October also Bibles in low-entropy languages, Tatoeba sentences in constructed languages, and real 15th-century ciphertexts (sections 03 and 07). Entropies are plug-in; Miller&ndash;Madow moves h2 by at most 0.007.</p>
+<p><strong>Data (S).</strong> ZL3b-n, the Zandbergen&ndash;Landini EVA transliteration (voynich.nu, 13 May 2025), paragraph text only: 34,774 tokens after dropping words with unread or extended-EVA glyphs (34,116 before the parser fix of 28 October), 11,194 in Currier A and 23,033 in B, 6,986 word types. Cross-checked on RF1b-er, IT2a, GC2a (v101) and CD2a (Currier). The 2,463 uncertain spaces were treated as breaks; joining them changes nothing material (v_a2). Language controls are single Gutenberg books and an OCR&rsquo;d 16th-century Italian corpus; since October also Bibles in low-entropy languages, Tatoeba sentences in constructed languages, and real 15th-century ciphertexts (sections 03 and 07). Entropies are plug-in; Miller&ndash;Madow moves h2 by at most 0.007.</p>
 
 <h2 id="counter"><span class="num">02</span> Strongest counterargument first</h2>
 <p>Every character statistic assumes the transliteration, and that EVA spaces mark plaintext units. Latin re-segmented after every e, s and m moves 60% of the way to Voynichese slot rigidity, and Latin cut into vowel-final syllables is more rigid than Voynichese at equal length (S: v_a3). The exclusion therefore covers word-boundary-preserving encodings of eleven languages in modern orthography.</p>
@@ -2239,13 +2239,13 @@
 
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Daniel Bourdeau, “The Voynich manuscript”, Cyphersolver, posted 15 September 2026, updated 15 December 2026, repository commit caaabe7209, https://cyphersolver.com/voynich.html.</p>
-<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “The Voynich manuscript”, Cyphersolver, posted 15 September 2026, updated 15 December 2026, repository commit caaabe7209, https://cyphersolver.com/voynich.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-voynich,
+<p class="citetext">Daniel Bourdeau, “The Voynich manuscript”, Cyphersolver, posted 15 September 2026, updated 18 December 2026, repository commit 87f0c4ba9c, https://cyphersolver.com/voynich.html.</p>
+<p class="citebtns"><button type="button" data-copy="Daniel Bourdeau, “The Voynich manuscript”, Cyphersolver, posted 15 September 2026, updated 18 December 2026, repository commit 87f0c4ba9c, https://cyphersolver.com/voynich.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-voynich,
   author = {Daniel Bourdeau},
   title = {The Voynich manuscript},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 15 September 2026, updated 15 December 2026, repository commit caaabe7209},
+  note = {posted 15 September 2026, updated 18 December 2026, repository commit 87f0c4ba9c},
   url = {https://cyphersolver.com/voynich.html}
 }">Copy BibTeX</button></p>
 </details>
@@ -2255,6 +2255,6 @@
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="siena14.html" rel="prev">&larr; Siena no. 14, before 1429 before 1429</a><a href="florence1429.html" rel="next">Ricasoli 1423/24 1423 or 1424 &rarr;</a><a href="https://github.com/dbourdeau/cyphersolver/issues/new?template=verification.yml&amp;title=Verification%3A+voynich&amp;page=https%3A%2F%2Fcyphersolver.com%2Fvoynich.html" rel="noopener">Contest or verify this reading &#8599;</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="site.js?v=5702de86"></script>
+<script src="site.js?v=9e902955"></script>
 </body>
 </html>

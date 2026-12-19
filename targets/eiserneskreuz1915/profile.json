@@ -124,7 +124,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "where": "3131 https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out the 3131 decryption on 16 December 2026, after the 15 December search. No prior reading of 3133 or 3134 was found in the sources checked. On 17 December 2026 the 3133 and 3134 pages showed a modern decryption by Mark Allan, December 2026, with the same key and raw output (absent on 16 December; priority and independence unknown).",
+      "where": "3131 https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition (modern decryption by Vincent Johansson, December 2026, as shown on ww1ciphers.com when checked on 16 December 2026). Daniel Bourdeau pointed out the 3131 decryption on 16 December 2026, after the 15 December search. No prior reading of 3133 or 3134 was found in the sources checked. On 17 December 2026 the 3133 and 3134 pages showed a modern decryption by Mark Allan, December 2026, with the same key and raw output (absent on 16 December; priority and independence unknown). Maintainer decision 17 Dec 2026: all three readings are classed read from existing decipherment, with our 15 Dec key search recorded as independent work.",
       "found": "after reading",
       "used": true
     },
@@ -212,6 +212,15 @@
       "kind": "literature search",
       "what": "Rechecked the three ww1ciphers.com records during the write-up. 3133 and 3134 now carry Mark Allan's modern decryption (December 2026; key EISERNES KREUZ, nulls BO and KA; raw output identical to ours; 3134 normalized as a full sentence). Not present on 16 December. Prior reading found for 3133 and 3134; classification and credit left to the maintainers.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Maintainer decision (Daniel Bourdeau, delegated, 17 Dec 2026): a reading of 3133 and 3134 is published on ww1ciphers.com by Mark Allan (December 2026, same key and raw output) and of 3131 by Vincent Johansson, so all three parts are classed read from existing decipherment and the target gets no write-up page (NOTES Status: no write-up; Perwich precedent). Our free search of 15 Dec is recorded as independent work; publication by others came first or alongside, and the pages give no day. Mark Allan credited as prior solution. No text, key or count changed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -222,8 +231,8 @@
     },
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "The NA to SA order came from a free search. For 3131 we use the existing decipherment classification after finding Vincent Johansson’s matching single transposition. See the separate parts.",
+    "method": "read from existing decipherment",
+    "method_basis": "Modern decryptions of all three messages are published on ww1ciphers.com (3131 by Vincent Johansson; 3133 and 3134 by Mark Allan, December 2026, same key EISERNES KREUZ and the same raw output). The NA to SA order was also found here by a free search on 15 December 2026, independently, and the 3131 variant by a separate search; the published readings came first or alongside, so the method is that of the existing decipherment. See the separate parts.",
     "contribution": [
       "key recovered"
     ],
@@ -256,6 +265,13 @@
         "date": "2026-12",
         "note": "Modern decryption of 3131 (single transposition, two R ranks exchanged) on ww1ciphers.com; found on 16 December 2026, after the 15-column route had been found here. Priority unknown (the page gives a month without a day).",
         "source": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition"
+      },
+      {
+        "who": "markallan",
+        "role": "prior solution",
+        "date": "2026-12",
+        "note": "Modern decryptions of 3133 and 3134 on ww1ciphers.com (December 2026): key EISERNES KREUZ (1 5 10 2 8 7 3 11 6 9 4 12 13), double transposition, nulls BO and KA; raw letters identical to ours. Seen here on 17 December 2026 (absent on 16 December); our free search of 15 December was independent. Order of publication unknown (the pages give a month without a day).",
+        "source": "https://www.ww1ciphers.com/message/shd-1k686-134-19150311-sa-v-na-1417-double-transposition"
       }
     ],
     "texts": [
@@ -339,16 +355,16 @@
       {
         "label": "NA to SA, 11 March",
         "records": "3133",
-        "method": "key recovered from ciphertext-only",
+        "method": "read from existing decipherment",
         "extent": "partial",
-        "basis": "The free search on both NA to SA bodies recovered the 13-column order."
+        "basis": "Mark Allan's modern decryption on ww1ciphers.com (December 2026) gives the same key and raw output. The free search on both NA to SA bodies here recovered the 13-column order independently on 15 December 2026."
       },
       {
         "label": "NA to SA, 12 March",
         "records": "3134",
-        "method": "key recovered from ciphertext-only",
+        "method": "read from existing decipherment",
         "extent": "none",
-        "basis": "Decoded, not read. The time fragment lacks statistical support in the lexicon test."
+        "basis": "Mark Allan's modern decryption on ww1ciphers.com (December 2026) gives the same key and raw output and normalizes it as a full sentence. Here: decoded, not read; the time fragment lacks statistical support in the lexicon test."
       },
       {
         "label": "PA to MA, 5 March",

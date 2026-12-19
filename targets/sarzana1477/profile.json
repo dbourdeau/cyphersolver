@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "target": "sarzana1477",
- "title": "Sforza informer at Sarzana, seven cipher letters on Ludovico Sforza, Tomasino Campofregoso and Corsica (ASMi cart. 1598)",
+ "title": "Sforza informer at Sarzana, eight cipher letters on Tomasino Campofregoso, messer Ludovico and Corsica (ASMi cart. 1598; undated, probably 1464-1468)",
  "documents": [
   {
    "id": "R5562",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 88 (DECODE R5562)",
-   "date": "5 December, year not written (probably 1477-1479)",
+   "date": "5 December; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -36,7 +36,7 @@
   {
    "id": "R5572",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 98 (DECODE R5572)",
-   "date": "13 March, year not written (probably 1477-1479)",
+   "date": "13 March; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -65,8 +65,8 @@
   },
   {
    "id": "R5573",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 99 (DECODE R5573)",
-   "date": "23 March, year not written (probably 1477-1479)",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 99, f. 150 (DECODE R5573, first cipher slip of three slips on the record)",
+   "date": "23 March; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -94,9 +94,39 @@
    "read": "read in part"
   },
   {
+   "id": "R5573b",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 99, f. 149 (DECODE R5573, second cipher slip; f. 148 is a slip in clear)",
+   "date": "23 May; undated, probably 1464-1468 (inference)",
+   "year": "unknown",
+   "country": "Italy",
+   "route": "Sarzana -> Milan",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Deciphered here."
+   },
+   "length": {
+    "tokens": 342,
+    "distinct": 30,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_R5573b.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "sign list by Jakub Frackiewicz (issue #2605; his repository commit 3d2a1f3, experiments/exp39_sforza_sarzana/signs_r5573.txt rows 7-12; made with Anthropic Claude), relabelled into this folder's sign names",
+    "image_quality": "good",
+    "notes": "Row 7 (du[b]itare: the crossed t, p) checked on the image by the PR review, 17 Dec 2026; the rest not compared with the image here."
+   },
+   "read": "read in part"
+  },
+  {
    "id": "R5575",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 101 (DECODE R5575)",
-   "date": "20 February, year not written (probably 1477-1479)",
+   "date": "20 February; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -126,7 +156,7 @@
   {
    "id": "R5576",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 102 (DECODE R5576)",
-   "date": "7 June, year not written (probably 1477-1479)",
+   "date": "7 June; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -156,7 +186,7 @@
   {
    "id": "R5577",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 103 (DECODE R5577)",
-   "date": "17 July, year not written (probably 1477-1479)",
+   "date": "17 July; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Sarzana -> Milan",
@@ -186,7 +216,7 @@
   {
    "id": "R5586",
    "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 112 (DECODE R5586)",
-   "date": "8 February, year not written (probably 1477-1479)",
+   "date": "8 February; undated, probably 1464-1468 (inference)",
    "year": "unknown",
    "country": "Italy",
    "route": "Florence -> Milan",
@@ -258,7 +288,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-11-15",
-  "last_date": "2026-11-15"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -313,66 +343,50 @@
    "what": "Names checked against reference works (Ludovico Sforza at Pisa 1477-79, Bona of Savoy regency, Tommasino Campofregoso of Sarzana, Milanese Corsica to 1481, Nicodemo Tranchedini at Genoa 1478, DBI).",
    "result": "partial"
   },
+  {"date": "2026-12-17", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 4324 tokens, 32 types, it-cinquecento order 4: reading -2.26 per letter; random keys -4.409 (z 6.6); key annealed onto shuffled ciphertext best -3.163 (mean -3.173, z 105.0); annealer on the real text -2.258. Verdict: pass.", "result": "worked"},
   {
-   "date": "2026-11-15",
-   "kind": "verification",
+   "date": "2026-12-17",
+   "kind": "reading",
    "technique": [
-    "statistical test",
-    "language-model scoring"
+    "contextual inference"
    ],
-   "what": "Statistical validation (docs/_validate.py): 4324 tokens, 32 types, it-cinquecento order 4: reading -2.252 per letter; random keys -4.198 (z 6.7); key annealed onto shuffled ciphertext best -3.122 (mean -3.134, z 93.0); annealer on the real text -2.252. Verdict: pass.",
+   "what": "Outside (issue #2605, Jakub Frackiewicz, with Claude): the second cipher slip of R5573 (f. 149, 23 May) found and read with the key unchanged; g = z (R5572 Zenoa/zenoese, Genoa, not Siena); open words re-read (che Iocante era, Andreot[o], famiglio, passeno, Sarzane); dating 1464-1468 from Piero di Cosimo, John of Anjou and Giovanni Cossa alive in the letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "PR review: his f. 149 rows decoded by our own code give his text letter for letter; relabelled, keyB2.json gives the same (decryption_R5573b.txt). On f. 150 his signs and ours agree on 252 of 260. All 27 occurrences of the sign g are z-places; key g: s -> z, decryptions regenerated by decrypt.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "Image checks of the proposed words: R5572 row 5 the sign after Andre is the x run into r4 (W, o) and the row ends 9 k: Andreoto (R->W); R5562 row 5 first sign barred, not r4: famiglio (R->N); R5575 row 4 first sign the crossed t: passano (R->H); R5562 row 14 the tailed 3 (z) after 3, row not torn: Sarzane (5->g). R5573 f. 148 is a slip in clear whose words do not match either cipher slip.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Read share re-measured with measure.py (key output vs reading by docs/_replay.py compare; unmarked departures, braces, [?] and supplied letters are holes): 872 of 1044 words, 0.835; R5573b 69 of 76.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-11-15",
-   "model": "it-cinquecento",
-   "file": "validation.tsv",
-   "tokens": 4324,
-   "types": 32,
-   "tokens_per_type": 135.12,
-   "score": -2.252,
-   "nulls": {
-    "random keys": {
-     "n": 200,
-     "mean": -4.198,
-     "sd": 0.289,
-     "max": -3.58,
-     "z": 6.7,
-     "p": 0.005
-    },
-    "shuffled refit": {
-     "n": 6,
-     "mean": -3.134,
-     "sd": 0.009,
-     "max": -3.122,
-     "z": 93.0,
-     "p": 0.1429
-    }
-   },
-   "power": -2.252,
-   "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.252; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.252"
-  },
+  "validation": {"date": "2026-12-17", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 4324, "types": 32, "tokens_per_type": 135.12, "score": -2.26, "nulls": {"random keys": {"n": 200, "mean": -4.409, "sd": 0.328, "max": -3.612, "z": 6.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.173, "sd": 0.009, "max": -3.163, "z": 105.0, "p": 0.1429}}, "power": -2.258, "verdict": "pass", "notes": "claimed per-occurrence score -2.26; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.258"},
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The key was annealed from R5562 alone and then read the six other letters unchanged.",
+  "method_basis": "The key was annealed from R5562 alone and then read the six other letters unchanged; the second slip of R5573 (f. 149), found by the contributor, reads with the same key.",
   "contribution": [
    "transcription",
    "key recovered",
    "sender or date identified"
   ],
-  "fraction_read": 0.897,
+  "fraction_read": 0.835,
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption_*.txt: letters inside dictionary words, names or function words (strict segmenter; chancery spellings count as unread)",
-  "verification": [
-   "matched control",
-   "key confirms",
-   "historical consistency",
-   "statistical test"
-  ],
+  "fraction_read_source": "measure.py (17 Dec 2026): each reading aligned with keyB2.json applied to its transcription (docs/_replay.py compare), words counted over the reading; holes are words in { }, [?] and [...], words with a letter in [ ], and words departing from the key output without a mark (most of them: h/v and o/m look-alike corrections of 15 Nov not marked). 872 of 1044 words. Replaces 0.897 (letters in dictionary words by a segmenter, 15 Nov).",
+  "verification": ["matched control", "key confirms", "historical consistency", "statistical test"],
   "key_file": "keyB2.json",
   "texts": [
    {
@@ -390,7 +404,9 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "The writer reports on a stay in Florence: Iovan Galeasmo was there seeking arrangements with the Florentines, with a man of the archbishop's; he warns that any deal with messer Ludovico should be guaranteed through Tomasino, who means to settle Corsican affairs, and mentions a Venetian envoy going to Florence and Rome."
+    "summary": "The writer reports on a stay in Florence: Iovan Galeazmo was there seeking arrangements with the Florentines, with a man of the archbishop's; he warns that any deal with messer Ludovico should be guaranteed through Tomasino, who means to settle Corsican affairs, and mentions a Venetian envoy going to Florence and Rome.",
+    "cipher_words": 146,
+    "holes": 19
    },
    {
     "doc": "R5572",
@@ -407,11 +423,13 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "Messer Ludovico has sent the Sienese Bartolomeo Borella to Siena, hoping to be made governor of Siena by the duchess, working through Piero de Cosmo and others; Tomasino is sending one Marcelino to raise the Corsicans, but would settle with Madonna on honest terms."
+    "summary": "Messer Ludovico has sent the Genoese Bartolomeo Borela to Genoa, hoping to be made governor of Genoa by the duchess, she keeping the Castelletto, working through Piero de Cosmo, Andreoto dal Maino and others; Tomasino is sending one Marcelino to raise the Corsicans, but would settle with Madonna on honest terms.",
+    "cipher_words": 81,
+    "holes": 8
    },
    {
     "doc": "R5573",
-    "label": "R5573, cart. 1598 no. 99, 23 March",
+    "label": "R5573, cart. 1598 no. 99 f. 150, 23 March",
     "transcription": "transcription_R5573.txt",
     "decryption": "decryption_R5573.txt",
     "reading": "reading_R5573.md",
@@ -424,7 +442,30 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "Tomasino's messenger is back from Corsica and found things quiet, but Tomasino is thinking of moving for his own advantage; the writer will come to Milan after Easter."
+    "summary": "Tomasino's messenger is back from Corsica and found things quiet, but Iocante (Giocante, the contributor's identification) is thinking of moving for his own advantage; the writer will come to Milan after Easter.",
+    "cipher_words": 62,
+    "holes": 9
+   },
+   {
+    "doc": "R5573b",
+    "label": "R5573, cart. 1598 no. 99 f. 149, 23 May (second slip)",
+    "transcription": "transcription_R5573b.txt",
+    "decryption": "decryption_R5573b.txt",
+    "reading": "reading_R5573b.md",
+    "translation": "translation_R5573b.md",
+    "language": "it",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2605 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-17",
+     "note": "Coherent sentences; three du[b]ita (the writer's p for b) and ser che, tacetendo, u not understood. Sign list by the contributor, one row checked on the image."
+    },
+    "summary": "The lord need not doubt Tomasino over Corsica; messer Ludovico makes a show of not caring for the council's dignity, fears being called to Milan on that pretext and losing favour in Florence, where he has complained of Torino del Fiesco's obstinacy; the writer has encouraged him, but he follows his nature.",
+    "cipher_words": 76,
+    "holes": 7
    },
    {
     "doc": "R5575",
@@ -441,7 +482,9 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "Nicodemo has encouraged messer Ludovico, whose suspicions of his own people led the writer to take the chancellorship of Volterra as cover; he passes on Iovan Galeaso's news of a letter from Iovan Coscia and an envoy, Piero del Cerreto, a man of the archbishop's."
+    "summary": "Nicodemo has encouraged messer Ludovico, whose suspicions of his own people led the writer to take the chancellorship of Volterra as cover; he passes on Iovan Galeazo's news of a letter from Iovan Coscia and an envoy, Piero del Cerreto, a man of the archbishop's.",
+    "cipher_words": 224,
+    "holes": 30
    },
    {
     "doc": "R5576",
@@ -458,7 +501,9 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "Messer Ludovico weighs a place on the ducal council; a relative from Florence reports that count Guido Rangone is to come, sent by the duke of Modena, and the writer suspects a plot."
+    "summary": "Messer Ludovico weighs a place on the ducal council; a relative from Florence reports that count Guido Rangone is to come, sent by the duke of Modena, and the writer suspects a plot.",
+    "cipher_words": 106,
+    "holes": 16
    },
    {
     "doc": "R5577",
@@ -475,7 +520,9 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "Messer Ludovico and Tomasino are at odds and their distrust grows; the writer's courier route through Ponsano has failed, he will go to Volterra in September, and he asks the duchess and duke for forty ducats."
+    "summary": "Messer Ludovico and Tomasino are at odds and their distrust grows; the writer's courier route through Ponzano has failed, he will go to Volterra in September, and he asks the duchess and duke for forty ducats.",
+    "cipher_words": 126,
+    "holes": 12
    },
    {
     "doc": "R5586",
@@ -492,7 +539,9 @@
      "date": "2026-11-15",
      "note": "Coherent sentences with a few open words per letter; R5586 second half damaged."
     },
-    "summary": "From Florence: no Florentine dealings on Ludovico's behalf that he knows of; he has urged Ludovico to leave Florentine lands and believes neither the Florentines nor the duke of Modena will act without the duke's consent; Iovan Galeaso seeks Ludovico's leave through him."
+    "summary": "From Florence: no Florentine dealings on Ludovico's behalf that he knows of; he has urged Ludovico to leave Florentine lands and believes neither the Florentines nor the duke of Modena will act without the duke's consent; Iovan Galeazo seeks Ludovico's leave through him.",
+    "cipher_words": 223,
+    "holes": 71
    }
   ],
   "gaps": [
@@ -502,21 +551,27 @@
     "detail": "creases, holes and an erasure on the leaf"
    },
    {
-    "item": "R5562 date line, first letters of the place name",
-    "blocker": "illegible",
-    "detail": "left edge torn"
-   },
-   {
     "item": "R5586 date line in numeral-like signs (dd, bb, e)",
     "blocker": "open-codes",
     "detail": "signs outside the letter key, each once"
    },
    {
-    "item": "open words: mamiglio, si s-gain (R5562); mascano (R5575); canteera, vala (R5573); promqso (R5577); Miser Andremto (R5572)",
+    "item": "open words: si s-gain (R5562); vala (R5573); promqso (R5577); ser che, tacetendo, u (R5573b)",
     "blocker": "open-codes",
-    "detail": "look-alike search gives no single fix; needs a box-level transcription of those lines"
+    "detail": "the key's letters, not understood here or by the second reader (issue #2605)"
    }
   ],
-  "notes": "Split from catalogue 1311 / targets/sforza1598 family B (one key, one entry). Reader review by Brice Dudout requested."
+  "notes": "Split from catalogue 1311 / targets/sforza1598 family B (one key, one entry). Further reading by Jakub Frackiewicz (issue #2605, 17 Dec 2026). The folder name sarzana1477 keeps the working date of 15 Nov 2026 (1477-1479); the letters are now dated undated, probably 1464-1468 (inference).",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-17",
+    "note": "further reading (issue #2605), with Anthropic Claude for the transcription and reading help: found and read the second cipher slip of R5573 (f. 149, 23 May); g = z (Genoa, not Siena, in R5572); che Iocante era, Andreoto, famiglio, passeno (passano with our sign list), Sarzane; the 1464-1468 dating; a second transcription of six letters",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2605",
+    "published": true
+   }
+  ]
  }
 }
