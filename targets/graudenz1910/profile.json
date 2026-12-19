@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "target": "graudenz1910",
+  "title": "Graudenz Continental Morse Soldatenkarte from Franz (II/IR 129) to Gefr. Tamb. Pries (IR 185, Rendsburg), 19 June 1910 (HCPortal 927, catalogue 7206)",
+  "documents": [
+    {
+      "id": "hcportal927",
+      "read": "read in part",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 927, cpc_1910-06-19_DE_Graudenz-(Grudziadz)_DE_Rendsburg",
+      "date": "1910-06-19",
+      "year": 1910,
+      "country": "Germany",
+      "route": "Franz, Spielmann in II/Infanterie-Regiment Nr. 129 (Graudenz / Gruppe) -> Gefreiter Tambour Pries, 4. Comp., Infanterie-Regiment Nr. 185 (Rendsburg)",
+      "places": {
+        "from": "Graudenz (Grudziądz)",
+        "to": "Rendsburg"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the postcard or in the HCPortal 927 record."
+      },
+      "length": {
+        "tokens": 212,
+        "distinct": 25,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2842/cpc_1910-06-19_DE_Graudenz-(Grudziadz)_DE_Rendsburg__adr.jpg",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "German Continental Morse code (dots and dashes with German extensions ---- = ch, ---. = ö, ..-- = ü, and 5-element numerals ---.. = 8, ....- = 4), rotated 90 degrees on the message panel plus a 3-line edge postscript.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": true,
+      "note": "Dedicated German Morse codes ---. (ö) and ..-- (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved unresized 3410x2265 master scans of HCPortal 927 (media 2841 and 2842).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ],
+      "what": "Rotated the message panel 90 degrees counter-clockwise and identified German Continental Morse (---- = ch, ---. = ö, ..-- = ü) across 19 main rows and 3 left-margin rows.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Decoded the complete main letter from Franz to his fellow regimental drummer Pries plus the edge countdown 'Wir haben noch 84 Tage', corroborating the 84-day reserve countdown against the recto 'die letzten 100' photograph of II/IR 129.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations over all 25 attested Morse symbol types against the German period lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "first_break": true,
+    "fraction_read": 0.92,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict physical line-word count (46 exact of 50 physical word segments = 0.9200; 2 marked line-wrap slips + 2 smudged outer-edge groups on M03 counted as 4 holes)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Identified rotated German Continental Morse on HCPortal 927, transcribed and read all 19 body rows and the '84 Tage' military reserve countdown postscript, and linked it to the recto II/IR 129 'letzten 100' photograph, with AI assistance (Gemini)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "R07 schöne[n] / R08 [n] line-break grammatical correction",
+        "blocker": "illegible",
+        "detail": "Writer encoded .-. (r) at the end of R07 before crossing out .-* and supplying -. (n) at the start of R08."
+      },
+      {
+        "item": "R10-R11 ab[e]r dropped dot at line break",
+        "blocker": "illegible",
+        "detail": "Single dot . (e) omitted between .- -... (ab) at end of R10 and .-. (r) at start of R11."
+      },
+      {
+        "item": "M03 [..] bis [..] outer-edge wet-ink smudges",
+        "blocker": "illegible",
+        "detail": "Two Morse groups on the extreme left cut edge of M03 fused into wet-ink blotches."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal927",
+        "label": "19 rotated Morse body rows (R01-R19) and 3 left-edge postscript rows (M01-M03), 19 June 1910",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 50,
+        "holes": 4,
+        "read_share": 0.92,
+        "floor_used": false,
+        "summary": "Franz, a Prussian regimental bandsman of II/IR 129 at Graudenz, thanks his friend Gefreiter Tambour Pries (IR 185, Rendsburg) for his nice letter about the handsome moustache ('Schnauzer'), admits he has not written for quite a long time and must answer at once, sends greetings and a kiss, and adds in the margin that they have 84 days left until reserve discharge.",
+        "note": "Entire 19-row main body reads continuously (only 2 single-letter line-wrap slips: schöne[n] and ab[e]r); on the third outer-edge postscript line M03, two wet-ink blotches flanking 'bis' are marked [..]."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
