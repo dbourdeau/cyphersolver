@@ -67,3 +67,23 @@ The 17 November decode was made before the edition was identified. A later compa
 - Opening checked by eye on the 3x crop: theta (la), rr (so), y (ma), aa (di), 9 (qua) agree with "La somma di quanto". Then measured on lines 1-3 (see below).
 - Measured (`transcription/T_V125_l1-3.txt`, hash in `T_V125.sha256`; `protocol/measure_v125.py`, output `protocol/MESURE_V125.txt`): 149 signs of lines 1-3, one pass, made after the printed text was read (not blind), decoded with KEY.tsv: 23.0% of 187 decoded letters lie in runs of 3+ that agree with Fachard's text, against a median 7.0% and maximum 13.4% over 200 shuffled-token controls. The system is the right one; the transcription is too uncertain to count as a reading. Result: partial, far from the 95% read bar.
 - Not done: transcription of lines 4-18 and a scored comparison of the whole leaf. Blocker: the 909 px image (the two earlier blind passes on V/131 agreed on 0.64 of signs); a higher-resolution copy from BNCF or Internet Culturale would be needed. The catalogue entry 2910 still lists the leaf as undeciphered and should be corrected to point to Fachard document 276.
+
+## 17 December 2026 — Catalogue 2911, identifying V/134 in the edition
+
+The [catalogue brief](https://cyphersolver.com/solve/2911.html) still asks whether the letter was printed.
+The answer recorded here on 19 November can be checked from the
+[start of document 270](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4386)
+in Niccolò Machiavelli, *Legazioni, commissarie, scritti di governo*, VI, 1507–1510,
+ed. Denis Fachard (Rome, Salerno, 2011), p. 493. The earlier link starts at §4, after the first cipher passage.
+
+| Paragraphs in the edition | Evidence for BNCF Carte Machiavelli V/134, f. 1r (old 230r) |
+| --- | --- |
+| §§1–3 | The addressee is Machiavelli. The letter of the 10th sent through Pandolfini precedes Girolami’s arrival. Compare the opening and line 2 in the [first pass](reading/V134_reading_in_part.md). The edition has *Giovan* where the first pass reads *Giovanni*. |
+| §§4–6 | Fifteen Venetian galleys at Civitavecchia, news from Genoa about the French fleet, then a lack of news from Rome. Compare lines 3–7. |
+| §§7–9 | The Duke of Urbino returned to Bologna with 300 lances and 3,500 infantry. The Dieci report competing explanations for his move, then place Marcantonio in Sienese territory. Compare lines 7–13. |
+| [§§10–12](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4395) | The farewell, Florence dateline of 17 August 1510 and subscription of the Dieci close the letter. Document 271 begins a separate copy addressed to Pandolfini in Milan. |
+
+For the catalogue, record **existing decipherment** and retain V/134 as a known-plaintext test.
+The comparison identifies the document. It does not establish a sign-by-sign match or a new token score.
+The [earlier work](https://github.com/dbourdeau/cyphersolver/pull/753) remains **decoded, not read**.
+See the [work log](WORKLOG.md) for the source check by BenHammersley with Codex (GPT-6).
