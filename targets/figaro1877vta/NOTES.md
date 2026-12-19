@@ -1,5 +1,7 @@
 # Le Figaro, V. T. A.
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 The English notices contain short cipher passages, sometimes in French. In 5629 the cross at the end of the first group begins MARRIAGE. In 5636 the same sign ends the first part of AIMÉE.
 
 10 notices, 58 of 70 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

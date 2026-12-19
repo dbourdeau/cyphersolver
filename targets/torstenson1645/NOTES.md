@@ -20,7 +20,7 @@
   - German dispatches `083R–084R` and `063L–063R` use **no nulls**.
   - Latin chancery copies (`035`, `037`, `079R`) insert **word-dividing numeric nulls** from `116..178` and `277..299` (plus 12 single-occurrence 4-digit fillers on `035`: `3569, 3805, 4615, 5206, 5511, 5810, 5969, 6021, 6112, 6401, 6612, 7006`).
   - Holíč correspondence (`086R`, `088R`) inserts **phrase-dividing lowercase letter strings** (`z b m o`, `c b r p y o c`, `v y ff g r m m i` on `086R`; `m b c d a r`, `f r a b e t oc r`, `p c r t a`, `f a c l t u r`, `a f r z t r u b`, `p d r u c a ff m b c s a d r`, `t c a b`, `c d r p r t ff a m e a`, `r c w a b` on `088R`).
-- **Confirmed multi-document nomenclator codes:**
+- **Nomenclator codes confirmed by several contexts** (209 and 6300 occur only in the treaty, 035 and 037; 220 in the treaty and 063R; 8500 in the transcribed treaty page 035, and on the untranscribed 087R/088L):
   - `209 = Austria` (`035L` `ab [209]cis`, `037L` `a domo [209]ca`, `037R` `ut [209]am`).
   - `220 = Suecia` (`063R L11` *Schweden*, `035R L30` `regina [8500]que [220]e`, corroborated by `087R`/`088L` `8500^ae 220^ae`).
   - `6300 = Hungaria` (`035L/R` & `037L/R`, 6/6 contexts: `Hungariae`, `in Hungaria`, `Hungariam`).
@@ -61,9 +61,9 @@ All transcriptions were made by AI language-model readers viewing full-resolutio
 ## Remaining gaps
 - Four unseen codes in `1..115` (`3, 5, 49, 103`, belonging to rare letters `k, x, y`) - blocker: open-codes; need additional bare pages (`039`, `058`, `060`, `064`, `087`, `088L`) to attest them.
 - Three context-only 3-digit nomenclator codes (`219` on `063R`, `900` on `063R`, `800` on `086R`, proposed from context as *Fürst Rákóczi*, *Frankreich / Gallus*, and *Ottoman/Turkish Porte*) - blocker: too-short; each rests on `1–4` occurrences.
-- Remaining bare cipher pages in `R0001382` (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) - blocker: not-attempted; continuation pages of the same 1645 dossiers in this key, left for follow-up.
-- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: not-attempted; Szilágyi (1874) was not opened, so a 19th-century print of part or all of this dossier or its key is not ruled out and was not used here.
-- Human palaeographic verification of the signs - blocker: not-attempted; all transcriptions are AI-reader passes from Riksarkivet IIIF scans (with dual blind AI agreement `99.57%` on `084R` and `100.00%` on `079R`).
+- Remaining bare cipher pages in `R0001382` (`039–041`, `058`, `060`, `064`, `080`, `087L–088L`) - blocker: workable; continuation pages of the same 1645 dossiers in this key, outside the eight documents counted here, left for follow-up (marked not-attempted until 18 Dec 2026).
+- Prior art in print (Sándor Szilágyi, *Actes et documents pour servir à l'histoire de l'alliance de George Rákóczy...*, Budapest 1874, p. 319 — referenced by a 19th-century pencil note on `R0001382_00065`) - blocker: workable; the volume is online (MEK 08524, MTAK REAL-EOD 769) but was not opened, so a 19th-century print of part or all of this dossier or its key is not ruled out and was not used here.
+- Human palaeographic verification of the signs - blocker: workable; all transcriptions are AI-reader passes from Riksarkivet IIIF scans (with dual blind AI agreement `99.57%` on `084R` and `100.00%` on `079R`).
 
 ## Escalation
 - [x] siblings: All 5 enclosures (`Bil. N:o 5` treaty `035/037`, `Bil. N:o 15` Erskein `063L/R`, `Bil. N:o 23` Sigismund `079R`, `Bil. N:o 26` Torstenson `083R–084R`, `Bil. N:o 29–30` Holíč `086R`/`088R`) proven to share the exact same `1..115` homophonic key across German and Latin, with two independent DigiCert RFC 3161 holdouts (`084R z = +23.38`, `079R z = +23.86`).

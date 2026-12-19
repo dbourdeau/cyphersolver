@@ -290,3 +290,20 @@ Files in `addendum_2026-12-17_johansson/`: `proposal_263_264L.tsv` (his value ag
 - Nothing is adopted. To settle the four, he would say from which glossed page each of his values comes; the 263 passage stays "decoded, not read" and 264L "not attempted" (our status) until a pass of our own under the blind-pass rules of this folder reconciles them.
 - "Code 2" of the issue is the code of `../hopken1740/` (50 of 55 shared groups agree, our key already reads 107 of the 109 groups of 470R-471L, which our notes list as duplicates of glossed dispatches); image 115R repeats issue #924. Nothing new there.
 - Credit: Vincent Johansson for the proposal (not for a change of this folder's key).
+
+### His answer of 17 Dec 2026 (issue #2534), checked 18 Dec 2026 (issue #2663)
+
+- He accepts our values for three of the four: 1084 = ci, 1220 = e, 1624 = ble (264L pos. 10 he now takes as a
+  probable clerk slip).
+- On 1639 this folder's own files support him. In `pairs_258_261.tsv` (258 r08) the gloss "la guerre" stands over
+  1020 1267 1209 1076 1220, de la gue rr e, so 1209 = gue, not `ro` (`key.tsv`, single). 255 r01 1655 1639 1209 1548
+  "Le Drogueman" then reads le dro gue man: 1639 = dro, 1548 = man. `key.tsv` has `d`, `ro`, `gueman`, which spell the
+  same word, so `pairs.tsv` alone could not decide. 260 h11 1242 1045 1639 1474 "prendroit" fits pr en dro it.
+- 1474 = it fits the later glosses at fait (257 r47, 1169 1474), seroit (261 l13, 1352 1718 1474), auroit (261 l14),
+  resulteroit (258 r18) and amitie (260 h09); `key.tsv`, built from `pairs.tsv`, leaves it unresolved. Line starts that
+  are out of step with their gloss (258 r25, 261 l15) do not fit.
+- So 1209 = gue, 1639 = dro, 1548 = man and 1474 = it rest on this folder's glossed pairs. `key.tsv` is not changed
+  in this note: it is built from `pairs.tsv` only. The next pass should feed `pairs_258_261.tsv`, `pairs_259.tsv` and
+  `heldout.tsv` (the last only after its held-out test is closed) to the key build and recount. His five fillers
+  (1621 ho, 1106 pe, 1507 pu, 1415 me, 1481 st) agree with the guesses already noted in `key.tsv` but rest on his
+  unglossed Swedish only; they stay open.

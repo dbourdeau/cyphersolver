@@ -61,6 +61,12 @@ a `sign_check`.
   the class to read on this one word. **Not applied (review of 17 Dec 2026)**: the reader's own reserve leaves the
   group's second half undescribed, and a class change should not rest on one non-independent call. The share stays
   67/71 = 0.944. A reader who has not seen the reading should look at V2 group 11 first.
+  Follow-up (issue #2625, 17 Dec 2026): three AI model readings, run blind to the reading and to the human answer
+  (brief hashed beforehand, controls 3/3), chose the large-loop P (option 2) with medium confidence; every reader,
+  the human one included, describes the same sign, a cross topped by a large open loop, so the split is over which
+  option label fits, not over what is on the page. Brice Dudout later wrote that the human reader declares not having
+  known the reading (the "knows our reading" wording was a form default); the declaration cannot be checked. Not
+  applied: kozdem{u} stays probable and the share stays 67/71 = 0.944.
 - V4 group 4 (Cur{f}irst): he confirms the group is the one not seen elsewhere; its value f is still taken from the
   word, so the word stays probable.
 - Crosses over D groups (ą): L12 groups 6 and 8 no cross, as transcribed; L05 group 2 and L12 group 11 he saw a

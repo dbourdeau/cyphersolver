@@ -1,0 +1,182 @@
+# Reader A. Digits only, no key, no decoding; nothing outside this folder was opened.
+# How I worked: (1) row index from page.png: 27 main-hand lines carry number groups.
+#   (2) pass 1 from 3x tiles of page.png (4 columns x 10 bands, crops/A_*), written to crops/pass1.txt before pass 2.
+#   (3) pass 2 from one 3x image per row cut at different edges (crops/B_R*). The two passes gave the same group
+#   sequence and count in every row. (4) every group flagged in either pass re-read at 6x and 8x (crops/Z_*, crops/Y_*).
+#   (5) third look at every row on 1.8x tiles of the whole page (crops/C_*, also used for the small hand);
+#   2- and 7-forms compared side by side at one scale (crops/W_*). (6) first group of each row checked on leftedge_2x.png,
+#   last group on rightedge_2x.png: nothing lost at the fold or the outer edge; the ink left of the fold belongs to
+#   the facing page and is not attached to any row. All crops are plain crops with plain LANCZOS resizing.
+#   The interlinear hand (CLERK) was written out only after the digit rows were frozen; no digit was changed after it.
+# Digit forms of this writer:
+#   1 = short stem with a dot over it like an i (sometimes j-like with a descender, sometimes like "!" at a line
+#       start). The raised dot belongs to the 1 and is not a separator.
+#   2 = r- or z-shaped, with a base stroke or tail to the right ("102" looks like "10r").
+#   7 = hook at upper left, flat top bar, diagonal stem, sometimes a small cross-stroke. 7 against 2 is decided by
+#       the base stroke (2) and the flat hooked bar (7); three places stay open (R08, R16, R19).
+#   3 = round, the lower bowl ending in a blob at the left; the upper bowl is often closed up by ink, which makes
+#       some 3 look like 9 or 8 (R06 4th group, R09 "73", R18 "33" before 132); sometimes with a flat top.
+#   5 = like a long s with a flag at upper right, no closed loop.
+#   4 = open at the top (two prongs), cross-bar, straight tail below the line.
+#   9 = closed round loop, long descender curving to the lower left.
+#   6 = b-like: ascender coming down the left side into a closed loop at the bottom.
+#   0 = small open ring, lower than the other digits.
+#   8 = closed figure with two counters; in "80" (R12, R20) it is an S-like form open at the top with a closed loop
+#       at the bottom; in some places a ring with a bar across (R08 "198").
+# Conventions: a/b = two readings still live after enlarging, likelier first. A slash group counts as one group.
+#   No number on the page is clearly struck out, so nothing is written as [struck ..]; R20 "44" is blotted, not
+#   struck, and is counted. Words in {} are main-hand words on the line, read roughly.
+#   The page total counts rows R01..R27 only; X0 and X1 are counted separately.
+R01 | 35.127.94.102.28.96.22.27.14.67.58.196.138.18.156. {und hat sich von der} 142.23.34.14.28.24.121.
+R02 | 28.16.24.87.106.16.22.60/80.159.33.16.91.34.39.107.23.33.132.123.28.179.76.121.35.20.145.77.27.21.124.
+R03 | 33.71.28.34.65.102.32.87.81.22.122.28.215.195.77.27.128.18.77.53/93.203.18.28.178.102.38.17.87.24.101.
+R04 | 21.34.76.102.67.28.145.209.33.132.92.28.87.87.67.28.147.29.41.128.18.33.16.94.28.212.234.139.
+R05 | 16.92.28.159.67.87.22.58.132.16.93.20.122. {nebst andern} 116.118.18.122.28.35.28.209.127.92.28.
+R06 | 33.23.28.33.82.35.165.87.139.32.19.82.28.215.209.15.121.28.17.34.92.34.132. {Alß man} 178.
+R07 | 14.67.32.87.126.21.34.223.154.109.21.108.16.22.137.122.154.205.18.33.59.16.94.28.212.234.
+R08 | 139.16.92.28.87.33.16.92.92.28.76.160.156.15.123.18.20.198.735/235.241.131.87.14.25.34.137.122.174.
+R09 | 128.18.93.18.32.150.196.33.145.122.30/38.103.73.122.28.87.140.33.60. {Er sagte mir der Kayserl.}
+R10 | {Ambassadeur, wie ich gestern bey Ihm gewesen,} 166.110.33.127.156.317.157.16.101.35.18.
+R11 | 53.145.87.76.16.22.132.27.15.123.18.82.91.67.28. {Weil Er} 157.284.33.16.91.34.39.107.23.33.132.32.
+R12 | 76.32.150.129.165.28.63/33.34.188.145.32.122.77.127.60.142.28.80.32.18.82.54. {und sagen die jenigen}
+R13 | {welche mehr alß Andere zu wißen vermeinen, Alß wan} 156.284.33.16.91.39/34.107.23.33.
+R14 | 132.58.87.16.22.123.18.67.28.156.317.137.122.156.87.33.131.25.34.35.67.25.78.33.119.113.32.34.215.
+R15 | 14.28.157.85.33.127.28.87.33.16.22.139.25.102.28. {daß Er ehrlich} 213.233.23.40.22.58.
+R16 | 102.67.28.140.32.77.206.132.147.29.301.152.142.23/73.132.28.14.28.231.18.28.156.211.23.22.27.
+R17 | 77.117.28.78.122.28.140.32.77.87.77.28.16.97.28. {Dehm sey nun wie ihm wolle, einmahl ist}
+R18 | {gewiß, daß Ihm} 156.284.33.16.91.34.39.107.23.33.132.58.196.33.90.132.33.67.140.33.60.
+R19 | 127.38/28.29.110.33.229.165.159.16.93.20/28.122.92.58.145.87.67.28.204.87.137.23.87.32.60.213.
+R20 | 158.127.28.74.28.80.23.132.23.28.159.127.58.14.20.40.23.122.204.49.44.156.106.28.209.140.28.
+R21 | 156.60. {nachdehm Er jeder Zeit} 212.231.18.28.156.24.25.35.21.33.132.28.99.30.19.82.14.
+R22 | 26.93.18.32.87.91.25.132.28.139.32.157.159.261.165.124.32.21.124.33.127.58.19.122.35.28.43.
+R23 | 215.116.32.34.23.126.28.34.165.23.18.156.142.23.60.87.137.127.28.14.25.101.32.108.122.28.204.
+R24 | 196.137.113.21.213.159.127.28.145.81.26. {Undt hat neulich der} 261.33.16.92.254.35.58.211.
+R25 | 24.124.96.35.127.23.112.116.33.128.29.54.129.137.113.21.67.58.87.28.99.28.112.28. {daß}
+R26 | {Er von dem Kayserl. Gesandten} 23.28.156.35.23.128.132.145.138.33.127.28.67.87.22.
+R27 | 122.34.223.166. {Dieweil dehm} 248.33.16.91.39.107.23.33.132.32.14.41.181.35.19.82.
+X0 | 159.16.93.20.122.211.9?
+X1 | 28.140.32.77.
+NOTES
+note X0: bottom line of the facing page; the groups stand after the main-hand words {wolte aber}. No dot is visible between 93 and 20 (they stand close: "9320"); written as two groups. The last 9 (filled loop, long descender) stands directly on the fold, nothing visible after it; further digits of that group, or a further group, may be hidden in the fold.
+note X1: first line of the next page; the four groups stand before the main-hand words {Worauf Er aber ...}. A thin brown bracket line runs above them.
+note general: thin brown lines of the small hand (underlines and brackets) run under R04, above the end of R06 (closing after 132), under R09 and at the start of R10, above R12 (closing after 54), above R15 (closing after 28), above R20-R21, above R24 (closing after 26). They do not strike any number. Descenders of the small hand cross many digits; those that matter are listed below.
+note R01: 24 is followed by a comma-like tail, then 121 (no separate dot seen).
+note R02: 60/80 is overlapped by the loop of a small-hand descender. 121 has a j-like last 1. A small-hand descender runs through 27 and stands in front of 21 (looks like "(21"). The last group 124 ends in a long flourish.
+note R03: last group 101 looks like "ioi".
+note R04: 102 (4th group): the middle digit is a solid blot. A paren-like small-hand stroke stands between 76 and 102. A thin vertical stroke (small hand, coming down from the line above) stands directly before 29. 94 and 28 nearly touch. After the last group 139 there are two dots and a tilde-like mark at the edge (not a digit).
+note R05: comma-like mark after 58. Between 116 and 118 there is a small-hand bracket and no dot.
+note R06: 4th group 33: first 3 has its upper bowl closed up, and a small-hand paren stands before it. 5th group 82: the 2 is smudged at the top, comma-like mark after it. A slash stands between 215 and 209.
+note R07: in 32 (3rd group) the 2 runs into a small-hand stroke. Second 21 (after 109): the 2 is looped, cursive. 108: last digit heavy. 33 (before 59): a small-hand descender runs through the second 3. Last group 234: a vertical stroke is joined to the 2 ("p34").
+note R08: 3rd group 92 stands between two bracket-like strokes. 4th group 28: 8 blotted. 198: 1 heavy, 8 is a ring with a bar and a small tail. A small-hand stroke stands between 241 and 131.
+note R09: thin vertical small-hand line directly before 103. 87 (before 140): 8 blotted.
+note R10: 157: a small-hand descender touches the top left of the last digit.
+note R11: comma-like mark and a tick between 53 and 145; a paren before 87; a small mark under 27, then a long slash. 82 heavily blotted. In 284 the 8 has a blot at its top.
+note R12: 129 has an odd lead-in on the 1. 6th group 28 blotted. 122: first digit blotted. A small-hand bracket closes after 54.
+note R13: 39/34: a correction, one digit written over another; a 3, then a heavy second digit with a closed loop, a stroke rising above it and a long tail to the lower left. I cannot say which digit is on top; the long curved tail speaks for 9 being the final form.
+note R14: heavy 1 in the first group 132. 28 (9th group) blotted. 317: heavy 3. Thin vertical stroke before 78; its 8 is blotted.
+note R15: first group 14 stands tight against 28 at the fold. 127 (6th group): a small-hand descender runs through the 2 and makes a loop on it. 87 crossed by a small-hand descender.
+note R16: 140: loop of the small hand under the 4. 301: the 0 touches the flag of the 1. 23/73: a long small-hand slash runs through the first digit. 28 (after 132) blotted.
+note R17: 3rd group 28 blotted.
+note R18: 23 and 33 before 132: small-hand strokes run into both; first 3 of 33 has a closed upper bowl. 58: the 5 is heavily blotted or overwritten. 33 before 60 blotted.
+note R19: 38/28: a long thin stroke of the small hand runs down through the first digit ("p8"), which is blotted. 29 blotted. 229: the middle of the group is overwritten or blotted and a small s-like squiggle stands above the middle digit. 16 and 58 blotted. 20/28: blot on the upper right of the second digit, small-hand strokes across. 145: descender across the 4. 67: 7 crossed.
+note R20: thin vertical stroke between 28 and 80. 132: extra stroke on top of the 3. 58 blotted. 40: the 4 is written double or corrected. 44: both digits blotted, darker ink, not clearly struck. 156 (after 44): first digit small and blotted, a small-hand stroke runs under the group. 209: small 0.
+note R21: 132 has a heavy blotted 1 touching the 33 before it. A semicolon-like mark stands after 99.
+note R22: comma before 25. 32 (after 139): bar-like stroke through the group. 159: 9 blotted, with a small-hand descender. First 124 (after 165): small-hand descender across the 4. 35: first digit blotted, crossed by small-hand strokes. 43: 3 heavy.
+note R23: bracket before 32 (3rd group) and before the second 34. 127: stroke of the small hand on the 1. Slash-like long 1 at the end of 101.
+note R24: first group 196 begins with a "!"-like 1. 254: small-hand stroke through the 5 and a vertical slash after the 4. 58: the second digit is a large solid blot with a ring at its right.
+note R25: 54: 5 blotted. 67: small-hand loops across the group. A comma, not a dot, stands after the last 28.
+note R27: 248: plain closed 8. 181: middle digit broken at the top.
+CLERK
+R01 | Hause holen, Rahts aber nicht wieder ge[..] ... [at the right end:] [..] der brand
+R02 | gemacht, die Schatzmeisterin ist darauf zu dem Groß Cantzler gefah=
+R03 | ren, undt nachdem Sie demselben ihr Leydt geklagt, daneben zu ver=
+R04 | stehen gegeben, alß ob der schon vor drey wochen die begehrte chiffre
+R05 | [over the right half only:] Copieren(?) im [..]haus ins(?)
+R06 | Feuer geworffen undt verbrandt hatte [then a bracket line] ... [at the right end:] Ihr
+R07 | aber gesagt, wie daß möglich were, daß solches schon vor drey Wo=
+R08 | chen geschehen, da doch der Brieff nur vierzehen tage alt were,
+R09 | hat Sie hierauff nichts zu repliciren gewust
+R10 | [over the number part only:] es müste der König. den Scla=
+R11 | vem zu gedachtem Brieffe haben [..] [over the right half:] den Cron Schatzmeister dar=
+R12 | auf so ernstlich zur rede setzen dürffte
+R13 | [over the number part only:] den Cron Schatzmeister
+R14 | geschrieben, der König. were dergestalt übell disponirt undt an
+R15 | den Füßen geschwollen [then a bracket line] [over the right end:] über zwey Jahr
+R16 | leben würde, solte also Franckreich bey Zeiten an einen der von
+R17 | ihm dependiren würde, gedencken.
+R18 | [over the number part only:] dem Cron Schatzmeister nichts gutes bewust sein müste,
+R19 | weil Er die chiffre herzugeben sich geweigert, über deßen con=
+R20 | duite in dieser affaire sich jederman verwundert
+R21 | [over the number part only:] vor einen der klügsten Köpfe allhier ge=
+R22 | halten worden; die brandenburger [a word struck out, "derer"(?) written above it] gar großer freundt undt parti=
+R23 | san[..] [struck letters] jeder Zeit gewesen, allarmiren sich nicht wenig über diesen
+R24 | Zufall [then a bracket line] [over the right end:] brandenburgische Am=
+R25 | bassadeur Herr Krokaw seine passion deswegen(?) bezeigen können
+R26 | [over the number part only:] in der visite zu wißen begehret, wie
+R27 | es(?) [..] Cron Schatzmeister ablauffen würde,
+LEAST SURE
+R02 group 8, 60/80: first digit is a b-like form with a heavy stem (6), but the loop of a small-hand descender lies over its top and makes an upper loop, so it read as 80 at 3x. The clear 80 of R12 and R20 has a different, S-like 8. 6 likelier.
+R02 group 26, 145: middle digit blotted in darker ink; cross-bar and a straight tail below the line show, so 4; 175 dropped because this 7 has no tail below the line.
+R03 group 20, 53/93: first digit is a slanting stem with a dark blob at its top left and a flag to the right; a small-hand descender crosses it. Flag = 5; blob as a filled loop = 9.
+R04 group 4, 102: middle digit is a solid blot; 0 only from its size and place.
+R06 group 4, 33: first digit has a closed upper bowl (could be taken for 93 or 83); lower bowl open to the left, so 3.
+R07 group 12, 108: last digit heavy, two counters seen, so 8; 103 not fully excluded.
+R07 group 26, 234: a vertical stroke is joined to the first digit ("p34"); the bowl is an open arc ending in a base stroke that joins the 3, so 2 (the same group in R04 is a clean 234).
+R08 group 19, 735/235: ordered by ink alone. First digit = hook at upper left, flat top bar, diagonal stem, no base stroke: the same form as the 7 of "73" in R09 and unlike the z-form 2 with a base stroke (R04 "234", R07 "223"). 2 is kept live only because a small-hand loop rises exactly where a base stroke would be, and because no other group on the page is above 317. Middle digit an angular 3 with the blob at lower left, last digit 5.
+R08 group 18, 198: last digit a ring with a bar and a small tail; read 8.
+R09 group 11, 30/38: second digit is a heavy oval with what look like two small light spots and a bar across (8-like), but it has the size and place of a 0; the 0 of the next group 103 is a clean ring. Read 30 on all three passes at lower enlargement, 8-like at 8x.
+R09 group 13, 73: second digit has a closed upper bowl (9-like at first sight); the lower bowl is open and ends in a blob at the left, so 3; 79 dropped, no descender.
+R10 group 7, 157: last digit has a hooked bar at the very top and a diagonal stem; a small-hand descender touching its top left gives it two prongs like a 4, but the bar is at the top, not at mid-height, and the stem does not cross it: 7. The 157 of R11 and R22 are plain.
+R11 group 4, 76: first digit has one hooked top and a cross-stroke on the stem (this writer's crossed 7), not the two prongs of the 4 in the 145 beside it; 46 dropped.
+R11 group 12, 82: both digits heavily blotted; 8 from two light spots, 2 from the tail to the right.
+R12 group 7, 63/33: first digit is a closed oval with a light centre and a dark top, a small-hand descender touching it; a closed left side fits 6 (or 0), a blotted 3 is the other reading. Read 33 at 3x.
+R12 group 9, 188: third digit is a loop with a curl on top (the same 8 as the middle digit of 284); not a 9, no descender.
+R12 group 15, 60: second digit a small heavy ring without ascender: 0, not 6.
+R13 group 6, 39/34: overwriting, see note. Do not assume it matches the 34.39 that stands at the same place of the similar runs in R02, R11, R18.
+R15 group 6, 127: middle digit carries a loop made by a small-hand descender; could be taken for 187.
+R16 group 11, 301: middle digit is a ring with a pointed upper right corner touching the 1; no second loop (not 8), no descender in dark ink (not 9), the small-hand flourish begins just under it.
+R16 group 14, 23/73: first digit lies under a long slash of the small hand. Set beside the other forms at one scale, its top is a rounded bowl that comes back to the stem, like the 2 at the end of R07 ("p34"), and not the hooked flat bar and straight stem of the 7 in R09 "73" or R10 "317"; but no base stroke is clear, and I read 73 at 3x on both passes.
+R18 group 12, 58: the 5 is blotted or overwritten.
+R19 group 2, 38/28: first digit is a dark blotted form with two bumps in the upper part, right of a long thin small-hand stroke, with a blob at the lower left on that stroke and no base stroke running to the 8: 3 likelier. What separates it from the 2 at the end of R07: there the bowl is an open arc that turns into a base stroke joined to the following 3.
+R19 group 6, 229: middle overwritten, squiggle above; first digit r-form 2, last digit 9 with descender.
+R19 group 11, 20/28: second digit a ring with a dark blot on its upper right, as tall as the 2; 0 with a blot, or 8 with the upper loop filled. The run 16.93.20.122 also stands in R05 (groups 10-13, clean 20) and in X0; noted only, the R19 reading is from its own ink.
+R20 groups 16 and 21, 40 and 44: corrected / blotted digits; 4 from prongs, cross-bar and tail.
+R22 group 27, 43: last digit heavy; 3 likelier than 8.
+R24 group 18, 58: second digit is a solid blot; 8 only from its height and outline.
+R24 group 17, 35: first digit an angular 3 with a small-hand loop on top (could be taken for 55).
+R27 group 17, 181: middle digit has a closed lower ring and broken strokes above; 8 likelier than 0 with marks over it.
+Recurring run, read each time from its own ink and not harmonised: R02, R11 and R18 have 91.34.39.107.23.33.132; R13 has 91.39/34.107.23.33 (one group, overwritten, between 91 and 107); R27 has 91.39.107.23.33.132 with a clean 39 and no 34.
+X0: missing dot between 93 and 20; last group 9? at the fold.
+COUNTS
+R01 22
+R02 30
+R03 30
+R04 28
+R05 24
+R06 24
+R07 26
+R08 28
+R09 19
+R10 11
+R11 27
+R12 22
+R13 9
+R14 29
+R15 21
+R16 26
+R17 15
+R18 21
+R19 26
+R20 27
+R21 19
+R22 27
+R23 27
+R24 19
+R25 24
+R26 15
+R27 20
+X0 7
+X1 4
+ROWS 27
+TOTAL GROUPS R01-R27 616
+SLASH GROUPS R02 g8 60/80, R03 g20 53/93, R08 g19 735/235, R09 g11 30/38, R12 g7 63/33, R13 g6 39/34, R16 g14 23/73, R19 g2 38/28, R19 g11 20/28

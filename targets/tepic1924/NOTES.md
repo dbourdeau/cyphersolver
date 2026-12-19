@@ -44,6 +44,8 @@ Read the letter keys from bottom right to top left, omitting punctuation. This g
 
 All 21 changed words remain marked. The four question marks identify the least secure restorations. The exact counts compare two recorded strings. They cannot establish the lost sender's wording. In particular, re-enciphering proves the transcription-to-output calculation only. The project's word measure counts all 21 bracketed words as holes. There is no claim to a 95% reading. The ordinary Spanish sense is more continuous than the exact word count suggests.
 
+**Statistical test (17 Dec 2026, write-up).** `python docs/_validate.py tepic1924` on `validation.tsv` (each of the 340 cipher letters paired with its key output, es-modern, order 4): the key output scores -3.037 per letter, random keys of the same structure -7.786 (z 7.4), a key annealed onto the shuffled ciphertext at best -4.343 (z 16.2). Verdict: pass. The test scores the mechanical output, not the 21 emended words.
+
 There are 70 whitespace groups. One is 13. Join VSFYOK BMON as one damaged word and KDZSO / FC across the line break as another. Neither join has a printed dash. The sole internal dash in IKZY-KCDUC already falls inside a group. These operations leave 67 encrypted words. The apparent header figure 86 can be obtained with 6 addressee words, 70 body groups, 42 and 10 clear closing words, counting the line wrap as one word instead of two. That arithmetic is consistent with a service count, though other counting choices exist and the service fields are faded.
 
 ## Reading decisions

@@ -1,5 +1,7 @@
 # Le Figaro, D. J. A.
 
+Status: no write-up (read from existing decipherment; see Sources)
+
 Compare 8,19062,17121 in 5734 and 6172. Both begin JE BRÛLE DE TE. The comma following 2 makes the L in BRÛLE.
 
 5 notices, 46 of 53 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.

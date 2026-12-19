@@ -4,7 +4,7 @@ Cipher words in bold. Abbreviations are expanded in square brackets here only.
 
 ## 11039: to Sara Nathan, Lugano, [Genoa, April ...., 1870]
 
-My intention, if nothing changes, is to **act from Sic[ily]** in the **middle** [of] **Aug[ust]**. [..] The **war** changes **from there to the** [#] [#] **and time**. But I cannot now speak except of what I think of **doing**. [..] I can give him a last advice **in time**. [..] Unless we **act before here** (but in my way, not the Milan and Genoa way) I **start four days** or so **after** the little plan is carried out.
+My intention, if nothing changes, is to **act from Sic[ily]** on the **mi[ddl]e** [of] **Aug[ust]**. [..] The **war** changes **from there to the** [#] [#] **and time**. But I cannot now speak except of what I think of **doing**. [..] I can give him a last advice **in time**. [..] Unless we **act before here** (but in my way, not the Milan and Genoa way) I **start four days** or so **after** the little plan is carried out.
 
 ## 11040: to Sara Nathan, Lugano, [Genoa, April ...., 1870]
 

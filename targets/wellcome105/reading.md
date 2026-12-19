@@ -14,6 +14,6 @@ A[d] **dentes**. Recipe aluminis et salis ana [..], coque in nova olla non vitre
 
 Ad **oculos**. Flores rosarum rubeas [..] distilla, et aquam cum panno super oculos de nocte [..]. Item valet eadem aqua ad pustulas circa genu.
 
-Aqua optima. Recipe **#u#ias** **#sas** pugillos plures; distilla, vel tempore necessitatis exprime sucum et madefac pannum lineum in aqua ista et superpone de nocte oculis. Item poni potest super pustulas que existunt in cruribus vel circa genu. Item valet potenter contra tumorem uberum. Item contra fistulam in facie.
+Aqua optima. Recipe **ru#ias** **r[o]sas** pugillos plures; distilla, vel tempore necessitatis exprime sucum et madefac pannum lineum in aqua ista et superpone de nocte oculis. Item poni potest super pustulas que existunt in cruribus vel circa genu. Item valet potenter contra tumorem uberum. Item contra fistulam in facie.
 
-⟦ad mam[i]llas lac lac mamilla dentes oculos #u#ias #sas⟧
+⟦ad mam[i]llas lac lac mamilla dentes oculos ru#ias r[o]sas⟧

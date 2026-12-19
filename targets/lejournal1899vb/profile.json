@@ -140,6 +140,15 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 57 tokens, 19 types, fr-modern order 4: reading -2.802 per letter; Verdict: too short.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Brice Dudout's verification (issue #2682): the notice transcribed again from the BnF crop by an AI agent that had seen only key.tsv, decrypted with the key unchanged, then compared with transcription.txt and decryption.txt: 57 of 57 numbers and 13 of 13 words agree; six blind doubts (16 of ADRESS, 15 of RMC, third 8 of INITIAL, 19 and last 12 of FRER, 4 of DONNEZ) resolve as in the transcription. Not blind to the system or the length; 15 = C, 19 = F and 22 = P still rest on context.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -174,6 +183,12 @@
     "role": "new cipher",
     "note": "newspaper search, OCR locators and initial tests that led to this notice (as thanked in the pull request text, PR #2405)",
     "date": "2026-12-15"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-18",
+    "note": "Transcribed the 25 November notice again from the BnF image with only key.tsv in view (AI agent, Claude), then compared: 57 of 57 numbers and 13 of 13 decrypted words agree; no key value changed (issue #2682)."
    }
   ],
   "fraction_read": 0.5385,
