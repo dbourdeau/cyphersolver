@@ -35,6 +35,12 @@ All other consonants appear in plain Kurrent script, except that `f` (long-strok
 - `crops/L5_L8.jpg` — lines 5–8 (`am sondaz komme ich / war scheinlich in Urlaub / Viele Griese sendet / dir go Maried.`).
 - `crops/address_side.jpg` — address half showing `Frl. Maria Walter`, `Mauerstetten`.
 
+## Remaining gaps
+- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+
+## Transcription doubts
+- `memmingen1918_walter`: Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Sofie!'. Purple military stamp partially overlaps v48 on line 2.
+
 ## Escalation
 
 - [x] siblings — Checked HCPortal catalogue context and `catalogue.json` entry 5457; no sister card with the same Memmingen–Mauerstetten sender/addressee pair was located.
