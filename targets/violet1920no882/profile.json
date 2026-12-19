@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "target": "violet1920no882",
+  "title": "Viktor Kopp to Georgy Chicherin, VIOLET radiogram 882, 30 December 1920",
+  "documents": [
+    {
+      "id": "6708",
+      "read": "not read",
+      "shelfmark": "Central Military Archive, Military Historical Bureau, Warsaw, NDWP Division II, I.301.8.660 part 7, f. 845 upper, PDF p. 5",
+      "date": "1920-12-30",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Viktor Kopp in Berlin → Georgy Chicherin in Moscow, Nauen heading",
+      "places": {"from": "Berlin", "to": "Moscow"},
+      "language": "Russian in Latin transliteration",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {"location": ["none"], "source": "The typed radio header and numerical indicator survive. No same-serial plaintext was located in the checked editions."},
+      "length": {"tokens": 480, "distinct": 26, "unit": "letters", "measured": true, "file": "transcription.txt"},
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://wbh-wyszukiwarka.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_7.pdf#page=5",
+        "image_quality": "fair",
+        "notes": "480 alphabetic characters and two masked letter positions in the nine body lines. One additional candidate mask and all later fitting changes are separate from the observed stream."
+      }
+    }
+  ],
+  "system": {
+    "types": ["transposition"],
+    "summary": "A fitted 25-column permutation on a 494-position reconstruction yields connected Latin-script Russian under the VIOLET heading.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": "unknown"},
+    "nomenclator": {"present": "unknown"},
+    "nulls": {"present": "unknown"},
+    "key_order": "not applicable",
+    "word_division": "none",
+    "sibling_key": "The published 18-column order of VIOLET 6714 failed on both source streams of this dispatch.",
+    "notes": "The five-letter groups are radio formatting. Four fitted spans are possible delimiters, including three literal X signs and one uncertain T."
+  },
+  "conditions": {
+    "prior_solution": {"exists": "unknown", "found": "not found", "used": false, "where": "The catalogue and the documentary editions screened in PRIOR_ART.md yield no matching reading for radiogram 882."},
+    "inputs": ["images", "transcription"],
+    "attack": "ciphertext-only",
+    "human_role": "Andrew Beling directed the research and takes responsibility for the dossier. AI agents transcribed, fitted and independently read the fitted row.",
+    "models": ["Sol high"],
+    "tools": ["Columnar search with the Stomoniakov language model", "Fixed permutation replay in replay.py"],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {"date": "2026-12-12", "kind": "transcription", "what": "Transcribed nine typed body lines and preserved the original short and long groups. The scan control distinguishes 482 observed positions from the 483-position anchored hypothesis.", "result": "worked"},
+    {"date": "2026-12-12", "kind": "solver", "technique": ["language-model scoring"], "what": "The first width search on the 482-position stream fell short of the control maximum and yielded no connected reading.", "result": "failed"},
+    {"date": "2026-12-12", "kind": "sibling key", "what": "The published 18-column VIOLET 6714 order failed on both observed and anchored source streams.", "result": "failed"},
+    {"date": "2026-12-12", "kind": "solver", "technique": ["key-structure hypothesis", "language-model scoring"], "what": "Jointly searched the column order and selected changes at five irregular groups, with two entirely masked groups. A 25-column candidate produced connected fragments.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "control", "what": "The fitted row scored 0.84349 against a maximum of 0.0780424 over nine saved shuffled refits at the selected width. This is a diagnostic comparison.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "reading", "what": "Independently segmented all 494 positions and froze the first interpretation before consulting the image controls. Twenty-three proposed word occurrences are exact.", "result": "partial"},
+    {"date": "2026-12-12", "kind": "verification", "what": "Replayed the selected permutation and kept both fit exclusions tied to visible source letters.", "result": "worked"}
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The header constrains possible length, and optimisation over ciphertext supplies a tentative column permutation and gap placement. Editorial interpretation follows that fit.",
+    "key_file": "key.json",
+    "contribution": ["transcription", "decipherment with ambiguous key"],
+    "fraction_read": 0.323944,
+    "fraction_read_method": "estimated",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py counts 23 exact of 68 proposed lexical spans in words.tsv. The 42 repaired words and three conjectural words count as holes. Three additional unresolved spans count as at least one word each. This gives 23/71 with 48 holes. Protocol and putative delimiters are separate.",
+    "verification": ["matched control"],
+    "provenance": "contributed",
+    "credits": [
+      {"who": "bourdeau", "role": "identification", "note": "Catalogue 6708 identification and source pointers.", "date": "2026-12-08", "source": "https://cyphersolver.com/solve/6708.html"},
+      {"who": "vandergalien", "role": "pointer", "note": "The earlier VIOLET 6714 reading and its published order provide a comparison for a different radiogram.", "date": "2026-12-11", "source": "https://cyphersolver.com/violet1920.html"},
+      {"who": "gemini4carbon", "role": "pointer", "note": "The Stomoniakov work by tttzqw with Gemini 4 Carbon supplied the language model and columnar search precedent.", "source": "https://cyphersolver.com/stomoniakov1921.html"},
+      {"who": "ajbeling", "role": "solution", "note": "With AI agents. Source transcription, tentative ciphertext fit, independent segmentation and fixed replay of the partial reading.", "date": "2026-12-12", "source": "NOTES.md"}
+    ],
+    "texts": [
+      {"doc": "6708", "label": "Catalogue 6708 · radiogram 882 · 30 December 1920", "state": "decoded, not read", "language": "ru", "transcription": ["transcription.txt", "transcription.tsv"], "decryption": "fitted-decryption.txt", "reading": "reading-ru.md", "translation": "translation-en.md", "cipher_words": 71, "holes": 48, "read_share": 0.323944, "summary": "Fragments give cipher-office instructions on message numbering, use of Jim with Violet, and checking retransmissions.", "note": "In progress. The strict partition counts 23 exact occurrences. All conjectural and repaired words are holes."}
+    ],
+    "gaps": [
+      {"item": "Physical basis for the 494-position reconstruction", "blocker": "workable", "detail": "A candidate slot in RO SO is image-anchored. The two deletions, three local insertions and two five-slot blocks are selected by fitting and need an independent witness or test."},
+      {"item": "Damaged connectives and uncertain lexical forms", "blocker": "workable", "detail": "Fit spans 117–120, 264–273 and position 296 remain unresolved in the counted edition. Other doubtful words and possible separators are recorded by position."},
+      {"item": "Exact-serial prior reading or second reception", "blocker": "needs-physical-access", "detail": "No same-serial comparator was located in the surveyed editions. Other archival receptions and decrypts remain unchecked."}
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no7423",
+  "title": "Chicherin’s SALAMBO dispatch 7423 to Kopp, 2 November 1920",
+  "documents": [
+    {
+      "id": "6888",
+      "read": "not read",
+      "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 6, ff. 709–710, PDF pp. 9–10",
+      "date": "2 November 1920",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Georgy Chicherin, Moscow to Viktor Kopp, Berlin.",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The routing, repeated indicator and signed close are clear. No clear copy of the cipher body was located."
+      },
+      "length": {
+        "tokens": 471,
+        "distinct": 25,
+        "unit": "letters",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=9",
+        "image_quality": "fair",
+        "notes": "471 written positions including eight letter masks, in 95 physical groups. Two short groups retain their written lengths. The fitted 480-cell layout is kept separately."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Provisional single ragged 25-column transposition with a fitted five-cell band and four masks in two short groups.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "not applicable",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12",
+    "human_role": "Andrew Beling directed the research. GPT-6.2 Sol (high) transcribed and read the dispatch in separate passes and checked the evidence. GPT-6.3 Astra (high) coordinated and ran the column searches.",
+    "models": [
+      "GPT-6.2 Sol (high)",
+      "GPT-6.3 Astra (high)"
+    ],
+    "attack": "ciphertext-only",
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 6888, relevant diplomatic editions and exact-dispatch searches. The related catalogue 6645 is a separate later dispatch."
+    },
+    "tools": [
+      "Ragged-column simulated annealing",
+      "Four-gram scoring for period Russian transliteration",
+      "Fixed-order positional replay"
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "Freeze 471 written positions across two folios, with 95 groups and eight letter masks in the revised transcription."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "failed",
+      "what": "The first width screen on the early 471-slot transcription gives no continuous reading. The retained partial-layout rounds also fail to give a defensible edition.",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "solver",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Screen widths 23–27 on the revised stream and six short-group conventions. The preferred 480-slot try1 fit uses width 25 and a five-cell band at normalized boundary 400."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "control",
+      "result": "worked",
+      "what": "The observed fit scores 1.218121723 per position. The maximum of 39 shuffled width-25 refits is −0.001154376. Locked-key neighboring offsets can give identical output."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "result": "partial",
+      "what": "Freeze a bilingual editorial reading from the projection alone. The likely continuation cue and Danzig trip require repairs."
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "The width, order and missing-slot layout were fitted using the cipher and a general Russian transliteration score. The projection-first bilingual reading remains provisional.",
+    "key_file": "key.json",
+    "key_evidence": "The fitted order inverts to the 480-position expanded layout, which recovers every written position when the nine fitted mask slots are removed. Same-width shuffled controls preserve the pre-existing mask positions and refit the five-cell band. Layout and transfer remain uncertain.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "matched control"
+    ],
+    "validation": {
+      "date": "2026-12-12",
+      "verdict": "weak",
+      "model": "Russian transliteration four-gram log likelihood ratio, with 39 selected-width shuffled refits",
+      "file": "recovery/6888v.tsv",
+      "tokens": 480,
+      "score": 1.218121723,
+      "notes": "Best shuffled refit −0.001154376. Width, short-group convention and gap size were selected on this dispatch."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "identification",
+        "date": "2026-12-08",
+        "note": "Catalogue 6888 identifies the signed Warsaw witness and both sheets.",
+        "source": "https://cyphersolver.com/solve/6888.html"
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "With AI agents, transcribed both sheets and retained the earlier ink pass and revised mask positions.",
+        "source": "evidence/groups.tsv"
+      },
+      {
+        "who": "ajbeling",
+        "role": "solution",
+        "date": "2026-12-12",
+        "note": "With AI agents, recovered a provisional order and fitted layout from ciphertext and produced a separate editorial bilingual reading.",
+        "covers": "provisional key to dispatch 7423",
+        "source": "RECOVERY.md"
+      },
+      {
+        "who": "gemini4carbon",
+        "role": "pointer",
+        "note": "tttzqw with Gemini 4 Carbon published the frozen corpus, transliteration tool and related columnar controls that underpin the general reference model.",
+        "source": "https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921"
+      },
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "note": "Prior related SALAMBO readings contribute period model training text only.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1890"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Missing-slot layout",
+        "blocker": "workable",
+        "detail": "The preferred layout inserts four positions into EV and ALSA and a five-slot band at a group boundary. The manuscript shows no extra group there. Offsets 398–400 tie at the selected order because the input already has adjacent masks."
+      },
+      {
+        "item": "Preceding installment and restored words",
+        "blocker": "workable",
+        "detail": "The opening probably says Continuation. Dispatch 7422 provides no secure join and 7424 remains unavailable for textual comparison. Lapinsky’s given name, the destination and several lexical repairs need a clear copy or independent witness."
+      },
+      {
+        "item": "Transfer of the order",
+        "blocker": "workable",
+        "detail": "The fixed-width controls refit shuffles of this dispatch. The order has not been demonstrated on an independent cipher message."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6888",
+        "label": "Instructions to Kopp concerning Lapinsky, Danzig and Poland",
+        "language": "ru",
+        "state": "decoded, not read",
+        "transcription": "ciphertext.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading-ru.md",
+        "translation": "translation.md",
+        "cipher_words": 68,
+        "holes": 35,
+        "summary": "The provisional reading asks Kopp to tell Lapinsky that Moscow agrees to a trip to Danzig. It attributes accusations and a conditional offer on economic matters to Chicherin.",
+        "note": "The denominator is the frozen non-marker span count. There are 33 exact spans, 34 needing repair and one unresolved. Eleven markers stay in the positional ledger outside the comparator. The comparator displays 31 unread and four no-value spans among the 35 holes."
+      }
+    ]
+  }
+}

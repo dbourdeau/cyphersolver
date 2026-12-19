@@ -2,8 +2,7 @@
 
 Status: in progress (round-34 review, 10 Dec 2026). Reading by Youngwoo Yoon (GitHub yyw0220-rgb, with OpenAI ChatGPT
 (GPT-6)), issue #1738: a simple substitution giving "selbst durch diese drey, bleibt unsre freundschaft ewig naeu",
-6 of 9 cipher words read with nothing inferred. Under the read bar, and the transcription has not been compared with
-the scan here (api.onb.ac.at refused by this session's network proxy, not an outside blocker).
+6 of 9 cipher words read with nothing inferred. Under the read bar. The transcription was compared with the scan on 17-18 Dec 2026 (PR #2593): it agrees sign for sign (section "Second transcription on the scan").
 
 Catalogue 2836. Sibling of `kronauer1784` (fol. 28r), same album, catalogue 2836 (lead: Daniel Bourdeau, OeNB deep sweep, 15 Nov
 2026). A separate folder because the key is different: fol. 28r uses invented Georgian-looking letters, fol. 24r
@@ -49,7 +48,15 @@ notes it cannot prove uniqueness in 18th-century German. y, w and g occur once a
   opened here). The catalogue 2836 vetting and `kronauer1784` found no reading of the album's cipher entries.
 - Key fitted to the text it reads: yes; 51 signs is above the unicity distance of a simple substitution (about 28
   letters), but three values rest on single signs.
-- Not checked: the transcription against the scan (host refused).
+- Checked since: the transcription against the scan (PR #2593, 17-18 Dec 2026; section below): it agrees sign for sign.
+
+## Second transcription on the scan (PR #2593, 16-17 Dec 2026)
+
+William L. L. Williams V, with the Duet agent (Anthropic Claude) and Claude (Anthropic Claude Opus 5.5, lead), transcribed fol. 24r on the OeNB image (canvas index 56; the host answered in a browser) and read it with the same key. That work was first filed as `targets/kronauer2836` (PR #2593), whose prior-art note wrongly said no folder existed for catalogue 2836; this folder and `kronauer1784` were on main, and our search missed them. It is moved here at the maintainer's request (review of 17 Dec 2026).
+
+- `transcription_f24r_pass2.txt`: our transcription, written in this folder's labels. It agrees with `transcription_f24r.txt` sign for sign (51 signs), so the scan check this folder lacked is now done: sign 15 is the marked slash (s), giving diese; sign 18 is the steep stroke with the dot at left (d); sign 20 the 7-corner with the inner dot (y).
+- The count does not change: drey and ewig still rest on y, w and g, each seen once, and naeu is decoded but its sense is not settled. No sign outside this page fixes them. 6 of 9 words, as before.
+- What we had in view (asked by the maintainer, 17 Dec): this folder was in the repository clone the Duet agent worked in, from 16 Dec 13:46 ET; tree-wide searches read its files on 16 Dec at 16:18 and 16:50 ET, before the Duet agent claimed catalogue 2836 and before its fol. 24r reading (17 Dec 07:14 ET); what those searches printed is not recorded, and its notes record no opening of the folder or of issue #1738. So our transcription is a check of this one on the scan, not an independent reading, and it does not change the count.
 
 ## Count
 
@@ -67,7 +74,6 @@ not accepted, diese is a hole too and the count is 5 of 9.
 
 ## Remaining gaps
 
-- The transcription against the scan (ONB IIIF 1004802B, canvas 56) - blocker: workable; api.onb.ac.at is refused by this session's network proxy
 - y, w and g (signs 20, 45, 47) - blocker: too-short; each occurs once in the entry; a second occurrence could come only from another entry in the same script (see Escalation)
 - the last word, naeu - blocker: workable; decoded, its sense is not settled ("neu" with a spelling unattested for this writer)
 - writer and date of the entry - blocker: workable; not identified (the album's member register, canvases 160-169, not searched for this entry)

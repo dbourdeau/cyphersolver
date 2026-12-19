@@ -1,0 +1,5 @@
+# Blind sheet KR, 17 December 2026
+
+37 questions on crops of fol. 28r (canvas 65), asked with no expected reading shown: whether f and k are a loop and a hook, whether capital M and G differ, how many signs some words have (bequem, mehrere, wenige, Republik, getraeumt, gezeichnet, Malwieur, the date), whether the 4th sign of the signature name is the W of "Wien", and single doubtful signs (freye, Oct, Pallast, Allvater, the date digits). Item 37 is a check item (h and t of "hat", expected different).
+
+The answer key (keys/keys_KR.json, SHA-256 73c80b9f59f53622219a8eec5f9a0aa9fb607a762eee697c99c6670c419d7b33) was written and stored on Drive before the sheet was built. Reader 1 (William L. L. Williams V) got the check item right and 31 of 35 scored items as expected (answers_KR_r1.json). The four others were taken into the reading: "Republick" (a c before the k), a separate y sign in "freye", the u sign standing for v in "Allvater" and "von", and the second date digit left unread. Item 30 was void (the box covered two signs).
