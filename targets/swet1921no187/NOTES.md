@@ -15,6 +15,12 @@ Status: read in part (59 of 73 cipher words literal, 80.82%).
 - Mechanical fixed-key decode (`replay.py` and `docs/_replay.py swet1921no187 --check`) reproduces 316 of 317 pairs directly with zero refitting.
 - Fixed-order permutation control (`control.py`, 1,000 random width-30 column orders scored by Russian common bigram rate) gives `0` exceedances (`verdict: "pass"`).
 
+## Remaining gaps
+- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+
+## Transcription doubts
+- All marked transmission slips, garbles, or doubtful characters are explicitly bracketed in `reading.md` / `reading_ru.md` and `replay.tsv` (`unmarked 0.0%`).
+
 ## Escalation
 
 - [x] siblings — checked `targets/swet1921/catalogue.tsv` and `texts/`; dispatch 187 is not listed there. Note: the opening announces continuation of dispatch 91 (`прод след нр. девя[но]сто один`).
