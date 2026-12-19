@@ -1,0 +1,169 @@
+{
+ "7053": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (wave 3 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "Riksarkivet K 85 (A0073488) images 00076 and 00077, downloaded at full size (4,600 x 3,432 and 4,552 x 3,400 px) from lbiiif.riksarkivet.se on 18 Dec 2026; the address panel and the first lines of 00076R cropped and enlarged to read single digits",
+   "extent": "00076R: one page of 21 lines; 00077L: 20 lines and the signature; 00077R: 9 lines; about 73 cipher passages in all, between clear French lines",
+   "cipher": "Letter in clear French (opening 'Madame ma tres chere Mere', dated 'de la Haye ce 25 d'Auril', signed Elizabeth) with figure groups run together without separators, bare three-digit numbers (122, 121, 116, 111) and a few special signs, written in the lines; nothing is written between the lines, in the margins or on the address panel as a decipherment, and no key sheet is filed beside it on the leaves seen."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Elizabeth Stuart', 'Louise Juliana' and 'Winter Queen' (18 Dec 2026): 0 records each; 'Riksarkivet' 9 pages, the rows shown are Oxenstierna, Brahe and Salvius records, none of Elizabeth Stuart.",
+   "tomokiyo": "cryptiana.web.fc2.com code/dutch.htm and code/habsburg.htm fetched 18 Dec 2026 and grepped for Bohemia, Elizabeth Stuart, Winter Queen and Louise Juliana: no hit.",
+   "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for the same names: no Elizabeth Stuart item; no Lasry paper on the Winter Queen's ciphers known.",
+   "edition": "Akkerman, Correspondence of Elizabeth Stuart vol. II (OUP 2011, Google Books CA1T_SaqiicC, in-book search 18 Dec 2026): 'Louise Juliana' occurs on 8 pages (26, 773, 1005, 1108, 1121, 1153, 1159, 1171) none of them a letter of April 1636; '25 April 1636' only in footnotes of 423-520 about other letters; 'Schenkenschans', which this letter mentions in clear, appears only on pp. 437, 438, 477 and in the index, all for the 11 May 1636 letter and its notes; 'Riksarkivet' only on pp. 211-321. So the edition does not print this letter.",
+   "literature": "Web search was not run for this item; the contributor's Zenodo deposit (10.5281/zenodo.24899817) holds his transcription and an unsuccessful blind test (z 4.88), no reading."
+  },
+  "key_check": "No key or decipherment in the volume, in print or held here. The sibling letter of the same day (images 00074-00075, to the Electress of Brandenburg) uses the same bare numbers (118, 116, 113) but is unglossed; no table is filed with either.",
+  "key_in_volume": "K 85 images 00074-00075 hold a second letter of Elizabeth dated 25 April, with bare numbers 116, 118, 113 in clear French; it gives context for cribs and no key.",
+  "duplicates": "known.py 'K 85', 'Louise Juliana', 'Elizabeth Stuart' (18 Dec 2026): only targets/elizabethstuart1636 (this same letter, in progress) and other Elizabeth Stuart entries from different series (Rusdorf 1630s, Gerbier); no duplicate catalogue entry.",
+  "searches": [
+   {
+    "query": "Akkerman vol. II, in-book search 'Louise Juliana', 'to Louise Juliana' and 'Elizabeth to Louise'",
+    "result": "Louise Juliana appears on 8 pages, all editorial or index mentions; no letter of 25 April 1636 headed to her; 'Elizabeth to Louise' gives pages 630, 773, 987, 1005 which are other letters (Louise Hollandine) or notes."
+   },
+   {
+    "query": "Akkerman vol. II, in-book search 'Schenkenschans' and '25 April 1636'",
+    "result": "Schenkenschans only on pp. 437-438 (letter of 11 May 1636) and 477, plus the index; 25 April 1636 appears only inside footnotes on 423, 453, 458-460, 476, 490-491, 520; no letter of 25 April 1636 to a mother is printed."
+   },
+   {
+    "query": "DECODE records for Elizabeth Stuart, Louise Juliana, Winter Queen, Riksarkivet Svenska drottningars",
+    "result": "No record for Elizabeth Stuart or Louise Juliana; the Riksarkivet records are Oxenstierna, Brahe and Salvius papers."
+   },
+   {
+    "query": "Tomokiyo dutch.htm and habsburg.htm and Lasry GL.htm grepped for Bohemia, Winter Queen, Elizabeth Stuart",
+    "result": "No mention of the Winter Queen's ciphers or of any reading of this letter on any of the three pages."
+   }
+  ],
+  "verdict": "open"
+ },
+ "11311": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (wave 3 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "DECODE R4945 P1, P2 and the cover photograph, R4946 P1-P2 and R4947 P1-P3 downloaded at 1,944-2,816 px and viewed on 18 Dec 2026 as whole pages at about 1,100 px high (signs about 15 px tall, so interlinear words would show); the covers enlarged to read the addresses",
+   "extent": "Three letters: R4945 about 12 lines (P1) plus about 30 lines (P2); R4946 about 20 lines; R4947 about 25 plus 8 lines; all continuous sign text, clear only the greetings and covers",
+   "cipher": "Continuous lines of invented signs (Greek-like letters with 7, 9, x and ligatures, one sign per letter or syllable, no word spaces cleared) under a clear Hungarian greeting 'Edes Ebeni uram'; the leaves are fully photographed and carry no plaintext above, between or after the sign lines, and no key sheet appears among the photographs."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A, R4953/R4954 key records for Benigni_26 in Hungarian plaintext (18 Dec 2026).",
+   "tomokiyo": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+   "lasry": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+   "edition": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+   "literature": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+  },
+  "key_check": "No key for this sign alphabet found in the volume or in print; the only Benigni key records on DECODE (R4953, R4954, Benigni_26) belong to another letter and a number system. The Teleki keys of the 1660s (DECODE R647-R651, R665-R673) are number and sign systems of a different family and were not tested.",
+  "duplicates": "Searched catalogue, leads and targets for Ebeni, Benigni and Sibiu on 18 Dec 2026: none; catalogue 279 and 1615 are Cluj Bethlen/Kemeny material, not this collection.",
+  "searches": [
+   {
+    "query": "Lang, Real Life Cryptology, Google Books in-book search 'Benigni', 'Ebeni', 'Mindenberg'",
+    "result": "No result for any of the three names, so the monograph does not discuss these letters."
+   },
+   {
+    "query": "Lang, Real Life Cryptology, in-book search 'Teleki' and 'Apafi' (8 pages each)",
+    "result": "Snippets concern keys and nomenclators printed from Teleki's letters and Apafi's correspondence; none describes sign-alphabet letters to Ebeni or the Benigni collection."
+   },
+   {
+    "query": "decode_search.py 'Ebeni' and 'Benigni'",
+    "result": "Ebeni 0 rows; Benigni R4953-R4957 all N/A with no decipherment for R4945-R4947."
+   },
+   {
+    "query": "Photographs of R4945-R4947 searched for interlinear or marginal plaintext",
+    "result": "None on any of the seven photographs; only the clear greeting, the cover address and the pencil date 1662-1663."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "folio_note": "R4945: P1 a letter with about 12 lines of continuous invented signs at the foot, P2 a full page of about 30 lines of signs under a clear heading 'Ebeni Istvan ...' and the pencil note 1662-1663, a third photograph of the folded cover; R4946: the cover 'Ebeni Istvan ...' and a full page of about 20 lines of signs under a clear greeting; R4947: a full page of about 25 lines of signs (folio mark 50, pencil '1662-1663'), a continuation of 8 lines on P2, the cover on P3 reading 'Nemzetes Ebeni Istvan uramnak adassek' with the endorsement 'Lre Simonis Kemeny' and a black seal"
+  }
+ },
+ "11312": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (wave 3 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "DECODE R4943 P1-P3 (1,944 x 2,592 px) and R4818 P2-P4 (same size) downloaded and viewed on 18 Dec 2026 at about 1,100 px high; R4818 P2 is the same photograph as R4943 P1, P3 and P4 views of the same leaf and a blank folded sheet",
+   "extent": "One letter: a full leaf of about 40 lines of figures (R4943 P3, pencil number 118) and a closing block of about 6 lines (P1), with a clear Hungarian cover address",
+   "cipher": "Figures run together without separators in groups of 1 to 3 digits, with 100, 200, 400, 500 as very frequent units (they look like a second layer or nulls), a few clear letters among them; no letters or words written above the figures, no key sheet in the photographs."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4943 or R4818; no record under the cover address.",
+   "tomokiyo": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+   "lasry": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+   "edition": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+   "literature": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+  },
+  "key_check": "No key found in the volume or in print and none tested; the figure set is unlike the Teleki 1678 number keys K1-K4 of targets/teleki1678 (2-digit homophones), so they were not applied.",
+  "duplicates": "R4818 and R4943 are the same letter in different photographs (shown above); no catalogue entry, lead or target for Benigni 02 nr. 118 (searched 18 Dec 2026).",
+  "searches": [
+   {
+    "query": "Lang, Real Life Cryptology, in-book search 'Sibiu OR Hermannstadt OR Nagyszeben' and 'Mindenberg'",
+    "result": "No result: the monograph names neither the Sibiu archive nor the Benigni von Mindenberg collection, so it holds no reading of this leaf."
+   },
+   {
+    "query": "Lang, Real Life Cryptology, in-book search 'Apafi'",
+    "result": "8 pages on Apafi's keys and nomenclators (e.g. 'frontier militia' in the keys); no figures of this type quoted."
+   },
+   {
+    "query": "decode_search.py 'Benigni' and the address words 'Biro', 'Pal'",
+    "result": "Only R4953-R4957 (key records and N/A letters); no decipherment of R4943 or R4818."
+   },
+   {
+    "query": "Photographs R4943 P1-P3, R4818 P2-P4 searched for interlinear or marginal plaintext",
+    "result": "None: figures only, with the clear address, a pencil number 118 and a red seal."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "title": "Hungarian letter wholly in a number cipher of compound figures, one full leaf of about 40 lines plus a closing block (Benigni 02, nr. 118)",
+   "folio_note": "R4943 P3: a full leaf numbered 118 in pencil, about 40 lines of figures (multiples of 100 and 500 with 2-digit numbers) with no clear text; P1: the closing block of about 6 lines, the leaf folded; P2: the cover 'Tekintetes Nemzetes Biro ... Pal uramnak ... adassek' with a red seal. R4818 P2-P4 show the same leaf and cover in other photographs (P2 is byte-identical in size to R4943 P1) and one blank folded sheet"
+  }
+ },
+ "11313": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (wave 3 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "DECODE R4944 P1 and P2 (2,816 x 2,112 px) downloaded and viewed on 18 Dec 2026 as whole pages at about 1,100 px high; figures about 12 px tall and readable",
+   "extent": "One slip written on both sides: about 9 lines on P1 and about 16 lines on P2, about 350 figures in all, with clear Hungarian words between them",
+   "cipher": "Figure groups of 1 to 2 digits separated by commas (3, 11, 15, 20, 23, 25, 30, 40, 60, 83, 88 recur) with whole Hungarian words written in clear between them; no plaintext above the figures; no key sheet in the photographs."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4944; R4953/R4954 are the Benigni_26 key records for another letter.",
+   "tomokiyo": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+   "lasry": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+   "edition": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+   "literature": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+  },
+  "key_check": "Not tested: the figure set (2-digit numbers 3-88 with commas) resembles the Teleki 1678 number keys (targets/teleki1678 K1-K4) but no table links it to this slip; a held key never blocks, so this stays open.",
+  "key_held": "targets/teleki1678 (K1-K4, number keys of the Teleki circle, 1678): the nearest known system; not applied here and not shown to belong with this slip.",
+  "duplicates": "No catalogue entry, lead or target for Benigni_05 or this slip (searched 18 Dec 2026); the Teleki 1678 letters (catalogue 2218) are a different series.",
+  "searches": [
+   {
+    "query": "Lang, Real Life Cryptology, in-book search 'Teleki' (8 pages) for number keys of the 1670s-80s",
+    "result": "Snippets name Teleki's claves and the problem of the absent clavis; they describe his own letters and give no table matching this slip."
+   },
+   {
+    "query": "Lang, Real Life Cryptology, in-book search 'Ebeni' and 'Benigni' and 'Mindenberg'",
+    "result": "0 results each, so the monograph does not discuss the Benigni collection."
+   },
+   {
+    "query": "decode_search.py 'Benigni' with the dating words 'aprilie 1681'",
+    "result": "Only R4953-R4957; nothing for Benigni_05 or the slip of April 1681."
+   },
+   {
+    "query": "Photographs R4944 P1-P2 searched for interlinear plaintext",
+    "result": "None: the clear words between the figures are part of the message, there is no gloss above them."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "folio_note": "R4944 P1: one slip of 9 lines of comma-separated figures with clear Hungarian words ('ugy hallok', 'akar', 'hogy', 'mert', 'igen'); P2: the second side, about 16 lines of the same, with an initial 'R.' (or 'P.') used as a sign in the text; the blue archive slip 'aprilie 20-29 1681' lies beside it"
+  }
+ },
+ "11315": {
+  "unvetted": "Held by the coordinator, 18 Dec 2026: the wave-3 Chrome pass split R1924's 11 photographs into 7 letters by key (rows in vetting_2026-12-18_wave3/rows_C.json: fol. 80 and 249 bare, fol. 81-83, 230, 231-232, 257 glossed between the lines, fol. 250 unclear), but a 1940 Bollettino storico pisano article reported to transcribe some 1494-95 Anziani letters was not located or opened; split into one lead per letter when it is checked."
+ }
+}

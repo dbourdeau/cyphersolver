@@ -1,0 +1,41 @@
+{
+ "7053": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (wave 3 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "Riksarkivet K 85 (A0073488) images 00076 and 00077, downloaded at full size (4,600 x 3,432 and 4,552 x 3,400 px) from lbiiif.riksarkivet.se on 18 Dec 2026; the address panel and the first lines of 00076R cropped and enlarged to read single digits",
+   "extent": "00076R: one page of 21 lines; 00077L: 20 lines and the signature; 00077R: 9 lines; about 73 cipher passages in all, between clear French lines",
+   "cipher": "Letter in clear French (opening 'Madame ma tres chere Mere', dated 'de la Haye ce 25 d'Auril', signed Elizabeth) with figure groups run together without separators, bare three-digit numbers (122, 121, 116, 111) and a few special signs, written in the lines; nothing is written between the lines, in the margins or on the address panel as a decipherment, and no key sheet is filed beside it on the leaves seen."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Elizabeth Stuart', 'Louise Juliana' and 'Winter Queen' (18 Dec 2026): 0 records each; 'Riksarkivet' 9 pages, the rows shown are Oxenstierna, Brahe and Salvius records, none of Elizabeth Stuart.",
+   "tomokiyo": "cryptiana.web.fc2.com code/dutch.htm and code/habsburg.htm fetched 18 Dec 2026 and grepped for Bohemia, Elizabeth Stuart, Winter Queen and Louise Juliana: no hit.",
+   "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for the same names: no Elizabeth Stuart item; no Lasry paper on the Winter Queen's ciphers known.",
+   "edition": "Akkerman, Correspondence of Elizabeth Stuart vol. II (OUP 2011, Google Books CA1T_SaqiicC, in-book search 18 Dec 2026): 'Louise Juliana' occurs on 8 pages (26, 773, 1005, 1108, 1121, 1153, 1159, 1171) none of them a letter of April 1636; '25 April 1636' only in footnotes of 423-520 about other letters; 'Schenkenschans', which this letter mentions in clear, appears only on pp. 437, 438, 477 and in the index, all for the 11 May 1636 letter and its notes; 'Riksarkivet' only on pp. 211-321. So the edition does not print this letter.",
+   "literature": "Web search was not run for this item; the contributor's Zenodo deposit (10.5281/zenodo.24899817) holds his transcription and an unsuccessful blind test (z 4.88), no reading."
+  },
+  "key_check": "No key or decipherment in the volume, in print or held here. The sibling letter of the same day (images 00074-00075, to the Electress of Brandenburg) uses the same bare numbers (118, 116, 113) but is unglossed; no table is filed with either.",
+  "key_in_volume": "K 85 images 00074-00075 hold a second letter of Elizabeth dated 25 April, with bare numbers 116, 118, 113 in clear French; it gives context for cribs and no key.",
+  "duplicates": "known.py 'K 85', 'Louise Juliana', 'Elizabeth Stuart' (18 Dec 2026): only targets/elizabethstuart1636 (this same letter, in progress) and other Elizabeth Stuart entries from different series (Rusdorf 1630s, Gerbier); no duplicate catalogue entry.",
+  "searches": [
+   {
+    "query": "Akkerman vol. II, in-book search 'Louise Juliana', 'to Louise Juliana' and 'Elizabeth to Louise'",
+    "result": "Louise Juliana appears on 8 pages, all editorial or index mentions; no letter of 25 April 1636 headed to her; 'Elizabeth to Louise' gives pages 630, 773, 987, 1005 which are other letters (Louise Hollandine) or notes."
+   },
+   {
+    "query": "Akkerman vol. II, in-book search 'Schenkenschans' and '25 April 1636'",
+    "result": "Schenkenschans only on pp. 437-438 (letter of 11 May 1636) and 477, plus the index; 25 April 1636 appears only inside footnotes on 423, 453, 458-460, 476, 490-491, 520; no letter of 25 April 1636 to a mother is printed."
+   },
+   {
+    "query": "DECODE records for Elizabeth Stuart, Louise Juliana, Winter Queen, Riksarkivet Svenska drottningars",
+    "result": "No record for Elizabeth Stuart or Louise Juliana; the Riksarkivet records are Oxenstierna, Brahe and Salvius papers."
+   },
+   {
+    "query": "Tomokiyo dutch.htm and habsburg.htm and Lasry GL.htm grepped for Bohemia, Winter Queen, Elizabeth Stuart",
+    "result": "No mention of the Winter Queen's ciphers or of any reading of this letter on any of the three pages."
+   }
+  ],
+  "verdict": "open"
+ }
+}
