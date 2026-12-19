@@ -6,7 +6,13 @@ Status: read (`first_break: true`, 35 of 38 standalone cipher words exact; 8 mid
 
 ## Cryptanalysis
 
-Exhaustive partition search over the 8 active units digits `{0,1,2,3,4,6,7,9}` (`0` occurrences of `8`) uncovered a zero-free-parameter `3 × 9` Polybius grid (`tens 1..9` = columns `1..9`; `units {3..6}` = `A..I`, `units {0..2}` = `J..R`, `units {7..9}` = `S..Z, Ñ`). Notably, Colonel Osuna split words mid-syllable across clear/cipher transitions (`ARREGL-es`, `inmediata-MENTE V-en-GAN`, `DRAGON-es`, `C-aba-LLOS`, `pre-JUZGUE`, `AP-en-AS`) to defeat word-length cribbing.
+Exhaustive partition search over the 9 active units digits `{0,1,2,3,4,5,6,7,9}` (`0` occurrences of `8`) uncovered a zero-free-parameter `3 × 9` Polybius grid (`tens 1..9` = columns `1..9`; `units {3..6}` = `A..I`, `units {0..2}` = `J..R`, `units {7..9}` = `S..Z, Ñ`). Notably, Colonel Osuna split words mid-syllable across clear/cipher transitions (`ARREGL-es`, `inmediata-MENTE V-en-GAN`, `DRAGON-es`, `C-aba-LLOS`, `pre-JUZGUE`, `AP-en-AS`) to defeat word-length cribbing.
+
+## Remaining gaps
+- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+
+## Transcription doubts
+- `DLXXIII.1.32.21-41`: Transcribed from CEHM scans DLXXIII.1.32.21-41.0001.jpg and 0002.jpg (165 two-digit cipher tokens).
 
 ## Escalation
 - [x] siblings: checked CEHM Fondo DLXXIII (Catalogue 1468) and existing Cyphersolver targets (`rubio1913`, `rubionavarrete1913`, `tellez1913`, `veracruz1914`, `atoyac1918`); `DLXXIII.1.32.21-41` is not covered in any existing target.
