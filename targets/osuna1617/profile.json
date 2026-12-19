@@ -1,0 +1,158 @@
+{
+ "schema_version": 1,
+ "target": "osuna1617",
+ "title": "Philip III to the Duke of Osuna, El Pardo 16 Nov 1617 and Madrid 11 Apr 1618 (AHNOB OSUNA leg. 14, PARES 3911018): system A key tables, partial, not validated",
+ "documents": [
+  {
+   "id": "ahnob-osuna-leg14-3911018-A",
+   "read": "not read",
+   "shelfmark": "Archivo Historico Nacional, Nobleza (Toledo), OSUNA, leg. 14 (PARES 3911018), images 17-20 (images 95-97 copy-book)",
+   "date": "16 November 1617 and 11 April 1618",
+   "year": 1617,
+   "country": "Spain (Naples)",
+   "route": "Philip III (El Pardo, Madrid) -> Pedro Giron, 3rd Duke of Osuna, viceroy of Naples",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate folio"
+    ],
+    "source": "Decipherments of the time in the same unit: margin of image 18 (letter of 16 Nov 1617), 'Descifrado de carta de Su Mag.d ... 11 de Abril 1618' on image 20, and the copy-book (images 95-97).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 358,
+    "unit": "symbols",
+    "measured": true,
+    "file": "T_019_cipher.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model reader (Claude agents) on PARES JPEG copies (2700 x 1960), enlarged. Images 17, 18 and 19 (and two lines of 20) transcribed; segments in clear between groups omitted; doubtful groups not all marked. No image is in this folder.",
+    "image_quality": "fair",
+    "notes": "PARES images are (c) Archivos Estatales: text transcriptions only, with the shelfmark."
+   },
+   "places": {
+    "from": "El Pardo / Madrid",
+    "to": "Naples"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "System A of Philip III: syllabic nomenclator with reversed digraphs (ed = de, od = do), numbers 2-99 for letters and syllables, three-digit codes (410 Venecia) and signs, inside clear Spanish.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 90,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherments of the time filed in the same unit (margin of image 18, image 20, copy-book images 95-97). Lead 4016 vetted by Daniel Bourdeau on 5 Dec 2026: verdict read, status EXISTING. Prior art re-checked 19 Dec 2026 (clone 87f0c4ba): no pull request or issue on this unit.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images, built the tables and ran the measures. No human read the images.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key tables built from the decipherments of the time (image 18 with its margin; images 19-20), each applied once to a held-out letter (019/020 and 017) against 200 shuffled keys.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "verdict": "fail",
+   "notes": "Two measures, both below the pre-set criterion (characters >= 0.85 and >= best of 200 shuffled keys + 0.30). K_A1617_partial on image 19 against the plain text of image 20: 0.948, best witness 0.675, threshold 0.975. K_A1618 on image 17 against the decipherment of the time (margin of 18): 0.970, best witness 0.793, threshold 1.093. Coverage 0.44 and 0.42. Protocols hashed locally before each measure; freeze local only (PR #1014 not respected); image 17 was held out from the learning of K_A1618 but its text was known through image 18. Not validated."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "independent clear copy"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "The tables are aligned on decipherments of the time filed in the same unit, so the plaintext is contemporary and not new.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key tables built and measured twice (Claude agents)",
+    "date": "2026-12-19"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherments of the time filed in AHNOB OSUNA leg. 14 (margin of image 18, image 20, copy-book images 95-97), made for the Duke of Osuna's chancery; names unknown. Images consulted, none reproduced here.",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3911018"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "system B (image 21 against copy-book image 97R) not transcribed",
+    "blocker": "workable",
+    "detail": "A pair exists in the unit; no key for system B."
+   },
+   {
+    "item": "tables cover about 42% of the groups; many entries are probable or single-attestation",
+    "blocker": "workable",
+    "detail": "More pairs are in the copy-book (images 95R-97R)."
+   }
+  ],
+  "notes": "Key tables only, partial and not validated: the plaintext is the decipherment of the time filed with each letter.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed; the tables decode about 42% of the groups of the transcribed passages.",
+  "key_file": "K_A1618.tsv",
+  "texts": [
+   {
+    "doc": [
+     "ahnob-osuna-leg14-3911018-A"
+    ],
+    "label": "Transcribed cipher passages (images 17, 18, 19) with the plain texts of the time",
+    "transcription": "T_019_cipher.txt",
+    "decryption": "T_020_clear.txt",
+    "language": "es",
+    "state": "decoded, not read",
+    "summary": "Letters of Philip III to the Duke of Osuna on the purchase of Sabbioneta and the Prince of Stigliano; the plain text is the decipherment of the time (images 18 and 20)."
+   }
+  ],
+  "key_evidence": "Two measures, both under the pre-set criterion: 0.948 against best witness 0.675, and 0.970 against 0.793. Not validated."
+ }
+}
