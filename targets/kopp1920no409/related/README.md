@@ -1,0 +1,36 @@
+# The 23-column order on two further Warsaw intercepts
+
+The candidate order for [dispatch 409](../NOTES.md) also occurs in the separate study of [6953](https://github.com/dbourdeau/cyphersolver/pull/2128). It gives connected Russian in a 19 November request for help and a conditional reading on an incomplete second sheet. The common order does not establish that any two messages concern the same transaction.
+
+Run `python3 -IB replay.py` in this directory. It uses the parent key, reconstructs both projections, checks all reported winning layouts against the transcribed groups and checks the editorial spans. The [optional scoring script](rescore.py) checks the archived scores, the 9,999 control pairs for each transcription of 36171 and the entire folio 838 layout search. Run `python3 -IB rescore.py PATH_TO_MARGINAL_BIN` with the external Russian four-gram weights used for the Warsaw comparisons. From this directory, `python3 -IB ../recovery/model.py ../../.. /path/to/marginal.bin` with NumPy installed regenerates those weights from the repository. The scoring script checks their digest before use. These are retrospective tests.
+
+## 19 November 1920, SALAMBO 36171
+
+[Polish military intercepts, Warsaw CAW-WBH I.301.8.660 part 5, PDF page 124 lower, f. 684](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=124). The lower item bears Berlin relay 322 W54, the address to Kopp and a closing number read as 9018, earlier as 9013. Karakhan signs the outer telegram. The body begins “From Vezhovsky”. The reading asks that help be given to Vasilyev, an associate of Comrade Sikorsky. The exact identities remain unresolved.
+
+The two readings are independent transcriptions of one sheet. The first pass left a detached pen stroke outside the 34 groups of five letters. The original 170 positions scored 0.046, missing the 0.35 cutoff. A separate reader recorded H before being shown the key or earlier transcription. Including it gives 171 positions, consistent with the service number. With the order unchanged, the two inputs score 0.936 and 0.885. Neither of the two 9,999-draw nulls for each transcription reached its observed score.
+
+**What improves the reading is the extra position.** Even an unknown sign gives 0.919 and 0.869. A check of all 26 final letters actually scored T slightly above H on both copies. Retain the observed H as an ink reading and keep the distinction between the length and the identification of the letter. Nothing else changes between H and T in the projected text except position 150.
+
+[Ink record](MARKS.tsv) · [Six literal projections](projections.tsv) · [Word evidence](phrases.tsv) · [Interpretation](READING.md) · [All final letters](terminal.tsv) · [Original controls](h_nulls.tsv)
+
+## Folio 838, second sheet
+
+[Warsaw CAW-WBH I.301.8.660 part 6, PDF page 138](https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=138). The surviving sheet closes with OLI, the uncertain indicator 362?3 and Kopp. Its apparent reference to money for internees is credible. The proposed sum of ten million German marks requires corrections. No first sheet was located.
+
+The [original five tests](838-raw.tsv) put the 250 positions of the first transcription at the end of each possible length without repairing internal groups. All failed. The highest score was −0.381317 at 273 positions. A later [control on the normalized first transcription](838-controls.tsv) tried the 500 variants per length with the entire gap at the start. Row zero for each length is the fixed order. Rows 1–99 are shuffled orders. The best shuffled score across lengths was −0.250 to three decimals. This control does not cover the later search over every front and back split.
+
+These are two readings of the same image. They have 250 and 251 positions. Normalizing only the internal groups to five signs produces 500 candidate 253-cell inputs per transcription. The final OLI stays intact. We tried each of five proposed lengths and every split of missing slots between the beginning and end. This gives 105 placements per candidate and 52,500 layouts per transcription. Both favor 273 positions with 20 at the front and none at the end, with scores of 0.734 and 0.663. The runners-up put 19 at the front and one at the end (0.662 and 0.581). All four competing lengths have negative maxima in both copies. The best outputs agree on 231 of 238 jointly visible positions. Length and placement remain fitted. Neither the ending nor the damaged text confirms a precise amount.
+
+[First transcription](838-first.rows) · [Second transcription](838-second.rows) · [Best result at each placement](placements.tsv) · [Tentative reading](cold-reading.md) · [Word evidence](cold-spans.tsv)
+
+Polish radio staff preserved the copies. GPT-6.2 Sol agents transcribed and checked the leaves. GPT-6.3 Astra coordinated the original 36171 screening and initial order and mask trials. A separate cold pass recorded the detached H without seeing the order or the first transcription. Two transcribers differ at positions 36 and 51 on the 170-letter body. Andrew Beling’s research team located these leaves in its survey and transcribed them with AI agents. The current comparison uses their earlier readings and the unchanged order found on 409 and 6953. The score method draws on the Stomoniakov work of tttzqw and collaborators and earlier Warsaw readings by Craig Vander Galien and collaborators.
+
+
+## What the image constrains
+
+The terminal H in the first edition is an editorial inclusion based on the separate inspection. The first transcription left the stroke outside the body. A reading of K or a service mark was considered. The original [five-letter groups](36171-groups.tsv) and the [independent rows](36171-cold.rows) retain the distinction. The lower message is distinct from the plaintext above it. The wrapper has relay 322 at 00:35 on 20 November and address number 355, separate from the date and number at the end.
+
+Folio 838 is marked sheet 2. The Toruń form gives 6.11 and 1008. The year 1920 is inferred from its neighbors. A heavy line separates the close from a clear German passage. No first sheet was identified in a survey of the same part. In the first reading the underlined EHS has two points between E and HS. Other short internal groups and the six-letter ATTOVS are left as written in the transcripts. Each short group is padded at every possible single gap and each six-letter group tested with each one-letter deletion. Exactly 500 distinct combinations result per transcript. The final OLI is retained throughout. The placement table gives the best candidate per length and split, including ties. The 231/238 figure compares letters where neither projection has a question mark. The editorial amounts require restoration.
+
+For 36171, H is the last encrypted letter only in the longer edition. The H was seen independently, but testing the longer length and possible trailing letters was informed by the prior result. The two transcriptions share one historical source. The 838 placement was chosen by language fit. Neither comparison is a held-out validation.

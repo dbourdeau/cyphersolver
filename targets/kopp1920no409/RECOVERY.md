@@ -1,0 +1,17 @@
+# Reproduce the provisional key, alternate ink and controls
+
+Run `python3 -IB replay.py` here. The zero-based ranks specify the wire block for each plaintext column. At length 284, columns 0–7 contain 13 cells and the other 15 contain 12. Fill by rank and read across rows. The inverse recovers all 284 slots, including the three ink masks. The same order is applied unchanged to both independent ink states and in both cross-key directions with 7295. The replay also checks all source coordinates, the frozen 51 spans and both reading texts. The repository adapter samples ten exact spans to exercise its interface. [Key](key.json) · [Standalone replay](replay.py) · [Frozen reading](evidence/reading-freeze/FROZEN_READING.md)
+
+## Repeat the searches and controls offline
+
+Use Python with NumPy available in isolated mode, a local DB checkout with the 19 hash-checked references, and Apple Clang 21 with libc++ for exact saved random sequences. Different C++ libraries can shuffle the same seeds differently. This rebuild uses the same model as the original `fit.sh` and preserves the original 409 subsets of the e and f records. The scoped `check.py` verifies inverses, masks, scores and the original 7295 control experiment. It also scores specified ink alternatives at the inherited rank without changing the selected input. [Model sources](recovery/source-hashes.txt) · [Fit source](recovery/fit.cpp) · [Checker](recovery/check.py)
+
+```sh
+sh recovery/fit.sh /path/to/cyphersolver /path/to/new/work-directory
+```
+
+The e stage has 50 rows, one observed and one shuffled fit per width from 11 through 35, with 38,000 iterations per restart and 12 restarts. The historical width-23 score is 1.051361582 and the same-width shuffle scores 0.099818567. The strongest other observed width is 31 at 0.437465254, and the strongest e shuffle across widths is 0.433167046 at width 33. The f stage holds width 23 and repeats the historical result alongside 39 shuffled refits, the best at 0.236658450. Trial 1 at width 23 is shared with e. Both the width and order were fitted using the historical wire. The selected-width shuffles are retrospective matched controls. [e job](recovery/e.jobs) · [e trials](recovery/e.tsv) · [f job](recovery/f.jobs) · [f trials](recovery/f.tsv)
+
+The independent cold transcript with SDIS scores −0.144132 without an insertion or change of key. The reviewed transcript with SSDIS restores the 284-position layout and scores 1.046248. Under the same order, the tentatively filled NMR variant of the earlier masked tape scores 1.065809744, while the tested UMR and NMZ variants score 1.034943266 and 1.062736659. Replacing M with U or N in the same filled pattern gives 1.057877502 and 1.048082190. These comparisons do not settle the glyphs. Keep the original and reviewed wire variants and their masks. [Proof group comparison](evidence/cold-proof/groups.tsv) · [Historical image variant list](evidence/cold-proof/variants.tsv)
+
+The 7295 transfer check uses both fixed orders and the same scoring model. Its two failed transfers, five-letter common substring and 999 same-mask shuffles are reproducible in the bundled checker. The shuffle threshold, outcome and limitations are separate from the cipher fit for 409. [Frozen comparison rule](evidence/cold-proof/transfer-test.md) · [Control output](evidence/cold-proof/controls.stdout) · [Scope of the financial comparison](CONTEXT.md)
