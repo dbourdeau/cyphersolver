@@ -1,0 +1,54 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "charisius1655 (#2542) H1: Klingenberg-1666 graphic alphabet + articles on bare Charisius 7 June leaf (unit 261381 img 441)",
+ "measured_at": "2026-12-13T20:17:47Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "c5e9aa11caa0b846581144f46918111700cdef59915943e924d94d898e087d5f",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "5658205b3a1e6a83108bf792e8e636c184505030d01db305778e20bae726ceae",
+  "key_klingenberg_letters_v1.tsv": "10857a85475ab3709faecca22bdd1747a1c89ecdb1d3ce31325a2203d9095a31",
+  "holdout_charisius2542.txt": "ccc0a64c4120b32590044f2a2505f1d8e47244176b7cac9c3f648d0624580535",
+  "de_lexicon.txt": "c027f890823183ea8028796909adee6535dad16aae13d1b90eb2121ace6e2b94"
+ },
+ "git": {
+  "manifest_commit": "942ceca6480e8cbdbd36a2cda801da9813ca369c",
+  "manifest_commit_on_remote": [
+   "fork/charisius1655"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-13T20:17:40Z"
+  },
+  "head_at_measure": "942ceca6480e8cbdbd36a2cda801da9813ca369c"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 84,
+ "coverage": 0.6429,
+ "score": 0.8226,
+ "controls": {
+  "n": 200,
+  "seed": 20261213,
+  "best": 0.5,
+  "p95": 0.4194,
+  "mean": 0.2217,
+  "sd": 0.1074,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 5.59,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.25,
+  "bar": 0.75
+ },
+ "verdict": "VALIDATED"
+}

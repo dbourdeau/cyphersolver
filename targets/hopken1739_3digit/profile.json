@@ -110,7 +110,8 @@
    "kind": "verification",
    "what": "Round-33 review: the cipher was filed by the contributor together with the four-digit passage of image 37 in one folder (hopken1739_2241); split here (one key, one folder). The eight runs re-read on the Riksarkivet image at 2400 px: they agree with transcription_img265.txt (the third group of 'tiugu' is 181, as transcribed); image 266, the continuation, is clear text. verify_replay.py: 0 mismatches.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription of all 121 groups (8 runs) from Riksarkivet R0003592_00265 (minimumnz with Gemini 4 Neon, issue 2419), decoded with key_sys2.tsv: 121/121 base codes agree; one tick form (154 in bästa, R7) read as a single hook, ä either way. Group, overbar, ring and tick counts reproduced here from transcription_img265.txt. No person checked the scans; scan not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
  "outcome": {
   "class": "read",
@@ -133,7 +134,8 @@
   "first_break": true,
   "verification": [
    "statistical test",
-   "historical consistency"
+   "historical consistency",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-10",
@@ -148,7 +150,8 @@
     "note": "transcription, letter key and reading of the three-digit postscript of 17/28 Feb 1739, with AI agents",
     "date": "2026-12-10",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1706"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription of all 121 groups of the eight runs from the Riksarkivet IIIF image, decoded with key_sys2.tsv; every base code agrees. No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2419"}
   ],
   "gaps": [
    {

@@ -1,0 +1,7 @@
+# Newcastle · local geometry test
+
+The back gives Newcastle, New South Wales, in the postmark and recipient address, and has 31-12-09 beneath the symbols. The exact sign inventory was made from the back image only. A manual comparison with the flag-semaphore positions already suggested a readable New Year greeting. This test checks complete character consistency, including suffix and initials, and is not a blind trial.
+
+Treat the downward central stroke as the body in each glyph. One visible arm plus body gives a pair with S. Two arms give their relative compass bearings from the join. Preserve line breaks, the two wide word spaces, quotation and dots. Decode with the standard 26 receiver-facing flag-semaphore pairs. Check all eight uniform rotations/reflections and the 99 seeded length- and repetition-preserving randomized assignments as controls. After decoding, score each alternative on the same observed/projected segmentation (letters 4, 6, 3, 1, 5, 3, 4, 4). That segmentation was identified during the exploratory reading, so the control is descriptive. Require all 30 body signs to be assigned and yield a fluent greeting and sign-off. Test the three initials separately with the same rule.
+
+The front scan was acquired but has not been opened. A New Year greeting on its printed design would fit the decoded phrase, independently of the transcription. Compare once after the back and key are frozen by local hash. No assumption about the front caption enters the back reading.

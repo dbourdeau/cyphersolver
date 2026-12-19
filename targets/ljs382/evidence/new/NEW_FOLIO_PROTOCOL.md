@@ -1,0 +1,5 @@
+# Previously unseen Penn folios 58v–60r
+
+Before viewing these four images, the fixed proposal is S6 = G for the ring with a long rising sweep, distinct from the upright-stem ring assigned D in the baseline. OS = B, QL = Q, a-like A and fused T proposals from earlier pages do not carry over by default. The working direction is left to right. Use the earlier frozen lookup and shape crosswalk. Plain Latin remains context only.
+
+For each page, note whether it contains actual cipher runs. If runs are present, record visual glyphs for stretches that include possible S6 and keep alternate body calls. Freeze them before using the replay code. Check the all-lookup output and the output with just S6 = G. Mark direct observations, choices influenced by remembered key, and gaps. A successful added G requires an image-backed S6 with a distinct, coherent left-to-right Latin word and nearby syntax. Record counterexamples and report absence of qualifying tests if applicable. This is same-analyst prospective transfer against new images, following an earlier contextual hypothesis.

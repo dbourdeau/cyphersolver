@@ -203,6 +203,15 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Issue #2372: opening six lines of f. 152r compared with transcription/152r.txt, SIGNS.md and key.txt; no key value changes. Proposal: last sign of L06 is D, not +. Crops of the end of L06 on the Gallica IIIF image (15 Dec 2026, one AI reader) show a cross between two slashes but do not separate one bar from two. Held as a proposal; transcription and counts unchanged (issue #2372, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader)",
+   "result": "partial"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-05", "model": "fr-1530-despatches", "file": "validation.tsv", "tokens": 7873, "types": 51, "tokens_per_type": 154.37, "score": -2.248, "nulls": {"random keys": {"n": 200, "mean": -5.219, "sd": 0.824, "max": -3.705, "z": 3.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.053, "sd": 0.02, "max": -3.038, "z": 41.3, "p": 0.1429}}, "power": -2.231, "verdict": "underdetermined", "notes": "claimed per-occurrence score -2.046; polyphony 0.043; 333 unread tokens left out; annealer on the real text from random keys reached -2.231"}, 
@@ -228,7 +237,14 @@
   "notes": "Key broken here ciphertext-only. Content fits the Agenais in Dec 1560: Clairac assembly, Caumont, Biron at Bergerac, Navarre at Nérac, the États of Orléans deputies. Writer unnamed.",
   "first_break": "unpublished prior",
   "credits": [
-    {"who": "lasry", "role": "prior solution", "note": "solved independently in 2023 (improved Feb 2026); private communication 25 Sept 2026", "date": "2023", "published": false}
+    {"who": "lasry", "role": "prior solution", "note": "solved independently in 2023 (improved Feb 2026); private communication 25 Sept 2026", "date": "2023", "published": false},
+    {
+      "who": "vandergalien",
+      "role": "verification",
+      "note": "with Gemini (transcription) and OpenAI Codex (image check) as AI tools under his direction, all model work internal; he reports having reviewed the check: six lines of f. 152r compared with the transcription; proposed D for the last sign of L06; no key values changed",
+      "date": "2026-12-14",
+      "source": "https://github.com/dbourdeau/cyphersolver/issues/2372"
+    }
   ],
   "texts": [
    {"doc": "fr3157-67", "label": "Mémoire en chiffre, 12 Dec 1560, ff. 152r-156v", "transcription": ["transcription/152r.txt", "transcription/152v.txt", "transcription/153r.txt", "transcription/153v.txt", "transcription/154r.txt", "transcription/154v.txt", "transcription/155r.txt", "transcription/155v.txt", "transcription/156r.txt", "transcription/156v.txt"], "decryption": ["reading_152r-154r.txt", "reading_154v-156v.txt"], "summary": "An anonymous report to the connétable de Montmorency from a Catholic gentleman of the Agenais, a neighbour of the sieur de Fumel, dated 12 December 1560, a week after the death of François II. It reports Protestant preaching and the rebel assembly at Clairac, the conduct of the king of Navarre ('le chief') at Nérac, Biron and the rebel captains, and the writer's fear for his life.", "reading_review": {"grade": "B", "by": "Claude Opus 5.5", "date": "2026-10-23", "note": "v3 check 23 Oct 2026: the sweep scored only reading_154v-156v.txt with its fol.line prefixes; both reading files, prefixes and header cut, score 0.755 on explicit holes (111/147 sentences; each half 0.76), 0.54 plain (1560 spelling the word list lacks), hole rate 0.073. What it rests on: the key broken here from the ciphertext (homophonic, two-stroke units, four code words), the decrypt read line by line on the ten page images with 108 words emended in brackets and 16 left unread; no contemporary decipherment, no copy, no print (Lasry's unpublished 2023 solution not seen). READING.md is a normalised editorial version and is not the reading scored."}, "state": "read in part", "reading": ["reading_152r-154r.txt", "reading_154v-156v.txt"], "language": "fr", "translation": "reading_en.md", "read_share": 0.94, "note": "24 Oct 2026: 94.0% of the words of reading_154v-156v.txt read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."}

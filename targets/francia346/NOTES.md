@@ -216,13 +216,29 @@ round-34 list of R5640 values with no outside support loses 718 (now cifra, his 
 457, 448 and 494 (now confirmed in R5629/R5633, his report). 99, 458, 480 and 878 still have none. Adopting the values
 means re-grading `key.tsv` and re-decoding the 22 record pages: still the workable next step.
 
+## Issue #1650 closed (17 Dec 2026): 445, R5635 and R5636, and the key file
+
+**445.** Both readings are now in `key-and-key-free-read/key.tsv` (row 445) and in `targets/ceva1632/NOTES.md`: *tanto* on R75 f. 82r (1632), which Jason Alan Merchant checked on DECODE on 13 Dec 2026 ("alla quale è tanto sottoposto"), and *così* over 445 in the 1633 interlinear decipherments R5655 f. 324r, R5646 f. 269r and R5633 f. 189r (his report). His reading is that 445 = *così* and the 1632 copy paraphrases. Not settled here; the record pages keep *tanto*.
+
+**R5635 (f. 205r, Rome 12 Mar 1633) and R5636 (ff. 211r-v, Rome 2 Apr 1633): his decodes.** Gist jasonm-ai/c1c4837c5f94811b0182d4539554b1a2, revision d61c813 (`R5635_f205r_digits.txt`, `R5636_ff211r-v_digits.txt`, `ceva1633_converged_key.tsv`, `edition_R5635_R5636.md`), read 17 Dec 2026, not copied here. Neither letter has a clerk decipherment. His digits are a re-read by eye of the DECODE images (R5635 19 of 20 rows, R5636 all 40 rows), with Claude; his key is Lasry 2020 plus 1633 values of mixed grades. **Decoded, not read**: he says so himself, and many of the values are "plausible", not confirmed. Each decode beats ten shuffled-key controls on his own scorer (R5635 -2499.7 against a best control of -2654.4; R5636 -5128.2 against -5442.2); not re-run here.
+
+Compared here with prabal-rje's transcription in `transcription/` (row by row, digits only; his marks `[d?]` and `[a|b?]` taken at their first reading, unresolved runs left out):
+- R5635: 20 rows, 19 differ. In 9 of them prabal-rje's copy has unresolved runs (C06, C10-C13 and C20 are mostly unresolved) that the new copy fills. On the 11 rows without unresolved runs, 762 of his 791 digits align (96.3 %); the commonest differences are a 1 in prabal-rje's copy where he reads 5 (9 times) and a 5 he adds (4).
+- R5636: 40 rows, 32 differ (he counts 28; the difference is in how rows with only marks are counted), 7 of them with unresolved runs in prabal-rje's copy. On the 33 rows without them, 2,518 of his 2,550 digits align (98.7 %); the commonest differences are dropped 5s, 1 against 5, and dropped or doubled 6s. This fits his account (the long-s-shaped 5 of this hand read as 1 or dropped).
+- Neither copy was checked against the images here. The machine copy in `transcription/` is left as it is.
+
+His open codes (547 audienza?, 858 gennaro?, 300, 134, 583, 713, 845, 538, 197) are recorded as his proposals. His point that 197 cannot be *religione cattolica* in R5636 f. 211v C11-12 (*plenipotentiari dell'<197>basciata*) is noted; 197 stays a conjecture.
+
+**`key.tsv` re-graded (17 Dec 2026).** Every value he proposed in this issue (rounds 32 to 35) now has a row, marked `issue #1650 lead` in the last column: the clerk-reported values (rounds 34 and 35) as *probable lead, not read*; the values from context and code order only (99 nel, 458 havendo, 480 onde, 878 heretici, 757 Casale, 953 Mantova, 175 Regina) as *conjecture lead, not read*; 844 with his note against *Gostavo*. Codes the pages do not use have `-` in the page columns. No value on the pages, no page and no count changed: adopting the leads still means re-decoding the 22 record pages.
+
 ## Remaining gaps
 
 - 639 three-digit tokens have no value after the second pass (803 after the first) - blocker: no-key-material; the published key and the ledger give no value for these codes.
 - Four pages in three records do not read: R5642 f. 246r, R5656 f. 337r and R5657 ff. 342r–v - blocker: not-attempted; on these pages 8 is rare and 6 is common, so the transcription may read some 8s as 6. A declared correction of misread digits failed its own check on a page that reads. This folder keeps the first transcription. Our repository decodes a second machine reading of these pages (`francia-346-full/rereads.md`). No person read the images.
 - R5643, R5658 and R5659: most cipher rows hold no read digit - blocker: not-attempted in this folder; the same second machine reading covers these pages.
 - Ledger values that do not fit these letters, such as 470 - blocker: open-codes.
-- The 1633 clerk values reported by Jason Alan Merchant (rounds 34 and 35) are not yet in `key.tsv` - blocker: workable; re-grade the key file and re-decode the 22 record pages with them.
+- The 1633 clerk values reported by Jason Alan Merchant (rounds 34 and 35) are in `key.tsv` as leads (17 Dec 2026), not used by the pages - blocker: workable; check the clerk leaves on DECODE, then re-decode the 22 record pages with the values that hold.
+- His decodes of R5635 and R5636 (gist c1c4837, rev d61c813): decoded, not read - blocker: workable; an image check of his digit copies and confirmation of the plausible values.
 - The 17 records in other signs (R5667, R5668, R5672 to R5686) - blocker: not-attempted; a test before the key found another system.
 
 ## Escalation

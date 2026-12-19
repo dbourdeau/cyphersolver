@@ -226,7 +226,8 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 15748 tokens, 51 types, fr-1600-letters order 4: reading -2.772 per letter; random keys -5.717 (z 6.8); key annealed onto shuffled ciphertext best -3.516 (mean -3.547, z 42.9); annealer on the real text -3.046. Verdict: pass.",
       "result": "worked"
-    }
+    },
+    {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription and decode of p189 ll. 15-31 (Document 1) from Gallica f111 (minimumnz with Gemini 4 Neon, issue 2422): agrees with the decryption and the contemporary marginal decipherment, G51 = f confirmed; one small tilde s (G43, aduancer, p189.31) missed on the first pass. verify_bazin1573.py reproduced here: 7/7 checks passed. Not a check of pp191-198. No person checked the scans.", "result": "worked", "technique": ["other"]}
   ],
   "outcome": {
     "validation": {
@@ -282,7 +283,8 @@
     "verification": [
       "statistical test",
       "contemporary decipherment",
-      "historical consistency"
+      "historical consistency",
+      "independent verification"
     ],
     "provenance": "contributed",
     "key_file": "key_bazin1573.tsv",
@@ -371,7 +373,8 @@
         "role": "transcription",
         "note": "transcribed pp. 189-190 (519 cipher tokens + 32-line marginal decipherment) and pp. 191-198 (15,496 cipher tokens across 354 lines)",
         "date": "2026-12-06"
-      }
+      },
+      {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of p. 189 ll. 15-31 (Document 1) from the Gallica IIIF view f111; agrees with the decryption and with the contemporary marginal decipherment. Not a check of pp. 191-198. No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2422"}
     ],
     "notes": "Catalogue 1571. Key broken ciphertext-only on p. 191 and validated on p. 197 L01-L15 (verification/RESULT_v2.json: lex = 0.5034 vs 0.2782 best control, z = +7.46) prior to uncovering p. 189's 32-line inner-gutter marginal decipherment and collating BnF Francais 5806, fols. 87r-89v. Document 1 (pp. 189-190, to Catherine de' Medici) is read in part (114/125 = 0.912); Document 2 (pp. 191-198, to Henri d'Anjou, 15,496 cipher tokens) is mechanically decoded and summarized."
   }

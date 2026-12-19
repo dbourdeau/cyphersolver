@@ -1,0 +1,5 @@
+# f. 251v known-alphabet check
+
+Use the saved official manifest for canvas 508. Start at the closing cross-reference from f. 251r.22 and stop at the first new section. Record clear script, graphic marks and the ordinary red group dividers separately. The preceding reading and how to identify the alphabet signs are known from the earlier work. Take an image-only pass over any resulting new lines of the lunar section without applying letter values to the token stream. Freeze that transcription, any alternatives, the manifest and source digests, this rule, the replay code and the known key before producing the literal output.
+
+Use the prior frozen function-word list with the existing sign identities. Require at least ten matches on f. 251v and a match count greater than every one of 1,000 fixed-seed alphabet shuffles. Count only a letter group with a red slash to its left and a slash or explicit terminal dot cluster to its right. Exclude line starts and split words from this score. Require a coherent German sequence and an image-supported stopping point. This checks the existing manuscript alphabet applied to newly transcribed lines.

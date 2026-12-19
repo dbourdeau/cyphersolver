@@ -580,6 +580,12 @@
    ],
    "what": "Pass 4, step 1 (work/p4/wordlat.py): the 933 unread runs of replay.tsv (3,430 tokens) taken through every look-alike value and segmented into words of an Italian lexicon (it-quattrocento-tuscan, it-renaissance, it-nunziature, plus the words already read here). 822 runs segment, 218 with a good per-token score (1,351 tokens), but out of context nearly all are word salad ('la giii ho', 'soi riti', 'e ordi li oome'); only 'meser' (q q 8 2 L, five places in R5502) looks like a real word. Nothing adopted: the unread runs do not resolve by look-alike values alone (work/p4/candidates.tsv).",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Issue #2687 (Jakub Frąckiewicz, KubaFracek, with OpenAI Codex): R5505 p. 2 l. 1 token 32 (counting X8 as 1) read 6 = o, not S = n, between h and v; the key then gives 'miiacomodacesena', read 'da mi [Iacomo?] da Cesena suo famio' in place of '<mia> [comnda] Cesena'. Checked in the round 16 review on DECODE I30570 P2 (1796 px): the sign is the low round body with a flat top stroke of the 6s on the same line (positions 4, 30), unlike the tall S at 8, 18 and 39. Entered as a conjecture <mi Iacomo da: miiacomoda>; the person is not identified. R5505 open 390 -> 384 letters, conjectures 300 -> 306 (counts.json); read letters unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -646,7 +652,7 @@
      "grade": "B",
      "by": "Claude (model); no person has re-read it",
      "date": "2026-12-08",
-     "note": "Sentences form across most lines, with holes in many; 2525 of 3398 letters (74%) in read words under the key, 483 more in conjectures or read by sense."
+     "note": "Sentences form across most lines, with holes in many; 2525 of 3398 letters (74%) in read words under the key, 489 more in conjectures or read by sense."
     },
     "summary": "Brandolini reports reaching the Mirandola on New Year's day and the offers made to him through ser Cristoforo, the cancelliere of conte Iacomo (probably Piccinino); he discusses an enterprise proposed to him, his men and horses, and asks for Francesco Sforza's direction."
    },
@@ -788,6 +794,14 @@
    }
   ],
   "credits": [
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-18",
+    "note": "R5505 p. 2 l. 1: token 32 read 6 = o in place of S, giving 'da mi [Iacomo?] da Cesena' (issue #2687; with OpenAI Codex; one AI-assisted pass, checked on the DECODE image in the round 16 review)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2687",
+    "published": false
+   },
    {
     "who": "prabal",
     "role": "verification",

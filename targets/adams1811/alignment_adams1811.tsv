@@ -1,0 +1,352 @@
+# Word-by-word alignment of the code passages with their reading (hand-made, 6 Dec 2026; checked by scripts/build.py).
+# Columns: word of the reading <TAB> code groups as in transcription_adams1811.txt, each as group/value <TAB> flag <TAB> note
+# value = the letters the group gives in this word (our reading). "null" = a group that gives nothing. [word] = clear word written by Adams.
+# value? = this group's share of the letters is uncertain; value! = a slip or conflict, not offered as a value for the table;
+# n=value = for an a/b group, the reading the value belongs to.
+# flag: + = the word is in the code but not in the period decipherment (pages 3-4); ? = the word is certain (decipherment) but how its
+#       letters divide among the groups is not; ! = the code groups and the decipherment's word do not fully agree (see note).
+# Marks: "=" after a group (twice) where the reading needs a participle ending; "-" and "|" are dashes in the code line.
+# P1 = page 1, first block
+P1	I	1078/I
+P1	am	820/am
+P1	more	522/more
+P1	concerned	143/concern 1268/ed
+P1	than	584/than
+P1	surprised	1150/sur 1378/pri 1121/se =/(d)		"=" written after 1121; the decipherment has "surprised"
+P1	at	1228/at
+P1	the	972/the
+P1	account	803/ac 465/count
+P1	you	415/you
+P1	give	907/give
+P1	of	1354/of
+P1	the	972/the
+P1	state	853/state
+P1	of	1354/of
+P1	our	1367/our
+P1	affairs	424x/affairs
+P1	in	1090/in
+P1	France	1069/France -/
+P1	so	983/so
+P1	long	1325/long
+P1	as	1225/as
+P1	England	170/England
+P1	perseveres	644/per 1121/se 112/ver 1291/es
+P1	in	1090/in
+P1	the	972/the
+P1	system	859/sy 1142/st 1277/em
+P1	of	1354/of
+P1	her	1463/her
+P1	maritime	1551/ma 301/ri 350/time		the table has 301 = tri (H); here ri
+P1	principles	274x/principles
+P1	I	1078/I 588/null		588 is a null in Daniel's notes on the code
+P1	think	1591/think
+P1	we	623/we
+P1	are	1223/are
+P1	not	1587/not
+P1	to	1165/to
+P1	expect	1509/expe 781/ct
+P1	any	687/any
+P1	thing	345/thing
+P1	better	447/better
+P1	from	1547/from
+P1	France	1069/France
+P1	her	1463/her
+P1	argument	705/ar 914/gu 514/ment
+P1	that	971/that
+P1	she	1127/she
+P1	must	1577/mu 1142/st
+P1	rob	882/ro 1401/b
+P1	because	133/because
+P1	her	1463/her
+P1	enemy	1283/enemy
+P1	robs	882/ro 1401x/bs
+P1	is	1482/is
+P1	logic	1325_2/log! 1301/ic		1325 = long, with the hooked mark
+P1	sound	983/so 608/u? 827/nd	?	the table has 608 = va (C) and 827 = ne (M)
+P1	enough	172/enough
+P1	for	1064/for
+P1	a	1201/a
+P1	conqueror	470/con 864/quer 1361/or		the table has 864 = pro (C)
+P1	and	1217/and
+P1	when	393/when
+P1	necessity	{u 226/necessit 417/y u}
+P1	is	1482/is
+P1	resorted	1379/re 324/sort 1268/ed
+P1	to	1165/to
+P1	for	1064/for
+P1	the	972_?/the		"the" is written twice in the code and in the decipherment
+P1	the	972/the
+P1	justification	1095/ju 986/sti 182/fication
+P1	of	1354/of
+P1	annexing	1216/an 1343_2/nex 1478/ing
+P1	Holland	200/Holland
+P1	the	972/the
+P1	hanseatic	1453_2/han 1121/se 1228/at 1301/ic
+P1	cities	1242x/cities
+P1	and	{u 1217/and
+P1	so	983/so
+P1	forth	1066/forth u}
+P1	we	623/we
+P1	Americans	130/America 1584/ns
+P1	must	1577/mu 1142/st
+P1	be	1405/be
+P1	dull of	1030_c/du? 1364/llof?	?	two groups for "dull of"; the division is not known
+P1	comprehension	1247/com 1377/pre 198_2?/hen? 849/sion		the table has 849 = sions (M)
+P1	indeed	204/indeed
+P1	not	1587/not
+P1	to	1165/to
+P1	perceive	644/per 742/cei	!	the code gives "percei"; the decipherment "perceive"
+P1	a	1201/a
+P1	necessity	226/necessit 417/y
+P1	quite	993/qui 967/te
+P1	as	1225/as
+P1	strong	987/str? 549/ong?	!	the table has 987 = stre (M); 549 not in the table; the decipherment has "strong"
+P1	for	1064/for
+P1	the	972/the
+P1	fundamental	1076/fund 820/am 1280/en 965/tal
+P1	laws	1493x/laws
+P1	of	1354/of
+P1	Berlin	444/Ber 1329_c/lin
+P1	and	1217/and
+P1	of	1354/of
+P1	Milan	1564/mi 1099/lan
+# P2 = page 1, second block
+P2	as	1225/as
+P2	long	1325/long
+P2	as	1225/as
+P2	language	1099/lan 914/gu 801/age!	!	801 is "about" in Daniel's notes (pencil, frame 0190); Russell first wrote "langu[age] about", struck it and wrote "language": Adams probably wrote 801 for 811 (age)
+P2	congenial	470/con 1433/ge 1344/ni 817/al		the table has 1344 = niard (M)
+P2	to	1165/to
+P2	these	103/these
+P2	practices	661/pra? 1081x/ctices?	?
+P2	is	1482/is
+P2	held	924/held
+P2	toward	109/toward
+P2	us	899/us
+P2	it	1484/it
+P2	is	1482/is
+P2	intelligible	[intelligible]
+P2	and	1217/and
+P2	we	623/we
+P2	know	1312/know
+P2	upon	376/upon		Russell wrote "came" (or "same"), interlined "under" and struck it; one group stands here
+P2	what	392/what
+P2	to	1165/to
+P2	depend	157/depend
+P2	it	1484/it
+P2	is	1482/is
+P2	more	522/more
+P2	difficult	27/difficult
+P2	to	1165/to
+P2	guard	914/gu 726/ard?	?
+P2	against	426/against?	?	726 and 426 together give "-ard against"; the division is from the alphabetical slot (425 after < against)
+P2	such	854/such	+	the decipherment has "against paroxysms", without "such"
+P2	paroxysms	[paroxysms]
+P2	as	1225/as
+P2	those	591/those		the table has 591 = these (M); 103 = these (H)
+P2	which	395/which
+P2	dictated	1013/di 1254/ct 1201/a 582/ted
+P2	the	972/the
+P2	letter	676/letter
+P2	of	1354/of		the decipherment adds "the" here
+P2	fifth	1525/fifth
+P2	August	435/August
+P2	on	945/on
+P2	our	1367/our
+P2	side	848/side
+P2	of	1354/of
+P2	the	972/the
+P2	water	119/water
+P2	we	623/we
+P2	have	921/have
+P2	such	854/such
+P2	a	1201/a
+P2	propensity	664/pro 644/pen 1129/si 607/ty		644 gives "per" twice in P1
+P2	to	1165/to
+P2	believe	1409/bel 1083/ie 1157/ve
+P2	that	971/that
+P2	people	257/people
+P2	intend	1090/in 339/tend
+P2	what	392/what
+P2	they	587/they
+P2	say	975/sa 417/y
+P2	that	971/that
+P2	we	623/we
+P2	infer	866/in? 1044/fer?	?
+P2	almost	817/al 523/most
+P2	as	1225/as
+P2	much	526/much
+P2	from	1547/from
+P2	soft	983/so 1074/ft
+P2	words	402x/words
+P2	as	1225/as
+P2	from	1547/from
+P2	hard	918/hard?	?
+P2	deeds	1007x_2/deeds?	?	1007 gives "ded" in "confided" (P4)
+# P3 = page 2
+P3	If	1086/if
+P3	it	1484/it
+P3	were	390/were
+P3	possible	266/possib 1494/le
+P3	for	1064/for
+P3	us	899/us
+P3	to	1165/to
+P3	raise	1196/ra 1093/ise		the table has 1196 = degra (M)
+P3	our	1367/our
+P3	character	13/character
+P3	by	1429/by
+P3	any	687/any
+P3	possible	266/possib 1494/le
+P3	manifestation	48/manifesta 432/tion
+P3	of	1354/of
+P3	spirit	1140/spi 880/rit
+P3	I	1078/I
+P3	have	921/have
+P3	such	854/such
+P3	undoubting	[undoubting]
+P3	confidence	470/con 1046/fi 484/den 741/ce
+P3	in	1090/in
+P3	the	972/the
+P3	firm	1046/fi 881/rm
+P3	and	1217/and
+P3	intrepid	1090/in 1171/1170/t? 643/repid	?	the group read 1171 or 1170 is not settled on the image
+P3	character	13/character
+P3	of	1354/of
+P3	our	1367/our
+P3	countrymen	153/country 1560?/men		1561 = men (H) in the table; 1560 may be a second group for "men" or a slip
+P3	that	971/that
+P3	I	1078/I
+P3	am	820/am
+P3	very	369/very
+P3	sure	858/sure		the table has 858 = sures (H)
+P3	it	1484/it
+P3	would	405/would
+P3	be	1405/be
+P3	given	907/give =/(n)		"=" written after 907; the decipherment has "given"
+P3	but	1428/but
+P3	more	522/more
+P3	spirit	1140/spi 880/rit
+P3	without	127/without
+P3	proportionate	664/pro 1374/por 532/tion 1229/ate	!	the table has 532 = vot (M); Russell first wrote "proporutate"
+P3	strength	[strength]
+P3	is	1482/is
+P3	not	1587/not
+P3	energy	1280/en 794/er 1449/gy
+P3	our	1367/our
+P3	difficulty	27/difficult 417/y
+P3	lies	1319/li 1291/es
+P3	in	1090/in
+P3	the	972/the
+P3	want	1155/wa 1583/nt	+	not in the decipherment; 1155 = wa from "watch" and 1583 = nt from "hints" (P4)
+P3	of	1354/of	+
+P3	strength	[strength]	+
+P3	upon	379/upon	+
+P3	the	972/the
+P3	element	1273/el 1277/em 1284/ent
+P3	where	394/where
+P3	our	1367/our
+P3	rights	301/ri 905/gh 578x/ts		the table has 301 = tri (H); here ri
+P3	are	1223/are
+P3	violated	1156/vi 934/o 1490/la 582/ted
+# P4 = page 5
+P4	the	972/the
+P4	war	621/war		the table has 621 = ar (M)
+P4	is	1482/is
+P4	still	1142/st 1086_2/i?	!	1086 = if (P3), here with the hooked mark; the decipherment has "still" (Russell struck "sted of [?]" and interlined "still deprecated")
+P4	deprecated	758/dep 1379/re 734/ca 582/ted
+P4	here	925/here
+P4	but	1428/but
+P4	it	1484/it	+	the decipherment has "here but expected", without "it is"
+P4	is	1482/is	+
+P4	expected	1509/expe 781/ct 1268/ed
+P4	Austria	436/Austria?	?
+P4	professes	280/profess? 1291/es	?
+P4	neutrality	230/neutral 1078/i 607/ty
+P4	but	1428/but
+P4	hints	1464/hi 1583x/nts
+P4	the	972/the		Russell wrote "Russia" here and struck it
+P4	intention	1090/in 101/tention
+P4	to	1165/to
+P4	be	1405/be
+P4	upon	379/upon
+P4	the	972/the
+P4	watch	1155/wa 581/tch
+P4	for	1064/for
+P4	time	350/time
+P4	and	1217/and
+P4	chance	745/chan 741/ce
+P4	there	344/there
+P4	is	1482/is
+P4	no	1590/no
+P4	present	269/present
+P4	misunderstanding	1384/mis 377/under 986/sti 827/nd 1478/ing	!	986 = sti (H) gives "understinding"; the decipherment has "misunderstanding"
+P4	with	|/ 632/with
+P4	Sweden	335/Sweden
+P4	so	983/so
+P4	far	1517/far
+P4	from	1547/from
+P4	it	1484/it
+P4	that	971/that
+P4	all	{u 817x/all! u}		817 = al, with x and underlined
+P4	the	972/the
+P4	Russian	305/Russia 821/n
+P4	troops	1169_2/tr 849x_c/949x_c/949=oops		the group read 849x or 949x is not settled on the image; 949 fits the alphabetical slot (947 only < oop < 951 ose), 849 is "sions" in the table
+P4	in	1090/in
+P4	Finland	1050/fi 1490/la 827/nd	!	the code gives "Filand"
+P4	have	921/have
+P4	been	716/been
+P4	withdrawn	632/with 1027/dra 633/wn		the table has 633 = Ta? (M)
+P4	and	1217/and
+P4	sent	1125/sent
+P4	elsewhere	1276/else 394/where
+P4	I	1078/I
+P4	doubt	1260/dou 1428_2/b	!	1428 = but, with the hooked mark; the code gives "doub"
+P4	whether	124/whether
+P4	any	687/any
+P4	thing	345/thing
+P4	had	916/had
+P4	been	716/been
+P4	confided	470/con 1046/fi 1007/ded
+P4	to	1165/to
+P4	Sweden	335/Sweden
+P4	which	395/which
+P4	she	1127/she
+P4	could	21/could
+P4	betray	1405/be 1169/tra 417/y		the table has 1169 = tran (M)
+P4	Russia	305/Russia
+P4	has	1456/has
+P4	been	716/been
+P4	faithful	1515/faith 1549/ful
+P4	to	1165/to
+P4	her	1463/her
+P4	ally	1212?/ally
+P4	but	1428/but
+P4	she	1127/she
+P4	remembers	1379/re 513/mem 444x/bers
+P4	the	972/the
+P4	articles	705/ar 1161/ti 1244x/cles
+P4	12	1109/1 892/2		Russell first wrote 42 and corrected it to 12
+P4	and	1217/and
+P4	25	892?/2 893/5
+P4	of	1354/of
+P4	the	972/the
+P4	treaty	356/trea 417/y	!	the code gives "treay"
+P4	of	1354/of
+P4	Tilsit	1162/til? 1133_2/sit?	?
+P4	Denmark	{u 26/Denmark u}
+P4	and	1217/and
+P4	Prussia	{u 636/p 305/Russia u}		the table has 636 = mp (H)
+P4	in	1090/in
+P4	of	1354/of		so in the code and in the decipherment ("in of event of war")
+P4	event	1296/event
+P4	of	1354?/of
+P4	war	621/war		the table has 621 = ar (M)
+P4	are	1223/are
+P4	understood	377/under 1142/st 940_c/ood
+P4	to	1165/to
+P4	be	1405/be
+P4	in	1090/in
+P4	the	972/the
+P4	ranks	1196/ra 1591x/nks!	!	1591 = think (M) in the table and in P1 ("I think"); the decipherment has "ranks"
+P4	of	1354/of
+P4	France	1069/France

@@ -12,7 +12,7 @@ None found: catalogue 369 says « ciphertext not seen »; no DECODE record (Bois
 |---|---|---|---|---|
 | A | 160923, 160935, 160941 (retakes 161747, 161755, 161811); address 160900 | « ce 26 may 1726 » (archivist's pencil 1736/1786 is wrong) | « Monsieur Deboissiran, [conseiller] à la table royalle, à Saintes » | read in part |
 | B | 161214, 161231 (retakes 161631, 161700); address 161614 | « a bordeaux le 14 aoust 1725 » | « Monsieur de Boissiran en son logis à Boissiran » | read in part (first reading) |
-| C | 161523, 161533, 161541; address 161345 | « a bordeaux le .. iuillet 1725 » | « Monsieur Deboissiran dans son logis à Boissiran près Royan » | decoded, not read |
+| C | 161523, 161533, 161541; address 161345 | « a bordeaux le .. iuillet 1725 » | « Monsieur Deboissiran dans son logis à Boissiran près Royan » | decoded, not read (first reading pass 17 Dec 2026, `reading_C.md`, not counted) |
 | key | 162030 (with 162003, 162013 on the same sheet) | — | — | key sheet, not prose |
 Also in the bundle: an account in clear of 18 Feb 1664 (153345).
 
@@ -32,7 +32,7 @@ The lexicon (`LEXIQUE-FR-EARLY.txt`, 49,486 forms) is ours and not committed; `m
 Rule: sure = the key gives the word from the transcription as it stands (choosing within each digit's set is the reading), or with a digit settled on the image by a blind sign plate with all controls right; probable `{x}` = one or two digits differ from the transcription, or a reading by sense not yet checked by a reader; supplied `[x]`; unread `‹…›` (`‹… n›` = n words).
 | Doc | Words | Sure | Probable | Supplied | Unread | Sure share |
 |---|---|---|---|---|---|---|
-| A | 487 | 425 | 32 | 2 | 28 | 0.873 |
+| A | 487 | 422 | 35 | 2 | 28 | 0.867 |
 | B | 256 | 224 | 18 | 2 | 12 | 0.875 |
 Read in part. On three portions of letter A over 300 characters, the share read by sense (sure + probable + supplied) is 0.991, 0.960 and 0.975; on the whole letter 0.943. Letter B, after the blind sign plate of 27 Nov 2026 (`blind/planche-2711/ANSWERS.md`: 3/3 controls, 4 digits settled on the image, croire, liure, quinse, iours) and five readings by sense kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour): 0.953 by sense on the whole letter (244/256).
 
@@ -43,11 +43,30 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - the plate alone (4 digits settled: croire, liure, quinse, iours; p2.06 [8/3] answered 8, no word): 254 / 228 / 5 / 3 / 18 (0.898 sure);
 - with the five readings by sense kept probable, no digit changed: 256 / 228 / 13 / 3 / 12 (0.891 sure, 0.953 by sense).
 - recount of 3 Dec 2026 (maintainer's review of PR #1006: words counted sure that the digits do not give): 256 / 224 / 18 / 2 / 12 (0.875 sure, 0.953 by sense); letter A 487 / 425 / 32 / 2 / 28 (0.873 sure); the cipher's spelling kept in A (visite, voit, grase, j'attent). Details in the readings' count lines.
+- recount of 16 Dec 2026 (Brice Dudout, issue #2514; per group, by script): three sure words of A do not meet the
+  definition "the key gives the word from the transcription as it stands" and become probable: p1.23 `06` "a" (the
+  digits give au/ac, not a) and p2.16 `06 685` "a cause" (5 digits for 6 letters, so neither word is given as
+  transcribed). Same rule as the 3 Dec recount. A 487 / 422 / 35 / 2 / 28 (0.867 sure); A and B together 646 of 743 =
+  0.869 (was 649 = 0.873); sure + probable unchanged at 699 of 743 (0.941). Lead, not counted: p1.23 `06 59675`
+  could be "au logis" if the last 5 is an 8; needs the image. By cipher group the denominator would be 727 (A 479,
+  B 248; 10 groups in A and 6 in B carry two words, two readings span two groups, two unread holes in B have no
+  group): 634 of 727 = 0.872 sure; not adopted, the count stays by words. No word gained; nothing here is a
+  measurement. Per-group table and script: the contributor's RECOMPTE-par-groupe.tsv and recompte_par_groupe.py
+  (local, on request).
+
+## Solution step: first reading pass of letter C (17 Dec 2026)
+Escalation of the write-up (`_check_writeup.py`: the gap "Letter C, legible rest" was `not-attempted`). Every legible
+group of `transcription_C.txt` (frozen, unchanged) was expanded under `key.tsv`, matched against the French lexicon
+of `lang/` (`lang/lexicons/fr.json.gz`) with elisions allowed, and read by sense (Claude, AI agent, no image, no
+reader). Result in `reading_C.md`: 668 words in the legible groups (the out-of-focus line starts are outside the
+count), 523 sure (0.783), 50 probable, 3 supplied, 92 unread; with probable and supplied 0.862. Not counted in the
+target's share (A and B, 646 of 743, unchanged): C stays `decoded, not read` until a reader checks the pass. One
+correction to these notes: p2.08 `6027752 40 90795` is « Garnier ma tante », not « ta tante Garnier ».
 
 ## Content and context
 - **A** (26 May 1726, to M. de Boissiran, address « [conseiller ?] à la table royalle, à Saintes »; what the « table royale » of Saintes was is not known to us). The writer, who signs « votre très humble servante Poussard », denounces a woman she does not name, « hipocrite », « une femme si dangereuse », who repeats outside what happens in the house (« le logis »), went « dimanche dernier » to speak to two gentlemen, and boasts of her power over Boissiran's mind; the writer keeps to her room, speaks of « mes pauure enfans » and writes « je {j'abandonneray} jamais mon sang » (verb probable). Then estate business: the metayer wants the terms of the metairie and whether to mow the meadows, two calves; « {Son} pere », recently dead (probably the metayer's father), had stood « {caution} » for a miller who set fire to a mill, a loss of 2,000 livres.
 - **B** (Bordeaux, 14 Aug 1725): the writer calls him « mon cher fils », « mon cher ami », « mon bon amy » and signs « ta chere et {sincere} amie, Poussard »; she also speaks of « mon fils » in the third person and of « la Poussard » (« elle estoit fort en colere de ta lettre »), and letter C has « adieu mon cher petit mari ». The relation between writer and addressee (mother and son, wife and husband, or other) is **not established**. Contents: a passage by ship to Marennes, a maidservant, cabbages and shoes, a letter from his procureur, his cordonnier, and anger at his letter.
-- **C** (Bordeaux, July 1725): to be read; words seen: « mon cher fils », « chassée de Rochefort », « malheureuse », « crime », « ta tante Garnier », « adieu mon cher petit mari ».
+- **C** (Bordeaux, July 1725): first reading pass of 17 Dec 2026 (`reading_C.md`, not counted, not checked by a reader): two letters from him, small goods (« deux petis peloton de fils bleu », « la seruiette », « du {tabac} de l'espagnol »), a child (« il se porte on ne … {mieux} », « cet enfans me restera », « mon cher fils ‹…› quinse mois »), a woman who « parle mal de uous » and says the child is her nephew, « la fille de la Jocrisse » as maid, « chassee de Rochefort », « crime », « malheureuse », « cette braue Garnier ma tante » (the digits `40 90795` give « ma tante », not « ta tante » as first noted here), the « messieurs » at Marennes, « il faudoit m'aracher la uie », « adieu mon cher petit mari … celle qui te cheris {le} plus », « adieu mon cher amy ie t'embrasse mille fois ».
 - Signature: the cipher 19688021 (A, B, and C) gives P/D-o-u-s-s-a-r-d; « Toussart » (T = 9) and « Goussart » (G = 6) are excluded. The pencil note on B reads « Anne Poussart ». The family relation of the Poussard writer(s) to Boissiran is to be established.
 
 ## Transcription doubts
@@ -61,8 +80,8 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 
 ## Remaining gaps
 - Letter C, line starts of p. 1 (left half, 17 lines) and p. 3 (top, 6 lines) - blocker: illegible; out of focus on the photographs and p. 3 is holed; sharp photographs asked for through the volunteer.
-- Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top) - blocker: not-attempted; decoded, not yet read as sentences.
-- Probable words of A (32) - blocker: needs-physical-access; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes needs the photographs, which are private to the volunteer and the AD17 and are not in the repository; workable by whoever holds them.
+- Letter C, the legible rest (p. 1 right half, p. 2, p. 3 below the top): 92 unread groups and 50 probable words of 668 after the first reading pass (17 Dec 2026, `reading_C.md`; 523 sure, 0.783) - blocker: needs-physical-access; the unread groups give no word that fits under the key as transcribed and most carry an `[x/y]` doubt or a `?`; settling the digits needs the photographs, which are private to the volunteer and the AD17 and not in the repository; the pass also waits for a reader's check, so C is not counted.
+- Probable words of A (35, after the recount of 16 Dec 2026) - blocker: needs-physical-access; a blind sign check of the 3/7, 4/6/9 and 0/9 shapes needs the photographs, which are private to the volunteer and the AD17 and are not in the repository; workable by whoever holds them.
 - Hole of B at p2.06 g3 `[8/3]89` - blocker: illegible; the only hole of B on the blind plate of 27 Nov, answered 8 (barred and struck through on the image), which gives no word.
 - The other 11 holes of B - blocker: needs-physical-access; they were not on the plate; checking them needs the photographs (private, not in the repository).
 - The five readings by sense of B kept probable (auiourdhuy, croiois, a dix sols, a toy, touiour) - blocker: needs-physical-access; no digit changed, waiting for a reader's check against the photographs (private, not in the repository).
@@ -75,4 +94,4 @@ for byte, 3/3 controls (`blind/planche-2711/ANSWERS.md`). Letter B counts:
 - [x] known-keys: the period key sheet of the bundle, applied unchanged.
 - [x] print: no edition found (web search, 26 Nov 2026).
 - [n/a] key-rebuild: the key is the period sheet; it decodes all three letters.
-- [n/a] retry: B was retried by the blind plate of 27 Nov 2026 (`blind/planche-2711/`), 12 holes left; the probable words of A and the other holes need the private photographs, which the write-up session does not have (see Remaining gaps).
+- [n/a] retry: B was retried by the blind plate of 27 Nov 2026 (`blind/planche-2711/`), 12 holes left; the probable words of A and the other holes need the private photographs, which the write-up session does not have (see Remaining gaps). Letter C, the one piece left `not-attempted`, got its first reading pass on 17 Dec 2026 (`reading_C.md`: every legible group tried against the key with a French lexicon and by sense; 523 of 668 words sure, 50 probable, 3 supplied, 92 unread); its holes are digit doubts that need the photographs.

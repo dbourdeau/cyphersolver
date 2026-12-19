@@ -1,3 +1,7 @@
+<!-- Open this pull request only when the work is finished (past the 95% read bar, or every gap listed with its
+blocker), with the checks run locally. Every push emails the maintainers: push rarely once it is open, batch review
+fixes into one push, and do not merge main to keep it current. CONTRIBUTING, "Before you open a pull request". -->
+
 ## What this adds
 
 <!-- Target folder(s), documents covered, and what changed: a reading, a key, a transcription, a correction. -->

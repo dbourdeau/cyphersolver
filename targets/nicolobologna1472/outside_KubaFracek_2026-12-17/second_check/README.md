@@ -1,0 +1,7 @@
+# Outside material: second transcription check of R5528, R5579 and R5488 by Jakub Frąckiewicz (issue #2604)
+
+Files in this folder are copied unchanged from https://github.com/KubaFracek/historical-cipher-decipherment-lab (Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory), which is licensed under the MIT License, Copyright (c) 2026 Jakub Frąckiewicz. This notice is kept with the copies, as the licence asks.
+
+Source commit fa6eb20b9f602fbe0d0eaad61bdb50b9c9fe8d0b, `experiments/exp40_sforza_second_check/` (`run.py`, `adjudication_r5528.tsv`, `adjudication_r5579.tsv`, `adjudication_r5488.tsv`); the copies were compared byte for byte with that commit on 17 Dec 2026.
+
+`run.py` aligns prabal-rje's transcription (PR 825, `targets/sforza1598/outside_prabal-rje_2026-11-19/transcription/` and `key/`) with the contributor's sign lists (`../../outside_KubaFracek_2026-12-16/`) and sorts every place where they differ. It runs only in his layout (`--theirs` names the folder with prabal-rje's files). The adjudication files give, for every difference and one-sided place (R5579, R5488) or every isolated difference and samples of each class (R5528), what the contributor saw on the DECODE image. Those verdicts are by the same AI-assisted reader whose sign lists are under test, made knowing both readings: a second transcription by another reader, with the differences judged by the first reader, not a blind second reading. No DECODE image is in this folder.

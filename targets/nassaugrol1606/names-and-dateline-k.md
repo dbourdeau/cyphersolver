@@ -32,7 +32,7 @@ bar. The dateline's K remains unresolved.
 - [1609 letter, S 995 frame 7](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783105)
 - [1609 decipherment, S 995 frame 9](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=1413427&selectId=6783107)
 - [Nassau family table, C 667 frame 43](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860796)
-- [Military vocabulary, C 667 frame 47](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00047.jpg)
+- [Military vocabulary, C 667 frame 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
 - [Artillery vocabulary, C 667 frame 51](https://digitalisate-he.arcinsys.de/hhstaw/171/c_667/00051.jpg)
 
 ## The Hague in the same passage as Ernst Casimir
@@ -88,3 +88,100 @@ for a camp term before a place, without supplying
 a key value for K.
 
 [1536 correspondence, printed p. 58](https://www.historischerverein-stmk.at/wp-content/uploads/Z_Jg24_Karl-HAFNER-Der-%C3%B6sterreichische-Feldzug-in-Italien-1536-Schlu%C3%9F.pdf#page=20)
+
+## 12 December 2026 · Testing Läger
+
+The [review of #1843](https://github.com/dbourdeau/cyphersolver/pull/1843)
+suggests *Läger* (camp). This works as a location in the date and is
+possible after *gantzen*. The third occurrence before *gie* supplies
+no secure syntactic check. I looked for a second plain K on C 667
+frames 42–55. The K series on frame 51 remains the only plain K
+assignment I found. The [military table on 47](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860800)
+uses distinct triangles for *Quartier* and *Logiren*. The
+[null table on 54](https://arcinsys.hessen.de/arcinsys/digitalMediaViewer.action?archivalDescriptionId=5511806&selectId=5860807)
+also supplies no plain K that would justify dropping the sign.
+I retain K in all three places. An explicit parallel date or a gloss
+using that sign would carry more weight than the setting alone.
+
+## 12 December 2026 · A parallel in Wilhelm Ludwig's own correspondence
+
+I now favor **camp** for the dateline. Letter CCCIV from Wilhelm Ludwig
+to Johann of Nassau, 21 August 1603, supplies all three contexts in
+one letter. I checked the following readings on the printed pages of
+Groen van Prinsterer, *Archives ou correspondance*, second series II.
+
+| Grol, 1606 | CCCIV, 1603 | Limits |
+| --- | --- | --- |
+| B24 Datum im K am Grol | [p. 220](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=390) *Datum, im lager vor ’s Hertogenbosch* | Different town and preposition. |
+| P05 [?gantzen] K [?alhie angelangt] | [p. 217](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=387) *mit seinem gantzen lager in Hochstraten angelangt* | The camp can mean the people traveling together. The subject at Grol remains open. |
+| P08 K gie [?vfzvbrechen] | [p. 221](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=391) *mit seinen lager aufzubrechen* | The verb immediately follows *lager* here. No equivalent of *gie*. |
+
+The date gives the strongest evidence. The other two comparisons depend
+on provisional grid readings. All three parallels share a source and
+the review had already suggested the word. They give no new sign assignment
+in C 667. I leave K in the transcription and the vowel spelling open.
+
+### Reproduce the comparison
+
+Download the [volume OCR](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe_djvu.txt)
+and run `python3 camp_words.py /path/to/archivesoucorres02groe_djvu.txt`
+here. The script checks the file digest, lowercases, strips combining
+marks (so *Läger* and *lager* merge) and takes runs of a–z. It includes
+editorial matter and other languages. Hyphenated line breaks split words.
+
+Of 235,801 tokens, 73 distinct words follow *im*, 19 follow *gantzen*
+and four occur in both lists (*hause, lager, leger, regiment*).
+All six *datum im* contexts have *lager*. The only *gantzen X* with
+*angelangt* zero to three tokens after X also has *lager*.
+
+For departure I interpret the proposed verb as *aufzubrechen* and
+allow initial *au/u* and *f/ff*. The table intersects the two lists
+above with words at each distance before that verb.
+
+| Text | Verb hits | Immediately before | One intervening token |
+| --- | ---: | --- | --- |
+| Nassau II | 2 | lager | none |
+| DTA 1470–1610 | 5 | none | der |
+| DTA 1630–1670 | 2 | none | lager |
+
+Both Nassau hits are in CCCIV. Requiring the gap in P08 removes
+the Nassau match. The later [DTA transcription of Abelin, 1635, p. 939](https://www.deutschestextarchiv.de/abelinus_theatrum_1635/1052)
+has *Läger wider auffzubrechen* (repository file
+`lang/corpora/de-dta-1630-1670.txt`, line 11407). This illustrates
+possible word order only. It gives no basis to read *gie* as *wider*.
+The small verb counts and the inconclusive earlier control limit what
+this comparison can tell us about P08.
+
+### Could the group after K mean “here”?
+
+There is a close comparison on the same sheet. P05 ends the proposed
+*alhie* with `]0 ┘0 □0`. P08 has `┐0 ┘0 □0` after K. Restoring a
+bottom stroke on its first sign would turn *gie* into *hie*. Wilhelm
+Ludwig uses the shorter adverb in connection with leaving in letter
+CCCXXII of 28 September 1604, [printed p. 320](https://archive.org/download/archivesoucorres02groe/archivesoucorres02groe.pdf#page=490),
+*Wir stehen hie auff unserm auffzug*. I checked the printed page.
+The exact verb construction differs.
+
+Run `python3 departure_corner.py /path/to/s995` with Pillow and the two
+original JPEGs. Measure the left end of each top bar and the corresponding
+area at the foot of the sign. Each entry gives the median gray level
+of a nearby 11 × 3 paper strip above the cell minus the mean of a
+3 × 3 patch, rounded to gray levels. Higher values indicate darker ink.
+The last column includes all nine shifts of the bottom patch by up to
+one pixel in each direction. Coordinates were selected by eye.
+
+| Sign | Top, frames 4 / 3 | Bottom, frames 4 / 3 | Bottom range, frames 4 / 3 |
+| --- | --- | --- | --- |
+| g of gantzen | 82 / 77 | −1 / −3 | −3…8 / −5…13 |
+| first g of angelangt | 37 / 43 | −2 / 4 | −4…20 / −4…31 |
+| second g of angelangt | 53 / 58 | 1 / 17 | −2…26 / 2…58 |
+| h of alhie | 73 / 87 | 115 / 114 | 69…117 / 63…114 |
+| h of vfzvbrechen | 107 / 81 | 125 / 126 | 91…139 / 62…132 |
+| first sign of P08 gie | 57 / 69 | 16 / 26 | 5…16 / 8…36 |
+
+The faint trace is measurable in both photographs. Even the darkest
+shifted patch there is lighter than the lightest shifted patch for
+either h. The ranges overlap those of the g signs. These are five
+local comparisons from provisional readings and two photographs of
+one page. An omitted stroke is still possible. I retain *gie* and leave
+*hie* out of the translation.

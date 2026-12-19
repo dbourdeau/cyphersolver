@@ -8,6 +8,12 @@ established for any of them, so the notes do not show that the families are dist
 one). Split them into one entry per code as soon as a code is identified; until then the page says the grouping is
 provisional and claims no shared key.
 
+Split, 18 Dec 2026: R1049 (7 September 1756) is now [`targets/hellen1756/`](../hellen1756/NOTES.md). prinz-ai
+(issue #2666) rebuilt part of the 1756 code from Hellen's postscript of 12 October 1756 (Fagel 5184) and its two
+French copies (Fagel 5183, 5181), and read the 7 September letter in part from the Fagel register copy. The 1752 and
+1763 letters stay here: the 1756 code is not shown to be theirs. `audit/R1049.txt` stays as the KHA witness; its two
+runs are in the wrong order (the letter reads items 143-516, then 1-142).
+
 KHA, Prins Willem V, inventory 196; DECODE R1045, R1047, R1048, R1049,
 R1060, R1061 and R1953. Related R1046 supplies additional 1763 material.
 

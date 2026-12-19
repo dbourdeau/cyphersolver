@@ -59,6 +59,16 @@ Outcome: **read with known key**, partial (letter 1, 234 of 234 words, read; let
 open piece is blocked from outside, see Remaining gaps). Written up as
 `docs/kurland1786.html`.
 
+## Verification by Brice Dudout (issue #2523, 16 Dec 2026)
+
+Letter 2, image 00029, lines P_03-P_08 (68 groups), transcribed from the image with the key read first (partly
+blind: the duke's interlinear text is on the image and was used only to settle differences): 61/68 groups agree raw,
+and 5 of the 7 differences go to the repository's reading on the duke's words. Open: P_06 #14, 481 (Fircks) or 487
+(F): the last digit is 7 or 1, there is no gloss, and the sense ("au Préfet Fircks") favours 481. P_05 #5 is 328
+(Suède) with an overwritten last digit, and the duke wrote "li" under it (528): "contre Suède" makes sense, "li"
+does not. He confirms 379 on P_07 (an open 3). Kvant's `contributor_kvant/kurland_1786_1791_lines.tsv` still has
+879 there; it is his submitted file (hashed in `SHA256SUMS.txt`) and is left as filed. No key value changed.
+
 ## Remaining gaps
 
 - letter 2, P_08: "toujour [au] [de] [que] Royal": three key words whose sense here is not clear - blocker: illegible; the groups are clear on the image and given by the key (Duke Karl glossed them too); the writer's French is obscure; no second copy and no decipherment of the time for letter 2

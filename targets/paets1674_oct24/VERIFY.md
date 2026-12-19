@@ -7,7 +7,7 @@ This log records the image-level re-checks performed on `targets/paets1674_oct24
 - `0124L`: Docket of preceding 10 Oct 1674 letter (`10 Oct. 1674`) — no cipher.
 - `0124R`: Page 1 of 24 Oct 1674 despatch — 9 runs transcribed (`24R-01` to `24R-09`).
 - `0125L`: Page 2 — 19 runs transcribed (`25L-01` to `25L-19`).
-- `0125R`: Page 3 (includes newly recovered Alphabet F under indicator `1`) — 16 runs transcribed (`25R-01` to `25R-16`).
+- `0125R`: Page 3 (table E under indicator `4`, originally copied as `1`) — 16 runs transcribed (`25R-01` to `25R-16`).
 - `0126L`: Page 4 — 6 runs transcribed (`26L-01` to `26L-06`).
 - `0126R`: Page 5 — 12 runs transcribed (`26R-01` to `26R-12`).
 - `0127L`: Page 6 — 8 runs transcribed (`27L-01` to `27L-08`).
@@ -24,7 +24,7 @@ All 13 initial transcription discrepancies were re-checked on 2x–3x zoomed cro
 3. `25L-06`: confirmed `27,13,24,28,32,11,16,26,17,20,15,13` (*verwachtinge*).
 4. `25L-15`: confirmed `39,37,37,44,38,42,37,37,48,50` (*geenfleert*, Dutch-French *enflé*).
 5. `25L-16`: confirmed `51,45,45,48` (*uoor*).
-6. `25R-07`: confirmed `104,102,97,106,107,107,106,104,105,102,99,101` (*gewilligheyd* in Alphabet F).
+6. `25R-07`: confirmed `104,102,97,106,107,107,106,104,105,102,99,101` (original labels for *gewilligheyd*, now `84,82,97,86,87,87,86,84,85,82,99,81` in table E, see #2055).
 7. `26R-01`–`26R-02`: confirmed `26,10,12,14,21. 28,10,21. 18,21,27,14,25,14,26,26,14,21` (*sacen uan interessen*) and `26,14,12,25,14,27,10,25,18,26` (*secretaris*).
 8. `26R-09`: confirmed `31,28,14,25,18,16,14` (*yuerige*).
 9. `27L-01`: confirmed `27,30,26` (*uyt* before *catalogne*).
@@ -35,4 +35,4 @@ All 13 initial transcription discrepancies were re-checked on 2x–3x zoomed cro
 ## 3. Deterministic Replay & Key Attestation
 
 - `python3 targets/paets1674_oct24/decode.py` reproduces `decryption_1674-10-24.txt` byte-for-byte.
-- Every `recovered`/`glossed` entry in `key.tsv` is attested in `transcription_1674-10-24.txt`; all unattested letters are marked `unverified`.
+- Every `recovered`/`glossed` entry in `key.tsv` is attested after applying the 0125R correction to `transcription_1674-10-24.txt`; all unattested letters are marked `unverified`.

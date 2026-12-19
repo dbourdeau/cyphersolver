@@ -261,7 +261,8 @@
    "kind": "verification",
    "what": "Integration review of PR #933 (AI agent, for the maintainers; not a person), grade B: read as sentences, one period on the Genoa rising of Jan 1547; Claudio to learn its causes and how a person in code (probably the Emperor) means to punish it and keep Genoa, Spain's ladder into Italy, from the French. 76 of 97 sure words (first pass of record); second frozen pass on the image 80 of 97 (0.825), not the figure of record. Unread stretch l.4 end to l.5 start. Doubts 1, 9, 12, the l.4 end and 'icciate' checked on the Estense image by the reviewer; FREEZE_v2.txt hashes match. Brice Dudout's grade-B review (27 Nov 2026) recorded as the reading_review, share corrected from 0.786 to 0.784.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of all 8 lines of c. 16v from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2432): agrees with DECODE_v2 except l.2 importanza (S01^7 po against S01^s pe) and l.5 rimediare (S04^\\ me against t). Both recorded in Transcription doubts as a third reader's alternative, not adopted (three earlier passes read pe and t); counts unchanged at 76/97. Not checked against the image here. The key was known to the verifier, so lines 7-8 are no second validation. No person checked the scans.", "result": "partial", "technique": ["other"]}
  ],
  "outcome": {
   "validation": {
@@ -307,7 +308,8 @@
   "fraction_read_method": "measured",
   "fraction_read_source": "reading.md, counted by scripts/house_count.py: 76 of 97 cipher words read as sense (21 holes: the 8 no-sense words, the 2 code signs and the 11 one-letter slip words), first pass of record. Corrected 28 Nov 2026 from 77/98 after Dan Bourdeau's review of PR #933 ('che' in 'per che [?arirui]' is part of the hole word chiarirvi; 'si anco', not 'sia anco'). Second pass (TRANSCRIPTION_v2.tsv, same key, reading_v2.md): 80/97 = 0.825, not the figure of record. Strict judge by letters, first pass: 388/435 = 0.892 (judge/judge.tsv).",
   "verification": [
-   "statistical test"
+   "statistical test",
+   "independent verification"
   ],
   "first_break": true,
   "provenance": "contributed",
@@ -336,7 +338,8 @@
     "note": "PR #933: a second, blind transcription of the 8 cipher lines of c. 16v (made 4 Nov 2026 by sign shape only, frozen before any key work, SHA-256 95b115bf...abf289) compared with the solver's: 261 of 276 base signs agree, the same 19 barred signs, the dotted-bar rule holds on both; the 12 doubts discussed one by one. The reading is McBratney's",
     "date": "2026-11-27",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/933#issuecomment-7230057766"
-   }
+   },
+   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of all 8 cipher lines of c. 16v from the Estense IIIF scan; agrees with DECODE_v2 except two signs (line 2 importanza S01^7, line 5 rimediare S04^\\) where it reads differently; those two are held as doubts, not adopted. No person checked the scans.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2432"}
   ],
   "gaps": [
    {

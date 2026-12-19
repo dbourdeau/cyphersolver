@@ -36,7 +36,19 @@ four-digit standard telegraph code (電報新編), with no additive.
 with status and emendations), `reading.md` (Chinese text, doubtful codes in {braces}), `translation.md` (English).
 Doubtful letters were re-read on the scans by Brice Dudout in blind panels before publication.
 
+## Proposed re-reads (issue #2186, Jason Yao, 14 Dec 2026)
+
+Jason Yao (`yao`, GitHub y22t19053) listed rows of this target in issue #2186 (14 Dec 2026), re-read on the JACAR scans, with the old and new letters of each; the list for this target is `proposed_rereads_issue2186.tsv`. 5 rows: 2 letter changes (0211 #22 nole -> vole; 0233b #22 tehe -> tehu) are applied and kept `douteux`; 3 rows change only the status. If a second reader confirms them all the count would be 242 of 263 (92.0%), still under 95%; 0233b (17/23) and 0243 (28/32) would stay under the floor. The sure count does not move (237 of 263). Nothing counts as sure here: a second reader has to check the scans, and the issue gives a JACAR coordinate for each row, not a crop for each.
+
+## Second reading of the doubtful letters (issue #2532, 16 Dec 2026)
+
+Brice Dudout answered a blind shape sheet on 16 Dec 2026 (issue #2532): 23 doubtful letters and 8 controls, all 8 controls correct; he is not independent (he knows the reading); one question (thirtieth1915 0255 #5) set aside for a badly framed crop. Fewer than 8 target letters per folder, so no `sign_check` record.
+
+- 0220 #1 (蘋, read 犬), #11 (巳, read 已), 0246 #7 (苐, read 英), 0224 #20 (梡, not construed), 0224 #12 (8500, no character, [?]): the sheet confirms the letters as transcribed, so the codes give characters the reading emends or cannot use. A confirmed letter confirms a slip in the source, not the reading: all stay holes (the contributor counted 0220 19/19, 0224 25/25, 0246 7/7). Count unchanged: 237 of 263.
+- 0255 #14: `gehu` legible (縢); 處 is a restoration by sense; hole kept. 0255 #5 set aside (crop).
+
 ## Remaining gaps
+- Issue #2186: five proposed upgrades held as douteux until a second reader has checked the scans (the target would stay under 95%) - blocker: workable
 
 - Codes marked doubtful (status "douteux") or unread ([?]) in `decryption.txt` / `reading.md`.
 

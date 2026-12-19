@@ -60,7 +60,7 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "unknown",
+   "exists": "no",
    "found": "not found",
    "used": false,
    "where": "No earlier reading of the notice was found in Didier Müller's archive, Daniel Navarro Leiva's repository, aureleindicia/figaro-cryptogrammes, Eppie/figaro-ciphers, Cyphersolver (catalogue, targets, open PRs and issues), Zenodo, Google Books, Cryptiana or Klaus Schmeh's blog (PRIOR_ART.md, 11 Dec 2026). George Lasry's lists were not checked and the DECODE search form was not submitted."
@@ -124,9 +124,31 @@
    "what": "On Daniel Bourdeau’s suggestion, treated 50 before mots as a numeral like 3 before francs. Excluding both changes 10/15 to 10/14. Kept 36 and 30 open in envoyer.",
    "result": "partial"
   },
-  {"date": "2026-12-12", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.485 per letter; Verdict: too short.", "result": "partial"}
+  {
+   "date": "2026-12-12",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 62 tokens, 16 types, fr-modern order 4: reading -3.485 per letter; Verdict: too short.",
+   "result": "partial"
+  },
+  {"date": "2026-12-15", "kind": "verification", "what": "Second-reader blind transcription of the whole notice (Brice Dudout, a maintainer, with Claude drafting, issue 2455): identical to the repo transcription except the group after 90 in line 2; a human shape plate (controls right) settled 36, not 30, so env[o]yer stays a hole; count 10/14 unchanged. Image not re-opened here.", "result": "worked", "technique": ["other"]}
  ],
- "outcome": {"validation": {"date": "2026-12-12", "model": "fr-modern", "file": "validation.tsv", "tokens": 62, "types": 16, "tokens_per_type": 3.88, "score": -3.485, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.848; polyphony 0.065; 1 unread tokens left out; annealer on the real text from random keys reached n/a"},
+ "outcome": {
+  "validation": {
+   "date": "2026-12-12",
+   "model": "fr-modern",
+   "file": "validation.tsv",
+   "tokens": 62,
+   "types": 16,
+   "tokens_per_type": 3.88,
+   "score": -3.485,
+   "nulls": {},
+   "verdict": "too short",
+   "notes": "claimed per-occurrence score -2.848; polyphony 0.065; 1 unread tokens left out; annealer on the real text from random keys reached n/a"
+  },
   "class": "read in part",
   "key": "not applicable",
   "method": "read after matching with key from external sources",
@@ -143,7 +165,9 @@
    "transcription",
    "decipherment with ambiguous key"
   ],
-  "verification": ["key confirms"],
+  "verification": [
+   "key confirms"
+  ],
   "fraction_read": 0.714286,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
@@ -169,7 +193,8 @@
     "role": "key or decipherment used",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/casseurs.php",
     "note": "Credited in Didier Müller's archive with most readings of the 420 and 204 notices of 1877-1878, the series from which table 420 comes."
-   }
+   },
+   {"who": "dudout", "role": "verification", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455", "note": "Blind transcription of the whole notice and decode with the published key; the doubtful figure 36 (not 30) confirmed by a human reader on a shape plate with control questions (Claude for Brice Dudout)."}
   ],
   "texts": [
    {
@@ -177,12 +202,12 @@
     "label": "5614 · 1876-09-02 · 436",
     "state": "read in part",
     "reading_review": {
-      "grade": "B",
-      "by": "PR review of #1963 (AI agent, for the maintainers); not a person",
-      "reader_kind": "model",
-      "independent": true,
-      "date": "2026-12-13",
-      "note": "Hand-decoded the crop under table 420: écrivons par Figaro, seul moyen, il faut envoyer 3 francs par 50 mots, adieu ... aime. Replay reproduces 10 of 14 words; three marked one-figure emendations; 3 and 50 read as numerals (rate unverified); 36/30 left open."
+     "grade": "B",
+     "by": "PR review of #1963 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-13",
+     "note": "Hand-decoded the crop under table 420: écrivons par Figaro, seul moyen, il faut envoyer 3 francs par 50 mots, adieu ... aime. Replay reproduces 10 of 14 words; three marked one-figure emendations; 3 and 50 read as numerals (rate unverified); 36 against 30 left open at the review, since settled as 36 on a human shape plate (issue 2455, 15 Dec 2026)."
     },
     "language": "fr",
     "transcription": "notices/5614/transcription.txt",
@@ -190,7 +215,7 @@
     "reading": "notices/5614/reading.txt",
     "translation": "notices/5614/english.txt",
     "cipher_markup": "⟦⟧",
-    "summary": "Proposes to correspond through the newspaper, the only way left, gives the price of a notice and closes with a farewell.",
+    "summary": "Proposes to correspond through the newspaper, the only way, states a rate of 3 francs per 50 words (not checked against the newspaper’s tariff) and closes with a farewell.",
     "cipher_words": 14,
     "holes": 4,
     "read_share": 0.714286,
