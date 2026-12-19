@@ -1,0 +1,26 @@
+# Key of the two-digit Latin cipher of Riksarkivet R0003582 images 287-293 (a simple monoalphabetic substitution of letters, no nulls seen), as in issue #2534 (Vincent Johansson, OrjanLax345, 16 Dec 2026, with an AI assistant), recovered from the ciphertext alone.
+# Blocks: A-F reversed (15..10), G-L forward (16..20), X 21, M-U reversed (30..22, U and V one value), Z 40. 22 values; I and J, U and V are not distinguished; K 19, X 21 and Z 40 occur in KAN, EXELLENTISSIMO and VIEZIRIO.
+# Reproduced here: it decodes 996 of 996 groups of the two passages into Latin (decode.py). Not checked against any outside key or against the images.
+code	letter
+10	F
+11	E
+12	D
+13	C
+14	B
+15	A
+16	G
+17	H
+18	I
+19	K
+20	L
+21	X
+22	U
+23	T
+24	S
+25	R
+26	Q
+27	P
+28	O
+29	N
+30	M
+40	Z

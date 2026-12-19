@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "target": "hellen1756",
+ "title": "W. B. von der Hellen (The Hague) to Frederick II, dispatch 72, 7 Sept 1756 (KHA Prins Willem V inv. 196, DECODE R1049; Fagel register copy NA 1.10.29 inv. 5184)",
+ "documents": [
+  {
+   "id": "r1049",
+   "read": "read in part",
+   "shelfmark": "KHA Prins Willem V inv. 196, DECODE R1049; register copy Nationaal Archief 1.10.29 (Fagel) inv. 5184, scans 94-95",
+   "date": "7 Sep 1756",
+   "year": 1756,
+   "country": "Netherlands",
+   "route": "The Hague -> Berlin",
+   "places": {
+    "from": "The Hague",
+    "to": "Berlin"
+   },
+   "language": "French",
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the 7 September cipher found: DECODE R1049 non-decrypted; the Fagel French registers 5183 and 5181 skip this report; Fagel 5206 holds 1752-53 copies only (Dudout, 27 Oct 2026). The key comes from the French copies (Fagel 5183 ff. 109-110, 5181 ff. 430-431) of another dispatch, the postscript of 12 Oct 1756."
+   },
+   "length": {
+    "tokens": 514,
+    "distinct": 290,
+    "unit": "code groups",
+    "measured": true,
+    "file": "sept_fagel5184.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Fagel 5184 scans 94-95 (public NA images, 5000 px) transcribed by prinz-ai with GPT-6.3 Astra; collated with this project's DECODE transcription of the KHA copy (516 items; 472 identical legible groups after reordering)",
+    "image_quality": "good",
+    "notes": "Doubtful digits at S36, S70, S74, S357, S477, S505 are listed in NOTES of prinz-ai's edition; the 94R lines were checked group by group against the scan in review (18 Dec 2026)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "Numeric code of 1-4 digit groups (5 to 3113) for letters, syllables, words and titles, with strokes under some groups (provisionally: one final letter dropped per stroke). Working key of 493 written forms rebuilt by prinz-ai from the 12 Oct 1756 postscript and its two French copies.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 290,
+  "diacritics": {
+   "used": true,
+   "note": "One or more strokes under a group; provisionally each stroke drops one final letter of the value (961**** passe -> p)."
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "Same code as the 12 Oct 1756 postscript to dispatch 82 (Fagel 5184 scan 159). Not shown to be the 1752 (R1953) or 1763 code (hellen1752); the 1751 vocabulary BL Add MS 32276 f. 44 (R4369) does not decode it directly.",
+  "notes": "Split from hellen1752 on 18 Dec 2026 (one key, one entry)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "none found (DECODE R1049 non-decrypted; Fagel 5181/5183 skip this report)",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "prinz directed the work and published the edition; no independent human verification claimed. This project supplied the DECODE transcription of R1049.",
+  "tools": [
+   "sequence alignment (longest common subsequence) of the two copies",
+   "alignment of the 12 Oct figures with the French copies",
+   "verify.py (prinz-ai edition)"
+  ],
+  "models": [
+   "GPT-6.3 Astra"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "what": "prinz-ai found the Fagel register copy of dispatch 72 (NA 1.10.29 inv. 5184 scans 94-95) and the 12 Oct 1756 postscript in figures (scan 159) with its French in 5183 ff. 109-110 and 5181 ff. 430-431 (issue #2666).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Register copy transcribed (514 positions, 42 lines) and aligned with this project's KHA transcription of R1049: reading KHA items 143-516 then 1-142 gives 472 identical legible groups (344 in printed order).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "key from source",
+   "technique": [
+    "other"
+   ],
+   "what": "October passage (659 groups) divided against the two French copies: 507 ordinary alignments, 75 local, 62 weak, 13 conflicts, 2 open; values transferred to September by majority, with a stroke rule for marked groups; 493 forms graded C 275, I 100, M 97, ? 21.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "reading",
+   "what": "September read from the transferred key plus context proposals: 328 transfers + 137 proposals + 1 restoration = 466 of 514 positions (0.907), 31 tentative, 17 open. Words read in the edited French, bracketed ? words unread: 294 of 355 (0.828); units on C values alone 165 of 339.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "Review of issue #2666: verify.py reproduced (466 working positions); Fagel 5184 scan 94 figures (141 groups) agree with the transcription; scan 159 last two left lines and the 5183/5181 French ('ou j'ai joint le dit Extrait en Original, en defendant cependant expressement au Porteur d'alarmer le Païs') align word for word; S1-S6, all C values, give 'et je compte d'al-'.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key was rebuilt from another dispatch in the same code (12 Oct 1756) whose French survives in two contemporary register copies, then applied to 7 September.",
+  "contribution": [
+   "none"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.828,
+  "fraction_read_unit": "words",
+  "grades": "unknown",
+  "verification": [
+   "independent clear copy"
+  ],
+  "notes": "Key forms by prinz-ai's grade: C 275, I 100, M 97, ? 21 of 493. Not written up (Status: in progress). Escalation: further 1756 number/French pairs in Fagel 5184/5183/5181; KHA images for the 29 differing and 8 uncertain digits.",
+  "credits": [
+   {
+    "who": "prinz-ai",
+    "role": "solution",
+    "note": "Credit asked: prinz and GPT-6.3 Astra. Register copy found, October alignment, 493-form key and reading of 7 Sept 1756 (issue #2666).",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2666"
+   },
+   {
+    "who": "dudout",
+    "role": "pointer",
+    "date": "2026-10-27",
+    "note": "Fagel 5206 checked: 1752-53 copies only, not this letter",
+    "source": "email to Daniel Bourdeau, 27 Oct 2026"
+   }
+  ]
+ }
+}

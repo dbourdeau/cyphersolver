@@ -12,11 +12,11 @@
   const fds=[...document.querySelectorAll('.filmdlg')];
   document.querySelectorAll('.filmbtn,.filmcard[data-film]').forEach((fb,i)=>{
     const fd=fb.dataset.film?document.querySelector(`.filmdlg[data-film="${fb.dataset.film}"]`):fds[i]; if(!fd || !fd.showModal) return;
-    const fv=fd.querySelector('video');
-    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
+    const fv=fd.querySelector('video'), yt=fd.querySelector('iframe[data-src]');   // a YouTube player loads on opening only
+    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); if(yt) yt.src=yt.dataset.src; const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
     if(bound.has(fd)) return;
     bound.add(fd);
-    fd.addEventListener('close',()=>{ if(fv) fv.pause(); });
+    fd.addEventListener('close',()=>{ if(fv) fv.pause(); if(yt) yt.removeAttribute('src'); });
     fd.addEventListener('click',e=>{ if(e.target===fd || e.target.closest('.film-x')) fd.close(); });
   });
 
@@ -25,7 +25,7 @@
   // a button over it; a link to anything inside a folded section opens it first.
   const setOpen=(s,on)=>{ s.classList.toggle('open',on); const b=s.querySelector('.fold-btn');
     b.setAttribute('aria-expanded',String(on)); b.setAttribute('aria-label',(on?'Hide: ':'Show: ')+b.dataset.name); };
-  [['#scoreboard',s=>{ const b=s.querySelector('.sb-big b'); return b?b.textContent+' keys recovered':''; }],
+  [['#scoreboard',s=>{ const b=s.querySelector('.progress-summary h3'); return b?b.textContent:''; }],
    ['.browse',s=>{ const m=/([\d,]+) write-ups/.exec(s.textContent); return m?m[1]+' write-ups':''; }],
    ['.catq',s=>{ const m=/^\s*([\d,]+)/.exec((s.querySelector('p')||{}).textContent||''); return m?m[1]+' open':''; }],
    ['#contributors',()=>'sources']].forEach(([q,hint])=>{

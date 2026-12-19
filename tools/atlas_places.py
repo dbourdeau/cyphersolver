@@ -15,6 +15,35 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Lugano': [46.0, 8.95],  # mazzini1870
+    'Bern': [46.95, 7.45],  # polyak80263, polyak80264
+    'Glückstadt': [53.79, 9.43],  # pentz1630
+    'Bärn': [49.8, 17.44],  # dorotheum1903 (Moravský Beroun)
+    'Lida': [53.89, 25.3],  # xviarmy1921
+    'Slonim': [53.09, 25.32],  # xviarmy1921
+    'Sevastopol': [44.62, 33.53],  # karmen1922
+    'Novorossiysk': [44.72, 37.77],  # karmen1922
+    'Chihuahua': [28.635, -106.089],  # pesqueira1917
+    'Puebla': [19.04, -98.2],  # melendez1912
+    'Zamora, Michoacán': [19.99, -102.28],  # felicista1922
+    'León, Guanajuato': [21.12, -101.68],  # felicista1922
+    'Irapuato': [20.68, -101.35],  # felicista1922
+    'Matamoros': [25.87, -97.5],  # reyes1890
+    'Mier': [26.43, -99.15],  # reyes1890
+    'Quintana Roo': [19.6, -88.0],  # reyes1902
+    'Nenagh': [52.862, -8.197],  # nenagh1921
+    'Newport, Co. Tipperary': [52.711, -8.406],  # nenagh1921
+    'Tipperary': [52.473, -8.156],  # oxfords1921
+    'Killenaule': [52.567, -7.672],  # oxfords1921
+    'Grodno': [53.68, 23.83],  # karl12_1706_rehnskiold
+    'Thessaloniki': [40.64, 22.94],  # orlyk1713
+    'Empalme': [27.962, -110.813],  # estrada1916
+    'Altona': [53.55, 9.935],  # hesse-steen1902
+    'Reval': [59.437, 24.754],  # peter1721
+    'Guadalajara': [20.66, -103.35],  # villarreal1920
+    'Tapachula': [14.905, -92.26],  # zertuche1920
+    'Culiacán': [24.809, -107.394],  # zertuche1920
+    'Kiel': [54.323, 10.123],  # dresden1913: S.M.S. Dresden, sent from Kiel to the Adriatic, radios Berlin through Neumünster, 10 Apr 1913
     'Ankara': [39.93, 32.86],  # alifuad1921: Ali Fuad's report from Moscow to Ankara, 1921
     'New Orleans': [29.951, -90.072],  # hyde1818: Hyde de Neuville at Washington to the consul at New Orleans, 26 Jan 1820
     'Qaen': [33.726, 59.184], 'Isfahan': [32.655, 51.668],  # kain1915: telegram from Kain (Qaen) to the German consulate at Isfahan, about 27 Jul 1915
@@ -81,7 +110,7 @@ NEW_PLACES = {
 }
 # words in a route that stand for a gazetteer place
 ALIASES = {
-    'Hannover': 'Hanover', 'Whitehall': 'Westminster', 'St Germain': 'Saint-Germain-en-Laye', 'Pall Mall': 'London',
+    'Glueckstadt': 'Glückstadt', 'Hannover': 'Hanover', 'Whitehall': 'Westminster', 'St Germain': 'Saint-Germain-en-Laye', 'Pall Mall': 'London',
     'Charing Cross': 'London', 'Coire': 'Chur', 'Jászvásár': 'Iași', 'Lwow': 'Lwów', 'Lemberg': 'Lwów', 'Valtellina': 'Sondrio',
     'Agenais': 'Agen', 'Gergeau': 'Jargeau', 'Chalons': 'Châlons', 'Guyenne': 'Bordeaux', 'Basel': 'Basle',
     'Landriano': 'Landriano', 'Locate': 'Locate', 'Gdańsk': 'Danzig', 'Wrocław': 'Breslau', 'Bratislava': 'Pozsony',

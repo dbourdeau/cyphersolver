@@ -34,36 +34,6 @@
       }
     },
     {
-      "id": "r1049",
-      "shelfmark": "KHA Prins Willem V inv. 196; DECODE R1049",
-      "date": "7 Sep 1756",
-      "year": 1756,
-      "country": "United Provinces",
-      "route": "The Hague -> Berlin",
-      "language": "French",
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "none"
-        ],
-        "source": "No matching decipherment verified. Fagel 5206 is catalogued as digitized Hellen decipherments 1752–1753; scans not yet retrieved. Earlier PC search found no matching printed text."
-      },
-      "length": {
-        "tokens": 516,
-        "distinct": 307,
-        "unit": "code groups",
-        "measured": true,
-        "file": "audit/R1049.txt"
-      },
-      "transcription": {
-        "by": "DECODE",
-        "source": "DECODE DOC_*.txt transcriptions, parsed by parse.py; spot-checked on R1048 p.1",
-        "corrections": 0,
-        "image_quality": "good",
-        "notes": "20 September audit preserves uncertainty and marks; counts are nonempty transcription segments, including unresolved possible merged groups, not a final symbol count. Earlier ct*.txt measurements included parser artifacts. See AUDIT_2026-09-20.md."
-      }
-    },
-    {
       "id": "set1763",
       "shelfmark": "KHA Prins Willem V inv. 196; DECODE R1045-R1048, R1060, R1061",
       "date": "15 Apr - 5 Jul 1763",
@@ -287,7 +257,13 @@
       "what": "Transcription benchmark (research/transcription_benchmark, 17-19 Nov 2026): three independent blind passes at reading R1049 from page images, scored against DECODE D1890 (human, single reference). Digit error rate 10.7%, 7.1%, 10.9% (1,661 reference digits); dot-separated groups exactly right 60%, 82%, 74%; consensus vote 10.3%. 176 of the substitutions over the three passes are the reference 4 read as 2 (the hand writes 4 like an open a).",
       "result": "partial"
     },
-   {"date": "2026-11-19", "kind": "control", "what": "Transcription benchmark, second round (research/transcription_benchmark, 19 Nov 2026): three independent blind passes at reading R1953 from page images (pages in the reference's order 13447, 13448, 13446), scored against DECODE D3616 (human, single reference). Digit error rate 1.4%, 1.5%, 1.5% (2,858 digits); dot-separated groups exactly right 94% to 95%. The same correspondence's R1049 reads at 7% to 11%.", "result": "partial"}
+   {"date": "2026-11-19", "kind": "control", "what": "Transcription benchmark, second round (research/transcription_benchmark, 19 Nov 2026): three independent blind passes at reading R1953 from page images (pages in the reference's order 13447, 13448, 13446), scored against DECODE D3616 (human, single reference). Digit error rate 1.4%, 1.5%, 1.5% (2,858 digits); dot-separated groups exactly right 94% to 95%. The same correspondence's R1049 reads at 7% to 11%.", "result": "partial"},
+    {
+      "date": "2026-12-18",
+      "kind": "verification",
+      "what": "One-key split: R1049 (7 Sep 1756) moved to targets/hellen1756 after prinz-ai (issue #2666) rebuilt part of the 1756 code from the 12 Oct 1756 postscript and its French copies (Fagel 5184, 5183, 5181). The 1752 and 1763 letters stay here; the 1756 code is not shown to be theirs. The R1049 audit stays in audit/ as the KHA witness used by hellen1756; its two runs are in the wrong order (read items 143-516 then 1-142).",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "method": "not solved",
@@ -301,7 +277,7 @@
     "verification": [
       "none"
     ],
-    "notes": "Open; no cipher plaintext verified. Next: retrieve Fagel 5206 parallel decipherments. R2824 rejected as a Prussian key lead. Current access failure is not evidence of missing archives.",
+    "notes": "R1049 (1756) split to hellen1756 on 18 Dec 2026 (read in part there). Open; no cipher plaintext verified for 1752 and 1763. Next: retrieve Fagel 5206 parallel decipherments. R2824 rejected as a Prussian key lead. Current access failure is not evidence of missing archives.",
     "credits": [
       {
         "who": "dudout",

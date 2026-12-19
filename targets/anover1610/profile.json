@@ -32,6 +32,93 @@
     "notes": "211 cipher-group occurrences in the contributor's analytical tokenization (contributor/tokenization_211.txt), counted with the measure tool on 14 Nov 2026 (221 tokens, of which 10 are the line labels). The project's own parser splits the same ten lines into 213 tokens (three groups cut differently). The signs are typographic approximations (delta, R, B, ji, a loop). Not checked against the manuscript images by the project (Memoria de Madrid refuses scripted requests); Brice Dudout's independent transcription agrees on every digit string."
    },
    "read": "read in part"
+  },
+  {
+   "id": "i242-35",
+   "shelfmark": "Madrid, Biblioteca Histórica Municipal (Ayuntamiento de Madrid), I 242,35 (Memoria de Madrid 424529)",
+   "date": "19 June 1610",
+   "year": 1610,
+   "country": "Spain",
+   "route": "Philip III (Lerma) -> Archduke Albert, copy sent to the conde de Añover",
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Real cédula in cipher of catalogue 1988; no decipherment bound in or with it"
+   },
+   "length": {
+    "tokens": 733,
+    "unit": "code groups",
+    "measured": true,
+    "file": "contributor_bauchau_242_35_59_60/transcription_242_35.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #2529 (dbauchau, with Claude Opus 5.5): transcription by eye from screenshots of the Memoria de Madrid PDF viewer",
+    "image_quality": "unknown",
+    "notes": "Two header lines and 28 cipher lines, signs by eye from screenshots; the line labels are not counted in the 733 tokens. Not compared with the manuscript by the project (Memoria de Madrid refuses scripted requests). The mapping of the three leaves to the Hispana idBib numbers 58438217, 58438218 and 58678720 was not made."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "i242-59",
+   "shelfmark": "Madrid, Biblioteca Histórica Municipal (Ayuntamiento de Madrid), I 242,59 (Memoria de Madrid 425639)",
+   "date": "10 May 1610",
+   "year": 1610,
+   "country": "Spain",
+   "route": "Philip III (Lerma) -> Rodrigo Niño Laso, conde de Añover",
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Real cédula in cipher of catalogue 1988; no decipherment bound in or with it"
+   },
+   "length": {
+    "tokens": 256,
+    "unit": "code groups",
+    "measured": true,
+    "file": "contributor_bauchau_242_35_59_60/transcription_242_59.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #2529 (dbauchau, with Claude Opus 5.5): transcription by eye from screenshots of the Memoria de Madrid PDF viewer",
+    "image_quality": "unknown",
+    "notes": "Ten cipher lines, signs by eye from screenshots; the line labels are not counted. Not compared with the manuscript by the project."
+   },
+   "read": "read"
+  },
+  {
+   "id": "i242-60",
+   "shelfmark": "Madrid, Biblioteca Histórica Municipal (Ayuntamiento de Madrid), I 242,60 (Memoria de Madrid 425637)",
+   "date": "10 May 1610",
+   "year": 1610,
+   "country": "Spain",
+   "route": "Philip III (Lerma) -> Rodrigo Niño Laso, conde de Añover",
+   "language": "Spanish",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Real cédula in cipher of catalogue 1988; no decipherment bound in or with it; I 242,59 carries the same text"
+   },
+   "length": {
+    "tokens": 247,
+    "unit": "code groups",
+    "measured": true,
+    "file": "contributor_bauchau_242_35_59_60/transcription_242_60.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Issue #2529 (dbauchau, with Claude Opus 5.5): transcription by eye from screenshots of the Memoria de Madrid PDF viewer",
+    "image_quality": "unknown",
+    "notes": "Nine cipher lines of the cédula marked 'Triplicada', in other homophones than I 242,59; merged from two screenshot crops and not re-checked sign by sign by the contributor. Not compared with the manuscript by the project."
+   },
+   "read": "read"
   }
  ],
  "system": {
@@ -80,10 +167,12 @@
    "docs/_validate.py"
   ],
   "models": [
-   "ChatGPT/Codex (OpenAI), contributor's statement"
+   "ChatGPT/Codex (OpenAI), contributor's statement",
+   "Claude Opus 5.5 (Anthropic), contributor Damien Bauchau, issue #2529: transcription from screenshots, a decoder (dec.py, not seen) and the readings",
+   "PR review of #2529 by an AI agent for the maintainers (17 Dec 2026)"
   ],
   "first_date": "2026-11-12",
-  "last_date": "2026-11-14"
+  "last_date": "2026-12-17"
  },
  "solution": [
   {
@@ -192,6 +281,31 @@
    "kind": "verification",
    "what": "Issue #499, three further comments by the contributor. He reports comparing the images of I 242,29 and I 243,18 and reading two different signs, clu (tu) at the end of line 4 and du (conde) in I 243,18; checked here that his controls.tsv already holds both (du = Conde in A02, clu = tu in B02). No value or count changed. He asks for the clear passages of the letter on the page: the project holds no transcription of them. Three PDFs of I 242,35, 59 and 60 attached to the issue returned 403 and were not seen.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "transcription",
+   "what": "Damien Bauchau (issue #2529, with Claude Opus 5.5) transcribed three further leaves of catalogue 1988 by eye from screenshots of the Memoria de Madrid viewer: I 242,35 (30 lines), I 242,59 (10) and I 242,60 (9, merged from two crops, not re-checked sign by sign). Not compared with the manuscript by anyone else.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "The contributor applied this target's key.tsv to the three leaves and extended it from context, using I 242,60 as a crib for I 242,59 (the two are the same cédula in two sets of homophones): mechanical decryption of every line, a Spanish reading and an English translation. The submission says 'an existing key newly matched'; the table is the existing key extended (104 signs new to it, 49 of them with a value).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review of #2529 and the integration (AI agent, for the maintainers): the 49 transcription lines pair token for token with their decryption lines (1,236 tokens; check_pairs.py); no sign takes two values; of the 54 signs also in the earlier 74 rows 53 agree letter for letter and one differs only in spelling (cel = efecto against effecto); 66 tokens (5.3%) have no value; I 242,59 and 242,60 decode to the same text, letter strings agree to 0.90 (difflib), one real difference (400 mil / 400 cientos). Word shares counted at the review: I 242,35 about 87% (298 words, 40 holes), I 242,59/60 about 95% (106 words, 5 holes). Not checked: the transcriptions against the manuscript (Memoria de Madrid answers curl with 403, Hispana 429).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -274,6 +388,20 @@
     "note": "pointed to the glossed sibling I 243,18 and the unglossed I 242,35, 59 and 60, and sent his token-by-gloss alignment of I 243,18 (14 Nov 2026), tried here on the open codes without result",
     "date": "2026-11-14",
     "source": "issue #499 (dbourdeau/cyphersolver), comment of 14 Nov 2026"
+   },
+   {
+    "who": "bauchau",
+    "role": "solution",
+    "date": "2026-12-16",
+    "note": "Extended the key.tsv table to the three leaves I 242,35, 59 and 60 of catalogue 1988 and gave the mechanical decryption, Spanish readings and English translations (issue #2529; worked with Claude Opus 5.5 as disclosed).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2529"
+   },
+   {
+    "who": "bauchau",
+    "role": "transcription",
+    "date": "2026-12-16",
+    "note": "Transcriptions of I 242,35, 59 and 60 from Memoria de Madrid screenshots (by eye, with Claude Opus 5.5; not checked against the manuscript; I 242,60 merged from two crops).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2529"
    }
   ],
   "fraction_read": 0.865,
@@ -301,6 +429,21 @@
     "item": "Devos 1950 and any complete key sheet of the series",
     "blocker": "no-key-material",
     "detail": "identified bibliographically by the contributor; no copy seen by anyone here"
+   },
+   {
+    "item": "transcriptions of I 242,35, 59 and 60 against the manuscripts (made by eye from screenshots; I 242,60 merged from two crops and not re-checked sign by sign), and the mapping of the three leaves to the Hispana idBib numbers 58438217, 58438218 and 58678720",
+    "blocker": "needs-physical-access",
+    "detail": "Memoria de Madrid answers scripted requests with 403 and Hispana with 429; a person at a browser, or the contributor's crops as files, would settle it"
+   },
+   {
+    "item": "I 242,35: 41 words with no value and the words filled from context; the 55 signs of the three leaves that have no value (66 tokens)",
+    "blocker": "open-codes",
+    "detail": "the glossed I 242,33 (Lerma, 19 June 1610, the same date as I 242,35: probably the glossed copy of the same letter) has not been compared with this reading; neither the contributor nor the repository holds its clear text (Garvia Garcia's dossier has it, and the project cannot fetch it)"
+   },
+   {
+    "item": "I 242,59 / 60: line 5, '400 mil ducados' against '400 cientos [c] l c ados'; the addressee (the text speaks of 'esos Estados' and 'mi tío' while the catalogue gives Añover)",
+    "blocker": "needs-physical-access",
+    "detail": "asked of the contributor on 17 Dec 2026; his crops of I 242,60 would show whether the sign after 400 is cientos or mil"
    }
   ],
   "texts": [
@@ -322,6 +465,51 @@
      "note": "decryption.txt and reading.md read as Spanish sentences against translation.md: the ten lines are one connected royal order (news of the Dutch at Pinda; the charge to remedy it; no person to be sent to the Islands; report back) and every clause holds. 12 of 89 words are holes (10 bracketed in the reading, 2 on an unsettled sign); they are scattered, and the sense of each is narrow, which is why grade A. Not compared with the manuscript."
     },
     "note": "Words 89; sure 77 (0.865). The 12 holes are listed in outcome.fraction_read_source."
+   },
+   {
+    "doc": "i242-35",
+    "label": "Philip III to Archduke Albert, Lerma, 19 June 1610, copy to Añover (I 242,35): the contributor's reading",
+    "transcription": "contributor_bauchau_242_35_59_60/transcription_242_35.txt",
+    "decryption": "contributor_bauchau_242_35_59_60/decryption_242_35.txt",
+    "reading": "contributor_bauchau_242_35_59_60/reading_242_35.md",
+    "translation": "contributor_bauchau_242_35_59_60/translation_242_35.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.87,
+    "summary": "The King tells the Archduke what the Queen of France (regent after Henri IV's death) has proposed on the Jülich-Cleves claims: arms to be laid down together, the Archduke's troops sent back to their garrisons if her army is dismissed, the matter to be decided by law. About 87% of the words are sure; gaps are the 41 words with no value and some filled from context.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2529 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "I 242,35: coherent Spanish about Julich-Cleves (Lerma, 19 June 1610, five weeks after Henri IV's assassination, Marie de Medici as regent) with about 13% of words holes or supplied; transcription from screenshots, not checked against the manuscript."
+    },
+    "note": "298 words, 40 holes (PR review count). Some words are filled from context without brackets (Su Alteza, los pretensores). Transcription not checked against the manuscript. I 242,33 (Lerma, 19 June 1610, glossed) is probably the glossed copy of the same letter and is the test left."
+   },
+   {
+    "doc": [
+     "i242-59",
+     "i242-60"
+    ],
+    "label": "Philip III to Añover, Lerma, 10 May 1610 (I 242,59, and I 242,60 marked Triplicada): the same cédula in two sets of homophones",
+    "transcription": "contributor_bauchau_242_35_59_60/transcription_242_59.txt",
+    "decryption": "contributor_bauchau_242_35_59_60/decryption_242_59.txt",
+    "reading": "contributor_bauchau_242_35_59_60/reading_242_59_60.md",
+    "translation": "contributor_bauchau_242_35_59_60/translation_242_59_60.md",
+    "language": "es",
+    "state": "read",
+    "read_share": 0.95,
+    "summary": "A cédula on bills of exchange: money is being provided and 400,000 ducats sent to 'mi tío' (on the contributor's reading the Archduke Albert); the addressee is charged to see that it is spent only on the defence of 'esos Estados' if the enemy attacks, and told that the dispatch is also written in duplicate in other ciphers in case it is intercepted. About 95% of the words are sure.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2529 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-17",
+     "note": "I 242,59/60: the same cedula in two homophone sets, letter decodes agree to 0.90; about 95% of words read; one mil/cientos discrepancy. The contributor used I 242,60 as a crib for I 242,59, so the agreement is not a blind test."
+    },
+    "note": "106 words, 5 holes (PR review count). I 242,60 is filed in transcription_242_60.txt and decryption_242_60.txt. Line 5: '400 mil ducados' (242,59) against '400 cientos [c] l c ados' (242,60). The addressee is as catalogued (Añover) while the text speaks of 'esos Estados': not resolved."
    }
   ],
   "codes_open": {

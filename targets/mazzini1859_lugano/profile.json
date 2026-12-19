@@ -34,6 +34,35 @@
     "image_quality": "good",
     "notes": "62 letter positions (measured with docs/_check_profile.py --measure --digits) plus 14 Roman line numerals = 76 cipher tokens. Blind second transcription by an isolated agent: 76/76 tokens agree (alignment_blind_v1_0.txt)."
    }
+  },
+  {
+   "id": "v65p326",
+   "read": "read in part",
+   "shelfmark": "Printed: Scritti editi ed inediti di Giuseppe Mazzini, Edizione Nazionale, vol. 65 (Epistolario XXXVIII), letter VDLIII, pp. 326-331; Internet Archive scrittieditiedin65mazz leaves n341-n346. Autograph: Archivio di Stato di Firenze",
+   "date": "[Lugano], 14 December [1859]",
+   "year": 1859,
+   "country": "Italy (Mazzini's party)",
+   "route": "Giuseppe Mazzini (Lugano) -> the Amici di Toscana (Florence)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 70,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_v65p326.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archive.org/details/scrittieditiedin65mazz/page/n341/mode/1up",
+    "image_quality": "good",
+    "notes": "16 cipher words on pp. 326-331, transcribed by Claude Opus 5.5 from the page images; one reader. 70 letter positions (measured with docs/_check_profile.py --measure --digits, less the 16 word ids) plus 20 Roman line numerals = 90 cipher tokens."
+   }
   }
  ],
  "system": {
@@ -140,6 +169,24 @@
    "kind": "verification",
    "what": "Blind second transcription of p. 216 by an isolated agent from images only: 76/76 cipher tokens agree (p. 192 109/109, not blind). Clear-name comparison after decode: v1.0 36/48, v1.1 47/48.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Key text taken from Mazzini's own edition of Dante: La Commedia di Dante Allighieri illustrata da Ugo Foscolo, completed and published by Giuseppe Mazzini, Londra: P. Rolandi, 1842-43 (Internet Archive bub_gb_XUxSEmz49rkC, Inferno I on PDF pp. 14-17), key_v2_mazzini1842.txt, chosen for its provenance and not by fit. Its lines differ from Gemini's proposed 19th-century text at I.4, I.9, I.10 and I.11, none of which p. 216 uses. Bare p. 216 decodes 58/62 letters (decryption_v65p216_v2_mazzini1842.txt): mariana simoni luig[t] zappa caterina bro|ggi maria fraschi[ccv] gnerri, tutti luga. Held-out p. 192 71/86 = 0.826 (was 60/86), 0/5,000 key and ciphertext shuffles at both seeds. Lines I.5 'Questa', I.7 'Tanta', I.8 'ch' ivi', I.13 'ch' io' and I.6 'rinova' confirmed blind on the 1842 page by William L. L. Williams V (sheet MF), 5/5. Unapplied lead: if the printed '7. 1. 1.13.' stood for '7. 1. I. 1. 13.' (Roman I set as the digit 1), the word would end 'fraschina'; the 1933 print shows a digit 1 there, so this needs Mazzini's autograph.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Sibling letter VDLIII (vol. 65 pp. 326-331, to the Amici di Toscana, [Lugano] 14 Dec [1859]) transcribed from the page images and decoded with key v2 (key_v2_mazzini1842.txt) unchanged: 12 of 16 cipher words read, 2 with one value marked, 2 not read. Its clear text on p. 327 names 'Maria Fraschina Gnerri' beside the cipher for Lugano, the name p. 216 gives in cipher under the same key.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -179,6 +226,18 @@
     "role": "key or decipherment used",
     "note": "Valeggia's statement, printed in the editors' footnote to vol. 65 p. 192, that the key was the opening verses of the Inferno",
     "date": "2026-12-11"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "note": "key text identified as Mazzini's own 1842 Dante edition and checked blind on the page, with Google Gemini and Claude",
+    "date": "2026-12-15"
+   },
+   {
+    "who": "williamsv",
+    "role": "verification",
+    "date": "2026-12-17",
+    "note": "Sibling letter VDLIII decoded with key v2 and the clear-text address 'Maria Fraschina Gnerri' (p. 327) checked on the image, with Anthropic Claude."
    }
   ],
   "gaps": [
@@ -198,7 +257,10 @@
     "detail": "emendations inferred, edition not identified"
    }
   ],
-  "key_file": "key.tsv",
+  "key_file": [
+   "key.tsv",
+   "key_v2_mazzini1842.tsv"
+  ],
   "texts": [
    {
     "doc": "v65p216",
@@ -214,7 +276,26 @@
     "state": "decoded, not read",
     "read_share": 0.4,
     "summary": "Cover addresses for letters to Mazzini at the end of a letter of late 1859: women's names (Mariana Simoni, [Luigia] Zappa, Caterina Bro[ggi], [Maria Fraschina]), 'tutti' [at Lugano]. First pass 33/62 letters; secondary v1.1 52/62.",
-    "note": "Marked 'decoded, not read' by our own rule: the first pass (figure of record, key v1.0) reads 33/62 letters = 0.532, under our 65% line, and docs/_check_reading.py scores it 'not a reading'. The names read are shown in reading_v65p216.md with every hole; the v1.1 reading (52/62) is secondary and labelled so."
+    "note": "Marked 'decoded, not read' by our own rule: the first pass (figure of record, key v1.0) reads 33/62 letters = 0.532, under our 65% line, and docs/_check_reading.py scores it 'not a reading'. The names read are shown in reading_v65p216.md with every hole; the v1.1 reading (52/62) is secondary and labelled so. 15 Dec 2026: with Mazzini's own 1842 Dante (key_v2_mazzini1842.txt) the bare passage decodes 58/62 letters and the held-out p. 192 71/86; state left for the maintainers (NOTES.md)."
+   },
+   {
+    "doc": "v65p326",
+    "label": "Mazzini to the Amici di Toscana, [Lugano] 14 Dec [1859], vol. 65 pp. 326-331 (VDLIII)",
+    "transcription": "transcription_v65p326.txt",
+    "decryption": "decryption_v65p326_v2_mazzini1842.txt",
+    "reading": "reading_v65p326.md",
+    "translation": "translation_v65p326.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.75,
+    "summary": "The League spreads in Lombardy, Bologna and Venetia; password 'popolo - Roma'; money to Lugano to the order of Maria Fraschina Gnerri (named in clear beside the cipher, confirming p. 216); replies via Schabelitz, Zurich.",
+    "note": "Key v2 (Mazzini's 1842 Dante) unchanged. 12 of 16 cipher words read; 2 with one value marked; 2 not read.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2658 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-17",
+     "note": "Decode reproduced from key_v2_mazzini1842.txt and transcription_v65p326.txt (16/16 outputs identical); p. 327 groups and the clear 'Maria Fraschina Gnerri' checked on archive.org image n342. 12/16 words read clean (49/70 letters); leg[a] and [p]opolo marked; w11, w14 holes."
+    }
    }
   ]
  }

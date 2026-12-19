@@ -654,6 +654,15 @@
    ],
    "what": "Larry Beck (comment on the PR #17 thread, 3 Oct 2026, after the merge), asked where the 33 image-based edits of the selected alphabetic branch are least certain: check first line 3 (u read as ii, ledger position 20), line 8 (two l-like strokes dropped, positions 35 and 39; possible overlap from the line above) and line 7 (an l dropped and z read as t, positions 23 and 26). Priorities for checking, not a confidence ranking. Not yet checked on the image here.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Ten-line alphabetic block (510 letters) compared with the selected alignment: his letters equal the cipher column and the shifts 4,5,3,6,2 over the 24-letter alphabet reproduce his plaintext lines (reproduced here by script); his image remarks not checked against the scan; no change (issue #2367, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -787,6 +796,13 @@
     "role": "solution",
     "note": "PR #17: period-five key of the f. 12 alphabetic block recovered (with ChatGPT), critical reading",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/17"
+   },
+   {
+    "who": "vandergalien",
+    "role": "verification",
+    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: ten lines (510 letters) compared with the selected alignment; shifts reproduced; no change",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2367"
    }
   ],
   "texts": [

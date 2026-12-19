@@ -110,6 +110,12 @@ Files: `words_13_letters.tsv` (one row per cipher word: letter, folio, line, run
   one of the same sources gives them.
 - Manuscript check of the transcriptions, the glosses, the clear copies on ff. 329 and 345 and the folio list - blocker:
   workable (Folia is refused only by this session's network proxy).
+- The folio count against issue #1135 (section "Conflicts with issue #1135" above) - blocker: workable; our question to
+  Brice Dudout on #1135 (10 Dec 2026, repeated 17 Dec) is unanswered: Viktor Kvant counts ff. 313 and 317 and bis 57r-58r
+  as unglossed and reports a clear copy of 16 Nov 1668 on ff. 329r-v; which runs on those leaves carry glosses, or his
+  88-code gloss key, would let the two counts be compared. #1135 was closed when its last item, the 1172 reading (PR
+  #2479, `targets/delmonte1672`), was merged on 17 Dec 2026; the question is kept here, and a manuscript check of those
+  leaves would settle it without his answer.
 - The six gutter cuts (327v l. 5, 8; 330v l. 8; 349v l. 8, 11; 351v l. 3) and the deleted ink at 327v l. 8 - blocker:
   needs-physical-access for the gutter if the microfilm scan cuts them (to be confirmed on the images).
 

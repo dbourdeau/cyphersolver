@@ -1,6 +1,6 @@
 # Ferdinand III to Melchior von Hatzfeldt, Regensburg, August–September 1641 (HZA Neuenstein, Ni 10 Bd 242)
 
-Status: read in part (Brice Dudout, 4 Nov 2026; five pieces, 859 cipher words: 677 certain, 131 probable, 49 restored, 2 unresolved;
+Status: read in part (Brice Dudout, 4 Nov 2026; five pieces, 859 cipher words: 680 certain, 128 probable, 49 restored, 2 unresolved (677/131 until 16 Dec 2026);
 94.1% of the words read; by letters 98.9%). By document: P5 (14 Sept) read (95.3%); P1, P2, P3, P4 read in part. Key: Stützel 1963 (key used, not claimed).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents. Not in `catalogue.json` or `research/leads.json` (our notes filed the Neuenstein volumes as no. 571, which is not on main; see issue #259);
@@ -67,18 +67,36 @@ nulls (BOXDOT/PIPI) and in the postscript's hand (93r: 67.5%, 40 tokens), which 
 The decryption was read line by line (`reading.md`); every letter is aligned with one decoded sign and the count is made by script.
 | piece | words certain | probable | restored | unresolved | total | read | letters read | document |
 |---|---|---|---|---|---|---|---|---|
-| P1 21 Aug | 122 | 38 | 12 | 0 | 172 | 93.0% | 98.7% | read in part |
+| P1 21 Aug | 125 | 35 | 12 | 0 | 172 | 93.0% | 98.7% | read in part |
 | P2 7 Sept | 61 | 7 | 7 | 0 | 75 | 90.7% | 98.4% | read in part |
 | P3 postscript | 1 | 2 | 2 | 1 | 6 | 50.0% | 81.8% | read in part |
 | P4 Aachen bond | 111 | 20 | 7 | 0 | 138 | 94.9% | 99.1% | read in part |
 | P5 14 Sept | 382 | 64 | 21 | 1 | 468 | **95.3%** | 99.2% | **read** |
-| **total** | 677 | 131 | 49 | 2 | 859 | **94.1%** | 98.9% | read in part |
+| **total** | 680 | 128 | 49 | 2 | 859 | **94.1%** | 98.9% | read in part |
 P5 is at the edge: it rests on the two numbers read from Brice Dudout's remarks (24 and 14); with one of them left unresolved
 it would be 95.1%, with both 94.9%. P4 misses by one word (131/138).
 Restored words are mostly a single slip of the scribe in an otherwise certain word (e.g. a w for n, an m for r); they count as holes.
 Unresolved after the blind review (6 letters, 2 words): the postscript, one word of 4 letters (decoded mi-t-n-e-ʒ-b-ung, not the
 "mitnehmung" fixed beforehand); a marginal insertion on 103r (2, decoded "er", no
 reading fixed beforehand). Read from the review: 90v "konnest", "vom 24 Augusti", "innerhalb 14 Tagen", and "selbige" on 101v (shape SAT = s chosen; the remark "looks like a 5" describes that shape).
+
+## 16 Dec 2026: Stützel's Anlage 3 settles three t/u signs in P1 (issue #2509, Brice Dudout)
+
+Stützel 1963, Anlage 3 zu I. (p. 113), prints two parallel cipher lines of the 1641 letters. Rank 1 is P2 90r.L19-20
+("mit dorsten fertig sein w..."), sign for sign as transcribed here. Rank 2 is P1 46v.L10-11, also identical sign for
+sign, including the rare homophones ABAR (o), 7 (e) and 5 (i). At the three signs of 46v.L10 transcribed JUP|4 (t or
+u), the printed line has ♃ (JUP, t) each time; Stützel's 4 appears only for u (Anlage 4, "hundert"). transcription_p1.txt
+46v.L10 now reads JUP at the three places, and mit, dorsten and fertig move from probable to certain. Checked at review
+on the printed page (WFr 47, 1963, p. 113, CC BY 4.0, DOI 10.53458/wfr.v47i.13761): the 20 signs agree. The printed
+rank 2 line opens with ПП (PIPI, a null) where 46v.L10 has UNK:rectangle_cloisonné; this is noted, not applied.
+Limit: that rank 2 is our P1 rests on our reading of the printed glyphs (the whole sequence matches), not on a
+statement by Stützel.
+
+Counts: certain 677 -> 680, probable 131 -> 128 (P1: 122 -> 125 certain, 38 -> 35 probable); restored 49 and unresolved 2
+unchanged. Daniel's rule (certain + probable) is unchanged at 808/859 = 0.941; certain only 0.788 -> 0.792. Not a
+measurement: the key was already known and the text already read. Not treated (no access to the private HZA copies):
+13 words with a barred or cloisonné rectangle sign, 16 with "ð=" / "∂ barré", 4 restored words with a looped Z read as
+k; the other t/u words outside Anlage 3 are not settled by the key.
 
 ## Limits
 

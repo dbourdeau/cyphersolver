@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "RES/261/58",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Madrid, BNE, RES/261/58 (BNE Digital, id 29736cc9-91f0-4f84-b38e-93bb5f93f932)",
    "date": "14 Apr 1680",
    "year": 1680,
@@ -37,22 +37,29 @@
  ],
  "system": {
   "types": [
-   "unknown"
+   "syllabic",
+   "homophonic",
+   "nomenclator"
   ],
-  "summary": "Numeric cipher of 250 groups between a clear Spanish opening and closing; 85 distinct values from 10 to 224, none in the 20s, one bigram (62 39) six times; letter, syllable or nomenclator structure not established.",
+  "summary": "Numeric cipher of 250 groups between a clear Spanish opening and closing; 85 distinct values from 10 to 224. As proposed by prinz-ai (issue #2501, 16 Dec 2026): a mixed alphabet and CV syllabary with homophones, a single horizontal stroke marking a letter or syllable, plus a separate unbarred series of word codes and an unbarred 224 treated as silent.",
   "symbol_kind": "digits",
   "distinct_symbols": 86,
-  "diacritics": "unknown",
+  "diacritics": {
+   "used": true,
+   "note": "A single horizontal stroke through a group marks a letter or syllable; an unbarred number is a separate entry (proposed, checked only for 36)."
+  },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "entries": 9,
+   "kinds": ["common words", "titles"]
   },
   "nulls": {
    "present": "unknown"
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "none",
   "doubled_letters": "unknown",
   "sibling_key": "Candidate Vienna sheets R1673, R1687 and R1688 await assignment-level testing. The 1664 Grana excerpt gives two unlikely Spanish runs; the 1668 table remains untested. Spanish general code Cg.52 fails on 160 certain groups.",
@@ -66,7 +73,8 @@
    "used": false
   },
   "inputs": [
-   "images"
+   "images",
+   "transcription"
   ],
   "attack": "ciphertext-only",
   "human_role": "Daniel Bourdeau pasted the project's task brief for catalogue no. 1599; no target-specific intervention recorded.",
@@ -79,7 +87,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-11-04",
-  "last_date": "2026-11-04"
+  "last_date": "2026-12-16"
  },
  "solution": [
   {
@@ -165,19 +173,58 @@
    ],
    "what": "PR #1870, later commits: 62 39 direction test (4 of 432 slot allocations give one direction at all six edges); dropping the single 52 at L18:4 gives the only five-group repeat (59 129 104 62 39), no other single omission, value pair, swap or one-homophone equivalence does; in Balbases letters such one-omission repeats come from plaintext groups (de, mi, mo); published null rules of DECODE 423, 425 and 443 tested, none accepted; 224 as separator or silent group, no structure; eight February-1680 and six Flanders-government Spanish phrases at the opening and at every start against 99/999 shuffles, no fit beyond chance (best 55 of 999); stroke states added for three groups of line 19; archival leads for a parallel witness (AGS Estado 3921/3937/3948-3954, Milan Belgioioso cart. 2, Lucca Buonvisi ms. 49, HHStA Spanien Varia 35-37 and DK 62/1, Seilern papers, Brussels I 677) listed, none seen. Replays reproduced at review.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "technique": [
+    "key-structure hypothesis",
+    "frequency analysis",
+    "language-model scoring"
+   ],
+   "what": "Issue #2501 (prinz-ai with GPT-6.3 Astra, on this project's transcription): a mixed alphabet and CV syllabary with homophones, 75 numbers (blocks 59-63, 89-93, 100-104 and others), plus unbarred word codes; a C++ search program and language statistics gave most of the key, and the closing 'Guarde Dios' fixed 37 = G, 126 = AR and 44. Reading continuous Spanish. Conjectural: nine unbarred word codes (seven guessed from context, 72 and 154 open), four silent 224, three cancellations (181?, 104?, 14), a proposed 43 for 13 at position 214.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "PR review (an AI agent): key.tsv and decode.py written from the issue's key table; applied to transcription.txt they reproduce all 20 interlinear rows of the issue. 236 of 250 groups carry a key value (94.4 percent); 14 unkeyed groups (224 x4; the unbarred 36 at line 2 group 4; 154, 181, 72, 202, 48, 119, 150, 139, 44). The BNE image was not opened; the five transcription doubts (181?, 75?, 45?, 104?, 120?) and position 214 are unresolved.",
+   "result": "worked"
+  },
+  {"date": "2026-12-16", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 235 tokens, 73 types, es-golden-age-nospace order 4: reading -1.91 per letter; random keys -3.288 (z 9.9); key annealed onto shuffled ciphertext best -2.097 (mean -2.127, z 8.7); annealer on the real text -2.094. Verdict: pass.", "result": "worked"},
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "In PR #2407, fauxnatty compared two full-page transcriptions of BNE RES/261/58, scan 5, from two runs of the same model. The runs agreed on 246/250 digit groups and all 250 stroke labels (237 crossed, 12 uncrossed, 1 uncertain). The project keeps 13 at 17.11 pending human review of the proposed 43 and the crossing at 20.5. See full_page.tsv and check_full_page.py.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": ["key matching"],
+   "what": "mikaelhammarlind-spec (issue #2686) checked transcription.txt against the BNE image group by group (a blind second reading of lines 2-20 agreed 246/246; same five doubts) and applied the DECODE R1688 key sheet unchanged: 62 of 250 groups, 15 of 85 values, German word codes without syntax, so not the key. His counts; R1688's transcription is behind the DECODE login and was not rechecked in review. R1687 and R1673 untested.",
+   "result": "failed"
   }
  ],
- "outcome": {
-  "method": "not solved",
-  "method_basis": "Ciphertext-only letter-level homophonic annealing could not recover a key on two controls of the same size (4-22% letters correct, search score far below the true plaintext), so its output on the real letter was not accepted; no key or decipherment was found in the literature, the repository or online.",
+ "outcome": {"validation": {"date": "2026-12-16", "model": "es-golden-age-nospace", "file": "validation.tsv", "tokens": 235, "types": 73, "tokens_per_type": 3.22, "score": -1.91, "nulls": {"random keys": {"n": 200, "mean": -3.288, "sd": 0.14, "max": -2.887, "z": 9.9, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.127, "sd": 0.025, "max": -2.097, "z": 8.7, "p": 0.1429}}, "power": -2.094, "verdict": "pass", "notes": "claimed per-occurrence score -1.91; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.094"}, 
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The submitter's form chose 'from plaintext beside the ciphertext': exact for 37 = G, 126 = AR and 44 in the clear closing; most of the key came from the syllable-block structure and Spanish statistics (the project's own annealer had failed, 4 Nov 2026). The conservative category is kept; a stricter reading would be ciphertext-only with a crib. Daniel Bourdeau decides.",
   "contribution": [
     "none"
   ],
-  "class": "not read",
-  "fraction_read": 0,
-  "verification": [
-   "matched control"
-  ],
+  "class": "read in part",
+  "key": "partial",
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "236 of 250 groups carry a key value (key.tsv applied by decode.py); the 14 unkeyed groups are 224 x4, the unbarred 36 at line 2 group 4 and 154, 181, 72, 202, 48, 119, 150, 139, 44. Several keyed values are marked open (83, 120, 128) and nine word codes are conjecture, so this measures coverage, not certainty.",
+  "key_file": "key.tsv",
+  "key_evidence": "Continuous seventeenth-century Spanish diplomatic prose across 20 lines (Venice, ambassadors, the closing); the same syllable blocks read consistently in three vowel orders; the clear closing 'Guarde Dios' fixes 37 = G, 126 = AR and supports 44 = Dios. No parallel clear text, held-out passage or period key.",
+  "provenance": "mixed",
+  "verification": ["key confirms", "matched control", "statistical test"],
   "credits": [
    {
     "who": "minimumnz",
@@ -185,8 +232,69 @@
     "note": "With OpenAI Codex: tested the 1664 Grana excerpt and the Cg.51/52 limits against the letter (negative), located candidate Vienna key sheets R1673, R1687, R1688 and archive witnesses (PR #1783)",
     "date": "2026-12-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1783"
+   },
+   {
+    "who": "prinz-ai",
+    "role": "solution",
+    "note": "Credit asked: prinz and GPT-6.3 Astra. A key and a reading of the whole letter on this project's transcription (OpenAI ChatGPT / Codex, Python, PyTorch, NumPy, a C++ search program).",
+    "date": "2026-12-16",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2501"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "verification",
+    "note": "With OpenAI Codex; compared two full-page transcriptions: 246/250 digits, flagged a possible 43 at 17.11 (PR #2407)",
+    "date": "2026-12-14"
+   },
+   {
+    "who": "hammarlind",
+    "role": "verification",
+    "note": "Checked this project's transcription group by group against the BNE image (blind second reading of lines 2-20: 246/246) and tested DECODE R1688 against the letter (negative) (issue #2686)",
+    "date": "2026-12-18",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2686"
    }
   ],
-  "notes": "Next: compare the full numerical keys in Leopold I’s fascicle (DECODE R1673, R1687, R1688) and look for a counterpart in the Spanish Council of State or the Grana correspondence. See key_search.md for files, dates and checks."
+  "texts": [
+   {
+    "doc": "RES/261/58",
+    "label": "RES/261/58 · 14 Apr 1680",
+    "state": "read in part",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2501 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "independent": true,
+     "date": "2026-12-16",
+     "note": "About 94% of the 250 groups carry a key value and read as continuous seventeenth-century Spanish diplomatic prose; nine word codes, four 224 signs and three cancellations are conjectural or inferred, and the five transcription doubts are unresolved. Reviewed against the repository transcription; BNE image not opened by the reviewer."
+    },
+    "language": "es",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "english.txt",
+    "summary": "Leopold I thanks Charles II for his letter of 8 February, asks him to have his ambassador in Venice inform the imperial ambassador there of what is negotiated about Italian affairs, so that they act in concert, and closes as 'good uncle and brother'.",
+    "cipher_words": 107,
+    "holes": 13,
+    "read_share": 0.879,
+    "note": "Submitter's count of word slots (94 of 107 without a word-code gap or disputed unit), not run through research/reading_audit/v2_score.py; to be re-measured at write-up.",
+    "floor_used": false
+   }
+  ],
+  "gaps": [
+   {
+    "item": "nine unbarred word codes (36 at line 2.4, 44, 48, 72, 119, 139, 150, 154, 202): seven guessed from context, 72 and 154 open",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "the four unbarred 224 (silent?)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "three cancellations (181?, 104?, 14), position 214 (13 or 43), open readings 83, 128, 120?, five transcription doubts",
+    "blocker": "workable",
+    "detail": "open BNE viewer page 5 and look again"
+   }
+  ],
+  "notes": "Key proposed by prinz-ai (issue #2501, 16 Dec 2026). Next: open the BNE image for the five doubts and position 214; look for a nomenclator sheet of the imperial court (DECODE R1673, R1687, R1688 are variable-length numerical keys, see key_search.md) for the nine word codes and 224."
  }
 }

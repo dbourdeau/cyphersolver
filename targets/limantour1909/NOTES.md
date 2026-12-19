@@ -66,6 +66,32 @@ Brice Dudout (issue #606) pointed to a further López Portillo telegram of the s
 - The same day the public image of the letter of 15 July was fetched by the same route (`.../DLI/39/7680/2/DLI.39.7680.2.0001.jpg`, 1934 x 2557): the 77 groups of `transcription_7680.txt` agree with it, the typed s after 77 included. The check of 6 Nov was on private screenshots because the project environment did not reach the CEHM then; the image host answers over plain http (found for duron1911).
 - Credit for the key stays with Alberto Garvía García; Brice Dudout is credited for the pointer.
 
+## A fourth sibling with a clear: DLI.39.7682.1, 17 July 1909 (issue #2515, 16 Dec 2026)
+
+Brice Dudout (issue #2515) pointed to a López Portillo telegram to Reyes with a typed clear below the cipher. Public
+CEHM image `http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/39/7682/1/DLI.39.7682.1.0001.jpg` (2051 x 2687, plain
+http, no login; not in this folder). Checked at review on the image: the pencil lines read "Suplícote
+15-47-32-16-25-1-54 res=puesta 24-31-56-14-53 doctor 58-16-7-51-2-7-8-44-40-2-7 dispuesto ir á 58-1-37-62-3
+inmediatamente. apruébaslo? Urge respuesta", signed José López Portillo y Rojas, stamped 7682; typed below:
+"Suplícote aplaces respuesta Clubs. Dr. Vázquez Gómez dispuesto ir á verte inmediatamente. Apruébaslo.- Urge
+respuesta."
+
+- With `key.tsv`: aplaces = 15 A 47 P 32 L 16 A 25 C 01 E 54 S; Clubs = 24 C 31 L 56 U 14 B 53 S; Vázquez = 58 V 16 A
+  07 Z 51 [Q] 02 E 07 Z; Gómez = 08 G 44 O 40 M 02 E 07 Z; verte = 58 V 01 E 37 R 62 T 03 E. All 21 distinct values
+  that the key has agree with the clear; none is contradicted. 07 = Z now has three occurrences in a clear.
+- 25 = C was a letter-word value (fixed by one word of the letter); a clear of the time now gives it (`telegram7682`).
+  It stands in *pronuncies* and *prudencia*.
+- 51 = Q (or QU, in Vázquez) is a new value, not in the letter; added to `key.tsv` as `telegram7682`.
+- Count unchanged: 84 of 89 (0.944); no word gained. The strict count of 29 key values is unchanged. Brice Dudout's
+  strict count of groups whose value comes from a contemporary clear or the strict key: 66 to 68 of 89 (information).
+- Still open, checked with no proof: code 77 (no occurrence in 7677, 7681, 7682, 7696, nor in the clear letters 7680.1
+  and 7688.1); the second name of the 29 July note (digits 24 46 42 1 31 on the image, 4 written like an X; no sibling
+  uses 46 or 42, so CREEL stays provisional); segment C (24) and situación (48), both digits clear on the image, the
+  one-number slip still an assumption (counted restored by his strict count: 82 of 89 without them). DLI.39.7705,
+  7706, 7717, 7720, 7728 are Porfirio Díaz's (another cipher) and were not used.
+- The reading of the image in the issue is by an AI reader, no human check; credit for the key stays with Alberto
+  Garvía García; Brice Dudout is credited for the pointer.
+
 ## Code 79 (issue #245, comments of 14 and 21 Nov 2026)
 
 Alberto Garvía García asked twice on the closed issue #245 that the code 79 be shown as a provisional "Sr. Presidente", in the reading and in the interactive decipherment, instead of "?". Check made here on 21 Nov 2026 on the public CEHM image of the telegram DLI.39.7677.1 (`http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/39/7677/1/DLI.39.7677.1.0001.jpg`, 2009 x 2636, plain http, no login; not in git), read by an AI model at full size; no human has checked it:

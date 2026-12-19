@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "obregon1916_calles (#5774) blind holdout v1 (R01, 13 tokens)",
+ "measured_at": "2026-12-17T08:28:20Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "b3ab6c9ab74efc98832bf2bb3e9d16cc65cb46dd938f63212e2af18f4d316df2",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "66f4e4e0774b69c2ab0191169ee9a6eceea104896b3901e180e2ea3677d3da71",
+  "key_v1.tsv": "1603912db4dd1e192203175c38f8f82f3c12e0bdf367319eb4879ab5e4da7798",
+  "holdout_v1.txt": "b9f5783271609aa7fcace757f10eb0799c210d0a73e43158f83afa4ffdd78a75",
+  "lexicon_es_v1.txt": "aaf2d29652295a9dbb9542f347c320a2fde595b307a865334c9c3df0ba24333f"
+ },
+ "git": {
+  "manifest_commit": "576a19a6ad3500f7ff712953da963554d36e1211",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-17T08:28:15Z"
+  },
+  "head_at_measure": "576a19a6ad3500f7ff712953da963554d36e1211"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 13,
+ "coverage": 1.0,
+ "score": 0.8462,
+ "controls": {
+  "n": 9999,
+  "seed": 12345,
+  "best": 0.9231,
+  "p95": 0.3077,
+  "mean": 0.0946,
+  "sd": 0.1563,
+  "at_or_above_real": 2
+ },
+ "p_empirical": 0.0003,
+ "z": 4.81,
+ "criterion": {
+  "threshold": 0.6,
+  "margin": 0.3,
+  "bar": 1.2231
+ },
+ "verdict": "NOT VALIDATED"
+}

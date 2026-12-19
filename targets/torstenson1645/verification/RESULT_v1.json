@@ -1,0 +1,57 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "torstenson1645 held-out closing page R0001382_00084R (Brno siege camp, 10 July 1645, 464 bare groups)",
+ "measured_at": "2026-12-14T16:03:37Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "783bf53e93282a4fba5857251cdf27eedc23537d4317cc35bb5a01c29ccb32bc",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "b3490889ee2fa6291c23a41f843db52fbd270e6a0936449bc0a47531a093a0a7",
+  "key_v1.tsv": "93cc6ace453359f3610b192a2f607bba24ef91a55a6356286dcccb92cb5755db",
+  "holdout_084R.txt": "42e4545992d7adec2d7a8d323dd39a6937985b6e32cc1f73e5468964acb0914b",
+  "../../chemnitz1631/verification/de_lexicon.txt": "f3914795a08a924f010d1cbf0f8a881998477e6d6e94fa5d689c092b37f83420",
+  "../transcription_084R.txt": "fc38228101b491a3a71f6398e1d5d2097ceeebb18d0f83eb6d612ef105dc9d4e",
+  "../transcription_084R_pass1.txt": "cb73ee1ec4a9599e7581a30ad0ff36feaac34744b408ad71fe9f34bd622af3dc",
+  "../transcription_084R_pass2.txt": "03f8478ebf4ff22485a033bd69b4f579fecc2c8268f0861c8f70923a0493d31a"
+ },
+ "git": {
+  "manifest_commit": "08ace1346268eedf26051504106ee2b4f97b26f5",
+  "manifest_commit_on_remote": [
+   "fork/torstenson1645-brno-r0001382"
+  ],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-14T16:03:11Z"
+  },
+  "head_at_measure": "08ace1346268eedf26051504106ee2b4f97b26f5"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 483,
+ "coverage": 0.9607,
+ "score": 0.8082,
+ "controls": {
+  "n": 200,
+  "seed": 1645,
+  "best": 0.1853,
+  "p95": 0.1573,
+  "mean": 0.1062,
+  "sd": 0.03,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 23.38,
+ "criterion": {
+  "threshold": 0.55,
+  "margin": 0.2,
+  "bar": 0.55
+ },
+ "verdict": "VALIDATED"
+}

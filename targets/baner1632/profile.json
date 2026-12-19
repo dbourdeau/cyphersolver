@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "baner1632",
+  "title": "Field Marshal Johan Banér (Donauwörth, 16 July 1632) to King Gustav II Adolf (Riksarkivet R0000623_00219R): uncatalogued bare German homophonic war dispatch on Friedberg, Landsberg, Füssen, Hohenems, and Ingolstadt (zero-anchor, _validate.py pass z=+7.5)",
+  "documents": [
+    {
+      "id": "baner_1632_07_16",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till konungen: Gustav II Adolf, SE/RA/1133/1133.07/~/3 (Banér), image series R0000623, images 00219R and 00220L (fol. 85)",
+      "date": "1632-07-16",
+      "year": 1632,
+      "country": "Sweden",
+      "route": "Field Marshal Johan Banér (Donauwörth) -> King Gustav II Adolf",
+      "places": {
+        "from": "Donauwörth",
+        "to": "Nuremberg"
+      },
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "pages": 1,
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare German military dispatch (zero contemporary glosses or archival decipherment)."
+      },
+      "length": {
+        "tokens": 313,
+        "distinct": 50,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF full-resolution scan R0000623_00219",
+        "image_quality": "good",
+        "notes": "Two independent blind AI vision passes (transcription_pass1.txt and transcription_pass2.txt; no human palaeographer checked the signs) plus unclipped right-margin verification (x=0.75..1.00)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Three-tier German homophonic letter cipher (21 primary codes 2-24, 13 secondary homophones 26-46, 3 tertiary vowel homophones 60=e, 70=a, 90=o) plus 12 nomenclator codes (55-152).",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "mixed",
+      "separation": "dots"
+    },
+    "distinct_symbols": 49,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 2
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names",
+        "places",
+        "common words"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial",
+    "notes": "Completely distinct from baner1627 (R0000623_00357) and baner1640."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Uncatalogued in Cyphersolver and DECODE (0 matches for R0000623_00219R or Banér 16 July 1632).",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Viktor Kvant directed the archival sweep of Riksarkivet SE/RA/1133/1133.07/~/3; AI agents performed dual blind image transcription, unclipped right-edge verification, zero-anchor key recovery, _validate.py testing, and German/English readings. No human palaeographer checked the signs.",
+    "tools": [
+      "Riksarkivet IIIF full-resolution scans (series R0000623)",
+      "docs/_validate.py with de-1640s language model",
+      "scripts/decrypt.py (standard library mechanical replay)"
+    ],
+    "models": [
+      "AI language-model agents viewing full-resolution IIIF scans"
+    ],
+    "first_date": "2026-12-14",
+    "last_date": "2026-12-14"
+  },
+  "solution": [
+    {
+      "date": "2026-12-14",
+      "kind": "access",
+      "what": "Discovered uncatalogued bare 16 July 1632 Johan Banér German cipher letter (R0000623_00219R-00220L) during local Apple Vision OCR sweep of Riksarkivet SE/RA/1133/1133.07/~/3; downloaded full-resolution IIIF scans.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "transcription",
+      "what": "Dual blind AI transcription of all 29 cipher-bearing lines on 00219R (313 cipher tokens) plus unclipped right-margin crop verification resolving all 6 right-edge tokens.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "solver",
+      "technique": [
+        "repeat/pattern analysis",
+        "language-model scoring",
+        "manual reconstruction"
+      ],
+      "what": "Recovered all 37 active letter codes (21 primary 2-24, 13 secondary 26-46, 3 tertiary vowels 60/70/90) zero-anchor; docs/_validate.py under de-1640s scores -2.153 vs 200 random keys (-5.998, z=+7.5, p=0.005) and 6 shuffled refits (-3.089, z=+7.8) -> verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "reading",
+      "what": "Decoded 290/290 (100%) legible letter tokens and 290/313 (92.65%) total tokens into continuous 1632 German, revealing Banér's Bavarian campaign report on Friedberg, Landsberg, General Kratz, Munich, Füssen (Lt.-Col. Torsi shot dead), Lt.-Col. Boullion's rout of Archduke Leopold's Life Company and 200 dragoons, capture of Count Hohenems, and enemy arrival at Ingolstadt.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 290 tokens, 37 types, de-1640s order 4: reading -2.153 per letter; random keys -5.998 (z 7.5); key annealed onto shuffled ciphertext best -2.944 (mean -3.089, z 7.8); annealer on the real text -2.74. Verdict: pass.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-14",
+      "model": "de-1640s",
+      "file": "validation.tsv",
+      "tokens": 290,
+      "types": 37,
+      "tokens_per_type": 7.84,
+      "score": -2.153,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.998,
+          "sd": 0.515,
+          "max": -4.428,
+          "z": 7.5,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -3.089,
+          "sd": 0.12,
+          "max": -2.944,
+          "z": 7.8,
+          "p": 0.1429
+        }
+      },
+      "power": -2.74,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.153; polyphony 0.0; 43 unread tokens left out; annealer on the real text from random keys reached -2.74"
+    },
+    "class": "not read",
+    "key": "partial",
+    "key_evidence": "Zero-anchor recovery of all 37 active German letter codes (290/290 legible letter tokens decoded; docs/_validate.py de-1640s reading -2.153 vs random keys z=+7.5, shuffled refit z=+7.8 -> verdict: pass); 12 nomenclator codes (20 occurrences) remain unmapped.",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered purely from the bare 313-token ciphertext with no key sheet, gloss, or sibling decipherment.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 0.638,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Cipher words read as sense: 37 of 58 (63.8%), 21 holes (20 unmapped nomenclator occurrences and one damaged word). Not the share of tokens mapped: 290 of 313 cipher tokens (92.65%) mechanically decoded by scripts/decrypt.py (100% of legible letter tokens; 20 unmapped nomenclator occurrences and 3 physically obscured/blotted positions remain).",
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "Archival discovery in R0000623_00219R, dual blind AI transcription, zero-anchor recovery of 37-code German homophonic key (_validate.py pass z=+7.5/+7.8), and German/English campaign reading.",
+        "date": "2026-12-14"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "baner_1632_07_16",
+        "label": "Field Marshal Johan Banér to King Gustav II Adolf, Donauwörth 16 July 1632 (R0000623_00219R)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation_en.md",
+        "language": "de",
+        "state": "decoded, not read",
+        "cipher_words": 58,
+        "holes": 21,
+        "read_share": 0.638,
+        "summary": "Johan Banér reports taking Friedberg and Landsberg, declining to be drawn too far from the King behind Munich by General Kratz, sending [82] (Duke Bernhard) to storm Füssen where Imperialist Lt.-Col. Torsi was killed, Lt.-Col. Boullion routing Archduke Leopold's Life Company and 200 dragoons and capturing Count Hohenems, and reports enemy arrival at Ingolstadt.",
+        "note": "290/290 (100%) legible letter tokens and 290/313 (92.65%) total tokens decoded; 20 nomenclator occurrences and 1 damaged word remain open."
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "gaps": [
+      {
+        "item": "Twelve nomenclator codes (55, 59, 64, 66, 76, 82, 91, 104, 107, 129, 143, 152; 20 occurrences)",
+        "blocker": "too-short",
+        "detail": "No other letters in R0000623 use this 1632 cipher; context identifies [82]=Duke Bernhard and [59]=Wallenstein/Maximilian."
+      },
+      {
+        "item": "Three physically obscured/blotted digits (B219_L09 ?0, L10 ?, L12 ?4)",
+        "blocker": "illegible",
+        "detail": "Covered by a brown paper fragment (L09-L10) and heavy black ink blot (L12)."
+      }
+    ]
+  }
+}

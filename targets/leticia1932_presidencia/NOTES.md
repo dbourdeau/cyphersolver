@@ -1,7 +1,7 @@
 # Telegrams between President Olaya Herrera and Gen. Rodríguez in the Presidency key of 7 June 1932
 
-Status: in progress (maintainer review, 9 Dec 2026, round 28). Six telegrams read in part (295 of 317 cipher words, 0.931 with
-probable words as holes); the decoding variant of each telegram was chosen after decoding, the faint leaves were not re-read, and
+Status: in progress (maintainer review, 9 Dec 2026, round 28). Six telegrams read in part (298 of 316 cipher words, 0.943 with
+probable words as holes, recount of 17 Dec 2026, issue #2542; 295 of 317 before); the decoding variant of each telegram was chosen after decoding, the faint leaves were not re-read, and
 15 probable words have not been retried. Split from `leticia1932` (one key, one entry).
 
 Contributed by Brice Dudout (Europe chiffrée), with Claude Opus 5.5 agents (PR #1565, 9 Dec 2026). Text only: the AGN DataViva
@@ -29,20 +29,39 @@ kept here with the Presidency key it accompanies; a telegram in it would get its
 
 ## Reading
 
-`decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md` (split from `leticia1932`). 317 words, 295 certain, 15
-probable, 7 unresolved. ff. 134r-135r and 165r pass the 95% rule on their own; f. 168r is short; ff. 15r, 133r and 33r are read
+`decryption_1932b.txt`, `reading_1932b.md`, `translation_1932b.md` (split from `leticia1932`). 316 words, 298 certain, 13
+probable, 5 unresolved (17 Dec 2026; 317, 295, 15, 7 before). ff. 134r-135r, 165r and 15r pass the 95% rule on their own; f. 168r is short; ff. 133r and 33r are read
 in part.
 
 ## Transcription doubts
 
 - f. 15r (very faint ink) - read: in part; checked: image (contributor's agents), decode; three unresolved words.
 - f. 133r - read: in part; checked: image (contributor's agents), decode; two unresolved words.
-- f. 134r line 6, a group read with 11 letters - read: as transcribed; checked: image (contributor's agents), decode; unresolved.
+- f. 134r line 6, a group read with 11 letters - read: 10 letters, the overstruck o/b as one (tlnoobzpjo); checked: image (shape sheet, Brice Dudout, 16 Dec 2026, not independent), decode (gobernador exactly); settled.
+- f. 15r line 2 group 1, 10th letter - read: c (was o); checked: image (same sheet), decode (general, one slip); settled.
+
+## Re-read of the open words and shape sheet (issue #2542, 16 Dec 2026)
+
+Brice Dudout's agents (Claude) re-read the 22 open words; a shape sheet of 7 target cells and 4 controls then went to
+Brice Dudout, who is not independent (he knows the reading). Three controls were answered correctly; the fourth (a
+character struck out with a cross) was a faulty crop: the reader said the crop shows a struck, unreadable character,
+so it is removed. Fewer than 8 target cells: recorded here and as a solution step, not as a `sign_check`.
+
+- Applied (checked here on 17 Dec 2026 by decoding with `scripts/dec_pres.py`'s tables): P15 line 2 group 1, 10th
+  letter c, not o: 'geuer al' = general (one slip); P134 line 6 group 3 read with 10 letters, not 11 (overstruck o/b
+  as one letter): tlnoobzpjo decodes exactly to 'gobernador'; P15 'pr ra' read as one word, para (c confirmed).
+  **298 of 316 cipher words certain (0.943)**, from 295/317 (0.931).
+- Not confirmed by the sheet, kept probable: cónsul (g/p overstrike), llegada (z/x/c), interinamente (t/o/b).
+- Not applied: the contributor's further level-1 words (informaciones, P134; the P33 re-segmentation 'exteriores
+  estudia'; two more not listed in the issue), which would give 301/316 (0.9525) or 302/315 (0.9587). They need
+  Bogotá's variant i = n, which was chosen after decoding; the sheet got "another form" on that cell, and the reader
+  saw an n struck and replaced by u in the margin gloss to the right. If the cell is u, the contributor's own figure
+  falls to 298-299/316. The variant cell needs a reader who has not seen the reading.
 
 ## Remaining gaps
 
-- GARV..2.2.1 f. 15r and GARV..2.3.2 f. 133r: 5 unresolved words; f. 134r line 6 - blocker: illegible; a re-read at full resolution may settle them.
-- 15 probable words - blocker: not-attempted; no re-read of the images or retry of the variants after the decode.
+- GARV..2.2.1 f. 15r and GARV..2.3.2 f. 133r: 4 unresolved words (ef, intece; tiaje, llbia), and remar on f. 134r - blocker: illegible; a re-read at full resolution may settle them.
+- 13 probable words, among them informaciones and the P33 'está estudiando' that rest on the variant i = n - blocker: workable; a reader who has not seen the reading for the variant cell and its margin gloss.
 - GARV..2.2.1 f. 4r (Florencia, 4 June 1932, before the Presidency key): another key, not identified - blocker: no-key-material.
 
 ## Escalation

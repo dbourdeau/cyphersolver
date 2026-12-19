@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "target": "cotta1453",
+ "title": "Pietro Cotta, cipher slip 'per zifra petri cotte' (Milan State Archives, Carteggio Visconteo-Sforzesco cart. 1598 no. 21, DECODE R5495; catalogue 2631, family D), read with his key of 8 March 1453 in Cremona, ms. Albertoni 97, f. 48r (DECODE R2853, R9784)",
+ "documents": [
+  {
+   "id": "r5495",
+   "read": "read in part",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 21 (DECODE R5495, image img30558)",
+   "date": "undated (key of 8 March 1453)",
+   "year": 1453,
+   "country": "Italy",
+   "route": "Pietro Cotta, ducal councillor -> unnamed 'Vostra Signoria' (probably the Duke of Milan's court); no address on the slip",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the slip; read here with the key in Cremona, ms. Albertoni 97, f. 48r (DECODE R2853/R9784).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 207,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_r5495.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "DECODE R5495 image (1766 x 930 px) for the slip; DECODE R2853 PDF page 61, right half (1754 x 1197 px for the opening), for the key",
+    "image_quality": "good",
+    "notes": "Two blind AI readers, each reading the key's signs (labels cut away) and the slip with one catalogue of shape names; differences settled on crops after the frozen test. Key labels (plaintext values) read by the building agent."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Milanese chancery homophonic cipher: an alphabet of 2-3 signs a letter (3 for vowels), 11 word signs (que, de, che, como, non, per, nui, vui, quando, quanto, la Signoria vostra), nulls ('nihil importantes': 33, 24, 2oo, 99, bus, per, non, nuy, vuy, 8, s, ff), 60 vowel-consonant syllables ab-ut, and 28 names. No word division.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 61,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "sibling_key": "Cremona, Biblioteca Statale, ms. Albertoni 97, f. 48r (DECODE R9784; whole volume R2853)",
+  "notes": "Albertoni 97 is the Milanese ducal chancery's register of cipher keys, 1444-1466, with a contemporary index of correspondents. f. 48r: '1453 die 8 ... marcii / Zifra cum spect.li petro cotta ducali consiliario'.",
+  "diacritics": {
+   "used": true
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue 2631 (sign family D of ASMi cart. 1598) and DECODE record R5495 give no decipherment and no correspondent; no join of R5495 with Albertoni 97 f. 48r found in the repository, its pull requests and issues, or DECODE (14 Dec 2026). Not checked: Lydia Cerioni, La diplomazia sforzesca (1970), and the printed Sforza correspondence series.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Project-level: Andrew Beling's DECODE reader session (images fetched by earlier agents on 11-12 Dec 2026). No target-specific intervention.",
+  "tools": [
+   "Pillow (crops)",
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "claude-opus-5.5",
+   "two blind AI readers (claude-opus-5.5)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-14",
+  "last_date": "2026-12-14"
+ },
+ "solution": [
+  {
+   "date": "2026-12-12",
+   "kind": "key from source",
+   "what": "Paired by name: the slip's clear heading 'per zifra petri cotte' and the key 'cum ... petro cotta ducali consiliario' (Albertoni 97 f. 48r, 8 March 1453), found through the volume's index.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "transcription",
+   "what": "Two blind AI readers each catalogued the key's signs from label-free crops and transcribed the slip with the same names (207 and 208 signs).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen test, DigiCert time stamp 06:24:37 GMT before decoding: character-trigram score of the decode against 1,000 shuffled keys; reader B -2.730 (1 shuffled key at or above, z 2.8), reader C -2.665 (none, z 3.1); pass mark p <= 0.05 in both arms and <= 0.01 in one.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Readers' differences settled on crops and the key; read as Italian: 57 of 62 words are the key's output, 48 of them without any value settled after the test; 4 marked emendations, 1 word unread.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 205 tokens, 72 types, it-cinquecento order 4: reading -2.225 per letter; random keys -3.58 (z 7.0); key annealed onto shuffled ciphertext best -2.246 (mean -2.305, z 2.1); annealer on the real text -2.208. Verdict: underdetermined.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "sibling key",
+   "what": "Outside (issue #2552, Jakub Frackiewicz): the five further slips of family D (R5496, R5497, R5498 upper slip, R5499, R5507) read with the same key; two encipherments of one letter (R5496, R5497) agree at 0.957 against 0.789 for shuffled keys (his figure, post hoc); key changes proposed (dotted lambda g, plain a, la Signoria Vostra, che, ef); R5495 reread with 'duxe'.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "His run.py, run in a scratch copy of his layout, decodes his sign lists with his key and reproduces his editions; the key changes and the sign lists were not compared with the DECODE images (login needed). Counts and read shares of this target left unchanged.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-14",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 205,
+   "types": 72,
+   "tokens_per_type": 2.85,
+   "score": -2.225,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.58,
+     "sd": 0.194,
+     "max": -3.14,
+     "z": 7.0,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.305,
+     "sd": 0.038,
+     "max": -2.246,
+     "z": 2.1,
+     "p": 0.1429
+    }
+   },
+   "power": -2.208,
+   "verdict": "underdetermined",
+   "notes": "claimed per-occurrence score -2.225; polyphony 0.0; 2 unread tokens left out; annealer on the real text from random keys reached -2.208"
+  },
+  "method": "read after matching with key from external sources",
+  "method_basis": "The key in Cremona, ms. Albertoni 97, f. 48r, headed for Pietro Cotta and dated 8 March 1453, was applied to the slip headed 'per zifra petri cotte'; the slip carries no decipherment.",
+  "contribution": [
+   "transcription",
+   "sender or date identified"
+  ],
+  "class": "read in part",
+  "fraction_read": 0.919,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "docs/_replay.py: 62 words of the reading; 57 the key's output, 4 with a marked emendation and 1 unread (5 holes). Strictly, without the nine words that rest on values settled after the test (Ser, che x4, bon, opera, ha, vostra), 48/62 = 0.774.",
+  "key": "partial",
+  "verification": [
+   "historical consistency"
+  ],
+  "notes": "Frozen test passed in both blind arms. Read in part: two words of L2 not understood, several values settled after the test, and the key's word-sign header B03 not read (its value 'che' comes from four contexts).",
+  "gaps": [
+   {
+    "item": "L2 'e uxe' (3^ Phi L@ 3^) not understood",
+    "blocker": "workable"
+   },
+   {
+    "item": "key header of word sign B03 not legible at DECODE resolution; value 'che' taken from four contexts",
+    "blocker": "workable"
+   },
+   {
+    "item": "values settled after the test on small marks (er/el dots, b in 'bon', f in 'farne'); a better image of Albertoni 97 f. 48r would confirm them",
+    "blocker": "workable"
+   },
+   {
+    "item": "date, recipient, Ser Leonardo and the Illustrious Lord not identified; the covering dispatch ('data ut in litteris') not found",
+    "blocker": "workable"
+   },
+   {
+    "item": "printed literature not checked: Cerioni 1970 (keys) and printed Sforza correspondence",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "key register of the Milanese ducal chancery, Cremona, Biblioteca Statale, ms. Albertoni 97, f. 48r (key with Pietro Cotta, 8 March 1453)"
+   },
+   {
+    "who": "decode",
+    "role": "key or decipherment used",
+    "note": "images of Albertoni 97 (DECODE records 2853 and 9784) and of the slip (DECODE record 5495, Milan State Archives), published by the DECODE project (Beata Megyesi and the DECODE team)"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "note": "pairing, blind transcriptions, frozen test and reading with AI agents (Claude Opus 5.5), 12-14 Dec 2026"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "date": "2026-12-16",
+    "note": "Issue #2552: outside readings of the five further slips of family D (R5496-R5499, R5507), and a proposed revision of the key (dotted lambda g, plain lambda a, la Signoria Vostra, che, ef) and of R5495 (duxe); one AI-assisted reader, DECODE images not checked here. Recorded in NOTES as a proposal: frozen files, counts and read shares unchanged",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2552",
+    "published": true
+   }
+  ],
+  "texts": [
+   {
+    "doc": "r5495",
+    "label": "Pietro Cotta, cipher slip 'per zifra petri cotte', ASMi cart. 1598 no. 21",
+    "transcription": "transcription_r5495.txt",
+    "decryption": [
+     "decryption_r5495.txt"
+    ],
+    "summary": "Pietro (Cotta) reports that Ser Leonardo asked him to obtain from 'the Illustrious Lord' that Leonardo be sent to 'Your Lordship'; he did not think it right to act on it; Leonardo now says he will come in the morning; the writer warns that nothing has been arranged from his side and believes Leonardo was sent to learn the recipient's intention. Persons other than Pietro are not identified.",
+    "language": "it",
+    "state": "read in part",
+    "cipher_words": 62,
+    "holes": 5,
+    "reading": "reading_r5495.md",
+    "translation": "translation_en.md",
+    "reading_review": {"grade": "B", "by": "PR review of #2285 (AI agent, for the maintainers); not a person", "reader_kind": "model", "independent": true, "date": "2026-12-14", "note": "replay reproduces 57/62 words (91.9%), frozen test reproduced (z 2.8 / 3.1, DigiCert 06:24:37 GMT), decrypt reads as coherent Italian with one unread word; scan signs not compared; nine words rest on post-test settlement."}
+   }
+  ]
+ }
+}

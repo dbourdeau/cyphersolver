@@ -1,0 +1,5 @@
+# Outside material: R5500 and R5553 by Jakub Frąckiewicz (issue #2583)
+
+Files in this folder are copied unchanged from https://github.com/KubaFracek/historical-cipher-decipherment-lab (Jakub Frąckiewicz, Historical Cipher Decipherment Laboratory), which is licensed under the MIT License, Copyright (c) 2026 Jakub Frąckiewicz. This notice is kept with the copies, as the licence asks. The sign lists and the key table are the contributor's own readings of DECODE images, made by one AI-assisted reader (Anthropic Claude); no blind second transcription exists. No DECODE image is in this folder. Received and added 17 Dec 2026 by an intake agent for the maintainers.
+
+Source commit 251528a74feda48cbf0b76e5b4518faf4a6f2357: experiments/exp37_sforza_verulano/ (edition.txt, key.tsv, run.py, signs_r5500.txt, signs_r5553.txt) and docs/sforza_verulano.md. `run.py` imports the decoder of his experiment exp27, which is not copied; `../decode.py` in the target folder is a self-contained decoder that gives the same rows.

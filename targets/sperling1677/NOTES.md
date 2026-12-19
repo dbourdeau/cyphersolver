@@ -11,7 +11,7 @@ Scanian War, to Charles XI with the army. Three letters with numerical cipher pa
 |---|---|---|---|
 | 5665 | Malmö, 15 Aug 1677 | 00007L (opening) - 00006R (continuation, signed close, margin postscript) | 1,030 |
 | 5666 | Malmö, 8 June 1678 | 00349R and the doublet 00351R (the same short passage twice) | 79 (both copies) |
-| 5704 | Malmö, 22 June 1678 | 00361R (doublet) | 135 |
+| 5704 | Malmö, 22 June 1678 | 00361R (doublet) and its second page 00362L | 209 (135 + 74) |
 
 This is Sperling's **System 2A** in the contributor's numbering. His later keys have their own folders: **System 2B** of July
 1678 (`targets/sperling1678`, a shifted copy of Carl Bonde's Paris table) and **System 3** of Nov 1678 - June 1679
@@ -166,10 +166,32 @@ gives), so the target is **read in part** and written up.
 - **Count.** 5665: 195 of 205 (95.1%), now over the bar; 5666 8 of 8; 5704 28 of 31 (three holes, one more than the
   short-text floor allows): 231 of 244 (94.7%). 5704 keeps the folder read in part.
 
+## Issue #2518 (17 Dec 2026): the second page of the 22 June 1678 letter, 00362L
+
+- **Find.** Brice Dudout (with AI agents) reported a five-line number passage on 00362L, the left page of the next
+  image, signed "Göran Sperling" and dated "Malmö 22 Jun 1678" at the foot. It is folio 109 after 00361R's folio 108, in
+  the same hand, so it is the second page of the letter of catalogue 5704, not a new lead (Kvant's locked plan already
+  gives 5704 as 00361-00362; his transcription stops at 00361R, and the round 37 paging at 700 px missed it).
+- **Checked here.** The passage re-read from the full-size image (5434 x 4246 px): 74 groups (5 + 19 + 19 + 17 + 14),
+  the same count as his. Key.tsv applied unchanged gives his decode letter for letter: *de til äfventyrs hafwa fådt
+  kunskap om Eders Kongl. Maj:t desein at giöra en cavalcade h·t* ⟨och hålla-⟩ *sökia at uppassa*, "that they may by
+  chance have got knowledge of Your Majesty's design to make a cavalcade hither, and seek to lie in wait". The group
+  after 63 on line 2 looks like 24 (a null) at first sight; *hafwa* needs 27, and 27 is how the same figure reads on line
+  4, so 27 is kept. The key was built from 00028R and 00354L and never saw this page, so this is a second out-of-sample
+  passage (after 00316R and 00359R, round 37); his 3-gram score against 200 permuted keys (-3.028 against best -3.422)
+  is reported, not re-run. No gloss of this passage exists.
+- **Count.** 17 cipher words, 16 sure; *h[i]t* is a hole (81 206 51: the key gives h, a null, t; the first figure of
+  206 is a plain 2, so 106 = i is not written). *desein* (one s) and *cavalcade* are exact key letters. 5704 is now 44 of
+  48 cipher words (0.917) and the folder 247 of 261 (0.946), read in part. Counted as one letter, 5704 is over 40 words,
+  so the short-text floor his issue applies to the page alone does not apply.
+- **Not done.** No second blind reading of his 17 doubtful signs (98, 125 or 128, 58, 37; none changes a word); the clear
+  words at the line break (*och hålla-* / *db*) are not read; DECODE, Cryptiana and print not searched for this page.
+
 ## Remaining gaps
 
 - Five words written with another figure, checked on the image (5665 `nåde{+l}igen` 97, `yp{+p}as` 105, `säkerhete{+n}` 51; 5704 `{+d}es` 97, `{+f}iendens` 94) and `giö{+r}a` (5704, the second 78 struck through, no r) - blocker: illegible; legible but written wrong; no second copy
 - Five words on altered or doubtful figures in 5665 (`Ho{+l}sten` 97 overwritten, `snapha{+n}arne` 88 overwritten, `{+h}wilke` 92 overwritten, `forde{+r}liga{+s}t` 100 blotted, `samman{+k}omsten` 38 or 30) - blocker: illegible; the figure under the alteration cannot be told on the scan
+- `h[i]t` (5704, 00362L L04, 81 206 51) - blocker: illegible; legible but written wrong: the writer put the null 206 where the i belongs, and there is no second copy of this page
 - Code 198 (5665, read [?Christianstad] from context) and the 14 read as [?datum] - blocker: open-codes; no gloss of either on any glossed leaf of R0003390 found in the round 37 paging (00028R, 00035R, 00059R, 00115R, 00316R, 00331R, 00336L, 00354L, 00359R, all read at full size); Christianstad is written in clear in two May 1678 letters. 195 is closed (glossed Landskrona on 00316R and 00059R, round 37).
 
 ## Escalation
@@ -200,3 +222,5 @@ gives), so the target is **read in part** and written up.
 Viktor Kvant (Precatio), with AI agents (Google Gemini, his own Python scripts): transcription of the three letters, the key
 from the volume's glossed dispatches, the decode, readings and translations. The Swedish chancery's interlinear decipherments
 of other Sperling dispatches in the volume are the plaintext the key rests on.
+Brice Dudout (with AI agents, issue #2518): found the second page of 5704 (00362L), transcribed it and decoded it with
+Kvant's key unchanged.
