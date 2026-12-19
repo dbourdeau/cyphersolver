@@ -4,6 +4,6 @@
 
 ## Deciphered Dispatch Body
 
-My replies [quotes] on scythes are below your purchases, below Berlin prices. Full stop. At the exchange rate of the eighteenth [18 November], I can buy scythes at one hundred twelve [to] one hundred fifteen Kronen apiece. Full stop. Sixteen [to] seventeen Marks. Full stop. The same applies, comparing prices in Marks, to many other goods brought in here. Full stop. There are offers for telegraph [and] telephone apparatuses, electric lightbulbs, agricultural machines, tire trucks, and also items from the demobilized Austrian depot.
+My replies [quotes] on scythes are below your purchases, below Berlin prices. Full stop. At the exchange rate of the eighteenth [18 November], I can buy scythes at one hundred twelve [to] one hundred fifteen Kronen apiece. Full stop. Sixteen [to] seventeen Marks. Full stop. The same applies, comparing prices in Marks, to many other goods brought in here. Full stop. There are offers for telegraph [and] telephone apparatuses, electric lightbulbs, agricultural machines, trucks, and also items from the demobilized Austrian depot.
 
 **Closing (clear):** Second cipher dispatch (*shifrovka vtoraya*) `02110/23913` — Broński. `AR`.
