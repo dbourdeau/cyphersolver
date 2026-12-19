@@ -9,8 +9,8 @@
 - **Equal-Budget 100-Shuffle SA Refit Control**: Real score `0.996788` nats/char vs shuffled-and-refitted `-0.391369 ± 0.022445` (max `-0.323233`, **`z = 61.85`**, `0/100` exceedances).
 
 ## Escalation
-- [x] siblings: checked sibling 1920 Kopp/Broński Berlin-Vienna radio intercepts in `targets/kopp1920*` and `targets/bronski1920*` (each telegram uses its own daily transposition key).
-- [x] clear-pages: checked original Polish/British archive scan headers, callsigns, and group counts.
+- [x] siblings: checked sibling 1920 Kopp/Broński Berlin-Vienna radio intercepts merged on `main` (`targets/kopp1920*`, `targets/bronski1920no179`) (each telegram uses its own daily transposition key).
+- [x] clear-pages: checked original Polish CAW-WBH archive scan headers, callsigns, and group counts.
 - [x] known-keys: tested known 1920 SALAMBO/NINA key lengths and column patterns; recovered this dispatch's transposition key from ciphertext-only.
 - [x] print: checked published diplomatic records and prior-art references (see `PRIOR_ART.md`).
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and 2,000-shuffle + SA refit controls (`control.py`).
