@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2909 · class A · priority 3.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2909 · class A · priority 3.0 · attempted, open</p>
   <h1>Malisudan (Khartoum) to Ferasudan (Cairo), telegram 672 with five five-letter cipher groups</h1>
   <p class="sub">A bare 25-letter passage in Sudan Government administrative traffic. The May 1913 pairs in the same file (HIL/65/157-158 = 159-160; HIL/65/148 = 153) are the nearest key material; whether that alphabet was still in use in Feb 1914 is not known.</p>
   <dl class="facts">
@@ -91,18 +91,19 @@ THE CIPHER
 
 WHAT IS KNOWN
   Status: 15 Nov 2026: cipher seen on the image (1,900-px IIIF region). All 546 frames of HIL/64 and HIL/65 looked at for a clear copy or the telegram it answers: none found. Prior art not searched. HIL/66 onwards not opened.
-  Outcome so far: not yet attempted by the project
+  Outcome so far: attempted, open: WINDSOR key recovered from ciphertext-only, five groups decoded, not read, 2 of 5 cipher words certain (18 Dec 2026, targets/sudan1914/)
   Check first: Collate from a full-resolution region; rebuild the 1913 alphabet from the two pairs and test it; identify the code words from the Sudan Government code.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sudan1914/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/sudan1914/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/sudan1914/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +143,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/sudan1914/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2909&amp;target=catalogue+2909
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,11 +160,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Five-letter groups inside a clear English telegram on an Egyptian State Telegraphs form, a clerk's copy; no decode is written on the form, and all 546 frames of HIL/64 and HIL/65 were looked at without finding a clear copy of this telegram. (Durham IIIF, manifest ark t1mh128nf091 (HIL/65), frame 310 of 312, left form, seen by the sweep agent as a full-resolution IIIF region (research/sweep_2026-11-15_wave16_durham); checked 2026-11-15 by claude session 15 Nov 2026 (Claude Fable 5.2), wave 16 vetting)</p>
 <h2>What is known</h2>
 
-
+<p><span class="ko"><i class="k">written up</i> <a href="sudan1914.html" title="Malisudan (Khartoum) to Ferasudan (Cairo), telegram 672, five five-letter cipher groups between two dictionary code words, Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310 left">sudan1914</a></span></p>
 <p><b>Status and prior art.</b> 15 Nov 2026: cipher seen on the image (1,900-px IIIF region). All 546 frames of HIL/64 and HIL/65 looked at for a clear copy or the telegram it answers: none found. Prior art not searched. HIL/66 onwards not opened.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>Outcome so far.</b> attempted, open: WINDSOR key recovered from ciphertext-only, five groups decoded, not read, 2 of 5 cipher words certain (18 Dec 2026, targets/sudan1914/)</p>
 <p><b>Check first.</b> Collate from a full-resolution region; rebuild the 1913 alphabet from the two pairs and test it; identify the code words from the Sudan Government code.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sudan1914/NOTES.md" rel="noopener">targets/sudan1914/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sudan1914" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +187,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=f188cc49"></script>
+<script src="catalogue-data.js?v=460679c1"></script>
 <script src="site.js?v=9e902955"></script>
 </body>
 </html>
