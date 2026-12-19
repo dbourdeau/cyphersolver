@@ -1,0 +1,41 @@
+{
+  "indicator": "70109",
+  "system": "SALAMBO",
+  "length": 109,
+  "width": 13,
+  "order": [
+    8,
+    4,
+    5,
+    3,
+    0,
+    7,
+    12,
+    1,
+    6,
+    10,
+    11,
+    9,
+    2
+  ],
+  "wire_block_for_each_plain_column_zero_based": [
+    4,
+    7,
+    12,
+    3,
+    1,
+    2,
+    8,
+    5,
+    0,
+    11,
+    9,
+    10,
+    6
+  ],
+  "convention": "Write plaintext across rows of width W from left to right (last row ragged). Transmit columns top to bottom in zero-based `order`.",
+  "pages": [
+    "page018_mid.txt"
+  ],
+  "alignment": {}
+}
