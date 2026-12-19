@@ -1,0 +1,113 @@
+# P.Vindob. A. P. 06736 recto (ÖNB Papyrussammlung), merged transcription, sign by sign, 19 Dec 2026
+# Image: ÖNB IIIF manifest DTL_5068667, canvas 1, 829 x 989 px (the largest size served). Not committed.
+#
+# Three readers, independent of each other:
+#   O = Claude Opus 5.5, first transliteration (frozen before any test: verification/TRANSCRIPTION.txt)
+#   F = Claude Fable 5.2, one pass via the API on 13 crops of the same image, without O's reading or B's answers
+#       (it says itself that it recognised the group احاط while listing the signs, so it is not strictly blind)
+#   B = Brice Dudout, two blind sign plates (PV1, 15 questions; PV2, 13 questions): one boxed sign per question,
+#       options shown as letter shapes with no names, plus "other / none / blot". Controls: 4 of 4 right
+#       (the same two known signs, l. 7 alif and l. 5 ṭāʾ, were put on both plates).
+#
+# Order: right to left, as written. Letters are given as the undotted skeleton; dots are mostly invisible at
+# this resolution. Confidence: high = three readers agree, or two agree and the third was not asked;
+# medium = two agree; low = one reader only, or the readers disagree. "?" = a sign is there, not read.
+# Lines 1-5 are Arabic letters, written mostly one by one; lines 6-11 are mostly charaktêres (magic signs).
+# The small drawings between the lines are not coded.
+#
+# n  | O            | F                               | B (plate)                 | merged      | conf
+
+== Line 1 (main group; F also sees a pale group further right: a chevron and a long horizontal stroke, unread)
+1  | B            | small star-shaped blot          | -                         | ?           | low
+2  | L/D          | lām or rāʾ                      | ر (PV2-04)                | ر           | medium
+3  | D/R          | rāʾ, bāʾ or nūn                 | ر (PV1-07, PV2-11)        | ر           | medium
+4  | H            | dāl, or right half of hāʾ       | ه (PV1-08)                | ه           | medium
+5  | M/H          | very pale circle, mīm or hāʾ    | no sign (PV2-02)          | (no sign)   | medium
+6  | W/F          | loop with tail, dot top left    | و shape (PV1-06) + one clear dot (PV1-02) | و/ف (dotted) | medium
+7  | A            | alif                            | -                         | ا           | high
+8  | J            | ḥāʾ/jīm, or ʿayn                | -                         | ح           | medium
+9  | A            | alif                            | -                         | ا           | high
+10 | T            | ṭāʾ, or lām-alif                | -                         | ط           | medium
+# O's tokens 4-5 may be shifted by one against F's 4-5; B's answers settle the shapes by position on the image.
+# Reading of 6-10: [و|ف]أحاط, probable. "ربهم" (Q 72:28) would need ب at 3 and م at 5: B reads ر and no sign.
+
+== Line 2 (unresolved)
+1  | L            | lām                             | -                         | ل           | medium
+2  | J/Y          | small hook with a "×" below     | ي (PV1-12)                | ي           | high
+3  | D/R          | dāl, or kāf                     | -                         | د/ر         | low
+4  | R            | dāl or rāʾ                      | -                         | ر/د         | low
+5  | S            | long flat stroke (sīn?)         | -                         | س?          | low
+6  | R            | small rāʾ or dāl                | -                         | ر/د         | low
+7  | ?            | thick horizontal stroke         | -                         | ?           | low
+8  | R/D          | rāʾ or yāʾ curve                | -                         | ر?          | low
+9  | R            | -                               | -                         | ?           | low
+10 | D/R          | tall lām (or nūn)               | -                         | ل/د?        | low
+# O counts 10 signs and F 9 after a gap; the last three are not aligned with confidence.
+
+== Line 3 (short, set lower)
+1  | W/F          | wāw, or ʿayn                    | و (PV2-06)                | و           | high
+2  | R/D          | dāl or rāʾ                      | -                         | د/ر         | medium
+3  | R/D          | dāl or rāʾ                      | -                         | د/ر         | medium
+4  | R/D          | -                               | -                         | د/ر?        | low
+5  | A/R          | slanting alif, or rāʾ           | -                         | ا/ر         | medium
+# F read 4 signs as عددا (end of Q 72:28); B's و at 1 rules that out.
+
+== Line 4
+1  | W            | fāʾ/qāf or wāw (loop with tail) | -                         | و/ف         | medium
+2  | ?            | dāl                             | -                         | د?          | low
+3  | H/E          | rāʾ, or yāʾ/tooth               | -                         | ?           | low
+4  | R            | rāʾ                             | -                         | ر           | medium
+5  | R / W/F      | wāw (looped head)               | -                         | و           | medium
+6  | -            | short stroke or dot             | -                         | ?           | low
+7  | B            | nūn, or bāʾ                     | bowl ب/ت/ن (PV1-03)       | ن/ب         | high
+8  | A            | alif (or lām)                   | alif, cut from the papyrus (PV2-08) | ا  | high
+9  | A            | lām (or alif)                   | lām, cut from the papyrus (PV2-09)  | ل  | high
+10 | A            | lām                             | lām, cut from the papyrus (PV2-07)  | ل  | high
+11 | H/F          | circle, hāʾ                     | -                         | ه           | medium
+12 | F/M          | full head, dot above, qāf/fāʾ or mīm | -                    | ق/ف/م       | medium
+13 | W            | dāl or rāʾ                      | -                         | ?           | low
+14 | ?            | small cross or pale stroke      | a letter, not a defect (PV2-13) | ?     | low
+# O read 8-10 as three alifs; F and B read alif, lām, lām. 7-11: ن ا ل ل ه, i.e. (أ)ن الله, probable.
+# F reads 1-13 as قدير وأن الله قد (Q 65:12); only the الله part is supported by a second reader.
+
+== Line 5
+1  | A            | alif                            | -                         | ا           | high
+2  | J            | ḥāʾ/jīm, or ʿayn                | -                         | ح           | high
+3  | A            | alif                            | -                         | ا           | high
+4  | T            | ṭāʾ (or lām-alif)               | ط (control, PV1-13, PV2-05) | ط         | high
+5  | -            | very pale circle: letter or defect | a letter, pale ink (PV2-10) | ?       | low
+6  | W/M/R        | bāʾ/nūn, or dāl                 | ر (PV1-09, PV2-03)        | ر           | medium
+7  | D/R          | dāl, or kāf without its bar     | ر (PV1-01), د (PV2-12)    | ر/د         | medium
+8  | L/R          | lām                             | ل (PV1-14)                | ل           | high
+9  | S            | sīn/shīn with a tooth           | -                         | س           | medium
+10 | H/F/W        | yāʾ, or ʿayn (confused)         | -                         | ?           | low
+11 | A            | barred lām, or lām-mīm          | -                         | ?           | low
+12 | J/E          | hook with a ring: mīm + alif, or wāw | -                    | ?           | low
+# 1-4: أحاط, probable (three readers). F reads 6-12 as بكل شيء [علما] (Q 65:12); B's ر, ر/د at 6-7
+# and the extra sign at 5 do not support it.
+
+== Line 6 (mixed)
+1  | C/T          | full head with long tail: mīm or ṣād, or a magic sign | neither ص nor ه (PV1-11) | ? | low
+2  | X:cross4     | cross shaped like a "4"         | not a letter, "a strange 4" (PV1-05) | X:cross4 | high
+3  | L/B          | wide bowl joined to a stroke    | -                         | ?           | low
+4  | H/T          | closed triangle: hāʾ, or Δ      | -                         | ه/Δ         | low
+5  | A            | alif                            | -                         | ا           | medium
+6  | D/R          | small dāl or rāʾ                | -                         | د/ر         | low
+7-12 | ? H/F A ? H ? | two very pale signs with stems, then an oblique dash | - | ?     | low
+
+== Line 7 (Greek- or Coptic-looking signs, then a joined Arabic word)
+1  | A            | "I": alif or iota               | alif (control, PV1-04, PV2-01) | ا/I    | high
+2  | R            | "Γ" or rāʾ                      | -                         | ?           | low
+3  | L/B          | zigzag "N"                      | -                         | N?          | medium
+4  | X:U X:U      | double stem joined below, "U"   | -                         | U           | medium
+5  | X:Y          | "Y" with a tail                 | not a letter, "Y" (PV1-15) | Y          | high
+6  | X:o          | closed lozenge "O"              | ه shape (PV1-10)          | O/ه         | low
+7  | X:Lambda     | large looped sign with crossed diagonal (Coptic ϩ/ϣ, ξ, or charaktêr) | - | ? | low
+8  | W/F          | "P" with a ring head            | -                         | Ρ?          | low
+9  | ? S L L      | joined Arabic group: hook, teeth, lām, final bowl | -       | ?           | low
+
+== Lines 8-11 (charaktêres; O and F agree on the kinds of sign, not on every count)
+L8  | C/T X:A H K/S A ? H X:x ? J | flattened triangle with a star; "9"/ρ head; double-ring sign; "S"/"5" zigzag; stem with foot; looped cross; "X"; bars with a tail | - | ring-letters, looped crosses, X | low
+L9  | X:Delta J ? ? ?              | "D"-loop (Δ or hāʾ); zigzag with tail; long stroke; cross with an oblique; "ε"; cross with long bar; double ring with a bar (runs into l. 10) | - | Δ, ring-letter, crosses | low
+L10 | X:Xi X:cross4 ? ? J          | "Ξ"; slanting cross with a tail; dash with hook; small Δ; lunate "ε" | - | Ξ, cross, Δ, ε | low
+L11 | X:cross J ? ?                | stem with a dot; bar with a tick; "c" with a stroke; cross with a ring; traces (torn) | - | crosses, ring | low

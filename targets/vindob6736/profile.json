@@ -1,0 +1,210 @@
+{
+ "schema_version": 1,
+ "target": "vindob6736",
+ "title": "P.Vindob. A. P. 06736 (ÖNB Papyrussammlung): an Arabic amulet with Qur'anic words and magic signs, not a cipher (lead 11300)",
+ "documents": [
+  {
+   "id": "AP6736",
+   "shelfmark": "Vienna, Österreichische Nationalbibliothek, Papyrussammlung, P.Vindob. A. P. 06736, recto (ÖNB IIIF manifest DTL_5068667)",
+   "date": "2nd-3rd century AH / 8th-9th century CE (catalogue)",
+   "year": 850,
+   "country": "Egypt",
+   "route": "unknown (an amulet, not a letter)",
+   "language": "Arabic",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Not a cipher: lines 1-5 are plain Arabic letters written one by one (God's name and the Qur'anic verb aḥāṭa twice are probable); lines 6-11 are charaktêres and Greek- or Coptic-looking signs."
+   },
+   "length": {
+    "tokens": 99,
+    "unit": "symbols",
+    "measured": true,
+    "file": "verification/TRANSCRIPTION.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "ÖNB IIIF canvas 1 at the largest size served (829 x 989 px): Claude Opus 5.5 transliteration (frozen), one Claude Fable 5.2 pass via the API on 13 crops, and Brice Dudout's two blind sign plates (PV1, PV2; controls 4/4)",
+    "image_quality": "poor",
+    "notes": "Undotted single letters at 829 px: dots are mostly invisible. Merged sign-by-sign values with each reader's reading and a confidence in transcription.txt; doubts in NOTES.md."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "not a cipher"
+  ],
+  "summary": "No cipher: an Arabic amulet. Unjoined Arabic letters with Qur'anic or pious words (الله, أحاط twice), then charaktêres (a '4'-shaped cross, ring-letters, looped crosses, Ξ, Δ) and a Greek- or Coptic-looking run in line 7.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "The letters are written one by one, as in many Arabic amulets; this is what made the lead look like a possible substitution. The legible words read as plain Arabic."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "ÖNB record: 'Magischer Text (?), unpubliziert' (Mellon project, 2014). Not in the Handlist of Published Arabic Papyri from the Vienna Collection v07 (2014). P.Bad. V (1934) is about Heidelberg papyri. Web and Brill 2022 (amulets of the MENA): nothing found. Publications after 2014 not checked one by one.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "none",
+  "human_role": "Brice Dudout had the lead worked, answered two blind sign plates (28 questions, 4 controls right) and decided to publish the result as it stands. The transcription, the protocol, the tests and the plates were made by Claude agents.",
+  "models": [
+   "claude-opus-5-5",
+   "claude-fable-5-2"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19",
+  "tools": [
+   "ÖNB IIIF images",
+   "Python (numpy)",
+   "alquran.cloud Qur'an text (quran-simple-clean)",
+   "HTML sign plates"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "access",
+   "what": "Opened the ÖNB IIIF manifest DTL_5068667: recto at 829 x 989 px (largest size served), verso blank.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "ÖNB record (unpublished), Handlist of Published Arabic Papyri v07, P.Bad. V (Bilabel-Grohmann 1934), web and Brill 2022 searches, DECODE, this repository: no edition found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Claude Opus 5.5 transliterated lines 1-11 into undotted letter classes and sign labels (99 signs); frozen by SHA-256 with the protocol before any test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Test (a), pre-registered: each of lines 1-5 slid without gaps over the whole Qur'an against 200 permutations of the line's signs. 0 of 5 lines pass; line 1's best place is Q 72:28 (ربهم وأحاط) at 0.800, tied with the best control.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Blind sign plate PV1 (Brice Dudout, 15 questions, 2 controls right): line 1 has ر ه and no م, the loop carries a dot; line 5 has ر ر ل after أحاط; the '4' cross and the 'Y' of lines 6-7 are not letters. Q 72:28 letter by letter abandoned.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Independent pass by Claude Fable 5.2 through the API (13 crops, without the other readings): sign list for lines 1-11, proposal Q 65:12 for lines 4-5 and Q 72:28 for lines 1 and 3; it says it recognised احاط while listing the signs.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Addendum 1, pre-registered and hashed before running: Fable's 26 signs of lines 4-5, same method. The search finds Q 65:12 on its own as the best place, but at 0.538 against a best control of 0.577: fail.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Blind sign plate PV2 (Brice Dudout, 13 questions, 2 controls right): الله confirmed in line 4 (alif, lām, lām); in line 1 no م and ر where ربهم needs ب; in line 5 ر then د where بكل needs ب ك; line 3 begins with و (not عددا); two doubtful spots are letters. Neither verse is followed word for word.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Qualitative comparison of lines 6-11 with magic alphabets (charaktêres; no canonical seven signs of Solomon), check for a substitution (none: the legible part is plain Arabic), and Greek or Coptic in line 7 (possible, not read).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not a cipher",
+  "key": "not applicable",
+  "method": "not applicable",
+  "method_basis": "The legible words of lines 1-5 are plain Arabic (الله, أحاط twice, أن), agreed by three independent readers, and lines 6-11 are charaktêres: the layout of an Arabic amulet. No word-for-word Qur'an verse could be confirmed.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "independent verification"
+  ],
+  "provenance": "contributed",
+  "fraction_read": 0.2,
+  "fraction_read_method": "estimated",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading.md: about 4 probable words (none sure) out of about 20 groups in lines 1-5; lines 6-11 are signs, not words.",
+  "gaps": [
+   {
+    "item": "Line 2 and the rest of lines 1-5 outside the four probable words",
+    "blocker": "illegible",
+    "detail": "Undotted single letters at 829 px; the readers' sign counts differ in line 2. A higher-resolution image from the ÖNB is the next step."
+   },
+   {
+    "item": "Lines 6-11 (charaktêres, Greek- or Coptic-looking run in line 7)",
+    "blocker": "no-key-material",
+    "detail": "Magic signs, not text; the run in line 7 might be readable on a better image."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-19",
+    "note": "Brice Dudout (L'Europe chiffrée), with Claude Opus 5.5 agents and one Claude Fable 5.2 pass via the API: transcription, pre-registered Qur'an tests, identification as an amulet (not a cipher).",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2803"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "date": "2026-12-19",
+    "note": "Two blind sign plates (PV1, PV2; 28 questions, 4 of 4 controls right) that confirmed الله and أحاط and ruled out Q 72:28 and Q 65:12 word for word."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "AP6736",
+    "label": "A. P. 06736 recto, lines 1-11",
+    "transcription": "transcription.txt",
+    "reading": "reading.md",
+    "state": "not prose",
+    "language": "ar",
+    "summary": "An amulet from Egypt (8th-9th century): God's name and the Qur'anic verb aḥāṭa ('He encompassed [all things]') twice, probably from Q 65:12 or a talismanic phrase built on it, then magic signs.",
+    "note": "An amulet: isolated Arabic words among unread letters, and charaktêres. No sentence to read; about 4 probable words, none sure."
+   }
+  ],
+  "notes": "Lead 11300 (research/leads.json), attempt notes in issue #2803. Suggested closure: not a cipher (magic / amulet). Images not committed (ÖNB)."
+ }
+}
