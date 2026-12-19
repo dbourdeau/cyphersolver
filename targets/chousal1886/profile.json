@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "target": "chousal1886",
+  "title": "Rafael Chousal repeating Porfirio Díaz's coded telegram on the Lampazos disturbance to Bernardo Reyes, 24 March 1886 (CEHM-Carso DLI.4.629.1; Catalogue 10777)",
+  "documents": [
+    {
+      "id": "10777",
+      "read": "read",
+      "date": "1886-03-24",
+      "year": 1886,
+      "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), Carpeta 4, Legajo 629, Documento 1",
+      "country": "Mexico",
+      "route": "Rafael Chousal / Porfirio Díaz (Mexico City) → Bernardo Reyes (Monterrey)",
+      "places": {
+        "from": "Mexico City",
+        "to": "Monterrey"
+      },
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary decipherment in Bernardo Reyes's headquarters hand survives on the reverse of the collated 22 March reception sheet (CEHM-Carso DLI.4.627.1.0002.jpg)."
+      },
+      "length": {
+        "tokens": 15,
+        "distinct": 15,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/4/629/1/DLI.4.629.1.0001.jpg",
+        "image_quality": "good",
+        "notes": "Transcribed in full from DLI.4.629.1.0001.jpg and collated digit-by-digit against DLI.4.627.1.0001.jpg and 0002.jpg."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code",
+      "syllabic"
+    ],
+    "summary": "1886 edition of Rafael Chousal's Clave del Sr. Presidente (150-445 two-letter syllabary, 448-6299 closed-gap alphabetical Spanish dictionary, and cs=centavos verbal inflection codes).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 15,
+    "key_order": "alphabetical",
+    "word_division": "kept",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "used": true,
+      "where": "Contemporary archival decipherment on CEHM-Carso DLI.4.627.1.0002.jpg (reverse of the 22 March 1886 garbled copy) and targets/diaz1886/KEY_FROZEN.tsv."
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel audit of Catalogue 10777; AI agent transcribed DLI.4.629.1, collated it with DLI.4.627.1 pp. 1-2 and targets/diaz1886/KEY_FROZEN.tsv, explained the San Luis Potosí trunk-relay shift (2003. 4045. -> 200. 3404.), and verified 100% reproduction with strict prior-art attribution.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/chousal1886/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed DLI.4.629.1.0001.jpg (15 cipher tokens) and collated it against DLI.4.627.1.0001.jpg/0002.jpg.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "key from source",
+      "technique": [
+        "key matching"
+      ],
+      "what": "Verified all 15 tokens against the contemporary decipherment on DLI.4.627.1.0002.jpg and targets/diaz1886/KEY_FROZEN.tsv, identifying the exact Morse word-divider slip at San Luis Potosí (2003. 4045. -> 200. 3404.) that prompted Reyes's 23 March rectification request.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified 100.0% exact replay (docs/_replay.py --check, 10/10 words, 15/15 units) and strict alphabetical monotonicity of all 9 four-digit vocabulary codes (LIS = 9/9, z = 5.71, 0/10,000).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "partial",
+    "first_break": false,
+    "method": "read from existing decipherment",
+    "method_basis": "Collated Chousal's 24 March 1886 repeat (DLI.4.629.1) directly with Reyes's headquarters decipherment on the reverse of the 22 March reception sheet (DLI.4.627.1.0002.jpg) and the 1886 Clave del Sr. Presidente (targets/diaz1886/KEY_FROZEN.tsv).",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): collation of DLI.4.629.1 against contemporary decipherment DLI.4.627.1 and mechanical replay."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Contemporary headquarters decipherment on CEHM-Carso DLI.4.627.1.0002.jpg (22-23 March 1886)",
+        "date": "1886-03",
+        "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/4/627/1/DLI.4.627.1.0002.jpg"
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "catalogue correction"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "All 10 cipher words (15 tokens, including 3cs verbal inflection and 5-syllable Lampazos) reproduce 100.0% identically with 0 holes.",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Alphabetical monotonicity LIS test across all 9 four-digit vocabulary groups",
+      "file": "decryption.txt",
+      "tokens": 9,
+      "types": 9,
+      "tokens_per_type": 1.0,
+      "score": 9.0,
+      "nulls": {
+        "random_key": {
+          "n": 10000,
+          "mean": 4.28,
+          "sd": 0.83,
+          "max": 8.0,
+          "z": 5.71,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "11 of 15 tokens are also independently attested on external 1886 CEHM dispatches when DLI.4.627.1 is excluded."
+    },
+    "provenance": "mixed",
+    "texts": [
+      {
+        "doc": "10777",
+        "label": "Catalogue 10777 · 1886-03-24 · Rafael Chousal / Porfirio Díaz → Bernardo Reyes",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "es",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Private secretary Rafael Chousal repeats President Porfirio Díaz's coded telegram of 22 March 1886 as transmitted to the San Luis Potosí relay—restoring '2003. 4045.' ('diariamente noticia') garbled as '200. 3404.' on DLI.4.627.1—ordering General Bernardo Reyes to send daily reports on the character of the disturbance at Lampazos.",
+        "cipher_words": 10,
+        "holes": 0,
+        "read_share": 1.0
+      }
+    ]
+  }
+}
