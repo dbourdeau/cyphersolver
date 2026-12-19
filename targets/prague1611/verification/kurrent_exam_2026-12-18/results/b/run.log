@@ -1,0 +1,128 @@
+trainable M 130.8 train 29 test 11
+{'epoch': 1, 'train_loss': 3.5563, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 2, 'train_loss': 2.6007, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 3, 'train_loss': 1.728, 'min': 0.2, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 4, 'train_loss': 1.0807, 'min': 0.2, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73, 'heldout_cer_diagnostic': 0.2473}
+{'epoch': 5, 'train_loss': 0.6484, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 6, 'train_loss': 0.5157, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 7, 'train_loss': 0.3229, 'min': 0.4, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 8, 'train_loss': 0.3054, 'min': 0.4, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73, 'heldout_cer_diagnostic': 0.1804}
+{'epoch': 9, 'train_loss': 0.1679, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 10, 'train_loss': 0.1685, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 11, 'train_loss': 0.1623, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 12, 'train_loss': 0.1419, 'min': 0.6, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.74}
+done {'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.32, 'maxrss_GB': 0.74}
+       42.63 real        22.14 user         3.11 sys
+           736690176  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               73679  page reclaims
+                 215  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   7  voluntary context switches
+              191888  involuntary context switches
+        345485107290  instructions retired
+        107554276104  cycles elapsed
+          4953130448  peak memory footprint
+trainable M 130.8 train 30 test 10
+{'epoch': 1, 'train_loss': 4.1812, 'min': 0.0, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.71}
+{'epoch': 2, 'train_loss': 2.9345, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.71}
+{'epoch': 3, 'train_loss': 1.7496, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.71}
+{'epoch': 4, 'train_loss': 1.2003, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.71, 'heldout_cer_diagnostic': 0.1734}
+{'epoch': 5, 'train_loss': 0.7053, 'min': 0.2, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 6, 'train_loss': 0.6039, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 7, 'train_loss': 0.4148, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 8, 'train_loss': 0.2463, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72, 'heldout_cer_diagnostic': 0.165}
+{'epoch': 9, 'train_loss': 0.191, 'min': 0.4, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 10, 'train_loss': 0.2122, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 11, 'train_loss': 0.1531, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+{'epoch': 12, 'train_loss': 0.1153, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.29, 'maxrss_GB': 0.72}
+done {'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.72}
+       38.76 real        21.79 user         3.04 sys
+           723337216  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               69539  page reclaims
+                  90  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   3  voluntary context switches
+              187135  involuntary context switches
+        340347349987  instructions retired
+        105549048284  cycles elapsed
+          4923557256  peak memory footprint
+trainable M 130.8 train 31 test 10
+{'epoch': 1, 'train_loss': 3.8274, 'min': 0.0, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.72}
+{'epoch': 2, 'train_loss': 2.8437, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.72}
+{'epoch': 3, 'train_loss': 1.5609, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.72}
+{'epoch': 4, 'train_loss': 0.971, 'min': 0.1, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.72, 'heldout_cer_diagnostic': 0.1723}
+{'epoch': 5, 'train_loss': 0.6215, 'min': 0.2, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 6, 'train_loss': 0.4205, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 7, 'train_loss': 0.2774, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 8, 'train_loss': 0.2009, 'min': 0.3, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73, 'heldout_cer_diagnostic': 0.1746}
+{'epoch': 9, 'train_loss': 0.1558, 'min': 0.4, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 10, 'train_loss': 0.1052, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 11, 'train_loss': 0.106, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+{'epoch': 12, 'train_loss': 0.0753, 'min': 0.5, 'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.28, 'maxrss_GB': 0.73}
+done {'mps_alloc_GB': 2.4, 'mps_driver_GB': 4.3, 'maxrss_GB': 0.73}
+       39.74 real        22.45 user         3.11 sys
+           729464832  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               69277  page reclaims
+                  79  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+              194858  involuntary context switches
+        351661957489  instructions retired
+        108739526241  cycles elapsed
+          4920739304  peak memory footprint
+trainable M 130.8 train 30 test 10
+{'epoch': 1, 'train_loss': 3.444, 'min': 0.0, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.72}
+{'epoch': 2, 'train_loss': 2.2022, 'min': 0.1, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.72}
+{'epoch': 3, 'train_loss': 1.5018, 'min': 0.1, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.72}
+{'epoch': 4, 'train_loss': 0.8442, 'min': 0.1, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.72, 'heldout_cer_diagnostic': 0.3869}
+{'epoch': 5, 'train_loss': 0.5443, 'min': 0.2, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 6, 'train_loss': 0.4115, 'min': 0.3, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 7, 'train_loss': 0.2542, 'min': 0.3, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 8, 'train_loss': 0.1786, 'min': 0.3, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73, 'heldout_cer_diagnostic': 0.3363}
+{'epoch': 9, 'train_loss': 0.167, 'min': 0.4, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 10, 'train_loss': 0.1551, 'min': 0.5, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 11, 'train_loss': 0.1339, 'min': 0.5, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+{'epoch': 12, 'train_loss': 0.1335, 'min': 0.5, 'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.31, 'maxrss_GB': 0.73}
+done {'mps_alloc_GB': 2.41, 'mps_driver_GB': 4.32, 'maxrss_GB': 0.73}
+       39.10 real        22.28 user         3.11 sys
+           730529792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               69314  page reclaims
+                  79  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              192305  involuntary context switches
+        346335935752  instructions retired
+        107867935199  cycles elapsed
+          4947101112  peak memory footprint

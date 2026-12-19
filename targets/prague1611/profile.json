@@ -151,14 +151,17 @@
    "PIL crops",
    "frozen table and scoring scripts",
    "FreeTSA and DigiCert RFC 3161 stamps",
-   "Internet Archive full text"
+   "Internet Archive full text",
+   "frozen reader exam on the same hand (verification/kurrent_exam_2026-12-18: line cutter, beam-search reader, per-fold fine-tuning, scorer)",
+   "sign-by-sign check of letter 3's holes (scripts/open_places.py)"
   ],
   "models": [
-   "claude-opus-5-5"
+   "claude-opus-5-5",
+   "dh-unibe/trocr-kurrent-XVI-XVII (open handwriting model, revision c599751f; examined on letters 1-2 as downloaded and fine-tuned, failed, not used for the reading)"
   ],
-  "sessions": 3,
+  "sessions": 6,
   "first_date": "2026-11-28",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-18"
  },
  "solution": [
   {
@@ -269,6 +272,31 @@
     "contextual inference"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Fourth blind reading of letter 3's 17 holes by an AI reader (Claude Opus 5.5) given enlarged crops under neutral labels, the 33 lines of the same decipherer's hand in letters 1-2 with their secure text as a comparison alphabet, and no decode or expected word; agreement rules written and hashed before the reading (order on local file times only). Five decipherment words read as the reading has them (in, ins, es, disen, künftigen; ins and künftigen from the letter forms helped by context); ten read otherwise or unread; the cipher signs of the 17 words, read blind and put through the frozen table, close none. Letter 3 87 to 92 of 104; overall 348 of 360. The archive serves no image larger than 3723 x 4965 pixels. Chroust vol. 9 nos. 251 and 268 rechecked: Mollart probable for code 15, not shown.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "other"
+   ],
+   "what": "Reader exam on 41 lines of the same decipherer's German in letters 1-2, whose text is known from the key and Hurter's print (286 scored words, 213 of 2-6 letters; four folds; plan, ground truth and scorer hashed before any reader ran; pass mark words 0.90, short words 0.90, character error 0.08). Open handwriting model dh-unibe/trocr-kurrent-XVI-XVII as downloaded: character error 0.214, words 0.524, short words 0.615; fine-tuned per fold: 0.189, 0.566, 0.648; blind AI readers (Claude Opus 5.5) given the other folds' lines and text: 0.208, 0.545, 0.577. All fail, so letter 3 was not read by any of them and stays 92 of 104. Accuracy shows no clear dependence on letter height or ink contrast; fine-tuning on 29-31 lines overfits; errors fall on short words and on e/n/u/r and the ver-/be- loops (verification/kurrent_exam_2026-12-18, summarise.py).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "The exam's line-by-line check of letters 1-2 on the image: letter 1's decipherment transcription corrected at three words ('zu' and 'et' struck on the page; 'genelar', not 'general'); two places left doubtful ('Es' in line 5; the decipherer's word for code 6 in letter 2's margin). Counts unchanged (the reading follows the cipher). Letter 3's twelve holes checked sign by sign against the frozen table: two (kein, darbey) turn on one doubtful cipher sign, eight are the encipherer's slips that only the decipherer's German settles (scripts/open_places.py).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -310,7 +338,7 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.9528,
+  "fraction_read": 0.9667,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading/letter1_words.tsv, letter2_words.tsv, letter3_words.tsv (cipher words; read = given by the key, or by the decipherment beside it where that word is legible to a reader who had not seen the decode; scripts/words.py)",
   "verification": [
@@ -324,7 +352,7 @@
    "total": 8,
    "tokens_open": 1
   },
-  "notes": "Three counts per letter. By the key alone (frozen table; doubtful, corrected and later code words as holes): letter 1 0.706 (training), letter 2 0.766, letter 3 0.635 (66 of 104). fraction_read counts cipher words given by the key or by the decipherment of the time beside them (README Conventions, 19 Nov 2026): letters 1 and 2 102/102 and 154/154; letter 3 87/104, because 15 of its words are given neither by the key nor by a decipherment word that a blind reader could read (the cold check of 10 Dec 2026 compared three blind readings of the German; reading/letter3_words_judged.tsv, status gloss_probable). Counting those 15 as the post-decode reading gives them, letter 3 would be 102/104. The archive dates the file 1608 (ca.); Hurter dates letters 1-2 to 1611 from their content; letter 3's date is inferred from its content. validation.tsv carries only the signs of words the key itself gives (1,063 signs), so docs/_reading_verdict.py measures about 0.63 there: the key-alone share, by signs.",
+  "notes": "Three counts per letter. By the key alone (frozen table; doubtful, corrected and later code words as holes): letter 1 0.706 (training), letter 2 0.766, letter 3 0.635 (66 of 104). fraction_read counts cipher words given by the key or by the decipherment of the time beside them (README Conventions, 19 Nov 2026): letters 1 and 2 102/102 and 154/154; letter 3 92/104, because 10 of its words are given neither by the key nor by a decipherment word that a blind reader could read (the cold check of 10 Dec 2026 compared three blind readings of the German; a fourth, of 18 Dec 2026, with the same hand's letter forms from letters 1-2 as a comparison alphabet, settled five of the fifteen it left; reading/letter3_words_judged.tsv, status gloss_probable). Counting those 10 as the post-decode reading gives them, letter 3 would be 102/104. The archive dates the file 1608 (ca.); Hurter dates letters 1-2 to 1611 from their content; letter 3's date is inferred from its content. No machine or AI reader passed an exam on this clerk's hand (18 Dec 2026, verification/kurrent_exam_2026-12-18), so the ten stay holes until a person who reads Kurrent reads them blind. validation.tsv carries only the signs of words the key itself gives (1,063 signs), so docs/_reading_verdict.py measures about 0.63 there: the key-alone share, by signs.",
   "credits": [
    {
     "who": "contemporary",
@@ -352,15 +380,15 @@
   ],
   "gaps": [
    {
-    "item": "letter 3, the word after 'etliche' (cipher txl)",
+    "item": "letter 3, the word after 'etliche' (cipher txl; the decipherer's word doubtful, Herrn? or a word beginning with Z; one blind reading of the signs gives t-k-l, 'ser' = sehr, against three readings of t-x-l); needs the original or a larger scan than the archive serves (3723 x 4965 pixels) to settle the middle sign, and a Kurrent reader for the decipherer's word",
     "blocker": "illegible"
    },
    {
-    "item": "letter 3, code 15 (a person the decipherer writes Malart or Malors; probably Ernst von Mollart, from two printed reports of June-July 1611, Chroust, Briefe und Akten vol. 9, nos. 251 and 268)",
+    "item": "letter 3, code 15 (a person the decipherer writes Malart, Malort, Malors or Malers; probably Ernst von Mollart, from two printed reports of June-July 1611, Chroust, Briefe und Akten vol. 9, nos. 251 and 268; no source ties the code to a name); needs a source that ties code 15 to a name, or the name word read blind by a person",
     "blocker": "open-codes"
    },
    {
-    "item": "letter 3: 15 words where the decipherment of the time was read only with the decode in view and three blind readings of the German read otherwise (Von, gemütlicher, versöhnung, kein, darbey, in, gern, ins, solcher, zu dienen, es, einer, diesen, künftigen, differirt); a reader of Kurrent working from the image alone could settle them",
+    "item": "letter 3: 10 words where the decipherment of the time was read only with the decode in view and four blind AI readings of the German read otherwise or could not read it (Von, gemütlicher, versöhnung, kein, darbey, gern, solcher, zu dienen, einer, differirt); no machine or AI reader passed an exam on this hand (best 0.57 of words against 0.90); workable by a person only: a reader of early 17th-century Kurrent working blind from the image, or a reader trained on several hundred transcribed lines of this hand that then passes the same exam (a place to look, not checked: Familienakten 2-2 in the same box, not yet opened)",
     "blocker": "workable"
    }
   ],
@@ -418,9 +446,9 @@
     "reading": "reading/letter3_de.md",
     "translation": "reading/letters_en.md",
     "language": "de",
-    "read_share": 0.8365,
+    "read_share": 0.8846,
     "cipher_words": 104,
-    "holes": 17,
+    "holes": 12,
     "summary": "The Emperor's ministers do not advise reconciliation with the King; a person (code 15) has obtained a fief in Savoy worth 70,000 gold scudi; the Landgrave of Leuchtenberg conducts everything alone without the Emperor's knowledge; the writer can hardly go on serving; the union of the lands is put off to the next diet.",
     "state": "read in part",
     "reading_review": {
