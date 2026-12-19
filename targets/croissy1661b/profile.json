@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "croissy1661b",
+ "title": "Charles Colbert de Croissy to Jean-Baptiste Colbert (Rome, 17 Jan 1661), BnF MS Baluze 178, fols. 135v-137r",
+ "documents": [
+  {
+   "id": "letter1",
+   "shelfmark": "BnF MS Baluze 178, fols. 135v-137r (Gallica ark:/12148/btv1b9001581s, f324-f327; clear opening f323, signed close f328)",
+   "date": "17 Jan 1661",
+   "year": 1661,
+   "country": "France",
+   "route": "Rome -> Paris (Croissy -> Jean-Baptiste Colbert)",
+   "language": "French",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "S. Tomokiyo (Cryptiana) cites only a 9-word opening snippet of f.135v ('Monsieur le Cardinal Antoine et l'ambassadeur eussent renouvele ...'); no full decipherment or printed edition located in Gallica, Baluze catalogue, Clement (1861), or Hanotaux."
+   },
+   "length": {
+    "tokens": 601,
+    "distinct": 129,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF Gallica IIIF v3 scans (f324-f327) via two independent blind readers plus blind tie-breaker",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Blind two-reader agreement 98.01% across all four leaves (590/602 aligned slots); 7 dispute blocks resolved visually by a third blind tie-breaker; zero digits altered for decode."
+   },
+   "read": "read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Colbert-Croissy 1660-1661 numerical nomenclator (DE=91): single letters 20-64 with homophones, nulls 65-99, syllables 68-300, and alphabetical nomenclator words 304-441.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-3",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 129,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "none",
+  "sibling_key": "targets/croissy1661/key.tsv (PR #2822; built on S. Tomokiyo, Cryptiana DE=91) plus 8 additional primary-glossed extensions from sister leaves of BnF Baluze 178.",
+  "notes": "Same DE=91 cipher family as sibling target croissy1661 (PR #2822) and glossed Roman-mission letters in Baluze 178."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes base key chart (DE=91) and 9-word snippet of f.135v ('Monsieur le Cardinal Antoine et l'ambassadeur eussent renouvele ...'); sibling target croissy1661 (PR #2822) provides 176-entry key.tsv",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "William L. L. Williams V checked 9 doubtful number groups by eye on a blind sheet; two corrections applied.",
+  "tools": [
+   "BnF Gallica IIIF v3",
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "gemini-3.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Checked live cyphersolver repo (HEAD 10b6e5b), S. Tomokiyo's Cryptiana, BnF Gallica, Baluze catalogue, Clement (1861), and Hanotaux; confirmed repo CLEAR and only a 9-word Cryptiana snippet of f.135v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Two independent blind readers transcribed f324, f325, f326, f327 (98.01% exact agreement, 590/602 slots); third blind tie-breaker resolved all 7 dispute blocks visually.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "Started from sibling PR #2822 key.tsv (176 entries) and visually verified 8 additional codes (52, 77, 194, 300, 323, 372, 394, 435) directly from contemporary interlinear glosses across 45 sister leaves of BnF Baluze 178.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Applied key.tsv mechanically via replay.py (99.3% unit-exact, 97.8% word-exact, 0 unmarked differences across 25 cipher runs) and produced reading.md and translation.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "Ran 1,000 random shuffles of 41 single-letter values (codes 20-64) scored against French lexicon in control.py (true 94.20% vs null mean 75.39%, z = 6.97, p <= 0.000999).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read after matching with key from external sources",
+  "method_basis": "Applied sibling PR #2822 key.tsv (built on S. Tomokiyo's published Colbert-Croissy 1660-1661 DE=91 key) extended with 8 newly primary-glossed codes from sister leaves in BnF Baluze 178 to the unglossed 17 Jan 1661 dispatch (f324-f327).",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "class": "read",
+  "key": "recovered",
+  "fraction_read": 0.988,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "first_break": false,
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "texts": [
+   {
+    "doc": "letter1",
+    "translation": "translation.md",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "transcription": "transcription.txt",
+    "summary": "Croissy (Rome, 17 Jan 1661) writes to his brother Jean-Baptiste Colbert about his strained coordination with Cardinal Antoine Barberini and the French ambassador on the Parma and Castro affair, notes that the bull of incameration of Castro is not yet published, and reports the Sub-Datary's procedural stalling of the Abbey of Saint-Vaast d'Arras."
+   }
+  ],
+  "notes": "Draft package prepared by Gemini (Steps 1-4) pending Claude audit and Will's eye-check on 7 flagged transcription doubts; codes 129, 364, 368, and 371 remain open without primary gloss.",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used"
+   }
+  ],
+  "key_file": "key.tsv",
+  "human_check": {
+   "date": "2026-12-19",
+   "by": "williamsv",
+   "passage": "9 doubtful number groups: f324.L27, L29; f325.L06 (two digits), L23; f326.L02, L03, L19, L24",
+   "result": "corrected",
+   "note": "William L. L. Williams V answered by eye, blind (whole line with an arrow, two example digits from the same hand, A/B shuffled, no words named): f324.L27 reads 319 not 329; f326.L02 reads 61 not 62; 85, 129, 98 and 95 confirmed as read; f325.L23 (77 or 79) and the gap in f326.L19 (18 695 or 186 95) left open."
+  }
+ }
+}
