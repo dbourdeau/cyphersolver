@@ -33,7 +33,7 @@ before any number was decoded. One measurement on the 504 numbers of both telegr
 for the best of 200 keys with the plaintexts permuted among the numbers: PASS. Scope (contributor's note): the reference
 (`validation_c02_reference.txt`) was written from the decoding, so a score near 1 was almost given; the main evidence is the
 order of operations and that the key decodes the frozen numbers into connected Spanish with the names of the front's posts. The
-timestamp tokens are kept by the contributor and are not in the repository.
+timestamp tokens, their requests and the frozen files are in `verification/rfc3161/` (see "Follow-up, 18 Dec 2026" below).
 
 ## Reading
 
@@ -89,3 +89,32 @@ In `profile.json` the two new texts were entered as "decoded, not read": the rep
 - `translation_ext.md` corrected: No. 358 read with its clear words ("needs watching because he likes drink"; "makes himself respected and liked by his subordinates"); in Of. No. 13 "del Diviso" is marked as probably the place El Diviso (Nariño), not "the Division" (not checked against a gazetteer).
 - `verification/GEL-TRANSCRIPTION.sha256`: the line for `scripts/segmentation_of13.py` (an earlier version of the script) is removed. The script is the word-by-word reading aid, not part of the shuffled-key measurement (`scripts/cles_melangees.py`); its committed hash is in `verification/SHA256-scripts-et-resultat.txt`.
 - The shuffled-key control without a held-out portion is accepted for these two short texts because the key was already validated on No. 143 and Pasto No. 17 (C02) and is a known key applied to siblings (maintainers' decision, 17 Dec 2026). It is not a general rule: it does not replace a held-out test when a key is recovered.
+
+## Follow-up, 18 Dec 2026: RFC 3161 tokens and second reading (the two points left open after PR #2622)
+
+### RFC 3161 tokens of the C02 test (committed under `verification/rfc3161/`)
+
+The two tokens exist; they were kept by the contributor and were not in the repository until this follow-up. Each is a DigiCert RFC 3161 reply (status Granted, policy OID 2.16.840.1.114412.7.1, SHA-256) with its request. Both verify with `openssl ts -verify -data <manifest> -in <token>.tsr -CAfile /etc/ssl/cert.pem` (run from `verification/rfc3161/`; `verification/rfc3161/README.md` gives the exact commands) ("Verification: OK", checked 18 Dec 2026, TSA certificate "DigiCert SHA256 RSA4096 Timestamp Responder 2026 1", chain to DigiCert Trusted Root G4). Each token timestamps the SHA-256 of a manifest file (the digest in the request equals the SHA-256 of the manifest); the manifest lists the files frozen.
+
+| token | time stamp (GMT) | timestamped digest = SHA-256 of | files frozen (all re-hashed 18 Dec 2026: OK) |
+|---|---|---|---|
+| `f151/GEL-F151.tsr` (SHA-256 e59b20f0de22598d...) with `f151/GEL-F151.tsq` (d5b99aebe3d1ef1a...) | 9 Dec 2026 06:49:42 | `f151/GEL-F151.sha256`: 632688fd118575b0...3650e | transcription of No. 143 (GARV..2.2.4 f. 151r), `f151_transcription.txt` b94cd5ce3279d68a...; the two C02 scripts `decode_num.py`, `mesure_num.py`; the draft protocol `PROTOCOLE-C02-BROUILLON.md`. Frozen before the key was found. |
+| `PREREG-C02.tsr` (fb6674f2cce4faf6...) with `PREREG-C02.tsq` (3d370aadbcf69477...) | 9 Dec 2026 07:43:08 | `PREREG-C02.sha256`: 0793e5fc5d5eddc6...b44d | `PROTOCOLE-C02.md` 43ea6766a075fb86..., the key tables (`clave1_minguerra_garv231.tsv`, the Presidency key), the transcription and numbers of Pasto No. 17 (`f231-055_*`), the held-out portion file, the scripts. Frozen before any number was decoded; the single measurement (`MESURE-C02.txt`, S = 0.994, best of 200 controls 0.091, PASS) was made afterwards. |
+
+These dates agree with the two times already given in `validation_c02.txt` (06:49:42 and 07:43:08 GMT).
+
+Not part of C02, listed so they are not mistaken for it (these two tokens are not committed here):
+- `PREREG-C03.tsr` (9 Dec 2026 08:37:15 GMT, digest 82a1a30d...dc1c): protocol of the separate C03 test (another key, 1931 day key), not of this key.
+- `PROTOCOLE-EXTENSION-ADDENDUM-0.sha256.tsr` (17 Dec 2026 23:38:28 GMT, digest = SHA-256 of `PROTOCOLE-EXTENSION-ADDENDUM-0.sha256`, verifies OK): addendum 0 and protocol of the extension scan. It does not cover the Of. No. 13 / No. 358 shuffled-key control (`PROTOCOLE-CLES-MELANGEES.md` has no token; see `GEL-TRANSCRIPTION.sha256` for its late hash).
+
+Limits, said plainly: a token proves that the manifest existed at that time, not that its files are the ones in this repository, so the repository holds the manifests and the files named in them, copied byte for byte and laid out at the manifests' relative paths (the paths are relative to the contributor's folder), so that `sha256sum -c` passes from `verification/rfc3161/`. Missing, said plainly: no RFC 3161 token exists for the Of. No. 13 and No. 358 control (not documented as ever requested); the f. 55r transcription of Pasto No. 17 is covered only by the 07:43:08 token.
+
+### Second reading of the images
+
+Documented (all by Brice Dudout, by eye, one human reader; images at screen resolution; AGN DataViva images, not reproduced):
+- 9 Dec 2026, C03 proofreading sheet (`../leticia1932/proofreading_c03.txt`): No. 359 doubts q14 ('8/' read 8) and q15 ('01' read 01 = s); recorded in "Transcription doubts" above. Reader not independent of the project.
+- 17 Dec 2026, 21:44 UTC, reading sheet `leticia1932_clave1-1612b`: three signs, Of. No. 13 `{dirigióse}` (83), No. 359 `{reglamentos}` (one number, 4 and 1 joined), No. 358 `{cumplido}` (first character of '01' = 0). The sheet mixed 4 hidden control items; the reader got 4 of 4 right (threshold 3 of 4). The reader declared he did not know the expected result; the sheet's "not independent" default label was removed on that declaration. All three readings agree with the frozen transcription: no word changed (231/246 = 0.939 unchanged). This is a second look at three signs, not a second reading of the two added telegrams.
+
+Status: partial (one person, 3 signs); full independent second reading not done.
+
+Not documented / not done: an independent second reading of the full images of Of. No. 13 and No. 358 (and of the rest of the 246 words); the nine probable words other than the three above are not covered by any second reading; a reading by a person who has not seen the transcription. The 7 + 2 probable words stay probable until then. A re-read at higher zoom by an agent: not documented.
