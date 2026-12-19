@@ -574,7 +574,10 @@
   {"date": "2026-12-15", "kind": "verification", "what": "Independent AI blind transcription and decode of c. 11r ll. 4-11 (287 signs counting the l. 9 divider) from the stitched Estense tiles (minimumnz with Gemini 4 Neon, issue 2426): all eight decoded lines identical to decryption_cc11r_1630-02-15.txt; per-line sign counts reproduced here from the transcription file. Second sign-level check of c. 11r only. No person checked the scans; scan not opened here.", "result": "worked", "technique": ["other"]},
   {"date": "2026-12-19", "kind": "transcription", "what": "Full cipher of cc. 13r-14r transcribed in 57 text rows (1952 sign positions). The existing 8 held-out rows are unchanged; 49 further rows correct an independent shape-first observation, with every non-match logged in retranscription_log_cc13-14.tsv and checked on native-resolution crops against c. 15 and Doglio no. 210.", "result": "worked", "technique": ["plaintext matching"]},
   {"date": "2026-12-19", "kind": "literature search", "what": "Doglio no. 210 covers the whole letter but omits the passage 'ma che del Papa ... si palesano' found in both the cipher and c. 15v, and recasts the following Forte Urbano sentence. Parenti 1843 was not checked for this difference.", "result": "worked"},
-  {"date": "2026-12-19", "kind": "verification", "what": "scripts/check_decryption.py reproduced all 57 full-letter rows with zero differences. Doglio comparison for the full decode: 1766/1838 normalized letters in order (0.961), best wrong-letter control 0.166 (no. 209). Reading count: 374/377 cipher words read, three marked repairs.", "result": "worked", "technique": ["plaintext matching", "statistical test"]}
+  {"date": "2026-12-19", "kind": "verification", "what": "scripts/check_decryption.py reproduced all 57 full-letter rows with zero differences. Doglio comparison for the full decode: 1766/1838 normalized letters in order (0.961), best wrong-letter control 0.166 (no. 209). Reading count: 374/377 cipher words read, three marked repairs.", "result": "worked", "technique": ["plaintext matching", "statistical test"]},
+  {"date": "2026-12-19", "kind": "verification", "what": "Forni native-crop review: c. 72r's four corrections supported. c. 53r diuete and final H remain unresolved. c. 54r dimorato proposed as {dimostrato} (omitted s), probable only; Curequi/qurequi attested in cipher and period clear text but unidentified. No read-share change.", "result": "partial"},
+  {"date": "2026-12-19", "kind": "literature search", "what": "Forni/Cioli/Curequi variants and Modena inventories searched for external copies: no identification for Curequi or H. Ottonelli Naples inventory host unreachable. Capasso on Ottonelli in Naples and Turchi's abstract on the 1647 turn to France checked; neither identifies 176 or the payment.", "result": "failed"},
+  {"date": "2026-12-19", "kind": "crib", "what": "Ottonelli full clear context and native digit crops: literal 600 + fani. {600 fanti} retained only as a contextual proposal, not a secure key expansion or troop-number inference. 176 and the functions of 37 remain open.", "result": "partial", "technique": ["crib testing", "repeat/pattern analysis"]}
  ],
  "outcome": {
   "class": "read in part",
@@ -683,7 +686,7 @@
    {
     "item": "Forni letters c. 53r, c. 54r, c. 72r: words left open",
     "blocker": "too-short",
-    "detail": "Read 17 Nov 2026 (dudout/forni). Open: [diuete] and the sign H at the end of c. 53r, [dimorato] and the name [qurequi] in c. 54r; each occurs once."
+    "detail": "Read 17 Nov 2026 (dudout/forni). Open: [diuete] and the sign H at the end of c. 53r and the name Curequi/qurequi in c. 54r; dimostrato in c. 54r is proposed but not secure."
    }
   ],
   "notes": "first_break false for the seven 1630 letters: printed in clear by M. Parenti (Memorie di religione, di morale e di letteratura, ser. II, XIII 1842 and XV 1843) and M. L. Doglio (Lettere, vol. 1, 1967), found 17 Nov 2026 after the reading and not used for it. cc. 73-74 (1636) stays apart: not in Doglio, Parenti not opened, so whether it was printed is not known. The class does not change through PR #752; it follows the sure-word counts, settled at the write-up. The 19 December 2026 cc. 13r-14r completion uses c. 15 and Doglio no. 210, unlike the November readings.",
@@ -881,7 +884,7 @@
     "state": "read in part",
     "read_share": 0.892,
     "summary": "Forni has told no one of the Cioli business and would not have entered it without orders; letters in his own hand are known only to him and the person he dealt with.",
-    "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text."
+    "note": "116/130 secure words; 128/130 including probable readings. A period clear rendering on the page supplied the training text. Current editorial count after the 19 December {dimostrato} proposal: 116 sure, 13 probable, 1 irresolved, hence 129/130 including probable; the historical blind-review count above is unchanged."
    },
    {
     "doc": "f72",

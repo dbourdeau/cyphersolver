@@ -425,3 +425,16 @@ Review on 19 December caught six letters omitted by the initial plaintext alignm
 - No human palaeographer checked this pass. The clear prose remains a first transcription checked against Doglio. An independent model reviewer read the full letter against the literal decode and English translation on 19 December and recorded grade A in `profile.json`; it found no unmarked editorial departures and explicitly retained the doubtful Pope-clause syntax.
 
 Image conditions remain those recorded above: Biblioteca Estense / Lodovico, CC BY-NC-SA; native-resolution working images were used locally and are not committed.
+
+
+## 19 Dec 2026: further work on the five partially read letters
+
+Native-resolution IIIF crops were checked for the three Forni letters and the two Ottonelli letters. No read-share or outcome class changes are claimed.
+
+- **c. 72r (Forni, 1636):** the four editorial corrections *Altezza*, *relatione*, *valendovi* and *quello* are supported by the sign shapes. The three-line postscript remains partial because all four are corrections.
+- **c. 53r:** `diuete` and the final H remain unresolved. The signs do not justify forcing *dovete*, *direte* or an identification of H.
+- **c. 54r:** `dimorato` is now proposed as **{dimostrato}** (“showed”), with the writer's s omitted. The period clear paragraph is compatible but not decisive, so it remains probable. The name read Curequi/qurequi is attested in both the cipher and the period clear rendering, but its exact form and identification remain open. Searches by name, Cioli, Forni, date and shelfmark found no external copy or identification.
+- **Ottonelli 1642:** the crop confirms literal `600` followed by `fani`. **?600 fanti** is a contextual proposal only: it requires taking `600` as a quantity and accepting a missing t. It is not used to infer a troop movement. The other open groups remain open.
+- **Ottonelli 1647:** the underlined `176` remains unidentified. The three `37` groups may delimit phrases, but no value or secure punctuation function is assigned. The Naples setting and Modena's 1647 turn from Spain to France supply context, not proof that `176` means France or Masaniello.
+
+The Naples inventory at `https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/ASE_Cancelleria_ambasciatori_napoli.pdf` could not be reached from this environment (connection failure). Capasso's *La casa e la famiglia di Masaniello* confirms Ottonelli's Naples reporting in July 1647 but gives no matching negotiation or payment. Laura Turchi's abstract on the 1647 turn to France was also checked. These sources do not identify `176`.
