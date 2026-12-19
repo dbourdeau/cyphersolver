@@ -527408,6 +527408,1361 @@
      }
     ]
    }
+  },
+  {
+   "id": 2705,
+   "counted": true,
+   "year": 1685,
+   "date": "22 Aug-19 Sep 1685",
+   "language": "Spanish",
+   "region": "Spain",
+   "period": "1651-1700",
+   "title": "Antonio de la Pena Zuniga on Flanders and the Hungarian war, three letters hit \"cifrado\": AHNOB Osuna CT.80 D.10-12",
+   "correspondents": "Antonio de la Pena Zuniga -> unknown (addressee not in the hit list)",
+   "place": "Brussels / Madrid",
+   "shelfmark": "AHNOB, OSUNA,CT.80,D.10; D.11; D.12",
+   "folio_note": "Three single-document records dated 22 Aug, 5 Sep and 19 Sep 1685",
+   "cls": "B",
+   "status": "Description only; images flagged online, cipher extent not seen.",
+   "why": "Three consecutive letters of one writer in 1685, images online: enough to test whether the cipher is open.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "verify": "Open the three records; if cipher groups, note the addressee.",
+   "links": [
+    {
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970",
+     "label": "PARES 3920970"
+    },
+    {
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920971",
+     "label": "PARES 3920971"
+    },
+    {
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920972",
+     "label": "PARES 3920972"
+    }
+   ],
+   "source": "PARES (hit list research/pares_ags/hits.jsonl, 27 Oct 2026; records not reopened: PARES returned 429 to curl and to Chrome from 14 Nov 2026 18:20 on), 14 Nov 2026",
+   "score_note": "Scored from the PARES hit-list row (signatura, dates, title, hit term, image flag) on 14 Nov 2026; the record and images were not opened this sweep",
+   "prior_art": "open as far as checked (14 Nov 2026): known.py and a shelfmark grep against catalogue.json, leads.json, every candidates.json / key_leads.json / sweep README and the targets find nothing on this shelfmark; no web, Tomokiyo or Lasry search made in this sweep",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "access_note": "PARES shows images for this unit (hit-list flag); not viewed",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970, /3920971, /3920972 (AHNOB OSUNA CT.80 D.10, D.11, D.12; dbCodes 16326919, 16326927, 16326934): D.10 images 1-8 (image 2 full size), D.11 images 1-4 and D.12 images 1-4 as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom. Coordinator re-check 18 Dec 2026: D.11 images 1-7 (cipher on images 4-5) and D.12 images 1-7 (cipher on images 1-2) opened at the PARES maximum; bare.",
+     "extent": "D.10 (Brussels/Madrid, 22 Aug 1685): cipher on images 1, 2, 4, 5 (about 60 lines); D.11 and D.12: numeric/sign runs of 8-12 lines on pages 4 of D.11 and 2 of D.12. About 100 lines in all.",
+     "cipher": "Runs of numerals and letters with over-bars and hooks (e.g. '24 m 20 p o 30 J 11 . 20 30 z f') inside clear Spanish letters of Antonio de la Pena Zuniga; nothing written between the lines or in the margins of the pages viewed, and no decipherment on images 6-8 of D.10 (clear close, endorsement)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Pena Zuniga' and 'Osuna': 0 records.",
+     "tomokiyo": "No Cryptiana page on this correspondence (web search).",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "No edition of the Duke of Bejar's Flanders correspondence; PARES notes 'Mensaje parcialmente cifrado. Posiblemente destinado al Duque de Bejar'.",
+     "literature": "Web search (Pena Zuniga, Bejar, Neuhausel 1685, cifra) found nothing."
+    },
+    "key_check": "No key seen in the three records; none known in this repository.",
+    "duplicates": "known.py 'AHNOB, OSUNA,CT.80' and 'Pena Zuniga': this lead and its sweep candidate only.",
+    "searches": [
+     {
+      "query": "known.py OSUNA,CT.80 Pena Zuniga",
+      "result": "lead and sweep candidate only"
+     },
+     {
+      "query": "decode_search.py Pena Zuniga / Osuna",
+      "result": "0 records on DECODE (shallow keyword search)"
+     },
+     {
+      "query": "web: Antonio de la Pena Zuniga carta cifrada Amberes 1685 Bejar",
+      "result": "no source found on this letter or decipherment"
+     },
+     {
+      "query": "PARES descriptions 3920970-2",
+      "result": "'Mensaje parcialmente cifrado', no decipherment noted"
+     }
+    ],
+    "verdict": "open",
+    "key_in_volume": "None found: the unit has no key leaf among the 22 leaves viewed (D.12 images 5-7 and D.11 images 5-7 were not opened)."
+   },
+   "repository": "ahnob"
+  },
+  {
+   "id": 7043,
+   "counted": true,
+   "year": 1545,
+   "date": "1536-1551 (unit dates)",
+   "title": "A full page in invented signs, with no gloss, in a Simancas war-office bundle",
+   "correspondents": "unknown",
+   "place": "Spain",
+   "language": "Spanish (probable)",
+   "region": "Spain",
+   "period": "1497-1559",
+   "shelfmark": "AGS, Guerra y Marina, leg. 19 (PARES 4735509)",
+   "folio_note": "Images 367-368 (old foliation 118).",
+   "status": "Seen 3 Dec 2026 at PARES resolution (about 1100 px); not read; a better image is needed. Not found in catalogue.json, leads.json or targets/.",
+   "seen": "image",
+   "needs_archive_scan": "yes",
+   "source": "Brice Dudout (with AI agents), TAMIS visual sweep of PARES, 3 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
+   "cls": "C",
+   "why": "An unglossed page of invented signs in a Simancas war-office bundle of 1536-51.",
+   "importance": 2,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
+   "verify": "Get a better image of images 367-368 (old f. 118); identify writer and date from the bundle; compare the signs with the Spanish sign ciphers of the 1540s.",
+   "links": [
+    {
+     "label": "PARES 4735509",
+     "href": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4735509"
+    },
+    {
+     "label": "Issue #1519 (finder's report)",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
+    }
+   ],
+   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (PARES Chrome vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4735509 (AGS Guerra y Marina leg. 19, dbCode 18854211), images 366-368 (cipher) and 365, 369 (neighbours). Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+     "extent": "Three pages of cipher, images 366-368 (old f. 118 and its continuation): about 45 lines of invented signs in itemised paragraphs, each opening with the same sign pair; running totals 104 U, 188 U, 210 U in clear in the margin. Image 365 is the endorsement of the preceding document; image 369 is a blank or endorsed verso. Coordinator re-check 18 Dec 2026 in Chrome.",
+     "cipher": "Invented letter-like signs in paragraphs of 3 to 5 lines, each item opening with the same sign pair; a short line of signs closes the second leaf. The left margin has clear numerals (amounts) and the clear words 'galeras' and a short heading, but no decipherment between the lines or in the margin of either leaf; neighbouring leaves 366 and 369 were not opened, so a clear copy filed beside them is not excluded. The margins carry a clerk's clear notes per paragraph (amounts in ducats, 'U'; a few words such as 'galeras', 'bituallas', 'pan'): a précis of sums, not a decipherment of the text. No clear copy filed beside it (images 365, 369 checked)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Guerra y Marina': 0 records; not on DECODE.",
+     "tomokiyo": "Cryptiana web search for Simancas Guerra y Marina 1545 sign cipher: nothing.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+     "edition": "Not in a printed calendar (Guerra y Marina leg. 19 has only the PARES inventory).",
+     "literature": "Web search for the legajo and a 1545 sign cipher found no decipherment (Benavent's Simancas cipher papers do not cite it)."
+    },
+    "key_check": "No key seen in the unit's description or on the leaves; none known in this repository for this item.",
+    "duplicates": "known.py 'Guerra y Marina, leg. 19' and 'GYM,LEG,19': only this lead's own rows (and the Dudout TAMIS candidate file it came from).",
+    "searches": [
+     {
+      "query": "known.py Guerra y Marina leg. 19",
+      "result": "only the lead's own rows"
+     },
+     {
+      "query": "web: Guerra y Marina leg. 19 Simancas cifra signos 1545 descifrado",
+      "result": "no document on this legajo or a 1545 sign cipher"
+     },
+     {
+      "query": "PARES description 4735509 notes",
+      "result": "'El folio 118 en cifra', no decipherment recorded"
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "ags"
+  },
+  {
+   "id": 7045,
+   "counted": true,
+   "year": 1560,
+   "date": "1559-1561",
+   "title": "Despatches of the chevalier de Seure and Jean Nicot, ambassadors in Portugal: pages in a symbol nomenclator, no interlinear decipherment seen",
+   "correspondents": "Michel de Seure, Jean Nicot → the French court",
+   "place": "Lisbon → France",
+   "language": "French",
+   "region": "Portugal",
+   "period": "1560-1589",
+   "shelfmark": "BnF, NAF 6638 (Gallica ark:/12148/btv1b525105423)",
+   "folio_note": "Images 41 and 47-55 ('N° 5', a full page of signs).",
+   "status": "Seen 7 Dec 2026. Not read. Not found in catalogue.json, leads.json or targets/ (seure1558 is fr. 3151). Falgairolle (1897) edits the St Petersburg copy (ex-Dupuy 475), not NAF 6638, and prints no deciphered passage; a letter-by-letter comparison with his edition is not done. Update 9 Dec 2026 (Brice Dudout, issue #1656; contributor's report, not checked here): No. 4, image 41: the cipher block is followed in the copy by its clear text (existing). No. 5, images 47-55: nine pages of cipher (4,269 signs), no decipherment in the copy and none found in print; not read; the finder's work with the seure1558 signs as redrawn by the copyist is in progress. Update 11 Dec 2026 (PR #1782): worked as targets/seure1559 (Brice Dudout), attempted, open: No. 4 read from the clear text in the copy, No. 5 not read; DECODE queue entry added.",
+   "verify": "Compare the signs with the seure1558 key; if it fits, freeze and test it once on a passage not used; check Falgairolle (1897) letter by letter for clear text of the same despatches.",
+   "links": [
+    {
+     "label": "Gallica",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b525105423"
+    },
+    {
+     "label": "Issue #1519 (finder's report)",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/1519"
+    }
+   ],
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "source": "Brice Dudout (with AI agents), TAMIS visual sweep, 7 Dec 2026; issue #1519, recorded 8 Dec 2026 (research/dudout_tamis_2026-12-08_issue1519/)",
+   "cls": "B",
+   "why": "Despatches of Seure and Jean Nicot from Lisbon; the seure1558 nomenclator (fr. 3151, read here) is a candidate key family.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Scored by hand from the finder’s report (issue #1519); the images were not opened here.",
+   "prior_art": "Reported by the finder: catalogue.json, research/leads.json and targets/ on main of 8 Dec 2026 (and DECODE or Cryptiana where the status says so) with no hit. Re-checked here on 8 Dec 2026 with research/archive_sweep_2026-10/known.py on shelfmark, archive id and names: no catalogue entry, lead or target on the same item (related items named in the status).",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "facsimile",
+     "where": "BnF NAF 6638 on Gallica (ark btv1b525105423), view 47, 2195 x 2828 px via openapi.bnf.fr IIIF; images 41 and 48-55 not re-opened",
+     "extent": "No. 5, F. 12a to F. 14a: nine pages of cipher signs (view 47 holds about 25 lines of signs under the heading 'N 5') followed by two and a half pages of clear French",
+     "cipher": "Full page of redrawn cipher signs (loops, crossed strokes, doubled letters) with no clear text or gloss on the page; the copy carries no decipherment for No. 5, only the clear French after the cipher."
+    },
+    "prior_art": {
+     "decode": "decode_search.py Seure, Nicot, Portugal, Lisbon (18 Dec 2026): no record for NAF 6638 or for Seure and Nicot.",
+     "tomokiyo": "Local copy of all 306 Cryptiana pages searched for Seure, Nicot, NAF 6638: no page on this despatch (only the word 'asseure' in other letters).",
+     "lasry": "GL.htm searched for Seure and Nicot: no hit.",
+     "edition": "Falgairolle 1897 (archive.org jeannicotambassa00nico, full text opened): prints Nicot's despatches, not Seure's No. 5; none of Plannoy, Mesmyn, Floridda, besongnes occurs in the OCR and the volume prints no cipher.",
+     "literature": "targets/seure1559/NOTES.md (9 Dec 2026): no print of No. 5; Vila-Santa chapter not accessible."
+    },
+    "key_check": "The seure1558 nomenclator (BnF fr. 3151, read here) is a candidate key family; targets/seure1559 tried it on No. 5 and did not read it (attempted, open). No. 4's cipher block is followed by its clear text in the copy.",
+    "key_held": "seure1558 key (fr. 3151, December 1558) held in this repository; applied to No. 5 in targets/seure1559 without a reading.",
+    "duplicates": "targets/seure1559 is this lead's own working target (Brice Dudout, PR #1782); seure1558 is fr. 3151, a different volume. No second catalogue entry for NAF 6638. Coordinator check 18 Dec 2026: targets/seure1559 (Brice Dudout, 9 Dec 2026) works this same item from this lead, status attempted, open (no. 5 transcribed, not read; a small block in no. 4 is deciphered in the volume). No catalogue entry exists; the target is not a duplicate entry. Views 46-56 re-checked by the coordinator: the 2.5 pages of clear French after the cipher begin 'Au demeurant, Sire, je vous supplye' (the letter's own close), not a decipherment.",
+    "searches": [
+     {
+      "query": "decode_search.py Seure / Nicot / Portugal / Lisbon",
+      "result": "no Seure or Nicot record; only unrelated Lisbon and Portugal rows"
+     },
+     {
+      "query": "Falgairolle 1897 full text grep for chiffre and for the clear phrases of No. 5",
+      "result": "no cipher printed, no phrase of No. 5 found"
+     },
+     {
+      "query": "Cryptiana 306-page local grep Seure, Nicot",
+      "result": "no page on Seure or Nicot"
+     },
+     {
+      "query": "GL.htm grep Seure, Nicot",
+      "result": "no Seure or Nicot entry in the Lasry key list"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (online leads vetting)"
+   },
+   "repository": "bnf"
+  },
+  {
+   "id": 7053,
+   "counted": true,
+   "year": 1636,
+   "date": "1636-04-25 (Old Style)",
+   "title": "Elizabeth Stuart, Queen of Bohemia, to the Electress Palatine Louise Juliana, The Hague, 25 April 1636: French letter with cipher passages",
+   "correspondents": "Elizabeth Stuart, Queen of Bohemia -> Louise Juliana of Nassau, Electress Palatine",
+   "place": "The Hague",
+   "language": "French",
+   "region": "Low Countries",
+   "period": "1611-1650",
+   "shelfmark": "Stockholm, Riksarkivet, Svenska drottningars arkivaliesamlingar, SE/RA/710003/02/003/b/K 85 (A0073488)",
+   "folio_note": "Images 00076R, 00077L, 00077R; address leaf 00078. 73 cipher blocks in clear French: two-digit groups, three special signs and bare or embedded three-digit groups (122 x11). Transcribed in targets/elizabethstuart1636.",
+   "cls": "C",
+   "status": "Reported by Viktor Kvant (GitHub Precatio), issue #1377, 6 Dec 2026, with a Zenodo deposit (10.5281/zenodo.24899817); filed as an in-progress target (targets/elizabethstuart1636) in PR #1391. His blind test is under his own bar (z 4.88); nothing read. Dating checked against his transcription in round 26 (8 Dec 2026). Not vetted.",
+   "why": "A cipher letter of the Winter Queen to her mother-in-law in the year of Arundel's embassy, unread; any sister letter of the same correspondence could give the table.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored by the maintainers on 8 Dec 2026 from the contributor's transcription and the outline check of image 00077",
+   "verify": "Check Nadine Akkerman's edition, The Correspondence of Elizabeth Stuart, Queen of Bohemia, vol. II (1632-1642), for this letter and a decipherment; DECODE, Tomokiyo, Lasry; other cipher letters to Louise Juliana in K 85.",
+   "links": [
+    {
+     "label": "Issue #1377",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+    },
+    {
+     "label": "Riksarkivet IIIF manifest A0073488",
+     "href": "https://lbiiif.riksarkivet.se/arkis!A0073488/manifest"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #1377 (Viktor Kvant, Precatio), sweep of Riksarkivet volumes; row written by the maintainers",
+   "needs_archive_scan": "no",
+   "access_note": "Riksarkivet IIIF, no login",
+   "prior_art": "known.py on 'K 85', 'A0073488', 'Elizabeth Stuart' (8 Dec 2026): only targets/elizabethstuart1636; the catalogue's Elizabeth Stuart entry is another series. Akkerman's edition, DECODE, Tomokiyo and Lasry not searched.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (wave 3 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "Riksarkivet K 85 (A0073488) images 00076 and 00077, downloaded at full size (4,600 x 3,432 and 4,552 x 3,400 px) from lbiiif.riksarkivet.se on 18 Dec 2026; the address panel and the first lines of 00076R cropped and enlarged to read single digits",
+     "extent": "00076R: one page of 21 lines; 00077L: 20 lines and the signature; 00077R: 9 lines; about 73 cipher passages in all, between clear French lines",
+     "cipher": "Letter in clear French (opening 'Madame ma tres chere Mere', dated 'de la Haye ce 25 d'Auril', signed Elizabeth) with figure groups run together without separators, bare three-digit numbers (122, 121, 116, 111) and a few special signs, written in the lines; nothing is written between the lines, in the margins or on the address panel as a decipherment, and no key sheet is filed beside it on the leaves seen."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Elizabeth Stuart', 'Louise Juliana' and 'Winter Queen' (18 Dec 2026): 0 records each; 'Riksarkivet' 9 pages, the rows shown are Oxenstierna, Brahe and Salvius records, none of Elizabeth Stuart.",
+     "tomokiyo": "cryptiana.web.fc2.com code/dutch.htm and code/habsburg.htm fetched 18 Dec 2026 and grepped for Bohemia, Elizabeth Stuart, Winter Queen and Louise Juliana: no hit.",
+     "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for the same names: no Elizabeth Stuart item; no Lasry paper on the Winter Queen's ciphers known.",
+     "edition": "Akkerman, Correspondence of Elizabeth Stuart vol. II (OUP 2011, Google Books CA1T_SaqiicC, in-book search 18 Dec 2026): 'Louise Juliana' occurs on 8 pages (26, 773, 1005, 1108, 1121, 1153, 1159, 1171) none of them a letter of April 1636; '25 April 1636' only in footnotes of 423-520 about other letters; 'Schenkenschans', which this letter mentions in clear, appears only on pp. 437, 438, 477 and in the index, all for the 11 May 1636 letter and its notes; 'Riksarkivet' only on pp. 211-321. So the edition does not print this letter.",
+     "literature": "Web search was not run for this item; the contributor's Zenodo deposit (10.5281/zenodo.24899817) holds his transcription and an unsuccessful blind test (z 4.88), no reading."
+    },
+    "key_check": "No key or decipherment in the volume, in print or held here. The sibling letter of the same day (images 00074-00075, to the Electress of Brandenburg) uses the same bare numbers (118, 116, 113) but is unglossed; no table is filed with either.",
+    "key_in_volume": "K 85 images 00074-00075 hold a second letter of Elizabeth dated 25 April, with bare numbers 116, 118, 113 in clear French; it gives context for cribs and no key.",
+    "duplicates": "known.py 'K 85', 'Louise Juliana', 'Elizabeth Stuart' (18 Dec 2026): only targets/elizabethstuart1636 (this same letter, in progress) and other Elizabeth Stuart entries from different series (Rusdorf 1630s, Gerbier); no duplicate catalogue entry.",
+    "searches": [
+     {
+      "query": "Akkerman vol. II, in-book search 'Louise Juliana', 'to Louise Juliana' and 'Elizabeth to Louise'",
+      "result": "Louise Juliana appears on 8 pages, all editorial or index mentions; no letter of 25 April 1636 headed to her; 'Elizabeth to Louise' gives pages 630, 773, 987, 1005 which are other letters (Louise Hollandine) or notes."
+     },
+     {
+      "query": "Akkerman vol. II, in-book search 'Schenkenschans' and '25 April 1636'",
+      "result": "Schenkenschans only on pp. 437-438 (letter of 11 May 1636) and 477, plus the index; 25 April 1636 appears only inside footnotes on 423, 453, 458-460, 476, 490-491, 520; no letter of 25 April 1636 to a mother is printed."
+     },
+     {
+      "query": "DECODE records for Elizabeth Stuart, Louise Juliana, Winter Queen, Riksarkivet Svenska drottningars",
+      "result": "No record for Elizabeth Stuart or Louise Juliana; the Riksarkivet records are Oxenstierna, Brahe and Salvius papers."
+     },
+     {
+      "query": "Tomokiyo dutch.htm and habsburg.htm and Lasry GL.htm grepped for Bohemia, Winter Queen, Elizabeth Stuart",
+      "result": "No mention of the Winter Queen's ciphers or of any reading of this letter on any of the three pages."
+     }
+    ],
+    "verdict": "open"
+   },
+   "repository": "riksarkivet"
+  },
+  {
+   "id": 7054,
+   "counted": true,
+   "year": 1659,
+   "date": "1659-05-19",
+   "title": "Francesco Maria Santinelli to Queen Christina, Vienna, 19 May 1659: Italian letter with a homophonic number cipher and nomenclator",
+   "correspondents": "Francesco Maria Santinelli -> Queen Christina of Sweden",
+   "place": "Vienna",
+   "language": "Italian",
+   "region": "Central Europe",
+   "period": "1651-1700",
+   "shelfmark": "Stockholm, Riksarkivet, Azzolino collection, SE/RA/710003/04/~/K 413 (Nr 20; R0003475)",
+   "folio_note": "Images 00194R, 00195L, 00195R; 219 cipher tokens (about 155 dot-separated groups up to 150 and 34 three-digit codes above 150). Transcribed in targets/santinelli1659.",
+   "cls": "C",
+   "status": "Reported by Viktor Kvant (GitHub Precatio), issue #1377, 6 Dec 2026, with a Zenodo deposit (10.5281/zenodo.24899817); filed as an in-progress target (targets/santinelli1659) in PR #1391. His blind test fails (z 1.60); nothing read. Date and signature in clear, checked on the image. Not vetted.",
+   "why": "Santinelli's cipher to Queen Christina in the year after Monaldeschi's execution; one letter is too short, sister letters in the Azzolino collection could break it.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 4,
+   "score_note": "Scored by the maintainers on 8 Dec 2026 from the contributor's transcription and the image check of 00195",
+   "verify": "Page the rest of K 413 and the Azzolino volumes for other Santinelli letters in the same table; DECODE, Tomokiyo, Lasry; the Santinelli literature (Bildt's studies of Christina and Azzolino).",
+   "links": [
+    {
+     "label": "Issue #1377",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/1377"
+    },
+    {
+     "label": "Riksarkivet IIIF manifest R0003475",
+     "href": "https://lbiiif.riksarkivet.se/arkis!R0003475/manifest"
+    }
+   ],
+   "seen": "image",
+   "source": "GitHub issue #1377 (Viktor Kvant, Precatio), sweep of Riksarkivet volumes; row written by the maintainers",
+   "needs_archive_scan": "no",
+   "access_note": "Riksarkivet IIIF, no login",
+   "prior_art": "known.py on 'K 413', 'R0003475', 'Santinelli' (8 Dec 2026): only targets/santinelli1659 and the 11 Nov paging sweep, which sampled K 413 by sheets and missed it. DECODE, Tomokiyo, Lasry and the literature not searched.",
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "Riksarkivet, Azzolino collection K 413 (Nr 20), image series R0003475, images 00194 and 00195 via the lbiiif IIIF manifest at 2000 px across",
+     "extent": "one letter on two openings (00194, 00195): about 64 lines on 00195, the right page closing 'Di Vienna li 19. Maggio 1659' with the signature of Santinelli",
+     "cipher": "Italian letter in clear with dot-separated number groups (two- and three-digit, some above 150) between the clear words in about 20 lines; no decipherment written between the lines, in the margins or filed with the letter."
+    },
+    "prior_art": {
+     "decode": "decode_search.py on Santinelli and Azzolino: 0 records; 'Christina': one Riksarkivet Chifferklaver_lada_II_127 key record (view 4300, 1630-1650, Italian, key N/A) that is not this letter.",
+     "tomokiyo": "Local copy of all 306 Cryptiana pages (18 Dec 2026) searched for Santinelli, Queen Christina: no hit; the only Azzolino entry is a cipher for a cardinal under Sixtus V on the variable-length page.",
+     "lasry": "GL.htm (Lasry key list) searched for Santinelli and Azzolino: no hit.",
+     "edition": "No printed edition of Santinelli's letters to Christina found; Bildt's decipherment of Christina-Azzolino letters around 1900 (secondhand web summary) concerns the 1666-68 Azzolino letters, not Santinelli 1659.",
+     "literature": "Three web searches (Santinelli 1659 Christina cipher; Tomokiyo; Akerman Azzolino) found Santinelli only as steward and Monaldeschi's executioner, no decipherment."
+    },
+    "key_check": "No key for this table found. The Azzolino-Christina code of Bildt is for later letters and no key sheet was seen; DECODE key record view 4300 (Chifferklaver II 127) was not tested here.",
+    "duplicates": "known.py: only targets/santinelli1659 (this letter's own working folder, Viktor Kvant, issue #1377, nothing read) and the 11 Nov paging sweep note; no other catalogue entry or lead for K 413 Nr 20. Coordinator check 18 Dec 2026: targets/santinelli1659 (Status: in progress) works this same letter from this lead; no catalogue entry exists, so it is not a duplicate entry.",
+    "searches": [
+     {
+      "query": "decode_search.py Santinelli / Azzolino / Christina",
+      "result": "0 / 0 / 1 unrelated key record"
+     },
+     {
+      "query": "Santinelli Queen Christina Azzolino cipher letter 1659 Riksarkivet deciphered (web)",
+      "result": "background on Santinelli and Azzolino only, no decipherment of this letter"
+     },
+     {
+      "query": "Cryptiana (306 pages) and GL.htm grep Santinelli, Azzolino, Queen Christina",
+      "result": "no page on this letter or on Santinelli"
+     },
+     {
+      "query": "Francesco Maria Santinelli Christina marchese Vienna 1659 Akerman cipher (web)",
+      "result": "no mention of a cipher letter or a reading"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (online leads vetting)"
+   },
+   "repository": "riksarkivet"
+  },
+  {
+   "id": 11291,
+   "counted": true,
+   "place": "Blois",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1508,
+   "date": "20 Jan 1508 (XX Ian. MDVII, Florentine style), copy dated 17 Jan 1507 on c. 4r",
+   "title": "Giovanni Ridolfi, Florentine orator at the French court, to Piero Soderini: letter wholly in cipher, no decipherment",
+   "correspondents": "Giovanni Ridolfi -> Piero Soderini, gonfaloniere",
+   "period": "1497-1559",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.111, cc. 3r-4v (Manus record 610820; BNCF inv. 3422805)",
+   "folio_note": "c. 3r viewed: a clear heading line, then about 28 lines of letter cipher (symbols, letters, digits), no interlinear gloss",
+   "cls": "C",
+   "status": "Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.",
+   "why": "A long 1508 Florentine diplomatic cipher from Louis XII's court; the sibling cc. 1-2 carries an interlinear decipherment in the same system, so the key can be rebuilt from it.",
+   "importance": 4,
+   "solvability": 5,
+   "difficulty": 2,
+   "score_note": "Scored from the image (c. 3r) and the Manus description",
+   "verify": "Transcribe cc. 1r-2r with the interlinear decipherment, build the key, apply to cc. 3r-4r. Check the Ridolfi legation edition first.",
+   "links": [
+    {
+     "label": "BNCF Teca images",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=610820"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.111 (Teca idr BNCF0003826827, 8 images), cc. 1r-4v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 3r: a full page of about 28 cipher lines under a clear heading line; c. 3v: 7 cipher lines, the clear closing and signature Johannes Rodulphus, then 'Copia' with 5 more cipher lines; c. 4r: about 17 cipher lines, the clear date 'Ex Blesis xvij Janu. 1507' (Florentine style) and the initials 'Jo. Rod. Or.'; c. 4v: address to Piero Soderini, gonfaloniere, and seal",
+     "cipher": "Letter wholly in a sign cipher (Latin-looking letters, digits, crosses, boxes and loops, with one recurring long word-group), one hand, continuous lines. Enlarged crops of 3r-4r show nothing written between the lines or in the margins; no decipherment is on cc. 3r-4v, and the folder ends at c. 4v. The sibling letter cc. 1r-2v (Blois, 25 Nov 1507) carries an interlinear decipherment in another hand, seen on c. 1r."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Ridolfi', 'Soderini', 'Blois 1507' (18 Dec 2026): 0 rows for Ridolfi and Soderini, one unrelated row for the number 1507; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Ridolfi, Soderini, Blois, 1507, 1508: no hit; no Florentine letter from the court of Louis XII is listed.",
+     "lasry": "GL.htm has no Ridolfi, Soderini or Blois item; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "Desjardins and Canestrini vol. II (archive.org gri_33125010469852, OCR searched 18 Dec 2026): after Pandolfini's despatches to 1507 it prints the instructions to Tosinghi and Ridolfi of 14 Apr 1507 (pp. 248-251), then Louis XII's letter of 19 May 1508 and the Nasi-Ridolfi despatches from 2 Jan 1509; no despatch by Ridolfi of Nov 1507 to Jan 1508 is printed.",
+     "literature": "Web search 'Giovanni Ridolfi ambasciatore Francia 1507 1508 lettere Soderini cifra decifrata Ginori Conti': nothing on Ridolfi's 1507-08 letters or a decipherment (results on other embassies)."
+    },
+    "key_check": "The decipherment on cc. 1r-2v of the same folder reads the same system (same hand of cipher, same recurring word-group): it is the key to hand. Not tested here (no solving task). No other key found.",
+    "key_in_volume": "Ginori Conti 29.111 cc. 1r-2v (Blois, 25 Nov 1507, Ridolfi to Soderini): interlinear decipherment in another hand between the cipher lines, seen on c. 1r; not tested on cc. 3r-4r.",
+    "duplicates": "known.py 'Ginori Conti 29.111' and 'Ridolfi' (catalogue, leads, targets): no hit for the shelfmark; the Ridolfi hits are Ludovico Ridolfi 1646 (targets/ridolfi1646) and unrelated Florentine rows; no entry for Ridolfi at Blois 1507-08.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.111' 'Ridolfi' over catalogue, leads, targets, sweeps",
+      "result": "no hit for the shelfmark; Ridolfi hits are Ludovico Ridolfi 1646 and ASF 1494 Ridolfi rows, other documents"
+     },
+     {
+      "query": "decode_search.py 'Ridolfi' 'Soderini' 'Blois 1507'",
+      "result": "0 rows for Ridolfi and Soderini; nothing for this letter"
+     },
+     {
+      "query": "Desjardins-Canestrini vol. II OCR, Tosinghi and Ridolfi legation 1507-08 (Blois)",
+      "result": "only the instructions of 14 Apr 1507 and Louis XII's letter of 19 May 1508; despatches resume 2 Jan 1509; none of Ridolfi's of Nov 1507-Jan 1508"
+     },
+     {
+      "query": "WebSearch Giovanni Ridolfi ambasciatore Francia 1507 1508 lettere Soderini cifra decifrata Ginori Conti",
+      "result": "nothing on these letters or any decipherment"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11292,
+   "counted": true,
+   "place": "Naples",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1486,
+   "date": "24 April, year not given (Lorenzo's lifetime; Rucellai at Naples, probably 1486-87)",
+   "title": "Bernardo Rucellai to Lorenzo de' Medici from Naples: letter in part cipher, no decipherment",
+   "correspondents": "Bernardo Rucellai -> Lorenzo de' Medici",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.140, c. 5r-v (Manus record 611159; BNCF inv. 3423266)",
+   "folio_note": "c. 5r viewed: about 25 lines of clear text with about 12 cipher runs (one to two lines each) of symbols and letters, no gloss",
+   "cls": "C",
+   "status": "Manus: 'Lettera in parte cifrata'; summary of the clear content (talks with the Duke of Calabria and King Ferrante, the pope and Girolamo Riario). Scan c. 5r viewed 18 Dec 2026.",
+   "why": "Medici diplomacy at Naples in the 1480s; cipher runs set in clear context make cribs easy (papa, re, duca).",
+   "importance": 4,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Scored from the image (c. 5r)",
+   "verify": "Transcribe the runs; try the Ginori Conti 29.114.a Florentine key sheets and a homophonic solve with the clear context; check Lorenzo de' Medici, Lettere (1486-87 volumes) for a printed text.",
+   "links": [
+    {
+     "label": "BNCF Teca images",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003828101"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=611159"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.140 (Teca idr BNCF0003828101), c. 5r-v and c. 6r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 5r: about 25 lines of clear text under the heading 'Bernardo ruchlai a lorenzo da napoli adi xxiiij d'aprile' with about 10 cipher runs of one to two lines each; c. 5v: show-through only; c. 6r is an unrelated Latin text",
+     "cipher": "Letter cipher of letters, digits and signs (n, p, q, 4, 8, 9, 2 and Greek-like forms) in short runs inside a clear Italian letter, in the same hand as the text. Enlarged crops show nothing written between the lines or in the margins, and no decipherment is on c. 5r-v."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Rucellai', 'Michelozzi' (18 Dec 2026): 0 rows each; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Rucellai, Napoli, 1486, 1487: no hit (Naples items on the page concern Ladislaus of Naples, Ferrante and Beatrice of Aragon, not Rucellai).",
+     "lasry": "GL.htm has no Rucellai item; the Rucellai 1482 Milan letters are held in the repository (targets/rucellai1482) with no Lasry reading.",
+     "edition": "Lorenzo de' Medici, Lettere (Mallett and others) prints Lorenzo's own letters, so a letter to him is at most cited; the Warwick Italian Elites index of the Lettere (page R, searched 18 Dec 2026) gives Rucellai as ambassador in Naples Nov 1486-Mar 1487 and lists no letter of 24 April from Naples; the edition of Rucellai's correspondence (Meli) and Comanducci's 1996 inventory not opened.",
+     "literature": "Web search 'Bernardo Rucellai ambasciatore Napoli aprile 1486 lettera a Lorenzo de' Medici cifrata duca di Calabria Ferrante': no source on a cipher letter of 24 April; it cites a Naples letter of 3 Nov 1486 in the Rucellai edition."
+    },
+    "key_check": "No decipherment known. Rucellai's HP sign cipher of 1482 (targets/rucellai1482, ASF LXXII 207/208 key pair) uses other signs and was not tested; Ginori Conti 29.114.a Florentine key sheets not opened. The year of the letter is not written (April 1486 or 1487).",
+    "key_held": "targets/rucellai1482 (Bernardo Rucellai's Milan 1482 cipher, partial key); not tested on this different-looking system.",
+    "duplicates": "known.py 'Ginori Conti 29.140' and 'Rucellai' (catalogue, leads, targets): no hit for the shelfmark; Rucellai rows concern ASF MAP LXXII 1482-85 letters, other documents.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.140' 'Rucellai' over catalogue, leads, targets",
+      "result": "no hit for the shelfmark; Rucellai rows are ASF MAP 1482-85, other letters"
+     },
+     {
+      "query": "decode_search.py 'Rucellai' 'Michelozzi'",
+      "result": "0 DECODE records for either term"
+     },
+     {
+      "query": "Warwick Italian Elites index of Lorenzo de' Medici Lettere, page R (Rucellai, Bernardo)",
+      "result": "Naples embassy Nov 1486-Mar 1487 stated; no 24 April Naples letter listed; no cipher mention"
+     },
+     {
+      "query": "WebSearch Bernardo Rucellai ambasciatore Napoli aprile 1486 lettera a Lorenzo de' Medici cifrata",
+      "result": "nothing on this letter; a 3 Nov 1486 Naples letter appears in the Rucellai edition"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11293,
+   "counted": true,
+   "place": "Valladolid",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1514,
+   "date": "14 Oct 1514 (received 4 Nov 1514)",
+   "title": "Ser Agostino, chancellor with ambassador Giovanni Corsi in Spain, to Niccolo Michelozzi: one short run of figures",
+   "correspondents": "Ser Agostino -> Niccolo Michelozzi",
+   "period": "1497-1559",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.107, c. 10r-v (Manus record 610419; BNCF inv. 3422635)",
+   "folio_note": "c. 10r viewed: one line of figures near the foot (about 15 groups) with some digits written above; otherwise clear",
+   "cls": "A",
+   "status": "Manus: 'Alcune righe cifrate'. Scan viewed: a single short figure run, partly glossed with numbers above.",
+   "why": "Too short to matter alone; a crib for the Corsi embassy cipher if other pieces turn up.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from the image (c. 10r)",
+   "verify": "Only with a Corsi embassy key.",
+   "links": [
+    {
+     "label": "BNCF Teca images",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826480"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=610419"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.107 (Teca idr BNCF0003826480, seq. 19-20), c. 10r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 10r: one line near the foot, 'per opera: 3 5 7 2 7 4 ...' of about 14 signs (digits and letters) with digits 2-5 written small above many of them; c. 10v: address and docket with show-through",
+     "cipher": "A single short run of about 14 signs with superscript digits, inside a clear Latin-Italian travel letter of 14 Oct 1514 by Ser Agostino, chancellor. A short Latin insertion in the writer's hand ('de qua re ... melius per ...') sits above the run and does not run sign by sign over it; no decipherment is on the leaf."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Corsi' (18 Dec 2026): 3 rows, all Dresden 1700s Flemming keys; nothing for the Corsi embassy of 1514; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Corsi, Spagna, 1514: no hit.",
+     "lasry": "GL.htm has no Giovanni Corsi item (its only 'Corsican' is a French letter); no 1514 Spanish item.",
+     "edition": "No edition found: the letter is by a chancellor of the embassy to Michelozzi, not Corsi's despatch; the Warwick index and Lorenzo's Lettere end earlier.",
+     "literature": "Web search 'Giovanni Corsi ambasciatore Spagna 1514 Michelozzi lettera cifra Ginori Conti Agostino cancelliere': biographical pages on Corsi; nothing on this letter."
+    },
+    "key_check": "No key for the 1514 Spain embassy of Giovanni Corsi at the dates of this letter is held; the repository's Corsi 1513 cipher letters (ASF CXXXVII, targets/corsi1513) are a different, earlier set and were not tested. A single line of about 14 signs is too short to solve alone.",
+    "key_held": "targets/corsi1513 (Corsi's embassy ciphers of Oct 1513-Apr 1514 from ASF CXXXVII, with a key from a glossed letter): not tested; the superscript digits are in the same style.",
+    "duplicates": "known.py 'Ginori Conti 29.107' and 'Corsi 1514' (catalogue, leads, targets): no hit; targets/corsi1513 and catalogue 2391 are Corsi's own letters to Lorenzo, other documents.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.107'",
+      "result": "no occurrence of any of the terms"
+     },
+     {
+      "query": "decode_search.py 'Corsi'",
+      "result": "3 rows, Dresden Flemming keys, unrelated"
+     },
+     {
+      "query": "WebSearch Giovanni Corsi ambasciatore Spagna 1514 Michelozzi lettera cifra Ginori Conti Agostino cancelliere",
+      "result": "biography of Corsi only; no hit on Ser Agostino's letter"
+     },
+     {
+      "query": "Manus (ICCU) record 610419 wording ('Alcune righe cifrate'), as quoted in the sweep row",
+      "result": "one short run described; no mention of a decipherment, and none on the leaf"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11294,
+   "counted": true,
+   "place": "unknown",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1488,
+   "date": "undated (Lorenzo de' Medici's time: Virginio Orsini, ser Santi da Terni and the Baglioni question place it about 1488-89)",
+   "title": "Medici-circle letter on the Baglioni of Perugia, with two lines of cipher, no decipherment",
+   "correspondents": "unknown (Medici chancery circle; Manus names Pier Filippo Pandolfini and Ludovico [Sforza] as cited)",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.137 (cc. 1-39), c. 16r-v (Manus record 611145; BNCF inv. 3423213)",
+   "folio_note": "c. 16r viewed: 17 clear lines; lines 9-10 hold a cipher run of about 50 signs (letters, digits, symbols), no gloss",
+   "cls": "B",
+   "status": "Manus: 'Lettera in parte cifrata'. Lead 2217 is c. 13r of the same folder (a separate biglietto); c. 16r is a different piece.",
+   "why": "A short run in a clear Medici letter; same fund and decade as the 29.114.a key sheets, so a key test is cheap.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image (c. 16r)",
+   "verify": "Transcribe the run and test the Ginori Conti 29.114.a keys and the 29.140 Rucellai system.",
+   "links": [
+    {
+     "label": "BNCF Teca images (seq. 31)",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003827870"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=611145"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.137 (Teca idr BNCF0003827870, seq. 31-32), c. 16r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 16r: 17 lines of clear text headed 'a Perugia', and on lines 9-10 a cipher run of about 50 signs; c. 16v: show-through only",
+     "cipher": "One run of about 50 signs in the Florentine letter-and-symbol style (Greek-like letters, digits, crosses) in a clear letter about the Baglioni of Perugia. Enlarged crops show nothing above, below or beside the run, and no decipherment is on c. 16r-v."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Baglioni' (18 Dec 2026): 0 rows; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Baglioni, Perugia, 1488, 1489, Virginio Orsini: no hit.",
+     "lasry": "GL.htm has no Baglioni or Virginio Orsini item (its Perugia and Orsini mentions are the 1413 Ladislaus letters, R4808 and R4811).",
+     "edition": "No edition found: the letter is unsigned and undated; Lorenzo de' Medici, Lettere prints only Lorenzo's own letters, and this is a letter addressed to a Medici correspondent.",
+     "literature": "Manus (ICCU) record 611145, as quoted in the sweep row, describes it only as 'lettera in parte cifrata'; no study of the letter found."
+    },
+    "key_check": "No decipherment known. Ginori Conti 29.114.a key sheets and the 29.140 Rucellai system not tested. About 50 signs is short for a solve without a key.",
+    "key_held": "Ginori Conti 29.114.a Florentine chancery key sheets (BNCF): possible fit, not tested (as for catalogue 2216).",
+    "duplicates": "known.py 'Ginori Conti 29.137': only lead 2217 (c. 13r, a separate biglietto); c. 16r is another piece, not the same document.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.137'",
+      "result": "only lead 2217 (c. 13r, another document)"
+     },
+     {
+      "query": "decode_search.py 'Baglioni'",
+      "result": "0 DECODE records for the term"
+     },
+     {
+      "query": "Tomokiyo italian.htm and Lasry GL.htm grep Baglioni, Perugia, Virginio Orsini",
+      "result": "no occurrence of any of the terms"
+     },
+     {
+      "query": "Manus (ICCU) record 611145 description of c. 16r, as quoted in the sweep row",
+      "result": "'Lettera in parte cifrata'; no mention of a decipherment"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11296,
+   "counted": true,
+   "place": "Amiens",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1513,
+   "date": "10 Sept 1513",
+   "title": "Roberto Acciaiuoli, Florentine orator in France, to Niccolo Capponi: letter with about 24 lines of cipher, no decipherment",
+   "correspondents": "Roberto Acciaiuoli -> Niccolo Capponi",
+   "period": "1497-1559",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.79, cc. 1r-2v (Manus record 612681; BNCF inv. 3421656)",
+   "folio_note": "c. 1r clear; c. 1v viewed: 4 clear lines, about 14 cipher lines, 2 clear, about 8 more cipher lines (last ones faded); letters and symbols with superscript digits 2-4 over many signs (homophone or nulls marks); no gloss. c. 2r not viewed",
+   "cls": "C",
+   "status": "Manus: 'Carteggio, 1r-2v (CIFRATA)'. Scans c. 1r and 1v viewed 18 Dec 2026.",
+   "why": "Same orator, place and season as the ASF Mediceo glossed pair (Acciaiuoli, Amiens, 23 Oct 1513, 'Copia di lettera ... in clear'; sweep_2026-11_asf_florence_2 items 190/191), so the key can very likely be rebuilt from that pair and applied here.",
+   "importance": 4,
+   "solvability": 5,
+   "difficulty": 2,
+   "score_note": "Scored from the image (c. 1v)",
+   "verify": "Rebuild the Acciaiuoli 1513 key from the ASF 190/191 pair, then transcribe c. 1v-2r here; check Acciaiuoli's printed legation letters (Desjardins, Négociations II) first.",
+   "links": [
+    {
+     "label": "BNCF Teca images",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831109"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612681"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.79 (Teca idr BNCF0003831109), cc. 1r, 1v, 2r, 2v and the next leaf c. 3r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 1v: 4 clear lines, then about 14 cipher lines, 2 clear, about 8 cipher lines (the last ones faded); c. 2r: a full page of about 27 cipher lines; c. 2v: about 16 cipher lines, then a clear paragraph, then a closing cipher passage of 2 lines and the clear dating 'Ex Amiens, Die x Septemb. MDXIII' and signature Robertus Acciaiolus",
+     "cipher": "Syllabary-like sign cipher: consonant-like letters and symbols with small superscript digits 2-4 over many signs, numerals in runs. Enlarged crops of 1v, 2r and 2v show no interlinear or marginal gloss; c. 1r is a clear letter, and the next leaf c. 3r is an unrelated clear letter of 19 Feb 1525 (Montegufoni). No decipherment is written on or filed with the leaves."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Acciaiuoli', 'Capponi', 'Amiens' (18 Dec 2026): 5 rows, all the Portuguese nuncio Acciaiuoli of 1757-61 (R197-R201); nothing for Roberto Acciaiuoli or Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Acciaiuoli, Capponi, Amiens, 1513: the only Acciaiuoli item is Lasry's Donato Acciaiuoli to Lorenzo, Rome 13 Jun 1478 (R4800); no 1513 Amiens letter.",
+     "lasry": "GL.htm lists Lasry's Acciaiuoli 1478 solution (R4800) and no Roberto Acciaiuoli or Amiens item; no Lasry paper on Florentine ciphers of 1513 found.",
+     "edition": "Desjardins and Canestrini, Negociations diplomatiques de la France avec la Toscane, vol. II (archive.org gri_33125010469852, OCR searched 18 Dec 2026): Acciaiuoli's legation prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 (to the Dieci), not this letter of 10 Sept to Niccolo (Capponi); the 1513 letter in clear to Giuliano de' Medici that this letter promises to send a copy of is not printed either.",
+     "literature": "Web search 'Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione': only HistoCrypt papers on other ciphers (Marco Vito's Florentine polyalphabetic cipher, Charles V 1547, Henri IV 1592); none names this letter."
+    },
+    "key_check": "No decipherment of this letter exists in the volume or in print. The same Florentine superscript-digit syllabary was read in the repository for Acciaiuoli's Amiens letter of 23 Oct 1513 (targets/acciaiuoli1513: key.tsv, Gabbrielli no. 120) and for Pandolfini 1514-15; it was not tested on this letter (not a solving task).",
+    "key_held": "targets/acciaiuoli1513 (key.tsv; gabbrielli-120.md, Gabbrielli's reconstruction of Acciaiuoli's 1512-14 cipher; glossed pair ASF Mediceo LXXII 190/191) and targets/pandolfini1514: the same system by its superscripts, not tested here.",
+    "duplicates": "known.py 'Ginori Conti 29.79' and 'Acciaiuoli' (catalogue, leads, targets, sweeps): no hit for this shelfmark; the Acciaiuoli hits are Lasry 1478 and the target acciaiuoli1513 (a different letter, ASF LXXII 190-192, 23 Oct 1513); Ginori Conti 29.104 (catalogue 2216) and 29.137 (lead 2217) are other letters.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.79' 'Acciaiuoli' over catalogue, leads, targets, sweeps",
+      "result": "no hit for the shelfmark; Acciaiuoli hits are only Lasry's 1478 solution and the 23 Oct 1513 letter (targets/acciaiuoli1513)"
+     },
+     {
+      "query": "decode_search.py 'Acciaiuoli' 'Capponi' 'Amiens' 'Ginori Conti'",
+      "result": "0 rows for Amiens, Capponi and Ginori Conti; 5 rows for Acciaiuoli, all the 1757-61 Portuguese nuncio"
+     },
+     {
+      "query": "Desjardins-Canestrini vol. II OCR (archive.org gri_33125010469852), Acciaiuoli legation, Amiens September 1513",
+      "result": "prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 only; no letter of 10 Sept 1513 and none to Capponi"
+     },
+     {
+      "query": "WebSearch Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione",
+      "result": "no source on this letter or its decipherment; HistoCrypt hits concern other ciphers"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11297,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1496,
+   "date": "15 Oct 1496 ('xv octobris 1496'; received the same month)",
+   "title": "'Amicus noster' (Carlo Martelli, Rome) to Domenico Bonsi: letter almost wholly in letter cipher, no decipherment",
+   "correspondents": "Carlo Martelli (signs 'Amicus noster') -> Domenico Bonsi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 62r-v (Manus record 612825; BNCF inv. 3422158)",
+   "folio_note": "c. 62r viewed: about 22 lines, roughly four-fifths cipher in a single alphabet of letter-like signs, with clear words between ('alla supp(lica)', 'al piombo', 'ordinario'); dated and signed in clear; no gloss",
+   "cls": "C",
+   "status": "Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).",
+   "why": "A long, apparently simple substitution in a dated Roman letter of the Alexander VI years, with clear context words and clear sibling letters from the same writer: a straight ciphertext-only target.",
+   "importance": 3,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored from the image (c. 62r)",
+   "verify": "Transcribe c. 62r-v; frequency analysis in Italian; use the clear siblings cc. 60-63 for names (Bonsi's supplica, the piombo).",
+   "links": [
+    {
+     "label": "BNCF Teca images (seq. 123)",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612825"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 121-125), c. 62r-v and the neighbouring cc. 61r, 61v, 63r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 62r: about 20 lines, nearly all cipher, with clear words between ('alla supplica', 'al piombo', 'ordinario', '12 et 14'), the clear date 'Rome xv octobris 1496' and the signature 'Amicus noster'; c. 62v: address 'Egregio ... domino de Bonsis' and docket only",
+     "cipher": "Single-alphabet letter cipher in unfamiliar letter-like signs (Greek-looking forms), continuous lines, word spaces few. Enlarged crops show nothing written between the lines or in the margins. The clear letters of Carlo Martelli on cc. 61r (13 Oct 1496) and 63r (22 Oct 1496) are in clear throughout, and no decipherment is filed with c. 62."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Martelli', 'Bonsi', 'Ginori' (18 Dec 2026): 'Bonsi' and 'Ginori' 0 rows; 'Martelli' 3 rows, all English State Papers of 1584; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Martelli, Bonsi, 1496, Roma: no hit; the Roman 1490s items are other Medici and papal ciphers.",
+     "lasry": "GL.htm: no Martelli, Bonsi or 1496 Florentine item; Lasry's Florentine work in it is the 1478 Acciaiuoli letter and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: Martelli's and Bonsi's private curial correspondence is not in Desjardins-Canestrini (state despatches from France), nor in Lorenzo de' Medici's Lettere (Lorenzo's own letters, ending 1492).",
+     "literature": "Web search 'Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma': a paper on Roman merchants naming Carlo Martelli's account books, and general cipher surveys; no study of this letter."
+    },
+    "key_check": "No key for Martelli or Bonsi held or found in the volume; the clear sibling letters (11 Sept, 13 and 22 Oct 1496) give context and cribs but no gloss. Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli' (catalogue, leads, targets): no hit; no catalogue or lead entry for Martelli or Bonsi.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli'",
+      "result": "no hits in catalogue, leads, targets or sweeps"
+     },
+     {
+      "query": "decode_search.py 'Martelli' 'Bonsi'",
+      "result": "Bonsi 0 rows; Martelli 3 rows, 1584 English State Papers, unrelated"
+     },
+     {
+      "query": "inspection of cc. 61r and 63r (Martelli's clear letters of 13 and 22 Oct 1496) for a decipherment of c. 62r",
+      "result": "both clear letters in full; neither reproduces or glosses the cipher text"
+     },
+     {
+      "query": "WebSearch Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma",
+      "result": "no study or edition of this letter found"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11298,
+   "counted": true,
+   "place": "Florence ('nel bancho')",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1491,
+   "date": "27 Jan 1491 (received 29 Jan, answered 30 Jan)",
+   "title": "Ser Antonio da Colle to Niccolo Michelozzi: clear letter with about ten cipher runs, no decipherment",
+   "correspondents": "Antonio da Colle -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.d (cc. 27-46), c. 40r-v (Manus record 612819; BNCF inv. 3422135)",
+   "folio_note": "c. 40r viewed: about 32 lines of clear text with about ten short runs (3-20 signs) of letters, digits and symbols; no gloss",
+   "cls": "B",
+   "status": "Manus: 'Carteggio, 40r-v [cifrata]'; the summary says the writer avoids naming people (Todi, Perugia). Scan viewed.",
+   "why": "Short runs in clear context (Todi, the castellan, Perugia); a likely member of the Medici-chancery family with the 1480s-90s Ginori Conti letters, so a shared key would read several pieces at once.",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image (c. 40r)",
+   "verify": "Transcribe the runs and test against the 29.114.a keys and the 29.140 / 29.137 systems.",
+   "links": [
+    {
+     "label": "BNCF Teca images (seq. 79)",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612819"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.d (Teca idr BNCF0003832102, seq. 79-80), c. 40r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 40r: about 32 lines of clear text with eight to ten short cipher runs (3 to 20 signs each) at lines near the middle and foot; c. 40v: address to Niccolo Michelozzi and docket, with show-through",
+     "cipher": "Short runs of mixed signs (the 'division' sign, digits, Greek-like letters) set in a clear Italian letter, in the writer's hand. Enlarged crops show no interlinear or marginal gloss, and no decipherment is on cc. 40r-v."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Antonio da Colle', 'Ginori' (18 Dec 2026): 0 rows; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Todi, Perugia, 1491: no hit (the 'Colle' hits are the word 'collection').",
+     "lasry": "GL.htm has no Antonio da Colle or Todi 1491 item (its one Perugia mention is a 1413 captain of Ladislaus of Naples).",
+     "edition": "No edition found: the Michelozzi letters of the 1490s in Ginori Conti 29 are not printed in the Lorenzo de' Medici Lettere (Lorenzo's own letters) and the letter is not in Desjardins-Canestrini (France only).",
+     "literature": "Web search results for Antonio da Colle (Florentine envoy of 1494) found only a catalogue row about Sforza diplomacy, not this letter."
+    },
+    "key_check": "No key held for Antonio da Colle's 1491 cipher; the 29.114.a Florentine key sheets of the same fund were not opened. Not tested.",
+    "duplicates": "known.py 'Antonio da Colle' 'Ginori Conti 29.91' (catalogue, leads, targets): no hit for this letter; the catalogue's Antonio da Colle hit is a 1494 report in clear, another document.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91' 'Antonio da Colle'",
+      "result": "no hit for the shelfmark; only the 1494 Sforza report row mentions the name"
+     },
+     {
+      "query": "decode_search.py 'Antonio da Colle'",
+      "result": "0 DECODE records for the term"
+     },
+     {
+      "query": "Tomokiyo italian.htm grep Colle, Todi, Perugia, 1491",
+      "result": "no occurrence of any of the terms"
+     },
+     {
+      "query": "grep of Desjardins-Canestrini vol. II OCR (archive.org gri_33125010469852) for Todi and 'da Colle'",
+      "result": "no occurrence of Todi; no letter of Antonio da Colle"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11299,
+   "counted": true,
+   "place": "Venice",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
+   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
+   "year": 1513,
+   "date": "23 May 1513",
+   "title": "Piero Dovizi da Bibbiena to Niccolo Michelozzi from Venice: one line in cipher and a run of figures on the address leaf",
+   "correspondents": "Piero Dovizi da Bibbiena -> Niccolo Michelozzi",
+   "period": "1497-1559",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.105.b, c. 27r-v (Manus record 610416; BNCF inv. 3422621)",
+   "folio_note": "not viewed; Manus: 'Aggiunge una riga in linguaggio cifrato' and 'A c. 27v ... alcuni numeri, forse un messaggio cifrato'",
+   "cls": "A",
+   "status": "Description only.",
+   "why": "Short, but the ASF Mediceo sweep holds Bibbiena's Venice 1512 letters with sign runs (sweep_2026-11_asf_florence_2 item 189 and the key strip 189 bis), so it can join that family.",
+   "importance": 1,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from the Manus description",
+   "verify": "View c. 27r-v (BNCF0003826394) and compare with ASF MdP 189 / 189 bis.",
+   "links": [
+    {
+     "label": "BNCF Teca images",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826394"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=610416"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.105.b (Teca idr BNCF0003826394, seq. 53-54), c. 27r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+     "extent": "c. 27r: one underlined run of 12 numbers ('9 20 14 12 14 5 x 18 14 11 5 14') in the clear letter, about two-thirds down; c. 27v: the address leaf with a vertical column of about 10 figures and later dockets in the margin",
+     "cipher": "A number cipher: twelve underlined numbers and one letter-like sign in a clear Italian letter of 23 May 1513, set in place of a word or name ('hoggi mi e detto ... vuol essere' followed by the numbers). The column of figures on c. 27v is on the address leaf beside Michelozzi's docket and is not a continuous text. No decipherment is written above the run or elsewhere on the leaf."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Bibbiena' (18 Dec 2026): 0 rows; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Bibbiena, Dovizi, Venezia, 1513: no hit.",
+     "lasry": "GL.htm has no Bibbiena or Dovizi item.",
+     "edition": "Moncallero, Epistolario di Bernardo Dovizi da Bibbiena (1955-65) prints Bernardo's letters, not those of his brother Piero (as established for lead 2352, Piero's letter of 8 Sept 1512, printed by Del Lungo in 1863); no edition of the 23 May 1513 letter found.",
+     "literature": "Web search 'Piero Dovizi da Bibbiena Venezia 1513 Niccolo Michelozzi lettera cifra Bibbiena epistolario': Moncallero and Marini's study of the Bibbiena epistolary; nothing on this letter."
+    },
+    "key_check": "No key held for Piero Dovizi's number code; lead 2352 (his sign-cipher runs of Sept 1512 to the Medici) is a different system and was not tested. The run is 12 numbers, too short to solve alone.",
+    "duplicates": "known.py 'Ginori Conti 29.105' 'Bibbiena': no hit for this shelfmark; the Bibbiena hits are lead 2352 (8 Sept 1512) and Moncallero citations, other documents.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.105' 'Bibbiena'",
+      "result": "no hit for the shelfmark; lead 2352 is a different letter of 1512"
+     },
+     {
+      "query": "decode_search.py 'Bibbiena'",
+      "result": "0 DECODE records for the term"
+     },
+     {
+      "query": "WebSearch Piero Dovizi da Bibbiena Venezia 1513 Niccolo Michelozzi lettera cifra Moncallero",
+      "result": "Moncallero edition (Bernardo's letters) and Marini's study; nothing on this letter"
+     },
+     {
+      "query": "inspection of c. 27v for a key or a gloss of the figures",
+      "result": "column of figures beside the docket; no letters written against them"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (Ginori Conti vetting)"
+   },
+   "repository": "bncf"
+  },
+  {
+   "id": 11319,
+   "counted": true,
+   "year": 1662,
+   "date": "c. 1662-1663 (pencil note 'kb. 1662-1663' on R4947)",
+   "title": "Letters to Ebeni Istvan in a sign cipher of invented characters (Benigni 06-01, 06-02, 07-01)",
+   "correspondents": "unnamed writer -> Ebeni Istvan",
+   "place": "Transylvania",
+   "language": "Hungarian (cipher; clear greeting 'Edes Ebeni uram')",
+   "region": "Central Europe",
+   "period": "1651-1700",
+   "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_06-01, Benigni_06-02, Benigni_07-01 (DECODE R4945, R4946, R4947)",
+   "folio_note": "R4945: P1 a letter with about 12 lines of continuous invented signs at the foot, P2 a full page of about 30 lines of signs under a clear heading 'Ebeni Istvan ...' and the pencil note 1662-1663, a third photograph of the folded cover; R4946: the cover 'Ebeni Istvan ...' and a full page of about 20 lines of signs under a clear greeting; R4947: a full page of about 25 lines of signs (folio mark 50, pencil '1662-1663'), a continuation of 8 lines on P2, the cover on P3 reading 'Nemzetes Ebeni Istvan uramnak adassek' with the endorsement 'Lre Simonis Kemeny' and a black seal",
+   "cls": "B",
+   "status": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+   "why": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+   "importance": 4,
+   "solvability": 4,
+   "difficulty": 3,
+   "score_note": "Three letters in one hand and one sign set (as far as the first pages show); 25 dense lines on R4947 alone gives enough text for a homophonic solver in Hungarian.",
+   "verify": "Transcribe R4947's 25 lines and run a Hungarian homophonic solver; the 'Edes Ebeni uram' greeting and 'uram' endings are cribs; check against the Teleki keys (DECODE R647-R651, R665-R673).",
+   "links": [
+    {
+     "label": "DECODE R4945",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4945"
+    },
+    {
+     "label": "DECODE R4946",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4946"
+    },
+    {
+     "label": "DECODE R4947",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4947"
+    }
+   ],
+   "seen": "image",
+   "source": "DECODE residue sweep, 18 Dec 2026",
+   "prior_art": "unvetted (edition not opened)",
+   "needs_archive_scan": "no",
+   "access_note": "DECODE JPGs via cookie (photographs of the leaves, about 1,950 px)",
+   "access": "online",
+   "decode_ids": [
+    4945,
+    4946,
+    4947
+   ],
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (wave 3 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "DECODE R4945 P1, P2 and the cover photograph, R4946 P1-P2 and R4947 P1-P3 downloaded at 1,944-2,816 px and viewed on 18 Dec 2026 as whole pages at about 1,100 px high (signs about 15 px tall, so interlinear words would show); the covers enlarged to read the addresses",
+     "extent": "Three letters: R4945 about 12 lines (P1) plus about 30 lines (P2); R4946 about 20 lines; R4947 about 25 plus 8 lines; all continuous sign text, clear only the greetings and covers",
+     "cipher": "Continuous lines of invented signs (Greek-like letters with 7, 9, x and ligatures, one sign per letter or syllable, no word spaces cleared) under a clear Hungarian greeting 'Edes Ebeni uram'; the leaves are fully photographed and carry no plaintext above, between or after the sign lines, and no key sheet appears among the photographs."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A, R4953/R4954 key records for Benigni_26 in Hungarian plaintext (18 Dec 2026).",
+     "tomokiyo": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+     "lasry": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+     "edition": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+     "literature": "For DECODE R4945-R4947 (Ebeni sign-cipher letters), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+    },
+    "key_check": "No key for this sign alphabet found in the volume or in print; the only Benigni key records on DECODE (R4953, R4954, Benigni_26) belong to another letter and a number system. The Teleki keys of the 1660s (DECODE R647-R651, R665-R673) are number and sign systems of a different family and were not tested.",
+    "duplicates": "Searched catalogue, leads and targets for Ebeni, Benigni and Sibiu on 18 Dec 2026: none; catalogue 279 and 1615 are Cluj Bethlen/Kemeny material, not this collection.",
+    "searches": [
+     {
+      "query": "Lang, Real Life Cryptology, Google Books in-book search 'Benigni', 'Ebeni', 'Mindenberg'",
+      "result": "No result for any of the three names, so the monograph does not discuss these letters."
+     },
+     {
+      "query": "Lang, Real Life Cryptology, in-book search 'Teleki' and 'Apafi' (8 pages each)",
+      "result": "Snippets concern keys and nomenclators printed from Teleki's letters and Apafi's correspondence; none describes sign-alphabet letters to Ebeni or the Benigni collection."
+     },
+     {
+      "query": "decode_search.py 'Ebeni' and 'Benigni'",
+      "result": "Ebeni 0 rows; Benigni R4953-R4957 all N/A with no decipherment for R4945-R4947."
+     },
+     {
+      "query": "Photographs of R4945-R4947 searched for interlinear or marginal plaintext",
+      "result": "None on any of the seven photographs; only the clear greeting, the cover address and the pencil date 1662-1663."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "anr-cluj"
+  },
+  {
+   "id": 11320,
+   "counted": true,
+   "year": 1662,
+   "date": "undated (c. 1660s-1680s by hand)",
+   "title": "Hungarian letter wholly in a number cipher of compound figures, one full leaf of about 40 lines plus a closing block (Benigni 02, nr. 118)",
+   "correspondents": "unknown",
+   "place": "Transylvania",
+   "language": "Hungarian (cipher plus clear address)",
+   "region": "Central Europe",
+   "period": "1651-1700",
+   "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_02 and Benigni_2.cs nr. 118-119 (DECODE R4943, R4818)",
+   "folio_note": "R4943 P3: a full leaf numbered 118 in pencil, about 40 lines of figures (multiples of 100 and 500 with 2-digit numbers) with no clear text; P1: the closing block of about 6 lines, the leaf folded; P2: the cover 'Tekintetes Nemzetes Biro ... Pal uramnak ... adassek' with a red seal. R4818 P2-P4 show the same leaf and cover in other photographs (P2 is byte-identical in size to R4943 P1) and one blank folded sheet",
+   "cls": "B",
+   "status": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
+   "why": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "About 100 figures on the page seen; the hundreds look like a doubling or a nomenclator layer.",
+   "verify": "Transcribe the 6 lines; test a two-layer number key.",
+   "links": [
+    {
+     "label": "DECODE R4943",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4943"
+    },
+    {
+     "label": "DECODE R4818",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4818"
+    }
+   ],
+   "seen": "image",
+   "source": "DECODE residue sweep, 18 Dec 2026",
+   "prior_art": "unvetted (edition not opened)",
+   "needs_archive_scan": "no",
+   "access_note": "DECODE JPGs via cookie",
+   "access": "online",
+   "decode_ids": [
+    4943,
+    4818
+   ],
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (wave 3 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "DECODE R4943 P1-P3 (1,944 x 2,592 px) and R4818 P2-P4 (same size) downloaded and viewed on 18 Dec 2026 at about 1,100 px high; R4818 P2 is the same photograph as R4943 P1, P3 and P4 views of the same leaf and a blank folded sheet",
+     "extent": "One letter: a full leaf of about 40 lines of figures (R4943 P3, pencil number 118) and a closing block of about 6 lines (P1), with a clear Hungarian cover address",
+     "cipher": "Figures run together without separators in groups of 1 to 3 digits, with 100, 200, 400, 500 as very frequent units (they look like a second layer or nulls), a few clear letters among them; no letters or words written above the figures, no key sheet in the photographs."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4943 or R4818; no record under the cover address.",
+     "tomokiyo": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+     "lasry": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+     "edition": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+     "literature": "For DECODE R4943/R4818 (compound-figure letter), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+    },
+    "key_check": "No key found in the volume or in print and none tested; the figure set is unlike the Teleki 1678 number keys K1-K4 of targets/teleki1678 (2-digit homophones), so they were not applied.",
+    "duplicates": "R4818 and R4943 are the same letter in different photographs (shown above); no catalogue entry, lead or target for Benigni 02 nr. 118 (searched 18 Dec 2026).",
+    "searches": [
+     {
+      "query": "Lang, Real Life Cryptology, in-book search 'Sibiu OR Hermannstadt OR Nagyszeben' and 'Mindenberg'",
+      "result": "No result: the monograph names neither the Sibiu archive nor the Benigni von Mindenberg collection, so it holds no reading of this leaf."
+     },
+     {
+      "query": "Lang, Real Life Cryptology, in-book search 'Apafi'",
+      "result": "8 pages on Apafi's keys and nomenclators (e.g. 'frontier militia' in the keys); no figures of this type quoted."
+     },
+     {
+      "query": "decode_search.py 'Benigni' and the address words 'Biro', 'Pal'",
+      "result": "Only R4953-R4957 (key records and N/A letters); no decipherment of R4943 or R4818."
+     },
+     {
+      "query": "Photographs R4943 P1-P3, R4818 P2-P4 searched for interlinear or marginal plaintext",
+      "result": "None: figures only, with the clear address, a pencil number 118 and a red seal."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "anr-cluj"
+  },
+  {
+   "id": 11321,
+   "counted": true,
+   "year": 1681,
+   "date": "c. 1681 (blue archive slip on the photograph reads 'aprilie 20-29 1681')",
+   "title": "Hungarian letter in number cipher with clear words inside (Benigni 05)",
+   "correspondents": "unknown",
+   "place": "Transylvania",
+   "language": "Hungarian (cipher with clear words 'ugy hallok', 'akar', 'hogy', 'mert')",
+   "region": "Central Europe",
+   "period": "1651-1700",
+   "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE R4944)",
+   "folio_note": "R4944 P1: one slip of 9 lines of comma-separated figures with clear Hungarian words ('ugy hallok', 'akar', 'hogy', 'mert', 'igen'); P2: the second side, about 16 lines of the same, with an initial 'R.' (or 'P.') used as a sign in the text; the blue archive slip 'aprilie 20-29 1681' lies beside it",
+   "cls": "B",
+   "status": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+   "why": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "About 150 figures with clear Hungarian words between them (good cribs); same family of number keys as the 1678 Teleki letters (catalogue 2218).",
+   "verify": "Compare the figure set (10-30, 40, 60, 83, 88, 11) with the K1-K4 keys of targets/teleki1678; transcribe all 9 lines.",
+   "links": [
+    {
+     "label": "DECODE R4944",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/4944"
+    }
+   ],
+   "seen": "image",
+   "source": "DECODE residue sweep, 18 Dec 2026",
+   "prior_art": "unvetted (edition not opened)",
+   "needs_archive_scan": "no",
+   "access_note": "DECODE JPGs via cookie",
+   "access": "online",
+   "decode_ids": [
+    4944
+   ],
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (wave 3 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "DECODE R4944 P1 and P2 (2,816 x 2,112 px) downloaded and viewed on 18 Dec 2026 as whole pages at about 1,100 px high; figures about 12 px tall and readable",
+     "extent": "One slip written on both sides: about 9 lines on P1 and about 16 lines on P2, about 350 figures in all, with clear Hungarian words between them",
+     "cipher": "Figure groups of 1 to 2 digits separated by commas (3, 11, 15, 20, 23, 25, 30, 40, 60, 83, 88 recur) with whole Hungarian words written in clear between them; no plaintext above the figures; no key sheet in the photographs."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4944; R4953/R4954 are the Benigni_26 key records for another letter.",
+     "tomokiyo": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+     "lasry": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+     "edition": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+     "literature": "For DECODE R4944 (number cipher with clear Hungarian words), one search run for the whole Benigni group: Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+    },
+    "key_check": "Not tested: the figure set (2-digit numbers 3-88 with commas) resembles the Teleki 1678 number keys (targets/teleki1678 K1-K4) but no table links it to this slip; a held key never blocks, so this stays open.",
+    "key_held": "targets/teleki1678 (K1-K4, number keys of the Teleki circle, 1678): the nearest known system; not applied here and not shown to belong with this slip.",
+    "duplicates": "No catalogue entry, lead or target for Benigni_05 or this slip (searched 18 Dec 2026); the Teleki 1678 letters (catalogue 2218) are a different series.",
+    "searches": [
+     {
+      "query": "Lang, Real Life Cryptology, in-book search 'Teleki' (8 pages) for number keys of the 1670s-80s",
+      "result": "Snippets name Teleki's claves and the problem of the absent clavis; they describe his own letters and give no table matching this slip."
+     },
+     {
+      "query": "Lang, Real Life Cryptology, in-book search 'Ebeni' and 'Benigni' and 'Mindenberg'",
+      "result": "0 results each, so the monograph does not discuss the Benigni collection."
+     },
+     {
+      "query": "decode_search.py 'Benigni' with the dating words 'aprilie 1681'",
+      "result": "Only R4953-R4957; nothing for Benigni_05 or the slip of April 1681."
+     },
+     {
+      "query": "Photographs R4944 P1-P2 searched for interlinear plaintext",
+      "result": "None: the clear words between the figures are part of the message, there is no gloss above them."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "anr-cluj"
+  },
+  {
+   "id": 11344,
+   "counted": true,
+   "year": 1718,
+   "date": "2 Feb 1718",
+   "title": "Abbe du Bourg (Radiguet), Vienna, to Abbe Dubois, 2 Feb 1718, 'part Cypher': about 140 bare number groups after a clear opening, copy in the intercepted correspondence (BL Add MS 61574 ff. 173-174)",
+   "correspondents": "Abbe Jean-Baptiste Radiguet du Bourg, French chargé d'affaires at Vienna -> Abbe Dubois",
+   "place": "Vienna",
+   "language": "French (numerical cipher, numbers 1 to about 560)",
+   "region": "France",
+   "period": "1701-1800",
+   "shelfmark": "British Library, Add MS 61574 ff. 173-174 (DECODE R8086)",
+   "folio_note": "3 images: f. 173 (clear French about the peace proposals of the Porte and the Congress, then 'J'ay appris Monsieur que parmy la 36.75.' and five lines of numbers, about 60 groups), the docket leaf ('Vienne 2 fevr 1718 a Mons. l'abbe du Bois, du Mr du Bourg, NB part Cypher'), and f. 174 (seven lines of numbers, about 80 groups, closing formula and signature in clear).",
+   "cls": "C",
+   "status": "Bare on all three images seen at 1800 px from 3000x4000, 18-19 Dec 2026: no plaintext above, between or after the number lines, whereas the sibling letters of Chateauneuf, La Marck, Rottembourg and Poussin in the volume carry a clerk's interlined plaintext. Du Bourg wrote only this one letter in the volume, so no gloss of his own key survives in it; its key must be found from the text itself or from the ministry's other du Bourg letters.",
+   "why": "A despatch of the French agent at Vienna to Dubois during the Quadruple Alliance negotiation (Porte, Congress of Passarowitz, Emperor's forces in Italy), with the secret passage after 'parmy la' left bare in the intercept copy.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the images seen 19 Dec 2026: about 140 groups of a one-to-three-digit nomenclator in one hand, in a known context (the clear opening says what the letter is about), which gives cribs for names and places.",
+   "verify": "Transcribe the number groups of ff. 173-174; compare with the glossed numbers of the sibling letters in Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin: one nomenclator may be shared by the ministry) and with du Bourg's cipher letters to Gualterio (BL Add MS 20335, 1716-19, partly in cipher).",
+   "links": [
+    {
+     "label": "DECODE record 8086",
+     "href": "https://de-crypt.org/decrypt-web/RecordsView/8086"
+    },
+    {
+     "label": "BL catalogue, Add MS 61574 (searcharchives)",
+     "href": "https://searcharchives.bl.uk/catalog/040-001950571"
+    }
+   ],
+   "seen": "image",
+   "source": "DECODE residue sweep follow-up, wave 3 vetting, 19 Dec 2026",
+   "prior_art": "DECODE R8086 status N/A, no decryption text; no du Bourg record with a decipherment on DECODE; Tomokiyo, Lasry and editions: nothing for du Bourg 1718 found.",
+   "needs_archive_scan": "no",
+   "access_note": "DECODE (login, cookie); BL images are not public domain",
+   "access": "online",
+   "decode_ids": [
+    8086
+   ],
+   "key_in_volume": "The 35 sibling letters of Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin) are glossed in a clerk's hand and give partial numerical nomenclators for other correspondents; none is du Bourg's, so nothing here is a key for this letter. Not tested.",
+   "vetting": {
+    "date": "2026-12-18",
+    "by": "dbourdeau with Claude (wave 3 vetting)",
+    "seen": {
+     "kind": "scan",
+     "where": "DECODE R8086 (images I36565 P1-P3), British Library Add MS 61574 ff. 173-174, viewed at 1800 px from 3000x4000, 19 Dec 2026",
+     "extent": "About 140 number groups: f. 173 one clear half page, 'la 36.75.' and five lines of about 12 groups; f. 174 seven lines of about 11 groups, then the closing formula and signature in clear.",
+     "cipher": "Numerical nomenclator (numbers 1 to about 560 separated by full stops) inside a clear French letter; the numbers are bare, with no plaintext written above, beside or after them and no facing clear copy, unlike the glossed sibling letters in the same volume."
+    },
+    "prior_art": {
+     "decode": "R8086 status N/A with no decryption file; DECODE keyword search for 'du Bourg' returns only R8086 for this correspondent and 'Dubois' no 1718 record (decode_search.py, 19 Dec 2026).",
+     "tomokiyo": "Tomokiyo's GL.htm and french.htm fetched and searched for Bourg, Dubois, Chateauneuf and 1718: no mention.",
+     "lasry": "Not on Lasry's GL.htm list and nothing under du Bourg in docs/lasry/ (grepped).",
+     "edition": "No printed edition of du Bourg's Vienna despatches of 1718 found; the BL catalogue calls the volume intercepted correspondence, 'partly cipher, copy' (searcharchives.bl.uk 040-001950571); Bourgeois, La diplomatie secrete au XVIIIe siecle, vol. 1, covers the period from the Quai d'Orsay originals and was not opened here.",
+     "literature": "Web search on du Bourg, Vienna, 1718, Dubois and cipher found only catalogue records (BL, TNA SP 78/170 for 1720-21) and no study of this cipher."
+    },
+    "key_check": "No key tried. The glossed numbers of the sibling letters belong to other correspondents' nomenclators and were not compared number by number; the ministry may have given du Bourg a table of his own.",
+    "key_in_volume": "The 35 sibling letters of Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin) are glossed in a clerk's hand and give partial numerical nomenclators for other correspondents; none is du Bourg's, so nothing here is a key for this letter. Not tested. Earlier grouping: CATALOGUE.md (22 Sept 2026 cleanup) moved a removed catalogue entry 294, the twelve unglossed Add MS 61574 despatches (R8052 ... R8086-R8088), to the 'readable with keys in hand' list, on the view that the 26 glossed sibling records give their key; this pass found du Bourg's letter is the only one by him in the volume, so whether his code is the one glossed in the siblings is unchecked. Recorded here as a held key, which does not block (README Conventions).",
+    "duplicates": "known.py '61574' 'du Bourg' 'R8086': only the Dubois volume row of the DECODE residue sweep (candidates_B, verdict partly_read, which lists R8086 as bare) and CATALOGUE.md's note on catalogue 294 (keys-in-hand list, plaintext over 26 siblings, R8086 named among twelve unglossed despatches); no entry or lead has R8086 as its own row. Not in catalogue.json (entry 294 was removed in Sept 2026); lead 11327 is the Add MS 61574 group row (partly_read), this row splits R8086 out of it.",
+    "searches": [
+     {
+      "query": "known.py '61574' 'du Bourg' 'R8086'",
+      "result": "Only the volume-level residue row and the CATALOGUE.md note on catalogue 294 mention R8086; no separate entry or lead for this letter."
+     },
+     {
+      "query": "decode_search.py 'du Bourg' 'Dubois'",
+      "result": "R8086 is the only record for du Bourg; no DECODE record carries a decipherment of a du Bourg letter."
+     },
+     {
+      "query": "web: du Bourg Vienna 1718 despatch Dubois cipher 'Add MS 61574'",
+      "result": "BL catalogue lists f. 173 as 'partly cipher, copy' in the intercepted correspondence; no decipherment or edition is named."
+     },
+     {
+      "query": "web: du Bourg French envoy Vienna 1717 1718 Dubois cipher decipherment edition",
+      "result": "Only catalogue records (BL, TNA SP 78/170 of 1720-21) and Bourgeois's survey turned up; no study or edition of this cipher."
+     }
+    ],
+    "verdict": "open"
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bl"
   }
  ]
 }

@@ -1,0 +1,3685 @@
+[
+ {
+  "year": 1458,
+  "date": "winter 1457-58 to Jan 1459 (inferred)",
+  "title": "Federico da Montefeltro to Francesco Sforza, and Jacopo Piccinino's letter of 5 December in Federico's key (cart. 1598 sign family F)",
+  "correspondents": "Federico da Montefeltro; Jacopo Piccinino -> Francesco Sforza",
+  "place": "Urbino / Milan",
+  "language": "Italian (cipher)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 81, 82, 85, 89 (DECODE R5555, R5556, R5559, R5563)",
+  "folio_note": "R5555 one page headed 'duplicata'; R5556 a full page plus a separate slip in another hand; R5559 a full page; R5563 two pages (a 'copia' with clear passages)",
+  "cls": "A",
+  "status": "Already read in this repository (targets/montefeltro1458, read after matching with Albertoni 97 f. 75r, 17 Dec 2026). Images viewed 18 Dec 2026: invented signs (v, divide, infinity, o-o, hash, plus), no decipherment written on the leaves, clear 'duplicata' and 'copia' labels only.",
+  "why": "Already read in this repository (targets/montefeltro1458, read after matching with Albertoni 97 f. 75r, 17 Dec 2026). Images viewed 18 Dec 2026: invented signs (v, divide, infinity, o-o, hash, plus), no decipherment written on the leaves, clear 'duplicata' and 'copia' labels only.",
+  "importance": 1,
+  "solvability": 5,
+  "difficulty": 1,
+  "score_note": "Not open: written up as montefeltro1458 (catalogue 2633, SOLVED_CATALOGUE 733).",
+  "verify": "Nothing to do; the page is docs/montefeltro1458.html.",
+  "links": [
+   {
+    "label": "DECODE R5555",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5555"
+   },
+   {
+    "label": "DECODE R5556",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5556"
+   },
+   {
+    "label": "DECODE R5559",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5559"
+   },
+   {
+    "label": "DECODE R5563",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5563"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "read: targets/montefeltro1458, SOLVED_CATALOGUE 733",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE image PDFs, no login beyond the DECODE cookie",
+  "access": "online",
+  "decode_ids": [
+   5555,
+   5556,
+   5559,
+   5563
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5555, R5556, R5559, R5563 PDFs rendered at 200 dpi and read from the first page of each",
+    "extent": "Four letters, about 8, 25, 23 and 60 cipher lines",
+    "cipher": "Cipher in geometric invented signs; R5563 has clear Italian passages between cipher runs and a 'Copia' heading; no decipherment above or beside the signs on any leaf."
+   },
+   "prior_art": {
+    "decode": "DECODE status N/A (4) on all four; no decryption file; decode_search 'Pisa/Benigni' unrelated. The family is read by the project, not on DECODE.",
+    "tomokiyo": "Tomokiyo italian.htm lists no Montefeltro 1458 reading (checked in the 2026 sweeps recorded in targets/sforza1598/NOTES.md); not refetched here.",
+    "lasry": "docs/lasry/ has no Sforza 1458 folder; no Lasry reading known.",
+    "edition": "Ungedruckte Akten / Sforza carteggi not opened here; the repository reading cites Albertoni 97 f. 75r as key.",
+    "literature": "Repository write-up cites the contributor's records; no web search repeated for a read target."
+   },
+   "key_check": "Key found: Cremona, Albertoni 97 f. 75r (Federico's key of 10 June 1457), applied; the repository reading reproduces it row for row.",
+   "duplicates": "known.py and grep: all four ids appear in targets/montefeltro1458 and catalogue 2633 (now SOLVED_CATALOGUE 733).",
+   "searches": [
+    {
+     "query": "known.py 'R5530', 'Sfondrato', 'Simonetta' and grep of targets/*/NOTES.md for each DECODE id",
+     "result": "the ids sit in targets/sforza1598/NOTES.md and in the target named in the verdict; CATALOGUE.md lines for entries 2633/2640 and SOLVED_CATALOGUE.md rows 732/733 list them as read"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1458,
+  "date": "c. 1455-58 (two in summer 1458, inferred)",
+  "title": "Francesco Sforza to Otto del Carretto in Rome (cart. 1598 sign family M)",
+  "correspondents": "Francesco Sforza -> Otto del Carretto",
+  "place": "Milan -> Rome",
+  "language": "Italian (cipher)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 12, 13, 56 (DECODE R5486, R5487, R5530)",
+  "folio_note": "R5486 and R5487 one page each headed 'Dux Mediolani', signed 'Cichus' (Simonetta); R5530 has the cipher block at the top and a clear decipherment of the time written under the signature",
+  "cls": "A",
+  "status": "Already read here (targets/ottocarretto1458, key Albertoni 97 f. 69v). R5530 carries a contemporary clear text under the cipher (viewed 18 Dec 2026), which is why it is not open.",
+  "why": "Already read here (targets/ottocarretto1458, key Albertoni 97 f. 69v). R5530 carries a contemporary clear text under the cipher (viewed 18 Dec 2026), which is why it is not open.",
+  "importance": 1,
+  "solvability": 5,
+  "difficulty": 1,
+  "score_note": "Not open: written up as ottocarretto1458 (catalogue 2640, SOLVED_CATALOGUE 732).",
+  "verify": "Nothing to do.",
+  "links": [
+   {
+    "label": "DECODE R5486",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5486"
+   },
+   {
+    "label": "DECODE R5487",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5487"
+   },
+   {
+    "label": "DECODE R5530",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5530"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "read: targets/ottocarretto1458, SOLVED_CATALOGUE 732",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE image PDFs via cookie",
+  "access": "online",
+  "decode_ids": [
+   5486,
+   5487,
+   5530
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5486, R5487, R5530 PDFs at 200 dpi, whole pages",
+    "extent": "Three letters, 17, 18 and 8 cipher lines",
+    "cipher": "Bracket and bz-ligature signs with word marks, headed 'Dux Mediolani' and signed Cichus; R5530's lower half is a clear decipherment in a chancery hand (Guido da Risignono, duke of Modena, secrecy)."
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4), no decryption file attached to any of the three.",
+    "tomokiyo": "Tomokiyo italian.htm: no Del Carretto 1458 reading; not refetched here.",
+    "lasry": "No Lasry item on Del Carretto 1458 in docs/lasry/.",
+    "edition": "Pastor, Ungedruckte Akten (1904) is cited by the repository target; not opened here.",
+    "literature": "Repository write-up; no new search for a read target."
+   },
+   "key_check": "Key Albertoni 97 f. 69v (Cum d. Otone de Carreto), applied by the contributor; reproduced in the repository.",
+   "duplicates": "grep: ids in targets/ottocarretto1458, targets/sforza1598, catalogue 2640 (read).",
+   "searches": [
+    {
+     "query": "known.py 'R5530', 'Sfondrato', 'Simonetta' and grep of targets/*/NOTES.md for each DECODE id",
+     "result": "the ids sit in targets/sforza1598/NOTES.md and in the target named in the verdict; CATALOGUE.md lines for entries 2633/2640 and SOLVED_CATALOGUE.md rows 732/733 list them as read"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1477,
+  "date": "5 December (year inferred 1470s-80s)",
+  "title": "Informer at Sarzana to a Sforza minister: seven cipher letters (cart. 1598 sign family B)",
+  "correspondents": "unnamed informer -> unnamed Sforza correspondent (Nicodemo, Ludovico, Tomasino named)",
+  "place": "Sarzana (Sarsane)",
+  "language": "Italian (cipher)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 88, 98, 99, 101, 102, 103, 112 (DECODE R5562, R5572, R5573, R5575, R5576, R5577, R5586)",
+  "folio_note": "Seven slips and half pages in one hand (x, double-cross, 3, barred m, pp, k), no word division; R5577 has a clear docket strip",
+  "cls": "A",
+  "status": "Already worked here: targets/sarzana1477 reads all seven letters with a ciphertext-only key (read in part, 0.897). Not re-viewed in this sweep; the repository work on the DECODE PDFs found one hand and no decipherment on the leaves.",
+  "why": "Already worked here: targets/sarzana1477 reads all seven letters with a ciphertext-only key (read in part, 0.897). Not re-viewed in this sweep; the repository work on the DECODE PDFs found one hand and no decipherment on the leaves.",
+  "importance": 1,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "Not open: written up as sarzana1477 (read in part).",
+  "verify": "Nothing to do.",
+  "links": [
+   {
+    "label": "DECODE R5562",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5562"
+   },
+   {
+    "label": "DECODE R5572",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5572"
+   },
+   {
+    "label": "DECODE R5573",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5573"
+   },
+   {
+    "label": "DECODE R5575",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5575"
+   },
+   {
+    "label": "DECODE R5576",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5576"
+   },
+   {
+    "label": "DECODE R5577",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5577"
+   },
+   {
+    "label": "DECODE R5586",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5586"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "partly_read: targets/sarzana1477 (read share 0.897)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDFs via cookie",
+  "access": "online",
+  "decode_ids": [
+   5562,
+   5572,
+   5573,
+   5575,
+   5576,
+   5577,
+   5586
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE PDFs of the seven records, viewed for the repository target on 15 Nov 2026 (not re-viewed 18 Dec)",
+    "extent": "Seven short letters, 6-18 cipher lines each",
+    "cipher": "Letter-like invented signs, continuous, no clear text; the repository decipherment (key recovered from ciphertext) is not on the leaves."
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4), no decryption file.",
+    "tomokiyo": "No Tomokiyo page for Sarzana 1470s informers (not refetched).",
+    "lasry": "No Lasry item.",
+    "edition": "No edition opened; the target dates the letters by names (Corsica, Tomasino) only.",
+    "literature": "Repository write-up docs/sarzana1477.html."
+   },
+   "key_check": "No external key; key recovered from ciphertext (targets/sarzana1477).",
+   "duplicates": "grep: all seven ids in targets/sarzana1477 and targets/sforza1598 (family B).",
+   "searches": [
+    {
+     "query": "known.py 'R5530', 'Sfondrato', 'Simonetta' and grep of targets/*/NOTES.md for each DECODE id",
+     "result": "the ids sit in targets/sforza1598/NOTES.md and in the target named in the verdict; CATALOGUE.md lines for entries 2633/2640 and SOLVED_CATALOGUE.md rows 732/733 list them as read"
+    }
+   ],
+   "verdict": "partly_read"
+  }
+ },
+ {
+  "year": 1453,
+  "date": "January-February 1453",
+  "title": "Tiberto Brandolini to Francesco Sforza, nine cipher letters from Fosa (cart. 1598 sign family C)",
+  "correspondents": "Tiberto Brandolini -> Francesco Sforza",
+  "place": "Fosa near the Mirandola",
+  "language": "Italian (cipher)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 28, 29, 30, 31, 32, 40, 41, 43, 44 (DECODE R5502-R5506, R5514, R5515, R5517, R5518)",
+  "folio_note": "Nine letters of 1-2 pages in one hand (numerals 4/6/8, crosses, inverted T), clear Italian salutation and phrases between runs",
+  "cls": "A",
+  "status": "Already worked here: targets/brandolini1453 (read in part, key from ciphertext, image-checked passes of 7-8 Dec 2026). Not re-viewed in this sweep; the repository work (14-15 Nov and 7-8 Dec 2026) is on the same DECODE PDFs and found no decipherment on the leaves.",
+  "why": "Already worked here: targets/brandolini1453 (read in part, key from ciphertext, image-checked passes of 7-8 Dec 2026). Not re-viewed in this sweep; the repository work (14-15 Nov and 7-8 Dec 2026) is on the same DECODE PDFs and found no decipherment on the leaves.",
+  "importance": 1,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "Not open: written up as brandolini1453.",
+  "verify": "Nothing to do.",
+  "links": [
+   {
+    "label": "DECODE R5502",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5502"
+   },
+   {
+    "label": "DECODE R5503",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5503"
+   },
+   {
+    "label": "DECODE R5504",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5504"
+   },
+   {
+    "label": "DECODE R5505",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5505"
+   },
+   {
+    "label": "DECODE R5506",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5506"
+   },
+   {
+    "label": "DECODE R5514",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5514"
+   },
+   {
+    "label": "DECODE R5515",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5515"
+   },
+   {
+    "label": "DECODE R5517",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5517"
+   },
+   {
+    "label": "DECODE R5518",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5518"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "partly_read: targets/brandolini1453",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDFs via cookie",
+  "access": "online",
+  "decode_ids": [
+   5502,
+   5503,
+   5504,
+   5505,
+   5506,
+   5514,
+   5515,
+   5517,
+   5518
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE PDFs of the nine records (fetched and viewed 14-15 Nov 2026 for the repository target; not re-viewed 18 Dec)",
+    "extent": "Nine letters, about 12 pages",
+    "cipher": "Numeral and cross signs, dense, with clear Italian openings and phrases."
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4), no decryption file.",
+    "tomokiyo": "No Brandolini 1453 item on Tomokiyo italian.htm (not refetched).",
+    "lasry": "No Lasry item.",
+    "edition": "No edition opened.",
+    "literature": "docs/brandolini1453.html; no new search."
+   },
+   "key_check": "Key recovered from ciphertext; PR #825 (prabal-rje) gives an independent second key for R5504 p. 1 and R5505 p. 2.",
+   "duplicates": "grep: ids in targets/brandolini1453 and targets/sforza1598.",
+   "searches": [
+    {
+     "query": "known.py 'R5530', 'Sfondrato', 'Simonetta' and grep of targets/*/NOTES.md for each DECODE id",
+     "result": "the ids sit in targets/sforza1598/NOTES.md and in the target named in the verdict; CATALOGUE.md lines for entries 2633/2640 and SOLVED_CATALOGUE.md rows 732/733 list them as read"
+    }
+   ],
+   "verdict": "partly_read"
+  }
+ },
+ {
+  "year": 1500,
+  "date": "undated",
+  "title": "Sforza chancery key sheet, cart. 1598 no. 3: alphabet with numbers and a list of Swiss names",
+  "correspondents": "unknown",
+  "place": "Milan",
+  "language": "Italian/Latin (key sheet)",
+  "region": "Italy",
+  "period": "unknown",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 3 (DECODE R5477)",
+  "folio_note": "One page: a roman letter alphabet over a second alphabet of numbers and signs, then a list of names (Stuiceri, Grisoni ...) with code values, late 16th-17th c. hand",
+  "cls": "C",
+  "status": "Not a ciphertext: A key sheet: letter alphabet with a name list for Swiss/Grisons names; no ciphertext.",
+  "why": "Not a ciphertext: A key sheet: letter alphabet with a name list for Swiss/Grisons names; no ciphertext.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Key sheet or clear leaf, not a cipher to solve.",
+  "verify": "Use as key material for matching letters in cart. 1597-1598.",
+  "links": [
+   {
+    "label": "DECODE R5477",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5477"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "none",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDF via cookie",
+  "access": "online",
+  "decode_ids": [
+   5477
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5477 PDF rendered at 200 dpi, viewed 18 Dec 2026",
+    "extent": "One page, no ciphertext on it",
+    "cipher": "One page: a roman letter alphabet over a second alphabet of numbers and signs, then a list of names (Stuiceri, Grisoni ...) with code values, late 16th-17th c. hand"
+   },
+   "prior_art": {
+    "decode": "DECODE status N/A (4), no decryption file.",
+    "tomokiyo": "No Tomokiyo item for this sheet (not refetched).",
+    "lasry": "No Lasry item on this key sheet (docs/lasry listing checked 18 Dec 2026).",
+    "edition": "No edition: an internal chancery key sheet.",
+    "literature": "No literature on this sheet; internal Sforza key material."
+   },
+   "key_check": "This is a key (or a letter with its alphabet), not a ciphertext.",
+   "duplicates": "grep for the id: only targets/sforza1598/NOTES.md fetch list.",
+   "searches": [
+    {
+     "query": "grep R5477 in catalogue.json, leads.json, targets/*/NOTES.md",
+     "result": "listed only as a record of the cart. 1598 fetch (key sheet, record_type 2)"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1500,
+  "date": "undated",
+  "title": "Sforza chancery key sheet, cart. 1598 no. 4: 'Pam com. cifra' nomenclator, codes L20-L35",
+  "correspondents": "unknown",
+  "place": "Milan",
+  "language": "Italian/Latin (key sheet)",
+  "region": "Italy",
+  "period": "unknown",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 4 (DECODE R5478)",
+  "folio_note": "One page headed 'Pam. Comi. Cifra', nomenclator values L20 (Papa) to L35 (Pam Comes) for Imperator, Re de Franza, Grisones etc., and a sign alphabet along the foot",
+  "cls": "C",
+  "status": "Not a ciphertext: A nomenclator key sheet; no ciphertext.",
+  "why": "Not a ciphertext: A nomenclator key sheet; no ciphertext.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Key sheet or clear leaf, not a cipher to solve.",
+  "verify": "Use as key material for matching letters in cart. 1597-1598.",
+  "links": [
+   {
+    "label": "DECODE R5478",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5478"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "none",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDF via cookie",
+  "access": "online",
+  "decode_ids": [
+   5478
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5478 PDF rendered at 200 dpi, viewed 18 Dec 2026",
+    "extent": "One page, no ciphertext on it",
+    "cipher": "One page headed 'Pam. Comi. Cifra', nomenclator values L20 (Papa) to L35 (Pam Comes) for Imperator, Re de Franza, Grisones etc., and a sign alphabet along the foot"
+   },
+   "prior_art": {
+    "decode": "DECODE status N/A (4), no decryption file.",
+    "tomokiyo": "No Tomokiyo item for this sheet (not refetched).",
+    "lasry": "No Lasry item on this key sheet (docs/lasry listing checked 18 Dec 2026).",
+    "edition": "No edition: an internal chancery key sheet.",
+    "literature": "No literature on this sheet; internal Sforza key material."
+   },
+   "key_check": "This is a key (or a letter with its alphabet), not a ciphertext.",
+   "duplicates": "grep for the id: only targets/sforza1598/NOTES.md fetch list.",
+   "searches": [
+    {
+     "query": "grep R5478 in catalogue.json, leads.json, targets/*/NOTES.md",
+     "result": "listed only as a record of the cart. 1598 fetch (key sheet, record_type 2)"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1500,
+  "date": "undated",
+  "title": "Sforza chancery clear letter with an alphabet, cart. 1598 no. 5 (France, Navarre, Burgundy, Sigismondo)",
+  "correspondents": "unknown",
+  "place": "Milan",
+  "language": "Italian/Latin (key sheet)",
+  "region": "Italy",
+  "period": "unknown",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 5 (DECODE R5479)",
+  "folio_note": "One page: a two-line alphabet of signs at the head, then a clear Italian news letter (France, the duke of Burgundy, the duke of Milan, 'Sigismondo duc. XXV mila')",
+  "cls": "C",
+  "status": "Not a ciphertext: A clear letter with a cipher alphabet; there is no ciphertext on the leaf.",
+  "why": "Not a ciphertext: A clear letter with a cipher alphabet; there is no ciphertext on the leaf.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Key sheet or clear leaf, not a cipher to solve.",
+  "verify": "Use as key material for matching letters in cart. 1597-1598.",
+  "links": [
+   {
+    "label": "DECODE R5479",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5479"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "none",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDF via cookie",
+  "access": "online",
+  "decode_ids": [
+   5479
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5479 PDF rendered at 200 dpi, viewed 18 Dec 2026",
+    "extent": "One page, no ciphertext on it",
+    "cipher": "One page: a two-line alphabet of signs at the head, then a clear Italian news letter (France, the duke of Burgundy, the duke of Milan, 'Sigismondo duc. XXV mila')"
+   },
+   "prior_art": {
+    "decode": "DECODE status N/A (4), no decryption file.",
+    "tomokiyo": "No Tomokiyo item for this sheet (not refetched).",
+    "lasry": "No Lasry item on this key sheet (docs/lasry listing checked 18 Dec 2026).",
+    "edition": "No edition: an internal chancery key sheet.",
+    "literature": "No literature on this sheet; internal Sforza key material."
+   },
+   "key_check": "This is a key (or a letter with its alphabet), not a ciphertext.",
+   "duplicates": "grep for the id: only targets/sforza1598/NOTES.md fetch list.",
+   "searches": [
+    {
+     "query": "grep R5479 in catalogue.json, leads.json, targets/*/NOTES.md",
+     "result": "listed only as a record of the cart. 1598 fetch (key sheet, record_type 2)"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1500,
+  "date": "undated",
+  "title": "Sforza chancery key sheet, cart. 1598 no. 17: 'Exemplum zifre cum D. Baptista Sfondrato'",
+  "correspondents": "unknown",
+  "place": "Milan",
+  "language": "Italian/Latin (key sheet)",
+  "region": "Italy",
+  "period": "unknown",
+  "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), no. 17 (DECODE R5491)",
+  "folio_note": "One page: a three-row sign alphabet, doubles and a nomenclator (Papa, Re de Franza, Re Ferrando, La Ma Liga, Lorenzo de Medici, Sr de Faenza ...) in the 1480s-90s",
+  "cls": "C",
+  "status": "Not a ciphertext: A key sheet for correspondence with Battista Sfondrato (the Sforza ambassador); a key for any cart. 1598 letter in the same hand, and the family of nomenclator letters still unread there. No ciphertext.",
+  "why": "Not a ciphertext: A key sheet for correspondence with Battista Sfondrato (the Sforza ambassador); a key for any cart. 1598 letter in the same hand, and the family of nomenclator letters still unread there. No ciphertext.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Key sheet or clear leaf, not a cipher to solve.",
+  "verify": "Use as key material for matching letters in cart. 1597-1598.",
+  "links": [
+   {
+    "label": "DECODE R5491",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5491"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "none",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PDF via cookie",
+  "access": "online",
+  "decode_ids": [
+   5491
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5491 PDF rendered at 200 dpi, viewed 18 Dec 2026",
+    "extent": "One page, no ciphertext on it",
+    "cipher": "One page: a three-row sign alphabet, doubles and a nomenclator (Papa, Re de Franza, Re Ferrando, La Ma Liga, Lorenzo de Medici, Sr de Faenza ...) in the 1480s-90s"
+   },
+   "prior_art": {
+    "decode": "DECODE status N/A (4), no decryption file.",
+    "tomokiyo": "No Tomokiyo item for this sheet (not refetched).",
+    "lasry": "No Lasry item on this key sheet (docs/lasry listing checked 18 Dec 2026).",
+    "edition": "No edition: an internal chancery key sheet.",
+    "literature": "No literature on this sheet; internal Sforza key material."
+   },
+   "key_check": "This is a key (or a letter with its alphabet), not a ciphertext.",
+   "duplicates": "grep for the id: only targets/sforza1598/NOTES.md fetch list.",
+   "searches": [
+    {
+     "query": "grep R5491 in catalogue.json, leads.json, targets/*/NOTES.md",
+     "result": "listed only as a record of the cart. 1598 fetch (key sheet, record_type 2)"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1640,
+  "date": "Thirty Years' War period (not dated on the leaves)",
+  "title": "Enciphered manuscript for officers and civil servants: worked example with the plaintext letter under every cipher number",
+  "correspondents": "unknown",
+  "place": "Hesse (Kassel)",
+  "language": "German",
+  "region": "Germany",
+  "period": "1611-1650",
+  "shelfmark": "Hessisches Staatsarchiv Marburg, Bestand 4 d Nr. 1218 (DECODE Hstam_4_d_nr_1218_02)",
+  "folio_note": "Five pages of a numbered homophonic cipher, the plaintext letter written under each number, with code numbers for Regiment 860, Capitain 206, Reuterey 856, Compagnie 240, Commendant 236",
+  "cls": "C",
+  "status": "Not open: every cipher number carries its plaintext letter beneath it, so the text is glossed and the leaves also give code values.",
+  "why": "Not open: every cipher number carries its plaintext letter beneath it, so the text is glossed and the leaves also give code values.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Glossed text, a worked example.",
+  "verify": "Transcribe the glossed text and the code values (a possible key for other Hessian items).",
+  "links": [
+   {
+    "label": "DECODE R4453",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4453"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "no (the plaintext is on the leaves)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPG via cookie",
+  "access": "online",
+  "decode_ids": [
+   4453
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4453 pages 1-5 viewed 18 Dec 2026 at 2,600 px wide",
+    "extent": "Five pages, about 10 lines of 8-10 numbers each",
+    "cipher": "Numbers 16-86 in homophones with a letter written under every one, plus labelled code numbers"
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4) in the metadata, but the leaves carry their own plaintext.",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: no Hessian 1218/1220 item.",
+    "lasry": "docs/lasry/ has no Hessian item for this shelfmark (listing checked 18 Dec 2026).",
+    "edition": "No edition; HStAM Bestand 4 d finding aid on Arcinsys cited in the DECODE record, not opened.",
+    "literature": "One search on 18 Dec 2026 (HStAM 4 d 1218 enciphered Thirty Years' War) found only the Arcinsys entry; nothing printed."
+   },
+   "key_check": "Numbers are glossed letter by letter; the page itself is the key evidence.",
+   "duplicates": "Searched catalogue.json, leads.json and targets for 1218 and Hstam: no entry.",
+   "searches": [
+    {
+     "query": "decode_search 'Hstam' and grep catalogue/leads/targets for 'Hstam_4_d_nr_1218'",
+     "result": "no record other than DECODE; the other Hessian targets (hesse1620, hesse1672, hesse1824) are different shelfmarks"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1700,
+  "date": "early 18th century (Landgrave Karl, not dated)",
+  "title": "Hessian worked example: the Imperial ministry expects letters from the count at The Hague, with the deciphering rule written out",
+  "correspondents": "unknown",
+  "place": "Hesse (Kassel)",
+  "language": "German",
+  "region": "Germany",
+  "period": "1701-1800",
+  "shelfmark": "Hessisches Staatsarchiv Marburg, Bestand 4 d Nr. 1220 (DECODE Hstam_4_d_nr_1220_16)",
+  "folio_note": "One leaf headed 'Exempel': two number lines, then the same lines with false numbers struck and the plaintext letters written above ('Cass. Min. vermuthet baldige Briefe', 'Gr. [name] aus dem Haag')",
+  "cls": "C",
+  "status": "Not open: the leaf states and applies its own decipherment (nulls struck, letters written above).",
+  "why": "Not open: the leaf states and applies its own decipherment (nulls struck, letters written above).",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "A worked example, read on the leaf.",
+  "verify": "Transcribe as a key-method statement.",
+  "links": [
+   {
+    "label": "DECODE R4609",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4609"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "no",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPG via cookie",
+  "access": "online",
+  "decode_ids": [
+   4609
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4609 viewed 18 Dec 2026 at 2,400 px",
+    "extent": "One page, two lines of numbers",
+    "cipher": "Numbers with false numbers underlaid, deciphering written above"
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4) in the metadata, but the leaves carry their own plaintext.",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: no Hessian 1218/1220 item.",
+    "lasry": "docs/lasry/ has no Hessian item for this shelfmark (listing checked 18 Dec 2026).",
+    "edition": "No edition; HStAM Bestand 4 d finding aid on Arcinsys cited in the DECODE record, not opened.",
+    "literature": "One search on 18 Dec 2026 (HStAM 4 d 1218 enciphered Thirty Years' War) found only the Arcinsys entry; nothing printed."
+   },
+   "key_check": "The leaf explains its own system (false numbers struck, letters from the last column).",
+   "duplicates": "grep for 1220 shelfmarks: none in catalogue.",
+   "searches": [
+    {
+     "query": "grep 'Hstam_4_d_nr_1220' in catalogue.json, leads.json, targets",
+     "result": "none"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1700,
+  "date": "undated (French correspondence of Landgrave Karl's time, per DECODE)",
+  "title": "Printed New Year greeting with a cipher text in print ('AS ... AD ...', 'Und diesen Wunsch zum Neuen Jahr, Kan Gott alleine machen wahr')",
+  "correspondents": "unknown (printer's greeting to patrons: 'Deo et Patronis')",
+  "place": "Hesse(?)",
+  "language": "Latin letters in German context",
+  "region": "Germany",
+  "period": "1701-1800",
+  "shelfmark": "Hessisches Staatsarchiv Marburg, Bestand 4 d Nr. 1220 (DECODE Hstam_4_d_nr_1220_10)",
+  "folio_note": "One folded sheet: 'DEO ET PATRONIS', then eight printed lines of comma-separated cipher words (Kisri, asdlf, qsid ...) under 'AS' and 'AD'",
+  "cls": "B",
+  "status": "A printed cipher text in a New Year broadsheet; no decipherment on the sheet. Not solved or tested here. The edition (Arcinsys finding aid, and any printing history) was not opened, so the verdict stays unvetted.",
+  "why": "A printed cipher text in a New Year broadsheet; no decipherment on the sheet. Not solved or tested here. The edition (Arcinsys finding aid, and any printing history) was not opened, so the verdict stays unvetted.",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Printed cipher words in letter groups with digit suffixes; sample is about 100 letters.",
+  "verify": "Try shifts and keyword alphabets on the word-length pattern; find the printing house and year.",
+  "links": [
+   {
+    "label": "DECODE R4603",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4603"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "unvetted (edition not opened)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPG via cookie",
+  "access": "online",
+  "decode_ids": [
+   4603
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4603 viewed 18 Dec 2026 at 2,000 px",
+    "extent": "One sheet, about 100 cipher letters in 40 words",
+    "cipher": "Printed cipher words in Latin letters and digits; the German motto 'Und diesen Wunsch zum Neuen Jahr' is plain."
+   },
+   "prior_art": {
+    "decode": "DECODE N/A (4) in the metadata, but the leaves carry their own plaintext.",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: no Hessian 1218/1220 item.",
+    "lasry": "docs/lasry/ has no Hessian item for this shelfmark (listing checked 18 Dec 2026).",
+    "edition": "No edition; HStAM Bestand 4 d finding aid on Arcinsys cited in the DECODE record, not opened.",
+    "literature": "No literature search beyond the one in prior_art.decode; no printed-cipher broadsheet found."
+   },
+   "key_check": "No key found or tested.",
+   "duplicates": "Searched targets and catalogue for 'Deo et patronis' and 'Wunsch zum Neuen Jahr': nothing.",
+   "searches": [
+    {
+     "query": "grep 'Neuen Jahr' catalogue.json leads.json targets",
+     "result": "no hit"
+    }
+   ],
+   "vetting_note": "Printed edition or Arcinsys context not opened; verdict left unset (edition: Hessian State Archives Marburg finding aid, Bestand 4 d Nr. 1220)."
+  }
+ },
+ {
+  "year": 1662,
+  "date": "c. 1662-1663 (pencil note 'kb. 1662-1663' on R4947)",
+  "title": "Letters to Ebeni Istvan in a sign cipher of invented characters (Benigni 06-01, 06-02, 07-01)",
+  "correspondents": "unnamed writer -> Ebeni Istvan",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher; clear greeting 'Edes Ebeni uram')",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_06-01, Benigni_06-02, Benigni_07-01 (DECODE R4945, R4946, R4947)",
+  "folio_note": "R4945 two photographs (letter with a block of about 12 sign lines at the foot), R4946 a letter addressed 'Ebeni Istvan urnak' with sign lines and a small slip, R4947 a full leaf of about 25 lines of continuous invented signs under the greeting 'Edes Ebeni uram' (folio mark 50)",
+  "cls": "B",
+  "status": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+  "why": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "Three letters in one hand and one sign set (as far as the first pages show); 25 dense lines on R4947 alone gives enough text for a homophonic solver in Hungarian.",
+  "verify": "Transcribe R4947's 25 lines and run a Hungarian homophonic solver; the 'Edes Ebeni uram' greeting and 'uram' endings are cribs; check against the Teleki keys (DECODE R647-R651, R665-R673).",
+  "links": [
+   {
+    "label": "DECODE R4945",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4945"
+   },
+   {
+    "label": "DECODE R4946",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4946"
+   },
+   {
+    "label": "DECODE R4947",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4947"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "unvetted (edition not opened)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie (photographs of the leaves, about 1,950 px)",
+  "access": "online",
+  "decode_ids": [
+   4945,
+   4946,
+   4947
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4945 P1, R4946 P1, R4947 P1 viewed 18 Dec 2026 (R4945 and R4946 as 1,400-px panels of a montage); later pages (P2, P3) not viewed",
+    "extent": "Three letters; R4947 about 25 lines, R4945 and R4946 about 10 lines of signs each",
+    "cipher": "Invented sign alphabet (y/g/d/7-like characters with ligatures), continuous lines, clear salutation only; no decipherment visible."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A with no decryption; R4953/R4954 are Benigni_26 key records (Hungarian plaintext), R4957 Benigni_41 (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: only Dudith (1574-75) as a Hungarian cipher; no Apafi, Teleki, Ebeni, Sibiu or Benigni; the 4 Nov 2026 sweep (catalogue 2218) grepped more Tomokiyo pages with the same result.",
+    "lasry": "docs/lasry/ (listing of 56 folders checked 18 Dec 2026): no Hungarian or Transylvanian item.",
+    "edition": "Not opened: the Benigni von Mindenberg papers (Sibiu State Archives) are not known to be printed; the likely printed context (Erdélyi Orszaggyulesi Emlekek, Szilagyi/Gergely Teleki editions) could not be searched for these items, so the verdict stays unvetted.",
+    "literature": "Web searches 18 Dec 2026 (Hungarian: Ebeni Istvan titkosiras 1662-63 Benigni; Lang, Titkosiras a kora ujkori Magyarorszagon): Lang 2015 (ciphers and Secrets in Early Modern Hungary, AUP 2018) exists, the snippets name no Benigni or Sibiu items; the book's repertory was not searched."
+   },
+   "key_check": "No key found: the only Benigni key records on DECODE are R4953/R4954 (for Benigni_26); the Teleki keys of the 1660s were not compared.",
+   "duplicates": "Searched catalogue.json, leads.json and targets for Ebeni, Benigni, Sibiu: none (catalogue 279 and 1615 say Cluj Bethlen/Kemeny, not this collection).",
+   "searches": [
+    {
+     "query": "decode_search.py 'Ebeni' and 'Benigni'",
+     "result": "Ebeni 0; Benigni R4953-R4957, all N/A"
+    },
+    {
+     "query": "WebSearch Ebeni Istvan titkosiras level 1662 1663 Benigni gyujtemeny Nagyszeben Apafi",
+     "result": "background on Ebeni (privy councillor, d. 1666) and Apafi; no cipher letter or decipherment"
+    }
+   ],
+   "vetting_note": "Printed edition of the Transylvanian correspondence and Lang's repertory (Lang 2015, pp. 286-289 style repertory) not opened; verdict left unset."
+  }
+ },
+ {
+  "year": 1662,
+  "date": "undated (c. 1660s-1680s by hand)",
+  "title": "Number cipher in compound figures (multiples of 100 and 2-digit numbers) closing a Hungarian letter (Benigni 02, nr. 118-119)",
+  "correspondents": "unknown",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher plus clear address)",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_02 and Benigni_2.cs nr. 118-119 (DECODE R4943, R4818)",
+  "folio_note": "A leaf with a clear address ('Mindeszon hit hu ... adassek') and a 6-line block of figures such as 50 13 200 9 32 20 13 200 17 100 400 33 19 ... 100 18 (hundreds as letter or word codes)",
+  "cls": "B",
+  "status": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
+  "why": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "About 100 figures on the page seen; the hundreds look like a doubling or a nomenclator layer.",
+  "verify": "Transcribe the 6 lines; test a two-layer number key.",
+  "links": [
+   {
+    "label": "DECODE R4943",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4943"
+   },
+   {
+    "label": "DECODE R4818",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4818"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "unvetted (edition not opened)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie",
+  "access": "online",
+  "decode_ids": [
+   4943,
+   4818
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4943 P1 viewed 18 Dec 2026 at 1,660 px; R4943 P2-P3 and R4818 P2-P8 not viewed",
+    "extent": "One leaf, about 6 lines of figures (about 100 groups)",
+    "cipher": "Figures run together without separators: groups of 2-3 digits with 100, 200, 400, 500 as frequent units; clear Hungarian address line on the fold."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A with no decryption; R4953/R4954 are Benigni_26 key records (Hungarian plaintext), R4957 Benigni_41 (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: only Dudith (1574-75) as a Hungarian cipher; no Apafi, Teleki, Ebeni, Sibiu or Benigni; the 4 Nov 2026 sweep (catalogue 2218) grepped more Tomokiyo pages with the same result.",
+    "lasry": "docs/lasry/ (listing of 56 folders checked 18 Dec 2026): no Hungarian or Transylvanian item.",
+    "edition": "Not opened: the Benigni von Mindenberg papers (Sibiu State Archives) are not known to be printed; the likely printed context (Erdélyi Orszaggyulesi Emlekek, Szilagyi/Gergely Teleki editions) could not be searched for these items, so the verdict stays unvetted.",
+    "literature": "Web searches 18 Dec 2026 (Hungarian: Ebeni Istvan titkosiras 1662-63 Benigni; Lang, Titkosiras a kora ujkori Magyarorszagon): Lang 2015 (ciphers and Secrets in Early Modern Hungary, AUP 2018) exists, the snippets name no Benigni or Sibiu items; the book's repertory was not searched."
+   },
+   "key_check": "No key found or tested.",
+   "duplicates": "Searched catalogue, leads, targets for Benigni: none; R4818 is the same set of photographs as R4943.",
+   "searches": [
+    {
+     "query": "decode_search.py 'Benigni'",
+     "result": "5 rows, none for R4943"
+    }
+   ],
+   "vetting_note": "Printed edition of the Transylvanian correspondence and Lang's repertory (Lang 2015, pp. 286-289 style repertory) not opened; verdict left unset."
+  }
+ },
+ {
+  "year": 1681,
+  "date": "c. 1681 (blue archive slip on the photograph reads 'aprilie 20-29 1681')",
+  "title": "Hungarian letter in number cipher with clear words inside (Benigni 05)",
+  "correspondents": "unknown",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher with clear words 'ugy hallok', 'akar', 'hogy', 'mert')",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE R4944)",
+  "folio_note": "One slip of 9 lines: figures separated by commas (3, 11, 15, 20, 23, 30, 40, 60, 83, 88 ...) with Hungarian connectives written in clear between them; a Romanian slip of 1681 lies under it",
+  "cls": "B",
+  "status": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+  "why": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "About 150 figures with clear Hungarian words between them (good cribs); same family of number keys as the 1678 Teleki letters (catalogue 2218).",
+  "verify": "Compare the figure set (10-30, 40, 60, 83, 88, 11) with the K1-K4 keys of targets/teleki1678; transcribe all 9 lines.",
+  "links": [
+   {
+    "label": "DECODE R4944",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4944"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "unvetted (edition not opened)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie",
+  "access": "online",
+  "decode_ids": [
+   4944
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4944 P1 viewed 18 Dec 2026 at 2,200 px; P2 not viewed",
+    "extent": "One slip, 9 lines, about 150 figures",
+    "cipher": "Number cipher with comma separators and clear Hungarian words ('ugy hallok', 'akar', 'hogy', 'mert') between figures; no decipherment written above."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A with no decryption; R4953/R4954 are Benigni_26 key records (Hungarian plaintext), R4957 Benigni_41 (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: only Dudith (1574-75) as a Hungarian cipher; no Apafi, Teleki, Ebeni, Sibiu or Benigni; the 4 Nov 2026 sweep (catalogue 2218) grepped more Tomokiyo pages with the same result.",
+    "lasry": "docs/lasry/ (listing of 56 folders checked 18 Dec 2026): no Hungarian or Transylvanian item.",
+    "edition": "Not opened: the Benigni von Mindenberg papers (Sibiu State Archives) are not known to be printed; the likely printed context (Erdélyi Orszaggyulesi Emlekek, Szilagyi/Gergely Teleki editions) could not be searched for these items, so the verdict stays unvetted.",
+    "literature": "Web searches 18 Dec 2026 (Hungarian: Ebeni Istvan titkosiras 1662-63 Benigni; Lang, Titkosiras a kora ujkori Magyarorszagon): Lang 2015 (ciphers and Secrets in Early Modern Hungary, AUP 2018) exists, the snippets name no Benigni or Sibiu items; the book's repertory was not searched."
+   },
+   "key_check": "Not tested: compare with the Teleki keys of 1678 (targets/teleki1678, K1-K4) before treating as new.",
+   "duplicates": "Searched catalogue, leads, targets for Benigni and for this letter: none.",
+   "searches": [
+    {
+     "query": "decode_search.py 'Benigni' and grep teleki1678/NOTES.md for the figure set",
+     "result": "no Benigni record; the Teleki K1-K4 keys are the nearest known number keys"
+    }
+   ],
+   "vetting_note": "Printed edition of the Transylvanian correspondence and Lang's repertory (Lang 2015, pp. 286-289 style repertory) not opened; verdict left unset."
+  }
+ },
+ {
+  "year": 1680,
+  "date": "c. 1680s",
+  "title": "Letter in number cipher with the plaintext letters written above the figures (Benigni 26-01)",
+  "correspondents": "unknown (addressed 'Itt Kelmed uram ...' in the clear passage)",
+  "place": "Transylvania",
+  "language": "Hungarian",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_26-01 (DECODE R4952)",
+  "folio_note": "One leaf, a letter with lines of figures (200, 8, 27, 25 ...) and single letters written above many of them (h, i, r, m, ...); DECODE marks the plaintext language as Hungarian",
+  "cls": "C",
+  "status": "Not open: the plaintext is partly written above the figures on the leaf, and DECODE holds key records R4953 and R4954 for the same Benigni_26 group.",
+  "why": "Not open: the plaintext is partly written above the figures on the leaf, and DECODE holds key records R4953 and R4954 for the same Benigni_26 group.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Glossed figures; keys on DECODE.",
+  "verify": "Compare the gloss with R4953/R4954; transcribe as a read item.",
+  "links": [
+   {
+    "label": "DECODE R4952",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4952"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "no (the plaintext is on the leaf)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPG via cookie",
+  "access": "online",
+  "decode_ids": [
+   4952
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4952 first photograph viewed 18 Dec 2026 at 1,300 px (in a montage); R4953 and R4954 not viewed",
+    "extent": "One leaf, about 5 lines of figures",
+    "cipher": "Number cipher with letters written above the figures (a gloss)."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A with no decryption; R4953/R4954 are Benigni_26 key records (Hungarian plaintext), R4957 Benigni_41 (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: only Dudith (1574-75) as a Hungarian cipher; no Apafi, Teleki, Ebeni, Sibiu or Benigni; the 4 Nov 2026 sweep (catalogue 2218) grepped more Tomokiyo pages with the same result.",
+    "lasry": "docs/lasry/ (listing of 56 folders checked 18 Dec 2026): no Hungarian or Transylvanian item.",
+    "edition": "Not opened: the Benigni von Mindenberg papers (Sibiu State Archives) are not known to be printed; the likely printed context (Erdélyi Orszaggyulesi Emlekek, Szilagyi/Gergely Teleki editions) could not be searched for these items, so the verdict stays unvetted.",
+    "literature": "Web searches 18 Dec 2026 (Hungarian: Ebeni Istvan titkosiras 1662-63 Benigni; Lang, Titkosiras a kora ujkori Magyarorszagon): Lang 2015 (ciphers and Secrets in Early Modern Hungary, AUP 2018) exists, the snippets name no Benigni or Sibiu items; the book's repertory was not searched."
+   },
+   "key_check": "DECODE R4953 and R4954 (Benigni_26-02/03) are key records, not opened here.",
+   "duplicates": "Searched catalogue and targets: none.",
+   "searches": [
+    {
+     "query": "decode_search.py 'Benigni'",
+     "result": "R4953, R4954 are the key records of Benigni_26"
+    }
+   ],
+   "verdict": "read",
+   "vetting_note": "Gloss checked on one photograph only; extent of the gloss not measured."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "30 or 31 (month not read) 1495, Rome",
+  "title": "Letter from the Pisan envoys in Rome to the Anziani of Pisa, with a cipher block in invented signs (R1924)",
+  "correspondents": "Borgundius (Borgognino) ... and Simone Griffo(?) -> Anziani and Council of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa (Divisione A or C, 1494-95 series), letter of Rome, 1495 (DECODE 'Pisa', image 80)",
+  "folio_note": "Page one of eleven photographs: letter with a clear Italian opening, a cipher block of about 8 lines of invented signs (Greek-like, with 7, 8, 9, x), a clear Italian close, date 'Rome die xxx ... 1495', signed by two envoys; the verso is the superscription 'Magnificis ... Dominis Antianis et Consilio civitatis pisarum'",
+  "cls": "B",
+  "status": "Not read as far as checked: the cipher block has no decipherment written above it. This is the first of 18 pages in DECODE 'Pisa' (11 photographs listed); only P1 was viewed, so the other 17 pages are not vetted, and the year of the day-date (1495) was read from the photograph.",
+  "why": "Not read as far as checked: the cipher block has no decipherment written above it. This is the first of 18 pages in DECODE 'Pisa' (11 photographs listed); only P1 was viewed, so the other 17 pages are not vetted, and the year of the day-date (1495) was read from the photograph.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "unvetted (edition not opened)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R1924 P1 viewed 18 Dec 2026 at 2,200 px and the date line cropped at full size; P2-P11 not viewed",
+    "extent": "One letter page, about 8 lines of cipher",
+    "cipher": "Invented signs in continuous lines; clear Italian text before and after; no decipherment on the leaf."
+   },
+   "prior_art": {
+    "decode": "decode_search 'Pisa': 5 rows, none for R1924 (Krakow items only); DECODE record R1924 status N/A, symbol set 8, 18 pages, 'image not in the public domain'.",
+    "tomokiyo": "Tomokiyo habsburg.htm fetched; the italian.htm Pisa section was not rechecked in this sweep.",
+    "lasry": "docs/lasry/ has no Pisa 1495 folder.",
+    "edition": "Not opened: Pisan Anziani letters of 1494-95 are in the Archivio del Comune di Pisa (inventories on aspisa.cultura.gov.it) and a 1940 Bollettino storico pisano article is reported to transcribe some; neither could be opened, so the verdict stays unvetted.",
+    "literature": "One web search 18 Dec 2026 (Pisa Anziani lettera cifrata 1495 Roma ambasciatori): finding aids only, no cipher study."
+   },
+   "key_check": "No key found or tested.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924': no hits; catalogue and leads regex on Pisa/Anziani: no entry.",
+   "searches": [
+    {
+     "query": "WebSearch Archivio di Stato di Pisa Anziani lettera cifrata 1495 Roma",
+     "result": "inventories (Comune Divisione C 1494-95, Anziani copialettere 1496-1509); no cipher study"
+    },
+    {
+     "query": "known.py Pisa 1495 R1924",
+     "result": "no hits"
+    }
+   ],
+   "vetting_note": "Edition (Bollettino storico pisano, Pisan Anziani letters 1494-95) not opened; only page 1 of the record seen."
+  }
+ },
+ {
+  "year": 1645,
+  "date": "21 Jul 1645",
+  "title": "Sir Edward Nicholas (Oxford) to Prince Rupert, 21 Jul 1645: numerical cipher passages, faint pencil interlinear glosses, read in part by others",
+  "correspondents": "Sir Edward Nicholas -> Prince Rupert",
+  "place": "Oxford",
+  "language": "English (numerical cipher, numbers 4-604 with a few clear words)",
+  "region": "England",
+  "period": "1611-1650",
+  "shelfmark": "British Library, Add MS 18982, f. 71 (Rupert Correspondence)",
+  "folio_note": "1 leaf, DECODE images P1 (recto, letter) and P2; cipher numbers in 6 lines of the body and in the postscript (526.473.604).",
+  "cls": "C",
+  "status": "Partly read (verdict partly_read): faint contemporary pencil interlinear glosses over several cipher runs (e.g. \"most of charge\", \"the King's horse where they are\", \"he write to the Earl of ...\") and a Zenodo working paper by M. V. Prizmic (14 Nov 2026) claiming about 70% of the groups read from Tomokiyo's Nicholas-Rupert values plus the pencil. Not open.",
+  "why": "Royalist intelligence after Naseby: the Scots at Worcester, Goring, exchange of prisoners.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8441",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8441"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "R8441 status 2 non-decrypted on DECODE, no decryption file; addressed P.R. (Prince Rupert?).",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8441
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8441, files IMG_R8441_I38986_P1.jpg and P2 (7141x9390 px), cropped to the cipher lines at about 1700 px width, 18 Dec 2026",
+    "extent": "One page, about 45 cipher numbers per three lines; 6 runs in the body and a signature group",
+    "cipher": "Numerical cipher (numbers 4-604, full stops between) inside clear English. Pencil words written between the lines above runs: \"most of charge\", \"the Kings horse where they are\", \"he write to the Earl of ...\". So partly glossed."
+   },
+   "prior_art": {
+    "decode": "R8441 status 2 non-decrypted on DECODE, no decryption file; addressed P.R. (Prince Rupert?).",
+    "tomokiyo": "Not named on GL.htm, italian.htm, spanish.htm, german.htm (grepped Rupert, Add MS, Nicholas: no hit); Zenodo paper says Tomokiyo values for the Nicholas-Rupert cipher were used.",
+    "lasry": "GL.htm has no Rupert or Add MS 18982 entry (grepped 18 Dec 2026); repo targets/rupert/NOTES.md covers Add MS 18982 siblings (R8428-R8454) but not R8441.",
+    "edition": "Warburton, Memoirs of Prince Rupert (1849) prints from Add MS 18980-2; item not opened here, so verdict is not open.",
+    "literature": "Web search found Prizmic, Zenodo 24233649, \"An undeciphered letter of Sir Edward Nicholas to Prince Rupert ... a provisional reading\", v1 14 Nov 2026, AI-assisted, about 70% of groups read; unreviewed."
+   },
+   "key_check": "Nicholas-Rupert key not tested here.",
+   "duplicates": "known.py \"Add MS 18982\" \"Nicholas\" \"R8441\": no row for f. 71; targets/rupert/NOTES.md is the family.",
+   "searches": [
+    {
+     "query": "\"Add MS 18982\" Prince Rupert letter 21 July 1645 cipher Goring Worcester",
+     "result": "Zenodo 24233649 provisional reading by Prizmic; cyphersolver issues on 1645 ciphers"
+    }
+   ],
+   "verdict": "partly_read"
+  }
+ },
+ {
+  "year": 1543,
+  "date": "c. 1543-1566 (label 1657)",
+  "title": "\"The Subtelty of Witches\" (BL Add MS 10035): cipher notebook, read by Hagebeuk and Mueller (HistoCrypt 2022)",
+  "correspondents": "unknown copyist",
+  "place": "unknown (Low Countries?)",
+  "language": "Latin (verbs from a Latin dictionary) with Dutch comment",
+  "region": "Low Countries",
+  "period": "1497-1559",
+  "shelfmark": "British Library, Add MS 10035",
+  "folio_note": "102 DECODE images; cipher script throughout",
+  "cls": "C",
+  "status": "Read: substitution cipher on about half the characters, a copy of Latin verbs from a Calepino-type dictionary (Hagebeuk and Mueller, HistoCrypt 2022).",
+  "why": "Hagebeuk and Mueller; label \"Ben Ezra Aseph 1657\" is spurious.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 2245",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/2245"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "R2245 status 4 N/A on DECODE; decode_search \"Ben Ezra\" gives this one row.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   2245
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R2245 images P1-P8 (about 1000x1800 px each) viewed as a sheet, 18 Dec 2026",
+    "extent": "Notebook, cipher on all pages seen",
+    "cipher": "Invented-letter script with paragraph signs, sometimes Latin clear words (\"quod\"); no gloss on pages P1-P8."
+   },
+   "prior_art": {
+    "decode": "R2245 status 4 N/A on DECODE; decode_search \"Ben Ezra\" gives this one row.",
+    "tomokiyo": "Not in the four Tomokiyo pages grepped (GL, italian, spanish, german).",
+    "lasry": "Not in GL.htm.",
+    "edition": "Hagebeuk and Mueller, \"The Subtelty of Witches: A Reformation Era Cipher Mystery\", HistoCrypt 2022 (ecp.ep.liu.se histocrypt 396); data at osf.io/ur28t.",
+    "literature": "Same paper; research/oldest/scan_2026-09-23/france_england_mss.md already records it as solved."
+   },
+   "key_check": "Not applicable: read.",
+   "duplicates": "research/oldest/scan_2026-09-23 notes it as solved; not in catalogue.",
+   "searches": [
+    {
+     "query": "\"Subtelty of Witches\" Add MS 10035 cipher decipherment HistoCrypt 2022",
+     "result": "Hagebeuk and Mueller paper: simple substitution, Latin verb copy, date 1543-1566"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1744,
+  "date": "1744-1753",
+  "title": "Cardinal Valenti (Rome) to Giuseppe Gualterio, nuncio at Naples: digit-string cipher letters, Add MS 20620 (55 DECODE records)",
+  "correspondents": "Cardinal Silvio Valenti Gonzaga (Secretary of State) -> Mgr Gualterio, nuncio at Naples",
+  "place": "Rome",
+  "language": "Italian (continuous digit cipher with occasional clear words)",
+  "region": "Papacy",
+  "period": "1701-1800",
+  "shelfmark": "British Library, Add MS 20620",
+  "folio_note": "55 DECODE records, one to four leaves each, 1744-1753; viewed R8090, 8091, 8092, 8093, 8106, 8110, 8125, 8135, 8144, 8145 (about 1 to 4 images each).",
+  "cls": "C",
+  "status": "Viewed images carry only the cipher (and a few clear Italian words in the 1752 letters). The BL catalogue says the volume holds the ciphered letters with decipherings of them, and DECODE says the encrypted letters are followed by plaintext letters, but those plaintext leaves are not in the DECODE images seen. Verdict left unset: needs the following folios checked.",
+  "why": "Roman Secretariat of State instructions to the Naples nunciature, War of Austrian Succession.",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8090",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8090"
+   },
+   {
+    "label": "DECODE record 8091",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8091"
+   },
+   {
+    "label": "DECODE record 8092",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8092"
+   },
+   {
+    "label": "DECODE record 8093",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8093"
+   },
+   {
+    "label": "DECODE record 8094",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8094"
+   },
+   {
+    "label": "DECODE record 8095",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8095"
+   },
+   {
+    "label": "DECODE record 8096",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8096"
+   },
+   {
+    "label": "DECODE record 8097",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8097"
+   },
+   {
+    "label": "DECODE record 8098",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8098"
+   },
+   {
+    "label": "DECODE record 8099",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8099"
+   },
+   {
+    "label": "DECODE record 8100",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8100"
+   },
+   {
+    "label": "DECODE record 8101",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8101"
+   },
+   {
+    "label": "DECODE record 8102",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8102"
+   },
+   {
+    "label": "DECODE record 8103",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8103"
+   },
+   {
+    "label": "DECODE record 8104",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8104"
+   },
+   {
+    "label": "DECODE record 8105",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8105"
+   },
+   {
+    "label": "DECODE record 8106",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8106"
+   },
+   {
+    "label": "DECODE record 8107",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8107"
+   },
+   {
+    "label": "DECODE record 8108",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8108"
+   },
+   {
+    "label": "DECODE record 8109",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8109"
+   },
+   {
+    "label": "DECODE record 8110",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8110"
+   },
+   {
+    "label": "DECODE record 8111",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8111"
+   },
+   {
+    "label": "DECODE record 8112",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8112"
+   },
+   {
+    "label": "DECODE record 8113",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8113"
+   },
+   {
+    "label": "DECODE record 8114",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8114"
+   },
+   {
+    "label": "DECODE record 8115",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8115"
+   },
+   {
+    "label": "DECODE record 8116",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8116"
+   },
+   {
+    "label": "DECODE record 8117",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8117"
+   },
+   {
+    "label": "DECODE record 8119",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8119"
+   },
+   {
+    "label": "DECODE record 8120",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8120"
+   },
+   {
+    "label": "DECODE record 8121",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8121"
+   },
+   {
+    "label": "DECODE record 8122",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8122"
+   },
+   {
+    "label": "DECODE record 8123",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8123"
+   },
+   {
+    "label": "DECODE record 8124",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8124"
+   },
+   {
+    "label": "DECODE record 8125",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8125"
+   },
+   {
+    "label": "DECODE record 8126",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8126"
+   },
+   {
+    "label": "DECODE record 8127",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8127"
+   },
+   {
+    "label": "DECODE record 8128",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8128"
+   },
+   {
+    "label": "DECODE record 8129",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8129"
+   },
+   {
+    "label": "DECODE record 8130",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8130"
+   },
+   {
+    "label": "DECODE record 8131",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8131"
+   },
+   {
+    "label": "DECODE record 8132",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8132"
+   },
+   {
+    "label": "DECODE record 8133",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8133"
+   },
+   {
+    "label": "DECODE record 8134",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8134"
+   },
+   {
+    "label": "DECODE record 8135",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8135"
+   },
+   {
+    "label": "DECODE record 8136",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8136"
+   },
+   {
+    "label": "DECODE record 8137",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8137"
+   },
+   {
+    "label": "DECODE record 8138",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8138"
+   },
+   {
+    "label": "DECODE record 8139",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8139"
+   },
+   {
+    "label": "DECODE record 8140",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8140"
+   },
+   {
+    "label": "DECODE record 8141",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8141"
+   },
+   {
+    "label": "DECODE record 8142",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8142"
+   },
+   {
+    "label": "DECODE record 8143",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8143"
+   },
+   {
+    "label": "DECODE record 8144",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8144"
+   },
+   {
+    "label": "DECODE record 8145",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8145"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "All 55 records status 4 N/A, no decryption file; note says encrypted letters followed by plaintext Italian letters.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8090,
+   8091,
+   8092,
+   8093,
+   8094,
+   8095,
+   8096,
+   8097,
+   8098,
+   8099,
+   8100,
+   8101,
+   8102,
+   8103,
+   8104,
+   8105,
+   8106,
+   8107,
+   8108,
+   8109,
+   8110,
+   8111,
+   8112,
+   8113,
+   8114,
+   8115,
+   8116,
+   8117,
+   8119,
+   8120,
+   8121,
+   8122,
+   8123,
+   8124,
+   8125,
+   8126,
+   8127,
+   8128,
+   8129,
+   8130,
+   8131,
+   8132,
+   8133,
+   8134,
+   8135,
+   8136,
+   8137,
+   8138,
+   8139,
+   8140,
+   8141,
+   8142,
+   8143,
+   8144,
+   8145
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8090-R8145 (excl. 8118), full-size images downscaled to 1800 px, cipher lines legible, 18 Dec 2026",
+    "extent": "About 55 letters, 15 to 40 lines of digits each",
+    "cipher": "Strings of digits 0-9 run together without separators on every line (1 or 2 digit units), signed and addressed to Mons. Nunzio in Napoli. No gloss between the lines on any page seen."
+   },
+   "prior_art": {
+    "decode": "All 55 records status 4 N/A, no decryption file; note says encrypted letters followed by plaintext Italian letters.",
+    "tomokiyo": "No Naples, Valenti or Gualterio entry on GL.htm, italian.htm (grepped).",
+    "lasry": "Not on GL.htm.",
+    "edition": "BL catalogue (web search 18 Dec 2026): Add MS 20620 = ciphered letters Valenti to Gualterio with decipherings, 1744-53; decipherment leaves not opened.",
+    "literature": "Web search for Add MS 20620 cipher found nothing beyond catalogue and DECODE."
+   },
+   "key_check": "Contemporary decipherings said to be in the volume; not seen.",
+   "duplicates": "known.py Add MS 20620: see duplicates; Gualterio papers family.",
+   "searches": [
+    {
+     "query": "British Library \"Add MS 20620\" Rome nuncio Naples cipher Valenti",
+     "result": "BL catalogue lines: ciphered letters Valenti to Gualterio with decipherings; DECODE R8108"
+    }
+   ]
+  },
+  "vetting_note": "Not open: BL says decipherings of these letters are in the volume. Check the plaintext leaves after each cipher before promoting."
+ },
+ {
+  "year": 1717,
+  "date": "Mar 1717 - Mar 1718",
+  "title": "Dubois correspondence copies 1717-18 (Chateauneuf at The Hague, La Marck, Rottembourg at Berlin, Poussin at Hamburg, du Bourg at Vienna): numerical cipher with contemporary plaintext interlined, Add MS 61574 (36 records)",
+  "correspondents": "Chateauneuf, comte de La Marck, Rottembourg, Poussin, du Bourg -> Iberville / abbe Dubois",
+  "place": "The Hague, London, Berlin, Hamburg, Vienna",
+  "language": "French (numerical cipher, numbers 1-800, inside clear French)",
+  "region": "France",
+  "period": "1701-1800",
+  "shelfmark": "British Library, Add MS 61574 ff. 11-190 (approx.)",
+  "folio_note": "36 DECODE records, 1-9 images each, viewed R8053, 8065, 8071, 8076, 8080, 8084, 8086, 8087.",
+  "cls": "C",
+  "status": "Mostly glossed: on R8053, 8065, 8071, 8076 and 8084 the numbers are interlined with the contemporary French plaintext (copies made at the Foreign Ministry, partly deciphered, blanks where the clerk lacked the value). R8086 (du Bourg, Vienna 2 Feb 1718, \"part Cypher\") shows pages of bare numbers. Several keys (one per correspondent) are in play, so no open row is claimed.",
+  "why": "Anglo-French diplomacy in the Northern War, 1717-18.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8053",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8053"
+   },
+   {
+    "label": "DECODE record 8054",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8054"
+   },
+   {
+    "label": "DECODE record 8055",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8055"
+   },
+   {
+    "label": "DECODE record 8056",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8056"
+   },
+   {
+    "label": "DECODE record 8057",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8057"
+   },
+   {
+    "label": "DECODE record 8058",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8058"
+   },
+   {
+    "label": "DECODE record 8059",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8059"
+   },
+   {
+    "label": "DECODE record 8060",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8060"
+   },
+   {
+    "label": "DECODE record 8061",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8061"
+   },
+   {
+    "label": "DECODE record 8062",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8062"
+   },
+   {
+    "label": "DECODE record 8063",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8063"
+   },
+   {
+    "label": "DECODE record 8064",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8064"
+   },
+   {
+    "label": "DECODE record 8065",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8065"
+   },
+   {
+    "label": "DECODE record 8066",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8066"
+   },
+   {
+    "label": "DECODE record 8067",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8067"
+   },
+   {
+    "label": "DECODE record 8068",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8068"
+   },
+   {
+    "label": "DECODE record 8069",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8069"
+   },
+   {
+    "label": "DECODE record 8070",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8070"
+   },
+   {
+    "label": "DECODE record 8071",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8071"
+   },
+   {
+    "label": "DECODE record 8072",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8072"
+   },
+   {
+    "label": "DECODE record 8073",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8073"
+   },
+   {
+    "label": "DECODE record 8074",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8074"
+   },
+   {
+    "label": "DECODE record 8075",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8075"
+   },
+   {
+    "label": "DECODE record 8076",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8076"
+   },
+   {
+    "label": "DECODE record 8077",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8077"
+   },
+   {
+    "label": "DECODE record 8078",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8078"
+   },
+   {
+    "label": "DECODE record 8079",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8079"
+   },
+   {
+    "label": "DECODE record 8080",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8080"
+   },
+   {
+    "label": "DECODE record 8081",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8081"
+   },
+   {
+    "label": "DECODE record 8082",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8082"
+   },
+   {
+    "label": "DECODE record 8083",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8083"
+   },
+   {
+    "label": "DECODE record 8084",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8084"
+   },
+   {
+    "label": "DECODE record 8085",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8085"
+   },
+   {
+    "label": "DECODE record 8086",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8086"
+   },
+   {
+    "label": "DECODE record 8087",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8087"
+   },
+   {
+    "label": "DECODE record 8088",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8088"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "All 36 records status 4 N/A; DECODE note: letters in French, German, English, encrypted, some deciphered with plaintext over the ciphertext.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8053,
+   8054,
+   8055,
+   8056,
+   8057,
+   8058,
+   8059,
+   8060,
+   8061,
+   8062,
+   8063,
+   8064,
+   8065,
+   8066,
+   8067,
+   8068,
+   8069,
+   8070,
+   8071,
+   8072,
+   8073,
+   8074,
+   8075,
+   8076,
+   8077,
+   8078,
+   8079,
+   8080,
+   8081,
+   8082,
+   8083,
+   8084,
+   8085,
+   8086,
+   8087,
+   8088
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8053 R8065 R8071 R8076 R8080 R8084 R8086 R8087, images downscaled to 1800 px from 3000x4000, 18 Dec 2026",
+    "extent": "Letters of 2-6 pages, numbers in most lines",
+    "cipher": "Numerical cipher (full stops between numbers) in clear French; plaintext words written under/over most runs by a clerk, some runs left bare (R8086 pp. 2-3, parts of R8080 and R8087)."
+   },
+   "prior_art": {
+    "decode": "All 36 records status 4 N/A; DECODE note: letters in French, German, English, encrypted, some deciphered with plaintext over the ciphertext.",
+    "tomokiyo": "No Dubois, Chateauneuf, Iberville or La Marck on GL.htm, italian.htm, spanish.htm, german.htm (grepped).",
+    "lasry": "Not on GL.htm.",
+    "edition": "No edition checked (Dubois 1717-18 Northern War correspondence); not opened, so no open verdict.",
+    "literature": "None found by title; not searched beyond DECODE note."
+   },
+   "key_check": "No key tested; glosses give partial key values for each correspondent.",
+   "duplicates": "Not in catalogue.json or leads (grepped 61574).",
+   "searches": [
+    {
+     "query": "DECODE records view 8053 8065 8076 8084 8086",
+     "result": "images show interlined plaintext; R8086 bare"
+    }
+   ],
+   "verdict": "partly_read"
+  },
+  "vetting_note": "Per-correspondent split and bare leaves (R8086 du Bourg, Vienna) not completed: 36 records, 8 viewed."
+ },
+ {
+  "year": 1628,
+  "date": "14 May - 29 Aug 1628",
+  "title": "Giovanni Battista Pallotto (nuncio at the Emperor's court) ciphered despatches of 1628, BAV Barb.lat. 6956 (60 DECODE records): key broken by Biermann and Bosbach 2018, already CATALOGUE entry 236",
+  "correspondents": "Giovanni Battista Pallotto -> Cardinal Barberini (Secretary of State)",
+  "place": "Vienna / imperial court",
+  "language": "Italian (homophonic cipher with nomenclature, digits)",
+  "region": "Papacy",
+  "period": "1611-1650",
+  "shelfmark": "Biblioteca Apostolica Vaticana, Barb.lat. 6956 (pp. 8-270)",
+  "folio_note": "60 DECODE records R216-R284 (pp. 8-270 of the volume); 8 marked partially decrypted.",
+  "cls": "C",
+  "status": "Duplicate of CATALOGUE.md entry 236 (solved by others, removed 21 Sept 2026): Norbert Biermann and Thomas Bosbach broke the key in March 2018 and filed key plus decryption as DECODE documents on R216; of the 60 records, R216-R224 carry decryption files, the rest carry transcriptions only.",
+  "why": "Papal nuncio reports of 1628 at the imperial court.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 216",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/216"
+   },
+   {
+    "label": "DECODE record 217",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/217"
+   },
+   {
+    "label": "DECODE record 218",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/218"
+   },
+   {
+    "label": "DECODE record 219",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/219"
+   },
+   {
+    "label": "DECODE record 220",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/220"
+   },
+   {
+    "label": "DECODE record 221",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/221"
+   },
+   {
+    "label": "DECODE record 222",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/222"
+   },
+   {
+    "label": "DECODE record 223",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/223"
+   },
+   {
+    "label": "DECODE record 224",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/224"
+   },
+   {
+    "label": "DECODE record 226",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/226"
+   },
+   {
+    "label": "DECODE record 227",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/227"
+   },
+   {
+    "label": "DECODE record 228",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/228"
+   },
+   {
+    "label": "DECODE record 229",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/229"
+   },
+   {
+    "label": "DECODE record 230",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/230"
+   },
+   {
+    "label": "DECODE record 231",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/231"
+   },
+   {
+    "label": "DECODE record 232",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/232"
+   },
+   {
+    "label": "DECODE record 233",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/233"
+   },
+   {
+    "label": "DECODE record 234",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/234"
+   },
+   {
+    "label": "DECODE record 235",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/235"
+   },
+   {
+    "label": "DECODE record 237",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/237"
+   },
+   {
+    "label": "DECODE record 238",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/238"
+   },
+   {
+    "label": "DECODE record 239",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/239"
+   },
+   {
+    "label": "DECODE record 240",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/240"
+   },
+   {
+    "label": "DECODE record 241",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/241"
+   },
+   {
+    "label": "DECODE record 242",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/242"
+   },
+   {
+    "label": "DECODE record 244",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/244"
+   },
+   {
+    "label": "DECODE record 245",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/245"
+   },
+   {
+    "label": "DECODE record 246",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/246"
+   },
+   {
+    "label": "DECODE record 248",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/248"
+   },
+   {
+    "label": "DECODE record 250",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/250"
+   },
+   {
+    "label": "DECODE record 252",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/252"
+   },
+   {
+    "label": "DECODE record 253",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/253"
+   },
+   {
+    "label": "DECODE record 254",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/254"
+   },
+   {
+    "label": "DECODE record 255",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/255"
+   },
+   {
+    "label": "DECODE record 256",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/256"
+   },
+   {
+    "label": "DECODE record 257",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/257"
+   },
+   {
+    "label": "DECODE record 259",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/259"
+   },
+   {
+    "label": "DECODE record 260",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/260"
+   },
+   {
+    "label": "DECODE record 262",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/262"
+   },
+   {
+    "label": "DECODE record 263",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/263"
+   },
+   {
+    "label": "DECODE record 264",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/264"
+   },
+   {
+    "label": "DECODE record 265",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/265"
+   },
+   {
+    "label": "DECODE record 266",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/266"
+   },
+   {
+    "label": "DECODE record 267",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/267"
+   },
+   {
+    "label": "DECODE record 268",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/268"
+   },
+   {
+    "label": "DECODE record 269",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/269"
+   },
+   {
+    "label": "DECODE record 270",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/270"
+   },
+   {
+    "label": "DECODE record 271",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/271"
+   },
+   {
+    "label": "DECODE record 272",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/272"
+   },
+   {
+    "label": "DECODE record 273",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/273"
+   },
+   {
+    "label": "DECODE record 274",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/274"
+   },
+   {
+    "label": "DECODE record 275",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/275"
+   },
+   {
+    "label": "DECODE record 276",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/276"
+   },
+   {
+    "label": "DECODE record 277",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/277"
+   },
+   {
+    "label": "DECODE record 278",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/278"
+   },
+   {
+    "label": "DECODE record 279",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/279"
+   },
+   {
+    "label": "DECODE record 280",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/280"
+   },
+   {
+    "label": "DECODE record 282",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/282"
+   },
+   {
+    "label": "DECODE record 283",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/283"
+   },
+   {
+    "label": "DECODE record 284",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/284"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "R216-R224 carry key and decryption documents (Biermann-Bosbach, Mar 2018; \"Key is based on Vatican-Barb.lat.6956/1\"); R226-R284 transcriptions only.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   244,
+   245,
+   246,
+   248,
+   250,
+   252,
+   253,
+   254,
+   255,
+   256,
+   257,
+   259,
+   260,
+   262,
+   263,
+   264,
+   265,
+   266,
+   267,
+   268,
+   269,
+   270,
+   271,
+   272,
+   273,
+   274,
+   275,
+   276,
+   277,
+   278,
+   279,
+   280,
+   282,
+   283,
+   284
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R216, R220, R227, R255 images (2249x3296) plus all 60 records document lists (transcription, key and decryption text files), 18 Dec 2026",
+    "extent": "About 60 ciphered despatches, 1-4 leaves each",
+    "cipher": "Digits 0-9 in strings with 0 as separator, homophonic with nomenclature; R216 key file lists number-to-letter values; R216-R224 carry \"Decrypted using codebreaker.py\" files (language model 76.72%)."
+   },
+   "prior_art": {
+    "decode": "R216-R224 carry key and decryption documents (Biermann-Bosbach, Mar 2018; \"Key is based on Vatican-Barb.lat.6956/1\"); R226-R284 transcriptions only.",
+    "tomokiyo": "Not on GL.htm, italian.htm (grepped Pallotto, Bosbach: no hit).",
+    "lasry": "Lasry matched the same key to Barb.lat. 6960 (targets/pallotto1629/NOTES.md).",
+    "edition": "Kiewning, Nuntiatur des Pallotto 1628-1630, Bd I (Berlin 1895) prints the contents; not opened here.",
+    "literature": "Repo CATALOGUE.md 236 and targets/pallotto1629/NOTES.md."
+   },
+   "key_check": "Biermann-Bosbach key held on DECODE R216 (documents D1510); not tested here.",
+   "duplicates": "CATALOGUE.md 236; targets/pallotto1629; known.py \"Pallotto\" \"6956\".",
+   "searches": [
+    {
+     "query": "known.py \"Barb.lat. 6956\" \"Pallotto\"",
+     "result": "CATALOGUE.md 236 and pallotto1629 notes: solved by others"
+    }
+   ],
+   "verdict": "duplicate"
+  },
+  "key_held": "Biermann-Bosbach key, DECODE R216 doc D1510"
+ },
+ {
+  "year": 1717,
+  "date": "9 Feb - 28 Dec 1717",
+  "title": "Secretariat of State to the nuncio in Spain, 1717 (ASV Spagna 364C, 13 records): interlinear plaintext by DECODE transcribers, corpus deciphered by Lasry",
+  "correspondents": "Secretariat of State -> nuncio in Madrid",
+  "place": "Rome to Madrid",
+  "language": "Italian (digit cipher with nomenclature)",
+  "region": "Papacy",
+  "period": "1701-1800",
+  "shelfmark": "AAV, Segreteria di Stato, Spagna 364C (i. 1025)",
+  "folio_note": "13 DECODE records R123-R153 (items of 364C/1-32).",
+  "cls": "C",
+  "status": "Read already: Lasry deciphered the whole S364 corpus (364C items 1-32 and 364D), key of 268 four-digit entries filed on DECODE; targets/nunzio1718 uses 364C as sibling corpus. R123, 124, 126, 147-149, 153 carry \"partly deciphered within the letter\" glosses.",
+  "why": "Papal Secretariat of State cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 123",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/123"
+   },
+   {
+    "label": "DECODE record 124",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/124"
+   },
+   {
+    "label": "DECODE record 125",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/125"
+   },
+   {
+    "label": "DECODE record 126",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/126"
+   },
+   {
+    "label": "DECODE record 128",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/128"
+   },
+   {
+    "label": "DECODE record 133",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/133"
+   },
+   {
+    "label": "DECODE record 134",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/134"
+   },
+   {
+    "label": "DECODE record 135",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/135"
+   },
+   {
+    "label": "DECODE record 147",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/147"
+   },
+   {
+    "label": "DECODE record 148",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/148"
+   },
+   {
+    "label": "DECODE record 149",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/149"
+   },
+   {
+    "label": "DECODE record 151",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/151"
+   },
+   {
+    "label": "DECODE record 153",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/153"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Transcription files, a 766 kB combined transcription with 3,125 PLAINTEXT rows, key images on R123-R153; status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   123,
+   124,
+   125,
+   126,
+   128,
+   133,
+   134,
+   135,
+   147,
+   148,
+   149,
+   151,
+   153
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files for every record of the dossier; leaf images at 1800 px, 18 Dec 2026",
+    "extent": "About 20 to 210 cipher lines per record",
+    "cipher": "Four-digit nomenclator groups and 1-2 digit homophones; DECODE PLAINTEXT rows interlined in R123, 124, 126, 147, 148, 149, 153 (R125, 128, 133-135, 151 cipher only)."
+   },
+   "prior_art": {
+    "decode": "Transcription files, a 766 kB combined transcription with 3,125 PLAINTEXT rows, key images on R123-R153; status 3.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry segmented and deciphered the S364 corpus (targets/nunzio1718/NOTES.md).",
+    "edition": "No edition checked: Secretariat despatches already read.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Lasry key filed on DECODE (268 entries).",
+   "duplicates": "known.py \"364C\": targets/nunzio1718/NOTES.md.",
+   "searches": [
+    {
+     "query": "known.py \"364C\" \"Segretario di Stato\"",
+     "result": "nunzio1718 notes cover 364C and 364D"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_in_volume": "Lasry key, DECODE R123 docs"
+ },
+ {
+  "year": 1625,
+  "date": "16 Feb - 5 Dec 1625",
+  "title": "Paris nunciature (Spada, archbishop of Damiata) to the Secretariat, 1625 (ASV Francia 64): key broken by Biermann 2018, Lasry key F64",
+  "correspondents": "Bernardino Spada (nuncio in France) -> Secretariat of State",
+  "place": "Paris",
+  "language": "Italian (digit cipher with nomenclature)",
+  "region": "Papacy",
+  "period": "1611-1650",
+  "shelfmark": "AAV, Segreteria di Stato, Francia 64 (i. 1025)",
+  "folio_note": "8 DECODE records R62, 63, 66-71 of Francia 64/1-10.",
+  "cls": "C",
+  "status": "Already read with a known key: targets/damiata1624/NOTES.md \"Francia 64, R62-R71 (catalogue 257): already read. Biermann broke the key in 2018 on 64/10 (R71)\"; Lasry F64 key and decrypts are on the records.",
+  "why": "Papal Secretariat of State cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 62",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/62"
+   },
+   {
+    "label": "DECODE record 63",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/63"
+   },
+   {
+    "label": "DECODE record 66",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/66"
+   },
+   {
+    "label": "DECODE record 67",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/67"
+   },
+   {
+    "label": "DECODE record 68",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/68"
+   },
+   {
+    "label": "DECODE record 69",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/69"
+   },
+   {
+    "label": "DECODE record 70",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/70"
+   },
+   {
+    "label": "DECODE record 71",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/71"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Key files (D1539; F64 by Lasry 24 Oct 2020) and decryption files; status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   62,
+   63,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files for every record of the dossier; leaf images at 1800 px, 18 Dec 2026",
+    "extent": "40 to 556 groups per transcription",
+    "cipher": "Fixed-length two-digit homophones plus three-digit nomenclature elements followed by a null."
+   },
+   "prior_art": {
+    "decode": "Key files (D1539; F64 by Lasry 24 Oct 2020) and decryption files; status 3.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry F64 key filed on DECODE (documents of R59).",
+    "edition": "Not checked.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Key F64 (Biermann, Bosbach, Lasry) on DECODE, not re-tested here.",
+   "duplicates": "targets/damiata1624/NOTES.md names R62-R71 (catalogue 257).",
+   "searches": [
+    {
+     "query": "known.py \"Segretario di Stato\" \"Naro\"",
+     "result": "damiata1624 notes: R62-R71 already read"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_held": "Key F64 (Biermann, Bosbach, Lasry) on DECODE R59/R62"
+ },
+ {
+  "year": 1625,
+  "date": "3 Jan - 19 Dec 1625",
+  "title": "Paris nunciature to the Secretariat, 1625 (ASV Francia 62, R59): a few cipher lines within clear text, read with the F64 key",
+  "correspondents": "Bernardino Spada -> Secretariat of State",
+  "place": "Paris",
+  "language": "Italian (digit cipher with nomenclature)",
+  "region": "Papacy",
+  "period": "1611-1650",
+  "shelfmark": "AAV, Segreteria di Stato, Francia 62 (i. 1025)",
+  "folio_note": "R59 (one record).",
+  "cls": "C",
+  "status": "Already read: targets/damiata1624 (DECODE R59-R61): read at the time, Roman decipherment on the leaf, key on the record fits.",
+  "why": "Papal Secretariat of State cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 59",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/59"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Lasry F64 key D3248 on R59; status 2.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   59
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files for every record of the dossier; leaf images at 1800 px, 18 Dec 2026",
+    "extent": "A couple of cipher lines",
+    "cipher": "Digit cipher within clear text."
+   },
+   "prior_art": {
+    "decode": "Lasry F64 key D3248 on R59; status 2.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry F64 key (D3248 on R59).",
+    "edition": "Not checked.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "F64 key on the record.",
+   "duplicates": "damiata1624 covers R59.",
+   "searches": [
+    {
+     "query": "known.py \"Naro\" \"Segretario di Stato\"",
+     "result": "damiata1624 covers R59"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_held": "Lasry F64 key, DECODE R59 D3248"
+ },
+ {
+  "year": 1588,
+  "date": "25 Jul 1588 - 20 Sep 1589",
+  "title": "Cardinal Morosini (nuncio then legate in France) to Cardinal Montalto, 1588-89 (ASV Francia 22, 16 records): Meister no. 40 key, targets/morosini1588",
+  "correspondents": "Cardinal Giovanni Francesco Morosini -> Cardinal Montalto",
+  "place": "France",
+  "language": "Italian (digit cipher with nomenclature)",
+  "region": "Papacy",
+  "period": "1560-1589",
+  "shelfmark": "AAV, Segreteria di Stato, Francia 22 (i. 1025)",
+  "folio_note": "16 DECODE records R28-R57 (items 22/7-36).",
+  "cls": "C",
+  "status": "Already a target: targets/morosini1588 (catalogue 243) covers R18-R22, R27-R49, R51, R52, R55-R58 in the Meister no. 40 key; Lasry F22 key (reconstructed 24 Oct 2020) is on R28.",
+  "why": "Papal Secretariat of State cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 28",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/28"
+   },
+   {
+    "label": "DECODE record 34",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/34"
+   },
+   {
+    "label": "DECODE record 36",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/36"
+   },
+   {
+    "label": "DECODE record 38",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/38"
+   },
+   {
+    "label": "DECODE record 40",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/40"
+   },
+   {
+    "label": "DECODE record 41",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/41"
+   },
+   {
+    "label": "DECODE record 42",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/42"
+   },
+   {
+    "label": "DECODE record 43",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/43"
+   },
+   {
+    "label": "DECODE record 44",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/44"
+   },
+   {
+    "label": "DECODE record 45",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/45"
+   },
+   {
+    "label": "DECODE record 46",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/46"
+   },
+   {
+    "label": "DECODE record 47",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/47"
+   },
+   {
+    "label": "DECODE record 48",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/48"
+   },
+   {
+    "label": "DECODE record 55",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/55"
+   },
+   {
+    "label": "DECODE record 56",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/56"
+   },
+   {
+    "label": "DECODE record 57",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/57"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Lasry F22 key text (D3110) and transcriptions; status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   28,
+   34,
+   36,
+   38,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   55,
+   56,
+   57
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files for every record of the dossier; leaf images at 1800 px, 18 Dec 2026",
+    "extent": "23 to 82 lines per transcription",
+    "cipher": "Variable-length nomenclator: 1, 2 or 3 digit regular elements and dotted 3-digit nomenclature."
+   },
+   "prior_art": {
+    "decode": "Lasry F22 key text (D3110) and transcriptions; status 3.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry F22 key.",
+    "edition": "Meister, Die Geheimschrift im Dienste der papstlichen Kurie, p. 393 no. 40.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Meister no. 40 and Lasry F22 on DECODE.",
+   "duplicates": "targets/morosini1588 (catalogue 243).",
+   "searches": [
+    {
+     "query": "known.py \"Morosini\"",
+     "result": "morosini1588 covers R18-R22, R27-R58"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_held": "Meister p. 393 no. 40; Lasry F22 (D3110)"
+ },
+ {
+  "year": 1583,
+  "date": "11 Jan 1583 - 19 Mar 1585",
+  "title": "Bishops of Rimini and Bergamo (France), 1583-85 (ASV Francia 17, R13): already resolved (catalogue 241)",
+  "correspondents": "Nuncio (bishop of Bergamo / Rimini) -> Secretariat of State",
+  "place": "Paris",
+  "language": "Italian (digit cipher with nomenclature)",
+  "region": "Papacy",
+  "period": "1560-1589",
+  "shelfmark": "AAV, Segreteria di Stato, Francia 17 (i. 1025)",
+  "folio_note": "R13 (f. 30r).",
+  "cls": "C",
+  "status": "Already read: CATALOGUE.md 241 and damiata1624 notes say R13 was read at the time from its interlinear decipherment; R14 is the clear subject index.",
+  "why": "Papal Secretariat of State cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 13",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/13"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   13
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files for every record of the dossier; leaf images at 1800 px, 18 Dec 2026",
+    "extent": "Short passage",
+    "cipher": "Cipher passage with interlinear decipherment."
+   },
+   "prior_art": {
+    "decode": "Record carries Lasry key and DECODE status 3; no further file.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry F6 key on the record; not on GL.htm.",
+    "edition": "Not checked.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Not applicable.",
+   "duplicates": "CATALOGUE.md 241; damiata1624 notes.",
+   "searches": [
+    {
+     "query": "known.py \"Segretario di Stato\"",
+     "result": "CATALOGUE.md 241 resolved"
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1573,
+  "date": "1573",
+  "title": "Nuncio (Serafino Olivieri) to the Secretariat, 1573 (ASV Francia 6, R11): read with Lasry F6 key (catalogue 252)",
+  "correspondents": "Nuncio in France -> Secretariat of State",
+  "place": "Paris",
+  "language": "Italian (digit cipher)",
+  "region": "Papacy",
+  "period": "1560-1589",
+  "shelfmark": "AAV, Segreteria di Stato, Francia 6 (i. 1025)",
+  "folio_note": "R11.",
+  "cls": "C",
+  "status": "Already read: damiata1624 notes \"Francia 6, R11 (catalogue 252): already read; Lasry's F6 key and a decryption are on the record.\"",
+  "why": "Papal Secretariat correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 11",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/11"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Lasry key and decryption on the record; status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   11
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files, 18 Dec 2026",
+    "extent": "One record, a single leaf or short passage",
+    "cipher": "Digit cipher."
+   },
+   "prior_art": {
+    "decode": "Lasry key and decryption on the record; status 3.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry F6 key.",
+    "edition": "Not checked.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Lasry key on DECODE.",
+   "duplicates": "damiata1624 notes.",
+   "searches": [
+    {
+     "query": "known.py \"Olivieri\"",
+     "result": "damiata1624 covers R11"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_held": "Lasry F6 key, DECODE R11"
+ },
+ {
+  "year": 1570,
+  "date": "1 Jan 1569 - 29 Dec 1570",
+  "title": "Cardinals Alessandrino, Rusticucci and Gualterucci to the nuncio in Spain, 1569-70 (ASV Spagna 6/II, R113): digit cipher, Lasry S6 key held, reading not on record",
+  "correspondents": "Cardinal Alessandrino and others -> nuncio in Spain",
+  "place": "Rome to Madrid",
+  "language": "Italian (digit cipher)",
+  "region": "Papacy",
+  "period": "1560-1589",
+  "shelfmark": "AAV, Segreteria di Stato, Spagna 6/II (i. 1025), item 11, f. 623r",
+  "folio_note": "R113 (f. 623r).",
+  "cls": "C",
+  "status": "Cipher transcribed on DECODE; Lasry S6 key (Rome 1566-72) is on the record but no decryption of this letter was seen. Verdict unset: key not applied.",
+  "why": "Papal Secretariat correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 113",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/113"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Lasry S6 key (D3276), transcription D1683; status 3.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   113
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE record pages and attached transcription/key files, 18 Dec 2026",
+    "extent": "One record, a single leaf or short passage",
+    "cipher": "One-digit units and 4-digit nomenclature groups."
+   },
+   "prior_art": {
+    "decode": "Lasry S6 key (D3276), transcription D1683; status 3.",
+    "tomokiyo": "Not on GL.htm or italian.htm (grepped 18 Dec 2026).",
+    "lasry": "Lasry S6 key.",
+    "edition": "Not checked.",
+    "literature": "Not searched beyond the repo ledgers."
+   },
+   "key_check": "Lasry S6 key held, not applied.",
+   "duplicates": "targets/alessandrino1568 covers Spagna 6/I and R115, not R113.",
+   "searches": [
+    {
+     "query": "known.py \"Alessandrino\"",
+     "result": "alessandrino1568 covers 6/I and R115"
+    }
+   ]
+  },
+  "vetting_note": "Not open: apply the S6 key to f. 623r before promoting.",
+  "key_held": "Lasry S6 (D3276)"
+ },
+ {
+  "year": 1625,
+  "date": "Feb 1625 - Jan 1627",
+  "title": "Ludwig Camerarius (The Hague) to Axel Oxenstierna, 1625-27: nineteenth-century copies, number-spelled words glossed by the copyist (Uppsala UB E 379 G, 48 records); unglossed ones are targets/camerarius1625",
+  "correspondents": "Ludwig Camerarius -> Axel Oxenstierna (some to Gustav II Adolf, Salvius)",
+  "place": "The Hague",
+  "language": "Latin with number-spelled words",
+  "region": "Scandinavia",
+  "period": "1611-1650",
+  "shelfmark": "Uppsala University Library (Carolina Rediviva), E 379 G",
+  "folio_note": "48 DECODE records R5042-R5135 (CR_E379G_06 to _BILAGOR_I); viewed R5042, R5083, R5100.",
+  "cls": "C",
+  "status": "Already covered: R5083 and the other glossed copies carry the compiler's gloss above each number run (e.g. \"Vosbergio\", \"Berlinio\", \"Spensius\"); the unglossed copies (R5048-R5069, R5085 and others) are targets/camerarius1625, read in part with the compiler's table (R5037 f. 1r), status in progress. Copies by a 19th-century hand, not originals.",
+  "why": "Swedish diplomatic cipher correspondence.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 5042",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5042"
+   },
+   {
+    "label": "DECODE record 5044",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5044"
+   },
+   {
+    "label": "DECODE record 5045",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5045"
+   },
+   {
+    "label": "DECODE record 5046",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5046"
+   },
+   {
+    "label": "DECODE record 5047",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5047"
+   },
+   {
+    "label": "DECODE record 5051",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5051"
+   },
+   {
+    "label": "DECODE record 5064",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5064"
+   },
+   {
+    "label": "DECODE record 5065",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5065"
+   },
+   {
+    "label": "DECODE record 5066",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5066"
+   },
+   {
+    "label": "DECODE record 5067",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5067"
+   },
+   {
+    "label": "DECODE record 5070",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5070"
+   },
+   {
+    "label": "DECODE record 5083",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5083"
+   },
+   {
+    "label": "DECODE record 5084",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5084"
+   },
+   {
+    "label": "DECODE record 5086",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5086"
+   },
+   {
+    "label": "DECODE record 5087",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5087"
+   },
+   {
+    "label": "DECODE record 5089",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5089"
+   },
+   {
+    "label": "DECODE record 5090",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5090"
+   },
+   {
+    "label": "DECODE record 5091",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5091"
+   },
+   {
+    "label": "DECODE record 5092",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5092"
+   },
+   {
+    "label": "DECODE record 5093",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5093"
+   },
+   {
+    "label": "DECODE record 5094",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5094"
+   },
+   {
+    "label": "DECODE record 5095",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5095"
+   },
+   {
+    "label": "DECODE record 5096",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5096"
+   },
+   {
+    "label": "DECODE record 5097",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5097"
+   },
+   {
+    "label": "DECODE record 5098",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5098"
+   },
+   {
+    "label": "DECODE record 5099",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5099"
+   },
+   {
+    "label": "DECODE record 5100",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5100"
+   },
+   {
+    "label": "DECODE record 5101",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5101"
+   },
+   {
+    "label": "DECODE record 5106",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5106"
+   },
+   {
+    "label": "DECODE record 5108",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5108"
+   },
+   {
+    "label": "DECODE record 5109",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5109"
+   },
+   {
+    "label": "DECODE record 5111",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5111"
+   },
+   {
+    "label": "DECODE record 5113",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5113"
+   },
+   {
+    "label": "DECODE record 5115",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5115"
+   },
+   {
+    "label": "DECODE record 5116",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5116"
+   },
+   {
+    "label": "DECODE record 5119",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5119"
+   },
+   {
+    "label": "DECODE record 5120",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5120"
+   },
+   {
+    "label": "DECODE record 5125",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5125"
+   },
+   {
+    "label": "DECODE record 5126",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5126"
+   },
+   {
+    "label": "DECODE record 5127",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5127"
+   },
+   {
+    "label": "DECODE record 5128",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5128"
+   },
+   {
+    "label": "DECODE record 5129",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5129"
+   },
+   {
+    "label": "DECODE record 5130",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5130"
+   },
+   {
+    "label": "DECODE record 5131",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5131"
+   },
+   {
+    "label": "DECODE record 5132",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5132"
+   },
+   {
+    "label": "DECODE record 5133",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5133"
+   },
+   {
+    "label": "DECODE record 5134",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5134"
+   },
+   {
+    "label": "DECODE record 5135",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/5135"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "All 48 records status 4 N/A, no decryption file; compiler key on R5037 (not in pool).",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   5042,
+   5044,
+   5045,
+   5046,
+   5047,
+   5051,
+   5064,
+   5065,
+   5066,
+   5067,
+   5070,
+   5083,
+   5084,
+   5086,
+   5087,
+   5089,
+   5090,
+   5091,
+   5092,
+   5093,
+   5094,
+   5095,
+   5096,
+   5097,
+   5098,
+   5099,
+   5100,
+   5101,
+   5106,
+   5108,
+   5109,
+   5111,
+   5113,
+   5115,
+   5116,
+   5119,
+   5120,
+   5125,
+   5126,
+   5127,
+   5128,
+   5129,
+   5130,
+   5131,
+   5132,
+   5133,
+   5134,
+   5135
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R5083 (1975x2703 px) read at 1300 px; R5042, R5100 opened; targets/camerarius1625 notes for the rest, 18 Dec 2026",
+    "extent": "About 48 copied letters, runs of 5-10 numbers per line cluster",
+    "cipher": "Clear Latin with words spelled in numbers 1-120; copyist glosses written above the runs on the glossed records."
+   },
+   "prior_art": {
+    "decode": "All 48 records status 4 N/A, no decryption file; compiler key on R5037 (not in pool).",
+    "tomokiyo": "Not on GL.htm or the language pages grepped (no Camerarius, Oxenstierna).",
+    "lasry": "Not on GL.htm.",
+    "edition": "No edition checked; copies of Camerarius to Oxenstierna 1625-27 (Axel Oxenstiernas skrifter would cover the originals).",
+    "literature": "targets/camerarius1625/NOTES.md: no earlier reading than the 19th-century compiler."
+   },
+   "key_check": "Compiler table on DECODE R5037 f. 1r, applied in camerarius1625.",
+   "duplicates": "CATALOGUE.md 332 (set aside 22 Sept 2026); targets/camerarius1625.",
+   "searches": [
+    {
+     "query": "known.py \"E 379\" \"Carolina Rediviva\"",
+     "result": "camerarius1625 target, catalogue 332"
+    }
+   ],
+   "verdict": "partly_read"
+  },
+  "vetting_note": "Not open: glossed copies; unglossed copies are in progress as camerarius1625.",
+  "key_held": "Compiler table, DECODE R5037 f. 1r"
+ },
+ {
+  "year": 1655,
+  "date": "1655 (volume dated 1645)",
+  "title": "Letters to the Prince of Conde and other state papers 1655, Add MS 4200 (8 records): numerical cipher with decrypted English plaintext above, key R8405+R8406 identified by Tomokiyo",
+  "correspondents": "unknown -> Prince of Conde (Brussels/London letters, 1655)",
+  "place": "Brussels, London",
+  "language": "English (numerical cipher with plaintext above)",
+  "region": "England",
+  "period": "1651-1700",
+  "shelfmark": "British Library, Add MS 4200 (Miscellaneous state papers)",
+  "folio_note": "8 DECODE records R8396-R8404 (one image each); viewed R8396 and R8401.",
+  "cls": "C",
+  "status": "Read: every record carries the decrypted English written line by line above the cipher (status 3), and DECODE notes (Tomokiyo, 28 Sep 2024) that the key is R8405+R8406.",
+  "why": "Seventeenth-century state papers.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8396",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8396"
+   },
+   {
+    "label": "DECODE record 8397",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8397"
+   },
+   {
+    "label": "DECODE record 8399",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8399"
+   },
+   {
+    "label": "DECODE record 8400",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8400"
+   },
+   {
+    "label": "DECODE record 8401",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8401"
+   },
+   {
+    "label": "DECODE record 8402",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8402"
+   },
+   {
+    "label": "DECODE record 8403",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8403"
+   },
+   {
+    "label": "DECODE record 8404",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8404"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 3 partially decrypted; DECODE comment by Tomokiyo: key is R8405+R8406.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8396,
+   8397,
+   8399,
+   8400,
+   8401,
+   8402,
+   8403,
+   8404
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8396 and R8401 images (3024x4032) at 1700 px, 18 Dec 2026",
+    "extent": "One to two pages each, 10-25 cipher lines",
+    "cipher": "Numerical cipher (full-stop separated numbers and signs) with the plaintext written above each line in the same hand."
+   },
+   "prior_art": {
+    "decode": "Status 3 partially decrypted; DECODE comment by Tomokiyo: key is R8405+R8406.",
+    "tomokiyo": "Tomokiyo identified the key on the DECODE comment (28 Sep 2024); not found on the language pages grepped.",
+    "lasry": "Not on GL.htm.",
+    "edition": "Not checked; 1655 letters to Conde.",
+    "literature": "Not searched."
+   },
+   "key_check": "Key on DECODE R8405+R8406.",
+   "duplicates": "Not in catalogue or leads (grepped 4200 would hit noise).",
+   "searches": [
+    {
+     "query": "DECODE R8396 comment",
+     "result": "Tomokiyo: key is R8405+R8406"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_held": "DECODE R8405+R8406"
+ },
+ {
+  "year": 1803,
+  "date": "Jan - Sep 1803",
+  "title": "Liverpool Papers vol. XLIX, 1803 (Add MS 38238, 19 records): Gebhardt, Starhemberg, Whitworth and others, digit codes with plaintext written over the cipher",
+  "correspondents": "Gebhardt, Comte de Loss, Louis Starhemberg, Lord Whitworth and others",
+  "place": "London, Paris, Dresden",
+  "language": "French and English (4-digit code numbers)",
+  "region": "England",
+  "period": "1801-1900",
+  "shelfmark": "British Library, Add MS 38238 (Liverpool Papers vol. XLIX)",
+  "folio_note": "19 DECODE records R8146-R8165; viewed R8146, R8149, R8154, R8160 (3-7 images each).",
+  "cls": "C",
+  "status": "Glossed: the plaintext is interlined with the code numbers in the volume (BL/DECODE note: \"plaintext written over the ciphertext or cleartext with ciphertext decrypted\"); on R8146, 8149, 8154 the French or English text stands between the number lines.",
+  "why": "Anglo-French crisis before the Peace of Amiens broke, 1803.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8146",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8146"
+   },
+   {
+    "label": "DECODE record 8147",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8147"
+   },
+   {
+    "label": "DECODE record 8149",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8149"
+   },
+   {
+    "label": "DECODE record 8150",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8150"
+   },
+   {
+    "label": "DECODE record 8151",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8151"
+   },
+   {
+    "label": "DECODE record 8152",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8152"
+   },
+   {
+    "label": "DECODE record 8153",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8153"
+   },
+   {
+    "label": "DECODE record 8154",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8154"
+   },
+   {
+    "label": "DECODE record 8155",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8155"
+   },
+   {
+    "label": "DECODE record 8156",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8156"
+   },
+   {
+    "label": "DECODE record 8157",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8157"
+   },
+   {
+    "label": "DECODE record 8158",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8158"
+   },
+   {
+    "label": "DECODE record 8159",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8159"
+   },
+   {
+    "label": "DECODE record 8160",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8160"
+   },
+   {
+    "label": "DECODE record 8161",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8161"
+   },
+   {
+    "label": "DECODE record 8162",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8162"
+   },
+   {
+    "label": "DECODE record 8163",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8163"
+   },
+   {
+    "label": "DECODE record 8164",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8164"
+   },
+   {
+    "label": "DECODE record 8165",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8165"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "All 19 status 4 N/A; DECODE note says codes with plaintext over the ciphertext.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8146,
+   8147,
+   8149,
+   8150,
+   8151,
+   8152,
+   8153,
+   8154,
+   8155,
+   8156,
+   8157,
+   8158,
+   8159,
+   8160,
+   8161,
+   8162,
+   8163,
+   8164,
+   8165
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8146, R8149, R8154, R8160 images (3456x4608) at 1700 px, 18 Dec 2026",
+    "extent": "About 19 letters of 2-7 pages",
+    "cipher": "4-digit code numbers (1000-3000) with the decipherment written over or between the lines in a clerk hand."
+   },
+   "prior_art": {
+    "decode": "All 19 status 4 N/A; DECODE note says codes with plaintext over the ciphertext.",
+    "tomokiyo": "Not on GL.htm, italian, spanish or german pages.",
+    "lasry": "Not on GL.htm.",
+    "edition": "No edition checked: Liverpool Papers, official correspondence of the Second Earl, Oct 1802 - Sep 1803.",
+    "literature": "Not searched."
+   },
+   "key_check": "Contemporary decipherments in the volume; no key tested.",
+   "duplicates": "Not in catalogue.",
+   "searches": [
+    {
+     "query": "DECODE R8146 additional info",
+     "result": "plaintext written over ciphertext"
+    }
+   ],
+   "verdict": "read"
+  },
+  "vetting_note": "Gloss seen on 4 of 19 records; the other 15 inherited from the volume note."
+ },
+ {
+  "year": 1753,
+  "date": "1753",
+  "title": "East India Company despatch book, IOR/E/4/861 (2 records): clear English instructions to Roger Drake, no cipher",
+  "correspondents": "Court of Directors -> Roger Drake and Fort St David / Calcutta",
+  "place": "London",
+  "language": "English",
+  "region": "Other",
+  "period": "1701-1800",
+  "shelfmark": "British Library, India Office Records, IOR/E/4/861",
+  "folio_note": "2 DECODE records R8383, R8385 (5 images viewed, pp. 395-399 of the letter book).",
+  "cls": "C",
+  "status": "Not a cipher: the DECODE note says \"notes that can perhaps be codes\", but the pages are a fair clear copy of a Company letter with marginal numbers and shipping marks (ID No., IM No.).",
+  "why": "Company despatch.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 8383",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8383"
+   },
+   {
+    "label": "DECODE record 8385",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8385"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "R8383, R8385 status 4 N/A; note \"Cipher sent to Roger Drake ... perhaps codes\".",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   8383,
+   8385
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8383 (4 images) and R8385 (1 image), 3456x4608, 18 Dec 2026",
+    "extent": "Five leaves of a letter book",
+    "cipher": "Clear English, paragraph numbers 76-83 in the margin, bale marks; no cipher signs."
+   },
+   "prior_art": {
+    "decode": "R8383, R8385 status 4 N/A; note \"Cipher sent to Roger Drake ... perhaps codes\".",
+    "tomokiyo": "Not mentioned.",
+    "lasry": "Not on GL.htm.",
+    "edition": "Not applicable.",
+    "literature": "Not searched."
+   },
+   "key_check": "Not applicable.",
+   "duplicates": "Not in catalogue.",
+   "searches": [
+    {
+     "query": "viewed images",
+     "result": "clear English only"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1585,
+  "date": "1575-1586",
+  "title": "Mary Queen of Scots papers, SP 53/10, 16, 17, 19 (11 records): letters with ciphertext inserts and the contemporary deciphering copy filed beside them (Curll, Phelippes)",
+  "correspondents": "Mary, Morgan, Englefield, Paulet, Yetsweirt and others",
+  "place": "England (Sheffield, Chartley, Paris, Rome)",
+  "language": "English, French, Spanish (numerical and symbol ciphers)",
+  "region": "England",
+  "period": "1560-1589",
+  "shelfmark": "TNA, State Papers Scotland series I, SP 53/10 nos. 85-86, 91-92, 98; 16 nos. 12, 17, 21; 17 nos. 6, 7, 75; 19 no. 50",
+  "folio_note": "R3826 R3828 R3830 R3832 R3870 R3873 R3875 R3882 R3883 R3892 R3903",
+  "cls": "C",
+  "status": "Read at the time: each cipher item has its deciphering copy in the volume (SP53/10 no.85 deciphered in no.86, no.91 in no.92; SP53/16 nos. 17 and 21 and SP53/17 nos. 6, 7 and 75 \"deciphered by Curll\" or in Phelippes's hand); Tomokiyo identifies the key of each in SP 53/22-23.",
+  "why": "Mary Queen of Scots papers.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 3826",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3826"
+   },
+   {
+    "label": "DECODE record 3828",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3828"
+   },
+   {
+    "label": "DECODE record 3830",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3830"
+   },
+   {
+    "label": "DECODE record 3832",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3832"
+   },
+   {
+    "label": "DECODE record 3870",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3870"
+   },
+   {
+    "label": "DECODE record 3873",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3873"
+   },
+   {
+    "label": "DECODE record 3875",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3875"
+   },
+   {
+    "label": "DECODE record 3882",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3882"
+   },
+   {
+    "label": "DECODE record 3883",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3883"
+   },
+   {
+    "label": "DECODE record 3892",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3892"
+   },
+   {
+    "label": "DECODE record 3903",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3903"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 4 N/A; Tomokiyo notes of Oct 2023 on each record cite CSP and the decipherer.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   3826,
+   3828,
+   3830,
+   3832,
+   3870,
+   3873,
+   3875,
+   3882,
+   3883,
+   3892,
+   3903
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE images of every record, first leaves at 1700 px, plus DECODE notes by Tomokiyo, 18 Dec 2026",
+    "extent": "Each record 1 to 10 leaves; ciphertext inserts in clear English letters",
+    "cipher": "Clear text with cipher inserts (symbols and numbers), contemporary decipherment copies; the cipher items are keyed by SP53/22 and 23 sheets (Liggons, Mary-Beaton, Englefield, Morgan)."
+   },
+   "prior_art": {
+    "decode": "Status 4 N/A; Tomokiyo notes of Oct 2023 on each record cite CSP and the decipherer.",
+    "tomokiyo": "Tomokiyo, \"More Undeciphered Letters Related to Mary, Queen of Scots\" (cryptiana.web.fc2.com/code/mary.htm, read 18 Dec 2026): items listed with CSP numbers, decipherment and key (Liggons Cipher, Mary-Beaton Cipher, Englefield Cipher, Morgan Cipher)",
+    "lasry": "Lasry et al. 2023 Mary-Beaton cipher solution.",
+    "edition": "Calendar of State Papers relating to Scotland, vols. 5-9 (CSP summarises each item); not opened here.",
+    "literature": "Tomokiyo survey of the Mary papers; Lasry et al. 2023-24 solved Mary-Castelnau letters (separate cache)."
+   },
+   "key_check": "Keys in SP 53/22 f. 29, 43, 47 and SP 53/23 no. 17, 38, 41.",
+   "duplicates": "known.py \"SP 53\": targets/sp53 covers other items only.",
+   "searches": [
+    {
+     "query": "mary.htm SP53/10 SP53/16 SP53/17 SP53/19",
+     "result": "items deciphered with keys named"
+    }
+   ],
+   "verdict": "read"
+  },
+  "key_in_volume": "SP 53/22 and 53/23 key sheets"
+ },
+ {
+  "year": 1580,
+  "date": "1578-1585",
+  "title": "Mary Queen of Scots papers, SP 53/11, 13, 15 (6 records): clear letters (Shrewsbury, Glasgow, Waad) with at most a few encoded words",
+  "correspondents": "Shrewsbury, Bishop of Glasgow, others",
+  "place": "England (Sheffield, Chartley, Paris, Rome)",
+  "language": "English, French, Spanish (numerical and symbol ciphers)",
+  "region": "England",
+  "period": "1560-1589",
+  "shelfmark": "TNA, SP 53/11 nos. 31-34, 53/13 no. 20, 53/15 no. 26",
+  "folio_note": "R3833 R3834 R3835 R3836 R3842 R3856",
+  "cls": "C",
+  "status": "Not cipher in any extent: the leaves viewed (first leaves of each record) are clear English or French letters; Tomokiyo notes \"no cipher?\" (R3856), \"potential cipher inserts\" (R3833, R3842).",
+  "why": "Mary Queen of Scots papers.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 3833",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3833"
+   },
+   {
+    "label": "DECODE record 3834",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3834"
+   },
+   {
+    "label": "DECODE record 3835",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3835"
+   },
+   {
+    "label": "DECODE record 3836",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3836"
+   },
+   {
+    "label": "DECODE record 3842",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3842"
+   },
+   {
+    "label": "DECODE record 3856",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3856"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 4 N/A.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   3833,
+   3834,
+   3835,
+   3836,
+   3842,
+   3856
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE images of every record, first leaves at 1700 px, plus DECODE notes by Tomokiyo, 18 Dec 2026",
+    "extent": "About 1-2 leaves per record",
+    "cipher": "Clear text; at most isolated cover names."
+   },
+   "prior_art": {
+    "decode": "Status 4 N/A.",
+    "tomokiyo": "Tomokiyo, \"More Undeciphered Letters Related to Mary, Queen of Scots\" (cryptiana.web.fc2.com/code/mary.htm, read 18 Dec 2026): SP53/11 no.35 worksheet and key; SP53/13 and 15 items clear",
+    "lasry": "Not on GL.htm.",
+    "edition": "CSP Scotland vols. 5-8 summarise these as clear letters.",
+    "literature": "Tomokiyo survey of the Mary papers; Lasry et al. 2023-24 solved Mary-Castelnau letters (separate cache)."
+   },
+   "key_check": "Not applicable.",
+   "duplicates": "Not in catalogue.",
+   "searches": [
+    {
+     "query": "first leaves viewed",
+     "result": "clear letters"
+    }
+   ],
+   "verdict": "not_cipher"
+  }
+ },
+ {
+  "year": 1585,
+  "date": "July 1585",
+  "title": "Anonymous cipher letters to Mr Tempest (Paris) and Dr Barret (Rheims), SP 53/16 nos. 78-79: already target sp53, attempted open",
+  "correspondents": "Anonymous English Catholic exile agent -> Tempest, Barret",
+  "place": "England (Sheffield, Chartley, Paris, Rome)",
+  "language": "English, French, Spanish (numerical and symbol ciphers)",
+  "region": "England",
+  "period": "1560-1589",
+  "shelfmark": "TNA, SP 53/16 nos. 78 and 79",
+  "folio_note": "R3880 (no. 78), R3881 (no. 79)",
+  "cls": "C",
+  "status": "Duplicate of targets/sp53/NOTES.md: nos. 78-79 attempted three times, open; no key published.",
+  "why": "Mary Queen of Scots papers.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 3880",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3880"
+   },
+   {
+    "label": "DECODE record 3881",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3881"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 4 N/A.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   3880,
+   3881
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE images of every record, first leaves at 1700 px, plus DECODE notes by Tomokiyo, 18 Dec 2026",
+    "extent": "Two letters, 507 and 644 tokens",
+    "cipher": "Number cipher with homophones, clear French lines, endorsed by Phelippes."
+   },
+   "prior_art": {
+    "decode": "Status 4 N/A.",
+    "tomokiyo": "Tomokiyo, \"More Undeciphered Letters Related to Mary, Queen of Scots\" (cryptiana.web.fc2.com/code/mary.htm, read 18 Dec 2026): SP53/16 nos. 78-79 undeciphered, Tomokiyo transcriptions SP53_16_78.txt, _79.txt",
+    "lasry": "Not on GL.htm.",
+    "edition": "Calendar of State Papers relating to Scotland (CSP) lists these items; not opened here.",
+    "literature": "Tomokiyo survey of the Mary papers; Lasry et al. 2023-24 solved Mary-Castelnau letters (separate cache)."
+   },
+   "key_check": "No key published for these items; none tried here (see targets/sp53).",
+   "duplicates": "targets/sp53/NOTES.md.",
+   "searches": [
+    {
+     "query": "targets/sp53",
+     "result": "attempted, open, same items"
+    }
+   ],
+   "verdict": "duplicate"
+  }
+ },
+ {
+  "year": 1586,
+  "date": "1585-86",
+  "title": "Cipher sheets in SP 53/22 ff. 52-53 (R3957): \"Cifer with Spanish spy\" and keys, covered by targets/sp53",
+  "correspondents": "Unknown Spanish spy -> English Catholic agent",
+  "place": "England (Sheffield, Chartley, Paris, Rome)",
+  "language": "English, French, Spanish (numerical and symbol ciphers)",
+  "region": "England",
+  "period": "1560-1589",
+  "shelfmark": "TNA, SP 53/22 ff. 52-53",
+  "folio_note": "R3957",
+  "cls": "C",
+  "status": "Duplicate: targets/sp53 treats SP 53/22 f. 52 (84 tokens) as attempted, open.",
+  "why": "Mary Queen of Scots papers.",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 3,
+  "score_note": "Scored from the DECODE images viewed 18 Dec 2026.",
+  "verify": "See vetting block.",
+  "links": [
+   {
+    "label": "DECODE record 3957",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/3957"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Status 4 N/A.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images not public domain",
+  "access": "online",
+  "decode_ids": [
+   3957
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE images of every record, first leaves at 1700 px, plus DECODE notes by Tomokiyo, 18 Dec 2026",
+    "extent": "Two sheets (key sheet and short cipher)",
+    "cipher": "Key sheet and short cipher."
+   },
+   "prior_art": {
+    "decode": "Status 4 N/A.",
+    "tomokiyo": "Tomokiyo, \"More Undeciphered Letters Related to Mary, Queen of Scots\" (cryptiana.web.fc2.com/code/mary.htm, read 18 Dec 2026): SP53/22 f.52 \"Cifer with Spanish spy\"",
+    "lasry": "Not on GL.htm.",
+    "edition": "Calendar of State Papers relating to Scotland lists the sheets; not opened here.",
+    "literature": "Tomokiyo survey of the Mary papers; Lasry et al. 2023-24 solved Mary-Castelnau letters (separate cache)."
+   },
+   "key_check": "No key tried; targets/sp53 attempted f. 52 without a key.",
+   "duplicates": "targets/sp53/NOTES.md.",
+   "searches": [
+    {
+     "query": "targets/sp53",
+     "result": "f. 52 covered"
+    }
+   ],
+   "verdict": "duplicate"
+  }
+ }
+]

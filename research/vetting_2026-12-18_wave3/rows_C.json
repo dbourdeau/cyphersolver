@@ -1,0 +1,758 @@
+[
+ {
+  "year": 1662,
+  "date": "c. 1662-1663 (pencil note 'kb. 1662-1663' on R4947)",
+  "title": "Letters to Ebeni Istvan in a sign cipher of invented characters (Benigni 06-01, 06-02, 07-01)",
+  "correspondents": "Simon Kemeny (reading of the endorsement 'Lre Simonis Kemeny' on R4947, uncertain) -> Ebeni Istvan",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher; clear greeting 'Edes Ebeni uram')",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_06-01, Benigni_06-02, Benigni_07-01 (DECODE R4945, R4946, R4947)",
+  "folio_note": "R4945: P1 a letter with about 12 lines of continuous invented signs at the foot, P2 a full page of about 30 lines of signs under a clear heading 'Ebeni Istvan ...' and the pencil note 1662-1663, a third photograph of the folded cover; R4946: the cover 'Ebeni Istvan ...' and a full page of about 20 lines of signs under a clear greeting; R4947: a full page of about 25 lines of signs (folio mark 50, pencil '1662-1663'), a continuation of 8 lines on P2, the cover on P3 reading 'Nemzetes Ebeni Istvan uramnak adassek' with the endorsement 'Lre Simonis Kemeny' and a black seal",
+  "cls": "B",
+  "status": "Not read, as far as checked on 18 Dec 2026: all seven photographs seen, no decipherment on or between the lines, nothing in Lang 2018.",
+  "why": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "Three letters in one hand and one sign set (as far as the first pages show); 25 dense lines on R4947 alone gives enough text for a homophonic solver in Hungarian.",
+  "verify": "Transcribe R4947's 25 lines and run a Hungarian homophonic solver; the 'Edes Ebeni uram' greeting and 'uram' endings are cribs; check against the Teleki keys (DECODE R647-R651, R665-R673).",
+  "links": [
+   {
+    "label": "DECODE R4945",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4945"
+   },
+   {
+    "label": "DECODE R4946",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4946"
+   },
+   {
+    "label": "DECODE R4947",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4947"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie (photographs of the leaves, about 1,950 px)",
+  "access": "online",
+  "decode_ids": [
+   4945,
+   4946,
+   4947
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4945 P1, P2 and the cover photograph, R4946 P1-P2 and R4947 P1-P3 downloaded at 1,944-2,816 px and viewed on 18 Dec 2026 as whole pages at about 1,100 px high (signs about 15 px tall, so interlinear words would show); the covers enlarged to read the addresses",
+    "extent": "Three letters: R4945 about 12 lines (P1) plus about 30 lines (P2); R4946 about 20 lines; R4947 about 25 plus 8 lines; all continuous sign text, clear only the greetings and covers",
+    "cipher": "Continuous lines of invented signs (Greek-like letters with 7, 9, x and ligatures, one sign per letter or syllable, no word spaces cleared) under a clear Hungarian greeting 'Edes Ebeni uram'; the leaves are fully photographed and carry no plaintext above, between or after the sign lines, and no key sheet appears among the photographs."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A, R4953/R4954 key records for Benigni_26 in Hungarian plaintext (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+    "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+    "edition": "Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+    "literature": "Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+   },
+   "key_check": "No key for this sign alphabet found in the volume or in print; the only Benigni key records on DECODE (R4953, R4954, Benigni_26) belong to another letter and a number system. The Teleki keys of the 1660s (DECODE R647-R651, R665-R673) are number and sign systems of a different family and were not tested.",
+   "duplicates": "Searched catalogue, leads and targets for Ebeni, Benigni and Sibiu on 18 Dec 2026: none; catalogue 279 and 1615 are Cluj Bethlen/Kemeny material, not this collection.",
+   "searches": [
+    {
+     "query": "Lang, Real Life Cryptology, Google Books in-book search 'Benigni', 'Ebeni', 'Mindenberg'",
+     "result": "No result for any of the three names, so the monograph does not discuss these letters."
+    },
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Teleki' and 'Apafi' (8 pages each)",
+     "result": "Snippets concern keys and nomenclators printed from Teleki's letters and Apafi's correspondence; none describes sign-alphabet letters to Ebeni or the Benigni collection."
+    },
+    {
+     "query": "decode_search.py 'Ebeni' and 'Benigni'",
+     "result": "Ebeni 0 rows; Benigni R4953-R4957 all N/A with no decipherment for R4945-R4947."
+    },
+    {
+     "query": "Photographs of R4945-R4947 searched for interlinear or marginal plaintext",
+     "result": "None on any of the seven photographs; only the clear greeting, the cover address and the pencil date 1662-1663."
+    }
+   ],
+   "verdict": "open"
+  },
+  "prior_art": "Checked 18 Dec 2026: Lang 2018 (Google Books full text), DECODE, Tomokiyo, Lasry; no reading found."
+ },
+ {
+  "year": 1662,
+  "date": "undated (c. 1660s-1680s by hand)",
+  "title": "Hungarian letter wholly in a number cipher of compound figures, one full leaf of about 40 lines plus a closing block (Benigni 02, nr. 118)",
+  "correspondents": "unknown",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher plus clear address)",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_02 and Benigni_2.cs nr. 118-119 (DECODE R4943, R4818)",
+  "folio_note": "R4943 P3: a full leaf numbered 118 in pencil, about 40 lines of figures (multiples of 100 and 500 with 2-digit numbers) with no clear text; P1: the closing block of about 6 lines, the leaf folded; P2: the cover 'Tekintetes Nemzetes Biro ... Pal uramnak ... adassek' with a red seal. R4818 P2-P4 show the same leaf and cover in other photographs (P2 is byte-identical in size to R4943 P1) and one blank folded sheet",
+  "cls": "B",
+  "status": "Not read, as far as checked on 18 Dec 2026: the whole leaf and the cover seen; no decipherment on or between the lines; nothing in Lang 2018.",
+  "why": "R4818 and R4943 are the same photographs (the DECODE files are byte-identical in size), so they are one text. Not read as far as checked; first page only.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "About 100 figures on the page seen; the hundreds look like a doubling or a nomenclator layer.",
+  "verify": "Transcribe the 6 lines; test a two-layer number key.",
+  "links": [
+   {
+    "label": "DECODE R4943",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4943"
+   },
+   {
+    "label": "DECODE R4818",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4818"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: Lang 2018 (Google Books full text), DECODE, Tomokiyo, Lasry; no reading found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie",
+  "access": "online",
+  "decode_ids": [
+   4943,
+   4818
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4943 P1-P3 (1,944 x 2,592 px) and R4818 P2-P4 (same size) downloaded and viewed on 18 Dec 2026 at about 1,100 px high; R4818 P2 is the same photograph as R4943 P1, P3 and P4 views of the same leaf and a blank folded sheet",
+    "extent": "One letter: a full leaf of about 40 lines of figures (R4943 P3, pencil number 118) and a closing block of about 6 lines (P1), with a clear Hungarian cover address",
+    "cipher": "Figures run together without separators in groups of 1 to 3 digits, with 100, 200, 400, 500 as very frequent units (they look like a second layer or nulls), a few clear letters among them; no letters or words written above the figures, no key sheet in the photographs."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4943 or R4818; no record under the cover address.",
+    "tomokiyo": "cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+    "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+    "edition": "Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+    "literature": "Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+   },
+   "key_check": "No key found in the volume or in print and none tested; the figure set is unlike the Teleki 1678 number keys K1-K4 of targets/teleki1678 (2-digit homophones), so they were not applied.",
+   "duplicates": "R4818 and R4943 are the same letter in different photographs (shown above); no catalogue entry, lead or target for Benigni 02 nr. 118 (searched 18 Dec 2026).",
+   "searches": [
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Sibiu OR Hermannstadt OR Nagyszeben' and 'Mindenberg'",
+     "result": "No result: the monograph names neither the Sibiu archive nor the Benigni von Mindenberg collection, so it holds no reading of this leaf."
+    },
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Apafi'",
+     "result": "8 pages on Apafi's keys and nomenclators (e.g. 'frontier militia' in the keys); no figures of this type quoted."
+    },
+    {
+     "query": "decode_search.py 'Benigni' and the address words 'Biro', 'Pal'",
+     "result": "Only R4953-R4957 (key records and N/A letters); no decipherment of R4943 or R4818."
+    },
+    {
+     "query": "Photographs R4943 P1-P3, R4818 P2-P4 searched for interlinear or marginal plaintext",
+     "result": "None: figures only, with the clear address, a pencil number 118 and a red seal."
+    }
+   ],
+   "verdict": "open"
+  }
+ },
+ {
+  "year": 1681,
+  "date": "c. 1681 (blue archive slip on the photograph reads 'aprilie 20-29 1681')",
+  "title": "Hungarian letter in number cipher with clear words inside (Benigni 05)",
+  "correspondents": "unknown",
+  "place": "Transylvania",
+  "language": "Hungarian (cipher with clear words 'ugy hallok', 'akar', 'hogy', 'mert')",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE R4944)",
+  "folio_note": "R4944 P1: one slip of 9 lines of comma-separated figures with clear Hungarian words ('ugy hallok', 'akar', 'hogy', 'mert', 'igen'); P2: the second side, about 16 lines of the same, with an initial 'R.' (or 'P.') used as a sign in the text; the blue archive slip 'aprilie 20-29 1681' lies beside it",
+  "cls": "B",
+  "status": "Not read, as far as checked on 18 Dec 2026: both sides seen, no decipherment on or between the lines; nothing in Lang 2018.",
+  "why": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "score_note": "About 150 figures with clear Hungarian words between them (good cribs); same family of number keys as the 1678 Teleki letters (catalogue 2218).",
+  "verify": "Compare the figure set (10-30, 40, 60, 83, 88, 11) with the K1-K4 keys of targets/teleki1678; transcribe all 9 lines.",
+  "links": [
+   {
+    "label": "DECODE R4944",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4944"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: Lang 2018 (Google Books full text), DECODE, Tomokiyo, Lasry; no reading found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPGs via cookie",
+  "access": "online",
+  "decode_ids": [
+   4944
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4944 P1 and P2 (2,816 x 2,112 px) downloaded and viewed on 18 Dec 2026 as whole pages at about 1,100 px high; figures about 12 px tall and readable",
+    "extent": "One slip written on both sides: about 9 lines on P1 and about 16 lines on P2, about 350 figures in all, with clear Hungarian words between them",
+    "cipher": "Figure groups of 1 to 2 digits separated by commas (3, 11, 15, 20, 23, 25, 30, 40, 60, 83, 88 recur) with whole Hungarian words written in clear between them; no plaintext above the figures; no key sheet in the photographs."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Benigni' (18 Dec 2026): 5 rows R4953-R4957, none for R4944; R4953/R4954 are the Benigni_26 key records for another letter.",
+    "tomokiyo": "cryptiana.web.fc2.com code/habsburg.htm fetched 18 Dec 2026 (earlier sweep): only Dudith as a Hungarian cipher; nothing for Apafi, Teleki, Ebeni, Sibiu or Benigni.",
+    "lasry": "Lasry's key list code/GL.htm fetched 18 Dec 2026 and grepped for Benigni, Ebeni, Sibiu, Transylvania: no hit.",
+    "edition": "Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+    "literature": "Lang's monograph is the standard study of Hungarian ciphers of the period; with no mention of the Benigni collection in it, no other reading of these letters was found (web searches of 18 Dec 2026 in the earlier sweep also found none)."
+   },
+   "key_check": "Not tested: the figure set (2-digit numbers 3-88 with commas) resembles the Teleki 1678 number keys (targets/teleki1678 K1-K4) but no table links it to this slip; a held key never blocks, so this stays open.",
+   "key_held": "targets/teleki1678 (K1-K4, number keys of the Teleki circle, 1678): the nearest known system; not applied here and not shown to belong with this slip.",
+   "duplicates": "No catalogue entry, lead or target for Benigni_05 or this slip (searched 18 Dec 2026); the Teleki 1678 letters (catalogue 2218) are a different series.",
+   "searches": [
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Teleki' (8 pages) for number keys of the 1670s-80s",
+     "result": "Snippets name Teleki's claves and the problem of the absent clavis; they describe his own letters and give no table matching this slip."
+    },
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Ebeni' and 'Benigni' and 'Mindenberg'",
+     "result": "0 results each, so the monograph does not discuss the Benigni collection."
+    },
+    {
+     "query": "decode_search.py 'Benigni' with the dating words 'aprilie 1681'",
+     "result": "Only R4953-R4957; nothing for Benigni_05 or the slip of April 1681."
+    },
+    {
+     "query": "Photographs R4944 P1-P2 searched for interlinear plaintext",
+     "result": "None: the clear words between the figures are part of the message, there is no gloss above them."
+    }
+   ],
+   "verdict": "open"
+  }
+ },
+ {
+  "year": 1680,
+  "date": "c. 1680s",
+  "title": "Letter in number cipher with the plaintext letters written above the figures (Benigni 26-01)",
+  "correspondents": "unknown (addressed 'Itt Kelmed uram ...' in the clear passage)",
+  "place": "Transylvania",
+  "language": "Hungarian",
+  "region": "Central Europe",
+  "period": "1651-1700",
+  "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_26-01 (DECODE R4952)",
+  "folio_note": "One leaf, a letter with lines of figures (200, 8, 27, 25 ...) and single letters written above many of them (h, i, r, m, ...); DECODE marks the plaintext language as Hungarian",
+  "cls": "C",
+  "status": "Not open: the plaintext is partly written above the figures on the leaf, and DECODE holds key records R4953 and R4954 for the same Benigni_26 group.",
+  "why": "Not open: the plaintext is partly written above the figures on the leaf, and DECODE holds key records R4953 and R4954 for the same Benigni_26 group.",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 1,
+  "score_note": "Glossed figures; keys on DECODE.",
+  "verify": "Compare the gloss with R4953/R4954; transcribe as a read item.",
+  "links": [
+   {
+    "label": "DECODE R4952",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/4952"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "no (the plaintext is on the leaf)",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE JPG via cookie",
+  "access": "online",
+  "decode_ids": [
+   4952
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (DECODE residue sweep)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R4952 first photograph viewed 18 Dec 2026 at 1,300 px (in a montage); R4953 and R4954 not viewed",
+    "extent": "One leaf, about 5 lines of figures",
+    "cipher": "Number cipher with letters written above the figures (a gloss)."
+   },
+   "prior_art": {
+    "decode": "decode_search.py 'Ebeni' 0 rows; 'Benigni' 5 rows (R4953-R4957), all N/A with no decryption; R4953/R4954 are Benigni_26 key records (Hungarian plaintext), R4957 Benigni_41 (18 Dec 2026).",
+    "tomokiyo": "cryptiana.web.fc2.com/code/habsburg.htm fetched 18 Dec 2026: only Dudith (1574-75) as a Hungarian cipher; no Apafi, Teleki, Ebeni, Sibiu or Benigni; the 4 Nov 2026 sweep (catalogue 2218) grepped more Tomokiyo pages with the same result.",
+    "lasry": "docs/lasry/ (listing of 56 folders checked 18 Dec 2026): no Hungarian or Transylvanian item.",
+    "edition": "Benedek Lang, Real Life Cryptology (AUP 2018), searched in Google Books full-text snippet view (id lMaLEQAAQBAJ) on 18 Dec 2026 because OAPEN answers with an Anubis bot check and then an Anubis server error (not bypassed): 'Benigni' and 'Mindenberg' 0 hits, 'Ebeni' 0, 'Sibiu/Hermannstadt/Nagyszeben' 0; 'Teleki' 8 pages and 'Apafi' 8 pages, which discuss the keys printed in Teleki's published letters (nomenclators, homophonic systems) and none of these Sibiu letters. The book does not mention the letters.",
+    "literature": "Web searches 18 Dec 2026 (Hungarian: Ebeni Istvan titkosiras 1662-63 Benigni; Lang, Titkosiras a kora ujkori Magyarorszagon): Lang 2015 (ciphers and Secrets in Early Modern Hungary, AUP 2018) exists, the snippets name no Benigni or Sibiu items; the book's repertory was not searched."
+   },
+   "key_check": "DECODE R4953 and R4954 (Benigni_26-02/03) are key records, not opened here.",
+   "duplicates": "Searched catalogue and targets: none.",
+   "searches": [
+    {
+     "query": "decode_search.py 'Benigni'",
+     "result": "R4953, R4954 are the key records of Benigni_26"
+    },
+    {
+     "query": "Lang, Real Life Cryptology, in-book search 'Benigni' and 'Mindenberg'",
+     "result": "0 results each; the monograph does not discuss this Benigni_26 letter or its glossed figures, so the gloss on the photograph is the only reading on record."
+    }
+   ],
+   "verdict": "read"
+  }
+ },
+ {
+  "year": 1495,
+  "date": "30 or 31 (month not read) 1495, Rome",
+  "title": "Letter from the Pisan envoys Borgognino and Simone Griffo in Rome to the Anziani of Pisa, one cipher block (R1924 P1, fol. 80)",
+  "correspondents": "Borgognino and Simone Griffo (Pisan envoys) -> Anziani and Council of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 80 and its cover (DECODE R1924, photographs P1)",
+  "folio_note": "R1924 P1: a leaf numbered 80 with about 8 lines of invented-sign cipher between clear Italian, dated 'Rome die xxx ... 1495', signed by the two envoys; on the left the cover 'Magnificis ... Dominis Antianis ... civitatis pisarum'",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P1 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across and the cipher block enlarged",
+    "extent": "One letter: about 8 lines of cipher after 3 clear lines, then clear Italian",
+    "cipher": "Invented signs (Greek-like letters with 7, 8, 9, x), one sign set, in continuous lines; no plaintext above or between the lines; the clear Italian before and after names the matter, no key sheet is on the leaf."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photograph P1 searched for interlinear plaintext",
+     "result": "None between or above the 8 cipher lines or in the margins."
+    }
+   ],
+   "verdict": "open"
+  }
+ },
+ {
+  "year": 1495,
+  "date": "1495 (date not read)",
+  "title": "Letter of the Pisan envoys in Rome to the Anziani of Pisa in the same sign set, with interlinear plaintext (R1924 P2-P4, fol. 81-83)",
+  "correspondents": "Pisan envoys in Rome (names not read on these leaves) -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 81-83 (DECODE R1924, photographs P2-P4)",
+  "folio_note": "R1924 P2: a double page numbered 81 with about 25 lines, most words cipher, small plaintext words written above many cipher words in a second hand (e.g. 'infecione', 'arbitrio', 'tristamento'); P3 and P4 continue it on fol. 82 and 83 with the same interlinear plaintext",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P2-P4 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across; P2 cipher block enlarged to 1,900 px to read the interlinear words",
+    "extent": "One letter over three photographs, about 25 + 30 + 14 lines of cipher with interlinear words",
+    "cipher": "Invented sign family as on fol. 80 (Greek-like letters with 7, 8, 9); a plaintext word written in small script above many of the cipher words, in places above whole lines; the gloss is not complete on every line."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photographs P2-P4 searched for interlinear plaintext",
+     "result": "Found: small plaintext words above many cipher words on P2, P3 and P4 (enlarged crop of P2 read)."
+    }
+   ],
+   "verdict": "partly_read",
+   "closed": "A contemporary hand has written the plaintext between the lines of R1924 P2-P4 (fol. 81-83), over many but not all cipher words; the gloss is the reading and shows the sign values."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "1495 or 1496 (not read)",
+  "title": "Letter to the Anziani of Pisa with a letter-pair cipher partly glossed (R1924 P5, fol. 230)",
+  "correspondents": "Writer not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 230 (DECODE R1924, photographs P5)",
+  "folio_note": "R1924 P5: a page numbered 230 in clear Italian with cipher passages in capital-letter and digit groups (such as 'BBP BS8R'), and plaintext words written above several of them (e.g. 'agostino', 'noi')",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P5 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across; the lower half enlarged to 2,400 px",
+    "extent": "One page: about 10 cipher passages of 1 to 2 lines in about 40 lines of clear Italian",
+    "cipher": "Capital letters and digits written as groups inside clear Italian; some groups have a small plaintext word above them in a second hand."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photograph P5 searched for interlinear plaintext",
+     "result": "Found above 4 or more cipher groups (enlarged crop read)."
+    }
+   ],
+   "verdict": "partly_read",
+   "closed": "Plaintext words are written above several cipher groups on R1924 P5 (fol. 230), which gives sign values for them; not every group is glossed."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "March 1496 (read on P6 as 'marzi 1496', not checked)",
+  "title": "Letters to the Anziani of Pisa in a second sign set, glossed between the lines (R1924 P6-P7, fol. 231-232)",
+  "correspondents": "Not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 231-232 (DECODE R1924, photographs P6-P7)",
+  "folio_note": "R1924 P6: a double page numbered 231, clear Italian on the left, on the right a long passage of a sign cipher (Psi-like and H-like signs with digits) with many plaintext words above it in a second hand, then a date 'marzi 1496'; P7: fol. 232 with another passage of the same sign set on the left, with plaintext words above, and a clear Latin letter of Genoa on the right",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P6-P7 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across; the cipher blocks enlarged to 2,000 px",
+    "extent": "About 25 lines of cipher on P6 right and 20 lines on P7 left, both with interlinear words",
+    "cipher": "Sign cipher of Psi-, H- and hook-like signs, a different set from fol. 80-83; plaintext words ('lo amico', 'madre', 'La lettera', 'il suo') written above many cipher words; not every word glossed."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photographs P6 and P7 searched for interlinear plaintext",
+     "result": "Found over many cipher words on both (enlarged crops read)."
+    }
+   ],
+   "verdict": "partly_read",
+   "closed": "Plaintext words are written between the lines over the sign cipher on R1924 P6 and P7 (fol. 231-232); the gloss gives the readings of many words."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "1495 (date at the foot reads 1495)",
+  "title": "Letter to the Anziani of Pisa, a full page in a capital-and-symbol cipher (R1924 P8, fol. 249)",
+  "correspondents": "Writer not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 249 (DECODE R1924, photographs P8)",
+  "folio_note": "R1924 P8: a leaf rotated by 90 degrees, numbered 249, about 30 lines wholly in a cipher of capital letters, symbols and dots, with a date and a signature at the foot; a few words in brown ink near the sign lines",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P8 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across; a third of the page enlarged to 2,800 px",
+    "extent": "One full page of about 30 lines",
+    "cipher": "Continuous capital-letter, symbol and dot groups with word separators, a third sign set; the only non-cipher marks are two or three brown-ink words and the dating at the foot; no systematic plaintext above or between lines."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photograph P8 searched for interlinear plaintext",
+     "result": "None beyond two or three isolated words in brown ink; no line is glossed."
+    }
+   ],
+   "verdict": "open"
+  }
+ },
+ {
+  "year": 1495,
+  "date": "1495 (date at the foot, month not read)",
+  "title": "Letter to the Anziani of Pisa in a cursive sign cipher (R1924 P9, fol. 250)",
+  "correspondents": "Writer not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 250 (DECODE R1924, photographs P9)",
+  "folio_note": "R1924 P9: a leaf rotated by 90 degrees, numbered 250, clear Italian with long runs of a cursive Greek-like sign cipher, and scattered small words in a second hand between the lines",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "unvetted": "Fol. 250 (R1924 P9) carries scattered small words between the sign lines whose extent and purpose (gloss or additions) could not be established from the 1,500-px view and one enlarged crop; re-read the full 4,368-px photograph line by line before choosing open or partly_read."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "28 August 1495",
+  "title": "Letter of 28 August 1495 to the Anziani of Pisa in a figure-and-sign cipher with interlinear plaintext (R1924 P10, fol. 257)",
+  "correspondents": "Not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 257 (DECODE R1924, photographs P10)",
+  "folio_note": "R1924 P10: a short letter numbered 257 'Magnifici domini mei ... Ingusto puncto ... Die 28 Augusti 1495', with figures and sign-letter groups in the lines (e.g. '43014', '20Bm', '1513m') and small plaintext words written above many of them in a second hand; a closing clear paragraph",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); a contemporary hand has written plaintext between the lines.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "R1924 P10 (4,368 x 2,912 px) downloaded and viewed on 18 Dec 2026 at 1,500 px across",
+    "extent": "One short letter, about 10 lines, five of them with figure-and-sign groups",
+    "cipher": "Figures and capital letters with superscript marks (numerals plus letter-signs 'B', 'f', 'g') forming a number-and-sign system; small words above the groups in several lines."
+   },
+   "prior_art": {
+    "decode": "DECODE R1924 is the only Pisa Anziani record (decode_search 'Pisa' earlier: 5 rows, none else); status N/A, 'image not in the public domain'.",
+    "tomokiyo": "italian.htm and GL.htm fetched 18 Dec 2026 (earlier sweep) and grepped for Pisa: nothing on the Anziani or 1495.",
+    "lasry": "No Pisa 1495 item in Lasry's key list GL.htm or in docs/lasry/.",
+    "edition": "No printed edition of these Anziani letters was found: the Comune di Pisa Divisione C finding aid lists the filza of letters 1494-95 without an edition; a Google Books feed search (18 Dec 2026) for the Anziani, Pisa, 1495, cifra and ambasciatori in Rome returned nothing relevant (185 results, none on the Pisan Anziani's letters); the 1940 Bollettino storico pisano article cited earlier could not be located or opened, so that question is open.",
+    "literature": "Web searches in the first sweep (18 Dec 2026) found only finding aids on the 1495 Pisan letters and no cipher study; the Pisa-Florence war literature (Luzzati and others) was not opened for a mention of these ciphers."
+   },
+   "key_check": "No key sheet is among the eleven photographs and none is known elsewhere; no other key for this sign set is held.",
+   "duplicates": "known.py 'Archivio di Stato di Pisa', 'Pisa 1495', 'R1924' and catalogue/leads/targets regex on Pisa and Anziani (earlier sweep): no hit.",
+   "searches": [
+    {
+     "query": "DECODE R1924 and decode_search 'Pisa'",
+     "result": "R1924 is the only Pisa Anziani record, N/A, no decipherment in the record."
+    },
+    {
+     "query": "Comune di Pisa finding aid and Google Books feed search for the Anziani letters of 1494-96 and cipher",
+     "result": "Inventories of the filza only; no edition, no cipher study; 185 Google Books hits, none relevant."
+    },
+    {
+     "query": "Photograph P10 searched for interlinear plaintext",
+     "result": "Found above most of the figure groups."
+    }
+   ],
+   "verdict": "partly_read",
+   "closed": "A contemporary hand has written words above the figure-and-sign groups of R1924 P10 (fol. 257, 28 Aug 1495), which gives readings of many groups."
+  }
+ }
+]
