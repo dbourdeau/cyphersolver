@@ -1,6 +1,6 @@
 # pondichery1759 — Duval de Leyrit (probable) to the Directors of the Compagnie des Indes, Pondichéry, 11 Nov 1759 (ANOM COL C2 95)
 
-**Status: not read. Key partial, not validated.** The interlinear glosses of the time give 36 sure gloss occurrences on files 092-094 (mechanical recount of the transcription, 19 Dec 2026), plus 27 pairs labelled human-confirmed after independent human re-readings that are not a strict validation (16 on planche 203b, 11 on planche 203c; see the sections below), and 15 other probable occurrences. No measure has been run yet; a held-out test is frozen and waits for its single measurement (see « Held-out test v1 »). Text only: no image or image derivative is in this folder.
+**Status: not read. Key partial, not validated. 67 pairs sure or human-confirmed (36 + 16 + 11 + 4); held-out test v1 inconclusive.** The interlinear glosses of the time give 36 sure gloss occurrences on files 092-094 (mechanical recount of the transcription, 19 Dec 2026), plus 31 pairs labelled human-confirmed after independent human re-readings that are not a strict validation (16 on planche 203b, 11 on planche 203c, 4 on planche 203d; see the sections below), and 12 other probable occurrences (mechanical recount, 19 Dec 2026). One held-out measurement has been run on file 095 and is inconclusive (see « Held-out test v1 »); it is not reopened here. Text only: no image or image derivative is in this folder.
 
 ## Document
 - Archives nationales d'outre-mer (Aix-en-Provence), COL C2 95 (Inde, correspondance générale, 1759-1760). IIIF files FRANOM82_…_095_NNN; the screening-sheet view number is file − 2.
@@ -12,7 +12,7 @@ A one-part numerical nomenclator of the Compagnie des Indes: codes of 1 to 3 dig
 
 ## Files
 - `T_092-094_glossed.txt`: transcription of files 092-094 (about 440 numbers), each gloss placed over the numbers its stroke spans, graded S/P/?.
-- `K_glosses_partial.tsv`: 49 entries (codes → gloss), grade and attestations (79 now has two lines, « le » and « à »).
+- `K_glosses_partial.tsv`: 49 entries (codes → gloss), grade and attestations (79 has two lines, « le » and « à »). Table after planche 203d: 15 sure, 23 human-confirmed, 7 probable, 4 doubtful.
 - `verification/`: frozen protocol, key, manifest and transcription of the held-out page (see « Held-out test v1 »).
 
 ## Prior art (checked 19 Dec 2026)
@@ -22,7 +22,7 @@ A one-part numerical nomenclator of the Compagnie des Indes: codes of 1 to 3 dig
 - The glosses on the letter are a partial decipherment of the time; the credit for them goes to the Company's decipherer (name unknown).
 
 ## Why no measure
-The protocol set for this target required at least 60 sure gloss pairs before hashing a protocol and holding out file 095. The only available images (IIIF full resolution, 3488 × 4955) are a bitonal microfilm scan: most glosses are faint, broken or partly lost, and their span (1 to 4 numbers) is often unclear. Only 36 pairs are sure when counted strictly (63 with the human-confirmed pairs). File 095 was set aside before it was read at full resolution (hashed decision, 19 Dec 2026). It has since been transcribed after the key was frozen, for the held-out test below.
+The protocol set for this target required at least 60 sure gloss pairs before hashing a protocol and holding out file 095. The only available images (IIIF full resolution, 3488 × 4955) are a bitonal microfilm scan: most glosses are faint, broken or partly lost, and their span (1 to 4 numbers) is often unclear. Only 36 pairs are sure when counted strictly (67 with the human-confirmed pairs of planches 203b, 203c and 203d). File 095 was set aside before it was read at full resolution (hashed decision, 19 Dec 2026). It has since been transcribed after the key was frozen, for the held-out test below.
 
 ## Remaining gaps
 - File 095: transcribed for the held-out test only, after the key was frozen; its glosses are not part of the key (see « Held-out test v1 »).
@@ -74,6 +74,20 @@ The disagreements were read again by three independent readers: Brice Dudout, a 
 - 46 en is contested by one independent reader, who reads a single letter (u or a) at 093:02 and 092:17; its grade in the table is unchanged (sure for the attestation at 092:3) and the contest is recorded in the remark.
 - Still doubtful: 46 en, 79 at 092:12, and 95/96 at 092:17 (the two homophones of « de »).
 - No reading_review is claimed.
+
+## Human re-reading, planche 203d (19 Dec 2026)
+A fourth review sheet (planche 203d: 20 questions, 3 witnesses of known answer, 4 remaining probable pairs, 13 places for four contested codes) was answered by the same independent human reader (Brice Dudout), against a rule and a key hashed before the answers were scored. The reader had not seen the expected readings. Text only; no image is reproduced. Nothing here changes the held-out measurement already published.
+- **Validity.** The sheet is valid: the 3 witnesses are right on both word and numbers (3 of 3).
+- **4 promotions.** 93 autre (f092 l14), 912 pour (f093 l26), 189 y (f094 l25) and 491 du (f093 l21): expected word chosen, exact group ticked, no decoy, expected reading not seen. They are labelled « human-confirmed (independent human reading, planche 203d) » in the table; in the transcription they keep the letter P, which has no separate mark.
+- **46 en: established, 5 places of 5** (f092 l03, f092 l17, f093 l02, f094 l08, f095 l22), and 3 of 3 on the three images without defect. The value en does not change. It agrees with the sense (« en Dorez? » at f092 l17). At f095 l22 the blind reader of file 095 had read « à »; the human reader reads « en », so that reading of file 095 is contested. The transcription had no gloss at f094 l08; « 46{en}P » is added there from the human reading.
+- **954: « on » read three times of three, not retained.** The reader says that on and en cannot be told apart by form. The sense does not support « on » at two places of three: « 954 50{toutes} » at f092 l06 reads « en toutes » (« on toutes » is not French), and « 954 880{un?} » at f093 l18 reads « en un »; only f093 l10 (« 954 791{les} … bourse ») suits « on les » better. The table keeps « en » as doubtful, with both readings recorded; no promotion, and the gloss stays unread in the transcription.
+- **269: value not established.** The reader reads « en » at f093 l16 (already human-confirmed on planche 203c) and « ne » at f095 l08 and l19; at f093 l08 the image is defective and the reader cannot decide. The blind reader of file 095 also reads « ne » at both places of file 095, whereas the frozen key gave « en » there. The code may be a homophone, or serve for both en and ne; the table keeps « en » at f093 l16 and records the other readings. This is a fact about the table, not a new measurement.
+- **79 at f092 l12: contested.** The reader reads « les » (the transcription had « à »); the rule asked for « le » at two places for a confirmation. 79 stays « le » (planche 203c) and this place stays doubtful.
+- **Counts.** Sure or human-confirmed pairs: 36 + 16 + 11 + 4 = 67. Mechanical recount by script on `T_092-094_glossed.txt` and `K_glosses_partial.tsv`: 36 sure gloss occurrences (S), 43 probable occurrences (P; 42 before, plus the 46 added at f094 l08); the 31 human-confirmed occurrences of planches 203b, 203c and 203d (16 + 11 + 4) are all P in the transcription, so 36 + 31 = 67, the same figure. The other 46 attestations read en on planche 203d (f093 l02, f094 l08) are not counted as new pairs, because the code was already counted. Table: 49 entries, 15 sure, 23 human-confirmed, 7 probable, 4 doubtful.
+- **Reader.** One reader for planches 203b, 203c and 203d: independent of the transcription, not of each other. No reading_review is claimed.
+
+## Open readings
+- f092 l03, the number before « 46{en} »: transcribed 350; another reader read 850 on the image. Re-checked on the full-resolution image on 19 Dec 2026: the first digit is an open 3 (flat top, detached left stroke), like the 3 of the neighbouring 338 at f092 l01 and l14 and unlike the closed 8 of 81, 668 or 338; 350 is kept, with a small residual uncertainty on a bitonal scan. 350 also stands at f094 l10 (287.640.350); no 850 is transcribed elsewhere in files 092-094.
 
 ## Held-out test v1
 Frozen state, then the single measurement on file 095 (19 Dec 2026).
