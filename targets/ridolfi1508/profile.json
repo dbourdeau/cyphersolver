@@ -24,16 +24,16 @@
     "source": "No decipherment or edition found (Desjardins II: no Ridolfi dispatch of Nov 1507-Jan 1508). The sister letter cc. 1r-2r (25 Nov 1507) carries a contemporary interlinear decipherment."
    },
    "length": {
-    "tokens": 385,
-    "distinct": 63,
+    "tokens": 1994,
+    "distinct": 70,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription/C_3r_l1-9.txt"
+    "file": "transcription/C_3r_l10-4r_fable.txt"
    },
    "transcription": {
-    "by": "llm from images",
+    "by": "mixed",
     "image_quality": "poor",
-    "notes": "Single pass, 3r lines 1-9 only, from BNCF Teca images of 821-865 px; one review plate answered by Brice Dudout. Length counted on 3r lines 1-9 only; the whole letter is about 2,300 signs."
+    "notes": "3r lines 1-9: one pass by Claude Opus 5.5 with one review plate answered by Brice Dudout (transcription/C_3r_l1-9.txt). 3r line 10 to 4r: one pass by Claude Fable 5.2 via API from line strips of the BNCF Teca images (821-865 px), agreement 0.80 with our pass on 3r lines 6-9 (transcription/C_3r_l10-4r_fable.txt). No second pass; not compared with the manuscript by a person. Tokens counted on both files. 70 distinct labels, unidentified signs excluded."
    },
    "read": "not read"
   }
@@ -61,7 +61,7 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "sibling_key": "machiavelli1510v134 (key/KEY.tsv)",
-  "distinct_symbols": 63
+  "distinct_symbols": 70
  },
  "conditions": {
   "prior_solution": {
@@ -79,14 +79,16 @@
   "tools": [
    "BNCF Teca",
    "label decoder (key/decode.py)",
-   "protocol/measure.py"
+   "protocol/measure.py",
+   "Claude Fable 5.2 via API (transcription)"
   ],
   "sessions": 1,
   "first_date": "2026-12-19",
   "last_date": "2026-12-19",
   "human_role": "Brice Dudout set the rules (pre-registration, frozen key, one held-out test) and answered one review plate of doubtful signs; AI agents transcribed, decoded, measured and wrote up.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Claude Fable 5.2 (Anthropic), via API, transcription of 3r line 10 to 4r"
   ]
  },
  "solution": [
@@ -107,6 +109,12 @@
    "kind": "reading",
    "what": "3r lines 1-9 transcribed once and decoded: 6 sure and 7 probable words of about 95.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "3r line 10 to 4r transcribed once by Claude Fable 5.2 (API) and decoded with KEY_1508b: 137 sure and 21 probable words of about 523, mostly function words; no sentence reads.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -118,22 +126,26 @@
   "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The period key BNCF Carte Machiavelli VI/82 c. 2r (targets/machiavelli1510v134) was found to fit by decoding the contemporary interlinear decipherment of the sister letter cc. 1r-2r. The target text cc. 3r-4r does not read: 6 sure words of about 95 in 3r lines 1-9.",
+  "method_basis": "The period key BNCF Carte Machiavelli VI/82 c. 2r (targets/machiavelli1510v134) was found to fit by decoding the contemporary interlinear decipherment of the sister letter cc. 1r-2r. The target text cc. 3r-4r does not read: about 143 sure words of about 618, mostly function words.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "fraction_read_method": "estimated",
-  "fraction_read_source": "reading/3r_l1-9_reading_in_part.md: 6 sure words of about 95 in 3r lines 1-9; the rest of cc. 3r-4r not transcribed.",
-  "fraction_read": 0.06,
+  "fraction_read_source": "reading/3r_l1-9_reading_in_part.md (6 sure of about 95) and reading/3r_l10-4r_reading_in_part.md (137 sure of about 523): 143 sure of about 618 words; probables 28 more.",
+  "fraction_read": 0.23,
   "key_file": "key/KEY_1508.tsv",
   "gaps": [
    {
-    "item": "3r lines 10-22, 3v, 4r not transcribed",
+    "item": "1507-08 key table differs from VI/82 in many entries; rebuild from the glosses of cc. 1r-2r and test on a fresh portion",
+    "blocker": "workable"
+   },
+   {
+    "item": "3r line 10 to 4r: single machine transcription pass; signs differing by a small circle, dot or bar at 821-865 px",
     "blocker": "illegible"
    },
    {
-    "item": "value of 9 with raised circle",
+    "item": "value of 9 with raised circle; unlabelled shapes (y + raised 9, y + circle, g + circle, bar with two circles)",
     "blocker": "open-codes"
    }
   ],
@@ -147,13 +159,23 @@
     "state": "decoded, not read",
     "read_share": 0.06,
     "summary": "Only 'vostra Excellentia', 'et' and a few function words are secure."
+   },
+   {
+    "doc": "gc29111_3r-4r_1508-01-20",
+    "transcription": "transcription/C_3r_l10-4r_fable.txt",
+    "language": "it",
+    "decryption": "reading/3r_l10-4r_decoded_raw.txt",
+    "reading": "reading/3r_l10-4r_reading_in_part.md",
+    "state": "decoded, not read",
+    "read_share": 0.26,
+    "summary": "Function words, 'vostra Excellentia' (7 times) and a few phrases ('et in particolare', 'generali', 'che io spero', 'circa'); no sentence reads."
    }
   ],
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Brice Dudout, Europe chiffrée: key identification, pre-registered test, fragmentary decode (AI agents)",
+    "note": "Brice Dudout, Europe chiffrée: key identification, pre-registered test, fragmentary decode (AI agents: Claude Opus 5.5; transcription of 3r l10 - 4r by Claude Fable 5.2 via API)",
     "date": "2026-12-19"
    }
   ],
