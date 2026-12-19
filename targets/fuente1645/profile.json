@@ -25,30 +25,31 @@
         "partial": false
       },
       "length": {
-        "tokens": 127,
+        "tokens": 327,
         "unit": "mixed",
-        "measured": false,
-        "file": "unknown"
+        "measured": true,
+        "file": "transcription/postscript_cipher_v2.txt"
       },
       "transcription": {
-        "by": "unknown",
+        "by": "llm from images",
+        "source": "Model readers (Claude agents) on PARES 3964726 frames 11 right and 12 left; three versions, v2 corrected after zooming. No image in this folder.",
         "image_quality": "good",
-        "notes": "No transcription in the repository yet. The contributor reports a blind reading of 127 cipher words (28 Oct 2026), not filed."
+        "notes": "Cipher postscript of 16 lines (327 tokens); the folio 10 plain copy was transcribed by the same agents after the blind reading (reading/folio10_plain_copy_transcription.txt). The transcription headers carry the misread date 'Venecia 2? de 8bre 1645'; the document is dated 29 December."
       }
     }
   ],
   "system": {
     "types": [
-      "unknown"
+      "nomenclator"
     ],
-    "summary": "Numbers with signs and marks (frame 11: '134 28 + 15 ...'); the contributor reports a key of the Spanish 'cifra general' of 1645 (K1 family). Not checked here.",
+    "summary": "Numbers with signs and marks (frame 11: '134 28 + 15 ...'): the Spanish 'cifra general' of 1645 (K1 family): letters, numbered syllables, marks on 28 and an alphabetical three-digit nomenclator (134 Despues, 147 embaxador, 206 Papa, 215 Paz, 304 V.E.).",
     "symbol_kind": "digits and symbols",
     "distinct_symbols": "unknown",
     "homophones": {
       "used": "unknown"
     },
     "nomenclator": {
-      "present": "unknown"
+      "present": true
     },
     "nulls": {
       "present": "unknown"
@@ -66,10 +67,11 @@
       "used": false
     },
     "inputs": [
-      "images"
+      "images",
+      "known plaintext"
     ],
     "attack": "key from archive",
-    "human_role": "Brice Dudout directed AI agents that read the postscript blind with a key of the 1645 cifra general frozen before the plain copy was opened (his report); the maintainer review (round 32) looked at frames 11 and 13 on PARES.",
+    "human_role": "Brice Dudout directed AI agents that read the postscript blind with a key of the 1645 cifra general frozen before the plain copy was opened (28 Oct 2026); the files are filed here. The maintainer review (round 32) looked at frames 11 and 13 on PARES.",
     "models": [
       "contributor's AI agents (Claude)",
       "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 32"
@@ -92,22 +94,33 @@
       "kind": "verification",
       "what": "Maintainer review (round 32): frames 11-13 of PARES 3964726 fetched and looked at. Frame 13 right, folio 10, carries a plain copy dated Venice 29 December beginning 'Despues de hauer escrito a V.E. me auisa un amigo que en las ultimas cartas que se han recibido de Paris escriue el embax[ad]or que en q[uan]to a la Paz no halla mayor disposicion', with the Barberini benefices and 'Contarini no escriue' further down, as the contributor says. The cipher (frame 11 right, bottom, and frame 12 left) was not transcribed or compared here.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Contributor's files filed in this folder: cipher transcription (3 versions), key KV frozen on 28 Oct 2026 with 11 additions from lines 1-8, blind reading and transcription of folio 10; held-out check of the key on lines 9-16 (164 tokens) against 200 permuted-value controls.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
     "class": "not read",
-    "key": "unknown",
+    "key": "partial",
     "method": "read from existing decipherment",
-    "method_basis": "A plain copy of the time of the postscript stands on the next folio (frame 13 right, folio 10), seen here; no transcription or comparison is in the repository yet.",
+    "method_basis": "A plain copy of the time of the postscript stands on the next folio (frame 13 right, folio 10), seen here. The contributor's blind reading of 28 Oct 2026 (127 words: 119 read by sense, 107 identical to folio 10; below the 95% rule) and the key it used are filed; the key's check on held-out lines 9-16 follows the folder's own protocol (not the 0.85 / +0.30 rule), frozen locally only.",
     "contribution": [
-      "catalogue correction"
+      "catalogue correction",
+      "transcription",
+      "key recovered"
     ],
     "provenance": "contributed",
     "credits": [
       {
         "who": "dudout",
         "role": "solution",
-        "note": "catalogue 6173: the plain copy of the time of the 29 December postscript on folio 10 (frame 13 right), and a blind reading with a 1645 key (his report, files not yet sent), with AI agents",
+        "note": "catalogue 6173: the plain copy of the time of the 29 December postscript on folio 10 (frame 13 right); cipher transcription, frozen key KV, blind reading and transcription of folio 10 filed 20 Dec 2026, with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1635"
       },
@@ -121,12 +134,12 @@
     ],
     "gaps": [
       {
-        "item": "transcription of the cipher postscript (frames 11 right and 12 left) and of the plain copy (frame 13 right)",
+        "item": "the blind reading is not independent of the transcription version, and no second reader has checked the transcription of the cipher or of folio 10",
         "blocker": "workable",
-        "detail": "images online on PARES; the contributor's transcription, key and blind reading are not yet in the repository"
+        "detail": "images online on PARES 3964726 (frames 11-13); a second reader of frames 11 right, 12 left and 13 right would settle the doubtful signs"
       }
     ],
-    "notes": "Issue #1635 by bdudout (Brice Dudout). In progress: the transcription and the comparison with folio 10 are owed before a write-up and before catalogue 6173 is removed.",
+    "notes": "Issue #1635 by bdudout (Brice Dudout). Files filed 20 Dec 2026: transcription, key, blind reading and folio 10 transcription. The write-up and the removal of catalogue 6173 are for the maintainer.",
     "verification": [
       "contemporary decipherment"
     ]
