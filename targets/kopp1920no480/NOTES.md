@@ -18,6 +18,12 @@ Applying the German operator's 'bitte lesen' correction at the foot of p. 115 an
 
 Run `python3 targets/kopp1920no480/replay.py`, `python3 docs/_replay.py kopp1920no480 --check`, `python3 docs/_check_profile.py kopp1920no480`, and `python3 targets/kopp1920no480/control.py` from the repository root.
 
+## Remaining gaps
+- **Morse reception corruptions and omitted cells across 44 bracket-repaired or open spans** (`blocker: needs-physical-access`): Polish wireless intercept suffered Morse static and dropped groups; recovering lost cells requires a Moscow or Berlin chancery copy.
+
+## Transcription doubts
+- `6863`: Transcribed from 220-DPI CAW-WBH scan (page114.txt, page115.txt) and normalized in key.json alignment to indicator length 445.
+
 ## Escalation
 - [x] siblings: checked sibling 1920 Soviet radio intercepts merged on `main` (`targets/kopp1920*`, `targets/bronski1920no179`) (each dispatch uses its own daily transposition key).
 - [x] clear-pages: checked original Polish CAW-WBH archive scan headers, callsigns, and group counts.
