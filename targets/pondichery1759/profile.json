@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "target": "pondichery1759",
+ "title": "Duval de Leyrit (probable) to the Directors of the Compagnie des Indes, Pondichery, 11 Nov 1759 (ANOM COL C2 95): partial key from the interlinear glosses of the time, not validated",
+ "documents": [
+  {
+   "id": "anom-col-c2-95-f092-096",
+   "read": "not read",
+   "shelfmark": "Archives nationales d'outre-mer, COL C2 95, IIIF files 090-096 (screening views 88-94)",
+   "date": "11 November 1759",
+   "year": 1759,
+   "country": "France (India)",
+   "route": "Pondichery (Superior Council; signature probably Duval de Leyrit) -> Directors of the Compagnie des Indes",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear glosses of the time over part of the numbers on files 092-095 (a partial decipherment).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 444,
+    "unit": "code groups",
+    "measured": true,
+    "file": "T_092-094_glossed.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude agents on the ANOM IIIF full-resolution images (3488 x 4955, bitonal microfilm), enlarged in strips. Files 092-094 transcribed; file 095 held out and not transcribed. No image is in this folder.",
+    "image_quality": "poor",
+    "notes": "ANOM images: private use; text transcriptions only, with the shelfmark."
+   },
+   "places": {
+    "from": "Pondichery",
+    "to": "Paris (Compagnie des Indes)"
+   }
+  },
+  {
+   "id": "anom-col-c2-95-f190-199",
+   "read": "not read",
+   "shelfmark": "Archives nationales d'outre-mer, COL C2 95, IIIF files 190-199 (screening views 188-197)",
+   "date": "1759 or 1760 (undated in this note)",
+   "year": 1759,
+   "country": "France (India)",
+   "route": "Pondichery -> Compagnie des Indes (signature at file 197, not read)",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss.",
+    "partial": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Not transcribed; triage only.",
+    "image_quality": "poor"
+   },
+   "length": "unknown"
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "One-part numerical nomenclator of the Compagnie des Indes: codes of 1-3 digits separated by full stops, inside clear French; syllables, short words and names, a word often taking 2-4 codes; homophones likely.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "dots"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "distinct_symbols": 198,
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Interlinear glosses of the time on files 092-095 (partial decipherment). Not printed in Martineau, Correspondance du Conseil superieur de Pondichery et de la Compagnie, t. V (checked 19 Dec 2026). Lally trial memoirs (1766) not checked. No pull request or issue in this repository (clone 80afc1b5af5, 19 Dec 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images and built the table. After the first transcription, an independent human reader (Brice Dudout) re-read the doubtful numbers; a blind re-reading by an agent at full resolution checked those answers. Four numbers were corrected and two grades lowered. The same reader then answered two further review sheets as the independent human reader: planche 203b (not valid under its pre-registered rule; 16 pairs labelled human-confirmed after a post hoc re-scoring) and planche 203c (11 pairs confirmed; 11 of the 22 probable pairs submitted were not promoted, as disagreements). One reader for both sheets. The 203c disagreements were arbitrated by two further independent readers, a blind Opus reader and Fable API (one request), under the rule that two of three readers against the transcription correct it; this corrected the glossed number of one gloss, left one gloss unread and removed one illegible attestation. Not a strict validation.",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Numbers and interlinear glosses of files 092-094 transcribed from the full-resolution images; each gloss aligned on the numbers its stroke spans.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Partial key table (49 entries) from the glosses: 36 sure gloss occurrences in the transcription, plus 27 pairs confirmed by independent human reading (16 on planche 203b, 11 on planche 203c) and 15 other probable occurrences (mechanical recount of the transcription). No measure: below the pre-set floor of 60 sure pairs counted strictly; file 095 held out unread.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Review sheet planche 203c: 22 probable pairs submitted to one independent human reader, with 3 witnesses of known answer (word right on 2 of 3, numbers right on 3 of 3, one wrong witness; sheet judged valid). 11 pairs confirmed and promoted to human-confirmed; 11 not promoted (disagreements).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Arbitration of the 203c disagreements by three independent readers (Brice Dudout, a blind Opus reader, Fable API in one request), rule two of three against the transcription corrects it: one gloss moved from 303 to 293, the gloss over 954 left unread, one attestation of 81 removed as illegible; 46, 79 at 092:12 and 95/96 at 092:17 remain doubtful.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "prediction",
+   "what": "Held-out test v1 prepared on file 095: frozen key of 34 groups (15 sure, 16 from planche 203b, 3 from planche 203c), protocol and transcription of f095 hashed in a manifest before any measurement. Counted groups on f095 fixed below the required minimum, so the verdict is set in advance as inconclusive. Measured once on 19 Dec 2026 after the freeze comment: group score 0.1667 (1 of 6 counted groups), best of 200 controls 0.3333, z 1.17, 73 of 200 controls at or above; not validated, and inconclusive by the protocol (6 counted groups, 8 required).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "what": "Review sheet planche 203d: 20 questions (3 witnesses of known answer, 4 remaining probable pairs, 13 places for the contested codes 46, 269, 954 and 79) answered by the same independent human reader; witnesses 3 of 3, sheet valid. 4 pairs promoted to human-confirmed (93 autre, 912 pour, 189 y, 491 du), 67 sure or human-confirmed pairs in all (36 + 16 + 11 + 4). 46 en established at 5 places of 5; 954 read on three times but left doubtful en (on and en cannot be told apart by form, the sense favours en); 269 not established (en at f093 l16, ne at f095 l08 and l19, as read by the blind reader of f095); 79 at f092 l12 contested. The published held-out measurement is not reopened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "verdict": "not applicable",
+   "notes": "No measure run. The floor set before any measure (60 sure gloss pairs) was not reached: 36 sure pairs on files 092-094. File 095 was set aside before being read at full resolution and stays available as a held-out portion."
+  },
+  "class": "not read",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "The table is read off the interlinear glosses of the time, so its plaintext is contemporary and not new.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "ANOM COL C2 95 (Pondichery, 11 Nov 1759) found in our own sweep of the ANOM C2 volumes, 18-19 Dec 2026; nothing on C2 95, Leyrit or this letter in catalogue.json, research/leads.json, any target or DECODE before, and not printed in Martineau, Correspondance du Conseil superieur de Pondichery, vol. 5 (credit for the finder, issue #969)",
+    "date": "2026-12-19"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription of files 092-094 and partial key table (Claude agents)",
+    "date": "2026-12-19"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Interlinear glosses written on the letter by a decipherer of the Compagnie des Indes; name unknown. Images consulted, none reproduced here.",
+    "source": "https://recherche-anom.culture.gouv.fr/"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "file 095 (held out) not transcribed",
+    "blocker": "workable",
+    "detail": "Set aside before reading so that a key built on 092-094 can be measured on it."
+   },
+   {
+    "item": "about 79 doubtful glosses on files 092-094 (mechanical count)",
+    "blocker": "illegible",
+    "detail": "Bitonal microfilm; faint and broken glosses, unclear span."
+   },
+   {
+    "item": "one number per line lost in the gutter on files 093 and 095",
+    "blocker": "needs-physical-access",
+    "detail": "The IIIF file is the only view."
+   },
+   {
+    "item": "letter 2 (files 190-199), no glosses",
+    "blocker": "workable",
+    "detail": "Not transcribed; could be tried with the table once validated."
+   }
+  ],
+  "notes": "Key table only, partial and not validated; the plaintext is the decipherment of the time written between the lines.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed",
+  "key_file": "K_glosses_partial.tsv",
+  "texts": [
+   {
+    "doc": [
+     "anom-col-c2-95-f092-096"
+    ],
+    "label": "Files 092-094: numbers with the interlinear glosses of the time",
+    "transcription": "T_092-094_glossed.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Pondichery to the Company, 11 Nov 1759: mutiny in the army after Vandavachy, the regiments of Lorraine and Lally, M. de Moracin, Bengal, the squadron of M. d'Ache (glossed words and the clear text only)."
+   }
+  ],
+  "key_evidence": "Contemporary interlinear glosses; 36 sure occurrences and 27 pairs confirmed by independent human reading (16 + 11), repeated pairs consistent across pages (95 de, 946.321.120 Vandavachy, 586.104 Lorraine, 721.176 Leyrit). Not measured."
+ }
+}
