@@ -15,6 +15,12 @@ words sure (94.8%), 12 holes; read in part, under the 95% bar. The three doubtfu
 were settled on the image by Brice Dudout's blind plate review of 4 Dec 2026 (`p121/PLATE_REVIEW_2026-12-04.md`: 55, 88 and
 1-11, with 3 of 3 hidden controls right), so their `?` marks are taken off; they are read.
 
+**Second claims review, 20 Dec 2026.** The date *19th July* (p. 120) is written in the clear inside the cipher and
+is no longer counted (clear words in the cipher are not counted): 220 of 232 words sure (94.8%), 12 holes. The units
+are the cipher groups between breaks, so a word split across a break (thre|aten, prob|ably) counts twice and words
+run together count once: an approximation of words. *{h}aving* (cell 1-22, used only here) stays a hole: no key
+material settles the cell, and a value from the word's sense alone would be inferred.
+
 ## p. 120 (opening)
 
 I was favored with your Letters of the *19th July* by the Matross of the Artillery. There are now no hopes of

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clinton and Carleton to Haldimand, New York 1779&ndash;1782 — cipher, key from external plaintext, partial</title><!-- title: Clinton and Carleton to Haldimand, New York 1779&ndash;1782 #df2e95 -->
-<meta name="description" content="Five letters between the British headquarters at New York and General Frederick Haldimand at Quebec, 1779-1782, in words spelled on the title page of the Army List and, in the three 1782&hellip;" data-full="Five letters between the British headquarters at New York and General Frederick Haldimand at Quebec, 1779-1782, in words spelled on the title page of the Army List and, in the three 1782 headquarters letters, word codes from a code sheet arranged by first letter. The code table was rebuilt from the clear copies kept at Quebec and tested on a held-out letter (55 of the 58 word codes it gave one value for); read in part, 817 of 858 cipher words deciphered.">
+<meta name="description" content="Five letters between the British headquarters at New York and General Frederick Haldimand at Quebec, 1779-1782, in words spelled on the title page of the Army List and, in the three 1782&hellip;" data-full="Five letters between the British headquarters at New York and General Frederick Haldimand at Quebec, 1779-1782, in words spelled on the title page of the Army List and, in the three 1782 headquarters letters, word codes from a code sheet arranged by first letter. The code table was rebuilt from the clear copies kept at Quebec and tested on a held-out letter (55 of the 58 word codes it gave one value for); read in part, 816 of 857 cipher words deciphered.">
 <link rel="stylesheet" href="style.css?v=9e902955">
 <meta name="date" content="2026-12-20">
 <meta name="last-modified" content="2026-12-20">
@@ -78,7 +78,7 @@
   <dt>The cipher</dt><dd>Words spelled letter by letter as line-and-place on the title page of the annual Army List, and, in 1782, whole words as numbered cells of a code sheet whose columns are the first letters of the words.</dd>
   <dt>How it was deciphered</dt><dd>The spelling key is the Army List page that Haldimand's own key sheet describes. The code table was rebuilt by aligning the ciphers with the clear copies kept at Quebec; frozen on the February letter, it predicted 55 of the 58 word codes it gave one value for in the 25 September letter before that letter's clear copy was opened. The key is partial: the code sheet is not found.</dd>
   <dt>What it says</dt><dd>An American and French attack on Canada is rumoured; George Rogers Clark is to go down the Ohio against Detroit; in September 1782, raids are planned from Fort Muncy into the Seneca country and from Fort Pitt towards Lake Erie.</dd>
-  <dt>Still open</dt><dd>Partial: 41 holes in 858 cipher words, and two letters under 95% (Clinton's of February 1782, 93.3%, and of October 1779, 94.8%). The code 11-1 (an or any); six codes whose clear-copy word does not fit the code sheet; twelve places where a code's clear copies give different words; one slip; <em>aggreed</em>; one prefix under a film defect; twelve words of the 1779 letter; one group of the March letter. The code sheet itself is not found.</dd>
+  <dt>Still open</dt><dd>Partial: 41 holes in 857 cipher words, and two letters under 95% (Clinton's of February 1782, 93.3%, and of October 1779, 94.8%). The code 11-1 (an or any); six codes whose clear-copy word does not fit the code sheet; twelve places where a code's clear copies give different words; one slip (2-5 for French); <em>aggreed</em>; one prefix under a film defect; twelve words of the 1779 letter; one group of the March letter. The code sheet itself is not found.</dd>
   <dt>Credit</dt><dd>Andrew Beling, with AI agents, identified the Army List page, rebuilt the code table and ran the held-out test; Brice Dudout, with Claude, worked the 1779 letter; James Lovell deciphered the March letter for Congress in April 1782.</dd>
 </dl>
 </div>
@@ -87,7 +87,7 @@
 <p>All the Quebec letters survive here as the transcripts made for the Canadian Archives in the 1880s (Library and Archives Canada, MG21, the "B" volumes of the Haldimand Papers), photographed on reel H-1649 and viewable on Canadiana. The originals in the British Library were not seen. Each letter has a clear copy of the time beside it.</p>
 <table>
 <tr><th>letter</th><th>cipher</th><th>clear copy of the time</th><th>cipher words</th></tr>
-<tr><td>Clinton, New York, 22 Oct 1779</td><td>B.147 pp. 120-122 (frames 758-760)</td><td>B.147 pp. 134-135</td><td>233, all spelled</td></tr>
+<tr><td>Clinton, New York, 22 Oct 1779</td><td>B.147 pp. 120-122 (frames 758-760)</td><td>B.147 pp. 134-135</td><td>232, all spelled (and one date in the clear)</td></tr>
 <tr><td>Clinton, New York, 22 Feb 1782</td><td>B.148 pp. 11, 11A, 11B (frames 1080-1082)</td><td>B.148 pp. 8-9, "Quadruplicate of Letter sent in Cypher overland"</td><td>268 units</td></tr>
 <tr><td>Haldimand, St Johns (the cipher says Sorel), 16 Mar 1782</td><td>Papers of the Continental Congress, item 51, vol. 2 p. 227 and vol. 1 p. 737</td><td>Haldimand's letterbook copy B.148 p. 21</td><td>66, all spelled</td></tr>
 <tr><td>Carleton, New York, 6 Sep 1782 (duplicate)</td><td>B.148 pp. 93-94 (frames 1174-1175)</td><td>B.146 p. 50; Carleton's clear duplicate B.148 p. 89</td><td>109 units</td></tr>
@@ -127,10 +127,10 @@
 <p>A word counts only when the key gives it, or the clear copy beside it gives it, with nothing supplied. The rule is written in <code translate="no">measure_strict.py</code>, which takes every code's counted value from the key file (<code translate="no">key/word_codes.tsv</code>, column <code translate="no">value_20dec</code>), and in NOTES.md ("Maintainer decisions, 20 Dec 2026"). A first count earlier on 20 December 2026 read this target as complete (831 of 858); a claims review of this page found that it rested on contestable decisions, and the recount below replaces it:</p>
 <ul>
 <li>The code table is rebuilt here from the clear copies. Where a code's clear copies give different words at different places, the code is deciphered only where the clear copy beside it gives the counted value, and is a hole elsewhere: in Clinton's letter 33-9 and 46-9 <em>is just</em> (clear "has been"), 9-19 <em>this</em> ("the"), 13-14 <em>on</em> ("in"), 3-14 <em>of</em> ("off"), 7-17 <em>Rebels</em> ("Rebel"); in Carleton's of 6 September 2-17 <em>returned</em> ("returning"); in that of 25 September 22-19 <em>thence</em> ("there"), 13-14 <em>on</em> ("near"), 5-22 <em>who</em> ("Whom"), 9-8 <em>has</em> ("have"), 41-9 <em>Indians</em> ("Indian").</li>
-<li>11-1 (four times <em>an</em> in Clinton's letter, three times <em>any</em> in Carleton's) is one cell with two words and stays a hole, as do codes whose clear-copy word does not begin with the code's column (8-13 <em>right</em>, 23-6 and 12-4 <em>a fortnight</em>, 17-4 <em>Officers</em>, 46-8 <em>Combined</em>, 29-30 <em>upon</em>), and 2-5 where the sense wants <em>French</em> (2-6): the table is rebuilt here, so the one-digit rule does not apply to it.</li>
-<li>Spelled words with one figure off are deciphered under the project's one-digit rule, with the Army List title page taken as the key of the time. The caveat: the key file is the 1778 edition's lineation, which stands in for the edition the encoders used; lines 1-27 are attested by Haldimand's worked examples and lines 28-29 are inferred. The slips, with what the image shows: <em>intllligent</em>, 16-8 for 16-3 (frame 1080; the figure can be read 3 or 8, so the word reads either way); <em>newyhrk</em>, 11-1 for 11-2 (frame 1080, a clear 1); <em>storis</em>, 20-14 for 20-13 (frame 1080, a clear 14); <em>hggreed</em>, 18-5 for 18-1 (frame 1082, a clear 5); <em>dit</em>, 13-18 for 13-10 (frame 1174, a clear 18); <em>incuosions</em>, 26-12 for 26-13 (on both cipher copies); <em>susnuehannah</em>, 26-9 for 26-8 (fo. 124 only; fo. 125 has the correct 26-8). <em>aggreed</em>, with a doubled g, is still a hole: nothing in the files supports it as the spelling of the time. <em>Wabache</em> is the cipher's own spelling of the clear copy's Wabashe, and the 25 September encoder writes q with the cell of a u.</li>
+<li>11-1 (four times <em>an</em> in Clinton's letter, three times <em>any</em> in Carleton's) is one cell with two words and stays a hole, as do codes whose clear-copy word does not begin with the code's column (8-13 <em>right</em>, 23-6 and 12-4 <em>a fortnight</em>, 17-4 <em>Officers</em>, 46-8 <em>Combined</em>) or whose column is past 24 (29-30 <em>upon</em>), and 2-5 where the sense wants <em>French</em> (2-6): the table is rebuilt here, so the one-digit rule does not apply to it.</li>
+<li>Spelled words with one figure off are deciphered under the project's one-digit rule, with the Army List title page taken as the key of the time. The caveat: the key file is the 1778 edition's lineation, which stands in for the edition the encoders used; lines 1-27 are attested by Haldimand's worked examples and lines 28-29 are inferred. The slips, with what the image shows: <em>intllligent</em>, 16-8 for 16-3 (frame 1080; the figure can be read 3 or 8, so the word reads either way); <em>newyhrk</em>, 11-1 for 11-2 (frame 1080, a clear 1); <em>storis</em>, 20-14 for 20-13 (frame 1080, a clear 14); <em>hggreed</em>, 18-5 for 18-1 (frame 1082, a clear 5; corrected to <em>aggreed</em>, which stays a hole); <em>dit</em>, 13-18 for 13-10 (frame 1174, a clear 18); <em>incuosions</em>, 26-12 for 26-13 (on both cipher copies); <em>susnuehannah</em>, 26-9 for 26-8 (fo. 124 only; fo. 125 has the correct 26-8). <em>aggreed</em>, with a doubled g, is still a hole: nothing in the files supports it as the spelling of the time. <em>Wabache</em> is the cipher's own spelling of the clear copy's Wabashe, and the 25 September encoder writes q with the cell of a u.</li>
 <li>On p. 11B of Clinton's letter a white flaw on the film covers part of one column. Five word codes under it are deciphered, because the second figure of each is visible and is the column of the clear copy's word (t, i, t, e, b); the prefix of <em>reduce</em> is wholly covered and stays a hole.</li>
-<li>In the 1779 letter, a letter supplied where the cipher has none is a hole: <em>move[ments]</em>. The cells 6-9 <em>f</em> and 6-12 <em>l</em> were added after the test (line 6 counted two places early, as the learned 6-10 <em>i</em> already shows; 6-9 wants f at all three of its uses), so <em>From</em>, <em>frontiers</em> and <em>fleet</em> are deciphered. This extension is not covered by the held-out test, which is unchanged.</li>
+<li>In the 1779 letter, a letter supplied where the cipher has none is a hole: <em>move[ments]</em>. The cells 6-9 <em>f</em> and 6-12 <em>l</em> were added after the test (line 6 counted two places early, as the learned 6-10 <em>i</em> already shows; 6-9 wants f at all three of its uses), so <em>From</em>, <em>frontiers</em> and <em>fleet</em> are deciphered. This extension is not covered by the held-out test, which is unchanged. The date <em>19th July</em>, written in the clear inside the cipher, is not counted. The 1779 units are the cipher groups between breaks, so a word split across a break (<em>thre|aten</em>, <em>prob|ably</em>) counts twice and words run together count once: an approximation of words.</li>
 </ul>
 <table>
 <tr><th>letter</th><th>earlier count</th><th>count of 20 Dec 2026</th></tr>
@@ -138,10 +138,10 @@
 <tr><td>Carleton, 6 Sep 1782</td><td>103 of 109 (13 Nov 2026)</td><td>105 of 109 (96.3%)</td></tr>
 <tr><td>Carleton, 25 Sep 1782</td><td>171 of 182 (13 Nov 2026)</td><td>176 of 182 (96.7%)</td></tr>
 <tr><td>Haldimand, 16 Mar 1782</td><td>65 of 66 (13 Nov 2026)</td><td>65 of 66</td></tr>
-<tr><td>Clinton, 22 Oct 1779</td><td>219 of 233 (4 Dec 2026)</td><td>221 of 233 (94.8%)</td></tr>
-<tr><td>all five</td><td></td><td>817 of 858 (95.2%)</td></tr>
+<tr><td>Clinton, 22 Oct 1779</td><td>219 of 233 (4 Dec 2026)</td><td>220 of 232 (94.8%)</td></tr>
+<tr><td>all five</td><td></td><td>816 of 857 (95.2%)</td></tr>
 </table>
-<p>Two letters are under 95%, so the extent is partial (95.2% over the five). Every hole has a blocker outside the text: the code sheet, the British Library originals, or an image that cannot settle the sign.</p>
+<p>Two letters are under 95%, so the extent is partial (95.2% over the five). Every hole has a blocker outside the text: the code sheet or other key material, the British Library, PCC or Carleton Papers (TNA) originals, or an image that cannot settle the sign.</p>
 <figure data-credit="British Library Add MS 21808, as transcribed in Library and Archives Canada MG21 B.148 p. 11B, reel H-1649 frame 1082, via Canadiana">
 <img src="carleton1782_glare_p11b.jpg" width="1100" height="1059" decoding="async" alt="Number pairs in columns with a white flaw on the film covering the left figures of part of one column" loading="lazy">
 <figcaption>The flaw on p. 11B of Clinton's letter of 22 February 1782. In the column under it the second figures 19, 9, 19, 5 and 2 can still be seen; the word before <em>duce</em> cannot. <span class="credit">Image: British Library Add MS 21808, as transcribed in Library and Archives Canada MG21 B.148 p. 11B, reel H-1649 frame 1082, via Canadiana.</span></figcaption>
@@ -151,12 +151,12 @@
 <ul>
 <li>11-1, seven times (an or any): needs the code sheet.</li>
 <li>Twelve places where a code's clear copies give different words and the clear copy beside it differs from the counted value (listed under The count): needs the code sheet or an independent key.</li>
-<li><em>aggreed</em> in Clinton's letter (a slip 18-5 for 18-1, and a doubled g): needs the code sheet's or the period's spelling.</li>
+<li><em>aggreed</em> in Clinton's letter (a slip 18-5 for 18-1, and a doubled g): needs evidence that the doubled g (6-1 6-1) is a spelling of the time.</li>
 <li>23-6 and 12-4 (clear "a fortnight"; the columns suggest "fourteen days"), 8-13 <em>right</em>, 17-4 <em>Officers</em>, 46-8 <em>Combined</em> in Clinton's letter and 29-30 <em>upon</em> in Carleton's of 6 September (Carleton's clear duplicate has "in"): the clear copy gives a word that does not fit the code's column; needs the code sheet.</li>
 <li>2-5 for <em>French</em> in Clinton's letter: clearly 2-5 on the image, a slip for 2-6; it stays a hole because the table is rebuilt here, so the one-digit rule does not apply.</li>
 <li>The prefix of <em>reduce</em> under the film flaw on B.148 p. 11B: needs the British Library original.</li>
-<li>The 16 March letter: 14.21 in <em>will</em>, past the end of line 14 in both copies.</li>
-<li>The 1779 letter: twelve words, eleven with a letter the key does not give (encoder slips and cells not settled by the transcript) and <em>move[ments]</em>, where the cipher has only <em>move</em>; listed with the letter's full text.</li>
+<li>The 16 March letter: 14.21 in <em>will</em>, past the end of line 14 in both PCC copies: needs the originals of the Papers of the Continental Congress (seen here on microfilm only).</li>
+<li>The 1779 letter: twelve words, eleven with a letter the key does not give (encoder slips and cells not settled by the transcript) and <em>move[ments]</em>, where the cipher has only <em>move</em>; listed with the letter's full text. They need the copy in the Carleton Papers (TNA PRO 30/55/19/98, not seen), except <em>{h}aving</em>: its cell 1-22 occurs only there and the key leaves it unknown between two line-1 variants, so it needs key material; a value from the word's sense alone would be inferred.</li>
 <li>The code sheet behind the word codes, and the cipher originals in Add MS 21705 ff. 73-83 (6 and 25 Sep, and the letters of 26 Oct, 1 Nov and 12 Nov 1782), which were never transcribed at Quebec and would test the sheet on new text.</li>
 </ul>
 <p>Grades: the spelled words are deciphered from the key (H); the word codes take their values from the clear copies (C); the holes above are not counted.</p>
@@ -1366,6 +1366,12 @@ words sure (94.8%), 12 holes; read in part, under the 95% bar. The three doubtfu
 were settled on the image by Brice Dudout&#x27;s blind plate review of 4 Dec 2026 (`p121/PLATE_REVIEW_2026-12-04.md`: 55, 88 and
 1-11, with 3 of 3 hidden controls right), so their `?` marks are taken off; they are read.
 
+**Second claims review, 20 Dec 2026.** The date *19th July* (p. 120) is written in the clear inside the cipher and
+is no longer counted (clear words in the cipher are not counted): 220 of 232 words sure (94.8%), 12 holes. The units
+are the cipher groups between breaks, so a word split across a break (thre|aten, prob|ably) counts twice and words
+run together count once: an approximation of words. *{h}aving* (cell 1-22, used only here) stays a hole: no key
+material settles the cell, and a value from the word&#x27;s sense alone would be inferred.
+
 ## p. 120 (opening)
 
 I was favored with your Letters of the *19th July* by the Matross of the Artillery. There are now no hopes of
@@ -1434,19 +1440,19 @@ dispatches by the *Defiance*. Received at Quebec by way of Halifax on 18 January
 <li>A List of the General and Field Officers, London, J. Millan, 1778 edition, title page (Internet Archive <code translate="no">listofgeneralfie00grea</code>).</li>
 <li>National Archives (US), RG 360, Papers of the Continental Congress, item 51 (Intercepted Letters), M247 roll 65: vol. 2 pp. 221-228 and vol. 1 pp. 737-738.</li>
 <li>Michigan Pioneer and Historical Collections, vol. 20 (1892), pp. 2-4; Douglas Brymner, Report on Canadian Archives for 1887 (printed 1888; Internet Archive <code translate="no">cihm_57145</code>), calendars of B.146-B.148; Historical Manuscripts Commission, Report on American Manuscripts in the Royal Institution of Great Britain, vol. III (1907), headings only.</li>
-<li>Andrew Beling, with AI agents: the Army List identification, code table, freeze and test (12-14 November 2026). Brice Dudout, with Claude: the 1779 letter (issue #359, 16 November and 4 December 2026).</li>
+<li>Andrew Beling, with AI agents: the Army List identification, code table, freeze and test (12-14 November 2026). Brice Dudout, with Claude: the 1779 letter (issue #359; PR #1259, 16 November and 4 December 2026).</li>
 </ul>
 
 <p class="muted">Files, transcriptions, key and the count: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/carleton1782"><code translate="no">targets/carleton1782/</code></a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Brice Dudout, Andrew Beling and Daniel Bourdeau, “Clinton and Carleton to Haldimand, New York 1779–1782”, Cyphersolver, posted 20 December 2026, repository commit f0d903cdad, https://cyphersolver.com/carleton1782.html.</p>
-<p class="citebtns"><button type="button" data-copy="Brice Dudout, Andrew Beling and Daniel Bourdeau, “Clinton and Carleton to Haldimand, New York 1779–1782”, Cyphersolver, posted 20 December 2026, repository commit f0d903cdad, https://cyphersolver.com/carleton1782.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-carleton1782,
+<p class="citetext">Brice Dudout, Andrew Beling and Daniel Bourdeau, “Clinton and Carleton to Haldimand, New York 1779–1782”, Cyphersolver, posted 20 December 2026, repository commit 7eb5232560, https://cyphersolver.com/carleton1782.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, Andrew Beling and Daniel Bourdeau, “Clinton and Carleton to Haldimand, New York 1779–1782”, Cyphersolver, posted 20 December 2026, repository commit 7eb5232560, https://cyphersolver.com/carleton1782.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-carleton1782,
   author = {Brice Dudout and Andrew Beling and Daniel Bourdeau},
   title = {Clinton and Carleton to Haldimand, New York 1779–1782},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 20 December 2026, repository commit f0d903cdad},
+  note = {posted 20 December 2026, repository commit 7eb5232560},
   url = {https://cyphersolver.com/carleton1782.html}
 }">Copy BibTeX</button></p>
 </details>

@@ -70,6 +70,9 @@ key and the measured test are unchanged.
 **Recount, 20 Dec 2026** (coordinator's decision): *move[ments]* on p. 122 has supplied letters, a hole by README
 Conventions, so 221 of 233 are sure (94.8%), 12 holes: read in part. The doubtful signs of *fleet*, *missing* and *demand* are
 settled by the blind plate review (`p121/PLATE_REVIEW_2026-12-04.md`) and read.
+**Second claims review, 20 Dec 2026**: the clear date *19th July* (p. 120: 81 cipher words and the date) is no longer
+counted, so 220 of 232 are sure (94.8%), 12 holes. The units are cipher groups between breaks (thre|aten, prob|ably
+count twice; words run together once), an approximation of words.
 `CLEAR_COPY.md`: our reading of pp. 134-135. A model's transcription and reading: no person has checked them.
 
 ## p. 121 (added 4 Dec 2026)
@@ -105,5 +108,5 @@ What p. 121 adds:
 
 ## Prior reading
 
-The clear copy filed with the cipher at Quebec is the decipherment of the time; whether the letter is printed (Brymner's calendars of the Haldimand Papers) was not checked. What is new is that this 1779 cipher is the Army List title-page spelling, with
+The clear copy filed with the cipher at Quebec is the decipherment of the time. In print (checked 20 Dec 2026): Brymner's calendar of B.147 in the Report on Canadian Archives for 1887, printed 1888 (Internet Archive `cihm_57145`, OCR p. 542), gives an English summary of the clear copy p. 134 only, with no cipher figures and no cell value. What is new is that this 1779 cipher is the Army List title-page spelling, with
 its own count on lines 1, 6 and 9.

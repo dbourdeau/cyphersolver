@@ -19,8 +19,9 @@ Two rules are printed. "13 Nov 2026" is the original count (every occurrence of 
   - spelled groups: the one-digit rule of README Conventions (the Army List page is the period key; each slip listed
     with its figures on the page: 16-8 for 16-3 (3 or 8 on the image), 11-1 for 11-2, 20-14 for 20-13, 18-5 for 18-1,
     13-18 for 13-10, 26-12 for 26-13 (both copies), 26-9 for 26-8 (fo. 124 only)), q written with the u cell (25 Sep
-    encoder's convention, both copies of require, fo. 125 Susquehannah), and the period spelling Wabache (for
-    Wabashe). aggreed (6-1 6-1, a doubled g) is a hole: no file supports it as the period spelling."""
+    encoder's convention, both copies of require, fo. 125 Susquehannah), and Wabache (for
+    Wabashe; clinton_1782-02-22/DIFFERENCES.md: "a plausible historical spelling variation").
+    aggreed (6-1 6-1, a doubled g) is a hole: no file supports it as the period spelling."""
 import csv
 from pathlib import Path
 F = Path(__file__).resolve().parent
@@ -45,7 +46,7 @@ EMEND = {  # one-digit slips: transcribed group -> corrected group (whole spelle
     '13-10 13-3 13-18': '13-10 13-3 13-10',
     '26-10 26-9 26-20 26-8 26-12 26-15 26-10 26-12 26-28 26-15': '26-10 26-9 26-20 26-8 26-13 26-15 26-10 26-12 26-28 26-15',
     '26-15 26-8 26-15 26-9 26-8 26-7 26-4 26-19 26-28 26-28 26-19 26-4': '26-15 26-8 26-15 26-8 26-8 26-7 26-4 26-19 26-28 26-28 26-19 26-4'}
-SPELLING = {'wabache': 'wabashe'}   # period spelling of the cipher
+SPELLING = {'wabache': 'wabashe'}   # a plausible historical spelling variation (DIFFERENCES.md)
 def read20(kind, toks, clear, note):
     if kind == 'U': return False
     if kind == 'W':
