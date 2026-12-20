@@ -1,6 +1,6 @@
 # cardona1478: the Count of Cardona to John II of Aragon, Trapani, 16 July 1478 (catalogue 2855)
 
-Status: read in part (71 of 99 cipher words sure, 0.717; 89 with the probable words; after the further reading of 2 Dec 2026 below; 67 of 103 in the cold check of 28 Nov). Key recovered from the period glosses on the same page and the clear Catalan around them; a held-out test frozen and stamped by FreeTSA before it was run passed.
+Status: read in part (70 of 99 cipher words sure, 0.707; 94 with the probable words, 0.949; after the further reading of 20 Dec 2026 below; was 71 of 99 and 89 on 2 Dec 2026; 67 of 103 in the cold check of 28 Nov). Key recovered from the period glosses on the same page and the clear Catalan around them; a held-out test frozen and stamped by FreeTSA before it was run passed. Every unread or probable word now waits on a sign call by a person or on a second text in the same key (none found).
 
 AI agents (Claude Opus 5.5) did all of this work on 28 Nov 2026 between 04:08 and 05:05 UTC: a lead agent and two
 helper agents, each of which transcribed the cipher blind. No person has checked the transcription, the key or the
@@ -149,18 +149,78 @@ decisions by Daniel Bourdeau, 3 Dec 2026.
 - Not changed here: the blocker "no-key-material" on L06 (son, offici, gran, carrec), where the signs "do not fit
   here" (perhaps merged signs), is a reading problem rather than missing key material; it predates the PR.
 
+## Further reading, 20 Dec 2026
+
+By an AI agent (Claude Opus 5.5), one of a swarm pushing read-in-part targets toward the read bar. No person checked
+anything. The tested key (`key.tsv`, `verification/key_v1.json`) and every hashed file are unchanged; no new test was run.
+
+- **Images.** The DARA PDF (AHPZ_C_CRAR_000026.pdf, 6 pages: two shots of the recto, the verso, three details whose
+  colour space MuPDF cannot read) fetched again by curl on 20 Dec 2026 into `img/` (git-ignored); every doubtful place
+  was looked at on crops enlarged 2.5-5x, with no overlay.
+- **Values after the test in a key file.** The values proposed after the test were only in NOTES and the word ledger;
+  they are now in `key_after_test.tsv` (README Conventions: a value the reading uses must be in a key file), with
+  `decryption_reader1_after_test.txt` = `python decrypt.py key.tsv,key_after_test.tsv transcription/reader1_transcription.txt`
+  (decrypt.py now takes comma-separated key files; `decryption_reader1.txt` is still the tested key alone, byte-identical).
+  Two values added: **o = a** (L04, alguns; context and head gloss) and **tloop = m** (L10 #1 and L15 #1; glosses "ame molt"
+  and "e altrament").
+- **molt al (L10).** The 28 Nov division "[?]olta al" read the xo sign twice: tloop r a s | xo b is ? o l t | a l.
+  With tloop = m: "yo ame molt al don Gismundo" (I loved Don Gismundo much). The gloss over L09-L10 writes "ame molt".
+- **ame (L09).** On a 5x crop L09 #2 has a stem rising above the bowl with a hook at the top, unlike the plain 9:
+  gbar = m (tested), ame, as the second reader and two later model readers saw. Probable (disputed sign, models only).
+- **altrament (L14-L15).** One word across the line end: "e altra | ment que del don Gismundo, qui es pobre". The gloss over
+  the end of L14 writes "e altrament" (read on the crop). L15 #1 is tloop (reader 1) or gbar = m (reader 2); either way
+  m. It replaces "altra" (R) and "[?]ent" (H) by one probable word, so the sure count drops by one.
+- **l'ofici (L06).** Re-divided: h t | ae r b | c m_ dot2 3 b6 = de | so l | o f i c i: "de so l'ofici"; the gloss "de son
+  offici". L06 #5 is a tall closed b (compared side by side with the open v of L05 on one crop), so b = l stands and
+  "son" is not given: so(n) stays a hole, l'ofici is probable (m_ = f after the test).
+- **gran carrech (L06-L07).** L06 #13 is the 6-shaped b6 (= i, tested): grai; L07 #1 is s whether it is gx or ae:
+  ca | srrech. The gloss writes "gran carrech". Two signs of the writer disagree with the gloss; both words stay holes.
+- **p(er) (L08).** dot3 (= p, tested) after florins, before the clear "q" with its bar: the cipher half of an abbreviated
+  "perque". It was not counted before; it is now one probable word (the expansion is supplied).
+- **End of L15.** dots3row pbar pw: three raised dots and two p-like signs, each once in the letter; the gloss above also
+  ends in dots after "pobre". No value; a hole of unknown extent, counted as one word.
+- **turmentat (L01).** On a 3x crop L01 #4 has a stem above the bowl with a crossbar (gbar), unlike L01 #3. A fourth model
+  reading; still probable under the #1021 rule.
+- **Siblings (DARA).** The DARA search (`/opac/app/results`) answered with its maintenance page on 20 Dec 2026, by curl and in
+  Chrome; item pages answered intermittently (C_CRAR/000001/0021, 0023, 0027, 0028, 0029 read). The 15 Nov 2026 wave-8
+  sweep had looked at all 43 letters of C_CRAR/000001 before 1500 on their thumbnails: 0026 is the only Cardona letter;
+  the other cipher letters are Ferdinand's (0020, 0022, 0024, 0029) and of 1497 (0039, 0040). No sibling in this key.
+  The search for "Cardona" across the rest of DARA is still to be run when the search returns.
+- **Print (Zurita).** Zurita, Anales, book XX (IFC electronic edition, file ebook2473_8.pdf, fetched 20 Dec 2026):
+  in 1478 the Count of Cardona, viceroy of Sicily, called the Sicilian parliament to send help to Sardinia against the
+  marquis of Oristano; it voted up to 25,000 florins for men-at-arms, with "el conde don Sigismundo de Luna" as their
+  captain; the count sailed from Trapani in April and was back in May. This fits Don Gismundo, the parliament (DARA
+  description) and the florins of L07-L08 (inferred, not checked: that the letter's Don Gismundo is Sigismondo de Luna).
+  Zurita names neither Camarata nor Castelvetrano; no crib for an unread word.
+- **Counts.** 70 sure, 24 probable, 5 holes of 99 cipher words (0.707; 0.949 with the probable words). Was 71, 18, 10.
+
+## Maintainer decisions, 20 Dec 2026
+
+Taken by the AI agent under the delegation of the 20 Dec 2026 swarm brief.
+- The values set after the test stay probable (decision of Daniel Bourdeau, 3 Dec 2026, "until a new text tests the
+  values"); not overturned, although several are attested by the period glosses at more than one place (m_ = f at five
+  words). No new text exists to test them.
+- Disputed signs settled only by models stay probable (#1021 rule), including L01 #4 where every model reader now sees gbar.
+- altra + [?]ent are counted as one word, altrament (the gloss writes it as one): the conservative count (R drops by one).
+- The L08 dot3 p(er) is counted as a cipher word (probable), so that every cipher sign belongs to a counted word.
+- so(n) is a hole: the image shows b (= l), so the key does not give son.
+- o = a and tloop = m are added as values after the test, with the same status as the others.
+- Class kept "read in part": strict 0.707 is under the 80% of the open-avenues tier, and the probable words wait on a
+  person's sign call or a second text in this key, both outside an AI session.
+
 ## Remaining gaps
 
-- blocker: no-key-material; L01-L04: castelvitran?o (fbar and the blotted L02 #5), alguns (sign o), turmentat (the readers differ on one sign); probable on values set after the test: fil, ferli, stat, ab, ha, fet, fer, comensat, torgar.
-- blocker: no-key-material; L06-L09: son, offici, gran, carrec (signs b, b6 and L07 #1 do not fit here), ame or aure (L09); probable: hauer, florins, and camarata at L08 (a struck m).
-- blocker: no-key-material; L10 and L15: the first sign of the line (tloop) has no value; L15 ends in three unread signs.
-- blocker: illegible; L16 e: the second reader has no sign; model readers saw the sign z, one likens it to a clear y: probable.
-
+- blocker: no-key-material; probable words resting on values set after the test (`key_after_test.tsv`): fil, ferli, stat, ab, ha (x2), fet, fer, torgar, alguns (L01-L04), hauer, florins, l'ofici (L06-L08), molt (L10); they need a second text in this key to test the values, and none was found (C_CRAR/000001 swept 15 Nov 2026; DARA search under maintenance 20 Dec 2026).
+- blocker: no-key-material; holes: castelvitran?o (L01-L02, fbar once and the blotted L02 #5), so(n) and gran (L06: the key gives so and grai), carrec (L06-L07: ca | srrech), the end of L15 (three signs with no value, each once).
+- blocker: illegible; probable words on signs the readers dispute, settled only by models (#1021 rule): turmentat (L01 #4), el twice (L03 #8, #25), comensat (L03 #30 and the 8 pdd figure), dels (L04 #28), camarata (L08, the struck m), ame (L09 #2), altrament (L15 #1, tloop or gbar), e (L16, z or a clear y); the online image does not settle them for the project's rule; a person's blind call on each would.
+- blocker: no-key-material; p(er) (L08): the key gives p, the expansion of the abbreviation is supplied.
 ## Values proposed after the test (not covered by it)
 
 m_ = f (fill), fbar = v (Castellví), gx = e, qbar = b (ab), 2 = h (ha). (2 Dec 2026: gx = s in place of gx = e; see
 "Further reading, 2 Dec 2026".) They make the head gloss and the decode
 agree, but they were set after the measurement and need a new passage to be tested (#1014, point 6).
+
+20 Dec 2026: all of them are now in `key_after_test.tsv`, with o = a (alguns) and tloop = m (molt, altrament) added.
 
 Added at the integration of PR #1196 (3 Dec 2026, decision by Daniel Bourdeau): the further reading of 2 Dec 2026 also
 rests on two more values proposed after the test, both from one place each: **dl = a** (L04 #8, "torgar", proposed
@@ -169,6 +229,9 @@ from context) and **8 pdd read as one pen figure = e** (L03 #31-32, "comensat", 
 
 ## Transcription doubts
 
+- L06 #5 (b) - read: b (= l); checked: image (enlarged beside the v of L05), decode (so + l'ofici), transcription (both readers b); not v, so son is not given.
+- L06 #13 (b6) and L07 #1 (gx/ae) - read: b6, and s either way; checked: image, decode (grai | ca-srrech), transcription; the gloss gran carrech disagrees with the signs: holes.
+- L09 #2, L15 #1, L01 #4 - read: gbar (L15 #1 tloop or gbar); checked: image at 3-5x, decode (ame, altrament, turmentat), transcription (readers differ); model calls only: probable.
 - L02 #5 and L03 #31–32: read: uncertain; checked: image and independent transcription in the two reader logs, decode in reading_words.tsv. The sign underlying the hole has no tested value.
 - L07–L17 dipping marks, the hatched L08 #5 and L15 tail: read: probable or open; checked: image, independent transcription and decode as documented by the two readers and the cold check. The alternative readings remain in the sign notes.
 
@@ -178,12 +241,12 @@ b/b6 and 7/7bar may be one sign each; L12 u against v in the same run elsewhere.
 
 ## Escalation
 
-- [x] siblings: no second letter using this key was found in C_CRAR/000001.
+- [x] siblings: no second letter using this key was found in C_CRAR/000001 (15 Nov 2026 thumbnails of all 43 letters before 1500; 20 Dec 2026: DARA search under maintenance, item pages 0021-0029 re-read; a DARA-wide "Cardona" search is still to run).
 - [x] clear-pages: the recto carries the glosses and the verso the address and docket.
 - [x] known-keys: the comparable 0024 letter uses a different system, as documented below.
-- [x] print: the prior-work search and the distinction from the published 0024 reading are recorded below.
-- [x] key-rebuild: seven additional values proposed after the test are listed above (five of 28 Nov, gx changed on 2 Dec; dl and 8 pdd added at the integration of PR #1196).
-- [x] retry: the cold check traced supplied letters and disputed signs back to the decode and revised the word ledger.
+- [x] print: the prior-work search and the distinction from the published 0024 reading are recorded below; 20 Dec 2026: Zurita, Anales book XX (1478 Sicilian parliament, Sigismondo de Luna, the florins for Sardinia) gives context but no crib for an unread word.
+- [x] key-rebuild: nine values proposed after the test, now in `key_after_test.tsv` (five of 28 Nov, gx changed on 2 Dec; dl and 8 pdd at the integration of PR #1196; o and tloop on 20 Dec 2026).
+- [x] retry: the cold check traced supplied letters and disputed signs back to the decode and revised the word ledger; 20 Dec 2026: every hole and doubtful sign re-read on enlarged crops and re-run with the extended key (molt, ame, altrament, l'ofici, alguns now probable; so(n), gran, carrec, the L15 end stay holes).
 
 The values after the test, and the holes in L01-L08, would be settled by a better image or by another letter of
 Cardona's in the same cipher (none found in C_CRAR/000001).
@@ -210,8 +273,8 @@ the Catalan; it did not transcribe or read the letter.
 
 ## Files
 
-`WORKLOG.md` (2 Dec 2026), `transcription/` (both readers, sign lists, notes, reconciliation), `glosses.md`, `key.tsv`, `decrypt.py`,
+`WORKLOG.md` (2 Dec 2026), `transcription/` (both readers, sign lists, notes, reconciliation), `glosses.md`, `key.tsv`, `key_after_test.tsv` (values set after the test, 20 Dec 2026), `decrypt.py`, `decryption_reader1_after_test.txt`,
 `decryption_reader1.txt`, `decryption_reader2.txt`, `reading_words.tsv`, `plan/`, `verification/` (protocol,
 manifest, FreeTSA query and reply, key, transcriptions and reference as frozen, `measure.py`, results).
 Reproduce: `python3 decrypt.py key.tsv transcription/reader1_transcription.txt`; the test refuses to run twice.
-No images are in the folder.
+No images are tracked; `img/` (git-ignored) holds the DARA PDF and crops fetched on 20 Dec 2026.
