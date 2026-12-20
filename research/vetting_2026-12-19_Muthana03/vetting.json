@@ -87,6 +87,7 @@
       }
     ],
     "verdict": "partly_read",
+    "supersedes": "The wave 4 block of 19 Dec closed this lead as read from one seen leaf (view 396) and says the other ranges were not all opened. This pass downloaded all 125 views of the lead's ranges and found cipher with no gloss in the 1606-1607 system: Buzanval to Villeroy, 29 Sept 1606, f. 44r (view 92), six lines; 11 Oct 1606, f. 45r (view 94), the last four lines, and f. 45v (view 95), the last line; Franchemont to Villeroy, 9 April 1607, f. 60r (view 124), the last line and parts of others. Hence partly_read rather than read; the bare lines are listed in the README as a new lead.",
     "closed": "Deciphered at the time between the lines on the leaves themselves (BnF fr. 15952, e.g. f. 22r view 48, f. 60r view 124, f. 214r view 432), and the 1608-1609 Jeannin/Russy letters are printed in clear in the Négociations du président Jeannin. Not everything is glossed: Buzanval to Villeroy, 29 Sept 1606, f. 44r (view 92), six full cipher lines; 11 Oct 1606, f. 45r (view 94), last four lines, and f. 45v (view 95), last line; Franchemont, 9 April 1607, f. 60r (view 124), last line. These are in the 1606-1607 system, whose table the neighbouring glossed lines would give; no reading of them was found. The views read only at 780 px were not checked line by line for further gaps."
   },
   "7047": {
@@ -143,55 +144,8 @@
       }
     ],
     "verdict": "partly_read",
+    "supersedes": "The wave 4 block of 19 Dec closed this lead as read from views 64 and 648 and says the other ranges were not opened. This pass downloaded all 31 views and found lines of Russy's 1609 letters with no gloss above them (read at 1500 px): f. 29v (view 64) two lines; f. 30r (view 65) the last line; f. 30v (view 66) two lines; ff. 32r, 32v, 33r, 34r, 34v, 35r (views 69-75) one to three lines each; f. 42r (view 89) line 4 and part of line 3; f. 43r (view 91) lines 5-7 and the last three cipher lines. Hence partly_read rather than read; the bare lines are listed in the README as a new lead.",
     "closed": "Deciphered at the time between the lines on the leaves themselves (BnF fr. 15954): the 1623 Du Maurier dispatch is glossed group by group on the pages read (f. 316v view 648, f. 321r view 657); Russy's letters of November and 5 December 1609 are glossed for most lines (e.g. f. 30r view 65, f. 42r view 89). Left without a gloss in 1609: f. 29v (view 64) two lines; f. 30r (view 65) last line; f. 30v (view 66) two lines; shorter stretches on ff. 32r-35r (views 69-75); f. 42r (view 89) line 4 and part of line 3; f. 43r (view 91) lines 5-7 and the last three cipher lines. No reading of those lines was found; the glossed lines around them, and the printed Jeannin-Russy letters of 1609 in the same sign set, give the table. The 1623 pages seen only at 800 px (views 647, 649, 650, 656) were not checked group by group."
-  },
-  "7046": {
-    "date": "2026-12-19",
-    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
-    "seen": {
-      "kind": "scan",
-      "where": "BnF Français 15956 on Gallica (ark:/12148/btv1b9061293m), fetched through the BnF IIIF service openapi.bnf.fr; each view is a double-page microfilm frame of 7614 x 5391 px, read here as half-frames 1500 px wide (one page each). Fourteen pages read at that size: views 409 right, 410 left and right, 412 left, 415 right, 417 right, 418 left, 419 right, 421 right, 428 right, 430 right, 433 left, 436 right, 454 left. Folio = view - 5.",
-      "extent": "Despatches of 23 Sept to Nov 1615 on views 409-437 and 452-456 (ff. 404-432, 447-451): on the pages read, 15 to 30 lines per page of clear French with cipher runs mixed in. Not every page of the range was read at full size.",
-      "cipher": "Mixed clear French and cipher runs: numbers up to 100, many with a bar above, and letter-like signs (barred b, long f, rho, sigma, pi, a under a bar, groups of dots), with jargon names left in clear (sobre, satin, pied tortu, Jourdain). On every page read except the duplicate, a small cursive hand has written the plaintext above each cipher run (the decipherment of the time): f. 404r-405r, letter to Puysieulx signed 'Dumaurier', 'De la Haye ce 23e Sepbre 1615'; f. 406v; f. 416r ('Sire', to the King); f. 425r; f. 427v; f. 431r; f. 448v. The one unglossed cipher is the copy headed 'Duplicata' on ff. 412r-415 (views 417-420, read on 417 right, 418 left, 419 right: 23 to 25 lines a page, nothing between the lines). Its opening ('J'ay rendu compte bien particulier a V. Ma.te par mes lettres du 6 et 23 du present') and its first cipher runs ('22 o 77 ... 87', '95, 16, 82') are the same as on the glossed original, f. 416r (view 421), so its text is given by that gloss. F. 410r (view 415) is a clear copy of a reply with one cipher line at the head and a struck-through gloss above it; f. 423r (view 428) is a clear letter with no cipher."
-    },
-    "prior_art": {
-      "decode": "decode_search.py run on \"Maurier\", \"15956\" and \"Puysieulx\": 0 records for each, so no DECODE record of this volume was found (its keyword search is shallow; weak evidence).",
-      "tomokiyo": "cryptiana.web.fc2.com/code/louisxiii.htm (Shift_JIS, read 19 Dec 2026) has 'Du Maurier's Cipher (1616)' rebuilt from BnF Clairambault 369 (letters to Mangot) and Puysieux's letters to Brulart de Leon in fr. 18043; it does not mention Français 15956 or the 1615 Hague despatches.",
-      "lasry": "The list of Lasry's keys at cryptiana.web.fc2.com/code/GL.htm was fetched and searched for Maurier, Puysieu, Hollande and 15956: no entry.",
-      "edition": "No edition or calendar of Du Maurier's 1615 despatches was found. Ouvré, 'Aubéry du Maurier, étude sur l'histoire de la France et de la Hollande, 1566-1636' (1853; archive.org aubrydumauriert00ouvrgoog, OCR opened) is a study that quotes the despatches to Puysieux from these five volumes (then fonds St-Germain-Harlay 229); its OCR has no hit on 'chiffr' and prints no text for 23 Sept to 4 Nov 1615. The decipherment on record is the one written between the lines of the manuscript itself.",
-      "literature": "Two web searches (Aubery du Maurier 1615 dépêches chiffre 15956 Puysieux; Du Maurier 'Français 15956' with the jargon words sobre, satin, pied tortu) returned HistoCrypt and Cryptologia papers on other ciphers and nothing on this volume. The only work on it is the project's own target dumaurier1615 (9 Dec 2026)."
-    },
-    "key_check": "Not tested here. targets/dumaurier1615/key.tsv is a partial key of the first system (60 labels, 25 sure) rebuilt from these same glosses; its notes record that Tomokiyo's 1616 Du Maurier key (Clairambault 369) does not fit and that the 1623 table from fr. 15954 failed a pre-registered test on the letter of 4 Nov 1615 (0.626).",
-    "key_held": "targets/dumaurier1615/key.tsv (partial, built from this volume's glosses; not frozen and not run here). No key table was seen on the pages read.",
-    "duplicates": "known.py on \"Français 15956\", \"fr. 15956\", \"Maurier\" and \"btv1b9061293m\": besides the lead's own rows, targets/dumaurier1615/NOTES.md is the same item (BnF Français 15956, views 409-437 and 452-456, Du Maurier to Puysieulx and the King, 23 Sept to 4 Nov 1615, created from lead 7046). Lead 7047 is the next volume, fr. 15954, a different item. No catalogue entry. Open issues and pull requests searched on 7046, 15956 and du Maurier: only the vetting reservation #2824.",
-    "searches": [
-      {
-        "query": "known.py \"Français 15956\" \"fr. 15956\" \"Maurier\" \"btv1b9061293m\"",
-        "result": "targets/dumaurier1615 is the same manuscript and the same views; other hits are the lead's own rows, lead 7047 (fr. 15954) and the unrelated 1593 Du Maurier figures in the Duplessis-Mornay catalogue entry."
-      },
-      {
-        "query": "decode_search.py \"Maurier\" \"15956\" \"Puysieulx\"",
-        "result": "0 pages, 0 rows for each of the three terms."
-      },
-      {
-        "query": "https://cryptiana.web.fc2.com/code/louisxiii.htm searched for Maurier, 15956, Hollande",
-        "result": "Du Maurier's 1616 cipher from Clairambault 369 only; nothing on Français 15956."
-      },
-      {
-        "query": "web: \"Aubery du Maurier\" 1615 dépêches chiffre déchiffrement \"15956\" OR \"Puysieux\" La Haye cipher deciphered edition Ouvré",
-        "result": "Wikipedia biography and Grotius letters to Du Maurier (DBNL); no edition or decipherment of the 1615 despatches."
-      },
-      {
-        "query": "web: \"Du Maurier\" 1615 \"Français 15956\" OR \"fr. 15956\" chiffre Hollande dépêches \"sobre\" \"satin\" \"pied tortu\"",
-        "result": "No result on this volume or its jargon names."
-      },
-      {
-        "query": "archive.org aubrydumauriert00ouvrgoog_djvu.txt (Ouvré 1853) searched for chiffr, 1615, Puysieux",
-        "result": "Quotes the despatches from the same collection; no cipher text and nothing printed for Sept to Nov 1615."
-      }
-    ],
-    "verdict": "duplicate",
-    "closed": "Same document as the target targets/dumaurier1615 (BnF Français 15956, views 409-437 and 452-456), where the key work is in progress. Seen on Gallica at full size: the cipher runs carry the plaintext written above them at the time (Benjamin Aubery du Maurier, ambassador at The Hague, to Puysieulx and the King; the letter on ff. 404-405 is signed 'Dumaurier' and dated The Hague, 23 Sept 1615). The only passage found without a gloss is the 'Duplicata' of the letter to the King of 29 Sept (ff. 412-415, views 417-420), which has the same text as the glossed original on ff. 416-418."
   },
   "7044": {
     "date": "2026-12-19",
@@ -239,6 +193,7 @@
       }
     ],
     "verdict": "partly_read",
+    "supersedes": "Same verdict as the block of 18 Dec, with a correction to its reason: that block says the passage on BL image 34 has no gloss and is what is left. Image 34 is f. 10v, the continuation of the passage begun at the foot of f. 10r, and Tuke's decipherment of it is on the page, in two full lines at the head and seven short lines in the left margin (IIIF canvases 33-36 read at 2000 px). There are two cipher passages, not three, and no bare passage is left; only the burnt starts of some marginal gloss lines on ff. 10v and 11v are lost.",
     "closed": "Deciphered at the time on the leaf: Brian Tuke's decipherment (so named in L&P III no. 2001, 'the cipher deciphered by Tuke') is written in the margins and at the foot and head of ff. 10r, 10v and 11v beside both cipher passages, and L&P prints a summary of it. The passage on f. 10v (BL image 34), reported as bare, is the continuation of the one begun on f. 10r and has its decipherment in two lines at the head of the page and seven short lines in the left margin. Partly, not fully, read: the burnt left edge has taken the start of several marginal lines on ff. 10v and 11v, and no full transcription is in print."
   },
   "6119": {
@@ -284,6 +239,7 @@
     "date": "2026-12-19",
     "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
     "verdict": "open",
+    "supersedes": "The block of 18 Dec called this not_cipher because only the report's sentence that the letter was written 'in Cijffer' was seen. This pass found the letter itself: a clerk's copy of the Dutch translation of Hume's letter to Perrenot (Banquibazaar, 4 Oct 1730) in NA VOC 1.04.02 inv. 8765, scans 1555-1561 (old ff. 381-387), with the code numbers left in the running text, e.g. 182, 41, 38 and 136 on scan 1555 (checked by the maintainer on scan 1555), and more on scans 1559 and 1560. Nothing is written over or beside the numbers and no key is copied. It is 22 scattered code numbers (19 distinct), so it may be held as too short for the catalogue rather than promoted.",
     "seen": {
       "kind": "scan",
       "where": "Nationaal Archief, The Hague, VOC 1.04.02 inv. 8765 (Bengal, 30 Nov 1730), scans 1555-1561 (NL-HaNA_1.04.02_8765_1555 to _1561, old folios 381-387), IIIF from the scan list at https://zvt.nationaalarchief.nl/api/eads/1.04.02/clevels/8765, each page at 2000 px wide with crops enlarged; also the two report pages the lead cites, inv. 8765 scan 1197 and inv. 8772 scan 389 (2400 px), and scans 1196, 1554, 1562-1563, 1565, 1573-1574 of inv. 8765. Viewed 19 Dec 2026",
