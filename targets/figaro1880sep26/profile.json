@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "target": "figaro1880sep26",
+  "title": "L. C. 15 cipher notice in Le Figaro, 1880-09-26 (catalogue 5572)",
+  "documents": [
+    {
+      "id": "5572",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1880-09-26, classified notices, L. C. 15; Müller crop 18800926-LC15.jpg",
+      "year": 1880,
+      "date": "1880-09-26",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Reinhard (aureleindicia) published a partial reading leaving `gd2hr3oo` ('nulcfass') open; confirming `r = h` completes the notice as `nul chass` ('Nul[le] chass[e]', no hunting — consistent with late-September autumn correspondence)."
+      },
+      "length": {
+        "tokens": 32,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800926-LC15.jpg), archived in crops/notice_5572.jpg.",
+        "image_quality": "fair"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1879-1880 Le Figaro L. C. 15 mixed-alphanumeric substitution table.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md) and targets/figaro1879lc15.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription from Müller's Gallica crop, mechanical replay under the L. C. 15 table, and 5,000-trial French trigram control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 32 printed characters from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "Applied and verified the 1879-1880 L. C. 15 substitution table (targets/figaro1879lc15) and established r=h to resolve Reinhard's open passage 'nul chass'.",
+      "result": "worked",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Reinhard (aureleindicia) published a partial reading leaving `gd2hr3oo` ('nulcfass') open; confirming `r = h` completes the notice as `nul chass` ('Nul[le] chass[e]', no hunting — consistent with late-September autumn correspondence).",
+    "contribution": [
+      "transcription",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Reinhard (aureleindicia) published a partial reading leaving `gd2hr3oo` ('nulcfass') open; confirming `r = h` completes the notice as `nul chass` ('Nul[le] chass[e]', no hunting — consistent with late-September autumn correspondence)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, resolution of previously open passage gd2hr3oo = nul chass (r=h), mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5572",
+        "language": "fr",
+        "state": "read",
+        "summary": "Received letter. No hunting. Thinking only of you. I adore you madly. M. B. M. B.",
+        "read_share": 1.0,
+        "cipher_words": 13,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "32 of 32 printed cipher signs decoded (100%), completing Reinhard's previously open passage gd2hr3oo = nul chass.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
