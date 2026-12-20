@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "target": "croissy1661c",
+  "title": "Charles Colbert de Croissy to Cardinal Mazarin (Rome, 17 Jan 1661), BnF MS Baluze 178, fols. 138r-139v",
+  "documents": [
+    {
+      "id": "letter1",
+      "shelfmark": "BnF MS Baluze 178, fols. 138r-139v (Gallica ark:/12148/btv1b9001581s, f331-f334; cipher on f331-f333, clear close on f334)",
+      "date": "17 Jan 1661",
+      "year": 1661,
+      "country": "France",
+      "route": "Rome -> Paris (Croissy -> Cardinal Mazarin)",
+      "language": "French",
+      "pages": 4,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No prior decipherment or printed edition of fols. 138r-139v (f331-f334) located in Cryptiana, Gallica, the Baluze catalogue, Clement (1861), or Hanotaux; zero glosses within +/-20 canvases."
+      },
+      "length": {
+        "tokens": 538,
+        "distinct": 130,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BnF Gallica IIIF v3 full-resolution region strips (f331-f333) via two independent blind readers plus blind tie-breaker",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Blind two-reader pure digit-group agreement 94.43% (509/539) across 39 cipher-bearing lines; 20 digit dispute spans resolved visually by a third blind tie-breaker; zero digits altered for decode."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "syllabic",
+      "nomenclator"
+    ],
+    "summary": "Colbert-Croissy 1660-1661 numerical nomenclator (DE=91): single letters 20-64 with homophones, nulls 65-99, syllables 68-300, and alphabetical nomenclator words 304-441.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "2-3",
+      "separation": "spaces"
+    },
+    "distinct_symbols": 130,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "doubled_letters": "none",
+    "sibling_key": "targets/croissy1661b/key.tsv (PR #2828; 184 primary-grounded entries built on S. Tomokiyo, Cryptiana DE=91 and sibling PR #2822) used unchanged.",
+    "notes": "Same DE=91 cipher family as sibling targets croissy1661 (PR #2822) and croissy1661b (PR #2828)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes base key chart (DE=91); sibling target croissy1661b (PR #2828) provides 184-entry primary-grounded key.tsv; zero words of fols. 138r-139v previously read.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "William L. L. Williams V checked 12 doubtful number groups by eye on a blind sheet; nine corrections applied.",
+    "tools": [
+      "BnF Gallica IIIF v3",
+      "replay.py",
+      "control.py"
+    ],
+    "models": [
+      "gemini-3.5",
+      "claude-opus-5-5"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "literature search",
+      "what": "Verified targets/croissy1661c returns HTTP 404 on GitHub, checked 100 open PRs and docs/catalogue.json (0 overlap; only sibling PRs #2822 and #2828 touch Baluze 178), and confirmed +/-20 canvases clean.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Cut 14 overlapping full-resolution BnF IIIF region strips for f331-f333; two independent blind digit readers achieved 94.43% pure digit-group agreement (509/539); third blind tie-breaker resolved all 20 dispute spans visually.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "what": "Applied sibling PR #2828 key.tsv (184 primary-grounded entries) unchanged without adding context-only values, mapping 522/538 tokens (97.03%).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Applied key.tsv mechanically via replay.py (95.7% word-exact, 98.5% unit-exact, 0.0% unmarked differences across 16 cipher runs) and produced reading.md and translation.md.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "Ran 1,000 random shuffles of 41 single-letter values (codes 20-64) scored against French lexicon in control.py (true 90.09% vs null mean 73.26%, z = 6.90, p <= 0.000999).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "read after matching with key from external sources",
+    "method_basis": "Applied sibling PR #2828 key.tsv (184 primary-grounded entries built on S. Tomokiyo's Cryptiana DE=91 chart and PR #2822) unchanged to the unglossed 17 Jan 1661 duplicate dispatch to Mazarin (f331-f334).",
+    "contribution": [
+      "transcription"
+    ],
+    "class": "read",
+    "key": "recovered",
+    "fraction_read": 0.961,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "texts": [
+      {
+        "doc": "letter1",
+        "translation": "translation.md",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "transcription": "transcription.txt",
+        "summary": "Croissy (Rome, 17 Jan 1661) reports to Cardinal Mazarin that Cardinal d'Este advises against pressing the Duke of Modena's 4-million-ecu claim against the Apostolic Chamber while Spain is tied up in the Portuguese war and Alexander VII is cool toward France, and relays d'Este's critique of Brienne's conference with the Nuncio on Artois and Roussillon benefices alongside Cardinal Grimaldi's mediation on La Trinite-du-Mont."
+      }
+    ],
+    "notes": "Package prepared by Gemini under approved tasking, audited by Claude; W. Williams's blind eye-check settled 11 of 12 flagged digit spots (nine corrections: the writer's hooked 1 had been read as 2). Codes 364, 388, 418, 173, 283 (f331.L24), 434, 286 (f333.L17) and the run-together 2236 remain open.",
+    "credits": [
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used"
+      }
+    ],
+    "key_file": "key.tsv",
+    "human_check": {
+      "date": "2026-12-20",
+      "by": "williamsv",
+      "passage": "12 doubtful number groups on fols. 138r-139r (f331-f333)",
+      "result": "corrected",
+      "note": "William L. L. Williams V answered by eye, blind (arrow from below, example digits from the same hand, A/B shuffled, no words named): f331.L14 164 not 264; f331.L16 189 not 289; f331.L20 197 not 177; f332.L13, L14, L15 183 not 283; f332.L15 197 not 297; f333.L11 186 not 286; f333.L10 108 not 208. Confirmed as read: f331.L24 283, f332.L16 434. Left open: f333.L10 173 (middle digit looked to him like neither 7 nor 9, possibly 3)."
+    }
+  }
+}

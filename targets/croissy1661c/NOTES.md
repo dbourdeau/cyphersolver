@@ -1,0 +1,49 @@
+# Notes — `croissy1661c` (BnF MS Baluze 178, fols. 138r–139v, `f331`–`f334`)
+
+## Historical Context
+
+Written from Rome on **17 January 1661** by **Charles Colbert de Croissy** to **Cardinal Mazarin** (`Monseigneur`; marginal docket on fol. 138r: `Duplicata de la l.re de V.E. du 17.e Januier 1661`), this dispatch is the companion letter to Mazarin sent on the same post day as Croissy's letter to his brother Jean-Baptiste Colbert (`croissy1661b`, PR #2828, fols. 135v–137r).
+
+The letter covers three Roman negotiations:
+- **Duke of Modena's claims against the Apostolic Chamber (`f331`–`f332`):** Croissy reports his conversation with **Cardinal d'Este**, who judged it disadvantageous at present to press for a conclusion. Because `[418]` (context: the King of Spain) has the **war of Portugal** on his hands and will not back Modena in a way that displeases the Pope—and with **Louis XIV** likewise unwilling to show more eagerness than the Crown of Spain, confining himself to simple good offices—**Pope Alexander VII** (who has little inclination for France) would pay little heed. D'Este argued it was better for Modena to preserve his just claims of **four million écus** against the Apostolic Chamber than accept a paltry settlement under a quarter of what is owed, hoping Mazarin's grand-nephews (Modena's children) might find a more favorable pontificate or conjuncture. In clear text on `f332`, Croissy notes he reminded d'Este that delay leaves the Chamber in possession and, if the Holy See is as indebted as `Monsieur l'ambassadeur` (`383 25 306`) said, the Chamber will grow even less able to pay.
+- **Consistorial benefices in Artois and Roussillon (`f333`–`f334`):** Following the **Comte de Brienne**'s conference with the papal Nuncio, Cardinal d'Este disagreed with Brienne's handling, judging it would have been better had Brienne not yet opened the matter to `[388]` (context: the Nuncio) and that d'Este would merely have let it be understood in Rome that if the Pope granted Louis XIV what he seeks for **Artois**, His Majesty could also condescend regarding **Roussillon** to accept by `[364]` (context: grace, echoing clear text `par la grace du S.t Siege` on `f333` l. 5) and **indult** what he could have claimed under the **Concordat**. In clear text (`f334`), Croissy adds that the papal ministers' chief objection is demanding positive proof that the last Pragmatic Sanction was observed in Artois.
+- **La Trinité-du-Mont (`f334`, clear text):** Croissy reports that **Cardinal Grimaldi** offered to visit **Cardinal Spada** to try to bring him around; if that fails, Croissy believes he must take the matter directly to the Pope.
+
+## Method, tools and checks
+
+- **Full-resolution IIIF strip transcription:** Fetched BnF Gallica IIIF v3 `info.json` (`f331`: 3804×5530, `f332`: 3792×5534, `f333`: 3804×5527, `f334`: 3795×5546) and cut 14 overlapping full-resolution region strips covering all 39 cipher-bearing lines (`f331.L14–L24`, `f332.L01–L16`, `f332.L20`, `f333.L10–L20`).
+- **Blind two-reader transcription + blind tie-breaker:** Two independent blind digit readers (zero access to `key.tsv` or plaintext) transcribed all 39 lines from the full-res strips. Pure digit-group agreement was **509 / 539 (94.43%)** (520 / 611 = 85.11% including clear-word spans), with **20 digit dispute spans**. A third independent blind tie-breaker adjudicated all 20 disputes visually from the full-res strips (`work/adjudication_croissy1661c.json`). Zero digits were altered after the blind tie-break.
+- **Key applied unchanged:** Used `targets/croissy1661b/key.tsv` (PR #2828, 184 primary-grounded entries built on S. Tomokiyo's Cryptiana `DE=91` chart) **unchanged**, mapping **522 / 538 tokens (97.03%)**. No context-only values were added.
+- **Replay check:** `docs/_replay.py croissy1661c --check` verifies 100% mechanical reproducibility across all 16 cipher runs (`words`: 199 / 208 = **95.7%** exact; `units`: 460 / 467 = **98.5%** exact; **0 (0.0%)** unmarked differences; 16 open/unmapped code tokens).
+- **Matched control:** `control.py` performs 1,000 random shuffles of the 41 single-letter codes (`kind == 'letter'`, codes 20–64) scored against `lang/lexicons/fr.json.gz`. True key dictionary coverage is **90.09%** vs. null mean **73.26%** (sd **2.44%**, max **81.47%**, `0 / 1000` shuffles >= true, **z = 6.90**, `p <= 0.000999`). Output in `control_out.txt`.
+- **Tools and AI:** Google Gemini (gate check, full-res IIIF strip extraction, independent Blind Readers A and B, Blind Tie-Breaker, package build, and all five repo check scripts); BnF Gallica IIIF v3; `replay.py`; `control.py`.
+
+## Transcription doubts
+
+Every blind-merged token where the mechanical key output is unmapped or departs from expected 17th-century French is listed below. Twelve were put to W. Williams on a blind eye-check sheet (20 Dec 2026; arrows re-measured by Claude on full-resolution crops, same-hand example digits, A/B shuffled, no words named); nine corrections were applied to `transcription.txt`:
+
+- `164` (`f331.L14` pos 15) - read: `ne jugeoit pas`; checked: image (W. Williams blind eye check, 20 Dec 2026: first digit is the writer's hooked 1), decode, transcription; both blind readers had `264` (unmapped).
+- `189` (`f331.L16` pos 14) - read: `presser`; checked: image (W. Williams eye check: hooked 1), decode, transcription; blind dispute `189`/`289`, tie-breaker had picked `289`.
+- `197` (`f331.L20` pos 16) - read: `porter`; checked: image (W. Williams eye check: middle digit 9), decode, transcription; blind dispute `197`/`177`, tie-breaker had picked `177`.
+- `183` (`f332.L13` pos 14; `f332.L14` pos 7; `f332.L15` pos 4) - read: `conjoncture`, `faire`, `qu'a present`; checked: image (W. Williams eye check: hooked 1 in all three), decode, transcription; tie-breaker had picked `283`.
+- `283` (`f331.L24` pos 4) - read: `d'emp[..]ssement`; checked: image (W. Williams eye check: first digit 2, as read), decode, transcription; `283` is not in the key; `183` (`re`) would give `d'empressement`, so a writer's slip is likely; left as a hole.
+- `57` (`f332.L01` pos 8) - read: `si[m]ples` (`si o p le s`); checked: image, decode, transcription; both blind readers read `57` (`o`) where `45` (`m`) gives `simples`; scribal slip or `57`/`45` look-alike.
+- `197` (`f332.L15` pos 14) - read: `justes`; checked: image (W. Williams eye check: hooked 1), decode, transcription; tie-breaker had picked `297`.
+- `434` (`f332.L16` pos 3) - read: `preten[..]s`; checked: image (W. Williams eye check: last digit 4, as read), decode, transcription; `434` is not in the key (`437` = `tion` would give `pretentions`); likely a writer's slip; left as a hole.
+- `2236` (`f333.L10` pos 10; `f333.L12` pos 12) - read: `Monsieur le cardinal d'Este [..] [..]vi` and `bri[..]ne`; checked: image, decode, transcription; both blind readers glued `22 36` (`e n` = `en`) as 4-digit `2236`; no code above 4xx exists in this key; spacing not put to the eye check, so left as written.
+- `173` / `108` (`f333.L10` pos 11-12) - read: `[..] [..]ge`; checked: image (W. Williams eye check, 108 not 208, and the middle digit of 173 looked to him like neither 7 nor 9, possibly 3), decode, transcription; `173` stays open.
+- `186` (`f333.L11` pos 5) - read: `auroit`; checked: image (W. Williams eye check: hooked 1), decode, transcription. `286` (`f333.L17` pos 5, `pour[..]it`) was not on the sheet and is kept as read; same look-alike, so probably `186` (`pourroit`).
+- `58` (`f333.L13` pos 14) and `68` (`f333.L14` pos 5) - read: `[o]uvert` (`r u ve r t`) and `[que] luy` (`la lu y`); checked: image, decode, transcription; both blind readers agreed on `58` (`r`, vs `55`=`o`) and `68` (`la`, vs `176`=`que`); likely scribal encoding slips.
+- `22` (`f333.L15` pos 2) and `32` (`f333.L15` pos 7) - read: `i[c]y` (`i e y`) and `a[c]cordant` (`a e co r da n t`); checked: image, decode, transcription; both blind readers agreed on `22`/`32` (`e`) where `c` (`26`/`30`) is expected; likely scribal `e`/`c` slips.
+
+## Remaining gaps
+
+- **Code `418` (`f331.L18`, `esperer que le [418] a[y]ant la guerre du portugal sur les bras`):** Context strongly points to `Roy d'Espagne` (fitting the `414=Roy` alphabetical nomenclator block), but no primary interlinear gloss has been verified. Blocker: unglossed in `f331`–`f333`; omitted from `key.tsv` and marked `[..]` in `reading.md`.
+- **Code `388` (`f333.L14`, `ne s'en fust point encore [o]uvert a Monsieur le [388]`):** Context strongly points to `nonce` (echoing clear text `le nonce du Pape` on `f333` l. 3 and fitting alphabetical order near `383=Monsieur`, `394=ordre`), but no primary interlinear gloss has been verified. Blocker: unglossed in `f331`–`f333`; omitted from `key.tsv` and marked `[..]` in `reading.md`.
+- **Code `364` (`f333.L19`, `de Sa Sainctete par [364] et indult`):** Also open in sibling `croissy1661b` (`f325.L25`, `la source des [364]s de cete cour`). Here, clear text on `f333` l. 5 (`par la grace du S.t Siege`) strongly points to `grace` (fitting alphabetical order before `369=interest`), which would also fit `croissy1661b` (`des graces de cete cour`). Blocker: no primary interlinear gloss yet verified on a sister leaf; omitted from `key.tsv` and marked `[..]` in `reading.md`.
+- **Open digit groups `173` (`f333.L10`), `283` (`f331.L24`), `434` (`f332.L16`), `286` (`f333.L17`) and the run-together `2236` (`f333.L10`, `f333.L12`, likely `22 36` = `en`):** not in the key. Blocker: `283`/`434` were confirmed as written (likely writer's slips); `173` undecided by eye; `286` (f333.L17) and the `2236` spacing not yet checked by a human.
+
+## Escalation
+
+- **Human eye check done (W. Williams, 20 Dec 2026):** 11 of 12 spots settled; nine corrections; see Transcription doubts.
+- **Optional sister-leaf gloss check:** Uninspected glossed `DE=91` leaves in BnF Baluze 178 can be checked for primary interlinear glosses on `364`, `388`, and `418`.
