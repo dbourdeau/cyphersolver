@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "figaro1887jan25",
+ "title": "2 F. cipher notice in Le Figaro, 1887-01-25 (catalogue 5949)",
+ "documents": [
+  {
+   "id": "5949",
+   "read": "read",
+   "shelfmark": "Le Figaro, Paris, 1887-01-25, classified notices, 2 F.; Müller crop 18870125-2.jpg",
+   "year": 1887,
+   "date": "1887-01-25",
+   "country": "France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Proposed reading listed for Daniel Navarro Leiva (Mardi 25.1.1887 - 18870125-2.md); independently transcribed and mechanically verified here using the Table 47 key."
+   },
+   "length": {
+    "tokens": 74,
+    "unit": "symbols",
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870125-2.jpg), archived in crops/notice_5949.jpg.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Table 47 mixed alphanumeric substitution (reusing targets/figaro1879table47/key.tsv, including 0/o = r homophone).",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 19,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "online",
+   "found": "before attempt",
+   "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Mardi 25.1.1887 - 18870125-2.md) and targets/figaro1879table47/key.tsv (Reinhard / aureleindicia); pointer by Craig Vander Galien in issue #2435.",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+  "models": [
+   "Gemini (Google), 20 Dec 2026: visual transcription, Table 47 key application, mechanical replay, and 5,000-trial control."
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Direct visual transcription of all 74 enciphered alphanumeric tokens from Müller's Gallica facsimile crop.",
+   "result": "worked",
+   "technique": [
+    "manual reconstruction"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "what": "Applied the sibling Table 47 key (targets/figaro1879table47/key.tsv), recovering the telegraphic French message.",
+   "result": "worked",
+   "technique": [
+    "key matching"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+   "result": "worked",
+   "technique": [
+    "statistical test"
+   ]
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Applied the established Table 47 key from targets/figaro1879table47/key.tsv to a freshly transcribed 2 F. sibling notice and verified statistically.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "verification": [
+   "key confirms",
+   "statistical test"
+  ],
+  "credits": [
+   {
+    "who": "aureleindicia",
+    "role": "key or decipherment used",
+    "note": "Table 47 sibling key documented in targets/figaro1879table47/key.tsv."
+   },
+   {
+    "who": "daniel-navarro-leiva",
+    "role": "prior solution",
+    "note": "Published proposed reading in Dani-Navarr0/Ciphers (Mardi 25.1.1887 - 18870125-2.md)."
+   },
+   {
+    "who": "didier-muller",
+    "role": "pointer",
+    "note": "Cropped and indexed the Gallica facsimile (18870125-2.jpg)."
+   },
+   {
+    "who": "vandergalien",
+    "role": "pointer",
+    "note": "Pointed out the Navarro Leiva file in issue #2435."
+   },
+   {
+    "who": "agp1p7",
+    "role": "solution",
+    "note": "Independent visual transcription, Table 47 mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+    "date": "2026-12-20"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "5949",
+    "language": "fr",
+    "state": "read",
+    "summary": "Si ne trouv pretx vnir seul cher seo pro ne l amene pa or larm m trahi t crul ap long sep pro bls.",
+    "read_share": 1.0,
+    "cipher_words": 23,
+    "holes": 0,
+    "transcription": [
+     "transcription.txt"
+    ],
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md"
+   }
+  ],
+  "key_file": [
+   "key.tsv"
+  ],
+  "fraction_read": 1.0,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "All 74 of 74 enciphered symbols mechanically reproduced via replay.py against Table 47.",
+  "first_break": false,
+  "validation": {
+   "date": "2026-12-20",
+   "verdict": "pass",
+   "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+  }
+ }
+}
