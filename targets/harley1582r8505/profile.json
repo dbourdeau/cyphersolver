@@ -40,7 +40,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Homophonic substitution of about 50 graphic signs on the 21-letter alphabet, three to six homophones for the frequent letters, plus ten unread nomenclator numbers written between dots.",
+  "summary": "Homophonic substitution of about 50 graphic signs on the 21-letter alphabet, three to seven homophones for the frequent letters, plus eight nomenclator codes for names written between dots (seven fixed by the 1824 print, code 6 probable).",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 57,
   "diacritics": {
@@ -50,15 +50,15 @@
   "homophones": {
    "used": true,
    "max_per_vowel": 6,
-   "max_per_consonant": 8
+   "max_per_consonant": 7
   },
   "nomenclator": {
    "present": true,
-   "entries": 10,
+   "entries": 8,
    "kinds": [
     "names"
    ],
-   "unread_groups": 10
+   "unread_groups": 1
   },
   "nulls": {
    "present": false
@@ -67,14 +67,14 @@
   "word_division": "none",
   "doubled_letters": "written twice",
   "sibling_key": "Navarre's numeric cipher with Segur (BnF 500 Colbert 401, recovered in ../segur) is not this key; it is numeric, not graphic.",
-  "notes": "The letter m is written as a group of two, three or four dots; taking those groups for punctuation is what defeated the first attack. b is a closed oval pierced by a long stem, distinct from the long-s that is u. Nomenclator numbers seen: 6, 21, 26, 36, 51, 57, 72, 81, 99, 721. IC 0.0398 over the first transcription."
+  "notes": "The letter m is written as a group of two, three or four dots; taking those groups for punctuation is what defeated the first attack. b is a closed oval pierced by a long stem, distinct from the long-s that is u. Numbers seen between dots: 6, 21, 26, 36, 51, 57, 72, 81, 99, 721; 26 is a misreading of 36 and 721 is the sign 7 (e) + 21, so eight are codes. 20 Dec 2026, from the 1824 print: the sign F is x, a new sign Gh is h, bx is c (print_reread/key_print.json). IC 0.0398 over the first transcription."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "The plaintext is printed: Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824; archive.org mmoiresetcorre02morn), no. XLIX 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257; ff. 263r-264r) and no. XLVIII, the 'Discours' to Walsingham (pp. 235-241; f. 264v). Found 18 Dec 2026 by syberfisherman (issue #2701), after the key was recovered (Sept 2026) and the 264r-264v cipher passages read (Dudout, 29 Oct 2026); not seen before then (the NOTES said no printed copy was found). No decipherment existed: the print gives the plaintext, not the key. Nothing on the DECODE record or in the volume's other records (R8498-R8506).",
+   "where": "The plaintext is printed: Mémoires et correspondance de Duplessis-Mornay, vol. II (Paris 1824; archive.org mmoiresetcorre02morn), no. XLIX 'Estat du roy de Navarre et de son parti en France, envoyé audict sieur de Valsingham, en mai 1583' (pp. 241-257; ff. 263r-264r) and no. XLVIII, the 'Discours' to Walsingham (pp. 235-241; f. 264v). Found 18 Dec 2026 by syberfisherman (issue #2701), after the key was recovered (Sept 2026) and the 264r-264v cipher passages read (Dudout, 29 Oct 2026); not seen before then (the NOTES said no printed copy was found). No decipherment existed: the print gives the plaintext, not the key. Nothing on the DECODE record or in the volume's other records (R8498-R8506). Used from 20 Dec 2026: the print served as known plaintext to choose between look-alike signs on ff. 264r-264v and to correct three key values (F = x, Gh = h, bx = c); the key as recovered in Sept 2026 and Dudout's reading of 29 Oct 2026 did not use it.",
    "found": "after reading",
-   "used": false
+   "used": true
   },
   "inputs": [
    "images",
@@ -95,7 +95,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-09-22",
-  "last_date": "2026-12-18"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -387,6 +387,12 @@
    ],
    "what": "Recount over print_reread/reading_264.md by the read-bar rules: 630 of 663 cipher words (264r 252/259 = 0.973, 264v 378/404 = 0.936), 0.950; floor about 590/663 (0.89) if the ~40 first-choice words not re-examined on the image are held as holes. Before 533/666 (0.800). Class stays read in part (ff. 263r-263v not re-read); status read in part, open avenues.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Claims review of the write-up against NOTES and profile: key table, method, codes and homophone counts brought up to the 20 Dec state (F = x, Gh = h, bx = c; s has 7 signs; one code open); the re-reading against the print recorded as its own part (key recovered based on plaintext from external sources), prior_solution.used set true for that pass; the primary method stays ciphertext-only.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -421,7 +427,7 @@
    "notes": "claimed per-occurrence score -2.265; polyphony 0.0; 95 unread tokens left out; annealer on the real text from random keys reached -2.352"
   },
   "method": "key recovered from ciphertext-only",
-  "method_basis": "The homophonic sign alphabet rebuilt by annealing against a 1530-1600 French model (key recovered from ciphertext-only, recorded under parts) decodes the cipher stretches into French word fragments with holes in most lines; no cipher clause reads as a sentence. Method restored 24 Oct 2026 (George Lasry: a key can be mostly recovered while the text is not read): the key was obtained by annealing the homophonic sign alphabet against a 1530-1600 French model; class stays not read, as the text does not read.",
+  "method_basis": "Primary method: key recovered from ciphertext-only. The homophonic sign alphabet was rebuilt by annealing against a 1530-1600 French model (Sept 2026), with no crib and no plaintext; Brice Dudout read ff. 264r-264v with that key unchanged (29 Oct 2026), before the 1824 print was found (18 Dec 2026). The 20 Dec 2026 re-reading of ff. 264r-264v used the print as known plaintext: it settled the choice between look-alike signs and changed three of the about 50 values (F = x, a new sign Gh = h, bx = c), and the print fixed seven nomenclator codes. Those pieces are recorded as a separate part, key recovered based on plaintext from external sources; the rest of the key stands as recovered from the ciphertext, so the primary method stays ciphertext-only. Extent partial: ff. 264r-264v read at 630 of 663 cipher words (0.950, floor about 0.89); ff. 263r-263v decoded, not read (not re-read against the print).",
   "contribution": [
    "transcription",
    "key recovered",
@@ -469,7 +475,7 @@
     "detail": "probably the Queen from the context; the clause is not in the 1824 print, so nothing fixes it. The other codes are fixed by the print (81, 21, 51, 72, 99, 36, 57); 26 and 721 are not codes"
    }
   ],
-  "notes": "The cipher was broken here from the ciphertext alone. ff. 263v and 264v were re-read sign by sign against the recovered key; ff. 263r and 264r keep the first transcription corrected by a constrained pass that swaps a token only between shapes the second reading proved confusable and only where the word model gains clearly - 77 tokens, 2% of the text, all logged in emendations_all.txt. 23 Oct 2026 (b28): f. 263r re-read sign by sign on the duplicate DECODE record R8010 and reads; the memoir as a whole stays decoded, not read (0.518); f. 264r not yet re-read sign by sign. 18 Dec 2026 (issue #2701): the memoir is printed (Mémoires et correspondance de Duplessis-Mornay II, 1824, nos. XLIX and XLVIII); found after the key (Sept 2026) and Dudout's reading (29 Oct 2026), so the ciphertext-only method stands; the print is external plaintext for the gaps from now on.",
+  "notes": "The cipher was broken here from the ciphertext alone. ff. 263v and 264v were re-read sign by sign against the recovered key; ff. 263r and 264r keep the first transcription corrected by a constrained pass that swaps a token only between shapes the second reading proved confusable and only where the word model gains clearly - 77 tokens, 2% of the text, all logged in emendations_all.txt. 23 Oct 2026 (b28): f. 263r re-read sign by sign on the duplicate DECODE record R8010 and reads; the memoir as a whole stays decoded, not read (0.518); f. 264r not yet re-read sign by sign. 18 Dec 2026 (issue #2701): the memoir is printed (Mémoires et correspondance de Duplessis-Mornay II, 1824, nos. XLIX and XLVIII); found after the key (Sept 2026) and Dudout's reading (29 Oct 2026), so the ciphertext-only method stands; the print is external plaintext for the gaps from now on. 20 Dec 2026: ff. 264r-264v re-read against the print (look-alike signs and three key values settled from it, a separate part with method key recovered based on plaintext from external sources); 630 of 663 cipher words.",
   "texts": [
    {
     "doc": "R8505",
@@ -535,11 +541,18 @@
   ],
   "parts": [
    {
-    "label": "R8505 cipher stretches (key rebuilt; text decoded, not read)",
+    "label": "R8505 sign alphabet (all but three values; ff. 263r-263v decoded, not read)",
     "records": "DECODE R8505",
     "method": "key recovered from ciphertext-only",
-    "extent": "none",
-    "basis": "annealed homophonic key (key.json) against a 1530-1600 French model after a synthetic control; the decode (reading.txt) gives fragments of French words with holes in most lines. Decoded, not read (reading audit, 22 Oct 2026)."
+    "extent": "partial",
+    "basis": "annealed homophonic key (key.json) against a 1530-1600 French model after a synthetic control (Sept 2026); Dudout read ff. 264r-264v with it unchanged (29 Oct 2026, 533 of 666 words sure). ff. 263r-263v: the decode gives fragments of French with holes in most lines; decoded, not read (reading audit, 22 Oct 2026), not re-read since."
+   },
+   {
+    "label": "R8505 ff. 264r-264v re-read against the 1824 print (three key values, look-alike signs)",
+    "records": "DECODE R8505 (images of R8010)",
+    "method": "key recovered based on plaintext from external sources",
+    "extent": "partial",
+    "basis": "20 Dec 2026: the decode aligned letter by letter with Mémoires et correspondance de Duplessis-Mornay II (1824), nos. XLIX and XLVIII; every mismatch looked at on the R8010 images; 40 sign corrections and three key values (F = x, Gh = h, bx = c; print_reread/key_print.json) settled against the print; 630 of 663 cipher words read (0.950; about 40 rest on the first-choice shape, floor about 0.89)."
    },
    {
     "label": "R8505 nomenclator codes (81, 21, 51, 72, 99, 36, 57)",

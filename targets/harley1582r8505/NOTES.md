@@ -33,7 +33,8 @@ end of XLVIII).
 
 Contamination: the key was recovered here from the ciphertext alone (Sept 2026) and Brice Dudout read the cipher
 clauses of 264r-264v (29 Oct 2026), both before this print was known (found by the contributor, 18 Dec 2026). The
-key's method stands. From now on the print is external plaintext for every gap: the clauses that do not build are to
+key's method stands (20 Dec 2026: three values and the look-alike choices on ff. 264r-264v were then settled
+against the print, recorded as a separate part, key recovered based on plaintext from external sources). From now on the print is external plaintext for every gap: the clauses that do not build are to
 be re-read sign by sign against the print, not filled from it.
 
 Manuscript variants against the print: the clause "à quoi, veu les pratiques ordinaires de ceux de Guise en Escosse,
@@ -112,19 +113,22 @@ numbers written between dots (6, 21, 36, 51, 57, 72, 81, 99; 26 and 721 are not 
 |---|---|---|---|
 | a | E (lunate epsilon), psi, d, Oi, Tu | m | the **dot groups** (two, three and four dots) |
 | b | phi (oval pierced by a long stem) | n | b, o |
-| c | J, ti, tl, tr, + | o | Pi, PiG, sh |
+| c | J, ti, tl, tr, +, bx | o | Pi, PiG, sh |
 | d | #, H, ne | p | hg |
 | e | L, 7, Gm, I | q | cy, w0 |
 | f | eq | r | w, wT |
-| g | Br, Usq | s | E3 (two-bowled epsilon), n, R, U, II, Tn, bx, rho |
-| h | Om | t | B, Eb, wf, F, `,` |
+| g | Br, Usq | s | E3 (two-bowled epsilon), n, R, U, II, Tn, rho |
+| h | Om, Gh | t | B, Eb, wf, `,` |
 | i | dd, G, y, c, u, V | u | T, f, q |
 | l | X, Xo | y | v |
+|  |  | x | F |
 
-The final key is `key.json`, letter by letter in `key_letters.txt`: three to six homophones for the frequent
-letters, one sign each for the rare ones - an ordinary chancery design of the 1580s. Sign shapes are described in
+The table follows `print_reread/key_print.json` (20 Dec 2026): F moved from t to x, Gh (a c-curve on a tall hooked
+ascender, split from G) added to h, bx moved from s to c, all three from the 1824 print. The key of Sept 2026 is
+`key.json`, letter by letter in `key_letters.txt`: three to seven homophones for the frequent
+letters (s has seven), one sign each for the rare ones - an ordinary chancery design of the 1580s. Sign shapes are described in
 `signs.md`. `v` and `j` are not distinguished from `u` and `i` (the usual 16th-century practice), and no sign for
-`z` or `x` occurs.
+`z` occurs (the Sept 2026 key had none for `x` either; F = x was found from the print on 20 Dec 2026).
 
 **The dot groups are the letter m, not punctuation.** That single mistake in the first reading is why no sign
 mapped to m or b, and why the first transcription could not be made to read. Controls: `7 Eb :2 psi G o B Gm b Tu
