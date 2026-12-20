@@ -25,7 +25,7 @@
 
 - **Base Key:** S. Tomokiyo, *Ciphers of Louis XIV (Part 0)*, Cryptiana (`https://cryptiana.web.fc2.com/code/louisxiv0.htm`), **Colbert–Croissy Cipher (1660–1661), `DE=91`**. Full credit for the base key belongs to **S. Tomokiyo (Cryptiana)**.
 - **Sibling Key Used Unchanged:** `targets/croissy1661b/key.tsv` (PR #2828, 184 primary-grounded entries: Tomokiyo's base chart + 16 primary-glossed extensions from PR #2822 + 8 primary-glossed extensions from sister leaves of Baluze 178 verified in PR #2828). Used **unchanged** here; zero context-only values were added.
-- **Coverage of Target Leaves on Cryptiana:** **0 words** of `fols. 138r–139v` (`f331`–`f334`) are printed or deciphered on Cryptiana.
+- **Coverage of Target Leaves on Cryptiana:** S. Tomokiyo lists `f.138` among the undeciphered pieces that his reconstructed `DE=91` key allows reading, and prints only its **opening words** (`f.138 ("que pour luy il ne jugeoit pas ...")`, 7 words). No further words of `fols. 138r–139v` (`f331`–`f334`) are printed or deciphered on Cryptiana.
 
 ## 3. Printed Editions & Secondary Literature Checked
 
@@ -35,4 +35,4 @@
 
 ## 4. Overall Prior-Art Verdict
 
-**UNREAD (published key / sibling key):** Base key (`DE=91`) published by S. Tomokiyo (Cryptiana) and extended by primary glosses in sibling PRs #2822 and #2828; no prior transcription, decipherment, or translation of `fols. 138r–139v` (`f331`–`f334`) was found in `cyphersolver` or in print.
+**PARTLY READ (opening words of `f.138` only):** S. Tomokiyo (Cryptiana) names `f.138` as readable with his `DE=91` key and prints its first 7 words; the base key was extended by primary glosses in sibling PRs #2822 and #2828. No full transcription, decipherment, or translation of `fols. 138r–139v` (`f331`–`f334`) was found in `cyphersolver` or in print.
