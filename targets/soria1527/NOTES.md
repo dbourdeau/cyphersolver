@@ -1,6 +1,6 @@
 # Lope de Soria (Mirandola) to Charles V, 13 Dec 1527 (not 1517) — RAH Salazar 9/17 ff. 31–34, DECODE R9487
 
-Status: read in part, open avenues (20 Dec 2026): 250 of 285 cipher words (0.877), strict count; B and C deciphered with Soria's key B (soria1523) and twelve code groups valued from the torn court decipherment (Claro, f. 34r), A and the closing paragraph from the Claro; signs checked on the DECODE images. Open: ten code groups, the torn start of C, three words of the Claro's hand.
+Status: read in part, open avenues (20 Dec 2026): 250 of 285 cipher words (0.877), strict count; B and C deciphered with Soria's key B (soria1523) and seventeen code groups valued from the torn court decipherment (Claro, f. 34r; `keyB_R9487.md`), A and the closing paragraph from the Claro; signs checked on the DECODE images. Open: ten code groups, the torn start of C, three words of the Claro's hand.
 
 Earlier status (14 Nov 2026): in progress. Read in part (14 Nov 2026): 260 of 291 words of the reading (0.893); A and the closing paragraph from the Claro, B and C from the Claro's half-lines and the cipher decoded with key B; code groups open, signs not rechecked on the image.
 
@@ -31,7 +31,7 @@ keep unvalued code groups and polyphonic choices, so the letter stays **decoded,
 | image | folio | content |
 |---|---|---|
 | 1 right | 31r | "Sacra Ces. y Cat. Md." Opens in clear: "Por diversas vias tengo escrito a V. Ces. Md. despues que se perdio Genova ... recibi en Ferrara a los seis de otubre". A: 7 cipher lines (torn at the right), then clear islands about Venice, Ferrara, Lombardy, the Pope and cardinals, "lo perdido ... temor que todos tiene", and more cipher lines at the foot |
-| 2/3 left | 31v | 9 intact cipher lines, then clear: the galleys of France and Venice, Sicily, the Duke of Ferrara having entered the league, "restituir el estado a Federico", and cipher at the foot |
+| 2/3 left | 31v | 8 intact cipher lines (B), then clear: the galleys of France and Venice, Sicily, the Duke of Ferrara having entered the league, "restituir el estado a Federico", and at the foot two cipher lines torn at the left (the start of C) |
 | 2/3 right | 32r–33r | clear: five thousand Germans, Bologna; waiting at Mirandola with the Duke of Genoa(?) for the Emperor's orders. On 33r: 5 cipher lines (C), clear "todos los enemigos se retiraron de cabe Milan ... Antonio de Leyva y corre por do quiere", then more cipher (torn) |
 | 4 left | 33v | clear: "el papa ... ya era ido el papa a Orvieto", two Spanish and two German hostages, "el papa en su libertad enteramente", Antonio de Leyva |
 | 4 right | 34r | docket "Al Rey. De Lope de Soria de la Mirandula xiij de deziembre [1]527"; **decipherment** "Claro" A, B, C in a secretary's hand. Transcribed in `claro.md` |
@@ -47,7 +47,7 @@ Dec 1527) and is "en su libertad". Antonio de Leyva holds the field around Milan
 ## Checking the decipherment against the cipher
 
 The cipher is the three-letter code plus homophonic letters of Soria's 1523 key B (`targets/soria1523/keyB.md`), used here
-four years earlier.
+four years later.
 
 - C (f. 33r, the 5 intact lines): `4∞Lc4zryqr zof xab` = *matrimonio con Francia* (4=m/i, ∞=a, L=t, c=r, r=o, y=n,
   zof=con, xab=Francia); `si tef` = *por no*; `y∞τ7ε∞c zof` = *navegar con*; `sub` = *que*. The claro has "fazer
@@ -56,9 +56,12 @@ four years earlier.
 
 So f. 34r is the decipherment of this letter's cipher.
 
-## Gaps
+## Gaps (21 Sept 2026; superseded by `## Remaining gaps` below)
 
-- Claro B and the start of C are torn (see `claro.md`). The f. 31v cipher block (9 lines) is intact. Decoding it with
+Kept as the record of the first session; the f. 31v block was transcribed on 23 Oct 2026 and the list is replaced by
+`## Remaining gaps`.
+
+- Claro B and the start of C are torn (see `claro.md`). The f. 31v cipher block (8 intact lines, and two torn lines at its foot) is intact. Decoding it with
   key B would fill the claro's gaps if it is section B. Not attempted in this session: the sign-by-sign transcription
   is not done. Blocker: not-attempted.
 - The last cipher lines on f. 31r and f. 33r are torn and faded.
@@ -98,9 +101,9 @@ in 28 clear words and missed the fragment. Code values of this letter: `keyB_R94
 part, open avenues" tier (README Conventions, 9 Dec 2026) and is written up as `docs/soria1527.html`.
 
 ## Remaining gaps
-- the start of C, two cipher lines at the foot of f. 31v torn away at the left and faded at the right, with the Claro torn at the same place (about 16 words, estimated) - blocker: illegible; the lost halves are gone from the leaf
+- the start of C, two cipher lines at the foot of f. 31v torn away at the left and faded at the right, with the Claro torn at the same place (about 16 words, an estimate; the 80% tier holds for a fragment of up to 43 words: 250 / (269 + 43) = 0.801) - blocker: illegible; the lost halves are gone from the leaf
 - visible but unread signs of the C-start line 1 (m+ y 3 7 h ƀ r ∞ r c h ∞ 9 ∞ tic tef n+ ꝗ 9) - blocker: workable; reread at higher contrast, and look for tic in the 1523 letters
-- code groups with no value: soc, zu, xad, pib, pur (twice), yod, tal, sab, +ud, tic (10 of 47 groups, 11 of 101 group tokens) - blocker: workable; the Claro is torn at each; other Soria letters of 1524-1528 in key B (RAH Salazar A-34 to A-43, research/sweep_2026-12-06_rah_soria) could value them
+- code groups with no value: soc, zu, xad, pib, pur (twice), yod, tal, sab, +ud, tic (10 of 48 groups, 11 of 103 group tokens; recounted 20 Dec 2026 from R9487_cipher_signs.txt) - blocker: workable; the Claro is torn at each; other Soria letters of 1524-1528 in key B (RAH Salazar A-34 to A-43, research/sweep_2026-12-06_rah_soria) could value them
 - the +o sign under an ink blot before *no es de maravillar* ([?y]) - blocker: illegible; the blot covers the join
 - the Claro's numeral in A (*obra de otros hezem(?) mil*) and *ronuezino(?) e sprann(?)* in the closing paragraph - blocker: illegible; the Claro's hand, and their cipher is torn and faded
 - *[?servidos es]* in C line 1: signs read, sense not reached - blocker: illegible; depends on the lost words before it
@@ -108,8 +111,8 @@ part, open avenues" tier (README Conventions, 9 Dec 2026) and is written up as `
 ## Escalation
 - [x] siblings: soria1523 (key B, R9844, R9491-R9498) used throughout; its readings searched for every open group on 20 Dec 2026 (ync = ello from R9491; sab, zu, soc, pur seen there but not valued for this letter); DECODE neighbours R9476-R9486 and R9499-R9503 are other volumes and dates
 - [x] clear-pages: the Claro, f. 34r, transcribed in claro.md and re-read on the image on 20 Dec 2026
-- [x] known-keys: Soria's key B fits (soria1523/keyB.md); key A of 1523 does not (different groups); the BRAH 9/15 key book is Ferdinand-era (lannoy1527 NOTES)
-- [x] print: CSP Spain III.2, December 1527 sections: not calendared (20 Dec 2026); not in the 1527 Cartas (23 Oct 2026); Kolosova's master's thesis (2016) has no Soria code table; her doctoral thesis (teseo 34168) not reached (connection timed out)
+- [x] known-keys: Soria's key B fits (soria1523/keyB.md); key A of 1523 does not (different groups); the BRAH 9/15 key book is Ferdinand-era (lannoy1527 NOTES; Galende Díaz 1993-94 prints nomenclators from it, none Soria's); Kolosova 2016 (master's thesis, RODERIC 10550/66216) prints Caracciolo's codes, which repeat Soria's with another first sign, and two of Soria's own (da, de): they agree with yal, xoc and zio here and value none of the ten open groups (20 Dec 2026)
+- [x] print: CSP Spain III.2, December 1527 sections: not calendared (20 Dec 2026); not in the 1527 Cartas (23 Oct 2026); Galende Díaz, "La escritura cifrada durante el reinado de los Reyes Católicos y Carlos V", CEMyCTH 18-19 (1993-94), pp. 159-178 (digibug 10481/30410, read in Chrome past the Anubis bot check, 20 Dec 2026) lists this letter as "La Mirándula, 13 de diciembre de 1517 ... sign. 9/17, fols. 31-32" with no reading and no key; Kolosova 2016 (above) has no Soria code table, only comparisons; not reached: Galende Díaz, "La correspondencia cifrada del embajador Lope de Soria", Hispania 52/181 (1992), pp. 493-520, which studies Soria's correspondence and its keys (not online: Hispania's OJS archive does not carry 1992), Kolosova's doctoral thesis (teseo 34168; aplicaciones.ciencia.gob.es refused the connection again 20 Dec 2026) and her book *El lenguaje cifrado en tiempos de Carlos V (1521-1527)* (Salamanca 2024; no open copy found)
 - [ ] key-rebuild: the open groups could be bracketed by key B's code order against more Soria letters in key B; not done
 - [x] retry: 23 Oct, 14 Nov and 20 Dec 2026; every unread group and doubtful reading regraded against the images on 20 Dec
 
@@ -135,3 +138,7 @@ part, open avenues" tier (README Conventions, 9 Dec 2026) and is written up as `
 - *pero* in C line 1 is counted as read from the Claro (*pero no dexan de*), the extra sign unexplained.
 - Outcome method changed from "read from existing decipherment" to "read after matching with key from external sources": B and most of C were deciphered with key B, which was rebuilt from other letters in soria1523; the Claro gives A and the closing paragraph and checks the rest.
 - Class stays "read in part"; at 0.877 with workable gaps (codes, the faded line) the target meets the open-avenues tier (80% or more, key evidence from a sibling, siblings/clear-pages/known-keys/print done) and is written up; it stays open.
+- The outcome method stays "read after matching with key from external sources", not "read with known key": key B was established for Soria's 1523 correspondence by this project (from the court's decipherment of R9844 and the 1523 key-B letters, soria1523), was never tied to R9487 before 21 Sept 2026 in any source checked (Galende Díaz listed the letter in 1993-94 under the 1517 date, with no reading; whether his 1992 study of Soria's keys treats it is not checked), and this letter is four years later and in another volume (9/17, against 9/28 and 9/30). The match of a key from other letters to this one is the step, so the key is external, not known for this letter (coordinator's decision, recorded after the claims review).
+- Five code groups used by the reading since 23 Oct 2026 were listed in no key file: ynf, pug, sof, xim, pc. Each has its evidence in the Claro (ynf pug = estavan, sof = Roma, xim = la, pc = su) and is now in `keyB_R9487.md`; none becomes a hole. The groups valued from the Claro are seventeen (not twelve); the transcription has 48 distinct groups and 103 group tokens (not 47 and 101; pc and ꝑi had been missed), of which 10 and 11 are open. The word count is unchanged (250 of 285).
+- The 16-word hole for the C start is an estimate; the open-avenues tier (80%) holds for any length up to 43 words (250 / 312 = 0.801), so the estimate does not decide the class.
+- Shelfmark: 9/17 is the old RAH signature used by DECODE and by Galende Díaz (1993-94, "sign. 9/17, fols. 31-32"); it has not been checked against the RAH inventory of 2016, which cites the volumes by A-signatures (the sweep `research/sweep_2026-12-06_rah_soria` uses A-34 to A-43 for Soria's letters of 1525-1528), nor matched to an A-number; soria1523 pairs A-28 with 9/28, and the same pattern would make this A-17, which is not checked.
