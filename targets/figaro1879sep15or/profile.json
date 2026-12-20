@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "figaro1879sep15or",
+  "title": "O. R. cipher notice in Le Figaro, 1879-09-15 (catalogue 5857)",
+  "documents": [
+    {
+      "id": "5857",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1879-09-15, classified notices, O. R.; Müller crop 18790915-OR.jpg",
+      "year": 1879,
+      "date": "1879-09-15",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading listed for Daniel Navarro Leiva (Lundi 15.9.1879 - 18790915-OR.md); independently transcribed, solved, and mechanically verified here."
+      },
+      "length": {
+        "tokens": 75,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790915-OR.jpg), archived in crops/notice_5857.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter French Caesar shift (+9, omitting w), with compositor misreads 6 for b (= r) and z for r (= i).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Lundi 15.9.1879 - 18790915-OR.md); pointer by Craig Vander Galien in issue #2435.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, 25-letter Caesar shift +9 recovery, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 75 enciphered tokens (16 words) and interspersed French cleartext from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Identified the 25-letter French Caesar shift (+9, omitting w), decoding all 16 cipher words including rue Taitbout and signature Albert.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered the 25-letter French Caesar +9 shift directly from the facsimile ciphertext, documented cursive/compositor slips, and verified statistically.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Lundi 15.9.1879 - 18790915-OR.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18790915-OR.jpg)."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, 25-letter Caesar +9 key recovery, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5857",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Vous avez douté de moi ; venez mardi vers onze heures chez moi, rue Taitbout ; j'attendrai jusqu'à midi. Après j'irai chez vous... nous verrons mardi pour la dernière fois. Albert.",
+        "read_share": 0.75,
+        "cipher_words": 16,
+        "holes": 4,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.75,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py strict count: 12/16 exact words (71/75 exact signs = 94.7%; 4 marked compositor slips)",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "4 compositor slips ([apres], [pour], [derniere], [fois])",
+        "blocker": "illegible",
+        "detail": "4 of 75 signs corrupted in print (71/75 = 94.7% verbatim); classified conservatively as read in part."
+      }
+    ]
+  }
+}
