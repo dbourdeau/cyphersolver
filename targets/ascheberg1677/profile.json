@@ -22,7 +22,7 @@
         "location": [
           "interlinear"
         ],
-        "source": "Partially glossed in a contemporary interlinear hand; omitted from Alf Åberg's 1951 edition."
+        "source": "Partially glossed in a contemporary interlinear hand; printed from that gloss in Handlingar rörande Skandinaviens historia, vol. 5 (1818), pp. 262–264 (with footnote noting the ciphered Postscript, which is omitted)."
       },
       "length": {
         "tokens": 306,
@@ -166,7 +166,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Main letter of 21 September 1677 (0001-0002) carries partial contemporary interlinear glosses; postscript 0003, 8 April 1678 dispatch 0011-0012 (and duplicate 0015), and Swedish companion letter 0021 to Uggla are completely unglossed.",
+      "where": "Main letter of 21 September 1677 (0001–0002) carries partial contemporary interlinear glosses and was printed from that gloss in Handlingar rörande Skandinaviens historia, vol. 5 (1818), pp. 262–264; postscript 0003 (explicitly noted as ciphered in the 1818 footnote but omitted), 8 April 1678 dispatch 0011–0012 (and duplicate 0015), and Swedish companion letter 0021 to Uggla are completely unglossed and absent from Handlingar vols. 5–6 (1818), Alf Åberg (1951), DECODE, Tomokiyo, and Lasry's lists.",
       "found": "before attempt",
       "used": true
     },
@@ -180,7 +180,7 @@
       "Gemini (Viktor Kvant's AI agents)"
     ],
     "first_date": "2026-12-16",
-    "last_date": "2026-12-16"
+    "last_date": "2026-12-20"
   },
   "solution": [
     {
@@ -303,12 +303,6 @@
         "read_share": 0.963,
         "cipher_words": 54,
         "holes": 2,
-        "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-16",
-          "note": "305/306 tokens mapped (99.7%); coherent 17th-century German wartime dispatch matching contemporary interlinear glosses."
-        },
         "summary": "King Charles XI notes that delayed wagons slowed Ascheberg's departure, confirms that Bohuslän is in less danger than feared, and orders Ascheberg to hasten to Kristianstad with troops, baggage, and artillery along the best route for forage."
       },
       {
@@ -323,12 +317,6 @@
         "read_share": 0.9535,
         "cipher_words": 43,
         "holes": 2,
-        "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-16",
-          "note": "Dual blind read (224/224 = 100% numeric consensus); 220/226 tokens mapped (97.3%); continuous grammatical German warning of Danish forces at Køge."
-        },
         "summary": "Completely unglossed royal postscript warning that the Danes are concentrating their entire force on Zealand near Køge to cross into Scania, and instructing Ascheberg to ensure Colonel Uggla marches immediately with his regiment."
       },
       {
@@ -343,12 +331,6 @@
         "read_share": 0.9101,
         "cipher_words": 89,
         "holes": 8,
-        "reading_review": {
-          "grade": "B",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-16",
-          "note": "Page 2 (0012) validated blind one-shot (z=+11.63, 0/200); coherent German spring campaign orders naming Nils Bielke, Uggla, Sven Ranck, and Västergötland; gutter clips and 3-digit clause fillers left explicit."
-        },
         "summary": "Warns of an imminent Danish transport landing reported by Colonel Carl Hårdh, orders Uggla (newly mustered by Nils Bielke) to move upon notification from Sven Ranck, and directs all regiments to assemble at the Västergötland border by month's end."
       },
       {
@@ -363,15 +345,36 @@
         "read_share": 0.9318,
         "cipher_words": 44,
         "holes": 3,
-        "reading_review": {
-          "grade": "A",
-          "by": "Viktor Kvant (AI-assisted reading check)",
-          "date": "2026-12-16",
-          "note": "216/222 tokens mapped (97.3%); idiomatic 17th-century Swedish companion order exposing the cipher's dedicated ä/ö/å column (35/44, 69/78/87, 103/112)."
-        },
         "summary": "Swedish companion order to Uggla on the exact same day directing him to hold his newly mustered regiment ready to march upon Major-General Sven Ranck's orders or otherwise assemble at the Västergötland border by the end of April."
       }
     ],
-    "key_file": "key.tsv"
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "0001–0002: Walfen (for Wallen, L16)",
+        "blocker": "illegible",
+        "detail": "curved top serif on 91/97 in the manuscript hand; kept as a hole"
+      },
+      {
+        "item": "0001–0002: trailing code 800 (L27); 0003: pre-name [SYM_L] and terminal [SYM_N]",
+        "blocker": "no-key-material",
+        "detail": "unattested 3-digit filler/Kurrent symbols with no surviving key table in MS E 472"
+      },
+      {
+        "item": "0011–0012: unattested codes 197, 541, 109 and pre-name signs [SYM_L]/[SYM_O]",
+        "blocker": "no-key-material",
+        "detail": "sparse nomenclator/title signs not attested in the glossed 1677 letter"
+      },
+      {
+        "item": "0011–0012: spine-fold gutter clips on 0012 (d[i]strict, [a]n, aus[g]ang, [n]ötig, [üb]eral[l])",
+        "blocker": "illegible",
+        "detail": "line-final digits physically clipped into the tight binding gutter of Uppsala UB MS E 472"
+      },
+      {
+        "item": "0021: unattested codes 370 540 301 (L04), 200 129 (L12), and pre-name [0] (L03)",
+        "blocker": "no-key-material",
+        "detail": "unattested 3-digit codes/pre-name marker with no surviving key table"
+      }
+    ]
   }
 }
