@@ -1,6 +1,6 @@
 # Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher G panel deciphered with Luo's table and Lobo Cabrera's quotation
 
-Status: read (20 Dec 2026: the merged sign labels separated on Luo's facsimile with her printed table of cipher G; strict measured count 92 of 96 cipher words, 0.958; four scattered holes, each an unvalued sign or a run with no sense, checked on the best available image; see « Image check of 20 Dec 2026 » and « Remaining gaps »). Earlier: first recount of the same day (73 of 95 on the unrevised transcription) and maintainer review of 9 Dec 2026, round 27.
+Status: in progress (read, write-up owed: the session was paused before the page was made) (20 Dec 2026: the merged sign labels separated on Luo's facsimile with her printed table of cipher G; strict measured count 92 of 96 cipher words, 0.958; four scattered holes, each an unvalued sign or a run with no sense, checked on the best available image; see « Image check of 20 Dec 2026 » and « Remaining gaps »). Earlier: first recount of the same day (73 of 95 on the unrevised transcription) and maintainer review of 9 Dec 2026, round 27.
 
 Contributor's summary: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
 
