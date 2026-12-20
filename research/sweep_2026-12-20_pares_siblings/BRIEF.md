@@ -3,9 +3,9 @@
 Strategy: `research/strategy_2026-12-20_deep_paging/STRATEGY.md`. Cipher clusters by archival unit, so page in full
 the PARES units that already hold one catalogue entry.
 
-**Route:** curl with a cookie jar, as set out in the memory note below. Open `catalogue/show/<id>` with a fresh cookie
+**Route (corrected 20 Dec):** curl gets 403 from this network (a geo block, see `log.md`). Use **Claude in Chrome** (the user's Chrome, which goes out through a Spanish VPN): one tab only, pages read with get_page_text / read_page, images fetched from inside that tab (javascript_tool fetch of the ViewImage.do URL, saved via a data URL, or the viewer's own image), at a polite pace. Never solve a CAPTCHA or click a verify box; if one shows, stop and report. The URL pattern of the curl recipe still applies: Open `catalogue/show/<id>` with a fresh cookie
 jar for each record, read `dbCode`, then fetch `ViewImage.do ... txt_zoom=10`. A different zoom returns a thumbnail.
-One request every 1-2 seconds, never in parallel. On a 429, stop at once, log it and report: it is an IP-wide limit.
+One request every 1-2 seconds, never in parallel. On a 429 or 403, stop at once, log it and report: it is an IP-wide limit.
 
 > PARES memory note: catalogue/show/<id> -> dbCode= ; ViewImage.do?accion=42&txt_descarga=1&dbCode=<dbCode>&txt_id_imagen=<n>&txt_zoom=10&txt_contraste=0&txt_polarizado=&txt_brillo=10.0&txt_contrast=1.0 ; ViewImage serves the images of the last show page opened in the session.
 
