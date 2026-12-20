@@ -4,18 +4,18 @@ Cipher words are in **bold**, with the printed group in brackets. Key: mixed sub
 Letters in square brackets inside a bold word are emendations of a printing slip (see NOTES.md, Transcription doubts).
 A word ending in a full stop is the writer's own abbreviation, read as it stands. `[?word]` is a word supplied for a group
 the key does not give, `[..]` a group with no reading. In the printings of November 1894 - 3 January 1895 (added 17 Dec
-2026) the letters b, g and x supplied in [ ] come from the proposed values c = b, t = g, u = x (`key_proposed.tsv`), not
-from `key.tsv`, and are holes. Accents and the cedilla are supplied without a mark (*reçu*, *âme*), as in the January
+2026) the letter x supplied in [ ] comes from the proposed value u = x (`key_proposed.tsv`), not from `key.tsv`, and is a
+hole; c = b and t = g, proposed on 17 Dec, are in `key.tsv` since 20 Dec 2026 (*bien*, *bras*, *grâce*, *soigne*). Accents and the cedilla are supplied without a mark (*reçu*, *âme*), as in the January
 notices. The writer's *tend* (for *tends*) and *lettes* are read as written.
 
 ## 1894-11-28 · Gallica bpt6k556074s, view f4
-> MM. **Sans** [Vsav] **nouvelle** [afzpekke] **depuis** [nedzlv] **Paris** [Dsjlv], **es** [ev] **tu** [yz] **contente** [hfayeaye] **ou** [fz] **[?non]** [a] **[..]** [a] **de** [ne] **Nevers** [Aepejv], **et** [ey] **[b]ien** [clea] **portante** [dfjysaye] ? **Passeras** [Dsvvejsv] **tu** [yz] **par** [dsj] **Clermont** [Hkejrfay] ? **Je** [Oe] **t'aime** [yslre], **à** [s] **t[o]i** [yil].
+> MM. **Sans** [Vsav] **nouvelle** [afzpekke] **depuis** [nedzlv] **Paris** [Dsjlv], **es** [ev] **tu** [yz] **contente** [hfayeaye] **ou** [fz] **[?non]** [a] **[..]** [a] **de** [ne] **Nevers** [Aepejv], **et** [ey] **bien** [clea] **portante** [dfjysaye] ? **Passeras** [Dsvvejsv] **tu** [yz] **par** [dsj] **Clermont** [Hkejrfay] ? **Je** [Oe] **t'aime** [yslre], **à** [s] **t[o]i** [yil].
 
 ## 1894-11-29 · Gallica bpt6k5560755, view f4
-> MM. **Sans** [Vsav] **nouvelle** [afzpekke] **depuis** [nedzlv] **Paris** [Dsjlv], **es** [ev] **tu** [yz] **contente** [hfayeaye] **ou** [fz] **[?non]** [u] **[..]** [a] **de** [ne] **Nevers** [Aepejv], **et** [ey] **[b]ien** [clea] **portante** [dfjysaye] ? **Passeras** [Dsvvejsv] **tu** [yz] **par** [dsj] **Clermont** [Hkejrfay] ? **Je** [Oe] **t'aime** [yslre], **à** [s] **t[o]i** [yil].
+> MM. **Sans** [Vsav] **nouvelle** [afzpekke] **depuis** [nedzlv] **Paris** [Dsjlv], **es** [ev] **tu** [yz] **contente** [hfayeaye] **ou** [fz] **[?non]** [u] **[..]** [a] **de** [ne] **Nevers** [Aepejv], **et** [ey] **bien** [clea] **portante** [dfjysaye] ? **Passeras** [Dsvvejsv] **tu** [yz] **par** [dsj] **Clermont** [Hkejrfay] ? **Je** [Oe] **t'aime** [yslre], **à** [s] **t[o]i** [yil].
 
 ## 1894-12-19 · Gallica bpt6k556095v, view f4
-> M. M. — **Reçu** [Jehz] **tes** [yev] 2 **lettes** [keyyev]. **Repose** [Jedfve] **toi** [yfl] **de** [ne] **[g]râce** [tjshe], **soi[g]ne** [vfltae] **toi** [yfl]. **Je** [Oe] **te** [ye] **tend** [yean] **les** [kev] **[b]ras** [cjsv]. **Je** [Oe] **t'** [y] **aime** [slre].
+> M. M. — **Reçu** [Jehz] **tes** [yev] 2 **lettes** [keyyev]. **Repose** [Jedfve] **toi** [yfl] **de** [ne] **grâce** [tjshe], **soigne** [vfltae] **toi** [yfl]. **Je** [Oe] **te** [ye] **tend** [yean] **les** [kev] **bras** [cjsv]. **Je** [Oe] **t'** [y] **aime** [slre].
 
 ## 1894-12-26 · Gallica bpt6k556102x, view f4
 > M. M. Bien portant, mais s. tr. loin d. toi. Voudrais te voir, t'écrire, repr. courage. **Je t'aime** [Oeyslre].
