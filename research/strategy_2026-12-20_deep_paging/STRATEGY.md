@@ -47,3 +47,9 @@ point in the sweep's `log.md`.
 - **PARES:** curl gets 403 (a geo block) and Chrome got 429 on its first request (IP-wide). Parked; try again in a few hours.
 - **CEHM:** the 13 Dec sweeps took items from the catalogue descriptions only. The Limantour and Reyes letter-books
   were never paged (wave 2, running).
+- **Vienna/Paris:** the AIS Kartons have no images (Polen I 66-74, Frankreich Varia 2-3). 821 Gallica views gave 1 promotion (11373).
+- **CEHM:** 981 images gave 1 promotion (11375). The Limantour Libro2 cipher stops at 15 Aug 1893.
+- **BL:** 158 of 160 shelfmarks are not digitised and 2 are offline since the cyber attack, so wave 3 BL is not pageable.
+- **German state archives (DDB/Arcinsys):** the catalogue entries come from descriptions, with no scans to page.
+- **Remaining pools:** PARES (36 units, after the 429 lifts), the CEHM resume points in that sweep's `log.md`, and the
+  BL "Yes (unavailable)" volumes once they are restored.

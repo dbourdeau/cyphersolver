@@ -394,7 +394,7 @@ Folder names are historical and are cited by path from `merge.py`, `COVERAGE.md`
 | [`arabic_next_2026-12-18/`](arabic_next_2026-12-18/) | &mdash; | Arabic-script ciphertext: review of all searches and the next plan (18 Dec 2026) |
 | [`sweep_2026-12-18_onb_arabic_papyri/`](sweep_2026-12-18_onb_arabic_papyri/) | 1 | Vienna Arabic papyri, image screen (18 Dec 2026) |
 | [`sweep_2026-12-18_qalamos/`](sweep_2026-12-18_qalamos/) | 7 | Qalamos full-text sweep, first pass (18 Dec 2026) |
-| [`sweep_2026-12-20_bl_siblings/`](sweep_2026-12-20_bl_siblings/) | &mdash; | British Library sibling paging (20 Dec 2026) |
+| [`sweep_2026-12-20_bl_siblings/`](sweep_2026-12-20_bl_siblings/) | 0 | British Library sibling paging, 20 Dec 2026: triage only |
 
 ## Shared tooling
 

@@ -520,3 +520,11 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **Routes found:** Teleki Mihály levelezése opens in full view on HathiTrust in Chrome; ÖNB manifests answer again at api.onb.ac.at; DARA PDFs at `opacaraimagenes.aragon.es/<aa>/<bb>/<stem>.pdf` (aabb = first four hex of SHA-1 of the stem) while dara.aragon.es is in maintenance.
 - **Still blocked on 19 Dec:** ASF Florence and Rigsarkivet hosts (no TCP connect), Orient-Digital (Sicherheitsüberprüfung), Besançon Mémoire vive (terms modal), BNE Digital (blob PDFs), HAB manuscript database (never loads), Calames notices (no digital copies), HathiTrust full-text search (Cloudflare).
 - **DECODE:** no record added since the 30 Oct harvest (public list 10,106, ids to 10198; probed to 11000).
+
+## Deep paging of cipher-bearing volumes (20 Dec 2026, `research/strategy_2026-12-20_deep_paging`)
+
+- Riksarkivet deep (`sweep_2026-12-20_riksarkivet_deep`): sampled cipher volumes all covered by targets; Camerarius resume at image 193, Lilienthal/Stauden/Bonde/Müllern not paged (targets exist for most).
+- PARES siblings (`sweep_2026-12-20_pares_siblings`): curl 403 (geo), Chrome 429 twice on 20 Dec; 36 units listed in its log.md, not paged.
+- HHStA AIS Polen I Kt. 66-74 and Frankreich Varia 2-3: not digitised. Gallica fr. 15567, 15568, 4687, NAF 6638 paged in full (`sweep_2026-12-20_vienna_paris_deep`).
+- CEHM letter-books (`sweep_2026-12-20_cehm_letterbooks`): Limantour Libro2 200-600, Libro5 470-600, Reyes DLI-1 vols 1, 7, 17, 35, 39 around known items; resume points in log.md.
+- BL (`sweep_2026-12-20_bl_siblings`): 158 of 160 shelfmarks not digitised; Add MS 18981 and Stowe 174 offline.
