@@ -5,6 +5,11 @@ The [ledger](readings/word_spans.tsv) gives the key output. French prose and tra
 
 ## Three dispatches, counted from the transcriptions on 20 December
 
+Andrew Beling with AI agents (GPT-6) prepared and checked this revision. The independent check
+traced each of the 41 open words from the ledger to the raw decryption and both languages.
+No. 207 alone clears 95% numerically. The three dispatches remain grouped as a partial
+reading. The earlier grades and counts below refer to the earlier files.
+
 | No. | Cipher words | Read | Fold | No key | Other doubts |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 206 | 290 | 263 | 17 | 2 | 8 |
@@ -476,6 +481,11 @@ unbracketed; with chif[f]re, the tenth restoration the decision names, the count
 read in part (it was already under the read bar). Credit: Andrew Beling, with AI agents.
 
 ## Transcription doubts
+
+For the current count, consult [the word ledger](readings/word_spans.tsv). The earlier decisions
+below describe what the readers saw. Even where the proposed sense fits, 325 and the lost end
+after 411 remain holes. The checked French and English files retain the doubts. See also the
+20 December checks of nos. 72, 194, 226 and 228 above.
 
 From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. No person has checked the digits, and the ANOM images were not reachable in review.
 
