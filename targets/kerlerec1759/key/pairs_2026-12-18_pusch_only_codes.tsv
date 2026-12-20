@@ -1,0 +1,32 @@
+# Clerks' pairs found 18 Dec 2026 for the nine codes of nos. 206/207/215 that rested on Pusch 2008 alone, and the search for
+# codes 107 and 209. Each pair: the code group stands between groups of known clerks' value and the clerk's gloss above
+# supplies exactly the remaining piece. Searched: all 30 glossed despatches of Pusch 2008 Table 1, now fully transcribed
+# (transcriptions/glossed_*.txt, transcriptions/glossed_more/*.txt, held-out no. 228 ff. 48v-49r).
+# transcription: 2pass = two independent passes settled on the image (18 Dec 2026); 1pass = one pass plus a digit check
+# (others' or earlier agents' files). image: checked = the group and the gloss were looked at on the full-size ANOM image on
+# 18 Dec 2026 by AI agent (the working agent); no = not re-checked here. No person has checked any of them.
+code	value	despatch	place (ANOM COL C13A)	context: code groups (clerk's gloss)	transcription	image
+61	frappe	228 (12 Jun 1760)	42 f. 50r l. 1 g. 5	396 258 411 100 [61] 180/230 490 266 ("frapés sur les Chicachas")	2pass	checked
+61	frappe	228 (12 Jun 1760)	42 f. 50r l. 13 g. 2	238 [61] 245/642 64 49/207 ("ont frapé d'elles mêmes")	2pass	checked
+61	frappe	284 (28 Apr 1762)	43 f. 31v l. 10 g. 3	347 118 [61] 626 490 ("eux qui frappera sur")	1pass (Dudout PR #2586)	no
+225	libre	72 (24 Jun 1755)	39 f. 105v l. 3 g. 9	277 59 180/230 [225] / l. 4 304 ("parler librement")	2pass	checked
+225	libre	247 (1 Mar 1761)	42 f. 203v l. 3 g. 1	[225] 304 559 59 ("librement dans le")	1pass (Dudout PR #2562)	no
+253	difficulte	228 (12 Jun 1760)	42 f. 48v l. 1 g. 2	506 [253] 59 65 ("difficulté le fort")	1pass (held-out page, 13 Nov 2026)	no
+253	difficulte	277 (15 Sep 1761)	42 f. 268r l. 13 g. 3	417 506 [253] 185 ("sans difficulté et")	1pass (Dudout PR #2562)	checked
+368	lors	Aug 1758	40 f. 31v l. 3 g. 10	185 525 114 [368] 108 555 ("alors nos besoins")	1pass (17 Dec 2026)	checked
+368	CONTRARY	150 (21 Oct 1757)	39 f. 277r l. 20 g. 6	547 [368] 660 500 416 ("La partie des Illinois"): 368 written where parti (568) is needed; a writer's 3-for-5 slip	1pass	checked (368 is written)
+486	vie	127 (12 Dec 1756)	39 f. 190v l. 10 g. 9	407 76/129 567 [486] 245/642 ("l'envie d'un")	1pass (18 Dec 2026)	checked
+513	ferme	228 (12 Jun 1760)	42 f. 50v l. 1 g. 3	450 89/647 [513] 49/207 ("donc fermés aux Anglois")	2pass	checked
+513	ferme	308 (24 Jun 1762)	43 f. 78v l. 6 g. 2	547 [513] 199/471 573 426 ("la fermentation")	1pass (Dudout PR #2586)	no
+540	ab	127, 146, 150 (both copies), 277, Aug 1758	6 places (see glossed files)	ab- in abondants, absolument, abandonner (x2), absolue (x2)	1pass	no
+580	heure	277 (15 Sep 1761)	42 f. 268v l. 18 g. 8 (at the gutter edge of view 0538)	78 242 [580] / f. 269r l. 1 258 517 ("assez heureux")	1pass (Dudout PR #2562)	checked
+666	doute	228 (12 Jun 1760)	42 f. 50v l. 12 g. 4	258 264 20 [666] 180/230 408 ("faut pas douter que")	2pass	checked
+666	doute	277 (15 Sep 1761)	42 f. 267r l. 4 g. 9	238 506 [666] 197 142 ("sans doutte empeché")	1pass (Dudout PR #2562)	no
+107	(none)	-	-	not in any of the 30 glossed despatches (about 17,000 code groups) nor in Pusch 2008 Table 2	-	-
+209	(none)	-	-	not in any of the 30 glossed despatches nor in Pusch 2008 Table 2	-	-
+# Cross-check, 18 Dec 2026: scripts/clerks_segment.py (clerks' evidence alone, no Pusch table) rerun over all 30 glossed
+# despatches (output in the finishing folder, work/segment_all_2026-12-18) forces 225 libre (2), 253 difficulte, 486 vie,
+# 513 ferme (2), 540 ab (5) and 580 heure by itself. It withdraws 61 and 666 only because the clerks spell the words
+# differently (frapé/frappe, doutte/doute), which its string test counts as a conflict; and it withdraws 368, forced to
+# "lors" in Aug 1758 and to "parti" in no. 150 (the writer's slip for 568, which is parti in many pairs). So 368 = lors rests
+# on one clean pair (with Pusch's value) and one contrary occurrence; it is the weakest of the nine.
