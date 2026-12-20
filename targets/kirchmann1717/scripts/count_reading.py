@@ -1,4 +1,4 @@
-"""count_reading.py (copy of finish_kirchmann1717_2026-12-18/scripts/count_reading.py; 20 Dec 2026 two additions marked "added") -- count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail]
+"""count_reading.py (copy of finish_kirchmann1717_2026-12-18/scripts/count_reading.py; 20 Dec 2026 two additions marked "added") -- count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail] [--no-doubt-rule]
 
 The read-bar count in words, made by script (Claude Opus 5.5, finish_kirchmann1717, 18 Dec 2026).
 
@@ -49,7 +49,9 @@ def opts(t):
 
 def value(t, plain, struck):
     if t in ('?', 'x?') or t.startswith('~'): return None   # '~' option added 20 Dec 2026
-    s = t.startswith('x'); n = int(t[1:] if s else t)
+    s = t.startswith('x')
+    if not (t[1:] if s else t).isdigit(): return None   # added 20 Dec 2026 (kirchmann_fix): a partly read option such as ?6 has no value
+    n = int(t[1:] if s else t)
     return (struck if s else plain).get(n)
 
 def decode(toks, plain, struck):
@@ -115,6 +117,8 @@ def gloss_has(gl, letters):
             if all(g[k+x] == '?' or g[k+x] == s[x] for x in range(len(s))): return True
     return False
 
+NO_DOUBT = '--no-doubt-rule' in sys.argv   # added 20 Dec 2026 (kirchmann_fix)
+
 def main():
     a = [x for x in sys.argv[1:] if not x.startswith('--')]; detail = '--detail' in sys.argv
     key, tdir, rfile = a[:3]; gfile = a[3] if len(a) > 3 and a[3] != '-' else None; cfile = a[4] if len(a) > 4 else None
@@ -133,7 +137,8 @@ def main():
     R = rows(rfile); pages = []
     for r in R:
         if r['page'] not in trans:
-            fp = Path(tdir) / f"{r['page']}_final.tsv"
+            fp = Path(tdir) / f"{r['page']}_c.tsv"   # added 20 Dec 2026 (kirchmann_fix): the rule-c files come first
+            if not fp.exists(): fp = Path(tdir) / f"{r['page']}_final.tsv"
             if not fp.exists(): fp = Path(tdir) / f"{r['page']}_settled.tsv"
             trans[r['page']] = {x['run_no']: x['numbers'].split() for x in rows(fp)}
             pages.append(r['page'])
@@ -183,7 +188,8 @@ def main():
                     for gi in sorted(cand):
                         t = toks[gi]; os_ = opts(t); ck = checks.get((page, run, str(gi)))
                         alts = []
-                        if len(os_) > 1:
+                        if len(os_) > 1 and NO_DOUBT: pass   # added 20 Dec 2026 (kirchmann_fix): under --no-doubt-rule an unsettled disputed group gives no letter, not even through a one-digit check
+                        elif len(os_) > 1:
                             def onedig(o, q): return o.startswith('x') == q.startswith('x') and len(o) == len(q) and sum(x != y for x, y in zip(o, q)) == 1
                             for o in os_:
                                 ok1 = all(onedig(o, q) for q in os_ if q != o)

@@ -1,0 +1,278 @@
+id	page	run	group	mode	options	call	confidence	result_value	result
+P001	0059R	3	3	choose	{32|33}	33	likely	33	settled
+P002	0059R	3	10	choose	{46|48}	46	sure	46	settled
+P003	0059R	4	1	choose	{?}	x245	likely	{?}	open: likely, clear
+P004	0059R	5	3	choose	{10|16}	16	sure	16	settled
+P005	0059R	5	4	choose	{60|80}	80	sure	80	settled
+P006	0059R	8	6	choose	{60|69}	69	sure	69	settled
+P007	0059R	8	7	choose	{23|73}	23	likely	23	settled
+P008	0059R	9	3	choose	{61|67}	67	likely	67	settled
+P009	0059R	9	16	choose	{?}	53	likely	{?}	open: likely, ambiguous
+P010	0059R	9	28	choose	{x200|x210}	x210	likely	x210	settled
+P011	0059R	9	39	choose	{66|86}	86	sure	86	settled
+P012	0059R	9	42	choose	{x205|x305}	x205	likely	x205	settled
+P013	0059R	10	17	choose	{?}	1	likely	{?}	open: likely, clear
+P014	0059R	12	6	choose	{20|29}	29	sure	29	settled
+P015	0059R	12	21	choose	{x216|x218}	x218	likely	x218	settled
+P016	0059R	18	8	choose	{66|68}	68	likely	68	settled
+P017	0059R	18	17	choose	{22|27}	27	likely	27	settled
+P018	0060L	4	13	choose	{?|x?}	~?	cannot tell	{?|x?}	open: cannot tell, absent
+P019	0060L	4	19	choose	{x213|x243}	x243	likely	x243	settled
+P020	0060L	4	62	choose	{20|70}	20	likely	20	settled
+P021	0060L	6	15	choose	{?|x?}	{x2?|2?}	cannot tell	{?|x?}	open: cannot tell, absent
+P022	0060L	9	2	choose	{x214|x219}	x219	likely	x219	settled
+P023	0060L	16	0	choose	{86|96}	96	sure	96	settled
+P024	0060L	16	15	choose	{x214|x219}	x219	likely	x219	settled
+P025	0060L	16	23	choose	{x210|x216|x?}	x216	likely	x216	settled
+P026	0060L	18	10	choose	{x213|x219}	x219	likely	x219	settled
+P027	0060L	19	3	choose	{x215|x225}	x225	likely	x225	settled
+P028	0060L	22	0	choose	{x211|x241}	x241	likely	x241	settled
+P029	0060L	24	7	choose	{x200|x202|x208|x268}	x268	likely	x268	settled
+P030	0060R	5	14	choose	{16|18}	18	likely	18	settled
+P031	0060R	5	35	choose	{81|84}	84	likely	84	settled
+P032	0060R	9	3	choose	{81|84}	84	likely	84	settled
+P033	0060R	10	10	choose	{22|32|82}	22	likely	22	settled
+P034	0060R	11	19	choose	{x211|x64|x84}	x84	likely	x84	settled
+P035	0060R	13	7	choose	{66|68}	66	likely	66	settled
+P036	0060R	13	16	choose	{66|68}	68	likely	68	settled
+P037	0060R	13	30	choose	{23|83}	23	likely	23	settled
+P038	0060R	14	9	choose	{208|x208}	x208	likely	x208	settled
+P039	0060R	15	3	choose	{82|87}	87	likely	87	settled
+P040	0060R	19	7	choose	{66|68}	66	likely	66	settled
+P041	0060R	19	8	choose	{20|29}	29	likely	29	settled
+P042	0060R	22	10	choose	{22|27}	27	likely	27	settled
+P043	0060R	23	2	choose	{66|68}	66	likely	66	settled
+P044	0061L	5	10	choose	{100|160|260}	260	likely	260	settled
+P045	0061L	8	0	choose	{4|x11|x4}	x4	likely	x4	settled
+P046	0061L	8	6	choose	{28|x28|x48}	28	likely	28	settled
+P047	0061L	8	14	choose	{x211|x212}	x212	likely	x212	settled
+P048	0061L	9	6	choose	{?}	~?	cannot tell	{?}	open: cannot tell, absent
+P049	0061L	9	10	choose	{x211|x216|x?}	x216	likely	x216	settled
+P050	0061L	11	18	choose	{x218|x236|x238}	{x238|x228}	cannot tell	{x218|x236|x238}	open: cannot tell, ambiguous
+P051	0061L	12	5	choose	{19|29}	29	sure	29	settled
+P052	0061L	12	17	choose	{x216|x226}	x226	likely	x226	settled
+P053	0061L	17	23	choose	{206|x206}	x206	likely	x206	settled
+P054	0061L	17	46	choose	{x206|x266}	x266	likely	x266	settled
+P055	0061L	19	30	choose	{12|62}	62	likely	62	settled
+P056	0061L	19	32	choose	{x212|x217}	x212	likely	x212	settled
+P057	0061L	20	12	choose	{x208|x268}	x268	likely	x268	settled
+P058	0061R	2	18	choose	{x201|x204}	x204	likely	x204	settled
+P059	0061R	8	2	choose	{179|679}	{179|679}	cannot tell	{179|679}	open: cannot tell, ambiguous
+P060	0061R	12	2	choose	{400|480}	480	likely	480	settled
+P061	0061R	12	12	choose	{x204|x304}	x304	likely	x304	settled
+P062	0061R	12	17	choose	{34|84}	34	sure	34	settled
+P063	0061R	12	27	choose	{204|x204}	x204	likely	x204	settled
+P064	0061R	12	28	choose	{61|67}	67	likely	67	settled
+P065	0061R	14	2	choose	{200|x200}	x200	likely	x200	settled
+P066	0061R	16	14	choose	{64|61}	{64|61}	cannot tell	{64|61}	open: cannot tell, absent
+P067	0061R	16	31	choose	{x211|x214|x219}	{x211|x214}	cannot tell	{x211|x214|x219}	open: cannot tell, ambiguous
+P068	0061R	16	77	choose	{x215|x225}	x225	likely	x225	settled
+P069	0062L	3	52	choose	{x211|x212|x222}	x222	likely	x222	settled
+P070	0062L	4	7	choose	{61|62}	62	sure	62	settled
+P071	0062L	7	1	choose	{34|37}	34	likely	34	settled
+P072	0062L	8	0	choose	{10|18}	18	likely	18	settled
+P073	0062L	9	2	choose	{x202|x212|x222}	x222	likely	x222	settled
+P074	0062L	17	2	choose	{66|68}	66	likely	66	settled
+P075	0062L	18	37	choose	{?|x?}	x?	cannot tell	{?|x?}	open: cannot tell, absent
+P076	0062L	18	39	choose	{x216|x218}	x218	likely	x218	settled
+P077	0062R	4	0	choose	{86|88}	88	likely	88	settled
+P078	0062R	4	20	choose	{24|74}	24	likely	24	settled
+P079	0062R	8	4	choose	{x311|x34}	x311	likely	x311	settled
+P080	0062R	8	22	choose	{x216|x246}	x246	likely	x246	settled
+P081	0062R	8	24	choose	{96|98}	98	likely	98	settled
+P082	0062R	9	8	choose	{x216|x218}	x218	likely	x218	settled
+P083	0062R	9	12	choose	{x200|x210|x260}	{x200|x260}	cannot tell	{x200|x210|x260}	open: cannot tell, ambiguous
+P084	0062R	13	19	choose	{27|77}	27	likely	27	settled
+P085	0062R	20	0	choose	{x216|x246}	x246	likely	x246	settled
+P086	0081L	1	20	choose	{x203|x209}	x209	likely	x209	settled
+P087	0081L	2	5	choose	{46|x216|x246}	{x246|x216|46}	cannot tell	{46|x216|x246}	open: cannot tell, absent
+P088	0081L	3	2	choose	{x210|x213|x214}	{x213|x214|x210}	cannot tell	{x210|x213|x214}	open: cannot tell, absent
+P089	0081L	4	1	choose	{x212|x218}	{x218|x212}	cannot tell	{x212|x218}	open: cannot tell, absent
+P090	0081L	4	27	choose	{x45|x95|~95}	~95	likely	~95	settled
+P091	0081L	4	28	choose	{x60|~66}	~60	likely	{x60|~66}	open: likely, clear
+P092	0081L	4	29	choose	{x21|x24|~21}	~21	likely	~21	settled
+P093	0081L	4	30	choose	{66|86}	86	sure	86	settled
+P094	0081L	5	3	choose	{46|76|78}	46	likely	46	settled
+P095	0081L	7	1	choose	{x204|x207}	{x204|x207}	cannot tell	{x204|x207}	open: cannot tell, absent
+P096	0081L	7	27	choose	{96|98}	96	likely	96	settled
+P097	0081R	1	9	choose	{44|x44|~44}	x44	likely	x44	settled
+P098	0081R	1	12	choose	{64|464}	464	likely	464	settled
+P099	0081R	1	23	choose	{10|100|101}	{10|100|101}	cannot tell	{10|100|101}	open: cannot tell, absent
+P100	0081R	1	71	choose	{40|43|48}	48	likely	48	settled
+P101	0083R	1	9	choose	{56|58}	56	likely	56	settled
+P102	0083R	1	14	choose	{66|68}	68	likely	68	settled
+P103	0083R	1	51	choose	{66|86}	86	sure	86	settled
+P104	0083R	2	4	choose	{x203|x204|x207}	{x203|x204|x207}	cannot tell	{x203|x204|x207}	open: cannot tell, absent
+P105	0083R	2	6	choose	{x203|x213|x223}	{x223|x213|x203}	cannot tell	{x203|x213|x223}	open: cannot tell, absent
+P106	0083R	2	20	choose	{66|86}	86	likely	86	settled
+P107	0083R	2	27	choose	{22|62|82}	{82|62}	cannot tell	{22|62|82}	open: cannot tell, absent
+P108	0083R	2	86	choose	{39|30}	39	likely	39	settled
+P109	0083R	2	91	choose	{424|429|x424|x429}	x424	likely	x424	settled
+P110	0083R	2	126	choose	{x211|x214|x219}	x214	likely	x214	settled
+P111	0083R	3	7	choose	{50|58|x50}	{50|58}	cannot tell	{50|58|x50}	open: cannot tell, absent
+P112	0083R	3	16	choose	{x211|x214|x219}	x219	likely	x219	settled
+P113	0084L	1	13	choose	{48|x48|~48}	48	likely	48	settled
+P114	0084L	1	14	choose	{66|86}	86	likely	86	settled
+P115	0084L	2	0	choose	{713|213}	713	likely	713	settled
+P116	0084L	2	24	choose	{76|78}	78	likely	78	settled
+P117	0084L	2	49	choose	{24|x21|x24}	{x211|x24|x21}	cannot tell	{24|x21|x24}	open: cannot tell, ambiguous
+P118	0084L	3	0	choose	{4|x4|?}	x4	likely	x4	settled
+P119	0084L	5	0	choose	{66|68}	68	likely	68	settled
+P120	0084L	5	1	choose	{66|68}	{66|68}	cannot tell	{66|68}	open: cannot tell, absent
+P121	0084L	5	14	choose	{421|471}	421	likely	421	settled
+P122	0084L	5	36	choose	{48|46}	{48|46}	cannot tell	{48|46}	open: cannot tell, absent
+P123	0084L	5	53	choose	{x201|x204}	x204	likely	x204	settled
+P124	0084L	6	14	choose	{x212|x202}	{x212|x202}	cannot tell	{x212|x202}	open: cannot tell, absent
+P125	0084L	7	0	choose	{40|46}	40	likely	40	settled
+P126	0084L	7	6	choose	{29|x29}	29	likely	29	settled
+P127	0084L	8	9	choose	{x203|x205|x209}	x209	likely	x209	settled
+P128	0084R	2	18	choose	{56|58}	58	likely	58	settled
+P129	0084R	3	16	choose	{x213|x218}	x218	likely	x218	settled
+P130	0084R	4	71	choose	{86|x16|x18|~86}	{~86|x18|86}	cannot tell	{86|x16|x18|~86}	open: cannot tell, ambiguous
+P131	0085L	1	32	choose	{x203|x207}	x203	likely	x203	settled
+P132	0085L	3	4	choose	{76|78}	78	likely	78	settled
+P133	0085L	3	53	choose	{26|28}	{28|26}	cannot tell	{26|28}	open: cannot tell, absent
+P134	0085L	3	57	choose	{44|x44}	x44	likely	x44	settled
+P135	0085L	3	92	choose	{x304|x307}	x304	likely	x304	settled
+P136	0085L	3	130	choose	{x208|x216|x268}	x216	likely	x216	settled
+P137	0085L	3	167	choose	{69|89}	89	likely	89	settled
+P138	0085R	4	18	choose	{x200|x260}	x260	likely	x260	settled
+P139	0085R	4	42	choose	{x204|x214|~214}	{~214|~204|~216}	cannot tell	{x204|x214|~214}	open: cannot tell, ambiguous
+P140	0085R	4	45	choose	{94|x94|~94}	94	likely	94	settled
+P141	0085R	5	0	choose	{x214|x217}	x217	likely	x217	settled
+P142	0085R	5	7	choose	{10|60}	10	likely	10	settled
+P143	0085R	5	22	choose	{x21|x211|x214|x24}	{x21|x211|x214}	cannot tell	{x21|x211|x214|x24}	open: cannot tell, absent
+P144	0085R	9	6	choose	{22|27}	27	sure	27	settled
+P145	0085R	9	15	choose	{x213|x219}	x213	likely	x213	settled
+P146	0086L	1	0	choose	{x217|x219}	{x217|x219}	cannot tell	{x217|x219}	open: cannot tell, absent
+P147	0086L	1	20	choose	{x77|~77}	~77	likely	~77	settled
+P148	0086L	1	21	choose	{x66|~60}	~60	likely	~60	settled
+P149	0086L	1	22	choose	{x30|~30}	~30	likely	~30	settled
+P150	0086L	1	23	choose	{x219|x229|~219}	{~219|~229}	cannot tell	{x219|x229|~219}	open: cannot tell, ambiguous
+P151	0086L	1	25	choose	{47|49}	47	sure	47	settled
+P152	0086L	1	33	choose	{182|82|x82}	{82|182}	cannot tell	{182|82|x82}	open: cannot tell, ambiguous
+P153	0086L	1	61	choose	{x216|x218}	x218	likely	x218	settled
+P154	0086L	2	27	choose	{96|98}	98	likely	98	settled
+P155	0086L	2	77	choose	{12|x12|~12}	12	likely	12	settled
+P156	0086L	2	93	choose	{711|211}	711	sure	711	settled
+P157	0086L	3	6	choose	{x216|x218}	x216	likely	x216	settled
+P158	0086L	3	14	choose	{x204|x264}	{x264|x204}	cannot tell	{x204|x264}	open: cannot tell, ambiguous
+P159	0086L	3	57	choose	{x204|x264}	{x264|x204}	cannot tell	{x204|x264}	open: cannot tell, ambiguous
+P160	0086R	1	24	choose	{x210|x216}	x216	likely	x216	settled
+P161	0086R	2	0	choose	{5|x5}	x5	likely	x5	settled
+P162	0086R	2	9	choose	{x214|x217}	x214	likely	x214	settled
+P163	0086R	2	28	choose	{22|27|77}	27	likely	27	settled
+P164	0086R	2	54	choose	{x204|x264}	{x264|x204}	cannot tell	{x204|x264}	open: cannot tell, ambiguous
+P165	0086R	2	90	choose	{96|98}	98	likely	98	settled
+P166	0086R	2	108	choose	{x210|x219}	x219	likely	x219	settled
+P167	0086R	2	125	choose	{x204|x264}	{x264|x204}	cannot tell	{x204|x264}	open: cannot tell, ambiguous
+P168	0086R	2	127	choose	{96|98}	98	likely	98	settled
+P169	0087L	2	8	choose	{x205|x208}	x208	likely	x208	settled
+P170	0087L	2	17	choose	{100|180}	180	likely	180	settled
+P171	0087L	3	44	choose	{96|98}	98	likely	98	settled
+P172	0087L	4	56	choose	{x204|x404}	x404	likely	{x204|x404}	open (second blind call T08: x204 likely)
+P173	0087L	4	59	choose	{90|98}	98	likely	98	settled
+P174	0088R	2	21	choose	{x204|x264}	{x204|x264}	cannot tell	{x204|x264}	open: cannot tell, ambiguous
+P175	0089L	1	7	choose	{72|77}	77	likely	77	settled
+P176	0089L	1	20	choose	{203|x203}	x203	likely	x203	settled
+P177	0089R	4	31	choose	{65|68}	68	likely	68	settled
+P178	0091R	2	51	choose	{x211|x214|x217}	{x214|x217|x211}	cannot tell	{x211|x214|x217}	open: cannot tell, absent
+P179	0091R	2	65	choose	{20|23}	23	likely	23	settled
+P180	0091R	2	81	choose	{x402|x202}	x402	likely	x402	settled
+P181	0091R	2	83	choose	{61|67}	67	likely	67	settled
+P182	0091R	3	6	choose	{x213|x203}	{x213|x203|~213}	cannot tell	{x213|x203}	open: cannot tell, absent
+P183	0092L	3	1	choose	{24|27}	24	likely	24	settled
+P184	0092L	3	22	choose	{x212|x213|x217}	x213	likely	x213	settled
+P185	0092L	3	45	choose	{96|98}	98	likely	98	settled
+P186	0092L	3	60	choose	{42|44|47}	{47|42|44}	cannot tell	{42|44|47}	open: cannot tell, absent
+P187	0092R	2	4	choose	{x214|x219}	x219	likely	x219	settled
+P188	0092R	2	13	choose	{87|89}	87	likely	87	settled
+P189	0092R	2	20	choose	{61|62}	62	sure	62	settled
+P190	0092R	2	22	choose	{40|46|48}	46	likely	46	settled
+P191	0092R	4	0	choose	{4|x4|?}	{x4|4}	cannot tell	{4|x4|?}	open: cannot tell, absent
+P192	0092R	5	6	choose	{63|83}	83	likely	83	settled
+P193	0092R	5	11	choose	{x212|x217}	x212	likely	x212	settled
+P194	0092R	5	12	choose	{51|59}	{51|59}	cannot tell	{51|59}	open: cannot tell, absent
+P195	0092R	5	17	choose	{x208|x218|~218}	{x218|~218}	cannot tell	{x208|x218|~218}	open: cannot tell, ambiguous
+P196	0092R	5	21	choose	{100|160|180}	160	likely	160	settled
+P197	0094L	1	33	choose	{x216|x218}	x216	likely	x216	settled
+P198	0094L	1	41	choose	{x216|x218}	x216	likely	x216	settled
+P199	0094L	1	43	choose	{11|21}	21	likely	21	settled
+P200	0094L	2	2	choose	{x213|x219}	x213	likely	x213	settled
+P201	0094L	2	67	choose	{x214|x219}	x219	likely	x219	settled
+P202	0094L	2	100	choose	{65|68}	68	likely	68	settled
+P203	0094L	2	104	choose	{x211|x212}	x212	likely	x212	settled
+P204	0094L	2	117	choose	{x204|x264}	{x264|x204}	cannot tell	{x204|x264}	open: cannot tell, absent
+P205	0094L	3	12	choose	{17|37}	17	likely	17	settled
+P206	0094R	1	29	choose	{05|95}	05	likely	05	settled
+P207	0044R	5	11	choose	{29|79}	29	likely	29	settled
+P208	0044R	5	12	choose	{x214|x219}	x219	likely	x219	settled
+P209	0044R	5	15	choose	{86|?6|x86}	{86|~?6}	cannot tell	{86|?6|x86}	open: cannot tell, absent
+P210	0045L	1	3	choose	{00|60|80}	80	likely	80	settled
+P211	0107R	1	5	choose	{89|x89}	x89	likely	x89	settled
+P212	0107R	1	6	choose	{220|x220}	x220	likely	x220	settled
+P213	0107R	1	7	choose	{50|x50}	x50	likely	x50	settled
+P214	0107R	1	8	choose	{80|90|x80|x90}	x30	likely	{80|90|x80|x90}	open: likely, clear
+P215	0107R	1	9	choose	{216|x216}	x216	likely	x216	settled
+P216	0107R	1	10	choose	{100|x100}	x100	likely	x100	settled
+P217	0107R	1	11	choose	{31|x31}	x31	likely	x31	settled
+P218	0108L	1	2	choose	{280|x200|x280}	280	likely	280	settled
+P219	0108L	1	5	choose	{x211|x213|x214|x244}	{x213|x243|x214|x244}	cannot tell	{x211|x213|x214|x244}	open: cannot tell, ambiguous
+P220	0108L	1	6	choose	{60|68}	68	likely	68	settled
+P221	0059R	5	10	choose	{x211|x241}	x241	likely	x241	settled
+P222	0061R	4	16	choose	{66|68}	68	likely	68	settled
+P223	0110R	2	151	choose	{464|484}	484	likely	484	settled (second blind call T06 484 likely)
+P224	0110R	4	25	choose	{464|484}	484	likely	484	settled (second blind call T07 484 likely)
+P225	0060L	17	16	look		{x214|x219}	cannot tell	x214	slip
+P226	0060R	16	13	look		x214	likely	x214	slip
+P227	0060R	20	12	look		65	likely	61	misread 65
+P228	0060R	23	8	look		65	likely	61	misread 65
+P229	0060R	14	6	look		x204	likely	x211	other
+P230	0081R	1	34	look		86	likely	66	misread 86
+P231	0089R	4	30	look		60	likely	68	misread 60
+P232	0081L	3	14	look		{x264|x204|x209}	cannot tell	x204	slip
+P233	0085L	1	7	look		{56|50}	cannot tell	56	slip
+P234	0086L	3	28	look		{16|66|86}	cannot tell	86	slip
+P235	0092R	3	57	look		86	likely	88	misread 86
+P236	0094R	2	37	look		69	likely	69	slip
+Q001	0068R	1	0	choose	{483|83}	483	likely	483	settled
+Q002	0068R	1	14	choose	{x214|x219}	x214	likely	x214	settled
+Q003	0068R	2	30	choose	{x204|x207}	{x204|x207}	cannot tell	{x204|x207}	open: cannot tell, ambiguous
+Q004	0068R	2	34	choose	{x205|x208}	x205	likely	x205	settled
+Q005	0068R	3	8	choose	{95|98}	95	likely	95	settled
+Q006	0068R	3	15	choose	{x215|x218}	x215	likely	x215	settled
+Q007	0068R	3	37	choose	{95|98}	95	likely	95	settled
+Q008	0068R	3	43	choose	{x203|x213|x218}	{x203|x213|x218}	cannot tell	{x203|x213|x218}	open: cannot tell, absent
+Q009	0068R	4	1	choose	{31|51}	31	likely	31	settled
+Q010	0068R	4	7	choose	{35|38}	35	likely	35	settled
+Q011	0068R	4	15	choose	{62|63|68}	63	likely	63	settled
+Q012	0068R	4	18	choose	{65|68}	65	likely	65	settled
+Q013	0068R	4	31	choose	{65|68}	65	likely	65	settled
+Q014	0068R	4	34	choose	{x21|x211|x214}	{x214|x211}	cannot tell	{x21|x211|x214}	open: cannot tell, absent
+Q015	0068R	4	46	choose	{204|x204}	204	likely	204	settled
+Q016	0068R	4	49	choose	{81|87}	87	likely	87	settled
+Q017	0068R	5	5	choose	{33|35}	{33|35}	cannot tell	{33|35}	open: cannot tell, ambiguous
+Q018	0068R	5	6	choose	{x205|x208}	x205	likely	x205	settled
+Q019	0068R	5	19	choose	{24|14}	24	likely	24	settled
+Q020	0068R	5	22	choose	{208|x205|x208}	x205	likely	x205	settled
+Q021	0068R	5	27	choose	{93|95}	93	likely	93	settled
+Q022	0068R	5	33	choose	{17|27|37}	37	likely	37	settled
+Q023	0068R	6	11	choose	{213|23}	23	likely	23	settled
+Q024	0068R	7	0	choose	{229|239|259}	229	likely	229	settled
+Q025	0068R	8	5	choose	{95|98}	95	likely	95	settled
+Q026	0068R	8	7	choose	{211|212|x212}	{212|x212}	cannot tell	{211|212|x212}	open: cannot tell, ambiguous
+Q027	0068R	8	33	choose	{215|218}	215	likely	215	settled
+Q028	0068R	8	35	choose	{~36|~38}	{~36|~38}	cannot tell	{~36|~38}	open: cannot tell, absent
+Q029	0068R	8	38	choose	{245|248}	245	likely	245	settled
+Q030	0068R	9	10	choose	{95|98}	95	likely	95	settled
+Q031	0068R	9	21	choose	{x211|x212|x214}	{x211|x212|x214}	cannot tell	{x211|x212|x214}	open: cannot tell, absent
+Q032	0068R	10	5	choose	{x205|x208|x218}	x205	likely	x205	settled
+Q033	0068R	10	15	choose	{229|239|259}	229	likely	229	settled
+Q034	0068R	11	46	choose	{85|88}	85	likely	85	settled
+P3	0089L	1	20	review		STRUCK / STRUCK	both blind	x203	settled by the review (was x203)
+P5	0089L	2	7	review		STRUCK / STRUCK	both blind	x218	settled by the review (was 218)
+P2	0089L	1	6	review split		219	likely	219	open (third reader does not agree with an earlier definite call)
+L02	0053L	4	24	review split		x214	likely	misread x214	settled by third reader
+L18	0058L	1	163	review split		x214	likely	other 	open (third reader does not agree with an earlier definite call)
+L19	0058L	5	17	review split		x262	likely	other 	open (third reader does not agree with an earlier definite call)
+L21	0110R	2	41	review split		x268	likely	other 	settled by third reader

@@ -446,6 +446,18 @@
       "kind": "reading",
       "what": "Third batch: files 0053L, 0056R, 0058L, 0068R, 0069L-R, 0110L-R transcribed twice (one blind), frozen and stamped (FreeTSA 20:41:52 GMT), decoded with R5075; 0053L, 0056R, 0058L and 0110 counted 263/370; 0068R-0069R decode only in pieces (strokes not visible); 0027R-0032R not decoded (cancellation lines).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "After an independent check: every settlement made by a party (the lead agent's 14 N1 calls of 18 Dec, reader A's settlements of files 0081-0094, reader B's of the covering letter) reverted and redone by blind readers who were not parties, under a rule time-stamped first (freeze/SETTLE_RULE_2026-12-20c.md, FreeTSA 22:30:45 GMT); settlements frozen (freeze/MANIFEST_fix.sha256, 23:20:43 GMT) before decoding; unsettled disputes counted as holes. 0068R transcribed anew by two blind readers and counted (47/77). Total 1,275/1,509 (0.845); with 0068R 1,322/1,586 (0.834).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "DECODE R5075 images 29253-29254 (a letter-pair syllabary and a nomenclator, a second system of the record) tested against 0104R-0105L: the names glossed by the time are coded differently (Kniphausen, le Czaar, la Cour d'Angleterre; codes above 900 that R5075 lacks): not this key.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -458,8 +470,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.868,
-    "fraction_read_source": "Counted by scripts/count_reading.py: N1 449/505 (reading/COUNT_N1.txt, 18 Dec 2026), files 0081, 0083-0094 554/616 (reading/COUNT_jan1717.txt), files 0053L, 0056R, 0058L, 0110L-R 291/370 after image settlement and blind looks (reading/COUNT_k2.txt, 20 Dec 2026), the covering letter of 5 Jan 1717 (0044R-0045L) and the lines 0107R and 0108L 16/18 (reading/COUNT_cov.txt); together 1,310 of 1,509 cipher words (0.868). All four counts rerun on 20 Dec 2026. G1-G5 are checked against plain texts of the time (alignment estimates, not included).",
+    "fraction_read": 0.834,
+    "fraction_read_source": "Counted by scripts/count_reading.py --no-doubt-rule on 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md; settlements frozen in freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT): N1 438/505 (reading/COUNT_N1.txt), files 0081, 0083-0094 532/616 (reading/COUNT_jan1717.txt), files 0053L, 0056R, 0058L, 0110L-R 291/370 (reading/COUNT_k2.txt), covering letter, 0107R and 0108L 14/18 (reading/COUNT_cov.txt), 0068R 47/77 (reading/COUNT_0068R.txt); together 1,322 of 1,586 cipher words (0.834); without the newly counted 0068R 1,275 of 1,509 (0.845). G1-G5 are checked against plain texts of the time (alignment estimates, not included).",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -483,8 +495,12 @@
       {
         "doc": "N1",
         "label": "Kirchmann to Manteuffel, The Hague, 3 Jan 1717, first page (0059R)",
-        "transcription": "transcriptions/0059R_final.tsv",
-        "decryption": "decode/0059R_final.txt",
+        "transcription": [
+          "transcriptions/0059R_c.tsv"
+        ],
+        "decryption": [
+          "decode/c/0059R.txt"
+        ],
         "reading": "READING_0059R.md",
         "translation": "READING_0059R.md",
         "state": "read in part",
@@ -499,28 +515,28 @@
         },
         "summary": "Kirchmann sends Görtz's reasons why a separate peace with Prussia would not suit the King of Sweden: Prussia, holding Stettin, would never settle separately unless it kept its conquests.",
         "cipher_words": 59,
-        "holes": 6,
-        "read_share": 0.898,
-        "note": "Counted 18 Dec 2026 (reading/COUNT_N1.txt): 53 of 59 cipher words read; READING_N1_words.md gives every cipher word with its class; READING_0059R.md is the 9 Dec reading with the clear text and English summary. The read share is measured on the word ledger READING_N1_words.md (cipher words only, from reading/N1_runs.tsv), not on the sentence reading, which elides stretches."
+        "holes": 9,
+        "read_share": 0.847,
+        "note": "Counted 18 Dec 2026 (reading/COUNT_N1.txt): 53 of 59 cipher words read; READING_N1_words.md gives every cipher word with its class; READING_0059R.md is the 9 Dec reading with the clear text and English summary. The read share is measured on the word ledger READING_N1_words.md (cipher words only, from reading/N1_runs.tsv), not on the sentence reading, which elides stretches. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "N1",
         "label": "Kirchmann to Manteuffel, The Hague, 3 Jan 1717, pp. 42v-45 (0060L-0062R)",
         "transcription": [
-          "transcriptions/0060L_final.tsv",
-          "transcriptions/0060R_final.tsv",
-          "transcriptions/0061L_final.tsv",
-          "transcriptions/0061R_final.tsv",
-          "transcriptions/0062L_final.tsv",
-          "transcriptions/0062R_final.tsv"
+          "transcriptions/0060L_c.tsv",
+          "transcriptions/0060R_c.tsv",
+          "transcriptions/0061L_c.tsv",
+          "transcriptions/0061R_c.tsv",
+          "transcriptions/0062L_c.tsv",
+          "transcriptions/0062R_c.tsv"
         ],
         "decryption": [
-          "decode/0060L_final.txt",
-          "decode/0060R_final.txt",
-          "decode/0061L_final.txt",
-          "decode/0061R_final.txt",
-          "decode/0062L_final.txt",
-          "decode/0062R_final.txt"
+          "decode/c/0060L.txt",
+          "decode/c/0060R.txt",
+          "decode/c/0061L.txt",
+          "decode/c/0061R.txt",
+          "decode/c/0062L.txt",
+          "decode/c/0062R.txt"
         ],
         "reading": "READING_0059R-0062R.md",
         "translation": "READING_0059R-0062R.md",
@@ -536,9 +552,9 @@
         },
         "summary": "Görtz's reasoning of 27-28 December 1716: a descent on Scania could not be supplied, the King of Poland can do Sweden neither good nor harm, and Sweden would settle with the Tsar and Augustus through Dresden if granted a royal title and a pension for Stanislas.",
         "cipher_words": 446,
-        "holes": 50,
-        "read_share": 0.888,
-        "note": "Counted 18 Dec 2026 (reading/COUNT_N1.txt): 396 of 446 cipher words read. READING_N1_words.md gives every cipher word with its class (key, one-digit rule, period gloss, hole); READING_0059R-0062R.md is the 9 Dec reading with lead-ins and English summary, which elides stretches. The read share is measured on the word ledger READING_N1_words.md (cipher words only, from reading/N1_runs.tsv), not on the sentence reading, which elides stretches."
+        "holes": 58,
+        "read_share": 0.87,
+        "note": "Counted 18 Dec 2026 (reading/COUNT_N1.txt): 396 of 446 cipher words read. READING_N1_words.md gives every cipher word with its class (key, one-digit rule, period gloss, hole); READING_0059R-0062R.md is the 9 Dec reading with lead-ins and English summary, which elides stretches. The read share is measured on the word ledger READING_N1_words.md (cipher words only, from reading/N1_runs.tsv), not on the sentence reading, which elides stretches. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "G1",
@@ -623,12 +639,12 @@
         "doc": "G5b",
         "label": "Manteuffel, Pro memoria pour 126 [Loss], items 3-5, cipher column (0081L-0081R)",
         "transcription": [
-          "transcriptions/0081L_settled.tsv",
-          "transcriptions/0081R_settled.tsv"
+          "transcriptions/0081L_c.tsv",
+          "transcriptions/0081R_c.tsv"
         ],
         "decryption": [
-          "decode/0081L.txt",
-          "decode/0081R.txt"
+          "decode/c/0081L.txt",
+          "decode/c/0081R.txt"
         ],
         "reading": "READING_jan1717.md",
         "translation": "READING_jan1717.md",
@@ -636,32 +652,32 @@
         "language": "fr",
         "summary": "Loss is to forestall Görtz's bid to master the peace negotiation, take his proposals ad referendum, press the Saxon claims and touch the Tsar's honour: Saxony, his oldest ally, is ruined and cheated of the one advantage its treaties should have brought.",
         "cipher_words": 62,
-        "holes": 9,
-        "read_share": 0.855,
-        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet."
+        "holes": 13,
+        "read_share": 0.79,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "L8",
         "label": "Manteuffel to Flemming, Berlin, 8 Jan 1717 (0083R-0087L)",
         "transcription": [
-          "transcriptions/0083R_settled.tsv",
-          "transcriptions/0084L_settled.tsv",
-          "transcriptions/0084R_settled.tsv",
-          "transcriptions/0085L_settled.tsv",
-          "transcriptions/0085R_settled.tsv",
-          "transcriptions/0086L_settled.tsv",
-          "transcriptions/0086R_settled.tsv",
-          "transcriptions/0087L_settled.tsv"
+          "transcriptions/0083R_c.tsv",
+          "transcriptions/0084L_c.tsv",
+          "transcriptions/0084R_c.tsv",
+          "transcriptions/0085L_c.tsv",
+          "transcriptions/0085R_c.tsv",
+          "transcriptions/0086L_c.tsv",
+          "transcriptions/0086R_c.tsv",
+          "transcriptions/0087L_c.tsv"
         ],
         "decryption": [
-          "decode/0083R.txt",
-          "decode/0084L.txt",
-          "decode/0084R.txt",
-          "decode/0085L.txt",
-          "decode/0085R.txt",
-          "decode/0086L.txt",
-          "decode/0086R.txt",
-          "decode/0087L.txt"
+          "decode/c/0083R.txt",
+          "decode/c/0084L.txt",
+          "decode/c/0084R.txt",
+          "decode/c/0085L.txt",
+          "decode/c/0085R.txt",
+          "decode/c/0086L.txt",
+          "decode/c/0086R.txt",
+          "decode/c/0087L.txt"
         ],
         "reading": "READING_jan1717.md",
         "translation": "READING_jan1717.md",
@@ -669,32 +685,32 @@
         "language": "fr",
         "summary": "A report of the Prussian envoy Loelhöffel of 20 Dec 1716, seen in the original by a friend: a Diet with the free veto promised to the Confederates, Saxon and Russian troops to stay in Poland, the dissidents' affairs, Flemming and the Bishop of Cuiavia, and the nuncio alone acting against the dissidents.",
         "cipher_words": 327,
-        "holes": 32,
-        "read_share": 0.902,
-        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet."
+        "holes": 43,
+        "read_share": 0.869,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "L67",
         "label": "Manteuffel to Flemming, Berlin, [January 1717], audience with the King of Prussia (0088R-0094R)",
         "transcription": [
           "transcriptions/0088R_settled.tsv",
-          "transcriptions/0089L_settled.tsv",
-          "transcriptions/0089R_settled.tsv",
-          "transcriptions/0091R_settled.tsv",
-          "transcriptions/0092L_settled.tsv",
-          "transcriptions/0092R_settled.tsv",
-          "transcriptions/0094L_settled.tsv",
-          "transcriptions/0094R_settled.tsv"
+          "transcriptions/0089L_c.tsv",
+          "transcriptions/0089R_c.tsv",
+          "transcriptions/0091R_c.tsv",
+          "transcriptions/0092L_c.tsv",
+          "transcriptions/0092R_c.tsv",
+          "transcriptions/0094L_c.tsv",
+          "transcriptions/0094R_c.tsv"
         ],
         "decryption": [
-          "decode/0088R.txt",
-          "decode/0089L.txt",
-          "decode/0089R.txt",
-          "decode/0091R.txt",
-          "decode/0092L.txt",
-          "decode/0092R.txt",
-          "decode/0094L.txt",
-          "decode/0094R.txt"
+          "decode/c/0088R.txt",
+          "decode/c/0089L.txt",
+          "decode/c/0089R.txt",
+          "decode/c/0091R.txt",
+          "decode/c/0092L.txt",
+          "decode/c/0092R.txt",
+          "decode/c/0094L.txt",
+          "decode/c/0094R.txt"
         ],
         "reading": "READING_jan1717.md",
         "translation": "READING_jan1717.md",
@@ -702,9 +718,9 @@
         "language": "fr",
         "summary": "The King of Prussia in a bad humour asks when the Saxon troops will leave Poland, speaks of 'the great affair' and what Prussia would need to enter such a project; Saxony made too strong would cut Prussia from the Baltic; 'two neighbours agree like thieves at a fair'.",
         "cipher_words": 227,
-        "holes": 21,
-        "read_share": 0.907,
-        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet."
+        "holes": 28,
+        "read_share": 0.877,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "G2b",
@@ -713,7 +729,7 @@
           "transcriptions/0053L_final.tsv"
         ],
         "decryption": [
-          "decode/k2_final/0053L.txt"
+          "decode/c/0053L.txt"
         ],
         "reading": "reading/k2_runs.tsv",
         "translation": "NOTES.md",
@@ -721,9 +737,9 @@
         "language": "fr",
         "summary": "If Prussia is negotiating with the Tsar it would be superfluous to bring in the Emperor or France; the shortest way is for Sweden to declare to the Tsar that it wishes to be reconciled with Saxony too.",
         "cipher_words": 79,
-        "holes": 23,
-        "read_share": 0.709,
-        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet."
+        "holes": 22,
+        "read_share": 0.722,
+        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "P41",
@@ -733,8 +749,8 @@
           "transcriptions/0058L_final.tsv"
         ],
         "decryption": [
-          "decode/k2_final/0056R.txt",
-          "decode/k2_final/0058L.txt"
+          "decode/c/0056R.txt",
+          "decode/c/0058L.txt"
         ],
         "reading": "reading/k2_runs.tsv",
         "translation": "NOTES.md",
@@ -742,20 +758,20 @@
         "language": "fr",
         "summary": "The declaration made at Vienna; Sweden would accept the Emperor as mediator but not as head of the Empire; Görtz as plenipotentiary; Saxony hopes to become master of the negotiation at Brunswick; Hesse-Kassel works to detach allies.",
         "cipher_words": 212,
-        "holes": 42,
-        "read_share": 0.802,
-        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet."
+        "holes": 43,
+        "read_share": 0.797,
+        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "L110",
         "label": "Manteuffel to Flemming, p. 80v-81 (0110L-0110R)",
         "transcription": [
           "transcriptions/0110L_final.tsv",
-          "transcriptions/0110R_final.tsv"
+          "transcriptions/0110R_c.tsv"
         ],
         "decryption": [
-          "decode/k2_final/0110L.txt",
-          "decode/k2_final/0110R.txt"
+          "decode/c/0110L.txt",
+          "decode/c/0110R.txt"
         ],
         "reading": "reading/k2_runs.tsv",
         "translation": "NOTES.md",
@@ -765,32 +781,51 @@
         "cipher_words": 79,
         "holes": 14,
         "read_share": 0.823,
-        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet."
+        "note": "Counted 20 Dec 2026 after settlement on the image under the time-stamped rule freeze/SETTLE_RULE_2026-12-20b.md (blind settler) and blind image looks of the one-digit groups (reading/CHECKS_k2.tsv); reading/COUNT_k2.txt. No person has checked it; no reading_review yet. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       },
       {
         "doc": "C5",
         "label": "Manteuffel to Flemming, Berlin, 5 Jan 1717, covering letter (0044R-0045L), and two short lines: P.S. 2 of 8 Jan 1717 (0107R) and 0108L",
         "transcription": [
-          "transcriptions/0044R_settled.tsv",
+          "transcriptions/0044R_c.tsv",
           "transcriptions/0045L_settled.tsv",
-          "transcriptions/0107R_settled.tsv",
-          "transcriptions/0108L_settled.tsv"
+          "transcriptions/0107R_c.tsv",
+          "transcriptions/0108L_c.tsv"
         ],
         "decryption": [
-          "decode/cov/0044R.txt",
-          "decode/cov/0045L.txt",
-          "decode/cov/0107R.txt",
-          "decode/cov/0108L.txt"
+          "decode/c/0044R.txt",
+          "decode/c/0045L.txt",
+          "decode/c/0107R.txt",
+          "decode/c/0108L.txt"
         ],
         "reading": "reading/cov_runs.tsv",
         "translation": "NOTES.md",
-        "state": "read",
+        "state": "read in part",
         "language": "fr",
         "summary": "Manteuffel sends Flemming copies of Kirchmann's letter and his reply: since there might be some mic-mac between Görtz and one of the allies, they wanted to send Kirchmann, as an old confidant of Görtz in Holland, to find out the truth; and what does Flemming say of Görtz bringing a mistress from Paris?",
         "cipher_words": 18,
-        "holes": 2,
-        "read_share": 0.889,
-        "note": "Counted 20 Dec 2026 (reading/COUNT_cov.txt): covering letter 15/15; 0107R one name under a long cancellation line (hole); 0108L 'sa cour' (gloss of the time), 'cour' by key. Two readings (B blind), merged, four plus four places settled by the blind reader (who also wrote B), frozen (freeze/MANIFEST_cov.sha256, MANIFEST_small.sha256) before decoding. No person has checked it."
+        "holes": 4,
+        "read_share": 0.778,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_cov.txt): covering letter 15/15; 0107R one name under a long cancellation line (hole); 0108L 'sa cour' (gloss of the time), 'cour' by key. Two readings (B blind), merged, four plus four places settled by the blind reader (who also wrote B), frozen (freeze/MANIFEST_cov.sha256, MANIFEST_small.sha256) before decoding. No person has checked it. Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
+      },
+      {
+        "doc": "L68",
+        "label": "Letter in key R5075, p. 50 (0068R): reflections on the negotiation with Görtz (0069L-R, its continuation, not counted)",
+        "transcription": [
+          "transcriptions/0068R_c.tsv"
+        ],
+        "decryption": [
+          "decode/c/0068R.txt"
+        ],
+        "reading": "reading/0068R_runs.tsv",
+        "translation": "NOTES.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "The negotiation with Görtz holds 'us' back; without it the concert might already be made; 'we' see that they keep putting 'us' off; 'our' interest and necessity itself will oblige 'us' to make an effort to bring [a word not read] to reason, now that 'we' and Muscovy are no longer hindered by the Confederates. From four reflections written in haste before mounting his carriage, two others follow: first, that [a name] is wrong if he believes ...; second, that the affairs of [a name] are not nearly so good as one would have 'us' believe.",
+        "cipher_words": 77,
+        "holes": 30,
+        "read_share": 0.61,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_0068R.txt): runs 1-6 read as French; in runs 7-12 groups of 200 and above that the sense would need struck are written without a stroke as both new blind readers saw them, so the key gives names where letters stand, and those words are holes. Two new blind transcriptions (transcriptions/raw_2026-12-20d/), merged, 34 doubtful groups settled by a blind reader who was not a party (27 settled, 7 open). Recounted 20 Dec 2026 under rule c (freeze/SETTLE_RULE_2026-12-20c.md): disputed groups settled by blind readers who were not party to them, frozen (freeze/MANIFEST_fix.sha256, FreeTSA 23:20:43 GMT) before decoding; a disputed group nobody settled leaves its word a hole (scripts/count_reading.py --no-doubt-rule). No person has checked it."
       }
     ],
     "gaps": [
@@ -800,14 +835,34 @@
         "detail": "the cancellation line hides each number's own stroke, which decides letter against name in this key; a colour image of the original or a look at it in Dresden would be needed. The glosses of the time give some names."
       },
       {
-        "item": "0104R-0106L: a copy of a letter in another code system (three-digit codes up to about 900) with interlinear glosses of the time",
-        "blocker": "no-key-material",
-        "detail": "not key R5075 (Mr Kniphausen is written 57 75 44 845 67 499 747, which R5075 gives as q x m ? u ? ?); no key for that system is known; the glosses of the time give the reading. The covering letter 0044R-0045L and the lines 0107R and 0108L were done on 20 Dec 2026; 0109L is a second film frame of 0108L."
+        "item": "N1: 67 holes of 505 cipher words",
+        "blocker": "illegible",
+        "detail": "copyist's faults in the cipher (extra groups, struck numbers written plain, values one digit off that the image confirms as written); codes the key sheet leaves blank (137, 139, 142, 192: no key material); 12 doubtful groups a blind reader left open under rule c (5 with the ink absent on the film, chiefly 0060L at the gutter; a colour image of the original would be needed)."
       },
       {
-        "item": "N1: 56 holes of 505 cipher words",
+        "item": "Files 0081 and 0083-0094: 84 holes of 616 cipher words",
         "blocker": "illegible",
-        "detail": "by cause: copyist's faults in the cipher (extra groups, struck numbers written plain, e.g. 206 for struck 206 at 0061R run 4), codes the key lacks (139, 192, 137, 142), and groups the bitonal microfilm does not show (0060L runs 4-9, gutter and blots); the archive's site (sachsen.de) has been unreachable since 12 Dec 2026, so no better image could be fetched The key sheet itself (DECODE image 29251, looked at 20 Dec 2026) leaves 132-143 and 189-197 blank: no key material for 137, 139, 142, 192."
+        "detail": "35 doubtful groups left open after blind settlement under rule c (21 with the deciding ink under the later cancellation lines, blots or the gutter: a colour image of the original or a look in Dresden; archiv.sachsen.de unreachable since 12 Dec 2026); struck numbers the key lacks; letters more than one digit off. Six hand-form places (x204/x264 and two others) have one ambiguous blind call each: a second blind call with an exemplar sheet is owed. 0087L group 56: three blind calls, three values (one word)."
+      },
+      {
+        "item": "Files 0053L, 0056R, 0058L, 0110L-R: 79 holes of 370 cipher words",
+        "blocker": "illegible",
+        "detail": "22 doubtful groups the image did not decide; struck numbers both readers saw as plain; extra groups and missing letters in the cipher; of the one-digit places, L09 and L26 image-limited, L18 and L19 open after three blind readers, L21 read as struck 268, a value the key lacks."
+      },
+      {
+        "item": "Covering letter 0044R-0045L, 0107R, 0108L: 4 holes of 18",
+        "blocker": "illegible",
+        "detail": "0044R one group under a blot; 0107R one name under a long cancellation line; 0108L one group ambiguous to the blind reader."
+      },
+      {
+        "item": "0068R: 30 holes of 77 cipher words; 0069L-R (its continuation) not counted",
+        "blocker": "illegible",
+        "detail": "in runs 7-12 the 2xx groups the sense would want struck show no stroke to either of two new blind readers (the copyist omitted it or the microfilm does not show it; a colour image of the original would tell); 7 doubtful groups open. 0069L-R decode only in pieces on the earlier transcription."
+      },
+      {
+        "item": "0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher with interlinear glosses of the time",
+        "blocker": "no-key-material",
+        "detail": "tested 20 Dec 2026 against both systems of DECODE R5075 (images 29251-29254): not this key (Kniphausen is 57.75.44.645.67.499.747 here, 344 in R5075; le Czaar 918 here, 355 in R5075; codes above 900, which R5075 lacks). No key for Görtz's cipher with Manteuffel is known; the glosses of the time give the reading."
       },
       {
         "item": "N1: the clear text is not transcribed in full; READING_N1_words.md gives the cipher words after the transcribers' anchors, and the English is the 9 Dec summary",
@@ -818,21 +873,6 @@
         "item": "G3-G5: 62 doubtful groups of the frozen settled files",
         "blocker": "illegible",
         "detail": "settled on the image 20 Dec 2026 by a blind reader under freeze/SETTLE_RULE_2026-12-20b.md: 39 settled (transcriptions/*_final.tsv), 23 left open (under the long cancellation lines, blots, or a heavy line across 0051R run 9 that hides each group's own stroke). The frozen ground-truth tests are not re-scored."
-      },
-      {
-        "item": "Files 0081 and 0083-0094: 62 holes of 616 cipher words",
-        "blocker": "illegible",
-        "detail": "63 groups not decided on the image (later cancellation strokes, blots, gutter); struck numbers the key lacks with no one-digit value that gives the word; five words of 0089L where the readers wrote struck numbers as plain, which only a person's look at frame 0089 can settle."
-      },
-      {
-        "item": "Files 0053L, 0056R, 0058L, 0110L-R: 79 holes of 370 cipher words",
-        "blocker": "illegible",
-        "detail": "98 doubtful groups settled on the image 20 Dec 2026 (76 settled, 22 left open: under the cancellation lines, blots, page edge); 28 one-digit groups looked at blind (22 count by the one-digit rule; 6 show a third shape or cannot be told: a person's look, listed for Andrew, could settle them). The rest are struck numbers both readers saw as plain (a name code where a letter is wanted), extra groups and letters missing in the cipher: the bitonal microfilm does not show the strokes; a colour image of the original would be needed (the archive's site, archiv.sachsen.de, unreachable since 12 Dec 2026, tried again 20 Dec)."
-      },
-      {
-        "item": "Files 0068R, 0069L, 0069R (pp. 50-51v): decoded, not read or counted",
-        "blocker": "illegible",
-        "detail": "36 doubtful groups settled on the image 20 Dec 2026 (27 settled); still, in this hand the strokes through 2xx are mostly not visible on the microfilm, so names stand where letters are wanted; a colour image of the original is needed."
       }
     ],
     "notes": "Split from flemming1716 at review (round 31): another key. The key table is not reproduced (DECODE material). The time-stamped language and ground-truth tests are the contributor's own scores (README.md, verify.py); no statistical validation of the repository kind (_validate.py) has been run, since the key table is not in the repository."
