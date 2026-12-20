@@ -7,6 +7,8 @@ are marked as such. I am not an art historian or a palaeographer.
 
 [Fontana’s Secretum: numerical substitution, weekday cues and letter-shift tests](origin/secretum_recipes.md)
 
+[Authorship and the people around the manuscript](origin/authorship_people.md)
+
 ## Summary
 
 - **When.** The parchment was made between 1404 and 1438 (radiocarbon, 95.4%; the lab report was read, section
