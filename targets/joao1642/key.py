@@ -30,11 +30,32 @@ SYMBOLS = {'⊕': '[Castela / ElRei de Castela]'}
 KEY_B = {
     'E': 'o', 'b': 'm', 'e': 'n', 'f': 'i', 'i': 'p', 'm': 'r', 'n': 's', 'p': 'a', 'u': 'd', 'x': 'e',
     'z': 'f', 'q': 'c', 'a': 'l', 'c': 'h', 'v': 'u', 'o': 't', 't': 'z', 'r': 'u', 'd': 'g', 'g': 'c',
+    # added 20 Dec 2026: l (tall loop, Dudout's 'ℓ') = o, from 'qotpbxeoln' = casamentos and 'vln' = vos (l. 153);
+    # S (long-s sign, Dudout's 'ſ') = q, from 'bpmSrxn' = marquês (the clear text names the Marquês de Cascais);
+    # Z (small r-rotunda-like sign, Dudout's 'ꝛ') = e, from 'SvZ' = que and 'puvZmofm' = advertir (letter 153 only).
+    # s = the f sign (plain i) read as a long s in letter 153 'bvsoE' (m0179 has the same sign in 'bvfoEp', read f).
+    'l': 'o', 'S': 'q', 'Z': 'e', 's': 'i',
 }
+
+# Second values of alphabet-B labels. Each may be two signs that look alike at 1060 px rather than a true homophone;
+# a reading that uses one is counted as read only where the value is fixed by a word of m0276's clear text
+# (casamento: o = a, t = s; principe: t = i; sobre: q = b). Values attested in letter 153 alone are holes (NOTES.md,
+# Maintainer decisions, 20 Dec 2026).
+KEY_B_ALT = {'o': 'a', 't': 'si', 'q': 'b', 'v': 'dl'}
 
 
 def decode_b(text):
     return ''.join(KEY_B.get(ch, ch.upper() if ch.isalpha() else ch) for ch in text)
+
+
+def decode_b_all(text):
+    """Alphabet B with every value of a label shown, e.g. o -> (t/a); unknown signs in upper case."""
+    out = []
+    for ch in text:
+        vals = ([KEY_B[ch]] if ch in KEY_B else []) + list(KEY_B_ALT.get(ch, ''))
+        out.append(vals[0] if len(vals) == 1 else '(' + '/'.join(vals) + ')' if vals else
+                   (ch.upper() if ch.isalpha() else ch))
+    return ''.join(out)
 
 
 def decode(text):
