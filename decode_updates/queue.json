@@ -18739,6 +18739,34 @@
      "sent": false
     }
    }
+  },
+  "sanguszko1771": {
+   "writeup": "https://cyphersolver.com/sanguszko1771.html",
+   "key": {
+    "file": "targets/sanguszko1771/key/key_v2.json",
+    "lang": "pl",
+    "how": "rebuilt by aligning the signs with the decipherment written above every cipher line at the time; built on lines 1-7, frozen and time-stamped (RFC 3161), it reproduced lines 8-13 (letter agreement 0.881 against at most 0.276 for permuted keys); v2 of 19 Dec 2026 splits off signs for g, a and ż after an image re-check"
+   },
+   "cite": null,
+   "fields": {
+    "cipher_types": "simple substitution of letters by about 30 numeral-like and geometric signs (some letters with two or three signs), no word division; Polish and French",
+    "symbol_sets": "Graphic signs",
+    "plaintext_lang": "Polish, French",
+    "date": "4 November ('4 9bra'), year not written: 1768-1771 from the names Repnin and Saldern and the clear text's 'news of the war'",
+    "pages": "img33987 (f. 153): clear Polish, 13 cipher lines each with a decipherment of the time written above, clear Polish; img33988 (f. 155): clear Polish, right half blank"
+   },
+   "records": {
+    "R7523": {
+     "decode_status": "N/A (DECODE record; cipher type unknown, no key or decryption file)",
+     "proposed": "Partially decrypted",
+     "note": "The 13 cipher lines carry a decipherment of the time between the lines; the key was rebuilt from it here and the cipher re-read sign by sign: 98 of 104 cipher words. Józef Sanguszko asks how his journey abroad should be arranged with the elders, names a place near the border (Wro:, Gdańsk, Królewiec), says Zamoyski should be consulted, has no word of Repnin and awaits Saldern. Open: four words with a sign seen once, one under a blot, the last mark.",
+     "reading": "decode_updates/decryptions/R7523.txt",
+     "sent": false,
+     "transcription": [
+      "targets/sanguszko1771/transcription/R7523_settled_v2.txt"
+     ]
+    }
+   }
   }
  },
  "rauchhaupt1580": {

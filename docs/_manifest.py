@@ -3114,6 +3114,11 @@ PAGES = [
          blurb='A clear letter whose last sentence is in figures. George Lasry&rsquo;s key for the series was on the DECODE record, but no decipherment of this passage was found; it was applied with one value corrected and five code groups added. The nuncio thinks Charles III&rsquo;s demand to try clergy before lay judges aims at the internal unrest of the monarchy.',
          quote='i tumulti interni della monarchia, i quali di quando in quando si fanno sentire',
          rights='Archivio Apostolico Vaticano, via DECODE'),
+    dict(slug='sanguszko1771', footer_date='December 2026', label='J&oacute;zef Sanguszko to his mother, 4 Nov [1768&ndash;71]', year='4 Nov [1768&ndash;1771]', y=1770.0, place='J&oacute;zef Sanguszko &rarr; Barbara Sanguszkowa', st='partial', stt='existing decipherment',
+         title='J&oacute;zef Sanguszko to his mother Barbara Sanguszkowa, 4 November [1768&ndash;1771]',
+         blurb='Thirteen lines of a sign cipher in a Polish letter of the Sanguszko archive, each with a decipherment written above it at the time (Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, teka 288/5; DECODE R7523). The key was rebuilt here from that decipherment and passed a time-stamped held-out test; an image re-check then split off three signs that had been lumped with others. 98 of 104 cipher words come out of the key: the journey abroad, a place near the border (Wro:, Gda&#324;sk, K&ouml;nigsberg), Zamoyski to be consulted, and no news of Repnin.',
+         quote='il est trop honnet ome pour ne pas wous le dire',
+         rights='Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 288/5, via DECODE (restricted; detail shown with credit)'),
     dict(slug='smallwood1777', label='Smallwood to Washington 1777', year='1777', y=1777.72, place='Chester County &rarr; Washington', st='found', stt='not a cipher',
          title='Smallwood to Washington, 19 September 1777',
          blurb='A field letter from the days after Brandywine in which five words were erased and replaced by the marks *, &sect;, &sect;&sect;, &dagger; and &sect;. The editors wondered whether they were a simple code. &sect; stands once for a number and once for a route, so the marks are blanks; the erased words are lost.',
@@ -5481,6 +5486,7 @@ IMAGES['huyson1547'] = None
 IMAGES['wasowicz1662'] = None
 IMAGES['tokyo1932'] = None
 IMAGES['moscowmeteo1940'] = None
+IMAGES['sanguszko1771'] = ('sanguszko1771_cipher.jpg', 'Folio 153, cipher lines C08&ndash;C09 (left part) with the decipherment of the time above them: wyrwznie sie zamowsk iego, honnet ome pour ne pas wo[us]', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 288/5 (folio 153), via DECODE R7523')
 IMAGES['sanguszko445'] = ('sanguszko445_cipher.jpg', 'P1, lines 1.14&ndash;1.19: two-digit pairs with the clear words upewniwszy, do, &#380;&#261;da abym y sam, do prestania', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 406/1 (image P1), via DECODE R7531')
 IMAGES['asang1662'] = ('asang1662_cipher.jpg', 'The first lines of the front: groups of three or four strokes, no word division', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 134/8 (front), via DECODE R7513')
 IMAGES['sega1590'] = ('sega1590_cipher.jpg', 'The enciphered passage on f. 17r: digit pairs with vowel signs', 'Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 f. 17r, via DECODE R5612')
