@@ -456,6 +456,36 @@
         "image_quality": "good",
         "notes": "139 cipher lines (ff. 68r-70v) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 68r-69r are the copy of the letter of 30 Sept sent by Genoa (clear f. 69v: 'hasta aqui treslado de otra enbiada por genova'); clear passages and dates in R9636_clear.txt. Its postscript f. 70v.09-23 is the text of which R9637 (12 Oct) is a copy."
       }
+    },
+    {
+      "id": "R9639",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/26, f. 111-115 (DECODE R9639)",
+      "date": "15 Oct 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 10,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 5303,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9639_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "244 cipher lines (ff. 111r-115r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xv de octubre de .D. xxij' (R9639_clear.txt). This transcriber has no 9 label: the 9/q shape is written q, and the l of ellos is written g in 24 places."
+      }
     }
   ],
   "system": {
@@ -1163,6 +1193,24 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9639 (15 Oct 1522, ff. 111r-115r, CSP 488) transcribed sign by sign by an AI sub-agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 244 cipher lines, 5,303 tokens (R9639_signs.txt); clear passages in R9639_clear.txt. Blind to the key, not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9639 decoded with dec2026/decode_signs2.py (R9639_decode.txt) and read (R9639_reading.txt, R9639_en.md): 1,349 of 2,227 cipher words sure (60.6%). Read in part, counted. CSP 488 agrees in gist.",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1672,6 +1720,34 @@
           "note": "R9636_reading.txt read line by line from R9636_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 754 sure, 208 probable, 82 probable after one relabelled sign, 1 restored, 148 unresolved of 1,193 cipher words = 63.2% sure (dec2026/count_strict.py). The sentences of ff. 68r-68v, 69r, 70r and 70v.03-16 build; 68r.05, 68r.21-25, 69r.11-13, 69r.27-29, 69v.23-31, 70r.17-18, 70v.11-12 and 70v.17-22 do not. Relabel classes (3 as c, oo as g, q as l, g# as v, cf as e, Z as d, Lo as s) point at the transcription's labels and need a person's sign check. Checked against Bergenroth's abstract (CSP 482) for sense only."
         },
         "note": "Counted (over 60% sure). R9637 (12 Oct, 'es treslado de otra') is a second copy of this letter's postscript of 3 Oct (f. 70v.09-23), decoded, not read; it does not change this count."
+      },
+      {
+        "doc": "R9639",
+        "label": "R9639, Venice, 15 Oct 1522 (RAH Salazar 9/26 ff. 111r-115r)",
+        "transcription": [
+          "R9639_signs.txt",
+          "R9639_clear.txt"
+        ],
+        "decryption": [
+          "R9639_decode.txt"
+        ],
+        "reading": "R9639_reading.txt",
+        "translation": "R9639_en.md",
+        "state": "read in part",
+        "language": "es",
+        "summary": "Sánchez to Charles V: the English ambassador reports the Cardinal's answer (the Cardinal of England in CSP 488), that England will not mediate, that the Venetians must settle with the Emperor in Spain, and that the galleys stay held until they declare against France under the treaty of London; Sánchez finds the answer just and the Venetians only delaying; the lawyers' opinion, the Scots repulsed, the English ambassador's second audience, the plan that he press the Signory as of himself; the Signory's answer that they are free to aid France or not, and their oath that they never called the French; the Duke of Ferrara wishes to leave France. CSP Spain 2 no. 488 has the gist.",
+        "cipher_words": 2227,
+        "holes": 878,
+        "read_share": 0.606,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9639_reading.txt read line by line from R9639_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 1349 sure, 429 probable, 192 probable after one relabelled sign, 5 restored, 252 unresolved of 2,227 cipher words = 60.6% sure (dec2026/count_strict.py). Most sentences build; 111r.01, 111v.01-05, 113r.11-12, 113v.05-09, 114r.07-10, 114r.12-18, 114v.07-11 and 115r.05 do not. Relabel classes (g as l in ellos, q as l, 3 as c, Z as d, cf as e, oo as g, g# as v, p= as o) need a person's sign check. Checked against Bergenroth's abstract (CSP 488) for sense only."
+        },
+        "note": "Counted (over 60% sure). CSP 489 is its cipher duplicate (A.26 f. 116), not imaged on this record."
       }
     ],
     "key_file": [
