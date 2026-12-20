@@ -32,15 +32,27 @@
  ],
  "layout": [
   {
-   "at": 285,
+   "at": 205,
    "delta": -1
   },
   {
-   "at": 355,
+   "at": 286,
+   "delta": -1
+  },
+  {
+   "at": 348,
+   "delta": -1
+  },
+  {
+   "at": 357,
    "delta": 1
   },
   {
-   "at": 397,
+   "at": 394,
+   "delta": 1
+  },
+  {
+   "at": 398,
    "delta": 1
   },
   {
@@ -48,14 +60,15 @@
    "delta": 5
   },
   {
-   "at": 223,
+   "at": 224,
    "delta": 5
   },
   {
-   "at": 222,
+   "at": 220,
    "delta": 5
   }
  ],
- "ciphertext_sha256": "0d5d6e23f37d8334ea5b6fc9380359e5622de672dba2c94505114157d10d49bd",
- "layout_note": "Edits that map the received stream onto the indicator length: one unknown cell inside each short group, one dropped letter inside each long group, and free whole-group losses, placed by annealing and then exhaustive descent with the order fixed. Placements are fitted, not observed."
+ "ciphertext_sha256": "6c875a456af420a05a767c5b5eb1e94f4d5df5d432438373e81edb3687fbbd6b",
+ "layout_note": "Edits that map the received stream onto the indicator length: one unknown cell inside each short group, one dropped letter inside each long group, and free whole-group losses, placed by annealing and then exhaustive descent with the order fixed. Placements are fitted, not observed.",
+ "previous_ciphertext_sha256": "0d5d6e23f37d8334ea5b6fc9380359e5622de672dba2c94505114157d10d49bd"
 }

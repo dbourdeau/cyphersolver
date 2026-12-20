@@ -1,10 +1,10 @@
 # Viktor Kopp to Georgy Chicherin, SALAMBO dispatch 627, 2 December 1920
 
-**Read in part.** Continuation of a report from Łapiński on Polish politics during the Riga peace talks: the calm course of the negotiations is stressed as a bluff; the parties fight to take the conclusion of peace into their own hands; Sapieha sent his note without the Riga delegation's knowledge and stands nearer the National Democrats and Skulski than Piłsudski; the *Rzeczpospolita* attacks Piłsudski's adventurist policy and presses for a quick peace. The strict count is 49 literal words of 142 lexical slots (34.5%), with 65 restorations and 28 unresolved words counted as holes; with restorations, 80% of the slots carry a reading. [Russian](reading-ru.md) · [English](translation.md) · [Word ledger](evidence/reading.tsv)
+**Read in part.** Continuation of a report from Łapiński on Polish politics during the Riga peace talks: the calm course of the negotiations is stressed as a bluff; the parties fight to take the conclusion of peace into their own hands; Sapieha sent his note without the Riga delegation's knowledge and stands nearer the National Democrats and Skulski than Piłsudski; the *Rzeczpospolita* attacks Piłsudski's adventurist policy and presses for a quick peace. The strict count is 55 literal words of 142 lexical slots (38.7%), with 59 restorations and 28 unresolved words counted as holes; with restorations, 80% of the slots carry a reading. [Russian](reading-ru.md) · [English](translation.md) · [Word ledger](evidence/reading.tsv)
 
 ## Witness and transcription
 
-Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 5, ff. 692-694, PDF pp. 132-134 (Toruń blue 3077). [Scan](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=132). The first form records receipt on 3 December 1920 and gives Berlin service no. 36, w 217, 2/12, Chicherin, Moscow; the formal line gives *funkspruch nr 627*. Boxed SALAMBO and the spoken *piat nul deviat deviat deviat* precede the first group; the close reads `50999 kopp ar`. The 988 written positions (199 groups, 27 masks; ten four-letter groups, one six- and one seven-letter group) were transcribed from the scan on 12 Dec 2026. The transcription is the frozen stream of the 12 Dec 2026 ink pass (`ciphertext.txt`, groups in `evidence/groups.tsv`); it was not changed for this reading. The indicator's last three digits give the cell count (999), as for every read SALAMBO wire whose layout is known; the first two digits name the key family.
+Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 5, ff. 692-694, PDF pp. 132-134 (Toruń blue 3077). [Scan](https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=132). The first form records receipt on 3 December 1920 and gives Berlin service no. 36, w 217, 2/12, Chicherin, Moscow; the formal line gives *funkspruch nr 627*. Boxed SALAMBO and the spoken *piat nul deviat deviat deviat* precede the first group; the close reads `50999 kopp ar`. The 988 written positions (199 groups, 27 masks; ten four-letter groups, one six- and one seven-letter group) were transcribed from the scan on 12 Dec 2026. The transcription is the frozen stream of the 12 Dec 2026 ink pass (`ciphertext.txt`, groups in `evidence/groups.tsv`); on 20 Dec 2026 doubtful letters were settled on the scan by a rule fixed before re-reading (two readers, one blind to every reading; a letter changes only where both read the same different letter), which changed 47 groups (`evidence/ink-settling.tsv`). The 12 Dec stream is kept by hash in `key.json` (`previous_ciphertext_sha256`). The indicator's last three digits give the cell count (999), as for every read SALAMBO wire whose layout is known; the first two digits name the key family.
 
 ## Key and replay
 
@@ -17,6 +17,7 @@ A first reader segmented the projection into the word ledger `evidence/reading.t
 
 ## Remaining gaps
 
+- Letters the restored words still change after the 20 Dec ink settling: 96. 37 read on the scan as transcribed (errors in the Polish reception or copy) - blocker: needs-physical-access (a second reception or the Soviet file copy); 35 ambiguous or unreadable to the two readers - blocker: illegible on this scan; 14 where both readers agree on a letter the reading does not use (in hand A chiefly the clerk's q, which both readers saw as g) - blocker: illegible (letter form of this clerk); 10 in fitted losses with no letter on the sheet - blocker: needs-physical-access. Cell list: `evidence/ink-settling.tsv` and the work folder output/salambo_break2_2026-12-20/blockers_kopp1920no627.tsv.
 - Placement of the fitted losses - blocker: needs-physical-access. The edits are fitted, not seen; a second reception of the wire would fix them.
 - Restored and unresolved words - blocker: illegible. Most holes are Morse reception errors in the Polish copy; the key cannot repair them.
 - Proper names left unread - blocker: needs-physical-access (a Soviet file copy or printed edition of this wire).
@@ -28,7 +29,7 @@ A first reader segmented the projection into the word ledger `evidence/reading.t
 - [x] known-keys: all held SALAMBO orders of the same width compared; none applies (the order is new).
 - [x] print: Dokumenty vneshnei politiki SSSR vol. III searched for the serial, date and names; no printed text found.
 - [x] key-rebuild: `replay.py` reproduces every cell.
-- [ ] retry: no new image check of doubtful letters was made for this reading.
+- [x] retry: doubtful letters re-read on the scan by two readers under a rule fixed in advance (20 Dec 2026); remaining doubts are listed by cause in the remaining gaps.
 
 ## Credit
 
