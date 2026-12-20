@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "target": "figaro1880jul05",
+  "title": "L. R. G. cipher notice in Le Figaro, 1880-07-05 (catalogue 5566)",
+  "documents": [
+    {
+      "id": "5566",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1880-07-05, classified notices, L. R. G.; Müller crop 18800705-LRG.jpg",
+      "year": 1880,
+      "date": "1880-07-05",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Lundi 5.7.1880 - 18800705-LRG.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 29,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800705-LRG.jpg), archived in crops/notice_5566.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "1879–1880 Le Figaro L. R. G. partial digit substitution (0=l, 1=t, 2=i, 3=s, 4=a, 5=n, 6=e, 7=r, 8=o, 9=u; remaining consonants left in plaintext).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 12,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Lundi 5.7.1880 - 18800705-LRG.md); pointer by Craig Vander Galien in issue #2435.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: blind transcription from Müller's Gallica crop, mechanical replay with verified L. R. G. key, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 29 printed characters from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Applied the verified 1879–1880 L. R. G. digit-substitution table and verified full mechanical replay.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis",
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Key independently verified across the 1879–1880 L. R. G. series; matches prior attribution to Daniel Navarro Leiva.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Lundi 5.7.1880 - 18800705-LRG.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent blind transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5566",
+        "language": "fr",
+        "state": "read",
+        "summary": "Go collect [the] letter at poste restante.",
+        "read_share": 1.0,
+        "cipher_words": 5,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 29 of 29 printed cipher signs mechanically reproduced via replay.py.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
