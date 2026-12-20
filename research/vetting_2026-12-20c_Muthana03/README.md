@@ -6,7 +6,7 @@ prints `result: pass`. Each lead has its own note in `notes/<id>.md`. No person 
 
 | Lead | Verdict | In short |
 |---|---|---|
-| 7054 | open | Santinelli to Queen Christina, Vienna 1659 (Riksarkivet K 413). Both pages seen at about 5,000 px: number cipher inside clear Italian, no gloss. Not found on DECODE, Cryptiana, Lasry's list, in Bildt or in web searches. |
+| 7054 | duplicate | Santinelli to Queen Christina, Vienna 1659 (Riksarkivet K 413): the same letter as `targets/santinelli1659` (in progress). First written as open; corrected the same day. Bildt (1899) names it and says he had no key; no known Christina key fits. |
 | 7274 | open | Van der Tocht to Fagel, Wittstock 1676 (NA 3.01.18 inv. 270, scans 0048-0049). About 97 groups in about twelve runs, not glossed. The `targets/tocht1676` key gives fragments only and is recorded as held. |
 | 1564 | open | Gosellini to Ferrante Gonzaga, 8 May 1555 (Estense). The image host answers again; 12v-13r seen at 3,051 px. Four bare digit runs (about 115 digits). Goselini's printed Lettere cover only 1573-83. |
 | 7049 | partly_read | Bourdeaux, Berlin 1806-07 (NA 2.01.08 inv. 260). Four more despatches (nos. 65 and 81 of 1806, 65 and 97 of 1807) each have a period clear copy filed next to them, in addition to nos. 57 and 94 in `targets/bourdeaux1806`. The despatches not opened are still unchecked. |
