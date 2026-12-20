@@ -2,8 +2,8 @@
 
 Outcome: read in part. 103 of the 106 despatches have their plaintext in the clear series (read from existing
 decipherment); the key was rebuilt from eleven aligned pairs and applied to the three despatches that have none
-(key recovered based on adjacent plaintext): 25 Mar 95.5%, 14 Dec 89.4%, 10 May 84.8% of cipher groups read as
-sense, measured by `read.py`.
+(key recovered based on adjacent plaintext): 25 Mar 96.9%, 14 Dec 90.3%, 10 May 86.8% of cipher groups read as
+sense, measured by `read.py` (19 Dec 2026; 95.5%, 89.4%, 84.8% on 28 Oct).
 
 AGAD Warszawa, Zbiór Popielów (fonds 12), sygn. 17: "Deboli. 1789 (cyfry)", 106 cipher despatches of Antoni
 Augustyn Deboli, Polish envoy at St Petersburg, to King Stanisław August, 2 January - 29 December 1789, k. 2-312
@@ -62,13 +62,13 @@ the French close in clear.
 
 | no. | date | k. | groups | read as sense |
 |---|---|---|---|---|
-| 024 | 25 Mar 1789 | 77 | 288 | 275 (95.5%); cipher addition "Ajouté au Duplicata seul, le 25. Mars" |
-| 042 | 10 May 1789 | 138-142v | 4,393 | 3,727 (84.8%) |
-| 104 | 14 Dec 1789 | 296-298v | 1,222 | 1,092 (89.4%); 39 clear Polish passages inside the cipher |
+| 024 | 25 Mar 1789 | 77 | 288 | 279 (96.9%); cipher addition "Ajouté au Duplicata seul, le 25. Mars" |
+| 042 | 10 May 1789 | 138-142v | 4,393 | 3,814 (86.8%) |
+| 104 | 14 Dec 1789 | 296-298v | 1,222 | 1,104 (90.3%); 39 clear Polish passages inside the cipher |
 
-All three: 5,094 of 5,903 groups (86.3%). Counted by `read.py` from `reading/*.tsv`: a group counts when its key
-value (or a context reading, `reading/*.fix.tsv`) makes sense in place; groups whose key value does not fit were
-marked unread by hand on 27-28 Oct 2026.
+All three: 5,197 of 5,903 groups (88.0%; 5,094, 86.3%, on 28 Oct). Counted by `read.py` from `reading/*.tsv`: a group
+counts when its key value (or a context reading, `reading/*.fix.tsv`) makes sense in place; groups whose key value does
+not fit were marked unread by hand on 27-28 Oct 2026, and re-read on 19 Dec 2026 (below).
 
 - 25 March, Postscriptum to the duplicate: Deboli will ask in every letter what Hetman Branicki is doing; Prince
   Nassau-Siegen writes that Branicki is one of the most devoted to Russia; Nassau had no time for the King's answer;
@@ -94,6 +94,34 @@ marked unread by hand on 27-28 Oct 2026.
   95.6% of its groups, and 91.4% of the decoded letters fall in the order of the real clear text.
 - Language model: `lang` pl-1790 (pl-gutenberg respelled to 1780s conventions plus the clear despatches), added for
   this target; `lm.norm` fixed to keep Polish ł as l.
+
+## Second reading, 19 Dec 2026
+
+- `emend.py` lists candidates for each unread group: its key row (main value and the aligner's other strings), and the
+  groups one misreading away that have a key row (0/8, 3/5, 1/7, 6/0/8, 9/4 as the transcription headers flag them;
+  the letter under the group dropped or changed; 11/4; a digit added, dropped or swapped), ranked with pl-1790 in a
+  window. Control on c106 with key_loo106.tsv and an LM rebuilt without the 18 Dec clear text: of 75 groups misread on
+  purpose by one confusable digit, the best candidate is right for 39 (52%), right among the top three for 57 (76%).
+  Too weak to read by itself (failed); used only as a candidate list for reading by hand.
+- Hand reading with those lists: 103 groups gained (c042 +87, c104 +12, c024 +4). 55 are key values restored once a
+  neighbour was read (ie-de-n "jeden"; "do Smiły"; "przed wyniesieniem na trony"; "nie mam tu y słówka"). 48 are context
+  readings in `fix.tsv`, each with its note: a misread digit (1388b for 1588b wie, twice: "zawierających",
+  "monarchowie"; 860 for 880 nay, "nie ma naymnieyszego"; 1668 for 1608 "względem nas"; 651 for 551 "krol pruski";
+  1863 for 1864 "de 30 aprilis"), a key alternative (1354c sie, 1117 przy, 1448 u "wielu") or the alphabetical
+  bracket (973b obe, "obeszliśmy się z sobą"). The digit emendations were not checked on the scans: the image host is
+  refused by this session's network.
+- Blind control of the hand reading (`control_hand_c106.tsv`): the 20 groups of c106 with no value in key_loo106.tsv,
+  read from context before its clear text was opened: 9 guessed, all 9 the right word (two with a syllable boundary
+  off), 11 left unread. Small n, and easier than the unread groups of c042.
+- `align12.py`: the 15 May pair, left out before, cut in two where the decoded cipher leaves and rejoins the clear text
+  (token 860 of 1,441; clear letters 0-2,471 and 7,625-9,354; the middle of the clear letter has no cipher), aligned as
+  two pairs with the other eleven: `key_12.tsv`, 1,747 groups valued (1,707 in key_pass.tsv). On the held-out 18 Dec
+  letter it does no better than the ten pairs without it (0.744 against 0.745 exact, 0.970 against 0.968 valued). It
+  gave four context readings in c042 (1734bo zdr: "a zdradliwym sposobem", "ani zdradzi"; 2039a bro, "z Dombrowy").
+  `key_pass.tsv` stays the reading key.
+- Statistical test (`docs/_validate.py`, pl-1790 order 4) rerun on the new `validation.tsv`: 5,159 read tokens, reading
+  -2.136 per letter, random keys -3.035 (z 13.9), key annealed onto shuffled ciphertext at best -2.278, annealer on the real
+  text -2.253: pass (the 27 Oct run on 5,056 tokens was underdetermined).
 
 ## Prior work
 
@@ -164,12 +192,14 @@ before, 0.159 after (a word with a bracketed letter counts as a hole). `read_sha
 
 ## Remaining gaps
 
-- 10 May 1789 (no. 042): 666 of 4,393 groups unread - blocker: open-codes; groups with no value in the eleven pairs or
-  whose aligned value does not fit in place, in a hand where 0/8 are hard to tell apart (154 groups transcribed with ?);
-  more pairs near May and a second look at the doubtful digits would narrow them.
-- 14 Dec 1789 (no. 104): 130 of 1,222 groups unread - blocker: open-codes; same cause, a different hand (1185/1105).
-- 25 Mar 1789 (no. 024): 13 of 288 groups unread - blocker: open-codes; 1407, 518, 437, 108, 2140b and fragments that
-  do not read, each once.
+- 10 May 1789 (no. 042): 579 of 4,393 groups unread - blocker: open-codes; runs of groups that do not construe, in a hand
+  where 0/8 and 3/5 are hard to tell apart (154 groups transcribed with ?), several with no value in the twelve pairs.
+  Re-reading the doubtful digits on the scans and transcribing more pairs near May (pairs.tsv lists 100) would narrow
+  them; both need the AGAD image host, which this session's network refuses (19 Dec 2026), so they are not spent.
+- 14 Dec 1789 (no. 104): 118 of 1,222 groups unread - blocker: open-codes; same cause, a different hand (1185/1105);
+  "{1185}{1648}" three times is a name not in any pair.
+- 25 Mar 1789 (no. 024): 9 of 288 groups unread - blocker: open-codes; 1407, 672b, 1430, 2140b, 1383, 538, 67, 108, 2089,
+  each once.
 
 ## Escalation
 
@@ -184,4 +214,6 @@ before, 0.159 after (a word with a bracketed letter counts as a hole). `read_sha
 - [x] key-rebuild: eleven pairs, 630 anchored groups; alphabetical brackets used for context readings (1175
   Postscriptum, 2161 często, 1287 respons, 2094 czy, 1369 śl, 1711 zal-, 2009 bie).
 - [x] retry: every group of the three letters re-read with the eleven-pair key and the 1791 table on 27-28 Oct; LM
-  gap-filling tried and failed its control.
+  gap-filling tried and failed its control. 19 Dec: re-read again with misreading candidates (`emend.py`, failed its
+  control as a reader, used as a list) and the 15 May pair added to the key (`align12.py`); 103 groups gained.
+- [ ] not spent: the scans (digit re-check, more May pairs) - the image host is refused by this session's network.
