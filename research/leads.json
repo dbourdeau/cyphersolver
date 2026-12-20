@@ -79177,6 +79177,510 @@
    "ark": "",
    "scored": "sweep",
    "repository": "bncf"
+  },
+  {
+   "id": 11367,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1484,
+   "date": "Rome, Feb 1484 (day not read with confidence)",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, Feb 1484): postscript with two short sign groups and a gloss",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 22r (Manus record 612762; BNCF inv. 3421892)",
+   "folio_note": "c. 22r: clear letter of about 22 lines, then a postscript whose last lines hold short sign groups with a gloss",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831611"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 43), c. 22r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 22r: two runs of about 15-25 signs in the postscript",
+     "cipher": "In the postscript (about 5 lines) two short runs of digits and signs ('4 3 0 0 0', a group of Greek-like signs and digits) sit among clear words, and a small-hand gloss above one reads 'decifratamo'. Mostly numerals; short."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Only the gloss word 'decifratamo' and a few words above the groups; the runs themselves are not read."
+   },
+   "closed": "Only the gloss word 'decifratamo' and a few words above the groups; the runs themselves are not read."
+  },
+  {
+   "id": 11368,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1484,
+   "date": "Rome, 5 Mar 1484 ('Rome die 5 Martii 1484')",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 5 Mar 1484): three cipher lines with interlinear glosses",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 23r (Manus record 612762; BNCF inv. 3421893)",
+   "folio_note": "c. 23r: clear letter of about 25 lines; 3 lines of cipher near the foot with glosses above the lines",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831613"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 45), c. 23r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 23r: 3 cipher lines, about 130 signs, glosses over most of them",
+     "cipher": "Three lines (about 130 signs: digits, crosses, division signs, Greek-like letters) with Latin and Italian glosses written above and between the lines in a smaller hand ('semper dubitavi neque ...', 'quod ...', 'dubitationes me')."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Glosses cover phrases of all three lines (Latin and Italian words in a second hand), so most of the passage is rendered in part; no full plain text."
+   },
+   "closed": "Glosses cover phrases of all three lines (Latin and Italian words in a second hand), so most of the passage is rendered in part; no full plain text."
+  },
+  {
+   "id": 11369,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1484,
+   "date": "Rome, 5 Mar 1484 (same day as c. 23r)",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 5 Mar 1484): five-line cipher block with interlinear glosses",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 24r (Manus record 612762; BNCF inv. 3421894)",
+   "folio_note": "c. 24r: clear letter of about 25 lines with a cipher block of about 5 lines mid-page, interlinear glosses",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831615"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 47), c. 24r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 24r: one block of about 5 lines, about 250 signs, with glosses over most lines",
+     "cipher": "A block of about 5 lines (about 250 signs) in the same sign family as c. 23r, with glosses in a small hand above and between lines ('amici', 'Zorzo', 'quanto', 'dubitazione', 'summissione ... di pagelli' read in part)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Glosses cover many lines in part; no continuous plain text."
+   },
+   "closed": "Glosses cover many lines in part; no continuous plain text."
+  },
+  {
+   "id": 11370,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1485,
+   "date": "Rome, 28 Apr 1485 ('Rome die xxviii aprilis 1485')",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 28 Apr 1485): five-line cipher block with Latin glosses",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 26r (Manus record 612762; BNCF inv. 3421896)",
+   "folio_note": "c. 26r: clear letter of about 30 lines; a 5-line cipher block two-thirds down, glosses above and beside",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831619"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 51), c. 26r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 26r: one block of 5 lines, about 200 signs, glossed",
+     "cipher": "Five lines (about 200 signs) of digits, crosses, division signs and Greek-like letters; glosses in Latin ('dispositum de papa pacem bonam', 'nec possit ...', 'eximinibus ...') above and in the margin; clear lines follow about money and Roman news."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Glosses give Latin phrases for the lines (peace with the Pope and others, in part); no continuous plain text."
+   },
+   "closed": "Glosses give Latin phrases for the lines (peace with the Pope and others, in part); no continuous plain text."
+  },
+  {
+   "id": 11371,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1485,
+   "date": "Rome, 23 Aug 1485 ('xxiii Aug 1485')",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 23 Aug 1485): letter opening in cipher with a gloss over every line",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 29r (Manus record 612762; BNCF inv. 3421899)",
+   "folio_note": "c. 29r: after 'Salutem sis' the cipher begins and runs for 5 lines at the head of the letter, glosses above every line",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831625"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 57), c. 29r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 29r: about 5 cipher lines (about 250 signs), each with a gloss",
+     "cipher": "The letter opens with about 5 lines (about 250 signs) of cipher with an interlinear gloss over each line in a small hand (words such as 'Albanese', 'di quel si parlato', 'offerta tutto vostro' read in part), followed by clear text."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Each line carries a short gloss; the cipher is not read beyond those words."
+   },
+   "closed": "Each line carries a short gloss; the cipher is not read beyond those words."
+  },
+  {
+   "id": 11372,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1486,
+   "date": "Rome, 10 Nov 1486 ('Rome die x. novembris 1486')",
+   "title": "'Aloisius' to Niccolo Michelozzi (Rome, 10 Nov 1486): three cipher lines with interlinear glosses",
+   "correspondents": "'Aloisius' (signs 'Tuus Aloisius'; surname not read with confidence) -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.83, c. 33r (Manus record 612762; BNCF inv. 3421903)",
+   "folio_note": "c. 33r: clear letter of about 22 lines; 3 cipher lines in the middle with glosses ('col papa lo demidi', 'mi amico mi dice la intelligentia')",
+   "cls": "C",
+   "status": "Manus (record 612762) gives no description for 29.83; no cipher mentioned anywhere I could see. Found by visual paging 19 Dec 2026.",
+   "why": "Ciphered passage with a second hand's interlinear glosses in a Rome letter to Michelozzi of the 1480s; the glossed words are cribs, and cc. 22r-33r (six leaves, 1484-86, one writer) share one sign system, so they can be solved together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the sign runs of cc. 22r, 23r, 24r, 26r, 29r, 33r together with the glosses; build the key from the glossed words; the clear context (Roman and Neapolitan news, the Pope, Lorenzo) gives further cribs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831633"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831568"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612762"
+    }
+   ],
+   "ark": "",
+   "scored": "sweep",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.83 (Teca idr BNCF0003831568, seq. 65), c. 33r viewed 19 Dec 2026 at 520 px and in enlarged crops; all 172 images of the volume paged",
+     "extent": "c. 33r: 3 cipher lines, about 150 signs, glossed",
+     "cipher": "Three lines (about 150 signs) of the same sign family with glosses above and between the lines; clear text before and after."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Aloisius' 'Michelozzi' Rome 1484 (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. The Warwick Lettere database cites Ginori Conti 29 letters to Michelozzi but not these.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. The glosses on the leaf give a few words; the six leaves of this volume use one sign family (digits, crosses, division and Greek-like signs). Not tested.",
+    "duplicates": "known.py 'Ginori Conti 29.83' and grep of leads.json and catalogue.json: no entry for this volume. The other 80 or so letters of the volume (1471-1520) are clear.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.83'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py Aloisius Michelozzi Rome 1484 1485",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch Aloisius Michelozzi Rome 1484 1485 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "partly_read",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "closed": "Glosses give a few phrases ('col papa', 'amico ... intelligentia'); no continuous plain text."
+   },
+   "closed": "Glosses give a few phrases ('col papa', 'amico ... intelligentia'); no continuous plain text."
   }
  ]
 }

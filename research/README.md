@@ -1813,4 +1813,4 @@ Add a rule or an `OVERRIDE` entry in `_index.py` for these.
 | [`sweep_2026-12-18_decode_residue/`](sweep_2026-12-18_decode_residue/) | 36 | DECODE residue sweep (18 Dec 2026): the DECODE ciphertexts no ledger names |
 | [`sweep_2026-12-18_internetculturale/`](sweep_2026-12-18_internetculturale/) | 9 | Internet Culturale sweep, continued (18 Dec 2026): blocked again; Manus route gives 9 rows from BNCF Ginori Conti |
 | [`sweep_2026-12-19_decode_new/`](sweep_2026-12-19_decode_new/) | 0 | DECODE records added since the 30 Oct 2026 harvest (19 Dec 2026): none |
-| [`sweep_2026-12-19_ginori_conti_paging/`](sweep_2026-12-19_ginori_conti_paging/) | 19 | Ginori Conti 29 visual paging (BNCF), 19 Dec 2026 |
+| [`sweep_2026-12-19_ginori_conti_paging/`](sweep_2026-12-19_ginori_conti_paging/) | 25 | Ginori Conti 29 visual paging (BNCF), 19 Dec 2026 |

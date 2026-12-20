@@ -24,3 +24,9 @@ Page-by-page look for cipher passages not yet in the leads or the catalogue, in 
 - 12 `partly_read` leads (interlinear glosses; Lorenzo's letters to Michelozzi probably in *Lettere* XVI, not checked) stay leads.
   11366 (29.68 c. 90r, Salzburg 1490 subscription) is unvetted: may be mirror writing, not shown to be cipher.
 - Still unpaged: order.json idx 61-96 (29.75.a on, about 2,340 images) and 29.107.
+
+## Pass 3 (19 Dec 2026): collection closed
+- Paged order.json idx 61-96 and 29.107/107bis (about 2,063 images). One new cipher volume: 29.83 ('Aloisius' to
+  Michelozzi, Rome 1484-86), six leaves (cc. 22r, 23r, 24r, 26r, 29r, 33r) with interlinear glosses: merged as `partly_read`
+  leads 11367-11372, not promoted. One sign family; the glosses give cribs for a joint solve.
+- All 111 units are now paged (idx 97-110 were the deferred known-cipher units, done in pass 2). Nothing left to sweep here.

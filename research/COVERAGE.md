@@ -1,4 +1,4 @@
-- BNCF Ginori Conti 29 visual paging (`research/sweep_2026-12-19_ginori_conti_paging`): 75 of 111 units paged (about 4,200 of 6,330 images); 5 promoted (11348-11350, 11352, 11355). Unpaged: order.json idx 61-96 (29.75.a on) and 29.107; resume there.
+- BNCF Ginori Conti 29 visual paging (`research/sweep_2026-12-19_ginori_conti_paging`): all 111 units paged (about 6,250 images), closed; 5 promoted (11348-11350, 11352, 11355); glossed leaves left as partly_read leads (11351, 11353-11365, 11367-11372).
 # Sweep coverage: what has not been swept
 
 As of 6 Nov 2026 (sweeps A, B and D of 4 Nov added at the end; Riksarkivet Turcica/Polonica and Calames rows updated 5 Nov; BNP and KB swept 5 Nov; Czech lands and the Italian state archives retry added 6 Nov). This is an index: each sweep's own README or `coverage.md` holds the detail, and the folder named on
