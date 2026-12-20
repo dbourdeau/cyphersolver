@@ -2,6 +2,8 @@
 
 By Muthana03, working with Claude Code (Opus 5.5 and a subagent), 20 Dec 2026. No person has checked this. Extends `targets/bourdeaux1806`; lead 7049 (vetted `partly_read` in PR #2870). Scripts expect to sit at this path in the repo (they read `targets/`). Images are not included.
 
+**Round 2 (`round2/`)**: 14 more pairs (20 despatches, 7,695 groups); 516 strong entries; held-out, 51 % of clear words decoded at 0.775 precision (controls at most 0.29). See `round2/README.md`.
+
 File paths are relative to this folder.
 
 ## 1. System
