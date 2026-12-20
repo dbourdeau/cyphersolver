@@ -501,7 +501,7 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 - [x] clear-pages: 20 Dec 2026 (later) - R9651's clear opening of the postscript ("el qual me escrive", "en especial") aligned with R9655's cipher: `tac` = escrive
 - [x] print: 20 Dec 2026 (later) - CSP Spain 2 no. 500 (R9651) checked against R9655: another nuncio, formerly in Spain under Pope Leo
 - [x] retry: 20 Dec 2026 (later) - DECODE filesrv re-tried for the triaged records (R9599, R9611, R9622, R9655): forbidden placeholder; images at hand listed under Remaining gaps
-- [x] retry: 20 Dec 2026 (Part B) - the six records with images at hand (R9643, R9636, R9639, R9638, R9633, R9651's 8 Nov letter) transcribed sign by sign, decoded and read; DECODE filesrv retried once for the other records' images: placeholder
+- [x] retry: 20 Dec 2026 (Part B) - the six records with images at hand (R9643, R9636, R9639, R9638, R9633, R9651's 8 Nov letter) transcribed sign by sign, decoded and read; DECODE not retried in this pass (the placeholder of earlier the same day)
 - [x] siblings: 20 Dec 2026 (Part B) - R9643 = duplicate of R9640; R9637 = copy of R9636's postscript of 3 Oct (70v.09-23); CSP 489 (A.26 f. 116) is R9639's cipher duplicate, not imaged
 - [x] print: 20 Dec 2026 (Part B) - CSP Spain 2 nos. 482, 487, 488, 491 and 500 (british-history.ac.uk) read against R9636, R9638, R9639, R9643 and R9651 as a check of sense only; R9633 is not calendared
 
