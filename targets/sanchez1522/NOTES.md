@@ -447,6 +447,8 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 - **R9651's copy checks R9655, it does not promote its words.** Where R9651 writes a word in clear (*Sessa*, *en especial*) or with other signs, the R9655 word keeps the class its own signs give (probable for a look-alike); the clear copy was used only to settle doubts and to enter `tac`. Conservative choice; a person may decide otherwise.
 - **`tac` = *escrive* entered in `key_codes.tsv`** (tag dec2026): the clear words of the other copy of the same sentence, the alphabetical slot, and two further sentences it builds (R9653, R9655 l. 7). Not covered by the R9632 held-out test.
 - **Open groups in R9655 stay holes**: `tab` España?, `yob` Bolonia?, `zub` Adorno?, `lud` presente? (slot against), `nag` (no proposal). Sense and slot only (grade I).
+- **R9613's text entry covers R9614** (`outcome.texts[].doc` = R9613 + R9614), so the profile's documents and texts agree with the decision above; R9614's own transcription and reading stay in `dudout/` and are not shown as a separate text on the page.
+- **The look-alike gaps and the 38 unworked records keep the blocker `not-attempted`**, as decided above; so `_check_writeup.py sanchez1522` still reports "read in part is justified" as missing (it did before this session's work). Clearing it needs the 38 records worked or a person's sign check, not a relabelled blocker.
 - **New sign labels for R9655** (`e9` c, `E` e, `xm` m, `3f` a; all in Tomokiyo's table and `alpha.py` or `R9653_cipher.txt`) are declared look-alikes, so words written with them count probable. `dec2026/decode_signs.py` is `decode_lot3.py`'s table plus these four.
 
 ## Remaining gaps
@@ -813,10 +815,10 @@ existing Madrid request ar-088. No claim to have seen that leaf.
 - `z` as n (R9655 303r.16, *sostener*) - read: n (Tomokiyo's second n, small z); checked: image, decode; R9651's copy is written differently there and does not settle it; marked †
 - `Lo` as s (R9655 303r.01 *Sessa*, 303r.12 *deseo*, 303r.16 *sostener*) - read: s; checked: image, decode, transcription; *Sessa* is in clear in R9651; marked †
 - `b ai Q` (R9655 303r.10, *enbio*) - read: enbi[o], supplied; checked: image, decode, transcription; R9655 writes the s-sign where R9651 has # (o); restored, a hole
-- `g g? n` + `t4` (R9655 303r.08-09) - not settled; checked: image, decode, transcription; R9651 `9 g n` + `4`; kept as a hole
-- `U #? g Yo` (R9655 303r.10) - not settled; checked: image, decode, transcription; R9651 has Q for #; kept as a hole
-- `9 3?` (R9655 303r.12) - not settled; checked: image, decode, transcription; the same two signs in R9651; kept as a hole
-- `=Con?` and the struck run (R9655 303r.08) - read: a clear word in the margin, then `vog rug m? e9 ai # &` struck through by the writer (R9651 has the run unstruck, *en la ...cion*); not counted
+- `g g? n` + `t4` (R9655 303r.08-09) - read: unread, kept as a hole (perhaps *yra*, "will go"); checked: image, decode, transcription; R9651 `9 g n` + `4`; kept as a hole
+- `U #? g Yo` (R9655 303r.10) - read: unread, kept as a hole; checked: image, decode, transcription; R9651 has Q for #; kept as a hole
+- `9 3?` (R9655 303r.12) - read: unread, kept as a hole (perhaps *le*); checked: image, decode, transcription; the same two signs in R9651; kept as a hole
+- `=Con?` and the struck run (R9655 303r.08) - read: a clear word in the margin, then `vog rug m? e9 ai # &` struck through by the writer; checked: image, decode, transcription; R9651 has the run unstruck (*en la ...cion*); not counted
 - çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
 - qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
 - nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.
