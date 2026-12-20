@@ -14,10 +14,10 @@ Matches Reinhard (aureleindicia) Lectures confirmées line 58; independently tra
 - none: all 30 printed characters in `crops/notice_5573.jpg` are sharp and reproduce the reading mechanically with zero emendations.
 
 ## Escalation
-1. **Unverified key entries**: None — all signs conform to the established 1879–1880 L. C. 15 table and its attested extensions.
-2. **Unresolved spans**: None — 100% of printed signs are decoded.
-3. **Unmarked emendations**: Zero (`docs/_replay.py figaro1880oct03 --check` reports `unmarked 0 (0.0%)`).
-4. **Statistical control**: 5,000-trial French trigram permutation control against `lang/lexicons/fr.json.gz`.
-5. **Visual verification**: Directly checked against Didier Müller's Gallica facsimile crop archived in `crops/notice_5573.jpg`.
-6. **Prior art attribution**: Properly credited to Reinhard (`aureleindicia`), Didier Müller (`didier-muller`), and `agp1p7` (`first_break: false`).
-7. **Suggested follow-up**: Cross-check remaining 1880–1881 L. C. 15 notices in *Le Figaro* for additional occurrences of `r = h` and `5 = m/v`.
+- [x] siblings: cross-checked the 1879–1880 *Le Figaro* `L. C. 15` series (`targets/figaro1879lc15`, `5569`, `5570`, `5571`, `5572`, `5578`)
+- [x] clear-pages: checked the surrounding Gallica newspaper page; no plaintext key or solution accompanies the classified notice
+- [x] known-keys: applied the established 1879–1880 `L. C. 15` mixed-alphanumeric table (`targets/figaro1879lc15`) and verified 100% reproduction (`30/30` signs)
+- [x] print: compared against Reinhard (`aureleindicia`) *Lectures confirmées* line 58 and Didier Müller's Gallica crop (`crops/notice_5573.jpg`)
+- [n/a] key-rebuild: all 16 distinct signs conform to the established `L. C. 15` table with zero unassigned codes
+- [x] retry: verified `docs/_replay.py figaro1880oct03 --check` (`unmarked 0 (0.0%)`) and 5,000-trial French trigram permutation control (`0/5,000` exceedances)
+- [n/a] physical: the printed Gallica facsimile crop (`crops/notice_5573.jpg`) is completely legible throughout
