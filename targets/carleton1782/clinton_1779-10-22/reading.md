@@ -4,6 +4,11 @@ Decryption on the frozen key `test/frozen/key2_armylist.tsv`, word by word in `d
 letter the sense wants where the key gives another, or gives no letter (the decode follows in the note); `?` after a word: it
 rests on a doubtful sign (note); words in the clear in the cipher in *italics*. Spelling as the cipher gives it.
 
+**20 Dec 2026.** From (p. 121), frontiers and fleet (p. 122) are now read on the post-test key
+`key3_posttest_2026-12-20.tsv` (decryption `decryption_key3.tsv`): the frozen key plus 6-9 f and 6-12 l, the two-place-early
+count of line 6. 6-9 occurs three times in the letter and wants f each time. Before this they were marked {F}rom,
+{f}rontiers, {f}{l}eet. The other eleven marks stand. Count: 222 of 233 words sure (95.3%), 11 holes.
+
 ## p. 120 (opening)
 
 I was favored with your Letters of the *19th July* by the Matross of the Artillery. There are now no hopes of
@@ -22,14 +27,14 @@ where it has "disappointed as my". *th{e}* (by the negociation) decodes *tee*; *
 would have amounted to rather more tha{n} your demand?. They sailed under con{v}oy of the Renown, but unfortunately met with
 a violent storm which dispersed the fleet? and damaged the ships. The Renown has since returned here with seven companies
 and some convalescents of the forty fourth, and some part of the Regiment of Loosberg; but the whole of the Regiment of
-{K}nyphausen and the remainder of the British are missing?. {F}rom the present situation of affairs Georgia will be
+{K}nyphausen and the remainder of the British are missing?. From the present situation of affairs Georgia will be
 e{x}posed to great danger unless South Carolina is reduced; {h}aving therefore
 
 Notes: the cipher has *would have amounted* where the clear copy has "would with the 650 Recruits and Artillery from
 Europe have amounted". These eight words are not in the cipher, since p. 120 ends with *arrived* and p. 121 begins with
 *would*. They are an omission of the cipher, not a hole. Six letters are marked. *tha{n}* decodes *thae* and *con{v}oy*
 decodes *conhoy*: both groups are plain, so these are slips of the encoder. *{K}nyphausen* decodes *anyphausen*: the k
-of that line is two places further on. *{F}rom* decodes *nrom*, as the f of *frontiers* and *fleet* does on p. 122.
+of that line is two places further on. *From* decoded *nrom* on the frozen key, as the f of *frontiers* and *fleet* does on p. 122 (read on the post-test key since 20 Dec 2026, above).
 *e{x}posed* decodes *eyposed*: the group has no line number and its second figure is unclear. *{h}aving* falls in a cell
 the frozen key leaves open. Three words rest on a doubtful sign, read alike by both blind passes: *fleet?* and *missing?*
 (a doubled place, ee and ss) and *demand?*. The groups and the details are in `README.md` and `decryption.tsv`.
@@ -37,16 +42,16 @@ the frozen key leaves open. Three words rest on a doubtful sign, read alike by b
 ## p. 122 (end of the letter and P.S.)
 
 no alternative left, I shall detach a considerable armament for that purpose. I hope your
-Indians will be prevailed upon to threaten the {f}rontiers of Virginia in great force, which will operate in favor of
-the southern move[ments], while a considerable {f}{l}eet may probably be employed to cooperate i{n} the Chesapeak.
+Indians will be prevailed upon to threaten the frontiers of Virginia in great force, which will operate in favor of
+the southern move[ments], while a considerable fleet may probably be employed to cooperate i{n} the Chesapeak.
 
 P.S. I hav{e} received your dispatches by the Defianc{e}.
 
 (Signed) H. Clinton
 
-Notes: *move* is all the cipher has for "movements". The key misses: 6-9 gives n for f (twice) and 6-12 i for l
-(cells not seen in training, taken from the Army List line); 1-1 b for n in *in*; 4-1 l for e in *have*; 2-13 a for e in
-*Defiance*. All six are letters inside words whose other groups read; none changes a word.
+Notes: *move* is all the cipher has for "movements". The frozen key's misses 6-9 n for f (twice) and 6-12 i for l (cells not seen in training, taken from the Army List line)
+are read on the post-test key since 20 Dec 2026; the misses that stand: 1-1 b for n in *in*; 4-1 l for e in *have*; 2-13 a for e in
+*Defiance*. All three are letters inside words whose other groups read; none changes a word.
 
 ## Translation
 
