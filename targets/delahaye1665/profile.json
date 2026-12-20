@@ -1,0 +1,232 @@
+{
+ "schema_version": 1,
+ "target": "delahaye1665",
+ "title": "Denis de La Haye-Vantelet to Louis XIV (copy, 23 December 1665) and to Jean-Baptiste Colbert (duplicata, 25 December 1665), BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r",
+ "documents": [
+  {
+   "id": "letter1",
+   "shelfmark": "BnF MS Mélanges de Colbert 134bis, fols. 693r-705v (Gallica ark:/12148/btv1b100356263, header f269 right, cipher on 23 pages f271L-f282L / fols. 694v-705v)",
+   "date": "23 Dec 1665",
+   "year": 1665,
+   "country": "France",
+   "route": "Constantinople -> Paris (Denis de La Haye -> Louis XIV, copy)",
+   "language": "French",
+   "pages": 23,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "S. Tomokiyo (Cryptiana, louisxiv0.htm) lists Mélanges de Colbert 134bis fol. 693 as undeciphered text and prints only a 5-word opening snippet ('je juge qui'l estoit des...'); no contemporary clear copy or interlinear gloss in fols. 693r-705v."
+   },
+   "length": {
+    "tokens": 5072,
+    "distinct": 193,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF Gallica IIIF v3 scans (f271-f282) via two independent blind readers plus blind tie-breaker",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Blind two-reader agreement 93.05% across the full two-letter target (5,661/6,084 aligned slots, 0 line-count mismatches across 28 pages / 398 lines); 392 disputes adjudicated visually by a third blind tie-breaker; zero digits or marks altered for decode."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "letter2",
+   "shelfmark": "BnF MS Mélanges de Colbert 134bis, fols. 707r-709v (Gallica ark:/12148/btv1b100356263, cipher on 5 pages f283R-f285R / fols. 707r-709r, signed close f286L / fol. 709v)",
+   "date": "25 Dec 1665",
+   "year": 1665,
+   "country": "France",
+   "route": "Constantinople -> Paris (Denis de La Haye -> Jean-Baptiste Colbert, duplicata)",
+   "language": "French",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "S. Tomokiyo (Cryptiana, louisxiv0.htm) lists Mélanges de Colbert 134bis fol. 707 as undeciphered text and prints only an 8-word opening snippet ('le seul cle de plasir que j'ay de ...'); no contemporary clear copy or interlinear gloss in fols. 707r-709v."
+   },
+   "length": {
+    "tokens": 943,
+    "distinct": 123,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BnF Gallica IIIF v3 scans (f283-f285) via two independent blind readers plus blind tie-breaker",
+    "corrections": 0,
+    "image_quality": "fair",
+    "notes": "Transcribed by the same two independent blind readers plus blind tie-breaker; zero digits or marks altered for decode."
+   },
+   "read": "read in part"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Colbert-De la Haye 1665-1667 numerical nomenclator with diacritic marks: single letters 15-37 plus vowel homophone signs (d, b, c, a, eta), plain/trema/macron syllables and words, and nulls 59-61 (plain and macron).",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "2",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 209,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "none",
+  "sibling_key": "S. Tomokiyo, Cryptiana Colbert-De la Haye Cipher (1665-1667), reconstructed from BnF MS Mélanges de Colbert 144, fol. 483 (30 July 1667), extended with 7 primary clerk glosses directly verified on Colbert 144 fols. 483r-484v in sibling PR #2839 (delahaye1666).",
+  "notes": "The published 1667 key chart is nineteen months later than these December 1665 dispatches; unglossed nomenclator/syllable codes remain open as [..] in reading.md."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes the 1667 base key chart (from Colbert 144 fol. 483) and 5-8 word opening snippets of Colbert 134bis fols. 693 and 707 while listing both as undeciphered text",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key",
+   "sibling key"
+  ],
+  "attack": "published key",
+  "human_role": "William L. L. Williams V checked 12 doubtful number groups by eye on a blind sheet; three corrections applied.",
+  "tools": [
+   "BnF Gallica IIIF v3",
+   "replay.py",
+   "control.py"
+  ],
+  "models": [
+   "gemini-3.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Checked live cyphersolver repo (HEAD 10b6e5b), open PRs (sibling PR #2839 delahaye1666), S. Tomokiyo's Cryptiana, and Bardakci (2025, Dix-Septieme Siecle 307); confirmed no full decipherment or contemporary gloss exists.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Two independent blind readers transcribed all 28 cipher-bearing pages / 398 lines across f271L-f282L and f283R-f285R (93.05% exact agreement, 5,661/6,084 aligned slots, 0 line-count mismatches); third blind tie-breaker adjudicated all 392 disputes visually.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "Applied the 119-entry primary key.tsv from sibling PR #2839 (S. Tomokiyo's 1667 chart plus 7 primary clerk glosses from Colbert 144 fols. 483r-484v) with zero context guesses added.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "Applied key.tsv mechanically via replay.py (80.3% word-exact, 92.0% unit-exact, 0.0% unmarked differences across 71 cipher runs; 311 open-code positions) and produced reading.md and translation.md.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "Ran 1,000 random shuffles of 28 single-letter codes scored against French lexicon in control.py (true 86.57% vs null mean 61.47%, z = 5.47, p <= 0.000999).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "read after matching with key from external sources",
+  "method_basis": "Applied S. Tomokiyo's published Colbert-De la Haye 1665-1667 key chart (from Colbert 144 fol. 483) extended with 7 primary clerk glosses from Colbert 144 fols. 483r-484v (PR #2839) to the unglossed December 1665 dispatches in Colbert 134bis.",
+  "contribution": [
+   "transcription"
+  ],
+  "class": "read in part",
+  "key": "partial",
+  "fraction_read": 0.804,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "first_break": false,
+  "verification": [
+   "matched control",
+   "key confirms",
+   "historical consistency"
+  ],
+  "texts": [
+   {
+    "doc": "letter1",
+    "translation": "translation.md",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "transcription": "transcription.txt",
+    "cipher_words": 1712,
+    "holes": 268,
+    "summary": "La Haye (Pera of Constantinople, 23 December 1665, copy to Louis XIV) reports his arrival, his efforts with the Venetian Bailo to block the Genoese Capitulations obtained by Count Durazzo, his tense 15 December audience with the Grand Vizier, and his dragoman Fontaine's sharp diplomatic exchanges with the Caimacan and Vizier over French grievances and threats of recall."
+   },
+   {
+    "doc": "letter2",
+    "translation": "translation.md",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "transcription": "transcription.txt",
+    "cipher_words": 343,
+    "holes": 53,
+    "summary": "La Haye (Pera of Constantinople, 25 December 1665, duplicata to Colbert) encloses his dispatch to the King, warns of possible violent upheaval in the Ottoman Empire, notes surprising Venetian requests for French ships through the kahya and English ambassadorial rumours about French naval weakness, and argues that firmness and fear are necessary to deal with the Vizier."
+   }
+  ],
+  "notes": "Draft package prepared by Gemini (Steps 1-4) pending Claude audit and Will's eye-check on 12 ranked non-gutter spots; unglossed nomenclator/syllable codes and 38 gutter-clipped/blotted tokens remain open as [..] in reading.md.",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used"
+   }
+  ],
+  "key_file": "key.tsv",
+  "gaps": [
+   {
+    "item": "Unglossed nomenclator and syllable codes (311 open-code positions in replay.tsv, including 52, 66¨, 54, 92, 52¯, 88¨, 94¨, 65¨, 97¨, 36¨, 57¨, 51¯, 48¯, 56¨, 38¯, 66, 62, 39¯, 18¨)",
+    "blocker": "open-codes",
+    "detail": "Not attested with a contemporary interlinear clerk gloss in Colbert 144 fols. 483r-484v; omitted from key.tsv per primary-evidence rule and left as [..] in reading.md."
+   },
+   {
+    "item": "38 gutter-clipped or blotted tokens across f271L-f284L",
+    "blocker": "illegible",
+    "detail": "Cut at the inner binding gutter or blotted on the BnF Gallica scans; excluded from Will's 12-spot eye-check list and left as [..] in reading.md pending physical or higher-resolution inspection."
+   }
+  ],
+  "human_check": {
+   "date": "2026-12-20",
+   "by": "williamsv",
+   "passage": "12 doubtful number groups on fols. 694v–697r and 700v–701v",
+   "result": "corrected",
+   "note": "William L. L. Williams V answered by eye, blind (arrow from below so marks above numbers stay visible, example digits from the same pages, A/B shuffled, no words named): f272L.L18 98¨ not 99¨; f271R.L18 98¨ not 98; f271R.L02 74¨ not 74; seven others confirmed as read; two left open."
+  }
+ }
+}

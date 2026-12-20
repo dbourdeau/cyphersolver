@@ -1,0 +1,713 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+run001	58{?}	{58{?}}	#	no-value
+run001	99¨ 77	quibo	qu'i[l]	marked
+run001	53¨	{53¨}	#	no-value
+run001	99	de	#	unread
+run001	3?	{3?}	#	no-value
+run001	43¯ 33 34 18¯	vestre	v[o]stre	marked
+run001	65¨	{65¨}	#	no-value
+run001	30¯	{30¯}	#	no-value
+run001	76¨ 55¨ 29 33	mojens	mo[y]ens	i/y
+run001	15 16 29 93¨ 33 21 25 16 32	aenpescher	[d']enpescher	marked
+run001	4{?}	{4{?}}	#	no-value
+run001	28¯ 33 33¯ 77 17 32	sostaboir	s['e]sta[bl]ir	marked
+run002	76¯	{76¯}	#	no-value
+run002	20 d 27	bal	ba[i]l	marked
+run002	?	{?}	#	no-value
+run002	15	a	#	unread
+run002	93¨	pe	#	unread
+run002	39¯	{39¯}	#	no-value
+run002	73 45¯ 17 34	{73}voit	[a]voit	marked
+run002	16 29 45¯ 30 16	envope	envo[y]e	marked
+run002	96 29 30 77 17 74¨ 29 34¯ 32	conpboimenter	conp[l]i[me]nter	marked
+run002	28¯ 32 35 32	sorxr	sor[ti]r	marked
+run002	39¯	{39¯}	#	no-value
+run003	29 40 95 15 35¯ 99¨	nla Reyneciatiqui	[ne][go]ciati[on]	marked
+run003	99 22 44¯ 33	dedvis	d['a]vis	marked
+run003	99 33 21 19¯ 19¯	descriri	d'escri[re]	marked
+run003	28¨ 17 19¯	fairi	fair[e]	marked
+run003	80¨	{80¨}	#	no-value
+run003	95¨ 32 34¨	por{34¨}	por[te]	marked
+run003	88¨	{88¨}	#	no-value
+run003	60¨ 33¯ 20 61¨ 76¯ 74 29 34	letabli{76¯}bant	l'etabli[sseme]nt	marked
+run004	31 29 16 35¯	qneti	#	unread
+run004	20 20¯ 24 73¨ 29	brogman	[d]rogman	marked
+run004	54	{54}	#	no-value
+run005	31 32 34	qrt	[fo]rt	marked
+run005	98 30 19¯ 29 22 18¯	daprindre	d'apr[e]ndre	marked
+run005	16 19 93 33 16 19 34	eucaseut	eu[ss]e[n]t	marked
+run005	18 20 34 86¨	obtne	obt[enu]	marked
+run005	92	{92}	#	no-value
+run005	88¨	{88¨}	#	no-value
+run005	96 29 34 19¯	contri	contr[e]	marked
+run005	92	{92}	#	no-value
+run005	88¨	{88¨}	#	no-value
+run005	43	{43}	#	no-value
+run006	17¨ 17 33 33 18	duisso	du[ra]ss[o]	marked
+run006	19¨	est	es[toit]	marked
+run007	43¯ 86¨ 95	veneci	ven[u]	marked
+run007	95	ci	[a]	marked
+run007	8{?}	{8{?}}	#	no-value
+run008	76¯	{76¯}	#	no-value
+run008	18¯ 36¯ 19 32 29 16 20 17 34	retournebit	retourneb[r]it	marked
+run008	25 29 33	hns	[sa]ns	marked
+run008	19 20 34 83¨ 32	ubtnir	[o]bt[e]nir	marked
+run009	28 61¨ 73¨ 29	mliman	[so]liman	marked
+run009	15 45¯ 17 33	avois	avoi[t]	marked
+run010	74	ba	[me]	marked
+run010	17¯ 30 16 27 59¨ 93 34	rapellacat	rapella[ss]t	marked
+run010	3?	{3?}	#	no-value
+run010	76¯	{76¯}	#	no-value
+run010	92	{92}	#	no-value
+run010	35¨	{35¨}	#	no-value
+run010	89¨ 33	oiss	o[n]s	marked
+run010	28¨ 17 21 34¯	faicte	faicte[s]	marked
+run010	43	{43}	#	no-value
+run010	45¯ 34 19¯	votri	votr[e]	marked
+run010	65¨	{65¨}	#	no-value
+run010	29	n	[su]	marked
+run010	2?	{2?}	#	no-value
+run010	26	j	[se]	marked
+run010	30 59¨ 17 29 20 18¯	plainbre	plain[d]re	marked
+run010	77 30 18¯	bopre	[l']o[mb]re	marked
+run010	56¨	{56¨}	#	no-value
+run010	1?	{1?}	#	no-value
+run010	33 15 34 34¯ 33	sattes	[ce]ttes	marked
+run010	92	{92}	#	no-value
+run010	94 37¯ 59¨ 35¯	cetulati	c[a]tulati	marked
+run010	88¨	{88¨}	#	no-value
+run010	67	{67}	#	no-value
+run010	?	{?}	#	no-value
+run010	42¨	{42¨}	#	no-value
+run010	54	{54}	#	no-value
+run010	66	{66}	#	no-value
+run010	98¨ 27 60¨	quelle	qu'elle[s]	marked
+run010	26 33 36¯ 55¨ 29 34	jstojent	[e]stoyen[t]	marked
+run010	28¨ 17 21 34¯ 93¨ 21	faictepec	faict[es]	marked
+run010	34¯ 29 98 29 34	tendant	[pe]ndant	marked
+run010	83¨	ni	n'[y]	i/y
+run010	d 45¯ 18 34	avoot	avo[i]t	marked
+run010	98 28 74 33 25 99 19 32	dambashdeur	d'amba[ssa]deur	marked
+run010	52	{52}	#	no-value
+run010	45	{45}	#	no-value
+run010	19¯ 94 30 45¯ 17 32	ricepvoir	r[e]cepvoir	marked
+run010	76¯	{76¯}	#	no-value
+run010	43	{43}	#	no-value
+run010	59{?}	{59{?}}	#	no-value
+run010	95 32 34¯	cirte	[po]rte	marked
+run010	76¯	{76¯}	#	no-value
+run010	42¨	{42¨}	#	no-value
+run010	99 73¨ 29 10 36 16 29 34	deman{10}yent	deman[do]yent	marked
+run010	76¯	{76¯}	#	no-value
+run010	66¨	{66¨}	#	no-value
+run010	59¨ 74 74 33 25 99 19 32	lababashdeur	l'a[mbassa]deur	marked
+run010	45	{45}	#	no-value
+run010	92¨ 32 32	parr	par[le]r	marked
+run010	96 34 34¯	cotte	c[e]tte	marked
+run010	15 23 28 17 19¯	afmiri	a[ffa]ir[e]	marked
+run010	98 18 d 36 15 29 34	daoayant	[qu'a]yant	marked
+run010	75¯	{75¯}	#	no-value
+run010	92¨ 20 27 60¨	pablle	pa[ro]lle	marked
+run010	19¯ 35¯ 18¯ 32	ritirer	r[e]tirer.	marked
+run010	19¯ 96 29	ricon	r[e]con	marked
+run010	88¨	{88¨}	#	no-value
+run010	15 30 19¯ 33	apris	apr[e]s	marked
+run010	92¨ 20¯ 27 60¨	parolle	parolle[s]	marked
+run010	16 27	el	e[t]	marked
+run010	6?¨	{6?¨}	#	no-value
+run010	98	da	[que]	marked
+run010	26¯ 20 17 34	sebit	se[ro]it	marked
+run010	15 23 30¨ 95 60¨	afficile	[di]fficile	marked
+run010	19 20 34¯ 83¨ 32	ubtenir	[o]btenir	marked
+run010	29 27 62¨ 17 34	nlloit	[fa]lloit	marked
+run010	99 74¨ 19 19¯ 32	demeurir	demeur[e]r	marked
+run010	76¯	{76¯}	#	no-value
+run011	15 30 18¯ 29 20 20 17 34	aprenbbit	apren[dro]it	marked
+run011	94	ce	[s]e	marked
+run011	76¯	{76¯}	#	no-value
+run011	16 33 20 61¨ 33	esblis	es[ta]blis	marked
+run011	95¨ 32 34	port	port[e]	marked
+run011	92	{92}	#	no-value
+run011	88¨	{88¨}	#	no-value
+run012	20 16	be	[d]e	marked
+run012	30 19¯ 33	pris	pr[e]s	marked
+run012	76¯	{76¯}	#	no-value
+run012	2?	{2?}	#	no-value
+run012	16 19 15¨ d 29 94	eudiance	[a]udiance	marked
+run012	59¨ 78 74 33	labubas	l'a[m]bas	marked
+run012	75¯	{75¯}	#	no-value
+run012	98 77 60¨ 73¨ 24 29 16	dabolemagne	d'a[l]lemagne	marked
+run012	3?	{3?}	#	no-value
+run012	76¯	{76¯}	#	no-value
+run012	28¨ 46¯ 17¯ 20 74 29 34	favurabbant	fav[o]rab[leme]nt	marked
+run012	52	{52}	#	no-value
+run012	?	{?}	#	no-value
+run012	54¨ 19 32 93	jaurca	j[o]ur[s]	marked
+run012	15 23 29¨ 20¯ 17 34	afferoit	[di]fferoit	marked
+run012	97¨	{97¨}	#	no-value
+run012	52	{52}	#	no-value
+run012	48¯	{48¯}	#	no-value
+run012	28¨ 36 29¯ 17 34	faysuit	fays[o]it	marked
+run012	36¨	{36¨}	#	no-value
+run013	59¨ 78 74 33 75 99 19 32	labubasbedeur	l'a[m]bas[sa]deur	marked
+run013	99 27 60¨	delle	d'[a]lle	marked
+run013	73	{73}	#	no-value
+run013	43	{43}	#	no-value
+run013	d 78 74 33 75 99 19 32	abubasbedeur	a[m]bas[sa]deur	marked
+run013	51¯	{51¯}	#	no-value
+run013	66	{66}	#	no-value
+run013	39¨ 84¨ 17 33	ginois	g[e]nois	marked
+run013	d 20 43¯ 32 35¯	abverti	a[d]verti	marked
+run013	29 32	nr	[su]r	marked
+run013	96	co	c[e]	marked
+run013	96 29 55¨ 21 34	conject	[su]ject.	marked
+run014	29¯ 29	sun	s[o]n	marked
+run014	15¨ 70 17 34	di{70}it	di[ro]it	marked
+run014	49¯	{49¯}	#	no-value
+run014	45¯ 29 34	vont	vo[ya]nt	marked
+run014	66¨	{66¨}	#	no-value
+run014	25 63¨ 34	hlut	[sa]lut,	marked
+run014	03	{03}	#	no-value
+run015	76 16 29 43¯ 86¨	bienvene	bienven[u];	marked
+run015	36¨	{36¨}	#	no-value
+run015	99¨	qui	qu[e]	marked
+run017	d	a	#	unread
+run017	34 17¯ 17 33¯ 17 19¯	traitairi	[traiter];	marked
+run017	19¯ 33 95¨ 29 15¨ 34	rispondit	r[e]spondit	marked
+run017	20 17 60¨ 74¨ 16 29 34	bilemeent	b[ranlem]ent	marked
+run017	28¨ 17 95 29 34	faicint	fai[sa]nt	marked
+run017	35¨	{35¨}	#	no-value
+run017	18 29 29 16 32	onner	[d]onner	marked
+run017	99¨ 32	quir	[pe]r	marked
+run017	78¯	{78¯}	#	no-value
+run017	d 30 19¯ 33	apris	apr[e]s	marked
+run017	74¨ 17 21 34	meict	[fa]ict	marked
+run017	30 19¯ 26¯ 16 29 34	priseent	pr[es]ent	marked
+run017	47¯	{47¯}	#	no-value
+run017	4?	{4?}	#	no-value
+run017	33 34¯ 33	stes	[ve]stes	marked
+run017	16 32	er	[d'o]r,	marked
+run017	43	{43}	#	no-value
+run017	1?	{1?}	#	no-value
+run017	20 17¯ 30 33	braps	[d]raps.	marked
+run017	93¨ 19 30	peup	peu[t]	marked
+run017	1?	{1?}	#	no-value
+run017	96¨ 84¨ 17 33 34 19¯	punoistri	[co]noistr[e]	marked
+run017	99¨	qui	qu[e]	marked
+run017	99 33 34 19¯	destri	d'estr[e]	marked
+run017	25¯ 36 33 29¨ 17 21 34	saysfeict	sa[t]isf[a]ict	marked
+run017	97¨	{97¨}	#	no-value
+run017	1?	{1?}	#	no-value
+run017	52	{52}	#	no-value
+run017	1? 36	{1?}y	[lu]y	marked
+run017	60¨	le	[M.]	marked
+run017	61¨ 19 29 29 16	liunne	L[io]nne	marked
+run017	54¨ 45¯ 99¨	javoqui	j'avo[is]	marked
+run017	18¯ 30 94 29	repcen	repce[u].	marked
+run018	99¨	qui	[de]	marked
+run018	78¨	{78¨}	#	no-value
+run018	1? 18¯	{1?}re	[di]re	marked
+run018	98	da	[que]	marked
+run018	18¯ 32 34¯	rerte	[so]rte	marked
+run018	99	de	[qu]e	marked
+run019	44	{44}	#	no-value
+run019	54	{54}	#	no-value
+run020	99 27	del	[qu'i]l	marked
+run020	19¨ 19 17	estui	est[oit]	marked
+run020	311	{311}	#	no-value
+run020	52¯	{52¯}	#	no-value
+run020	59¨	la	l[uy]	marked
+run020	59¨ 31 29 33¯ 17 29 16	laqntaine	[Fo]ntaine	marked
+run020	34¯ 76 17 29 24	tebiing	te[smo]ing	marked
+run020	96	co	c[e]	marked
+run020	54	{54}	#	no-value
+run020	19¯ 33 95¨ 29 96	risponco	r[e]spon[se]	marked
+run020	96	co	c[e]	marked
+run020	19¨ 19 17 34	estuit	est[o]it	marked
+run020	94¨	{94¨}	#	no-value
+run020	28¯	so	s[a]	marked
+run020	95¨ 21 46¨	pocho	poch[e]	marked
+run020	96	co	c[e]	marked
+run020	19 32 16¨ 29 29 16	urdonne	[o]rdonne	marked
+run020	78¯	{78¯}	#	no-value
+run020	d 30 19¯ 33	apris	apr[e]s	marked
+run020	25¨ 63¨ 33	Francelus	[sa]lu[t]s,	marked
+run020	66¨	{66¨}	#	no-value
+run020	79¨	{79¨}	#	no-value
+run020	75¯	{75¯}	#	no-value
+run020	19¯ 94 30 35¯ 18 29	riception	r[e]ception	marked
+run020	52	{52}	#	no-value
+run020	36¨	{36¨}	#	no-value
+run020	21 25 19¯ 33 35¯ 16 29 34	christient	chr[e]stient[e];	marked
+run020	95¨	po	[France]	marked
+run020	19¯ 36¯ 19 29 16 32	ritouner	r[e]tou[r]ner	marked
+run020	29 32	nr	[su]r	marked
+run020	28¯	so	s[on]	marked
+run020	42¯ 36 33 26 15 19	vaysjau	va[isse]au	marked
+run020	79¯	{79¯}	#	no-value
+run020	19¯ 30 94 19	ripceu	r[e]pceu	marked
+run020	96 28 44¨	comhe	com[m]e	marked
+run020	??	{??}	#	no-value
+run020	29	n	[si]	marked
+run020	30 19¯ 75¨ 16 18¯	primiere	pr[e]miere	marked
+run020	52	{52}	#	no-value
+run020	43	{43}	#	no-value
+run020	99¨ 17	quii	qu'i[l]	marked
+run020	30 19¯ 75¨ 16 19¯	primieri	pr[e]mier[e],	marked
+run020	66¨	{66¨}	#	no-value
+run020	59¨ 28 74 33 25 99 19 32	lambashdeur	l'amba[ssa]deur	marked
+run020	18¯ 76 29 34 17¯	rebintra	re[mo]nt[e]ra	marked
+run020	38¯	{38¯}	#	no-value
+run020	18 34	ot	[e]t	marked
+run020	19¯ 36¯ 19 29 16 17¯	ritounera	r[e]tou[r]nera.	marked
+run020	54	{54}	#	no-value
+run020	92¨ 20 27 60¨	pablle	pa[ro]lle:	marked
+run020	99¨	qui	qu[e]	marked
+run020	66	{66}	#	no-value
+run020	59¨ 28 74 33 25 99 19 32	lambashdeur	l'amba[ssa]deur	marked
+run020	29¨ 33 21 44¨	fesche	f[a]sche;	marked
+run020	52	{52}	#	no-value
+run020	45	{45}	#	no-value
+run020	21 46¨ 26	choj	cho[se]	marked
+run020	16 19 b 33	eues	[li]eu[e]s	marked
+run020	90	{90}	#	no-value
+run020	52	{52}	#	no-value
+run020	48¯	{48¯}	#	no-value
+run020	??	{??}	#	no-value
+run020	??	{??}	#	no-value
+run020	19 28 19 43¯ 29 34	umuvent	[so]uvent	marked
+run021	15 36	ay	[quo]y	marked
+run021	??	{??}	#	no-value
+run021	??	{??}	#	no-value
+run021	??	{??}	#	no-value
+run021	23 20 17¯ 99 19 18¯	fbradeure	f[roi]deu[r];	marked
+run021	28 17 21 34	mict	[fa]ict	marked
+run021	30 18¯ 75¨ 16 19¯	premieri	premier[e]	marked
+run021	93¯	{93¯}	#	no-value
+run021	??	{??}	#	no-value
+run021	29¨ 17 18¯	feire	f[a]ire	marked
+run022	52	{52}	#	no-value
+run022	29¨ 17 21 34	feict	f[a]ict	marked
+run022	99¨ 20¯ 24 60¨ 33	quirogles	[pa]ro[l]les	marked
+run022	93 19 43¯ 29 34	cauvent	[pe]uvent	marked
+run022	45	{45}	#	no-value
+run022	15¨ 21 34¯	dicte	dicte[s]	marked
+run022	94¨	{94¨}	#	no-value
+run022	19¯ 29 34	rint	[so]nt	marked
+run022	76 17 33	biis	[amis]	marked
+run022	29¯ 32 34¯	surte	s[o]rte	marked
+run022	60¨ 78 93 18¯ 19 32	lebucareur	l'e[mpe]reur	marked
+run022	54	{54}	#	no-value
+run022	29{?}	{29{?}}	#	no-value
+run022	83¨	ni	n'[y]	i/y
+run022	d 45¨ 17 34	ahiit	a[vo]it	marked
+run022	93¨ 32 28 29 29 16	permnne	per[so]nne	marked
+run022	44	{44}	#	no-value
+run022	94¨	{94¨}	#	no-value
+run023	15 30 18¯ 29	apren	apre[s]	marked
+run023	31¯	{31¯}	#	no-value
+run023	52	{52}	#	no-value
+run023	??	{??}	#	no-value
+run023	96 29 27 99 17¯ 35¯ 18 29	conlderation	con[si]deration,	marked
+run023	88¨	{88¨}	#	no-value
+run023	19¯ 30 94 19 33	ripceus	r[e]pceus	marked
+run023	43	{43}	#	no-value
+run023	27	l	[si]	marked
+run023	d 24 18¯ d 21 60¨ 74¨ 29 34	agreaclement	agrea[b]lem[e]nt	marked
+run023	15¯ 33 26¯ 19 18¯ 74¨ 29 34	quosseurement	qu'[a]sseurement	marked
+run023	26 29	jn	[e]n	marked
+run023	21 46¨ 16 33	choes	cho[s]es	marked
+run023	52	{52}	#	no-value
+run023	54	{54}	#	no-value
+run023	9?	{9?}	#	no-value
+run023	92	{92}	#	no-value
+run023	94¨	{94¨}	#	no-value
+run024	73	{73}	#	no-value
+run024	2?¯	{2?¯}	#	no-value
+run024	99 27 33	dels	[qu'i]ls	marked
+run024	2?¨	{2?¨}	#	no-value
+run024	44	{44}	#	no-value
+run024	60{?}	{60{?}}	#	no-value
+run024	1?	{1?}	#	no-value
+run024	03	{03}	#	no-value
+run024	16 18¯ 33	eres	[ap][r]es	marked
+run024	81¨	{81¨}	#	no-value
+run024	42¨	{42¨}	#	no-value
+run024	52	{52}	#	no-value
+run024	3?¯	{3?¯}	#	no-value
+run024	52	{52}	#	no-value
+run024	66¨	{66¨}	#	no-value
+run024	21 19	cu	c'[est]	marked
+run024	52	{52}	#	no-value
+run024	66¨	{66¨}	#	no-value
+run024	99¨	qui	[de]	marked
+run024	16 33 21 19¯ 31 34	escriqt	escri[p]t	marked
+run024	76¯	{76¯}	#	no-value
+run024	66¨	{66¨}	#	no-value
+run024	24	g	[et]	marked
+run024	66¨	{66¨}	#	no-value
+run024	44¯	vi	#	unread
+run024	33 16 28 93 18¯ 19 32	semcareur	[l']em[pe]reur	marked
+run024	43	{43}	#	no-value
+run024	4?¯	{4?¯}	#	no-value
+run024	43	{43}	#	no-value
+run024	88¨	{88¨}	#	no-value
+run024	28¨ 17 21 34 33	faicts	faict[e]s	marked
+run024	d 75	abe	a[mi]	marked
+run024	35¨	{35¨}	#	no-value
+run024	17	i	[du]	marked
+run024	44	{44}	#	no-value
+run024	43	{43}	#	no-value
+run024	29 20 33	nbs	[nd]s	marked
+run024	24	g	[et]	marked
+run024	52¯	{52¯}	#	no-value
+run024	99 32 83¨ 16 34	derniet	dernie[r]	marked
+run024	66	{66}	#	no-value
+run024	57¨	{57¨}	#	no-value
+run024	99 19 36	deuy	deu[x]	marked
+run024	43	{43}	#	no-value
+run024	d 19 34 18¯ 74¨ 99 34	autremedet	autreme[n]t	marked
+run024	60¨ 28 93 18¯ 19 32	lemcareur	l'em[pere]ur	marked
+run024	75¨	mi	[France]	marked
+run024	30 17 19 33	pius	p[l]us	marked
+run024	36¨	{36¨}	#	no-value
+run024	24	g	[et]	marked
+run024	17	i	[de]	marked
+run024	52	{52}	#	no-value
+run024	73	{73}	#	no-value
+run024	52	{52}	#	no-value
+run024	19 26 32	ujr	u[se]r	marked
+run024	92¨ 33 26	pasj	pa[sse],	marked
+run024	30 17 19 33	pius	p[l]us	marked
+run024	30 20¯ 16 18 33	proeos	pro[p]os	marked
+run024	66¨	{66¨}	#	no-value
+run024	18¯ 36 19 32 29 16	reyurne	re[to]urne;	marked
+run024	21 20 36 34	cbyt	c[ro]yt	marked
+run024	60¨ 28 93 18 19 32	lemcaour	l'em[pere]ur	marked
+run024	75¨	mi	[France]	marked
+run024	17 30 93¨ 60¨ 33	ippeles	[ra]ppe[ler]	marked
+run024	99¨ 97	quicu	qu'[il]	marked
+run024	56¨	{56¨}	#	no-value
+run024	92	{92}	#	no-value
+run024	94¨	{94¨}	#	no-value
+run024	37¯ 59¨ 35¯ 18 99	tulatiode	tulatio[ns]	marked
+run024	18¯ 96	reco	re[pu]	marked
+run024	90	{90}	#	no-value
+run024	38¨ 99 16 33	gedees	Ge[n]es.	marked
+run024	66¨	{66¨}	#	no-value
+run024	30 19¯ 18	prio	pri[e]	marked
+run024	18¯ 23 21 35¯ 18 29	refction	ref[le]ction	marked
+run025	19 32 22 18¯ 33	urdres	[o]rdres	marked
+run025	30 18¯ 95 26 74¨ 29 34	precijment	preci[se]ment	marked
+run025	52	{52}	#	no-value
+run025	60¨ 28 93 18¯ 19 32	lemcareur	l'em[pe]reur	marked
+run026	54	{54}	#	no-value
+run027	99 19 36	deuy	deu[x]	marked
+run027	76¯	{76¯}	#	no-value
+run027	92¨ 17 36	paiy	pai[x]	marked
+run027	d 19 33	aus	au[x]	marked
+run028	95¨ 32 34¯	porte	port[e]	marked
+run028	34¯ 19	teu	[est]	marked
+run028	77¯	{77¯}	#	no-value
+run028	36¨	{36¨}	#	no-value
+run028	60¨ 28 93 18 19 32	lemcaour	l'em[pere]ur	marked
+run028	52¯	{52¯}	#	no-value
+run028	92¨ 16 29	paen	pa[ix],	marked
+run028	d 21 21 18 32 99 20 17 34 17 27	accordebitil	accorde[ro]it-il	marked
+run028	60¨ 28 93 18¯ 29 32	lemcarenr	l'em[pereu]r	marked
+run028	33 u 19 19 20¯ 17 34	s{u}uuroit	s[ca]uroit	marked
+run028	92¨ 32 16 29 29 16	parenne	pa[rdo]nne	marked
+run029	16 19	eu	[a]u	marked
+run029	54	{54}	#	no-value
+run030	97¨	{97¨}	#	no-value
+run030	54	{54}	#	no-value
+run030	24	g	[et]	marked
+run030	94¨	{94¨}	#	no-value
+run030	74¨ 33 74¨	mesme	mesme[s]	marked
+run030	21 46¨ 26¨	chofrancois	cho[ses]	marked
+run030	33	s	#	unread
+run030	54	{54}	#	no-value
+run031	97¨	{97¨}	#	no-value
+run031	54	{54}	#	no-value
+run032	24	g	[et]	marked
+run032	9?	{9?}	#	no-value
+run032	54	{54}	#	no-value
+run033	29 16 17 27	neil	n'e[st]-il	marked
+run033	60¨ 28 93 18 19 32	lemcaour	l'em[pere]ur	marked
+run033	20 18 29 29 16	bonne	[d]onne	marked
+run033	36¯ 19 54¨ 19 32 33	toujaurs	touj[o]urs	marked
+run033	17	i	[du]	marked
+run033	1?	{1?}	#	no-value
+run033	43	{43}	#	no-value
+run033	52¯	{52¯}	#	no-value
+run033	83¨	ni	n[os]	marked
+run033	31¨ 33 34 18¯ 33 26 33	fostresjs	fo[r]t[e]re[sse]s	marked
+run033	92¨ 17 27	pail	[n']a-il	marked
+run033	94¨	{94¨}	#	no-value
+run033	26	j	[se]	marked
+run033	9?	{9?}	#	no-value
+run034	99 16	dee	[un]	marked
+run034	98 74 33 26¯ 99 19 32	dabassedeur	[am]bas[sa]deur	marked
+run034	52¯	{52¯}	#	no-value
+run034	66¨	{66¨}	#	no-value
+run034	7?	{7?}	#	no-value
+run034	75¯	{75¯}	#	no-value
+run034	66¨	{66¨}	#	no-value
+run034	1?	{1?}	#	no-value
+run034	57¨	{57¨}	#	no-value
+run034	99 19 36	deuy	deu[x]	marked
+run035	45	{45}	#	no-value
+run035	51¯	{51¯}	#	no-value
+run035	60¨ 28 93 18¯ 19 32	lemcareur	l'em[pereur]	marked
+run035	96¨ 19 32	puur	p[o]ur	marked
+run035	17	i	[du]	marked
+run035	28{?}	{28{?}}	#	no-value
+run035	18¯ 92¨ 25¯	repasa	re[fu]sa	marked
+run035	52¯	{52¯}	#	no-value
+run035	70¯	{70¯}	#	no-value
+run035	4?¯	{4?¯}	#	no-value
+run035	93¨ 83	peCandie	pe[s]	marked
+run035	15 27 60¨ 75¨ 24 29 16	allemigne	Alle[ma]gne	marked
+run036	86¨	ne	[d]e	marked
+run036	99 18 29 29 16	deonne	[Li]onne;	marked
+run038	99	de	[le]	marked
+run038	26 d 17 15 c d	jaiaia	[k]aiaia	marked
+run039	97¨	{97¨}	#	no-value
+run039	95¨ 82¨ 29 30	ponanp	[Polon][ie]	marked
+run039	29 43¯ 19 32 33	nveurs	[fa]veurs	marked
+run040	19 17¯ 33 97	urascu	[scaura]	marked
+run040	19	u	#	unread
+run041	18¯ 94 30 35 18 29	recepxon	recep[ti]on	marked
+run041	66¨	{66¨}	#	no-value
+run041	83¨	ni	n'y	i/y
+run041	45	{45}	#	no-value
+run041	5[?]	{5[?]}	#	no-value
+run041	38¯	{38¯}	#	no-value
+run042	26 15 17 d c 16	jaiaie	[k]aiai[a],	marked
+run043	74	ba	[me]	marked
+run043	74 29 17 33	banis	[su]is	marked
+run043	15[?]	{15[?]}	#	no-value
+run043	43	{43}	#	no-value
+run043	16 18 74 33 25¯ 99 19 32	eobassadeur	[am]bassadeur	marked
+run043	65¨	{65¨}	#	no-value
+run043	9[?]	{9[?]}	#	no-value
+run043	93¯	{93¯}	#	no-value
+run043	43¨	ha	[l]a	marked
+run043	99¨ 32 28¯ 27 29 16	quirsolne	[pe]rso[n]ne.	marked
+run044	21¯ 30 37¯ 19¯	rupturi	ruptur[e]	marked
+run044	15 42¯ 21	avac	av[e]c	marked
+run044	45¯ 33	vos	vos[tre]	marked
+run044	65¨	{65¨}	#	no-value
+run044	73¯	{73¯}	#	no-value
+run044	16¨ 20 34¯ 82¨ 32	dobtenar	d'obten[i]r	marked
+run044	52	{52}	#	no-value
+run044	29¯ 19 23 23 32 89¨	suuffrois	s[o]uffrois	marked
+run044	30 17¯ 17 34 34¯	praitte	[t]raitte	marked
+run044	26¯ 26¯ 17 34	seseit	se[ro]it	marked
+run044	7?¨	{7?¨}	#	no-value
+run044	30¨ 83¨ 20 17 34	finibit	fini[ro]it	marked
+run044	99¨	qui	qu[e]	marked
+run044	52	{52}	#	no-value
+run044	19¯ 28¯ 19 22 17¯	risoudra	r[e]soudra	marked
+run044	25	h	[sa]	marked
+run045	17¨ 17¯ 33 29¯	durassu	Durass[o]	marked
+run045	92¯	{92¯}	#	no-value
+run045	15 32 19¯ 43¯	arrive	[arrivee]	marked
+run045	16 24	eg	[et]	marked
+run045	31 d 19	qau	q[u']au	marked
+run045	30 19¯ 75¨ 16 32	primier	pr[e]mier	marked
+run045	67¨	{67¨}	#	no-value
+run045	43	{43}	#	no-value
+run046	99¨	qui	qu[e]	marked
+run047	15¨ 19¯	diri	dir[e]	marked
+run047	52	{52}	#	no-value
+run047	99¨ 17	quii	qu'i[l]	marked
+run047	21 46¨ 17 27 33	choils	choi[si]s	marked
+run047	34{?}	{34{?}}	#	no-value
+run047	59¨ 28 74 33 25 99 19 32	lambashdeur	l'amba[ssa]deur	marked
+run047	84¨	no	[ou]	marked
+run047	38	{38}	#	no-value
+run048	97	cu	[comme]	marked
+run048	29¯ 29 34	sunt	s[o]nt	marked
+run048	78¨	{78¨}	#	no-value
+run048	[?]	{[?]}	#	no-value
+run048	37 32 99 20¯ 29 34	zrderont	[ga]rderont	marked
+run048	28¨ 18¯	fare	fa[i]re	marked
+run048	65¨	{65¨}	#	no-value
+run048	[?]	{[?]}	#	no-value
+run048	48¯	{48¯}	#	no-value
+run048	94 33	ces	[s]es	marked
+run048	2[?]	{2[?]}	#	no-value
+run048	34 19¯	tri	tr[e]	marked
+run048	76¯	{76¯}	#	no-value
+run048	33 35¯ 74¨	stime	[e]stime	marked
+run048	1[?]	{1[?]}	#	no-value
+run048	9[?]	{9[?]}	#	no-value
+run048	15¨	di	d'y	i/y
+run048	1[?]	{1[?]}	#	no-value
+run048	97	cu	[o]u	marked
+run048	9[?]	{9[?]}	#	no-value
+run048	9[?]	{9[?]}	#	no-value
+run049	34 17¯ 19 17 27 60¨	trauille	trav[a]ille	marked
+run049	94¨	{94¨}	#	no-value
+run049	2[?]	{2[?]}	#	no-value
+run049	[?]	{[?]}	#	no-value
+run049	37¨ 27 18¯	galre	gal[e]re	marked
+run049	87	{87}	#	no-value
+run049	30 19¯ 29 34¯ 29 30 33	printenps	printe[m]ps	marked
+run049	52	{52}	#	no-value
+run049	2?	{2?}	#	no-value
+run049	18¯ 29 22 19¯	rendri	rendr[e]	marked
+run049	[?]	{[?]}	#	no-value
+run049	66¨	{66¨}	#	no-value
+run049	29¯ 29 34	sunt	s[o]nt	marked
+run049	66¨	{66¨}	#	no-value
+run049	3?	{3?}	#	no-value
+run049	99 27 33	dels	[qu'i]ls	marked
+run049	96 29 36¯ 85¨ 16 27 60¨ 74¨ 29 34	contonuellement	cont[i]nuellement	marked
+run049	24	g	[et]	marked
+run049	74¨ 82¨ 33 26¯ 29	menassen	menassen[t]	marked
+run049	34 36 19 33	tyus	[to]us	marked
+run049	54¨ 19 32 33	jaurs	j[o]urs	marked
+run049	45	{45}	#	no-value
+run049	15¨ 33 95¨ 26 16 33	dispojes	dispo[se]es	marked
+run049	54¨ 19 32 33	jaurs	j[o]urs	marked
+run049	62	{62}	#	no-value
+run049	19	u	[est]	marked
+run049	19 27 60¨	ulle	[a]lle	marked
+run049	54	{54}	#	no-value
+run049	97 17 d 17 15	cuiaia	[ka]iaia	marked
+run049	28 29 34	mnt	[so]nt	marked
+run050	24¯	{24¯}	#	no-value
+run050	75¨ 16 19 36	mieuy	mieu[x]	marked
+run051	66¨	{66¨}	#	no-value
+run051	99{?}	{99{?}}	#	no-value
+run051	30 20¯ 33	pros	pro[mi]s	marked
+run051	52	{52}	#	no-value
+run051	38¯	{38¯}	#	no-value
+run051	30 20¯ 21 17 29 16	procine	proc[ha]ine	marked
+run051	92	{92}	#	no-value
+run051	29¯ 21 34	suct	su[je]ct	marked
+run051	52¯	{52¯}	#	no-value
+run051	18¯ 29	ren	[so]n	marked
+run051	26 21 18¯ 33¯ 17 18¯	jcretaire	[se]cretaire	marked
+run051	29{?}	{29{?}}	#	no-value
+run052	52	{52}	#	no-value
+run053	26¯ 29 27 20 60¨	senlble	sen[si]ble	marked
+run053	99 30 59¨ 33 27 32	deplaslr	deplas[i]r	marked
+run053	61¨ 29 28 60¨	linmle	l'in[so]le	marked
+run053	79	{79}	#	no-value
+run053	52	{52}	#	no-value
+run054	54	{54}	#	no-value
+run054	28 29	mn	m[o]n	marked
+run054	26 15 17 d 54¨	jaiaja	[k]aiaia	marked
+run055	18¨	{18¨}	#	no-value
+run055	99	de	d[e]	marked
+run055	99 26	dej	[ses]	marked
+run055	33 29 20 55¨ 21 34 33	snbjects	[su]bjects	marked
+run056	16 17 34¯	eite	[doit]	marked
+run056	43	{43}	#	no-value
+run056	21 43¨ 32 38¨ 74¨ 29 34	chargement	cha[n]gement	marked
+run056	19¨	est	e[n]	marked
+run056	94¨	{94¨}	#	no-value
+run056	98	da	[que]	marked
+run056	52	{52}	#	no-value
+run056	16	e	[a]	marked
+run057	24	g	[et]	marked
+run057	[?]	{[?]}	#	no-value
+run057	62	{62}	#	no-value
+run057	76¯	{76¯}	#	no-value
+run059	d 19 26¯	ause	a[mis]	marked
+run059	17	i	#	unread
+run059	96 29 34 19¯	contri	contr[e]	marked
+run059	98 27 73¨ 36¯ 16	dalmatoe	Dalmat[i]e	marked
+run059	99¨	qui	qu'[en]	marked
+run059	51¯	{51¯}	#	no-value
+run059	98 28 74 33 25 99 19 32	dambashdeur	d'amba[ssa]deur	marked
+run059	65¨	{65¨}	#	no-value
+run059	51¯	{51¯}	#	no-value
+run059	76¯	{76¯}	#	no-value
+run059	52¯	{52¯}	#	no-value
+run059	66¨	{66¨}	#	no-value
+run059	39¨ 29 33	gins	g[e]ns	marked
+run059	88¨	{88¨}	#	no-value
+run059	56¨	{56¨}	#	no-value
+run059	9?	{9?}	#	no-value
+run060	57¨	{57¨}	#	no-value
+run060	76¯	{76¯}	#	no-value
+run060	98¨ 77 60¨	quebole	qu'e[l]le	marked
+run060	96 29 32 19¯	conrri	con[t]r[e]	marked
+run060	99	de	[qu]e	marked
+run060	30 63¨	plu	plu[s]	marked
+run060	33 29 32	snr	[su]r	marked
+run060	3	{3}	#	no-value
+run060	38¯	{38¯}	#	no-value
+run060	26 17 d 54¨	jiaja	[kaiaia]	marked
+run060	19¨	est	e[n]	marked
+run060	80	{80}	#	no-value
+run060	99¨	qui	qu[e]	marked
+run060	30 17 29 33	pins	p[la]ins	marked
+run060	19¯ 94 30 35 18 34	ricepxot	r[e]cep[ti]o[n]	marked
+run060	29¨ 20¯ 77 44¨	ferobohe	fer[oc]e	marked
+run060	52	{52}	#	no-value
+run060	96 29 84¨ 17 33 34 28¯	connoistso	connoist[re]	marked
+run060	92	{92}	#	no-value
+run060	66¨	{66¨}	#	no-value
+run060	33 30 19¯ 34	sprit	[l'e]sprit	marked
+run060	52	{52}	#	no-value
+run061	28 74 33 25¯ 99 19 32	mbassadeur	[L'a]mbassadeur	marked
+run061	52	{52}	#	no-value
+run063	82	{82}	#	no-value
+run063	45¨ 18 17 34	hioit	[av]oit	marked
+run063	74¨ 21 43¨ 29	mechan	mechan[s]	marked
+run063	33 34¯ 33	stes	[vaisseaux],	marked
+run063	99¨	qui	qu[e]	marked
+run063	99	de	[le]	marked
+run063	98	da	[que]	marked
+run063	42¨	{42¨}	#	no-value
+run063	43	{43}	#	no-value
+run063	52¯	{52¯}	#	no-value
+run063	99¨ 20¯ 17 33 18¯	quiroisre	[pa]rois[t]re	marked
+run063	15 98 74 33 25¯ 99 19 32	adabassadeur	a[m]bassadeur	marked
+run063	52¯	{52¯}	#	no-value
+run064	17¯ 36	ray	[i]ray	marked
+run064	92¨ 32 60¨	parle	parle[r]	marked
+run064	22	d	[a]	marked
+run064	03	{03}	#	no-value
+run064	?	{?}	#	no-value
+run064	74¨ 33 74	mesba	mes[me].	marked
+run065	54	{54}	#	no-value
+run065	26 19 17 d 34	juiat	[kaiaia]	marked
+run066	98 24 24 60¨ 34¯ 32 18¯	daggleterre	d'A[n]gleterre	marked
+run067	4?¯	{4?¯}	#	no-value
+run068	52	{52}	#	no-value
+run068	25 63¨ 16	hlue	[sa]lue	marked
+run068	56¨	{56¨}	#	no-value
+run068	33 99¨ 33	squis	squ[e]s	marked
+run068	52	{52}	#	no-value
+run068	27¯ 29 21 61¨ 82¨ 17 34	sinclinait	s'inclina[s]t	marked
+run068	61¨	li	l[e]	marked
+run069	28 17 21 34	mict	[fa]ict	marked
+run070	16	e	e[n]	marked
+run070	75¨	mi	m[a]	marked
+run070	96 29 17¨ 17 34¯	conduite	conduit[e]	marked
+run070	34¯ 24	teg	[et]	marked
+run070	52	{52}	#	no-value
+run071	46	{46}	#	no-value
+run071	26	j	[s]	marked
+run071	74¯	{74¯}	#	no-value
+run071	52	{52}	#	no-value
+run071	17 29 28¯ 60¨ 34¯	insolete	insole[n]te	marked
+run071	57¨	{57¨}	#	no-value
+run071	34 17¯ 34 34¯	tratte	tra[i]tte	marked
+run071	74¨ 33 74	mesba	mes[me]	marked
+run071	19 20	ub	[o]b	marked
+run071	01¯	{01¯}	#	no-value
+run071	80¨	{80¨}	#	no-value
+run071	02	{02}	#	no-value
+run071	99¨ 27 89¨	quilois	qu[e]l[que]	marked
+run071	07¯	{07¯}	#	no-value
+run071	92	{92}	#	no-value
+run071	08¨	{08¨}	#	no-value
+run071	28¨ 17 18	faio	fai[re]	marked
