@@ -36,7 +36,7 @@ His father Cornelis van Aerssen was griffier of the States General.
   36 Buzanval, 37 Barnevelt) then words in alphabetical order (54 que, 65 autre, 66 avec, 73 ce, 74 ceste, 83 de,
   90 et, 92 -ent, 94 en). Aerssen draws the overline; his secretary almost never does, so in the 9 March letter the
   same number can stand for either series and the context decides.
-- Key file: `key.tsv` (117 entries on 7 Dec 2026, 136 after the rare-code settlement of 20 Dec 2026; class sure / probable / unresolved / conflict, with attestation counts and the
+- Key file: `key.tsv` (117 entries on 7 Dec 2026, 137 after the rare-code settlement of 20 Dec 2026; class sure / probable / unresolved / conflict, with attestation counts and the
   other values the alignment saw). Licence CC BY 4.0.
 
 ## How the key was obtained
@@ -189,11 +189,11 @@ His "human review" is his own check with AI tools, not a second independent read
 
 Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 
-1. The secretary's bare 21 and 37 count as read where the 1607 gloss gives *le* or *nous* (or l'Archiduc, Barnevelt):
+1. The secretary's bare 21 and 37 (and 46 par, by the same rule) count as read where the 1607 gloss gives *le* or *nous* (or l'Archiduc, Barnevelt):
    the gloss is the period decipherment this target is read from (rule R3 above).
 2. No m is given unmarked where the key gives another letter (README Conventions, 16 Nov 2026: every letter the reading
    gives that the key does not is marked). Every such m of the 9 March reading is marked `{m}` until the sign is checked
-   on the image: 57 words (the q taken as m and the undecided q of `dudout/crossed_q_inventory_2026-12-20.tsv` where the
+   on the image: 57 words, counted as whitespace-separated tokens of the Reading section that carry `{m}` (each listed at the end of `dudout/holes_ledger_2026-12-20.tsv`; m'a, m'en and ma are counted as words) (the q taken as m and the undecided q of `dudout/crossed_q_inventory_2026-12-20.tsv` where the
    reading gives m, and a few m read from other signs). Strict count: 9 March 723 of 812 (0.890), both letters 1 154 of
    1 285 (0.898). The 13 March letter (Aerssen's hand) is unchanged.
 
