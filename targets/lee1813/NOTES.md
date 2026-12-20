@@ -2,7 +2,7 @@
 
 Status: new cipher with its solution, contributed. Key: keyword WINCHESTER over a 25-letter alphabet, numerals 1-25,
 restarted at each coded stretch, with Lee's frequent slips. 1 February read (8 stretches, 110 numerals, no
-contemporary decipherment known); 2 February read in part (41 stretches, 1,097 numerals; seven passages the 1813 clerk
+contemporary decipherment known); 2 February read in part (41 stretches, 1,096 numerals since the second reading of 20 December 2026, section 8; seven passages the 1813 clerk
 did not read are read here, one of them, J, as a proposal); 6 February read in part (74 stretches, 1,456
 numerals; the last 32 stretches, 603 numerals, carry no decipherment on this copy, none was found elsewhere, and
 they are deciphered here). "In part" is
@@ -25,7 +25,7 @@ the Government, in corresponding with the Secretary of State": Lee to Warden, 18
 | date | frames (T164 roll 3) | pages | cipher | clerk's decipherment of 1813 | printed |
 |---|---|---|---|---|---|
 | 1 Feb 1813, "private", Hotel of the Legation | 0099-0102 (cipher on 0099-0101), docket 0103 | 7 | 8 stretches, 110 numerals | none on the film (frames 0095-0115) | not in *Papers of James Monroe* 6 (cited in a note) |
-| 2 Feb 1813, "Copy of Dispatch C" | 0106-0107 | 3 | 41 stretches, 1,097 numerals | separate sheets, frames 0104-0105, with gaps marked | *Papers of James Monroe* 6:366-367, from the clerk's copy |
+| 2 Feb 1813, "Copy of Dispatch C" | 0106-0107 | 3 | 41 stretches, 1,096 numerals (1,097 before 20 Dec 2026) | separate sheets, frames 0104-0105, with gaps marked | *Papers of James Monroe* 6:366-367, from the clerk's copy |
 | 6 Feb 1813, "Second Copy", Hotel of the Legation | 0108-0110 | 5 | 74 stretches, 1,456 numerals | pencilled between the lines of pages 1-3 only, to F6-42 | not printed |
 
 Not to be confused with Lee's other letter of 1 February (frames 0097-0098, "private", "duplicate"), wholly in
@@ -122,7 +122,7 @@ F6-01).
 | letter | file | coded words (about) | words with a supplied letter | words guessed or unread | read_share (repo measure, whole reading) | read_share, cipher words only | state |
 |---|---|---|---|---|---|---|---|
 | 1 Feb | `reading_1813-02-01.md` | 19 | 0 | 0 | 0.994 | 1.000 | read |
-| 2 Feb | `reading_1813-02-02.md` | 216 | 44 | 1 | 0.896 | 0.792 | read in part |
+| 2 Feb | `reading_1813-02-02.md` | 216 | 34 | 2 | 0.908 | 0.833 | read in part |
 | 6 Feb | `reading_1813-02-06.md` | 293 | 49 | 6 (see below) | 0.932 | 0.816 | read in part |
 
 Table corrected on 12 Nov 2026 (integration of the follow-up): 2 Feb has 44 words with a supplied or dropped letter, not
@@ -137,6 +137,8 @@ Updated on 26 Nov 2026 (planche lee1813-2511, section 13): three numerals of 6 F
 reading, so "exhausted", "of" and "made" lose their supplied letter. 6 Feb: 49 words with a supplied letter, whole-reading
 share 0.932 (802 words, 57 holes, 1 doubtful), 239 of 293 cipher words (0.816). Over the three letters,
 **429 of 528 (0.812)**, on the contributor's convention (426 + 3).
+
+Updated on 20 Dec 2026 (second reading of 1 and 2 Feb, section 8): in 2 Feb ten words lose their supplied or dropped letter (without, was, the, indemnities, not, not, that, indemnity, adjusted, satisfactory) and one word becomes doubtful (game, L, a place the film cannot settle). 2 Feb: 34 words with a supplied or dropped letter and 2 guessed or doubtful, 36 holes, **180 of 216 (0.833)**; the repo measure of the whole reading is 0.908 (`v10_relabel.share` on the `## Reading` section: 445 words, 41 holes; on the file before this change it gives 0.884, so the 0.896 above was taken on an earlier state). Over the three letters, **438 of 528 (0.830)**.
 
 The "repo measure" is `research/reading_audit/v10_relabel.py` `share()` on the `## Reading` section, which includes
 Lee's clear text. The cipher-only share counts every word with a supplied or dropped letter as a hole, as the README
@@ -180,7 +182,7 @@ F6-74 from the frames in two passes (strips at 1.5x, then thirds at 2.3x, with 4
 identical. The one difference is F6-65 numeral 9: we read a re-inked 1, the second reader 17 (or 11, or a blotted
 1); "Duke Dalberg" needs 1. It skipped one written line, F6-51 numerals 20-33 (14 numerals), which so have one
 reading only. It divided two pairs of stretches differently (F6-61/62 and F6-73/74 as one each), which changes no
-numeral. The 1 and 2 February letters have had no second reading of the numerals, apart from Andrew Beling's check
+numeral. Until 20 December 2026 the 1 and 2 February letters had no second reading of the numerals, apart from Andrew Beling's check
 of F1-H numerals 21 and 23 on frame 0101 (section 4).
 
 **F6-01 to F6-42 (11 Nov 2026).** A second agent read the numerals of pages 1-3 without our transcription, from the same frame halves,
@@ -470,3 +472,17 @@ from the same hand; their order was balanced and three questions were hidden con
 - **Effect:** 6 Feb 0.929 -> 0.932 (whole reading), 0.805 -> 0.816 (cipher words); document 426 -> 429 of 528 (0.812).
   `errors.py`: look-alikes 7 -> 4, W 25 of 310 = 0.081. `decode.py` ok on 123 stretches. The 95% bar is not reached:
   most holes are Lee's own slips, which no re-reading removes.
+
+## 14. Second reading of 1 and 2 February, 20 December 2026
+
+An independent AI reader of ours (Claude Opus 5.5), given only frames 0099-0101 and 0106-0107 (not the clerk's sheets 0104-0105, not our transcription, key, decryption or reading), transcribed every numeral of the two letters, and its files were frozen by sha256 before comparison. The settling rule was written first and its hash timestamped by FreeTSA (RFC 3161, 23:09:03 UTC): every disagreement judged on an enlarged crop beside Lee's own figures from the same frame, the call written down before either variant was decoded, the sense and the clerk's text not used, and the filed key paths applied unchanged. The comparing agent (Claude Opus 5.5) made the calls.
+
+- **1 February:** 110 of 110 numerals identical. The second reader's six doubtful marks (F1-A 9 and 10, F1-C 4, F1-F 6, F1-H 14 and 23) were looked at on the frame; every first reading is kept. No change.
+- **2 February:** 1,085 of 1,097 numerals identical on alignment; 12 places differ, and the frame settles 10 of them for the second reader:
+  - G: one 5, not two, between 15 and 2 (the "repeated 5" kept pending review on 6 Nov); 92 numerals. The decoder's slip at that point is no longer needed, and "wi<i>thout" reads without.
+  - H: the 14 after 5 8 is not struck; the double stroke through its 1 is the descender of the g of "existing" on the line above. There are two 22s, not three, before 11, and numeral 27 is 20. With the key unchanged, "wa[s] [th]e inde[m]nities" reads was the indemnities.
+  - I 10 is 22 (not), O 8 is 21 (not), P 12 is 5 (the word stays [t]o), R 8 is 15 (that), X 21 is 17 (indemnity; a separate 1-stroke stands before the 7), AB 10 is 5 (adjusted), AH 11 is 21 (satisfactory), AI 16 is 15 (the long stroke is the descender of the g of "adhering"; syste[m] keeps one supplied letter).
+  - Left open, 2: AG 19 (6 or 5, crossed by the descender of "during"; kept 6, "Br[i]tain" stays a hole; the one place here worth a person's look) and the excluded second 24 in L (blotted; cancelled or over-inked cannot be told on the film; "game" counted as a hole, marked §).
+  - Fifteen places where the second reader noted figures with no dot between them were divided the same way by both readers.
+- Files changed: `transcription_1813-02-02.txt`, `decryption_1813-02-02.txt` (the decoder line is kept as run on the earlier numerals), `reading_1813-02-02.md`, `error_accounts.txt` (regenerated by `errors.py`), `viewer/data.js`. `python decode.py`: ok, 123 stretches, 110 + 1,096 + 1,456 numerals. The figures in section 9 (Lee's errors) were counted before this change; `error_accounts.txt` has the current tally.
+- No person has checked these numerals; the second reader and the comparison are AI.
