@@ -1,5 +1,14 @@
 {
  "keys": [
+  {"id": "k-sanguszko1771", "label": "Key of Józef Sanguszko's sign cipher to his mother, 4 November [1768-1771]: about 30 signs for letters (targets/sanguszko1771/key/key_v2.json)", "kind": "rebuilt here", "by": "cyphersolver (AI agents)", "year": null, "note": "Rebuilt by aligning the signs of DECODE R7523 with the decipherment written above them at the time; built on lines C01-C07 and frozen, it reproduced lines C08-C13 (S 0.881, permuted keys at most 0.276; RFC 3161 stamp of 11 Dec 2026). v2 (19 Dec 2026, after the test) splits off g, a and ż signs on an image re-check. The catalogue 446 key (another Sanguszko letter) does not fit it."},
+  {
+   "id": "k-albertoni97-cotta1453",
+   "label": "Cipher key with Pietro Cotta, 8 March 1453, Cremona, ms. Albertoni 97 f. 48r (DECODE R2853, R9784)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1453,
+   "note": "Heading '1453 die 8 ... marcii / Zifra cum spect[abi]li petro cotta ducali consiliario' (new foliation f. 48r; the volume's index gives f. 47). Homophonic alphabet of two or three signs a letter, 11 word signs, a line of nulls, 60 vowel-consonant syllables and 28 names. Sign table read from the DECODE images here (targets/cotta1453/key_albertoni97_f48r.tsv); the header of word sign B03 is not legible at that resolution."
+  },
   {
    "id": "k-kronauer1784",
    "label": "Invented Georgian-looking alphabet of Kronauer's album, fol. 28r (simple substitution, one sign for b and p)",
@@ -8918,6 +8927,13 @@
   }
  ],
  "links": [
+  {"key": "k-sanguszko1771", "target": "sanguszko1771", "how": "rebuilt from", "note": "98 of 104 cipher words of R7523 letter for letter; key rebuilt from the decipherment of the time and tested on held-out lines"},
+  {
+   "key": "k-albertoni97-cotta1453",
+   "target": "cotta1453",
+   "how": "read unchanged",
+   "note": "cipher slip 'per zifra petri cotte' (DECODE R5495): 58 of 63 cipher words; frozen blind test passed; several values and two word signs settled after the test"
+  },
   {
    "key": "k-kronauer1784",
    "target": "kronauer1784",
@@ -14873,6 +14889,11 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-sanguszko1771"},
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-cotta1453"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-kronauer1784"

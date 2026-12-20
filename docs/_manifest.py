@@ -104,6 +104,11 @@ PAGES = [
          blurb='Nine cipher letters of the condottiere Tiberto Brandolini to Francesco Sforza, written from Fosa (probably Fossa near the Mirandola) in January and February 1453, after he left Venetian service. A homophonic key with word signs and nulls was recovered here from the ciphertext alone and decrypted the other letters out of sample; after three passes against the scans and a mechanical key replay, 65% of the cipher letters read as words under the key, 82% with conjectures.',
          quote='&ldquo;a cio posa piu utelmente adoperarme in beneficio del vostro stato&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, via DECODE (images not republished)'),
+    dict(slug='cotta1453', label='Pietro Cotta, cipher slip 1453', year='1453 or later (inferred)', y=1453.3, footer_date='December 2026', place='Genoa (inferred) &rarr; Milan (inferred)', st='partial', stt='external key applied',
+         title='Pietro Cotta&rsquo;s cipher slip &ldquo;per zifra petri cotte&rdquo; (1453 or later)',
+         blurb='A cipher slip of Pietro Cotta, ducal councillor of Francesco Sforza, in the Milan State Archives, deciphered with the key the Milanese chancery made with him on 8 March 1453 (Cremona, Albertoni 97 f. 48r). A frozen blind test passed before the reading; 58 of 63 cipher words are the key&rsquo;s output. Ser Leonardo asked Cotta to obtain from the Doge (of Genoa, inferred) that he be sent to &ldquo;Your Lordship&rdquo;; Cotta did not act on it and warns that Leonardo was sent to learn the recipient&rsquo;s intention.',
+         quote='&ldquo;Ad noi non &egrave; parso per bon rispecto farne opera&rdquo;',
+         rights='Slip: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 21; key: Biblioteca Statale di Cremona, ms. Albertoni 97; both via DECODE (images not republished)'),
     dict(slug='sforza1454', label='Sforza to an envoy 1454', year='1454', y=1454.48, place='Lodi &rarr; an envoy (not named)', st='partial', stt='key recovered, partial',
          title='Francesco Sforza to an envoy, Lodi, 25 June 1454',
          blurb='A secret instruction from Francesco Sforza, Duke of Milan, countersigned Cichus, written at Lodi on 25 June 1454 between the Peace of Lodi and the Italian League, and filed in the Medici papers at Florence. The contributor tttzqw, with AI agents, recovered a 75-sign homophonic key with nomenclator monograms and nulls by annealing and read 442 of 547 cipher words as sure (80.8%). The leaf is one sheet, not two, the year is written on it, and it carries no address, so the entry&rsquo;s &ldquo;to Cosimo de&rsquo; Medici&rdquo; is not supported. Five monograms and a few runs stay open.',
@@ -2287,8 +2292,8 @@ PAGES = [
          rights='NLA Hannover, Hann. 9g Nr. 1687 and Hann. 92 Nr. 1149/1 (Public Domain Mark); key and reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='portstemarie1729', label='Port Sainte-Marie 1729', year='1729', y=1729.55, place='Port Sainte-Marie &rarr; Newcastle', st='partial', stt='read in part',
          title='A British agent at Port Sainte-Marie to Newcastle, coded report, 1729',
-         blurb='A full page of 141 code groups enclosed to the Duke of Newcastle in August 1729 and never deciphered on the leaf (Huntington, Blathwayt papers, mssBLA 191). The same agent&rsquo;s other letters in the file carry interlinear decipherments; 1,055 code/gloss pairs from them rebuilt an alphabetical one-part French code of 364 glossed values. Applied to the page, 116 of the 141 groups (0.823) carry a glossed value; 18 more were filled from the sense and count as holes, 7 are open. The agent complains that Keene leaves him without orders during the accommodation and asks for instructions.',
-         quote='&ldquo;Mandez-moi donc quelque ordre pour ma conduite.&rdquo;',
+         blurb='A full page of 141 code groups enclosed to the Duke of Newcastle in August 1729 and never deciphered on the leaf (Huntington, Blathwayt papers, mssBLA 191). The same agent&rsquo;s other letters in the file carry interlinear decipherments; with a sheet filed in mssBLA 185 that turns out to be the coded part of his letter of 11 Aug 1729, they rebuild an alphabetical one-part French code of 393 glossed values. Applied to the page, 88 of its 106 words (126 of the 141 groups) carry a glossed value; the 18 holes are groups glossed nowhere in the surviving letters or glossed groups lacking letters. The agent says Keene likes him but leaves him without orders during the accommodation, and asks for instructions.',
+         quote='&ldquo;Mandés-moi donc quelque ordre pour ma conduite.&rdquo;',
          rights='Huntington Library, San Marino, William Blathwayt papers addenda, via the Huntington Digital Library'),
     dict(slug='rossi1715', label='Rossi to Torcy 1715', year='30 April 1715', footer_date='December 2026', y=1715.33, place='Brussels &rarr; the French court', st='solved', stt='decipherment of the time',
          title='The chevalier Rossi to the marquis de Torcy, Brussels, 30 April 1715',
@@ -3109,6 +3114,11 @@ PAGES = [
          blurb='A clear letter whose last sentence is in figures. George Lasry&rsquo;s key for the series was on the DECODE record, but no decipherment of this passage was found; it was applied with one value corrected and five code groups added. The nuncio thinks Charles III&rsquo;s demand to try clergy before lay judges aims at the internal unrest of the monarchy.',
          quote='i tumulti interni della monarchia, i quali di quando in quando si fanno sentire',
          rights='Archivio Apostolico Vaticano, via DECODE'),
+    dict(slug='sanguszko1771', footer_date='December 2026', label='J&oacute;zef Sanguszko to his mother, 4 Nov [1768&ndash;71]', year='4 Nov [1768&ndash;1771]', y=1770.0, place='J&oacute;zef Sanguszko &rarr; Barbara Sanguszkowa', st='partial', stt='existing decipherment',
+         title='J&oacute;zef Sanguszko to his mother Barbara Sanguszkowa, 4 November [1768&ndash;1771]',
+         blurb='Thirteen lines of a sign cipher in a Polish letter of the Sanguszko archive, each with a decipherment written above it at the time (Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w, teka 288/5; DECODE R7523). The key was rebuilt here from that decipherment and passed a time-stamped held-out test; an image re-check then split off three signs that had been lumped with others. 98 of 104 cipher words come out of the key: the journey abroad, a place near the border (Wro:, Gda&#324;sk, K&ouml;nigsberg), Zamoyski to be consulted, and no news of Repnin.',
+         quote='il est trop honnet ome pour ne pas wous le dire',
+         rights='Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 288/5, via DECODE (restricted; detail shown with credit)'),
     dict(slug='smallwood1777', label='Smallwood to Washington 1777', year='1777', y=1777.72, place='Chester County &rarr; Washington', st='found', stt='not a cipher',
          title='Smallwood to Washington, 19 September 1777',
          blurb='A field letter from the days after Brandywine in which five words were erased and replaced by the marks *, &sect;, &sect;&sect;, &dagger; and &sect;. The editors wondered whether they were a simple code. &sect; stands once for a number and once for a route, so the marks are blanks; the erased words are lost.',
@@ -3716,7 +3726,7 @@ PAGES = [
          rights='Manuscript image: Nationaal Archief, The Hague, via DECODE R1026'),
     dict(slug='deboli1789', label='Deboli 1789', year='1789', y=1789.4, place='St Petersburg &rarr; Warsaw', st='partial', stt='read in part',
          title='Deboli to Stanis&#322;aw August, St Petersburg 1789',
-         blurb='The 106 cipher despatches of the Polish envoy at St Petersburg in 1789 (AGAD Zbi&oacute;r Popiel&oacute;w 17): 103 have their Polish clear text in Zbi&oacute;r Popiel&oacute;w 419 and 417. Eleven pairs were aligned group by group and the code, a Polish syllabary in alphabetical order, rebuilt from them and tested blind. The three despatches with no clear text (25 March, 10 May, 14 December) were then read in part: 5,094 of 5,903 groups.',
+         blurb='The 106 cipher despatches of the Polish envoy at St Petersburg in 1789 (AGAD Zbi&oacute;r Popiel&oacute;w 17): 103 have their Polish clear text in Zbi&oacute;r Popiel&oacute;w 419 and 417. Eleven pairs were aligned group by group and the code, a Polish syllabary in alphabetical order, rebuilt from them and tested blind. The three despatches with no clear text (25 March, 10 May, 14 December) were then read in part: 5,197 of 5,903 groups.',
          quote='&ldquo;&#380;e to teraz pora, aby si&#281; Polska pod&#378;wign&#281;&#322;a, a reszt&#281; Panie Bo&#380;e robi&rdquo;',
          rights='Manuscript images: Archiwum G&#322;&oacute;wne Akt Dawnych, Warsaw, Zbi&oacute;r Popiel&oacute;w 17 and 419'),
     dict(slug='reede1789', label='Van Reede to Wilhelmina 1789-95', year='1789&ndash;95', y=1789.5, place='Berlin &rarr; Princess Wilhelmina', st='stuck', stt='not solved', title='Arend Willem van Reede to Princess Wilhelmina, 1789&ndash;95', blurb='Cipher letters of the States envoy in Berlin to Princess Wilhelmina of Orange (KHA A32-545&ndash;548). The 1789&ndash;92 letters were deciphered at the time; their marked nomenclator of 386 numbers was rebuilt here from the interlinear glosses and checked on held-out runs (62% against 10% by chance). Ten solid pages of plain number groups of 1792&ndash;95 have no decipherment and fit neither that code nor the 1782 Grand Chiffre.', quote='&ldquo;en citron le reste non valeur&rdquo;', rights='Koninklijk Huisarchief, The Hague, via Koninklijke Verzamelingen'),
@@ -5431,6 +5441,7 @@ IMAGES['genova1458'] = None
 IMAGES['gradi1461'] = None
 IMAGES['montefeltro1458'] = None
 IMAGES['ottocarretto1458'] = None
+IMAGES['cotta1453'] = None
 IMAGES['tranchedini1451'] = None
 IMAGES['brandolini1453'] = None
 IMAGES['majesty1624'] = None
@@ -5475,6 +5486,7 @@ IMAGES['huyson1547'] = None
 IMAGES['wasowicz1662'] = None
 IMAGES['tokyo1932'] = None
 IMAGES['moscowmeteo1940'] = None
+IMAGES['sanguszko1771'] = ('sanguszko1771_cipher.jpg', 'Folio 153, cipher lines C08&ndash;C09 (left part) with the decipherment of the time above them: wyrwznie sie zamowsk iego, honnet ome pour ne pas wo[us]', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 288/5 (folio 153), via DECODE R7523')
 IMAGES['sanguszko445'] = ('sanguszko445_cipher.jpg', 'P1, lines 1.14&ndash;1.19: two-digit pairs with the clear words upewniwszy, do, &#380;&#261;da abym y sam, do prestania', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 406/1 (image P1), via DECODE R7531')
 IMAGES['asang1662'] = ('asang1662_cipher.jpg', 'The first lines of the front: groups of three or four strokes, no word division', 'Archiwum Narodowe w Krakowie, Archiwum Sanguszk&oacute;w 134/8 (front), via DECODE R7513')
 IMAGES['sega1590'] = ('sega1590_cipher.jpg', 'The enciphered passage on f. 17r: digit pairs with vowel signs', 'Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32 f. 17r, via DECODE R5612')

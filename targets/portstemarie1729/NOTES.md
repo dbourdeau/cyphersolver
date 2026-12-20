@@ -1,6 +1,6 @@
 # Port Sainte-Marie spy report, c. July 1729 (catalogue 826)
 
-Status: read in part (116 of 141 groups directly valued, 0.823; 18 more filled from the sense, 7 without a value), key rebuilt from the glossed siblings in the same file. Recounted strictly on 12 Nov 2026; earlier "134 of 141, 95%, read" counted the 18 context-filled groups as read.
+Status: read in part (88 of 106 cipher words read, 0.830; 126 of 141 groups carry a glossed value, 0.894; 19 Dec 2026), key rebuilt from the glossed siblings in the same file. Every remaining hole is a group glossed nowhere in the surviving correspondence (no key material). Before 19 Dec 2026: 116 of 141 groups (0.823); the strict recount of 12 Nov 2026 had corrected an earlier "134 of 141, 95%, read" that counted the context-filled groups as read.
 
 Huntington Library, William Blathwayt papers addenda, mssBLA 191, p. 5 (HDL p15150coll7 id 61005;
 compound object 61008). Enclosure to a covering letter to the Duke of Newcastle of 8 Aug 1729. French,
@@ -20,25 +20,60 @@ numerical one-part code (groups 1-1370), alphabetical: syllables, words and name
    460 fe (fe-re-z), 84 apres, 1152 vos, 1210 six (between 1209 cinq and 1211 sept), 805 obligation,
    285 di, 711 maine (se-maine-s), 1250 separator.
 
-## Reading (`texts/p5_reading.md`, strict marking)
+## Reading (`texts/p5_reading.md`, strict marking, 19 Dec 2026)
 
 L'[?obligation] que je vous ai, Milord, est bien grande pour votre lettre du [6]. J'y ai répondu ce [?six] de [?m]ars
-à la première adresse. Quand vous me [?fe]rez sçavoir, comme je [?di]s, [il s']agit [?après] le départ du [274], car
-Monsieur Keene ne m'avoit [rien dit], mais il [254] a aucun [?ordre] des [?maine]s pour moi [937] [?dans] l'affaire
-passée. Je [?lu]i ai fait [?trouver / ?tain] bon [1052] ce, sans qu'il m'ait jamais dit ce [726] je pouvois faire pour le
-mieux à l'accommodement. [836]es je [?ig]nore [?vos] intentions, et je serai inutile [?dans] l'[?ig]norance. Mandez-moi
-donc quelque [?ordre] pour ma [?conduite] ...
+à la première adr[es]se. Quand vous me [?ferez] sçavoi[r] comme je [?do]is agi[r] après le départ du [214]. Car Monsieur
+Keene m'aime, mais il n'a aucun ordre des se[?maine]s pour moi, quoyque dans l'affaire passée je lui ai fait [1118] bon
+[1052]ce, sans qu'il m'ait jamais dit ce que je pouvois faire pour le mieux à l'accommodement. [836]es je [?ig]nore [?vos]
+intentions, et je serai inutile dans l'[?ig]norance. Mandés-moi donc quelque ordre pour ma [?conduite] ...
 
 English (words in [?...] are filled from the sense only and count as unread): The [?obligation] I owe you, my Lord, is
-very great for your letter of the [?]. I answered it this [?sixth] of [?M]arch at the first address. When you let me know,
-as I say, it concerns [what follows] [?after] the departure of [?], for Mr Keene had [told] me nothing, and there has been no
-order for me for [?weeks] [?] in the past affair. I [?got him] to [?find / ?"tain"] good [?] this, without his ever telling
-me what I could do for the best towards the accommodation. [?] I do not know your intentions, and I shall be useless in [?]
-ignorance. Send me then some [?order] for my [?conduct] ...
+very great for your letter of the [?]. I answered it this [?sixth] of [?M]arch at the first address. [I await the time]
+when you [?will] let me know how I [?must] act after the departure of the [?]. For Mr Keene is fond of me, but he has no
+order for me these [?weeks], although in the past affair I did him [?] good [?service], without his ever telling me what
+I could do for the best towards the accommodation. [?] I do not [?know] [?your] intentions, and I shall be useless in this
+[?ignorance]. Send me then some order for my [?conduct] ...
 
-The agent complains that Benjamin Keene (British envoy in Madrid) leaves him without orders during the
-accommodation (the Treaty of Seville talks) and asks Newcastle for instructions. Same agent and code as the
-29 June letter, which asks for a new cipher, an address and money.
+The agent complains that Benjamin Keene (British envoy in Madrid), though well disposed to him, leaves him without
+orders during the accommodation (the Treaty of Seville talks) and asks Newcastle for instructions. Same agent and code
+as the 29 June letter, which asks for a new cipher, an address and money, and as the 11 Aug letter (below).
+
+## Sibling sweep and new glosses, 19 Dec 2026
+
+An AI agent for the maintainers, one reader, on the Huntington IIIF images (3000 px; hdl.huntington.org).
+
+- Listed all 195 items of the Blathwayt addenda through the CONTENTdm API and looked at every page of the items not
+  used before that have cipher or come from Port Sainte-Marie: mssBLA 179 (Pareti, 1725), 184, 185, 186, 192, 193.
+- **The cipher sheet filed in mssBLA 185 (HDL 61081; the item is catalogued "Jan 1728") belongs to the letter of
+  11 Aug 1729 (mssBLA 192, HDL 61085-61088).** That clear letter puts in square brackets the passages that were sent
+  in code: "je n'ai pu trouver aucun secours dans Monsieur Kenne quoyque le temps d'avoir besoin des autres ne soit pas
+  passé pour lui", "auprès de Monsieur Patigno", "moyennant son affection pour moi", "Sans les Garnisons mis en caution
+  par avance c'est inutile d'esperer de rien faire de concluant ... quand on voudra l'apliquer". The sheet 61081 has
+  exactly these passages in code with an interlinear decipherment, and the glosses agree word for word with the clear
+  letter (the code leaves out "Monsieur" before Kenne). The clear letter is independent of the glosses, so it checks
+  them. Transcribed in `pairs_C.tsv` (12 lines, 113 glossed groups).
+- Values this gives the report: **275 dans** (2 tokens), **84 aprez**, **666 lu** (lu-i: the pair 666 576 as in the
+  report's "je lui ai"), **937 quoyque** (between 932 quelque and the end of the Q block), and 754 n', 926 que again.
+- mssBLA 179 p. 6 (HDL 61122, Pareti, 7 June 1725, same code): **816 ordre** ("commencé à négocier avec ordre et
+  pouvoir secret de la Reine"; 2 tokens in the report).
+- mssBLA 194 l. 5 (HDL 60893): **65 aime** ("il n'aime pas de faire la première proposition"). This folder had 65 =
+  avoit from 60918 l. 2; on the image that group is 69 (the second figure is this hand's tailed 9, as in 599 on the
+  same line), so `pairs_B.tsv` now reads 69 avoit. The report's "Monsieur Ken-ne m'[65]" is "m'aime"; the old
+  "ne m'avoit [rien]" used 756 twice and supplied a word.
+- **1250 is a stop**: glossed with a dash on HDL 60907 l. 4 and l. 15, where the clear copy 60903 has a full stop
+  ("ma bonne envie. c'est icy"). It is not a word and is printed as a full stop.
+- 1118: "trouver" is dropped as a proposal, the writer spells it 1137 941 (trouve-r) on 61081. The group stays open.
+- No new value: mssBLA 186 (Madrid, 13 Sept 1728) has two unglossed code lines in the same code (737 278 822 1109 506
+  758 = Monsieur de Patigno) without any open group of the report; 184 is a partial decipherment with 1240-1290 left as
+  numbers; 192 has no code; 193 is a wrapper. None of 805, 6, 1210, 689, 460, 285, 214, 711, 1118, 1052, 836, 585, 1152,
+  222 occurs glossed or in clear in any item.
+- Issue #2377 readings checked and applied: L6.1 214, L6.10 754, L9.11 926 (`ct_p5.txt`, `texts/p5_transcription.txt`).
+- Measured: 126 of 141 groups glossed (`decode.py`, was 116); 88 of 106 cipher words read, 18 holes, 0.830
+  (`research/reading_audit/v10_relabel.py` measure on `texts/p5_reading.md`; the reading line of 16 Nov measured 80
+  words and 32 holes, 0.714). `texts/key.md` is now written by `make_key.py` (393 glossed values).
+- No held-out test was run on the added values: they are contemporary glosses, not values rebuilt here, and the
+  glosses of 61081 are checked against the clear letter of 11 Aug.
 
 ## Group 1118: two values on record
 
@@ -114,19 +149,28 @@ The same leaf in `newcastle1729` already has both L6 readings; Andrew Beling's d
 
 Not applied: `ct_p5.txt`, `texts/key.md`, the counts and the read share are unchanged (116 of 141, 0.823). If L6.10 and L9.11 are accepted, 754 = n and 926 = que are already rows of the key, so the count would be 118 of 141 (0.837), still well short of 95% of the groups, so the class would not change; 214 has no key value, so it would stay open as 274 is.
 
+## Transcription doubts
+
+- 386 (L1.11, first figure overwritten) - read: 386 est; checked: image, decode; the decode gives "est" in "Milord, est bien grande".
+- 1201 (L2.10, on a blot) - read: 1201 y; checked: image, decode; "J'y ai répondu".
+- 214 (L6.1) - read: 214 (was 274); checked: image (19 Dec 2026), decode (unglossed either way, [214] in the reading), independent transcription (issue #2377).
+- 754 (L6.10) - read: 754 n (was 254); checked: image, decode, independent transcription (issue #2377); "il n'a aucun".
+- 926 (L9.11) - read: 926 que (was 726); checked: image, decode, independent transcription (issue #2377); first figure with a long descender like the 9s of 929 on the same line; Beling read 726; close call.
+- 275 (L7.10, L12.6) - read: 275 dans; checked: image, decode ("dans l'affaire", "dans l'ignorance"); the 7 has the angular turn of this hand.
+
 ## Remaining gaps
 
-- 18 tokens (15 codes) filled from context only, counted as holes: 805 obligation, 585 ig (2), 275 dans (2), 222 conduite, 816 ordre (2), 666 lu, 1118 (trouver or tain, see above), 689 m, 460 fe, 84 apres, 1152 vos, 1210 six, 285 di, 711 maine, and 1250 as separator - blocker: open-codes; none is glossed in the siblings transcribed here; the duplicate folder finds glosses for 84 and 816 in other letters (not re-checked on the images), for 275 and 666 by reading a digit differently or from a blotted group, and none for the others
-- 7 groups with no value: 6 (a number, date of Newcastle's letter), 274 (a name or d-word after "départ du"), 254, 937, 1052, 726, 836 - blocker: open-codes; not glossed in any sibling here, alphabetical neighbours narrow them only to a letter range (the duplicate folder reads the digits of 60919 L11 as 937 = monsieur, which this folder reads 737; not settled on the image), mssBLA 184 and 186 are unglossed
+- 15 word-holes on 14 groups glossed nowhere: 805 (obligation), 6 (a day), 1210 (six), 689 (m-ars), 460 (fe-rez), 285 (do-is), 214, 711 (se-maine-s), 1118, 1052 (servi-ce?), 836 (pr-ès?), 585 (ig-nore, ig-norance), 1152 (vos), 222 (conduite) - blocker: no-key-material; every item of mssBLA 170-195 catalogued as in cipher, and every Port Sainte-Marie letter, was examined on the images (19 Dec 2026) and none glosses or writes them in clear; 1118's one gloss ("tain", mssBLA 194) does not read here; the code book is lost; no print or DECODE record
+- 3 emended words on glossed groups: adr[es]se (ad-ri-se), sçavoi[r] (1038 sçavoi), agi[r] (58 agit) - blocker: no-key-material; only the lost code book could show whether the groups stand for the whole words
 
 ## Escalation
 
-- [x] siblings: all glossed letters in mssBLA 187-191 used here (60887, 60907-60909, 60917-60920, 60963); mssBLA 185, 194 and 179 are glossed too and are used in `../newcastle1729/` only
-- [x] clear-pages: the 21 July clear letter and the 4 Aug clear copy (60903-60904, `../newcastle1729/`) checked; nothing from the report
-- [x] known-keys: no other key of this series is known (not on DECODE); the siblings are the key source
-- [x] print: none found, no printed edition; the duplicate folder searched HMC Polwarth, Coxe's Kings of Spain and Walpole and the TNA and BL catalogues, 11 Nov 2026
-- [x] key-rebuild: alphabetical bracketing of every gap (`pairs_zinf.tsv`; `../newcastle1729/slots.py`); it gives the 18 context-filled tokens, which count as holes
-- [x] retry: decode re-run on the strict count 12 Nov 2026 (116 of 141); retry possible if further Port Sainte-Marie letters are digitised (mssBLA 185-195 not all)
+- [x] siblings: all glossed items used: mssBLA 187-190 (60887, 60907-60909, 60917-60920, 60963) and, since 19 Dec 2026, the 185 cipher sheet (61081, the 11 Aug 1729 letter), 179 p. 6 (61122), 194 (60893); 184, 186 (same code, unglossed), 192, 193 checked, no value
+- [x] clear-pages: the 21 July clear letter, the 4 Aug clear copy (60903-60904) and the 11 Aug clear letter (mssBLA 192, 61085-61088, the clear text of the 61081 code) checked; nothing from the report
+- [x] known-keys: no key of this series is known (not on DECODE); the siblings are the key source
+- [x] print: none found; the duplicate folder searched HMC Polwarth I-V, Coxe's Kings of Spain and Walpole and the TNA and BL catalogues, 11 Nov 2026
+- [x] key-rebuild: alphabetical bracketing of every gap (`pairs_zinf.tsv`; `../newcastle1729/slots.py`); proposals count as holes
+- [x] retry: decode and reading re-run 19 Dec 2026 (126 of 141 groups, 88 of 106 words); retry only if new Port Sainte-Marie material appears (e.g. the forwarded originals in SP 94 or the Newcastle papers, not searched here)
 
 ## Duplicate folder
 

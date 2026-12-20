@@ -295,7 +295,7 @@ His "human review" is his own check with AI tools, not a second independent read
 ## Remaining gaps
 
 - No. 214: 12 groups with digits hidden in the binding on frames 0415 and 0417 - blocker: needs-physical-access; no second copy on M31 rolls 5-7; the volume itself or another copy of the despatch would restore them.
-- Nos. 188 and 214: 36 code numbers with no value in the frozen table (37 with group 1290 of the April 1799 passage, frame 0364; recounted 15 Nov 2026 from `readings/marked_*.tsv`; partly legible groups not counted) (1097, 864, 126, 314, 22, 197, 1355, 646, 766, 713, 983, 426 and others) - blocker: open-codes; none occurs a second time with a decipherment in any page found; context values are given where the sense allows and marked.
+- Nos. 188 and 214: 36 code numbers with no value in the frozen table (37 with group 1290 of the April 1799 passage, frame 0364; recounted 15 Nov 2026 from `readings/marked_*.tsv`; partly legible groups not counted) (1097, 864, 126, 314, 22, 197, 1355, 646, 766, 713, 983, 426 and others) - blocker: open-codes; none occurs a second time with a decipherment in any page found; context values are given where the sense allows and marked. The film's interlined copies seen only at overview size (Nos. 181, 269, frames 0306-0307) and the 1785-86 Code No. 8 letters have not been transcribed for them (Escalation, "next").
 
 ## Escalation
 
@@ -305,6 +305,21 @@ His "human review" is his own check with AI tools, not a second independent read
 - [x] print: Naval Documents vols. 2 and 4, American State Papers, the Pickering calendar, F. L. Humphreys 1917 and Tomokiyo's Cryptiana (describes the 994 code, gives no key) checked; Lasry's GL.htm (the three repository copies) grepped 24 Nov 2026 for Humphrey: no hit; Naval Documents vols. 1 and 5-7, Humphreys's papers at Yale and the books by Whitaker, Lyon and DeConde not checked.
 - [x] key-rebuild: 3,368 pairs, 686 groups; held-out test passed; second pass of six crib pages after the test.
 - [x] retry: every open group searched in all transcriptions and both machine readings of every code page; corrections after the test applied; no reading of No. 214 changed, No. 188 gained "now".
+- [x] retry, 19 Dec 2026 (wave 2, cloud session without a browser): open groups re-searched in every transcription in
+  this folder (one new occurrence, 533 at M31-006-0127 R04, gloss not legible: no value); DECODE searched (Humphreys,
+  Jefferson, Pickering: no record of this code); a numbering structure looked for (alphabetical rank against
+  `n mod k`, k = 2-399: best |rho| 0.17, no bracketing possible). No count changed: 377 of 424 groups, 224 of 281 sure
+  words. Not reached from that session: catalog.archives.gov (refused by the session's network policy),
+  founders.archives.gov (bot check, empty 202), www.loc.gov and HathiTrust (Cloudflare / blocked), the archive.org
+  full-text servers. These need Chrome or another session; none is unavailable for good.
+- [ ] next, untried (each could give values for open groups; none has been done):
+  (1) transcribe group by group the interlined copies seen only at overview size: No. 181 triplicate (M31 roll 5
+  frame 0264, 19 groups), the April-May 1799 despatch (0306-0307, 10+ groups) and No. 269 (M31 roll 6 frames
+  0273-0275, 40 groups); (2) the 1785-86 Adams-Jefferson letters in Code No. 8 (ciphertext with Jefferson's decodings
+  in the Jefferson Papers at the Library of Congress, decoded texts in Founders Online), if the identification of the
+  code with Code No. 8 holds; (3) ask the Papers of Thomas Jefferson for the partial Code No. 8 key (a contact for
+  Daniel to decide); (4) Humphreys's papers at Yale and the New Haven Museum for drafts or letterbook copies of Nos. 188
+  and 214 (would also restore the 12 binding groups).
 
 ## Transcription doubts
 
@@ -329,3 +344,9 @@ His "human review" is his own check with AI tools, not a second independent read
   they are kept as a record.
 
 Credit: Andrew Beling, with AI agents (Claude Opus 5.5), 14 November 2026.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- The partial Code No. 8 key held by the Papers of Thomas Jefferson is listed as an avenue only; no request is to be sent for now.

@@ -1,6 +1,8 @@
 # Kauderbach (The Hague) to Friedrich August II, 1754-58 — KHA Prins Willem V inv. 201
 
-Status: in progress. Nine letters read; R1954 decoded, not read (reading audit, 22 Oct 2026).
+Status: read in part, open avenues (20 Dec 2026, round 30). All ten letters read in part or read by the strict read bar: 2,638 of 2,969 cipher words (0.889); R2079 reaches 0.95, R1043 is lowest (0.804); R1954 read in part (0.876, was decoded, not read). Before: 0.81 (groups in the nine letters then counted); the strict count over those nine was 0.870. Open avenues: the image check of the marked words (DECODE login) and the Dresden original for what stays garbled.
+
+**20 Dec 2026, round 30.** (1) Key: 49 = *per* (was *sa*), item 10. (2) Re-measured: the `read_share` values stored for the nine letters (0.904-0.986) predated the 16 Nov marking of emendations; by the strict count they were 0.789-0.949. (3) Clear words of the copies that `mark_emendations.py` had bracketed (R1044's quoted clause *que l'interet de la Republique ...*, R1958 *ici*, the date line, *l'on est generalement*) marked ⟨ ⟩ with a `measure: clear_markup` line and left out of the count. (4) Reader emendations reverted where the key gives a word as written (list in profile step of 20 Dec): e.g. R1044 *que loin d'en agir ainsi elle avoit fait* (the reading had *que [l'Angleterre] agir[oit] ainsi [qu']elle*), *n'a peut etre jamais eu*, *craint que ... n'en prenne*; R2078 *qu'ont roulé*, *pour requerir*; R1958 *Il m'ajouta*, *comme [e]lles pourroient* (the reading had *iroient*); R1043 *l'ambr.* (the writer's abbreviation, three times). (5) Three transcriber-flagged doubts settled by the decode (## Transcription doubts). (6) R1954: seven stray-digit placements corrected (`trans/R1954_r30.txt`, `|` boundaries, no digit changed) and a new marked reading `read/R1954_reading.md` (English `read/R1954_en.md`); it replaces `read/R1954_partial_reading.md`, which is kept. (7) Sigla identified from context (## Sigla). Not done: no image could be looked at (DECODE answers with its login page; no copy on disk), so no transcription digit outside the flagged doubts was changed; `emendations.tsv` and `read/R*.txt` are the 16 Nov state and not regenerated.
 
 **23 Oct 2026, re-read (REREAD_BRIEF, batch b29)**: R1954 still **decoded, not read**. The 314 digits the September
 transcription marked uncertain were resolved by a French 5-gram beam over the look-alike pairs and checked by eye
@@ -46,7 +48,7 @@ abbreviations inside the runs (`E.M.`, `C./.`, `Q./.`, `M./.`, `S./.`, `J./.`, `
    code, not a running key.
 4. Digits 5 and 8 are never inside a code group: dropping them (single-digit nulls) gives a clean 2-digit phase
    (IC 2.72 vs 2.10; 4-phase 0.155/0.161 vs 0.103/0.103). Code table after re-alignment (`align.py`, Viterbi
-   pair model with skip penalty): first digit in {0,1,2,3,4,6,7,9}, second in {1,2,3,4,6,7,9}; ~50 codes in real use.
+   pair model with skip penalty): first digit in {0,1,2,3,4,6,7,9}, second in {1,2,3,4,6,7,9}, with 0 also second in 10, 20, 30, 40, 60, 90 (`key.json`; never 5 or 8); ~50 codes in real use.
    The same pair profile in every letter: one key for 1754-58.
 5. Letter-homophonic solves (quadgram coordinate ascent, validated on synthetic French at 98% with 2% noise and
    through the full digit pipeline) fail on the real stream (-4.7 to -5.1 per token vs -3.9 synthetic); German,
@@ -86,6 +88,8 @@ abbreviations inside the runs (`E.M.`, `C./.`, `Q./.`, `M./.`, `S./.`, `J./.`, `
    in both reading files and in the write-up (summary, R2080 and R1043 extracts). Still to correct in the shared
    files: `decode_updates/decryptions/R1043.txt` and `R2080.txt` repeat the old wording.
 
+10. **Code 49 = per (20 Dec 2026).** The 16 Nov audit found the readings printing *per* at five of the ten uses of 49. Rechecked over all uses: 49 = *per* gives *permissent* and *persistant* (R2078; *les pr[...] persistant toujours a ne vouloir traiter que de bouche*, read *s'obstinant* before), *esperance* (R2079), *permettant* (R2080), *desespere* (R2081), *persuadé* (R1958, *je pouvois etre persuadé*, read *assuré* before) and *s'[a]perçoit* (R1954); *sa* gives a word once (R1958 *ne s'afectiona*), now a hole. `key.json` changed, every `read/machine_R*.txt` regenerated (only the 49 places differ). The change is after the 11 Oct validation and not covered by it. The 1761 key R936 has *per* nowhere, which is why the annealer, fitted onto its vocabulary, could not find it.
+
 ## Verification 5, 23 Oct 2026
 
 Plain-bar check (French 1754-56): R2078, R1958, R2079 and R1043 had been scored on `read/R*.txt` whole (heading line,
@@ -108,16 +112,71 @@ Nothing was changed in the key, the transcriptions or the readings, so the audit
 
 **Marked on 16 Nov 2026.** `mark_emendations.py` (new) aligns each of the nine `read/R*_reading.md` with `read/machine_R*.txt` and puts square brackets round every letter of the reading that the machine decryption does not give; a word with half or more of its letters not given is bracketed whole. It checks that the text without brackets is unchanged. Marked: R2078 41 places (39 words of 352), R1958 14 (13 of 165), R2079 10 (10 of 174), R2080 43 (43 of 365), R1959 5 (5 of 118), R2081 25 (25 of 261), R2082 8 (7 of 125), R1044 23 (23 of 195), R1043 42 (37 of 289): 211 places in 202 of 2,044 words. This exact alignment replaces the estimate of about 240 words above. Each file got one header line explaining the marks and the three spelling conventions that are not marked (a doubled consonant, m for n before p, b or m, s for z: 59 letters). Not markable: 378 letters of the machine decryptions that the readings leave out, some inside words and some in stretches the reading gives as `[...]`; they are listed in `emendations.tsv` as dropped. Left unmarked: `read/R1954_partial_reading.md` (37 words differ from `trans/R1954_b29.txt` decoded; the folder has no machine file for that transcription), and the older hand readings `read/R*.txt`, which carry the same wording without marks. With each marked word counted as a hole (`research/reading_audit/v2_score.py`), the hole rates are: R2078 0.065 before, 0.165 after; R1958 0.041, 0.107; R2079 0.020, 0.070; R2080 0.017, 0.126; R1959 0.015, 0.052; R2081 0.029, 0.111; R2082 0.028, 0.077; R1044 0.035, 0.132; R1043 0.096, 0.200. All nine are now over 0.05; the states in `profile.json` were not changed.
 
+## Sigla
+
+Clear signs inside the cipher runs (written as letters with ./.), identified from their contexts in all ten letters (20 Dec 2026).
+The 1761 table R936 gives other meanings (S Holland agrees; there Q is Russia, P Denmark, T England, U France), so these are
+from context only.
+
+- [S./.] Holland, the States of Holland: *l'assemblée de S.* (R2080, R2082), *S. ne pouvant plus porter elle seule tout le fardeau*,
+  *S. ne veut ni ne peut plus longtems faire les avances* (R2080); plural *les S.* the Dutch (R1954 *les S. courront ... les plus grands
+  risques ... dans les fonds de C.*, R2081). Settled (as in 1761).
+- [Q./.] France (DECODE's R1044 transcribes the same sign G.): *Kniphausen declame plus fortement a Compiegne contre les P. que Q. meme*
+  (R2081: the Prussian envoy at the French court), *l'ambassadeur de Q.* (R1959, R2082), *humilier Q.* (R2082), *faire consentir Q. au
+  secours de six mille hommes*, *de B. ou de Q.* (R1954), *n'en prenne pretexte pour tomber ... sur les Pais Bas* (R1044). Settled.
+- [P./.] England (*P.I.* in R1044): *P. abandonnera le continent, et qu'elle ne sacrifiera pas ses avantages* (R2082), *tant de prises en
+  Europe* (R1044), *l'exemple de P.* (Yorke, R1958), *entre ladite T. et P.* (R1954). Settled.
+- [U./.] the Princess Governess (Anne of Hanover): *U. poussera l'augmentation avec la derniere vigueur* (R2082), *ils soupconnent U. de ne
+  vouloir pas elle meme ... elle qui se trouve genée* (R2081), *la tranquilite de U. dans la situation ... ou elle se trouve* (R1954).
+  Probable. In R1954 *infraction des [U./.]z* it is another sign (probably *traitez*).
+- [Y./.] traité: *son Y. sera renouvellé*, *le renouvellement des Y. de subsides* (R2079), *un Y. de subside* (R1958, R1959). Settled.
+- [Z./.] troupes (*l'augmentation des Z.*, R2079). Probable.
+- [M./.] probably Prussia: *les Q. contredisent la pretendue negociation avec M.; ... quelque tentative aupres de ce prince* (R2081),
+  *les partisans M. ... n'attribuent qu'à ce prince la moderation de G.* (R1044). [E.M.] probably its king (*E.M. a ecrit au roi son maitre
+  une lettre de sa propre main*, R2082; *E.M. est en negociation avec P.*, R1959, Aug 1755, before the Westminster Convention). Probable.
+- [J./. C./.] probably the court of Vienna (*les P. sont aussi peu contens de J.C. que des S.*, R2081). [J./.] a court (*sa J.*, R2082;
+  *les dispositions de J.*, R1959). Probable.
+- [E. C./.] the King of Great Britain (*une declaration formelle de la part du E.C. que ce monarque n'exigera de S. que ...*, R1954). Probable.
+- [T./.], [C./.] after *sa*: the court (or sovereign) of the minister named (*Yorke ... obtenir de sa T.*, *l'ambr y attend ... les instructions
+  de sa C.*, R1954); [C./.] elsewhere in R1954 England (*les fonds de C.*, *s'animera pour C.*); [B./.] England (*rompre en visiere a B., qui
+  ... s'en vengera sur son commerce*; *gagner B. de vitesse*). The transcriber marked these letter forms uncertain in this hand. Not settled.
+- [W./.] (R1954, *les representations ... que W. a faites au comte d'Afry*): a Dutch speaker, perhaps the Grand Pensionary. Not settled.
+
+## Transcription doubts
+
+Every digit the transcribers marked uncertain in the nine letters other than R1954 (`d?` in trans/ and decode/ files, outside clear text)
+was tried with its look-alike against the reading (20 Dec 2026, decode check; no image could be opened: DECODE login expired).
+R1954's 314 doubts were settled on 23 Oct 2026 (`trans/R1954_b29.txt`, `trans/R1954_b29_corrections.tsv`, seven on the images).
+
+- 1 (trans/R2079.txt l. 26, 61?) - read: 64 (*dans*); checked: decode; *qui hans leurs principes* becomes *qui dans leurs principes*; image not seen
+- 8 (trans/R2081.txt l. 42, 28?) - read: 20 (*rien*); checked: decode; *ne ru precipiter* becomes *ne rien precipiter*; image not seen
+- 0 (decode/DOC_R1044 l. 47, 0?) - read: 8 (a null); checked: decode, transcription (DECODE's own mark); *af reres* becomes *affaires*; image not seen
+- 2 (trans/R2080.txt l. 34, 2?) - read: 2 as written; checked: decode; 7 gives no word (*prein·umer*)
+- 7 (trans/R2081.txt l. 43, 7?) - read: 7 as written; checked: decode; 1 gives *teoutes*, no better
+- the other flagged digits (R1958 7, R2079 3, R2080 10, R1959 6, R2081 9, R2082 1, DECODE R1043/R1044/R2078 in cipher runs) - read: as written; checked: decode; the look-alike changes no word of the reading
+
 ## Remaining gaps
 
-- R1954 (March 1756, 1,621 groups): decoded, not read - blocker: needs-physical-access; re-read 23 Oct 2026 (b29): uncertain digits resolved, seven places corrected on the images, partial reading 0.549; the remaining runs (f. 2 ll. 6, 8, 13; f. 4 ll. 6-10, 17-25) read legibly but do not decode, copyist slips; the original in HStA Dresden is not online
-- nomenclator names left as code letters ([C./.], [Q./.], [S./.] ...) - blocker: no-key-material; the 1761 key R936 does not carry this table's names
+- Marked words in all ten readings (331 holes of 2,969 cipher words) - blocker: workable; mostly a figure taken for its look-alike (41/71, 09/69, 14/44, 1/7, 0/6) or a group miscopied, plus letters the readers supplied; each needs the DECODE image (login expired on 20 Dec 2026, no copy on disk); a slip of the copyist stays a hole (key rebuilt here, so the one-digit rule does not apply)
+- R1954 unread runs (f. 2: after *d'Afry* 2 words, *qui s[…]*, *de [… 5] entre ladite*; ff. 3-4: *a son […]*, *l'autre […]*; f. 4: six short runs, about 10 words) - blocker: workable; image check of the digits first; what stays garbled needs the Dresden original (HStA Dresden, Geheimes Kabinett, not online)
+- Code 21 where *inte* is wanted (R1954, four words) and 13 = *re* (R1043, R1044) - blocker: workable; a homophone or a copyist's habit; adopt only with the images or a 1754-58 sibling key
+- Sigla [W./.] and the R1954 signs [T./.], [C./.], [B./.]; [E.M.], [J./.], [M./.] probable only - blocker: no-key-material; read from context (## Sigla); no nomenclator of 1754-58 known, the 1761 table R936 gives other meanings
 
 ## Escalation
 
-- [x] siblings: all ten records of KHA Prins Willem V inv. 201 decoded with one key
+- [x] siblings: all ten records of KHA Prins Willem V inv. 201 decoded with one key; 20 Dec 2026 sigla read across all ten
 - [x] clear-pages: 23 Oct (b29): R1954's four DECODE images and record checked; the clear passages are the copy's own (Hessian courier, N. 21), no decipherment on the record
-- [x] known-keys: Kauderbach's 1761 key R936 (vocabulary only; numbers differ)
-- [x] print: 19 Sept web search found no printed decipherment of Kauderbach's cipher (not repeated 23 Oct); the originals are in HStA Dresden (not online)
-- [x] key-rebuild: table recovered by annealing
-- [x] retry: 23 Oct (b29): R1954 uncertain digits resolved and checked on the images, partial reading written (`read/R1954_reread_log.md`)
+- [x] known-keys: Kauderbach's 1761 key R936 (vocabulary only; numbers differ); its sigla table compared with the 1754-58 contexts (## Sigla)
+- [x] print: 19 Sept and 20 Dec 2026 web searches found no printed decipherment or calendar of Kauderbach's 1754-56 despatches; the originals are in HStA Dresden (not online)
+- [x] key-rebuild: table recovered by annealing; 20 Dec 2026 49 = per from the readings
+- [ ] retry: the image check of the marked words (DECODE login; this session had none)
+
+## Sources that needed Chrome or a login
+
+- DECODE (de-crypt.org) image and record pages: 302 to the login page on 20 Dec 2026 (cookie expired). Next session: a DECODE login (Claude in Chrome) to fetch `ImagesList?showmaster=records&fk_id=<rec>` for the image check.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- Code 49 = per, the three doubts settled from the decode, and the open-avenues write-up are accepted as disclosed on the page (no held-out test covers 49 = per; doubts not checked on images). A held-out test of the extended key stays an open avenue.
