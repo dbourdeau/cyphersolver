@@ -1,6 +1,23 @@
 # Alonso Sánchez (Venice) to Charles V, 1522 — RAH Salazar 9/23–9/26, DECODE R9593–R9657
 
 Status: in progress
+**20 Dec 2026, December pass (Claude, AI agent; `dec2026/README.md`)**: **27 code values from R9613's decipherment
+entered in `key_codes.tsv`** (tag `dec2026`): R9614's reading aligned with the decipherment of the same letter, each pairing
+tested against the group's slot in the nomenclator's alphabetical order (16 of the pairings were minimumnz's trial,
+`r9610/court.md`); `ref` Italia, `hod` Rey de Inglaterra, `pod` manera, `nid` negocia-, `xec` consulta-, `ni` mucho (also
+under R9621's own decipherment), `reg` junta, `hac` quiere, `ci` doze and 18 more; `mif` = *Papa?* entered as sense and
+slot only (its words stay probable); `vun`, `zoc`, `muc` left out (slot contradicts). **Not covered by the R9632 held-out
+test** (not frozen and measured anew: a `tools/holdout/` test needs the freeze pushed first). Applied to the code-group
+holes of R9607, R9610, R9640, R9647 where they build the sentence (46 places, `dec2026/*_reading.txt`; 24 places left):
+sure words 1,121 -> 1,130, 691 -> 693, 702 -> 712, 653 -> 666. **R9621 read** from the decipherment written under its
+cipher on f. 56r (missed by the r2i triage; 45/45 cipher words, checked against the cipher). **R9637 decoded, not read**
+(imaged after all; 13 lines transcribed sign by sign). R9635's *bastar* and *tenido* regraded as read on the full-size
+image. **DECODE's full-size images were served to a plain script without a login** on this date; every not-attempted
+record is imaged except R9654 (R9606, R9637, R9655 included). The Lope Hurtado records are worked in
+`targets/lopehurtado`. **fraction_read measured for the first time: 5,995 of 8,232 cipher words of the counted texts =
+0.728** (strict, sure words only; R9593, R9653, R9637 decoded, not read, not counted); on the same basis before this pass
+0.722. The 0.75 of 23 Oct was an estimate on another basis. 40 Sánchez records remain not attempted; the look-alike
+words of the five sign-transcribed letters need a person's blind sign check (owner rule of #917).
 **23 Oct 2026, r2o (Claude Opus 5.5)**: **CSP Spain 2 rechecked entry by entry** (british-history.ac.uk, nos. 380-515
 with date and Salazar folio): R9593 (5 March) is not calendared; **R9594 (15 March, A. 23 ff. 73-75v) = no. 396**, which
 Bergenroth abstracted from a contemporary decipherment in the Gayangos papers while calling the cipher "not extant" (it
@@ -424,13 +441,14 @@ Closed items (moved out of Remaining gaps):
 
 - R9610 f. 133v.1, 4, 27 and R9614 f. 210r.22, [the two sons](r9610/README.md) - blocker: open-codes. Check x versus xa on P2 and cu against other dated letters. The court copy omits the date.
 - R9653 f. 299v, [November trial](r9610/genoa.md) - blocker: open-codes. Check xug, zi, nu and bravsa against the deciphered paragraph catalogued at A-26 f. 306 (RAH no. 3385). The second paragraph still has qef, a stain and disputed signs on lines 8–10.
-- R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026)
-- R9635 four uncertain words of the decipherment ([?bastar], [?tenido], [?Menorami], [?Lucerna]) - blocker: illegible; cramped court hand at DECODE's resolution
+- R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date) - blocker: needs-physical-access; f. 300v only as faint bleed-through, R9654 not imaged on DECODE (rechecked 23 Oct 2026); 20 Dec 2026: both R9653 images rechecked at full size, f. 300v only mirrored bleed-through, R9654 still no files
+- R9635 three uncertain words of the decipherment ([?devia], written *dema*, l. 12; [?Menorami]; [?Lucerna]) - blocker: illegible; regraded 20 Dec 2026 on a 1:1 crop of the full-size image, where *bastar* and *tenido* read; the name and the place are not identified
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
-- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud (probable presente), la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2
-- the other Sánchez records of 9/23-9/26, 47 records besides R9610 (some duplicates: R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9607, R9608, R9609, R9611, R9612, R9614, R9615, R9616, R9617, R9618, R9619, R9620, R9621, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9637, R9638, R9639, R9640, R9643, R9647, R9651, R9655, R9657 - blocker: not-attempted; no decipherment imaged (r2i); R9594 is next in date order (5 pp., = CSP 396, whose decipherment is in the Gayangos papers); each readable sign by sign with the key as R9593 was
-- R9614 45 dagger and 151 unresolved words, R9640 85 dagger and 239 unresolved words (ff. 140r-141r without a second pass), R9647 119 dagger words - blocker: not-attempted; the label slips of R9614 are settled by the sign plates of 25 Nov 2026 (PR #1204), but 69 + 12 of their places were seen by the AI agent alone; a person's blind check of those places, of R9640 ff. 140r-141r and of R9647 on the DECODE images is not done; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table, not of the transcription
-- Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656 - blocker: no-key-material; a third cipher, finals p/z absent from Sánchez's key; groups not in Tomokiyo's Juan Manuel table (see the lopehurtado1522 target)
+- R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud (probable presente), la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2; 20 Dec 2026: la = platica (from R9613) does not fit its two places here, and no other open group is among the dec2026 values
+- the other Sánchez records of 9/23-9/26, 40 records (some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651, R9655 - blocker: not-attempted; all imaged on DECODE and served full size without a login (20 Dec 2026; `dec2026/README.md` section 5), each readable sign by sign with the key as R9607 was; R9621 (read from its own decipherment) and R9637 (decoded, not read) were attempted on 20 Dec and leave this list; R9657 is Lope Hurtado's (lot-2 triage) and moves to that item; R9594 = CSP 396 (decipherment in the Gayangos papers), R9632 has a water-damaged decipherment at Salazar A-25 ff. 206-208 (`../sanchez1523/august_key_check.md`), neither imaged
+- R9607, R9610, R9614, R9640, R9647: code groups absent from the key (about 120 groups at 235 places, an upper bound: some are spelled fragments) - blocker: open-codes; 46 places filled on 20 Dec 2026 from R9613's decipherment (`dec2026/README.md`), 24 left where those values do not build the sentence; the rest met once or twice with no decipherment (lif, dud, lud, dug, him, nof, tac, vug, sod, seb ...)
+- R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w}) or reading after one sign is relabelled ({w†}) - blocker: not-attempted; they count as holes until a person checks the signs blind on the DECODE images (owner rule of #917: an AI's choice between look-alike shapes counts as probable). The full-size images are now served without a login, so the check is workable but needs a person; R9614's words are also given by R9613's decipherment (same letter). Earlier: the R9614 sign plates of 25 Nov 2026 (PR #1204) settle the y/l and figure-eight labels, 69 + 12 of their places seen by the AI agent alone; R9640 ff. 140r-141r have no second pass; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table
+- Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656, and R9657 - blocker: no-key-material (for this target); a third cipher, not Sánchez's; R9634-R9656 are worked in their own target, `targets/lopehurtado` (key rebuilt from a contemporary decipherment, with its own gaps), and are not this target's documents; R9657 (Lope Hurtado by Dudout's lot-2 triage) is not yet in that target's list
 
 ## Escalation
 - [x] siblings: R9603-R9657 metadata tabulated; R9605 facing decipherment aligned; R9648 examined
@@ -443,6 +461,10 @@ Closed items (moved out of Remaining gaps):
 - [x] key-rebuild: 23 Oct 2026 (r2o) - gim = suyos and fef = toda adopted on every occurrence; ril = lansquenetes? flagged
 - [x] retry: 23 Oct 2026 (r2o) - R9593 read sign by sign on line crops at 2-3.5x (decoded, not read, 0.614)
 - [x] retry: 23 Oct 2026 (r2i) - R9635 tear read in the cipher of f. 20r; all 52 Sánchez records of R9593-R9657 fetched and every image opened; decipherments of R9613 (ff. 206-207) and R9641 (ff. 187-188, under R9642) found and read
+- [x] key-rebuild: 20 Dec 2026 - R9614 aligned with R9613's decipherment, 27 values entered with an alphabetical-slot check (dec2026/README.md); not covered by the held-out test
+- [x] retry: 20 Dec 2026 - the dec2026 values tried on every code-group hole of R9593, R9607, R9610, R9640, R9647 and R9653 (46 places filled); R9635's uncertain words regraded on the full-size image
+- [x] clear-pages: 20 Dec 2026 - R9621's decipherment found under its cipher (f. 56r) and read; R9606's first image has a clear page on the left (f. 43v), probably the end of R9605's decipherment (ff. 42-43), not read here
+- [x] siblings: 20 Dec 2026 - DECODE images rechecked for every unread record (R9606, R9637, R9655 imaged; R9654 not); Lope Hurtado records referred to targets/lopehurtado
 
 ## R9607 read in part, and the key measured on a held-out passage, 12 Nov 2026 (Brice Dudout)
 

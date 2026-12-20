@@ -2250,7 +2250,7 @@
    "key": {
     "file": "targets/sanchez1522/key_codes.tsv",
     "lang": "ES",
-    "how": "Tomokiyo's key plus c-block numerals added here"
+    "how": "Tomokiyo's key plus c-block numerals and values from contemporary decipherments added here (R9635, R9641; 20 Dec 2026: 27 values from R9614 aligned with R9613's decipherment, tag dec2026 in the key file)"
    },
    "cite": "Tomokiyo, cryptiana, Sept 2025",
    "fields": {
@@ -2392,6 +2392,44 @@
       "start_year": 1522,
       "start_month": 10,
       "start_day": 22
+     }
+    },
+    "R9621": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "20 Dec 2026: the record's single image carries the decipherment of the time under the six cipher lines of f. 56r (the record's 'Inline Cleartext' is that decipherment, not only a clear close). Alonso Sánchez to the Grand Chancellor, Venice, 19 July 1522 (clear date). Read from the decipherment and checked word for word against the cipher with Tomokiyo's key (credit his key; he printed the reading in 2025).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9621_reading.md"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9621_decifrado_f56r.txt",
+      "targets/sanchez1522/R9621_cipher.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Mercurino di Gattinara (Grand Chancellor)",
+      "start_year": 1522,
+      "start_month": 7,
+      "start_day": 19
+     }
+    },
+    "R9637": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "20 Dec 2026: clear date at the foot 'en venecia a xij de octubre 1522' and note 'es treslado de otra' (a copy). One page of cipher, transcribed here sign by sign and decoded with Tomokiyo's key (decoded, not read); offered as a transcription only.",
+     "reading": null,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/sanchez1522/R9637_signs.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 12
      }
     }
    }
