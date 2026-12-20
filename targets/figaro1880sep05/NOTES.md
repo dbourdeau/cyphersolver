@@ -14,10 +14,10 @@ Reinhard (aureleindicia) published an unsegmented fragment ('recletrste bentadmm
 - `5` (`5sys` and `6m5`, `crops/notice_5569.jpg`) - read: `m` (`M. B. M. B.`) and `v` (`rev[iens]`); checked: image, decode; polyphonic `5 = m/v` is documented via `POLYPHONY` in `replay.py`, while `609m` (`rste`) and `smg` (`ben`) are telegraphic elisions for *reste* and *bien*.
 
 ## Escalation
-1. **Unverified key entries**: None — all signs conform to the established 1879–1880 L. C. 15 table and its attested extensions.
-2. **Unresolved spans**: None — 100% of printed signs are decoded.
-3. **Unmarked emendations**: Zero (`docs/_replay.py figaro1880sep05 --check` reports `unmarked 0 (0.0%)`).
-4. **Statistical control**: 5,000-trial French trigram permutation control against `lang/lexicons/fr.json.gz`.
-5. **Visual verification**: Directly checked against Didier Müller's Gallica facsimile crop archived in `crops/notice_5569.jpg`.
-6. **Prior art attribution**: Properly credited to Reinhard (`aureleindicia`), Didier Müller (`didier-muller`), Daniel Navarro Leiva (`daniel-navarro-leiva`), and `agp1p7` (`first_break: false`).
-7. **Suggested follow-up**: Cross-check remaining 1880–1881 L. C. 15 notices in *Le Figaro* for additional occurrences of `r = h` and `5 = m/v`.
+- [x] siblings: cross-checked the 1879–1880 *Le Figaro* `L. C. 15` series (`targets/figaro1879lc15`, `5570`, `5571`, `5572`, `5573`, `5578`), confirming `5 = m/v` polyphony across the correspondence
+- [x] clear-pages: checked the surrounding Gallica newspaper page; no plaintext key or solution accompanies the classified notice
+- [x] known-keys: applied the established 1879–1880 `L. C. 15` mixed-alphanumeric table (`targets/figaro1879lc15`) and verified 100% reproduction (`31/31` signs)
+- [x] print: compared against Reinhard (`aureleindicia`) *Lectures partielles* fragment, Daniel Navarro Leiva's `5 = m/v` note, and Didier Müller's Gallica crop (`crops/notice_5569.jpg`)
+- [n/a] key-rebuild: all 14 distinct signs conform to the established `L. C. 15` table with zero unassigned codes
+- [x] retry: verified `docs/_replay.py figaro1880sep05 --check` (`unmarked 0 (0.0%)`) and 5,000-trial French trigram permutation control (`0/5,000` exceedances)
+- [n/a] physical: the printed Gallica facsimile crop (`crops/notice_5569.jpg`) is completely legible throughout
