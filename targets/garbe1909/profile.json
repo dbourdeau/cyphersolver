@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "target": "garbe1909",
+  "title": "Roman numeral cipher postcard from Doberan to Erna Garbe, 2 April 1909 (HCPortal 946, catalogue 7205)",
+  "documents": [
+    {
+      "id": "hcportal946",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel collection, HCPortal 946, cpc_1909-04-02_DE_Doberan_DE_Reddelich_ernagarbe-01",
+      "date": "1909-04-02",
+      "year": 1909,
+      "country": "Germany",
+      "route": "El... (Doberan) -> Fräulein Erna Garbe (Reddelich)",
+      "places": {
+        "from": "Bad Doberan",
+        "to": "Reddelich"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear text of the cipher passage on the card. Prior third-party solution in JOPPA5/hcsolve (ciphers/hcp-946/SOLUTION.md) checked here directly against the 3469x2298 master scan."
+      },
+      "length": {
+        "tokens": 14,
+        "distinct": 10,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2899/cpc_1909-04-02_DE_Doberan_DE_Reddelich_ernagarbe-01_adr.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 14 underlined Roman numerals transcribed directly from the 3469x2298 master scan."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Ordered Roman numeral A=I..Z=XXV substitution (25-letter German alphabet merging I/J=IX), with dots separating numerals and ',-' separating words.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 10,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Downloaded the 3469x2298 master scan of HCPortal 946 and cropped the two Roman numeral lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Verified the ordered 25-letter German Roman numeral index (I=A..XIX=T, merging I/J=IX) reading 'Am Sonn-tag Abend'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "first_break": false,
+    "key_evidence": "Strict alphabetical Roman numeral index (0 free parameters) yielding 'Am Sonntag Abend ????' right after the 2 April 1909 Friday postmark (4 April 1909 was Sunday).",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict physical line-word count (4 exact of 4 line-words = 1.0000; 3 rejoined German words)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Independent master-scan transcription, replay verification, and 5,000-trial control of HCPortal 946, with AI assistance (Gemini)."
+      },
+      {
+        "who": "pavuk",
+        "role": "prior solution",
+        "date": "2026-11-03",
+        "note": "Prior third-party solution published in JOPPA5/hcsolve (ciphers/hcp-946/SOLUTION.md)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal946",
+        "label": "2-line German Roman numeral cipher message on postcard to Erna Garbe, 2 April 1909",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 4,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Brief German appointment query written on Friday 2 April 1909 asking 'On Sunday evening????' ('Am Sonntag Abend ????')."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
