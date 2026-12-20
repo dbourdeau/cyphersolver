@@ -21,7 +21,7 @@ I used `bourdeaux1808/dudout/inv319-fr/scripts/mesure_fr.py` (score = LCS of dec
 | 57/1806 | 0.8302 | 106 | 0.4149 |
 | 94/1807 | 0.8065 | 62 | 0.4737 |
 
-This matches the published figures exactly (TABLE-FR-v1 gives 0.7017 / 0.6916; opus gives 0.6102 / 0.5915). Note: the repo's `targets/bourdeaux1806/verify.py` currently fails an assertion (line 29). `decryption.tsv` was not regenerated after a transcription fix to `476"`. I did not touch it.
+This matches the published figures exactly (TABLE-FR-v1 gives 0.7017 / 0.6916; opus gives 0.6102 / 0.5915). (An earlier draft said `targets/bourdeaux1806/verify.py` failed an assertion; the maintainers' review of 20 Dec 2026 found that it passes on this branch and on main, printing 0.8302 and 0.8065, so the failure was probably in a stale worktree.)
 
 ## 3. New cipher/clear pairs (transcribed here)
 
@@ -184,7 +184,6 @@ Bracketing therefore gives a rough letter range at best, and the readings show i
 * All transcriptions are by eye from scans and are single-pass. Marks are the main error source: `"` vs `v` vs unmarked, and `:` vs `;`.
 * 430 entries rest on one witness, and 211 codes have conflicting alignments, mostly homophone-heavy syllables and copy variants (the clerk copies paraphrase in places).
 * Within-section order is weak, so unseen codes cannot be guessed.
-* The 1806 `verify.py` assertion failure is pre-existing; the repo maintainer needs to regenerate `decryption.tsv`.
 * I did not transcribe the 14 untouched pairs (§5); that is the next step.
 
 ## Files

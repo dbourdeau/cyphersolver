@@ -1,6 +1,6 @@
 # penaranda1649: extension K2c of the Albornoz embassy cipher, from the Count of Peñaranda's letters of 1649-1650 (AHNOB Osuna)
 
-Status: **key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (76.0 % sure words, under the 95 % bar; `letter_E/`). Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time.** One letter that has none, letter E of PARES 3939339, is **read in part** (76.0 % sure words, under the 95 % bar; `letter_E/`). Class: not read (decoded, not read) for the key and the measured letter. Method: key recovered based on adjacent plaintext. No `reading_review` is recorded and none is claimed.
 
 Credit: Archivo Histórico de la Nobleza (Toledo), fondo Osuna, via PARES (images consulted, **none in this folder**; text transcriptions with unit and image numbers only). The decipherments of the time that accompany each letter are the reference. The base cipher K2 is `targets/albornoz1648` (Brice Dudout, merged); this folder only extends it. Transcriptions, K2c and measure: Brice Dudout with Claude agents.
 
@@ -53,7 +53,7 @@ K2c is the K2 table (cipher of the Albornoz embassy, 1648-49) plus the K2b addit
 - [x] siblings - the letters of PARES 3939339, 3939341 and 3939349 were inventoried; the Grana letters of 1650 (PARES 3939362) use another numeric key and are not here.
 - [x] clear-pages - every letter used has its decipherment of the time; the measure is made against it.
 - [x] known-keys - K2 and K2b of `albornoz1648` are the base; K1 of the Rome 1643-45 family is behind them.
-- [n/a] print - printed editions of the Osuna correspondence not searched.
+- [ ] print - printed editions of the Osuna correspondence not searched (open avenue).
 - [n/a] key-rebuild - the extension is read off aligned pairs, with the base key given.
 - [n/a] retry - no second measure on the held-out letter, by the rule of the PREREG.
 

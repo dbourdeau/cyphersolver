@@ -59,6 +59,7 @@ No earlier decipherment found:
 - Loen, *Consilia et negotia politica* (1725) and Cuhn, *Mémoires et négociations secrètes* (1789) come from the
   Munich Camerarius papers and the reports to Frederick V; no sign they print the Oxenstierna letters.
 - Riksarkivet's Oxenstierna letter database sits behind a CAPTCHA; not searched.
+- Key material found 19 Dec 2026, not yet tried here: a worked cipher-and-plain copy of the "Resolution donnee en Gallia a Mr Bellin" (1625; two-digit letter homophones 16-86, three-digit codes 2xx-7xx) in Riksarkivet, Skrivelser till konungen, 1133.07/29, R0002224 images 85-88 ([research/sweep_2026-12-19_riksarkivet_skrivelser/key_leads.json](../../research/sweep_2026-12-19_riksarkivet_skrivelser/key_leads.json), PR #2834). It may settle 628 and 701.
 
 ## Remaining gaps
 - codes 628 and 701 (one occurrence each) - blocker: no-key-material; alphabetical ranges Palatinatus-Papista and Propositio-Regnum, no second occurrence; the Kassel copybook would settle them

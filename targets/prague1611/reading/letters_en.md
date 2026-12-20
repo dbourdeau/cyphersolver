@@ -25,17 +25,18 @@ would be forestalled. Your Princely Highness's most humble [servant].
 
 ## Letter 3 (fol. 5r)
 
-Twelve places remain open after the 18 December comparison. Each bracket with a question mark below
+Fifteen places remain open after the 18 December comparison and the round-18 review (20 Dec 2026), which holds
+*in*, *ins* and *es* (words 34, 62, 81) as doubtful. Word 81, *es* before *müst*, has no English word of its own. Each bracket with a question mark below
 corresponds to one doubtful place in [the German](letter3_de.md). The brackets give possible
 meanings. The evidence for the negative in *no end* is particularly weak. Four readers working
 without the decode read *bey* where the proposed reading has *kein*.
 
 Little advice is given to the Emperor [by?] our ministers towards an [amicable?] [reconciliation?]
 with the King, malice or imprudence being the cause. I fear the intrigues will have [no?] end,
-since some [lords?] do very well [out of them?]. [Malart?] has obtained a fief in Savoy worth
+since some [lords?] do very well [out of them?]. [Malart?] has obtained a fief [in?] Savoy worth
 70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The Landgrave of
 Leuchtenberg conducts everything alone, as they say, much without the Emperor's knowledge.
-He would [gladly?] see the Emperor go into the Empire. It will now be very hard for others to
+He would [gladly?] see the Emperor go [into?] the Empire. It will now be very hard for others to
 go on [serving?] at this court in [such?] circumstances. [One?] would almost have to fall into
 disgrace or at least into suspicion either with the Emperor (through the fault and flattery of
 certain people) or with the whole House of Austria. The union of the other lands with these
@@ -53,8 +54,11 @@ The corresponding German entries, in **English sentence order**, are numbered in
 | 26 | Herrn | lords |
 | 28 | darbey | out of them |
 | 30 | Malart (code 15) | Malart |
+| 34 | in | in |
 | 58 | gern | gladly |
+| 62 | ins | into |
 | 80 | zu dienen | serving |
 | 73 | solcher | such |
+| 81 | es | (expletive, not translated) |
 | 83 | einer | one |
 | 110 | differirt | put off |

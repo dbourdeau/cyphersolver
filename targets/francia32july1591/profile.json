@@ -255,6 +255,11 @@
    }
   ],
   "key_file": "key.tsv",
-  "notes": "Catalogue 881 remains open. DECODE status N/A for both records; no attached decipherment. Full article and remaining Meister key checks are listed under Escalation in NOTES.md."
+  "notes": "Catalogue 881 remains open. DECODE status N/A for both records; no attached decipherment. Full article and remaining Meister key checks are listed under Escalation in NOTES.md.",
+  "credits": [
+   {"who": "benhammersley", "role": "solution", "covers": "partial key", "note": "Partial two-digit homophonic key for the July passages, recovered from the ciphertext alone; both excerpts decoded, not read (PR #2617)", "date": "2026-12-19", "source": "https://github.com/dbourdeau/cyphersolver/pull/2617", "published": true},
+   {"who": "prabal", "role": "transcription", "note": "Ciphertext rows of R5618 f. 184v and R5620 f. 190r (targets/sega1590/francia32/transcription/), issue #823", "source": "https://github.com/dbourdeau/cyphersolver/issues/823", "published": true},
+   {"who": "decode", "role": "pointer", "note": "Records R5618 and R5620 (Francia 32 images; status N/A, no attached decipherment)", "source": "https://de-crypt.org/decrypt-web/RecordsView/5620"}
+  ]
  }
 }

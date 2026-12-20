@@ -199,6 +199,12 @@
         "statistical test"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2895, AI agent review): verify_sadler_1628.py rerun (38 tokens + {203}, ledger 8/8); fraction_read set to 31/33 = 0.939 with the Sadler dispatch (was 0.92, 23/25, the 1628 Wrangel lines only); grade B reading_review recorded on the Sadler text.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -245,10 +251,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.92,
+    "fraction_read": 0.939,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt: 25 cipher words, 23 read, 2 holes ([h]inten, D[o]rff), by research/reading_audit/v10_relabel.py measure_text",
+    "fraction_read_source": "31 of 33 cipher words: reading.txt 25 cipher words, 23 read, 2 holes ([h]inten, D[o]rff), by research/reading_audit/v10_relabel.py measure_text; plus the Sadler dispatch of 2 Oct 1628 (PR #2895), 8 of 8 in word_ledger_sadler_1628.tsv (verify_sadler_1628.py). Combined at the round-18 review, 20 Dec 2026.",
     "codes_open": {
       "open": 0,
       "total": 35,
@@ -319,7 +325,13 @@
         "language": "de",
         "state": "read",
         "read_share": 1.0,
-        "summary": "Sadler relays field orders during the autumn 1628 Prussian campaign: if the enemy's main force cannot be hindered in its crossing without hazard, the commander shall join his troops with His Majesty."
+        "summary": "Sadler relays field orders during the autumn 1628 Prussian campaign: if the enemy's main force cannot be hindered in its crossing without hazard, the commander shall join his troops with His Majesty.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Eight cipher words decode with key.tsv plus 52/57=g, 107=z; 203 = Ihro Maj:t confirmed by the clear clause that follows. Image not opened."
+        }
       }
     ],
     "key_file": "key.tsv",

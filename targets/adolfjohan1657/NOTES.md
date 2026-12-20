@@ -59,4 +59,6 @@ All transcriptions were read from full-resolution Riksarkivet IIIF scans (`R7000
 - [x] clear-pages: read all surrounding clear German prose, dates, signatures (*Adolph Johan*), and Reval receipt endorsements (`00177–00182`, `00293–00295`).
 - [x] known-keys: compared directly against `targets/kock1655/key.tsv` (77/79 shared codes agree; 2 directly attested conflicting cells `27=NULL`, `109=NULL` plus inter-band gap nulls `21–29, 51–59`), `targets/cantersten1648/`, `targets/lilliecrona1657/`, `targets/ralamb1657/`, DECODE, and Cyphersolver (`E 1329`, `R7000017`: 0 prior entries).
 - [x] print: checked published correspondence of Magnus Gabriel De la Gardie and Prince Adolf Johan; no published decipherment of these two bare 1657–1658 cipher dispatches was found.
+- [n/a] key-rebuild: the kock1655 table is applied; 27 and 109 are nulls here, nothing unread remains in the intact text (added at the round-18 review, 20 Dec 2026).
+- [x] retry: every torn-margin word of image 00294 retried against the clerk's spacing; the paper is missing (added at the round-18 review, 20 Dec 2026).
 - [ ] archives: physical inspection of `SE/RA/720222/01/C/I/E 1329` at Riksarkivet Stockholm (or recipient copies in Reval) was not performed in person; all readings rely on the full-resolution IIIF scans.

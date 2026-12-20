@@ -163,14 +163,14 @@
         "role": "key or decipherment used",
         "date": "2019",
         "source": "https://ep.liu.se/ecp/158/011/ecp19158011.pdf",
-        "note": "Co-author with Tony Gaffney of HistoCrypt 2019 (ECP 158:011); Tony Gaffney recovered the 26-letter key (Cipherbrain, 10 Oct 2017) and should be credited under his own id once added to contributors.json on merge."
+        "note": "Co-author with Tony Gaffney of HistoCrypt 2019 (ECP 158:011); Tony Gaffney, who recovered the 26-letter key (Cipherbrain, 10 Oct 2017), is credited under his own id (gaffney)."
       },
       {
         "who": "norbert_cb",
         "role": "prior solution",
         "date": "2017-10",
         "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
-        "note": "Norbert Biermann (Cipherbrain Oct 2017 comments #4, #6, #10, #12), alongside Paolo Bonavoglia (not yet in contributors.json), refined the 7-line reading of img_21 re-checked in PRIOR_ART.md."
+        "note": "Norbert Biermann (Cipherbrain Oct 2017 comments #4, #6, #10, #12), alongside Paolo Bonavoglia (credited as bonavoglia), refined the 7-line reading of img_21 re-checked in PRIOR_ART.md."
       },
       {
         "who": "bosbach",
@@ -178,6 +178,20 @@
         "date": "2017-10",
         "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
         "note": "Thomas Bosbach (Cipherbrain Oct 2017 comment #18) identified EXTRACTS on line 7 of img_21, re-checked in PRIOR_ART.md."
+      },
+      {
+        "who": "gaffney",
+        "role": "key or decipherment used",
+        "date": "2017-10-10",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
+        "note": "Tony Gaffney recovered the 26-letter key from p. 127 (Cipherbrain, 10 Oct 2017; Gaffney & Schmeh, HistoCrypt 2019, ECP 158:011); added at merge (review round 18, PR #2696)."
+      },
+      {
+        "who": "bonavoglia",
+        "role": "prior solution",
+        "date": "2017-10",
+        "source": "https://scienceblogs.de/klausis-krypto-kolumne/2017/10/10/another-crypto-mystery-solved-tony-gaffney-has-broken-ernest-rinzis-encryption-code",
+        "note": "Paolo Bonavoglia refined the 2017 reading of the img_21 lines in the Cipherbrain comments; added at merge (review round 18, PR #2696)."
       }
     ],
     "validation": {
@@ -211,7 +225,13 @@
         "language": "it",
         "state": "read in part",
         "read_share": 1.0,
-        "summary": "Selected readable passages (301/301 words = 1.0 of the transcribed selection; dense background micro-script on the 8 web JPEGs is under the illegible blocker) across 8 leaves (1898-1904) in Italian and English: Rinzi's 1836 birth in Milan, Queen Victoria's death (1836-1901 = 65), prayers for eyesight ('buona vista'), work, vigour, and deliverance from debts on May 1898, Easter 1899, 3-4 Oct 1901, 1 Sept 1902, and 19 July 1904, and an anguished bilingual memorial on p. 127 for his wife Jessie Rinzi (died Saturday 27 Sept 1902 at 11:15 a.m., buried Fulham Cemetery Section 10 on Wednesday 1 Oct 1902 at 3 o'clock)."
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2696 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Italian and English prayers and dated entries read as sentences on the 8 online leaves with Gaffney's key; the p. 127 English column (HELP fixed) is coherent; digit values 5/6/7 rest on the page-1 index crops, dates check by weekday."
+        },
+        "summary": "Selected readable passages (301/301 words = 1.0 of the transcribed selection; dense background micro-script on the 8 web JPEGs is under the illegible blocker) across 8 leaves (1898-1904) in Italian and English: Rinzi's 1836 birth in Milan, Queen Victoria's death in 1901 (with Rinzi's age then, 1901-1836 = 65), prayers for eyesight ('buona vista'), work, vigour, and deliverance from debts on May 1898, Easter 1899, 3-4 Oct 1901, 1 Sept 1902, and 19 July 1904, and an anguished bilingual memorial on p. 127 for his wife Jessie Rinzi (died Saturday 27 Sept 1902 at 11:15 a.m., buried Fulham Cemetery Section 10 on Wednesday 1 Oct 1902 at 3 o'clock)."
       }
     ],
     "key_file": "key.tsv"

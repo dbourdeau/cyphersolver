@@ -1,6 +1,6 @@
 # Charles XII to the Council of the Realm and to his envoys, Bender, 26 April 1710 (catalogue 599)
 
-Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
+Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target is 1,011 of 1,076 cipher words, 94.0%). Was read (Brice Dudout, 27 Oct 2026; 639 of 640 cipher groups read in their sense, 628 certain (by difference), 6 probable, 5 clerk's slips read from the sense, 1 unresolved (group 212); counted in groups, not words).
 
 Contributed by Brice Dudout (Europe chiffrée), 27 Oct 2026. Write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#stade-1710
@@ -151,6 +151,8 @@ AI agents compared the Rådet copy, fol. 83r, L01-L08 with the image: L01-L04 (4
 - Gyllenstierna 6 Nov 1710 (`reading_gyllenstierna_mullern.md`): 3 scribal-slip words (`296` for `269` in `<Relat-296>`, `110` for `119` in `<ederd>` for *Egard*, `143` for `144` in `<masures>` for *Mesures*) - blocker: illegible; confirmed on 4x zoom as miswritten by the clerk and kept literally as holes
 - Gyllenstierna 6 Nov 1710 (`reading_gyllenstierna_king.md`): 25 garbled or tentative cipher words marked in angle brackets and tabulated in `word_ledger_gyllenstierna_1710.tsv` - blocker: illegible; fast chancery hand, scribal slips, or compressed syllable groups on fols. 77v–80v
 
+The rest of the Stade file (Rep. 5a Nr. 670) holds further cipher letters not covered here; they are outside this target (catalogue 599, narrowed: fols. 76–80, 83–85 and 100–101 are covered; restored at the round-18 review, 20 Dec 2026).
+
 ## Escalation
 
 - [n/a] siblings: the rest of the file holds other letters, not covered here; the two copies of this letter were read against each other and cross-checked
@@ -173,6 +175,7 @@ Consolidated into `targets/stade1710/` per the one-key, one-entry rule (original
 1. **Gyllenstierna -> Chancery Councillor Gustaf Henrik von Müllern, Stade, 6 November 1710** (`fols. 100r–101r`, `aufn_0101–0102`): `135/136` (`99.26%`) cipher groups decoded (`transcription_gyllenstierna_mullern.txt` -> `decryption_gyllenstierna_mullern.txt`); **`41/44` (`93.2%`, 3 holes)** cipher words read (`reading_gyllenstierna_mullern.md`, `translation_gyllenstierna_mullern.md`).
 2. **Gyllenstierna -> King Charles XII, Stade, 6 November 1710** (`fols. 76r–80v`, `aufn_0077–0082`, fair copy; working draft `fols. 63r–72v`): `2,597/2,608` (`99.58%`) cipher groups decoded (`transcription_gyllenstierna_king.txt` -> `decryption_gyllenstierna_king.txt`); **`693/729` (`95.1%`, 36 holes)** cipher words read (`reading_gyllenstierna_king.md`, `translation_gyllenstierna_king.md`).
 3. **Combined Gyllenstierna 6 Nov 1710:** `2,732/2,744` (`99.56%`) cipher groups and `734/773` (`95.0%`, 39 holes) cipher words, tabulated run-by-run in `word_ledger_gyllenstierna_1710.tsv` and verified deterministically by `verify_gyllenstierna_1710.py`.
+4. **Whole target (round-18 review, 20 Dec 2026):** with Charles XII 26 Apr 1710 at `277/303` after the strict recount of issue #2510 (not 278), the three dispatches give `1,011/1,076` (`94.0%`) cipher words (`profile.json` fraction_read 0.940).
 
 ### K1710 key updates merged into `key.tsv` (`339 -> 356` entries)
 

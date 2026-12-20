@@ -1,6 +1,6 @@
 # timor1703: Timor (Lifau), 29 Sep 1703, governor Coelho Guerreiro to King Pedro II (AHU)
 
-Status: **key only, no new reading: the plaintext is the contemporary clear copy filed with the letter.** Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the clear copy "Copia da carta q escrevo a S. Mg.e" and a marginal decipherment in brown ink on m0073). No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key only, no new reading: the plaintext is the contemporary clear copy filed with the letter.** Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the clear copy "Copia da carta q escrevo a S. Mg.e" and a marginal decipherment in brown ink on m0073). No `reading_review` is recorded and none is claimed.
 
 Credit: the Arquivo Historico Ultramarino (Lisbon) for the file; the clerk who made the clear copy and the marginal decipherment at the time (name unknown) for the plaintext. Transcriptions, key and measure: Brice Dudout with Claude agents. **No image is in this folder:** the AHU images carry no explicit licence; text transcriptions only, with the shelfmark.
 

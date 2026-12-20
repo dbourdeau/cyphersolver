@@ -17,6 +17,8 @@ The public exhibition image was analysed and linked, not committed. No separatel
 
 The archive record is https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/z4hm036br5xt . It describes 53MD/1884 as a 230-folio volume of originals, minutes and copies, including the secret Berlin correspondence and decipherments of five letters from Périgord to Mirabeau. It provides an inventory PDF but no page scans.
 
+Dating and archive concordance (fauxnatty, issue #2831, 19 Dec 2026). The exhibition's 12 April 1787 is excluded by Mirabeau's itinerary: he left Berlin on 19 January 1787 and was at Tongres and Liège on 12-14 April 1787. The numbering "X" fits the Rheinsberg visit (as in the printed letter of 12 August 1786), so the favoured date is 12 August [1786]; Welschinger's 22 August for letter XII is probably a misprint. Concordance: former Prusse 16 = France 1884 = 53MD/1884; Prusse 40MD/14 (former Prusse 15) is a separate modern copy, microfilm 8609 (Prusse inventory p. 5 n. 1). The itinerary sources cited in the issue (Welschinger pp. 491, 493; *Lettres ... à un de ses amis*; Harsin 1954; *Histoire secrète* I p. 43) and the inventory note were not opened in the round 18 review (20 Dec 2026); the month on the leaf itself ("12 aout") was checked on the facsimile.
+
 ## Prior work
 
 Camille Desenclos and Clinet, *Art du chiffre* (MEAE, 2025), exhibit the page as undeciphered. Satoshi Tomokiyo, “Mirabeau's undecoded letter (1787?)”, 14 July 2026, transcribed the same 43 groups and reported no decipherment: https://cryptiana.blogspot.com/2026/07/mirabeaus-undecoded-letter-1787.html . Searches on the shelfmark, correspondents, dates and distinctive groups found no later reading or DECODE key.
@@ -55,10 +57,10 @@ No key value is confirmed. Nulls are unknown. No decipherment is asserted; the s
 
 ## Remaining gaps
 
-- All 43 values on f. 29r: no key material; 43 singleton groups are insufficient for ciphertext-only recovery of a large codebook.
-- F. 29v and the neighbouring cipher leaves: needs archive reproduction or physical access. Only f. 29r is online.
-- The five Périgord decipherments and any code table in 53MD/1884: needs archive reproduction or physical access; these are the best route to independent values.
-- The relationship among manuscript despatch X, printed letter XII, and Welschinger's 22 August date: unresolved until the neighbouring leaves and 40MD/14 (microfilm 8609) can be compared.
+- All 43 values on f. 29r - blocker: no-key-material; 43 singleton groups are insufficient for ciphertext-only recovery of a large codebook.
+- F. 29v and the neighbouring cipher leaves - blocker: needs-physical-access; only f. 29r is online.
+- The five Périgord decipherments and any code table in 53MD/1884 - blocker: needs-physical-access; these are the best route to independent values.
+- The relationship among manuscript despatch X, printed letter XII, and Welschinger's 22 August date - blocker: needs-physical-access; unresolved until the neighbouring leaves and 40MD/14 (microfilm 8609) can be compared.
 
 ## Escalation
 

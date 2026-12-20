@@ -1,6 +1,6 @@
 # noetzlin1907: Noetzlin to Limantour, Paris code telegrams of 1907 (catalogue 1457)
 
-Status: **decoded in part, not read.** The 1908 telegrams of the same correspondents have contemporary decode lists in the same fund; their values, carried back to 1907, cover 234 of the 335 code words (0.699). The pre-registered bar (0.85) is not met. Class: not read (decoded, not read). Method: key recovered based on plaintext from external sources (the contemporary decode lists). No `reading_review` is recorded and none is claimed. Not a new decipherment of the 1908 telegrams, which were decoded at the time.
+Status: in progress. **Decoded in part, not read.** The 1908 telegrams of the same correspondents have contemporary decode lists in the same fund; their values, carried back to 1907, cover 234 of the 335 code words (0.699). The pre-registered bar (0.85) is not met. Class: not read (decoded, not read). Method: key recovered based on plaintext from external sources (the contemporary decode lists). No `reading_review` is recorded and none is claimed. Not a new decipherment of the 1908 telegrams, which were decoded at the time.
 
 Credit: the Fondo CDLIV (Colección José Y. Limantour), Centro de Estudios de Historia de México (CEHM-Carso), which keeps the telegrams and the typed decode lists; the author of the lists, unknown, made at the time. Transcription of the lists and the measure: Brice Dudout with Claude agents. No image is in this folder: the viewer images are not under a licence we can pass on.
 

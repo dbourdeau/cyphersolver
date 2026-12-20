@@ -328,6 +328,12 @@
    "kind": "reading",
    "what": "Independent image and count check. Two glosses establish 68 = present before a vowel. Restored the clerk spelling facon for 577, withholding the doubtful word. New word ledger replaces the earlier integration count.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2906, AI agent review): verify_spans.py rerun (206 263/290, 207 98/102, 215 176/186; 537 of 578; no secure 107 or 209 in the 32 glossed files); the checked French of the three despatches read as sentences; the three author self-check reading_review blocks of 14 Nov replaced with the reviewer's grades (206 B, 207 A, 215 A); NOTES status kept at read in part, open avenues.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -392,9 +398,9 @@
     "summary": "Kerlérec denounces the cabal of the ordonnateur Rochemore and his officer allies, asks for a frigate and Swiss troops to send them to France, and warns that Indian trade goods have run out.",
     "reading_review": {
      "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-14",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
+     "by": "PR review of #2906 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "No. 206: readings/reading_fr_206_checked.txt read as sentences against readings/key_output_206.txt and the English: coherent French (the cabal, the friar for Havana, the frigate and 300 Swiss), 263 of 290 cipher words, 17 fold losses and 8 disputed forms bracketed in both languages; 'Il n'y a aucune marchandise sauvage, et libre' does not build and is rightly left uncertain in the English."
     },
     "read_share": 0.907,
     "note": "20 December. 263 of 290 cipher words. See readings/word_spans.tsv for the literal text and every exception. The French and English prose supply context. Earlier review applies to the earlier reading.",
@@ -412,10 +418,10 @@
     "language": "fr",
     "summary": "Kerlérec reports telling the officers that the Balize post no longer commands the river mouth, has two cannon left for signals, and is under orders to be evacuated at the sight of a certain number of enemies.",
     "reading_review": {
-     "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-14",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
+     "grade": "A",
+     "by": "PR review of #2906 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "No. 207: readings/reading_fr_207_checked.txt read as sentences: coherent (the Balize post out of range after the river's change of course), 98 of 102, the two fold holes marked; English follows."
     },
     "read_share": 0.961,
     "note": "20 December. 98 of 102 cipher words. See readings/word_spans.tsv for the literal text and every exception. The French and English prose supply context. Earlier review applies to the earlier reading.",
@@ -433,10 +439,10 @@
     "language": "fr",
     "summary": "The Choctaw nation (\"nearly half\", in the clear opening) is resolved to receive English traders for want of French goods; war is feared, the garrison is about 900 men short of 2,000 and gunpowder nearly gone.",
     "reading_review": {
-     "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-14",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by Andrew Beling's own AI agents (the working agent; not a person) before the rule of 14 Nov 2026, and merged in #586. Normalised French read against the English and the raw decode; doubtful groups rechecked on the image. A second AI agent of ours, not shown the readings, confirmed 30 of 30 key pairs and 42 of 42 sampled groups on the captures and reran the test; its corrections are applied. Not an outside check."
+     "grade": "A",
+     "by": "PR review of #2906 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "No. 215: readings/reading_fr_215_checked.txt read as sentences: coherent (Choctaw trade, 900 men short of 2,000, powder), 176 of 186, holes bracketed in both languages."
     },
     "read_share": 0.946,
     "note": "20 December. 176 of 186 cipher words. See readings/word_spans.tsv for the literal text and every exception. The French and English prose supply context. Earlier review applies to the earlier reading.",

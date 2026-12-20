@@ -268,10 +268,10 @@
   "key": "partial",
   "key_file": "key.tsv",
   "key_evidence": "A parallel text from outside the leaf: the French translation of the dispatch printed on 20 Nov 1884. The key gives خمسه and تمانيه where it has 5 and 8, from letters fixed in other words. No held-out passage was frozen before the key was made.",
-  "fraction_read": 0.95,
-  "fraction_read_unit": "tokens",
+  "fraction_read": 0.75,
+  "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "decryption.txt: 114 of 120 groups given a letter by the core values of key.tsv; the 6 groups that stand once are left as [nn]. By words (reading.md, strict count): 18 of 24 cipher words.",
+  "fraction_read_source": "reading.md, strict word count: 18 of 24 cipher words whole (a word with a supplied letter is a hole). By groups (decryption.txt): 114 of 120 groups given a letter by the core values of key.tsv; the 6 groups that stand once are left as [nn]. Headline set to the word count at merge (review round 18, PR #2915).",
   "verification": [
    "contemporary decipherment",
    "historical consistency"
@@ -337,7 +337,13 @@
     "holes": 6,
     "cipher_markup": "**",
     "summary": "From besieged Khartoum, Gordon tells the Mudir of Dongola that Khartoum is well, that he is to consider himself a Liwa as already written, and to keep the news coming; the two messengers are to be paid ten pounds, five each, Gordon having given them eight, and since they say they were given no wage for the journey each is to have fifteen pounds in all. Four identical cipher copies reached Dongola by Debbeh; the Mudir telegraphed their content on 15 Nov 1884 and Cairo's official paper printed it in French.",
-    "note": "read_share by the strict word rule over the cipher words only (bold in reading.md); the clear Arabic words are not counted. The 6 holes are words with one letter from a group that stands once; their sense is given by the 1884 translation. contemporary_fr.md is a translation of the decipherment of the time, not the decipherment itself. No reading_review yet: it is the reviewer's to record."
+    "note": "read_share by the strict word rule over the cipher words only (bold in reading.md); the clear Arabic words are not counted. The 6 holes are words with one letter from a group that stands once; their sense is given by the 1884 translation. contemporary_fr.md is a translation of the decipherment of the time, not the decipherment itself. Reading review recorded at merge (review round 18, PR #2915).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2915 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Replay reproduced (0 mismatches). The 20-value core key gives 114 of 120 groups as coherent colloquial chancery Arabic that matches the 1884 French translation sentence by sentence; the six singletons are one digit off the expected values, marked and not applied. Image checked at 1200 px on rows 1, 3-5 and the closing lines. B, not A: no Arabic reader has checked the reading or the clear words, and the six bracketed letters rest on the French."
+    }
    }
   ],
   "notes": "Model work, not checked by an Arabic reader. Next: the other three copies of the dispatch and Khalil Ibrahim's key (TNA PRO 30/57/4, Durham reading room), which would settle the six single values; an Arabic reader for reading.md and clear_words.md; the Moniteur Égyptien issue the Bosphore reprints. The 14 Nov 2026 conclusion that the note was probably a code is withdrawn (NOTES.md)."

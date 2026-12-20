@@ -297,6 +297,12 @@
    "kind": "transcription",
    "what": "The exam's line-by-line check of letters 1-2 on the image: letter 1's decipherment transcription corrected at three words ('zu' and 'et' struck on the page; 'genelar', not 'general'); two places left doubtful ('Es' in line 5; the decipherer's word for code 6 in letter 2's margin). Counts unchanged (the reading follows the cipher). Letter 3's twelve holes checked sign by sign against the frozen table: two (kein, darbey) turn on one doubtful cipher sign, eight are the encipherer's slips that only the decipherer's German settles (scripts/open_places.py).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2905, AI agent review): words.py, open_places.py, the exam's summarise.py and docs/_replay.py rerun (all reproduce). Conservative count applied: in, ins and es (words 34, 62, 81; one blind AI reader, two short words and one read with context) put back to gloss_probable in scripts/letter3_judgement.py and reading/letter3_words_judged.tsv; disen and künftigen stand. Letter 3 89/104 (0.856), target 345/360 (0.958); German and English mark the fifteen holes. Letter 3 reading_review replaced with the round-18 grade B; credit line for PR #2905 added.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -338,7 +344,7 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.9667,
+  "fraction_read": 0.9583,
   "fraction_read_method": "measured",
   "fraction_read_source": "reading/letter1_words.tsv, letter2_words.tsv, letter3_words.tsv (cipher words; read = given by the key, or by the decipherment beside it where that word is legible to a reader who had not seen the decode; scripts/words.py)",
   "verification": [
@@ -352,7 +358,7 @@
    "total": 8,
    "tokens_open": 1
   },
-  "notes": "Three counts per letter. By the key alone (frozen table; doubtful, corrected and later code words as holes): letter 1 0.706 (training), letter 2 0.766, letter 3 0.635 (66 of 104). fraction_read counts cipher words given by the key or by the decipherment of the time beside them (README Conventions, 19 Nov 2026): letters 1 and 2 102/102 and 154/154; letter 3 92/104, because 10 of its words are given neither by the key nor by a decipherment word that a blind reader could read (the cold check of 10 Dec 2026 compared three blind readings of the German; a fourth, of 18 Dec 2026, with the same hand's letter forms from letters 1-2 as a comparison alphabet, settled five of the fifteen it left; reading/letter3_words_judged.tsv, status gloss_probable). Counting those 10 as the post-decode reading gives them, letter 3 would be 102/104. The archive dates the file 1608 (ca.); Hurter dates letters 1-2 to 1611 from their content; letter 3's date is inferred from its content. No machine or AI reader passed an exam on this clerk's hand (18 Dec 2026, verification/kurrent_exam_2026-12-18), so the ten stay holes until a person who reads Kurrent reads them blind. validation.tsv carries only the signs of words the key itself gives (1,063 signs), so docs/_reading_verdict.py measures about 0.63 there: the key-alone share, by signs.",
+  "notes": "Three counts per letter. By the key alone (frozen table; doubtful, corrected and later code words as holes): letter 1 0.706 (training), letter 2 0.766, letter 3 0.635 (66 of 104). fraction_read counts cipher words given by the key or by the decipherment of the time beside them (README Conventions, 19 Nov 2026): letters 1 and 2 102/102 and 154/154; letter 3 89/104 (92/104 before the round-18 review of 20 Dec 2026, which counts in, ins and es as holes), because 13 of its words are given neither by the key nor by a decipherment word that a blind reader could read (the cold check of 10 Dec 2026 compared three blind readings of the German; a fourth, of 18 Dec 2026, with the same hand's letter forms from letters 1-2 as a comparison alphabet, agreed on five of the fifteen it left, of which disen and künftigen are counted; reading/letter3_words_judged.tsv, status gloss_probable). Counting those 13 as the post-decode reading gives them, letter 3 would be 102/104. The archive dates the file 1608 (ca.); Hurter dates letters 1-2 to 1611 from their content; letter 3's date is inferred from its content. No machine or AI reader passed an exam on this clerk's hand (18 Dec 2026, verification/kurrent_exam_2026-12-18), so the thirteen stay holes until a person who reads Kurrent reads them blind. validation.tsv carries only the signs of words the key itself gives (1,063 signs), so docs/_reading_verdict.py measures about 0.63 there: the key-alone share, by signs.",
   "credits": [
    {
     "who": "contemporary",
@@ -376,6 +382,13 @@
     "date": "2026-12-10",
     "note": "Andrew Beling, with AI agents: the cipher of the three letters transcribed, the table rebuilt from letter 1 and tested, letter 3's unprinted decipherment transcribed, and the date of lead 884 corrected to 1611 (PR #1686).",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1686"
+   },
+   {
+    "who": "ajbeling",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "Andrew Beling, with AI agents: letter 3 follow-up, a pre-registered blind reading of the clerk's German (five words agreed; two, disen and künftigen, counted at review), the Kurrent reader exam on letters 1-2, three corrections to letter 1's decipherment transcription, and the twelve doubtful places marked in German and English (PR #2905).",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2905"
    }
   ],
   "gaps": [
@@ -446,17 +459,16 @@
     "reading": "reading/letter3_de.md",
     "translation": "reading/letters_en.md",
     "language": "de",
-    "read_share": 0.8846,
+    "read_share": 0.8558,
     "cipher_words": 104,
-    "holes": 12,
+    "holes": 15,
     "summary": "The Emperor receives little advice on what may be reconciliation with the King. An unidentified person (code 15) has obtained a fief in Savoy worth 70,000 gold scudi. Leuchtenberg reportedly conducts affairs alone, often without the Emperor's knowledge. The last sentence mentions the next diet. The proposed postponement of the union depends on a doubtful verb.",
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent, maintainers' review of 10 Dec 2026, round 33; did not make the reading)",
-     "reader_kind": "model",
-     "date": "2026-12-10",
-     "note": "Builds sentences, which the English translation follows, but 17 of 104 cipher words are holes (15 decipherment words read only after the decode was seen, \"Herrn?\", code 15), spread over most sentences. No person has read it."
+     "by": "PR review of #2905 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "reading/letter3_de.md read as sentences against decryption/letter3_decode.tsv and reading/letters_en.md: builds German throughout, 92 of 104 (12 holes marked in both languages, numbered table); five words newly taken from one blind AI reading of the clerk's hand whose reader class failed the Kurrent exam (0.545 word accuracy), so in, es and ins are better held as probable; kein at word 20 remains doubtful against bey. Applied at merge (20 Dec 2026): in, ins and es counted as holes, letter 3 89 of 104."
     }
    }
   ],

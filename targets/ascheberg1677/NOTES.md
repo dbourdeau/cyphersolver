@@ -1,6 +1,6 @@
 # Notes — King Charles XI to Rutger von Ascheberg & Uggla (Uppsala UB `E 472`, 1677–1678)
 
-Status: read in part (215 of 230 cipher words, 0.935; key recovered based on adjacent plaintext)
+Status: read in part (214 of 230 cipher words, 0.930; key recovered based on adjacent plaintext)
 
 ## Archival source & how to obtain the scans
 

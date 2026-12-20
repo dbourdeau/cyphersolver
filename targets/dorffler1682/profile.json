@@ -581,7 +581,7 @@
     },
     {
       "id": "1685-03-09-v101p277",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101 (R0003595), image 277 right (cipher, 31 lines): the third of four pages with cipher in the despatch of Warsaw, 9 March 1685, which begins on image 276 right and ends on image 278 left; no catalogue entry for this volume",
       "date": "1685-03-09",
       "year": 1685,
@@ -1061,6 +1061,12 @@
       "kind": "reading",
       "what": "Issue #2692 (Jakub Frąckiewicz, with OpenAI Codex; the key and the interlinear gloss known): a numeric transcription and reading of the cipher passage of 14 January 1689, images 418 right and 419 left (19/102), not among the passages read here. Round 16 review: the issue's groups decoded with key.tsv + key_corrections.tsv reproduce its raw output; the full-size IIIF images show 77 (de) at L02 g2 and 151 (auss) at L03 g4 where the issue had 47 and 157 and proposed them as repairs, so leydet and auss stand as written; 10~ and 9~ are clipped at the binding; 131 (ta) for 231 (ein) in s[ein]em is a one-digit slip. Filed as p418/ (decode.py reproduces the decryption): 134 groups (73 distinct), 38 cipher words, 35 read (0.921), read in part. Mike German's one-pass transcription in research/dudout_dorffler1773/german2026 already held these digits and the gloss.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2730, AI agent review): work/verify.py and variants.py rerun in v101p277, p468 and p483 (202/210, 125/143, 189/212 reproduced); R01-R02 of image 277 checked on the Riksarkivet IIIF scan. The maintainers' conservative rule applied to the three new pages (second readings and one-digit clerk slips count as holes): v101p277 192/210 (0.914, read in part), p468 124/143 (0.867), p483 176/212 (0.830). Grade B reading_review recorded on the three texts. The older pages (p303, p326, p386, p540) are not recounted here; fraction_read (the seven passages of 10 Dec) unchanged.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1607,12 +1613,18 @@
         "reading": "v101p277/reading_1685-03-09.md",
         "translation": "v101p277/translation_1685-03-09.md",
         "language": "de",
-        "state": "read",
+        "state": "read in part",
         "summary": "The Imperial minister at Warsaw tells Dörffler he will get nowhere with empty hands, and reports the Queen's design, at Béthune's prompting, for an embassy to France: since Poland cannot raise the infantry for the coming campaign, the King of France is to be asked for it. To forestall this the Emperor and his allies should give a corps of eight to ten thousand men, and Charles XI the auxiliaries once promised under King Michael. The chief aim of the embassy is a marriage of Prince Jakub with a Mademoiselle de Bourbon; neither Sweden nor the Emperor could suffer a French queen in Poland, and he asks whether Dörffler has orders to work with him against it.",
-        "read_share": 0.962,
+        "read_share": 0.914,
         "cipher_words": 210,
-        "holes": 8,
-        "note": "Counted by v101p277/work/verify.py over v101p277/work/words.txt (E. K. Mt. as three words, clear words left out): 210 cipher words, 192 as the key gives them, 10 with a one-digit slip inside a word (gar 59 for 58, Methode 197 for 107, verantworten 299 for 209, Spesen 29 for 28, wolte 133 for 132, schlecht 41 for 42, darauss 33 for 32, würde 126 for 226, Alliirten 21 for 25, Printz 35 for 39), 8 holes: 4 that do not read (gen, the group read 361 where 261 Brandenburg is wanted, ta for ein, g for de) and 4 that read only with a reader's second reading of a doubtful digit (rathsamsten, gerechnet, bey, eine), counted as holes as probable. 202 of 210 (0.962). The figure depends on the slips: none counted, 192 of 210 (0.914). Two reviewing models are divided on the digit in the ink at three of them (197, 299, 133); with those three counted as holes, 199 of 210 (0.948), under the bar. Other variants (v101p277/work/variants.py): second readings counted as read 206 of 210 (0.981); the closing word die[ses], ended on the next page, as a hole 201 of 210 (0.957); hete as a hole 201 of 210 (0.957), which is one reviewing model's count; hete, verhutten and euserst as holes 199 of 210 (0.948); without the four half-words finished in clear 198 of 206 (0.961). One page of a despatch with cipher on four: images 276 right, 277 left and 278 left are not read."
+        "holes": 18,
+        "note": "Round-18 review (PR #2730, 20 Dec 2026), the maintainers' conservative rule: second readings and one-digit clerk slips count as holes: 192 of 210 (0.914), 18 holes (the 8 below and the 10 slips): read in part. The contributor's count follows. Counted by v101p277/work/verify.py over v101p277/work/words.txt (E. K. Mt. as three words, clear words left out): 210 cipher words, 192 as the key gives them, 10 with a one-digit slip inside a word (gar 59 for 58, Methode 197 for 107, verantworten 299 for 209, Spesen 29 for 28, wolte 133 for 132, schlecht 41 for 42, darauss 33 for 32, würde 126 for 226, Alliirten 21 for 25, Printz 35 for 39), 8 holes: 4 that do not read (gen, the group read 361 where 261 Brandenburg is wanted, ta for ein, g for de) and 4 that read only with a reader's second reading of a doubtful digit (rathsamsten, gerechnet, bey, eine), counted as holes as probable. 202 of 210 (0.962). The figure depends on the slips: none counted, 192 of 210 (0.914). Two reviewing models are divided on the digit in the ink at three of them (197, 299, 133); with those three counted as holes, 199 of 210 (0.948), under the bar. Other variants (v101p277/work/variants.py): second readings counted as read 206 of 210 (0.981); the closing word die[ses], ended on the next page, as a hole 201 of 210 (0.957); hete as a hole 201 of 210 (0.957), which is one reviewing model's count; hete, verhutten and euserst as holes 199 of 210 (0.948); without the four half-words finished in clear 198 of 206 (0.961). One page of a despatch with cipher on four: images 276 right, 277 left and 278 left are not read.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2730 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read p468 in full and the opening of v101p277: chancery German that builds sentences; holes at the ink blot, writer's slips and doubtful digits, all marked; second readings starred. work/verify.py exit 0 on all three, counts 202/210, 125/143, 189/212 reproduced. Checked R01-R02 of image 277 on the Riksarkivet IIIF scan. The clerk's interlinear decipherment is on the page."
+        }
       },
       {
         "doc": "1689-03-25-p468",
@@ -1624,10 +1636,16 @@
         "language": "de",
         "state": "read in part",
         "summary": "Sarnowski says the King went drinking with the Hungarian. At the last conference the Imperial minister Baron Zierowski reported that the Lithuanian Grand Hetman still holds out for the Pfalzgräfin's cause and will accept no statute of the Diet that prejudices her rights, but that the King may in the long run prove too heavy for him, above all if his division is drawn away to the Field Hetman Słuszka; the neighbouring powers should therefore help him, not with troops but with an advance of money.",
-        "read_share": 0.874,
+        "read_share": 0.867,
         "cipher_words": 143,
-        "holes": 18,
-        "note": "Counted by p468/work/verify.py over p468/work/words.txt (clear words left out): 143 cipher words, 124 as the key gives them with 223 wie (key_corrections.tsv), 1 with a one-digit slip inside a word (einzugehen 58 for 54), 18 holes: 11 that do not read or rest on a digit no reader could see (geqhn, gantlich, wun, wchser, mindlich, the two groups under the ink blot in succumbiren and unter, untergedrudruckt, succurren, gedied, and the closing Vermo, whose end on the next page reads 87.29 where 87.28 is wanted) and 7 that read only with a reader's second reading of a doubtful digit (Sarnowski, gehaltenen, Littausche, hielte, König, müssen, Commendo), counted as holes as probable. 125 of 143 (0.874): read in part. Variants (p468/work/variants.py): second readings counted as read 132 of 143 (0.923); those and gantlich 133 of 143 (0.930); Verschus, desssen or besagtem as a hole, or the slip not counted, 124 of 143 (0.867) each. No way of counting reaches the bar. One page of a despatch with cipher on four: images 467 right, 468 left and 469 left are not read."
+        "holes": 19,
+        "note": "Round-18 review (PR #2730, 20 Dec 2026), the maintainers' conservative rule: second readings and one-digit clerk slips count as holes: 124 of 143 (0.867), 19 holes (the 18 below and the slip in einzugehen): read in part. The contributor's count follows. Counted by p468/work/verify.py over p468/work/words.txt (clear words left out): 143 cipher words, 124 as the key gives them with 223 wie (key_corrections.tsv), 1 with a one-digit slip inside a word (einzugehen 58 for 54), 18 holes: 11 that do not read or rest on a digit no reader could see (geqhn, gantlich, wun, wchser, mindlich, the two groups under the ink blot in succumbiren and unter, untergedrudruckt, succurren, gedied, and the closing Vermo, whose end on the next page reads 87.29 where 87.28 is wanted) and 7 that read only with a reader's second reading of a doubtful digit (Sarnowski, gehaltenen, Littausche, hielte, König, müssen, Commendo), counted as holes as probable. 125 of 143 (0.874): read in part. Variants (p468/work/variants.py): second readings counted as read 132 of 143 (0.923); those and gantlich 133 of 143 (0.930); Verschus, desssen or besagtem as a hole, or the slip not counted, 124 of 143 (0.867) each. No way of counting reaches the bar. One page of a despatch with cipher on four: images 467 right, 468 left and 469 left are not read.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2730 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read p468 in full and the opening of v101p277: chancery German that builds sentences; holes at the ink blot, writer's slips and doubtful digits, all marked; second readings starred. work/verify.py exit 0 on all three, counts 202/210, 125/143, 189/212 reproduced. Checked R01-R02 of image 277 on the Riksarkivet IIIF scan. The clerk's interlinear decipherment is on the page."
+        }
       },
       {
         "doc": "1689-04-15-p483",
@@ -1639,10 +1657,16 @@
         "language": "de",
         "state": "read in part",
         "summary": "Talk that the Lithuanian Hetman would submit is denied by Baron Zierowski. The King is having feeling stirred up against him at the dietines so that a summons takes his voice in the Diet from him; the court's favourites say the King must call out the nobility and hold a Diet in the field, by which he is thought to aim at the enthronement of his prince. The Imperial and Electoral ministers therefore judge that the Hetman, almost the only one who stands in the breach, should be jointly supported with a subsidy in money.",
-        "read_share": 0.892,
+        "read_share": 0.83,
         "cipher_words": 212,
-        "holes": 23,
-        "note": "Counted by p483/work/verify.py over p483/work/words.txt (E. K. Mt. as three words, clear words left out): 212 cipher words, 176 as the key gives them with 223 wie and 225 wir (key_corrections.tsv), 13 with a one-digit slip inside a word (wurde 146 for 140, heftig 29 for 20, Favoriten 82 for 81, werden 122 for 222, Landtagen 29 for 28, Untercantzlers 69 for 60, Schatzmeister 41 for 42, Zamoyski 209 for 109, langes 29 for 28, Leben 107 for 102, Seite 128 for 127, conjunctim 29 for 28, subsidio 54 for 55), 23 holes: 15 that do not read (tal, lasmn, der, nut, motwel, Ithronisation, abgenosetn, 295 E. K. Mt. where the clerk has und, counted as three, zwey, sich, Mepicis, norme, pravaliren) and 8 that read only with a reader's second reading of a doubtful digit (im, bewerckstelligen, von, Kayserlich, Churfürstlicher, Siradien, versprochen, fast), counted as holes as probable. 189 of 212 (0.892): read in part. Variants (p483/work/variants.py): second readings counted as read 197 of 212 (0.929); E. K. Mt. as one word 189 of 210 (0.900); host as a hole 188 of 212 (0.887); the closing word sol[te], ended on the next page, as a hole 188 of 212 (0.887); no slip counted 176 of 212 (0.830). No way of counting reaches the bar. One page of a despatch with cipher on three: images 483 left and 484 left are not read."
+        "holes": 36,
+        "note": "Round-18 review (PR #2730, 20 Dec 2026), the maintainers' conservative rule: second readings and one-digit clerk slips count as holes: 176 of 212 (0.830), 36 holes (the 23 below and the 13 slips): read in part. The contributor's count follows. Counted by p483/work/verify.py over p483/work/words.txt (E. K. Mt. as three words, clear words left out): 212 cipher words, 176 as the key gives them with 223 wie and 225 wir (key_corrections.tsv), 13 with a one-digit slip inside a word (wurde 146 for 140, heftig 29 for 20, Favoriten 82 for 81, werden 122 for 222, Landtagen 29 for 28, Untercantzlers 69 for 60, Schatzmeister 41 for 42, Zamoyski 209 for 109, langes 29 for 28, Leben 107 for 102, Seite 128 for 127, conjunctim 29 for 28, subsidio 54 for 55), 23 holes: 15 that do not read (tal, lasmn, der, nut, motwel, Ithronisation, abgenosetn, 295 E. K. Mt. where the clerk has und, counted as three, zwey, sich, Mepicis, norme, pravaliren) and 8 that read only with a reader's second reading of a doubtful digit (im, bewerckstelligen, von, Kayserlich, Churfürstlicher, Siradien, versprochen, fast), counted as holes as probable. 189 of 212 (0.892): read in part. Variants (p483/work/variants.py): second readings counted as read 197 of 212 (0.929); E. K. Mt. as one word 189 of 210 (0.900); host as a hole 188 of 212 (0.887); the closing word sol[te], ended on the next page, as a hole 188 of 212 (0.887); no slip counted 176 of 212 (0.830). No way of counting reaches the bar. One page of a despatch with cipher on three: images 483 left and 484 left are not read.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2730 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read p468 in full and the opening of v101p277: chancery German that builds sentences; holes at the ink blot, writer's slips and doubtful digits, all marked; second readings starred. work/verify.py exit 0 on all three, counts 202/210, 125/143, 189/212 reproduced. Checked R01-R02 of image 277 on the Riksarkivet IIIF scan. The clerk's interlinear decipherment is on the page."
+        }
       }
     ],
     "key_file": [

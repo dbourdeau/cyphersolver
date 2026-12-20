@@ -1,6 +1,6 @@
 # osuna1617: Philip III to the Duke of Osuna, El Pardo 16 Nov 1617 and Madrid 11 Apr 1618 (PARES 3911018): system A key, partial, not validated
 
-Status: **key partial, not validated; no reading claimed.** Class: not read ("decoded, not read" is not even claimed: only a small part of the key is shown to decode). The plaintext of every letter is the decipherment of the time filed in the same unit. This is lead 4016 (listed by Brice Dudout, issues #1193 and #1215, vetted on 5 Dec 2026 with verdict "read" / status EXISTING); this folder adds a measured, partial key table, not a new reading. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key partial, not validated; no reading claimed.** Class: not read ("decoded, not read" is not even claimed: only a small part of the key is shown to decode). The plaintext of every letter is the decipherment of the time filed in the same unit. This is lead 4016 (listed by Brice Dudout, issues #1193 and #1215, vetted on 5 Dec 2026 with verdict "read" / status EXISTING); this folder adds a measured, partial key table, not a new reading. No `reading_review` is recorded and none is claimed.
 
 Credit: the Archivo Historico Nacional, seccion Nobleza (Toledo), fonds Osuna, and PARES (Archivos Estatales) for the file; the clerks who wrote the contemporary decipherments (margin of image 18, "Descifrado" on image 20, copy-book images 95-97), names unknown. Transcriptions, key table and measures: Brice Dudout with Claude agents. **No image is in this folder** (PARES images are (c) Archivos Estatales): text transcriptions with the shelfmark only.
 
@@ -20,7 +20,7 @@ System A: a syllabic nomenclator with reversed digraphs (`ed` = de, `od` = do), 
 1. Prior art (19 Dec 2026, clone commit 87f0c4ba): lead 4016, vetted by Daniel Bourdeau on 5 Dec 2026, verdict "read", status EXISTING: the decipherments of the time are in the unit; keys Anover 1610, K6A, K_OA1, K4b, K3, K2 do not fit. No pull request or issue on 3911018 / 3911325 / 3911330 found (read-only `gh` search).
 2. **Table K_A1617_partial** (25 values): built on 3 Dec 2026 from image 18 aligned with its marginal decipherment (`T_018_cipher.txt`, `T_018_gloss.txt`), by hand, `?` values probable.
 3. **Measure 1** (19 Dec 2026, 01:32-01:33 CET): protocol hashed before the transcription of 019 (SHA-256 `f349cce4bbe93782889e291b1d3c23f2b6c53061638e12e91269616963915489`); key, transcription of 019 and plain text of 020 frozen. K_A1617_partial on image 19 against the plain text of image 20: characters **0.948**, coverage 0.44 (121 of 272 groups); 200 shuffled keys: median 0.623, **best 0.675**. Criterion (characters >= 0.85 and >= best witness + 0.30 = 0.975): **not met**.
-4. **Table K_A1618** (15 values): learned on images 19 and 20 only (hard-EM alignment constrained by Spanish syllable shapes, `learn_A1618.py`, with 12 hand-set seeds from line 1 of 019; retention rule: modal non-empty value, >= 2 occurrences, share >= 0.5). Image 17/18 were not used. Frozen 19 Dec 2026 01:47 CET (key `c9acfc121019188bceec77790157fde4ef3417e6a1fe0b6c5f42a654a5ddaa69`).
+4. **Table K_A1618** (15 values): learned on images 19 and 20 only (hard-EM alignment constrained by Spanish syllable shapes, `learn_A1618.py`, with 12 hand-set seeds from line 1 of 019; retention rule: modal non-empty value, >= 2 occurrences, share >= 0.5). The frozen table comes from `learn_A1618.py` run with its default weight W = 1.0, not the W = 2 written in the header of `K_A1618.tsv` (frozen file, left as it is): W = 2 gives a different table of 23 values, 14 of them the same (review of PR #2763, 20 Dec 2026). Image 17/18 were not used. Frozen 19 Dec 2026 01:47 CET (key `c9acfc121019188bceec77790157fde4ef3417e6a1fe0b6c5f42a654a5ddaa69`).
 5. **Measure 2** (one, last): protocol `PROTOCOLE-OSUNA-017` hashed 19 Dec 2026 01:47 CET (SHA-256 `480b1d70bf2b6f2d0fe6611773b61d980c57e1999e1ebee607ddbb0791c8c1b6`) before image 17 was opened; transcription of 17 made afresh from the image, then frozen (`2edcdfa8899a5658555c27e85f29b7715778d607836ba01f066a90f3f02c0718`); plain-text reference = the decipherment of the time (margin of image 18, transcribed 3 Dec 2026, `c63c4bc53127121effabf03b616dc47cf5d4bb087c0192453b3313de91486f19`). K_A1618 on image 17: 86 groups, 36 decoded (0.42): characters **0.970**; 200 shuffled keys: median 0.662, **best 0.793**; threshold max(0.85, 0.793 + 0.30) = 1.093: **not met** (unreachable above 1.0 here: the witnesses already agree at 0.79 because the reference is longer than the decode and the metric is a longest common subsequence over the whole reference).
 
 ## Result and how to read it
@@ -48,6 +48,15 @@ Both measures fail the pre-set criterion, which is stricter than the agreement o
 
 - system B (21 Dec 1618 or 1619, image 21 against copy-book image 97R) not transcribed - blocker: workable.
 - the tables cover about 42% of the groups; many values are single-attestation or probable - blocker: workable (more pairs: copy-book 95R-97R).
+
+## Escalation
+
+- [ ] siblings: the copy-book letters (pairs 95R-97R, system B on image 21 against 97R) not yet used.
+- [x] clear-pages: the decipherments of the time filed with the letters (gloss of image 18, clear of image 20) used.
+- [x] known-keys: six keys tried.
+- [ ] print: printed editions, DECODE and Cryptiana not searched.
+- [x] key-rebuild: done twice (K_A1617_partial, K_A1618).
+- [n/a] retry: by protocol, each measure is run once.
 
 ## Next
 

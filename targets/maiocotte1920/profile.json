@@ -131,6 +131,12 @@
     "provenance": "contributed",
     "credits": [
       {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "note": "catalogue 5521 (vetted 8 Dec 2026), which already pointed at No. 83 and ff. 222/225; added at merge (review round 18, PR #2807)."
+      },
+      {
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-19",
@@ -162,6 +168,12 @@
         "cipher_words": 27,
         "holes": 1,
         "read_share": 0.963,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2807 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "All 120 figures give connected Spanish that continues the clear text, with a table taken from No. 83 and its typed plaintext; Obregón's clear reply of 25 April answers it."
+        },
         "floor_used": false,
         "summary": "Maycotte answers Obregón's cipher No. 83 after consulting General Figueroa, insisting that Obregón's personal presence at Iguala and whatever funds he holds are indispensable to launch an advance into Morelos, where enemy forces are concentrating at Cuernavaca amid great alarm while Maycotte's troops cannot yet advance.",
         "note": "26 of 27 cipher words read from multi-attested key entries; {avanzar} carries single-occurrence 95 = v (marked inferred in key.tsv and counted as 1 hole)."

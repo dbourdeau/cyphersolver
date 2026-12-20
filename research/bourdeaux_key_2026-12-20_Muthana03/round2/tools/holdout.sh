@@ -1,6 +1,6 @@
 #!/bin/sh
 # leave-one-out: rebuild key without doc X, score X with mesure_fr
-M=../../../wt_vet4/targets/bourdeaux1808/dudout/inv319-fr/scripts/mesure_fr.py
+M="$(dirname "$0")/../../../../targets/bourdeaux1808/dudout/inv319-fr/scripts/mesure_fr.py"
 ALL="57:fr57 94:fr94 65a:fr65_1806 81a:fr81_1806 65b:fr65_1807 97b:fr97_1807"
 mkdir -p ../data/ho
 for X in 57 94 65a 81a 65b 97b; do

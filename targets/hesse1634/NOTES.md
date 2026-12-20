@@ -56,6 +56,7 @@ The [locus table](verification/disputes.tsv) gives image references and competin
 ## Escalation
 
 - [x] siblings — compared the three adjacent texts and their DECODE image references.
+- [x] siblings (round-18 review, 20 Dec 2026) — `targets/marburg1635` is a sibling in the same volume, HStAM 4 d Nr. 1218 (image 0248, DECODE R4536, with a period decipherment; Andrew Beling, 12 Dec 2026). Its key was not compared with key 92 or key 23: its period alphabet is a table of signs (5 = a, 6 = e, theta = c ...), not the two-digit figures of these orders, so no cell-by-cell comparison applies until someone checks whether its signs map onto either table.
 - [x] clear-pages — used the interlinear decipherment and checked the text boundaries and wrapper against the prior descriptions.
 - [x] known-keys — compared both surviving key witnesses and recorded mismatches.
 - [x] print — earlier project checks used Historic Ciphers Portal, DECODE and Antal and Mírka's 2022 treatment. No earlier modern full edition of these orders was located.

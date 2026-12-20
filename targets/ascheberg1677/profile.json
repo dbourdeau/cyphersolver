@@ -231,6 +231,12 @@
       ],
       "what": "Statistical validation (docs/_validate.py): 977 tokens, 85 types, de-1640s order 4: reading -2.357 per letter; random keys -6.157 (z 11.3); key annealed onto shuffled ciphertext best -3.447 (mean -3.479, z 48.2); annealer on the real text -2.949. Verdict: pass.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2516, AI agent review): prior art checked on Runeberg (HRSH vol. 5 pp. 262-264), verify_replay rerun (1242/1298, REPLAY OK); 0011-0012 recounted to 80/89 (nine <...> holes, the header said eight), target 214/230 = 0.930; credit role set to new cipher with solution; grade B reading_review recorded on the four texts.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -273,10 +279,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.9348,
+    "fraction_read": 0.9304,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Measured across all four reading files (215 of 230 cipher words sure: 52/54 on 0001-0002, 41/43 on 0003, 81/89 on 0011-0012, 41/44 on 0021).",
+    "fraction_read_source": "Measured across all four reading files (214 of 230 cipher words sure: 52/54 on 0001-0002, 41/43 on 0003, 80/89 on 0011-0012, 41/44 on 0021; 0011-0012 recounted at the round-18 review, nine <...> holes, not eight).",
     "verification": [
       "matched control",
       "statistical test"
@@ -285,7 +291,7 @@
     "credits": [
       {
         "who": "kvant",
-        "role": "solution",
+        "role": "new cipher with solution",
         "note": "Archival scan acquisition from Uppsala UB (E 472), transcription, 3x9 +9 grid recovery, two-stage DigiCert RFC 3161 blind cross-letter holdout on virgin 0012, and German/Swedish readings & English translations.",
         "date": "2026-12-16"
       }
@@ -303,7 +309,13 @@
         "read_share": 0.963,
         "cipher_words": 54,
         "holes": 2,
-        "summary": "King Charles XI notes that delayed wagons slowed Ascheberg's departure, confirms that Bohuslän is in less danger than feared, and orders Ascheberg to hasten to Kristianstad with troops, baggage, and artillery along the best route for forage."
+        "summary": "King Charles XI notes that delayed wagons slowed Ascheberg's departure, confirms that Bohuslän is in less danger than feared, and orders Ascheberg to hasten to Kristianstad with troops, baggage, and artillery along the best route for forage.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2516 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read the four readings: 0003 and 0011-0012 continuous chancery German, 0021 good 1678 Swedish giving the same orders as 0011-0012; holes are single title/name codes and binding-gutter clips. verify_replay 1242/1298 groups mapped, REPLAY OK; holdout 0012 pre-registered (RFC 3161). 0011-0012 marks 9 holes, not 8. No word ledger; scans not public, not seen."
+        }
       },
       {
         "doc": "E472_0003",
@@ -317,7 +329,13 @@
         "read_share": 0.9535,
         "cipher_words": 43,
         "holes": 2,
-        "summary": "Completely unglossed royal postscript warning that the Danes are concentrating their entire force on Zealand near Køge to cross into Scania, and instructing Ascheberg to ensure Colonel Uggla marches immediately with his regiment."
+        "summary": "Completely unglossed royal postscript warning that the Danes are concentrating their entire force on Zealand near Køge to cross into Scania, and instructing Ascheberg to ensure Colonel Uggla marches immediately with his regiment.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2516 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read the four readings: 0003 and 0011-0012 continuous chancery German, 0021 good 1678 Swedish giving the same orders as 0011-0012; holes are single title/name codes and binding-gutter clips. verify_replay 1242/1298 groups mapped, REPLAY OK; holdout 0012 pre-registered (RFC 3161). 0011-0012 marks 9 holes, not 8. No word ledger; scans not public, not seen."
+        }
       },
       {
         "doc": "E472_0011_0012",
@@ -328,10 +346,16 @@
         "translation": "translation_0011_0012.md",
         "language": "de",
         "state": "read in part",
-        "read_share": 0.9101,
+        "read_share": 0.8989,
         "cipher_words": 89,
-        "holes": 8,
-        "summary": "Warns of an imminent Danish transport landing reported by Colonel Carl Hårdh, orders Uggla (newly mustered by Nils Bielke) to move upon notification from Sven Ranck, and directs all regiments to assemble at the Västergötland border by month's end."
+        "holes": 9,
+        "summary": "Warns of an imminent Danish transport landing reported by Colonel Carl Hårdh, orders Uggla (newly mustered by Nils Bielke) to move upon notification from Sven Ranck, and directs all regiments to assemble at the Västergötland border by month's end.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2516 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read the four readings: 0003 and 0011-0012 continuous chancery German, 0021 good 1678 Swedish giving the same orders as 0011-0012; holes are single title/name codes and binding-gutter clips. verify_replay 1242/1298 groups mapped, REPLAY OK; holdout 0012 pre-registered (RFC 3161). 0011-0012 marks 9 holes, not 8. No word ledger; scans not public, not seen."
+        }
       },
       {
         "doc": "E472_0021",
@@ -345,7 +369,13 @@
         "read_share": 0.9318,
         "cipher_words": 44,
         "holes": 3,
-        "summary": "Swedish companion order to Uggla on the exact same day directing him to hold his newly mustered regiment ready to march upon Major-General Sven Ranck's orders or otherwise assemble at the Västergötland border by the end of April."
+        "summary": "Swedish companion order to Uggla on the exact same day directing him to hold his newly mustered regiment ready to march upon Major-General Sven Ranck's orders or otherwise assemble at the Västergötland border by the end of April.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2516 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read the four readings: 0003 and 0011-0012 continuous chancery German, 0021 good 1678 Swedish giving the same orders as 0011-0012; holes are single title/name codes and binding-gutter clips. verify_replay 1242/1298 groups mapped, REPLAY OK; holdout 0012 pre-registered (RFC 3161). 0011-0012 marks 9 holes, not 8. No word ledger; scans not public, not seen."
+        }
       }
     ],
     "key_file": "key.tsv",

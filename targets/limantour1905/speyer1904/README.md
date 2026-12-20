@@ -37,7 +37,8 @@ The data files keep their working language: remarks and some column names are in
 ## Relation to limantour1905: same book not established (0.76)
 
 A comparison was written down (protocol hashed before any transcription or comparison: 19 Dec 2026, 01:18 CET, with two
-addenda for the crib and the tables) between `table_1904.tsv` and the frozen key `key_frozen.tsv` (109 entries) of this
+addenda for the crib and the tables; the protocol and its hash were kept locally and are not in the repository, so the
+pre-registration cannot be checked from here) between `table_1904.tsv` and the frozen key `key_frozen.tsv` (109 entries) of this
 target. The comparison was run once, with no re-judging afterwards.
 
 - 21 code words are common to the two. 16 have the same meaning in the strict sense fixed beforehand.

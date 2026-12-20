@@ -1,6 +1,6 @@
 # morillon1566: the "Chiffres de Morillon" key sheet (Besancon, Granvelle papers Ms 92), 1564-1566
 
-Status: **key only, no new reading: the plaintext is the contemporary interlinear decipherment (or Poullet's print).** Class: not read (decoded, not read). Method: read with known key (the key sheet kept in the same volume, transcribed and tested). No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key only, no new reading: the plaintext is the contemporary interlinear decipherment (or Poullet's print).** Class: not read (decoded, not read). Method: read with known key (the key sheet kept in the same volume, transcribed and tested). No `reading_review` is recorded and none is claimed.
 
 Credit: the Bibliotheque municipale de Besancon (Collection Granvelle, images on Memoire vive) for the volume; the contemporary key sheet and the interlinear decipherments, made at the time (the interlinear hand is often the cardinal's own, according to E. Poullet). Transcriptions and measure: Brice Dudout with Claude agents. **No image is in this folder:** the images are for private research; text transcriptions only, with shelfmark and view numbers.
 
@@ -43,7 +43,7 @@ A survey of the unprinted billets (Ms 92 f. 78-97 of April 1566, f. 107-110 of 5
 
 ## Replay
 
-`python3 -I replay_morillon.py` (standard library) checks seven frozen hashes, runs the frozen `measure_m01.py` (200 witnesses included), confirms its output is identical to `MESURE-H-M01.json` (coverage 0.9813, characters 0.8614, best witness 0.1881, valid) and decodes the three passages. It replays the measure of 4 Nov 2026; it is not a new one.
+`python3 -I replay_morillon.py` (standard library) checks seven frozen hashes, runs the frozen `measure_m01.py` (200 witnesses included), confirms its output is identical to `MESURE-H-M01.json` (coverage 0.9813, characters 0.8614, best witness 0.1881, valid) and decodes the three passages. It replays the measure of 4 Nov 2026; it is not a new one. On Windows run `python -I -X utf8 replay_morillon.py` (the frozen scripts open files with the locale encoding).
 
 ## Reservations
 

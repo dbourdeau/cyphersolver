@@ -80,3 +80,7 @@ If the lambda rule holds, the g or a choice no longer needs a language model; th
 
 ### Escalation (outside readings)
 - siblings: done by the contributor (five slips); known key: applied; key rebuild: proposed, not checked; print: Cerioni 1970 not seen; image check: not done here.
+
+## Image check of the lambda forms and ten Milan witnesses (PR #2904, Andrew Beling, 20 Dec 2026)
+
+`check_ajbeling_2026-12-20/` (README, `check.py`, `lambda.tsv`, `other_marks.tsv`): two AI readers checked the dotted and plain lambda forms in the four letters of catalogue 2403 against Jakub Frąckiewicz's g/a split (18 dotted, 49 plain, all consistent, one open at R5444.08; 8 of 59 earlier choices change), the bars of the eleven *ef* signs, and compared the ten witnesses mechanically with the outside edition. Counts of agreement with the contributor's files, not reading shares; no reading here changes. `check.py` reproduced at the round-18 review (20 Dec 2026).

@@ -20176,18 +20176,18 @@
    "region": "France",
    "period": "1701-1800",
    "shelfmark": "Archives diplomatiques (La Courneuve), Mémoires et documents, France, 53MD/1884, f. 29r",
-   "folio_note": "42 code groups visible on f. 29r (10 rows of 4, last row 2), range 57-1450; the entry said 43.",
+   "folio_note": "43 code groups on f. 29r (11 rows: row 2 has five groups, rows 1 and 3-10 four, row 11 two), range 57-1450, all distinct. Corrected 20 Dec 2026 from 42 (PR #2913 and issue #2831, both checked on the MEAE facsimile).",
    "cls": "B",
    "seen": "image",
    "source": "GitHub issue #118 (Michael Brackx)",
    "contributed_by": "brackx",
-   "status": "Exhibited as undeciphered (Art du chiffre, Desenclos & Clinet, 30 June 2025, fig. 6). Tomokiyo (2026) transcribed the groups and doubted the April date. The despatches of Mirabeau's Berlin mission were printed in Histoire secrète de la cour de Berlin (1789), which has a short letter dated 12 Aug 1786 (about 46 words: 'Le Roi paroit beaucoup mieux ... à mon retour de Rheinsberg'). It is a candidate plaintext for the 43 groups, untested beyond a negative word-for-word one-part check. The volume holds decipherments of five letters from the abbé de Périgord to Mirabeau.",
+   "status": "Exhibited as undeciphered (Art du chiffre, Desenclos & Clinet, 30 June 2025, fig. 6). Tomokiyo (2026) transcribed the groups and doubted the April date. The despatches of Mirabeau's Berlin mission were printed in Histoire secrète de la cour de Berlin (1789), which has a short letter dated 12 Aug 1786 (about 46 words: 'Le Roi paroit beaucoup mieux ... à mon retour de Rheinsberg'). It is a candidate plaintext for the 43 groups, untested beyond a negative word-for-word one-part check. The volume holds decipherments of five letters from the abbé de Périgord to Mirabeau. Attempted 20 Dec 2026 (targets/mirabeau1786, Ben Hammersley, PR #2913): 43 groups transcribed and checked; strict one-part word-code alignments with both printed witnesses fail under a working synthetic control; 0 of 43 groups has a value. fauxnatty (issue #2831) favours 12 Aug [1786] from Mirabeau's itinerary (he left Berlin 19 Jan 1787 and was at Tongres and Liège 12-14 Apr 1787); the itinerary sources are not yet checked here.",
    "why": "Mirabeau's secret reports from Berlin at Frederick II's death (17 Aug 1786); one exhibited, undeciphered page.",
    "importance": 3,
    "solvability": 3,
    "difficulty": 3,
    "score_note": "Scored from the exhibition image and the issue; not worked.",
-   "verify": "Align the 43 groups with the Histoire secrète letter of 12 Aug 1786 (vol. 1) as a two-part or homophonic word code. Get f. 29v and the neighbouring leaves of 53MD/1884, including the Périgord decipherments. Compare the numbering 'X. / n° 3' with Welschinger 1900 and 40MD/14 (microfilm 8609).",
+   "verify": "Align the 43 groups with the Histoire secrète letter of 12 Aug 1786 (vol. 1) as a two-part or homophonic word code. Get f. 29v and the neighbouring leaves of 53MD/1884, including the Périgord decipherments. Compare the numbering 'X. / n° 3' with Welschinger 1900 and 40MD/14 (microfilm 8609). Get ff. 28v-30r (headings and dispatch boundaries) and the incoming no. 3.",
    "links": [
     {
      "label": "Art du chiffre (MEAE, 2025)",
@@ -20206,7 +20206,7 @@
      "href": "https://archive.org/details/bim_eighteenth-century_histoire-secrete-de-la-c_mirabeau-gabriel-honor_1789_1"
     }
    ],
-   "prior_art": "Tomokiyo 2026: transcription, no decipherment. Possible printed plaintext: Histoire secrète (1789), letter of 12 Aug 1786; unconfirmed.",
+   "prior_art": "Tomokiyo 2026: transcription, no decipherment. Possible printed plaintext: Histoire secrète (1789), letter of 12 Aug 1786; unconfirmed. Welschinger (1900) p. 161 dates letter XII 22 Aug 1786 (probably a misprint) and notes that a cipher despatch followed it untranslated. Archive concordance (fauxnatty, issue #2831): former Prusse 16 = France 1884 = 53MD/1884; Prusse 40MD/14 (former Prusse 15) is a separate modern copy, microfilm 8609.",
    "ark": "",
    "scored": "issue",
    "as_of": "2026-10-27",
@@ -20218,7 +20218,7 @@
     "seen": {
      "kind": "facsimile",
      "where": "https://bibliotheque-numerique.diplomatie.gouv.fr/meae/sites/default/files/2025-06/FIG.6_53MD_1884_2000px_0.jpg (downloaded and viewed 2 Nov 2026, 1206x2000).",
-     "extent": "One page, f. 29r (stamped 29, old 51): 10 rows of 4 groups plus a final row of 2, i.e. 42 groups (the entry says 43), values 57-1450, no repeats; heading in clear \"X. en reponse au no 3. le 12 aout\".",
+     "extent": "One page, f. 29r (stamped 29, old 51): 11 rows, row 2 of five groups, rows 1 and 3-10 of four and a final row of 2, i.e. 43 groups (corrected 20 Dec 2026 from 42: PR #2913, issue #2831), values 57-1450, no repeats; heading in clear \"X. en reponse au no 3. le 12 aout\".",
      "cipher": "Numeric code with 3-4 digit values separated by dots; the page shows only the heading in clear, the numbers and faint show-through from the next leaf; no decipherment or interlinear plaintext."
     },
     "prior_art": {
@@ -20232,7 +20232,9 @@
     "duplicates": "known.py Mirabeau, 53MD (2 Nov 2026): only this entry; no duplicate.",
     "verdict": "open"
    },
-   "repository": "amae"
+   "repository": "amae",
+   "known": "43 groups transcribed (Tomokiyo 2026; checked on the facsimile, PR #2913); one-part alignments with the 1789 and 1900 printed letters fail under a matched control (targets/mirabeau1786). 12 Aug [1786] favoured from the itinerary (issue #2831; not yet checked).",
+   "open": "All 43 groups: no key material; needs f. 29v, ff. 28v-30r and the Périgord decipherments of 53MD/1884 (not online)."
   },
   {
    "id": 718,
@@ -21460,7 +21462,8 @@
    "access": "online",
    "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: https://catalog.archives.gov/medialz/dc-metro/rg-064/517920038/M1486/M1486-0083/M1486-0083-0751.tif and -0756.)",
    "repository": "nara",
-   "outcome": "attempted, open: key No. 375 (seven circulars, 1891-1895) partly keyed from the clear copies beside six of them, no letter claimed as read (targets/nyconsulate1891/, 4 Dec 2026; first table by Andrei Aleksandrov, issue #803); the later circulars of the roll (key No. 381 packets, the 1906 and 1910 circulars) not attempted here; a clear of 4945 on f.0754 and a key No. 381 table are claimed in issue #1266 and not yet checked"
+   "outcome": "attempted, open: key No. 375 (seven circulars, 1891-1895) partly keyed from the clear copies beside six of them, no letter claimed as read (targets/nyconsulate1891/, 4 Dec 2026; first table by Andrei Aleksandrov, issue #803); the later circulars of the roll (key No. 381 packets, the 1906 and 1910 circulars) not attempted here; a clear of 4945 on f.0754 and a key No. 381 table are claimed in issue #1266 and not yet checked",
+   "known": "Frame 0842 (Obolensky to the consul general, 16 July 1903, No. 530) is in the Naval Ministry dictionary code, Key No. 394, whose decoding book is filmed on the same roll (frames 0895-0951); 16 of 18 glossed groups agree with the book: targets/nyconsulate1903 (Brice Dudout, PR #2757). Key No. 375 circulars: targets/nyconsulate1891."
   },
   {
    "id": 759,
@@ -25954,7 +25957,7 @@
    "shelfmark": "AAV, Segreteria di Stato, Francia 32 (i. 1025, doss. 32), ff. 15-232 (letters and cifre of 26 Nov - 21 Dec 1590)",
    "folio_note": "DECODE R5612-R5621, ten records of 6-11 pp.; status N/A",
    "cls": "B",
-   "status": "DECODE R5612-R5621 'N/A'. CATALOGUE.md (line 61) mentions this as 'catalogue 297: Meister and morosini1588 keys to try', but catalogue.json has no live entry 297 and no R5612-R5621 anywhere else in the repo. Only R5617/R5621 are named in bagno1652 NOTES as unrelated neighbours. Unchecked as of 28 Oct 2026: the 'online' tag is inferred from the DECODE record (images not opened, DECODE needs a login); some N/A records may be key sheets or clear text. Narrowed 10 Nov 2026: R5612 (26 Nov 1590) and R5616 (16 Jan 1591) are Filippo Sega's letters deciphered with Meister key 65 (targets/sega1590), and R5615 (duplicate of early Jan 1591, ff. 49v-54v) is read in part with the same key (targets/sega1591b), both contributed by Brice Dudout; the sender of those letters is Sega. The entry now covers the other records R5613-R5614, R5617-R5621.",
+   "status": "DECODE R5612-R5621 'N/A'. CATALOGUE.md (line 61) mentions this as 'catalogue 297: Meister and morosini1588 keys to try', but catalogue.json has no live entry 297 and no R5612-R5621 anywhere else in the repo. Only R5617/R5621 are named in bagno1652 NOTES as unrelated neighbours. Unchecked as of 28 Oct 2026: the 'online' tag is inferred from the DECODE record (images not opened, DECODE needs a login); some N/A records may be key sheets or clear text. Narrowed 10 Nov 2026: R5612 (26 Nov 1590) and R5616 (16 Jan 1591) are Filippo Sega's letters deciphered with Meister key 65 (targets/sega1590), and R5615 (duplicate of early Jan 1591, ff. 49v-54v) is read in part with the same key (targets/sega1591b), both contributed by Brice Dudout; the sender of those letters is Sega. The entry now covers the other records R5613-R5614, R5617-R5621. 20 Dec 2026: R5618 (f. 184v, 2 July 1591) and R5620 (f. 190r, July 1591?) use a second, July key, different from Meister 65; a partial two-digit homophonic key was recovered from the ciphertext alone and both excerpts are decoded, not read (targets/francia32july1591, Ben Hammersley, PR #2617, on Prabal Gupta's transcription, issue #823). They stay under this entry.",
    "why": "Paris nunciature at the height of the Catholic League siege of Henri IV, in a cipher the Vatican of the 1580s-90s used elsewhere.",
    "importance": 4,
    "solvability": 3,
@@ -26006,12 +26009,8 @@
     "verdict": "open"
    },
    "repository": "aav",
-   "reserved": {
-    "by": "benhammersley",
-    "since": "2026-12-17",
-    "until": "2026-12-31",
-    "kind": "claim"
-   }
+   "known": "R5612, R5615 and R5616 read with Meister key 65 (sega1590, sega1591b); R5618 and R5620 partly keyed from the ciphertext alone, a different July key (francia32july1591), both decoded, not read.",
+   "open": "R5618 and R5620: partial key only, both decoded, not read (francia32july1591). R5613-R5614, R5617, R5619 and R5621: not transcribed; Meister and morosini1588 keys not tried on them."
   },
   {
    "id": 897,
@@ -43154,7 +43153,9 @@
     "duplicates": "known.py on shelfmark and names: only the lead itself and its sweep file research/latam_mexico/candidates.json; no duplicate.",
     "verdict": "open"
    },
-   "repository": "cehm"
+   "repository": "cehm",
+   "known": "The 1908 typed decode lists (CDLIV.2a.1908.18.2, telegrams with their contemporary decodes) give values for 234 of the 335 code words of the 1907 telegrams of CDLIV.2a.1907.18.7 (0.699): decoded in part, not read, targets/noetzlin1907 (Brice Dudout, PR #2749).",
+   "open": "101 code words of the 1907 telegrams have no value in the 1908 lists; files CDLIV.2a.1907.18.3-6 not viewed."
   },
   {
    "id": 1459,
@@ -47251,7 +47252,13 @@
    "outcome": "attempted, open",
    "known": "Narrowed 14 Nov 2026: the letters of 4 Aug 1548 and 24 Nov 1551 (two) are read in part in targets/gonzaga1549 (gonzaga1549.html, read in part; WAINUT's table for the Imperial Cipher of 1544-1554, recovered from the contemporary decipherments and frozen: c. 10r 75 of 80 words, c. 26r 75 of 91, c. 28r D-E 56 of 66), and those of 23 May 1547 and 8 Mar 1549 are covered by their contemporary decipherments (c. 11, c. 14r). The three letters left here (25 Jun 1546, 14 Mar 1553, the one catalogued 16 Jun 1563) were decoded there from one rough blind pass and are not read. The 1563 letter opens 'El Principe' and is addressed to Ferrante, who died in 1557, so it is earlier than January 1556 (WAINUT). targets/philip1546 (Status: in progress, 8 Nov 2026, no profile) holds the image access route and early notes only. The letter catalogued 16 Jun 1563 (cc. 24-25) is dated 16 Jun 1553: the ink date on c. 24v reads \"a xvj de junio 1553\" and the \"1563(?)\" is a separate grey pencil note (checked on the Estense scans by minimumnz with Gemini 4 Neon, AI only, no person, 14 Dec 2026, issue #2299). Youngwoo Yoon read it in part (287 of 328 words, issue #1752, 10 Dec 2026; targets/gonzaga1549).",
    "open": "25 Jun 1546 (sfasc. II cc. 5-6), 14 Mar 1553 (sfasc. I cc. 35-40) and the letter dated 16 Jun 1553 (catalogued 1563; sfasc. II cc. 24-25, read in part by Youngwoo Yoon: 41 holes, 37 cancellations and 52 tentative tokens not checked on the images): decoded, not read (the first two), read in part (the third); each needs a sign-by-sign pass in a named sign set; no outside blocker (Estense images open). For 14 Mar 1553 the Spanish sheet on cc. 37r-38r and the Italian summary on c. 36 serve as cribs. Also in the same cipher and not transcribed: sfasc. I cc. 15-17 (cipher with a clear slip) and cc. 32-34 (Monzón, 6 Oct 1552) (Brice Dudout, issue #615).",
-   "as_of": "2026-12-14"
+   "as_of": "2026-12-14",
+   "reserved": {
+    "by": "fauxnatty",
+    "since": "2026-12-20",
+    "until": "2027-01-03",
+    "kind": "claim"
+   }
   },
   {
    "id": 1563,
@@ -68706,7 +68713,15 @@
      }
     ]
    },
-   "repository": "asf"
+   "repository": "asf",
+   "known": "Key identified as Gabbrielli key 24 (Piero Capponi 1486 cipher, Yale Dataverse 58-28), matched by fauxnatty on McBratney's pointer; two AI-assisted partial readings give connected Italian on the clearer lines (Sarzana, the chapter of Bagnolo, the Cardinal of Sant'Angelo), fitting 1486 (targets/lorenzo1485, PR #2837). Both sides decoded, not read.",
+   "open": "The worn lines (mostly [?]) and nine signs with no value in key 24; the reading needs a check of the signs against the ASFi scan.",
+   "reserved": {
+    "by": "fauxnatty",
+    "since": "2026-12-20",
+    "until": "2027-01-03",
+    "kind": "claim"
+   }
   },
   {
    "id": 2327,
@@ -68944,7 +68959,13 @@
     "duplicates": "known.py on the filza, Lanfredini and Lione 1537: no catalogue entry, target or other lead.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "reserved": {
+    "by": "Yassin En Naimi",
+    "since": "2026-12-20",
+    "until": "2027-01-03",
+    "kind": "claim"
+   }
   },
   {
    "id": 2336,
@@ -128040,7 +128061,13 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "reserved": {
+    "by": "fauxnatty",
+    "since": "2026-12-20",
+    "until": "2027-01-03",
+    "kind": "claim"
+   }
   },
   {
    "id": 4183,
@@ -134144,8 +134171,8 @@
    "seen": "catalogue",
    "needs_archive_scan": "yes",
    "source": "Auguste Castan, Catalogue général des manuscrits des bibliothèques publiques de France, Départements XXXIII, Besançon (1900), Ms Granvelle 92, f. 223, also in the online library catalogue.",
-   "known": "One letter copy listed at f. 223. The finding aid specifies cipher in passages without giving their length.",
-   "open": "Inspect the ciphertext and check for corresponding contemporary decipherments or a matching key.",
+   "known": "One letter copy listed at f. 223. The finding aid specifies cipher in passages without giving their length. Morillon's key K0 (key sheet in the volume, measured on a glossed passage) is in targets/morillon1566 (Brice Dudout, PR #2754).",
+   "open": "Inspect the ciphertext of f. 223 and test K0 (targets/morillon1566) on it; check for a corresponding contemporary decipherment.",
    "links": [
     {
      "label": "Exact finding aid entry",
@@ -489507,7 +489534,10 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "attempted, open: no figures, disguised language with cover names; Mr. White = Musgrave (strong, not certain) and Nuton = London (probable) from the Clarendon calendars, the other names open, targets/hyde1657 (William L. L. Williams V, PR #2741)",
+   "known": "No figures: the letter is disguised language with cover names (the editor's 'the proper names cypher'). Toby Tully = Hyde (Green). From the Clarendon calendars III-IV: Mr. White = Musgrave (Rd. White to Mr. Dixon, no. 815, and 'R. White [Musgrave ?]' endorsed 'Mr. Musg.', 17 July 1659; strong, not certain) and Nuton = London (same 1659 letter, editor's query; probable): targets/hyde1657 (William L. L. Williams V, PR #2741).",
+   "open": "Paltipu, Mr. Deane, Mr. Lewis, Oatley, Mr. Sherborne, Tom Heslington, Mr. Rudd, Mr. Pattison and Mr. Wakefield (1657 use) unidentified; the manuscript SP 18/154 no. 8 and Clarendon Calendar vol. V not seen. Whether the entry stays in the catalogue as a cipher item (cover names only) is for Daniel to decide."
   },
   {
    "id": 10720,
@@ -494538,7 +494568,7 @@
    "shelfmark": "Museum of Modern Art, New York, 1642.2012 (printed edition of 1,000, Sure Company, Venice CA)",
    "folio_note": "56 pages. A full page-by-page video is on Vimeo (Air de Paris, courtesy Guy de Cointet Society).",
    "cls": "C",
-   "status": "Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext.",
+   "status": "Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext. Attempted 17-19 Dec 2026 by Ben Hammersley (targets/cointet1975, PR #2608): the 13x13 grid transcribed and tested against one turning-grille traversal (row-major) and against cribs, with no key or reading; the 21 letter blocks avoid immediate repeats (adjacent-repeat statistic). Kept open.",
    "why": "The one de Cointet book still open; his other books were enciphered quotations, so the remaining blocks probably hide quoted texts.",
    "importance": 1,
    "solvability": 3,
@@ -494591,12 +494621,8 @@
     "duplicates": "known.py \"Cointet\", \"A Few Drawings\": no catalogue entry or lead. MoMA holds it as 1642.2012; the sibling A Captain from Portugal? (1639.2012) is lead 10784, closed as read."
    },
    "repository": "moma",
-   "reserved": {
-    "by": "benhammersley",
-    "since": "2026-12-17",
-    "until": "2026-12-31",
-    "kind": "claim"
-   }
+   "known": "Grid transcribed; one turning-grille traversal and crib tests give no reading; the 21 blocks avoid immediate letter repeats (targets/cointet1975, Ben Hammersley, PR #2608). Clear quotations identified by Yefim Shifrin (2022).",
+   "open": "The whole grid and every other letter block and number group: no key; needs the other pages of the book (Vimeo video unavailable) and evidence of the construction or a matching source text."
   },
   {
    "id": 10790,
@@ -528508,7 +528534,9 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "known": "Key identified: Acciaiuoli's own cipher (Gabbrielli no. 120, the key.tsv of targets/acciaiuoli1513); all 71 cipher lines transcribed and decoded, not read (about 48% of words the key's clean output, about 65% with words one sign off): targets/acciaiuoli1513sep (Brice Dudout, PR #2791).",
+   "open": "A reading file; better images (the 825 px public images do not separate the superscript vowels); the files behind the two held-out measures."
   },
   {
    "id": 11297,

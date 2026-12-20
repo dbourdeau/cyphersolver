@@ -218,6 +218,18 @@
    ],
    "what": "Order-preserving alignment of the seven code words of 12.31 with the 1905 translation, checked against the alphabetical order of the frozen key (code words and plain keywords run in the same order in the phrase and date sections): stralings = 'refer to our wires of' (between stracotto and streifmaus, both 'wire' phrases), headland and heedman = 'March 17th' and '(March) 20th' (between hawbuck = 23 Feb and heliolatry = 20 April), salzhecht = 'Paris', rogueship = 'meeting', scidarum = 'ratified', sestermos = 'sale'. Done after the translation was read, not preregistered, not measured: 12.31 is too short for a held-out test and none of the seven words is in the frozen key. Labels: probable or hypothesis (NOTES), not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "1904 Speyer telegrams (CEHM CDLIV.2a.1904.11, fichas 44-70) transcribed and a graded 309-word code table built (speyer1904/, Brice Dudout, PR #2762); compared once with key_frozen.tsv: 21 common code words, 16 with the same meaning, 0.76 against a criterion of 0.80 set beforehand (protocol kept locally, not in the repository). Same book not established; the 1904 table is not used as key material.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2762, AI agent review): recounted the 1904 tables (309 graded code words, 244 in the unreviewed suite) and the comparison with key_frozen.tsv (21 common, 16 agreeing, 0.76, five differences as stated); README wording on the local protocol fixed; NOTES pointer to speyer1904/ added.",
+   "result": "worked"
   }
  ],
  "outcome": {

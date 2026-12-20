@@ -129,7 +129,10 @@ The full table, with the count, is in `reading.md`.
   only, with no decipherment. The other four units are in no catalogue entry, lead or target.
 - Checked 19 Dec 2026 on dbourdeau/cyphersolver main (10b6e5b): no target, and no pull request or issue by another
   contributor, for "moderados", "Baracaldo", "Remisa", "Carriquiri" or "7042".
-- DECODE was not searched.
+- DECODE: the live database was not searched. The project's local DECODE dump (research/catalogue_harvest/decode, record
+  views of 18 Sept 2026, 2,444 records; git-ignored) was searched on 20 Dec 2026 (review of PR #2821) for Riánsares,
+  Baracaldo, Remisa, Carriquiri, Diversos-Títulos and the PARES ids 1353704, 1353807, 1353834, 1353948 and 1354008:
+  0 hits, and no AHN record of the 1850s. A search of the live DECODE is still owed.
 
 ## Credits
 

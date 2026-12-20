@@ -82,6 +82,10 @@ read here; the 7 code words stay unread in the count (0/7) although the message 
   of them that contains one of the seven code words.
 - More glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26 long telegram, 12.76) would widen the
   frozen key; 12.23 and 12.26 are long code telegrams with no decode in their records.
+- 1904 data (PR #2762, Brice Dudout): `speyer1904/` holds transcriptions of the 1904 Speyer telegrams (CEHM
+  CDLIV.2a.1904.11, fichas 44-70) and a graded 309-word code table. Against `key_frozen.tsv`: 21 common code words,
+  16 agreeing, 0.76, under the 0.80 set beforehand, so the same book is **not established**; the 1904 table is data,
+  not key material for this target (`speyer1904/README.md`).
 
 ## Maintainer review (9 Dec 2026, round 28)
 

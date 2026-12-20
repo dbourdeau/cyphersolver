@@ -54,21 +54,23 @@ What issue #1635 asked for, as filed. All text, no image; the originals are on P
 
 ## Remaining gaps
 
-- transcription of the cipher (frames 11 right and 12 left) and of the plain copy (frame 13 right), and their comparison
-  - blocker: workable; images online on PARES; asked of the contributor (his transcription, key and blind reading)
+- no second reader has checked the transcription of the cipher (frames 11 right, 12 left) or of folio 10 (frame 13 right), and which transcription version (v0, v1 or v2) fed the blind reading is not recorded
+  - blocker: workable; images online on PARES 3964726 (frames 11-13); a second reader of those frames would settle the doubtful signs
 
 ## Escalation
 
-- [x] siblings: the 15 and 22 December letters of the volume have their own period readings (catalogue vetting)
-- [x] clear-pages: folio 10 (frame 13 right) is the plain copy of this postscript (contributor; seen here)
-- [ ] known-keys: the contributor's 1645 cifra general key (K1 family) not yet in the repository
+- [x] siblings: the 15 and 22 December letters of the volume have their own period readings (catalogue vetting); seven lines of the 22 Nov 1645 letter decoded with KV2 agree with its plain copy (`transcription/control_letter_22nov1645_7lines.txt`)
+- [x] clear-pages: folio 10 (frame 13 right) is the plain copy of this postscript (contributor; seen here); transcribed in `reading/folio10_plain_copy_transcription.txt`
+- [x] known-keys: the contributor's 1645 cifra general key (K1 family) is filed as `key/KV.tsv` with its freeze (20 Dec 2026)
 - [n/a] print: a plain copy of the time is in the unit itself
-- [n/a] key-rebuild: not needed once the copy and the key are aligned
-- [ ] retry: after the transcription
+- [n/a] key-rebuild: not needed; the key and the plain copy are aligned (KV2 holds the codes learned from folio 10)
+- [x] retry: blind reading compared with folio 10, 106-107 of 127 words identical, 119 of 127 by sense (section "What was counted")
 
 ## Transcription doubts
 
-- none: no transcription in the repository yet
+- which of the three cipher transcriptions (v0, v1, v2) fed the blind reading is not recorded; v2 has corrections after zooming on lines 1, 6, 8 and 11, and the recorded held-out run counts 164 tokens where v2 has 165
+- the headers of the transcription files read "Venecia 2? de 8bre 1645": a misreading of the date, which is 29 December (frozen files left as they were)
+- eight codes were unresolved in the blind reading; folio 10 then identified them (KV2, after the comparison)
 
 ## Sources
 

@@ -1,4 +1,16 @@
 # K1710: number	value (rebuilt by crib, frozen 27 Oct 2026 09:10 CET, SHA-256 of the frozen file 7d46efcd...)
+# 88: was "?54" (a placeholder); 88 = 54 + 34 = sk by the second-series rule (NOTES, System) and decryption.txt L34 "88=sk". Corrected 16 Nov 2026 (decrypt audit).
+# 183: was "1"; written out as in NOTES, System ("183 = 1 (en)") and decryption.txt L21 "183=en (1)". 16 Nov 2026 (decrypt audit).
+# 1049: was ⟨wis?⟩; the reading uses {wilkor}, set from alphabetical order and context (NOTES, Notes, "Values from alphabetical order and context"; decryption.txt L22). Probable, not certain. 16 Nov 2026 (decrypt audit). 16 Dec 2026 (issue #2510): the clear after 1049 is 'kor' (image aufn 0085), so 1049 = wil; still probable.
+# --- Values used by the reading of the letter of 26 April 1710 and absent from the frozen key above.
+# Added 16 Nov 2026 (decrypt audit) from the target's own files; "?" = probable value set from the table's
+# alphabetical order and the sense, not from the crib. Sources: NOTES.md (Notes) and decryption.txt (line labels).
+# 25: NOTES "25 = {ak}", outside the known series; decryption.txt E06
+# 238: NOTES "Group 238 ... We read {det}"; decryption.txt E05, L06
+# 345: NOTES "345 = {andra}"; decryption.txt E05, L08
+# 473: NOTES "Group 473 ... the value {Dansk}"; decryption.txt E05, L08, L12
+# 891: decryption.txt E08, L33 "891=såsom" (not marked probable there; next to 890 = så)
+25	⟨ak?⟩
 31	a
 32	ä
 33	å
@@ -24,7 +36,7 @@
 53	s
 54	sk
 55	sch
-56	?56
+56	sp
 57	st
 58	?58
 59	t
@@ -56,10 +68,9 @@
 85	?51
 86	r
 87	s
-# 88: was "?54" (a placeholder); 88 = 54 + 34 = sk by the second-series rule (NOTES, System) and decryption.txt L34 "88=sk". Corrected 16 Nov 2026 (decrypt audit).
 88	sk
 89	sch
-90	?56
+90	sp
 91	st
 92	?58
 93	t
@@ -152,7 +163,6 @@
 180	wi
 181	wo
 182	wu
-# 183: was "1"; written out as in NOTES, System ("183 = 1 (en)") and decryption.txt L21 "183=en (1)". 16 Nov 2026 (decrypt audit).
 183	en (1)
 184	2
 185	3
@@ -180,12 +190,15 @@
 232	de
 234	den
 236	der
+237	es
+238	⟨det?⟩
 239	dig
 240	dra
 243	else
 245	en
 246	enz
 248	era
+249	irung
 253	er
 259	ge
 260	gen
@@ -195,6 +208,7 @@
 269	ion
 272	leda
 274	lig
+278	ment
 279	⟨mitt⟩
 281	ner
 282	ning
@@ -213,9 +227,11 @@
 312	er
 319	⟨af⟩
 320	⟨Affair⟩
+332	⟨Allian⟩
 333	⟨all⟩
 336	⟨Alliert⟩
 337	⟨allt?⟩
+345	⟨andra?⟩
 357	⟨Arme⟩
 358	⟨arm⟩
 362	⟨Artillerie⟩
@@ -225,6 +241,10 @@
 395	⟨blifw⟩
 424	⟨Cavallerie⟩
 444	⟨Condition?⟩
+450	⟨Commando⟩
+455	⟨conserv⟩
+472	⟨dal⟩
+473	⟨Dansk?⟩
 477	⟨dem⟩
 478	⟨den⟩
 481	⟨dess⟩
@@ -238,6 +258,7 @@
 531	⟨fall⟩
 537	⟨felt⟩
 540	⟨Feind⟩
+545	⟨Flotta⟩
 548	⟨fort?⟩
 550	⟨för⟩
 552	⟨fred⟩
@@ -247,6 +268,7 @@
 565	⟨General⟩
 572	⟨gärna?⟩
 578	⟨Grentz⟩
+581	⟨Grund⟩
 583	⟨Gud⟩
 586	⟨haf?⟩
 587	⟨hafwa⟩
@@ -254,13 +276,15 @@
 590	⟨Hannover⟩
 591	⟨Hans⟩
 596	⟨Herr⟩
-597	⟨Hertzog?⟩
+597	⟨Hertzog⟩
 611	⟨Hunger⟩
 612	⟨huru⟩
 615	⟨hwar⟩
 620	⟨icke⟩
 628	⟨Infanterie⟩
-636	⟨Interesse?⟩
+631	⟨inner⟩
+635	⟨intent⟩
+636	⟨Interesse⟩
 637	⟨intet⟩
 645	⟨kan⟩
 648	⟨Kayser⟩
@@ -282,9 +306,11 @@
 706	⟨med⟩
 710	⟨men⟩
 716	⟨Miliz⟩
+717	⟨minder⟩
 718	⟨mindre⟩
 720	⟨Minist⟩
-750	⟨Nordisk⟩
+745	⟨Negot⟩
+750	⟨Neutral⟩
 753	⟨nog⟩
 755	⟨not⟩
 764	⟨och⟩
@@ -300,28 +326,33 @@
 851	⟨Rath⟩
 860	⟨recrut⟩
 867	⟨Regemente⟩
-868	⟨Relat?⟩
+868	⟨Relat⟩
 880	⟨Reich⟩
 881	⟨ring⟩
+886	⟨samma⟩
 890	⟨så⟩
+891	⟨såsom⟩
+906	⟨Senat⟩
 907	⟨sielf⟩
 908	⟨sig⟩
 910	⟨sin⟩
 912	⟨sina⟩
 913	⟨Sjö⟩
+915	⟨skaf⟩
 928	⟨säkring?⟩
 934	⟨slut?⟩
 939	⟨som⟩
 950	⟨stand⟩
 951	⟨stärk⟩
 956	⟨stille⟩
-972	⟨summ?⟩
+972	⟨summ⟩
 975	⟨swag⟩
 982	⟨tag⟩
 984	⟨tanka⟩
 986	⟨tar⟩
 993	⟨tid⟩
 997	⟨till⟩
+1003	⟨tract⟩
 1008	⟨tro⟩
 1010	⟨Truppen⟩
 1021	⟨under⟩
@@ -329,23 +360,9 @@
 1026	⟨ut⟩
 1033	⟨wapen⟩
 1034	⟨war⟩
-# 1049: was ⟨wis?⟩; the reading uses {wilkor}, set from alphabetical order and context (NOTES, Notes, "Values from alphabetical order and context"; decryption.txt L22). Probable, not certain. 16 Nov 2026 (decrypt audit). 16 Dec 2026 (issue #2510): the clear after 1049 is 'kor' (image aufn 0085), so 1049 = wil; still probable.
 1049	⟨wil?⟩
 1054	⟨Winter⟩
 1055	⟨wijs⟩
 1064	⟨Wismar⟩
-1076	⟨August?⟩
+1076	⟨August⟩
 1083	‹1083›
-# --- Values used by the reading of the letter of 26 April 1710 and absent from the frozen key above.
-# Added 16 Nov 2026 (decrypt audit) from the target's own files; "?" = probable value set from the table's
-# alphabetical order and the sense, not from the crib. Sources: NOTES.md (Notes) and decryption.txt (line labels).
-# 25: NOTES "25 = {ak}", outside the known series; decryption.txt E06
-25	⟨ak?⟩
-# 238: NOTES "Group 238 ... We read {det}"; decryption.txt E05, L06
-238	⟨det?⟩
-# 345: NOTES "345 = {andra}"; decryption.txt E05, L08
-345	⟨andra?⟩
-# 473: NOTES "Group 473 ... the value {Dansk}"; decryption.txt E05, L08, L12
-473	⟨Dansk?⟩
-# 891: decryption.txt E08, L33 "891=såsom" (not marked probable there; next to 890 = så)
-891	⟨såsom⟩

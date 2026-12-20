@@ -71,10 +71,10 @@ checked.
 ## Remaining gaps
 
 - Complete the sign-by-sign transcription of both orientations, distinguishing
-  ordinary Hebrew letters from cipher signs.
-- Re-key Bohak's faint fig. 3 signs against K24.19's image and printed reading.
-- Apply the resulting key to the residual cipher candidates and assess the output.
+  ordinary Hebrew letters from cipher signs - blocker: not-attempted (workable).
+- Re-key Bohak's faint fig. 3 signs against K24.19's image and printed reading - blocker: not-attempted (workable).
+- Apply the resulting key to the residual cipher candidates and assess the output - blocker: not-attempted (workable).
 - Obtain an independent blind transcription and settle doubtful signs against
-  unoverlaid native crops.
+  unoverlaid native crops - blocker: not-attempted (workable).
 - Courtesy recommended by the earlier project note: contact the Rylands Genizah
   curators and Bohak before publishing a future reading.

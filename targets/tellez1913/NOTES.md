@@ -147,6 +147,15 @@ Checked here on the CEHM scans:
   "Lista de alfabetos, sílabas y números. Zacatecas"). He reports its syllables 11-15 below this table and its word
   codes 13-14 below (118 OR / 131 or, 181 FUERZA / 195); not checked here.
 
+Pull request #2740 (Vincent Johansson, merged in review round 18, 20 Dec 2026) added paragraphs 1-2 and sheet 2 of
+1.30.15-49 (`clave10_1-30-15-49_p1p2.runs`, 62 runs, 447 groups; `clave10_1-30-15-49_sheet2.runs`, 14 runs, 124
+groups; single reader each), a paragraph 3 decode under the -1 shift (`clave10_1-30-15-49_p3_decode.md`, decoded in
+part) and the Clave #10 letter block (`clave10_letter_block_johansson.tsv`, 25 codes under 51). The round-18 review
+recounted every count and matched P1 L3-L7c and sheet 2 L1-L2b on the scans. Brice Dudout's cross-check gives 52 codes in
+agreement with his independent syllabary under the -1 shift and one divergence: es is 79 in Clave #10 but 81 in the
+Bravo traffic, a one-slot local difference (the author's reply); he offered his 255-line table, not in this folder.
+In the same thread 221 198 is read Secretaría de Guerra. The 92 at 8 Oct sheet 1 line 3 stays a doubt (below).
+
 What would let the values in: with the runs now in this folder (#2700), the four documents are to be recounted under
 the README rule with the blind-reading checks of this folder (not yet run); Andrew Beling's files stay as they are.
 

@@ -1,6 +1,6 @@
 # Matignon's Cipher-2: despatch to Henri III, April 1585 (BnF fr. 15569 ff. 128r-131r)
 
-Status: contemporary decipherment (f. 133); table checked against Tomokiyo, not validated by our own bar. Class: not read (decoded, not read). Method: key recovered from the contemporary clear (external plaintext), then checked against a published table. This is not a new reading: the letter was deciphered at the time and Satoshi Tomokiyo had published the table.
+Status: in progress. Contemporary decipherment (f. 133); table checked against Tomokiyo, not validated by our own bar. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the contemporary decipherment on ff. 133r-v of the same volume), then checked against a published table. This is not a new reading: the letter was deciphered at the time and Satoshi Tomokiyo had published the table.
 
 Credit: Satoshi Tomokiyo (Cryptiana, page henryiii: "Matignon's Cipher-2", reconstructed from f. 131), who identified the letter, its decipherment on f. 133 and the cipher, and whose table is checked here; BnF / Gallica (Français 15569, `btv1b9063781r`) for the images; the contemporary decipherer of f. 133.
 

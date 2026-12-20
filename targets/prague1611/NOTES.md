@@ -1,9 +1,9 @@
 # prague1611: three ciphered letters from Prague to Archduke Ferdinand, 1611 (lead 884)
 
 Status: read in part, open avenues (letters 1 and 2 read from the decipherment of the time, which is also in print;
-letter 3 read in part, 92 of 104 cipher words: 10 words of its unprinted decipherment are doubtful, with the word after
-"etliche" and code 15). Letter 3 stops here, as of 18 Dec 2026: machine and AI readers of this clerk's hand were examined
-on letters 1-2, where the text is known, and none reads it well enough to settle the ten words (see "Where letter 3
+letter 3 read in part, 89 of 104 cipher words: 13 words of its unprinted decipherment are doubtful, with the word after
+"etliche" and code 15; (round-18 review of PR #2905, 20 Dec 2026: the maintainers count conservatively, so in, ins and es, agreed by one AI reader on two short words and one read with context, stay holes)). Letter 3 stops here, as of 18 Dec 2026: machine and AI readers of this clerk's hand were examined
+on letters 1-2, where the text is known, and none reads it well enough to settle the thirteen words (see "Where letter 3
 stops" below).
 
 Haus-, Hof- und Staatsarchiv, Wien, Hausarchiv, Familienakten 2-3 (archive information system ID 3483953), fol. 1r,
@@ -39,13 +39,14 @@ No specialist reading of the disputed words is claimed. Cold-checked on 10 Dec 2
   the transcription of the cipher, the table rebuilt from letter 1 and its tests, and the transcription of letter 3's
   unprinted decipherment. Letters 1 and 2 have been in print since 1853.
 - **Extent (read bar, words given by the key or by the decipherment of the time beside it):** letter 1 102 of 102
-  cipher words, letter 2 154 of 154, **letter 3 92 of 104 (0.885)**: overall 348 of 360 (0.967), read in part
-  because letter 3 is under 95%. Letter 3's 12 holes: one word the decipherer may have written "Herrn", the person
-  behind code 15, and 10 words where the key does not give the word and the decipherment's word was read only by readers
+  cipher words, letter 2 154 of 154, **letter 3 89 of 104 (0.856)**: overall 345 of 360 (0.958), read in part
+  because letter 3 is under 95%. Letter 3's 15 holes: one word the decipherer may have written "Herrn", the person
+  behind code 15, and 13 words where the key does not give the word and the decipherment's word was read only by readers
   who had seen the decode (four blind readings of the German read otherwise or could not read it;
   `reading/letter3_words_judged.tsv`, status gloss_probable). A fourth blind reading, of 18 Dec 2026, with lines of the
   same hand from letters 1-2 as a comparison alphabet, settled five of the fifteen of 10 Dec (in, ins, es, disen,
-  künftigen). If the ten are taken as the post-decode reading gives them, letter 3 is 102 of 104.
+  künftigen); the round-18 review (20 Dec 2026) counts only disen and künftigen, and keeps in, ins and es as holes. If the
+  thirteen are taken as the post-decode reading gives them, letter 3 is 102 of 104.
   **By the key alone** (the table frozen on letter 1, with every doubtful sign, correction and later code counted as a
   hole): letter 1 72/102 (0.706, training), letter 2 118/154 (0.766), letter 3 66/104 (0.635). `scripts/words.py`,
   `reading/letterN_words.tsv`.
@@ -115,7 +116,10 @@ künftigen) from the letter forms helped by context, which the rules allowed (th
 now counted with support from the clerk's text. For *in* (word 34), the key already gives *in* but
 a cipher sign is doubtful. The word table keeps `probable` for the cipher reading. The other four
 are `corrected` where the decipherment supplies a different spelling. Letter 3 went from 87 to **92 of 104 (0.885)**
-and the target from 343 to **348 of 360 (0.967)** (`scripts/words.py`). The same reader's blind transcription of the
+and the target from 343 to **348 of 360 (0.967)** (`scripts/words.py`). At the round-18 review of PR #2905 (20 Dec 2026)
+the maintainers counted conservatively: *in*, *ins* and *es* (two two-letter words and one read with context, from one AI
+reader whose class scored 0.577 on short words in the exam below) are put back to gloss_probable, holes; *disen* and
+*künftigen* stand. Letter 3 is **89 of 104 (0.856)** and the target **345 of 360 (0.958)**. The same reader's blind transcription of the
 17 cipher words, put through the frozen table, closed none. `verification/blind_2026-12-18/score_prereg.py` rebuilds
 `SCORE.tsv` from `transcriptions/raw/blind_2026-12-18_L3.tsv`. Caveat: the exam below puts readers of this kind (an
 AI reader shown the same hand with its text) at about 0.58 on short words of this hand. The five words rest on such a
@@ -138,7 +142,7 @@ not in the hashed set); the pass mark was set then: words right
 - (c) blind AI readers (Claude Opus 5.5, a fresh one per fold) given the other folds' lines and text: 0.208, 0.545,
   0.577.
 
-**All three fail**, far from the mark, so no reader read letter 3 and its count stays 92 of 104. What the exam shows:
+**All three fail**, far from the mark, so no reader read letter 3 and its count stays 92 of 104 (89 of 104 after the round-18 review's conservative count). What the exam shows:
 - Accuracy shows no clear dependence on letter size or ink strength (the largest split, 0.48 against 0.56, is about
   1.4 standard errors at these counts): words right on lines below and above the median letter
   height are 0.56 and 0.50 (a), 0.56 and 0.57 (b), 0.54 and 0.55 (c); below and above the median ink contrast 0.48 and
@@ -159,17 +163,18 @@ not in the hashed set); the pass mark was set then: words right
   the same word (all three at 9; at 25 only the model's two runs, which are not independent of each other), so a few
   more may be slips in our reference text; crediting all 39 would lift the best reader only to 0.70.
 
-**What the open places are.** Of letter 3's twelve holes, two turn on one cipher sign whose reading is doubtful (kein,
+**What the open places are.** Of letter 3's fifteen holes (twelve before the round-18 review put back in, ins and es; for
+*in*, word 34, the key already gives the word and its first sign is doubtful), two more turn on one cipher sign whose reading is doubtful (kein,
 whose second sign the settled transcription reads l, doubtful, where the word needs k; darbey, where the key already
-gives the word and the last sign is g or q); a sign-by-sign check of those two could bring letter 3 to 94 of 104 at most
-(`scripts/open_places.py`). At the other eight words the signs as transcribed spell another word, and the differing signs are not marked
+gives the word and the last sign is g or q); a sign-by-sign check of those three could bring letter 3 to 92 of 104 at most
+(`scripts/open_places.py`, 20 Dec 2026; 94 of 104 counting ins and es as read). At the other eight words the signs as transcribed spell another word, and the differing signs are not marked
 doubtful, except one of the three at versöhnung (ron for Von,
 salcher for solcher, dilferirt for differirt, letters dropped or added): these are the encipherer's own slips, which
 the decipherer of 1611 corrected in his German, so only a reading of his German can settle them. The word after
 "etliche" and code 15 are open for other reasons (Remaining gaps).
 
 **What would move it forward.**
-1. A person who reads German Kurrent of about 1610, reading the ten places blind from the image (fol. 5r, lines
+1. A person who reads German Kurrent of about 1610, reading the thirteen places blind from the image (fol. 5r, lines
    G01-G16; the places are listed under Open avenues): minutes of work for a specialist. Seven more words read would
    put letter 3 at the bar (99 of 104, 0.952).
 2. Several hundred transcribed lines in this clerk's hand (other decipherments or papers he wrote, if they survive,
@@ -317,7 +322,7 @@ Beling at the handwriting sample did not resolve it. Keep word 20 open.
 - 64 signs marked `?(x)` in the 28 Nov settled transcription (all letters) - read: the first reading, as `{?word}` in the readings; checked: image, decode, transcription; each was settled by the 28 Nov arbiter between two blind transcriptions (`transcriptions/raw/settlement_2026-11-28.tsv`), and the words that hold them are given by the decipherments.
 
 ## Remaining gaps
-- Letter 3, 10 words of the decipherment (Von, gemütlicher, versöhnung, kein, darbey, gern, solcher, zu dienen, einer, differirt) - blocker: workable, by a person only; the key gives a near spelling and readers who had seen the decode read these words in the German, but four blind AI readings read otherwise or could not read them (for "kein" all four read "bey"), and no machine or AI reader passed the exam on this hand (best 0.57 of words, 0.65 of short words, against 0.90). Eight of the ten are the encipherer's slips that only the decipherer's German settles; two (kein, darbey) turn on one doubtful cipher sign (`scripts/open_places.py`). What it would take: a person who reads German Kurrent of about 1610 reading the ten places blind from the image (minutes for a specialist); or several hundred transcribed lines of this clerk's hand to train a reader that then passes the same exam (one place to look, not checked: Familienakten 2-2 in the same box, not yet opened).
+- Letter 3, 13 words of the decipherment (Von, gemütlicher, versöhnung, kein, darbey, in, gern, ins, solcher, zu dienen, es, einer, differirt; in, ins and es held as holes at the round-18 review, 20 Dec 2026) - blocker: workable, by a person only; the key gives a near spelling and readers who had seen the decode read these words in the German, but four blind AI readings read otherwise or could not read them (for "kein" all four read "bey"), and no machine or AI reader passed the exam on this hand (best 0.57 of words, 0.65 of short words, against 0.90). Eight of the ten are the encipherer's slips that only the decipherer's German settles; two (kein, darbey) turn on one doubtful cipher sign (`scripts/open_places.py`). What it would take: a person who reads German Kurrent of about 1610 reading the ten places blind from the image (minutes for a specialist); or several hundred transcribed lines of this clerk's hand to train a reader that then passes the same exam (one place to look, not checked: Familienakten 2-2 in the same box, not yet opened).
 - Letter 3, the word after "etliche" (cipher "txl") - blocker: illegible; the decipherer's word is doubtful (Herrn?, or a word beginning with Z) and the cipher as transcribed gives no German word; one blind reading of the signs gives t-k-l, "ser" (sehr), against three earlier readings of t-x-l. What it would take: the original (Haus-, Hof- und Staatsarchiv, Wien) or a larger scan of cipher line 4 than the 3723 x 4965 pixels the archive serves, to settle the middle sign (k gives "ser"), and a Kurrent reader for the decipherer's word under it.
 - Letter 3, code 15 - blocker: open-codes; the decipherer gives a name read Malart, Malort, Malors or (18 Dec, blind) Malers; probably Ernst von Mollart (Molart), from two printed reports of 25 June and 7 July 1611 (Chroust, *Briefe und Akten* vol. 9, nos. 251 and 268, rechecked in the Internet Archive text on 18 Dec 2026) that tell of a fief in Savoy, or in Italy, given to him; no source ties code 15 to a name and the sums differ (70,000 gold scudi against 100,000 Gulden or crowns), so the identification is probable, not shown, and the word stays a hole. What it would take: a source that ties code 15 to a name (another letter of this writer with code 15 written out or deciphered, or a list of the code numbers), or at least the decipherer's name word read blind by a person as "Molart".
 

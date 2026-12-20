@@ -1,6 +1,6 @@
 # Herman Wrangel to Gustav II Adolf, 20 August 1628: six unglossed cipher lines in a German letter from the Prussian campaign (catalogue 5304)
 
-Status: read in part (23 of 25 cipher words, 0.92; key recovered based on adjacent plaintext); written up 9 Dec 2026
+Status: read in part (31 of 33 cipher words, 0.939, with the Sadler dispatch of 2 Oct 1628 (8/8) added by PR #2895; the 1628 Wrangel lines alone 23 of 25, 0.92; key recovered based on adjacent plaintext); written up 9 Dec 2026
 (docs/wrangel1628.html; claims review owed)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/34, fol. 56r-v (image series R0002229,

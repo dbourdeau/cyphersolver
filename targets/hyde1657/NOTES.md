@@ -1,5 +1,9 @@
 # Hyde's intercepted letter to "Mr. Deane", 4/14 March 1656/7 (catalogue 10719): the cover names
 
+Status: attempted, open (20 Dec 2026). No figures: disguised language with cover names. Two cover names identified from the Clarendon calendars (Mr. White = Musgrave, strong but not certain; Nuton = London, probable); Paltipu, Deane, Lewis, Oatley, Sherborne, Heslington, Rudd, Pattison and Wakefield stay open. Not a reading. Whether catalogue 10719 stays in the catalogue as a cipher item (cover names only) is for Daniel to decide.
+
+Moved here from `research/hyde_deane_1657/README.md` (PR #2741, William L. L. Williams V) at merge, review round 18 (20 Dec 2026), because 10719 is a catalogue entry; the text below is the note as submitted, with a Remaining gaps and an Escalation section added.
+
 Catalogue 10719 is Sir Edward Hyde's letter, signed "Toby Tully", to "Mr. Deane, at Mr. White's, care of Mr. Lewis, Gray's Inn", a copy intercepted by Thurloe's office. Green calendared it in 1883 with the note "the proper names cypher, but no key" (Calendar of State Papers, Domestic 1656-7, p. 302, vol. CLIV no. 8). There are no figures: the "cipher" is disguised language, a business letter about a "consumption", a "match", a "jointure" and a "treaty", with cover names for people and places. This note records what the printed Clarendon calendars settle and what they do not. It is not a reading: most names stay open. [CSPD 1656-7 p. 302](https://archive.org/details/cu31924091770440)
 
 ## What the printed sources settle
@@ -27,3 +31,18 @@ Catalogue 10719 is Sir Edward Hyde's letter, signed "Toby Tully", to "Mr. Deane,
 ## Who
 
 William L. L. Williams V (williamsv), 18 December 2026. The Gemini agent (Google) proposed the identifications from the Clarendon calendars; Anthropic Claude Opus 5.5 checked each one in the calendar texts and kept only what is printed.
+
+## Remaining gaps
+
+- Paltipu, Mr. Deane, Mr. Lewis, Oatley, Mr. Sherborne, Tom Heslington, Mr. Rudd, Mr. Pattison, Mr. Wakefield (1657 use) - blocker: no-key-material; no list of Hyde's cover names for March 1657 is printed in the calendars consulted.
+- The manuscript copy, TNA SP 18/154 no. 8 (whether "Paltipu" is a misreading of "Pattison", any endorsement) - blocker: needs-physical-access; only Green's calendar text was seen.
+- Calendar of the Clarendon State Papers vol. V (1970) and its index - blocker: needs-physical-access; not openly available, not consulted.
+- Which Musgrave Mr. White is - blocker: no-key-material; the calendar index gives only "Musgrave, Mr.".
+
+## Escalation
+
+- [x] siblings: the Clarendon calendars III and IV searched for the same cover names (no. 815, Rd. White to Mr. Dixon; R. White to Mr. Tully, 17 July 1659).
+- [x] clear-pages: Green's own identifications (Toby Tully = Hyde) and index used.
+- [ ] known-keys: no printed key of Hyde's 1657 cover names found; Clarendon vol. V not consulted.
+- [x] print: CSPD 1656-7 and Clarendon calendars III-IV read on Internet Archive.
+- [ ] physical: TNA SP 18/154 no. 8 and the Bodleian Clarendon MSS not seen.

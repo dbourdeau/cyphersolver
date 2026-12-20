@@ -140,6 +140,12 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2895, AI agent review): verify_replay.py rerun (731/731 tokens, ledger 96/99); fol. 332's run after 'moneat' (33 groups) checked on the Riksarkivet IIIF image; the six cells differing from casimir1629 (47-49, 59-61) checked, separate entry kept; the 'Readers were AI sessions' remark moved out of the Transcription doubts list; grade B reading_review recorded on both letters.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -232,7 +238,13 @@
         "language": "la",
         "state": "read",
         "read_share": 0.985,
-        "summary": "Gustav II Adolf forbids Camerarius from soliciting further subsidies from the cash-strapped Dutch, directs him to cultivate Amsterdam burgomasters Adriaan Pauw and Pieter Bas to expose suspected Amsterdam-Danzig collusion over ships, and instructs him to steer Dutch mediation against Poland's five peace demands."
+        "summary": "Gustav II Adolf forbids Camerarius from soliciting further subsidies from the cash-strapped Dutch, directs him to cultivate Amsterdam burgomasters Adriaan Pauw and Pieter Bas to expose suspected Amsterdam-Danzig collusion over ships, and instructs him to steer Dutch mediation against Poland's five peace demands.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read both letters: fluent Latin, cipher words join the clear text; 3 holes are clerk's slips. verify_replay 731/731 tokens, ledger 96/99 reproduced; Letter 2 key test blind on Letter 1's key. Checked fol. 332's run after 'moneat' (33 groups) on the Riksarkivet IIIF image. No person checked the transcription."
+        }
       },
       {
         "doc": "A0038651_00187_1627_03_02",
@@ -244,7 +256,13 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.938,
-        "summary": "Salvius warns that an intercepted 15/25 Sept 1626 cipher letter reached Stockholm with a full decryption and orders Anastasius to change ciphers completely; reports threats to Pillau, missing Rusdorff ciphers, missing Muscovite Chancellor letters to Isaac Massa, and a clandestine Danzig fleet fitting out at Hoorn and Enkhuizen."
+        "summary": "Salvius warns that an intercepted 15/25 Sept 1626 cipher letter reached Stockholm with a full decryption and orders Anastasius to change ciphers completely; reports threats to Pillau, missing Rusdorff ciphers, missing Muscovite Chancellor letters to Isaac Massa, and a clandestine Danzig fleet fitting out at Hoorn and Enkhuizen.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Read both letters: fluent Latin, cipher words join the clear text; 3 holes are clerk's slips. verify_replay 731/731 tokens, ledger 96/99 reproduced; Letter 2 key test blind on Letter 1's key. Checked fol. 332's run after 'moneat' (33 groups) on the Riksarkivet IIIF image. No person checked the transcription."
+        }
       }
     ],
     "key_file": "key.tsv",

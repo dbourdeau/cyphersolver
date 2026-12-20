@@ -1,5 +1,7 @@
 # A second cipher in Francia 32 · catalogue 881
 
+Status: attempted, open (key partial, ciphertext-only; both excerpts decoded, not read).
+
 **17 December 2026 · Key recovered from ciphertext only, partial key.
 Both excerpts are decoded, not read.** The July figures differ from the
 Meister 65 material in [sega1590](../sega1590/NOTES.md). The strongest finding is a series

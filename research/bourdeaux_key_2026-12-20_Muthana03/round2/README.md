@@ -250,7 +250,7 @@ Not re-evaluated. `tools/decode.py` still marks unread groups `[lo…hi]` betwee
 * The consolidation rule (≥2 occurrences and ≥60 % agreement, or agreement with 1808) now loses codes whose plurality is clear but noisy, and the 2-word-merge option splits evidence. Improving this, for example with merge-aware counting or by checking conflicts against the images, is the next step. It must be validated on held-out folds, not on the in-sample alignments.
 * The clerk copies paraphrase in places; nulls cluster at "Au dîner d'hier …" (69/1806) and "de bonne part que" (49/1807).
 * With 20 of 20 known pairs used, further witnesses would have to come from other volumes, such as Bourdeaux's other inventories or the 1808 inv. 319 pairs beyond N° 5/9/10.
-* The repo's `targets/bourdeaux1806/verify.py` assertion failure, noted in round 1, was not touched.
+* The `targets/bourdeaux1806/verify.py` assertion failure noted in round 1 was not reproduced by the maintainers' review (20 Dec 2026): it passes on this branch and on main.
 
 ## Files
 * `report/berlin_key.tsv`: the full round-2 key. It gives class, provisional flag, agreeing and total witnesses, despatches agreeing, the existing and 1808 values, the round-1 class and value, and all evidence.

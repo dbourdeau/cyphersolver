@@ -1,6 +1,6 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: read in part. The [20 December supplement](beling_2026-12-20/README.md) gives 1,689 of
+Status: in progress. Read in part. The [20 December supplement](beling_2026-12-20/README.md) gives 1,689 of
 1,842 cipher words, 153 holes. Its script checks the updated reading and key. The original replay,
 collation and all frozen test files remain with the earlier edition. The 1762 decipherment supports
 a change to 170. Two disputed digits have now been read independently. All earlier figures below
@@ -320,6 +320,11 @@ earlier choices of 361 and 2x7 at those two positions only.
   passed a pre-registered held-out test on them; 16 values added after it. 22PO/A/5 ff. 139r-141v (Choiseul, 4 Oct
   1762, cipher with its period decipherment): transcribed by Craig Vander Galien (PR #1889) and a second time blind by
   us; used for key_v3 (12 Dec 2026)
+- [x] siblings (round-18 review, 20 Dec 2026): catalogue 540 (issue #2819, Vallière to Praslin, Algiers 1767) is in the same
+  consulate code. Brice Dudout's key for it, built without key_v3, keeps 170 = mon from 7 of 7 places (démontrer, montré,
+  mon zèle), independent support for the 1762 clerk's value used at f. 144r; he reports 243 of 286 shared codes agreeing
+  with key_v3, and conflicts at 227 (his eux), 458 (gl against epond), 508, 536 and 665 (= ger: his ge and key_v3's er
+  are halves). 458 and 665 are not yet compared against this edition.
 - [x] clear-pages: the 14 Aug 1775 ff. 158r-159v and the loose f. 103r are the period decipherments and are used
 - [x] known-keys: checked on 14 Dec 2026 against every other French Marine-era key of this repository (bouille1778, champigny1744, grassebouille1779 incl. code M, kerlerec1759, neufville1779, montcalm1757w, montcalm1758b, montcalm1758i; group in column 1 against value in column 2, 416 groups of `key/key_v3.tsv`, a quick script not kept in the folder): 1 to 416 groups shared depending on the key file, 0 values agree in nearly every file (1 of 172 for champigny1744, 1 of 190 for the code B table of montcalm1758b, by chance); these are other codes, not the one of the Algiers consulate. A web search (Nantes inventory, Archives nationales AE/B/I/136, issues #1619 and #1877) found no key in print or on DECODE for the Algiers series.
 - [x] print: Plantet, Even's inventory, web searches; nothing prints this dispatch (Touili's inventory not seen)

@@ -1,5 +1,7 @@
 # Guy de Cointet, A Few Drawings (1975) · catalogue 10782
 
+Status: attempted, open.
+
 **Not solved.** No key or reading. The strongest observation is that the
 letter blocks avoid immediate repeats. The grid does not yield a reading
 under the particular turning grille tested below.

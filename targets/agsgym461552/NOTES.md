@@ -1,6 +1,6 @@
 # agsgym461552: AGS Guerra y Marina leg. 46 (PARES 4783054), Genoa and Piedmont, May 1552
 
-Status: **partial strict readings, below the 95% bar, with a key validated by a pre-registered, timestamped test.** Class: not read (decoded, not read) for each of the three letters; method: read after matching with key from external sources (the Imperial Cipher of 1544-1554, key K5 of `targets/figueroa1534`, applied unchanged). Sure words: 184-186 **58.5%** (317 of 542), 195-196 **69.2%** (283 of 409), 206-209 **44.4%** (252 of 568); with probable words 81%, 82%, 78%; overall sure 56.1% (852 of 1519). Two letters already have their contemporary decipherment; only 206-209 has none. No `reading_review` is recorded and none is claimed. This is below the repository's "read in part, open avenues" tier (80% strict overall, no document under 60%), so it is not claimed as read in part.
+Status: in progress. **Partial strict readings, below the 95% bar, with a key validated by a pre-registered, timestamped test.** Class: not read (decoded, not read) for each of the three letters; method: read after matching with key from external sources (the Imperial Cipher of 1544-1554, key K5 of `targets/figueroa1534`, applied unchanged). Sure words: 184-186 **58.5%** (317 of 542), 195-196 **69.2%** (283 of 409), 206-209 **44.4%** (252 of 568); with probable words 81%, 82%, 78%; overall sure 56.1% (852 of 1519). Two letters already have their contemporary decipherment; only 206-209 has none. No `reading_review` is recorded and none is claimed. This is below the repository's "read in part, open avenues" tier (80% strict overall, no document under 60%), so it is not claimed as read in part.
 
 Credit: the Archivo General de Simancas (images on PARES, **not in this folder**: study only, no licence to pass on; text transcriptions with the shelfmark only); Tomokiyo and Bertomeu Masia for the published key of the Imperial Cipher; the clerks who wrote the contemporary decipherments and glosses. Transcriptions, test and readings: Brice Dudout with Claude agents.
 
@@ -35,7 +35,7 @@ The Imperial Cipher of 1544-1554 in the hand of Figueroa's secretariat at Genoa:
 
 ## Replay
 
-`python3 -I replay_gym46.py` (standard library) checks the five frozen hashes of `prereg/PREREG-GYM46.sha256`, then runs the frozen `prereg/score_atlas.py` (200 intra-class and whole-key witnesses, pure Python, about 2.5 minutes) and prints score 0.858 and best witnesses 0.536 / 0.521. `--hashes-only` skips the run. It replays the measure of 4 Dec 2026; it is not a new one.
+`python3 -I replay_gym46.py` (standard library) checks the five frozen hashes of `prereg/PREREG-GYM46.sha256`, then runs the frozen `prereg/score_atlas.py` (200 intra-class and whole-key witnesses, pure Python, about 2.5 minutes) and prints score 0.858 and best witnesses 0.536 / 0.521. `--hashes-only` skips the run. It replays the measure of 4 Dec 2026; it is not a new one. On Windows run it with `python -I -X utf8` (the wrapper fails after the hashes on subprocess decoding otherwise).
 
 ## Files
 
@@ -43,7 +43,8 @@ The Imperial Cipher of 1544-1554 in the hand of Figueroa's secretariat at Genoa:
 
 ## Remaining gaps
 
-- images 206-209 (Gonzaga's Italian copy), 44% of words sure - blocker: illegible; PARES resolution; signs outside the key peculiar to this hand; high-resolution AGS images would help most.
+- images 206-209 (Gonzaga's Italian copy), 44% of words sure - blocker: workable; the key is not yet extended to the signs peculiar to this hand (c-diaeresis-o = di, the che ligature), with a new held-out part; the print search for Gonzaga's letter of May 1552 is not done.
+- images 206-209, signs whose dots and bars cannot be separated at PARES resolution - blocker: illegible; high-resolution AGS images would help most.
 - images 184-186 and 195-196, 58.5% and 69.2% sure - blocker: illegible; same limit; their text is given by the contemporary decipherments.
 - images 140-141 only used for training; no other enciphered page in the bundle - blocker: not-attempted.
 

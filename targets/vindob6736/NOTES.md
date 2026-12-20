@@ -1,6 +1,6 @@
 # P.Vindob. A. P. 06736: an Arabic amulet with Qur'anic words and magic signs, not a cipher (lead 11300)
 
-Status: attempted, closed: not a cipher (amulet). Read in small part (about 4 probable words, none sure).
+Status: no write-up (closed, not a cipher; 19 Dec 2026): an amulet. Read in small part (about 4 probable words, none sure).
 
 Lead 11300, from the ONB Arabic papyri image screen of 18 Dec 2026 (`research/sweep_2026-12-18_onb_arabic_papyri`).
 Worked 19 Dec 2026. Attempt notes posted first as issue #2803 (with a follow-up comment after the second plate).

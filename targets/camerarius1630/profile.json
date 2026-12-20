@@ -400,6 +400,12 @@
         "statistical test"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2895, AI agent review): verify_pillau_1628.py rerun (109 tokens, ledger 17/21); the Pillau 16 May 1628 text given cipher_words 21 and holes 4; fraction_read (image 442, 402/420) stated not to include it; grade B reading_review recorded on the Pillau text.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -574,13 +580,21 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.81,
-        "summary": "Salvius coordinates copper shipments and letters via Erik Larsson, notes Beaumont's pension on Camerarius's recommendation, urges Camerarius to enlist the energetic Andries Bicker alongside his existing Amsterdam ally, reports the land blockade of Stralsund, and states that the King of Sweden has ratified all demands and ships will be dispatched."
+        "cipher_words": 21,
+        "holes": 4,
+        "summary": "Salvius coordinates copper shipments and letters via Erik Larsson, notes Beaumont's pension on Camerarius's recommendation, urges Camerarius to enlist the energetic Andries Bicker alongside his existing Amsterdam ally, reports the land blockade of Stralsund, and states that the King of Sweden has ratified all demands and ships will be dispatched.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Short bare Latin passage; 109/109 letter tokens decode with key.tsv; 17/21 words, 4 nomenclator codes open. Reads; 'deferant petatur' is weak. Image not opened."
+        }
       }
     ],
     "key_file": "key.tsv",
     "notes": "The glossed letters were deciphered at the time; what is new is the letter table and the code list as validated reusable tables (now 225 groups). Image 442, first read as an unglossed held-out text, is a duplicate of the glossed 438-440: its content is existing. Not the 1621-22 Solms code of camerarius1621: the six code groups present in both lists all have different values (487, 722, 2095, 2472, 2503, 3143), so the two are separate entries (one key, one entry).",
     "fraction_read": 0.957,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Image 442 (integration check 14 Nov 2026, README read bar, sure units only): 402/420 = 95.7%: the 403 units the contributor counts sure, less the spelled 'meam' (20.26.72.28, which the key decodes 'meal'; gloss 'nram' on the original; uncertain in both copies); the 12 probable and 5 unresolved units are holes. The contributor's figure, counting probable units: 415/420 = 0.988 (0.963 with the 11 probable nulls counted as unresolved). The bare letters 432, 460 and the postscript on 454 are not read; the target as a whole is read in part."
+    "fraction_read_source": "Image 442 (integration check 14 Nov 2026, README read bar, sure units only): 402/420 = 95.7%: the 403 units the contributor counts sure, less the spelled 'meam' (20.26.72.28, which the key decodes 'meal'; gloss 'nram' on the original; uncertain in both copies); the 12 probable and 5 unresolved units are holes. The contributor's figure, counting probable units: 415/420 = 0.988 (0.963 with the 11 probable nulls counted as unresolved). The bare letters 432, 460 and the postscript on 454 are not read; the target as a whole is read in part. The Pillau letter of 16 May 1628 (PR #2895; 17 of 21 cipher words, 4 nomenclator codes open, word_ledger_pillau_1628.tsv) is not included in this figure (round-18 review, 20 Dec 2026)."
   }
 }

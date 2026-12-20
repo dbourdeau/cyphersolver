@@ -1,6 +1,66 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "hesse1634": {
+   "writeup": "https://cyphersolver.com/hesse1634.html",
+   "hold": "HOLD: contributed transcription, linkage and presentation of the period reading (Andrew Beling, PR #2245); not cleared with him for DECODE. Do not send the transcriptions or readings until he agrees (credit as in the profile). The metadata corrections below may go now.",
+   "key": {
+    "file": "targets/hesse1634/keys/key23-alphabet.tsv",
+    "lang": "DE",
+    "how": "Two period key witnesses: HCPortal key 23 (HStAM 4 d Nr. 1218 Part 1, image 0091; two-digit homophonic alphabet, matches 358/361 opening letters) and HCPortal key 92 (selected rows in keys/key92-selected-rows.tsv); the clerk's interlinear decipherment is the reading's basis."
+   },
+   "cite": "Andrew Beling, PR #2245 (merged 20 Dec 2026): transcription, linkage and presentation of the period reading of HStAM 4 d Nr. 1218, images 0003-0023.",
+   "fields": {
+    "cleartext_lang": "German",
+    "plaintext_lang": "German",
+    "cipher_types": "homophonic"
+   },
+   "note": "One packet: three linked ciphered orders, probably from the Hesse-Kassel chancery, [1633/34] (wrapper: ink 1633, pencil [16 Feb 1634?]), Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218, Arcinsys images 0003-0023, each with a period interlinear decipherment. Send R4452-R4454 together. Sibling in the same volume: R4536 (image 0248, marburg1635). The DECODE statuses of R4452 and R4454 were not fetched at queueing (20 Dec 2026); R4453 shows N/A in its metadata (lead 11316 vetting, 18 Dec 2026).",
+   "records": {
+    "R4452": {
+     "decode_status": "not checked (20 Dec 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Text I, Arcinsys 0003-0009: ciphered order in German with the clerk's interlinear decipherment; 295 of 307 cipher word places read (96.1%), 12 holes. Key witnesses HCPortal keys 23 and 92.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/a-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/a.txt"
+     ],
+     "sent": false
+    },
+    "R4453": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Text II, Arcinsys 0010-0014: ciphered order in German with the clerk's interlinear decipherment (not a worked example); 164 of 166 cipher word places read (98.8%), 2 holes. Same packet as R4452 and R4454.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/b-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/b.txt"
+     ],
+     "sent": false
+    },
+    "R4454": {
+     "decode_status": "not checked (20 Dec 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Text III, Arcinsys 0015-0023: ciphered order in German with the clerk's interlinear decipherment; 373 of 392 cipher word places read (95.2%), 19 holes. Same packet as R4452 and R4453.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/c-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/c.txt"
+     ],
+     "sent": false
+    }
+   }
+  },
   "kronauer1784": {
    "writeup": "https://cyphersolver.com/kronauer1784.html",
    "hold": "HOLD: contributed transcriptions and readings: fol. 28r by Brice Dudout (first reading, PR #733) and William L. L. Williams V (second transcription, PR #2593); fol. 24r by Youngwoo Yoon (issue #1738). Not cleared with any of them for DECODE. Do not send the transcriptions or readings until each agrees (credit as in the profiles).",

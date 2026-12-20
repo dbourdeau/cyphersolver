@@ -50,7 +50,8 @@ Note also that in Letter 2 (`2 Mar 1627`, fol. 332), Salvius warns Camerarius th
 
 ## Transcription doubts
 
-- Readers were AI sessions (Gemini agents directed by Viktor Kvant); no human eye check on the Riksarkivet IIIF scans yet.
+Readers were AI sessions (Gemini agents directed by Viktor Kvant); no human eye check on the Riksarkivet IIIF scans yet.
+
 - `15 77 76 63 39 25 41 29 37 81` (Letter 1, fol. 321, *pro malis illius civitatis [amfectihus] moderandis*) - read: `amfectihus` (for intended *affectibus*); checked: image, decode; `77` (m) is written where `74/75` (f) is expected and `29` (h) where `26/27/28` (b) is expected; preserved verbatim as a scribal slip and counted as a hole in `word_ledger.tsv`.
 - `81 70 41 27 37 22 25 35 70` (Letter 2, fol. 333, *Tryphon et Turni undique mortui [sribuntur]*) - read: `sribuntur` (for intended *scribuntur*); checked: image, decode; the clerk omitted the code for `c` between `81` (s) and `70` (r), with a small caret mark in the register; preserved verbatim and counted as a hole in `word_ledger.tsv`.
 - `15 20 23 63 61 62 68 20 16 25` (Letter 2, fol. 333, *ut is potissimum id [antevernat] et impediat*) - read: `antevernat` (for intended *antevertat*); checked: image, decode; `20` (n) is written where `23/24/25` (t) is expected; preserved verbatim and counted as a hole in `word_ledger.tsv`.

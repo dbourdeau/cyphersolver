@@ -198,6 +198,12 @@
       ],
       "what": "Collated linked readings and English translations of the three texts. The interlinear clerk retains priority.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2245, AI agent review): replay.py --legacy and word-audit.py rerun (832/865 word places: 295/307, 164/166, 373/392; the 38 blind files match their freezes; INPUTS.sha256 all OK); reading_review A, A, B recorded on Texts I-III (an AI agent's review; the person's review promised on 14 Dec is still owed); marburg1635 (same volume, DECODE R4536) noted as a sibling in the Escalation; DECODE queue entry for R4452-R4454 and the lead 11316 duplicate pointer queued for the maintainers.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -272,7 +278,13 @@
         "summary": "The writer orders the safe arrival of cavalry and the transfer of infantry companies to relieve the Green Regiment at Paderborn.",
         "cipher_words": 307,
         "holes": 12,
-        "read_share": 0.960912
+        "read_share": 0.960912,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Text I (Arcinsys 0003-0009): readings/a-de.txt read as sentences against ct/a-mechanical.txt and the clerk's decipherment: coherent chancery German, 295 of 307 word places, 12 holes marked in place; replay.py --legacy reproduces."
+        }
       },
       {
         "doc": "r4453",
@@ -287,7 +299,13 @@
         "summary": "A related opening repeats the intended relief of Paderborn, adds the Münster quarters and orders secrecy over the Green Regiment’s withdrawal.",
         "cipher_words": 166,
         "holes": 2,
-        "read_share": 0.987952
+        "read_share": 0.987952,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Text II (Arcinsys 0010-0014): readings/b-de.txt read as sentences: coherent, 164 of 166, 2 holes marked."
+        }
       },
       {
         "doc": "r4454",
@@ -302,7 +320,13 @@
         "summary": "Seckendorf returns from Frankfurt with news of concentration in the Westerwald. The order calls for the same relief of Paderborn and discusses supplies, garrisons and the writer’s communications.",
         "cipher_words": 392,
         "holes": 19,
-        "read_share": 0.951531
+        "read_share": 0.951531,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2245 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Text III (Arcinsys 0015-0023): readings/c-de.txt read as sentences: builds throughout in long chancery periods, 373 of 392 (95.2%), 19 holes marked; the weaker sentences are the long ones round the holes, not misreadings."
+        }
       }
     ],
     "key_file": [

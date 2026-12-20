@@ -211,6 +211,12 @@
         "statistical test"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2895, AI agent review): verify_rasche_1628.py rerun (63 tokens, ledger 6/6); grade B reading_review recorded on the Rasche 5 Jul 1628 text.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -348,7 +354,13 @@
         "language": "la",
         "state": "read",
         "read_share": 1.0,
-        "summary": "Gustav II Adolf directs Rasche to exploit Colonel Wolmar Fahrensbach's grievance against the Emperor, recruit him to conspire for Wallenstein's expulsion from Mecklenburg, and test whether the Duke of Lüneburg can be moved to seize Wismar."
+        "summary": "Gustav II Adolf directs Rasche to exploit Colonel Wolmar Fahrensbach's grievance against the Emperor, recruit him to conspire for Wallenstein's expulsion from Mecklenburg, and test whether the Duke of Lüneburg can be moved to seize Wismar.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Six cipher words (Farensbach, Caesare, Wallensteinii, Dux, Lunaeburgensis, Wismariam) decode with key.tsv unchanged and fit the clear Latin. Image not opened."
+        }
       }
     ],
     "key_file": "key.tsv",

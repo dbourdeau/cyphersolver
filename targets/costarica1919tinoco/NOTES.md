@@ -1,6 +1,6 @@
 # costarica1919tinoco: Costa Rica, Tinoco government, "Telegramas en clave" (1919), the cipher clerk's working sheets
 
-Status: **key only, no new reading: the plaintext is the cipher clerk's own working sheets.** Class: not read (decoded, not read). Method: key recovered based on plaintext from external sources (the Spanish plaintext written on the sheets by the clerk). The table of the digit-pair to syllable superencipherment is rebuilt and measured once on held-out pages; the numeric code book under the 5-digit groups is not recovered. No `reading_review` is recorded and none is claimed.
+Status: in progress. **Key only, no new reading: the plaintext is the cipher clerk's own working sheets.** Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the Spanish plaintext written on the same sheets by the clerk). The table of the digit-pair to syllable superencipherment is rebuilt and measured once on held-out pages; the numeric code book under the 5-digit groups is not recovered. No `reading_review` is recorded and none is claimed.
 
 Credit: the Archivo Nacional de Costa Rica (ANCR) for the file CR-AN-AH-PREP-DPRES-EXPFTG-000093, "Telegramas en clave" (69 pages); the cipher clerk of the Costa Rican Foreign Ministry, whose name is unknown, for the plaintext written on the sheets. Table, transcriptions and measure: Brice Dudout with Claude agents. **No image is in this folder:** the ANCR images are private (no licence to pass on); transcriptions only, with the shelfmark.
 

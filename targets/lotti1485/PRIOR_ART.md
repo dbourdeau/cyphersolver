@@ -10,3 +10,4 @@ No earlier reading of the cipher of no. 11 or of the slip was found. The key com
 | GitHub PRs and issues, dbourdeau/cyphersolver, for 2558, Loisius, "MAP LII" | 18 Dec 2026 | Only PR #1576 (sender). No target folder for 2558 on main. |
 | ASF MAP LII no. 12 (Lotti, 3 Aug 1485) | image at 1272 px | The writer's own clear repeat of no. 11 (parallel_no12.md). Not a decipherment by another hand; not published. |
 | `targets/` on main for MAP LII, Loisius, Lotti | git grep | Nothing (pandolfini1482 is MAP XXXVIII 418 and LIII 13, another writer). |
+| *Lettere di Lorenzo de' Medici* VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), notes citing incoming MAP letters | not checked (added at merge, review round 18, PR #2738) | The catalogue entry's hold note (R4 check, 12 Nov 2026) asks for them; they could quote no. 11. Not seen for this folder. |

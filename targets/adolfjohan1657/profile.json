@@ -134,6 +134,12 @@
    ],
    "what": "In-repository statistical validation via python3 docs/_validate.py adolfjohan1657 on validation.tsv (1,114 read tokens, 0 unread, 94 types, 993 letters, period model de-1640s): reading -2.143 (polyphony 0.0), random keys (n=200) -6.233 ± 0.467 (max -5.184, z = 8.8, p = 0.005), shuffled refit (n=6) -3.461 ± 0.038 (max -3.434, z = 34.7), annealer power -2.760; verdict: pass. Span-by-span word ledger (word_ledger.tsv) verified by verify_replay.py: 101/101 Elbing and 35/43 Marienburg (136/144 = 94.4%).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2683, AI agent review): the two cells that differ from kock1655 (27, 109) checked against main's key; verify_replay.py rerun (1114/1114 tokens, ledger 136/144); Escalation lines key-rebuild (n/a) and retry added; grade B reading_review recorded on both texts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -182,7 +188,13 @@
     "read_share": 1.0,
     "cipher_words": 101,
     "holes": 0,
-    "summary": "Reports Imperial General Raimondo Montecuccoli lifting the blockade of Thorn due to hunger and epidemic disease killing 20–30 soldiers daily, warns of a Habsburg-Polish junction with Stefan Czarniecki to aid Denmark, notes King John II Casimir's departure from the Bromberg conference to Posen, tracks Czarniecki's raid across the Oder at Göritz into Pomerania and King Karl X Gustav's counter-march with 3,000 cavalry from Holstein, and dismisses rumors of a Livonian reverse against Muscovy."
+    "summary": "Reports Imperial General Raimondo Montecuccoli lifting the blockade of Thorn due to hunger and epidemic disease killing 20–30 soldiers daily, warns of a Habsburg-Polish junction with Stefan Czarniecki to aid Denmark, notes King John II Casimir's departure from the Bromberg conference to Posen, tracks Czarniecki's raid across the Oder at Göritz into Pomerania and King Karl X Gustav's counter-march with 3,000 cavalry from Holstein, and dismisses rumors of a Livonian reverse against Muscovy.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2683 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Read both readings: Elbing 1657 continuous German (Thorn blockade lifted, Czarniecki in Pomerania), 101/101 words; Marienburg 1658 reads where the paper survives, 8 holes at the torn margin of 00294. verify_replay 1114/1114 tokens, ledger 136/144 reproduced. Key = kock1655's table with 27 and 109 as nulls. No person compared the transcription with the images."
+    }
    },
    {
     "doc": "R7000017_00293-00294",
@@ -196,7 +208,13 @@
     "read_share": 0.814,
     "cipher_words": 43,
     "holes": 8,
-    "summary": "Warns immediately after Roskilde that Habsburg Austria rejects French mediation (sub Galliae mediatione), that Muscovy's envoy urges Poland not to negotiate with Sweden before a Polish-Russian peace, and that Imperial diplomat Baron Franz Paul von Lisola (Isola) is working to derail secret Swedish-Polish talks while Karl X Gustav holds the army in Jutland under Reichsadmiral Wrangel."
+    "summary": "Warns immediately after Roskilde that Habsburg Austria rejects French mediation (sub Galliae mediatione), that Muscovy's envoy urges Poland not to negotiate with Sweden before a Polish-Russian peace, and that Imperial diplomat Baron Franz Paul von Lisola (Isola) is working to derail secret Swedish-Polish talks while Karl X Gustav holds the army in Jutland under Reichsadmiral Wrangel.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2683 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Read both readings: Elbing 1657 continuous German (Thorn blockade lifted, Czarniecki in Pomerania), 101/101 words; Marienburg 1658 reads where the paper survives, 8 holes at the torn margin of 00294. verify_replay 1114/1114 tokens, ledger 136/144 reproduced. Key = kock1655's table with 27 and 109 as nulls. No person compared the transcription with the images."
+    }
    }
   ],
   "key_file": "key.tsv",

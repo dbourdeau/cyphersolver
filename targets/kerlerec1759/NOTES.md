@@ -1,6 +1,6 @@
 # Kerlérec to the Marine minister, 1759: three cipher despatches without a period decipherment (nos. 206, 207, 215)
 
-Status: read in part. The count of 20 December replaces the earlier integration and preliminary figures.
+Status: read in part, open avenues (537 of 578 cipher words, 92.9%, recount of 20 Dec 2026; written up, docs/kerlerec1759.html, page re-read owed after PR #2906). The count of 20 December replaces the earlier integration and preliminary figures.
 The [ledger](readings/word_spans.tsv) gives the key output. French prose and translation supply context.
 
 ## Three dispatches, counted from the transcriptions on 20 December
@@ -513,16 +513,15 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
 
 ## Remaining gaps
 
-- The fold interrupts 26 word positions. The ledger lists every @ with its folio, line and group.
-  Blocker: needs-physical-access. Check a flatter exposure of C13A 41 ff. 81v, 97v and 111v.
-  Pusch’s reel 48 reference must be matched to its own film edition before ordering.
-- 107 and 209 occur in no. 206. Blocker: no-key-material. Neither occurs securely in the thirty
-  glossed dispatches searched or in Pusch’s table. Another glossed use or duplicate could settle them.
-- Thirteen review flags. Blocker: needs-physical-access. A better image could settle the blotted 325
-  and the stroke through 268. To resolve the other slips or omissions we need a second witness.
-  No. 206 has estrenan, conposec, aidemajoseul, double et, facon, ut, si under the blot and recefns.
-  No. 207 has diredtement and adoutet. No. 215 has om, traiteenfinrs and tosoulement. These are
-  literal forms. Plausible normalizations remain outside the count.
+- The fold interrupts 26 word positions - blocker: needs-physical-access; the ledger lists every @ with its folio,
+  line and group. Check a flatter exposure of C13A 41 ff. 81v, 97v and 111v. Pusch’s reel 48 reference must be
+  matched to its own film edition before ordering.
+- 107 and 209 occur in no. 206 - blocker: no-key-material; neither occurs securely in the thirty glossed dispatches
+  searched or in Pusch’s table. Another glossed use or duplicate could settle them.
+- Thirteen review flags - blocker: needs-physical-access; a better image could settle the blotted 325 and the stroke
+  through 268. To resolve the other slips or omissions we need a second witness. No. 206 has estrenan, conposec,
+  aidemajoseul, double et, facon, ut, si under the blot and recefns. No. 207 has diredtement and adoutet. No. 215 has
+  om, traiteenfinrs and tosoulement. These are literal forms. Plausible normalizations remain outside the count.
 
 ## Escalation
 

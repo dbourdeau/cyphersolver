@@ -262,6 +262,12 @@
    ],
    "what": "Reproducible in-repository verification via python3 targets/stade1710/verify_gyllenstierna_1710.py --perm: deterministic replay (2,732/2,744 = 99.56%), full cipher-word ledger word_ledger_gyllenstierna_1710.tsv (41/44 = 93.2% Müllern, 693/729 = 95.1% King; 734/773 = 95.0%), and seeded 500-trial shuffled-key null test (seed 17101106) under lang/lm.py de-1740s: unmodified frozen stade1710 key -3.9171 vs null -5.7279 ± 0.2433 (z = +7.44, 500/500 beaten); extended key.tsv -3.9155 vs null -5.5766 ± 0.2350 (z = +7.07, 500/500 beaten).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2673, AI agent review): merge resolution repaired. key.tsv taken from the PR (356 entries) with main's 1049 = ⟨wil?⟩ line and its 16 Dec comment (issue #2510); the two Gyllenstierna text entries, dropped in the conflict resolution, restored; fraction_read 1,011/1,076 = 0.940 (Charles XII 26 Apr 1710 at 277/303 after #2510). verify_gyllenstierna_1710.py rerun: 2732/2744 groups, ledger 41/44 and 693/729, no mismatch. The catalogue-599 line in NOTES restored, narrowed. Grade B reading_review recorded on the two new texts.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -425,10 +431,50 @@
     },
     "read_share": 0.914,
     "note": "16 Dec 2026: 277 of 303 (91.4%), 26 holes, after 'allt' at L36 was marked as a hole (issue #2510). 16 Nov 2026, cipher words only: 278 of 303 cipher words read (91.7%), 25 holes (probable {x} values, clerk's slips read from the sense, the unread group 212, 'slores'); the bracketed words (clear in the copy) are neither read nor unread. Before: 639 of 640 cipher groups, counted in groups (0.998). v10_relabel.py cannot reproduce this: square brackets mark the clear words here, which is not a declarable markup, so it measures the whole reading (0.823, 'not split'). Whole letter, clear included, not the measure: the same tool, 0.823."
+   },
+   {
+    "doc": "stade-rep5a-670-f100-101",
+    "label": "Nils Gyllenstierna to Gustaf Henrik von Müllern, Stade, 6 November 1710 (fols. 100r–101r)",
+    "transcription": "transcription_gyllenstierna_mullern.txt",
+    "decryption": "decryption_gyllenstierna_mullern.txt",
+    "reading": "reading_gyllenstierna_mullern.md",
+    "translation": "translation_gyllenstierna_mullern.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.932,
+    "cipher_words": 44,
+    "holes": 3,
+    "summary": "Cover letter sent via General-Lieutenant Meyerfeldt urging Chancery Councillor von Müllern in Bender to ensure King Charles XII receives an unvarnished account of the desperate distress in Sweden's German provinces and takes urgent measures to relieve the afflicted realm.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2673 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Read the Müllern letter and fols. 76v-78r of the King's letter: continuous chancery German; holes are 8 unattested codes, 3 clerk's slips and 25 garbled/probable words, all marked. verify_gyllenstierna_1710.py: 2732/2744 groups, ledger 41/44 and 693/729 reproduced. No person compared the transcription with the Arcinsys images."
+    }
+   },
+   {
+    "doc": "stade-rep5a-670-f76-80",
+    "label": "Nils Gyllenstierna to King Charles XII, Stade, 6 November 1710 (fols. 76r–80v)",
+    "transcription": "transcription_gyllenstierna_king.txt",
+    "decryption": "decryption_gyllenstierna_king.txt",
+    "reading": "reading_gyllenstierna_king.md",
+    "translation": "translation_gyllenstierna_king.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.951,
+    "cipher_words": 729,
+    "holes": 36,
+    "summary": "Ten-page strategic crisis report sent via Meyerfeldt warning that Bremen-Verden and Pomerania are exhausted, detailing King Stanislaus's secret peace counsel via General Poniatowski (favoring a reasonable peace with Augustus and Denmark if Ottoman-Russian war breaks out, or peace with Russia through Ottoman mediation if not), reporting that plague has forced the Royal Family and Senate to evacuate Stockholm, and explaining how Hanover and the Hague Neutrality powers block any Swedish breakthrough.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2673 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Read the Müllern letter and fols. 76v-78r of the King's letter: continuous chancery German; holes are 8 unattested codes, 3 clerk's slips and 25 garbled/probable words, all marked. verify_gyllenstierna_1710.py: 2732/2744 groups, ledger 41/44 and 693/729 reproduced. No person compared the transcription with the Arcinsys images."
+    }
    }
   ],
   "key_file": "key.tsv",
   "provenance": "contributed",
-  "notes": "Consolidated entry for key K1710 in NLA Stade Rep. 5a Nr. 670: Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout, Grade A) and Nils Gyllenstierna 6 Nov 1710 (fols. 100–101 and 76–80, Viktor Kvant, pending independent maintainer reading_review)."
+  "notes": "Consolidated entry for key K1710 in NLA Stade Rep. 5a Nr. 670: Charles XII 26 Apr 1710 (fols. 83–85, Brice Dudout, Grade A) and Nils Gyllenstierna 6 Nov 1710 (fols. 100–101 and 76–80, Viktor Kvant; reading_review grade B at the PR review of #2673, 20 Dec 2026)."
  }
 }

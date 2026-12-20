@@ -1,6 +1,6 @@
 # germigny1580: Constantinople, 1580, Jacques Germigny to Henry III (BnF fr. 16143), key partial, not validated
 
-Status: **key partial, not validated; nothing read.** Class: not read (decoded, not read). The sign table is S. Tomokiyo's (Cryptiana); the plaintexts exist already (decipherments of the time in the manuscript, and 17 letters printed by Charriere). What this folder adds is text transcriptions, the values re-fitted on 16 lines, and one held-out measure that **failed** and is reported as it came out.
+Status: in progress. **Key partial, not validated; nothing read.** Class: not read (decoded, not read). The sign table is S. Tomokiyo's (Cryptiana); the plaintexts exist already (decipherments of the time in the manuscript, and 17 letters printed by Charriere). What this folder adds is text transcriptions, the values re-fitted on 16 lines, and one held-out measure that **failed** and is reported as it came out.
 
 Credit: Satoshi Tomokiyo for the published table (https://cryptiana.web.fc2.com/code/henryiii.htm); the clerks who deciphered the letters at the time (filed with them in the manuscript); Emile Charriere, *Negociations de la France dans le Levant*, tomes III-IV, Paris, 1850-1853 (public domain; printed clear text, Internet Archive ngociationsdel03charuoft); the Bibliotheque nationale de France for the manuscript. Transcriptions, key fitting and measure: Brice Dudout with Claude agents. No BnF image is in this folder.
 
@@ -16,7 +16,7 @@ Homophonic substitution with a few word signs (que, qu'il, par, la/le, les, ilz)
 
 1. Prior art (2 Nov and 19 Dec 2026): nothing in the cyphersolver clone (main at 80afc1b5af5 on 19 Dec 2026), its pull requests or its issues on fr. 16143, Germigny or this letter series; DECODE 19 Dec 2026: "Germigny" and "16143" return 0 records. Charriere (III, note to l. 63868) says the decipherment of the 26 Jan 1580 letter "no longer exists" and was restored by M. de Freville; his key is not published as far as we found. The table is Tomokiyo's. Cryptiana is the only external source searched site by site.
 2. 2 Nov 2026: 16 lines (view 32, 15 lines; view 285, 1 line) transcribed in four passes (first reading, independent second reading, consensus after blind sheets answered by Brice Dudout on glyph shapes only, third pass on minims with rules hashed before use). Values fitted by EM alignment seeded with Tomokiyo's table. Agreement of the decoded learning lines with their clear text: 0.64 (table alone 0.50), far under the 0.90 that was set as the condition for measuring. At the time no measure was run and the lines of view 64 were left intact.
-3. 19 Dec 2026: PROTOCOLE-GERMIGNY.md hashed (01:58:29 CET); key frozen (4d38038f...); one reading of the six first enciphered lines of view 64 frozen (0b3f83a4..., 01:58:42 CET); then the printed text of Charriere was opened for the first time and the single measure run. AVENANT-1.md (hashed before the measure) fixes the clear window to the first 6000 characters of the printed letter.
+3. 19 Dec 2026: PROTOCOLE-GERMIGNY.md hashed (01:58:29 CET); key frozen (4d38038f...); one reading of the six first enciphered lines of view 64 frozen (0b3f83a4..., 01:58:42 CET); then the printed text of Charriere was used for the single measure run. AVENANT-1.md (hashed before the measure) fixes the clear window to the first 6000 characters of the printed letter.
 
 ## Freeze: local only
 
@@ -28,7 +28,7 @@ Six first enciphered lines of view 64 (letter of 11 Feb 1580): 325 units, 238 de
 
 Reading of the result: this tests the transcription and the key together. The transcription of the held-out lines is a single rough pass by a model, on a scan where in-sample agreement was already 0.64; the clear window is a noisy OCR of the 1850 edition and may not start where the enciphered lines start (Charriere prints the letter from "Sire, ... m'avoit commande"). A failure here does not show that Tomokiyo's table is wrong for this letter. It shows that nothing in this folder validates a key on held-out text.
 
-Deviations: the protocol said "whole letter" as clear text; the avenant (before the measure) cut it to 6000 characters for run time. The agent had seen the clear header of view 64 on a thumbnail (the clear opening of the letter), not the decipherment of view 72 or Charriere's text, before freezing.
+Deviations: the printed Charriere text was opened before the measure to locate the start of the letter (as `AVENANT-1.md` says). The protocol said "whole letter" as clear text; the avenant (before the measure) cut it to 6000 characters for run time. The agent had seen the clear header of view 64 on a thumbnail (the clear opening of the letter), not the decipherment of view 72 or Charriere's text, before freezing.
 
 ## Replay
 
