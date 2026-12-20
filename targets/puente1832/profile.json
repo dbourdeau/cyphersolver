@@ -18,7 +18,7 @@
    "length": {
     "tokens": 148,
     "distinct": 99,
-    "unit": "letters",
+    "unit": "mixed",
     "measured": true,
     "file": "transcription.txt"
    },
@@ -191,6 +191,15 @@
    ],
    "what": "Read share recounted with research/reading_audit/v10_relabel.py on the new reading.txt (clear dateline marked and left out): 140 words read, 2 holes (c[omo], [este]) = 140 of 142, 0.986 (before: 122 of 149 on the 1 Dec file, 0.819; the profile still carried 124 of 149, 0.832). Over the 95% bar with the two holes physically blocked (faded ink, ink blot on a single scan): class read.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Strict recount after the claims review: v10_relabel.py's word regex splits each of the four V.E. into two words and counts S., abbreviations written in clear, which by the 16 Nov rule stay out of both sides. Counted by hand on reading.txt (133 enciphered words once V.E. and S. are removed) and checked against transcription.txt (148 groups, 9 joined across line ends = 139 words, less 5 clear abbreviations, less p.r qui written porque = 133): 131 of 133 read, 2 holes = 0.985 (v10: 140 of 142, 0.986). Class unchanged: read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -209,9 +218,9 @@
   "contribution": [
    "key recovered"
   ],
-  "fraction_read": 0.986,
+  "fraction_read": 0.985,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (20 Dec 2026): reading.txt without its clear dateline, 140 words read and 2 holes (c[omo], faded ink; [este], under an ink blot), measured by v10_relabel.py with clear_markup: 140 of 142 = 0.986. Before: 122 of 149 (0.819) on the 1 Dec 2026 file, 124 of 149 (0.832) recorded on 16 Nov 2026, 0.86 on 9 Nov.",
+  "fraction_read_source": "Enciphered words only (20 Dec 2026, strict count): reading.txt without its clear dateline and without the abbreviations written in clear (V.E. four times, S. once), 133 enciphered words, 131 read and 2 holes (c[omo], faded ink; [este], under an ink blot): 131 of 133 = 0.985, counted by hand on reading.txt and checked against the transcription (148 groups, less 9 line-end joins, less 5 clear abbreviations, less 'p.r qui' written as one word porque). v10_relabel.py gives 140 of 142 (0.986) because its word regex splits each V.E. into two words and counts S.; the strict count is used. Before: 122 of 149 (0.819) on the 1 Dec 2026 file, 124 of 149 (0.832) recorded on 16 Nov 2026, 0.86 on 9 Nov.",
   "gaps": [
    {
     "item": "end of line 4, c[omo]: the ink fades after c. (the sense wants como)",
@@ -239,17 +248,17 @@
     "reading": "reading.txt",
     "translation": "translation.txt",
     "state": "read",
-    "summary": "A report sent from Puente Nacional, Veracruz, at seven in the evening of 6 June 1832, to an officer styled V.E., signed Durán: the section that was to occupy Palo Gacho or La Laja was to leave at dawn, but V.E.'s notes of the 2nd show that no movement has been made or is planned by that Division, so the writer, in agreement with Sr. Rincón, will wait for V.E. to order a combination of these forces with those leaving Jalapa; at Puente Nacional and La Laja it is hard to learn the enemy's movements for the retreat V.E. directs; he asks for a day to be set to be at La Laja, soon, because supplies last five or six days. Setting in the 1832 civil war is the editor's inference.",
+    "summary": "A report sent from Puente Nacional, Veracruz, at seven in the evening of 6 June 1832, to an officer styled V.E., signed Durán: the section that was to occupy Palo Gacho or La Laja was to leave at dawn, but V.E.'s notes of the 2nd show that no movement has been made or is planned by that Division, so the writer, in agreement with Sr. Rincón, will wait for V.E. to order a combination of these forces with those leaving Jalapa; here and at La Laja it is hard to learn the enemy's movements for the retreat V.E. directs; he asks for a day to be set to be at La Laja, soon, because supplies last five or six days. Setting in the 1832 civil war is the editor's inference.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5",
      "date": "2026-12-20",
      "note": "Coherent sentences throughout with two holes (como, este) whose sense is fixed by the syntax; self-review by the model, not an independent Spanish reader. Previous review: grade B, Claude Sonnet 5.5, 9 Nov 2026."
     },
-    "read_share": 0.986,
+    "read_share": 0.985,
     "clear_markup": "⟨⟩",
-    "note": "20 Dec 2026, cipher words only: 140 of 142 cipher words read (98.6%) after the re-read of the scan; holes c[omo] (L4, faded ink) and [este] (L5, ink blot). The dateline, in clear, is marked ⟨⟩ and stays out. Before: 124 of 149 (83.2%, 16 Nov 2026; 122 of 149 on the 1 Dec file).",
-    "cipher_words": 142,
+    "note": "20 Dec 2026, enciphered words only: 131 of 133 read (98.5%) after the re-read of the scan; holes c[omo] (L4, faded ink) and [este] (L5, ink blot). The dateline, in clear, is marked ⟨⟩ and stays out; the clear abbreviations V.E. and S. stay out of both sides. Before: 122 of 149 (81.9%) on the 1 Dec file; 124 of 149 (83.2%) was the 16 Nov count. The old 149 was 124 read words plus 25 holes of the old reading; the denominator changed because the old holes were replaced by different numbers of words.",
+    "cipher_words": 133,
     "holes": 2
    }
   ],

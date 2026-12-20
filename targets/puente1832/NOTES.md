@@ -1,6 +1,6 @@
 # Puente Nacional parte, 6 June 1832 (catalogue 1466)
 
-Outcome: read, key recovered from the ciphertext alone. 140 of 142 cipher words read (98.6%, re-read of the scan 20 Dec 2026; was 124 of 149, 83.2%, 16 Nov 2026).
+Outcome: read, key recovered from the ciphertext alone. 131 of 133 enciphered words read (98.5%, strict count after the re-read of the scan 20 Dec 2026; 122 of 149, 81.9%, on the 1 Dec file; 124 of 149 was the 16 Nov count).
 Status: read (two holes, both physically blocked on the single scan: faded ink, an ink blot).
 
 CEHM-Carso, Fondo I-2 (Manuscritos de Luis Gutiérrez Cañedo), I-2.5.340.1: one page, 22 cipher lines and a dateline,
@@ -82,7 +82,8 @@ estar en la Laja y que esto sea pronto* (L18-20, *devamos* = *debamos*), *recur|
   taken to be places on the Veracruz-Jalapa road (not checked: no gazetteer was consulted). They are read from the letters.
 - **No a after impondrá** (L1): the scan shows one dash after *ndr* and nothing under the CEHM watermark, so the reading
   follows the cipher (*impondrá V.E.*), with no supplied word.
-- **Measured**: v10_relabel.py on the new reading.txt gives 140 words read and 2 holes = 140 of 142 (0.986). Before this
+- **Measured**: v10_relabel.py on the new reading.txt gives 140 words read and 2 holes = 140 of 142 (0.986); the strict count
+  over enciphered words is 131 of 133 (0.985), see the maintainer decisions. Before this
   session the file measured 122 of 149 (0.819; the profile carried 124 of 149, 0.832). Key replay: 146 of 147 cipher
   words exact, every valued sign exact, result reproduces.
 
@@ -104,7 +105,14 @@ estar en la Laja y que esto sea pronto* (L18-20, *devamos* = *debamos*), *recur|
   out of the transcription.
 - **The signature *Dur-n*** sits in the clear dateline line, which stays out of the count as before (no gain taken from
   it).
-- **Class**: 98.6% measured, the two holes blocked from outside (faded ink, a blot, a single scan): class **read**. The
+- **Strict count (claims review, coordinator's decision)**: v10's word regex splits each of the four plain *V.E.* into
+  two words and counts *S.*; these abbreviations are written in clear and, by the 16 Nov rule, clear words stay out of
+  both sides. Recounted here over enciphered words: reading.txt has 133 words once V.E. and S. are removed, and the
+  transcription agrees (148 groups, 9 joined across line ends = 139 words, less the 5 clear abbreviations, less *p.r qui*
+  written as one word *porque* = 133). 131 read, 2 holes: **131 of 133 (0.985)**. The figure used everywhere is this one.
+- **149 -> 133**: the old 149 was 124 read words plus 25 holes of the old reading; the denominator changed because the old
+  holes were replaced by different numbers of words (and, now, because the clear V.E. and S. are left out).
+- **Class**: 98.5% measured, the two holes blocked from outside (faded ink, a blot, a single scan): class **read**. The
   setting in the 1832 civil war remains the editor's inference; the sender Durán and Sr. Rincón are not identified.
 
 ## Transcription doubts
