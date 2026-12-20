@@ -1,6 +1,6 @@
 # Pelissier to Jeannin, Burgos, 13 September 1592 (BnF fr. 3982 no. 22, ff. 46r-50r): English translation
 
-Translation (Claude Opus 5.5, 23 Oct 2026) of the whole of `READING.md` (third-pass reading): clear text plain,
+Translation (Claude Opus 5.5, 23 Oct 2026) of the whole of `READING.md` (third-pass reading; pass-5 changes of 20 Dec 2026 carried over): clear text plain,
 deciphered stretches in {braces}, as there. Same holes: `[?]` not recovered, `(?)` doubtful, `[x]` letters or a word
 supplied, `…` a gap, `[315]` the code group for the Béarnais (Henri IV), `[441]`, `[310]` other code groups with the
 reading's proposed sense where it gives one, runs of letters in brackets (`[e n p e u u e n t …]`) decoded letters that
@@ -21,8 +21,8 @@ staying longer over here unless I were assisted by His said Majesty, seeing that
 satisfied the payment of the sums that were lent me at Madrid, a[nd]} that the long time since I had let him know of it
 without his having answered me made me understand that {my request was not r[eas]onable (?), and that little
 satisfaction was had from so many importunities as I have given. For this reason I had (?) come to take leave of His
-said Majesty and of him, and to withdraw into France; that I begged him to procure me this favour with speed (?),
-because each day of delay made my journey difficult, and the length of it took from me the means a[l]together (?).
+said Majesty and of him, and to withdraw into France; that I begged him to procure me this favour with speed,
+because each day of delay made my journey difficult, and the length of it took from me the means altogether.
 He answered me that [?] had his ministers over there} who gave him account of all that passes there, and that he also
 addressed to them his commands for the things he knew to be necessary, so that it depended on my choice {to go away
 or to stay. Whereupon I replied to him that, in the state in which I found myself, if I were forced to go away; but
@@ -61,9 +61,9 @@ that because of the weakness in which the Catholic party found itself it did not
 
 ## f. 46v
 
-{[?] far (?) at rest (?) to press them hard. He wanted to persuade me, by the taking of Pont-Audemer (?), [g]iving (?)
+{[?] far at rest (?) to press them hard. He wanted to persuade me, by the taking of Pont-Audemer (?), [g]iving (?)
 me to understand [?] our forces superior to those of the enemy, and that [?] was greatly wrong to delay them, since great
-levies were being made in Germany, which would be ready before the deputies had come together; and (?), when I answered
+levies were being made in Germany, which would be ready before the deputies had come together; and, when I answered
 him that I had understood (?) that they were to assemble throughout (?) last month, he told me he was well informed that
 they had been put off until the end o[f] [?] [?]} at the arrival of the King in this said place of Burgos. I went back
 to see Señor Don Juan, who, having given me a particular hour, {I set out as the foundation of my discourse that nothing
@@ -108,7 +108,7 @@ would gain from it the contentment he can desire, with much honour and reputatio
 will make known [th]at he (?) can do} what he wills, for which reason they would respect him the more. And to see {this
 advice (?) [?] crown obli[g]ed (?) [?] [?] will seem, it will [incre]ase (?) [?] at last towards the French}, for having
 shown them, by having heard it, a will conforming to his power {to the ruin and confusion of the wicked; in [?]
-knowledge of which they would seek occasions to employ their lives (?) [in] his service, and the means to restore what
+knowledge of which they would seek occasions to employ their lives [in] his service, and the means to restore what
 had been f[?] [?], draw them out of miseries, and in conclusion he would adorn himself (?) with a [?], would make his
 memory glorious (?) and immortal to the ages to come. He listened to all this [?] without interrupting me, and told me
 that} before answering me he wished to put some questions to me on this subject; having satisfied him, he would declare
@@ -171,7 +171,7 @@ soon unless there were forces there sufficient to authorise them and withdraw [t
 would} always provide for the things that would be necessary for the advancement of the cause, after having justified,
 and of which he showed {to me [?] … [?] in doubt [?] since [?] times no new command [?] to make known to His Majesty}
 what I had represented to him. I left it to his prudence, and to the affection he bears to the good of the cause, {to
-give him kn[ow]ledge of what might serve (?); that I felt myself sufficiently discharged of} my having explained myself
+give him kn[ow]ledge of what might serve; that I felt myself sufficiently discharged of} my having explained myself
 with him, who, being his principal minister, had {an interest in what touched his reputation [?] … [?] … how delicate
 their ears are when one tells them [?]} the good (?), and to whom not only are good {counsels suspect, but they take (?)
 [?] …}
@@ -212,7 +212,7 @@ far (?) to doubt that [315] (the Béarnais), who desires the [end] (?)} of the w
 battles, would seek occasions to come to them; which, succ[eeding] (?) to advantage, which could [?], would be to be
 neglected; that n[?] to represent to His Majesty} with much prudence and mature consideration that it is perilous {to
 hazard a battle with an army composed of nations which [?] are subject to, or bred in, the [w]ars of the Low Countries},
-on whose safety depends the maintenance o[f] [?] ("Jcombe"?), which would run a risk if ill befell them. To avoid this
+on whose safety depends the maintenance of them (d'Iceulx (?), clear text), which would run a risk if ill befell them. To avoid this
 doubt, {that it might please him to have composed that which would be set against} ...
 
 ## f. 48v
@@ -227,7 +227,7 @@ new forces for a long time; and this disgrace befalling him at a season when eve
 because of the miseries that have followed from it, a great change would soon be seen. {If also by misfortune the
 contrary happened, the army that would remain standing, composed of the nations subject to His said Majesty, would be
 ready to gather up the remnants of that defeat, with which one would remain powerful enough to [ar]rest the course of
-victory for the said enemy, [t]hat [?] (?) the said two armies. If he wishes (?) to continue the aid that the [?] gives
+victory for the said enemy, [t]hat [?] (?) the said two armies. She ("ele") wishes to continue the aid that the [?] gives
 in [?] and extend it to still (?) other provinces, [it] is so much the more to inconvenience [315]; but if he would not
 bear so much expense at once, (?) he [is to] consider that for} the general good of affairs. Meanwhile it is that {his
 aid ceases, which, looking at what} has passed, brings little advancement for the [blot] (?) of them, and rather causes
@@ -293,7 +293,7 @@ rest of {[?] his [?] that [?] peace (?) and mature(ly?) [?] in this way (?) he (
 
 that he should take more over the other, as the enemies {avail themselves (?) of the [?]} (decoded letters "des c a m e s
 e"; gloss "ragnia"), wanting all things to remain in such balance that all coming to [underlined: s c v X] {to [w]eaken
-equally, and to dispose of the two at his will (?), or at least so to dissipate this} crown, {that, coming to be}
+equally, and to dispose of the two at his will, or at least so to dissipate this} crown, {that, coming to be}
 divided among several, taking by the same means his share in the places most convenient to him, {it should lose all
 occasion [of] jealousy of} his greatness, which alone has [the means] to thwart {his enterprises, and could do the same to
 his successors if it remained whole}. They confirm this opinion by this example of what has happened, {saying that His
@@ -335,8 +335,7 @@ as the [?] … honour (?) [?]} (continues on f. 50r)
 
 ## f. 50r
 
-{[?]tions (?) wholly contrary; and if you consider how little by little they are undermining the authority of that one
-(?), having first taken away the disposal of the finances, the command of the arms, and that by practices and other ways
+{[?]tions (?) wholly contrary; and if you consider how little by little they are undermining the authority of [z6z] (?), him, having first taken away the disposal of the finances, the command of the arms, and that by practices and other ways
 they diminish his credit, so much that he [e n p e u u e n t u u u s i o n e r e s], that their intention is to bring him
 down as far as they can. God grant that I am mistaken; and I do not know whether, if they [?] came to their ends, there
 would be more safety among them than among his own, is (?) towards [p]those who harm [him] (?) in this way (?), it being
@@ -358,7 +357,7 @@ resolution on the item of fifty thousand écus, of which the Señores Don Juan a
 hope. I sent you word by my previous letter that I had come here {[to] take leave of the King so as to return, as I
 thought to do, having [e r i n s p r e e a s] of my request} the long time they had delayed without answering me; but since
 they have given me {the means to stay longer, I shall wait a [n c t o r] (?) the whole month; for which, if [?] the will of
-that one (?) and yours, and if within that time I am not provided with means, I shall take my last (?) resolution,
+[z6z] and yours, and if within that time I am not provided with means, I shall take up again (?) my first resolution,
 [there] being so much more o[f] (?) to return [a m e n d i e r u e] (?) the language that has been held to me, and my
 complaints having been vain (?) without mine having been heard, and if r[?] … without [?] to your [?] sufficient
 testimony that [u o r m i t h u e s] useless}. I kiss your hands very humbly and pray God to keep you in health, with a

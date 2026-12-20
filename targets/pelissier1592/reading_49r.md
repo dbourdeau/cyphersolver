@@ -91,3 +91,9 @@ code for Parma), C22 (place name `q A s 7 Z8 L t` and `z 6 z` before "apres"), C
 `z s g`), C27 (worked by the other pass-4 agent), C29 (`4 s 7` after "secourir"), C31 (middle), C35-C36 (`x 44 x`), C38 (the ɤ
 sign in "campaigne"), C49-C50 (`q h Z8 H X g ? II q 44` "at que ... la(?)", and `q X D 4 t T 4 n g` before "ceste").
 The [?] after "n'auoit esté" (C28/29) has no signs (C28 ends `\ e3 k z4`, C29 starts "e l'on"); it marks a missing word only.
+
+## Pass 5 (20 Dec 2026)
+
+No change to the reading. Token fixes only (t49r.txt `# p5:`):
+- C4 "Beauce(?)": the sign after A is a compact 56 (c in the atlas), not 6^, but the first sign is the barred φ (i): the word decodes "ieauce" and stays doubtful. crops/p5_49r_C4z.jpg.
+- C8: in "forces" the first sign is an open 9 (q9 = f); "restantes(?)": the sign after tt is a 3, then lam, then a clear ring-on-stem (q = a), so the signs give "rastantes" and the (?) stays. crops/p5_49r_C8.jpg.

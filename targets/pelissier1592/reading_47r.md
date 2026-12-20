@@ -17,7 +17,7 @@ avec beaucoup d'honneur et reputation envers toutes nations, aus[si] que [?] ell
 qu'elle voult, qui pour cest occasion la respecteroient davantaige. Et pour veoir {ceste avisa[?] [?] couronne obli[g]a(?)
 [?] [?] semblera, elle [s'a]cr[oistr]a(?) [?] enfin a l'endroit des François} pour leur avoir tesmoigné par avoir oy la
 volunté conforme a son pouvoir {a la ruine et confusion des meschans, en Roy(?) cognoissance de quoy ilz rechercheroient les
-occasions d'employer leurs vies(?) [a] son service, et les moyens de restituer ce que l'auroit f[?] [?], les tirer de miseres, et
+occasions d'employer leurs vies [a] son service, et les moyens de restituer ce que l'auroit f[?] [?], les tirer de miseres, et
 pour conclusion s'orneroit(?) d'un [?], rendroit sa memoire glorie[u]se(?) et immortelle aux siecles a advenir. Il escouta tout cela [?]
 sans m'interrompre, et me dict que} avant que me respondre il me vouloit faire quelques interrogats sur ce subiect; luy ayant
 satisfaict, il me declareroit son intention sur ce que je luy avois discouru, {d'assavoir si je le faisois par commandement,
@@ -122,3 +122,8 @@ D = r) and "la cro`pi 6^ ph tt`".
 - **C28** `v H II x 60 q s 4 33 lam s 80 pi 8 tt 4y S 4 q 8 4y S 4 q 8` (repeated `S 4 q 8`).
 - **C29** first half, and the dittography "satis atis"; **C30** `n t 80 n r g D z 4 ph 4 33` ("des [?]").
 - **C31** `36 X # 36 t 33 q #x Lo n dz`; **C33** `z 4 # ... 8 z4 S E D n t`; **C35 start**; **C36** `I 6^ A D` and "la cro[?]".
+
+## Pass 5 (20 Dec 2026)
+
+- C15: vies(?) -> vies. Roman d (u/v), φ (i), small x-height cross (e), hooked π (s): d ph t tt = v i e s (crops/p5_47r_C15e.jpg).
+- Checked, unchanged: C1 François(?) (the first sign is the barred + = h, then q ξ x 8, a blot, 8: no f-sign: crops/p5_47r_C1.jpg); C1 [f]aire(?) (after n δ come a plain 4 and a 9-shaped q9 = f, then 33 δ t: the 4 is unexplained: crops/p5_47r_C1e.jpg).

@@ -5,10 +5,10 @@ Pelissier to Jeannin, Burgos, 13 September 1592, page 2. Deciphered stretches ar
 Row numbers (C1, C2 ...) are given in the margin as ‖Cn. Pass 3 re-read every row against the scan with the split glyph
 tokens of GLYPHS.md; the changes are commented `# p3:` in t46v.txt.
 
-‖C1 {[?] loin(?) a repos(?) de les fort presser. Il me voulut persuader par la prinse de Po‖C2nteaudomer(?)
+‖C1 {[?] loin a repos(?) de les fort presser. Il me voulut persuader par la prinse de Po‖C2nteaudomer(?)
 me le [d]onnant(?) [?] nos forces superieures a celes de l'enemi, et que [?] ‖C3 auoit grand tort de les retarder,
 come l'on faisoit de grandes leuees en Alemai‖C4gne, lors que lesquelles seroient prestes auant que les deputes
-fussent ioinctz; et(?) ‖C5 luy ayant respondu que i'auois admis qu'ilz se debuoient assembler par tout(?) le ‖C6 mois
+fussent ioinctz; et ‖C5 luy ayant respondu que i'auois admis qu'ilz se debuoient assembler par tout(?) le ‖C6 mois
 passe, il me dict estre bien aduerty qu'on les auoit differe iusques a ‖C7 la fin d[?] [?]} a l'arriuee du Roy
 en ce dict lieu de Burgos. Je retornay treuuer le seigneur Don Joan, lequel m'ayant donne vne heure particulliere,
 ‖C8 {i'exposay pour fon[d]ement de mon discours ‖C9 qu'il n'est rien plus requis en vn estat que la conseruation
@@ -93,3 +93,9 @@ C11 (`J` in vigueur), C14 tail (`z 5 8 II e3 A S p`), C21 (`4 5 6` after "ceux d
 by sense but T and 8 do not fit), C22 (`k o q 33 4 4y` after "qu'on"; `Z8 A q T Z`; blot before "…tueusement", whose ⊥
 does not give u), C23 tail (`26 I`), C26, C29 tail, C34 (`80 o s h s6`), C37 (`6^ k e3 6^ k e3 6^ S 12 D 4 tt w`),
 C38 (`z 5 8`; `z 6 I`), C43 (`oo 4 56 v t` written twice, `I g 3`), C44 head, C45 middle, C46, C47, C48 tail.
+
+## Pass 5 (20 Dec 2026)
+
+- C1: loin(?) -> loin. After the opening 3: serifed I (l), round delta with a straight ascender (o), 33 (i), plain 4 (n) (crops/p5_46v_C1.jpg).
+- C4: et(?) -> et. The sign after Z at the row end is the joined ∞ (et-form), not the separate oo (m) (crops/p5_46v_C4e.jpg).
+- Checked, unchanged: C1 "a repos(?)" (ʃ τ ξ t E z 4 k: the τ is not covered); C1/C2 "Po-nteaudomer(?)" (the row-end sign read as Lo is a ⌶ with bars at top and foot, between II = l and Ib = o: crops/p5_46v_C1e.jpg; C2 s ħ S x d v o oo t r is clear); C5 "tout(?)" (z4, dagger-on-delta, A, ħ, small box, S: no o sign but the #o); C29 "ranger(?)" (after 30 T 4 τ g comes a closed delta with a straight ascender, o, not the r-loop Q: crops/p5_46v_C29b.jpg).

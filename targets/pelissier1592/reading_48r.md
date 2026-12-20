@@ -40,7 +40,7 @@ excessiue; qu'il n'est a si (?) loin[g] (?) doubter que [315] (le Bearnois) qui 
 peult terminer que {par batailles rechercheroit les occasions d'y venir, lesquelles succe[dant] (?) a l'aduantage, qui se
 pourroit [?] seroient a negliger, que n[?] remonstrer a Sa Maieste} auec beaucoup de prudence et meure consideration quil
 est perilleux {de hazarder un combat auec une armee composee de nations qui [?] sont subiectes ou nourries es [g]uerres des
-Pais bas}, du salut desquelles depend la manutention d[e] [?] ("Jcombe"?), qui courroient fortune sil en mesadvenoit. Pour
+Pais bas}, du salut desquelles depend la manutention d'Iceulx (?), qui courroient fortune sil en mesadvenoit. Pour
 euiter ce doubte {qu'il luy pleust faire composer celle qui seroit opposee a} ...
 
 ## Summary
@@ -106,3 +106,8 @@ guerre"; C34 "si elle a[u]oit (?)"; C35 "seroit ueritablement"; C36 "au compte";
 - C43 `4 T o S t 33 4y` before "remonstrer" (S = rr).
 - C45 `I X 4 4` between "qui" and "sont".
 - Clear text "manutention d[e] Jcoube" (crops/p4_48r_jcombe.jpg): the word is plainly written but not understood.
+
+## Pass 5 (20 Dec 2026)
+
+- C46 clear text: `d[e] [?] ("Jcombe"?)` -> `d'Iceulx (?)`: the word is the same written form as f. 48v's clear "d'Iceulx" (the "lx" made like "be"); doubt kept on the letter forms. crops/p5_48r_iceulx.jpg, p5_48v_iceulx.jpg.
+- Checked, no change: C5 "s[e]roient" (`80 dz 30 Lo pi t`: the sign is the crossed ꝫ = s, no e sign; "croient" would need c); C7 "fauoriser (?)" (`4 q A Lo r 6^ dz t 8`: plain 4 and plain 8, the signs give n-a-u-l/o-r-i-s-e-n); C9 "en prendrent / bienueuillance" (signs `Tp e3 s n r S 8 h` = p e n d r e n t; `# pi 8 g 8 X e3 36 m q s6 S` = i n e n u e u l a c e, no b); C20 "cog[n]eu" (no sign between the τ and ∂); C29 "l[e]ur (?)" (`I r 36 60` = l, xi-r, u, y: neither "leur" nor "luy" without a slip); C37 "forces (?)" (the sign before z 4 is a plain 4, not 9). crops/p5_48r_C5.jpg, C7c, C9a/b, band3, C29, C37.
