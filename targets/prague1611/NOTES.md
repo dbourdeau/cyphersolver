@@ -9,7 +9,7 @@ stops" below).
 Haus-, Hof- und Staatsarchiv, Wien, Hausarchiv, Familienakten 2-3 (archive information system ID 3483953), fol. 1r,
 3r, 5r; the archive dates the file "1608 (ca.)". Lead 884 (Austria sweep, vetting of 29 Oct 2026: letter 1 seen,
 "partly_read"). Work of 28 Nov to 18 Dec 2026 by AI agents of ours (Claude Opus 5.5); details under "Who did what".
-No person has checked it. Cold-checked on 10 Dec 2026 by an AI agent of ours that did none of that work; the 18 Dec
+No specialist reading of the disputed words is claimed. Cold-checked on 10 Dec 2026 by an AI agent of ours that did none of that work; the 18 Dec
 2026 work (blind reading, reader exam, this follow-up) was cold-checked on 18 Dec 2026 by another AI agent of ours
 (Claude Opus 5.5) that built none of it.
 
@@ -67,13 +67,12 @@ No person has checked it. Cold-checked on 10 Dec 2026 by an AI agent of ours tha
 2. **Letter 2:** the Emperor is to leave Prague for an imperial city; if he leaves offended he may carry the Roman
    crown out of the House of Austria; the cause is that he was refused residence in Prague; the danger can be
    forestalled if the King or the House treats him gently.
-3. **Letter 3:** the Emperor's ministers do not advise reconciliation with the King, "malitia vel imprudentia in causa
-   est"; the intrigues will not end because some do well out of them; a person (code 15, probably Ernst von Mollart)
-   has obtained a fief in Savoy worth 70,000 gold scudi; the Landgrave of Leuchtenberg is to lay claim to Finale (the
-   marquisate; earlier rendered "is finally to lay claim"); Leuchtenberg conducts everything
-   alone, "wie man sagt", much without the Emperor's knowledge, and wants the Emperor to go into the Empire; the
-   writer can hardly go on serving at court without falling into disgrace with the Emperor or with the whole House;
-   the union of the other lands has been put off to the next diet.
+3. **Letter 3.** The Emperor receives little advice on what may be reconciliation with the King.
+   The writer fears intrigues. The proposed phrase *will have no end* depends on a doubtful negative.
+   A person identified by code 15, possibly Ernst von Mollart, has obtained a fief in Savoy worth 70,000
+   gold scudi. Leuchtenberg is to lay claim to the marquisate of Finale. He reportedly conducts affairs
+   alone, often without the Emperor's knowledge. The writer describes the difficulty of serving at court
+   and mentions the next diet. The proposed postponement of the union depends on a doubtful verb.
 Readings: `reading/letter1_de.md`, `letter2_de.md`, `letter3_de.md`; English: `reading/letters_en.md`.
 
 ## Code 15 and Finale in print (11 Dec 2026)
@@ -282,6 +281,24 @@ mark (`replay.tsv`, `replay.json`).
   decipherment, German text, scores and review history are unchanged.
 
 ## Transcription doubts
+
+**How to check word 20 of letter 3 (f. 5r).** The enciphered line and the contemporary clerk's
+German are two separate pieces of evidence. On cipher line 03 find `bklpkm el?(s)fm k?(#)mps`.
+Taking the first choice at each doubtful sign gives `bklpkm elfm kmps`. The table derived from
+letter 1 gives `werden krin endt`. The middle token is the mechanical output, not a proposed
+German word.
+
+| Cipher sign | e | l | f | m |
+|---|---|---|---|---|
+| Value in [the key](key/key.tsv) | k | r | i | n |
+
+The second sign is a lowercase L in the working transcription. The recorded alternative
+`s` would yield `ktin`. A further blind reader saw `c`, yielding `kxin`. It would take `k`
+at this position (`ekfm`) to obtain *kein*, giving “I fear the intrigues will have [no?] end.”
+That is a prediction from the proposed sense, not a decision about the sign. The earlier
+readers who knew the decode proposed *kein* at the start of line 04 of the clerk's German.
+Four independent readings without the decode instead gave *bey*. A further look by Andrew
+Beling at the handwriting sample did not resolve it. Keep word 20 open.
 - word after the struck "der" (letter 3, decipherment line 4; cipher line 4 "txl") - read: Herrn?, left open; checked: image, decode, transcription; a Kurrent H-like capital and "rn", read Herrn by the checking agent and both 28 Nov reviewers, not by the 9 Dec blind helper ("Grün?") nor the 18 Dec blind reader ("zum?", low, a Z-like capital); the key gives "scr", no German word. The 18 Dec blind reader read the cipher signs t-k-l (high), against t-x-l in the three earlier transcriptions; t-k-l gives "ser" (sehr), which fits "etliche ser wol darbey befinden"; one reading against three, so not counted.
 - name for code 15 (letter 3, decipherment line 5; cipher line 4 "15") - read: Malart?, left open; checked: image, decode, transcription; read Malart (checking agent), Malort (28 Nov review), Malors (9 Dec blind helper); the cipher has the number 15, which the 28 Nov transcription took as "1?(r)s?(5)"; two printed reports of June-July 1611 (Chroust vol. 9, nos. 251 and 268) make Ernst von Mollart (Molart) the probable person, which fits Malart/Malort; the image was not re-read for this.
 - verb after code 15 (letter 3, decipherment line 5; cipher "zass") - read: hott (the key), decipherer hatt or soll; checked: image, decode, transcription; the long first stroke fits long s or h; the key gives "hott", a dialect form of "hat", which the reading keeps.
