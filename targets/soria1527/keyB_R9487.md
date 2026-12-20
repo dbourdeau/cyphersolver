@@ -1,13 +1,17 @@
 # Key B as used in R9487 (Soria to Charles V, Mirandola, 13 Dec 1527): values added from this letter
 
 The key is Soria's key B (`../soria1523/keyB.md`), rebuilt in soria1523 from the court's decipherment of DECODE R9844
-(Soria to Gattinara, 30 Dec 1523) and extended from the key-B letters of 1523 (R9491, the post data of R9492-R9493,
-R9494-R9498). R9488-R9490 and the bodies of R9492-R9493 are key A and do not bear on it. This file lists only what R9487 adds or changes, with the evidence. Code order (keyB.md): z A-De,
+(Soria to Gattinara, 30 Dec 1523) and extended from the key-B letters of 1523: R9491, the post data of R9492, R9494
+(checked against R9495), R9497 and R9498 (`../soria1523/NOTES.md`, The records; `keyB.md`,
+consolidated table). R9488-R9490 and the bodies of R9492-R9493 are key A and do not bear on it. The same key is printed as Soria's
+"Cipher 2" with the Emperor in Galende Díaz, *Hispania* 52/181 (1992), pp. 499-504 (per S. Tomokiyo, Cryptiana
+`spanish2.htm`, who ties it to R9491 and R9494-R9498; not seen here), and probably in Kolosova's doctoral thesis (2017,
+TESEO 34168) as Ko.6; the rebuild in soria1523 was made without either. This file lists only what R9487 adds or changes, with the evidence. Code order (keyB.md): z A-De,
 y Di-Es, x F-L, t M-Pa, s Pa-R, p Se-Y.
 
 ## Code groups valued from the Claro (f. 34r), the decipherment of the time
 
-Seventeen groups. Five of them (ynf, pug, sof, xim, pc) were used in the reading from 23 Oct 2026 but first listed
+Sixteen groups (zif, listed here until 20 Dec 2026, is now open: see below). Five of them (ynf, pug, sof, xim, pc) were used in the reading from 23 Oct 2026 but first listed
 here on 20 Dec 2026, after the claims review; two of the five (ynf, xim) agree with key B's own esta and la.
 
 | group | value | where | evidence |
@@ -20,7 +24,6 @@ here on 20 Dec 2026, after the claims review; two of the five (ynf, xim) agree w
 | pil | vi- | C line 5 | Claro *vientos* against `pil yed L r ∂` (14 Nov 2026) |
 | yal | exercito | B lines 4, 8; C line 4 | Claro *el exer[ci]to seran con V. Ma[gesta]d* against `yoc yal pu c m+ y zof par` (seen on the image 20 Dec 2026). Key B of 1523 has yal = ella |
 | zab | algun- | B line 5 | Claro *y con alg[…]* (23 Oct 2026) |
-| zif | -cierto | B line 3 | Claro *desconcierto* region (23 Oct 2026) |
 | xoc | gente | B line 4, C line 4 | Claro *esta la gente*, *gentes* (23 Oct 2026) |
 | zed | bien | B line 6 (*con-bien-e*), C line 3, foot of f. 31v | Claro *como conviene a su servi[cio]* and *pero que si bien* against `zuf zof zed 7` and `c r sub pob zed` (14 Nov and 20 Dec 2026) |
 | tob | marques | B line 7 | Claro *el marq[ue]s del Guasto* (23 Oct 2026) |
@@ -62,6 +65,9 @@ o gio ƀ / ƀ gio o (and ꝺƀ gio, ƀƀ o ƀ gio) open and close the cipher blo
 
 ## Groups still without a value
 
-soc (rey in 1523; does not fit), zu, xad, pib, pur, yod, tal, sab, +ud (or tud), and tic in the C-start fragment: 10 of the
-48 groups in the transcription (11 of 103 group tokens). Values that fit the sense and the code
+soc (rey in 1523; does not fit), zu, xad, pib, pur, yod, tal, sab, +ud (or tud), zif, and tic in the C-start fragment:
+11 of the 48 groups in the transcription (12 of 103 group tokens). zif (B line 3, `zog ∂ zof zif r` = des-con-[zif]-o)
+was listed from 23 Oct to 20 Dec 2026 as -cierto from the "Claro *desconcierto* region", but the Claro at that place
+reads *qualquier desor[den …]*, not *desconcierto*: the value is by sense only, so zif is open and *desconcierto* is
+counted as a hole (decision of 20 Dec 2026). Values that fit the sense and the code
 order are listed in `R9487_reading.md` and are not adopted.

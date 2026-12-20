@@ -1811,7 +1811,7 @@ PAGES = [
          rights='Manuscript images: Biblioth&egrave;que nationale de France'),
     dict(slug='soria1527', label='Soria 1527', year='1527', y=1527.95, place='Mirandola &rarr; Charles V', st='partial', stt='read in part',
          title='Lope de Soria to Charles V, Mirandola, 13 December 1527',
-         blurb='A letter in the Salazar y Castro collection that DECODE dates 1517 (R9487) is Lope de Soria&rsquo;s of 13 December 1527, with the court&rsquo;s decipherment bound after it. That decipherment is torn; the intact cipher was deciphered with the key of Soria&rsquo;s 1523 letters and the code values the decipherment still gives. 250 of 285 cipher words are read: the hostages fled from Rome to Narni, the Prince of Orange and the Marquis del Guasto with the army, and the dukes&rsquo; talk of a marriage with France.',
+         blurb='A letter in the Salazar y Castro collection that DECODE dates 1517 (R9487) is Lope de Soria&rsquo;s of 13 December 1527, with the court&rsquo;s decipherment bound after it. That decipherment is torn; the intact cipher was deciphered with the key of Soria&rsquo;s 1523 letters and the code values the decipherment still gives. 249 of 285 cipher words are read: the hostages fled from Rome to Narni, the Prince of Orange and the Marquis del Guasto with the army, and the dukes&rsquo; talk of a marriage with France.',
          quote='&ldquo;son gentes que saben navegar con todos vientos&rdquo;',
          rights='Manuscript: Real Academia de la Historia, via DECODE'),
     dict(slug='ranzo1528', label='Ranzo 1528', year='1528', y=1528.27, place='Madrid &rarr; &ldquo;Garbino&rdquo;', st='partial', stt='read in part',
