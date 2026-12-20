@@ -266,6 +266,20 @@ forms.
   instructions to Pérou.
 
 ## Transcription doubts
+
+**20 December, current reading.** Andrew Beling with AI agents (GPT-6). Two readers independently
+transcribed the two disputed lines from enlargements before comparison. On f. 143r.9, group 8
+is **341**, matching the 4 in group 3. The proposed value of 442 is still uncertain, so the name
+remains open. On f. 147r.14, group 5 is **237**, with the 3 of 143 on that line. This supplies
+*as* in *apportassies*. At f. 146r.12, 361 gives the second *le*. The first is supplied.
+See the [two lines and the comparison with 1762](beling_2026-12-20/README.md) and
+[the 76 proposals](beling_2026-12-20/blind.tsv). A separate AI reader checked the 3,078
+lookups and the revised count. The 1762 clerk's text supports 170. The readings of 183
+and 442 are inferences and their words still count as holes.
+
+**Earlier transcriptions through 12 December.** The 341 and 237 decisions above replace the
+earlier choices of 361 and 2x7 at those two positions only.
+
 - 26 June f. 143r.9 group 8: 361 (both blind readers, settled) or 341 (checker); decides "Caleté…n" or "Casté…n".
 - 1774 f. 100r.1 group 1 (xx8, probably 638 = je) and f. 100r.13 group 3 (10x): unreadable digits.
 - f. 103r line 2 last word (le / lt) and line 3 under the stamp; line 14 "cec[..]t" under a smudge.
