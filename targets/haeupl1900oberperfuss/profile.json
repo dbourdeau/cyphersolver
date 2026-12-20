@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "target": "haeupl1900oberperfuss",
+  "title": "Cipher postcard to Maria Häupl, Gruss aus Oberperfuss (c. 1900-1905, catalogue 7260)",
+  "documents": [
+    {
+      "id": "klieber1",
+      "read": "read",
+      "shelfmark": "Kurt Klieber collection, Maria Häupl postcard, Gruss aus Oberperfuss, printed publisher number 34742",
+      "date": "c. 1900-1905",
+      "year": 1902,
+      "country": "Austria",
+      "route": "Unidentified sender -> Maria Häupl (Innsbruck)",
+      "places": {
+        "from": "Oberperfuss",
+        "to": "Innsbruck"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear text on the card. Raimund Mair's 29 Mar 2026 comment on innsbruck-erinnert.at (comment-72822) proposed a reading of an 'Obere Karte' without naming the card or transcribing the marks; here the scan is transcribed and verified sign-by-sign."
+      },
+      "length": {
+        "tokens": 122,
+        "distinct": 23,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://innsbruck-erinnert.at/wp-content/uploads/2025/10/Klieber_1.webp",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Transcribed from the 1640x2500 facsimile across the central block (L01-L06), lower-right corner (L07), right vertical margin (L08), and inverted top margin (L09)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Ternary digit-and-dot substitution on digits 1..8 with 1, 2, or 3 dots in alphabetical order (4. = ch; 7.. = v, 7... = u), with diaeresis dots placed above 5... and 7... for ö and ü, and word spacing preserved.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": true,
+      "note": "1 to 3 dots follow each digit 1..8; umlaut diaeresis dots above 5... and 7... denote ö and ü."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Downloaded the 1640x2500 facsimile Klieber_1.webp from innsbruck-erinnert.at and cropped the central block, rotated right margin, and inverted top margin.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Transcribed all 122 digit-and-dot tokens independently and recovered the exact 23-sign alphabetical ternary table (including 4.=ch and diaeresis ö/ü).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "first_break": false,
+    "key_evidence": "Cross-verified on sibling postcard Gruss aus Kematen (catalogue 7261, haeupl1900kematen) and confirmed against Raimund Mair's 29 Mar 2026 comment.",
+    "fraction_read": 0.9615,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict physical line-word count (25 exact of 26 line-words = 0.9615; 1 border-clipped final letter on L06 Schat[z])",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Independent sign-by-sign transcription, ternary key recovery, and verification of Raimund Mair's proposed reading against the Oberperfuss scan, with AI assistance (Gemini)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "L06 Schat[z] final letter clipped at printed floral border",
+        "blocker": "illegible",
+        "detail": "The four tokens 6... 4. 1. 7. (schat) run into the printed floral border at the bottom right of the central panel."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "klieber1",
+        "label": "9-line German cipher message on Gruss aus Oberperfuss postcard to Maria Häupl",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 26,
+        "holes": 1,
+        "read_share": 0.9615,
+        "floor_used": false,
+        "summary": "Affectionate Tyrolean postcard thanking Maria ('Liebstes Weibi') for her lovely cards, sending warm kisses, and arranging to meet on Saturday when she is home ('Bussi mein Herz!')."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
