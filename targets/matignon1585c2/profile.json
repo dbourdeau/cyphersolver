@@ -1,0 +1,219 @@
+{
+ "schema_version": 1,
+ "target": "matignon1585c2",
+ "title": "Matignon's Cipher-2: despatch to Henri III, April 1585 (BnF fr. 15569 ff. 128r-131r)",
+ "documents": [
+  {
+   "id": "f128r-131r",
+   "shelfmark": "BnF Français 15569 ff. 128r-131r (Gallica btv1b9063781r, views 135-138); contemporary decipherment ff. 133r-v (views 140-141)",
+   "date": "April 1585",
+   "year": 1585,
+   "country": "France",
+   "route": "Jacques de Matignon, Guyenne -> Henri III",
+   "places": {
+    "from": "Bordeaux",
+    "to": "Paris"
+   },
+   "language": "French",
+   "pages": 7,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary decipherment on BnF fr. 15569 ff. 133r-v, same incipit, endorsed 'du dechiffrement, avril 1585'. Four lines of clear open f. 128r; ff. 130v and 131r mix clear and cipher."
+   },
+   "length": {
+    "tokens": 2786,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_working.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent Claude Sonnet sub-agents (readers A and B) from anonymised three-line crops of the Gallica images; reader A kept, reader B's variant in <A|B>.",
+    "image_quality": "fair",
+    "notes": "Agreement 0.917 on 2,716 signs (0.937 after harmonising the names of unlisted signs); 170 disagreements kept in reader_disagreements.tsv. Two readers of the same model; no human second reader. Not checked at high magnification."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution, mostly two signs per frequent letter (figures, the roman ix, letter-like signs), with word signs (Tomokiyo: Roy de Navarre, par, pour, que, votre).",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 115,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "Matignon's Cipher-1 (fr. 15568, targets/matignon1584c1) and Cipher-3 (targets/matignon1586) are other ciphers of the same correspondent; not used here.",
+  "notes": "55 labels observed in the transcription (26 sure, 13 probable, 16 uncertain); 'distinct_symbols' counts the labels of the working transcription, a transcription count, not the cipher's inventory."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary decipherment on BnF fr. 15569 ff. 133r-v (cipher portions only, endorsed 'du dechiffrement, avril 1585'). The table 'Matignon's Cipher-2', reconstructed from f. 131, is published by Satoshi Tomokiyo (cryptiana, 'French ciphers during the Reigns of Charles IX and Henry III', henryiii.htm). Tomokiyo's table was opened only after our table was frozen (local freeze, 18 Dec 2026).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Selected the target and wrote the protocol; no hand correction of the transcriptions or of the alignment.",
+  "tools": [
+   "hill climbing and Viterbi-EM alignment (local scripts, not in the repository)",
+   "replay_129v.py (in the folder)"
+  ],
+  "models": [
+   "Claude Sonnet (sub-agents: readers A, B and C)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "literature search",
+   "what": "Prior art searched by script (catalogue.json, research/leads.json, targets/*/NOTES.md, gh pr and issue lists for 15569 and Matignon): no entry, target or pull request on fr. 15569. The page of Tomokiyo identifies the letter, the decipherment on f. 133 and the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "access",
+   "what": "Gallica full-size views 134-142 of btv1b9063781r fetched through openapi.bnf.fr (nine files, nine seconds apart). Images kept locally and not included here.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "what": "Protocol written and hashed before any transcription (SHA-256 6f91b12e...): f. 129v held out; one measurement; criterion character agreement >= 0.85 and >= best of 200 shuffled tables + 0.30; Tomokiyo's table to be opened only after the freeze.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "transcription",
+   "what": "Seven pages (128 lines) transcribed sign by sign by two independent readers from 50 anonymised crops; 0.917 agreement, 170 disagreements kept. Clear of f. 133 read by a third reader who never saw the cipher (58 lines, 45 unreadable and 59 doubtful words). Frozen locally by SHA-256 before the alignment.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Starting key by hill climbing on f. 128r against the clear of f. 133 (score 401 against 77-90 for failed starts and a shuffled cipher), then Viterbi alignment re-estimated on ff. 128r-129r and 130r-131r: 2,094 signs aligned to a letter, 84% on the majority value of their sign. Table of 55 labels frozen (SHA-256) before f. 129v was decoded.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "prediction",
+   "what": "One measurement on the held-out f. 129v: character agreement with the clear of f. 133 0.675 (reader B 0.685); 200 shuffled tables max 0.266, mean 0.205; 59 of 126 reference words (47%) found exactly. The pre-registered bar (0.85) is not met; the margin over the shuffled tables holds.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "what": "Tomokiyo's table opened after the freeze and compared value by value: 34 sign/value pairs confirmed; word signs for pour and votre confirmed by where those words fall in the clear (que plausible); divergences mostly in our transcription (6/b, q/p); X (l in Tomokiyo, s in our table, 7 of 7) left to be checked on the image; about four extra homophones probable.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The letter was deciphered at the time (BnF fr. 15569 ff. 133r-v); the table was rebuilt by aligning the cipher with that clear and checked against Tomokiyo's published table. Decoded, not read: no reading of our own.",
+  "key_evidence": "Held-out page f. 129v decoded with a table frozen before it was seen: 0.675 character agreement with the contemporary clear against 0.266 at best for 200 shuffled tables; Tomokiyo's independently reconstructed table agrees on 34 sign/value pairs. The pre-registered bar (0.85) was not met.",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "provenance": "project",
+  "first_break": false,
+  "fraction_read": 0.468,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "holdout_129v.json: 59 of 126 words of the clear of f. 133 found exactly in the decode of the held-out page f. 129v (word_rate_A). One page measured once; the other six pages were used to build the table and are not counted.",
+  "gaps": [
+   {
+    "item": "Word signs (que, pour, votre, Roy de Navarre, par) not modelled by the letter-by-letter table",
+    "blocker": "workable",
+    "detail": "Tomokiyo's word signs are confirmed for pour and votre by position, but the key here has no word-sign entries; the decode gives letters where the clear has the word."
+   },
+   {
+    "item": "Reference clear of f. 133 is an AI reading of a heavily abbreviated secretary hand (45 unreadable, 59 doubtful words)",
+    "blocker": "illegible",
+    "detail": "A human reading of f. 133, or a reading at high magnification, would give a cleaner reference; the measured agreement understates the table if the reference is wrong."
+   },
+   {
+    "item": "Transcription: 170 reader disagreements (6/b, q/p, S/ss, f/J) and the X/l divergence with Tomokiyo",
+    "blocker": "workable",
+    "detail": "Two readers of the same model, not arbitrated on the images; the held-out page cannot be re-transcribed after the measurement."
+   },
+   {
+    "item": "16 uncertain labels (1-2 occurrences each) and four extra homophones proposed only on 3-8 alignments",
+    "blocker": "too-short",
+    "detail": "Too few occurrences in seven pages to fix a value."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherment of the cipher portions on BnF fr. 15569 ff. 133r-v ('du dechiffrement, avril 1585'), used as the clear for the alignment and the holdout.",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b9063781r"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Identified the letter, the decipherment on f. 133 and the cipher; published the table 'Matignon's Cipher-2', reconstructed from f. 131 (cryptiana, henryiii.htm). Opened after our table was frozen; compared value by value, not used to build ours.",
+    "source": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Two-reader transcription of ff. 128r-131r, alignment with the clear of f. 133, observed table and one holdout measurement, with Claude Sonnet sub-agents.",
+    "date": "2026-12-18"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "f128r-131r",
+    "label": "ff. 128r-131r (seven pages)",
+    "transcription": "transcription_working.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_f133_readerC_v2.txt",
+    "state": "decoded, not read",
+    "language": "fr",
+    "note": "decryption.txt is the unedited output of key_6pages.json on reader A's labels. Pages 128r-129r and 130r-131r were used to build the key, so their agreement with the clear is not a test; f. 129v is the single measured page. clear_f133_readerC_v2.txt is a model's reading of the contemporary decipherment (transcription of the clear, not a reading of ours).",
+    "summary": "Matignon reports to Henri III on the tresoriers de France, the river and the Catholic merchants of Bourg and Blaye, and the Chateau-Trompette; the decode of f. 129v reads as French in places only."
+   }
+  ],
+  "key_file": "key_6pages.json",
+  "key": "partial",
+  "notes": "Contemporary decipherment (f. 133); table checked against Tomokiyo, not validated by our own bar. Credit: Satoshi Tomokiyo (Cryptiana) and BnF / Gallica (fr. 15569)."
+ }
+}
