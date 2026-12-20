@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "target": "cointet1975",
+  "title": "Guy de Cointet, A Few Drawings (1975), catalogue 10782",
+  "documents": [{
+    "id": "grid02",
+    "shelfmark": "MoMA 1642.2012, Shifrin block 02",
+    "year": 1975,
+    "country": "United States",
+    "language": "unknown",
+    "cleartext_in_document": "separate passages",
+    "plaintext": {"location": ["none"], "source": "The printed English sentence has no established relation to the grid."},
+    "length": {"tokens": 169, "distinct": 26, "unit": "letters", "measured": true, "file": "grid.txt"},
+    "transcription": {"by": "mixed", "source": "Shifrin 02 checked against Schmeh's reproduction, linked in NOTES.md", "corrections": 0, "image_quality": "fair"}
+  }],
+  "system": {
+    "types": ["undetermined"],
+    "summary": "Square of letters with no established key. Other blocks include number groups. See stats.txt for secondary evidence.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {"used": false},
+    "homophones": {"used": "unknown"},
+    "nomenclator": {"present": "unknown"},
+    "nulls": {"present": "unknown"},
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {"exists": "no", "where": "None located for the grid. Schmeh EBL 00113. Shifrin identified several already clear quotations.", "found": "not found", "used": false},
+    "inputs": ["images", "transcription", "cleartext context", "crib"],
+    "attack": "ciphertext-only",
+    "human_role": "BenHammersley selected catalogue 10782 and provided the research brief.",
+    "models": ["GPT-6", "Kimi Code CLI (Kimi), review follow-up and replication"],
+    "tools": ["Codex", "Kimi Code CLI", "Python, NumPy, lang.lm en-modern", "C++17"],
+    "sessions": 2,
+    "first_date": "2026-12-17",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {"date":"2026-12-17","kind":"transcription","what":"Verified 169 letters against the published grid.","result":"worked"},
+    {"date":"2026-12-17","kind":"solver","technique":["simulated annealing","language-model scoring"],"what":"Recovered a synthetic turning grille. The printed square produced no reading.","result":"failed"},
+    {"date":"2026-12-17","kind":"statistics","what":"Measured suppression of neighbouring repeats in the secondary transcripts.","result":"worked"},
+    {"date":"2026-12-19","kind":"verification","what":"Kimi Code CLI recovered the original Shifrin transcript, recorded its SHA-256 and reproduced stats.txt, local-blocks.txt, the original grille run and selected later deterministic analyses exactly.","result":"worked"},
+    {"date":"2026-12-19","kind":"literature search","what":"Confirmed the 2005 facsimile's metadata and inspected its sole publisher interior preview: a 400 × 300 numerical page that does not verify 08, 18 or the digits shown.","result":"partial"}
+  ],
+  "outcome": {
+    "method": "not solved",
+    "method_basis": "The row-major grille search and separate crib tests produced no key or coherent reading.",
+    "contribution": ["transcription"],
+    "class": "not read",
+    "key": "none",
+    "fraction_read": 0,
+    "verification": ["none"],
+    "texts": [{"doc":"grid02","transcription":"grid.txt"}],
+    "notes": "All signs remain open. Need page images for the other blocks and evidence of the construction or a matching source."
+  }
+}
