@@ -39,8 +39,8 @@ Fetched 28 Nov 2026 04:11 UTC (curl), SHA-256 kept locally.
    Spanish foot made up with Italians, and forty thousand ducats; he is sure the Signoria will do it if the Pope
    moves. Letter B: the Viceroy is to go to Naples, to keep the army together; Prospero Colonna with three hundred men
    at arms; the royal baggage fell to the peasants; six thousand men; many of "our" principal men dead; on the six thousand Spinelli
-   is "de contrario voto"; if the French took the state of Milan and did not restore it to the Emperor, they would come
-   to terms with the King of France.
+   is "de contrario voto"; if the French took [?some] [towns] of the [state] of Milan and did not restore them to the Emperor, he
+   would come to terms with the King of France (20 Dec 2026 reading).
 
 ## Plan and order of work (times UTC)
 
@@ -239,7 +239,7 @@ checked the images, the key or the reading. Before: A 65/83 (0.783), B 71/81 (0.
 3. **o = b stays out.** A second value for a letter sign is a marked letter; whether the o of dubito and dubitando is a
    separate tailless shape (as at delibera) is a shape call a model cannot settle under the #1021 rule. 3 holes.
 4. **The lone p where the gloss has la S.** (A2.04, A2.10, B1.04) is a hole, not a code: p is l elsewhere. A2.04 is
-   re-divided "confortata [la S.] ad dare" (every other sign used; the earlier "la [d] dare" left a lone d); net +1.
+   re-divided "confortata [la S.] ad dare" (every other sign used; the earlier "la [d] dare" left a lone d); net 0 ("la" lost, "ad" gained; corrected 20 Dec 2026 after the claims review).
 5. **B1.04 #6**, left out of every earlier count, is counted as a hole word (p or ptop, disputed; the gloss has la S. in
    the clause). Letter B goes from 81 to 82 words here.
 6. **B1.01-02 "et pensa de andare"**: the gloss reads "et pensa"; the second sign is d-like to both readers and an a (e)
