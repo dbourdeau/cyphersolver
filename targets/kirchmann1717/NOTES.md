@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; three more papers counted 20 Dec 2026: 554 of 616, 0.899; a third batch the same evening: 263 of 370, 0.711; all counted documents together 1,266 of 1,491, 0.849; see the sections of those dates). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; three more papers counted 20 Dec 2026: 554 of 616, 0.899; a third batch the same evening, settled on the image and recounted: 291 of 370, 0.786; the covering letter of 5 Jan 1717 and two short lines: 16 of 18; all counted documents together 1,310 of 1,509, 0.868; see the sections of those dates). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -161,7 +161,7 @@ Same readers, merge rule and key as the section above; local, nothing posted, no
   (`freeze/MANIFEST_k2.sha256`, FreeTSA 20 Dec 2026 20:41:52 GMT; `freeze/NOTE_k2.md`). Raw readings:
   `transcriptions/raw_2026-12-20b/`; decodes `decode/k2/`.
 - Counted (`reading/k2_runs.tsv`, `reading/COUNT_k2.txt`): 0053L 51/79, 0056R 89/113, 0058L 68/99, 0110L 2/3, 0110R
-  53/76; **263 of 370 (0.711)**. Most holes are struck numbers read as plain by both readers (a plain 200-225 is a name
+  53/76; **263 of 370 (0.711)**, made before the doubtful groups were settled (superseded: 291 of 370 after the settlement and image looks of the next section). Most holes are struck numbers read as plain by both readers (a plain 200-225 is a name
   code, a struck one a letter), which the one-digit rule cannot repair; 26 one-digit groups are listed for an image
   look (`reading/LOOK_k2.tsv`) and are holes until looked at.
 - Not counted: 0068R, 0069L and 0069R decode only in pieces (`decode/k2/`): in this hand the strokes through 2xx are
@@ -169,6 +169,49 @@ Same readers, merge rule and key as the section above; local, nothing posted, no
   are crossed out by continuous lines, numbered 5-8, with glosses of the time: V.E. over 110 and over struck 227, Mr
   d'Ilgen over 202, le Czaar, Roy d'Angleterre) were transcribed by reader B only and not decoded: the cancellation line
   hides each number's own stroke.
+
+## Settlement repaired, one-digit looks, covering letter (20 Dec 2026, late)
+
+Work by Claude Opus 5.5 (lead agent) with one blind Claude Opus 5.5 helper (it saw no key, decode, reading or clear
+text of these pages); local, nothing posted; no person has checked it.
+
+- **The breach.** The third batch above was decoded and counted with its 98 reader disagreements unsettled (14 words
+  counted by the one-digit rule on them). A settlement rule was written and time-stamped first
+  (`freeze/SETTLE_RULE_2026-12-20b.md`, FreeTSA 20 Dec 2026 20:50:55 GMT): the blind helper reads each place on the
+  frame, given only crops, the neighbours and the readers' options; a place is settled when it is sure or likely and
+  its value is one of the options (a third value only if sure); the lead agent applies the calls mechanically
+  (`scripts/work_2026-12-20b/apply_settle.py`, log `transcriptions/settle_2026-12-20b/APPLIED.tsv`). The settled
+  files and every input were hashed and stamped before the decode was rerun (`freeze/MANIFEST_settle2.sha256`,
+  21:31:46 GMT). Two calls were read from the helper's own notes before applying: K057 (value column 204, note
+  "written x204") as x204, and 0051R run 9 (one heavy line across the run hides each group's own stroke) left open.
+- **Result.** k2: 76 of 98 places settled, 22 left open (under the cancellation lines, blots, the page edge); G3-G5:
+  39 of 62 settled, 23 open. New files `transcriptions/<page>_final.tsv` (the frozen `*_settled.tsv` are unchanged;
+  the count script prefers `_final`), decodes `decode/k2_final/`. **Count before settlement 263 of 370; after
+  settlement, reading unchanged, 268** (13 of the 14 doubt-rule words confirmed, one, *donne*, now a hole; six holes
+  read); one reading change for a word the key now gives (`reading/k2_READING_CHANGES.tsv`: 0110R run 2 *son <Secret>
+  aire*): 269.
+- **One-digit looks.** The 28 groups the count lists as one digit from the letter the word needs were read blind (no
+  options, `transcriptions/settle_2026-12-20b/LOOKS_k2_read.tsv`) and entered as `reading/CHECKS_k2.tsv` under rule 6:
+  15 written as transcribed (the clerk's slip), 5 written as the alternative (our misreading), 2 undecided between the
+  two (count either way), 6 another shape or not told (holes). **k2 now 291 of 370 (0.786)**: 267 by key alone, 2 by
+  the doubt rule, 22 by the one-digit rule after the look. The six open looks are listed for a person's look.
+- **Covering letter, Manteuffel to Flemming, Berlin, 5 Jan 1717** (files 0044R-0045L; the "covering letter 0045R" of
+  the README): read twice (B blind), merged, four places settled by the helper (who also wrote B: a second look, not a
+  third reader), frozen (`freeze/MANIFEST_cov.sha256`, 21:51:43 GMT), decoded: 15 of 15 cipher words: four name codes
+  in the clear text (Kirchmann, Loss), "il y eut quelque mic-mac entre [Görtz] et quelqu'un des alliez", "comme un
+  ancien confident de [Görtz] en [Hollande]", "de ce que [Görtz] fait venir une maitresse de Paris". Two short lines
+  the same way (`freeze/MANIFEST_small.sha256`, 21:56:07 GMT): 0107R (P.S. 2 of 8 Jan 1717, "un pareil commerce avec
+  Mr. W...": one name, its last seven groups under a long cancellation line, a hole) and 0108L ("sa cour", glossed so
+  by a hand of the time; the key gives *cour*). `reading/cov_runs.tsv`, `reading/COUNT_cov.txt`: 16 of 18.
+- **0104R-0106L** are a copy in another system (three-digit codes up to about 900, with interlinear glosses of the
+  time); not this key. **0109L** is a second film frame of 0108L.
+- The new manifests name files by their paths in the working folder: `settle/*` is `transcriptions/settle_2026-12-20b/`
+  (the rule is `freeze/SETTLE_RULE_2026-12-20b.md`), `settled/k2/` and `settled/G/<page>_settled.tsv` are
+  `transcriptions/<page>_final.tsv`, `settle/G/<page>_settled_frozen.tsv` are the frozen `transcriptions/<page>_settled.tsv`,
+  `settled/cov/` is `transcriptions/`, `cov/A`, `cov/B`, `cov/merged` are `transcriptions/raw_2026-12-20c/`, and the
+  scripts are in `scripts/work_2026-12-20b/`.
+- Every count was rerun on 20 Dec 2026 with `scripts/count_reading.py`: N1 449/505 and files 0081-0094 554/616
+  reproduce exactly.
 
 ## Escalation
 
@@ -180,33 +223,36 @@ Same readers, merge rule and key as the section above; local, nothing posted, no
 - [ ] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
 - [x] siblings (20 Dec 2026): files 0081 and 0083-0094 transcribed twice, settled, decoded and counted (section of that date).
+- [x] retry (20 Dec 2026, late): the 98 doubtful groups of the third batch and 62 of G3-G5 settled on the image by a blind reader under a stamped rule; 28 one-digit groups looked at blind; covering letter 0044R-0045L, 0107R and 0108L read.
 
 ## Remaining gaps
 
-- 695/05 items in this key not attempted: 0053-0054L (rest of G2), 0068-0069, Manteuffel's letters with cipher at
-  0027-0033 and 0104-0110 (0104 is a copy with glosses), the covering letter 0045R - blocker: workable (the images are
-  held locally; transcription is the only cost). Files 0081 and 0083-0094 were done on 20 Dec 2026.
+- 0027R-0032R: a copy whose cipher runs are crossed out by continuous lines (transcribed once, blind; not decoded) -
+  blocker: illegible (the cancellation line hides each number's own stroke, which decides letter against name in this
+  key; a colour image of the original or a look at it in Dresden would be needed); the glosses of the time give some names.
+- 0104R-0106L: a copy of a letter in another code system (three-digit codes up to about 900; Mr Kniphausen is written
+  57 75 44 845 67 499 747, which this key gives as q x m ? u ? ?), with interlinear glosses of the time - blocker:
+  no-key-material (no key for that system is known; the glosses give the reading).
+- 0068R, 0069L-R: decoded, not read or counted; 27 of 36 doubtful groups settled on 20 Dec 2026 - blocker: illegible
+  (the strokes through 2xx are not visible in this hand on the microfilm; a colour image of the original is needed).
+- Files 0053L, 0056R, 0058L, 0110L-R: 79 holes of 370 - blocker: illegible (22 doubtful groups the image did not
+  decide; struck numbers both readers saw as plain, extra groups and missing letters in the cipher, which the bitonal
+  microfilm cannot settle; a colour image would be needed, and the archive's site, archiv.sachsen.de, unreachable since
+  12 Dec 2026, timed out again on 20 Dec). Six one-digit groups whose blind look showed another shape need a person's
+  look (listed for Andrew in the working folder).
 - Files 0081 and 0083-0094: 62 holes of 616 cipher words: 63 groups the image did not decide (under the later
   cancellation strokes, blots, the gutter), struck numbers the key lacks with no one-digit value that gives the word,
   and words whose letters are more than one digit off - blocker: illegible for most (a better image would need the
-  archive, unreachable since 12 Dec 2026); the five words of 0089L above need only a person's look at the frame.
-- pp. 41-41v (0056R, 0058L) of the 5 Jan 1717 letter: read in part in a local package (141/206 words; p. 41 test missed
-  0.770, p. 41v passed 0.831), not folded in - blocker: workable (its cold check asks for marked spelling changes, a
-  word-to-group count, the name codes 228, 365 and 198, and an image review by a second reader).
+  archive); the five words of 0089L above need only a person's look at the frame.
 - N1: 56 holes of 505 cipher words - blocker: illegible (copyist's faults in the cipher: extra groups, struck numbers
-  written plain; codes the key sheet leaves blank: 137, 139, 142, 192 (DECODE image 29251, 132-143 and 189-197 blank; no key material); groups the bitonal microfilm does not show, chiefly 0060L
-  runs 4-9 at the gutter). A better image would need the archive, whose site (sachsen.de) has been unreachable since
-  12 Dec 2026.
+  written plain; codes the key sheet leaves blank: 137, 139, 142, 192 (DECODE image 29251, 132-143 and 189-197 blank;
+  no key material); groups the bitonal microfilm does not show, chiefly 0060L runs 4-9 at the gutter).
 - N1: the clear text is not transcribed in full; `READING_N1_words.md` gives the cipher words after the transcribers'
-  anchors and the English is the 9 Dec summary - blocker: workable.
-- G3-G5: the doubtful groups (57) were not settled on crops - blocker: workable; the plain texts of the time cover them.
-
-- Third batch (0053L, 0056R, 0058L, 0110L-R): 107 holes of 370; 98 doubtful groups not settled on the image and 26
-  one-digit groups not looked at - blocker: workable (images held locally).
-- 0068R, 0069L-R: decoded, not read - blocker: illegible (the strokes through 2xx are not visible in this hand on the
-  microfilm; a colour image of the original would be needed).
-- 0027R-0032R: cipher runs under continuous cancellation lines - blocker: illegible (stroke status hidden); the glosses
-  of the time give some names.
+  anchors and the English is the 9 Dec summary - blocker: workable (presentation only; the count is made).
+- G3-G5: 23 of 62 doubtful groups left open after the blind settlement of 20 Dec 2026 - blocker: illegible (under the
+  long cancellation lines, blots, and the heavy line across 0051R run 9); the plain texts of the time cover them.
+- 0107R: one name ("Mr. W...", a gloss of the time above it not read) whose last seven groups lie under a long
+  cancellation line - blocker: illegible.
 
 ## Transcription doubts
 
