@@ -35,10 +35,13 @@ The catalogue vetting (3 Nov 2026) saw cipher on 10r and 11r only; 9v and 10v ar
   z, y, x, t, s, p: zog = de, sub = que) and key A (cap = que, lod = de) have different code groups. This letter's
   groups are lab, leb, den, dan, dri, pre, ral, gis, ges, mor, mur, com, cem, fip, sim, ... (initials b c d f g l m p r s t z).
 - **Lannoy's own cipher with Charles V** (Kolosova's Ko.5; O. Kolosova, *El lenguaje secreto de la diplomacia de
-  Carlos V (1521-1527)*, thesis, Valencia 2017, http://hdl.handle.net/10550/66216, pp. 63-89): its letter table
+  Carlos V (1521-1527)*, master's thesis (Máster en Investigación en Lenguas y Literaturas), Valencia, May 2016
+  (title page of `prior/kolosova2017.txt`; corrected 20 Dec 2026 from "thesis, Valencia 2017"), http://hdl.handle.net/10550/66216, pp. 63-89;
+  the Ko numbering is her doctoral thesis's, 2017, TESEO 34168, per Cryptiana spanish2C.htm via the 6 Dec 2026 sweep): its letter table
   (p. 65) shares several signs with this letter (11 and oo = a, 4 = c, 3 = d, 7 = l, ∠ = g, ff / g# / # = u-v,
   + = n), but its code groups (initials 3/z n m g f p t s: mnr = con, mop = en, nn = de, poo = para, pio = por,
-  te = sobre) are not this letter's. The thesis's chapter on Soria's own cipher is Ko.6 = key B (de = zog, p. 98).
+  te = sobre) are not this letter's. Ko.6 is probably key B: the master's thesis prints Soria's de = z-o-g (p. 98), and the Ko numbering is the
+  doctoral thesis's.
   The thesis PDF is in `prior/` (git-ignored).
 - **BRAH 9/15 key book** (DECODE R9815-R9832, images in `targets/soria1523/keys/`): looked through again for these
   groups; its tables are Ferdinand-era keys (Cabrero, Castile, Naples c. 1500-1516); none has them.

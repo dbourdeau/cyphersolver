@@ -371,7 +371,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "No reading of these letters found: DECODE Non-decrypted; CSP Spain vol. 2 no. 586 calendars f. 577 from clear parts only. Both keys are in print: J. C. Galende Díaz, 'La correspondencia cifrada del embajador Lope de Soria', Hispania 52/181 (1992), pp. 493-520, prints Soria's Cipher 1 with the Emperor (pp. 497-499) and a similar Cipher 2 (pp. 499-504); S. Tomokiyo (Cryptiana spanish2.htm) assigns R9488-R9490, R9492-R9493 to Cipher 1 (key A here; he notes symbols not in Galende Díaz's table) and R9491, R9494-R9498 to Cipher 2 (key B). O. Kolosova's doctoral thesis (2017, TESEO 34168) prints Soria-Charles V keys as Ko.6 and Ko.16 (Ko.6 = key B by its code de = zog). Found 6 Nov 2026 (lannoy1527), after both keys were rebuilt here (19 Sept 2026); neither print was seen or used: both keys are independent re-solutions.",
+   "where": "No reading of these letters found: DECODE Non-decrypted; CSP Spain vol. 2 no. 586 calendars f. 577 from clear parts only. Both keys are in print: J. C. Galende Díaz, 'La correspondencia cifrada del embajador Lope de Soria', Hispania 52/181 (1992), pp. 493-520, prints Soria's Cipher 1 with the Emperor (pp. 497-499) and a similar Cipher 2 (pp. 499-504); S. Tomokiyo (Cryptiana spanish2.htm) assigns R9488-R9490, R9492-R9493 to Cipher 1 (key A here) and R9491, R9494-R9498 to Cipher 2 (key B); he notes symbols in these letters that are not in Galende Díaz's table, so that which cipher each used was not at once clear, and was made sure of Cipher 2 by comparing R9497 with R9498. O. Kolosova's doctoral thesis (2017, TESEO 34168) prints Soria-Charles V keys as Ko.6 and Ko.16 (by the 6 December 2026 sweep, after Cryptiana); Ko.6 is probably key B (the master's thesis of 2016 prints Soria's de = z-o-g; the Ko numbering is the doctoral thesis's, per Cryptiana spanish2C.htm via the 6 Dec sweep). Galende Díaz's keys were found through Tomokiyo on 6 Nov 2026 (lannoy1527) and Kolosova's Ko.16/Ko.6 on 6 Dec 2026 (RAH sweep), both after the keys were rebuilt here (19 Sept 2026); neither print was seen or used: both keys are independent re-solutions.",
    "found": "after reading",
    "used": false
   },
@@ -637,7 +637,7 @@
     "records": "R9488-R9490, R9492-R9493 (body)",
     "method": "key recovered from ciphertext-only",
     "extent": "complete",
-    "basis": "annealing with a Castilian 4-gram model, no key or crib; read nearly throughout, code words rip, pur, qed open (mul = porque in key A); measured 5 Oct 2026: June 99.5%, July body 98.0%; the key is printed as Soria's Cipher 1 (Galende Díaz 1992, pp. 497-499, per Tomokiyo), found after the break and not used: an independent re-solution"
+    "basis": "annealing with a Castilian 4-gram model, no key or crib; read nearly throughout, code words rip, pur, qed, dus and cop open (mul = porque in key A); measured 5 Oct 2026: June 99.5%, July body 98.0%; the key is printed as Soria's Cipher 1 (Galende Díaz 1992, pp. 497-499, per Tomokiyo), found after the break and not used: an independent re-solution"
    },
    {
     "label": "key B (from late July)",
