@@ -897,6 +897,23 @@ existing Madrid request ar-088. No claim to have seen that leaf.
 - `neb` = *nuestra?* (5r.14, *neb t4*) - read: unresolved <nuestran>; sense *muestran*; checked: decode; the "?" key value is probably *muestra*
 - `pol vud Q` (5v.13, "mi ducatos") - read: [mil] restored; checked: decode, transcription; *mil* is `pol q` elsewhere (6r.15); a hole
 - `6r.13` `b g 4 Lo n nuf` (twice, 6r.13-14) - read: *Bresano* (Lo as s, *no* as the code nuf joined); checked: decode, transcription; place name, not checked against a source; marked †
+# R9651 (8 Nov 1522) transcription doubts, 20 Dec 2026 (Claude, AI agent), for NOTES.md "## Transcription doubts"
+
+- `9` as y (R9651 276r.02 *y este otro dia*, 48 places, nearly every *y* "and"; also *yr* 276r.20, *ayer* 276r.24, *seydo* 277r.01, *joyas* 277r.27, *periuyzio* 276v.05) - read: y; checked: decode, transcription; R9647 has the same class; marked †
+- `3` as c (276v.04 *negociaciones*, 276v.10-11 *obligacion*, *capitulacion*, *procuran*, *procuren*, *cristianos*, *pestilencia*, *servicio*, *apostolica*, *confederacion*, *escrito*, *sacar*, *certinidad*, *cunplia*, *camino*, *nuncio* 277v.05; about 25 places) - read: c; checked: decode, transcription; marked †
+- `g tt` as one sign U (v/u) (276r.03 *via*, 276v.22 *navios*, 277r.04 *viniendo*, 277r.06 *todavia*, 277r.21 *veo*, 277r.25 *vias*, 277r.26 *venden*, 277v.02 *hablava*, 278r.12 *va*; 9 places) - read: v; checked: decode, transcription (header already suspects one sign); marked †
+- `Lo` as s (276r.23 *fuesemos*, 276r.26 *desean*, 276v.06 *advertiesen*, 276v.10 *mirasen*, 276v.14 *ofensa*, 278r.05 *declarasen*, *deseo* 276v.07, 277v.28, 278r.02, *pasion* 277v.18; 10 places; twice in *teta* = Sessa 277v.01, left open) - read: s; checked: decode, transcription; marked †
+- `Z`/`z3` as d (276r.02, 276r.15, 278r.04 *dia*, *dias* 276r.19, 277r.14, *podria*, *podido* x4, *podamos*, *respondieron* x2; about 13 places) - read: d; checked: decode, transcription; marked †
+- `X` as x (276v.09-10, 276v.27, 277r.08 *dixe(les)*, *dixeron* x3, *dixo*) and as m (276r.14 *prometido*, 277r.24 *amontonar*) - read: x / m; checked: decode, transcription; marked †
+- `b-` (ƀ, one bar) as b (276v.02 *sabiamos*, 276v.16 *bivir*, 276v.23 *sabian*, 277v.12 *enbio*, 277v.20 *sabios*, 277v.24 *bolvieron*; 9 places, 3 in two-relabel holes) - read: b; checked: decode, transcription; unvalued label, marked †
+- `U` (q joined to #) as to/so (276r.26 *tanto*, 276r.27 *reposo*, 277v.11-12 *sordo*; also *Londres*? 278r.07) - read: q+# = (s|t)o; checked: decode, transcription; the label's own description (q-head + #-stroke) suggests a ligature, not u; marked †
+- `cf` as e (276r.11 *bravean*, 277r.25 *poner*; in holes *nuevas* 276r.07, *prosperas* 276r.09, *saber* 277v.21, *perezoso* 277v.12, *recebido* 277v.17) - read: e; checked: decode, transcription; marked †
+- `oo` as g (276r.14 *pagar*, 276v.08 *segun*, 276v.14 *tregua*, 277r.05 *galeras*, 277v.09 *rogar*, 277v.14 *rogado*; in holes *galeras* 276v.21, *agradecer*, *Geronimo*) - read: g; checked: decode, transcription; marked †
+- `g` as t (276r.03-04 *tienen*, 276r.14 *tiene*), as c (276r.13 *cuenta*; also in *cincuenta* 277r.07-08, open) and as l (276v.20 *dolieron*; *galeras* 276v.21, open) - read: t / c / l; checked: decode, transcription; a new class for g in this record, the image should be rechecked; marked †
+- `p=` as o (277v.25 *tovo*; 277r.20 *conozco* = 3 as c + p= as o, open) - read: o; checked: decode, transcription; as R9643; marked †
+- `mif` (Papa?) in *la mif universal* (277v.06) - read: [paz], restored; checked: decode, transcription; the sense needs *mef* (paz, 276v.07), so either a misread i/e or a writer's slip; restored
+- `zud?` (276v.02, *y al lo sabiamos*) - read: [ahun], restored; checked: decode, transcription; the shape doubt points to *zid* (a(h)un), as R9647 "y ahun lo sabia"; restored
+- `xa` (con) where the sense needs hi-/m- (276r.03 *conissos*, 276r.23 *conize*, 276v.13 *conizhet en*, 276v.19-20 *conismo*, 277v.11 *conizo*, 278r.10 *conizieta*; 6 places) - read: unread, kept as holes; checked: decode, transcription; R9647 reads *mesmos*, *hizieten*, *assimismo*, *hizo* there; an open question for the key (a homophone of xa?)
 - çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
 - qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
 - nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.

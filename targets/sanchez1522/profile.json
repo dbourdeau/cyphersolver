@@ -546,6 +546,36 @@
         "image_quality": "good",
         "notes": "207 cipher lines (ff. 4r-7v) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. Clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' (f. 7r) and 'Cerrada a v del dicho y oy e recebido una carta del Rey de Ungria' (f. 7v); the month is not named (R9633_clear.txt)."
       }
+    },
+    {
+      "id": "R9651",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/26, f. 276-279 (DECODE R9651)",
+      "date": "8 Nov 1522, postscript 13 Nov",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 8,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 2636,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9651_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "The 8 November letter: 122 cipher lines (ff. 276r-278r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen; clear passages and the date 'en venecia a viij de nouiembre de D xxij' in R9651_clear.txt. The postscript of 13 Nov (f. 278r-v) is the other copy of R9655 (R9655_vs_R9651.md)."
+      }
     }
   ],
   "system": {
@@ -1307,6 +1337,24 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9651 (8 Nov 1522, postscript 13 Nov, letter of 8 Nov, ff. 276r-278r, CSP 500) transcribed sign by sign by an AI sub-agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 122 cipher lines, 2,636 tokens (R9651_signs.txt); clear passages in R9651_clear.txt. Blind to the key, not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9651 decoded with dec2026/decode_signs2.py (R9651_decode.txt) and read (R9651_8nov_reading.txt, R9651_8nov_en.md): 685 of 1,099 cipher words sure (62.3%). Read in part, counted. CSP 500 agrees in gist.",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1900,6 +1948,34 @@
           "note": "R9633_reading.txt read line by line from R9633_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 1032 sure, 355 probable, 158 probable after one relabelled sign, 1 restored, 209 unresolved of 1,755 cipher words = 58.8% sure (dec2026/count_strict.py). 4r.20-4v.20, 5r, 5v.03-6r.03, 6r.10-6v.26, 7r.01-18 and 7v.01-16 build; 4r.01-03, 4r.21-24, 4v.21-22, 4v.26, 6r.04-05, 6r.16-17, 7r.19-20, 7v.17, 7v.21-22 do not. Under 60% sure: decoded, not read, not counted."
         },
         "note": "Not counted: under 60% sure (58.8%), so decoded, not read."
+      },
+      {
+        "doc": "R9651",
+        "label": "R9651, Venice, letter of 8 Nov 1522 (RAH Salazar 9/26 ff. 276r-278r; its postscript of 13 Nov is read with R9655)",
+        "transcription": [
+          "R9651_signs.txt",
+          "R9651_clear.txt"
+        ],
+        "decryption": [
+          "R9651_decode.txt"
+        ],
+        "reading": "R9651_8nov_reading.txt",
+        "translation": "R9651_8nov_en.md",
+        "state": "read in part",
+        "language": "es",
+        "summary": "Sánchez to Charles V, 8 Nov: the Venetians' secret dealings with France and the French boast of invading Italy this winter; Sánchez and the English ambassador warn the Signory about the truce, the Venetians deny everything and complain of their galleys held in England; the Pope's brief to the nuncio for peace; nothing from Adorno; the ambassadors kept back by the plague; the English ambassador's view that the treaty of London did not die with Pope Leo. CSP Spain 2 no. 500 has the gist.",
+        "cipher_words": 1099,
+        "holes": 414,
+        "read_share": 0.623,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9651_8nov_reading.txt read line by line from R9651_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 685 sure, 174 probable, 143 probable after one relabelled sign, 2 restored, 95 unresolved of 1,099 cipher words = 62.3% sure (dec2026/count_strict.py). 276r, 276v, 277r.01-09, 277r.22-28, 277v and 278r build in the main; 276r.07-09, 276r.12, 276r.16-17, 276v.24-25, 277r.10-12, 277r.16-17, 277r.25-26 and 278r.09-11 do not. Relabel classes as in the other Part B records, plus g tt read as one v-sign (9 places) and U as a q+# ligature; need a person's sign check. Checked against Bergenroth's abstract (CSP 500) for sense only."
+        },
+        "note": "Counted (over 60% sure). The postscript of 13 Nov on f. 278r-v is counted with R9655, not here."
       }
     ],
     "key_file": [
