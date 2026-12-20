@@ -105,7 +105,7 @@ rested on groups still marked [?], and that about 90 doubts and the 62 differenc
 - **A variant against the reading.** At "can not exist" (B 0053L L1), A writes 1266 (now), settled by both readers. B and C
   write 1260 (not). The reading keeps copy B's word.
 
-## The two counts
+## The two counts as first reported on 19 December
 
 | Reading | File | Coded words | Holes | Share (word_share.py) | Upstream v10 measure_text |
 |---|---|---|---|---|---|
@@ -114,21 +114,49 @@ rested on groups still marked [?], and that about 90 doubts and the 62 differenc
 | Three coded copies, round 2, superseded | (round 2 work folder) | 1,990 | 36 | 0.982 (0.9819) | 0.982 (2,424 words, 44 holes) |
 | Builder's count of 18 Dec, superseded | (work folder) | 1,991 | 56 | 0.972 | 0.973 |
 
-The table above records the December 19 comparison. The base-only file now starts with the standard header,
-so `word_share.share` excludes its heading directly. Current totals for all fifteen texts are in NOTES.
+The 20 December check supersedes the earlier counts. The headings of the base and collated texts now both use
+the standard prefix, so `word_share.share` omits them automatically.
 
-In the three-copy reading, consent already counts in B (1420[55] 293, cons{+ent}) and has 393 directly in C. Of the 124 words, 123 are therefore additional. The 124 words are carried by copy C or A (116 by C, 2 by A, 6 by B with C; listed in `carriers.tsv`, shown in place in `reading_three_copy_marked.txt`; `reading.txt` carries no marks because the upstream reading check counts <...> as a gap); B's stray group [352] is the stop 362 in C
-and is not a word there. 0039's own words are now part of this count (the separate 0039 figure, 350 words and 10 holes, is superseded).
+## Final check, 20 December
 
-## One-digit slips counted read (README rule of 14 Nov 2026)
+Copy B supplies **1,820/1,991** words. Comparing the three copies supports **1,949/1,990**. The other coded
+sources are marked in `reading_three_copy_marked.txt`. Of the 130 marks, 120 identify C, three A, and seven a group
+from C combined with B. The word consent already counts in B by the one-digit rule and is directly supported by
+C's 393. The other 129 marks replace holes. B's [352] becomes the stop 362 in C, reducing the denominator by one.
 
-Copy B alone keeps the builder's thirteen slips where the image verdict does not change them (Ke, pu, nt, mess, ced, ran, tain, son,
-qua, pri, ne; hil and ous are now holes) and adds, from the image verdicts (both readers settled on a one-digit neighbour, or both readings one digit from the key's group): poli (policy, 0039 and 0054L), str-o-ng, Madi-son
-(twice), in-vol-ving, Me-x-ico (twice), Car-acas, Perdid-o, philanthro-py, dist-inguished, v-ulgarities, scand-al-ous, degrad-ation,
-inim-i-cal, domin-ion-s, ter-ritories, val-ue, fac-ulties, sti-mul-ated, temp-orary, Reg-ency, ex-cited, relat-ive, fraudul-ent-ly,
+The first recheck of the remaining seven places did not add any word. See the image comparisons in `seven_sites.tsv`.
+An independent check then found alternatives attached to earlier digits as if part of a single number. We checked
+all of copy B, corrected the four overlapping entries and the combined group on 0039, and regenerated the decode.
+We also applied one test to every doubtful word in the winter letters. A syllable with one doubtful digit can count
+if both alternatives give the word under the repository's rule. A second uncertain digit or a second repair rules it
+out. That removes twelve words in B. The other copies support six of them.
+
+- **Anglo-American** (F39.L14, S062, N01, N08). A 1101 doubtful and C 1565 doubtful. Remains a hole.
+- **injuries** (F39.L15, S067, N02, N06). C 146 or 1416. A unclear. Remains a hole.
+- **purposely** (F52R.L04, S101, X01, X02). 1329 followed by 1?6 in A, disputed 196 in C. Remains a hole.
+- **philanthropy** (F52R.L05, S102 and S103, M01, M08). A and C agree on 427 121 49 1057. The last group is uncertain on both. Remains a hole.
+- **Emissaries** (F52R.L05, S106 and S107, M02, M06). C F55L.L16 1043 568 649< = emi sa ry with plural. Counted from C.
+- **Perdido** (F52R.L14, S123 and S124, M05, M07). A 423 734 then 51 or 57. C 422? 734 then 61 or 51. Remains a hole.
+- **American** (F52R.L24, S136 and S137, A 0051). A F51L.L11 1565 1101 = America N, both settled. Counted from A.
+- **aggrandizement** (F53L.L04, S146, N05). C F55R.L15 21[c] 829 733 966[55] 937, with 829 to 820 for ran under the one-digit rule. Counted from C.
+- **faculties** (F53R.L05, S183, N07). C F56L.L12 1204 1177 115[5] = fac ult iest less t. Counted from C.
+- **value** (F53R.L20, S209, M03, M04). C F56L.L27 and A F52L.L04 1154 1158 = val ve, U/V interchangeable. Counted from C.
+- **usurpation** (F54L.L02, S226, N03, N04). The letters represented by group 414 remain uncertain in both witnesses. Remains a hole.
+- **guaranteed** (F54L.L10, S241, N09, N10). C F56R.L17 supplies 338 for gu, then B 980 973 1020[c]. Counted from B+C.
+
+See `winter_recheck.tsv` for the two image readings. Only the agreed groups enter the comparison.
+The 19 December verdict labels are preserved in the earlier tables. This word-level check takes precedence.
+The six additional holes require legible views of the original pages, as listed in NOTES.
+
+## One-digit slips counted read
+
+Earlier qualifying repairs retained in B include Ke, nt, mess, ced, tain, son,
+qua, pri and ne. Further examples include poli (policy, 0039 and 0054L), str-o-ng, Madi-son
+(twice), in-vol-ving, Me-x-ico (twice), Car-acas, dist-inguished, v-ulgarities, scand-al-ous, degrad-ation,
+inim-i-cal, domin-ion-s, ter-ritories, sti-mul-ated, temp-orary, Reg-ency, ex-cited, relat-ive, fraudul-ent-ly,
 Jeffer-son, cons-ent. Each is a syllable group one digit from the key's group, the word's other groups read.
 
-## Remaining gaps of the three-copy reading (35 holes) and what would close them
+## Remaining gaps of the three-copy reading (41 holes) and what would close them
 
 - **Written the same, or slipped, in every coded copy that has the place (no-key-material; the words are known from Morris's clear
   copies, which are not counted as carriers):** enclosed (791 in B and C), unknown (1564 know, no 'un', B and C), presented (1310,
@@ -142,6 +170,7 @@ Jeffer-son, cons-ent. Each is a syllable group one digit from the key's group, t
 - **Not settled on the image in any copy (illegible):** is (0038 L2, blot in B and C; Morris wrote "is" in clear above C's group),
   those (0053R L11: 1051 or 1057 in B and in C, and in A 105? or 1057, not settled; 0054L L17: 1051 or 1057 in B and in C), place
   (0054L L24, B 1430, C not settled).
+- **Additional disputed words (6).** Anglo-American, injuries, purposely, philanthropy, Perdido and usurpation, listed above.
 - **Closed in round 3:** ancient, carried by copy A's frame 0051 (49 528 393). Frame 0051 is now transcribed; no hole of the
   reading is left in its range for want of a transcription.
 - **Seven further holes.** Two readers independently checked the other copies on 20 December. See `seven_sites.tsv` and the table in NOTES under Transcription doubts. Bonaparte, transformation, cultivation, obtained, acquired, renegados and [601.140.101.637] remain open. The film leaves one or both witnesses unclear at each place. A sharper image of 0052 and 0056 or another coded witness would be needed.
@@ -172,6 +201,6 @@ turned into spaces (nothing else changed); both runs are in `freeze/RESULT_v2.tx
 (Morris's open 6 and 1/7), not from the key: the settled text passes on the proposal pages, and every run is fifteen times
 the shuffled level.
 
-Who read it before: nobody deciphered any coded copy at the time; the text was known from Morris's clear copies (0046-0047, M37 roll 2
+Who read it before: no complete contemporary decipherment was found on the coded copies; the text was known from Morris's clear copies (0046-0047, M37 roll 2
 395-396, 0059-0064). Every word counted as read comes from the code sheet applied to a coded copy's groups; the clear copies were used
 only to place the [?word] inferences.

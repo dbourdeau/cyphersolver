@@ -1,16 +1,16 @@
 # Anthony Morris to James Monroe, Cadiz/Madrid 1813-15: the State Department code with its blocks reversed
 
-The fifteen Morris texts give **5,100 of 5,179 cipher words (98.5%)**, with 79 holes. The profile counts a letter once across its
+The fifteen Morris texts give **5,094 of 5,179 cipher words (98.4%)**, with 85 holes. The profile counts a letter once across its
 coded copies, following No. 27. Each letter meets the threshold on that basis. The table gives the alternative if only the base copy
 of each of the three winter letters counts. Each of those copies falls short on its own.
 
 | Morris text | Base copy | Across the coded copies | Additional evidence |
 |---|---:|---:|---|
 | [17 December 1813](beling/letters/1813-12-17_Triplicate/reading.txt) | 507/575 (88.2%) | 554/575 (96.3%) | 47 words from M37 |
-| [4 January 1814 and proposal](beling/letters/1814-01-04/reading.txt) | 1,832/1,991 (92.0%) | 1,955/1,990 (98.2%) | 116 from C, 2 from A, 6 combining B and C |
+| [4 January 1814 and proposal](beling/letters/1814-01-04/reading.txt) | 1,820/1,991 (91.4%) | 1,949/1,990 (97.9%) | 120 from C, 3 from A, 7 combining B and C |
 | [14 January 1814 and postscript](beling/letters/1814-01-14_Triplicate/reading.txt) | 328/353 (92.9%) | 347/353 (98.3%) | 16 from the Duplicate and 3 from the original |
 | Twelve previous texts, unchanged | 2,244/2,261 | 2,244/2,261 | Their existing readings |
-| **Total** | **4,911/5,180 (94.8%)** | **5,100/5,179 (98.5%)** | 190 fewer holes, including one punctuation group |
+| **Total** | **4,899/5,180 (94.6%)** | **5,094/5,179 (98.4%)** | 196 fewer holes, including one punctuation group |
 
 The winter letters come from the US National Archives (NARA), Record Group 59, M31 roll 14. WAINUT found the block reversal
 and read part of frame 0039 (PR #114). Andrew Beling and AI agents contributed the period key sheet WE028 and earlier readings
@@ -27,8 +27,8 @@ applies only to that page. The expanded text and the additions need review.
 **Reproduction.** Run `python3 word_share.py` in this folder for every hole and `python3 beling/scripts/verify_winter.py`
 for the three line-by-line decodes, word-source marks and both counts. Each winter folder has the counted `reading.txt`,
 a marked version and a base-only reading. Copy B's isolated [352] is a stop (362) in C, accounting for the one-word
-difference. The 124 marks for 4 January include one word, consent, that B already gives under the one-digit slip rule.
-C supplies 393 (ent) directly where B has 293. The other 123 marks replace holes.
+difference. The 130 marks for 4 January include one word, consent, that B already gives under the one-digit slip rule.
+C supplies 393 (ent) directly where B has 293. The other 129 marks replace holes.
 The two Triplicates mark 66 more words. Every code group comes from a transcription and the values come from
 `beling/key/codebook_M97_13_transcription.csv`. Clear copies inform the sense and supply no counted words.
 
@@ -647,7 +647,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 - No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: no-key-material; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible. A clearer image of the original is needed.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: no-key-material; both are slips of the encoder and stay holes.
-- 4 January 1814, 35 holes. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
+- 4 January 1814, 41 holes. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
   - Missing or faulty groups in the surviving copies (24) - blocker: no-key-material. Enclosed, unknown, presented, adoption, now,
     thing, sensibility, prudent, 1763, August, by, causes, not, his, collected, declare, named, [264], are, case, sheltered, efforts,
     anti and whose. A further correctly coded copy could settle them.
@@ -656,6 +656,9 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
   - The seven locations checked on 20 December - blocker: illegible. Bonaparte, transformation, cultivation, obtained, acquired,
     renegados and [601.140.101.637]. See the two-reader table below for each disputed witness and what is needed.
 
+  - Six more holes after the word-level check on 20 December - blocker: illegible. Anglo-American, injuries, purposely,
+    philanthropy, Perdido and usurpation. See the disputed digits in `winter_recheck.tsv`. They need clearer images of
+    M31 roll 14 frames 0039, 0050, 0052 and 0054–0056 or another correctly coded witness.
 - Anthony Morris Family Papers, Historical Society of Pennsylvania, Collection 2018-A - blocker: needs-physical-access;
   HSP's catalogue lists a copybook of letters, 1813-1816, to Monroe and with Erving, and Woolfley cites the collection
   for nearly every dispatch. It may hold clear copies, which would test the readings of Nos. 18, 19 and 28 line by
@@ -917,7 +920,7 @@ and is not the key of this target.
 
 Blocked from outside: 1077 for tro- (no-key-material), "arrival" and "leather" (illegible); both are under Remaining gaps.
 18 Dec 2026: the editors' notes were read in full, the sheet entry 577 was seen, and the edition's census of coded
-letters replaced paging the film (Checks not made). The readings use the decipherment of the time. The clerks gloss the coded words except 489 (wise from the sheet). Their work is visible on images 0045, 0409 and 0226, and the code sheet under the reversal reproduces 295 of the 328 words mechanically and 319 by hand. That is
+letters replaced paging the film (Checks not made). The readings use the decipherment of the time. The key supplies 489 (wise) and 936 (men) where separate glosses are absent or unclear. Their work is visible on images 0045, 0409 and 0226, and the code sheet under the reversal reproduces 295 of the 328 words mechanically and 319 by hand. That is
 the record now (`profile.json`: state read, method of this part "read from existing decipherment"); it is not a new
 reading and not counted with Morris's. Whether this part should instead go back to its own target (claiborne1806) is
 the maintainers' decision. The Library of Congress letters of 18 and 19 November are outside this target. Their images require a visit or a reproduction order.
@@ -955,7 +958,7 @@ blind helper, Claude Opus 5.5). No person has checked any of it. Full account: `
     readers 981, as in B and C, no value in the key) and at those (105? or 1057; the key's group is 1051).
   - *Words taken from C.* Of the 32 words round 2 took from copy C in this range, A agrees at 24, is not settled at 7 and differs
     at 1. That one is legitimacy, where A writes 1080, one digit from 1086, a slip of A's own. No word changes.
-- **Two counts** (`word_share.py`; upstream `v10_relabel.measure_text` in brackets):
+- **Superseded counts of 19 December** (`word_share.py`; upstream `v10_relabel.measure_text` in brackets):
   copy B alone (`reading_copyB_alone.txt`) 1,991 words, 159 holes, 0.920 (0.929);
   the three coded copies (`reading.txt`: B as base, 124 words carried by C or A, listed in `carriers.tsv`) 1,990 words, 35 holes,
   0.982 (0.983; round 2: 36 holes, 0.982).
@@ -1065,6 +1068,48 @@ No. 18 has 301 of 308 counted words supported (previously 299). No. 24 has 131 o
 No. 19 says the post office “cautiously guards against the introduction of foreign papers.” Group 515 gives *cause* on both halves of the key. The two withdrawal marks remove s and e, leaving *cau* before the intact *ti-ous-ly*. For *actual*, October’s 1150 and May’s 1151 and 1153 all differ by one digit from 1154. Its value *val* gives *ual* under the key’s U/V convention. The reading marks the three corrected syllables. No. 19 moves from 100 to 102 of 104 coded words, and No. 28 from 70 to 71 of 71. The total is 2,575 of 2,610 with 35 gaps. [Manuscripts, key rows and candidate test](beling/letters/1814-10-27_No19/october_may_checks.md).
 
 ## Transcription doubts
+
+### Independent check and final counts, 20 December
+
+A separate AI reviewer (GPT-6) twice reproduced the three decodes and both totals. The reviewer also checked the marked
+words against the tables and the 328 Claiborne entries against the reading. Before seeing the texts or key, the reviewer
+read parts of twelve manuscript lines. The [sample](beling/winter_sample.tsv) agrees on 176 of 215 numeric groups, or
+161 of 179 where neither transcription marks a doubt. The sample includes faint writing and was not random. This is a
+check on transcription difficulty, not a measure of word accuracy. We kept the earlier paired image verdicts where this
+reader differed and made no change from the decoded sense.
+
+The check exposed
+overlapping annotations in B. We restored the doubtful base groups from the original transcription at F52R.L03 group 21
+(380), F52R.L24 group 21 (1101), F53L.L01 group 30 (115) and F53L.L09 group 17 (1206). At F39.L25 groups 4–5
+both readers wrote 5127. The division into 512 and 7 stays doubtful in B, and C supplies Caracas. The remaining two
+out-of-range B groups, 1832 and 1856, are agreed image readings. Both words are holes in B. In A, 7356 (T062) and 7713
+(T133) are explicitly doubtful. At S197 the first reader's middle digit in 5?2 is retained as a question mark.
+For the December letter we aligned the word numbers from M057 onwards with the final reading.
+
+A word with two disputed digits or a disputed digit and a correction now stays open on that copy. This stricter
+rule removes twelve words from the earlier count for B. Two AI readers (GPT-6) independently transcribed the
+extra positions on enlarged strips before comparison with the key. The readers had seen other parts of this
+work. No answer or plaintext accompanied the strips. Three initially misplaced strips were replaced, and X01
+overlaps the edge of one earlier strip. One further reading uses the paired image verdicts on A's frame 0051
+of 19 December. The following results supersede the earlier per-group classifications. The two readings are in
+[`winter_recheck.tsv`](beling/letters/1814-01-04/winter_recheck.tsv).
+
+- **Anglo-American** (S062, N01, N08). A 1101 doubtful and C 1565 doubtful. Remains a hole.
+- **injuries** (S067, N02, N06). C 146 or 1416. A unclear. Remains a hole.
+- **purposely** (S101, X01, X02). 1329 followed by 1?6 in A, disputed 196 in C. Remains a hole.
+- **philanthropy** (S102 and S103, M01, M08). A and C agree on 427 121 49 1057. The last group is uncertain on both. Remains a hole.
+- **Emissaries** (S106 and S107, M02, M06). C F55L.L16 1043 568 649< = emi sa ry with plural. Counted from C.
+- **Perdido** (S123 and S124, M05, M07). A 423 734 then 51 or 57. C 422? 734 then 61 or 51. Remains a hole.
+- **American** (S136 and S137, A 0051). A F51L.L11 1565 1101 = America N, both settled. Counted from A.
+- **aggrandizement** (S146, N05). C F55R.L15 21[c] 829 733 966[55] 937, with 829 to 820 for ran under the one-digit rule. Counted from C.
+- **faculties** (S183, N07). C F56L.L12 1204 1177 115[5] = fac ult iest less t. Counted from C.
+- **value** (S209, M03, M04). C F56L.L27 and A F52L.L04 1154 1158 = val ve, U/V interchangeable. Counted from C.
+- **usurpation** (S226, N03, N04). The letters represented by group 414 remain uncertain in both witnesses. Remains a hole.
+- **guaranteed** (S241, N09, N10). C F56R.L17 supplies 338 for gu, then B 980 973 1020[c]. Counted from B+C.
+
+The six supported words leave 41 holes in the collated letter. The Claiborne check also located the clear word
+*are* between 129 and 1409 on T260 roll 8 image 0409, and group 936 (men) after eighty on 0045. No separate
+gloss of 936 is clear on the film. See the key at 636. Neither change affects the Morris figures.
 
 ### Seven positions in the proposal, rechecked 20 December
 
@@ -1187,7 +1232,7 @@ the key file and the hole in the reading. No key value was changed.
 - 1065 968 (F39.L23 group 21, letter of 4 Jan 1814, copy B; S086) - read: 1065 968 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 1066 9 (SSSU S), reader 2 1066 9 (SSLL S); not settled (partial: edge, blot or not found); word "and / corruption": HOLE.
 - 855 1351 (F39.L24 group 1, letter of 4 Jan 1814, copy B; S087) - read: 855 1351 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 855 1357 (SSS SSSL), reader 2 865 1351 (SLS SSSL); not settled (readers differ); word "treason": CLAUSE, HOLE.
 - 568 (F39.L24 group 9, letter of 4 Jan 1814, copy B; S088) - read: 568 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 518 (SLS), reader 2 568 (SUS); not settled (readers differ); word "said": HOLE.
-- 512 7 (F39.L25 group 4, letter of 4 Jan 1814, copy B; S089) - read: 512 7 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 5127 (SSSS), reader 2 5127 (SSSL); not settled (readers differ); word "Caracas": HOLE.
+- 512 7 (F39.L25 group 4, letter of 4 Jan 1814, copy B; S089) - read: 512 7 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 5127 (SSSS), reader 2 5127 (SSSL); not settled (uncertain division); word "Caracas": HOLE.
 - 1351 (F39.L25 group 13, letter of 4 Jan 1814, copy B; S090) - read: 1357; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); both readers 1357; word "Madison": SLIP.
 - 1001 (F39.L25 group 24, letter of 4 Jan 1814, copy B; S091) - read: 1001 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 1000 (SSSU), reader 2 1000 (SSSL); not settled (partial: edge, blot or not found); word "expressive": HOLE.
 - 725 (F39.L26 group 3, letter of 4 Jan 1814, copy B; S092) - read: 726; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); both readers 726; word "deep": HOLE (deep is the whole-word group 725).
@@ -1295,7 +1340,7 @@ the key file and the hole in the reading. No key value was changed.
 - 1157 (F53R.L13 group 9, letter of 4 Jan 1814, copy B; S194) - read: 1157; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); both readers 1157; word "vulgarities": SLIP.
 - 35 (F53R.L14 group 5, letter of 4 Jan 1814, copy B; S195) - read: 35 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 85 (US), reader 2 85 (SS); not settled (same digits, a digit marked U); word "scandalous": SLIP.
 - 764 (F53R.L14 group 9, letter of 4 Jan 1814, copy B; S196) - read: 704; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); both readers 704; word "degradation": SLIP.
-- 532 (F53R.L14 group 26, letter of 4 Jan 1814, copy B; S197) - read: 532 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 52 (SUS), reader 2 532 (SUS); not settled (readers differ); word "catholic": CLAUSE.
+- 532 (F53R.L14 group 26, letter of 4 Jan 1814, copy B; S197) - read: 532 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 5?2 (SUS), reader 2 532 (SUS); not settled (readers differ); word "catholic": CLAUSE.
 - 104 (F53R.L15 group 4, letter of 4 Jan 1814, copy B; S198) - read: 1004; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); both readers 1004; word "apostolic": HOLE.
 - 1284 (F53R.L15 group 13, letter of 4 Jan 1814, copy B; S199) - read: 1284 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 128 (SSS), reader 2 1284 (SSSU); not settled (partial: edge, blot or not found); word "subject": HOLE.
 - 164 (F53R.L15 group 19, letter of 4 Jan 1814, copy B; S200) - read: 164 kept with [?]; checked: image (two blind readers, 19 Dec 2026), transcription (copies C and A where B gives no word); reader 1 164 (SLU), reader 2 164 (SLU); not settled (same digits, a digit marked U); word "authority": CLAUSE.

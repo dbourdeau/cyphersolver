@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decode650
 
 target = Path(__file__).resolve().parents[2]
@@ -19,7 +20,7 @@ documents = {d['id']: d for d in profile['documents']}
 records = {t['doc']: t for t in profile['outcome']['texts'] if isinstance(t['doc'], str)}
 copies = {
     '1813-12-17_Triplicate': ('reading_this_copy.txt', 'reading_marked.txt', {'M37': 47}),
-    '1814-01-04': ('reading_copyB_alone.txt', 'reading_three_copy_marked.txt', {'C': 116, 'A': 2, 'B+C': 6}),
+    '1814-01-04': ('reading_copyB_alone.txt', 'reading_three_copy_marked.txt', {'C': 120, 'A': 3, 'B+C': 7}),
     '1814-01-14_Triplicate': ('reading_this_copy.txt', 'reading_marked.txt', {'Dup': 16, 'Orig': 3}),
 }
 
@@ -34,6 +35,10 @@ def verify(folder, doc):
     decode = subprocess.check_output([sys.executable, '-B', decode650.__file__, f])
     assert decode.decode('utf-8').splitlines() == (folder / 'line_by_line_decode.txt').read_text(encoding='utf-8').splitlines(), folder
     counts = Counter(token[0] for _, tokens in decode650.load(f) for token in tokens)
+    unusual = [(label, t[1]) for label, tokens in decode650.load(f)
+               for t in tokens if t[0] == 'code' and not 1 <= t[1] <= 1600]
+    expected = [('F52R.L05', 1832), ('F53L.L15', 1856)] if doc == 'f0039' else []
+    assert unusual == expected, (folder, unusual)
     groups = counts['code'] + counts['cut']
     assert groups == documents[doc]['length']['tokens'], (folder, groups)
     sigla = r'<(M37|Dup|Orig|C|A|B\+C)>'

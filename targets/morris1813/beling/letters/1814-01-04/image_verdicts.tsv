@@ -90,7 +90,7 @@ S085	F39.L23	16	1185	f39-diff:target=1185|helper=1186	1186	SSSL	1186	SSSL	settle
 S086	F39.L23	21	1065 968	f39-diff:target=1065 968|helper=1066 9?	1066 9	SSSU S	1066 9	SSLL S	not settled (partial: edge, blot or not found)	and / corruption	HOLE
 S087	F39.L24	1	855 1351	f39-diff:target=855 1351|helper=865 1357	855 1357	SSS SSSL	865 1351	SLS SSSL	not settled (readers differ)	treason	CLAUSE, HOLE
 S088	F39.L24	9	568	f39-diff:target=568|helper=518?	518	SLS	568	SUS	not settled (readers differ)	said	HOLE
-S089	F39.L25	4	512 7	f39-diff:target=512 7|helper=5127?	5127	SSSS	5127	SSSL	not settled (readers differ)	Caracas	HOLE
+S089	F39.L25	4	512 7	f39-diff:target=512 7|helper=5127?	5127	SSSS	5127	SSSL	not settled (division into two groups uncertain)	Caracas	HOLE
 S090	F39.L25	13	1351	f39-diff:target=1351|helper=1357	1357	SSSL	1357	SSSL	settled	Madison	SLIP
 S091	F39.L25	24	1001	f39-diff:target=1001|helper=1000	1000	SSSU	1000	SSSL	not settled (partial: edge, blot or not found)	expressive	HOLE
 S092	F39.L26	3	725	f39-diff:target=725|helper=726	726	SLL	726	LSL	settled	deep	HOLE (deep is the whole-word group 725)
@@ -198,7 +198,7 @@ S193	F53R.L12	4	470	post-decode:470>476	470	SSU	476	SSL	not settled (readers dif
 S194	F53R.L13	9	1157	post-decode:1157>1151	1157	SSSL	1157	SSSL	settled	vulgarities	SLIP
 S195	F53R.L14	5	35	pre-decode-twin:R1=35|R2=85	85	US	85	SS	not settled (same digits, a digit marked U)	scandalous	SLIP
 S196	F53R.L14	9	764	mark[?];pre-decode-twin:R1=74?|R2=704	704	SLS	704	SLS	settled	degradation	SLIP
-S197	F53R.L14	26	532	mark[?];pre-decode-twin:R1=532?|R2=582?	52	SUS	532	SUS	not settled (readers differ)	catholic	CLAUSE
+S197	F53R.L14	26	532	mark[?];pre-decode-twin:R1=532?|R2=582?	5?2	SUS	532	SUS	not settled (readers differ)	catholic	CLAUSE
 S198	F53R.L15	4	104	coldcheck:mine=1004	1004	SSLS	1004	SSLS	settled	apostolic	HOLE
 S199	F53R.L15	13	1284	pre-decode-twin:R1=1284|R2=128	128	SSS	1284	SSSU	not settled (partial: edge, blot or not found)	subject	HOLE
 S200	F53R.L15	19	164	mark[?]	164	SLU	164	SLU	not settled (same digits, a digit marked U)	authority	CLAUSE
