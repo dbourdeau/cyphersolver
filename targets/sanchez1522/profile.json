@@ -1053,7 +1053,7 @@
       "date": "2026-12-20",
       "kind": "reading",
       "result": "partial",
-      "what": "R9655 decoded (dec2026/decode_signs.py, R9655_decode.txt) and read (R9655_reading.txt, R9655_en.md): 102 of 157 cipher words sure (65.0%), 44 probable, 2 restored, 9 unresolved; every sentence builds. Bergenroth's CSP 500 abstract ('another nuncio ... formerly had a mission to Spain from Pope Leo') agrees. Counted once with R9651's postscript: fraction_read 0.746 -> 0.744 (5,308/7,135).",
+      "what": "R9655 decoded (dec2026/decode_signs.py, R9655_decode.txt) and read (R9655_reading.txt, R9655_en.md): 102 of 157 cipher words sure (65.0%), 44 probable, 2 restored, 9 unresolved; every sentence builds. Bergenroth's CSP 500 abstract ('another nuncio ... formerly had a mission to Spain from Pope Leo') agrees. Counted once with R9651's postscript: with tac = escrive also filling R9607 65v.23 and 66v.06 (1,130 -> 1,132 sure), fraction_read 0.746 -> 0.744 (5,310/7,135).",
       "technique": [
         "manual reconstruction"
       ]
@@ -1081,7 +1081,7 @@
     "class": "read in part",
     "fraction_read": 0.744,
     "fraction_read_method": "measured",
-    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,130/1,554, R9610 693/1,137, R9640 712/1,200, R9647 666/1,072, R9655 102/157 (with R9651's postscript, its second copy, counted once) = 5,308/7,135 = 0.744. R9593, R9653 and R9637 are decoded, not read, and not counted. Before R9655 was added (same day): 5,206/6,978 = 0.746; same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 38 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md), and R9651's 8 November letter is not read.",
+    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,132/1,554 (tac = escrive at two places, later 20 Dec), R9610 693/1,137, R9640 712/1,200, R9647 666/1,072, R9655 102/157 (with R9651's postscript, its second copy, counted once) = 5,310/7,135 = 0.744. R9593, R9653 and R9637 are decoded, not read, and not counted. Before R9655 and tac were added (same day): 5,206/6,978 = 0.746; same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 38 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md), and R9651's 8 November letter is not read.",
     "key": "partial",
     "verification": [
       "key confirms",
@@ -1123,7 +1123,7 @@
       {
         "item": "R9607, R9610, R9614, R9640, R9647: code groups absent from the key (about 120 groups, 235 places, some of them spelled fragments counted as groups; list by dec2026 count)",
         "blocker": "open-codes",
-        "detail": "20 Dec 2026: 46 places filled with values from R9613's decipherment (dec2026/README.md); 24 places where those values do not build the sentence left open; the rest are groups met once or twice with no decipherment (lif, dud, lud, dug, him, nof, tac, vug, sod, seb ...)"
+        "detail": "20 Dec 2026: 46 places filled with values from R9613's decipherment (dec2026/README.md); 24 places where those values do not build the sentence left open; the rest are groups met once or twice with no decipherment (lif, dud, lud, dug, him, nof, vug, sod, seb ...); later on 20 Dec 2026 tac = escrive filled R9607 65v.23 and 66v.06 (three other tac places left)"
       },
       {
         "item": "R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w} probable) or reading only after one sign is relabelled ({w†})",
@@ -1347,10 +1347,10 @@
           "date": "2026-11-12",
           "note": "dudout/R9607_reading.md read as Spanish sentences, line by line, from a blind sign transcription decoded with key_codes.tsv unchanged: 1,121 sure, 116 probable (look-alike signs r/y, s/t, f/s, m/r, d/e resolved by sense), 2 restored, 316 unresolved of 1,555 words: 72.1 % sure only by the README rule, 79.5 % in the contributor's sure + probable count (read in part either way). Sentences build on every page (e.g. 'Arman todavia galeras y hasta agora han armado aqui ... sin las que arman en Candia'; 'los de esta republica me han enbiado ... la minuta de lo que han escrito ...; esta bien conforme a aquello'); the unresolved runs are scattered, mostly spelled words mis-transcribed on look-alike signs."
         },
-        "note": "Key validated on a held-out passage of R9632 by one pre-registered measure (PASS, z = 5.68, dudout/protocol/). No decipherment imaged on the record; not in CSP Spain 2. 20 Dec 2026 (dec2026/README.md): 10 code-group holes filled by key values entered from R9614 x R9613's decipherment (alphabetical slot checked): 1,130 sure of 1,554 words = 72.7% (delta on the recorded 1,121/1,555; the values are not covered by the R9632 held-out test).",
-        "read_share": 0.727,
+        "note": "Key validated on a held-out passage of R9632 by one pre-registered measure (PASS, z = 5.68, dudout/protocol/). No decipherment imaged on the record; not in CSP Spain 2. 20 Dec 2026 (dec2026/README.md): 10 code-group holes filled by key values entered from R9614 x R9613's decipherment (alphabetical slot checked): 1,130 sure of 1,554 words = 72.7% (delta on the recorded 1,121/1,555; the values are not covered by the R9632 held-out test). Later on 20 Dec 2026: tac = escrive (entered from R9651's clear copy of R9655's sentence) fills 'me <tac> Prospero' at 65v.23 and 66v.06: 1,132 sure of 1,554 = 72.8%; its three other tac places (66r.12, 67r.05, 67r.14) stay holes.",
+        "read_share": 0.728,
         "cipher_words": 1554,
-        "holes": 424
+        "holes": 422
       },
       {
         "doc": "R9610",
