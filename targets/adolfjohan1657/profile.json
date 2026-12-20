@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "adolfjohan1657",
+ "title": "Prince Adolf Johan of Pfalz-Zweibrücken to Count Magnus Gabriel De la Gardie, Elbing & Marienburg, November 1657 and April 1658 (Riksarkivet E 1329, R7000017): two bare German dispatches in the Royal Swedish +37/+28 homophonic matrix",
+ "documents": [
+  {
+   "id": "R7000017_00178-00181",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, De la Gardieska samlingen, SE/RA/720222/01/C/I/E 1329, digitized volume R7000017, images 00177–00182 (cipher on 00178–00181)",
+   "date": "6/16 November 1657",
+   "year": 1657,
+   "country": "Sweden",
+   "route": "Elbing (Royal Prussia) -> Reval (Livonia, endorsed received 3 Feb 1658)",
+   "places": {
+    "from": "Elbing",
+    "to": "Reval"
+   },
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Completely bare: no contemporary Translat or interlinear gloss accompanies this dispatch."
+   },
+   "length": {
+    "tokens": 787,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_elbing_1657.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF full-resolution scans of R7000017 (images 00178–00181, Public Domain Mark)",
+    "image_quality": "good",
+    "notes": "AI-only visual transcription directed by Viktor Kvant; no independent human eye-check."
+   }
+  },
+  {
+   "id": "R7000017_00293-00294",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, De la Gardieska samlingen, SE/RA/720222/01/C/I/E 1329, digitized volume R7000017, images 00293–00295 (cipher on 00293–00294)",
+   "date": "15/25 April 1658",
+   "year": 1658,
+   "country": "Sweden",
+   "route": "Marienburg (Royal Prussia) -> Livonia (endorsed received 7 May 1658)",
+   "places": {
+    "from": "Marienburg",
+    "to": "Reval"
+   },
+   "language": "German",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Completely bare: no contemporary Translat or interlinear gloss accompanies this dispatch; lower-right edge of image 00294 has physical paper loss."
+   },
+   "length": {
+    "tokens": 327,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_marienburg_1658.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF full-resolution scans of R7000017 (images 00293–00294, Public Domain Mark)",
+    "image_quality": "fair",
+    "notes": "AI-only visual transcription directed by Viktor Kvant; only intact ink tokens transcribed (physical right-margin paper tears on 00294 marked [torn])."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Royal Swedish Chancery +37/+28 homophonic letter alphabet of 80 active codes across bands 4–20, 31–50, 63–87, 91–108, interspersed with single- and double-code inter-band gap nulls (1–3, 21–29, 51–59, 109–112, 119). Sibling variant of targets/kock1655/key.tsv: agrees on 77 of 79 shared numeric codes but differs directly on two attested cells (27=NULL vs. kock1655 27=i across 11 Elbing word-boundary positions; 109=NULL vs. kock1655 109=ö across 10 Elbing/Marienburg word-boundary positions, with actual ö at 40 and 77) and deploys inter-band gap nulls 21–29 and 51–59 actively.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 94,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Sibling +37/+28 Swedish royal chancery family documented in targets/cantersten1648, targets/kock1655, targets/lilliecrona1657, and targets/ralamb1657, plus the author's companion 1659 sister-volume report (Zenodo 10.5281/zenodo.25376650); no prior solution or catalogue entry existed for E 1329 / R7000017.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-18",
+  "human_role": "Viktor Kvant directed archival discovery in Riksarkivet E 1329, scoping, and historical framing; AI agents transcribed the full-resolution IIIF scans, applied and verified the sibling +37/+28 matrix (confirming 9/9 previously unattested matrix-rule codes and 2 cell differences from kock1655), ran in-repository de-1640s validation (docs/_validate.py), and produced the readings, word ledger, English translations, and replay verifier.",
+  "models": [
+   "Antigravity AI agent session (run by Viktor Kvant)"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "sibling key",
+   "technique": [
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Applied the +37/+28 Royal Swedish Chancery homophonic alphabet and inter-band gap-null model to the two bare 1657–1658 dispatches in E 1329 (R7000017), directly attesting all 9/9 previously predicted matrix_rule codes (44=z, 68=h, 77=ö, 81=z, 91=c, 95=b, 97=o, 98=u, 108=i) and verifying 1,114/1,114 (100.00%) intact tokens.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "In-repository statistical validation via python3 docs/_validate.py adolfjohan1657 on validation.tsv (1,114 read tokens, 0 unread, 94 types, 993 letters, period model de-1640s): reading -2.143 (polyphony 0.0), random keys (n=200) -6.233 ± 0.467 (max -5.184, z = 8.8, p = 0.005), shuffled refit (n=6) -3.461 ± 0.038 (max -3.434, z = 34.7), annealer power -2.760; verdict: pass. Span-by-span word ledger (word_ledger.tsv) verified by verify_replay.py: 101/101 Elbing and 35/43 Marienburg (136/144 = 94.4%).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "Applied the known Royal Swedish Chancery +37/+28 homophonic table (targets/kock1655/key.tsv and targets/cantersten1648/), confirming 2 directly conflicting cells (27=NULL, 109=NULL vs. kock1655 27=i, 109=ö), active inter-band gap nulls (21–29, 51–59), and 9/9 matrix-rule cells across 1,114 bare tokens; verified in-repository by docs/_validate.py (de-1640s, verdict pass, z = 8.8 random keys, z = 34.7 shuffled refit).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.944,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "136 of 144 cipher words read across both dispatches (94.4%, tabulated in word_ledger.tsv and verified by verify_replay.py): 101/101 (100.0%, 0 holes) in Dispatch A (Elbing 6/16 Nov 1657) and 35/43 (81.4%, 8 physical torn-margin lacunae on image 00294) in Dispatch B (Marienburg 15/25 Apr 1658); 1,114/1,114 (100.00%) intact tokens decoded.",
+  "first_break": true,
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "new cipher with solution",
+    "note": "archival discovery in Riksarkivet E 1329 (R7000017), transcription, sibling +37/+28 key verification (confirming 9/9 predicted matrix codes and 2 cell diffs vs. kock1655), word ledger, readings, English translations, and in-repo de-1640s validation (with AI agents; Zenodo 10.5281/zenodo.25377845)",
+    "date": "2026-12-18"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "8 partially truncated cipher words along the torn right margin of R7000017_00294",
+    "blocker": "illegible",
+    "detail": "physical paper loss on the outer edge of image 00294 (listed in word_ledger.tsv); all 327 intact ink tokens on 00293–00294 are decoded 100%"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "R7000017_00178-00181",
+    "label": "Prince Adolf Johan to Count Magnus Gabriel De la Gardie, Elbing, 6/16 November 1657",
+    "transcription": "transcription_elbing_1657.txt",
+    "decryption": "decryption_elbing_1657.txt",
+    "reading": "reading_elbing_1657.md",
+    "translation": "translation_elbing_1657.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 1.0,
+    "cipher_words": 101,
+    "holes": 0,
+    "summary": "Reports Imperial General Raimondo Montecuccoli lifting the blockade of Thorn due to hunger and epidemic disease killing 20–30 soldiers daily, warns of a Habsburg-Polish junction with Stefan Czarniecki to aid Denmark, notes King John II Casimir's departure from the Bromberg conference to Posen, tracks Czarniecki's raid across the Oder at Göritz into Pomerania and King Karl X Gustav's counter-march with 3,000 cavalry from Holstein, and dismisses rumors of a Livonian reverse against Muscovy."
+   },
+   {
+    "doc": "R7000017_00293-00294",
+    "label": "Prince Adolf Johan to Count Magnus Gabriel De la Gardie, Marienburg, 15/25 April 1658",
+    "transcription": "transcription_marienburg_1658.txt",
+    "decryption": "decryption_marienburg_1658.txt",
+    "reading": "reading_marienburg_1658.md",
+    "translation": "translation_marienburg_1658.md",
+    "language": "de",
+    "state": "read in part",
+    "read_share": 0.814,
+    "cipher_words": 43,
+    "holes": 8,
+    "summary": "Warns immediately after Roskilde that Habsburg Austria rejects French mediation (sub Galliae mediatione), that Muscovy's envoy urges Poland not to negotiate with Sweden before a Polish-Russian peace, and that Imperial diplomat Baron Franz Paul von Lisola (Isola) is working to derail secret Swedish-Polish talks while Karl X Gustav holds the army in Jutland under Reichsadmiral Wrangel."
+   }
+  ],
+  "key_file": "key.tsv",
+  "provenance": "contributed",
+  "notes": "First decipherment of the bare 1657–1658 dispatches in Riksarkivet E 1329 (R7000017); held at read in part pending independent maintainer reading_review and due to physical paper loss on the right margin of image 00294."
+ }
+}
