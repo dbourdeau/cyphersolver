@@ -79,7 +79,7 @@ Ciphertext-only: no crib, no key, no clear copy. Claude Opus 5.5.
    10r L07, L25, L29; `#` = e (tienen) and q (q-u-itar, q-u-ien, q-u-al); `ff` = i/e; `V` = rr (Fe-rr-ara, Nava-rr-o);
    `o^` = ie (qualquiera). Soria's key A of 1523 has the same kind of variant (P = a/g, targets/soria1523).
    `11`, `g#`, `-o-` open and close each cipher run (9r: "por via de | Ferrara |"); g# is also ha in the text
-   (a ha-zia = hazia). Lannoy's cipher has such markers (Kolosova 2017 p. 64).
+   (a ha-zia = hazia). Lannoy's cipher has such markers (Kolosova 2016 p. 64).
 6. **Reading and measure.** `reading_aligned.txt` (run by run), aligned to the decode token by token by
    `solve/measure.py`: **2332 of 2441 counted cipher tokens read = 95.5%** (frame marks not counted; doubtful
    words [?], unvalued groups and signs unread). Running text with the clear passages `reading.md`, translation
@@ -145,7 +145,7 @@ Our look (15 Dec 2026, an AI agent for the maintainers, one reader, crops of the
 ## Escalation
 - [x] siblings: no other Soria-Lannoy letter in the Estense record or on DECODE; the five other Soria records in the Estense (Lettera L cc. 1-8: to Ferrante Gonzaga 1534, 1539, 1541, to Giovanni Mahona 1541; Gonzaga's draft to Soria 1539) hold no cipher at all, only clear Italian and Spanish; Lannoy's replies of 13 and 25 Apr 1527 (CSP Spain III.2 nos. 49, 54) survive only as clear copies in RAH Salazar A-40
 - [x] clear-pages: the clear passages of the letter itself used as context (Bracamonte, galleys, Savona); no decipherment on the leaves
-- [x] known-keys: Soria's keys A and B (targets/soria1523), Lannoy's Ko.5 (Kolosova 2017), the BRAH 9/15 key book (R9815-R9832): none fits
+- [x] known-keys: Soria's keys A and B (targets/soria1523), Lannoy's Ko.5 (Kolosova 2016), the BRAH 9/15 key book (R9815-R9832): none fits
 - [x] print: CSP Spain III.2 Feb-Apr 1527, Villa's Memorias (1875) index, Tomokiyo spanish2.htm (Galende Diaz 1992): no copy or key
 - [x] key-rebuild: letter key recovered ciphertext-only by joint annealing; code groups valued by context
 - [x] retry: every unread group run again through solve/kwic.py with the full key; images checked for 10r L07, L17-18, L25, L29 and 9v L08, L11
