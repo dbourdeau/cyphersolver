@@ -50,10 +50,10 @@ National Archives (US), RG 360, Papers of the Continental Congress, item 51 (Int
 
 ## Printed calendars
 
-- Douglas Brymner, Report on Canadian Archives 1887, Haldimand Collection calendar, B.148: English summaries of Clinton, 22 Feb 1782 (p. 8, "The cypher of this letter. 11") and Carleton, 25 Sep 1782 (p. 102), and the entry "Carleton to Haldimand. Letter in cypher" for the 6 Sep duplicate.
-- Douglas Brymner, Report on Canadian Archives 1885, calendar of B.146: summary of Carleton, 6 Sep 1782.
+- Douglas Brymner, Report on Canadian Archives for 1887 (printed 1888; Internet Archive `cihm_57145`), Haldimand Collection calendars of B.146, B.147 and B.148. B.148: English summaries of Clinton, 22 Feb 1782 (p. 8, "The cypher of this letter. 11") and Carleton, 25 Sep 1782 (p. 102), and the entry "Carleton to Haldimand. Letter in cypher" for the 6 Sep duplicate.
+- Douglas Brymner, Report on Canadian Archives 1885, calendar of B.146: summary of Carleton, 6 Sep 1782. Not checked (20 Dec 2026): the B.146 calendar seen is the one in the Report for 1887 ("The expedition under Potter laid aside", OCR of `cihm_57145`).
 
-Both read in the archive.org OCR texts; summaries only, no full text and no cipher figures.
+Read in the archive.org OCR texts; summaries only, no full text and no cipher figures.
 
 ## Other printed texts (checked 13 Nov 2026 in Internet Archive OCR; copies in the workspace, not in the repository)
 

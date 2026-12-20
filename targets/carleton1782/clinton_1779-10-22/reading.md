@@ -9,6 +9,12 @@ rests on a doubtful sign (note); words in the clear in the cipher in *italics*. 
 count of line 6. 6-9 occurs three times in the letter and wants f each time. Before this they were marked {F}rom,
 {f}rontiers, {f}{l}eet. The other eleven marks stand. Count: 222 of 233 words sure (95.3%), 11 holes.
 
+**Recount, 20 Dec 2026 (coordinator's decision, NOTES.md "Maintainer decisions, 20 Dec 2026").** A supplied letter is a
+hole (README Conventions: `actu[al]`), so *move[ments]* (p. 122), where the cipher has only *move*, is a hole as well: 221 of 233
+words sure (94.8%), 12 holes; read in part, under the 95% bar. The three doubtful signs of p. 121 (*fleet*, *missing*, *demand*)
+were settled on the image by Brice Dudout's blind plate review of 4 Dec 2026 (`p121/PLATE_REVIEW_2026-12-04.md`: 55, 88 and
+1-11, with 3 of 3 hidden controls right), so their `?` marks are taken off; they are read.
+
 ## p. 120 (opening)
 
 I was favored with your Letters of the *19th July* by the Matross of the Artillery. There are now no hopes of
@@ -24,10 +30,10 @@ where it has "disappointed as my". *th{e}* (by the negociation) decodes *tee*; *
 
 ## p. 121 (middle of the letter; transcribed 4 Dec 2026)
 
-would have amounted to rather more tha{n} your demand?. They sailed under con{v}oy of the Renown, but unfortunately met with
-a violent storm which dispersed the fleet? and damaged the ships. The Renown has since returned here with seven companies
+would have amounted to rather more tha{n} your demand. They sailed under con{v}oy of the Renown, but unfortunately met with
+a violent storm which dispersed the fleet and damaged the ships. The Renown has since returned here with seven companies
 and some convalescents of the forty fourth, and some part of the Regiment of Loosberg; but the whole of the Regiment of
-{K}nyphausen and the remainder of the British are missing?. From the present situation of affairs Georgia will be
+{K}nyphausen and the remainder of the British are missing. From the present situation of affairs Georgia will be
 e{x}posed to great danger unless South Carolina is reduced; {h}aving therefore
 
 Notes: the cipher has *would have amounted* where the clear copy has "would with the 650 Recruits and Artillery from
@@ -36,8 +42,8 @@ Europe have amounted". These eight words are not in the cipher, since p. 120 end
 decodes *conhoy*: both groups are plain, so these are slips of the encoder. *{K}nyphausen* decodes *anyphausen*: the k
 of that line is two places further on. *From* decoded *nrom* on the frozen key, as the f of *frontiers* and *fleet* does on p. 122 (read on the post-test key since 20 Dec 2026, above).
 *e{x}posed* decodes *eyposed*: the group has no line number and its second figure is unclear. *{h}aving* falls in a cell
-the frozen key leaves open. Three words rest on a doubtful sign, read alike by both blind passes: *fleet?* and *missing?*
-(a doubled place, ee and ss) and *demand?*. The groups and the details are in `README.md` and `decryption.tsv`.
+the frozen key leaves open. Three words rested on a doubtful sign, read alike by both blind passes: *fleet* and *missing*
+(a doubled place, ee and ss) and *demand*; all three were settled by the blind plate review of 4 Dec 2026 (20 Dec 2026: marks taken off). The groups and the details are in `README.md` and `decryption.tsv`.
 
 ## p. 122 (end of the letter and P.S.)
 

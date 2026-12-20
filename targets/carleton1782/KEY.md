@@ -11,7 +11,7 @@ One message mixes three kinds of unit:
 ## Files
 
 - `key/armylist_titlepage_1778.txt`: the title page as lined in the 1778 edition (Internet Archive `listofgeneralfie00grea`). Lines 1-27 are attested by Haldimand's worked examples (B.147 pp. 402-405); lines 28-29 were inferred from his "1 to 29" and are now used in the 25 Sep 1782 letter (principal, Irwin, plan, new). The file is byte-identical to the copy frozen for the test (`carleton_1782-09-25/preclear/evidence/`).
-- `key/word_codes.tsv`: every word code seen in the three letters (174), each reading with its count per letter, a `conflict` mark where the readings differ beyond case, and `status`: frozen before the 25 Sep test (the 100 Clinton codes, 21 of them qualified; 43-19 and 22-19 carry their post-test notes), from the 6 Sep alignment only, or post-clear association from the 25 Sep letter (not tested).
+- `key/word_codes.tsv`: every word code seen in the three letters (174), each reading with its count per letter, a `conflict` mark where the readings differ beyond case, and `status`: frozen before the 25 Sep test (the 100 Clinton codes, 21 of them qualified; 43-19 and 22-19 carry their post-test notes), from the 6 Sep alignment only, or post-clear association from the 25 Sep letter (not tested). Column `value_20dec` (20 Dec 2026) is the value the strict count uses for each code: the one reading, the chosen value of a code whose readings differ (forms joined by | are one word, abbreviated or in full), or `hole`; `measure_strict.py` reads it from here.
 - `carleton_1782-09-25/preclear/evidence/clinton_word_constraints.tsv`: the frozen table exactly as used for the prediction.
 
 ## What the code table is not

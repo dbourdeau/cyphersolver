@@ -4,7 +4,7 @@
  "title": "New York, 25 September 1782: the opening of Carleton's cipher to Haldimand",
  "caption": "The first columns of Carleton's letter of 25 September 1782 (B.148 p. 123, the Canadian Archives transcript of BL Add MS 21808 fo. 124, LAC reel H-1649 frame 1205): word codes and words spelled on the Army List title page.",
  "unit": "pairs",
- "key_note": "Two kinds of pair: a spelled pair is line-letter on the title page of the Army List (one letter); a plain pair is one word of a code sheet in letter columns (row-column, the column being the first letter of the word), rebuilt here from the clear copies. Code words are shown from the rebuilt table; the o of incursions is the encoder's slip (26-12 for 26-13). In Susquehannah the encoder writes q with the u cell (26-8); this copy has 26-9 (n) where the second cipher copy has 26-8.",
+ "key_note": "Two kinds of pair: a spelled pair is line-letter on the title page of the Army List (one letter); a plain pair is one word of a code sheet in letter columns (row-column, the column being the first letter of the word), rebuilt here from the clear copies. Code words are shown from the rebuilt table; the o of incursions is the encoder's slip (26-12 for 26-13). In Susquehannah the encoder writes q with the u cell (26-8); this copy has 26-9 (n) where the second cipher copy has 26-8. Three code words are marked uncertain and are holes in the count, because the clear copies here give another word than the table: 41-9 indian (Indians in the 6 September letter), 13-14 on (clear copies near), 22-19 thence (clear copies there).",
  "tokens": [
   {
    "g": "16-31",
@@ -311,7 +311,7 @@
   {
    "g": "41-9",
    "p": "indian",
-   "cls": "code",
+   "cls": "unc",
    "w": 1
   },
   {
@@ -710,7 +710,7 @@
   {
    "g": "13-14",
    "p": "on",
-   "cls": "code",
+   "cls": "unc",
    "w": 1
   },
   {
@@ -928,7 +928,7 @@
   {
    "g": "22-19",
    "p": "thence",
-   "cls": "code",
+   "cls": "unc",
    "w": 1
   }
  ]

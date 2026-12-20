@@ -67,6 +67,9 @@ letters are marked `{x}` in 14 words (3, 6 and 5), and three words of p. 121 res
 counted two places early as the learned 6-10 i already shows; 6-9 wants f at all three of its uses), From, frontiers
 and fleet read, so 222 of 233 are sure (95.3%), 11 marked (3, 5 and 3); decryption `decryption_key3.tsv`. The frozen
 key and the measured test are unchanged.
+**Recount, 20 Dec 2026** (coordinator's decision): *move[ments]* on p. 122 has supplied letters, a hole by README
+Conventions, so 221 of 233 are sure (94.8%), 12 holes: read in part. The doubtful signs of *fleet*, *missing* and *demand* are
+settled by the blind plate review (`p121/PLATE_REVIEW_2026-12-04.md`) and read.
 `CLEAR_COPY.md`: our reading of pp. 134-135. A model's transcription and reading: no person has checked them.
 
 ## p. 121 (added 4 Dec 2026)
