@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "target": "b5652",
+  "title": "Judaeo-Arabic family letter with Hebrew Proverbs and possible cipher, John Rylands Library Genizah B 5652",
+  "documents": [
+    {
+      "id": "B5652",
+      "read": "not read",
+      "shelfmark": "John Rylands Library, Genizah B 5652; PGP 32630; catalogue 3860",
+      "date": "Undated Geniza; 11th-12th century by hand (unassessed)",
+      "year": "unknown",
+      "country": "Egypt",
+      "route": "unknown",
+      "language": "Judaeo-Arabic and Hebrew",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": ["none"],
+        "source": "No clear copy or decipherment of the cipher candidates found. Ordinary Hebrew and Judaeo-Arabic passages are present on the leaf."
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "symbols",
+        "measured": false
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Manchester Luna IIIF recto and verso at native 5350 x 4017 pixels; transcription.txt",
+        "image_quality": "good",
+        "notes": "Orientation-separated partial transcription only. The Proverbs 3:13 anchor and two Judaeo-Arabic words are secure; the main letter, recto foot and smaller inscriptions remain untokenised. No cipher-token count is claimed; the cipher read share is zero because no token was decoded."
+      }
+    }
+  ],
+  "system": {
+    "types": ["undetermined"],
+    "summary": "The Manchester catalogue associates residual ring-ended and other signs with the K24.19 cipher family, but ordinary writing and cipher candidates have not yet been separated sign by sign.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": "unknown",
+    "diacritics": {"used": "unknown"},
+    "homophones": {"used": "unknown"},
+    "nomenclator": {"present": "unknown"},
+    "nulls": {"present": "unknown"},
+    "key_order": "unknown",
+    "word_division": "unknown",
+    "doubled_letters": "unknown",
+    "sibling_key": "Bohak 2010 fig. 3 prints the 22-sign K24.19 alphabet. Visual shape-class parallels were noted, but no sign-to-value correspondence was established or applied to B 5652.",
+    "notes": "The extent of genuine cipher on the leaf remains undetermined; some shapes may be ordinary Hebrew-script writing."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No reading of B 5652 found in PGP 32630, Bohak 2010 or the searches recorded in the catalogue vetting. Bohak 2010 does not mention B 5652.",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": ["images", "cleartext context", "published key"],
+    "attack": "none",
+    "human_role": "Ben Hammersley selected catalogue 3860 and supplied the Bohak 2010 PDF.",
+    "tools": [
+      "Manchester Luna IIIF and Princeton Geniza Project records",
+      "pdftotext",
+      "Pillow, NumPy and SciPy line crops and connected-component experiment (segment_foot.py)"
+    ],
+    "models": ["Kimi Code CLI; exact model identifier not exposed by the runtime"],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved PGP 32630, the IIIF manifest and both native-resolution Manchester images; recorded SHA-256 hashes and the CC BY-NC-SA 4.0 image licence.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "literature search",
+      "what": "Read the supplied Bohak 2010 article, including the K24.19 decipherment and fig. 3 key table. Confirmed that B 5652 is absent and found no published reading of it.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Inspected both sides and both verso orientations. Recorded the secure Hebrew Proverbs 3:13 anchor and Judaeo-Arabic בהא ולא; left all unresolved spans explicit in transcription.txt.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "sibling key",
+      "technique": ["key matching"],
+      "what": "Compared Bohak fig. 3 and the K24.19 reference images visually with B 5652. Dotted-circle, ring-ended, X, H and U shape classes have parallels, but no exact sign-to-value table was established and no decode was produced.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "technique": ["other"],
+      "what": "Tried adaptive background subtraction and connected components on the recto foot. The experiment yielded 146 disconnected components rather than a usable sign sequence because of broken strokes, dots and paper damage; automatic boxes were abandoned.",
+      "result": "failed"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "method_basis": "Both images were inspected and a limited clear-text transcription made, but the cipher candidates were not tokenised and neither the Bohak table nor any other key was applied.",
+    "contribution": ["transcription"],
+    "fraction_read": 0,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "transcription.txt: no cipher tokens decoded; clear Hebrew and Judaeo-Arabic words excluded",
+    "verification": ["none"],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "benhammersley",
+        "role": "solution",
+        "note": "Catalogue 3860 attempted: verified sources, partial clear-text transcription and failed recto-foot segmentation record",
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2846",
+        "published": true
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Recto main body, foot and all verso inscriptions beyond the recorded anchors",
+        "blocker": "workable",
+        "detail": "Complete an orientation-separated sign-by-sign transcription, distinguishing ordinary Hebrew-script writing from cipher candidates."
+      },
+      {
+        "item": "Bohak K24.19 comparison key",
+        "blocker": "workable",
+        "detail": "Re-key the faint printed fig. 3 signs against the K24.19 image and printed decipherment before applying values to B 5652."
+      },
+      {
+        "item": "Independent transcription check",
+        "blocker": "workable",
+        "detail": "A blind second reader should reconcile doubtful signs against unoverlaid native-resolution crops."
+      }
+    ],
+    "notes": "Attempted, open. This submission preserves verified sources, a limited partial transcription and a failed segmentation experiment. No decipherment, key application or coherent cipher text is claimed."
+  }
+}
