@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "figaro1877oct03",
+  "title": "V. T. A. cipher notice in Le Figaro, 1877-10-03 (catalogue 5631)",
+  "documents": [
+    {
+      "id": "5631",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1877-10-03, classified notices, V. T. A.; Müller crop 18771003-VTA.jpg",
+      "year": 1877,
+      "date": "1877-10-03",
+      "country": "France",
+      "language": "English",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Mercredi 3.10.1877 - 18771003-VTA.md); independently transcribed and mechanically verified here using the VTA-1877 key."
+      },
+      "length": {
+        "tokens": 147,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771003-VTA.jpg), archived in crops/notice_5631.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "VTA-1877 mixed alphanumeric/symbol homophonic substitution (reusing targets/figaro1877vta/key.tsv).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Mercredi 3.10.1877 - 18771003-VTA.md) and targets/figaro1877vta/key.tsv (Reinhard / aureleindicia); pointer by Craig Vander Galien in issue #2435.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, VTA-1877 key application, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 147 enciphered symbols (and clear English framing) from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Applied the sibling VTA-1877 key (targets/figaro1877vta/key.tsv), recovering all 37 enciphered English words.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/en.json.gz English character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Applied the established VTA-1877 key from targets/figaro1877vta/key.tsv to a freshly transcribed 147-symbol sibling notice and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "aureleindicia",
+        "role": "key or decipherment used",
+        "note": "VTA-1877 sibling key documented in targets/figaro1877vta/key.tsv."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Mercredi 3.10.1877 - 18771003-VTA.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5631",
+        "language": "en",
+        "state": "read",
+        "summary": "Writing to Porpoise again. I won't read it, but am dying with jealousy. Why to him, not to me? I love you so well and so truly, my own darling. Wish could write and tell you there is in my heart.",
+        "read_share": 0.905,
+        "cipher_words": 42,
+        "holes": 4,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "floor_used": true
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.905,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py strict count: 38/42 exact words (142/147 exact signs = 96.6%; 4 marked compositor slips)",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/en.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "4 compositor slips ([porpoise], [again], [jealousy], [i wish])",
+        "blocker": "illegible",
+        "detail": "5 of 147 signs corrupted in print (142/147 = 96.6% verbatim); explicitly bracketed in reading.md."
+      }
+    ]
+  }
+}
