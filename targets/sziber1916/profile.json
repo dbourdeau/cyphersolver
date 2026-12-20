@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "target": "sziber1916",
+  "title": "Árpád Hungarian numeric-punctuation cipher postcard to Margitka Sziber, 25 May 1916 (HCPortal 1173, catalogue 7188)",
+  "documents": [
+    {
+      "id": "hcportal1173",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel collection, HCPortal 1173, cpc_1916-05-25_HU_Mezokovesd_HU_Szomolya_szomolya-37",
+      "date": "1916-05-25",
+      "year": 1916,
+      "country": "Hungary",
+      "route": "Árpád (Mezőkövesd) -> Sziber Margitka kisasszony (Szomolya u.p. Bogács)",
+      "places": {
+        "from": "Mezőkövesd",
+        "to": "Szomolya"
+      },
+      "language": "Hungarian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The card's body is in clear Hungarian; the 30 cipher symbols on the greeting and signature have no clear copy on the card and decode verbatim with the sibling key of targets/sziber1915."
+      },
+      "length": {
+        "tokens": 30,
+        "distinct": 14,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3580/cpc_1916-05-25_HU_Mezokovesd_HU_Szomolya_szomolya-37_adr.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 30 cipher tokens on the top greeting and bottom signature transcribed cleanly from the 3468x2298 master scan."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Shared Hungarian numeric-punctuation substitution on digits 0..9 with dot, comma, and colon modifiers (identical to targets/sziber1915).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": true,
+      "note": "Punctuation modifiers (., ,, :) attached to digits distinguish vowels and consonants."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Downloaded the 3468x2298 master scans of HCPortal 1173 and cropped the greeting and signature lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Applied the sibling key from targets/sziber1915 (catalogue 7187), decoding all 30 cipher tokens verbatim ('Kedves Margitkám!' / 'hű kedvesed (Árpád)').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the Hungarian lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Exact sibling key extension of targets/sziber1915 (HCPortal 1172), matching addressee Margitka Sziber on the postal face and revealing sender Árpád.",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict physical line-word count (5 exact of 5 words = 1.0000)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Independent master-scan transcription, sibling key verification against targets/sziber1915, and 5,000-trial control of HCPortal 1173, with AI assistance (Gemini)."
+      },
+      {
+        "who": "pavuk",
+        "role": "prior solution",
+        "date": "2026-11-02",
+        "note": "Prior third-party solution published in JOPPA5/hcsolve (ciphers/hcp-1173/SOLUTION.md)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1173",
+        "label": "Hungarian cipher salutation and signature on postcard to Margitka Sziber, 25 May 1916",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "hu",
+        "state": "read",
+        "cipher_words": 5,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Enciphered salutation ('Kedves Margitkám!') and closing signature ('hű kedvesed (Árpád)') framing a clear Hungarian love postcard from Mezőkövesd to Szomolya."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
