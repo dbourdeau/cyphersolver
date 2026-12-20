@@ -1,6 +1,6 @@
 # François d'Aerssen to Villeroy, The Hague, 9 and 13 March 1607 (BnF fr. 15952)
 
-Status: read in part (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026).
+Status: read in part (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026: 1 211 of 1 285 sure, 9 March 780 of 812 (0.961), 13 March 431 of 473 (0.911); those values are not covered by the held-out test).
 
 ## Sources
 
@@ -36,7 +36,7 @@ His father Cornelis van Aerssen was griffier of the States General.
   36 Buzanval, 37 Barnevelt) then words in alphabetical order (54 que, 65 autre, 66 avec, 73 ce, 74 ceste, 83 de,
   90 et, 92 -ent, 94 en). Aerssen draws the overline; his secretary almost never does, so in the 9 March letter the
   same number can stand for either series and the context decides.
-- Key file: `key.tsv` (117 entries, class sure / probable / unresolved / conflict, with attestation counts and the
+- Key file: `key.tsv` (117 entries on 7 Dec 2026, 136 after the rare-code settlement of 20 Dec 2026; class sure / probable / unresolved / conflict, with attestation counts and the
   other values the alignment saw). Licence CC BY 4.0.
 
 ## How the key was obtained
@@ -82,7 +82,7 @@ the reading in nine places (inclinations, signast, general, Mais, sans, pas, les
 ## Transcription doubts
 
 - crossed q (113 r25 x1762, x1780) - read: qbar (m); checked: image (enlarged), decode; one stroke across both tails, "communi-" under the gloss "communiqueray".
-- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: decode; the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Not re-checked sign by sign; the reading normalises it.
+- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: decode; the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Not re-checked sign by sign; the reading normalises it. Decode-based inventory 20 Dec 2026 (`dudout/crossed_q_inventory_2026-12-20.tsv`): of 255 q, 45 match the gloss as m, 139 as a, 71 undecided; the image check of the 45 + 71 is open (Gallica not reachable from that session).
 - y/eta, 9/q, b/8, koppa/9 (16 places on 112-114) - read: as the shape review answered; checked: image (shape review, Brice Dudout), decode.
 - 82 (113 r20), 27 (112 r32), 28 (113 r35) - read: letters (b+t "obtenir", t+o "aussitost", t+e "sorte"), not codes; checked: decode; proposed by the model run.
 - "fa lle" (112 r28), "oedetb" (112 r31), "eaages" (118 r16) - read: unresolved; checked: decode.
@@ -103,6 +103,22 @@ the reading in nine places (inclinations, signast, general, Mais, sans, pas, les
 
 With probable words, 0.994 and 0.981. Under the read bar counted on sure words, both letters are "read in part".
 
+After the rare-code settlement of 20 Dec 2026 (below):
+
+| letter | cipher words | sure | probable | restored | unresolved | sure share |
+|---|---|---|---|---|---|---|
+| 9 March | 812 | 780 | 27 | 2 | 3 | 0.961 |
+| 13 March | 473 | 431 | 35 | 5 | 2 | 0.911 |
+| both | 1 285 | 1 211 | 62 | 7 | 5 | 0.942 |
+
+Counted by subtraction from the table above: every word changed is a row of `dudout/holes_ledger_2026-12-20.tsv`
+(36 in the 9 March letter; 42 probable and 2 restored in the 13 March letter). Cross-check with a mark counter over the
+Reading sections, clear italics removed and apostrophes splitting words: 9 March 70 -> 34 holes of 858 words (0.918 ->
+0.960), 13 March 88 -> 43 of 486 (0.819 -> 0.912). The 9 March letter is over 95% but stays "read in part": its reading
+normalises the crossed q of the secretary's hand (45 signs, see below) without a mark, and that has not been checked on
+the image. The 13 March letter is under 95%: most of its 42 holes are words spelled with rare letter signs or garbled
+letter runs, which need the image.
+
 ### What the cipher adds to the gloss as we transcribed it
 
 The key reads the cipher independently of the gloss, so where they disagree the image of the gloss was re-read
@@ -116,6 +132,40 @@ against the cipher:
   avec part" (113 r12).
 - Slips of 1607 (model run): the clerk normalised "que le [13]" to "le Roy" (112 r7); in 116 r19 he struck "tout"
   and wrote "part", correcting the encipherer's 64 for 46; "prince" omitted in his gloss of 112 r14.
+
+## Rare-code settlement (20 Dec 2026)
+
+Rule, written here before it was applied (20 Dec 2026, from `dudout/code_occurrences.tsv`, every code of the six views
+with the gloss words above it):
+
+- R1: a word whose codes and signs all have a value in `key.tsv` (not unresolved) that gives it, as transcribed, is read.
+- R2: a code with few attestations gets a value when (a) the 1607 gloss above it gives that word at one place at least,
+  (b) its initial letter fits the order of its series between its settled neighbours (both series are ordered by
+  initial letter only: overlined D ~05-~07, I ~16-~19, L ~21-~27, M ~30-~33, N ~35-~39, O ~40-~42, P ~45-~53, Q ~54-~55,
+  R ~58, S ~60-~63, T ~64-~68, V ~71; bare names 13-41, then A 59-66, B 69-70, C 73-78, D 83-87, E 90-96, F 98), and
+  (c) every attestation gives sense with it. A gloss that disagrees at one attestation, or an attestation without sense,
+  refuses the value.
+- R3: in the secretary's hand (views 112-114) a bare number stands for either series; the word is read where one of the
+  two values is the gloss's word at that place and the other gives no sense there.
+
+Settled: 31 mon, 25 luy, 55/~55 qui, 71/~71 vous (the EM value "-ray" came from the following "diray"), ~39 non, ~17 ie,
+~19 iour, ~30 mois, ~32 moy, ~42/42 on, ~49 plus, ~50 passage, 62/~62 sans, ~63 somme, ~27 leuee, 27 les Estats,
+23 Archiducs, 40 Espagne, 36 Buzanval, 59 armes, 66 avec (not "Espagnol", which came from the following word), 69 bon,
+76 car, 78 ceux, 85 des, 87 du, 95 ennemys, 98 fortresse; by R3, 21 le / l'Archiduc, 37 nous / Barnevelt and 46 par in the
+secretary's hand. Refused: 38 (nostre/nos, but glossed "une" at 112 r12), 61 (agens, gloss "aydes" at 117 r01), bare 77
+(118 r09 gives no sense), ~48 (118 r17), 96 (the gloss above it is "affirmant"), 24 at 113 r21 and 31 at 113 r27 (gloss
+as transcribed disagrees), 47, 11. Values in `key.tsv` (class sure, with the places). **These values were set after the
+held-out test of view 117 and are not covered by it**; every page has now been used, so no passage is left for a new
+frozen test with `tools/holdout/`. What supports them is the period decipherer's own word above each code plus the
+order of the nomenclator, not a measurement. Most of these values had been proposed by the model run of 7 Dec 2026
+(`dudout/nomenclator_model_proposals.tsv`); what is new is the rule, the check of every attestation, and the refusals.
+
+## Access (20 Dec 2026)
+
+This session ran in a cloud container with no browser: Gallica (gallica.bnf.fr IIIF, openapi.bnf.fr), archive.org's
+data nodes, Delpher, DBNL and de-crypt.org were refused by its network proxy. No image was opened; the next session that
+works on the images needs Gallica in a browser (Claude in Chrome) or a network that allows gallica.bnf.fr. None of these
+sources is unavailable for good.
 
 ## Model run (independent reading by a Claude API run)
 
@@ -133,18 +183,20 @@ His "human review" is his own check with AI tools, not a second independent read
 
 ## Remaining gaps
 
-- Rare nomenclator codes (one to three attestations: 25, 27, 31, 38, 41, 47, 55, 59, 61, 62, 66, 69, 70, 71, 76-78, 85, 87, 95, 96, 98 and several overlined) are valued by context, the gloss and the alphabetical-order argument, not by the measurement - blocker: open-codes; workable with a further page or a second letter in this key.
-- Crossed q (m) in the secretary's hand on views 112-114 was transcribed as plain q in many places and the reading normalises it - blocker: not-attempted; a sign-by-sign recoding on the images, not done. It does not change the counts (the key gives m where the sense wants it).
-- No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page - blocker: no-key-material.
+- Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / gloss "aydes"), bare 77 at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
+- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026. It does not change the counts (the reading already gives m), but the 9 March letter stays "read in part" until it is done.
+- Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image, not reachable from that session.
+- Printed edition: Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* vol. 3 (1604-1609) is on archive.org (gedenkstukkenva00devegoog) but its text could not be fetched from that session; not searched for these letters - blocker: workable.
+- No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page, and the codes settled on 20 Dec 2026 are not covered by it - blocker: no-key-material.
 
 ## Escalation
 
 - [x] siblings: neighbouring records in BnF fr. 15952 (Buzanval, views 96-99 and 124) and `aerssen1601`, `jeannin1607`, `berny1607` checked: other systems.
 - [x] clear-pages: the clerk's interlinear gloss of 1607 is the decipherment and is what the key was rebuilt from.
 - [x] known-keys: `aerssen1601` (numbers 1-52), `jeannin1607` and `berny1607` do not match this key.
-- [n/a] print: printed editions of Aerssen's letters were not searched (the gloss already deciphers both letters); untried, not a blocker for the key.
-- [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test.
-- [x] retry: unread groups retried with the key after the shape review (nine words changed); five words stay unresolved.
+- [x] print: Vreede 1846 ends in November 1606 (checked empty, issue #1516); archive.org metadata search 20 Dec 2026 found Van Deventer's *Gedenkstukken* vol. 3 (1604-1609), text not reachable from the session (gap above).
+- [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test; rare codes settled on 20 Dec 2026 from the gloss, the initial-letter order of both series and the sense (section above).
+- [x] retry: unread groups retried with the key after the shape review (nine words changed); on 20 Dec 2026 every probable word retried against the settled codes (80 words now plain, `dudout/holes_ledger_2026-12-20.tsv`).
 
 ## Prior art
 
@@ -159,3 +211,6 @@ His "human review" is his own check with AI tools, not a second independent read
 Document found, cipher and gloss transcribed, key rebuilt and validated, letters read and translated by Claude agents
 (Anthropic; one API run for proposals) run by Brice Dudout (`dudout`). Shape review of 16
 signs: planche de formes, Brice Dudout. Images: Source gallica.bnf.fr / BnF.
+
+20 Dec 2026: code-occurrence table, rare-code settlement, hole ledger and crossed-q inventory by a Claude agent in a
+maintainer session, from the files above (no image opened); not checked by a person.
