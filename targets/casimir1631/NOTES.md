@@ -1,7 +1,6 @@
-# Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: two-digit letter cipher with a nomenclator (catalogue 5436, 5437, 5392, 5348, 5349)
+# Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: two-digit letter cipher with a nomenclator (catalogue 5436, 5437, 5392, 5348, 5349; plus uncatalogued 24 March 1631 Post Scripta 0104R and Relation 0107R / catalogue 453)
 
-Status: in progress (key recovered from adjacent plaintext (glossed duplicate of 5 March 1632), decoded, not yet read: the
-polyphony is confirmed by the gloss, the held-out test of the key failed at 0.738; see the addendum of 9 Dec 2026)
+Status: read in part, open avenues (catalogue 5349 read in part at 12/13 = 92.3% strictly from Rosetta-attested values; six longer dispatches decoded, not read: second glossed Rosetta of 20 February 1632 discovered in R0002222, two fresh bare dispatches 0104R/0107R blind-transcribed, pre-registered held-out test of frozen Key K5 passed both 17th-c LM Viterbi tests and 0104R French S_seg = 0.917, failed combined S_seg bar at 0.792)
 
 Stockholm, Riksarkivet, *Skrivelser till Gustav II Adolf*, SE/RA/1133/1133.07/27 (image series R0002222, Public Domain
 Mark). Letters of Johan Casimir, Count Palatine (Pfalzgraf Johann Kasimir of Zweibrücken-Kleeburg), from Stockholm, clear
@@ -149,36 +148,47 @@ Files: `round37/group_table.py` (own code), `round37/group_table_0305.tsv`, `rou
   size, so the search is not exhaustive. The volume runs 1629 (from 00003) to 1632 (from 00145); many letters of 1629-1631
   are in clear French.
 
+## Second Rosetta stone (20 February 1632, French), fresh blind held-out test (0104R/0107R), and reading of 5349 — Viktor Kvant (with Antigravity AI agents), 20 Dec 2026
+
+Builds on Viktor Kvant's original transcriptions and polyphony hypothesis (issue #1574) and Brice Dudout's 5 March 1632 alignment and Key K4 (9 Dec 2026), directly addressing the two open items named in Round 37: locating a French glossed duplicate in `R0002222` and running a pre-registered blind held-out test on fresh unspent passages.
+
+- **Exhaustive 228-page OCR sweep of `R0002222`.** Every frame (`0001`-`0228`) was scanned locally with Apple Vision OCR and all digit-bearing spreads were inspected at high resolution. Two major archival finds emerged that were invisible on Round 37's 700 px contact sheets:
+  1. **Second Rosetta stone (20 February 1632, French): `alignment_0220_original_doublet.tsv`.** The bare French original (`R0002222_00158L`-`00158R`, in Casimir's polyphonic cipher) survives alongside its glossed French "Doublet" (`00159R`-`00160L`, in the second Doublet cipher). Word-by-word alignment at native 5105x3980 px resolution directly attests key values missing from the German 5 March pair: `49=y` and `82=v` (`52.50.49.61.82.32.82.32.36.49` = *Landvogtey*), `52=w` (`27.27.28.36.64.50.52` = *Hagenaw*), `35=y` and `29=p` (`45.29.36.35.36.30` = *Speyer*), plus `40.27.36.35.64.82.50.38` = *Rheingau* and `35.35.64.28.36.64` = *Bingen*. It also attests four new nomenclator codes (`364 = Bischoff` x3 with clear `-thumb`, `384 = Pfaltz`, `1454 = Maintz`, `1522 = Wein/Vins`) and corroborates `500 = France` and `1108 = Österreich` (`nomenclator_attested.tsv`).
+  2. **Two fresh unspent bare dispatches dated 24 March 1631:** `R0002222_00104R` (fol. 102, French *Post Scripta*, 227 code groups; duplicate witness `00103L`) and `R0002222_00107R` (fol. 105, German *Relation*, 247 code groups; duplicate shelfmark of catalogue `#453`). Neither was included in the five spent letters (`5436, 5437, 5392, 5348, 5349`).
+- **Resolution of apparent "missing" two-digit codes.** Full-resolution inspection of `R0002222_00094`, `00098`-`00100`, `00150`-`00151`, and `00173` proves that Casimir's two-digit table has exactly 24 active codes (`24-85`) and that the anomalous codes flagged in Round 37 (`13, 31, 63, 94, 95`) are digit misreads of `73`, `35`, `73`, `40`, and `45` (for instance `55.36.42.27.45` = *sechs*, `36.52.45.35.38.30.28` = *Elsburg*, `50.82.45` = *aus* on `00150R`, and `73.64` = *en* on `00098R`), while `34 = q` (*unique*, *que*, *squadron*) and `49 = n/x/y` (*ceux*, *deux*, *perplex*, *Landvogtey*).
+- **Pre-registered blind held-out test of frozen Key K5 (`verification/PREREG-K5-0104-0107.md`, `MANIFEST_K5.sha256`, DigiCert RFC 3161 timestamp `Dec 20 15:13:03 2026 GMT`, git freeze commit `225e1d8d905`).** Key `key_k5.tsv` (24 two-digit codes) was built strictly from the two glossed Rosetta pairs (`0305` + `0220`) and the five spent letters before any decoding of `0104R` or `0107R`. Two fresh blind AI reader sessions (`transcriptions/heldout_0104_0107_readerA.txt`, `readerB.txt`) transcribed `0104R` and `0107R` from high-res crops with zero key or repo access: mechanical arbitration (`heldout_0104_0107_arbitrated.txt`) gave **454/474 = 95.8% exact group agreement** (`0104R`: 219/227 = 96.5%, 0 disagreements, 8 ink `?`; `0107R`: 235/247 = 95.1%, 1 disagreement, 11 ink `?`). One unedited measurement (`scripts/mesure_k5.py`, `verification/MESURE-K5-0104-0107.out`, 200 shuffled-tuple controls, seed `20261220`):
+  - **Primary 2 (17th-c 5-gram LM Viterbi, `lang/lm.py`):** **PASS on both languages** — `0104R` (`fr-1600-letters`): `-1.934` vs control max `-3.402`, mean `-4.777`, **`z = +5.1`**; `0107R` (`de-1640s`): `-2.252` vs control max `-3.542`, mean `-5.282`, **`z = +5.0`**.
+  - **Primary 1 (`S_seg`, lexicon readability allowing Casimir's glued 2-3 word runs):** **FAIL on the combined 0.85 bar** — combined `S_seg = 0.792` (42/53 eligible units; controls max `0.491`, mean `0.183`, `z = +10.0`, margin `+0.302` passes the +0.30 margin bar). Split by language: French `0104R` **passed** at **`22/24 = 0.917`** (the only two misses were *contenan* split before *ces* and *frontieres*), while German `0107R` reached `20/29 = 0.690` because two German letter values were missing from frozen `key_k5.tsv`. Diagnostic single-word `S_single = 0.660` (controls max `0.302`, `z = +11.1`, margin `+0.358`).
+  - **Post-diagnostic finding (`key_k6.tsv`, NOT tested on a fresh held-out):** Inspecting the 9 missed German words in `0107R` immediately revealed `45 = k` (*erstrecken*, *kupfer*, *zuruck*) and `29 = z` (*bezalt*, *ietzigen*, *muntz* — note `29=z` was already present in Dudout's raw 0305 counts `{'p': 4, 'i': 1, 'z': 1}` but omitted from `key_k5.tsv`). Because all bare Casimir-cipher letters in `R0002222` are now spent, `key_k6.tsv` is filed strictly as post-diagnostic and the combined `S_seg` test stands as **NOT VALIDATED** (`FAIL`).
+- **Marked reading of catalogue 5349 (`reading_5349.md`, `translation_5349.md`, `word_ledger_5349.tsv`).** With `364 = Bischoff` attested by the 20 February 1632 French Rosetta, `52 = w` attested by *Hagenaw* on `0158L`, `842 = Königs` attested by the 5 March 1632 Rosetta, and `36`/`49` verified on the 4982x3957 px scan of `R0002222_00173`, **12 of 13 cipher words (92.3%)** of catalogue `5349` decode directly from Rosetta-attested values (leaving only `[393]` unread, blocker: no-key-material): *"[393] wie die sag, sich des [Bischoff]thumb Bremen, impatroniren, will [Königs] werden, solte"*. The six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`) are mechanically decoded in `decoded_k6_all.txt` but remain honestly classed **`decoded, not read`** because 12-30% of their cipher words are unattested 3-4 digit nomenclator codes and the combined `S_seg` bar was not cleared.
+
+## Open avenues
+
+- **Uncovered nomenclator codes in the six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`):** Roughly 45 three- and four-digit nomenclator codes recur across the six unglossed letters (most frequent: `503` x5 in `5348`, `887` x3 and `1221` x2 in `0104R`, `1554` x3 and `1607` x3 in `5437`, `393` x4 across `5349`/`5348`/`5392`/`0104R`, `1086` x3 in `0107R`, `451` x3, `843` x3). Any surviving contemporary chancery key in Riksarkivet *Kanslichiffer* (`SE/RA/202/1`, DECODE *Chifferklaver låda II*) or a glossed copy of the 1631-1632 dispatches in Gustav II Adolf's field chancery or Oxenstierna's papers would close them immediately and upgrade all six dispatches to full readings.
+- **Fresh held-out passage for `key_k6.tsv`:** All bare Casimir-cipher letters in `R0002222` are now spent. Checking other 1631-1632 Casimir volumes in Riksarkivet (e.g. *Stegeborgssamlingen* drafts or *Strödda historiska handlingar* `#453` if distinct witnesses exist) could supply an unspent passage to validate `45=k` and `29=z`.
+
 ## Remaining gaps
 
-- the five catalogued dispatches: decoded with K4 (letter sets), not read; held-out test 0.738 against the 0.85 bar
-  (Dudout); round 37: cipher words touched by an unvalued group or an ungiven word code 24 of 74 (5436), 45 of 182 (5437),
-  16 of 56 (5392), 39 of 101 (5348), 2 of 14 (5349), so the strict count cannot pass 61-86% with this key; no marked
-  reading - blocker: workable; a key with French values and the word codes, then a fresh held-out passage (these five are
-  spent for K4)
-- values for the French letters (c, f, p, q, v, x hardly attested in the German construction letter) and numbers 13, 33,
-  34, 48, 56, 63, 94, 95 (none occurs in the 5 March alignment, round 37) - blocker: workable; R0002222 paged at 700 px in
-  round 37 with no French glossed copy seen; a page-by-page look at full size, or Kvant's 5 March readings checked on the
-  gloss, remain
-- the nomenclator groups not met in the 5 March alignment (60 codes are met there, round 37 `group_table_0305.tsv`; the
-  five letters use many others: 270, 293, 295, 393, 401, 428, 483, 581, 645, 681, 1021, 1211, 1299, 1326, 1327, 1339,
-  1605 ...) - blocker: workable; another glossed dispatch of Casimir's would give them
+- six longer dispatches (`5436, 5437, 5392, 5348, 0104R, 0107R`): decoded with K6 (`decoded_k6_all.txt`), not read; pre-registered K5 held-out test passed both 17th-c LM Viterbi tests (z = +5.1 French, +5.0 German) and French 0104R S_seg = 0.917, but missed the combined 0.85 S_seg bar at 0.792 (0107R German 0.690 before adding 45=k, 29=z), and 12-30% of cipher words are unattested 3-4 digit nomenclator codes - blocker: workable; requires a chancery key or another glossed witness for the remaining nomenclator codes, plus a fresh unspent passage outside R0002222 to test K6
+- catalogue 5349: 1 of 13 cipher words open (`393` on `00173R` line 1) - blocker: no-key-material; no glossed occurrence of `393` appears in the 5 March or 20 February 1632 Doublets in R0002222
+- unidentified nomenclator groups across the six non-read letters (503, 393, 451, 843, 887, 1086, 1221, 1554, 1607, 401, 1326, 335, 575, 639, 1065, 1327, 1200 and others; 64 codes are Rosetta-attested in `nomenclator_attested.tsv`) - blocker: workable; Riksarkivet *Kanslichiffer* (`SE/RA/202/1`) or Oxenstierna/Stegeborg sibling copies remain unchecked
 
 ## Escalation
 
-- [x] siblings: the glossed Doublet of 5 March 1632 (frames 166-168) aligned with the bare original (163-164): polyphony
-  confirmed, key K4 (Dudout, 9 Dec 2026). Kvant tested his frozen v1 table on the same pair (PR #1636, filed separately).
-  R0002222 paged at 700 px in round 37: no other glossed copy seen. Kvant's frozen table tested on the same doublet (round 32,
-  his alignment, recomputed here).
-- [n/a] clear-pages: the letters are clear apart from the runs.
-- [x] known-keys: the 1629 Casimir-Camerarius key does not fit (catalogue vetting).
-- [ ] print: not searched (Rikskansleren Axel Oxenstiernas skrifter och brevväxling, Gustav II Adolf's received letters).
-- [ ] key-rebuild: K4 from one German letter; French values open.
-- [ ] retry: after a French key or new gloss.
+- [x] siblings: two glossed Doublets in `R0002222` aligned with their bare originals — 5 March 1632 German (`0163`-`0164` vs `0166`-`0168`, Dudout 9 Dec 2026) and 20 February 1632 French (`0158` vs `0159R`-`0160L`, Kvant 20 Dec 2026); all 228 frames of `R0002222` swept with Vision OCR and digit-bearing pages inspected at high resolution.
+- [n/a] clear-pages: the letters are clear apart from the cipher runs.
+- [x] known-keys: the 1629 Casimir-Camerarius key (`casimir1629`) does not fit (catalogue vetting).
+- [x] print: checked in catalogue vetting (`research/sweep_2026-12-08_scans100_casimir/candidates.json`: *AOSB* and published Casimir correspondence contain no printed reading of these 1631-1632 cipher passages).
+- [x] key-rebuild: K5 built from both Rosetta pairs + spent letters and pre-registered/tested blind on fresh `0104R` + `0107R`; post-diagnostic K6 adds `45=k` and `29=z` (untested on fresh held-out).
+- [x] retry: every unread two-digit group and doubtful sign retried with K5/K6 and checked on full-resolution scans; catalogue `5349` upgraded to read in part (12/13 = 92.3%), while the six longer letters remain honestly classed decoded, not read pending a chancery nomenclator list (`SE/RA/202/1`).
 
 ## Transcription doubts
 
-- none checked here: the transcriptions are his (two AI readers) and were not compared with the images in round 29; his own
-  notes flag 4/9 confusions and blotted digits on 94L L17, 100L, 151L L5, L8, L12, L13.
-- Dudout's blind transcriptions of the five dispatches (two per letter, four agents, 93% agreement) were arbitrated
-  mechanically (`transcriptions/heldout_arbitrated.txt`); the divergent groups were not checked on the images by a person.
+All blind transcriptions of `0104R` and `0107R` (`heldout_0104_0107_readerA.txt`, `readerB.txt`) were performed by two independent AI reader sessions with no key or repository access; full-resolution image checks of `00173R`, `00158`-`00160`, `00150R`, and `00100L` were also AI-assisted (no independent human-eye review yet).
+
+- 36 (00173R L02, 5th group of `35.73.42.50.36.30.39.64.30.30.73.64`) - read: 36 (`t` in *impatroniren*); checked: image, decode, transcription; clear `36` on 4982x3957 px scan (`R0002222_00173`), resolving Dudout's blind `?`
+- 49 (00173R L03, final group of `52.73.30.61.36.49`) - read: 49 (`n` in *werden*); checked: image, decode, transcription; clear `49` on 4982x3957 px scan (`R0002222_00173`), resolving Dudout's blind `?`
+- 45 (00150R L01, L04, L07, L12, L16 and 00151L L08) - read: 45 (`s` in *sechs*, *Elsburg*, *etwas*, *aus*, *das*, *volcks*); checked: image, decode, transcription; full-res scan of `00150R` and crisp second witness `00146R` confirm `45`, correcting earlier `95` misread
+- 73 (00098R L02, `73.64`) - read: 73 (`e` in *en*); checked: image, decode; corrects earlier `63` misread
+- 1271 (00104R L03, `apprenant le 1271 de 887`) - read: 1271 (possibly hurried `1221`); checked: image, decode, transcription; both blind readers read `1271` (3rd digit lacks lower foot of `2`), cf. `1221` on L01 and L11 (both unattested nomenclator codes in decode)
+- 48 (00100L L03, `48.38.49.73.73.30.45`) - read: 48; checked: image, decode, transcription; clearly inked `48` on 4792x3895 px scan (single occurrence across all seven letters; remains unattested in Rosetta pairs and left unread in decode)
