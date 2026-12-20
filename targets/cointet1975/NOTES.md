@@ -85,6 +85,8 @@ Save the two linked TRANSCRIPTS comments as plain text from 01 through the
 end of 21, retaining headings 01, 02, etc. on separate lines and removing
 comment metadata and part titles. Blank lines are ignored. Run
 `python blocks.py /path/to/transcripts.txt /path/to/pg6852.txt` here.
+The saved Shifrin transcript used had 8,047 bytes, 378 lines and SHA-256
+`4243cd2ff5953af4f5697409bb9c8f800d91f2f2fb2d188a4762897665c10524`.
 The Gutenberg file used had SHA-256
 `226da9da18b4d0990fd867431a443bd78a46d99200e2517c3bc29197236039ea`.
 Compare stdout with stats.txt. L counts letters, N counts intact groups,
@@ -107,6 +109,11 @@ or ornamental writing could all give different results.
 ## Escalation
 
 - Check page breaks and signs against MoMA or [the Iowa copy](https://aspace.lib.uiowa.edu/repositories/5/archival_objects/872764).
+- Seek page images from [the 2005 facsimile reissue](https://www.lespressesdureel.com/EN/ouvrage.php?id=4663&menu=0),
+  edited by Sylvie Boulanger, 60 pages, ISBN 978-2-91248-342-3; Cipherbrain
+  reports a second edition of 1,000 copies. The publisher's [400 × 300 interior
+  preview](https://www.lespressesdureel.com/EN/img/ouvrage/4663/a-few-drawings_1.jpg)
+  shows a numerical page, not 08 or 18, and is too small to verify its digits.
 - Seek working notes or a dated sibling key in the artist's papers. The
   Cipherbrain discussion mentions notebooks but identifies no matching key.
 - Compare the exact editions surrounding the printed quotations, especially
