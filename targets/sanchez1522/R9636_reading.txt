@@ -1,0 +1,157 @@
+# R9636 reading, 20 Dec 2026 (Claude, AI agent). Alonso Sánchez to Charles V, Venice, 30 Sept 1522 with a continuation
+# to 3 Oct 1522 (RAH Salazar 9/26 ff. 68r-70v; CSP Spain 2 no. 482). Ff. 68r-69r are the copy of an earlier letter sent
+# by Genoa (clear f. 69v.01 "hasta aqui treslado de otra enbiada por genova"); the new cipher of 3 Oct follows on
+# ff. 69v-70v. Made from R9636_signs.txt and its raw decode R9636_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of
+# this date); clear passages in R9636_clear.txt.
+# Markup (count: dudout/scripts/count_reading.py): plain = sure, given by the key for the signs as transcribed;
+# {w} = probable: a declared look-alike sign (g r|y, q/Yo s|t, P f|s, Z a|s|c, 3 d|e, B m|r, tt p|n), or a key value
+# entered with "?" (palabla?, echo?, tres?, dezir?, justa?, Papa?), or a b->v group (bec = dize°), resolved by sense;
+# {w†} = probable, and one sign of the transcription has to be read as another label (q as 9 = l; oo as OO = g; g # as
+# U = v; 3 as c; Z as d; Lo as s; cf as e; Q as B = r; l as g), listed in the doubt list; [w] = restored where the
+# cipher has another sign or a hole; <w> = unresolved (raw decode or code group kept; a word needing two signs changed
+# is kept here); «…» = clear, not counted. u/v and i/j as the sense needs (stated once, not marked).
+# Bergenroth's abstract (CSP Spain 2 no. 482) and the clear passages were used only to choose between allowed values.
+## f. 68r
+68r.01 A dos cartas que de vuestra magestad e {recebido†}
+68r.02 la {una} de <ce> de {agosto†} de <pa(r|y)en(d|e)i(a|s|c)>
+68r.03 por {via†} de <tig> {y} la otra de <gug> del <lud> de <vattd>
+68r.04 por {via†} de <sob> no {tengo†} que {responder}
+68r.05 pues ha hovido cartas {mias} <xug> <(s|t)a(s|t)(r|y)> habra <deg>
+68r.06 que si han llegado {tarde} no ha {seydo} {culpa†}
+68r.07 {mia} que {continuamente} e {escrito} {y} <la> t-
+68r.08 {triplicadas†} {mias} e havisado a vuestra magestad de
+68r.09 <ha(s)> lo que aqui ha {seguido†} despues de la {venida†}
+68r.10 del {embaxador} de Inglaterra {espero} con {deseo†} respuesta de vuestra
+68r.11 magestad en especial que me ha dicho uno de los del <sod>
+68r.12 que {respondieron} a los <(d|e)api(s|t)o(s|t)·es> que por parte de
+68r.13 vuestra magestad <sag·o·n> dados en <tig> al {embaxador} de esta
+68r.14 senoria {y} que {enbiaron} la dicha respuesta a su {embaxador} despues que
+68r.15 el {embaxador} de Inglaterra es venido {y} que no <di(f|s)he(r|y)·en>
+68r.16 mucho de lo que el dicho su {embaxador} {les†} {senyala} en
+68r.17 {cartas} de <co> de {agosto†} de <pa(s|t)·en·(d|e)ia> por don-
+68r.18 {donde} {dize} <es(r|y)(d|e)> que {espera} sus cosas <(s|t)osa(r|y)an> assi-
+68r.19 {assiento} con vuestra magestad «pleguea dios que sea asi» <sob> me ha dicho
+68r.20 {este} que el Rey de Inglaterra ha dicho a su {embaxador} de esta {republica}
+68r.21 que no azen sino <(s|t)osa(r|y)> <vib·es> {y} {poner} tiempo
+68r.22 en {medio†} sin {venir} a {conclusion†} {alguna} {y} {este}
+68r.23 se {escusa} <(r|y)·o·e> con sus <(s|t)o(s|t)i(s|t)as> {buenas} {palablas}
+68r.24 <sob> {entiendo} escrive su {embaxador} de estos de Inglaterra
+68r.25 que el <(r|y)oice(d|e)an(d|e)ibe(r|y)> de <abi(s|t)a> {havia} dicho que
+68r.26 el Rey de Francia {proponia} {tales†} condiciones para
+68r.27 {azer} paz con vuestra magestad que {facilmente†} se {podria}
+68r.28 {venir} a ella si no lo lo <de(r|y)(s|t)o(r|y)bate> el Rey de Inglaterra
+## f. 68v
+68v.01 {y} las {concidiones} dize que son que el Rey de Francia es con-
+68v.02 {contento} {cedir†} el {derecho} del estado de <pul>
+68v.03 {y} {renunciara†} la pention que por el reyno
+68v.04 de <nob> vuestra magestad <(s|t)a> {havia} de {dar} {y} asimesmo de <hag·(r|y)>
+68v.05 {Fuenterabia} pues que vuestra magestad {sea} {contento} que
+68v.06 {pase†} el <sa(s|t)(r|y)iho·ni·o> con el de la <con·o·h·(a|s|c)>
+68v.07 del Rey de Francia. {este} {duce†} que es un <de·sv(a|s|c)(r|y)i>
+68v.08 <a·dicha> a las {vezes} me ha dicho que {tienen} haviso
+68v.09 que el Rey de Inglaterra no {tiene†} dinero {y} que la necessidad {trahera}
+68v.10 por <si> {a} {concordarse} vuestra magestad {y} dicho rey con el de francia
+68v.11 <sob> {tienen} los de esta {republica} cartas de francia de
+68v.12 su {embaxador} de xxviii del passado que el Rey de Francia {yva}
+68v.13 a la {buelta†} de <pi(d|e)a(r|y)(a|s|c)ia> que en
+68v.14 {Paris} <do(r|y)ian> muchos de <pes(s|t)i(s|t)·en·(d|e)ia>
+68v.15 {y} que por mucho {esfuerco†} que el Rey de Francia ha {ya} {echo} por {haver}
+68v.16 dinero ha {sacado†} <po(d|e)s> dize <sob> que ha enbiado el
+68v.17 Rey de Francia {poder} <bas(s|t)an(r|y)(d|e)> al cardenal de <a·a·o·a> <him>
+68v.18 para {azer} {tregua†} <o·ni> con vuestra magestad por {medios†}
+68v.19 del {Papa.} {A} xx enbie a vuestra magestad {treslado} de un
+68v.20 <su(s|t)a(r|y)io> que los de esta {republica} me {dieron}
+68v.21 de las <nva(r|y)oa(s|t)> del turco despues me han dado
+68v.22 otro que {sera} con esta {pero} algunos quieren {dezir} {y}
+68v.23 que el turco ha {alcado†} el {cerco†} de {Rodas}
+68v.24 {y} que estos lo <(d|e)ab(a|s|c)n> {y} que han <(s|t)oda·do> <nuissa·s> {cartas}
+68v.25 de <(d|e)e(r|y)ca> de <(r|y)·es·mag·es> por que no se sepan
+68v.26 las <nva(r|y)oas> {y} no las han {querido} {dar}
+68v.27 e yo no lo descreo por que e <xe·do> <gog> en {ellos†}
+## f. 69r
+69r.01 que azen de las {nuevas†} del turco como de las de
+69r.02 francia que quando son {malas} para el las <(d|e)ab(a|s|c)n> {y} quando
+69r.03 son {buenas} las publican <con·de·dasia> <xug·(s|t)e>
+69r.04 estos {dias} me {escrivio} don Joan de <him>
+69r.05 que <p(r|y)o(d|e)v(r|y)ate> {salvo†} {conduto†} de esta senor-
+69r.06 {senoria} para la visoreyna de <nob> que <dud> de <tif> {y} asi
+69r.07 lo e dicha {y} enbiado lo <a·b·a·n·i·si·o> a {Trento} que
+69r.08 lo {guarde†} {y} de lo de quando {sera} <a·b·i> llegada
+69r.09 «despues deescrito lodearriba» me ha {seydo} dicho que el
+69r.10 Rey de Inglaterra ha {respondido} al {embaxador} de los
+69r.11 de esta {republica} <a(d|e)e(r|y)(r|y)v(a|s|c)> la {instancia†} que
+69r.12 <(s|t)a·a·z·i·(a|s|c)> del {soltar†} las <da(s|t)(d|e)a(d|e)as> {y} <se(r|y)·>
+69r.13 <(d|e)a(a|s|c)v(r|y)ioas> que no {queria} {hablar} ni {responder}
+69r.14 cosa {alguna} {hasta} que {toviese†} haviso de su
+69r.15 {embaxador} de la <(r|y)eso(s|t)v(d|e)ion> que con el {y} con-
+69r.16 {conmigo†} se {havia} <(s|t)oda·do> yo {tengo†} esta
+69r.17 respuesta por muy {buena} {y} creo que el {detener†} <aquell·s>
+69r.18 <da(s|t)(d|e)a(d|e)as> con las <de(r|y)(d|e)a(a|s|c)v(r|y)ioas> no puede sal-
+69r.19 {salvo†} mucho <zil> {y} a {reducir†} se estos como ya lo ten-
+69r.20 {tengo} {escrito} a vuestra magestad
+69r.25 sabi-
+69r.26 {sabido} e que {tienen} cartas de francia de honze de <s·(s|t)>
+69r.27 que el Rey de Francia {era} <(d|e)aba(s|t)an(r|y)a(s|t)vin(s|t)hne> {yva} a
+69r.28 <pi(d|e)a(r|y)(a|s|c)ia> los {embaxadores} de esta {republica} <hog·o·a·n>
+69r.29 al {papa} {partiran} despues de <san(r|y)(a|s|c)na>
+## f. 69v
+69v.22 {tengo†} {creydo} que {ellos†}
+69v.23 no <s(s|t)a(r|y)(a|s|c)n> <da·(r|y)a(r|y)sa·da> ni descubri-
+69v.24 {descubrirse†} {contra} el turco si no {viendo†} po-
+69v.25 <po·(a|s|c)e(r|y)s(r|y)o(r|y)d(r|y)an> de {sobre} el {y} que {sea} su-
+69v.26 {suficiente.†} {entiendo} que los de
+69v.27 esta {republica} estan <sv(r|y)(s|t)a(r|y)ba·do·s> {y} con <sv(d|e)h·s>
+69v.28 <(s|t)edo(r|y)> en {ver†} <hog> <(a|s|c)den(s|t)(d|e)> del <ema(r|y)(d|e)i->
+69v.29 <(s|t)o> de vuestra magestad {este} {aposentada} en de-
+69v.30 <de·(r|y)a·da> <a(s|t)an(d|e)e(r|y)(r|y)v(a|s|c)> de sus {tieras†} {y}
+69v.31 <an(s|t)(d|e)naa(r|y)e(r|y)(r|y)ebp> en su {consejo} de <p(r|y)eda(r|y)(a|s|c)>
+## f. 70r
+70r.01 <cos(r|y)·da·(r|y)on> de {azer} de {nuevo†} {tres} {mil†} in-
+70r.02 {infantes} {y} {enbiaron} de aqui la {otra} {noche†} {a}
+70r.03 {gran} {priesa†} un {capitan†} de infan-
+70r.04 {infanteria} que aqui {estava†} {y} <p(r|y)ovea(r|y)e(r|y)on> que
+70r.05 la {gente†} que {tienen} en {Verona} {fuese†} {a}
+70r.06 las {fronteras} de los de vuestra magestad {a} guar-
+70r.07 {guardar†} sus {tieras} han {escrito} al {papa}
+70r.08 <su·p(s|t)i(d|e)an·do> <(s|t)a·h·a·n> de {proveer†} esto
+70r.09 {y} diziendo {le†} que estando con {este} <(r|y)e(d|e)a·lo>
+70r.10 {teniendo} <(s|t)an(d|e)e(r|y)(r|y)v(a|s|c)> la {gente†} de <dva->
+70r.11 <(m|r)a> de vuestra magestad son {forcados†} de {azer} gas-
+70r.12 {gastos†} {y} que no {podran†} con despues {gastar†} en la
+70r.13 {guera†} {contra} el turco. don Joan me
+70r.14 {escrive†} de <him> que {tiene} <(r|y)icen(d|e)i(a|s|c)> de
+70r.15 vuestra magestad {y} que se {yra} lo mas {antes} que {pueda†} que
+70r.16 de <tif> lo que {escrivia} a el de haviso de
+70r.17 aqui a de la <n(s|t)(d|e)·al·(a|s|c)v> que <de·se·sa> que {terna}
+70r.18 <(d|e)a(r|y)do> por vuestra magestad de <ha(s)> {a} quien o yo lo <xug·e>
+70r.19 asi {pero} por mas mi {descargo†} {suplico†}
+70r.20 a vuestra magestad me han de <haui·sasa(r|y)> de su voluntad en esto
+70r.22 que la {gente†} {este} {aposentada} <dv(r|y)·(d|e)e(r|y)(r|y)v(a|s|c)>
+70r.23 de las {tieras} de estos por que con el <(r|y)e(d|e)a·lo>
+70r.24 {gastaran†} {y} {a} {causa} del {gasto†} {ternan}
+70r.25 por bien de <(r|y)eso(s|t)va(r|y)·se> mas {presto} <s·a> lo me-
+70r.26 menos si {entretienen} con {palabras†} gas-
+70r.27 {gastaran†} su {parte} {y} no {sera} vuestra magestad solo
+## f. 70v
+70v.01 el que {gasta†} como ha {seydo} despues que franceses sa-
+70v.02 [salieron] de Italia
+70v.03 la reyna {donya} {Ysabel†} que esta en {Ferara}
+70v.04 me ha enbiado la carta que {sera} con esta para el duque
+70v.05 su <ra> {remito} <teh> a vuestra magestad para que la <dan·de>
+70v.06 {ver†} {y} si <sag·e> <se(r|y)vio·do> que se enbie al dicho
+70v.07 duque <s> lo que mas <se·(a|s|c)se(r|y)vio(d|e)ho> de vuestra magestad
+70v.09 antes de {cerar} esta me han dicho que los de esta
+70v.10 {republica} <sod·n> cartas de francia de xviii del passado del Rey de Francia
+70v.11 que dize {yvan} bien <(s|t)e(r|y)oa> por la parte de <pi(d|e)·rig·>
+70v.12 <(a|s|c)ia> {y} que el Rey de Inglaterra si el <(r|y)vi·si·eta(s|t)oha->
+70v.13 <(r|y)ia> con el concierto {y} que pues {injustamente} con el ha
+70v.14 {tomado} la guerra se <pe(d|e)a(a|s|c)i(r|y)n> della dize mas que
+70v.15 ha sabido «la mucha instancia» que por parte de vuestra magestad
+70v.16 {y} del <se(r|y)e·ni·ti·do> Rey de Inglaterra se {les†} {havia} {echo} a estos
+70v.17 por <(r|y)vi(s|t)a(r|y)> los de su {confederacion†} {y} que
+70v.18 {les†} <(a|s|c)d(r|y)a·de·(d|e)e> su {constancia†} que el <(r|y)(r|y)>
+70v.19 <(s|t)ovs> que su {fe} {a} dellos fue <tein(r|y)ohs> la
+70v.20 <b(s|t)(d|e)(r|y)> que assi {seria} la {suya} con {ellos†} que
+70v.21 si <(r|y)vi·si·e(r|y)(a|s|c)> <de·(s|t)a(r|y)> <lo·s(s|t)o> <lo·s(r|y)(s|t)oda(r|y)>
+70v.22 no <do> con vuestra magestad {harto} <buen·s> que <pv(a|s|c)ie(r|y)…>
+70v.23 {hazerlo}

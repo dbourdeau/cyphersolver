@@ -426,6 +426,36 @@
         "image_quality": "good",
         "notes": "134 cipher lines (ff. 189r-191r) transcribed sign by sign by an AI agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xxiij de otubre de dxxij' and postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua' (R9643_clear.txt). Duplicate of R9640 (22 Oct, ff. 139r-141r): the same text."
       }
+    },
+    {
+      "id": "R9636",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/26, f. 68-71 (DECODE R9636)",
+      "date": "30 Sept and 3 Oct 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 7,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 2965,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9636_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "139 cipher lines (ff. 68r-70v) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 68r-69r are the copy of the letter of 30 Sept sent by Genoa (clear f. 69v: 'hasta aqui treslado de otra enbiada por genova'); clear passages and dates in R9636_clear.txt. Its postscript f. 70v.09-23 is the text of which R9637 (12 Oct) is a copy."
+      }
     }
   ],
   "system": {
@@ -1115,6 +1145,24 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9636 (30 Sept and 3 Oct 1522, ff. 68r-70v, CSP 482) transcribed sign by sign by an AI sub-agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 139 cipher lines, 2,965 tokens (R9636_signs.txt); clear passages in R9636_clear.txt. Blind to the key, not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9636 decoded with dec2026/decode_signs2.py (R9636_decode.txt) and read (R9636_reading.txt, R9636_en.md): 754 of 1,193 cipher words sure (63.2%). Read in part, counted. CSP 482 agrees in gist; R9637 found to be the copy of its postscript (70v.09-23).",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1596,6 +1644,34 @@
           "note": "R9643_reading.txt read line by line from R9643_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026): 703 sure, 125 probable, 190 probable after one relabelled sign, 3 restored, 165 unresolved of 1,186 cipher words = 59.3% sure. Most sentences build (the galleys in England, the English ambassador and the Signory, Adorno's plan, the 15,000 infantry); 189r.17-18, .22-23, .26-27, 189v.09-13, 190v.26-191r.01 do not. The relabel classes (9 as y, q as l, t4 as a, cf as e, p= as o, b= as x) are systematic and point at the transcription's labels, which need a person's sign check. Under 60% sure: decoded, not read, and not counted; in any case the duplicate of R9640, which is counted once for the letter. R9640's reading was used only to choose between values the signs allow. Checked against Bergenroth's abstract (CSP 491) for sense only."
         },
         "note": "Counted once with R9640 (two copies of one letter; R9640's figure is the one counted). R9643 alone is under 60% sure, so it would not be counted in any case."
+      },
+      {
+        "doc": "R9636",
+        "label": "R9636, Venice, 30 Sept 1522, continued 3 Oct (RAH Salazar 9/26 ff. 68r-70v)",
+        "transcription": [
+          "R9636_signs.txt",
+          "R9636_clear.txt"
+        ],
+        "decryption": [
+          "R9636_decode.txt"
+        ],
+        "reading": "R9636_reading.txt",
+        "translation": "R9636_en.md",
+        "state": "read in part",
+        "language": "es",
+        "summary": "Sánchez to Charles V: the copy of his letter of 30 Sept (sent by Genoa): the Signory's answer to the proposals, the King of England's complaint of delay, the French peace terms reported from England (Fuenterrabía, the Naples pension, a marriage), the Doge on English poverty, Rhodes; the safe-conduct for the Vicereine of Naples, the English answer on the galleys. 3 Oct: Venice will not act against the Turk without a strong fleet, raises infantry in alarm at the imperial troops near Verona; Queen Isabel's letter from Ferrara; French letters of the 18th praising Venice's constancy. CSP Spain 2 no. 482 has the gist.",
+        "cipher_words": 1193,
+        "holes": 439,
+        "read_share": 0.632,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9636_reading.txt read line by line from R9636_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 754 sure, 208 probable, 82 probable after one relabelled sign, 1 restored, 148 unresolved of 1,193 cipher words = 63.2% sure (dec2026/count_strict.py). The sentences of ff. 68r-68v, 69r, 70r and 70v.03-16 build; 68r.05, 68r.21-25, 69r.11-13, 69r.27-29, 69v.23-31, 70r.17-18, 70v.11-12 and 70v.17-22 do not. Relabel classes (3 as c, oo as g, q as l, g# as v, cf as e, Z as d, Lo as s) point at the transcription's labels and need a person's sign check. Checked against Bergenroth's abstract (CSP 482) for sense only."
+        },
+        "note": "Counted (over 60% sure). R9637 (12 Oct, 'es treslado de otra') is a second copy of this letter's postscript of 3 Oct (f. 70v.09-23), decoded, not read; it does not change this count."
       }
     ],
     "key_file": [
