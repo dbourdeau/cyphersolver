@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "target": "figaro1882jul14",
+  "title": "M cipher notice in Le Figaro, 1882-07-14 (catalogue 5740)",
+  "documents": [
+    {
+      "id": "5740",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1882-07-14, classified notices, M; Müller crop 18820714-M.jpg",
+      "year": 1882,
+      "date": "1882-07-14",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Vendredi 14.7.1882 - 18820714-M.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 80,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820714-M.jpg), archived in crops/notice_5740.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "L. R. G. family mixed alphanumeric substitution (digits 0–7, 9 replace high-frequency French letters l, t, i, s, a, n, e, r, o; remaining consonants remain in clear).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Vendredi 14.7.1882 - 18820714-M.md); pointer by Craig Vander Galien in issue #2435.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, blind French trigram hill-climbing, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 80 characters (including drop-cap M) from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Blind French trigram hill-climbing independently recovered the L. R. G. digit key (0=l, 1=t, 2=i, 3=s, 4=a, 5=n, 6=e, 7=r, 9=o) with cleartext consonants.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis",
+        "hill climbing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "L. R. G. digit-substitution key independently recovered by blind French trigram optimization and verified mechanically.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Vendredi 14.7.1882 - 18820714-M.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, blind key recovery, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5740",
+        "language": "fr",
+        "state": "read",
+        "summary": "Thank you for the kind letter and notes. I am well, but sad, sad at the separation. Kissing you a thousand times.",
+        "read_share": 1.0,
+        "cipher_words": 15,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 80 of 80 symbols mechanically reproduced via replay.py.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
