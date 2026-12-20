@@ -59,7 +59,8 @@ A second alphabet whose signs look like Greek letters (ε, η, ρ, χ, β, ν). 
 resembles (`l153_cipher.txt`), cipher→plain: E o, b m, e n, f i, i p, m r, n s, p a, u d, x e, z f, q c, a l, c h,
 v u, o t, t z, r u, l o, S q, Z e (`KEY_B` in `key.py`); second values of a label in `KEY_B_ALT` (o = a, t = s/i,
 q = b, v = d/l), each perhaps two signs that look alike at this resolution. The 1642 key and its shifts do not read
-it; three anneals on pt-modern gave nothing (`solve153*.py`): 148 letters is too short.
+it; three anneals on pt-modern gave nothing (`solve153*.py`): 158 letters measured (148 in the 27 Oct transcription
+the anneals ran on) is too short.
 
 Key rebuilt from adjacent plaintext: the volume sweep (`sysB_siblings.txt`) found the same alphabet on m0179 and
 m0190, whose clear texts are on m0276 ("Do Pr.e sobre todos meu m.to amado, e prez.do f.o"; "sobre o casam.to do Pr.e
@@ -70,15 +71,15 @@ Manster" (the 27 Oct sweep had listed this passage as alphabet A). So alphabet B
 
 ## Readings
 
-- Letter 9 (`reading_l09.txt`, 135/158): the release of the Infante D. Duarte, "meu muito amado e prezado irmão";
+- Letter 9 (`reading_l09.txt`, 135/158): the release of the Infante D. Duarte, "[meu] [muito] amado e prezado irmão";
   letters of the French king to Prince Thomas and the Duke of Longueville to intercept the troops taking the Infante
   to Milan; Spanish prisoners of rank to be obtained from France to exchange for him; any attempt by force or escape
-  "mui arriscado para a vida do Infante", whose guards had orders to kill him; secrecy "o ponto mais essencial deste
+  "mui [arriscados] para a vida do Infante", whose guards had orders to kill him; secrecy "o [ponto] mais [essencial] deste
   negócio". One name blotted (Duque de O[..]a).
 - Letter 13 (`reading_l13.txt`, 260/328): the French king's licence to Rigão and others to send ships to São
   Lourenço (Madagascar), trade and build forts; the reported death of Richelieu, held to be the man who most fomented
   the wars with Castile; Nisa to penetrate the secrets of Castile and the French king's mind; run D: the island "he da
-  conquista desta coroa e nunca foi largada por ella", no foreigner may trade there "sem meu consentimento e
+  conquista [desta] coroa e nunca foi largada por ella", no foreigner may trade there "sem meu consentimento e
   [particular] licença ... e em nenhum caso fazer fortalezas", and the French king and his ministers to be told so
   without letting it be known that Nisa reported it.
 - Letter 44 (`reading_l44.txt`, 11/17): thanks for the paper on Münster and the news of the Infante from the French
@@ -87,7 +88,7 @@ Manster" (the 27 Oct sweep had listed this passage as alphabet A). So alphabet B
   money to be raised "de huma [..] de [asucar?], [..] e azeite" sent through the Conselho da Fazenda, 20,000 cruzados
   to Luís Pereira; gifts to be offered so that "[se consiga] ficar eu incluido nos tratados della".
 - Letter 56 (`reading_l56.txt`, 3/4): "da inteligência con official (dos papeis tocantes a particulares) da junta
-  [de] Munster", as m0276 gives it.
+  [de] Munster", as m0276 gives it ("Of.al da Junta de Manster", so spelt there).
 - Letter 153 (`reading_l153.txt`, 19/32): "(visto se não entende tão no[s]) dos casamentos [do] Príncipe meu sobre
   todos muito amado e [prezado] filho [e] [das] [Infantas], (sobre que vos mandei escrever: porque) estes não
   [comunicareis] [nem] [confiareis] ao Marquês nem a outra [alguma] [pessoa], (mais que) as [que] vos [tenho]
@@ -101,7 +102,8 @@ Manster" (the 27 Oct sweep had listed this passage as alphabet A). So alphabet B
 - letter 49 (m0068): 21 holes, the largest the list of goods on ll. 11-12 - blocker: illegible; single unclear signs at 1060 px, no clear copy anywhere in the volume
 - letter 44 (m0066): 6 holes ('Münster' written without its n, the Infante formula, 'importância') - blocker: illegible; faint and crossed by descenders at 1060 px; no clear copy
 - letter 56: one word, 'de' (uyx, one extra sign) - blocker: illegible; one sign not resolved at 1060 px (m0276 gives 'de')
-- letter 153: 13 holes (do, prezado, e das, infantes, comunicareis nem, confiareis, alguma, pessoa, que, tenho, advertir) - blocker: too-short; the values they need (v = d, v = l, t = p, Z = e) occur only in this letter, or the groups carry extra or transposed signs; 32 words and two short siblings give no second occurrence
+- letter 153, 5 holes with a value found in this letter only (do: v = d; alguma: v = l; pessoa: t = p; que, advertir: Z = e) - blocker: too-short; 32 words, and the two short siblings (m0179, m0190) give no second occurrence of these values
+- letter 153, 8 holes with an extra, wrong or transposed sign (prezado, e das, infantes, comunicareis nem, confiareis, tenho) - blocker: needs-physical-access; as for letters 9 and 13, whether each sign is the scribe's slip or a misreading at 1060 px needs a better image from ANTT
 
 ## Escalation
 - [x] siblings: the whole volume swept (289 scans, 27 Oct); alphabet-B siblings m0179 and m0190 used; letter 8's cipher and clear paper used for alphabet A; 20 Dec: letters 42-48 on m0064-m0067 and 57-58 on m0085 checked for cipher (none but one blot in letter 43)
@@ -139,6 +141,10 @@ lines of `transcription_l09.txt`. The ones that decide a count:
 - The class stays "read in part" at 79.4%: every gap has an outside blocker (illegible, needs-physical-access, too-short), so the open-avenues tier (80%) is not claimed.
 - The statistical validation (profile outcome.validation) is the 27 Oct run on runs 1-3 and A-C; it was not re-run, as those NORMALISED lines are unchanged.
 - Letter 44 is the first 9 Oct 1643 letter on m0066 (ink numbers 42-48 in sequence on m0065-m0067), not the m0068 letter (which is 49).
+- Claims review of the page (20 Dec 2026), applied: the meta description, the glance (how the keys were found, the credit, 'kept from everyone but those he had been told to inform'), 'In 1642-43 the cipher is written in ordinary cursive letters (and once more in January 1644)', five lines for letter 153, quotes with their holes as the readings mark them, letter 56 as 'd?e'/'[de]', the hero sample as written (zox? zxanc?). Rejected in part: 'a prisoner since 1641' - no source in the folder gives 1641, so the year is cut and only 'moved de Alemanha a Milão' (the reading) is kept. Cut as not in the sources: the purpose of the Paris mission and 'Prince Teodósio was ten'. Richelieu is named as NOTES and the Carta inclusa give him ('o Card.al', 'a falta do Card.al'), not as cardinal-duke.
+- Letter-count of letter 153: 158 letters measured (profile length, `l153_cipher.txt` of 20 Dec); 148 was the 27 Oct transcription the anneals ran on, and both are stated.
+- Manster/Munster: m0276 spells 'Manster' (checked on the image 20 Dec); the cipher of letter 56 gives 'munster'. Quotes of m0276 keep 'Manster', the reading keeps 'Munster'.
+- Letter 153's 13 holes are split by blocker: the 5 value holes (v = d, v = l, t = p, Z = e) stay too-short; the 8 with extra, wrong or transposed signs take needs-physical-access, the blocker letters 9 and 13 use for the same kind of hole.
 
 ## Prior work
 
@@ -156,7 +162,7 @@ lines of `transcription_l09.txt`. The ones that decide a count:
   124 signs certain, 30 in probable words, 6 extra signs unexplained; about 96%. The two readings agree on P1 and P2.
   He took two corrections from the reading here (the fourth sign of "confiareis" is z, not x; c = h, from "filho",
   giving "tenho") and credits them. He reads the five words left open here (his P3-P4, "… as que vos {tenho} …
-  advertir"; "confiareis", "alguma" and "tenho" partly from sense). One disagreement, in the clear text before the
+  advertir"), 'tenho' from sense (his established text also marks 'Infantes', 'confiareis' and 'alguma' probable). One disagreement, in the clear text before the
   cipher: "entenderá no" (his) against "entende tão no[s]" (here). Checked here on 20 Dec 2026 against m0157: his
   division of P3-P4 and his seven-sign 'marquês' are on the image and taken into `l153_cipher.txt`; on the strict
   count 'as' and 'vos' read with the key, 'que', 'tenho' and 'advertir' stay holes.

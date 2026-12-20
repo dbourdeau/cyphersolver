@@ -1101,7 +1101,7 @@ PAGES = [
     dict(slug='joao1642', label='Jo&atilde;o IV to Nisa 1642&ndash;44', year='1642&ndash;1644', y=1642.95, place='Lisbon &rarr; Paris', st='partial', stt='read in part',
          title='Jo&atilde;o IV to the marqu&ecirc;s de Nisa, 1642&ndash;44',
          blurb='Six letters of Jo&atilde;o IV to his ambassador in Paris, copied into the embassy letter-book (ANTT Manuscritos da Livraria 1017) with passages in cipher. Two substitution alphabets were rebuilt from clear text in the same volume: clear copies of three 1642 letters, and a leaf listing later passages in clear. The 1642 letters concern the captive Infante D. Duarte, Richelieu&rsquo;s death and Madagascar; the 1643 letters the peace congress of M&uuml;nster; the 1644 letter, which had no decipherment, keeps the marriages of Prince Teod&oacute;sio and the Infantas secret. On a strict count 508 of 640 cipher words read (79%); the rest are copyist&rsquo;s slips, signs the scans cannot settle and values found once.',
-         quote='&ldquo;dos casamentos do Pr&iacute;ncipe meu sobre todos muito amado e prezado filho e das Infantas&rdquo;',
+         quote='&ldquo;dos casamentos [do] Pr&iacute;ncipe meu sobre todos muito amado e [prezado] filho [e] [das] [Infantas]&rdquo;',
          rights='Manuscript rights: Arquivo Nacional Torre do Tombo, via DigitArq'),
     dict(slug='boswell', label='Boswell', year='1643', y=1643, place='Oxford &rarr; The Hague', st='solved', stt='read in substance',
          title='Charles I and Nicholas to Boswell, 2 November 1643',
