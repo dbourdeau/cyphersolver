@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "pondichery1759 H1 (f095, glosses against the frozen partial key)",
+ "measured_at": "2026-12-19T12:45:21Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "881c2ee9a51547c81ca7fcb211ba30cef2ce4dace4d8b2ce1c0fc25e4163f1fd",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "ed6b6ba0f121730ff510f0158d14d5a2935ec0a728f689ac4e9199211a5ea131",
+  "PROTOCOL_v1.md": "8a887bfc15f42ee3e0907b286eade293a69fb25c447927ffb09676ef98f69657",
+  "key_v1.tsv": "0ef39a1c105bc623ba4f0166615f0f065177015b74723ba0095d592265a0b0ed",
+  "holdout_v1.txt": "3df4764338e8579d8dd31504a620b59b16fdb52024f707558f25873d7424b42d",
+  "reference_v1.txt": "2bb9a41987833934e82827e45beacbd6bf5b36dfebc121d21443810fe74a39be",
+  "reference_raw.txt": "0578d6d871ef89a95fe2c97c9bcbe40e761db69bfc1884ce63dafe9cb721ecef",
+  "filter_reference.py": "cec76187b8ba3a4a3609aa1a80ed425d2044b9c85a3ee3248b25d1d1ac1807eb"
+ },
+ "git": {
+  "manifest_commit": "a582d6948dc67e2cd0002ce3dd78d46099969543",
+  "manifest_commit_on_remote": [],
+  "issue_comment": "https://github.com/dbourdeau/cyphersolver/pull/2766#issuecomment-7867262150",
+  "rfc3161": null,
+  "head_at_measure": "a582d6948dc67e2cd0002ce3dd78d46099969543"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.3",
+ "metric": "group",
+ "groups": 133,
+ "coverage": 0.1053,
+ "score": 0.1667,
+ "controls": {
+  "n": 200,
+  "seed": 20261219,
+  "best": 0.3333,
+  "p95": 0.1667,
+  "mean": 0.0642,
+  "sd": 0.0877,
+  "at_or_above_real": 73
+ },
+ "p_empirical": 0.3682,
+ "z": 1.17,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}
