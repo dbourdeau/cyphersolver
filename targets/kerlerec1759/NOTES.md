@@ -487,10 +487,18 @@ below describe what the readers saw. Even where the proposed sense fits, 325 and
 after 411 remain holes. The checked French and English files retain the doubts. See also the
 20 December checks of nos. 72, 194, 226 and 228 above.
 
-From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. No person has checked the digits, and the ANOM images were not reachable in review.
+From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. The earlier review had no access to the ANOM images. The later personal spot check is identified below.
 
 - 647 / 642 (215 f. 111r l. 12 g. 12, lower number) - read: 647; checked: image, decode, transcription (pass 2); the one disagreement of 1,068 groups, pass 1 misread.
-- 325 (206 f. 82r l. 2 g. 11, under an ink blot) - read: 325 (si); checked: image, decode, transcription (both passes); fits the sense.
+- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345). Both transcriptions
+  and Andrew Beling's inspection of the sample favor 325. The 3 is clear, the 2 heavier.
+  Compare the rising diagonal and the projection to the left of the bowl on the four clearer
+  325s at f. 81r lines 7, 9 and 12 and f. 81v line 6. Compare also 445 and 345 on the same
+  line. The apparent loop under the dark stroke could also belong to a 6, as in 266 two
+  groups earlier. The adjacent 4 in 345 is heavily inked too. The old transcription comment
+  proposing a bold 25 over earlier writing is a hypothesis. Neither the underlying figure,
+  the order of the strokes nor the reason for the extra ink can be established from this image.
+  The key gives *si* for 325. It remains a hole. A different exposure or a second copy is needed.
 - 289 (215 f. 111r l. 17 g. 1, under a blot) - read: 289; checked: image, decode, transcription (both passes).
 - 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 268 as written, 258 (u, *traiteurs*) in the reading, marked as a slip restoration and counted as a hole; checked: image, decode, transcription.
 - 666 and 636 (207 f. 97r l. 4 g. 2 and l. 12 g. 2, retouched digits) - read: as written; checked: image, decode, transcription; both need 636 (voi), restored in the reading and counted as holes.
