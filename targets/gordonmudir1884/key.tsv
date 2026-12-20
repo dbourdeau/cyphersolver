@@ -1,0 +1,39 @@
+# Letter key of Gordon's cipher note to the Mudir of Dongola, Durham SAD.250/1/550 (16 Muharram 1302 / 4 Nov 1884).
+# Rebuilt on 20 Dec 2026 from the note itself, with the French translation of the dispatch printed in Le Bosphore
+# Egyptien no. 923 (20 Nov 1884, from the Moniteur Egyptien) as the crib. No period key is known for it; the table on
+# SAD.250/1/81 is not this key (NOTES.md). Grade C throughout (README Conventions: from a known-plaintext letter).
+# value = two Arabic-Indic digits as in transcription.txt. n = occurrences in transcription.txt (120 groups).
+# status "core": applied by key_replay.py to make decryption.txt. status "context": the value stands once on the leaf,
+# is read from the sentence alone and is NOT applied in decryption.txt; reading.md marks the letter [x]. Each context
+# value sits one digit from the usual value of its letter (63/69, 92/62, 47/27, 86/89, 36/38, 49/39): a copyist's slip
+# or a second value, the note cannot tell which. 54 also stands once but is the only value met for kaf.
+# 89 is the lam-alif ligature, one sign for two letters. Letters with no value: the note does not use them.
+# words = the words of the reading in which the value stands; (2) = twice in all, in one word or in two occurrences
+# of it. The counts in a row add up to n (جنيه stands twice; انفار and الانفار are listed apart).
+value	letter	name	n	status	words
+38	ا	alif	20	core	الخرطوم، اعتمدو، اللوا (2)، تقطعوا، الاخبار (2)، منا، واعطوا (2)، انفار (2)، باقي، اجرتهم، عندنا، اعطيناهم، تمانيه، الانفار (2)، اجره
+57	ب	ba	5	core	بخير، برتبت (2)، الاخبار، باقي
+14	ت	ta	7	core	اعتمدو، برتبت (2, the second for ta marbuta)، تقطعوا، لاتنين، اجرتهم، تمانيه (for tha)
+75	ج	jim	4	core	جنيه (2)، اجرتهم، اجره
+32	خ	kha	4	core	الخرطوم، بخير، الاخبار، خمسه
+15	د	dal	2	core	اعتمدو، عندنا
+34	ر	ra	8	core	الخرطوم، بخير، برتبت، الاخبار، انفار، اجرتهم، الانفار، اجره
+85	س	sin	2	core	نفسكم، خمسه
+35	ط	ta2	4	core	الخرطوم، تقطعوا، واعطوا، اعطيناهم
+84	ع	ayn	5	core	اعتمدو، تقطعوا، واعطوا، عندنا، اعطيناهم
+59	ف	fa	3	core	نفسكم، انفار، الانفار
+28	ق	qaf	2	core	تقطعوا، باقي
+54	ك	kaf	1	core	نفسكم (single occurrence; the 1884 translation has the second person, "Considerez-vous")
+69	ل	lam	2	core	اللوا (2, both lams; the first written above a barred 99)
+82	م	mim	10	core	الخرطوم، اعتمدو، نفسكم، منا، اجرتهم، منهم (2)، خمسه، اعطيناهم، تمانيه
+27	ن	nun	12	core	نفسكم، لاتنين (2)، انفار، جنيه (2)، منهم، عندنا (2)، اعطيناهم، تمانيه، الانفار
+39	ه	ha2	7	core	جنيه (2)، اجرتهم، منهم، خمسه، اعطيناهم، تمانيه
+62	و	waw	6	core	الخرطوم، اعتمدو، اللوا، تقطعوا، واعطوا (2)
+74	ي	ya	7	core	بخير، لاتنين، جنيه (2)، باقي، اعطيناهم، تمانيه
+89	لا	lam-alif	3	core	ولا، الاخبار، الانفار
+63	ل	lam	1	context	row 1, second group: ا?خرطوم (lam is 69 in row 4)
+92	و	waw	1	context	row 5, first group after the clear words: ?لا تقطعوا (the copyist corrected 92 to 62 four times elsewhere)
+47	ن	nun	1	context	row 7: م?ا, read منا (nun is 27 twelve times)
+86	لا	lam-alif	1	context	row 8: ?تنين, read لاتنين (lam-alif is 89 three times)
+36	ا	alif	1	context	row 13, first group: ?عطيناهم (alif is 38 twenty times)
+49	ه	ha2	1	context	closing line: اجر? (ha is 39 seven times)

@@ -1,6 +1,11 @@
 # Gordon's numeral note to the Mudir of Dongola, 1884 (Durham SAD.250/1/550)
 
-Status: closed from the evidence, 14 Nov 2026 (not read; open leads are physical sources)
+Status: read in part, 20 Dec 2026 (the letter key recovered from the note with a French translation printed in 1884 as crib; the
+core key gives 114 of 120 groups and 18 of 24 cipher words; see the section of 20 Dec 2026 at the end)
+
+Earlier status, 14 Nov 2026: closed from the evidence (not read; the leads left were physical sources). Everything from here to
+the section of 20 Dec 2026 is kept as written on 14 Nov and 3 Dec 2026; where it says the note is not read, or is probably a code,
+the later section replaces it.
 
 A single leaf from the siege of Khartoum: an Arabic note from General Gordon to Mustafa Pasha, Mudir of Dongola,
 made of two-digit Arabic-Indic numeral groups with a few words and two closing lines in clear Arabic. Nothing is
@@ -142,7 +147,7 @@ letter the note cites. `survey_durham.py` reproduces the survey.
 - **Result.** No second numeral text online to compare with; the repeated units could not be tested against a
   codebook. The leads left are physical: Kew (PRO 30/57/4) and the Durham reading room.
 
-## Remaining gaps
+## 14 Nov 2026: remaining gaps (replaced on 20 Dec 2026 by the list at the end; kept as written)
 
 - No key: Khalil Ibrahim's key is not known to survive, and the table does not list a column that reads the note.
   Blocker: no-key-material.
@@ -152,7 +157,7 @@ letter the note cites. `survey_durham.py` reproduces the survey.
   settle the grey pencil. Blocker: illegible.
 - The year digits at the foot of the leaf (1300-1302). Blocker: illegible.
 
-## Escalation
+## 14 Nov 2026: escalation (replaced on 20 Dec 2026 by the checklist at the end; kept as written)
 
 Done (14 Nov 2026): images read at native size; DECODE, Tomokiyo, Lasry and Hake searched; transcription, statistics,
 both Arabic columns of the table read and tested against Arabic letter frequencies (corpus
@@ -180,3 +185,137 @@ These do not reopen the closed target; nothing above is changed.
 4. **Contemporary break.** Slatin's letter to Gordon (Hake, *The Journals of Major-Gen. C. G. Gordon at Kartoum*, App. R, p. 520) says Gordon's scribe wrote a dispatch "half Arabic and half cipher" so badly that they could decipher it; the Mahdi (App. U, p. 528) lists among the seized papers "the cipher dated Sept. 22, 1884, sent to Mustafa Jawer, Mudir of Dongola" (on the rank of Liwa). On that report the mixed system was broken at the time, which suggests a weak system, and "كما سبق التحرير" may point to the 22 Sept letter, which makes "لواء" a crib to test. The Prior work section above says this leaf is probably not the 22 Sept item; both statements stand: the leaf may be a later or a copy of a different letter.
 
 He also reads, in the closing lines, "حال حضورهم لنا" ("on their arrival with us"). Not tested against the groups.
+
+## 20 Dec 2026: the letter key, from the note and a translation printed in 1884
+
+Work of fauxnatty: the printed translation was found with OpenAI Codex; the key, the reading and the replay were made
+with Anthropic Claude. Model work throughout; no Arabic reader has checked the reading or the clear words. Files:
+`key.tsv`, `decryption.txt`, `reading.md`, `contemporary_fr.md`, `key_replay.py`; `transcription.txt` and
+`clear_words.md` are updated.
+
+### The printed translation
+
+*Le Bosphore Égyptien* (Cairo), no. 923, 20 Nov 1884, p. 1 (foot of column 2, head of column 3), reprints from the
+official *Moniteur Égyptien* the French translation of a telegram of the Mudir of Dongola dated 15 Nov 1884: two
+messengers sent to Gordon had come back, and "quatre dépêches chiffrées identiques en date du 16 Moharrem 1302
+(4 novembre 1884)", addressed by Gordon to "Moustapha Yawer pacha", had been passed on from the station of Debbeh.
+Their text follows in French (`contemporary_fr.md`, transcribed from the page image; scan at
+`https://pfe.cealex.org/diffusion/PFEWeb/pfe_018/PFE_018_355_w.pdf`). So the dispatch was deciphered at Dongola at the
+time, and a translation of that decipherment was in print within sixteen days. The Arabic decipherment and the key
+are not printed there. The *Moniteur Égyptien* issue itself was not seen.
+
+This fits what was already here: the foot of the leaf has ١٦ م (Brice Dudout's date, 3 Dec 2026, now confirmed), the
+address has ياور, and Hansard (14 Nov 1884) has Kitchener's messenger reaching Debbeh with "four Arabic cipher
+letters". Leaf 550 is one of the four, or a copy of one (بختم غوردون). A web search on 20 Dec 2026 for an English
+version of the text (Hansard, Hake's edition, the catalogue of TNA PRO 30/57/4) found none.
+
+### The transcription: one cell re-read
+
+The stack between rows 3 and 4 was entered on 14 Nov as one cell, 99 to 64 to 54, in row 4. On the native crop it is
+two groups: 54 stands on row 3's line, in the gap row 3 otherwise has in its fifth place; under it 69 is written
+above a bar, and 99 under the bar stands on row 4's line. Row 3 is 62 27 59 85 54 82 57 34 and row 4 is
+14 57 14 38 69 69: 120 groups, 26 distinct values. Nothing else in `transcription.txt` changed.
+
+### How the key came out
+
+The system is a letter-for-letter substitution, one two-digit value for each Arabic letter, with one value (89) for
+the ligature lam-alif. No word division in the cipher; the clear Arabic words stand where they fall in the sentence.
+
+1. The four closing groups 38 75 34 49 follow the clear لم يعطهم ("he did not give them") where the French has
+   "n'ont pas reçu de salaire": ا ج ر ه, اجره ("a wage"). The same 38 75 34 stands in rows 10 and 11 followed by 14 39 82.
+2. Row 1 and the start of row 2 against "Khartoum est en bon état": 38 63 32 34 35 62 82 | 57 32 74 34 = الخرطوم بخير,
+   with 38 = ا and 34 = ر already fixed by step 1.
+3. Those letters carry the rest. Rows 3 to 5 give برتبت اللوا before the clear كما سبق التحرير ("comme Liwa ainsi que
+   je vous l'ai écrit précédemment"; "liwa" is the crib Brice Dudout proposed on 3 Dec 2026). Rows 8 and 9 give
+   تنين انفار after a group that stands once ("deux messagers"), rows 9 to 11 جنيه باقي اجرتهم, rows 11 and 12 منهم خمسه ("5 pour chacun"), rows 13 to 15
+   اعطيناهم تمانيه جنيه ("je leur ai également donné huit Livres").
+4. 89 has to be two letters: 92 89 14 28 35 84 62 38 is ولا تقطعوا only if 89 is لا, and the same value then gives
+   الاخبار (row 6) and الانفار (row 15).
+
+The key is in `key.tsv`: 20 values that the reading uses in more than one word or that have no rival (the "core"), and
+6 values that stand once each (below). On the digit grid the letters follow neither the hijāʾī nor the abjad order
+(`python3 key_replay.py` prints the grid), so the cells the note does not use cannot be filled by rule.
+
+### The reading
+
+`reading.md` (Arabic, English, row by row). In short: Khartoum is well; consider yourselves at the rank of Liwa, as
+previously written; do not cut off the news from us; give the two men ten pounds, the rest of their wage, five each;
+we gave them eight pounds here; since they told us they were given no wage on coming to us, each is to have fifteen
+pounds, including the ten already mentioned. The spelling is colloquial and chancery by turns: تمانيه for ثمانية,
+اتنين for اثنين, open ta in برتبت, no hamza.
+
+Count by the strict rule: 24 words are in cipher, 18 are given whole by the core key, 6 carry one letter from a group
+that stands once: 0.75, so "read in part". By groups the core key gives 114 of 120. The sense of every sentence is
+the one the 1884 translation gives.
+
+### Six groups that stand once
+
+63 (row 1), 92 (row 5), 47 (row 7), 86 (row 8), 36 (row 13) and 49 (closing line) each stand once, and each is one
+digit away from the usual value of the letter the sentence wants there (69 lam, 62 waw, 27 nun, 89 lam-alif, 38 alif,
+39 ha). On the native crops they are written as transcribed, so they are not misreadings here. They are either slips
+of the copyist (the sheet is a copy, and he corrected 92 to 62 four times elsewhere) or second values of the key; one
+occurrence each cannot settle it. They are left as written in `transcription.txt`, not applied in `decryption.txt`,
+and marked `[x]` in `reading.md`. 54 (kaf, in نفسكم) also stands once, but it is the only value met for its letter.
+
+### Checks (`python3 key_replay.py`)
+
+- Replay: `decryption.txt` is rebuilt from `key.tsv` and `transcription.txt` with 0 differing lines, and the cipher
+  words of `reading.md` match the key output letter for letter with 0 mismatches; the six bracketed letters stand
+  exactly where the six single values are.
+- Words the key was not fitted on: خمسه and تمانيه come out where the French has 5 and 8; جنيه, انفار and اجر repeat.
+  Reassigning the same 20 letters to the same 20 values at random finds at most 3 of those words in 20,000 draws; the
+  key finds 8.
+- Shuffled order: fitting the same reading to the groups in shuffled order, one letter per value, explains at most
+  0.417 of them in 20,000 shuffles (median 0.333). For the real order the figure is 1.000 by construction: it is the
+  replay, not a second test.
+- No held-out passage was frozen before the key was made, so there is no pre-registered test. The outside evidence is
+  the printed translation.
+
+### The Durham table again
+
+The recovered key is not on SAD.250/1/81: of the 19 letters in both, column N1 agrees on none and N2 on two (kaf 54
+and ha 39, both low-confidence readings of the table). The 14 Nov verdict stands: same family of two-digit letter
+keys, a different keying.
+
+### What the 14 Nov 2026 analysis got wrong, and why
+
+It concluded that the note "does not behave like a letter-for-letter substitution of running Arabic prose" and was
+more likely a code for names or sums. It is a letter substitution. Three things misled the attack: the article and
+most connectives are in the clear words or inside the lam-alif sign, so lam is rare (3 of 120) and there is no ال
+bigram to find; lam-alif is one sign, which a one-letter-per-value model cannot place; and 120 groups of colloquial
+chancery Arabic are far from the modern-prose trigram model used. The readings of three clear words (عتق, وفر,
+وجلسان) were also wrong (`clear_words.md`).
+
+## Transcription doubts
+
+Checked on 20 Dec 2026 against native-resolution crops of the Durham IIIF image with no overlay, and against the
+decode. No second transcription exists: the other three copies of the dispatch are not found.
+
+- stack 54 / 69 over a barred 99 (rows 3 and 4, fifth place) - read: 54 on row 3, 69 on row 4; checked: image, decode; 54 stands on row 3's line and fills its gap, 69 above the bar replaces the 99 on row 4's line; the decode has نفسكم and اللوا.
+- 63 (row 1, second group) - read: 63; checked: image, decode; the second digit is a chevron with a spur, not the looped 9 of the two 69s in row 4; the decode wants lam, so the group stays 63 and its letter is marked in the reading.
+- 92 (row 5, first group after the clear words) - read: 92; checked: image, decode; a clear 9 and hook with no correction above it, unlike the four corrected cells; the decode wants waw (62).
+- 47 (row 7, fourth group) - read: 47; checked: image, decode; a clear epsilon 4 and V; the decode wants nun (27).
+- 86 (row 8, fourth group) - read: 86; checked: image, decode; caret and a 6-shape (hook and stem), without the loop of the 9 in 89; the decode wants lam-alif (89).
+- 36 (row 13, first group) - read: 36; checked: image, decode; two-prong and 6-shape, not the caret of 38; the decode wants alif (38).
+- 49 (closing line, fourth group) - read: 49; checked: image, decode; a clear epsilon 4, unlike the two-prong of 39 in rows 10 to 15; the decode wants ha (39).
+- 35 in lighter ink (row 1, fifth group) - read: 35; checked: image, decode; the first digit is malformed and could be taken for 4; the decode has ط in الخرطوم, and 35 is ط in rows 6, 8 and 13.
+- the 3/4 and 2/6 pairs in the other groups (all rows) - read: as in transcription.txt; checked: image, decode; every row was looked at again on strips at half scale and the cells above at native scale; each of the other 113 groups gives a letter that builds a word, so a wrong 3/4 or 2/6 would show as a broken word, and none does.
+
+## Remaining gaps
+
+- the six groups that stand once, 63 92 47 86 36 49, one letter each in الخرطوم, ولا, منا, لاتنين, اعطيناهم, اجره - blocker: too-short; each occurs once in 120 groups, so the note cannot show whether it is a copyist's slip or a second value of the key; another copy of the dispatch would.
+- the letters the note does not use (ث ح ذ ز ش ص ض ظ غ and any separate hamza or ta marbuta sign) have no value - blocker: too-short; the grid is not in alphabetical order, so they cannot be placed by rule.
+- the other three of the four identical dispatches, the earlier cipher letter this one cites, and Khalil Ibrahim's key - blocker: needs-physical-access; none is in the digitised Durham units (survey of 14 Nov 2026); TNA PRO 30/57/4 and the Durham reading room are the places to look.
+- the signs after ذكرها at the end of the last line and the words beside معلوم at the foot (clear writing, not cipher) - blocker: illegible; not made out at native resolution by the model; an Arabic reader may read them from the same image.
+
+Also owed, and not a gap in the text: an Arabic reader's check of `reading.md` and `clear_words.md`, and a look at
+the issue of the *Moniteur Égyptien* that the *Bosphore* reprints.
+
+## Escalation
+
+- [x] siblings: the digitised Durham units around the leaf were surveyed on 14 Nov 2026 (278 leaves, no other numeral leaf); the three sister copies of this dispatch are not among them.
+- [x] clear-pages: the covering letter SAD.250/1/549 and the clear lines of the leaf were read; neither is a decipherment (Palmer only says Khalil Ibrahim "has the key").
+- [x] known-keys: both Arabic columns of SAD.250/1/81 were tested on 14 Nov 2026 and compared with the recovered key on 20 Dec 2026; not this key.
+- [x] print: Le Bosphore Égyptien of 20 Nov 1884 has the dispatch in French (used here); Hake's edition, DECODE, Tomokiyo and Lasry were searched on 14 Nov 2026 and a web search on 20 Dec 2026 (Hansard, Hake, the TNA catalogue) found no other text of it.
+- [x] key-rebuild: the key was rebuilt from the cribs and carried through all 120 groups; the six single values and the unused letters cannot be extended from this text.
+- [x] retry: every group was decoded again with the finished key and each single value looked at on the image; the six stay marked.
