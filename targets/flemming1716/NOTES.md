@@ -9,8 +9,14 @@ shuffled keys reach at most 0.733. Six further passages were then decoded with t
 written before decoding (its order rests on local file times only): five clear the same bar (0.909 to 0.960), and
 **one misses it, 0.849 against 0.85** (Loss to Wackerbarth, 5 Sept 1716), because 20 transcription disagreements were
 left as gaps (25 of the 32 doubtful groups of three passages were later settled on the image by a blind reading
-under a rule written first, 6 Dec 2026; the test figures were not re-scored). Over the eight readings, 769 of 983 cipher words are read strictly (0.782): every supplied or corrected
-letter, guessed word, unvalued code and doubtful group is a hole (`scripts/count.py`). Further cipher items in both volumes await transcription. No printed reading of these letters was found.
+under a rule written first, 6 Dec 2026; the test figures were not re-scored). Over the eight readings, 769 of 983 cipher words were read strictly (0.782, the figure of 5-11 Dec 2026). **Key v2
+(19 Dec 2026, below) and 36 doubtful groups settled on the decode raise this to 776 of 885 cipher words (0.877)**, by
+`scripts/count.py` with the repository's measure (`research/reading_audit/v10_relabel.py`); the same measure on the
+readings as they stood before gives 555 of 769 (0.722), the difference from 0.782 being the word counts of the older
+measure. Every supplied or corrected letter, guessed word, unvalued code and doubtful group is still a hole. Key v2
+came after every held-out test and is not covered by them. Further cipher items in both volumes await transcription:
+the archive's image server reset every connection from this session's network (19 Dec 2026), so no image could be
+checked or transcribed this round. No printed reading of these letters was found.
 
 ## Parallel manuscripts, 27 and 28 May 1716
 
@@ -76,12 +82,55 @@ The key as frozen on 5 Dec 2026 (`verification/r1_2026-12-05/scripts/key_v1.py`)
 156; the slip writes 196, and 196 is the number the letters use (18 times). Codes are not scored, so no test result
 changes; `key/key_v1.tsv` follows the slip.
 
-Not in the key, and so marked as holes wherever a reading uses them: 96 and 101-106 (they stand where x, y or z is
+Not in key v1 (key v2, below, now gives the letters and the null rule), and so marked as holes in the v1 readings: 96 and 101-106 (they stand where x, y or z is
 wanted: "deu[96]", "lu[101]", "importunité[103]", "[106]u" = zu), 103/104/130 (s or z), the slip's 97-100 "x", which
 stands for y in every place read (icy, luy, moy, seyn), and the name codes 131 (King Augustus), 177 (the Emperor),
 214 (Sweden), 279 (the Czar), initially proposed from context. The May parallel manuscripts give the tsar for 279, Russiens for 288 and a partly abbreviated expression for 131. Codes 135, 175, 176, 207, 215, 226, 280, 287, 488, 543,
 713, 719 and 722 remain unidentified. Four-digit groups and groups of 500-915 stand inside words where no letter is missing and
 look like nulls (inferred).
+
+## Key v2 (19 Dec 2026, `key/key_v2.tsv`)
+
+Key v1 unchanged, plus values for the groups key v1 leaves out, each from the distribution of the group in the 21
+decrypted papers of this folder (the eight readings and the five, three, three and two papers of `manteuffel-aug1716b/`,
+`loss-aug1716/`, `manteuffel-aug1716/` and `loss-25aug1716/`) and, where one exists, a contemporary clear copy:
+
+- **x 96-99, y 100-102, z 103-106.** The slip's "x 97-100" is one place off, as its pencil continuation of the second
+  alphabet is: 96 stands for x in deux, aux, exhortatoire, exécuter, extrêmement and la Saxe (the clear copy of Loss to
+  Manteuffel, 25 Aug 1716, ff. 26r-27r, writes "la Saxe"; 13 places in all); 97-99 for x in paix, exclusion, mieux,
+  existant, nouveaux, avantageux, prétexte, ceux, Saxe, expressions (20 places, none wanting y); 100 for y in all 34
+  places (luy, icy, celuy, envoyer, yeux, Dolgoruky, where the clear copy has "Dolgorucky"); 101-102 for y in 19 places
+  (luy, icy, croyant, ceux-cy, appuy, "qui y règnent"); 103, 104 and 106 for z in 6 places (importunitez, repoussez,
+  armez, Czar spelled c-103-a-r, German zu twice). 105 is not attested.
+- **127-130 v, x, y, z**: the second alphabet 107-126 (a-u without j) continued; 128 is x in "aux" (3 places), 129 y in
+  luy, celuy and y (4), 130 z in traitez, alliez, assez, chez, confédérez and German Zustand (9). 127 is not attested.
+- **Groups of 500 and above are nulls.** 92 occurrences of 60 such groups (four-digit groups included) stand
+  inside words, at the start of a run or beside a code, and read as nulls they leave nothing missing
+  (fai·501·sant, conuena·620·bles, fauo·630·rite, legouu·711·erneur, dep·786·echer, prendre la·861·dessus). In
+  "conj-888-onctures" the contemporary clear copy of 25 Aug 1716 reads "conjonctures". At three places a letter is
+  also missing beside the null (d·911·fendre for défendre, la·802·es, conquea·814·tes), and in "[543]s Danois" the le
+  of les is missing; those words stay holes. 713, 719 and 722, listed before among the unidentified codes, start the
+  numbered articles of 04-0248 where the clear text continues without a gap ("Personne au monde, [713] ny les
+  Danois"), so they fall under the rule.
+- **Codes with a contemporary clear witness**: 279 le Czar and 288 Russiens (the clear copies of the May dispatches,
+  `may/28/WITNESSES.md`), 131 the King my master (27 May clear copy "le Roi m.m."; the expansion is ours), 160
+  Courlande (27 May), 195 la cour de Prusse, 203 Kniphausen and 137 V.E. (the glossed letter and clear copy of 25 Aug
+  1716, `loss-25aug1716/`).
+
+Conventions added to the readings: German w, which the table lacks, is enciphered with u/v and written w
+(`scripts/check_reading.py` reads w as u); -ez endings are written as the cipher spells them (traitez). Key v1 stays the
+frozen key of the tests (`verification/`) and `python scripts/decode.py --all --v1` still reproduces the v1
+decryptions; `decryption/` now holds the v2 output. **Not covered by a held-out test**: key v2 was built after every
+test, from the very papers it reads; a fresh frozen test on a letter not yet transcribed is the open step. A
+validation run on v2 (`validation_v2.tsv`, `scripts/mk_validation.py --v2`) could not be made: the corpus host of the
+French model is not reachable from this session.
+
+**DECODE 7854-7856 compared (19 Dec 2026).** The three Flemming keys of Loc. 03233/02 that Anne-Simone Rous entered
+were opened through de-crypt.org and read on the images: 7854 (with Daniel Ludolff in Copenhagen, 1715-16: A 30/28,
+B 29/19, C 28/18 ..., codes 100 le Roy, 102 la Reine, 122 Manteuffel ...), 7855 ("Chiffre banal": names 194
+Loewenhaupt, 198 Stanislas, 254 Ilgen ...) and 7856 ("Chiffre de l'Envoyé de Loos et du Comte de Nostitz": 11 a, 12 b,
+13 a, 14 b ... and a German syllabary) are three tables different from key v1 (11-15 a, 198 Ilgen). None is the period
+key of this correspondence, and none gives a value for the open codes.
 
 ## Held-out test and readings, in `verification/`
 
@@ -166,8 +215,8 @@ What the letters say, in brief:
   Hinrichs 1971, Biliński's 2025 book on Feldman.
 - **DECODE** holds Flemming keys of Loc. 03233/02 transcribed by Anne-Simone Rous and George Lasry, among them one "of
   Flemming with Count of Loss and Count of Nostitz" (record 7856), a Copenhagen key of 1715-1716 "with Daniel Ludolff"
-  (7854) and a "Chiffre banal" (7855). Not compared with key v1 (gaps). If one matches, key v1 is a period key and their
-  transcription must be credited.
+  (7854) and a "Chiffre banal" (7855). Compared with key v1 on their images on 19 Dec 2026 (section Key v2): three
+  different tables, none of them this correspondence's key.
 - **Upstream, related and different:**
   - lead 2658 (Loc. 00694/10): Dr. Krauske's 1893 table for Manteuffel's reports of 1712-13. Its seven frames were
     seen on 6 Dec 2026: a different table (1 f, 2 e, 3 w, 11 k, 13 m, 20 b, 25 a, 28 t, against key v1's 1-10 nulls,
@@ -180,27 +229,27 @@ What the letters say, in brief:
 
 ## Escalation
 
-- [x] siblings: every frame of Loc. 00695/01-07 (2,605 files) screened with text recognition for lines of figures and grouped into about 91 items (round 2); 695/01-02 (1714-15) have no cipher, 695/03-04 hold about 64 items in key v1 where tested, 695/05-07 are in other keys. DECODE record names 7530-7900 scanned: Flemming keys 7854-7856 found, not opened (login).
-- [x] clear-pages: no clear copy or decipherment of any key-v1 letter found in 695/03-04; the two copies of Loss's letter of 15 Aug 1716 compared with each other (control 4 above); one found since: the contemporary clear copy and interlinear glosses of Loss to Manteuffel, 25 Aug 1716 (695/04 ff. 25-27, PR #1666), which give 203, 195 and 137 (`loss-25aug1716/`).
-- [x] known-keys: the 1925 slip (used); Krauske's 1893 table, Loc. 00694/10 (seen 6 Dec 2026, a different table); the period table Loc. 00675/10 file 0080 (the 1717-18 key, not this one); the other tables of Loc. 00675/10 fetched but not screened by eye; DECODE 7854-7856 not compared (login requested 6 Dec 2026).
+- [x] siblings: every frame of Loc. 00695/01-07 (2,605 files) screened with text recognition for lines of figures and grouped into about 91 items (round 2); 695/01-02 (1714-15) have no cipher, 695/03-04 hold about 64 items in key v1 where tested, 695/05-07 are in other keys. DECODE record names 7530-7900 scanned: Flemming keys 7854-7856 found and opened on 19 Dec 2026 (other tables, section Key v2).
+- [x] clear-pages: no clear copy or decipherment of any of the eight letters read here found in 695/03-04; the two copies of Loss's letter of 15 Aug 1716 compared with each other (control 4 above); found since: the contemporary clear copy and interlinear glosses of Loss to Manteuffel, 25 Aug 1716 (695/04 ff. 25-27, PR #1666), which give 203, 195, 137, 96 and 100, and the clear copies of the May dispatches (279, 288, 131, 160); all now in key v2.
+- [x] known-keys: the 1925 slip (used); Krauske's 1893 table, Loc. 00694/10 (seen 6 Dec 2026, a different table); the period table Loc. 00675/10 file 0080 (the 1717-18 key, not this one); the other tables of Loc. 00675/10 fetched but not screened by eye; DECODE 7854, 7855 and 7856 opened through de-crypt.org and read on their images, 19 Dec 2026: three different tables.
 - [x] print: Feldman 1925-1935, the Poznań 1925 congress volumes, Gierowski, Kosińska, Perłakowski, HathiTrust phrase searches, Polish digital libraries, Rous 2024: no reading of these letters; Tomokiyo and Lasry's lists have no Manteuffel or Flemming entry (upstream lead 2658 vetting, 16 Nov 2026).
-- [x] key-rebuild: the second alphabet completed from the training letter (111-126) and frozen; the values of 96, 101-106 and 130 and four name codes inferred from context after the tests, kept out of the key and marked.
-- [x] retry: every passage decoded once with the frozen key; the 32 doubtful groups of 03-0147, 04-0096 and 04-0248 retried on the image by a blind reading (6 Dec 2026): 25 settled, 7 left unsettled (listed below).
+- [x] key-rebuild: the second alphabet completed from the training letter (111-126) and frozen (5 Dec 2026); key v2 (19 Dec 2026): x 96-99, y 100-102, z 103-106, 127-130 v x y z, the null rule for 500 and above, and seven codes from contemporary clear copies (section Key v2; not covered by a held-out test). The other codes have no value in any key or clear copy found.
+- [x] retry: every passage decoded with the frozen key; the 32 doubtful groups of 03-0147, 04-0096 and 04-0248 retried on the image by a blind reading (6 Dec 2026): 25 settled, 7 left unsettled. 19 Dec 2026: all eight readings regraded with key v2 and 36 doubtful groups settled on the decode (24 doubts and 12 hook forms) (Transcription doubts); the remaining groups need the images, which this session could not reach.
 
 ## Remaining gaps
 
-- Other cipher items of Loc. 00695/03-04 (among them 695/04 files 0103-0142, Sept 1716, and the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379, which the French scorer cannot test) - blocker: not-attempted; key v1 reads every item tried, transcription is the only cost. The French papers of files 0356-0378 are read in `manteuffel-aug1716b/` (11 Dec 2026).
-- The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug Duplicat - blocker: not-attempted; same key. The Duplicat's files 0387-0389 hold the body of the 29 Aug letter read from the original in `manteuffel-aug1716b/` (03-0356); they were not transcribed.
-- 203 (Kniphausen), 195 (the Prussian court) and 137 (V.E., Manteuffel) are glossed in the clear copy of Loss to Manteuffel, 25 Aug 1716 (`loss-25aug1716/`); not added to the key.
-- Unresolved name codes include 135, 175, 176, 177, 207, 214, 215, 226, 280, 284, 287, 488, 543, 713, 719 and 722. The May parallels confirm 279 and 288, while 131 and 284 have abbreviated referents. See [the manuscript comparison](may/28/WITNESSES.md). - blocker: no-key-material; the 1925 slip names only five codes, and no clear copy of the passages that use the others has been found.
-- The values of 96, 101-106, 130 and the slip's 97-100 (read as y) - blocker: not-attempted; a new frozen test on an unread letter would settle them; marked as holes meanwhile.
-- 2 doubtful groups of 04-0096, 3 of 04-0248 and 2 of 03-0147, left unsettled after a blind image reading - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions.
-- DECODE records 7854, 7855, 7856 (Flemming keys of Loc. 03233/02) - blocker: not-attempted; their images need a DECODE login (requested 6 Dec 2026) and Loc. 03233/02 is not online at the archive.
-- Loc. 00695/05 (Dec 1716-Jan 1717) items of "131": not in key v1. Andrew Beling (PR #1618) found them in DECODE key
-  R5075 with its struck-number cancel rule; split at review into `targets/kirchmann1717` (another key, its own folder).
-  Not a gap of this target any more.
+- Other cipher items of Loc. 00695/03-04 (among them 695/04 files 0103-0142, Sept 1716, and the German papers of 695/03 files 0365-0367, 0370-0376 and 0378R-0379) - blocker: workable; key v1 reads every item tried, transcription is the only cost; attempted 19 Dec 2026: the archive's image server (www.archiv.sachsen.de) reset every connection from this session's network, so nothing could be fetched. Next step: transcribe from the images in a browser session. The French papers of files 0356-0378 are read in `manteuffel-aug1716b/` (11 Dec 2026).
+- The rest of the 7 June 1716 enclosures (files 0146, 0148-0149) and files 0392-0396 after the 29 Aug Duplicat - blocker: workable; same key, same image block (19 Dec 2026). The Duplicat's files 0387-0389 hold the body of the 29 Aug letter read from the original in `manteuffel-aug1716b/` (03-0356); they were not transcribed.
+- Key v2 (x, y, z, the null rule and seven codes) is not covered by a held-out test - blocker: workable; freeze it and measure it on a letter transcribed after the freeze (`tools/holdout/`), which needs the images.
+- Name codes with no value: in the eight readings 135, 159, 175, 176, 177, 207, 214, 215, 226, 280, 287 and 488 (12 codes, 18 occurrences; 177 the Emperor and 214 Sweden are contextual guesses); in the other papers of this folder also 143, 150, 162, 167, 168, 169, 194, 200, 283, 284, 365, 424, 445, 449, 474, 480, 481 and 485 - blocker: no-key-material; the 1925 slip names five codes, DECODE 7854-7856 are other tables, and no clear copy of the passages that use them has been found.
+- About 70 words of the eight readings where the key gives a wrong or missing letter for a group read with certainty (Meklen[b]urg for c, app[r]ouve for q, the clerk's omissions in ma[l]gré, Vi[r]mond) - blocker: workable; each group can be looked at again on the image to tell a misreading here from the clerk's slip (key v1/v2 is a 1925 reconstruction, so the one-digit rule does not apply).
+- 9 doubtful groups left after the image checks and the decode (03-0139 run 3 {31|?} and run 4 {46-struck}, 03-0147 runs 9 and 12 {?}, 03-0331 runs 8 and 10 {?}, 03-0390 run 3 {80|800}, 04-0096 run 5 {120|129}, 04-0248 run 13 {68|66|60}) - blocker: illegible; blots or overwriting, or the blind reader disagreed with both transcriptions, and neither alternative gives a word.
+- The readings in `may/`, `july/`, `september/`, `loss-aug1716/`, `manteuffel-aug1716/`, `loss-25aug1716/` and `manteuffel-aug1716b/` are not re-read with key v2 and, except the five papers of `manteuffel-aug1716b/`, not counted on the read bar - blocker: workable; their frozen decryptions are kept as they are; a v2 decryption beside each and a strict count are the next step.
 - Two groups of the 20 Aug Duplicat left open in `manteuffel-aug1716b/` (run 4 {107|102}, run 8 {87|82}) that its first copy (files 0295-0302, transcribed once, blind) gives as 107 and 87 - blocker: illegible; listed, not applied, because the settled file was frozen before the collation.
 - 26 groups of the five papers of `manteuffel-aug1716b/` left open after settlement on the image (23 where the two readers disagreed, 3 that both marked doubtful), and 2 illegible under later strokes (`manteuffel-aug1716b/transcription/settlement/decisions.tsv`) - blocker: illegible; most lie under the later pen strokes and bars or are overwritten.
+
+Not a gap of this target: the Loc. 00695/05 (Dec 1716-Jan 1717) items of "131" are not in key v1. Andrew Beling (PR
+#1618) found them in DECODE key R5075 with its struck-number cancel rule; split at review into `targets/kirchmann1717`.
 
 ## Transcription doubts
 
@@ -219,39 +268,53 @@ marked corrections: 03-0147 run 4 group 1 (120 = o before code 215), 04-0096 run
 read; probably the clerk's slip, inferred), 04-0096 run 4 group 72 (62 = n after "Smolesk"), 04-0248 run 12 group 24
 (67 = o in "Suédos", no i). 04-0248 run 13 group 12 is now {68|66|60}: the blind reading gave 60.
 
-- 03-0139 run 3 group 28 (file 0140L): {76|46}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
-- 03-0139 run 3 group 34 (file 0140L): {87|77}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
-- 03-0139 run 3 group 73 (file 0140L): {54|?}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
+On 19 Dec 2026 (key v2) 24 doubtful groups were settled on the decode where the transcribers' own alternatives include a value that gives the letter the word wants and the others give none, or where every alternative gives the same letter or value; and the 12 hook forms of 03-0139 that the round-3 rule had settled as 61 were read as 67 (lines below; the round-3 rule took 61 from one hook form in 0138L where n is wanted, in "Virmond"). The images could not be reached from this session, so no group was looked at again; a group where a blind reading gave a third value (04-0248 run 13 group 12, 60) was left. These settlements come after every test and change no test figure.
+
+- 03-0139 run 1 group 97: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 2 group 45: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 3 group 116: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 3 group 24: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 3 group 113: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 4 group 35: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 4 group 63: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 5 group 48: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 10 group 25: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 10 group 34: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 12 group 83: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 12 group 52: hook form "6r", {67|61} in both transcriptions, settled as 61 by the round-3 rule; read: 67 (o), settled 19 Dec 2026; checked: image (both readers saw the hook form), decode (every one of the 12 hook forms in this letter stands where o is wanted; with 61 none gives a word)
+- 03-0139 run 3 group 28 (file 0140L): {76|46}; read: 76 (r), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (76 gives r, which the word wants; 46 gives i)
+- 03-0139 run 3 group 34 (file 0140L): {87|77}; read: 77 (r), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (77 gives r, which the word wants; 87 gives t)
+- 03-0139 run 3 group 73 (file 0140L): {54|?}; read: 54 (l), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (54 gives l, which the word wants; ? gives nothing (unread by one transcriber))
 - 03-0139 run 3 group 107 (file 0140L): {31|?}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
-- 03-0139 run 3 group 25 (file 0140R): {49|46}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
+- 03-0139 run 3 group 25 (file 0140R): {49|46}; read: 46 (i), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (46 gives i, which the word wants; 49 gives k)
 - 03-0139 run 4 group 29 (file 0140R): {46-struck}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
-- 03-0139 run 4 group 117 (file 0141L): {22|?}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
-- 03-0139 run 5 group 36 (file 0141R): {84|64}; read: unread (a hole in the reading); checked: image (settle rules written before decoding), decode (left unread)
+- 03-0139 run 4 group 117 (file 0141L): {22|?}; read: 22 (c), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (22 gives c, which the word wants; ? gives nothing (unread by one transcriber))
+- 03-0139 run 5 group 36 (file 0141R): {84|64}; read: 64 (o), settled 19 Dec 2026 on the decode; checked: image (settle rules written before decoding), decode (64 gives o, which the word wants; 84 gives t)
 - 03-0147 run 9 group 5 (file 0147R): {?}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
 - 03-0147 run 12 group 2 (file 0147R): {?}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
-- 03-0313 run 2 group 21 (file 0313R): {123|122}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0313 run 5 group 22 (file 0313R): {158|156}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0313 run 6 group 28 (file 0313R): {101|102}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0313 run 6 group 34 (file 0313R): {67|61}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0313 run 6 group 38 (file 0313R): {67|61}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0331 run 1 group 21 (file 0331R): {38|58|30}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 1 group 22 (file 0331R): {88|48}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 2 group 6 (file 0331R): {64|68}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 4 group 32 (file 0331R): {70|30}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 4 group 42 (file 0331R): {54|57}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 5 group 22 (file 0332L): {64|68}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
+- 03-0313 run 2 group 21 (file 0313R): {123|122}; read: 123 (r), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (123 gives r, which the word wants; 122 gives q)
+- 03-0313 run 5 group 22 (file 0313R): {158|156}; read: 158 (code "Pologne"), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (158 gives code "Pologne", which the word wants; 156 gives a number with no value)
+- 03-0313 run 6 group 28 (file 0313R): {101|102}; read: 101 (y), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (every reading of the group gives y)
+- 03-0313 run 6 group 34 (file 0313R): {67|61}; read: 67 (o), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (67 gives o, which the word wants; 61 gives n)
+- 03-0313 run 6 group 38 (file 0313R): {67|61}; read: 67 (o), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (67 gives o, which the word wants; 61 gives n)
+- 03-0331 run 1 group 21 (file 0331R): {38|58|30}; read: 38 (g), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (38 gives g, which the word wants; 58 gives m; 30 gives e)
+- 03-0331 run 1 group 22 (file 0331R): {88|48}; read: 88 (u), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (88 gives u, which the word wants; 48 gives i)
+- 03-0331 run 2 group 6 (file 0331R): {64|68}; read: 68 (p), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (68 gives p, which the word wants; 64 gives o)
+- 03-0331 run 4 group 32 (file 0331R): {70|30}; read: 30 (e), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (30 gives e, which the word wants; 70 gives p)
+- 03-0331 run 4 group 42 (file 0331R): {54|57}; read: 57 (m), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (57 gives m, which the word wants; 54 gives l)
+- 03-0331 run 5 group 22 (file 0332L): {64|68}; read: 68 (p), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (68 gives p, which the word wants; 64 gives o)
 - 03-0331 run 8 group 20 (file 0332L): {?}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 9 group 3 (file 0332L): {64|67}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
+- 03-0331 run 9 group 3 (file 0332L): {64|67}; read: 64 (o), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (every reading of the group gives o)
 - 03-0331 run 10 group 20 (file 0332L): {?}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
-- 03-0331 run 10 group 42 (file 0332L): {23|28|25}; read: unread (a hole in the reading); checked: image (zoomed crops), decode (left unread)
+- 03-0331 run 10 group 42 (file 0332L): {23|28|25}; read: 25 (d), settled 19 Dec 2026 on the decode; checked: image (zoomed crops), decode (25 gives d, which the word wants; 23 gives c; 28 gives e)
 - 03-0390 run 3 group 14 (file 0390R): {80|800}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0390 run 10 group 5 (file 0391L): {5 5|55}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 03-0390 run 18 group 44 (file 0391R): {5 6|56}; read: unread (a hole in the reading); checked: image (left doubtful after settling), decode (left unread)
-- 04-0096 run 2 group 19 (file 0096R): {7|3}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
+- 03-0390 run 10 group 5 (file 0391L): {5 5|55}; read: 55 (l), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (55 gives l, which the word wants; 5 5 gives two groups (a null, a null))
+- 03-0390 run 18 group 44 (file 0391R): {5 6|56}; read: 56 (m), settled 19 Dec 2026 on the decode; checked: image (left doubtful after settling), decode (56 gives m, which the word wants; 5 6 gives two groups (a null, a null))
+- 04-0096 run 2 group 19 (file 0096R): {7|3}; read: 7 (a null), settled 19 Dec 2026 on the decode; checked: image (blind reading 6 Dec 2026, left unsettled), decode (every reading of the group gives a null)
 - 04-0096 run 5 group 86 (file 0096R): {120|129}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
-- 04-0248 run 5 group 37 (file 0248R): {47|45}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
+- 04-0248 run 5 group 37 (file 0248R): {47|45}; read: 47 (i), settled 19 Dec 2026 on the decode; checked: image (blind reading 6 Dec 2026, left unsettled), decode (every reading of the group gives i)
 - 04-0248 run 13 group 12 (file 0248R): {68|66|60}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
-- 04-0248 run 15 group 21 (file 0248R): {62|61}; read: unread (a hole in the reading); checked: image (blind reading 6 Dec 2026, left unsettled), decode (left unread)
+- 04-0248 run 15 group 21 (file 0248R): {62|61}; read: 62 (n), settled 19 Dec 2026 on the decode; checked: image (blind reading 6 Dec 2026, left unsettled), decode (every reading of the group gives n)
 
 ## Checks (6 Dec 2026)
 
@@ -362,6 +425,9 @@ Running `manteuffel-aug1716b/verify.py` on Windows: `python -I` ignores `PYTHONU
 ## Files
 
 - `key/key_v1.tsv`: the key, with the source of every value (slip or ours).
+- `key/key_v2.tsv` (19 Dec 2026): key v1 plus x, y, z, the null rule (a row `500-9999`) and seven codes from clear
+  copies, with the evidence for each; `scripts/decode.py` uses it unless given `--v1`. `validation_v2.tsv`: the pairs
+  for `docs/_validate.py --pairs` with key v2 (not run: corpus host unreachable).
 - `transcription/<doc>_settled.tsv`, `transcription/raw/` (the two transcriptions of each passage),
   `transcription/groups/` (groups only, for measuring).
 - `decryption/`, `reading/`, `translation/`: per passage, as above.
