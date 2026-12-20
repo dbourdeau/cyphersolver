@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "target": "salmen1900jul",
+  "title": "Franziska ('Fränz') Braun cipher postcard to Fritz Salmen, Dortmund Fredenbaum, 5 July 1900 (HCPortal 1084, catalogue 7178): three-panel reading",
+  "documents": [
+    {
+      "id": "hcportal1084",
+      "read": "read in part",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 1084, cpc_1900-07-05_DE_Dortmund_DE_Hier_fritzsalmen-05",
+      "date": "1900-07-05",
+      "year": 1900,
+      "country": "Germany",
+      "route": "Franziska ('Fränz') Braun (Dortmund) -> Fritz Salmen (Dortmund, Hafen)",
+      "places": {
+        "from": "Dortmund",
+        "to": "Dortmund"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "source": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08, shared Salmen alphabet and afternoon/clock partial).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 49,
+        "distinct": 43,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3312/cpc_1900-07-05_DE_Dortmund_DE_Hier_fritzsalmen-05_pic.jpg",
+        "corrections": 0,
+        "image_quality": "fair"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German numerical alphabet (A=1..Z=25 with I/J merged at 9 and umlaut marks written directly above 1 and 20), interspersed with two clear Kurrent clock phrases ('1/2 1 Uhr zu', 'zwei Uhr').",
+    "symbol_kind": "digits",
+    "distinct_symbols": 22,
+    "diacritics": {
+      "used": true,
+      "note": "Two umlaut strokes written above 1 (ä) and 20 (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "sibling_key": "salmen1901"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08)",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Retrieved unresized 3468x2298 master scans of HCPortal 1084 (media 3312 and 3313) and generated red-channel watermark separation plates.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Established the three-panel wrap-around flow (right L01-L04 -> bottom L05-L09 -> top L10-L13) across 49 cipher word slots.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Decoded 46 of 49 cipher words verbatim (93.9%), leaving 3 faint pencil groups under dark HCPORTAL/OF HIST watermark letters as [...].",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Shared 25-letter Dortmund Salmen alphabet published by offgramercy (2026-09-08) and attested across sibling targets salmen1901 (#7176), salmen1902 (#7177), and braun1901 (#7179).",
+    "fraction_read": 0.939,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count over 49 cipher word slots (46 exact verbatim, 3 watermark-obscured holes [...])",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "offgramercy",
+        "role": "key or decipherment used",
+        "date": "2026-09-08",
+        "source": "https://crackciphers.com/problem/134/solution/1",
+        "note": "Published the shared 25-letter I/J=9 Salmen number alphabet and afternoon/clock partial notes."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Full 3468x2298 three-panel transcription, red-channel watermark separation, and 46/49 reading (93.9%) of HCPortal 1084, with AI assistance (Gemini)."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "L03 middle group, L04 group, and L09 short group beneath dark HCPORTAL / OF HIST watermark lettering",
+        "blocker": "illegible",
+        "detail": "Heavy dark digital watermark lettering directly overlies faint pencil strokes on the right-hand scan area."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1084",
+        "label": "Three-panel Fredenbaum postcard cipher message from Franziska Braun to Fritz Salmen, 5 July 1900",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read in part",
+        "cipher_words": 49,
+        "holes": 3,
+        "read_share": 0.939,
+        "floor_used": false,
+        "summary": "Franziska ('Fränz') Braun tells Fritz Salmen (at Dortmund harbor) that she must stay at the shop until lunch at 12:30 p.m., after which she has the whole afternoon free; they will wait at home until he comes, 'the good girl' will go along with them, and she asks him to pass by their house around two o'clock.",
+        "note": "46 of 49 cipher word positions decode verbatim with zero repairs; 3 faint pencil groups under the dark digital watermark are marked [...]."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
