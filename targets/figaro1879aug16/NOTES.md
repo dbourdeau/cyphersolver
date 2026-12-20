@@ -13,10 +13,10 @@ Daniel Navarro Leiva (`daniel-navarro-leiva`) published a proposed reading of th
 - `...926b,` (end of line 1, `crops/notice_5849.jpg`) - read: `beaucoup` (line-break comma omitted from token stream); checked: image, decode; in this earliest 16 August 1879 notice digit `0` stands for `m` and `l` remains plaintext `l`, before shifting to `0=l` from 29 August 1879 onward (`5851`, `5853`, `5856`).
 
 ## Escalation
-1. **siblings**: Cross-verified across four 1879 L. R. G. notices (`5849`, `5851`, `5853`, `5856`), documenting the `0=m` (Aug 16) to `0=l` (Aug 29 onward) shift.
-2. **clear-pages**: No accompanying plaintext key or solution appears on the newspaper page.
-3. **known-keys**: Matches the 1879–1882 L. R. G. digit-substitution table (`0–9` for high-frequency letters, consonants in clear).
-4. **print**: Directly verified from Didier Müller's Gallica facsimile crop archived in `crops/notice_5849.jpg`.
-5. **key-rebuild**: Independently rebuilt from ciphertext-only via French character-trigram simulated annealing and confirmed by 5,000-trial permutation control (0 exceedances).
-6. **retry**: Mechanical replay via `docs/_replay.py figaro1879aug16 --check` reproduces with `unmarked 0 (0.0%)`.
-7. **physical**: No archival visit required; the Gallica print crop is fully legible.
+- [x] siblings: Cross-verified across four 1879 L. R. G. notices (`5849`, `5851`, `5853`, `5856`), documenting the `0=m` (Aug 16) to `0=l` (Aug 29 onward) shift.
+- [x] clear-pages: No accompanying plaintext key or solution appears on the newspaper page.
+- [x] known-keys: Matches the 1879–1882 L. R. G. digit-substitution table (`0–9` for high-frequency letters, consonants in clear).
+- [x] print: Directly verified from Didier Müller's Gallica facsimile crop archived in `crops/notice_5849.jpg`.
+- [x] key-rebuild: Independently rebuilt from ciphertext-only via French character-trigram simulated annealing and confirmed by 5,000-trial permutation control (0 exceedances).
+- [x] retry: Mechanical replay via `docs/_replay.py figaro1879aug16 --check` reproduces with `unmarked 0 (0.0%)`.
+- [n/a] physical: No archival visit required; the Gallica print crop is fully legible.
