@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-albertoni97-cotta1453",
+   "label": "Cipher key with Pietro Cotta, 8 March 1453, Cremona, ms. Albertoni 97 f. 48r (DECODE R2853, R9784)",
+   "kind": "archive key",
+   "by": "Milanese ducal chancery (register of keys, 1444-1466)",
+   "year": 1453,
+   "note": "Heading '1453 die 8 ... marcii / Zifra cum spect[abi]li petro cotta ducali consiliario' (new foliation f. 48r; the volume's index gives f. 47). Homophonic alphabet of two or three signs a letter, 11 word signs, a line of nulls, 60 vowel-consonant syllables and 28 names. Sign table read from the DECODE images here (targets/cotta1453/key_albertoni97_f48r.tsv); the header of word sign B03 is not legible at that resolution."
+  },
+  {
    "id": "k-kronauer1784",
    "label": "Invented Georgian-looking alphabet of Kronauer's album, fol. 28r (simple substitution, one sign for b and p)",
    "kind": "rebuilt here",
@@ -8919,6 +8927,12 @@
  ],
  "links": [
   {
+   "key": "k-albertoni97-cotta1453",
+   "target": "cotta1453",
+   "how": "read unchanged",
+   "note": "cipher slip 'per zifra petri cotte' (DECODE R5495): 58 of 63 cipher words; frozen blind test passed; several values and two word signs settled after the test"
+  },
+  {
    "key": "k-kronauer1784",
    "target": "kronauer1784",
    "how": "rebuilt from",
@@ -14873,6 +14887,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-decode",
+   "key": "k-albertoni97-cotta1453"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-kronauer1784"

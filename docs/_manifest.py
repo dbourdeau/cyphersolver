@@ -104,6 +104,11 @@ PAGES = [
          blurb='Nine cipher letters of the condottiere Tiberto Brandolini to Francesco Sforza, written from Fosa (probably Fossa near the Mirandola) in January and February 1453, after he left Venetian service. A homophonic key with word signs and nulls was recovered here from the ciphertext alone and decrypted the other letters out of sample; after three passes against the scans and a mechanical key replay, 65% of the cipher letters read as words under the key, 82% with conjectures.',
          quote='&ldquo;a cio posa piu utelmente adoperarme in beneficio del vostro stato&rdquo;',
          rights='Letters: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, via DECODE (images not republished)'),
+    dict(slug='cotta1453', label='Pietro Cotta, cipher slip 1453', year='1453 or later (inferred)', y=1453.3, footer_date='December 2026', place='Genoa (inferred) &rarr; Milan (inferred)', st='partial', stt='external key applied',
+         title='Pietro Cotta&rsquo;s cipher slip &ldquo;per zifra petri cotte&rdquo; (1453 or later)',
+         blurb='A cipher slip of Pietro Cotta, ducal councillor of Francesco Sforza, in the Milan State Archives, deciphered with the key the Milanese chancery made with him on 8 March 1453 (Cremona, Albertoni 97 f. 48r). A frozen blind test passed before the reading; 58 of 63 cipher words are the key&rsquo;s output. Ser Leonardo asked Cotta to obtain from the Doge (of Genoa, inferred) that he be sent to &ldquo;Your Lordship&rdquo;; Cotta did not act on it and warns that Leonardo was sent to learn the recipient&rsquo;s intention.',
+         quote='&ldquo;Ad noi non &egrave; parso per bon rispecto farne opera&rdquo;',
+         rights='Slip: Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 no. 21; key: Biblioteca Statale di Cremona, ms. Albertoni 97; both via DECODE (images not republished)'),
     dict(slug='sforza1454', label='Sforza to an envoy 1454', year='1454', y=1454.48, place='Lodi &rarr; an envoy (not named)', st='partial', stt='key recovered, partial',
          title='Francesco Sforza to an envoy, Lodi, 25 June 1454',
          blurb='A secret instruction from Francesco Sforza, Duke of Milan, countersigned Cichus, written at Lodi on 25 June 1454 between the Peace of Lodi and the Italian League, and filed in the Medici papers at Florence. The contributor tttzqw, with AI agents, recovered a 75-sign homophonic key with nomenclator monograms and nulls by annealing and read 442 of 547 cipher words as sure (80.8%). The leaf is one sheet, not two, the year is written on it, and it carries no address, so the entry&rsquo;s &ldquo;to Cosimo de&rsquo; Medici&rdquo; is not supported. Five monograms and a few runs stay open.',
@@ -5431,6 +5436,7 @@ IMAGES['genova1458'] = None
 IMAGES['gradi1461'] = None
 IMAGES['montefeltro1458'] = None
 IMAGES['ottocarretto1458'] = None
+IMAGES['cotta1453'] = None
 IMAGES['tranchedini1451'] = None
 IMAGES['brandolini1453'] = None
 IMAGES['majesty1624'] = None
