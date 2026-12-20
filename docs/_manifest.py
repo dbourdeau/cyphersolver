@@ -3021,7 +3021,7 @@ PAGES = [
          rights='Archivio Apostolico Vaticano, via DECODE'),
     dict(slug='windischgraetz1721', label='Windischgr&auml;tz 1721', year='1721', y=1721.9, place='Brussels &rarr; Windischgr&auml;tz', st='partial', stt='read in part',
          title='A letter between the Windischgr&auml;tz brothers, Brussels 1721',
-         blurb='A German family letter with thirteen enciphered passages about the Congress of Cambrai and the succession. Jakub M&iacute;rka&rsquo;s reconstructed key, attached to the DECODE record, was applied unchanged; 155 of the 181 cipher groups (85.6%) read as sense. 19 nomenclator codes stay open, fixed by neither the key nor the letter.',
+         blurb='A German family letter with thirteen enciphered passages about the Congress of Cambrai and the succession. Jakub M&iacute;rka&rsquo;s reconstructed key, attached to the DECODE record, was applied unchanged; 51 of the 80 cipher words (63.7%) are read; 19 nomenclator codes stay open, fixed by neither the key nor the sibling letters.',
          quote='&ldquo;eine Excusation zu machen&rdquo; &middot; 22.38.23.3.40.36.27.20.6.30',
          rights='Manuscript images: St&aacute;tn&iacute; oblastn&iacute; archiv v Plzni, via DECODE'),
     dict(slug='ilten1743', label='London to Ilten 1743', year='1743', y=1743.2, place='London &rarr; J. G. von Ilten', st='solved', stt='key from the same papers',
