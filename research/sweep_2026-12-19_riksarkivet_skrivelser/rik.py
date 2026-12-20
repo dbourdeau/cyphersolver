@@ -6,7 +6,7 @@ python rik.py range <man> a b [step]    every step-th image of a..b as sheets"""
 import io, json, os, re, sys, time, requests
 from PIL import Image, ImageDraw
 H = {'User-Agent': 'Mozilla/5.0', 'Referer': 'https://sok.riksarkivet.se/'}
-SP = os.environ.get('RIK_SP', '<local scratch>
+SP = os.environ.get('RIK_SP', 'scratch')  # set RIK_SP to a local scratch folder
 HERE = os.path.dirname(os.path.abspath(__file__)); U = HERE + '/units.json'
 S = requests.Session(); S.headers.update(H)
 def ok(man, i):
