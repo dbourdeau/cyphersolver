@@ -198,3 +198,9 @@ Catalogue 4183 (maintainer review, PARES image 6270586 at 1075 px; Kvant's blind
 - s after 88 h (line 2) - read: s; checked: image, decode; a small looped sign, s or 1 (both s in K1); Cardenales is a hole for h anyway
 - 35 after ip (line 4) - read: 35; checked: image, decode, transcription; the 5 is short and could be taken for 31 (me) at this resolution; ta in bisitar; blind pass 35
 - m in line 5 ("m 25") - read: m = y; checked: image, decode; the same three-minim sign as the u of aseguran, recaudo, escuso; the key lists u and y
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- "# w" at the end of 075 needs the image (PARES, blocked here). Not decided without it: 075 stays in the count and the target stays in progress, with no open-avenues write-up of 4183 alone.

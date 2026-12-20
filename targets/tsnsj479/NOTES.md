@@ -330,3 +330,9 @@ Arabic-script lines on side 1 (petition and top line) are not cipher and are rea
 ## Manuscript scans
 
 The write-up links to both scans on Cambridge University Library’s image server. The working crop and glyph charts cited in the transcription notes are study material. The [Princeton Geniza Project item record](https://geniza.princeton.edu/en/documents/8804/) provides zoomable views and the item’s image permissions statement.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- The three readings held for Alan Elbaum stay in NOTES only and off the page; no contact is to be made for now.

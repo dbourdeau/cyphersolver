@@ -249,3 +249,9 @@ From `notes_R7523_B.md`, `SETTLEMENT_R7523.md` (C01-C11 checked at 2x, C12-C13 a
 - C12, two closed 4s (i of "nie" and i after s near the end) - read: [n2C] as settled; checked: image, decode,
   transcription; the cold check's blind helper draws them as a box with a bar and a 6-shape.
 - C13 {[n16]/O} and {[n15]/Z} - read: first choice each; checked: image, decode.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- C13 last mark: kept as one unread word (98 of 104, 94.2%). It has no gloss and no clear sign, so the conservative count holds: read in part, not read. Revisit if an image check shows it is a flourish, not a word.

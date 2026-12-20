@@ -174,3 +174,9 @@ R1954's 314 doubts were settled on 23 Oct 2026 (`trans/R1954_b29.txt`, `trans/R1
 ## Sources that needed Chrome or a login
 
 - DECODE (de-crypt.org) image and record pages: 302 to the login page on 20 Dec 2026 (cookie expired). Next session: a DECODE login (Claude in Chrome) to fetch `ImagesList?showmaster=records&fk_id=<rec>` for the image check.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- Code 49 = per, the three doubts settled from the decode, and the open-avenues write-up are accepted as disclosed on the page (no held-out test covers 49 = per; doubts not checked on images). A held-out test of the extended key stays an open avenue.

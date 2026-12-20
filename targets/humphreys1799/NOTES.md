@@ -344,3 +344,9 @@ His "human review" is his own check with AI tools, not a second independent read
   they are kept as a record.
 
 Credit: Andrew Beling, with AI agents (Claude Opus 5.5), 14 November 2026.
+
+## Maintainer decisions, 20 Dec 2026
+
+Daniel Bourdeau delegated these decisions to the session on 20 Dec 2026 and asked that no one be contacted.
+
+- The partial Code No. 8 key held by the Papers of Thomas Jefferson is listed as an avenue only; no request is to be sent for now.
