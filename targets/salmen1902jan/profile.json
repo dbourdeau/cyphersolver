@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "salmen1902jan",
+  "title": "Franziska ('Fränz') Braun New Year cipher postcard to Fritz Salmen, Dortmund, 1 January 1902 (HCPortal 930, catalogue 7175): complete reading including the rhymed middle stanza",
+  "documents": [
+    {
+      "id": "hcportal930",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 930, cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21",
+      "date": "1902-01-01",
+      "year": 1902,
+      "country": "Germany",
+      "route": "Franziska ('Fränz') Braun (Dortmund) -> Fritz Salmen (Dortmund, am Hafen)",
+      "places": {
+        "from": "Dortmund",
+        "to": "Dortmund"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "source": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08, shared Salmen alphabet and opening/closing partial for HCPortal 930).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 38,
+        "distinct": 33,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2850/cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21_pic.jpg",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German numerical alphabet (A=1..Z=25 with I/J merged at 9 and umlaut marks written directly above 1, 14, 20); digits run together without intra-word separators and words end with a period.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": true,
+      "note": "Two umlaut strokes written above 1 (ä), 14 (ö), and 20 (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "sibling_key": "salmen1901"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08)",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Retrieved unresized 3410x2265 master scans of HCPortal 930 (media 2850 and 2851) and audited prior art.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Transcribed all 38 cipher word groups (167 letter codes) across L01-L12.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Decoded all 12 lines including the previously unresolved rhymed New Year middle stanza (L03-L08: klingen/Schwingen/bringen, Schall/all!) and closing abbreviation 'd. i. l.'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Shared 25-letter Dortmund Salmen alphabet published by offgramercy (2026-09-08) and attested across sibling targets salmen1901 (#7176), salmen1902 (#7177), and braun1901 (#7179).",
+    "fraction_read": 0.974,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count over all 38 cipher words (37 exact, 1 marked single-letter haplography Mit[t]ernacht)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "offgramercy",
+        "role": "key or decipherment used",
+        "date": "2026-09-08",
+        "source": "https://crackciphers.com/problem/134/solution/1",
+        "note": "Published the shared 25-letter I/J=9 Salmen number alphabet and opening/closing partial for HCPortal 930."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Full 3410x2265 transcription and complete 12-line reading of HCPortal 930 resolving the rhymed New Year middle stanza (L03-L08) and closing abbreviation 'd. i. l.', with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal930",
+        "label": "Clover-side 12-line New Year cipher poem and greeting from Franziska Braun to Fritz Salmen, 1 January 1902",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 38,
+        "holes": 1,
+        "read_share": 0.974,
+        "floor_used": false,
+        "summary": "Franziska ('Fränz') Braun sends Fritz Salmen (at Dortmund harbor) an encrypted New Year's Day 1902 greeting containing a rhyming midnight bell stanza ('Um Mitternacht die Glocken klingen in feierlichem Schall; ein neues Jahr hebt seine Schwingen, o möge es dir Segen bringen, dir und deinen all!') followed by New Year's greetings and kisses.",
+        "note": "37 of 38 cipher words decode exact verbatim; L03 Mit[t]ernacht is written with a single 19 (t)."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
