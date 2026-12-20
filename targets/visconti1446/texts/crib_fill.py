@@ -9,6 +9,10 @@ Settled tokens get the value with the tag {copy} in the proposal file; nothing i
 --write is given, which writes value + '{c}' (counted as read, marked as settled from the clear text).
 
 usage: python crib_fill.py 72 [--write]          (run from this folder)
+       python crib_fill.py 72 --doubt [--write]  (20 Dec 2026: settle doubtful values, x[?], instead: a token keeps
+       its value and loses the [?] only when the global alignment puts that value on the clear letters at no cost, the
+       sign has that value at least twice elsewhere in undoubted uses, and two tokens on one side or one on each side
+       also align exactly; every other x[?] stays doubtful and is counted as a hole)
 """
 import re, sys, glob, collections, os
 
@@ -126,8 +130,44 @@ def align(rows, dec, sv, C):
     return out
 
 
+def sign_values_strict():
+    d = collections.defaultdict(collections.Counter)
+    for n in GLYPH_SLIPS:
+        for ln, s, v in load(n):
+            if '[..]' in v or '?' in v or v.startswith('{null'): continue
+            d[s][val(v)] += 1
+    return d
+
+
+def doubt(n, write):
+    sv = sign_values(); st = sign_values_strict(); rows = load(n); C = clear_text(n)
+    dec = [val(v) if '[..]' not in v else None for _, _, v in rows]
+    al = align(rows, dec, sv, C)
+    def cost(a, b):
+        a, b = max(0, a), min(len(rows) - 1, b)
+        return al[b][2] - (al[a - 1][2] if a > 0 else 0)
+    settled = {}; nq = 0
+    for k, (ln, s, v) in enumerate(rows):
+        if '[?]' not in v or '[..]' in v or v.startswith('{null'): continue
+        nq += 1
+        c, seg = al[k][0], al[k][1]
+        ok = c == 0 and seg == dec[k] and seg != '' and st.get(s, {}).get(seg, 0) >= MINC
+        nb = cost(k - 2, k) == 0 or cost(k, k + 2) == 0 or cost(k - 1, k + 1) == 0
+        verdict = 'SETTLED' if ok and nb else 'open'
+        if verdict == 'SETTLED': settled[k] = v.replace('[?]', '') + '{c}'
+        ctx = ' '.join(f'{rows[q][1]}={al[q][1]}' for q in range(max(0, k - 2), min(len(rows), k + 3)))
+        print(f'{ln}:{k} {s}={v} -> {verdict} (seg={seg!r} cost={c} support={st.get(s, {}).get(dec[k], 0)})  {ctx}')
+    print(f'f{n}: {nq} doubtful values, settled {len(settled)}')
+    if write:
+        with open(os.path.join(HERE, f'f{n}_tokens.tsv'), 'w', encoding='utf-8', newline='\n') as o:
+            o.write('line\tsign\tvalue\n')
+            for k, (ln, s, v) in enumerate(rows):
+                o.write(f'{ln}\t{s}\t{settled.get(k, v)}\n')
+
+
 def main():
     n = int(sys.argv[1]); write = '--write' in sys.argv
+    if '--doubt' in sys.argv: return doubt(n, write)
     sv = sign_values(); rows = load(n); C = clear_text(n)
     dec = [val(v) if '[..]' not in v else None for _, _, v in rows]
     al = align(rows, dec, sv, C)
@@ -154,7 +194,7 @@ def main():
     print(f'f{n}: {nrun} runs, {unr} unread tokens, settled {len(settled)} '
           f'({sum(1 for v in settled.values() if v == "{null}")} as nulls)')
     if write:
-        with open(os.path.join(HERE, f'f{n}_tokens.tsv'), 'w', encoding='utf-8') as o:
+        with open(os.path.join(HERE, f'f{n}_tokens.tsv'), 'w', encoding='utf-8', newline='\n') as o:
             o.write('line\tsign\tvalue\n')
             for k, (ln, s, v) in enumerate(rows):
                 if k in settled:
