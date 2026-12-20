@@ -529290,6 +529290,418 @@
     "key_held": "targets/diaz1886 Clave del Sr. Presidente (150-6300): does not fit this telegram's 1-64 groups."
    },
    "scored": "vetted"
+  },
+  {
+   "id": 11348,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1491,
+   "date": "Rome, February 1491 (day not read)",
+   "title": "Ser Antonio da Colle to Niccolo Michelozzi (Rome, Feb 1491): clear letter with cipher runs at the foot, no decipherment",
+   "correspondents": "Antonio da Colle -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.d (cc. 27-46), c. 41r (Manus record 612819; BNCF inv. 3422135-3422140)",
+   "folio_note": "c. 41r: clear letter with a run of about 4 lines of mixed signs near the foot",
+   "cls": "C",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).",
+   "why": "Another letter of the same series as catalogue 11298 with runs of the same sign set (division sign, digits, Greek-like letters), so the runs of cc. 40r, 41r and others can be read together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the runs of cc. 40r, 41r, 44r together (one hand, one system), look for repeated groups; clear context gives cribs (Rome, castellan, Perugia).",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832183"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612819"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.d (Teca idr BNCF0003832102, seq. 81), c. 41r viewed 19 Dec 2026 at full size and in enlarged crops",
+     "extent": "c. 41r: about 25 lines, clear except about three cipher runs in the last 8 lines (about 70 signs in all)",
+     "cipher": "Short runs of mixed signs (the division sign, digits, Greek-like and Latin-looking letters) inside a clear Italian letter of the same hand, ending '...Rome, Feb. 1491'. About three runs of 15-30 signs in the last 8 lines; no gloss between lines or in the margins."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Antonio da Colle', 'Ginori' (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. ",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held; the key of catalogue 11298 (c. 40r) is also unsolved. The 29.114.a Florentine key sheets were not opened. Not tested.",
+    "duplicates": "Same series as catalogue 11298 (c. 40r-v) but a different leaf and a different letter; known.py 'Ginori Conti 29.91.d' returns only 11297/11298.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91.d'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py 'Antonio da Colle'",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch 'Antonio da Colle' lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)"
+   }
+  },
+  {
+   "id": 11349,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1491,
+   "date": "Rome, 1491 (between c. 43r of March and c. 45r of June 1491; day not read)",
+   "title": "Ser Antonio da Colle to Niccolo Michelozzi (Rome, 1491): clear letter with about six cipher runs, no decipherment",
+   "correspondents": "Antonio da Colle -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.d (cc. 27-46), c. 44r (Manus record 612819; BNCF inv. 3422135-3422140)",
+   "folio_note": "c. 44r: clear letter with about 6 cipher runs, two of them 1-2 lines long, mid-page",
+   "cls": "C",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).",
+   "why": "Another letter of the same series as catalogue 11298 with runs of the same sign set (division sign, digits, Greek-like letters), so the runs of cc. 40r, 44r and others can be read together.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the runs of cc. 40r, 41r, 44r together (one hand, one system), look for repeated groups; clear context gives cribs (Rome, castellan, Perugia).",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832189"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612819"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.d (Teca idr BNCF0003832102, seq. 87), c. 44r viewed 19 Dec 2026 at full size and in enlarged crops",
+     "extent": "c. 44r: about 30 lines, clear except about six cipher runs, together about 150 signs",
+     "cipher": "Runs of ciphertext in the sign set of c. 40r (digits, the division sign, Latin letters and Greek-like forms) set in clear context (Roman news); the longest run fills about 1.5 lines mid-page. No gloss."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Antonio da Colle', 'Ginori' (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. ",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held; the key of catalogue 11298 (c. 40r) is also unsolved. The 29.114.a Florentine key sheets were not opened. Not tested.",
+    "duplicates": "Same series as catalogue 11298 (c. 40r-v) but a different leaf and a different letter; known.py 'Ginori Conti 29.91.d' returns only 11297/11298.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91.d'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py 'Antonio da Colle'",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch 'Antonio da Colle' lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)"
+   }
+  },
+  {
+   "id": 11350,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1496,
+   "date": "Rome, 26 June 1496 ('xxvj junii 96')",
+   "title": "Carlo Martelli to Domenico Bonsi (Rome, 26 June 1496): clear letter with about 4 lines of letter cipher, no decipherment",
+   "correspondents": "Carlo Martelli (signs 'Amicus noster', Rome) -> Domenico Bonsi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 49r (Manus record 612825; BNCF inv. 3422142-3422159)",
+   "folio_note": "c. 49r: clear letter with about 4 lines of letter cipher in the lower third",
+   "cls": "C",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).",
+   "why": "Another cipher passage of the Martelli-Bonsi letters of 1496 in the same letter-like sign set as catalogue 11297 (c. 62r): the clear surroundings give cribs and the two or three pieces together form a longer text for the same key.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the runs of cc. 49r, 60r, 62r, 64r (and 54r with its glosses) together; test whether c. 54r's marginal glosses ('papa', 'Savoia') fix any signs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832199"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612825"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 97), c. 49r viewed 19 Dec 2026 at full size and in enlarged crops",
+     "extent": "c. 49r: about 40 lines, clear except two runs in the last 12 lines, about 4 lines of cipher in all",
+     "cipher": "Four lines (about 140 signs) of Greek-looking letter signs with a few digits, set inside clear Italian with clear words ('Duca', 'la expeditione', 'la spesa'); a second short run just after. Dated and signed in clear. No gloss."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Martelli', 'Bonsi' (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. Not in the 29.91 catalogue entries by leaf.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. Catalogue 11297 (c. 62r) is the same system and unsolved; for c. 54r the interlinear and marginal glosses give a few words. Not tested.",
+    "duplicates": "Same series as catalogue 11297 (c. 62r-v) but a different leaf and letter; known.py 'Ginori Conti 29.91.e' returns only 11297/11298.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91.e'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py 'Martelli' 'Bonsi'",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch 'Martelli' 'Bonsi' lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "key_held": "Ginori Conti 29.91.e c. 64r: contemporary decipherment of a cipher block in the same sign set."
+   }
+  },
+  {
+   "id": 11352,
+   "counted": true,
+   "place": "Rome",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1496,
+   "date": "Rome, between 11 Sept and 13 Oct 1496 (c. 59r is 11 Sept, c. 61r 13 Oct; day not read)",
+   "title": "Carlo Martelli to Domenico Bonsi (Rome, Sept-Oct 1496): clear letter with two cipher runs, no decipherment",
+   "correspondents": "Carlo Martelli (signs 'Amicus noster', Rome) -> Domenico Bonsi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 60r (Manus record 612825; BNCF inv. 3422142-3422159)",
+   "folio_note": "c. 60r: clear letter with two cipher runs of 1-2 lines in the lower third",
+   "cls": "C",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).",
+   "why": "Another cipher passage of the Martelli-Bonsi letters of 1496 in the same letter-like sign set as catalogue 11297 (c. 62r): the clear surroundings give cribs and the two or three pieces together form a longer text for the same key.",
+   "importance": 3,
+   "solvability": 3,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the runs of cc. 49r, 60r, 62r, 64r (and 54r with its glosses) together; test whether c. 54r's marginal glosses ('papa', 'Savoia') fix any signs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832221"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612825"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 119), c. 60r viewed 19 Dec 2026 at full size and in enlarged crops",
+     "extent": "c. 60r: about 38 lines, two cipher runs, about 90 signs",
+     "cipher": "Two runs (about 2 and 1.5 lines, some 90 signs) in the same Greek-looking letter signs, each introduced by clear 'alla supp(lica)' ('questa sera', 'a tempo'); no gloss."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Martelli', 'Bonsi' (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. Not in the 29.91 catalogue entries by leaf.",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held. Catalogue 11297 (c. 62r) is the same system and unsolved; for c. 54r the interlinear and marginal glosses give a few words. Not tested.",
+    "duplicates": "Same series as catalogue 11297 (c. 62r-v) but a different leaf and letter; known.py 'Ginori Conti 29.91.e' returns only 11297/11298.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.91.e'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py 'Martelli' 'Bonsi'",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch 'Martelli' 'Bonsi' lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)",
+    "key_held": "Ginori Conti 29.91.e c. 64r: contemporary decipherment of a cipher block in the same sign set."
+   }
+  },
+  {
+   "id": 11355,
+   "counted": true,
+   "place": "Naples",
+   "language": "Italian",
+   "region": "Italy",
+   "seen": "image",
+   "source": "Visual paging of BNCF Ginori Conti 29, sweep_2026-12-19_ginori_conti_paging",
+   "needs_archive_scan": "no",
+   "access_note": "BNCF Teca viewer, public, no login; images by plain HTTP (curl), one size only (825-1,160 px)",
+   "prior_art": "open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)",
+   "year": 1492,
+   "date": "27 July 1492 ('Neapoli die xxvij julij 1492')",
+   "title": "Piero Alamanni (Naples) to Niccolo Michelozzi: clear letter with one cipher line before the postscript",
+   "correspondents": "Piero Alamanni -> Niccolo Michelozzi",
+   "period": "15th century",
+   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.104, c. 12r (Manus record 610402; BNCF inv. 3422597)",
+   "folio_note": "c. 12r viewed: about 14 clear lines, then one line of cipher signs, then 3 clear lines and the signature 'Pe. de Alamanis eques'",
+   "cls": "C",
+   "status": "Not the leaf of catalogue 2216 (cc. 5r-6v, Rome, 24 Feb 1492); Manus does not mention cipher on c. 12r. Found by visual paging 19 Dec 2026.",
+   "why": "Same writer and volume as catalogue 2216 but a different letter, five months later and from Naples; the clear text discusses the new cardinal's visit to Rome and the Turkish fear, and says 'potere usare la Cifera' just before the cipher line, so the line probably holds the confidential part.",
+   "importance": 3,
+   "solvability": 2,
+   "difficulty": 3,
+   "score_note": "Scored from the image",
+   "verify": "Transcribe the line with the signs of 2216 (c. 5v, about 55 signs) and try one system: Greek-like letters, pi, plus and division signs.",
+   "links": [
+    {
+     "label": "BNCF Teca image",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826390"
+    },
+    {
+     "label": "BNCF Teca volume",
+     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826367"
+    },
+    {
+     "label": "Manus record",
+     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=610402"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted",
+   "repository": "bncf",
+   "vetting": {
+    "seen": {
+     "kind": "scan",
+     "where": "BNCF Ginori Conti 29.104 (Teca idr BNCF0003826367, seq. 23), c. 12r viewed 19 Dec 2026 at full size",
+     "extent": "One line of about 37 signs after the dateline; the leaf is otherwise clear",
+     "cipher": "One line of Greek-like letters, pi, plus and division signs, with digits, between the date and the last clear sentences ('et mi gta nolo dimentichiate'); no gloss on or beside it. The same sign style as the three runs of catalogue 2216 (c. 5v)."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Alamanni' (19 Dec 2026): no record for this correspondent or for Ginori Conti; not on DECODE.",
+     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm (fetched 18 Dec 2026, grepped again 19 Dec for the names and the year): no hit.",
+     "lasry": "GL.htm has no item for this correspondent or year; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+     "edition": "No printed edition found: private curial/diplomatic letters to Michelozzi/Bonsi of the 1480s-90s are not in Desjardins-Canestrini (France) or Machiavelli, Legazioni (1498 on); the Lorenzo de' Medici Lettere end 1492 and print Lorenzo's own letters. ",
+     "literature": "Web search 19 Dec 2026 (see searches): only the BNCF Inventario topografico (Michelozzi papers described in Manus) and the Warwick Lettere database; nothing on this letter or a decipherment."
+    },
+    "key_check": "No key held; 2216's signs are unsolved; the 29.114.a key sheets were not opened. One line is too short to solve alone.",
+    "duplicates": "known.py 'Ginori Conti 29.104' returns catalogue 2216 (cc. 5r-6v, a different letter, Rome 24 Feb 1492) and lead 2217 (29.137); no entry for c. 12r.",
+    "searches": [
+     {
+      "query": "known.py 'Ginori Conti 29.104'",
+      "result": "no hit for this letter; the hits are the neighbouring catalogue entries named in 'duplicates'"
+     },
+     {
+      "query": "decode_search.py 'Piero Alamanni' Napoli 1492",
+      "result": "no relevant DECODE record"
+     },
+     {
+      "query": "WebSearch 'Piero Alamanni' Napoli 1492 lettera cifra Ginori Conti",
+      "result": "BNCF inventory and Warwick database only; nothing on this letter"
+     },
+     {
+      "query": "inspection of the leaf and its neighbours for a key or gloss",
+      "result": "see seen.cipher"
+     }
+    ],
+    "verdict": "open",
+    "date": "2026-12-19",
+    "by": "dbourdeau with Claude (Ginori Conti paging)"
+   }
   }
  ]
 }
