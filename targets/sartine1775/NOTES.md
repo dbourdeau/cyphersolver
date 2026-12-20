@@ -1,6 +1,12 @@
 # sartine1775: Sartine to consul de La Vallée at Algiers, 26 June 1775 (catalogue 7111)
 
-Status: in progress. Read in part: 1,693 of 1,845 cipher words read (91.8%) in `reading_fr_diplomatic.md` (12 Dec 2026), with 152 holes under the strict count (`scripts/count_words.py`); 96.6% of the 3,078 groups have a value with `key/key_v3.tsv`, which adds the values of Choiseul's 1762 cipher and its period decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889; see "Choiseul's 1762 cipher and key v3"). Before it: 1,683 of 1,858 (90.6%) in `reading_fr_v2.md` with `key/key_v2.tsv` (95.4% of groups). The key as merged passed a pre-registered, time-stamped held-out test on the 1758 letters of the same consulate, narrowly against a pass mark set by judgment and well clear of every control (22PO/A/4, catalogue 7109, 7110; `verification/heldout_1758/`). Not written up: the read bar is not met; for the "read in part, open avenues" tier the known-keys step is still open, and the reading review and the write-up are the maintainers'. Earlier counts: review count of 9 Dec 2026, 1,694 of 1,871 (90.5%, an upper bound); the same reading with the probable-value words as holes, 1,676 of 1,871 (89.6%).
+Status: read in part. The [20 December supplement](beling_2026-12-20/README.md) gives 1,689 of
+1,842 cipher words, 153 holes. Its script checks the updated reading and key. The original replay,
+collation and all frozen test files remain with the earlier edition. The 1762 decipherment supports
+a change to 170. Two disputed digits have now been read independently. All earlier figures below
+describe the versions on their stated dates.
+
+**Earlier edition, 12 December.** Read in part: 1,693 of 1,845 cipher words read (91.8%) in `reading_fr_diplomatic.md` (12 Dec 2026), with 152 holes under the strict count (`scripts/count_words.py`); 96.6% of the 3,078 groups have a value with `key/key_v3.tsv`, which adds the values of Choiseul's 1762 cipher and its period decipherment (22PO/A/5; transcribed by Craig Vander Galien, PR #1889; see "Choiseul's 1762 cipher and key v3"). Before it: 1,683 of 1,858 (90.6%) in `reading_fr_v2.md` with `key/key_v2.tsv` (95.4% of groups). The key as merged passed a pre-registered, time-stamped held-out test on the 1758 letters of the same consulate, narrowly against a pass mark set by judgment and well clear of every control (22PO/A/4, catalogue 7109, 7110; `verification/heldout_1758/`). Not written up: the read bar is not met; for the "read in part, open avenues" tier the known-keys step is still open, and the reading review and the write-up are the maintainers'. Earlier counts: review count of 9 Dec 2026, 1,694 of 1,871 (90.5%, an upper bound); the same reading with the probable-value words as holes, 1,676 of 1,871 (89.6%).
 
 Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v. Image links
 by folio: `sources.md`. Work of 9 Dec 2026 by AI agents of ours (Claude Opus 5.5): one agent built the reading; a second
@@ -276,23 +282,19 @@ forms.
 - 1762 140r.09 group 8 - read: 463?; checked: image, decode, transcription; the last digit is blotted (468 is possible, but 468 = import- does not fit "contribution"); not used.
 
 ## Remaining gaps
-- 75 distinct groups (106 tokens) unread with `key/key_v3.tsv` - blocker: open-codes; among them 349 (in Ossun) and
-  442 (in Castejón); candidates: 355 (vaisseaux?), 188 (pai: "en [pai]er la valeur" in 1758, "proposition de [paix]" in
-  1775); the 1758 letters and the 1762 pair (22PO/A/5) are used
-- 26 June f. 143r.9 group 8: 361 or 341 (see Transcription doubts) - blocker: illegible; the two blind readers and the
-  checker disagree on the scan; images not seen at review
-- The rule of the small figures under groups is not settled (see Marks under groups: some shorten the value, others fit no simple rule) - blocker: workable; not yet worked, nothing outside the session blocks it
-- A second reader for the 42 inferred values and the 34 corrections after the check - blocker: workable; not yet worked, each rests on one agent
-- A pre-registered held-out test of the values added after the 1758 test and after the 1762 pair - blocker: workable;
-  the 1762 pair confirms 232, 308, 424, 599 and 627 and changes 530, but it was read before it was used as a test, and
-  the 1762 values themselves have no held-out text; 22PO/A/7 (1776-78) has no images online
-- Groups whose 1762 or 1775 places disagree with their key value - blocker: workable; 125 (vent; veng in the 1774
-  "venger", ven in three places), 507 (poi; oi in "éloigné" twice), 509 (born; the 1762 place has "contenoit"), 264
-  (fro; ci inside "officier"), 385 (tres; tre in "sinistre"), 345 (pen with a figure 4; unmarked in 1775), 567 (u; su in
-  the 14 Aug "insultes"), 591 (ons, probable; "précédens" wanted in 1758 f. 77r.5); 387 = peu against "l'impression"
-  is resolved by the 1762 pair (387 = im)
-- 1758 f. 75r lines 2-7 and part of f. 75v - blocker: needs-physical-access; faded beyond reading on the online scan,
-  which is nearly two-tone there; the original or a better image is needed
+
+- All 101 occurrences of the 72 groups without values appear with locators in
+  [contexts.tsv](beling_2026-12-20/contexts.tsv). Editorial supply, uncertain forms and probable
+  values remain marked in [the French](beling_2026-12-20/reading_fr_diplomatic.md). Blocker: open-codes.
+  Need a duplicate, a table or another clerk gloss. See the supplement for 183, 188, 349, 355 and 442.
+- Marks under groups and conflicts in 125, 507, 509, 264, 385, 345, 567 and 591. Blocker: no-key-material.
+  The positional checks in the supplement rule out a single truncation rule. Further changes need
+  the instructions or another aligned letter.
+- Prediction test after the 1758 and 1762 additions. Blocker: needs-physical-access. No unused
+  pair remains. The dated candidates in Nantes 22PO/A/7 need a cipher and a corresponding gloss.
+  The plan in the supplement is unrun. Replaying known material cannot answer this question.
+- The faded lines of 1758 f. 75r lines 2–7 and f. 75v. Blocker: needs-physical-access.
+  The nearly binary image cannot resolve the digits. A different exposure or the original is needed.
 
 ## Escalation
 - [x] siblings: 22PO/A/4 (catalogue 7109, 7110, 1758) transcribed twice and decoded (10 Dec 2026); the merged key
@@ -304,6 +306,8 @@ forms.
 - [x] print: Plantet, Even's inventory, web searches; nothing prints this dispatch (Touili's inventory not seen)
 - [x] key-rebuild: 42 values inferred from context, 34 corrected by the boundary review
 - [x] retry: the 26 June letter re-read with the values from the 1758 letters (`reading_fr_v2.md`)
+
+- [x] retry: 20 December. All 76 disputed or inferred entries rechecked, paired examples reconsidered and strict word count repeated.
 
 ## Untried material in the same fonds
 - 22PO/A/7 (1776-78: 26 Feb 1776, 29 Apr 1776, 3 Feb 1777 partly ciphered, per Even) has no images online.
