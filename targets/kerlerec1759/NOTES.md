@@ -1,12 +1,57 @@
 # Kerlérec to the Marine minister, 1759: three cipher despatches without a period decipherment (nos. 206, 207, 215)
 
-Status: read in part, open avenues (write-up sweep and claims review, 9 Dec 2026). No. 206 270 of 295 cipher words (0.915),
-no. 207 100 of 103 (0.971), no. 215 178 of 187 (0.952); 548 of 585 in all (0.937). Workable gaps (the ANOM images are public;
-only this session's proxy refused them): codes 107 and 209 and the 11 groups on Pusch's values alone, to be sought in the
-further glossed despatches, and the rest of no. 72. The gutter losses need the Library of Congress microfilm or the leaves.
-Written up (`docs/kerlerec1759.html`).
+Status: read in part. The count of 20 December replaces the earlier integration and preliminary figures.
+The [ledger](readings/word_spans.tsv) gives the key output. French prose and translation supply context.
 
-Next step (integration review, 24 Nov 2026; superseded by the write-up sweep of 9 Dec 2026, Status above): not written up yet, because the open pieces are still workable online. No. 206 stands at 270 of 295 cipher words (91.5%) since the ten gutter restorations were bracketed as holes (decision of 1 Dec 2026, section "Gutter restorations" below; 279 before), under the 95% bar; codes 107 and 209, both in no. 206, would add two words (272, 92.2%), and the rest needs the gutter groups (microfilm or the leaves). Transcribe the glossed despatches not yet done (nos. 117, 127, 138, 141, 143, 144, 146, 150, Aug 1758; C13A 39-41, plain-curl IIIF route below; nos. 247-332 of C13A 42-43 transcribed by Brice Dudout's agents, PRs #2562 and #2586, not yet searched for 107 and 209) and look for 107, 209 and the nine Pusch-only codes in the clerks' glosses; then re-measure and write up. Catalogue 829 and 830 (Huntington copies, not seen) stay open, narrowed; checked 24 Nov 2026: their notes agree with this folder (no. 135 transcribed, 105 299 = "toutes"; no. 127 first line only).
+## Three dispatches, counted from the transcriptions on 20 December
+
+Andrew Beling with AI agents (GPT-6) prepared and checked this revision. The independent check
+traced each of the 41 open words from the ledger to the raw decryption and both languages.
+No. 207 alone clears 95% numerically. The three dispatches remain grouped as a partial
+reading. The earlier grades and counts below refer to the earlier files.
+
+| No. | Cipher words | Read | Fold | No key | Other doubts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 206 | 290 | 263 | 17 | 2 | 8 |
+| 207 | 102 | 98 | 2 | 0 | 2 |
+| 215 | 186 | 176 | 7 | 0 | 3 |
+| Total | 578 | 537 | 26 | 2 | 13 |
+
+Run python3 -I scripts/verify_spans.py --list here. It consumes all 1,100 source positions in order,
+including folded edges. It checks the lower numbers against the filed group lists, rebuilds each
+word from the December 20 key and refuses any mismatch. An @ is a lost span, * is an unknown
+value and ^ marks an exclusion. The last column can only withhold a word. Literal text retains
+spellings and inflections, including the use of u/v and i/j alike.
+
+An independent AI reader made a new division into words, checked here against a separate alignment of
+key output with the French. Clear insertions (religieux, Monseigneur twice, Enseigne) and numerals
+300 and 2000 are outside the count. The placeholder after 300 is recorded as a line end. The lost
+span and ut in no. 206 are conservatively two holes. The cut end after 411 in no. 215 is counted in
+cette, once. The gap after pour on line 8 remains open. Word boundaries at the fold are editorial.
+The old parser for 585 words is unavailable. The generic reading_measurements.json includes clear text.
+The transcriptions retain doubts, including 264 at f. 81v line 1 and 289 at f. 111r line 17,
+confirmed on the photographs. The unresolved 325 and 411 are withheld.
+
+The profile points to the checked French and English files in readings/. Brackets mark losses,
+disputed forms and supplied sense in the normalized text. Literal spellings are available in the
+ledger. The three key_output files give the unedited values by manuscript line. In that raw layer
+the lookup for 300 is france, and a trailing question mark retains a doubtful figure. In the prose
+we treat 300 as a numeral, excluded with its following placeholder. The older root text files
+accompany the earlier measurements. The command above checks the new files against the key.
+Add --write to regenerate the three raw files.
+
+**Two key details.** In no. 226, C13A 41 f. 147r line 1, 407 68 495 has the clerk’s representer.
+In no. 194 f. 52r line 1, 68 178/660 gives presente. Two AI readers checked both images.
+Use present here, with presen before plural s in the builder’s witnesses. This accounts for both
+present in no. 207 and represente in no. 215. For 577 the clerk column has facon, where the old
+lookup printed faeon. Its place after par remains doubtful. These updates leave the frozen tests intact.
+
+**Additional image check.** On no. 228 f. 53r the independent reader agreed on 28 of 29 groups
+before comparison and confirmed 407 at line 2 group 7 on enlargement. On no. 72 f. 105v lines 3–4,
+17 of 17 agreed, including 225 followed by 304 across the break. The manuscript evidence supports
+libre, although the sense remains uncertain. The 18 December account below records the earlier pass.
+
+## Earlier work
 
 Class: read in part (read with known key). The key is the Marine ministry clerks' own decipherments of twelve other
 Kerlérec despatches (two in the first round, ten more in the follow-up of 14 November 2026, below), cut into
@@ -74,7 +119,8 @@ of Rochemore; in no. 207 *évacuer*, *ordres*, *canon*, *tant bons que mauvais*;
 from the clerks' values alone. After the follow-up every one of the words listed here has a clerk's pair (all from
 clerks' evidence alone except *danger*, cut with Pusch's table as dictionary); the 11 groups still on Pusch alone are
 *vie* (twice), *heure*, *libre* (no. 206), *doute* (twice), *ab*(solument), *lors*, *difficulté* (no. 207), *fer[mer]*
-and *frappe[r]* (no. 215).
+and *frappe[r]* (no. 215). Since 18 Dec 2026 each of these also has a clerk's pair ("Finishing pass" below); no word of the three
+despatches rests on Pusch's table alone.
 
 ## History and significance
 
@@ -353,6 +399,49 @@ held-out pages (96.0%; 200 shuffled keys, at most 17.8%). To rebuild and re-run 
 `scripts/compare_a_with_pusch.py --pusch <your_table.tsv>` gives the check of the clerks' basis (a) values against his
 table (213 of 257 equal with our copy). Do not commit the table, the merged key or any extracted text of the article.
 
+## Preliminary count, superseded (18 Dec 2026)
+
+AI agent (the working agent) with one helper agent (AI agent) for a blind second transcription; for Andrew
+Beling. Images: ANOM IIIF, full size, fetched one at a time at 7 s intervals (27 images; `sources/raw/kerlerec1759_finish_2026-12-18/`,
+kept locally). The key was frozen before the search (sha256 of every file in `key/`; `key_used_1759_followup.tsv` =
+`93883f9f…ecac`).
+
+- **The rest of no. 228 found and transcribed.** Pusch's Table 1 gives no. 228 as C13A 42 ff. 48-53; only ff. 48r-49r had been
+  transcribed. Views 0100-0107 (ff. 49v-53r) carry eight more pages of code with the clerk's gloss to the signature.
+  Transcribed twice, blind to each other and to any key: 891 positions including incomplete groups of ff. 49v-52v compared, 863 identical, the rest doubt
+  marks or partial groups at the gutter, two settled on the image (f. 51v l. 4 547; f. 52r l. 1 559 59). f. 53r (29 groups)
+  had one pass then. `transcriptions/glossed_more/glossed_no228_1760-06-12_ff49v-53r.txt`.
+- **No. 72 finished.** ff. 105v-106v (views 0211-0213, 413 groups) transcribed twice the same way: 407 identical, the rest
+  doubt marks, one difference settled on the image (f. 105v l. 16 g. 1 509). Appended to
+  `transcriptions/glossed_more/glossed_no072_1755-06-24.txt`. The first half (ff. 104r-105r) keeps its single pass with digit check.
+- **Codes 107 and 209** occur in none of the 30 glossed despatches (about 18,000 code groups, `transcriptions/`) nor in Pusch's
+  Table 2. No further glossed despatch is known: blocker no-key-material.
+- **The nine Pusch-only codes are all attested by the clerks** (`key/pairs_2026-12-18_pusch_only_codes.tsv`): 61 *frappe* (3 pairs),
+  225 *libre* (2), 253 *difficulté* (2), 368 *lors* (1, and one contrary occurrence that is a writer's slip for 568), 486 *vie* (1),
+  513 *ferme* (2), 540 *ab* (6), 580 *heure* (1), 666 *doute* (2). Seven of the nine have a pair in our two-pass pages or
+  a pair checked on the image here; 486, 580 and 368 rest on one pair each, each looked at on the image. The clerks-only
+  segmentation (`scripts/clerks_segment.py`, no Pusch table), rerun over all 30 despatches, forces 225, 253, 486, 513, 540 and
+  580 by itself; it withdraws 61 and 666 only for the clerks' spellings (*frapé*, *doutte*), and withdraws 368, which it
+  forces to *lors* once and to *parti* once (the writer's slip for 568): 368 is the weakest of the nine. 107 and 209 never occur. New key version
+  `key/key_used_1759_v2026-12-18.tsv` (sha256 `a835919d…30ff`): values unchanged, source P -> M for the nine; no decoded
+  word changes. Pusch's printed table is no longer needed for any group of the three despatches.
+- **"300" settled as the numeral** (no. 206 f. 81v l. 8), from how the clerks read numbers written among code groups in the
+  glossed despatches, and from the nine glossed uses of code 300 (*France*, never after *et* or before a noun):
+  `readings/DOUBTS.md`. Counted read.
+- **"libre" counted read** (no. 206 f. 82r l. 7): it was bracketed because the value was Pusch's alone and the sense is
+  odd. The clerks now write 225 as *libre* twice; the word is read, its sense (*aucune marchandise sauvage et libre*, perhaps
+  "and none free") is noted under Transcription doubts. A maintainer may prefer to keep it as a hole (then 271 of 295).
+- **Gutter list for a reading-room visit.** The full-size images show the first digit or two of the hidden group at 14 of the
+  18 cut lines of f. 81v, and each fits the group the restoration needs (f. 81v l. 10 "22" for 224 *be*, l. 11 "25" for
+  258 *u*, l. 13 "20" for 20 *pas*, l. 16 "3" for 370 *ne*, l. 18-19 "4" for 411 *te*, and so on). Partial groups are not
+  readings, so the ten restorations stay bracketed and counted as holes. The line-by-line list (folio, line, last whole
+  group, what is visible, what is needed) is in the finishing folder's `GUTTER_LIST_reading_room.md` and summarised under
+  Remaining gaps.
+
+Recount: no. 206 270 -> 272 of 295 (0.922), total 548 -> 550 of 585 (0.940); `measure_reading.py` (clear lines included)
+no. 206 362 of 385 (the two "[?]" marks removed), nos. 207 and 215 unchanged. No. 206 needs 281 for the bar; the 23 holes
+left are all blocked from outside.
+
 ## Gutter restorations counted as holes (Andrew Beling, 15 Nov 2026, PR #655 thread; applied 1 Dec 2026)
 
 [Contributor's report; the figures are not re-measured here.] After PR #655 was merged, Andrew Beling (with AI agents)
@@ -393,25 +482,47 @@ read in part (it was already under the read bar). Credit: Andrew Beling, with AI
 
 ## Transcription doubts
 
-From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. No person has checked the digits, and the ANOM images were not reachable in review.
+For the current count, consult [the word ledger](readings/word_spans.tsv). The earlier decisions
+below describe what the readers saw. Even where the proposed sense fits, 325 and the lost end
+after 411 remain holes. The checked French and English files retain the doubts. See also the
+20 December checks of nos. 72, 194, 226 and 228 above.
+
+From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contributor's AI agents (forward, and from the last line upward with other crops), every disagreement looked at again on the image; a second agent, not shown the readings, confirmed 42 of 42 sampled groups. The earlier review had no access to the ANOM images. The later personal spot check is identified below.
 
 - 647 / 642 (215 f. 111r l. 12 g. 12, lower number) - read: 647; checked: image, decode, transcription (pass 2); the one disagreement of 1,068 groups, pass 1 misread.
-- 325 (206 f. 82r l. 2 g. 11, under an ink blot) - read: 325 (si); checked: image, decode, transcription (both passes); fits the sense.
+- **325?** (no. 206, f. 82r line 2, group 11, between 214 and 345). Both transcriptions
+  and Andrew Beling's inspection of the sample favor 325. The 3 is clear, the 2 heavier.
+  Compare the rising diagonal and the projection to the left of the bowl on the four clearer
+  325s at f. 81r lines 7, 9 and 12 and f. 81v line 6. Compare also 445 and 345 on the same
+  line. The apparent loop under the dark stroke could also belong to a 6, as in 266 two
+  groups earlier. The adjacent 4 in 345 is heavily inked too. The old transcription comment
+  proposing a bold 25 over earlier writing is a hypothesis. Neither the underlying figure,
+  the order of the strokes nor the reason for the extra ink can be established from this image.
+  The key gives *si* for 325. It remains a hole. A different exposure or a second copy is needed.
 - 289 (215 f. 111r l. 17 g. 1, under a blot) - read: 289; checked: image, decode, transcription (both passes).
 - 268 or 258 (215 f. 111r l. 11 g. 3, pen stroke across the first digit) - read: 268 as written, 258 (u, *traiteurs*) in the reading, marked as a slip restoration and counted as a hole; checked: image, decode, transcription.
 - 666 and 636 (207 f. 97r l. 4 g. 2 and l. 12 g. 2, retouched digits) - read: as written; checked: image, decode, transcription; both need 636 (voi), restored in the reading and counted as holes.
 - 229, 408, 344 (207 f. 97r l. 12 g. 8 and g. 10, l. 13 g. 6, digits gone over in darker ink) - read: as written; checked: image, decode, transcription; the readings fit the sense.
-- "3oo" (206 f. 81v l. 8, line end, cramped) - read: 300, numeral or code *France*, undecided; checked: image, decode, transcription; kept as 300 [?], a hole (see Remaining gaps).
+- "3oo" (206 f. 81v l. 8, line end, cramped) - read: 300, the numeral (settled 18 Dec 2026 from the clerks' practice with numerals; readings/DOUBTS.md); checked: image (full size, view 0163), decode, transcription; counted read.
+- *libre* (206 f. 82r l. 7 g. 1, code 225) - read: libre; value now attested by the clerks twice (*librement*); the sense of *aucune marchandise sauvage et libre* is unclear; checked: image of the clerks' pairs (no. 72 f. 105v l. 3), decode; counted read since 18 Dec 2026.
+- f. 105v l. 16 g. 1 of no. 72 (key-building page) - read: 509 (pass B 309?); settled on the image (flat-topped 5); *me*.
+- no. 228 f. 51v l. 4 g. 4 and f. 52r l. 1 g. 1-2 (key-building pages) - read: 547 (last digit blotted) and 559 59 (crossed by the gloss); settled on the image.
+- no. 150 f. 277r l. 20 g. 6 (key-building page) - 368 is written where the clerk's gloss needs *parti* (568): a writer's slip, checked on the image; not counted against 368 *lors*.
 - partial digits at the gutter (206 f. 81v l. 1 264, l. 11 "25", l. 13 "20", l. 15 "326"; 207 f. 97v l. 1 "54...") - read: only 264 (whole) used; the others not used, their words restored by sense and bracketed as holes; checked: image, decode, transcription.
 - clerk's encoding slips (308 for *ha*, 178 over 647, 180 over 130, 185 185, 334, 505, 57; `readings/DOUBTS.md`) - read: kept as written in the transcriptions, restored in the readings and counted as holes; checked: image, decode, transcription (both passes agree on what is written).
 
 ## Remaining gaps
 
-- Groups lost in the binding gutter at the line ends of ff. 81v, 97v and 111v (at least 18, 2 and 7) - blocker: needs-physical-access; no second copy in C13A 41-42; the Library of Congress microfilm (Louisiana Colonial Records Project, reel 48) or the leaves themselves would restore them. Ten words bridging these losses are restored by sense (Andrew Beling, 15 Nov 2026) and, since 1 Dec 2026, bracketed in the readings and counted as holes (no. 206 270 of 295, no. 215 178 of 187); each gutter mark [??] counts as one word, its true extent unknown.
-- Codes 107 and 209 in no. 206 have no value in the clerks' pairs of twelve glossed despatches or in Pusch's table - blocker: workable; context suggests *surpris* and *ô(ter)* (`readings/DOUBTS.md`); left as holes. The only further source is the about 18 glossed despatches listed by Pusch (C13A 39-43) on the ANOM IIIF server; the images are public, and only this session's proxy refused them on 9 Dec 2026 (write-up sweep). (591 was settled in the follow-up: *autorité*.)
-- 9 codes (11 groups) of the three despatches still rest on Pusch's printed table alone (61, 225, 253, 368, 486, 513, 540, 580, 666), counted as read with that published key - blocker: workable; none occurs in the ten glossed despatches transcribed in the follow-up; tying them to clerks' pairs needs the further glossed despatches on the ANOM server, public, refused only by this session's proxy.
-- The group 300 at the end of no. 206 f. 81v l. 8 (small, cramped, fully visible) may be the numeral 300 or code 300 (*France*, attested five times in the clerks' glosses) - blocker: no-key-material; numerals are also written plainly among the code groups in these letters (5, 15, 23, 40, 600, each followed by a clear word), so form does not decide, and no decipherment of no. 206 of the time exists to settle it.
-- No. 72 (C13A 39 ff. 105v-106v) only half transcribed; the follow-up transcriptions had one full pass plus a digit check on every 3/5/7, not two independent passes (key-building pages, not the three despatches) - blocker: workable; the ANOM images are public; only this session's proxy refused them (9 Dec 2026).
+- The fold interrupts 26 word positions. The ledger lists every @ with its folio, line and group.
+  Blocker: needs-physical-access. Check a flatter exposure of C13A 41 ff. 81v, 97v and 111v.
+  Pusch’s reel 48 reference must be matched to its own film edition before ordering.
+- 107 and 209 occur in no. 206. Blocker: no-key-material. Neither occurs securely in the thirty
+  glossed dispatches searched or in Pusch’s table. Another glossed use or duplicate could settle them.
+- Thirteen review flags. Blocker: needs-physical-access. A better image could settle the blotted 325
+  and the stroke through 268. To resolve the other slips or omissions we need a second witness.
+  No. 206 has estrenan, conposec, aidemajoseul, double et, facon, ut, si under the blot and recefns.
+  No. 207 has diredtement and adoutet. No. 215 has om, traiteenfinrs and tosoulement. These are
+  literal forms. Plausible normalizations remain outside the count.
 
 ## Escalation
 
@@ -421,4 +532,5 @@ From `readings/RECONCILE.md` and `readings/DOUBTS.md`: two passes by the contrib
 - [x] print: Pusch 2008, Villiers 1904 and the MPA vol. 5 calendar checked; Gourmelon 2003/2004 is search-only on HathiTrust and not readable from here.
 - [x] key-rebuild: 492 code groups in `key/pairs_build.tsv` (473 with the clerk's plain text: 443 aligned as matches, 19 free, 11 in conflict; 19 empty), 164 codes, from the clerks' glosses; held-out test passed.
 - [x] key-rebuild, follow-up: ten more glossed despatches (5,001 groups), pieces cut from clerks' evidence alone; 1,055 of 1,068 groups now on clerks' values (11 on Pusch alone, 2 without value); held-out 93.7% with no value from Pusch's table.
-- [n/a] retry: every group was decoded again with the follow-up key (`scripts/compare_decodes.py`, one word changed: 591 *autorité*); codes 107 and 209 and the gutter losses need another source (more glossed despatches on ANOM's public IIIF server, refused only by this session's proxy, for codes 107 and 209; the microfilm or the leaves for the gutter losses).
+- [x] key-rebuild, finishing pass (18 Dec 2026): the rest of no. 72 and ff. 49v-53r of no. 228 transcribed twice; the nine Pusch-only codes attested by the clerks; 107 and 209 absent from all 30 glossed despatches; "300" settled as a numeral.
+- [x] retry: independent 20 December reading and complete span check. See the ledger above.
