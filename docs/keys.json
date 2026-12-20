@@ -1,5 +1,6 @@
 {
  "keys": [
+  {"id": "k-luo-g1556", "label": "Luo's cipher G (1556): syllabic cipher of Philip II and Juana of Austria's regency", "kind": "scholar's key", "by": "Wanruo Luo", "year": 1556, "found": 2025, "note": "Reconstructed table printed by Luo, Estudios Románicos 34 (2025), p. 112: a numeral base gives the vowel, a dot or stroke the consonant, with single-letter homophones, doubles, nulls and a nomenclator of Latin-looking words. The same system as Tomokiyo's Suárez de Figueroa cipher (1556) and Meister (1906) p. 217. Applied here with homophones from Tomokiyo, Meister and the panel (targets/philip1556/key_G.tsv)."},
   {"id": "k-sanguszko1771", "label": "Key of Józef Sanguszko's sign cipher to his mother, 4 November [1768-1771]: about 30 signs for letters (targets/sanguszko1771/key/key_v2.json)", "kind": "rebuilt here", "by": "cyphersolver (AI agents)", "year": null, "note": "Rebuilt by aligning the signs of DECODE R7523 with the decipherment written above them at the time; built on lines C01-C07 and frozen, it reproduced lines C08-C13 (S 0.881, permuted keys at most 0.276; RFC 3161 stamp of 11 Dec 2026). v2 (19 Dec 2026, after the test) splits off g, a and ż signs on an image re-check. The catalogue 446 key (another Sanguszko letter) does not fit it."},
   {
    "id": "k-albertoni97-cotta1453",
@@ -8927,6 +8928,7 @@
   }
  ],
  "links": [
+  {"key": "k-luo-g1556", "target": "philip1556", "how": "adapted", "note": "90 of 96 cipher words of the 30 July 1556 panel; Luo's table with single-letter homophones added from Tomokiyo, Meister and the panel, controlled by Lobo Cabrera's printed quotation"},
   {"key": "k-sanguszko1771", "target": "sanguszko1771", "how": "rebuilt from", "note": "98 of 104 cipher words of R7523 letter for letter; key rebuilt from the decipherment of the time and tested on held-out lines"},
   {
    "key": "k-albertoni97-cotta1453",
@@ -14889,6 +14891,7 @@
   }
  ],
  "source_links": [
+  {"source": "s-luo", "key": "k-luo-g1556"},
   {"source": "s-cyphersolver", "key": "k-sanguszko1771"},
   {
    "source": "s-decode",

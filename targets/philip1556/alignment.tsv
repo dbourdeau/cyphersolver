@@ -4,7 +4,8 @@
 #        lobo = inside the quotation (c05 para .. c10 fronteras), read from Lobo Cabrera's printed text when every sign of the word has a key value;
 #        unresolved = signs with no reading; null = not a word. Counted by scripts/count.py.
 # c03 «deste mes que yra con esta»: the parse is this revision's (the contributor's unresolved run); c05 the 4̣ after «intentar» is a «de» that Lobo's quotation does not print.
-# c10 «fronteras»: the panel's right edge cuts the line after «ra»; Lobo's text gives the s.
+# c10 «frontera[s]»: the panel's right edge cuts the line after «ra»; Lobo's text gives the s, which is a supplied letter and so a hole (strict count).
+# c06 «hazia»: its D has a dot below (Ḍ), a sign with no value in Luo's table; Lobo's zi is a value taken from his text, so a hole.
 line	signs	word	basis
 c01	cüy+	-	null
 c01	v̈	-	null
@@ -59,7 +60,7 @@ c05	4̣	de	key
 c06	mh Ḋ yo:	hazer	lobo
 c06	ꝛo uy+ ⊥ ot:	algun	lobo
 c06	2 uy+ .6	salto	lobo
-c06	mh Ḋ ꝛo	hazia	lobo
+c06	mh Ḍ ꝛo	hazia	lobo
 c06	m ẋ λu ꝛo	Navarra	lobo
 c06	ç	y	lobo
 c06	ꝛo ∽ ot: 8̇	aunque	lobo
@@ -73,7 +74,7 @@ c07	.6 ṣ x. ꝛo	todavia	lobo
 c07	.n	me	lobo
 c07	mh	ha	lobo
 c07	9 8̣ δ 3̇ ẓ	parescido	lobo
-c08	∞ δ mo 7. x. yo: t.	scrivirlo	lobo
+c08	∞ δ mo 7. x. yo: t.	escrivirlo	lobo
 c08	ꝛo	a	lobo
 c08	rand	Vuestra	lobo
 c08	ꝛo uy+ .8 Ꝥ	Alteza	lobo
@@ -97,7 +98,7 @@ c10	ç	y	lobo
 c10	θ̣ x̣ ꝛo	provea	lobo
 c10	ꝕ	a	lobo
 c10	m. δ	las	lobo
-c10	·θ ot: .8 9.	fronteras	lobo
+c10	·θ ot: .8 9.	frontera[s]	lobo
 c11	4	de	key
 c11	.m n 9.	manera	key
 c11	8̇	que	key

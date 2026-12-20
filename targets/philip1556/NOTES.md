@@ -1,6 +1,6 @@
 # Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher G panel deciphered with Luo's table and Lobo Cabrera's quotation
 
-Status: in progress (read, write-up owed: the session was paused before the page was made) (20 Dec 2026: the merged sign labels separated on Luo's facsimile with her printed table of cipher G; strict measured count 92 of 96 cipher words, 0.958; four scattered holes, each an unvalued sign or a run with no sense, checked on the best available image; see « Image check of 20 Dec 2026 » and « Remaining gaps »). Earlier: first recount of the same day (73 of 95 on the unrevised transcription) and maintainer review of 9 Dec 2026, round 27.
+Status: read in part, written up 20 Dec 2026 (docs/philip1556.html): strict measured count 90 of 96 cipher words (0.938), six scattered holes, each blocked from outside (no key material, illegible, the facsimile's edge; AGS Estado leg. 513 is not digitised). The 92/96 of the image check counted hazia and fronteras as read; the write-up recount makes both holes (see « Maintainer decisions, 20 Dec 2026 »).
 
 Contributor's summary: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
 
@@ -38,7 +38,7 @@ Differences from Lobo's text: the cipher has "parescido" (Lobo "paresçido"), "A
 Digits with dot or stroke positions: "8." dot right, ".8" dot left, "8̇" dot above, "4̣" dot below, "8̄" bar. Letter-like signs are named by shape (ot:, uy+, yo:, ꝛo, mh, ẋ, x., Ḋ, Ꝥ). Nomenclator codes are written as they appear.
 
 ## Images
-No images are included. PARES images (Archivos Estatales) are cited only. Luo's facsimile is in the open-access article.
+No images are included. PARES images (Archivos Estatales) are cited only. Luo's facsimile is in the open-access article. For the write-up (20 Dec 2026) one crop of Luo's facsimile, lines c04-c09, is on the page as `docs/philip1556_cipher.jpg`, credited to AGS Estado leg. 513 via Luo 2025 p. 113; the full images stay out of the repository.
 
 ## Maintainer review (9 Dec 2026, round 27: PR #1542)
 
@@ -110,7 +110,7 @@ enlarged (5 to 12 times, contrast stretched, no overlay); they are not committed
   a-sign ꝕ, so Alteza is whole. suceder (c11) has Luo's ce (4̇). The first sign of intentar and of inconveniente is the
   same accented e, i. c04 «Mossiur» has Luo's ss sign. After «intentar» the key gives «de», which Lobo Cabrera's
   quotation does not print.
-- **Count** (`count.txt`): 96 cipher words, **92 read (0.958)**, 4 holes. Outside Lobo's passage 48 of 52; inside 44
+- **Count** (superseded by the write-up recount below): 96 cipher words, **92 read (0.958)**, 4 holes. Outside Lobo's passage 48 of 52; inside 44
   of 44 (the key alone spells 41: hazia needs Luo's zi for a sign not separable from ze, the cipher has escrivirlo for
   Lobo's scrivirlo, and the panel's right edge cuts fronteras after «ra»). Replay (`replay.py`): every difference marked.
 - The first recount of the same day (73 of 95, below) was made on the first transcription before this check; its key
@@ -121,6 +121,8 @@ enlarged (5 to 12 times, contrast stretched, no overlay); they are not committed
 - c03 run ρ ż 7̇ (s co qui) between «y de lo» and «deste mes» - blocker: illegible; the signs are checked on Luo's facsimile (150 dpi, about 22 px per line) and give no sense; AGS Estado leg. 513 is not digitised. Extent unknown, counted one word.
 - Mossiur (c04), fourth sign ꝛ. - blocker: no-key-material; not in Luo's table and found once; the word is clear from context (Lobo Cabrera paraphrases «Monsieur Vendôme»), the sign is not.
 - c05 lone ẋ before quantidad, and the last sign of quantidad - blocker: no-key-material; the last sign of quantidad is not in Luo's table (probably d); the lone va gives no sense; both checked on the facsimile.
+- hazia (c06), the D with a dot below (Ḍ) - blocker: no-key-material; Luo's table draws ze and zi both with a dot above, the panel's hazer has that D, hazia a D with the dot below; found once; zi comes only from Lobo Cabrera's text.
+- fronteras (c10), the s - blocker: illegible; the facsimile cuts the line after «ra»; Lobo prints «fronteras»; the original (AGS Estado leg. 513) is not digitised.
 - Docs. 20-23 beyond the panel, and whether they hold a contemporary decipherment - blocker: needs-physical-access; AGS Estado leg. 513 has no PARES description or images as far as found (contributor); not a gap in the reading of the panel.
 
 ## Escalation
@@ -132,7 +134,7 @@ enlarged (5 to 12 times, contrast stretched, no overlay); they are not committed
 - [x] known-keys: Luo's cipher G, Tomokiyo's Suárez de Figueroa reconstruction and Meister p. 217; the Imperial ciphers of 1544-1554 and 1555 ruled out.
 - [x] print: Lobo Cabrera 2020 p. 165 n. 644 (c05-c10 in clear), Luo 2025, Tomokiyo, DECODE, Lasry: no reading of the opening and close.
 - [x] key-rebuild: Luo's table corrected by alignment with Lobo Cabrera and with Figueroa's glossed letters; made into one consistent key file on 20 Dec 2026 (`key_G.tsv`). One pre-registered measurement failed, one not run.
-- [x] retry: 20 Dec 2026, every sign re-checked on Luo's facsimile and table, the panel decoded with `key_G.tsv` (`decryption.txt`) and every word regraded (`alignment.tsv`, `count.txt`): 92 of 96.
+- [x] retry: 20 Dec 2026, every sign re-checked on Luo's facsimile and table, the panel decoded with `key_G.tsv` (`decryption.txt`) and every word regraded (`alignment.tsv`, `count.txt`): 92 of 96; the write-up recount the same day, with the two D signs of c06 separated and the supplied s of fronteras counted, 90 of 96.
 
 ## Transcription doubts
 
@@ -149,4 +151,32 @@ No independent transcription of the panel exists besides the contributor's first
 - c05 sign after ṡ in quantidad - read: unlike mh, no value; checked: image, decode (qua n ti da …); kept as a hole.
 - c04 ꝛ. in Mossiur - read: no value; checked: image, decode (mo ss … u r), Luo's table; kept as a hole.
 - c08 «6mo» - read: δ (s) and mo (c); checked: image, decode (escrivirlo), Lobo (scrivirlo).
-- c10 end - read: the panel's edge cuts after «ra»; checked: image, decode (fro n te ra), transcription (Lobo Cabrera's text); Lobo gives «fronteras».
+- c10 end - read: the panel's edge cuts after «ra»; checked: image, decode (fro n te ra), transcription (Lobo Cabrera's text); Lobo gives «fronteras»; counted a hole (supplied s).
+- c06 D of hazer vs D of hazia - read: Ḋ (dot above, ze) and Ḍ (dot below, no value in Luo's table); checked: image (facsimile enlarged 16x, write-up session), decode (ha ze r; ha <Ḍ> a), Luo's table (ze and zi both drawn with a dot above), Lobo (hazer, hazia); hazia counted a hole.
+
+## Maintainer decisions, 20 Dec 2026
+
+Write-up session (swarm, branch swarm/philip1556). Luo's PDF was fetched again and the panel (p. 113) and the table
+(p. 112) looked at enlarged (up to 16 times, native pixels); images in scratch only, not committed.
+
+- **hazia is a hole.** The two D signs of c06 differ on the panel: hazer has the dot above, hazia a dot below. Luo's
+  table draws ze and zi both with a dot above (they differ in the shape of the D), so the dot-below D has no value in
+  her table, and zi is taken from Lobo Cabrera's text. The transcription now writes it Ḍ (`transcription.txt`,
+  `key_G.tsv`: `?`, alternative zi); `Ḋ` keeps ze with no alternative. By README Conventions (16 Nov 2026, a second
+  value chosen for a sign or a value taken from context is marked and is a hole) the word is a hole. The image check
+  had counted it read because every sign had some key value; `key_G.tsv`'s own header already said such a word is a hole.
+- **fronteras is a hole.** The facsimile's right edge cuts the line after «ra»; the s is not seen and is supplied from
+  Lobo's text. A letter supplied inside a word is a hole (README Conventions, 19 Nov 2026); the 9 Dec review counted it
+  so. `alignment.tsv` writes «frontera[s]»; `scripts/count.py` and `replay.py` treat a bracketed letter as a hole.
+- **escrivirlo** is listed in `alignment.tsv` with the cipher's spelling (it was «scrivirlo», Lobo's); it is read
+  either way, and the replay no longer shows it as marked.
+- **Count and class.** 90 of 96 (0.938): under the 95% bar, so the class is **read in part**, not read. Every one of
+  the six holes has an outside blocker (no key material, illegible, image edge; the original is not digitised), so the
+  target is finished as read in part, not in the open-avenues tier. Method unchanged: read with known key.
+
+- **DECODE.** No DECODE record is known for AGS Estado leg. 513 docs. 20-23 (lead 4733 carries no DECODE id, and the
+  vetting of 7 Dec 2026 found none), so `decode_updates/queue.json` records a skip, not an entry.
+- **Write-up.** `docs/philip1556.html` (new page, 20 Dec 2026), with one crop of Luo's facsimile (lines c04-c09),
+  a reveal of the whole panel from `alignment.tsv` and `key_G.tsv`, portraits of Philip II (reused) and Juana of
+  Austria (Commons, Sofonisba Anguissola), a key-web node for Luo's cipher G (`k-luo-g1556`, "adapted"). The claims
+  review is owed (coordinator).
