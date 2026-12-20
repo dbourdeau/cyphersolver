@@ -16,7 +16,7 @@ readers' (transcription/).
 
 ## Letter B (used to build the key; read while the key was built)
 
-- B1.01: per presa; B1.02: de andarle [struck] in napoli; B1.03: infra tenere lo et fare lo [struck] chiarem[ente];
+- B1.01: et pensa (re-read on the image 20 Dec 2026; read "per presa" on 28 Nov); B1.02: de andarle [struck] in napoli; B1.03: infra tenere lo et fare lo [struck] chiarem[ente];
   B1.04: campo per che le S... et tanto [struck]; B1.05: per venendo lo S. Prospero con ccc homini darme et
 - B2.01: or lo real tutto e venuto in ma[no] de villani; B2.03: [ha]gio dato animo; B2.04: sei milia;
   B2.05: sono morti asai deli nostri principali
