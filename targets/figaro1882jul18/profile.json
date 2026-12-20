@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "figaro1882jul18",
+  "title": "C cipher notice in Le Figaro, 1882-07-18 (catalogue 5741)",
+  "documents": [
+    {
+      "id": "5741",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1882-07-18, classified notices, C; Müller crop 18820718.jpg",
+      "year": 1882,
+      "date": "1882-07-18",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Mardi 18.7.1882 - 18820718.md); independently transcribed and mechanically verified here using the 1882 L. R. G. key."
+      },
+      "length": {
+        "tokens": 80,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820718.jpg), archived in crops/notice_5741.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "1882 L. R. G. partial digit substitution (0=l, 1=t, 2=i, 3=s, 4=a, 5=n, 6=e, 7=r, 8=u, 9=o) with remaining French consonants left in cleartext.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Mardi 18.7.1882 - 18820718.md) and targets/figaro1882jul14; pointer by Craig Vander Galien in issue #2435.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, 1882 L. R. G. key application, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 80 continuous alphanumeric tokens (including drop-cap C) from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Applied the sibling 1882 L. R. G. digit-substitution key (targets/figaro1882jul14), recovering all 17 French words.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Applied the established 1882 L. R. G. digit-substitution key to a freshly transcribed sibling notice and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Mardi 18.7.1882 - 18820718.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5741",
+        "language": "fr",
+        "state": "read",
+        "summary": "Comment vas-tu mon bon chéri ? Pense à celle qui t'aime, t'envoie son cœur dans ses baisers. Soigne-toi.",
+        "read_share": 0.95,
+        "cipher_words": 20,
+        "holes": 1,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.95,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py strict count: 19/20 exact words (79/80 exact signs = 98.8%; 1 marked typesetter 9->q slip in [qui])",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "L01 [qui] (982 -> oui)",
+        "blocker": "illegible",
+        "detail": "Typesetter printed digit 9 (o) for lowercase q; 79/80 signs (98.8%) decode verbatim."
+      }
+    ]
+  }
+}
