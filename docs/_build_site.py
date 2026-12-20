@@ -2172,7 +2172,7 @@ if __name__ == '__main__':
     print('corrections:', CO.build_html(VERSION, folder_page=FOLDER_PAGE, profiles=PROFILES,
                                         contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
-    (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
+    (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY, sponsors=sponsor_list()), encoding='utf-8')
     import _credits_page as CL          # credits.html: the credits ledger, one row per write-up (8 Dec 2026)
     print('credits ledger:', CL.build_html([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, CONTRIB, DATES['pages'], VERSION), 'rows')
     print('join.txt:', join_txt(), 'lines')

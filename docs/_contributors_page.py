@@ -431,7 +431,13 @@ f.classList.add('pre');const io=new IntersectionObserver(es=>{if(!es.some(e=>e.i
 io.observe(plot)})();'''
 
 
-def page(pages, profiles, reg, dates, version, today):
+def sponsor_thanks(sponsors):
+    names = ', '.join(html.escape(x['name']) for x in sponsors if x.get('tier') == 'backer')
+    return (f'<p>Thank you to {names} for <a href="sponsors.html">backing the project</a>.</p>\n  '
+            if names else '')
+
+
+def page(pages, profiles, reg, dates, version, today, sponsors=()):
     t = CR.tally(profiles, reg)
     pages_by_folder = {f: p for p in pages for f in p.get('folders', [])}
     ranked = CR.ranked(t, reg)
@@ -515,7 +521,7 @@ def page(pages, profiles, reg, dates, version, today):
   <p class="kicker">Contributors &middot; {n_people} people &middot; {n_credits} credits</p>
   <h1>Contributors</h1>
   <p class="sub">The ledger is a shared project. Anyone can add to it: a solution to a cipher already listed, a reading left partial taken further, a new unsolved cipher, a new cipher with its solution, or an independent check of a reading already here. Every write-up names who contributed and whose keys or decipherments it used; this page adds them up.</p>
-  <div class="jump"><a href="contribute.html">How to contribute</a><a href="historians.html">Historical research and publication</a></div>
+  {sponsor_thanks(sponsors)}<div class="jump"><a href="contribute.html">How to contribute</a><a href="historians.html">Historical research and publication</a></div>
   <p class="meta">Daniel Bourdeau, Brice Dudout, George Lasry and contributors</p>
 </section>
 
