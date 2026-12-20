@@ -132,7 +132,7 @@ seen, prior art searched, keys recorded, duplicates searched, verdict `open`. Se
 `catalogue.json` under the same id. Leads vetted `read`, `partly_read`, `duplicate` or `not_cipher` are closed with
 the reason. Do not edit `research/leads.json` or `catalogue.json` in a pull request.
 
-Not on GitHub? Email <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture> with the same details. The entry is made for you and credited the same way.
+All submissions, solutions included, go through the GitHub issue forms; emailed solutions are not accepted. Questions can go to <picture><source media="(prefers-color-scheme: dark)" srcset="docs/email-dark.png"><img src="docs/email.png" alt="email address (see image)" height="22"></picture>.
 
 ## Before you open a pull request
 
