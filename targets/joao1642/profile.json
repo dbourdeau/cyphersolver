@@ -405,6 +405,28 @@
       "kind": "literature search",
       "what": "Laranjo Coelho, Cartas de El-Rei D. João IV ao Conde da Vidigueira (1940-42): no digitised copy found; whether it prints the cipher passages is not checked.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "DigitArq scans m0157, m0179, m0190 and m0276 fetched again by curl (rdigital/dissemination?fileId=...); no block.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "m0190 l. 17 end - l. 18 (Carta 212, 7 Feb 1645), the alphabet-B run that the 27 Oct sweep had read only at contact-sheet size, transcribed on autocontrast crops at 4-6x: 10 cipher groups, 47 signs, with three words of the copy in clear (m0190_l18_cipher.txt). Corrections to 27 Oct: ilm (not ib?), epb (not qpb), final p of ixmxfmp.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "technique": [
+        "plaintext matching",
+        "key matching"
+      ],
+      "what": "m0190 l. 18 aligned with m0276's clear text ('porq este neg.o não q.ro q saiba mais q vós, e Luís P.ra') to look for a second occurrence of the values letter 153 lacks (v = d, v = l, t = p, Z = e). The sure groups (por, este, não, mais, Pereira) use only values already in KEY_B; the two spellings of 'que' (Six, tzx-) are unsure and do not use letter 153's S v Z. No new value; letter 153 stays 19 of 32, the total 508 of 640.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -474,7 +496,7 @@
       {
         "item": "letter 153: 5 holes with a value found in this letter only (do: v = d; alguma: v = l; pessoa: t = p; que, advertir: Z = e)",
         "blocker": "too-short",
-        "detail": "32 words; the two short siblings in the same alphabet (m0179, m0190) give no second occurrence of these values"
+        "detail": "32 words; the two short siblings in the same alphabet (m0179, m0190) give no second occurrence of these values: m0190 l. 18, the one stretch not aligned before, was re-read at 4-6x on 20 Dec 2026 against m0276 and gives none, and the volume holds no other alphabet-B text"
       },
       {
         "item": "letter 153: 8 holes with an extra, wrong or transposed sign (prezado, e das, infantes, comunicareis nem, confiareis, tenho)",
