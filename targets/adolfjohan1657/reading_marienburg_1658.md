@@ -3,7 +3,7 @@
 # Date: Marienburg, 15/25 April 1658 (received 7 May 1658).
 # Conventions: decryption_marienburg_1658.txt gives the exact span-by-span mechanical decode separating bare cipher spans from manuscript clear prose.
 # Physical paper loss along the torn right margin of image 00294 is marked honestly in angle brackets.
-# Measured over cipher words: 42 of 47 (89.4%), 5 torn-edge holes; 100.0% (327/327) of intact cipher tokens decoded.
+# Measured over cipher words (see word_ledger.tsv): 35 of 43 (81.4%), 8 torn-edge holes; 100.0% (327/327) of intact cipher tokens decoded.
 
 Haben sich aber folgende schwere difficulteten eräuget: erstlich, daß österreich zu keinem tractat sub galliae mediatione werstehen wolle. Zum anderen, daß den moscowiter einen gesanten an polnischen Hofe halte, welcher pahlen dahin ahnmahne, mit schweden eher nicht in tractaten einzulassen, biß zwischen pohlen und russland der friede geschlossen, undt werde sonsten der russe so gestärket, daß Habbaeus…
 

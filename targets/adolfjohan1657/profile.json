@@ -76,7 +76,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Royal Swedish Chancery +37/+28 homophonic letter alphabet of 80 active codes across bands 4–20, 31–50, 63–87, 91–108 (three homophone tiers per letter plus extra a/e/i at 106–108), interspersed with single- and double-code inter-band gap nulls (1–3, 21–29, 51–59, 109–112, 119) separating words and framing cipher clauses.",
+  "summary": "Royal Swedish Chancery +37/+28 homophonic letter alphabet of 80 active codes across bands 4–20, 31–50, 63–87, 91–108, interspersed with single- and double-code inter-band gap nulls (1–3, 21–29, 51–59, 109–112, 119). Sibling variant of targets/kock1655/key.tsv: agrees on 77 of 79 shared numeric codes but differs directly on two attested cells (27=NULL vs. kock1655 27=i across 11 Elbing word-boundary positions; 109=NULL vs. kock1655 109=ö across 10 Elbing/Marienburg word-boundary positions, with actual ö at 40 and 77) and deploys inter-band gap nulls 21–29 and 51–59 actively.",
   "symbol_kind": "digits",
   "distinct_symbols": 94,
   "diacritics": {
@@ -109,7 +109,7 @@
   "attack": "sibling key",
   "first_date": "2026-12-18",
   "last_date": "2026-12-18",
-  "human_role": "Viktor Kvant directed archival discovery in Riksarkivet E 1329, scoping, and historical framing; AI agents transcribed the full-resolution IIIF scans, applied and verified the +37/+28 matrix (confirming 9/9 previously unattested matrix-rule codes), ran 1,000-permutation de17 5-gram Monte Carlo validation, and produced the readings, English translations, and replay verifier.",
+  "human_role": "Viktor Kvant directed archival discovery in Riksarkivet E 1329, scoping, and historical framing; AI agents transcribed the full-resolution IIIF scans, applied and verified the sibling +37/+28 matrix (confirming 9/9 previously unattested matrix-rule codes and 2 cell differences from kock1655), ran in-repository de-1640s validation (docs/_validate.py), and produced the readings, word ledger, English translations, and replay verifier.",
   "models": [
    "Antigravity AI agent session (run by Viktor Kvant)"
   ]
@@ -126,13 +126,13 @@
    "result": "worked"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "kind": "verification",
    "technique": [
     "statistical test",
     "language-model scoring"
    ],
-   "what": "1,000-permutation shuffled-key Monte Carlo validation (holding gap-null positions fixed) under Tydwerk's 17th-century German 5-gram model (de17): Dispatch A (Elbing Nov 1657, 787 tokens) 2.7986 bpt vs null 6.9347 ± 0.1291 (z = +32.03, p < 0.0010); Dispatch B (Marienburg Apr 1658, 5-month holdout, 327 tokens) 2.9279 bpt vs null 6.7340 ± 0.1815 (z = +20.97, p < 0.0010); combined z = +31.02 (1,000/1,000 beaten).",
+   "what": "In-repository statistical validation via python3 docs/_validate.py adolfjohan1657 on validation.tsv (1,114 read tokens, 0 unread, 94 types, 993 letters, period model de-1640s): reading -2.143 (polyphony 0.0), random keys (n=200) -6.233 ± 0.467 (max -5.184, z = 8.8, p = 0.005), shuffled refit (n=6) -3.461 ± 0.038 (max -3.434, z = 34.7), annealer power -2.760; verdict: pass. Span-by-span word ledger (word_ledger.tsv) verified by verify_replay.py: 101/101 Elbing and 35/43 Marienburg (136/144 = 94.4%).",
    "result": "worked"
   }
  ],
@@ -140,15 +140,15 @@
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "Sibling +37/+28 Royal Swedish Chancery homophonic alphabet confirmed across 1,114 bare tokens in two dispatches separated by five months (z = +32.03 and z = +20.97 under 1,000-permutation de17 5-gram null tests), independently attesting 9/9 previously unattested matrix-rule codes.",
+  "method_basis": "Applied the known Royal Swedish Chancery +37/+28 homophonic table (targets/kock1655/key.tsv and targets/cantersten1648/), confirming 2 directly conflicting cells (27=NULL, 109=NULL vs. kock1655 27=i, 109=ö), active inter-band gap nulls (21–29, 51–59), and 9/9 matrix-rule cells across 1,114 bare tokens; verified in-repository by docs/_validate.py (de-1640s, verdict pass, z = 8.8 random keys, z = 34.7 shuffled refit).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.965,
+  "fraction_read": 0.944,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "139 of 144 cipher words read across both dispatches (96.5%): 97/97 (100.0%, 0 holes) in Dispatch A (Elbing 6/16 Nov 1657) and 42/47 (89.4%, 5 physical torn-margin lacunae on image 00294) in Dispatch B (Marienburg 15/25 Apr 1658); 1,114/1,114 (100.00%) intact tokens decoded by verify_replay.py.",
+  "fraction_read_source": "136 of 144 cipher words read across both dispatches (94.4%, tabulated in word_ledger.tsv and verified by verify_replay.py): 101/101 (100.0%, 0 holes) in Dispatch A (Elbing 6/16 Nov 1657) and 35/43 (81.4%, 8 physical torn-margin lacunae on image 00294) in Dispatch B (Marienburg 15/25 Apr 1658); 1,114/1,114 (100.00%) intact tokens decoded.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -158,20 +158,15 @@
    {
     "who": "kvant",
     "role": "new cipher with solution",
-    "note": "archival discovery in Riksarkivet E 1329 (R7000017), transcription, +37/+28 key verification (confirming 9/9 predicted matrix codes), readings, English translations, and 1,000-permutation de17 Monte Carlo validation (with AI agents; Zenodo 10.5281/zenodo.25377845)",
+    "note": "archival discovery in Riksarkivet E 1329 (R7000017), transcription, sibling +37/+28 key verification (confirming 9/9 predicted matrix codes and 2 cell diffs vs. kock1655), word ledger, readings, English translations, and in-repo de-1640s validation (with AI agents; Zenodo 10.5281/zenodo.25377845)",
     "date": "2026-12-18"
    }
   ],
   "gaps": [
    {
-    "item": "5 partially truncated cipher words along the torn right margin of R7000017_00294",
+    "item": "8 partially truncated cipher words along the torn right margin of R7000017_00294",
     "blocker": "illegible",
-    "detail": "physical paper loss on the outer edge of image 00294; all intact ink tokens are decoded 100%"
-   },
-   {
-    "item": "12 unattested matrix_rule entries in key.tsv (15, 38, 48, 75, 76, 78, 85, 87, 93, 103, 104, 105)",
-    "blocker": "no-key-material",
-    "detail": "did not occur in these 1,114 German tokens; 7 of the 12 occur in Swedish sister volume E 1330"
+    "detail": "physical paper loss on the outer edge of image 00294 (listed in word_ledger.tsv); all 327 intact ink tokens on 00293–00294 are decoded 100%"
    }
   ],
   "texts": [
@@ -185,7 +180,7 @@
     "language": "de",
     "state": "read",
     "read_share": 1.0,
-    "cipher_words": 97,
+    "cipher_words": 101,
     "holes": 0,
     "summary": "Reports Imperial General Raimondo Montecuccoli lifting the blockade of Thorn due to hunger and epidemic disease killing 20–30 soldiers daily, warns of a Habsburg-Polish junction with Stefan Czarniecki to aid Denmark, notes King John II Casimir's departure from the Bromberg conference to Posen, tracks Czarniecki's raid across the Oder at Göritz into Pomerania and King Karl X Gustav's counter-march with 3,000 cavalry from Holstein, and dismisses rumors of a Livonian reverse against Muscovy."
    },
@@ -198,9 +193,9 @@
     "translation": "translation_marienburg_1658.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.894,
-    "cipher_words": 47,
-    "holes": 5,
+    "read_share": 0.814,
+    "cipher_words": 43,
+    "holes": 8,
     "summary": "Warns immediately after Roskilde that Habsburg Austria rejects French mediation (sub Galliae mediatione), that Muscovy's envoy urges Poland not to negotiate with Sweden before a Polish-Russian peace, and that Imperial diplomat Baron Franz Paul von Lisola (Isola) is working to derail secret Swedish-Polish talks while Karl X Gustav holds the army in Jutland under Reichsadmiral Wrangel."
    }
   ],

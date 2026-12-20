@@ -3,7 +3,7 @@
 # Date: Elbing, 6/16 November 1657 (received Reval 3 February 1658).
 # Conventions: decryption_elbing_1657.txt gives the exact span-by-span mechanical decode separating bare cipher spans from manuscript clear prose.
 # This reading joins the decoded bare cipher spans and surrounding clear German chancery prose into continuous sentences.
-# Measured over cipher words: 97 of 97 (100.0%), 0 holes (787/787 tokens decoded).
+# Measured over cipher words (see word_ledger.tsv): 101 of 101 (100.0%), 0 holes (787/787 tokens decoded).
 
 Und weil der feind daß Orths so starke Gegenverfassung gefunden wäre uermutet, daß er so wohl in consideration dessen und auß mangel der lebensmittel als wegen der eingerissenen kranckheit, wodurch des tages zu 20 bis 30 knechte von den regimentern weg gefallen und er bey den übrigen verspürten schwirigkeit halben sich nicht getrauet, ein angefangene expedition außzufuhren, sondern gezwungen worden, die blocquade der Statt Thorn auffzuheben.
 
