@@ -9,11 +9,10 @@ This early 1900s Tyrolean picture postcard (*Gruss aus Kematen i. Tirol*, publis
 - `1.. 1. 1. 6..` (L04 signature, `crops/cipher_lines.jpg`) - read: `Baar`; checked: image, decode; two clear `1.` signs confirm `baar` mechanically.
 
 ## Escalation
-
-- **siblings**: Directly shares the 1..8 ternary digit-and-dot alphabet with *Gruss aus Oberperfuss* (catalogue 7260, `targets/haeupl1900oberperfuss`).
-- **clear-pages**: Not needed; all 11 words (48 tokens) read cleanly.
-- **known-keys**: All 17 distinct signs on this card are verified by the shared alphabetical matrix.
-- **print**: Facsimile published online by Stadtarchiv/Stadtmuseum Innsbruck (`innsbruck-erinnert.at`).
-- **key-rebuild**: Complete.
-- **retry**: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
-- **physical**: Inspecting the reverse address face of the card in the Kurt Klieber collection would establish the exact postmark date and confirm the sender's identity (`Baar`).
+- [x] siblings: Directly shares the 1..8 ternary digit-and-dot alphabet with *Gruss aus Oberperfuss* (catalogue 7260, `targets/haeupl1900oberperfuss`).
+- [n/a] clear-pages: Not needed; all 11 words (48 tokens) read cleanly.
+- [x] known-keys: All 17 distinct signs on this card are verified by the shared alphabetical matrix.
+- [x] print: Facsimile published online by Stadtarchiv/Stadtmuseum Innsbruck (`innsbruck-erinnert.at`).
+- [x] key-rebuild: Complete.
+- [n/a] retry: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
+- [ ] physical: Inspecting the reverse address face of the card in the Kurt Klieber collection would establish the exact postmark date and confirm the sender's identity (`Baar`).
