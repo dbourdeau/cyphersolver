@@ -38,3 +38,12 @@ Goal: about 100 more open, vetted ciphers of historical weight, from the archive
 
 Stop a volume after it has been paged in full, or when 300 images have passed with no cipher. Record the stopping
 point in the sweep's `log.md`.
+
+## Lessons so far (20 Dec)
+
+- **Riksarkivet:** the volumes where the 6 Nov sample found cipher (Wulff, Camerarius, Bonde, Lilienthal, Ebers) all
+  have `targets/` folders already, so their rows were duplicates or read, and the deep pass gave nothing new. Before
+  paging a volume, check it against `ls targets` and the targets' NOTES.
+- **PARES:** curl gets 403 (a geo block) and Chrome got 429 on its first request (IP-wide). Parked; try again in a few hours.
+- **CEHM:** the 13 Dec sweeps took items from the catalogue descriptions only. The Limantour and Reyes letter-books
+  were never paged (wave 2, running).
