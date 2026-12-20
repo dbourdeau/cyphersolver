@@ -1412,11 +1412,16 @@ FEATURED = ['perf844', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army19
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
-    """Show published coverage from press.json, newest first."""
+    """Show published coverage from press.json, newest first. Pieces from one outlet (same label or outlet name) share
+    one slot: its name links to the newest piece, and a line of dates under it links each piece."""
     items = [x for x in json.loads((HERE.parent / 'press.json').read_text(encoding='utf-8'))['items'] if x.get('url')]
     if not items:
         return '<!-- press:start -->\n<!-- press:end -->'
-    def link(x):
+    MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+    def when(x):
+        d = x.get('date') or ''
+        return f'{MON[int(d[5:7]) - 1]} {d[:4]}' if re.match(r'\d{4}-\d\d', d) else 'undated'
+    def link(x, posts=()):
         tip = ' title="' + html.escape(x['title'], quote=True) + '"' if x.get('title') else ''
         lang = f' hreflang="{x["lang"]}"' if x.get('lang') else ''
         name = html.escape(x.get('label') or x['outlet'])
@@ -1425,12 +1430,23 @@ def press_html():
         logo = x.get('logo')
         if logo and (HERE / logo).exists():
             cls = 'lg' if x.get('logo_colours') else 'lg press-ink'
-            return (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
-                    f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
-        return f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
+            a = (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
+                 f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
+        else:
+            a = f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
+        if len(posts) < 2:
+            return a
+        dates = ' · '.join(
+            f'<a href="{html.escape(p["url"], quote=True)}" rel="noopener"'
+            + (' title="' + html.escape(p['title'], quote=True) + '"' if p.get('title') else '') + f'>{when(p)}</a>'
+            for p in posts)
+        return f'<span class="press-group">{a}<span class="press-posts">{dates}</span></span>'
+    groups = {}                                       # outlet -> its pieces, newest first; a slot sits at its newest piece
+    for x in reversed(items):
+        groups.setdefault(x.get('label') or x['outlet'], []).append(x)
     return ('<!-- press:start -->\n<section class="coverage" aria-labelledby="press-title">\n'
             '  <h2 id="press-title">As seen in</h2>\n  <div class="press-links">\n    '
-            + '\n    '.join(link(x) for x in reversed(items)) + '\n  </div>\n</section>\n<!-- press:end -->')
+            + '\n    '.join(link(g[0], g) for g in groups.values()) + '\n  </div>\n</section>\n<!-- press:end -->')
 
 
 def browse_html():

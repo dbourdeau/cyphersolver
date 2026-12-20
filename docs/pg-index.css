@@ -608,6 +608,10 @@ main .duo .listhead {margin:1.9rem 0 0}
 .press-links .lg {height:2.4rem;width:auto;max-width:12rem;object-fit:contain}
 .press-links .lg:not(.press-ink) {height:2.85rem}
 :root:not([data-theme="light"]) .press-links .press-ink {filter:brightness(0) invert(.94) sepia(.15)}
+.press-group {display:flex;flex-direction:column;align-items:center}
+.press-group > a {min-height:0}
+.press-links .press-posts {font:500 .8rem/1.2 var(--ui);color:var(--ink);opacity:.8;margin-top:.25rem}
+.press-links .press-posts a {display:inline;min-height:0;font:inherit;letter-spacing:0;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
 .spband {
   display:block;padding:0;border:1px solid #82653f;border-radius:9px;
   background:radial-gradient(ellipse 50% 160% at 0 50%,#25343d,transparent),linear-gradient(110deg,#142435,#101c2b 70%,#182738);
