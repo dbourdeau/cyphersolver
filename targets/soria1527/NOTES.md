@@ -1,6 +1,8 @@
 # Lope de Soria (Mirandola) to Charles V, 13 Dec 1527 (not 1517) — RAH Salazar 9/17 ff. 31–34, DECODE R9487
 
-Status: in progress. Read in part (14 Nov 2026): 260 of 291 words of the reading (0.893); A and the closing paragraph from the Claro, B and C from the Claro's half-lines and the cipher decoded with key B; code groups open, signs not rechecked on the image.
+Status: read in part, open avenues (20 Dec 2026): 250 of 285 cipher words (0.877), strict count; B and C deciphered with Soria's key B (soria1523) and twelve code groups valued from the torn court decipherment (Claro, f. 34r), A and the closing paragraph from the Claro; signs checked on the DECODE images. Open: ten code groups, the torn start of C, three words of the Claro's hand.
+
+Earlier status (14 Nov 2026): in progress. Read in part (14 Nov 2026): 260 of 291 words of the reading (0.893); A and the closing paragraph from the Claro, B and C from the Claro's half-lines and the cipher decoded with key B; code groups open, signs not rechecked on the image.
 
 **22 Oct 2026, reading audit** (George Lasry's test: can sentences be built and translated?): claro.md builds sentences for section A and the closing paragraph only; B and the start of C are half-lines on a torn leaf. R9487 is *decoded, not read* in profile.json; class already solved is kept (read at the time); fraction_read estimated 0.5. The f. 31v cipher block is intact and could fill the tear with key B.
 
@@ -61,7 +63,7 @@ So f. 34r is the decipherment of this letter's cipher.
   is not done. Blocker: not-attempted.
 - The last cipher lines on f. 31r and f. 33r are torn and faded.
 
-## Why no write-up
+## Why no write-up (until 14 Nov 2026; superseded 20 Dec 2026)
 
 The letter was read at the time, and its decipherment is bound with it. The new results are identifying f. 34r as
 that decipherment and correcting the date to 1527. Per CLAUDE.md this is `Status: no write-up`. The DECODE date and
@@ -85,18 +87,51 @@ Done from the files in the folder (no image: DECODE R9487 is behind a login, non
   court read the letter at the time, but its decipherment is torn, and what is in hand reads in part.
 - Open: the groups *soc*, *zu*, *pib*, *yod*, *ync*, *tal*, *+ud*, one *pur*; the [?word]s; the image check.
 
-## Remaining gaps
+## 20 Dec 2026: third pass with the images; read in part, open avenues
 
-- code groups of B and C with no value (soc, zu, pib, yod, ync, tal, +ud, pur at B line 7) - blocker: no-key-material; key B lacks them or gives a value that does not fit (soc = rey), and the Claro is torn there
-- words read by sense or with a sign other than the one transcribed ([?exercito] for yal, [?gran]de, a[?ya], [?puede], [?provea], [?de Orange], [?servidores], [?podria], [?pero]) - blocker: no-key-material for the groups; for the signs the DECODE R9487 images (login) are needed and were not available on 14 Nov 2026
-- the Claro's *obrado otros hazer mil* and *de los y de las joyas* in A, and *ronuezino e sprann* in the closing paragraph - blocker: illegible; doubtful readings of the Claro's hand on the DECODE image (login needed to look again)
-- last cipher lines of f. 31r and f. 33r (the cipher of A and of the closing paragraph) - blocker: illegible; torn and faded, read from the Claro only
+The shared DECODE cookie still opened the four images (`decode/img/`, git-ignored); log in `R9487_reread_log.md`,
+section "20 Dec 2026". The Claro writes *el exer[ci]to*, which values *yal* = exercito; *provea*, *d'Orange* and *podria*
+are spelled in full by the signs; *ync* = ello comes from the sibling R9491; two cipher lines at the foot of f. 31v (the
+torn start of C) had been left out of the reading and are now a hole of about 16 words; the clear words of the letter
+are left out of the count. Strict count 250 of 285 cipher words (0.877); before, 260 of 291 (0.893) by a count that took
+in 28 clear words and missed the fragment. Code values of this letter: `keyB_R9487.md`. The target meets the "read in
+part, open avenues" tier (README Conventions, 9 Dec 2026) and is written up as `docs/soria1527.html`.
+
+## Remaining gaps
+- the start of C, two cipher lines at the foot of f. 31v torn away at the left and faded at the right, with the Claro torn at the same place (about 16 words, estimated) - blocker: illegible; the lost halves are gone from the leaf
+- visible but unread signs of the C-start line 1 (m+ y 3 7 h ƀ r ∞ r c h ∞ 9 ∞ tic tef n+ ꝗ 9) - blocker: workable; reread at higher contrast, and look for tic in the 1523 letters
+- code groups with no value: soc, zu, xad, pib, pur (twice), yod, tal, sab, +ud, tic (10 of 47 groups, 11 of 101 group tokens) - blocker: workable; the Claro is torn at each; other Soria letters of 1524-1528 in key B (RAH Salazar A-34 to A-43, research/sweep_2026-12-06_rah_soria) could value them
+- the +o sign under an ink blot before *no es de maravillar* ([?y]) - blocker: illegible; the blot covers the join
+- the Claro's numeral in A (*obra de otros hezem(?) mil*) and *ronuezino(?) e sprann(?)* in the closing paragraph - blocker: illegible; the Claro's hand, and their cipher is torn and faded
+- *[?servidos es]* in C line 1: signs read, sense not reached - blocker: illegible; depends on the lost words before it
 
 ## Escalation
+- [x] siblings: soria1523 (key B, R9844, R9491-R9498) used throughout; its readings searched for every open group on 20 Dec 2026 (ync = ello from R9491; sab, zu, soc, pur seen there but not valued for this letter); DECODE neighbours R9476-R9486 and R9499-R9503 are other volumes and dates
+- [x] clear-pages: the Claro, f. 34r, transcribed in claro.md and re-read on the image on 20 Dec 2026
+- [x] known-keys: Soria's key B fits (soria1523/keyB.md); key A of 1523 does not (different groups); the BRAH 9/15 key book is Ferdinand-era (lannoy1527 NOTES)
+- [x] print: CSP Spain III.2, December 1527 sections: not calendared (20 Dec 2026); not in the 1527 Cartas (23 Oct 2026); Kolosova's master's thesis (2016) has no Soria code table; her doctoral thesis (teseo 34168) not reached (connection timed out)
+- [ ] key-rebuild: the open groups could be bracketed by key B's code order against more Soria letters in key B; not done
+- [x] retry: 23 Oct, 14 Nov and 20 Dec 2026; every unread group and doubtful reading regraded against the images on 20 Dec
 
-- [x] siblings: soria1523 (key B) used to check the Claro against the cipher
-- [x] clear-pages: the Claro, f. 34r, transcribed in claro.md
-- [x] known-keys: Soria's 1523 key B fits (spot checks on A and C)
-- [x] print: nothing found for this letter (23 Oct 2026)
-- [n/a] key-rebuild: key B exists
-- [x] retry: 23 Oct 2026 (b35), f. 31v and f. 33r cipher transcribed and decoded with key B; 14 Nov 2026, the Claro's last sentence aligned with the cipher (six groups valued), read in part
+## Transcription doubts
+- n+ with interlinear c (B line 5, *provea*) - read: p-r; checked: image, decode; the c sits above between n+ and r; the 23 Oct transcription had missed it
+- 9 r c ∞ y / ϵ 7 (B lines 6-7, *d'Orange*) - read: d-o-r-a-n / g-e; checked: image, decode; 23 Oct had g r ∞ y / c 7; ϵ = E = g in key B
+- n+ (C line 1, *podria*, *pero*) - read: p; checked: image, decode; 23 Oct had m+ (= a)
+- ∞ with a stroke through it (C line 1, *pe-r-?-o*) - read: unexplained, the word taken from the Claro's *pero*; checked: image, decode, Claro
+- +o under an ink blot (B line 3, before *no es de maravillar*) - read: y, kept as a hole [?y]; checked: image, decode; cross and ring visible, the join hidden
+- Ꝺ (B line 3 *maravillar*, B line 7 *-lli*) - read: ll; checked: image, decode
+- the C-start line 1 at the foot of f. 31v (3, ƀ after h, tic) - read: signs as transcribed, no sense; checked: image (faded), decode
+- the Claro's *exer* with superscript *to* (C) - read: exercito; checked: image, decode; the cipher at that place is `yoc yal`, and exercito fits yal at its other two places (was "Emper(?)")
+- the Claro's *hezem(?)* (A) and *ronuezino(?)*, *sprann(?)* (closing) - read: unresolved, kept as holes; checked: image, decode; the cipher of both places is torn and faded, so the decode cannot settle them
+
+## Maintainer decisions, 20 Dec 2026
+- The count is by cipher words only: *Ayer recebi una letra* and *Todos los enemigos ... por do quiere*, written in clear in the letter, are marked ⟨ ⟩ and left out (they were counted as read on 14 Nov).
+- The two cipher lines at the foot of f. 31v are counted as 16 holes, an estimate from the space lost and the signs visible; the exact number cannot be had, so the estimate was taken on the high side of the evidence (the conservative choice).
+- *yal* = exercito is counted as read: the Claro, the decipherment of the time, writes *exercito* at one of its three places, and code values taken from the Claro (par, saf, zio, ꝑi, pef, pil, zed) were already counted this way.
+- *ync* = ello is counted as read: it is valued in the sibling R9491 of the same key against that letter's clear postscript.
+- *pur* = ya, *sab* = puede, *xad* = gran-, *tal* = mostra-, *yod* = entre, *soc* = poder and *+ud* = ni fit the sense and the code order but have no outside evidence: kept as holes.
+- *d'Orange*, *provea* and *podria* are counted as read: every letter is given by key B for the signs as seen on the image.
+- The +o under the ink blot is kept as a hole, although cross and ring show: the blot hides part of the sign.
+- *pero* in C line 1 is counted as read from the Claro (*pero no dexan de*), the extra sign unexplained.
+- Outcome method changed from "read from existing decipherment" to "read after matching with key from external sources": B and most of C were deciphered with key B, which was rebuilt from other letters in soria1523; the Claro gives A and the closing paragraph and checks the rest.
+- Class stays "read in part"; at 0.877 with workable gaps (codes, the faded line) the target meets the open-avenues tier (80% or more, key evidence from a sibling, siblings/clear-pages/known-keys/print done) and is written up; it stays open.
