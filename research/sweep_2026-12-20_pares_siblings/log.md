@@ -18,3 +18,11 @@
   CDMH 660690.. (rows 10873-10885), Consejos 12204 = 12925819, FC Primo de Rivera 3378890, Exteriores 12628647.
 - Resume point: start of unit list (AGS Alemania leg. 641 bis, PARES 3898743), once a Spanish exit (VPN or Chrome on a
   Spanish connection) is available. Test with `curl -s -o /dev/null -w "%{http_code}" https://pares.cultura.gob.es/`.
+
+## Chrome attempt (20 Dec 2026, after the corrected brief): HTTP 429, stopped
+
+- Opened one own tab and loaded `catalogo/show/3898743` once. PARES answered "429 Too Many Requests"
+  ("The user has sent too many requests in a given amount of time"). One request only from this session, so it is the
+  IP-wide limit seen on 28-29 Oct (the Spanish VPN exit is probably shared, or other sweeps are running), not this run's pace.
+- Stopped at once per the brief. Tab closed. Units 0, images 0, rows 0; no candidates.json.
+- Resume point unchanged: AGS Alemania leg. 641 bis (PARES 3898743). Wait (hours), then test the root page first.
