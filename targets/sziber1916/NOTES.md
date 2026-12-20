@@ -11,11 +11,10 @@ All 30 cipher tokens decode verbatim under the `sziber1915` key table, identifyi
 - `1,` in `Margitkám` (L01, `crops/greeting_line.jpg`) - read: `i`; checked: image, decode; the comma under `1,` sits close to the following `8,`, matching `1, = i` in `sziber1915`.
 
 ## Escalation
-
-- **siblings**: Exact sibling of `targets/sziber1915` (HCPortal 1172, catalogue 7187, 2 November 1915) and the broader Szomolya–Mezőkövesd series (HCPortal 1174).
-- **clear-pages**: The body of this very card is in clear Hungarian and confirms the `Számtalanszor csókollak ... mindnyájatokat` closing formula enciphered on `sziber1915`.
-- **known-keys**: Exact reuse of `targets/sziber1915/key.tsv` (14 of its 25 entries appear here).
-- **print**: Master scans published via Tobias Schrödel's collection on HCPortal (1173).
-- **key-rebuild**: Complete for all 14 distinct symbols on this card.
-- **retry**: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
-- **physical**: Not needed for the cipher passages.
+- [x] siblings: Exact sibling of `targets/sziber1915` (HCPortal 1172, catalogue 7187, 2 November 1915) and the broader Szomolya–Mezőkövesd series (HCPortal 1174).
+- [x] clear-pages: The body of this very card is in clear Hungarian and confirms the `Számtalanszor csókollak ... mindnyájatokat` closing formula enciphered on `sziber1915`.
+- [x] known-keys: Exact reuse of `targets/sziber1915/key.tsv` (14 of its 25 entries appear here).
+- [x] print: Master scans published via Tobias Schrödel's collection on HCPortal (1173).
+- [x] key-rebuild: Complete for all 14 distinct symbols on this card.
+- [n/a] retry: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
+- [n/a] physical: Not needed for the cipher passages.
