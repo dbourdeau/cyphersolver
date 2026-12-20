@@ -85,3 +85,13 @@ folder or PR for the item on 9 Dec 2026.
 - 94·98 in line 5 (*hulle*) - read: 94 98 (his); checked: image, decode (94 and 98 are both l); the second group looks like 94 on the image; both are l,
   no change to the text.
 - 70 in line 4 (*in einer*) - read: 70 (i); checked: image, decode; the 7 is open at the top; i by the sense and the key.
+
+
+## Second document: Philipp Sadler to Axel Oxenstierna, Wormditt, 2 October 1628 (added 20 Dec 2026, Viktor Kvant / Precatio, with AI agents)
+
+Stockholm, Riksarkivet, *Riksregistraturet*, `SE/RA/1112.1/B/161` (1628), `A0038656_00159`, fol. 269 (Public Domain Mark 1.0; Zenodo `10.5281/zenodo.25375526`). Completely bare German field dispatch (zero contemporary glosses) relaying King Gustav II Adolf's operational orders during the autumn 1628 Prussian campaign.
+
+- **Exact key match, 0 conflicts:** All 64 existing entries of `key.tsv` match cleanly, and the bare dispatch adds five newly attested values: `52 = g` (*uberzug*), `57 = g` (*coniungiren*), `107 = z` (*uberzug*), `105 = null`, and nomenclator code `203 = Ihro Maj:t` (confirmed verbatim by the parallel clear-text clause six words later: *mit den meisten trouppen sich mit Ihro Maj:t zu conjungiren*).
+- **Replay & ledger (`verify_sadler_1628.py --perm`):** `38/38` letter/null tokens (`37` active, `1` null) + `{203}` decoded; `word_ledger_sadler_1628.tsv`: `8/8` bare cipher words (`100.0%`). Seeded in-repo `de-1640s` (order 4 nospace, `n = 500`, `seed = 1628`): `real = -1.956`, `null = -6.922 +/- 0.920`, **`z = +5.40` (`500/500` beaten)**.
+- **Combined target count:** Wrangel 20 Aug 1628 (`23/25 = 92.0%`) + Sadler 2 Oct 1628 (`8/8 = 100.0%`) = **`31/33` (`93.9%`, stays `read in part`)**.
+- **Transcription doubts (Sadler 1628):** AI reader only (Gemini agents directed by Viktor Kvant; no human eye check yet); all 39 tokens clear on `A0038656_00159`.

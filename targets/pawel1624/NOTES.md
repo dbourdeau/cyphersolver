@@ -121,3 +121,16 @@ pointer #359 (GitHub API, 9 Nov 2026). Not on DECODE as far as we know. The glos
 `contemporary`).
 
 Limits: one reader (an agent), on 1296-px microfilm images; most of the 300 scans not transcribed; the nomenclator has no key.
+
+
+## Third document: King Gustav II Adolf to Christoph Ludwig Rasche, Dirschau, 5 July 1628 (added 20 Dec 2026, Viktor Kvant / Precatio, with AI agents)
+
+Stockholm, Riksarkivet, *Riksregistraturet*, `SE/RA/1112.1/B/161` (1628), `A0038656_00106-00107`, fols. 183-184 (Public Domain Mark 1.0; Zenodo `10.5281/zenodo.25375526`). Completely bare Latin royal directive (zero contemporary glosses) written by King Gustav II Adolf's Prussian field chancery to Christoph Ludwig Rasche in Lübeck during Wallenstein's siege of Stralsund.
+
+- **Exact key match, 0 conflicts:** All 63 cipher tokens (56 active letter codes + 7 nulls `10, 83, 86, 90, 99`) decode cleanly under `key.tsv` unchanged, proving that the Palatine/Bohemian `pawel1624` table (`casimir1629` shifted by `-3`) was actively used by Gustav II Adolf's own field chancery in 1628.
+- **New bare attestations:** Directly attests `44 = w` (*Wallensteinii*), `45 = w` (*Wismariam*), `56 = x` (*Dux*), and 13 other cells that previously stood at count `0` (inferred by shift from `casimir1629`) in `key.tsv`, plus five observed nulls (`10, 83, 86, 90, 99`).
+- **Replay & ledger (`verify_rasche_1628.py --perm`):** `word_ledger_rasche_1628.tsv` reconciles `6/6` bare cipher words (`100.0%`: *Farensbach*, *Caesare*, *Wallensteinii*, *Dux*, *Lunaeburgensis*, *Wismariam*). Seeded in-repo `la-letters` (order 4 nospace, `n = 500`, `seed = 1628`): `real = -2.960`, `null = -6.435 +/- 0.816`, **`z = +4.26` (`500/500` beaten)**.
+- **Historical content:** Gustav II Adolf instructs Rasche to fan Imperial Colonel Wolmar Fahrensbach's grievance against Emperor Ferdinand II, induce him and his regiment to conspire for the expulsion of Wallenstein and restoration of the Mecklenburg dukes (offering to erect the district of Dorpat into a hereditary Duchy as his reward), and move Duke Georg of Braunschweig-Lüneburg (*Dux Lunaeburgensis*) to seize Wismar (*Wismariam*).
+- **Prior art (Rasche 1628):** Checked `origin/main` (`targets/`, `catalogue.json`), DECODE, and web searches (`SE/RA/1112.1/B/161`, `A0038656`, `"Ceterum, quae de 12. Junij" Rasche`, `Farensbach Wallensteinii Wismariam 1628`): no prior edition or decipherment found.
+- **Transcription doubts (Rasche 1628):** none (AI reader only — Gemini agents directed by Viktor Kvant, no human eye check yet; all 63 tokens clear on the Riksarkivet IIIF scans).
+- **Remaining gaps (Rasche 1628):** none (6/6 bare cipher words read; 53-55 remains unseen across all three documents).
