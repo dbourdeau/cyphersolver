@@ -1,7 +1,9 @@
 # Windischgrätz brothers, Brussels 18 Nov 1721 (DECODE R5029)
 
-Status: read in part (strict recount 20 Dec 2026: 51 of 80 cipher words, 63.7%; every open gap blocked from outside:
-19 codes with no key material, one doubtful group; writer corrected back to Leopold Viktorin; page updated 20 Dec 2026)
+Status: read in part (strict recount 20 Dec 2026: 51 of 80 cipher words, 63.7%; open gaps: 19 codes with no key
+material (blocked from outside), *zusehe* illegible on the DECODE scan (needs a better image), and two reading-choice
+holes not blocked from outside (85 read *die*, [dem] supplied); writer corrected back to Leopold Viktorin; page updated
+20 Dec 2026)
 
 20 Dec 2026, strict recount and escalation (Claude Opus 5.5, swarm): **51 of 80 cipher words read (63.7%)**, down from
 the 85.6% (groups) and 94.7% (clear and cipher words together) figures, which were not counts by today's rules. The
@@ -148,7 +150,7 @@ the figures give it as written and the reading does not correct it.
 | 85 read *die* | 1 | the key's value is der/dem; *wollen* needs a plural | hole (a value the key does not give) |
 | [dem] | 1 | supplied for grammar before Prinz | hole |
 | known keys | | R7928 (Windischgrätz & Starhemberg fragment, `targets/palm1727`): 40 = r, 23 = u, against 40 = S, 23 = C here; R5017/R5018 are the Emperor's (windischgraetz1720/1720b) | not this key |
-| print | | web search for an edition of the brothers' letters; ADB articles on both brothers; Mírka 2012 (cipher correspondence in the Plzeň family archives) known only through Cryptiana's summary, which treats Charles VI's letters | none found |
+| print | | web search for an edition of the brothers' letters; ADB articles on both brothers; Mírka 2012 (*Západočeské archivy* 2012, pp. 44–72), as cited in `targets/windischgraetz1720/NOTES.md`: it treats Charles VI's letter of 3 Feb 1720 and the two keys (n. 40–41, figs. 12–13) and prints no decryption; not re-read here for the brothers' letters | none found |
 
 **Writer corrected.** The 23 Oct 2026 re-read made Ernst Friedrich the writer because the writer must open the
 Congress and is the "Graf von Windischgräz" who made the Spanish accession with Beretti Landi at The Hague. That man is
@@ -159,16 +161,16 @@ November. DECODE's direction (L. V. to E. F.) is right. "Von dort aus" and "an a
 brother in Vienna.
 
 ## Remaining gaps
-- 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028, which are the only letters of the brothers on DECODE (neighbours R5019-R5035 checked 20 Dec 2026); alphabetical bracketing gives sense-only values for 16 of them (205 [?Rialp] also from the reply R5028) but not proofs. A further letter with these codes glossed (the brothers' other 1721-23 letters in SOA Plzeň karton 202, not on DECODE) would settle them.
-- one cipher word doubtful on the image: p3R "1.39.4" (zusehe; a 2-like stroke on the 4) - blocker: illegible
-- two words the key does not give as read: 85 read *die* before Engländer, [dem] supplied before Prinz - blocker: open-codes (reading choices on the writer's code use; nothing to look up)
+- 19 nomenclator codes (26 groups): 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205, 206, 209, 225 - blocker: no-key-material; no gloss in the four sibling letters R5025-R5028, which are the only letters of the brothers on DECODE (neighbours R5019-R5035 checked 20 Dec 2026); alphabetical bracketing gives sense-only values for 13 of them in the reading ([?word]: 101, 111, 130, 131, 139, 146, 149, 164, 172, 182, 205, 209, 225; 15 proposed in all, `dec.py` adding 151 and 168; 205 [?Rialp] also from the reply R5028) but not proofs. A further letter with these codes glossed (the brothers' other 1721-23 letters in SOA Plzeň karton 202, not on DECODE) would settle them.
+- one cipher word doubtful on the image: p3R "1.39.4" (zusehe; a 2-like stroke on the 4) - blocker: illegible on the DECODE scan; needs a better image of the original
+- two words the key does not give as read: 85 read *die* before Engländer, [dem] supplied before Prinz - blocker: open-codes; these are reading choices, not blocked from outside (nothing to look up), kept as holes by the conservative rule
 - five clear words read with doubt (hisp.(?) twice, Breunsche(?), abfertige(?), ausstrechen(?)) - blocker: illegible; outside the count (clear words)
 
 ## Escalation
 - [x] siblings: R5025-R5028 fetched and scanned 5 Oct 2026; 78, 99, 103, 167 confirmed by glosses; 20 Dec 2026: DECODE R5019-R5024 and R5030-R5035 checked (not the brothers' letters), sibling xlsx files are the same key, R5028 P1 re-read (205 = Rialp from its clear text, context only); other brothers' letters in karton 202 are not on DECODE (needs archive access)
 - [x] clear-pages: all five DECODE images viewed; no decipherment on them
 - [x] known-keys: Mirka's key applied; R5017/R5018 (windischgraetz1720) are the Emperor's keys, a different system (1-977 syllabary), not this nomenclator; 20 Dec 2026: R7928 (palm1727) is a different letter table
-- [x] print: no edition of the brothers' letters found (23 Oct and 20 Dec 2026: web search, ADB; Mírka 2012 not seen in full, known to treat Charles VI's letters)
+- [x] print: no edition of the brothers' letters found (23 Oct and 20 Dec 2026: web search, ADB; Mírka 2012 as cited in the windischgraetz1720 notes treats Charles VI's letters and prints no decryption; not re-read here for the brothers' letters)
 - [x] key-rebuild: alphabetical bracketing done 5 Oct 2026; proposals listed, not counted; 20 Dec 2026 205 [?Rialp] from R5028
 - [x] retry: dec.py/measure.py rerun with the extended key and corrected transcription
 - [x] retry: 23 Oct 2026 (b37) every DECODE image opened at full resolution, clear text transcribed in full, running reading written
@@ -192,3 +194,18 @@ brother in Vienna.
   page, in the reading, the translation and the profile.
 - Class stays read in part; the target is under 80%, so not the open-avenues tier, but every gap has an outside
   blocker, so it is written up as read in part and the Status line no longer says in progress.
+- Claims review of the page (20 Dec 2026, second round): the status stays **read in part** (conservative). The Status
+  line no longer says every gap is blocked from outside: the two reading-choice holes (85 read *die*, [dem] supplied)
+  are listed apart, and *zusehe* is illegible on the DECODE scan and needs a better image.
+- Sense-only values: 13 codes carry [?word] in the reading (101, 111, 130, 131, 139, 146, 149, 164, 172, 182, 205,
+  209, 225); `dec.py` proposes 15 (adds 151 Kaiserin, 168 mir). The earlier "16" is corrected on the page, here and in
+  the profile.
+- Claims on context codes are hedged on the page: "Prince Eugene is not well disposed" rests on 130 [?gut] 209 [?seyn],
+  and "left the plan unopened" on 182 [?nicht] 101 [?eröffnen]; both are now "apparently", with the codes named.
+- The quotation of R5028 on the page is cut to the words these notes give ("der abschrift dess von dem Marquis de
+  Rialp an E. L. erlassenen ... schreibens"); the page's *sambt* had no source.
+- Map: the profile route named The Hague in its explanatory text and the atlas drew Brussels -> The Hague; the route is
+  shortened to "Leopold Viktorin, Brussels -> Ernst Friedrich (Vienna)" with `places` Brussels -> Vienna.
+- The "watch it decipher" file showed 103 and 78 as unknown; the sibling glosses give 103 Eugen and 78 Compagnie
+  (5 Oct 2026), so both are shown as codes there now.
+- Profile step of 23 Oct 2026 that made Ernst Friedrich the writer is kept as history with a withdrawal note.
