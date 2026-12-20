@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "target": "braun1902may",
+  "title": "Fritz Salmen cipher postcard to Fräulein Franziska ('Fränz') Braun, Dortmund–Ems Canal harbor, 2 May 1902 (HCPortal 1088, catalogue 7180): complete reading",
+  "documents": [
+    {
+      "id": "hcportal1088",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 1088, cpc_1902-05-02_DE_Dortmund_DE_Hier_fritzsalmen-27",
+      "date": "1902-05-02",
+      "year": 1902,
+      "country": "Germany",
+      "route": "Fritz Salmen (Dortmund) -> Fräulein Franziska Braun (Wolff's Schuhwaarenhaus, Westenhellweg 58, Dortmund)",
+      "places": {
+        "from": "Dortmund",
+        "to": "Dortmund"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "unrelated source"
+        ],
+        "source": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08, shared Salmen alphabet and short word notes).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 21,
+        "distinct": 18,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3324/cpc_1902-05-02_DE_Dortmund_DE_Hier_fritzsalmen-27_pic.jpg",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German numerical alphabet (A=1..Z=25 with I/J merged at 9 and umlaut marks written directly above 1, 14, 20); digits run together without intra-word separators and words end with a period.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": true,
+      "note": "Two umlaut strokes written above 1 (ä) and 20 (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol",
+    "sibling_key": "salmen1901"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "https://crackciphers.com/problem/134/solution/1 (offgramercy, 2026-09-08)",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Retrieved unresized 3468x2298 master scans of HCPortal 1088 (media 3324 and 3325).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Transcribed all 21 cipher word groups (103 letter codes) across L1-L7.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Decoded all 21 cipher words (100.0%) and linked the message ('War heute morgen nicht am Hafen, nur geschäftlich zur Stadt') to Fritz Salmen's harbor workplace.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Shared 25-letter Dortmund Salmen alphabet published by offgramercy (2026-09-08) and attested across sibling targets salmen1901 (#7176), salmen1902 (#7177), and braun1901 (#7179).",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count over all 21 cipher words (21 exact, 0 holes)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "offgramercy",
+        "role": "key or decipherment used",
+        "date": "2026-09-08",
+        "source": "https://crackciphers.com/problem/134/solution/1",
+        "note": "Published the shared 25-letter I/J=9 Salmen number alphabet on CrackCiphers problem 134."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Full 3468x2298 transcription and complete 21/21 reading of HCPortal 1088 ('War heute morgen nicht am Hafen, nur geschäftlich zur Stadt. Komme heute nicht, aber morgen...'), with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1088",
+        "label": "Harbor-side 7-line cipher message from Fritz Salmen to Franziska Braun, 2 May 1902",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 21,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Writing on a postcard depicting the Dortmund–Ems Canal harbor, Fritz Salmen tells Franziska Braun (at Wolff's shoe store on Westenhellweg 58) that he was not at the harbor that morning because he went into town on business, and that he will not come today but tomorrow.",
+        "note": "All 21 cipher words (103 numerical codes) decode verbatim with zero repairs or holes."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
