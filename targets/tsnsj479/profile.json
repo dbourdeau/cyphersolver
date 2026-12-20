@@ -79,7 +79,7 @@
   ],
   "sessions": "unknown",
   "first_date": "2026-11-20",
-  "last_date": "2026-11-20"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -297,6 +297,50 @@
    ],
    "what": "Re-vetted from a /goal request (CUDL MS-TS-NS-J-00479 = this target). Prior art unchanged: Elbaum's partial mapping is unpublished, no full reading exists. Open rows not retried: images.lib.cam.ac.uk and cudl.lib.cam.ac.uk were refused by the session proxy and the host request was declined.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Image re-check attempted: images.lib.cam.ac.uk, genizahfragments.lib.cam.ac.uk, cudl.lib.cam.ac.uk, geniza.princeton.edu refused by the session network allowlist (proxy refusal, not a bot check); no copy of img/ in any checkout. Holes and doubtful signs not re-examined.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "technique": [
+    "beam/DP decoding",
+    "language-model scoring",
+    "exhaustive search",
+    "statistical test"
+   ],
+   "what": "segment_open.py: new lang model ja-middle-arabic (Alf layla wa-layla x2, al-Tifashi, Mamluk verse; 41,007-word Hebrew-letter lexicon). Every variant combination of the open rows segmented by DP; null = 200 shuffles. Controls (7 rows that read) recovered word for word, null 0.00-0.01. Open rows: S2L10 0.01 (only with sign 13 = samekh, Elbaum's reading), S2L17 0.04, S1L08 0.06, S2U01 0.07-0.12, S1L13 tail 0.10, S2L13 0.15-0.36. No row gives a sentence.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Hebrew rather than Arabic: same segmenter with a Westminster Leningrad Codex lexicon (20 books, 33,949 types). Fails on 4 of 7 controls (null 0.55-0.69) and on S2L13 (0.58-0.62); no open row gives Hebrew.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "crib testing"
+   ],
+   "what": "Known texts: Burda verses 3-5 against S2L10 and S2L17 (no fit); corpus search for candidate phrases (ya layt common, ya layt ya rabb not found; surm 'anus' attested in al-Tifashi); atbash and albam pair drills against S1L08's lamed-kaf alternation (kaf-lamed is an atbash pair, the rest does not follow).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Candidate readings held for Elbaum, not counted: S2L10 ... Rahma kuss surmuh (needs sign 13 = samekh); S2L17 last word ya layt ya rabb (needs one cup read as yod); S1L06 sarrah. Recount from count_read.txt / count_open.txt: 310 of 412 signs read (75%), was 302 of 406 by hand.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -307,12 +351,12 @@
    "key recovered"
   ],
   "class": "read in part",
-  "fraction_read": 0.74,
+  "fraction_read": 0.75,
   "verification": [
    "key confirms",
    "independent clear copy"
   ],
-  "notes": "About 74% of the non-alphabet cipher signs (302 of 406) read as sense; S1L10 and S1L08 look like letter practice. Elbaum (Princeton Geniza Project) had an unpublished partial key and reading first.",
+  "notes": "310 of 412 non-alphabet cipher signs (75%) read as sense, measured 20 Dec 2026; S1L10 and S1L08 look like letter practice. Elbaum (Princeton Geniza Project) had an unpublished partial key and reading first. Candidate readings of 20 Dec 2026 (S2L10, S2L17, S1L06) are held for Elbaum and not counted.",
   "credits": [
    {
     "who": "elbaum",
@@ -323,19 +367,24 @@
   ],
   "gaps": [
    {
-    "item": "S1L07 except hadha, S1L08, S2L10 except Rahma, S2L13, S2U01 (about 75 signs)",
+    "item": "S1L07 except hadha, S1L08, S2L10 except Rahma, S2L13, S2U01 (56 signs)",
     "blocker": "open-codes",
-    "detail": "Clear signs, no Arabic after every slot variant and both orientations; S1L08 and S2U01 look like letter practice."
+    "detail": "Clear signs, no Arabic after every slot variant, both orientations and a lexicon segmentation with a shuffle null (20 Dec 2026); S1L08 and S2U01 at the edge of chance (letter practice likely); S2L13 neither Arabic nor Hebrew. S2L10 candidate turns on one sign: image check needed (Cambridge IIIF refused by the session network allowlist on 4 and 20 Dec)."
    },
    {
-    "item": "First words of S1L05 and S1L06, tail of S1L13, last word of S2L17",
+    "item": "First words of S1L05 and S1L06, tail of S1L13, last word of S2L17, visible signs of S2L19 group 3 (25 signs)",
     "blocker": "open-codes",
-    "detail": "Letters read, meaning not found."
+    "detail": "Letters read, meaning not found; candidates for S1L06 and S2L17 held for Elbaum."
+   },
+   {
+    "item": "Single isolated signs and pen trials (S1L12, S2L04, S2L11, S2L12, S2L14, S2L16, S2L18, stray heads of S1V01-02, strays in S2L02 and S2L15; 21 signs)",
+    "blocker": "too-short",
+    "detail": "No context to read a single sign as a word."
    },
    {
     "item": "Word after min al-hajr in S2L19; beginning of S1L07 (0-4 letters); a few letters in the middle of S1L08",
     "blocker": "illegible",
-    "detail": "Lost in holes in the paper."
+    "detail": "Lost in holes in the paper; not re-examined on 20 Dec 2026 (images not reachable from that session)."
    }
   ],
   "texts": [
@@ -382,6 +431,9 @@
    "passage": "CTTS sign table of T-S NS J479 (printed table, final version of 518 certain boxes in 34 rows): ticked 24 rows over two passes, circled 46 cut-outs (removed), asked for P to f, 7 and the dash, and three a boxes to be fixed; states he reviewed the key as a human",
    "result": "corrected",
    "note": "Reviewed on the table's cut-outs without AI, not on the page images; the uncertain boxes and the box geometry (project not opened in CTTS) are not covered."
-  }
+  },
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "count_read.txt (310 signs read) and count_open.txt (102 signs open), cipher signs outside the alphabet rows and the letter practice S1L10/S1L16, measured with _check_profile.py --measure --letters --drop-first; holes not counted"
  }
 }

@@ -73,5 +73,6 @@ ennoble them ..."), and a top line of letter trials (`tr_side1.md`).
 
 ## Measure
 
-About 302 of 406 cipher signs outside the alphabet rows read as sense (74%). Unread: S1L07 except הדה, S1L08, S2L10
+310 of 412 cipher signs outside the alphabet rows and the letter practice read as sense (75%; counted 20 Dec 2026 in
+`count_read.txt` and `count_open.txt`, with the date formula's סנת and אר and the single isolated signs). Unread: S1L07 except הדה, S1L08, S2L10
 except רחמה, S2L13, S2U01, a few single words, and the words lost in holes.
