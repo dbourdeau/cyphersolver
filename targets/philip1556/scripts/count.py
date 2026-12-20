@@ -36,7 +36,7 @@ for line, signs, word, basis in rows:
     elif basis == 'key':
         ok = all(v not in ('?', 'NULL') for v, a in vals) and norm(''.join(v for v, a in vals)) == norm(word)
     else:
-        ok = all(v != '?' for v, a in vals)
+        ok = all(v != '?' for v, a in vals) and '[' not in word  # a letter in [ ] is supplied (not in the cipher as seen): a hole
         opts = [[v] + [x for x in a.split(',') if x] for v, a in vals if v != 'NULL']
         if ok and norm(''.join(v for v, a in vals if v != 'NULL')) == norm(word):
             lobo_key += n

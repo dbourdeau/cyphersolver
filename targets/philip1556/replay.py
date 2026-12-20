@@ -36,7 +36,7 @@ def reading():
             continue
         vals = [_key[s][0] for s in signs.split()]
         spelled = all(v not in ('?',) for v in vals) and ''.join(v for v in vals if v != 'NULL').lower() == word.replace(' ', '').lower()
-        if basis == 'unresolved' or (basis == 'key' and not spelled) or (basis == 'lobo' and '?' in vals):
+        if basis == 'unresolved' or (basis == 'key' and not spelled) or (basis == 'lobo' and ('?' in vals or '[' in word)):
             n = sum(1 if v in ('?',) else len(v) for v in vals if v != 'NULL')
             out.append('#' * max(1, n))
         elif basis == 'lobo' and not spelled:
