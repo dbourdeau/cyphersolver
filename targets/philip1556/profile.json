@@ -81,7 +81,7 @@
   ],
   "attack": "published key",
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09",
+  "last_date": "2026-12-20",
   "human_role": "Brice Dudout chose the lead and set the rules (frozen key and timestamped pre-registration before a single held-out measurement); the Lobo Cabrera page was read in his browser by the coordinating agent. AI agents transcribed, aligned, built the key and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
@@ -138,6 +138,57 @@
    "kind": "control",
    "what": "Maintainer review (round 27): reading recounted (about 80 of 95 sure, 0.84); key file found inconsistent (tt and θ each listed twice with different values); method and first_break corrected; facsimile not reachable, so transcription not checked on the image.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "key_G.tsv built from key_G_working.tsv: one row per transcribed sign (83), one value each, Luo's value kept where the panel needs another and the other values listed as panel alternatives (8̄ re|que|te, 9 pa|ta, 8 pe|ca|te, ż co|do|go, 8. se|ca, Ḋ ze|zi, à o|a, 7 pi|ti, 3 di|bi); duplicate rows tt and θ resolved (tt = no, θ = pro, both needed by Lobo's text).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "key matching"
+   ],
+   "what": "scripts/decrypt.py applies key_G.tsv to transcription.txt sign by sign, nothing corrected (decryption.txt); alignment.tsv maps every sign to a word; scripts/count.py checks coverage and counts strictly.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Strict recount: 73 of 95 cipher words read (0.768); outside Lobo's passage 31 of 51, inside 42 of 44. Ten words read before on the sign labels become holes (second value for one label, or unvalued sign); y de lo become read (ç = y confirmed by Lobo). Inside the passage the key's first values spell 32 of 44 words.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Re-check of the doubtful signs on Luo's facsimile and of Lobo Cabrera's page attempted; revistas.um.es, doi.org and uvadoc.uva.es refused by this session's network proxy (no browser available); no Wayback copy of the article PDF.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Docs. 20-23 beyond the panel: no AGS Estado leg. 513 record in research/pares_ags/hits.jsonl or the DECODE harvests in the repository; PARES not tried (not reachable from this session).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "replay.py for docs/_replay.py: 61 of 92 cipher words are the key's output, 3 differ with a mark, 20 unread, 2 unmarked rows from the extra 8̄ at c09 que esté.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -149,9 +200,9 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.82,
-  "fraction_read_method": "estimated",
-  "fraction_read_source": "Daniel's rule: about 93 cipher words, 76 certain, 8 probable, 9 unresolved (0.82). About 47 of the certain words are controlled by Lobo Cabrera's known plaintext (c05-c10); the blind share elsewhere is about 29 of 46 (0.63).",
+  "fraction_read": 0.768,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/count.py over alignment.tsv (output count.txt), 20 Dec 2026: 95 cipher words, 73 read, 22 holes. Outside Lobo Cabrera's passage a word is read only if key_G.tsv's values, applied by scripts/decrypt.py, spell it (31 of 51); inside the passage (c05-c10) a word is read from Lobo's printed text when every sign of it has a key value (42 of 44). Earlier: contributor 76/93 (0.82, estimated); maintainer review about 80/95 (0.84), both graded by sign labels rather than the key file.",
   "first_break": false,
   "verification": [
    "historical consistency",
@@ -197,26 +248,57 @@
   ],
   "gaps": [
    {
-    "item": "c01 cüy+ and ∓, c03 unresolved run and ra, c05 ẋ",
-    "blocker": "illegible",
-    "detail": "Only Luo's printed panel (about 22 px per line); leg. 513 not on PARES; extent unknown."
+    "item": "ten words whose transcribed label the reading takes with a second value or that hold an unvalued sign: capitulo, carta, recibido, esta, Alteza (c03), que (c04, c11), Vandoma, levanta, suceder",
+    "blocker": "workable",
+    "detail": "The transcription gives one label (8, 9, 8̄, ż, 3) to signs the reading takes with two or three values, and Lobo Cabrera's text shows the same labels with several values inside his passage; the marks have to be told apart on Luo's facsimile (p. 113), which this session's network could not reach (revistas.um.es refused). If they cannot be told apart at about 22 px per line, the blocker becomes illegible pending the AGS originals."
    },
    {
-    "item": "eight probable words (y de lo, verá, tenido, Mosiur, quantidad, intentar, fronteras, inconveniente)",
+    "item": "eight words with an unvalued sign or a value taken from context: vera, tenido, Mosiur, quantidad, intentar, fronteras, inconveniente, and the unvalued 4̇ of suceder",
     "blocker": "illegible",
-    "detail": "Resolution of the printed panel; the key file must also be made consistent."
+    "detail": "Signs ∝, Ⱥ, ꝛ., ṡ, ∴8, .9, ẑ, 4̇ have no value in Luo's table as transcribed; resolution of the printed panel. An independent check of the contributor's transcription on the facsimile is still owed (not reachable from the maintainer's sessions)."
+   },
+   {
+    "item": "unresolved signs: c01 cüy+ and ∓, the c03 run (s ti pi de s :8 me s re), c03 ra, c05 ẋ",
+    "blocker": "illegible",
+    "detail": "Only Luo's printed panel (about 22 px per line); the key gives syllables with no sense (c03) or no value; extent unknown."
    },
    {
     "item": "docs. 20-23 beyond the panel, possible contemporary decipherment",
     "blocker": "needs-physical-access",
-    "detail": "AGS Estado leg. 513 is not digitised."
-   },
-   {
-    "item": "unedited decryption, consistent key file, timestamp files",
-    "blocker": "not-attempted",
-    "detail": "Asked of the contributor (round 27)."
+    "detail": "AGS Estado leg. 513 has no PARES description or images found (contributor, Dec 2026; PARES not reachable from this session). Lobo Cabrera quotes the dispatch in clear, which suggests a decipherment of the time."
    }
   ],
-  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository."
+  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository. Recount of 20 Dec 2026: key_G.tsv made consistent (one value per sign, alternatives stated), unedited decryption.txt and word alignment added; strict count 73/95 (0.768, measured). The contributor's RFC 3161 .tsq/.tsr files are not in the repository; the test they would date failed and is reported as failed, so they bear on no claim.",
+  "key_file": "key_G.tsv",
+  "key_evidence": "Luo 2025's printed table of cipher G; Tomokiyo's and Meister's reconstructions of the same system; Lobo Cabrera's printed quotation of c05-c10 (external plaintext of this letter). No held-out test passed (validation.txt: one failed, one not run).",
+  "codes_open": {
+   "open": 0,
+   "total": 7,
+   "tokens_open": 0
+  },
+  "texts": [
+   {
+    "doc": "ags-est-leg513-20-23",
+    "label": "Philip II to Juana of Austria, Brussels, 30 July 1556 (AGS Estado leg. 513, docs. 20-23; panel in Luo 2025, p. 113)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.768,
+    "cipher_words": 95,
+    "holes": 22,
+    "summary": "Philip II forwards to the regent a chapter of his ambassador in France's letter reporting that Monsieur de Vendôme is raising troops for a raid towards Navarre, and asks her to have the Duke of Alburquerque warned to keep watch and provide for the frontiers.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude (model), recount session of 20 Dec 2026",
+     "reader_kind": "model",
+     "independent": false,
+     "date": "2026-12-20",
+     "note": "reading.md read as sentences: c02-c04 and c06-c11 build coherent Spanish of the period around the holes; c01 and the c03 run stay unread. 22 holes in 95 cipher words; the weak sentences are c01 and c03 (_check_reading 0.639)."
+    }
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 # Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher panel aligned with Lobo Cabrera, opening and close read
 
-Status: in progress (maintainer review of 9 Dec 2026, round 27: the reading stands as read in part, but the folder still lacks the unedited decryption, a consistent key file and the timestamp files; see « Maintainer review » and « Remaining gaps »).
+Status: in progress (recount of 20 Dec 2026: key file made consistent, unedited decryption added, strict measured count 73 of 95 cipher words, 0.768, below the 0.80 of the open-avenues tier; ten of the holes are workable on Luo's facsimile, which this session could not reach; see « Recount of 20 Dec 2026 » and « Remaining gaps »). Earlier: maintainer review of 9 Dec 2026, round 27.
 
 Contributor's summary: read in part (Brice Dudout, 9 Dec 2026). About 93 cipher words: 76 certain (0.82), 8 probable, 9 unresolved. About 47 of the certain words are controlled by Lobo Cabrera's printed quotation. Key G is identified but NOT validated: one pre-registered measurement failed (0.747), and a second was not run (holdout too short). No reading_review is proposed.
 
@@ -30,7 +30,7 @@ See reading.md. The new parts are the opening and the close:
 The middle (c05-c10) is aligned with Lobo's quotation. Spelling differences: Lobo has "paresçido" where the cipher gives "parescido", and "Alburqueque" where it gives "Alburquerque".
 
 ## Key and validation
-- key_G_working.tsv is the working key, not frozen for this target.
+- key_G.tsv is the key used (20 Dec 2026, one value per sign); key_G_working.tsv is the contributor's working key, kept as sent, not frozen for this target.
 - validation.txt records the two pre-registered single measurements on Figueroa's glossed letters. The first failed (S = 0.747, controls max 0.444). The second was not run because its holdout was too short (115 characters).
 - The limiting factor is image resolution (about 22 px per line in the printed panel, 1283 px PARES views), not the structure of the key.
 
@@ -50,23 +50,61 @@ No images are included. PARES images (Archivos Estatales) are cited only. Luo's 
 - `validation.txt` quotes hashes truncated and keeps the `.tsq`/`.tsr` files « in the contributor's dossier »: the stamps cannot be checked from the repository. The failed measurement (S = 0.747 < 0.85) stays as a failure.
 - Lead #4733 is in `research/leads.json` (not in `catalogue.json`); no catalogue change.
 
+## Recount of 20 Dec 2026 (key file, unedited decryption, strict count)
+
+Files added: `key_G.tsv` (the key used, `outcome.key_file`), `scripts/decrypt.py` and its output `decryption.txt` (the
+key applied sign by sign to `transcription.txt`, nothing corrected), `alignment.tsv` (every sign of the transcription
+assigned to a word or a null), `scripts/count.py` and its output `count.txt`. `reading.md` rewritten with the holes
+marked against the key. `key_G_working.tsv` is kept as the contributor's working file; it is not the key used.
+
+- **Key file.** One row per transcribed sign (83 signs, all covered), one value each. Where Luo's table gives a value
+  the key keeps it; where the reading needs another value for the same transcribed label, that value is listed in
+  `panel_alternatives` and a word that needs it is a hole (README Conventions, 16 Nov 2026: a second value chosen for a
+  sign). The duplicate rows of the review are resolved from Lobo Cabrera's text: tt = no (c07 «no»), θ = pro (c10
+  «provea»; Luo's θ̣, the dot taken as missed).
+- **The labels conflate signs.** Inside Lobo's passage his text needs three values for the label `8̄` (re in
+  parescido and recato, que in aunque and «el recato que», te in Alteza and esté), three for `ż` (co, do, go), two for
+  `8.` (se, ca), `Ḋ` (ze, zi) and `à` (o, a). Outside it the reading takes `9` as ta (carta, esta, levanta) where Luo
+  and Lobo's «para», «parescido» give pa, and `8` as ca and te where Luo gives pe. In Luo's system the vowel is fixed
+  by the base digit and the consonant by a dot or stroke, so these are most likely dot and stroke positions the
+  transcription did not separate at about 22 px per line, not homophones. They can only be settled on the image.
+- **Count** (`count.txt`): 95 cipher words, **73 read (0.768)**, 22 holes. Outside Lobo's passage 31 of 51 (0.608);
+  inside 42 of 44 (intentar and fronteras hold a sign with no value). Inside the passage the key's first values spell
+  32 of 44 words. The earlier 0.82 (contributor) and 0.84 (review) graded words by the transcriber's labels; ten of
+  those words become holes here, and «y de lo» becomes read (ç = y is confirmed twice by Lobo's text).
+- **Replay** (`replay.py`, `python docs/_replay.py philip1556`): 61 of 92 cipher words are the key's output, 3 differ
+  with a mark, 20 unread; 2 unmarked rows are an alignment artefact at c09 «que esté» (`8̄ ∞ ρ 8̄`, one 8̄ more than
+  Lobo's «esté» needs), not an emendation.
+- **Image check not possible from this session.** revistas.um.es (Luo's article), doi.org and uvadoc.uva.es (Lobo
+  Cabrera's book) were refused by the session's network proxy, and no browser was available; archive.org has no copy
+  of the article PDF. This is a network limit of the session, not a bot check and not an outside blocker: the article
+  is open access. Next session with access: open p. 113 at full resolution and separate the marks on 8̄, 8, 9, ż, 3.
+- **Timestamp files.** The contributor's `.tsq`/`.tsr` files for the two pre-registrations of 8 Dec are not in the
+  repository. The first test failed and is reported as failed; the second was not run. Neither supports any claim
+  of the reading, so their chronology is not needed and no gap is kept for them. No new held-out test was made: the
+  candidate passages (Figueroa's glossed letters, PARES 3564683, 3564710, 3564773) are on PARES, not reachable here.
+
 ## Remaining gaps
 
-- c03 unresolved run « s ti pi de s :8 me s re », c01 « cüy+ » and « ∓ », c03 « ra », c05 « ẋ » - blocker: illegible; the only image is Luo's printed panel (about 22 px per line); leg. 513 is not on PARES. Extent unknown.
-- Probable words {y de lo}, {verá}, {tenido}, {Mosiur}, {quantidad}, {intentar}, {fronteras}, {inconveniente} - blocker: illegible; resolution of the printed panel; also needs the key file made consistent.
-- Docs. 20-23 beyond the panel, and whether they hold a contemporary decipherment (Lobo Cabrera quotes the dispatch in clear) - blocker: needs-physical-access; AGS Estado leg. 513 is not digitised.
-- Unedited decryption, consistent key file, timestamp files - blocker: not-attempted; asked of the contributor.
+- Ten words that the key file does not spell as transcribed: capitulo, carta, recibido (c02), esta, Alteza (c03-c04), que (c04, c11), Vandoma, levanta (c05), suceder (c11) - blocker: workable; separate the dot and stroke positions on 8̄, 8, 9, ż and 3 (and value 4̇) on Luo's facsimile p. 113, which is open access but was refused by this session's network; if they cannot be told apart at the panel's resolution, the blocker becomes illegible.
+- Words with an unvalued sign: vera (∝), tenido (r = ni panel-only, 8̄ = te), Mosiur (Ⱥ, ꝛ.), quantidad (ṡ, 7 = ti), intentar (∴8), fronteras (.9, no s), inconveniente (ẑ) - blocker: illegible; signs not in Luo's table as transcribed, resolution of the printed panel.
+- c01 «cüy+» and «∓», the c03 run «s ti pi de s :8 me s re», c03 «ra», c05 «ẋ» - blocker: illegible; the only image is Luo's printed panel (about 22 px per line). Extent unknown.
+- Docs. 20-23 beyond the panel, and whether they hold a contemporary decipherment (Lobo Cabrera quotes the dispatch in clear) - blocker: needs-physical-access; no PARES description or images of AGS Estado leg. 513 found (contributor; none in `research/pares_ags/hits.jsonl`); PARES not reachable from this session.
 
 ## Escalation
 
-- [ ] siblings: Luo's other panels and the other letters of leg. 513 not examined here.
+- [x] siblings: Figueroa's glossed letters in the same cipher (AGS Estado 1385/39, 41-42, 45) examined by the
+  contributor and used for the key and the failed held-out test; Luo's other panel (philip1559) is cipher B, not G;
+  the other letters of leg. 513 are not online as far as found.
 - [n/a] clear-pages: only the printed panel is available; the dispatch's clear salutation and closing are outside the cipher.
 - [x] known-keys: Luo's cipher G, Tomokiyo's Suárez de Figueroa reconstruction and Meister p. 217; the Imperial ciphers of 1544-1554 and 1555 ruled out.
 - [x] print: Lobo Cabrera 2020 p. 165 n. 644 (c05-c10 in clear), Luo 2025, Tomokiyo, DECODE, Lasry: no reading of the opening and close.
-- [x] key-rebuild: Luo's table corrected by alignment with Lobo Cabrera and with Figueroa's glossed letters (one pre-registered measurement failed, one not run).
-- [ ] retry: once the key file is consistent, decode the panel sign by sign and regrade the probable words against that decryption.
+- [x] key-rebuild: Luo's table corrected by alignment with Lobo Cabrera and with Figueroa's glossed letters; made into one consistent key file on 20 Dec 2026 (`key_G.tsv`). One pre-registered measurement failed, one not run.
+- [x] retry: 20 Dec 2026, the panel decoded sign by sign with `key_G.tsv` (`decryption.txt`) and every word regraded against it (`alignment.tsv`, `count.txt`): 73 of 95.
+- [ ] image: the doubtful marks re-checked on Luo's facsimile at full resolution (not reachable from this session).
 
 ## Transcription doubts
 
 - Unresolved signs listed above (c01, c03, c05) - read: kept as ‹x›; checked: image (printed panel, by the contributor's agents), decode; not checked by the maintainer (no access to the facsimile from this session).
 - 8 / 8. / 8' and 9 (pa or ta) - read: by context and by Lobo's text where it overlaps; checked: decode, Lobo Cabrera (c05-c10); outside c05-c10 no independent transcription exists.
+- 8̄, 8, 9, ż, 3, 8., Ḋ, à (one label for two or three values; `key_G.tsv`, panel_alternatives) - read: the key's first value in `decryption.txt`, the other value in the reading as a hole; checked: decode, Lobo Cabrera (c05-c10); not checked on the image (facsimile not reachable on 20 Dec 2026). Kept as holes.
