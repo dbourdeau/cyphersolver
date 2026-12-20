@@ -529702,6 +529702,81 @@
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)"
    }
+  },
+  {
+   "id": 11373,
+   "counted": true,
+   "year": 1584,
+   "period": "1560-1589",
+   "language": "French",
+   "region": "France",
+   "cls": "A",
+   "source": "openapi.bnf.fr IIIF, contact sheets of every view, suspects at 1400 px, 20 Dec 2026 (research/sweep_2026-12-20_vienna_paris_deep/)",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "access": "online",
+   "date": "3 May 1584 (year not read)",
+   "title": "d'Aubeterre, letter of 3 May [1584]: about 19 lines of sign cipher in Aubeterre's cipher, no decipherment",
+   "correspondents": "d'Aubeterre -> unknown (not read)",
+   "place": "Guyenne",
+   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 68v-70r (Gallica ark btv1b9063927n, views 76-77; Tomokiyo's 'f. 68v')",
+   "status": "Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.",
+   "repository": "bnf",
+   "vetting": {
+    "date": "2026-12-20",
+    "by": "claude session 20 Dec 2026 (Claude Sonnet 5.5), Vienna/Paris deep-paging sweep",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica fr. 15568, views 76-77, viewed at 1400 px on 20 Dec 2026",
+     "extent": "f. 69v: about 15 lines of sign cipher; f. 70r: about 4 lines; clear words between the blocks ('aquoy', 'a l'aventure', 'auparavant')",
+     "cipher": "Sign cipher in dense blocks, far over 12 symbols; no interlinear plain words and no marginal decipherment seen at 1400 px."
+    },
+    "prior_art": {
+     "decode": "known.py 'Aubeterre', '15567', '15568' and the DECODE dumps, 20 Dec 2026: no DECODE record for these folios; the dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, local copy research/gallica_sweep/src/henryiii.txt, read 20 Dec 2026): reconstructs Aubeterre's cipher (partly deciphered between the lines, f. 71 of fr. 15567) and gives no reading of the letters named below.",
+     "lasry": "GL.htm (as grepped 15 Nov 2026 for catalogue 2838): no entry for fr. 15567/15568; web search 20 Dec 2026 found only Lasry and Desenclos on the 1592 Nevers digit cipher, a different volume.",
+     "edition": "No edition of the Bellievre or Matignon 1584 papers is known; Omont's catalogue only lists the folios.",
+     "literature": "Searches 20 Dec 2026: Tomokiyo is the only source; no print edition or study found."
+    },
+    "searches": [
+     {
+      "query": "known.py Aubeterre / 15567 / 15568 (repo ledgers and DECODE dumps), 20 Dec 2026",
+      "result": "No ledger row for these folios; the only Aubeterre hits are Matignon-1584 target notes (fr. 3255 f. 85) and the Mayenne 1586 notes, other letters."
+     },
+     {
+      "query": "Tomokiyo henryiii.htm local copy, grep Aubeterre",
+      "result": "Tomokiyo's Aubeterre section (line 784 on) reconstructs the cipher from partly interlined letters and names the folios; no full reading of any letter is printed."
+     },
+     {
+      "query": "web search: Aubeterre cipher 1584 BnF fr. 15567 fr. 15568 Tomokiyo deciphered letter Henry III",
+      "result": "Returned only Lasry and Desenclos on the 1592 Nevers digit cipher and the Mary Stuart papers; nothing on Aubeterre or these folios."
+     }
+    ],
+    "key_check": "Tomokiyo's reconstructed Aubeterre cipher (from fr. 15567 f. 71, partly interlined), an image on his page; not copied or tested here.",
+    "key_held": "Tomokiyo's reconstructed Aubeterre's Cipher (henryiii.htm, from fr. 15567 f. 71), which he says this letter uses (he lists it as fr. 15568 f. 68v); no reading printed.",
+    "key_in_volume": "Interlinear plain words on f. 71-72 and f. 113 of fr. 15567 are the only key evidence in the volume; not tested here.",
+    "duplicates": "known.py and catalogue.json grep for 15568: only 2838-2841, other folios (ff. 151-152, 215-218). Not in leads.json. Tomokiyo's 'fr. 15568 f.68v, uses Aubeterre's Cipher' is this letter (the cipher page is the verso before f. 70r; foliation read from the view). No catalogue, lead or target entry.",
+    "verdict": "open"
+   },
+   "folio_note": "View 76 left page: about 19 lines of bare sign cipher after two clear lines; view 77 right page is another letter in clear. No interlinear or marginal plain text seen at 1,200 px.",
+   "why": "A full page in a cipher whose table Tomokiyo has partly reconstructed from the glossed f. 71 of fr. 15567: a direct test and extension of that table.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 20 Dec 2026",
+   "verify": "Read the folio number and the date on the leaf; apply Tomokiyo's Aubeterre table.",
+   "links": [
+    {
+     "label": "Gallica fr. 15568, view 76",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f76.item"
+    },
+    {
+     "label": "Tomokiyo, French ciphers (Henry III)",
+     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted"
   }
  ]
 }
