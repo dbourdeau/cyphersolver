@@ -139,14 +139,38 @@ He swears never to separate himself from the Emperor, but "seems more timid and 
 - [x] key-rebuild: the 1515 s-sign, the plain cross and the triangle with a stem added from this letter; key rebuilt
   by script.
 - [x] retry: every unread group re-run with the rebuilt key; the figure and code groups stay unread.
+- [x] siblings, second pass (19 Dec 2026, an AI agent of ours): the glossed sibling transcriptions already in this
+  folder (`verification/r2_2026-11-28/KEY_SOURCE.tsv`, 684 groups of 33-2-3, 29-2-57, 29-3-9; the round-1 and round-2
+  held-out files of 29-3-9 and 29-2-94) searched for the figures 2 and 5 and the Latin-looking m-signs. In the 1513
+  hands 2 and 5 are ordinary letter signs inside words (5: 39 of 58 places in KEY_SOURCE mid-word), and the glosses
+  give them no stable value (`key/gloss_key_r2_counts.tsv`: 2 = n 4, u 2, i 2, b, c, a; 5 = s 5, e 4, p 3, u 2, d 2
+  ...). In this 1515 letter 5 never stands inside a word: it occurs only in `2 5` and once in 106r 15.8 after
+  "matis". So in this hand 2 and 5 are code or marker signs, and the 1513 glosses cannot value them. No M1, MD, X5 or
+  M2 shape is coded in the sibling transcriptions. The clear "{M.V.}" and the sign glossed "Mati v." / "Cesar..."
+  (code H in the 1513 chart) in 33-2-3 and 29-2-57 show that the nomenclator had a sign for "Your Majesty", but its
+  shape in the 1513 chart cannot be matched to MD, M1 or X5 without the images. Result: nothing valued.
+- [x] known-keys, DECODE (19 Dec 2026): DECODE (de-crypt.org) searched for Carpi, Pio, Alberto and Maximilian: no
+  record of Alberto Pio or of the Maximiliana series (the "Carpi" hits are the 1677 Marques de Carpio letters,
+  `carpio1677`). Tomokiyo was searched before (above).
+- [ ] print, new lead (19 Dec 2026, not reached): the University of Pennsylvania, Kislak Center, Ms. Coll. 637,
+  Alberto Pio correspondence 1512-1523 (125 items, 144 leaves; about half Pio to Maximilian or his officials, in
+  Latin; some with seals; digitised on Colenda, e.g. https://colenda.library.upenn.edu/catalog/81431-p35718d9c), and
+  its edition: Anna Maria Ori and Luciana Saetti (eds.), *Alberto Pio da Carpi e l'arte della diplomazia. Le "lettere
+  americane" e altri inediti* (Carpi: Fondazione Cassa di Risparmio di Carpi, 2015; ISBN 9788890414374), 126 letters
+  transcribed by Saetti, with research in Vienna among other archives; the Fondazione also put a transcription
+  online. Known from search-engine summaries only: the Penn pages, the Fondazione's site, issuu and the AIS images
+  could not be fetched from this session (the network refused the hosts). If any Penn letter is in this cipher with a
+  gloss, or the volume prints a deciphered 1515 letter, it may value the open codes.
 
 ## Remaining gaps
-- figure and code groups "2 5", "2", M1, MD, X5 (106r 9.2 and 15.8 in part; 106v 10.10, 10.11, 11.8 in part, 11.10, 12.6, 13.8) - blocker: open-codes; each occurs one to five times; "2 5" opens and closes the passage and may be a marker; Walder's thesis sign inventory may value them
-- pictorial signs AR (Pope), ZZ (Venice) and M2 (King of Aragon?) at 106r 15.10, 106v 2.9, 10.13, 12.8 - blocker: open-codes; identified only from Walder's description of the 1513 cipher, not from any gloss we hold
+- figure and code groups "2 5", "2", M1, MD, X5 (106r 9.2 and 15.8 in part; 106v 10.10, 10.11, 11.8 in part, 11.10, 12.6, 13.8) - blocker: open-codes; no key material held: the four glossed siblings give 2 and 5 no value and do not show M1, MD or X5 (second pass, 19 Dec 2026); each occurs one to five times, too few to value from the sense alone; "2 5" opens and closes the passage and may be a marker. Key material that may exist but is not held: Walder's thesis sign inventory (pp. 83-86), the glossed sibling 29-2-50, Penn Ms. Coll. 637 and the Ori-Saetti edition (above), none reachable from this session
+- pictorial signs AR (Pope), ZZ (Venice) and M2 (King of Aragon?) at 106r 15.10, 106v 2.9, 10.13, 12.8 - blocker: open-codes; identified only from Walder's description of the 1513 cipher, not from any gloss we hold; no glossed occurrence in the sibling transcriptions here; the sense fits each (the Pope as the subject of "foedus publicare non recusasset", Venice as the enemy "adversus" in 1515, Aragon beside the Emperor in the league) but that is not a reading
 
 Untried material in the same series (not an unread piece of this letter): the glossed sibling 29-2-50 (AIS ID
 4601578, about 200 cipher lines), not transcribed. It could test the 1515 values (z, the plain cross, the triangle
-with a stem) against a gloss if it is in the same hand.
+with a stem) against a gloss if it is in the same hand. On 19 Dec 2026 its images could not be fetched (the AIS host
+is not allowed in that session's network), so it stays untried. Also untried for the same reason: Penn Ms. Coll. 637
+and the Ori-Saetti edition (`## Escalation`).
 
 ## Transcription doubts
 - 8 or b (106v 2.1) - read: b (versare-mur); checked: image, decode, transcription; blind readers H and R5 wrote b, the lead agent 8; the sign is a small loop on a short neck over a larger body, like the b of 106v line 1, unlike the compact 8 at 12.3
