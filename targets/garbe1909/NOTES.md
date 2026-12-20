@@ -11,11 +11,10 @@ All 14 cipher tokens decode mechanically to `Am Sonntag Abend` ("On Sunday eveni
 - `XIII` (L02 word 2, `crops/roman_numeral_lines.jpg`) - read: `n` (`Abend`); checked: image, decode; clearly `XIII` (13), matching the double `XIII . XIII` (`nn`) in `Sonntag`.
 
 ## Escalation
-
-- **siblings**: No other Erna Garbe postcards are currently indexed in the catalogue.
-- **clear-pages**: Not needed; all 14 cipher tokens (3 rejoined German words / 4 physical line-words) decode verbatim.
-- **known-keys**: Exact 25-letter alphabetical Roman numeral key (`A=I .. Z=XXV`, `I/J=IX`).
-- **print**: Master scan published via Tobias Schrödel's collection on HCPortal (946).
-- **key-rebuild**: Complete for all 10 distinct numerals present.
-- **retry**: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
-- **physical**: Not needed for the cipher passage.
+- [x] siblings: No other Erna Garbe postcards are currently indexed in the catalogue.
+- [n/a] clear-pages: Not needed; all 14 cipher tokens (3 rejoined German words / 4 physical line-words) decode verbatim.
+- [x] known-keys: Exact 25-letter alphabetical Roman numeral key (`A=I .. Z=XXV`, `I/J=IX`).
+- [x] print: Master scan published via Tobias Schrödel's collection on HCPortal (946).
+- [x] key-rebuild: Complete for all 10 distinct numerals present.
+- [n/a] retry: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
+- [n/a] physical: Not needed for the cipher passage.
