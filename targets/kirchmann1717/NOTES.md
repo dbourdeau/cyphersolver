@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; see the section of that date). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; three more papers counted 20 Dec 2026: 554 of 616, 0.899; see the sections of those dates). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -114,6 +114,43 @@ person has checked it.
   the five ground-truth scores as before); `docs/_check_profile.py` valid and `docs/_check_reading.py` run on a scratch
   copy of the repository tree; `docs/_check_writeup.py` not run (it works only inside the repository).
 
+## Three more papers in this key (20 Dec 2026)
+
+Work by Claude Opus 5.5 (lead agent, reader A) with one blind Claude Opus 5.5 helper (reader B, who saw no key, decode
+or other reading); local, nothing posted; no person has checked it. Reading, French summaries and the run-by-run text:
+`READING_jan1717.md`.
+
+- **What was transcribed.** Files 0081L-0081R (the rest of the *Pro memoria pour 126*, items 3-5: cipher column
+  beside the clear column, pp. 60v-61), 0083R-0087L (Manteuffel to Flemming, Berlin, 8 Jan 1717, no. 5, pp. 63-66v)
+  and 0088R-0094R (Manteuffel to Flemming, [Berlin, January 1717], his audience with the King of Prussia, pp. 67-71;
+  frame 0093 shows the same page as 0094L). 18 pages, 3,443 groups. 0082R (a clear copy of Manteuffel to Nostitz,
+  5 Jan 1717), 0090L and 0095-0096 are clear text.
+- **Two readings, merged, settled on the image before decoding.** The readers agreed on all but 121 groups; 58 of
+  those were settled on enlarged crops under a rule written and time-stamped first (`freeze/SETTLE_RULE_2026-12-20.md`,
+  FreeTSA 20 Dec 2026 20:00:30 GMT), 63 stay open and decode as `?`. The raw readings, the merge, the settled files and
+  the key were then hashed (`freeze/MANIFEST_jan1717.sha256`, FreeTSA 20:05:44 GMT) before any decoding.
+  `python3 -I scripts/rebuild_jan1717.py` rebuilds the merge, the settled files and every decode (all as recorded).
+  The manifest names the files by their paths in the working folder: `A/`, `B/` and `merged/` are now under
+  `transcriptions/raw_2026-12-20/`, `settled/<page>_settled.tsv` under `transcriptions/`, `settle/SETTLE.tsv` is
+  `transcriptions/SETTLE_2026-12-20.tsv`, `freeze/R5075_key.tsv` is `keys/R5075_key.tsv`, and the three working scripts
+  are in `scripts/work_2026-12-20/`; all 81 hashes match these copies (checked 20 Dec 2026).
+- **Decode and count.** Key R5075 unchanged with its cancel rule; one addition fixed before decoding: a number
+  crossed out with heavy strokes by the clerk (a deletion, unlike the key's single thin line) is dropped
+  (`~N`). Word count by `scripts/count_reading.py` (the 18 Dec script with three marked additions: `~N` skipped, a
+  continuation fragment at the start of a run not counted again, letters after a name code kept in its word):
+  **554 of 616 cipher words read (0.899)**: G5's continuation 53/62 (0.855), the letter of 8 Jan 1717 295/327 (0.902),
+  the audience letter 206/227 (0.907). 460 by the key alone, 21 by the one-digit rule on doubtful groups, 71 by the
+  one-digit rule after a look at the image (`reading/CHECKS_jan1717.tsv`: 72 groups looked at, 70 as the clerk wrote them
+  or not told apart on the image, 2 our misreadings), 2 only by an interlinear gloss of the time (`glosses/gloss_jan1717.tsv`).
+- **The clerk's struck 260, 264, 402 and 404.** Struck numbers the key lacks stand 14 times where the word wants
+  struck 200, 210 or 204; both readers read them alike and the crops show the looped middle digit (260, 264) or a
+  first digit shaped like 4 (402, 404). They are counted only through the one-digit rule after the image look.
+- **Codes 137, 139, 142 and 192** (open in N1): the key sheet (DECODE image 29251, looked at 20 Dec 2026) leaves
+  132-143 and 189-197 blank. The values were never on this sheet; they stay holes (no key material).
+- **Not settled toward the sense.** On 0089L the readers wrote 208, 203, 219 and 203, 218 unstruck (B sure, A
+  doubtful), and the merge rule kept them so; the decode would read "Printzen de luy demander Audience de ma part" and
+  "droit a" if 203, 219 and 218 were struck. Five words stay holes; a person's look at file 0089 would settle them.
+
 ## Escalation
 
 - [x] siblings: the volume's other items in this key are listed under Remaining gaps; `flemming1716` holds the 1716
@@ -123,17 +160,22 @@ person has checked it.
 - [ ] print: no edition or modern reading found by the contributor; not searched further here.
 - [ ] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
+- [x] siblings (20 Dec 2026): files 0081 and 0083-0094 transcribed twice, settled, decoded and counted (section of that date).
 
 ## Remaining gaps
 
-- 695/05 items in this key not attempted: 0053-0054L (rest of G2), 0068-0069, the rest of the *Pro memoria*
-  (0081-0096, cipher column beside a clear column), Manteuffel's letters with cipher at 0027-0033 and 0104-0110 (0104
-  is a copy with glosses), the covering letter 0045R - blocker: workable (thumbnails looked at 18 Dec 2026).
+- 695/05 items in this key not attempted: 0053-0054L (rest of G2), 0068-0069, Manteuffel's letters with cipher at
+  0027-0033 and 0104-0110 (0104 is a copy with glosses), the covering letter 0045R - blocker: workable (the images are
+  held locally; transcription is the only cost). Files 0081 and 0083-0094 were done on 20 Dec 2026.
+- Files 0081 and 0083-0094: 62 holes of 616 cipher words: 63 groups the image did not decide (under the later
+  cancellation strokes, blots, the gutter), struck numbers the key lacks with no one-digit value that gives the word,
+  and words whose letters are more than one digit off - blocker: illegible for most (a better image would need the
+  archive, unreachable since 12 Dec 2026); the five words of 0089L above need only a person's look at the frame.
 - pp. 41-41v (0056R, 0058L) of the 5 Jan 1717 letter: read in part in a local package (141/206 words; p. 41 test missed
   0.770, p. 41v passed 0.831), not folded in - blocker: workable (its cold check asks for marked spelling changes, a
   word-to-group count, the name codes 228, 365 and 198, and an image review by a second reader).
 - N1: 56 holes of 505 cipher words - blocker: illegible (copyist's faults in the cipher: extra groups, struck numbers
-  written plain; codes the key lacks: 137, 139, 142, 192; groups the bitonal microfilm does not show, chiefly 0060L
+  written plain; codes the key sheet leaves blank: 137, 139, 142, 192 (DECODE image 29251, 132-143 and 189-197 blank; no key material); groups the bitonal microfilm does not show, chiefly 0060L
   runs 4-9 at the gutter). A better image would need the archive, whose site (sachsen.de) has been unreachable since
   12 Dec 2026.
 - N1: the clear text is not transcribed in full; `READING_N1_words.md` gives the cipher words after the transcribers'

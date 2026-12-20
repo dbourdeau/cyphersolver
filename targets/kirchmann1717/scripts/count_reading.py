@@ -1,4 +1,4 @@
-"""count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail]
+"""count_reading.py (copy of finish_kirchmann1717_2026-12-18/scripts/count_reading.py; 20 Dec 2026 two additions marked "added") -- count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail]
 
 The read-bar count in words, made by script (Claude Opus 5.5, finish_kirchmann1717, 18 Dec 2026).
 
@@ -48,7 +48,7 @@ def opts(t):
     return [t]
 
 def value(t, plain, struck):
-    if t in ('?', 'x?'): return None
+    if t in ('?', 'x?') or t.startswith('~'): return None   # '~' option added 20 Dec 2026
     s = t.startswith('x'); n = int(t[1:] if s else t)
     return (struck if s else plain).get(n)
 
@@ -56,6 +56,7 @@ def decode(toks, plain, struck):
     """-> list of (symbols, group index, options-values); a symbol is a letter or ('N', name)"""
     out = []
     for i, t in enumerate(toks):
+        if t.startswith('~'): continue   # added 20 Dec 2026: a clerk's heavy deletion is dropped
         os_ = opts(t); s = all(o.startswith('x') for o in os_)
         vals = [value(o, plain, struck) for o in os_]
         if s and out: out.pop()
@@ -82,9 +83,11 @@ def one_digit_variants(t, plain, struck):
 def parse_reading(text):
     """-> list of words: (kind, symbols, raw, joinflags)"""
     words = []
-    for m in re.finditer(r'<[^>]+>|\[\?(?: (\d+))?\]|\S+', text):
+    for m in re.finditer(r'<[^>]+>[a-z]*|\[\?(?: (\d+))?\]|\S+', text):
         w = m.group(0)
-        if w.startswith('<'): words.append(('name', [('N', nname(w))], w))
+        if w.startswith('<'):   # added 20 Dec 2026: letters right after a name (<Ministre>s) belong to the same word
+            nm, suf = w[:w.index('>') + 1], w[w.index('>') + 1:]
+            words.append(('name', [('N', nname(nm))] + list(suf), w))
         elif w.startswith('[?'): words.extend([('hole', ['?'], '[?]')] * int(m.group(1) or 1))
         else: words.append(('word', [('?' if c == '?' else c) for c in ''.join(ch if ch == '?' else norm(ch) for ch in w)], w))
     return words
@@ -168,6 +171,7 @@ def main():
         line = []
         for wi, (k, ss, raw) in enumerate(words):
             join_cont = raw.startswith('-') and pending_join
+            lead_frag = raw.startswith('-') and not pending_join and wi == 0   # added 20 Dec 2026: end of a word begun in clear text or on the page before; not counted
             pending_join = raw.endswith('-')
             if k == 'hole': cls = 'hole'
             elif wi not in bad: cls = 'read'
@@ -196,6 +200,8 @@ def main():
                                 if kind2: cls = kind2; break
                         if cls != 'hole': break
                 if cls == 'hole' and k == 'word' and gloss_has(glosses.get((page, run), []), [c for c in ss if c != '?']) and '?' not in ss: cls = 'read-gloss'
+            if lead_frag:
+                line.append(f'{raw}(fragment, {cls})'); last_cls = cls; continue
             if join_cont:   # second half of a cut word: fold into the first half
                 if cls == 'hole' and last_cls != 'hole': per_page[page][last_cls] -= 1; per_page[page]['hole'] += 1; tot[last_cls] -= 1; tot['hole'] += 1
                 line.append(f'{raw}({cls})'); continue
