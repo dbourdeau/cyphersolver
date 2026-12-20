@@ -1,0 +1,431 @@
+{
+  "2379": {
+    "unvetted": "Not seen in this pass: the Florence state archive host (archiviodistatofirenze.cultura.gov.it) reset the connection on 20 Dec 2026 (one attempt on /map/riproduzione/?id=133573, curl error 35; not retried), and the Wayback Machine has no capture of the viewer page. So the three blockers of the 9 Dec vetting stand, and two of them need the leaves: (1) c. 509r and c. 509v at the server's largest size (1,272 px, under the 1,500 px bar), c. 509v never examined; (2) the comparison of the letter's clear text with Fabroni 1784, vol. II, note 191, which I opened as OCR text (archive.org bub_gb_7_fF2mUKL4MC): it prints two undated passages in clear on Perugia and the Baglioni ('I Baglioni, non che al Re, si darebbero al diavolo ...'; 'Io credetti, che queste cose di Perugia fussino posate ...', with ser Niccolo sent to Perugia and the Legate), and the OCR of its heading reads 'Laurentius ad J[a]cubum Lanfredinium', which has to be checked on the page; if either passage is this letter, the clear part is in print and the cipher runs are still not. (3) No edition text: the INSR list of the Lettere, read 20 Dec 2026, still goes from vol. XII (Feb-July 1488) to vol. XV (March-Aug 1489); Del Piazzo's Protocolli (1955) p. 382 was not opened. Keys: none could be tried without the signs. Held and still to test: Gabbrielli vol. 1 keys 16 (1485) and 23 (1486), both headed 'Lanfredinus Johannes orator' (only the headings are in the repository, targets/florence1429/gabbrielli_vol1_headings.tsv), and the MAP LXXII 178-188 alphabets transcribed in targets/lorenzo1485 (key179_K419.tsv, key184_K427.tsv), which did not read lorenzo1485. Searches done: known.py (CXXXVII, filza 137, Lanfredini, Dovizi: no duplicate; catalogue 2333 is the Giovanni Lanfredini of 1537), decode_search.py (0 records), Cryptiana GL.htm, unsolved.htm, crypto.htm and italian.htm (no Lanfredini, nothing of 1488), M. Vito's HistoCrypt 2025 paper (no Lanfredini, no 1488, no MAP CXXXVII), two web searches (no decipherment found). Next: the images when the host answers, then Fabroni against the clear text and the two Lanfredini keys against the runs.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "not online",
+      "where": "Not seen on 20 Dec 2026: https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133573 answered with a connection reset (one attempt, not repeated). What is known of the leaves is the sweep's reading of 6 Nov 2026 (research/sweep_2026-11_asf_map_paging/paging_flags.tsv, positions 1057-1058) and the vetting of 9 Dec 2026 (research/vetting_2026-12-09_ajbeling_lanfredini/), both at 1,272 px.",
+      "extent": "From those two earlier readings, not mine: c. 509r about eight or nine cipher runs inside clear lines in the middle and lower half; c. 509v about six places with cipher groups; c. 509 bis r the close and the name; c. 509 bis v the address.",
+      "cipher": "Not looked at in this pass. The sweep's note of 6 Nov gives runs of letters, signs and figures (for example '+ b b s q m', 'a 1 4 b ... = 5', '= c e a d b n', '2 m = u r p o d') and no gloss on either side; the 9 Dec vetting saw no decipherment between the lines of c. 509r at 1,272 px and did not examine c. 509v."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Lanfredini\", \"Lorenzo de' Medici\", \"Mediceo avanti\", \"Dovizi\" (20 Dec 2026): 0 records each. Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm, crypto.htm and unsolved.htm fetched 20 Dec 2026 (Shift_JIS): no Lanfredini, no Dovizi, nothing dated 1488; the Florence section of italian.htm has Lasry's Acciaiuoli letter of 1478, the Gabbrielli cipher of 1425 and Vito's 2025 paper.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026): no Lanfredini; the one letter to Lorenzo de' Medici is Donato Acciaiuoli's of Rome, 13 June 1478 (DECODE R4800), another cipher and another decade.",
+      "edition": "NOT COVERED YET: the INSR page of the Lettere di Lorenzo de' Medici (insr.it, read 20 Dec 2026) lists vol. XII (February-July 1488, Pellegrini 2007) and then vol. XV (March-August 1489, Boninger 2010); the volumes for August 1488 to February 1489 have not appeared. Fabroni, Laurentii Medicis Magnifici vita II (1784), note 191, opened as OCR text: two undated clear passages on Perugia and the Baglioni, heading read by the OCR as addressed to a 'J[a]cubum' Lanfredini; not compared with the letter, which was not seen. Del Piazzo, Protocolli del carteggio di Lorenzo il Magnifico (1955) p. 382: not opened.",
+      "literature": "M. Vito, 'A Florentine polyalphabetic cipher in the 15th century' (HistoCrypt 2025; PDF from dspace.ut.ee, text searched): on Miscellanea Repubblicana 11 fasc. 292, with no Lanfredini, no 1488 and no Mediceo avanti il Principato item. Two web searches of 20 Dec 2026 on Lorenzo, Lanfredini, 18 November 1488 and cifra found the edition volumes and Lanfredini's copialettere at the BNCF (cited for 1485), no decipherment of this letter."
+    },
+    "key_check": "Nothing tested: the signs were not seen in this pass and the sweep's sample runs are too short and too uncertain to test a key on. No key is known to read the letter.",
+    "key_held": "Gabbrielli, Chiavi delle cifre, vol. 1, keys 16 (1485) and 23 (1486), headed 'Lanfredinus Johannes orator' (headings in targets/florence1429/gabbrielli_vol1_headings.tsv; the tables are on Ilardi microfilm reel 58, not transcribed here): not tested. MAP LXXII 178-188 alphabets as transcribed in targets/lorenzo1485 (key179_K419.tsv, key184_K427.tsv, key_cxix124.tsv): not tested on this letter.",
+    "duplicates": "known.py \"CXXXVII\" \"filza 137\" \"Lanfredini\" \"Dovizi\" (20 Dec 2026): for doc. 504 only this lead's own row; the other filza 137 hits are different documents (docs 40, 63, 252, 620-633), catalogue 2333 is a Giovanni Lanfredini writing from Lyon in 1537, and lead 2352 is Piero Dovizi's own letter of 1512. Open issues and pull requests searched for 2379 and Lanfredini: the reservation #2842 and #2812 (catalogue 2333).",
+    "searches": [
+      {
+        "query": "curl https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=133573 (once); archive.org/wayback/available for the same URL",
+        "result": "Connection reset (curl 35); no Wayback capture. Leaves not seen."
+      },
+      {
+        "query": "known.py \"CXXXVII\" \"filza 137\" \"Lanfredini\" \"Dovizi\"; decode_search.py \"Lanfredini\" \"Lorenzo de' Medici\" \"Mediceo avanti\" \"Dovizi\"",
+        "result": "No duplicate of doc. 504; DECODE 0 records."
+      },
+      {
+        "query": "insr.it/lettere-di-lorenzo-de-medici/ volume list; archive.org bub_gb_7_fF2mUKL4MC_djvu.txt (Fabroni II) searched for Lanfredin, Perugia, Baglion",
+        "result": "No volume for Aug 1488 - Feb 1489; Fabroni note 191 prints two undated clear passages on Perugia, not compared."
+      },
+      {
+        "query": "web: Lorenzo de' Medici Giovanni Lanfredini 18 novembre 1488 lettera cifra \"Mediceo avanti il Principato\" CXXXVII 504 decifrata",
+        "result": "Edition volumes XI and XII and Lanfredini's copialettere; nothing on this letter."
+      },
+      {
+        "query": "web: \"Lanfredini\" Lorenzo de' Medici 1488 Roma oratore \"in cifra\" lettere Dovizi Perugia Baglioni novembre 1488 Bullard OR Scarton decifrazione",
+        "result": "Reviews of vol. XII and the ASF guide to Lorenzo's carteggio; no decipherment."
+      },
+      {
+        "query": "web: Marco Vito \"A Florentine 'polyalphabetic' cipher in the 15th century\" HistoCrypt 2025 Lorenzo de' Medici Lanfredini; PDF then searched",
+        "result": "Paper found and read as text: no Lanfredini, 1488 or MAP item."
+      }
+    ]
+  },
+  "2312": {
+    "unvetted": "Not seen in this pass: the Florence state archive host (archiviodistatofirenze.cultura.gov.it) reset the connection on 20 Dec 2026 and, after that one failure on another page of the same host, the images of MAP XVII doc. 211 (riproduzione ids 19271-19272) were not requested; the Wayback Machine has no capture of the viewer page. The questions of the sweep stay open and all need the two pages at full size (1,364 px is the largest the sweep got, under the 1,500 px bar): whether the 'short code groups' are cipher at all and how many there are, whether anything is written over them, and who wrote the letter and when (the sweep read the foot date as 1459 or 1499, neither of which fits Piero di Lorenzo, 1492-94). What I could do: the printed inventory, vol. 1 p. 326 (archive.org OCR), has under letters to various persons 'Piero di Lorenzo Medici, ad un ambasciatore fiorentino presso il Re di Francia. (In parte in cifra), s. d., n. 211', which shows that the archivists saw cipher in it but not how much; Desjardins and Canestrini, Negociations I (archive.org gri_33125017127347, OCR) has one letter headed as Piero's own, to Paolantonio Soderini, 11 Oct 1494, from filza 75, and nothing cited from filza XVII, but without the incipit of doc. 211 the volume cannot be searched for its text; known.py, decode_search.py, Cryptiana and one web search found nothing. Next: the two images when the host answers; read the clear text for date, sender and addressee; then search Desjardins I and the Capponi-Vespucci and Becchi-Soderini correspondence of 1493-94 for the same letter.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "not online",
+      "where": "Not seen on 20 Dec 2026: the ASF host reset the connection at the first request of this session (made for another MAP document) and was not asked again. Known only from the sweep's view of 6 Nov 2026 at 1,364 px (research/sweep_2026-11_italian_state_retry/README.md) and from the printed inventory.",
+      "extent": "From the sweep, not from me: two pages of cursive with only short code groups in the text. The inventory (vol. 1, 1955, p. 326) says '(In parte in cifra), s. d., n. 211'.",
+      "cipher": "Not looked at in this pass. The inventory's words are 'Piero di Lorenzo Medici, ad un ambasciatore fiorentino presso il Re di Francia. (In parte in cifra), s. d., n. 211'; the sweep saw short groups such as 'zzz7?te' and no gloss at 1,364 px, and could not fix the date at the foot."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Piero de' Medici\" and \"Mediceo avanti\" (20 Dec 2026): 0 records each; the archive is represented on DECODE by the grand-ducal key volumes, not by this fund.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS) searched for 'Piero de', Medici and 1494: no article on a cipher of Piero di Lorenzo or of the Florentine embassy in France.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026) searched for Piero, Medici and 1494: one 'Piero' (Piero Lusco, Ferrara 1610) and no Medici item later than the Acciaiuoli letter of 1478; nothing for this document.",
+      "edition": "NOT SETTLED: Desjardins and Canestrini, Negociations diplomatiques de la France avec la Toscane I (1859), searched as OCR text (archive.org gri_33125017127347): it prints the ambassadors' dispatches of 1493-94 with their cipher passages in italics and one letter under Piero's own name (to Paolantonio Soderini, Florence, 11 Oct 1494, filza 75); no heading or note cites filza XVII. Whether doc. 211 is printed there under another heading cannot be said until its opening words are read from the leaf.",
+      "literature": "One web search of 20 Dec 2026 on Piero de' Medici, 1494, 'in cifra', the French embassy and MAP filza XVII returned a thesis on Florentine envoys in France, a 2020 monograph on Piero di Lorenzo and the Vito paper, none of which the snippets tie to this document; none was opened."
+    },
+    "key_check": "Nothing tested: the code groups were not seen in this pass, and the sweep gives one uncertain group. Whether the groups are the name codes of the 1493-94 French embassy (lead 11292's note in issue #2800 points to MAP LXXII 181 for such codes) is a question for the image.",
+    "duplicates": "known.py \"filza XVII, doc. 211\" \"MAP XVII\" \"Piero di Lorenzo\" (20 Dec 2026): for doc. 211 only this lead's own row and its sweep files; the other 'Piero di Lorenzo' hits are letters written to him (Niccolini, Alamanni, Ridolfi, Sassetti, the unsigned French-embassy sheet), not by him. Open issues and pull requests searched for 2312 and Piero de' Medici: the reservation #2842 and work on other leads (#2800, #2456).",
+    "searches": [
+      {
+        "query": "archive.org MAP inventory vol. 1 (1955) OCR text searched for 'In parte in cifra'",
+        "result": "One entry, p. 326: Piero di Lorenzo Medici to a Florentine ambassador with the King of France, s. d., n. 211."
+      },
+      {
+        "query": "known.py \"filza XVII, doc. 211\" \"MAP XVII\" \"Piero di Lorenzo\"; decode_search.py \"Piero de' Medici\" \"Mediceo avanti\"",
+        "result": "Own row only; DECODE 0 records."
+      },
+      {
+        "query": "archive.org gri_33125017127347_djvu.txt (Desjardins I) searched for 'PIERRE DE MEDICIS A', 'filza XVII' and 'chiffr'",
+        "result": "One letter of Piero (to Soderini, 11 Oct 1494, filza 75); no citation of filza XVII; many notes marking cipher passages in other dispatches."
+      },
+      {
+        "query": "web: \"Piero de' Medici\" 1494 lettera \"in cifra\" ambasciatore fiorentino Francia \"Mediceo avanti il Principato\" XVII 211 OR \"filza XVII\" Becchi Soderini Capponi Vespucci",
+        "result": "General works on Piero and the envoys in France; nothing naming this document."
+      }
+    ]
+  },
+  "2958": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "DARA record i=764847 (ES/FHB - CD/ALCORT/D/0004) and its attached file https://opacaraimagenes.aragon.es/ad/96/FHB_CD_ALCORT_D_0004.pdf, fetched 20 Dec 2026 without a login. The PDF holds five images: pages 1-3 of the letter, the address side, and a detail of the seal. The page images inside it are 1340 x 1925, 1319 x 1886, 1312 x 1896 and 1330 x 1896 px: that is the archive's own size and it is under the 1,500 px bar. All four were read at that size, and the margins, the foot of each page and the interlinear words of page 2 again on enlargements cut from the same files; at this size the marginal hand is legible word by word.",
+      "extent": "Two leaves, three written pages and the address. About 75 lines of cipher in about fourteen runs set between clear Spanish: page 1 four runs (about 4, 9, 10 and 5 lines), page 2 eight runs (the last about 14 lines, two of them only a few signs long), page 3 two runs (about 12 and 4 lines). Clear: the heading 'Don Fernando por la gracia de dios Rey de Romanos de Hungria y de Bohemia', the linking sentences, a closing paragraph dated 'De Praga' October 1544, six lines of postscript in another, very cursive hand above the signature, and the countersignature 'Juan de Castillejo'. Page 4: address to 'don Pero Lasso de Castilla nuestro cavallerizo mayor y al licenciado Juan Alonso de Gamiz' and the receipt note of 1544, 'del Rey mi s. de Praga a 22 de oct.' as I read it.",
+      "cipher": "A sign cipher of the imperial Spanish kind: figures (4, 6, 8), letter-like signs (a, o, q, s, x, y, z, m with a cross-stroke, a beta-like sign, a barred double t), small superscripts, and written-out code syllables (bum, vum, vom, bom, pam, dama, do, di, du). It is not bare. A decipherment in a second, rounder hand of the time runs as one continuous Spanish text down the left margin of each page and across its foot, and goes on at the head of the next page: page 1 margin from 'y duda ... y satisfacion que podemos y debemos tener' to the foot ('... temiendo que no le digan y aconseje lo contrario'), page 2 head, margin and foot ('porque el remedio ...' to '... agravio y afrenta que se nos haze'), page 3 head and margin, ending beside the last cipher run with '... pues ya no es tiempo de hazer otra cosa ni la calidad del negocio lo sufre'. The gloss repeats the clear linking words of the letter where it passes them ('como antes que esta llegue avreys visto y no dudamos segund', 'pero no obstante todo esto todavia estamos', 'lo qual y lo que mas esta dicho y tocado por las pasadas'), which ties each stretch of it to a cipher run; I followed that on all of page 1 and at the start and end of pages 2 and 3, not sign by sign. The two short runs in the middle of page 2 have their words written straight above them ('nuestra yda', 'vosotros alla'). I found no cipher run without gloss beside, above or below it. The six cursive lines at the foot of page 3 are ordinary writing in a difficult hand (the king's own postscript, by its place above his signature), not cipher."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Alcort\", \"Lasso\", \"Gamiz\", \"Benasque\": 0 records each; \"Ferdinand I\": five rows shown, all Archivo de la Corona de Aragon, Sastago papers of 1497-1520 (Ferdinand the Catholic), none this letter. Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/spanish.htm, unsolved.htm and crypto.htm fetched 20 Dec 2026 (Shift_JIS) and searched for Lasso, Gamiz, Alcort, Benasque, Prague, 1544 and 'Ferdinand I': no hit on spanish.htm or crypto.htm; the eleven 'Ferdinand I' matches on unsolved.htm are all Ferdinand II or III. Nothing on this letter or on the Alcort sheets.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026, about 130,000 characters of text) searched for Lasso, Gamiz, Alcort, Benasque, 'Ferdinand I' and 1544: no occurrence.",
+      "edition": "Z. Korpas, 'I. Ferdinand levelezese V. Karoly melletti kovetevel, Juan Alonso de Gamizzal (1542-1556)', part I (1542-1544), Fons 16 (2009) no. 2, opened as text from the journal's PDF at epa.oszk.hu (EPA03304_fons_2009_02.pdf, PDF pp. 97-154): it prints Ferdinand's letters to Gamiz from Simancas, Estado Alemania leg. 641 bis, and for October 1544 has no. 21 (Prague, 10 Oct, fol. 34), no. 22 (Prague, 18 Oct, fol. 35: Meneses left on the 11th) and no. 23 (29 Oct, fol. 36, summary only). The letter of 22 October is not in it, which fits an original kept in the Alcort papers. Korpas notes that in these letters the cipher is deciphered in marginal notes, which he prints in italics: the practice seen on this sheet.",
+      "literature": "Three web searches of 20 Dec 2026 (the letter by date, writers and subject; Cryptiana with Ferdinand I, Gamiz and Lasso de Castilla; the Korpas edition) found no study or transcription of this letter and nothing on the Alcort papers of Benasque; the nearest items are an article on a clear letter of Gamiz to Ferdinand of 4 Aug 1550 (Vienna) and studies of other Simancas cipher letters of 1543-1554. In the repository: research/dudout_2026-11-19_benasque_d0042/ (issue #779, closed; PR #801, merged), three key-sheet tests scored against this gloss."
+    },
+    "key_check": "The reading is the gloss on the sheet; no key is needed to have the text. The key sheet Alcort D/0042 (DARA i=764904, same fonds) shares signs and code syllables with the letter and was tested on it three times by Brice Dudout with Claude (18-19 Nov 2026, research/dudout_2026-11-19_benasque_d0042/): letter accuracy 0.547, 0.812 and 0.756 against the gloss, each under the project's 0.85 bar, so the table is not validated. I did not test it again and did not rebuild a key from the gloss.",
+    "key_in_volume": "Alcort D/0042, 'Claves para interpretar un lenguaje cifrado' (same fonds, DARA i=764904): tested three times against this letter's gloss by Brice Dudout, 18-19 Nov 2026, not validated at the 0.85 bar (0.547, 0.812, 0.756); not re-tested in this pass.",
+    "duplicates": "known.py \"ALCORT/D/0004\" \"Alcort\" \"Lasso de Castilla\" \"Gamiz\": D/0004 is only this lead's own row. Other Alcort hits are different sheets (catalogue 2860 = D/0055 and the entries noted in the Dudout folder); the Lasso and Gamiz hits are catalogue 4642 and its companions, Ferdinand's letters of 1543-1546 at Simancas (Estado Alemania 641 bis) with cipher passages left out by Korpas, which are other letters. GitHub search of open issues and pull requests for 2958, Alcort and Lasso (20 Dec 2026): only the reservation #2842; #779 is closed.",
+    "searches": [
+      {
+        "query": "DARA item i=764847 and its PDF (FHB_CD_ALCORT_D_0004.pdf), all five images read",
+        "result": "Three pages of cipher runs with a continuous marginal decipherment of the time, address and seal; no cipher run without gloss found."
+      },
+      {
+        "query": "known.py \"ALCORT/D/0004\" \"Alcort\" \"Lasso de Castilla\" \"Gamiz\"; decode_search.py \"Alcort\" \"Lasso\" \"Gamiz\" \"Benasque\" \"Ferdinand I\"",
+        "result": "Own row only for D/0004; DECODE 0 records for the fonds and the envoys, five unrelated Sastago rows for 'Ferdinand I'."
+      },
+      {
+        "query": "Korpas, Fons 16 (2009) no. 2, PDF text searched for 1544, 'XXII de', Lasso, and the items of October 1544 read",
+        "result": "Nos. 21-23 are 10, 18 and 29 Oct 1544 from Simancas; no letter of 22 Oct; note that marginal decipherments are printed in italics."
+      },
+      {
+        "query": "web: Fernando I Praga 22 octubre 1544 \"Lasso de Castilla\" Gámiz carta cifrada infanta María duque de Orleans descifrado Fundación Alcort Benasque",
+        "result": "Nothing on this letter; a study of a clear Gamiz letter of 1550 and unrelated cipher-letter articles."
+      },
+      {
+        "query": "web: cryptiana.web.fc2.com Ferdinand I cipher 1544 Gámiz OR \"Lasso de Castilla\" OR \"Charles V\" Spanish cipher King of the Romans",
+        "result": "No Cryptiana page on a cipher of Ferdinand I with these envoys; pointer to spanish.htm, which was then fetched and has no hit."
+      },
+      {
+        "query": "web: Korpás Zoltán 2009 Fernando I Gámiz correspondencia edición \"Lasso de Castilla\" 1544 cifra Simancas Estado Alemania",
+        "result": "The search engine did not return the edition; it was opened from the link on catalogue entry 4642 instead."
+      }
+    ],
+    "verdict": "read",
+    "closed": "Read at the time: the recipient's decipherment is written on the sheet itself, as one continuous Spanish text in the left margin and at the foot of pages 1, 2 and 3 (with two short runs on page 2 glossed between the lines), from 'y duda ... y satisfacion que podemos y debemos tener' on page 1 to '... ni la calidad del negocio lo sufre' beside the last cipher run on page 3. Seen on the DARA images of ES/FHB - CD/ALCORT/D/0004 on 20 Dec 2026; the lead quotes DARA's description to the same effect ('Documento cifrado en su mayor parte, y descifrado posteriormente en los margenes'; the record page as fetched showed me only the title, a letter 'relativa a los negocios de su hermana, a la familia Granvelle y al posible casamiento de la infanta Maria'). Nothing is bare: no cipher run was found without its gloss, and the cursive lines at the foot of page 3 are a postscript in clear. The text is about the marriage of the Infanta Maria with the Duke of Orleans after Crepy. Not printed: Korpas's edition (Fons 2009) has the letters of 10, 18 and 29 October 1544 from Simancas but not this one. What remains is a key rebuild from the gloss (the D/0042 table has failed three tests against it), which is work on a read letter, not an open cipher."
+  },
+  "2903": {
+    "unvetted": "Seen at full scale, but two things stand between this and a verdict. (1) It is not established what the 12 signs are. They are not this scribe's Jaina Devanagari letters and not his numerals either (his 1, 6, 5, 0 in 'samvat 1650' and his 9 in the verse count '900' on the line above have other shapes), so the earlier reading of the run as plain digits does not hold; but nothing shows whether they are a letter cipher for the scribe's name, as the CUL cataloguer supposes, or figures in another numeral hand. (2) The printed tables of Jain scribal secret scripts were not opened: Muni Punyavijaya, Bharatiya Jaina shramana samskriti ane lekhanakala (1935), and H. R. Kapadia's papers on Jaina palaeography are where a known gudha-lipi or anka-pallavi alphabet with these shapes would be, and two web searches did not reach their text. Next: compare the seven sign shapes with those tables, or ask the CUL Jain catalogue team (the CUDL description is theirs). If no known alphabet fits, the run is 12 signs with 7 distinct shapes, which no solver can read without a parallel.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CUDL IIIF, images.lib.cam.ac.uk/iiif/MS-ADD-02255-000-00040.jp2 (f. 19v; native 7333 x 4513 px): the page whole at 2000 px, and the two colophon lines in region crops at native scale (pct: regions at 'full' size, about 1760 px wide each), one over 'samvat 1650 varshe', one over the signs and the verse count above them. CUDL record JSON (cudl.lib.cam.ac.uk/view/MS-ADD-02255.json) read. No login, no challenge page.",
+      "extent": "One run of 12 signs in line 14 of f. 19v, between 'kalyanam astu ||' and 'lashitam ||', divided by dandas into groups of 3, 3, 4 and 2. Seven distinct shapes.",
+      "cipher": "Thick-pen signs of the text hand's weight but not its letters. In order: an omega-like sign, a sign like Devanagari 4, a sign like a Latin 6 or b, double danda; two identical hooked signs with a knob at the foot, a sign like a rounded 'na' of a southern script, danda; the 6-like sign, a cross (x), the 4-like sign twice, danda; an inverted T, and the omega-like sign again, joined to the 'la' of 'lashitam'. Counts: 4-like three times, 6-like twice, omega-like twice, hooked sign twice, the others once. Nothing is written above or beside them; the owner's note in the next line (Nandivijayagani's disciple Vimalavijayagani) is in clear. The run was also looked at turned upside down and mirrored: I could not read it as Devanagari either way."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Cambridge University Library\", \"Jain\", \"colophon\": 0 records for each. No Indian manuscript on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana unsolved.htm, GL.htm and crypto.htm (fetched 20 Dec 2026) searched for Jain, Sanskrit, Devanagari and India: only 'Indiana' and a Portuguese letter to the Viceroy of India of 1667. Nothing on Indian scribal ciphers.",
+      "lasry": "Not in Lasry's field: his list on cryptiana GL.htm has no Indian item (searched for Jain, Sanskrit, India: the Portuguese Viceroy letter of 1667 only).",
+      "edition": "The only description is the CUDL catalogue record, read 20 Dec 2026: Script: 'Scribe: Not decipherable. Seems to be written in a coded form before lashitam in the colophon'; abstract: 'written in what seems to be coded characters instead of ordinary Jaina Devanagari. Their meaning is yet to be deciphered'. Its bibliography names only the 1900 Cambridge handlist and parallel manuscripts (Berlin Weber 1818-1821, CUL Add. 2376, BL Or. 13607). NOT OPENED: Punyavijaya 1935 and Kapadia, the places where Jain secret alphabets are tabulated.",
+      "literature": "Three web searches of 20 Dec 2026 (the shelfmark with 'coded characters'; Jain colophons with secret script, gudha lipi, anka-pallavi, muladevi; Punyavijaya and Tripathi on secret scripts) returned the CUDL record, Jainpedia pages on colophons and on letter-numerals for foliation, and the De Gruyter volume on colophons (Balbir and Ciotti 2022); none treats a coded scribe's name, and none reads this one."
+    },
+    "key_check": "No key held here or found in print was applied. Checked on the leaf: the signs are not the scribe's own digits (compared with 1650 and 900 on the same page), and I could not read them as reversed or inverted Devanagari. The numeral-pair alphabets (anka-pallavi) and the other Jain secret scripts could not be tested without their tables.",
+    "duplicates": "known.py \"Add. 2255\" \"Vipaka\" \"Vimalavijaya\": this lead's own rows, the README of the pass of 25 Nov that left it unvetted, a sweep note, and one catalogue entry that mentions lead 2903 only as a comparison for another coded colophon. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"Add. 2255\" \"Vipaka\" \"Vimalavijaya\"",
+        "result": "Own rows and a cross-reference in another catalogue entry; no duplicate."
+      },
+      {
+        "query": "decode_search.py \"Cambridge University Library\" \"Jain\" \"colophon\"",
+        "result": "0 records for each."
+      },
+      {
+        "query": "web: Cambridge University Library \"Add. 2255\" Vipakasutra Abhayadeva vritti colophon coded characters deciphered",
+        "result": "The CUDL record only ('yet to be deciphered'); no later reading."
+      },
+      {
+        "query": "web: Jain manuscript colophon scribe name \"coded\" OR \"secret script\" OR gudha lipi numerals anka-pallavi muladevi cipher scribes Kapadia Balbir",
+        "result": "General pages on Jain colophons; nothing on coded names."
+      },
+      {
+        "query": "web: Punyavijaya Jain lekhanakala gupta lipi secret scripts Jain scribes pallavi colophon scribe name written in code numerals Tripathi Strasbourg",
+        "result": "Jainpedia on letter-numerals and chronograms; Punyavijaya's tables not reached."
+      }
+    ]
+  },
+  "2889": {
+    "unvetted": "Still no image large enough: the Penn Museum serves each side only inside a 1600 x 1440 px frame in which the 8.2 cm fragment is about 520 px across (checked again 20 Dec 2026; the record page links nothing larger), so neither side counts as seen and no verdict is written. New for the next attempt: the same 1911 purchase from Prof. Moritz holds the museum's Pahlavi (Middle Persian) papyri from Egypt, E16483 to E16500 (collector numbers 'Muller P.1a' to 'P.8'), and its record for E16492 speaks of a third fragment 'with obscure signs'. On an enlargement of the 520 px image the side catalogued 'Cipher (?)' has four lines of thick looped and hooked cursive that may be that script, and the labelled side has one line of small cursive over a line of separate signs (strokes, a triangle twice, a b-like and a box-like sign) that look like numerals. That is a guess from a small image. Needed: the master scan (the earlier pass found a 5944 x 5348 px master named in the EXIF) from digitalmedia@pennmuseum.org, and a check of D. Weber's corpus of Pahlavi papyri (Corpus Inscriptionum Iranicarum) for Philadelphia pieces; the Encyclopaedia Iranica article 'Pahlavi papyri' answered HTTP 403 and was not opened.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "collections.penn.museum/collections/assets/018T/185k/185653_1600.jpg and 185804_1600.jpg (1600 x 1440 px frames with colour charts; the fragment about 520 px wide), and crops of both enlarged three times for reading; the record page collections.penn.museum/collections/object/225579. Below the 1,500 px bar of VET.md.",
+      "extent": "One papyrus fragment, 8.2 x 6.6 cm. Side with the label 'E 16470': two lines and a few signs below. Other side: four lines.",
+      "cipher": "Not established at this size. Labelled side: a line of small slanting cursive; below it separate signs (a pair of strokes, a slanted pair, a 2-like sign, two triangles of which one has a crossbar, a b-like sign, a box) and under the right end two strokes and a cross. Other side: four lines of broad-pen signs with loops and hooks, no word spaces visible. Neither side could be read as Arabic by me, and no reading is written on the fragment or given by the museum."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Philadelphia\", \"papyrus\", \"Penn\": 0 records for the first two; 'Penn' matches only Schimmelpenninck letters at The Hague. Not on DECODE.",
+      "tomokiyo": "cryptiana unsolved.htm (fetched 20 Dec 2026) searched for papyr, Egypt, Pahlavi, Persian, Coptic, Philadelphia: the one hit is a French letter of 1779 addressed to Philadelphia. No papyrus on the page.",
+      "lasry": "cryptiana GL.htm searched for papyr, Egypt, Persian: no entry. Lasry's keys are early modern European.",
+      "edition": "Museum record (read 20 Dec 2026): 'Fragment of document. Recto: Arabic. Verso: Cipher (?).', 'Purchased from Prof. Moritz; subscription of Mrs. C. C. Harrison, 1911', 'Muller 28a - Collector Number', 'This object has no bibliography information'. NOT OPENED: Weber's Corpus Inscriptionum Iranicarum volumes of Pahlavi papyri, which would list any Philadelphia piece.",
+      "literature": "Web searches of 20 Dec 2026: the object number with 'Cipher' returns only the museum record and sister Arabic papyri of the same purchase; a search on the museum's Pahlavi papyri returns its records E16483, E16487, E16488, E16490, E16492, E16500 (all Moritz 1911) and J. R. Abercrombie's guide to the museum's papyri, which names Pahlavi among its languages. No publication of E16470."
+    },
+    "key_check": "Nothing to test: the signs cannot be transcribed at 520 px, and it is not settled that either side is a cipher and not numerals or Pahlavi cursive.",
+    "duplicates": "known.py \"E16470\" \"Penn Museum\" \"Moritz\": only this lead's own rows (the Moritz hits in the catalogue are German princes of that name). No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"E16470\" \"Penn Museum\" \"Moritz\"",
+        "result": "Own lead rows only."
+      },
+      {
+        "query": "decode_search.py \"Philadelphia\" \"papyrus\" \"Penn\"",
+        "result": "0, 0, and four Schimmelpenninck rows: nothing relevant."
+      },
+      {
+        "query": "web: Penn Museum E16470 papyrus \"Cipher\" Arabic fragment Mueller 28a OR \"E 16470\"",
+        "result": "The museum record and other Moritz-purchase papyri; no study."
+      },
+      {
+        "query": "web: Penn Museum Pahlavi papyri Egypt \"University Museum\" Philadelphia E16 Moritz 1911 papyrus Middle Persian Weber",
+        "result": "Museum records of Pahlavi fragments E16483-E16500 from the same purchase, one with 'obscure signs'; Abercrombie's guide."
+      },
+      {
+        "query": "iranicaonline.org/articles/pahlavi-papyri (one request)",
+        "result": "HTTP 403; not opened, host left."
+      }
+    ]
+  },
+  "2888": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "facsimile",
+      "where": "Printed facsimile, not the leaf: R. Sellheim, Materialien zur arabischen Literaturgeschichte II (VOHD XVII A 2, 1987), Tafel 22, Abb. 37, on SBB digital (PPN1879940027, image 462, fetched whole at 2184 x 3171 px from content.staatsbibliothek-berlin.de; the figure is a strip about 1,000 x 240 px in that file, turned and enlarged for reading, every sign separate and legible). Sellheim's entry text read on image 94 (printed p. 66). The manuscript itself was not seen: qalamos.net answered the one request made with a proof-of-work page ('Sicherheitsüberprüfung'), which was not solved, and the host was left.",
+      "extent": "One line of about a dozen signs and stroke groups (the lead counts about 16 signs), to the left of the invocation 'ya kabikaj' on f. 1a, with a stroke under the line that is the tail of the last sign on the right. Nothing else in the figure.",
+      "cipher": "Not a cipher. Read from left to right the line is: a small ring; three short upright strokes; a hooked sign; a ladder (two uprights with crossbars); four upright strokes written as two pairs; two looped signs side by side; a hook; three strokes; a second ladder; four strokes as two pairs; a hook; and a large looped sign whose tail sweeps back to the left under the line. The first seven are, in their usual order, the seven signs called the Seven Seals of Solomon or the Greatest Name (star or ring, three strokes, tail-less mim, ladder, four strokes, cloven ha', inverted waw), written from left to right; the rest repeats the strokes, ladder and strokes and ends in the waw with its long tail. Sellheim prints the line with a question mark ('Geheimschrift (?)') and gives no reading; no gloss or reading is on the plate."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Staatsbibliothek zu Berlin\", \"Ms. or.\", \"Geheimschrift\": 0 records for the library; the 'Ms. or.' rows are Barcelona and Cremona pieces and the one 'Geheimschrift' row is a Vienna letter of 1640. No Arabic manuscript note on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana unsolved.htm and crypto.htm (Shift_JIS, fetched 20 Dec 2026) searched for Solomon, seal, talisman, Berlin and Arab: the only hit is 'Arabic figures' in a note on a European cipher. Nothing on Islamic magical signs or on this manuscript.",
+      "lasry": "cryptiana GL.htm (list of Lasry's keys, fetched 20 Dec 2026) searched for Berlin, Arab, Solomon and magic: no entry. Lasry's work does not touch Arabic manuscript notes.",
+      "edition": "Sellheim 1987, p. 66 (image 94), opened and read: 'Bl. 1a Ausruf: ya kabikag, s. MAL 1/355, daneben Geheimschrift (?; s. Abb. 37)'; caption on Tafel 22: '37. Geheimschrift, nach 917/1511 (s. S. 66 u. Abb. 10, 34)'. He does not identify the signs. Ahlwardt's catalogue does not describe the volume (Sellheim cites it as 'Ahlwardt nach 7207', a later accession). The Qalamos record could not be opened (proof-of-work page).",
+      "literature": "The sign series is the one treated by H. A. Winkler, Siegel und Charaktere in der muhammedanischen Zauberei (1930), and L. D. Graham, 'The Seven Seals of Judeo-Islamic Magic'; a web search of 20 Dec 2026 returned the verse description that goes with the series (third sign 'a blind mim without a tail', fourth 'a ladder', fifth 'four things like fingers in a row'), which is what stands at places 3-5 of this line. Graham's paper itself answered HTTP 403 on academia.edu and was not opened; Winkler was not opened. No publication on the signs of Ms. or. oct. 1474 was found."
+    },
+    "key_check": "No key applies: the signs are a fixed talismanic series, not letters standing for a text. The stroke-group numeral systems proposed by the earlier pass (Rumi/Fasi, zimam) were set aside because the ladder and looped signs, and the order ring, three strokes, hook, ladder, four strokes, loops, are those of the Seven Seals.",
+    "duplicates": "known.py \"oct. 1474\" \"kabikaj\" \"Sellheim\": only this lead's own rows for the shelfmark and for kabikaj; the Sellheim hits are the catalogue entry for Ms. or. oct. 3629 (two lines of cipher on a title page, Sellheim I no. 12), a different manuscript. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"oct. 1474\" \"kabikaj\" \"Sellheim\"",
+        "result": "Own lead rows; catalogue entry on Ms. or. oct. 3629 (another manuscript). No duplicate."
+      },
+      {
+        "query": "decode_search.py \"Staatsbibliothek zu Berlin\" \"Ms. or.\" \"Geheimschrift\"",
+        "result": "Nothing Arabic or from the Berlin Orientabteilung."
+      },
+      {
+        "query": "web: Sellheim \"Ms. or. oct. 1474\" OR \"or. oct. 1474\" Sulaiman al-Garbi Hashiya Mukhtasar al-ma'ani Staatsbibliothek Berlin Qalamos Geheimschrift",
+        "result": "Princeton records that cite Sellheim for other glosses on the Mukhtasar; nothing on the Berlin volume or its f. 1a."
+      },
+      {
+        "query": "web: \"seven seals\" Solomon Islamic manuscript flyleaf \"kabikaj\" protective talisman three strokes ladder four strokes inverted waw",
+        "result": "Graham's paper, the Met essay on amulets, a Penn manuscript with 'ya Kabikaj' on its first leaf; the Seven Seals as a protective series, no item on this manuscript."
+      },
+      {
+        "query": "web: Graham \"Seven Seals of Judeo-Islamic Magic\" symbols order pentagram \"three strokes\" ladder \"four strokes\" \"inverted waw\" mim ha'",
+        "result": "The verse description of the signs: tail-less mim third, ladder fourth, four fingers fifth; order of ha' and waw sometimes exchanged."
+      },
+      {
+        "query": "qalamos.net Solr query for \"Ms. or. oct. 1474\" (one request)",
+        "result": "Redirected to /pow-challenge ('Sicherheitsüberprüfung'); not solved, host left; the leaf itself not seen."
+      }
+    ],
+    "verdict": "not_cipher",
+    "closed": "The line Sellheim queried as 'Geheimschrift (?)' on f. 1a of Berlin Ms. or. oct. 1474 is the series of the Seven Seals of Solomon (ring, three strokes, tail-less mim, ladder, four strokes, cloven ha', waw with a long tail), written left to right and partly repeated, beside the bookworm charm 'ya kabikaj': a protective talisman on a first leaf, with no plaintext behind it. Identified on the printed facsimile (Sellheim II, Tafel 22, Abb. 37) on 20 Dec 2026; the leaf itself was not seen (Qalamos behind a proof-of-work page), and the identification rests on the shapes and their order, not on a published statement about this manuscript."
+  },
+  "3936": {
+    "unvetted": "Seen at native scale and still not identified, so neither not_cipher nor open is written. The three lines on the verso are in letters of Coptic type, not Greek alone: a sign like Coptic fai (a 9-shaped letter with a descender) comes three times in the third line, beside round o, a three-bar sign, m, n, p, r and t forms and short strokes over some letters. I could not read a Coptic or Greek word in them, and cannot tell voces magicae from a short text or from Coptic letter-numerals. A known foreign alphabet used for magic names would be not_cipher, but that needs a reader of Coptic magical texts to transliterate about 55 signs. Next: the Kyprianos database of Coptic magical texts at Wuerzburg (it lists the Genizah piece T-S 12.740 and was not searched for this shelfmark) and G. Bohak, whose Friedberg record ('verso has only 3 lines, with a strange script') is the source of the lead; his catalogue of Cambridge magical fragments (2011) was not opened.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CUDL IIIF, images.lib.cam.ac.uk/iiif/MS-TS-MISC-00010-00090-000-00002.jp2 (verso; native 2747 x 4306 px): whole at 1275 x 2000 px and the written area as a region crop 1800 px wide (above native scale); recto (-00001.jp2) fetched whole at 1285 x 2000 px but not studied. CUDL record JSON read (bare 'Genizah fragment'). No login, no challenge page.",
+      "extent": "Verso: three lines in the upper half of a paper leaf, about 20, 22 and 15 signs; lines 1 and 3 in red ink, line 2 in black and rubbed at its left end. Recto: the Hebrew-script recipes described by the lead, not examined in this pass.",
+      "cipher": "Separate letters with word-like gaps: line 1 in three groups, line 2 in about five, line 3 in three. Shapes of Coptic or Greek uncial type (round o often doubled or tripled, m, n, r, p, t, a three-bar sign, the fai-like sign), a tall wedge at the start of line 1, and small strokes over a few letters as in abbreviations or numerals. No Hebrew gloss, no transliteration and nothing between the lines."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Genizah\", \"Geniza\", \"Taylor-Schechter\": 0 records each; the rows under 'Hebrew' are two alchemical manuscripts at Yale. Not on DECODE.",
+      "tomokiyo": "cryptiana unsolved.htm and crypto.htm searched for Coptic, Geniza, Jewish and magic: the single 'magic' hit is an article title on Philip II; nothing on Genizah magic.",
+      "lasry": "cryptiana GL.htm searched for Coptic, Hebrew, Geniza: no entry.",
+      "edition": "No edition or transcription found. Not in PGP (the lead's finder checked the dump; a web search on the shelfmark returns no PGP page). The Friedberg record quoted by the lead (Bohak: 'Aggressive recipes, angel names. verso has only 3 lines, with a strange script') sits behind the FGP login, which was not used.",
+      "literature": "Web searches of 20 Dec 2026 on the shelfmark and on Greek and Coptic in Genizah magic found: the Wuerzburg Coptic Magical Papyri project (T-S 12.740, a Coptic protective spell from the Genizah, and a post on Judaism and Coptic magic), the Genizah Unit's note on T-S Ar.35.109 (Greek alphabet in Hebrew letters, identified by Bohak), a CUDL record for T-S K24.21 ('magical or medical text in Greek (or Coptic) alphabet'), and O.-P. Saar's 2019 article on Genizah magical documents. None names T-S Misc.10.90."
+    },
+    "key_check": "No key to test. The letters are of a known alphabet, so the question is one of reading, not of a key; no Hebrew-to-Coptic letter equivalence was tried because the transliteration is not safe.",
+    "duplicates": "known.py \"Misc.10.90\" \"T-S Misc\": this lead's own rows; the other T-S Misc hit is the catalogue entry on T-S Misc.22.218, a different fragment. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"Misc.10.90\" \"T-S Misc\"",
+        "result": "Own rows; T-S Misc.22.218 is another fragment."
+      },
+      {
+        "query": "decode_search.py \"Genizah\" \"Geniza\" \"Taylor-Schechter\"",
+        "result": "0 records for each."
+      },
+      {
+        "query": "web: \"T-S Misc.10.90\" OR \"T-S Misc. 10.90\" Genizah magic recipe Greek Coptic letters Bohak",
+        "result": "No page names the shelfmark; T-S K24.21, T-S 12.740 and T-S Ar.35.109 as parallels."
+      },
+      {
+        "query": "web: Bohak \"Greek, Coptic, and Jewish magic in the Cairo Genizah\" Coptic letters fragments list T-S shelfmarks Coptic numerals magical",
+        "result": "The Wuerzburg project pages and its record for T-S 12.740; Bohak's own list not reached."
+      },
+      {
+        "query": "cudl.lib.cam.ac.uk/view/MS-TS-MISC-00010-00090.json",
+        "result": "Title 'Genizah fragment', no description or bibliography."
+      }
+    ]
+  },
+  "3935": {
+    "unvetted": "Seen close to native scale; what it is could not be established, so no verdict. The recto page is about 19 lines of a late, unpractised Hebrew cursive with word spaces, and at least two words seem to stand in clear ('Ya'aqov' in line 1 and 'Rabbi' in line 3, on my reading), which speaks against a substitution over the whole alphabet such as Bohak's T-S NS 70.1. The verso and the facing recto page carry large, slowly drawn cursive letters, written in rows across the sheet that begin alike: they look like a writing exercise. So the leaf may be a learner's copy in a vernacular (Judaeo-Arabic, Judaeo-Persian and Ladino were not told apart by me) and no cipher at all, but I cannot read enough of it to say so, and a not_cipher on an unread text would be a guess. Next: a reader of late Oriental Hebrew cursive (the Genizah Research Unit) to read three lines; the Friedberg 'Cryptic script' record needs an FGP login, which was not used.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CUDL IIIF, images.lib.cam.ac.uk/iiif/MS-TS-NS-00322-00097-000-00001.jp2 and -00002.jp2 (native 5817 x 5070 px): both sides whole at 2000 px, and the written recto page in three region crops 2000 px wide (about 0.73 of native scale; letters 60-80 px high), of which the upper two were read closely. CUDL record JSON read (bare 'Genizah fragment'). No login, no challenge page.",
+      "extent": "A paper bifolium. Recto, left page: about 19 lines of 5 to 7 words, the last lines smaller and crowded, two words struck out (at the start of lines 4 and 12). Recto, right page: four widely spaced lines of large letters, stained. Verso: both pages filled with large letters in rows written at right angles to the fold.",
+      "cipher": "Hebrew cursive letters throughout, no invented signs, no numerals. Recto text: words of two to seven letters divided by spaces, several words recurring with small changes (a group beginning yod-ayin and ending in a tall lamed-like letter comes many times; groups beginning bet-resh-waw-kaf two or three times in lines 12-14), final forms in use, a few points above letters. No gloss, no second hand, nothing between the lines. The large-letter pages repeat the same few letter shapes row after row."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Hebrew\", \"Judaeo-Arabic\", \"T-S NS\": two Yale alchemical manuscripts under Hebrew, 0 for Judaeo-Arabic, and Madrid and Krakow rows matched by accident for 'T-S NS'. Not on DECODE.",
+      "tomokiyo": "cryptiana unsolved.htm searched for Hebrew, Jewish, Geniza, Cambridge: no hit on the page.",
+      "lasry": "cryptiana GL.htm searched for Hebrew, Jewish, Cambridge: no entry in Lasry's list.",
+      "edition": "No edition, transcription or description beyond the Friedberg tag reported by the lead (Language 'Cryptic script', Script 'Unknown'). Not in PGP: a web search on the shelfmark returns neighbouring PGP records (T-S NS 322.130, 322.152) but none for 322.97. CUDL has no description.",
+      "literature": "Web search of 20 Dec 2026 on the shelfmark with 'cryptic script': the Genizah Unit's question-and-answer page on T-S NS J479 (a made-up code with a Hebrew-letter alphabet laid out several times; it mentions Bohak's and Zinger's cipher finds) and PGP's T-S NS 38a.133 ('cryptic text in Arabic script'). Nothing on T-S NS 322.97. Bohak's reading of T-S NS 70.1 (PGP 26158) is reported by the repository as unpublished and was not available to compare."
+    },
+    "key_check": "No key held. The catalogue's note on T-S NS 70.1 describes that cipher as dotted Hebrew letters; this leaf has few dots and seems to have words in clear, so it does not look like the same system. No statistical test was made: the text was not transcribed.",
+    "duplicates": "known.py \"NS 322.97\" \"NS 70.1\": this lead's own rows; T-S NS 70.1 appears in two catalogue entries only as a comparison. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"NS 322.97\" \"NS 70.1\"",
+        "result": "Own rows; NS 70.1 named in other entries as a different cipher."
+      },
+      {
+        "query": "decode_search.py \"Hebrew\" \"Judaeo-Arabic\" \"T-S NS\"",
+        "result": "Nothing from the Genizah."
+      },
+      {
+        "query": "web: \"T-S NS 322.97\" OR \"NS 322.97\" Genizah cryptic script",
+        "result": "No record for the shelfmark; T-S NS J479 and T-S NS 38a.133 as other 'cryptic' fragments."
+      },
+      {
+        "query": "cudl.lib.cam.ac.uk/view/MS-TS-NS-00322-00097.json",
+        "result": "Title 'Genizah fragment', nothing else."
+      }
+    ]
+  },
+  "3934": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CUDL IIIF, images.lib.cam.ac.uk/iiif/MS-TS-AS-00205-00041-000-00001.jp2 (recto) and -00002.jp2 (verso): both sides whole at the server's largest whole-page size (1658 x 2000 and 1651 x 2000 px), and the recto again in four region crops (pct: regions rendered 2000 px wide, above the native 2463 px scale). PGP record 39839 read. No login, no challenge page.",
+      "extent": "Recto: a ruled grid, about 14 rows; on the right four or five narrow columns of one- and two-letter cells, on the left a wide column with a few words in each row; some red marks at the column rules and two or three lines of larger writing above the grid. Verso: faded Hebrew-script lines, some written sideways in short columns.",
+      "cipher": "Not a cipher: a table of numbers written in Arabic abjad letter-numerals. The cells of the narrow columns hold a tens letter alone or a tens letter followed by a units letter, unpointed: read in the crops kaf-dal (24), kaf (20), lam-dal (34), kaf-alif (21) in one column; mim-dal (44), nun-waw (56), nun (50) in the next; kaf-alif, lam-ta' (39) and the like further left. Each two-letter cell I could read begins with one of ya', kaf, lam, mim, nun, which is the mark of sexagesimal figures from 1 to 59 and not of words or of an enciphered text. The wide left column is ordinary Arabic script in short phrases (the word Allah stands in it). This is the layout of an astronomical table or almanac (number columns with a column of remarks). The exact kind of table was not determined: the heading lines are damaged and were not read."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Genizah\", \"Geniza\", \"Taylor-Schechter\", \"abjad\", \"astronom\", \"almanac\": 0 records for each. Nothing from the Genizah on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana unsolved.htm, crypto.htm (fetched 20 Dec 2026) searched for Geniza, Hebrew, abjad, almanac, astrolog: no hit on any of the five words.",
+      "lasry": "cryptiana GL.htm (fetched 20 Dec 2026) searched for Geniza, Hebrew, Arab, abjad: no entry; nothing of Lasry's concerns Genizah tables.",
+      "edition": "No edition. PGP 39839 (read 20 Dec 2026): 'Table of Arabic and Hebrew letters. Symbols and/or letters from other languages may also be present. This fragment may have served as a learning aid but the arrangement of letters and symbols seems too complex for that to be the case. Further examination required'; no transcription, no scholarship record. The CUDL record is the bare 'Genizah fragment'.",
+      "literature": "B. R. Goldstein and D. Pingree, 'Astrological Almanacs from the Cairo Geniza', JNES 38 (1979), 153-175 and 231-256, is the study of Genizah almanac tables (twelfth century, Muslim calendar); a web search of 20 Dec 2026 found the articles' records but not their text, and their list of shelfmarks was not opened, so whether T-S AS 205.41 is among them is not known. No publication naming this fragment was found."
+    },
+    "key_check": "No key applies. The test made was the abjad one: in the legible two-letter cells the first letter is a tens letter (ya', kaf, lam, mim, nun) and the second a units letter, and single-letter cells are tens (kaf, nun); that is a number table. No cell was found that breaks the pattern, but the worn cells of the lower rows were not all read.",
+    "duplicates": "known.py \"AS 205.41\" \"39839\": only this lead's own rows. The sibling lead named in its verify field (T-S Ar.39.472) is another fragment. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"AS 205.41\" \"39839\"",
+        "result": "Own lead rows only."
+      },
+      {
+        "query": "decode_search.py \"abjad\" \"astronom\" \"almanac\"",
+        "result": "0 records for each term."
+      },
+      {
+        "query": "web: \"T-S AS 205.41\" OR \"AS 205.41\" Genizah table Arabic letters almanac abjad numerals",
+        "result": "The PGP record in its four languages ('List or table'); no other mention of the fragment."
+      },
+      {
+        "query": "web: Goldstein Pingree \"astrological almanacs from the Cairo Geniza\" Arabic script abjad numerals table columns layout fragments T-S list",
+        "result": "JNES 38 (1979) parts 1 and 2 and library records of almanac fragments they publish; the article text not reached."
+      },
+      {
+        "query": "geniza.princeton.edu/en/documents/39839/ and cudl.lib.cam.ac.uk/view/MS-TS-AS-00205-00041.json",
+        "result": "PGP description as quoted under edition; CUDL has no description."
+      }
+    ],
+    "verdict": "not_cipher",
+    "closed": "T-S AS 205.41 recto is a ruled table of numbers in Arabic abjad letter-numerals (cells such as kaf-dal 24, lam-dal 34, mim-dal 44, nun-waw 56, each two-letter cell a tens letter plus a units letter) with a column of short Arabic remarks: an astronomical or almanac-type table, not an enciphered text. That is why the 'letter groups' are not word-like. Seen 20 Dec 2026 on the CUDL scan at and above native scale. The identification is mine, from the cell readings; no catalogue or publication states it, and the precise table type is not settled. Nothing on either side is a cipher."
+  },
+  "3856": {
+    "unvetted": "Seen at native scale; the script is still not identified, so it is not shown to be a cipher and no verdict is written. What the image adds: the four lines are mostly separate short signs, not a joined cursive, with no word spaces, from a small set of shapes (single and paired upright strokes, a three-bar E-like sign, a 3-like sign, an omega-like sign, small rings, hooks), and below them a few short groups, two of them with a stroke ruled over them like totals. Rows of strokes with ruled-over groups look more like figures or tallies than like prose, which agrees with PGP's 'perhaps a shorthand or numerical notation'; a foreign documentary cursive is the other candidate. Not tested against any table: Coptic (zimam) numerals, siyaq, and the Pahlavi documentary hand of the papyri and parchments from Egypt (Weber, Corpus Inscriptionum Iranicarum) should be tried first. Blocker: a palaeographer's identification, or those sign tables; no publication of the leaf was found.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CUDL IIIF, images.lib.cam.ac.uk/iiif/MS-OR-01080-00006-00012-000-00001.jp2 (recto) and -00002.jp2 (verso): both whole at the server's largest whole-page size (1316 x 2000 and 1323 x 2000 px), and the written upper third of the recto as a region crop 1800 px wide. PGP record 19773 and the CUDL record JSON read. No login, no challenge page.",
+      "extent": "Recto: four full lines at the head of a parchment leaf, then three or four short groups in the middle and a detached pair of ringed signs; a pen-drawn floral ornament at the lower left edge. Verso: blank apart from stains and the pencilled shelfmark.",
+      "cipher": "Dark ink, a slanting hand. The lines run the full width without spaces; the signs lean to the right and many are bare strokes in ones, twos and threes between the E-, 3- and omega-like signs. Two of the short groups below have a stroke ruled over them. No Hebrew or Arabic letter could be made out, no gloss stands beside the lines and the verso has no text."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Or.1080\", \"Pahlavi\", \"parchment\": the 'Or.1080' rows are Mary Queen of Scots pieces in Paris matched by accident; 0 for the other two. Not on DECODE.",
+      "tomokiyo": "cryptiana unsolved.htm and crypto.htm searched for Geniza, shorthand, Pahlavi, Persian: no hit on the four words.",
+      "lasry": "cryptiana GL.htm searched for Cambridge, Geniza, Persian, shorthand: no entry.",
+      "edition": "PGP 19773 (read 20 Dec 2026): 'Four lines in a mysterious script, perhaps a shorthand or numerical notation. On parchment. Contains a floral motif, perhaps for embroidery. Needs examination'; language 'Unidentified language and script'; provenance 'Probably Geniza'; no transcription. CUDL: 'Genizah fragment' only.",
+      "literature": "Web searches of 20 Dec 2026: the shelfmark with shorthand, Pahlavi, siyaq and numerals returns only the PGP record and unrelated Or.1080 leaves; a search for Middle Persian documents among Genizah fragments returns the Encyclopaedia Iranica article on Pahlavi papyri (as summarised by the search: Egypt, 619-629, some on parchment, collections in Vienna, Berlin, Oxford) and no Cambridge item. Nothing published on this leaf."
+    },
+    "key_check": "No key and no sign table was applied; the sign set was not matched to any numeral or script table (see the reason given under unvetted).",
+    "duplicates": "known.py \"Or.1080 6.12\" \"19773\": this lead's own rows and the README of the pass of 25 Nov that left it unvetted. No duplicate.",
+    "searches": [
+      {
+        "query": "known.py \"Or.1080 6.12\" \"19773\"",
+        "result": "Own rows and the earlier vetting README."
+      },
+      {
+        "query": "decode_search.py \"Or.1080\" \"Pahlavi\" \"parchment\"",
+        "result": "Accidental Paris matches; nothing relevant."
+      },
+      {
+        "query": "web: \"Or.1080 6.12\" OR \"Or. 1080 6.12\" Cambridge Genizah parchment mysterious script shorthand Pahlavi OR siyaq OR numerals",
+        "result": "The PGP record only."
+      },
+      {
+        "query": "web: Pahlavi Middle Persian cursive document parchment found among Cairo Genizah fragments Cambridge University Library Sasanian occupation Egypt Weber",
+        "result": "Iranica on Pahlavi papyri; no Cambridge Genizah item named."
+      },
+      {
+        "query": "geniza.princeton.edu/en/documents/19773/",
+        "result": "Description as quoted under edition; no transcription or scholarship record."
+      }
+    ]
+  }
+}
