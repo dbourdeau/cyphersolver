@@ -41,5 +41,5 @@ cipher symbols long and seen at full size. The block records:
 - `key_in_volume` / `key_held`.
 - `duplicates`.
 
-Rows with a decipherment get `read` or `partly_read`. Do not touch git, `leads.json`, `catalogue.json` or any file
+Rows with a decipherment get `read` or `partly_read`. Use one Chrome tab only, no tab floods. Do not touch git, `leads.json`, `catalogue.json` or any file
 outside this folder.
