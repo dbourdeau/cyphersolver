@@ -154,4 +154,4 @@ comma-separated cipher noted in leads 3980 and 3991 (Camerarius volumes, Munich)
 - `dlq.sh`, `sheets.py`: download queue and contact sheets.
 - `build_candidates.py`: writes `candidates.json` and `key_leads.json`.
 
-Images are in a scratch folder outside the repo (`C:\Users\Muthana\ciphers\scratch\riksarkivet\`), not committed.
+Images are in a scratch folder outside the repo (a local scratch folder), not committed.
