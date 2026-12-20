@@ -828,9 +828,34 @@ def pack_leaf_meshes():
         binf.write_bytes(verts.tobytes() + idx.tobytes())
         meta.write_text(json.dumps({'v': len(verts) // 4, 'i': len(idx), 'leaves': leaves}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
+def compress_reader_meshes():
+    """Store coordinate deltas for the two large manuscripts. Keep the original
+    binary for older readers. Each field starts at zero and wraps at 16 bits."""
+    import array, gzip, sys
+    for folder in (HERE / 'library', HERE / 'library' / 'voynich'):
+        src = folder / 'leaf-meshes.bin'
+        meta = folder / 'leaf-meshes.meta.json'
+        dest = folder / 'leaf-meshes.delta.gz'
+        if not src.exists() or not meta.exists():
+            continue
+        if dest.exists() and dest.stat().st_mtime >= max(src.stat().st_mtime, meta.stat().st_mtime):
+            continue
+        n = json.loads(meta.read_text(encoding='utf-8'))['v'] * 4
+        raw = array.array('H', src.read_bytes())
+        if sys.byteorder == 'big': raw.byteswap()
+        packed = array.array('H')
+        for field in [raw[k:n:4] for k in range(4)] + [raw[n:]]:
+            prev = 0
+            for value in field:
+                packed.append((value - prev) & 65535)
+                prev = value
+        if sys.byteorder == 'big': packed.byteswap()
+        dest.write_bytes(gzip.compress(packed.tobytes(), compresslevel=6, mtime=0))
+
 def build_library():
     refresh_shelf()
     pack_leaf_meshes()
+    compress_reader_meshes()
     path = HERE / 'library' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
