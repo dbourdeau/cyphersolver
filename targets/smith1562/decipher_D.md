@@ -103,6 +103,12 @@ R9253, f.166 middle. CSP vol. 7 no. 806.
 (1) and (2) as far as "rid of him" are read and agree with CSP no. 806 almost word for word. The tail of (2) and (3) are
 tentative.
 
+Re-check 20 Dec 2026 (full-resolution image, key word list, KEY.md "Word list values"): (2) `ξ {⊔8:L A: ẗ 2:9:⊢̈L ! T Enos
+·o ⩓10·` = [?He] laye all this tyme in the Ambassador of Scotlands (the cipher has ! = in, not "with");
+`ḣ ꟿ̲ a· 1 Ꞇ̇` = [?here] who, as I think; `·A a·: a· a· ε̇ γ66:{ξ ·A Ẅ⊔ T J̣ X{⊔ξ` = and […] as […] [?he] could, and […] […]
+is glad; `1 ṙ 6:4ξL6·{{⊔3ξ n̄ Ꞇ̣ :b ϖ6:⊢̈L 8·⊢̈⊔{{ L6·7·⊓4ξ / w: :a 1 ⊢̈⊔6·6:L{` = I can understand no [?thing] by Hume
+small errand, whereat I marvel; (3) `96·6γ6:6·Lξ` = procured. The reading is no12_reading.md.
+
 ## Letter D5: Smith to Cecil, Arles 22 Nov 1564
 R9253, f.166. CSP vol. 7 no. 808 ("a few words in cipher").
 
