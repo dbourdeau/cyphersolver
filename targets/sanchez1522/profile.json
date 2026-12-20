@@ -516,6 +516,36 @@
         "image_quality": "good",
         "notes": "76 cipher lines (ff. 107r-108r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 105r-105v are a separate letter in clear of the same date, not transcribed (first and last lines and its postscript in R9638_clear.txt); clear date and postscript of the cipher letter there too. Code groups with a closed-bowl b written bum, buc, beg ... (decoded as v, marked)"
       }
+    },
+    {
+      "id": "R9633",
+      "read": "not read",
+      "shelfmark": "RAH, Signatura 9/26, f. 4-7 (DECODE R9633)",
+      "date": "unknown (postscripts 'a iiij' and 'a v del dicho')",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 8,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 4373,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9633_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "207 cipher lines (ff. 4r-7v) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. Clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' (f. 7r) and 'Cerrada a v del dicho y oy e recebido una carta del Rey de Ungria' (f. 7v); the month is not named (R9633_clear.txt)."
+      }
     }
   ],
   "system": {
@@ -1259,6 +1289,24 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9633 (unknown (postscripts 'a iiij' and 'a v del dicho'), ff. 4r-7v, not calendared) transcribed sign by sign by an AI sub-agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 207 cipher lines, 4,373 tokens (R9633_signs.txt); clear passages in R9633_clear.txt. Blind to the key, not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9633 decoded with dec2026/decode_signs2.py (R9633_decode.txt) and read (R9633_reading.txt, R9633_en.md): 1,032 of 1,755 cipher words sure (58.8%). Under 60%: decoded, not read, not counted. Date proposed from content only (early Sept 1522).",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1824,6 +1872,34 @@
           "note": "R9638_reading.txt read line by line from R9638_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 441 sure, 126 probable, 75 probable after one relabelled sign, 1 restored, 79 unresolved of 722 cipher words = 61.1% sure (dec2026/count_strict.py). 107r.02-28, 107v.06-12 and 107v.16-108r.19 build; 107r.01-02, 107r.05-09 in patches, 107r.26, 107r.29-107v.05, 107v.13-16 and 108r.13 do not. Relabel classes as in the other Part B records, plus & as e twice; b->v groups probable. Checked against Bergenroth's abstract (CSP 487) for sense only."
         },
         "note": "Counted (over 60% sure); the clear letter ff. 105r-105v is not counted."
+      },
+      {
+        "doc": "R9633",
+        "label": "R9633, Venice, 1522, postscripts of the 4th and 5th (month not named) (RAH Salazar 9/26 ff. 4r-7v)",
+        "transcription": [
+          "R9633_signs.txt",
+          "R9633_clear.txt"
+        ],
+        "decryption": [
+          "R9633_decode.txt"
+        ],
+        "reading": "R9633_reading.txt",
+        "translation": "R9633_en.md",
+        "state": "decoded, not read",
+        "language": "es",
+        "summary": "Sánchez to Charles V: the Venetians tell Sánchez and the English ambassador that the treaty of London lapsed with Leo X's death and that they will not join against France before peace with the Emperor; the French envoy's request; Sánchez's letter to the ambassador in England; the English envoy, a 'pensioner' of the Venetians at 1,000 ducats a year; troops in the Bresciano and at Verona; the Pope's letters; goods and galleys held in England. Date not given in clear beyond the 4th and 5th; the content suggests early September 1522 (a proposal, not checked). Not in CSP Spain 2.",
+        "cipher_words": 1755,
+        "holes": 723,
+        "read_share": 0.588,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9633_reading.txt read line by line from R9633_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 1032 sure, 355 probable, 158 probable after one relabelled sign, 1 restored, 209 unresolved of 1,755 cipher words = 58.8% sure (dec2026/count_strict.py). 4r.20-4v.20, 5r, 5v.03-6r.03, 6r.10-6v.26, 7r.01-18 and 7v.01-16 build; 4r.01-03, 4r.21-24, 4v.21-22, 4v.26, 6r.04-05, 6r.16-17, 7r.19-20, 7v.17, 7v.21-22 do not. Under 60% sure: decoded, not read, not counted."
+        },
+        "note": "Not counted: under 60% sure (58.8%), so decoded, not read."
       }
     ],
     "key_file": [
