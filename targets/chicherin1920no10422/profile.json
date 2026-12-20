@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "chicherin1920no10422",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Central Military Archive of the Military Historical Bureau, Warsaw, Polish High Command Division II, I.301.8.660 part 5, f. 700, PDF p. 140 lower, and part 6, f. 701, PDF p. 1 (Toruń blue 4076)",
       "date": "8 December 1920",
       "year": 1920,
@@ -66,7 +66,8 @@
     "human_role": "Andrew Beling directed the work with AI agents; no person has checked a letter against the scan.",
     "models": [
       "Claude Opus 5.5 (fit, reading, blind second reading)",
-      "GPT-6.2 Sol (transcription, 12 Dec 2026)"
+      "GPT-6.2 Sol (transcription, 12 Dec 2026)",
+      "Claude Opus 5.5 (letter review: builder and three separate blind readers)"
     ],
     "prior_solution": {
       "exists": "unknown",
@@ -112,12 +113,18 @@
     {
       "date": "2026-12-20",
       "kind": "reading",
-      "what": "First reading 15 literal of 77 words after settling doubtful letters on the scan after settling doubtful letters on the scan after settling doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
+      "what": "First reading, 16 literal of 77 words after two reviews of doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Exemplar review of every blocking and unreadable letter at full resolution, two blind calls under a stamped rule; 8 letters changed, none in 15 control groups.",
+      "result": "worked"
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "read with known key",
     "method_basis": "Ciphertext-only. Annealing over column orders and over the placement of reception losses, at the cell count given by the indicator, scored by a Russian four-gram model in the Polish copies' Latin transliteration. The model was trained only on the text layer of Dokumenty vneshnei politiki SSSR vol. III (pages 1-599; pages 600 and later held out for test plants) and the frozen Russian Wikipedia sample of targets/stomoniakov1921, blurred for 13% Morse noise (recovery/build_lm.py, lm_noisy.bin sha256 0b4e87f7d8ecc512). No plaintext of this message entered the search. The order is the family-12 order recovered from dispatch 360 (targets/chicherin1920no360).",
@@ -127,10 +134,10 @@
     "contribution": [
       "transcription"
     ],
-    "fraction_read": 0.194805,
+    "fraction_read": 0.207792,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "15 literal lexical words of 77 in evidence/reading.tsv; 16 restorations and 46 unresolved words count as holes; separators and stops excluded.",
+    "fraction_read_source": "16 literal lexical words of 77 in evidence/reading.tsv; 15 restorations and 46 unresolved words count as holes; separators and stops excluded.",
     "verification": [],
     "credits": [
       {
@@ -156,6 +163,11 @@
       }
     ],
     "gaps": [
+      {
+        "item": "Letters the restored words still change",
+        "blocker": "needs-physical-access",
+        "detail": "24 letters in evidence/remaining-letters.tsv: 20 reception errors (5 fitted losses), 3 image-limited, 1 ambiguous on the scan. A second reception or the sender's copy would settle them."
+      },
       {
         "item": "Placement of the fitted losses",
         "blocker": "needs-physical-access",
@@ -183,9 +195,9 @@
         ],
         "reading": "reading-ru.md",
         "translation": "translation.md",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "ru",
-        "summary": "On the Sovietisation of Armenia: Moscow regards it with reserve before an accomplished fact; part of the Dashnaks with Dro at their head went over to Soviet power; a revolutionary committee; the Armenian peasants themselves; detachments of communists. Read in part.",
+        "summary": "On the Sovietisation of Armenia: Moscow regards it with reserve before an accomplished fact; part of the Dashnaks with Dro at their head went over to Soviet power; a revolutionary committee; the Armenian peasants themselves; detachments of communists.",
         "cipher_words": 77,
         "holes": 63,
         "read_share": 0.194805

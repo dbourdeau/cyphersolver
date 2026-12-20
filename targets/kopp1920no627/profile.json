@@ -66,7 +66,8 @@
     "human_role": "Andrew Beling directed the work with AI agents; no person has checked a letter against the scan.",
     "models": [
       "Claude Opus 5.5 (fit, reading, blind second reading)",
-      "GPT-6.2 Sol (transcription, 12 Dec 2026)"
+      "GPT-6.2 Sol (transcription, 12 Dec 2026)",
+      "Claude Opus 5.5 (letter review: builder and three separate blind readers)"
     ],
     "prior_solution": {
       "exists": "unknown",
@@ -112,8 +113,14 @@
     {
       "date": "2026-12-20",
       "kind": "reading",
-      "what": "First reading 55 literal of 142 words after settling doubtful letters on the scan after settling doubtful letters on the scan after settling doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
+      "what": "First reading, 64 literal of 142 words after two reviews of doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Exemplar review of every blocking and unreadable letter at full resolution, two blind calls under a stamped rule; 20 letters changed, none in 15 control groups.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -128,10 +135,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.387324,
+    "fraction_read": 0.450704,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "55 literal lexical words of 142 in evidence/reading.tsv; 59 restorations and 28 unresolved words count as holes; separators and stops excluded.",
+    "fraction_read_source": "64 literal lexical words of 142 in evidence/reading.tsv; 50 restorations and 28 unresolved words count as holes; separators and stops excluded.",
     "verification": [],
     "credits": [
       {
@@ -157,6 +164,11 @@
       }
     ],
     "gaps": [
+      {
+        "item": "Letters the restored words still change",
+        "blocker": "needs-physical-access",
+        "detail": "86 letters in evidence/remaining-letters.tsv: 55 reception errors (10 fitted losses), 15 image-limited, 16 ambiguous on the scan. A second reception or the sender's copy would settle them."
+      },
       {
         "item": "Placement of the fitted losses",
         "blocker": "needs-physical-access",
