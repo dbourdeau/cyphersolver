@@ -74,7 +74,7 @@
       "Google Gemini"
     ],
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-20"
   },
   "solution": [
     {
@@ -112,10 +112,10 @@
       "key confirms",
       "historical consistency"
     ],
-    "fraction_read": 0.8082,
+    "fraction_read": 0.8219,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "59 of 73 cipher words literal in reading.md (excluding transmitted stops and clear envelope).",
+    "fraction_read_source": "60 of 73 cipher words literal in reading.md after blind digit-plate verification (excluding transmitted stops and clear envelope).",
     "credits": [
       {
         "who": "agp1p7",
@@ -128,6 +128,12 @@
         "role": "key or decipherment used",
         "date": "2026-12-14",
         "note": "Reused frozen SWET dinome table (key.tsv), decimal indicator table, and order bank from targets/swet1921/ unchanged."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-19",
+        "note": "Independent decode and blind digit-plate verification (2 controls right) on groups 25, 42, 76, 95, and 99 (PR #2799)."
       }
     ],
     "texts": [
@@ -143,6 +149,18 @@
         "summary": "Continuation of dispatch 91 (Michalski via Kopp): Dąbski declines the Berlin post, Witos’s party withdraws from the Polish government, Steczkowski departs, the cabinet will resign after Treaty of Riga ratification, and the Supreme Council’s Upper Silesia decision is expected in early May."
       }
     ],
-    "first_break": false
+    "first_break": false,
+    "gaps": [
+      {
+        "item": "Group 42 (70458 -> домбс[ки]й)",
+        "blocker": "illegible",
+        "detail": "Blind digit plate (bdudout) confirms 7 on the paper intercept; Dąbski remains a restoration from diplomatic context."
+      },
+      {
+        "item": "Transmission/enciphering slips and ?2164 (12 remaining marked words: девя[но]сто, [и], француз[с]ких, по[ст], [по]сла, отказыва[ется], [ехать], давление[м], окон[ча]тельно, уд[алится], ратификаци[и], ож[и]дается; plus abbreviated польпра)",
+        "blocker": "illegible",
+        "detail": "One omitted leading digit (-2164) and minor radio/enciphering slips on the Polish intercept; explicitly bracketed in reading.md."
+      }
+    ]
   }
 }
