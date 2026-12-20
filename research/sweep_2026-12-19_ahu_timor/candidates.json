@@ -1,0 +1,38 @@
+[
+ {
+  "year": 1703,
+  "date": "29 Sep 1703",
+  "title": "Governor António Coelho Guerreiro to King Pedro II, Lifau (Timor): letter partly in cipher, with the contemporary clear copy ('Copia da carta') and a marginal decipherment",
+  "correspondents": "António Coelho Guerreiro (governor and captain-general of Timor and Solor) → King Pedro II of Portugal (via the Conselho Ultramarino)",
+  "place": "Lifau, Timor",
+  "language": "Portuguese",
+  "region": "Portugal",
+  "period": "1701-1800",
+  "shelfmark": "Arquivo Histórico Ultramarino (Lisbon), PT/AHU/CU/083/0001/00015 (AHU_CU_TIMOR, Cx. 1, D. 15), Anexo 2",
+  "folio_note": "digitarq images m0073-m0089 (ciphered original, mixed clear/cipher; marginal gloss on m0073), m0091-m0100 (full clear copy); 218 images in the dossier",
+  "cls": "A",
+  "status": "Existing decipherment, offered for the key and the system, not as an unread letter. The archive filed a contemporary clear copy of the whole letter with it (digitarq notes 'Anexa outra carta com a tradução'), and a marginal hand in brown ink deciphers part of the opening page (m0073). System seen on the images: homophonic substitution, exactly two homophones per letter (e.g. a = 61/2x, e = 42/9n, o = 10/im), symbols are 1-2 digit numbers and digit-letter pairs (2x, h4, 9n, b2, vl), every 3-digit number is a null, groups separated by dots and mixed into clear text. Key (76 groups, 23 letters) rebuilt from the clear copy on m0073, m0074, m0077 and measured once on a held-out part (m0082-m0083, 46 passages, 385 reference letters): 0.940 character agreement against 0.338 for the best of 200 shuffled keys (words 0.787, reported only). The freeze of this measure stayed on the contributor's machine (convention of #1014 not met), so treat it as a replay-checkable measure, not as a vetted result. Small departures of the cipher from the copy (e.g. 'vim' for 'vinha'). Not in DECODE (searches Timor, Ultramarino, Guerreiro, 2 Nov 2026 and again 19 Dec 2026: 0 records). About 60% of the cipher pages (m0078-m0081, m0084-m0089) are not transcribed.",
+  "why": "A Portuguese colonial cipher of the start of the Lifau government with a ready plaintext-ciphertext pair, which gives the key of this c. 1703 system and a base for finding other pieces in it.",
+  "importance": 3,
+  "solvability": 5,
+  "difficulty": 1,
+  "score_note": "Brice Dudout with Claude agents, held-out measure of 2 Nov 2026 (target folder timor-1703, pull request timor1703). Reported in issue #218 (2 Nov 2026), re-formatted here as asked there.",
+  "verify": "Open the digitarq record and look at m0073-m0089 (cipher) and m0091-m0100 (clear copy); compare with Leitão, 'Vinte e oito anos de história de Timor (1698 a 1725)', 1952, and Boxer 1940, not checked in print.",
+  "source": "Arquivo Histórico Ultramarino sweep (Timor 1703)",
+  "links": [
+   {
+    "label": "digitarq record, AHU_CU_TIMOR Cx. 1 D. 15",
+    "href": "https://digitarq.arquivos.pt/documentDetails/8c14754c2f4642ca8351cc3540cc7048"
+   },
+   {
+    "label": "issue #218 (report of 2 Nov 2026)",
+    "href": "https://github.com/dbourdeau/cyphersolver/issues/218"
+   }
+  ],
+  "seen": "image",
+  "access": "image",
+  "needs_archive_scan": "no",
+  "access_note": "Images of the whole dossier (218) are served freely by digitarq (no login); no explicit reproduction licence is stated on the record, so none are copied into the repository.",
+  "prior_art": "Existing decipherment (period clear copy and marginal gloss), so no new reading is claimed. Checked 2 Nov 2026 and 19 Dec 2026: catalogue.json, research/leads.json, targets/ (no entry before issue #218); DECODE keyword search (0 records); Cryptiana and web search (nothing on Timor 1703); no published study of the cipher found. Not consulted in print: Boxer 1940, Leitão 1952, 'Livro de Rezão' 1956, Vilas Boas Tavares 2018 (the contents of the letter may be printed there)."
+ }
+]
