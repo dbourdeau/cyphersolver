@@ -1,0 +1,255 @@
+{
+ "2222": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "EME Digitális Archívum (eda.eme.ro, public, no login), PDF of Teleki Mihály levelezése I (ed. Gergely, 1905), handle 10598/12659, PDF page 249 = printed p. 221 (letter no. 191 runs pp. 220-221), page scan rendered at 1151 px across the octavo page (the native scan is 685 px; printed type, every character legible).",
+   "extent": "One clear Hungarian letter, Ebesfalva, 6 July 1658, Kata Bornemisza to Mihály Teleki, about 60 printed lines. The cipher is four code groups quoted inside the clear text on p. 221: '020, 550207, 4y04, 9100'. Nothing else on pp. 220-221 is in cipher or set in the italics the edition uses for deciphered passages.",
+   "cipher": "Kata writes that she could not read all of Teleki's last letter because the signs are not in the key he left her: 'Ezek azok az kiket nem tudtam: 020, 550207, 4y04, 9100, ezek nincsenek nálam'. The editor's footnote 1 at '9100' reads 'Megfejtetlen titkos írásjelek' (undeciphered secret signs); the preface (p. XI) says undeciphered passages are printed in their original form. So the four groups are Teleki's own code groups, copied back by Kata, with no reading in print."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Bornemisza\" and \"Teleki\" (20 Dec 2026): no Bornemisza record; 'Teleki' gives R4830-R4834, private ciphertexts of 1650-1690 in the Cluj Reformed archive (Pokoly-Nagy G2 506), not this printed letter of 1658.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Bornemisza, Teleki, Transylvania and Hungary: only Matthias Corvinus items and a citation of Láng's book; nothing on the Teleki correspondence of 1658.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Teleki, Bornemisza and Hungary: one Philip II item mentioning aid to Transylvania; no Teleki cipher and no Lasry work on these letters.",
+   "edition": "Teleki Mihály levelezése I no. 191 is the edition, opened at pp. 220-221 (PDF pp. 248-249): the four groups are printed bare with footnote 'Megfejtetlen titkos írásjelek'. The 1659 Bornemisza letter (no. 354, lead 2286, closed read) is printed deciphered in italics, but the edition prints no key table, so it gives no values for these four groups.",
+   "literature": "Láng Benedek, Titkosírás a kora újkori Magyarországon (2015, MTA doctoral thesis PDF real-d.mtak.hu/922), repertory p. 272 (PDF): 'C.Bor.01 ... magyar, megfejtetlen, részleges'; p. 95 n. 119 and p. 145 n. 68 cite the letter as a recipient lacking the key. Web search (Bornemisza Kata, Teleki, 1658, Ebesfalva, '550207') found no decipherment."
+  },
+  "key_check": "No key tested. The groups are from Teleki's own 1658 code with Kata, which she says she did not have in full. The edition deciphers her 1659 letter (no. 354) but prints no table. The Teleki keys of 1678 in targets/teleki1678 (K1-K4, H15) are 20 years later and a letter cipher of two-digit numbers; '550207' and '4y04' do not fit them, so they were not applied.",
+  "key_held": "targets/teleki1678/key.tsv (K1-K4 and the Hegedűs H15 values, 1678 letters): a different period and system; not applied to these four groups. No 1658 Teleki-Bornemisza table is held here or in print.",
+  "duplicates": "known.py \"Bornemisza Kata\" \"C.Bor.01\" and \"Bornemissza Kata\" (20 Dec 2026): only this lead and lead 2286 (the 1659 letter, Teleki I no. 354, a different document). targets/: only teleki1678 (catalogue 2218, letters of Jan-Mar 1678). Open issues and pull requests (all fetched 20 Dec 2026) and a search for 2222 and Bornemisza: none names this letter.",
+  "searches": [
+   {
+    "query": "EME Teleki I PDF text search '550207|4y04' and page images pp. 220-221",
+    "result": "Only p. 221: four groups printed bare in the clear letter, footnote 'Megfejtetlen titkos írásjelek'."
+   },
+   {
+    "query": "Láng 2015 thesis PDF search 'C.Bor.01'",
+    "result": "Repertory p. 272: megfejtetlen; pp. 95 and 145 cite the passage; no reading."
+   },
+   {
+    "query": "web: Bornemisza Kata Teleki Mihály 1658 Ebesfalva levél '550207' titkos",
+    "result": "No decipherment or study of the groups; a 2025 Cluj thesis on the Bornemisza sisters (title only)."
+   },
+   {
+    "query": "decode_search.py Bornemisza / Teleki; known.py Bornemisza Kata, C.Bor.01",
+    "result": "No DECODE record of this letter; only leads 2222 and 2286 in the repository."
+   }
+  ],
+  "verdict": "open",
+  "note": "The open cipher is very small: four code groups quoted by the recipient, and no key. The earlier session held it back for that reason; that is a choice for the maintainer, not a missing check."
+ },
+ "2220": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "EME Digitális Archívum (eda.eme.ro, public, no login), PDF of Teleki Mihály levelezése II (ed. Gergely, 1906), handle 10598/13971, PDF pages 634-636 = printed pp. 614-616 (letter no. 417), page scans rendered at 1150 px across the octavo page; printed type, every character legible.",
+   "extent": "One clear Hungarian letter, Kővár, 24 September 1663, Mihály Teleki to Márton Kászoni, about 55 printed lines and a postscript, printed from a contemporary copy ('Egykorú kézirat', Miss. 745). The cipher is two words on p. 615: '02gba4bc gng4g6fn' (16 signs). The lead's '3 printed pages, partly cipher' overstates it: the rest of pp. 614-616 is clear.",
+   "cipher": "On p. 615, after 'Kegyelmednek in paribus elküldtem.', the edition prints '02gba4bc gng4g6fn' in italic type, with footnote 1 'Megfejtetlen titkos írás' (undeciphered secret writing). Letters mixed with digits 0, 2, 4, 6, two groups of eight. No reading is given anywhere in the letter or its notes."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Kaszoni\" (0 records) and \"Teleki\" (R4830-R4834, Cluj Reformed archive private ciphertexts, not this 1663 letter), 20 Dec 2026.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Kászoni, Teleki and 1663: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Teleki, Kászoni, Transylvania: no item on this correspondence.",
+   "edition": "Teleki Mihály levelezése II no. 417, pp. 614-616, opened in full: the two words are printed undeciphered with footnote 'Megfejtetlen titkos írás'; the edition's preface rule is that deciphered passages are printed in plain words in italics, so nothing here was read.",
+   "literature": "Láng Benedek, Titkosírás a kora újkori Magyarországon (2015, MTA doctoral thesis PDF real-d.mtak.hu/922), repertory p. 278 (PDF): 'C.Tel.81 ... Teleki 2. 614-616. p., 417. sz., magyar, megfejtetlen'. Web searches for the letter and for the exact strings found no decipherment."
+  },
+  "key_check": "No key tested. The groups look like a letter cipher in which some letters are replaced by digits (0, 2, 4, 6), but no table for Teleki and Kászoni in 1663 is held here, on DECODE or in the edition. The 1678 keys in targets/teleki1678 are pure number ciphers of another period and do not apply.",
+  "duplicates": "known.py \"Kászoni\" (no hits), \"C.Tel.81\" and \"Teleki 2\" (only this lead), 20 Dec 2026. targets/: only teleki1678 (1678 letters, other documents). Open issues and pull requests (fetched 20 Dec 2026) and a search for 2220: none names this letter.",
+  "searches": [
+   {
+    "query": "EME Teleki II PDF text search 'Kászoni Mártonnak' and page images pp. 614-616",
+    "result": "Letter no. 417 found; only '02gba4bc gng4g6fn' in cipher, footnote 'Megfejtetlen titkos írás'."
+   },
+   {
+    "query": "Láng 2015 thesis PDF search 'C.Tel.81'",
+    "result": "Repertory p. 278: megfejtetlen."
+   },
+   {
+    "query": "web: 'Teleki Mihály levelezése' titkosírás megfejtés Kászoni 1663",
+    "result": "Only Hegedűs 2020 (a 1678 letter to Rhédey) and Láng's book; nothing on the Kászoni letter."
+   },
+   {
+    "query": "web: exact strings '02gba4bc' OR 'gng4g6fn'",
+    "result": "No page carries either string."
+   }
+  ],
+  "verdict": "open",
+  "note": "Very short: two cipher words (16 signs) in a clear letter, no key."
+ },
+ "2221": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "EME Digitális Archívum (eda.eme.ro, public, no login), PDF of Teleki Mihály levelezése IV (ed. Gergely, 1908), handle 10598/15463, PDF pages 452-457 = printed pp. 422-427 (letter no. 309 and the annexed copy), page scans rendered at 2281 px across the page; printed type, every character legible.",
+   "extent": "Kende Gábor's letter, Cseke, 2 Feb 1669 (pp. 422-424), is entirely in clear Hungarian, with no cipher and no italic deciphered passage. The edition annexes (pp. 424-426) the copy of Teleki's answer in clear, endorsed 'Reájegyezve: 1669 17. Februarii 27. 4. 72. 31. 5., 17. 85. 12. 98. 27. írt levél páriája' (Baló László's hand, Miss. 1049). The only cipher is those ten numbers (two words, split by the comma). The lead's 'long letter in cipher, five pages' is wrong.",
+   "cipher": "Ten numbers on p. 426, '27. 4. 72. 31. 5., 17. 85. 12. 98. 27.', standing where the endorsement names the addressee of the letter of 17 Feb 1669 ('copy of the letter written to ...'). Footnote 1: 'Megfejtetlen titkos írás'. 27 occurs twice; values run 4-98. No reading in the edition."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Kende\" (0 records) and \"Teleki\" (R4830-R4834, Cluj Reformed archive, not this item), 20 Dec 2026.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Kende, Teleki, 1669: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Kende, Teleki and Hungary: nothing on the 1669 correspondence.",
+   "edition": "Teleki Mihály levelezése IV no. 309 opened at pp. 422-427: the letter is clear; the ten numbers of the endorsement are printed bare with 'Megfejtetlen titkos írás'. Láng's 'megfejtetlen' for C.Ken.01 refers to these numbers, not to a ciphered letter.",
+   "literature": "Láng Benedek, Titkosírás a kora újkori Magyarországon (2015, MTA doctoral thesis PDF real-d.mtak.hu/922), repertory p. 281 (PDF): 'C.Ken.01 ... Teleki 4. 422-426. p., 309. sz., magyar, megfejtetlen'; p. 139 n. 42 cites the letter. Web search on Kende, Teleki, 1669 and the endorsement found no decipherment."
+  },
+  "key_check": "No key tested. The ten numbers (4-98) would be a short number cipher for a name. The 1678 K1 key of targets/teleki1678 runs only 10-50 and is nine years later; not applied. No 1669 Teleki key is held here or in print.",
+  "duplicates": "known.py \"Kende Gábor\" (no hits), \"Teleki 4\" and \"C.Ken.01\" (only this lead), 20 Dec 2026. targets/: only teleki1678 (1678). Open issues and pull requests (fetched 20 Dec 2026) and a search for 2221: none names it.",
+  "searches": [
+   {
+    "query": "EME Teleki IV PDF text search 'Kende Gábor Teleki' and page images pp. 422-427",
+    "result": "Letter no. 309 is clear; only the ten-number endorsement on p. 426 is cipher, marked undeciphered."
+   },
+   {
+    "query": "Láng 2015 thesis PDF search 'C.Ken.01'",
+    "result": "Repertory p. 281: megfejtetlen; p. 139 n. 42 citation only."
+   },
+   {
+    "query": "web: Kende Gábor Teleki Mihály 1669 február levél titkosírás reájegyezve számok megfejtés",
+    "result": "Hegedűs 2020 and Láng only; nothing on this endorsement."
+   }
+  ],
+  "verdict": "open",
+  "note": "Very short: ten numbers, probably a name, on the endorsement of an annexed copy; the letter itself is clear. The lead's title and extent should be corrected if it is promoted."
+ },
+ "2219": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "EME Digitális Archívum (eda.eme.ro, public, no login), PDF of Teleki Mihály levelezése VIII (ed. Gergely, 1926), handle 10598/15581, PDF pages 338-340 (no. 266, pp. 290-292) and 354-355 (no. 283, pp. 306-307), text layer and page scans read.",
+   "extent": "Two letters, both mostly clear Hungarian. No. 266, Teleki to Ferenc Rhédey, Kővár, 10 Oct 1678 (contemporary copy in the Kővárhosszúfalu letter-book): one run '73. 124. 139.' (three numbers). No. 283, Rhédey to Teleki, Fehérvár, 23 Oct 1678 (Miss. 635): '[140 131 124 123] leggonoszabbak', four numbers and one word that was in cipher and is printed deciphered.",
+   "cipher": "No. 266 p. 290: '73. 124. 139. ám fussanak', footnote 2 'Meg nem fejtett chiffre-ek'. No. 283 p. 307: '[140 131 124 123] leggonoszabbak', footnote 1 'Meg nem fejtett chiffre-ek, megfejtetlen nevek titkos írással'. Láng (2015) p. 68 explains that 'leggonoszabbak' was enciphered and the editor prints it deciphered, while the numbers before it, acting as a nomenclator for names, stay unread. 124 occurs in both letters."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Rhedey\" (0 records) and \"Teleki\" (R4830-R4834, Cluj Reformed archive, 1650-1690, not these printed letters), 20 Dec 2026.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Rhédey, Teleki, 1678: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Rhédey and Teleki: no item.",
+   "edition": "Teleki Mihály levelezése VIII nos. 266 and 283 opened: the letter-cipher word in no. 283 is printed deciphered ('leggonoszabbak', in italics); the seven name numbers in the two letters are printed bare and footnoted as undeciphered.",
+   "literature": "Láng Benedek, Titkosírás a kora újkori Magyarországon (2015, MTA doctoral thesis PDF real-d.mtak.hu/922): repertory p. 292 C.Tel.30 'megfejtetlen' (numbers, probably homophonic) and C.Rhéd.01 'részben megfejtve, részben megfejtetlenül közli'; p. 68 discusses the Rhédey passage and n. 87 lists C.Tel.30 among undeciphered texts. Hegedűs 2020 (Nyelv Világ 23) reads the January 1678 letter C.Tel.15, not these."
+  },
+  "key_check": "targets/teleki1678/key.tsv (K1-K4 and H15, letters of Jan-Mar 1678) checked for the values 73, 123, 124, 131, 139, 140: only 73 is present, as the letter z in K2, which cannot stand for a person; 123-140 have no value. The seven numbers are name codes outside the held tables. Not otherwise tested.",
+  "key_held": "targets/teleki1678/key.tsv (1678 letter keys K1-K4, H15): no values for 123-140; 73 = z in K2 does not fit a name. The editor's reading of 'leggonoszabbak' shows a key for the letter part existed in 1926, but no table is printed.",
+  "duplicates": "known.py \"Rhédey\" (no hits), \"C.Tel.30\" (only this lead), 20 Dec 2026. targets/teleki1678 = catalogue 2218 covers 13 letters of 11 Jan-4 Mar 1678 (nos. 9-87 of vol. VIII); nos. 266 and 283 of October 1678 are not among them. Open issues and pull requests (fetched 20 Dec 2026) and a search for 2219: none names them.",
+  "searches": [
+   {
+    "query": "EME Teleki VIII PDF text search 'Rhédey Ferencznek|Rhédey Ferencz Teleki', pp. 290-292 and 306-307 read",
+    "result": "Two runs of name numbers (3 and 4) footnoted as undeciphered; one cipher word printed deciphered."
+   },
+   {
+    "query": "Láng 2015 thesis PDF search 'C.Tel.30|C.Rhéd.01', pp. 68 and 292",
+    "result": "C.Tel.30 megfejtetlen; C.Rhéd.01 partly deciphered in the edition; p. 68 explains the passage."
+   },
+   {
+    "query": "web: Teleki Mihály Rhédey Ferenc 1678 október titkosírás számok megfejtetlen nevek 'leggonoszabbak'",
+    "result": "Only Hegedűs 2020 on the January 1678 letter; nothing on October 1678."
+   },
+   {
+    "query": "targets/teleki1678/key.tsv grep for 73, 123, 124, 131, 139, 140",
+    "result": "Only 73 (= z, K2); no name values."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Teleki Mihály levelezése VIII (Gergely 1926), no. 283 p. 307: the letter-cipher part of Rhédey's letter of 23 Oct 1678 is printed deciphered ('leggonoszabbak'); what stays unread in the two letters is seven name numbers (no. 266 p. 290 '73. 124. 139.'; no. 283 p. 307 '140 131 124 123'), footnoted by the editor as undeciphered names. Láng 2015 p. 68 and repertory p. 292 say the same."
+ },
+ "3971": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "T. E. Colebrooke, Life of the Honourable Mountstuart Elphinstone, vol. I (London 1884), p. 106, from archive.org in.ernet.dli.2015.210621 (image PDF, leaf 128), rendered at 2899 px across the page, fetched 20 Dec 2026 without a login. The original letter was not seen (BL Mss Eur F128/163 is not digitised).",
+   "extent": "Thirteen number groups in two runs inside Elphinstone's clear account of the storming of Gawilghur (14-15 Dec 1803), printed from his journal-letter: '21, 43, 78, 88, 116, 98, 15' and '32, 31, 86, 118, 18, 88', joined by the clear words 'like a', followed by 'I use your own cypher.'",
+   "cipher": "p. 106, lines 2-3 from the foot: 'When I had obtained leave to go over 21, 43, 78, 88, 116, 98, 15—like a 32, 31, 86, 118, 18, 88. I use your own cypher. This ceased when I set off, and did not return.' The numbers run 15-118; 88 occurs twice. Colebrooke gives no reading and no note."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Elphinstone\" and \"Strachey\" (20 Dec 2026): 0 records each.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Elphinstone, Strachey, India and 1803: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Elphinstone and Strachey: no item.",
+   "edition": "Colebrooke 1884 vol. I is the only print of the passage (archive.org djvu text and page image p. 106 read): numbers printed bare, no reading, no note. The letters to Strachey of 1803 are BL Mss Eur F128/163 (Sutton Court collection), not digitised; their catalogue entry does not mention cipher.",
+   "literature": "Web searches of 20 Dec 2026 for the passage, for the exact number string and for Elphinstone-Strachey cipher letters found only Colebrooke's text (Heidelberg OCR copy) and the BL catalogue entry for F128/163; no decipherment or study."
+  },
+  "key_check": "'Your own cypher' is the addressee's private cipher, probably Edward Strachey's (Colebrooke prints Elphinstone's 1803 letters and journal sent to him). No key for it is held here, on DECODE or in print; nothing tested.",
+  "duplicates": "known.py \"Elphinstone\" \"Gawil\" \"Colebrooke, Life\" (20 Dec 2026): only this lead and other Elphinstone leads (3967 to Haliburton 1804, a different letter; G. K. Elphinstone 1796). No target. Open issues and pull requests (fetched 20 Dec 2026) and a search for 3971: none names it.",
+  "searches": [
+   {
+    "query": "archive.org in.ernet.dli.2015.210621 djvu text grep 'cypher', page image leaf 128 at full size",
+    "result": "p. 106: 13 bare number groups and 'I use your own cypher'; no reading."
+   },
+   {
+    "query": "web: Elphinstone Gawilghur 1803 'I use your own cypher' Strachey",
+    "result": "Colebrooke OCR at Heidelberg and the BL F128/163 entry only."
+   },
+   {
+    "query": "web: exact '21, 43, 78, 88, 116, 98, 15' Elphinstone",
+    "result": "No page carries the string."
+   },
+   {
+    "query": "web: Mountstuart Elphinstone Edward Strachey private cipher letters 1803 deciphered journal Gawilghur storm",
+    "result": "No decipherment or study; plain 1803 letters to Strachey only."
+   }
+  ],
+  "verdict": "open",
+  "note": "Seen in print only. The original in BL Mss Eur F128/163 may carry an interlinear reading by the recipient; that has not been checked."
+ },
+ "2217": {
+  "unvetted": "Lorenzo de' Medici, Lettere VI (1481-82) not opened (archive.org lending copy needs a login); it may print this biglietto deciphered. The Teca images are capped at 985 px, below the 1,500 px the brief asks for.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Teca viewer, Ginori Conti 29.137, book idr BNCF0003827870, images BNCF0003827895 ('Carta: 13r') and BNCF0003827896 (13v), fetched 20 Dec 2026 without a login. The server's full size is 985 x 217 px for the whole strip (the readBook XML gives that as the image size), so single signs are about 10 px high.",
+   "extent": "A narrow strip (about 40 x 209 mm per the earlier note) with four lines wholly in sign cipher, roughly 250 signs, no clear word. 13v is blank apart from the BNCF stamp and inventory number 3423197, with bleed-through.",
+   "cipher": "Four lines of connected signs (loops, hooks, numeral-like and letter-like forms, some with superscript strokes), the same family as the sign runs on c. 16r (lead 11294). No gloss between the lines and no clear text at the 985 px the host serves; finer marks cannot be ruled out at that size."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Michelozzi\", \"Ginori\" and \"Biblioteca nazionale centrale\" (20 Dec 2026): 0 records each.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Michelozzi, Ginori, Lorenzo and Medici: no item for this note.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Michelozzi, Medici and Florence: no item for this note.",
+   "edition": "Not opened: Lorenzo de' Medici, Lettere VI (1481-1482, ed. Mallett, Giunti-Barbera 1990). The 1964 Censimento lists two Lorenzo-to-Michelozzi pieces of 1481 in GC 29.137, so the volume may print this note deciphered. It is on archive.org only as a lending copy behind a login; no other copy was found online.",
+   "literature": "Lead 11294 (GC 29.137 c. 16r, same signs) has attempt notes in issue #2801 (14 key tables rejected) and is in pull request #2759; neither reads c. 13r. No study of c. 13r was found."
+  },
+  "key_check": "Not tested. Candidate keys in this fund are the Ginori Conti 29.114.a key sheets and the tables tried on c. 16r in issue #2801 (all rejected there).",
+  "duplicates": "known.py \"3423197\" \"29.137 (cc. 1-39)\" (20 Dec 2026): only this lead and lead 11294 (c. 16r, a different leaf). Catalogue 2216 (GC 29.104) is another document. No target. Open issues and pull requests (fetched 20 Dec 2026): #2801 and #2759 name 11294 and other Ginori Conti leads, not 2217.",
+  "searches": [
+   {
+    "query": "BNCF Teca readBook BNCF0003827870, seq. 24-26 (12v, 13r, 13v) at server full size",
+    "result": "Four lines of sign cipher, no gloss, 985 px maximum."
+   },
+   {
+    "query": "known.py '3423197' '29.137 (cc. 1-39)'; decode_search.py Michelozzi / Ginori",
+    "result": "Only leads 2217 and 11294; no DECODE record."
+   }
+  ]
+ },
+ "10787": {
+  "unvetted": "McCormick, Love in Code (1980) p. 167 and its text not opened: the book says how much of the diary was read and is the only source; no online copy found, and only one photographed page (600 px) of the cipher is seen.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Photograph of the printed page of Donald McCormick, Love in Code (1980), p. 167, on Klaus Schmeh's blog (scienceblogs.de/klausis-krypto-kolumne/files/2013/12/00024-Loretta-Diary.jpg), 600 x 402 px, fetched 20 Dec 2026.",
+   "extent": "One diary opening, 'June 6' and 'June 7': two lines of signs under June 6 and two or three signs under June 7, with a pen drawing of a guitarist and a river scene. The rest of the diary is not reproduced anywhere found.",
+   "cipher": "Mixed signs, digits ('53', '6', '853') and Latin letters ('DO', 'H'), with zodiac-like or pictographic symbols, about 25 signs in all on June 6. At 600 px across a photographed book page the signs are only roughly legible."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Loretta\" (20 Dec 2026): 0 records.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Loretta, McCormick and diary: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for McCormick and Loretta: no item.",
+   "edition": "Not opened: McCormick, Love in Code (Eyre Methuen 1980), the only source, which reproduces the page and, per Schmeh, explains what was read. No copy on archive.org (title + creator search, 0 hits).",
+   "literature": "Schmeh, Encrypted Book List entry 00024 (list page fetched 20 Dec 2026): 'broken (some parts are still unbroken)', no breaker named, owner unknown; says the writer was apparently under drug influence. A web search found no other treatment."
+  },
+  "key_check": "No key known or tested.",
+  "duplicates": "known.py \"Love in Code\" \"EBL 00024\" \"Loretta\" (20 Dec 2026): only this lead. No catalogue entry or target. Open issues and pull requests (fetched 20 Dec 2026): none names it.",
+  "searches": [
+   {
+    "query": "Schmeh EBL list page, entry 00024",
+    "result": "'broken (some parts are still unbroken)'; no breaker, no further pages."
+   },
+   {
+    "query": "web: 'Loretta' diary cipher McCormick 'Love in Code' Schmeh solved",
+    "result": "Nothing on Loretta beyond the EBL; a 2018 Schmeh post on another anonymous diary is unrelated."
+   }
+  ]
+ }
+}
