@@ -79,7 +79,7 @@
 <dt>The cipher</dt><dd>About 45 letter signs with several signs for the commonest letters, and a nomenclator of two-digit numbers in two series told apart by an overline: syllables and short words, and names and words, each in alphabetical order.</dd>
 <dt>How it was read</dt><dd>A clerk of 1607 wrote the plaintext above every cipher line. The key was rebuilt from that gloss on views 112, 113, 114, 116 and 118, and tested once, as pre-registered, on view 117: score 0.887 against 0.554 for the best of 200 permuted tables, on 531 decoded characters.</dd>
 <dt>What it says</dt><dd>Aerssen tells Villeroy that the Archdukes, through a Franciscan envoy, offer to treat with the States as sovereign, that an eight-month truce is drafted, that Prince Maurice alone opposes it, and that only French money can stop it.</dd>
-<dt>Still open</dt><dd>1,211 of 1,285 cipher words are read sure (9 March 780 of 812, 13 March 431 of 473). Still open: about a dozen rare codes; the crossed q (m) in the secretary&rsquo;s hand, normalised in the reading and not checked on the image; rare letter signs in the 13 March letter. The test covers one page, and the rare codes settled on 20 December 2026 are not covered by it.</dd>
+<dt>Still open</dt><dd>1,154 of 1,285 cipher words are read sure (9 March 723 of 812, 13 March 431 of 473). Still open: 57 words of the 9 March letter whose m the key does not give (the crossed q of the secretary&rsquo;s hand), counted as holes until checked on the image; about a dozen rare codes; rare letter signs in the 13 March letter. The test covers one page, and the rare codes settled on 20 December 2026 are not covered by it.</dd>
 <dt>Credit</dt><dd>Brice Dudout: found the volume in his sweep of Gallica (recorded as a new cipher, not as a solution, because a clerk of 1607 had already deciphered it), the rules, the pre-registered test and the shape review of 16 signs. AI agents: transcriptions, alignment, key table, reading and translation. Craig Vander Galien (verification, issue #2371, 15 December 2026): a check of the first eight cipher rows of 9 March against the transcription and the decode table, made with AI tools; it changed nothing. No person has read the reading.</dd>
 </dl>
 </div>
@@ -108,20 +108,20 @@
 
 <h2 id="reading"><span class="num">05</span>The reading</h2>
 <figure class="creveal" data-src="reveal/aerssens1607.json"></figure>
-<p>Both letters were read as French sentences from the decryption, with the gloss as a check, and translated into English. Marks in the reading files: plain words are given by the key; <code translate="no">{word}</code> is probable; <code translate="no">[word]</code> is restored from the gloss; <code translate="no">&lsaquo;&hellip;&rsaquo;</code> is unresolved; italics are clear text in the letter. Counts are of cipher words only, after the rare-code settlement of 20 December 2026 (before it: 744, 387 and 1,131 sure, shares 0.916, 0.818 and 0.880):</p>
+<p>Both letters were read as French sentences from the decryption, with the gloss as a check, and translated into English. Marks in the reading files: plain words are given by the key; <code translate="no">{word}</code> is probable; <code translate="no">[word]</code> is restored from the gloss; <code translate="no">&lsaquo;&hellip;&rsaquo;</code> is unresolved; italics are clear text in the letter. Counts are of cipher words only, after the rare-code settlement of 20 December 2026 and with every m the key does not give counted as a hole (before the settlement: 744, 387 and 1,131 sure, shares 0.916, 0.818 and 0.880). The probable column of 9 March includes the 57 words marked <code translate="no">{m}</code>:</p>
 <table class="data">
 <thead><tr><th>Letter</th><th>Cipher words</th><th>Sure</th><th>Probable</th><th>Restored</th><th>Unresolved</th><th>Sure share</th></tr></thead>
 <tbody>
-<tr><td>9 March</td><td>812</td><td>780</td><td>27</td><td>2</td><td>3</td><td>0.961</td></tr>
+<tr><td>9 March</td><td>812</td><td>723</td><td>84</td><td>2</td><td>3</td><td>0.890</td></tr>
 <tr><td>13 March</td><td>473</td><td>431</td><td>35</td><td>5</td><td>2</td><td>0.911</td></tr>
-<tr><td>Both</td><td>1,285</td><td>1,211</td><td>62</td><td>7</td><td>5</td><td>0.942</td></tr>
+<tr><td>Both</td><td>1,285</td><td>1,154</td><td>119</td><td>7</td><td>5</td><td>0.898</td></tr>
 </tbody>
 </table>
-<p>Under the project&rsquo;s bar, which counts sure words only, both letters stay <strong>partial</strong>. The 9 March letter is over 95%, but its reading gives m for the 45 signs transcribed q where the gloss wants m, and those have not been checked on the image; the 13 March letter is under 95%, its holes mostly words spelled with rare letter signs or garbled letters. The 9 March letter reports the debates in the States after Henri IV&rsquo;s refusal to continue his aid unless the other kings contribute, the Archdukes&rsquo; secret envoy bringing an act that treats the States as sovereign, and a draft truce of eight months. The 13 March letter, in Aerssen&rsquo;s own hand, says that many now find the Archdukes&rsquo; offer plausible, that a truce is drafted, and that Prince Maurice does not like it, and asks for a generous subsidy from the King this year. The reading is a model&rsquo;s, graded B (coherent, but with the key&rsquo;s systematic slips normalised); no person has read it. From the 9 March translation: &ldquo;I find the humours and inclinations here much changed and different.&rdquo;</p>
+<p>Under the project&rsquo;s bar, which counts sure words only, both letters stay <strong>partial</strong>, and both are under 95%. In the 9 March letter the secretary&rsquo;s q stands for a and, crossed, for m; the transcription did not tell them apart, so 57 words whose m the key does not give are marked and counted as holes until each sign is checked on the image (a maintainer decision of 20 December 2026). If all of them prove to be crossed q, the letter comes to 0.961. In the 13 March letter the holes are mostly words spelled with rare letter signs or garbled letters. The 9 March letter reports the debates in the States after Henri IV&rsquo;s refusal to continue his aid unless the other kings contribute, the Archdukes&rsquo; secret envoy bringing an act that treats the States as sovereign, and a draft truce of eight months. The 13 March letter, in Aerssen&rsquo;s own hand, says that many now find the Archdukes&rsquo; offer plausible, that a truce is drafted, and that Prince Maurice does not like it, and asks for a generous subsidy from the King this year. The reading is a model&rsquo;s, graded B (coherent, but with the key&rsquo;s systematic slips normalised); no person has read it. From the 9 March translation: &ldquo;I find the humours and inclinations here much changed and different.&rdquo;</p>
 
 <h2 id="settle"><span class="num">06</span>Settling the rare codes</h2>
 <p>On 20 December 2026 every two-digit code of the six views was listed with the gloss words written above it (<code translate="no">dudout/code_occurrences.tsv</code>), and a rule was written in the notes before it was applied. Both series turn out to be ordered by initial letter only: overlined D, I, L, M, N, O, P, Q, R, S, T, V from ~05 to ~71; bare names from 13 to 41, then words in A (59&ndash;66), B (69, 70), C (73&ndash;78), D (83&ndash;87), E (90&ndash;96) and F (98). A code gets a value when the clerk&rsquo;s gloss gives that word above it at one place at least, its initial letter fits the order of its series between its neighbours, and every one of its occurrences makes sense with it. A bare number in the secretary&rsquo;s hand, who leaves out the overline, takes the value of either series: it is given the one that is the gloss&rsquo;s word at that place, when the other makes no sense there.</p>
-<p>The rule settled 31 <em>mon</em>, 25 <em>luy</em>, 55 <em>qui</em>, 71 <em>vous</em> (the alignment had given &ldquo;-ray&rdquo;, from the following <em>diray</em>), 66 <em>avec</em> (not &ldquo;Espagnol&rdquo;), 78 <em>ceux</em>, 95 <em>ennemys</em>, 98 <em>fortresse</em> and about twenty more, and the secretary&rsquo;s 21 (<em>le</em> or <em>l&rsquo;Archiduc</em>) and 37 (<em>nous</em> or Barnevelt). It refused 38 (glossed &ldquo;une&rdquo; once), 61 (&ldquo;agens&rdquo; in one place, &ldquo;aydes&rdquo; in the gloss in the other), 96 and a few single places where the gloss as transcribed disagrees. In all, 80 words went from probable or restored to read; each is a row of <code translate="no">dudout/holes_ledger_2026-12-20.tsv</code>. Most of these values had already been proposed by the model run; what is new is the rule and the check of every occurrence. These values were set <strong>after</strong> the test of view 117 and are not covered by it, and no page is left for a new test: what supports them is the clerk&rsquo;s own word above each code and the order of the nomenclator, not a measurement. No image was opened for this step.</p>
+<p>The rule settled 31 <em>mon</em>, 25 <em>luy</em>, 55 <em>qui</em>, 71 <em>vous</em> (the alignment had given &ldquo;-ray&rdquo;, from the following <em>diray</em>), 66 <em>avec</em> (not &ldquo;Espagnol&rdquo;), 78 <em>ceux</em>, 95 <em>ennemys</em>, 98 <em>fortresse</em> and about twenty more, and the secretary&rsquo;s 21 (<em>le</em> or <em>l&rsquo;Archiduc</em>) and 37 (<em>nous</em> or Barnevelt). These last two count as read where the gloss gives the word, because the gloss is the decipherment of the time this target is read from (a maintainer decision of 20 December 2026). It refused 38 (glossed &ldquo;une&rdquo; once), 61 (&ldquo;agens&rdquo; in one place, &ldquo;aydes&rdquo; in the gloss in the other), 96 and a few single places where the gloss as transcribed disagrees. In all, 80 words went from probable or restored to read; each is a row of <code translate="no">dudout/holes_ledger_2026-12-20.tsv</code>. Most of these values had already been proposed by the model run; what is new is the rule and the check of every occurrence. These values were set <strong>after</strong> the test of view 117 and are not covered by it, and no page is left for a new test: what supports them is the clerk&rsquo;s own word above each code and the order of the nomenclator, not a measurement. No image was opened for this step.</p>
 
 <h2 id="adds"><span class="num">07</span>What the cipher adds to the gloss</h2>
 <p>Because the key reads the cipher independently, a disagreement with the gloss as it was transcribed sent the image of the gloss back for re-reading. Several of our readings of the clerk&rsquo;s hand were wrong and the cipher corrected them: &ldquo;commissaire general des Cordeliers&rdquo; (112 r33) and &ldquo;le Cordelier sera de retour&rdquo; (113 r36), where &ldquo;viures&rdquo; and &ldquo;vridelier&rdquo; had been transcribed, so the envoy is the Franciscan Jan Neyen; &ldquo;l&rsquo;Escluse&rdquo; (Sluis, 113 r6), not &ldquo;l&rsquo;eglise&rdquo;; &ldquo;plus affidez ministres de cest Estat&rdquo; (113 r19), not &ldquo;ennemys&rdquo;; and &ldquo;Ce Cordelier partit vendredi au matin&rdquo; (116 r25). The clerk also made slips of his own (from the model run, not checked by a person): he normalised &ldquo;que le [13]&rdquo; to &ldquo;le Roy&rdquo; (112 r7), struck &ldquo;tout&rdquo; and wrote &ldquo;part&rdquo; in 116 r19 to correct the encipherer&rsquo;s 64 for 46, and left out &ldquo;prince&rdquo; in his gloss of 112 r14.</p>
@@ -130,7 +130,7 @@
 <h2 id="open"><span class="num">08</span>What remains uncertain</h2>
 <ul>
 <li>The codes the rule refused or that have no value (38, 61, bare 77 in one place, ~48 in one place, 96, 47, bare 41, 11, and four single places) leave about a dozen words open. The codes the rule settled rest on the gloss and the order of the nomenclator, not on the test; a further page or a second letter in this key would test them.</li>
-<li>In the secretary&rsquo;s hand (views 112&ndash;114) the crossed q (m) was transcribed as plain q in many places and the reading normalises it. A list made from the decode (<code translate="no">dudout/crossed_q_inventory_2026-12-20.tsv</code>) finds 45 of the 255 signs transcribed q matching the gloss as m, 139 as a, and 71 undecided; they have not been checked on the image. It does not change the counts.</li>
+<li>In the secretary&rsquo;s hand (views 112&ndash;114) the crossed q (m) was transcribed as plain q in many places and the reading normalises it. A list made from the decode (<code translate="no">dudout/crossed_q_inventory_2026-12-20.tsv</code>) finds 45 of the 255 signs transcribed q matching the gloss as m, 139 as a, and 71 undecided; they have not been checked on the image. The 57 words of the reading whose m the key does not give are marked and counted as holes until they are.</li>
 <li>Five words stay unresolved (&ldquo;fa lle&rdquo;, &ldquo;oedetb&rdquo;, &ldquo;eaages&rdquo; and two more), 62 are probable and 7 restored. In the 13 March letter most of them are words spelled with rare letter signs (one to three occurrences each) or garbled letter runs.</li>
 <li>No other letter in this key is known, and view 117 was the only page kept out, so the test is one page, with the caveats of section 04.</li>
 <li>Printed editions: Vreede&rsquo;s edition of Buzanval and Aerssen (1846) ends in 1606; Van Deventer&rsquo;s <em>Gedenkstukken van Johan van Oldenbarnevelt</em>, volume 3 (1604&ndash;1609), is on archive.org but its text was not searched for these letters. The notes did not check DECODE for this shelfmark (see Sources for the comments on issue #1516).</li>
@@ -139,7 +139,7 @@
 
 <h2 id="avenues">Open avenues</h2>
 <ul>
-<li>Check on the Gallica images each sign of <code translate="no">dudout/crossed_q_inventory_2026-12-20.tsv</code> (crossed or not), starting with the 45 read as m and the 71 undecided; then the 9 March letter can be counted as read.</li>
+<li>Check on the Gallica images each sign of <code translate="no">dudout/crossed_q_inventory_2026-12-20.tsv</code> (crossed or not), starting with the 45 read as m and the 71 undecided; each crossed q found turns a marked word into a read one (0.961 if all are).</li>
 <li>Enlarge each rare letter sign of the 13 March letter (k, globe, long s, sz, pound, yogh and others) and settle it by shape, with the gloss; this is where most of its 42 holes are.</li>
 <li>Search Van Deventer&rsquo;s <em>Gedenkstukken</em> volume 3 and Oldenbarnevelt&rsquo;s correspondence for Aerssen&rsquo;s letters of 1606&ndash;1608 in this key; a second letter would test the settled codes.</li>
 </ul>
@@ -149,7 +149,7 @@
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
 <h3>9 March 1607 (views 112-114), Brice Dudout <span class="st partial">read in part</span></h3>
 <p>Aerssen reports the debates in the States after Henri IV&#x27;s refusal to continue his aid, the Archdukes&#x27; secret envoy (the commissary general of the Franciscans) bringing an act that treats the States as sovereign, and the draft of an eight-month truce; he has written a discourse against trusting Spain, says Prince Maurice now opposes the truce, and asks that Buzanval be told nothing.</p>
-<p class="muted">Builds coherent sentences, but its word share is at or above the 95% read bar, and it stays read in part for another reason stated on this page (96% of words read sure here); the holes are marked in the reading.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (89% of words read sure here); the holes are marked in the reading.</p>
 <p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssens1607/dudout/transcription/a112.tsv">a112.tsv</a></p>
 <p class="ftext">Transcription: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssens1607/dudout/transcription/a113.tsv">a113.tsv</a></p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/aerssens1607/dudout/transcription/a114.tsv">a114.tsv</a></p><pre translate="no">page	rangee	idx	x_centre	y_centre	jeton	conf
@@ -552,8 +552,11 @@ A deciphering clerk of 1607 wrote the plaintext above every cipher line (the &qu
 ## Conventions
 
 - Plain words: given by our key on the cipher (`decryption_v4.txt`), normalised for spacing, accents and the
-  scribe&#x27;s spelling. The key&#x27;s systematic slips are normalised without a mark: in this hand the sign we transcribe
-  `q` also stands for m (a crossed q, see NOTES.md), `ce` for che, `eu` for hu, and `ug` is the sign for &quot;et&quot;.
+  scribe&#x27;s spelling. `ce` for che, `eu` for hu and `ug` for &quot;et&quot; are normalised without a mark. In this hand the sign
+  we transcribe `q` (value a) also stands for m (a crossed q, see NOTES.md); since 20 Dec 2026 (maintainer decision)
+  every m the key does not give is marked `{m}` until the sign is checked on the image, and the word counts as a hole
+  (57 words; a few of these m come from signs other than q, read as m by the sense, and are marked the same way).
+  Majesté (code 13), Maurice (code 28), mon (code 31), armes (code 59) and communiqueray (crossed q) are given by the key.
 - `{word}`: probable. A nomenclator code or letters whose value is probable (class &quot;probable&quot; in `key.tsv`, or
   proposed from context and agreeing with the period gloss), or a word only partly supported by the letters.
 - `[word]`: restored. Nothing in our decryption gives it; it is taken from the period gloss.
@@ -570,57 +573,57 @@ A deciphering clerk of 1607 wrote the plaintext above every cipher line (the &qu
 *La Haye, 9 mars 1607. Monsieur,*
 
 L&#x27;incertitude de nos affaires a esté cause que je ne vous ay escript qu&#x27;une seule fois depuis mon depart de
-Paris ; mais voyant qu&#x27;elle continue, je vous diray rondement que je trouve les humeurs et inclinations par deçà
-fort changées et differe[n]tes, et m&#x27;a on obligé de parler en publicq, où j&#x27;ay remonstré le desplaisir que le
+Paris ; {m}ais voyant qu&#x27;elle continue, je vous diray ronde{m}ent que je trouve les hu{m}eurs et inclinations par deçà
+fort changées et differe[n]tes, et {m}&#x27;a on obligé de parler en publicq, où j&#x27;ay re{m}onstré le desplaisir que le
 Sa Majesté a eu du declin de nos affaires, le refus que Sa Majesté faict de continuer ses aydes si les Roys et
-cointeressez ne contribuent à proportion ; tiercement, si avons besoing de sortir de ceste misere par {les}
-armes, quel avantage nous voudrions luy offri{r pour} obliger Sa Majesté d&#x27;entreprendre [une] affirmative
-contre le Roy d&#x27;Espagne ; et finalement que, pour lever la deffiance que Sa Majesté pourroit prendre de quelque
+cointeressez ne contribuent à proportion ; tierce{m}ent, si avons besoing de sortir de ceste {m}isere par {les}
+armes, quel avantage nous voudrions luy offri{r pour} obliger Sa Majesté d&#x27;entreprendre [une] affir{m}ative
+contre le Roy d&#x27;Espagne ; et finale{m}ent que, pour lever la deffiance que Sa Majesté pourroit prendre de quelque
 negotiation avec le Roy d&#x27;Espagne ou autre prince, il seroit de besoing de luy {do}nner un acte portant
-obligation de ne traicter jamais avec qui que ce soit sans le sceu, intervention et consentement de sadite
+obligation de ne traicter ja{m}ais avec qui que ce soit sans le sceu, intervention et consente{m}ent de sadite
 Majesté.
 
-Ceste proposition a esté longuement {desbattue} ; j&#x27;en ay faict les interpretations telles que je jugeois
-importer au service de Sa Majesté et la conservation de cest Estat, et à la fin on a deputé de chasque Province
-un {pour en traicter ; mais au} lieu d&#x27;enfoncer ceste matiere selon que l&#x27;Estat en a de besoing, l&#x27;on continue à
+Ceste proposition a esté longue{m}ent {desbattue} ; j&#x27;en ay faict les interpretations telles que je jugeois
+i{m}porter au service de Sa Majesté et la conservation de cest Estat, et à la fin on a deputé de chasque Province
+un {pour en traicter ; mais au} lieu d&#x27;enfoncer ceste {m}atiere selon que l&#x27;Estat en a de besoing, l&#x27;on continue à
 {examiner} les ouvertures de la paix.
 
 Je vous ay envoyé la response faicte au sieur ‹Vandereorst?›, lequel du depuis a desiré de pouvoir retourner en
-ces Provinces avec charge plus ample ; et avant la reception de ses lettres, l&#x27;Archiduc avec Spinola avoient
-envoyé secretement par deçà un marchand ‹…› portant, conformement à {nostre} response, que l&#x27;Archiduc estoit
-content de faire treve ou paix perpetuelle avec nous, comme estans en estat ou Estats souverains ; lequel fut
-{ouy} ‹…› Barnevelt et mon pere, {et} redepesché aussitost avec passeport pour amener quant et luy le
-commissaire general des Cordeliers en ces quartiers, pourveu que l&#x27;Archiduc signast l&#x27;acte de la renonciation de
-ses pretensions sur cest Estat, suivant et conformement à la minute qui luy fut baillée.
+ces Provinces avec charge plus a{m}ple ; et avant la reception de ses lettres, l&#x27;Archiduc avec Spinola avoient
+envoyé secrete{m}ent par deçà un {m}archand ‹…› portant, confor{m}e{m}ent à {nostre} response, que l&#x27;Archiduc estoit
+content de faire treve ou paix perpetuelle avec nous, co{m}{m}e estans en estat ou Estats souverains ; lequel fut
+{ouy} ‹…› Barnevelt et mon pere, {et} redepesché aussitost avec passeport pour a{m}ener quant et luy le
+co{m}{m}issaire general des Cordeliers en ces quartiers, pourveu que l&#x27;Archiduc signast l&#x27;acte de la renonciation de
+ses pretensions sur cest Estat, suivant et confor{m}e{m}ent à la {m}inute qui luy fut baillée.
 
-En suite de quoy ledict General arriva icy jeudy huict jours, apporta l&#x27;acte comme dessus, et desire d&#x27;entrer en
+En suite de quoy ledict General arriva icy jeudy huict jours, apporta l&#x27;acte co{m}{m}e dessus, et desire d&#x27;entrer en
 negotiation avec nous pour une paix finale, {nous} offrant la negotiation d&#x27;Espagne si voulions renoncer à celle
 des Indes, et faire un eschange des places que l&#x27;un parti tient enclavé dans l&#x27;autre, surtout desirant l&#x27;Escluse.
-{Mais au} bout de huict jours qu&#x27;il sejourna secretement avec Barnevelt, il fut renvoyé avec un project d&#x27;une
+{Mais au} bout de huict jours qu&#x27;il sejourna secrete{m}ent avec Barnevelt, il fut renvoyé avec un project d&#x27;une
 treve de huict {mois}, pendant laquelle l&#x27;on n&#x27;assiegeroit point de places, ne bastiroit point de forts, ne feroit
-aucune assemblée de gens de guerre ne surprinse quelconque ; du reste les affaires demeureront au train qu&#x27;elles se
-trouvent presentement, sans frequentation de part avec part ; et signant cest acte, nous serons tenus de
+aucune asse{m}blée de gens de guerre ne surprinse quelconque ; du reste les affaires de{m}eureront au train qu&#x27;elles se
+trouvent presente{m}ent, sans frequentation de part avec part ; et signant cest acte, nous serons tenus de
 declarer {nos} volontez là dessus dans huict jours après, pour aussitost convenir de la place d&#x27;une conference et
-du nombre des deputez authorisez pour negotier la paix.
+du no{m}bre des deputez authorisez pour negotier la paix.
 
-C&#x27;est, Monsieur, ce qui s&#x27;est passé jusques ores ; et là dessus je vous diray franchement que {j&#x27;ay} trouvé
-plusieurs des plus clairvoyans et plus affidez ministres de cest Estat estimans et croyans qu&#x27;ils seroient sauvez
-s&#x27;ils pouvoient obtenir ceste declaration de {leur} ennemy, qu&#x27;ils possedent un Estat purement et immediatement
-souverain ; et la pluspart panchoient vers ceste corde pour se laisser endormir de ceste apparence, qui {m&#x27;a
+C&#x27;est, {M}onsieur, ce qui s&#x27;est passé jusques ores ; et là dessus je vous diray franche{m}ent que {j&#x27;ay} trouvé
+plusieurs des plus clairvoyans et plus affidez {m}inistres de cest Estat esti{m}ans et croyans qu&#x27;ils seroient sauvez
+s&#x27;ils pouvoient obtenir ceste declaration de {leur} enne{m}y, qu&#x27;ils possedent un Estat pure{m}ent et i{m}{m}ediate{m}ent
+souverain ; et la pluspart panchoient vers ceste corde pour se laisser endor{m}ir de ceste apparence, qui {m&#x27;a
 meu d&#x27;en} dresser un petit discours par lequel je fay assez connoistre qu&#x27;il ne se peut esperer aucune seureté en
 traictant avec l&#x27;Espagnol. Je le vous communiqueray à mon retour ; et cependant vous diray qu&#x27;il a
-faict fruict, que des Provinces entieres sont de {mon} advis, et le prince Maurice mesmes s&#x27;en esloigne
-presentement autant que cy devant il sembloit se vouloir laisser aller. Mais on est engagé, et je ne scay pas
-comment on le pourra rompre. Il faict ce qu&#x27;il peut pour en arrester le cours ; et ceste incertitude est cause
-que je n&#x27;escrips ne ne reviens point, car on desire voir quelle resolution l&#x27;ennemy prendra sur la proposition de
-ceste treve ; et dit on maintenant que par après l&#x27;on ne resoudra rien sans l&#x27;intervention et mediation de Sa
+faict fruict, que des Provinces entieres sont de {mon} advis, et le prince Maurice {m}es{m}es s&#x27;en esloigne
+presente{m}ent autant que cy devant il se{m}bloit se vouloir laisser aller. {M}ais on est engagé, et je ne scay pas
+co{m}{m}ent on le pourra ro{m}pre. Il faict ce qu&#x27;il peut pour en arrester le cours ; et ceste incertitude est cause
+que je n&#x27;escrips ne ne reviens point, car on desire voir quelle resolution l&#x27;enne{m}y prendra sur la proposition de
+ceste treve ; et dit on {m}aintenant que par après l&#x27;on ne resoudra rien sans l&#x27;intervention et {m}ediation de Sa
 Majesté, de sor{te} que je pourray encore tarder quelques dix jours avant que de partir, dans lesquels le
-Cordelier sera de retour ; et puis qu&#x27;on est venu si avant, je ne voy pas qu&#x27;on se puisse desormais disposer pour
-traicter à se soubsmettre à Sa Majesté, bien que le prince Maurice ne voit de la seureté que par ce moyen.
+Cordelier sera de retour ; et puis qu&#x27;on est venu si avant, je ne voy pas qu&#x27;on se puisse desor{m}ais disposer pour
+traicter à se soubs{m}ettre à Sa Majesté, bien que le prince Maurice ne voit de la seureté que par ce {m}oyen.
 
-Je vous supplie, Monsieur, si desirez ma conservation, de ne faire aucun semblant de ceste lettre, ne mesmes à
-Buzanval, auquel Barnevelt en escript, car l&#x27;on m&#x27;en a faict defence ; et je suis trop serviteur à Sa Majesté
-pour luy manquer en ceste occasion ; et sur ce je vous baise bien humblement les mains, et prie Dieu
+Je vous supplie, {M}onsieur, si desirez {m}a conservation, de ne faire aucun se{m}blant de ceste lettre, ne {m}es{m}es à
+Buzanval, auquel Barnevelt en escript, car l&#x27;on {m}&#x27;en a faict defence ; et je suis trop serviteur à Sa Majesté
+pour luy {m}anquer en ceste occasion ; et sur ce je vous baise bien hu{m}ble{m}ent les {m}ains, et prie Dieu
 
 *Monsieur, je prie Dieu qu&#x27;il vous ait en sa sainte garde. De la Haye ce 9e mars 1607. Vostre treshumble et tresobligé
 serviteur, Francoys d&#x27;Aerssen.*
@@ -1877,13 +1880,13 @@ d&#x27;Aerssen. The mistake my servant made in the previous letter obliged me to
 <p class="muted">Key, transcriptions, test, readings and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/aerssens1607" rel="noopener">targets/aerssens1607/</a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Brice Dudout, Craig Vander Galien and Daniel Bourdeau, “Aerssen to Villeroy, The Hague, March 1607”, Cyphersolver, posted 7 December 2026, updated 20 December 2026, repository commit e01bdb876a, https://cyphersolver.com/aerssens1607.html.</p>
-<p class="citebtns"><button type="button" data-copy="Brice Dudout, Craig Vander Galien and Daniel Bourdeau, “Aerssen to Villeroy, The Hague, March 1607”, Cyphersolver, posted 7 December 2026, updated 20 December 2026, repository commit e01bdb876a, https://cyphersolver.com/aerssens1607.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-aerssens1607,
+<p class="citetext">Brice Dudout, Craig Vander Galien and Daniel Bourdeau, “Aerssen to Villeroy, The Hague, March 1607”, Cyphersolver, posted 7 December 2026, updated 20 December 2026, repository commit f54f5f4a63, https://cyphersolver.com/aerssens1607.html.</p>
+<p class="citebtns"><button type="button" data-copy="Brice Dudout, Craig Vander Galien and Daniel Bourdeau, “Aerssen to Villeroy, The Hague, March 1607”, Cyphersolver, posted 7 December 2026, updated 20 December 2026, repository commit f54f5f4a63, https://cyphersolver.com/aerssens1607.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-aerssens1607,
   author = {Brice Dudout and Craig Vander Galien and Daniel Bourdeau},
   title = {Aerssen to Villeroy, The Hague, March 1607},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 7 December 2026, updated 20 December 2026, repository commit e01bdb876a},
+  note = {posted 7 December 2026, updated 20 December 2026, repository commit f54f5f4a63},
   url = {https://cyphersolver.com/aerssens1607.html}
 }">Copy BibTeX</button></p>
 </details>

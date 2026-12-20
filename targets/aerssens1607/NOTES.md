@@ -1,6 +1,6 @@
 # François d'Aerssen to Villeroy, The Hague, 9 and 13 March 1607 (BnF fr. 15952)
 
-Status: read in part (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026: 1 211 of 1 285 sure, 9 March 780 of 812 (0.961), 13 March 431 of 473 (0.911); those values are not covered by the held-out test).
+Status: read in part (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test).
 
 ## Sources
 
@@ -111,12 +111,16 @@ After the rare-code settlement of 20 Dec 2026 (below):
 | 13 March | 473 | 431 | 35 | 5 | 2 | 0.911 |
 | both | 1 285 | 1 211 | 62 | 7 | 5 | 0.942 |
 
+Strict count after the maintainer decision of 20 Dec 2026 (below): the 57 words of the 9 March reading whose m the key
+does not give are holes (`{m}` in the reading): 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911), both 1 154
+of 1 285 (0.898). **The 9 March letter is under 95% on this count.** It comes back to 0.961 only if the image shows
+those signs as crossed q (qbar, which the key gives as m).
+
 Counted by subtraction from the table above: every word changed is a row of `dudout/holes_ledger_2026-12-20.tsv`
 (36 in the 9 March letter; 42 probable and 2 restored in the 13 March letter). Cross-check with a mark counter over the
 Reading sections, clear italics removed and apostrophes splitting words: 9 March 70 -> 34 holes of 858 words (0.918 ->
-0.960), 13 March 88 -> 43 of 486 (0.819 -> 0.912). The 9 March letter is over 95% but stays "read in part": its reading
-normalises the crossed q of the secretary's hand (45 signs, see below) without a mark, and that has not been checked on
-the image. The 13 March letter is under 95%: most of its 42 holes are words spelled with rare letter signs or garbled
+0.960), 13 March 88 -> 43 of 486 (0.819 -> 0.912). Those figures left the m of the secretary's hand unmarked; on the strict count of
+the maintainer decision below the 9 March letter is at 0.890. The 13 March letter is under 95%: most of its 42 holes are words spelled with rare letter signs or garbled
 letter runs, which need the image.
 
 ### What the cipher adds to the gloss as we transcribed it
@@ -181,10 +185,22 @@ Craig Vander Galien (with Gemini and OpenAI Codex as tools, all internal) checke
 
 His "human review" is his own check with AI tools, not a second independent reader.
 
+## Maintainer decisions, 20 Dec 2026
+
+Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
+
+1. The secretary's bare 21 and 37 count as read where the 1607 gloss gives *le* or *nous* (or l'Archiduc, Barnevelt):
+   the gloss is the period decipherment this target is read from (rule R3 above).
+2. No m is given unmarked where the key gives another letter (README Conventions, 16 Nov 2026: every letter the reading
+   gives that the key does not is marked). Every such m of the 9 March reading is marked `{m}` until the sign is checked
+   on the image: 57 words (the q taken as m and the undecided q of `dudout/crossed_q_inventory_2026-12-20.tsv` where the
+   reading gives m, and a few m read from other signs). Strict count: 9 March 723 of 812 (0.890), both letters 1 154 of
+   1 285 (0.898). The 13 March letter (Aerssen's hand) is unchanged.
+
 ## Remaining gaps
 
 - Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / gloss "aydes"), bare 77 at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
-- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026. It does not change the counts (the reading already gives m), but the 9 March letter stays "read in part" until it is done.
+- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026. Since the maintainer decision of 20 Dec 2026 these 57 words are holes; checked on the image, those that are crossed q would count as read (9 March back to 0.961 if all are).
 - Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image, not reachable from that session.
 - Printed edition: Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* vol. 3 (1604-1609) is on archive.org (gedenkstukkenva00devegoog) but its text could not be fetched from that session; not searched for these letters - blocker: workable.
 - No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page, and the codes settled on 20 Dec 2026 are not covered by it - blocker: no-key-material.

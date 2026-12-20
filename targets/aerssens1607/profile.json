@@ -243,6 +243,12 @@
    "kind": "literature search",
    "what": "Print: archive.org metadata search found Vreede's Lettres et negociations de Buzanval et d'Aerssen (1846; ends 1606, already checked empty) and Van Deventer's Gedenkstukken van Johan van Oldenbarnevelt (vol. 3, 1604-1609; archive.org gedenkstukkenva00devegoog, gedenkstukkenva00unkngoog). Their full texts could not be fetched (archive.org data nodes refused by the session proxy); Delpher, DBNL and DECODE refused too. Not searched, not closed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Maintainer decisions of 20 Dec 2026 (delegated by Daniel Bourdeau, no one contacted): (1) the secretary's bare 21 and 37 count as read where the 1607 gloss gives le or nous; (2) no m given unmarked where the key gives another letter: 57 words of the 9 March reading marked {m} and counted as holes until checked on the image. Strict count: 9 March 723 of 812 (0.890; 0.961 before the marks), 13 March 431 of 473 (0.911), both 1154 of 1285 (0.898). The 9 March letter is under 95% on this count.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -255,7 +261,7 @@
    "key recovered",
    "transcription"
   ],
-  "fraction_read": 0.94,
+  "fraction_read": 0.9,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
@@ -286,18 +292,18 @@
     "contemporary": "dudout/gloss/gloss_text_fr.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.961,
+    "read_share": 0.89,
     "reading_review": {
      "grade": "B",
      "by": "Claude agent (session of 7 Dec 2026, the session that wrote the reading)",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-07",
-     "note": "Read as sentences against the line-by-line decryption and the period gloss. Coherent from end to end; the key's systematic slips (q for m in the secretary's hand, ce for che, eu for hu) are normalised in the reading, hence B. Of 812 cipher words: 780 sure after the rare-code settlement of 20 Dec 2026 (744 before), 27 probable {…}, 2 restored […], 3 unresolved ‹…›. Over 95%, but the state stays 'read in part' until the crossed q of the secretary's hand (45 q read as m by the gloss) is checked on the image. No person has read it."
+     "note": "Read as sentences against the line-by-line decryption and the period gloss. Coherent from end to end, hence B. Of 812 cipher words: 723 sure on the strict count of 20 Dec 2026 (744 before the rare-code settlement, 780 after it with the m of the secretary's hand unmarked); holes: 27 probable {…}, 2 restored […], 3 unresolved ‹…›, and 57 words whose m the key does not give, marked {m} by maintainer decision until checked on the image. No person has read it."
     },
     "summary": "Aerssen reports the debates in the States after Henri IV's refusal to continue his aid, the Archdukes' secret envoy (the commissary general of the Franciscans) bringing an act that treats the States as sovereign, and the draft of an eight-month truce; he has written a discourse against trusting Spain, says Prince Maurice now opposes the truce, and asks that Buzanval be told nothing.",
     "cipher_words": 812,
-    "holes": 32
+    "holes": 89
    },
    {
     "doc": "bnf-fr15952-v116-118",
@@ -379,7 +385,7 @@
     "blocker": "open-codes"
    },
    {
-    "item": "Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q read as m by the gloss, 139 as a, 71 undecided; dudout/crossed_q_inventory_2026-12-20.tsv); the sign-by-sign check on the image is not done because the Gallica images are not reachable from the cloud session",
+    "item": "Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; dudout/crossed_q_inventory_2026-12-20.tsv); the 57 words whose m the key does not give are marked {m} and counted as holes (maintainer decision 20 Dec 2026) until each sign is checked on the Gallica images, not reachable from the cloud session",
     "blocker": "workable"
    },
    {
