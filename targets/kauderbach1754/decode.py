@@ -22,7 +22,7 @@ def dec_file(f,show=False):
   for p in parts:
     if p.startswith('<CLEARTEXT'):
       out.append('['+p[13:-1].strip()+']'); continue
-    for chunk in re.split(r'[,%]',p):
+    for chunk in re.split(r'[,%|]',p):
       d=re.sub(r'[^0-9]','',chunk).replace('5','').replace('8','')
       if not d: continue
       tk=align1(d)
