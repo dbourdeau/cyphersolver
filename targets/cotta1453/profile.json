@@ -81,9 +81,9 @@
    "claude-opus-5.5",
    "two blind AI readers (claude-opus-5.5)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-14",
-  "last_date": "2026-12-14"
+  "last_date": "2026-12-19"
  },
  "solution": [
   {
@@ -209,12 +209,12 @@
   "class": "read in part",
   "fraction_read": 0.921,
   "fraction_read_method": "measured",
-  "fraction_read_source": "docs/_replay.py (19 Dec 2026): 63 words of the reading; 58 the key's output, 5 with a marked emendation (Sig[n]oria, [d]uxe, pr[o]beduto, intende[r], d[e]), none unread. Words resting on values or sign identifications settled after the frozen test: Ser, che x4, bon, opera, ha, vostra (L2), duxe, la Signoria Vostra (L6); without the twelve exact ones among them, 46/63 = 0.730.",
+  "fraction_read_source": "docs/_replay.py (19 Dec 2026): 63 words of the reading; 58 the key's output, 5 with a marked emendation (Sig[n]oria, [d]uxe, pr[o]beduto, intende[r], d[e]), none unread. Thirteen of the 58 rest on values chosen from context after the frozen test (Ser, che x4, bon, farne, opera, ha, Vostra, la Signoria Vostra); without them 45/63 = 0.714. Other differences between the two blind readers settled on the images after the test are not counted here.",
   "key": "partial",
   "verification": [
    "historical consistency"
   ],
-  "notes": "Frozen test passed in both blind arms. Read in part, open avenues: five words carry a marked emendation (three of them the writer's own spelling or a missing sign: Sig[n]oria, pr[o]beduto, intende[r] d[e]; one a sign the readers saw with a bar: [d]uxe); several values and two word signs settled after the test; the key's word-sign header B03 not read at DECODE resolution.",
+  "notes": "Frozen test passed in both blind arms. Read in part, open avenues: five words carry a marked emendation (three of them the writer's own spelling or a missing sign: Sig[n]oria, pr[o]beduto, intende[r] d[e]; one a sign the readers saw with a bar: [d]uxe); several values and two word signs settled after the test; the key's word-sign header B03 not read at DECODE resolution. The second settlement of 19 Dec 2026 (L2 'duxe', L6 la Signoria Vostra), the key replay and the write-up are the project's own work (the maintainers' AI agent).",
   "gaps": [
    {
     "item": "L2 [d]uxe: first sign seen with a bar (e) by both blind readers, plain 3 (d) by the outside reader; the image needs a second look",
