@@ -952,7 +952,8 @@ blind helper, Claude Opus 5.5). No person has checked any of it. Full account: `
   - *Settling.* The readers differed or doubted at 144 sites. Both re-read every site on crops under round 2's settling rule. In
     all, 1,170 group places are settled and 166 keep [?] (`copyA_frame0051_transcription.txt`, `copyA_frame0051_verdicts.tsv`).
   - *Agreement.* A's settled groups equal B's at 1,067 of 1,124 aligned places (0.949). They equal the 31 Oct 2026 transcription
-    of C at 1,077 of 1,147 places (0.939).
+    of C at 1,077 of 1,147 places (0.939). All three agree at 1,020 of 1,101 places with unflagged groups in each
+    copy. The independent check excluded 13 places flagged in C. The pairwise counts and word readings are unchanged.
   - *The nine holes.* Copy A closes one: ancient, where A writes 49 528 393 (an-ci-ent) and B and C write 449 (point). A has the
     same groups as B or C at not (1206), his (1284), collected, declare, named and [264]. A's group is not settled at are (both
     readers 981, as in B and C, no value in the key) and at those (105? or 1057; the key's group is 1051).

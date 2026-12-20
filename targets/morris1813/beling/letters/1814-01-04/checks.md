@@ -80,8 +80,9 @@ rested on groups still marked [?], and that about 90 doubts and the 62 differenc
   - Copy A's settled groups equal copy B's settled groups at 1,067 of 1,124 aligned places (0.949). Without the digit-sheet lines
     the figure is 1,002 of 1,057 (0.948).
   - They equal copy C's groups (the 31 Oct 2026 one-reader transcription) at 1,077 of 1,147 places (0.939).
-  - At the 1,114 places where all three copies are settled, all three agree at 1,020. A and B agree against C at 38, A and C
-    against B at 16, and B and C against A at 38. All three differ at 2.
+  - At the 1,101 places with unflagged groups in all three columns, all three agree at 1,020. A and B agree against C
+    at 25, A and C against B at 16, and B and C against A at 38. All three differ at 2. The 20 December check excluded
+    13 further A and B agreements where the sole C transcription marks the group doubtful. The readings are unchanged.
 - **The nine holes in the range:**
   - *ancient* (0053R L14) is closed, carried plainly by A. A writes 49 528 393 (an-ci-ent), settled by both readers with no
     doubt digit. B and C both write 449 (point) for 49.

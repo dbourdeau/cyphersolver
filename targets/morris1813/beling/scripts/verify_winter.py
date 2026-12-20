@@ -2,6 +2,7 @@
 """Reproduce the three winter decodes and both counts. Run from any directory."""
 from collections import Counter
 from pathlib import Path
+import csv
 import json
 import re
 import subprocess
@@ -49,6 +50,24 @@ def verify(folder, doc):
     return n, h
 
 
+def verify_overlap():
+    """Count only aligned positions with unflagged numbers in all three copies."""
+    counts = Counter()
+    path = letters / '1814-01-04' / 'collation_copyA_frame0051.tsv'
+    with path.open(encoding='utf-8', newline='') as f:
+        rows = csv.reader((line for line in f if not line.startswith('#')), delimiter='\t')
+        for row in rows:
+            a, b, c = row[2], row[6], row[10]
+            if not all(value.isdigit() for value in (a, b, c)):
+                continue
+            category = ('ABC' if a == b == c else 'AB' if a == b else
+                        'AC' if a == c else 'BC' if b == c else 'none')
+            counts[category] += 1
+    assert counts == Counter(ABC=1020, AB=25, AC=16, BC=38, none=2), counts
+    print(f'Frame 0051  three copies agree at {counts["ABC"]}/{sum(counts.values())} unflagged positions')
+
+
+verify_overlap()
 totals = Counter()
 for f in sorted(letters.glob('*/reading.txt')):
     folder = f.parent
