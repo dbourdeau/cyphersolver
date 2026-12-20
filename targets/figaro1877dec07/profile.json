@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "target": "figaro1877dec07",
+  "title": "V. T. A. cipher notice in Le Figaro, 1877-12-07 (catalogue 5643)",
+  "documents": [
+    {
+      "id": "5643",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1877-12-07, classified notices, V. T. A.; Müller crop 18771207-VTA.jpg",
+      "year": 1877,
+      "date": "1877-12-07",
+      "country": "France",
+      "language": "English",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Vendredi 7.12.1877 - 18771207-VTA.md); independently transcribed and mechanically verified here using the VTA-1877 key."
+      },
+      "length": {
+        "tokens": 76,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771207-VTA.jpg), archived in crops/notice_5643.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "VTA-1877 mixed alphanumeric/symbol homophonic substitution (reusing the key from targets/figaro1877vta/key.tsv).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Vendredi 7.12.1877 - 18771207-VTA.md) and targets/figaro1877vta/key.tsv (Reinhard / aureleindicia); pointer by Craig Vander Galien in issue #2435.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, VTA-1877 key application, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 76 enciphered tokens (and clear English closing) from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Applied the sibling VTA-1877 key (targets/figaro1877vta/key.tsv), recovering all 18 enciphered English words.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/en.json.gz English character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Applied the established VTA-1877 key from targets/figaro1877vta/key.tsv to a freshly transcribed sibling notice and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "aureleindicia",
+        "role": "key or decipherment used",
+        "note": "VTA-1877 sibling key documented in targets/figaro1877vta/key.tsv."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published proposed reading in Dani-Navarr0/Ciphers (Vendredi 7.12.1877 - 18771207-VTA.md)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the Navarro Leiva file in issue #2435."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5643",
+        "language": "en",
+        "state": "read in part",
+        "summary": "You are little darling and love you with all heart. Will tell all about our shopping when will have time to write. Woking Thursday.",
+        "read_share": 0.389,
+        "cipher_words": 18,
+        "holes": 11,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.389,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py strict count: 7/18 exact words (62/76 exact signs = 81.6%; 11 words with recurring sender/compositor slips)",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/en.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "11 words with recurring sender/compositor slips (yuo, littre, alr, wilr, telr, darline, shoptine, etc.)",
+        "blocker": "illegible",
+        "detail": "14 of 76 signs differ from literal VTA-1877 output (62/76 = 81.6% verbatim); classified conservatively as read in part."
+      }
+    ]
+  }
+}
