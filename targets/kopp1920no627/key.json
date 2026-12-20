@@ -1,0 +1,91 @@
+{
+ "scheme": "single ragged columnar transposition",
+ "width": 26,
+ "cells": 999,
+ "indicator": "50999",
+ "indicator_rule": "last three digits = number of cells; first two = key family",
+ "wire_block_for_each_plain_column_zero_based": [
+  9,
+  0,
+  16,
+  20,
+  22,
+  4,
+  17,
+  23,
+  10,
+  18,
+  11,
+  25,
+  13,
+  1,
+  19,
+  5,
+  3,
+  6,
+  24,
+  7,
+  14,
+  21,
+  8,
+  12,
+  15,
+  2
+ ],
+ "layout": [
+  {
+   "at": 1,
+   "delta": 1
+  },
+  {
+   "at": 60,
+   "delta": -1
+  },
+  {
+   "at": 55,
+   "delta": -1
+  },
+  {
+   "at": 73,
+   "delta": 1
+  },
+  {
+   "at": 114,
+   "delta": -1
+  },
+  {
+   "at": 233,
+   "delta": 1
+  },
+  {
+   "at": 378,
+   "delta": 1
+  },
+  {
+   "at": 442,
+   "delta": 1
+  },
+  {
+   "at": 534,
+   "delta": 1
+  },
+  {
+   "at": 574,
+   "delta": 1
+  },
+  {
+   "at": 585,
+   "delta": 1
+  },
+  {
+   "at": 709,
+   "delta": 1
+  },
+  {
+   "at": 537,
+   "delta": 5
+  }
+ ],
+ "ciphertext_sha256": "4f133ff9c12192aaf2d199598f3b8047394523f307e6c73a3874f65c454daac6",
+ "layout_note": "Edits that map the received stream onto the indicator length: one unknown cell inside each short group, one dropped letter inside each long group, and free whole-group losses, placed by annealing and then exhaustive descent with the order fixed. Placements are fitted, not observed."
+}

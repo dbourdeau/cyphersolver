@@ -1,0 +1,3 @@
+# Prior art: Georgy Chicherin to Viktor Kopp, SALAMBO dispatch 10422, 8 December 1920 (Armenia)
+
+Searched on 20 Dec 2026: the upstream targets at 66e1fec1d66 (by serial, indicator and catalogue number), the open and closed pull requests and issues for SALAMBO and the indicator, the claim thread #542, and the text layer of Dokumenty vneshnei politiki SSSR vol. III (Moscow, 1959) for the serial, date and names. No decipherment, clear copy or printed text of this wire was found. Feng-Yi Wang (agp1p7) read other SALAMBO wires in #2767-#2781; none is this one. The 12 Dec 2026 ink pass (output/solve_ink4076_2026-12-12) recorded the witness and its overlap checks.
