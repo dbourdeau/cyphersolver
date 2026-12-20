@@ -804,9 +804,9 @@ These are not gaps in the reading (12 Nov 2026):
 - `beling/letters/1814-01-04/` (18-19 Dec 2026): the letter of 4 January 1814: `transcription.txt` (copy B, version 3, all six pages, open doubts marked), `line_by_line_decode.txt` (decode650.py on it), `reading.txt` (three coded copies, counted), `reading_copyB_alone.txt`, `reading_three_copy_marked.txt`, `carriers.tsv`, `checks.md`, `image_verdicts.tsv`, `collation_three_copies.tsv`, `copy_agreement.txt`, the builder's two readers' files and settlement tables, `collation_B_C.tsv`, `frame0039_blind_reread_diff.tsv`
 - `beling/claiborne_reading_period.txt` (18 Dec 2026): the three Claiborne letters as read at the time, from the Madison edition
 - `claiborne/` (folded in on 14 Nov 2026 from `targets/claiborne1806`, PR #564 and PR #581, Brice Dudout): `transcription.txt`
-  (the groups of the three letters lined up with Wagner's words), `transcription_corrections.tsv` (three corrections seen on
-  the images), `we028_check.py` (the code sheet under the block reversal, unchanged, against Wagner's words), `key.tsv` (the
-  contributor's own partial key, 261 values, built from Wagner's words before the match), `decryption.txt`, `reading.md`,
+  (the groups of the three letters lined up with the period readings), `transcription_corrections.tsv` (three corrections seen on
+  the images), `we028_check.py` (the code sheet under the block reversal, unchanged, against the period readings), `key.tsv` (the
+  contributor's own partial key, 261 values, built from the period readings before the match), `decryption.txt`, `reading.md`,
   `validation.txt`, `frozen/`, and the former folder's `NOTES_PR564.md` and `profile_PR564.json`
 
 ## Follow-up commit of the contributor (12 Nov 2026, c84e484c of PR 415)
@@ -838,18 +838,20 @@ note and the integration's mark, No. 28).
 
 **Status of this part: read from the decipherment of the time (18 Dec 2026; in progress until then).** Three letters of William C. C. Claiborne, governor of the Orleans Territory, to
 James Madison: New Orleans, 24 Oct 1805 (NARA RG 59, Territorial Papers, Orleans, microfilm T260 roll 7 images
-0224-0226), 13 Jan 1806 (roll 8 image 0045) and 25 Nov 1806 (roll 8 image 0409). Each carries Jacob Wagner's decipherment
-between the lines, and the *Papers of James Madison* print the texts with the note "State Department code; key not
-found" (by the contributor's record and search snippets). Brice Dudout, with an AI agent, transcribed the groups, lined
-them up with Wagner's words (328 words) and rebuilt 261 values and the block structure from them (27 Oct 2026, PR #564).
+0224-0226), 13 Jan 1806 (roll 8 image 0045) and 25 Nov 1806 (roll 8 image 0409). The *Papers of James Madison* attribute the
+interlinear decipherments of October 1805 and November 1806 to Jacob Wagner. For January 1806 they identify
+a State Department clerk without giving a name. This attribution, checked against the edition on 18 December,
+supersedes the earlier blanket attribution to Wagner in the November records.
+Brice Dudout, with an AI agent, transcribed the groups, lined
+them up with the period readings (328 words) and rebuilt 261 values and the block structure from them (27 Oct 2026, PR #564).
 At the integration of PR #564 the project found that his values are the State Department code with its blocks of 100 in
 reverse order, the numbering of Morris's copy. The owner decided on 14 Nov 2026 that the folder `targets/claiborne1806`
 joins this target (one key, one entry), provided the same-map claim held when checked again. It does.
 
 ### The same map (checked again, 14 Nov 2026)
 
-Own script, written for this check, on `claiborne/key.tsv` (the contributor's values, which were built from Wagner's
-words and not from any code sheet) against `beling/key/codebook_M97_13_transcription.csv`:
+Own script, written for this check, on `claiborne/key.tsv` (the contributor's values, which were built from the interlinear
+readings) against `beling/key/codebook_M97_13_transcription.csv`:
 
 - Every one of the 1,600 rows of the sheet's column `morris_number_after_reversal` is 100*(15-i) + r: the column is the
   pure reversal and nothing else.
@@ -877,9 +879,8 @@ So Claiborne's copy (sent by Wagner on 8 July 1805, by the contributor's record 
 
 ### Figures, per letter
 
-The texts are Wagner's, so the question is not whether the letters are read but how far the code sheet, used unchanged
-under the reversal, gives his words. Strict count = the mechanical rule of `claiborne/we028_check.py` (the values of a
-word's groups, joined, spell Wagner's word; overlaps of one or two letters and I/J, U/V allowed; nothing else):
+The comparison measures how much of the interlinear decipherment the code sheet reproduces under the reversal. Strict count = the mechanical rule of `claiborne/we028_check.py` (the values of a
+word's groups, joined, spell the clerk's word; overlaps of one or two letters and I/J, U/V allowed; nothing else):
 
 | letter | coded words | reproduced mechanically (strict) | with the hand classification |
 |---|---|---|---|
@@ -900,10 +901,10 @@ and is not the key of this target.
 
 ### What is and is not claimed
 
-- Outcome for these three letters: read from Wagner's decipherments of the time (existing), and matched with a key from
+- Outcome for these three letters: read from the interlinear decipherments, and matched with a key from
   external sources (the code sheet under the reversal). The editors' "key not found" is explained. No new text.
 - Credit: Brice Dudout for the transcription, the alignment and the rebuild of 261 values and of the block structure
-  from Wagner's words, made before the match by the contributor's record (one commit); and for the second pass (image
+  from the period readings, made before the match by the contributor's record (one commit); and for the second pass (image
   0226, the 1077 argument, the search for the letters at the Library of Congress). The identification of his table with
   the reversed code sheet was made at the integration of PR #564. The code sheet is Beling's transcription; the
   reversal was found by WAINUT for Morris.
