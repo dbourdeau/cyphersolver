@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "target": "haeupl1900kematen",
+  "title": "Cipher postcard to Maria Häupl, Gruss aus Kematen (c. 1900-1905, catalogue 7261)",
+  "documents": [
+    {
+      "id": "klieber3",
+      "read": "read",
+      "shelfmark": "Kurt Klieber collection, Maria Häupl postcard, Gruss aus Kematen, printed publisher number 8136",
+      "date": "c. 1900-1905",
+      "year": 1902,
+      "country": "Austria",
+      "route": "Baar -> Maria Häupl ('Midele', Innsbruck)",
+      "places": {
+        "from": "Kematen in Tirol",
+        "to": "Innsbruck"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear text on the card. Independently verified sign-by-sign against Raimund Mair's 29 Mar 2026 comment-72822 on innsbruck-erinnert.at."
+      },
+      "length": {
+        "tokens": 48,
+        "distinct": 17,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://innsbruck-erinnert.at/wp-content/uploads/2025/11/Klieber_3.webp",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 4 lines (48 tokens) transcribed cleanly from the 2500x1637 facsimile."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Shared ternary digit-and-dot substitution on digits 1..8 with 1, 2, or 3 dots in alphabetical order (identical to catalogue 7260, using spare slot 8... for ü), with word spacing preserved.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": true,
+      "note": "1 to 3 dots follow each digit 1..8."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Downloaded the 2500x1637 facsimile Klieber_3.webp from innsbruck-erinnert.at and cropped the 4 cipher lines.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Applied the ternary digit-and-dot key shared with Gruss aus Oberperfuss (catalogue 7260) and identified 8... = ü in grüst.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "key_evidence": "Exact sibling key match with Gruss aus Oberperfuss (catalogue 7260) and confirmed against Raimund Mair's 29 Mar 2026 comment.",
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict physical line-word count (11 exact of 11 words = 1.0000)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-20",
+        "note": "Independent sign-by-sign transcription, sibling key verification, and confirmation of 8... = ü against the Kematen scan, with AI assistance (Gemini)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "klieber3",
+        "label": "4-line German cipher message on Gruss aus Kematen postcard to Maria Häupl",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 11,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Short Tyrolean postcard asking Maria ('Midele') why she was so moody yesterday, signed by Baar."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
