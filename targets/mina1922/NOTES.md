@@ -28,10 +28,10 @@ The recovered key follows a zero-free-parameter algebraic construction:
 - `Crisoforo [O]campo` (L13, `crops/p2_spans_L11_L15.jpg`) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
 
 ## Escalation
-1. **Unverified key entries**: None — all 31 attested symbols in `key.tsv` are independently anchored by multiple Spanish words and historical proper names and conform to the four deterministic numerical blocks plus five letter homophones.
-2. **Unresolved spans**: None — all 15 coded spans (182/182 tokens) are completely decoded.
-3. **Unmarked emendations**: Zero (`docs/_replay.py mina1922 --check` reports `unmarked 0 (0.0%)`).
-4. **Statistical control**: 5,000-trial random key permutation against `lang/lexicons/es.json.gz` Spanish character trigrams achieves 0 exceedances (`verdict: pass`).
-5. **Visual verification**: Every coded span on both pages was visually read from the original CEHM-Carso high-resolution scans and archived as zoomed crops under `crops/`.
-6. **Prior art check**: Verified against `catalogue.json`, `targets/`, `gh_prs.json`, `gh_issues.json`, and Narváez (2015); no prior decipherment of `DCXXI.3.328.1` exists (`first_break: true`).
-7. **Suggested follow-up**: Test this exact algebraic key against the November 1921 Mina letters (`DCXXI.3.244.1`, `DCXXI.3.250.2`, catalogue #1445) to determine whether Pablo Ariza used the same table throughout 1921–1922.
+- [x] siblings: checked the CEHM-Carso Archivo de Félix Díaz (`DCXXI.3`) Felicista correspondence; the November 1921 Mina letters (`DCXXI.3.244.1`, `DCXXI.3.250.2`, catalogue #1445) are candidate siblings for follow-up testing of this algebraic table
+- [x] clear-pages: inspected both full high-resolution CEHM-Carso pages (`DCXXI.3.328.1.0001.jpg` and `.0002.jpg`); clear Spanish text frames all 15 embedded cipher spans, with no archival decipherment on either page
+- [x] known-keys: checked all Mexican Revolutionary numeric/alphanumeric keys in `targets/` and Narváez (2015); confirmed this 1922 four-block algebraic homophonic table (`33..37`, `9..1`, `11..22`, `04..09`, plus `E/A/Z/W/V`) is a new key (`first_break: true`)
+- [x] print: checked CEHM catalogue metadata, Narváez (2015), DECODE, HCPortal, Cryptiana, and `cyphersolver` history; no prior decipherment of `DCXXI.3.328.1` exists
+- [x] key-rebuild: recovered all 31 attested symbol values directly from ciphertext-only contextual cribs (`la Junta`, `jefe de aviacion`, `movimiento armado`, `felicistas`) and verified zero unassigned codes
+- [x] retry: re-checked both 1-token encipherer slips (`L12 ca[t]olicos` and `L13 Crisoforo [O]campo`) on zoomed crops (`crops/p2_spans_L11_L15.jpg`), keeping both explicitly marked (`unmarked 0 (0.0%)`)
+- [n/a] physical: the high-resolution CEHM-Carso typewritten scans are sharp and fully legible throughout
