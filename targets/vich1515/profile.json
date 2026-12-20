@@ -248,6 +248,27 @@
    ],
    "what": "Revised reading (review2026-12/n73_reading_2026-12-20.md) measured with research/reading_audit/v10_relabel.py: 1,112 words, 208 holes, 0.842 (Brackx's reading under the same measure today: 1,099 words, 222 holes, 0.832; 0.824 as recorded in Oct). Look-alike letters 80 of 5,337 (1.50%, was 165, 3.09%). Still decoded, not read: under 95% and long unread stretches.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "HathiTrust tried in the user's Chrome (scripts had a 403): the catalogue lists one Doussinague item only (Hispanidad y catolicismo, 1939); a title search for La politica internacional de Fernando el Catolico finds only Maravall 1956 (search-only); a full-text phrase search finds the title only in a 1947 exhibition list of Spanish books (search-only). The 1944 book is not in HathiTrust, so p. 520 cannot be seen there.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Claims review: sif at 45.20 had been valued firm (firme, in firmeza) from Terrateig's paraphrase alone, against the rule that paraphrase only decides a look-alike or confirms a tentative value. Made tentative ({?firme}za, a hole); X 45.21 = z stays decided by the paraphrase. key_additions_2026-12-20.json, the reading and its English, and the snippet table updated; the snippet row for 'seria muy peligrosa ...' re-lined to ll. 56 and 66 where it is used.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Revised reading re-measured with research/reading_audit/v10_relabel.py after the sif change: 1,111 words, 209 holes, 0.842 (0.8417; was 0.8424 with 1,112 and 208); ll. 9-31 unchanged at 0.949; look-alike letters unchanged, 80 of 5,337 (1.50%). Still decoded, not read.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -291,7 +312,7 @@
   "key": "partial",
   "fraction_read": 0.842,
   "fraction_read_method": "measured",
-  "fraction_read_source": "review2026-12/n73_reading_2026-12-20.md (Brackx's reading of 23 Oct 2026 revised 20 Dec 2026 with the Terrateig snippets and a blind sin/sim image check), research/reading_audit/v10_relabel.share: 1,112 words, 208 holes and doubtful words: 0.842 (ll. 9-31, the quoted stretch: 0.949). Brackx's reading alone, same measure: 0.832.",
+  "fraction_read_source": "review2026-12/n73_reading_2026-12-20.md (Brackx's reading of 23 Oct 2026 revised 20 Dec 2026 with the Terrateig snippets and a blind sin/sim image check), research/reading_audit/v10_relabel.share: 1,111 words, 209 holes and doubtful words: 0.842 (1,112 and 208 before sif at 45.20 was made tentative the same day) (ll. 9-31, the quoted stretch: 0.949). Brackx's reading alone, same measure: 0.832.",
   "verification": [
    "matched control",
    "statistical test",
@@ -299,12 +320,12 @@
   ],
   "gaps": [
    {
-    "item": "72 unread code-group tokens (most once, probably names, e.g. 'por medio del [?1 group] de Pauia'), 27 tentative group tokens and 8 unvalued sign tokens (V 5, 7H, CII, Q)",
+    "item": "72 unread code-group tokens (most once, probably names, e.g. 'por medio del [?1 group] de Pauia'), 28 tentative group tokens and 8 unvalued sign tokens (V 5, 7H, CII, Q)",
     "blocker": "no-key-material",
-    "detail": "Read by context in four rounds after the crib (Brackx), then by the Terrateig snippets of 20 Dec 2026 (pp. 631-632), which cover ll. 32-36, 45, 50-51, 55-57 and 63-66 and nothing after l. 66. The rest needs the minute (AGS Estado leg. 847 fol. 125, not digitised) or Doussinague 1944 p. 520 (not online: archive.org, HathiTrust, Google Books metadata only)"
+    "detail": "Read by context in four rounds after the crib (Brackx), then by the Terrateig snippets of 20 Dec 2026 (pp. 631-632), which cover ll. 32-36, 45, 50-51, 56-57 and 63-66 and nothing after l. 66. The rest needs the minute (AGS Estado leg. 847 fol. 125, not digitised) or Doussinague 1944 p. 520 (not online: archive.org; Google Books metadata only; HathiTrust, searched in a browser on 20 Dec 2026, does not hold it)"
    },
    {
-    "item": "lines outside Terrateig's quotation and paraphrase (ll. 1-8, 37-44, 46-49, 52-54, 58-62, 67-124): read share 0.842 overall, 0.949 on ll. 9-31",
+    "item": "lines outside every printed phrase used (ll. 1-8, 37-44, 46-49, 52-55, 58-62, 67-124; a paraphrase at l. 48 changed nothing): read share 0.842 overall, 0.949 on ll. 9-31",
     "blocker": "needs-physical-access",
     "detail": "no crib reaches them online; the minute in Simancas or a copy of Doussinague 1944 would give one"
    },
@@ -336,9 +357,9 @@
     "state": "decoded, not read",
     "read_share": 0.842,
     "summary": "Ferdinand to Vich at Rome, 26 Oct 1515: he is displeased that through the Swiss's pride and folly in not waiting for his army, and the slowness of his viceroy and captain general, all of Italy is in danger, and still more at the weakness of the Pope, who is set on coming to terms with the French against the league's capitulation that no confederate may make peace or truce without the others; he does not believe the Pope will keep anything else, and Vich is to strengthen him on his behalf.",
-    "note": "20 Dec 2026: Brackx's reading (brackx2026/n73_reading.md, kept unchanged) revised with the Terrateig snippets and a blind sin/sim image check: 0.842 of words read as sense (v10, 1,112 words, 208 holes), 0.949 on ll. 9-31; look-alike readings 1.50% of letters, under the 3% limit. Still decoded, not read: under 95% and long unread stretches (ll. 1-5, 40-47, 52-56, 85-89, 95-100, 114-121).",
-    "cipher_words": 1112,
-    "holes": 208
+    "note": "20 Dec 2026: Brackx's reading (brackx2026/n73_reading.md, kept unchanged) revised with the Terrateig snippets and a blind sin/sim image check: 0.842 of words read as sense (v10, 1,111 words, 209 holes), 0.949 on ll. 9-31; look-alike readings 1.50% of letters, under the 3% limit. Still decoded, not read: under 95% and long unread stretches (ll. 1-5, 40-47, 52-56, 85-89, 95-100, 114-121).",
+    "cipher_words": 1111,
+    "holes": 209
    }
   ],
   "first_break": false,

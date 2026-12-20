@@ -14,8 +14,8 @@ the 3% limit, so it stays *decoded, not read*. Key partial: 77 group tokens unre
 
 **Revision of 20 Dec 2026: 0.842, look-alikes under 3%, still decoded, not read.** Terrateig's further quoted phrases
 and paraphrase of the letter (vol. I pp. 631-632), reached as Google Books search snippets, cover ll. 32-36, 45, 50-51,
-55-57 and 63-66; a blind image check of the `sin` tokens the model had read *en* settled 37 of them as *ſim*. The revised
-reading (`review2026-12/n73_reading_2026-12-20.md`; Brackx's files unchanged) measures 0.842 (1,112 words, 208 holes;
+56-57 and 63-66; a blind image check of the `sin` tokens the model had read *en* settled 37 of them as *ſim*. The revised
+reading (`review2026-12/n73_reading_2026-12-20.md`; Brackx's files unchanged) measures 0.842 (1,111 words, 209 holes, with `sif` at 45.20 tentative;
 Brackx's reading under the same measure today 0.832) and look-alike readings 80 of 5,337 letters (1.50%). Under 95%,
 with long unread stretches, it stays *decoded, not read*. Doussinague 1944 is still not online.
 
@@ -120,15 +120,15 @@ letters, as whole units, and as context breaks around symbol runs: -2.7 to -3.5 
 The 1511-12 nomenclator, the N.74 system and the N.79 "Clave de cifra" table were compared: none fits.
 
 ## Remaining gaps
-- 72 unread code-group tokens (most once, probably names), 27 tentative group tokens and 8 unvalued sign tokens (`V` 5, `7H`, `CII`, `Q`) - blocker: no-key-material; four context rounds after the crib (Brackx), then the Terrateig snippets of 20 Dec 2026, which reach nothing after l. 66; the minute (AGS Estado leg. 847 fol. 125, not digitised) or Doussinague 1944 p. 520 (not online: archive.org, HathiTrust, Google Books metadata only) would give a crib for the rest
-- lines outside Terrateig's quotation and paraphrase (ll. 1-8, 37-44, 46-49, 52-54, 58-62, 67-124) - blocker: needs-physical-access; no crib reaches them online; the minute or a copy of Doussinague 1944
+- 72 unread code-group tokens (most once, probably names), 28 tentative group tokens and 8 unvalued sign tokens (`V` 5, `7H`, `CII`, `Q`) - blocker: no-key-material; four context rounds after the crib (Brackx), then the Terrateig snippets of 20 Dec 2026, which reach nothing after l. 66; the minute (AGS Estado leg. 847 fol. 125, not digitised) or Doussinague 1944 p. 520 (not online: archive.org; Google Books metadata only; HathiTrust, searched in Chrome on 20 Dec 2026, does not hold it) would give a crib for the rest
+- lines outside every printed phrase used (ll. 1-8, 37-44, 46-49, 52-55, 58-62, 67-124; a paraphrase at l. 48 changed nothing) - blocker: needs-physical-access; no crib reaches them online; the minute or a copy of Doussinague 1944
 - look-alike readings 1.50% of letters (18 `sin` read *en*, 44 `X` read *s*/*z* by the model), under the 3% limit - blocker: needs-physical-access; `X` is one sign for r, s and z, which no image splits; 5 `sin` tokens judged *ſin* against the model and 13 unclear at the 1,147-px PARES resolution
 
 ## Escalation
 - [x] siblings: the Vich ciphered letters on PARES (8714 N.12, N.26, N.39; 8715 N.41-N.79) sorted; none of the deciphered ones is in this key; N.72 (16 Oct 1515) is a clear letter on another matter
 - [x] clear-pages: the four images carry only the docket, the clear opening and the dateline
 - [x] known-keys: the 1511-12 nomenclator, the N.74 (1519) system and the N.79 table compared; none fits
-- [x] print: Terrateig 1963 vol. I pp. 631-634 quotes the letter (used as the crib for ll. 9-31; its further phrases on pp. 631-632, reached as Google Books snippets of FTTRAAAAMAAJ on 20 Dec 2026, used for ll. 32-66); its source, the minute AGS Estado leg. 847 fol. 125, is printed in full in Doussinague 1944 p. 520, not found online (archive.org, HathiTrust, Google Books); CSP Spain II no. 240 refers to it (Brackx)
+- [x] print: Terrateig 1963 vol. I pp. 631-634 quotes the letter (used as the crib for ll. 9-31; its further phrases on pp. 631-632, reached as Google Books snippets of FTTRAAAAMAAJ on 20 Dec 2026, used for ll. 32-66); its source, the minute AGS Estado leg. 847 fol. 125, is printed in full in Doussinague 1944 p. 520, not found online (archive.org; Google Books record only; HathiTrust searched in Chrome on 20 Dec 2026: not held); CSP Spain II no. 240 refers to it (Brackx)
 - [x] key-rebuild: sign alphabet recovered ciphertext-only by joint annealing, groups read by context in three passes (Brackx); validated here (pass)
 - [x] retry: four rounds after the crib re-read every unread group; a solver ranking of the remaining repeated groups gave flat margins; the last round changed nothing. 20 Dec 2026: every look-alike and hole in ll. 32-66 retried against the snippets, and the 57 model-read `sin` = *en* tokens checked on blind crops
 
@@ -139,15 +139,18 @@ The 1511-12 nomenclator, the N.74 system and the N.79 "Clave de cifra" table wer
 - `OT` (32.12, *palabra*) and `xed` (32.7, *ni*) - read: holes; checked: image, decode, Terrateig's quotation; firm values give *c* and *la* where the print has *p* and *ni*
 
 ## Maintainer decisions, 20 Dec 2026
-- Doussinague 1944 p. 520 not found online after archive.org, HathiTrust, Google Books (feed and ids vhM3zwEACAAJ, VjsvzwEACAAJ) and BHO's CSP Spain II: recorded as an outside blocker, not a workable gap.
+- Doussinague 1944 p. 520 not found online after archive.org, HathiTrust (403 to scripts; then searched in Chrome: catalogue, title and full-text search, the book is not held), Google Books (feed and ids vhM3zwEACAAJ, VjsvzwEACAAJ) and BHO's CSP Spain II: recorded as an outside blocker, not a workable gap.
 - Terrateig's text is used only as short phrases from search snippets (`review2026-12/crib_terrateig_snippets.tsv`); the book is in copyright and its pages are not reproduced.
-- A phrase inside Terrateig's quotation marks counts as the minute's words: it may value a group and decide a look-alike at its token. His paraphrase may decide a look-alike or confirm a tentative value only where it repeats three or more neighbouring words of the decode; a group valued from paraphrase alone stays tentative (a hole): `pin pud` *antes*, `xeo` *manera* (63, 65), `ril` *cierta*.
-- Where a firm value and the print disagree (32 `xed` *la*/*ni*, `OT` *c*/*p*; 35 `ZO` *m*/*rç*), the word stays a hole; no firm value was changed.
+- A phrase inside Terrateig's quotation marks counts as the minute's words: it may value a group and decide a look-alike at its token. His paraphrase may decide a look-alike or confirm a tentative value only where it repeats three or more neighbouring words of the decode; a group valued from paraphrase alone stays tentative (a hole): `pin pud` *antes*, `xeo` *manera* (63, 65), `ril` *cierta*, `sif` *firme* (45.20, see below).
+- Where a firm value and the print disagree (32 `xed` *la*/*ni*, `OT` *c*/*p* in *palabra*; 35 `ZO` *m*/*rç* in *esfuerço*), the word stays a hole; no firm value was changed.
 - `PHI` + `SUPNO` is read as the abbreviation *Sᵈ* (*Santidad*), written as the abbreviation with no letters supplied, so it counts as read: it always follows `bac` *su*, and Terrateig's paraphrase has *S. S.* at two of its five places (50-51, 63).
 - The blind crop check was made by the model (Claude Opus 5.5), not a person, so it is no `sign_check` or `human_check`; it was judged on shuffled ids before the key was opened, with 6 controls (4 answered, all right; 2 unclear). Only judgements that agree with the model's value become "image-checked"; the 5 contrary and 13 unclear ones stay model-assigned (three contrary ones fall where the sense needs *en*).
 - Brackx's files in `brackx2026/` are left as he sent them; the revision lives in `review2026-12/` and the profile points to it. Credit for the key, the reading and the first crib stays his (issue #94).
 - Class kept *decoded, not read*: the look-alike share is under 3% now, but 0.842 is under 95% and the unread stretches (ll. 1-5, 40-47, 52-56, 85-89, 95-100, 114-121) are not scattered holes. The open-avenues tier is not claimed: the letter does not build sentences with only scattered holes.
 - The read share is now measured with today's `v10_relabel.py`, which gives Brackx's October file 0.832 (222 holes) where it gave 0.824 (235) on 25 Oct; both figures are stated.
+- Claims review (later on 20 Dec 2026): `sif` at 45.20 had been made firm (*firme*, in *firmeza*) from Terrateig's paraphrase alone, against the rule above. Conservative choice: `sif` stays tentative, so the reading has *{?firme}za*, a hole; `X` 45.21 = z stays decided by the paraphrase (a look-alike). Re-measured with `v10_relabel.py`: 1,111 words, 209 holes, 0.842 (0.8417, was 0.8424); ll. 9-31 0.949 and look-alikes 1.50% unchanged; tentative group tokens 28.
+- The snippet row *sería muy peligrosa ...* is used at 56 and 66, not across ll. 55-57: its line field now reads 56, 66, and the covered lines are given as 32-36, 45, 50-51, 56-57 and 63-66 (l. 55 joins the lines no printed phrase reaches). The paraphrase at l. 48 changed nothing and is not counted as cover.
+- HathiTrust, a 403 to scripts, was searched in Chrome on 20 Dec 2026: its catalogue has one Doussinague item (*Hispanidad y catolicismo*, 1939), a title search finds only Maravall 1956, a full-text phrase search finds the title only in a 1947 exhibition list. Doussinague 1944 is not held there; the blocker stands.
 
 ## Log
 
@@ -159,3 +162,5 @@ The 1511-12 nomenclator, the N.74 system and the N.79 "Clave de cifra" table wer
   Gist re-copied; 0.824, still decoded, not read; `_validate.py` pass; prior print recorded (Doussinague 1944).
 - 20 Dec 2026: Doussinague 1944 sought online, not found; Terrateig pp. 631-632 snippets used for ll. 32-66; blind
   image check of 57 `sin` tokens (37 settled); revised reading 0.842, look-alikes 1.50%; still decoded, not read.
+- 20 Dec 2026 (claims review): `sif` at 45.20 made tentative (paraphrase only); re-measured 0.842 (1,111 words,
+  209 holes); HathiTrust searched in Chrome, Doussinague 1944 not held.
