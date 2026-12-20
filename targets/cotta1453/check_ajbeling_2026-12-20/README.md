@@ -4,6 +4,12 @@
 
 Andrew Beling matched the key and published R5495 and four partial decodes on 14 December 2026 ([#2285](https://github.com/dbourdeau/cyphersolver/pull/2285), [#2306](https://github.com/dbourdeau/cyphersolver/pull/2306)). Frąckiewicz, Historical Cipher Decipherment Laboratory, supplied the revised key, signs, sentences and translations on 16 December ([#2552](https://github.com/dbourdeau/cyphersolver/issues/2552), [#2553](https://github.com/dbourdeau/cyphersolver/issues/2553)). The maintainers reproduced his decoder on 17 December. This is an image check and a comparison of the two sets of files. The original test, both profiles and both editions stand as deposited.
 
+The proposed [update in #2838](https://github.com/dbourdeau/cyphersolver/pull/2838) credits
+Frąckiewicz’s sibling evidence for the last word sign and prints *[d]uxe* with the first letter
+supplied. The image check supports that caution. Its 58/63 and the outside edition’s 60/61 use
+different divisions and different editorial conventions. The checks below concern the individual
+forms and the two outside folders. They do not replace that reading or its count.
+
 ## Sources and readers
 
 Biblioteca Statale di Cremona, ms. Albertoni 97, f. 48r, dated 8 March 1453, [DECODE](https://de-crypt.org/decrypt-web/RecordsList) R2853, PDF p. 61, right leaf (1754 × 1197 opening). Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1597 nos. 137, 143, 144 and 167 and cart. 1598 nos. 21–25 and 33. The tables use DECODE record numbers, [Frąckiewicz’s row numbers](../outside_KubaFracek_2026-12-16/edition.txt) and approximate pixel centres from the upper left of the unscaled images. Only the top slip of R5498 uses this key. R5445 shares the edition file but uses [Johannes Bonus’s key on f. 47r](../../bonus1453/), so it is excluded.
@@ -47,7 +53,7 @@ Run `python3 -IB targets/cotta1453/check_ajbeling_2026-12-20/check.py` from the 
 | R5467 | 25 | 0 | R5499 | 207 | 2 |
 | R5495 | 60 | 1 | R5507 | 78 | 0 |
 
-The 60/61 in this version of R5495 uses different word divisions from the deposited 57/62. The code reports all question marks, bracketed gaps and three explicit suppressions of `lam^` separately. Suppression overrides the key’s *f* on R5444.04 and R5499.07–08. A questioned sign still supplies its proposed value for this comparison. A blot or cancellation without a supplied word creates no word in the edition. Choices between `7` and `7ob`, `8` and `8n`, *os/om* and *r/ot* can also use context. The risk remains even in the exact column. The second reader ran the script twice and independently reproduced the ten counts by stripping clear passages and counting joined words with and without editorial brackets.
+The 60/61 in this version of R5495 uses different word divisions from the 57/62 on main at 66e1fec1d66. The code reports all question marks, bracketed gaps and three explicit suppressions of `lam^` separately. Suppression overrides the key’s *f* on R5444.04 and R5499.07–08. A questioned sign still supplies its proposed value for this comparison. A blot or cancellation without a supplied word creates no word in the edition. Choices between `7` and `7ob`, `8` and `8n`, *os/om* and *r/ot* can also use context. The risk remains even in the exact column. The second reader ran the script twice and independently reproduced the ten counts by stripping clear passages and counting joined words with and without editorial brackets.
 
 The two post-hoc copy comparisons reproduce at 0.937 for R5443/R5499 and 0.957 for R5496/R5497, above the best of 200 shuffled keys (0.782 and 0.789, seed 27). Each revised 2403 decode also scores above 1,000 shuffles on Beling’s Italian trigram model. Scores in table order for those four are −2.480, −2.511, −2.478 and −2.606. The script shuffles lower-case one- and two-letter values with seeds 1 through 1,000. Longer words stay fixed. These controls check consistency of the system. They cannot certify particular marks.
 
