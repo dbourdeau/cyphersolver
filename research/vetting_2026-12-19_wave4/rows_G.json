@@ -1,0 +1,282 @@
+[
+ {
+  "year": 1898,
+  "date": "7 Dec 1898 (the last digit of the year on the form is a flourish, 7 or 8; the contributor dates it 1898)",
+  "title": "[Porfirio Diaz] to Gen. Bernardo Reyes, 7 Dec 1898 (DLI.28.5406.1): three-figure cipher groups, bare",
+  "correspondents": "[Porfirio Diaz] -> Gen. Bernardo Reyes (DLI.28.5406.1)",
+  "place": "Mexico City -> Monterrey",
+  "language": "Spanish",
+  "region": "Americas",
+  "period": "1801-1900",
+  "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.28.5406.1",
+  "folio_note": "One page, Telegrafos Federales form 5406, Mexico to Monterrey, about 55 three-figure groups (range 0-584) in seven lines, closing clear words \"lo comunico a Vd\" and two groups.",
+  "cls": "C",
+  "status": "Split from lead 11290 (wave 4 vetting, 19 Dec 2026): one telegram, bare; the scan was viewed at full size and no decipherment is on the form.",
+  "why": "A telegram of 1898 from Mexico City to Reyes in Monterrey in a three-figure table (groups up to 584), a different system from the presidential key (targets/diaz1886, 150-6300) and from the two-figure telegrams of 1896-1902.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored from the scan viewed 19 Dec 2026: a short bare telegram with clear words as cribs.",
+  "verify": "Compare with the transcription in targets/diaz1886/agp1p7_extension_1889_1909; look for translated Diaz-Reyes siblings in Fondo DLI that share the table.",
+  "links": [
+   {
+    "label": "CEHM DLI.28.5406.1 p. 1",
+    "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/28/5406/1/DLI.28.5406.1.0001.jpg"
+   }
+  ],
+  "seen": "image",
+  "source": "PR #2588 (agp1p7), split from catalogue 1460",
+  "prior_art": "Searched 19 Dec 2026 for this telegram: DECODE, Tomokiyo, Lasry, CEHM description, literature; no decipherment found.",
+  "needs_archive_scan": "no",
+  "access_note": "Scans on the CEHM-Carso public viewer (visor.cehm.org.mx), linked above; CEHM reserves the image rights",
+  "ark": "",
+  "repository": "cehm",
+  "vetting": {
+   "date": "2026-12-19",
+   "by": "dbourdeau with Claude (wave 4 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "CEHM-Carso visor, DLI.28.5406.1 page 0001 (2,062 x 2,664 px), fetched 19 Dec 2026 and viewed at full size",
+    "extent": "One page, Telegrafos Federales form no. 5406, Mexico to Monterrey, received at Monterrey, addressed to Gral. B. Reyes; seven lines of comma-separated three-figure groups and a closing line of clear words.",
+    "cipher": "About 55 comma-separated groups of one to three digits, most of three (237 recurs many times, also 89, 64, 494, 165), written in pencil-like hand with hooked 7s, then the clear words 'lo comunico a Vd' and two more groups; no plaintext above or between the lines, none filed with the form."
+   },
+   "prior_art": {
+    "decode": "decode_search.py on Escontria, Cuernavaca, Monterrey and Bernardo Reyes: 0 records, so no DECODE entry for this telegram or its correspondents.",
+    "tomokiyo": "No page on Mexican Porfirian telegrams on Tomokiyo's Cryptiana was found for Diaz, Reyes or the Fondo DLI; not exhaustive.",
+    "lasry": "Not in Lasry's GL.htm key list (no Mexican 1898 item); no Lasry paper on the Reyes archive located.",
+    "edition": "CEHM records DLI.28.5406.1 as 'Sin traduccion'; no printed edition of the Reyes-Diaz telegrams of December 1898 was found.",
+    "literature": "Studies of the Reyes archive and of Diaz's cipher telegrams (Narvaez 2019, Angel and Morales-Luna 2008, as cited in catalogue 1460's vetting) treat the Clave del Sr. Presidente; none reads this three-figure telegram."
+   },
+   "key_check": "The presidential key (targets/diaz1886, 150-6300) uses three- and four-figure groups, so it was not tested on these groups; this telegram's range 0-584 differs, and nothing is known to fit it.",
+   "duplicates": "Split from catalogue 1460 and from 11290 (alone, narrowed to DLI.25.4925.1); the transcription of 5406 sits in targets/diaz1886/agp1p7_extension_1889_1909 (alt_keys_catalog.md) with no reading; no other entry.",
+   "searches": [
+    {
+     "query": "known.py 'DLI.28.5406' (shelfmark with decipher)",
+     "result": "Only the research/issue_leads_2026-12-17_diaz1886_altkeys candidates and the latam_mexico sweep rows listing DLI.28.5406.1 as untranslated."
+    },
+    {
+     "query": "decode_search.py Bernardo Reyes, Monterrey, Cuernavaca",
+     "result": "Zero DECODE records, so no reading of the 1898 Diaz telegram is on file there."
+    },
+    {
+     "query": "Diaz Reyes telegrama cifrado 7 diciembre 1898 clave tres cifras",
+     "result": "No decipherment found; only general studies of the Reyes correspondence and of the presidential key."
+    }
+   ],
+   "verdict": "open",
+   "key_held": "targets/diaz1886 Clave del Sr. Presidente (150-6300): does not cover the groups below 150 that make up much of this text."
+  }
+ },
+ {
+  "year": 1901,
+  "date": "17 Mar 1901",
+  "title": "Porfirio Diaz to Gen. Bernardo Reyes, Cuernavaca, 17 Mar 1901 (DLI.34.6603.1): two-figure cipher groups with a few clear words, bare",
+  "correspondents": "Porfirio Diaz -> Gen. Bernardo Reyes (DLI.34.6603.1)",
+  "place": "Cuernavaca -> Mexico City",
+  "language": "Spanish",
+  "region": "Americas",
+  "period": "1801-1900",
+  "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.34.6603.1",
+  "folio_note": "One page, Telegrafos Federales form no. 17, Cuernavaca, 17 March 1901, urgent, to General Bernardo Reyes; about 80 two-figure groups (10-99) in six lines with the clear words en, para, enteramente.",
+  "cls": "C",
+  "status": "Split from lead 11290 (wave 4 vetting, 19 Dec 2026): one telegram, bare; the scan was viewed at full size and no decipherment is on the form.",
+  "why": "Diaz's own urgent telegram of March 1901 to Reyes, in a two-figure table (10-99) that is not the Clave del Sr. Presidente, with three clear words as cribs.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored from the scan viewed 19 Dec 2026: a short bare telegram with clear words as cribs.",
+  "verify": "Compare with the transcription in targets/diaz1886/agp1p7_extension_1889_1909; look for translated Diaz-Reyes siblings in Fondo DLI that share the table.",
+  "links": [
+   {
+    "label": "CEHM DLI.34.6603.1 p. 1",
+    "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6603/1/DLI.34.6603.1.0001.jpg"
+   }
+  ],
+  "seen": "image",
+  "source": "PR #2588 (agp1p7), split from catalogue 1460",
+  "prior_art": "Searched 19 Dec 2026 for this telegram: DECODE, Tomokiyo, Lasry, CEHM description, literature; no decipherment found.",
+  "needs_archive_scan": "no",
+  "access_note": "Scans on the CEHM-Carso public viewer (visor.cehm.org.mx), linked above; CEHM reserves the image rights",
+  "ark": "",
+  "repository": "cehm",
+  "vetting": {
+   "date": "2026-12-19",
+   "by": "dbourdeau with Claude (wave 4 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "CEHM-Carso visor, DLI.34.6603.1 page 0001 (1,812 x 2,341 px), fetched 19 Dec 2026 and viewed at full size",
+    "extent": "One page, Telegrafos Federales form, Num. 17, Cuernavaca to Mexico, 17 Mar 1901, '!Urgente!', to Sr. General Bernardo Reyes; six lines of full-stop-separated two-figure groups.",
+    "cipher": "About 80 two-figure groups (10-99), written separated by full stops across six lines, with three Spanish words in clear in the lines ('en', 'para', 'enteramente'); no plaintext above or between the lines and no signature in cipher."
+   },
+   "prior_art": {
+    "decode": "decode_search.py on Escontria, Cuernavaca, Monterrey and Bernardo Reyes: 0 records, so the 1901 Cuernavaca telegram is not in DECODE.",
+    "tomokiyo": "No Tomokiyo Cryptiana page on Diaz or Reyes telegrams of 1901 was found; not exhaustive.",
+    "lasry": "Not in Lasry's GL.htm; no Lasry paper on the 1901 Cuernavaca telegram located.",
+    "edition": "CEHM records DLI.34.6603.1 as 'Sin traduccion'; no printed edition of Diaz's March 1901 telegram to Reyes was found.",
+    "literature": "Narvaez 2019 and Angel and Morales-Luna 2008 (as cited in catalogue 1460's vetting) study the presidential key; neither reads a two-figure telegram of 17 March 1901."
+   },
+   "key_check": "The presidential key (targets/diaz1886) has groups 150-6300 and cannot be applied to 10-99; no two-figure table for Diaz is known, so no key was tested.",
+   "duplicates": "Split from catalogue 1460 and 11290; its transcription is in targets/diaz1886/agp1p7_extension_1889_1909 (alt_keys_catalog.md) without a reading; the other two-figure telegrams (4925 of 1896, 6727 of 1902) have different group ranges.",
+   "searches": [
+    {
+     "query": "known.py 'DLI.34.6603' with Cuernavaca 1901",
+     "result": "Only the diaz1886 alt-keys candidates file and the latam_mexico sweep row; no reading."
+    },
+    {
+     "query": "decode_search.py Cuernavaca, Bernardo Reyes",
+     "result": "Zero DECODE records for this sender and route."
+    },
+    {
+     "query": "Porfirio Diaz telegrama cifrado Cuernavaca marzo 1901 Reyes descifrado",
+     "result": "No decipherment of the March 1901 telegram found; only general literature on the Reyes archive."
+    }
+   ],
+   "verdict": "open",
+   "key_held": "targets/diaz1886 Clave del Sr. Presidente (150-6300): does not fit the two-figure groups here."
+  }
+ },
+ {
+  "year": 1902,
+  "date": "28 Jan 1902",
+  "title": "Blas Escontria to the Minister of War, San Luis Potosi, 28 Jan 1902 (DLI.34.6727.1): two-figure cipher groups with clear words, bare",
+  "correspondents": "Blas Escontria -> the Minister of War (DLI.34.6727.1)",
+  "place": "San Luis Potosi -> Mexico City",
+  "language": "Spanish",
+  "region": "Americas",
+  "period": "1801-1900",
+  "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.34.6727.1",
+  "folio_note": "One page, Mensaje Oficial (Modelo C-8), Potosi to Mexico, 28 Jan 1902, signed Blas Escontria; about 170 two-figure groups (1-64) in 20 lines with clear words (al, ayer, despues, su, no tener, conveniente, mismo que).",
+  "cls": "C",
+  "status": "Split from lead 11290 (wave 4 vetting, 19 Dec 2026): one telegram, bare; the scan was viewed at full size and no decipherment is on the form.",
+  "why": "A governor's telegram of 1902 to the Minister of War in a two-figure table (1-64), different from Diaz's presidential key, with a dozen clear words as cribs and the signature in clear.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored from the scan viewed 19 Dec 2026: a short bare telegram with clear words as cribs.",
+  "verify": "Compare with the transcription in targets/diaz1886/agp1p7_extension_1889_1909; look for translated Diaz-Reyes siblings in Fondo DLI that share the table.",
+  "links": [
+   {
+    "label": "CEHM DLI.34.6727.1 p. 1",
+    "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/34/6727/1/DLI.34.6727.1.0001.jpg"
+   }
+  ],
+  "seen": "image",
+  "source": "PR #2588 (agp1p7), split from catalogue 1460",
+  "prior_art": "Searched 19 Dec 2026 for this telegram: DECODE, Tomokiyo, Lasry, CEHM description, literature; no decipherment found.",
+  "needs_archive_scan": "no",
+  "access_note": "Scans on the CEHM-Carso public viewer (visor.cehm.org.mx), linked above; CEHM reserves the image rights",
+  "ark": "",
+  "repository": "cehm",
+  "vetting": {
+   "date": "2026-12-19",
+   "by": "dbourdeau with Claude (wave 4 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "CEHM-Carso visor, DLI.34.6727.1 page 0001 (1,769 x 2,857 px), fetched 19 Dec 2026 and viewed at full size",
+    "extent": "One page, Telegrafos Federales Mensaje Oficial form, Num. 11, Potosi to Mexico, 28 Jan 1902, to C. Ministro Guerra, signed Blas Escontria; twenty lines of two-figure groups.",
+    "cipher": "About 170 full-stop-separated two-figure groups (1-64) in twenty lines with Spanish words written in clear among them (al, ayer, despues, a, su, y, no tener, de, me, ya, conveniente, mismo que); the signature Blas Escontria is in clear; no plaintext above or between the lines."
+   },
+   "prior_art": {
+    "decode": "decode_search.py on Escontria, Cuernavaca, Monterrey and Bernardo Reyes: 0 records, so Escontria's telegram is not in DECODE.",
+    "tomokiyo": "No Tomokiyo Cryptiana page on Escontria or on Mexican war-ministry telegrams of 1902 was found; not exhaustive.",
+    "lasry": "Not in Lasry's GL.htm; no Lasry paper on Escontria's telegram located.",
+    "edition": "CEHM records DLI.34.6727.1 as 'Sin traduccion'; no printed edition of Escontria's telegram of 28 January 1902 was found.",
+    "literature": "Narvaez 2019 and Angel and Morales-Luna 2008 (cited in catalogue 1460's vetting) deal with the presidential key; none reads Escontria's two-figure telegram of January 1902."
+   },
+   "key_check": "Groups run 1-64, the presidential key (150-6300, targets/diaz1886) cannot apply; no governor-to-ministry table for 1902 is known here, so no key was tested.",
+   "duplicates": "Split from catalogue 1460 and 11290; its transcription is in targets/diaz1886/agp1p7_extension_1889_1909 (alt_keys_catalog.md) with no reading; 4925 (1896) and 6603 (1901) have other group ranges.",
+   "searches": [
+    {
+     "query": "known.py 'DLI.34.6727' with Escontria",
+     "result": "Only the diaz1886 alt-keys candidates file and the latam_mexico sweep row; no reading."
+    },
+    {
+     "query": "decode_search.py Escontria",
+     "result": "Zero DECODE records for Blas Escontria."
+    },
+    {
+     "query": "Blas Escontria telegrama cifrado Ministro de Guerra enero 1902 San Luis Potosi",
+     "result": "No decipherment of the 1902 telegram found; nothing but general studies of the Reyes archive."
+    }
+   ],
+   "verdict": "open",
+   "key_held": "targets/diaz1886 Clave del Sr. Presidente (150-6300): does not fit this telegram's 1-64 groups."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "30 or 31 (month not read) 1495, Rome",
+  "title": "Letter from the Pisan envoys Borgognino and Simone Griffo in Rome to the Anziani of Pisa, one cipher block (R1924 P1, fol. 80)",
+  "correspondents": "Borgognino and Simone Griffo (Pisan envoys) -> Anziani and Council of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 80 and its cover (DECODE R1924, photographs P1)",
+  "folio_note": "R1924 P1: a leaf numbered 80 with about 8 lines of invented-sign cipher between clear Italian, dated 'Rome die xxx ... 1495', signed by the two envoys; on the left the cover 'Magnificis ... Dominis Antianis ... civitatis pisarum'",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "unvetted": "The 1940 Bollettino storico pisano article on the 1494-95 Anziani letters could not be found or opened on 19 Dec 2026 (Google Books API quota exhausted, HathiTrust full-text search behind a Cloudflare check, archive.org has no Bollettino storico pisano full text), so whether it prints the envoys' letters of 1495 or deciphers this fol. 80 is unknown; the next try needs the article itself."
+  }
+ },
+ {
+  "year": 1495,
+  "date": "1495 (date at the foot reads 1495)",
+  "title": "Letter to the Anziani of Pisa, a full page in a capital-and-symbol cipher (R1924 P8, fol. 249)",
+  "correspondents": "Writer not read -> Anziani of Pisa",
+  "place": "Rome",
+  "language": "Italian (cipher; Latin superscription)",
+  "region": "Italy",
+  "period": "15th century",
+  "shelfmark": "Archivio di Stato di Pisa, Comune di Pisa, Divisione A or C (1494-96 letters), fol. 249 (DECODE R1924, photographs P8)",
+  "folio_note": "R1924 P8: a leaf rotated by 90 degrees, numbered 249, about 30 lines wholly in a cipher of capital letters, symbols and dots, with a date and a signature at the foot; a few words in brown ink near the sign lines",
+  "cls": "B",
+  "status": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "why": "Split by key from the eleven-photograph DECODE record R1924 on 18 Dec 2026 (wave 3 vetting); no decipherment seen.",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 3,
+  "score_note": "About 8 dense lines of cipher on the page seen, with clear context sentences (cribs) before and after.",
+  "verify": "Transcribe the cipher block; look in Pisa Comune A/C inventories for the series and in Bollettino storico pisano for editions of the 1494-95 letters.",
+  "links": [
+   {
+    "label": "DECODE R1924",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/1924"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep, 18 Dec 2026",
+  "prior_art": "Checked 18 Dec 2026: DECODE, Tomokiyo, Lasry, finding aids; no edition found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE PNG via cookie (4,368 x 2,912 px; image not public domain: archive permission required to publish)",
+  "access": "online",
+  "decode_ids": [
+   1924
+  ],
+  "vetting": {
+   "unvetted": "The 1940 Bollettino storico pisano article on the 1494-95 Anziani letters could not be found or opened on 19 Dec 2026 (Google Books API quota exhausted, HathiTrust full-text search behind a Cloudflare check, archive.org has no Bollettino storico pisano full text), so whether it prints the envoys' letters of 1495 or deciphers this fol. 249 is unknown; the next try needs the article itself."
+  }
+ }
+]

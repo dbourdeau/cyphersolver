@@ -1,0 +1,216 @@
+{
+ "3985": {
+  "unvetted": "Gotha Chart. A 380 f. 2r not seen: dhb.thulb.uni-jena.de answers curl with the mod_repudiator proof-of-work page on 18 Dec 2026 (needs a browser, not used); Mentz edition already searched on 5 Dec without this letter."
+ },
+ "3973": {
+  "seen": {
+   "kind": "scan",
+   "where": "Nationaal Archief, VOC 1.04.02 inv. 8772, scan 389 (NL-HaNA_1.04.02_8772_0389) via service.archief.nl IIIF at 1800 px",
+   "extent": "one page of the Dutch Bengal report of 5 March 1733, folio number 384",
+   "cipher": "No ciphertext on the leaf: a Dutch paragraph says Hume wrote to Captain Philip Peerenat of the Phenix 'in de france tale, tendele in Cijffer geschreven', dated 9 Oct; the letter itself is not copied or enclosed here."
+  },
+  "prior_art": {
+   "decode": "decode_search.py on Hume, Peerenat, Ostend returns no record for this letter (18 Dec 2026).",
+   "tomokiyo": "No page on the Ostend Company or Hume in the Cryptiana index checked 18 Dec 2026.",
+   "lasry": "GL.htm lists no Ostend Company item.",
+   "edition": "No printed edition of the VOC Bengal letters with an enclosed cipher letter found; earlier rounds searched inv. 8772 and 8765 for enclosures.",
+   "literature": "Earlier rounds searched Hume, Peerenat, Phenix, Felixarchief: only Ostend Company background."
+  },
+  "key_check": "No key: no ciphertext survives in the report, so there is nothing to test a key on.",
+  "duplicates": "known.py: no catalogue entry, lead or target for VOC 8772 or Hume.",
+  "searches": [
+   {
+    "query": "NA VOC 1.04.02 inv. 8772 scan 389 opened at 1800 px",
+    "result": "Dutch report text mentions the cipher letter only; no cipher groups on the page"
+   },
+   {
+    "query": "decode_search Hume / Peerenat / Ostend",
+    "result": "0 relevant records"
+   },
+   {
+    "query": "earlier rounds: Hume Peerenat Phenix 1732 cipher; Felixarchief Generale Indische Compagnie",
+    "result": "only Ostend Company background, no cipher letter or enclosure"
+   }
+  ],
+  "verdict": "not_cipher",
+  "closed": "The only trace is the Dutch Bengal report's sentence that Hume's letter to Peerenat was written 'in Cijffer' (scan 389 seen at 1800 px); no ciphertext, enclosure or key is on the page or found in earlier searches of inv. 8765 and 8772.",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (online leads vetting)"
+ },
+ "7053": {
+  "unvetted": "Akkerman's Correspondence of Elizabeth Stuart vol. II (CA1T_SaqiicC) not opened at the letter of 25 Apr 1636: Google Books in-book search gave a CAPTCHA on 18 Dec 2026, archive.org has no copy; DECODE has no Elizabeth Stuart / Louise Juliana record."
+ },
+ "3948": {
+  "unvetted": "Series-level lead over two units (262319, 261420; about 940 images): earlier paging (5 Dec, 1 image in 12) saw interlinear glosses at 4761 px and no unglossed despatch; not re-paged in full here, so glossed versus unglossed despatches are not listed."
+ },
+ "3945": {
+  "unvetted": "ASF MAP host archiviodistatofirenze.cultura.gov.it resolves but does not accept connections from here (curl timeout 18 Dec 2026), so filza LXXII c. 215 was not seen; the only report (issue #1124) says it carries period interlinear glosses."
+ },
+ "2958": {
+  "unvetted": "Alcort D/0004 leaf not opened: DARA attachment URL returns an HTML viewer page, not images, to curl on 18 Dec 2026. DARA description and issue #779 say the decipherment of the time is in the margins, so the verdict is expected partly_read once the leaf is seen."
+ },
+ "2727": {
+  "unvetted": "Cipher leaves not seen: fr. 3375 nos. 3, 61, 63, 26 and fr. 4697 / 4691 are not on Gallica (Omont folio numbers unchecked); fr. 3374 has no cipher item."
+ },
+ "2507": {
+  "unvetted": "HStAD D 4 Nr. 185/3 is online (414 images, 3500 px, reachable 18 Dec 2026) but the partly ciphered Sparr letter (about 1640) is not located and the Arcinsys text gives no folio; full-size paging not done."
+ },
+ "2379": {
+  "unvetted": "ASF MAP host does not accept connections from here (18 Dec 2026), so MAP CXXXVII doc. 504 was not re-seen; the INSR Lettere di Lorenzo volume for Aug 1488 - Feb 1489 has not appeared and Del Piazzo's Protocolli p. 382 is unopened."
+ },
+ "2312": {
+  "unvetted": "ASF MAP host does not accept connections from here (18 Dec 2026): MAP XVII doc. 211 not seen, so cipher share, sender and date are unestablished; the Lettere di Lorenzo edition does not cover 1494."
+ },
+ "2222": {
+  "unvetted": "Teleki Mihaly levelezese I (1905) no. 191 not opened: no copy on archive.org, Google Books quota used, Hungaricana 403, HathiTrust Cloudflare; Lang 2015 p. 272 marks it 'megfejtetlen' with four bare groups."
+ },
+ "2221": {
+  "unvetted": "Teleki Mihaly levelezese IV (1908) pp. 422-426 not opened: no copy on archive.org (searched 18 Dec 2026), Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen."
+ },
+ "2220": {
+  "unvetted": "Teleki Mihaly levelezese II (1906) no. 417 pp. 614-616 not opened: no copy on archive.org or MEK found, Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen."
+ },
+ "2219": {
+  "unvetted": "Teleki Mihaly levelezese VIII (Gergely 1926) pp. 290-292, 306-307 not opened: no open copy on archive.org or MEK, Hungaricana 403, HathiTrust Cloudflare; ciphertext unseen."
+ },
+ "2201": {
+  "unvetted": "Vat. lat. 14673 cc. 122r-129v not seen: digi.vatlib.it IIIF manifest returns 404 on 18 Dec 2026 and the record is not digitised; Piazzoni-Vian 1989 p. 7 unopened."
+ },
+ "2172": {
+  "unvetted": "SBB Ms. germ. fol. 109 Bl. 2-10 not seen: the Handschriftenportal lists no digitisation and SBB Digital serves only a script shell; whether 'Chiffreschrift' is a cipher is unanswered."
+ },
+ "1977": {
+  "unvetted": "NLA Hannover Cal. Br. 15 Nr. 2225 and 2233 are not digitised (Arcinsys shows 'Original Akte' only, rechecked 18 Dec 2026); an interlinear decipherment cannot be ruled out without a scan."
+ },
+ "1966": {
+  "unvetted": "SOAS MS 380667/03 has only a catalogue description ('Cypher letter from Dupleix, 30 May 1752', archives.soas.ac.uk, reachable 18 Dec 2026) and no images; Furber prints Bussy and Dugrez letters of that date with cipher and clear text, so it may already be read; needs a scan of the SOAS leaf."
+ },
+ "1965": {
+  "unvetted": "AP Poznan unit 987 (O-77570, '9 listow; szyfr') not reachable: szukajwarchiwach.gov.pl serves an Incapsula bot page to curl and Archives Portal Europe a Cloudflare page on 18 Dec 2026; Tuskes/Kovacs/Kopeczi 2004 unopened."
+ },
+ "1964": {
+  "unvetted": "AP Poznan unit 799 (Berczeny, 'lacinski szyfr') is listed without scans earlier (brak skanow); szukajwarchiwach.gov.pl and Archives Portal Europe both block curl on 18 Dec 2026, and Archivum Rakoczianum is unopened."
+ },
+ "1942": {
+  "unvetted": "AHNOB MONTEALEGRE DE LA RIVERA,C.1,D.22: PARES returns 403 and Archives Portal Europe a Cloudflare page on 18 Dec 2026; the record says only 'Cifrada', no images seen, a marginal decipherment cannot be ruled out."
+ },
+ "3949": {
+  "unvetted": "SP 78/13 f. 16r is on Gale State Papers Online only (subscription); CSP Foreign vol. 19 no. 360 was opened on 5 Dec ('Names in cipher, undeciphered') but the leaf and the AI-only reading by key sheet SP 106/2 still need a person with SPO access."
+ },
+ "3644": {
+  "unvetted": "Papers of Henry Laurens vol. 15 not opened at the item: Google Books gave a CAPTCHA and HathiTrust a Cloudflare page on 18 Dec 2026; the USC IIIF host answers, and the leaf (image 2204, 12 numbers in clear English) was seen on 5 Dec, but whether the edition identifies the numbers is unanswered."
+ },
+ "7054": {
+  "seen": {
+   "kind": "scan",
+   "where": "Riksarkivet, Azzolino collection K 413 (Nr 20), image series R0003475, images 00194 and 00195 via the lbiiif IIIF manifest at 2000 px across",
+   "extent": "one letter on two openings (00194, 00195): about 64 lines on 00195, the right page closing 'Di Vienna li 19. Maggio 1659' with the signature of Santinelli",
+   "cipher": "Italian letter in clear with dot-separated number groups (two- and three-digit, some above 150) between the clear words in about 20 lines; no decipherment written between the lines, in the margins or filed with the letter."
+  },
+  "prior_art": {
+   "decode": "decode_search.py on Santinelli and Azzolino: 0 records; 'Christina': one Riksarkivet Chifferklaver_lada_II_127 key record (view 4300, 1630-1650, Italian, key N/A) that is not this letter.",
+   "tomokiyo": "Local copy of all 306 Cryptiana pages (18 Dec 2026) searched for Santinelli, Queen Christina: no hit; the only Azzolino entry is a cipher for a cardinal under Sixtus V on the variable-length page.",
+   "lasry": "GL.htm (Lasry key list) searched for Santinelli and Azzolino: no hit.",
+   "edition": "No printed edition of Santinelli's letters to Christina found; Bildt's decipherment of Christina-Azzolino letters around 1900 (secondhand web summary) concerns the 1666-68 Azzolino letters, not Santinelli 1659.",
+   "literature": "Three web searches (Santinelli 1659 Christina cipher; Tomokiyo; Akerman Azzolino) found Santinelli only as steward and Monaldeschi's executioner, no decipherment."
+  },
+  "key_check": "No key for this table found. The Azzolino-Christina code of Bildt is for later letters and no key sheet was seen; DECODE key record view 4300 (Chifferklaver II 127) was not tested here.",
+  "duplicates": "known.py: only targets/santinelli1659 (this letter's own working folder, Viktor Kvant, issue #1377, nothing read) and the 11 Nov paging sweep note; no other catalogue entry or lead for K 413 Nr 20. Coordinator check 18 Dec 2026: targets/santinelli1659 (Status: in progress) works this same letter from this lead; no catalogue entry exists, so it is not a duplicate entry.",
+  "searches": [
+   {
+    "query": "decode_search.py Santinelli / Azzolino / Christina",
+    "result": "0 / 0 / 1 unrelated key record"
+   },
+   {
+    "query": "Santinelli Queen Christina Azzolino cipher letter 1659 Riksarkivet deciphered (web)",
+    "result": "background on Santinelli and Azzolino only, no decipherment of this letter"
+   },
+   {
+    "query": "Cryptiana (306 pages) and GL.htm grep Santinelli, Azzolino, Queen Christina",
+    "result": "no page on this letter or on Santinelli"
+   },
+   {
+    "query": "Francesco Maria Santinelli Christina marchese Vienna 1659 Akerman cipher (web)",
+    "result": "no mention of a cipher letter or a reading"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (online leads vetting)"
+ },
+ "7045": {
+  "seen": {
+   "kind": "facsimile",
+   "where": "BnF NAF 6638 on Gallica (ark btv1b525105423), view 47, 2195 x 2828 px via openapi.bnf.fr IIIF; images 41 and 48-55 not re-opened",
+   "extent": "No. 5, F. 12a to F. 14a: nine pages of cipher signs (view 47 holds about 25 lines of signs under the heading 'N 5') followed by two and a half pages of clear French",
+   "cipher": "Full page of redrawn cipher signs (loops, crossed strokes, doubled letters) with no clear text or gloss on the page; the copy carries no decipherment for No. 5, only the clear French after the cipher."
+  },
+  "prior_art": {
+   "decode": "decode_search.py Seure, Nicot, Portugal, Lisbon (18 Dec 2026): no record for NAF 6638 or for Seure and Nicot.",
+   "tomokiyo": "Local copy of all 306 Cryptiana pages searched for Seure, Nicot, NAF 6638: no page on this despatch (only the word 'asseure' in other letters).",
+   "lasry": "GL.htm searched for Seure and Nicot: no hit.",
+   "edition": "Falgairolle 1897 (archive.org jeannicotambassa00nico, full text opened): prints Nicot's despatches, not Seure's No. 5; none of Plannoy, Mesmyn, Floridda, besongnes occurs in the OCR and the volume prints no cipher.",
+   "literature": "targets/seure1559/NOTES.md (9 Dec 2026): no print of No. 5; Vila-Santa chapter not accessible."
+  },
+  "key_check": "The seure1558 nomenclator (BnF fr. 3151, read here) is a candidate key family; targets/seure1559 tried it on No. 5 and did not read it (attempted, open). No. 4's cipher block is followed by its clear text in the copy.",
+  "key_held": "seure1558 key (fr. 3151, December 1558) held in this repository; applied to No. 5 in targets/seure1559 without a reading.",
+  "duplicates": "targets/seure1559 is this lead's own working target (Brice Dudout, PR #1782); seure1558 is fr. 3151, a different volume. No second catalogue entry for NAF 6638. Coordinator check 18 Dec 2026: targets/seure1559 (Brice Dudout, 9 Dec 2026) works this same item from this lead, status attempted, open (no. 5 transcribed, not read; a small block in no. 4 is deciphered in the volume). No catalogue entry exists; the target is not a duplicate entry. Views 46-56 re-checked by the coordinator: the 2.5 pages of clear French after the cipher begin 'Au demeurant, Sire, je vous supplye' (the letter's own close), not a decipherment.",
+  "searches": [
+   {
+    "query": "decode_search.py Seure / Nicot / Portugal / Lisbon",
+    "result": "no Seure or Nicot record; only unrelated Lisbon and Portugal rows"
+   },
+   {
+    "query": "Falgairolle 1897 full text grep for chiffre and for the clear phrases of No. 5",
+    "result": "no cipher printed, no phrase of No. 5 found"
+   },
+   {
+    "query": "Cryptiana 306-page local grep Seure, Nicot",
+    "result": "no page on Seure or Nicot"
+   },
+   {
+    "query": "GL.htm grep Seure, Nicot",
+    "result": "no Seure or Nicot entry in the Lasry key list"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (online leads vetting)"
+ },
+ "7044": {
+  "seen": {
+   "kind": "transcription",
+   "where": "Letters and Papers Henry VIII vol. 3 pt 2, British History Online node 77680 (pp. 848-866), item 2001 'Galba, B. VIII. 10'; the BL leaf itself not opened here",
+   "extent": "Calendar entry for Spinelly to Wolsey, Brussels 29 Jan 1522, 4 pp., mutilated",
+   "cipher": "The calendar ends 'Hol., the cipher deciphered by Tuke, pp. 4, mutilated', recording a contemporary decipherment by Brian Tuke; the finder (Dudout, 4 Dec) saw two of three passages glossed on the leaf and image 34 unglossed."
+  },
+  "prior_art": {
+   "decode": "decode_search.py Spinelly, Galba, Wolsey: Galba B V Spinelly letters of 1516-17 are on DECODE as decrypted; no record for Galba B VIII.",
+   "tomokiyo": "Cryptiana henryvii.htm gives Spinelly's cipher, reconstructed from Galba B III and V letters; it lists no Galba B VIII letter.",
+   "lasry": "GL.htm: no Spinelly 1522 item.",
+   "edition": "L&P III no. 2001 opened at the item: summary only, with the note that Tuke deciphered the cipher.",
+   "literature": "Dudout's TAMIS report (issue #1519) and targets/spinelly1516 already tie the key to Galba B V."
+  },
+  "key_check": "Spinelly's key reconstructed in targets/spinelly1516 and on Cryptiana; the finder's single measure on image 34 failed (0.457, 0.648), so no reading is claimed.",
+  "key_held": "spinelly1516 key held in this repository and on Cryptiana (henryvii.htm); tested by the finder on Galba B VIII without success.",
+  "duplicates": "Galba B VIII is not in catalogue.json, leads.json or targets (known.py, 8 Dec 2026).",
+  "searches": [
+   {
+    "query": "L&P III 2001 on British History Online (pp. 848-866)",
+    "result": "calendar notes the cipher deciphered by Tuke, text summarised"
+   },
+   {
+    "query": "decode_search.py Spinelly / Galba / Wolsey",
+    "result": "Galba B V Spinelly rows decrypted; none for Galba B VIII"
+   },
+   {
+    "query": "Cryptiana henryvii.htm and henryviii.htm grep Spinelly, 1522, Galba B VIII",
+    "result": "Spinelly cipher given from Galba B III and V only"
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "L&P III no. 2001 (BHO pp. 848-866) records 'the cipher deciphered by Tuke', a contemporary decipherment; the finder saw the interlinear glosses on two of the three passages, and only the passage on BL image 34 (no gloss) is left, which is too small to stand as a catalogue entry.",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (online leads vetting)"
+ }
+}

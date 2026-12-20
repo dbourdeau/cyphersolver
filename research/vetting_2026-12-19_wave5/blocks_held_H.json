@@ -1,0 +1,74 @@
+{
+ "6119": {
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 5 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "OeNB Fragm. 1087 (IDNR AC16137573), IIIF manifest api.onb.ac.at/iiif/presentation/v3/manifest/131F8C5C (63 canvases), image service api.onb.ac.at/iiif/image/v3/131F8C5C, canvases 9 and 10 fetched at 1600 px on 19 Dec 2026",
+   "extent": "Canvas 9 (page numbered 89) and the neighbouring spread: two lettered grids per page; 63 canvases not all opened.",
+   "cipher": "Each grid has a capitalised key row (IDIENLCAF; IDIENOIAB), eight rows of single letters and signs (oh, ax, 6, a crossed d), column numbers 1-9 above and 9-1 below, a margin motto ('Peggio da ancora'; 'Ibo madide uni renuo') and a Latin or Italian sentence beneath ('Cui uolo anno meum et addo corripio negato amplè'; 'Di cuaria Dio, uuoto ligano con moda di mena faua'). No decipherment, plaintext or key on the leaf."
+  },
+  "prior_art": {
+   "decode": "decode_search.py on Fragm. 1087 and OeNB: no DECODE record for this fragment (checked 8 Dec 2026 sweep, not repeated).",
+   "tomokiyo": "Cryptiana pages list no OeNB fragment of lettered grids with mottoes; no match found (8 Dec 2026).",
+   "lasry": "Fragm. 1087 is not in GL.htm key list or Lasry's papers as far as found.",
+   "edition": "OeNB record only: 'Tabellen mit Buchstaben und Zahlen (Geheimschriften?)'; no edition or study of the booklet found.",
+   "literature": "Web search for Fragm. 1087 and the grid mottoes found nothing; the booklet may be a sortes game, not a cipher, which this vetting does not decide."
+  },
+  "key_check": "No key on the leaf; the columns read in the numbered order were not tested here. Not established as a cipher: the grids may be a word game or transposition exercise whose answers are the mottoes.",
+  "duplicates": "known.py 'Fragm. 1087': only the lead itself and the OeNB SRU sweep that found it (research/sweep_2026-12-08_oenb_sru).",
+  "searches": [
+   {
+    "query": "known.py shelfmark Fragm. 1087",
+    "result": "Only lead 6119 and the OeNB SRU sweep candidates file; no catalogue entry or target."
+   },
+   {
+    "query": "decode_search.py OeNB Fragm. 1087 / Neuzeitliche Tabellen",
+    "result": "No DECODE record for the OeNB fragment of lettered grids."
+   },
+   {
+    "query": "web search 'Neuzeitliche Tabellen (Fragment)' ÖNB Fragm. 1087 Geheimschrift",
+    "result": "No study, edition or decipherment of the grid booklet found; only the OeNB catalogue record."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "folio_note": "Leaf seen 19 Dec 2026 (canvas 9, p. 89): two 9-column grids with key rows IDIENLCAF and IDIENOIAB, reading orders 1-9 and 9-1, margin mottoes and Latin/Italian sentences beneath; no key or plaintext. Whether it is a cipher is not established."
+  }
+ },
+ "3644": {
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 5 vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "USC Digital Collections, South Caroliniana Library, Henry Laurens Papers, amerrevsc 2203-2205, IIIF full image 1800 px wide, fetched 19 Dec 2026 (digital.tcl.sc.edu/iiif/2/amerrevsc:2204)",
+   "extent": "Image 2204 (page 2) viewed in full; 2203 and 2205 downloaded, not re-read here.",
+   "cipher": "Clear English with bare numbers standing for names: 'I have at length written to 21 on Your affair', 'the 19 has been abundantly polite', 'communicated to 55 or 57', '68 is a great Stickter for 36', '54 is pleased to think him much too much in the Interest of 23', 'neither 56 nor 19', 'dishonour or prejudice of 67', 'collect from 20'. No key or gloss on the leaf."
+  },
+  "prior_art": {
+   "decode": "Keyword search 'Bourdieu' and 'Laurens' (20 Nov 2026 review of PR #827): no DECODE record for these letters.",
+   "tomokiyo": "Cryptiana code/frankli2.htm cites Papers of Henry Laurens vol. 15 pp. 526-528: Laurens's cipher survives only in letters to Bourdieu, '45' = peace commission; nothing on this letter's numbers.",
+   "lasry": "Not found in Lasry's papers or HistoCrypt; not searched exhaustively.",
+   "edition": "Papers of Henry Laurens vol. 15 (1999) is not on archive.org (searched 19 Dec 2026: only vols. 1-4, 7, 8, 10, 12, 13); the 20 Nov review read its Google Books snippets and index: key not known, numbers not fixed to persons, letter not printed in full. Not opened page by page.",
+   "literature": "Franklin Papers vol. 37 prints the 7 Aug 1782 letter with the names the numbers replace; HMC Fifth Report p. 256 lists the Shelburne copy 'written partly in Cypher'."
+  },
+  "key_check": "No key. Parallels with Laurens to Franklin 7 Aug 1782 suggest 68 = Bourdieu, 36 = American independence, 54 = Shelburne (PR #827 research note); not applied as a decipherment.",
+  "key_held": "research/laurens_bourdieu_1782 (partial referents for 6 of 13 positions, from parallel passages).",
+  "duplicates": "Same letter as research/laurens_bourdieu_1782 (PR #827); lead 1435 is a different letter of 1778.",
+  "searches": [
+   {
+    "query": "archive.org advancedsearch papers of Henry Laurens, identifier papersofhenrylau*",
+    "result": "Volumes 1-4, 7, 8, 10, 12 and 13 only; volume 15 (1999) not on archive.org."
+   },
+   {
+    "query": "archive.org advancedsearch 'Henry Laurens' 1782 Bourdieu",
+    "result": "Zero items: no full text of the edition's 1782 volume is indexed there."
+   },
+   {
+    "query": "opened image 2204 at 1800 px",
+    "result": "Clear English with numbers 21, 19, 55, 57, 68, 36, 54, 23, 56, 67, 20 in place of names; no key on the page."
+   }
+  ],
+  "verdict": "open"
+ }
+}

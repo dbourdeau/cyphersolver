@@ -1,0 +1,346 @@
+{
+ "11296": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.79 (Teca idr BNCF0003831109), cc. 1r, 1v, 2r, 2v and the next leaf c. 3r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 1v: 4 clear lines, then about 14 cipher lines, 2 clear, about 8 cipher lines (the last ones faded); c. 2r: a full page of about 27 cipher lines; c. 2v: about 16 cipher lines, then a clear paragraph, then a closing cipher passage of 2 lines and the clear dating 'Ex Amiens, Die x Septemb. MDXIII' and signature Robertus Acciaiolus",
+   "cipher": "Syllabary-like sign cipher: consonant-like letters and symbols with small superscript digits 2-4 over many signs, numerals in runs. Enlarged crops of 1v, 2r and 2v show no interlinear or marginal gloss; c. 1r is a clear letter, and the next leaf c. 3r is an unrelated clear letter of 19 Feb 1525 (Montegufoni). No decipherment is written on or filed with the leaves."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Acciaiuoli', 'Capponi', 'Amiens' (18 Dec 2026): 5 rows, all the Portuguese nuncio Acciaiuoli of 1757-61 (R197-R201); nothing for Roberto Acciaiuoli or Ginori Conti; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Acciaiuoli, Capponi, Amiens, 1513: the only Acciaiuoli item is Lasry's Donato Acciaiuoli to Lorenzo, Rome 13 Jun 1478 (R4800); no 1513 Amiens letter.",
+   "lasry": "GL.htm lists Lasry's Acciaiuoli 1478 solution (R4800) and no Roberto Acciaiuoli or Amiens item; no Lasry paper on Florentine ciphers of 1513 found.",
+   "edition": "Desjardins and Canestrini, Negociations diplomatiques de la France avec la Toscane, vol. II (archive.org gri_33125010469852, OCR searched 18 Dec 2026): Acciaiuoli's legation prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 (to the Dieci), not this letter of 10 Sept to Niccolo (Capponi); the 1513 letter in clear to Giuliano de' Medici that this letter promises to send a copy of is not printed either.",
+   "literature": "Web search 'Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione': only HistoCrypt papers on other ciphers (Marco Vito's Florentine polyalphabetic cipher, Charles V 1547, Henri IV 1592); none names this letter."
+  },
+  "key_check": "No decipherment of this letter exists in the volume or in print. The same Florentine superscript-digit syllabary was read in the repository for Acciaiuoli's Amiens letter of 23 Oct 1513 (targets/acciaiuoli1513: key.tsv, Gabbrielli no. 120) and for Pandolfini 1514-15; it was not tested on this letter (not a solving task).",
+  "key_held": "targets/acciaiuoli1513 (key.tsv; gabbrielli-120.md, Gabbrielli's reconstruction of Acciaiuoli's 1512-14 cipher; glossed pair ASF Mediceo LXXII 190/191) and targets/pandolfini1514: the same system by its superscripts, not tested here.",
+  "duplicates": "known.py 'Ginori Conti 29.79' and 'Acciaiuoli' (catalogue, leads, targets, sweeps): no hit for this shelfmark; the Acciaiuoli hits are Lasry 1478 and the target acciaiuoli1513 (a different letter, ASF LXXII 190-192, 23 Oct 1513); Ginori Conti 29.104 (catalogue 2216) and 29.137 (lead 2217) are other letters.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.79' 'Acciaiuoli' over catalogue, leads, targets, sweeps",
+    "result": "no hit for the shelfmark; Acciaiuoli hits are only Lasry's 1478 solution and the 23 Oct 1513 letter (targets/acciaiuoli1513)"
+   },
+   {
+    "query": "decode_search.py 'Acciaiuoli' 'Capponi' 'Amiens' 'Ginori Conti'",
+    "result": "0 rows for Amiens, Capponi and Ginori Conti; 5 rows for Acciaiuoli, all the 1757-61 Portuguese nuncio"
+   },
+   {
+    "query": "Desjardins-Canestrini vol. II OCR (archive.org gri_33125010469852), Acciaiuoli legation, Amiens September 1513",
+    "result": "prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 only; no letter of 10 Sept 1513 and none to Capponi"
+   },
+   {
+    "query": "WebSearch Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione",
+    "result": "no source on this letter or its decipherment; HistoCrypt hits concern other ciphers"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11291": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.111 (Teca idr BNCF0003826827, 8 images), cc. 1r-4v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 3r: a full page of about 28 cipher lines under a clear heading line; c. 3v: 7 cipher lines, the clear closing and signature Johannes Rodulphus, then 'Copia' with 5 more cipher lines; c. 4r: about 17 cipher lines, the clear date 'Ex Blesis xvij Janu. 1507' (Florentine style) and the initials 'Jo. Rod. Or.'; c. 4v: address to Piero Soderini, gonfaloniere, and seal",
+   "cipher": "Letter wholly in a sign cipher (Latin-looking letters, digits, crosses, boxes and loops, with one recurring long word-group), one hand, continuous lines. Enlarged crops of 3r-4r show nothing written between the lines or in the margins; no decipherment is on cc. 3r-4v, and the folder ends at c. 4v. The sibling letter cc. 1r-2v (Blois, 25 Nov 1507) carries an interlinear decipherment in another hand, seen on c. 1r."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Ridolfi', 'Soderini', 'Blois 1507' (18 Dec 2026): 0 rows for Ridolfi and Soderini, one unrelated row for the number 1507; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Ridolfi, Soderini, Blois, 1507, 1508: no hit; no Florentine letter from the court of Louis XII is listed.",
+   "lasry": "GL.htm has no Ridolfi, Soderini or Blois item; Lasry's Florentine items are Acciaiuoli 1478 and a 1597 Guicciardini letter.",
+   "edition": "Desjardins and Canestrini vol. II (archive.org gri_33125010469852, OCR searched 18 Dec 2026): after Pandolfini's despatches to 1507 it prints the instructions to Tosinghi and Ridolfi of 14 Apr 1507 (pp. 248-251), then Louis XII's letter of 19 May 1508 and the Nasi-Ridolfi despatches from 2 Jan 1509; no despatch by Ridolfi of Nov 1507 to Jan 1508 is printed.",
+   "literature": "Web search 'Giovanni Ridolfi ambasciatore Francia 1507 1508 lettere Soderini cifra decifrata Ginori Conti': nothing on Ridolfi's 1507-08 letters or a decipherment (results on other embassies)."
+  },
+  "key_check": "The decipherment on cc. 1r-2v of the same folder reads the same system (same hand of cipher, same recurring word-group): it is the key to hand. Not tested here (no solving task). No other key found.",
+  "key_in_volume": "Ginori Conti 29.111 cc. 1r-2v (Blois, 25 Nov 1507, Ridolfi to Soderini): interlinear decipherment in another hand between the cipher lines, seen on c. 1r; not tested on cc. 3r-4r.",
+  "duplicates": "known.py 'Ginori Conti 29.111' and 'Ridolfi' (catalogue, leads, targets): no hit for the shelfmark; the Ridolfi hits are Ludovico Ridolfi 1646 (targets/ridolfi1646) and unrelated Florentine rows; no entry for Ridolfi at Blois 1507-08.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.111' 'Ridolfi' over catalogue, leads, targets, sweeps",
+    "result": "no hit for the shelfmark; Ridolfi hits are Ludovico Ridolfi 1646 and ASF 1494 Ridolfi rows, other documents"
+   },
+   {
+    "query": "decode_search.py 'Ridolfi' 'Soderini' 'Blois 1507'",
+    "result": "0 rows for Ridolfi and Soderini; nothing for this letter"
+   },
+   {
+    "query": "Desjardins-Canestrini vol. II OCR, Tosinghi and Ridolfi legation 1507-08 (Blois)",
+    "result": "only the instructions of 14 Apr 1507 and Louis XII's letter of 19 May 1508; despatches resume 2 Jan 1509; none of Ridolfi's of Nov 1507-Jan 1508"
+   },
+   {
+    "query": "WebSearch Giovanni Ridolfi ambasciatore Francia 1507 1508 lettere Soderini cifra decifrata Ginori Conti",
+    "result": "nothing on these letters or any decipherment"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11297": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 121-125), c. 62r-v and the neighbouring cc. 61r, 61v, 63r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 62r: about 20 lines, nearly all cipher, with clear words between ('alla supplica', 'al piombo', 'ordinario', '12 et 14'), the clear date 'Rome xv octobris 1496' and the signature 'Amicus noster'; c. 62v: address 'Egregio ... domino de Bonsis' and docket only",
+   "cipher": "Single-alphabet letter cipher in unfamiliar letter-like signs (Greek-looking forms), continuous lines, word spaces few. Enlarged crops show nothing written between the lines or in the margins. The clear letters of Carlo Martelli on cc. 61r (13 Oct 1496) and 63r (22 Oct 1496) are in clear throughout, and no decipherment is filed with c. 62."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Martelli', 'Bonsi', 'Ginori' (18 Dec 2026): 'Bonsi' and 'Ginori' 0 rows; 'Martelli' 3 rows, all English State Papers of 1584; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Martelli, Bonsi, 1496, Roma: no hit; the Roman 1490s items are other Medici and papal ciphers.",
+   "lasry": "GL.htm: no Martelli, Bonsi or 1496 Florentine item; Lasry's Florentine work in it is the 1478 Acciaiuoli letter and a 1597 Guicciardini letter.",
+   "edition": "No printed edition found: Martelli's and Bonsi's private curial correspondence is not in Desjardins-Canestrini (state despatches from France), nor in Lorenzo de' Medici's Lettere (Lorenzo's own letters, ending 1492).",
+   "literature": "Web search 'Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma': a paper on Roman merchants naming Carlo Martelli's account books, and general cipher surveys; no study of this letter."
+  },
+  "key_check": "No key for Martelli or Bonsi held or found in the volume; the clear sibling letters (11 Sept, 13 and 22 Oct 1496) give context and cribs but no gloss. Not tested.",
+  "duplicates": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli' (catalogue, leads, targets): no hit; no catalogue or lead entry for Martelli or Bonsi.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli'",
+    "result": "no hits in catalogue, leads, targets or sweeps"
+   },
+   {
+    "query": "decode_search.py 'Martelli' 'Bonsi'",
+    "result": "Bonsi 0 rows; Martelli 3 rows, 1584 English State Papers, unrelated"
+   },
+   {
+    "query": "inspection of cc. 61r and 63r (Martelli's clear letters of 13 and 22 Oct 1496) for a decipherment of c. 62r",
+    "result": "both clear letters in full; neither reproduces or glosses the cipher text"
+   },
+   {
+    "query": "WebSearch Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma",
+    "result": "no study or edition of this letter found"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11292": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.140 (Teca idr BNCF0003828101), c. 5r-v and c. 6r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 5r: about 25 lines of clear text under the heading 'Bernardo ruchlai a lorenzo da napoli adi xxiiij d'aprile' with about 10 cipher runs of one to two lines each; c. 5v: show-through only; c. 6r is an unrelated Latin text",
+   "cipher": "Letter cipher of letters, digits and signs (n, p, q, 4, 8, 9, 2 and Greek-like forms) in short runs inside a clear Italian letter, in the same hand as the text. Enlarged crops show nothing written between the lines or in the margins, and no decipherment is on c. 5r-v."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Rucellai', 'Michelozzi' (18 Dec 2026): 0 rows each; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Rucellai, Napoli, 1486, 1487: no hit (Naples items on the page concern Ladislaus of Naples, Ferrante and Beatrice of Aragon, not Rucellai).",
+   "lasry": "GL.htm has no Rucellai item; the Rucellai 1482 Milan letters are held in the repository (targets/rucellai1482) with no Lasry reading.",
+   "edition": "Lorenzo de' Medici, Lettere (Mallett and others) prints Lorenzo's own letters, so a letter to him is at most cited; the Warwick Italian Elites index of the Lettere (page R, searched 18 Dec 2026) gives Rucellai as ambassador in Naples Nov 1486-Mar 1487 and lists no letter of 24 April from Naples; the edition of Rucellai's correspondence (Meli) and Comanducci's 1996 inventory not opened.",
+   "literature": "Web search 'Bernardo Rucellai ambasciatore Napoli aprile 1486 lettera a Lorenzo de' Medici cifrata duca di Calabria Ferrante': no source on a cipher letter of 24 April; it cites a Naples letter of 3 Nov 1486 in the Rucellai edition."
+  },
+  "key_check": "No decipherment known. Rucellai's HP sign cipher of 1482 (targets/rucellai1482, ASF LXXII 207/208 key pair) uses other signs and was not tested; Ginori Conti 29.114.a Florentine key sheets not opened. The year of the letter is not written (April 1486 or 1487).",
+  "key_held": "targets/rucellai1482 (Bernardo Rucellai's Milan 1482 cipher, partial key); not tested on this different-looking system.",
+  "duplicates": "known.py 'Ginori Conti 29.140' and 'Rucellai' (catalogue, leads, targets): no hit for the shelfmark; Rucellai rows concern ASF MAP LXXII 1482-85 letters, other documents.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.140' 'Rucellai' over catalogue, leads, targets",
+    "result": "no hit for the shelfmark; Rucellai rows are ASF MAP 1482-85, other letters"
+   },
+   {
+    "query": "decode_search.py 'Rucellai' 'Michelozzi'",
+    "result": "0 DECODE records for either term"
+   },
+   {
+    "query": "Warwick Italian Elites index of Lorenzo de' Medici Lettere, page R (Rucellai, Bernardo)",
+    "result": "Naples embassy Nov 1486-Mar 1487 stated; no 24 April Naples letter listed; no cipher mention"
+   },
+   {
+    "query": "WebSearch Bernardo Rucellai ambasciatore Napoli aprile 1486 lettera a Lorenzo de' Medici cifrata",
+    "result": "nothing on this letter; a 3 Nov 1486 Naples letter appears in the Rucellai edition"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11298": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.91.d (Teca idr BNCF0003832102, seq. 79-80), c. 40r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 40r: about 32 lines of clear text with eight to ten short cipher runs (3 to 20 signs each) at lines near the middle and foot; c. 40v: address to Niccolo Michelozzi and docket, with show-through",
+   "cipher": "Short runs of mixed signs (the 'division' sign, digits, Greek-like letters) set in a clear Italian letter, in the writer's hand. Enlarged crops show no interlinear or marginal gloss, and no decipherment is on cc. 40r-v."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Antonio da Colle', 'Ginori' (18 Dec 2026): 0 rows; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Todi, Perugia, 1491: no hit (the 'Colle' hits are the word 'collection').",
+   "lasry": "GL.htm has no Antonio da Colle or Todi 1491 item (its one Perugia mention is a 1413 captain of Ladislaus of Naples).",
+   "edition": "No edition found: the Michelozzi letters of the 1490s in Ginori Conti 29 are not printed in the Lorenzo de' Medici Lettere (Lorenzo's own letters) and the letter is not in Desjardins-Canestrini (France only).",
+   "literature": "Web search results for Antonio da Colle (Florentine envoy of 1494) found only a catalogue row about Sforza diplomacy, not this letter."
+  },
+  "key_check": "No key held for Antonio da Colle's 1491 cipher; the 29.114.a Florentine key sheets of the same fund were not opened. Not tested.",
+  "duplicates": "known.py 'Antonio da Colle' 'Ginori Conti 29.91' (catalogue, leads, targets): no hit for this letter; the catalogue's Antonio da Colle hit is a 1494 report in clear, another document.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.91' 'Antonio da Colle'",
+    "result": "no hit for the shelfmark; only the 1494 Sforza report row mentions the name"
+   },
+   {
+    "query": "decode_search.py 'Antonio da Colle'",
+    "result": "0 DECODE records for the term"
+   },
+   {
+    "query": "Tomokiyo italian.htm grep Colle, Todi, Perugia, 1491",
+    "result": "no occurrence of any of the terms"
+   },
+   {
+    "query": "grep of Desjardins-Canestrini vol. II OCR (archive.org gri_33125010469852) for Todi and 'da Colle'",
+    "result": "no occurrence of Todi; no letter of Antonio da Colle"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11294": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.137 (Teca idr BNCF0003827870, seq. 31-32), c. 16r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 16r: 17 lines of clear text headed 'a Perugia', and on lines 9-10 a cipher run of about 50 signs; c. 16v: show-through only",
+   "cipher": "One run of about 50 signs in the Florentine letter-and-symbol style (Greek-like letters, digits, crosses) in a clear letter about the Baglioni of Perugia. Enlarged crops show nothing above, below or beside the run, and no decipherment is on c. 16r-v."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Baglioni' (18 Dec 2026): 0 rows; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Baglioni, Perugia, 1488, 1489, Virginio Orsini: no hit.",
+   "lasry": "GL.htm has no Baglioni or Virginio Orsini item (its Perugia and Orsini mentions are the 1413 Ladislaus letters, R4808 and R4811).",
+   "edition": "No edition found: the letter is unsigned and undated; Lorenzo de' Medici, Lettere prints only Lorenzo's own letters, and this is a letter addressed to a Medici correspondent.",
+   "literature": "Manus (ICCU) record 611145, as quoted in the sweep row, describes it only as 'lettera in parte cifrata'; no study of the letter found."
+  },
+  "key_check": "No decipherment known. Ginori Conti 29.114.a key sheets and the 29.140 Rucellai system not tested. About 50 signs is short for a solve without a key.",
+  "key_held": "Ginori Conti 29.114.a Florentine chancery key sheets (BNCF): possible fit, not tested (as for catalogue 2216).",
+  "duplicates": "known.py 'Ginori Conti 29.137': only lead 2217 (c. 13r, a separate biglietto); c. 16r is another piece, not the same document.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.137'",
+    "result": "only lead 2217 (c. 13r, another document)"
+   },
+   {
+    "query": "decode_search.py 'Baglioni'",
+    "result": "0 DECODE records for the term"
+   },
+   {
+    "query": "Tomokiyo italian.htm and Lasry GL.htm grep Baglioni, Perugia, Virginio Orsini",
+    "result": "no occurrence of any of the terms"
+   },
+   {
+    "query": "Manus (ICCU) record 611145 description of c. 16r, as quoted in the sweep row",
+    "result": "'Lettera in parte cifrata'; no mention of a decipherment"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11293": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.107 (Teca idr BNCF0003826480, seq. 19-20), c. 10r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 10r: one line near the foot, 'per opera: 3 5 7 2 7 4 ...' of about 14 signs (digits and letters) with digits 2-5 written small above many of them; c. 10v: address and docket with show-through",
+   "cipher": "A single short run of about 14 signs with superscript digits, inside a clear Latin-Italian travel letter of 14 Oct 1514 by Ser Agostino, chancellor. A short Latin insertion in the writer's hand ('de qua re ... melius per ...') sits above the run and does not run sign by sign over it; no decipherment is on the leaf."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Corsi' (18 Dec 2026): 3 rows, all Dresden 1700s Flemming keys; nothing for the Corsi embassy of 1514; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Corsi, Spagna, 1514: no hit.",
+   "lasry": "GL.htm has no Giovanni Corsi item (its only 'Corsican' is a French letter); no 1514 Spanish item.",
+   "edition": "No edition found: the letter is by a chancellor of the embassy to Michelozzi, not Corsi's despatch; the Warwick index and Lorenzo's Lettere end earlier.",
+   "literature": "Web search 'Giovanni Corsi ambasciatore Spagna 1514 Michelozzi lettera cifra Ginori Conti Agostino cancelliere': biographical pages on Corsi; nothing on this letter."
+  },
+  "key_check": "No key for the 1514 Spain embassy of Giovanni Corsi at the dates of this letter is held; the repository's Corsi 1513 cipher letters (ASF CXXXVII, targets/corsi1513) are a different, earlier set and were not tested. A single line of about 14 signs is too short to solve alone.",
+  "key_held": "targets/corsi1513 (Corsi's embassy ciphers of Oct 1513-Apr 1514 from ASF CXXXVII, with a key from a glossed letter): not tested; the superscript digits are in the same style.",
+  "duplicates": "known.py 'Ginori Conti 29.107' and 'Corsi 1514' (catalogue, leads, targets): no hit; targets/corsi1513 and catalogue 2391 are Corsi's own letters to Lorenzo, other documents.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.107'",
+    "result": "no occurrence of any of the terms"
+   },
+   {
+    "query": "decode_search.py 'Corsi'",
+    "result": "3 rows, Dresden Flemming keys, unrelated"
+   },
+   {
+    "query": "WebSearch Giovanni Corsi ambasciatore Spagna 1514 Michelozzi lettera cifra Ginori Conti Agostino cancelliere",
+    "result": "biography of Corsi only; no hit on Ser Agostino's letter"
+   },
+   {
+    "query": "Manus (ICCU) record 610419 wording ('Alcune righe cifrate'), as quoted in the sweep row",
+    "result": "one short run described; no mention of a decipherment, and none on the leaf"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11299": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.105.b (Teca idr BNCF0003826394, seq. 53-54), c. 27r-v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 27r: one underlined run of 12 numbers ('9 20 14 12 14 5 x 18 14 11 5 14') in the clear letter, about two-thirds down; c. 27v: the address leaf with a vertical column of about 10 figures and later dockets in the margin",
+   "cipher": "A number cipher: twelve underlined numbers and one letter-like sign in a clear Italian letter of 23 May 1513, set in place of a word or name ('hoggi mi e detto ... vuol essere' followed by the numbers). The column of figures on c. 27v is on the address leaf beside Michelozzi's docket and is not a continuous text. No decipherment is written above the run or elsewhere on the leaf."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Bibbiena' (18 Dec 2026): 0 rows; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Bibbiena, Dovizi, Venezia, 1513: no hit.",
+   "lasry": "GL.htm has no Bibbiena or Dovizi item.",
+   "edition": "Moncallero, Epistolario di Bernardo Dovizi da Bibbiena (1955-65) prints Bernardo's letters, not those of his brother Piero (as established for lead 2352, Piero's letter of 8 Sept 1512, printed by Del Lungo in 1863); no edition of the 23 May 1513 letter found.",
+   "literature": "Web search 'Piero Dovizi da Bibbiena Venezia 1513 Niccolo Michelozzi lettera cifra Bibbiena epistolario': Moncallero and Marini's study of the Bibbiena epistolary; nothing on this letter."
+  },
+  "key_check": "No key held for Piero Dovizi's number code; lead 2352 (his sign-cipher runs of Sept 1512 to the Medici) is a different system and was not tested. The run is 12 numbers, too short to solve alone.",
+  "duplicates": "known.py 'Ginori Conti 29.105' 'Bibbiena': no hit for this shelfmark; the Bibbiena hits are lead 2352 (8 Sept 1512) and Moncallero citations, other documents.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.105' 'Bibbiena'",
+    "result": "no hit for the shelfmark; lead 2352 is a different letter of 1512"
+   },
+   {
+    "query": "decode_search.py 'Bibbiena'",
+    "result": "0 DECODE records for the term"
+   },
+   {
+    "query": "WebSearch Piero Dovizi da Bibbiena Venezia 1513 Niccolo Michelozzi lettera cifra Moncallero",
+    "result": "Moncallero edition (Bernardo's letters) and Marini's study; nothing on this letter"
+   },
+   {
+    "query": "inspection of c. 27v for a key or a gloss of the figures",
+    "result": "column of figures beside the docket; no letters written against them"
+   }
+  ],
+  "verdict": "open",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ },
+ "11295": {
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Ginori Conti 29.137 (Teca idr BNCF0003827870, seq. 191), c. 96r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
+   "extent": "c. 96r: a clear, much abbreviated minute of about 25 lines; the only code-like marks are a few 'ooo' groups, small numerals and marginal bracketing",
+   "cipher": "A clear minute (draft) in the writer's abbreviated cursive; no run of cipher signs, no key sheet and no decipherment on the leaf. The three-circle group 'ooo' and a few numerals are nomenclator marks or abbreviations, not ciphertext."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Ginori' (18 Dec 2026): 0 rows; not on DECODE.",
+   "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Michelozzi, Medici minutes 1515: no hit.",
+   "lasry": "GL.htm has no 1515 Florentine minute.",
+   "edition": "No edition: an unsigned undated minute among the papers of 1515 (cc. 72-101); not looked for in print.",
+   "literature": "Manus (ICCU) record 611180, as quoted in the sweep row, says only 'Lettera in parte cifrata'; no study of the leaf found."
+  },
+  "key_check": "No key needed or held: no cipher text to read.",
+  "duplicates": "known.py 'Ginori Conti 29.137': only lead 2217 (c. 13r), another document.",
+  "searches": [
+   {
+    "query": "known.py 'Ginori Conti 29.137' c. 96",
+    "result": "only lead 2217 (c. 13r); no entry for c. 96r"
+   },
+   {
+    "query": "decode_search.py 'Ginori'",
+    "result": "0 DECODE records for the term"
+   },
+   {
+    "query": "Manus ICCU record 611180 wording 'Lettera in parte cifrata' against the leaf",
+    "result": "the leaf shows a clear minute with 'ooo' and numerals only"
+   }
+  ],
+  "verdict": "not_cipher",
+  "closed": "Not a cipher text: c. 96r is a clear abbreviated minute whose only code-like marks are a few 'ooo' groups and numerals (nomenclator marks, no run of ciphertext). Seen on the BNCF scan 18 Dec 2026; Manus's 'in parte cifrata' rests on those marks.",
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (Ginori Conti vetting)"
+ }
+}
