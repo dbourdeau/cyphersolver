@@ -15,8 +15,8 @@ cipher on f. 56r (missed by the r2i triage; 45/45 cipher words, checked against 
 image. **DECODE's full-size images were served to a plain script without a login** on this date; every not-attempted
 record is imaged except R9654 (R9606, R9637, R9655 included). The Lope Hurtado records are worked in
 `targets/lopehurtado`. **fraction_read measured for the first time: 5,995 of 8,232 cipher words of the counted texts =
-0.728** (strict, sure words only; R9593, R9653, R9637 decoded, not read, not counted); on the same basis before this pass
-0.722. The 0.75 of 23 Oct was an estimate on another basis. 40 Sánchez records remain not attempted; the look-alike
+0.728**, and **5,206 of 6,978 = 0.746** after R9614 was counted once with R9613 (maintainer decision below) (strict, sure words only; R9593, R9653, R9637 decoded, not read, not counted); on the same basis before this pass
+0.722. The 0.75 of 23 Oct was an estimate on another basis. 40 Sánchez records triaged on the full-size images (`dec2026/TRIAGE_40.md`: all in Sánchez's cipher, none with a decipherment on its images), not decoded; the look-alike
 words of the five sign-transcribed letters need a person's blind sign check (owner rule of #917).
 **23 Oct 2026, r2o (Claude Opus 5.5)**: **CSP Spain 2 rechecked entry by entry** (british-history.ac.uk, nos. 380-515
 with date and Salazar folio): R9593 (5 March) is not calendared; **R9594 (15 March, A. 23 ff. 73-75v) = no. 396**, which
@@ -431,6 +431,18 @@ The new-reading claim for R9635 is therefore reduced to the Spanish text and the
 Closed items (moved out of Remaining gaps):
 - R9635 f. 22r tear across ll. 9-11 - closed 23 Oct 2026 (r2i): filled from the cipher of f. 20r ll. 11-14, read sign by sign
 
+
+## Maintainer decisions, 20 Dec 2026
+
+Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
+
+- **R9614 is counted once with R9613**, as R9642 is with R9641: it is the second cipher copy of the letter of 18 June
+  whose decipherment of the time (R9613, ff. 206r-207v) is read. Two copies of one letter do not count twice. The cipher
+  reading of R9614 (`dudout/R9614_reading.txt`) stays as a check of the key and the transcription. fraction_read
+  0.728 -> 0.746 (5,206 of 6,978 cipher words), a change in counting, not a new reading.
+- The look-alike-sign words of the five sign-transcribed letters are left for a person's blind sign check (owner rule of
+  #917). The checker has no blocker type for "needs a person's check", so that gap stays `not-attempted`.
+
 ## Remaining gaps
 
 - R9647 258r.17 and 258v.23–24 - blocker: open-codes. Check the ending after lot and the words before the proposed *no moria* at full resolution. See [the calendar comparison](r9610/titles.md).
@@ -445,9 +457,9 @@ Closed items (moved out of Remaining gaps):
 - R9635 three uncertain words of the decipherment ([?devia], written *dema*, l. 12; [?Menorami]; [?Lucerna]) - blocker: illegible; regraded 20 Dec 2026 on a 1:1 crop of the full-size image, where *bastar* and *tenido* read; the name and the place are not identified
 - R9613 and R9641: three and two uncertain words of their decipherments ([?nescia], [?nemora], [?sus pagos]; [?conversacion], [?vera]) - blocker: illegible; fast cursive at DECODE's resolution
 - R9593 (5 March 1522) f. 27r ll. 26-33, f. 27v ll. 11-13 and about twenty open code groups (xe, vub, lud (probable presente), la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce) - blocker: no-key-material; read sign by sign 23 Oct 2026 (r2o), groups absent from the published key and mostly met once, no decipherment bound or imaged, not in CSP Spain 2; 20 Dec 2026: la = platica (from R9613) does not fit its two places here, and no other open group is among the dec2026 values
-- the other Sánchez records of 9/23-9/26, 40 records (some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651, R9655 - blocker: not-attempted; all imaged on DECODE and served full size without a login (20 Dec 2026; `dec2026/README.md` section 5), each readable sign by sign with the key as R9607 was; R9621 (read from its own decipherment) and R9637 (decoded, not read) were attempted on 20 Dec and leave this list; R9657 is Lope Hurtado's (lot-2 triage) and moves to that item; R9594 = CSP 396 (decipherment in the Gayangos papers), R9632 has a water-damaged decipherment at Salazar A-25 ff. 206-208 (`../sanchez1523/august_key_check.md`), neither imaged
+- the other Sánchez records of 9/23-9/26, 40 records (some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear): R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651, R9655 - blocker: not-attempted; all imaged on DECODE and served full size without a login (20 Dec 2026; `dec2026/README.md` section 5); all 40 triaged on 20 Dec 2026 (`dec2026/TRIAGE_40.md`: every one in Sánchez's cipher, none with a decipherment of the time on its images), none transcribed or decoded for lack of session time, no outside blocker; each readable sign by sign with the key as R9607 was; R9621 (read from its own decipherment) and R9637 (decoded, not read) were attempted on 20 Dec and leave this list; R9657 is Lope Hurtado's (lot-2 triage) and moves to that item; R9594 = CSP 396 (decipherment in the Gayangos papers), R9632 has a water-damaged decipherment at Salazar A-25 ff. 206-208 (`../sanchez1523/august_key_check.md`), neither imaged
 - R9607, R9610, R9614, R9640, R9647: code groups absent from the key (about 120 groups at 235 places, an upper bound: some are spelled fragments) - blocker: open-codes; 46 places filled on 20 Dec 2026 from R9613's decipherment (`dec2026/README.md`), 24 left where those values do not build the sentence; the rest met once or twice with no decipherment (lif, dud, lud, dug, him, nof, tac, vug, sod, seb ...)
-- R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w}) or reading after one sign is relabelled ({w†}) - blocker: not-attempted; they count as holes until a person checks the signs blind on the DECODE images (owner rule of #917: an AI's choice between look-alike shapes counts as probable). The full-size images are now served without a login, so the check is workable but needs a person; R9614's words are also given by R9613's decipherment (same letter). Earlier: the R9614 sign plates of 25 Nov 2026 (PR #1204) settle the y/l and figure-eight labels, 69 + 12 of their places seen by the AI agent alone; R9640 ff. 140r-141r have no second pass; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table
+- R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w}) or reading after one sign is relabelled ({w†}) - blocker: not-attempted (needs a person; the checker has no blocker type for that, maintainer decision of 20 Dec 2026); they count as holes until a person checks the signs blind on the DECODE images (owner rule of #917: an AI's choice between look-alike shapes counts as probable). The full-size images are now served without a login, so the check is workable but needs a person; R9614's words are also given by R9613's decipherment (same letter). Earlier: the R9614 sign plates of 25 Nov 2026 (PR #1204) settle the y/l and figure-eight labels, 69 + 12 of their places seen by the AI agent alone; R9640 ff. 140r-141r have no second pass; 15 R9640 dagger words (z/d, xo/x, 3/c) are a question of the table
 - Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656, and R9657 - blocker: no-key-material (for this target); a third cipher, not Sánchez's; R9634-R9656 are worked in their own target, `targets/lopehurtado` (key rebuilt from a contemporary decipherment, with its own gaps), and are not this target's documents; R9657 (Lope Hurtado by Dudout's lot-2 triage) is not yet in that target's list
 
 ## Escalation

@@ -218,7 +218,7 @@
     },
     {
       "id": "R9614",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "RAH, Signatura 9/24, f. 208-210 (DECODE R9614)",
       "date": "18 June 1522",
       "year": 1522,
@@ -243,7 +243,7 @@
         "by": "llm from images",
         "source": "DECODE images collected 2026-11-12 (lot 2)",
         "image_quality": "good",
-        "notes": "C04: transcribed blind by sign shape, 145 lines (ff. 208r-210v), frozen by SHA-256 before decoding (dudout/protocol/SHA256SUMS). A second copy (\"treslado ... por via de Genova\", clear postscript) of the 18 June letter R9613 = CSP 429; our blind reading agrees with the contemporary decipherment of R9613 on 88 % of its sure words (dudout/R9614_vs_R9613.txt)."
+        "notes": "C04: transcribed blind by sign shape, 145 lines (ff. 208r-210v), frozen by SHA-256 before decoding (dudout/protocol/SHA256SUMS). A second copy (\"treslado ... por via de Genova\", clear postscript) of the 18 June letter R9613 = CSP 429; our blind reading agrees with the contemporary decipherment of R9613 on 88 % of its sure words (dudout/R9614_vs_R9613.txt). 20 Dec 2026: the same letter as R9613, whose decipherment of the time is read; counted once with it (maintainer decision)."
       }
     },
     {
@@ -981,6 +981,12 @@
       "kind": "sibling key",
       "result": "ruled out",
       "what": "The Lope Hurtado records listed here as no-key-material (R9634, R9644-R9646, R9648-R9650, R9652, R9656) are worked in their own target, targets/lopehurtado (key rebuilt from a contemporary decipherment, five letters read or read from clear copies); they are not Sánchez's cipher and are taken out of this target's gaps."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "result": "partial",
+      "what": "Triage of the 40 unworked Sánchez records on their full-size DECODE images (dec2026/TRIAGE_40.md): all Sánchez cipher, none with a decipherment of the time on its images; not transcribed or decoded. R9614 counted once with R9613 (maintainer decision): fraction_read 0.728 -> 0.746 (5,206/6,978)."
     }
   ],
   "outcome": {
@@ -993,9 +999,9 @@
       "catalogue correction"
     ],
     "class": "read in part",
-    "fraction_read": 0.728,
+    "fraction_read": 0.746,
     "fraction_read_method": "measured",
-    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only, README rule), over the cipher words of the counted texts (outcome.texts with cipher_words and holes): R9635 292/296 (research/reading_audit/v10_relabel.py), R9613 1,254/1,258, R9641 414/416 (both read from decipherments of the time), R9621 45/45, R9607 1,130/1,554, R9610 693/1,137, R9614 789/1,254, R9640 712/1,200, R9647 666/1,072 (dudout/scripts/count_reading.py on dec2026/ and dudout/ readings) = 5,995/8,232 = 0.728. R9593, R9653 and R9637 are decoded, not read, and not counted. Before this pass, on the same basis: 5,912/8,189 = 0.722. Earlier figures: 0.75 (23 Oct 2026, estimated, R9593 and R9653 counted as unread). Not a share of the whole group: some 38 Sánchez records are not attempted (outcome.gaps). If R9614, a second cipher copy of R9613, were counted once with R9613 as R9642 is with R9641, the figure would be 5,206/6,978 = 0.746.",
+    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,130/1,554, R9610 693/1,137, R9640 712/1,200, R9647 666/1,072 = 5,206/6,978 = 0.746. R9593, R9653 and R9637 are decoded, not read, and not counted. Same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 40 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
     "key": "partial",
     "verification": [
       "key confirms",
@@ -1027,7 +1033,7 @@
       {
         "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651, R9655; 40 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear)",
         "blocker": "not-attempted",
-        "detail": "20 Dec 2026: every one of them is imaged on DECODE and the full-size images are served without a login (R9606 and R9655, recorded in November as not imaged, are imaged); R9621 (read from its own decipherment) and R9637 (decoded, not read) were attempted and leave this list; R9657 is Lope Hurtado's (Dudout's lot-2 triage) and moves to that item. Each is readable sign by sign with the key as R9607, R9610, R9640 and R9647 were (1-18 pages each); none was transcribed in this pass. Earlier detail: r2i (23 Oct 2026): every DECODE record of the run fetched and every image opened (163 images, scratchpad reread/r2i): apart from R9605 (decipherment ff. 42-43, Tomokiyo's source), R9613, R9635 and R9641/R9642 none carries a decipherment; DECODE's 'Inline Cleartext: Yes' marks clear opening or closing paragraphs and postscripts ('Somos a ... es treslado de otra enbiada por via de Genova'), not decipherments (R9625 f. 137r is a clear letter to the Chancellor, R9628 f. 157r and R9630 f. 180r clear postscripts). The court decipherments Bergenroth abstracted (CSP Spain 2, 14 letters) are not imaged. r2o (23 Oct 2026): the CSP Spain 2 check was redone entry by entry (nos. 380-515): calendared are R9594 = no. 396 (15 March; Bergenroth abstracted a contemporary decipherment in the Gayangos papers and called the cipher 'not extant'), R9613 = 429, R9615? = 436 (20 June, A.24 ff. 213-216), R9616 = 439?, R9617/R9618 = 440, R9619 = 444, R9621 = 447, R9622 = 450, R9625 = 464, R9626/R9627 = 462, R9631 = 470, R9632 = 473, R9636 = 482, R9639 = 488/489, R9643 = 491, R9651 = 500; the rest are not calendared. In date order R9593 was read sign by sign in r2o and R9594 (5 pp. of dense cipher) is next. Each letter is readable sign by sign with Tomokiyo's key (the method of R9635 f. 20r and R9653), 2-15 pages of cipher apiece: workable, not done. 12 Nov 2026: R9607, R9610, R9614 (a copy of R9613), R9640 and R9647 read in part by Brice Dudout with the key unchanged; the other Lot 1 and lot 2 records are triaged, not read; the lot-3 measure of four code values failed, none added"
+        "detail": "20 Dec 2026: all 40 triaged on the full-size DECODE images (dec2026/TRIAGE_40.md): every one is a cipher letter in Sánchez's cipher and none carries a decipherment of the time on its images; none was transcribed or decoded (Tomokiyo 2025 decoded their opening lines up to R9632). R9621 (read from its decipherment) and R9637 (decoded, not read) left this list; R9657 is Lope Hurtado's. No blocker from outside: each is readable sign by sign with the key, 1-18 pages apiece; not done for lack of session time. "
       },
       {
         "item": "Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656, and R9657",
@@ -1042,7 +1048,7 @@
       {
         "item": "R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w} probable) or reading only after one sign is relabelled ({w†})",
         "blocker": "not-attempted",
-        "detail": "these count as holes until a person checks the signs blind on the DECODE images (owner rule of #917: a place settled by an AI between look-alike shapes counts as probable); the full-size images are now served without a login, so the check is workable, but it needs a person; R9614's are also given by R9613's decipherment (same letter). Earlier detail: the y/l and figure-eight label slips are settled for R9614 by the plates of 25 Nov 2026 (PR #1204), 69 + 12 of whose places were seen by the AI agent alone; a person's blind sign check on the DECODE images of those places, of R9640 ff. 140r-141r and of R9647 is not done; the 15 R9640 dagger words where both passes see the same shape (z/d, xo/x, 3/c) are a table question"
+        "detail": "needs a person: under the owner rule of #917 an AI's choice between look-alike shapes counts as probable, so these words count only after a person's blind sign check on the DECODE images (the images are now served without a login). The checker's blocker types have none for 'needs a person's check'; kept as not-attempted for that reason. R9614's words are in any case given by R9613's decipherment."
       }
     ],
     "credits": [
@@ -1160,7 +1166,7 @@
       },
       {
         "doc": "R9613",
-        "label": "R9613, Venice, 18 June 1522 (RAH Salazar 9/24 ff. 203-207)",
+        "label": "R9613 (+ second cipher copy R9614), Venice, 18 June 1522 (RAH Salazar 9/24 ff. 203-210)",
         "transcription_missing": "The cipher was not transcribed sign by sign; the text comes from the decipherment of the time on ff. 206-207.",
         "contemporary": "R9613_decifrado_f206.txt",
         "decryption": [
@@ -1180,7 +1186,8 @@
         },
         "read_share": 0.997,
         "cipher_words": 1258,
-        "holes": 4
+        "holes": 4,
+        "note": "20 Dec 2026 (maintainer decision, delegated by Daniel Bourdeau): R9614, the second cipher copy of this letter (ff. 208r-210v), is counted once with it, as R9642 is with R9641. Its cipher reading (dudout/R9614_reading.txt, 789 of 1,254 words sure; 682 equal to this decipherment) is kept as a check of the key and the transcription."
       },
       {
         "doc": "R9641",
@@ -1276,34 +1283,6 @@
         "read_share": 0.609,
         "cipher_words": 1137,
         "holes": 444
-      },
-      {
-        "doc": "R9614",
-        "label": "R9614, Venice, 18 June 1522 (RAH Salazar 9/24 ff. 208r-210v), a second copy of R9613",
-        "transcription": [
-          "dudout/R9614_signs.txt"
-        ],
-        "decryption": [
-          "dudout/R9614_reading.txt",
-          "dudout/R9614_text_es.md"
-        ],
-        "summary": "A copy (treslado, sent by Genoa to Geronimo Adorno) of the letter of 18 June sent by post to England, CSP Spain 2 no. 429, which this target already holds as R9613 from its contemporary decipherment; read here again from the cipher with the key unchanged.",
-        "language": "es",
-        "reading": "dudout/R9614_text_es.md",
-        "translation": "dudout/R9614_en.md",
-        "state": "read in part",
-        "read_share": 0.629,
-        "reading_review": {
-          "reader_kind": "model",
-          "independent": false,
-          "grade": "B",
-          "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 5)",
-          "date": "2026-12-03",
-          "note": "dudout/R9614_reading.txt after the sign plates 2511 and 2511b (PR #1204, patches applied in round 5) read again as Spanish sentences: 789 sure, 269 probable, 45 probable after a label correction, 151 unresolved of 1,254 words (count_reading.py reproduced): 62.9 % sure only by the README rule (84.4 % sure + probable). Words resting on places only the AI agent looked at (69 of 78 on plate 2511, 12 of 22 on 2511b) are braced, not sure (rule #917). The relabelled y and les/le build the sentences of R9613's decipherment (682 of 789 sure words aligned equal); holes remain in most paragraphs (unresolved code groups), so grade B, read in part. dudout/R9614_text_es.md was not regenerated after the plates."
-        },
-        "note": "Duplicate text of R9613 (one letter in two copies); its reading adds no new content, only a check of the transcription and the key on known plaintext. Trial alignment of gif and ci at 209v.23 to the contemporary copy in r9610/numbers.md.",
-        "cipher_words": 1254,
-        "holes": 465
       },
       {
         "doc": "R9640",
