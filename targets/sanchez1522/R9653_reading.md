@@ -33,7 +33,7 @@ el rey de Francia […]. [?Toda]via [?este] embaxador de venir franceses en [?It
 su [?tierra] se perdieron dos naos dellos en la […xug], y los otros dieron a traves en Bretanya, y que han se ydo […nu]
 alli. Nuevas sin fundamento y de las mentiras que […zi] n publica[…].
 
-De Geronimo [?Adorno] lo que se es, que me […tac] el señor [?protonotario] en carta de […] […lud] que el dia siguiente
+De Geronimo [?Adorno] lo que se es, que me [?escrive] el señor [?protonotario] en carta de […] […lud] que el dia siguiente
 […qef] espera[…] alli, y que se […] detenido tanto por espe[…]ra. Llegase en […sob] don Ioan Manuel, el qual pen[…] los
 […ca] alli en […sob].
 
@@ -57,6 +57,10 @@ manos beso. Alonso Sanchez.
 - *señor [?protonotario]*: spelled p-r-o-t-n-r-o, read as an abbreviation; who is meant is not settled.
 - `feb` = *tanto* from R9635's contemporary decipherment (f. 22r, found in this batch), which holds here (*detenido tanto
   por espe[…]ra*).
-- Open: `xug`, `zi`, `tac`, `lud`, `qef`, `sob`, `ca`, `nu`+s, the run b-r-a-v-s-a after *el rey de Francia*,
+- `tac` = *escrive* (entered 20 Dec 2026 from R9651's clear copy of a sentence of R9655, `dec2026/README.md` section 6)
+  builds l. 8, *que me escrive el señor [?protonotario]*; marked `[?escrive]` because the value is not covered by the
+  held-out test and three of its five places in R9607 (66r.12, 67r.05, 67r.14) do not build with it. The second
+  paragraph still does not build sentences, so R9653 stays decoded, not read.
+- Open: `xug`, `zi`, `lud`, `qef`, `sob`, `ca`, `nu`+s, the run b-r-a-v-s-a after *el rey de Francia*,
   the two signs at the right edge of f. 299v l. 8 (`çi xe`), the stain at the end of l. 9, the word after *de mi
   opinion* in the clear (ink bleed).

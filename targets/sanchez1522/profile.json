@@ -439,7 +439,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "in print",
-      "where": "S. Tomokiyo, 'Correspondence in Cipher of Imperial Ambassadors Alonso Sanchez and Juan Manuel (1522)', https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm, posted 6 September 2025. Gives the substitution alphabet, ~177 code groups, and the deciphered opening lines of R9593-R9632. Also: English abstracts of 14 of these letters, made from the contemporary decipherings, in G. A. Bergenroth, Calendar of State Papers, Spain, vol. 2 (1866), nos. 429-500 (R9635 = no. 476); found 2026-09-21, after the partial reading of R9635.",
+      "where": "S. Tomokiyo, 'Correspondence in Cipher of Imperial Ambassadors Alonso Sanchez and Juan Manuel (1522)', https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm, posted 6 September 2025. Gives the substitution alphabet, ~177 code groups, and the deciphered opening lines of R9593-R9632, R9621 entire and the last paragraph of R9623. Also: English abstracts of 14 of these letters, made from the contemporary decipherings, in G. A. Bergenroth, Calendar of State Papers, Spain, vol. 2 (1866), nos. 429-500 (R9635 = no. 476); found 2026-09-21, after the partial reading of R9635.",
       "found": "before attempt",
       "used": true
     },
@@ -1081,7 +1081,7 @@
     "class": "read in part",
     "fraction_read": 0.744,
     "fraction_read_method": "measured",
-    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,132/1,554 (tac = escrive at two places, later 20 Dec), R9610 693/1,137, R9640 712/1,200, R9647 666/1,072, R9655 102/157 (with R9651's postscript, its second copy, counted once) = 5,310/7,135 = 0.744. R9593, R9653 and R9637 are decoded, not read, and not counted. Before R9655 and tac were added (same day): 5,206/6,978 = 0.746; same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 38 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md), and R9651's 8 November letter is not read.",
+    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,132/1,554 (tac = escrive at two places, later 20 Dec), R9610 693/1,137, R9640 712/1,200, R9647 666/1,072, R9655 102/157 (with R9651's postscript, its second copy, counted once) = 5,310/7,135 = 0.744. R9593, R9653 and R9637 are decoded, not read, and not counted. Before R9655 and tac were added (same day): 5,206/6,978 = 0.746; same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 39 Sánchez records (R9651 counting for its 8 November letter) are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md), and R9651's 8 November letter is not read.",
     "key": "partial",
     "verification": [
       "key confirms",
@@ -1093,7 +1093,7 @@
       {
         "item": "R9653 cipher, second paragraph (f. 299v ll. 7-12: Adorno, the protonotary, Juan Manuel) and single groups of the first",
         "blocker": "no-key-material",
-        "detail": "code groups xug, zi, tac, lud, qef, sob, ca, nu absent from Tomokiyo's table and met once (sob twice) here; no decipherment of R9653 bound or imaged; 20 Dec 2026: none of these groups is among the values entered from R9613's decipherment (dec2026)"
+        "detail": "code groups xug, zi, lud, qef, sob, ca, nu absent from Tomokiyo's table and met once (sob twice) here; no decipherment of R9653 bound or imaged; 20 Dec 2026: none of these groups is among the values entered from R9613's decipherment (dec2026); later on 20 Dec 2026 tac (also listed open in October) was given escrive from R9651's clear copy of a sentence of R9655, which builds 299v.08 'que me escrive el señor [?protonotario]' (marked [?escrive]: not covered by the held-out test, and three of its five R9607 places do not build with it); the paragraph still does not build"
       },
       {
         "item": "R9653 second copy (f. 300v) and R9654 (ff. 301-302, same date)",
@@ -1111,7 +1111,7 @@
         "detail": "r2o (23 Oct 2026): read sign by sign with Tomokiyo's key (R9593_signs.txt, partial reading R9593_reading.md, 0.614 explicit holes, hole rate 0.13): xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce absent from or not fitting the published key, mostly met once; no decipherment bound or imaged, not in CSP Spain 2; 20 Dec 2026: la = platica (from R9613) does not fit its two places here (cargo [la] vuestra magestad, [la] donde); none of the other open groups is among the dec2026 values"
       },
       {
-        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651 (its 8 November letter; the 13 November postscript was read with R9655); 38 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear)",
+        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651 (its 8 November letter; the 13 November postscript was read with R9655); 39 records (R9651 counting for its 8 November letter), some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear)",
         "blocker": "not-attempted",
         "detail": "20 Dec 2026: all 40 triaged on the full-size DECODE images (dec2026/TRIAGE_40.md): every one is a cipher letter in Sánchez's cipher and none carries a decipherment of the time on its images; none was transcribed or decoded (Tomokiyo 2025 decoded their opening lines up to R9632). R9621 (read from its decipherment) and R9637 (decoded, not read) left this list; R9657 is Lope Hurtado's. No blocker from outside: each is readable sign by sign with the key, 1-18 pages apiece; not done for lack of session time.  20 Dec 2026 (later): R9655 transcribed and read in part (it is R9651's postscript); R9651's postscript compared; the rest not reached in the session. On that date DECODE's filesrv returned its 17,947-byte forbidden placeholder to a script (it had served the images without a login earlier the same day), so only the records whose images are in the main checkout's img/ (R9633, R9636, R9638, R9639, R9643, R9651) can be worked without a fresh login or a browser"
       },
@@ -1211,6 +1211,19 @@
         "date": "2026-12-13",
         "source": "r9610/README.md",
         "note": "With OpenAI Codex GPT-6, R9610 comparison with Sanuto and check against R9613. Also checked the June vocabulary across five dispatches. Also compared the titles, the London agreement and the lotteries against the calendar."
+      },
+      {
+        "who": "minimumnz",
+        "role": "key corrected",
+        "source": "../sanchez1523/august_key_check.md",
+        "note": "With OpenAI Codex, December 2026: entered pem = mos (established from the August 1523 court decipherments) in the shared key and applied it to the 1522 transcriptions, by his note in targets/sanchez1523/august_key_check.md; his court-copy trial of 16 pairings from R9613's decipherment (r9610/court.md) underlies 16 of the 27 values entered on 20 Dec 2026, and with Brice Dudout he proposed mif = Papa?"
+      },
+      {
+        "who": "tomokiyo",
+        "role": "prior solution",
+        "date": "2025-09-06",
+        "source": "https://cryptiana.web.fc2.com/code/AlonsoSanchez.htm",
+        "note": "R9621: printed entire in 2025 (from the decipherment under its cipher) and the last paragraph of R9623; this project's reading of R9621 (20 Dec 2026) came from the same decipherment of the time"
       }
     ],
     "texts": [
@@ -1540,14 +1553,14 @@
         "records": "DECODE R9607",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Tomokiyo's key unchanged, applied to a blind sign-shape transcription of 146 lines (12 Nov 2026); 1,121 of 1,555 words sure (72.1%); the key was first tested on a held-out passage of R9632 f. 200r ll. 7-25 (PASS, z = 5.68)."
+        "basis": "Tomokiyo's key unchanged, applied to a blind sign-shape transcription of 146 lines (12 Nov 2026): 1,121 of 1,555 words sure (72.1%); the key was first tested on a held-out passage of R9632 f. 200r ll. 7-25 (PASS, z = 5.68). 20 Dec 2026: with the dec2026 values from R9613's decipherment and tac = escrive (not covered by the held-out test), 1,132 of 1,554 words sure (72.8%)."
       },
       {
         "label": "R9610 (Tomokiyo's key applied; read in part)",
         "records": "DECODE R9610",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Key unchanged, blind transcription of 127-130 lines and a second independent one; 691 of 1,137 words sure (60.8%); 33 dagger words confirmed by the second transcription count as probable."
+        "basis": "Key unchanged, blind transcription of 127-130 lines and a second independent one; 691 of 1,137 words sure (60.8%); 33 dagger words confirmed by the second transcription count as probable. 20 Dec 2026: with the dec2026 values from R9613's decipherment (not covered by the held-out test), 693 of 1,137 sure (60.9%)."
       },
       {
         "label": "R9614 (second copy of R9613; read in part)",
@@ -1561,14 +1574,14 @@
         "records": "DECODE R9640",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Key unchanged, blind transcription of 133 lines; 702 of 1,203 words sure (58.4%)."
+        "basis": "Key unchanged, blind transcription of 133 lines; 702 of 1,203 words sure (58.4%). 20 Dec 2026: with the dec2026 values from R9613's decipherment (not covered by the held-out test), 712 of 1,200 sure (59.3%; three words merged)."
       },
       {
         "label": "R9647 (Tomokiyo's key applied; read in part)",
         "records": "DECODE R9647",
         "method": "read with known key",
         "extent": "partial",
-        "basis": "Key unchanged, blind transcription of 116 lines; 653 of 1,072 words sure (60.9%); f. 257r was the held-out portion of the failed lot-3 measure."
+        "basis": "Key unchanged, blind transcription of 116 lines; 653 of 1,072 words sure (60.9%); f. 257r was the held-out portion of the failed lot-3 measure. 20 Dec 2026: with the dec2026 values from R9613's decipherment (not covered by the held-out test), 666 of 1,072 sure (62.1%)."
       },
       {
         "label": "R9621 (contemporary decipherment f. 56r)",
