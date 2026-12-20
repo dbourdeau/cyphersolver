@@ -17,7 +17,7 @@ portant*, 26 Dec; *heureux*, 3 Jan) to the woman (*contente*, *portante*, 28 Nov
 minimumnz (with OpenAI Codex, Python and OpenCV; no person checked the facsimiles) found the five printings by
 matching the column headings and the envelope cut as templates on 166 page-4 scans of winter 1894-95, transcribed
 them, decoded them with `key.tsv` and proposed c = b (issue #2576). Credited as new cipher and transcription for those
-printings. The PR review of 17 Dec 2026 and this intake changed four readings on the crops (Transcription doubts).
+printings. The PR review of 17 Dec 2026 and this intake changed five readings on the crops (Transcription doubts; yil, which #2576 gives as yll, is the fifth).
 
 ## Sources
 
