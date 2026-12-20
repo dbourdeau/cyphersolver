@@ -529702,6 +529702,154 @@
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)"
    }
+  },
+  {
+   "id": 11373,
+   "counted": true,
+   "year": 1584,
+   "period": "1560-1589",
+   "language": "French",
+   "region": "France",
+   "cls": "A",
+   "source": "openapi.bnf.fr IIIF, contact sheets of every view, suspects at 1400 px, 20 Dec 2026 (research/sweep_2026-12-20_vienna_paris_deep/)",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "access": "online",
+   "date": "3 May 1584 (year not read)",
+   "title": "d'Aubeterre, letter of 3 May [1584]: about 19 lines of sign cipher in Aubeterre's cipher, no decipherment",
+   "correspondents": "d'Aubeterre -> unknown (not read)",
+   "place": "Guyenne",
+   "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 68v-70r (Gallica ark btv1b9063927n, views 76-77; Tomokiyo's 'f. 68v')",
+   "status": "Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.",
+   "repository": "bnf",
+   "vetting": {
+    "date": "2026-12-20",
+    "by": "claude session 20 Dec 2026 (Claude Sonnet 5.5), Vienna/Paris deep-paging sweep",
+    "seen": {
+     "kind": "scan",
+     "where": "Gallica fr. 15568, views 76-77, viewed at 1400 px on 20 Dec 2026",
+     "extent": "f. 69v: about 15 lines of sign cipher; f. 70r: about 4 lines; clear words between the blocks ('aquoy', 'a l'aventure', 'auparavant')",
+     "cipher": "Sign cipher in dense blocks, far over 12 symbols; no interlinear plain words and no marginal decipherment seen at 1400 px."
+    },
+    "prior_art": {
+     "decode": "known.py 'Aubeterre', '15567', '15568' and the DECODE dumps, 20 Dec 2026: no DECODE record for these folios; the dumps are partial, so 'not on DECODE' is as far as they go.",
+     "tomokiyo": "Tomokiyo, \"French ciphers during the Reigns of Charles IX and Henry III\" (cryptiana.web.fc2.com/code/henryiii.htm, local copy research/gallica_sweep/src/henryiii.txt, read 20 Dec 2026): reconstructs Aubeterre's cipher (partly deciphered between the lines, f. 71 of fr. 15567) and gives no reading of the letters named below.",
+     "lasry": "GL.htm (as grepped 15 Nov 2026 for catalogue 2838): no entry for fr. 15567/15568; web search 20 Dec 2026 found only Lasry and Desenclos on the 1592 Nevers digit cipher, a different volume.",
+     "edition": "No edition of the Bellievre or Matignon 1584 papers is known; Omont's catalogue only lists the folios.",
+     "literature": "Searches 20 Dec 2026: Tomokiyo is the only source; no print edition or study found."
+    },
+    "searches": [
+     {
+      "query": "known.py Aubeterre / 15567 / 15568 (repo ledgers and DECODE dumps), 20 Dec 2026",
+      "result": "No ledger row for these folios; the only Aubeterre hits are Matignon-1584 target notes (fr. 3255 f. 85) and the Mayenne 1586 notes, other letters."
+     },
+     {
+      "query": "Tomokiyo henryiii.htm local copy, grep Aubeterre",
+      "result": "Tomokiyo's Aubeterre section (line 784 on) reconstructs the cipher from partly interlined letters and names the folios; no full reading of any letter is printed."
+     },
+     {
+      "query": "web search: Aubeterre cipher 1584 BnF fr. 15567 fr. 15568 Tomokiyo deciphered letter Henry III",
+      "result": "Returned only Lasry and Desenclos on the 1592 Nevers digit cipher and the Mary Stuart papers; nothing on Aubeterre or these folios."
+     }
+    ],
+    "key_check": "Tomokiyo's reconstructed Aubeterre cipher (from fr. 15567 f. 71, partly interlined), an image on his page; not copied or tested here.",
+    "key_held": "Tomokiyo's reconstructed Aubeterre's Cipher (henryiii.htm, from fr. 15567 f. 71), which he says this letter uses (he lists it as fr. 15568 f. 68v); no reading printed.",
+    "key_in_volume": "Interlinear plain words on f. 71-72 and f. 113 of fr. 15567 are the only key evidence in the volume; not tested here.",
+    "duplicates": "known.py and catalogue.json grep for 15568: only 2838-2841, other folios (ff. 151-152, 215-218). Not in leads.json. Tomokiyo's 'fr. 15568 f.68v, uses Aubeterre's Cipher' is this letter (the cipher page is the verso before f. 70r; foliation read from the view). No catalogue, lead or target entry.",
+    "verdict": "open"
+   },
+   "folio_note": "View 76 left page: about 19 lines of bare sign cipher after two clear lines; view 77 right page is another letter in clear. No interlinear or marginal plain text seen at 1,200 px.",
+   "why": "A full page in a cipher whose table Tomokiyo has partly reconstructed from the glossed f. 71 of fr. 15567: a direct test and extension of that table.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 2,
+   "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 20 Dec 2026",
+   "verify": "Read the folio number and the date on the leaf; apply Tomokiyo's Aubeterre table.",
+   "links": [
+    {
+     "label": "Gallica fr. 15568, view 76",
+     "href": "https://gallica.bnf.fr/ark:/12148/btv1b9063927n/f76.item"
+    },
+    {
+     "label": "Tomokiyo, French ciphers (Henry III)",
+     "href": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+    }
+   ],
+   "ark": "",
+   "scored": "vetted"
+  },
+  {
+   "id": 11375,
+   "counted": true,
+   "year": 1901,
+   "date": "late March 1901 (header illegible; neighbours 16967 and 16969 are 27-28 March 1901)",
+   "title": "Bernardo Reyes to an Alcalde (late March 1901), on Luis Vázquez of Lampazos: two runs of two-digit code groups, no decipherment",
+   "correspondents": "Bernardo Reyes → an Alcalde (name faint, 'Pedro C. Mart...')",
+   "place": "Mexico City to Monterrey region",
+   "language": "Spanish",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "CEHM-Carso, DLI-1.35.16968",
+   "folio_note": "Blurred typed press copy, one page. Two runs of hyphenated two-digit groups inside clear Spanish.",
+   "cls": "B",
+   "importance": 2,
+   "solvability": 3,
+   "difficulty": 3,
+   "access": "online",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "status": "Open as far as checked. No decipherment found for DLI-1.35.16968; no CEHM record number looked up.",
+   "why": "The same volume holds three catalogued letters of 27 March - 2 April 1901 with runs about the Lampazos liberal club (16965, 16967, 16992). The clear text here says Vazquez of Lampazos 'se ha unido con' [run], so the run probably names people; compare with the key work on 10746, 10754, 10755.",
+   "score_note": "Run 1 about 7 groups, run 2 about 5-6 groups, the second partly lost at the line end.",
+   "verify": "Not compared with any key table. Do not assume the 1890s reyes1890 key applies to 1901.",
+   "source": "Centro de Estudios de Historia de México Carso, DLI-1.35.16968 (record number not looked up)",
+   "links": [
+    {
+     "label": "CEHM scan, page 1",
+     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16968/DLI-1.35.16968.0001.jpg"
+    }
+   ],
+   "vetting": {
+    "date": "2026-12-20",
+    "by": "cehm letter-book paging sweep",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI-1/35/16968/DLI-1.35.16968.0001.jpg",
+     "extent": "One blurred typed press-copy page, read at full size in two crops.",
+     "cipher": "After 'Vazquez se ha unido con' the page has '22 58-83-78-22 49-90' (tentative transcription, 7 groups); after 'Nada ha vuelto Ud. a decirme respecto de' it has '20-58-99' and, on the next line, '58-99-58' (tentative, 5-6 groups, a group at the line end is lost). No decipherment sits beside or above them and no clear copy is on the neighbouring pages (16967 and 16969 are different letters)."
+    },
+    "prior_art": {
+     "decode": "research/archive_sweep_2026-10/known.py found no hit for DLI-1.35.16968 in the catalogue, leads, DECODE dumps, Cryptoole snapshot or target notes.",
+     "tomokiyo": "No Cryptiana entry for Bernardo Reyes 1901 letters turned up in the web searches below, and known.py found none.",
+     "lasry": "No entry for this shelfmark in the GL material held in the repo (known.py) and none in the web searches.",
+     "edition": "The CEHM synopsis was not consulted for this item; the web search found no edition of the Reyes cipher letters of 1901.",
+     "literature": "A web search for the shelfmark found no document, and one for Reyes cipher letters of 1901 found only general work on Reyes as an intelligence chief (Estudios de Historia Moderna y Contemporanea de Mexico no. 68, 2024) with no decipherment."
+    },
+    "key_check": "Not compared with a key table.",
+    "duplicates": "known.py finds no hit for 16968; the catalogue holds 10746 (16967), 10754 (16965) and 10755 (16992) in the same volume but not this item.",
+    "searches": [
+     {
+      "query": "known.py \"DLI-1.35.16968\" \"35.16968\"",
+      "result": "No hits in the catalogue, leads, DECODE dumps, Cryptoole snapshot, sweeps or target notes."
+     },
+     {
+      "query": "\"DLI-1.35.16968\" Bernardo Reyes Lampazos 1901 cifrado (web)",
+      "result": "The search found no record of this shelfmark and nothing on a 1901 Reyes cipher; only unrelated Mexican history articles and a note that DLI is the Reyes fund at CEHM."
+     },
+     {
+      "query": "Bernardo Reyes 1901 cipher letters Lampazos Naranjo liberal club decipherment CEHM Carso (web)",
+      "result": "The search found no decipherment; the nearest hit was a 2024 article on Reyes as an intelligence chief that does not treat these ciphers."
+     },
+     {
+      "query": "DECODE, Tomokiyo, Lasry index lookups via known.py for Reyes DLI-1 shelfmarks",
+      "result": "Only the already catalogued DLI-1 items 10746, 10750, 10753, 10754, 10755 and the targets reyes1886, reyes1890 and reyes1902 appear; none covers 16968."
+     }
+    ]
+   },
+   "ark": "",
+   "scored": "vetted",
+   "repository": "cehm"
   }
  ]
 }
