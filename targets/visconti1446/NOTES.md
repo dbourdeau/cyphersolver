@@ -229,3 +229,5 @@ is mechanical alignment with their copies.
 - f. 145 is counted as its own slip (20 slips); its reading is a check of the 19th-c. copy, made by deciphering the slip, not an independent reading.
 - ff. 23, 24, 30, 83, 94 move from "read" to "read in part" in `outcome.texts` (strict share under 95%); the class of the target stays read in part.
 - The residual ital. 1584 holes are listed as one gap with blocker no-key-material (single attestations and padding), not left out of the gap list as before.
+
+- Claims review of the page (20 Dec 2026), applied: the headline count is of the signs transcribed (ff. 83 and 94 are samples); three blank labels identified, plus the Duke's sign confirmed; f. 136 is one of three 1446 slips with a copy; f. 110 summary corrected ("or" through the Duke's trusted men); the unsourced Barbavara-hand clause and the Cremona-dowry background cut or flagged. Left open: `<` also occurs on f. 154 (key_additions_H.md, f154_reading.md "co' el [<]"), which contradicts the line above that it has no other use; f. 154 is not re-read with the lord of Faenza here (conservative: kept as a hole).
