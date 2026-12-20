@@ -1,0 +1,5 @@
+check	result	notes
+docs/_check_profile.py	pass	valid, 0 unknown field(s)
+docs/_replay.py --check	pass	unmarked 0 (0.0%), result: reproduces
+docs/_check_reading.py	pass	clean
+control.py (5000 trials)	pass	0 exceedances against lang/lexicons/de.json.gz

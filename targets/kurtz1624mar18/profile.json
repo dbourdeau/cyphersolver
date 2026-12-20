@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "kurtz1624mar18",
+  "title": "Johann Jakob Kurtz von Senftenau to Emperor Ferdinand II, Constantinople, 18 March 1624 (catalogue 5465)",
+  "documents": [
+    {
+      "id": "16240318",
+      "read": "read",
+      "shelfmark": "ÖStA, HHStA, Staatenabteilungen, Türkei I, Kt. 109, Kv. 2, fol. 111rv, 114r-115v",
+      "year": 1624,
+      "date": "1624-03-18",
+      "route": "Constantinople -> Vienna",
+      "places": {
+        "from": "Constantinople",
+        "to": "Vienna"
+      },
+      "country": "Holy Roman Empire",
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Contemporary Imperial chancery decipherment preserved in the QhoD edition (https://gams.uni-graz.at/o:kuse.l.hbg.16240318)."
+      },
+      "length": {
+        "tokens": 1060,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Line-by-line visual glyph transcription from 1600px QhoD IIIF facsimiles (https://gams.uni-graz.at/iiif/o:kuse.l.hbg.16240318/facs_1/full/1600,/0/default.jpg), verified against the contemporary decipherment.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Johann Jakob Kurtz von Senftenau's 1623-1624 homophonic main cipher using altered letters, digits, geometric marks, double-stroke umlauts, and the Imperial title nomenclator sign (e. May. / ihr May.).",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 31,
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Contemporary Imperial chancery decipherment printed in the QhoD edition (https://gams.uni-graz.at/o:kuse.l.hbg.16240318); pointer by Craig Vander Galien in issue #2459.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual glyph-by-glyph transcription from 1600px QhoD IIIF scans, line-by-line alignment against the contemporary decipherment, replay adapter, and 5,000-trial lexicon control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Visual glyph-by-glyph transcription of all 24 cipher lines (201 words, 1060 symbols) from 1600px QhoD IIIF facsimiles.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "Applied and verified the shared Kurtz 1623-1624 homophonic main key (targets/kurtz1623) against the contemporary Imperial chancery decipherment in QhoD.",
+      "result": "worked",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/de.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Line-by-line glyph transcription from the original 1600px QhoD facsimiles verified with the shared Kurtz 1623-1624 homophonic key (targets/kurtz1623) and the contemporary Imperial chancery decipherment.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "contemporary decipherment",
+      "historical consistency"
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "Contemporary Imperial chancery decipherment preserved in HHStA Wien and edited in QhoD"
+      },
+      {
+        "who": "jaeger",
+        "role": "key or decipherment used",
+        "note": "Reconstructed the shared Kurtz 1623-1624 homophonic main key in targets/kurtz1623 (issue #1498)"
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out the contemporary QhoD decipherment in issue #2459"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Line-by-line visual glyph transcription from 1600px QhoD facsimiles, replay adapter, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "16240318",
+        "language": "de",
+        "state": "read",
+        "summary": "Kurtz informs Emperor Ferdinand II confidentially that Ahmet Begh (now Pasha of Eger) always showed goodwill toward Imperial service in Constantinople, yet lacked the authority and credit to achieve much; Kurtz recommends keeping him engaged with encouraging assurances until Kurtz reaches Buda, and reminding him to prove his offers in deed if Imperial negotiations with the Vizier occur.",
+        "read_share": 1.0,
+        "cipher_words": 201,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "All 201 of 201 cipher words mechanically reproduced from transcription.txt via replay.py and aligned 1-to-1 with the contemporary Imperial chancery decipherment.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/de.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
