@@ -70,7 +70,7 @@
   "word_division": "none",
   "doubled_letters": "special sign (rr, ss, uu)",
   "sibling_key": "Pelissier's nos. 45/46 (Madrid, 27 Oct 1592) with clear decipherment on f. 115; Tomokiyo's key reconstructed from them, used",
-  "notes": "Code groups seen: 315 = the Béarnais (firm); 310 = probably Savoy and 441 = probably France (context only, once each); z 6 z, a recurring group (ff. 46r-50r) with no key value (by context a person, Mayenne or the King), not counted."
+  "notes": "Code groups seen: 315 = the Béarnais (firm); 310 = probably Savoy (context only, once, f. 50r) and 441 = probably France (context only, twice, f. 49v C13 and C44); z 6 z, a recurring group (ff. 46r-50r) with no key value (by context a person, Mayenne or the King); its two occurrences inside the f. 50r cipher stretches are counted as code holes."
  },
  "conditions": {
   "prior_solution": {
@@ -200,6 +200,12 @@
    "kind": "verification",
    "what": "Strict recount of READING.md under the read bar of 19 Nov 2026 (count_strict.py): cipher words inside {braces} only; [?], (?), words with supplied letters, letter runs, unvalued codes and ellipses all holes; a letter run counts one word. 3,713 words, 476 holes (164 [?], 162 supplied, 100 doubtful, 26 ellipses, 21 letter runs, 3 codes) = 0.872. The earlier 0.909 counted supplied letters as read and the letters of each run as words.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Claims-review correction of the strict count: count_strict.py tagged as codes only groups starting with a digit, so the two [z6z] of f. 50r fell under 'supplied'. Fixed in the counter; the split is now 164 [?], 160 supplied, 100 doubtful, 26 ellipses, 21 letter runs, 5 codes (310 once, 441 twice, z6z twice). Totals unchanged: 3,713 words, 476 holes = 0.872. The review also found 441 occurs twice on f. 49v (C13, C44), not once, and [315] on five pages.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -213,7 +219,7 @@
   "fraction_read": 0.872,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "READING.md, strict count by count_strict.py (20 Dec 2026): 3,713 cipher words inside the deciphered {..} stretches, 476 holes ([?] 164, supplied letters or words 162, doubtful (?) 100, ellipses 26, letter runs 21, unvalued codes 3) = 0.872. Earlier figures (0.909 of 5 Oct, 0.922 of 24 Oct) counted supplied letters as read.",
+  "fraction_read_source": "READING.md, strict count by count_strict.py (20 Dec 2026): 3,713 cipher words inside the deciphered {..} stretches, 476 holes ([?] 164, supplied letters or words 160, doubtful (?) 100, ellipses 26, letter runs 21, unvalued codes 5 (310, 441 twice, z6z twice)) = 0.872. Earlier figures (0.909 of 5 Oct, 0.922 of 24 Oct) counted supplied letters as read.",
   "key": "recovered",
   "codes_open": {
    "open": 3,
@@ -229,7 +235,7 @@
    {
     "item": "code groups 310 (f. 50r, probably Savoy), 441 (f. 49v, probably France), the recurring group z 6 z (ff. 46r-50r) and the confessor's name on f. 50r",
     "blocker": "no-key-material",
-    "detail": "not in Tomokiyo's key or the f. 115 decipherment; 310 and 441 occur once; context only"
+    "detail": "not in Tomokiyo's key or the f. 115 decipherment; 310 occurs once, 441 twice (f. 49v C13, C44); context only"
    },
    {
     "item": "blots and holes in the paper (f. 50r C13 and C31, f. 47v C16, f. 46r C9)",
@@ -237,7 +243,7 @@
     "detail": "signs lost; no other copy of no. 22"
    },
    {
-    "item": "about 450 hole words: [?] words with legible signs, supplied letters (162), doubtful words (100), letter runs (21), ellipses",
+    "item": "about 450 hole words: [?] words with legible signs, supplied letters (160), doubtful words (100), letter runs (21), ellipses",
     "blocker": "workable",
     "detail": "passes 4 and 5 re-checked them on enlarged crops; the signs as written mostly do not give the word under the key (writer's slips, odd sign forms). Open avenues: finish the f. 47v check (only a few holes re-cropped in pass 5), a per-sign doubt sheet for the odd forms (the 46v C1 barred-foot I, the hooked tau in 'a repos'), and the 23 doubtful words of f. 49r"
    }

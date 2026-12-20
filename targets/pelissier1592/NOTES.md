@@ -7,8 +7,8 @@ The letter is mostly cipher, with clear-text passages and a few scattered interl
 decipherer ("non clair" in one margin is the decipherer's own note).
 
 Status before this work: Tomokiyo (cryptiana `league.htm`) calls it "mostly in cipher, only partially deciphered".
-He reconstructed Pelissier's key from ff. 111 and 50 (nos. 45/46, Madrid, 27 Oct 1592, which have a clean
-decipherment on f. 115). His key image is `league2_key.png`, with zoomed crops in `crops/k0-k3.png`. A web search
+He reconstructed Pelissier's key for nos. 45 and 46 (ff. 111, 113; Madrid, 27 Oct 1592), which have a clean
+decipherment on f. 115. His key image is `league2_key.png`, with zoomed crops in `crops/k0-k3.png`. A web search
 (2026-09-18) found no published decipherment of no. 22.
 
 ## Pass 5 and strict recount (20 Dec 2026)
@@ -25,8 +25,8 @@ decipherment on f. 115). His key image is `league2_key.png`, with zoomed crops i
   READING_en.md carry them. f. 47v was only partly re-checked.
 - **Strict recount.** `count_strict.py` counts the cipher words inside {braces} only, and counts as holes every [?], every
   (?) word, every word with a supplied letter or a supplied word ([x]), every bracketed letter run (one word each, extent
-  unknown), every unvalued code and every … . Result: **3,713 words, 476 holes, 87.2%** (164 [?], 162 supplied, 100 doubtful,
-  26 ellipses, 21 letter runs, 3 codes). Per page: 46r 95.3%, 46v 88.6%, 47r 81.9%, 47v 78.6%, 48r 90.9%, 48v 86.2%,
+  unknown), every unvalued code and every … . Result: **3,713 words, 476 holes, 87.2%** (164 [?], 160 supplied, 100 doubtful,
+  26 ellipses, 21 letter runs, 5 codes; the two [z6z] of f. 50r counted as codes, corrected 20 Dec 2026). Per page: 46r 95.3%, 46v 88.6%, 47r 81.9%, 47v 78.6%, 48r 90.9%, 48v 86.2%,
   49r 89.5%, 49v 88.0%, 50r 82.8%. The earlier 90.9% (5 Oct) and 92.2% (24 Oct) counted supplied letters as read and the
   letters of each run as words; they are withdrawn. To reach 95% the letter would need at most 185 holes.
 - **Print and siblings.** Tomokiyo's league.htm (re-read 20 Dec 2026) lists Pelissier only in fr. 3982 nos. 22, 45 and 46
@@ -50,11 +50,11 @@ decipherment on f. 115). His key image is `league2_key.png`, with zoomed crops i
 - **Code groups.** 315 = the Béarnais (again confirmed: "appeler [315] (comme par miracle) a la succession de ceste
   dignite"). 310 (f. 50r) = probably the Duke of Savoy: "ne correspondront pas a ce que pretend [310], et l'ambassadeur a
   esté renvoyé sans aultre esclaircissement sur ses demandes", next to the governor of Milan. 441 (f. 49v) = probably
-  France: "non seulement en [441] mais en toutes aultres regions de la Chrestiente". Each occurs once; context only.
+  France: "non seulement en [441] mais en toutes aultres regions de la Chrestiente". 310 occurs once; 441 occurs twice, on f. 49v (C13, C44); context only.
 - **Newly read, for example:** the 500-ducat grant "qui valent enuiron quatre cens cinquante escus, ou plus", payable at
   Madrid "ou Je me pouuois retirer auec les ambassadeurs et aultres estans par deça de la part de princes estrangiers" (46r);
-  Corbie and Amiens among the Picardy places at risk (46v); the need "que l'on mist sus deux armées" (47r); Mayenne under
-  the cardinal de Bourbon pressing for his "deliurance" (47v); a war "si sanglante … ne pardonnant a aage ni sexe" (48r);
+  Corbie and Amiens among the Picardy places at risk (46v); the need "que l'on mist sus deux armées" (47r); someone unread ([?])
+  who, since the time of the cardinal de Bourbon, had pressed for the forces to be committed "pour sa deliurance" (47v); a war "si sanglante … ne pardonnant a aage ni sexe" (48r);
   "un corps de sept ou huit mil Alemans … Espaignolz et Wallons" (48v); Chartres, Noyon, "les forces d'Allemaigne et
   Angleterre iointes au [315]", Caudebec, Chasteau Thierry (49r); Philip as "liberateur de la Chrestienté" (49v);
   "ilz luy diminuent le credit … l'abaisser le plus qu'ilz pourront. Dieu veulle que je me trompe" and Pelissier's plan to
@@ -118,7 +118,7 @@ Pelissier was the League's (Mayenne's) agent at Philip II's court. He writes to 
    would not have dared come. Its return to the Low Countries undid all this; La Fère, Soissons and Picardy are in
    danger.
 3. **ff. 47r–47v.** The French do willingly what they are asked, never under force, as the revolt against "the
-   last king" (Henri III) showed; mildness and benefits will win them. The King questions him: does he speak on
+   last king" (Henri III) showed; mildness and benefits will win them. Don Juan questions him: does he speak on
    Mayenne's orders? Pelissier has had no word from Mayenne since the armies faced each other at Caudebec, and
    speaks from his friends' reports. The Spanish reply is that no king has ever given such help, and any failure is
    the fault of those who received it. Pelissier's reasons for delaying the Estates are taken as a trick. The
@@ -168,9 +168,9 @@ Pelissier was the League's (Mayenne's) agent at Philip II's court. He writes to 
 
 ## Remaining gaps
 
-- code groups 310 (f. 50r, probably Savoy), 441 (f. 49v, probably France), the recurring group z 6 z (ff. 46r-50r) and the confessor's name on f. 50r - blocker: no-key-material; not in Tomokiyo's key or the f. 115 decipherment; 310 and 441 occur once; context only
+- code groups 310 (f. 50r, probably Savoy), 441 (f. 49v, probably France), the recurring group z 6 z (ff. 46r-50r) and the confessor's name on f. 50r - blocker: no-key-material; not in Tomokiyo's key or the f. 115 decipherment; 310 occurs once, 441 twice (f. 49v C13, C44); context only
 - blots and holes in the paper (f. 50r C13 and C31, f. 47v C16, f. 46r C9) - blocker: illegible; signs lost; no other copy of no. 22
-- about 450 hole words: [?] words with legible signs, supplied letters (162), doubtful words (100), letter runs (21), ellipses - blocker: workable; passes 4 and 5 re-checked them on enlarged crops and the signs as written mostly do not give the word under the key (writer's slips, odd sign forms); open avenues: finish the f. 47v check, a per-sign doubt sheet for the odd forms, the 23 doubtful words of f. 49r
+- about 450 hole words: [?] words with legible signs, supplied letters (160), doubtful words (100), letter runs (21), ellipses - blocker: workable; passes 4 and 5 re-checked them on enlarged crops and the signs as written mostly do not give the word under the key (writer's slips, odd sign forms); open avenues: finish the f. 47v check, a per-sign doubt sheet for the odd forms, the 23 doubtful words of f. 49r
 
 ## Escalation
 
@@ -204,3 +204,12 @@ Pelissier was the League's (Mayenne's) agent at Philip II's court. He writes to 
   `workable`, which puts the letter in the "read in part, open avenues" tier (87.2% ≥ 80%, key evidence from the sibling
   letters and f. 115); the class stays read in part.
 - Nothing from print or a sibling was found that would supply the open words; no word was filled from context.
+- Claims review of the page (20 Dec 2026), applied to the page and to these notes: the two [z6z] of f. 50r are now tagged
+  as codes in `count_strict.py` (the split moves to 160 supplied, 5 codes; the 476 holes and 87.2% are unchanged); 441
+  occurs twice on f. 49v (C13, C44), not once; [315] is on five pages; the key was reconstructed for nos. 45 and 46
+  (ff. 111, 113), not "ff. 111 and 50"; the minister questioning Pelissier on f. 47r is Don Juan de Idiáquez, not the
+  King; the two-armies line on f. 47r is Mayenne's judgement as Pelissier reports it; the f. 47v pressing "pour sa
+  deliurance" is by an unread [?], not named as Mayenne. z 6 z is given as "most likely Mayenne (context only; the King
+  is not excluded)". The page's 310 gloss (Savoy as Philip's son-in-law, Lorraine as alternative) and "four months
+  before the Estates of 1593" were cut as not in these sources. The 2026-12-20 recount step in profile.json is kept as
+  recorded and corrected by a later step.

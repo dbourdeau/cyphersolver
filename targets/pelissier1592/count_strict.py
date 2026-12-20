@@ -1,5 +1,5 @@
 """Strict count of READING.md (cipher words inside {..} only).
-hole: [?], letter dumps [a b c], unvalued codes [441]/[310..], ellipses, words with supplied letters [x],
+hole: [?], letter dumps [a b c], unvalued codes [441]/[310..]/[z6z], ellipses, words with supplied letters [x],
 words marked (?) ; editorial notes [the ...]/[underlined ...] dropped; [315] read."""
 import re,sys
 t=open(sys.argv[1],encoding='utf8').read()
@@ -31,7 +31,7 @@ for s in secs[1:]:
             if len(gs)==1 and g=='315': w+=1; continue
             if g=='?': w+=1;h+=1;cnt['q']+=1; continue
             if re.fullmatch(r'(\S ){1,}\S',g) : w+=1;h+=1;cnt['dump']+=1; continue
-            if re.match(r'\d',g): w+=1;h+=1;cnt['code']+=1; continue
+            if re.match(r'\d',g) or g.replace(' ','')=='z6z': w+=1;h+=1;cnt['code']+=1; continue  # [z6z] = unvalued code group
             n=len(g.split()); w+=n;h+=n;cnt['sup']+=n; continue
         w+=1
         if gs:

@@ -79,4 +79,4 @@ Code groups: 315 = the Béarnais; 310 unknown; 262 = "Mr" (Monseigneur? in no. 4
 - **Code groups**: 315 = the Béarnais (confirmed again: "appeler [315] (comme par miracle) a la succession");
   310 = probably the Duke of Savoy ("ce que pretend [310]", with an ambassador at court and a link to the governor of Milan;
   one occurrence, context only); 441 = probably France ("non seulement en [441] mais en toutes aultres regions de la
-  Chrestiente"; one occurrence).
+  Chrestiente"; occurs twice, on f. 49v (C13, C44)).
