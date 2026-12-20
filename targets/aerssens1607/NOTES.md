@@ -254,4 +254,4 @@ Document found, cipher and gloss transcribed, key rebuilt and validated, letters
 signs: planche de formes, Brice Dudout. Images: Source gallica.bnf.fr / BnF.
 
 20 Dec 2026: code-occurrence table, rare-code settlement, hole ledger and crossed-q inventory by a Claude agent in a
-maintainer session, from the files above (no image opened); not checked by a person.
+maintainer session, from the files above (no image opened); not checked by a person. Later the same day, contact sheets of the crossed q and the reading of 112 r31 on the `openapi.bnf.fr` scans, by a Claude agent, not checked by a person.

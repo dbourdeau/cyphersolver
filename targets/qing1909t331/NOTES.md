@@ -48,7 +48,7 @@ president Brent gave his full help and is now on his way to Peking: please recei
 5. Neighbouring pages: item 139 (p. 3846) is the decode of the same delegates' 洪 telegram to Duanfang of the same day;
    item 141 is Duanfang's reply calling it the 寒 telegram; item 143 (pp. 3849-3852) is the delegates' clear letter of
    the 10th day to the Ministry's vice-presidents with the conference results.
-6. Crib: our repeated 0751 4633 4413 4508 is 各租界禁 of item 139's list. The 34 groups 0001 ... 1422 match item 139's
+6. Crib: our repeated 0751 4633 4413 4508 is 各租界禁 of item 139's list. The 35 groups 0001 ... 1422 match item 139's
    一各租界禁止烟館二各租界禁售參入嗎啡鴉片丸藥三公定私販嗎啡及打針科罰律 one for one; 0751 各 also opens the body
    (各國陸續提議, item 143's wording), and 共計決議九款 follows (item 143 共計決定九款, docket 計決議九款).
 7. Book structure: sorted by code, the fixed values run through the radicals in a fixed sequence, and inside each

@@ -12,7 +12,7 @@ confirmed by the 7150 key), a hole on the read bar.
 各國陸續提議，共計決議九款。{麟}等[…]{稟}{承}{堂}{憲}[…]{示}，擇要提議之三款：一、各租界禁止烟館；二、各租界禁售參入嗎啡鴉片丸藥；三、公定私販嗎啡及打針科罰律{例}。均經允從。明日會事告竣。[…]次美主席布倫德{盡}{力}贊助，現將到{京}，接見{時}請慰勞，以答{其}{意}。先陳大略，[…]{代}{回}{堂}。{餘}{俟}{彙}{案}{報}告。{玉}{麟}等[…]。
 
 Guesses for the unread groups (not counted): 1424 得/後/徑 ("麟等得稟承"), 6981 訓 ("訓示"), 2133 此 ("此次"),
-3720 懇 ("懇代回堂"), 4749 叩 or a day character (the telegram is dated the 7th day, 陽). Their code positions argue
+3720 懇 ("懇代回堂"), 4749 叩 or a day character (the telegram is dated the 7th day, 虞 in the date rhymes). Their code positions argue
 against 訓 and 此 (see NOTES, "The book").
 
 ## English

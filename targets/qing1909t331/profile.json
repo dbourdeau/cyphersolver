@@ -178,7 +178,7 @@
    "Claude Opus 5.5"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -225,7 +225,7 @@
   {
    "date": "2026-12-09",
    "kind": "crib",
-   "what": "The repeated 0751 4633 4413 4508 is 各租界禁 of item 139; 34 groups match item 139's list of the three proposals one for one, and 各國陸續提議 / 共計決議九款 / 均經允從 / 明日會事告竣 follow from items 139 and 143 and the docket: 75 groups fixed.",
+   "what": "The repeated 0751 4633 4413 4508 is 各租界禁 of item 139; 35 groups match item 139's list of the three proposals one for one, and 各國陸續提議 / 共計決議九款 / 均經允從 / 明日會事告竣 follow from items 139 and 143 and the docket: 75 groups fixed.",
    "technique": [
     "crib testing",
     "plaintext matching"
@@ -600,7 +600,7 @@
     "detail": "Consensus transcription replaces each disputed digit with a question mark."
    }
   ],
-  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. These values, added to the 7150 key, were tried on three of the delegation's other Hong telegrams (catalogue 7144, 7145 and 7148: items 106, 107 and 131 of vol. 7): the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were not tried. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; printed witness noted in the 7 Dec 2026 Shanghai sweep; aligned with the cipher by Andrew Beling, issue #1683 and PR #1682): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",
+  "notes": "One key (the Hong book); the plaintext comes from a different telegram in the same book. These values, added to the 7150 key, were tried on three of the delegation's other Hong telegrams (catalogue 7144, 7145 and 7148: items 106, 107 and 131 of vol. 7): the decoded share rose by 7-8 points but the new pairs were no better than chance. Items 109, 120 and 122 were tried on 20 Dec 2026: 109 is in the 午 book, 120 is catalogue 7143 with no clear text at the open places, and 122 with item 123's quotation fixes 2102 = 接. Catalogue 7150 (Sheng Xuanhuai, item 108), in the same 洪 book, has its clear text in print (愚齋存稿 卷23 附 電奏補遺, 1939; printed witness noted in the 7 Dec 2026 Shanghai sweep; aligned with the cipher by Andrew Beling, issue #1683 and PR #1682): the source of the second key in hong7150/; removed from the catalogue on 10 Dec 2026.",
   "key_evidence": "An independent key to the same 洪 book, recovered by Andrew Beling with AI agents from catalogue 7150 (Sheng Xuanhuai, item 108) aligned with its clear text printed in 愚齋存稿 卷23 (1939), frozen and RFC 3161 time-stamped (DigiCert, 9 Dec 2026 10:18 GMT) before this target was first committed (23:34 GMT): it gives this reading for 28 of the 29 grade C groups it covers (1,000 shuffled keys at most 4) and 10 of the 14 probable groups (PR #1682, hong7150/)."
  }
 }
