@@ -63,6 +63,6 @@ The reading *Pkw Tatra* repairs two received characters. A single substitution `
 
 ## How to audit the readings
 
-The [proposed sequence](proposed.txt) preserves the length and two-line positions of every slice. Of the 552 complete intercepted pairs, 516 are unchanged in this proposal. For 34 pairs the reading would change one ciphertext character, including the recorded `D67a` alternative. Two would change both characters. Two additional pairs fill the `E72b` gaps. A plausible expression does not establish where a mistake occurred in the original transmission, copying, or transcription.
+The [proposed sequence](proposed.txt) preserves the length and two-line positions of every slice. Of the 552 complete intercepted pairs, 517 are unchanged in this proposal. For 33 pairs the reading would change one ciphertext character, including the recorded `D67a` alternative. Two would change both characters. Two additional pairs fill the `E72b` gaps. A plausible expression does not establish where a mistake occurred in the original transmission, copying, or transcription.
 
 The [change list](edits.csv) keeps the proposed plaintext, received ciphertext, and hypothetical re-encryption side by side. Run `python3 compare_readings.py` from this folder to check those fields. All offsets and pair indices are zero-based. The English and German prose does not participate in the key verification.

@@ -31,7 +31,7 @@ Under the one-key rule (George Lasry, 14 October 2026), Weierud's six messages w
 | D67 | 27 Feb 1942 | SRS2 Brest → SRS3 Proskurov via SRS1 | 170 + 158 | OWQWJ (`WOJ`) / WNSXO (`OSX`) |
 | C43 | 28 Feb 1943* | SRS1 Rovno → SRS Kiev | 138 (incl. `FTEILZ`; part 2 lost) | SRXOS (`OSX`) |
 
-*Routes corrected on 13 December 2026 from Note G in the original scans: the station before `NR` originated the message and the station after the letter count was the recipient. The four discriminators (`WOJ`, `OSX`/`XOS`, `ANR`, `WYY`) match the four-discriminator-per-daily-key rule. `C43`'s printed date (`28/2/43`) remains an archival question, as it decrypts cleanly with the same 27 February 1942 squares.*
+*Routes corrected on 13 December 2026 from Note G in the original scans: the station before `NR` originated the message and the station after the letter count was the recipient. The route correction was also noted independently by Jason Yao in issue #2177. The four discriminators (`WOJ`, `OSX`/`XOS`, `ANR`, `WYY`) match the four-discriminator-per-daily-key rule. `C43`'s printed date (`28/2/43`) remains an archival question, as it decrypts cleanly with the same 27 February 1942 squares.*
 
 In the UK National Archives catalogue, G.P.D. 665 falls within **TNA HW 16/33** (G.P.D. 584–746, January–April 1942), marked "Missing at transfer" (an earlier note mistakenly cited HW 16/17, which covers GPDD 1–50 in April–May 1942).
 
@@ -46,7 +46,7 @@ In the UK National Archives catalogue, G.P.D. 665 falls within **TNA HW 16/33** 
 - `ALAPM` vs `ALT 5/2 ALXPM` (`D67a`, group 33, pair index 81) - read: `XP` → `GE` (changing raw `VURBI` to `VERBI`, joining `NDUNG` in `D67b` as `VERBINDUNG`); checked: image, decode; recorded scan alternative confirms `XP`.
 - `FTEILZ` (`C43`, offsets 74–79) - read: `FT EI LZ` → `EH RP NT` (completing `UEBERNAHME` and `HPTM`); checked: image, decode; visible on page 10 of Weierud's scan, confirming unified 138-letter `C43`.
 - `ZAVGO` (`D67a`, group 2/6) - read: `ZAVGO`; checked: image, decode; follows the operator's check line in Weierud's scan.
-- Transmission/copying garbles (all slices, 35 pairs beyond `D67a` ALT) - read: audited pair-by-pair in [edits.csv](edits.csv) (33 single-letter and 2 two-letter ciphertext differences against [proposed.txt](proposed.txt)); checked: decode; raw output left unaltered in [raw.txt](raw.txt) and [decryption.txt](decryption.txt).
+- Transmission/copying garbles (all slices, 34 pairs beyond `D67a` ALT) - read: audited pair-by-pair in [edits.csv](edits.csv) (32 single-letter and 2 two-letter ciphertext differences against [proposed.txt](proposed.txt)); checked: decode; raw output left unaltered in [raw.txt](raw.txt) and [decryption.txt](decryption.txt).
 
 ## Remaining gaps
 
