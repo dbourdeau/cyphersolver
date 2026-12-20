@@ -1,6 +1,6 @@
 # Letter 13 -- PT/TT/MSLIV/1017/00013, João IV to the marquês de Nisa, Lisbon 31 Dec 1642
 # Cipher: scan m0024 from the middle of the page (heading 'De El Rei de 31 de Dez.ro de 1642 / Carta', c. line 16)
-#   to the foot, and scan m0025 lines 1-16, ending 'Escrita em Lx.a a 31 de Dez.ro de 1642 / Rey'.
+#   to the foot, and scan m0025 lines 1-22 (run D), ending 'Escrita em Lx.a a 31 de Dez.ro de 1642 / Rey'.
 # CLEAR COPY: m0025 l.17 'Carta inclusa' -> m0026 l.21. It is the same letter in clear and is used here to check
 #   every cipher word; its wording is quoted under each run as CLEAR COPY.
 #
@@ -9,8 +9,9 @@
 #   NORMALISED = the same words with the scribe's letter-form confusions resolved (c/e, o/a, r/x, t/z, u/v) where the clear copy settles them.
 #   DECODE = key.py on the normalised form, with b/p, m/v, u/v resolved by sense. Old spelling: -ão written -am, intervocalic s as z.
 # Line numbers count from the top of each page.
-# SCAN NOTE: the top half of m0025 is faint and shows through from the other side; letter-exact transcription there is
-#   possible only for part of the words. Those lines are marked PARTIAL and the illegible stretches left as [..].
+# SCAN NOTE: the top half of m0025 is faint and shows through from the other side. The 27 Oct 2026 file marked those
+#   lines PARTIAL; on 20 Dec 2026 run D was re-transcribed whole from autocontrast crops (section Run D below, one
+#   verdict line per cipher unit), and the strict count is in the COUNT section at the end.
 
 ## Run A  m0024 l.20-22  (after the clear '... e da licenca q')
 m0024 l.20: g?ha?ecieo sxc ft euiecfao orcx? xorroppo tadou c o uxntur goto zo-
@@ -72,48 +73,78 @@ NOTES     : the clear phrase 'pelo q vos encomendo, e encarrego' is written out 
             couzas'); 'euixcz' = convem; 'gcicatot' = penetrar; 'oiazu' = animo; 'zaiarntur' = ministros (written with i for a);
             'ofxctnatfcr' = advertirdes; 'fcppc' = delle.
 
-## Run D  m0025 l.1-16  (PARTIAL -- faint page)
-m0025 l.1 : [clear: 'nao bem, promover'] cx? sxc xcoxcp? c xucttuxgor?? zc xofc fofu g.t Con-
-            legible cipher words: gurraxcp  crnutxopu  zc atcar fofu
-m0025 l.2 : ta fxaro? o opeoieor c cicinfcpfcr g. Conforme ouru crcznot gtc?-
-            legible: opeoieor (alcances), cicinfcpfcr (entenderdes)
-m0025 l.3 : cfxt? cxzcucpbcfour? [..] zoar gotcect sxc fcxcor Eolct Ec?eobu goto?
-m0025 l.4 : cxrc? ioz? [..] zc oxalot [..] cz nufor or ueolaucr sxc o[..] nctfc zc
-m0025 l.5 : eoxrc? iot? [..] zc xc ovalot? [..] gtcrcinc xur fcxc rct s[..]
-m0025 l.6 : xoc?tcc? gut orra euixat goto nxfu.
-            [clear resumes: 'Prez.te vos deve ser q'] o apbo fc ro-
-m0025 l.7 : [..] puxtcieu bc fo eutuo? fcrno eutuo c ixieo cto patdofo gut cppo
-m0025 l.8 : euzu ur Etoiecrcr zc foz o cincifct, eora ioz gufcz cppcr
-m0025 l.9 : icz uxntor crntoidcatur euzgtot ixtu? fcppo euzctcat
-m0025 l.10: ot ic ntonot rcz zcx euircinazcinu [..] paecieo goto u Eolctcz
-m0025 l.11: euz icibxz eorotcz? Eutnopcl?or gut crnor tolucr [..]
-m0025 l.12-16: [..] (faint; ends with the clear 'Escrita em Lx.a a 31 de Dez.ro de 1642 / Rey')
-CLEAR COPY (m0026 l.1-13, for the whole of run D):
-   "...e q no caso de vir a ser certa a falta do Card.al se podera recear. ElRei de Cast.a continue as mesmas praticas,
-    e tenha melhor sucesso nellas, pelo q vos encomendo o cuidado sobre as mais couzas, e sendo a cargo q procureis
-    com recato e segredo q convem, penetrar os segredos de Cast.a e o animo de ElRei Christ.mo e seus Minis.os p.a me
-    haver delle avizo, e q procureis tao bem p.a ver for possivel estorvalo, me ireis dando p.ar conta dos alcances,
-    e entenderdes p.a conforme a esto eu estar prevenido, e com o tempo ordenar o q mais parecer q devais fazer
-    dam.a p.ter e por esto neg.o ser o de mor importancia, me avisareis em todas as embarcacoens q desta parte
-    vierem por assi convir p.a tudo.  Prez.te vos deve ser q a Ilha de S.to L.co he da Coroa desta Coroa, e nunca
-    era largada por ella, como os Fran.ses dao a entender, casi nao podem elles, nem outras estrangeiras comerciar
-    nella sem meu consentim.to e licenca, p.a o fazerem, e convem nenhum caso fazer fortalezas por estas razoens,
-    e aproveitandovos das mais q vos levarao, procurareis q por nenhum caso dar a entender q me aceitasteis,
-    e tudo os resp.tos antes publico q tem ella, por vos aclarardes nesto."
-NOTES     : run D is the end of the letter; the sense is fixed throughout by the clear copy, but only part of the cipher
-            letters can be read on this scan, so most words of l.3-5 and l.12-16 are left [..].
+## Run D  m0025 l.1-22  (re-transcribed in full 20 Dec 2026)
+# The 27 Oct transcription called this half-page faint and kept 91 'legible' words of 16 lines; with autocontrast
+# crops at 3-5x the cipher runs to l.22 (the date line 'Escrita em Lx.a a 31 de Dez.ro de 1642 / Rey' is l.22-23,
+# then 'Carta inclusa'), and most of it can be read. Lines D01-D22 below: cipher groups with the hand's letter-form
+# look-alikes resolved (c/e, o/a/u, r/x, t/z, x/z, u/v, m/n minims), clear text in [brackets] with underscores,
+# | = word carried over a line end. Under each line: every unit with its reading and R (the key gives the word) or
+# H (hole: unreadable, a missing/extra/transposed sign, another wrong letter, or no word). The Carta inclusa (m0026
+# ll. 6-25) is the same text with small differences of wording ('me vades dando', 'de prez.te mais cuid.o', 'conq.ta',
+# 'com justo titulo ir a ella comerciar e tratar', 'humanam.te possiveis', 'q convem como eu m.to desejo
+# conservarmos na paz e amiz.e e bom resp.to'); it checks the readings but does not make a hole read.
+D01: [não_bem,_promover] Eet gurraxcp crnutxoppuv [me_vades_dando_p.ar_con-]
+     Eet=for? H (decodes 'fer'; copy 'for') | gurraxcp=possivel R | crnutxoppuv=estorvallos R
+D02: [-ta] fu sxc opeoieotfcr c cicinfctfcr [p.a_conforme_a_isso] cxcrnot gtcx|
+     fu=do R | sxc=que R | opeoieotfcr=alcançardes R | c=e R | cicinfctfcr=entenderdes H (decodes 'enentderdes') | cxcrnot=eu_estar R | gtcx|ciafu=prevenido R
+D03: |ciafu c cxzur utfciot [o_q_mais_parecer_q_deveis_fazer.] fc zaibo gotnc
+     c=e R | cxzur=vos? H (copy 'e vos ordenar'; xur = vos with an extra sign) | utfciot=ordenar R | fc=de R | zaibo=minha R | gotnc=parte R
+D04: c gut crnc icdueau rctc rxc fc gtclcinc zc fo zoar exafofu ubox
+     c=e R | gut=por R | crnc=este R | icdueau=negocio R | rctc=ser_o? H | rxc=que? H | fc=de R | gtclcinc=prezente R | zc=me R | fo=da R | zoar=mais R | exafofu=cuidado R | ubox=o_hav- H
+D05: Eurfc nctfc zc oxalot cz nufor or czgoteoeucr sxc fcrrc tcaic
+     Eurfc=[..] H | nctfc=terde R | zc=me R | oxalot=avisar R | cz=em R | nufor=todas R | or=as R | czgoteoeucr=embarcações R | sxc=que R | fcrrc=desse R | tcaic=reino H (decodes 'reine')
+D06: xactcz gut orra euixat goto nxfu [Prez.te_vos_deve_ser] sxc o apbo fc roz
+     xactcz=vierem R | gut=por R | orra=assi R | euixat=convir R | goto=para R | nxfu=tudo R | sxc=que R | o=a R | apbo=ilha R | fc=de R | roz=sam R
+D07: puxtcieu bc fo eui sxarno fovno
+     puxtcieu=Lourenço R | bc=he R | fo=da R | eui=con- R | sxarno=-quista R | fovno=desta H (decodes 'dasta'; o for c)
+D08: eutuo c ixieo Eua potdofo gut cppo euzu ccr Rue fo o cincifct
+     eutuo=coroa R | c=e R | ixieo=nunca R | Eua=foi R | potdofo=largada R | gut=por R | cppo=ella R | euzu=como R | ccr=[..] H | Rue=[..] H (copy 'os Fran.ses') | fo=dão? H | o=a R | cincifct=entender R
+D09: corra ioz gufcz cppcr icz uxntur crntoidcatur eux nanxpu axr|
+     corra=e_assi R | ioz=não R | gufcz=podem R | cppcr=elles R | icz=nem R | uxntur=outros R | crntoidcatur=estrangeiros R | eux=com H (x for z) | nanxpu=titulo R | axr|nu=iusto R
+D10: |nu bat o eppi euzctecot cntonot rcz zcx euircinazcinu c guotna|
+     bat=hir R | o=a R | eppi=ella H | euzctecot=comerciar R | cntonot=e_tratar R | rcz=sem R | zcx=meu R | euircinazcinu=consentimento R | c=e R | guotna|expot=particular H (an extra u)
+D11: |expot paecico goto u Eolctcz ccz icibxz eolu Eolct Eutnopclor
+     paecico=licença R | goto=para R | u=o R | Eolctcz=fazerem R | ccz=e_em R | icibxz=nenhum R | eolu=caso R | Eolct=fazer R | Eutnopclor=fortalezas R
+D12: gut crnor tolucr c ogtuxcanoifuxur fur zoar sxc xur xctoz gtce|
+     gut=por R | crnor=estas R | tolucr=razões R | c=e R | ogtuxcanoifuxur=aproveitandovos R | fur=das R | zoar=mais R | sxc=que R | xur=vos R | xctoz=verão? H (copy 'levão') | gtce|incz=[..] H
+D13: |incz rxz gut icibxz eolu fot o cincifct sxc xc oxalonez c ncifcr
+     rxz=sem? H | gut=por R | icibxz=nenhum R | eolu=caso R | fot=dar R | o=a R | cincifct=entender R | sxc=que R | xc=me? H | oxalonez=avisastes? H | c=e R | ncifcr=tendes R
+D14: tc guerno zaibo ginca ogqpacoifu sxc xcz cppo gutxur oebotfcr
+     tc=[..] H | guerno=resposta? H | zaibo=minha R | ginca=antes? H | ogqpacoifu=publicado? H | sxc=que R | xcz=tem? H (decodes 'vem') | cppo=ella R | gutxur=por_vos R | oebotfcr=achardes R
+D15: icrrc tcaiu c nczzcfcpxoe xur rcto euz noibofu gut roz ioz
+     icrrc=nesse R | tcaiu=reino R | c=e R | nczzcfcpxoe=temerdes? H | xur=vos R | rcto=sera R | euz=[..] H | noibofu=estranhado? H | gut=por R | roz=mi? H | ioz=não R
+D16: ocu fotfcr obxz icdueau ioz dtcxc cxzc noinu iceo o tcgxnocoz
+     ocu_fotfcr=acodirdes? H | obxz=a_hum R | icdueau=negocio R | ioz=tão? H | dtcxc=grave? H | cxzc=e_que? H | noinu=tanto R | iceo=toca? H | o=a R | tcgxnocoz=reputação R
+D17: fcrncrzcxr tcaiur [fareis_todas_as_diligencias] sxc bxtoic zcincgut|
+     fcrncrzcxr=destes_meus R | tcaiur=reinos R | sxc=que R | bxtoic=humana? H | zcincgut|xo=mente_po-? H
+D18: |xo rcn goto u cvnutxotfcr foifu o cinlifct o ft.co rcxr toiarntur
+     rcn=[..] H | goto=para R | u=o R | cvnutxotfcr=estorvardes R | foifu=dando R | o=a R | cinlifct=entender H | o=a R | ft.co=ElRei_Christianíssimo R (code ft) | rcxr=seus R | toiarntur=ministros R
+D19: proinu? euixcz rcxr cz zxanu Ecleou rcuxctcotiur iogol ota|
+     proinu=[..] H | euixcz=convem R | rcxr=como_eu? H | cz=[..] H | zxanu=muito R | Ecleou=desejo? H | rcuxctcotiur=conservarmos? H | iogol=na_paz R | ota|lofc=amizade? H
+D20: |lofc c gutr tcrgcanur sxc bc oxinu sxc tcrtcbo ao cintciur
+     c=e R | gutr=bom? H | tcrgcanur=respeitos R | sxc=que R | bc=he R | oxinu=[..] H | sxc=que R | tcrtcbo=[..] H | ao=[..] H | cintciur=entre_nos R
+D21: cEcr sxc Eolctfor cxcxur tcrguifct [me_dareis_tambem_com_brevid.e_p.ar_conta_p.a_vos_mandar_ordenar_o_q_convier] sxc Eoeocx tcrguctnc|
+     cEcr=[..] H | sxc=que R | Eolctfor=fizerdes? H | cxcxur=e_vos? H | tcrguifct=responder R | sxc=que R | Eoeocx=façaes R | tcrguctnc|tc=[..] H
+D22: |tc vogct sxc xc euzxia eorncpo o toincnao [Escrita_em_Lx.a_a_31_de_Dez.ro_de_1642_Rey]
+     vogct=saber R | sxc=que R | xc=me? H | euzxia=comuni-? H | eorncpo=-castes? H | o=a R | toincnao=materia? H
+# Run D count: 203 units, 147 read, 56 holes (72.4%). Extent of each hole as one unit; no stretch of the run is left
+# untranscribed. The reading of the holes after '=' with ? is the sense from the Carta inclusa, not counted.
 
-## Word lists used for the count (the legible cipher words of each run, in order)
+## Word lists for runs A-C (cipher words in order; run D is counted from its unit lines above)
 A: sxc ft euiecfao o rcx xorroppo tadou c o uxntur goto zofotcz ioxaur rcxr c dcinc o apbo fc roz puxtcieu ogtat euzctcau c Eolct Eutnolpolor
 B: xur sxc zu zoar Euzcinoxo or dxcttor c fareutfeor euz (+) c sxc o rcx tcrgcanu rc ioz ofzanatoz zxanor xclcr or gtonaeor sxc rc uEEctceaoz fc euzgulaeoz c ecrroeoz fc otzor cs iu eolu fc xat o rct ectno o Eopno fu eotfcop rc gufc tcecot
 C: sxc (+) euinaixc or zcrzor gtonaeor c ncibo zcpbut rxeecrru rugtc or zoar euxlor sxc ncifcr o eotdu sxc gtuextcar euz tceonu c rcdtcfu sxc euixcz gcicatot ur rcdtcfur fc (+) c u oiazu fc ft c rcxr zaiarntur goto zc ofxctnatfcr fcppc
-D: gurraxcp crnutxopu zc atcar fofu opeoieor cicinfcpfcr cfxt cxzcucpbcfour zoar gotcect sxc fcxcor Eolct Eceobu goto cxrc ioz zc oxalot cz nufor or ueolaucr sxc nctfc zc eoxrc iot zc xc oxalot gtcrcinc xur fcxc rct xoctcc gut orra euixat goto nxfu o ro puxtcieu bc fo eutuo fcrno eutuo c ixieo cto patdofo gut cppo euzu ur Etoiecrcr zc foz o cincifct eora ioz gufcz cppcr icz uxntor crntoidcatur euzgtot ixtu fcppo euzctcat ot ic ntonot rcz zcx euircinazcinu paecieo goto u Eolctcz euz icibxz eorotcz Eutnopclor gut crnor tolucr
 
-## COUNTS (letter 13) -- Python split() on the four word lists above
-Run A = 26, Run B = 47, Run C = 43, Run D = 91 (the words legible on the faint half-page; the rest of m0025 l.3-5 and l.12-16 is [..])
-TOTAL cipher words transcribed: 207
-Decode to sense (match the clear copy word for word): 199
-Doubtful (6): zx (m.tas, abbreviation inside the cipher), uEEctcc?c (offereciam, second half rubbed),
-  eigqiclaeor (composicam), xoc?tcc (l.6 first word), cx?/xcoxcp (m0025 l.1 first words), fxaro (m0025 l.2)
-Unread: the illegible stretches marked [..] on m0025 l.3-5 and l.12-16 (not counted above; they are blocked by the scan,
-  and their plaintext is known from the clear copy on m0026).
+## COUNT (letter 13), strict, recounted 20 Dec 2026
+Runs A-C: 116 words in the lists above, plus two the 27 Oct lists left out: 'g?ha?ecieo' (first cipher word of l.20,
+  unread) and the first of the two copies of 'rugtc or zoar euxlor sxc ncifcr o eotdu' on l.29 (the scribe writes the
+  phrase twice, once before and once after the clear 'pelo q vos encomendo, e encarrego'; 8 words) = 125 units.
+  Holes (12): g?ha?ecieo (unread); xorroppo (decodes 'vassalla', copy 'vassalo'); zofotcz ('madarem', the n not
+  written); auzctecu (written for euzctcau, letters transposed); ofianatoz (read ofzanatoz, i for z); zx (the
+  abbreviation m.tas enciphered; zxanor in the list); zo-|?c ('zu' in the list; the second half rubbed); uEEctcc?c-|
+  cectoz (offereciam, second half rubbed); rc (written for fc = de, before composição); eigqiclaeor (composição, badly
+  formed); xat (written xul/xut, vir); ectno (written octno, certa). Read: 113.
+Run D: 203 units, 147 read (unit lines D01-D22 above).
+TOTAL letter 13: 328 cipher units, 260 read, 68 holes (79.3%).
+The 27 Oct count (199 of 207 'legible' words) counted 91 words of run D as read without a reading of them and left
+  the rest of m0025 (about half the run) out of the denominator.
