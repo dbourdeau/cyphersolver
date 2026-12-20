@@ -2380,7 +2380,7 @@
     "R9640": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Venice, 22 Oct 1522, ff. 139r-141r: England's detention of Venetian goods, the French ambassador's threats, Geronimo Adorno's plan, Rhodes. No decipherment imaged. Read in part with Tomokiyo's key unchanged, 702 of 1,203 words sure (58.4%), 73.1% with probable words (Brice Dudout; second reading of ff. 139r-139v by Fable, Anthropic API, probable at most). Transcriptions attached; the cleaned reading is not queued yet because dudout/R9640_text_es.md predates the second reading.",
+     "note": "Venice, 22 Oct 1522, ff. 139r-141r: England's detention of Venetian goods, the French ambassador's threats, Geronimo Adorno's plan, Rhodes. No decipherment imaged. Read in part with Tomokiyo's key unchanged, 702 of 1,203 words sure (58.4%), 73.1% with probable words (Brice Dudout; second reading of ff. 139r-139v by Fable, Anthropic API, probable at most). Transcriptions attached; the cleaned reading is not queued yet because dudout/R9640_text_es.md predates the second reading. 20 Dec 2026: R9643 (23 Oct) is its duplicate; suggest a link.",
      "reading": null,
      "reading_not_needed": true,
      "sent": false,
@@ -2419,7 +2419,7 @@
     "R9637": {
      "decode_status": "Non-decrypted",
      "proposed": "Non-decrypted",
-     "note": "20 Dec 2026: clear date at the foot 'en venecia a xij de octubre 1522' and note 'es treslado de otra' (a copy). One page of cipher, transcribed here sign by sign and decoded with Tomokiyo's key (decoded, not read); offered as a transcription only.",
+     "note": "20 Dec 2026: clear date at the foot 'en venecia a xij de octubre 1522' and note 'es treslado de otra' (a copy). One page of cipher, transcribed here sign by sign and decoded with Tomokiyo's key (decoded, not read); offered as a transcription only. Later on 20 Dec 2026: it is a copy of R9636's postscript of 3 Oct (f. 70v.09-23); suggest a link to R9636.",
      "reading": null,
      "reading_not_needed": true,
      "transcription": [
@@ -2435,7 +2435,7 @@
     "R9655": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 13 Nov 1522 (clear date 'en venecia a xiij de nobienbre 1522'; clear note 'es treslado de otra'). It is the copy of the cipher postscript of 13 Nov that closes R9651 (f. 278r-v), whose clear opening gives the sentence 'al duq de Sessa el qual me escrive en carta de cinco'. Transcribed sign by sign and read in part with Tomokiyo's key (credit his key) plus tac = escrive: 102 of 157 cipher words sure (65%). The Pope to change the nuncio at Venice and send one Albergate, formerly in Spain for Pope Leo (CSP Spain 2 no. 500); the French party saying the French will be in Italy before Christmas. Suggest a link to R9651 (same text).",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 13 Nov 1522 (clear date 'en venecia a xiij de nobienbre 1522'; clear note 'es treslado de otra'). It is the copy of the cipher postscript of 13 Nov that closes R9651 (f. 278r-v), whose clear opening gives the sentence 'al duq de Sessa el qual me escrive' (the rest in cipher). Transcribed sign by sign and read in part with Tomokiyo's key (credit his key) plus tac = escrive: 91 of 146 cipher words sure (62.3%, recounted 20 Dec 2026). The Pope to change the nuncio at Venice and send one Albergate, formerly in Spain for Pope Leo (CSP Spain 2 no. 500); the French party saying the French will be in Italy before Christmas. Suggest a link to R9651 (same text).",
      "reading": [
       {
        "file": "targets/sanchez1522/R9655_reading.txt"
@@ -2451,6 +2451,130 @@
       "start_year": 1522,
       "start_month": 11,
       "start_day": 13
+     }
+    },
+    "R9643": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 23 Oct 1522 (clear date 'en venecia a xxiij de otubre de dxxij'), clear postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua'; CSP Spain 2 no. 491. The duplicate of R9640 (22 Oct): suggest a link. Transcribed sign by sign (AI, not checked by a person) and decoded with Tomokiyo's key (credit his key); 59.3% of words sure, offered as transcription and decode.",
+     "reading": null,
+     "transcription": [
+      "targets/sanchez1522/R9643_signs.txt",
+      "targets/sanchez1522/R9643_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 23
+     },
+     "reading_not_needed": true
+    },
+    "R9636": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 30 Sept 1522 (copy of the letter sent by Genoa, ff. 68r-69r) continued 3 Oct (ff. 69v-70v); CSP Spain 2 no. 482. Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 754 of 1,193 cipher words sure (63.2%). R9637 is a copy of its postscript of 3 Oct (f. 70v): suggest a link.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9636_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9636_signs.txt",
+      "targets/sanchez1522/R9636_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 9,
+      "start_day": 30
+     }
+    },
+    "R9639": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 15 Oct 1522 (clear date 'a xv de octubre de .D. xxij'); CSP Spain 2 no. 488 (no. 489 is its cipher duplicate, A.26 f. 116). Transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 1,349 of 2,227 cipher words sure (60.6%).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9639_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9639_signs.txt",
+      "targets/sanchez1522/R9639_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 15
+     }
+    },
+    "R9638": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: two letters of Alonso Sánchez to Charles V, Venice, 11 Oct 1522: one in clear (ff. 105r-105v) and one in cipher (ff. 107r-108r, clear postscript 'Somos a xv? del dicho y es treslado de otra'); DECODE's folio range 104-108; CSP Spain 2 no. 487. The cipher letter transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 441 of 722 cipher words sure (61.1%).",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9638_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9638_signs.txt",
+      "targets/sanchez1522/R9638_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 10,
+      "start_day": 11
+     }
+    },
+    "R9633": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Non-decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, 1522, ff. 4r-7v; clear postscripts 'somos a iiij del dicho y esta es treslado de otras embiadas por genova y por inglaterra' and 'Cerrada a v del dicho' (month not named; the content suggests early September 1522, not checked). Not in CSP Spain 2. Transcribed sign by sign (AI) and decoded with Tomokiyo's key (credit his key) (58.8% of words sure, decoded, not read); offered as transcription and decode only.",
+     "reading": null,
+     "transcription": [
+      "targets/sanchez1522/R9633_signs.txt",
+      "targets/sanchez1522/R9633_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522
+     },
+     "reading_not_needed": true
+    },
+    "R9651": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "20 Dec 2026: Alonso Sánchez to Charles V, Venice, letter of 8 Nov 1522 (clear date 'en venecia a viij de nouiembre de D xxij', ff. 276r-278r) with a cipher postscript of 13 Nov (f. 278r-v) of which R9655 is the copy (suggest a link); CSP Spain 2 no. 500. The 8 Nov letter transcribed sign by sign (AI) and read in part with Tomokiyo's key (credit his key): 685 of 1,099 cipher words sure (62.3%); the postscript is read with R9655.",
+     "reading": [
+      {
+       "file": "targets/sanchez1522/R9651_8nov_reading.txt"
+      }
+     ],
+     "transcription": [
+      "targets/sanchez1522/R9651_signs.txt",
+      "targets/sanchez1522/R9651_clear.txt"
+     ],
+     "sent": false,
+     "fields": {
+      "sender": "Alonso Sánchez",
+      "recipient": "Charles V",
+      "start_year": 1522,
+      "start_month": 11,
+      "start_day": 8
      }
     }
    }

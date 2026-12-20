@@ -90,7 +90,7 @@ read here.
 
 R9655 (13 Nov 1522, f. 303r, "es treslado de otra") was transcribed sign by sign (`../R9655_signs.txt`), decoded with
 `decode_signs.py` (`decode_lot3.py`'s table plus four signs of Tomokiyo's table: e9 c, E e, xm m, 3f a) and read in part
-(`../R9655_reading.txt`, 102 of 157 cipher words sure). It is the copy of R9651's cipher postscript of 13 Nov (f. 278r-v),
+(`../R9655_reading.txt`, 102 of 157 cipher words sure as first counted; 91 of 146 with lone punctuation not counted, NOTES maintainer decisions). It is the copy of R9651's cipher postscript of 13 Nov (f. 278r-v),
 compared line by line in `../R9655_vs_R9651.md`. R9651's writer put the opening of it in clear, *al duq de Sessa el qual me
 escrive*, and went on in cipher (`vog yeh` ... *en carta de cinco*; `R9655_vs_R9651.md` row 01), where R9655 has the
 whole in cipher, `veg vad xig Sessa pef tac vog yeh xig cinco`: **`tac` = *escrive*** entered
