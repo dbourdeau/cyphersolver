@@ -1382,6 +1382,15 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "result": "worked",
+      "what": "Second claims review of the page applied: R9635's gloss is 'fuessen restituydas sus tierras' (the towns to be restored to Venice, CSP Spain 2 no. 476), not 'sus bienes' (edition/r9635_f20r.md corrected); R9643's 28 October is a postscript, not a sealing date; Lope Hurtado records ten, not nine; cab = xv attested, not only predicted; R9593: ni = mucho (dec2026) also occurs, kept probable. No count changed.",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1403,7 +1412,7 @@
       "contemporary decipherment",
       "historical consistency"
     ],
-    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key; and first readings of parts of R9635 and R9653, both outside Tomokiyo's coverage. fraction_read is the share of code groups resolved on the two leaves worked; the spelled-out letter runs and the other 27 records are open. Also established that the nine Lope Hurtado de Mendoza records in the group are in a different cipher, which deserves its own target. The R9605 calibration fixes the sign values against ground truth but does not by itself unlock the unread pages: the binding constraint is the transcription of the cursive shapes, which differ between scribes, and that has to be done glyph by glyph on the image. An edition pass against the published key then began (edition/), reading about a third of R9635 f. 20r continuously and adding lel = 'puede' to the key.",
+    "notes": "The cipher itself was already solved and published by Tomokiyo in September 2025, so this is not a break. Added here: the catalogue entry's shelfmark, date range and authorship corrected; the ordering rule of the nomenclator, and from it a c-block numeral series of which cab = xv, cef = xxvi and cif = xxvii are confirmed in text and were not in the published key. Four letters (R9635, R9613, R9641, R9621) are read from contemporary decipherments imaged on DECODE and checked against the cipher; ten are deciphered in part with the key (R9607, R9610, R9640, R9647, R9655 with R9651's postscript, R9636, R9639, R9638's cipher letter, R9651's letter of 8 November; R9614 counted once with R9613); R9653, R9593, R9637, R9633 and R9643 are decoded, not read. fraction_read is the share of sure cipher words over the counted texts, measured strict (8,528 of 12,365; fraction_read_source), not a share of the whole group: 33 Sánchez records are triaged but not worked. The ten Lope Hurtado de Mendoza records in the group are in a third, related cipher, whose key is rebuilt in part from the clear versions bound with R9644 and R9650 in targets/lopehurtado. The look-alike signs of the AI transcriptions count as holes until a person checks them on the images (rule of #917).",
     "gaps": [
       {
         "item": "R9653 cipher, second paragraph (f. 299v ll. 7-12: Adorno, the protonotary, Juan Manuel) and single groups of the first",
@@ -1848,7 +1857,7 @@
       },
       {
         "doc": "R9643",
-        "label": "R9643, Venice, 23 Oct 1522, sealed 28 Oct (RAH Salazar 9/26 ff. 189r-191r; = R9640)",
+        "label": "R9643, Venice, 23 Oct 1522, postscript 28 Oct (RAH Salazar 9/26 ff. 189r-191r; = R9640)",
         "transcription": [
           "R9643_signs.txt",
           "R9643_clear.txt"
@@ -1944,7 +1953,7 @@
         "translation": "R9638_en.md",
         "state": "read in part",
         "language": "es",
-        "summary": "Sánchez to Charles V (cipher letter of 11 Oct): the Signory's draft reply on the Turk (they will not be the last to help); the alarm at the imperial troops in the Ghiara d'Adda and the levy of 3,000 foot, held off after the duke's letter; intercepted French letters of the 20th on Picardy against the news that the Emperor's and the King of England's army burned Hesdin; the Scots; Venetian anger at England over the galleys and merchandise; Rhodes rumoured lost; two galleasses gone to Alexandria. CSP Spain 2 no. 487 has the gist.",
+        "summary": "Sánchez to Charles V (cipher letter of 11 Oct): the Signory's draft reply on the Turk (they will not be the last to help); the alarm at the imperial troops in the Ghiara d'Adda and the levy of 3,000 foot, held off after the duke's letter; French letters of the 20th received at Venice (he has asked the Duke of Milan to seize such despatches) on Picardy against the news that the Emperor's and the King of England's army burned Hesdin; the Scots; Venetian anger at England over the galleys and merchandise; Rhodes rumoured lost; two galleasses gone to Alexandria. CSP Spain 2 no. 487 has the gist.",
         "cipher_words": 722,
         "holes": 281,
         "read_share": 0.611,
