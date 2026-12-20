@@ -1,0 +1,260 @@
+{
+ "schema_version": 1,
+ "target": "francia32july1591",
+ "title": "AAV Francia 32, two July 1591 cipher passages in a second, unidentified key (catalogue 881)",
+ "documents": [
+  {
+   "id": "R5618-f184v",
+   "read": "not read",
+   "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 184v (DECODE R5618)",
+   "date": "2 July 1591",
+   "year": 1591,
+   "country": "France",
+   "route": "Paris -> Rome (sender and recipient not confirmed)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": ["none"],
+    "source": "DECODE lists R5618 as status N/A, not public, created 2023, with no decipherment attached (maintainer check, 18 December 2026)."
+   },
+   "length": {
+    "tokens": 73,
+    "distinct": 32,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Prabal Gupta's transcription of DECODE R5618 in PR #823; editorial divisions and doubtful alternatives preserved in divisions.txt and words.tsv.",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Only approximately 200-pixel previews were accessible; no sign-level image verification is claimed. The token count excludes three standalone possible nulls and counts each unknown extent once in the editorial word ledger."
+   }
+  },
+  {
+   "id": "R5620-f190r",
+   "read": "not read",
+   "shelfmark": "Archivio Apostolico Vaticano, Segreteria di Stato, Francia 32, f. 190r (DECODE R5620)",
+   "date": "2 July 1591? (day and year doubtful in Gupta's transcription)",
+   "year": 1591,
+   "country": "France",
+   "route": "Paris -> Rome (sender and recipient not confirmed)",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": ["none"],
+    "source": "DECODE lists R5620 as status N/A, not public, created 2023, with no decipherment attached (maintainer check, 18 December 2026)."
+   },
+   "length": {
+    "tokens": 1148,
+    "distinct": 99,
+    "unit": "code groups",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Prabal Gupta's transcription of DECODE R5620 in PR #823; editorial divisions, q signs and doubtful alternatives preserved in divisions.txt and words.tsv.",
+    "corrections": 0,
+    "image_quality": "poor",
+    "notes": "Only approximately 200-pixel previews were accessible; no sign-level image verification is claimed. The token count excludes 18 standalone possible nulls and counts each of two unknown spans once in the editorial word ledger."
+   }
+  }
+ ],
+ "system": {
+  "types": ["homophonic", "nomenclator"],
+  "summary": "Proposed two-digit homophonic substitution with contiguous figures, possible q and 8/9 nulls, and the contextual word groups 06 = che, 08 = non and 09 = et; distinct from Meister key 65.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "variable",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 53,
+  "diacritics": {"used": false},
+  "homophones": {"used": true},
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "kinds": ["common words"]
+  },
+  "nulls": {"present": true},
+  "key_order": "random",
+  "word_division": "none",
+  "notes": "The key is partial and editorial. Single-letter values are grade I where inferred consistently in context and M where tentative; no established name codes are claimed."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No prior July decipherment was located in DECODE, the repository, Cryptiana or literature searches. The full Lasry-Megyesi-Kopal papal-cipher article and the remaining Meister tables are open checks listed in NOTES.md.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": ["transcription"],
+  "attack": "ciphertext-only",
+  "human_role": "Ben Hammersley chose and claimed catalogue 881, registered with DECODE and directed the work. The July search used Gupta's published transcription because full-resolution images were denied; no person checked the signs against full images.",
+  "tools": [
+   "replay.py, solve.py and compare.py",
+   "Python, NumPy and C++17 dynamic programming and simulated annealing",
+   "Cyphersolver shared it-cinquecento language model"
+  ],
+  "models": [
+   "OpenAI Codex (GPT-6), original July transcription divisions, key search, fragments and controls",
+   "Kimi Code CLI (Kimi), PR review revision and reproduction"
+  ],
+  "first_date": "2026-12-17",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-17",
+   "kind": "access",
+   "what": "Opened claim #2615 and checked the contribution rules, repository conventions, prior Sega and Morosini notes and shared language models from upstream 8f5713e69.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Compared the catalogue brief with PR #823 and clerk transcriptions. R5613 and R5621 already have contemporary decipherments; R5614 and R5617 have mechanical key-65 output; R5619 has no contributed rows.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "literature search",
+   "what": "Checked ten DECODE descriptions, the shelfmark, correspondence, editions and cipher literature. No prior July decipherment was located; the full 2020 papal-cipher article was unavailable and remains an open check.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "access",
+   "what": "R5619 describes five pages but exposed no image files in the public or signed-in view. R5618 and R5620 required authentication and supplied only small previews.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "statistics",
+   "technique": ["frequency analysis", "repeat/pattern analysis"],
+   "what": "Counted 101 overlapping occurrences of 43 on f. 190r. Simple pairing from the start or after every q drifted; single signs had to be considered alongside pairs.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "sibling key",
+   "technique": ["key matching", "language-model scoring"],
+   "what": "Built shared it-cinquecento order-four and order-five unspaced models. Meister 40 and Lasry F22b gave no coherent Italian; Gupta's Meister 65 decoder left many unknown pairs.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": ["beam/DP decoding", "simulated annealing", "language-model scoring"],
+   "what": "Fitted pair boundaries on 190r with eight dynamic-programming passes and ran six annealing settings. Seed 1 failed; five settings converged on much of the same opening. Seed 5 was saved before editorial changes in search.txt.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "technique": ["contextual inference"],
+   "what": "Contextual work proposed multi-letter values 06 = che, 08 = non and 09 = et and checked ha/ho, guarnigione and scriue Umena. No external plaintext or guessed name was supplied to the search.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "solver",
+   "technique": ["key matching", "manual reconstruction"],
+   "what": "Transferred the pairs to 184v. Initial pairing failed after the first disputed 9; treating nine doubtful signs as possible nulls gave disensioni civili pericolose, while names and uncertain pairs remained provisional.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": ["simulated annealing", "statistical test"],
+   "what": "Post-discovery clean synthetic controls at 2,174 and 143 signs recovered 996/1,050 groups and transferred to 64/67 with known separator positions. They do not measure manuscript transcription accuracy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "technique": ["manual reconstruction"],
+   "what": "Divided all 31 supplied rows, preserving alternatives and both unknown spans. Fixed seven copying discrepancies against Gupta's rows and flagged risponderli after the checker caught a doubtful sign; no image corrections were made.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "control",
+   "technique": ["key matching", "statistical test"],
+   "what": "Repeated the earlier-key comparison with equal-length controls split at gaps. Both earlier systems recovered their synthetic Italian closely; neither produced sentences on the July pages.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "reading",
+   "technique": ["contextual inference"],
+   "what": "Translated the fragments and counted sure editorial word positions from words.tsv: 116/241 on 190r and 4/11 on 184v. These excerpts remain decoded, not read, and the counts do not cover either whole letter.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "verification",
+   "what": "Rechecked the series signed in. The viewer explicitly denied full R5618 P2 and R5620 images; R5619 still showed no previews. DECODE terms were reviewed and no scan or image correction was included.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": ["key matching", "statistical test"],
+   "what": "For the PR #2617 revision, replay.py regenerated transcription.txt, decryption.txt and words.tsv exactly; compare.py reproduced the Meister 40 and Lasry F22b comparisons; solve.py reproduced all six settings and both controls (996/1,050 and 64/67). Moved the work to this standalone target without changing the key or readings.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Dynamic programming, simulated annealing and contextual reconstruction on Gupta's ciphertext rows alone produced a partial two-digit homophonic key shared by the two July passages. Both texts remain decoded, not read.",
+  "contribution": ["transcription", "key recovered"],
+  "fraction_read": 0.476,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "words.tsv: 120 of 252 sure editorial word positions (116/241 on 190r and 4/11 on 184v), excluding standalone possible nulls. Unknown extents count once, so these are provisional excerpt counts rather than whole-letter shares.",
+  "verification": ["matched control"],
+  "texts": [
+   {
+    "doc": "R5618-f184v",
+    "label": "R5618, f. 184v, 2 July 1591, supplied cipher rows C01-C02",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "reading_section": "R5618 · f. 184v",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "A short, doubtful fragment appears to mention dangerous civil dissensions in Orleans. The name, several words and all doubtful separators remain unresolved.",
+    "read_share": 0.364,
+    "cipher_words": 11,
+    "holes": 7,
+    "note": "Provisional supplied-excerpt count: 4 of 11 sure editorial word positions; three standalone possible nulls excluded. Not a whole-letter read share."
+   },
+   {
+    "doc": "R5620-f190r",
+    "label": "R5620, f. 190r, July 1591?, supplied cipher rows C01-C29",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "reading_section": "R5620 · f. 190r",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Fragments appear to discuss an unpaid garrison, money and orders, Antwerp and Umena, interrupted communications and civil disorder. The sender, recipient, date, amounts and most words remain uncertain.",
+    "read_share": 0.481,
+    "cipher_words": 241,
+    "holes": 125,
+    "note": "Provisional supplied-excerpt count: 116 of 241 sure editorial word positions; 18 standalone possible nulls excluded and two unknown spans counted once. Not a whole-letter read share."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Catalogue 881 remains open. DECODE status N/A for both records; no attached decipherment. Full article and remaining Meister key checks are listed under Escalation in NOTES.md."
+ }
+}
