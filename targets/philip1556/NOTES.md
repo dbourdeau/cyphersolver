@@ -103,8 +103,8 @@ enlarged (5 to 12 times, contrast stretched, no overlay); they are not committed
   wrote «8̇ 8̇ 8̄» is que, the null 8̈, que: the extra sign that left «esté» one 8 too long is Luo's first null. carta
   (c02), esta (c03), levanta and intentar (c05) have the crossed 9 (ta), para and parescido the plain one. The 8 of
   capitulo, carta and recato is the slanted ca. Vandoma (c05), parescido and recibido have z with the dot below (do),
-  luego (c08) z with a colon (go). The first and last signs of c01, and the last of c12, are Luo's nulls (the
-  contributor's «cüy+» and «∓»).
+  luego (c08) z with a colon (go). The first, second and last signs of c01 (every sign but «por»), and the last of c12, are Luo's nulls (the
+  contributor's «cüy+», «v̈» and «∓»).
 - **New readings.** c01 is null, null, por, null: the cipher opens «Por el capítulo…». c03 «4̣ δ :8 .n δ 8̇ ç 9.»
   reads de s te, me s, que, y ra: «deste mes, que yrá con esta»; «∝ 9.» is ẋ̣ ra, verá; the sign before «Al-» is the
   a-sign ꝕ, so Alteza is whole. suceder (c11) has Luo's ce (4̇). The first sign of intentar and of inconveniente is the
@@ -144,7 +144,7 @@ No independent transcription of the panel exists besides the contributor's first
 - 8 slanted vs upright (c02 twice, c10) - read: slanted, ca; checked: image, decode, Lobo (recato); no upright 8 (pe) in the panel.
 - 9 crossed vs plain (6 places) - read: crossed = ta in carta, esta, levanta, intentar; plain = pa in para, parescido; checked: image, decode, Lobo (para, parescido).
 - z with a dot above, below or a colon (10 places) - read: co (con twice, conviene, inconveniente, c03 run), do (recibido, tenido, Vandoma, parescido), go (luego); checked: image, decode, Lobo (con, conviene, parescido, luego). The c03 run sign shows no dot at this resolution; read co by its form, kept inside the hole.
-- c01 first and last signs, c12 last sign - read: nulls (Luo's «üꝑ» and z-shaped null with diaeresis); checked: image, decode, Luo's null list; c01 «por» then begins the sentence that c02 continues.
+- c01 every sign but «por» (first, second and last), c12 last sign - read: nulls (Luo's «üꝑ» and z-shaped null with diaeresis); checked: image, decode, Luo's null list; c01 «por» then begins the sentence that c02 continues.
 - c03 «:8» and «8̇» in «deste mes que» - read: te, que; checked: image, decode; the same two-dot te is in intentar (Lobo) and inconveniente.
 - c03 «∝» - read: ẋ̣ (x with dots above and below), ve; checked: image, Luo's table, decode (verá).
 - c03 v̈ꝕ before «Al-» - read: ꝕ (a), no diaeresis visible; checked: image, decode (Alteza), the same sign in havia and «provea a las» (Lobo).
