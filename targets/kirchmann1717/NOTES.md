@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; three more papers counted 20 Dec 2026: 554 of 616, 0.899; see the sections of those dates). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: in progress (N1 counted 18 Dec 2026: 449 of 505 cipher words, 0.889; three more papers counted 20 Dec 2026: 554 of 616, 0.899; a third batch the same evening: 263 of 370, 0.711; all counted documents together 1,266 of 1,491, 0.849; see the sections of those dates). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -151,6 +151,25 @@ or other reading); local, nothing posted; no person has checked it. Reading, Fre
   doubtful), and the merge rule kept them so; the decode would read "Printzen de luy demander Audience de ma part" and
   "droit a" if 203, 219 and 218 were struck. Five words stay holes; a person's look at file 0089 would settle them.
 
+## Third batch: rest of G2, pp. 41-41v, file 0110 (20 Dec 2026, evening)
+
+Same readers, merge rule and key as the section above; local, nothing posted, no person has checked it.
+- Transcribed twice (B blind): files 0053L (rest of G2, p. 39v), 0056R and 0058L (pp. 41-41v of Manteuffel to
+  Kirchmann, 5 Jan 1717: the fold-in the register lists as `kirchmann1717-p41-5jan1717`, read here anew, not from the
+  12 Dec package), 0068R, 0069L, 0069R (pp. 50-51v) and 0110L-0110R (p. 80v-81). 2,637 groups; the two readers
+  disagreed on 98, all left doubtful (no image settlement this time); everything hashed and stamped before decoding
+  (`freeze/MANIFEST_k2.sha256`, FreeTSA 20 Dec 2026 20:41:52 GMT; `freeze/NOTE_k2.md`). Raw readings:
+  `transcriptions/raw_2026-12-20b/`; decodes `decode/k2/`.
+- Counted (`reading/k2_runs.tsv`, `reading/COUNT_k2.txt`): 0053L 51/79, 0056R 89/113, 0058L 68/99, 0110L 2/3, 0110R
+  53/76; **263 of 370 (0.711)**. Most holes are struck numbers read as plain by both readers (a plain 200-225 is a name
+  code, a struck one a letter), which the one-digit rule cannot repair; 26 one-digit groups are listed for an image
+  look (`reading/LOOK_k2.tsv`) and are holes until looked at.
+- Not counted: 0068R, 0069L and 0069R decode only in pieces (`decode/k2/`): in this hand the strokes through 2xx are
+  mostly not visible to either reader, so names stand where letters are wanted. 0027R-0032R (a copy whose cipher runs
+  are crossed out by continuous lines, numbered 5-8, with glosses of the time: V.E. over 110 and over struck 227, Mr
+  d'Ilgen over 202, le Czaar, Roy d'Angleterre) were transcribed by reader B only and not decoded: the cancellation line
+  hides each number's own stroke.
+
 ## Escalation
 
 - [x] siblings: the volume's other items in this key are listed under Remaining gaps; `flemming1716` holds the 1716
@@ -181,6 +200,13 @@ or other reading); local, nothing posted; no person has checked it. Reading, Fre
 - N1: the clear text is not transcribed in full; `READING_N1_words.md` gives the cipher words after the transcribers'
   anchors and the English is the 9 Dec summary - blocker: workable.
 - G3-G5: the doubtful groups (57) were not settled on crops - blocker: workable; the plain texts of the time cover them.
+
+- Third batch (0053L, 0056R, 0058L, 0110L-R): 107 holes of 370; 98 doubtful groups not settled on the image and 26
+  one-digit groups not looked at - blocker: workable (images held locally).
+- 0068R, 0069L-R: decoded, not read - blocker: illegible (the strokes through 2xx are not visible in this hand on the
+  microfilm; a colour image of the original would be needed).
+- 0027R-0032R: cipher runs under continuous cancellation lines - blocker: illegible (stroke status hidden); the glosses
+  of the time give some names.
 
 ## Transcription doubts
 

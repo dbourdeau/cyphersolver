@@ -440,6 +440,12 @@
       "kind": "key from source",
       "what": "DECODE R5075 image 29251 looked at again for the codes 137, 139, 142 and 192 that N1 uses: the sheet leaves 132-143 and 189-197 blank; image 29258 is the back cover ('Le nouveau Chiffre Janvier 1717', struck). No key material for these codes.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Third batch: files 0053L, 0056R, 0058L, 0068R, 0069L-R, 0110L-R transcribed twice (one blind), frozen and stamped (FreeTSA 20:41:52 GMT), decoded with R5075; 0053L, 0056R, 0058L and 0110 counted 263/370; 0068R-0069R decode only in pieces (strokes not visible); 0027R-0032R not decoded (cancellation lines).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -452,8 +458,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.895,
-    "fraction_read_source": "N1 (Kirchmann, 3 Jan 1717): 449 of 505 cipher words (reading/COUNT_N1.txt, 18 Dec 2026), and three papers of 20 Dec 2026 (the rest of the Pro memoria and Manteuffel's letters of 8 Jan and [January] 1717): 554 of 616 (reading/COUNT_jan1717.txt); together 1,003 of 1,121 cipher words, by scripts/count_reading.py. The other documents are decoded and checked against plain texts of the time; their alignment counts (reading/COUNT_G*.txt) are estimates and not included here.",
+    "fraction_read": 0.849,
+    "fraction_read_source": "Counted by scripts/count_reading.py: N1 449/505 (reading/COUNT_N1.txt, 18 Dec 2026), files 0081, 0083-0094 554/616 (reading/COUNT_jan1717.txt), files 0053L, 0056R, 0058L, 0110L-R 263/370 (reading/COUNT_k2.txt); together 1,266 of 1,491 cipher words. G1-G5 are checked against plain texts of the time (alignment estimates, not included).",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -699,6 +705,67 @@
         "holes": 21,
         "read_share": 0.907,
         "note": "Counted 20 Dec 2026 (reading/COUNT_jan1717.txt, scripts/count_reading.py on reading/jan1717_runs.tsv, one-digit image checks reading/CHECKS_jan1717.tsv, glosses/gloss_jan1717.tsv). Cipher words only; no person has checked it; no reading_review yet."
+      },
+      {
+        "doc": "G2b",
+        "label": "Manteuffel to Kirchmann, 5 Jan 1717, rest of the cipher (0053L)",
+        "transcription": [
+          "transcriptions/0053L_settled.tsv"
+        ],
+        "decryption": [
+          "decode/k2/0053L.txt"
+        ],
+        "reading": "reading/k2_runs.tsv",
+        "translation": "NOTES.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "If Prussia is negotiating with the Tsar it would be superfluous to bring in the Emperor or France; the shortest way is for Sweden to declare to the Tsar that it wishes to be reconciled with Saxony too.",
+        "cipher_words": 79,
+        "holes": 28,
+        "read_share": 0.646,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_k2.txt); doubtful groups not settled on the image; no person has checked it; no reading_review yet."
+      },
+      {
+        "doc": "P41",
+        "label": "Manteuffel to Kirchmann, 5 Jan 1717, pp. 41-41v (0056R, 0058L)",
+        "transcription": [
+          "transcriptions/0056R_settled.tsv",
+          "transcriptions/0058L_settled.tsv"
+        ],
+        "decryption": [
+          "decode/k2/0056R.txt",
+          "decode/k2/0058L.txt"
+        ],
+        "reading": "reading/k2_runs.tsv",
+        "translation": "NOTES.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "The declaration made at Vienna; Sweden would accept the Emperor as mediator but not as head of the Empire; Görtz as plenipotentiary; Saxony hopes to become master of the negotiation at Brunswick; Hesse-Kassel works to detach allies.",
+        "cipher_words": 212,
+        "holes": 55,
+        "read_share": 0.741,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_k2.txt); doubtful groups not settled on the image; no person has checked it; no reading_review yet."
+      },
+      {
+        "doc": "L110",
+        "label": "Manteuffel to Flemming, p. 80v-81 (0110L-0110R)",
+        "transcription": [
+          "transcriptions/0110L_settled.tsv",
+          "transcriptions/0110R_settled.tsv"
+        ],
+        "decryption": [
+          "decode/k2/0110L.txt",
+          "decode/k2/0110R.txt"
+        ],
+        "reading": "reading/k2_runs.tsv",
+        "translation": "NOTES.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "Arrangements for secret correspondence: a short account in cipher, copied in his presence, the draft returned to him.",
+        "cipher_words": 79,
+        "holes": 24,
+        "read_share": 0.696,
+        "note": "Counted 20 Dec 2026 (reading/COUNT_k2.txt); doubtful groups not settled on the image; no person has checked it; no reading_review yet."
       }
     ],
     "gaps": [
