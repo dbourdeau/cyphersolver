@@ -867,6 +867,21 @@ existing Madrid request ar-088. No claim to have seen that leaf.
 - `xof Z n` / `xof Z Z` after *fue* (R9639 111v.23, 112r.02, 112r.24 *dada* + one extra a-sign) - read: *dada* (Z as d at 111v.23, extra sign kept <(a|s|c)> at 112r.02, 112r.24); checked: decode, transcription; probable/open
 - `X # m ai 4 g g p= &` (R9639 111r.01-02, *hovieron* with a doubled g) and `X # m ai 4 Lo cf` *hovieta* (111r.12, 112r.28; sense *hoviese*, two relabels) - read: open; checked: decode, transcription; kept <...>
 - `lof` *puisio??* (R9639 112v.23, sense *provision*) and `zif?` *algun* (112v.25, shape doubtful) - read: kept <puisio??> / {algun}; checked: decode, transcription
+- `9` as y (R9638 107r.06 *y suplican*, 107r.20 *y acordaron*, 107r.21 *temor y sospecha*, 107v.16, .17, .23, .26, .27, 108r.10, .18; 14 places, all the word *y*; also 9 as i in *ir* 107r.18, 108r.15) - read: y / i; checked: decode, transcription; marked †
+- `q` as l (R9638 107r.03 *les* x7 `q ta`, 107r.06 *suplican*, 107r.20 *mil* `pol q`, 107r.24 *le*, 107v.05 and 108r.16 *ellos* `veg q mod`, 108r.14 *suelen*; 13 places) - read: l; checked: decode, transcription; marked †; also in *leer* 107r.02 (with cf), kept <...>
+- `X` as m or x (R9638 107r.05 *manos* (x?), 107r.21 *temor*, 107v.11 *tomar*, 108r.02 *amor*, 108r.07 *mentira*, 108r.09 *mayores*, 108r.14 *temen*; X as x in *dixe* 107r.16, 107v.06) - read: m / x; checked: decode, transcription; marked †; *mercadurias* x2 kept <...> (three relabels)
+- `z3`/`Z` as d (R9638 107r.01, 108r.05, 108r.11 *dias*, 107v.17 *Esdin*, 107v.23 and 108r.07 *verdad*, 108r.01 *duda*, *reduziran*, 108r.06 *perdida*; 9 places, all z3) - read: d; checked: decode, transcription; marked †; *Picardia*, *Gera d'Adda*, *Alexandria* kept <...>
+- `cf` as e (R9638 107r.08 *referira*, 107r.10 *aparejo*, 107r.13 *poner*, 107r.19 *fronteras*, 107r.28 and 107v.11 *tener*, 108r.09 *prosperas*) - read: e; checked: decode, transcription; cf still gives a in 107v.11 *a tener*; marked †
+- `3` as c (R9638 107r.04 and 107r.14 *sustancia*, 107r.12 *caso*, 107r.27 *respecto*, 107v.20 *escoceses*, 107v.26 and 107v.28 *detencion*) - read: c; checked: decode, transcription; marked †; *certificado*, *Picardia*, *reciben* kept <...>
+- `oo` as g (R9638 107v.03 *gasto*, 107v.28 and 108r.08 *tengo*, 108r.13 *segun*) - read: g; checked: decode, transcription; marked †; *Gera*, *diga*, *vulgo*, *galeaças* kept <...> (two relabels)
+- `p=` (unvalued) as o (R9638 107r.03 and 107r.23 *escrevio*, 107v.22 *proposito*, 107v.24 *propio*) - read: o; checked: decode, transcription; marked †; the lone `p=` at 107v.02 kept <p=>
+- `mo` as i (R9638 107r.07 *conosiendo*, 107r.14 *propia*, 108r.15 *viaie*) - read: i; checked: decode, transcription; marked †; *certificado* (with 3) kept <...>
+- `&` as e (R9638 107v.04-05 *estaran*, 107v.05-06 *estar*, the word's first sign at a line end both times) - read: e; checked: decode, transcription; a new class, not seen in the earlier records today; marked †; could instead be *n[o] estaran*
+- `Lo` as s (R9638 107v.23 *fuese*) - read: s; checked: decode, transcription; marked †
+- `zom Q` (R9638 107r.19, *aquell* + s, no o) - read: [aquellos], supplied; checked: decode, transcription; restored, a hole
+- `[..]` blot in `ao n g Yo ai [..] 4 g # &` (R9638 108r.11, *partieron*) - read: partieron with nothing in the blot; checked: decode, transcription; the word needs no sign there; counted probable (g)
+- `b`-initial groups (R9638 bum 107r.01, buc x6, beg x5, bog x4, bad 107r.27, bec 107v.19, bic 107v.27) - read: as the v-groups esta, do, el, en, duque, dize, dicho; checked: decode, transcription; counted probable (°)
+- `vam oo n Q Yo n xof 9` (R9638 107r.26) and `veg g n` (107v.24) - read: unread, kept as holes; checked: decode, transcription; *embaxa*- and *el* do not build a sentence there (vum *esta* and vag *echo*, giving *echara*, would); kept <...>
 - çi xe (R9653 299v.8) – possibly ci xe[l] before lud. Checked the deposited reading against the date sequence and October xel lud. The edge needs an image check.
 - qef, stain and ſ m m Ꝁo (299v.9–10) – unresolved in the deposited signs. The expected journey supplies context only.
 - nu ♀ (299v.5) – [?muertos] after seydo. Checked two June parallels and Sanuto. Inspect f. 306 for the actual word.

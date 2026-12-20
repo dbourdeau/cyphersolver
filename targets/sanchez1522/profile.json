@@ -486,6 +486,36 @@
         "image_quality": "good",
         "notes": "244 cipher lines (ff. 111r-115r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xv de octubre de .D. xxij' (R9639_clear.txt). This transcriber has no 9 label: the 9/q shape is written q, and the l of ellos is written g in 24 places."
       }
+    },
+    {
+      "id": "R9638",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/26, f. 104-108 (DECODE R9638)",
+      "date": "11 Oct 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 8,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 1676,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9638_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "76 cipher lines (ff. 107r-108r) transcribed sign by sign by an AI sub-agent from 1:1 strips before decoding; not frozen. ff. 105r-105v are a separate letter in clear of the same date, not transcribed (first and last lines and its postscript in R9638_clear.txt); clear date and postscript of the cipher letter there too. Code groups with a closed-bowl b written bum, buc, beg ... (decoded as v, marked)"
+      }
     }
   ],
   "system": {
@@ -1211,6 +1241,24 @@
       "technique": [
         "manual reconstruction"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9638 (11 Oct 1522, cipher letter ff. 107r-108r, CSP 487) transcribed sign by sign by an AI sub-agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 76 cipher lines, 1,676 tokens (R9638_signs.txt); clear passages in R9638_clear.txt. Blind to the key, not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9638 decoded with dec2026/decode_signs2.py (R9638_decode.txt) and read (R9638_reading.txt, R9638_en.md): 441 of 722 cipher words sure (61.1%). Read in part, counted. CSP 487 agrees in gist.",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1748,6 +1796,34 @@
           "note": "R9639_reading.txt read line by line from R9639_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 1349 sure, 429 probable, 192 probable after one relabelled sign, 5 restored, 252 unresolved of 2,227 cipher words = 60.6% sure (dec2026/count_strict.py). Most sentences build; 111r.01, 111v.01-05, 113r.11-12, 113v.05-09, 114r.07-10, 114r.12-18, 114v.07-11 and 115r.05 do not. Relabel classes (g as l in ellos, q as l, 3 as c, Z as d, cf as e, oo as g, g# as v, p= as o) need a person's sign check. Checked against Bergenroth's abstract (CSP 488) for sense only."
         },
         "note": "Counted (over 60% sure). CSP 489 is its cipher duplicate (A.26 f. 116), not imaged on this record."
+      },
+      {
+        "doc": "R9638",
+        "label": "R9638, Venice, 11 Oct 1522, the cipher letter (RAH Salazar 9/26 ff. 107r-108r)",
+        "transcription": [
+          "R9638_signs.txt",
+          "R9638_clear.txt"
+        ],
+        "decryption": [
+          "R9638_decode.txt"
+        ],
+        "reading": "R9638_reading.txt",
+        "translation": "R9638_en.md",
+        "state": "read in part",
+        "language": "es",
+        "summary": "Sánchez to Charles V (cipher letter of 11 Oct): the Signory's draft reply on the Turk (they will not be the last to help); the alarm at the imperial troops in the Ghiara d'Adda and the levy of 3,000 foot, held off after the duke's letter; intercepted French letters of the 20th on Picardy against the news that the Emperor's and the King of England's army burned Hesdin; the Scots; Venetian anger at England over the galleys and merchandise; Rhodes rumoured lost; two galleasses gone to Alexandria. CSP Spain 2 no. 487 has the gist.",
+        "cipher_words": 722,
+        "holes": 281,
+        "read_share": 0.611,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9638_reading.txt read line by line from R9638_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026) by an AI sub-agent: 441 sure, 126 probable, 75 probable after one relabelled sign, 1 restored, 79 unresolved of 722 cipher words = 61.1% sure (dec2026/count_strict.py). 107r.02-28, 107v.06-12 and 107v.16-108r.19 build; 107r.01-02, 107r.05-09 in patches, 107r.26, 107r.29-107v.05, 107v.13-16 and 108r.13 do not. Relabel classes as in the other Part B records, plus & as e twice; b->v groups probable. Checked against Bergenroth's abstract (CSP 487) for sense only."
+        },
+        "note": "Counted (over 60% sure); the clear letter ff. 105r-105v is not counted."
       }
     ],
     "key_file": [
