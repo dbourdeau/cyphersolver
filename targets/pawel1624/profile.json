@@ -1,300 +1,357 @@
 {
- "schema_version": 1,
- "target": "pawel1624",
- "title": "Carl Pawel to Frederick V, King of Bohemia, 25 Nov 1624 (BSB Clm 10382 n. 46): the letter cipher is the casimir1629 alphabet moved by 3, rebuilt from the contemporary glosses and tested on a held-out page; second document, BSB Clm 10419 (Andreas Pawel to Rusdorf, 1622-24), read with the same key unchanged (second held-out test 0.909 vs 0.221)",
- "documents": [
-  {
-   "id": "clm10382-n46",
-   "read": "read in part",
-   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10382 (Collectio Camerariana 32), n. 46 (MDZ bsb00112117, scans 181-182)",
-   "date": "25 Nov 1624",
-   "year": 1624,
-   "country": "Germany",
-   "route": "Carl Pawel -> Frederick V, King of Bohemia (Elector Palatine in exile)",
-   "places": {
-    "from": "not stated on the leaves",
-    "to": "Frederick V (The Hague)"
-   },
-   "language": "German",
-   "pages": 2,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "A contemporary decipherment is written above the code groups and the letter runs (Halm 1874 p. 59: 'in Chiffern mit Auflösungen').",
-    "partial": true
-   },
-   "length": {
-    "tokens": 102,
-    "unit": "symbols",
-    "measured": true,
-    "file": "transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "MDZ bsb00112117 scans 181-182 (microfilm, 1334 px, Public Domain Mark 1.0)",
-    "image_quality": "fair",
-    "notes": "The 17 runs of two-digit numbers (letters) with their glosses only. The 3-4 digit code groups, the signs and the clear German text are not transcribed. Scan 181 = training, scan 182 = held out."
-   }
-  },
-  {
-   "id": "clm10419",
-   "read": "read in part",
-   "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10419 (Collectio Camerariana), letters of Andreas Pawel to Johann Joachim von Rusdorf (MDZ bsb00116467, scans 131, 181, 225, 283-284; also looked at: 40, 98, 190, 231)",
-   "date": "1622-1624",
-   "year": 1623,
-   "country": "Germany",
-   "route": "Andreas Pawel -> Johann Joachim von Rusdorf (Palatine envoy in London)",
-   "places": {
-    "from": "not read",
-    "to": "Johann Joachim von Rusdorf"
-   },
-   "language": "French",
-   "pages": 6,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
-    ],
-    "source": "Contemporary interlinear glosses over most cipher groups (letter runs and code groups).",
-    "partial": true
-   },
-   "length": {
-    "tokens": 116,
-    "unit": "symbols",
-    "measured": true,
-    "file": "clm10419_transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "MDZ bsb00116467 (microfilm, 1296 px, Public Domain Mark 1.0; credit: München, Bayerische Staatsbibliothek)",
-    "image_quality": "poor",
-    "notes": "The 22 runs of two-digit numbers (letters) of scans 131, 181, 225, 283 and 284, with their glosses. The French clear text and the 3-4 digit code groups are not transcribed (code values read from glosses are listed in NOTES.md). Scans 283-284 = second held-out test."
-   }
-  }
- ],
- "system": {
-  "types": [
-   "homophonic",
-   "code"
-  ],
-  "summary": "Mixed: a code of 3-4 digit numbers for words and names (2737 Ob. Fuchs, 3515 Stuttgart, 2224 kommen, 1732 Mansfelt, 2389 Liga), a few signs (a3 = zu, mm = so, rr = und), and a German letter cipher written as comma-separated two-digit numbers, with homophones in blocks of three: 11-13 a, 14-16 g, 17-19 n, 20-22 t, 23-25 b, 26-28 h, 29-31 o, 32-34 u/v, 35-37 c, 38-40 i, 41-43 p, 44-46 w, 47-49 d, 50-52 k, 56-58 x, 59-61 e, 62-64 l, 65-67 r, 68-70 y, 71-73 f, 74-76 m, 77-79 s, 80-82 z. This is the casimir1629 letter alphabet with every number lowered by 3.",
-  "symbol_kind": "digits",
-  "diacritics": {
-   "used": false
-  },
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": true
-  },
-  "key_order": "partly alphabetical",
-  "word_division": "separator symbol",
-  "distinct_symbols": 50,
-  "nulls": {
-   "present": false
-  }
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "in archive",
-   "where": "The contemporary interlinear decipherment on the letter (Halm 1874 p. 59, 'in Chiffern mit Auflösungen'); leads review batch b70 (4 Nov 2026) found every group glossed and closed lead 2179 as 'read', noting it as a key source with no key built. No edition found; not on DECODE; no target, PR or issue for Pawel or Clm 10382 n. 46 in this repository (GitHub API, origin/main e4c7843d, 5 Nov 2026).",
-   "found": "before attempt",
-   "used": true
-  },
-  "inputs": [
-   "images",
-   "known plaintext",
-   "sibling key"
-  ],
-  "attack": "archive decipherment",
-  "human_role": "Daniel Bourdeau's leads review (batch b70) located and vetted the piece as lead 2179. Brice Dudout set the rules (protocol and key frozen by SHA-256 before a single held-out measurement, thresholds fixed in advance). AI agents transcribed, tested the casimir1629 key, measured and wrote up. No human palaeographer checked the transcription.",
-  "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
-  ],
-  "first_date": "2026-11-05",
-  "last_date": "2026-11-09"
- },
- "solution": [
-  {
-   "date": "2026-11-05",
-   "kind": "transcription",
-   "what": "Scan 181: 15 runs of two-digit numbers with their interlinear glosses, transcribed by eye from the microfilm.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "crib",
-   "what": "The frozen casimir1629 key was tried with every shift from -12 to 12 on the glossed runs of scan 181; a shift of 3 gives 0.921 (next best 0.737). Gaps filled from scan 181, blocks of three; frozen by SHA-256 with the protocol before scan 182 was looked at.",
-   "result": "worked",
-   "technique": [
-    "crib testing",
-    "key-structure hypothesis"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "One measurement on scan 182, transcribed after the freeze: 2 glossed runs, 13 letters. Score 1.000 (whole words 1.000) against 0.154 for the best of 200 shuffled keys; thresholds >= 0.85 and >= 0.30 above the best control, fixed in advance. The held-out part is very small.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-05",
-   "kind": "reading",
-   "what": "The only unglossed run, 16 59 66 38 20 22 60 17 on scan 181, reads 'geritten' ('zu ruck geritten'), where the glossator wrote 'zu rückh kommen'.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "Second held-out test on a second document, BSB Clm 10419 (Andreas Pawel to Rusdorf): protocol hashed, then the numbers of scans 283-284 transcribed and hashed before their glosses were read; key.tsv unchanged. 15 glossed runs, 77 letters: 0.909 (70/77) against 0.221 for the best of 200 shuffled keys (margin 0.688). Without 4 runs whose gloss was partly glimpsed while cropping: 0.879 on 58 letters.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-11-09",
-   "kind": "reading",
-   "what": "Unglossed letter runs of Clm 10419 read with the key: fust (scan 225), bon and ex[p]res (scan 284), ?ura (scan 283). Daniel's count: 15 letters certain, 0 probable, 1 restored, 1 unresolved.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "verification",
-   "technique": [
-    "manual reconstruction"
-   ],
-   "what": "All 17 two-digit letter runs (102 numbers, scans 181-182) compared with transcription.txt and key.tsv: all give the published letters; 181.03 last figure 63 or 62 (both l in the key); no key change; held-out test not repeated (issue #2233, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
-   "result": "worked"
-  }
- ],
- "outcome": {
-  "class": "already solved",
-  "key": "recovered",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key is the casimir1629 alphabet moved by 3; the shift was fitted on the contemporary glosses of scan 181 and validated once on scan 182. The content is the glosses' (existing); the key, the shared system and one unglossed run are the contribution.",
-  "contribution": [
-   "transcription",
-   "key recovered"
-  ],
-  "verification": [
-   "contemporary decipherment",
-   "statistical test"
-  ],
-  "validation": {
-   "date": "2026-11-09",
-   "verdict": "pass",
-   "file": "validation.txt",
-   "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): protocol and key hashed before scan 182 was looked at; one measurement on scan 182 (2 glossed runs, 13 letters): 1.000 vs best of 200 shuffled keys 0.154. Thresholds fixed in advance: >= 0.85 and >= 0.30 above the best control. Limit: the held-out part has only 13 letters. Two numbers on scan 181 (181.14, 181.15) were re-read after the measurement; the key did not change. Second held-out test (9 Nov 2026) on another document, BSB Clm 10419 scans 283-284, key.tsv unchanged: 70/77 = 0.909 vs best of 200 shuffled keys 0.221; protocol and numbers hashed before the glosses were read; 4 runs with partial gloss exposure during cropping, 0.879 on 58 letters without them; one reader; 1296-px images."
-  },
-  "provenance": "mixed",
-  "credits": [
-   {
-    "who": "dudout",
-    "role": "new cipher",
-    "note": "second document only, BSB Clm 10419 (Andreas Pawel to Rusdorf, scans 131, 181, 225, 283-284), brought in by PR #362; not in the catalogue, the leads or a target before then (issue #2630). Document n. 46 (Clm 10382) came from lead 2179 and is not covered by this credit.",
-    "date": "2026-11-09",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2630"
-   },
-   {
-    "who": "contemporary",
-    "role": "prior solution",
-    "note": "the interlinear decipherment written on the letter at the time; the shift of the key was fitted on it; also the interlinear glosses on Pawel's letters to Rusdorf (Clm 10419), used for the second test",
-    "date": "1624"
-   },
-   {
-    "who": "dudout",
-    "role": "transcription",
-    "note": "letter runs and glosses of scans 181-182; key identified as casimir1629 moved by 3, validated on a held-out page (key.tsv, validation.txt); unglossed run read 'geritten'",
-    "date": "2026-11-05"
-   },
-   {
-    "who": "bourdeau",
-    "role": "pointer",
-    "note": "leads review batch b70 (4 Nov 2026) located n. 46 on scans 181-182 and vetted lead 2179",
-    "date": "2026-11-04"
-   },
-   {
-    "who": "dudout",
-    "role": "transcription",
-    "note": "second document, BSB Clm 10419 (Andreas Pawel to Rusdorf): letter runs and glosses of scans 131, 181, 225, 283-284; second held-out test of key.tsv (0.909 vs 0.221); unglossed runs read; date anomaly of scan 40 reported",
-    "date": "2026-11-09"
-   },
-   {
-    "who": "vandergalien",
-    "role": "verification",
-    "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 17 letter runs compared with scans 181-182, one 63/62 doubt that changes no letter",
-    "date": "2026-12-14",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2233"
-   }
-  ],
-  "gaps": [
-   {
-    "item": "the 3-4 digit code groups and the clear German text not transcribed (the code is glossed on the leaf)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "held-out part of only 13 letters",
-    "blocker": "too-short"
-   },
-   {
-    "item": "numbers 1-10, 53-55 and 83 up not seen; nulls not seen",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "one reader (an agent) on a 1334 px microfilm; no human palaeographic check",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "Clm 10419: the 3-4 digit code groups have no key (values only from glosses); most of the 300 scans not transcribed; images 1296 px wide, one reader",
-    "blocker": "not-attempted"
-   }
-  ],
-  "texts": [
-   {
-    "doc": [
-     "clm10382-n46"
-    ],
-    "label": "n. 46 (scans 181-182): letter runs with their contemporary glosses",
-    "transcription": "transcription.txt",
-    "decryption": "decryption.txt",
-    "language": "de",
-    "state": "not prose",
-    "note": "A word list, not a running text: each run of two-digit numbers with the gloss written above it at the time and our decode with key.tsv. The code groups and the clear text are not transcribed.",
-    "summary": "Carl Pawel reports to Frederick V on Colonel Fuchs's recruiting in Württemberg: Fuchs came to Stuttgart and stayed until Tuesday the 23rd, accompanied; the letter speaks of the 'pars victrix', of someone who 'rode back', of Mansfeld and the League, and of men who could be used.",
-    "reading_review": {
-     "grade": "B",
-     "note": "Word list checked against the contemporary glosses, letter by letter; not prose, clear text not transcribed.",
-     "by": "Claude Opus 5.5 agent for Brice Dudout",
-     "date": "2026-11-05"
+  "schema_version": 1,
+  "target": "pawel1624",
+  "title": "Carl Pawel to Frederick V, King of Bohemia, 25 Nov 1624 (BSB Clm 10382 n. 46): the letter cipher is the casimir1629 alphabet moved by 3, rebuilt from the contemporary glosses and tested on a held-out page; second document, BSB Clm 10419 (Andreas Pawel to Rusdorf, 1622-24), read with the same key unchanged (second held-out test 0.909 vs 0.221)",
+  "documents": [
+    {
+      "id": "clm10382-n46",
+      "read": "read in part",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10382 (Collectio Camerariana 32), n. 46 (MDZ bsb00112117, scans 181-182)",
+      "date": "25 Nov 1624",
+      "year": 1624,
+      "country": "Germany",
+      "route": "Carl Pawel -> Frederick V, King of Bohemia (Elector Palatine in exile)",
+      "places": {
+        "from": "not stated on the leaves",
+        "to": "Frederick V (The Hague)"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary decipherment is written above the code groups and the letter runs (Halm 1874 p. 59: 'in Chiffern mit Auflösungen').",
+        "partial": true
+      },
+      "length": {
+        "tokens": 102,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "MDZ bsb00112117 scans 181-182 (microfilm, 1334 px, Public Domain Mark 1.0)",
+        "image_quality": "fair",
+        "notes": "The 17 runs of two-digit numbers (letters) with their glosses only. The 3-4 digit code groups, the signs and the clear German text are not transcribed. Scan 181 = training, scan 182 = held out."
+      }
+    },
+    {
+      "id": "clm10419",
+      "read": "read in part",
+      "shelfmark": "Munich, Bayerische Staatsbibliothek, Clm 10419 (Collectio Camerariana), letters of Andreas Pawel to Johann Joachim von Rusdorf (MDZ bsb00116467, scans 131, 181, 225, 283-284; also looked at: 40, 98, 190, 231)",
+      "date": "1622-1624",
+      "year": 1623,
+      "country": "Germany",
+      "route": "Andreas Pawel -> Johann Joachim von Rusdorf (Palatine envoy in London)",
+      "places": {
+        "from": "not read",
+        "to": "Johann Joachim von Rusdorf"
+      },
+      "language": "French",
+      "pages": 6,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Contemporary interlinear glosses over most cipher groups (letter runs and code groups).",
+        "partial": true
+      },
+      "length": {
+        "tokens": 116,
+        "unit": "symbols",
+        "measured": true,
+        "file": "clm10419_transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "MDZ bsb00116467 (microfilm, 1296 px, Public Domain Mark 1.0; credit: München, Bayerische Staatsbibliothek)",
+        "image_quality": "poor",
+        "notes": "The 22 runs of two-digit numbers (letters) of scans 131, 181, 225, 283 and 284, with their glosses. The French clear text and the 3-4 digit code groups are not transcribed (code values read from glosses are listed in NOTES.md). Scans 283-284 = second held-out test."
+      }
+    },
+    {
+      "id": "A0038656_00106-00107_rasche_1628",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/161 (1628), fols. 183-184 (digitized volume A0038656, images 106-107)",
+      "date": "5 Jul 1628",
+      "year": 1628,
+      "country": "Sweden",
+      "route": "King Gustav II Adolf (Dirschau, Prussia) -> Christoph Ludwig Rasche (Lubeck)",
+      "language": "Latin",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare (zero contemporary glosses); decoded with targets/pawel1624/key.tsv unchanged",
+        "partial": false
+      },
+      "length": {
+        "tokens": 63,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_rasche_1628.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Transcribed from Riksarkivet IIIF scans A0038656_00106-00107 by AI agents directed by Viktor Kvant (Zenodo 10.5281/zenodo.25375526); no human palaeographic check yet. 63 tokens (56 active, 7 nulls)."
+      }
     }
-   },
-   {
-    "doc": [
-     "clm10419"
-    ],
-    "label": "Clm 10419 (scans 131, 181, 225, 283-284): letter runs with their contemporary glosses",
-    "transcription": "clm10419_transcription.txt",
-    "decryption": "clm10419_decryption.txt",
-    "language": "fr",
-    "state": "not prose",
-    "note": "A word list, not a running text: each run of two-digit numbers with the gloss written above it at the time and our decode with key.tsv. The French clear text and the code groups are not transcribed.",
-    "summary": "Andreas Pawel sends Rusdorf news in French: Nancy, Spanish alarm, the King of England's war and Parliament, the Palatinate, Count Digby's recall (scan 131); the Duke of Bavaria and the Electoral College, Mainz, Dresden, the Papists (scan 181); on scan 284, a setback ('l'eschec') in January, resources, 'diplomata', something 'irreconcilable', the Swiss and the peace, troops on foot and on horse, and the King of England 'did the same'. Drawn from the glosses and the legible clear text.",
-    "reading_review": {
-     "grade": "B",
-     "note": "Letters glossed at the time checked against the key, run by run; bare runs: 15 letters certain, 1 restored, 1 unresolved; nomenclator codes unread; French clear text not transcribed. One reader.",
-     "by": "Claude Opus 5.5 agent for Brice Dudout",
-     "date": "2026-11-09"
-    }
-   }
   ],
-  "key_file": "key.tsv",
-  "notes": "The letter was deciphered at the time (interlinear glosses), so we claim no reading and no solution. New: the letter key as a reusable table; the finding that it is the casimir1629 alphabet moved by 3 (a family of Palatine keys with a movable origin); and one unglossed run read. Second document (9 Nov 2026): BSB Clm 10419, Andreas Pawel to Rusdorf, read with key.tsv unchanged; second held-out test 0.909 vs 0.221."
- }
+  "system": {
+    "types": [
+      "homophonic",
+      "code"
+    ],
+    "summary": "Mixed: a code of 3-4 digit numbers for words and names (2737 Ob. Fuchs, 3515 Stuttgart, 2224 kommen, 1732 Mansfelt, 2389 Liga), a few signs (a3 = zu, mm = so, rr = und), and a German letter cipher written as comma-separated two-digit numbers, with homophones in blocks of three: 11-13 a, 14-16 g, 17-19 n, 20-22 t, 23-25 b, 26-28 h, 29-31 o, 32-34 u/v, 35-37 c, 38-40 i, 41-43 p, 44-46 w, 47-49 d, 50-52 k, 56-58 x, 59-61 e, 62-64 l, 65-67 r, 68-70 y, 71-73 f, 74-76 m, 77-79 s, 80-82 z. This is the casimir1629 letter alphabet with every number lowered by 3.",
+    "symbol_kind": "digits",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "separator symbol",
+    "distinct_symbols": 50,
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "The contemporary interlinear decipherment on the letter (Halm 1874 p. 59, 'in Chiffern mit Auflösungen'); leads review batch b70 (4 Nov 2026) found every group glossed and closed lead 2179 as 'read', noting it as a key source with no key built. No edition found; not on DECODE; no target, PR or issue for Pawel or Clm 10382 n. 46 in this repository (GitHub API, origin/main e4c7843d, 5 Nov 2026).",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext",
+      "sibling key"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Daniel Bourdeau's leads review (batch b70) located and vetted the piece as lead 2179. Brice Dudout set the rules (protocol and key frozen by SHA-256 before a single held-out measurement, thresholds fixed in advance). AI agents transcribed, tested the casimir1629 key, measured and wrote up. No human palaeographer checked the transcription.",
+    "models": [
+      "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+    ],
+    "first_date": "2026-11-05",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-11-05",
+      "kind": "transcription",
+      "what": "Scan 181: 15 runs of two-digit numbers with their interlinear glosses, transcribed by eye from the microfilm.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-05",
+      "kind": "crib",
+      "what": "The frozen casimir1629 key was tried with every shift from -12 to 12 on the glossed runs of scan 181; a shift of 3 gives 0.921 (next best 0.737). Gaps filled from scan 181, blocks of three; frozen by SHA-256 with the protocol before scan 182 was looked at.",
+      "result": "worked",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "One measurement on scan 182, transcribed after the freeze: 2 glossed runs, 13 letters. Score 1.000 (whole words 1.000) against 0.154 for the best of 200 shuffled keys; thresholds >= 0.85 and >= 0.30 above the best control, fixed in advance. The held-out part is very small.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-05",
+      "kind": "reading",
+      "what": "The only unglossed run, 16 59 66 38 20 22 60 17 on scan 181, reads 'geritten' ('zu ruck geritten'), where the glossator wrote 'zu rückh kommen'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Second held-out test on a second document, BSB Clm 10419 (Andreas Pawel to Rusdorf): protocol hashed, then the numbers of scans 283-284 transcribed and hashed before their glosses were read; key.tsv unchanged. 15 glossed runs, 77 letters: 0.909 (70/77) against 0.221 for the best of 200 shuffled keys (margin 0.688). Without 4 runs whose gloss was partly glimpsed while cropping: 0.879 on 58 letters.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-11-09",
+      "kind": "reading",
+      "what": "Unglossed letter runs of Clm 10419 read with the key: fust (scan 225), bon and ex[p]res (scan 284), ?ura (scan 283). Daniel's count: 15 letters certain, 0 probable, 1 restored, 1 unresolved.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "All 17 two-digit letter runs (102 numbers, scans 181-182) compared with transcription.txt and key.tsv: all give the published letters; 181.03 last figure 63 or 62 (both l in the key); no key change; held-out test not repeated (issue #2233, Craig Vander Galien, an AI-assisted check by his own account; not counted as a second human reader).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Added bare 5 July 1628 Dirschau dispatch (Gustav II Adolf -> C. L. Rasche, SE/RA/1112.1/B/161, A0038656_00106-00107) by Viktor Kvant (with AI agents): 63/63 tokens and 6/6 bare cipher words decoded cleanly with key.tsv unchanged (directly attesting 44/45=w, 56=x, nulls 10/83/86/90/99); verify_rasche_1628.py --perm la-letters z +4.26 (500/500).",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "already solved",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "The key is the casimir1629 alphabet moved by 3; the shift was fitted on the contemporary glosses of scan 181 and validated once on scan 182. The content is the glosses' (existing); the key, the shared system and one unglossed run are the contribution.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "contemporary decipherment",
+      "statistical test"
+    ],
+    "validation": {
+      "date": "2026-11-09",
+      "verdict": "pass",
+      "file": "validation.txt",
+      "notes": "Contributor's pre-registered held-out test (not docs/_validate.py): protocol and key hashed before scan 182 was looked at; one measurement on scan 182 (2 glossed runs, 13 letters): 1.000 vs best of 200 shuffled keys 0.154. Thresholds fixed in advance: >= 0.85 and >= 0.30 above the best control. Limit: the held-out part has only 13 letters. Two numbers on scan 181 (181.14, 181.15) were re-read after the measurement; the key did not change. Second held-out test (9 Nov 2026) on another document, BSB Clm 10419 scans 283-284, key.tsv unchanged: 70/77 = 0.909 vs best of 200 shuffled keys 0.221; protocol and numbers hashed before the glosses were read; 4 runs with partial gloss exposure during cropping, 0.879 on 58 letters without them; one reader; 1296-px images."
+    },
+    "provenance": "mixed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "new cipher",
+        "note": "second document only, BSB Clm 10419 (Andreas Pawel to Rusdorf, scans 131, 181, 225, 283-284), brought in by PR #362; not in the catalogue, the leads or a target before then (issue #2630). Document n. 46 (Clm 10382) came from lead 2179 and is not covered by this credit.",
+        "date": "2026-11-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2630"
+      },
+      {
+        "who": "contemporary",
+        "role": "prior solution",
+        "note": "the interlinear decipherment written on the letter at the time; the shift of the key was fitted on it; also the interlinear glosses on Pawel's letters to Rusdorf (Clm 10419), used for the second test",
+        "date": "1624"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "letter runs and glosses of scans 181-182; key identified as casimir1629 moved by 3, validated on a held-out page (key.tsv, validation.txt); unglossed run read 'geritten'",
+        "date": "2026-11-05"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "leads review batch b70 (4 Nov 2026) located n. 46 on scans 181-182 and vetted lead 2179",
+        "date": "2026-11-04"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "second document, BSB Clm 10419 (Andreas Pawel to Rusdorf): letter runs and glosses of scans 131, 181, 225, 283-284; second held-out test of key.tsv (0.909 vs 0.221); unglossed runs read; date anomaly of scan 40 reported",
+        "date": "2026-11-09"
+      },
+      {
+        "who": "vandergalien",
+        "role": "verification",
+        "note": "with Gemini (transcription) and OpenAI Codex (image sampling) as AI tools under his direction, all model work internal; he reports having reviewed the check: 17 letter runs compared with scans 181-182, one 63/62 doubt that changes no letter",
+        "date": "2026-12-14",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2233"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "third document, bare Latin dispatch Gustav II Adolf to C. L. Rasche (Dirschau, 5 July 1628, SE/RA/1112.1/B/161, A0038656_00106-00107), confirming key.tsv unchanged on bare Swedish royal text (directly attesting 44/45=w, 56=x, nulls 10/83/86/90/99), word ledger, reading, translation, and verify_rasche_1628.py, with AI agents (Zenodo 10.5281/zenodo.25375526)",
+        "date": "2026-12-20"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "the 3-4 digit code groups and the clear German text not transcribed (the code is glossed on the leaf)",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "held-out part of only 13 letters",
+        "blocker": "too-short"
+      },
+      {
+        "item": "numbers 1-10, 53-55 and 83 up not seen; nulls not seen",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "one reader (an agent) on a 1334 px microfilm; no human palaeographic check",
+        "blocker": "not-attempted"
+      },
+      {
+        "item": "Clm 10419: the 3-4 digit code groups have no key (values only from glosses); most of the 300 scans not transcribed; images 1296 px wide, one reader",
+        "blocker": "not-attempted"
+      }
+    ],
+    "texts": [
+      {
+        "doc": [
+          "clm10382-n46"
+        ],
+        "label": "n. 46 (scans 181-182): letter runs with their contemporary glosses",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "language": "de",
+        "state": "not prose",
+        "note": "A word list, not a running text: each run of two-digit numbers with the gloss written above it at the time and our decode with key.tsv. The code groups and the clear text are not transcribed.",
+        "summary": "Carl Pawel reports to Frederick V on Colonel Fuchs's recruiting in Württemberg: Fuchs came to Stuttgart and stayed until Tuesday the 23rd, accompanied; the letter speaks of the 'pars victrix', of someone who 'rode back', of Mansfeld and the League, and of men who could be used.",
+        "reading_review": {
+          "grade": "B",
+          "note": "Word list checked against the contemporary glosses, letter by letter; not prose, clear text not transcribed.",
+          "by": "Claude Opus 5.5 agent for Brice Dudout",
+          "date": "2026-11-05"
+        }
+      },
+      {
+        "doc": [
+          "clm10419"
+        ],
+        "label": "Clm 10419 (scans 131, 181, 225, 283-284): letter runs with their contemporary glosses",
+        "transcription": "clm10419_transcription.txt",
+        "decryption": "clm10419_decryption.txt",
+        "language": "fr",
+        "state": "not prose",
+        "note": "A word list, not a running text: each run of two-digit numbers with the gloss written above it at the time and our decode with key.tsv. The French clear text and the code groups are not transcribed.",
+        "summary": "Andreas Pawel sends Rusdorf news in French: Nancy, Spanish alarm, the King of England's war and Parliament, the Palatinate, Count Digby's recall (scan 131); the Duke of Bavaria and the Electoral College, Mainz, Dresden, the Papists (scan 181); on scan 284, a setback ('l'eschec') in January, resources, 'diplomata', something 'irreconcilable', the Swiss and the peace, troops on foot and on horse, and the King of England 'did the same'. Drawn from the glosses and the legible clear text.",
+        "reading_review": {
+          "grade": "B",
+          "note": "Letters glossed at the time checked against the key, run by run; bare runs: 15 letters certain, 1 restored, 1 unresolved; nomenclator codes unread; French clear text not transcribed. One reader.",
+          "by": "Claude Opus 5.5 agent for Brice Dudout",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "doc": "A0038656_00106-00107_rasche_1628",
+        "label": "Gustav II Adolf to C. L. Rasche, Dirschau, 5 Jul 1628 (bare, Riksregistraturet A0038656_00106-00107)",
+        "transcription": "transcription_rasche_1628.txt",
+        "decryption": "decryption_rasche_1628.txt",
+        "reading": "reading_rasche_1628.md",
+        "translation": "translation_rasche_1628.md",
+        "language": "la",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Gustav II Adolf directs Rasche to exploit Colonel Wolmar Fahrensbach's grievance against the Emperor, recruit him to conspire for Wallenstein's expulsion from Mecklenburg, and test whether the Duke of Lüneburg can be moved to seize Wismar."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "The letter was deciphered at the time (interlinear glosses), so we claim no reading and no solution. New: the letter key as a reusable table; the finding that it is the casimir1629 alphabet moved by 3 (a family of Palatine keys with a movable origin); and one unglossed run read. Second document (9 Nov 2026): BSB Clm 10419, Andreas Pawel to Rusdorf, read with key.tsv unchanged; second held-out test 0.909 vs 0.221."
+  }
 }
