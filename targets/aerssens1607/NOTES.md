@@ -1,6 +1,6 @@
 # François d'Aerssen to Villeroy, The Hague, 9 and 13 March 1607 (BnF fr. 15952)
 
-Status: read in part (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test).
+Status: read in part, open avenues (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test. Later the same day one unresolved run of 112 r31 was read on the scan as codes 46 par and 28 le prince Maurice: **1 155 of 1 285 sure (0.899), 9 March 724 of 812 (0.892)**, 13 March unchanged).
 
 ## Sources
 
@@ -82,10 +82,11 @@ the reading in nine places (inclinations, signast, general, Mais, sans, pas, les
 ## Transcription doubts
 
 - crossed q (113 r25 x1762, x1780) - read: qbar (m); checked: image (enlarged), decode; one stroke across both tails, "communi-" under the gloss "communiqueray".
-- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: decode; the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Not re-checked sign by sign; the reading normalises it. Decode-based inventory 20 Dec 2026 (`dudout/crossed_q_inventory_2026-12-20.tsv`): of 255 q, 45 match the gloss as m, 139 as a, 71 undecided; the image check of the 45 + 71 is open (Gallica not reachable from that session).
+- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: image, decode (image: contact sheets of 20 Dec 2026 cut from the openapi.bnf.fr scans at the transcription's x/y centres, the 45 q that match the gloss as m and 25 of the 139 that match as a, show a stroke across the tail on nearly all of the 45 and a plain tail on most of the 25, so the scan tells qbar from q, but this is not yet applied sign by sign or word by word and the 71 undecided were not looked at); the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Not re-checked sign by sign; the reading normalises it. Decode-based inventory 20 Dec 2026 (`dudout/crossed_q_inventory_2026-12-20.tsv`): of 255 q, 45 match the gloss as m, 139 as a, 71 undecided; the image check of the 45 + 71 is open (Gallica not reachable from that session).
 - y/eta, 9/q, b/8, koppa/9 (16 places on 112-114) - read: as the shape review answered; checked: image (shape review, Brice Dudout), decode.
-- 82 (113 r20), 27 (112 r32), 28 (113 r35) - read: letters (b+t "obtenir", t+o "aussitost", t+e "sorte"), not codes; checked: decode; proposed by the model run.
-- "fa lle" (112 r28), "oedetb" (112 r31), "eaages" (118 r16) - read: unresolved; checked: decode.
+- 82 (113 r20), 27 (112 r32), 28 (113 r35) - read: letters (b+t "obtenir", t+o "aussitost", t+e "sorte"), not codes; checked: image (20 Dec 2026: each pair written with the spacing of the letters around it, under the gloss obtenir, aussi tost, -rte que), decode; proposed by the model run.
+- "fa lle" (112 r28), "eaages" (118 r16) - read: unresolved; checked: image, decode (image of 20 Dec 2026: signs as transcribed, m q , f f hash and 3 = :3 Hbox o hash phi, the gloss above the second transcribed "chargera", probably charges, which the key does not give).
+- "oedetb" (112 r31) - read: "oe" + codes 46 par and 28 le prince Maurice; checked: image (20 Dec 2026: the signs read as d e t b are the digit group 4 6 2 8, spaced like the codes 37 and 31 that follow), decode, gloss ("ou par M. le prince Maurice M. de Barneveld"); "oe" against the gloss's "ou" stays probable.
 
 ## Reading
 
@@ -115,6 +116,11 @@ Strict count after the maintainer decision of 20 Dec 2026 (below): the 57 words 
 does not give are holes (`{m}` in the reading): 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911), both 1 154
 of 1 285 (0.898). **The 9 March letter is under 95% on this count.** It comes back to 0.961 only if the image shows
 those signs as crossed q (qbar, which the key gives as m).
+
+Image check of 20 Dec 2026 (below, Transcription doubts): the unresolved run "oedetb" of 112 r31 is "x hash" + the digit
+group 4 6 2 8, i.e. codes 46 par and 28 le prince Maurice under the gloss "par M. le prince Maurice": one unresolved word
+read. **Strict count now: 9 March 724 of 812 (0.892; unresolved 2), 13 March 431 of 473 (0.911), both 1 155 of 1 285
+(0.899; unresolved 4).** With every {m} word read the 9 March letter would be at 781 of 812 (0.962).
 
 Counted by subtraction from the table above: every word changed is a row of `dudout/holes_ledger_2026-12-20.tsv`
 (36 in the 9 March letter; 42 probable and 2 restored in the 13 March letter). Cross-check with a mark counter over the
@@ -166,6 +172,10 @@ order of the nomenclator, not a measurement. Most of these values had been propo
 
 ## Access (20 Dec 2026)
 
+Later the same day, from a local session: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90609143/f112/full/200,/0/default.jpg`
+answers 200 by curl (gallica.bnf.fr's own IIIF answers 403). The images can be cropped by script for the crossed-q check
+from the x/y centres in `dudout/transcription/`; contact sheets were made that day (Transcription doubts), the word-by-word check was not run. archive.org full texts (`_djvu.txt`) also open by curl.
+
 This session ran in a cloud container with no browser: Gallica (gallica.bnf.fr IIIF, openapi.bnf.fr), archive.org's
 data nodes, Delpher, DBNL and de-crypt.org were refused by its network proxy. No image was opened; the next session that
 works on the images needs Gallica in a browser (Claude in Chrome) or a network that allows gallica.bnf.fr. None of these
@@ -197,12 +207,27 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
    reading gives m, and a few m read from other signs). Strict count: 9 March 723 of 812 (0.890), both letters 1 154 of
    1 285 (0.898). The 13 March letter (Aerssen's hand) is unchanged.
 
+3. `outcome.class` is "read in part", not "already solved": the class is the state of the text (`profile.schema.json`),
+   and "already solved" showed the extent as complete at 0.898. The 1607 interlinear decipherment stays recorded in
+   `conditions.prior_solution` and in the method (key from adjacent plaintext).
+4. The target is in the "read in part, open avenues" tier (README Conventions, 9 Dec 2026): 1 155 of 1 285 cipher words
+   (89.9%; 9 March 89.2%, 13 March 91.1%, neither under 60%), key evidence from outside the text (the held-out view 117),
+   siblings, clear pages, known keys and print done. The workable gaps (crossed q, rare letter signs) stay open.
+5. Retry of the 131 holes (130 after decision 6) against the gloss, the nomenclator order and the siblings (`aerssen1601`, `jeannin1607`,
+   `berny1607`): no word added. The remaining holes are codes already refused by the settlement rule, or letter runs with
+   rare or garbled signs that the gloss names but the key does not give; counting them read would take the gloss's word
+   for the cipher's, so they stay holes.
+6. The run of 112 r31 transcribed as the letters "4 6 2 8" (decoded "detb") is read as codes 46 par and 28 le prince
+   Maurice: the scan shows a digit group spaced like the codes around it, both codes are sure in `key.tsv` (46 bare in the
+   secretary's hand by rule R3), and the gloss gives "par M. le prince Maurice" at that place. Counted as one unresolved
+   word read (9 March 724 of 812). The transcription file `a112.tsv` and `decryption_v4.txt` are left as they were.
+7. The crossed-q contact sheets are a check of the sign class, not of each word: no {m} word is unmarked on them.
+
 ## Remaining gaps
 
 - Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / gloss "aydes"), bare 77 at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
-- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026. Since the maintainer decision of 20 Dec 2026 these 57 words are holes; checked on the image, those that are crossed q would count as read (9 March back to 0.961 if all are).
-- Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image, not reachable from that session.
-- Printed edition: Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* vol. 3 (1604-1609) is on archive.org (gedenkstukkenva00devegoog) but its text could not be fetched from that session; not searched for these letters - blocker: workable.
+- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026 but reachable by curl through openapi.bnf.fr IIIF from a local session (tested 20 Dec 2026). Since the maintainer decision of 20 Dec 2026 these 57 words are holes; checked on the image, those that are crossed q would count as read (9 March 0.962 if all are).
+- Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image (openapi.bnf.fr IIIF, as above).
 - No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page, and the codes settled on 20 Dec 2026 are not covered by it - blocker: no-key-material.
 
 ## Escalation
@@ -210,7 +235,7 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 - [x] siblings: neighbouring records in BnF fr. 15952 (Buzanval, views 96-99 and 124) and `aerssen1601`, `jeannin1607`, `berny1607` checked: other systems.
 - [x] clear-pages: the clerk's interlinear gloss of 1607 is the decipherment and is what the key was rebuilt from.
 - [x] known-keys: `aerssen1601` (numbers 1-52), `jeannin1607` and `berny1607` do not match this key.
-- [x] print: Vreede 1846 ends in November 1606 (checked empty, issue #1516); archive.org metadata search 20 Dec 2026 found Van Deventer's *Gedenkstukken* vol. 3 (1604-1609), text not reachable from the session (gap above).
+- [x] print: Vreede 1846 ends in November 1606 (checked empty, issue #1516); Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* (archive.org gedenkstukkenva00devegoog and gedenkstukkenva00unkngoog, OCR text) searched 20 Dec 2026 for Villeroy, Aerssen, Cordelier, "huict mois" and March 1607: it prints Aerssen's letters to Oldenbarnevelt and the Neyen papers of the 1607 truce (nos. CXC-CXCVI), no letter of Aerssen to Villeroy; these two letters are not in it as far as the OCR shows.
 - [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test; rare codes settled on 20 Dec 2026 from the gloss, the initial-letter order of both series and the sense (section above).
 - [x] retry: unread groups retried with the key after the shape review (nine words changed); on 20 Dec 2026 every probable word retried against the settled codes (80 words now plain, `dudout/holes_ledger_2026-12-20.tsv`).
 
