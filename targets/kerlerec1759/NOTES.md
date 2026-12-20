@@ -27,6 +27,14 @@ The old parser for 585 words is unavailable. The generic reading_measurements.js
 The transcriptions retain doubts, including 264 at f. 81v line 1 and 289 at f. 111r line 17,
 confirmed on the photographs. The unresolved 325 and 411 are withheld.
 
+The profile points to the checked French and English files in readings/. Brackets mark losses,
+disputed forms and supplied sense in the normalized text. Literal spellings are available in the
+ledger. The three key_output files give the unedited values by manuscript line. In that raw layer
+the lookup for 300 is france, and a trailing question mark retains a doubtful figure. In the prose
+we treat 300 as a numeral, excluded with its following placeholder. The older root text files
+accompany the earlier measurements. The command above checks the new files against the key.
+Add --write to regenerate the three raw files.
+
 **Two key details.** In no. 226, C13A 41 f. 147r line 1, 407 68 495 has the clerk’s representer.
 In no. 194 f. 52r line 1, 68 178/660 gives presente. Two AI readers checked both images.
 Use present here, with presen before plural s in the builder’s witnesses. This accounts for both

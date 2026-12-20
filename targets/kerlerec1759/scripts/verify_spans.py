@@ -1,4 +1,4 @@
-"""Read only. Verify the French word boundaries against every group in the three copies.
+"""Read only unless --write is given to regenerate the line files. Verify the French word boundaries against every group in the three copies.
 
 From the target run python3 -I scripts/verify_spans.py, optionally with --list.
 @ is a loss at the fold, * a code with no value, ^ a non-cipher item.
@@ -28,6 +28,21 @@ def source(path):
                 yield f'{folio}.{m[1]}.{i}', g
 
 
+def by_line(doc, groups, key):
+    lines = {}
+    for loc, raw in groups:
+        lab = loc.rsplit('.', 1)[0]
+        if raw.startswith('#'):
+            value = raw
+        elif raw == '??':
+            value = '[??]'
+        else:
+            code = raw.rstrip('?').split('/')[-1]
+            value = (key[code] or '[' + code + ']') + ('?' if '?' in raw else '')
+        lines.setdefault(lab, []).append(value)
+    return ''.join(lab + ' ' + ' '.join(values) + chr(10) for lab, values in lines.items())
+
+
 def check():
     key = {row[0]: row[1] for line in rows(ROOT/'key/key_used_1759_v2026-12-20.tsv')
            if line[:1].isdigit() for row in [line.split('\t')]}
@@ -38,6 +53,11 @@ def check():
         nums = [g.rstrip('?').split('/')[-1] for _,g in groups if not g.startswith('#') and g != '??']
         original = [n for line in rows(T/f'no{doc}_groups.txt') if line and not line.startswith('#') for n in line.split()]
         assert nums == original, doc
+        raw_path = ROOT / 'readings' / f'key_output_{doc}.txt'
+        mechanical = by_line(doc, groups, key)
+        if '--write' in sys.argv:
+            raw_path.write_text(mechanical, encoding='utf-8')
+        assert mechanical == raw_path.read_text(encoding='utf-8')
         pos = 0
         count = Counter()
         for span in (r for r in spans if r['doc'] == doc):
