@@ -37,19 +37,28 @@
  "system": {
   "types": [
    "homophonic",
-   "nomenclator"
+   "nomenclator",
+   "syllabic"
   ],
-  "summary": "Sign cipher of digits (8, 1, 5, 7, 4, 0, 3, 9 most frequent) and cursive letter-like signs (n, m, o, b, z, y, u, a big-loop sign, a dotted circle) between clear Italian passages; small superscript letters (o, m, w, s, n, so) over some signs, not consistent per sign. About 70 distinct base shapes as transcribed (inflated by transcription noise). Homophony likely, not shown.",
+  "summary": "Gabbrielli key 24 (1486, Piero Capponi; Yale Ilardi reel 58 frame 58-28): a homophonic substitution alphabet (2-3 homophones for vowels a, e, i, o, u/v) combined with doubles/digraphs, a syllabary marked by letter-like superscripts over base digits and cursive shapes (e.g. marked g, 8, y, m, x families), and a small nomenclator (PAPA, RE FERRANDO, DUCA, CARDINALE, SIGNORIE VOSTRE, non, che, et) plus nine unattested signs not on frame 58-28. The earlier 18 Dec estimate of roughly 70 distinct base shapes with inconsistent superscripts reflected pre-key transcription noise at 1272 px.",
   "symbol_kind": "digits and symbols",
   "distinct_symbols": 72,
   "diacritics": {
-   "used": "unknown"
+   "used": true,
+   "note": "Letter-like upper marks select syllables and doubles in Gabbrielli key 24 (e.g. marked g and 8 families)."
   },
   "homophones": {
-   "used": "unknown"
+   "used": true
   },
   "nomenclator": {
-   "present": "unknown"
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "names"
+   ]
   },
   "nulls": {
    "present": "unknown"
@@ -69,13 +78,16 @@
    "key from archive",
    "cleartext context"
   ],
-  "attack": "ciphertext-only",
-  "human_role": "None on the cipher; a coordinator agent assigned the target and the transcription route.",
+  "attack": "key from archive",
+  "human_role": "None on the cipher in the 18 Dec session; a coordinator agent assigned the target and the transcription route. In the 19 Dec contribution, fauxnatty made 25 human decisions in the pre-key V11-V26 audit (verso_v11_v26_audit.tsv; 27 other rows marked AI_CONSENSUS_HIGH by Google Gemini), personally checked seven specific doubtful image crops in the second reading (crop_check.tsv), and made a non-specialist handwriting comparison favouring Capponi; the external key comparison, replays, full-page readings and PR packaging were performed by OpenAI Codex, Google Gemini and Claude Opus 5.5, and the rest of the 52-line reading has not been checked by a person.",
   "first_date": "2026-12-18",
-  "last_date": "2026-12-18",
+  "last_date": "2026-12-19",
   "models": [
-   "Claude Opus (solving)",
-   "Claude Sonnet (transcription subagent)"
+   "Claude Opus (18 Dec solving)",
+   "Claude Sonnet (18 Dec transcription subagent)",
+   "OpenAI Codex (18 Dec pre-key transcription; 19 Dec visual key 24 comparison and replay)",
+   "Google Gemini (18 Dec ASFi negative key checks; 19 Dec V11-V26 paleography audit and combined PR packaging/verification)",
+   "Claude Opus 5.5 (19 Dec second full-page key-24 reading and cross-comparison)"
   ]
  },
  "solution": [
@@ -222,13 +234,109 @@
    ],
    "what": "Shape-by-shape comparison of line v15 with the key LXXII 184/188 alphabet (img/cmp_v15_k184.jpg): the letter's commonest groups (double-bowl uu sign, hanging triangle, 'n o b') have no counterpart; the shared shapes give 'iirussi?ecc r' (184) and 'fe?uppdfaccb' (179). The 10/11/16 name-code test could not be run in context. Stopped: blocked on legibility at 1272 px.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "technique": [
+    "other"
+   ],
+   "what": "Compared the existing doc. 216 crops directly with Gabbrielli keys 21, 22 and 24 (OpenAI Codex). Key 24 contains the distinctive marked syllables and reads coherent fragments on both sides. Applied it to the unchanged pre-key transcription before key-guided review, then inspected all 52 line crops; preserved candidate and direct-only replays, with no new values inferred from plaintext in this first pass (pre-key V11-V26 tightening audited by Google Gemini with 25 human decisions and 27 AI_CONSENSUS_HIGH rows in verso_v11_v26_audit.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "technique": [
+    "other"
+   ],
+   "what": "Second full-page eye reading with Gabbrielli key 24 (Claude Opus 5.5, attempt_fauxnatty/second_reading/): 1,814 initial signs (1,471 clear in key, 324 doubtful, 19 clear unknown) using 118 sheet entries (correcting plain 6 = dr vs Codex's 6 = de), one context-inferred syllable (X2 = fi* on R05), and nine unexpanded unknown signs. Cross-comparison with Codex's key_guided_decipherment.txt across 49 shared cipher lines agrees on 93.9% of Codex's 561 settled letters (wrong-line baseline 31.4% mean / 40.5% max) and 68.4% of all 2,516 letters (27.0% / 33.1%); five cross-check corrections (V16, V17, V19, V21, V25) recorded in corrections.tsv and applied in decoded_corrected.txt (1,817 signs) and reading.md. Seven specific doubtful spots personally checked on crops by fauxnatty (crop_check.tsv); rest of reading unchecked by a person. Combined package assembled and verified by Google Gemini.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
-  "key": "none",
-  "method": "not solved",
-  "verification": [],
-  "method_basis": "No key recovered and no external key matched; two blind readers agree on 40% of signs at the only online resolution (1272 px), too few for a ciphertext-only solve. Lead: enriched digit pairs 10, 11, 12, 13, 16 match key LXXII 184's name codes (Papa, Re di Napoli, Viniziani, Fiorentini, Duca di Calabria)."
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "verification": [
+   "key confirms"
+  ],
+  "method_basis": "Gabbrielli key 24 (Yale Ilardi reel 58, frame 58-28, 1486) visually matches the sign families and gives readable passages across both sides. Frozen pre-key tokens yield Italian (including FACTO SI PIGLI) without token edits. A separate full-page eye reading (attempt_fauxnatty/second_reading/) agrees on 93.9% of the first pass's 561 settled letters (vs 31.4% wrong-line baseline) and reads connected Italian across the clearer lines (R03, R05-R12, R16-R21, V01-V07, V10, V12-V13, V15-V17), including Sarzana, the Chapter of Bagnolo, the Cardinal of Sant'Angelo, the Bishop of Alessandria and Lord Ludovico. Retained as not read because the worn lines (R13-R15, R22-R26, V23-V26) remain mostly unread and full human paleographic verification is pending.",
+  "key_file": [
+   "attempt_fauxnatty/key_gabbrielli24.tsv",
+   "attempt_fauxnatty/second_reading/key24.tsv"
+  ],
+  "key_evidence": "Gabbrielli key 24, Piero Capponi 1486; https://doi.org/10.60600/YU/XKVOWE/LGEOEA. Both the frozen first-pass key table (noting erratum 6 = de for sheet dr) and the second-reading key table (6 = dr, plus one context-inferred syllable X2 = fi* and nine unexpanded unknown signs) are in attempt_fauxnatty/.",
+  "contribution": [
+   "transcription"
+  ],
+  "texts": [
+   {
+    "doc": "map72_216",
+    "label": "Recto and verso, provisional key-guided replay (first pass, Codex)",
+    "transcription": "attempt_fauxnatty/key_guided_transcription.txt",
+    "decryption": "attempt_fauxnatty/key_guided_decipherment.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "note": "Candidate values are bracketed; direct-only replay and exact frozen-source span audit are alongside this file. Retains frozen key table erratum 6 = de (sheet: dr, 19 tokens across 14 lines). No continuous prose reading or translation is claimed."
+   },
+   {
+    "doc": "map72_216",
+    "label": "Recto and verso, second full-page eye reading (Claude Opus 5.5)",
+    "transcription": [
+     "attempt_fauxnatty/second_reading/signs_recto.txt",
+     "attempt_fauxnatty/second_reading/signs_verso.txt"
+    ],
+    "decryption": "attempt_fauxnatty/second_reading/decoded_corrected.txt",
+    "reading": "attempt_fauxnatty/second_reading/reading.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "note": "Not blind (shared key sheet and a few first-pass phrases seen beforehand; first-pass files unopened until after initial freeze). Uses 6 = dr, one context-inferred syllable (X2 = fi* on R05), and five cross-check corrections (V16, V17, V19, V21, V25 in corrections.tsv, applied in both decoded_corrected.txt and reading.md; initial decode preserved in decoded.txt). Seven doubtful spots checked personally on crops by fauxnatty (crop_check.tsv); R02 X1, R07 NU, and the rest of the 52-line reading remain unchecked by a person."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Worn and creased passages (R13-R15, R22-R26, V23-V26 and recto fold)",
+    "blocker": "illegible",
+    "detail": "Mostly unread at the 1272x1795 server maximum (first pass: 295 unassigned, 76 unsegmented gaps; second reading corrected: 326 doubtful signs). Requires higher-resolution photography or physical inspection at ASFi."
+   },
+   {
+    "item": "Nine unattested signs (X1, NU, BOXE, LOOP, LOOP2, K, H~, M~, L~) and context-inferred X2 = fi* on R05",
+    "blocker": "open-codes",
+    "detail": "Absent from Yale frame 58-28; frame 58-29 begins key 25 (1492). Requires another copy of key 24 or a glossed sister letter (e.g. MAP XLIII docs 10 and 12)."
+   },
+   {
+    "item": "Full human paleographic verification of the 52-line reading",
+    "blocker": "workable",
+    "detail": "Only 25 pre-key V11-V26 tokens (verso_v11_v26_audit.tsv) and 7 doubtful spots (second_reading/crop_check.tsv) have been checked personally by fauxnatty; R02 X1, R07 NU, and the rest of the 52 lines remain AI-only."
+   },
+   {
+    "item": "Sender, Duke, and exact date (ASFi Dieci di Balia, Responsive 36, ff. 330r, 352r, 362r)",
+    "blocker": "needs-physical-access",
+    "detail": "ASFi lists doc. 216 as anonymous and undated; Piero di Gino Capponi (May-June 1486) is provisional. Responsive 36 folios are not digitized online."
+   }
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Piero Capponi 1486 cipher as copied in Gabbrielli key 24; Yale Dataverse frame 58-28.",
+    "source": "https://doi.org/10.60600/YU/XKVOWE/LGEOEA"
+   },
+   {
+    "who": "mcbratney",
+    "role": "pointer",
+    "note": "Notes of 2 December 2026 naming Gabbrielli key 24 as the probable key for MAP XLIII docs 10 and 12.",
+    "date": "2026-12-02",
+    "source": "research/vetting_2026-12-02_mcbratney_loose_ends/"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "transcription",
+    "note": "AI-assisted pre-key transcription, key 24 comparison and replay (OpenAI Codex), V11-V26 paleography audit and packaging (Google Gemini), second full-page key-24 reading and cross-comparison (Claude Opus 5.5), and human check of 25 V11-V26 audit entries and seven crops.",
+    "date": "2026-12-19",
+    "published": false
+   }
+  ]
  }
 }
