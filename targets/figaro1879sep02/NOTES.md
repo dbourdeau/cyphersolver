@@ -13,10 +13,10 @@ Daniel Navarro Leiva (`daniel-navarro-leiva`) published a proposed reading of th
 - `996` (position 10, `crops/notice_5853.jpg`) - read: `[q]ue`; checked: image, decode; position 10 prints digit `9` (`u`) instead of plaintext letter `q`, a standard typesetter confusion between `9` and `q`, faithfully transcribed as `9` and marked `[q]ue` in `reading.md`.
 
 ## Escalation
-1. **siblings**: Cross-verified across four 1879 L. R. G. notices (`5849`, `5851`, `5853`, `5856`), documenting the `0=m` (Aug 16) to `0=l` (Aug 29 onward) shift.
-2. **clear-pages**: No accompanying plaintext key or solution appears on the newspaper page.
-3. **known-keys**: Matches the 1879–1882 L. R. G. digit-substitution table (`0–9` for high-frequency letters, consonants in clear).
-4. **print**: Directly verified from Didier Müller's Gallica facsimile crop archived in `crops/notice_5853.jpg`.
-5. **key-rebuild**: Independently rebuilt from ciphertext-only via French character-trigram simulated annealing and confirmed by 5,000-trial permutation control (0 exceedances).
-6. **retry**: Mechanical replay via `docs/_replay.py figaro1879sep02 --check` reproduces with `unmarked 0 (0.0%)`.
-7. **physical**: No archival visit required; the Gallica print crop is fully legible.
+- [x] siblings: Cross-verified across four 1879 L. R. G. notices (`5849`, `5851`, `5853`, `5856`), documenting the `0=m` (Aug 16) to `0=l` (Aug 29 onward) shift.
+- [x] clear-pages: No accompanying plaintext key or solution appears on the newspaper page.
+- [x] known-keys: Matches the 1879–1882 L. R. G. digit-substitution table (`0–9` for high-frequency letters, consonants in clear).
+- [x] print: Directly verified from Didier Müller's Gallica facsimile crop archived in `crops/notice_5853.jpg`.
+- [x] key-rebuild: Independently rebuilt from ciphertext-only via French character-trigram simulated annealing and confirmed by 5,000-trial permutation control (0 exceedances).
+- [x] retry: Mechanical replay via `docs/_replay.py figaro1879sep02 --check` reproduces with `unmarked 0 (0.0%)`.
+- [n/a] physical: No archival visit required; the Gallica print crop is fully legible.
