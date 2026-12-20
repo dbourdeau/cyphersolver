@@ -396,6 +396,36 @@
         "image_quality": "good",
         "notes": "17 cipher lines transcribed sign by sign from 1:1-3x crops before decoding; not frozen. Second copy of the same text: the cipher postscript of R9651 f. 278r-v, compared afterwards (R9655_vs_R9651.md)"
       }
+    },
+    {
+      "id": "R9643",
+      "read": "not read",
+      "shelfmark": "RAH, Signatura 9/26, f. 189-191 (DECODE R9643)",
+      "date": "23 Oct 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 5,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 2884,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9643_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size images fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "134 cipher lines (ff. 189r-191r) transcribed sign by sign by an AI agent from 1:1 strips before decoding; not frozen. Clear date 'en venecia a xxiij de otubre de dxxij' and postscript 'Somos a xxviij del dicho y es treslado de otra embiada por via de genoua' (R9643_clear.txt). Duplicate of R9640 (22 Oct, ff. 139r-141r): the same text."
+      }
     }
   ],
   "system": {
@@ -1067,6 +1097,24 @@
         "contextual inference",
         "key-structure hypothesis"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9643 (23 Oct 1522, ff. 189r-191r, CSP 491) transcribed sign by sign by an AI agent from the DECODE images in the main checkout's img/ (fetched 23 Oct 2026): 134 cipher lines, 2,884 tokens (R9643_signs.txt), 45 shapes marked doubtful; new labels cf, iT, p, p=, b=; clear words and postscript in R9643_clear.txt. Not frozen.",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9643 decoded with dec2026/decode_signs2.py (decode_signs.py's table plus cf = a, iT = r, z3, Qc, Pcap; R9643_decode.txt) and read (R9643_reading.txt, R9643_en.md): 703 of 1,186 cipher words sure (59.3%), the duplicate of R9640 (22 Oct). Under 60%: decoded, not read, not counted; the letter stays counted once, by R9640's 712/1,200. CSP 491 (galleys in England, Centurione, 15,000 infantry, 150,000 ducats, Provence and Lyon, Hesdin) agrees in gist.",
+      "technique": [
+        "manual reconstruction"
+      ]
     }
   ],
   "outcome": {
@@ -1520,6 +1568,34 @@
           "note": "R9655_reading.txt read as Spanish sentences line by line from a sign transcription decoded with key_codes.tsv (tac = escrive entered this day from R9651's clear copy of the same sentence): 102 sure, 38 probable, 6 probable after one relabelled sign, 2 restored, 9 unresolved of 157 cipher words = 65.0% sure. Every sentence builds ('que mudasen este nuncio y que verna en su lugar un Albergate'; 'por aqui dizen muy publicamente este embaxador de Francia y los que son de aquella parte que antes de fiestas de Navidad seran franceses en Italia'); the holes are look-alike spelled words, five open code groups (lud, tab, yob, nag, zub) and three short runs. Checked against the second copy in R9651 f. 278r-v (R9655_vs_R9651.md) and Bergenroth's abstract (CSP 500)."
         },
         "note": "Counted as one text with R9651's postscript (the same text in two copies, counted once, as R9614 with R9613). R9651's 8 November letter itself is not read. Image from the main checkout's img/ (fetched 23 Oct 2026); on 20 Dec 2026 DECODE's filesrv returned its forbidden placeholder to a script."
+      },
+      {
+        "doc": "R9643",
+        "label": "R9643, Venice, 23 Oct 1522, sealed 28 Oct (RAH Salazar 9/26 ff. 189r-191r; = R9640)",
+        "transcription": [
+          "R9643_signs.txt",
+          "R9643_clear.txt"
+        ],
+        "decryption": [
+          "R9643_decode.txt"
+        ],
+        "reading": "R9643_reading.txt",
+        "translation": "R9643_en.md",
+        "state": "decoded, not read",
+        "language": "es",
+        "summary": "Sánchez to Charles V: the Venetian galleys held in England, the French party's majority at Venice, the English ambassador's complaint to the Signory and its answer; the Venetians' letter to the Pope about the imperial troops in the Ghiara d'Adda; Geronimo Adorno's plan brought by Geronimo Centurione (an army in Italy of 15,000 foot, 5,000 each Spaniards, Germans and Italians, under Pescara or Prospero, England to pay 150,000 ducats, to invade Provence and take Lyon) and the talks with the English ambassador; Hesdin, the Turk and Rhodes. The duplicate of R9640 (22 Oct); CSP Spain 2 no. 491 has the gist.",
+        "cipher_words": 1186,
+        "holes": 483,
+        "read_share": 0.593,
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9643_reading.txt read line by line from R9643_decode.txt (dec2026/decode_signs2.py, key_codes.tsv of 20 Dec 2026): 703 sure, 125 probable, 190 probable after one relabelled sign, 3 restored, 165 unresolved of 1,186 cipher words = 59.3% sure. Most sentences build (the galleys in England, the English ambassador and the Signory, Adorno's plan, the 15,000 infantry); 189r.17-18, .22-23, .26-27, 189v.09-13, 190v.26-191r.01 do not. The relabel classes (9 as y, q as l, t4 as a, cf as e, p= as o, b= as x) are systematic and point at the transcription's labels, which need a person's sign check. Under 60% sure: decoded, not read, and not counted; in any case the duplicate of R9640, which is counted once for the letter. R9640's reading was used only to choose between values the signs allow. Checked against Bergenroth's abstract (CSP 491) for sense only."
+        },
+        "note": "Counted once with R9640 (two copies of one letter; R9640's figure is the one counted). R9643 alone is under 60% sure, so it would not be counted in any case."
       }
     ],
     "key_file": [
