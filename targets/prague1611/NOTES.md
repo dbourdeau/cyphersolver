@@ -113,8 +113,9 @@ only, with no outside timestamp: rules 18:14:51, hash 18:14:55, the reader's bri
 to three letters, one edit for four to six letters, two for longer; confidence medium or high; not chosen from context
 alone). Five places agreed: **in, ins ("in dz"), es, disen, künftigen**, three from the letter forms alone and two (ins,
 künftigen) from the letter forms helped by context, which the rules allowed (they excluded context alone); they are
-now read (status `corrected`, the
-target's rule for a word the key misspells and the decipherment gives). Letter 3 went from 87 to **92 of 104 (0.885)**
+now counted with support from the clerk's text. For *in* (word 34), the key already gives *in* but
+a cipher sign is doubtful. The word table keeps `probable` for the cipher reading. The other four
+are `corrected` where the decipherment supplies a different spelling. Letter 3 went from 87 to **92 of 104 (0.885)**
 and the target from 343 to **348 of 360 (0.967)** (`scripts/words.py`). The same reader's blind transcription of the
 17 cipher words, put through the frozen table, closed none. `verification/blind_2026-12-18/score_prereg.py` rebuilds
 `SCORE.tsv` from `transcriptions/raw/blind_2026-12-18_L3.tsv`. Caveat: the exam below puts readers of this kind (an
@@ -274,6 +275,11 @@ mark (`replay.tsv`, `replay.json`).
   fold; checked the 41 exam lines on the image against Hurter's print and the key. No reader passed.
 - **18 Dec 2026**, an AI agent of ours (Claude Opus 5.5): this follow-up; the sign-by-sign check of letter 3's holes
   (`scripts/open_places.py`); the three corrections to letter 1's decipherment transcription, seen again on the image.
+
+- **20 Dec 2026**, editorial check for Andrew Beling (GPT-6). Aligned the English translation of
+  letter 3 with the twelve open places in the German and added the word numbers for comparison.
+  The earlier English note still described the fifteen doubts of 10 December. A separate AI reader checked the match against the German and the word table. The cipher,
+  decipherment, German text, scores and review history are unchanged.
 
 ## Transcription doubts
 - word after the struck "der" (letter 3, decipherment line 4; cipher line 4 "txl") - read: Herrn?, left open; checked: image, decode, transcription; a Kurrent H-like capital and "rn", read Herrn by the checking agent and both 28 Nov reviewers, not by the 9 Dec blind helper ("Grün?") nor the 18 Dec blind reader ("zum?", low, a Z-like capital); the key gives "scr", no German word. The 18 Dec blind reader read the cipher signs t-k-l (high), against t-x-l in the three earlier transcriptions; t-k-l gives "ser" (sehr), which fits "etliche ser wol darbey befinden"; one reading against three, so not counted.
