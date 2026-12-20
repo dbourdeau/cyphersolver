@@ -12,11 +12,10 @@ This independently verifies the reading of the "Obere Karte" proposed by Raimund
 - `3..` in `wiedersehn` (L08, `crops/right_margin_rot90.jpg`) - read: `h`; checked: image, decode; carries two dots (`h`), yielding the colloquial German contraction `wiedersehn`.
 
 ## Escalation
-
-- **siblings**: Directly cross-verified against companion postcard *Gruss aus Kematen* (catalogue 7261, `targets/haeupl1900kematen`), which uses the identical `1.`..`8..` digit-and-dot alphabet (differing only in encoding `ü` as `8...` in `grüst` rather than `7..."`).
-- **clear-pages**: No clear copy is needed; the postcard is completely read (25 of 26 physical line-words verbatim, 1 border-clipped final letter).
-- **known-keys**: The ternary digit-dot matrix is fully recovered and independently verified across both Maria Häupl cards.
-- **print**: Facsimile published online by Stadtarchiv/Stadtmuseum Innsbruck (`innsbruck-erinnert.at`).
-- **key-rebuild**: Complete for all 23 cipher signs appearing on this card.
-- **retry**: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
-- **physical**: Inspecting the physical postcard in the Kurt Klieber private collection could confirm whether a faint `8..` (`z`) after `6... 4. 1. 7.` on L06 lies underneath the printed floral border, and could supply the reverse address face for exact postmark dating.
+- [x] siblings: Directly cross-verified against companion postcard *Gruss aus Kematen* (catalogue 7261, `targets/haeupl1900kematen`), which uses the identical `1.`..`8..` digit-and-dot alphabet (differing only in encoding `ü` as `8...` in `grüst` rather than `7..."`).
+- [x] clear-pages: No clear copy is needed; the postcard is completely read (25 of 26 physical line-words verbatim, 1 border-clipped final letter).
+- [x] known-keys: The ternary digit-dot matrix is fully recovered and independently verified across both Maria Häupl cards.
+- [x] print: Facsimile published online by Stadtarchiv/Stadtmuseum Innsbruck (`innsbruck-erinnert.at`).
+- [x] key-rebuild: Complete for all 23 cipher signs appearing on this card.
+- [n/a] retry: Not needed; 5,000-permutation control passes with 0/5,000 exceedances.
+- [ ] physical: Inspecting the physical postcard in the Kurt Klieber private collection could confirm whether a faint `8..` (`z`) after `6... 4. 1. 7.` on L06 lies underneath the printed floral border, and could supply the reverse address face for exact postmark dating.
