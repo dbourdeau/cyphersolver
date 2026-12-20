@@ -1,6 +1,6 @@
 # François d'Aerssen to Villeroy, The Hague, 9 and 13 March 1607 (BnF fr. 15952)
 
-Status: read in part, open avenues (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test. Later the same day one unresolved run of 112 r31 was read on the scan as codes 46 par and 28 le prince Maurice: **1 155 of 1 285 sure (0.899), 9 March 724 of 812 (0.892)**, 13 March unchanged).
+Status: read in part, open avenues (both letters deciphered in 1607 by an interlinear gloss; our key, rebuilt from that gloss and validated on a page kept out of it, re-reads the cipher: 1 131 of 1 285 cipher words sure, 140 probable; Brice Dudout, 7 Dec 2026. Rare codes settled from the gloss and the order of the nomenclator on 20 Dec 2026, and every m the key does not give in the secretary's hand marked as a hole by maintainer decision the same day: 1 154 of 1 285 sure (0.898), 9 March 723 of 812 (0.890), 13 March 431 of 473 (0.911); the settled codes are not covered by the held-out test. Later the same day one unresolved run of 112 r31 was read on the scan as codes 46 par and 28 le prince Maurice: 1 155 of 1 285 sure (0.899), 9 March 724 of 812 (0.892), 13 March unchanged. Then each `{m}` sign was checked on the scan, blind with controls, by a Claude agent (not a person): 52 of the 57 `{m}` words are crossed q throughout and read: **1 207 of 1 285 sure (0.939), 9 March 776 of 812 (0.956)**, 13 March 431 of 473 (0.911) unchanged).
 
 ## Sources
 
@@ -82,7 +82,11 @@ the reading in nine places (inclinations, signast, general, Mais, sans, pas, les
 ## Transcription doubts
 
 - crossed q (113 r25 x1762, x1780) - read: qbar (m); checked: image (enlarged), decode; one stroke across both tails, "communi-" under the gloss "communiqueray".
-- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: image, decode (image: contact sheets of 20 Dec 2026 cut from the openapi.bnf.fr scans at the transcription's x/y centres, the 45 q that match the gloss as m and 25 of the 139 that match as a, show a stroke across the tail on nearly all of the 45 and a plain tail on most of the 25, so the scan tells qbar from q, but this is not yet applied sign by sign or word by word and the 71 undecided were not looked at); the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Not re-checked sign by sign; the reading normalises it. Decode-based inventory 20 Dec 2026 (`dudout/crossed_q_inventory_2026-12-20.tsv`): of 255 q, 45 match the gloss as m, 139 as a, 71 undecided; the image check of the 45 + 71 is open (Gallica not reachable from that session).
+- q in the secretary's hand (views 112-114, many places) - read: q, value a, but m where the sense wants it (aaec = avec, aent = ment); checked: image, decode (image: contact sheets of 20 Dec 2026 cut from the openapi.bnf.fr scans at the transcription's x/y centres, the 45 q that match the gloss as m and 25 of the 139 that match as a, show a stroke across the tail on nearly all of the 45 and a plain tail on most of the 25); the crossed q was transcribed as plain q under the rule "a stroke through a tail is the decipherer's mark". Decode-based inventory 20 Dec 2026 (`dudout/crossed_q_inventory_2026-12-20.tsv`): of 255 q, 45 match the gloss as m, 139 as a, 71 undecided.
+- the 69 signs under the 68 `{m}` marks of the 9 March reading (views 112-114) - read: crossed q (qbar, m) at 64, cannot tell at 5; checked: image, decode (image check of 20 Dec 2026, section below; `dudout/crossed_q_check_2026-12-20.tsv`). By a Claude agent, not checked by a person. 52 words read; consentement (112 r17), secretement (113 r07), immediatement (113 r21, third m), mesmes (113 r27, first m) and ma (114 r01) keep `{m}`: at each the tail runs into the gloss line below and the stroke across it may be a gloss letter's.
+- 9 transcribed at 112 r04 x1727, r18 x856, r19 x1208, r26 x848, r30 x1300, r33 x1052, [9/q] at 114 r03 x976, koppa at 113 r30 x683 - read: crossed q (m); checked: image (enlarged, blind, 20 Dec 2026), decode (humeurs, longuement, importer, ample, comme, commissaire, m'en, comment). The transcription file is left as it was.
+- q missing from `a112.tsv` at the start of 112 r22 (before the 2 at x729) - read: plain q (a), so "ceste" + crossed q (112 r21 x1853) + q + "tiere" = matiere; checked: image (enlarged, after the blind pass), decode, gloss ("matiere"). The transcription file is left as it was.
+- two crossed q at 112 r36 x1076 and x1103 in "conformement" - read: m m, a doubled m of the encipherer ("conformmement"), normalised; checked: image (both crossed, blind), decode.
 - y/eta, 9/q, b/8, koppa/9 (16 places on 112-114) - read: as the shape review answered; checked: image (shape review, Brice Dudout), decode.
 - 82 (113 r20), 27 (112 r32), 28 (113 r35) - read: letters (b+t "obtenir", t+o "aussitost", t+e "sorte"), not codes; checked: image (20 Dec 2026: each pair written with the spacing of the letters around it, under the gloss obtenir, aussi tost, -rte que), decode; proposed by the model run.
 - "fa lle" (112 r28), "eaages" (118 r16) - read: unresolved; checked: image, decode (image of 20 Dec 2026: signs as transcribed, m q , f f hash and 3 = :3 Hbox o hash phi, the gloss above the second transcribed "chargera", probably charges, which the key does not give).
@@ -121,6 +125,10 @@ Image check of 20 Dec 2026 (below, Transcription doubts): the unresolved run "oe
 group 4 6 2 8, i.e. codes 46 par and 28 le prince Maurice under the gloss "par M. le prince Maurice": one unresolved word
 read. **Strict count now: 9 March 724 of 812 (0.892; unresolved 2), 13 March 431 of 473 (0.911), both 1 155 of 1 285
 (0.899; unresolved 4).** With every {m} word read the 9 March letter would be at 781 of 812 (0.962).
+
+Image check of the `{m}` signs (20 Dec 2026, section below): 52 of the 57 words read. **Strict count now: 9 March 776 of
+812 (0.956; 36 holes: 27 probable, 2 restored, 2 unresolved, 5 `{m}`), 13 March 431 of 473 (0.911), both 1 207 of 1 285
+(0.939).** The 9 March letter is over 95%; the target as a whole is not, because of the 13 March letter.
 
 Counted by subtraction from the table above: every word changed is a row of `dudout/holes_ledger_2026-12-20.tsv`
 (36 in the 9 March letter; 42 probable and 2 restored in the 13 March letter). Cross-check with a mark counter over the
@@ -170,11 +178,32 @@ frozen test with `tools/holdout/`. What supports them is the period decipherer's
 order of the nomenclator, not a measurement. Most of these values had been proposed by the model run of 7 Dec 2026
 (`dudout/nomenclator_model_proposals.tsv`); what is new is the rule, the check of every attestation, and the refusals.
 
+## Crossed-q image check (20 Dec 2026)
+
+Rule, written before any crop was looked at: every sign under a `{m}` mark of the 9 March reading is located by aligning
+the reading with the key's output sign by sign (`decryption_v4.txt` order, transcription x/y), cut from the full-resolution
+openapi.bnf.fr scan (3969 px wide, tiles stitched; the transcription's coordinates are at half scale) as an enlarged crop
+with no box or colour on the ink (a red tick in the white margin above and below marks the centre column), and judged
+crossed / plain / cannot tell; a stroke that may belong to a gloss letter is "cannot tell". Controls mixed in under random
+ids, judged before the key file was opened: q signs the key reads as a, chosen at random from the inventory rows that match
+the gloss as a (match_a >= 6, match_m <= 1), and m signs that are not targets (qbar transcribed at 112 r22 x1839 and
+113 r25 x1762, x1780; the q of "Mais" at 113 r06 x1626; qbar of Aerssen's own hand on views 116-118). Pass: no control
+judged the wrong way. A word is read only if every one of its `{m}` signs is crossed.
+
+- Round 1: 93 crops (69 targets, 14 a-controls, 10 m-controls). Round 2, after round 1 was unblinded: 20 crops, the four
+  targets whose crop was centred one sign to the left of the q (the transcription's x runs short there: 112 r10, r17,
+  r28, r30) re-cut one sign to the right, the five "cannot tell" re-cut larger, and 7 new a-controls and 5 new m-controls.
+- Controls: a 19 plain, 0 crossed, 2 cannot tell (of 21); m 14 crossed, 0 plain, 1 cannot tell (of 15). No control wrong:
+  passed. No target was judged plain.
+- Targets: 64 signs crossed, 5 cannot tell (all five overlapped by the gloss line below). 52 words read, 5 stay holes.
+- Crops in `img/crossed_q_check_2026-12-20/` (git-ignored); verdicts with positions in `dudout/crossed_q_check_2026-12-20.tsv`.
+- An AI check of the image by a Claude agent, not a person's; the verdicts have not been seen by anyone else.
+
 ## Access (20 Dec 2026)
 
 Later the same day, from a local session: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90609143/f112/full/200,/0/default.jpg`
 answers 200 by curl (gallica.bnf.fr's own IIIF answers 403). The images can be cropped by script for the crossed-q check
-from the x/y centres in `dudout/transcription/`; contact sheets were made that day (Transcription doubts), the word-by-word check was not run. archive.org full texts (`_djvu.txt`) also open by curl.
+from the x/y centres in `dudout/transcription/`; contact sheets were made that day (Transcription doubts), and later the sign-by-sign check (section above). `full/max` and `full/3969,` are capped (1984 and 1500 px wide); regions of up to 1500 px requested at their own size come at full resolution and were stitched. archive.org full texts (`_djvu.txt`) also open by curl.
 
 This session ran in a cloud container with no browser: Gallica (gallica.bnf.fr IIIF, openapi.bnf.fr), archive.org's
 data nodes, Delpher, DBNL and de-crypt.org were refused by its network proxy. No image was opened; the next session that
@@ -222,11 +251,22 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
    secretary's hand by rule R3), and the gloss gives "par M. le prince Maurice" at that place. Counted as one unresolved
    word read (9 March 724 of 812). The transcription file `a112.tsv` and `decryption_v4.txt` are left as they were.
 7. The crossed-q contact sheets are a check of the sign class, not of each word: no {m} word is unmarked on them.
+8. Later the same day the sign-by-sign image check (section "Crossed-q image check") was run blind with 36 controls, none
+   judged the wrong way: a `{m}` word is read where every one of its signs is a crossed q on the scan (52 words), and keeps
+   `{m}` where any sign cannot be told (5 words). 9 March 724 -> 776 of 812 (0.956), both 1 155 -> 1 207 of 1 285 (0.939).
+   This is an AI check of the image, not a person's; it is said so on the page and in the credits.
+9. Signs the transcription has as 9, [9/q] or koppa that are crossed q on the scan (8 places), the q missing at the start of
+   112 r22 (the a of matiere) and the doubled crossed q of 112 r36 (conformement) are read as seen; `a112.tsv`-`a114.tsv`
+   and `decryption_v4.txt` are left as they were (as in decision 6), and the corrections are listed under Transcription doubts.
+10. The target stays "read in part, open avenues": 0.939 overall, under 95% because the 13 March letter is at 0.911.
+    The 9 March letter (0.956) keeps the state "read in part" too: its 36 holes include 27 probable words (codes refused by
+    the settlement rule, garbled letter runs) that are not blocked from outside, so the read bar's "no gap untried / only
+    externally blocked pieces open" condition is not met.
 
 ## Remaining gaps
 
 - Codes refused by the settlement rule or still without a value: 38/~38 (nostre/nos, glossed "une" once), 61 (agens / gloss "aydes"), bare 77 at 118 r09, ~48 at 118 r17, 96, 47 (112 r15), bare 41 (117 r06, restored [Archiducs]), 11 (two minims), and single misfits (24 at 113 r21, 31 at 113 r27, 37 at 113 r03, 28 at 113 r35): about 12 cipher words - blocker: open-codes; one or two attestations each, and the gloss as transcribed disagrees or is silent.
-- Crossed q (m) in the secretary's hand on views 112-114: decode-based inventory made (45 q match the gloss as m, 139 as a, 71 undecided; `dudout/crossed_q_inventory_2026-12-20.tsv`); the sign-by-sign check on the image is not done - blocker: workable; needs the Gallica images, refused to the cloud session of 20 Dec 2026 but reachable by curl through openapi.bnf.fr IIIF from a local session (tested 20 Dec 2026). Since the maintainer decision of 20 Dec 2026 these 57 words are holes; checked on the image, those that are crossed q would count as read (9 March 0.962 if all are).
+- Five `{m}` words of the 9 March letter (consentement 112 r17, secretement 113 r07, immediatement 113 r21, mesmes 113 r27, ma 114 r01): one sign of each cannot be told crossed or plain on the scan - blocker: illegible; the tail of the q runs into the gloss line below and the stroke across it may be a gloss letter's, at full scan resolution (image check of 20 Dec 2026, `dudout/crossed_q_check_2026-12-20.tsv`); the other 52 `{m}` words were read on the scan.
 - Rare letter signs with one to three attestations (k, globe, longs, sz, pound, yogh, 4bar, ~k, ~7, chi, eszett) and garbled letter runs: most of the 42 holes of the 13 March letter (prennent un train, differemment, apparente, plausible, souverains, communication, esperer ...) - blocker: workable; each needs the enlarged image (openapi.bnf.fr IIIF, as above).
 - No other letter in this key is known; view 117 was the only page kept out of it, so the test is one page, and the codes settled on 20 Dec 2026 are not covered by it - blocker: no-key-material.
 
@@ -238,6 +278,7 @@ Delegated by Daniel Bourdeau to the coordinating session; no one was contacted.
 - [x] print: Vreede 1846 ends in November 1606 (checked empty, issue #1516); Van Deventer's *Gedenkstukken van Johan van Oldenbarnevelt* (archive.org gedenkstukkenva00devegoog and gedenkstukkenva00unkngoog, OCR text) searched 20 Dec 2026 for Villeroy, Aerssen, Cordelier, "huict mois" and March 1607: it prints Aerssen's letters to Oldenbarnevelt and the Neyen papers of the 1607 truce (nos. CXC-CXCVI), no letter of Aerssen to Villeroy; these two letters are not in it as far as the OCR shows.
 - [x] key-rebuild: key rebuilt by EM alignment on five views, one page kept out for the pre-registered test; rare codes settled on 20 Dec 2026 from the gloss, the initial-letter order of both series and the sense (section above).
 - [x] retry: unread groups retried with the key after the shape review (nine words changed); on 20 Dec 2026 every probable word retried against the settled codes (80 words now plain, `dudout/holes_ledger_2026-12-20.tsv`).
+- [x] image: on 20 Dec 2026 every `{m}` sign of the 9 March letter checked on the full-resolution scan, blind, with 36 controls (52 words read, 5 illegible; section "Crossed-q image check"). The rare letter signs of the 13 March letter were not looked at in this pass.
 
 ## Prior art
 
@@ -254,4 +295,4 @@ Document found, cipher and gloss transcribed, key rebuilt and validated, letters
 signs: planche de formes, Brice Dudout. Images: Source gallica.bnf.fr / BnF.
 
 20 Dec 2026: code-occurrence table, rare-code settlement, hole ledger and crossed-q inventory by a Claude agent in a
-maintainer session, from the files above (no image opened); not checked by a person. Later the same day, contact sheets of the crossed q and the reading of 112 r31 on the `openapi.bnf.fr` scans, by a Claude agent, not checked by a person.
+maintainer session, from the files above (no image opened); not checked by a person. Later the same day, contact sheets of the crossed q and the reading of 112 r31 on the `openapi.bnf.fr` scans, by a Claude agent, not checked by a person. Then the sign-by-sign crossed-q image check (blind, with controls) that read 52 `{m}` words: an AI check of the image by a Claude agent, not a person's.
