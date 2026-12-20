@@ -1,8 +1,9 @@
 # Filippo Maria Visconti to Francesco Sforza, cipher slips of Nov 1446 - Mar 1447 (BnF italien 1583, 1584)
 
 Status: read in part, written up 29 Oct 2026 (docs/visconti1446.html), revised the same day after merging a parallel
-session's work. Key matched from DECODE (R5323; a second copy is R1857 image 17): 15,033 of 16,637 cipher signs (90.4%)
-over 19 slips. Sixteen slips have a decipherment of the time or a later copy (all of ital. 1584 next to the slips;
+session's work and again on 20 Dec 2026. Key matched from DECODE (R5323; a second copy is R1857 image 17): 15,010 of
+16,637 cipher signs (90.2%) over 19 slips (14,991 = 90.1% before the 20 Dec pass on the same counting; the 29 Oct
+figure of 15,033 had counted the 42 closing-padding tokens of ff. 23/24 as read). Sixteen slips have a decipherment of the time or a later copy (all of ital. 1584 next to the slips;
 ital. 1583 ff. 110 and 136 in BnF ital. 1597); only ff. 130, 154 and 158 are deciphered with no clear text reached.
 f. 15 (key R5324) is targets/visconti1447/.
 
@@ -30,7 +31,7 @@ The blind readings of ff. 23/24, 72, 102 agree with those clear texts on 83-88% 
 | 1584 f. 30 / f. 31 | 9 Feb / dup. 24 Feb | R5323 | 95.5% / 96.6% | f. 29 later copy (of f. 31) | no, read with copy in view |
 | 1584 f. 36 / f. 37 | 12 Feb / dup. 25 Feb | R5323 | 98.4% / 98.8% | f. 38 contemporary decipherment; f. 35 later copy | no |
 | 1584 f. 64 / f. 65 | 6 Mar / dup. same day | R5323 | 96.9% / 98.9% | f. 63 later copy | no |
-| 1584 f. 72 | 7 Mar 1447 | R5323 | 86.1% (≈80% as sense) | f. 73 later copy | yes, checked after: 88.3% of words |
+| 1584 f. 72 | 7 Mar 1447 | R5323 | 88.6% (20 Dec 2026; was 86.1%) | f. 73 later copy | yes, checked after: 88.3% of words |
 | 1584 f. 83 | 11 Mar 1447 | R5323 | sample 8%, 91.2% | f. 84 contemporary decipherment; ff. 82r-v, 85r later copy: 99.2% | sample deciphered first |
 | 1584 f. 94 | 18 Mar 1447 | R5323 | sample 18%, 94.9% | f. 95 contemporary decipherment; f. 92 later copy: 98.5% | sample deciphered first |
 | 1584 f. 102 | 23 Mar 1447 (dup.) | R5323 | 94.2% | f. 103 contemporary decipherment; f. 101 later copy | in part (f. 103 used as a guide in the retry): 87.5% of words |
@@ -96,6 +97,27 @@ including the syllable signs ab, am, av, is, at, ar and the e homophones ÷ ·�
 
 ## Method / log
 
+- 20 Dec 2026 (pass on the gaps, this cloud session; no browser). **Images.** ital. 1583 is still not on Gallica:
+  the IIIF presentation manifests of the arks btv1b1003738N and btv1b1003739N (check characters computed) are ital.
+  1584, 1586, 1588-1605; ital. 1583 is not among them, and gallica.bnf.fr (search and viewer) closes the connection to
+  scripts, so the remaining route is a browser search of Gallica or the BnF microfilm MF 16151. The DECODE slip images
+  are served without login (`decrypt-custom/filesrv/?file=IMG_...`; the record's image list needs it): 8-bit greyscale,
+  1,639-1,938 px wide, 11-13% mid-tones, so not binarized as said before, but low resolution. f. 110 verso line 1 (the
+  run "fino a guerra finita in ogni") looked at at 6x with the copy beside it: the signs touch and a stroke runs through
+  them; nothing could be segmented. R7904 image 2 shows the last line of the f. 131 translation ("Data Mediolani die
+  vigesimo quinto novembris mille quadri[gentesimo ...]") at its top edge: f. 131 exists next to the slip, only that
+  line is on the image. **Crib pass** (`texts/crib_fill.py`): each ital. 1584 slip aligned with its clear text; an unread
+  run is settled only when its signs, with values each sign has at least twice elsewhere in the series, spell the clear
+  letters exactly and the four tokens either side align. 17 tokens in f. 72 and 1 in f. 24 settled (marked `{c}` in the
+  token files); the candidates in ff. 5 and 83 were rejected on inspection. What is left in ital. 1584 is mostly the
+  closing padding groups and places where the copies' spelling differs from the cipher. **Name sign <** (f. 72 L9, "li
+  facti del Duca de Ferara et del <"): the cipher slip f. 83 has the same sign in L19 ("el facto del <", seen on the
+  full-size Gallica canvas 80), and its later copy f. 82v writes "del S." there with < drawn in the margin and a later
+  pencil gloss "di Faenza"; Pusterla's letter from Ferrara of 7 Mar 1447 (targets/barbavara1447, copy f. 70) is about
+  the Duke of Ferrara paying the expense of "the Magnificent Lord Guidemo" and a letter to the lord of Faenza.
+  So < = the lord of Faenza (in 1447 a Manfredi; which one is not checked here), read in f. 72. **Recount:** the 42 tokens valued `{null:pad}` in ff.
+  23/24 are now counted as nulls like the rest (they had been counted as read).
+
 - 29 Oct 2026, worker F (subagent): **f. 130 (25 Nov 1446) 88.2%** of non-null tokens, re-transcribed (worker D's raw rows
   dropped left-margin signs): brief to "the Magnificent Messer Federico", Sforza's brief of 14 Nov brought by Perino da
   Cotignola, Cosimo de' Medici's goodwill, the Duke begs Sforza to come at once. **f. 158 (Cusago 31 Dec 1446) 89.4%**:
@@ -149,17 +171,24 @@ including the syllable signs ab, am, av, is, at, ar and the e homophones ÷ ·�
   checked on f. 8/9 line 1.
 
 ## Remaining gaps
-- f. 110 (1 Nov 1446): 292 of 2,689 non-null signs unread, 231 of them on the cramped verso where signs run together - blocker: illegible; binarized DECODE image, ital. 1583 not digitised (microfilm MF 16151); the 1597 copy gives the sense of the gaps
-- f. 154 (12 Dec 1446): parts of 14 lines (19.6% of non-null signs) - blocker: illegible; same DECODE resolution, page bent; two baseline-tracked passes done
-- ff. 130, 158: scattered stretches that give values but no words (11.8%, 10.6%) - blocker: illegible; DECODE images, no copy in ital. 1597; f. 131 (translation of f. 130) not digitised
-- f. 72: the name sign < (L9, "li facti del Duca di Ferrara et del [<]"), its only use in the series - blocker: no-key-material; both key copies (R5323 and R1857 image 17) leave its heading blank, the later decipherment f. 73 leaves a blank with < copied in the margin, and no other slip or clear text uses it. (The other name sign of f. 72, est, is read: the key labels it "S. Malatesti" and f. 73 has "li S.ri Malatesti" at that point; checked 6 Nov 2026)
-- ital. 1583 f. 145 (1 Dec 1446) and the translation f. 131 - blocker: needs-physical-access; not on DECODE, ital. 1583 not digitised (BnF AeM record: microfilm MF 16151; btv1b10033686w is ital. 1587); a 19th-c. copy of f. 145 is ital. 1597 canvas 160
+- f. 110 (1 Nov 1446): 292 of 2,689 non-null signs unread, 231 of them on the cramped verso where signs run together - blocker: illegible; the DECODE image (greyscale, about 1,750 px across the leaf) is the only image: ital. 1583 is not on Gallica (checked again 20 Dec 2026), microfilm MF 16151; the verso re-examined at 6x on 20 Dec 2026; the 1597 copy gives the sense of the gaps, not the signs
+- f. 154 (12 Dec 1446): parts of 14 lines (19.6% of non-null signs) - blocker: illegible; same DECODE image quality, page bent; two baseline-tracked passes done
+- ff. 130, 158: scattered stretches that give values but no words (11.8%, 10.6%) - blocker: illegible; DECODE images, no copy in ital. 1597; f. 131 (translation of f. 130) not digitised (only its last line shows on DECODE R7904 image 2)
+- f. 110 recto: the name sign ∿ð+ (2 uses: "de li [∿ð+] del facto de li Venetiani", "la provisione medesma che ve dano li [∿ð+]") - blocker: no-key-material; both key copies (R5323, R1857 image 17) leave its heading blank and the 1597 copy leaves a blank marked "V+"; the context suggests a power paying Sforza (the Florentines?), not counted
+- ital. 1583 f. 145 (1 Dec 1446) and the translation f. 131 - blocker: needs-physical-access; not on DECODE, ital. 1583 not on Gallica (BnF AeM record: microfilm MF 16151; btv1b10033686w is ital. 1587; the arks of ital. 1584-1605 probed 20 Dec 2026 do not include it); a 19th-c. copy of f. 145 is ital. 1597 canvas 160
+
+Closed 20 Dec 2026: the name sign < of f. 72 (lord of Faenza, from f. 83 and its copy, see the log). Not listed as a
+gap: the scattered holes left in the ital. 1584 slips (about 320 tokens, most of them closing padding groups after the
+title and places where the clear copies spell differently); these slips are read from their decipherments of the time
+or later copies, and the holes could still be taken down by a sign-by-sign re-read on the full-size Gallica canvases.
+ff. 83 and 94 are transcribed as samples only (274 and 223 tokens of about 2,700 and 1,300); the rest is mechanical
+alignment with their copies.
 
 ## Escalation
 - [x] siblings: all 21 slips of the series mapped (ital. 1583, 1584); duplicates read side by side (ff. 23/24, 30/31, 36/37, 64/65)
 - [x] clear-pages: decipherments ff. 6, 9, 25, 103 and copies ff. 29, 35, 63, 73, 82/85, 92 transcribed and compared; ff. 38, 84, 95 identified as decipherments; ital. 1597 canvases 116-182 and ital. 1598 checked for copies of the 1446 slips (ff. 110, 136, 145 found); f. 16 belongs to f. 15 (visconti1447)
-- [x] known-keys: the 15th-c. keys of ASMi cart. 1597 (R5301-R5340) read by heading; R5323 fits, R5324 does not (it reads f. 15); R1857 image 17 is a second copy of R5323, images 11 and 19 do not fit; 6 Nov 2026: the name sign < of f. 72 checked on both copies of the key (blank heading in R5323 and R1857 image 17), in f. 73 (blank) and on every other slip's tokens (no other use): no source gives it a value
+- [x] known-keys: the 15th-c. keys of ASMi cart. 1597 (R5301-R5340) read by heading; R5323 fits, R5324 does not (it reads f. 15); R1857 image 17 is a second copy of R5323, images 11 and 19 do not fit; 6 Nov 2026: the name sign < of f. 72 checked on both copies of the key (blank heading in R5323 and R1857 image 17), in f. 73 (blank) and on every other slip's tokens (no other use among the transcribed tokens); 20 Dec 2026: found in the untranscribed part of f. 83 (L19), whose copy f. 82v gives "S." and the gloss "di Faenza"
 - [x] print: Mazzatinti 1883/1887; Osio, Documenti diplomatici III (1872); Tomokiyo's Cryptiana; web search: none prints the Duke's letters; Cerioni 1970 covers the later Sforza keys
 - [x] key-rebuild: name signs (Cosimo, Marchese di Mantova, Dux Mediolani) and homophones added from use (texts/key_additions_A-H.md, peer/working_key.md); LM lattice decoder for the glyph classes the scans merge failed its control on f. 136 (peer/lattice.py)
-- [x] retry: ff. 23, 24, 102 re-read (worker E, 84-92% -> 94-97%); f. 154 re-transcribed on traced baselines (72.8% -> 80.4%); f. 110 second recto pass and verso show-through removal (38.7% recto -> 39.2%; verso 0 -> 15.0%)
+- [x] retry: ff. 23, 24, 102 re-read (worker E, 84-92% -> 94-97%); f. 154 re-transcribed on traced baselines (72.8% -> 80.4%); f. 110 second recto pass and verso show-through removal (38.7% recto -> 39.2%; verso 0 -> 15.0%); 20 Dec 2026: crib pass of every ital. 1584 slip against its clear text (`texts/crib_fill.py`, 18 tokens settled), f. 110 verso line 1 at 6x (nothing segmentable), name sign < identified from f. 83
 

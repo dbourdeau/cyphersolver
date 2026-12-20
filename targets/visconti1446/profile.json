@@ -287,7 +287,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "929 tokens, 20 nulls, 44 unread; 95.2% of non-null tokens read"
+    "notes": "929 tokens, 49 nulls (29 of them closing padding), 43 unread (1 settled from the clear text f. 25, 20 Dec 2026); 95.1% of non-null tokens read"
    },
    "read": "read"
   },
@@ -323,7 +323,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "986 tokens, 26 nulls, 31 unread; 96.8% of non-null tokens read"
+    "notes": "986 tokens, 39 nulls (13 of them closing padding), 31 unread; 96.7% of non-null tokens read"
    },
    "read": "read"
   },
@@ -575,7 +575,7 @@
     "by": "llm from images",
     "source": "Gallica IIIF full-size canvas",
     "image_quality": "good",
-    "notes": "713 tokens, 10 nulls, 98 unread; 86.1% of non-null tokens read"
+    "notes": "713 tokens, 10 nulls, 80 unread (17 settled from the later copy f. 73 and the name sign < identified from f. 83, 20 Dec 2026); 88.6% of non-null tokens read"
    },
    "read": "read in part"
   },
@@ -876,6 +876,46 @@
    "kind": "literature search",
    "what": "Osio, Documenti diplomatici tratti dagli archivj milanesi III (1872) prints agents' reports, Sforza to the Duke of 12 Dec and the Pusterla procuration of 22 Dec 1446, none of the Duke's cipher letters.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Looked again for ital. 1583 on Gallica: the IIIF presentation manifests of the arks btv1b1003738N/1003739N (with computed check characters) are ital. 1586, 1588-1605 and 1584; ital. 1583 is not among them and the Gallica search is behind a bot check (connection closed to scripts). The DECODE slip images (R7902-R7915, served without login) are 8-bit greyscale of about 1,650-1,950 px width (11-13% mid-tones), not binarized; no better image of ital. 1583 was found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "f. 110 verso, line 1 (the crowded run \"fino a guerra finita in ogni\") re-examined at 6x on the DECODE image with the 1597 copy as crib: the signs touch and are struck through by a stroke; no segmentation could be seen, so nothing was counted.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "texts/crib_fill.py: global alignment of each ital. 1584 slip with its clear text; an unread run is settled only when every sign takes a value it has at least twice elsewhere in the series and the run spells the clear letters exactly, with the four tokens either side aligned. Settled 17 tokens in f. 72 (da Pesaro, parira o, contribuire, et nui, che l, voglati da nui) and 1 in f. 24; candidates in ff. 5 and 83 rejected on inspection. Most of the remaining ital. 1584 holes are the closing padding groups or spelling variants of the copies.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching",
+    "contextual inference"
+   ],
+   "what": "Name sign < (blank heading in both key copies): the cipher slip f. 83 has it in L19 (\"el facto del <\", seen on the full-size Gallica canvas 80), where the later copy f. 82v writes \"S.\" with < drawn in the margin and a later pencil gloss \"di Faenza\"; Pusterla's letters from Ferrara of 7 Mar 1447 (barbavara1447, copy f. 70) concern the expense of \"the Magnificent Lord Guidemo\" and a letter to the lord of Faenza. f. 72 L9 \"li facti del Duca de Ferara et del <\" read as the lord of Faenza.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Recount: the 42 closing-padding tokens of ff. 23/24 (value {null:pad}) had been counted as read; counted as nulls now, as every other null. Fraction read 14,991/16,637 (90.1%) before this pass and 15,010/16,637 (90.2%) after, on the same counting.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -900,9 +940,9 @@
    "sender or date identified"
   ],
   "key": "not applicable",
-  "fraction_read": 0.904,
+  "fraction_read": 0.902,
   "fraction_read_method": "measured",
-  "fraction_read_source": "texts/f*_tokens.tsv, all cipher tokens of the 19 slips (nulls counted as not read; ff. 83 and 94 sampled)",
+  "fraction_read_source": "texts/f*_tokens.tsv, all cipher tokens of the 19 slips (nulls, closing padding included, counted as not read; ff. 83 and 94 sampled)",
   "verification": [
    "contemporary decipherment",
    "independent clear copy",
@@ -911,7 +951,7 @@
   ],
   "first_break": false,
   "provenance": "project",
-  "notes": "16637 tokens transcribed, 329 nulls, 1275 unread. Sixteen of the nineteen slips have a decipherment of the time or a later copy (ital. 1584 next to each slip; ital. 1583 ff. 110 and 136 in ital. 1597); only ff. 130, 154 and 158 are deciphered here with no clear text reached. ff. 110 and 136 were merged from a parallel session. f. 15 (key R5324) is written up as visconti1447.",
+  "notes": "16637 tokens transcribed, 371 nulls (42 of them the closing padding of ff. 23/24, counted as read before 20 Dec 2026), 1256 unread: 15,010 read (90.2%; 14,991 = 90.1% before the 20 Dec 2026 pass on the same counting). Sixteen of the nineteen slips have a decipherment of the time or a later copy (ital. 1584 next to each slip; ital. 1583 ff. 110 and 136 in ital. 1597); only ff. 130, 154 and 158 are deciphered here with no clear text reached. ff. 110 and 136 were merged from a parallel session. f. 15 (key R5324) is written up as visconti1447.",
   "credits": [
    {
     "who": "contemporary",
@@ -936,23 +976,23 @@
   ],
   "gaps": [
    {
-    "item": "f. 110 verso (1 Nov 1446): 231 signs run together on the binarized DECODE image (the 1597 copy gives the sense)",
+    "item": "f. 110 verso (1 Nov 1446): 231 signs run together on the DECODE image (low-resolution greyscale, about 1,750 px across the leaf; re-examined at 6x on 20 Dec 2026); the 1597 copy gives the sense but not the signs",
     "blocker": "illegible"
    },
    {
-    "item": "f. 154 (12 Dec 1446): parts of 14 lines",
+    "item": "f. 154 (12 Dec 1446): parts of 14 lines (same DECODE image quality, page bent)",
     "blocker": "illegible"
    },
    {
-    "item": "ff. 130, 158: scattered stretches",
+    "item": "ff. 130, 158: scattered stretches (DECODE images; no clear text reached)",
     "blocker": "illegible"
    },
    {
-    "item": "f. 72: the name sign < (one use; both key copies leave its heading blank, the later decipherment f. 73 leaves it blank; est is read as S.ri Malatesti from the key and f. 73)",
+    "item": "f. 110 recto: the name sign ∿ð+ (2 uses, \"de li [∿ð+] del facto de li Venetiani\", \"la provisione medesma che ve dano li [∿ð+]\"); both key copies leave its heading blank and the 1597 copy leaves a blank marked \"V+\"; the context suggests a plural power paying Sforza (the Florentines?), not counted",
     "blocker": "no-key-material"
    },
    {
-    "item": "ital. 1583 f. 145 (1 Dec 1446; its 19th-c. copy is ital. 1597 canvas 160) and the translation f. 131: ital. 1583 is not digitised (microfilm MF 16151)",
+    "item": "ital. 1583 f. 145 (1 Dec 1446; its 19th-c. copy is ital. 1597 canvas 160) and the translation f. 131 (only its last line shows, at the top edge of DECODE R7904 image 2): ital. 1583 is not on Gallica (BnF record: microfilm MF 16151; not among the arks of ital. 1584-1605, probed 20 Dec 2026)",
     "blocker": "needs-physical-access"
    }
   ],
@@ -1243,6 +1283,10 @@
     }
    }
   ],
-  "key_file": "key.md"
+  "key_file": "key.md",
+  "codes_open": {
+   "open": 1,
+   "tokens_open": 2
+  }
  }
 }
