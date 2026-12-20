@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "philip1556",
- "title": "Philip II to Juana of Austria, Brussels, 30 July 1556: Luo's cipher G panel aligned with Lobo Cabrera's quotation, opening and close read",
+ "title": "Philip II to Juana of Austria, Brussels, 30 July 1556: the cipher G panel deciphered with Luo's table and Lobo Cabrera's quotation",
  "documents": [
   {
    "id": "ags-est-leg513-20-23",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "AGS, Estado, Negociación de Flandes, leg. 513, docs. 20-23 (panel printed by Luo 2025, p. 113)",
    "date": "30 July 1556",
    "year": 1556,
@@ -32,7 +32,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "facsimile panel in Luo 2025 (Estudios Románicos 34, p. 113), 150 dpi",
+    "source": "facsimile panel in Luo 2025 (Estudios Románicos 34, p. 113), the PDF's embedded image, 798 x 322 px, 150 dpi; first transcription by the contributor (transcription_contributor.txt), revised on the image 20 Dec 2026",
     "image_quality": "poor"
    }
   }
@@ -189,20 +189,56 @@
    ],
    "what": "replay.py for docs/_replay.py: 61 of 92 cipher words are the key's output, 3 differ with a mark, 20 unread, 2 unmarked rows from the extra 8̄ at c09 que esté.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "technique": [
+    "other"
+   ],
+   "what": "Luo 2025 PDF fetched from revistas.um.es once the session's network allowed it; facsimile p. 113 (embedded image 798 x 322 px, 150 dpi) and the table of cipher G p. 112 extracted with pdfimages. Lobo Cabrera's book not re-fetched.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Every merged label checked on the facsimile, enlarged without overlay, against Luo's table: 8̄ split into 8̇ que (dot or stroke above), 8̣ re (dot below), .8 te (dot left), and one 8̈ null (c09); 8 into 8/ ca (slanted) and .8; 9 into 9 pa and 9- ta (crossed); ż into ż co, ẓ do (dot below), Z: go; 3 = bi, 4̇ = ce, ∝ = ẋ̣ ve, .9 = ·θ fro, θ = θ̣ pro; è (two places) = i; the c01 signs cüy+ and ∓ are Luo's nulls; v̈ꝕ before Alteza is ꝕ (a). 42 labels changed in 11 lines (c02-c12; c08 also splits 6mo into δ and mo); first transcription kept as transcription_contributor.txt.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "key_G.tsv rewritten on Luo's printed table (86 signs, one value each; one stated alternative, Ḋ ze/zi); decryption.txt regenerated; alignment.tsv regrouped, c03 parsed as «y de lo ‹…› deste mes que yra con esta vera».",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Strict count 92 of 96 cipher words (0.958); outside Lobo's passage 48 of 52, inside 44 of 44 (key alone 41). The extra 8̄ at c09 is Luo's null 8̈. Replay: every difference marked (docs/_replay.py: reproduces).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Luo's published table of cipher G, the key identified for Juana of Austria's regency correspondence and printed with this panel, applied to the panel; half the panel (c05-c10) aligned with Lobo Cabrera's printed quotation. The key is not validated by a held-out test (one measurement failed).",
+  "method_basis": "Luo's published table of cipher G (Estudios Románicos 34, 2025, p. 112), the key identified for Juana of Austria's regency correspondence and printed with this panel, applied sign by sign to the panel; the single-letter homophones, not in her table, come from Tomokiyo, Meister and the panel and are controlled by Lobo Cabrera's printed quotation of c05-c10. No held-out test passed (one failed, one not run).",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.768,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count.py over alignment.tsv (output count.txt), 20 Dec 2026: 95 cipher words, 73 read, 22 holes. Outside Lobo Cabrera's passage a word is read only if key_G.tsv's values, applied by scripts/decrypt.py, spell it (31 of 51); inside the passage (c05-c10) a word is read from Lobo's printed text when every sign of it has a key value (42 of 44). Earlier: contributor 76/93 (0.82, estimated); maintainer review about 80/95 (0.84), both graded by sign labels rather than the key file.",
+  "fraction_read_source": "scripts/count.py over alignment.tsv (count.txt), 20 Dec 2026, on transcription.txt as revised on Luo's facsimile: 96 cipher words, 92 read, 4 holes (an unresolved run in c03, Mossiur, a lone sign in c05, quantidad). Outside Lobo Cabrera's passage a word is read only if key_G.tsv spells it (48 of 52); inside it (c05-c10) a word is read from Lobo's printed text when every sign has a key value (44 of 44; the key alone spells 41). Earlier: contributor 76/93 (0.82, estimated); review about 80/95; first strict recount 73/95 (0.768) on the unrevised transcription.",
   "first_break": false,
   "verification": [
    "historical consistency",
@@ -248,27 +284,22 @@
   ],
   "gaps": [
    {
-    "item": "ten words whose transcribed label the reading takes with a second value or that hold an unvalued sign: capitulo, carta, recibido, esta, Alteza (c03), que (c04, c11), Vandoma, levanta, suceder",
-    "blocker": "workable",
-    "detail": "The transcription gives one label (8, 9, 8̄, ż, 3) to signs the reading takes with two or three values, and Lobo Cabrera's text shows the same labels with several values inside his passage; the marks have to be told apart on Luo's facsimile (p. 113), which this session's network could not reach (revistas.um.es refused). If they cannot be told apart at about 22 px per line, the blocker becomes illegible pending the AGS originals."
-   },
-   {
-    "item": "eight words with an unvalued sign or a value taken from context: vera, tenido, Mosiur, quantidad, intentar, fronteras, inconveniente, and the unvalued 4̇ of suceder",
+    "item": "c03 run ρ ż 7̇ (s co qui) between «y de lo» and «deste mes»",
     "blocker": "illegible",
-    "detail": "Signs ∝, Ⱥ, ꝛ., ṡ, ∴8, .9, ẑ, 4̇ have no value in Luo's table as transcribed; resolution of the printed panel. An independent check of the contributor's transcription on the facsimile is still owed (not reachable from the maintainer's sessions)."
+    "detail": "Signs checked on Luo's facsimile (150 dpi, about 22 px per line); the values give no sense; the original (AGS Estado leg. 513) is not digitised. Extent unknown, counted one word."
    },
    {
-    "item": "unresolved signs: c01 cüy+ and ∓, the c03 run (s ti pi de s :8 me s re), c03 ra, c05 ẋ",
-    "blocker": "illegible",
-    "detail": "Only Luo's printed panel (about 22 px per line); the key gives syllables with no sense (c03) or no value; extent unknown."
+    "item": "Mossiur (c04): the fourth sign, written ꝛ.",
+    "blocker": "no-key-material",
+    "detail": "Not in Luo's table and found once; the word is clear from context (Lobo Cabrera paraphrases «Monsieur Vendôme»), the sign is not."
    },
    {
-    "item": "docs. 20-23 beyond the panel, possible contemporary decipherment",
-    "blocker": "needs-physical-access",
-    "detail": "AGS Estado leg. 513 has no PARES description or images found (contributor, Dec 2026; PARES not reachable from this session). Lobo Cabrera quotes the dispatch in clear, which suggests a decipherment of the time."
+    "item": "c05 lone ẋ (va) before quantidad, and the last sign of quantidad",
+    "blocker": "no-key-material",
+    "detail": "The last sign of quantidad is not in Luo's table (probably d); the lone va gives no sense; both checked on the facsimile."
    }
   ],
-  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository. Recount of 20 Dec 2026: key_G.tsv made consistent (one value per sign, alternatives stated), unedited decryption.txt and word alignment added; strict count 73/95 (0.768, measured). The contributor's RFC 3161 .tsq/.tsr files are not in the repository; the test they would date failed and is reported as failed, so they bear on no claim.",
+  "notes": "Maintainer review 9 Dec 2026 (round 27): status in progress; method set to read with known key and first_break to false; recount about 80/95 sure (0.84), the contributor's 0.82 kept; key file has duplicate signs with different values (tt, θ); no unedited decryption; timestamp files not in the repository. Recount of 20 Dec 2026: key_G.tsv made consistent (one value per sign, alternatives stated), unedited decryption.txt and word alignment added; strict count 73/95 (0.768, measured). The contributor's RFC 3161 .tsq/.tsr files are not in the repository; the test they would date failed and is reported as failed, so they bear on no claim. Image check of 20 Dec 2026 (Luo's PDF reached once the session's network allowed revistas.um.es): the merged labels separated with Luo's printed table (8/ ca, 8̇ que, 8̣ re, .8 and :8 te, 9- ta, ẓ do, Z: go, 3 bi, 4̇ ce, è i, 8̈ null); count 92/96 (0.958).",
   "key_file": "key_G.tsv",
   "key_evidence": "Luo 2025's printed table of cipher G; Tomokiyo's and Meister's reconstructions of the same system; Lobo Cabrera's printed quotation of c05-c10 (external plaintext of this letter). No held-out test passed (validation.txt: one failed, one not run).",
   "codes_open": {
@@ -285,18 +316,18 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "language": "es",
-    "state": "read in part",
-    "read_share": 0.768,
-    "cipher_words": 95,
-    "holes": 22,
-    "summary": "Philip II forwards to the regent a chapter of his ambassador in France's letter reporting that Monsieur de Vendôme is raising troops for a raid towards Navarre, and asks her to have the Duke of Alburquerque warned to keep watch and provide for the frontiers.",
+    "state": "read",
+    "read_share": 0.958,
+    "cipher_words": 96,
+    "holes": 4,
+    "summary": "Philip II forwards to the regent, with this letter, a chapter of his ambassador in France's letter reporting that Monsieur de Vendôme is raising troops for a raid towards Navarre, and asks her to have the Duke of Alburquerque warned to keep watch and provide for the frontiers.",
     "reading_review": {
      "grade": "A",
      "by": "Claude (model), recount session of 20 Dec 2026",
      "reader_kind": "model",
      "independent": false,
      "date": "2026-12-20",
-     "note": "reading.md read as sentences: c02-c04 and c06-c11 build coherent Spanish of the period around the holes; c01 and the c03 run stay unread. 22 holes in 95 cipher words; the weak sentences are c01 and c03 (_check_reading 0.639)."
+     "note": "reading.md read as sentences: coherent Spanish of the period from «Por el capítulo» to «inconveniente», with four scattered holes (c03, c04, c05 twice)."
     }
    }
   ]
