@@ -504,6 +504,24 @@
       ],
       "what": "Clinton 22 Oct 1779 in print: Brymner's calendar of B.147, Report on Canadian Archives 1888 (Internet Archive cihm_57145, OCR p. 542) summarises the clear copy p. 134 as an undated explanation of a cipher letter and an abstract of Clinton's letter of 9 Sep 1779; summary only, no cipher figures.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Claims review of the new page (a separate read-only agent): the read class rested on contestable decisions. Coordinator's decisions D1-D5 applied: supplied letters are holes (1779 move[ments]); a code whose clear copies give different words is a hole wherever the clear copy beside it differs from the counted value (the value_20dec column added to key/word_codes.tsv, read by measure_strict.py, so no value lives only in the script); aggreed a hole (no file supports the doubled g); the Army List page kept as the period key for the one-digit rule, each slip listed with its figures; glare units kept. The 1779 doubtful signs fleet, missing, demand were settled by the 4 Dec 2026 blind plate review and read.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "technique": [
+        "other"
+      ],
+      "what": "Strict recount on the revised rule (python targets/carleton1782/measure_strict.py --holes): Clinton 22 Feb 1782 250 of 268 (0.933), Carleton 6 Sep 105 of 109 (0.963), Carleton 25 Sep 176 of 182 (0.967), the three 531 of 559 (0.950); Haldimand 16 Mar 65 of 66; Clinton 22 Oct 1779 221 of 233 (0.948); all five 817 of 858 (0.952). Two letters under 95%: class read in part (was read, 831 of 858, on the earlier same-day rule).",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -537,7 +555,7 @@
       "verdict": "pass",
       "notes": "claimed per-occurrence score -2.03; polyphony 0.017; 89 unread tokens left out; annealer on the real text from random keys reached -2.08"
     },
-    "class": "read",
+    "class": "read in part",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
     "method_basis": "The word-code table was rebuilt by aligning the ciphers with clear copies kept in the same archive, and the spelling key is Haldimand's Army List page; the table frozen from the February letter then predicted the September letter before its clear copy was opened (55 of 58).",
@@ -622,6 +640,16 @@
         "detail": "Clear 2-5 on frame 1082 (20 Dec 2026); a slip, but in a rebuilt table the one-digit rule does not apply. 1 hole."
       },
       {
+        "item": "Word codes whose clear copies give different words at different occurrences, at the occurrences where the clear copy beside them has another word than the counted value: Clinton 33-9 is/has, 46-9 just/been, 9-19 this/the, 13-14 on/in, 3-14 of/off, 7-17 Rebels/Rebel; 6 Sep 2-17 returned/returning; 25 Sep 22-19 thence/there, 13-14 on/near, 5-22 who/Whom, 9-8 has/have, 41-9 Indians/Indian",
+        "blocker": "no-key-material",
+        "detail": "The values are rebuilt here from the clear copies, which disagree; only the code sheet (not found) or an independent key would give the word. 12 holes."
+      },
+      {
+        "item": "Clinton 22 Feb 1782: aggreed (18-5 6-1 6-1 ..., the doubled g) for agreed",
+        "blocker": "no-key-material",
+        "detail": "The 18-5 for 18-1 slip is seen on frame 1082, but the doubled g is an extra group; no file supports aggreed as the period spelling. 1 hole."
+      },
+      {
         "item": "Clinton p. 11B column 4: the prefix of reduce under the glare strip",
         "blocker": "illegible",
         "detail": "Photographic defect on the LAC film (frame 1082); the British Library original Add MS 21808 was not seen. 1 hole."
@@ -637,9 +665,9 @@
         "detail": "Past the end of line 14 in both PCC copies; 1 hole."
       },
       {
-        "item": "Clinton 22 Oct 1779: 11 words with a letter the key does not give (tha{n}, con{v}oy, {K}nyphausen, e{x}posed, {h}aving, {o}{f}ficers, th{e}, thre{e}, i{n}, hav{e}, Defianc{e})",
+        "item": "Clinton 22 Oct 1779: 12 words, 11 with a letter the key does not give (tha{n}, con{v}oy, {K}nyphausen, e{x}posed, {h}aving, {o}{f}ficers, th{e}, thre{e}, i{n}, hav{e}, Defianc{e}) and move[ments], where the cipher has only move",
         "blocker": "needs-physical-access",
-        "detail": "Encoder slips and cells the key does not give; the LAC copy cannot settle them; TNA PRO 30/55/19/98 (lead 1137) not seen."
+        "detail": "Encoder slips, cells the key does not give and letters the cipher omits; the LAC copy cannot settle them; TNA PRO 30/55/19/98 (lead 1137) not seen."
       },
       {
         "item": "Add MS 21705 ff. 73-83 (cipher originals of 6 Sep, 25 Sep and Carleton's later ciphers of 26 Oct, 1 Nov, 12 Nov 1782), not transcribed at Quebec",
@@ -654,19 +682,19 @@
         "decryption": "clinton_1782-02-22/alignment.tsv",
         "reading": "clinton_1782-02-22/CIPHER_READING.md",
         "contemporary": "clinton_1782-02-22/CLEAR_COPY.md",
-        "state": "read",
+        "state": "read in part",
         "language": "en",
-        "read_share": 0.959,
+        "read_share": 0.933,
         "summary": "Chief Justice Smith's intelligence of an American plan to invade Canada, Lafayette gone to France to propose it; George Rogers Clark to move down the Ohio and up the Wabash against Detroit; Congress said to have agreed to give Canada to France.",
-        "note": "Strict count, rule of 20 Dec 2026 (measure_strict.py; NOTES.md 'Maintainer decisions, 20 Dec 2026'): 257 of 268 cipher units (word codes, spelled groups, the obscured unit; clear words not counted), 11 holes: 11-1 an x4 (an/any not fixed), 8-13 right, 23-6 a, 12-4 fortnight, 17-4 Officers, 46-8 Combined (clear-copy values that contradict the letter-column structure), 2-5 where the sense wants French, the obscured prefix of reduce. Four spelled groups read by the one-digit rule (slips seen on frames 1080 and 1082); the word codes partly under the glare read where the visible figure fits. 13 Nov rule: 236 of 268 (0.881). 43-19 corrected to thousand after the test (posttest/corrections.tsv).",
+        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py; values in key/word_codes.tsv column value_20dec; NOTES.md 'Maintainer decisions, 20 Dec 2026'): 250 of 268 cipher units (word codes, spelled groups, the obscured unit; clear words not counted), 18 holes: 11-1 an x4 (an/any not fixed); 8-13 right, 23-6 a, 12-4 fortnight, 17-4 Officers, 46-8 Combined (clear-copy values that contradict the letter-column structure); 2-5 where the sense wants French; codes whose clear copies give different words, where the clear copy beside them has another word than the counted value: 33-9 is (clear has), 46-9 just (been), 9-19 this (the), 13-14 on (in), 3-14 of (off), 7-17 Rebels (Rebel); aggreed (a doubled g, no file supports it as the period spelling); the obscured prefix of reduce. Three spelled groups read by the one-digit rule (slips seen on frames 1080 and 1082); the word codes partly under the glare read where the visible figure fits. Under 95%: read in part. First rule of 20 Dec (withdrawn): 257 of 268. 13 Nov rule: 236 of 268 (0.881). 43-19 corrected to thousand after the test (posttest/corrections.tsv).",
         "reading_review": {
           "grade": "B",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
           "date": "2026-11-15",
-          "note": "Read the proposed reading as English sentences: coherent across the columns, with the provisional word codes and the unread prefix marked. B, not A: it is source-assisted from the historical clear copy, and several word codes remain provisional or unresolved. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person."
+          "note": "Read the proposed reading as English sentences: coherent across the columns, with the provisional word codes and the unread prefix marked. B, not A: it is source-assisted from the historical clear copy, and several word codes remain provisional or unresolved. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person. Recount later on 20 Dec 2026 (coordinator's decisions D1-D5): codes whose clear copies give different words are holes where the clear copy beside them differs; marks changed in the reading file; not re-reviewed by a person."
         },
         "cipher_words": 268,
-        "holes": 11
+        "holes": 18
       },
       {
         "doc": "carleton_1782-09-06",
@@ -675,17 +703,17 @@
         "reading": "carleton_1782-09-06/reading.md",
         "state": "read",
         "language": "en",
-        "read_share": 0.972,
+        "read_share": 0.963,
         "summary": "Carleton approves Haldimand's dealings with the Vermonters, regrets the Indian raids, will not come to Quebec; part of Pigot's fleet arrived.",
-        "note": "Strict count, rule of 20 Dec 2026 (measure_strict.py): 106 of 109 cipher units, 3 holes: 11-1 any x2 (an/any not fixed) and 29-30 upon (no column 30; Carleton's clear duplicate B.148 p. 89 has 'in'). dit read as did by the one-digit rule (13-18 for 13-10, seen on frame 1174); whose is 5-22 who with 'se' written. 13 Nov rule: 103 of 109.",
+        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py): 105 of 109 cipher units, 4 holes: 11-1 any x2 (an/any not fixed), 29-30 upon (no column 30; Carleton's clear duplicate B.148 p. 89 has 'in'), 2-17 returned where the clear copy has 'returning' (the code's clear copies give different words). dit read as did by the one-digit rule (13-18 for 13-10, seen on frame 1174); whose is 5-22 who with 'se' written, wholely 51-22 whole with 'y' written. First rule of 20 Dec (withdrawn): 106 of 109. 13 Nov rule: 103 of 109.",
         "reading_review": {
           "grade": "A",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
           "date": "2026-11-15",
-          "note": "Read as English sentences: complete and coherent, with the one key-output slip (dit) shown. It follows the decipherment entered at Quebec (B.146 p. 50) unit by unit. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person."
+          "note": "Read as English sentences: complete and coherent, with the one key-output slip (dit) shown. It follows the decipherment entered at Quebec (B.146 p. 50) unit by unit. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person. Recount later on 20 Dec 2026 (coordinator's decisions D1-D5): codes whose clear copies give different words are holes where the clear copy beside them differs; marks changed in the reading file; not re-reviewed by a person."
         },
         "cipher_words": 109,
-        "holes": 3
+        "holes": 4
       },
       {
         "doc": "carleton_1782-09-25",
@@ -695,17 +723,17 @@
         "contemporary": "posttest/CLEAR_COPY_25sep.md",
         "state": "read",
         "language": "en",
-        "read_share": 0.995,
+        "read_share": 0.967,
         "summary": "Two expeditions into the Indian country, Potter from Fort Muncy towards the Seneca country and Irwin from Fort Pitt towards Lake Erie; Paterson in Nova Scotia ordered to assist; Washington at Verplanck's Point; L'Aigle taken in the Delaware.",
-        "note": "Strict count, rule of 20 Dec 2026 (measure_strict.py): 181 of 182 cipher units, 1 hole (11-1 any, an/any not fixed). 22-19 thence, 13-14 on, 5-22 who and 9-8 has are read on the key where the clear copies have there, near, whom, have; q written with the u cell is the encoder's convention (require, Susquehannah); incursions and Susquehannah carry one-digit slips seen on both cipher copies (14 Nov 2026). The three cipher-only units 'to Pines Creek' are counted. 13 Nov rule: 171 of 182. Aligned with the 13 Nov hand alignment and the escaped correction.",
+        "note": "Strict count, rule of 20 Dec 2026 as revised the same day (measure_strict.py): 176 of 182 cipher units, 6 holes: 11-1 any (an/any not fixed), and five codes whose clear copies give different words, where the clear copies here have another word than the counted value: 22-19 thence (clear there), 13-14 on (near), 5-22 who (Whom), 9-8 has (have), 41-9 Indians (Indian). q written with the u cell is the encoder's convention (require, Susquehannah); incursions and Susquehannah carry one-digit slips (26-12 for 26-13 on both cipher copies; 26-9 for 26-8 on fo. 124 only). The cipher repeats 'to Pines Creek'; neither clear copy has the repetition; the three units are counted. First rule of 20 Dec (withdrawn): 181 of 182. 13 Nov rule: 171 of 182. Aligned with the 13 Nov hand alignment and the escaped correction.",
         "reading_review": {
           "grade": "A",
           "by": "B. Dudout (review assisted by Claude, claude-opus-5-5)",
           "date": "2026-11-15",
-          "note": "Read as English sentences: complete and coherent. The five word codes whose frozen-table value disagrees with the clear copy are bracketed with a query, and the cipher-only words are marked. The second original (fo. 125) collates at 424 of 432 tokens. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person."
+          "note": "Read as English sentences: complete and coherent. The five word codes whose frozen-table value disagrees with the clear copy are bracketed with a query, and the cipher-only words are marked. The second original (fo. 125) collates at 424 of 432 tokens. Images not re-checked by this reviewer for this letter. Recount of 20 Dec 2026 (Claude, AI agent): marks changed to the 20 Dec rule (reading file header); not re-reviewed by a person. Recount later on 20 Dec 2026 (coordinator's decisions D1-D5): codes whose clear copies give different words are holes where the clear copy beside them differs; marks changed in the reading file; not re-reviewed by a person."
         },
         "cipher_words": 182,
-        "holes": 1
+        "holes": 6
       },
       {
         "doc": "haldimand_1782-03-16",
@@ -733,21 +761,21 @@
         "decryption": "clinton_1779-10-22/decryption_key3.tsv",
         "reading": "clinton_1779-10-22/reading.md",
         "contemporary": "clinton_1779-10-22/CLEAR_COPY.md",
-        "state": "read",
+        "state": "read in part",
         "language": "en",
-        "read_share": 0.953,
+        "read_share": 0.948,
         "summary": "Clinton to Haldimand: no exchange of the Convention Army; the West Indies reinforcement failed and the three regiments sent to Quebec were scattered; Georgia in danger, so a force will go against South Carolina; asks for Indian raids on the Virginia frontier while a fleet acts in the Chesapeake. P.S.: dispatches received by the Defiance.",
-        "note": "read_share 0.953 = 222 of 233 cipher words sure (p. 120: 82 words, p. 121: 91, p. 122: 60), on the post-test key clinton_1779-10-22/key3_posttest_2026-12-20.tsv (20 Dec 2026): the frozen key plus 6-9 f and 6-12 l, the two-place-early count of line 6 shown by the learned 6-10 i; 6-9 wants f at all three of its uses, so From, frontiers and fleet read. 11 words keep a letter the key does not give, marked {x} (3 on p. 120, 5 on p. 121, 3 on p. 122); three p. 121 words rest on a doubtful sign. The frozen key decryption is decryption.tsv (219 of 233, 94.0%, round-7 review). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): not a hole. Strict held-out letter score on p. 122 (frozen key): 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254.",
+        "note": "read_share 0.948 = 221 of 233 cipher words sure (p. 120: 82 words, p. 121: 91, p. 122: 60), on the post-test key clinton_1779-10-22/key3_posttest_2026-12-20.tsv (20 Dec 2026): the frozen key plus 6-9 f and 6-12 l, the two-place-early count of line 6 shown by the learned 6-10 i; 6-9 wants f at all three of its uses, so From, frontiers and fleet read. 12 holes: 11 words keep a letter the key does not give, marked {x} (3 on p. 120, 5 on p. 121, 3 on p. 122), and move[ments] on p. 122, where the cipher has only move (supplied letters are holes, coordinator's decision of 20 Dec 2026). The doubtful signs of fleet, missing and demand on p. 121 are settled by Brice Dudout's blind plate review of 4 Dec 2026 and read. Under 95%: read in part. The frozen key decryption is decryption.tsv (219 of 233, 94.0%, round-7 review). The cipher lacks eight words of the clear copy ('with the 650 Recruits and Artillery from Europe'): not a hole. Strict held-out letter score on p. 122 (frozen key): 0.979; p. 121, after the fact and not pre-registered: 0.987 against 0.254.",
         "reading_review": {
           "grade": "B",
           "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 7)",
           "reader_kind": "model",
           "independent": false,
           "date": "2026-12-04",
-          "note": "Read the three pages as English sentences against the clear copy pp. 134-135: coherent throughout, no misreading found. 14 of 233 words (3 on p. 120, 6 on p. 121, 5 on p. 122) carry a letter supplied where the key gives another or none, so 219 (94.0%) are sure, under the 95% bar: read in part. The key was learned on p. 120 with the clear copy known and the Army List page as external key, and the transcription and reading are by models; Brice Dudout's blind review of nine signs on p. 121 (3/3 controls) confirmed fleet, missing, demand, Knyphausen and the x of exposed; a person has not checked the rest. Recount of 20 Dec 2026 (Claude, AI agent, maintainer decision): From, frontiers and fleet read on the post-test key (two line-6 cells); 222 of 233 sure (95.3%)."
+          "note": "Read the three pages as English sentences against the clear copy pp. 134-135: coherent throughout, no misreading found. 14 of 233 words (3 on p. 120, 6 on p. 121, 5 on p. 122) carry a letter supplied where the key gives another or none, so 219 (94.0%) are sure, under the 95% bar: read in part. The key was learned on p. 120 with the clear copy known and the Army List page as external key, and the transcription and reading are by models; Brice Dudout's blind review of nine signs on p. 121 (3/3 controls) confirmed fleet, missing, demand, Knyphausen and the x of exposed; a person has not checked the rest. Recount of 20 Dec 2026 (Claude, AI agent, maintainer decision): From, frontiers and fleet read on the post-test key (two line-6 cells); 222 of 233 sure (95.3%). Recount later on 20 Dec 2026 (coordinator's decision): move[ments] a hole, 221 of 233 (94.8%), read in part."
         },
         "cipher_words": 233,
-        "holes": 11
+        "holes": 12
       }
     ],
     "key_file": [
@@ -756,15 +784,16 @@
       "KEY.md",
       "clinton_1779-10-22/key3_posttest_2026-12-20.tsv"
     ],
-    "fraction_read": 0.969,
+    "fraction_read": 0.952,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Strict count, rule of 20 Dec 2026, over the five counted letters: 831 of 858 cipher words or units, 27 holes (measure_strict.py for the three 1782 headquarters letters, 544 of 559; 16 Mar 1782 65 of 66; 22 Oct 1779 222 of 233 on the post-test key). Clear words in the cipher not counted. Rule of 13 Nov 2026 for the three 1782 letters: 510 of 559 (0.912).",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Strict count, rule of 20 Dec 2026 as revised the same day (coordinator's decisions D1-D5, NOTES.md 'Maintainer decisions, 20 Dec 2026'), over the five counted letters: 817 of 858 cipher words or units, 41 holes (measure_strict.py for the three 1782 headquarters letters, 531 of 559; 16 Mar 1782 65 of 66; 22 Oct 1779 221 of 233 on the post-test key). Clinton 22 Feb 1782 (0.933) and Clinton 22 Oct 1779 (0.948) are under 95%, so the target is read in part. Clear words in the cipher not counted. Earlier figures: 831 of 858 (first rule of 20 Dec, withdrawn); rule of 13 Nov 2026 for the three 1782 letters: 510 of 559 (0.912).",
     "codes_open": {
-      "open": 7,
+      "open": 18,
       "total": 174,
-      "tokens_open": 13
+      "tokens_open": 25
     },
-    "notes": "Written up 20 Dec 2026 (read, key partial). The held-out test is the core result: 55 of 58 unqualified word predictions on a letter whose clear copy was opened only after the freeze, by our own agents' file times; a shuffled table averages 0.44. Prior readings exist in the archive (the clear copies) and Clinton's letter is printed in full (MPHC vol. 20, 1892), so this is not a first reading of the messages.",
+    "notes": "Written up 20 Dec 2026, first as read; the same day the coordinator's recount (supplied letters, codes whose clear copies disagree, aggreed) put two letters under 95%, so the class is read in part, key partial. The held-out test is the core result: 55 of 58 unqualified word predictions on a letter whose clear copy was opened only after the freeze, by our own agents' file times; a shuffled table averages 0.44. Prior readings exist in the archive (the clear copies) and Clinton's letter is printed in full (MPHC vol. 20, 1892), so this is not a first reading of the messages.",
     "key_evidence": "Held-out tests: the code table frozen from the 22 Feb 1782 letter predicted the 25 Sep letter before its clear copy was opened (55 of 58 unqualified codes; shuffled table 0.44), and the unchanged Army List key decoded the 16 Mar 1782 intercept (1.00 of 56 crib cells, best shuffled 0.25); the 1779 key learned on p. 120 scored 0.979 on held-out p. 122 (best shuffled 0.257). The order rests on the contributors' records. Period clear copies of every letter."
   }
 }

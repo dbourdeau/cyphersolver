@@ -5,19 +5,22 @@ The 25 Sep letter is taken from the post-test layer: the hand alignment posttest
 transcription corrections in posttest/corrections.tsv (13 Nov 2026); 43-19 is thousand in both letters.
     python targets/carleton1782/measure_strict.py
 Two rules are printed. "13 Nov 2026" is the original count (every occurrence of a code in CONFLICT is a hole).
-"20 Dec 2026" (maintainer decisions in NOTES.md, 20 Dec 2026):
-  - a code with one value fixed by an occurrence where the clear copy agrees and fitting the letter-column structure
-    (KEYED) is read at every occurrence where that value makes sense, also where the clear copy has another word of the
-    same sense (has/have, thence/there, this/the, who/whom, on/in/near, is just/has been); 2-5 where the sense wants
-    French (2-6) stays a hole;
-  - codes whose value cannot be fixed (11-1 an/any) and codes whose clear-copy value contradicts the structure with no
-    mechanical explanation (23-6, 12-4, 8-13, 17-4, 46-8, 29-30) are holes at every occurrence;
+"20 Dec 2026" (maintainer decisions in NOTES.md, 20 Dec 2026, as revised the same day by the coordinator):
+  - every word code takes the value in the `value_20dec` column of key/word_codes.tsv (no value lives only in this
+    script); `hole` there means the code is a hole at every occurrence: 11-1 an/any (not fixed) and the codes whose
+    clear-copy value contradicts the letter-column structure (23-6, 12-4, 8-13, 17-4, 46-8, 29-30);
+  - a code whose clear copies give different words at different occurrences (`conflict` yes) is read only where the
+    clear copy beside it gives the counted value (forms separated by | are one word written in full or abbreviated);
+    elsewhere it is a hole (has/have, thence/there, on/in/near, this/the, who/whom, is just/has been, of/off,
+    rebels/rebel, returned/returning, indians/indian; 2-5 engagement where the sense wants French); a suffix written
+    after the code (who+se, whole+y, Vermont+eers) is the counted value with its suffix;
   - word codes partly under the glare on p. 11B are read when the visible figure fits the clear-copy word's column;
     the obscured prefix of reduce stays a hole;
-  - spelled groups: the one-digit rule of README Conventions (the Army List page is the period key; each slip seen on
-    the image, 20 Dec 2026 for Clinton and 6 Sep, 14 Nov 2026 on both copies for 25 Sep), q written with the u cell
-    (25 Sep encoder's convention, both copies of require, fo. 125 Susquehannah), and the period spellings Wabache and
-    aggreed."""
+  - spelled groups: the one-digit rule of README Conventions (the Army List page is the period key; each slip listed
+    with its figures on the page: 16-8 for 16-3 (3 or 8 on the image), 11-1 for 11-2, 20-14 for 20-13, 18-5 for 18-1,
+    13-18 for 13-10, 26-12 for 26-13 (both copies), 26-9 for 26-8 (fo. 124 only)), q written with the u cell (25 Sep
+    encoder's convention, both copies of require, fo. 125 Susquehannah), and the period spelling Wabache (for
+    Wabashe). aggreed (6-1 6-1, a doubled g) is a hole: no file supports it as the period spelling."""
 import csv
 from pathlib import Path
 F = Path(__file__).resolve().parent
@@ -30,9 +33,10 @@ def spell(t):
     try: return ''.join(key[int(a)][int(b) - 1] for a, b in (v.split('-') for v in t.split()))
     except (KeyError, IndexError): return '?'
 norm = lambda s: ''.join(c for c in s.lower() if c.isalpha()).replace('j', 'i')
-KEYED = {'22-19': 'thence', '9-8': 'has', '13-14': 'on', '46-9': 'just', '9-19': 'this', '5-22': 'who', '33-9': 'is',
-         '2-5': 'engagement', '49-9': 'intelligence', '2-2': 'by'}
-HOLE20 = {'11-1', '23-6', '12-4', '8-13', '17-4', '46-8', '29-30'}
+VALUE, CONFLICTED = {}, set()
+for r in csv.DictReader((F / 'key/word_codes.tsv').open(encoding='utf-8'), delimiter='\t'):
+    VALUE[r['code']] = r['value_20dec'].split('|')
+    if r['conflict'] == 'yes': CONFLICTED.add(r['code'])
 EMEND = {  # one-digit slips: transcribed group -> corrected group (whole spelled unit)
     '16-12 16-15 16-16 16-8 16-8 16-8 16-12 16-11 16-14 16-15 16-16': '16-12 16-15 16-16 16-3 16-8 16-8 16-12 16-11 16-14 16-15 16-16',
     '18-2 18-6 19-1 2-12 11-1 11-3 7-10': '18-2 18-6 19-1 2-12 11-2 11-3 7-10',
@@ -41,13 +45,15 @@ EMEND = {  # one-digit slips: transcribed group -> corrected group (whole spelle
     '13-10 13-3 13-18': '13-10 13-3 13-10',
     '26-10 26-9 26-20 26-8 26-12 26-15 26-10 26-12 26-28 26-15': '26-10 26-9 26-20 26-8 26-13 26-15 26-10 26-12 26-28 26-15',
     '26-15 26-8 26-15 26-9 26-8 26-7 26-4 26-19 26-28 26-28 26-19 26-4': '26-15 26-8 26-15 26-8 26-8 26-7 26-4 26-19 26-28 26-28 26-19 26-4'}
-SPELLING = {'wabache': 'wabashe', 'aggreed': 'agreed'}   # period spellings of the cipher
+SPELLING = {'wabache': 'wabashe'}   # period spelling of the cipher
 def read20(kind, toks, clear, note):
     if kind == 'U': return False
     if kind == 'W':
-        if toks in HOLE20: return False
-        if toks in KEYED: return not (toks == '2-5' and norm(clear) == 'french')
-        return True                                   # glare units included (visible figure fits)
+        v = [norm(x) for x in VALUE[toks]]
+        if v == ['hole']: return False
+        if toks not in CONFLICTED: return True        # one value, the clear-copy word (glare units included)
+        c = norm(clear)
+        return c in v or ('written' in note and any(c.startswith(x) for x in v))
     out = norm(spell(EMEND.get(toks, toks)))
     out = SPELLING.get(out, out)
     c = norm(clear)
@@ -72,7 +78,7 @@ cl = [(r['kind'], r['tokens'], r['clear'], r['note']) for r in csv.DictReader((F
 s6 = []
 for l in (F / 'carleton_1782-09-06/alignment.tsv').read_text(encoding='utf-8').splitlines():
     if l[:2] in ('W\t', 'S\t', 'C\t'):
-        k, t, c = l.split('\t'); s6.append((k, t, c.split(' (')[0], ''))
+        k, t, c = l.split('\t'); s6.append((k, t, c.split(' (')[0], c.split(' (', 1)[1] if ' (' in c else ''))
 s25 = []
 fix = {int(r['unit']): r['now'].split(' (')[0] for r in csv.DictReader((F / 'posttest/corrections.tsv').open(encoding='utf-8'), delimiter='\t')
        if r['letter'] == 'carleton_1782-09-25' and r['tokens'] != '22-19'}
