@@ -1,0 +1,87 @@
+{
+ "4001": {
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 4 vetting)",
+  "seen": {
+   "kind": "not online",
+   "where": "AN online reading room, finding aid FRAN_IR_003828 (Archives du Consulat et de la Secretairerie d'Etat imperiale: Relations exterieures), record AF/IV/1684/B 'Rapports et correspondance concernant le royaume d'Italie' 1806-1812, opened in Chrome on 19 Dec 2026; the record offers 'Reserve' only, no digitised record or image.",
+   "extent": "Three runs in the description: 413-421 'Lettres chiffrees adressees d'Italie au comte Roumintzoff, au prince Kourakine, au comte Stadion, au roi de Prusse, avril-mai juin 1807'; 465-466 'Lettre chiffree du duc de Cempochiaro ... au marquis de Callo ... janvier 1809' and 467 'Lettre chiffree de Lebzeltern, janvier 1809'; 476-478 'Lettres chiffrees de di Campochiaro, mars 1809'. About 15 pieces in all.",
+   "cipher": "The AN description itself calls these pieces 'lettres chiffrees' (413-421, 465-467, 476-478); the description lists no deciphered copy beside them and names no key. The cipher system is not described and no image of any piece is online."
+  },
+  "prior_art": {
+   "decode": "decode_search.py (de-crypt.org RecordsList), 19 Dec 2026: Campochiaro 0 records, Lebzeltern 0, 'Cabinet noir' 0, Napoleon 0; 'Gallo' only Naples ASN 1790-93 (R9542-9546) and BL Add MS 32301 (1814), none from AF/IV/1684.",
+   "tomokiyo": "Cryptiana GL.htm opened by curl on 19 Dec 2026: no Campochiaro, Lebzeltern or Gallo; a web search for Campochiaro, Gallo, Lebzeltern and AF/IV/1684 with deciphering found only the unrelated 2026 reports of the Eugene-Marmont 1809 letter.",
+   "lasry": "GL.htm (Lasry's key list) has no Campochiaro, Lebzeltern or Gallo entry; the 2026 Eugene-Marmont 1809 news items are another message and another system.",
+   "edition": "The AN inventory page for AF/IV/1684/B was read at the item (pieces 413-421, 465-467, 476-478) and mentions no edition or decipherment; no printed edition of these intercepted letters was found in the web search.",
+   "literature": "Web search 19 Dec 2026 for the Neapolitan envoy Campochiaro's letters to Gallo of 1809 with decipherment found no study of them; the 2020 Arcsi paper 'Le declin du chiffre sous Napoleon' appeared in the results but was not opened."
+  },
+  "key_check": "No key recorded anywhere for a Campochiaro/Gallo or Lebzeltern system; DECODE and GL.htm give none, and the inventory names none.",
+  "duplicates": "known.py 'AF/IV/1684' and 'Campochiaro' (19 Dec 2026): only this lead and its Dudout candidates file; Lebzeltern is also in lead 1726 (Madrid 1765-68), another item; no target folder.",
+  "searches": [
+   {
+    "query": "AN inventory FRAN_IR_003828 AF/IV/1684/B detail page, read in Chrome at pieces 413-421, 465-467, 476-478",
+    "result": "The description calls pieces 413-421, 465-467 and 476-478 'lettres chiffrees' from Italy to Roumiantsev, Kourakine, Stadion and the king of Prussia and from Campochiaro and Lebzeltern to Gallo, with no decipherment listed beside them."
+   },
+   {
+    "query": "decode_search.py Lebzeltern; Gallo; Cabinet noir; Napoleon (de-crypt.org)",
+    "result": "No DECODE record for Lebzeltern, Cabinet noir or Napoleon; Gallo gives only Naples 1790-93 and BL Add MS 32301 (1814) records."
+   },
+   {
+    "query": "Campochiaro Gallo 1809 lettre chiffree interceptee Lebzeltern AF/IV/1684 dechiffrement (web search)",
+    "result": "No page on these letters; results were the 2026 news on the Eugene-Marmont 1809 cipher letter, a different document."
+   },
+   {
+    "query": "cryptiana.web.fc2.com/code/GL.htm string count for Campochiaro, Lebzeltern, Gallo",
+    "result": "No occurrence of any of the three names in Lasry's key list."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "access": "archive",
+   "folio_note": "Pieces 413-421, 465-467 and 476-478 of AF/IV/1684/B as described in the AN inventory (read 19 Dec 2026); not digitised"
+  }
+ },
+ "4002": {
+  "date": "2026-12-19",
+  "by": "dbourdeau with Claude (wave 4 vetting)",
+  "seen": {
+   "kind": "not online",
+   "where": "AN online reading room, finding aid FRAN_IR_053856 (Pieces isolees, collections et papiers d'erudits, tome 9), AB/XIX/5538 dossier 9 'Jean de Selve (1475-1529)', opened in Chrome on 19 Dec 2026; 'Reserve' only, no image.",
+   "extent": "Lot 114 of the Maigret sale (May 2013), 27 pieces of June 1525 - February 1526; the cipher pieces are 'alphabet du chiffre et 3 lettres chiffrees' among the 27.",
+   "cipher": "The AN description lists 'alphabet du chiffre et 3 lettres chiffrees' in the lot, so ciphertext and a cipher alphabet are both said to survive; no decipherment is listed with them and no image is online."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 19 Dec 2026: Selve 4 records (R9474, R4245, R4232, R3697, all Georges de Selve, Venice 1535-36), Maigret 0, none of 1525.",
+   "tomokiyo": "Cryptiana GL.htm (19 Dec 2026) has one 'Selve' hit, Georges de Selve 1535; francis.htm concerns Georges de Selve in Venice, not Jean de Selve's alphabet of 1525.",
+   "lasry": "GL.htm lists only Georges de Selve (1535); nothing on Jean de Selve 1525.",
+   "edition": "Champollion-Figeac, Captivite du roi Francois Ier (1847), full OCR (archive.org bub_gb_DdUWAAAAQAAJ) fetched 19 Dec 2026 and searched for chiffre/cifre/alphabet: it prints no cipher alphabet and no ciphertext of the Selve embassy; the only 'chiffre' hits are Louise de Savoie's mention of a letter 'par le chiffre' and another 'en chifre' mention, with no table. OCR search only.",
+   "literature": "Web search 19 Dec 2026 (Selve embassy 1525, alphabet du chiffre, Maigret lot 114) found nothing on the lot; a Tartu paper on French homophonic ciphers mentions Jean de Selve only for the 1521 Calais conference."
+  },
+  "key_check": "The lot itself holds an 'alphabet du chiffre' (the key, same dossier); no reading with it is on record.",
+  "key_in_volume": "AN AB/XIX/5538 dossier 9 holds 'alphabet du chiffre' beside the three ciphered letters (per the AN description); not seen, not tested.",
+  "duplicates": "known.py 'AB/XIX/5538' and 'Jean de Selve' (19 Dec 2026): only this lead; target selve1535 is Georges de Selve (BnF fr. 3045/3091), a different embassy and system.",
+  "searches": [
+   {
+    "query": "AN inventory FRAN_IR_053856 AB/XIX/5538 dossier 9, read in Chrome (lot 114 Maigret)",
+    "result": "The description of lot 114 lists 'alphabet du chiffre et 3 lettres chiffrees' among 27 pieces of June 1525 - February 1526, with no decipherment mentioned."
+   },
+   {
+    "query": "Champollion-Figeac Captivite du roi Francois Ier 1847 OCR full text, chiffre/alphabet",
+    "result": "No cipher alphabet or Selve ciphertext printed in the 1847 volume; only passing mentions of letters sent 'par le chiffre'."
+   },
+   {
+    "query": "decode_search.py Selve; Maigret; Campochiaro (de-crypt.org)",
+    "result": "Four Georges de Selve records of 1535-36 only; none of 1525; Maigret 0."
+   },
+   {
+    "query": "Jean de Selve ambassade Espagne 1525 alphabet du chiffre lettres chiffrees vente Maigret lot 114 (web search)",
+    "result": "Nothing on the lot or a decipherment of it; results were general Pavia-regency and Holbein-era pages."
+   }
+  ],
+  "verdict": "open",
+  "lead_updates": {
+   "access": "archive",
+   "folio_note": "AB/XIX/5538 dossier 9 (the AN numbers the Selve dossier 9; Maigret lot 114: alphabet du chiffre and 3 ciphered letters among 27 pieces); not digitised"
+  }
+ }
+}
