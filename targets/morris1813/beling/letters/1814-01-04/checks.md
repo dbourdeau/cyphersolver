@@ -2,7 +2,7 @@
 
 Work by Claude Opus 5.5 (AI agents of Andrew Beling's project): the builder (18 Dec), an independent cold check (18 Dec), and a
 second round (19 Dec) with one blind helper agent (Claude Opus 5.5), and a third round (19 Dec) that transcribed copy A's frame 0051
-with one more blind helper (Claude Opus 5.5). No person has checked any of it. Images: free NARA images of
+with one more blind helper (Claude Opus 5.5). The work through 19 December was checked only by AI agents. Images: free NARA images of
 M31 roll 14 (frames 0038, 0039 fetched 18 Dec 2026; 0050-0057 held since 23 Oct 2026). Work folders:
 `output/finish_morris1813_2026-12-18/` (builder), `output/coldcheck_morris1813_2026-12-18/`, `output/finish_morris1813_r2_2026-12-18/` (round 2), `output/finish_morris1813_r3_2026-12-18/` (round 3).
 
@@ -118,6 +118,32 @@ rested on groups still marked [?], and that about 90 doubts and the 62 differenc
 The 20 December check supersedes the earlier counts. The headings of the base and collated texts now both use
 the standard prefix, so `word_share.share` omits them automatically.
 
+## Five groups in the enclosure
+
+The enclosure to Morris's dispatch of 4 January 1814 describes how a president had formed
+a model. The two strips in `winter_recheck.tsv` show this same clause in two coded copies.
+The pointers enclose four groups. Include the preceding group to see where the word starts.
+
+| Image label | US National Archives, M31 roll 14 | Image evidence |
+|---|---|---|
+| X01 | A, 0050 line 19, groups 24–28 | The loop of the proposed 9 descends. The last group is crowded at the edge. |
+| X02 | C (Triplicate), 0055 left line 15, groups 1–5 | The middle figures run together. Compare the long downward strokes on the two occurrences of 797 on this line. |
+| Base | B (Duplicate), 0052 right line 4, groups 6–10 | The filed base reading is `683^ 1324 136[?] 618 797`. |
+
+On 20 December Andrew Beling favored 196 in X01 and X02 and drew attention to the fifth group.
+His check followed the proposed readings. Two more AI readers (GPT-6), each given one wider
+strip without the proposed numbers or words, both favored 196. The reader of A also considered
+176 and could not settle the last group. The reader of C questioned the first digit of 196
+and read the preceding group as 1324 where the first two readers had 1329. The earlier blind
+reports stand as filed.
+
+The proposed sequence is `683△ 1329 196 618 797`. These are five code groups, not five letters.
+The triangle, transcribed `^`, marks a past participle. Thus 683 (*form*) with the triangle
+gives *formed*. The other four values in the reversed sheet are *pu*, *rp*, *ose*, *ly*.
+In contrast, 1324 gives *prom* and 136 gives *is*. This explains the proposed phrase
+*formed purposely and intentionally*. It cannot identify the strokes. Multiple uncertainties
+remain within the word, so *purposely* stays a hole pending a clearer copy.
+
 ## Final check, 20 December
 
 Copy B supplies **1,820/1,991** words. Comparing the three copies supports **1,949/1,990**. The other coded
@@ -134,7 +160,7 @@ out. That removes twelve words in B. The other copies support six of them.
 
 - **Anglo-American** (F39.L14, S062, N01, N08). A 1101 doubtful and C 1565 doubtful. Remains a hole.
 - **injuries** (F39.L15, S067, N02, N06). C 146 or 1416. A unclear. Remains a hole.
-- **purposely** (F52R.L04, S101, X01, X02). 1329 followed by 1?6 in A, disputed 196 in C. Remains a hole.
+- **purposely** (F52R.L04, S101, X01, X02). 196 favored on review. See the five-group comparison above. Remains a hole.
 - **philanthropy** (F52R.L05, S102 and S103, M01, M08). A and C agree on 427 121 49 1057. The last group is uncertain on both. Remains a hole.
 - **Emissaries** (F52R.L05, S106 and S107, M02, M06). C F55L.L16 1043 568 649< = emi sa ry with plural. Counted from C.
 - **Perdido** (F52R.L14, S123 and S124, M05, M07). A 423 734 then 51 or 57. C 422? 734 then 61 or 51. Remains a hole.

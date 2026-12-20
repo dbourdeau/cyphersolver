@@ -930,7 +930,7 @@ the maintainers' decision. The Library of Congress letters of 18 and 19 November
 
 Claude Opus 5.5 (AI agents of Andrew Beling's project: the builder on 18 Dec, an independent cold check, and a second round on
 19 Dec with one blind helper agent, Claude Opus 5.5; a third round on 19 Dec that transcribed copy A's frame 0051 with one more
-blind helper, Claude Opus 5.5). No person has checked any of it. Full account: `beling/letters/1814-01-04/checks.md`.
+blind helper, Claude Opus 5.5). The work through 19 December was checked only by AI agents. See the 20 December sample below. Full account: `beling/letters/1814-01-04/checks.md`.
 
 - **What the frames are.** Copy B, "(Duplicate)": 0038 lower, 0039 (page 4), 0052R, 0053L, 0053R, 0054L. Copy C, "(Triplicate)":
   0054R-0057L (cover with Morris's clear words written above some lines, and the proposal). Copy A: 0050, 0051, 0052L (the proposal
@@ -1098,7 +1098,11 @@ of 19 December. The following results supersede the earlier per-group classifica
 
 - **Anglo-American** (S062, N01, N08). A 1101 doubtful and C 1565 doubtful. Remains a hole.
 - **injuries** (S067, N02, N06). C 146 or 1416. A unclear. Remains a hole.
-- **purposely** (S101, X01, X02). 1329 followed by 1?6 in A, disputed 196 in C. Remains a hole.
+- **purposely** (S101). Andrew Beling favored 196 in both strips and noted the preceding group.
+  X01 is copy A, frame 0050 line 19, groups 24–28. X02 is the Triplicate C, frame 0055 left
+  line 15, groups 1–5. The labels identify the two image strips. The little triangle after 683
+  marks the past participle. See [the comparison](beling/letters/1814-01-04/checks.md#five-groups-in-the-enclosure)
+  for the independent readings and why the word stays open.
 - **philanthropy** (S102 and S103, M01, M08). A and C agree on 427 121 49 1057. The last group is uncertain on both. Remains a hole.
 - **Emissaries** (S106 and S107, M02, M06). C F55L.L16 1043 568 649< = emi sa ry with plural. Counted from C.
 - **Perdido** (S123 and S124, M05, M07). A 423 734 then 51 or 57. C 422? 734 then 61 or 51. Remains a hole.
