@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "target": "hesse1634",
+  "title": "Three ciphered orders, probably from Hesse-Kassel, with their period decipherment (Marburg, 1633 or 1634)",
+  "documents": [
+    {
+      "id": "r4452",
+      "read": "read in part",
+      "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0003–0009 (DECODE R4452)",
+      "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
+      "year": 1634,
+      "country": "Germany",
+      "route": "Probably a Hesse-Kassel chancery to an unidentified recipient",
+      "language": "German",
+      "pages": 7,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Period reading beneath the groups. Some glosses or individual strokes remain doubtful."
+      },
+      "length": {
+        "tokens": 1437,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ct/a.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Arcinsys images 0003–0009, linked in sources.md",
+        "image_quality": "good",
+        "notes": "Two readings per image. Length counts active cipher positions, including unresolved signs and omitting explicit cancelled or nonprose marks kept in the literal file."
+      }
+    },
+    {
+      "id": "r4453",
+      "read": "read in part",
+      "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0010–0014 (DECODE R4453)",
+      "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
+      "year": 1634,
+      "country": "Germany",
+      "route": "Probably a Hesse-Kassel chancery to an unidentified recipient",
+      "language": "German",
+      "pages": 5,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Period reading beneath the groups. Some glosses or individual strokes remain doubtful."
+      },
+      "length": {
+        "tokens": 771,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ct/b.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Arcinsys images 0010–0014, linked in sources.md",
+        "image_quality": "good",
+        "notes": "Two readings per image. Length counts active cipher positions, including unresolved signs and omitting explicit cancelled or nonprose marks kept in the literal file."
+      }
+    },
+    {
+      "id": "r4454",
+      "read": "read in part",
+      "shelfmark": "Hessisches Staatsarchiv Marburg, 4 d Nr. 1218, Arcinsys 0015–0023 (DECODE R4454)",
+      "date": "[16 Feb 1634?], pencilled on shared wrapper beside ink 1633",
+      "year": 1634,
+      "country": "Germany",
+      "route": "Probably a Hesse-Kassel chancery to an unidentified recipient",
+      "language": "German",
+      "pages": 9,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Period reading beneath the groups. Some glosses or individual strokes remain doubtful."
+      },
+      "length": {
+        "tokens": 1811,
+        "unit": "mixed",
+        "measured": true,
+        "file": "ct/c.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Arcinsys images 0015–0023, linked in sources.md",
+        "image_quality": "good",
+        "notes": "Two readings per image. Length counts active cipher positions, including unresolved signs and omitting explicit cancelled or nonprose marks kept in the literal file."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Two-digit groups represent letters. Larger dot-delimited numbers and nonnumeric signs represent words and places. Several word values occur as paired numbers. The alphabet fits Historic Ciphers Portal key 23 and the word pairs fit key 92, with clerical variants and conflicts.",
+    "symbol_kind": "digits and symbols",
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "places",
+        "titles"
+      ]
+    },
+    "word_division": "none",
+    "sibling_key": "HStAM 4 d Nr. 1218 Part 1 image 0091 (key 23) for letters, Part 2 images 0314–0324 (key 92) for many whole words.",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": true,
+      "note": "Certain nonnumeric signs carry dots. Some numerals are set off by punctuation."
+    },
+    "nulls": "unknown",
+    "key_order": "alphabetical",
+    "digit_groups": {
+      "width": "2–3",
+      "separation": "mixed"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Period interlinear decipherment in the orders.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "key from archive",
+      "sibling key"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Andrew Beling directed the research. The current edition integrates earlier project image readings.",
+    "tools": [
+      "Python collation and replay"
+    ],
+    "models": [
+      "Claude Opus 5.5 for the earlier opening study and cold check",
+      "Sol high for later transcription, key comparisons, collation and integration"
+    ],
+    "first_date": "2026-12-12",
+    "last_date": "2026-12-12"
+  },
+  "solution": [
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "Pages 1-2 read by two blind AI helpers each, one after the other; key 23's alphabet read twice.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Key 23 (HStAM 4 d Nr. 1218 Teil 1 image 0091) found among ten 1630s key sheets of the volume because its columns matched glosses seen while screening; frozen check on page 1 (DigiCert 05:22:14 GMT): its alphabet gives the period decipherer's letter for 0.966 of 208 agreed groups against at most 0.221 for 1,000 shuffled keys. This identifies the alphabet the decipherer applied; it does not test the reading.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "verification",
+      "what": "Second frozen check on page 2, not compared before its stamp (DigiCert 05:35:55 GMT): 0.978 of 180 agreed groups against at most 0.261. The same key applied unchanged to the next page: a consistency check, not a held-out test.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Earlier opening reading from the period decipherer, 88/90 cipher words in the original two-page count. The original record is preserved.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "transcription",
+      "what": "19 additional images read in pairs. 3518 of 3623 aligned positions agree on the literal digits. The three text boundaries are carried separately.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "key from source",
+      "what": "Key 92 identifies the pair rows for Compagnie, Obrister, Paderborn, Regiment and Volck. It also matches other word codes, with specific conflicts retained. On the 361 strict opening alphabet positions, key 23 matches 358 and key 92 matches 21.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "reading",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Collated linked readings and English translations of the three texts. The interlinear clerk retains priority.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "method": "read from existing decipherment",
+    "method_basis": "The contemporary interlinear decipherment supplies the text. The key 23 alphabet and the matching portions of the key 92 nomenclator check and contextualize the clerk’s reading.",
+    "contribution": [
+      "transcription"
+    ],
+    "class": "read in part",
+    "fraction_read": 0.96185,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "readings/editorial-pages.tsv, by verification/replay.py. 832 of 865 visible enciphered prose word places in editorial division. Each doubtful or supplied word is a hole. Cancelled or detached marks are outside this count.",
+    "key": "partial",
+    "key_evidence": "Key 23 survives at HStAM 4 d Nr. 1218 Part 1 image 0091, and key 92 survives on Arcinsys 0314–0324. Key 23 gives 358/361 strict shared alphabet positions; key 92 supplies the recurring word pairs, with differences stated in the apparatus.",
+    "verification": [
+      "contemporary decipherment",
+      "key confirms"
+    ],
+    "gaps": [
+      {
+        "item": "Doubtful words and place readings marked in the three texts",
+        "blocker": "workable"
+      },
+      {
+        "item": "Exact relationship of the two keys to the packet and disputed or unlisted word codes",
+        "blocker": "open-codes"
+      },
+      {
+        "item": "Attribution, recipient, date and relationship between the texts",
+        "blocker": "workable"
+      }
+    ],
+    "credits": [
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "The interlinear reading and the surviving key tables in the Marburg volume."
+      },
+      {
+        "who": "antal_eugen",
+        "role": "pointer",
+        "note": "Historic Ciphers Portal key records and the publication of the key 92 opening leaf in 2022."
+      },
+      {
+        "who": "mirka",
+        "role": "pointer",
+        "note": "Co-author of the 2022 publication reproducing the first word-list leaf of key 92."
+      },
+      {
+        "who": "decode",
+        "role": "pointer",
+        "note": "Image-reference records R4452–R4454."
+      },
+      {
+        "who": "ajbeling",
+        "role": "transcription",
+        "date": "2026-12-12",
+        "note": "The three linked transcriptions, key-witness identification and editorial presentation with AI agents."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "r4452",
+        "label": "Text I, Arcinsys 0003–0009",
+        "transcription": "ct/a.txt",
+        "decryption": "ct/a-mechanical.txt",
+        "contemporary": "ct/a-clerk.tsv",
+        "reading": "readings/a-de.txt",
+        "translation": "readings/a-en.md",
+        "state": "read in part",
+        "language": "de",
+        "summary": "The writer orders the safe arrival of cavalry and the transfer of infantry companies to relieve the Green Regiment at Paderborn.",
+        "cipher_words": 307,
+        "holes": 12,
+        "read_share": 0.960912
+      },
+      {
+        "doc": "r4453",
+        "label": "Text II, Arcinsys 0010–0014",
+        "transcription": "ct/b.txt",
+        "decryption": "ct/b-mechanical.txt",
+        "contemporary": "ct/b-clerk.tsv",
+        "reading": "readings/b-de.txt",
+        "translation": "readings/b-en.md",
+        "state": "read in part",
+        "language": "de",
+        "summary": "A related opening repeats the intended relief of Paderborn, adds the Münster quarters and orders secrecy over the Green Regiment’s withdrawal.",
+        "cipher_words": 166,
+        "holes": 2,
+        "read_share": 0.987952
+      },
+      {
+        "doc": "r4454",
+        "label": "Text III, Arcinsys 0015–0023",
+        "transcription": "ct/c.txt",
+        "decryption": "ct/c-mechanical.txt",
+        "contemporary": "ct/c-clerk.tsv",
+        "reading": "readings/c-de.txt",
+        "translation": "readings/c-en.md",
+        "state": "read in part",
+        "language": "de",
+        "summary": "Seckendorf returns from Frankfurt with news of concentration in the Westerwald. The order calls for the same relief of Paderborn and discusses supplies, garrisons and the writer’s communications.",
+        "cipher_words": 392,
+        "holes": 19,
+        "read_share": 0.951531
+      }
+    ],
+    "key_file": [
+      "keys/key23-alphabet.tsv",
+      "keys/key92-selected-rows.tsv",
+      "keys/combined-comparison.tsv"
+    ]
+  }
+}
