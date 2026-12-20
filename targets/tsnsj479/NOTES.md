@@ -1,4 +1,4 @@
-Status: in progress (read in part, about 74%; the open rows give letters but no Arabic and have no outside blocker; PR #834 is open and Elbaum has not been contacted)
+Status: in progress (read in part, 310 of 412 non-alphabet cipher signs read, 75%, measured 20 Dec 2026; the open rows give letters but no Arabic; PR #834 was merged on 17 Dec 2026; Elbaum has not been contacted, and the candidate readings of 20 Dec 2026 are held for him, see "Held for Alan Elbaum")
 
 # T-S NS J479: Judaeo-Arabic jottings in an invented sign alphabet (Cambridge University Library, Cairo Geniza)
 
@@ -235,22 +235,77 @@ paper folio, both sides covered with jottings in many directions. Lead from the 
   unchanged (Elbaum partial and unpublished; no full reading anywhere). The open rows were not retried: the session
   proxy refused the Cambridge image hosts. Needs the scans, or Elbaum's mapping.
 
+17. 20 Dec 2026. **Word segmentation of the open rows (`segment_open.py`).** No Judaeo-Arabic model in `lang/` had a
+    colloquial or erotic register, so one was added: `ja-middle-arabic` (lang/models.json), built from two new OpenITI
+    sources (`ar-alf-layla`, the manuscript-based *Alf layla wa-layla*, double weight; `ar-tifashi-nuzha`, al-Tīfāshī's
+    *Nuzhat al-albāb*) and three Mamluk verse and adab texts, read through the Arabic-to-Hebrew letter mapping. Its words
+    (41,007 types) are the lexicon of a dynamic-programming segmenter; every combination of the variant sign values of
+    each open row (tr_hard_rows.md, tr_turned_rows.md) was segmented, gaps ignored. Null: 200 shuffles of the same
+    letters.
+    - **Control.** The seven rows that read (S1L01, S1L02, S1L04, S1L05 tail, S2L02, S2L09, S2L06) come back word for
+      word with the word breaks of the reading, at -0.90 to -1.39 per letter; their shuffles score -1.38 to -1.93;
+      null 0.00-0.01 for every control.
+    - **Open rows.** Best per row (per letter; null = share of shuffles at least as good, optimistic for the open rows
+      because the best of several variant strings is taken): S1L07 -1.22 (0.00, carried by הדה אלפרא; ינקר "pecks" is
+      flotsam); S2L10 -1.40 (0.01): אלי לי כה רחמה כס סרמה, only with the cup sign 13 read ס as on Elbaum's copy;
+      S2L17 last word -1.30 (0.04): ילי תבארי, or י לית יארב at -1.52; S1L08 -1.54 (0.06); S2U01 -1.50 (0.12) and
+      reversed -1.33 (0.07); S1L13 tail -1.44 (0.10) דרס אבו; S2L13 -2.38 (0.36) and reversed -1.76 (0.15). So S2L13
+      does not segment as Arabic in either direction, S1L08 and S2U01 sit at the edge of chance (consistent with letter
+      practice), and S2L10 and S2L17 segment better than chance but only through words that need a sign value not yet
+      checked on the image.
+    - **Hebrew hypothesis.** The same search with a Hebrew lexicon (Westminster Leningrad Codex, 20 books, from
+      openscriptures/morphhb on GitHub; 33,949 word types) fails on four of the seven controls (null 0.55-0.69) and on
+      S2L13 (0.58-0.62); no open row gives a Hebrew phrase. Hebrew is ruled out for S2L13 and not supported elsewhere.
+    - **Known texts.** Burda verses 3-5 were compared with S2L10 and S2L17 (no fit). The corpora were searched for the
+      candidate phrases: יא לית is common (45 times) but יא לית יא רב is not found; سرمه "his anus" is attested in
+      al-Tīfāshī's sexual vocabulary (5 times), never beside كس in one phrase. Atbash and albam pair drills were checked
+      for S1L08's ל-כ alternation: כ-ל is an atbash pair, but the rest of the row does not follow either scheme.
+    - **Images.** The Cambridge IIIF host, the Genizah blog host (Elbaum's images), CUDL and the Princeton Geniza Project
+      were all refused by this session's network allowlist (a proxy refusal, not a bot check; Chrome was not available
+      either), and no copy of `img/` exists in any checkout. So none of the candidate readings could be checked on the
+      signs, and the holes were not re-examined. Not a permanent blocker: a session with images.lib.cam.ac.uk allowed
+      can do it with `stitch.py`.
+    - **Recount (`count_read.txt`, `count_open.txt`, measured with `_check_profile.py --measure --letters
+      --drop-first`).** 310 signs read, 102 open (412): 75%. The earlier 302 of 406 was a hand count; the difference is
+      the date formula's סנת and אר (tr_year.md) and the single isolated signs now counted as open.
+    No sign moves from open to read: the candidates below need the images or Elbaum. Not counted.
+
+## Held for Alan Elbaum
+
+New candidate readings of 20 Dec 2026 (step 17). They are not on the public page and are held until Elbaum has seen them
+(the NOTES commitment above); Daniel Bourdeau to contact him. None is counted as read.
+
+- S2L10: [...]א לילי כה רחמה כס סרמה, "... my night(?) ... Raḥma, cunt, his arse(?)": needs sign 13 (a cup with a top bar,
+  our ב) to be ס, as Elbaum has it (כס); سرم "anus" is classical (al-Tīfāshī). If sign 13 is ב, nothing reads.
+- S2L17, last word: ילית יא רב, يا ليت يا ربّ "would that, O Lord!", reading the first cup as י (the U/yod confusion of
+  S2L09 בדי written ידי). Without that swap the best split is ילי תבארי, which gives no sense.
+- S1L06, first word: צרח, صرّح "he declared: Praise be to God, Lord of the worlds" (already the best guess in tr_hard_rows.md).
+- S1L13 tail: ... דרס אבו (a name with Abū?), weak (null 0.10).
+- S2L13 is not Arabic and not Hebrew in either direction (segmentation null 0.36 / 0.15; Hebrew 0.58 / 0.62): probably
+  another hand or Arabic script, as tr_hard_rows.md suspected.
+
 ## Result
 
 Key recovered from the ciphertext: the scribe's own alphabet rows (unlabelled, in Hebrew order) plus the frequent
 short words פי, יא, מן fixed every sign; the Burda verses then confirmed the key letter for letter. A simple
 substitution of the 22 Hebrew letters with a few variant signs and diacritic dots, Judaeo-Arabic plaintext. Read in
-part (about 74% of the non-alphabet cipher signs). Elbaum had mapped the signs and read parts before us (PGP 8804); his reading is unpublished, and his
+part (310 of 412 non-alphabet cipher signs, 75%, measured 20 Dec 2026 in `count_read.txt` and `count_open.txt`). Elbaum had mapped the signs and read parts before us (PGP 8804); his reading is unpublished, and his
 legible annotations agree with ours.
 
 ## Remaining gaps
 
-- S1L07 except הדה, S1L08, S2L10 except רחמה, S2L13, S2U01 (about 75 signs) - blocker: open-codes; clear signs that read
-  as letters but give no Arabic after every slot variant and both orientations were tried (steps 10, 14); S1L08 and
-  S2U01 look like letter practice. Needs a reader of Egyptian colloquial Judaeo-Arabic and Elbaum's own readings.
-- First words of S1L05 and S1L06, the tail of S1L13, the last word of S2L17 - blocker: open-codes; letters read,
-  meaning not found.
-- Holes in the paper (the word after من الهجر in S2L19, 0-4 letters at the start of S1L07, a few in the middle of S1L08) - blocker: illegible; lost in holes.
+- S1L07 except הדה, S1L08, S2L10 except רחמה, S2L13, S2U01 (56 signs) - blocker: open-codes; clear signs that read
+  as letters but give no Arabic after every slot variant and both orientations (steps 10, 14) and a lexicon segmentation
+  with a null (step 17). S1L08 and S2U01 segment at the edge of chance (letter practice likely); S2L13 is neither Arabic
+  nor Hebrew. S2L10 has a candidate (held for Elbaum) that turns on one sign. Next: check sign 13 of S2L10 and the
+  cups of S2L17 on the full-resolution scan (blocked in the 4 and 20 Dec sessions by the network allowlist, not by the
+  archive), then Elbaum's own readings.
+- First words of S1L05 and S1L06, the tail of S1L13, the last word of S2L17, the visible signs of S2L19 group 3 (25 signs) - blocker: open-codes; letters read, meaning
+  not found; candidates for S1L06 and S2L17 held for Elbaum.
+- Single isolated signs (S1L12, S2L04, S2L11, S2L12, S2L14, S2L16, S2L18, stray heads of S1V01-02, stray signs in S2L02 and S2L15; 21 signs) - blocker: too-short;
+  pen trials with no context.
+- Holes in the paper - blocker: illegible; lost in holes: the word after من الهجر in S2L19, 0-4 letters at the start
+  of S1L07, a few in the middle of S1L08 (not re-examined on 20 Dec: images not reachable from this session).
 
 Not counted as gaps: S1L10 is a letter trial, not text (near-palindromes, each letter in both of its forms); the
 Arabic-script lines on side 1 (petition and top line) are not cipher and are read only provisionally.
@@ -266,7 +321,11 @@ Arabic-script lines on side 1 (petition and top line) are not cipher and are rea
 - [x] print: PGP 8804, Elbaum's 2022 blog post and annotated copy (as a check), the Burda's standard text; nothing
   else published on the fragment (`dating_evidence.md`).
 - [x] key-rebuild: frequency, word-pattern and crib work; the variant alphabet of S1L14 gave the verb ويبكّ.
-- [x] retry: every open row re-read in both orientations with all variants (steps 10, 14).
+- [x] retry: every open row re-read in both orientations with all variants (steps 10, 14); segmented against a
+  Middle Arabic lexicon and a Hebrew lexicon with a shuffle null (step 17). Image re-check of the candidates and holes
+  not done: images.lib.cam.ac.uk, genizahfragments.lib.cam.ac.uk, cudl.lib.cam.ac.uk and geniza.princeton.edu refused by
+  the session network allowlist on 20 Dec 2026 (no Chrome in that session); retry from a session that allows them.
+- [ ] outside reader: Elbaum's own readings, and a reader of Egyptian colloquial Judaeo-Arabic (needs Daniel to write).
 
 ## Manuscript scans
 

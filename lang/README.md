@@ -77,6 +77,7 @@ Always normalise candidate plaintext with the same scheme as the model (`models.
 | `ar-mamluk` | Arabic c. 1320–1370 | OpenITI: diwans of Ṣafī al-Dīn al-Ḥillī and Ibn Nubāta, al-Ṣafadī's *Kashf al-ḥāl* and *Alḥān al-sawājiʿ*, al-ʿUmarī's *al-Taʿrīf*, 2.2 M letters, norm `arabic` | Mamluk chancery and adab Arabic (qaysarani1350) |
 | `he-tanakh` | Hebrew, biblical | 24 books of the Hebrew Bible from the Sefaria API (21,800 verses, 1.4 M consonants), norm `hebrew` (22 consonants, finals folded), built by `python -m lang.build_he_tanakh` | Hebrew-script ciphers; rough fit for Geniza prose (tsk2424, tsk2437) |
 | `ja-from-arabic` | Arabic read as Judaeo-Arabic in Hebrew letters | the `ar-mamluk` corpora through the usual Arabic-to-Hebrew letter mapping (28 letters merge into 22), norm `ja` | proxy for Judaeo-Arabic in Hebrew script; real spelling differs (matres lectionis, final alif) (tsk2424, tsk2437) |
+| `ja-middle-arabic` | Middle Arabic read as Judaeo-Arabic in Hebrew letters, c. 1250-1450 | OpenITI: *Alf layla wa-layla* (manuscript-based eScriptorium transcription, double weight), al-Tīfāshī's *Nuzhat al-albāb* (Kraken OCR), Ṣafī al-Dīn al-Ḥillī, Ibn Nubāta, al-Ṣafadī's *Alḥān*; 3.7 M characters, norm `ja`. Its words are also the lexicon of `targets/tsnsj479/segment_open.py` | colloquial and erotic Judaeo-Arabic (tsnsj479) |
 | `pt-`, `da-`, `sv-`, `pl-`, `hu-`, `cy-modern` | | ~1–6 M each | language ID, northern/eastern targets |
 
 ## Known gaps
