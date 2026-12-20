@@ -15,6 +15,8 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Quebec': [46.81, -71.21],  # carleton1782
+    'Sorel': [46.04, -73.11],  # carleton1782 (Haldimand, 16 Mar 1782)
     'Lugano': [46.0, 8.95],  # mazzini1870
     'Bern': [46.95, 7.45],  # polyak80263, polyak80264
     'Glückstadt': [53.79, 9.43],  # pentz1630

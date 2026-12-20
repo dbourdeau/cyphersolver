@@ -63,6 +63,10 @@ alignment, no score); the new key uses nothing from p. 122. The reference passag
 `reading.md` (sentences, with the key misses marked) and `decryption.tsv` (every word: groups, decode). The three cipher
 pages give sense against the clear copy: 233 cipher words (p. 120: 82, p. 121: 91, p. 122: 60); 14 of them need a letter the key does not give, so 219 are sure (94.0%, round-7 review: read in part, under the 95% bar);
 letters are marked `{x}` in 14 words (3, 6 and 5), and three words of p. 121 rest on a doubtful sign.
+**20 Dec 2026**: on the post-test key `key3_posttest_2026-12-20.tsv` (the frozen key plus 6-9 f and 6-12 l, line 6
+counted two places early as the learned 6-10 i already shows; 6-9 wants f at all three of its uses), From, frontiers
+and fleet read, so 222 of 233 are sure (95.3%), 11 marked (3, 5 and 3); decryption `decryption_key3.tsv`. The frozen
+key and the measured test are unchanged.
 `CLEAR_COPY.md`: our reading of pp. 134-135. A model's transcription and reading: no person has checked them.
 
 ## p. 121 (added 4 Dec 2026)
