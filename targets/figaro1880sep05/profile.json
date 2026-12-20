@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "target": "figaro1880sep05",
+  "title": "L. C. 15 cipher notice in Le Figaro, 1880-09-05 (catalogue 5569)",
+  "documents": [
+    {
+      "id": "5569",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1880-09-05, classified notices, L. C. 15; Müller crop 18800905-LC15.jpg",
+      "year": 1880,
+      "date": "1880-09-05",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Reinhard (aureleindicia) published an unsegmented fragment ('recletrste bentadmmbrembien nt par') in Lectures partielles; Daniel Navarro Leiva documented the 5=m/v polyphony in the 1879-1880 L. C. 15 series."
+      },
+      "length": {
+        "tokens": 31,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800905-LC15.jpg), archived in crops/notice_5569.jpg.",
+        "image_quality": "fair"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1879-1880 Le Figaro L. C. 15 mixed-alphanumeric substitution table.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md) and targets/figaro1879lc15.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription from Müller's Gallica crop, mechanical replay under the L. C. 15 table, and 5,000-trial French trigram control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 31 printed characters from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "Applied and verified the 1879-1880 L. C. 15 substitution table (targets/figaro1879lc15).",
+      "result": "worked",
+      "technique": [
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Reinhard (aureleindicia) published an unsegmented fragment ('recletrste bentadmmbrembien nt par') in Lectures partielles; Daniel Navarro Leiva documented the 5=m/v polyphony in the 1879-1880 L. C. 15 series.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Reinhard (aureleindicia) published an unsegmented fragment ('recletrste bentadmmbrembien nt par') in Lectures partielles; Daniel Navarro Leiva documented the 5=m/v polyphony in the 1879-1880 L. C. 15 series."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "note": "Documented the 1879-1880 L. C. 15 table and 5=m/v polyphony."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "Independent visual transcription, mechanical replay, reading verification, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5569",
+        "language": "fr",
+        "state": "read",
+        "summary": "Received letter. Stay well. I adore you. M. B. M. B. Returning soon to Paris.",
+        "read_share": 1.0,
+        "cipher_words": 12,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "31 of 31 printed cipher signs decoded (100%).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
