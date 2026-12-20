@@ -18843,6 +18843,31 @@
   },
   "philip1556": {
    "skip": "no DECODE record known (AGS Estado leg. 513 docs. 20-23, lead 4733 carries no DECODE id; the vetting of 7 Dec 2026 found no record or reading of the panel in DECODE); nothing to correct"
+  },
+  "windischgraetz1721": {
+   "writeup": "https://cyphersolver.com/windischgraetz1721.html",
+   "key": {
+    "decode": "R5029",
+    "how": "Jakub Mírka's reconstructed key (xlsx on R5029, 2023), applied unchanged; four codes from interlinear glosses in R5025-R5028"
+   },
+   "cite": "Jakub Mírka, key reconstruction (xlsx) on DECODE R5025-R5029, 19 June 2023",
+   "fields": {},
+   "records": {
+    "R5029": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Partially decrypted",
+     "note": "Leopold Viktorin to Ernst Friedrich von Windischgrätz, Brussels, 18 Nov 1721 (DECODE's direction is right: the writer is the envoy who made the Spanish accession with Beretti Landi at The Hague, and Ernst Friedrich's R5028 of 3 Dec 1721 answers this letter). Read in part with Mírka's key: every letter-spelled passage gives German; by cipher words 51 of 80 read. Clear text transcribed in full. Additions to the key from glosses in the sibling letters: 78 = Compagnie (R5026 p.4 '85 191 78 85 152' glossed 'der Ostend. Compagnie dem Kayser', so 191 = Ostendisch alone), 103 = (Prinz) Eugen (R5028 p.1 'P.E.', R5026 p.5 'Eug.'; the key's '[Emp...?]'), 99 = Engländer (confirmed), 167 = Graf Miosch (R5025 p.3; the key's '[Micosch?]'). Open: 101, 102, 111, 130, 131, 139, 146, 149, 151, 164, 168, 172, 181, 182, 204, 205 (probably Rialp, from R5028's clear text), 206, 209, 225.",
+     "reading": [
+      {
+       "file": "targets/windischgraetz1721/R5029_reading.md"
+      },
+      {
+       "file": "targets/windischgraetz1721/R5029_transcription.txt"
+      }
+     ],
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {
