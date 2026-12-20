@@ -1,8 +1,8 @@
 # Two cipher recipes in Dresden Mscr.Dresd.J.345
 
-Status: read in part.
+Status: read (record check of 18 December 2026; the page still says "read in part" and needs re-review).
 
-Larry Beck and Sonny Panesar, with ChatGPT, applied the adjacent alphabet on f. 248v to recipes on ff. 249r and 249v. The earlier review verified the line replays and sampled the divider marks. The sure-word figures are 150 of 154 on f. 249r and 155 of 156 on f. 249v. The latter includes the two legible words *in iren*, whose meaning remains uncertain. The four cipher lines beginning f. 250r belong to a third text. Two measures, kept apart on the page: 1,463 of 1,470 signs carry a value (7 unread), and 305 of 310 words are sure in the two recipes. Catalogue 1164 covers further leaves and stays open. Historical medical claims belong to the manuscript. The alphabet and literal sign replays accompany the latest divider transcriptions.
+Larry Beck and Sonny Panesar, with ChatGPT, applied the adjacent alphabet on f. 248v to recipes on ff. 249r and 249v. The earlier review verified the line replays and sampled the divider marks. The sure-word figures are 150 of 154 on f. 249r and 155 of 156 on f. 249v. The latter includes the two legible words *in iren*, whose meaning remains uncertain. The four cipher lines beginning f. 250r open a third text: they announce the seven planetary characters drawn below them, and the continuation below the drawings goes on with the same text. Two measures, kept apart on the page: 1,463 of 1,470 signs carry a value (7 unread), and 305 of 310 words are sure in the two recipes. Catalogue 1164 covers the further cipher leaves after f. 251v and stays open; this target covers ff. 249r-251v. Historical medical claims belong to the manuscript. The alphabet and literal sign replays accompany the latest divider transcriptions.
 
 Source submission and review: https://github.com/dbourdeau/cyphersolver/issues/787
 
@@ -21,9 +21,18 @@ The first 20 rows were transcribed by visual sign shape and hashed locally befor
 ## Remaining gaps
 
 - damaged cipher signs and quantity mark - blocker: illegible; Four uncertain letters of the first recipe, one in the second, the clear quantity mark and the first sign on f. 250r remain uncertain in the filed proxy rows.
-- beginning of the third text on f. 250r - blocker: illegible; The first sign is doubtful; the four lines are filed as a fragment. The present continuation stops at a blank section on f. 251v.
+- first sign of the third text on f. 250r - blocker: illegible; [?un], Nun by sense, the one hole of the four opening lines (17 of 18 words read; see the record check below). The present continuation stops at a blank section on f. 251v; the leaves after it are catalogue 1164, outside this target.
 - doubtful signs in the continuation on ff. 250r–251v - blocker: illegible; The unresolved strokes and botanical terms remain marked in the [continuation](continuation/reading.md).
 - initials on f. 251v.02 and .04 - blocker: illegible; Heavy ink leaves two alternative readings.
+
+## Record check against the read bar, 18 December 2026
+
+Done by one of our AI agents (Claude Opus 5.5), from the files only; no image was opened and no person has checked it. No sign, value or word of the readings changes.
+
+- **The f. 250r opening.** Its four lines were filed in November as a fragment, decoded, not read. Beck and Panesar's joined German in `editorial-notes.md` reads as a sentence: "[?un] wil ich dir ſchreiben der ſiben planeten karacter, zuo erst den ſaturnum, darnach die andern nach ordnung" ("[Now?] I will write out for you the characters of the seven planets, first Saturn, then the others in order"). The continuation read in December shows what the lines are: the heading of the seven planetary drawings, after which the text goes on below them ("Itzt wirt ich anzeigen die ſchrift der XII englen ..."). So they are covered as the opening of the third text, not left as a stray fragment. Their text is now in `250r-reading.md` and `250r-translation.md`, copied unchanged from `editorial-notes.md`. 17 of 18 cipher words are read; the hole is the first word, whose first sign is doubtful. That is read under the short-text floor (under 40 words, at most 2 holes). Counted with the continuation as one text, the third text is 397 of 405 words (0.980), so the class does not rest on the floor.
+- **The counts, by words.** f. 249r 150/154, f. 249v 155/156 (the contributors' counts), f. 250r lines 1-4 17/18, continuation 380/387. `research/reading_audit/v10_relabel.py` gives 0.962, 0.994, 0.944 and 0.941. The continuation's 0.941 is low only because that script scores the editorial marks for drawings ([figures], [terminal marks], [drawing on verso], [dark mark], [℞]: 10 holes) and counts each two-letter alternative ([s|t], [u|w], [b|d], [h|k]) as two words. Without those, the same script gives 0.979. If the uncertain-sense phrases (herſehen de, eins gleichs lang, ſchottenlen ktig) were counted as holes too, it would still be about 0.96.
+- **The four conditions.** (1) Every document is at or over 95%, or within the short-text floor. (2) No gap is untried: every Escalation step is done. (3) Every document in the target is covered: the two recipes, the opening of the third text and its continuation to the ruled blank on f. 251v. (4) What stays open is illegible or doubtful signs. So the class is read for ff. 249r-251v. The key is the manuscript's own alphabet.
+- **Scope, for the maintainers.** The cipher section of the manuscript runs on after the ruled blank, to about f. 259r (catalogue 1164, vetting of 3 November 2026: images 509-523). This target is read only as far as f. 251v. If the maintainers count the whole cipher section as one target, the class goes back to read in part until those leaves are read. Catalogue 1164 is where they stay open now.
 
 ## Escalation
 
