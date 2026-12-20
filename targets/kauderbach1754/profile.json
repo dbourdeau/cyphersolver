@@ -324,7 +324,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "DECODE notes that the Hague cabinet never solved them; no printed decipherment found.",
+   "where": "DECODE notes that none of Kauderbach's encrypted messages intercepted in The Hague were ever solved; no printed decipherment found.",
    "found": "unknown",
    "used": false
   },
@@ -538,7 +538,7 @@
   {
    "date": "2026-12-20",
    "kind": "reading",
-   "what": "Re-measured the nine readings by the strict read bar (v10_relabel.measure_text): 2,089 of 2,401 cipher words (0.870), not the stored 0.936-0.986. Clear words of the copy that mark_emendations.py had bracketed as emendations (R1044 the quoted clause, R1958 ici, the date, l'on est generalement) marked ⟨ ⟩ and left out. Reader emendations reverted where the decryption gives a word as written: qu'ont roulé, pour requerir, montre, connoitre (R2078, R2080), Il m'ajouta, pourroient, disposé (R1958), il a parole, diminue (R2079), defence (R2082), n'a peut etre, craint, le Pais Bas, que loin d'en agir ainsi elle (R1044), au, de raisons, obligé, je sai, au Pays Bas (R2081), l'ambr. (R1043, three times).",
+   "what": "Re-measured the nine readings by the strict read bar (v10_relabel.measure_text): 2,089 of 2,401 cipher words (0.870), not the stored 0.904-0.986. Clear words of the copy that mark_emendations.py had bracketed as emendations (R1044 the quoted clause, R1958 ici, the date, l'on est generalement) marked ⟨ ⟩ and left out. Reader emendations reverted where the decryption gives a word as written: qu'ont roulé, pour requerir, montre, connoitre (R2078, R2080), Il m'ajouta, pourroient, disposé (R1958), il a parole, diminue (R2079), defence (R2082), n'a peut etre, craint, le Pais Bas, que loin d'en agir ainsi elle (R1044), au, de raisons, obligé, je sai, au Pays Bas (R2081), l'ambr. (R1043, three times).",
    "result": "worked",
    "technique": [
     "contextual inference"
@@ -571,6 +571,12 @@
    "technique": [
     "contextual inference"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Claims review of the write-up: sigla given as settled only where NOTES ## Sigla settles them (S, Q, P, Y); the second-figure rule corrected (0 occurs as second figure in 10, 20, 30, 40, 60, 90); DECODE's birth year 1701 given beside the Saechsische Biografie's 1707; DECODE's date of R2078 (24 Dec 1754) given beside the copy's heading (23 Dec); unsourced stream statistics cut; three, not four, flagged doubts settled; the earlier stored read_share range is 0.904-0.986.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -618,7 +624,7 @@
    "key confirms",
    "statistical test"
   ],
-  "notes": "fraction_read = share of the 8,512 groups carrying a key value (only 10, 20, 40, 90 guessed, 12 occurrences). Readers estimate 65-97% of the text read in sense per letter; R1954 weakest; the clear sigla are read from context only. 22 Oct 2026, reading audit: R1954 decoded, not read; class read -> read in part; fraction_read 0.998 -> 0.81. 20 Dec 2026 (round 30): 49 = per (was sa); clear passages taken out of the count; reader emendations reverted where the key gives a word; four transcriber-flagged doubts settled by the decode; R1954 read in part (0.876). fraction_read now the strict word count over all ten letters.",
+  "notes": "fraction_read = share of the 8,512 groups carrying a key value (only 10, 20, 40, 90 guessed, 12 occurrences). Readers estimate 65-97% of the text read in sense per letter; R1954 weakest; the clear sigla are read from context only. 22 Oct 2026, reading audit: R1954 decoded, not read; class read -> read in part; fraction_read 0.998 -> 0.81. 20 Dec 2026 (round 30): 49 = per (was sa); clear passages taken out of the count; reader emendations reverted where the key gives a word; three transcriber-flagged doubts settled by the decode; R1954 read in part (0.876). fraction_read now the strict word count over all ten letters.",
   "credits": [
    {
     "who": "contemporary",

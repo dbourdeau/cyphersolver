@@ -48,7 +48,7 @@ abbreviations inside the runs (`E.M.`, `C./.`, `Q./.`, `M./.`, `S./.`, `J./.`, `
    code, not a running key.
 4. Digits 5 and 8 are never inside a code group: dropping them (single-digit nulls) gives a clean 2-digit phase
    (IC 2.72 vs 2.10; 4-phase 0.155/0.161 vs 0.103/0.103). Code table after re-alignment (`align.py`, Viterbi
-   pair model with skip penalty): first digit in {0,1,2,3,4,6,7,9}, second in {1,2,3,4,6,7,9}; ~50 codes in real use.
+   pair model with skip penalty): first digit in {0,1,2,3,4,6,7,9}, second in {1,2,3,4,6,7,9}, with 0 also second in 10, 20, 30, 40, 60, 90 (`key.json`; never 5 or 8); ~50 codes in real use.
    The same pair profile in every letter: one key for 1754-58.
 5. Letter-homophonic solves (quadgram coordinate ascent, validated on synthetic French at 98% with 2% noise and
    through the full digit pipeline) fail on the real stream (-4.7 to -5.1 per token vs -3.9 synthetic); German,
