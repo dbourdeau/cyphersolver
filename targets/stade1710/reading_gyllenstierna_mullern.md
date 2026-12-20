@@ -1,10 +1,10 @@
 # Reading: Nils Gyllenstierna to Chancery Councillor Gustaf Henrik von Müllern (Stade, 6 November 1710)
 # Archive: Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670 (Fach 76 Nr. 38), fols. 100r-101r (aufn_0101-0102).
 # Date: Stade, 6 November 1710 (Stade d. 6 Nov: 1710).
-# Conventions: decryption_mullern.txt gives the exact line-by-line mechanical decode with [clear] vs cipher tokens separated.
+# Conventions: decryption_gyllenstierna_mullern.txt gives the exact line-by-line mechanical decode with [clear] vs cipher tokens separated; word_ledger_gyllenstierna_1710.tsv tabulates every cipher run and hole.
 # This reading joins cipher syllables and clear German prose into sentences; {Hans Maj:t} marks nomenclator 591 (His Royal Majesty).
 # Unresolved scribal-slip holes are marked honestly in angle brackets: <Relat-296>, <ederd>, <masures>.
-# Measured over cipher words only: 41 of 44 (93.2%), 3 holes.
+# Measured over cipher words only (see word_ledger_gyllenstierna_1710.tsv): 41 of 44 (93.2%), 3 holes.
 
 Cantzley Rath von Müllern.
 Wohlgebohrner Herr, insonders hoch zu ehrender Herr Cantzley Rath.

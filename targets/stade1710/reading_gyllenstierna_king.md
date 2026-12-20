@@ -1,10 +1,10 @@
 # Reading: Nils Gyllenstierna to King Charles XII (Stade, 6 November 1710)
 # Archive: Niedersächsisches Landesarchiv, Abt. Stade, Rep. 5a Nr. 670 (Fach 76 Nr. 38), fols. 76r-80v (aufn_0077-0082, fair copy; working draft fols. 63r-72v).
 # Date: Stade, 6 November 1710 (Stade d. 6 Novemb 1710).
-# Conventions: decryption_king.txt gives the exact line-by-line mechanical decode separating [clear] manuscript prose from cipher groups.
+# Conventions: decryption_gyllenstierna_king.txt gives the exact line-by-line mechanical decode separating [clear] manuscript prose from cipher groups; word_ledger_gyllenstierna_1710.tsv tabulates every cipher run and hole.
 # This reading joins cipher words and clear context into coherent sentences; {Eders Maj:t} (500) and {Hans Maj:t} (591) mark the royal nomenclator codes, and {B.B.}, {C.C.C.}, {D.D.D.}, {E.E.E.}, {G.G.G.}, {L.L.}, {N.N.N.}, {O.}, {S.S.}, {W.W.W.}, {Y.}, {Z.Z.} mark the manuscript diplomatic sigla.
 # Open codes and garbled cipher chains are marked honestly in angle brackets (<...>).
-# Measured over cipher words only: 707 of 744 (95.0%), 37 holes.
+# Measured over cipher words only (see word_ledger_gyllenstierna_1710.tsv): 693 of 729 (95.1%), 36 holes.
 
 # fol. 76v
 daß diese durch die schwere Zeiten und Kriegslasten vorhin geschwächte Provinzen eine ihren Kräften so disproportionirte Verpflegung von einem starken Dragoner Regimente und Infanterie von vier und einem halben Regimente zu fuß lange solten reichen können, welches ja leichter {Ew. Königl. Mayt.} alß selbst gnädig beurtheilen und ermeßen werden; ja weniger will hiebey mit lamentablen obwol wahrhaften vorstellungen des beklagenswürdigen Zustandes und gantz erschöpften Vermögens {Ew. Königl. Mayt.} Teutschen Provincien beschwerlich fallen.
