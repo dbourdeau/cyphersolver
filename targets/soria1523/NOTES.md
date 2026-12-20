@@ -34,6 +34,15 @@ Images: `img/` (git-ignored; fetched 2026-09-19 with the bordeaux cookie). Not p
 - Bergenroth, CSP Spain vol. 2 no. 586 calendars f. 577 (13 Aug 1523) from the clear parts only; no
   decipherment. The other items are not calendared.
 - DECODE: all eleven "Non-decrypted".
+- **Both keys are in print** (found 6 Nov 2026 in lannoy1527, recorded here 20 Dec 2026): J. C. Galende Díaz, "La
+  correspondencia cifrada del embajador Lope de Soria", *Hispania* 52/181 (1992), pp. 493-520, prints Soria's cipher
+  with the Emperor (Cipher 1, pp. 497-499) and a similar second one (Cipher 2, pp. 499-504). S. Tomokiyo (Cryptiana
+  `spanish2.htm`; local copy `targets/lannoy1527/prior/spanish2.txt`, lines 138-143, git-ignored) assigns R9488-R9490,
+  R9492, R9493 to Cipher 1 (= key A; he notes symbols not in Galende Díaz's table) and R9491, R9494-R9498 to Cipher 2
+  (= key B). O. Kolosova's doctoral thesis (2017, TESEO 34168) prints Soria-Charles V keys as Ko.6 (= key B, de = zog,
+  by `targets/lannoy1527/NOTES.md`) and Ko.16 (`research/sweep_2026-12-06_rah_soria/candidates.json`). Neither print was
+  seen here. Both keys were rebuilt here on 19 Sept 2026 without them: independent re-solutions. No printed reading of
+  these eleven letters is known.
 - No key for either cipher found: the BRAH 9/15 key book (DECODE R9815-R9832) was checked page by page; none of
   its alphabets matches. A decrypted sibling of another envoy (Alonso Sánchez, R9768) uses a different cipher.
 
@@ -158,8 +167,13 @@ groups in both copies: no new evidence. 13 Aug measured 404/408 = 99.0% (was 401
 - [x] siblings: all eleven records and the duplicates used; R9844 (30 Dec 1523) found with the court's decipherment
 - [x] clear-pages: R9844 ff. 36r-36v "A claro / B claro" aligned for key B
 - [x] known-keys: BRAH 9/15 key book (R9815-R9832) checked page by page, no match; Sanchez R9768 a different cipher
-- [x] print: Bergenroth CSP Spain vol. 2 no. 586 (clear parts only)
+- [x] print: Bergenroth CSP Spain vol. 2 no. 586 (clear parts only); Galende Díaz, Hispania 1992, prints both keys (Cipher 1 = key A, Cipher 2 = key B, per Tomokiyo, Cryptiana spanish2.htm; not seen, not online) and Kolosova 2017 (TESEO 34168) Ko.6 and Ko.16 (not fetched): could value the open key-A and key-B groups, not compared
 - [x] key-rebuild: key A by annealing with a Castilian 4-gram model plus hand fixes; key B from R9844
 - [x] retry (5 Oct 2026): R9493 (key-A copy of the post data, interlinear decipherment of the closing), R9495, R9496 (new paragraph) and the clear foot of R9491 used as second witnesses; every letter re-measured with measure/measure.py. Not done: other decrypted Soria letters of 1523-24 in Salazar 9/29-9/31 to attest the key-B residue
 - [x] retry (23 Oct 2026, v8): R9494 reading scored on explicit holes (0.583); decoded, not read
 - [x] retry (6 Nov 2026): R9498 block 2 transcribed and collated with R9497 block 2 and f. 579r; z7∞ = 'me a' (R9498 tec ∞), pac = sobre; paf, sud, xuf yic written the same in both copies
+
+## Maintainer decisions, 20 Dec 2026
+- Prior art (coordinator's decision at the second claims review of soria1527): key B is Soria's "Cipher 2" with the Emperor, printed by Galende Díaz, *Hispania* 1992 (pp. 499-504 per Tomokiyo; the article as a whole pp. 493-520), whom Tomokiyo ties to R9491 and R9494-R9498; probably also Kolosova's doctoral thesis Ko.6. By the same source key A is his "Cipher 1" (pp. 497-499; R9488-R9490, R9492-R9493). Both were found after the rebuild (6 Nov 2026, lannoy1527) and neither was seen or used: the rebuild of key B from R9844 and the annealing break of key A were independent. Recorded in `profile.json` conditions.prior_solution (exists "partial", found "after reading", used false), outcome.method_basis and both parts' basis.
+- Methods kept: key A stays "key recovered from ciphertext-only", key B "key recovered based on plaintext from external sources". `docs/_methods.py` defines ciphertext-only as "no plaintext and no existing key was used", with an earlier solution found afterwards stated in the write-up as an independent re-solution; a printed key found after the break does not make either method false. The page says so (documents section, glance, Sources).
+- Key-B source letters, for soria1527 and the ledgers: R9844, R9491, the post data of R9492, R9494 (checked against R9495), R9497 and R9498 (The records above; keyB.md, consolidated table; R9493 and R9496 are further copies, used only as second witnesses on 5 Oct 2026).

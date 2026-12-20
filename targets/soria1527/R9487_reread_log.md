@@ -126,3 +126,11 @@ with no overlay.
 Strict count (`research/reading_audit/v10_relabel.py` measure_text, `clear_markup` ⟨⟩): **250 of 285 cipher words, 35
 holes, 0.877**. Before: 260 of 291 (0.893), which counted 28 clear words as read and left the C-start fragment out
 (about 232 of 279, 0.83, by today's rules).
+
+## 20 Dec 2026, second claims review: zif
+
+`keyB_R9487.md` gave zif = -cierto from the "Claro *desconcierto* region", but `claro.md` B line 4 reads *qualquier
+desor[den …]*: the Claro does not have *desconcierto*, so the value is by sense. zif is now open and *desconcierto*
+(`zog ∂ zof zif r`) a hole, `[?desconcierto]`. Strict count: **249 of 285 cipher words, 36 holes, 0.874** (was 250, 35,
+0.877). Groups valued from the Claro: sixteen; open: 11 of 48 groups, 12 of 103 group tokens. The open-avenues bar (80%)
+now holds for a C-start fragment of up to 42 words (249 / 311 = 0.801).
