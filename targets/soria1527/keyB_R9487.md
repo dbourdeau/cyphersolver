@@ -6,7 +6,8 @@ The key is Soria's key B (`../soria1523/keyB.md`), rebuilt in soria1523 from the
 consolidated table). R9488-R9490 and the bodies of R9492-R9493 are key A and do not bear on it. The same key is printed as Soria's
 "Cipher 2" with the Emperor in Galende Díaz, *Hispania* 52/181 (1992), pp. 499-504 (per S. Tomokiyo, Cryptiana
 `spanish2.htm`, who ties it to R9491 and R9494-R9498; not seen here), and probably in Kolosova's doctoral thesis (2017,
-TESEO 34168) as Ko.6; the rebuild in soria1523 was made without either. This file lists only what R9487 adds or changes, with the evidence. Code order (keyB.md): z A-De,
+TESEO 34168) as Ko.6 (Ko.6 is probably key B: the master's thesis of 2016 prints Soria's de = z-o-g; the Ko numbering
+is the doctoral thesis's, per Cryptiana spanish2C.htm via the 6 Dec 2026 sweep); the rebuild in soria1523 was made without either. This file lists only what R9487 adds or changes, with the evidence. Code order (keyB.md): z A-De,
 y Di-Es, x F-L, t M-Pa, s Pa-R, p Se-Y.
 
 ## Code groups valued from the Claro (f. 34r), the decipherment of the time

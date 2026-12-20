@@ -2191,13 +2191,18 @@
     "R9494": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Key-A letters read nearly throughout; key-B in substance.",
+     "note": "Date: 1523, not 1524 as DECODE gives (the letter is dated 26 July 1523 in its own text). Key-A letters read nearly throughout; key-B in substance.",
      "reading": [
       {
        "file": "targets/soria1523/read_r9494.md"
       }
      ],
-     "sent": false
+     "sent": false,
+     "fields": {
+      "start_year": "1523",
+      "start_month": "7",
+      "start_day": "26"
+     }
     },
     "R9495": {
      "decode_status": "Non-decrypted",
@@ -2235,13 +2240,18 @@
     "R9498": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Duplicate of R9497 (used as a check); the reading of R9497 applies. Key-A letters read nearly throughout; key-B in substance.",
+     "note": "Date: 1523, not 1524 as DECODE gives (the letter is dated 13 August 1523 in its own text). Duplicate of R9497 (used as a check); the reading of R9497 applies. Key-A letters read nearly throughout; key-B in substance.",
      "reading": [
       {
        "file": "targets/soria1523/read_r9497_full.md"
       }
      ],
-     "sent": false
+     "sent": false,
+     "fields": {
+      "start_year": "1523",
+      "start_month": "8",
+      "start_day": "13"
+     }
     }
    }
   },
@@ -13795,7 +13805,7 @@
     "R9487": {
      "decode_status": "Non-decrypted",
      "proposed": "Partially decrypted",
-     "note": "Date is 13 Dec 1527, not 1517: docket f. 34r 'xiij de deziembre [1]527'; content (Genoa lost, Clement VII gone to Orvieto, Antonio de Leyva at Milan, Bourbon's jewels pawned at Genoa). Image 4 right (f. 34r) is the contemporary decipherment 'Claro' A, B, C, torn in B and C. B and C deciphered from the cipher of ff. 31v and 33r with Soria's key B (rebuilt from DECODE R9844 and extended from the key-B letters R9491, the post data of R9492, R9494 (checked against R9495), R9497 and R9498; R9488-R9490 and the bodies of R9492-R9493 are key A; the key is printed as Soria's Cipher 2 in Galende Díaz 1992): 249 of 285 cipher words read; eleven code groups open; the start of C (foot of f. 31v) torn and faded.",
+     "note": "Date is 13 Dec 1527, not 1517: docket f. 34r 'xiij de deziembre [1]527'; content (Genoa lost, Clement VII gone to Orvieto, Antonio de Leyva at Milan, Bourbon's jewels pawned at Genoa). Image 4 right (f. 34r) is the contemporary decipherment 'Claro' A, B, C, torn in B and C. B and C deciphered from the cipher of ff. 31v and 33r with Soria's key B (rebuilt from DECODE R9844 and extended from the key-B letters R9491, the post data of R9492, R9494 (checked against R9495), R9497 and R9498; R9488-R9490 and the bodies of R9492-R9493 are key A; the key is printed as Soria's Cipher 2 in Galende Díaz 1992, per Tomokiyo, not seen): 249 of 285 cipher words read; eleven code groups open; the start of C (foot of f. 31v) torn and faded.",
      "reading": [
       {
        "file": "targets/soria1527/R9487_reading.md"
