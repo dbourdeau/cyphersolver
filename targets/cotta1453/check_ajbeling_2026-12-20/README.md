@@ -33,6 +33,14 @@ On 59 comparable signs there are eight changes. Even perfect choices for every o
 
 ## Transcription doubts
 
+**R5444, positions 51–54.** Andrew Beling checked the four shapes in the sample on 20 December.
+He read 51 and 52 as plain, leaned toward plain at 53 and saw the dot at 54. He also pointed
+out the mark well below 51. In the full image (1758 × 886 pixels), the feet of 51 on row 08 end
+at about y = 434. A strip of clean paper separates them from the stroke at (1216,448), which
+continues into the upright of an L-shaped sign on row 09. The point at (1323,477) is instead
+between the feet of 54. On 53 the ink at the left foot remains joined. We cannot exclude a dot
+touching the foot. The register keeps it open, leaving 67 clear examples.
+
 [The other 38 locations](other_marks.tsv) cover every occurrence of the four long-tailed arc forms and of the closed double bar in the revised lists. These were checked against the proposal. Only the sample and the 68-position panel had separate blind checks.
 
 * **Lambda.** On the small key image one reader saw a point low inside the form under *g* (A2.07), the independent reader did not. Neither resolved a dot on A3.01 under *a*. Both distinguished the roof at *f* and ring at *p*. The evidence for the dot is strongest in the letters. Compare R5443.02 after the hash and .03 after the reversed c with lower loop with the same two dotted forms explicitly recorded by [reader D](../../cotta1453b/verification/check/R5499_readerD_transcription.txt) as `{lam.}` in R5499.03. Each copy also has an undotted form nearby.
