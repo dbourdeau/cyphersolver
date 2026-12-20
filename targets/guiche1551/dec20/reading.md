@@ -26,8 +26,8 @@ propos que [?Mignet] a tenus à ⟨l'ambassadeur de Senes qui estoit icy, lequel
 avec Dom Die[g]o⟩. Et pour ce que ledict Sr cardinal a commancé à vous escripre de ceste affaire, je m'en
 remettray à ce qu'il vous en escripra. J'entendz que ⟨le conte Saincte Fiore est mal satisfaict de [::], et que
 facilement se reduiroit au service du roy⟩ … de la Seance ⟨le service⟩ qu'il peut faire …. Car ledict personnage
-qui estoit icy tractant ⟨avec moy l'affaire du sieur Barnabe Adorne⟩ … la responce qu'a… … ⟨vous informer du
-ser[v]ice que le roy pourroit avoir du dict sieur Barnabe, et aussi des conditions qu'il demanderoit.⟩
+qui estoit icy tractant ⟨avec moy l'afaire du sieur Barnabe Adorne⟩ … la responce qu'a… … ⟨vous informer du
+ser[v]ice que le roy pourroit avoir du didict sieur Barnabe, et aussi des conditions qu'il demanderoit.⟩
 
 ## Notes
 
@@ -35,6 +35,9 @@ ser[v]ice que le roy pourroit avoir du dict sieur Barnabe, et aussi des conditio
   sign W, three times, all where the sense wants g; kept as holes), q[u]e (L1) and ser[v]ice (L10) (the tailed 9/g
   sign, answered "none / other" on plate 2911), [?moie] (L1: the key gives m o i e; no reading found), and [::] (the
   code sign, one occurrence).
-- "le service" (L7-L8): the second sign at the head of L8 is a 3 with a stroke over the first sign; read as p it gives
-  "service", read as the barred p (s) "servise", a spelling of the time; the word is the same either way.
+- "le service" (L7-L8): the run "le servi" (L7) goes on at the head of the next line with two signs, p 3 (c e), before
+  the clear "qu'il peut faire"; the p has a stroke across it. Read as p it gives "service", read as the barred p (s)
+  "servise", a spelling of the time; the word is the same either way (NOTES, 20 Dec 2026, L7).
+- "du didict sieur" (L11): the decryption is "dudidictsieur", the syllable "di" written twice by the writer (a
+  dittography); it is left as the cipher has it and read "du dict sieur". "l'afaire" (L8) is the spelling the key gives.
 - `[?Mignet]` is in the clear text, outside the cipher count.

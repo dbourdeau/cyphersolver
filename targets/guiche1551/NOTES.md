@@ -103,8 +103,8 @@ thumbnail was cut and before the answers; one amendment tightened five boxes bef
 - **L7.** The run "le servi" goes on at the head of the next line with two signs, p 3 (c e), before the clear
   "qu'il peut faire": "le service" (the p has a stroke across it; read as the barred p it gives "servise", the same word).
 - **Strict count** (`research/reading_audit/v10_relabel.py` `measure_text`, cipher words only, `cipher_markup` ⟨⟩):
-  before, `dudout/reading.md` 87 of 105 (0.829; four of its holes were bare `[…]` marks for clear words next to the
-  cipher spans); after, `dec20/reading.md` 92 of 99 (0.929). Holes: Die[g]o x2, vn[g], q[u]e, ser[v]ice, [?moie], [::].
+  before, `dudout/reading.md` 87 of 105 (0.829; six of its holes were bare `[…]` marks for clear words between the
+  cipher spans, so 87 of 99 without them); after, `dec20/reading.md` 92 of 99 (0.929). Holes: Die[g]o x2, vn[g], q[u]e, ser[v]ice, [?moie], [::].
 
 ## Transcription doubts
 
@@ -136,6 +136,16 @@ thumbnail was cut and before the answers; one amendment tightened five boxes bef
   needs the claims review and `--reviewed` (left to the coordinator).
 - Clear words not transcribed are written `…` without brackets in `dec20/reading.md`, so that the cipher-only count
   does not take them for unread cipher words.
+- Claims review of the page (20 Dec 2026): the siblings step counts as done on the scope it covered (the leaf, the next
+  leaf, the margin and Morvilliers' 1549 letter, fr. 3138 view 70). The rest of fr. 3138 was not searched for another
+  letter of La Guiche in this cipher; conservatively it stays an open avenue (below), and the open-avenues tier stands.
+- "du dict sieur" (L11): the decryption has "dudidictsieur", the syllable "di" written twice (a dittography of the
+  writer). `dec20/reading.md` and the page now give it as the cipher has it, "du didict sieur", with a note; a mark
+  inside the word (di‹di›ct and the like) splits it into three words for the counter, so the word is left whole. It
+  counts as read, as before: re-measured 92 of 99, unchanged. "l'affaire" (L8, decryption "lafaire") is now "l'afaire",
+  the spelling the key gives; count unchanged.
+- Correction to the 20 Dec strict-count note: six, not four, of the holes in `dudout/reading.md` were bare `[…]` marks
+  for clear words (87 of 105 with them, 87 of 99 without).
 
 ## Files
 
@@ -156,7 +166,7 @@ Measured 20 Dec 2026 (`dec20/reading.md`, cipher words only): 92 of 99 read, 7 h
 
 ## Escalation
 
-- [x] siblings: leaf, next leaf and margin of La Guiche checked; fr. 3138 view 70 has Morvilliers' 1549 letter with its decipherment (a different key)
+- [x] siblings: checked the leaf (f. 60v-61r), the next leaf and the margin of La Guiche's letter, and Morvilliers' 1549 letter in the same volume (fr. 3138 view 70, with its decipherment, a different key); the rest of fr. 3138 was not searched for other letters in this cipher (see Maintainer decisions, 20 Dec 2026, and Open avenues)
 - [x] clear-pages: La Guiche has no decipherment on the leaf, the next leaf or the margin
 - [x] known-keys: 20 Dec 2026, the repository searched for keys of French correspondence from Rome c. 1551, of La Guiche and of fr. 3138: only Morvilliers's 1549 despatch (fr. 3138 no. 24, f. 70, another alphabet); none values the code sign or the tailed 9
 - [x] print: 20 Dec 2026, Ribier, Lettres et memoires d'estat (1666), vol. 2, OCR text of archive.org `bub_gb_qWTswSr32NYC` grepped: no copy of this letter, no decipherment; Barnabo Adorne (pp. 189-191) and Dom Diego's departure from Rome in Nov 1551 (pp. 355-356) are there (see the 20 Dec section). A web search (20 Dec) found no edition either
