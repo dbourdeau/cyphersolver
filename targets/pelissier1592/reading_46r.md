@@ -18,8 +18,8 @@ seiourner dauantage par deça si Je n'estois assisté de sadite Maiesté, veu qu
 satisfaict au payement des sommes qui m'ont esté prestées a Madrid, e[t]} Que le long temps quil y auoit que Je le luy
 auois faict entendre sans quil meust faict responce me faisoit cognoistre que {ma demande n'estoit r[ais]onable(?), et
 que lon auoit peu de satisfaction de tant d'importunités que J'ay données. A ceste ocasion J'estois(?) venu prendre
-congé de sadite Maiesté et de luy, et me retirer en France; que Je le suppliois de me procurer ce bien auec briefueté(?), par
-ce que chacun iour de retardement me rendoit mon voiage dificile, et la longueur m'ostoit les moyens du t[ou]t(?). Il
+congé de sadite Maiesté et de luy, et me retirer en France; que Je le suppliois de me procurer ce bien auec briefueté, par
+ce que chacun iour de retardement me rendoit mon voiage dificile, et la longueur m'ostoit les moyens du tout. Il
 me respondit que [?] auoit ses ministres par dela} qui luy rendoient compte de tout ce qui y passe et quil leur
 adressoit aussy ses commandements pour les choses quelle cognoissoit estre necessaires, de sorte quil despendoit de mon
 choix {de m'en aller ou de demeurer. Sur quoy Je luy repliquay qu'en l'estat ou Je me retreuuois si J'estois
@@ -122,3 +122,9 @@ Still open:
 4. **The barred 8 (Z8) = q**: quoy (C12), quelque (C25), quatre (C26), fruit qu- (C17), qu'il and que les (C34).
    The pass-2 transcription had these as I, F or z.
 5. **Dagger on a delta (#o)** is a null, except in "estoit" in C32, where it has to be o.
+
+## Pass 5 (20 Dec 2026)
+
+- C8/C9: briefueté(?) -> briefueté. The sign after lam is a 9 with its loop left of a descending stem (q9 = f), not the a-form ring centred on the stem; 3 = b (listed value) (crops/p5_46r_C9q.jpg).
+- C10: du t[ou]t(?) -> du tout. The delta after h is round, closed, with a straight ascender (o), not D: v A h o X 4y = d u t o u t (crops/p5_46r_C10z.jpg).
+- Checked, unchanged: C1 [du](?) (signs read δ π x, no d-u); C4 e[t] (row ends n e3, three-stroke null, #: no t); C7 J'estois(?) (the sign after 80 is a plain 24 = o, not z4: crops/p5_46r_C7zz.jpg); C27 ou plus(?) (the sign after A is the pound-shaped L = u, not a p-sign: crops/p5_46r_C27a.jpg); C30 [de] (remercié is followed only by a three-stroke null, then p f = la: crops/p5_46r_C30.jpg).
