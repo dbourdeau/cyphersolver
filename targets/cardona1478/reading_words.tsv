@@ -2,8 +2,9 @@
 # status: R read, P probable, H hole. Post-test values (not covered by the held-out test): m_ = f, fbar = v, gx = s (was gx = e until 2 Dec 2026), qbar = b, 2 = h; from 2 Dec 2026 also dl = a (torgar) and 8 pdd as one figure = e (comensat). One model reader; no person has checked.
 # Recounted by a cold-check AI agent (Claude Opus 5.5), 28 Nov 2026, after the test: words with a supplied letter, words resting on a sign the two readers disagree on (ruled by one more model helper, so probable under the #1021 review rule), and the spurious L07 'a' (one sign read twice) corrected; R 67, P 15, H 21 of 103.
 # Further reading, 2 Dec 2026 (AI agent, Claude Opus 5.5; one more blind reader of the glosses and of L01-L09): Camarata read as the key gives it, pactat, the L04 division, merged words across line ends (castelvitran?o, comensat), the L03 slip (a + sab = ab), R 71, P 18, H 10 of 99.
+# Further reading, 20 Dec 2026 (AI agent, Claude Opus 5.5; DARA images re-read on enlarged crops, no person): post-test values now in key_after_test.tsv (o = a and tloop = m added); alguns, l'ofici, ame, molt, altrament (one word across L14-L15, gloss "e altrament") and the uncounted L08 p(er) now probable; R 70, P 24, H 5 of 99.
 # line	word	status	note
-L01	turmentat	P	H1 reads g g (r r); the second reader reads g gbar (r m): turmentat; top gloss turmentar; cold-check helper saw the second reader's barred g here (which would give turmentat), settled by a model: still a hole; 2 Dec 2026: a third blind reader also sees the barred g at L01 #4, so the tested key gives turmentat; a disputed sign settled by models: probable
+L01	turmentat	P	H1 reads g g (r r); the second reader reads g gbar (r m): turmentat; top gloss turmentar; cold-check helper saw the second reader's barred g here (which would give turmentat), settled by a model: still a hole; 2 Dec 2026: a third blind reader also sees the barred g at L01 #4, so the tested key gives turmentat; a disputed sign settled by models: probable; 20 Dec 2026: on a 3x crop L01 #4 has a stem rising above the bowl with a crossbar, unlike the plain 9 of L01 #3 (a fourth model reading, no person): still probable under the #1021 rule
 L01	fil	P	m_ = f added after the test; top gloss fill
 L01	baro	R	top gloss baro
 L01	de	R	
@@ -30,15 +31,15 @@ L04	torgar	P	2 Dec 2026: s r g Rp dl = t o r g _: dl (one occurrence) = a propos
 L04	e	R	2 Dec 2026: 7bar t = r e: the r ends torgar and t gives e, as the 28 Nov division (torg_re) did not see; ... torgar e a nomenar ...
 L04	a	R	
 L04	nomenar	R	top gloss nomenar
-L04	alguns	H	decodes _lgun (sign o); 2 Dec 2026: o b Rp ls u gx: alguns if o = a and gx = s (head gloss alguns); o has no value
+L04	alguns	P	decodes _lgun (sign o); 2 Dec 2026: o b Rp ls u gx: alguns if o = a and gx = s (head gloss alguns); o has no value; 20 Dec 2026: o = a proposed after the test (key_after_test.tsv), one place, from context and the head gloss alguns; with gx = s the extended key gives alguns; probable
 L04	dels	P	cold check 28 Nov: readers differ on the l sign (bbar / t2); the cold-check helper saw the first reader's sign: settled by a model, probable (#1021 rule); top gloss dels
 L05	don	R	gloss don
 L05	gismundo	R	gloss Gismundo
 L06	de	R	gloss de
-L06	son	H	decodes so: gloss son
-L06	offici	H	decodes lo_ici; gloss offici
-L06	gran	H	decodes gra (Rp g p) ; gloss gran
-L06-07	carrec	H	decodes ica / rrec; gloss carrec
+L06	so(n)	H	decodes so: gloss son; 20 Dec 2026: the sign after r (L06 #5) is a tall closed b on the crop, not the open v of L05 (compared side by side): the key gives so + l (l'ofici), not son; the gloss writes son; a slip of the writer or an old form, not settled
+L06	l'ofici	P	decodes lo_ici; gloss offici; 20 Dec 2026: re-divided: b c m_ dot2 3 b6 = l o f i c i, l'ofici (the office; gloss offici); m_ = f proposed after the test; probable
+L06	gran	H	decodes gra (Rp g p) ; gloss gran; 20 Dec 2026: the crop shows the 6-shaped b6 (= i, tested) after Rp g p: the key gives grai; the gloss writes gran; not given by the key, hole
+L06-07	carrec	H	decodes ica / rrec; gloss carrec; 20 Dec 2026: L07 #1 is s either way (gx = s or ae = s; the readers differ only on the shape): the extended key gives ca | srrech; the gloss writes carrech; an extra or wrong sign of the writer, hole
 L07	per	R	gloss per
 L07	hauer	P	cold check 28 Nov: decodes _auer: sign 2 has no tested value (2 = h added after the test); gloss honer/hauer
 L07	yo	R	gloss yo
@@ -52,8 +53,9 @@ L08	a	R	gloss a
 L08	tres	R	gloss tres
 L08	mil	R	gloss mil
 L08	florins	P	2 Dec 2026: m_ a c g dot2 v ae = _lorins: the first sign is m_ (the 28 Nov note named 7 by mistake); m_ = f added after the test; gloss florins
-L09	aure	H	cold check 28 Nov: decodes are; the cold-check helper saw the second reader's barred g at L09 #2, which would give ame: unread; 2 Dec 2026: a third reader also sees gbar at L09 #2 (ame); still unread
-L10	[?]olta	H	first sign tloop without value
+L08	p(er)	P	20 Dec 2026: dot3 (= p, tested) after florins, before the clear q (que) with its bar: the abbreviation p(er) of perque, half in cipher; not counted before 20 Dec 2026; the expansion is supplied, so probable
+L09	ame	P	cold check 28 Nov: decodes are; the cold-check helper saw the second reader's barred g at L09 #2, which would give ame: unread; 2 Dec 2026: a third reader also sees gbar at L09 #2 (ame); still unread; 20 Dec 2026: the enlarged crop shows a stem rising above the bowl of L09 #2 with a hook at the top (gbar-like), as the second reader, the cold-check helper and the 2 Dec reader saw: ame (gbar = m tested); the gloss over L09 writes ame molt; a disputed sign settled by models: probable
+L10	molt	P	first sign tloop without value; 20 Dec 2026: re-divided: tloop r a s = ? o l t, then xo b = al (the 28 Nov split [?]olta + al read xo twice); tloop = m proposed after the test from the gloss ame molt (key_after_test.tsv); yo ame molt al don Gismundo; probable
 L10	al	R	gloss al
 L10	don	R	gloss don
 L10	gismundo	R	gloss Gismundo
@@ -78,8 +80,7 @@ L14	senyor	R
 L14	de	R	
 L14	camarata	R	2 Dec 2026: the tested key gives camarata with nothing supplied (s = t as in dit, iusticia, reportaria); Camarata = Cammarata in Sicily, not Camarasa; the glosses write Ramacara / Ramaxara
 L14	e	R	
-L14	altra	R	
-L15	[?]ent	H	first sign tloop without value
+L14-15	altrament	P	20 Dec 2026: one word across the line end: t p a s g p | tloop t v s = e altra | m e n t; the gloss over L14 writes e altrament; L15 #1 is tloop (reader 1) or gbar = m (reader 2); tloop = m proposed after the test; replaces altra (R) and [?]ent (H); probable
 L15	que	R	
 L15	del	R	
 L15	don	R	
@@ -87,7 +88,7 @@ L15	gismundo	R
 L15	qui	R	
 L15	es	R	
 L15	pobre	R	
-L15	[?]	H	dots3row pbar pw: no value
+L15	[?]	H	dots3row pbar pw: no value; 20 Dec 2026: dots3row pbar pw after pobre: three raised dots and two p-like signs, each once, no value; the gloss above also ends in dots after pobre; extent unknown, counted as one word
 L16	carrec	R	
 L16	e	P	cold check 28 Nov: the second reader has no sign here; the cold-check helper saw the sign z: settled by a model, probable (#1021 rule); 2 Dec 2026: a third reader likens z to the clear-hand y before vergonya; kept as the cipher sign z = e of the tested key, probable
 L16	ne	R	
