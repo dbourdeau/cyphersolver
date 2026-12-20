@@ -366,6 +366,36 @@
         "image_quality": "good",
         "notes": "13 cipher lines transcribed sign by sign from 1:1 crops before decoding; not frozen"
       }
+    },
+    {
+      "id": "R9655",
+      "read": "read in part",
+      "shelfmark": "RAH, Signatura 9/26, f. 303 (DECODE R9655)",
+      "date": "13 Nov 1522",
+      "year": 1522,
+      "country": "Spain",
+      "route": "Venice -> imperial court",
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 368,
+        "unit": "mixed",
+        "measured": true,
+        "file": "R9655_signs.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "DECODE full-size image fetched 2026-10-23 (main checkout img/); DECODE served only its forbidden placeholder to a script on 2026-12-20",
+        "image_quality": "good",
+        "notes": "17 cipher lines transcribed sign by sign from 1:1-3x crops before decoding; not frozen. Second copy of the same text: the cipher postscript of R9651 f. 278r-v, compared afterwards (R9655_vs_R9651.md)"
+      }
     }
   ],
   "system": {
@@ -987,11 +1017,61 @@
       "kind": "access",
       "result": "partial",
       "what": "Triage of the 40 unworked Sánchez records on their full-size DECODE images (dec2026/TRIAGE_40.md): all Sánchez cipher, none with a decipherment of the time on its images; not transcribed or decoded. R9614 counted once with R9613 (maintainer decision): fraction_read 0.728 -> 0.746 (5,206/6,978)."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "result": "failed",
+      "what": "DECODE filesrv re-tried for R9599, R9611, R9622, R9655: every full-size image request now returns the 17,947-byte forbidden placeholder (record pages still served, a fresh session cookie does not help). Images already in the main checkout's git-ignored img/ (fetched 23 Oct 2026) used instead: R9633, R9636, R9638, R9639, R9643, R9651, R9655."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "result": "worked",
+      "what": "R9655 (13 Nov 1522, f. 303r): 17 cipher lines transcribed sign by sign from 1:1-3x crops before decoding (R9655_signs.txt, 368 tokens measured); four signs of Tomokiyo's table labelled apart (e9 c, E e, xm m, 3f a); one passage struck by the writer (l. 08)."
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "crib",
+      "result": "worked",
+      "what": "R9655 found to be the copy of R9651's cipher postscript of 13 Nov (f. 278r-v, after the clear 'somos a xiij del dicho y es treslado de otra ... al duq de Sessa el qual me escrive'); the R9651 copy read as a check (R9655_vs_R9651.md): same text, other homophones in places.",
+      "technique": [
+        "plaintext matching",
+        "crib testing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "result": "worked",
+      "what": "tac = escrive entered in key_codes.tsv: R9655 'veg vad xig Sessa pef tac vog yeh' = R9651 clear 'al duq de Sessa el qual me escrive vog yeh'; slot between tub escrevi and toc exercito; also builds R9655 303r.07 and R9653 299v.08. Not covered by the R9632 held-out test.",
+      "technique": [
+        "plaintext matching"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "result": "partial",
+      "what": "R9655 decoded (dec2026/decode_signs.py, R9655_decode.txt) and read (R9655_reading.txt, R9655_en.md): 102 of 157 cipher words sure (65.0%), 44 probable, 2 restored, 9 unresolved; every sentence builds. Bergenroth's CSP 500 abstract ('another nuncio ... formerly had a mission to Spain from Pope Leo') agrees. Counted once with R9651's postscript: with tac = escrive also filling R9607 65v.23 and 66v.06 (1,130 -> 1,132 sure), fraction_read 0.746 -> 0.744 (5,310/7,135).",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "result": "partial",
+      "what": "Open groups in R9655 by sense and slot, not entered: tab = España? (slot before espa(g)nol), yob = Bolonia? (between bien and buen), zub = Adorno? (after Geronimo), lud = presente? (slot after principal, against it), nag unknown (between no and obispo).",
+      "technique": [
+        "contextual inference",
+        "key-structure hypothesis"
+      ]
     }
   ],
   "outcome": {
     "method": "read from existing decipherment",
-    "method_basis": "23 Oct 2026 (b23): R9635 is read from its contemporary decipherment, a clear copy on f. 22r of the DECODE record, checked against the figures of ff. 20r-20v with Tomokiyo's 2025 key. R9653 has no decipherment: its cipher (f. 299r foot and f. 299v) was read sign by sign with Tomokiyo's key and builds sentences only in its first paragraph, so it stays decoded, not read. r2i (23 Oct 2026): R9613 and R9641 read from contemporary decipherments imaged on DECODE (R9613 ff. 206-207; R9641's on ff. 187-188 under R9642), each checked against its cipher with Tomokiyo's key; R9635's torn passage filled from its own cipher. 20 Dec 2026: R9621 read from the decipherment of the time under its cipher (f. 56r); 27 code values added to the key from R9614 aligned with R9613's decipherment (key recovered in part from adjacent plaintext), not covered by the R9632 held-out test (dec2026/README.md).",
+    "method_basis": "23 Oct 2026 (b23): R9635 is read from its contemporary decipherment, a clear copy on f. 22r of the DECODE record, checked against the figures of ff. 20r-20v with Tomokiyo's 2025 key. R9653 has no decipherment: its cipher (f. 299r foot and f. 299v) was read sign by sign with Tomokiyo's key and builds sentences only in its first paragraph, so it stays decoded, not read. r2i (23 Oct 2026): R9613 and R9641 read from contemporary decipherments imaged on DECODE (R9613 ff. 206-207; R9641's on ff. 187-188 under R9642), each checked against its cipher with Tomokiyo's key; R9635's torn passage filled from its own cipher. 20 Dec 2026: R9621 read from the decipherment of the time under its cipher (f. 56r); 27 code values added to the key from R9614 aligned with R9613's decipherment (key recovered in part from adjacent plaintext), not covered by the R9632 held-out test (dec2026/README.md). 20 Dec 2026 (later): R9655 transcribed sign by sign and read in part with the key; it is the copy of R9651's cipher postscript of 13 Nov, whose writer put one phrase in clear ('el qual me escrive'), which gives tac = escrive (key recovered in part from adjacent plaintext).",
     "contribution": [
       "transcription",
       "key extended or corrected",
@@ -999,9 +1079,9 @@
       "catalogue correction"
     ],
     "class": "read in part",
-    "fraction_read": 0.746,
+    "fraction_read": 0.744,
     "fraction_read_method": "measured",
-    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,130/1,554, R9610 693/1,137, R9640 712/1,200, R9647 666/1,072 = 5,206/6,978 = 0.746. R9593, R9653 and R9637 are decoded, not read, and not counted. Same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 40 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md).",
+    "fraction_read_source": "20 Dec 2026, measured, strict (sure words only), over the cipher words of the counted texts: R9635 292/296, R9613 1,254/1,258 (with R9614, its second cipher copy, counted once: maintainer decision of 20 Dec 2026), R9641 414/416, R9621 45/45, R9607 1,132/1,554 (tac = escrive at two places, later 20 Dec), R9610 693/1,137, R9640 712/1,200, R9647 666/1,072, R9655 102/157 (with R9651's postscript, its second copy, counted once) = 5,310/7,135 = 0.744. R9593, R9653 and R9637 are decoded, not read, and not counted. Before R9655 and tac were added (same day): 5,206/6,978 = 0.746; same basis before this day's work, R9614 counted apart: 5,912/8,189 = 0.722; with R9614 apart after it: 5,995/8,232 = 0.728. Earlier: 0.75 (23 Oct 2026, estimated on another basis). Not a share of the whole group: 38 Sánchez records are triaged but not decoded (outcome.gaps, dec2026/TRIAGE_40.md), and R9651's 8 November letter is not read.",
     "key": "partial",
     "verification": [
       "key confirms",
@@ -1031,9 +1111,9 @@
         "detail": "r2o (23 Oct 2026): read sign by sign with Tomokiyo's key (R9593_signs.txt, partial reading R9593_reading.md, 0.614 explicit holes, hole rate 0.13): xe, vub, lud, fug, la, lif, ni, fu, sag, nif, ram, tag, zom, fag, pil, dug, nad, mug, tem, nog, ca, ce absent from or not fitting the published key, mostly met once; no decipherment bound or imaged, not in CSP Spain 2; 20 Dec 2026: la = platica (from R9613) does not fit its two places here (cargo [la] vuestra magestad, [la] donde); none of the other open groups is among the dec2026 values"
       },
       {
-        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651, R9655; 40 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear)",
+        "item": "the other Sánchez records of 9/23-9/26 (R9594, R9595, R9596, R9597, R9598, R9599, R9600, R9601, R9602, R9603, R9604, R9606, R9608, R9609, R9611, R9612, R9615, R9616, R9617, R9618, R9619, R9620, R9622, R9623, R9624, R9625, R9626, R9627, R9628, R9629, R9630, R9631, R9632, R9633, R9636, R9638, R9639, R9643, R9651 (its 8 November letter; the 13 November postscript was read with R9655); 38 records, some duplicates: R9616/R9617, R9624/R9626/R9627, R9628/R9629; R9625 and R9638 mostly clear)",
         "blocker": "not-attempted",
-        "detail": "20 Dec 2026: all 40 triaged on the full-size DECODE images (dec2026/TRIAGE_40.md): every one is a cipher letter in Sánchez's cipher and none carries a decipherment of the time on its images; none was transcribed or decoded (Tomokiyo 2025 decoded their opening lines up to R9632). R9621 (read from its decipherment) and R9637 (decoded, not read) left this list; R9657 is Lope Hurtado's. No blocker from outside: each is readable sign by sign with the key, 1-18 pages apiece; not done for lack of session time. "
+        "detail": "20 Dec 2026: all 40 triaged on the full-size DECODE images (dec2026/TRIAGE_40.md): every one is a cipher letter in Sánchez's cipher and none carries a decipherment of the time on its images; none was transcribed or decoded (Tomokiyo 2025 decoded their opening lines up to R9632). R9621 (read from its decipherment) and R9637 (decoded, not read) left this list; R9657 is Lope Hurtado's. No blocker from outside: each is readable sign by sign with the key, 1-18 pages apiece; not done for lack of session time.  20 Dec 2026 (later): R9655 transcribed and read in part (it is R9651's postscript); R9651's postscript compared; the rest not reached in the session. On that date DECODE's filesrv returned its 17,947-byte forbidden placeholder to a script (it had served the images without a login earlier the same day), so only the records whose images are in the main checkout's img/ (R9633, R9636, R9638, R9639, R9643, R9651) can be worked without a fresh login or a browser"
       },
       {
         "item": "Lope Hurtado records R9634, R9644-R9646, R9648-R9650, R9652, R9656, and R9657",
@@ -1043,12 +1123,27 @@
       {
         "item": "R9607, R9610, R9614, R9640, R9647: code groups absent from the key (about 120 groups, 235 places, some of them spelled fragments counted as groups; list by dec2026 count)",
         "blocker": "open-codes",
-        "detail": "20 Dec 2026: 46 places filled with values from R9613's decipherment (dec2026/README.md); 24 places where those values do not build the sentence left open; the rest are groups met once or twice with no decipherment (lif, dud, lud, dug, him, nof, tac, vug, sod, seb ...)"
+        "detail": "20 Dec 2026: 46 places filled with values from R9613's decipherment (dec2026/README.md); 24 places where those values do not build the sentence left open; the rest are groups met once or twice with no decipherment (lif, dud, lud, dug, him, nof, vug, sod, seb ...); later on 20 Dec 2026 tac = escrive filled R9607 65v.23 and 66v.06 (three other tac places left)"
       },
       {
         "item": "R9607, R9610, R9614, R9640, R9647: spelled words settled by sense between look-alike signs ({w} probable) or reading only after one sign is relabelled ({w†})",
         "blocker": "not-attempted",
         "detail": "needs a person: under the owner rule of #917 an AI's choice between look-alike shapes counts as probable, so these words count only after a person's blind sign check on the DECODE images (the images are now served without a login). The checker's blocker types have none for 'needs a person's check'; kept as not-attempted for that reason. R9614's words are in any case given by R9613's decipherment."
+      },
+      {
+        "item": "R9655 (= R9651 postscript): open code groups lud (del <lud>, probably presente), tab (en <tab>, probably España), yob (<yob> por governador, probably Bolonia), nag (me enbio a <nag> la carta), zub (De Geronimo <zub>, probably Adorno)",
+        "blocker": "open-codes",
+        "detail": "20 Dec 2026: values by sense and alphabetical slot only (tab before teb espa(g)nol; yob between yib bien and yuc buen; lud's slot after lod principal argues against presente); no decipherment of R9651 or R9655 imaged; held as holes (grade I)"
+      },
+      {
+        "item": "R9655: three short runs (303r.08-09 'g g n t4' before yob; 303r.10 'U o g Yo' after anque; 303r.12 'l 3' after espero) and segun <de>",
+        "blocker": "open-codes",
+        "detail": "20 Dec 2026: the second copy in R9651 differs on a letter in two of them and agrees in the third (R9655_vs_R9651.md); not settled by the sense"
+      },
+      {
+        "item": "R9655: 44 spelled words settled by sense between look-alike signs ({w}, {w†})",
+        "blocker": "not-attempted",
+        "detail": "needs a person's blind sign check on the image (owner rule of #917; maintainer decision of 20 Dec 2026, as for the five letters above); 20 of them are written with other signs in R9651's copy, which agrees"
       }
     ],
     "credits": [
@@ -1165,7 +1260,10 @@
         "state": "decoded, not read"
       },
       {
-        "doc": "R9613",
+        "doc": [
+          "R9613",
+          "R9614"
+        ],
         "label": "R9613 (+ second cipher copy R9614), Venice, 18 June 1522 (RAH Salazar 9/24 ff. 203-210)",
         "transcription_missing": "The cipher was not transcribed sign by sign; the text comes from the decipherment of the time on ff. 206-207.",
         "contemporary": "R9613_decifrado_f206.txt",
@@ -1252,10 +1350,10 @@
           "date": "2026-11-12",
           "note": "dudout/R9607_reading.md read as Spanish sentences, line by line, from a blind sign transcription decoded with key_codes.tsv unchanged: 1,121 sure, 116 probable (look-alike signs r/y, s/t, f/s, m/r, d/e resolved by sense), 2 restored, 316 unresolved of 1,555 words: 72.1 % sure only by the README rule, 79.5 % in the contributor's sure + probable count (read in part either way). Sentences build on every page (e.g. 'Arman todavia galeras y hasta agora han armado aqui ... sin las que arman en Candia'; 'los de esta republica me han enbiado ... la minuta de lo que han escrito ...; esta bien conforme a aquello'); the unresolved runs are scattered, mostly spelled words mis-transcribed on look-alike signs."
         },
-        "note": "Key validated on a held-out passage of R9632 by one pre-registered measure (PASS, z = 5.68, dudout/protocol/). No decipherment imaged on the record; not in CSP Spain 2. 20 Dec 2026 (dec2026/README.md): 10 code-group holes filled by key values entered from R9614 x R9613's decipherment (alphabetical slot checked): 1,130 sure of 1,554 words = 72.7% (delta on the recorded 1,121/1,555; the values are not covered by the R9632 held-out test).",
-        "read_share": 0.727,
+        "note": "Key validated on a held-out passage of R9632 by one pre-registered measure (PASS, z = 5.68, dudout/protocol/). No decipherment imaged on the record; not in CSP Spain 2. 20 Dec 2026 (dec2026/README.md): 10 code-group holes filled by key values entered from R9614 x R9613's decipherment (alphabetical slot checked): 1,130 sure of 1,554 words = 72.7% (delta on the recorded 1,121/1,555; the values are not covered by the R9632 held-out test). Later on 20 Dec 2026: tac = escrive (entered from R9651's clear copy of R9655's sentence) fills 'me <tac> Prospero' at 65v.23 and 66v.06: 1,132 sure of 1,554 = 72.8%; its three other tac places (66r.12, 67r.05, 67r.14) stay holes.",
+        "read_share": 0.728,
         "cipher_words": 1554,
-        "holes": 424
+        "holes": 422
       },
       {
         "doc": "R9610",
@@ -1381,6 +1479,34 @@
         "language": "es",
         "summary": "A one-page copy of a letter of 12 October: what the Venetians had been told of letters from France of the 18th and of the King of France, the King of England, the war, and what had been done on the Emperor's and the King of England's part.",
         "note": "20 Dec 2026: imaged on DECODE (recorded in November as not imaged); 13 cipher lines transcribed sign by sign from 1:1 crops by an AI agent and decoded with the key. Phrases build, sentences do not (look-alike signs unsettled; xon x3, yet, xag, gog, yac unknown). Decoded, not read; not counted."
+      },
+      {
+        "doc": "R9655",
+        "label": "R9655, Venice, 13 Nov 1522 (RAH Salazar 9/26 f. 303r), \"es treslado de otra\" (= the postscript of R9651)",
+        "transcription": [
+          "R9655_signs.txt"
+        ],
+        "decryption": [
+          "R9655_decode.txt"
+        ],
+        "reading": "R9655_reading.txt",
+        "translation": "R9655_en.md",
+        "state": "read in part",
+        "language": "es",
+        "summary": "Sánchez to Charles V: the Duke of Sessa writes (letter of the 5th) that the Pope is to change the nuncio at Venice and send one Albergate, who was in Spain for Pope Leo; the present nuncio to go as governor (to Bologna?); nothing heard of Geronimo Adorno; the French ambassador and his party say the French will be in Italy before Christmas, to keep the Venetians in their allegiance, and invent new letters and lies every day. The copy of the cipher postscript of 13 Nov of R9651 (CSP Spain 2 no. 500: 'the Pope will send another nuncio to Venice, who formerly had a mission to Spain from Pope Leo').",
+        "cipher_words": 157,
+        "holes": 55,
+        "read_share": 0.65,
+        "clear_markup": "«»",
+        "reading_review": {
+          "grade": "B",
+          "by": "Claude (AI agent)",
+          "date": "2026-12-20",
+          "reader_kind": "model",
+          "independent": false,
+          "note": "R9655_reading.txt read as Spanish sentences line by line from a sign transcription decoded with key_codes.tsv (tac = escrive entered this day from R9651's clear copy of the same sentence): 102 sure, 38 probable, 6 probable after one relabelled sign, 2 restored, 9 unresolved of 157 cipher words = 65.0% sure. Every sentence builds ('que mudasen este nuncio y que verna en su lugar un Albergate'; 'por aqui dizen muy publicamente este embaxador de Francia y los que son de aquella parte que antes de fiestas de Navidad seran franceses en Italia'); the holes are look-alike spelled words, five open code groups (lud, tab, yob, nag, zub) and three short runs. Checked against the second copy in R9651 f. 278r-v (R9655_vs_R9651.md) and Bergenroth's abstract (CSP 500)."
+        },
+        "note": "Counted as one text with R9651's postscript (the same text in two copies, counted once, as R9614 with R9613). R9651's 8 November letter itself is not read. Image from the main checkout's img/ (fetched 23 Oct 2026); on 20 Dec 2026 DECODE's filesrv returned its forbidden placeholder to a script."
       }
     ],
     "key_file": [
@@ -1457,6 +1583,13 @@
         "method": "read with known key",
         "extent": "partial",
         "basis": "13 cipher lines transcribed sign by sign from the full-size image (20 Dec 2026) and decoded with the key; phrases build, sentences do not."
+      },
+      {
+        "label": "R9655 (= R9651 postscript of 13 Nov; key applied; read in part)",
+        "records": "DECODE R9655, R9651",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "17 cipher lines transcribed sign by sign (20 Dec 2026) and decoded with the folder key; 102 of 157 cipher words sure (65.0%); checked against the second copy of the same postscript in R9651 f. 278r-v, whose clear 'el qual me escrive' gave tac = escrive."
       }
     ],
     "fraction_read_unit": "words",

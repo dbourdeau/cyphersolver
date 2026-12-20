@@ -85,3 +85,19 @@ R9625 3, R9626 5, R9627 3, R9628 2, R9629 2, R9630 2, R9631 8, R9632 9, R9633 5,
 R9643 3, R9651 4, R9655 1, R9657 2; **R9654 0** (still not imaged). So R9606, R9637 and R9655, recorded in November as
 having no image online, are imaged now. R9606's first image has a clear page on its left (f. 43v), probably the end of R9605's decipherment (ff. 42-43); not
 read here.
+
+## 6. R9655 and `tac`, later on 20 Dec 2026
+
+R9655 (13 Nov 1522, f. 303r, "es treslado de otra") was transcribed sign by sign (`../R9655_signs.txt`), decoded with
+`decode_signs.py` (`decode_lot3.py`'s table plus four signs of Tomokiyo's table: e9 c, E e, xm m, 3f a) and read in part
+(`../R9655_reading.txt`, 102 of 157 cipher words sure). It is the copy of R9651's cipher postscript of 13 Nov (f. 278r-v),
+compared line by line in `../R9655_vs_R9651.md`. R9651's writer put one phrase of it in clear, *al duq de Sessa el qual me
+escrive en carta de cinco*, where R9655 has `veg vad xig Sessa pef tac vog yeh xig cinco`: **`tac` = *escrive*** entered
+(slot between *escrevi* and *exercito*; it also builds R9653 299v.08 and R9655 303r.07). Applied by `apply_dec2026.py` to
+R9607 65v.23 and 66v.06 (*no me escrive Prospero*, *parte me escrive Prospero*): 1,130 -> 1,132 sure; its three other
+places (66r.12, 67r.05, 67r.14) do not build a sentence with it and stay holes. Not covered by the R9632 held-out test.
+
+Access: a few hours after section 5, DECODE's filesrv returned its 17,947-byte forbidden placeholder to every image
+request (record pages still served). R9655's image and R9651's came from the main checkout's git-ignored `img/` (fetched
+23 Oct 2026), which also holds R9633, R9636, R9638, R9639 and R9643; the other triaged records need a fresh login or a
+browser.

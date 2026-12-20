@@ -8,7 +8,9 @@ R = {
  'R9607': ('dudout/R9607_reading.md', [
    ('65r.03','<ni>','mucho'), ('65r.04','<tal>','fin'), ('65r.11','<voc>s','dichas'), ('65r.15','<ci>','doze'),
    ('65r.28','<xam>','defension'), ('65v.16','<hod>','Rey·de·Inglaterra'), ('66v.11','<hac>','quiere'),
-   ('66v.12','<ref>','Italia'), ('67r.04','<voc>','dicha'), ('67r.20','<pod>','manera')]),
+   ('66v.12','<ref>','Italia'), ('67r.04','<voc>','dicha'), ('67r.20','<pod>','manera'),
+   # tac = escrive, entered later on 20 Dec 2026 from R9651's clear copy of R9655's sentence; only the two places 'me <tac> Prospero'
+   ('65v.23','<tac>','escrive'), ('66v.06','<tac>','escrive')]),
  'R9610': ('dudout/R9610_reading.md', [
    ('133r.19','<ci>','doze'), ('133v.22','<pod>','manera')]),
  'R9640': ('dudout/R9640_reading.txt', [
