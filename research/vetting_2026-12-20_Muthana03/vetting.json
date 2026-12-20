@@ -1,0 +1,454 @@
+{
+  "11293": {
+    "unvetted": "Cipher seen and real, but two questions are not answered. (1) Above the single run of about 15 cipher signs on c. 10r a few Latin words are written between the lines in a heavier pen, beginning 'de qua re'; the BNCF Teca serves this leaf at 865 x 1201 px and nothing larger (the viewer's image list gives that as the full size), and at that size the words cannot be read through, so it is not established whether they are an insertion by the writer or the recipient's decipherment of the run. (2) The writer is Agostino Vespucci (Manus record 610419 names him; the leaf is signed 'Aug.nus Cancell.'), and his stay in Spain with Giovanni Corsi is treated in G. Gonzalez Germain, A Description of All Spain (Rome: Viella, 2017), which is not online and was not opened: it is the place where these 23 letters to Michelozzi (Ginori Conti 29.107) would be cited or printed. Next: a larger image from the BNCF or a reading of the interlinear words by someone used to this hand, and the Viella volume's pages on the letters of 1514. If the words are a gloss the lead is read; if not it is open but about 15 signs long.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "BNCF Teca, folder BNCF0003826480 (Ginori Conti 29.107, 46 images), image 19 = 'Carta: 10r' (BNCF0003826499) and image 20 = 'Carta: 10v', fetched by plain HTTP with the sweep's teca_get.py (azione=showImg). The server gives 865 x 1201 px for 10r and 860 x 1199 px for 10v, which is the size its own image list declares; no larger rendition was found. The cipher line was also read on an enlargement of that file (no new detail, only bigger).",
+      "extent": "One leaf, written on the recto only (about 21 lines and the signature 'Aug.nus Cancell.'), Valladolid 14 Oct 1514. One cipher run in line 17, after the clear words 'et farne qualche opera:' and before 'Non so che altro dirvi per questa': about 15 signs on the line with about 10 small figures written above them. The verso has the address to Niccolo Michelozzi at Florence, a seal and the receipt note of 4 November 1514; no cipher.",
+      "cipher": "Signs on the line read as 3 5 7 Z 7, a triangle, s x p 8, a point, 6 Z 5 x: figures and letter-like signs mixed, closed by a point. Small figures stand above single signs (read as 4 5 4 2 1, then 43, then 5 4 4 2): they sit sign by sign like the vowel figures of the Florentine syllabic ciphers of these years, not like a reading. Above those, between lines 16 and 17, a few Latin words in a heavier pen begin 'de qua re' and run the length of the cipher; they could not be read through at 865 px. No key and no separate decipherment is on either side of the leaf."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Ginori Conti\", \"Michelozzi\", \"Corsi\", \"Valladolid\": 0 records for the first two; 'Corsi' gives three Dresden keys of 1700-1721 and 'Valladolid' two Simancas rows (Charles V 1545, Catherine of Aragon 1509), none of them this letter. Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/crypto.htm (article index, fetched 20 Dec 2026): no article on Vespucci, Michelozzi, Corsi or a Florentine cipher of the 1510s; the one Florentine entry is Guicciardini's ciphers of about 1590-1593.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026), searched for Vespucci, Michelozzi, Corsi, Ginori, Florentin, Medici: the only Florentine item is Donato Acciaiuoli to Lorenzo de' Medici, Rome, 13 June 1478 (DECODE R4800); nothing of 1514 and nothing from this fund.",
+      "edition": "NOT OPENED: G. Gonzalez Germain, A Description of All Spain: De situ, longitudine, forma et divisione totius Hispaniae libellus (Viella 2017), the edition of Agostino Vespucci's treatise with the account of his years in Spain as Corsi's secretary. Only the publisher's one-page flyer is online (opened: it names neither Michelozzi nor the Ginori Conti letters). Desjardins, Negociations II, prints Corsi's own dispatches in extract (targets/corsi1513/PRIOR_ART.md), not his chancellor's private letters.",
+      "literature": "Three web searches of 20 Dec 2026 on Agostino Vespucci, Michelozzi, Valladolid 1514, the pilgrimage to Santiago and 'Ginori Conti' with cifra or cipher returned the Viella book, the Giovanni Vespucci entry of the DBI and unrelated cipher pages; no study quotes the letter of 14 October 1514 or its cipher line. The Manus description says only 'Alcune righe cifrate'."
+    },
+    "key_check": "Not tested: the signs cannot be transcribed safely at 865 px. The Corsi embassy key held in targets/corsi1513 (key_corsi_w17_frozen.json) is a syllabic key whose vowel figures are odd only (1 3 5 7 9); the figures above the signs here read as 4, 2 and 43 among others, so on this reading it is not that table, and the 1-5 vowel figures of the Pandolfini family (targets/pandolfini1482; NOTES of corsi1513) are the nearer comparison. Ginori Conti 29.114.a (chancery key sheets, same fund) was not opened.",
+    "key_held": "targets/corsi1513/key_corsi_w17_frozen.json (Giovanni Corsi to Lorenzo de' Medici, 1513-14, same embassy): held here, not tested on this run for the reason given in key_check.",
+    "duplicates": "known.py \"Ginori Conti 29.107\" \"Ginori Conti 29\" \"Michelozzi\" \"Giovanni Corsi\": 29.107 is only this lead's own row; the other Ginori Conti hits are different pieces (29.104 in the catalogue, 29.132, 29.125bis); the Corsi hits are catalogue 2391 and 4480, his own dispatches in the Florence state archive. GitHub search of open issues and pull requests for 11293, Michelozzi and 'Ginori Conti': only the reservation #2829 and work on other leads (#2759, #2789, #2791, #2794, #2800, #2801).",
+    "searches": [
+      {
+        "query": "known.py \"Ginori Conti 29.107\" \"Ginori Conti 29\" \"Michelozzi\" \"Giovanni Corsi\"",
+        "result": "Own lead row only for 29.107; other pieces of the fund and Corsi's ASF dispatches (catalogue 2391, 4480) are different documents."
+      },
+      {
+        "query": "decode_search.py \"Ginori Conti\" \"Michelozzi\" \"Corsi\" \"Valladolid\"",
+        "result": "0 records, 0 records, three Dresden keys of 1700-1721, two Simancas rows of 1509 and 1545: nothing for this letter."
+      },
+      {
+        "query": "Manus Online record 610419 (manus-api title?id=610419), read in full for cc. 10r-v",
+        "result": "Sender Agostino Vespucci, with Giovanni Vespucci and Giovanni Corsi named; summary of the journey to Santiago; 'Alcune righe cifrate'; 23 letters of his to Michelozzi, 1513-1516, in the folder; no bibliography and no reading of the cipher."
+      },
+      {
+        "query": "web: \"Agostino Vespucci\" Michelozzi Valladolid 1514 lettera \"Ginori Conti\" Spagna Corsi cifra",
+        "result": "No result names the letter; a Florentine 15th-century cipher paper and Spanish royal cipher stories only."
+      },
+      {
+        "query": "web: Gonzalez Germain \"Agostino Vespucci\" \"De situ\" Hispaniae Corsi embassy Spain letters to Niccolo Michelozzi Santiago de Compostela edition",
+        "result": "The Viella 2017 edition and notices of it; the flyer PDF was opened and does not mention the letters; the book itself is not online."
+      },
+      {
+        "query": "web: \"Agostino Vespucci\" 1514 pilgrimage Santiago de Compostela letter \"Michelozzi\" Valladolid \"14 October 1514\" OR \"14 ottobre 1514\"",
+        "result": "Nothing on this letter; only the DBI entry on Giovanni Vespucci and pages on Amerigo."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/GL.htm and crypto.htm searched for Vespucci, Michelozzi, Corsi, Ginori, Florentin, Medici",
+        "result": "Acciaiuoli 1478 (R4800) and Guicciardini about 1590 only; nothing for 1514."
+      }
+    ]
+  },
+  "11290": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "CEHM-Carso viewer images, https://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/<caja>/<legajo>/<n>/<id>.<page>.jpg, each about 1,800-2,060 px across, read at full size: DLI.25.4925.1 pages 1-3; DLI.28.5406.1 page 1 and DLI.28.5406.2 page 1 (the second sheet of the same telegram, not in the lead); DLI.34.6603.1 pages 1-2; DLI.34.6727.1 page 1. Also opened, for a filed reading: DLI.34.6728.1, DLI.34.6604.1 (2 pages), DLI.34.6601.1, 6602.1 (2 pages), 6605.1, 6726.1, DLI.28.5404.1, 5405.1, 5407.1, 5408.1, DLI.25.4924.1, 4926.1-4930.1.",
+      "extent": "Four telegrams. 4925 (Berriozabal, Mexico, 9 Sept 1896, received Monterrey): nine lines of two-figure groups on two forms, with 'Coahuila', 'segun', 'Cuartel Gral', 'el', 'y', 'no nos', 'orden', 'de este Ministerio' in clear. 5406 (Mexico, 7 Dec 1898, to Gral B. Reyes): seven lines of two- and three-figure groups divided by commas, 'Lo comunico a V.' in clear, and one more line of about six groups with the signature on the second sheet 5406.2. 6603 (Porfirio Diaz, Cuernavaca, 17 March 1901, received Mexico, 'Urgente'): fifteen lines of two-figure groups on two pages with eight clear words or phrases (en, para, enteramente, companeros, puedan, con tal motivo, que junto, bien). 6727 (Blas Escontria, San Luis Potosi, 28 Jan 1902, to the Minister of War, 'Mensaje oficial'): about twenty lines of two-figure groups with clear words between.",
+      "cipher": "Figure groups written by the telegraph clerk on printed forms, points or commas between groups, clear Spanish words left in place. No reading is written between the lines of any of the four. What is written or filed with them: on 4925 page 3, a pencil note 'No se pudo traducir por no tener la clave y se pidio que se repitiera con la no. 11 del Gral. Reyes'; on 5406.2, under the last groups, a pencil draft saying the message could not be deciphered, that it was 'probablemente' put in a key other than the one held, 'pues en dicho mensaje encuentro cifras que alcanzan a 500 y mas, y la mia solo llega al no. 312'; nothing on 6603; and for 6727 the next item of the legajo, DLI.34.6728.1, is a typed clear text headed 'San Luis Potosi, Enero 28 de 1902. C. Ministro Guerra. Mexico.' and signed Blas Escontria, whose words fall on the clear words of the cipher telegram in order (al ... ayer despues ... a ... su ... y ... lo ... Me ... no tener ... de ... ni ... me ... a ... conveniente ... mismo que) and whose first word 'Conteste' has eight letters for the eight opening groups."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Bernardo Reyes\" \"Porfirio\" \"CEHM\" \"Berriozábal\" \"Escontría\" \"Monterrey\": 0 records for every term. Not on DECODE under these terms; its keyword search is shallow.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/crypto.htm (article index, fetched 20 Dec 2026) searched for Mexic, Reyes, Porfirio, Diaz, telegra: no article on Mexican ciphers of the Porfiriato and none on these telegrams.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026): no Mexican entry; its two 'telegram' hits are French military telegrams of 1859. ww1ciphers.com (front page opened 20 Dec 2026) covers 1914-1918 codes and has no Mexican material of 1896-1902 on it.",
+      "edition": "No edition prints the Reyes archive telegrams. The contemporary record is in the archive itself: DLI.34.6728.1 is the clear text of 6727; the notes on 4925 p. 3 and 5406.2 say those two were not read at Monterrey. The neighbouring items opened (list in seen.where) hold no clear text of 4925, 5406 or 6603; Diaz's letter of the same day, DLI.34.6604.1, is on another matter (the 14th regiment, Rejon, Bringas, Juan J. Guerra) and is not a reading of 6603.",
+      "literature": "Angel Angel and Morales-Luna, 'Breve descripcion de la criptografia en la Revolucion Mexicana' (Revista Digital Universitaria 9:3, 2008; PDF opened and searched): no Reyes, Berriozabal, Escontria or any date of 1896-1902. Rios Vazquez, 'Bernardo Reyes, un maestro de espias' (Estudios de Historia Moderna y Contemporanea de Mexico 68, 2024; PDF opened and searched for 4925, 5406, 6603, 6727, 6728, Escontria, Berriozabal, cifrad-): cites other Fondo DLI items (6598, 6599, 6605, 5483), none of these four, and no key. Narvaez, Criptografia diplomatica, politica y militar en Mexico (2019) is not online and was not seen."
+    },
+    "key_check": "The two-figure keys held in the repository were run once over the contributor's transcriptions of 4925, 6603 and 6727 (targets/reyes1886, reyes1890, reyes1902, meza1901, limantour1909 key.tsv): none gives Spanish; reyes1902 (War Ministry, Nov 1902, groups 6-63) covers 131 of the 174 groups of 6727 but yields 'sav_e_je ... _eoamel_l_e', so it is not that table. 5406 is a code of a different kind (figures to 584) and was not tested; the Clave del Sr. Presidente (targets/diaz1886) starts at 150 and the Monterrey note says the holder's key stopped at 312.",
+    "key_held": "For 6727 the key can be rebuilt from the leaf and DLI.34.6728.1 together (one group a letter, several groups for common letters); this was not done here. For 6603: two letters of the same weeks to Reyes as Minister of War, DLI.34.6601.1 (Ignacio J. Mendoza, Monterrey, March 1901) and DLI.34.6602.1 (Ramon Teran, Monterrey, March 1901), carry two-figure cipher words with the reading pencilled above them (in 6602: 'Lampazos', 'Trevino' and 'Garza Ayala', read at full size); whether they are in the table Diaz used on 17 March 1901 was not tested.",
+    "duplicates": "known.py \"DLI.25.4925\" \"DLI.28.5406\" \"DLI.34.6603\" \"DLI.34.6727\" \"Berriozábal\" \"Escontría\": this lead's own row, and catalogue 1460 and CATALOGUE.md, which list the four as the telegrams split off to this lead. No target folder reads them (targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md has the transcriptions and calls them unsolved). GitHub search of open issues and pull requests for 11290, Berriozábal, Escontría: only the reservation #2829.",
+    "searches": [
+      {
+        "query": "known.py \"DLI.25.4925\" \"DLI.28.5406\" \"DLI.34.6603\" \"DLI.34.6727\" \"Berriozábal\" \"Escontría\"",
+        "result": "Own lead row; catalogue 1460 names the four as moved here; no reading in the repository."
+      },
+      {
+        "query": "decode_search.py \"Bernardo Reyes\" \"Porfirio\" \"CEHM\" \"Berriozábal\" \"Escontría\" \"Monterrey\"",
+        "result": "0 records for each of the six terms."
+      },
+      {
+        "query": "CEHM viewer, items next to each telegram: DLI.25.4924, 4926-4930; DLI.28.5404, 5405, 5406.2, 5407, 5408; DLI.34.6601, 6602, 6604, 6605, 6726, 6728 (first pages, 6604 and 6602 both pages)",
+        "result": "DLI.34.6728.1 is the typed clear text of 6727; DLI.28.5406.2 is the end of 5406 with the note that it could not be deciphered; no clear text of 4925, 5406 or 6603 among them; 6601 and 6602 are glossed two-figure letters of March 1901."
+      },
+      {
+        "query": "web: \"Bernardo Reyes\" telegrama cifrado Escontría 1902 San Luis Potosí \"Juez de Distrito\" imprenta Arriaga clave Ministro de Guerra",
+        "result": "No source on the telegram; Rios Vazquez 2024 and the Archivo de Porfirio Diaz volumes only, which do not print it."
+      },
+      {
+        "query": "web: Narváez 2019 criptografía Porfirio Díaz telegramas cifrados claves Bernardo Reyes Berriozábal 1896 \"tercera zona\" clave descifrado",
+        "result": "A review of Narvaez's book and the 2008 UNAM article (word code with Chousal, 6355 = que); nothing on a Third Zone key of 1896 or on these telegrams."
+      },
+      {
+        "query": "full text of Angel Angel and Morales-Luna 2008 (revista.unam.mx art18.pdf) and Rios Vazquez 2024 (scielo.org.mx ehmcm n68) searched for the four legajo numbers, Escontria, Berriozabal, Cuernavaca, cifrad-",
+        "result": "Neither prints or reads any of the four; Rios Vazquez cites Escontria to Reyes of 11 and 19 March 1901 (legajos 6598, 6605), other letters."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/GL.htm and crypto.htm, and ww1ciphers.com front page, searched for Mexic, Reyes, Porfirio, Diaz",
+        "result": "No Mexican item of these years on any of the three."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "One of the four is read. DLI.34.6727.1 (Blas Escontria to the Minister of War, San Luis Potosi, 28 Jan 1902): its clear text, typed at the time, is the next item of the same legajo, CEHM-Carso DLI.34.6728.1: 'Conteste al Sr. Presidente ayer despues de mostrarle a Juez Distrito su telegrama y encarecerle lo de la imprenta. Me manifesto no tener conocimiento de existencia imprenta ni periodico. Promotor me ofrecio estar dispuesto a ayudar inquisitiva: creo conveniente lo exciten lo mismo que al Juez. Blas Escontria.' The other three have no reading on the leaves, in the items filed next to them, or in the literature searched: DLI.25.4925.1 (Berriozabal, 9 Sept 1896; note on p. 3 that it could not be translated for want of the key and a repeat in General Reyes's key no. 11 was asked for; the repeat was not found among 4924-4930), DLI.28.5406.1 with its second sheet 5406.2 (7 Dec 1898; note that the holder's key stops at 312 while the message runs past 500), and DLI.34.6603.1 (Porfirio Diaz, Cuernavaca, 17 March 1901). These three remain for a solver and want a lead each, since they are three systems. Narvaez 2019 was not seen."
+  },
+  "10789": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "facsimile",
+      "where": "The nine photographs of the notebook published by Klaus Schmeh (scienceblogs.de/klausis-krypto-kolumne, posts of 9 Dec 2020 and 18 Nov 2022, files 2020/12/20201105_214342.jpg and Ludwig-Goebel-Notebook-1, -5, -8, -10, -18, -19, -25, -26.jpg), downloaded at the published size and read one by one: they are close crops 660 to 1,260 px across in which single pencil letters and figures are legible, not whole pages at 1,500 px. No larger copy is public; the notebook is in private hands and its other pages are not published.",
+      "extent": "Of a 20-page notebook: one opening with two portrait drawings (no writing); the two-column list numbered 1-21 (the supposed key); three pages or part pages of five-letter groups (image 5: six lines; image 8: about fourteen lines under the heading 'Bruder uberm Sternenzelt'; images 18 and 19: the same six lines photographed twice); one strip of three-figure numbers joined by dashes (image 10); two pages of three-letter abbreviations each followed by figures (images 25 and 26).",
+      "cipher": "No cipher was found on the pages published. Images 25 and 26 are radio direction-finding traffic in the aeronautical Q code, written as it was taken down: 'qdm 070 / 035 / 050', 'qdm 327', 'qan?', 'qan 5 7 7 3 ... 895', 'qdm 322 / 317', 'qfg', 'qte 161 / 175', 'qte 189', 'qao? 1000 695 695 356', 'qao 220/50 kmh', 'qte 183': bearings in degrees and a wind in km/h. The five-letter pages are random lower-case groups (with j, q, x, y, z, o-umlaut and u-umlaut as common as any letter) broken by figure groups and by items a cipher message would not carry: '5 1/2', '1/2 8', '7 %', '47-56', '5 2/3', '4 7/8', '1/44', '73406', '99721', and they stand under a line of Schiller written out as a heading. The two-column list reads, first column down and second column up, 'Umaendern kann sich niemand, bessern kann sich jeder' (an aphorism of Feuchtersleben), plain text set out by number."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Göbel\" \"Goebel\" \"Ingelheim\" \"Morse\": 0 records for the first three; 'Morse' returns five picture postcards from the postcard collection, unrelated. Not on DECODE.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/crypto.htm (article index, fetched 20 Dec 2026) searched for Goebel, Göbel, Morse, notebook, Schmeh: nothing; Cryptiana has no article on this notebook.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026), same five terms: nothing. A private painter's notebook of the 1930s is outside Lasry's lists; ww1ciphers.com was not searched for it because the notebook is not a wartime telegram.",
+      "edition": "No edition or catalogue of the notebook exists; it belongs to Janine Werner (Schmeh 2020). The only publication is Schmeh's two blog posts and his Encrypted Book List, no. 00106, where it stands as unsolved. Schmeh 2022 quotes the Goebel specialist Peter Weiland: no trace of any use of cipher in Goebel's papers.",
+      "literature": "The readers' comments under both posts, read in full on 20 Dec 2026 (five under the English post of 2020, six under the German post of 2022): Armin Krauss reads the two-column list as the maxim; Torbjorn Andersson identifies the Q codes of the last two pages and takes the five-letter pages for Morse receiving practice; Gerd (Hechtfischer) adds that the groups include fractions and a percent sign, for which Morse has its own signals; Ralf Bulow and Karo source the maxim (Feuchtersleben) and the heading (Schiller, An die Freude). Nobody has offered a decipherment and nobody has argued since that the groups are cipher. A web search for the painter with Notizbuch, Morse, Funker, Flugfunk found only the two posts and museum pages on his estate."
+    },
+    "key_check": "No key applies: nothing on the published pages was found to be enciphered. The table once taken for a key is a sentence in clear (see seen.cipher), so there is no key in the notebook to test.",
+    "duplicates": "known.py \"Göbel\" \"Goebel\" \"EBL 00106\": only this lead's own row in leads.json (and the Encrypted Book List import and the sweep notes of 8 Dec 2026 that hold it). No catalogue entry, target or other lead. GitHub search of open issues and pull requests for 10789 and Göbel: only the reservation #2829.",
+    "searches": [
+      {
+        "query": "known.py \"Göbel\" \"Goebel\" \"EBL 00106\"",
+        "result": "Own lead row only."
+      },
+      {
+        "query": "decode_search.py \"Göbel\" \"Goebel\" \"Ingelheim\" \"Morse\"",
+        "result": "0, 0, 0 records; five unrelated postcards under 'Morse'."
+      },
+      {
+        "query": "scienceblogs.de/klausis-krypto-kolumne: post of 9 Dec 2020 with its 5 comments, the English post 'Still unsolved' of 2022, and the German post of 18 Nov 2022 with its 6 comments",
+        "result": "Maxim read by Krauss; Q codes and Morse-practice explanation by Andersson and Gerd; sources of the maxim and of the Schiller line; no decipherment and no later objection."
+      },
+      {
+        "query": "web: \"Ludwig Göbel\" OR \"Ludwig Goebel\" Maler Ingelheim Notizbuch verschlüsselt OR Morse OR Funker OR Flugfunk OR Q-Gruppen gelöst",
+        "result": "Schmeh's two posts and pages on the Goebel estate at the Ingelheim museum; nothing else on the notebook."
+      },
+      {
+        "query": "web: Morse Hörübung Funkerausbildung Fünfergruppen \"gemischte Gruppen\" Buchstaben Zahlen Bruchzahlen Prozentzeichen Übungstext Bordfunker QDM QTE Peilung",
+        "result": "Amateur-radio teaching pages (qsl.net/dk5ke): five-letter groups as the standard receiving exercise, the rule for sending fractions, and the aeronautical Q series QAA-QNZ; no source on Goebel."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/crypto.htm and GL.htm searched for Goebel, Göbel, Morse, notebook, Schmeh",
+        "result": "No hit on either page."
+      }
+    ],
+    "verdict": "not_cipher",
+    "closed": "Radio operator's notes, not a cipher. On the nine published photographs (Schmeh 2020 and 2022, read at the published size): the last two pages are aeronautical Q-code traffic taken down in Morse (qdm, qte, qan, qao, qfg with bearings in degrees and 'qao 220/50 kmh'); the five-letter pages are mixed receiving-practice groups, shown by the fractions, the percent sign and the figure groups set among them ('5 1/2', '7 %', '5 2/3', '4 7/8', '73406') and by the Schiller line written as a heading; the supposed key is the maxim 'Umaendern kann sich niemand, bessern kann sich jeder' written in two numbered columns. Limits: the three-figure strip of image 10 (553-784 112-394 ...) is unexplained, and about twelve pages of the notebook have never been published; if the owner shows a page of another kind, that page would be a new lead."
+  },
+  "7276": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "Nationaal Archief, 1.02.20 (Legatie Turkije) inv. 690, scans NL-HaNA_1.02.20_690_0110 and _0111 (of 120), from the image service linked on nationaalarchief.nl/onderzoeken/archief/1.02.20/invnr/690 (service.archief.nl IIIF; no login, no challenge page). Each scan is 5260 x 4010 px; both were read whole at 1000 px and the letter itself in three crops at the full scan scale (2210 x 900, 2210 x 900 and 2200 x 1000 px), where every digit, mark and interlinear word is legible. Scans 0109 and 0112 fetched at 1000 px but not studied.",
+      "extent": "One loose letter of two pages laid in the register: 9 cipher lines on the first page (scan 0110) and 6 on the second (scan 0111), 15 lines of 12 to 14 groups, about 200 groups in all. The rest of the volume is a register of minutes in clear; the page under the letter is headed '1774. Secreete Correspondentie met den Heere Raad Pensionaris van Bleiswijk. Pera 18 April'.",
+      "cipher": "Original letter, salutation 'Wel Edele Gestrenge Heer' and close 'Hage den 8e Maart 1774', signed 'P. v. Bleiswijk', addressed at the foot 'aan den heer de Weiler', endorsed at the head 'ontf. Pera 8 april 1774 / beantw. 18 do'. The body is numbers of one to three digits (10 to 999) separated by points, most with a mark above (+, a small ring, a double stroke, an angle like <, a double tilde, or none) and seven followed by a long dash (108, 962, 32, 661, 520, 217, 30). The plaintext is written in a small hand above every cipher line, from the first ('UwEgestr. brief van den 3 January laatstleeden aan de H. Griffier concerneerende de bewuste offerte welke de Porte voorneemens zoude zijn aan Engeland ende de Republicq te doen, is op zijn tijd alhier wel ingekoomen') to the last ('van al het geen op dit subject zoude mogen voorkomen'); in between it names 'de H. van Welderen' and 'den Heer Murray'. Horizontal rules stand over the groups that carry no words. No cipher line is left without its gloss."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Bleiswijk\" \"Legatie Turkije\" \"1.02.20\" \"Weiler\": Bleiswijk gives R1036 (NA 3.01.25 inv. 610, De Swart, St Petersburg 1782), Legatie Turkije gives R1469 and R1470 (inv. 804, Roell to Van Dedem, 1809); the other two terms give unrelated rows. No DECODE record of inv. 690 was found; the search is shallow.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/crypto.htm (index) and dutch1653.htm, 'Table Switching in Dutch Diplomatic Ciphers' (Shift_JIS, fetched 20 Dec 2026): the only Constantinople item is Hochepied's 25 tables of about 1747-1763, after De Leeuw; nothing on Bleiswijk, De Weiler, Dedel or a letter of 1774.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026) searched for Bleiswij, Weiler, Dedel, Constantinop and 1774: no entry; its two 'Turk' hits are a French letter on Hungary and a Polish item.",
+      "edition": "No printed text of this letter was found. Nanninga, Bronnen tot de geschiedenis van den Levantschen handel, part IV (1765-1826; The Hague 1964-1966), prints legation papers of these years; it is not online in full text and was not opened. The decipherment on record is the one of the time written above the lines of the letter itself.",
+      "literature": "Web search of 20 Dec 2026 on Bleiswijk, 1774, De Weiler, Dedel 1764 and the legation's cipher returned the HistoCrypt papers on the Sittler code books and on the Six van Oterleek code book (both nineteenth-century Foreign Ministry material) and Van der Meer's work on the Dutch black chamber; none treats the Constantinople legation code of the 1760s-1770s or this letter."
+    },
+    "key_check": "No key was applied here; none is needed to read the letter, which is glossed in full. On record from the finder (lead status): the 1775 De Weiler code book (inv. 686) is not this code (pre-registered test, 0 of 21 pairs), and the partly transcribed 1764 Dedel book (inv. 628) agreed on 6 of 14 groups in a test made after the fact.",
+    "key_held": "Lead 7280 in this repository: the two code books of the legation, 'Chiffre pour l'Ambassadeur Dedel ... 1764' (NA 1.02.20 inv. 628, 509 entries transcribed by the finder) and 'Chiffre pour l'Ambassadeur de Weiler 1775' (inv. 686). Neither was opened or tested in this vetting.",
+    "duplicates": "known.py \"1.02.20 inv. 690\" \"inv. 690\" \"Bleiswijk\" \"Weiler\": only this lead's own row and the key lead 7280 that cites it; the other Bleiswijk hits are catalogue 224 (De Swart, St Petersburg, NA 3.01.25 inv. 610), another archive. Open issues and pull requests searched for 7276 and Bleiswijk: only the vetting reservation #2829.",
+    "searches": [
+      {
+        "query": "known.py \"1.02.20 inv. 690\" \"inv. 690\" \"Bleiswijk\" \"Weiler\"",
+        "result": "Own lead row and key lead 7280 only; no catalogue entry or target on inv. 690."
+      },
+      {
+        "query": "decode_search.py \"Bleiswijk\" \"Legatie Turkije\" \"1.02.20\" \"Weiler\"",
+        "result": "R1036 (inv. 610 of another fonds) and R1469-R1470 (inv. 804, 1809); nothing for inv. 690."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/dutch1653.htm and GL.htm searched for Bleiswij, Weiler, Dedel, Constantinop, 1774",
+        "result": "Hochepied's tables (about 1747-1763) only; no page or Lasry key on the 1774 letter."
+      },
+      {
+        "query": "web: Bleiswijk 1774 cijfer Constantinopel Weiler \"Legatie Turkije\" OR \"1.02.20\" geheime correspondentie cipher code Dedel 1764 Dutch embassy Porte",
+        "result": "HistoCrypt papers on Sittler and Six van Oterleek code books, the NA inventory PDF; nothing on this letter or code."
+      },
+      {
+        "query": "web: Nanninga \"Bronnen tot de geschiedenis van den Levantschen handel\" vierde deel 1765-1826 Weiler 1774 Bleiswijk Murray mediatie Porte offerte Engeland Republiek",
+        "result": "Edition identified (vols 4/1-4/2, 1964-1966); no full text online, not opened."
+      }
+    ],
+    "verdict": "read",
+    "closed": "Deciphered at the time on the leaf: the loose letter of Grand Pensionary Van Bleiswijk to De Weiler, The Hague 8 March 1774 (NA 1.02.20 inv. 690, scans 0110-0111), carries the Dutch plaintext above all 15 cipher lines, seen at the full scan scale. Nothing is left to read. Its use is as a glossed sample (about 200 groups with their marks) for identifying the legation's code book, which is the business of key lead 7280."
+  },
+  "7275": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "transcription",
+      "where": "targets/albornoz1646/ciphertext.txt, reading.md and NOTES.md in this repository (the finder's transcription of AHN ESTADO,1153, PARES 2210540, image 075, corrected by the maintainer against PARES image 35020469 on 9 Dec 2026). The leaf itself was not seen in this vetting: the one request made to pares.cultura.gob.es on 20 Dec 2026 (catalogo/show/2210540) was answered 403 Forbidden, and the host was left alone after that.",
+      "extent": "Four cipher lines on image 075 of a bundle of 150 images, 52 tokens in the repository's transcription (9, 15, 16 and 12 to the line); the target reports no gloss on that image, and glossed cipher blocks on images 125 and 133-134.",
+      "cipher": "As transcribed in targets/albornoz1646/ciphertext.txt: numbers (264, 15, 20, 37, 121, 43, 167, 99), numbers with a mark (29÷, 25+, 28÷, 569+), two-letter syllable signs (oc, ep, ac, hu, ho, hi, ha) and single signs (θ, ℓ, ϖ, ∇, ϰ, R), opening 'ꝑ 264 oc θ 15 ep 20 37 29÷'. This is the repository's reading of the image, not mine."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Albornoz\" \"Castel Rodrigo\" \"Barberini\" \"Archivo Histórico Nacional\": 0 records for Albornoz and for the archive; Castel Rodrigo gives R1913 (Vienna HHStA, 1671) and Barberini gives R80-R84 (Vatican, France 1632-1634). Nothing from AHN Estado 1153.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/spanish4.htm, 'Spanish Ciphers in the Seventeenth Century' (Shift_JIS, fetched 20 Dec 2026), searched for Albornoz, Barberini, Cueva, 1646 and 1153: no hit; its one 'Castel' is Castel-Moncayo (1682).",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026) searched for Albornoz, Castel Rodrigo and 1646: the only 1646 item is Brienne to the Queen of Poland (Compiègne, 19 May 1646), a French cipher.",
+      "edition": "No edition of the letters was found. Arriazu García, 'El cardenal del rey. Gil de Albornoz y su misión en Italia (1630-1649)' (doctoral thesis, Universitat de Barcelona; PDF of 428 pages from diposit.ub.edu, text searched): it cites letters of Albornoz and of La Cueva to Castel Rodrigo of 12 May to 30 Nov 1646 as 'AHN. Estado, lib. 54', quotes none from January or February 1646, and none of its 13 uses of 'cifra' concerns this passage.",
+      "literature": "Web search of 20 Dec 2026 (Albornoz 1646, Castel-Rodrigo, cifra, Barberini, 'Estado, 1153') returned the Arriazu thesis, a Batllori article on Barberini despatches and unrelated cipher studies (Gondomar, letters of 1614). The only reading on record is the project's own partial one in targets/albornoz1646 (11 of 22 cipher words counted sure by the maintainer, 9 Dec 2026)."
+    },
+    "key_check": "No key was applied here. In this repository targets/albornoz1646/key.tsv (the royal cipher K1 in its shifted-series form, with values added from the glosses of images 125 and 133-134) gives the partial reading of image 075 recorded in that target; the key is recorded there as not validated.",
+    "key_held": "targets/albornoz1646/key.tsv and targets/albornoz1648/key_K1.tsv (K1 rebuilt from AHNOB OSUNA,CT.2,D.16); applied to this passage by the finder and the maintainer, not by me.",
+    "duplicates": "known.py \"ESTADO,1153\" \"2210540\": this lead's own row and targets/albornoz1646/NOTES.md, whose Part 1 is 'AHN ESTADO,1153 (PARES 2210540), image 075 ... four cipher lines, no gloss of the time', the document of this lead, by the same finder (PR #1658; the lead came from PR #1657). Open issues and pull requests searched for 7275 and Albornoz: the reservation #2829 and PR #2760 (penaranda1649, the K2 embassy key of 1649-50, another cipher and other letters).",
+    "searches": [
+      {
+        "query": "known.py \"ESTADO,1153\" \"2210540\"",
+        "result": "Own lead row and target albornoz1646, Part 1 of which is image 075 of this bundle."
+      },
+      {
+        "query": "decode_search.py \"Albornoz\" \"Castel Rodrigo\" \"Barberini\" \"Archivo Histórico Nacional\"",
+        "result": "R1913 (Vienna, 1671) and R80-R84 (Vatican, 1632-1634); no AHN record."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/spanish4.htm and GL.htm searched for Albornoz, Barberini, Cueva, Castel, 1646, 1153",
+        "result": "No mention of Albornoz or of this bundle."
+      },
+      {
+        "query": "web: cardenal Gil de Albornoz 1646 cartas Castel-Rodrigo cifra Barberini huida Roma \"Estado, 1153\" OR \"ESTADO,1153\" descifrado",
+        "result": "Arriazu thesis (UB) and Batllori; no decipherment or edition of the passage."
+      },
+      {
+        "query": "Arriazu thesis PDF searched for 'lib. 54', '1153', 'cifra', 'enero|febrero de 1646', 'lo ha sentido', 'Tadeo'",
+        "result": "Letters of May-Nov 1646 cited from AHN Estado lib. 54; nothing quoted from early 1646; the passage is not printed."
+      },
+      {
+        "query": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/2210540 (one request, to reach image 075)",
+        "result": "403 Forbidden; no image fetched and no further request sent."
+      }
+    ],
+    "verdict": "duplicate",
+    "closed": "Same document as the target targets/albornoz1646, Part 1 (AHN ESTADO,1153, PARES 2210540, image 075: Cardinal Albornoz, Rome, January-February 1646, four cipher lines without a gloss), where the reading is in progress: a partial reading with the royal cipher K1 in its shifted-series form, 11 of 22 cipher words sure by the maintainer's count, the rest listed there as workable gaps. The images of the bundle that carry a marginal decipherment of the time (125, 133-134) are used in that target for the key. I could not look at the leaf: PARES answered 403 to the first request on 20 Dec 2026."
+  },
+  "7050": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "Nationaal Archief, 2.01.08 (Buitenlandse Zaken 1795-1813) inv. 313, 547 scans, from the image service linked on nationaalarchief.nl/onderzoeken/archief/2.01.08/invnr/313 (service.archief.nl IIIF; no login, no challenge page). All 547 scans were downloaded at 700 px; of those, scans 0028, 0029, 0478, 0479 and 0446-0457 were looked at (700 to 1000 px a spread, enough to tell cipher from clear but not to read groups). Scans 0450 and 0451 (5260 x 4140 px) were read at the full scan scale: the right-hand page of each in crops 2470 px wide.",
+      "extent": "Read at full scale: dispatch No. 26 on scan 0450 right, 13 cipher lines of 11 or 12 groups, about 150 groups, and the sheet that follows it on scan 0451 right, 9 lines of clear Dutch. Seen in overview: No. 110 of 25 Nov 1800 (scans 0028 right and 0029 left, 9 and 13 cipher lines, with a clear sheet on 0029 right) and a dispatch of February 1800, the finder's second pair (scan 0478 left, about 20 cipher lines, with a clear copy on 0478 right and 0479). The finder counts about 71 cipher pages in the volume; the others were not looked at here.",
+      "cipher": "No. 26: headed 'Gelykheid, Vryheid, Broederschap. Wilhelmsberg by Norkiöping den 29 Maart 1800, het zesde jaar der Bataafsche vryheid', from 'De Burger W. Buys, Minister Plenipotentiaris der Bataafsche Republiek by Zyne Majesteit den Koning van Zweden' to the Agent of Foreign Affairs, noted in the margin 'N°. 26. Secreet' with 'ontcyffer[d]' under it and 'Zie N° 1 Ontf. 12 April 1800'. After 'Burger Agent!' the whole text is numbers of one to three digits separated by points, each with a bar, a ring or a short stroke above it or with none (first line '62. 8. 93. 320. 574. 968. 673. 508. 531. 33. 296. 545.'), closed 'Heil & Achting, W. Buys'. Nothing is written between the cipher lines. The next leaf in the volume (scan 0451 right) is a separate sheet in a clerk's hand headed 'N°. 26 Secreet, van den Minister Buys, Wilhelmsberg by Norkoping den 29e Maart 1800', which gives the text in clear: 'Met den persoon dien De L'Isle en ik na Rusland wilden zenden, heb ik tot nog toe niet kunnen spreeken ...' down to '... zo moeijelyk te ontmoeten is. (get:) W. Buys.' That sheet is the decipherment of the time, filed with the dispatch."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Buys\" \"Stockholm\" \"2.01.08\" \"Buitenlandse Zaken\": Buys gives two Fagel items of 1713 and 1724 (R2796, R2805); Stockholm gives British Library rows of 1820-1839; Buitenlandse Zaken gives R1942-R1946 (inv. 257, 318 and 325 of the same fonds: Bourdeaux, Valckenaer, Van Hogendorp). No record of inv. 313.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/crypto.htm (index, fetched 20 Dec 2026) lists one Dutch page, dutch1653.htm; that page has no hit for Buys, Stockholm, Batav or 1800. Cryptiana has nothing on the Batavian codes.",
+      "lasry": "cryptiana.web.fc2.com/code/GL.htm (fetched 20 Dec 2026) searched for Buys, Stockholm and 1800: no entry.",
+      "edition": "Colenbrander, Gedenkstukken der algemeene geschiedenis van Nederland, part III (1798-1801), is the likely place for a printed extract of Buys's Stockholm dispatches; it was not opened here. The decipherments on record are the clear sheets of the time filed in inv. 313 beside the dispatches.",
+      "literature": "Web searches of 20 Dec 2026 on Buys at Stockholm in 1800 (with De Lisle and Russia, and with Colenbrander) returned Leiden work on Batavian diplomacy and the HistoCrypt paper on the Six van Oterleek code book of 1806-1810; none treats the Stockholm code of 1800. The work on record is the project's own target buys1800 (Dudout, 8-9 Dec 2026)."
+    },
+    "key_check": "No key was applied here. targets/buys1800/key/TABLE-BUYS-v5-mesure.tsv (574 values rebuilt from 15 cipher/clear pairs of this volume) passed the finder's pre-registered test on No. 46 (S_mono 0.949); the target records that the Berlin 1796-1800 table is another code.",
+    "key_held": "targets/buys1800/key/ (tables v4 and v5), in this repository; a partial table that places about half the letters. Not run by me on No. 26, whose clear sheet makes it unnecessary.",
+    "duplicates": "known.py \"2.01.08 inv. 313\" \"inv. 313\" \"Buys\": this lead's own row, the sweep's candidates.json and, once the folder was added to the sparse checkout, the target targets/buys1800 (NOTES.md: 'W. Buys at Stockholm, 1800 (Nationaal Archief 2.01.08 inv. 313) ... Lead 7050') which holds 16 dispatches of this volume with their clear copies and the rebuilt table. Open issues and pull requests searched for 7050 and Buys: only the reservation #2829.",
+    "searches": [
+      {
+        "query": "known.py \"2.01.08 inv. 313\" \"inv. 313\" \"Buys\"",
+        "result": "Own lead row, sweep file and targets/buys1800/NOTES.md, the target on this same volume."
+      },
+      {
+        "query": "decode_search.py \"Buys\" \"Stockholm\" \"2.01.08\" \"Buitenlandse Zaken\"",
+        "result": "Fagel items of 1713 and 1724, BL rows, and R1942-R1946 from other inventory numbers; none for inv. 313."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/crypto.htm, dutch1653.htm and GL.htm searched for Buys, Stockholm, Batav, 1800",
+        "result": "No page and no Lasry key on Batavian diplomatic codes."
+      },
+      {
+        "query": "web: Willem Buys Stockholm 1800 Bataafse Republiek gezant cijfer missiven De Lisle Rusland Colenbrander Gedenkstukken Zweden 1800",
+        "result": "NA inventories and Leiden studies of Batavian diplomacy; no edition of these dispatches surfaced."
+      },
+      {
+        "query": "web: \"Buys\" Stockholm 1800 Batavian minister \"Delisle\" OR \"De Lisle\" OR \"De l'Isle\" Russia secret agent Paul I Batavian Republic negotiation Sweden cipher dispatches Nationaal Archief 2.01.08",
+        "result": "Nothing on the Stockholm dispatches; the Six van Oterleek code-book paper (1806-1810) is a later system."
+      },
+      {
+        "query": "NA 2.01.08 inv. 313, scans 0450 and 0451 at full scale, looking for a clear copy of No. 26",
+        "result": "Found: the sheet on scan 0451 right is the clear text of No. 26 of 29 March 1800, signed '(get:) W. Buys'."
+      }
+    ],
+    "verdict": "duplicate",
+    "closed": "Same document as the target targets/buys1800 (NA 2.01.08 inv. 313, Buys at Stockholm, 1800), where 16 dispatches are held with the clear copies of the time filed beside them and a table rebuilt from 15 of the pairs. That target kept this lead waiting on dispatch No. 26 (29 March 1800, scan 0450 right), recorded as having no clear copy. It has one: the next leaf, scan 0451 right, is a clerk's sheet headed 'N°. 26 Secreet, van den Minister Buys, Wilhelmsberg by Norkoping den 29e Maart 1800' with the text in clear (9 lines, 'Met den persoon dien De L'Isle en ik na Rusland wilden zenden ...'), seen at full scale. So No. 26 too was deciphered at the time and is a seventeenth pair for the target, not an unread cipher. The cipher pages of the volume other than those named in 'seen' were not checked one by one here."
+  },
+  "7041": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "NARA, RG 65, M1085 (Old German Files of the Bureau of Investigation), roll 302, frame 0442: catalog.archives.gov/medialz/dc-metro/rg-065/833664/M1085/M1085-302/M1085-302-0442.jpg, the full microfilm frame of 1552 x 1336 px on which the cablegram fills the width and every typed letter is legible. Frames 0428-0429, 0431-0441 and 0443-0449 of the same case file (OG 2901-2902) were fetched as well: 0433, 0441 and 0443 read at full size (about 1500 px wide), 0445 in a crop, the others on contact sheets at 520 px a frame. Frame 0430 timed out twice and was not seen.",
+      "extent": "One cablegram: 9 typed lines; I count 56 dictionary words and 6 letter groups (the word check in the heading is '70/85').",
+      "cipher": "Postal Telegraph - Commercial Cables cablegram form, typed: '273ny ht Collect 53c p Apl 17 17 / SanJuan Pr 70/85 / Gregory Attorney General Washn', stamped APR 17 1917, signed 'Martin UnitedStates Attorney'. The whole text is English dictionary words used as code ('Intercession gutturalize diffusively clicker perpetuities scribe ping honeysucle enfilades clickers keys waster harpischord nostrils eruptions ...', ending '... vintage doxological mummifying parthian notability') with six letter groups that are no words (yepdtpevias, iasmidas, uhilshedhas, iasmidlas, ypulrpaelzas, shaedvidjas). 'clicker' comes five times and 'ping' four. Nothing is written or typed between the lines or in the margins, and no translation of this cablegram is among the frames seen. The Department's own outgoing drafts in the file do carry a typed gloss over their code words: frame 0443 (17 April 1917, to the U.S. Attorney, San Juan: 'important' over 'lassoer', 'codes' over 'enfilades', 'documents' over 'funerates', 'messenger' over 'notability', 'he' over 'interdigitate', 'will arrive' over 'wag connal'), frame 0433 (28 April 1917: 'H. V. B.' over 'Inhibited Tuner Craziest', 'code' over 'enfilade', 'German' over 'Incommensurable', 'Mercantile Marine' over 'Nominalist Nativism', 'Siegmund' over 'Taesikjulah', 'Porto Rico' over 'Predatorily') and frame 0445 (18 April 1917, 'messenger' over 'notability')."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Puerto Rico\" \"San Juan\" \"Attorney General\" \"M1085\": 0 records for three terms; San Juan gives four sixteenth-century Spanish rows (R9591, R9949-R9951). Not on DECODE under these terms.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/ustelegraph3.htm (State Department Red and Blue), ustelegraph4.htm (War Department telegraph codes 1885-1945) and telegraph2.htm (early telegraph codes), Shift_JIS, fetched 20 Dec 2026: none mentions the Department of Justice or its Attorneys; Cryptiana has no page on a Justice code.",
+      "lasry": "The WWI Cipher Repository (ww1ciphers.com, read 20 Dec 2026) has a page 'Department of Justice word code' (/code/us-justice-word-code): 12 telegrams of April 1917 to March 1918 on the Hindu conspiracy case from NARA RG 60 and RG 118, M1868, most with the Department's interlinear decode, a reconstructed one-part code book of about 155 words (INCOMMENSURABLE 'German', GLEANER 'elsewhere', NOSTRILS 'messages', SYMPHONY 'think', TWEEZER 'value', MUMMIFYING 'mail') and a letter key for spelled names ending in SA. Its message lists for RG 65 M1085 cover rolls 276, 284, 285, 296, 324, 671 and 713: roll 302 and this San Juan cablegram are not there. cryptiana GL.htm has no entry for it either.",
+      "edition": "No edition or calendar covers the Bureau of Investigation case files; the microfilm M1085 is the only form. No printed Department of Justice telegraphic code of these years was found (the finder reports none on HathiTrust or archive.org, and a web search here found none).",
+      "literature": "Web searches of 20 Dec 2026 (Department of Justice telegraphic code 1917; the San Juan affair with 'H.V.B.', Siegmund and Martin) returned Strother's 'Fighting Germany's Spies' (1918), Friedman papers on War Department codes and general histories of the Bureau; nothing on this cablegram or on the San Juan correspondence."
+    },
+    "key_check": "No key was applied here and no reading was attempted. The code is the Department of Justice word code described on ww1ciphers.com: 'Incommensurable' is glossed 'German' on frame 0433 as in that reconstruction. Of the 56 dictionary words of this cablegram only five (gleaner, mummifying, nostrils, symphony, tweezer) stand in that published list, and the glossed drafts add enfilade(s) and notability; the rest (clicker, ping, perpetuities, pannose, sealery ...) are in neither, so no key on record reads it.",
+    "key_in_volume": "Glossed outgoing drafts in the same case file give word pairs of the same code: frames 0443 and 0445 (17 and 18 April 1917) and 0433 (28 April 1917), listed under 'seen'. Not applied to the cablegram here.",
+    "key_held": "ww1ciphers.com/code/us-justice-word-code: partial reconstructed code book and spelling key, compiled from NARA M1868 rolls 1-2. In print online; not tested on this text.",
+    "duplicates": "known.py \"M1085-302\" \"roll 302\" \"San Juan\" \"Department of Justice\" \"enfilade\" \"clicker\": roll 302 occurs in catalogue 698 (frames 39 and 42, the Kolbeck/de Visser message and key strip, case OG 2889), a different item; frame 0442 only in this lead's row and its sweep file; no hit for the code words. targets/visser1917 is that other item. Open issues and pull requests searched for 7041 and M1085: only the reservation #2829 (and the standing invitation #542).",
+    "searches": [
+      {
+        "query": "known.py \"M1085-302\" \"roll 302\" \"San Juan\" \"Department of Justice\" \"enfilade\" \"clicker\"",
+        "result": "Catalogue 698 (frames 39/42 of the roll, another case) and this lead's own rows; no other entry on frame 0442."
+      },
+      {
+        "query": "decode_search.py \"Puerto Rico\" \"San Juan\" \"Attorney General\" \"M1085\"",
+        "result": "0 relevant records (four Spanish rows of 1500-1526 under San Juan)."
+      },
+      {
+        "query": "ww1ciphers.com: sitemap, /collection/non-german, /code/us-justice-word-code, its two message lists, /messages/archive/nara-rg65-m1085 and -other-rolls",
+        "result": "Department of Justice word code described from 12 telegrams of M1868; M1085 rolls listed are 276, 284, 285, 296, 324, 671, 713; no roll 302, no San Juan."
+      },
+      {
+        "query": "cryptiana.web.fc2.com/code/ustelegraph3.htm, ustelegraph4.htm, telegraph2.htm searched for Justice and Attorney",
+        "result": "No hit on any of the three pages."
+      },
+      {
+        "query": "web: \"Department of Justice\" telegraphic cipher code book 1917 United States Attorneys code words Bureau of Investigation telegram decode",
+        "result": "War Department codes and Bureau histories; no Justice code book found."
+      },
+      {
+        "query": "web: 1917 United States Attorney \"Porto Rico\" Martin German code book \"H.V.B.\" Siegmund messenger Attorney General Gregory telegram code documents seized",
+        "result": "Strother 1918 and unrelated State Department files; nothing on the San Juan cablegram."
+      },
+      {
+        "query": "NARA M1085 roll 302 frames 0428-0449 (0430 not obtained), looking for a typed translation of the cablegram of 17 April",
+        "result": "None among the frames seen; only the Department's own glossed outgoing drafts (0433, 0443, 0445) and clear letters."
+      }
+    ],
+    "verdict": "open"
+  },
+  "3999": {
+    "unvetted": "Leaves not seen, so no verdict. memoirevive.besancon.fr now answers every request, the record page ark:/48565/m1f4vpb69xwg included, with an Anubis proof-of-work page ('Making sure you're not a bot!', v1.29.0, seen 20 Dec 2026); it was not solved and the host was left after that one request. The pass of 5 Dec found no IIIF or other script route, and none was looked for here beyond that record page; no other digital copy of Besançon BM Ms 1595 is known to the lead. It needs a person's browser at the Mémoire vive viewer, views 338 (f. 218, 28 March 1642), 348-349 (f. 224, 20 June 1642), 363-364, 448 (1647) and 545-546. The question to settle there: the finder reports glosses of the time on views 338 (top), 348-349 and 448, which makes the lead partly_read at best, and reports nothing on whether the lower part of view 338 and views 363-364 and 545-546 are bare; list, leaf by leaf, which cipher lines carry a gloss and which do not, and whether a decipherment sheet is filed next to them. Prior art searched this pass and found empty: no DECODE record, nothing in Cryptiana, no edition of the Grammont-Fallon letters of 1642-1647; the printed Catalogue général (Départements t. 33, 1900-1904) does not describe Ms 1591-1595, and the later catalogue volume that does (1915, cited by the finder for Ms 1594) was not opened.",
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "prior_art": {
+      "decode": "decode_search.py \"Grammont\", \"Girardot\", \"Besançon\": 0 records each (20 Dec 2026). Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "Cryptiana, fetched 20 Dec 2026 (Shift_JIS): spanish4.htm (Spanish ciphers in the seventeenth century) has no Grammont, Girardot, Besançon, Franche-Comté, Dole or Burgundy; unsolved.htm has 'Grammont' once, the General Grammont of the Eugène de Beauharnais code of 1809, unrelated; the article index has no page on the County of Burgundy.",
+      "lasry": "Cryptiana GL.htm (Lasry's work, fetched 20 Dec 2026): the Grammont/Gramont hits are Gabriel de Gramont, bishop of Tarbes, 1529-1530 (BnF Clairambault 330); no Girardot, no Besançon.",
+      "edition": "No edition of these letters found. Longin, Le siège de Dole (1912), used for target dole1636, stops in 1636. Girardot's Histoire de dix ans (ed. Crestin 1843) and Perrod's Livre de la retraite (1900) are his own writings, not his incoming letters, and were not opened. The printed Catalogue général, Départements t. 33 parts 1 and 2 (archive.org full text) knows Grammont-Fallon only as writer of three letters to Vergy of April 1622 (Chiflet/Vergy volumes) and has no notice of Ms 1591-1595.",
+      "literature": "Two web searches and one search limited to ccfr.bnf.fr on Grammont-Fallon, Girardot de Nozeroy/Beauchemin, 1642-1647 and chiffre returned CCFr notices of other volumes (Vergy letters of 1622, Grammont de Melisey 1635) and nothing on a cipher of 1642-1647. The finder's own site (bdudout.github.io/europe-chiffree, documents page, read 20 Dec 2026) has the Dole 1636 dossier and no Grammont entry."
+    },
+    "duplicates": "known.py \"Ms 1595\" \"Grammont\" \"Girardot\": this lead's own rows (leads.json, dudout_leads_2026-11-25b) and target dole1636, which is Ms 1594 and Ms 1595 f. 389 of 1636 in another system (one number per letter, 1-54). No catalogue entry or other lead for the 1642-1647 letters.",
+    "searches": [
+      {
+        "query": "Grammont-Fallon lettres Girardot de Nozeroy Beauchemin 1642 chiffre \"Ms 1595\" OR \"1591-1595\" Besançon",
+        "result": "CCFr notices of Grammont-Fallon and Girardot de Beauchemin letters to Vergy of 1622 and Perrod's 1900 edition of the Livre de la retraite; nothing on the 1642 letters."
+      },
+      {
+        "query": "\"Girardot de Nozeroy\" correspondance 1642 1647 \"Grammont\" baron de Fallon lettres chiffrées déchiffrement édition Franche-Comté guerre de Dix Ans",
+        "result": "No edition or study; unrelated cipher items (the Charles V letter of Nancy) and the same 1622 notices."
+      },
+      {
+        "query": "site ccfr.bnf.fr: \"Grammont-Fallon\" \"au même\" 1642 OR 1647 \"chiffr\" Girardot Besançon Ms 1595",
+        "result": "Folio notices of the Girardot volumes for 1635-1638 (Grammont de Melisey, Savoyeux, Gallas) and Granvelle items marked 'Chiffrée'; the notice of f. 218 or f. 224 did not come up, and the one CCFr ark tried by script answered 404."
+      },
+      {
+        "query": "archive.org full text of Catalogue général des manuscrits, Départements t. 33 pt. 1 (1900) and pt. 2 (1904): Grammont-Fallon, Girardot, 1591-1595",
+        "result": "Three Grammont-Fallon letters of April 1622 to M. de Vergy; Girardot only in index entries for his Histoire and Raisonnement; no notice of Ms 1591-1595."
+      }
+    ]
+  },
+  "3985": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "Forschungsbibliothek Gotha, Chart. A 380, Bl. 1r-4v, object ufb_cbu_00030642 (Kalliope DE-611-HS-3411003), Public Domain Mark 1.0. The record page and IIIF answer HTTP 500 (server fault, MCRRoleManager), no proof-of-work page was met; the public Solr index gave the derivate (ufb_derivate_00015704, first file Chart-A-00380_000001.tif) and the public tile servlet gave the images: https://dhb.thulb.uni-jena.de/servlets/MCRTileServlet/ufb_derivate_00015704/Chart-A-00380_00000<n>.tif/<zoom>/<row>/<col>.jpg. File 3 (f. 2r) stitched at 1766 x 2539 px and its cipher lines at the full 3531 px scale; file 6 (f. 3v) cipher area at the full 3516 px scale; files 1, 2, 4, 5 (ff. 1r, 1v, 2v, 3r) at 883 px, file 7 (slip numbered 3a) at 1782 px, files 8 and 9 (blank verso of the slip; address leaf) at reduced size.",
+      "extent": "Cipher on two pages, about 34 groups and roughly 200 signs in all. F. 2r (file 3): one group of 8 signs in line 12; a run of five groups over lines 16-17 (about 4, 7, 4, 9 and 9 signs, with 'und' in clear before the last); one group of 7 signs in line 18. F. 3v (file 6), which the lead does not mention: a passage of about 22 groups from the end of line 2 through lines 3-5 (three full lines of cipher), then four groups in line 7 and one at the start of line 8. Ff. 1r, 1v, 2v, 3r, the slip 3a and the address leaf (to 'Gregorien Brugken beider recht Doctorn') are clear German. Dated at the foot of f. 3v 'Gent in Flandern den 20 Julii 1549' and signed.",
+      "cipher": "A sign cipher written inside the clear German chancery text, group by group with spaces between words: figures (4, 6, 8, 0), Latin letters (d, k, z, q, n, m), small squares, a doubled-loop sign, crossed strokes and a pi-like sign. Every cipher passage on both pages carries its decipherment in a hand of the time. F. 2r: 'gefehr' above the first group; in the left margin beside the run 'den Bischoff von Arras und andere'; a word above the last group read as 'liechts' ('des [liechts] scheuen'). F. 3v: in the left margin beside the long passage, eight short lines, 'gleich nach dem willen gottes unser leb[en] beschliessen, schon wurde wie man mit uns gehandelt und [one word under a stain] uns vor trauen und glauben gehalten'; above the four groups of line 7 'hetten thun mugen uberflussigk'; above the group of line 8 'erbetten'. No cipher group was found without a gloss beside or above it. The glosses were read from the image and are not a checked transcription; the match of signs to letters was not tested."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Brück\", \"Johann Friedrich\", \"Gotha\": 0 pages each; the rows shown for the first two are postcards from Brückenau, Orange-Nassau papers at The Hague and Windischgrätz papers at Klášter, none Saxon. Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/german.htm ('Some German Ciphers: 1540-1815', fetched 20 Dec 2026, Shift_JIS): sections on Bavaria, Brunswick, the Thirty Years' War and eighteenth-century Saxony; the Schmalkaldic League is named once, for a Brunswick cipher; nothing on Johann Friedrich I, Brück or the captivity of 1547-1552. unsolved.htm: no hit.",
+      "lasry": "cryptiana GL.htm (Lasry's work, fetched 20 Dec 2026): no Johann Friedrich, Saxony, Brück or Gotha; the one 'Granvelle' is a passing identification in a French letter.",
+      "edition": "Mentz, Johann Friedrich der Grossmütige, vol. 3 (1908; archive.org johannfriedrichd03ment, full text searched 20 Dec 2026): no 'Juli 1549', no Chart. A 380, no Gotha library citation; it cites other ciphered pieces from the Weimar Registraturen ('Or., Chiffre', e.g. the Elector to his sons, 16 April 1549, Reg. M p. 427 no. 10) and tells that the secretary Albrecht Krause enciphered the Elector's confession of faith for Brück and Minckwitz on 20 Jan 1549. The pass of 5 Dec searched vols. 1-3 likewise. No edition of this letter found; the decipherment is on the leaf itself.",
+      "literature": "A.-S. Rous, 'Geheimschriften in sächsischen Akten der Neuzeit' (Neues Archiv für sächsische Geschichte, PDF read 20 Dec 2026), note 7: HStA Dresden, 10024 Geheimer Rat, Loc. 8485/4, 'Characteres vnnd verborgene Ziphern ...', fol. 1-12, holds among others the ciphers 'des gefangenen Kurfürsten Johann Friedrich von Sachsen'. Nothing on this letter. Heidelberg Cod. Pal. germ. 692 (the Elector's correspondence of 1549-1551, Ghent/Mechelen) came up in two searches but its site answered with an Anubis page and was not opened."
+    },
+    "key_check": "No key for the captive Elector's cipher is held in the repository (known.py on Chart. A 380, Brück, Johann Friedrich: no target). None was needed for the verdict, since the plaintext stands on the leaf; the glossed groups would give most of the alphabet, which was not rebuilt here.",
+    "key_held": "In print as a reference only: Rous (NASG) reports cipher alphabets of the captive Elector Johann Friedrich in HStA Dresden, 10024 Geheimer Rat, Loc. 8485/4, fol. 1-12. Not seen, not online as far as searched, not tested against this letter.",
+    "duplicates": "known.py \"Chart. A 380\" \"Brück\" \"Johann Friedrich\": this lead's own rows (leads.json, dudout_gotha_2026-12-04) and a cross-reference on the catalogue entry for Gotha Chart. A 40 (Kraus to Johann Wilhelm, 1567), which names this letter as a lead apart from that entry; the other Johann Friedrich hits are Johann Friedrich II and the Grumbach letters, Busse, Stibar. No duplicate.",
+    "searches": [
+      {
+        "query": "Johann Friedrich Sachsen Gregor Brück Gent 20 Juli 1549 Brief Chiffre \"Bischof von Arras\" Gefangenschaft Geheimschrift Chart. A 380 Gotha",
+        "result": "Heidelberg Cod. Pal. germ. 692 (correspondence 1549-1551), biographies of Brück, Melanchthon regests; nothing on this letter or its cipher."
+      },
+      {
+        "query": "Kurfürst Johann Friedrich Gefangenschaft 1549 Briefwechsel Brück Chiffre Schlüssel Krause \"chiffriert\" Edition Briefe aus der Gefangenschaft Gent Juli 1549 Alba Jülich",
+        "result": "Rous's NASG article (the Dresden file with the captive Elector's ciphers) and Cod. Pal. germ. 692 again; no edition of the letter."
+      },
+      {
+        "query": "archive.org full text of Mentz, Johann Friedrich der Grossmütige vol. 3: \"Juli 1549\", \"Chiffr\", \"chiffr\", \"Chart. A\", Gotha Bibliothek, Hase",
+        "result": "14 + 9 mentions of ciphered pieces in the Weimar archive, none this letter; Heinrich Hase (named on f. 2r) appears for January 1549 only."
+      },
+      {
+        "query": "dhb.thulb.uni-jena.de Solr: id:ufb_cbu_00030642",
+        "result": "The record: letter of Johann Friedrich I to Gregor Brück, Gent, 1549-07-20, Chart. A 380 Bl. 1r-4v, persons named Wilhelm V of Jülich, the Duke of Alba, Charles V; licence Public Domain Mark 1.0; no note of cipher or of an edition."
+      }
+    ],
+    "verdict": "read",
+    "closed": "Deciphered at the time on the leaf itself (Gotha, Chart. A 380): every cipher passage has its plaintext written beside or above it. F. 2r: 'gefehr' over the group in line 12, the marginal 'den Bischoff von Arras und andere' beside the run in lines 16-17, 'liechts' over the group in line 18. F. 3v: the marginal 'gleich nach dem willen gottes unser leben beschliessen, schon wurde wie man mit uns gehandelt und ... uns vor trauen und glauben gehalten' beside the three-line passage, 'hetten thun mugen uberflussigk' and 'erbetten' over the groups of lines 7-8. Nothing is left bare. Seen at 1766 px and at full scale on 20 Dec 2026. The lead knew only the six or seven groups of f. 2r; the longer passage on f. 3v is new, and is glossed as well."
+  },
+  "3644": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Fable agent)",
+    "seen": {
+      "kind": "scan",
+      "where": "University of South Carolina, South Caroliniana Library, Henry Laurens Papers, record amerrevsc 2206; the three pages fetched as https://digital.tcl.sc.edu/iiif/2/amerrevsc:2203/full/1800,/0/default.jpg (and :2204, :2205), each 1800 px wide, and read at that size. The printed page compared with it is The Papers of Henry Laurens, vol. 15 (1999), p. 551 (Google Books search-inside snippets, volume id x2CevkQ720gC).",
+      "extent": "Three pages of clear English with 13 numbers standing for names and causes, 12 distinct (19 twice). Page 1 (image 2203): '29' once ('for an hours Conversation with 29'). Page 2 (image 2204), eleven lines in the middle of the page: 21, 19, 55, 57, 68, 36, 54, 23, 56, 19, 67, 20. Page 3 (image 2205): none.",
+      "cipher": "A letter in Laurens's running hand, not a ciphered text: two-digit numbers written in the line where a name or a cause would stand ('I have at length written to 21 on Your affair', 'the 19 has been abundtly polite', 'neither 56 nor 19 have heard nor thought of any thing to the dishonour or prejudice of 67', 'all I may collect from 20'). Nothing is written above or beside any number on the leaf: no interlinear decipherment, no key, no marginal expansion. The sentence in quotation marks on page 2 ('68 is a great Stickler for 36, & I will believe a faithful friend to his own Country, but 54 is pleased to think him much too much in the Interest of 23. & has treated him in my opinion as a Bystander in a very unwarrantable manner') is Laurens quoting his own postscript to Franklin of 7 Aug 1782, which is in print in clear."
+    },
+    "prior_art": {
+      "decode": "decode_search.py \"Bourdieu\": 0 records; \"Laurens\": five rows, all L. P. van de Spiegel papers at The Hague (1788-1793), none Henry Laurens. Not on DECODE as far as its keyword search shows.",
+      "tomokiyo": "cryptiana.web.fc2.com/code/frankli2.htm (fetched 20 Dec 2026, Shift_JIS): one parenthesis only, citing The Papers of Henry Laurens pp. 526-528: Laurens's use of cipher survives only in letters to James Bourdieu, and it assigns '45' to the peace commission. Nothing on the letter of 10 Aug 1782 or on 68, 36, 54, 23. unsolved.htm: no Laurens or Bourdieu.",
+      "lasry": "Tomokiyo's list of Lasry's work, cryptiana GL.htm (fetched 20 Dec 2026): no occurrence of Laurens or Bourdieu.",
+      "edition": "The Papers of Henry Laurens, vol. 15 (Chesnutt and Taylor, 1999; Dec. 11, 1778 - Aug. 31, 1782), opened by search inside the Google Books copy on 20 Dec 2026 (snippets, not full pages). The letter to Bourdieu of 10 Aug 1782 is not printed: the contents-list hit for 'To James Bourdieu' is 'June 4/526' and no entry of 10 Aug came up (the other 1782 item is 'From James Bourdieu, Aug 30/604'); 'dishonour or prejudice' returns nothing and 'hours conversation' only p. 422, another document; 'great stickler' returns only p. 551, the postscript to Franklin of 7 Aug ('great stickler for American Independence, & I believe him a faithful friend to his own Country, but Lord S is pleased to think him much too much in the French Interest ... & has treated him in my Opinion as a'). The letter is cited by date only in a note on p. 557 ('HL to James Bourdieu, Aug. 10, 1782 ... all in Kendall Collection'). The note on p. 527 (to the letter of 4 June) says the key to the code 'is not known' and that 'numbers were not permanently assigned to people, places, or events'. The Franklin Papers vol. 37 pp. 708-710 print the same postscript; Founders Online returned an empty page to the script and was not re-read.",
+      "literature": "Web searches for a study of the Laurens-Bourdieu numbers (Cryptologia, HistoCrypt, Weber's United States Diplomatic Codes and Ciphers) returned only Founders Online notes on Bourdieu and general pages on Revolutionary ciphers; no reading of this letter's numbers. The one study is the project's own research note research/laurens_bourdieu_1782/ (PR #827, by AI agents, no person's check), which sets the quotation beside the Franklin postscript."
+    },
+    "key_check": "No key to the Laurens-Bourdieu numbers is known: the edition says so (vol. 15 p. 527) and adds that the numbers do not seem to have been fixed. The keys held in the repository for American papers of these years (targets/lovell1781 and pcc1780, described on lead 1435 as letter-column alphabets of Adams, Laurens, Franklin and Jay) are a different kind of system from this private list of two-digit names; none was tried, since thirteen name codes give nothing to test a key on.",
+    "duplicates": "known.py \"Bourdieu\" \"amerrevsc\" \"Laurens\": only this lead's own rows, the research note research/laurens_bourdieu_1782/, and lead 1435 (Arthur Lee to Laurens, 7 Dec 1778, amerrevsc 1888, another letter and system). Catalogue entry 772 (Shelburne papers vol. 35, Clements Library) holds a second witness of this letter (HMC Fifth Report p. 256, no. 55) but is about the French intercepts and does not name it.",
+    "searches": [
+      {
+        "query": "Google Books search inside The Papers of Henry Laurens vol. 15 (id x2CevkQ720gC): \"great stickler\"; \"dishonour or prejudice\"; \"hours conversation\"; Bourdieu \"10 August\"; \"Aug. 10 , 1782\"; \"to James Bourdieu\"; \"numerical code\"; \"not permanently assigned\"",
+        "result": "'great stickler' only at p. 551 (postscript to Franklin, 7 Aug, in clear); the two phrases peculiar to the Bourdieu letter not found at any page of August 1782; the letter cited by date at p. 557 (Kendall Collection), not printed; p. 527 note: key not known, numbers not permanently assigned. After sixteen queries the host answered 403 to a page request and was left alone."
+      },
+      {
+        "query": "\"Papers of Henry Laurens\" volume 15 Bourdieu \"10 August 1782\" OR \"August 10, 1782\" Nantes numbers code key",
+        "result": "Adams Papers short-title lists and indexes only; no page printing or discussing the letter."
+      },
+      {
+        "query": "Henry Laurens James Bourdieu 1782 number code \"68\" OR \"numbers\" cipher deciphered Cryptologia OR HistoCrypt OR Weber \"United States Diplomatic Codes and Ciphers\" Laurens Bourdieu",
+        "result": "Founders Online notes on Bourdieu and the 7 Aug letter to Franklin, National Archives pages on the peace commissioners' ciphers; nothing on these numbers."
+      },
+      {
+        "query": "archive.org advancedsearch title:(\"papers of henry laurens\")",
+        "result": "Volumes 1-4, 7, 8, 10, 12, 13 only (lending copies); vol. 15 is not on archive.org."
+      }
+    ],
+    "verdict": "partly_read",
+    "closed": "Four of the thirteen numbers have their plaintext in print, because Laurens quotes in this letter (page 2, image 2204, in quotation marks) what he had written to Franklin three days before, and that postscript is printed in clear in The Papers of Henry Laurens vol. 15 p. 551 and The Papers of Benjamin Franklin vol. 37 pp. 708-710: 68 = Mr Bourdieu, 36 = American Independence, 54 = Lord S (Shelburne), 23 = the French (interest). I checked the wording of the leaf against the printed snippet on 20 Dec 2026 and it matches phrase for phrase. The comparison is set out in research/laurens_bourdieu_1782/ (PR #827), which also proposes Franklin for both 19s from a second parallel (Laurens to Oswald, 7 Aug). Left with no reading anywhere: 29 (page 1), 21, 55, 57, 56, 67, 20. The letter itself is not printed in the edition, which says the key is not known and the numbers were not fixed; there is no ciphertext beyond these single numbers, so nothing is left that a solver could work on except further parallels in Laurens's letters of the same days."
+  }
+}
