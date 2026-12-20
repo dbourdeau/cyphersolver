@@ -10,7 +10,7 @@ describe the versions on their stated dates.
 
 Archives diplomatiques (Nantes), Consulat de France à Alger, 22PO/A/6, ff. 136r-148r, cipher ff. 138r-147v. Image links
 by folio: `sources.md`. Work of 9 Dec 2026 by AI agents of ours (Claude Opus 5.5): one agent built the reading; a second
-agent, which built none of it, re-checked it and made the corrections recorded below. No person has checked it.
+agent, which built none of it, re-checked it and made the corrections recorded below. That earlier pass had no human check.
 
 ## Result
 - **The pre-registered held-out test missed.** A training key built only from paragraphs 1-7 of the 14 August 1775
@@ -276,6 +276,11 @@ See the [two lines and the comparison with 1762](beling_2026-12-20/README.md) an
 [the 76 proposals](beling_2026-12-20/blind.tsv). A separate AI reader checked the 3,078
 lookups and the revised count. The 1762 clerk's text supports 170. The readings of 183
 and 442 are inferences and their words still count as holes.
+
+Andrew Beling checked both enlarged line samples on 20 December and confirmed **341** and
+**237**. This is a spot check of the figures only. The disputed value of 442 remains provisional.
+For replication, see Nantes 22PO/A/6, image 144, right page f. 143r line 9, group 8 and
+image 148, right page f. 147r line 14, group 5. The supplement already uses these digits.
 
 **Earlier transcriptions through 12 December.** The 341 and 237 decisions above replace the
 earlier choices of 361 and 2x7 at those two positions only.
