@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "qingwu1909",
- "title": "The Qing Foreign Ministry 午 (Wu) code book, partly recovered from a cipher telegram and its clear copy, and five Shanghai Opium Commission telegrams of 1908-09 (catalogue 7142, 7146, 7147, 7151, 7152): one known from the Ministry's own text, four decoded",
+ "title": "The Qing Foreign Ministry 午 (Wu) code book, partly recovered from a cipher telegram and its clear copy, and five Shanghai Opium Commission telegrams of 1908-09 (catalogue 7142, 7146, 7147, 7151, 7152): one known from the Ministry's own text, four decoded in part, not read",
  "documents": [
   {
    "id": "ffa-wqgjhy-7-item4",
@@ -22,7 +22,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "fair",
-    "notes": "Two blind AI readers (A, B) in full, a third (C) on the disputed groups of 7152; settled where they agree (data/settled_<cat>.tsv). No person checked the images. 20 Dec 2026: a third key-blind AI reader read eight disputed groups (two settled); 233 of 247 groups read by collation with item 10 and item 8."
+    "notes": "Two blind AI readers (A, B) in full, a third (C) on the disputed groups of 7152; settled where they agree (data/settled_<cat>.tsv). No person checked the images. 20 Dec 2026: further key-blind AI readers read nine disputed groups (four settled, one unsettled); 232 of 247 groups read by collation with item 10 and item 8."
    },
    "read": "read in part",
    "plaintext": {
@@ -312,7 +312,7 @@
     "plaintext matching",
     "manual reconstruction"
    ],
-   "what": "7142 collated by hand, group by group, with the Ministry's decryption (item 10) and, for the passages item 10 omits, the taotai's clear telegram (item 8): 233 of 247 body groups read (finish_2026-12-20/collation_7142/). A third, key-blind AI reader settled two of eight disputed groups (2923 查, 7141 口). K5 = 142 codes fixed by the collation (43 new; 1001 務 and 1853 何 replace K3-S 外, 蒞), added to key.tsv as K5-P; it agrees with the contributor's key on all 138 shared codes. The same collation shows 10 of the 41 K4 values of 11 Dec to be one-place alignment slips.",
+   "what": "7142 collated by hand, group by group, with the Ministry's decryption (item 10) and, for the passages item 10 omits, the taotai's clear telegram (item 8): 232 of 247 body groups read (finish_2026-12-20/collation_7142/). Further key-blind AI readers (D, E) settled four disputed groups; one (231) became unsettled. K5 = 141 codes fixed by the collation (43 new; 1001 務 replaces K3-S 外; 1853 何 held as provisional, its only group read 1853/1553/1653), added to key.tsv as K5-P; it agrees with the contributor's key on all 137 shared codes. The same collation shows 10 of the 41 K4 values of 11 Dec to be wrong: 5 one-place slips at 示俾憑轉達至禱, 5 item-10 characters placed across the passage item 10 omits.",
    "result": "worked"
   },
   {
@@ -339,14 +339,20 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Book structure, plants first: pages group characters by radical, but within a page code order carries no usable information (leave-one-out bracketing 10 of 24, median span 113; within-page shuffles 19-52%; order-keeping plant books 94-99%, spans 3-6, at the same data volume with 10% digit noise); no global column/row relabelling fits (185 against null max 167; plants recovered exactly). No value inferred from code order.",
+   "what": "Book structure, plants first (rerun after the independent check with K5 in place of K4): pages group characters by radical, but within a page code order carries no usable information (leave-one-out bracketing 10 of 24, median span 68; within-page shuffles 25-50%; order-keeping plant books 89-99%, spans 4-8, at the same data volume with or without 10% digit noise); no global column/row relabelling fits (178, inside the 120-212 range of within-page shuffles; plants recovered, columns exactly). No value inferred from code order.",
    "result": "failed"
   },
   {
    "date": "2026-12-20",
    "kind": "transcription",
-   "what": "Item 128 read a second time, blind (589 of 592 characters agree with the first reading); item 129 (Duanfang's clear telegram of 11 Feb 1909, 848 characters) read once, blind; both collated, with Duanfang's opening speech printed in 申報 of 2 Feb 1909, against 7146, 7147 and 7152: paraphrases sharing short phrases only, no value taken.",
+   "what": "Item 128 read a second time, blind (589 of 592 characters agree with the first reading); item 129 (Duanfang's clear telegram of 11 Feb 1909) read twice, blind (710 of 848 characters agree as first choices, 767 with alternatives); both collated, with Duanfang's opening speech printed in 申報 of 2 Feb 1909, against 7146, 7147 and 7152: paraphrases sharing short phrases only, no value taken. Reader E also read the 22 unsettled groups of 7146, 7147, 7152 that would decode: 10 settled by two readers.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Independent check by a separate AI agent (Claude Opus 5.5): reproduced the collation, K5, the stamped tests and the structure results; found the count script took reader A's reading where readers disagreed and counted three 7142 holes, overstated the K4 errors as one-place slips, and that 1853 rests on a disputed digit. All corrected; shares re-measured: K1 alone 456 (35.3%), K1 and K5 743 of 1,291 (57.6%); 7142 232 of 247.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -359,10 +365,10 @@
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.579,
+  "fraction_read": 0.576,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "K1 (frozen, grades A and B, code 1735 excluded) and K5 (codes of 7142 fixed by its collation with the Ministry's decryption, item 10, and item 8; held-out tested) over the 1,291 body groups of the five telegrams: 748 groups; 7142 counted from the collation itself is 233 of 247; per telegram in finish_2026-12-20/count.json and NOTES.md. K1 alone: 460 (0.356)",
+  "fraction_read_source": "Settled transcriptions only (groups the readers disagree on count as unread unless settled by a third reader); K1 (frozen, grades A and B, code 1735 excluded) and K5 (codes of 7142 fixed by its collation with the Ministry's decryption, item 10, and item 8; held-out tested; 1853 provisional, excluded) over the 1,291 body groups of the five telegrams: 743 groups; 7142 counted from the collation itself, 232 of 247; finish_2026-12-20/count.json. K1 alone: 456 (0.353)",
   "first_break": true,
   "provenance": "contributed",
   "verification": [
@@ -375,7 +381,7 @@
    {
     "who": "ajbeling",
     "role": "solution",
-    "note": "午 code book partly recovered from telegram no. 267 and its clear copy; two held-out tests; blind transcriptions; five telegrams decoded; 7142 redated to 1908; with AI agents; 20 Dec 2026: 7142 collated by hand with item 10 and item 8 (233/247), K5 (tested), K4 audit, AB-BA and structure tests",
+    "note": "午 code book partly recovered from telegram no. 267 and its clear copy; two held-out tests; blind transcriptions; five telegrams decoded; 7142 redated to 1908; with AI agents; 20 Dec 2026: 7142 collated by hand with item 10 and item 8 (232/247), K5 (tested), K4 audit, AB-BA and structure tests",
     "date": "2026-12-09"
    },
    {
@@ -393,7 +399,7 @@
    {
     "who": "yao",
     "role": "verification",
-    "note": "with Gemini: a 431-value key with basis, table of 170 group changes, 124 code-order groups, 7152 gap list, repair of the 7142 contradictions and strict counts (issue #2190); held in yao_2026-12-14/ and not merged; 1001 務 and 1853 何 adopted 20 Dec 2026, and the hand collation of 7142 agrees with his key on all 138 shared codes",
+    "note": "with Gemini: a 431-value key with basis, table of 170 group changes, 124 code-order groups, 7152 gap list, repair of the 7142 contradictions and strict counts (issue #2190); held in yao_2026-12-14/ and not merged; 1001 務 adopted and 1853 何 held provisional 20 Dec 2026; the hand collation of 7142 agrees with his key on all 137 shared codes",
     "date": "2026-12-14"
    },
    {
@@ -410,7 +416,7 @@
     "detail": "neither item 8 nor item 10 has them; code order cannot fix a value (tested 20 Dec 2026)"
    },
    {
-    "item": "7142: 3 groups with digits disputed by three readers (body 2, 144, 237); 49 unsettled groups in the other telegrams (22 would decode), incl. the contributor's 43 open groups of 7152",
+    "item": "7142: 2 groups with a faint digit the readers dispute (body 2; body 231, so 1853 何 is provisional); 36 unsettled groups in the other telegrams after a third reading (12 would decode)",
     "blocker": "needs-physical-access",
     "detail": "the Commons scan of the edition is the only image found; the First Historical Archives' originals"
    },
@@ -420,12 +426,12 @@
     "detail": "a better image of no. 267 pp. 29-35 (First Historical Archives of China); no other digitised copy found"
    },
    {
-    "item": "7142: 3 groups that are a clerk's slip or differ from the Ministry's decryption (body 27, 134, 214)",
+    "item": "7142: 5 groups that are the encoder's slip or differ from the Ministry's decryption (body 27, 134, 144, 237, 214)",
     "blocker": "no-key-material",
     "detail": "holes by the repository's rule"
    },
    {
-    "item": "7151, 7146, 7147, 7152: 42-56% of groups with no K1 or K5 value",
+    "item": "7151, 7146, 7147, 7152: 41-56% of groups with no K1 or K5 value",
     "blocker": "needs-physical-access",
     "detail": "the Ministry's decryptions are not in the volume (7146 docket: 缺譯件); Foreign Ministry archive (First Historical Archives of China) or the Waiwubu files of the Academia Sinica Institute of Modern History Archives; items 128, 129 and Duanfang's speech collated, not parallel texts"
    },
@@ -437,12 +443,12 @@
    {
     "item": "the 34 K4 values untested on 11 Dec",
     "blocker": "no-key-material",
-    "detail": "tested 20 Dec 2026 against new clear texts: undecided (13 pairs); 10 of the 41 K4 values were slips, superseded by K5"
+    "detail": "tested 20 Dec 2026 against new clear texts: undecided (13 pairs); 10 of the 41 K4 values were alignment errors, superseded by K5"
    },
    {
-    "item": "item 129 rests on one blind reading",
-    "blocker": "workable",
-    "detail": "used only as a reference text in the tests; a second reading before any value is taken from it"
+    "item": "item 129: two blind readings agree on 767 of 848 characters, 81 open",
+    "blocker": "illegible",
+    "detail": "running hand on the only image; a paraphrase, no value rests on it"
    }
   ],
   "texts": [

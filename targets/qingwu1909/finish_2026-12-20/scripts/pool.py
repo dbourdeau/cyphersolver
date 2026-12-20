@@ -13,7 +13,8 @@ for c,(ch,g) in k1_frozen().items():
 for r in _rows(os.path.join(T,'data','K3_wu_key.tsv')): add(r['code'], r['char'], 'K3-'+r['support'])
 for r in _rows(os.path.join(T,'data','K2_wu_key.tsv')):
     if r['grade']=='I': add(r['code'], r['char'], 'K2-I')
-for c,ch in k4().items(): add(c, ch, 'K4')
+# K5 (the hand collation of 7142) replaces K4, ten of whose values were alignment errors (independent check, 20 Dec 2026)
+for r in _rows(os.path.join(BASE,'collation_7142','K5_7142_collation.tsv')): add(r['code'], r['char'], 'K4')
 for c,r in yao().items():
     b = {'frozen_key':'Yfk','item8_parallel':'Y8','item10_parallel':'Y10','code_order_and_sense':'Yord'}[r['basis']]
     add(c, r['char'], b)

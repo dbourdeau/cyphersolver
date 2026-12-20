@@ -4,7 +4,7 @@
 #  K2-I: inferred from repeated contexts in the five telegrams after the K1 test; probable only.
 # The book is a re-ordered telegraph code book; codes are not a shift of the public standard code.
 # Departures from frozen/K1_wu_key.tsv are marked DEPARTS in the evidence column (one: 5880).
-#  K5-P: from 7142 collated by hand with item 10 (the Ministry's decryption of the time) and item 8; values not already in K1/K3/K2. Passed a stamped held-out test on 7146, 7147, 7151 and 7152 (finish_2026-12-20/tests/). Two K3-S entries corrected (1001, 1853).
+#  K5-P: from 7142 collated by hand with item 10 (the Ministry's decryption of the time) and item 8; values not already in K1/K3/K2. Passed a stamped held-out test on 7146, 7147, 7151 and 7152 (finish_2026-12-20/tests/). One K3-S entry corrected (1001); 1853 何 is K5-provisional (one faint group, readers disagree) and not counted.
 code	character	layer	evidence
 0074	徽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0116	再	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
@@ -118,7 +118,7 @@ code	character	layer	evidence
 1835	使	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1826/C
 1841	作	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1846	任	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
-1853	何	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/); replaces K3-S 蒞 (Duanfang's closing, not in item 8; item 10: 作何預備)
+1853	何	K5-provisional	PROVISIONAL, not counted: Duanfang's closing in 7142 (body 231), item 10 作何預備; one faint group that three readers read 1853, 1553 and 1653 (finish_2026-12-20/collation_7142/SETTLEMENT_7142.tsv); replaces K3-S 蒞, which item 8 cannot give (Duanfang's closing is not in item 8)
 1854	償	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1865	代	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1866	令	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2

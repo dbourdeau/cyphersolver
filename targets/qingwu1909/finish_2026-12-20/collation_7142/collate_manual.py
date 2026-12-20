@@ -42,10 +42,11 @@ SETTLE={}
 for l in open('SETTLEMENT_7142.tsv',encoding='utf8'):
     if l.startswith('#') or l.startswith('gi'): continue
     f=l.rstrip('\n').split('\t')
-    if f[7]!='-': SETTLE[int(f[0])]=f[7]
+    if f[8]!='-': SETTLE[int(f[0])]=f[8]
 for i,v in SETTLE.items():
+    if v=='open': st[i]['status']='DIFF'; continue      # unsettled after the further readings: a hole
     codes[i]=v
-    if st[i]['status']=='DIFF': st[i]['status']='settled_ABD'
+    if st[i]['status']=='DIFF': st[i]['status']='settled_further'
 # code -> chars it faces in clear text
 face=collections.defaultdict(collections.Counter)
 for g,c,s in zip(codes,clear,src):
