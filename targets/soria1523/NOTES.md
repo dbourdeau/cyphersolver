@@ -134,7 +134,7 @@ What moved it:
 
 ## Open
 
-- Key-A codes rip (Venetians?), pur, qed (Swiss?), mul; key-B groups listed in docs/soria1523.html section 09.
+- Key-A codes rip (Venetians?), pur, qed (Swiss?), dus, cop (mul since read as porque); key-B groups listed in docs/soria1523.html section 09.
 - R9496 collated 5 Oct 2026 (opening paragraph new); R9498 collated for block 1 (30 Sept 2026) and block 2 (6 Nov 2026). Measured readings: measure/.
 
 ## Verification v8, 23 Oct 2026

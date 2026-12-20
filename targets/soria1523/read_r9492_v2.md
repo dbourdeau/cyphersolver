@@ -23,7 +23,7 @@ fasta que paso el dicho Rey, y a la ora el se declaro nuestro enemigo. Y ansi pi
 dilataran el acordio con [pur] hasta ver lo que hara el Rey de Francia; y si vieren que tiene forma para venir o
 enviar exercito en Italia, seran sus amigos y no haran acordio con [pur].
 
-Y aviendo de ser desta manera, fuera bueno començarles luego la guerra [mul]. Desto se seguirian dos buenos
+Y aviendo de ser desta manera, fuera bueno començarles luego la guerra, porque desto se seguirian dos buenos
 efetos: lo uno, que se desgravaria el estado de Milan del aposiento del exercito, y estaria mejor alojado en el
 Bergamasco y Bresano; y lo otro, que luego seria tomado Bergamo, de donde podrian sacar dineros para alguna paga a
 la infanteria. Y no seria milagro que se tomase presto Bresa o Verona, y aver tanto mas dineros para los gastos
@@ -41,7 +41,7 @@ against the Emperor once the French king had crossed. So they will drag out the 
 see what France does. If France looks able to come or send an army, they will side with France and make no
 agreement with [pur].
 
-He therefore advises opening war on them at once [mul]. This would do two good things. The duchy of Milan would be
+He therefore advises opening war on them at once, because this would do two good things. The duchy of Milan would be
 spared the billeting of the imperial army, which would be better quartered in the Bergamasco and Bresciano. Bergamo
 would be taken quickly, and its money would pay part of what the infantry is owed. Brescia or Verona might fall
 soon after, giving more money for the army.
@@ -57,7 +57,7 @@ joined the Emperor on 29 July 1523.
 | qed | L7 "que calaran los [qed] y con la esperança de los venecianos"; L13 "para armar a los [qed]" | Suizos/Esguizaros (calar = to come down into Italy; the letter's clear text mentions Suyçaros) |
 | rip | L11 "var los [rip] doçientas balas de coseletes"; L13 "los dichos [rip] usaran con [pur] los tratos"; L19 "asi pienso que haran los [rip]" | Venecianos / la Señoria. But cip = Venecia and "cip cae" = venecia-nos in L7, so rip may be a different body |
 | pur | L14 "usaran con [pur] los tratos"; L20 "dilataran el acordio con [pur]"; L23 "no haran acordio con [pur]" | V. Mag. / el Emperador (or "la liga") |
-| mul (R9493 nul) | L24 "fuera bueno començarles luego la guerra [mul]" | e.g. "por aca", "desde Milan"; one occurrence only |
+| mul (R9493 nul) | L24 "fuera bueno començarles luego la guerra porque desto" | valued later: mul = porque from the post data "porque estando las galeras" (NOTES; updated 20 Dec 2026) |
 | sig | alone in L18 "paso el dicho [sig]" | = Rey (sig lod saq = Rey de Francia, so saq = Francia, lod = de) |
 | lod, cap, leh, rap, lih, cip, cae, mos | de, que, en, Italia, Milan, Venecia, "-nos", infanteria | as in keyA.md; these readings are consistent here |
 | TZ (L1 start) | "[TZ] de Leon escriven" | probably a code or abbreviation for "el embajador" / "Te(sorero)"; R9493 has the same |

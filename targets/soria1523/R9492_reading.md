@@ -1,6 +1,6 @@
 <!-- Reading of R9492 (Claude Opus 5.5, 23 Oct 2026), from measure/r_july.txt (the 5 Oct 2026 re-read of the key-A body of R9492) and measure/kb_r9492.txt (the key-B closing and post data), joined into words and sentences. Letters as the decode gives them (u for v, no accents); word division across line ends, capitals and punctuation added. An unread group of signs is […]; a nomenclature group with no value is kept as written ([dus], [cop], [qed], [rip], [pur], [taf] ...); a word that the 5 Oct re-read gives only from context is [?word]. Openers, closers and nulls ({x}) are left out, as there. Cipher throughout. -->
 
-# Alonso Sánchez [de Soria] to Charles V, Genoa, July 1523 (R9492-R9493; key A body, key B closing): reading
+# Lope de Soria to Charles V, Genoa, July 1523 (R9492-R9493; key A body, key B closing): reading
 
 ## Reading
 

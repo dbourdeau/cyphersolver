@@ -2,8 +2,8 @@
 
 Holes are left as [...]; probable words in [ ]. Not checked by a person. 20 Dec 2026: L09-L10 "yo ame molt al don
 Gismundo" (I loved Don Gismundo much) and L14-L15 "e altrament que del don Gismundo" (and otherwise than of Don
-Gismundo) after the glosses "ame molt" and "e altrament"; Don Gismundo is probably (inferred, not checked) the count Sigismondo de Luna, whom the
-Sicilian parliament of 1478 named captain of the men-at-arms for Sardinia (Zurita, Anales, book XX; see NOTES).
+Gismundo) after the glosses "ame molt" and "e altrament"; Don Gismundo is probably (inferred, not checked) the count Sigismundo de Luna, who was to captain the men-at-arms for Sardinia for which the
+Sicilian parliament of 1478 voted florins (Zurita, Anales, book XX; see NOTES).
 
 L01-L04: I have today [tortured] the [son] of the baron of [...] (perhaps Castelvetrano), who had brought about the
 death, to make him say who has [been] [with] him, and who had it done; he [has] [begun] to [confess] and to name [some]
