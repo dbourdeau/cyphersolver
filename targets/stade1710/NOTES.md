@@ -147,8 +147,9 @@ AI agents compared the Rådet copy, fol. 83r, L01-L08 with the image: L01-L04 (4
 
 - group 212 in `bo-s-tag-are-i-212-t` (Rådet copy) and the garbled `slores` - blocker: no-key-material; no table of this cipher survives in the file, 212 is the first ending of the table and the clear text before it is poorly read
 - the probable values set from the table's alphabetical order and the sense (andra, allt, wilkor, Dansk, det, ge(r)na, sig and others) and five clerk's slips read from the sense - blocker: no-key-material; no table of this cipher survives; the Rådet's clear copy, probably in the Riksarkivet, was not consulted and its registers are not searchable online (27 Oct 2026)
-
-The rest of the Stade file (Rep. 5a Nr. 670) holds further cipher letters not covered here; they are outside this target (catalogue 599, narrowed).
+- Gyllenstierna 6 Nov 1710 (`reading_gyllenstierna_king.md`): 8 unattested K1710 codes (`214`, `266`, `275`, `287`, `735` [3x], `823` [2x], `857`, `995`) - blocker: no-key-material; no K1710 key table survives in Rep. 5a Nr. 670
+- Gyllenstierna 6 Nov 1710 (`reading_gyllenstierna_mullern.md`): 3 scribal-slip words (`296` for `269` in `<Relat-296>`, `110` for `119` in `<ederd>` for *Egard*, `143` for `144` in `<masures>` for *Mesures*) - blocker: illegible; confirmed on 4x zoom as miswritten by the clerk and kept literally as holes
+- Gyllenstierna 6 Nov 1710 (`reading_gyllenstierna_king.md`): 25 garbled or tentative cipher words marked in angle brackets and tabulated in `word_ledger_gyllenstierna_1710.tsv` - blocker: illegible; fast chancery hand, scribal slips, or compressed syllable groups on fols. 77v–80v
 
 ## Escalation
 
@@ -162,3 +163,36 @@ The rest of the Stade file (Rep. 5a Nr. 670) holds further cipher letters not co
 ## Sign checks: moved from human_check (19 Nov 2026)
 
 Daniel Bourdeau's review of PR #789 (19 Nov 2026) asked who prepared the sheets behind `outcome.human_check`, which the schema defines as a check against the image without AI help. Here AI agents prepared them: they chose the places, cut the images, built the two HTML sheets (C01, 5 places, and C03, 11 places, both 27 Oct 2026) and scored the answers; Brice Dudout, the contributor of the reading, only answered. The record therefore moves to `outcome.sign_check`, two sheets. C01: [B.B.] confirmed, 58, 61. 43. and 838 as read, and a clear word answered "wirl ?" (read wil(l)); its options were candidate numbers and words, not only shapes. C03: 108, 43, 68, 160, 169 and 25 as the reading needs; at four places the copy has another number than the sense wants (179 for 149, 296 for 269, 31 for 35, 108 for 908), the clerk's slips listed above; one answer "other" (689 and another digit). Neither sheet had a control and no selection rule was written apart, so neither meets the level "AI decipherment, human-checked on a sample of signs". A later sheet (T, 18 Nov 2026: 10 numbers and 2 controls, all answered as expected) is in the contributor's working folder; it is not recorded here, because its rule and answers are not in the repository.
+
+## Addition (18–20 Dec 2026, Viktor Kvant): Two unpublished 6 November 1710 German dispatches from Nils Gyllenstierna (fols. 76–80, 100–101)
+
+Consolidated into `targets/stade1710/` per the one-key, one-entry rule (originally submitted as `stade1710b` in PR #2673; Zenodo `10.5281/zenodo.25371066`). All original `stade1710` files, readings, validation, and credits by Brice Dudout are preserved unchanged.
+
+### New documents and mechanical verification
+
+1. **Gyllenstierna -> Chancery Councillor Gustaf Henrik von Müllern, Stade, 6 November 1710** (`fols. 100r–101r`, `aufn_0101–0102`): `135/136` (`99.26%`) cipher groups decoded (`transcription_gyllenstierna_mullern.txt` -> `decryption_gyllenstierna_mullern.txt`); **`41/44` (`93.2%`, 3 holes)** cipher words read (`reading_gyllenstierna_mullern.md`, `translation_gyllenstierna_mullern.md`).
+2. **Gyllenstierna -> King Charles XII, Stade, 6 November 1710** (`fols. 76r–80v`, `aufn_0077–0082`, fair copy; working draft `fols. 63r–72v`): `2,597/2,608` (`99.58%`) cipher groups decoded (`transcription_gyllenstierna_king.txt` -> `decryption_gyllenstierna_king.txt`); **`693/729` (`95.1%`, 36 holes)** cipher words read (`reading_gyllenstierna_king.md`, `translation_gyllenstierna_king.md`).
+3. **Combined Gyllenstierna 6 Nov 1710:** `2,732/2,744` (`99.56%`) cipher groups and `734/773` (`95.0%`, 39 holes) cipher words, tabulated run-by-run in `word_ledger_gyllenstierna_1710.tsv` and verified deterministically by `verify_gyllenstierna_1710.py`.
+
+### K1710 key updates merged into `key.tsv` (`339 -> 356` entries)
+
+None of the updates alter the decoding of Brice Dudout's 26 April 1710 Charles XII letter (`fols. 83–85`):
+- **Solved:** `56 = sp`, `90 = sp` (was `?56`; attested in *spitze*, *spät*, *respect*, *prospiciren*, *displicence*, *bespüren*).
+- **Corrected:** `750 = ⟨Neutral⟩` (was `⟨Nordisk⟩`; attested repeatedly in *Neutralitet* / *Neutralitätswerk* on fols. 77v–78r; `750` does not occur in fols. 83–85).
+- **Confirmed (tentative `?` removed):** `597 = ⟨Hertzog⟩`, `636 = ⟨Interesse⟩`, `868 = ⟨Relat⟩`, `972 = ⟨summ⟩`, `1076 = ⟨August⟩`.
+- **17 newly attested codes added:** `237=es`, `249=irung`, `278=ment`, `332=⟨Allian⟩`, `450=⟨Commando⟩`, `455=⟨conserv⟩`, `472=⟨dal⟩`, `545=⟨Flotta⟩`, `581=⟨Grund⟩`, `631=⟨inner⟩`, `635=⟨intent⟩`, `717=⟨minder⟩`, `745=⟨Negot⟩`, `886=⟨samma⟩`, `906=⟨Senat⟩`, `915=⟨skaf⟩`, `1003=⟨tract⟩`.
+
+### Seeded in-repository permutation test (`verify_gyllenstierna_1710.py --perm`)
+
+Run directly against Cyphersolver's own `lang/lm.py` model `de-1740s` (`N = 500` shuffled-key trials, `seed = 17101106`):
+- **Unmodified frozen `stade1710` base key (`5,096` chars):** real `-3.9171` vs. null `-5.7279 ± 0.2433` → **`z = +7.44`**, `500/500` beaten (`p < 0.002`).
+- **Extended `key.tsv` (`5,236` chars):** real `-3.9155` vs. null `-5.5766 ± 0.2350` → **`z = +7.07`**, `500/500` beaten (`p < 0.002`).
+
+## Transcription doubts
+
+All Gyllenstierna 6 Nov 1710 transcriptions were read from full-resolution Archivportal-D scans by AI sessions directed by Viktor Kvant (no independent human eye-check yet):
+
+- 296 (fol. 100r, line M03) - read: 296; checked: image, decode; clerk's transposition slip for `269` (`-ion`) in `Relat ‹296›` (*Relation*); confirmed on 4x zoom as written `296` and kept as a hole.
+- 110 (fol. 100r, line M24) - read: 110; checked: image, decode; clerk's slip for `119` (`ga`) in `e de r d` (*Egard*); confirmed on 4x zoom and kept as a hole.
+- 143 (fol. 100r, line M25) - read: 143; checked: image, decode; clerk's slip for `144` (`me`) in `ma su re s` (*Mesures*); confirmed on 4x zoom and kept as a hole.
+- 214, 266, 275, 287, 735, 823, 857, 995 (fols. 77r–80v) - read: as transcribed; checked: image, decode; 8 unattested K1710 codes left open as `‹code›` in `decryption_gyllenstierna_king.txt` and marked as holes in `reading_gyllenstierna_king.md` and `word_ledger_gyllenstierna_1710.tsv`.
