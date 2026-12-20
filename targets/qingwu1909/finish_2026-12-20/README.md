@@ -1,7 +1,7 @@
 # qingwu1909: finish work of 20 Dec 2026
 
 Work of 20 Dec 2026 by an AI agent of ours (Claude Opus 5.5), with key-blind helpers (reader D, then reader E after the independent check; both Claude Opus 5.5, neither given any reading), for
-Andrew Beling. Corrected the same day after an independent check (`output/verify_qingwu_2026-12-20/NOTES.md` in our working files). No person has checked the images. Everything here answers the "Remaining gaps" of `../NOTES.md`.
+Andrew Beling. Corrected the same day after an independent check by a separate AI agent of ours (Claude Opus 5.5). No person has checked the images. Everything here answers the "Remaining gaps" of `../NOTES.md`.
 
 ## Result
 
@@ -64,7 +64,7 @@ Andrew Beling. Corrected the same day after an independent check (`output/verify
 | 27 (5033 for 歷), 134 (8183 for 之), 144 (3583 for 覘; 3583 is 西 at 26), 237 (7527 for 飭; 飭 is 9227, K1 grade A), 214 (6371: item 10 writes 給; the same code is 起 at 81, where both texts agree) | The written code is the encoder's slip, or the Ministry's text differs from the code | Nothing: holes by the repository's rule |
 | 104 (1789 嚴), 126 (1847 似), 228 (5430 鈞) | 7142's code differs from a K1 grade-A code read on no. 267 | A better image of no. 267 (pp. 29-35), to see whether K1 misread these |
 
-Further key-blind readings settled four groups: 63 is 2923 查 (B and D), 245 is 7141 口 (A and D), 144 is 3583 (A, B and E) and 237 is 7527 (B, D and E); the last two stay holes as slips. 231 became unsettled (E reads 1653). See `collation_7142/SETTLEMENT_7142.tsv`, `sources/D_groups_7142.tsv` and `sources/E_groups.tsv`. Reader E also read the 22 unsettled groups of the other telegrams that have a reading the key would decode: 10 are now settled by two readers, 12 stay open (`settlement/SETTLEMENT_E.tsv`).
+Further key-blind readings settled four groups: 63 is 2923 查 (B and D), 245 is 7141 口 (A and D), 144 is 3583 (A, B and E) and 237 is 7527 (B, D and E); the last two stay holes as slips. 231 became unsettled (E reads 1653). See `collation_7142/SETTLEMENT_7142.tsv`, `sources/D_groups_7142.tsv` and `sources/E_groups.tsv`. Reader E also read the 22 unsettled groups of the other telegrams that have a reading the key would decode: 11 are now settled by two readers, 11 stay open (`settlement/SETTLEMENT_E.tsv`).
 
 ## How to rerun
 
@@ -98,5 +98,5 @@ Further key-blind readings settled four groups: 63 is 2923 查 (B and D), 245 is
 - The Shanghai taotai Cai Naihuang's office, for the clear telegram (item 8).
 - The First Historical Archives of China, which edited the volume.
 - Daniel Bourdeau's sweep notes, which named items 128, 129 and 134.
-- Jason Yao (`yao`), whose key the collation confirms on 138 codes, and eighthball888 (Luxia), who audited it.
+- Jason Yao (`yao`), whose key the collation confirms on 137 codes, and eighthball888 (Luxia), who audited it.
 - The 申報 of 2 Feb 1909 (Wikisource transcription), which printed Duanfang's speech.
