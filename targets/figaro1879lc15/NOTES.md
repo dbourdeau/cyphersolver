@@ -1,10 +1,10 @@
 # Le Figaro, L. C. 15
 
-Status: no write-up (read from existing decipherment; see Sources)
+Status: read in part (34/80 words = 42.5% exact in replay across 9 notices; 310/315 units exact; 1880 notices are heavily abbreviated expansions).
 
 The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
 
-2 notices, 10 of 13 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+9 notices, 34 of 80 words exact in replay (310/315 units exact) cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.
 
@@ -61,6 +61,7 @@ a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.
 - **`5573`:** Matches Reinhard's confirmed reading word-for-word (`read from existing decipherment`; transcription and verification by `agp1p7`).
 
 ### Catalogue 5865 (1879-10-07, L. C. 15)
+- Prior art: Reinhard (`aureleindicia`) published a partial reading in `figaro-cryptogrammes/dechiffrements/CATALOGUE.md` line 319. This addition extends `LC15` with `q = x` (*exquises*) and reads `[revenu]` (`remenu`).
 - Source: Didier Müller Gallica crop `18791007-LC15.jpg` (`https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18791007-LC15.jpg`, BnF Gallica `ark:/12148/cb34355551z/date18791007`).
 - Extends `LC15` table with `q = x` (*exquises*, 10/14 words exact, 4 editorial/uncertain: `remenu` -> `[revenu]`, `baije` -> `[baise]`, `unes` -> `{unes?}`, `tristem` -> `[tristement]`).
 - Transcription doubts:
@@ -69,4 +70,5 @@ a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.
   - `dgm0` (5865 w13) - read: `{unes?}`; checked: image, decode (mechanical `unes`, unclear referent after *baise*)
   - `96709my` (5865 w14) - read: `[tristement]`; checked: image, decode (abbreviated `tristem`)
 - Remaining gaps:
-  - `5865 w13 (dgm0 = unes)` — unclear referent after *baise* (blocker: unclear)
+  - `5865 w13 (dgm0 = unes)` — unclear referent after *baise* (blocker: open-codes)
+- **L. C. 15 notices still outside this folder**: #5568, #5574, #5577, and 15 Oct / 21 Oct 1879.
