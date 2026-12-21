@@ -58,3 +58,9 @@ Six further notices from the same 1887–1888 reversed polyphonic digit correspo
 ### Resolution of recurring names `62761` and `6992828`
 - **`62761` (reversed `16726`) = `Tonie`**: Appears as signature in `#5952` and `#5596` and as subject with feminine adjective `sage` in `#5667` (*Tonie sage voudrait manger Mimille sage et toi*), resolving the previously open signature group `62761`.
 - **`6992828` (reversed `8282996`) = `Mimille`**: Appears after feminine possessive `ma` in `#5956` (*ma Mimille*) and with `sage` in `#5667`.
+
+### Additional 1888 siblings (`comparisons/5602/` and `comparisons/5668/`)
+| Cat. | Date | Didier Müller crop (SHA-256) | Control | Reading |
+|---|---|---|---|---|
+| `#5602` | 1888-09-01 | `18880901.jpg` (`4fda12ae138abd50…`) | z = 10.75 (0/5,000) | *{Lager} [dîna] hier ici ; oreilles dû [tinter]. T'aime, t'aime.* (`3640g` = `36409` with `g` typeset for cursive `9=l`) |
+| `#5668` | 1888-09-21 | `18880921.jpg` (`326d9178e4ce794a…`) | z = 9.64 (0/5,000) | *[Partons] mardi retraite, {Vivi}, avec {Lager}, sans te voir.* |
