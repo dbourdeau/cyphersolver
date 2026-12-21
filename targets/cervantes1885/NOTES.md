@@ -6,7 +6,7 @@ Status: attempted, open (two of eight cipher runs read as words, *aprehendasele*
 
 - Split from `targets/reyes1885/` on 21 Dec 2026 under the rule "one key, one entry" (writeup skill, section 0). The
   round-20 review found the telegram still listed in `reyes1885/profile.json` and shown under "Full texts" on
-  `docs/reyes1885.html`, although its key is not the 1885 Reyes-Díaz code of that page. The owner decided the split
+  `docs/reyes1885.html`, although its key is not the 1885 Reyes-Díaz code of that page. The split was decided
   the same day. The reason, as checked: `reyes1885` reads three-digit syllable groups and four- and five-digit
   dictionary words; this telegram is written in dot-joined runs of two-digit numbers 1-86 standing for single
   letters, with several numbers per letter (`e` = 2, 11, 17; `a` = 7, 14, 23 in `key_cervantes_2digit.tsv`).
