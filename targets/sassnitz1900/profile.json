@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "sassnitz1900",
+  "title": "Swedish schoolbook runic postcard inscription below a panorama of Sassnitz on Rügen, c. 1900 (oldthing 61466278; Catalogue 10664)",
+  "documents": [
+    {
+      "id": "10664",
+      "read": "read",
+      "date": "c. 1897–1905",
+      "year": 1900,
+      "shelfmark": "Private postcard, oldthing 61466278 (pit2fast stock 2608221104), Kunstverlag v. Ferdinand Becker, Sassnitz a. Rügen, Panorama",
+      "country": "Germany (written by a Swedish visitor)",
+      "route": "Sassnitz auf Rügen (unposted souvenir postcard, pre-1905 undivided back)",
+      "language": "English and Swedish (macaronic Swenglish in pre-1906 orthography)",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Printed German caption 'SASSNITZ A. RÜGEN. Panorama.'; handwritten 32-rune message in white margin."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 16,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://img.oldthing.net/i/jpg/53858/61/46/62/61466278_0_n.jpg?t=1796825207",
+        "image_quality": "good",
+        "notes": "Discovered unadvertised 1200x915 _n.jpg full-size CDN scans (5.75x more pixels than _s.webp catalogue preview); transcribed all 32 runes and 9 '+' word-divider crosses."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Direct transliteration into 19th-century Swedish popular schoolbook runes (Carl Jacob Rosander, Den kunskapsrike skolmästaren, Stockholm, 1882, p. 61, 15/15 exact shapes plus Dalecarlian-type dotted .ᛆ = ä and '+' word-divider crosses).",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 16,
+    "key_order": "not applicable",
+    "word_division": "kept",
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Checked oldthing listing, GitHub issues/PRs, SOLVED_CATALOGUE.md, RESULTS.md, and Cipherbrain."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched parallel cryptanalysis; AI agent discovered the 1200x915 _n.jpg scans on img.oldthing.net, identified three authorial self-corrections, matched all 15 base rune shapes with zero fitted parameters to Rosander's 1882 Swedish schoolbook table, and ran 5,000-trial permutation and topology controls.",
+    "models": [
+      "Gemini"
+    ],
+    "tools": [
+      "Historical runic alphabet comparison",
+      "Multi-language CSP check",
+      "docs/_replay.py",
+      "docs/_check_reading.py",
+      "targets/sassnitz1900/control.py"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Located unadvertised 1200x915 _n.jpg front and back scans on img.oldthing.net, establishing pre-1905 undivided postcard dating and transcribing all 32 runes and 9 '+' dividers.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "key matching"
+      ],
+      "what": "Matched all 15 base rune shapes directly (zero free parameters) to Carl Jacob Rosander's Den kunskapsrike skolmästaren (Stockholm, 1882, p. 61), yielding 'here + i + hav + been + lifving + änd + niutit + kou + d +'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Verified replay (0 unmarked differences), docs/_check_reading.py ('readable', clean_share = 1.0), and 5,000-trial Rosander alphabet-permutation control (z = +7.75 on unmodified cyphersolver EN|SV lexicons without fv rule; z = +10.74 with pre-1906 Swedish fv orthography, 0/5,000 exceedances).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "first_break": false,
+    "method": "read after matching with key from external sources",
+    "method_basis": "Matched the 15 base rune shapes directly to Carl Jacob Rosander's 1882 Swedish schoolbook runic alphabet (Den kunskapsrike skolmästaren, p. 61).",
+    "key_file": "key.tsv",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Carl Jacob Rosander, Den kunskapsrike skolmästaren (Stockholm, 1882, p. 61) Swedish schoolbook runic alphabet",
+        "date": "1882"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 10664."
+      }
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "catalogue correction"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "9 of 9 runic groups (8 words, with gou d = goud split across a divider; 32/32 runes exact).",
+    "verification": [
+      "key confirms",
+      "statistical test",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-19",
+      "model": "Zero-parameter Rosander (1882) runic alphabet permutation & topology-shuffle lexicon control",
+      "file": "decryption.txt",
+      "tokens": 32,
+      "types": 16,
+      "tokens_per_type": 2.0,
+      "score": 28.0,
+      "nulls": {
+        "random_key": {
+          "n": 10000,
+          "mean": 2.54,
+          "sd": 2.37,
+          "max": 13.0,
+          "z": 10.74,
+          "p": 0.0
+        }
+      },
+      "verdict": "pass",
+      "notes": "Even on unmodified cyphersolver EN|SV lexicons (giving zero credit to pre-1906 Swedish fv in lifving), z = +7.75 (0/5,000); topology-matched rune shuffle yields z = +9.23 (0/10,000)."
+    },
+    "provenance": "contributed",
+    "gaps": [],
+    "texts": [
+      {
+        "doc": "10664",
+        "label": "Catalogue 10664 · c. 1900 · Sassnitz a. Rügen runic postcard",
+        "state": "read",
+        "clear_markup": ">",
+        "language": "en",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "A turn-of-the-century Swedish visitor to Sassnitz on Rügen (connected to Trelleborg, Sweden by the 1897 Königslinie ferry) writes in Carl Jacob Rosander's 1882 Swedish schoolbook runes using pre-1906 Swenglish orthography: 'Here I have been living and enjoying myself [njutit] …'.",
+        "cipher_words": 9,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "7 of 9 runic clusters (28/32 runes = 87.5%) read unambiguously; final 2 short clusters ('kou + d', 4 runes) kept conservative as […]."
+      }
+    ]
+  }
+}
