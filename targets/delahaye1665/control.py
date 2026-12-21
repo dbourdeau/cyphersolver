@@ -1,4 +1,4 @@
-"""Matched control for targets/delahaye1665 (BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r).
+"""Matched control for targets/delahaye1665: four letters in one key (BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r; Mélanges de Colbert 138, fols. 438r and 441r-442r).
 
 Holds syllable, word, and null codes fixed and performs 1,000 random shuffles of the
 single-letter values (kind == 'letter' in key.tsv), scoring each decoded stream against
@@ -119,7 +119,7 @@ def main():
     ge_cnt = sum(1 for x in null_scores if x >= true_score)
     p = (ge_cnt + 1) / (n_trials + 1)
 
-    print(f"Target: delahaye1665 (BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r)")
+    print(f"Target: delahaye1665, four letters (BnF MS Mélanges de Colbert 134bis, fols. 694v-709r; Mélanges de Colbert 138, fols. 438r, 441r-442r)")
     print(f"Lexicon: lang/lexicons/fr.json.gz ({len(lexicon)} words, len >= 3; no custom additions)")
     print(f"Shuffled single-letter codes: {len(single_codes)} (syllables, words, nulls fixed; seed=1665, n={n_trials})")
     print(f"True key coverage: {true_cov}/{true_tot} letters = {true_score:.4f} ({100*true_score:.2f}%)")

@@ -1,4 +1,4 @@
-"""Replay adapter for targets/delahaye1665 (BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r).
+"""Replay adapter for targets/delahaye1665: four letters of La Haye-Vantelet in one cipher (BnF MS Mélanges de Colbert 134bis, fols. 694v-705v and 707r-709r; Mélanges de Colbert 138, fols. 438r and 441r-442r).
 
 Applies key.tsv mechanically to transcription.txt and compares against the **bold**
 cipher runs in reading.md. Standalone execution prints the exact line-by-line mechanical
@@ -32,11 +32,14 @@ def load_key():
 
 
 def parse_runs():
-    """Extract contiguous cipher runs separated by clear text or letter boundaries."""
+    """Extract contiguous cipher runs separated by clear text or letter boundaries.
+    Letters 1-2 (Colbert 134bis, pages f271L-f285R): a run breaks at clear text and between the two letters.
+    Letters 3-4 (Colbert 138, pages f443-f447R): a run also breaks at every page change except
+    f446.L07 -> f447L.L01 (one sentence), and between f447L.L07 and f447L.L08 (five clear lines in between)."""
     runs = []
     cur_toks = []
     cur_start = None
-    prev_letter = None
+    prev = None
 
     def flush():
         nonlocal cur_toks, cur_start
@@ -45,18 +48,32 @@ def parse_runs():
             cur_toks = []
             cur_start = None
 
+    def letter(page):
+        n = int(re.match(r"f(\d+)", page).group(1))
+        if n < 283:
+            return 1
+        if n < 400:
+            return 2
+        return 3 if n == 443 else 4
+
     with open(os.path.join(HERE, SOURCES["transcription"]), encoding="utf-8") as f:
         for line in f:
             line = line.strip()
-            m = re.match(r"^(f\d+[LR])\.L(\d+):\s*(.*)$", line)
+            m = re.match(r"^(f\d+[LR]?)\.L(\d+):\s*(.*)$", line)
             if not m:
                 continue
             page, lnum, body = m.group(1), int(m.group(2)), m.group(3)
-            letter = 1 if page < "f283" else 2
             lid = f"{page}.L{lnum:02d}"
-            if prev_letter is not None and letter != prev_letter:
-                flush()
-            prev_letter = letter
+            let = letter(page)
+            if prev is not None:
+                ppage, pline, plet = prev
+                if let != plet:
+                    flush()
+                elif let >= 3 and page != ppage and not (ppage == "f446" and pline == 7 and page == "f447L" and lnum == 1):
+                    flush()
+                elif ppage == "f447L" and pline == 7 and page == "f447L" and lnum == 8:
+                    flush()
+            prev = (page, lnum, let)
 
             for seg in re.finditer(r'"[^"]*"|[^"]+', body):
                 s = seg.group(0).strip()
@@ -114,7 +131,7 @@ def decrypt_lines():
             if not line or line.startswith("#"):
                 out_lines.append(line)
                 continue
-            m = re.match(r"^(f\d+[LR]\.L\d+):\s*(.*)$", line)
+            m = re.match(r"^(f\d+[LR]?\.L\d+):\s*(.*)$", line)
             if not m:
                 out_lines.append(line)
                 continue
