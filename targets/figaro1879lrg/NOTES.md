@@ -25,9 +25,14 @@ Status: read in part (6/13 words = 46.2% exact in replay across 10 L. R. G. noti
 - [x] key-rebuild: verified unified mechanical replay (`replay.py`, `docs/_replay.py figaro1879lrg --check`) across all 9 notices.
 - [x] retry: reconciled word counts (5740 = 19 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
 - [n/a] physical: all 9 notices are legible on the linked crops and read in full in sense.
-- **Related sibling outside this PR**: Catalogue #5845 (L. G. R., 1879-08-08, `18790808-LGR.jpg`) belongs to the same family per Navarro Leiva; it is omitted here because it has not yet been transcribed and verified (left for a follow-up addition under `notices/5845/`).
-
+- **Related sibling outside this PR**: Catalogue #
 ### Catalogue 5742 (1882-07-22, 1882 L. R. G. 8=u/9=o swap variant)
 - Source: Didier Müller Gallica crop `18820722.jpg` (`SHA-256: acd671f46323120b3393c11608fd910cefc5a76c9fec699124dd7a0688956bb9`, linked in `sources.tsv`).
 - Reading (15/16 exact, 1 marked slip): *Serais [inquiète] de ton silence si je n'étais prévenue ; vais bien, t'envoie mon cœur tout entier.*
 - Transcription doubt: `25282616` (5742 L01 w2, `iniuiete`) - read: `[inquiete]`; checked: image, decode (printed digit `2` = `i` for lowercase `q` in *inquiète*).
+
+
+### Notice #5845 (1879-08-08, `L. G. R.`)
+- **Crop**: `18790808-LGR.jpg` (SHA-256 `34909714af76823ee9b23b50a23b85a7eec36f970ae7db4be647c98142b9d05d`; linked in `sources.tsv`).
+- **Replay**: 13/14 words exact (`[toujours]` from `toujour`, 1 hole), 71 symbols, control `z = 6.43` (0/5,000 exceedances).
+- **Reading**: *Vais bien malgré fatigue. Écris hôtel. T'aime, t'embrasse tendrement, pense [toujours] à toi.*

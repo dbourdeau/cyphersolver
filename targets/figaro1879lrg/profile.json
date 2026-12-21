@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
   "target": "figaro1879lrg",
-  "title": "Le Figaro L. R. G. personal notices series (1879-1882, 10 notices: cat. 5849, 5851, 5853, 5856, 5862, 5863, 5566, 5740, 5741)",
+  "title": "Le Figaro L. R. G. / L. G. R. personal notices series (1879-1882, 11 notices: cat. 5845, 5849, 5851, 5853, 5856, 5862, 5863, 5566, 5740, 5741, 5742)",
   "documents": [
+    {
+      "id": "cat-5845",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1879-08-08, classified notices, L. G. R.; Müller crop 18790808-LGR.jpg",
+      "year": 1879,
+      "date": "1879-08-08",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Vendredi 8.8.1879 - 18790808-LGR.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 71,
+        "unit": "symbols",
+        "file": "notices/5845/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790808-LGR.jpg, SHA-256 34909714af76823ee9b23b50a23b85a7eec36f970ae7db4be647c98142b9d05d).",
+        "image_quality": "good"
+      }
+    },
     {
       "id": "cat-5849",
       "read": "read",
@@ -340,10 +366,10 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "key_evidence": "Shared L. R. G. French digit-letter substitution table published by Daniel Navarro Leiva (6 Dec 2026, Dani-Navarr0/Ciphers, pointed to in #2435), verified sign-by-sign across all 9 notices (1879-1882).",
-    "fraction_read": 0.4615,
+    "fraction_read": 0.4667,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "6 of 13 words exact in replay.tsv across 10 notices (7 marked slips; 639/645 units exact).",
+    "fraction_read_source": "Replay across 11 notices: 7/15 words exact (46.7%), 8 marked slips.",
     "verification": [
       "key confirms"
     ],
@@ -381,6 +407,19 @@
       }
     ],
     "texts": [
+      {
+        "doc": "cat-5845",
+        "language": "fr",
+        "state": "read",
+        "summary": "I am doing well despite fatigue. Write to the hotel. I love you, embrace you tenderly, always thinking of you.",
+        "read_share": 0.928571,
+        "cipher_words": 14,
+        "holes": 1,
+        "transcription": "notices/5845/transcription.txt",
+        "decryption": "notices/5845/decryption.txt",
+        "reading": "notices/5845/reading.md",
+        "translation": "notices/5845/translation.md"
+      },
       {
         "doc": "cat-5849",
         "language": "fr",
