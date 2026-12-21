@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "target": "figaro1881jul29",
+  "title": "Telly cipher notice in Le Figaro, 1881-07-29 (catalogue 5688)",
+  "documents": [
+    {
+      "id": "5688",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1881-07-29, classified notices, TELLY.; Müller crop 18810729-TELLY.jpg",
+      "year": 1881,
+      "date": "1881-07-29",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Vendredi 29.7.1881 - 18810729-TELLY.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 67,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810729-TELLY.jpg), archived in crops/notice_5688.jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Outside-in folding transposition of 67 French letters (reading alternately from start and end: 0, 66, 1, 65, ...).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "not applicable"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: blind visual transcription, outside-in transposition recovery, mechanical replay, and 5,000-trial permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 67 continuous letters from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Frequency analysis (IC=0.0764) identified pure French transposition; outside-in fold sweep recovered all 67 letters without error.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Outside-in folding transposition independently recovered from ciphertext-only frequency and geometric sweep; matches prior attribution to Daniel Navarro Leiva.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the alternate-ends transposition and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the alternate-ends transposition and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5688, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5688",
+        "language": "fr",
+        "state": "read",
+        "summary": "That is wrong, [you] had promised to write, I adore you, write I beg you, or [I] bid you farewell, love you.",
+        "read_share": 1.0,
+        "cipher_words": 17,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 67 of 67 ciphertext letters mechanically reordered and reproduced via replay.py.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
