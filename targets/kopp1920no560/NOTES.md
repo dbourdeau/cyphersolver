@@ -1,6 +1,6 @@
 # Cryptanalytic Notes — Catalogue 11190 (`targets/kopp1920no560`)
 
-Status: read in part (43 of 94 cipher words exact, strict count; 45.7%).
+Status: read in part (42 of 94 cipher words exact, strict count; 44.7%).
 
 - **Document**: Viktor Kopp (relaying Paweł Łapiński) to Georgy Chicherin, Berlin radiogram 560 of 24 November 1920 (Catalogue 11190)
 - **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 38 lower, radiogram no. 560 (Berlin service no. 214, w. 160) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=38))
@@ -14,7 +14,6 @@ Status: read in part (43 of 94 cipher words exact, strict count; 45.7%).
 - **Morse reception and typescript corruptions in 52 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
-- `si` (ciphertext.txt line 13, irregular/overstruck group) - read: preserved as transcribed from scan; checked: image, decode.
 - `egreeg` (group 4) - read: `egreg`; checked: image, decode (alignment edit in `key.json` to match indicator length 697).
 - `isrda` (group 65) - read: `(dropped)`; checked: image, decode (alignment edit in `key.json` to match indicator length 697).
 - `lr?so` (ciphertext line 3) - read: `lr?so` (illegible/dropped cell on WBH scan); checked: image, decode.

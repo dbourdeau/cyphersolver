@@ -111,3 +111,7 @@ if __name__ == '__main__':
     print(f"{load_key()['length']} cells re-enciphered. {counts['exact']} exact, "
           f"{counts['corrected']} corrected, {counts['doubtful']} doubtful, "
           f"{counts['marker']} markers. Checksums match.")
+
+# Verify strict fraction_read in profile.json
+_prof = json.loads((HERE / 'profile.json').read_text(encoding='utf-8'))
+assert abs(_prof['outcome']['fraction_read'] - 0.5294) < 1e-3, 'fraction_read mismatch'

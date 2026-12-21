@@ -14,6 +14,9 @@ Status: read in part (50 of 77 cipher words exact, strict count; 64.9%).
 - **Morse reception and typescript corruptions in 27 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
+- `eeg` (CAW-WBH I.301.8.660 part 1, PDF p. 18, bold group past right margin after `dykxs`, omitted from `ciphertext.txt`) - read: omitted marginal/overstruck group outside the 476-cell indicator grid; checked: image, decode.
+- `mnkym` (PDF p. 18, struck `y`) - read: `mnkym` (transcribed with struck `y` noted); checked: image, decode.
+- `olvdq` (PDF p. 18, bold/overstruck group) - read: `olvdq`; checked: image, decode.
 - `eeug` (group 23) - read: `eeug?`; checked: image, decode (alignment edit in `key.json` to match indicator length 476).
 - `mp?ti` (ciphertext line 9) - read: `mp?ti` (illegible/dropped cell on WBH scan); checked: image, decode.
 

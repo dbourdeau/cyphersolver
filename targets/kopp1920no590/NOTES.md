@@ -1,6 +1,6 @@
 # Cryptanalytic Notes — Catalogue 11181 (`targets/kopp1920no590`)
 
-Status: read in part (60 of 124 cipher words exact, strict count; 48.4%).
+Status: read in part (59 of 124 cipher words exact, strict count; 47.6%).
 
 - **Document**: Berlin mission (Paweł Łapiński via Viktor Kopp) to Georgy Chicherin, Berlin radiogram 590 of 27 November 1920 (Catalogue 11181)
 - **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 22 middle, radiogram no. 590 (Berlin service no. 253, w. 195) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=22))
@@ -14,6 +14,7 @@ Status: read in part (60 of 124 cipher words exact, strict count; 48.4%).
 - **Morse reception and typescript corruptions in 65 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
+- Scan inspection: read: no overstrikes on the page; checked: image, decode.
 - `bercas` (group 44) - read: `berca`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).
 - `vqbo` (group 102) - read: `?vqbo`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).
 - `astnr` (group 116) - read: `(dropped)`; checked: image, decode (alignment edit in `key.json` to match indicator length 872).

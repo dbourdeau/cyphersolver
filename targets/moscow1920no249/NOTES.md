@@ -2,7 +2,7 @@
 
 Status: decoded, not read (20 of 61 cipher words exact, strict count; 32.8%).
 
-> **Conjectural note (decoded, not read):** Any narrative summary below (including references to Lezhava, aviation/artillery, or the Council of Ministers session) is strictly conjectural and not established as a reading; the target is graded `decoded, not read` pending independent key confirmation.
+> **Conjectural note (`decoded, not read`):** Any narrative summary below (including references to a telegram for Lezhava or Moscow–Berlin trade instructions) relies on supplied words beyond the 20/61 exact mechanical fragments and is provisional.
 
 ## Summary (provisional — supplied words are conjectural)
 

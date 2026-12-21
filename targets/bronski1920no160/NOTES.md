@@ -1,6 +1,6 @@
 # Cryptanalytic Notes — Catalogue 11176 (`targets/bronski1920no160`)
 
-Status: read in part (29 of 56 cipher words exact, strict count; 51.8%).
+Status: read in part (28 of 56 cipher words exact, strict count; 50.0%).
 
 - **Document**: Mieczysław Broński to Georgy Chicherin, Vienna NINA radiogram 160 of 19 November 1920 (Catalogue 11176)
 - **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 21 lower, radiogram no. 160 (service 0241/2, w. 100) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=21))
@@ -14,6 +14,7 @@ Status: read in part (29 of 56 cipher words exact, strict count; 51.8%).
 - **Morse reception and typescript corruptions in 28 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
+- Scan inspection: read: no overstrikes on the page; checked: image, decode.
 - `(none)` (group 4) - read: `????? ?????`; checked: image, decode (alignment edit in `key.json` to match indicator length 391).
 - `aeaeeiisnken` (group 68) - read: `aeaei snken`; checked: image, decode (alignment edit in `key.json` to match indicator length 391).
 - `?????` (ciphertext line 2) - read: `?????` (illegible/dropped cell on WBH scan); checked: image, decode.

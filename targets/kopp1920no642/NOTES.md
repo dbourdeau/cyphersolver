@@ -1,6 +1,6 @@
 # Cryptanalytic Notes — Catalogue 11178 (`targets/kopp1920no642`)
 
-Status: read in part (10 of 17 cipher words exact, strict count; 58.8%).
+Status: read in part (9 of 17 cipher words exact, strict count; 52.9%).
 
 - **Document**: Viktor Kopp to Georgy Chicherin, encrypted SALAMBO postscript to Berlin radiogram 642 of 3 December 1920 (Catalogue 11178)
 - **Archive Source**: CAW-WBH I.301.8.660 part 1, PDF p. 18 middle, radiogram no. 642 (Berlin service no. 57, w. 100/99) ([scan](https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=18))
@@ -14,7 +14,6 @@ Status: read in part (10 of 17 cipher words exact, strict count; 58.8%).
 - **Morse reception and typescript corruptions in 8 bracket-repaired words** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
-- `nuyp` (ciphertext.txt line 3, irregular/overstruck group) - read: preserved as transcribed from scan; checked: image, decode.
 - none: all groups in `kopp1920no642` match the WBH scan directly with zero alignment edits or `?` cells; checked: image, decode.
 
 ## Escalation

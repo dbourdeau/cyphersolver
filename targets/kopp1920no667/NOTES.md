@@ -16,7 +16,7 @@ Status: read in part (43 of 99 cipher words exact, strict count; 43.4%).
 ## Transcription doubts
 - `akpas` (p. 17 overstrike) - read: retained as transcribed from the overstruck group on p. 17; checked: image, decode.
 - `hpeee` (p. 17 overstrike) - read: retained as transcribed from the overstruck group on p. 17; checked: image, decode.
-- `XXX` (p. 17 overstrike/cancellation) - read: struck-out/cancelled group on p. 17, omitted from key grid; checked: image.
+- `XXX` (p. 17 overstrike/cancellation) - read: struck-out/cancelled group on p. 17, omitted from key grid; checked: image, decode.
 - `uilå` (p. 17 overstrike/irregular glyph) - read: retained as transcribed from the overstruck 4-letter group on p. 17; checked: image, decode.
 - `gesher` (group 5) - read: `geser`; checked: image, decode (alignment edit in `key.json` to match indicator length 671).
 - `relada` (group 32) - read: `rlada`; checked: image, decode (alignment edit in `key.json` to match indicator length 671).

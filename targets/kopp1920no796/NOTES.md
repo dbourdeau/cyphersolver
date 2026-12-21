@@ -2,7 +2,7 @@
 
 Status: decoded, not read (19 of 83 cipher words exact, strict count; 22.9%).
 
-> **Conjectural note (decoded, not read):** Any narrative summary below (including references to Lezhava, aviation/artillery, or the Council of Ministers session) is strictly conjectural and not established as a reading; the target is graded `decoded, not read` pending independent key confirmation.
+> **Conjectural note (`decoded, not read`):** Any narrative summary below (including diplomatic/economic fragments and references to Hungary) relies on supplied words beyond the 19/83 exact mechanical fragments and is provisional.
 
 ## Summary (provisional — supplied words are conjectural)
 
@@ -26,7 +26,6 @@ Run `python3 targets/kopp1920no796/replay.py`, `python3 docs/_replay.py kopp1920
 - **Fitted stream edits, borrowed-order column check, and overstruck scan groups across bracketed/open spans** (`blocker: workable`): The trimmed 6-letter groups, inserted `?`/`?????` placeholders, column-by-column alignment of the borrowed `targets/chicherin1920no7808` order, and overstruck groups on CAW-WBH I.301.8.660 part 1, PDF p. 25-26 can still be worked further.
 
 ## Transcription doubts
-- `igr` (ciphertext.txt line 20, irregular/overstruck group) - read: preserved as transcribed from scan; checked: image, decode.
 - `biev` (group 29) - read: `biev?`; checked: image, decode (alignment edit in `key.json` to match indicator length 903).
 - `iizgsi` (group 41) - read: `iizsi`; checked: image, decode (alignment edit in `key.json` to match indicator length 903).
 - `przerwa` (group 76) - read: `????? ????? ????? ????? ????? ????? ????? ????? ????? ????? ????? ?????`; checked: image, decode (alignment edit in `key.json` to match indicator length 903).
