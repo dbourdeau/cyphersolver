@@ -128,6 +128,12 @@
         "role": "key or decipherment used",
         "date": "2026-12-14",
         "note": "Reused frozen SWET dinome table (key.tsv), decimal indicator table, and order bank from targets/swet1921/ unchanged."
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "date": "2026-12-19",
+        "note": "Independent blind digit-plate verification of group 16 (87064) and group 2 (4-digit 3172 on paper)."
       }
     ],
     "texts": [
@@ -143,6 +149,13 @@
         "summary": "Kopp replies to Chicherin no. [97] that he is forwarding the inquiry about Erlanger to Bagotsky and does not know Erlanger’s whereabouts."
       }
     ],
-    "first_break": false
+    "first_break": false,
+    "gaps": [
+      {
+        "item": "Group 2 ?3172 (дев[я]носто) and 2 marked reception/orthographic slips (10/13 words literal)",
+        "blocker": "needs-physical-access",
+        "detail": "Group 2 has only 4 digits (3172) on the WBH intercept (confirmed by Brice Dudout's blind digit plate); recovering the omitted transmitted digit requires a Moscow/Berlin file copy."
+      }
+    ]
   }
 }

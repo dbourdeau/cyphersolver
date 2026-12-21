@@ -16,17 +16,20 @@ Status: read in part (10 of 13 cipher words literal, 76.92%).
 - Fixed-order permutation control (`control.py`, 1,000 random width-20 column orders scored by Russian Cyrillic trigram log-likelihood) gives `0` exceedances (`verdict: "pass"`).
 
 ## Remaining gaps
-- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+- Group 2 `?3172` -> `дев[я]носто` (1 missing leading digit on paper, confirmed 4-digit `3172` by blind digit plate) - blocker: needs-physical-access; only a Moscow/Berlin file copy could preserve the omitted digit.
+- Marked reception/orthographic differences in 2 additional words (`replay.tsv`: 10 of 13 cipher words literal, 76.92%) - blocker: needs-physical-access; Polish wireless intercept slips confirmed against CAW-WBH I.301.8.660 part 1 p. 63.
 
 ## Transcription doubts
-- All marked transmission slips, garbles, or doubtful characters are explicitly bracketed in `reading.md` / `reading_ru.md` and `replay.tsv` (`unmarked 0.0%`).
+- `3172` (group 2, body line 1) - read: `?3172` (4 digits on paper; leading missing digit aligns `запрос` literally and leaves `дев[я]носто`); checked: image, decode, independent blind digit plate (bdudout).
+- `72753` (group 16, body line 2) - read: `72753` (`4` struck through and `3` written clearly above it on scan; `crops/body_and_close.jpg`); checked: image, decode.
+- `87064` (group 16 in Brice Dudout's numbering, `Ваш нр. девяносто семь`) - read: `87064` (leading `8` confirmed); checked: image, decode, independent blind digit plate (bdudout).
 
 ## Escalation
 
-- [x] siblings — checked `targets/swet1921/catalogue.tsv` and `texts/`; dispatch 185 is not listed there. Nearby dispatches 184 (cat. 6454) and 176 (cat. 6464) on `I.301.8.660/4 p. 63` are distinct messages.
-- [x] clear-pages — read header, running counter `00025`, close `- kopp ar.`, and overwritten digit `72753` directly on PDF p. 63 (crops saved in `crops/`).
-- [x] known-keys — applied the published `swet1921` decimal table, order pool (`072`, width 20), and fixed Russian dinome table unchanged; decoded 58/59 pairs immediately.
-- [x] print — no published cleartext edition of dispatch 185 was consulted or required.
-- [x] key-rebuild — no key refitting performed; this is a pure fixed-key transfer from `targets/swet1921/`.
-- [x] retry — checked `?3172` padding position across all 5 slots and confirmed `82151` vs `82161` against `p63_body.png`; leading `?3172` with `82151` yields `запрос` and `пересылаю` literally.
-- [ ] physical — a second intercept (e.g. NARA M316 or Soviet outgoing copy) would confirm the omitted leading digit of `?3172` and whether `поизвестно` / `нм` were transmission or enciphering slips.
+- [x] siblings: checked `targets/swet1921/catalogue.tsv` and `texts/`; dispatch 185 is not listed there. Nearby dispatches 184 (cat. 6454) and 176 (cat. 6464) on `I.301.8.660/4 p. 63` are distinct messages.
+- [x] clear-pages: read header, running counter `00025`, close `- kopp ar.`, and overwritten digit `72753` directly on PDF p. 63 (crops saved in `crops/`).
+- [x] known-keys: applied the published `swet1921` decimal table, order pool (`072`, width 20), and fixed Russian dinome table unchanged; decoded 58/59 pairs immediately.
+- [x] print: no published cleartext edition of dispatch 185 was consulted or required.
+- [x] key-rebuild: no key refitting performed; this is a pure fixed-key transfer from `targets/swet1921/`.
+- [x] retry: checked `?3172` padding position across all 5 slots and confirmed `82151` vs `82161` against `p63_body.png`; leading `?3172` with `82151` yields `запрос` and `пересылаю` literally.
+- [ ] physical: a second intercept (e.g. NARA M316 or Soviet outgoing copy) would confirm the omitted leading digit of `?3172` and whether `поизвестно` / `нм` were transmission or enciphering slips.
