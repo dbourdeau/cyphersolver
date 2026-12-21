@@ -1,5 +1,6 @@
 """make_reading_md.py: write READING_N1_words.md from reading/COUNT_N1.txt (count_reading.py --detail output) and the anchors
-of transcriptions/*_final.tsv. Claude Opus 5.5, 18 Dec 2026."""
+of transcriptions/*_final.tsv. Claude Opus 5.5, 18 Dec 2026.
+Superseded on 20 Dec 2026 by scripts/mark_readings.py, which writes READING_N1_words.md under the rule-c count; kept for the record."""
 import csv, re
 from pathlib import Path
 H = Path(__file__).resolve().parent.parent

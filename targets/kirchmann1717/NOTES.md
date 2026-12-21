@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: in progress (recounted 20 Dec 2026, night, after an independent check, with every disputed group settled by a blind reader who was not a party and an unsettled dispute counted as a hole: N1 438 of 505, files 0081-0094 532 of 616, third batch 291 of 370, covering letter and two lines 14 of 18: 1,275 of 1,509 cipher words, 0.845; with 0068R, newly counted, 47 of 77: 1,322 of 1,586, 0.834. The earlier figures of 18 and 20 Dec (449/505, 554/616, 1,310/1,509) rested in part on settlements by a party and on the one-digit doubt rule and are superseded; see the section of 20 Dec 2026, night). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: read in part (recounted 20-21 Dec 2026 after two independent checks, every disputed group settled by a blind reader who was not a party and an unsettled dispute counted as a hole). Two figures: **1,276 of 1,509 cipher words (0.846)** by the read bar's rules, of which 97 rest on the one-digit slip rule after a look at the image and 7 only on an interlinear gloss of the time, each marked in the word ledgers `READING_*_words.md`; **1,172 of 1,509 (0.777) from the key alone**. With 0068R, newly counted: 1,323 of 1,586 (0.834) and 1,219 of 1,586 (0.769). The earlier figures (449/505, 554/616, 1,310/1,509 of 18 and 20 Dec; 1,275/1,509 of 20 Dec, night) are superseded; see the sections of 20 Dec 2026 (night) and of 20-21 Dec (final). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -280,7 +280,7 @@ its own transcriber; cov/MERGE_NOTE.md changed after its stamp; and two lines of
   Runs 1-6 read: "... avec [Görtz] qui nous retiennent; sans cela le concert seroit peut-être déjà fait; et en effet si
   nous voyons que l'on continue de nous ...; tant pour rien notre intérêt et la nécessité même nous obligera ... un
   effort pour achever de mettre ... à la raison, surtout depuis que nous [et] la Moscovie n'en sommes plus empêchez par
-  les Confédérez". In runs 7-12 both new readers saw unstruck the 2xx groups that the sense would want struck (e.g.
+  les Confédérez" (16 of the page's 30 holes are in runs 1-6). In runs 7-12 (14 holes) both new readers saw unstruck the 2xx groups that the sense would want struck (e.g.
   "1) Que [Tolstoy] a tort s'il croit", "par le ra[le Prince Royal]so...ne[de Creutz]nt qu'il vous a tenu"): the
   copyist wrote them without the stroke, or the stroke does not show on the film; these words are holes. Counted
   (`reading/0068R_runs.tsv`, `reading/COUNT_0068R.txt`): **47 of 77 (0.610)**. 0069L-R, its continuation, not redone.
@@ -307,8 +307,8 @@ its own transcriber; cov/MERGE_NOTE.md changed after its stamp; and two lines of
   (0.808). Reading changes after the decode (rule c, point 7): four name codes the key now gives
   (`reading/READING_CHANGES_c.tsv`).
 - **What the open places could still give** (`reading/IMPACT_open_c.tsv`, `scripts/work_2026-12-20c/impact.py`,
-  triage only, it settles nothing): of the 59 places left open in N1, the January files, the covering letter and
-  0068R, only 18 have an option that would make a word read, one word each. Even if all 18 went that way the count
+  triage only, it settles nothing): of the 46 places left open in N1, the January files, the covering letter and
+  0068R (46 rows of that file; an earlier version of this line said 59), only 18 have an option that would make a word read, one word each. Even if all 18 went that way the count
   would be 1,293 of 1,509 (0.857). The bar of 0.95 cannot be reached on this film: most holes are the copyist's own
   faults (extra or missing groups, struck numbers written plain, values one digit off that the image confirms as
   written), codes the key sheet leaves blank (137, 139, 142, 192), and strokes lost under the later cancellation lines.
@@ -318,9 +318,66 @@ its own transcriber; cov/MERGE_NOTE.md changed after its stamp; and two lines of
   2026) or a look at it in Dresden. Hand-form questions 6: 0084-0088 x204 against x264 four times (P159, P164, P167,
   P174: "a bowl with a short upward hook", the clerk's 0 or a 6), 0061R x211/x214/x219 (P067) and 0062R x200/x210/x260
   (P083): one blind call each, ambiguous; a second blind call with an exemplar sheet of this clerk's 0, 6, 1 and 4 is
-  the next machine step before any of them could go to a person. Rule-bound 1: 0081L P091, where the settler reads a
+  the next machine step before any of them could go to a person. [Done 20-21 Dec 2026: the four x204/x264 places IMAGE-LIMITED after a population test, P067 settled x219 by a third blind call, P083 IMAGE-LIMITED; see the final section.] Rule-bound 1: 0081L P091, where the settler reads a
   deletion ~60 (likely), which decodes like the option ~66, but rule c takes a third value only when sure. PERSON-WORTHY 1: 0087L group 56 (three blind calls,
   three values), one word.
+
+## Final machine steps after the second cold check (20-21 Dec 2026, kirchmann_final)
+
+Work by Claude Opus 5.5 (lead agent, output/kirchmann_final_2026-12-20/) with two Claude Opus 5.5 helpers that saw no
+transcription, key, decode, reading or earlier call; local, nothing posted; no person has checked it. Work list: the
+second cold check, output/verify_kirchmann2_2026-12-20/NOTES.md.
+
+- **Two wording errors corrected** (here and in `profile.json`): the open places that could still matter were drawn from
+  46 open places (the 46 rows of `reading/IMPACT_open_c.tsv`), not 59; and 0068R's 30 holes are not all in runs 7-12:
+  16 are in runs 1-6, 14 in runs 7-12.
+- **Manifest.** The line for `scripts/count_reading.py` in `freeze/MANIFEST_fix.sha256` fails: the script was edited at
+  18:42:47 EST, after the 23:20:43 GMT (18:20:43 EST) stamp, and the frozen copy was not kept; the current script
+  (before the change below) still gives the filed counts byte for byte. `freeze/MANIFEST_fix.sha256` is kept unchanged.
+  The current script and all data are hashed in `freeze/MANIFEST_final.sha256` (172 files), FreeTSA 21 Dec 2026
+  00:28:39 GMT (`freeze/final.tsr`).
+- **Two counts, both shown.** By the read bar's rules: 1,276 of 1,509 (0.846), of which 1,172 by the key alone, 97 by
+  the one-digit slip rule after a look at the image (README, Conventions) and 7 only by an interlinear gloss of the time
+  (sort, donneroit, une, sentimens, article, ancienne, tout). From the key alone: 1,172 of 1,509 (0.777). With 0068R:
+  1,323 of 1,586 (0.834) and 1,219 of 1,586 (0.769). Per part (key alone in brackets): N1 439/505 (415), files 0081 and
+  0083-0094 532/616 (475), third batch 291/370 (268), covering letter and two lines 14/18 (14), 0068R 47/77 (47).
+- **Every slip-rule and gloss word marked.** The reading files of 18-20 Dec carried the marks of the superseded counts,
+  and the run files of the third batch, the covering letter and 0068R carried none. `scripts/mark_readings.py` writes
+  `READING_N1_words.md`, `READING_jan1717_words.md`, `READING_k2_words.md`, `READING_cov_words.md` and
+  `READING_0068R_words.md` from the counter's output: a hole `[word]`; a slip-rule word `wo{+r}d`, the letters in
+  `{+...}` being those the key does not give from the group as transcribed (found by aligning the word with the decode
+  of its run; none had to be marked whole); a gloss word `wordᵍ`. The script stops unless the marked words of each class
+  equal the counter's totals; they do (97 slip, 7 gloss). The profile's readings now point to these ledgers;
+  `READING_jan1717.md` keeps the English summary and its count table is brought up to date.
+- **Population test, P159, P164, P167, P174** (`transcriptions/settle_2026-12-21/`: `PROTOCOL_final.md`, place list,
+  tile key, blind brief and calls; FreeTSA 21 Dec 2026 00:18:06 GMT before any call, calls frozen 00:25:52 GMT before
+  comparison). Question: does this clerk have a 6-before-4 form that can be told from his 0-before-4 form? A blind
+  helper called 31 shuffled tiles: every undisputed x204 on frames 0086 and 0087L (16), every undisputed plain 64 there
+  (9), the two undisputed x264 of the letter (calibration) and the four places. Pass mark, fixed first: at least 7 of
+  9 plain 64 called 6, at most 1 of 16 x204 called 6, and at least 12 of 16 called 0. Result: 64 called 6 9 of 9; x204
+  called 6 3 of 16 (likely), 0 only 2 of 16, cannot tell 11. **Not separable**: in struck groups this clerk's 0 shows
+  the same small bowl with a rising stroke as a 6 (the helper: the ink above the strike merges into one mass that "could
+  be a squeezed 6 loop or the top half of a 0"). The two undisputed x264 were called 6 (sure); the places were called
+  6 (likely) twice and cannot tell twice. So no reading of 0 or 6 at the four places can be told on this film: the four
+  are **IMAGE-LIMITED**, blocker a colour image of the original or a look in Dresden. Not re-counted (nothing settled).
+  Limit, stated in the protocol: the 64 tiles are unstruck two-digit groups; the failing criterion is the x204 side,
+  which that limit does not touch. (Under the README's slip rule, where the image cannot tell the key's group from a
+  one-digit slip the word counts either way; rule c excludes the doubt rule for disputed groups, so these four words
+  stay holes.)
+- **P067, 0061R run 16 group 31, `{x211|x214|x219}`: a third blind call** from a helper given only the frame, the
+  coordinates, the options, rule c and an exemplar sheet of eleven undisputed x211, x214 and x219 of the same page:
+  **x219, struck, likely**, ink present but ambiguous (three strokes after the 2, the last ending in the hairline tail
+  of this clerk's 9; the bowl not closed at the top, hence likely). Under the stamped protocol and rule c, point 4
+  (sure or likely, within the options) the place is SETTLED as x219. Applied by `scripts/apply_d.py` in a new file,
+  `transcriptions/0061R_d.tsv` (the frozen `_c` file unchanged), decode `decode/d/0061R.txt`; `scripts/count_reading.py`
+  gains one marked line to read `_d` first. The word *sur* is now given by the key: N1 438 to 439, total 1,275 to
+  1,276. Disagreement stated: the earlier calls were S1 (rule c) x211 or x214, cannot tell, and the second cold check
+  x211, likely (that checker had read the package, so it is not a blind settler under rule c). If x211 were preferred,
+  the count is one word lower.
+- **P083, 0062R run 9 group 12**: IMAGE-LIMITED, as the second cold check classed it. **0087L run 4 group 56**: four blind
+  calls, four values; PERSON-WORTHY (Remaining gaps).
+- **Count rerun twice** after the change, identical outputs; files of the third batch, the January files, the covering
+  letter and 0068R unchanged; only `reading/COUNT_N1.txt` changes (0061R run 16).
 
 ## Escalation
 
@@ -332,36 +389,42 @@ its own transcriber; cov/MERGE_NOTE.md changed after its stamp; and two lines of
 - [ ] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
 - [x] siblings (20 Dec 2026): files 0081 and 0083-0094 transcribed twice, settled, decoded and counted (section of that date).
+- [x] retry (20-21 Dec 2026, final): population test of the x204/x264 forms (not separable: four places IMAGE-LIMITED); third blind call at 0061R run 16 (settled x219); every slip-rule and gloss word marked in the ledgers.
 - [x] retry (20 Dec 2026, night): every settlement made by a party reverted and redone blind under the stamped rule c; 0068R read anew from two blind transcriptions; DECODE R5075 images 29253-29254 tested against 0104R (another key).
 - [x] retry (20 Dec 2026, late): the 98 doubtful groups of the third batch and 62 of G3-G5 settled on the image by a blind reader under a stamped rule; 28 one-digit groups looked at blind; covering letter 0044R-0045L, 0107R and 0108L read.
 
 ## Remaining gaps
 
 The bar of 0.95 is out of reach on this film: if every open place that could matter went the favourable way the count
-would be 1,293 of 1,509 (0.857). The gaps and their blockers (counts of 20 Dec 2026, night):
+would be 1,293 of 1,509 (0.857). The gaps and their blockers (counts of 20-21 Dec 2026, final):
 
-- N1: 67 holes of 505 cipher words - blocker: illegible: copyist's faults in the cipher (extra groups, struck numbers
+- N1: 66 holes of 505 cipher words - blocker: illegible: copyist's faults in the cipher (extra groups, struck numbers
   written plain, values one digit off that the image confirms as written); codes the key sheet leaves blank (137, 139,
-  142, 192; DECODE image 29251 leaves 132-143 and 189-197 blank: no key material); 12 doubtful groups the blind settler
-  left open (5 with the ink absent, chiefly 0060L at the gutter: a colour image of the original; 7 ambiguous or a call
-  outside the options).
-- Files 0081 and 0083-0094: 84 holes of 616 - blocker: illegible: 34 doubtful groups the blind settler could not decide
+  142, 192; DECODE image 29251 leaves 132-143 and 189-197 blank: no key material); 11 doubtful groups the blind settler
+  left open (5 with the ink absent, chiefly 0060L at the gutter: a colour image of the original; the rest ambiguous or
+  a call outside the options). 0062R run 9 group 12 (x200/x210/x260): IMAGE-LIMITED (the strike and the 0/6 junction
+  are below film resolution).
+- Files 0081 and 0083-0094: 84 holes of 616 - blocker: illegible: 35 doubtful groups the blind settlers could not decide
   (21 of them with the deciding ink absent, as are 5 in N1, 1 in the covering letter and 4 on 0068R: under the later
   cancellation lines, blots, the gutter; a colour image of the original or a look in Dresden, the archive's site
   archiv.sachsen.de unreachable since 12 Dec 2026); struck numbers the key lacks; letters more than one digit off.
   0089L: P1 and P4 IMAGE-LIMITED, P2 open after three blind readers (219 struck or not: a hairline at film resolution).
-  Six hand-form places (x204/x264 four times, 0061R, 0062R) have one ambiguous blind call each: a second blind call with
-  an exemplar sheet is owed before any goes to a person. 0087L group 56: PERSON-WORTHY (three blind calls, three values;
-  one word).
+  The four struck groups read x204 or x264 (0086L run 3 group 57, 0086R run 2 groups 54 and 125, 0088R run 2 group 21):
+  IMAGE-LIMITED after the stamped population test of 21 Dec 2026 (this clerk's 0 before 4 cannot be told from a 6 on
+  this film): a colour image of the original.
+  **0087L run 4 group 56 (x204 or x404; one word, *e*): PERSON-WORTHY**, the one place where a person's look could
+  settle the count: four blind calls give four values (x404, x484, x204, x264), split 2-2 on the first digit (2 or 4;
+  the key has no x404). Crop: `output/verify_kirchmann2_2026-12-20/crops/0087L_run4l1.jpg` (working folder, not
+  included; frame 0087, about x 1425, y 2317 of the full frame).
 - Files 0053L, 0056R, 0058L, 0110L-R: 79 holes of 370 - blocker: illegible (22 doubtful groups the image did not
   decide; struck numbers both readers saw as plain; extra groups and missing letters in the cipher). L09 and L26
   IMAGE-LIMITED (a saturated blot; a junction under the strike); L18 and L19 open after three blind readers; L21 read
   as struck 268, a value the key lacks (the clerk's slip or a hole).
 - Covering letter, 0107R, 0108L: 4 holes of 18 - blocker: illegible (0044R group 15 under a blot; 0107R under a long
   cancellation line; 0108L group 5 ambiguous, one blind call).
-- 0068R: 30 holes of 77 - blocker: illegible: in runs 7-12 the 2xx groups the sense would want struck show no stroke
-  to either new blind reader (the copyist omitted it or the film does not show it: a colour image would tell);
-  7 doubtful groups open. 0069L-R, the continuation: decoded only in pieces on the earlier transcription; not redone.
+- 0068R: 30 holes of 77 - blocker: illegible: 16 in runs 1-6 (4 doubtful groups open; the copyist's slips, extra or
+  missing groups) and 14 in runs 7-12, where the 2xx groups the sense would want struck show no stroke to either new
+  blind reader (the copyist omitted it or the film does not show it: a colour image would tell; 3 doubtful groups open). 0069L-R, the continuation: decoded only in pieces on the earlier transcription; not redone.
 - 0027R-0032R: a copy whose cipher runs are crossed out by continuous lines (transcribed once, blind; not decoded) -
   blocker: illegible (the cancellation line hides each number's own stroke, which decides letter against name in this
   key; a colour image of the original or a look at it in Dresden would be needed); the glosses of the time give some names.
@@ -384,6 +447,7 @@ would be 1,293 of 1,509 (0.857). The gaps and their blockers (counts of 20 Dec 2
   gives false names in the decode ([la Reine] for struck 200 a); the readings mark these.
 - 0046R run 6: settled 61 (one reader); both cold readers read 67 ("je le vis hier" for "je le sis hier"). The frozen
   file is not changed.
+- 0061R run 16 group 31 ({x211|x214|x219}) - read: x219; checked: image (three blind calls: S1 x211 or x214, cannot tell; second cold check x211, likely; third blind helper with an exemplar sheet x219, likely), decode not used; settled under the stamped protocol of 21 Dec 2026 (`transcriptions/settle_2026-12-21/`), applied in `transcriptions/0061R_d.tsv`.
 - 0061L run 8: {4|x11|x4}, 4 or struck 4; both give the King of Poland ("[le Roy] est entré"); the reading is corrected.
 - 0046R run 11 group 1 (24, under the ruled line): not decided by the image. 0061R run 4 group 16 (transcribed 68; both cold readers 66): written here on 9 Dec as not decided; the lead agent then set it to 66 on 18 Dec (list below), which `transcriptions/0061R_final.tsv` carried; that call is reverted on 20 Dec 2026 (night) and the blind settler of rule c read 68 (likely): see the section of that date.
 - Settled on enlarged crops, 18 Dec 2026 (Claude Opus 5.5, one reader; `transcriptions/SETTLE_N1_2026-12-18.tsv`):
