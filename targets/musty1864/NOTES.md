@@ -1,6 +1,6 @@
 # musty1864: Peter H. Musty's diary, 25 June - 16 September 1864, in a figure code (catalogue 765)
 
-Status: read. The 21 coded entries of the diary are read in full: 819 of 828 coded words read (0.989), 9 doubtful.
+Status: read. The 21 coded entries of the diary are read in full: 821 of 828 coded words read (0.992), 7 doubtful (819 and 9 before the doubt review of 20 December 2026).
 The key, figures 1-9 = a e i o u l m n r with every other letter written plain, was recovered from the ciphertext
 alone. The system, and seven of its nine values, were published by the William L. Clements Library in 2018 from two
 words in Musty's letters (Jakob Dopp's blog post, below); our key agrees with every one of those values. The reading
@@ -128,7 +128,7 @@ fever" (3 Sept); a war meeting at Hunsberger's school house. Most entries end wi
 
 ## Counts
 
-`python scripts/count.py`: 913 tokens; 828 coded; 9 coded words doubtful, so 819 of 828 read (0.989). The four doubtful
+`python scripts/count.py`: 913 tokens; 828 coded; 7 coded words doubtful, so 821 of 828 read (0.992; 819 before 20 December 2026). The four doubtful
 figures outside the code (two "0", "a", "al", all before "o'clock") and one unread squiggle are not coded words and
 are not counted.
 
@@ -142,11 +142,11 @@ are not counted.
 
 - le19st (p2 l4) - read: Learst [?]; checked: image, decode, both transcriptions; letters clear; a surname after "miss"? Not identified.
 - t59d52ş (p2 l9) - read: turdues [Purdue's?]; checked: image, decode, both transcriptions; first letter an unlooped stem with a hook, t or P.
-- 8y (p3 l7) - read: my [?]; checked: image, decode, both transcriptions; the 8 is in lighter ink, perhaps over another figure; "my" from the sense.
+- 8y (p3 l7) - read: my; checked: image (20 Dec 2026, two further readers, one blind), decode; a complete 8 whose lower loop is lighter ink, with no other figure under it. Settled.
 - 0 (p3 l21, p4 l7) - read: 0 [?]; checked: image, decode, both transcriptions; a bold 0 or letter O before "o'clock"; the hour is not clear.
 - a (p4 l4) - read: a [1?]; checked: image, decode, both transcriptions; probably the hour 1 written as its code letter.
 - al (p4 l16) - read: al [?]; checked: image, decode, both transcriptions; before "O^c"; not explained.
-- B26t3ş (p7 l10) - read: Beltis [?]; checked: image, decode, both transcriptions; "in Mr. Beltis woods", perhaps Beltz's.
+- B26tzş (p7 l10) - read: Beltzs [Beltz's]; checked: image (20 Dec 2026, two further readers, one blind, against an exemplar sheet), decode; the fifth sign has a long looped descender below the line, a cursive z; Musty's 3 never descends. Was B26t3ş, Beltis [?]. Settled.
 - f928ch (p8 l15) - read: french [?]; checked: image, decode, both transcriptions; "Curly arrive from camp Chace on a french"; sense not settled.
 - 1t (p9 l4) - read: at [all?]; checked: image, decode, both transcriptions (A [1c/uc], B 1t); "Do nothing at day".
 - S22p (p9 l21) - read: Seep [?]; checked: image, decode, both transcriptions; last word of the entry; perhaps Sleep.
@@ -209,3 +209,13 @@ folder.
 - `verification/`: held-out test H1 (protocol, frozen files, manifest, FreeTSA request and reply, certificates,
   result). Run once; do not rerun `measure`. `tools/holdout/check.py` does not read this result format; the order
   rests on the `.tsr`, which verifies with `openssl ts -verify` against the certificates in the folder.
+
+## Doubt review, 20 December 2026
+
+The fourteen doubtful places listed under Transcription doubts were reviewed on the full Clements scans (native resolution, about 4,000 pixels wide). A blind AI reader of ours (Claude Opus 5.5), given only crops with the place boxed and no transcription, key or reading, built an exemplar sheet of Musty's own signs from clear places and called each place sign by sign; the comparing agent (Claude Opus 5.5) called each place too; both sets of calls were frozen by sha256 before they were compared. No person has looked at them.
+
+- **Settled, count changes:** 8y (p3 l7) is a complete 8 (my); the fifth sign of B26tzş (p7 l10) is a cursive z (Beltz's). 819 -> 821 of 828.
+- **Settled signs, sense still open (no change to the count):** le19st (p2 l4: Learst, a name after "miss", not identified; the t has its bar), f928ch (p8 l15: french, "on a french", meaning not settled), a (p4 l4) and al (p4 l16), legible but not explained, and the wavy line of p12 l2 (minims, not code).
+- **Image-limited (the deciding stroke is not on the scan):** the blotted 0 of p3 l21; 1t (p9 l4) and S22p (p9 l21) on the faint page 9; the first sign of G19718ş (p10 l2), whose top is crossed by a descender from the line above; the last signs of C162st (p11 l13), which touch the margin rule. Better images (or the diary itself) would decide them, not a person looking at these scans.
+- **Worth a person's look:** the first sign of t59d52ş (p2 l9): a tall stem with a faint loop at the top (the blind reader: l or t; the other reader: t, no loop). The evidence is there but faint, and the word is a surname, so the sense cannot help.
+- Both readers call the last sign of t59d52ş and of G19718ş the hand's flat-based s, as filed.
