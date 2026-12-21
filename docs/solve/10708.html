@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10708 · class B · priority 3.1 · attempted, open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10708 · class B · priority 3.1 · read in part</p>
   <h1>Ferenc II Rákóczi to Miklós Bercsényi, two cipher lines at Taksony</h1>
   <p class="sub">No match for E. 1704/7 or C.Rah.02. The reverse letter of 28 April, C.Ber.196, has an edited reading.</p>
   <dl class="facts">
@@ -93,21 +93,21 @@ THE CIPHER
     - Related key entry: https://real-d.mtak.hu/922/7/dc_758_13_doktori_mu.pdf#page=231
 
 WHAT IS KNOWN
-  Known so far (checked 20 Dec 2026): Deciphered in part by Vincent Johansson (issue #2793, 19 Dec 2026, with Gemini) with the published key T.Rak.100 (Thaly 1875 table, as listed by Láng p. 231 for the 28 April exchange): the three lines sit between the clear 'lefelé megyek,' and 'töb hírem'; about 12 of 20 Hungarian words read, the rest conjectural; Bercsényi's reply of 28 April corroborates. The round-18 review fetched the MEK plate and Thaly's table from archive.org (hashes match his) and checked the signs of line 3 against his output letter by letter; lines 1-2 not checked. Read in part (short text).
-  Still open: His flagged slots (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23, 'meginehet'); the original HL E. 1704/7 not seen (the plate is from Láng's book, in copyright: not to be copied). Owed by him: the slot-level transcription, the replay script and the permutation-control script with its seed (z = +4.17) as a pull request with a licence line (asked 20 Dec 2026). The comment on the issue names targets/rakoczi1704/, but that folder already holds another target (DECODE R852, R912, R922); his files need a subfolder there or a folder of their own, to be settled when the PR comes.
+  Known so far (checked 21 Dec 2026): Deciphered in part by Vincent Johansson (issue #2793, PR #2919, with Gemini/Antigravity) with Thaly's printed key T.Rak.100: three lines between the clear 'lefelé megyek,' and 'töb hírem'; 84 slots, 78 unambiguous, round trip 78/78 (replay rerun in review round 19); tentative Hungarian 'és pata[?]nál ehhez ha ... alkalmato[s?]ság ... munkámat elkezdem azon helység megin ehet mely föld', about 10 of 15 words (round-18 estimate about 12 of 20); Bercsényi's reply of 28 April corroborates. Files in targets/rakoczi1704b/.
+  Still open: Six flagged slots (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23) and 'meginehet'; blocker: an image of the original HL E. 1704/7 (the plate is from Láng's book, in copyright: linked, not copied). The permutation control (z = +4.17, seed 17040425) not rerun here. Write-up and claims review owed (/writeup rakoczi1704b).
   History and prior art: The plate shows two dense lines of graphic signs including dots, loops and strokes between stretches of cursive text. No interlinear reading visible. The military archive edition, item 14, skips the cipher with a bracketed note. Láng lists it as unresolved. No later reading located.
-  Outcome so far: attempted, open: deciphered in part with Thaly's published key T.Rak.100 by Vincent Johansson (issue #2793), about 12 of 20 words; files awaited
+  Outcome so far: read in part: read after matching with key from external sources (T.Rak.100), about 10 of 15 words; targets/rakoczi1704b
   Check first: Transcribe the two lines from plate 20 and compare the signs with T.Rak.100 before assigning a key.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
-  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rakoczi1704/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rakoczi1704b/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/rakoczi1704/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/rakoczi1704b/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/rakoczi1704/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/rakoczi1704b/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -148,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/rakoczi1704/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/rakoczi1704b/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10708&amp;target=catalogue+10708
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,12 +164,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The plate shows two dense lines of graphic signs including dots, loops and strokes between stretches of cursive text. No interlinear reading visible. (https://mek.oszk.hu/04900/04995/html/images/20.jpg; checked 2026-12-13 by dbourdeau with Codex (GPT-6)) <a href="https://mek.oszk.hu/04900/04995/html/images/20.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
-<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> Deciphered in part by Vincent Johansson (issue #2793, 19 Dec 2026, with Gemini) with the published key T.Rak.100 (Thaly 1875 table, as listed by Láng p. 231 for the 28 April exchange): the three lines sit between the clear 'lefelé megyek,' and 'töb hírem'; about 12 of 20 Hungarian words read, the rest conjectural; Bercsényi's reply of 28 April corroborates. The round-18 review fetched the MEK plate and Thaly's table from archive.org (hashes match his) and checked the signs of line 3 against his output letter by letter; lines 1-2 not checked. Read in part (short text).</p><p class="ko"><i class="o">open</i> His flagged slots (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23, 'meginehet'); the original HL E. 1704/7 not seen (the plate is from Láng's book, in copyright: not to be copied). Owed by him: the slot-level transcription, the replay script and the permutation-control script with its seed (z = +4.17) as a pull request with a licence line (asked 20 Dec 2026). The comment on the issue names targets/rakoczi1704/, but that folder already holds another target (DECODE R852, R912, R922); his files need a subfolder there or a folder of their own, to be settled when the PR comes.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Deciphered in part by Vincent Johansson (issue #2793, PR #2919, with Gemini/Antigravity) with Thaly's printed key T.Rak.100: three lines between the clear 'lefelé megyek,' and 'töb hírem'; 84 slots, 78 unambiguous, round trip 78/78 (replay rerun in review round 19); tentative Hungarian 'és pata[?]nál ehhez ha ... alkalmato[s?]ság ... munkámat elkezdem azon helység megin ehet mely föld', about 10 of 15 words (round-18 estimate about 12 of 20); Bercsényi's reply of 28 April corroborates. Files in targets/rakoczi1704b/.</p><p class="ko"><i class="o">open</i> Six flagged slots (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23) and 'meginehet'; blocker: an image of the original HL E. 1704/7 (the plate is from Láng's book, in copyright: linked, not copied). The permutation control (z = +4.17, seed 17040425) not rerun here. Write-up and claims review owed (/writeup rakoczi1704b).</p>
 
 <p><b>History and prior art.</b> The plate shows two dense lines of graphic signs including dots, loops and strokes between stretches of cursive text. No interlinear reading visible. The military archive edition, item 14, skips the cipher with a bracketed note. Láng lists it as unresolved. No later reading located.</p>
-<p><b>Outcome so far.</b> attempted, open: deciphered in part with Thaly's published key T.Rak.100 by Vincent Johansson (issue #2793), about 12 of 20 words; files awaited</p>
+<p><b>Outcome so far.</b> read in part: read after matching with key from external sources (T.Rak.100), about 10 of 15 words; targets/rakoczi1704b</p>
 <p><b>Check first.</b> Transcribe the two lines from plate 20 and compare the signs with T.Rak.100 before assigning a key.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rakoczi1704/NOTES.md" rel="noopener">targets/rakoczi1704/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rakoczi1704" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rakoczi1704b/NOTES.md" rel="noopener">targets/rakoczi1704b/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rakoczi1704b" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -192,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=5917051b"></script>
+<script src="catalogue-data.js?v=81e54675"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>
