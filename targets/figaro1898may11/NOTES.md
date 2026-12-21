@@ -1,0 +1,21 @@
+# Le Figaro personal advertisement (unheaded cipher), 1898-05-11 (catalogue 6137)
+
+Status: read in part (4/13 words = 30.8% exact in replay; 9 marked telegraphic abbreviations; 30/30 units exact).
+
+## Overview
+- **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg` (`SHA-256: 496ae358cc30df83f3937d8ad6cb1d10fa3c2c1dbe6416629354480ce4cbb179`, linked in `sources.tsv`; not redistributed).
+- **Prior art**: Prior reading published in `Dani-Navarr0/Ciphers` (`first_break: false`, `read from existing decipherment`).
+
+## Transcription doubts
+- none: all 30 printed letters are clear on the Gallica crop; bracketed letters in `reading.md` are editorial expansions of telegraphic French abbreviations.
+
+## Remaining gaps
+- `9 abbreviated telegraphic French words` — abbreviated stems expanded in brackets in `reading.md` (blocker: open-codes).
+
+## Escalation
+- [x] siblings: Checked Didier Müller index and catalogue; standalone Caesar notice grouped in this 4-notice standalone batch.
+- [x] clear-pages: Checked Gallica crop (`sources.tsv`); no cleartext translation accompanies the notice.
+- [x] known-keys: Applied the Caesar shift table verified against `Dani-Navarr0/Ciphers`.
+- [x] print: Cross-checked Didier Müller index and `Dani-Navarr0/Ciphers`.
+- [x] key-rebuild: 30/30 alphabetic units decode mechanically; remaining word-level brackets are telegraphic abbreviations.
+- [x] retry: Verified via `replay.py` and `docs/_replay.py --check` (0 unmarked).
