@@ -1,0 +1,27 @@
+# Le Figaro L. R. G. Personal Notices Series (1879–1882; 9 Notices)
+
+Status: read in part (114 of 125 cipher words exact = `91.2%` across 9 notices under one unified counting convention; `outcome.method: read from existing decipherment`).
+
+## 1. Series consolidation & prior work
+- Consolidates the 9 L. R. G. notices (`5849`, `5851`, `5853`, `5856`, `5862`, `5863`, `5566`, `5740`, `5741`; superseding `#2861`–`#2865`, `#2867`–`#2868`, `#2879`, `#2892`) into one folder per `#2495` point 5.
+- **Prior solution:** Daniel Navarro Leiva published the L. R. G. key and readings on 6 Dec 2026 (`Dani-Navarr0/Ciphers`, pointed to in `#2435`). All 9 notices use `outcome.method: read from existing decipherment`; Didier Müller's crops are linked with SHA-256 in `sources.tsv` and not republished (`crops/` removed).
+- **Transcription improvement on cat. 5849:** The 3rd sign on Didier Müller's crop is the letter `l` (*mal compris*), improving on Navarro Leiva's digit `1` (*m'as-tu compris?*).
+
+## Remaining gaps
+- Printer's slips, encoder habits, and supplied endings across `5851`, `5853`, `5862`, `5863`, `5740`, `5741` - blocker: too-short; all passages are read in sense, with marked corrections counted as holes under one series convention.
+
+## Transcription doubts
+- `l` vs `1` (cat. 5849, 3rd sign) - read: printed `l` (*mal compris*; Navarro Leiva reads `1`); checked: image, decode, Navarro Leiva.
+- `47c1ch85` (cat. 5851) - read: `Arc[a]chon` (printed digit `1`, encoder's slip for `4`, transcribed as printed and marked in replay); checked: image, decode, Navarro Leiva.
+- `9` for `q` (cat. 5853 `que` and cat. 5862 `inquiète`) - read: encoder's habit of writing `Q` with the digit for `U` (not a typesetter's confusion); checked: image, decode, Navarro Leiva.
+- `306b921` (cat. 5862) - read: `[h]uit` (worn printed `b` with closed bowl on crop; Navarro Leiva reads `b`, transcribed as printed and marked `b->h` in replay); checked: image, decode, Navarro Leiva.
+- `d6o4` and `f92` (cat. 5740) - read: `de [l]a` (`o` printed for `0`) and `foi[s]` (missing final `3`), marked as printer's slips rather than adding `o = l` to `key.tsv`; checked: image, decode, Navarro Leiva.
+
+## Escalation
+- [x] siblings: grouped all 9 L. R. G. notices (1879–1882: `5849`, `5851`, `5853`, `5856`, `5862`, `5863`, `5566`, `5740`, `5741`) into `targets/figaro1879lrg/notices/`.
+- [x] clear-pages: checked printed headers (`L. R. G.`, `M`, `C`) and dates on Didier Müller's crops (`sources.tsv`).
+- [x] known-keys: applied Daniel Navarro Leiva's published L. R. G. table (`key.tsv`, without printer-slip additions) across all 9 notices.
+- [x] print: checked `Dani-Navarr0/Ciphers` (6 Dec 2026) and `#2435` (`PRIOR_ART.md`).
+- [x] key-rebuild: verified unified mechanical replay (`replay.py`, `docs/_replay.py figaro1879lrg --check`) across all 9 notices.
+- [x] retry: reconciled word counts (5740 = 19 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
+- [n/a] physical: all 9 notices are legible on the linked crops and read in full in sense.
