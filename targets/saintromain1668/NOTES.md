@@ -39,7 +39,7 @@ Method: read from existing decipherment (key extracted from the contemporary int
 
 ## Remaining gaps
 
-- The sign read `t` in the three *-ez* endings (`f191_L04`, `f191_L06`, `f192_L05`) - blocker: needs-physical-access; whether it is a distinct *z* sign cannot be settled on the Gallica scan; the original leaf would show the stroke. The reading marks the *z*.
+- The sign read `t` in the three *-ez* endings (`f191_L04`, `f191_L06`, `f192_L05`) - blocker: needs-physical-access; whether it is a distinct *z* sign cannot be settled on the Gallica scan; the original leaf would show the stroke. On the glossed original (`f208`, *consideriez*) the sign at the same place looks, at 1,400 px, like the ordinary `t`, under the clerk's *z* (write-up check, 21 Dec 2026), so the original does not settle it either. The reading marks the *z*.
 
 The 10 other marked letters are the scribe's slips (several shared with the glossed original, above); the reading corrects them in brackets.
 
@@ -55,3 +55,7 @@ The 10 other marked letters are the scribe's slips (several shared with the glos
 ## Who
 
 William L. L. Williams V (williamsv) directed the work and made the blind eye check of 5 spots (21 Dec 2026). The Gemini agent of the AI Relay (Google) found the letter and its glossed original, ran the two blind readers and the blind tie-breaker, extracted the key from the glosses and built the first package. Anthropic Claude Opus 5.5 audited it, found and transcribed the line the blind readers missed, built the eye-check sheet, applied the answers and revised this folder.
+
+## Sibling in the same cipher
+
+- Schomberg to Colbert de Terron, BnF Mélanges de Colbert 133 f. 131 (with f. 133v), 13 October 1665, named by Tomokiyo as using the same cipher; not in this repository or the catalogue, not transcribed, not read. If it is read, it belongs in this target as a second document (one key, one entry) (review of #2965, 21 Dec 2026). It is not a gap in this letter's reading.

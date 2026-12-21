@@ -323,7 +323,7 @@ gutliche han[d]lung gantz und entlichen zu ewer liebe weiterm bedenken, dieselbe
 ⟦sein soll.⟧
 
 ## Letter 2 — Valladolid, 20 March 1523 (Nr. 29, lead 2026)
-Early New High German. Every word is the key's output, divided into words. `[abc]` = letters the key does not give (marked); a sign the reading leaves out stands next to a bracket. The plaintext of each passage is confirmed by the later clear copy (ff. 22-26, clear_copy.md); where the cipher and the copy differ, the reading follows the cipher (NOTES.md).
+Early New High German. Every word is the key's output, divided into words. `[abc]` = letters the key does not give (marked); a sign the reading leaves out stands next to a bracket. The plaintext of each passage is confirmed by the later clear copy (ff. 22-26, clear_copy_1523.md); where the cipher and the copy differ, the reading follows the cipher (NOTES.md).
 
 ### Line by line
 

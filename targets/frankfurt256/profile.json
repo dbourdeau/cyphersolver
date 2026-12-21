@@ -118,6 +118,12 @@
    ],
    "what": "After D. Bourdeau's review: the signature on f. 55v checked at full size (הקטן אליעזר בן שמואל ז״ל, same-looking hand, note dated Tammuz [5]319), so the keyword is very probably the writer's own name; dates given in the Julian calendar; note 2 read as 'that is, the night of Monday, 2[8/9] Adar I'; Raspe 2016 and 2006, DECODE and Tomokiyo added to PRIOR_ART.md.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2715, AI agent review): library IIIF info.json gives the native scan size 1640x2316 (the 2000-px copy is upscaled; no better image online, block 1 word 2 stays illegible); reading graded A and recorded; project 'new cipher' credit for catalogue 3700 added.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -154,6 +160,11 @@
     "date": "2026-12-21",
     "note": "Daniel Bourdeau's review pointed to the Raspe literature, the signature 'Eliezer ben Samuel' on f. 55v, the Julian dates and the day of note 2.",
     "source": "review of PR #2715"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 3700 (NLI Ktiv search, 23 Nov 2026)"
    }
   ],
   "contribution": [
@@ -186,7 +197,13 @@
     "holes": 1,
     "floor_used": true,
     "read_share": 0.875,
-    "summary": "Eliezer ben Samuel's private record, in cipher, that his wife went to the mikveh (ritual immersion), on dates in February 1560 and October 1563 (Julian), with a third note 'my wife was ...'."
+    "summary": "A private record in cipher, very probably by Eliezer ben Samuel, of his wife's ritual immersion: a first note of 6 February 1560 reads 'my wife was ...' (its last word not read), and notes of 25/26 February 1560 and 21 October 1563 (Julian) say 'she went to the house of immersion' (the mikveh).",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2715 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Decoded with the manuscript's own f. 54v table and the keyword Eliezer (the writer's name, signed on f. 55v); our own decode matched decryption.txt; plain Hebrew phrases fit the clear dates and the calendar; one word left open under a descender."
+    }
    }
   ]
  }

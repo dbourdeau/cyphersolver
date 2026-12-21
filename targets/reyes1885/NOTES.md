@@ -17,7 +17,7 @@ Status: read in part (71 of 98 cipher words read across four 1885 codebook teleg
 - **Cervantes two-digit cipher (`DLI.2.333.1`):** separate 2-digit key; `scripts/replay_1446.py` measures **64/110 held-out digits (58.2%)** and 2 cipher words read (*aprehendasele*, *aprehenderlo*).
 
 ## Remaining gaps
-- Open 1885 codebook groups absent from `targets/diaz1886/KEY_FROZEN.tsv` (`1446`, ``, `3689`, `11448`, `454`, `6369`, `4945` in `2.283.1`; `11400`, `2558`, `571`, `2657`, `5335`, `3148`, `2527`, `5280`, `11725`, `7261`, `12036` in `2.292.1`; `11754`, `164`, `1144`, `4061`, `1232`, `9503`, `1900`, `2311` in `2.299.1`) - blocker: no-key-material; these 4- and 5-digit groups do not appear in the 1886 frozen key and require additional 1885 Reyes–Díaz cipher/clear pairs.
+- Open 1885 codebook groups absent from `targets/diaz1886/KEY_FROZEN.tsv` (`1446`, `3689`, `11448`, `454`, `6369`, `4945` in `2.283.1`; `11400`, `2558`, `4548`, `571`, `2657`, `5335`, `3148`, `2527`, `5280`, `11725`, `7261`, `12036` in `2.292.1`; `11754`, `164`, `1144`, `4061`, `1232`, `9503`, `1900`, `2311` in `2.299.1`) - blocker: no-key-material; these 4- and 5-digit groups do not appear in the 1886 frozen key and require additional 1885 Reyes–Díaz cipher/clear pairs.
 - Cervantes two-digit telegram `DLI.2.333.1` (only 2 cipher words read; 64/110 held-out digits = 58.2%) - blocker: no-key-material; different 2-digit key from the 1885 Reyes codebook with limited parallel clear text.
 
 ## Transcription doubts

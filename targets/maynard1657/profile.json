@@ -121,6 +121,12 @@
    ],
    "what": "After D. Bourdeau's review: all of Maynard's letters in Birch VI-VII found on British History Online read for code numbers; only 29 Jan 1657 (VI pp. 4-5) has any (158, 160, 282), consistent with 158 = Cadiz but not settling it and giving no letter numbers. DECODE and Tomokiyo checked. Count unchanged.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2713, AI agent review): sibling letters in Birch VI pp. 1-14 checked on BHO (29 Jan 1657 letter: 158 and 282 unnamed, count stays 2 of 4); reading graded B and recorded; project 'new cipher' credit for catalogue 4724 added.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -149,6 +155,11 @@
     "date": "2026-12-18",
     "note": "William L. L. Williams V, with Google Gemini (reading, later letters) and Anthropic Claude (checks against Birch, name test).",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 4724 (Birch VI pp. 48-50, print sweep)"
    }
   ],
   "contribution": [
@@ -190,7 +201,13 @@
     "cipher_words": 4,
     "holes": 2,
     "read_share": 0.5,
-    "summary": "Maynard sends an English merchant of sixteen years' standing in Cadiz, Nathaniel Bucer, with his earlier agent on a Dutch ship to Cadiz, to set up an informer there; Blake later refused to let him into the blockaded port."
+    "summary": "Maynard sends his earlier agent and an English merchant, {Nathaniel} Bucer, who had lived sixteen years there, on a Dutch ship to a place written 158, probably Cadiz, to make an agreement with a friend; he means to settle Bucer in the Algarve afterwards. In April Blake would not let Bucer go into Cadiz.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2713 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Bucer (twice) fixed by Maynard's clear letters of Mar and Apr 1657 (Birch VI pp. 118, 210); Nathaniel probable from the repeat pattern, the only fit among 172 names; 158 = Cadiz probable from context, its two other uses (29 Jan 1657) consistent but unnamed."
+    }
    }
   ]
  }

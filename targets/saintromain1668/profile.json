@@ -73,7 +73,7 @@
         "places",
         "titles"
       ],
-      "unread_groups": 2
+      "unread_groups": 0
     },
     "nulls": {
       "present": false
@@ -140,6 +140,18 @@
       "kind": "verification",
       "what": "Claude audit: compared the frozen transcription with the page line by line and found that both blind readers had skipped the sixth line of f. 116v (25 tokens), which an earlier draft had taken for a copyist's eyeskip; transcribed it and added it. W. Williams's blind eye check settled 5 doubtful groups (two changed: 90:, 53: 4:). Replay 149/167 words exact, 0 unmarked; every token now has a value.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2965, AI agent review): f. 116v lines L01, L02 and L06 checked group by group against the native scan (openapi.bnf.fr f191); outcome.texts holes corrected 0 -> 18 (149 of 167); reading graded A and recorded; Schomberg sibling (Melanges de Colbert 133 f. 131) noted as open.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Write-up check: the three -ez places compared on the glossed original (Gallica f208, 1,400 px crop of the consideriez line); the sign there looks like the ordinary t under the clerk's z, so the scan does not settle whether it is a distinct z sign. Profile brought in line with NOTES (no open codes after the eye check; control z = 6.95 as in control_out.txt); the Schomberg sibling moved out of the gap list into its own NOTES section.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -148,7 +160,7 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "method_basis": "Key extracted directly from the contemporary interlinear French decipherment on the original letter in the same volume (BnF Mélanges de Colbert 149, ff. 126v–127r, Gallica f208–f209), consulted after freezing the blind transcription of the bare duplicate ff. 116v–117r.",
-    "key_evidence": "Contemporary interlinear glosses on BnF Mélanges de Colbert 149, ff. 126v–127r (f208–f209), corroborated by null-key Monte Carlo trigram control (control_out.txt, z = 6.54, p < 0.001).",
+    "key_evidence": "Contemporary interlinear glosses on BnF Mélanges de Colbert 149, ff. 126v–127r (f208–f209), corroborated by null-key Monte Carlo trigram control (control_out.txt, z = 6.95, p < 0.001).",
     "contribution": [
       "transcription"
     ],
@@ -157,9 +169,9 @@
     "fraction_read_source": "docs/_replay.py saintromain1668: 149 of 167 words exactly as the key gives them (0.892; 92.2% with declared dr polyphony); 528/544 units exact.",
     "fraction_read": 0.892,
     "codes_open": {
-      "open": 2,
+      "open": 0,
       "total": 39,
-      "tokens_open": 2
+      "tokens_open": 0
     },
     "verification": [
       "contemporary decipherment",
@@ -205,9 +217,15 @@
         "state": "read in part",
         "language": "French",
         "cipher_words": 167,
-        "holes": 0,
+        "holes": 18,
         "read_share": 0.892,
-        "summary": "Saint-Romain tells Colbert that a minister like him would give Portugal ample revenue and strength through its overseas conquests, and that French warships in the Tagus and Villars's declaration at Madrid have won admiration even from pro-Spanish Portuguese."
+        "summary": "Saint-Romain tells Colbert that a minister like him would give Portugal ample revenue and strength through its overseas conquests, and that French warships in the Tagus and Villars's declaration at Madrid have won admiration even from pro-Spanish Portuguese.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2965 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Key taken entry by entry from the clerk's interlinear decipherment of the original (ff. 126v-127r); 149 of 167 words exact, 13 one-letter marks (scribe's slips and three -ez endings); the French reads as sentences; three lines of f. 116v checked against the scan, including the line the blind readers missed."
+        }
       }
     ],
     "key_file": "key.tsv",

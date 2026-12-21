@@ -30,11 +30,15 @@
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/283/1/DLI.2.283.1.0001.jpg",
         "notes": "Transcribed directly from CEHM scan."
+      },
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
       }
     },
     {
       "id": "DLI.2.292.1",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.292.1",
       "date": "12 Nov 1885",
       "year": 1885,
@@ -58,6 +62,10 @@
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/292/1/DLI.2.292.1.0001.jpg",
         "notes": "Transcribed directly from CEHM scan; header year 1885 excluded from token count."
+      },
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
       }
     },
     {
@@ -86,6 +94,10 @@
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/299/1/DLI.2.299.1.0003.jpg",
         "notes": "Transcribed directly from CEHM scan (page 3 holds the telegram text)."
+      },
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
       }
     },
     {
@@ -114,6 +126,10 @@
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/333/1/DLI.2.333.1.0001.jpg",
         "notes": "Separate Cervantes 2-digit homophonic cipher (1..86); 110 two-digit groups across 8 runs."
+      },
+      "places": {
+        "from": "Saltillo",
+        "to": "Monterrey"
       }
     },
     {
@@ -149,7 +165,7 @@
       "id": "DLI.3.409.1",
       "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI (Bernardo Reyes), DLI.3.409.1 (cat. 10747)",
-      "date": "1885-11-27",
+      "date": "27 Nov 1885",
       "year": 1885,
       "country": "Mexico",
       "language": "Spanish",
@@ -172,6 +188,11 @@
         "by": "llm from images",
         "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/3/409/1/DLI.3.409.1.0001.jpg",
         "image_quality": "good"
+      },
+      "route": "Bernardo Reyes (Monterrey) to Porfirio Díaz (Mexico City)",
+      "places": {
+        "from": "Monterrey",
+        "to": "Mexico City"
       }
     }
   ],
@@ -217,7 +238,7 @@
       "Google Gemini / Anthropic Claude (visual transcription, parallel alignment)"
     ],
     "first_date": "2026-12-18",
-    "last_date": "2026-12-18"
+    "last_date": "2026-12-21"
   },
   "solution": [
     {
@@ -247,6 +268,18 @@
       ],
       "what": "Reconstructed key_1885.tsv and key_cervantes_2digit.tsv from parallel translations; decoded 31/85 cipher words across the three 1885 codebook telegrams (DLI.2.283.1 10/19 = 52.6%, DLI.2.299.1 15/33 = 45.5%, DLI.2.292.1 6/33 = 18.2%) and 2 words (aprehendasele, aprehenderlo) of DLI.2.333.1.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2670, AI agent review): NOTES gap list repaired (empty backticks removed, 4548 added to 2.292.1); an and ne in 2.299.1 made to agree between reading.md and translation.md; the four reading reviews recorded.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Write-up: profile brought in line with NOTES and the reading (DLI.2.292.1 read in part, 21/33 words; DLI.3.409.1 date and route; places for the atlas). The page covers the four 1885 codebook telegrams only: the Cervantes telegram DLI.2.333.1 is a different key (one key, one entry) and stays open in catalogue 1446, and DLI.4.649.1 belongs to the 1886 table (diaz1886). No CEHM image reproduced (rights reserved); the page links the scans.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -315,6 +348,12 @@
     "texts": [
       {
         "doc": "DLI.2.283.1",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2670 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "12/19 words; every read word agrees with the parallel clear minute DLI.2.283.2; 7 holes are groups absent from the 1886 key."
+        },
         "label": "Reyes to Díaz, Monterrey, 10 Nov 1885",
         "transcription": "texts/DLI.2.283.1.txt",
         "decryption": "decryption.txt",
@@ -329,6 +368,12 @@
       },
       {
         "doc": "DLI.2.299.1",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2670 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "25/33 words; sentences build around 8 holes; shift values checked against diaz1886 KEY_FROZEN; two clauses stay telegraphic word-for-word."
+        },
         "label": "Reyes to Díaz, Monterrey, 13 Nov 1885",
         "transcription": "texts/DLI.2.299.1.txt",
         "decryption": "decryption.txt",
@@ -343,6 +388,12 @@
       },
       {
         "doc": "DLI.2.292.1",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2670 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "21/33 words; sentences build around 12 holes; read words rest on 1885 pairs and the 1885/1886 shift law, each shift checked against diaz1886 KEY_FROZEN; no clear copy."
+        },
         "label": "Reyes to Díaz, 12 Nov 1885 (DLI.2.292.1)",
         "transcription": "texts/DLI.2.292.1.txt",
         "decryption": "decryption.txt",
@@ -379,6 +430,12 @@
       },
       {
         "doc": "DLI.3.409.1",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2774 and #2670 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "All 13 codes agree with Reyes's boxed clear draft directly above on DLI.3.409.1 image 1; the two words he revised (Gobernador, ocurso) are confirmed on other sheets and by the 1885/1886 per-letter shift."
+        },
         "label": "Reyes to Díaz, 27 Nov 1885 (cat. 10747, folded from #2774)",
         "transcription": "texts/DLI.3.409.1.txt",
         "decryption": "decryption.txt",

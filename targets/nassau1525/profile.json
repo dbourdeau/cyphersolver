@@ -58,7 +58,7 @@
      "separate folio",
      "interlinear"
     ],
-    "source": "Contemporary glossed decipherment (images 024-025), a later clear copy of the whole letter (fols. 22-26) and the postscript's clear text (fol. 29), in the same file (clear_copy.md).",
+    "source": "Contemporary glossed decipherment (images 024-025), a later clear copy of the whole letter (fols. 22-26) and the postscript's clear text (fol. 29), in the same file (clear_copy_1523.md).",
     "partial": false
    },
    "length": {
@@ -240,6 +240,12 @@
    "kind": "verification",
    "what": "Combined the 1523 letter (PR #2817) into this target with one key.tsv after the review of 20 Dec 2026; replay over both letters 867 of 905 words exact (95.8%), 0 unmarked; control over both letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2795, AI agent review): replay over both letters (867 of 905 exact, 0 unmarked) and control.py (0 of 2000 shuffled keys at or above the real key) rerun; both letters graded B and recorded; the file name clear_copy.md corrected to clear_copy_1523.md in NOTES, reading.md and this profile; project 'new cipher' credit added.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -268,6 +274,11 @@
     "date": "2026-12-21",
     "note": "William L. L. Williams V, with Google Gemini (location of the ciphers, glosses and clear copies; first keys and transcriptions) and Anthropic Claude (transcriptions by shape and blind, clear copies, key rebuild and check, reading, control); image checks by W. Williams.",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 561 (Archivportal-D sweep) and lead 2026 (vetting, 3 Nov 2026)"
    }
   ],
   "contribution": [
@@ -311,7 +322,7 @@
     "detail": "it repeats the cipher passages with their plaintext and would check the key sign by sign."
    },
    {
-    "item": "1523 letter: clear_copy.md is a first-pass reading by one reader",
+    "item": "1523 letter: clear_copy_1523.md is a first-pass reading by one reader",
     "blocker": "workable",
     "detail": "a palaeographer's check of the [?] words."
    }
@@ -331,7 +342,13 @@
     "cipher_words": 648,
     "holes": 27,
     "reading_section": "## Letter 1",
-    "contemporary": "clear_copy.txt"
+    "contemporary": "clear_copy.txt",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2795 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Replay reproduces 620 of 648 words (95.7%), every difference marked; the German reads as sentences and agrees with the contemporary clear copy (ff. 128r-129r); block 1 seen on Arcinsys frame 128, signs not checked one by one by the reviewer."
+    }
    },
    {
     "doc": "hhstaw-170iii-29-1523",
@@ -347,7 +364,13 @@
     "cipher_words": 257,
     "holes": 10,
     "reading_section": "## Letter 2",
-    "contemporary": "clear_copy_1523.md"
+    "contemporary": "clear_copy_1523.md",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2817 and #2795 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Replay reproduces 247 of 257 words (96.1%), every difference marked; the German reads as sentences and agrees with the clear copy (fols. 22-26); the file's own glossed decipherment (images 024-025) was not transcribed; signs not checked one by one by the reviewer."
+    }
    }
   ],
   "human_check": {

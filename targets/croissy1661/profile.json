@@ -10,6 +10,10 @@
    "year": 1661,
    "country": "France",
    "route": "Rome -> Paris (Croissy -> Mazarin)",
+   "places": {
+    "from": "Rome",
+    "to": "Paris"
+   },
    "language": "French",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -42,6 +46,10 @@
    "year": 1661,
    "country": "France",
    "route": "Rome -> Paris (Croissy -> Colbert / Mazarin)",
+   "places": {
+    "from": "Rome",
+    "to": "Paris"
+   },
    "language": "French",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -74,6 +82,10 @@
    "year": 1661,
    "country": "France",
    "route": "Rome -> Paris (Croissy -> Jean-Baptiste Colbert)",
+   "places": {
+    "from": "Rome",
+    "to": "Paris"
+   },
    "language": "French",
    "pages": 4,
    "cleartext_in_document": "interspersed",
@@ -106,6 +118,10 @@
    "year": 1661,
    "country": "France",
    "route": "Rome -> Paris (Croissy -> Cardinal Mazarin)",
+   "places": {
+    "from": "Rome",
+    "to": "Paris"
+   },
    "language": "French",
    "pages": 4,
    "cleartext_in_document": "interspersed",
@@ -166,7 +182,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes the DE=91 key chart for this correspondence, names f.130, f.135 and f.138 as readable with it and quotes their opening words; the original of letter 1 (fols. 121r-125v) carries a contemporary interlinear decipherment.",
+   "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm) publishes the DE=91 key chart for this correspondence, names f.130, f.135 and f.138 as readable with it and quotes their opening words; the original of letter 1 (fols. 121r-125v) carries a contemporary interlinear decipherment. Found: Tomokiyo's chart before the attempt; the letter-1 interlinear decipherment after the reading (pointed out in the review of 20 Dec 2026, read 21 Dec 2026), so 'found' holds for the chart only.",
    "found": "before attempt",
    "used": true
   },
@@ -287,6 +303,12 @@
    "kind": "reading",
    "what": "Combined the four letters in one target with one key.tsv; replay 715 of 742 words exact (96.4%), 0 unmarked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2822, AI agent review): replay (715 of 742 exact, 0 unmarked) and control (0 of 1000 shuffles, z 8.21) rerun; letter 1 graded A, letters 2-4 B, recorded; prior_solution note now says the letter-1 decipherment was found after the reading; 'pointer' credit for the glossed original added.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -320,7 +342,13 @@
     "summary": "Croissy reports to Mazarin (10 Jan 1661) Cardinal d'Este's view that the Duke of Modena should hold to his claims against the Pope, by force if need be, and that Spain will not back Modena while at war with Portugal.",
     "cipher_markup": "**",
     "reading_section": "## Letter 1 ",
-    "contemporary": "contemporary_letter1.md"
+    "contemporary": "contemporary_letter1.md",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2822 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Compared word by word with the clerk's interlinear decipherment of the original (fols. 124r-125r); agrees except marked supplied letters and two abbreviations; the original's cipher corrected two blind readings."
+    }
    },
    {
     "doc": "letter2",
@@ -333,7 +361,13 @@
     "language": "fr",
     "summary": "Croissy (Rome, 10 Jan 1661) reports Pope Alexander VII's illness, Cardinal de Retz's agents in Rome meeting Cardinal Chigi, and a papal letter to Retz regretting his 'persecution'.",
     "cipher_markup": "**",
-    "reading_section": "## Letter 2 "
+    "reading_section": "## Letter 2 ",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2822 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "103 of 106 words as the key gives them; the French reads as sentences (the Pope's illness, Chigi and Retz's agents); Tomokiyo's DE=91 key."
+    }
    },
    {
     "doc": "letter3",
@@ -346,7 +380,13 @@
     "language": "fr",
     "summary": "Croissy (Rome, 17 Jan 1661) writes to his brother Jean-Baptiste Colbert about his strained coordination with Cardinal Antoine Barberini and the French ambassador on the Parma and Castro affair, notes that the bull of incameration of Castro is not yet published, and reports the Sub-Datary's procedural stalling of the Abbey of Saint-Vaast d'Arras.",
     "cipher_markup": "**",
-    "reading_section": "## Letter 3 "
+    "reading_section": "## Letter 3 ",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2828 and #2822 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "225 of 229 words as the key gives them; the French reads as sentences (Castro, Barberini, Saint-Vaast); key values for the added codes from glossed DE=91 leaves."
+    }
    },
    {
     "doc": "letter4",
@@ -359,7 +399,13 @@
     "language": "fr",
     "summary": "Croissy (Rome, 17 Jan 1661) reports to Cardinal Mazarin that Cardinal d'Este advises against pressing the Duke of Modena's 4-million-ecu claim against the Apostolic Chamber while Spain is tied up in the Portuguese war and Alexander VII is cool toward France, and relays d'Este's critique of Brienne's conference with the Nuncio on Artois and Roussillon benefices alongside Cardinal Grimaldi's mediation on La Trinite-du-Mont.",
     "cipher_markup": "**",
-    "reading_section": "## Letter 4 "
+    "reading_section": "## Letter 4 ",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2894 and #2822 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "197 of 205 words as the key gives them; the French reads as sentences (d'Este on Modena, Artois and Roussillon); original of this duplicata not found in f311-f351."
+    }
    }
   ],
   "notes": "Four letters in one key, combined from PRs #2822, #2828 and #2894 after the maintainer review of 20 Dec 2026. Replay: 715 of 742 words exact (96.4%), 0 unmarked. Codes 129, 364, 368, 371, 388 and 418 have no gloss and stay open; letter 1 was compared with its contemporary decipherment.",
@@ -381,6 +427,11 @@
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "interlinear glosses on DE=91 leaves of Baluze 178, and the decipherment of letter 1's original (fols. 121r-125v)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "the glossed original of letter 1, fols. 121r-125v (review of #2822)"
    }
   ],
   "key_file": "key.tsv",

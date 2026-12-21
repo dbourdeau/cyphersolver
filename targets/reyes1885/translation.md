@@ -30,11 +30,11 @@ English translation of the four 1885 Reyes–Díaz telegrams (71/98 cipher words
 
 > November 13, 1885. Mr. President:
 >
-> In my letter dated the 9th I told you that `[11754]` had given **instructions** to a **general** = **Cisneros**, and that from his **conduct** one would deduce the **instructions** given by the **other**. Well then, I have **news** that `[ci-s-164-ro-s]` *[= Cisneros]* `[an]` `[1144]` preparing a `[4061]` and already **sent** `[1232]` to him. If he brings **armed people**, I shall proceed **immediately** **against** **him**.
+> In my letter dated the 9th I told you that `[11754]` had given **instructions** to a **general** = **Cisneros**, and that from his **conduct** one would deduce the **instructions** given by the **other**. Well then, I have **news** that `[ci-s-164-ro-s]` *[= Cisneros]* **an** `[1144]` preparing a `[4061]` and already **sent** `[1232]` to him. If he brings **armed people**, I shall proceed **immediately** **against** **him**.
 >
 > In `[9503]` the **opposition** intend to `[1900]` the **authority**. If allowed, this **opposition** will **finish** this **government**.
 >
-> I **judge** it **bad** `[2311]` to proceed **fully** against the **people** `[ne]` of **Lampazos**.
+> I **judge** it **bad** `[2311]` to proceed **fully** against the **people** **ne** of **Lampazos**.
 >
 > I await your kind reply to yesterday's telegram.
 
