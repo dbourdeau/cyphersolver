@@ -9,7 +9,7 @@ about 33 lines, "Padişaha sunulan farsça övgü"). Both use one monoalphabetic
 letters, written right to left. Örs printed the key and the Persian plate and withheld the Persian reading
 ("Farsça vesikanın okunmasını, merak edenlerin kendilerine bırakıyorum"). Shelfmark not printed (now presumably BOA
 TS.MA.e); date unknown (Örs wonders about Mustafa III). Found in the BOA sweep of 2 Dec 2026,
-`research/sweep_2026-12-02_boa/` (README there holds the full record; `candidates.json` holds the lead row).
+`research/sweep_2026-12-02_boa/` (README there holds the full record; `candidates.json` holds the lead row, merged as lead 11394 on 20 Dec 2026).
 
 `sweep_2026-11-28_topkapi` row 13 records both scrolls as a known decipherment: true of no. 1 only.
 

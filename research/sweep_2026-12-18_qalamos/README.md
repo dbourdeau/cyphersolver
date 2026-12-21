@@ -66,5 +66,22 @@ Hs. or. 1070, Sachau 163). Sprenger 1605 and Minutoli 179 were already candidate
 ## Next
 
 1. Gotha A 2094 ff. 1v-2r: open in Chrome after the user clears the Jena check, then view the two pages.
-2. Read the remaining term sets above (geheime, secret, unbekannte, Brillenbuchstaben; unleserlich only with a second term).
+2. ~~Read the remaining term sets~~ done 19 Dec (below). Left: unleserlich (437) and unidentified (2,628), only with a second term.
 3. The Berlin rows have no public images; per the project rule, no image requests. They stay catalogue-only leads.
+
+## Second-tier terms (19 Dec 2026)
+
+Same route. geheime, secret, unbekannte, Abjad, aqlam / الأقلام and Brillenbuchstaben: 235 manuscript records, every
+record page read for the term in context (one request at a time, 250 ms apart), Chinese, Javanese and Tibetan records set
+aside. **No new lead.** What the hits are:
+
+- "Secret power of letters" (geheime Buchstabenkräfte, asrār al-ḥurūf): letter-magic treatises, al-Būnī and others
+  (Wetzstein II 1539, 1198, 1704; Petermann I 694; Sprenger 869; Landberg 587; Glaser 150; Cod. orient. 460).
+- Ṣafanāfī's treatise on numeral secret script (Leipzig, 862/1457-58): already in the first pass.
+- *Shawq al-mustahām fī maʿrifat rumūz al-aqlām* (Ibn Waḥshiyya's alphabets): Munich Cod.arab. 789, Berlin Ms. or. fol. 708.
+  Alphabet tables, not ciphertext; the treatise is published (Hammer 1806).
+- Javanese *aksara buda* list "for secret writing" (Ms. or. quart. 2126): not Arabic script, a sign list.
+- Abjad: chronograms, verse numbering in Sanaa Qurʾān fragments, abjad-ordered dīwāns, raml notes.
+- Brillenbuchstaben (63): the seven magical "spectacle letters" as dividers or seals, nearly all on Ethiopian protective
+  scrolls (Kriss collection) and Arabic amulet books. Ms. orient. A 780 (secret alphabets among magic) was in the first pass.
+
