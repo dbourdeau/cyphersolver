@@ -548,7 +548,7 @@
     "location": [
      "printed edition"
     ],
-    "source": "Forbes ii 122",
+    "source": "Forbes ii 122-123 (the letter begins on 122, the cipher passage is on 123)",
     "partial": false
    },
    "length": {
@@ -950,7 +950,8 @@
    "kind": "verification",
    "what": "Status set to 'read in part, open avenues' (README Conventions, 9 Dec 2026): 1747 of 1817 counted cipher words read (96.1%), lowest counted letter no. 12 at 86.5%, key evidence DECODE R9261 (key sheet outside the texts); workable gaps on nos. 07 and 10 recorded; page given an Open avenues section.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-20", "kind": "verification", "what": "Maintainer decisions (coordinator, 20 Dec 2026; NOTES): no. 15 counted (reading_review B; read in part, 38 of 45, 0.844); no. 09 counted under the short-text floor (3 cipher words, 0 holes, read); no. 10 checked for a reading_review grade: none of its own, the target-level review is C and the v3 check found its runs do not build sentences, so it stays decoded, not read and out; no. 07 stays out (reading omits stretches, not measurable); no. 08 set to the tool's count, 114 of 126 (0.905). Strict count 1747 of 1817 (0.961) -> 1788 of 1865 (0.959); lowest counted letter no. 15 at 84.4%; the open-avenues tier still holds (over 80%, none under 60%). Forbes page of no. 20 checked on the OCR (forbes2.txt): letter begins on ii 122, cipher passage on 123.", "result": "worked"}
  ],
  "outcome": {
   "method": "read with known key",
@@ -961,13 +962,13 @@
    "catalogue correction"
   ],
   "class": "read in part",
-  "fraction_read": 0.961,
+  "fraction_read": 0.959,
   "grades": "unknown",
   "verification": [
    "key confirms",
    "contemporary decipherment"
   ],
-  "notes": "Most passages read; code signs in the hooked-T family read from context. 22 Oct 2026, re-read (batch b03): nos. 01 and 04 aligned with Forbes's italics (Forbes prints the deciphered words in italic) and read; nos. 03, 05, 19, 20 read in their printed sentences; nos. 06, 08, 09, 11, 13, 15-18, 22 re-read on the images (m̄ = marriage, ·∂ = sea, ‖ = i, key-sheet words checked on R9261) and read as the passages themselves, set by the CSP calendar. No. 23 (advertisements, 31 Jan 1562/3) stays decoded, not read: no clear text, unknown signs once each. Single unread signs remain in nos. 08, 11, 15, 16, 17, 18 (no01-no23_reread_log.md). 20 Dec 2026: strict count over the counted letters (read and read in part; nos. 07, 10, 15 and 23 decoded, not read, and no. 09 not prose left out): 1747 of 1817 cipher words read (0.961); before the image re-check of nos. 12 and 14 it was 1733 of 1805 (0.960). With nos. 07, 10 and 15 counted as measured, 0.933, but no. 07's reading omits signed stretches. Class read in part unchanged.",
+  "notes": "Most passages read. Where the dot does not settle a dotted word sign, the word counts as a hole. 22 Oct 2026, re-read (batch b03): nos. 01 and 04 aligned with Forbes's italics (Forbes prints the deciphered words in italic) and read; nos. 03, 05, 19, 20 read in their printed sentences; nos. 06, 08, 09, 11, 13, 15-18, 22 re-read on the images (m̄ = marriage, ·∂ = sea, ‖ = i, key-sheet words checked on R9261) and read as the passages themselves, set by the CSP calendar. No. 23 (advertisements, 31 Jan 1562/3) stays decoded, not read: no clear text, unknown signs once each. Single unread signs remain in nos. 08, 11, 15, 16, 17, 18 (no01-no23_reread_log.md). 20 Dec 2026: strict count over the counted letters (read and read in part; nos. 07, 10, 15 and 23 decoded, not read, and no. 09 not prose left out): 1747 of 1817 cipher words read (0.961); before the image re-check of nos. 12 and 14 it was 1733 of 1805 (0.960). With nos. 07, 10 and 15 counted as measured, 0.933, but no. 07's reading omits signed stretches. Class read in part unchanged. 20 Dec 2026, maintainer decisions (NOTES): no. 15 (reading_review B) and no. 09 (two names, short-text floor) now counted; no. 10 (no own grade, target review C, runs do not build sentences) and no. 07 (reading omits stretches, so not measurable: a project choice) stay out; no. 08 at the tool's 114 of 126. Strict count 1788 of 1865 (0.959); lowest counted letter no. 15 at 84.4%; read in part, open avenues.",
   "credits": [
    {
     "who": "contemporary",
@@ -1146,8 +1147,8 @@
      "date": "2026-10-22",
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 642. Open: four single signs ((2), (11), ẓ, ï). Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 4 words bracketed (1 supplied: [The] Lord of Murray, passage 7 has no article; 3 partly: [?The Earl of] Huntly, passage 14, the first sign is not on the key sheet), 1 replaced (passage 10 \"that way\" -> \"that wise\", .T ξπ9:L); clean 0.913 -> 0.870, stays read."
     },
-    "read_share": 0.912,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 114 words read and 11 holes: […] four times, [The], [?some], [?my] twice, [?marry], and [?The Earl of], which stands for one sign (the key's Earl sign with a doubt, decipher_D.md) and counts as one hole: 0.965 -> 0.912 (114 of 125). Under 95%: read in part. v10_relabel.py gives 0.905 because it sizes [?The Earl of] as three words.",
+    "read_share": 0.905,
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 20 Dec 2026: one figure, the tool's measured count (v10_relabel.measure_detail): 126 cipher words, 12 holes ([…] four times, [The], [?some], [?my] twice, [?marry], and the three words of [?The Earl of], which stands for one sign, the key's Earl sign with a doubt, sized by the tool as three words), 114 of 126 read (0.905). The hand count of 16 Nov 2026 (114 of 125, 0.912, [?The Earl of] as one hole) is replaced by it. Under 95%: read in part.",
     "cipher_words": 126,
     "holes": 12
    },
@@ -1157,11 +1158,21 @@
     "summary": "Smith to Cecil, Valence, 3 Sep 1564: Ninian Cockburn may come into England with Villeroy (CSP vii 650).",
     "transcription": "decipher_D.md",
     "decryption": "decipher_D.md",
-    "state": "not prose",
+    "state": "read",
     "language": "en",
     "reading": "no09_reading.md",
     "translation": "no09_en.md",
-    "note": "Two personal names, not prose (v4 check 23 Oct 2026): the only cipher in no. 09 is 'Nanion Cocborne' and 'Villeros', re-read on the DECODE image with key R9261 (no09_reading.md); the clear letter is not in print, and CSP Foreign vii 650 gives their sentence ('It is possible that Nenion Cocborne may come shortly into England, either with Villeros or of some other errand'). Both names are deciphered; there is no sentence to score, so the entry is labelled not prose rather than read."
+    "note": "Two personal names, not prose (v4 check 23 Oct 2026): the only cipher in no. 09 is 'Nanion Cocborne' and 'Villeros', re-read on the DECODE image with key R9261 (no09_reading.md); the clear letter is not in print, and CSP Foreign vii 650 gives their sentence ('It is possible that Nenion Cocborne may come shortly into England, either with Villeros or of some other errand'). Both names are deciphered; there is no sentence to score, so the entry is labelled not prose rather than read. 20 Dec 2026 (maintainer decision, swarm smith2): counted under the short-text floor (README Conventions, 19 Nov 2026): no rule leaves a two-name text out of the count; 3 cipher words (v10_relabel.measure_text: Nanion Cocborne, Villeros), 0 holes, read (floor_used). It still builds no sentence of its own; CSP Foreign vii 650 gives the sentence the names stand in.",
+    "cipher_words": 3,
+    "holes": 0,
+    "read_share": 1.0,
+    "floor_used": true,
+    "reading_review": {
+     "grade": "B",
+     "by": "Claude Opus 5.5 (swarm smith2)",
+     "date": "2026-12-20",
+     "note": "Two personal names, Nanion Cocborne and Villeros, every sign read with key R9261 on the image (no09_reading.md); they are not a sentence of their own: CSP Foreign vii 650 gives the sentence they stand in ('Nenion Cocborne may come shortly into England, either with Villeros'). Grade B recorded to carry the coordinator's decision (b) of 20 Dec 2026 to count the entry under the short-text floor; a reader who holds that names alone cannot be graded should set it back to 'not prose'."
+    }
    },
    {
     "doc": "10",
@@ -1171,7 +1182,7 @@
     "decryption": "decipher_C.md",
     "state": "decoded, not read",
     "language": "en",
-    "note": "Decoded, not read (v3 check 23 Oct 2026): written out as no10_reading.md from decipher_C.md (62 passages, partial and supplied words marked), it scores 0.745 on explicit holes only when each passage counts as a sentence; scored as the runs of consecutive passages it reads as, 0.345, hole rate 0.175. About 50 passages are firm and follow CSP Foreign vii no. 714 in order, but the runs (Earl Murray; they; Lords; be of the countreband; interrupt this their ...) do not build sentences without the calendar. The original (TNA SP 70) is calendared as 'portions in cipher, deciphered', so a contemporary decipherment exists but was not reached. Keeps its partial reading.",
+    "note": "Decoded, not read (v3 check 23 Oct 2026): written out as no10_reading.md from decipher_C.md (62 passages, partial and supplied words marked), it scores 0.745 on explicit holes only when each passage counts as a sentence; scored as the runs of consecutive passages it reads as, 0.345, hole rate 0.175. About 50 passages are firm and follow CSP Foreign vii no. 714 in order, but the runs (Earl Murray; they; Lords; be of the countreband; interrupt this their ...) do not build sentences without the calendar. The original (TNA SP 70) is calendared as 'portions in cipher, deciphered', so a contemporary decipherment exists but was not reached. Keeps its partial reading. 20 Dec 2026 (maintainer decision, swarm smith2): stays decoded, not read and out of the count. It has no reading_review grade of its own (the target-level review of 22 Oct 2026, research/reading_audit/reviews.json, is grade C), and the v3 check of 23 Oct 2026 found its runs do not build sentences: README Conventions leave out a document that decodes but does not build sentences. Measured as written: 258 of 314 words carried (0.822).",
     "reading": "no10_reading.md"
    },
    {
@@ -1263,8 +1274,8 @@
     "summary": "Smith to Cecil, Narbonne, 7 Jan 1564/5: posts out of Scotland, Mr Beton and Hume by land, by the Cardinal of Lorraine, by sea; the house of Guise earnest in the marriage between the Duke of Guise and the Queen of Scots (CSP vii 916).",
     "transcription": "decipher_D.md",
     "decryption": "decipher_D.md",
-    "state": "decoded, not read",
-    "note": "Decoded, not read: re-read 22 Oct 2026 (no15_reading.md kept as a partial reading) reaches 0.50 clean sentences; five one-off signs open in most passages (no key material: not on the key sheet, each occurs once).",
+    "state": "read in part",
+    "note": "Decoded, not read on 22 Oct 2026 on a clean-sentence score (0.50), which README Conventions say cannot be the verdict. 20 Dec 2026 (maintainer decision, swarm smith2): its reading_review is grade B (builds sentences), so it is counted: read in part, 45 cipher words, 7 holes ([…] four times, [?posts], [?land], [?sea]; v10_relabel.measure_detail: 38 of 45, 0.844). Five one-off signs open (ʒ:, P̄, Γ̈⊓, Ꮚbo, ξ̣): not on the key sheet, each occurs once.",
     "language": "en",
     "reading": "no15_reading.md",
     "translation": "no15_en.md",
@@ -1273,7 +1284,10 @@
      "by": "Claude Opus 5.5",
      "date": "2026-10-22",
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 916. Five single signs open (ʒ:, P̄, Γ̈⊓, Ꮚbo, ξ̣), each once. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 1 replaced (passage 6 \"All the\" -> \"All that\", A: ·T); 0.50 clean (unchanged), stays decoded, not read."
-    }
+    },
+    "cipher_words": 45,
+    "holes": 7,
+    "read_share": 0.844
    },
    {
     "doc": "16",
@@ -1363,7 +1377,7 @@
    {
     "doc": "20",
     "label": "No. 20, Smith to Cecil, 20 Oct 1562 (R9236, f. 140)",
-    "summary": "Smith to Cecil, Poissy, 20 Oct 1562 (Forbes ii 123): Newhaven is not so strong as men take it; in summer they would try to drive the English out with \"a garden of chamillion upon the hill on this side\"; the French works there are not finished.",
+    "summary": "Smith to Cecil, Poissy, 20 Oct 1562 (Forbes ii 122-123): Newhaven is not so strong as men take it; in summer they would try to drive the English out with \"a garden of chamillion upon the hill on this side\"; the French works there are not finished.",
     "transcription": "decipher_E.md",
     "decryption": "decipher_E.md",
     "state": "read",
@@ -1434,7 +1448,7 @@
    }
   ],
   "key_file": "KEY.md",
-  "fraction_read_source": "20 Dec 2026, strict word count (README Conventions: holes by words, sure words only, cipher words only): 1747 of 1817 cipher words read over the letters counted as read or read in part (cipher_words and holes on each outcome.texts entry; v10_relabel.measure_detail, no. 21 by hand). Nos. 07, 10, 15 and 23 (decoded, not read) and no. 09 (not prose) are left out, as the read bar says. Before the 20 Dec image re-check: 1733 of 1805 (0.960). Earlier figure: 0.78 by numbered passages in letters that build sentences (23 Oct 2026). 22 Oct 2026, re-read (batch b03): estimated by numbered cipher passages, since Forbes copied only the cipher stretches and no token counts exist. 23 letters, about 335 passages (01: 13, 02: 32, 03: 16, 04: 58, 05: 12, 06: 2, 07: 1 block, 08: 31, 09: 2, 10: ~62, 11: 12, 12: 3, 13: 2, 14: 12 lines, 15: 7, 16: 10, 17: 27, 18: 5, 19: 6, 20: 4, 21: 6, 22: 7 lines, 23: 4); the 22 letters that read hold about 331 of them, no. 23 (4) does not: about 0.99. Earlier: ~0.45 (reading audit, same day). Verification 3, 23 Oct 2026: nos. 07 (1 block) and 10 (~62 passages) demoted, and no. 15 (7, demoted 22 Oct) taken out as well: about 260 of 334 passages in letters that read = 0.78. Verification 4, 23 Oct 2026: no. 09 (2 passages, two names) relabelled not prose; its names are deciphered and stay counted: 0.78 unchanged.",
+  "fraction_read_source": "20 Dec 2026 (maintainer decisions, NOTES): strict word count (README Conventions: holes by words, sure words only, cipher words only): 1788 of 1865 cipher words read over the twenty counted letters, read or read in part (cipher_words and holes on each outcome.texts entry; v10_relabel.measure_detail, no. 21 by hand, no. 09 by measure_text). Counted since the decisions: no. 15 (45 words, 7 holes; reading_review B) and no. 09 (3 words, 0 holes; short-text floor); no. 08 at the tool's 126 words, 12 holes. Left out: no. 07 (its reading omits stretches of cipher, so it cannot be measured; a project choice, not a rule), no. 10 (decodes but does not build sentences) and no. 23 (decoded, not read). Earlier the same day: 1747 of 1817 (0.961), with nos. 09 and 15 out; before the image re-check of nos. 12 and 14, 1733 of 1805 (0.960). Earlier figure: 0.78 by numbered passages in letters that build sentences (23 Oct 2026). 22 Oct 2026, re-read (batch b03): estimated by numbered cipher passages, since Forbes copied only the cipher stretches and no token counts exist. 23 letters, about 335 passages (01: 13, 02: 32, 03: 16, 04: 58, 05: 12, 06: 2, 07: 1 block, 08: 31, 09: 2, 10: ~62, 11: 12, 12: 3, 13: 2, 14: 12 lines, 15: 7, 16: 10, 17: 27, 18: 5, 19: 6, 20: 4, 21: 6, 22: 7 lines, 23: 4); the 22 letters that read hold about 331 of them, no. 23 (4) does not: about 0.99. Earlier: ~0.45 (reading audit, same day). Verification 3, 23 Oct 2026: nos. 07 (1 block) and 10 (~62 passages) demoted, and no. 15 (7, demoted 22 Oct) taken out as well: about 260 of 334 passages in letters that read = 0.78. Verification 4, 23 Oct 2026: no. 09 (2 passages, two names) relabelled not prose; its names are deciphered and stay counted: 0.78 unchanged.",
   "fraction_read_method": "measured",
   "gaps": [
    {
