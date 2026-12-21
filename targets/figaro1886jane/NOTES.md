@@ -1,6 +1,6 @@
 # Jane cipher notices in Le Figaro, September 1886 (Catalogues #5939 and #5941)
 
-Status: read (232/232 numerical tokens across 2 notices under one shared key; verified from prior Dani-Navarr0/Ciphers readings against the Gallica crops).
+Status: read in part (56/62 words = 90.3% exact in replay; 3 marked single-letter slips per notice exceed the Figaro short-text rule of at most 2; 229/229 units reproduced).
 
 ## Overview
 - **Documents**:
@@ -15,10 +15,21 @@ Status: read (232/232 numerical tokens across 2 notices under one shared key; ve
 - `2 63 13 18 14 11 36 19 53 13 34` (5939 L04, `consolatina`) - read: `consolati[o]n a`; checked: image, decode (author omitted `o` before `n`).
 - `18 71 5 8 17 4` (5941 L02, `sufire`) - read: `[suff] ire`; checked: image, decode (single `f` in ciphertext for *suffire*).
 - `42 13 21 43 11 14 15 44 17` (5941 L02–L03, `enveloper`) - read: `envel [opper]`; checked: image, decode (single `p` in ciphertext for *envelopper*).
-- `4 15 25 13 18` (5941 L03, `epans`) - read: `epans`; checked: image, decode (clearly `15 = p` on the scan; likely intended for *élans* or abbreviated *épanchements*).
+- `4 15 25 13 18` (5941 L03, `epans`) - read: `epans`; checked: image, decode (scan clearly prints `15 = p`, not `11 = l`; retained literally in mechanical replay, likely an authorial slip for *élans* or an abbreviation of *épanchements*).
 - `2 25 17 4 18 4 18` (5941 L04–L05, `careses`) - read: `[caress] es`; checked: image, decode (single `s` in ciphertext for *caresses*).
 
+## Remaining gaps
+- `5939 L02 [pensee]` — single `e` printed for *pensée* (blocker: illegible).
+- `5939 L02 [souffre]` — single `f` printed for *souffre* (blocker: illegible).
+- `5939 L04 consolati[o]n` — `o` omitted in *consolation* (blocker: illegible).
+- `5941 L02 [suff] ire` — single `f` printed for *suffire* (blocker: illegible).
+- `5941 L03 [opper]` — single `p` printed for *envelopper* (blocker: illegible).
+- `5941 L04 [caress] es` — single `s` printed for *caresses* (blocker: illegible).
+
 ## Escalation
-- **Same-key siblings**: Consolidated `#5939` and `#5941` into this single target; no other Jane notices from this September 1886 series were pending.
-- **Original scans**: Checked both Didier Müller Gallica crops (`sources.tsv`); digits are legible throughout.
-- **External solutions**: Checked `Dani-Navarr0/Ciphers` (prior readings credited in `profile.json`).
+- [x] siblings: Consolidated both September 1886 Jane notices (#5939 and #5941) into this folder.
+- [x] clear-pages: Checked both Gallica issues and crops; no cleartext translation accompanies either notice.
+- [x] known-keys: Applied the shared 25-letter shifted alphabet + decade vowel homophone table across both notices.
+- [x] print: Checked Didier Müller index and Dani-Navarr0/Ciphers (prior readings credited).
+- [x] key-rebuild: All 229/229 numerical tokens already decode cleanly; the 6 marked words are authorial/compositor single-letter omissions in the printed French, not missing key values.
+- [x] retry: Re-verified all 6 marked words against both Gallica crops; no further key extension is needed.

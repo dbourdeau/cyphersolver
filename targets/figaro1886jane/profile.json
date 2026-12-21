@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "5939",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Le Figaro, Paris, 1886-09-06, classified notices, Jane; Müller crop 18860906-Jane.jpg",
       "year": 1886,
       "date": "1886-09-06",
@@ -31,7 +31,7 @@
     },
     {
       "id": "5941",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Le Figaro, Paris, 1886-09-08, classified notices, Jane; Müller crop 18860908-Jane.jpg",
       "year": 1886,
       "date": "1886-09-08",
@@ -108,7 +108,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Verified the prior Dani-Navarr0/Ciphers readings for both 1886 Jane notices against the Gallica facsimile crops under one shared structured homophonic numerical key.",
@@ -146,11 +146,11 @@
       {
         "doc": "5939",
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
         "summary": "Je t'aime et vis dans ta pensé[e], mon cœur saigne et souf[f]re de notre séparation à perpétuité. Guéris-toi, sera consolati[o]n à 1925. — Jane.",
-        "read_share": 1.0,
-        "cipher_words": 23,
-        "holes": 0,
+        "read_share": 0.875,
+        "cipher_words": 24,
+        "holes": 3,
         "transcription": [
           "notices/5939/transcription.txt"
         ],
@@ -161,11 +161,11 @@
       {
         "doc": "5941",
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
         "summary": "Le format de ce journal ne peut suf[f]ire à envelop[p]er les élans [épans] de mon cœur, les baisers, les cares[s]es, tous les sentiments de mon amour que j'envoie [à l']Hôtel de Genève à M. A. — Jane.",
-        "read_share": 1.0,
-        "cipher_words": 31,
-        "holes": 0,
+        "read_share": 0.9211,
+        "cipher_words": 38,
+        "holes": 3,
         "transcription": [
           "notices/5941/transcription.txt"
         ],
@@ -177,15 +177,47 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9032,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "All 97 + 135 = 232 numerical tokens mechanically reproduced via replay.py with zero unmarked differences.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "56 of 62 cipher words exact in replay.tsv (6 marked single-letter editorial slips; all 229 units reproduced).",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
       "notes": "docs/_replay.py --check reproduces both notices under shared key.tsv with 0 unmarked differences."
-    }
+    },
+    "gaps": [
+      {
+        "item": "5939 L02 [pensee]",
+        "blocker": "illegible",
+        "detail": "Author/compositor omitted second e in pense (pensée)."
+      },
+      {
+        "item": "5939 L02 [souffre]",
+        "blocker": "illegible",
+        "detail": "Single f printed in soufre (souffre)."
+      },
+      {
+        "item": "5939 L04 consolati[o]n",
+        "blocker": "illegible",
+        "detail": "Author/compositor omitted o in consolatina (consolation à)."
+      },
+      {
+        "item": "5941 L02 [suff] ire",
+        "blocker": "illegible",
+        "detail": "Single f printed in sufire (suffire)."
+      },
+      {
+        "item": "5941 L03 [opper]",
+        "blocker": "illegible",
+        "detail": "Single p printed in enveloper (envelopper)."
+      },
+      {
+        "item": "5941 L04 [caress] es",
+        "blocker": "illegible",
+        "detail": "Single s printed in careses (caresses)."
+      }
+    ]
   }
 }
