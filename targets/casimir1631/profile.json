@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "casimir1631",
-  "title": "Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: polyphonic two-digit letter cipher with a nomenclator in seven French and German dispatches (catalogue 5436, 5437, 5392, 5348, 5349, plus 24 March 1631 Post Scripta 0104R and Relation 0107R / catalogue 453, Riksarkivet R0002222)",
+  "title": "Count Palatine Johan Casimir (Stockholm) to Gustav II Adolf, 1631-1632: polyphonic two-digit letter cipher with a nomenclator in seven French and German dispatches (catalogue 5436, 5437, 5392, 5348, 5349, 453 [R0002222_0107R], plus uncatalogued 24 March 1631 Post Scripta 0104R, Riksarkivet R0002222)",
   "documents": [
     {
       "id": "5436",
@@ -178,9 +178,9 @@
       }
     },
     {
-      "id": "0107R",
+      "id": "453",
       "read": "not read",
-      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/27 (image series R0002222), image 107R (fol. 105r; archive duplicate of catalogue 453, SE/RA/757/36/II/48)",
+      "shelfmark": "Stockholm, Riksarkivet, Skrivelser till Gustav II Adolf, SE/RA/1133/1133.07/27 (image series R0002222), image 107R (fol. 105r; primary witness of the 24 March 1631 German finance report whose duplicate copy in Strödda historiska handlingar, SE/RA/757/36/II/48, is catalogue 453)",
       "date": "Stockholm, 24 Mar 1631",
       "year": 1631,
       "country": "Sweden",
@@ -391,7 +391,7 @@
       "result": "partial"
     }
   ],
-  "outcome": {
+  "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "Polyphonic two-digit key: the pre-registered held-out test of frozen Key K5 (verification/MESURE-K5-0104-0107.out) is the validation and ended OVERALL VERDICT: FAIL (combined S_seg 0.792 vs 0.85 bar; 17th-c LM Viterbi passed both languages and 0104R French passed S_seg 0.917). Six of seven dispatches remain decoded, not read; only catalogue 5349 (12/13 cipher words, Rosetta-attested) is read in part."}, 
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
@@ -409,10 +409,10 @@
     ],
     "key_evidence": "Two contemporary glossed Doublets in R0002222 (5 March 1632 German 0163-0164 vs 0166-0168, Dudout; 20 February 1632 French 0158 vs 0159R-0160L, Kvant) attest all 12 read words of 5349 (including 364=Bischoff, 842=Königs, 52=w); Dudout K4 held-out test scored 9/9=1.000 on 5349; pre-registered K5 held-out test on fresh 0104R+0107R passed both 17th-c LM Viterbi tests (z=+5.1 Fr, z=+5.0 De) and French 0104R S_seg=0.917.",
     "provenance": "mixed",
-    "fraction_read": 0.923,
+    "fraction_read": 0.022,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "catalogue 5349 only: 12 of 13 cipher words strictly read from Rosetta-attested values (word_ledger_5349.tsv; 1 open code 393). The six longer dispatches (5436, 5437, 5392, 5348, 0104R, 0107R) remain decoded, not read (0% claimed).",
+    "fraction_read_source": "12 of 541 cipher words read across all seven documents (2.2%), strictly from Rosetta-attested values (post-diagnostic K6 excluded from all counts): catalogue 5349 = 12/13 (92.3%, word_ledger_5349.tsv; 1 open code 393), while the six longer dispatches remain decoded, not read (5436: 0/74, 5437: 0/182, 5392: 0/56, 5348: 0/101, 0104R: 0/52, 453/0107R: 0/63).",
     "codes_open": {
       "open": 1,
       "total": 13,
@@ -515,13 +515,13 @@
         "summary": "Not summarised here: fresh held-out passage passed French K5 tests (S_seg 0.917, LM z=+5.1), but 13 unattested nomenclator tokens (39/52 ceiling) keep it classed decoded, not read (see NOTES)."
       },
       {
-        "doc": "0107R",
-        "label": "Stockholm, 24 Mar 1631 (Relation, catalogue 453)",
+        "doc": "453",
+        "label": "Stockholm, 24 Mar 1631 (Relation on finance administration, R0002222_0107R)",
         "transcription": "transcription_0107R.txt",
         "decryption": "decoded_k6_all.txt",
         "language": "de",
         "state": "decoded, not read",
-        "summary": "Not summarised here: fresh held-out passage passed German LM test (z=+5.0) and revealed 45=k and 29=z, but 19 unattested nomenclator tokens keep it classed decoded, not read (see NOTES)."
+        "summary": "Not summarised here: primary witness in R0002222 of catalogue 453 (duplicate SE/RA/757/36/II/48); fresh held-out passage passed German LM test (z=+5.0) and revealed 45=k and 29=z, but 19 unattested nomenclator tokens and untested K6 keep it classed decoded, not read (see NOTES)."
       }
     ],
     "notes": "Issue #1574 by Viktor Kvant (Precatio), Zenodo 10.5281/zenodo.25003755 (9 Dec 2026). 9 Dec 2026: key K4 from 5 March 1632 Doublet (Brice Dudout), held-out test failed (0.738). 20 Dec 2026: Viktor Kvant located the 20 February 1632 French Doublet in R0002222 (0158 vs 0159R-0160L), blind-transcribed fresh 0104R/0107R, ran a DigiCert-timestamped held-out test of frozen Key K5 (passed both 17th-c LM Viterbi tests and 0104R French S_seg=0.917, failed combined S_seg bar at 0.792), added post-diagnostic K6 (+45=k, +29=z), and produced a strict Rosetta-attested reading of catalogue 5349 (12/13 = 92.3%).",
