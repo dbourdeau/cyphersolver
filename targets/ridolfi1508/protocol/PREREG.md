@@ -1,17 +1,27 @@
-# PREREG (English summary of the original French pre-registration)
+# PREREG — ridolfi-blois-1508 (lead 11291 de Daniel, PR #2759) — écrit le 19/12/2026 AVANT tout calcul de clé
 
-The original is French, written and hashed on 19 Dec 2026 at 04:37 UTC before any key work:
-SHA-256 40956e5c4da70dfbada12ecd5cc2b69dacbf055cc0997d84be0606f5cd64b6d4 (`PREREG.sha256`). It was hashed locally only and not published before the test.
-This summary is faithful to it and adds nothing.
+Pièce : BNCF, Ginori Conti 29.111. cc. 1r-2r = Ridolfi → Soderini, Blois 25/11/1507, chiffre avec déchiffrement
+interlinéaire d'une autre main (= paires d'apprentissage). cc. 3r-4v = Ridolfi → Soderini, Blois 20/1/1508 (+ copie de
+la lettre du 17/1), entièrement chiffré, sans glose (= cible). Images Teca 831-865 px de large (seule résolution publique).
 
-- Material: BNCF Ginori Conti 29.111. cc. 1r-2r = Ridolfi to Soderini, Blois, 25 Nov 1507, cipher with an interlinear decipherment in another hand (training pairs). cc. 3r-4v = Ridolfi to Soderini, Blois, 20 Jan 1508, cipher without gloss (target). Teca images 821-865 px wide.
-- Split fixed in advance:
-  A (training) = all glossed cipher lines of c. 1r and of c. 1v up to the clear passage "del venire il Re ad Lione".
-  H (held out, with reference) = c. 1v, the final cipher block after "Circha lo scrivere sarò diligente", plus the cipher lines of c. 2r. Their gloss is transcribed only after the key is frozen; their cipher is transcribed before, and is not used to build the key.
-  C (target, no reference) = cc. 3r-4v.
-- Method: transcribe the cipher (sign labels) and the gloss of A; build the key by aligning signs with the gloss, on the model of the Florentine key VI/82, compared with `targets/machiavelli1510v134/key/KEY.tsv`; freeze the key by SHA-256 before opening the gloss of H.
-- One measurement on H: mechanical decode, first value of each entry, unknown sign = '?'; normalisation: lower case, letters only, j>i, v>u, y>i, k>c, h dropped, double consonants reduced; character agreement = reference characters covered by difflib SequenceMatcher matching blocks / reference length. Controls: 200 keys made by permuting the clear values among the frozen key's entries (seed 11291), same decode, same metric. Pass: agreement >= 0.85 AND >= best control + 0.30. Word agreement reported, not decisive.
-- C: decode with the frozen key, reading, list of sure / probable {x} / restored [x] / unread words. Secondary statistic (reported, not decisive): share of decoded words found in a lexicon drawn from the glosses, against the same 200 controls (not computed in the end).
-- Departures declared in advance: the freeze does not leave the machine before the test (no push allowed); low resolution, sign confusions possible.
+## Découpage fixé maintenant
+- A (apprentissage) : toutes les lignes chiffrées glosées de c. 1r et de c. 1v jusqu'au bloc clair « del venire il Re ad Lione … ».
+- H (tenue à l'écart, avec référence) : c. 1v, bloc chiffré final (lignes chiffrées après « Circha lo scrivere sarò diligente … »)
+  + c. 2r, lignes chiffrées. Leur glose n'est transcrite qu'APRÈS le gel de la clé (le chiffre de H est transcrit avant le gel,
+  sans servir à construire la clé).
+- C (cible, sans référence) : cc. 3r-4v (chiffre seul).
 
-Freeze record: `GEL-1.sha256` (key, held-out cipher and legend hashed at 04:41 UTC; the held-out gloss, the result and the target transcription were added after the test).
+## Méthode
+1. Transcription du chiffre (étiquettes de signes, LEGENDE) et de la glose de A ; gel SHA-256 (TRANSCRIPTION_A, TRANSCRIPTION_H_chiffre).
+2. Clé : alignement signe ↔ glose sur A (lettres, syllabes, doubles, mots-codes, nulles, sur le modèle florentin VI/82), comparaison
+   avec la clé VI/82 de 1510 (machiavelli-1510/v134-v125/KEY.tsv). Gel SHA-256 de KEY.tsv avant toute ouverture de la glose de H.
+3. Mesure UNIQUE sur H : décodage mécanique (decode.py, première valeur de chaque entrée, signe inconnu = '?'), normalisation
+   (minuscules, lettres seules, j→i, v→u, y→i, k→c, h supprimé, doubles consonnes réduites), accord caractères = nombre de caractères
+   de la référence couverts par l'alignement (difflib SequenceMatcher, blocs appariés) / longueur de la référence.
+   Témoins : 200 clés obtenues en permutant les valeurs claires entre les entrées de la clé gelée (graine 11291), même décodage, même métrique.
+   Critère : accord ≥ 0,85 ET ≥ meilleur témoin + 0,30. Accord en mots rapporté, non décisif.
+4. C : décodage de la cible avec la clé gelée, lecture, fiche sûrs / probables {x} / restitués [x] / irrésolus ‹…›.
+   Statistique secondaire (rapportée, non décisive) : part des mots décodés de C présents dans un lexique italien (mots des gloses de A + H)
+   contre les 200 mêmes témoins.
+5. Écart déclaré d'avance : le gel ne sort pas de la machine avant la mesure (pas de push autorisé dans cette mission) ; la mesure reste
+   donc « locale » au sens de la convention #1014. Images basse résolution : confusions de signes possibles, signalées.
