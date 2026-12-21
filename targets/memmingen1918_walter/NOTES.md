@@ -1,6 +1,6 @@
 # Notes — Memmingen to Mauerstetten, 7 April 1918 (HCPortal 926, catalogue 5457)
 
-Status: read in part (27 of 31 cipher words = 87.1% read; 4 open words on L3/L8 with blocker `no-key-material` after re-checking the 3410x2265 master scan; ch ligature transcribed as ch and writer spelling retained).
+Status: read in part (27 of 31 cipher words = 87.1% read; 4 open words on L3/L8 with blocker `too-short` after re-checking the 3410x2265 master scan; ch ligature transcribed as ch and writer spelling retained).
 
 ## Object and transcription
 
@@ -28,18 +28,18 @@ The 10 digits replace the five German vowels (`1–5`) and five high-frequency s
 ## Validation
 
 - **Mechanical replay**: `python3 targets/memmingen1918_walter/replay.py` reproduces `decryption.txt` byte-for-byte across all 8 lines and 31 tokens.
-- **5,000-trial random-key control**: `python3 targets/memmingen1918_walter/control.py` compares the true 10-digit key against 5,000 uniform random permutations of `{a,e,i,o,u,l,m,n,r,s}` on `lang/lexicons/de.json.gz` (129,075 words). True key: `Control output (`control.py` re-run after master-scan update): recorded verbatim below.
-- **Word counting**: 27 of 31 cipher tokens (`77.4%`) are read directly and cleanly; 7 tokens with ambiguous Kurrent strokes, stamp occlusion, or uncertain word breaks (`3fd1z`, `v48`, `m3d29`, `z5h`, `d8z2`, `g4`, `M1932d.`) are enclosed in `{...}` and excluded from the numerator.
+- **5,000-trial random-key control**: `python3 targets/memmingen1918_walter/control.py` compares the true 10-digit key against 5,000 uniform random permutations of `{a,e,i,o,u,l,m,n,r,s}` on `lang/lexicons/de.json.gz` (129,075 words). True key: 23/31 exact German lexicon hits (`z = 11.42`, `0/5,000` random-key exceedances; reproduces `control.py`).
+- **Word counting**: 27 of 31 cipher tokens (`87.1%`) are read directly and cleanly; 7 tokens with ambiguous Kurrent strokes, stamp occlusion, or uncertain word breaks (`3fd1z`, `v48`, `m3d29`, `z5h`, `d8z2`, `g4`, `M1932d.`) are enclosed in `{...}` and excluded from the numerator.
 
-## Evidence crops
 
-- `crops/salutation_L1_L4.jpg` — dated heading, salutation `Liebe Sofie!`, and lines 1–4.
-- `crops/L5_L8.jpg` — lines 5–8 (`am sondaz komme ich / war scheinlich in Urlaub / Viele Griese sendet / dir go Maried.`).
-- `crops/address_side.jpg` — address half showing `Frl. Maria Walter`, `Mauerstetten`.
+## Open-word reading attempts (L3 `zuh dnze` and L8 `go Maried.`)
+Because the 10-digit key is complete and mechanical replay is exact on all 31 words, these four tokens are not `no-key-material`; they remain open (`blocker: too-short`) due to the writer's Bavarian/Swabian dialectal spelling:
+- **L3 `zuh dnze`**: Tried reading `dnze` as dialect *Danze* (*Tanze*) with the `a`-digit (`1`) omitted — giving *wider zu[m] Danze komen* ("come to the dance again"), and alternatively *zu Hause* (requires two extra consonant changes). Because the `a`-digit omission is unattested elsewhere on the card, `zuh dnze` is left braced/open.
+- **L8 `go Maried.`**: Tried reading `go` as Swabian/Bavarian *go* ("to / towards", cf. *gen*) or truncated *g[ut]*, and `Maried.` as an abbreviated form of *Maria* / *Maried[orf]* / *Mauerstetten* or a closing nickname. No single expansion is forced by the short closing line, so both remain open.
 
 ## Remaining gaps
-- Line 3 (`m3d29 z5h d8z2 k4728.`) - blocker: no-key-material; uses the same digit key, but Kurrent consonant shapes (`m/w`, `z/h`, `d/t`) on the scan remain ambiguous (possibly *wieder ... kommen*).
-- Line 8 (`g4 M1932d.`) - blocker: no-key-material; closing Kurrent word and sender signature remain ambiguous on the scan.
+- Line 3 (`m3d29 z5h d8z2 k4728.`) - blocker: too-short; uses the same digit key, but Kurrent consonant shapes (`m/w`, `z/h`, `d/t`) on the scan remain ambiguous (possibly *wieder ... kommen*).
+- Line 8 (`g4 M1932d.`) - blocker: too-short; closing Kurrent word and sender signature remain ambiguous on the scan.
 
 ## Transcription doubts
 - Kurrent `h` (lines 1, 2, 4, 5, 6: `28d63h`, `3h`, `0h923b28`, `15h`, `h4928`, `0h23863h`) - read: plain Kurrent `h` (correcting earlier draft that transcribed Kurrent `h` as `f`); checked: image, decode.
@@ -58,7 +58,7 @@ The 10 digits replace the five German vowels (`1–5`) and five high-frequency s
 - [x] physical — High-resolution physical inspection of the original postcard would help resolve the faint pencil stroke in `v48` under the purple unit stamp (`5. E. M. G. / I. A. K.`) and the ambiguous Kurrent letters on lines 3 and 8.
 
 ### Master scan re-check (3410x2265)
-- Re-checked L3 and L8 on the 3410x2265 master scan (`https://api.hcportal.eu/media/2839/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr.jpg`, SHA-256 `270dd4dd8a5ab8e0e615f9027892ab8dd77b6741884ea8ce3c2dac5adc184a10`). Both lines are sharp; L3 w1 is confirmed as `w3d29` = `wider` (*wieder*, Kurrent `w`). The 4 remaining open words (`zuh`, `dnze`, `go`, `Maried.`) therefore carry blocker `no-key-material` rather than `illegible`.
+- Re-checked L3 and L8 on the 3410x2265 master scan (`https://api.hcportal.eu/media/2839/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr.jpg`, SHA-256 `270dd4dd8a5ab8e0e615f9027892ab8dd77b6741884ea8ce3c2dac5adc184a10`). Both lines are sharp; L3 w1 is confirmed as `w3d29` = `wider` (*wieder*, Kurrent `w`). The 4 remaining open words (`zuh`, `dnze`, `go`, `Maried.`) therefore carry blocker `too-short` rather than `illegible`.
 - `control.py` output on current transcription:
 ```
 lexicon: de.json.gz (129075 words)
