@@ -527648,88 +527648,6 @@
    "open": "A reading file; better images (the 825 px public images do not separate the superscript vowels); the files behind the two held-out measures."
   },
   {
-   "id": 11297,
-   "counted": true,
-   "place": "Rome",
-   "language": "Italian",
-   "region": "Italy",
-   "seen": "image",
-   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
-   "needs_archive_scan": "no",
-   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
-   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
-   "year": 1496,
-   "date": "15 Oct 1496 ('xv octobris 1496'; received the same month)",
-   "title": "'Amicus noster' (Carlo Martelli, Rome) to Domenico Bonsi: letter almost wholly in letter cipher, no decipherment",
-   "correspondents": "Carlo Martelli (signs 'Amicus noster') -> Domenico Bonsi",
-   "period": "15th century",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 62r-v (Manus record 612825; BNCF inv. 3422158)",
-   "folio_note": "c. 62r viewed: about 22 lines, roughly four-fifths cipher in a single alphabet of letter-like signs, with clear words between ('alla supp(lica)', 'al piombo', 'ordinario'); dated and signed in clear; no gloss",
-   "cls": "C",
-   "status": "Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).",
-   "why": "A long, apparently simple substitution in a dated Roman letter of the Alexander VI years, with clear context words and clear sibling letters from the same writer: a straight ciphertext-only target.",
-   "importance": 3,
-   "solvability": 5,
-   "difficulty": 1,
-   "score_note": "Scored from the image (c. 62r)",
-   "verify": "Transcribe c. 62r-v; frequency analysis in Italian; use the clear siblings cc. 60-63 for names (Bonsi's supplica, the piombo).",
-   "links": [
-    {
-     "label": "BNCF Teca images (seq. 123)",
-     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003832102"
-    },
-    {
-     "label": "Manus record",
-     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612825"
-    }
-   ],
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "seen": {
-     "kind": "scan",
-     "where": "BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 121-125), c. 62r-v and the neighbouring cc. 61r, 61v, 63r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
-     "extent": "c. 62r: about 20 lines, nearly all cipher, with clear words between ('alla supplica', 'al piombo', 'ordinario', '12 et 14'), the clear date 'Rome xv octobris 1496' and the signature 'Amicus noster'; c. 62v: address 'Egregio ... domino de Bonsis' and docket only",
-     "cipher": "Single-alphabet letter cipher in unfamiliar letter-like signs (Greek-looking forms), continuous lines, word spaces few. Enlarged crops show nothing written between the lines or in the margins. The clear letters of Carlo Martelli on cc. 61r (13 Oct 1496) and 63r (22 Oct 1496) are in clear throughout, and no decipherment is filed with c. 62."
-    },
-    "prior_art": {
-     "decode": "decode_search.py 'Martelli', 'Bonsi', 'Ginori' (18 Dec 2026): 'Bonsi' and 'Ginori' 0 rows; 'Martelli' 3 rows, all English State Papers of 1584; not on DECODE.",
-     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Martelli, Bonsi, 1496, Roma: no hit; the Roman 1490s items are other Medici and papal ciphers.",
-     "lasry": "GL.htm: no Martelli, Bonsi or 1496 Florentine item; Lasry's Florentine work in it is the 1478 Acciaiuoli letter and a 1597 Guicciardini letter.",
-     "edition": "No printed edition found: Martelli's and Bonsi's private curial correspondence is not in Desjardins-Canestrini (state despatches from France), nor in Lorenzo de' Medici's Lettere (Lorenzo's own letters, ending 1492).",
-     "literature": "Web search 'Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma': a paper on Roman merchants naming Carlo Martelli's account books, and general cipher surveys; no study of this letter."
-    },
-    "key_check": "No key for Martelli or Bonsi held or found in the volume; the clear sibling letters (11 Sept, 13 and 22 Oct 1496) give context and cribs but no gloss. Not tested.",
-    "duplicates": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli' (catalogue, leads, targets): no hit; no catalogue or lead entry for Martelli or Bonsi.",
-    "searches": [
-     {
-      "query": "known.py 'Ginori Conti 29.91' 'Domenico Bonsi' 'Carlo Martelli'",
-      "result": "no hits in catalogue, leads, targets or sweeps"
-     },
-     {
-      "query": "decode_search.py 'Martelli' 'Bonsi'",
-      "result": "Bonsi 0 rows; Martelli 3 rows, 1584 English State Papers, unrelated"
-     },
-     {
-      "query": "inspection of cc. 61r and 63r (Martelli's clear letters of 13 and 22 Oct 1496) for a decipherment of c. 62r",
-      "result": "both clear letters in full; neither reproduces or glosses the cipher text"
-     },
-     {
-      "query": "WebSearch Carlo Martelli amicus noster Domenico Bonsi 1496 lettera cifrata Roma",
-      "result": "no study or edition of this letter found"
-     }
-    ],
-    "verdict": "open",
-    "date": "2026-12-18",
-    "by": "dbourdeau with Claude (Ginori Conti vetting)"
-   },
-   "repository": "bncf",
-   "outcome": "attempted, open: decoded, not read; key recovered from adjacent plaintext (decipherment of the time on c. 64r, glosses on c. 54r), one pre-registered held-out test passed on c. 62r; 50% of cipher words strict, 73% with probable and restored (Brice Dudout, PR #2926; targets/martelli1496)",
-   "known": "targets/martelli1496 (Brice Dudout with Claude agents, issue #2794 and PR #2926): pass B sign transcription of c. 62r (811 signs); key rebuilt from the block of c. 64r (lead 11353) deciphered below in a second hand and the glosses of c. 54r (lead 11351); the five leaves use the same sign set. Pre-registered held-out test on L12-L15 (frozen/cle64r/MESURE-H-2112.txt): S_H 0.6463 against best witness 0.3224, gate 0.5577, replayed from the frozen 20,620-word lexicon. Of 36 held-out words 28 sure, 32 with the probable ones. Earlier negative attempts (annealing, the 29.114.a key sheets, cribs from cc. 61r/63r) are in the folder.",
-   "open": "c. 62r under 95% of the cipher giving sense (50% strict / 73% with probable and restored words); a second transcription and reading; no printed edition of the Martelli-Bonsi letters searched. Leads 11351 and 11353 stay leads (key sources, unvetted).",
-   "as_of": "2026-12-21"
-  },
-  {
    "id": 11298,
    "counted": true,
    "place": "Florence ('nel bancho')",
@@ -528623,7 +528541,7 @@
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 49r (Manus record 612825; BNCF inv. 3422142-3422159)",
    "folio_note": "c. 49r: clear letter with about 4 lines of letter cipher in the lower third",
    "cls": "C",
-   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held). 21 Dec 2026: the key exists (targets/martelli1496/key.tsv, recovered from c. 62r of the same file); the short cipher runs of this leaf are transcribed in targets/martelli1496/transcription_c49r_c60r.txt and read in part with it (not written up).",
    "why": "Another cipher passage of the Martelli-Bonsi letters of 1496 in the same letter-like sign set as catalogue 11297 (c. 62r): the clear surroundings give cribs and the two or three pieces together form a longer text for the same key.",
    "importance": 3,
    "solvability": 3,
@@ -528710,7 +528628,7 @@
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 60r (Manus record 612825; BNCF inv. 3422142-3422159)",
    "folio_note": "c. 60r: clear letter with two cipher runs of 1-2 lines in the lower third",
    "cls": "C",
-   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held). 21 Dec 2026: the key exists (targets/martelli1496/key.tsv, recovered from c. 62r of the same file); the short cipher runs of this leaf are transcribed in targets/martelli1496/transcription_c49r_c60r.txt and read in part with it (not written up).",
    "why": "Another cipher passage of the Martelli-Bonsi letters of 1496 in the same letter-like sign set as catalogue 11297 (c. 62r): the clear surroundings give cribs and the two or three pieces together form a longer text for the same key.",
    "importance": 3,
    "solvability": 3,

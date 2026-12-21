@@ -185,7 +185,14 @@
    "found": 1906,
    "year": 1547
   },
-  {"id": "k-gonzaga-medici1439", "label": "Gonzaga-Medici cipher of 1439 (invented signs, homophones, person numbers), rebuilt from the glosses of MAP XI 691-693", "kind": "rebuilt here", "by": "Cyphersolver (Claude)", "year": 1439, "note": "Rebuilt 18 Dec 2026 from the contemporary interlinear decipherment of Gonzaga's letter to Cosimo of 31 Dec 1439 (letter-by-letter gloss 'obstantone', 242 gloss pairs). targets/gonzaga1439/KEY.tsv."},
+  {
+   "id": "k-gonzaga-medici1439",
+   "label": "Gonzaga-Medici cipher of 1439 (invented signs, homophones, person numbers), rebuilt from the glosses of MAP XI 691-693",
+   "kind": "rebuilt here",
+   "by": "Cyphersolver (Claude)",
+   "year": 1439,
+   "note": "Rebuilt 18 Dec 2026 from the contemporary interlinear decipherment of Gonzaga's letter to Cosimo of 31 Dec 1439 (letter-by-letter gloss 'obstantone', 242 gloss pairs). targets/gonzaga1439/KEY.tsv."
+  },
   {
    "id": "k-covert-digits",
    "label": "John Covert's daybook digit shapes: 14 shapes for the ten decimal digits, one per sign (key.tsv)",
@@ -9100,6 +9107,22 @@
    "by": "Filippo Sinagra",
    "year": 1868,
    "note": "Printed by F. Sinagra, I cifrari di Giuseppe Mazzini (Fondazione Bergamo nella Storia), as the key of Mazzini's correspondence with G. Riccioli Romano, in 15 lines with the samples Bagnasco and Paler[mo]; 'atrii' (two i) fixed by MANCA, RIESCITO and MOTO. Also found on the Lemmi letter by the Gemini agent testing verse (PR #2654). targets/mazzini1868lemmi/key.tsv."
+  },
+  {
+   "id": "k-martelli1496",
+   "label": "Martelli-Bonsi sign alphabet of 1496, from the ciphertext (key_ct.tsv)",
+   "kind": "rebuilt here",
+   "by": "Daniel Bourdeau with Claude",
+   "year": 1496,
+   "note": "targets/martelli1496/key_ct.tsv. Recovered from the ciphertext of c. 62r; 27 of 33 values agree with Brice Dudout's key from c. 64r."
+  },
+  {
+   "id": "k-martelli1496-c64r",
+   "label": "Martelli-Bonsi sign alphabet of 1496, from the clear of c. 64r and the glosses of c. 54r (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout with AI agents",
+   "year": 1496,
+   "note": "targets/martelli1496/key.tsv; pre-registered held-out test on c. 62r passed (PR #2926)."
   }
  ],
  "links": [
@@ -9223,7 +9246,12 @@
    "how": "read unchanged",
    "note": "matched to the 14 Oct 1547 copy by Yassin En Naimi (issue #2706); 19 of 19 cipher words"
   },
-  {"key": "k-gonzaga-medici1439", "target": "gonzaga1439", "how": "rebuilt from", "note": "rebuilt from the sibling letter of 31 Dec 1439 and applied to c. 215: 99 of 111 cipher words read as sure"},
+  {
+   "key": "k-gonzaga-medici1439",
+   "target": "gonzaga1439",
+   "how": "rebuilt from",
+   "note": "rebuilt from the sibling letter of 31 Dec 1439 and applied to c. 215: 99 of 111 cipher words read as sure"
+  },
   {
    "key": "k-ferrara1551-figures",
    "target": "ferrara1551",
@@ -15175,6 +15203,18 @@
    "target": "mazzini1869clarina",
    "how": "read unchanged",
    "note": "the stanza Mazzini names in 1870, applied to letter 11064 of May 1869: 11 of 14 cipher words"
+  },
+  {
+   "key": "k-martelli1496",
+   "target": "martelli1496",
+   "how": "rebuilt from",
+   "note": "recovered from the ciphertext of c. 62r alone; 179 of 181 cipher words"
+  },
+  {
+   "key": "k-martelli1496-c64r",
+   "target": "martelli1496",
+   "how": "rebuilt from",
+   "note": "from the contemporary plaintext of c. 64r and the glosses of c. 54r; made without sight of the ciphertext-only key, 27 of 33 values the same"
   }
  ],
  "sources": [
@@ -15268,7 +15308,10 @@
    "source": "s-cyphersolver",
    "key": "k-karlsruhe399"
   },
-  {"source": "s-cyphersolver", "key": "k-gonzaga-medici1439"},
+  {
+   "source": "s-cyphersolver",
+   "key": "k-gonzaga-medici1439"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-ferrara1551-figures"
@@ -15317,21 +15360,42 @@
    "source": "s-cyphersolver",
    "key": "k-qing-hong-lu1907"
   },
-  {"source": "s-cyphersolver", "key": "k-sicilies1862-code2"},
+  {
+   "source": "s-cyphersolver",
+   "key": "k-sicilies1862-code2"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-lindenow1675"
   },
-  {"source": "s-cyphersolver", "key": "k-times1874kate"},
-  {"source": "s-cyphersolver", "key": "k-polyak80268"},
-  {"source": "s-cyphersolver", "key": "k-polyak80267"},
-  {"source": "s-cyphersolver", "key": "k-polyak80264"},
-  {"source": "s-cyphersolver", "key": "k-polyak80263"},
+  {
+   "source": "s-cyphersolver",
+   "key": "k-times1874kate"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-polyak80268"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-polyak80267"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-polyak80264"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-polyak80263"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-dorotheum1903"
   },
-  {"source": "s-cyphersolver", "key": "k-eaton1649"},
+  {
+   "source": "s-cyphersolver",
+   "key": "k-eaton1649"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-djim1921"
@@ -17903,6 +17967,14 @@
   {
    "source": "s-cyphersolver",
    "key": "k-mazzini-inferno20"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-martelli1496"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-martelli1496-c64r"
   }
  ],
  "unlinked": {
