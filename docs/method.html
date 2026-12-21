@@ -7,7 +7,7 @@
 <meta name="description" content="How each reading on Cyphersolver is transcribed, deciphered, tested and graded, who does each step, and what the checks do not cover. The figures are counted from the records at each build.">
 <link rel="alternate" hreflang="en" href="https://cyphersolver.com/method.html">
 <link rel="alternate" hreflang="fr" href="https://cyphersolver.com/method-fr.html">
-<link rel="stylesheet" href="style.css?v=e0c8aaf0">
+<link rel="stylesheet" href="style.css?v=39555147">
 <meta name="date" content="2026-11-24">
 <meta name="last-modified" content="2026-12-21">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -78,7 +78,7 @@
 <h2 id="what-it-is"><span class="num">01</span> What this project is</h2>
 <p>Cyphersolver is an open ledger of historical ciphers. The ciphers are worked on with AI models. The ledger is also an informal benchmark of what those models can do with them.</p>
 <p>People run the AI models: the project&rsquo;s maintainers and outside contributors.</p>
-<p>The ledger holds 1,619 target records. 580 are the project&rsquo;s own work, 892 were contributed from outside, and 147 are mixed.</p>
+<p>The ledger holds 1,619 target records. 580 are the project&rsquo;s own work, 891 were contributed from outside, and 148 are mixed.</p>
 <p>The ledger is not a critical edition. Its results have not been peer-reviewed in the academic sense.</p>
 <p>Words used on this page:</p>
 <ul>
@@ -148,9 +148,9 @@
 <table>
 <thead><tr><th>State</th><th>What it means</th><th>Documents</th></tr></thead>
 <tbody>
-<tr><td><code translate="no">read</code></td><td>coherent sentences, an English translation, and at least 95% of words read</td><td>1,607</td></tr>
+<tr><td><code translate="no">read</code></td><td>coherent sentences, an English translation, and at least 95% of words read</td><td>1,608</td></tr>
 <tr><td><code translate="no">read in part</code></td><td>coherent sentences and a translation, but under 95% of words read</td><td>1,954</td></tr>
-<tr><td><code translate="no">decoded, not read</code></td><td>a decode that does not build sentences: shown, but not counted as a reading</td><td>958</td></tr>
+<tr><td><code translate="no">decoded, not read</code></td><td>a decode that does not build sentences: shown, but not counted as a reading</td><td>957</td></tr>
 <tr><td><code translate="no">not prose</code></td><td>a key sheet, a code list, figures or names</td><td>100</td></tr>
 <tr><td><b>All entries</b></td><td></td><td><b>4,619</b></td></tr>
 </tbody>
@@ -205,11 +205,11 @@
 <table>
 <thead><tr><th>Who signed the grade</th><th>Entries</th></tr></thead>
 <tbody>
-<tr><td>an AI model</td><td>3,049 (97%)</td></tr>
+<tr><td>an AI model</td><td>3,050 (97%)</td></tr>
 <tr><td>a person assisted by an AI model</td><td>58</td></tr>
 <tr><td>a person, no AI model named</td><td>12</td></tr>
 <tr><td>cannot tell</td><td>39 (2 of them name a published edition, not a reviewer)</td></tr>
-<tr><td><b>All graded entries</b></td><td><b>3,158, in 1,111 records</b></td></tr>
+<tr><td><b>All graded entries</b></td><td><b>3,159, in 1,112 records</b></td></tr>
 </tbody>
 </table>
 <p>In at least 170 entries the record itself says the reader was not independent of the work (for example, the same session). At least 136 more are signed by an agent working for the author of the reading. These entries do not meet, or do not clearly meet, the rule of CONTRIBUTING.</p>
@@ -243,7 +243,7 @@
 </tbody>
 </table>
 <p>The other rules (the statistical test, the credit for earlier readings, the human check, the catalogue vetting list) are checked by scripts run by hand. They do not block a merge.</p>
-<p>Today 10 of the 1,233 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
+<p>Today 10 of the 1,234 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
 <p><b>Merging.</b> A change to a result enters the repository through a pull request approved by a maintainer who is not its author (CONTRIBUTING, &ldquo;Review and merging&rdquo;). A ruleset on <code translate="no">main</code> enforces part of this: it requires a pull request and a code owner&rsquo;s review (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/.github/CODEOWNERS" rel="noopener"><code translate="no">CODEOWNERS</code></a>), but not that the two checks pass, which CONTRIBUTING also asks. The repository&rsquo;s administrator and the site&rsquo;s rebuild job (through a deploy key) can push to <code translate="no">main</code> without a pull request, and the owner has pushed directly, so the rule does not bind every change.</p>
 
 <h2 id="ai"><span class="num">10</span> The part played by AI</h2>
@@ -274,6 +274,6 @@
   <span>Daniel Bourdeau, September 2026 &middot; Text released under CC BY 4.0</span>
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="#top">Top &uarr;</a></nav>
 </div></footer>
-<script src="site.js?v=e0c8aaf0"></script>
+<script src="site.js?v=39555147"></script>
 </body>
 </html>
