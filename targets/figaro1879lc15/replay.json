@@ -7,35 +7,35 @@
  },
  "word_basis": "cipher words",
  "words": {
-  "exact": 23,
+  "exact": 34,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 43,
+  "marked": 46,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
   "added": 0,
-  "counted": 66,
-  "exact_pct": 34.8,
-  "exact_iy_pct": 34.8,
-  "exact_iy_polyphony_pct": 34.8,
+  "counted": 80,
+  "exact_pct": 42.5,
+  "exact_iy_pct": 42.5,
+  "exact_iy_polyphony_pct": 42.5,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 241,
+  "exact": 310,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 3,
+  "marked": 5,
   "silent": 0,
   "dropped": 0,
   "unread": 0,
   "no-value": 0,
   "added": 0,
-  "counted": 244,
-  "exact_pct": 98.8,
-  "exact_iy_pct": 98.8,
-  "exact_iy_polyphony_pct": 98.8,
+  "counted": 315,
+  "exact_pct": 98.4,
+  "exact_iy_pct": 98.4,
+  "exact_iy_polyphony_pct": 98.4,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
@@ -43,13 +43,22 @@
  "declared_polyphony": {},
  "values_read_per_sign": {
   "LC15:5": {
-   "m": 9,
-   "u": 2,
+   "m": 10,
+   "u": 3,
+   "s": 1
+  },
+  "LC15:u": {
+   "i": 1,
    "s": 1
   }
  },
  "most_values_on_one_sign": 3,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "values_read_per_sign_3_times_or_more": {
+  "LC15:5": {
+   "m": 10,
+   "u": 3
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 2,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }

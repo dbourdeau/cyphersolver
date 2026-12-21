@@ -234,6 +234,34 @@
         "source": "https://gallica.bnf.fr/ark:/12148/bpt6k277630n/f4",
         "image_quality": "good"
       }
+    },
+    {
+      "id": "cat-5865",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, 7 October 1879, personal notices (Didier Müller crop 18791007-LC15.jpg, catalogue 5865)",
+      "date": "1879-10-07",
+      "year": 1879,
+      "country": "France",
+      "language": "French",
+      "route": "personal notice in Le Figaro (L. C. 15)",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior reading in Dani-Navarr0/Ciphers."
+      },
+      "length": {
+        "tokens": 71,
+        "distinct": 19,
+        "unit": "symbols",
+        "measured": true,
+        "file": "notices/5865/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18791007-LC15.jpg (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18791007-LC15.jpg)."
+      }
     }
   ],
   "system": {
@@ -242,7 +270,7 @@
     ],
     "summary": "Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 16,
+    "distinct_symbols": 23,
     "diacritics": {
       "used": false
     },
@@ -515,6 +543,19 @@
         "holes": 9,
         "read_share": 0.1,
         "summary": "To my adored one. Waiting for you impatiently. What joy, received your letter. M. B. M. B."
+      },
+      {
+        "doc": "cat-5865",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Received exquisite letters, could not write, safely returned to Paris; adores you, kisses {unes?} sadly.",
+        "read_share": 0.714286,
+        "cipher_words": 14,
+        "holes": 4,
+        "transcription": "notices/5865/transcription.txt",
+        "decryption": "notices/5865/decryption.tsv",
+        "reading": "notices/5865/reading.txt",
+        "translation": "notices/5865/english.txt"
       }
     ],
     "gaps": [

@@ -59,3 +59,14 @@ a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.
 - **`5570`:** `86355mgp` (`prammend`) remains open (`blocker: workable` / `too-short`); `5sys` decodes to `mbmb` under the table (Reinhard's string drops a letter).
 - **`5572`:** `r = h` (`chass[e]`) is a provisional singleton; `nul chass` kept marked as an expansion.
 - **`5573`:** Matches Reinhard's confirmed reading word-for-word (`read from existing decipherment`; transcription and verification by `agp1p7`).
+
+### Catalogue 5865 (1879-10-07, L. C. 15)
+- Source: Didier Müller Gallica crop `18791007-LC15.jpg` (`https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18791007-LC15.jpg`, BnF Gallica `ark:/12148/cb34355551z/date18791007`).
+- Extends `LC15` table with `q = x` (*exquises*, 10/14 words exact, 4 editorial/uncertain: `remenu` -> `[revenu]`, `baije` -> `[baise]`, `unes` -> `{unes?}`, `tristem` -> `[tristement]`).
+- Transcription doubts:
+  - `6m5mgd` (5865 w9) - read: `[revenu]`; checked: image, decode (`5=m` printed for `v`)
+  - `s37um` (5865 w12) - read: `[baise]`; checked: image, decode (`u=j` in LC15 printed for `0/o=s`)
+  - `dgm0` (5865 w13) - read: `{unes?}`; checked: image, decode (mechanical `unes`, unclear referent after *baise*)
+  - `96709my` (5865 w14) - read: `[tristement]`; checked: image, decode (abbreviated `tristem`)
+- Remaining gaps:
+  - `5865 w13 (dgm0 = unes)` — unclear referent after *baise* (blocker: unclear)
