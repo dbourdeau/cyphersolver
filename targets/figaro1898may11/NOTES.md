@@ -3,7 +3,7 @@
 Status: read in part (4/13 words = 30.8% exact in replay; 9 marked telegraphic abbreviations; 30/30 units exact).
 
 ## Overview
-- **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg` (`SHA-256: 496ae358cc30df83f3937d8ad6cb1d10fa3c2c1dbe6416629354480ce4cbb179`, linked in `sources.tsv`; not redistributed).
+- **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg` (`SHA-256: 7c70e56844ecb02f5a47ef2fb20d7d9f68250d8b07bb7d48a740cc20d85c0ee9`, linked in `sources.tsv`; not redistributed).
 - **Prior art**: Prior reading published in `Dani-Navarr0/Ciphers` (`first_break: false`, `read from existing decipherment`).
 
 ## Transcription doubts

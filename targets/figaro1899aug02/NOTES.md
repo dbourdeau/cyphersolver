@@ -1,9 +1,9 @@
 # Le Figaro S. B. 26 cipher notice, 1899-08-02 (catalogue 7226)
 
-Status: read in part (5/29 words = 17.2% exact in replay; 24 marked telegraphic abbreviations; 61/64 units exact).
+Status: decoded, not read (Caesar decryption reproduces letter for letter and agrees with Navarro Leiva; dense telegraphic abbreviations in L02–L03 are left unexpanded rather than over-supplied).
 
 ## Overview
-- **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18990802-SB26.jpg` (`SHA-256: 5a1e3d72b97fe524f692730d5f26f613556e27cab3cefb1ee85c09a0cd0ee52b`, linked in `sources.tsv`; not redistributed).
+- **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18990802-SB26.jpg` (`SHA-256: fa08e9aa7633626816eff346dc478b846f06ccf1b43391a76f4ef826c635f402`, linked in `sources.tsv`; not redistributed).
 - **Prior art**: Prior reading published in `Dani-Navarr0/Ciphers` (`first_break: false`, `read from existing decipherment`).
 
 ## Transcription doubts
