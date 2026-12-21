@@ -103,6 +103,29 @@ move into Tier 2). Iranian, Egyptian and Moroccan national archives (not reachab
 - **Item 5 dropped:** BnF Archives et manuscrits was swept in full on 30 Nov (`sweep_2026-11-30_bnf_oriental`), Blochet and
   Vajda notices included.
 
+- **19 Dec: Qalamos second tier done** (235 records, no lead); **A. P. 06736 (lead 11300) tested:** lone letters, numeral
+  signs and a Greek/Coptic magical name in one line, so magic, not cipher.
+- **19 Dec: item 10 done, and it gave the best lead of this round.** Decourdemanche, *JA* sér. 9 t. 14 (1899) pp. 258-270,
+  read on the Commons scan: the Barbary key is his "fourth system" (*tadmurī*), and pp. 268-269 describe a **1775 Algiers
+  Regency report to the Porte whose annexes include a spy's order of battle of the Spanish forces written in tadmouri, with a
+  line-for-line Turkish copy** (lead 11395). Location unknown: not in Fagnan 1893. See `lit_2026-12-19_decourdemanche1899`.
+- **20 Dec: lead 11395 located in part.** BnF **Supplément turc 1328** (Decourdemanche's collection) holds the 1189/1775
+  narrative and, on f. 53v, the Turkish list of the Spanish regiments and ships: the clear copy of the tadmouri state. Not
+  digitised. Whether the tadmouri sheets are in it is not known. All 360 BnF records under Decourdemanche's name read: no other
+  secret alphabet. Details in `lit_2026-12-19_decourdemanche1899`.
+- **20 Dec, item 6 (lead 4228):** ANOM's online inventories do not itemise the seized Ḥamdān Khoja letters (only a personnel
+  file, 1836-38); nothing from GGA 1 H is online. Stays blocked. Lead 4229 still waits on BOA sign-in.
+- **20 Dec, item 8 (PARES):** curl gets 403 and Chrome 429 (IP rate limit, as on 28-29 Oct). Not run; retry another day,
+  in Chrome only, a few queries per hour.
+- **20 Dec, item 9 done:** D'Ottone 2025 (*JIM* 16, pp. 125-162) is paywalled; the abstract names only the Mashhad Bāburī
+  Qur'an. The Hamburg "Manuscript of the Month" 58 piece is Bodleian Thurston 36, whose hidden message is English and read.
+  No new lead.
+- **20 Dec, Gotha A 2094 (lead 11301):** still behind the Jena proof-of-work page; curl and IIIF routes return the same page.
+  Needs the user's click.
+- **20 Dec, parallel search** (`sweep_2026-12-20_arabic_swarm`): five threads; leads 11389-11393 (all weak) and the
+  overdue merge of the Örs Topkapı scroll (lead 11394). No new text-length ciphertext. Lead 4228 gets a second printed witness
+  (*Revue africaine* 1856). The 1775 original is still unlocated; next place: BN d'Algérie "groupe 3190".
+
 ## Suggested order of work
 
 Run 3 first (minutes). Then start 1 and 2 as two background screens, one agent each. While they run, do 4-8 in Chrome,

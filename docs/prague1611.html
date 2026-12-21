@@ -62,14 +62,14 @@
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">Three unsigned letters from Rudolf II&rsquo;s court to Archduke Ferdinand, each with its decipherment of the time; the third letter&rsquo;s decipherment, not found in print, is transcribed here, with fifteen words still doubtful.</p>
 <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-10">10 December 2026</time> &middot; updated <time datetime="2026-12-11">11 December 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#deciph" title="read from existing decipherment">existing decipherment</a> &middot; Extent: partial (95% of cipher tokens valued, not the word count)</p><!-- /outcome -->
+<p class="outcome">Method: <a href="glossary.html#deciph" title="read from existing decipherment">existing decipherment</a> &middot; Extent: partial (96% of cipher tokens valued, not the word count)</p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#ajbeling">Andrew Beling</a> (solution) &middot; Also credited &middot; <a href="contributors.html#contemporary">Contemporary key or decipherment</a> (key or decipherment used) &middot; <a href="contributors.html#hurter">Friedrich von Hurter</a> (earlier solution for letters 1 and 2)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span class="long">existing decipherment</span></div>
 </section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#letters">The letters</a><a href="#cipher">The cipher</a><a href="#reading">The reading</a><a href="#extent">The extent</a><a href="#open-avenues">Open avenues</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment &middot; partial (95% of cipher tokens valued, not the word count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Existing decipherment &middot; partial (96% of cipher tokens valued, not the word count)</span></p>
 <dl>
 <dt>The letters</dt><dd>Three unsigned letters from Prague to Archduke Ferdinand of Inner Austria at Graz. Hurter places the first just before Matthias&rsquo;s coronation in May 1611 and heads the second 1611; the third is undated and probably of about May&ndash;June 1611 (inferred).</dd>
 <dt>Where</dt><dd>Haus-, Hof- und Staatsarchiv, Vienna, Hausarchiv, Familienakten 2-3, fol. 1r, 3r and 5r (archive information system record 3483953), filed as &ldquo;1608 (ca.)&rdquo;. Not on DECODE. Lead 884 here.</dd>
@@ -192,13 +192,17 @@ The 5-shaped sign (flat top, short curved tail; T1 &quot;ʒ?(s)&quot;, T2 &quot;
 <details class="ftext"><summary>Decipherment of the time</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/transcriptions/decipherment_letter1.txt">decipherment_letter1.txt</a></p><pre translate="no"># Letter 1 (img03, fol. 1r): the German decipherment of the time written under the cipher block. Read on the image by an AI
 # agent (Claude Opus 5.5) on 28 Nov 2026 with Hurter 1853 vol. 6 no. CCLII as an aid, re-checked on the image 9 Dec 2026.
 # Struck words left out. Abbreviations as written (E. F. D. = Euer Fürstliche Durchlaucht; Erz. Leop. = Erzherzog Leopold).
+# 18 Dec 2026 (AI agent of ours, Claude Opus 5.5, from the reader exam&#x27;s line-by-line check of letters 1-2 on the image,
+# verification/kurrent_exam_2026-12-18/exam/GT_NOTES.md, seen again on the image): line 8 &quot;zu&quot; before &quot;excludieren&quot; and
+# &quot;et&quot; before &quot;causa&quot; are struck on the page and are left out (the cipher has &quot;zu&quot; and no &quot;et&quot;); line 15 the decipherer wrote
+# &quot;genelar&quot; (Hurter prints it so; the cipher has &quot;general&quot;).
 Dess hiesige wesen hatt ein böss ansehen, alss seye von denen Böhmen alless allein zu vndergang der Chatolischen vnnd gar
 nicht zu aggrandierung dess Königs Mattias angesehen. Auf E. F. D. hoffen alle Catholische. Es seyn leüt gewesen, die begert
-haben, man solle in jezigen Lantag schliessen den Erz. Leop. vnnd dessen gantze linie ewig von der succession diser Cron zu
-excludieren, et causa in promptu est zelus in religionem; ich aber hör nichts mer davon.
+haben, man solle in jezigen Lantag schliessen den Erz. Leop. vnnd dessen gantze linie ewig von der succession diser Cron
+excludieren, causa in promptu est zelus in religionem; ich aber hör nichts mer davon.
 Der Kayser wierdet von Böhmen übell tractiert, sein vnnd dess hauss v. österreich feindt condoliren ja.
 Die warheit zu sagen, so ist jezt weder der Kayser noch der König Matthias herr alhie, sed turbulentus quisque.
-Es darff ein general krieg hierauff volgen.</pre></details>
+Es darff ein genelar krieg hierauff volgen.</pre></details>
 <details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/decryption/letter1_decode.tsv">letter1_decode.tsv</a></p><pre translate="no"># Unedited output of the key frozen on 28 Nov 2026 (verification/test1_frozen/freeze/table_v1.json, codes 3 6 7 8 9) applied by verification/test1_frozen/scripts/score.py to the cipher of letter 1 as transcribed (verification/test1_frozen/arbiter/agreed.txt). One cipher word per line: cipher &lt;TAB&gt; key output &lt;TAB&gt; HOLE when a sign is doubtful or has no value &lt;TAB&gt; in-lex. Nothing corrected.
 pott	dass		in-lex
 zfkfyk	hieige	HOLE	
@@ -325,9 +329,9 @@ where it gives &quot;hieraus werden&quot;; the reading follows the cipher. The c
 cipher block with a raised mark; the decipherer and Hurter (1853) give &quot;causa in promptu est&quot;.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/reading/letters_en.md">letters_en.md</a></p><pre translate="no"># English translations of the three letters (from the readings in letter1_de.md, letter2_de.md, letter3_de.md)
 
-Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;His Princely Highness&quot; renders E. F. D. (Euer
-Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. Words in square brackets are open in the
-reading.
+Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;Your Princely Highness&quot; renders E. F. D. (Euer
+Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. In letter 2, `[servant]` completes the closing formula in English. In letter 3,
+`[word?]` marks uncertainty in the German.
 
 ## Letter 1 (fol. 1r)
 The state of things here looks as if the Bohemians intended everything solely for the ruin of the Catholics, and not at
@@ -349,18 +353,44 @@ the King or the whole House of Austria, with his consent to remain in the lands 
 would be forestalled. Your Princely Highness&#x27;s most humble [servant].
 
 ## Letter 3 (fol. 5r)
-Fifteen German words of this letter are doubtful (marked `[word?]` in `letter3_de.md`); the translation follows the
-reading as it stands, so phrases resting on them (&quot;amicable reconciliation&quot;, &quot;will have no end&quot;, &quot;in Savoy&quot;, &quot;go on
-serving&quot;, &quot;the next diet&quot;) are less sure than the rest.
 
-Our ministers give the Emperor little advice towards an amicable reconciliation with the King, malice or imprudence
-being the cause. I fear the intrigues will have no end, since some [lords?] do very well out of them. [Malart?] has
-obtained a fief in Savoy worth 70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The
-Landgrave of Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge. He would like
-the Emperor to go into the Empire. It will now be very hard for others to go on serving at this court in such
-circumstances; one would almost have to fall into disgrace or at least into suspicion either with the Emperor
-(through the fault and flattery of certain people) or with the whole House of Austria. The union of the other lands
-with these has been put off to the next diet.</pre></details>
+Fifteen places remain open after the 18 December comparison and the round-18 review (20 Dec 2026), which holds
+*in*, *ins* and *es* (words 34, 62, 81) as doubtful. Word 81, *es* before *müst*, has no English word of its own. Each bracket with a question mark below
+corresponds to one doubtful place in [the German](letter3_de.md). The brackets give possible
+meanings. The evidence for the negative in *no end* is particularly weak. Four readers working
+without the decode read *bey* where the proposed reading has *kein*.
+
+Little advice is given to the Emperor [by?] our ministers towards an [amicable?] [reconciliation?]
+with the King, malice or imprudence being the cause. I fear the intrigues will have [no?] end,
+since some [lords?] do very well [out of them?]. [Malart?] has obtained a fief [in?] Savoy worth
+70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The Landgrave of
+Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge.
+He would [gladly?] see the Emperor go [into?] the Empire. It will now be very hard for others to
+go on [serving?] at this court in [such?] circumstances. [One?] would almost have to fall into
+disgrace or at least into suspicion either with the Emperor (through the fault and flattery of
+certain people) or with the whole House of Austria. The union of the other lands with these
+has been [put off?] to the next diet.
+
+The corresponding German entries, in **English sentence order**, are numbered in
+[the word table](letter3_words.tsv). Translating the German reverses the order of 73 and 80.
+
+| Word | German proposal | English proposal |
+|---:|---|---|
+| 1 | Von | by |
+| 9 | gemütlicher | amicable |
+| 10 | versöhnung | reconciliation |
+| 20 | kein | no |
+| 26 | Herrn | lords |
+| 28 | darbey | out of them |
+| 30 | Malart (code 15) | Malart |
+| 34 | in | in |
+| 58 | gern | gladly |
+| 62 | ins | into |
+| 80 | zu dienen | serving |
+| 73 | solcher | such |
+| 81 | es | (expletive, not translated) |
+| 83 | einer | one |
+| 110 | differirt | put off |</pre></details>
 <h3>Letter 2, fol. 3r: the Emperor&#x27;s threatened move to an imperial city</h3>
 <p>The Emperor, refused residence in Prague, is to leave for an imperial city and may carry the Roman crown out of the House of Austria; the writer asks that the King or the House treat him gently.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/transcriptions/cipher_settled.txt">cipher_settled.txt</a></p><pre translate="no">Settled cipher transcription, 9 Dec 2026: the transcription frozen on 28 Nov 2026 (verification/test1_frozen/arbiter/agreed.txt,
@@ -616,9 +646,9 @@ table. The code 6 is rendered by the decipherer &quot;König v. Vngarn&quot;. Th
 has one more sign (&quot;disgustierter&quot;), and &quot;dem&quot; where the key gives &quot;den&quot; before &quot;ganzen&quot;.</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/reading/letters_en.md">letters_en.md</a></p><pre translate="no"># English translations of the three letters (from the readings in letter1_de.md, letter2_de.md, letter3_de.md)
 
-Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;His Princely Highness&quot; renders E. F. D. (Euer
-Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. Words in square brackets are open in the
-reading.
+Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;Your Princely Highness&quot; renders E. F. D. (Euer
+Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. In letter 2, `[servant]` completes the closing formula in English. In letter 3,
+`[word?]` marks uncertainty in the German.
 
 ## Letter 1 (fol. 1r)
 The state of things here looks as if the Bohemians intended everything solely for the ruin of the Catholics, and not at
@@ -640,21 +670,47 @@ the King or the whole House of Austria, with his consent to remain in the lands 
 would be forestalled. Your Princely Highness&#x27;s most humble [servant].
 
 ## Letter 3 (fol. 5r)
-Fifteen German words of this letter are doubtful (marked `[word?]` in `letter3_de.md`); the translation follows the
-reading as it stands, so phrases resting on them (&quot;amicable reconciliation&quot;, &quot;will have no end&quot;, &quot;in Savoy&quot;, &quot;go on
-serving&quot;, &quot;the next diet&quot;) are less sure than the rest.
 
-Our ministers give the Emperor little advice towards an amicable reconciliation with the King, malice or imprudence
-being the cause. I fear the intrigues will have no end, since some [lords?] do very well out of them. [Malart?] has
-obtained a fief in Savoy worth 70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The
-Landgrave of Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge. He would like
-the Emperor to go into the Empire. It will now be very hard for others to go on serving at this court in such
-circumstances; one would almost have to fall into disgrace or at least into suspicion either with the Emperor
-(through the fault and flattery of certain people) or with the whole House of Austria. The union of the other lands
-with these has been put off to the next diet.</pre></details>
+Fifteen places remain open after the 18 December comparison and the round-18 review (20 Dec 2026), which holds
+*in*, *ins* and *es* (words 34, 62, 81) as doubtful. Word 81, *es* before *müst*, has no English word of its own. Each bracket with a question mark below
+corresponds to one doubtful place in [the German](letter3_de.md). The brackets give possible
+meanings. The evidence for the negative in *no end* is particularly weak. Four readers working
+without the decode read *bey* where the proposed reading has *kein*.
+
+Little advice is given to the Emperor [by?] our ministers towards an [amicable?] [reconciliation?]
+with the King, malice or imprudence being the cause. I fear the intrigues will have [no?] end,
+since some [lords?] do very well [out of them?]. [Malart?] has obtained a fief [in?] Savoy worth
+70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The Landgrave of
+Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge.
+He would [gladly?] see the Emperor go [into?] the Empire. It will now be very hard for others to
+go on [serving?] at this court in [such?] circumstances. [One?] would almost have to fall into
+disgrace or at least into suspicion either with the Emperor (through the fault and flattery of
+certain people) or with the whole House of Austria. The union of the other lands with these
+has been [put off?] to the next diet.
+
+The corresponding German entries, in **English sentence order**, are numbered in
+[the word table](letter3_words.tsv). Translating the German reverses the order of 73 and 80.
+
+| Word | German proposal | English proposal |
+|---:|---|---|
+| 1 | Von | by |
+| 9 | gemütlicher | amicable |
+| 10 | versöhnung | reconciliation |
+| 20 | kein | no |
+| 26 | Herrn | lords |
+| 28 | darbey | out of them |
+| 30 | Malart (code 15) | Malart |
+| 34 | in | in |
+| 58 | gern | gladly |
+| 62 | ins | into |
+| 80 | zu dienen | serving |
+| 73 | solcher | such |
+| 81 | es | (expletive, not translated) |
+| 83 | einer | one |
+| 110 | differirt | put off |</pre></details>
 <h3>Letter 3, fol. 5r: ministers, Leuchtenberg and the Savoy fief (not found in print) <span class="st partial">read in part</span></h3>
-<p>The Emperor&#x27;s ministers do not advise reconciliation with the King; a person (code 15) has obtained a fief in Savoy worth 70,000 gold scudi; the Landgrave of Leuchtenberg conducts everything alone without the Emperor&#x27;s knowledge; the writer can hardly go on serving; the union of the lands is put off to the next diet.</p>
-<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (84% of words read sure here); the holes are marked in the reading.</p>
+<p>The Emperor receives little advice on what may be reconciliation with the King. An unidentified person (code 15) has obtained a fief in Savoy worth 70,000 gold scudi. Leuchtenberg reportedly conducts affairs alone, often without the Emperor&#x27;s knowledge. The last sentence mentions the next diet. The proposed postponement of the union depends on a doubtful verb.</p>
+<p class="muted">Builds coherent sentences, but under the read bar of 95% of words read as sense (86% of words read sure here); the holes are marked in the reading.</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/transcriptions/cipher_settled.txt">cipher_settled.txt</a></p><pre translate="no">Settled cipher transcription, 9 Dec 2026: the transcription frozen on 28 Nov 2026 (verification/test1_frozen/arbiter/agreed.txt,
 settled by an AI arbiter from two blind AI transcriptions, raw/blind_T1_2026-11-28.txt and raw/blind_T2_2026-11-28.txt) with three
 changes in letter 3 made on 9 Dec 2026 on the image (img11) by the checking agent, supported by a third blind transcription
@@ -726,6 +782,10 @@ The 5-shaped sign (flat top, short curved tail; T1 &quot;ʒ?(s)&quot;, T2 &quot;
 # places: G01 Von (all three: Das); G02 gemüetlicher versönung; G04 kein (all three: bey; the cold checker sees a dotted
 # y with a descender, &quot;beÿ&quot;); G05 darbey; G06 in; G09 er sähe gern; G10 das/ins; G11 solcher; G12 zudienen, es, einer;
 # G15 diesen; G16 künftigen, differiert. These words are kept as read here, after the decode, but count as doubtful.
+# 18 Dec 2026: a fourth blind reading of these places, by an AI reader given lines of the same hand from letters 1-2 with
+# their text as a comparison alphabet (raw/blind_2026-12-18_L3.tsv), reads G06 In, G10 in dz, G12 Es, G15 disen and G16
+# künfftig(en) as here; it reads otherwise at G01 (Dan), G02 (zugleich, [x]säumen), G04 (bey), G09 (er + unread), G11
+# (allhier), G12 (Zeitung, sein), G16 (dissonieren), and could not read G05 darbey; the name in G05 it reads Malers.
 G01 Von vnseren ministris wierdt der Kayser wenig zu
 G02 gemüetlicher versönung mit dem König geratten malitia vel
 G03 imprudentia in ca ē, ich fürcht die practiken werd[en]
@@ -862,7 +922,10 @@ is doubtful; `[word]` the key gives another letter or word and the word is taken
 the cipher block. u/v, i/j, y and doubled letters are not marked. Cold check of 10 Dec 2026: fifteen words that the key
 does not give are marked `[word?]` (or changed from `{?word}`) because the decipherment&#x27;s word there was read only by
 readers who had seen the decode, and none of three blind readings of the German has it (`reading/letter3_words_judged.tsv`,
-status gloss_probable, with the blind readings); they count as holes. Word table with a note on every marked word:
+status gloss_probable, with the blind readings); they count as holes. Blind reading of 18 Dec 2026 (one AI reader given lines of the same hand from letters 1-2 with their text, not the
+decode; `transcriptions/raw/blind_2026-12-18_L3.tsv`): five of the fifteen read as the reading has them (in, ins, es, disen, künftigen). At the round-18 review of PR #2905
+(20 Dec 2026) the maintainers counted conservatively: in, ins and es (two short words and one read with context, from
+one AI reader whose class failed the Kurrent exam) stay `[word?]`, holes; disen and künftigen stand. Thirteen stay `[word?]`. Word table with a note on every marked word:
 `reading/letter3_words_judged.tsv` and `reading/letter3_words.tsv`.
 
 [Von?] {?unseren} [ministris] wierdt dem {Kaiser} wenig zu [gemütlicher?] [versöhnung?] mit dem {König} {?geratten},
@@ -872,8 +935,8 @@ written over the Δ) werdt erlangt. {Landgraf von Leuchtenberg} sol final preten
 {?expedirt} alles allein, &lt;wie man sagt&gt;, uil [ohne] uorwisen des {Kaiser}. Er sähe [gern?], das der {Kaiser}
 [ins?] reich zuge. Es [wirdt] {?andern} [jetzt] sehr schwer falen, [bey] [solcher?] [beschaffenheit] an diesem hoff
 ferners [zu dienen?]; [es?] müst [einer?] schier endweder {?bey} den {Kaiser} &lt;(quorundam culpa et adulatione)&gt; oder den
-[gantzen] {Haus Österreich} in ungnaden oder doch [suspicion] komen. Die union der andern {?länder} mit [diesen?] ist
-auf [künftigen?] [landtag] [differirt?].
+[gantzen] {Haus Österreich} in ungnaden oder doch [suspicion] komen. Die union der andern {?länder} mit [disen] ist
+auf [künftigen] [landtag] [differirt?].
 
 Notes.
 - `[Herrn?]`: the cipher has three signs that give &quot;scr&quot;; the decipherer struck a short word and wrote a word read as
@@ -890,9 +953,9 @@ Notes.
   this check).</pre></details>
 <details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/reading/letters_en.md">letters_en.md</a></p><pre translate="no"># English translations of the three letters (from the readings in letter1_de.md, letter2_de.md, letter3_de.md)
 
-Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;His Princely Highness&quot; renders E. F. D. (Euer
-Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. Words in square brackets are open in the
-reading.
+Close translations by an AI agent (Claude Opus 5.5), 9 Dec 2026. &quot;Your Princely Highness&quot; renders E. F. D. (Euer
+Fürstliche Durchlaucht), the addressee, Archduke Ferdinand of Inner Austria. In letter 2, `[servant]` completes the closing formula in English. In letter 3,
+`[word?]` marks uncertainty in the German.
 
 ## Letter 1 (fol. 1r)
 The state of things here looks as if the Bohemians intended everything solely for the ruin of the Catholics, and not at
@@ -914,18 +977,44 @@ the King or the whole House of Austria, with his consent to remain in the lands 
 would be forestalled. Your Princely Highness&#x27;s most humble [servant].
 
 ## Letter 3 (fol. 5r)
-Fifteen German words of this letter are doubtful (marked `[word?]` in `letter3_de.md`); the translation follows the
-reading as it stands, so phrases resting on them (&quot;amicable reconciliation&quot;, &quot;will have no end&quot;, &quot;in Savoy&quot;, &quot;go on
-serving&quot;, &quot;the next diet&quot;) are less sure than the rest.
 
-Our ministers give the Emperor little advice towards an amicable reconciliation with the King, malice or imprudence
-being the cause. I fear the intrigues will have no end, since some [lords?] do very well out of them. [Malart?] has
-obtained a fief in Savoy worth 70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The
-Landgrave of Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge. He would like
-the Emperor to go into the Empire. It will now be very hard for others to go on serving at this court in such
-circumstances; one would almost have to fall into disgrace or at least into suspicion either with the Emperor
-(through the fault and flattery of certain people) or with the whole House of Austria. The union of the other lands
-with these has been put off to the next diet.</pre></details>
+Fifteen places remain open after the 18 December comparison and the round-18 review (20 Dec 2026), which holds
+*in*, *ins* and *es* (words 34, 62, 81) as doubtful. Word 81, *es* before *müst*, has no English word of its own. Each bracket with a question mark below
+corresponds to one doubtful place in [the German](letter3_de.md). The brackets give possible
+meanings. The evidence for the negative in *no end* is particularly weak. Four readers working
+without the decode read *bey* where the proposed reading has *kein*.
+
+Little advice is given to the Emperor [by?] our ministers towards an [amicable?] [reconciliation?]
+with the King, malice or imprudence being the cause. I fear the intrigues will have [no?] end,
+since some [lords?] do very well [out of them?]. [Malart?] has obtained a fief [in?] Savoy worth
+70,000 gold scudi. The Landgrave of Leuchtenberg is to lay claim to Finale. The Landgrave of
+Leuchtenberg conducts everything alone, as they say, much without the Emperor&#x27;s knowledge.
+He would [gladly?] see the Emperor go [into?] the Empire. It will now be very hard for others to
+go on [serving?] at this court in [such?] circumstances. [One?] would almost have to fall into
+disgrace or at least into suspicion either with the Emperor (through the fault and flattery of
+certain people) or with the whole House of Austria. The union of the other lands with these
+has been [put off?] to the next diet.
+
+The corresponding German entries, in **English sentence order**, are numbered in
+[the word table](letter3_words.tsv). Translating the German reverses the order of 73 and 80.
+
+| Word | German proposal | English proposal |
+|---:|---|---|
+| 1 | Von | by |
+| 9 | gemütlicher | amicable |
+| 10 | versöhnung | reconciliation |
+| 20 | kein | no |
+| 26 | Herrn | lords |
+| 28 | darbey | out of them |
+| 30 | Malart (code 15) | Malart |
+| 34 | in | in |
+| 58 | gern | gladly |
+| 62 | ins | into |
+| 80 | zu dienen | serving |
+| 73 | solcher | such |
+| 81 | es | (expletive, not translated) |
+| 83 | einer | one |
+| 110 | differirt | put off |</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/prague1611/key/key.tsv">key.tsv</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
@@ -942,13 +1031,13 @@ with these has been put off to the next diet.</pre></details>
 <p class="muted">Transcriptions, key, decodes, readings, word tables, tests and the print searches (<code translate="no">sources.md</code>): <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/prague1611">targets/prague1611/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, updated 11 December 2026, repository commit 9d2b0a0b65, https://cyphersolver.com/prague1611.html.</p>
-<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, updated 11 December 2026, repository commit 9d2b0a0b65, https://cyphersolver.com/prague1611.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-prague1611,
+<p class="citetext">Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, updated 11 December 2026, repository commit 86937c6d44, https://cyphersolver.com/prague1611.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling, “Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)”, Cyphersolver, posted 10 December 2026, updated 11 December 2026, repository commit 86937c6d44, https://cyphersolver.com/prague1611.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-prague1611,
   author = {Andrew Beling},
   title = {Three ciphered letters from Prague to Archduke Ferdinand, 1611 (HHStA Familienakten 2-3)},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 10 December 2026, updated 11 December 2026, repository commit 9d2b0a0b65},
+  note = {posted 10 December 2026, updated 11 December 2026, repository commit 86937c6d44},
   url = {https://cyphersolver.com/prague1611.html}
 }">Copy BibTeX</button></p>
 </details>

@@ -66,7 +66,7 @@
 </section>
 
 <main>
-<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/lorenzo1485/NOTES.md" rel="noopener">targets/lorenzo1485</a> is working on this cipher (status: in progress (attempted, open, blocked on legibility at the only online resolution, 1272 px; no key matched; lead: two-digit name codes 10/11/12/13/16 as in key LXXII 184)). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/lorenzo1485/NOTES.md" rel="noopener">targets/lorenzo1485</a> is working on this cipher (status: in progress (Gabbrielli key 24 matched, with two AI-assisted partial readings in attempt_fauxnatty/; profile retains not read pending full human paleographic verification and recovery of worn lines and nine unattested signs)). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/2324.html</p>
@@ -78,12 +78,10 @@ You are helping a public research project read historical cipher letters that no
 
 START HERE: the project is already working on this cipher. Read these notes before anything else and
 build on them; they record what was transcribed, tried and ruled out, and the next step:
-  https://github.com/dbourdeau/cyphersolver/blob/main/targets/lorenzo1485/NOTES.md  (status: in progress (attempted, open, blocked on legibility at the only online resolution, 1272 px; no key matched; lead: two-digit name codes 10/11/12/13/16 as in key LXXII 184))
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/lorenzo1485/NOTES.md  (status: in progress (Gabbrielli key 24 matched, with two AI-assisted partial readings in attempt_fauxnatty/; profile retains not read pending full human paleographic verification and recovery of worn lines and nine unattested signs))
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  fauxnatty (Claude Code, Claude Fable (with Gemini prep)), since 2026-12-18, last activity 2026-12-18: issue #2734 https://github.com/dbourdeau/cyphersolver/issues/2734
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+2324&amp;catalogue=2324
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          "Magnifico Lorenzo" cipher letter with news from Naples; scattered letters over a few signs, otherwise bare
@@ -98,7 +96,9 @@ THE CIPHER
     - image id 79627: https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=79627
 
 WHAT IS KNOWN
-  Status: Mostly bare: a later hand wrote single letters or pairs (e, o, t, so, an ...) over some signs, a partial or attempted decipherment, not a running gloss. Those pairs are a start for the key.
+  Known so far (checked 21 Oct 2026): Key identified as Gabbrielli key 24 (Piero Capponi 1486 cipher, Yale Dataverse 58-28), matched by fauxnatty on McBratney's pointer; two AI-assisted partial readings give connected Italian on the clearer lines (Sarzana, the chapter of Bagnolo, the Cardinal of Sant'Angelo), fitting 1486 (targets/lorenzo1485, PR #2837). Both sides decoded, not read.
+  Still open: The worn lines (mostly [?]) and nine signs with no value in key 24; the reading needs a check of the signs against the ASFi scan.
+  History and prior art: Mostly bare: a later hand wrote single letters or pairs (e, o, t, so, an ...) over some signs, a partial or attempted decipherment, not a running gloss. Those pairs are a start for the key.
   Outcome so far: In progress here, in targets/lorenzo1485/.
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, document or correspondent; DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap for undated pieces.
   Check first: Transcribe both sides at full size; collect the superscript values; solve the rest (homophonic substitution).
@@ -169,9 +169,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> homophonic symbol cipher of digits, letters (8, g, z, m, n, A, R, M) and signs; many signs carry small superscript letters (o, e, n, m, t, s, d, 'so'/'50', w) in what looks like the same ink, over roughly a third of the signs. They are not a decipherment: read in order (verso line 1: e, n, o, w, w, e, w, e, o ...) they give no Italian, they include 'w' (not an Italian letter) and the same superscript sits over different base signs; whether they belong to the cipher's own notation or are isolated trial values cannot be told at 1272 px (the lead's 'later hand' is not confirmed). No running interlinear, marginal or foot decipherment on either side. Neighbours 72/215 (1514 code with its own gloss, different system) and 72/217 (Latin medical recipes) give none. (ASF MAP filza LXXII doc. 216 recto/verso at the server maximum, native 1272x1795 (IIIF https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000517.ptif and A0000518; riproduzione 79626-79627), five 1.6x bands per side and 3x crops; checked 2026-11-06 by claude leads review batch n10) <a href="https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100072/A0000517.ptif" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Key identified as Gabbrielli key 24 (Piero Capponi 1486 cipher, Yale Dataverse 58-28), matched by fauxnatty on McBratney's pointer; two AI-assisted partial readings give connected Italian on the clearer lines (Sarzana, the chapter of Bagnolo, the Cardinal of Sant'Angelo), fitting 1486 (targets/lorenzo1485, PR #2837). Both sides decoded, not read.</p><p class="ko"><i class="o">open</i> The worn lines (mostly [?]) and nine signs with no value in key 24; the reading needs a check of the signs against the ASFi scan.</p>
 
-
-<p><b>Status and prior art.</b> Mostly bare: a later hand wrote single letters or pairs (e, o, t, so, an ...) over some signs, a partial or attempted decipherment, not a running gloss. Those pairs are a start for the key.</p>
+<p><b>History and prior art.</b> Mostly bare: a later hand wrote single letters or pairs (e, o, t, so, an ...) over some signs, a partial or attempted decipherment, not a running gloss. Those pairs are a start for the key.</p>
 <p><b>Outcome so far.</b> In progress here, in targets/lorenzo1485/. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, document or correspondent; DECODE dumps in the repo have no ASF MAP ciphertext record; Tomokiyo and Lasry not searched in this run. Marco Vito (Vienna) works on encrypted MAP letters of 1486-1491 (research/medici_bia/README.md): check overlap for undated pieces..</p>
 <p><b>Check first.</b> Transcribe both sides at full size; collect the superscript values; solve the rest (homophonic substitution).</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/lorenzo1485/NOTES.md" rel="noopener">targets/lorenzo1485/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/lorenzo1485" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/gramont1529/NOTES.md" rel="noopener">targets/gramont1529/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gramont1529" rel="noopener">the folder</a>)</li></ul>
@@ -197,7 +197,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=c991dd43"></script>
+<script src="catalogue-data.js?v=714478f5"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>
