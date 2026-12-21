@@ -1,0 +1,197 @@
+{
+ "4015": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "not online",
+   "where": "Not seen in this pass: api.rigsarkivet.dk (frames 48900060, 48900072, 48900073) and arkivalieronline.rigsarkivet.dk reset the connection on 20 Dec 2026 (TLS handshake broken off, curl error 35 and WinError 10054; one attempt each, not repeated). Compared instead on the records: this lead's folio note and the finder's report in issue #1193, against catalogue 5490 (vetted 8 Dec 2026 on the scan https://api.rigsarkivet.dk/ao/v1/images/48900072) and the vetting of 5 Dec 2026 (research/vetting_2026-12-05_nordic_german/), which saw unit 261375 image 21 at 4416 px.",
+   "extent": "From the records: letter B, dispatch no. 12, image 21 right (40 lines, 452 groups) continued on image 22 left (41 lines, ending in two lines of clear Danish); a small cipher slip on image 9 right; letter A (images 7 right to 8) with its clear copy (images 5 right to 7 left), which the lead itself excludes.",
+   "cipher": "From the 5 Dec 2026 vetting and catalogue 5490, not from me: about 40 lines of bare dotted numbers on image 21 (one- and two-digit homophones and three- and four-digit codes, opening 26.42.13.61.84.10.46.55.6.74.36.46.37.21.914.1242), a few clear words, no gloss. The slip on image 9 right has not been described by anyone beyond the finder's words 'a small cipher slip'."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Krag\", \"Buchwald\", \"Nederlandene\", \"Rigsarkivet\" (20 Dec 2026): 0 records each; the Danish Hague despatches of 1660 are not on DECODE as far as its keyword search shows.",
+   "tomokiyo": "Cryptiana danish.htm (its only Danish article: the Haxthausen table-switching cipher printed by Lindenfels 1819, probably of the 1680s) and GL.htm, unsolved.htm, german.htm, dutch.htm searched for Krag, Buchwald, Danish and 1660: nothing on the Hague embassy of 1660.",
+   "lasry": "GL.htm (Lasry's solutions) searched for Krag, Buchwald, Danish, Copenhagen: no Danish item of 1660.",
+   "edition": "No edition of dispatch no. 12 known: catalogue 5490's vetting records that exact searches found none and that Laursen, Danmark-Norges Traktater vol. 5 (runeberg.org/danotrak/5), gives the diplomatic context only. Not re-opened here.",
+   "literature": "The only work on this cipher is the finder's own (issue #1193, closed 10 Dec 2026): key K3 rebuilt from letter A and its clear copy; a pre-registered test on letter B failed the bar (0.690 against 0.438). No published decipherment."
+  },
+  "key_check": "Not tested here. K3 (about 70 homophones and 75 codes, the finder's, never filed in the repository) did not reach the bar on letter B; the related Danish Hague key of lead 3947 and the Buchwaldt 1660 key (unit 261380, PR #1163) are the same family. All of this now belongs to catalogue 5490.",
+  "key_in_volume": "Letter A (images 7 right to 8) with its clear copy (images 5 right to 7 left) in the same unit 261375, from which the finder aligned K3; not tested by me.",
+  "duplicates": "known.py \"261375\" \"19852695\" \"Nederlandene 8\" (20 Dec 2026): catalogue 5490 has the same unit, epid and frames: 'Arkivalieronline unit 261375, frames 21r-22l, dispatch no. 12', 'approximately 452 groups across two pages', docket on frame 23 with both ambassadors' names, verdict open (8 Dec 2026, dbourdeau with Codex). Letter B of this lead (no. 12, image 21 right, 452 groups, margin Otte Krag / Buchwalt) and its 'page on image 22 left' are therefore that entry. The other leads naming 261375 (3947 and its siblings) cite it only for the K3 family. Open issues and pull requests (20 Dec 2026) checked for 4015, 261375, Krag and Buchwaldt: none.",
+  "searches": [
+   {
+    "query": "known.py \"261375\" \"19852695\" \"Nederlandene 8\"; catalogue.json entry 5490 read",
+    "result": "Catalogue 5490 = unit 261375 frames 21r-22l, dispatch no. 12, 452 groups: the lead's letter B and page 22 left."
+   },
+   {
+    "query": "decode_search.py \"Krag\" \"Buchwald\" \"Nederlandene\" \"Rigsarkivet\"",
+    "result": "0 records each."
+   },
+   {
+    "query": "gh issue view 1193 (finder's report on unit 261375)",
+    "result": "Letter B = no. 12, image 21 right; slip image 9 right; page image 22 left kept as reserve; K3 test failed."
+   },
+   {
+    "query": "api.rigsarkivet.dk/ao/v1/images/48900060, 48900072, 48900073 (frames 9, 21, 22)",
+    "result": "Connection reset; images not seen in this pass."
+   }
+  ],
+  "verdict": "duplicate",
+  "closed": "Same document as catalogue 5490: letter B of this lead is dispatch no. 12 of Rigsarkivet TKUA Nederlandene 8-27, unit 261375, image 21 right continued on image 22 left (the lead's 'page on image 22 left'), about 452 groups, already promoted and vetted open on 8 Dec 2026. Letter A is read by its clear copy in the same unit (the lead says so). Left over and not covered by 5490: the small cipher slip on image 9 right, never described; it was not seen here (host reset) and should become a lead of its own if it holds ciphertext."
+ },
+ "3863": {
+  "unvetted": "The handwritten note headed 'Aufgenommen:' under the answer on frame 1093 still has to be read by a person who reads German Kurrent before a verdict can be given. My tentative reading: 'Ubungsspruch fur Geheimschriftverkehr. Ent[schlusseln?] ... durch wen bei dortiger Stelle entschlusseln erfolgt? Division 3.' A letter-count test argues against its being frame 1094's plain text in full: frame 1093's 112 letters are almost exactly a transposition of the second note headed 'Befordert:' as I read it ('Ubungsspruch fur Geheimschriftverkehr. Entschlusseln erfolgt durch Besetzung der Standortfunkstelle. F.A. 3 Lankwitz', with ch as q; 106 of 112 letters agree in count), so the same system would need m and p for 'Ubungsspruch ... Geheim' in frame 1094, and frame 1094 has neither m nor p and only three i. But the second half of the note ('durch wen bei dortiger Stelle entschlusseln erfolgt', 44 letters) fits inside frame 1094's letter counts, leaving 64 letters (with four v, four x, three q) unexplained. So either the note is a partial or paraphrased reading, or my reading of its first line is wrong. Lead is reserved by Jacob Houtrouw until 26 Dec 2026 for the decipherment attempt.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "NARA RG 242, T405 roll 1, frames 1093 and 1094, the catalogue's own TIFFs (T405-0001-01093.tif, -01094.tif, 3,632 x 6,320 px), fetched 20 Dec 2026 without a login (the transfers broke off and were completed with range requests). Frame 1094's cipher block and both notes on frame 1093 read on crops at full resolution.",
+   "extent": "Frame 1094: 3. Division, Stonach Nr. [4]52/33 geh., Berlin, 22 Juli 1933, 'Ubungsspruch', heading 2007 - 108 - 1515 - 7578, 21 five-letter groups and a group of three (108 letters), 'An Verteiler (Gruppe III)', receipt stamp of the 3. (Preussische) Fahrabteilung 'Eing. 25.7.33', J.Nr. 492/33. Frame 1093: the Fahrabteilung's draft answer (Entwurf) of 25.7.33, heading 2507 - 1000 - 112 - 0185, 112 letters, signed by the Kommandeur, with two pencilled notes below.",
+   "cipher": "Frame 1094 as I read it: sbulq loqet tsres nvkqr / euleh elldi teefu nfxvs / ergri ervwu dsxbr rhtxo / rqasu sntrg eeesg olsvr / rlusg xuedt edtrq eetnt / efeni ewt. Letter counts e19 r12 s10 t10 l7 u7 n5 q5 d4 g4 v4 x4 f3 i3 o3 b2 h2 w2 a1 k1, no c, j, m, p, y, z: German-like frequencies with ch written q, as in a transposition. Nothing is written on frame 1094 between or beside the groups. The decipherment question is the 'Aufgenommen' note on frame 1093 (see the unvetted reason)."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Reichswehr', 'Fahrabteilung' (0 records) and '1933' (two unrelated rows: Uppsala C 513, Koblenz AFB 1917) on 20 Dec 2026: no Reichswehr traffic of 1933 on DECODE.",
+   "tomokiyo": "Cryptiana copies of 20 Dec 2026 (unsolved.htm, crypto.htm, german.htm) searched for Reichswehr, Fahrabteilung, T405, Ubungsspruch and 1933: no Reichswehr exercise traffic; the 1933 hits are other topics.",
+   "lasry": "GL.htm (copy of 20 Dec 2026) searched for Reichswehr, 1933, T405 and Fahrabteilung: nothing; Lasry's German work there is of the First World War and earlier.",
+   "edition": "No edition of the T405 files is known; the edition question here is the plain text pencilled on frame 1093 itself, which is the item to be read (see unvetted).",
+   "literature": "The lead's own searches of 22 Nov 2026 (HistoCrypt, Lasry, web) and the vetting of 5 Dec 2026 (research/vetting_2026-12-05_telegrams) found no description of this 1933 system; not repeated beyond the DECODE and Cryptiana checks above. Bundesarchiv RH 57/72 not consulted."
+  },
+  "key_check": "No key tested. The count test above is not a decipherment: it shows frame 1093 is consistent with a pure transposition of its 'Befordert' note, which, if confirmed, gives the system for the July message too.",
+  "duplicates": "known.py 'T405' and 'Fahrabteilung' (20 Dec 2026): only this lead and the T405 sweep notes; frame 1093 has no row of its own. Open issues and pull requests (list of 20 Dec 2026) do not name 3863, T405 or the Fahrabteilung.",
+  "searches": [
+   {
+    "query": "NARA T405 roll 1 frames 1093 and 1094 at 3,632 px; both pencilled notes on 1093 cropped at full size",
+    "result": "108-letter message, no gloss on 1094; 'Aufgenommen' and 'Befordert' notes on 1093 read tentatively."
+   },
+   {
+    "query": "letter counts of frame 1093 against its 'Befordert' note and of frame 1094 against its 'Aufgenommen' note (ch as q)",
+    "result": "1093 fits a transposition of its note (106/112); 1094 lacks m and p, so the note is at most a partial plain text of it."
+   },
+   {
+    "query": "known.py 'T405' 'Fahrabteilung'; decode_search.py 'Reichswehr' 'Fahrabteilung' '1933'",
+    "result": "Own row and sweep notes only; DECODE nothing relevant."
+   }
+  ]
+ },
+ "9312": {
+  "unvetted": "The one source that may print this telegram's substance could not be opened: Borzecki's study on the Riga peace in the PISM PDF (www.pism.pl/upload/.../1615923855470.pdf, p. 209 n. 43, which the vetting of 12 Dec 2026 says quotes General Staff instructions to Kulinski dated 25 and 29 September 1920) answered with an Incapsula bot-check page on 20 Dec 2026, and was left alone; an archived copy was not used. The leaf itself is seen and bare (below). Next: open Borzecki p. 209 n. 43 (or the English edition, The Soviet-Polish Peace of 1921, Yale 2008, at the same note) and compare the 25 September instruction with 44044/II; if it is this telegram, the verdict is read or partly_read from print.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "WBH scan of CAW I.301.8.640 part 7, archived copy web.archive.org/web/20200703134704id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_7.pdf (127 pages, fetched once on 20 Dec 2026), PDF page 89, embedded page image 2,416 x 3,884 px, read on full-resolution crops of the group block, the foot and the margins.",
+   "extent": "One typed sheet: 'Riga. Delegation Polonaise de la Paix gen. Kulinski', preamble 'Ndsztgen vingtcinq 44044 rzymdwa' (Naczelne Dowodztwo Sztab Generalny, the 25th, no. 44044, Roman II), then 124 four-digit groups in twelve lines (5 on the first, eleven a line, 9 on the last, ending 5739 . -), foot 'Naczelne Dowodztwo W.P. / Sztab Generalny / Sz. No. 43083/II', 'Warszawa dn. 25/9-20', 'Szyfrowal' with a signature, 'Szef Wydzialu 1. Biura Szyfrowego', 'Stacja Radjo-Telegraficzna Nadac', 'Szef Sztabu Generalnego /-/ Rozwadowski m.p. General porucznik', 'Za zgodnosc' signature, pencil '(122-25)', blue '1/43083', ink number 820.",
+   "cipher": "Four-digit groups typed with the letter o for zero: 6777 7884 7116 (first figure overtyped) 4718 3321 / 5o74 1757 4238 o491 4339 3382 468o 8228 8629 6o42 8311 / ... / 3o42 634o 6196 6562 1748 882o o186 3632 5739. No figures or words are written over, under or beside the groups, and no clear text is filed on the neighbouring pages 88 and 90 for this number."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Kulinski' (with the Polish n), 'Rozwadowski' and 'Polish-Soviet' on 20 Dec 2026: 0 records each; DECODE holds no Polish General Staff traffic of 1920 by these names.",
+   "tomokiyo": "Cryptiana copies of 20 Dec 2026 searched for Kuli, Rozwadowski, 44044 and 43083: nothing; the Riga hits on GL.htm and unsolved.htm are other centuries and senders.",
+   "lasry": "GL.htm (20 Dec 2026) searched for 44044, 43083, Kuli and Rozwadowski: no occurrence; the 'Polish' hits are not of 1920.",
+   "edition": "NOT OPENED: Borzecki, PISM PDF p. 209 n. 43 (Incapsula bot check, 20 Dec 2026). The PISM series Polskie Dokumenty Dyplomatyczne for 1920 was not searched for a 25 September instruction to the Riga delegation.",
+   "literature": "M. Grajek, 'Documents of Polish-Soviet War of 1919-1920 Codebreaking' (HistoCrypt; PDF from ecp.ep.liu.se read as text, 20 Dec 2026): a folder-level survey of the WBH digitisation, naming the Riga mission's station log (section 4.5) but no individual telegram. One web search on Borzecki, Kulinski, Riga, 25 September 1920 and the instructions found background on the Riga talks only."
+  },
+  "key_check": "No key tested. The project's work on Polish 1920 four-digit traffic (targets/kodst1920, PR #1926) has no confirmed key for the General Staff's outgoing series; not applied here.",
+  "key_held": "targets/kodst1920 (Kod St I research) covers Polish four-digit traffic of 1920; its applicability to outgoing General Staff telegrams like 44044 is not established and it was not tried.",
+  "duplicates": "catalogue.json and leads.json scanned on 20 Dec 2026 for I.301.8.640 part 7 with PDF 89, 44044, 43083 and the first groups '6777 7884': only this lead. Neighbouring catalogue entries from the same part (6651, 6660, 6678) are other dispatches of September 1920. known.py '44044' '43083/II' 'Kulinski' 'I.301.8.640': own row; Kulinski hits are other catalogue telegrams of November 1920.",
+  "searches": [
+   {
+    "query": "WBH I_301_8_640_7.pdf (archived id_ copy), PDF page 89 at 2,416 px, with pages 88 and 90",
+    "result": "124 bare four-digit groups for Kulinski at Riga, 25/9-20, Sz. No. 43083/II; no decipherment."
+   },
+   {
+    "query": "catalogue.json and leads.json scanned for 640 part 7 + 89/44044/43083 and '6777 7884'; known.py '44044' '43083/II' 'Kulinski' 'I.301.8.640'",
+    "result": "Only this lead; no duplicate."
+   },
+   {
+    "query": "pism.pl Borzecki PDF (1615923855470.pdf) for p. 209 n. 43",
+    "result": "Incapsula bot-check page; not opened."
+   },
+   {
+    "query": "web: Borzecki Kulinski Riga 25 September 1920 instructions Polakiewicz telegram Naczelne Dowodztwo",
+    "result": "Background on the Riga talks; nothing on telegram 44044."
+   }
+  ]
+ },
+ "8969": {
+  "unvetted": "Two prior-art questions stay open. (1) The printed edition named by the 12 Dec 2026 vetting, Bitwa o Ukraine 1 I - 24 VII 1920, part 3 vol. 1 (15 June - 7 July), was not found online in one web search on 20 Dec 2026 and was not opened; it may print a Polish translation of this intercept. (2) The WBH digitisation also holds folders of Polish translations of deciphered Soviet radiograms (Grajek's HistoCrypt survey, sections 4.6, 4.8 and 4.12), and these were not searched for a 1 July 1920 no. 39 from 8 NQ to OVU. The leaves themselves are seen and bare (below). Next: open the Bitwa o Ukraine volume at 1 July 1920, then the translation folders of I.301.8 for the same date and route.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "WBH scan of CAW I.301.8.667 part 1, archived copy web.archive.org/web/20200704002911id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_667_1.pdf (140 pages, fetched once on 20 Dec 2026), PDF pages 105 and 106 (folios 103-104, ink 804-805), embedded images about 2,570 x 3,330 px, read on full-resolution crops with contrast raised to look for pencil between the lines.",
+   "extent": "Two printed 'Radio-Telegram' forms of one message. Page 105: 'Ze stacji nadawczej: 8nq', 'Otrzymano dn. 1/VII godz. 12 min. 32', 'Na stacje odbiorcza: Ovu', 'Ilosc znakow: 72 gr.', 'Notatki sluzbowe: nr 39', a red stamp of a radio-telegraph company station (Stacja Nr 7), text in seven lines. Page 106: blank header, four lines of text ending 41135 70000 'tok = 18 r a 8nq', signatures of the radiotelegrafista and of a lieutenant (podporucznik) with his stamp.",
+   "cipher": "Six four-digit groups (1070 7167 8687 9956 9687 2474 =), then '241256 tretij', then 64 five-digit groups, beginning 43298 17747 75130 79135 51357 / 26334 77541 85470 ..., with 30000 and 70000 as recurring groups; 6 + 2 + 64 = 72, the count in the header. A red pencil stroke under 'tretij' on page 105. No figures, letters or words are written between the ruled lines or in the margins of either page."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Soviet', '8NQ' and 'Biuro Szyfrow' on 20 Dec 2026: 0 records each; no Polish-Soviet war intercepts on DECODE under these terms.",
+   "tomokiyo": "Cryptiana copies of 20 Dec 2026 searched for TRUD, 8NQ, OVU, Bitwa and 'tretij': nothing; no Red Army radio intercepts of 1920 treated there.",
+   "lasry": "GL.htm (20 Dec 2026) searched for 8NQ, OVU, TRUD and 1920 Red Army traffic: no entry for this route or year.",
+   "edition": "NOT OPENED: Bitwa o Ukraine 1 I - 24 VII 1920, part 3 vol. 1 (15 June - 7 July), listed in the Polish military bibliography (PBW 2021/4, entries 3410-3411) but not found online on 20 Dec 2026.",
+   "literature": "Grajek's HistoCrypt survey of the WBH Polish-Soviet war digitisation (read as text, 20 Dec 2026) describes folders of Polish translations of broken Soviet messages (4.6, 4.8, 4.12) and of solved-key books (4.9); none was searched for this message. One web search for ww1ciphers-style and other treatments of 1920 Red Army radiograms found only general accounts (Cipher Bureau, Kowalewski)."
+  },
+  "key_check": "No key tested. targets/trud1920 holds a TRUD table built from catalogue item 6986, used on traffic of the opposite route (6957) and on 6965; this message does not name TRUD and the table was not applied.",
+  "key_held": "targets/trud1920 (TRUD table from 6986): not tested on no. 39; its fit to the 8 NQ - OVU route is unknown.",
+  "duplicates": "catalogue.json and leads.json scanned on 20 Dec 2026 for I.301.8.667 part 1 pages 105-106, '1070 7167' and '43298': only this lead. known.py 'I.301.8.667' '8 NQ': the 8 NQ hits are other catalogue intercepts (to TVU 14 July 1920, to 7 OV 18 July 1920, a Third Army relay of 12 July); the 14 July item shares the group 9956 in its opening groups but is a different message. Open issues and pull requests (20 Dec 2026) do not name 8969 or this route.",
+  "searches": [
+   {
+    "query": "WBH I_301_8_667_1.pdf (archived id_ copy), PDF pages 105-106 at about 2,570 px, contrast-raised crops between the ruled lines",
+    "result": "72-group intercept no. 39, 8nq to Ovu, received 1/VII 12:32; no plaintext on either sheet."
+   },
+   {
+    "query": "catalogue.json and leads.json scanned for 667 part 1 pp. 105-106, '1070 7167', '43298'; known.py 'I.301.8.667' '8 NQ'",
+    "result": "Only this lead; other 8 NQ intercepts are different messages."
+   },
+   {
+    "query": "web: 'Bitwa o Ukraine' 1920 dokumenty operacyjne czesc 3 tom 1 radiotelegramy sowieckie odszyfrowane",
+    "result": "IPN and AON material on the Kiev offensive; the volume itself not found online."
+   },
+   {
+    "query": "Grajek, Documents of Polish-Soviet War of 1919-1920 Codebreaking (ecp.ep.liu.se PDF) searched for I.301.8, 667, TRUD, radiogram",
+    "result": "Folder-level survey; translation folders exist, not item-level; no mention of no. 39."
+   }
+  ]
+ },
+ "1564": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "Biblioteca Estense IIIF manifest 8e8521e5-fb51-44a4-99e7-09f02c3fa9a9 ('Lettera di Gosellini, Giuliano a Gonzaga, Ferrante I', cc. 11-14), fetched 20 Dec 2026 without a login from edl-jarvis.cultura.gov.it, which now resolves (it did not on 5 Dec). Eight canvases, 0011r to 0014v, about 3,050 x 4,300 px. The server refuses whole images above about 1,000 px, so 12v and 13r were fetched as 1,024 px tiles at full resolution and stitched to 3,051 px across; the other six pages were read at 764 px.",
+   "extent": "One letter of two bifolia: 11r-14r text, 14v address ('Al Ill.mo et Ecc.mo S. mio p.ne oss.mo il S. don Ferrando Gonzaga', seal). Dated at the foot of 14r 'Di Milano a gli otto di Maggio del LV', signed 'Humil.mo et ecc. ... Giul.o Gosellini'. Cipher only on 12v (three runs) and 13r (one run); all other pages clear Italian.",
+   "cipher": "Four runs of bare digits written in the line of the clear text, about 115 digits in all, with no spaces that mark groups: 12v line 8-9 after 'et dice' (about 36 digits, beginning 6734078568 4 / 7544974 5928 7346 ...), 12v line 10 after 'ch'egli per' (about 14 digits, 7640747403 1927, followed by 'che fu amallato' (ammalato), not 'ammazzato'), 12v lines 15-16 after 'Da' (about 44 digits, beginning 76402 792018 0 / 0138934 ...), 13r lines 8-9 after 'di far saper' (about 19 digits, 76 / 2406592197059 27). Three of the four runs open with 76 or 7640, which looks like a name code. Nothing is written above, below or beside the runs at 3,051 px, and no decipherment is on any of the eight pages. The writer says of the matter 'per esser in cifra, niun danno gliene puo avvenire'."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Gosellini', 'Goselini' and 'Estense' (20 Dec 2026): 0 records each; 'Ferrante Gonzaga': one row, BNE MSS/20212/14/1 (1548, Spanish), another letter in another fonds.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm (copy of 20 Dec 2026) has the Estense Autografoteca Campori only for the 1544 letter of Cardinal Ercole to Ferrante Gonzaga (reciprocal half-alphabet, WAINUT and D. Corso); unsolved.htm and crypto.htm have no Gosellini, Goselini or Ferrante item of 1555.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (copy of 20 Dec 2026) searched for Gosellini, Goselini, Ferrante and Campori: no occurrence; its two 1555 rows are French (Clairambault 1161, Du Bellay in Francais 3142).",
+   "edition": "Lettere di Giuliano Goselini, secretario gia di D. Ferrante Gonzaga (Venice 1592; archive.org bub_gb__CSx0NHid_gC, OCR text searched for 1555, maggio, cifra, Ferrante): the printed letters are of 1573-1583, none of 1555, so this letter is not in his own collection. No edition of Ferrante Gonzaga's Milanese correspondence of 1555 was found.",
+   "literature": "Two web searches of 20 Dec 2026 on Gosellini/Goselini, Ferrante Gonzaga, 8 May 1555 and 'in cifra' found Goselini's Vita of Ferrante (1574) and general studies of Ferrante's recall from Milan, nothing on this letter; contributors' work on file: issue #1125 (closed) and PR #1178, which tested the Capilupi and Muzio keys on the digits and read nothing."
+  },
+  "key_check": "Not tested by me. On file: the Capilupi 1545-46 key (capilupi1546, PR #497) and the Muzio household key (targets/muzio1550/key.tsv) were tried by contributors (issue #1125; PR #1178 with research/vetting_2026-12-02_mcbratney_loose_ends/gosellini1564_cc12v-13r_digits.tsv) and do not read the runs. The Ercole Gonzaga cipher of 1544 in the same fonds is a letter cipher and does not apply to digits.",
+  "key_held": "Capilupi 1545-46 (capilupi1546) and Muzio 1550 (targets/muzio1550) keys, both tested by contributors with no reading; no key of Gosellini or of Ferrante's Milan chancery of 1555 is held here or on DECODE.",
+  "duplicates": "known.py 'Gosellini' 'Goselini' 'Autografoteca Campori' (20 Dec 2026): Gosellini only in this lead's own row; the Campori hits in catalogue.json are other letters (Ercole Gonzaga, Ippolito Capilupi, Philip II). Open issues and pull requests (list of 20 Dec 2026) name neither 1564 nor Gosellini.",
+  "searches": [
+   {
+    "query": "Estense IIIF manifest 8e8521e5 (Gosellini cc. 11-14): eight canvases, 12v and 13r as full-resolution tiles",
+    "result": "Four bare digit runs on 12v and 13r, about 115 digits, no gloss; rest of the letter clear."
+   },
+   {
+    "query": "known.py 'Gosellini' 'Goselini' 'Autografoteca Campori'; decode_search.py 'Gosellini' 'Goselini' 'Ferrante Gonzaga' 'Estense'",
+    "result": "Own row only; DECODE 0 records for the writer and the library."
+   },
+   {
+    "query": "archive.org bub_gb__CSx0NHid_gC_djvu.txt (Goselini, Lettere, 1592) searched for 1555, maggio, cifra, Ferrante",
+    "result": "Letters of 1573-1583 only; the 1555 letter is not printed."
+   },
+   {
+    "query": "web: Giuliano Gosellini Ferrante Gonzaga lettera 8 maggio 1555 Milano cifra decifrata",
+    "result": "Context on Ferrante's recall and other 1555 cipher dispatches; nothing on this letter."
+   },
+   {
+    "query": "web: Goselini Ferrante Gonzaga 1555 carteggio edizione lettere 'in cifra' Milano",
+    "result": "Goselini's Vita (1574) and studies of Ferrante's government; no edition of the 1555 letters."
+   }
+  ],
+  "verdict": "open"
+ }
+}
