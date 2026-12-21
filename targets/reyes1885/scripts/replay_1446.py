@@ -33,7 +33,7 @@ def main():
         tot_r += r
         tot_w += t
         print(f"{doc}.txt (1885 key, word-level): read={r}/{t} ({r/t*100:.1f}%), holes={t-r}")
-    print(f"TOTAL 1885 codebook (3 telegrams): read={tot_r}/{tot_w} ({tot_r/tot_w*100:.1f}%), holes={tot_w-tot_r}")
+    print(f"TOTAL 1885 codebook (4 telegrams): read={tot_r}/{tot_w} ({tot_r/tot_w*100:.1f}%), holes={tot_w-tot_r}")
     check_cervantes()
     print("DLI.4.649.1: excluded from reyes1885 counts (1886 codebook; clear draft DLI.4.648.1 in targets/diaz1886).")
 

@@ -1,29 +1,51 @@
-# English Translation: reyes1885 (catalogue 1446)
+# English Translation: reyes1885 (CEHM-Carso Fondo DLI, catalogues 1446 & 10747)
 
-## 1. DLI.2.283.1 (10 Nov 1885 — 10/19 cipher words read = 52.6%, 9 holes; aligned with DLI.2.283.2)
+English translation of the four 1885 Reyes–Díaz telegrams (71/98 cipher words read = 72.4% under `key_1885.tsv`), with unread code groups marked `[code]`.
 
-> Monterrey, 10 November 1885. Mr. President of the Republic, Mexico City.
+## 1. DLI.2.283.1 (10 Nov 1885 — 12/19 cipher words read; read in part)
+
+> Monterrey, November 10, 1885. Mr. President of the Republic, Mexico.
 >
-> I refer to the correspondence which `[251-va-N-144-vi-la-297-311]` [to] you.
+> I refer to the correspondence that `[lle-va-N-da-vi-la-pa-ra]` to you.
 >
-> Yesterday **Treviño** and this **Governor** held a long `{conference}`, and they agreed to `{keep/guard}` their few **elements** at all `[337-112-e]` *(parallel `2.283.2`: "at all costs")*. They are going to that capital and their **policy** will be to **propose** **Villarreal** so that with the status of `{interim}` he may continue as `[11448]`; but they will count on the entire `[454]` *(parallel `2.283.2`: "Congress, municipal councils")*, and moreover, **behind** the `{sympathy/popularity}` enjoyed by **Villarreal**, they will remain in `{parapet/cover}`, avoiding the **blows** of the **opposition**.
+> Yesterday **Treviño** and this **Governor** held a long `[1446]`, and agreed to **keep** their few **elements** at all **costs** *(trane = trance)*. They are going to that capital and their **policy** will be to **propose** **Villarreal** so that with the status of `[3689]` he may continue as `[11448]`; but they will count on all the `[454]`, and moreover **behind** the `[6369]` enjoyed by **Villarreal**, they will stand in `[4945]` avoiding the **blows** of the **opposition**.
 
-## 2. DLI.2.299.1 (13 Nov 1885 — 15/33 cipher words read = 45.5%, 18 holes; decoded, not read)
+## 2. DLI.2.292.1 (12 Nov 1885 — 21/33 cipher words read; read in part)
 
-> 13 November 1885. Mr. President:
+> Monterrey, November 12, 1885. Mr. President of the Republic, Mexico.
 >
-> In my letter of the 9th I told you that `[11754?]` had given **instructions** to a `[general?]` = **Cisneros**, and that from his **conduct** one would deduce the **instructions** given by `[4818?]`. Well then, I have `[word?]` that **Cisneros** `[112-1144?]` preparing an `[uprising?]` and has already `[sent?]` someone `[near?]` him. If he brings **armed men**, I will proceed `[immediately?]` **against** `[him?]`.
+> The State Government addresses a protest to me because there were patrols on election day. I respectfully rejected the charge.
 >
-> In `[9503?]` those of the **opposition** intend to `[1900?]` the **authority**. If left unchecked, this `[will end / 1024-4783?]` this **Government**.
+> As I announced to you, `[11400]` of the **State**, by **decree** of **today**, orders to **suspend** `[2558]` **general** of **election** in the `[4548]` where the **opposition** won **victory**.
 >
-> **I judge** (`3836 + un centavo`) `[4232-2311?]` proceeding `[251-no?]` against the **people** `[264?]` of **the** `[255-297-395-s?]`.
+> The `[571]` are full of `[2657]` and there is `[5335]` of a `[3148]` `[2527]`.
 >
-> I await your reply to yesterday's telegram.
+> If you deem **it** **convenient**, it is the **moment** to **act**, according to **the** **indications** I made **in** the `[5280]`. Should [I] **let** [them] **act**?
+>
+> It is not absolutely necessary that `[11725]` **personally** **act**.
+>
+> `[7261]` `[12036]` **men** can **assemble**. The General.
 
-## 3. DLI.2.292.1 (12 Nov 1885 — not read, 6/33 verified)
+## 3. DLI.2.299.1 (13 Nov 1885 — 25/33 cipher words read; read in part)
 
-Clear opening: *"The State Government sends me a protest because there were patrols on election day. I respectfully rejected the charge."* The ciphered body remains largely unread (`6/33` verified: **Estado**, **hoy**, **oposición**, **la**, **indicación**, **reunir**).
+> November 13, 1885. Mr. President:
+>
+> In my letter dated the 9th I told you that `[11754]` had given **instructions** to a **general** = **Cisneros**, and that from his **conduct** one would deduce the **instructions** given by the **other**. Well then, I have **news** that `[ci-s-164-ro-s]` *[= Cisneros]* `[an]` `[1144]` preparing a `[4061]` and already **sent** `[1232]` to him. If he brings **armed people**, I shall proceed **immediately** **against** **him**.
+>
+> In `[9503]` the **opposition** intend to `[1900]` the **authority**. If allowed, this **opposition** will **finish** this **government**.
+>
+> I **judge** it **bad** `[2311]` to proceed **fully** against the **people** `[ne]` of **Lampazos**.
+>
+> I await your kind reply to yesterday's telegram.
 
-## 4. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key, 2 words read)
+## 4. DLI.3.409.1 (27 Nov 1885, catalogue 10747 — 13/13 cipher words read; read)
 
-Saltillo, 18 November 1885, Gen. Julio M. Cervantes to Gen. Reyes (Monterrey), transcribing a 16 November telegram from Abad regarding the maneuvers of Macando Palenque: only **aprehendasele** (*"let him be apprehended"*) and **aprehenderlo** (*"to apprehend him"*) are securely read.
+> To the President. November 27, 1885. Monterrey to Mexico. I have just forwarded to the Minister of War the decrees issued by the Legislature before dissolving, regarding which petitions and briefs have been transmitted to him since yesterday.
+>
+> The **complainants** are under the **understanding** that all of this will be brought to the **knowledge** of the **Chamber of Senators**. Today citizens of **standing** sent a telegram to the **Senate** requesting a **provisional Governor** and offered to send a formal **petition** in **due form**, which will be **signed** by a **multitude** of **persons**.
+>
+> Please acknowledge receipt.
+
+## 5. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key)
+
+Two cipher words read: **aprehendasele** ("let him be arrested") and **aprehenderlo** ("to arrest him"); remaining 6 groups open.

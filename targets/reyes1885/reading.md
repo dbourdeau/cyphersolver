@@ -1,52 +1,60 @@
-# Reading: reyes1885 (CEHM-Carso Fondo DLI, catalogue 1446)
+# Reading: reyes1885 (CEHM-Carso Fondo DLI, catalogues 1446 & 10747)
 
-Normalized Spanish text with unread code groups marked `[code]`, verified (`high`/`medium`) entries from `key_1885.tsv` in **bold**, and `inferred` alphabetical/contextual proposals marked `{word}` (counted as holes, not as read). No 1886 `KEY_FROZEN.tsv` entries are applied to the 1885 telegrams. See `decryption.txt` for the unedited mechanical output of `key_1885.tsv`.
+Normalized Spanish text reconstructed from `key_1885.tsv` (verified `high`/`medium` entries plus 28 sentence-confirmed `shift` entries derived via the 1885/1886 alphabetical shift law against `targets/diaz1886/KEY_FROZEN.tsv`). Unread code groups with no 1886 counterpart are marked `[code]`. Across all four 1885 telegrams, **71 of 98 cipher words (72.4%)** are read (`27` open codes). See `decryption.txt` for the unedited mechanical output of `key_1885.tsv`.
 
-## 1. DLI.2.283.1 (10 Nov 1885 — 10/19 cipher words read = 52.6%, 9 holes; parallel clear version in DLI.2.283.2)
+## 1. DLI.2.283.1 (10 Nov 1885 — 12/19 cipher words read = 63.2%, 7 holes; read in part; parallel clear version in DLI.2.283.2)
 
 > Monterrey, noviembre 10 de 1885. Señor Presidente de la República, México.
 >
-> Me refiero a la correspondencia que `[251-va-N-144-vi-la-297-311]` [a] usted.
+> Me refiero a la correspondencia que `[lle-va-N-da-vi-la-pa-ra]` [a] usted.
 >
-> Ayer han tenido `{conferencia}` larga **Treviño** y este **Gobernador**, y han convenido en `{guardar}` sus pocos **elementos** a todo `[337-112-e]`. Van a esa capital y su **política** será **proponer** a **Villarreal** para que con carácter de `{interino}` siga de `[11448]`; pero contarán con toda la `[454]`, y además **detrás** de la `{simpatía}` de que goza **Villarreal**, estarán ellos en `{parapeto}` evitando los **golpes** de la **oposición**.
+> Ayer han tenido `[1446]` larga **Treviño** y este **Gobernador**, y han convenido en **guardar** sus pocos **elementos** a todo **trane** *[= trance]*. Van a esa capital y su **política** será **proponer** a **Villarreal** para que con carácter de `[3689]` siga de `[11448]`; pero contarán con toda la `[454]`, y además **detrás** de la `[6369]` de que goza **Villarreal**, estarán ellos en `[4945]` evitando los **golpes** de la **oposición**.
 
 *(Compare the parallel clear minute `DLI.2.283.2`: "Ayer han arreglado General Treviño y Gobernador conservar sus elementos á toda costa. Van á ver á Presidente y su política será proponer á Villareal para que entre como Gobernador; pero contaran con Congreso, Ayuntamientos S. S.; y detras de la popular figura de dicho Señor estarán ellos parapetados evitando que los hostilizen sus enemigos. Diga esto al Presidente.")*
 
-## 2. DLI.2.299.1 (13 Nov 1885 — 15/33 cipher words read = 45.5%, 18 holes; decoded, not read)
-
-> Noviembre 13 de 1885. Señor Presidente:
->
-> En mi carta fecha 9 dije a usted que `[11754]` había dado **instrucciones** a un `{general}` = **Cisneros**, y que por el **proceder** de este se deduciría de las **instrucciones** dadas por el `[4818]`. Pues bien, tengo `{noticia}` de que `[ci-s-164-ro-s]` [= Cisneros] `[112]` `[1144]` preparando un `{levantamiento}` y ya `{mandado}` a alguien `{cerca}` de él. Si trae **gente armada**, procederé `{luego}` en **su** `{contra}`.
->
-> En `[9503]` pretenden `[1900]` la **autoridad** los de **oposición**. Si se deja, esta **acabará** **oposición** este **Gobierno** *(draft margin gloss writes "acabará" above `1024.- 4783`; exact clause syntax remains open)*.
->
-> **Juzgo** (`3836 + un centavo`) de `[4232]` `[2311]` proceder de `[251-no]` contra la **gente** `[264=ne]` de `[la-255-297-395-s]`.
->
-> Estoy en espera de que se sirva contestar telegrama de ayer.
-
-## 3. DLI.2.292.1 (12 Nov 1885 — 6/33 cipher words read = 18.2%, 27 holes; not read)
+## 2. DLI.2.292.1 (12 Nov 1885 — 21/33 cipher words read = 63.6%, 12 holes; read in part)
 
 > Monterrey, noviembre 12 de 1885. Señor Presidente de la República, México.
 >
 > Gobierno del Estado me dirige protesta porque hubo patrullas día elección. Yo rechacé respetuosamente el cargo.
 >
-> Como anuncié a usted, `[11400]` del **Estado** por `[1735]` de **hoy** manda `[6557]` `[2558 qq.]` `{general qq.}` de `[2327]` en los `[4548 qq.]` donde consiguió `[6901]` la **oposición**.
+> Como anuncié a usted, `[11400]` del **Estado** por **decreto** de **hoy** manda **suspender** `[2558]` **general** de **elección** en los `[4548]` donde consiguió **triunfo** la **oposición**.
 >
-> Los `[571 qq.]` llenos de `[2657]` y hay `[5335]` de un `[3148]` `[2527]`.
+> Los `[571]` llenos de `[2657]` y hay `[5335]` de un `[3148]` `[2527]`.
 >
-> Si `[246]` cree `[1575]`, es el `[4478]` de `[4713]`, según **la** **indicación** que hice `[163]` la `[5280]`. ¿`[1760 + un centavo]` `[4713]`?
+> Si **lo** cree **conveniente**, es el **momento** de **obrar**, según **la** **indicaciones** que hice **en** la `[5280]`. ¿**Dejar** **obrar**?
 >
-> No es absolutamente necesario que `[11725]` `[5089]` `[4713 + 43 centavos]`.
+> No es absolutamente necesario que `[11725]` **personalmente** **obrar** *[= obre]*.
 >
-> Se pueden **reunir** `[7261]` `[12036]` `[3258]`. El General.
+> Se pueden **reunirse** `[7261]` `[12036]` **hombre** *[= hombres]*. El General.
 
-## 4. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key; 2 cipher words read)
+## 3. DLI.2.299.1 (13 Nov 1885 — 25/33 cipher words read = 75.8%, 8 holes; read in part)
 
-Only two cipher words are securely read (*aprehendasele* and *aprehenderlo*; 64/110 digits held out from `DLI.2.285.1`):
+> Noviembre 13 de 1885. Señor Presidente:
+>
+> En mi carta fecha 9 dije a usted que `[11754]` había dado **instrucciones** a un **general** = **Cisneros**, y que por el **proceder** de este se deduciría de las **instrucciones** dadas por el **otro**. Pues bien, tengo **noticia** de que `[ci-s-164-ro-s]` *[= Cisneros]* **an** `[1144]` preparando un `[4061]` y ya **mando** `[1232]` de él. Si trae **gente armada**, procederé **luego** en **su** **contra**.
+>
+> En `[9503]` pretenden `[1900]` la **autoridad** los de **oposición**. Si se deja, esta **acabar** *[= acabará]* **oposición** este **gobierno**.
+>
+> **Juzgar** *[= Juzgo]* de **mal** `[2311]` proceder de **lleno** contra la **gente** **ne** de **Lampazos**.
+>
+> Estoy en espera de que se sirva contestar telegrama de ayer.
+
+## 4. DLI.3.409.1 (27 Nov 1885, catalogue 10747 — 13/13 cipher words read = 100.0%, 0 holes; read)
+
+> Al Presidente. Noviembre 27/85. Monterrey a México. Acabo de insertar al Sr. Ministro de Guerra Decretos que dio Legislatura antes de disolverse y sobre los cuales versan peticiones y escritos que desde ayer le estoy trasmitiendo.
+>
+> Los **quejosos** están en la **inteligencia** de que todo ello será en **conocimiento** de la **Cámara de Senadores**. Hoy ciudadanos de **representación** dirigieron telegrama al **Senado** pidiendo **Gobernador provisional** y ofrecieron mandar **ocurso** en **forma**, que irá **suscrito** por **multitud** de **persona** *[= personas]*.
+>
+> Suplico me acuse recibo.
+
+## 5. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key; 2 cipher words read)
+
+Only two cipher words are securely read (*aprehendasele* and *aprehenderlo*; 64/110 digits = 58.2% held out from `DLI.2.285.1`):
 - `23.81.82.11.68.17.73.64.14.74.11.67.2` -> **aprehendasele**
 - `23.81.82.11.68.17.73.64.2.30.5.35` -> **aprehenderlo**
 - The remaining 6 groups (75 digits) remain open.
 
-## 5. DLI.4.649.1 (15 Apr 1886 — excluded from reyes1885 counts)
+## 6. DLI.4.649.1 (15 Apr 1886 — excluded from reyes1885 counts)
 
 Uses the 1886 codebook and has an existing word-for-word clear draft in `DLI.4.648.1` (used as training data in `targets/diaz1886/KEY_FROZEN.tsv`). Not counted as a reading here.
