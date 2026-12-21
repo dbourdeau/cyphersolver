@@ -149,7 +149,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Italian two-digit table (t. 10 f. 261r): letters with homophones (a 21/24, e 91/14 ... z 67) and syllables or short words (al 00, che 01 ... to 25); nulls 3 and 80-88, full stop 38, start of chapter 83. Alphabetical three-digit nomenclator (t. 10 f. 259r, 101-552: 106 Amb.re di Francia, 111 Amici, 200 Fiandra, 405 Prencipe, 419 Re, 420 Religione Cattolica, 429 Roma, 452 Texeira). In these letters every nomenclator code is followed by a null.",
+  "summary": "Italian two-digit table (t. 10 f. 261r): letters with homophones (a 21/24, e 91/14 ... z 67) and syllables or short words (al 00, che 01 ... to 25); nulls 3, 80-82 and 84-88, full stop 38, start of chapter 83. Alphabetical three-digit nomenclator (t. 10 f. 259r, 101-552: 106 Amb.re di Francia, 111 Amici, 200 Fiandra, 405 Prencipe, 419 Re, 420 Religione Cattolica, 429 Roma, 452 Texeira). In these letters every nomenclator code is followed by a null.",
   "symbol_kind": "digits",
   "distinct_symbols": 68,
   "homophones": {
@@ -384,6 +384,13 @@
     "blocker": "workable"
    }
   ],
-  "key_evidence": "The key is a table of the time kept in the same collection (H 258 t. 10 f. 261r, with the alphabetical nomenclator f. 259r), transcribed from the table alone and not fitted to these letters; every nomenclator code in the letters is followed by a null from the table's own null set (80-88, 3). The pre-registered lexical test on the blind transcription failed on its level (0.505 < 0.567) and passed on its margin (+0.31 over 200 permuted tables)."
+  "key_evidence": "The key is a table of the time kept in the same collection (H 258 t. 10 f. 261r, with the alphabetical nomenclator f. 259r), transcribed from the table alone and not fitted to these letters; every nomenclator code in the letters is followed by a null from the table's own null set (3, 80-82, 84-88). The pre-registered lexical test on the blind transcription failed on its level (0.505 < 0.567) and passed on its margin (+0.31 over 200 permuted tables).",
+  "human_check": {
+   "date": "2026-12-19",
+   "by": "Brice Dudout",
+   "passage": "f. 113, run 4 (55 47, Bruxelles): one digit per question with shape options on the blind sheet DM1-1912, control digit right",
+   "result": "confirmed",
+   "note": "He read 5 5 4 7, as transcribed; the copy really has 55 47 (a copyist's slip), so the hole stays and xe is restored from f. 110 run 2. The sheet was built by an agent; the reading of the image was his. One run, four digits, one control."
+  }
  }
 }
