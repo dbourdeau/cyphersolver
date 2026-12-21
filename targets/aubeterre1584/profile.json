@@ -1,0 +1,171 @@
+{
+ "schema_version": 1,
+ "target": "targets/aubeterre1584",
+ "title": "d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68v-70r (catalogue 11373): sign cipher in Tomokiyo's 'Aubeterre's Cipher', read in part",
+ "documents": [
+  {
+   "id": "ff68v-70r",
+   "read": "read in part",
+   "shelfmark": "BnF, Manuscrits, Français 15568 ff. 68r-70r (cipher on f. 68v ll. 4-18 and f. 70r ll. 1-5; Gallica ark btv1b9063927n, views 75-77; f. 68v = view 76 left, f. 70r = view 77 right). Images: Source gallica.bnf.fr / BnF",
+   "date": "3 May [1584] (endorsement at the foot of f. 70r: 'd'Aubeterre ce 3 may'; year from the volume)",
+   "year": 1584,
+   "country": "France",
+   "route": "d'Aubeterre (signature and endorsement; probably David Bouchard d'Aubeterre, per Tomokiyo) -> 'Monsieur' at court (addressee not named in what was read)",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "A period hand glossed in letters about 20 signs on f. 68v ll. 15-17 (over the signs read here as s a s e / ? r e r ? e / n i f a i l l i r). These glosses were used to set or confirm values (key.tsv, source 'DEV gloss'); they are not a decipherment of the letter. f. 70r carries no gloss. The clear passages of the letter (f. 68r, f. 68v ll. 1-3 and between cipher blocks, f. 70r from 'Je partz presentement') are not transcribed here."
+   },
+   "length": {
+    "tokens": 291,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Claude Opus 5.5 for Brice Dudout, 21 Dec 2026: one pass from deskewed line crops of the Gallica full-size images (Source gallica.bnf.fr / BnF), shapes labelled after Tomokiyo's table (LABELS.md). The f. 70r passage was transcribed as shapes and frozen before any decoding.",
+    "image_quality": "good",
+    "notes": "Single pass, no second blind pass (see NOTES.md, Transcription doubts). Two curl shapes (∂ = l, δ with a long stroke = o) and two m signs (o under a cross, 8) are kept apart."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Aubeterre's cipher (Tomokiyo's table): homophonic substitution of graphic signs for French letters (2-4 signs for a, e, i, u, s), two code signs (il, la) and a null; f has no sign in Tomokiyo's table (a crossed 9 is glossed f here).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 7
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "Tomokiyo's 'Aubeterre's Cipher' (cryptiana henryiii.htm), reconstructed from the interlined fr. 15567 f. 71; Tomokiyo also names fr. 15566 f. 74 (deciphered) and fr. 15568 f. 68v (this letter)",
+  "notes": "Signs without a value: 7z, X8, UU, c, M, a, XX, EQ, f (see NOTES.md)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Tomokiyo publishes the table and names fr. 15568 f. 68v as using it, without a reading; catalogue 11373 (promoted in PR #2917) says no decipherment; no PR, issue or target on these folios (checked 21 Dec 2026). Period glosses cover about 20 signs of f. 68v only.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout directed the work; Claude Opus 5.5 transcribed, extended the key on f. 68v and ran the pre-registered test.",
+  "tools": [
+   "tools/holdout/freeze.py",
+   "tools/holdout/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Held-out test v1 (verification/): passage = every cipher sign of f. 70r (74 counted groups), chosen before transcription and decoded only after the run; key_v1 = Tomokiyo's table + 5 additions from f. 68v; manifest 7f5ba7fa... stamped RFC 3161 (freetsa, 2026-12-21 00:24:24 Z) before the run. Lex metric (fr-henri4 words, count >= 20, length >= 2): score 0.9265, best of 200 shuffled keys 0.9265, mean 0.7925, z = 2.33. NOT VALIDATED: the pre-set bar (best control + 0.30) cannot be met because the metric, with two-letter words, lets shuffled keys reach 0.79 on average. The passage is burnt; the failure is of the protocol's discrimination, not evidence against the key.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Reading by sense after the run: 49 words sure, 6 probable, 22 unresolved of about 77 (71% by sense, 64% strict). The f. 70r decode, never seen before the run, reads as French ('de me randre esclaircy de sa voulonté ... je ne vouldrois ... à luy desplût'), and two values set on f. 68v only (7 = c in 'Sainct', 9 = y in 'moyen') recur in it in 'esclaircy'.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "method": "read with known key",
+  "method_basis": "Tomokiyo's Aubeterre table applied to the letter he attributes to it; five values added on f. 68v (period glosses and sense); one held-out test on f. 70r, not validated at the margin.",
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "key": "partial",
+  "fraction_read": 0.71,
+  "fraction_read_unit": "words",
+  "gaps": [
+   {
+    "item": "f. 68v l. 18 (about 15 signs, 4-5 words)",
+    "blocker": "open-codes",
+    "detail": "Decodes to no French with the key; repeated M and TZ signs suggest names or a code passage."
+   },
+   {
+    "item": "Signs 7z, X8, UU, c, M, a, EQ (one to two occurrences each)",
+    "blocker": "open-codes",
+    "detail": "Not in Tomokiyo's table; sense suggests 7z..ce = Prince, X8 = ville, but one occurrence each cannot fix them."
+   },
+   {
+    "item": "f. 68v ll. 15-17 around the glosses ('presques ...', '... rer ... e', '... doute ...')",
+    "blocker": "workable",
+    "detail": "Glossed by a period hand in part; needs a second transcription of the glossed signs and of the struck-out passage on l. 16."
+   },
+   {
+    "item": "Sign XX (barred X)",
+    "blocker": "workable",
+    "detail": "Sense needs l/ol ('v-ontiers', 'vou-onté'); Tomokiyo's x is a different sign."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ff68v-70r",
+    "transcription": "texts/transcription.txt",
+    "decryption": "texts/decode.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/reading.md",
+    "state": "read in part",
+    "language": "fr",
+    "read_share": 0.71,
+    "summary": "d'Aubeterre on a Huguenot who shelters behind the Prince (of Condé) and never leaves him; the writer looks for a way to catch him, not without making himself stronger in Saint-Jean[-d'Angély]; on f. 70r he asks to be told the King's will and would not wish anything that displeased him."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "'Aubeterre's Cipher' table (reconstructed from fr. 15567 f. 71) and the attribution of fr. 15568 f. 68v to it",
+    "source": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "transcription, key additions, held-out test and partial reading (Claude Opus 5.5 for Brice Dudout)",
+    "date": "2026-12-21",
+    "source": "this folder"
+   }
+  ],
+  "notes": "Not 'solved'. Read in part; the single held-out test did not reach its margin (metric too permissive). reading_review left to the reviewer."
+ }
+}
