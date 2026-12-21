@@ -34,11 +34,52 @@ superscript corrections the contributor reports in the manuscript (a "(25 18)" o
   The Latin sense and the historical sense were available to his model and to the reviewer.
 - Method: key recovered from ciphertext-only. The re-encryption test and the language-model z in the issue (+14.8 and +19.9) only show that the table is applied consistently and that the output is Latin; the key itself is what the 996 letters of Latin give.
 
+## The Swedish despatch of 9/20 November 1739 (R0003590, images 289-294; catalogue 2245), added 21 Dec 2026
+
+Added by William L. L. Williams V (williamsv), working with Anthropic Claude, as a credited addition to this target: the key is Vincent Johansson's, and it reads a second document in a second language.
+
+**The document.** Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24 (R0003590), images 289-294: Höpken and Carlson to the President of the Chancery, Pera, 9/20 November 1739, despatch No. 28 (marked *Duplicat*), signed on image 294 left, with a postscript on 294 right. Swedish clear text with cipher runs set in it; the runs are bare (no gloss) and no decipherment or print of them is known. Major Sinclair (murdered in June 1739) is named in clear on image 290.
+
+**The cipher is this key.** The runs are dot-separated two-digit groups 10-30 and 40, and `key.tsv` reads them as Swedish without change. In Swedish the writer needs more than the Latin enclosure did, and marks the groups:
+- a bar over a group doubles the letter (`20~` = ll in *fullmackt*, `24~` = ss in *oss*);
+- a ring or two dots over 15 (a) and 28 (o) give å, ä, ö (*når*/*när*, *förböd*);
+- a C-like sign stands for -lig (*bedröfwe-lig-a händelse*, *stränge-lig-en*, *fullkom-lig*, *tien-lig-a*): recovered from context, bracketed in the reading;
+- 26 (Q in the Latin) stands for r in two words (*förifra sig*, 290 right; *arbetar*, 292 right): recovered from context, bracketed;
+- 40 = Z is confirmed (*Wizirens*, *fredz negotiation*);
+- y is written in clear inside runs (*r{y}ske*, *m{y}cket*), and a correction is written above the line on 289 (`^29 ^11`, the missing *ne* of *negotiationer*);
+- four-digit groups of another code (5432, 6543, 4132) stand in the runs, apparently names (5432 is a power the Porte negotiates with); they are left unread here.
+
+**How it was done.** Google Gemini (20 Dec 2026) first transcribed 531 groups of 289, 290 and the last line of 325 and reported the table as a new "System B"; it is this key. Its numbers were mostly right, but it dropped the bars, rings and dots, the C-sign, the insertion on 289, a final 29 on 290 left, and the four-digit groups, and it missed images 291-294. Claude then transcribed every run of images 289-294 from the Riksarkivet viewer at full zoom (`transcription_R0003590_nov1739.txt`, 106 lines, 2,180 groups), and `decode_swedish.py` applies `key.tsv` to it unchanged (`decryption_R0003590_nov1739.txt`; `--check` reproduces it). The reading divides the words and brackets every letter the key does not give.
+
+**Count.** 471 cipher words in the reading, 442 with nothing supplied (0.938): read in part. The automated readability check scores this Swedish low (`_check_reading.py` has a 1800-1920 Swedish lexicon, and 1739 spellings such as *hwarpå*, *giärningen*, *swite* are not in it); the reading is sentence-level Swedish and is translated.
+
+**What it says.** The envoys told the Porte "in fitting colours" of the barbarous murder of Major Sinclair; the French ambassador, on hearing of it at the army from Vienna, strictly forbade his suite to mention it; the Turks' resentment turns on the Russian negotiator Cangioni and Colonel Brown; someone has inspired a mistrust of Sweden at the Porte, which keeps the Swedes amused until it sees whether the ratification comes; the envoys fear they began too late, but are ready to trouble the Turks if the full powers arrive before the Russian ratification; there is general discontent over the peace; the Reis Effendi has the greatest authority; the last Kaimakam is likely to get the seal; the French ambassador keeps his usual course and, pressed, answers that they did not know *le dessous des cartes*; if the Swedish and French ministers acted together they could do what they wished; Count Bonneval keeps quiet; the Swede Otter has gone from Isfahan to Basra for the French East India Company. Postscript: the full powers and their despatch have arrived, and the envoys are starting to decipher them.
+
+**Not done here.** The despatch of 20/31 December 1739 in the same volume (images 322-325) is in the same cipher and longer; only its last line (325) is transcribed, in the Gemini file, and it is not included here. The clear text between the runs is not copied.
+
+## Transcription doubts
+
+For the Swedish despatch (R0003590, images 289-294) only; the Latin passages are as in "What was checked here".
+
+- 15 with a mark (290L_09, f?rgor) - read: one tick, transcribed 15°; checked: image, decode; context wants ä (*färgor*); for W. L. L. Williams V's blind eye check
+- the second digit of a group (290L_12, förest?lt) - read: 1? (15 or 16 with a tick); checked: image, decode; context wants ä (15'')
+- 20 for f (290L_18, a[f] sin suite) - read: 15 20 as written; checked: image, decode; context wants 15 10; left as written, reading a[f]
+- 19 in t?rde (291R_03) - read: 23 19 25 12 11; checked: image, decode; the 19 is clear on the image: the writer's slip for 28 (o, *torde*); left as written, reading t[o]rde
+- 5 and 6 in this hand (throughout) - read: by shape where it settles, otherwise as the context reads; checked: image, decode, transcription; W. L. L. Williams V's blind eye check (21 Dec 2026): the mark over 15 in 290L_09 is a ring (å); the first digit in 15 20 24 (290L_18) is a 2, apparently written over a 1; the third group of 289_B is 26 (r, as on 290R_02 and 292R_04), now transcribed so; 30 15 13 in *fullmackt* (290L_04) has a 5. A second check against a clean 5 and 6: the marked group in föreställt (290L_12) is 15 (ä), now transcribed so; the 15° in wår (289_B) could not be told from 16 and stays as the context reads (å)
+- 25 in negotia[t]ion (289_B) - read: 23 18 15 25 18 28 29; checked: image, decode; context wants 23 (t); the writer's slip or a misread
+- 25 11 in han[de]lens (293R_07) - read: 17 15 29 12 11 25 11 20 11 29 24; checked: image, decode; *handelens* has no 25 11
+- 26 for r (290R_02, 292R_04) - read: 26 twice; checked: image, decode; recorded as a value from context (r), bracketed
+- the last group of 290L_19 - read: 1?; checked: image, decode; not settled
+
 ## Remaining gaps
 
 - The transcriptions of 288L and 293LR against the Riksarkivet images - blocker: needs-physical-access; the images were not opened here (the 293LR tokens are not in the issue body)
 - Images 287, 289, 290, 291 and 292 (the other spreads of the enclosure) are not transcribed - blocker: workable; the same key applies, the contributor offers no reading of them
 - The decode against the printed text (Wenck 1781 pp. 504-518 or Sverges Traktater VIII:1) - blocker: workable; neither was opened for this target
+
+- The four-digit groups 5432, 6543 and 4132 in the Swedish despatch - blocker: open-codes; another code of the volume, not read here
+- Groups lost at the cut outer edge of image 292 right (lines 1-4) - blocker: needs-physical-access; the scan stops at the edge
+- The despatch of 20/31 Dec 1739 (R0003590 images 322-325), same cipher - blocker: not-attempted
 
 ## Escalation
 
@@ -50,6 +91,8 @@ superscript corrections the contributor reports in the manuscript (a "(25 18)" o
 - [x] retry: the key applied to the 996 transcribed letters: all decode
 
 ## Credits
+
+William L. L. Williams V (williamsv), working with Anthropic Claude: the transcription and reading of the Swedish despatch of 9/20 Nov 1739 (21 Dec 2026), after a first partial pass by Google Gemini. The key is Vincent Johansson's.
 
 Vincent Johansson (OrjanLax345; an AI assistant, Antigravity / Gemini, as he states): the key, the transcriptions, the readings (issue #2534). The treaty text is printed in Wenck 1781 and in Sverges Traktater VIII:1.
 `../hopken1739/` and `../hopken1740_code3/`: the volume's work that identified the enclosure.
@@ -63,4 +106,7 @@ Vincent Johansson (OrjanLax345; an AI assistant, Antigravity / Gemini, as he sta
 | `decryption_288L.txt`, `decryption_293LR.txt` | his literal decryption, line by line |
 | `reading_288L.md`, `reading_293LR.md`, `translation.md` | the Latin, divided, and English |
 | `decode.py` | applies `key.tsv` to the transcriptions and compares with the decryptions |
+| `transcription_R0003590_nov1739.txt`, `decryption_R0003590_nov1739.txt` | the Swedish despatch of 9/20 Nov 1739: groups with their marks, and the unedited key output |
+| `reading_R0003590_nov1739.md`, `translation_R0003590_nov1739.md` | its Swedish, divided, and English |
+| `decode_swedish.py` | applies `key.tsv` to the Swedish transcription (`--check` compares with the decryption) |
 | `profile.json` | the target profile |
