@@ -45,8 +45,8 @@ them are not.
   fits the docket (American delegates' complaint about British reluctance).
 - 7146 (commissioners, 10 Feb 1909): 洋[藥]進口, 年, 無限期, 自禁烟, 實力奉行, 各省, 縮短年限, 各國會員, 提議, 專賣, 亦請電,
   closing 麟等; fits the docket (shortening the phase-out, monopoly).
-- 7147 (commissioners, 13 Feb 1909): 來電, 禁烟, 專賣不能得效, 中國未能實行, 專賣不行, 年期滿未禁絕, 為害, 請會中, 如有無切實
+- 7147 (commissioners, 13 Feb 1909): 來電, 禁烟非專賣不能得效 ("without a monopoly the prohibition of opium cannot take effect"), 中國未能實行, 專賣不行, 年期滿[·]未禁絕, 為害, 請會中, 如有無切實
   辦法, 伏, closing 麟; fits the docket (instructions sought after Duanfang's monopoly proposal).
 - 7152 (Duanfang, 19 Feb 1909, 684 words): opens 昨電; 議辦專賣, 設一專賣, 分年減洋[藥]進口, 各國商人, 英人, 疑未釋, 前電請提議
-  專賣, 先自禁種, 限禁 (the group before it is settled as 7202 疑, where the sense wants 省 7232), 請明降諭旨, 年年, 禁種; closing 方 + day character; fits the docket (monopoly and an edict
+  專賣, 非先自禁種, 限禁 (the group before it is settled as 7202 疑, where the sense wants 省 7232), 請明降[·諭]旨, 年年, 禁種; closing 方 + day character; fits the docket (monopoly and an edict
   ending cultivation before the year's end).

@@ -68,9 +68,9 @@ Further key-blind readings settled four groups: 63 is 2923 查 (B and D), 245 is
 
 ## How to rerun
 
-- `python3 -I collation_7142/collate_manual.py`, then `python3 -I collation_7142/k5.py`: the collation, the count and K5.
-- `python3 -I scripts/count.py`: the shares by layer (`count.json`).
-- `python3 -I tests/replay.py`: rebuilds the frozen layout in a temporary folder, checks every manifest and reruns the AB-BA, K4b and K5 tests. All three must say `same`.
+- `python3 -X utf8 -I collation_7142/collate_manual.py`, then `python3 -X utf8 -I collation_7142/k5.py`: the collation, the count and K5.
+- `python3 -X utf8 -I scripts/count.py`: the shares by layer (`count.json`).
+- `python3 -X utf8 -I tests/replay.py`: rebuilds the frozen layout in a temporary folder, checks every manifest and reruns the AB-BA, K4b and K5 tests. All three must say `same`.
 - Each prereg's manifest was stamped by DigiCert's RFC 3161 service before its run:
 
   | Test | Prereg | Stamp (GMT) | Token |
@@ -81,8 +81,8 @@ Further key-blind readings settled four groups: 63 is 2923 查 (B and D), 245 is
 
   To read a token: `openssl ts -reply -in <tsr> -text`.
 - Structure tests:
-  - `python3 -I scripts/pool.py`. Set `UNIHAN_DIR` to fill the radical columns; nothing else depends on them.
-  - `python3 -I scripts/perm_search.py [seed|plantN]`, `python3 -I scripts/interp.py 10` and `python3 -I scripts/plants.py`.
+  - `python3 -X utf8 -I scripts/pool.py`. Set `UNIHAN_DIR` to fill the radical columns; nothing else depends on them.
+  - `python3 -X utf8 -I scripts/perm_search.py [seed|plantN]`, `python3 -X utf8 -I scripts/interp.py 10` and `python3 -X utf8 -I scripts/plants.py`.
   - The outputs are in `structure/structure_results.txt`.
 
 ## Limits

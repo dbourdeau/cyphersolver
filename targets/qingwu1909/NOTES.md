@@ -3,8 +3,8 @@
 Status: in progress (not written up: 7142 is read in part, 232 of 247 body groups (93.9%) from the Ministry's decryption of the time (item 10) and the taotai's clear text (item 8), collated by hand on 20 Dec 2026, 3 groups short of the bar, every hole with a named blocker; the four others are decoded, not read: 44-59% of their groups with K1 and K5, a layer fixed by that collation that passed a stamped held-out test. All five telegrams, counting settled transcriptions only: K1 alone 456 of 1,291 groups, 35.3%; K1 and K5 743, 57.6%; see "Finish work of 20 Dec 2026"). The key is a partial reconstruction of the 午 book, a re-ordered four-figure telegraph code book
 of the Qing Foreign Ministry; it is not a shift or digit substitution of the public standard telegraph code. Catalogue
 7142 is known in full from the Ministry's own decipherment, quoted in its 咨 of Guangxu 34/7 (item 10); our key decodes
-36% of its groups (88), and 87 of them agree with that text, counting 烟/煙 and 于/於 as the same; the 88th, 口, stands
-after the signature 方, beyond the quoted text. The other four telegrams are decoded, not read (32-46% of groups with K1 alone, 44-59% with K1 and K5).
+36% of its groups (88), and 86 of them agree with item 10 or with the taotai's clear text (item 8), counting 烟/煙 and
+于/於 as the same; the other two, the signature 方 and 口 after it, stand outside both texts. The other four telegrams are decoded, not read (32-46% of groups with K1 alone, 44-59% with K1 and K5).
 
 Three points first:
 - **No timestamp.** Both held-out tests were written down and their key hashed before they were run, but the FreeTSA
