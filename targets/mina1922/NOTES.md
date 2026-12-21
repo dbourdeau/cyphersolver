@@ -1,0 +1,40 @@
+# Notes on mina1922 (CEHM-Carso DCXXI.3.328.1, Catalogue #10742)
+
+Status: read (32 of 34 cipher words exact, `0.9412`, short-text floor `floor_used: true`; 180 of 182 signs exact, 2 marked slips).
+
+## Overview and cipher structure
+Two-page typewritten report in Spanish from José Mina (alias of Pablo Ariza) in Mexico City to R. W. Greer (alias of General Félix Díaz) in New Orleans, dated 16 January 1922. Fifteen hyphenated homophonic cipher spans (182 cipher tokens, 31 distinct symbols) conceal personal names, ranks, organizations, and operational details of the planned Felicista uprising.
+
+The recovered key follows a zero-free-parameter algebraic construction:
+1. Primary block `33..37` = `A..E` (ascending; `34=B` unattested in this letter).
+2. Descending block `9..1` = `F..N` (`7=H`, `4=K` unattested).
+3. Ascending block `11..22` = `O..Z` (`19..21` unattested).
+4. Zero-padded homophone block `04..09` = `I..N` (parallel ascending duplicates for the middle alphabet).
+5. Five uppercase letter homophones for high-frequency Spanish letters: `E=A`, `A=E`, `Z=O`, `W=R`, `V=S`.
+
+## Historical identification
+- **Manuel Ferrer Vega** (`L01`, `L08`): Felicista intermediary in Mexico City.
+- **Sales Díaz** (`L02`): contact offering material support.
+- **Jefe de Aviación** (`L03`): aviation commander contacted with the prearranged signal.
+- **La Junta** (`L04`, `L05`, `L14`): the Felicista revolutionary junta issuing credentials.
+- **Cor. Antonio Tovar** (`L06`) and **Gral. Miguel Morales** (`L07`): military contacts advising on operations.
+- **en Jalisco** (`L09`) and **movimiento armado** (`L10`): armed uprising projected for 5–10 February across Michoacán, Guerrero, Jalisco, Puebla, and Veracruz.
+- **felicistas** (`L11`) and **católicos** (`L12`): allied factions.
+- **Crisóforo Ocampo** (`L13`): prominent Felicista general active in Guerrero.
+- **Enríquez de Rivera** (`L15`): collaborator commended for his work.
+
+## Transcription doubts
+- `1` (`L13`, between `Crisoforo` and `Ocampo`, yielding `crisoforonocampo`) - read: `Crisóforo [O]campo` (extra `1` = `n` may be a middle initial `N.` rather than a slip); checked: image (`p2_spans_L11_L15.jpg`), decode.
+- `...-18-A-8-E-y` (L01 end, `crops/p1_spans_L01_L03.jpg`) - read: `Manuel Ferrer Vega` + clear `y`; checked: image, decode; trailing lowercase `y` is the Spanish conjunction *y* ('and'), confirmed by `L08` repeating the identical 16-token name without `-y`.
+- `3-33-05-17-I-16-33` (L05, `crops/p1_spans_L04_L05.jpg`) - read: `la Junta`; checked: image, decode; fifth token uses typewriter uppercase `I` for digit `1` (vs. `L04` `3-33-05-17-1-16-33`), recorded in `key.tsv` as `I -> n`.
+- `ca[t]olicos` (L12, `crops/p2_spans_L11_L15.jpg`) - read: `ca[t]olicos`; checked: image, decode; mechanical output is `cauolicos` (`17 = u` for adjacent `16 = t`), marked explicitly as a 1-digit enciphering slip.
+- `Crisoforo [O]campo` (L13, `crops/p2_spans_L11_L15.jpg`) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
+
+## Escalation
+- [x] siblings: checked the CEHM-Carso Archivo de Félix Díaz (`DCXXI.3`) Felicista correspondence; the November 1921 Mina letters (`other Mina/Ariza letters in DCXXI (distinct from Argumedo's letters DCXXI.3.244.1 and 3.250.2 already read in `targets/argumedo1921`)`, `already read in `targets/argumedo1921``, catalogue #1445) are candidate siblings for follow-up testing of this algebraic table
+- [x] clear-pages: inspected both full high-resolution CEHM-Carso pages (`DCXXI.3.328.1.0001.jpg` and `.0002.jpg`); clear Spanish text frames all 15 embedded cipher spans, with no archival decipherment on either page
+- [x] known-keys: checked all Mexican Revolutionary numeric/alphanumeric keys in `targets/` and Narváez (2015); confirmed this 1922 four-block algebraic homophonic table (`33..37`, `9..1`, `11..22`, `04..09`, plus `E/A/Z/W/V`) is a new key (`first_break: true`)
+- [x] print: checked CEHM catalogue metadata, Narváez (2015), DECODE, HCPortal, Cryptiana, and `cyphersolver` history; no prior decipherment of `DCXXI.3.328.1` exists
+- [x] key-rebuild: recovered all 31 attested symbol values directly from ciphertext-only contextual cribs (`la Junta`, `jefe de aviacion`, `movimiento armado`, `felicistas`) and verified zero unassigned codes
+- [x] retry: re-checked both 1-token encipherer slips (`L12 ca[t]olicos` and `L13 Crisoforo [O]campo`) on zoomed crops (`crops/p2_spans_L11_L15.jpg`), keeping both explicitly marked (`unmarked 0 (0.0%)`)
+- [n/a] physical: the high-resolution CEHM-Carso typewritten scans are sharp and fully legible throughout
