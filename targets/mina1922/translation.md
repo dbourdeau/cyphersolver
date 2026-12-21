@@ -1,19 +1,11 @@
-# English translation of decoded spans in mina1922 (Catalogue #10742)
+# English Translation — José Mina to R. W. Greer (16 January 1922; Catalogue #10742)
 
-José Mina [Pablo Ariza] reports to R. W. Greer [Félix Díaz] from Mexico City on 16 January 1922:
+José Mina [Pablo Ariza] writes from Mexico City to R. W. Greer [Félix Díaz]:
 
-- **L01**: `Manuel Ferrer Vega` — Manuel Ferrer Vega (Page 1, para 1: Hablé con nuestro amigo [L01] y lo puse al tanto)
-- **L02**: `Sales Diaz` — Sales Díaz (Page 1, para 1: del ofrecimiento del señor [L02])
-- **L03**: `jefe de aviacion` — Chief of Aviation (Page 1, para 2: Al [L03] di la señal convenida)
-- **L04**: `la Junta` — the Junta (Page 1, para 3: documentos que [L04] acostumbra dar)
-- **L05**: `la Junta` — the Junta (Page 1, para 3: un documento de [L05] que los acredite (typewriter I for 1))
-- **L06**: `Cor Antonio Tovar` — Col. Antonio Tovar (Page 2, para 1: nuestros buenos amigos [L06] y [L07])
-- **L07**: `Gral Miguel Morales` — Gen. Miguel Morales (Page 2, para 1: nuestros buenos amigos [L06] y [L07] opinan)
-- **L08**: `Manuel Ferrer Vega` — Manuel Ferrer Vega (Page 2, para 2: [L08] me suplicó preguntar á Vd.)
-- **L09**: `en Jalisco` — in Jalisco (Page 2, para 2: ha adquirido un valioso elemento [L09])
-- **L10**: `movimiento armado` — armed uprising (Page 2, para 3: Del 5 al 10 del entrante surgirá un [L10])
-- **L11**: `felicistas` — Felicistas (Page 2, para 3: Este lo verifican elementos [L11] y [L12])
-- **L12**: `ca[t]olicos` — Catholics (Page 2, para 3: mechanical 'cauolicos' (1-digit slip 17=U for 16=T))
-- **L13**: `Crisoforo [O]campo` — Crisóforo Ocampo (Page 2, para 3: mechanical 'crisoforonocampo' (1-token slip 1=N before Ocampo))
-- **L14**: `Junta` — Junta (Page 2, para 3: de los miembros de la [L14])
-- **L15**: `Enrique Z de Rivera` — Enrique Z. de Rivera (Page 2, para 4: muy meritoria labor es n/ amigo [L15])
+> … I hope my deeds justify them; if not, it will not be for lack of good and unwavering will, but of ability. I carried out the commissions you kindly gave me. I spoke with our friend **Manuel Ferrer Vega** and informed him of all the details of Mr. **Sales Díaz**'s offer. To the **Chief of Aviation** I gave the agreed signal and he reiterated his loyalty. We hope the famous conferences end this week so work can begin within days.
+>
+> … [Rumors that Obregón will leave the presidency to Calles, Morones will take Industry and Commerce, and Soto y Gama will be Minister of Development, establishing a Soviet Republic.] Regarding the documents that **the Junta** customarily issues to those requesting them to operate in various regions of the country, they are not commissions but simple authorizations to operate in the zones where they have forces, without conferring military rank; when the time comes a Military Commission will review them. … [a document from **the Junta** accrediting them] …
+>
+> My colleagues and our good friends **Col. Antonio Tovar** and **Gen. Miguel Morales** advise, subject to your better judgment, against a total suspension of such documents, as it would cause discontent and distrust. Please send your instructions, which will be faithfully carried out. **Manuel Ferrer Vega** begged me to ask whether you maintain good relations with the Government of Guatemala, as he leaves next week for the southeast to finish organizing and wishes to know if he can count on that Government's friendship. Don Charles, whom I see daily, is very enthusiastic and has acquired a valuable asset **in Jalisco**. Between the 5th and 10th of next month an **armed uprising** will break out in Michoacán, Guerrero, Jalisco, Puebla, and Veracruz, carried out by **Felicista** and **Ca[t]holic** elements who cannot wait longer.
+>
+> I have only managed to get it postponed until mid-next month. **Crisóforo [O]campo** of Guerrero, whom I mentioned in a previous letter, had to take to the field because an indiscretion by a subordinate led to a warrant for his arrest, though he learned in time and escaped, so he is already in action. I know our friend E. is back here. Out of fairness I must tell you that among the members of the **Junta**, the one entirely aligned with me and working tirelessly is our friend **Enríquez de Rivera** [Arturo Enríquez de Rivera]. Under separate cover I send a typed copy of Cantú's manifesto. With regards from all friends, I send my best wishes and a warm embrace. Yours faithfully, *José Mina*.
