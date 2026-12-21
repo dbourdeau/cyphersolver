@@ -1,0 +1,58 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+0197R	C51 C34 C48 C37 C39 C37 C44 C50 C40 C54 C36	ubregenthyd	v[e]r[l]egenth[e]yd	marked
+0197R	C49 C54 C36 C44 C39 C37	sydnge	s[o]d[a]n[i]ge	marked
+0197R	C48 C34 C51 C35 C50 C41 C37	rbuctie	r[ed]uctie	marked
+0197R	A10 A23 A23 A10 A25 A14 A21 A27 A13	apparentd	apparent[e]	marked
+0197R	A21 A10 A11 A28 A14 A25 A26 A12 A17 A10 A13	nabuerschad	nabuerscha[p]	marked
+0198L	A13	d	d[e]	marked
+0198L	A14 A25 A14 A31 A26 A27 A14	ereyste	[v]ereyste	marked
+0198L	B17 B20 B15 B13 B20 B13 B24 B13 B27 B25 B17 B13 B30 B12 B26	ingenereusieydt	ingenereusi[t]eydt	marked
+0198L	B18 B32 B16 B13 B20	lahen	la[t]en	marked
+0198L	B32 B18 B20	aln	a[e]n	marked
+0198L	B27 B30 B26 B27 B13 B24 B13 B20	uytueren	uytv[o]eren	marked
+0198L	C50 C33 C27 C42	ta{C27}l	ta[e]l	marked
+0198L	C55 C45 C37 C48 C37 C44	zoeren	[v]oeren	marked
+0198L	C49 C45 C36 C37	sode	so[u]de	marked
+0198R	A28 A10 A20	uam	va[n]	marked
+0198R	A13 A25 A10 A21 A26 A12 A17 A14 A21	dranschen	[f]ranschen	marked
+0199L	C35 C45 C44 C50 C37 C43 C46 C33 C41 C37	contempaie	contemp[l]a[t]ie	marked
+0199L	C51 C33	ua	va[n]	marked
+0199L	C40 C37 C48 C50 C37 C42 C50	hertelt	her[s]telt	marked
+0199L	C33 C51 C31 C44 C50 C33 C39 C37	au{C31}ntage	av[a]ntage	marked
+0199L	C34 C37 C48 C45 C48 C50 C37 C44	berorten	bero[e]rten	marked
+0199L	C41 C48 C48 C46 C33 C48 C33 C34 C42 C37	irrparable	irr[e]parable	marked
+0199L	A10 A14	ae	ae[n]	marked
+0199L	A20 A14 A21	men	[d]en	marked
+0199L	A25 A14 A27 A22 A28 A25 A14 A25 A14 A20	retourerem	retourere[n]	marked
+0199L	A29 A18 A14 A13 A27	wiedt	wie[r]dt	marked
+0199L	A11 A14 A25 A22 A14 A25 A27 A14 A20	beroertem	beroerte[n]	marked
+0199R	A17 A10 A13 A13 A14 A20	haddem	hadde[n]	marked
+0199R	A12 A10 A18 A19 A22 A16 A21 A14	cailogne	ca[ta]logne	marked
+0199R	A28 A14 A25 A20 A18 A21 A13 A14 A25 A14 A20	uerminderem	vermindere[n]	marked
+0199R	A16 A14 A29 A10 A23 A14 A20 A27	gewapemt	gewape[n]t	marked
+0199R	341	{341}	#	no-value
+0199R	A10 A19 A91 A14	al{A91}e	al[l]e	marked
+0199R	B17 B20 B14 B32 B26 B13 B24 B30 B13	infaterye	infa[n]terye	marked
+0200L	B12 B13 B19 B22 B17 B21 B15 B13	dempioge	dempi[n]ge	marked
+0200L	B15 B24 B27 B17 B20 B13 B13 B24 B26	gruineert	g[e]ruineert	marked
+0200L	B15 B13 B11 B32 B22 B26 B27 B18 B13 B13 B24 B12 B13	gecaptuleerde	gecap[i]tuleerde	marked
+0200L	B13 B26	et	[h]et	marked
+0200L	B11 B21 B29 B19 B20 B12 B13 B19 B13 B20 B26	coxmndement	co[m]m[a]ndement	marked
+0200L	B10 B13 B26 B32 B18 B20 B15 B13	betalnge	betal[i]nge	marked
+0200L	B13	e	[a]e[n]	marked
+0200R	C51 C45 C45	uoo	voo[r]	marked
+0200R	221	{221}	#	no-value
+0200R	C35 C45 C44 C49 C41 C36 C37 C48 C34 C37 C42	considerbel	consider[a]bel	marked
+0200R	C44 C33 C51 C33 C37	nauae	nava[l]e	marked
+0200R	C44 C45 C50 C33 C84 C37 C42	nota{C84}el	nota[b]el	marked
+0200R	A14 A24 A28 A18 A23 A14 A25 A14 A20	equiperem	equipere[n]	marked
+0200R	A27 A14 A16 A14 A21 A29 A22 A22 A24 A13 A18 A16 A14 A21	tegenwooqdigen	tegenwoo[r]digen	marked
+0200R	A10 A25 A10 A14 A20 A14 A21	araemen	ar[m]aemen[t]	marked
+0201L	A28 A14 A24 A15 A19 A10 A28 A14 A21	ueqflauen	ve[r]flauen	marked
+0201L	B27 B17 B25 B17 B18 B13	uisile	visi[b]le	marked
+0201L	B27 B32	ua	va[n]	marked
+0201L	B25 B11 B16 B13 B22 B20	schepn	schep[e]n	marked
+0201L	B32 B26 B32 B18 B21 B15 B20 B13	atalogne	[c]atalogne	marked
+0201L	A24 A28 A10 A12 A14	quace	qua[d]e	marked
+0201L	A11 A22 A18 A14 A21	boien	bo[v]en	marked
