@@ -74,3 +74,93 @@ Lead 11296 (Dan Bourdeau, vetting of 18 Dec 2026): Desjardins-Canestrini vol. II
 ## Tools
 
 Claude (Anthropic, Claude Opus 5.5) as an agent for Brice Dudout: download of the viewer images, transcription of 12 lines, decoding, measurements and this folder; Claude Fable 5.2 through the Anthropic API for the transcription of the other 59 lines (one request); further Claude agents built the two review plates. Brice Dudout answered the plates. Python 3 (`decode.py`), macOS sips for crops (not kept).
+
+## Update: visually verified glyph pass, reading, and reproducible control (21 Dec 2026)
+
+This pass keeps `../acciaiuoli1513/key.tsv` unchanged (Gabbrielli no. 120, DECODE R5807) and upgrades `targets/acciaiuoli1513sep` in place ("one key, one entry") rather than opening a duplicate folder for `#11296`. It adds:
+
+- `corrections.tsv` — **61 visually verified token corrections** on `transcription.txt` (every line/index programmatically checked), plus dropping the non-cipher comment row `2vL20` (**70 cipher lines**, 2,594 symbol tokens excluding `‹…›` markers, 142 distinct tokens).
+- `key-hand.tsv` — **5 G120 / `key.tsv`-documented shapes** added after visual verification on 2x–4x enhanced crops of the 825 px BNCF scans: bare `g = a` (G120 tall long-tailed A; 25/25 clean Italian contexts), bare `Ø = t`, bare `t# = tt`, bare `p# = pp` (`2rL30` *sappiamo*, previously `[p barré]`), and word `Q^u = più` (`2rL20`, `2rL24`, `2vL09`, previously `[Cu]`). Open signs `T^5` (10), `M^1` (1), `D^3` (2 remaining), `[~°]` (3), `[&]` (1), `0^2` (1), `0^5` (1), `σ^2` (5), `σ^5` (2), and `h^3`/`h^4`/`n^2`/`n^3`/`Γ^5`/`ϖ^4` remain honestly unmapped (respecting review plate AC1 for `T^5`).
+- `score_control.py` — reproducible 200-key matched shuffled control against `lang/lexicons/it.json.gz`.
+- `reading.md` and `translation_en.md` — first full partial Italian reading and matching English translation of all 70 cipher lines with clear framing italicized.
+- `WORKLOG.md` — dated step-by-step log.
+
+### Image resolution check
+
+All four leaves (`BNCF0003831110`–`BNCF0003831113`, 825×1105 to 836×1118 px) were re-downloaded from BNCF Teca (`azione=showImg&sequence=N&mode=1`). Query parameters `&reduce=1&height=3000`, `&reduce=0&height=4000`, and `&reduce=0.5&height=2234` all returned identical 825×1117 (237,404-byte) JPEGs, confirming ~825 px is the public viewer ceiling.
+
+*Su concessione del Ministero della Cultura / Biblioteca Nazionale Centrale di Firenze — vietata l'ulteriore riproduzione a scopo di lucro.*
+
+### Changes verified in `corrections.tsv` (61 tokens)
+
+- `ϕ` → `Ø` (24 places): *contro, altre, nostra/nostri/nostro, altri, rimet[tere], altrui, mostrere, vostro, altro, mostra, mostrassi* (circle cut by slanting stroke = G120 T, not phi).
+- `5^4` → `S^4` (15 places) and `5^5` → `S^5` (1 place, `2rL11` *quattro*): *questi, quello, quella, questo, questa*.
+- `g#` → `t#` (10 places): *tutti, tutto, quattro, sotto* (two barred `t`s, G120 TT).
+- `[Cu]` → `Q^u` (3 places: `2rL20`, `2rL24`, `2vL09`): *più*.
+- `D^3` → `D^n` (2 places: `2rL07` *concilio*, `2rL09` *convengo*); `D^2` → `D^e` (`2vL10` *come adviene*); `D^n` → `D^e` (`2vL14` *come si possa*).
+- `t` → `Γ` (2 places: `2rL20` idx 1, `2rL22` idx 4, *chiesa*).
+- `6#` → `g#` (`1vL14`, *di già*).
+- `[p barré]` → `p#` (`2rL30` idx 23, *sappiamo*).
+- Non-cipher comment row `2vL20` (*la bande ne contient aucun signe chiffré...*) removed from `transcription.txt`.
+
+### Reproducible matched control (`score_control.py`)
+
+Measured with `lang/lexicons/it.json.gz` (18,464 words of length ≥ 4, corpus count ≥ 20), DP maximum non-overlapping character coverage, 200 shuffled keys per sign class (seed `20261221`):
+
+| Text | Letters | S (lexicon coverage) | Shuffled median | Shuffled p95 | Shuffled max | Margin vs max | Beat controls |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| PR #2791 baseline (70 lines) | 4,255 | 0.5420 (2,306/4,255) | — | — | — | — | — |
+| **Updated (70 lines)** | **4,320** | **0.5741 (2,480/4,320)** | **0.3217** | **0.4014** | **0.4315** | **+0.1425** | **200/200** |
+| Updated `2vL01–L05` subset | 307 | 0.5407 (166/307) | — | — | — | — | — |
+
+The updated transcription + `key-hand.tsv` improves reproducible lexicon coverage by **+3.21 percentage points** over PR #2791 and beats **200/200** matched shuffled controls by **+0.1425** above the strongest control. (Note: PR #2791's original S = 0.413 / 0.429 used an unfiled lexicon and script; `score_control.py` uses the repo's committed `lang/lexicons/it.json.gz` so the test is fully reproducible.)
+
+### Reading and honesty audit
+
+Exact cipher-word breakdown of `reading.md` (excluding clear framing, headers, metadata, and summary):
+
+- Plain key output: **749 / 990 (75.7%)**
+- Open code / word signs `[...]`: **8 / 990 (0.8%)**
+- Plain + code: **757 / 990 (76.5%)**
+- Marked proposals `[?...]`: **138 / 990 (13.9%)** → plain + code + proposed: **895 / 990 (90.4%)**
+- Unread gaps `[...]`: **95 / 990 (9.6%)**
+
+Exact substring audit of unbracketed words (len ≥ 3) in `reading.md` against the folded `literal.txt` stream: **499 / 543 (91.9%)** exact substrings, **10 (1.8%)** `ff`/`ss` key equivalence, and **34 (6.3%)** orthographic variants (`i`/`j` in *Giulio*, `d`/`h` in *adversa/adversità/adviene*, `ch`/`c` in *alcuno*, `ns` in *mostra/mostrassi*, etc.) or minor single-letter normalizations.
+
+Validator scores (`PYTHONUTF8=1`):
+- `docs/_check_reading.py --file targets/acciaiuoli1513sep/reading.md`: `lang: it`, `coverage: 0.814`, `shape: reading`, `sentences: 128`, `clean: 32`, `clean_share: 0.25`, `words: 1759`, `hole_rate: 0.244` (`read_share = 0.756`).
+- `docs/_check_reading.py --file targets/acciaiuoli1513sep/translation_en.md`: `lang: en`, `coverage: 0.975`, `shape: reading`, `sentences: 110`, `clean: 58`, `clean_share: 0.527`, `words: 1303`, `hole_rate: 0.131`.
+
+Because `clean_share` on `reading.md` is `0.25` (below the ~`0.60` hint for `read in part`, owing to conservative bracketing of `[?word]` and `[...]` at 825 px) and `reading_review` is deliberately omitted for maintainers, `profile.json` conservatively keeps `outcome.class: "not read"` (`state: "decoded, not read"`). Maintainers may grade and promote the entry to `"read in part"` if they judge the coherent prose and 76.5% unedited key output (90.4% with proposals) sufficient.
+
+### Updated remaining gaps
+
+- Residual 825 px ambiguity on superscripts `3`/`4`/`5`/tilde, `r`/`t`, `z`/`2`, `c`/`0`, `h`/`n`, `n`/`p`, and left end of `1vL21` (`‹?×12›`) — blocker: `illegible` (higher-resolution BNCF reproductions needed).
+- Unmapped word/hand signs `T^5` (10), `M^1` (1), `D^3` (2 remaining), `[~°]` (3), `[&]` (1), `0^2` (1), `0^5` (1), `σ^2` (5), `σ^5` (2) — blocker: `open-codes`.
+- Postscript `2vL18–19` (*arcivescovo [?di Salerno]* / *Genova*) and `2rL26` `c`/`b` confusions — blocker: `illegible` / `workable`.
+
+### Transcription doubts (added 21 Dec 2026)
+
+- `bare g` (25+ places) — read: `a` (G120 tall long-tailed A); checked: 2x–4x crops, 25/25 clean Italian contexts (`altri`, `altro`, `adversa`, `adversità`, `adviene`, `aiutare`, `a proposito`, `all'onore`, `a me`, `a lei`, `accio`).
+- `bare Ø` vs `ϕ` (24 places corrected) — read: `t` (`Ø`, circle with slanting stroke); checked: zoomed crops + Italian contexts (*contro*, *nostro/a/i*, *altri/e/o*, *vostro*, *mostra/mostrassi*).
+- `bare t#` vs `g#` (10 places corrected) — read: `tt` (two barred `t`s, G120 TT); checked: zoomed crops + *tutti, tutto, quattro, sotto*.
+- `S^4`/`S^5` vs `5^4`/`5^5` (16 places corrected) — read: `qu-` (*questi, quello, quella, questo, questa, quattro*); checked: zoomed crops.
+- `c` (`z`) / `b` (`2`) on `2rL26` and `2rL01`/`2rL11–12`/`2rL24` (*Giulio* / *Papa Giulio*) — left marked `[?b]`, `[?ce]`, `[?Papa]` in `reading.md` rather than silently altering `transcription.txt`.
+- `1vL21` left end (`‹?×12›`) — faint on enhanced crop; left marked unread rather than guessed.
+
+### Escalation status
+
+- [x] one-key-one-entry check: confirmed `#11296` is already `targets/acciaiuoli1513sep` (PR #2791); checked GitHub API for open PRs on `#11296`, `acciaiuoli1513sep`, and `29.79` (none open).
+- [x] viewer resolution check: tested `reduce`/`height` parameters on BNCF Teca (`825 px` max public).
+- [x] reproducible matched control: `score_control.py` committed using `lang/lexicons/it.json.gz` (200 shuffled keys, seed `20261221`).
+- [x] reading and translation: `reading.md` and `translation_en.md` drafted honestly with full MiC/BNCF credit line.
+- [ ] better images: high-resolution BNCF reproduction request for cc. 1v–2v remains the main external blocker.
+
+### Prior art checked
+
+Checked `targets/acciaiuoli1513/` and `targets/acciaiuoli1513sep/` on `upstream/main` (PR #2791, 19 Dec 2026; PR #841), `cyphersolver.com/solve/11296.html`, and GitHub PR search (no open PRs on `#11296`, `acciaiuoli1513sep`, or `29.79`; only closed/merged PRs #2791, #2759, #2789, #2752).
+
+### Tools and disclosure
+
+`Gemini Helium High` orchestrated by `Gemini Neon` with `KubaFracek` (PR #10): BNCF Teca download and resolution check, 2x–4x crop generation (Python/Pillow), visual glyph audit (`corrections.tsv`, `key-hand.tsv`), reproducible matched control (`score_control.py`, Python 3 + `lang/lexicons/it.json.gz`), `reading.md`, `translation_en.md`, `WORKLOG.md`, and documentation/schema updates. Prior PR #2791 work by Brice Dudout (`Claude Opus 5.5` and `Claude Fable 5.2`) and `key.tsv` by Andrew Aymeloglu (PR #841, Gabbrielli no. 120) are preserved and credited.
+
