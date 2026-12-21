@@ -20,18 +20,18 @@
     "source": "S. Tomokiyo (Cryptiana, louisxiv0.htm) lists Mélanges de Colbert 134bis fol. 693 as undeciphered text and prints only a 5-word opening snippet ('je juge qui'l estoit des...'); no contemporary clear copy or interlinear gloss in fols. 693r-705v."
    },
    "length": {
-    "tokens": 5072,
-    "distinct": 193,
+    "tokens": 5059,
+    "distinct": 162,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BnF Gallica IIIF v3 scans (f271-f282) via two independent blind readers plus blind tie-breaker",
-    "corrections": 0,
-    "image_quality": "fair",
-    "notes": "Blind two-reader agreement 93.05% across the full two-letter target (5,661/6,084 aligned slots, 0 line-count mismatches across 28 pages / 398 lines); 392 disputes adjudicated visually by a third blind tie-breaker; zero digits or marks altered for decode."
+    "source": "BnF scans through openapi.bnf.fr; first by two blind readers and a tie-breaker (Google Gemini) from 1500 px images of the whole opening, then every cipher line read again on full-size half-page crops (Anthropic Claude, 21 Dec 2026)",
+    "corrections": 327,
+    "image_quality": "good",
+    "notes": "405 signs corrected over the four letters (383 in letters 1-2, 22 in letters 3-4). 47 signs are cut at the binding on the left-hand pages. No digit or mark altered for decode."
    },
    "read": "read in part"
   },
@@ -52,18 +52,18 @@
     "source": "S. Tomokiyo (Cryptiana, louisxiv0.htm) lists Mélanges de Colbert 134bis fol. 707 as undeciphered text and prints only an 8-word opening snippet ('le seul cle de plasir que j'ay de ...'); no contemporary clear copy or interlinear gloss in fols. 707r-709v."
    },
    "length": {
-    "tokens": 943,
-    "distinct": 123,
+    "tokens": 949,
+    "distinct": 111,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BnF Gallica IIIF v3 scans (f283-f285) via two independent blind readers plus blind tie-breaker",
-    "corrections": 0,
-    "image_quality": "fair",
-    "notes": "Transcribed by the same two independent blind readers plus blind tie-breaker; zero digits or marks altered for decode."
+    "source": "BnF scans through openapi.bnf.fr; first by two blind readers and a tie-breaker (Google Gemini) from 1500 px images of the whole opening, then every cipher line read again on full-size half-page crops (Anthropic Claude, 21 Dec 2026)",
+    "corrections": 56,
+    "image_quality": "good",
+    "notes": "405 signs corrected over the four letters (383 in letters 1-2, 22 in letters 3-4). 47 signs are cut at the binding on the left-hand pages. No digit or mark altered for decode."
    },
    "read": "read in part"
   },
@@ -85,17 +85,17 @@
    },
    "length": {
     "tokens": 159,
-    "distinct": 60,
+    "distinct": 59,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BnF Gallica IIIF v3 scan (f443) via two independent blind readers plus blind tie-breaker",
-    "corrections": 0,
+    "source": "BnF scans through openapi.bnf.fr; first by two blind readers and a tie-breaker (Google Gemini) from 1500 px images of the whole opening, then every cipher line read again on full-size half-page crops (Anthropic Claude, 21 Dec 2026)",
+    "corrections": 7,
     "image_quality": "good",
-    "notes": "Blind two-reader agreement 93.96% across the full two-letter target (529/563 cipher tokens); 7 disputes on f443 resolved visually by a third blind tie-breaker; zero digits or marks altered for decode."
+    "notes": "405 signs corrected over the four letters (383 in letters 1-2, 22 in letters 3-4). 47 signs are cut at the binding on the left-hand pages. No digit or mark altered for decode."
    },
    "read": "read in part"
   },
@@ -116,18 +116,18 @@
     "source": "S. Tomokiyo (Cryptiana) lists fol. 441 as undeciphered text and prints only a 7-word opening snippet ('me fist dire le ministre de la republique ...'); Bardakci (2025) quotes only cleartext; no contemporary clear copy or gloss in f438-f452."
    },
    "length": {
-    "tokens": 404,
-    "distinct": 98,
+    "tokens": 403,
+    "distinct": 88,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BnF Gallica IIIF v3 scans (f446-f447) via two independent blind readers plus blind tie-breaker",
-    "corrections": 0,
-    "image_quality": "fair",
-    "notes": "Right binding gutter of f447 left (fol. 441v) clips 6 line-ending tokens and 1 token on L06 is overwritten/blotted; 27 disputes/uncertainties on f446-f447 adjudicated visually by a third blind tie-breaker."
+    "source": "BnF scans through openapi.bnf.fr; first by two blind readers and a tie-breaker (Google Gemini) from 1500 px images of the whole opening, then every cipher line read again on full-size half-page crops (Anthropic Claude, 21 Dec 2026)",
+    "corrections": 15,
+    "image_quality": "good",
+    "notes": "405 signs corrected over the four letters (383 in letters 1-2, 22 in letters 3-4). 47 signs are cut at the binding on the left-hand pages. No digit or mark altered for decode."
    },
    "read": "read in part"
   }
@@ -177,16 +177,18 @@
    "sibling key"
   ],
   "attack": "published key",
-  "human_role": "William L. L. Williams V checked 12 doubtful number groups by eye on a blind sheet; three corrections applied.",
+  "human_role": "William L. L. Williams V directed the work and checked doubtful number groups by eye on blind sheets (24 spots on the smaller images, 19 and 20 Dec 2026; 9 on full-size crops, 21 Dec 2026).",
   "tools": [
    "BnF Gallica IIIF v3",
    "replay.py",
    "control.py"
   ],
   "models": [
-   "gemini-3.5"
+   "gemini-3.5",
+   "claude-opus-5.5",
+   "claude-opus-5.6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-19",
   "last_date": "2026-12-21"
  },
@@ -266,18 +268,30 @@
    "kind": "verification",
    "what": "Combined the 1666 letters (PR #2839) into this target, one key.tsv, after the review of 20 Dec 2026 ('one key, one entry'). Replay over the four letters: 1,850 of 2,288 words exact (80.9%), 0 unmarked; per letter 79.5%, 80.5%, 86.2%, 94.4%.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "After the review of 21 Dec 2026 every cipher line of the four letters was read again on full-size half-page crops from openapi.bnf.fr: 405 of 5,386 signs corrected, signs struck out by the scribe taken out, three skipped clear passages added. Four values recovered from context (62, 76¯, 75¯, 03) fell away because the signs behind them were misreadings; 45 was changed from v to vo. Reading and translation of letters 1-2 rewritten, with the clear text in full.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Replay over the four letters: 2,051 of 2,262 words exact (90.7%), 0 unmarked (was 80.9%). Strict count (every bracketed word a hole, values from context included): 1,820 of 2,268 words (80.2%; was 67.7%). Control: 88.83% lexicon coverage against a mean of 63.58% and a maximum of 78.25% in 1,000 shuffles, z = 6.10.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "read with known key",
-  "method_basis": "S. Tomokiyo's Cryptiana chart of the Colbert-De la Haye cipher (1665-1667, rebuilt from Mélanges de Colbert 144 f.483) is published with these letters: he writes that it allows reading of the undeciphered text of Colbert 134bis f.693/707 and Colbert 138 f.437/441. That key, with 7 clerk glosses from Colbert 144 fols. 483r-484v and 25 values recovered from context (marked in key.tsv and in the reading), was applied to new transcriptions of the four letters.",
+  "method_basis": "S. Tomokiyo's Cryptiana chart of the Colbert-De la Haye cipher (1665-1667, rebuilt from Mélanges de Colbert 144 f.483) is published with these letters: he writes that it allows reading of the undeciphered text of Colbert 134bis f.693/707 and Colbert 138 f.437/441. That key, with 7 clerk glosses from Colbert 144 fols. 483r-484v and 21 values recovered from context (marked in key.tsv and in the reading), was applied to new transcriptions of the four letters.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "class": "read in part",
   "key": "partial",
-  "fraction_read": 0.809,
+  "fraction_read": 0.802,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "first_break": false,
@@ -293,13 +307,15 @@
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "transcription": "transcription.txt",
-    "cipher_words": 1712,
-    "summary": "La Haye (Pera of Constantinople, 23 December 1665, copy to Louis XIV) reports his arrival, his efforts with the Venetian Bailo to block the Genoese Capitulations obtained by Count Durazzo, his tense 15 December audience with the Grand Vizier, and his dragoman Fontaine's sharp diplomatic exchanges with the Caimacan and Vizier over French grievances and threats of recall.",
+    "cipher_words": 1710,
+    "summary": "La Haye (Pera of Constantinople, 23 December 1665, copy to Louis XIV) reports the Capitulations obtained for Genoa by Count Durazzo, the Venetian ambassador's idea of a present to stop them, his cold audience with the Grand Vizier on 15 December, the written protest his dragoman Fornetti read out, and the answers of the Porte: the matter is finished, and could the Sultan have some French ships? He adds news of the galleys fitted out for Candia and of thirty ships promised by the English ambassador.",
     "label": "Letter 1 (23 Dec 1665, copy to Louis XIV)",
     "state": "read in part",
     "language": "fr",
     "cipher_markup": "**",
-    "reading_section": "## Letter 1 "
+    "reading_section": "## Letter 1 ",
+    "holes": 344,
+    "read_share": 0.799
    },
    {
     "doc": "letter2",
@@ -308,12 +324,14 @@
     "reading": "reading.md",
     "transcription": "transcription.txt",
     "cipher_words": 343,
-    "summary": "La Haye (Pera of Constantinople, 25 December 1665, duplicata to Colbert) encloses his dispatch to the King, warns of possible violent upheaval in the Ottoman Empire, notes surprising Venetian requests for French ships through the kahya and English ambassadorial rumours about French naval weakness, and argues that firmness and fear are necessary to deal with the Vizier.",
+    "summary": "La Haye (Pera of Constantinople, 25 December 1665, duplicata to Colbert) encloses his dispatch to the King, expects a violent change in the empire, reports that fear of French help to Venice kept the Vizier from attacking Dalmatia, that the kahya asked for French ships while he was complaining of his reception, and that the English ambassador runs down the French navy; to get anything from the Porte, he says, one must make it afraid.",
     "label": "Letter 2 (25 Dec 1665, duplicata to Colbert)",
     "state": "read in part",
     "language": "fr",
     "cipher_markup": "**",
-    "reading_section": "## Letter 2 "
+    "reading_section": "## Letter 2 ",
+    "holes": 73,
+    "read_share": 0.787
    },
    {
     "doc": "letter3",
@@ -327,7 +345,9 @@
     "state": "read in part",
     "language": "fr",
     "cipher_markup": "**",
-    "reading_section": "## Letter 3 "
+    "reading_section": "## Letter 3 ",
+    "holes": 9,
+    "read_share": 0.845
    },
    {
     "doc": "letter4",
@@ -341,15 +361,17 @@
     "state": "read in part",
     "language": "fr",
     "cipher_markup": "**",
-    "reading_section": "## Letter 4 "
+    "reading_section": "## Letter 4 ",
+    "holes": 22,
+    "read_share": 0.86
    }
   ],
-  "notes": "Four letters of one cipher in one target. The base key is Tomokiyo's; the 7 glossed values come from Colbert 144; the 25 values in key.tsv whose source begins 'recovered from context' rest on the contexts named there and stay bracketed in reading.md. 54 and about 60 illegible or gutter-cut tokens remain open.",
+  "notes": "Four letters of one cipher in one target. The base key is Tomokiyo's; the 7 glossed values come from Colbert 144; the 21 values in key.tsv whose source begins 'recovered from context' rest on the contexts named there, stay bracketed in reading.md and count as holes. Code 54, a few single codes and 47 signs cut at the binding remain open.",
   "credits": [
    {
     "who": "williamsv",
     "role": "solution",
-    "note": "transcription of the four letters, key rebuild from context, reading and translation (with Google Gemini and Anthropic Claude); blind eye checks",
+    "note": "transcription of the four letters, key values from context, reading and translation (with Google Gemini and Anthropic Claude); blind eye checks",
     "date": "2026-12-21",
     "source": "PR #2885"
    },
@@ -368,29 +390,30 @@
   "key_file": "key.tsv",
   "gaps": [
    {
-    "item": "Code 54 (16 places, letters 1-2)",
-    "blocker": "open-codes",
-    "detail": "Names the man who receives La Haye's dragomans and answers for the Porte in the audience of Dec 1665; the contexts fit the Caimacan or the Vizier's kâhya, and the clear text names 'le Kaiaia' once next to it. Left open; a glossed letter of the same cipher would settle it."
+    "item": "Code 54 (17 places, letters 1-2)",
+    "blocker": "workable",
+    "detail": "An officer of the Porte who receives La Haye's dragomans; the full text shows he is not the Vizier's kahya, who appears beside him. A glossed letter of the same cipher or a clear letter that names him would settle it."
    },
    {
-    "item": "Codes with too few or disagreeing contexts: 42¨, 66, 48¯, 44 (4 each), 35¨ (3), 80¨, 78¯, 78¨, 90 (2 each) and about 20 single codes",
-    "blocker": "open-codes",
+    "item": "Other codes without a value: 42¨, 66, 67, 90, 53¨, 89, 80¨, 48¨, 35¨ and single places",
+    "blocker": "workable",
     "detail": "Contexts listed in NOTES.md; left open rather than guessed."
    },
    {
-    "item": "About 60 gutter-cut, blotted or illegible tokens across the four letters",
-    "blocker": "illegible",
-    "detail": "Cut at the binding gutter or blotted on the BnF Gallica scans; left as [..] pending the originals or better images."
+    "item": "47 signs cut at the binding (44 in letters 1-2, 3 on f447 left)",
+    "blocker": "needs-physical-access",
+    "detail": "The part that shows is recorded in transcription.txt; the inner margins of fols. 694v-708v and 441v would have to be seen in the volume."
    }
   ],
   "human_check": {
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "by": "williamsv",
-   "passage": "12 doubtful number groups on fols. 694v–697r and 700v–701v (Colbert 134bis); a second blind sheet of 12 on fols. 438r, 441r, 441v (Colbert 138), 19 Dec 2026",
+   "passage": "12 doubtful number groups on fols. 694v–697r and 700v–701v (Colbert 134bis); a second blind sheet of 12 on fols. 438r, 441r, 441v (Colbert 138), 19 Dec 2026; a third blind sheet of 9 on full-size crops of both volumes, 21 Dec 2026",
    "result": "corrected",
-   "note": "William L. L. Williams V answered by eye, blind (arrow from below so marks above numbers stay visible, example digits from the same pages, A/B shuffled, no words named): f272L.L18 98¨ not 99¨; f271R.L18 98¨ not 98; f271R.L02 74¨ not 74; seven others confirmed as read; two left open. Colbert 138 sheet: f446.L02 36 not 35; f446.L04 17¨ not 17; f447L.L02 98¨ not 99¨; f447L.L04 15 not 16; f447L.L05 35 not 36; five others confirmed; three left open."
+   "note": "William L. L. Williams V answered by eye, blind (arrow from below so marks above numbers stay visible, example digits from the same pages, A/B shuffled, no words named): f272L.L18 98¨ not 99¨; f271R.L18 98¨ not 98; f271R.L02 74¨ not 74; seven others confirmed as read; two left open. Colbert 138 sheet: f446.L02 36 not 35; f446.L04 17¨ not 17; f447L.L02 98¨ not 99¨; f447L.L04 15 not 16; f447L.L05 35 not 36; five others confirmed; three left open. Full-size sheet: f272R.L01 18¯, f443.L08 15, f447L.L04 98, f279R.L02 32¨, f281R.L08 97 and f284L.L03 62 confirmed as re-read; f279L.L05 22 written over 20; f443.L08 31 not 30 and f271L.L03 30¯ not 36¯, both put back."
   },
-  "fraction_read_source": "docs/_replay.py over the four letters: 1,850 of 2,288 words exactly as key.tsv gives them (80.9%), 414 marked, 19 unread, 0 unmarked; 145 open-code positions. Per letter: 79.5% (23 Dec 1665), 80.5% (25 Dec 1665), 86.2% (11 June 1666), 94.4% (27 May 1666).",
-  "provenance": "contributed"
+  "fraction_read_source": "Strict count over reading.md, cipher words only: every word with anything in brackets is a hole, words resting on values recovered from context included: 448 holes in 2,268 words. Per letter: 344 of 1,710, 73 of 343, 9 of 58, 22 of 157. docs/_replay.py: 2,051 of 2,262 words exactly as key.tsv gives them (90.7%), 207 marked, 3 unread, 0 unmarked; 85 words are open codes or cut signs.",
+  "provenance": "contributed",
+  "key_evidence": "The key comes from outside these letters: S. Tomokiyo's chart was rebuilt from a letter of the same cipher with the clerk's decipherment between the lines (Mélanges de Colbert 144, fol. 483, 30 July 1667), and seven more values were read from the same glosses (fols. 483r-484v). Applied unchanged to these four letters it gives running French: 97% of the units with a value are used as the key gives them, against 1,000 shuffles of the letter values of which none comes near (z = 6.10). The clear text on the same pages names the people and events the cipher passages speak of (the Vizier's audience of the 15th, Fornetti, Guitry, Durazzo)."
  }
 }
