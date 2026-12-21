@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "maynard1657",
+ "title": "Consul Thomas Maynard to John Thurloe, Lisbon, 20 February 1657 N.S. (catalogue 4724): the spy sent into Cadiz, Nathaniel Bucer, named in numbers",
+ "documents": [
+  {
+   "id": "4724",
+   "read": "read in part",
+   "shelfmark": "Oxford, Bodleian Library, MS. Rawl. A. 47, p. 140 (printed in Birch, Thurloe State Papers VI, p. 49)",
+   "date": "20 Feb. 1657 N.S.",
+   "year": 1657,
+   "country": "Portugal (Lisbon)",
+   "route": "Thomas Maynard, English consul at Lisbon, to John Thurloe, Secretary of State, London",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Maynard's own later letters name the merchant (16/26 March 1657, Birch VI p. 118: 'Mr. Bucer is departed') and the place (18/28 April 1657, Birch VI p. 210: Blake 'would not permit mr. Brucer to goe into Cadiz')."
+   },
+   "length": {
+    "tokens": 20,
+    "unit": "code groups",
+    "file": "transcription.txt",
+    "measured": true
+   },
+   "transcription": {
+    "by": "published",
+    "source": "https://www.british-history.ac.uk/thurloe-papers/vol6/pp44-58",
+    "image_quality": "unknown",
+    "notes": "Birch's 1742 print as double-rekeyed by British History Online; the manuscript was not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "One number per letter (2-96), and a three-digit code number for a place (158); numbers printed with spaces, no word breaks inside the name; set in clear English.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "distinct_symbols": 12
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "Birch prints the numbers undeciphered; no decipherment found (PRIOR_ART.md)."
+  },
+  "inputs": [
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "William L. L. Williams V directed the work and approved the submission. No blind sheet: the text is a print and the name is confirmed by the writer's own later letters.",
+  "tools": [
+   "Python (decode.py, replay.py, control.py)"
+  ],
+  "models": [
+   "Google Gemini (found the reading and the later letters)",
+   "Anthropic Claude Opus 5.5 (checked the numbers and letters against Birch, name test, this folder)"
+  ],
+  "first_date": "2026-12-18",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-18",
+   "kind": "solver",
+   "technique": [
+    "plaintext matching",
+    "repeat/pattern analysis"
+   ],
+   "what": "The Gemini agent matched the five-number surname (run3, also ending run2) to 'Mr. Bucer' in Maynard's letter of 16/26 March 1657, which fixes b u c e r; the first name's repeats and e at position 8 then give Nathaniel; 158 read as Cadiz from the context of Maynard's letter of 18/28 April 1657 (probable).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Claude checked every number of the letter and the two later letters against Birch on British History Online.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "control.py: of 172 English male given names of the period, only Nathaniel fits the pattern (9 letters, 1st = 6th, 2nd = 5th, 8th = e, no b, u, c, r).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "After D. Bourdeau's review: all of Maynard's letters in Birch VI-VII found on British History Online read for code numbers; only 29 Jan 1657 (VI pp. 4-5) has any (158, 160, 282), consistent with 158 = Cadiz but not settling it and giving no letter numbers. DECODE and Tomokiyo checked. Count unchanged.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-18",
+   "model": "none",
+   "file": "decryption.txt",
+   "tokens": 19,
+   "verdict": "not applicable",
+   "notes": "Short text; the evidence is the writer's later clear letters and control.py"
+  },
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The surname and the place are named in clear in Maynard's later letters; the first name follows from the number pattern.",
+  "key_evidence": "Maynard's letter of 16/26 March 1657 ('Mr. Bucer is departed', Birch VI p. 118) names the merchant; that of 18/28 April 1657 (Blake 'would not permit mr. Brucer to goe into Cadiz', Birch VI p. 210) names the place in clear, without the number.",
+  "verification": [
+   "independent clear copy",
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "date": "2026-12-18",
+    "note": "William L. L. Williams V, with Google Gemini (reading, later letters) and Anthropic Claude (checks against Birch, name test).",
+    "source": "pull request (this folder)"
+   }
+  ],
+  "contribution": [
+   "key recovered",
+   "sender or date identified"
+  ],
+  "key_file": "key.tsv",
+  "fraction_read": 0.5,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "4 cipher words: Bucer twice read with nothing supplied; Cadiz (code 158, inferred from context) and Nathaniel (name pattern) probable.",
+  "gaps": [
+   {
+    "item": "The code number 158 (Cadiz)",
+    "blocker": "too-short",
+    "detail": "it occurs once in this letter and twice in Maynard's letter of 29 Jan 1657, never next to its meaning; inferred from context."
+   },
+   {
+    "item": "The given name Nathaniel",
+    "blocker": "too-short",
+    "detail": "its letters n, a, t, h, i, l occur only in this name; it rests on the name pattern (control.py); no clear source gives Bucer's first name."
+   },
+   {
+    "item": "The manuscript, Bodleian MS. Rawl. A. 47 p. 140",
+    "blocker": "needs-physical-access",
+    "detail": "Birch's print only."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "4724",
+    "label": "Thomas Maynard to John Thurloe, Lisbon, 20 Feb. 1657 N.S.",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 4,
+    "holes": 2,
+    "read_share": 0.5,
+    "summary": "Maynard sends an English merchant of sixteen years' standing in Cadiz, Nathaniel Bucer, with his earlier agent on a Dutch ship to Cadiz, to set up an informer there; Blake later refused to let him into the blockaded port."
+   }
+  ]
+ }
+}
