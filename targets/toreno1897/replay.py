@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Key replay for toreno1897: applies keys/master_base.tsv + ALPHA.index(L) to all 45 decoded documents.
+"""Key replay for toreno1897: applies keys/master_base.tsv + ALPHA.index(L) to all 51 decoded documents.
 Emits pure unedited mechanical output matching transcriptions/*.txt, decryptions/*.txt, and validation.tsv.
+Converts {+...} verified 1-digit / phase-shift repairs in readings/*.md to [...] for docs/_replay.py alignment.
 """
 import pathlib
 import re
@@ -19,15 +20,18 @@ SOURCES = {
 
 CLAVE_BY_DOC = {
     "5318": "R", "5319": "D", "5321": "R", "5322": "R", "5323": "A",
-    "5324": "M", "5325": "T", "5329": "M", "5330": "L", "5331": "G",
-    "5334": "D", "5336": "B", "5337": "R", "5341": "Z", "5342": "Z",
-    "5343": "D", "5344": "M", "5346": "R", "5347": "S", "5393": "K",
-    "5394": "Z", "5395": "R", "5396": "X", "5397": "Z", "5399": "B",
-    "5400": "L", "5401": "P", "5402": "U", "5403": "T", "5404": "T",
-    "5405": "P", "5408": "U", "5416": "D", "5419": "P", "5420": "U",
-    "5421": "S", "5422": "F", "5427": "T", "5428": "U", "5429": "P",
-    "5430": "R", "5432": "B", "5433": "B", "5434": "F", "5435": "R",
+    "5324": "M", "5325": "T", "5327": "S", "5329": "M", "5330": "L",
+    "5331": "G", "5334": "D", "5336": "B", "5337": "R", "5341": "Z",
+    "5342": "Z", "5343": "D", "5344": "M", "5346": "R", "5347": "S",
+    "5393": "K", "5394": "Z", "5395": "R", "5396": "X", "5397": "Z",
+    "5399": "B", "5400": "L", "5401": "P", "5402": "U", "5403": "T",
+    "5404": "T", "5405": "P", "5406": "R", "5407": "R", "5408": "U",
+    "5410": "X", "5413": "S", "5416": "D", "5418": "E", "5419": "P",
+    "5420": "U", "5421": "S", "5422": "F", "5427": "T", "5428": "U",
+    "5429": "P", "5430": "R", "5432": "B", "5433": "B", "5434": "F",
+    "5435": "R",
 }
+
 
 def _load_base():
     base = {}
@@ -52,7 +56,7 @@ def mechanical():
                 continue
             parts = re.split(r"\{[^}]*\}", line)
             for i, part in enumerate(parts):
-                toks = re.findall(r"[0-9?]{3}", part)
+                toks = re.findall(r"[0-9?]{3,4}", part)
                 if toks:
                     cur.extend(toks)
                 if i < len(parts) - 1 and cur:
@@ -87,6 +91,7 @@ def reading():
         txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
         spans = re.findall(r"⟦(.*?)⟧", txt, flags=re.S)
         joined = " ".join(s.strip() for s in spans if s.strip())
+        joined = re.sub(r"\{\+([^}]*)\}", r"[\1]", joined)
         joined = joined.replace("ñ", "n").replace("Ñ", "N")
         out[doc_id] = joined
     return out

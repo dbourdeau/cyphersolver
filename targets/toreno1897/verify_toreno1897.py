@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Pure-stdlib, CRLF-safe bundle verifier for toreno1897."""
+"""Pure-stdlib, CRLF-safe bundle verifier for toreno1897 (default read-only; --regen-sums updates SHA256SUMS.txt)."""
+import argparse
 import hashlib
 import json
 import pathlib
@@ -19,7 +20,27 @@ def norm_sha256(path: pathlib.Path) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def regen_sums():
+    lines = []
+    for p in sorted(HERE.rglob("*")):
+        if not p.is_file() or "__pycache__" in p.parts:
+            continue
+        rel = p.relative_to(HERE).as_posix()
+        if rel in EXCLUDED_FROM_SUMS:
+            continue
+        lines.append(f"{norm_sha256(p)}  {rel}")
+    (HERE / "SHA256SUMS.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    print(f"Regenerated SHA256SUMS.txt ({len(lines)} entries)")
+
+
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--regen-sums", action="store_true", help="Regenerate SHA256SUMS.txt (excluding NOTES.md, profile.json, SHA256SUMS.txt)")
+    args = ap.parse_args()
+    if args.regen_sums:
+        regen_sums()
+        return
+
     errors = []
 
     # 1. Zero image/PDF binaries in bundle
@@ -64,8 +85,8 @@ def main():
         errors.append("Missing frames.tsv")
     else:
         rows = frames.read_text(encoding="utf-8").splitlines()[1:]
-        if len(rows) < 94:
-            errors.append(f"frames.tsv has {len(rows)} rows, expected >= 94")
+        if len(rows) < 96:
+            errors.append(f"frames.tsv has {len(rows)} rows, expected >= 96")
         for idx, r in enumerate(rows, 2):
             cols = r.split("\t")
             if not re.fullmatch(r"[0-9a-f]{64}", cols[-1]):
@@ -83,7 +104,7 @@ def main():
         if re.search(r"[A-Za-z]:\\|/Users/|/home/", txt):
             errors.append(f"Leaked local path in {p.relative_to(HERE)}")
 
-    # 5. Cross-file 45-doc parity check & replay.json vs validation.tsv unit parity
+    # 5. Cross-file 51-doc parity check & replay.json vs validation.tsv unit parity
     prof = json.loads((HERE / "profile.json").read_text(encoding="utf-8"))
     n_docs = len(prof.get("documents", []))
     n_texts = len((prof.get("outcome") or {}).get("texts", []))
@@ -91,8 +112,8 @@ def main():
     n_dec = len(list((HERE / "decryptions").glob("*.txt")))
     n_rd = len(list((HERE / "readings").glob("*.md")))
     n_tl = len(list((HERE / "translations").glob("*.md")))
-    if not (n_docs == n_texts == n_tr == n_dec == n_rd == n_tl == 45):
-        errors.append(f"45-doc parity mismatch: docs={n_docs} texts={n_texts} tr={n_tr} dec={n_dec} rd={n_rd} tl={n_tl}")
+    if not (n_docs == n_texts == n_tr == n_dec == n_rd == n_tl == 51):
+        errors.append(f"51-doc parity mismatch: docs={n_docs} texts={n_texts} tr={n_tr} dec={n_dec} rd={n_rd} tl={n_tl}")
     rj = json.loads((HERE / "replay.json").read_text(encoding="utf-8"))
     val_lines = sum(
         1 for ln in (HERE / "validation.tsv").read_text(encoding="utf-8").splitlines()
@@ -100,6 +121,18 @@ def main():
     )
     if rj.get("units", {}).get("counted") != val_lines:
         errors.append(f"Unit count mismatch: replay.json={rj.get('units', {}).get('counted')} vs validation.tsv={val_lines}")
+    for doc in prof.get("documents", []):
+        did = doc["id"]
+        toks = []
+        for raw in (HERE / "transcriptions" / f"{did}.txt").read_text(encoding="utf-8").splitlines():
+            ln = raw.strip()
+            if not ln or ln.startswith("#"):
+                continue
+            for part in re.split(r"\{[^}]*\}", ln):
+                toks.extend(re.findall(r"[0-9?]{3,4}", part))
+        ln_obj = doc.get("length", {})
+        if ln_obj.get("tokens") != len(toks) or ln_obj.get("distinct") != len(set(toks)):
+            errors.append(f"Length mismatch on {did}: profile=({ln_obj.get('tokens')},{ln_obj.get('distinct')}) vs transcription=({len(toks)},{len(set(toks))})")
 
     # 6. Verify RESULT_v1.json verdict
     res_p = HERE / "verification" / "RESULT_v1.json"
