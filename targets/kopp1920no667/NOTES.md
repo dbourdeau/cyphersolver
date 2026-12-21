@@ -14,6 +14,10 @@ Status: read in part (43 of 99 cipher words exact, strict count; 43.4%).
 - **Morse reception and typescript corruptions in 56 bracket-repaired words plus omitted intercept cells restored by context** (`blocker: needs-physical-access`): All repaired words are uniquely determined by Russian grammar and historical context, but verifying verbatim transmitted letters requires an archival Moscow/Berlin file copy.
 
 ## Transcription doubts
+- `akpas` (p. 17 overstrike) - read: retained as transcribed from the overstruck group on p. 17; checked: image, decode.
+- `hpeee` (p. 17 overstrike) - read: retained as transcribed from the overstruck group on p. 17; checked: image, decode.
+- `XXX` (p. 17 overstrike/cancellation) - read: struck-out/cancelled group on p. 17, omitted from key grid; checked: image.
+- `uilå` (p. 17 overstrike/irregular glyph) - read: retained as transcribed from the overstruck 4-letter group on p. 17; checked: image, decode.
 - `gesher` (group 5) - read: `geser`; checked: image, decode (alignment edit in `key.json` to match indicator length 671).
 - `relada` (group 32) - read: `rlada`; checked: image, decode (alignment edit in `key.json` to match indicator length 671).
 - `hudnyg` (group 39) - read: `hudny`; checked: image, decode (alignment edit in `key.json` to match indicator length 671).
@@ -26,9 +30,9 @@ Status: read in part (43 of 99 cipher words exact, strict count; 43.4%).
 
 ## Escalation
 - [x] siblings: checked sibling 1920 Berlin/Vienna intercepts on `main` (`targets/kopp1920no385`, `targets/bronski1920no179`, `targets/salambo501_1920`, `targets/chicherin1920no7276`); no duplicate or shared daily key for cat. 11187.
-- [x] clear-pages: read clear German/Russian routing header, service number, word count, and indicator directly on CAW-WBH I.301.8.660 part 1, PDF p. 30; no second Polish reception or NARA M316 copy was located in online holdings.
+- [x] clear-pages: read clear German/Russian routing header, service number, word count, and indicator directly on CAW-WBH I.301.8.660 part 1, PDF p. 17; no second Polish reception or NARA M316 copy was located in online holdings.
 - [x] known-keys: checked 1920 SALAMBO/NINA keys on `main` before recovering this dispatch's daily transposition column order from ciphertext-only.
 - [x] print: checked `PRIOR_ART.md` references (Matveev / Polish-Soviet War diplomatic calendars and online NKID/Kopp correspondence); no published cleartext of this dispatch was found.
 - [x] key-rebuild: verified mechanical replay (`replay.py`, `docs/_replay.py kopp1920no667 --check`) and non-circular permutation/SA controls (`control.py`).
-- [x] retry: re-inspected every alignment-edited group, `?` cell, and bracket-repaired word on CAW-WBH I.301.8.660 part 1, PDF p. 30; confirmed remaining single-letter slips are radio reception/typescript corruptions rather than key-order errors.
+- [x] retry: re-inspected every alignment-edited group, `?` cell, and bracket-repaired word on CAW-WBH I.301.8.660 part 1, PDF p. 17; confirmed remaining single-letter slips are radio reception/typescript corruptions rather than key-order errors.
 - [ ] physical: remaining gaps (`needs-physical-access` — verifying exact transmitted letters in the bracket-repaired words requires a Moscow/Berlin file copy).

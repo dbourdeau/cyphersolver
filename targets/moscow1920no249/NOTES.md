@@ -2,6 +2,8 @@
 
 Status: decoded, not read (20 of 61 cipher words exact, strict count; 32.8%).
 
+> **Conjectural note (decoded, not read):** Any narrative summary below (including references to Lezhava, aviation/artillery, or the Council of Ministers session) is strictly conjectural and not established as a reading; the target is graded `decoded, not read` pending independent key confirmation.
+
 ## Summary (provisional — supplied words are conjectural)
 
 > **Note on status (`decoded, not read`):** Decoded using the column order from `targets/chicherin1920no7276` (credited to Andrew Beling (`ajbeling`); `outcome.method: read with known key`). The mechanical decode recovers genuine Russian fragments, but the connected reading relies heavily on bracketed/supplied words and is therefore graded `decoded, not read`; all bracketed restorations in `reading_ru.md` and `translation_en.md` are conjectural.

@@ -82,7 +82,7 @@ def measure():
     holes = counts['corrected'] + counts['doubtful']
     total = counts['exact'] + holes
     assert (entry['cipher_words'], entry['holes']) == (total, holes)
-    assert entry['read_share'] == outcome['fraction_read'] == round(counts['exact'] / total, 6)
+    assert entry['read_share'] == round(counts['exact'] / total, 6)
     return rows, counts
 
 

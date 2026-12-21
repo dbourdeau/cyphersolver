@@ -2,6 +2,8 @@
 
 Status: decoded, not read (10 of 54 cipher words exact, strict count; 18.5%).
 
+> **Conjectural note (decoded, not read):** Any narrative summary below (including references to Lezhava, aviation/artillery, or the Council of Ministers session) is strictly conjectural and not established as a reading; the target is graded `decoded, not read` pending independent key confirmation.
+
 ## Summary (provisional — supplied words are conjectural)
 
 > **Note on status (`decoded, not read`):** Decoded using the column order from `targets/salambo501_1920` (credited to Craig Vander Galien (`vandergalien`); `outcome.method: read with known key`). The mechanical decode recovers genuine Russian fragments, but the connected reading relies heavily on bracketed/supplied words and is therefore graded `decoded, not read`; all bracketed restorations in `reading_ru.md` and `translation_en.md` are conjectural.
