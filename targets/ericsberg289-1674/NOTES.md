@@ -1,18 +1,20 @@
-# Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October and 18 November 1674: cipher numbers with period glosses (Riksarkivet, Ericsbergsarkivet vol. 289, A0040370)
+# Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers with period glosses (Riksarkivet, Ericsbergsarkivet vol. 289, A0040370)
 
-Status: in progress (transcription of the numbers and glosses of three letters by two readers; a partial number-to-value table learned from the period glosses and validated once against held-out glosses; no clear text known; the cipher is not read; no write-up)
+Status: in progress (transcription of the numbers and glosses of four letters by two readers; a partial number-to-value table (version 2) learned from the period glosses and validated twice, each time once against held-out glosses; no clear text known; the cipher is not read; no write-up)
 
-Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/289 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040370/manifest`, 408 images, caption *Karl XI:s brev till Bengt Oxenstierna*). The letters are from King Karl XI at Stockholm to his extraordinary legate Bengt Oxenstierna at Vienna. Cipher numbers are on images 109, 111, 112 (letter of 21 Oct 1674), 123, 126, 127 (30 Oct 1674) and 128-132 (18 Nov 1674). An arrival note on the letter of 30 Oct (images 124-125, seen at low resolution in a triage, not transcribed here) gives its presentation at Vienna on 26 Nov 1674. No image is reproduced or copied into this folder.
+Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/289 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040370/manifest`, 408 images, caption *Karl XI:s brev till Bengt Oxenstierna*). The letters are from King Karl XI at Stockholm to his extraordinary legate Bengt Oxenstierna at Vienna. Cipher numbers are on images 109, 111, 112 (letter of 21 Oct 1674), 123, 126, 127 (30 Oct 1674), 128-132 (18 Nov 1674) and 135 (2 Dec 1674; images 133, 134 and 136 hold the clear text of that letter, and a folded flap on 134 shows the left ends of the number lines of 135). An arrival note on the letter of 30 Oct (images 124-125, seen at low resolution in a triage, not transcribed here) gives its presentation at Vienna on 26 Nov 1674. No image is reproduced or copied into this folder.
 
 ## What is claimed, and what is not
 
-Claimed (all measured, see below): a transcription of the numbers and glosses by two readers; a list of where they differ; a table of 123 numbers whose learned values predict held-out glosses better than controls.
+Claimed (all measured, see below): a transcription of the numbers and glosses by two readers; a list of where they differ; a table of 123 numbers (version 1) whose learned values predicted the held-out glosses of 18 Nov better than controls, and a table of 151 numbers (version 2, learned on 21 Oct, 30 Oct and 18 Nov) whose values predicted the held-out glosses of 2 Dec better than controls.
 
 Not claimed: any decipherment or reading of the letters, any recovered key, any value for a number outside the table. There is no known clear text of these letters. A period gloss is a word or fragment written over a group of numbers by a hand that has not been identified; it can itself be wrong, and it is not a clear text.
 
 ## Prior art
 
-Checked read-only on 21 Dec 2026 against `origin/main` at 7f09f26b126: `catalogue.json`, `research/leads.json`, `unsolved.htm`, `targets/*`, `docs`, `research`. The cipher A0040370 appears only as one row of the series-level Riksarkivet paging units (`research/sweep_2026-11-11_riksarkivet_paging/units.json`, no lead). No target, lead or catalogue entry for this volume or these letters; `targets/bender1712` is the same fonds, volume 292 (A0040373), another reign. Pull requests (GitHub search of all states for "Ericsberg", the shelfmark and "Karl XI") returned only #1563 and #2516, both Karl XI 1677-78 material. Web searches (keys of Karl XI, nomenclator of Karl XI and Bengt Oxenstierna 1674, Cryptiana, DECODE) found nothing relevant. DECODE, Alvin, Zenodo, Cryptiana pages and printed editions were not searched directly. The absence of a result is not proof that no earlier work exists.
+Checked read-only on 21 Dec 2026 against `origin/main` at 7f09f26b126: `catalogue.json`, `research/leads.json`, `unsolved.htm`, `targets/*`, `docs`, `research`. The cipher A0040370 appears only as one row of the series-level Riksarkivet paging units (`research/sweep_2026-11-11_riksarkivet_paging/units.json`, no lead). No target, lead or catalogue entry for this volume or these letters; `targets/bender1712` is the same fonds, volume 292 (A0040373), another reign. Pull requests (GitHub search of all states for "Ericsberg", the shelfmark and "Karl XI") returned only #1563 and #2516, both Karl XI 1677-78 material.
+
+Completed on the same day, in a read-only pass without download or account: DECODE (de-crypt.org record lists): "Ericsberg", "Ericsbergs", "A0040370" and "Bengt" return no record; "Riksarkivet" returns 172 records, all read, none dated 1674 and none from Ericsbergsarkivet or Karl XI (Oxenstierna family papers of 1628-1646, Erik Brahe's diary, a series of cipher-key sheets dated 1600-1699 without a 1674 identification); "1674" returns 36 records, none Swedish from the Riksarkivet (the nearest, R-1012 to R-1015, are Spanish letters from the Spanish ambassador in Sweden, Dec 1674, another chancery); "Karl XI" returns one unrelated record (1795-99). Cryptiana: the index has no entry for Sweden, Karl XI, Oxenstierna or Ericsberg; the page on German ciphers 1540-1815 mentions Sweden only for Charles XII; a domain-restricted web search returns nothing. Web searches for the letters, their recipient and a key return nothing specific. What was **not** asked: in DECODE the exact forms "Carl XI", "Kungl. Maj:t", "Magnus Gabriel De la Gardie", "Sweden" (list too long, not read) and page 2 of "Oxenstierna", with no filter by country or language; in Cryptiana only the index and the German page were read (not the Danish page, the nomenclator page or the article PDFs) and the site has no full-text search; no Swedish edition database was queried directly; Alvin, Zenodo and printed editions were not searched. The absence of a result is not proof that no earlier work exists; DECODE searches the records, not the contents of the images.
 
 ## The transcription
 
@@ -25,20 +27,23 @@ Group boundaries differ between A and B in places (A has 162 groups against B's 
 | 21 Oct 1674 (109, 111, 112) | 535 | 512 (95.7%) | 23, in 21 rows |
 | 30 Oct 1674 (123, 126, 127) | 397 | 387 (97.5%) | 11, in 11 rows |
 | 18 Nov 1674 (128-132) | 757 | 738 (97.5%) | 19, in 19 rows |
+| 2 Dec 1674 (135) | 72 | 61 (84.7%) | 10 numbers in 9 rows, plus 1 row where both wrote the same doubtful string |
 
-The two readers also counted the same number of numbers per image (A and B, 535, 397, 757). On 30 Oct the 11 positions are 10 numbers: one 253 on image 123 is placed at different points by the two readers and counts twice. Agreement between readers is not accuracy: a shared misreading of a faint digit would not show. The disagreements are in `disagreements.tsv`; "agreed" means the two readers wrote the same string with no `?` or `{a|b}` in it (none of the identical strings was doubtful).
+The two readers also counted the same number of numbers per image (A and B, 535, 397, 757 and 72, with the same 22 groups on image 135). On 30 Oct the 11 positions are 10 numbers: one 253 on image 123 is placed at different points by the two readers and counts twice. The letter of 2 Dec has the lowest agreement (61 of 72): the readers differ on 10 numbers (two of them in one position), including 88 against {88|85}, 1?289 against 289, 28 against {28|128}, 57 against {57|157}, 2{9|4}98 against 2998, and the last digits of 28{0|3}; the opening hook of an arc, which reader A writes as "(", is a source of the doubtful 1 before 28, 57 and 289. Reader B's second pass on image 135 was partial (a re-check of the doubtful digits only), reader A made two full passes. Agreement between readers is not accuracy: a shared misreading of a faint digit would not show. The disagreements are in `disagreements.tsv`; "agreed" means the two readers wrote the same string with no `?` or `{a|b}` in it (none of the identical strings was doubtful).
 
 The triage at low resolution warned that 1/7, 3/5/8, 4/9 and 0/6 are easily confused. The readers' notes mention ink blots, overwriting and arc hooks touching digits (for example on images 112, 130 and 132). There are 34 distinct four-digit numbers among the clean strings (such as 1281, 1289, 1495, 1636, 2998, 3525).
 
 ## Transcription doubts
 
-All doubtful signs are in `disagreements.tsv` (51 rows). None has been settled against a third reading or by a person. Entries still open: every row with `?` or `{a|b}`, for example 1?8 on image 109 (four occurrences, centre digit 0, 3 or 9), 25'81 on image 130 (a mark between 5 and 8), 2998 against 299{8|5} on image 131, 308 against 308? on image 129. These stay marked and none was used to drive a conclusion; the learned table was built from groups as each reader wrote them, so a misreading is a source of noise, not a hidden input.
+All doubtful signs are in `disagreements.tsv` (61 rows: 53 positions in 51 rows for the first three letters, then 10 rows for 2 Dec of which one is a string written identically by both readers but doubtful in both, 3{5|8}{3|0}). None has been settled against a third reading or by a person. Entries still open: every row with `?` or `{a|b}`, for example 1?8 on image 109 (four occurrences, centre digit 0, 3 or 9), 25'81 on image 130 (a mark between 5 and 8), 2998 against 299{8|5} on image 131, 308 against 308? on image 129, 2{9|4}98 against 2998 on image 135. These stay marked and none was used to drive a conclusion; the learned table was built from groups as each reader wrote them, so a misreading is a source of noise, not a hidden input.
 
-## The table (`key.tsv`)
+## The table, version 1 (`key_v1_used_for_D.tsv`)
+
+This is the table as it stood for the measurement of 18 November; `key_v1_used_for_D.tsv` now holds version 2 (next section but one).
 
 Method. Each number is given a value of nothing (null), one letter, two to four letters or a longer string (a word or fragment); each glossed group is aligned, in order and contiguously, to its gloss; the values are learned by expectation-maximisation (30 iterations, smoothing 1). Gloss normalisation: case ignored, ß to ss, å ä to a, ö to o, w to v, fragments joined; glosses marked doubtful (a `?`, braces, a bar or parentheses) count at weight 0.5; glosses marked struck, unreadable, a blot or quoted are left out. A number counts as known when its majority value has an expected count of at least 1 and a share of at least 0.5. Training: images 109, 111, 112, 123, 126, 127, both readers (337 glossed groups; A and B read many of the same groups, so about half are repeats).
 
-Result. 123 known numbers: 18 null, 73 single letters (for example 11, 117, 187, 224 = a; 88 = e; 103 = o; 107 = r; 294 = t), 11 two-letter values (25 = ss, 134 = ck, 265 = ll, 366 = tt) and 21 longer values (777 alliance, 1281 efter, 1495 den, 1636 engagement). Many entries rest on very few occurrences: the counts are in `key.tsv`, and 17 of the 123 have an expected total below 2.
+Result. 123 known numbers: 18 null, 73 single letters (for example 11, 117, 187, 224 = a; 88 = e; 103 = o; 107 = r; 294 = t), 11 two-letter values (25 = ss, 134 = ck, 265 = ll, 366 = tt) and 21 longer values (777 alliance, 1281 efter, 1495 den, 1636 engagement). Many entries rest on very few occurrences: the counts are in `key_v1_used_for_D.tsv`, and 17 of the 123 have an expected total below 2.
 
 One design change was made before the held-out measurement and is recorded in `measurement_D/LOG.md`: an initial version (v1, learned prior over value length) pulled number 32 (read as "e" in several glosses) to null; the second version fixed the length prior and initialised from letter-for-letter groups. No other variant was tried.
 
@@ -73,33 +78,80 @@ Deviations reported without changing the verdict:
 
 An earlier protocol learned a table from images 109 and 111 only (21 agreed groups, 4 one-number words and 43 numbers with a letter) and measured it on image 112. Criterion fixed beforehand: agreement at least 0.45, at least the best of 200 controls plus 0.15, at least 10 known numbers. Portion: 4 groups of 28 (20 numbers, 14 known). Result: 2 of 14 = 0.143; best control 0.143, 2 of 200 controls at or above. **Criterion not met; class not conclusive.** The table was neither validated nor refuted. Three of the four groups had a different number of numbers and letters, which the strict scoring counted as wrong; the post hoc suggestion that these are mixed groups (letters plus multi-letter signs) is not a measurement. The portion was very small because the filter asked A and B to agree on both the gloss and the grouping.
 
+## The table, version 2 (`key.tsv`)
+
+After the measurement of 18 November the letter of 18 Nov was no longer held out, so it was added to the training data. Same method as version 1 (`measurement_E/lib.py`, derived from `measurement_D/lib.py`): EM alignment, 30 iterations, smoothing 1, fixed length prior, doubtful glosses at weight 0.5; training on images 109, 111, 112, 123, 126, 127 and 128-132, both readers (648 glossed groups, 276 confident and 372 doubtful; A and B read many of the same groups). Two changes of rule, both marked in `lib.py` and written in `measurement_E/PREREG.md` before the glosses of image 135 were loaded: the opening hook "(" that reader A writes at the head of an arc is removed from the number (no case in the training files, so no effect on the table), and glosses that the reader marks "barré", "raturé" or "illisible" are excluded, as well as the ones already excluded (13 groups of reader B on 18 Nov are now left out, where the measurement of 18 Nov had scored 12 groups of this kind; no effect on 21 and 30 Oct). Check: leaving 18 Nov out gives back the version 1 table (123 numbers) and its agreement on 18 Nov (A 0.629, B 0.592 without the struck glosses).
+
+Result: **151 known numbers**: 22 null, 83 single letters, 19 two-letter values, 7 of three or four letters, 20 of five letters or more (for example 1009 armee, 967 ambassade, 2869 province). Against version 1: 103 entries identical, 7 changed, 41 added, 13 removed (list in `measurement_E/sortie/apprentissage_CV.txt`). `key_v1_used_for_D.tsv` is kept unchanged so that the measurement of 18 Nov can be replayed.
+
+Cross-validation, leave one letter out, with the portion rule and the scoring of the measurement of 2 Dec (every glossed, non-excluded group of the reader; no agreement between readers required), three rounds:
+
+| Held out | A | B | Best control |
+|---|---:|---:|---|
+| 21 Oct | 0.726 | 0.752 | at most 0.238 |
+| 30 Oct | 0.673 | 0.647 | at most 0.270 |
+| 18 Nov | 0.624 | 0.589 | at most 0.220 |
+
+Pooled: 1195 of 1804 = 0.662, against at most 0.174 for the permuted controls and 0.231 for the frequency control.
+
+## Held-out measurement on the letter of 2 December (`measurement_E/`)
+
+Images 133-136 (letter of 2 Dec 1674) were read blind by the two readers after the table was fixed; only image 135 carries numbers (22 groups, 72 numbers for each reader, 20 or 21 of the groups glossed). The reader files were not opened for the glosses until the protocol was frozen: the numbers alone, with glosses and remarks filtered out, were used to size the portion.
+
+Protocol (`measurement_E/PREREG.md`, SHA-256 `d3b41e0837f611e6475276d5b5f81e15d76bab3208d4c89d8bbb1c990e146955`, written before the glosses of image 135 were loaded; the order of events is in `measurement_E/LOG.md`). Portion, for each reader: every group of that reader that carries a confident or doubtful gloss and is not excluded (struck, blotted, unreadable); the reader's own gloss and numbers; a doubtful number (`?`, `{a|b}`) is unknown and not scored. Scoring, controls (200 permutations of the table values, seed 20261221, and a frequency control predicting "a") and the "known" rule are those of the 18 Nov measurement. Size: with the numbers alone, image 135 gives at most 43 (A) and 40 (B) known numbers; a simulation on the cross-validation portions (rule for the choice of criterion written in the log before the simulation) gave, at 30 known numbers, a median agreement of 0.667 for the real table, a 99th percentile of 0.400 for the best of 200 controls, a power of 0.95 and no false positive in 12,000 draws. Criterion, per reader, all three: agreement of at least 0.50; agreement at least the better of the best permuted control and the frequency control plus 0.15; at least 30 known numbers measured (80 on 18 Nov; not reachable on one page). If both readers meet it the class is "glosses predicted: table partially validated against the contemporary glosses"; otherwise "not conclusive". One run, no change afterwards.
+
+Result (one run, `measurement_E/sortie/mesure_E_brut.txt`):
+
+| Reader | Groups | Numbers | Known (coverage) | Correct | Agreement | Best permuted control / frequency control | Controls at or above | Criterion |
+|---|---:|---:|---|---:|---:|---|---|---|
+| A | 18 | 64 | 37 (0.58) | 24 | **0.649** | 0.216 / 0.108 | 0 of 200 | met |
+| B | 18 | 62 | 33 (0.53) | 22 | **0.667** | 0.273 / 0.091 | 0 of 200 | met |
+
+Class: **glosses predicted: table partially validated against the contemporary glosses.** Not read, not deciphered.
+
+Detail (A, B; descriptive, not part of the criterion): confident glosses 0.85 and 0.80, doubtful glosses 0.54 and 0.61 (about two thirds of the groups measured have a doubtful gloss: 11 of 18 for A, 12 of 18 for B); letter-for-letter groups 13 of 15 and 10 of 10 known numbers correct; mixed groups 0.52 and 0.55; whole-word groups: one known number in the 2 groups of each reader, 0 correct. With strict scoring, for reference only: A 13 of 37, B 10 of 33.
+
+Attachment of the glosses (descriptive). The glosses are written between two lines of numbers; both readers attach each to the group just below, and reader B notes that some can be read as belonging to the group above. If the gloss of a group is scored against the numbers of the group before or after, agreement falls to 0.081 and 0.114 (A, before and after) and 0.114 and 0.161 (B), below the controls (up to 0.216 to 0.258). On this page the attachment to the group below is the only one consistent with the table. Restricted to the numbers that the other reader also wrote identically (the rule of the 18 Nov measurement), A is 14 of 22 = 0.636 and B 15 of 22 = 0.682.
+
+Deviations and sensitivity, reported without changing the verdict:
+
+- Without group 18 (1009 = armee, a mapping learned on the letter of 18 Nov, where it had been among the glosses seen before that protocol), A is 22 of 35 = 0.629 and B 20 of 31 = 0.645 (post hoc; at least 30 known numbers still holds).
+- Reader B's gloss field of group 20 holds a remark ("suite à cheval") that was normalised into letters; the group has no known number, so the effect on the agreement is nil.
+- The run was made once; nothing was adjusted afterwards. The manual timestamps of two early log entries were corrected in the log itself.
+- Disclosure: the coordinating agent had seen several glosses of 2 Dec (till, Churförsten, exprimera, resolve, armeén, land, i Churbrandenburg) in the readers' summaries before the protocol was written, and the instruction given to the measuring agent quoted them. They were not used for learning: the table comes from the frozen training files by script, with no manual entry. The table does hold 1009 = armee, learned on 18 Nov.
+- The letter of 2 Dec is now used up as held-out data.
+
 ## Limits
 
 - A gloss is not a clear text. Its hand is not identified; it may be the decipherer's, but that is not established.
-- Glosses are doubtful for about half of the training groups and about two thirds of the groups measured.
+- Glosses are doubtful for about half of the training groups and about two thirds of the groups measured, on 18 Nov and on 2 Dec.
 - The scoring is tolerant, and the controls share it. It was changed after the earlier measurement failed.
+- The portion of 2 Dec is very small: 18 groups and 33 to 37 known numbers per reader. In the simulation at 30 known numbers the 5th percentile of the real agreement is 0.49 for a median of 0.67, so the uncertainty is wide.
+- Readers A and B read the same groups of the same image: the replication is of the reading, not of independent data.
+- Whole words are still poorly covered: of the two word-like groups of 2 Dec each reader has one known number, and it is wrong.
+- The agreement is not an accuracy of reading; without the number 1009 it is 0.63 to 0.65 (post hoc), and with the gloss attached to a neighbouring group it falls to the level of the controls.
 - Single numbers over a whole word are almost never predicted (1 of 10 known in the measurement); 1009, 1283 and 1777 are not in the table. The table covers 0.63 of the numbers of the letter of 18 Nov and only a part of the four-digit numbers.
 - The table was learned from 337 groups, half of them repeated by the second reader; counts per number are small.
 - Group boundaries differ between the readers.
 - The two readers are AI agents; no person has checked the transcriptions against the images.
-- The measurement does not show that the numbers encode Swedish letters in a regular scheme; it shows that values learned on two letters predict the glosses of a third better than shuffled values do.
+- The measurements do not show that the numbers encode Swedish letters in a regular scheme; they show that values learned on two or three letters predict the glosses of the next letter better than shuffled values do.
 
 ## Remaining gaps
 
-- The 53 differing positions (51 rows): needs a re-reading of the images at full resolution - blocker: workable.
-- Images 133-136 (letter of 2 Dec 1674, cipher at the foot of 135, about 85 numbers by a rough count at low resolution) were not read; they could serve as a new held-out portion with the table frozen as it is - blocker: workable.
+- The 63 differing positions and the one doubtful string (61 rows of `disagreements.tsv`) are still to be re-read at full resolution; a person has not checked either transcription - blocker: workable. The 10 rows of 2 Dec in particular await a third reading.
+- A further held-out measurement: no untouched piece with glosses is left in images 108-136. It needs a new, longer piece read blind and measured with table version 2 frozen as it is - blocker: not-attempted.
 - Numbers outside the table (about a third of those in the letter of 18 Nov) and most four-digit numbers - blocker: no-key-material.
-- No clear text of any of the three letters is known; images 108-136 hold clear letters of other dates (21, 24 Oct, 2 Dec 1674) and clear text between the cipher groups - blocker: no-key-material.
+- No clear text of any of the four letters is known. Images 108-136 hold clear text between the cipher groups of each letter (not transcribed here, and not matched to the numbers); an earlier triage at low resolution listed the letter of 2 Dec as clear, but it carries cipher at the foot of image 135 - blocker: no-key-material.
 - Another letter of 1678 (vol. 290, A0040371, image 269, Karl XI, April 1678) has numbers 14-131 and no glosses; whether it shares a table with this one is not tested.
 
 ## Escalation
 
 - [x] siblings: `ascheberg1677` and `sperling1677` (Karl XI 1677-78): the observation above; the tables differ.
-- [x] clear-pages: no clear copy of the three letters found in images 108-136 (triage at low resolution).
+- [x] clear-pages: no clear copy of the four letters found in images 108-136 (triage at low resolution, then reading of 133-136).
 - [ ] known keys: `bonde1676` (Carl Bonde to Karl XI, 1674-78, numbers 10-997) not compared.
-- [ ] print: DECODE, Alvin, Zenodo, Cryptiana and printed editions not searched.
+- [x] print, in part: DECODE and Cryptiana searched on 21 Dec 2026, nothing found (see Prior art for what was not asked); Alvin, Zenodo and printed editions not searched.
 - [ ] key rebuild from a clear copy: none exists to our knowledge.
-- [ ] retry: image 112 and the 53 differing positions not re-read.
+- [ ] retry: image 112 and the 63 differing positions (and the one doubtful string) not re-read.
 
 ## Credits
 
