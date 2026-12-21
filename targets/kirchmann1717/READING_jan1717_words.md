@@ -1,7 +1,7 @@
 # Files 0081 and 0083-0094: Pro memoria pour 126 (items 3-5), Manteuffel to Flemming 8 Jan 1717 and [Jan 1717]: every cipher word, marked
 
 HStA Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, files 0081L-0094R. Key DECODE R5075 (`keys/R5075_key.tsv`) with its cancel rule, applied unchanged to
-`transcriptions/<page>_c.tsv` (`0061R_d.tsv` for 0061R, one place settled after the freeze; `_final` or `_settled` where no rule-c file exists), the settlements of rule c
+`transcriptions/<page>_c.tsv` (or `_final`, `_settled` where no rule-c file exists), the settlements of rule c
 (`freeze/SETTLE_RULE_2026-12-20c.md`) frozen before decoding. Unedited output: `decode/c/`. Reading: Claude Opus 5.5;
 count `reading/COUNT_jan1717.txt` by `scripts/count_reading.py --no-doubt-rule`; this file written from it by
 `scripts/mark_readings.py` (20 Dec 2026). No person has checked it.

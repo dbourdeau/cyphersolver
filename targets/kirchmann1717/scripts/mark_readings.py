@@ -25,7 +25,7 @@ import count_reading as cr   # the counter's own decode, alignment and reading p
 plain, struck = cr.load_key(H / 'keys' / 'R5075_key.tsv')
 
 def tfile(page):
-    for suf in ('_d', '_c', '_final', '_settled'):   # the counter's order
+    for suf in ('_c', '_final', '_settled'):   # the counter's order
         fp = H / 'transcriptions' / f'{page}{suf}.tsv'
         if fp.exists(): return fp
 
@@ -124,7 +124,7 @@ def check(name, totals, n):
 HEAD = """# {title}: every cipher word, marked
 
 {where} Key DECODE R5075 (`keys/R5075_key.tsv`) with its cancel rule, applied unchanged to
-`transcriptions/<page>_c.tsv` (`0061R_d.tsv` for 0061R, one place settled after the freeze; `_final` or `_settled` where no rule-c file exists), the settlements of rule c
+`transcriptions/<page>_c.tsv` (or `_final`, `_settled` where no rule-c file exists), the settlements of rule c
 (`freeze/SETTLE_RULE_2026-12-20c.md`) frozen before decoding. Unedited output: `decode/c/`. Reading: Claude Opus 5.5;
 count `{count}` by `scripts/count_reading.py --no-doubt-rule`; this file written from it by
 `scripts/mark_readings.py` (20 Dec 2026). No person has checked it.

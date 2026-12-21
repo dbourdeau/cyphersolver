@@ -1,4 +1,4 @@
-"""count_reading.py (copy of finish_kirchmann1717_2026-12-18/scripts/count_reading.py; 20 Dec 2026 additions marked "added") -- count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail] [--no-doubt-rule]
+"""count_reading.py (copy of finish_kirchmann1717_2026-12-18/scripts/count_reading.py; 20-21 Dec 2026 additions marked "added") -- count_reading.py KEY TRANSCRIPTION_DIR READING_TSV [GLOSS_TSV] [CHECKS_TSV] [--detail] [--no-doubt-rule]
 
 The read-bar count in words, made by script (Claude Opus 5.5, finish_kirchmann1717, 18 Dec 2026).
 
@@ -137,8 +137,7 @@ def main():
     R = rows(rfile); pages = []
     for r in R:
         if r['page'] not in trans:
-            fp = Path(tdir) / f"{r['page']}_d.tsv"   # added 20 Dec 2026 (kirchmann_final): a place settled after the rule-c freeze (scripts/apply_d.py) comes first
-            if not fp.exists(): fp = Path(tdir) / f"{r['page']}_c.tsv"   # added 20 Dec 2026 (kirchmann_fix): the rule-c files come first
+            fp = Path(tdir) / f"{r['page']}_c.tsv"   # added 20 Dec 2026 (kirchmann_fix): the rule-c files come first
             if not fp.exists(): fp = Path(tdir) / f"{r['page']}_final.tsv"
             if not fp.exists(): fp = Path(tdir) / f"{r['page']}_settled.tsv"
             trans[r['page']] = {x['run_no']: x['numbers'].split() for x in rows(fp)}
@@ -180,6 +179,7 @@ def main():
             lead_frag = raw.startswith('-') and not pending_join and wi == 0   # added 20 Dec 2026: end of a word begun in clear text or on the page before; not counted
             pending_join = raw.endswith('-')
             if k == 'hole': cls = 'hole'
+            elif '?' in ss: cls = 'hole'   # added 21 Dec 2026 (kirchmann_final): a word with an unread letter ('de?') is a hole, even where the decode has '?' there too
             elif wi not in bad: cls = 'read'
             else:
                 cls = 'hole'

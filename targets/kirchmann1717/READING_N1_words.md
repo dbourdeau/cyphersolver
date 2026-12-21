@@ -1,7 +1,7 @@
 # Kirchmann ("131") to Manteuffel, The Hague, 3 January 1717 (N1): every cipher word, marked
 
 HStA Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0059R-0062R. Key DECODE R5075 (`keys/R5075_key.tsv`) with its cancel rule, applied unchanged to
-`transcriptions/<page>_c.tsv` (`0061R_d.tsv` for 0061R, one place settled after the freeze; `_final` or `_settled` where no rule-c file exists), the settlements of rule c
+`transcriptions/<page>_c.tsv` (or `_final`, `_settled` where no rule-c file exists), the settlements of rule c
 (`freeze/SETTLE_RULE_2026-12-20c.md`) frozen before decoding. Unedited output: `decode/c/`. Reading: Claude Opus 5.5;
 count `reading/COUNT_N1.txt` by `scripts/count_reading.py --no-doubt-rule`; this file written from it by
 `scripts/mark_readings.py` (20 Dec 2026). No person has checked it.
@@ -21,10 +21,10 @@ Accents, u/v and i/j are not marked (the decode has u and i). A word cut by clea
 - 0060L: 66 cipher words, 16 holes, read 50 (0.758); of them by key alone 47, doubt-rule 0, slip-rule 2, period gloss 1
 - 0060R: 83 cipher words, 13 holes, read 70 (0.843); of them by key alone 64, doubt-rule 0, slip-rule 6, period gloss 0
 - 0061L: 83 cipher words, 11 holes, read 72 (0.867); of them by key alone 65, doubt-rule 0, slip-rule 7, period gloss 0
-- 0061R: 74 cipher words, 6 holes, read 68 (0.919); of them by key alone 64, doubt-rule 0, slip-rule 1, period gloss 3
+- 0061R: 74 cipher words, 9 holes, read 65 (0.878); of them by key alone 61, doubt-rule 0, slip-rule 1, period gloss 3
 - 0062L: 76 cipher words, 6 holes, read 70 (0.921); of them by key alone 69, doubt-rule 0, slip-rule 1, period gloss 0
 - 0062R: 64 cipher words, 5 holes, read 59 (0.922); of them by key alone 58, doubt-rule 0, slip-rule 1, period gloss 0
-- TOTAL: 505 cipher words, 66 holes, read 439 = 0.8693; by key alone 415, doubt-rule 0, slip-rule 19, period gloss 5
+- TOTAL: 505 cipher words, 69 holes, read 436 = 0.8634; by key alone 412, doubt-rule 0, slip-rule 19, period gloss 5
 
 ## Cipher words, run by run
 
@@ -128,15 +128,15 @@ Accents, u/v and i/j are not marked (the decode has u and i). A word cut by clea
 | 0061R | 5 | (paragraph start) | <le B. de Gortz> |
 | 0061R | 6 | bien aise que cette affaire se fit | par <la Cour de Dresde> |
 | 0061R | 7 | et alors il faudroit qu'on se | servit |
-| 0061R | 8 | plustot | de? que de <la France> |
+| 0061R | 8 | plustot | [de?] que de <la France> |
 | 0061R | 9 | pour mettre | cet accommodement la sur le tapis |
 | 0061R | 10 | Ce fut le 27. de Dec. quand | <Goertz> |
 | 0061R | 11 | ce que je vous ai dit l'autre soir touchant | un accommodement du <le Roi de Suede> avec <le Czaar> {+e}t <le Roy> |
 | 0061R | 12 | ne s'entend, qu'en cas que | [le?] pour uneᵍ <Paix generale> n ait pas lieu et |
 | 0061R | 13 | bien aise de pouvoir | sortir de la <Guerre> avec [?] et <le Czaar> |
-| 0061R | 14 | meme sous | [le?] direction du pmmwer |
+| 0061R | 14 | meme sous | [le?] direction du [premier] |
 | 0061R | 15 | dire que si | <la Cour de Dresde> |
-| 0061R | 16 | ne voudra pas avoir | des sentimensᵍ plus moderez sur l articleᵍ du titre et de la pension pour Stanislaus |
+| 0061R | 16 | ne voudra pas avoir | des sentimensᵍ plus moderez [sur] l articleᵍ du titre et de la pension pour Stanislaus |
 | 0062L | 1 | (top of page) | fait voir il y a <3> ans |
 | 0062L | 2 | il n'y aura rien a faire | avec <le Roi de Suede> ce prince |
 | 0062L | 3 | voulant du moins | conserver le titre de roy pour [Stanislas] et [lui] fixer une pension |
