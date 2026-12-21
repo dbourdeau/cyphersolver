@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carl Marinus to Axel Oxenstierna (1641 and 1644)</title>
+<meta name="description" content="Two Latin letters from Carl Marinus, the Swedish resident at Zurich, to Chancellor Axel Oxenstierna, of 3/13 June 1641 and 6 May 1644, with passages in a two-digit homophonic cipher. The letter table was recovered from the cipher of the 1641 letter alone and decodes the 1644 letter unchanged; five three-digit name codes stay open. Jönsson's online edition, which DECODE says holds a decipherment of the 1644 letter, could not be checked.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span class="ct">37 36 42 23 46 41 65 &nbsp; 64 59 &nbsp; 150</span><span class="pt">m e t u u n t &nbsp; n e &nbsp; ?</span></div>
+<p class="kicker">Zurich &rarr; Axel Oxenstierna &middot; Latin, two-digit homophonic cipher with name codes &middot; 1641 and 1644 &middot; key recovered from the ciphertext, partial</p>
+<h1>Carl Marinus to Axel Oxenstierna, 1641 and 1644</h1>
+<p class="sub">Two letters of the Swedish resident at Zurich hide their sharpest lines in number cipher; the table was recovered from the cipher of one letter and decodes the other, but a modern edition may already print the solution.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 35 of 42 cipher words</span></p>
+<dl>
+<dt>The letters</dt><dd>Carl Marinus, Swedish resident in Switzerland, to Chancellor Axel Oxenstierna, written <em>ex loco solito</em> (Zurich): a duplicate of 3/13 June 1641 and a letter of 6 May 1644, both in Latin with passages in cipher.</dd>
+<dt>Where</dt><dd>Stockholm, Riksarkivet. 1641: <em>Diplomatica Gallica</em>, Hugo Grotius's embassy papers, SE/RA/2105/I/A/7/10 (volume R0003228), images 455 and 456. 1644: Oxenstiernska samlingen E 657, DECODE record 7688.</dd>
+<dt>The cipher</dt><dd>Two-digit numbers 20 to 88 for letters, three for each letter, laid out by a simple table; three-digit numbers above 100 for names.</dd>
+<dt>How it was deciphered</dt><dd>The 1641 duplicate has no decipherment written on it. The letter table was recovered from its cipher alone, then decoded the 1644 letter unchanged, where it agrees with the two words a hand of the time glossed on page 1.</dd>
+<dt>What it says</dt><dd>1641: the Bernese lords may reject their friends' mediation in the peasant troubles and call in a neighbour. 1644: Zurich accused over supplies for besieged &Uuml;berlingen, and old letters of Marinus about Constance used against the Zurichers.</dd>
+<dt>Still open</dt><dd>Five three-digit name codes (seven occurrences), with no key sheet or gloss. Not checked: Arne J&ouml;nsson's online edition of the Marinus letters, behind a CAPTCHA; DECODE says it holds the decrypted text of the 1644 letter.</dd>
+<dt>Credit</dt><dd>Viktor Kvant, with AI agents (pull request #2901): found both letters, the transcriptions, the key, the readings, the translations and the statistical check. The maintainers re-read DECODE 7688, compared the clear Latin with the scans and corrected it in places.</dd>
+</dl>
+</div>
+
+<h2 id="the-letters"><span class="num">01</span> The two letters</h2>
+<p>Carl Marinus served Sweden in Switzerland from 1633 to 1649, mostly at Zurich, and wrote to Oxenstierna in Latin and to Hugo Grotius, the Swedish ambassador in Paris, in French (the introduction to J&ouml;nsson's edition of his letters). Both letters here are dated <em>ex loco solito</em>, &ldquo;from the usual place&rdquo;.</p>
+<p>The first is a <em>Duplicat</em> of a letter of 3/13 June 1641 to Oxenstierna, now among Grotius's embassy papers in Stockholm: three pages, the cipher in eight runs on the first page and one on the last, and an autograph postscript in clear. Nothing is written over the cipher: two readers, working blind on the full-size scans, found no decipherment anywhere on it. The <em>Briefwisseling van Hugo Grotius</em> (vol. XII, no. 5227, Marinus's French letter to Grotius of the same day) notes this Latin duplicate in a footnote and says it is not printed there.</p>
+<figure data-credit="Riksarkivet, Stockholm, SE/RA/2105/I/A/7/10 (R0003228), image 00455 right, Public Domain Mark, via the Riksarkivet IIIF server"><img src="marinus1641_1641.jpg" width="1100" height="396" alt="Lines of Latin handwriting with runs of two-digit numbers separated by dots, among them 150 and 132" loading="lazy"><figcaption>The first page of the 1641 duplicate, lines 3 to 10: <em>Sed Prudentiores</em> and then the run 37.36.42.23.46.41.65.64.59.150., <em>metuunt ne</em> and a name code; further down <em>pro</em> 75.83.72.82.80.75.22., <em>imperio</em>, and the second name code, 132.</figcaption></figure>
+<p>The second is a letter of 6 May 1644, in a clerk's hand with an autograph postscript (DECODE: &ldquo;Chancery scribe and Carl Marinus&rdquo;), three pages and a French news extract from Venice. On page 1 a hand of the time wrote the plain text over two cipher words; page 2 has nine cipher words and nothing written over them.</p>
+<p>Both letters are in the same cipher, so they are written up together. The cipher in the 1644 letter was read with the key taken from the 1641 one, with no value changed.</p>
+
+<h2 id="the-key"><span class="num">02</span> The cipher and its key</h2>
+<p>In the 1641 duplicate the cipher numbers run from 20 to 88. Counted by their remainder after division by 23, they repeat like the letters of a language (index of coincidence 0.0732 at 23, the span that stood out among those from 18 to 27 tried), which shows three parallel series of 23 numbers: 20&ndash;42, 43&ndash;65 and 66&ndash;88, one homophone for each of the 23 letters of the Latin alphabet in each series. A search scored by a model of Latin letter sequences then put the letters in order, and the order turned out to be regular: the alphabet written down the four columns of a 6 &times; 4 table and read across the rows.</p>
+<table>
+<thead><tr><th></th><th>a&ndash;f</th><th>g&ndash;n</th><th>o&ndash;t</th><th>u&ndash;y</th></tr></thead>
+<tbody>
+<tr><th>1</th><td>a 20 43 66</td><td>g 21 44 67</td><td>o 22 45 68</td><td>u 23 46 69</td></tr>
+<tr><th>2</th><td>b 24 47 70</td><td>h 25 48 71</td><td>p 26 49 72</td><td>v 27 50 73</td></tr>
+<tr><th>3</th><td>c 28 51 74</td><td>i 29 52 75</td><td>q 30 53 76</td><td>w 31 54 77</td></tr>
+<tr><th>4</th><td>d 32 55 78</td><td>l 33 56 79</td><td>r 34 57 80</td><td>x 35 58 81</td></tr>
+<tr><th>5</th><td>e 36 59 82</td><td>m 37 60 83</td><td>s 38 61 84</td><td>y 39 62 85</td></tr>
+<tr><th>6</th><td>f 40 63 86</td><td>n 41 64 87</td><td>t 42 65 88</td><td>&mdash;</td></tr>
+</tbody>
+</table>
+<p>Fifty-five of the 69 cells occur in the two letters (54 in 1641; 78 = d only in the 1644 gloss <em>perditis</em>); the other fourteen (24, 31, 35, 39, 53, 54, 56, 58, 62, 63, 77, 81, 85 and 86, marked in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/marinus1641/key.tsv">key.tsv</a>) are filled in from the pattern and have not been seen in a text. All 231 two-digit numbers of the two letters decode by this table with no number needing a second value.</p>
+<p>Numbers above 100 are a separate list for names or words: 150 and 132 in 1641; 113, 146, 132 (twice) and 199 in 1644. None of them is glossed anywhere, and no key sheet is known, so they stay open.</p>
+
+<h2 id="the-1641-letter"><span class="num">03</span> The letter of 1641</h2>
+<p>The letter opens in clear on the Protestant cantons gathered at Aarau to settle the Bernese troubles without bloodshed. The cipher carries the warning:</p>
+<blockquote lang="la" translate="no"><p>Sed Prudentiores <b>metuunt ne &lt;150&gt; qui pro magnis principibus haberi</b> atque cuncta in sua ditione pro <b>imperio</b> administrari volunt, Lenitiva suorum Amicorum <b>respuant, conversique ad vicini &lt;132&gt; opem</b>, validiore aliquo cathartico insolentiam suorum Subditorum coercere praesumant.</p></blockquote>
+<p>&ldquo;Yet wiser men fear lest &lt;150&gt;, who wish to be taken for great princes and to have everything in their territory run by command, should reject the gentle remedies of their friends and, turning to a neighbouring &lt;132&gt; for help, presume to curb the insolence of their subjects with some stronger purge.&rdquo; Two more runs say that the morals of the nation are corrupt, and that contempt for God and religion and a perverse way of governing the common weal bode little good. The last run, on the third page, names the debtor whose furniture his creditors want to sell: Baron <em>Hofchirchii</em> (Hofkirchen, as the notes identify him). The clear text between gives the news: the Emperor's letters on the Diet of Baden, Graub&uuml;nden divided, the Archduchess of Tyrol's claims, the armies in Italy, and Marinus's plea for his pay.</p>
+<p>The contributor reads 150 as the Bernese lords and 132 as France; that is inferred from the sense, not from any key, and it is not used in the count.</p>
+
+<h2 id="the-1644-letter"><span class="num">04</span> The letter of 1644</h2>
+<figure data-credit="Riksarkivet, Stockholm, Oxenstiernska samlingen E 657, letter of 6 May 1644, page 1, via DECODE record 7688"><img src="marinus1641_gloss.jpg" width="1035" height="115" alt="Two lines of Latin with a run of numbers; the words res and per-ditis written small above them" loading="lazy"><figcaption>Page 1: <em>ut</em> 34&middot;82&middot;38&middot;113&middot; <em>pro</em> 49&middot;82&middot;57&middot;78&middot;29&middot;88&middot;29&middot;38&middot; <em>teneant</em>, with <em>res</em> and <em>per-ditis</em> written above by a hand of the time; 113 has no gloss.</figcaption></figure>
+<p>The two glossed words on page 1 come out of the 1641 key as written over them: <em>res</em> and <em>perditis</em>, &ldquo;so that they hold [our?] affairs for lost&rdquo; while the war in Denmark lasts. Page 2 has no gloss, and its nine cipher words are read here with the key alone:</p>
+<figure data-credit="Riksarkivet, Stockholm, Oxenstiernska samlingen E 657, letter of 6 May 1644, page 2, via DECODE record 7688"><img src="marinus1641_1644.jpg" width="1030" height="195" alt="Lines of Latin handwriting with runs of two-digit numbers, an inserted line between two lines, and the codes 146 and 132" loading="lazy"><figcaption>Page 2, lines 5 to 9: <em>Interea eius caus&acirc;</em> 146 <em>magnam</em> and the runs for <em>invidiam sustinent</em>, <em>pagus</em> and <em>accusatus</em>; the line written in between, <em>46&middot;38 atq[ue] si 29&middot;46&middot;38&middot;61&middot;23</em>, completes <em>accusatus</em> and gives <em>iussu</em>.</figcaption></figure>
+<blockquote lang="la" translate="no"><p>Interea eius causa &lt;146&gt; magnam <b>invidiam sustinent</b>, praecipue autem <b>pagus</b> hic a Turgoviano illo, Triblero nomine, qui Constantiae in carcere est, <b>accusatus</b>, atque si <b>iussu</b> quorundam ex senatu &lt;132&gt; <b>faventium</b> commeatum in Uberlingam transportare debuisset &hellip; Inde accidit, ut tam quinque pagici, quam Austriaci odia sua in <b>Tigur[i]nos</b> valde <b>acuant</b> &hellip;</p></blockquote>
+<p>&ldquo;Meanwhile on its account &lt;146&gt; bear great ill will, and above all this canton, accused by that man of Thurgau named Tribler, who is in prison at Constance, as if on the order of certain senators favouring &lt;132&gt; he was to carry supplies into &Uuml;berlingen &hellip; So both the Five Cantons and the Austrians sharpen their hatred of the Zurichers&rdquo;, who are to be accused at the Diet with letters Marinus once wrote to Oxenstierna and Field Marshal Horn on how people here rejoiced (<b>trip[u]diatum</b>) at the siege of Constance. Two words lack a letter in the cipher (<em>tigurnos</em>, <em>tripdiatum</em>); the reading restores it in brackets. The rest of the letter, in clear, is on the Turks and the Emperor, the Danish war, the mutiny at Breisach, and Marinus's debts and gout.</p>
+
+<h2 id="how-sure"><span class="num">05</span> How sure it is</h2>
+<ul>
+<li><b>The count.</b> 35 of the 42 cipher words are read (83.3%): 24 of 26 in 1641 (92.3%), and 11 of 16 in 1644 (68.8%), of which 2 are the glossed words of page 1 and 9 are read with the key. Of the 238 cipher numbers, 231 are decoded (97.1%); the seven left are the name codes.</li>
+<li><b>The test against chance.</b> On the 220 cipher numbers that carry no gloss (all of 1641 and page 2 of 1644), the key's Latin scores &minus;2.370 per letter under the Latin model; 200 random keys score &minus;6.173 on average (z = 10.8), and a key fitted to the same numbers shuffled scores at best &minus;2.891 (z = 9.6). Verdict: pass. No passage was set aside before the key was found, so there is no frozen held-out test; the 1644 letter, read after the key was fixed, is the outside check, and its page 2 needed no new value.</li>
+<li><b>The transcription.</b> Two AI readers transcribed each letter blind, without the key: they agree on 152 of 153 numbers in 1641 and on all 85 in 1644, where one number first read 140 (on a strip cut too tight) is 146 on the full page. Every doubtful figure is listed in the notes. No person has checked the scans.</li>
+<li><b>The clear text.</b> At the write-up the clear Latin was compared by eye with the scans and corrected in ten places (for example <em>Lenitiva</em>, not <em>Consilia</em>, in 1641, and <em>Rhaetia</em>, not <em>Silesia</em>), two missing sentences and the 1641 postscript were added. This was one pass by an AI session, not a full collation.</li>
+<li><b>Review.</b> The readings were graded B (coherent, raw in places) by an AI reviewer for the maintainers, not by a person.</li>
+</ul>
+
+<h2 id="prior-art"><span class="num">06</span> Prior art not checked</h2>
+<p>This result is not claimed as a first decipherment. Arne J&ouml;nsson edited Marinus's letters to Oxenstierna, 1633&ndash;1649, as part 15 of the second series of <em>Rikskanslern Axel Oxenstiernas skrifter och brefvexling</em>, published online by Riksarkivet. The edition's rules say that deciphered passages are printed in italics, in angle brackets where the solution is the editor's. DECODE record 7688 is marked &ldquo;Decrypted&rdquo; and says that &ldquo;the edited and decrypted text&rdquo; of the 1644 letter is in Riksarkivet's digital archive (record ao_4173).</p>
+<p>The edition's introduction and rules are open, but the list of letters and every letter record are behind a CAPTCHA, and they were not opened. So it is not known whether the edition deciphers the 1644 letter beyond the two glossed words, whether it has the 1641 letter, or whether it gives the name codes. It may already decipher one or both letters. If it does, the key here was still recovered without it, but the reading would not be the first.</p>
+
+<h2 id="still-open"><span class="num">07</span> What remains open</h2>
+<ul>
+<li><code translate="no">150</code> (1641, <em>metuunt ne &lt;150&gt; qui pro magnis principibus haberi &hellip; volunt</em>): once; no key sheet or gloss. The contributor's guess from the sense: the Bernese.</li>
+<li><code translate="no">132</code> (1641, <em>ad vicini &lt;132&gt; opem</em>; 1644, <em>ex senatu &lt;132&gt; faventium</em> and <em>tam &lt;199&gt; quam &lt;132&gt;</em>): three times; no gloss. Guess: France.</li>
+<li><code translate="no">113</code> (1644 p. 1, <em>ut res &lt;113&gt; pro perditis teneant</em>): once, the only cipher word of that run not glossed. Guess: <em>nostras</em> or <em>Suecicas</em>.</li>
+<li><code translate="no">146</code> (1644 p. 2, <em>eius causa &lt;146&gt; magnam invidiam sustinent</em>): once. Guess: the Swiss Protestants.</li>
+<li><code translate="no">199</code> (1644 p. 2, <em>in favorem tam &lt;199&gt; quam &lt;132&gt;</em>): once. Guess: Sweden.</li>
+<li>J&ouml;nsson's edition (above): if it prints these letters with the editor's solution, it would also show whether the name codes were solved and how.</li>
+</ul>
+<p>The guesses are not counted as read. Each code would need Marinus's nomenclator sheet or another glossed letter in the same cipher; none has been found in the 1641 volume, and the project&rsquo;s copy of the DECODE record list has no other Marinus letter.</p>
+
+<h2 id="sources"><span class="num">08</span> Sources and credit</h2>
+<ul>
+<li>Riksarkivet, Stockholm, <em>Diplomatica Gallica</em>, Legaten Hugo Grotius, SE/RA/2105/I/A/7/10, volume R0003228: <a href="https://lbiiif.riksarkivet.se/arkis!R0003228_00455/full/max/0/default.jpg">image 00455</a> and <a href="https://lbiiif.riksarkivet.se/arkis!R0003228_00456/full/max/0/default.jpg">image 00456</a> (IIIF, Public Domain Mark).</li>
+<li>Riksarkivet, Oxenstiernska samlingen E 657, letter of 6 May 1644: <a href="https://de-crypt.org/decrypt-web/RecordsView/7688">DECODE record 7688</a> (images 1&ndash;4; status &ldquo;Decrypted&rdquo;, cipher type &ldquo;Unknown&rdquo;, no key record).</li>
+<li>Arne J&ouml;nsson (ed.), <a href="https://sok.riksarkivet.se/oxenstierna/carl-marinus">Brev fr&aring;n Carl Marinus till Axel Oxenstierna 1633&ndash;1649</a>, and the series' <a href="https://sok.riksarkivet.se/oxenstierna/utgivningsprinciper">editorial principles</a>, Riksarkivet: introduction and principles read; the letter records not opened (CAPTCHA).</li>
+<li><em>Briefwisseling van Hugo Grotius</em>, vol. XII, <a href="https://grotius.huygens.knaw.nl/letters/5227/">no. 5227</a>, note 1.</li>
+<li>Viktor Kvant (GitHub Precatio), with AI agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/2901">pull request #2901</a>, 20&ndash;21 December 2026: both letters, the blind transcriptions, the key recovered from the ciphertext, the readings, the translations and the statistical check.</li>
+</ul>
+<p class="muted">Transcriptions, key, word ledgers, readings, translations and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/marinus1641">targets/marinus1641/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>
