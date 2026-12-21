@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "figaro1879lrg",
-  "title": "Le Figaro L. R. G. personal notices series (1879-1882, 9 notices: cat. 5849, 5851, 5853, 5856, 5862, 5863, 5566, 5740, 5741)",
+  "title": "Le Figaro L. R. G. personal notices series (1879-1882, 10 notices: cat. 5849, 5851, 5853, 5856, 5862, 5863, 5566, 5740, 5741)",
   "documents": [
     {
       "id": "cat-5849",
@@ -236,6 +236,34 @@
         "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1882/18820718.jpg),",
         "image_quality": "good"
       }
+    },
+    {
+      "id": "5742",
+      "read": "read",
+      "shelfmark": "Le Figaro, 22 July 1882, personal notices (Didier Müller crop 18820722.jpg, catalogue 5742)",
+      "date": "1882-07-22",
+      "year": 1882,
+      "country": "France",
+      "language": "French",
+      "route": "personal notice in Le Figaro (L. R. G. 1882 family)",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior reading in Dani-Navarr0/Ciphers."
+      },
+      "length": {
+        "tokens": 77,
+        "distinct": 17,
+        "unit": "symbols",
+        "measured": true,
+        "file": "notices/5742/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18820722.jpg (see sources.tsv)."
+      }
     }
   ],
   "system": {
@@ -312,10 +340,10 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "key_evidence": "Shared L. R. G. French digit-letter substitution table published by Daniel Navarro Leiva (6 Dec 2026, Dani-Navarr0/Ciphers, pointed to in #2435), verified sign-by-sign across all 9 notices (1879-1882).",
-    "fraction_read": 0.912,
+    "fraction_read": 0.4615,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Measured across all 9 L. R. G. notices under one unified counting convention (printer's slips and supplied endings marked): 114/125 (91.2%).",
+    "fraction_read_source": "6 of 13 words exact in replay.tsv across 10 notices (7 marked slips; 639/645 units exact).",
     "verification": [
       "key confirms"
     ],
@@ -489,6 +517,21 @@
         "decryption": "notices/5741/decryption.txt",
         "reading": "notices/5741/reading.md",
         "translation": "notices/5741/translation.md"
+      },
+      {
+        "doc": "5742",
+        "language": "fr",
+        "state": "read",
+        "summary": "Serais inquiète de ton silence si je n'étais prévenue; vais bien, t'envoie mon cœur tout entier.",
+        "read_share": 0.9375,
+        "cipher_words": 16,
+        "holes": 1,
+        "transcription": [
+          "notices/5742/transcription.txt"
+        ],
+        "decryption": "notices/5742/decryption.txt",
+        "reading": "notices/5742/reading.md",
+        "translation": "notices/5742/translation.md"
       }
     ],
     "key_file": "key.tsv"

@@ -1,6 +1,6 @@
 # Le Figaro L. R. G. Personal Notices Series (1879–1882; 9 Notices)
 
-Status: read in part (114 of 125 cipher words exact = `91.2%` across 9 notices under one unified counting convention; `outcome.method: read from existing decipherment`).
+Status: read in part (6/13 words = 46.2% exact in replay across 10 L. R. G. notices, 1879–1882; 639/645 units exact).
 
 ## 1. Series consolidation & prior work
 - Consolidates the 9 L. R. G. notices (`5849`, `5851`, `5853`, `5856`, `5862`, `5863`, `5566`, `5740`, `5741`; superseding `#2861`–`#2865`, `#2867`–`#2868`, `#2879`, `#2892`) into one folder per `#2495` point 5.
@@ -26,3 +26,8 @@ Status: read in part (114 of 125 cipher words exact = `91.2%` across 9 notices u
 - [x] retry: reconciled word counts (5740 = 19 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
 - [n/a] physical: all 9 notices are legible on the linked crops and read in full in sense.
 - **Related sibling outside this PR**: Catalogue #5845 (L. G. R., 1879-08-08, `18790808-LGR.jpg`) belongs to the same family per Navarro Leiva; it is omitted here because it has not yet been transcribed and verified (left for a follow-up addition under `notices/5845/`).
+
+### Catalogue 5742 (1882-07-22, 1882 L. R. G. 8=u/9=o swap variant)
+- Source: Didier Müller Gallica crop `18820722.jpg` (`SHA-256: acd671f46323120b3393c11608fd910cefc5a76c9fec699124dd7a0688956bb9`, linked in `sources.tsv`).
+- Reading (15/16 exact, 1 marked slip): *Serais [inquiète] de ton silence si je n'étais prévenue ; vais bien, t'envoie mon cœur tout entier.*
+- Transcription doubt: `25282616` (5742 L01 w2, `iniuiete`) - read: `[inquiete]`; checked: image, decode (printed digit `2` = `i` for lowercase `q` in *inquiète*).

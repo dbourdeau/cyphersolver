@@ -1,9 +1,9 @@
-"""Replay all 9 Le Figaro L. R. G. notices (1879-1882) under targets/figaro1879lrg/notices/."""
+"""Replay all 10 Le Figaro L. R. G. notices (1879-1882) under targets/figaro1879lrg/notices/."""
 import importlib.util
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-NOTICES = ["5849", "5851", "5853", "5856", "5862", "5863", "5566", "5740", "5741"]
+NOTICES = ["5849", "5851", "5853", "5856", "5862", "5863", "5566", "5740", "5741", "5742"]
 SOURCES = {"key": "key.tsv", "transcription": "notices/*/transcription.txt", "reading": "notices/*/reading.md"}
 DIVIDED = True
 POLYPHONY = {}
