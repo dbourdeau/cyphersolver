@@ -333,8 +333,14 @@
   {
    "date": "2026-12-20",
    "kind": "literature search",
-   "what": "Warwick 'Italian elites' index of the persons in Lorenzo de' Medici's Lettere (pages Ma-Me, P): no Mazzinghi, no Antonio del Palagio; web searches for Mazzinghi in Rome 1479 and for the three Florentines threatened with Castel Sant'Angelo found nothing. No crib from print.",
+   "what": "Warwick 'Italian elites' index of the persons named in Lorenzo de' Medici's Lettere of 1480-1486 (later than these letters; pages Ma-Me, P): no entry for Mazzinghi, no Antonio del Palagio; web searches for Mazzinghi in Rome 1479 and for the three Florentines threatened with Castel Sant'Angelo found nothing. No crib from print.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "what": "Claims review of the page and coordinator decision: the 83 groups that do not decode sorted against recheck.tsv (50 legible signs that do not decode, 22 never rechecked, 8 the recheck calls clear writing, 3 with a sign that cannot be told); the ASF outage treated as temporary; the sibling MAP CXXXVII 63 (catalogue 2321, Dudout's issue #357, 47%, not validated) noted as untried. Gaps relabelled workable except the 3 illegible; NOTES Status set to in progress; the 268/394 figure unchanged. Warwick index coverage checked: Lettere of 1480-1486.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -392,9 +398,24 @@
   },
   "gaps": [
    {
-    "item": "83 cipher groups (47 in 2320, 36 in 2307) that do not decode to sense under the key (measure.py UNREAD, measure_words.py)",
+    "item": "50 legible cipher groups that do not decode under the key (signs as transcribed in recheck.tsv, e.g. t252 2/6, t142 9/10, 27/2)",
+    "blocker": "workable",
+    "detail": "key rebuild, look-alike variants beyond variants.py, the sibling MAP CXXXVII 63 (catalogue 2321) untried"
+   },
+   {
+    "item": "22 groups that do not decode and were never rechecked against the image (t252 2/1, 2/2, 6/9, 7/1, 10/1, 10/3, 10/4, 13/1; t142 3/2, 7/4, 9/9, 15/8, 15/12, 16/5, 20/5, 21/2, 21/4, 23/14, 26/10, 29/3, 29/4, 29/10)",
+    "blocker": "workable",
+    "detail": "to recheck when the ASF image server is back; it was down on 20 Dec 2026, a temporary outage"
+   },
+   {
+    "item": "8 groups the 6 Nov recheck calls clear writing (t252 1/6, 3/5, 3/8-3/11; t142 5/4, 35/2)",
+    "blocker": "workable",
+    "detail": "needs image check; recheck calls them clear writing. Kept in the denominator until checked"
+   },
+   {
+    "item": "3 groups with a sign the recheck could not tell (t252 9/7 n n or m n, 13/3 b or 6; t142 26/7 clipped)",
     "blocker": "illegible",
-    "detail": "signs are 8-14 px at the ASF server's maximum (1272 px wide); rechecked at 5-6x on 6 Nov (recheck.tsv) and tried against look-alike variants (variants.py); no higher-resolution image online. A second recheck was not possible on 20 Dec 2026: the ASF image server refused connections (curl and WebFetch)"
+    "detail": "signs are 8-14 px at the ASF server's maximum (1272 px wide); no higher-resolution image online"
    },
    {
     "item": "22 words that decode one or two letters from a word (n[o]n, [f]acino, pigl[ia]re, Palag[i]o, G[i]unta, part[ì], Chies[a], in[f]ino, [o]rdinò, [in]dustria, dett[o]mi, certissi[mo], riputa[zio]ne, bisogn[a] ...)",
@@ -408,8 +429,8 @@
    },
    {
     "item": "the recurring group OLDP / DLDP / EDP (5 holes): 'del papa' by hypothesis",
-    "blocker": "illegible",
-    "detail": "LXXII 170 11/5 glosses 'd e l o p' as 'del papa' (gloss transcribed at low confidence), which would make 'op' a code for papa and 'o l' the writer's 'dl' for del; it fits all five places but rests on one low-confidence gloss that could not be re-read on 20 Dec 2026 (ASF image server unreachable)"
+    "blocker": "workable",
+    "detail": "LXXII 170 11/5 glosses 'd e l o p' as 'del papa' (gloss transcribed at low confidence), which would make 'op' a code for papa and 'o l' the writer's 'dl' for del; it fits all five places but rests on one low-confidence gloss that is to be re-read when the ASF image server is back (down on 20 Dec 2026, a temporary outage; retry)"
    }
   ],
   "credits": [
@@ -430,7 +451,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "state": "read in part",
-    "summary": "An unsigned writer in Rome, three days before Mazzinghi's letter: the Pope has sent a brief, a letter reached [10], and someone (perhaps the king; only the ending -re is read) is so enraged that the writer fears Antonio del Palagio, Pagolo Rucellai and Lionardo di Giunta, Florentines in Rome, will be seized and put in Castel Sant'Angelo; written in haste during the Pazzi War.",
+    "summary": "An unsigned writer in Rome, three days before Mazzinghi's letter: the Pope has sent a brief, a letter reached [10], and someone (perhaps the king; only the ending -re is read) is so enraged that the writer fears Antonio del Palagio, Pagolo Rucellai and Lionardo di Giunta, Florentines in Rome, will be seized and put in Castello (Sant'Angelo, by inference); written in haste during the Pazzi War.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (session)",
@@ -450,7 +471,7 @@
     "reading": "reading.md",
     "translation": "reading.md",
     "state": "read in part",
-    "summary": "Giovanni Mazzinghi warns the Medici from Rome: a bull under lead has been published in the Chancery revoking the privileges the Church had granted, a very cruel process is being made against them, and Iacopo de' Rossi of Pistoia and another Pistoiese, Cola, are involved in a plot ('quello ordino la morte di [30]', 'ogni cosa fanno per la vostra fine'). Nine months after the Pazzi conspiracy, during the war and the interdict.",
+    "summary": "Giovanni Mazzinghi warns the Medici from Rome: a [bull?] under lead has been published in the Chancery revoking the privileges the Church had granted, from Duke Filippo to this day, a very cruel process is being made against them, and Iacopo de' Rossi of Pistoia and another Pistoiese, Cola, are involved in a plot ('quello [o]rdinò la morte di [30]', a letter off, 'ogni cosa fanno per la vostra fine'). Nine months after the Pazzi conspiracy, during the war and the interdict.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (session)",

@@ -1,6 +1,9 @@
 # Rome, January 1478 (st. fior.): Giovanni Mazzinghi and a second writer to the Medici, cipher (catalogue 2307, 2320)
 
-Status: read in part (20 Dec 2026). Key recovered from the contemporary decipherment of the sibling MAP LXXII 170.
+Status: in progress (20 Dec 2026: 268 of 394 cipher words, 68.0%, strict; gaps workable: 50 legible groups that do
+not decode and 22 not yet rechecked, 8 groups the 6 Nov recheck calls clear writing (image check owed), the sibling
+CXXXVII 63 (catalogue 2321) untried, the OLDP gloss to re-read when the ASF image server is back). Class: read in part.
+Key recovered from the contemporary decipherment of the sibling MAP LXXII 170.
 Strict count by words (`measure_words.py`, 20 Dec 2026): 268 of 394 cipher words read (68.0%; 2320 81/141 = 57.4%,
 2307 187/253 = 73.9%). The 6 Nov figure of 76.1% (signs, `measure.py`, doubtful words counted) is superseded.
 Reading and translation in `reading.md`.
@@ -162,7 +165,7 @@ Moves on 20 Dec 2026:
   confidence, not re-checkable today.
 - ASF image server unreachable (curl and WebFetch, connection refused/timed out): no sign re-read, no MAP filza paged
   for Jan-Mar 1478 siblings. No images are kept in the folder or the main checkout.
-- Print: the Warwick index of persons in Lorenzo's *Lettere* has no Mazzinghi and no Antonio del Palagio; web search
+- Print: the Warwick index of persons in Lorenzo's *Lettere* of 1480-1486 (later than these letters) has no Mazzinghi and no Antonio del Palagio; web search
   for the three Florentines and Castel Sant'Angelo in January 1479 found nothing.
 
 ## Maintainer decisions, 20 Dec 2026
@@ -178,8 +181,27 @@ Moves on 20 Dec 2026:
   (142 19/9) is kept a hole: the key now spells a word, but the sense wants bisogna.
 - The writer's spellings accepted unmarked: single for double consonants, cuesta, pionbata, pubricare, ghoverno,
   gaglardo, Lucesi, trauuestiti, egl'è, and the barred p for per inside a word (p[er]sona).
-- 2320 is under 60% by the strict count; it keeps the state read in part (it builds sentences in most lines, grade B),
-  since the target is not written up in the open-avenues tier and every gap has an outside blocker.
+- 2320 is under 60% by the strict count; it keeps the state read in part (it builds sentences in most lines, grade B).
+  The reason first given here ("every gap has an outside blocker") is withdrawn by the decision below.
+
+### Coordinator decision after the claims review (20 Dec 2026, supersedes "every gap has an outside blocker")
+
+- The gaps are workable, not blocked from outside, so the target is **Status: in progress**. The profile class stays
+  "read in part" (it describes the extent; other in-progress targets with pages, e.g. sanchez1522, do the same). The
+  figure stays 268/394 = 68.0%.
+- The 83 groups that do not decode were sorted against `recheck.tsv` (6 Nov): 50 are legible signs that do not decode
+  ("signs as transcribed", e.g. t252 2/6, t142 9/10, 27/2) and 22 were never rechecked; all 72 are workable (key
+  rebuild, variants, the sibling CXXXVII 63). 8 are groups the recheck calls clear writing (t252 1/6, 3/5, 3/8-3/11;
+  t142 5/4, 35/2; in t252 line 3 only 3/6 and 3/7 look like cipher signs): workable, "needs image check; recheck calls
+  them clear writing". They stay in the denominator until an image check settles them. 3 stay illegible, where the
+  recheck says a sign cannot be told: t252 9/7 (n n or m n), 13/3 (b or 6), t142 26/7 (clipped). Three groups the
+  recheck marked "supported" (t252 7/4, t142 2/6, 29/2) are still holes in `measure.py` UNREAD: to settle.
+- The ASF image-server outage of 20 Dec is temporary: the items it stopped (second image recheck, the OLDP gloss
+  re-read, paging MAP filze for siblings) are workable, to retry.
+- The sibling MAP CXXXVII 63 (catalogue 2321) is untried here: Brice Dudout applied `key_refined.tsv` to it in issue
+  #357 (9 Nov 2026; 47%, not validated, not checked by the project). Added to Escalation.
+- The 22 one-letter-off words and the code numerals keep the blocker no-key-material; CXXXVII 63 may give code
+  values and is the next route.
 
 ## Transcription doubts
 
@@ -303,18 +325,23 @@ server unreachable). Unsettled doubts (unclear, not supported) are holes in `mea
 
 ## Remaining gaps
 
-- 83 cipher groups that do not decode to sense (47 in 2320, 36 in 2307; `measure.py` UNREAD) - blocker: illegible;
-  signs are 8-14 px at the ASF server's maximum (1272 px), rechecked at 5-6x on 6 Nov (`recheck.tsv`) and tried against
-  look-alike variants (`variants.py`); no higher-resolution image online; a second recheck on 20 Dec 2026 was stopped
-  by the ASF image server refusing connections
+- 50 legible cipher groups that do not decode - blocker: workable; signs as transcribed in `recheck.tsv` (t252 2/6,
+  t142 9/10, 27/2 ...); key rebuild, look-alike variants beyond `variants.py`, the sibling CXXXVII 63
+- 22 groups that do not decode, never rechecked against the image - blocker: workable; t252 2/1, 2/2, 6/9, 7/1, 10/1,
+  10/3, 10/4, 13/1; t142 3/2, 7/4, 9/9, 15/8, 15/12, 16/5, 20/5, 21/2, 21/4, 23/14, 26/10, 29/3, 29/4, 29/10;
+  recheck when the ASF image server is back (down on 20 Dec 2026, a temporary outage)
+- 8 groups the 6 Nov recheck calls clear writing (t252 1/6, 3/5, 3/8-3/11; t142 5/4, 35/2) - blocker: workable; needs
+  image check, recheck calls them clear writing; kept in the denominator until checked
+- 3 groups with a sign the recheck could not tell - blocker: illegible; t252 9/7 (n n or m n), 13/3 (b or 6), t142
+  26/7 (clipped); signs 8-14 px at the ASF server's maximum (1272 px), no higher-resolution image online
 - 22 words one or two letters off a word (second value wanted for o, f or m) - blocker: no-key-material; the signs are
   as transcribed at 5-6x and the LXXII 170 glosses give no second value in that position
 - code numerals 10 (x9), 30 (x2), 40 (x2), 51, 231, 10/3 (16 holes) - blocker: no-key-material; only 12 = Zanobi is
   glossed in LXXII 170, and the gloss over 10 reads "Duca" plus an illegible word (re-read at 6x, 6 Nov: "nostro"?,
   not "di Calabria"); none of the Medici key sheets of 1472-1494 (MAP LXXII 178-189 bis, CXIX 115-127, LXXII 172,
   209-210, CXXIV 184) is this cipher or holds its code list (`keysheets.md`)
-- the group OLDP/DLDP/EDP (5 holes), "del papa" by hypothesis - blocker: illegible; rests on the low-confidence
-  gloss LXXII 170 11/5, which could not be re-read on 20 Dec 2026 (ASF offline)
+- the group OLDP/DLDP/EDP (5 holes), "del papa" by hypothesis - blocker: workable (retry); rests on the
+  low-confidence gloss LXXII 170 11/5, to re-read when the ASF image server is back (down on 20 Dec 2026, temporary)
 
 ## Escalation
 
@@ -322,8 +349,14 @@ server unreachable). Unsettled doubts (unclear, not supported) are holes in `mea
 - [x] clear-pages: none filed with 142 or 252; the 142 verso is the endorsement only
 - [x] known-keys: siena11 (Acciaiuoli, Rome 1478) compared, a different system; every Medici key sheet of the period checked
   (MAP LXXII 178-189 bis, CXIX 115-127 and others, `keysheets.md`): none is this cipher
-- [x] print: Lorenzo de' Medici, Lettere II-IV searched for the shelfmarks (Chrome passes c32, c33): no citation; web search for Mazzinghi and the Pistoiese plot found nothing
+- [x] print: Lorenzo de' Medici, Lettere II and III searched for the shelfmarks (Chrome passes c32, c33): no citation; vol. IV
+  searched for LXXII 171 only (to repeat for these two shelfmarks); web search for Mazzinghi and the Pistoiese plot found nothing
 - [x] key-rebuild: hard-EM on the gloss pairs (build_key.py), LM fill (refine.py), context fixes, image recheck (recheck.tsv)
 - [x] retry: every unread word retried with look-alike variants against a period word list (variants.py)
 - [x] 20 Dec 2026: strict recount; key rows from the 170 glosses (word-final o, ce = che); OLDP = del papa tested
-  (not counted); image recheck and sibling paging blocked (ASF server unreachable); Warwick Lettere index searched
+  (not counted); image recheck and sibling paging stopped by a temporary ASF outage (to retry); Warwick Lettere index
+  (1480-1486) searched
+- [ ] sibling MAP CXXXVII 63 (catalogue 2321): transcribe and decode with `key_refined.tsv`; Brice Dudout applied the
+  key in issue #357 (47%, not validated); may give code values and second values
+- [ ] image recheck (when the ASF server is back): the 22 groups never rechecked, the 8 clear-writing candidates, the
+  OLDP gloss LXXII 170 11/5
