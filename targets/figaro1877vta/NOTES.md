@@ -98,3 +98,7 @@ e6c7eeeaec3fc68f4dc8f1be49210735870ce3ac2c575cbffe2c3e3c3f0b12d2  18771020-VTA.j
 ### Key & counting decisions on 5643 and 5803
 - **5643**: The writer's habit of using `l` for the second `L` in double-L words is kept as marked holes (no extra polyphony declared), preserving the strict mechanical count (150/183).
 - **5803**: `a = s` is attested directly in the 1879-01-14 Valentin notice (matching Navarro Leiva's reading of `18790114-Valentin.jpg` as a variant homophone for `s` alongside the base VTA table).
+
+### Additional comparison notices (5627, 5644)
+- `5627` (1877-09-01, `comparisons/5627/`, 3/5 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770901-VTA.jpg (`SHA-256: ca793516692bfc1c8f4571923e67e0e183cf37d8cc66fb9aa09720de3b7ca29d`) — V. T. A. Write under cover of Mr Fernand [Colmant], Mont Sainte-[Geneviève].
+- `5644` (1877-12-20, `comparisons/5644/`, 16/21 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771220-VTA.jpg (`SHA-256: ccc576175f487096670cea7e17ced99e4ebe5e79f18fb4afd6ad81121d225bf1`) — V. T. A. [Chère] petite [folle], que notre amour ne te rende [pas] [malheureuse]...
