@@ -1,6 +1,39 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "marinus1641": {
+   "writeup": "https://cyphersolver.com/marinus1641.html",
+   "hold": "HOLD: contributed transcription, key and reading (Viktor Kvant, PR #2901); release the transcription, the reading and the key file to DECODE only with his agreement (credit as in the profile). The metadata corrections below may go now.",
+   "key": {
+    "file": "targets/marinus1641/key.tsv",
+    "lang": "Latin",
+    "how": "Letter table recovered from the ciphertext of Marinus's bare 1641 duplicate (Riksarkivet R0003228, images 455-456) by Viktor Kvant with AI agents: the 23-letter alphabet written down a 6 x 4 table and read across, three homophones a letter on 20-42, 43-65 and 66-88 (55 cells attested, 14 from the pattern); applied unchanged to this letter. Three-digit name codes 113, 132, 146, 199 (and 150 in 1641) open."
+   },
+   "cite": "DECODE's own note points to the edited and decrypted text in the Riksarkivet digital archive (AOSB II:15, Brev från Carl Marinus till Axel Oxenstierna 1633-1649, ed. Arne Jönsson, record ao_4173); not collated, the record is behind a CAPTCHA.",
+   "fields": {
+    "cipher_type": "homophonic substitution with nomenclator (two-digit letter homophones 20-88, three homophones per letter; three-digit name codes above 100); DECODE has Unknown",
+    "symbol_set": "numerical (two- and three-digit numbers separated by dots)"
+   },
+   "records": {
+    "R7688": {
+     "decode_status": "Decrypted",
+     "proposed": "Decrypted",
+     "note": "Carl Marinus to Axel Oxenstierna, ex loco solito (Zurich), 6 May 1644. The cipher (pp. 1-2) is in the same letter table as Marinus's bare duplicate of 3/13 June 1641 in Riksarkivet R0003228 (Diplomatica Gallica, Grotius papers, images 455-456), from which cyphersolver recovered the key from the ciphertext alone (Viktor Kvant, PR #2901). Page 1: two cipher words glossed at the time (res, perditis); the key gives both. Page 2: nine unglossed cipher words read with the key (invidiam sustinent, pagus, accusatus, iussu, faventium, Tigurinos, acuant, tripudiatum). Three-digit codes 113, 146, 132 (twice) and 199 have no value. Status left as Decrypted on the strength of the edition DECODE cites, which was not checked.",
+     "reading": [
+      {
+       "file": "targets/marinus1641/reading_1644.md"
+      },
+      {
+       "file": "targets/marinus1641/translation_1644.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/marinus1641/transcription_1644.txt"
+     ]
+    }
+   }
+  },
   "hesse1634": {
    "writeup": "https://cyphersolver.com/hesse1634.html",
    "hold": "HOLD: contributed transcription, linkage and presentation of the period reading (Andrew Beling, PR #2245); not cleared with him for DECODE. Do not send the transcriptions or readings until he agrees (credit as in the profile). The metadata corrections below may go now.",
