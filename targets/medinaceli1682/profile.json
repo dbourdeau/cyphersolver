@@ -116,7 +116,7 @@
     "by": "llm from images",
     "source": "BNE MSS/7945, Part 3, scans 425R–426L.",
     "image_quality": "fair",
-    "notes": "Post-May 1684 continuity check. Short 3-line cipher passage containing multiple 3-digit proper-noun codes."
+    "notes": "Part 3 sample after May 1684. Short 3-line cipher passage containing multiple 3-digit proper-noun codes."
    }
   },
   {
@@ -145,7 +145,7 @@
     "by": "llm from images",
     "source": "BNE MSS/7945, Part 3, scans 437R–438L.",
     "image_quality": "fair",
-    "notes": "Post-May 1684 continuity check. Left margin clipped at the inner gutter."
+    "notes": "Part 3 sample after May 1684. Left margin clipped at the inner gutter."
    }
   },
   {
@@ -174,7 +174,7 @@
     "by": "llm from images",
     "source": "BNE MSS/7945, Part 3, scans 481R–482L.",
     "image_quality": "fair",
-    "notes": "Latest tested Part 3 witness proving continuous use of the 1682 cipher into March 1685. Left margin clipped at the inner gutter."
+    "notes": "Latest of the six sampled dates (March 1685). Left margin clipped at the inner gutter."
    }
   }
  ],
@@ -213,7 +213,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Period Spanish embassy Descifrado inserts and left-margin office summaries in BNE MSS/7945, Parts 2 and 3.",
+   "where": "Period Spanish embassy Descifrado inserts and left-margin office summaries in BNE MSS/7945, Parts 2 and 3. No modern decipherment, key reconstruction or printed edition was found on 20 Dec 2026 in DECODE, Tomokiyo's Cryptiana, Lasry's GL.htm, Klausis Krypto Kolumne, the BNE inventory and catalogue, the Villagarcía scholarship or Google Books; HathiTrust was not reachable (NOTES.md, Prior art).",
    "found": "before attempt",
    "used": true
   },
@@ -227,15 +227,18 @@
   "tools": [
    "OpenAI Codex",
    "Google Gemini",
+   "Anthropic Claude",
    "Python 3",
    "scripts/align_train.py",
    "scripts/build_table.py",
    "scripts/build_expanded_table.py",
-   "scripts/decode.py"
+   "scripts/decode.py",
+   "scripts/agreement.py"
   ],
   "models": [
    "OpenAI Codex",
-   "Google Gemini"
+   "Google Gemini",
+   "Anthropic Claude"
   ]
  },
  "solution": [
@@ -258,7 +261,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "Decoded six held-out dispatches spanning 7 Oct 1682 through 20 Mar 1685 with the unchanged frozen 1683 table in both full and recurring-only modes, confirming unbroken continuity across May 1684.",
+   "what": "Decoded six held-out dispatches spanning 7 Oct 1682 through 20 Mar 1685 with the unchanged frozen 1683 table in both full and recurring-only modes, then aligned every token by hand to the office text (scripts/agreement.py). The frozen table gives recognisable Spanish matching the office text on all six dates; 250 of the 297 assigned tokens that can be checked agree, 47 differ and 129 cannot be aligned.",
    "result": "partial"
   }
  ],
@@ -266,8 +269,8 @@
   "class": "not read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Five 1683 Medinaceli dispatches and their accompanying Venice office Descifrado inserts supply every entry in the frozen table. Six excluded dispatches from Oct 1682 through Mar 1685 test transfer and continuity.",
-  "key_evidence": "Unchanged frozen 1683 table assigns 83.05% (292R, 7 Oct 1682), 89.16% (385R, 18 Nov 1683), 82.56% (403R, 24 Feb 1684), 54.17% (425R, 1 Jun 1684), 74.29% (437R, 24 Aug 1684) and 68.12% (481R, 20 Mar 1685), matching contemporary inserts and margins without public preregistration.",
+  "method_basis": "Five 1683 Medinaceli dispatches and their accompanying Venice office Descifrado inserts supply every entry in the frozen table. Six excluded dispatches from Oct 1682 through Mar 1685 test transfer on those six dates.",
+  "key_evidence": "Unchanged frozen 1683 table assigns 83.05% (292R, 7 Oct 1682), 89.16% (385R, 18 Nov 1683), 82.56% (403R, 24 Feb 1684), 54.17% (425R, 1 Jun 1684), 74.29% (437R, 24 Aug 1684) and 68.12% (481R, 20 Mar 1685); these are coverage. Agreement with the office text: on 403R, the one date with a full Descifrado, 118 of 142 assigned tokens agree (83.10%), 23 differ and 1 is unclear; on the five clipped margins 132 of 156 alignable assigned tokens agree and 128 cannot be aligned (data/agreement_heldout.tsv). No public preregistration.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -285,7 +288,7 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Instructions concerning the Count della Torre and promoting a defensive league despite unfavourable timing.",
-    "note": "98/118 assigned (83.05% full, 71.19% recurring), 20 unknown. Subject from the office margin and decode."
+    "note": "98/118 assigned (83.05% full, 71.19% recurring), 20 unknown. Agreement with the legible margin: 43 agree, 5 differ, 50 not alignable (89.58% of 48 checked, 43.88% of assigned). Subject from the office margin and decode."
    },
    {
     "doc": "1683-11-18",
@@ -296,7 +299,7 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Military preparations in Milan concerning Mantua and confederation efforts involving the Emperor, Poland and the Ottoman front.",
-    "note": "74/83 assigned (89.16% full, 75.90% recurring), 9 unknown. Subject from the office margin and decode."
+    "note": "74/83 assigned (89.16% full, 75.90% recurring), 9 unknown. Agreement with the legible margin: 33 agree, 1 differs, 40 not alignable (97.06% of 34 checked, 44.59% of assigned). Subject from the office margin and decode."
    },
    {
     "doc": "1684-02-24",
@@ -307,7 +310,7 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Common interest in supporting Spain's position and dissatisfaction with the slow pace of Venice's maritime armament.",
-    "note": "142/172 assigned (82.56% full, 70.35% recurring), 30 unknown. Subject from the office Descifrado."
+    "note": "142/172 assigned (82.56% full, 70.35% recurring), 30 unknown. Agreement with the office Descifrado: 118 of 142 assigned agree (83.10%), 23 differ, 1 unclear. Subject from the office Descifrado."
    },
    {
     "doc": "1684-06-01",
@@ -318,7 +321,7 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Brief encrypted passage regarding His Majesty joining the league of the King of Poland and the Venetian Republic.",
-    "note": "13/24 assigned (54.17% full, 41.67% recurring), 11 unknown. Short block dominated by 3-digit proper-noun groups."
+    "note": "13/24 assigned (54.17% full, 41.67% recurring), 11 unknown. Agreement with the legible margin: 6 agree, 3 differ, 4 not alignable (66.67% of 9 checked, 46.15% of assigned). Short block dominated by 3-digit proper-noun groups."
    },
    {
     "doc": "1684-08-24",
@@ -329,7 +332,7 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Slight hopes that the Republic will enter the league, commending Villagarcía's zeal and judgement.",
-    "note": "52/70 assigned (74.29% full, 61.43% recurring), 18 unknown. Subject from the office margin and decode."
+    "note": "52/70 assigned (74.29% full, 61.43% recurring), 18 unknown. Agreement with the legible margin: 27 agree, 4 differ, 21 not alignable (87.10% of 31 checked, 51.92% of assigned). Subject from the office margin and decode."
    },
    {
     "doc": "1685-03-20",
@@ -340,14 +343,14 @@
     "state": "decoded, not read",
     "language": "es",
     "summary": "Concern over the rapid arrival of Monsieur de Feuquières and the desire to have someone in Paris counterbalancing his negotiations.",
-    "note": "47/69 assigned (68.12% full, 57.97% recurring), 22 unknown. Latest tested Part 3 witness proving continuity into 1685."
+    "note": "47/69 assigned (68.12% full, 57.97% recurring), 22 unknown. Agreement with the legible margin: 23 agree, 11 differ, 13 not alignable (67.65% of 34 checked, 48.94% of assigned). Latest of the six sampled dates."
    }
   ],
   "key_file": [
    "data/table_medinaceli_1682.tsv",
    "data/table_medinaceli_1682_expanded.tsv"
   ],
-  "notes": "Frozen 1683 table (data/table_medinaceli_1682.tsv) drives all reported held-out numbers. Expanded 11-dispatch table (data/table_medinaceli_1682_expanded.tsv) records post-freeze additions separately.",
+  "notes": "Frozen 1683 table (data/table_medinaceli_1682.tsv) drives all reported held-out numbers. Expanded 11-dispatch table (data/table_medinaceli_1682_expanded.tsv) records post-freeze additions separately. Token-level agreement with the office text is in data/agreement_heldout.tsv, built by scripts/agreement.py from the hand alignment in data/office_slots_heldout.tsv.",
   "provenance": "contributed",
   "credits": [
    {
@@ -364,7 +367,7 @@
    {
     "who": "fauxnatty",
     "role": "transcription",
-    "note": "Reconstructed and verified the 1682–85 table across Parts 2 and 3 with OpenAI Codex and Google Gemini."
+    "note": "Reconstructed and tested the 1682–85 table across Parts 2 and 3 with OpenAI Codex, Google Gemini and Anthropic Claude."
    }
   ],
   "gaps": [
@@ -374,9 +377,14 @@
     "detail": "25 training rows remain unresolved and 110/536 held-out tokens are unassigned under the frozen 1683 table (31 newly observed signs are documented separately in data/table_medinaceli_1682_expanded.tsv)."
    },
    {
+    "item": "Assigned values that disagree with the office text",
+    "blocker": "workable",
+    "detail": "47 assigned held-out tokens disagree with the office text, 23 of them on 403R. Repeated cases: 59- (no for lo), > (si for i), 70- (o for tu), 38 (ci for vi/ui), 69 (po for so), 68 (si for ti), 66 (sa for ta), 219- (null for Rey). The frozen table is left uncorrected."
+   },
+   {
     "item": "Gutter-clipped marginal notes",
     "blocker": "illegible",
-    "detail": "Five held-out comparisons use left-margin office notes partly clipped along the inner binding gutter."
+    "detail": "Five held-out comparisons use left-margin office notes partly clipped along the inner binding gutter; 128 of their 284 assigned tokens cannot be checked against the office text. The period.txt readings of 437R M08 and 481R M08 do not fit the decode and need a recheck against the images."
    },
    {
     "item": "Provisional readings and bar confusions",
@@ -386,7 +394,7 @@
    {
     "item": "Official designation and retirement date",
     "blocker": "no-key-material",
-    "detail": "No archival key sheet links this table to an official Madrid cipher number, and MSS/7945 after March 1685 remains unchecked for retirement."
+    "detail": "No archival key sheet links this table to an official Madrid cipher number; Devos's general keys for Carlos II (Cg.51–Cg.53) and the BRAH 9/15 keys on DECODE are untried. MSS/7945 after March 1685 remains unchecked for retirement."
    }
   ]
  }

@@ -1,34 +1,43 @@
 # Medinaceli’s numeric diplomatic cipher to Venice, 1682–85
 
-In Medinaceli’s [24 February 1684 dispatch](texts/1684-02-24/cipher.txt) from
-Madrid to the Marqués de Villagarcía in Venice, the unchanged 1683 table
-reconstructs continuous Spanish matching the Venice office
-[*Descifrado*](texts/1684-02-24/period.txt) without any tuning on 1684 material:
+Status: attempted, open; key partial
+
+The frozen table gives recognisable Spanish matching the office text on all six
+dates. It was built from five 1683 dispatches only. On Medinaceli’s
+[24 February 1684 dispatch](texts/1684-02-24/cipher.txt) from Madrid to the
+Marqués de Villagarcía in Venice, the one date with a full office
+[*Descifrado*](texts/1684-02-24/period.txt), it gives a value to 142 of 172
+tokens, and 118 of those 142 values (83.10%) agree with the office text:
 
 ```text
-MSS/7945, f. 405r (scan 403R)    L09–L11 (excerpt)
-Cipher            40-  59- 38  44  67  25  73- 43- 26  61  21  66  11
-Frozen 1683 key   co   no  ci  do  se  r   in  di* s   pe  n   sa  b
+MSS/7945, f. 405r (scan 403R)    L09–L10 (excerpt)
+Cipher            39-  59- 38  99  67  25  73- 93|43 16- 62  21  66  11
+Frozen 1683 key   co   no  ci  do  se  r   in  di*   s   pe  n   sa  b
 Office insert     Conocido ser indispensable                          f. 406r (404R L07–08)
 ```
 
-In Part 3 on [20 March 1685](texts/1685-03-20/cipher.txt), the exact same
-unchanged 1683 table still decodes Medinaceli’s dispatch against its left
-margin (`que no s a [9] me n ta el [144-] ... y el [42] se o ... en [197-] que
-... a su s` against *que nos aumenta el cuidado ... y el deseo ... en Paris
-quien ... a sus [negociaciones]*). The earliest witness on
-[7 October 1682](texts/1682-10-07/cipher.txt) also decodes cleanly under the
-same table (`83.05%` assigned), establishing continuous, unbroken use of this
-Madrid → Venice numeric cipher from **7 October 1682** through **20 March 1685**
-(nearly 2.5 years, with no 5th cipher introduced after May 1684).
+The next groups show where it fails. `b [58-] no de ci on*` stands
+against the office’s *[indispensa]ble, lo deuian*: `59-` gives *no* for
+*lo*, `38` gives *ci* for *ui* and `71-` gives *on* for *an*. Twenty-three
+assigned values on this dispatch disagree with the office text
+([Agreement with the office text](#agreement-with-the-office-text)).
+
+On the other five dates the office text is a left-margin note clipped at the
+binding gutter. The latest, [20 March 1685](texts/1685-03-20/cipher.txt), gives
+`que no s a [9] me n ta el` against the margin’s *[qu]e nos aumenta el*; the
+earliest is [7 October 1682](texts/1682-10-07/cipher.txt). Across these five,
+156 of 284 assigned tokens can be aligned to legible margin text, and 132 of the
+156 agree. Six dated samples show this table in use on each of those dates
+between **7 October 1682** and **20 March 1685**. They do not show what Madrid
+used between them, or after March 1685.
 
 The Spanish embassy office in Venice already deciphered these passages in
-separate inserts or left-margin notes. The contribution here is the first
-reconstruction of the 1682–85 numeric cipher table — succeeding the
-[1681–82 Borgomanero table](../borgomanero1681/NOTES.md) retired between June
-and October 1682 — and its verification across six held-out dispatches spanning
-Parts 2 and 3 of BNE [MSS/7945][bne-card]. The six comparison texts are
-**decoded, not read**.
+separate inserts or left-margin notes. The contribution here is a partial
+reconstruction of the numeric cipher table, which follows the
+[1681–82 Borgomanero table](../borgomanero1681/NOTES.md) last seen in June
+1682, and a test of it on six held-out dispatches from Parts 2 and 3 of BNE
+[MSS/7945][bne-card]. No earlier reconstruction was found
+([Prior art](#prior-art)). The six comparison texts are **decoded, not read**.
 
 ## How the table was obtained
 
@@ -67,10 +76,10 @@ The cipher is a classic late-17th-century Spanish Crown numeric nomenclator
 arranged in alphabetical syllable rows, using horizontal strikethrough bars
 (`-`) to separate parallel syllable series:
 
-| Band / Feature | Confirmed Structure | Examples |
+| Band / Feature | Structure | Examples |
 |---|---|---|
 | **Letters & homophones** | 1- and 2-digit plain/barred | `10`/`5-`/`32-`=`a`, `11`/`31-`=`b`, `9`=`u` (expanded), `21`/`21-`=`n`, `16-`/`26`=`s`, `17-`/`25`=`r`, `30`/`12-`=`y` |
-| **D-/G-rows (barred 40s)** | Expanded from Part 3 | `41-`=`da`, `44-`=`do`, `46-`=`ga` (confirmed across `425R`, `437R`, `481R`) |
+| **D-/G-rows (barred 40s)** | Expanded from Part 3 | `41-`=`da`, `44-`=`do`, `46-`=`ga` (post-freeze, from `425R`, `437R`, `481R`) |
 | **L-row (barred 50s)** | `51-`–`54-` | `51-`=`la`, `52-`=`le`, `53-`=`li`, `54-`=`lo` |
 | **M-row (plain 50s–60)** | `56`–`58`, `60` | `56`=`ma`, `57`=`me`, `58`=`mi`, `60`=`mu` |
 | **N-row (barred 50s)** | `56-`, `59-` | `56-`=`na` (expanded), `59-`=`no` (often confused with `54-`=`lo` under a bar) |
@@ -83,8 +92,9 @@ arranged in alphabetical syllable rows, using horizontal strikethrough bars
 | **Nulls / framing markers** | `3`, `300`, `500`, `600`, `800`, `900` (+ variants) | Appear at block open/close and occasionally mid-passage (`345R L14` `500`, `351L L01` `300`). |
 
 Digit `7` is written by this scribe as a sharp right-pointing chevron `>`.
-Double-chevron `>>-` is literally `77-` and decodes 100% consistently to
-`es`/`ex` across all five training dispatches (18/18 tokens) and held-outs.
+Double-chevron `>>-` is literally `77-` and stands for `es`/`ex` in all 18 of
+its training tokens. On the held-out dates it agrees with the office text in 5
+of the 6 tokens that can be checked.
 
 ## What transferred (six held-out dispatches, 1682–85)
 
@@ -92,23 +102,74 @@ All six held-out ciphertexts were decoded mechanically with
 [scripts/decode.py](scripts/decode.py) using the **unchanged frozen 1683
 training table** (`data/table_medinaceli_1682.tsv`), in both full and
 recurring-only modes. Each date links its cipher transcription, office
-comparison text, and mechanical decode outputs:
+comparison text, and mechanical decode outputs. The two percentage columns are
+coverage: the share of tokens that receive any value. The agreement column
+counts how many of those values match the office text:
 
-| Dispatch date | BNE MSS/7945 part & folios (scans) | Full table assigned (%) | Recurring-only assigned (%) | Unknown tokens (unique) | Office comparison |
-|---|---|---:|---:|---:|---|
-| [1682-10-07](texts/1682-10-07/) | Part 2, f. 294r–v (292R–293L) | **83.05%** (98/118) | 71.19% (84/118) | 20 (16) | Continuous Spanish matching left margin (*liga defensiva*, *positura de las cosas*) |
-| [1683-11-18](texts/1683-11-18/) | Part 2, f. 387r–v (385R–386L) | **89.16%** (74/83) | 75.90% (63/83) | 9 (9) | Continuous Spanish matching left margin (*Milan*, *Mantua*, *Polonia*, *Turco*) |
-| [1684-02-24](texts/1684-02-24/) | Part 2, f. 405r–v → f. 406r (403R–404R) | **82.56%** (142/172) | 70.35% (121/172) | 30 (25) | Continuous Spanish matching full *Descifrado* (*Armamento maritimo de essa Rep.ca*) |
-| [1684-06-01](texts/1684-06-01/) | Part 3, f. 425r–v (425R–426L) | **54.17%** (13/24) | 41.67% (10/24) | 11 (11) | Short 24-token block heavy on 3-digit names; matches margin (*incluirse ... en la liga ... y esta Rep.ca*) |
-| [1684-08-24](texts/1684-08-24/) | Part 3, f. 437r–v (437R–438L) | **74.29%** (52/70) | 61.43% (43/70) | 18 (15) | Matches margin (*a la liga ... esperanzas que da ... esta Rep.ca ... zelo y azierto*) |
-| [1685-03-20](texts/1685-03-20/) | Part 3, f. 481r–v (481R–482L) | **68.12%** (47/69) | 57.97% (40/69) | 22 (21) | Matches margin (*sido tan azelerada que nos aumenta el cuidado ... en Paris ... a sus*) |
+| Dispatch date | BNE MSS/7945 part & folios (scans) | Full table assigned (%) | Recurring-only assigned (%) | Unknown tokens (unique) | Agreement with office text (full table) | Office comparison |
+|---|---|---:|---:|---:|---|---|
+| [1682-10-07](texts/1682-10-07/) | Part 2, f. 294r–v (292R–293L) | **83.05%** (98/118) | 71.19% (84/118) | 20 (16) | 43 agree, 5 differ, 50 not alignable: 89.58% of 48 checked, 43.88% of assigned | Clipped left margin (*la liga*, *[l]a sazon*, *que fomente [es]ta materia*) |
+| [1683-11-18](texts/1683-11-18/) | Part 2, f. 387r–v (385R–386L) | **89.16%** (74/83) | 75.90% (63/83) | 9 (9) | 33 agree, 1 differs, 40 not alignable: 97.06% of 34 checked, 44.59% of assigned | Clipped left margin (*essa Rep.ca*, *en Milan*, *Mantua*, *Polonia*, *el Turco*) |
+| [1684-02-24](texts/1684-02-24/) | Part 2, f. 405r–v → f. 406r (403R–404R) | **82.56%** (142/172) | 70.35% (121/172) | 30 (25) | **118 agree, 23 differ, 1 unclear: 83.10% of assigned** (83.69% of 141 checked) | Full *Descifrado* on f. 406r (*el Armam.to Maritimo de essa Rep.ca*) |
+| [1684-06-01](texts/1684-06-01/) | Part 3, f. 425r–v (425R–426L) | **54.17%** (13/24) | 41.67% (10/24) | 11 (11) | 6 agree, 3 differ, 4 not alignable: 66.67% of 9 checked, 46.15% of assigned | Short 24-token block heavy on 3-digit names; clipped left margin (*incluirse ... la liga ... y esta Rep.ca*) |
+| [1684-08-24](texts/1684-08-24/) | Part 3, f. 437r–v (437R–438L) | **74.29%** (52/70) | 61.43% (43/70) | 18 (15) | 27 agree, 4 differ, 21 not alignable: 87.10% of 31 checked, 51.92% of assigned | Clipped left margin (*a la liga ... cortas es[pe]ranzas que da ... esta Rep.ca*) |
+| [1685-03-20](texts/1685-03-20/) | Part 3, f. 481r–v (481R–482L) | **68.12%** (47/69) | 57.97% (40/69) | 22 (21) | 23 agree, 11 differ, 13 not alignable: 67.65% of 34 checked, 48.94% of assigned | Clipped left margin (*tan azelerada ... nos aumenta el ... Paris quien ... a sus*) |
 
-This resolves the transition noted in
+This narrows the transition noted in
 [borgomanero1681](../borgomanero1681/NOTES.md): Madrid still used the mixed
-1681 Borgomanero cipher on 9 June 1682 (f. 264r–v), had switched to this
-numeric cipher by **7 October 1682** (f. 294r–v), and kept using the exact same
-key uninterruptedly through at least **20 March 1685** (f. 481r–v; [Part 3
-viewer][bne-p3]).
+1681 Borgomanero cipher on 9 June 1682 (f. 264r–v) and used this numeric cipher
+on **7 October 1682** (f. 294r–v). The same table still fits on **20 March
+1685** (f. 481r–v; [Part 3 viewer][bne-p3]), and on the four sampled dates in
+between. Letters between the six samples were not tested.
+
+## Agreement with the office text
+
+[data/office_slots_heldout.tsv](data/office_slots_heldout.tsv) aligns every
+cipher token of the six held-out dispatches by hand to the office letters it
+stands for. [scripts/agreement.py](scripts/agreement.py) decodes each token
+with the frozen table, compares the value with its office letters, and writes
+[data/agreement_heldout.tsv](data/agreement_heldout.tsv), one row per token.
+
+| Dispatch | Tokens | Assigned | Agree | Disagree | Unclear | Agree / checked | Agree / assigned |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1682-10-07 | 118 | 98 | 43 | 5 | 50 | 89.58% | 43.88% |
+| 1683-11-18 | 83 | 74 | 33 | 1 | 40 | 97.06% | 44.59% |
+| 1684-02-24 | 172 | 142 | 118 | 23 | 1 | 83.69% | 83.10% |
+| 1684-06-01 | 24 | 13 | 6 | 3 | 4 | 66.67% | 46.15% |
+| 1684-08-24 | 70 | 52 | 27 | 4 | 21 | 87.10% | 51.92% |
+| 1685-03-20 | 69 | 47 | 23 | 11 | 13 | 67.65% | 48.94% |
+| All six | 536 | 426 | 250 | 47 | 129 | 84.18% | 58.69% |
+
+*Checked* is agree plus disagree. *Unclear* tokens are counted in neither: the
+office text there is lost in the gutter, doubtful in
+`period.txt`, or worded differently from the cipher. Only 24 February 1684 has
+a complete office text, so its 83.10% is the figure to rely on. The margin
+dates rest on 9 to 48 checked tokens each, and their checked tokens are the
+ones beside legible margin words.
+
+The comparison ignores case and punctuation, treats `u`/`v` and `c`/`z` as one
+letter and `ss` as `s`, and accepts an office abbreviation either way
+(`Armam.to` for *arma me n to*). A null agrees only where the office text has
+nothing. Nothing else is forgiven: `82-` = *que* standing for the *qu* of
+*quien* counts as a disagreement.
+
+Values that disagree more than once:
+
+| Sign | Frozen value | Office text has | Where |
+|---|---|---|---|
+| `59-` | *no* | *lo* | `403R` L04, L10, L11; `292R` L15 |
+| `>` | *si* | *i* (*respond-i-do*, *romp-i-miento*, *qu-i-en*) | `403R` L06, L07; `481R` L06 |
+| `70-` | *o* | *tu* (*lentitud*, *Mantua*, *pos[i]tura*) | `403R` L17; `385R` L13; `292R` L10 |
+| `38` | *ci* | *vi*/*ui* (*Visto*, *deuian*) | `403R` L04, L10, L14 |
+| `69` | *po* | *so* (*solo*, *discurso*) | `403R` L11, L14 |
+| `68` | *si* | *ti* (*Maritimo*, *lentitud*) | `403R` L16, L17 |
+| `66` | *sa* | *ta* or *s* (*esta*) | `425R` L03; `437R` L05, L06 |
+| `219-` | null | *Rey* | `403R` L05; `425R` L03 |
+
+`38` also agrees as *ci* three lines from where it fails (*Conocido*, `403R`
+L09), so the transcription of that sign, not only its value, needs checking.
+`68` and `66` are the bar-drop cases listed under Transcription doubts. The
+frozen table is left as built; none of these is corrected in it.
 
 ## Transcription doubts
 
@@ -145,7 +206,8 @@ for dir in texts/*; do
     --input "$dir/cipher.txt" --mode recurring --out "$out/${d}_rec.txt" >/dev/null
   cmp "$out/${d}_rec.txt" "$dir/mechanical_recurring.txt"
 done
-echo "Frozen table, expanded table, and all 12 mechanical outputs match."
+python3 scripts/agreement.py --check
+echo "Frozen table, expanded table, all 12 mechanical outputs and the agreement table match."
 ```
 
 [scripts/decode.py](scripts/decode.py) preserves `{clear: ...}` inline Spanish
@@ -160,25 +222,63 @@ unassigned or unresolved signs as `[SIGN]`.
   remain unassigned under the frozen 1683 table (mostly unseen 3-digit
   nomenclator entries and rare 2-digit syllables, 31 of which are catalogued in
   the separate expanded table).
+- **Wrong values.** 47 assigned tokens disagree with the office text, 23 of
+  them on `403R`. The repeated ones are tabled under Agreement with the office
+  text.
 - **Illegible / gutter-clipped margins.** Five of the six held-out comparisons
   rely on left-margin office notes clipped along the inner binding gutter
-  (`292R`, `385R`, `425R`, `437R`, `481R`). Only `403R` has a full standalone
-  *Descifrado* sheet (`404R`).
+  (`292R`, `385R`, `425R`, `437R`, `481R`), and 128 of their 284 assigned
+  tokens cannot be checked. Only `403R` has a full standalone *Descifrado*
+  sheet (`404R`). Two margin readings in `period.txt` do not fit the decode and
+  need a recheck against the images: `437R` M08 (*delo q.e auiso*) and `481R`
+  M08 (*tragese*).
 - **Workable.** Spot-check `54-`/`59-`, `19` (`e` vs `l`), and `68`/`68-` bar
   drops against additional MSS/7945 letters (such as `300R–301L` and
   `323R–324L`), and check the rest of Part 3 after March 1685 for the
   retirement date of this key.
 - **No official key sheet.** No archival key chart or official Madrid cipher
-  designation has yet been matched to this table.
+  designation has yet been matched to this table. The general keys of Carlos
+  II’s reign catalogued by Devos (Cg.51–Cg.53) and the BRAH 9/15 keys on DECODE
+  have not been compared with it.
 
 ## Escalation
 
 - [x] siblings - Compared six held-out dispatches across 1682–85 against five 1683 training pairs in MSS/7945.
 - [x] clear-pages - Located the five 1683 *Descifrado* sheets, the Feb 1684 *Descifrado*, and five left-margin office summaries.
-- [ ] known-keys - No matching official Madrid key sheet has yet been located.
-- [ ] print - No exhaustive print/calendar search or historical priority claim.
+- [ ] known-keys - No matching official Madrid key sheet has yet been located. Devos’s general keys for Carlos II (Cg.51–Cg.53, listed on Cryptiana) and the BRAH 9/15 keys on DECODE are untried.
+- [x] print - Searched DECODE, Tomokiyo’s Cryptiana, Lasry’s GL.htm, Klausis Krypto Kolumne, the BNE inventory and catalogue, the Villagarcía scholarship and Google Books on 20 Dec 2026; no decipherment, key or printed edition found. HathiTrust was not reachable (see Prior art).
 - [x] key-rebuild - Rebuilt the 170-sign frozen table and 201-sign expanded table deterministically.
 - [x] retry - Applied the frozen 1683 table to Part 3 dispatches (Jun 1684, Aug 1684, Mar 1685) once scans were obtained locally.
+
+## Prior art
+
+Searched on 20 December 2026 for a modern decipherment, a reconstruction of the
+key, or a printed edition or calendar of this correspondence. None was found.
+The Venice office’s own *Descifrado* sheets and margins remain the only earlier
+reading.
+
+| Source | Query | Result |
+|---|---|---|
+| [DECODE](https://de-crypt.org/decrypt-web/) public record search (10,106 records) | `Medinaceli`, `MSS/7945`, `Villagarcía`, `Villagarcia`, `Venecia`, `Carlos II` | 0 hits each |
+| DECODE | `7945` | 1 hit, unrelated (record ID 7945, a 1733 British Library item) |
+| DECODE | `Venice`, `Venezia`; years `1682`–`1685`; `Biblioteca Nacional de España`, `BNE`, `Spain`, `Mendoza` | No record from the Venice embassy or from BNE MSS/7938–7957. Nearest: Ronquillo to Fuenmayor, 1676–78, Brussels AGR (records 974–984, 1001) |
+| Tomokiyo, Cryptiana: [index](http://cryptiana.web.fc2.com/code/crypto.htm) and [Spanish ciphers, 17th century](http://cryptiana.web.fc2.com/code/spanish4.htm) | pages read for Medinaceli, Villagarcía, Venice embassy, MSS 7938–7957 | No mention. The page lists surviving general keys of Carlos II’s reign after Devos (Cg.51 of 1676, Cg.52 of 1675–1689, Cg.53); none is tied there to Venice |
+| Lasry, [GL.htm](https://cryptiana.web.fc2.com/code/GL.htm) | page read | Spanish entries run 1497–1597 only |
+| [Klausis Krypto Kolumne](https://scienceblogs.de/klausis-krypto-kolumne/) | site search `Medinaceli`, `Villagarcia` | No posts |
+| BNE *Inventario general de manuscritos*, vol. XII, entry 7938–7957 | entry read in excerpt | “Correspondencia diplomática … Años 1672-1705. Son copias.” No edition note and no mention of cipher |
+| [BNE catalogue](https://catalogo.bne.es/) | `"Mss/7945"` | 1 record (*Correspondencia diplomática de Antonio de Mendoza Caamaño y Sotomayor. Tomo 8*); results list only, no edition note |
+| J. C. Rodríguez Pérez, *Las embajadas italianas del Marqués de Villagarcía: correspondencia y noticias durante el periodo Genovés (1672-1677)*, thesis, Universidad Complutense de Madrid, 2019 | abstract; and his “Noticias de papel” (2 pp., read in full) | Covers Genoa, 1672–77. No cipher discussion and no edition in what was read |
+| M. del P. Mesa Coronado, “El arduo camino de una liga contra Luis XIV: la imagen de la república de Venecia en la diplomacia española (1677-1691)”, in *Los caminos de la Historia Moderna*, Santiago de Compostela, 2023, pp. 143–150 | abstract | No cipher mentioned |
+| J. Sánchez García de la Cruz, chapter in *La Casa de Medinaceli: entre la república de los grandes y el cambio dinástico (1671-1711)*, Napoli, 2024, pp. 69–89; and “El sitio de Luxemburgo ¿causa de la caída de un primer ministro (1682-1684)?”, *Cuadernos Dieciochistas* 25 (2024) | volume read in full; article abstract | Cites Villagarcía letters from AHN, Estado, Libro 176, not MSS/7945. No cipher discussion |
+| Google Books | `"Villagarcía" "Medinaceli" Venecia 1683 cifra` | Nothing on MSS/7945. One near miss: the 1922 catalogue of the ducal Medinaceli archive, for 1687–1708 |
+| Internet Archive | metadata search, Villagarcía / Medinaceli / Venecia | 0 hits; full-text results could not be read |
+| HathiTrust | full-text search | Not reachable (403) |
+
+Not checked: the full text of the Rodríguez Pérez thesis and of Mesa Coronado’s
+chapter; HathiTrust and Internet Archive full text; the full BNE catalogue
+record; and the undated seventeenth-century Spanish keys on DECODE from BRAH
+9/15 (records 9815–9832, 9486). Whether this table is one of Devos’s general
+keys, Cg.52 in particular, is untested and belongs under `known-keys`.
 
 ## Prior work and credit
 
@@ -191,8 +291,9 @@ terms][bne-use]; no private order was involved and no images are redistributed.
 claim [#2735](https://github.com/dbourdeau/cyphersolver/issues/2735) using
 OpenAI Codex (archival catalogue check, claim filing, and Part 2 dispatch-date
 verification) and Google Gemini (transcriptions, alignments, deterministic
-decoding, Part 3 continuity check, and pipeline verification). Transcriptions
-and alignments are AI-assisted and documented in [WORKLOG.md](WORKLOG.md).
+decoding, Part 3 check, and pipeline verification) and Anthropic Claude
+(token-level agreement with the office text and the prior-art search).
+Transcriptions and alignments are AI-assisted and documented in [WORKLOG.md](WORKLOG.md).
 
 Held out means excluded from table fitting: `403R` was transcribed before
 opening `404R`, and Part 3 (`425R`, `437R`, `481R`) was obtained and decoded
