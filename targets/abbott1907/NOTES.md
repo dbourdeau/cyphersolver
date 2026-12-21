@@ -23,7 +23,7 @@ All three cards were previously analysed by `pavuk` in `JOPPA5/hcsolve` (`cipher
 - `M. & L.` (7204 L03 w3–w4) - read: `L. K.`; checked: image, decode (`hcsolve` read `N. & L.`, but the formula matches `M. L.` = `L. K.` [Love & Kisses] on sister cards 7200 and 7203).
 
 ## Remaining gaps
-- `7204 L03 w1 (yef -> xde)` — 3-letter cursive group does not yield a standard English word under Caesar -1; possibly an abbreviation or miswritten letter (blocker: unclear).
+- `7204 L03 w1 (yef -> xde)` — 3-letter cursive group does not yield a standard English word under Caesar -1; possibly an abbreviation or miswritten letter (blocker: illegible).
 
 ## Escalation
 - **Same-key siblings**: Consolidated all three catalogued cards (`7200`, `7203`, `7204`) into one target; additional W. Abbott cards exist in `JOPPA5/hcsolve` (`hcp-1386..1407`).

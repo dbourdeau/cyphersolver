@@ -223,7 +223,13 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "57 of 58 cipher words read across the 3 cards (19/19 on 7200, 21/21 on 7203, 17/18 on 7204); all 180 letters mechanically reproduced by replay.py.",
-    "gaps": "1 unresolved 3-letter group (yef -> xde) on card 7204 L03 w1.",
+    "gaps": [
+      {
+        "item": "7204 L03 w1 (yef -> xde)",
+        "blocker": "illegible",
+        "detail": "3-letter cursive group yields literal xde under Caesar -1; left unresolved in agreement with JOPPA5/hcsolve."
+      }
+    ],
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
