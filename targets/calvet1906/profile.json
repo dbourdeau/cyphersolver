@@ -64,12 +64,14 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no"
+      "exists": "online",
+      "where": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1448/NOTES.md",
+      "used": false
     },
     "inputs": [
       "images"
     ],
-    "attack": "ciphertext-only",
+    "attack": "published key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
       "gemini-3-pro"
@@ -113,8 +115,8 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "first_break": true,
+    "method": "read from existing decipherment",
+    "first_break": false,
     "fraction_read": 0.983,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
@@ -127,10 +129,27 @@
     "provenance": "contributed",
     "credits": [
       {
+        "who": "pavuk",
+        "role": "prior solution",
+        "date": "2026-10-30",
+        "note": "Found the key, read most of the text, and corrected the address to Mlle A. Calvet in JOPPA5/hcsolve (ciphers/hcp-1448/NOTES.md)."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "date": "2026-10-30",
+        "note": "Prior key and reading in JOPPA5/hcsolve (ciphers/hcp-1448/NOTES.md)."
+      },
+      {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-20",
-        "note": "First break of HCPortal 1448 (1..5 vowel + 6..9 l/m/n/r substitution), full 9-line transcription, recipient correction (Mlle A. Calvet), and historical identification of the 26 June 1906 6:30 a.m. Circuit de la Sarthe Grand Prix eyewitness account, with AI assistance (Gemini)."
+        "note": "Full sign-by-sign transcription, mechanical replay, and reading of the faint lower roadway lines (lines 6-8 and the end), with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 7190."
       }
     ],
     "texts": [
