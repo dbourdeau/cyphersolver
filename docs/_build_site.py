@@ -22,7 +22,7 @@ ICONS = ('<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n')
 # stamped on the stylesheet and scripts: a hash of their content, so an edit reaches browsers without a bump and a
 # rebuild with no CSS or JS change rewrites no page
-VERSION = hashlib.sha1(b''.join((HERE / f).read_bytes().replace(b'\r\n', b'\n') for f in ('style.css', 'site.js', 'zoom.js', 'solve-replay.js', 'home.js'))).hexdigest()[:8]
+VERSION = hashlib.sha1(b''.join((HERE / f).read_bytes().replace(b'\r\n', b'\n') for f in ('style.css', 'fonts.css', 'masthead.css', 'interior.css', 'openings.css', 'exhibit/exhibit.css', 'site.js', 'zoom.js', 'solve-replay.js', 'home.js'))).hexdigest()[:8]
 SITE = 'Cyphersolver'
 REPO = 'https://github.com/dbourdeau/cyphersolver'
 
@@ -100,7 +100,7 @@ def normalise(s):
         r = re.sub(r'</?ul class="findings">|</ul>|<div class="more" hidden>|</div>|'
                    r'<button class="showmore".*?</button>', ' ', r, flags=re.S)
         return r
-    s = FINDINGS_REGION.sub(fold, s)
+    s = FINDINGS_REGION.sub(fold, OP.unwrap(s))
     s = re.sub(r'<time class="fdate"[^>]*>.*?</time>', '', s, flags=re.S)   # inserted flush, remove flush
     s = re.sub(r'<p class="meta">.*?</p>', ' ', s, count=1, flags=re.S)     # the hero dateline only: some pages
                                                                            # use .meta again in the body for notes
@@ -177,12 +177,11 @@ def stamp_finding(li):
 
 # The manifest (PAGES, one entry per write-up; IMAGES, the lead figures) is data and lives in _manifest.py.
 from _manifest import PAGES, IMAGES
-try: BACKDROPS = json.loads((HERE / '_hero_backdrops.json').read_text(encoding='utf-8'))
-except FileNotFoundError: BACKDROPS = {}
 
 SURVEYS = ('solved', 'highlights', 'top25', 'ljs51corpus')
 # Keep redirect aliases in PAGES for the ledger and link checks.
 LISTED_WRITEUPS = [p for p in PAGES if p['slug'] != 'ljs51-cipher-63v-1']
+N_WRITEUPS = sum(p['slug'] not in SURVEYS for p in LISTED_WRITEUPS)      # the one public count of write-ups: a survey is not one
 # Outcome method (George Lasry's categories, _methods.py): a page whose target has a profile with outcome.method
 # takes its badge, colour, seal and byline verb from the profile, so the hand-typed st/stt above only stand for
 # surveys, famous targets and pages without a classified profile.  p['method'] / p['extent'] drive the filters.
@@ -270,6 +269,8 @@ attach_methods()
 
 # Credits (_credits.py): who besides the project contributed to each page's target(s), from profile outcome.credits.
 import _credits as CR
+import _openings as OP    # the first screen of a write-up
+import _themes as TH      # the curated collections of writeups.html
 CONTRIB = CR.registry()
 PROFILES = CR.load_all()
 def attach_credits():
@@ -556,7 +557,7 @@ def write_menu():
     groups = ''.join(f'<li><a href="writeups.html#kind={key}"><i class="dot {cls}" aria-hidden="true"></i>'
                      f'<b>{name}</b><b class="sh">{NAV_SHORT.get(key, name)}</b><span class="n">{n}</span></a></li>' for key, name, cls, pred in GROUPS if (n := sum(1 for p in LISTED_WRITEUPS if pred(p))))
     menu = dict(groups=f'<div class="grp latest"><h4>Latest</h4><ul>{lis}</ul></div><div class="grp outc"><h4>By outcome</h4><ul>{groups}</ul></div>',
-                all=f'All {len(LISTED_WRITEUPS)} write-ups, with filters \u2192')
+                all=f'All {N_WRITEUPS:,} write-ups, with filters \u2192')
     (HERE / 'menu.json').write_text(json.dumps(menu, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 def nav_html(current):
@@ -992,15 +993,27 @@ def readme_glance():
     if new != text: p.write_text(new, encoding='utf-8', newline='\n')
     return len(counts)
 
+def collections_html(sets):
+    """The curated collections (_themes.py) as cards above the full list; each filters it (site.js, #set=<key>)."""
+    out = []
+    for key, title, line, slugs in sets:
+        im = next((IMAGES[k][0] for k in slugs if IMAGES.get(k)), None)
+        pic = f'<img class="thumb" src="{im}" alt="" loading="lazy">' if im else ''
+        out.append(f'<a class="coll" href="#set={key}" data-set="{key}" data-name="{html.escape(plain(title), quote=True)}">{pic}<b>{title}</b><span>{line}</span><small>{len(slugs)} write-ups</small></a>')
+    return '<section class="colls" id="collections" aria-label="Collections">\n' + '\n'.join(out) + '\n</section>\n\n'
+
 def writeups_html():
     # data-q carries only what the row does not show (the menu label and the place): site.js searches the row's own
     # text as well, so the title and blurb are not written twice (355 kB of the page before 14 Nov 2026)
     def q(*parts): return html.escape(plain(' '.join(parts)).lower(), quote=True)
+    sets = TH.build([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], M.CT); in_set = {}
+    for key, _, _, slugs in sets:
+        for k in slugs: in_set.setdefault(k, []).append(key)
     rows = []
     for p in sorted(LISTED_WRITEUPS, key=lambda p: p['y']):
         by = ' '.join(sorted({c['who'] for c in p.get('credits') or [] if c.get('who') in CONTRIB}))
         rows.append(f'<li data-kind="{kind_of(p)}" data-extent="{p.get("extent") or ""}" data-century="{century_of(p["y"])}" data-src="page" data-by="{by}" '
-                    f'data-lang="{langs_of(p.get("folders") or [])}" '
+                    f'data-lang="{langs_of(p.get("folders") or [])}" ' + (f'data-set="{" ".join(in_set[p["slug"]])}" ' if p['slug'] in in_set else '') +
                     f'data-q="{q(p["label"], p["place"])}">'
                     f'<a href="{p["slug"]}.html"><span class="st {p["st"]}">{p["stt"]}</span>'
                     f'<span class="t">{avatars_html(p["slug"])}{p["title"]}</span>{when_html(p, cls="dt")}<span class="yr">{p["year"]}</span>'
@@ -1032,18 +1045,17 @@ def writeups_html():
     return (
         '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-        f'<title>All write-ups &mdash; {len(rows)} ciphers by outcome and date, and {len(nrows)} results still in the notes</title>\n'
+        f'<title>All write-ups &mdash; {N_WRITEUPS:,} ciphers by outcome and date, and {len(nrows)} results still in the notes</title>\n'
         f'<meta name="description" content="Every write-up on the site, filterable by method, extent, language, century and text, followed by the '
         f'results that exist only as notes in the repository: read, explained, attempted or waiting on an archive.">\n'
         f'<link rel="stylesheet" href="style.css?v={VERSION}">\n</head>\n<body id="top">\n<!-- site:nav -->\n\n'
         '<section class="hero">\n'
-        f'  <p class="kicker">Index &middot; {len(rows)} write-ups &middot; {len(nrows)} results only in the notes</p>\n'
+        f'  <p class="kicker">Index &middot; {N_WRITEUPS:,} write-ups &middot; {len(nrows)} results only in the notes</p>\n'
         '  <h1>Every write-up</h1>\n'
-        '  <p class="sub">Each cipher this site has worked on, in date order, with its outcome. Filter by method, extent, language or century, or search '
-        'the titles and summaries. The second list is work that exists only as notes in the repository: results not yet written up, '
-        'attempts closed from the evidence, and items waiting on an archive.</p>\n'
-        '  <div class="jump"><a href="#pages">Write-ups</a><a href="#notes">Only in the notes</a><a href="catalogue.html">Catalogue</a></div>\n'
+        '  <p class="sub">Start with a collection, or go through every cipher this site has worked on, in date order.</p>\n'
+        '  <div class="jump"><a href="#collections">Collections</a><a href="#pages">Write-ups</a><a href="#notes">Only in the notes</a><a href="catalogue.html">Catalogue</a></div>\n'
         '  <p class="meta">Daniel Bourdeau</p>\n</section>\n\n<main>\n\n'
+        + collections_html(sets) +
         '<div class="cfilters" role="search">\n'
         '  <input id="wq" type="search" placeholder="Search: titles, places, summaries&hellip;" aria-label="Search the write-ups">\n'
         f'  {dropdown("Method", facet("kind", "Method", KINDS, '<a class="gl" href="glossary.html">what these mean</a>'), "kind")}\n'
@@ -1253,9 +1265,9 @@ def catintro_html():
     es = json.loads((HERE.parent / 'catalogue.json').read_text(encoding='utf-8'))['entries']
     op = [e for e in es if C.is_open(e)]
     ys = [e['year'] for e in op if isinstance(e.get('year'), int)]
-    seen = sum(1 for e in op if 'image' in str(e.get('seen')) or e.get('seen') == 'viewed')
+    seen = sum(map(C.seen_image, op))
     return (f'<!-- catintro:start -->\n<p>{len(op):,} undeciphered letters, messages and series from {min(ys)} to {max(ys)}. '
-            f'Entries link to their sources and carry the available shelfmarks and checks. {seen} have been looked at on the image.</p>\n<!-- catintro:end -->')
+            f'Entries link to their sources and carry the available shelfmarks and checks. {seen:,} have been looked at on the image.</p>\n<!-- catintro:end -->')
 
 
 def cattop_html(n=6):
@@ -1365,7 +1377,7 @@ def card_html(p):
     thumb = f'    <img class="thumb" src="{src}" alt="" loading="lazy">\n' if src else ''
     return (f'  <a class="card{" hasthumb" if src else ""}" href="{p["slug"]}.html">\n' + thumb +
             f'    <div class="eyebrow"><span>{p["place"]} &middot; {p["year"]}</span><span class="st {p["st"]}">{p["stt"]}</span></div>\n'
-            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{p["quote"]}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
+            f'    <h3>{p["title"]}</h3>\n    <p>{p["blurb"]}</p>\n    <p class="quote">{OP.card_line(p)}</p>\n    {avatars_html(p["slug"])}<span class="go">read &rarr;</span>\n  </a>\n')
 
 PORTRAITS = json.loads((HERE / '_portraits.json').read_text(encoding='utf-8')) if (HERE / '_portraits.json').exists() else {}
 # entries with no image are names only: the atlas shows them as a lettered circle, the pages and cards leave them out
@@ -1433,7 +1445,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
     m, items = FINDINGS_LIST.search(s), findings_items(FINDINGS_PAGE.read_text(encoding='utf-8'))
     if not m or not items: return s
     head = ('<ul class="findings">\n' + '\n'.join(li.replace('<li>', '<li data-mirror>', 1) for li in items[:n]) + '\n</ul>\n'
-            f'<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups &rarr;</a></p>')
+            f'<p class="allws"><a href="writeups.html">All {N_WRITEUPS:,} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
 FEATURED = ['perf844', 'barocci122', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # four project findings and three contributed
@@ -1784,6 +1796,7 @@ def process(path):
     slug = path.stem
     s = path.read_text(encoding='utf-8')
     if s.startswith('﻿'): s = s[1:]
+    s = OP.unwrap(s)
     rec = page_dates(slug, s)
     page = next((p for p in PAGES if p['slug'] == slug), None)
     if page and '<section class="hero">' not in s:
@@ -1819,7 +1832,7 @@ def process(path):
     # lead figure: pages that have an image in the manifest but no figure of their own get one after the contents strip
     im = IMAGES.get(slug)
     s = re.sub(r'<figure class="lead">.*?</figure>\n?', '', s, flags=re.S)
-    if im and '<figure' not in s:
+    if im and '<figure' not in s and (page is None or slug in SURVEYS):      # a write-up's own is in its opening (_openings.py)
         cap = im[1] + (f'. {im[2]}.' if im[2] else '.')
         fig = f'<figure class="lead"><img src="{im[0]}" alt="{im[1]}"><figcaption>{cap}</figcaption></figure>\n'
         if '<nav class="toc"' in s:
@@ -1868,13 +1881,9 @@ def process(path):
         if fig:
             anchor = r'(<section class="hero">.*?<p class="meta">.*?</p>(?:\n<p class="outcome">.*?</p><!-- /outcome -->)?(?:\n<p class="credits">.*?</p><!-- /credits -->)?)'
             s = re.sub(anchor, lambda m: m.group(1) + '\n' + fig + '<!-- /mapsnip -->', s, count=1, flags=re.S)
-    # the lead figure lies faintly under the right of the hero, as the home page's manuscript lies under its own
-    # (style.css .hero-ms); pages with no lead figure keep the plain hero
+    # the faint backdrop and the wax seal of the hero before 21 Dec 2026: _openings.py shows the page itself and says the outcome
     s = re.sub(r'\n?<div class="hero-ms"[^>]*>.*?</div><!-- /hero-ms -->', '', s, flags=re.S)
-    lead, tone = IMAGES.get(slug), BACKDROPS.get(slug, {})      # tone: _hero_backdrops.py, how strongly this figure shows
-    if lead and lead[0].lower().endswith(('.jpg', '.jpeg', '.png', '.webp')) and '<section class="hero">' in s and not tone.get('skip'):
-        css = f'--fl:{tone.get("l", 1)};--fd:{tone.get("d", 1)}' + (f';--pos:{tone["pos"]}' if tone.get('pos') else '')
-        s = s.replace('<section class="hero">', f'<section class="hero">\n<div class="hero-ms" aria-hidden="true" style="{css}"><img src="{lead[0]}" alt=""></div><!-- /hero-ms -->', 1)
+    s = re.sub(r'\n?<div class="seal [a-z]+" aria-hidden="true">.*?</div>', '', s)
     # the kicker's last segment names the outcome in older pages; it follows the profile's method now
     if page and page.get('method'):
         s = re.sub(r'(<p class="kicker">.*?)(?:&middot;|·)\s*(?:solved|read|read in part|solved in part|partly read|partly solved|attempted|attempted, open|'
@@ -1883,13 +1892,6 @@ def process(path):
     s = re.sub(r'<meta name="(?:date|last-modified)"[^>]*>\n?', '', s)
     s = s.replace('</head>', f'<meta name="date" content="{rec["first"]}">\n'
                              f'<meta name="last-modified" content="{rec["updated"]}">\n</head>', 1)
-    # the wax seal pressed into a write-up's hero: its outcome, in the colour of its badge
-    s = re.sub(r'\n?<div class="seal [a-z]+" aria-hidden="true">.*?</div>', '', s)
-    if page and page['slug'] not in SURVEYS and '<section class="hero">' in s:
-        word = M.INFO[page['method']][2] if page.get('method') else plain(page['stt']) if len(plain(page['stt'])) <= 14 else verb_of(page)
-        long = ' class="long"' if max(len(w) for w in re.split(r'[\s-]+', word)) > 8 else ''   # smaller type, see style.css
-        seal = f'\n<div class="seal {page["st"]}" aria-hidden="true"><span{long}>{html.escape(word)}</span></div>'
-        s = re.sub(r'(<section class="hero">.*?)(\n</section>)', lambda m: m.group(1) + seal + m.group(2), s, count=1, flags=re.S)
     # "Watch it decipher": a page with docs/reveal/<slug>.json and no reveal of its own gets one, once, right after the h2
     # the data names as its "anchor" (else before the sources); from then on it is ordinary page content
     rv = HERE / 'reveal' / f'{slug}.json'
@@ -1971,10 +1973,10 @@ def process(path):
         cards = ('<!-- cards:start -->\n<h2 id="featured">Featured decipherments</h2>\n<div class="cards featured">\n' + ''.join(card_html(p) for p in feat) + '</div>\n'
                  '<p class="allws"><a href="highlights.html">Twenty favourites: the funny, the historic, the ingenious, the hardest &rarr;</a></p>\n<!-- cards:end -->')
         s = re.sub(r'<!-- catintro:start -->.*?<!-- catintro:end -->', lambda m: catintro_html(), s, flags=re.S)
-        # the hero's entry count follows the catalogue on every build; the rest of the hero's counts come from _build_stats.py
+        # the hero's count of open ciphers follows the catalogue on every build, by the one test (C.is_open); the rest of the hero's counts come from _build_stats.py
         import _catalogue_page as C
-        catalogue_size = len(C.DATA['entries'])
-        s = re.sub(r'(<b>)[\d,]+(</b> catalogue entries)', lambda m: f'{m.group(1)}{catalogue_size:,}{m.group(2)}', s, count=1)
+        n_open = sum(map(C.is_open, C.DATA['entries']))
+        s = re.sub(r'(<b>)[\d,]+(</b>) (?:catalogue entries|open ciphers)', lambda m: f'{m.group(1)}{n_open:,}{m.group(2)} open ciphers', s, count=1)
         s = re.sub(r'<!-- cattop:start -->.*?<!-- cattop:end -->\n?', '', s, flags=re.S)
         s = re.sub(r'(<h2 id="catalogue">.*?)(\n<p><a class="more" href="catalogue\.html")', lambda m: m.group(1) + '\n' + cattop_html().rstrip('\n') + m.group(2), s, count=1, flags=re.S)
         s = re.sub(r'<!-- cards:start -->.*?<!-- cards:end -->', lambda m: cards, s, flags=re.S)
@@ -1991,6 +1993,7 @@ def process(path):
     s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->\n?', '', s, flags=re.S)
     if page and '</main>' in s: s = s.replace('</main>', cite_html(page, rec) + '</main>', 1)
     s = head_tags(slug, s, page, rec)
+    if page and slug not in SURVEYS: s = OP.wrap(s, page, IMAGES.get(slug))
     s = IMG.annotate(s)
     s = protect_text(s)
     if page:
@@ -2022,7 +2025,7 @@ def search_entries():
     for path in sorted(HERE.glob('*.html')):
         slug = path.stem
         if slug in ('catalogue', 'writeups', '404'): continue   # catalogue from catalogue.json below; writeups is a list of the pages
-        s = path.read_text(encoding='utf-8')
+        s = OP.unwrap(path.read_text(encoding='utf-8'))
         s = re.sub(r'<!-- cite:start -->.*?<!-- cite:end -->', ' ', s, flags=re.S)
         s = re.sub(r'<header class="nav">.*?</header>|<div class="search" id="search".*?</div>\n</div>|<footer.*?</footer>|'
                    r'<nav class="toc".*?</nav>', ' ', s, flags=re.S)
@@ -2209,5 +2212,7 @@ if __name__ == '__main__':
     print(f'atlas: {atfiles} write-ups with panel data, {attexts} letters with a text, {atopen} of {atopenall} open letters placed, {atstories} chapters, {atpeople} letters with their own people')
     print('key web: %d keys, %d links, %d tried' % check_keys(meta))
     import _exhibit
-    _exhibit.build(HERE)
+    _exhibit.build(HERE, N_WRITEUPS)
+    import _check_style
+    _check_style.report()
     print('built', ', '.join(done))

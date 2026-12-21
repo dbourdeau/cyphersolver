@@ -6,7 +6,7 @@ from html import unescape
 from pathlib import Path
 
 
-def build(root):
+def build(root, n_writeups=0):
     def read(name):
         return (root / name).read_text(encoding="utf-8")
     def load(name):
@@ -33,7 +33,7 @@ def build(root):
         if not path.is_file():
             continue
         html = read(path)
-        lead = re.search(r'class="hero-ms"[^>]*>\s*<img [^>]*src="([^"]+)"', html)
+        lead = re.search(r'class="op-fig"[^>]*>\s*<img [^>]*src="([^"]+)"', html)
         if lead:
             file = lead[1]
             thumb = "thumbs/" + Path(file).stem + "-480.webp"
@@ -57,7 +57,7 @@ def build(root):
             classes[key] = e["c"]
         if e.get("r"):
             archives[key] = e["r"]
-    data = dict(art=art, pages=pages, names=names, archives=archives, classes=classes,
+    data = dict(writeups=n_writeups, art=art, pages=pages, names=names, archives=archives, classes=classes,
                 labels={k: v[0] for k, v in cat["arch"].items()})
     (root / "exhibit/collection.json").write_text(
         json.dumps(data, ensure_ascii=False, separators=(",", ":"), sort_keys=True), encoding="utf-8")

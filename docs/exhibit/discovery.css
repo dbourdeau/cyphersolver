@@ -1,5 +1,5 @@
 /* Archive exhibition */
-body a.x-feature{display:grid;grid-template-columns:42% 1fr;color:var(--ink);border:1px solid var(--x-rim);background:var(--x-glass);border-radius:9px;overflow:hidden;text-decoration:none;margin:1.4rem 0 2rem}
+body a.x-feature{display:grid;grid-template-columns:42% 1fr;color:var(--ink);border:1px solid var(--x-rim);background:var(--x-glass);border-radius:var(--r-sm);overflow:hidden;text-decoration:none;margin:1.4rem 0 2rem}
 body a.x-feature img{width:100%;height:100%;object-fit:cover;max-height:29rem;mask-image:linear-gradient(90deg,black 80%,transparent)}
 .x-feature>div{padding:clamp(1rem,2.5vw,2.8rem)}
 .x-feature strong{display:block;font:500 clamp(1.6rem,2.65vw,2.55rem)/1.12 var(--display);color:var(--head);margin:.6rem 0}
@@ -9,8 +9,8 @@ body #pages .x-index:not(.x-gallery) :is(.x-cover,.x-divider){display:none}
 body #pages ul.x-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem;list-style:none;padding:0;border:0}
 body #pages .x-gallery li.x-divider{grid-column:1/-1;padding:1.2rem 0 .6rem;display:flex;gap:1rem;align-items:center;font:400 2.5rem/1 var(--display);border-bottom:1px solid var(--x-rim)}
 body #pages .x-gallery li[data-src]{margin:0;padding:0;border:0;content-visibility:auto;contain-intrinsic-block-size:auto 380px}
-body #pages .x-gallery li>a,body .x-grid button.x-tile{display:flex;flex-direction:column;height:100%;align-items:start;width:100%;padding:0 1rem 1.3rem;text-align:left;background:var(--x-glass);border-radius:8px;border:1px solid var(--rule);overflow:hidden;color:var(--ink);text-decoration:none;gap:.65rem;cursor:pointer}
-body #pages .x-gallery li>a:hover,body .x-grid button.x-tile:hover{border-color:var(--gold);box-shadow:0 6px 30px #02081324}
+body #pages .x-gallery li>a,body .x-grid button.x-tile{display:flex;flex-direction:column;height:100%;align-items:start;width:100%;padding:0 1rem 1.3rem;text-align:left;background:var(--x-glass);border-radius:var(--r-sm);border:1px solid var(--rule);overflow:hidden;color:var(--ink);text-decoration:none;gap:.65rem;cursor:pointer}
+body #pages .x-gallery li>a:hover,body .x-grid button.x-tile:hover{border-color:var(--gold);box-shadow:var(--shadow)}
 body #pages .x-gallery li>a .x-cover,body .x-grid .x-tile .x-cover{margin:0 -1rem .4rem;width:calc(100% + 2rem);height:145px;flex-shrink:0}
 body #pages .x-gallery li>a .x-cover img{display:block;width:100%;height:100%;max-width:none;border-radius:0;object-fit:cover}
 body #pages .x-gallery li>a .yr{order:1;display:block;margin:0;font:500 .8rem var(--mono);color:var(--gold)}
@@ -28,7 +28,7 @@ body .x-grid .x-tile strong{font-size:1.28rem}
 .x-difficulty{order:4;margin-top:auto;color:var(--ink2);font:.82rem var(--ui)}
 body #cat .x-quick{display:block;padding:.24rem .55rem;margin:.45rem 0 0;color:var(--gold);font-size:.77rem}
 body dialog.x-drawer{margin:0 0 0 auto;max-height:100dvh;height:100dvh;width:min(100%,31rem);max-width:100%;padding:1.3rem 1.75rem 2rem}
-.x-drawer article>.x-cover{height:205px;margin-bottom:1.5rem;border-radius:5px}
+.x-drawer article>.x-cover{height:205px;margin-bottom:1.5rem;border-radius:var(--r-sm)}
 .x-drawer article>strong{display:block;margin:.8rem 0;font:500 1.8rem/1.16 var(--display);color:var(--head)}
 .x-drawer article p{font:1rem/1.6 var(--ui);overflow-wrap:anywhere}
 .x-drawer article>.x-button{display:inline-block;margin:.25rem .35rem 0 0}
@@ -75,7 +75,7 @@ body dialog.x-drawer{margin:0 0 0 auto;max-height:100dvh;height:100dvh;width:min
   body main .cards.featured.x-editorial .card:first-child :is(p,.eyebrow){color:#f4e9d8}
 }
 body .findings li:has(.x-mini)::before,body .x-mini::before{display:none!important}
-body .x-mini{overflow:hidden;border-radius:4px}
+body .x-mini{overflow:hidden;border-radius:var(--r-xs)}
 .x-orbit svg{position:absolute;inset:0;width:100%;height:100%;stroke:#a2d3e750;fill:none;pointer-events:none}
 .x-podium{margin-bottom:1.25rem}
 body .x-podium a{padding:1.5rem;border:1px solid var(--x-rim);border-top:3px solid var(--gold);background:var(--x-glass);font:1.5rem var(--display);color:var(--head);text-decoration:none}

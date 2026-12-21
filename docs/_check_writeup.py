@@ -595,6 +595,8 @@ def gate(write_baseline=False):
     print(f'gate: {bad} new violation(s); baseline holds ' + ', '.join(f'{c} {len(base.get(c, []))}' for c in cur)
           + f'; {len(drift)} page(s) whose NOTES.md/profile.json changed since their last review (informational: run --reviewed <slug> after re-reading)')
     for s in drift[:40]: print(f'  review needed: {s}')
+    import _check_style
+    bad += _check_style.report()      # corners, shadows, typefaces and colours of the stylesheets
     return 1 if bad else 0
 
 def mark_reviewed(args):

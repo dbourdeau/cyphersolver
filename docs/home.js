@@ -1,4 +1,18 @@
 // Home page controls and shortcuts.
+// The cipher wheel (hero-dial.js, its engine and three.js, about 1.5 MB) stands as a still until it is wanted: on a
+// computer it is fetched once the page has loaded and the browser is idle, on a phone or with data saving on when touched.
+(()=>{
+  const tag=document.getElementById('dial-script'), dial=document.querySelector('.dial');
+  if(!tag||!dial) return;
+  const wheel=dial.querySelector('.wheel');
+  let woken=false;
+  const wake=()=>{ if(woken) return; woken=true; dial.classList.add('live');
+    const s=document.createElement('script'); s.src=tag.getAttribute('src'); document.body.append(s); };
+  wheel.addEventListener('click',wake,{once:true});
+  if(matchMedia('(max-width:760px)').matches || (navigator.connection&&navigator.connection.saveData)) return;
+  const soon=()=>'requestIdleCallback' in window?requestIdleCallback(wake,{timeout:2500}):setTimeout(wake,600);
+  if(document.readyState==='complete') soon(); else addEventListener('load',soon,{once:true});
+})();
 (()=>{
   // random cipher
   const rb=document.querySelector('.randbtn');
@@ -13,7 +27,7 @@
   document.querySelectorAll('.filmbtn,.filmcard[data-film]').forEach((fb,i)=>{
     const fd=fb.dataset.film?document.querySelector(`.filmdlg[data-film="${fb.dataset.film}"]`):fds[i]; if(!fd || !fd.showModal) return;
     const fv=fd.querySelector('video'), yt=fd.querySelector('iframe[data-src]');   // a YouTube player loads on opening only
-    fb.addEventListener('click',e=>{ e.preventDefault(); fd.showModal(); if(yt) yt.src=yt.dataset.src; const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
+    fb.addEventListener('click',e=>{ e.preventDefault(); if(fv&&fv.dataset.poster){ fv.poster=fv.dataset.poster; delete fv.dataset.poster; } fd.showModal(); if(yt) yt.src=yt.dataset.src; const b=fd.querySelector('.hv-sound'); if(b) b.click(); });
     if(bound.has(fd)) return;
     bound.add(fd);
     fd.addEventListener('close',()=>{ if(fv) fv.pause(); if(yt) yt.removeAttribute('src'); });
@@ -62,7 +76,6 @@
   if(!host) return;
   const wrap=document.createElement('details');
   wrap.className='hc-notice';
-  wrap.open=true;
   wrap.innerHTML=`<summary>Notice &middot; AI providers are restricting cryptanalysis</summary>
     <p><strong>Update, 21 December 2026.</strong> Anthropic has released <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Claude Opus 5.6</a>. We tried it on a historical cryptanalysis request, and it worked. Based on that experience, we recommend Claude for historical research on Cyphersolver. Anthropic&rsquo;s cryptography safeguards still apply, so other requests may get different results.</p>
     <p>OpenAI and Anthropic said on 5 December 2026 that they are adding safeguards so their models do not help develop attacks on modern cryptography (<a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">joint statement</a>). In our own work, OpenAI models now refuse cryptanalysis requests even when the cipher is historical and centuries old. We expect similar limits may reach the other major models, Google's included. If that happens, new readings on this site may slow down or stop. The results already published, and the keys and transcriptions behind them, stay up.</p>

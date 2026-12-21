@@ -281,7 +281,7 @@ def build(items):
     lines.append('<h2 id="sb-h">Results so far</h2>')
     import _progress
     import _catalogue_page as C
-    hero, details = _progress.render(items, _PROFILES, len(C.DATA['entries']))
+    hero, details = _progress.render(items, _PROFILES, sum(map(C.is_open, C.DATA["entries"])))
     lines.append(details)
     lines.append(f'<p class="sb-note lg-only">Every entry by date, {min(span)}&ndash;{max(span)}. Hover or tap a dot for the story; click a category under the bar to isolate it.</p>')
     lines.append(f'<p class="sb-note sm-only">Entries by century, {min(span)}&ndash;{max(span)}. Tap a century for its write-ups.</p>')

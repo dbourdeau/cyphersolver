@@ -5,7 +5,7 @@ the full definitions live in profile.schema.json (outcome.method) and on docs/gl
 Extent is kept apart from method: how much of the text was obtained (profile outcome.class), shown as complete or
 partial. The words "solved" and "read" are no longer used as outcome labels, because they mixed the two.
 """
-import json, pathlib
+import functools, json, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -95,6 +95,7 @@ def badge(method, ext, cls=None):
     if key_only(method, ext): return KEY_ONLY_LABEL[method] + ' &middot; text not read'
     return LABEL[method] + (' &middot; partial' if ext == 'partial' else '')
 
+@functools.lru_cache(maxsize=None)
 def profile_paths():
     """{folder name (lower case): profile.json path}, nested sweep folders included."""
     out = {}

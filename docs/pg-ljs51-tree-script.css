@@ -63,7 +63,7 @@
   min-width: 0;
   background: var(--panel);
   border: 1px solid var(--rule);
-  border-radius: var(--radius);
+  border-radius:var(--radius);
 }
 
 .tree-closeups img {
@@ -91,7 +91,7 @@
 .tree-branch-labels > span {
   padding: .2rem .35rem;
   border: 1px solid var(--rule);
-  border-radius: .35rem;
+  border-radius:var(--r-sm);
 }
 
 .tree-branch-labels .tree-branch-difference {

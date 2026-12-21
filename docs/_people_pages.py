@@ -342,6 +342,7 @@ def figures(w, c, ent, ctx):
 
 def one_page(w, c, ent, ctx, shell):
     import _analytics as A
+    import _contributors_page as CP
     profiles, pages_by_folder, dates, ranks = ctx['profiles'], ctx['pages_by_folder'], ctx['dates'], ctx['ranks']
     lead = c.get('kind') == 'lead'
     fg = figures(w, c, ent, ctx)
@@ -429,6 +430,7 @@ def one_page(w, c, ent, ctx, shell):
 {worklist(ent, pages_by_folder, profiles, lead)}
 
 {f'<details class="plog"><summary>Full credit record</summary><p>{e(c["note"])}</p></details>' if (c.get('note') or '').strip() not in ('', short_desc(c)) else ''}
+{'' if lead else '<h2 id="credits">Credits in detail</h2><p>What each credit is for, with its source. An earlier solution that was never published is marked as unpublished and is credited only with the solver&rsquo;s agreement.</p><ul class="credlist">' + ''.join(CP.credit_items(ent, pages_by_folder, profiles)) + '</ul>'}
 <h2 id="correct">Is this you?</h2>
 <p>Credits come from each target&rsquo;s profile. If one is missing or wrong, or you want your name, link or picture shown differently, <a href="{e(issue)}" rel="noopener">open an issue</a> or write through <a href="contribute.html#email">the contact address</a>. Your picture is your GitHub avatar, shown only when your GitHub login is on record.</p>
 </main>

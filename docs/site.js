@@ -124,7 +124,7 @@ function renderTiles(el, items){
     list.addEventListener('click',e=>{ if(e.target.closest('a')) setOpen(false); });
     document.addEventListener('click',e=>{ if(!box.contains(e.target)) setOpen(false); });
     document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&box.classList.contains('open')){ setOpen(false); btn.focus(); } });
-    new IntersectionObserver(es=>{ box.classList.toggle('past',!es[es.length-1].isIntersecting); }).observe(toc);
+    new IntersectionObserver(es=>{ box.classList.toggle('past',!es[es.length-1].isIntersecting); }).observe(document.querySelector('.hero.op')||toc);      // a write-up's strip is replaced by the chapters bar, so its opening is watched
     // the section in view: the last heading above the upper third of the window, so a jump lands on the right one too
     const heads=[...own.keys()].map(id=>[id,document.getElementById(id)]).filter(x=>x[1]);
     let tick=0, shown=null;
@@ -251,6 +251,9 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
     dds.forEach(d=>{ const k=d.dataset.dd, on=(state.f[k]||[]).map(v=>{ const b=d.querySelector(`.chip[data-facet="${k}"][data-val="${CSS.escape(v)}"]`); return b?b.firstChild.textContent:v; });
       d.querySelector('.dv').textContent=on.length?(on.length>2?on.length+' chosen':on.join(', ')):''; d.classList.toggle('act',on.length>0); });
     count.textContent = n===items.length ? 'All '+n+' entries' : n+' of '+items.length+' entries';
+    const sets=[...document.querySelectorAll('.coll')];
+    sets.forEach(a=>{ if((state.f.set||[]).includes(a.dataset.set)) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
+    if((state.f.set||[]).length) count.textContent+=' in '+state.f.set.map(v=>(sets.find(a=>a.dataset.set===v)||{dataset:{name:v}}).dataset.name).join(' or ');
     if((state.f.by||[]).length){ let nm={}; try{ nm=JSON.parse(count.dataset.names||'{}'); }catch(e){}
       count.textContent += ', credited to '+state.f.by.map(v=>nm[v]||v).join(' or '); }
     let nf=0; for(const k in state.f) nf+=state.f[k].length;
@@ -262,7 +265,7 @@ document.querySelectorAll('.showmore').forEach(b=>b.dataset.label=b.textContent)
   chips.forEach(c=>c.addEventListener('click',()=>{ const k=c.dataset.facet, a=state.f[k]=state.f[k]||[], i=a.indexOf(c.dataset.val); if(i<0) a.push(c.dataset.val); else a.splice(i,1); if(!a.length) delete state.f[k]; apply(true); }));
   if(q) q.addEventListener('input',()=>{ state.q=q.value; apply(true); });
   if(reset) reset.addEventListener('click',()=>{ state.f={}; state.q=''; apply(true); });
-  window.addEventListener('hashchange',()=>{ parse(); apply(false); });
+  window.addEventListener('hashchange',()=>{ if(!location.hash||location.hash.includes('=')){ parse(); apply(false); if(state.f.set) document.querySelector('.cfilters').scrollIntoView({block:'start'}); } });
   parse();
   // arriving with no hash: start on complete + partial, hiding the "text not obtained" rows (a hash, even #kind=ct, overrides)
   if(!location.hash){ state.f.extent=['complete','partial']; apply(true); } else apply(false);

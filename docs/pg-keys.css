@@ -68,7 +68,7 @@
   display:grid;
   grid-template-columns:minmax(0,1fr) clamp(238px,22vw,306px);
   border:1px solid var(--kw-line);
-  border-radius:17px;
+  border-radius:var(--radius);
   background:var(--kw-panel);
   box-shadow:0 22px 65px color-mix(in srgb,var(--kw-page) 55%,transparent);
 }
@@ -84,7 +84,7 @@
   min-height:2.55rem;
   padding:.42rem .65rem .42rem 2.05rem;
   border:1px solid var(--kw-line);
-  border-radius:7px;
+  border-radius:var(--r-sm);
   background:var(--kw-field);
   color:var(--kw-text);
   font:var(--fs-ui) var(--ui);
@@ -99,7 +99,7 @@
   min-height:2rem;
   padding:.26rem .65rem;
   border:1px solid var(--kw-line);
-  border-radius:6px;
+  border-radius:var(--r-sm);
   background:var(--kw-panel);
   color:var(--kw-text);
   font:500 var(--fs-xs) var(--ui);
@@ -140,7 +140,7 @@
   color:var(--kw-text);
   margin:0;
   padding:.25rem .4rem;
-  border-radius:5px;
+  border-radius:var(--r-sm);
   background:var(--kw-field);
   font:500 var(--fs-xs) var(--mono);
   text-transform:uppercase;
@@ -207,7 +207,7 @@
 .pg-keys .kw-legend div {display:flex;flex-wrap:wrap;gap:.28rem .7rem;align-items:center;color:var(--kw-muted);font:var(--fs-xs) var(--ui)}
 .pg-keys .kw-legend b {color:var(--kw-text);font-weight:600}
 .pg-keys .kw-legend i {display:inline-block;margin-right:.3rem;vertical-align:1px;background:var(--kw-gold)}
-.pg-keys .kw-legend .kd {width:.62rem;height:.43rem;border-radius:2px}
+.pg-keys .kw-legend .kd {width:.62rem;height:.43rem;border-radius:var(--r-xs)}
 .pg-keys .kw-legend .ld {width:.46rem;height:.46rem;border-radius:50%}
 .pg-keys .kw-legend .b-period,.pg-keys .kw-legend .found {background:var(--kw-period)}
 .pg-keys .kw-legend .b-scholar {background:var(--kw-scholar)}
@@ -234,16 +234,16 @@
 .pg-keys .kw-stripbox .pr.hot rect,.pg-keys .kw-stripbox .pr.pin rect {stroke:var(--kw-text);stroke-width:1.5}
 .pg-keys .kw-tip {
   position:absolute;transform:translate(-50%,-100%);max-width:min(320px,100%);padding:.3rem .5rem;
-  border:1px solid var(--kw-line);border-radius:6px;background:var(--kw-panel);color:var(--kw-text);
+  border:1px solid var(--kw-line);border-radius:var(--r-sm);background:var(--kw-panel);color:var(--kw-text);
   font:var(--fs-sm) var(--ui);pointer-events:none;z-index:2;
 }
 
-.pg-keys .kw-rail {position:relative;border-left:1px solid var(--kw-line);border-radius:0 17px 17px 0}
+.pg-keys .kw-rail {position:relative;border-left:1px solid var(--kw-line);border-radius:0 var(--radius) var(--radius) 0}
 .pg-keys .kw-discover {padding:1rem}
 .pg-keys .kw-discover h2 {margin:0 0 .85rem;color:var(--kw-text);font:500 1.55rem/1.1 var(--display)}
 .pg-keys .kw-feature {
   position:relative;display:grid;align-items:end;overflow:hidden;isolation:isolate;
-  min-height:clamp(10rem,16vw,14rem);border:1px solid var(--kw-line);border-radius:9px;color:#fffbef;background:#3a3123;
+  min-height:clamp(10rem,16vw,14rem);border:1px solid var(--kw-line);border-radius:var(--r-sm);color:#fffbef;background:#3a3123;
 }
 .pg-keys .kw-feature::after {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 15%,#1b140c35 44%,#1b140cf5 100%)}
 .pg-keys .kw-feature img {position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 34%;transition:transform .28s}
@@ -275,19 +275,19 @@
 .pg-keys .kw-side li {padding:.43rem 0;border-top:1px solid var(--kw-line)}
 .pg-keys .kw-side li small,.pg-keys .tried-list small {display:block;color:var(--kw-muted);font:var(--fs-xs)/1.45 var(--ui)}
 .pg-keys .kw-side figure {margin:.55rem 0}
-.pg-keys .kw-side figure img {display:block;width:100%;max-height:190px;object-fit:contain;background:var(--kw-field);border-radius:6px}
+.pg-keys .kw-side figure img {display:block;width:100%;max-height:190px;object-fit:contain;background:var(--kw-field);border-radius:var(--r-sm)}
 .pg-keys .kw-side figure a {display:block;border:0}
 .pg-keys .kw-side .acts {display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.8rem}
 .pg-keys .kw-side .acts a {text-decoration:none}
 .pg-keys .kw-side .x {
-  position:absolute;top:.5rem;right:.55rem;width:2rem;height:2rem;border:1px solid var(--kw-line);border-radius:6px;
+  position:absolute;top:.5rem;right:.55rem;width:2rem;height:2rem;border:1px solid var(--kw-line);border-radius:var(--r-sm);
   color:var(--kw-text);background:var(--kw-panel);font:var(--fs-xl) var(--ui);cursor:pointer;
 }
 .pg-keys .kw-side .grab {display:none}
 .pg-keys .kw-wrap:has(.kw-side:not([hidden])) .kw-discover {visibility:hidden}
 
 .pg-keys .kw-notes {margin-top:1rem;display:grid;grid-template-columns:1fr 1fr;gap:.55rem;align-items:start}
-.pg-keys .kw-notes details {margin:0;border:1px solid var(--kw-line);border-radius:9px;padding:.65rem .85rem;background:var(--kw-panel)}
+.pg-keys .kw-notes details {margin:0;border:1px solid var(--kw-line);border-radius:var(--r-sm);padding:.65rem .85rem;background:var(--kw-panel)}
 .pg-keys .kw-notes summary {color:var(--kw-text);font:600 var(--fs-ui)/1.4 var(--ui);cursor:pointer}
 .pg-keys .kw-notes summary span {margin-left:.3rem;color:var(--kw-muted);font:var(--fs-xs) var(--mono)}
 .pg-keys .kw-notes p {margin:.65rem 0 0;color:var(--kw-muted);font-size:var(--fs-ui)}
@@ -303,7 +303,7 @@
 
 .pg-keys .kw-hint {
   position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);z-index:3;width:max-content;max-width:calc(100% - 2rem);
-  padding:.55rem .9rem;border-radius:8px;background:var(--kw-text);color:var(--kw-field);font:var(--fs-sm) var(--ui);
+  padding:.55rem .9rem;border-radius:var(--r-sm);background:var(--kw-text);color:var(--kw-field);font:var(--fs-sm) var(--ui);
   text-align:center;opacity:0;pointer-events:none;transition:opacity .2s;
 }
 .pg-keys .kw-hint.on {opacity:1}
@@ -313,7 +313,7 @@ html.kw-lock {overflow:hidden}
 .pg-keys .kw.full .kw-plothead {position:absolute;inset:0 0 auto}
 .pg-keys .kw.full .kw-maphelp {display:none}
 .pg-keys .kw.full .kw-canvas {width:100%;height:100%;min-height:0;max-height:none;aspect-ratio:auto!important;touch-action:none}
-.pg-keys .kw-wrap.full .kw-side {position:fixed;inset:3.4rem 1rem auto auto;width:310px;max-height:calc(100dvh - 5rem);z-index:160;border:1px solid var(--kw-line);border-radius:10px}
+.pg-keys .kw-wrap.full .kw-side {position:fixed;inset:3.4rem 1rem auto auto;width:310px;max-height:calc(100dvh - 5rem);z-index:160;border:1px solid var(--kw-line);border-radius:var(--radius)}
 
 @media (hover:none) {
   .pg-keys .kw-touch {display:inline}
@@ -321,19 +321,19 @@ html.kw-lock {overflow:hidden}
 }
 @media (max-width:900px) {
   .pg-keys .kw-wrap {grid-template-columns:minmax(0,1fr)}
-  .pg-keys .kw-rail {border-left:0;border-top:1px solid var(--kw-line);border-radius:0 0 17px 17px}
+  .pg-keys .kw-rail {border-left:0;border-top:1px solid var(--kw-line);border-radius:0 0 var(--radius) var(--radius)}
   .pg-keys .kw-discover {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.65rem 1rem}
   .pg-keys .kw-discover h2 {grid-column:1/-1;margin:0}
   .pg-keys .kw-start {margin:0}
   .pg-keys .kw-wrap:has(.kw-side:not([hidden])) .kw-discover {visibility:visible}
   .pg-keys .kw-side,.pg-keys .kw-wrap.full .kw-side {
     position:fixed;inset:auto 0 0;width:auto;z-index:160;max-height:46dvh;border:1px solid var(--kw-line);border-bottom:0;
-    border-radius:16px 16px 0 0;padding:1.5rem 1rem calc(1rem + env(safe-area-inset-bottom));box-shadow:0 -8px 30px #0005;
+    border-radius:var(--radius) var(--radius) 0 0;padding:1.5rem 1rem calc(1rem + env(safe-area-inset-bottom));box-shadow:0 -8px 30px #0005;
   }
   .pg-keys .kw-side.tall,.pg-keys .kw-wrap.full .kw-side.tall {max-height:88dvh}
   .pg-keys .kw-side .x {width:2.5rem;height:2.5rem}
   .pg-keys .kw-side .grab {display:block;position:absolute;top:0;left:50%;transform:translateX(-50%);width:6rem;height:1.5rem;background:none;border:0;cursor:pointer}
-  .pg-keys .kw-side .grab::before {content:"";display:block;width:2.6rem;height:4px;border-radius:4px;background:var(--kw-muted);margin:auto}
+  .pg-keys .kw-side .grab::before {content:"";display:block;width:2.6rem;height:4px;border-radius:var(--r-xs);background:var(--kw-muted);margin:auto}
 }
 @media (max-width:540px) {
   .pg-keys .kw-intro {padding-top:1.15rem;gap:.8rem}

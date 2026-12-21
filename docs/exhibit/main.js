@@ -9,7 +9,7 @@ else if($('.filmlist')) launch('features','cinema')
 else if(['support','sponsors'].includes(here)) launch('features','support')
 else if($('.phero')||here==='contributors') launch('people','people')
 else if($('#atlas')) launch('features','atlas')
-else if($('.hero-ms,.creveal,.ftext,.glance,.cipherstrip') && $('main')) {
+else if($('.op-lead,.creveal,.ftext,.glance,.cipherstrip') && $('main')) {
   collection().then(data=>{
     if(data.pages[here]) launch('reader','article')
   }).catch(console.warn)

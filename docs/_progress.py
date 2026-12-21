@@ -144,7 +144,7 @@ def measure(items, profiles, rules):
     return dict(totals=totals, breakdown=breakdown, keys=keys, solutions=solves, held=dict(held), mixed_review=dict(review), messages=messages, profiles=audit)
 
 
-def render(items, profiles, catalogue_size):
+def render(items, profiles, open_ciphers):
     rules = json.loads((HERE / '_progress_rules.json').read_text(encoding='utf-8'))
     data = measure(items, profiles, rules)
     rows = R.reconcile(items, profiles, rules, data)
@@ -176,7 +176,7 @@ def render(items, profiles, catalogue_size):
                 'how much of the text was read.</p>')
     hero = f'''<p class="herostats">
 {''.join(cards)}
-<a href="catalogue.html"><b>{catalogue_size:,}</b> catalogue entries<small>Find a cipher to try &rarr;</small></a>
+<a href="catalogue.html"><b>{open_ciphers:,}</b> open ciphers<small>Find a cipher to try &rarr;</small></a>
 </p>'''
     details = f'''<div class="progress-summary">
 {''.join(summaries)}

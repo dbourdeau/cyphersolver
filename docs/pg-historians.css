@@ -12,6 +12,6 @@
 .pg-historians .study-links a:last-child{flex-basis:100%;font-weight:bold}
 .pg-historians .enquiry:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;background:var(--panel);padding:1rem;border:1px solid var(--rule);border-radius:var(--radius)}
 .pg-historians .enquiry label{flex-basis:100%;font-weight:bold}
-.pg-historians select{min-width:0;max-width:100%;font:1rem var(--serif);padding:.6rem;color:var(--ink);background:var(--bg);border:1px solid var(--muted);border-radius:.3rem}
-.pg-historians #compose{background:var(--gold);color:var(--gold-ink);padding:.6rem 1rem;border-radius:.3rem;font-weight:bold}
+.pg-historians select{min-width:0;max-width:100%;font:1rem var(--serif);padding:.6rem;color:var(--ink);background:var(--bg);border:1px solid var(--muted);border-radius:var(--r-sm)}
+.pg-historians #compose{background:var(--gold);color:var(--gold-ink);padding:.6rem 1rem;border-radius:var(--r-sm);font-weight:bold}
 .pg-historians .email{max-width:100%}

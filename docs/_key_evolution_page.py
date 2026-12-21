@@ -627,7 +627,7 @@ STYLE = '''
 .klegend.wide{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:.4rem 1.6rem}
 .klegend.wide li{display:block;line-height:1.4;padding-left:1.15rem;text-indent:-1.15rem}
 .klegend.wide .sw{display:inline-block;margin-right:.43rem;text-indent:0}
-.klegend .sw{flex:none;width:.72rem;height:.72rem;border-radius:3px;transform:translateY(1px)}
+.klegend .sw{flex:none;width:.72rem;height:.72rem;border-radius:var(--r-xs);transform:translateY(1px)}
 .klegend .sw.s1{background:var(--s1)}.klegend .sw.s2{background:var(--s2)}.klegend .sw.s3{background:var(--s3)}
 .klegend .sw.s4{background:var(--s4)}.klegend .sw.s5{background:var(--s5)}
 .kfinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:1rem;margin:2.2rem 0 1rem}
@@ -675,7 +675,7 @@ STYLE = '''
 .ktable.left td,.ktable.left th{text-align:left}
 .ktable small{color:var(--muted);font-size:.72rem}.ktable .thin,.ktable .na{color:var(--muted)}
 .ktable.heat td[style]{background:color-mix(in srgb,var(--gold) calc(var(--h) * .34%),transparent)}
-#ktip{position:fixed;z-index:80;pointer-events:none;max-width:300px;padding:.5rem .7rem;border-radius:9px;background:var(--panel3);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);
+#ktip{position:fixed;z-index:80;pointer-events:none;max-width:300px;padding:.5rem .7rem;border-radius:var(--r-sm);background:var(--panel3);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);
  box-shadow:var(--shadow);color:var(--ink);font:400 .8rem/1.4 var(--ui);white-space:pre-line;opacity:0;transition:opacity .12s}
 #ktip.on{opacity:1}#ktip::first-line{color:var(--head);font-weight:600}
 .kfig .vchart,.kpanel .vchart{--s1:var(--ink2)}
@@ -693,9 +693,9 @@ STYLE = '''
 .ksec > h2 .num{font-family:var(--display);font-size:1rem;letter-spacing:.04em;color:var(--gold);opacity:.9}
 .ksec > .lede{font-size:1.1rem;line-height:1.55;max-width:64ch}
 .kfig{padding:1.3rem 1.4rem 1.1rem;background:linear-gradient(180deg,var(--panel),transparent 140%)}
-.klegend .kf{cursor:pointer;padding:.16rem .6rem .16rem .5rem;margin:0 -.2rem;border-radius:999px;border:1px solid transparent;transition:border-color .15s,opacity .15s,background .15s;user-select:none}
+.klegend .kf{cursor:pointer;padding:.16rem .6rem .16rem .5rem;margin:0 -.2rem;border-radius:var(--r-pill);border:1px solid transparent;transition:border-color .15s,opacity .15s,background .15s;user-select:none}
 .klegend .kf:hover,.klegend .kf:focus-visible{border-color:var(--rule);outline:none;background:var(--panel)}
-.klegend.wide .kf{border-radius:10px;padding-left:1.6rem}
+.klegend.wide .kf{border-radius:var(--radius);padding-left:1.6rem}
 .kfig[data-only] .klegend .kf{opacity:.45}
 .kfig[data-only] .klegend .kf.on{opacity:1;border-color:color-mix(in srgb,var(--gold) 55%,transparent);background:var(--panel)}
 .kfig[data-only] .kstack:hover .col{opacity:1}
