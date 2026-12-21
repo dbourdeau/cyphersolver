@@ -8,7 +8,7 @@ Status: read in part (10 of 13 cipher words literal, 76.92%).
 - Clear close: `- kopp ar.`
 - Running counter `00025` appears at the start of line 5 and is excluded from the cipher stream (29 cipher groups retained, 1 opener + 28 body).
 - Group 2 (`3172`) has only 4 digits on the scan; inserting `?` at the leading position (`?3172`) aligns all remaining groups and recovers `запрос` literally while placing `?2` at `дев{я}носто`.
-- Group 16 (`72753`) has `4` struck through and `3` written clearly above it (`crops/body_and_close.jpg`).
+- Group 16 (`72753`) has `4` struck through and `3` written clearly above it (WBH PDF p. 63).
 - Indicator extraction (skipping opener `28064`, middle digits of groups 2–11, and late groups `55943 27542`): `early = 7917223433`, `late = 5594327542` -> `a=872, b=072, c=113, e=113`. Matches `swet1921` bank order **`072`** (width 20). Raw unwrapped length is 120 digits; trimming `fill=2` gives 118 digits (59 pairs). The 5-digit discrepancy from `c=e=113` reflects a one-group count difference in the indicator.
 
 ## Verification
@@ -21,13 +21,16 @@ Status: read in part (10 of 13 cipher words literal, 76.92%).
 
 ## Transcription doubts
 - `3172` (group 2, body line 1) - read: `?3172` (4 digits on paper; leading missing digit aligns `запрос` literally and leaves `дев[я]носто`); checked: image, decode, independent blind digit plate (bdudout).
-- `72753` (group 16, body line 2) - read: `72753` (`4` struck through and `3` written clearly above it on scan; `crops/body_and_close.jpg`); checked: image, decode.
+- `72753` (group 16, body line 2) - read: `72753` (`4` struck through and `3` written clearly above it on scan, WBH PDF p. 63); checked: image, decode.
 - `87064` (group 16 in Brice Dudout's numbering, `Ваш нр. девяносто семь`) - read: `87064` (leading `8` confirmed); checked: image, decode, independent blind digit plate (bdudout).
+- `28064` / `98064` (opener, body line 1; the catalogue vetting read "possibly 98064") - read: `28064` (not enciphered, skipped by the indicator; the decode cannot settle it); checked: image, decode.
+- `82151` (overwritten 1/5/6) - read: `82151` (by decode: `пересылаю` reads literally); checked: image, decode.
+- `89111`, `82573`, `80130`, `82320` (initial 8 or 3; 8 and 3 are close in this hand) - read: `8` (the decode settles them); checked: image, decode.
 
 ## Escalation
 
 - [x] siblings: checked `targets/swet1921/catalogue.tsv` and `texts/`; dispatch 185 is not listed there. Nearby dispatches 184 (cat. 6454) and 176 (cat. 6464) on `I.301.8.660/4 p. 63` are distinct messages.
-- [x] clear-pages: read header, running counter `00025`, close `- kopp ar.`, and overwritten digit `72753` directly on PDF p. 63 (crops saved in `crops/`).
+- [x] clear-pages: read header, running counter `00025`, close `- kopp ar.`, and overwritten digit `72753` directly on PDF p. 63 (the scan is linked, not republished; crops removed at merge, review round 19).
 - [x] known-keys: applied the published `swet1921` decimal table, order pool (`072`, width 20), and fixed Russian dinome table unchanged; decoded 58/59 pairs immediately.
 - [x] print: no published cleartext edition of dispatch 185 was consulted or required.
 - [x] key-rebuild: no key refitting performed; this is a pure fixed-key transfer from `targets/swet1921/`.

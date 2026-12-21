@@ -221,12 +221,12 @@
   },
   {
    "date": "2026-12-20",
-   "kind": "decipherment",
+   "kind": "reading",
    "technique": [
     "key matching",
-    "cross-document verification"
+    "contextual inference"
    ],
-   "what": "Follow-up PR to #2740 (merged in 0970e2b): adds full raw mechanical decode of DLXXIII.1.30.15-49 paragraphs 1-2 (62 runs, 447 groups, 3 '?') and sheet 2 (14 runs, 124 groups, 5 '?') in clave10_1-30-15-49_p1p2_sheet2_decode.md (decoded in part, single reader), 25-row provenance-tiered code inventory in clave10_new_discoveries.tsv (0 zero-occ; out-of-sample Bravo hits at 236=seis -> 237 oct8.consensus:L8, tentative 166=ve -> 167 sib_1-32-3-41_p2.runs:L4 Rivero, table-confirmed 136=pi and 164=va; 13 clave10_only_provisional >=51 codes with 0 Bravo hits), and standalone verifier verify_clave10_p1p2_sheet2.py. Notes Brice Dudout's independent 7/7 convergence and 221 198 = Secretaria de Guerra / 192 = destac(a) proposals from PR #2740. No value adopted into the unshifted Bravo tables and no count changed; SHA256SUMS untouched.",
+   "what": "Follow-up PR to #2740 (merged in 0970e2b): adds full raw mechanical decode of DLXXIII.1.30.15-49 paragraphs 1-2 (62 runs, 447 groups, 3 '?') and sheet 2 (14 runs, 124 groups, 5 '?') in clave10_1-30-15-49_p1p2_sheet2_decode.md (decoded in part, single reader), 25-row provenance-tiered code inventory in clave10_new_discoveries.tsv (0 zero-occ; out-of-sample Bravo hits at 236=seis -> 237 oct8.consensus:L8, tentative 166=ve -> 167 sib_1-32-3-41_p2.runs:L4 Rivero, table-confirmed 136=pi and 164=va; 13 clave10_only_provisional >=51 codes with 0 Bravo hits), and standalone verifier verify_clave10_p1p2_sheet2.py. Notes Brice Dudout's independent 7/7 convergence and 221 198 = Secretaria de Guerra / 192 = destac(a) proposals from PR #2740. No value adopted into the unshifted Bravo tables and no count changed; SHA256SUMS untouched. Verifier rerun in review round 19 (AI agent): all counts and Bravo hits reproduce.",
    "result": "partial"
   }
  ],

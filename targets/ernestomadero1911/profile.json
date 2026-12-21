@@ -146,10 +146,10 @@
       "catalogue correction",
       "key extended or corrected"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.971,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "1.0 of the telegram text is read from the verbatim contemporary decipherment sheet CDLIV.2a.1910.19.89 (method: read from existing decipherment); mechanical tape-code replay aligns 35/37 mapped words (42 remaining codebook numbers have no external codebook entry).",
+    "fraction_read_source": "67 of 69 words (0.971) of the telegram text are read from the verbatim contemporary decipherment sheet CDLIV.2a.1910.19.89 (method: read from existing decipherment); mechanical tape-code replay aligns 35/37 mapped words (42 remaining codebook numbers have no external codebook entry).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -162,19 +162,19 @@
       "tokens": 13,
       "types": 9,
       "tokens_per_type": 1.444,
-      "score": 12.0,
+      "score": 13.0,
       "nulls": {
         "random_key": {
           "n": 5000,
-          "mean": 0.4902,
-          "sd": 0.8364,
-          "max": 6.0,
-          "z": 13.76,
+          "mean": 0.4972,
+          "sd": 0.9279,
+          "max": 7.0,
+          "z": 13.47,
           "p": 0.0
         }
       },
       "verdict": "pass",
-      "notes": "13/13 letters of OBXOCDY WKNOBY match ERNESTO MADERO under constant shift +10 mod 26 (z = 13.76, 0/5,000 random bijections)."
+      "notes": "13/13 letters of OBXOCDY WKNOBY match ERNESTO MADERO under constant shift +10 mod 26 (z = 13.47, 0/5,000 random bijections; control.py rerun 21 Dec 2026 after the OBXOCDY correction)."
     },
     "provenance": "mixed",
     "texts": [
@@ -190,14 +190,20 @@
         "translation": "translation.md",
         "summary": "Mexican Finance Minister Ernesto Madero cables former Finance Minister José Yves Limantour in Paris on 1 October 1911 regarding revolutionary interference in the renewal of the Board of Directors of the National Railways (Ferronales), advising postponement of Limantour's appointment until the following year to avoid personal political attacks.",
         "cipher_words": 69,
-        "holes": 0,
-        "read_share": 1.0,
-        "note": "Full text given by contemporary decipherment sheet 19.89; 26 tokens directly glossed in key.tsv including the Caesar +10 signature."
+        "holes": 2,
+        "read_share": 0.971,
+        "note": "67 of 69 read; pretensiones (?) and the blank after deplorando are the decipherer's own holes",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2782 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Contemporary decipherment CDLIV.2a.1910.19.89, signed and dated 1 Oct 1911, read as connected Spanish; clear tape words (SOBRINO, INGERENCIA, SERIEDAD, ATAQUES) fall in its order; two words the decipherer marked (?) stay open."
+        }
       }
     ],
     "gaps": [
       {
-        "item": "Contemporary decipherment 'pretensiones (?)' (sheet 19.89)",
+        "item": "Contemporary decipherment 'pretensiones (?)' (sheet 19.89) (C03-C04, groups 9925 07 CUSPARIOS LECADORE GUISANTE 9222 MUSLO CORCHERO, between clear HE and EL)",
         "blocker": "no-key-material",
         "detail": "Marked (?) on contemporary decipherment sheet 19.89; commercial/private codebook is not held."
       },

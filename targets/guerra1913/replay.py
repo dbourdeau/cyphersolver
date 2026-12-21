@@ -1,4 +1,4 @@
-"""Official Cyphersolver key replay for targets/osuna1913."""
+"""Official Cyphersolver key replay for targets/guerra1913."""
 import hashlib, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -51,4 +51,4 @@ if __name__ == '__main__':
         exp, name = line.split(maxsplit=1)
         assert hashlib.sha256((HERE / name).read_text(encoding='utf-8').encode('utf-8')).hexdigest() == exp, name
     assert len(mechanical()) == len(reading()) == 7
-    print("osuna1913: 7 lines replayed cleanly against key.tsv. Checksums match.")
+    print("guerra1913: 7 lines replayed cleanly against key.tsv. Checksums match.")

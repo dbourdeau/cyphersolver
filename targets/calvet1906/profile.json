@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "calvet1906",
-  "title": "Trackside cipher postcard from 'S.' at Écorpain to Mlle A. Calvet (Lévaré, Mayenne) during the inaugural 1906 French Grand Prix, 26 June 1906 (HCPortal 1448, catalogue 7190)",
+  "title": "Trackside cipher postcard from 'S.' at Écorpain to Mlle A. Calvet (Lévaré, Mayenne) on a Circuit de la Sarthe postcard, 26 June 1906 (HCPortal 1448, catalogue 7190)",
   "documents": [
     {
       "id": "hcportal1448",
@@ -66,7 +66,8 @@
     "prior_solution": {
       "exists": "online",
       "where": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1448/NOTES.md",
-      "used": false
+      "used": true,
+      "found": "after reading"
     },
     "inputs": [
       "images"
@@ -115,7 +116,7 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "read from existing decipherment",
+    "method": "read with known key",
     "first_break": false,
     "fraction_read": 0.983,
     "fraction_read_method": "measured",
@@ -166,8 +167,14 @@
         "holes": 1,
         "read_share": 0.983,
         "floor_used": false,
-        "summary": "Writing at 6:30 a.m. on 26 June 1906 from Écorpain — half an hour into the inaugural ACF French Grand Prix on the Circuit de la Sarthe — 'S.' tells schoolteacher Mlle A. Calvet (in Lévaré, Mayenne) how gripping and 'almost terrifying' the race unfolding before his eyes is, wishes she were beside him, places a kiss on the card for her, thanks her for her letter, and promises a full letter to follow.",
-        "note": "All 59 words/clitics decode cleanly (58 exact + 1 abbreviation p[ou]r); a separate 9-glyph private monogram emblem on the car hood and verso divider is documented in NOTES.md."
+        "summary": "Writing at 6:30 a.m. on 26 June 1906 from Écorpain on a Circuit de la Sarthe postcard (the 1906 ACF Grand Prix; not checked), 'S.' tells schoolteacher Mlle A. Calvet (in Lévaré, Mayenne) how gripping and 'almost terrifying' the race unfolding before his eyes is, wishes she were beside him, places a kiss on the card for her, thanks her for her letter, and promises a full letter to follow.",
+        "note": "All 59 words/clitics decode cleanly (58 exact + 1 abbreviation p[ou]r); a separate 9-glyph private monogram emblem on the car hood and verso divider is documented in NOTES.md.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2850 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "French sentences throughout; lines 1-4 and 9 checked on the master scan and agree with the earlier partial reading; lower lines faint but plausible; s/r/9 allocation is a transcription choice that does not change the text."
+        }
       }
     ],
     "key_file": "key.tsv"

@@ -1,4 +1,4 @@
-# Spanish Reading — Catalogue 1468 (`DLXXIII.1.32.21-41`, `targets/osuna1913`)
+# Spanish Reading — Catalogue 1468 (`DLXXIII.1.32.21-41`, `targets/guerra1913`)
 
 ## De Lampazos, veintidós de noviembre, para Monterrey, Teniente Coronel Ernesto Robert, Hotel Iturbide
 

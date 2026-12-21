@@ -20,6 +20,8 @@ is unread, and the two occurrences of code 206 have only a guessed value (*Franc
 Schwerin (R.J.), French money, and the Electress's sons by the Elector's second marriage ("het tweede bed") with
 Halberstadt.
 
+Superseded by Round 2 below (206 = Vranckryck from the 0149 gloss; 29/31 by the contributor's count).
+
 ## 1. The system, and the keys used
 
 - These are the keys of `targets/tocht1676`. One- and two-digit numbers and single letters stand for letters, with

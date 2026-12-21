@@ -158,6 +158,12 @@
       "kind": "access",
       "what": "Write-up pass: cut the right margin of the Commons scan (CC0, picture side) into the page's cipher snip, turned a quarter-turn clockwise and straightened by 1.4 degrees (docs/deutschlandsberg1901_margin.jpg). No sign was re-transcribed and nothing in the transcription or reading was changed.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 19 (issue #2924, AI agent review): independent blind transcription of all four lines from the Commons scan by an AI reader for Brice Dudout, decoded with the published key unchanged: 151 of 158 signs and 24 of 30 words agree before re-check (the 158 against 159 is the pair BR.1 + X, 1.07b1-b2 in frozen/transcription.tsv and 1.08-1.09 in the issue, read as one sign); after re-check at x4, 5 of the 7 differences go to the repository, 1 is a coding slip (3.03) and 4.08 stays open. The review confirmed the seven positions in the transcription, the six differing words, and 4.11 (knob, no dot) on the Commons original. No key value, count or class changed.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -213,6 +219,13 @@
         "date": "2026-12-11",
         "source": "https://github.com/aaymeloglu/unsolved-ciphers/tree/main/deutschlandsberg-1901",
         "published": true
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "AI reader (Claude Opus 5.5) for Brice Dudout: blind transcription of all four lines from the Commons scan with the published key; 151 of 158 signs agree, 5 of 7 differences resolved to the repository on re-check, 1 coding only, 4.08 left open; no person checked the image.",
+        "date": "2026-12-21",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2924"
       }
     ],
     "texts": [

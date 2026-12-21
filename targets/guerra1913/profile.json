@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "target": "osuna1913",
+  "target": "guerra1913",
   "title": "Colonel J. Guerra to Lt. Col. Ernesto Robert, Lampazos 3x9 grid cipher telegram of 22 November 1913 (DLXXIII.1.32.21-41, Catalogue 1468)",
   "documents": [
     {
@@ -72,7 +72,7 @@
     "tools": [
       "C++17 3x9 partition SA solver",
       "docs/_replay.py",
-      "targets/osuna1913/control.py"
+      "targets/guerra1913/control.py"
     ],
     "sessions": 1,
     "first_date": "2026-12-19",
@@ -106,7 +106,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "first_break": true,
     "method": "key recovered from ciphertext-only",
@@ -116,10 +116,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.9737,
+    "fraction_read": 0.921,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "37 of 38 cipher words read (0.9737; 1 open hole: single-figure 65 = [f?] before 'dias').",
+    "fraction_read_source": "35 of 38 cipher words read (0.921; 3 holes: single-figure 65 = [f?] before 'dias', and the clerk slips s[e] (L06) and Vill[a] (L07), counted as holes).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -150,19 +150,25 @@
     "texts": [
       {
         "doc": "DLXXIII.1.32.21-41",
-        "label": "DLXXIII.1.32.21-41 · 1913-11-22 · Col. Osuna (Lampazos) to Lt. Col. Ernesto Robert",
-        "state": "read",
+        "label": "DLXXIII.1.32.21-41 · 1913-11-22 · Col. J. Guerra (Lampazos) to Lt. Col. Ernesto Robert",
+        "state": "read in part",
         "clear_markup": ">",
         "language": "es",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "summary": "Colonel Osuna wires Lt. Col. Ernesto Robert in Monterrey from Lampazos on 22 November 1913 requesting the immediate return of the paymaster, escort, and dragoons, warning that rail traffic may halt within eight days and mutual support between Lampazos, Laredo, and Villa Aldama will be difficult.",
+        "summary": "Colonel J. Guerra wires Lt. Col. Ernesto Robert in Monterrey from Lampazos on 22 November 1913 requesting the immediate return of the paymaster, escort, and dragoons, warning that trains will barely run for [f?] days (figure 65 open) and mutual support between Lampazos, Laredo, and Villa Aldama will be difficult.",
         "cipher_words": 38,
-        "holes": 1,
-        "read_share": 0.9737,
-        "floor_used": false
+        "holes": 3,
+        "read_share": 0.921,
+        "floor_used": false,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2792 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Zero-parameter 3x9 grid gives 164/165 figures as connected Spanish with the clear words; 65 (= f) is a hole, and the two clerk slips s[e] and Vill[a] count as holes: 35 of 38 words."
+        }
       }
     ],
     "credits": [
@@ -183,6 +189,16 @@
         "item": "65 ([f?] before 'dias' in L06)",
         "blocker": "too-short",
         "detail": "Single figure decodes to f in the 3x9 grid; likely an abbreviation or clerk slip for a numeral/word."
+      },
+      {
+        "item": "s[e] (L06, 19 = s)",
+        "blocker": "too-short",
+        "detail": "Clerk slip: the e is missing from the figures; a single letter missing from the source, counted as a hole."
+      },
+      {
+        "item": "Vill[a] (L07, the a perhaps in the struck group)",
+        "blocker": "too-short",
+        "detail": "Clerk slip: the a of Villa is not in the figures (perhaps in the struck group); a single letter missing from the source, counted as a hole."
       }
     ]
   }

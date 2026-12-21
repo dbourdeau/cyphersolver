@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "target": "rakoczi1704b",
+  "title": "Ferenc II Rákóczi to Miklós Bercsényi, Taksony, 25 April 1704: three lines in the Rákóczi-Bercsényi sign cipher (Hadtörténelmi Levéltár, Kuruckori gyűjtemény E. 1704/7; Láng C.Rah.02; catalogue 10708)",
+  "documents": [
+    {
+      "id": "hl-e-1704-7",
+      "read": "read in part",
+      "shelfmark": "Hadtörténelmi Levéltár, Budapest, Kuruckori gyűjtemény, E. 1704/7 (Láng 2015 C.Rah.02, p. 300; plate MEK 04995 image 20)",
+      "date": "25 April 1704",
+      "year": 1704,
+      "country": "Hungary",
+      "route": "Taksony -> Bercsényi",
+      "language": "Hungarian",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time on the plate; the military-archive edition (item 14) skips the cipher.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 84,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "the plate in Láng 2015 (MEK 04995, image 20, SHA-256 2da2a249...affd6), by Vincent Johansson with Gemini/Antigravity",
+        "image_quality": "fair",
+        "notes": "84 slots (16 + 37 + 31), one sign label per slot; six flagged certain=false (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23). Line 3 checked sign by sign against the plate in review round 18; lines 1-2 not checked. The original not seen."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Simple substitution of graphic signs (dots, loops, strokes, crosses) for the letters a-z without j and w, plus one sign for 'franczia' (Thaly's T.Rak.100); no word division.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 17,
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "names"
+      ]
+    },
+    "word_division": "none",
+    "diacritics": {
+      "used": false
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Láng 2015 lists the letter as undeciphered (megfejtetlen); the military-archive edition skips the cipher; no reading found by the catalogue vetting (13 Dec 2026)",
+      "found": "before attempt",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "published key"
+    ],
+    "attack": "published key",
+    "tools": [
+      "contributor's replay_rakoczi1704b.py (rerun in review round 19)",
+      "contributor's permutation_control_rakoczi1704b.py (read, not rerun)"
+    ],
+    "human_role": "Vincent Johansson directed Gemini/Antigravity: matched Thaly's printed table to the plate, transcribed the 84 slots, segmented the Hungarian and ran a permutation control; the AI review agents (rounds 18-19) checked the scan and key hashes, line 3 against the plate and reran the replay.",
+    "models": [
+      "Gemini/Antigravity (contributor)",
+      "maintainer review by Claude (AI agent) for Daniel Bourdeau, rounds 18-19"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "sibling key",
+      "what": "Issue #2793 (Vincent Johansson with Gemini): Thaly's printed T.Rak.100 table (Archivum Rákóczianum I/4, 1875, melléklet; Láng lists it for the exchange of 28 April 1704, 'applicability not tested' in the catalogue) applied to the three lines of the 25 April letter: 84 slots, 78 unambiguous, 17 signs active, round trip 78/78.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Issue #2793: tentative segmentation 'és pata[?]nál ehhez ha [?]eil[?] alkalmato[s?]ság le[?]e[?]i munkámat elkezdem azon helység megin ehet mely föld' with an English gist; corroborated by Bercsényi's reply of 28 April (C.Ber.196: Taksony, 'alábbment', the Danube bridge, 'mely földet').",
+      "technique": [
+        "contextual inference"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "what": "Issue #2793: Early Modern Hungarian bigram model from the AR I/4 Bercsényi letters, 71 unambiguous bigrams, 10,000 permutations of the 17 attested signs, seed 17040425: real LL -202.79 against mean -332.58 (sd 31.14, max -227.22), z = +4.17, 0/10,000 beat it. Not rerun here (needs the archive.org djvu text).",
+      "technique": [
+        "other"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (issue #2793, AI agent): MEK plate and Thaly's archive.org leaf fetched, both SHA-256 hashes as given; the table viewed; line 3 checked sign by sign against the plate, agrees; lines 1-2 not checked.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 19 (PR #2919, AI agent review): replay rerun (84 slots, 78 unambiguous, six flagged, round trip 78/78, the three lines as given); transcription.tsv recounted; permutation script read (fixed seed, corpus hash check), not rerun. Files moved from targets/rakoczi1704/ (another target) to targets/rakoczi1704b/ with NOTES and profile.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read after matching with key from external sources",
+    "method_basis": "Thaly's printed T.Rak.100 table for the Rákóczi-Bercsényi correspondence, not previously tied to this letter, applied to the plate; 78 of 84 slots unambiguous.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "decipherment with ambiguous key"
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.667,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_hu.md, the contributor's segmentation: 15 cipher words, 5 holes (pata[?]nál, [?]eil[?], alkalmato[s?]ság, le[?]e[?]i, ehet); the round-18 estimate was about 12 of 20 words. Slots: 78 of 84 unambiguous.",
+    "credits": [
+      {
+        "who": "johansson",
+        "role": "solution",
+        "note": "catalogue 10708: T.Rak.100 matched and applied, slot transcription, segmented reading and gist, replay and permutation control, with Gemini/Antigravity",
+        "date": "2026-12-19",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2793"
+      },
+      {
+        "who": "johansson",
+        "role": "transcription",
+        "note": "transcription.tsv, trak100_table.tsv and the scripts (PR #2919, MIT)",
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2919"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "catalogue 10708 (vetting of 13 Dec 2026, with Codex, from Láng 2015 C.Rah.02)",
+        "date": "2026-12-13"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "L1.07, L2.01, L2.05, L2.15, L2.21, L2.23: six flagged signs",
+        "blocker": "needs-physical-access",
+        "detail": "an image of the original HL E. 1704/7; the plate in Láng's book is too small to settle them"
+      },
+      {
+        "item": "meginehet (L3.15-L3.23): unambiguous signs, sense not understood",
+        "blocker": "too-short",
+        "detail": "one occurrence; the context gives no test"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hl-e-1704-7",
+        "label": "Rákóczi to Bercsényi, Taksony, 25 April 1704",
+        "transcription": "transcription.tsv",
+        "decryption": "decryption.txt",
+        "reading": "reading_hu.md",
+        "translation": "translation_en.md",
+        "language": "hu",
+        "state": "read in part",
+        "read_share": 0.667,
+        "cipher_words": 15,
+        "holes": 5,
+        "cipher_markup": "*",
+        "reading_section": "Reading",
+        "summary": "Rákóczi, going downstream from Taksony, tells Bercsényi that he will begin his work at a place by a stream (pata[?]) if there is an opportunity; Bercsényi's reply of 28 April speaks of the bridge work on the Danube.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2919 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Scan and key verified by hash; Thaly's T.Rak.100 table viewed; line 3 checked sign by sign against the plate and agrees; lines 1-2 not checked; replay of #2919 reproduces 84 slots, 78 unambiguous, 6 flagged; Hungarian reads in part (about 12 of 20 words); read in part, short text."
+        }
+      }
+    ],
+    "key_file": [
+      "trak100_table.tsv"
+    ],
+    "notes": "Issue #2793 and PR #2919 by Vincent Johansson (OrjanLax345). Moved from targets/rakoczi1704/ in review round 19. No copyrighted image in the folder (the plate is linked). Contamination: no earlier reading known (Láng: undeciphered). Contributed transcription: not to be sent to DECODE until the contributor agrees; no DECODE record exists."
+  }
+}

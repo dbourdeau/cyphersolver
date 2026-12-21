@@ -1,4 +1,4 @@
-# English Translation — Catalogue 1468 (`DLXXIII.1.32.21-41`, `targets/osuna1913`)
+# English Translation — Catalogue 1468 (`DLXXIII.1.32.21-41`, `targets/guerra1913`)
 
 **From Lampazos, 22 November 1913, to Monterrey, Nuevo León: Lt. Col. Ernesto Robert, Hotel Iturbide. Urgent.**
 

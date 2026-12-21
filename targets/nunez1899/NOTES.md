@@ -116,6 +116,48 @@ README rule and stands. Tooling note: `research/reading_audit/v10_relabel.measur
 `v2_score.holes` does not treat the `{+x}` and `{-x}` markers as holes; `v10_relabel.py --apply` would wrongly move this telegram to
 "read" and must not be run on it until the tool counts those markers.
 
+## 1900 telegrams of Camacho (cat. 10759-10763, issue #2942)
+
+Added in review round 19 (21 Dec 2026) from issue #2942 by Vincent Johansson (OrjanLax345, with AI assistance), an
+intake with no pull request. His material is in his own repository at the pinned commit 834a21c (repository licence MIT,
+checked by API; MIT grant in the issue text): five telegrams, six translations and two replies transcribed, a code
+table of 185 entries (`clave_hacienda_1899_1900.tsv`) and a replay script. **None of it is copied here yet**: the
+transcriptions, the table and the replay are to be taken from 834a21c into `camacho1900/` (kept apart from
+`key_frozen.tsv` and `key.tsv`, which stay as they are), the replay rerun and the read share measured per telegram.
+Until then the five telegrams are not documents of this profile and no reading of them is counted here.
+
+The telegrams: Camacho, London, to the Minister of Finance, Oct-Dec 1900, CEHM-Carso CDLIV.2a.1900.8.17324, 17326,
+17334, 17337, 17343 (catalogue 10759-10763, vetted open on 13 Dec 2026 by Daniel Bourdeau with Codex, "no aligned
+decipher on the inspected images"). Each has a contemporary "TRADUCCIÓN"/"COPIA" leaf one number away: 17323 + 17325,
+17327, 17333, 17338, 17342, the same filing pattern as 9926 with 9927/9928 above. Same code as 1899 (the Hacienda word
+code, the same correspondent series in CDLIV), so the work is kept in this folder. His claims (not reproduced here):
+the Aug 1899 key matches 20 of 20 forms (26 occurrences, 0 contradictions); the 1900 series grows the code list from 90
+to 185 entries; replay 119/119 coded units; one smudged word open (17334 p. 1 L4-L5). His two flagged non-matches
+(coseme against coseo, roncha against ronco) are reported honestly.
+
+Checked in the review (round 19, AI agent):
+
+- 17326 (10760, 14 Oct 1900, Telégrafos Federales No. 113, London via Laredo) against 17327 "TRADUCCION." (Londres
+  Octubre 14 de 1900), on the CEHM viewer: word for word, "Alsberg y consul amsterdam ... palmeame que helmeted disputo
+  final monterey transitos digirian haber ya filado" against "Me observan que de conformidad con contrato [pencilled
+  ^Empréstito] Monterrey, sorteos consideraban haber ya empezado"; so final = Empréstito, disputo = contrato.
+- 17343 (10763, 14 Dec 1900, Mexican Telegraph Co. No. 67, 107 words) p. 1 against 17342 "TRADUCCIÓN.": Credential =
+  Glyn, Mills, Currie & Co. (de Londres), Impulsar = hacer, Cardo = adelanto, 120000 = £120,000, terceto = seis, necios
+  = meses, harvest colonial = 5% anual, enojan = desean, abrego = Ud., acechos = vencimientos, emulsiones = depósitos,
+  dosel = crédito (pencilled "crédito" above it), cotorro = Banco, Igual = Gobierno, remocion = préstamo; all as in his
+  list.
+- The 1899 values he uses are in this folder: `key_frozen.tsv` has abrego Ud., corchado autorizado, coseo costo,
+  cotorro Banco, emulsion deposito, final emprestito, igualo Gobierno, indice Hoy, remero Presidente, ronco proyecto,
+  vario telegrafio; `key.tsv` adds remocion prestamo, excuse disponga, emulsiones depositos.
+- Not opened: 17324/17323/17325, 17334/17333, 17337/17338 and p. 2 of 17343. Not run: the replay, the 185-entry table
+  and the held-out count (in his repository only).
+
+Outcome for the 1900 series: read from existing decipherment (the contemporary translations), with the code table
+rebuilt from them; the 1899 key is confirmed out of sample on two of five telegrams by the review. The read share is
+to be measured on the committed alignment. Prior art: the 1900 translations are the decipherment of the time; the CEHM
+synopsis gives none; DECODE, Tomokiyo, Lasry: no match (catalogue vetting). DECODE: new-record proposals for the five
+telegrams with their translations, held until the contributor agrees (contributed transcription).
+
 ## Remaining gaps
 
 - ampida (L06) - blocker: no-key-material; the contemporary translator left it blank; context and Limantour's answer
@@ -136,6 +178,10 @@ Limantour from Karlsbad with a coded second part); images were fetched for 9906-
 only add values to words the translation already values. The five words the translator supplied are counted as not
 read in the strict share (above).
 
+- 1900 telegrams of Camacho (cat. 10759-10763): transcriptions, the 185-entry table and the replay not yet taken in
+  from Johansson's commit 834a21c, read share not measured; 17334 p. 1 L4-L5 one smudged word - blocker: workable
+  (integration owed; the smudge is illegible on the viewer image).
+
 ## Escalation
 
 - [x] siblings: the other telegrams of the code opened: 9922, 9929 and 9930 (the frozen key), and the translation
@@ -149,6 +195,8 @@ read in the strict share (above).
 - [n/a] key-rebuild: the 36 values not in the frozen key are set from the translation, which is the reading source
   itself; no other text of the code is read here to extend it.
 - [x] retry: every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).
+- [x] siblings, 1900 (issue #2942): five Camacho telegrams of Oct-Dec 1900 with their contemporary translations
+  (17323-17343); two pairs (17326/17327, 17343 p. 1/17342) aligned on the viewer in review round 19; three not opened.
 
 ## Prior art (checked 12 Nov 2026)
 

@@ -1,11 +1,11 @@
-# "S." at Écorpain to Mlle A. Calvet, Inaugural 1906 French Grand Prix Postcard (26 June 1906, 6:30 a.m.; Catalogue #7190 / HCPortal 1448)
+# "S." at Écorpain to Mlle A. Calvet, Circuit de la Sarthe Postcard (26 June 1906, 6:30 a.m.; Catalogue #7190 / HCPortal 1448)
 
-Status: read (59 of 60 message words/clitics read verbatim, `0.983`; 1 marked epistolary abbreviation `p[ou]r` counted as 1 hole; 213 cipher tokens / 233 replay units across 9 lines; `first_break: false`). Complete transcription and extension of HCPortal 1448 (`pc_hcp_129`, prior key and partial reading by Tomáš Pavuk in `JOPPA5/hcsolve` `ciphers/hcp-1448/NOTES.md`, 30 Oct 2026), revealing a live trackside eyewitness note written at **6:30 a.m. on 26 June 1906 at Écorpain (Sarthe)** — thirty minutes after the 6:00 a.m. start of the inaugural **1906 Grand Prix de l'Automobile Club de France** on the Circuit de la Sarthe!
+Status: read (59 of 60 message words/clitics read verbatim, `0.983`; 1 marked epistolary abbreviation `p[ou]r` counted as 1 hole; 213 cipher tokens / 233 replay units across 9 lines; `first_break: false`). Complete transcription and extension of HCPortal 1448 (`pc_hcp_129`), read with the key and partial reading of Tomáš Pavuk in `JOPPA5/hcsolve` `ciphers/hcp-1448/NOTES.md` (30 Oct 2026): a note headed in clear *Écorpain - 6 H 1/2 matin - 26 juin 06.* on a *Circuit de la Sarthe* postcard.
 
 ## 1. Historical & Archival Context
 - **Object:** Illustrated motorsport postcard *191. Circuit de la Sarthe. Sortie de St-Mars-la-Brière* (L. V. & Cie, Aqua-Photo), HCPortal 1448 (`pc_hcp_129`), Cyphersolver catalogue `#7190`.
 - **Addressee & Correct Surname:** Addressed on the verso to ***Mlle A. Calvet, Institutrice, Lévaré (Mayenne)*** (correcting the portal metadata reading *A. Galvet*; capital `C` of *Calvet* matches *Circuit* and *Correspondance*).
-- **Exact Historical Moment (26 June 1906, 6:30 a.m.):** The inaugural ACF Grand Prix — the first Grand Prix automobile race in history, won by Ferenc Szisz in a Renault AK — started at 6:00 a.m. on Tuesday, 26 June 1906 on the 103.18 km triangular Circuit de la Sarthe running from Saint-Mars-la-Brière southeast through Bouloire and Écorpain toward Saint-Calais. Standing trackside at Écorpain at 6:30 a.m. as the 12-liter racing cars thundered past at over 120 km/h, "S." describes *"la lutte qui commence entre les coureurs"* and *"le spectacle presque terrifiant qui se déroule sous mes yeux..!"*
+- **Date and place (from the card):** the clear header reads *Écorpain - 6 H 1/2 matin - 26 juin 06.*, and the printed caption is *191. Circuit de la Sarthe. Sortie de St-Mars-la-Brière*. "S." describes *"la lutte qui commence entre les coureurs"* and *"le spectacle presque terrifiant qui se déroule sous mes yeux..!"*. That this is the first ACF Grand Prix (26-27 June 1906, Circuit de la Sarthe) and the course passing Écorpain are not from a source the folder cites (not checked).
 
 ## 2. Cryptographic System & Auxiliary Monogram Emblem
 1. **Nine-Digit Vowel-and-Sonorant Cipher (`1..9`):**
@@ -24,8 +24,8 @@ Status: read (59 of 60 message words/clitics read verbatim, `0.983`; 1 marked ep
 ## Escalation
 - [x] siblings: searched HCPortal and `catalogue.json` for other postcards to *Calvet* / *Galvet* or from *Écorpain* / *Lévaré*; none currently catalogued
 - [x] clear-pages: inspected full 1785×1175 master scans (`pc_hcp_129_pic.JPG` and `pc_hcp_129_adr.JPG`); header *Écorpain - 6 H 1/2 matin - 26 juin 06.* and address are in clear
-- [x] known-keys: checked repository keys (`docs/keys.json`) and postcard literature; the `1..5` vowel + `6..9` `l/m/n/r` scheme is recovered directly from the ciphertext (`first_break: false`)
-- [x] print: checked HCPortal record 1448 (`Not solved`), `JOPPA5/hcsolve`, DECODE, and Google/literature indexes; no prior reading exists
+- [x] known-keys: key as in Pavuk's notes; confirmed by replay (`first_break: false`)
+- [x] print: Pavuk, JOPPA5/hcsolve ciphers/hcp-1448/NOTES.md (30 Oct 2026): key and most of lines 1-5 and 9
 - [x] key-rebuild: all nine digits `1..9` occur multiple times (`2=e`: 31×, `4=o`: 14×, `5=u`: 19×, `9=r`: 17×, `3=i`: 13×, `1=a`: 9×, `6=l`: 10×, `8=n`: 9×, `7=m`: 6×) with strict alphabetical structure
 - [x] retry: verified faint roadway pencil strokes (`L05`–`L09`) on contrast-enhanced master crops (`(linked via HCPortal URL in sources.tsv; scan not republished)`)
 - [n/a] physical: all 9 lines of the French message are completely read on the 1785×1175 master scan

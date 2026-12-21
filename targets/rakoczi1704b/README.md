@@ -1,10 +1,10 @@
-# `rakoczi1704` — Catalogue `10708` (Láng `C.Rah.02`, 25 April 1704)
+# `rakoczi1704b` — Catalogue `10708` (Láng `C.Rah.02`, 25 April 1704)
 
 Partial out-of-sample reading of **II. Rákóczi Ferenc** to **Bercsényi Miklós**, Taksony, **25 April 1704** (Hadtörténelmi Levéltár, Budapest, Kuruckori gyűjtemény `E. 1704/7`), using Kálmán Thaly's published key **`T.Rak.100`**.
 
 - **Status:** Read in part (**about 12 of 20 words**; `78 / 84` unambiguous `T.Rak.100` slots, `6` flagged slots preserved as gaps, literal `meginehet` preserved without silent emendation).
 - **No copyrighted images included:** Per copyright on Láng's book plate at MEK, no plate PNG/JPG is committed here. Source images and hashes are cited below for independent verification.
-- **License:** All files in `targets/rakoczi1704/` (`README.md`, `transcription.tsv`, `trak100_table.tsv`, `replay_rakoczi1704.py`, `permutation_control_rakoczi1704.py`) are contributed by Vincent Johansson (`OrjanLax345`) with explicit permission to be published under this repository's **MIT License** (`LICENSE`).
+- **License:** All files in `targets/rakoczi1704b/` (`README.md`, `transcription.tsv`, `trak100_table.tsv`, `replay_rakoczi1704b.py`, `permutation_control_rakoczi1704b.py`) are contributed by Vincent Johansson (`OrjanLax345`) with explicit permission to be published under this repository's **MIT License** (`LICENSE`).
 
 ## Provenance & External Sources
 
@@ -24,8 +24,8 @@ Partial out-of-sample reading of **II. Rákóczi Ferenc** to **Bercsényi Mikló
 
 - `transcription.tsv` — 84-slot glyph-by-glyph transcription (`line`, `pos`, `glyph_id`, `trak100_val`, `certain`, `note`), one sign label per slot.
 - `trak100_table.tsv` — Thaly's 25-entry printed `T.Rak.100` table.
-- `replay_rakoczi1704.py` — standalone standard-library Python 3 replay script (outputs raw lines, attestation split, flagged slots, and `78/78` forward round-trip check).
-- `permutation_control_rakoczi1704.py` — standalone standard-library Python 3 permutation control (fixed seed `17040425`, `10,000` random permutations of the 17 attested signs over `71` unambiguous within-run bigrams).
+- `replay_rakoczi1704b.py` — standalone standard-library Python 3 replay script (outputs raw lines, attestation split, flagged slots, and `78/78` forward round-trip check).
+- `permutation_control_rakoczi1704b.py` — standalone standard-library Python 3 permutation control (fixed seed `17040425`, `10,000` random permutations of the 17 attested signs over `71` unambiguous within-run bigrams).
 
 ## Raw Mechanical Output & Control Summary
 
@@ -37,12 +37,12 @@ L3: demazonhelisegmeginehetmelifold
 
 - **Replay:**
   ```sh
-  python3 replay_rakoczi1704.py
+  python3 replay_rakoczi1704b.py
   ```
   `78 / 84` unambiguous slots (`17 / 25` active signs: `14` occurring `>= 2x`, `3` singletons `f, p, u`), `78 / 78` round-trip re-encryption.
 - **Permutation control (after downloading `szkesigrfber01bercuoft_djvu.txt`):**
   ```sh
-  python3 permutation_control_rakoczi1704.py --corpus path/to/szkesigrfber01bercuoft_djvu.txt
+  python3 permutation_control_rakoczi1704b.py --corpus path/to/szkesigrfber01bercuoft_djvu.txt
   ```
   Seed `17040425`, `10,000` perms, `71` unambiguous bigrams: real LL **`-202.7867`** vs. mean **`-332.5782`**, std **`31.1436`**, max **`-227.2172`** → **`z = +4.1675` (`+4.17`)**, **`0 / 10,000` beats (`p < 0.0001`)**.
 

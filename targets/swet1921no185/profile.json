@@ -134,6 +134,11 @@
         "role": "verification",
         "date": "2026-12-19",
         "note": "Independent blind digit-plate verification of group 16 (87064) and group 2 (4-digit 3172 on paper)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 11200."
       }
     ],
     "texts": [
@@ -146,7 +151,16 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "summary": "Kopp replies to Chicherin no. [97] that he is forwarding the inquiry about Erlanger to Bagotsky and does not know Erlanger’s whereabouts."
+        "summary": "Kopp replies to Chicherin no. [97] that he is forwarding the inquiry about Erlanger to Bagotsky and does not know Erlanger’s whereabouts.",
+        "cipher_words": 13,
+        "holes": 3,
+        "read_share": 0.769,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2798 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Frozen SWET table and pool order 072 give 58 of 59 pairs as three grammatical Russian sentences with no refitting; the omitted digit of group 2 and two operator slips (нм for нр, по for не) count as holes."
+        }
       }
     ],
     "first_break": false,

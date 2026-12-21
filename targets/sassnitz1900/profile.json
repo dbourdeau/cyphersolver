@@ -113,7 +113,7 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "first_break": false,
+    "first_break": true,
     "method": "read after matching with key from external sources",
     "method_basis": "Matched the 15 base rune shapes directly to Carl Jacob Rosander's 1882 Swedish schoolbook runic alphabet (Den kunskapsrike skolmästaren, p. 61).",
     "key_file": "key.tsv",
@@ -143,8 +143,8 @@
     ],
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "9 of 9 runic groups (8 words, with gou d = goud split across a divider; 32/32 runes exact).",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "8 of 8 words read (9 runic groups; gou d = goud split by a divider); 31/32 runes exact, 1 under the declared k/g value of ᚴ.",
     "verification": [
       "key confirms",
       "statistical test",
@@ -184,11 +184,17 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "summary": "A turn-of-the-century Swedish visitor to Sassnitz on Rügen (connected to Trelleborg, Sweden by the 1897 Königslinie ferry) writes in Carl Jacob Rosander's 1882 Swedish schoolbook runes using pre-1906 Swenglish orthography: 'Here I have been living and enjoying myself [njutit] …'.",
-        "cipher_words": 9,
+        "summary": "A turn-of-the-century Swedish visitor to Sassnitz on Rügen (connected to Trelleborg, Sweden by the 1897 Königslinie ferry) writes in Carl Jacob Rosander's 1882 Swedish schoolbook runes using pre-1906 Swenglish orthography: 'Here I have been living and enjoying [it] well' (niutit gou d = njutit gott).",
+        "cipher_words": 8,
         "holes": 0,
         "read_share": 1.0,
-        "note": "7 of 9 runic clusters (28/32 runes = 87.5%) read unambiguously; final 2 short clusters ('kou + d', 4 runes) kept conservative as […]."
+        "note": "All 9 runic groups read (8 words; gou d = goud split by a divider); 31/32 runes exact, 1 under the declared k/g value of ᚴ",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2777 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Nine runic groups in the Swedish schoolbook row read as one macaronic English/Swedish sentence; spelling (hav, lifving, änd, niutit) is the writer's; last word 'gou d' = goud (good)."
+        }
       }
     ]
   }

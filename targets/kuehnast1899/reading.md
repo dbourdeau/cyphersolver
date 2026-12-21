@@ -17,5 +17,5 @@
 # @L14: postverhältnisse ablehnen. Schluhs u. Kuhs
 
 ## Continuous German text (rejoining the five line-end `=` hyphenations; clear printed caption in *italics*)
-# Clear printed caption: hol' die Ansichtskarten!
+# Clear printed caption: Der hol' die Ansichtskarten!
 **Ja verd....! Nicht einmal dir kann ich's mehr recht machen, wie deine letzte, im übrigen ja, wie auch die andern zwei Künstlerkarten; sehr hübsche und daher von mir mit herzlichem Dank entgegengenommene, in etwas merkwürdigem Tone abgefasste Sonnenkarte. Ich bin froh, dass ich sie selbst vom Postboten entgegennahm. Auhserdem muhs ich jede Verantwortung für Küdinghovener Filial-postverhältnisse ablehnen. Schluhs u. Kuhs**

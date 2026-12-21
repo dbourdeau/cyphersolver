@@ -31,7 +31,7 @@ The recovered key follows a zero-free-parameter algebraic construction:
 - `Crisoforo [O]campo` (L13, `crops/p2_spans_L11_L15.jpg`) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
 
 ## Escalation
-- [x] siblings: checked the CEHM-Carso Archivo de Félix Díaz (`DCXXI.3`) Felicista correspondence; the November 1921 Mina letters (`other Mina/Ariza letters in DCXXI (distinct from Argumedo's letters DCXXI.3.244.1 and 3.250.2 already read in `targets/argumedo1921`)`, `already read in `targets/argumedo1921``, catalogue #1445) are candidate siblings for follow-up testing of this algebraic table
+- [ ] siblings: other Mina/Ariza letters in DCXXI not yet searched; DCXXI.3.244.1 and 3.250.2 are Argumedo's letters, read with Narváez's table in targets/argumedo1921.
 - [x] clear-pages: inspected both full high-resolution CEHM-Carso pages (`DCXXI.3.328.1.0001.jpg` and `.0002.jpg`); clear Spanish text frames all 15 embedded cipher spans, with no archival decipherment on either page
 - [x] known-keys: checked all Mexican Revolutionary numeric/alphanumeric keys in `targets/` and Narváez (2015); confirmed this 1922 four-block algebraic homophonic table (`33..37`, `9..1`, `11..22`, `04..09`, plus `E/A/Z/W/V`) is a new key (`first_break: true`)
 - [x] print: checked CEHM catalogue metadata, Narváez (2015), DECODE, HCPortal, Cryptiana, and `cyphersolver` history; no prior decipherment of `DCXXI.3.328.1` exists

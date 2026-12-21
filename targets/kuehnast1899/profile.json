@@ -66,7 +66,8 @@
     "prior_solution": {
       "exists": "online",
       "where": "https://github.com/JOPPA5/hcsolve/blob/48e850e2/ciphers/hcp-905/SOLUTION.md",
-      "used": true
+      "used": true,
+      "found": "after reading"
     },
     "inputs": [
       "images"
@@ -164,8 +165,14 @@
         "holes": 0,
         "read_share": 1.0,
         "floor_used": false,
-        "summary": "An exasperated yet affectionate note complaining that the writer cannot please Marie anymore—judging by her pretty 'Sonnenkarte' (which, like two other artist postcards, he received with heartfelt thanks, though it was written in a somewhat peculiar tone)—adding that he is glad he took it from the postman himself, disclaiming all responsibility for local postal conditions, and closing 'Schluhs u. Kuhs' ('End and kiss').",
-        "note": "65 physical line-words (60 complete German words after joining 5 line-end '=' hyphens), 100.0% exact output of key.tsv with 0 repairs and 0 holes."
+        "summary": "An exasperated yet affectionate note complaining that the writer cannot please Marie anymore—judging by her pretty 'Sonnenkarte' (which, like two other artist postcards, he received with heartfelt thanks, though it was written in a somewhat peculiar tone)—adding that he is glad he took it from the postman himself, disclaiming all responsibility for the postal conditions of the Küdinghoven branch office, and closing 'Schluhs u. Kuhs' ('End and kiss').",
+        "note": "65 physical line-words (60 complete German words after joining 5 line-end '=' hyphens), 100.0% exact output of key.tsv with 0 repairs and 0 holes.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2809 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Pavuk's reading reproduced from an independent 346-sign transcription that matches the master scan row by row; German sentences throughout."
+        }
       }
     ],
     "key_file": "key.tsv"

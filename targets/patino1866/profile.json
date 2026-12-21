@@ -133,10 +133,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.941176,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "17 of 17 cipher words read (1.0; 16 exact + 1 emended Morse slip introducio[n], 98/99 figures exact).",
+    "fraction_read_source": "16 of 17 cipher words exact (0.941; the emended Morse slip introducio[n] counts as a hole, within the short-text floor; 98/99 figures exact).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -177,10 +177,16 @@
         "translation": "translation.md",
         "summary": "Lieutenant Governor Col. Francisco Patiño acknowledges Captain General Domingo Dulce's telegram of 3 January 1866 and pledges to guard the coast of the Trinidad district with effective vigilance to prevent clandestine landings of enslaved Africans (negros) or capture them should they attempt it.",
         "cipher_words": 17,
-        "holes": 0,
-        "read_share": 1.0,
-        "note": "17 of 17 cipher words read (16 exact + 1 emended 1-dot Morse slip in introducio[n]; 98/99 figures exact).",
-        "floor_used": false
+        "holes": 1,
+        "read_share": 0.941176,
+        "note": "16 of 17 cipher words exact; the emended 1-dot Morse slip in introducio[n] counts as a hole (within the short-text floor); 98/99 figures exact.",
+        "floor_used": true,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2776 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "One grammatical Spanish sentence continuing the clear lead-in; 98 of 99 figures give it with a letter table whose homophones sit on adjacent numbers; source image is only 558 px, so several figures remain doubtful."
+        }
       }
     ],
     "credits": [
