@@ -41,3 +41,20 @@ Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of 
 Source gallica.bnf.fr / Bibliothèque nationale de France. Didier Müller cropped and indexed the facsimiles. Daniel Navarro Leiva published comparison transcriptions. Craig Vander Galien directed the AI-assisted reading and takes responsibility for it. [Source index](https://www.apprendre-en-ligne.net/crypto/Figaro/index.php) · [Prior-art checks](PRIOR_ART.md)
 
 The [key](key.tsv) replay: `python docs/_replay.py figaro1887polyphone --check` applies the key to the transcription and compares the output with the French reading. The first letter of each digit is taken as the key's value and the others are declared as polyphony, so 12 of 15 cipher groups agree only through the declared alternatives; none differs without a mark, and the closing group of 5953 is unread. `python3 targets/figaro1887polyphone/replay.py` also checks the decryption and validation files. The repository's French statistical test reports "too short" for these notices.
+
+## Additional sibling notices (`comparisons/`)
+
+Six further notices from the same 1887–1888 reversed polyphonic digit correspondence are archived under `comparisons/{5952,5956,5596,5598,5600,5667}/` (each with visual transcription, `key.tsv`, mechanical `replay.py`, 5,000-trial polyphonic control, and `sources.tsv`; crops not redistributed):
+
+| Cat. | Date | Didier Müller crop (SHA-256) | Control | Reading |
+|---|---|---|---|---|
+| `#5952` | 1887-08-14 | `18870814.jpg` (`de5fe5cbca83cffc…`) | z = 7.28 (0/5,000) | *Merci [lettres], t'aime comme jamais, {Tonie}.* |
+| `#5956` | 1887-09-20 | `18870920.jpg` (`15701c578cfdafbd…`) | z = 7.03 (0/5,000) | *Je t'aime et je désire ma {Mimille}, viens ma chérie.* |
+| `#5596` | 1888-08-09 | `18880809.jpg` (`8682f3b68a28601e…`) | z = 6.06 (0/5,000) | *Suis avec toi le jour, la nuit ; t'aime, te dévore, {Tonie}.* |
+| `#5598` | 1888-08-17 | `18880817.jpg` (`4dbb800168edc4a4…`) | z = 16.85 (0/5,000) | *Merci suave lettre ; folles et sages tendresses, t'aime.* |
+| `#5600` | 1888-08-24 | `18880824.jpg` (`c81d6975fb8633fc…`) | z = 6.48 (0/5,000) | *Moi aussi t'aime, je rêve, je désire, t'appelle [le] [jour].* |
+| `#5667` | 1888-09-14 | `18880914.jpg` (`119918b84b7a8d45…`) | z = 5.19 (0/5,000) | *{Tonie} sage voudrait manger {Mimille} sage et toi.* |
+
+### Resolution of recurring names `62761` and `6992828`
+- **`62761` (reversed `16726`) = `Tonie`**: Appears as signature in `#5952` and `#5596` and as subject with feminine adjective `sage` in `#5667` (*Tonie sage voudrait manger Mimille sage et toi*), resolving the previously open signature group `62761`.
+- **`6992828` (reversed `8282996`) = `Mimille`**: Appears after feminine possessive `ma` in `#5956` (*ma Mimille*) and with `sage` in `#5667`.
