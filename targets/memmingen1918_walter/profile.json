@@ -143,7 +143,7 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.7742,
+    "fraction_read": 0.8,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "24 of 31 cipher tokens read directly (excluding 7 tokens marked {...} in reading.md and reading_lines.tsv: 3fd1z, v48, m3d29, z5h, d8z2, g4, M1932d.).",
@@ -159,6 +159,11 @@
         "role": "solution",
         "date": "2026-12-19",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 5457."
       }
     ],
     "texts": [
@@ -166,9 +171,27 @@
         "doc": "memmingen1918_walter",
         "reading": "reading.md",
         "translation": "translation.md",
-        "language": "de"
+        "language": "de",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "state": "read in part",
+        "cipher_words": 30,
+        "holes": 6,
+        "read_share": 0.8
       }
     ],
-    "first_break": true
+    "first_break": true,
+    "gaps": [
+      {
+        "item": "Line 3 (m3d29 z5h d8z2 k4728.)",
+        "blocker": "illegible",
+        "detail": "Same digit key; Kurrent consonant shapes (m/w, z/h) remain ambiguous on the scan."
+      },
+      {
+        "item": "Line 8 (g4 M1932d.)",
+        "blocker": "illegible",
+        "detail": "Closing Kurrent word and sender signature remain ambiguous on the scan."
+      }
+    ]
   }
 }

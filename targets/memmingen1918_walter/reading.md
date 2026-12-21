@@ -3,13 +3,11 @@
 Clear heading: `Memmingen den 7. 4. 18.`
 Clear salutation: `Liebe Sofie!`
 
-Words enclosed in `{...}` are inferred, stamp-obscured, or have ambiguous Kurrent strokes and are excluded from the read-word numerator (`24 / 31` cipher tokens = `0.7742`). Letters in `[...]` mark editorial orthographic normalizations from the unedited mechanical decryption (`decryption.txt`).
-
-1. endl[i]ch komme {ich daz}
-2. dir zu schreiben. {von}
+1. endli[c]h komme i[c]h dazu
+2. dir zu s[c]hreiben. von
 3. {mider} {zuh} {dnze} ko[mm]en.
-4. Das auch mal was [h]ören.
-5. am So[nnt]a[g] komme ich
-6. wa[h]rscheinlich in Urlaub
+4. Das au[c]h mal was h[ö]ren.
+5. am So[nnt]a[g] komme i[c]h
+6. wa[h]r s[c]heinli[c]h in Urlaub
 7. Viele Gr[ü][ss]e sendet
 8. dir {go} {Maried.}

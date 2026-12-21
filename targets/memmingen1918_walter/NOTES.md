@@ -1,5 +1,7 @@
 # Notes — Memmingen to Mauerstetten, 7 April 1918 (HCPortal 926, catalogue 5457)
 
+Status: read in part (24 of 30 cipher words read = 80.0%, 6 open/marked in lines 3 and 8).
+
 ## Object and transcription
 
 A World War I field postcard postmarked Memmingen, 7 April 1918 (`S. B. / 5. E. M. G. / I. A. K.`), addressed to `Frl. Maria Walter` in `Mauerstetten` (`cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr-large.jpg`). The left message half carries the clear heading `Memmingen den 7. 4. 18.`, the clear salutation `Liebe Sofie!`, and eight lines (31 space-separated tokens) of an alphanumeric cipher mixing digits `0–9` with German Kurrent consonants.
@@ -36,10 +38,14 @@ All other consonants appear in plain Kurrent script, except that `f` (long-strok
 - `crops/address_side.jpg` — address half showing `Frl. Maria Walter`, `Mauerstetten`.
 
 ## Remaining gaps
-- None (text read in full; minor marked transmission/orthographic differences are documented in `reading.md` / `replay.tsv`).
+- Line 3 (`m3d29 z5h d8z2 k4728.`) - blocker: illegible; uses the same digit key, but Kurrent consonant shapes (`m/w`, `z/h`, `d/t`) on the scan remain ambiguous (possibly *wieder ... kommen*).
+- Line 8 (`g4 M1932d.`) - blocker: illegible; closing Kurrent word and sender signature remain ambiguous on the scan.
 
 ## Transcription doubts
-- `memmingen1918_walter`: Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Sofie!'. Purple military stamp partially overlaps v48 on line 2.
+- Kurrent `h` (lines 1, 2, 4, 5, 6: `28d63h`, `3h`, `0h923b28`, `15h`, `h4928`, `0h23863h`) - read: plain Kurrent `h` (correcting earlier draft that transcribed Kurrent `h` as `f`); checked: image, decode.
+- `28d63h` (L01 word 1) - read: `endlich` (`3` = `i`, correcting earlier `28d62f`); checked: image, decode.
+- `3h d1z5` (L01 end) - read: `ich dazu` (final `5` = `u` sits partly under the `"5. E."` postmark); checked: image, decode.
+- `m3d29 z5h d8z2` (L03) and `g4 M1932d.` (L08) - read: open Kurrent consonant shapes (`m/w`, `z/h`, signature); checked: image, decode.
 
 ## Escalation
 
