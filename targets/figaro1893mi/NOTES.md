@@ -1,34 +1,36 @@
-# Le Figaro MI personal cipher notices (1893, cat. 6088 & 6090)
+# Le Figaro MI personal cipher notices (Sept–Oct 1893, cat. 6088, 6112, 8424, 6090)
 
-Status: read in part (13/23 words = 56.5% exact in mechanical replay, 10 marked telegraphic abbreviations and compositor slips; first break).
+Status: read in part (15/33 words = 45.5% exact in mechanical replay, 18 marked telegraphic abbreviations and compositor slips; `first_break: false`, `read from existing decipherment`).
 
 ## Overview
-- **Cipher system**: Zero-free-parameter hybrid substitution recovered jointly from `#6088` (1893-09-14) and `#6090` (1893-10-04):
-  - Letters `a..r` undergo a reciprocal involution `a..r <-> r..a` (`C + P = 17`, with uppercase `B` consistently printed for `q`).
-  - Letters `r..z` are encoded by a 27-complement numeric tail `9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z` (so `r` has two homophones: `a` and `9`).
-- **Statistical controls**: 5,000-trial random key permutation controls against the French lexicon pass with **0/5,000 exceedances** (`#6088`: `z = 7.56`; `#6090`: `z = 6.55`).
+- **Cipher system**: Reciprocal letter involution on `a..r <-> r..a` (`C + P = 17`, with uppercase `B` consistently printed for `q`) paired with a 27-complement numeric tail `9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z`.
+- **Prior art**: Daniel Navarro Leiva published all four Sept–Oct 1893 `MI` notices (`#6088`, `#6112`, `#8424`, `#6090`) with this key on 7 Dec 2026 (`Dani-Navarr0/Ciphers`, `Solved/Le Figaro/1893 MI family/`). Lance Skarada independently submitted the same key and readings in PR `#2950`.
 
 ## Notices
-| Cat. | Date | Crop (SHA-256) | Replay (words) | Control | Reading |
-|---|---|---|---|---|---|
-| `#6088` | 1893-09-14 | `18930914-MI.jpg` (`5c231c586fccc075…`) | 9/16 exact (7 marked) | z = 7.56 (0/5,000) | *T'embrasse de la tête aux pieds, avec long arrêt à deux stations qui me manquent beaucoup.* |
-| `#6090` | 1893-10-04 | `18931004-MI.jpg` (`8f569bff69fc937c…`) | 4/7 exact (3 marked) | z = 6.55 (0/5,000) | *Navré, étant seul jusqu'à samedi, {siquid}, [mardi], non.* |
+| Cat. | Date | Crop (SHA-256) | Mechanical output | Reading |
+|---|---|---|---|---|
+| `#6088` | 1893-09-14 | `18930914-MI.jpg` (`5c231c586fccc075…`) | `tembr de la tete tux rieds av long / arret a deux stations qui md manq beauc` | *(je) t'embrasse de la tête aux pieds, avec long arrêt à deux stations qui me manquent beaucoup.* |
+| `#6112` | 1893-09-23 | `18930923-MI.jpg` (`aa22014d4db0c346…`) | `esr nouv let` | *{MI — Bar — Dra de sam —} [espère] [nouvelles], [lettre] {— Bran.}* |
+| `#8424` | 1893-09-29 | `18930929-MI.jpg` (`9a4ba20c9dfe7a91…`) | `q bon te ret ru viend vit` | *{Mi. Dra sam — Coal 2 —} [que] bon te [retour] ; [rue], [viendrai] [vite].* |
+| `#6090` | 1893-10-04 | `18931004-MI.jpg` (`8f569bff69fc937c…`) | `etant sel jusq samedi siquid / mar? non` | *Navré, étant seul jusqu'à samedi, {siquid}, [mardi], non.* |
 
 ## Transcription doubts
-- **#6088 `763` (`tux` -> `[aux]`)**: Printed `7` (`t`) instead of `r` (`a`); visually verified on `18930914-MI.jpg`.
-- **#6088 `ajno8` (`rieds` -> `[pieds]`)**: Printed `a` (`r`) instead of `c` (`p`); visually verified.
-- **#6088 `fo` (`md` -> `[me]`)**: Printed `o` (`d`) instead of `n` (`e`); visually verified.
-- **#6088 telegraphic abbreviations**: `tembr` (`[tembrasse]`), `av` (`[avec]`), `manq` (`[manquent]`), `beauc` (`[beaucoup]`) are standard newspaper abbreviations marked as holes in replay.
-- **#6090 `n7re78ng` (`etantsel` -> `[etant] [seul]`)**: Run-together with omitted `6=u` in `seul`.
-- **#6090 `i68B` (`jusq` -> `[jusqua]`)**: Standard abbreviation.
-- **#6090 `fr90` (`mar?` -> `[mardi]`)**: Final glyph is printed `0`, outside the `1..9` tail; left open (`?`) in `key.tsv` and bracketed as `[mardi]` (likely a slip for `o=d`, pairing with preceding `samedi`; secondary possibility `mari`).
-- **#6090 `8jB6jo` (`siquid`)**: Decodes cleanly letter-for-letter as Latin *siquid* ("if anything").
+- **#6088 `763` (`tux` -> `[aux]`)**: read: `[aux]` (printed `7` for `r`); checked: image, decode.
+- **#6088 `ajno8` (`rieds` -> `[pieds]`)**: read: `[pieds]` (printed `a` for `c`; compositor slip); checked: image, decode.
+- **#6088 `fo` (`md` -> `[me]`)**: read: `[me]` (printed `o` for `n`); checked: image, decode.
+- **#6088 `in` / `7nfq9` (`tembr`)**: read: `[tembrasse]` (clear framing `and in` precedes `7nfq9`; implied subject *je* noted in translation); checked: image, decode.
+- **#6112 `n8a` (`esr` -> `[espere]`)**: read: `[espere]` (printed `a` for `c` = `p`, same slip as `ajno8` in `#6088`); checked: image, decode.
+- **#6090 `n7re7 8ng` (`etant sel`)**: read: `[etant] [seul]` (printed with a space `n7re7 8ng`, omitted `6=u` in `seul`); checked: image, decode.
+- **#6090 `fr90` (`mar?` -> `[mardi]`)**: read: `[mardi]` (printed `0` outside `1..9` tail, left open `?` in `key.tsv`); checked: image, decode.
 
 ## Remaining gaps
-- 10 of 23 words are marked holes in mechanical replay (telegraphic abbreviations, 3 single-letter compositor slips in `#6088`, and the single open digit `0` in `#6090` `fr90`). Because exact replay share is 56.5%, the target is classified `read in part`.
+- 18 of 33 words across the four notices are marked telegraphic abbreviations, compositor slips, or the open digit `0` in `#6090` `fr90` - blocker: too-short; the key is completely fixed across the four notices and no fuller text appears in print.
 
 ## Escalation
-- [x] Checked sibling *Le Figaro* `MI` notices (`#6088` and `#6090` consolidated here; catalogue notes a separate dated sibling `#8424` with an unverified external index reference, not included).
-- [x] Checked `Dani-Navarr0/Ciphers` and `aureleindicia/figaro-cryptogrammes` (no prior published solution for `#6088` or `#6090`).
-- [x] Verified both notices against Didier Müller's Gallica crops (full SHA-256 hashes in `sources.tsv`; crops not redistributed).
-- [ ] Physical archive inspection (not applicable; printed newspaper available on BnF Gallica).
+- [x] siblings: Consolidated all four Sept–Oct 1893 `MI` notices (`#6088`, `#6112`, `#8424`, `#6090`) into one folder.
+- [x] clear-pages: Verified all four crops against Didier Müller's Gallica images (SHA-256 in `sources.tsv`).
+- [x] known-keys: Confirmed shared reciprocal involution + 27-complement digit key across all four notices.
+- [x] print: Cross-checked against Daniel Navarro Leiva's `1893 MI family/` (7 Dec 2026) and BnF Gallica issues.
+- [x] key-rebuild: All active letters and digits 1–9 are fixed; only digit `0` in `#6090` `fr90` remains open.
+- [x] retry: Added `#6112` and `#8424`, corrected `n7re7 8ng` spacing and `ajno8` slip note.
+- [ ] physical: Printed newspaper available on BnF Gallica; no manuscript archive exists.

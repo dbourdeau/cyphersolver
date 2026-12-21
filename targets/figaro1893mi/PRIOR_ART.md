@@ -1,7 +1,5 @@
-# Prior Art Search — `figaro1893mi` (Catalogue #6088, #6090)
+# Prior Art — `figaro1893mi` (Catalogue #6088, #6112, #8424, #6090)
 
-- Checked `dbourdeau/cyphersolver` (`targets/` and open/closed PRs): no existing target or solution for `#6088` or `#6090`.
-- Checked `Dani-Navarr0/Ciphers` and `aureleindicia/figaro-cryptogrammes`: no published key or reading found for `18930914-MI.jpg` (`#6088`) or `18931004-MI.jpg` (`#6090`).
-- Checked Didier Müller's *Le Figaro* archive: both crops are indexed under 1893 *Non décryptées*.
-- Note on sibling `#8424`: catalogue metadata notes an unverified external index entry for a different dated MI notice (`#8424`), which is not included here.
-- Conclusion: `first_break: true` for `#6088` and `#6090` (key recovered independently from ciphertext across both notices).
+- **Prior solution**: Daniel Navarro Leiva published all four September–October 1893 `MI` notices (`#6088`, `#6112`, `#8424`, `#6090`) with this reciprocal involution + 27-complement digit key on 7 Dec 2026 (`Dani-Navarr0/Ciphers`, `Solved/Le Figaro/1893 MI family/`), and the catalogue entry for `#8424` points there.
+- **Independent confirmation**: Lance Skarada submitted the same key and readings in PR `#2950` before this PR.
+- Accordingly marked `first_break: false` with `outcome.method: "read from existing decipherment"`.
