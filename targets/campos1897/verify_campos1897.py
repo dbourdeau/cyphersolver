@@ -124,6 +124,23 @@ def main():
     if rj_units != val_lines:
         errors.append(f"replay.json units ({rj_units}) != validation.tsv lines ({val_lines})")
 
+    doc_read_map = {str(d["id"]): d.get("read") for d in prof.get("documents", [])}
+    for t in (prof.get("outcome") or {}).get("texts", []):
+        tid = str(t["doc"])
+        rtxt = (HERE / t["reading"]).read_text(encoding="utf-8")
+        rtxt = re.sub(r"<!--.*?-->", "", rtxt, flags=re.S)
+        rwords = [w for sp in re.findall(r"⟦(.*?)⟧", rtxt, flags=re.S) for w in sp.split() if re.search(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]", w)]
+        rholes = [w for w in rwords if "{+" in w or "[" in w]
+        rn, rh = len(rwords), len(rholes)
+        rrs = round((rn - rh) / rn, 4) if rn else 0.0
+        rst = "read" if rrs >= 0.95 else "read in part"
+        if (t.get("cipher_words"), t.get("holes"), t.get("read_share"), t.get("state")) != (rn, rh, rrs, rst):
+            errors.append(f"outcome.texts recount mismatch on #{tid}: profile=({t.get('cipher_words')},{t.get('holes')},{t.get('read_share')},{t.get('state')}) readings=({rn},{rh},{rrs},{rst})")
+        if doc_read_map.get(tid) != rst:
+            errors.append(f"documents[].read mismatch on #{tid}: {doc_read_map.get(tid)} != {rst}")
+        if "counted as read" in (t.get("note") or "").lower():
+            errors.append(f"outcome.texts note for #{tid} still says 'counted as read'")
+
     if errors:
         for e in errors:
             print("FAIL:", e)
