@@ -200,3 +200,11 @@ counted either way; with 153 those words no longer depend on the sign. Two AI mo
 Contamination: the letter has a plain copy of its time in the same bundle (`conditions.prior_solution`: in archive, found
 after reading). The key was recovered here from other pairs and is unaffected; whether the reading still counts as a first
 break is for the maintainer (`outcome.first_break`).
+
+## Clear copy 3594,153
+
+AGS Estado leg. 3594 no. 153 (PARES 3586887) is a letter entirely in plain Spanish, signed (Count of Siruela, "Genova y Mayo 19 de 1638"), with the same text as the cipher 156: the same two plain passages and, between them, the 94 cipher words in the same order. It is a parallel plain text of the same dispatch, not a desk decipherment of 156 (nothing on the sheet ties it to one). It is transcribed in `validation/153_plain.txt` (Opus reading, not blind; second reading by Fable, blind to the cipher; uncertain readings listed in its header) and aligned word by word in `validation/153_alignment.tsv`.
+
+Result of the alignment: 92 of the 94 cipher words are confirmed by 153; 1 differs (no. 40, cipher "provisiones", plain "provision"; kept sure under answer 2 above); 1 stays unsettled (no. 29, code 197, "Don Fran[cis]co[?] de M[e]lo[?]", abbreviated under blotted ink). The six words the plain copy would settle (marqués, aquí, instancias, haciendo, faltando, quien) are read the same way by both readers. Method category of those six words: "read from existing decipherment"; no key value is taken from 153.
+
+The recount to 93 of 94 (0.989) is reported but NOT applied. Under answer 1 above it applies only when the #710 and sheet G corrections are also committed to `transcription.txt`, `decryption.txt` and `reading.md` (condition (b)); this change does not do that. The figures stay as above and the class is unchanged.
