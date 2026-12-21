@@ -51,3 +51,11 @@ a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Added 1880 L. C. 15 notices (`notices/5569`, `5570`, `5571`, `5572`, `5573`, `5578`)
+- Extended `key.tsv` with `4=f`, `8=p`, `a=q`, `b=g`, `u=j`, and provisional singleton `r=h` (one occurrence in `5572` `chass[e]`; recorded as provisional).
+- Moved `5571`, `5573`, and `5578` from `comparisons/README.md` into `notices/<id>/`; all six notices follow the series convention (expanded abbreviations bracketed as holes; no `crops/` republished).
+- **`5569`:** `5 = v` (`Re[v][iens]`) is recorded as provisional (single occurrence in this notice, consistent with `5859` `[Vais]`).
+- **`5570`:** `86355mgp` (`prammend`) remains open (`blocker: workable` / `too-short`); `5sys` decodes to `mbmb` under the table (Reinhard's string drops a letter).
+- **`5572`:** `r = h` (`chass[e]`) is a provisional singleton; `nul chass` kept marked as an expansion.
+- **`5573`:** Matches Reinhard's confirmed reading word-for-word (`read from existing decipherment`; transcription and verification by `agp1p7`).
