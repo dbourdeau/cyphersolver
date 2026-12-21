@@ -153,11 +153,10 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
+    "method": "read from existing decipherment",
     "method_basis": "Word-divided French monoalphabetic substitution recovered jointly across #8296, #8297, and #8300.",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
     "provenance": "contributed",
     "verification": [
@@ -173,7 +172,12 @@
       {
         "who": "aureleindicia",
         "role": "prior solution",
-        "note": "Catalogue entry and series reference in figaro-cryptogrammes."
+        "note": "Published key and readings for the 1882 heading-5 ('Berthe') notices (29 Nov 2026, figaro-cryptogrammes)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published readings for the 1881–1882 Berthe family (7 Dec 2026, Dani-Navarr0/Ciphers, Solved/Le Figaro/1881-1882 Berthe family/)."
       },
       {
         "who": "didier-muller",
@@ -187,9 +191,9 @@
       },
       {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-21",
-        "note": "Independent visual transcription, key recovery, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
       }
     ],
     "texts": [
@@ -204,7 +208,8 @@
         "transcription": "notices/8296/transcription.txt",
         "decryption": "notices/8296/decryption.txt",
         "reading": "notices/8296/reading.md",
-        "translation": "notices/8296/translation.md"
+        "translation": "notices/8296/translation.md",
+        "floor_used": true
       },
       {
         "doc": "8297",
@@ -217,7 +222,8 @@
         "transcription": "notices/8297/transcription.txt",
         "decryption": "notices/8297/decryption.txt",
         "reading": "notices/8297/reading.md",
-        "translation": "notices/8297/translation.md"
+        "translation": "notices/8297/translation.md",
+        "floor_used": true
       },
       {
         "doc": "8300",
@@ -230,7 +236,8 @@
         "transcription": "notices/8300/transcription.txt",
         "decryption": "notices/8300/decryption.txt",
         "reading": "notices/8300/reading.md",
-        "translation": "notices/8300/translation.md"
+        "translation": "notices/8300/translation.md",
+        "floor_used": true
       }
     ],
     "key_file": [
