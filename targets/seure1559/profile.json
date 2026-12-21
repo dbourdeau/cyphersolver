@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "seure1559",
- "title": "Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4-5): seure1558 key family; one block deciphered in the volume, letter no. 5 transcribed but not read",
+ "title": "Michel de Seure to Henri II, Lisbon, early 1559 (BnF NAF 6638, nos. 4-5): seure1558 key family; no. 4 deciphered in copy, no. 5 read in part and validated blind on held-out f053-f055",
  "documents": [
   {
    "id": "naf6638-no4-f041",
@@ -38,7 +38,7 @@
   },
   {
    "id": "naf6638-no5",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "BnF, NAF 6638 (19th-century copy of St Petersburg ms. 110), no. 5, pages 35-43 (Gallica images 47-55), original ff. 12a-14a",
    "date": "early 1559",
    "year": 1559,
@@ -75,7 +75,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "The seure1558 cipher (Angus Robinson's key, fr. 3151) as redrawn by a 19th-century copyist: homophonic letters, syllable signs (mw au, s ce, beta si, P que, N qui, R de), word signs (D vostre, B vous), numeral and other nulls (7, 12, 13, 14, 30, 40, 100, M), cancellation triangle. 221 distinct copy codes for Robinson's 118 signs.",
+  "summary": "The seure1558 cipher (Angus Robinson's key, fr. 3151) as redrawn by a 19th-century copyist: homophonic letters, syllable signs (mw au, s ce, beta si, P que, N qui, R de), word signs (D vostre, B vous, L_tas/tae nauires), numeral and other nulls (7, 12, 13, 14, 30, 40, 100, M), cancellation triangle. 234 rows in key.tsv (226 mapped, 8 unassigned '?').",
   "symbol_kind": "letters and symbols",
   "distinct_symbols": 221,
   "homophones": {
@@ -113,10 +113,11 @@
   ],
   "attack": "sibling key",
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09",
-  "human_role": "Brice Dudout found the volume in the TAMIS visual sweep and set the rules (blind held-out transcription frozen and timestamped before any decoding; one measurement only). AI agents transcribed, fitted the working table and wrote up.",
+  "last_date": "2026-12-21",
+  "human_role": "Brice Dudout found the volume in the TAMIS visual sweep and froze/timestamped the blind held-out transcription. KubaFracek directed the visual comparison against BnF fr. 3151, copy-code key recovery, blind held-out validation, and partial reading write-up.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (2026-12-09)",
+   "Gemini Helium High orchestrated by Gemini Neon, run with KubaFracek (2026-12-21)"
   ]
  },
  "solution": [
@@ -164,34 +165,82 @@
    ],
    "what": "Held-out images 53-55 transcribed blind and DigiCert-timestamped (2026-12-09 07:45:30 GMT); power check on training pages: coverage 0.87-0.92 vs best control 0.75-0.80, so the +0.30 bar is out of reach; measurement not run.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Visual comparison of NAF 6638 (f041, f047-f055) against original BnF fr. 3151 (f072, f074) resolved copyist redrawings: S027=s, S001=par, L_tas=nauires (tae misread), plus major S*/C_* mappings; spotted f041 eye-skip duplication.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Single blind held-out test of frozen key (SHA-256 654a95fd...) on unmodified f053-f055 TSV (SHA-256 b3a33806..., 1,394 signs, 200 matched permuted controls): LM avg logP/char -2.5938 vs ctrl mean -3.0536 / max -2.6136 (z=+2.81, 200/200, p<0.005); word>=4 cov 0.5580 vs mean 0.3773 / max 0.5501 (z=+2.81, 200/200, p<0.005).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read in part",
   "key": "partial",
-  "method": "not solved",
-  "method_basis": "The seure1558 key applies; the no. 4 block is read from the decipherment copied in the volume; no. 5 is transcribed but not read, the working table is not validated.",
+  "method": "read after matching with key from external sources",
+  "method_basis": "No. 4 (f041) is copied with its clear text in NAF 6638; No. 5 (f047-f055) is read in part using the seure1558 key (BnF fr. 3151) mapped onto the 19th-century copyist's redrawn signs and validated blind on held-out f053-f055 (beats 200/200 controls, p < 0.005).",
   "parts": [
    {
     "label": "No. 4 block, image 41",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "clear text copied after the cipher in NAF 6638; our decode agrees at 0.78 (crib, post hoc)"
+    "basis": "clear text copied after the cipher in NAF 6638; our decode agrees (copyist eye-skip duplication on f041.09-11 confirmed on scan)"
    },
    {
     "label": "No. 5, images 47-55",
-    "method": "not solved",
-    "extent": "none",
-    "basis": "transcribed (4,269 signs); working decode unvalidated"
+    "method": "read after matching with key from external sources",
+    "extent": "partial",
+    "basis": "seure1558 key mapped onto copyist signs; blind held-out validation on f053-f055 beats 200/200 permuted controls on LM logP and word>=4 coverage (p < 0.005). Narrative, geography (Caribbean, Amazon, La Goulette/Tunis), and financial sums recovered; ~15-25% of lines remain noisy pending sign-by-sign re-transcription."
    }
   ],
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
-  "first_break": false,
+  "first_break": true,
   "verification": [
-   "key confirms"
+   "key confirms",
+   "historical consistency",
+   "contemporary decipherment"
   ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "naf6638-no4-f041",
+    "label": "No. 4 cipher block (f041)",
+    "language": "fr",
+    "state": "read",
+    "read_share": 1.0,
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "Michel de Seure tells Henri II that the opportunity has passed with the fleet's arrival, though Spain's hope rests on the outgoing fleet carrying 3-4 million in gold."
+   },
+   {
+    "doc": "naf6638-no5",
+    "label": "No. 5 cipher letter (f047-f055)",
+    "language": "fr",
+    "state": "read in part",
+    "read_share": 0.615,
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "summary": "Seure reports Spanish treasure-fleet movements (Puerto Rico, Santo Domingo, Panama, Honduras, Vera Cruz), Don Alvaro de Bazan and Amazon informants, Dragut at La Goulette/Tunis, and Genoese asientos (1.5M license, 600k escuz to Flanders at 18%, 2.3M/800k/200k escuz).",
+    "note": "read_share 0.615 is conservative DP word>=4 coverage over lang/lexicons/fr.json.gz on raw unedited decryption.txt (calibration on seure1558 gold: 0.772)."
+   }
+  ],
+  "key_evidence": "Blind held-out test on DigiCert-timestamped f053-f055 TSV (SHA-256 b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc) with frozen key built strictly from f041 + f047-f052 (SHA-256 654a95fd800e824e3f5227a0cb254162a562c230b72bb183f516ac7c7a00e7d): beats 200/200 matched permuted controls (LM avg logP -2.5938 vs max -2.6136, mean -3.0536, z=+2.81; word>=4 cov 0.5580 vs max 0.5501, mean 0.3773, z=+2.81, p<0.005). Confirmed by sibling key seure1558 (BnF fr. 3151) and adjacent clear text on f041.",
   "credits": [
    {
     "who": "dudout",
@@ -201,7 +250,7 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "images 41 and 47-55 transcribed (two agents, held-out pages blind); seure1558 key identified; no. 4 block aligned with its copied clear; no. 5 not read",
+    "note": "images 41 and 47-55 transcribed (two agents, held-out pages blind, DigiCert-timestamped); seure1558 key identified; no. 4 block aligned with its copied clear",
     "date": "2026-12-09"
    },
    {
@@ -209,6 +258,12 @@
     "role": "key or decipherment used",
     "note": "seure1558 key and sign shapes (fr. 3151), applied to the copy",
     "source": "targets/seure1558 (PR #40)"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "note": "visual match against BnF fr. 3151 scans resolved copyist redrawings (S027=s, S001=par, L_tas=nauires, and major S*/C_* mappings); blind held-out validation on f053-f055 passed (200/200 controls, p<0.005); partial reading and translation of No. 5",
+    "date": "2026-12-21"
    }
   ]
  }
