@@ -21,7 +21,7 @@ Method: read from existing decipherment (key extracted from the contemporary int
 
 - **System:** Combined homophonic substitution and nomenclature (82 attested key entries in `key.tsv`):
   - Grave-accented alphabetical series `15'`–`36'` (`a`–`z` skipping `j, k`, with `35'=z`, `36'=y`; 21 of 22 attested in this letter).
-  - 24 single-letter/barred-digit homophones (`a, c, d, d-, dr, f, m, mt, n, p, p-, q, q-, r, s, t, x, y, z-, 0, 6, 7, 7-, 7=`), with `dr` showing documented polyphony (`i` primary in 8 occurrences, `o` in 5 occurrences, declared in `replay.py` `POLYPHONY`).
+  - 24 single-letter/barred-digit homophones (`a, c, d, d-, dr, f, m, mt, n, p, p-, q, q-, r, s, t, x, y, z-, 0, 6, 7, 7-, 7=`), with `dr` showing documented polyphony (`i` primary in 9 occurrences, `o` in 5 occurrences, declared in `replay.py` `POLYPHONY`).
   - 37 trema-marked (`N:`) syllables and nomenclature words, including `4:` (*Roy*), `8:` (*monsieur de Lionne*), `24:` (*Madrid*), `36:` (*portugais*), `43:` (*le Comte de la Torre*), `50:` (*cour*), `54:` (*dans*), `58:` (*faueur*), `75:` (*nous*), and `107:` (*vous*).
 - **The `-ez` endings:** in three places (*l'avez*, *consideriez*, *afectionnez*) the sign transcribed `t` (= *n*) stands where the gloss has *z*. The sign there has a stroke across the top of the stem and may be a distinct sign for *z*; the reading marks the *z* each time.
 - **Shared original/duplicate scribal slips:** Several single-letter slips (`7-` for `7=` in *ministre* at `f191_L09` / `f208_L09`; `7-` for `7` in *louer* at `f192_L07` / `f209_L14`) appear identically in both the glossed original and the bare duplicate.

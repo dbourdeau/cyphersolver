@@ -2317,6 +2317,22 @@
    ],
    "rows": [
     {
+     "target": "**Gen. Bernardo Reyes (Monterrey) → President Porfirio Díaz**, four messages in the 1885 code, CEHM-Carso, Fondo DLI, DLI.2.283.1, DLI.2.292.1, DLI.2.299.1, DLI.3.409.1 (catalogue items 1446, class A, narrowed to the Cervantes telegram DLI.2.333.1, and 10747, class B, removed; contributed by Feng-Yi (Hamilton) Wang, PR #2670, #2774)",
+     "date": "10–27 Nov 1885",
+     "landed": "21 Dec 2026",
+     "extent": "partial (71 of 98 cipher words: 12 of 19, 21 of 33, 25 of 33, 13 of 13; 27 holes, 26 groups with no value and one bracketed name)",
+     "result": "**Key recovered based on plaintext from external sources**: a numerical code of three-digit syllables and four- and five-digit dictionary words with written plural and verb operators, not the 1886 table (23 conflicts); the 1885 table rebuilt from the translations and clear drafts on eleven sibling sheets of Nov-Dec 1885 (DLI.2.283.2 the clear minute of 2.283.1), 28 values added from the 1886 table by a shift rule (syllables -50, words a constant per initial letter), each confirmed by its sentence; DLI.3.409.1 matched to Reyes's boxed clear draft on the same sheet. Treviño and the Governor will propose Villarreal; the State Government suspends the elections where the opposition won; Cisneros is preparing armed men; citizens ask the Senate for a provisional governor. Open: 26 groups in neither table (no key material) and one spelled name kept in brackets. Not counted: Cervantes's telegram DLI.2.333.1 (a different two-digit key, two words deciphered; stays open as catalogue 1446) and DLI.4.649.1 (1886 table, see diaz1886).",
+     "where": "[`targets/reyes1885/`](targets/reyes1885/) · [write-up](https://cyphersolver.com/reyes1885.html)"
+    },
+    {
+     "target": "**Thomas Maynard (Lisbon) → Secretary John Thurloe**, English consul's letter printed in Birch, Thurloe State Papers VI (1742), p. 49, from Bodleian MS. Rawl. A. 47, p. 140 (not seen) (catalogue item 4724, class C, removed; contributed by William L. L. Williams V, PR #2713; not on DECODE)",
+     "date": "20 Feb 1657 N.S.",
+     "landed": "21 Dec 2026",
+     "extent": "partial (0.5; 2 of 4 cipher words; Nathaniel and Cadiz probable)",
+     "result": "**Key recovered based on plaintext from external sources**: one number per letter and a three-digit code number for a place, 20 numbers in three runs, printed by Birch with no decipherment. Maynard's own clear letters name the merchant (16/26 March 1657, \"Mr. Bucer is departed\", Birch VI p. 118; 18/28 April, Blake \"would not permit mr. Brucer to goe into Cadiz\", VI p. 210), which fixes the five-number surname (22 b, 50 u, 21 c, 30 e, 75 r); the given name's repeats fit only Nathaniel among 172 English names (control.py); 158 is probably Cadiz from context. *a Dutch ship for {Cadiz} ... an Inglish merchant, whose name is {Nathaniel} Bucer. He hath lived sixteen yeares in that place*. Maynard's other letters in Birch VI-VII searched: only 29 Jan 1657 has code numbers (158, 160, 282), unnamed. Open: 158 = Cadiz and Nathaniel are probable (too short); the manuscript not seen.",
+     "where": "[`targets/maynard1657/`](targets/maynard1657/) · [write-up](https://cyphersolver.com/maynard1657.html)"
+    },
+    {
      "target": "**Luigi di Andrea Lotti ('Loisius'), Rome → Lorenzo de' Medici**, Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, no. 11 and the slip filed with it (\"12 bis\") (catalogue item 2558, class A, removed; contributed by William L. L. Williams V, PR #2738)",
      "date": "31 Jul 1485",
      "landed": "18 Dec 2026",
@@ -4699,6 +4715,14 @@
    ],
    "rows": [
     {
+     "target": "**Eliezer ben Samuel (very probably), dated cipher notes in a Hebrew miscellany**, Universitätsbibliothek J. C. Senckenberg, Frankfurt am Main, Ms. hebr. oct. 256, f. 55r, with the cipher table on f. 54v (catalogue item 3700, class B, removed; contributed by William L. L. Williams V, PR #2715; not on DECODE)",
+     "date": "6 Feb 1560 – 21 Oct 1563",
+     "landed": "21 Dec 2026",
+     "extent": "complete (7 of 8 cipher words, 87.5%; short-text floor)",
+     "result": "**Read after matching with key from external sources**: the eleven-row reciprocal table written on the facing f. 54v (the first eleven letters paired with the last eleven at a different shift per row, rows labelled by letter pairs; the system Porta printed in 1563), keyed with אליעזר (Eliezer), restarted at each note; of all 1,771,561 six-row keys only this one makes the four checkable words common Hebrew (control.py). *היתה זוגתי ‹…›* (my wife was ...) and twice *הלכה לבית הטבילה* (she went to the house of immersion): a private record of the wife's visits to the mikveh, 6 Feb 1560, 25/26 Feb 1560 and 21 Oct 1563 (Julian), the clear dates checked against the calendar. The writer signs on f. 55v as Eliezer ben Samuel. Open: note 1 word 2 (two letters under a descender; no sharper image online); the day of note 2, 28 or 29 Adar I.",
+     "where": "[`targets/frankfurt256/`](targets/frankfurt256/) · [write-up](https://cyphersolver.com/frankfurt256.html)"
+    },
+    {
      "target": "**Runes on a Sassnitz postcard**, unposted picture postcard \"Sassnitz a. Rügen. Panorama\" (Kunstverlag v. Ferdinand Becker, Sassnitz), private, oldthing listing 61466278, seller pit2fast (catalogue item 10664, class C; contributed by Feng-Yi (Hamilton) Wang, PR #2777; not on DECODE)",
      "date": "c. 1900 (undivided back, before c. 1905)",
      "landed": "19 Dec 2026",
@@ -5601,6 +5625,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Charles Colbert de Croissy (Rome) → Cardinal Mazarin and Jean-Baptiste Colbert**, four letters with passages in the Colbert–Croissy numerical nomenclator (Tomokiyo DE=91), BnF MS Baluze 178 fols. 128r–128v (end of the duplicata of 10 Jan 1661), 130v–131r, 135v–137r (to J.-B. Colbert) and 138r–139v (duplicata of 17 Jan 1661) (Gallica btv1b9001581s, f309–f334) (not a catalogue entry; contributed by William L. L. Williams V, PRs #2822, #2828, #2894; no DECODE record known)",
+     "date": "10 and 17 January 1661",
+     "landed": "21 Dec 2026",
+     "extent": "complete (0.964; 715 of 742 words exactly as the key gives them, 27 marked, 0 unmarked; letter 1 about 192 of 204, letter 2 103 of 106, letter 3 225 of 229, letter 4 197 of 205)",
+     "result": "**Read with known key** (letter 1 also read from the existing decipherment): Satoshi Tomokiyo's chart of the Colbert–Croissy cipher (Cryptiana, DE=91), which names fols. 130, 135 and 138 as readable and quotes their opening words, extended with 24 codes from glosses of the time on other DE=91 leaves of Baluze 178. William L. L. Williams V (with Google Gemini and Anthropic Claude) had each letter transcribed by two blind readers and a blind tie-breaker (94.43–98.01% agreement) and checked 32 doubtful groups by eye (17 corrections); control: 92.5% of decoded letters in French words against at most 80.3% for 1,000 shuffles (z = 8.21). Letter 1 was compared word by word with the clerk's interlinear decipherment of its original (fols. 121r–125v, pointed out in review 20 Dec 2026): it agrees except supplied letters and two abbreviations, and corrected two blind readings. Cardinal d'Este on the Duke of Modena's claims and Spain's war with Portugal; the Pope's illness and Retz's agents meeting Chigi, with the Pope's Latin sentence to Retz; Castro, Cardinal Antoine Barberini and Saint-Vaast d'Arras; Artois and Roussillon. Open: codes 129, 364, 368, 371, 388, 418 with no gloss, a few groups kept as written, the original of letter 4 not found; letter 1 graded A, letters 2–4 B by an AI review, not a person.",
+     "where": "[`targets/croissy1661/`](targets/croissy1661/) · [write-up](https://cyphersolver.com/croissy1661.html)"
+    },
     {
      "target": "**Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)**, SWET radiogram No. 185 (Berlin nr. 75, 41 words), Polish intercept, Central Military Archive (CAW-WBH), Warsaw, I.301.8.660 part 1, PDF p. 63 (catalogue 11200, class B, removed; contributed by Feng-Yi (Hamilton) Wang, PR #2798; not on DECODE)",
      "date": "5 Apr 1921",
@@ -7128,6 +7160,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Heinrich III of Nassau-Breda (Valladolid; Toledo) → Wilhelm of Nassau-Dillenburg**, two letters with passages in one sign cipher, Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 170 III Nr. 29 (fols. 19r–19v, 28, 30r; glossed sheet images 024–025; fair copy fols. 22–26, 29) and Nr. 30 (ff. 126v–127v, 130r–130v; clear copy ff. 128r–129r) (catalogue 561, C, removed, and lead 2026; contributed by William L. L. Williams V, PRs #2795 and #2817; not on DECODE)",
+     "date": "20 March 1523 and 28 October 1525",
+     "landed": "21 Dec 2026",
+     "extent": "complete (0.958; 867 of 905 words exactly as the key gives them, 31 marked, 6 unread; 1525: 620 of 648; 1523: 247 of 257)",
+     "result": "**Read from the existing decipherment**: both files hold a decipherment of the time, a clear copy of the six 1525 cipher blocks (ff. 128r–129r) and, for 1523, a working sheet with the plaintext over the cipher (images 024–025) and a fair copy (fols. 22–26, 29); the project's lead vetting had noted the 1523 gloss on 3 Nov 2026. William L. L. Williams V (with Google Gemini and Anthropic Claude) rebuilt the key against the 1525 copy (one sign added, c), extended it from the 1523 copy (sp, a second k and g, two nulls), transcribed the cipher by shape from the microfilm (1523 by two blind readers and a blind tie-breaker) and checked 25 doubtful signs by eye; replay 867 of 905 words exact, 0 unmarked; control 3,450 of 4,342 letters in German words against at most 2,840 for 2,000 shuffled keys. 1523: Charles V will marry the heiress of the Marquis of Zenete to a foreigner and names the Prince of Orange and Heinrich; the cipher postscript says her father was a bastard. 1525: Hesse offers terms in the Katzenelnbogen dispute only for fear of the peasants; 12,000–15,000 gulden a year is too little now that Nassau has the judgment. Open: seven signs illegible on the microfilm, stretches of 1525 blocks 3, 5 and 6 not understood, the 1523 working sheet not transcribed; both readings graded B by an AI review, not a person.",
+     "where": "[`targets/nassau1525/`](targets/nassau1525/) · [write-up](https://cyphersolver.com/nassau1525.html)"
+    },
+    {
+     "target": "**Abbé de Saint-Romain (Melchior de Harod de Senevas), Lisbon → Jean-Baptiste Colbert**, BnF Mélanges de Colbert 149, ff. 116v–117r (the duplicate; the glossed original is ff. 126v–127r) (no catalogue entry; contributed by William L. L. Williams V, PR #2965)",
+     "date": "20 Oct 1668",
+     "landed": "21 Dec 2026",
+     "extent": "partial (149 of 167 words exactly as the key gives them; 13 words with one letter marked: 10 copyist's slips and 3 -ez endings)",
+     "result": "**Read from existing decipherment**: a homophonic cipher with an alphabet of grave-accented numbers 15'–36', letters and barred digits as further homophones, and 37 trema-marked numbers for syllables, words and names (8: monsieur de Lionne, 43: le Comte de la Torre); the duplicate transcribed blind by two readers and a tie-breaker (505 of 519 groups agreed) and frozen, a missed line added in the audit, five groups checked by eye; the 82-entry key taken from the clerk's interlinear decipherment of the original, ff. 126v–127r; 528 of 544 groups exact; control z = 6.95 against 1,000 shuffled keys. Colbert has forbidden him to write about the Portuguese court; with good government *et l'ombre seulement d'un ministre comme vous* the kingdom would have money to spare; the King's ships in the river and Villars's declaration at Madrid have won over even the Portuguese most attached to Spain. Open: whether the sign read t in the three -ez endings is a separate z sign (needs the leaves). Same cipher, not read: Schomberg to Colbert de Terron, 1665 (Mélanges de Colbert 133 f. 131).",
+     "where": "[`targets/saintromain1668/`](targets/saintromain1668/) · [write-up](https://cyphersolver.com/saintromain1668.html)"
+    },
     {
      "target": "**Jacob van der Tocht (Wittstock; headquarters near Anklam) → Gaspar Fagel**, States envoy to the Elector of Brandenburg, two letters with passages in one numeric cipher with word codes, Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270: scans 0107–0108, four lines with their gloss of the time (catalogue 4424, B, removed; contributed by Craig Vander Galien, issue #1601), and scans 0048–0049, eleven passages, no gloss (catalogue 7274; contributed by Muthana03, PR #2920)",
      "date": "19/29 June and 21/31 August 1676",

@@ -5,6 +5,7 @@ Status: read in part (71 of 98 cipher words read across four 1885 codebook teleg
 ## 1. Series consolidation (Catalogues 1446 & 10747)
 - Per `#2495` point 5 and your 20 Dec review comments on `#2670` and `#2774`, this folder keeps **one shared 1885 codebook key** (`key_1885.tsv`) covering both catalogue `1446` (`DLI.2.283.1`, `DLI.2.292.1`, `DLI.2.299.1`, plus Cervantes `DLI.2.333.1`) and catalogue `10747` (`DLI.3.409.1`, Reyes to Díaz, 27 Nov 1885, folded in from `#2774`).
 - `DLI.4.649.1` uses the 1886 codebook and its clear draft is `DLI.4.648.1` (`targets/diaz1886/KEY_FROZEN.tsv`); it is excluded from counts here.
+- Write-up (21 Dec 2026): `docs/reyes1885.html` covers the four 1885 codebook telegrams only. The Cervantes telegram `DLI.2.333.1` is a different key (one key, one entry): the page mentions it, and it stays open as catalogue `1446` (narrowed to it). If it is worked further it should get its own folder. No CEHM image is reproduced (the site reserves all rights); the page links the scans.
 
 ## 2. The 1885/1886 shift law (`key_1885.tsv` vs `targets/diaz1886/KEY_FROZEN.tsv`)
 - Every confirmed 3-digit syllable code in the 1885 codebook equals its 1886 `KEY_FROZEN.tsv` code shifted by **`-50`**.

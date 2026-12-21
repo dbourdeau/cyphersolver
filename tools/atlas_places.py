@@ -15,6 +15,7 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Dillenburg': [50.7417, 8.2869],  # nassau1525: Wilhelm of Nassau-Dillenburg, letters of 1523 and 1525
     'Lampazos': [27.025, -100.506],  # guerra1913: Lampazos de Naranjo, Nuevo León, telegram of 22 Nov 1913
     'Trinidad, Cuba': [21.802, -79.984],  # patino1866: Patiño's telegram no. 31, 3 Jan 1866
     'Havana': [23.136, -82.359],  # patino1866: the Superior Civil Governor, Estación de Gobierno

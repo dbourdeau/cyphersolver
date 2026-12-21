@@ -51,3 +51,5 @@ The key is partial: 11 letters and one code number (key.tsv). It is not alphabet
 ## Who
 
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the reading and the later letters. Anthropic Claude Opus 5.5 checked the numbers and the later letters against Birch on British History Online, ran the name test and wrote this folder. Brice Dudout and Daniel Bourdeau's reviews of this PR asked for the 158 correction and the sibling-letter check.
+
+Page image: Birch VI p. 49 from the Internet Archive copy collectionofstat06thur (docs/maynard1657_birch49.jpg), public domain.
