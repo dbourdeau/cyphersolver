@@ -264,7 +264,7 @@
       }
     },
     {
-      "id": "5742",
+      "id": "cat-5742",
       "read": "read",
       "shelfmark": "Le Figaro, 22 July 1882, personal notices (Didier Müller crop 18820722.jpg, catalogue 5742)",
       "date": "1882-07-22",
@@ -366,10 +366,10 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "key_evidence": "Shared L. R. G. French digit-letter substitution table published by Daniel Navarro Leiva (6 Dec 2026, Dani-Navarr0/Ciphers, pointed to in #2435), verified sign-by-sign across all 9 notices (1879-1882).",
-    "fraction_read": 0.4667,
+    "fraction_read": 0.9161,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 11 notices: 7/15 words exact (46.7%), 8 marked slips.",
+    "fraction_read_source": "Per-notice word counts across 11 unspaced notices sum to 142 of 155 words (91.6%), 13 holes (mechanical letter replay: 710 of 717 letters exact).",
     "verification": [
       "key confirms"
     ],
@@ -418,7 +418,8 @@
         "transcription": "notices/5845/transcription.txt",
         "decryption": "notices/5845/decryption.txt",
         "reading": "notices/5845/reading.md",
-        "translation": "notices/5845/translation.md"
+        "translation": "notices/5845/translation.md",
+        "floor_used": true
       },
       {
         "doc": "cat-5849",
@@ -440,7 +441,7 @@
         "language": "fr",
         "state": "read",
         "summary": "Leaving on the 30th for Arcachon to take warm sea baths, doctor's orders, I love you, kissing you tenderly.",
-        "read_share": 1.0,
+        "read_share": 0.928571,
         "cipher_words": 14,
         "holes": 1,
         "transcription": [
@@ -448,7 +449,8 @@
         ],
         "decryption": "notices/5851/decryption.txt",
         "reading": "notices/5851/reading.md",
-        "translation": "notices/5851/translation.md"
+        "translation": "notices/5851/translation.md",
+        "floor_used": true
       },
       {
         "doc": "cat-5853",
@@ -486,7 +488,7 @@
         "language": "fr",
         "state": "read",
         "summary": "Very worried, have not received a letter since the 8th, tremble [lest] you are ill, am well, write to Arcachon.",
-        "read_share": 0.938,
+        "read_share": 0.875,
         "cipher_words": 16,
         "holes": 2,
         "transcription": [
@@ -558,7 +560,7 @@
         "translation": "notices/5741/translation.md"
       },
       {
-        "doc": "5742",
+        "doc": "cat-5742",
         "language": "fr",
         "state": "read",
         "summary": "Serais inquiète de ton silence si je n'étais prévenue; vais bien, t'envoie mon cœur tout entier.",
@@ -570,7 +572,8 @@
         ],
         "decryption": "notices/5742/decryption.txt",
         "reading": "notices/5742/reading.md",
-        "translation": "notices/5742/translation.md"
+        "translation": "notices/5742/translation.md",
+        "floor_used": true
       }
     ],
     "key_file": "key.tsv"
