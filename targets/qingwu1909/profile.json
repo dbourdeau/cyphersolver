@@ -385,6 +385,12 @@
     "date": "2026-12-09"
    },
    {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Foreign Ministry's decryption of 7142, quoted in its 咨 to Duanfang of Guangxu 34/7 (item 10), and the clear text of the telegram of the Shanghai taotai Cai Naihuang that 7142 forwards (item 8); 7142 is read by collation with both",
+    "date": "1908-08"
+   },
+   {
     "who": "fhac",
     "role": "prior solution",
     "note": "edited and published in facsimile (2008) the telegrams, their dockets and captions, the Ministry's clear copy of no. 267 (item 134), the taotai's clear telegram (item 8) and the Ministry's 咨 quoting 7142 as decrypted in 1908 (item 10)",
@@ -416,7 +422,7 @@
     "detail": "neither item 8 nor item 10 has them; code order cannot fix a value (tested 20 Dec 2026)"
    },
    {
-    "item": "7142: 2 groups with a faint digit the readers dispute (body 2; body 231, so 1853 何 is provisional); 36 unsettled groups in the other telegrams after a third reading (12 would decode)",
+    "item": "7142: 2 groups with a faint digit the readers dispute (body 2; body 231, so 1853 何 is provisional); 36 unsettled groups in the other telegrams after a third reading (11 would decode)",
     "blocker": "needs-physical-access",
     "detail": "the Commons scan of the edition is the only image found; the First Historical Archives' originals"
    },
@@ -456,15 +462,15 @@
     "doc": "ffa-wqgjhy-7-item4",
     "language": "zh",
     "state": "read in part",
-    "read_share": 0.356,
+    "read_share": 0.939,
     "cipher_words": 247,
-    "holes": 159,
+    "holes": 15,
     "transcription": "data/settled_7142.tsv",
-    "decryption": "readings/T7142_reading.tsv",
+    "decryption": "finish_2026-12-20/collation_7142/collation_manual_7142.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "summary": "Duanfang forwards the Shanghai taotai's report of the Japanese consul's inquiry about an international opium conference and asks whether the Ministry has been notified and will send a high official (14 Aug 1908); the same text is quoted by the Ministry in item 10.",
-    "note": "K1 alone reads 36% (88 of 247 groups); 87 of them agree with the Ministry's text in item 10 (烟/煙, 于/於 as the same), the 88th stands after the signature. With K3 (taken from the forwarded clear telegram) and K2, 75%. The sense rests on items 8 and 10, not on the key alone.",
+    "summary": "Duanfang forwards the Shanghai taotai's report: the Japanese consul asks about an international opium conference, which The Times has reported with a call to forbid morphine imports; Duanfang asks whether the United States has notified the Ministry and what is being prepared (14 Aug 1908).",
+    "note": "232 of 247 groups read by collating the cipher with the Ministry's decryption (item 10) and the taotai's clear text (item 8), 15 holes; 86 groups come from K1 alone (0.348). A reading with the decipherment of the time. The review of 9 Dec 2026 below describes the earlier text (K1 alone, 0.356).",
     "reading_review": {
      "grade": "B",
      "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
@@ -478,57 +484,57 @@
     "doc": "ffa-wqgjhy-7-item109",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.398,
+    "read_share": 0.563,
     "cipher_words": 103,
-    "holes": 62,
+    "holes": 45,
     "transcription": "data/settled_7151.tsv",
-    "decryption": "readings/T7151_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7151_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on the American delegates, the commission and a report to the American government; closes 玉麟 (Liu Yulin).",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 58 of 103 groups (K1 alone 41); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item127",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.469,
+    "read_share": 0.575,
     "cipher_words": 113,
-    "holes": 60,
+    "holes": 48,
     "transcription": "data/settled_7146.tsv",
-    "decryption": "readings/T7146_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7146_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on shortening the opium phase-out, foreign opium imports and a monopoly; closes 麟.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 65 of 113 groups (K1 alone 52); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item130",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.414,
+    "read_share": 0.586,
     "cipher_words": 162,
-    "holes": 95,
+    "holes": 67,
     "transcription": "data/settled_7147.tsv",
-    "decryption": "readings/T7147_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7147_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments seeking instructions on Duanfang's monopoly proposal; closes 麟.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 95 of 162 groups (K1 alone 67); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item135",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.317,
+    "read_share": 0.44,
     "cipher_words": 666,
-    "holes": 455,
+    "holes": 373,
     "transcription": "data/settled_7152.tsv",
-    "decryption": "readings/T7152_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7152_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on a monopoly (專賣), reducing foreign opium imports, British doubts and an edict on cultivation; closes 方.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 293 of 666 groups (K1 alone 210); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    }
   ],
   "key_file": "key.tsv",

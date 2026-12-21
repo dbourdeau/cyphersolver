@@ -4,7 +4,7 @@ Status: in progress (not written up: 7142 is read in part, 232 of 247 body group
 of the Qing Foreign Ministry; it is not a shift or digit substitution of the public standard telegraph code. Catalogue
 7142 is known in full from the Ministry's own decipherment, quoted in its 咨 of Guangxu 34/7 (item 10); our key decodes
 36% of its groups (88), and 87 of them agree with that text, counting 烟/煙 and 于/於 as the same; the 88th, 口, stands
-after the signature 方, beyond the quoted text. The other four telegrams are decoded, not read (32-47% of groups).
+after the signature 方, beyond the quoted text. The other four telegrams are decoded, not read (32-46% of groups with K1 alone, 44-59% with K1 and K5).
 
 Three points first:
 - **No timestamp.** Both held-out tests were written down and their key hashed before they were run, but the FreeTSA
@@ -201,6 +201,8 @@ AI agent Claude Opus 5.5 with key-blind helpers (readers D and E, Claude Opus 5.
 | 7152 | 666 | 31.5% | 44.0% |
 | All | 1,291 | 35.3% | 57.6% |
 
+The texts behind these figures are in `reading.md` and `finish_2026-12-20/decode/`, written by `finish_2026-12-20/scripts/write_texts.py` from the collation of 7142 and from the settled transcriptions.
+
 (`finish_2026-12-20/scripts/count.py`, `count.json`: the settled transcription of each group, a group the readers disagree on counting as unread unless settled by reader E; K1 and K5 only; 7142 from its collation. The 35.6% of "Reading share" above took reader A's reading where readers disagreed.)
 
 ## Values and counts sent by Jason Yao (issue #2190, 14 Dec 2026)
@@ -274,7 +276,7 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
 ## Remaining gaps
 
 - 7142, 5 groups with no clear text: 5807 before 據 and the postscript 7386 5142 8104 3109 (the contributor reads 頃 and 篠? 馬非均加口旁 from code order and sense) - blocker: no-key-material; neither item 8 nor item 10 contains them, and code order cannot fix a value (tested 20 Dec 2026); a period decryption of the postscript or another 午 text with these codes
-- 7142, 2 groups whose faint digit the readers dispute (body 2, four readers; body 231, three readers: 1853/1553/1653, so 1853 何 is provisional) and 36 unsettled groups of the other telegrams after reader E's reading (12 of them with a reading that would decode; `data/settled_<cat>.tsv`, `finish_2026-12-20/settlement/SETTLEMENT_E.tsv`), including the rest of the contributor's 43 open groups of 7152 - blocker: needs-physical-access; the Commons scan of the edition is the only image found; the First Historical Archives' originals would settle them
+- 7142, 2 groups whose faint digit the readers dispute (body 2, four readers; body 231, three readers: 1853/1553/1653, so 1853 何 is provisional) and 36 unsettled groups of the other telegrams after reader E's reading (11 of them with a reading that would decode; `data/settled_<cat>.tsv`, `finish_2026-12-20/settlement/SETTLEMENT_E.tsv`), including the rest of the contributor's 43 open groups of 7152 - blocker: needs-physical-access; the Commons scan of the edition is the only image found; the First Historical Archives' originals would settle them
 - 7142, 3 groups whose code differs from a K1 grade-A code read on no. 267 (嚴 1789/1781, 似 1847/1807, 鈞 5430/4630), and the one-digit conflicts between K1 and K2 - blocker: needs-physical-access; a better image of no. 267 pp. 29-35 (First Historical Archives of China); no other digitised copy found (Commons, Internet Archive, Wikisource searched 20 Dec 2026)
 - 7142, 5 groups that are slips or mis-decodings of the time (body 27, 134, 144, 237, 214) - blocker: no-key-material; the written code is itself the encoder's slip (27, 134, 144, 237) or differs from the Ministry's decryption (214), so no source can make these read groups under the repository's rule
 - 7151, 7146, 7147, 7152: 41-56% of groups have no K1 or K5 value (listed by `finish_2026-12-20/scripts/count.py`) - blocker: needs-physical-access; the Ministry's decryptions of these four telegrams are not in the volume (7146's docket: 缺譯件). They may survive in the Foreign Ministry archive (First Historical Archives of China) or in the Waiwubu files of the Academia Sinica Institute of Modern History Archives, whose online catalogue does not admit automated access; a person searching either for the Shanghai commission of 1909 would settle whether they exist. Items 128 and 129 and Duanfang's speech of 1 Feb 1909 were collated and are not parallel texts
