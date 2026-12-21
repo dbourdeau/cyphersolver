@@ -8,14 +8,14 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import find_fills as F, show as S
 C=S.C; pl,st=S.pl,S.st; R=F.R
-ACC={('0083R','2','honnete'):'spelled honnett',('0083R','2','<20>'):'26r. = 20 and 6',('0083R','2','<6>'):'26r. = 20 and 6',('0084L','6','resteroient'):'plain: resteront',('0084R','1','-nir'):None,
-('0085L','3','<Traitte>'):'plain: traité',('0086R','2','V.E.'):'plain: V: E:',('0088R','2','loelhoefel'):'section a/ begins here',('0089L','1','<Mr de Printzen>'):'plain: Mr Prince; the code 208 is Mr de Printzen',
-('0089L','2','droit'):"after l'etiquette (plain: l'equite)",('0053L','6','raccommoder'):'spelled raccomoder',('0053L','6','conuenus'):'plain: convenu',('0053L','6','<la Suede>'):None,
+ACC={('0086L','1','<Traite>'):'the code 466 stands there; the struck 203 after the deleted groups cancels it by the rule',('0058L','6','<le Czaar>'):'the number 218 = le Czaar stands there, struck by the clerk',('0083R','2','honnete'):'spelled honnett',('0083R','2','<20>'):'26r. = 20 and 6',('0083R','2','<6>'):'26r. = 20 and 6',('0084L','6','resteroient'):'plain: resteront',('0085L','3','<Traitte>'):'plain: traité',('0086R','2','V.E.'):'plain: V: E:',('0088R','2','loelhoefel'):'section a/ begins here',('0089L','1','<Mr de Printzen>'):'plain: Mr Prince; the code 208 is Mr de Printzen',
+('0089L','2','droit'):"after l'etiquette (plain: l'equite)",('0053L','6','raccommoder'):'spelled raccomoder',('0053L','3','dabord'):"d'abord",('0056R','1','fort'):'fort goutée',('0053L','6','<la Suede>'):None,
 ('0056R','1','soit'):'n\'y / ne before it',('0056R','1','goutee'):'fort goutée',('0056R','5','fidelement'):'spelled fidellement',('0069L','1','sauroit'):'spelled sçauroit',('0069L','5','correspondance'):'spelled Correspondence',
-('0069L','5','aigri'):'spelled aiggri',('0069L','8',"<Mr d'Ilgen>"):'plain: Ilgen',('0069R','1','lasseuroit'):"plain: l'assuroit",('0068R','3','conter'):'plain: compter',('0084L','8','gar-'):'garder',('0092R','2','comme'):''}
+('0069L','5','aigri'):'spelled aiggri',('0069L','8',"<Mr d'Ilgen>"):'plain: Ilgen',('0069R','1','lasseuroit'):"plain: l'assuroit",('0068R','3','conter'):'plain: compter',('0084L','8','gard-'):'garder',('0084R','1','-er'):'garder; the key gives -ir',('0092R','2','comme'):''}
 REJ={('0087L','4','de'),('0053L','6','qu'),('0085L','3','arrete'),('0088R','3','elle'),('0088R','3','ete'),('0088R','3','communique'),('0088R','3','en'),('0088R','3','y'),('0088R','3','certain'),('0088R','3','onnete'),('0091R','2','en'),('0091R','2','[?]'),('0096R','5','iours'),
-('0053L','5','nous'),('0058L','6','[?]'),('0053L','6','[?]'),('0056R','3','qui'),('0056R','3','sera'),('0069L','1','se'),('0069L','1','retablir'),('0069L','8','me'),('0069L','8','uint'),('0069R','1','netoit'),('0069R','1','deguise'),('0069R','1','et'),('0084R','1','-nir')}
-G=[('0094L','2','<le Roi de Prusse>','le R. de pr','gloss 0094L'),('0095L','2','<le Roy de Prusse>','le Roy','gloss 0095L'),('0107R','1','withwort','voithwort','gloss 0107R'),('0108L','1','sa','sa','gloss 0108L'),('0108L','1','cour','cour','gloss 0108L')]
+('0053L','5','nous'),('0053L','6','[?]'),('0056R','3','qui'),('0056R','3','sera'),('0069L','1','se'),('0069L','1','retablir'),('0069L','8','me'),('0069L','8','uint'),('0069R','1','netoit'),('0069R','1','deguise'),('0069R','1','et')}
+CODE={('0058L','6','<le Czaar>')}   # a name whose code stands there, wrongly struck
+G=[('0094L','2','<le Roi de Prusse>','le R. de pr','gloss 0094L'),('0095L','2','<le Roy de Prusse>','le Roy','gloss 0095L'),('0107R','1','withwort','vvithvvort','gloss 0107R')]
 T={}
 def toks(p,r):
     if p not in T: T[p]={x['run_no']:x['numbers'].split() for x in C.rows(R/f'work_t/{p}_settled.tsv')}
@@ -59,7 +59,7 @@ def fill(name,pg,pp):
         tw=sorted(set(ib[y] for y in m)); mk='m' if pp[0][:4] in('0054','0055','0066') else 'd'
         if mk=='m' and dec=='fill':
             s=share(w[1],w[2],w[3],RD[w[1],w[2]])
-            if s<.5: dec='hole';note=f'half-letter test {s:.2f}'
+            if s<.5 and key not in CODE: dec='hole';note=f'half-letter test {s:.2f}'
         out.append((w[1],w[2],w[3],w[0],dec,mk,' '.join(dict.fromkeys(P[x][0] for x in tw)),P[tw[0]][1] if tw else '',P[tw[0]][2] if tw else '',note))
     return out
 if __name__=='__main__':

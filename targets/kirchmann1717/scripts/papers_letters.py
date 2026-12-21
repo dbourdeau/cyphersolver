@@ -12,6 +12,8 @@ from pathlib import Path
 H = Path(__file__).resolve().parent.parent
 FOL = {'0081Lb': '0081L, right column', '0081Rb': '0081R, right column'}
 L = [
+ ('N1', 'Kirchmann ("131") to Manteuffel, The Hague, 3 January 1717 (N1)', '0059R 0060L 0060R 0061L 0061R 0062L 0062R',
+  'A copy; the whole letter. It replaces `N1_LETTER.md` (earlier on 21 Dec 2026), which had more holes and some words since corrected.'),
  ('G5b', 'Manteuffel, Pro memoria for Loss, points 3 to 5, January 1717 (G5b)', '0081Lb 0081Rb',
   'The points before it are in the reading of G5 (0080L-R). The sheet has a clear column of the time beside this one.'),
  ('L8_L67', 'Manteuffel to Flemming, Berlin, 8 January 1717 (L8 and L67: one letter)',
@@ -27,7 +29,9 @@ L = [
   '0044R 0045L 0107R 0108L', 'Two covering letters.')]
 
 # notes of the chancery at the foot of a page, not part of the text (page, line numbers in the settled file)
-FOOT = {'0109R': ('28', '29'), '0044R': ('15', '16'), '0107R': ('17', '18')}
+FOOT = {'0109R': ('28', '29'), '0044R': ('15', '16'), '0107R': ('17', '18'), '0060L': ('34',)}
+# N1: runs that follow the one before without clear text between; one place in the clear text holds both
+JOIN = {('0060R', '24'), ('0061R', '5'), ('0062R', '11')}
 
 def rows(p):
     for l in open(p, encoding='utf-8'):
@@ -37,17 +41,21 @@ def rows(p):
 def runs():
     d = {}
     for l in open(H / 'READING_papers_words.md', encoding='utf-8'):
-        m = re.match(r'^\| (0\d{3}[LR]) \| (\d+) \| (.*) \|$', l.rstrip('\n'))
-        if m: d.setdefault(m.group(1), []).append(m.group(3))
+        m = re.match(r'^\| (0\d{3}[LR]) \| (\w+) \| (.*) \|$', l.rstrip('\n'))
+        if m: d.setdefault(m.group(1), []).append((m.group(2), m.group(3)))
     return d
 
 def page(pg, R):
-    out, n, prev = [], 0, False
+    j = []
+    for r, t in R: j = j[:-1] + [j[-1] + ' ' + t] if (pg, r) in JOIN else j + [t]
+    R = j; out, n, prev = [], 0, False
     head, foot = [], []
-    for r in rows(H / 'transcriptions/papers_clear/settled' / f'{pg}.tsv'):
+    for r in rows(H / 'transcriptions' / ('n1_clear' if pg in L[0][2] else 'papers_clear') / 'settled' / f'{pg}.tsv'):
         t = r['text'].replace('# NB. #', '#')
-        if r['line'] == '0': head.append(t); continue
-        if r['line'] in FOOT.get(pg, ()): foot.append(t); continue
+        if r['line'] == '0' and '#' not in t: head.append(t); continue
+        if r['line'] in FOOT.get(pg, ()):
+            if '#' not in t: foot.append(t)   # a catchword in cipher is left out
+            continue
         for w in re.sub(r'#(?=[^\s#])', '# ', t).split():
             if w == '#':
                 if not prev:
@@ -64,7 +72,7 @@ def main():
     A = runs(); (H / 'letters').mkdir(exist_ok=True)
     for name, title, pages, note in L:
         o = [f'# {title}: French text', '', 'HStA Dresden, 10026 Geheimes Kabinett, Loc. 00695/05. ' + note, '',
-             'Clear text: two readings, collated and settled on the frames under a time-stamped rule (`transcriptions/papers_clear/`).',
+             'Clear text: two readings, collated and settled on the frames under a time-stamped rule (`transcriptions/' + ('n1_clear' if name == 'N1' else 'papers_clear') + '/`).',
              'Cipher: the words as counted in `READING_papers_words.md` (key DECODE R5075), in ⟦ ⟧. Marks: `[word]` or `[?]` a hole;',
              '`wo{+r}d` one digit off; `wordᵈ`, `wordᵐ`, `wordᵍ` not given by the key but by a plain text of the time (the chancery\'s',
              'decipherment or the clear column; 0054R-0055R and 0066L-0067R; a gloss between the lines); `<Name>` a name code; `x-` / `-x` a',

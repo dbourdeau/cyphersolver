@@ -11,8 +11,8 @@ checked it. English: `G5b_en.md`.
 
 **0081L, right column**
 
-⟦-endre {+m}aitre de la <Negotiation> deᵈ <Paix>⟧ et qu'il n'est que {juste|jusste} de ⟦le prevenirᵈ⟧ De prendre id referendum ce que peutêtre ⟦<Goertz> ouᵈ quelqueᵈ <Ministre> {+d}e <la France>⟧ ou quelque autre luy insinuera sur ce sujet, et de m'en donner incessament part. De pousser ⟦notreᵈ proiet touchant nos pretensionsᵈ⟧ sour tout quand on verra qu'il n'y aura pas de ⟦concert a faire auec <Danemarck>⟧ De ⟦piquer <le Czaar> dhonneur⟧ de ce coté là, en luy representant, que nous ⟦sommesᵈ ses plus anciens et plus fidel{+e}s alliezᵈ et cause deᵈ⟧ tous les avantages qu'il a ⟦obtenu maisᵈ⟧ Que
+⟦-endre {+m}aitre de la <Negotiation> de <Paix>⟧ et qu'il n'est que {juste|jusste} de ⟦le prevenirᵈ⟧ De prendre id referendum ce que peutêtre ⟦<Goertz> ou quelque <Ministre> de <la France>⟧ ou quelque autre luy insinuera sur ce sujet, et de m'en donner incessament part. De pousser ⟦notre proiet touchant nos pretensionsᵈ⟧ sour tout quand on verra qu'il n'y aura pas de ⟦concert a faire auec <Danemarck>⟧ De ⟦piquer <le Czaar> dhonneur⟧ de ce coté là, en luy representant, que nous ⟦{+s}ommes ses plus anciens et plus fideles alliezᵈ et cause deᵈ⟧ tous les avantages qu'il a ⟦obtenu maisᵈ⟧ Que
 
 **0081R, right column**
 
-nous sommes ⟦les plusᵈ malᵈ de tous notreᵈ royaume et nos pais hereditaires e{+t}ant egalement ruinez et⟧ nos propres ⟦allie{+z} nous ayant frustre {+d}u⟧ seul avantage qui devoit nous revenir de ⟦nos <Traitte>z⟧
+nous sommes ⟦les plus malᵈ de tous no{+t}re royaume et nos pais hereditaires e{+t}ant egalement ruinez et⟧ nos propres ⟦allie{+z} nous ayant frustre {+d}u⟧ seul avantage qui devoit nous revenir de ⟦nos <Traitte>z⟧

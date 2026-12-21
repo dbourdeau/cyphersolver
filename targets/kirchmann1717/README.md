@@ -18,13 +18,14 @@ Five ground-truth tests were run against the clear versions that the Saxon offic
 Kirchmann, 5 January 1717, scores 0.658 against the pass mark of 0.80** (its clear is a free version, below). The other
 four pass. Five of the six items tested have clear versions kept by the Saxon cabinet office. Kirchmann's letter
 from The Hague of 3 January 1717 (N1) has none in full, only period glosses over some of its words. It passes two
-language tests; the whole letter is in `N1_LETTER.md`, in English in `N1_LETTER_en.md`. That reading is new.
+language tests; the whole letter is in `letters/N1.md`, in English in `letters/N1_en.md`. That reading is new.
 
 Eight more papers of the volume in the same key are given whole, clear text and cipher, in French and English, in
 `letters/` (21 December 2026). For most of them the office kept a decipherment or a clear text, and their readings lean
-on it: of 1,189 cipher words the key alone gives 934, the one-digit slips the clerk made give 79 more, and the clear
-texts of the time 154 more. 22 stay holes. Each class is marked in the text. With N1 the count is 1,603 of 1,694 cipher words
-(0.946); 1,346 (0.795) by the key alone. See NOTES.md, section of 21 December 2026.
+on it. Of the 1,699 cipher words of all nine papers the key alone gives 1,486 (0.875); with the clerk's one-digit slips and the
+office's close texts (decipherment, clear column, glosses) 1,602 (0.943) are read; with its freer clear texts 1,656 (0.975).
+43 stay holes. The last step matters for three papers, G2b, P41 and L68: without the freer texts they are read in part. Each class is
+marked in the text. See NOTES.md, section of 21 December 2026.
 
 Andrew Beling (ajbeling), with AI agents. Nothing here has been checked by a person.
 
@@ -193,9 +194,9 @@ table as a local file. Run on 9 Dec 2026, every decode was identical and every f
 
 Brought up to date on 21 December 2026 (the list of 9 December is superseded):
 
-- Pages with cipher that we did not examine and do not count: 0040R-0043L, 0070R-0071, 0073R and 0075R-0079L; and
-  0026R-0036L, whose cipher runs are crossed out by long lines (0027R-0032R transcribed once, not decoded).
-- 0104R-0106L are in another cipher, Görtz's own.
+- 0070R-0071R, 0073R and 0075R-0079L are in this key too (tested on 21 December 2026) and were deciphered by the office between the lines;
+  we have not transcribed them. 0026R-0036L: cipher runs crossed out by long lines (0027R-0032R transcribed once, not decoded).
+- 0040R-0042L (Nostitz to Manteuffel, 27 November 1716) and 0104R-0106L (Görtz) are in other ciphers.
 - DECODE R5075 images 29253-29254 hold a second system of the same record. No page counted here uses it.
 
 ## Cold check (9 Dec 2026)

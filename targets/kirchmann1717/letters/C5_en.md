@@ -11,8 +11,8 @@ These lines are only to accompany the enclosed copies of a letter from ⟦Kirchm
 have gone into greater detail, but I thought I should first wait for the one that ⟦Kirchmann⟧ promises me of his conversations with
 the tapestry-maker.¹
 
-I do not know whether I have told Your Excellency the turn I gave to the journey of ⟦Kirchmann⟧ towards ⟦Mr de Loss⟧. I told him that, as there might
-be some intrigue between ⟦Görtz and one [of the] allies⟧,
+I do not know whether I have told Your Excellency the turn I gave, to ⟦Mr de Loss⟧, to the journey of ⟦Kirchmann⟧. I told him that, as there might
+be some intrigue between ⟦Görtz and one of the allies⟧,
 
 [at the foot, in another place of the page: at Warsaw, 12 January]
 

@@ -4,9 +4,37 @@ transcription and the counter are unchanged. Writes reading/papers_runs.tsv and 
 from pathlib import Path
 H=Path(__file__).resolve().parent.parent; K=H.parent/'flemming_kirchmann_finish2_2026-12-20/wtk/targets/kirchmann1717'
 N={
+('0059R','0'):"<Kirchmann>",
+('0059R','4'):"[?] <les Etats de Suede>",
+('0059R','7a'):"<la Cour de Prusse>",
+('0059R','18'):"faciliter une desce-",
+('0060L','1'):"-nte en <la Scanie>",
+('0060L','6'):"s autres alliez",
+('0060L','7'):"-roient <Guerre> en",
+('0060L','8'):"-at d en",
+('0060L','9'):"du <le Roi de Prusse> sous",
+('0060L','16'):"poltronne pour s oser",
+('0060R','10'):"sur le cote",
+('0060R','13'):"tenoient avec une <Armee> de <50> <1000> hommes",
+('0060R','22'):"parer ses forces et de faire tete a l",
+('0060R','23'):"et a l autre <Armee>",
+('0061L','11'):"dependance dont <le Czaar>",
+('0061L','12'):"laisser sortir <le Roy de Pologne>",
+('0061L','17'):"epuise par une longue <Guerre> pour y vouloir songer",
+('0061L','19'):"toute sa concurrance qu une tran-",
+('0061L','20'):"-le possession dans son royaume",
+('0061R','8'):"de <la Cour de Vienne> que de <la France>",
+('0061R','12'):"le <Congress> pour une <Paix generale> n ait pas lieu et",
+('0061R','14'):"la direction du premier",
+('0062L','3'):"conserver le titre de roy pour Stanislas et luy fixer une pension",
+('0062L','18'):"<le Czaar> feroit un accommodement avec <le Roi de Suede> a notre exclusion",
+('0062R','1'):"<le Roy de Pologne>",
+('0053L','3'):"nous mettre dabord de la partie",
+('0084L','8'):"les gard-",
+('0084R','1'):"-er encore <6> mois",
 ('0053L','4'):"en pourparler auec <le Czaar> peut etre lauroit on trouue plus traitable",
-('0053L','6'):"lon declarat de la part de <la Suede> au <le Czaar> quon souhaitoit de se raccommoder aussi auec nous et qu apres etre conuenus sous main auec nous on chargeat [?] meme de nous en faire la proposition",
-('0056R','1'):"la declaration faite a <Vienne> ny soit goutee si elle est positiue",
+('0053L','6'):"lon declarat de la part de <la Suede> au <le Czaar> quon souhaitoit de se raccommoder aussi auec nous et qu apres etre conuenu sous main auec nous on chargeat <le Czaar> meme de nous en faire la proposition",
+('0056R','1'):"la declaration faite a <Vienne> ny soit fort goutee si elle est positiue",
 ('0056R','2'):"comme le ministere en <la Suede> en a ete dauis",
 ('0056R','3'):"que <le Roy de Suede> uouloit bien que <l'Empereur> parut a <Brunswic> comme <Mediateur> mais non comme chef de lempire qui sera donc le plenipotentiaire du <le Roy de Suede> au <Congres> de <paix> iespere que ce sera <le B. de Gortz>",
 ('0056R','4'):"<Hambourg> qu il ira de <la France> en <la Suede>",
@@ -15,7 +43,7 @@ N={
 ('0058L','3'):"sparr qui y est le hait plus que personne",
 ('0058L','4'):"la dite cour ne paroit pas etre de ses",
 ('0058L','5'):"<le Roi de Suede> ne <Traite>roit pas auec <la Cour de Prusse>",
-('0058L','6'):"detacher principalement <le Roy de Prusse> quoique hettler ait aussi sonde le terrain a la cour du [?] <le B. de Gortz> sait que de notre cote",
+('0058L','6'):"detacher principalement <le Roy de Prusse> quoique hettler ait aussi sonde le terrain a la cour du <le Czaar> <le B. de Gortz> sait que de notre cote",
 ('0058L','7'):"uoulu prendre dautre canal que le sien",
 ('0058L','8'):"preter loreille aux insinuations du <Landgrave de Cassel>",
 ('0068R','3'):"nous uoyons que lon continue de nous conter",
@@ -46,6 +74,7 @@ N={
 ('0088R','2'):"loelhoefel mandoit a <la Cour de Prusse> que <S.E. le Feldmarechal C. de Flemming> eut ete informee du contenu de sadite relation <Mr d'Ilgen>",
 ('0088R','3'):"par quel canal elle mauroit ete communique en y de rendre certain onnete homme malheureux",
 ('0089R','2'):"meme auant dentrer que <le Roy> etoit de tres mauuaise humeur",
+('0091R','2'):"nos gens auoient trop pille en <la Pologne> et quils auoient pousse par la les polonois a se confederer hors de saison",
 ('0092R','2'):"souuerain comme il le seroit",
 ('0092R','4'):"<le Roy de Pologne>",
 ('0094L','2'):"nous coupiez entierement de la mer baltique et uos successeurs moins de nos amis peut etre que <le Roi de Prusse> nous auroient fait creuer",
@@ -67,13 +96,13 @@ N={
 ('0110R','3'):"le copier en chiffre en ma presence et de me rendre mon brouillon",
 }
 old={};order=[]
-for f in('jan1717','k2','cov','0068R'):
+for f in('N1','jan1717','k2','cov','0068R'):
     for l in open(K/f'reading/{f}_runs.tsv',encoding='utf-8'):
         if l.startswith('0'):
             p,r,t=l.rstrip('\n').split('\t'); old[p,r]=t; order.append((p,r))
 new=dict(old); new.update(N); order+= [k for k in N if k not in old]
-P=['0044R','0045L','0053L','0056R','0058L','0068R','0069L','0069R','0081L','0081R','0083R','0084L','0084R','0085L','0085R','0086L','0086R','0087L','0088R','0089L','0089R','0091R','0092L','0092R','0094L','0094R','0095L','0095R','0096L','0096R','0107R','0108L','0109R','0110L','0110R']
-order.sort(key=lambda k:(P.index(k[0]),int(k[1])))
+P=['0059R','0060L','0060R','0061L','0061R','0062L','0062R','0044R','0045L','0053L','0056R','0058L','0068R','0069L','0069R','0081L','0081R','0083R','0084L','0084R','0085L','0085R','0086L','0086R','0087L','0088R','0089L','0089R','0091R','0092L','0092R','0094L','0094R','0095L','0095R','0096L','0096R','0107R','0108L','0109R','0110L','0110R']
+order=[k for k in order if k[0] in P]; order.sort(key=lambda k:(P.index(k[0]),int(k[1].rstrip('a')),k[1]))
 O=H/'pkg/reading'
 with open(O/'papers_runs.tsv','w') as f:
     f.write("# Run readings of the eight papers, revised 21 Dec 2026 (scripts/make_runs.py; changes in READING_CHANGES_papers.tsv). Conventions of count_reading.py: '-x' at the start of a run = the end of a word begun before it; 'x-' at the end = continued in the next run.\npage\trun\treading\n")

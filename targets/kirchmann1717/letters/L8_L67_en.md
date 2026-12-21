@@ -25,7 +25,7 @@ solennitatibus consuetis et cum libera voce vetandi*⟧.¹
 
 **0084R**
 
-⟦[keep them] 6 months more⟧ than to suffer the least ⟦breach of their ancient customs⟧.
+⟦keep them 6 months more⟧ than to suffer the least ⟦breach of their ancient customs⟧.
 
 3.) That the affairs of ⟦the dissidents are still going badly⟧; that this, however, is not ⟦the fault of the King, who would be very glad to see them
 upheld and who had sent a trusted gentleman to the Confederates⟧ to give them to understand that His Majesty would not take it at all amiss if they tried
@@ -105,7 +105,7 @@ aforesaid 600 men, but without
 horses, he would pay for them what they might be worth, etc.
 
 He then brought the talk round to what we call ⟦the great affair⟧, and told me that ⟦our people had plundered too much [in] Poland, and
-that they had thereby pushed the Poles into confederating out of season [?]⟧, etc.; after which we went over together what has passed between us
+that they had thereby pushed the Poles into confederating out of season⟧, etc.; after which we went over together what has passed between us
 in this matter, he reproaching me that ⟦by our⟧
 
 **0092L**
