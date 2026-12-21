@@ -1,0 +1,245 @@
+{
+ "schema_version": 1,
+ "target": "ericsberg289-1674",
+ "title": "Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October and 18 November 1674: cipher numbers and period glosses transcribed by two readers; partial number table validated against the glosses only",
+ "documents": [
+  {
+   "id": "e289-1674-10-21",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 109, 111, 112 (cipher numbers; letter begins before image 108)",
+   "date": "21 October 1674",
+   "year": 1674,
+   "country": "Sweden",
+   "route": "Karl XI, Stockholm -> Bengt Oxenstierna, extraordinary legate, Vienna",
+   "places": {
+    "from": "Stockholm",
+    "to": "Vienna"
+   },
+   "language": "Swedish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 535,
+    "distinct": 155,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1674-10-21.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images of A0040370 (not reproduced); two readers (A, B), separate sessions, files kept apart",
+    "image_quality": "fair",
+    "notes": "Two blind readers; agreement on the number strings 512/535 (95.7%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. No person has checked the transcription."
+   }
+  },
+  {
+   "id": "e289-1674-10-30",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 122-127 (cipher numbers on 123, 126, 127; 125 is a fold view)",
+   "date": "30 October 1674",
+   "year": 1674,
+   "country": "Sweden",
+   "route": "Karl XI, Stockholm -> Bengt Oxenstierna, extraordinary legate, Vienna",
+   "places": {
+    "from": "Stockholm",
+    "to": "Vienna"
+   },
+   "language": "Swedish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 397,
+    "distinct": 141,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1674-10-30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images of A0040370 (not reproduced); two readers (A, B), separate sessions, files kept apart",
+    "image_quality": "fair",
+    "notes": "Two blind readers; agreement on the number strings 387/397 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. No person has checked the transcription."
+   }
+  },
+  {
+   "id": "e289-1674-11-18",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 128-132",
+   "date": "18 November 1674",
+   "year": 1674,
+   "country": "Sweden",
+   "route": "Karl XI, Stockholm -> Bengt Oxenstierna, extraordinary legate, Vienna",
+   "places": {
+    "from": "Stockholm",
+    "to": "Vienna"
+   },
+   "language": "Swedish",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 757,
+    "distinct": 184,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1674-11-18.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images of A0040370 (not reproduced); two readers (A, B), separate sessions, files kept apart",
+    "image_quality": "fair",
+    "notes": "Two blind readers; agreement on the number strings 738/757 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. No person has checked the transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "homophonic"
+  ],
+  "summary": "Dot-separated numbers of two to four digits (11 to 3525) mixed with clear Swedish, with period interlinear glosses over many groups. From the glosses only: many numbers behave as single letters with several numbers per letter, some as nulls, two- to four-letter syllables, or whole words (777 alliance, 1281 efter, 1495 den). Partial table of 123 numbers, validated against glosses, not a key.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 256,
+  "diacritics": "unknown",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "notes": "distinct_symbols = clean digit strings of reader A over the three letters (256). The table does not follow targets/ascheberg1677 (1677-78): of 27 numbers with a letter value in both, the same letter at one."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Contemporary interlinear glosses over many groups of numbers in the volume (hand not identified). No key, clear copy or edition found for these letters; DECODE, Alvin, Zenodo, Cryptiana and printed editions not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout set the protocol (blind double reading, pre-registered one-shot measurement on a held-out letter, criteria fixed before the run) and decided what to publish. Claude agents read the images in separate sessions, learned the table, ran the measurement and wrote it up. No person has checked the transcriptions against the images.",
+  "tools": [
+   "Python (EM alignment, measurement scripts in measurement_D/)",
+   "sips (enlargements, not kept)"
+  ],
+  "models": [
+   "Claude agents (model versions not recorded per reader session)"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "Riksarkivet IIIF images of A0040370 images 108-136 retrieved for local work; not republished.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Numbers and glosses of the three letters read blind by two readers (A, B): 535, 397 and 757 numbers; agreement 95.7%, 97.5%, 97.5%; 53 positions differ.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "what": "Table learned from the glosses of images 109 and 111 (21 agreed groups) measured once on the glosses of image 112 (4 groups, 14 known numbers): agreement 0.143, best control 0.143, criterion 0.45 not met. Not conclusive.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "what": "Table learned by EM alignment of each glossed group to its gloss on images 109, 111, 112, 123, 126, 127 (337 groups, both readers): 123 known numbers (18 null, 73 letters, 11 digraphs, 21 longer).",
+   "result": "partial",
+   "technique": [
+    "EM alignment",
+    "plaintext matching"
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "what": "Cross-validation between the letters of 21 and 30 October: pooled 546/784 = 0.696; permuted controls at most 0.204; frequency control 0.264.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "what": "One pre-registered measurement on the glosses of 18 Nov (images 128-132): reader A 239/380 = 0.629, reader B 218/375 = 0.581; best of 200 permuted controls 0.184; frequency controls 0.208 and 0.219; criterion met for both readers. Whole-word groups almost never predicted; two thirds of the glosses doubtful.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "not solved",
+  "method_basis": "A partial table learned from the interlinear glosses of two letters predicts the glosses of a third above controls (one pre-registered measurement); no clear text exists and a gloss is not a clear text, so no reading is claimed.",
+  "key_evidence": "Held-out measurement on the glosses of 18 Nov 1674: 0.629 (A) and 0.581 (B) against at most 0.22 for 200 permuted controls and a frequency control; criterion fixed beforehand met. An earlier measurement on image 112 alone was not conclusive.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "project",
+  "gaps": [
+   {
+    "item": "53 positions where the two readers differ (disagreements.tsv)",
+    "blocker": "workable",
+    "detail": "re-read the images at full resolution"
+   },
+   {
+    "item": "numbers outside the table (about a third of those of 18 Nov) and most four-digit numbers",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "images 133-136 (letter of 2 Dec 1674): not read; possible new held-out portion",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "no clear text of the three letters",
+    "blocker": "no-key-material"
+   }
+  ],
+  "notes": "Class not read: the table is partial and validated against period glosses only. See NOTES.md for the measurement, the deviations and the earlier measurement that did not reach its criterion. Verification is 'none' in the schema's sense (no reading to verify); the held-out measurement against the glosses is in key_evidence."
+ }
+}

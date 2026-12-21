@@ -1,0 +1,316 @@
+# Mesure unique pièce D — hachés des lectures D vérifiés
+
+## Lecteur A (portion : groupes de A dont la suite de nombres figure à l'identique chez B ; glose de A)
+statuts des gloses des groupes confirmés : {'douteuse': 98, 'sans': 42, 'sure': 48}
+146 groupes glosés, 602 nombres, connus 380 (couverture 0.631), nuls prédits 24, corrects 239
+ACCORD 0.629 | témoins permutés max 0.184 moy 0.119, rang (témoins >= réel) 0/200 | témoin fréquences ('a') 0.208 | strict 49/380
+critère : connus 380 >= 80 : True ; accord >= 0.5 : True ; accord >= meilleur témoin 0.208 + 0.15 = 0.358 : True -> ATTEINT
+   lettre-a-lettre        groupes  28 nombres 126 connus  83 corrects  58 accord 0.699
+   mixte                  groupes 109 nombres 467 connus 292 corrects 181 accord 0.620
+   mot                    groupes   9 nombres   9 connus   5 corrects   0 accord 0.000
+   statut:douteuse        groupes  98 nombres 430 connus 269 corrects 154 accord 0.572
+   statut:sure            groupes  48 nombres 172 connus 111 corrects  85 accord 0.766
+détail (page.groupe | statut | glose normalisée | nombres -> valeurs prédites (? inconnu, ∅ nul) | corrects/connus) :
+  P128.g1 | douteuse | valr | 410:? 373:v 138:e | 1/2
+  P129.g2 | douteuse | kullor | 80:∅ 39:f 299:u 99:? 32:? 283:r | 2/3
+  P129.g3 | douteuse | dett | 28:d 195:? 294:t | 2/2
+  P129.g4 | douteuse | basta | 460:? 324:? 78:st 81:a | 2/2
+  P129.g5 | sure | formada | 10:? 146:f 104:o 283:r 101:m 57:o 242:d 117:a | 6/7
+  P129.g6 | douteuse | dennatillstand | 135:d 32:? 69:r 88:e 71:? 364:t 45:? 158:n 115:? 187:a 55:n 28:d 94:∅ 280:? | 6/8
+  P129.g8 | douteuse | dem | 135:d 44:? 88:e 102:n | 2/3
+  P129.g10 | douteuse | skita | 14:? 297:tt 224:a 57:o 22:c 151:en 398:t 306:? | 1/6
+  P129.g11 | sure | och | 202:i | 0/1
+  P129.g12 | douteuse | teoixvorlaff | 39:f 373:v 138:e 205:? 11:a 128:c | 1/5
+  P129.g13 | douteuse | tiyo | 94:∅ 468:t 258:i 42:g 245:? | 2/3
+  P129.g14 | douteuse | beskaffen | 30:∅ 370:∅ 127:b 88:e 74:? 117:a 41:f 32:? 55:n 94:∅ 138:e | 5/6
+  P129.g15 | douteuse | log | 195:? 622:? | 0/0
+  P129.g16 | douteuse | sielft | 108:? 95:i 32:? 49:? 41:f | 1/2
+  P129.g18 | sure | till | 503:t 95:i | 1/2
+  P129.g19 | douteuse | taa | 52:? 185:? 117:a 224:a | 2/2
+  P129.g20 | douteuse | forfranske | 28:d 32:? 88:e 3186:? | 0/2
+  P129.g21 | sure | con | 195:? 70:∅ | 0/0
+  P129.g22 | douteuse | silizma | 1396:? 88:e 214:r | 0/2
+  P129.g23 | douteuse | alderl | 224:a 99:? 331:? 593:? | 1/1
+  P129.g24 | sure | pra | 64:p 107:r | 1/2
+  P129.g25 | sure | dominera | 15:? 28:d 103:o 101:m 95:i 102:n 32:? 176:r 11:a | 7/7
+  P129.g26 | douteuse | hos | 151:en 57:o 271:? 171:? | 1/2
+  P129.g27 | douteuse | forsakr | 39:f 117:a 146:f 82:? 208:? 358:? | 1/3
+  P129.g28 | sure | for | 253:? 104:o 69:r | 2/2
+  P129.g29 | douteuse | forningar | 151:en 164:o 212:? 102:n 152:i 268:∅ 148:g 81:a 283:r | 6/7
+  P129.g30 | sure | flattera | 1774:? 88:e 107:r 157:? | 2/2
+  P129.g31 | douteuse | inte | 95:i 27:? 32:? | 1/1
+  P129.g32 | douteuse | na | 102:n 117:a 294:t | 2/3
+  P129.g33 | sure | sig | 71:? 152:i 162:n | 1/2
+  P129.g34 | douteuse | vorkning | 107:r 227:? 48:? 55:n 202:i 55:n | 2/4
+  P129.g36 | sure | fortuna | 1787:? 368:u 162:n 122:? | 2/2
+  P129.g37 | sure | gallica | 255:g 187:a 52:? 202:i 22:c | 3/4
+  P129.g41 | sure | sielft | 108:? 95:i 32:? 98:cul 41:f | 1/3
+  P129.g42 | sure | hansarmeer | 44:? 11:a 102:n 108:? 1009:? 107:r | 3/3
+  P129.g43 | douteuse | basta | 156:? 32:? 41:f 306:? 187:a | 1/2
+  P129.g44 | sure | a | 171:? 81:a | 1/1
+  P129.g45 | douteuse | rijch | 214:r 374:? | 1/1
+  P129.g46 | douteuse | konungens | 86:k 71:? 3204:? 107:r 162:n 88:e 177:s | 3/5
+  P129.g47 | douteuse | pung | 105:p 369:? 208:? 255:g | 2/2
+  P129.g48 | douteuse | bedist | 324:? 97:k 57:o | 0/2
+  P129.g49 | douteuse | nat | 78:st 102:n 364:t | 1/3
+  P129.g50 | sure | debellera | 331:? 324:? 99:? 32:? 612:? | 0/0
+  P129.g51 | douteuse | forslaga | 253:? 104:o 107:r 71:? 306:? | 2/2
+  P129.g53 | sure | icke | 95:i 86:k 138:e | 2/3
+  P129.g54 | douteuse | maktafatt | 53:m 82:? 22:c 151:en 294:t 224:a | 2/5
+  P129.g56 | douteuse | oppanon | 2668:? 57:o | 0/1
+  P129.g58 | douteuse | sitt | 108:? 262:? 42:g 44:? | 0/1
+  P129.g59 | douteuse | regeringen | 639:kejsarbrandenburgochholland 88:e 162:n 108:? | 2/3
+  P130.g2 | douteuse | underhiktet | 368:u 55:n 334:? | 0/2
+  P130.g4 | douteuse | kryerkrayt | 637:? 280:? | 0/0
+  P130.g5 | sure | att | 81:a 297:tt | 2/2
+  P130.g6 | douteuse | befahre | 324:? 39:f 187:a 151:en 107:r 224:a | 3/5
+  P130.g7 | sure | gjorde | 255:g 45:? 103:o 107:r 381:? | 3/3
+  P130.g8 | sure | caresser | 128:c 81:a 176:r 32:? 77:s 195:? 214:r | 5/5
+  P130.g10 | douteuse | gifvit | 255:g 95:i 146:f 55:n 88:e | 3/5
+  P130.g11 | douteuse | forhoningar | 39:f 58:o 107:r 201:? 271:? 64:p 55:n 152:i 268:∅ 255:g | 5/7
+  P130.g14 | douteuse | mehr | 598:? 201:? 69:r | 1/1
+  P130.g15 | douteuse | anstallde | 117:a 55:n 71:? 28:d 135:d 88:e | 4/5
+  P130.g17 | sure | till | 294:t | 0/1
+  P130.g19 | sure | att | 195:? 402:? | 0/0
+  P130.g20 | sure | amusement | 11:a 53:m 299:u 616:? | 2/3
+  P130.g21 | douteuse | at | 188:? 55:n | 0/1
+  P130.g23 | douteuse | uty | 373:v 374:? | 0/1
+  P130.g24 | douteuse | der | 135:d | 0/1
+  P130.g26 | douteuse | utsaft | 361:? 364:t 94:∅ 11:a 147:? | 2/2
+  P130.g27 | douteuse | to | 294:t 374:? | 1/1
+  P130.g28 | sure | nar | 55:n 121:la 176:r | 2/3
+  P130.g31 | douteuse | inblikke | 268:∅ 477:v 202:i 86:k 49:? 187:a | 2/4
+  P130.g33 | douteuse | sa | 177:s 117:a | 2/2
+  P130.g34 | douteuse | forhalad | 146:f 211:? 214:r | 1/2
+  P130.g37 | douteuse | tyder | 413:? 435:? 55:n | 0/1
+  P130.g38 | douteuse | dag | 539:? 208:? | 0/0
+  P130.g39 | sure | ne | 55:n | 0/1
+  P130.g40 | sure | necessitaten | 32:? 22:c 88:e 77:s 95:i 619:? 622:? | 3/4
+  P130.g41 | douteuse | nar | 366:tt 117:a 107:r | 2/3
+  P130.g42 | sure | armee | 1009:? | 0/0
+  P130.g43 | douteuse | utsan | 368:u 296:t 117:a 55:n | 3/4
+  P130.g44 | sure | altion | 914:? 581:? | 0/0
+  P130.g45 | douteuse | utsi | 404:u 365:t 45:? | 2/2
+  P130.g46 | douteuse | utsa | 373:v | 0/1
+  P130.g47 | douteuse | ver | 224:a 107:r | 1/2
+  P130.g48 | douteuse | spiur | 32:? 70:∅ 88:e 148:g 102:n 195:? | 0/3
+  P130.g49 | sure | provincer | 2869:? 557:? | 0/0
+  P130.g50 | sure | regnera | 3046:? 88:e 176:r 11:a | 3/3
+  P130.g51 | douteuse | den | 135:d 94:∅ 88:e | 1/2
+  P130.g52 | douteuse | bade | 101:m 127:b 187:a 242:d 32:? | 3/4
+  P130.g53 | sure | till | 468:t 477:v 11:a | 1/3
+  P130.g54 | douteuse | odragelige | 57:o 135:d 69:r 117:a 42:g 88:e 98:cul 152:i | 6/8
+  P130.g56 | douteuse | prefer | 64:p 195:? 108:? 245:? 214:r | 2/2
+  P130.g58 | douteuse | fordarfft | 28:d 32:? 69:r | 0/2
+  P130.g60 | sure | i | 45:? | 0/0
+  P130.g62 | sure | langden | 98:cul 82:? 55:n 148:g 381:? 162:n | 3/4
+  P130.g63 | sure | icke | 202:i 134:ck 88:e | 3/3
+  P130.g66 | sure | kunna | 55:n 102:n 187:a | 2/3
+  P130.g67 | douteuse | slebsistera | 71:? 368:u 127:b 108:? 95:i 115:? 32:? 658:? | 2/3
+  P130.g68 | douteuse | myrket | 159:m 374:? 86:k 32:? 364:t | 3/3
+  P130.g69 | sure | kunna | 411:v 45:? 162:n 268:∅ 187:a | 2/3
+  P130.g70 | sure | oss | 164:o 77:s | 1/2
+  P130.g71 | sure | till | 503:t 95:i 206:? | 2/2
+  P130.g73 | douteuse | kunna | 515:? 117:a 224:a 176:r | 1/3
+  P130.g75 | sure | kunna | 155:∅ 399:? 208:? 268:∅ 11:a | 1/1
+  P130.g76 | sure | uppfylla | 368:u 105:p 94:∅ 117:a 99:? 81:a | 3/4
+  P130.g77 | douteuse | iaa | 242:d 224:a 187:a | 2/3
+  P130.g78 | douteuse | gallazdernes | 638:? 32:? 69:r 208:? 88:e 108:? | 2/2
+  P130.g80 | douteuse | derreb | 135:d 201:? 32:? | 1/1
+  P131.g2 | douteuse | flatt | 1777:? | 0/0
+  P131.g3 | sure | i | 258:i 80:∅ | 1/1
+  P131.g4 | douteuse | sor | 284:? 95:i 58:o 55:n | 1/3
+  P131.g5 | douteuse | mygret | 53:m 308:? 193:∅ 195:? | 1/1
+  P131.g7 | douteuse | stedlige | 49:? 152:i | 0/1
+  P131.g8 | douteuse | auentsager | 393:? 1036:? 315:? | 0/0
+  P131.g10 | douteuse | hafsta | 257:∅ 187:a 146:f 306:? 32:? | 2/2
+  P131.g13 | douteuse | mast | 159:m 81:a 78:st | 3/3
+  P131.g15 | douteuse | avgora | 224:a 55:n 148:g 69:r 374:? 105:p 11:a | 3/6
+  P131.g16 | douteuse | i | 162:n 117:a | 0/2
+  P131.g17 | douteuse | ingar | 255:g 69:r 88:e | 1/3
+  P131.g18 | douteuse | favotter | 39:f 81:a 187:a 411:v 195:? 97:k 399:? 176:r | 4/6
+  P131.g19 | douteuse | churbrandt | 1283:? | 0/0
+  P131.g20 | douteuse | ellr | 32:? 158:n 88:e 69:r | 1/3
+  P131.g21 | douteuse | ochdanemarck | 103:o 84:? 635:? | 0/1
+  P131.g22 | sure | ambassaden | 967:? 55:n | 1/1
+  P131.g23 | douteuse | seilcherg | 201:? 515:? 45:? 98:cul 27:? | 0/1
+  P131.g25 | douteuse | recommande | 294:t 152:i 158:n 108:? 117:a 101:m 207:m 187:a | 2/7
+  P131.g26 | douteuse | pomeny | 48:? 103:o 268:∅ | 1/1
+  P131.g28 | sure | att | 224:a 146:f | 1/2
+  P131.g30 | douteuse | bestadt | 146:f 11:a 297:tt 81:a | 1/4
+  P131.g31 | sure | resolution | 135:d 195:? 2998:? 626:? | 0/1
+  P131.g32 | douteuse | forsta | 135:d 69:r 45:? 146:f 373:v 187:a | 2/5
+  P131.g33 | sure | pa | 105:p 81:a | 2/2
+  P131.g37 | sure | kunna | 71:? 128:c 97:k 308:? 55:n 28:d 224:a | 3/5
+  P131.g39 | douteuse | bafter | 44:? 32:? 107:r | 1/1
+  P131.g42 | douteuse | efter | 242:d 201:? 32:? 162:n | 0/2
+  P131.g43 | douteuse | februar | 146:f 11:a 257:∅ 283:r 187:a 55:n | 2/5
+  P131.g44 | douteuse | byde | 156:? 413:? 135:d 224:a | 1/2
+  P131.g46 | douteuse | fahrentagarne | 373:v 224:a 69:r 88:e 411:v 32:? 148:g 55:n | 3/7
+  P131.g48 | sure | nagon | 162:n 187:a 42:g 57:o 208:? | 4/4
+  P131.g49 | douteuse | afront | 81:a 147:? 214:r 57:o 55:n 503:t | 5/5
+  P131.g50 | douteuse | hastige | 257:∅ 224:a 185:? 45:? 255:g 195:? | 2/2
+  P131.g51 | douteuse | depart | 435:? 105:p 117:a | 1/2
+  P131.g53 | douteuse | den | 485:? 102:n 373:v | 1/2
+  P131.g54 | douteuse | foljen | 14:? 42:g | 0/1
+  P131.g56 | sure | till | 398:t 95:i 158:n | 2/3
+  P131.g57 | douteuse | bakerb | 127:b 187:a 27:? 11:a 69:r 71:? | 3/4
+  P132.g1 | sure | den | 381:? 162:n 108:? | 1/1
+  P132.g4 | douteuse | hastige | 94:∅ 224:a 222:? 258:i 255:g 32:? | 3/3
+
+## Lecteur B (portion : groupes de B dont la suite de nombres figure à l'identique chez A ; glose de B)
+statuts des gloses des groupes confirmés : {'douteuse': 96, 'sans': 49, 'sure': 47}
+143 groupes glosés, 595 nombres, connus 375 (couverture 0.630), nuls prédits 23, corrects 218
+ACCORD 0.581 | témoins permutés max 0.184 moy 0.123, rang (témoins >= réel) 0/200 | témoin fréquences ('a') 0.219 | strict 42/375
+critère : connus 375 >= 80 : True ; accord >= 0.5 : True ; accord >= meilleur témoin 0.219 + 0.15 = 0.369 : True -> ATTEINT
+   lettre-a-lettre        groupes  29 nombres 114 connus  74 corrects  47 accord 0.635
+   mixte                  groupes 104 nombres 471 connus 296 corrects 170 accord 0.574
+   mot                    groupes  10 nombres  10 connus   5 corrects   1 accord 0.200
+   statut:douteuse        groupes  96 nombres 391 connus 258 corrects 131 accord 0.508
+   statut:sure            groupes  47 nombres 204 connus 117 corrects  87 accord 0.744
+détail (page.groupe | statut | glose normalisée | nombres -> valeurs prédites (? inconnu, ∅ nul) | corrects/connus) :
+  P128.g1 | douteuse | varltbarree | 410:? 373:v 138:e | 0/2
+  P129.g2 | douteuse | fuller | 80:∅ 39:f 299:u 99:? 32:? 283:r | 3/3
+  P129.g3 | douteuse | det | 28:d 195:? 294:t | 2/2
+  P129.g4 | douteuse | basta | 460:? 324:? 78:st 81:a | 2/2
+  P129.g5 | douteuse | formoda | 10:? 146:f 104:o 283:r 101:m 57:o 242:d 117:a | 7/7
+  P129.g6 | sure | dorvardbarretillstand | 135:d 32:? 69:r 88:e 71:? 364:t 45:? 158:n 115:? 187:a 55:n 28:d 94:∅ 280:? | 6/8
+  P129.g8 | douteuse | ston | 135:d 44:? 88:e 102:n | 1/3
+  P129.g10 | douteuse | kitzaochkerkvorlauf | 14:? 297:tt 224:a 57:o 22:c 151:en 398:t 306:? 202:i 39:f 373:v 138:e 205:? 11:a 128:c | 5/12
+  P129.g11 | douteuse | tigerbarre | 94:∅ 468:t 258:i | 0/2
+  P129.g14 | sure | beskaffenhet | 370:∅ 127:b 88:e 74:? 117:a 41:f 32:? 55:n 94:∅ 138:e | 5/6
+  P129.g15 | douteuse | lov | 195:? 622:? | 0/0
+  P129.g16 | douteuse | forlustbarre | 108:? 95:i 32:? 49:? 41:f 50:∅ | 0/2
+  P129.g17 | sure | till | 503:t 95:i | 1/2
+  P129.g18 | douteuse | faa | 52:? 185:? 117:a 224:a | 2/2
+  P129.g19 | sure | illisiblebarre | 28:d 32:? 88:e 3186:? | 1/2
+  P129.g20 | douteuse | con | 195:? 70:∅ | 0/0
+  P129.g21 | douteuse | sitzerna | 1396:? 88:e 214:r | 1/2
+  P129.g22 | douteuse | afdel | 224:a 99:? 331:? 593:? | 1/1
+  P129.g23 | douteuse | pra | 64:p 107:r | 1/2
+  P129.g24 | sure | dominera | 15:? 28:d 103:o 101:m 95:i 102:n 32:? 176:r 11:a | 7/7
+  P129.g25 | douteuse | hor | 151:en 57:o 271:? 171:? | 1/2
+  P129.g26 | douteuse | forsening | 39:f 117:a 146:f 82:? 208:? 358:? | 1/3
+  P129.g27 | sure | for | 253:? 104:o 69:r | 2/2
+  P129.g28 | douteuse | formingar | 151:en 164:o 212:? 102:n 152:i 268:∅ 148:g 81:a 283:r | 5/7
+  P129.g29 | sure | flattera | 1774:? 88:e 107:r 157:? | 2/2
+  P129.g30 | douteuse | inte | 95:i 27:? 32:? | 1/1
+  P129.g31 | douteuse | nuad | 102:n 117:a 294:t | 1/3
+  P129.g32 | douteuse | sin | 71:? 152:i 162:n | 2/2
+  P129.g33 | sure | verkning | 107:r 227:? 48:? 55:n 202:i 55:n | 2/4
+  P129.g35 | sure | fortuna | 1787:? 368:u 162:n 122:? | 2/2
+  P129.g36 | sure | gallica | 255:g 187:a 52:? 202:i 22:c | 3/4
+  P129.g40 | douteuse | forlustbarre | 108:? 95:i 32:? 98:cul 41:f | 0/3
+  P129.g41 | sure | hansarmeer | 44:? 11:a 102:n 108:? 1009:? | 2/2
+  P129.g43 | douteuse | laster | 156:? 32:? 41:f 306:? 187:a | 0/2
+  P129.g44 | douteuse | sa | 171:? 81:a | 1/1
+  P129.g45 | douteuse | rijks | 214:r 374:? | 1/1
+  P129.g46 | douteuse | konstrunnd | 86:k 71:? 3204:? 107:r 162:n 88:e 177:s | 2/5
+  P129.g47 | douteuse | pung | 105:p 369:? 208:? 255:g | 2/2
+  P129.g48 | sure | illisible | 324:? 97:k 57:o | 0/2
+  P129.g49 | douteuse | nat | 78:st 102:n 364:t | 1/3
+  P129.g50 | sure | debellera | 331:? 324:? 99:? 32:? 612:? | 0/0
+  P129.g51 | douteuse | forsklaga | 253:? 104:o 107:r 71:? 306:? | 2/2
+  P129.g53 | douteuse | ickt | 95:i 86:k 138:e | 1/3
+  P129.g54 | sure | machtasatt | 53:m 82:? 22:c 151:en 294:t 224:a | 2/5
+  P129.g56 | douteuse | oppanor | 2668:? 57:o | 0/1
+  P129.g58 | douteuse | safs | 108:? 262:? 42:g 44:? | 0/1
+  P129.g59 | douteuse | kogsarr | 639:kejsarbrandenburgochholland 88:e 162:n 108:? | 0/3
+  P130.g2 | douteuse | underbitste | 368:u 55:n 334:? 97:k 299:u 39:f 411:v 117:a | 2/7
+  P130.g3 | douteuse | kirckrorgtbarree | 637:? 280:? | 0/0
+  P130.g4 | douteuse | att | 81:a 297:tt | 2/2
+  P130.g5 | douteuse | befahra | 324:? 39:f 187:a 151:en 107:r 224:a | 4/5
+  P130.g6 | sure | giorde | 255:g 45:? 103:o 107:r 381:? | 3/3
+  P130.g7 | sure | caresser | 128:c 81:a 176:r 32:? 77:s 195:? 214:r | 5/5
+  P130.g9 | douteuse | gifver | 255:g 95:i 146:f 55:n 88:e | 3/5
+  P130.g10 | sure | forhoppningar | 39:f 58:o 107:r 201:? 271:? 64:p 55:n 152:i 268:∅ 255:g | 6/7
+  P130.g13 | douteuse | mehr | 598:? 201:? 69:r | 1/1
+  P130.g14 | douteuse | ansalle | 117:a 55:n 71:? 28:d 135:d 88:e | 3/5
+  P130.g16 | sure | till | 294:t | 0/1
+  P130.g18 | douteuse | attbarree | 195:? 402:? | 0/0
+  P130.g19 | sure | amusement | 11:a 53:m 299:u 616:? | 2/3
+  P130.g20 | douteuse | an | 188:? 55:n | 1/1
+  P130.g22 | douteuse | uthi | 373:v 374:? | 0/1
+  P130.g23 | douteuse | der | 135:d | 0/1
+  P130.g25 | douteuse | utsattbarree | 361:? 364:t 94:∅ 11:a 147:? | 2/2
+  P130.g26 | douteuse | tij | 294:t 374:? | 1/1
+  P130.g27 | sure | nar | 55:n 121:la 176:r | 2/3
+  P130.g30 | douteuse | instikke | 268:∅ 477:v 202:i 86:k 49:? 187:a | 2/4
+  P130.g32 | douteuse | sa | 177:s 117:a | 2/2
+  P130.g33 | douteuse | forhalas | 146:f 211:? 214:r | 1/2
+  P130.g36 | sure | tijden | 413:? 435:? 55:n | 1/1
+  P130.g37 | douteuse | dag | 539:? 208:? | 0/0
+  P130.g38 | sure | ne | 55:n | 0/1
+  P130.g39 | sure | cessitaten | 32:? 22:c 88:e 77:s 95:i 619:? 622:? | 3/4
+  P130.g40 | douteuse | var | 366:tt 117:a 107:r | 2/3
+  P130.g41 | sure | armee | 1009:? | 0/0
+  P130.g42 | douteuse | utsatt | 368:u 296:t 117:a 55:n | 2/4
+  P130.g43 | sure | action | 914:? 581:? | 0/0
+  P130.g44 | douteuse | uthi | 404:u 365:t 45:? | 2/2
+  P130.g45 | douteuse | sta | 373:v | 0/1
+  P130.g46 | douteuse | er | 224:a 107:r | 1/2
+  P130.g47 | douteuse | egna | 32:? 70:∅ 88:e 148:g 102:n 195:? | 3/3
+  P130.g48 | sure | provincer | 2869:? 557:? | 0/0
+  P130.g49 | sure | regnera | 3046:? 88:e 176:r 11:a | 3/3
+  P130.g50 | douteuse | som | 135:d 94:∅ 88:e | 0/2
+  P130.g51 | douteuse | bater | 101:m 127:b 187:a 242:d 32:? | 2/4
+  P130.g52 | douteuse | fils | 468:t 477:v 11:a | 0/3
+  P130.g53 | douteuse | otragelig | 57:o 135:d 69:r 117:a 42:g 88:e 98:cul 152:i | 5/8
+  P130.g55 | douteuse | sprak | 64:p 195:? 108:? 245:? 214:r | 0/2
+  P130.g57 | douteuse | forderfft | 28:d 32:? 69:r | 0/2
+  P130.g59 | sure | i | 45:? | 0/0
+  P130.g61 | sure | langden | 98:cul 82:? 55:n 148:g 381:? 162:n | 3/4
+  P130.g62 | douteuse | icke | 202:i 134:ck 88:e | 3/3
+  P130.g65 | sure | kunna | 55:n 102:n 187:a | 2/3
+  P130.g66 | sure | resistera | 71:? 368:u 127:b 108:? 95:i 115:? 32:? 658:? | 1/3
+  P130.g67 | douteuse | mycket | 159:m 374:? 86:k 32:? 364:t | 3/3
+  P130.g68 | sure | kunna | 411:v 45:? 162:n 268:∅ 187:a | 2/3
+  P130.g69 | douteuse | aff | 164:o 77:s | 0/2
+  P130.g70 | sure | till | 503:t 95:i 206:? | 2/2
+  P130.g72 | douteuse | fornar | 515:? 117:a 224:a 176:r | 2/3
+  P130.g74 | sure | kunna | 155:∅ 399:? 208:? 268:∅ 11:a | 1/1
+  P130.g75 | sure | uppstalla | 368:u 105:p 94:∅ 117:a 99:? 81:a | 4/4
+  P130.g76 | douteuse | fra | 242:d 224:a 187:a | 1/3
+  P130.g77 | douteuse | hallen | 638:? 32:? 69:r 208:? 88:e 108:? | 1/2
+  P130.g79 | douteuse | dorpob | 135:d 201:? 32:? | 1/1
+  P131.g2 | douteuse | flatte | 1777:? | 0/0
+  P131.g3 | sure | i | 258:i | 1/1
+  P131.g5 | douteuse | sor | 284:? 95:i 58:o 55:n | 1/3
+  P131.g6 | douteuse | ungorsta | 53:m 308:? 193:∅ 195:? | 0/1
+  P131.g7 | sure | motratureillisible | 394:? | 0/0
+  P131.g10 | douteuse | festlige | 49:? 152:i | 0/1
+  P131.g11 | douteuse | avantager | 393:? 1036:? 315:? | 0/0
+  P131.g13 | douteuse | gafvor | 257:∅ 187:a 146:f 306:? 32:? | 2/2
+  P131.g16 | douteuse | nuat | 159:m 81:a 78:st | 1/3
+  P131.g18 | douteuse | arrangera | 224:a 55:n 148:g 69:r 374:? 105:p 11:a | 3/6
+  P131.g20 | douteuse | tungor | 255:g 69:r 88:e | 0/3
+  P131.g21 | douteuse | faaveerorbarre | 39:f 81:a 187:a 411:v 195:? 97:k 399:? 176:r | 4/6
+  P131.g22 | douteuse | ther | 1283:? | 0/0
+  P131.g23 | douteuse | brandthyller | 32:? 158:n 88:e 69:r | 1/3
+  P131.g24 | sure | ochdanmarck | 103:o 84:? 635:? | 0/1
+  P131.g25 | sure | ambassaden | 967:? 55:n | 1/1
+  P131.g26 | douteuse | seilbey | 201:? 515:? 45:? 98:cul 27:? | 0/1
+  P131.g28 | douteuse | recessernas | 294:t 152:i 158:n 108:? 117:a 101:m 207:m 187:a | 2/7
+  P131.g29 | douteuse | pommery | 48:? 103:o 268:∅ | 0/1
+  P131.g31 | sure | aff | 224:a 146:f | 1/2
+  P131.g33 | douteuse | letztadt | 146:f 11:a 297:tt 81:a | 0/4
+  P131.g34 | sure | resolution | 135:d 195:? 2998:? 626:? | 0/1
+  P131.g35 | douteuse | fortsta | 135:d 69:r 45:? 146:f 373:v 187:a | 2/5
+  P131.g36 | douteuse | sa | 105:p 81:a | 1/2
+  P131.g41 | douteuse | kyrna | 71:? 128:c 97:k 308:? 55:n 28:d 224:a | 3/5
+  P131.g43 | sure | efter | 44:? 32:? 107:r | 1/1
+  P131.g46 | douteuse | ofver | 242:d 201:? 32:? 162:n | 0/2
+  P131.g47 | douteuse | forhar | 146:f 11:a 257:∅ 283:r 187:a 55:n | 2/5
+  P131.g48 | douteuse | tyde | 156:? 413:? 135:d 224:a | 1/2
+  P131.g50 | douteuse | fasenlagarne | 373:v 224:a 69:r 88:e 411:v 32:? 148:g 55:n | 3/7
+  P131.g52 | douteuse | nagon | 162:n 187:a 42:g 57:o 208:? | 4/4
+  P131.g53 | douteuse | affront | 81:a 147:? | 0/1
+  P131.g55 | sure | fastige | 257:∅ 224:a 185:? 45:? 255:g 195:? | 2/2
+  P131.g58 | sure | den | 485:? 102:n 373:v | 1/2
+  P131.g59 | douteuse | fagen | 14:? 42:g | 0/1
+  P131.g61 | sure | till | 398:t 95:i 158:n | 2/3
+  P131.g62 | douteuse | bakerb | 127:b 187:a 27:? 11:a 69:r 71:? | 3/4
+  P132.g1 | sure | den | 381:? 162:n 108:? | 1/1
+  P132.g4 | sure | heftige | 94:∅ 224:a 222:? 258:i 255:g 32:? | 2/3
+
+## Verdict : A atteint, B atteint -> classe : gloses prédites : table partiellement validée
