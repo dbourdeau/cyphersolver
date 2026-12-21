@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "valliere1767",
+ "title": "Vallière to Praslin, Algiers, 30 Dec 1767 (AN AE/B/I/133 ff. 119r-135r, catalogue 540): the consular code of sartine1775, decoded, not read (80.2% of cipher words sure)",
+ "documents": [
+  {
+   "id": "an-aebi133-f119-135",
+   "read": "not read",
+   "shelfmark": "Archives nationales (Pierrefitte), AE/B/I/133 (Correspondance consulaire, Alger, 1767-1769), ff. 119r-135r (catalogue 540); same bundle: f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext), not used here",
+   "date": "30 December 1767",
+   "year": 1767,
+   "country": "France",
+   "route": "Vallière, French consul at Algiers -> the duc de Praslin, secretary of state for the Navy (dispatch no. 86, sent by way of Mahon)",
+   "places": {
+    "from": "Algiers",
+    "to": "Versailles"
+   },
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No period decipherment of this letter in the volume (the inventory: 'Document non décrypté pour la partie chiffrée'). The code is deciphered at the time in other letters (targets/sartine1775)."
+   },
+   "length": {
+    "tokens": 2837,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Reproduction ordered from the Archives nationales (Nov 2026), private research use, not republished. Two blind transcriptions by Claude Opus 5.5 agents, consolidated (transcriptions/transcription.txt, v3), a review plate answered by Brice Dudout, a targeted re-reading of 360 places; on 21 Dec 2026 the 169 lines holding a doubtful word were transcribed a third time, blind, by Claude Fable 5.2 through the API (1,234 of 1,343 aligned groups agree; most differences are strips cut at the edge or one line off).",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The numerical consular code of targets/sartine1775 (values 1 to about 680: letters, syllables, words, names, with homophones). Identity shown after the fact: 243 of 286 shared codes agree in value, against at most 12 in 5,000 shuffles.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 500,
+  "diacritics": {
+   "used": true,
+   "note": "A figure under a stroke and a double stroke under some groups appear to shorten the value (313'' = ab-, 382/3 = mar-); not settled."
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places"
+   ],
+   "unread_groups": 17
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "targets/sartine1775 key/key_v3.tsv (ajbeling, issue #1619; 1762 values transcribed by Craig Vander Galien, PR #1889)"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue 540 (attempted, open, 73.0% sure after issue #2819); the inventory says not deciphered; no target or PR on AE/B/I/133 (checked 21 Dec 2026).",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout ordered the reproduction, directed the work and answered the review plate; Claude Opus 5.5 agents transcribed, built the first key from the sense, merged it with sartine1775 key_v3 and read the decode; Claude Fable 5.2 (API) re-transcribed and re-read the doubtful lines blind.",
+  "tools": [],
+  "models": [
+   "Claude Opus 5.5",
+   "Claude Fable 5.2"
+  ],
+  "sessions": 6,
+  "first_date": "2026-11-24",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-11-25",
+   "kind": "reading",
+   "what": "Key built from the sense alone on this letter (key_v5b, 350 codes), frozen before any other key was seen; held-out tests on two passages, both burnt without validation (issue #2819).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "sibling key",
+   "what": "The code identified as that of targets/sartine1775; key merged with key_v3 (500 codes, 27 conflicts decided one by one, decisions in key.tsv); words depending on a decided conflict never counted sure. 73.0% of cipher words sure, 95.8% sure + probable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Blind re-transcription and independent reading of the 169 doubtful lines by Claude Fable 5.2 through the API (no word, no status of ours shown; key values only after its transcription was fixed). Rule fixed before the count: a probable word becomes sure when Fable reads the same codes with high confidence AND reads the same word from them. 115 words pass; 2 more (démontrer, montré) depended only on 170 = mon, now witnessed independently (PR #2907). Sure 1,303 of 1,624 cipher words (80.2%); sure + probable 95.8%.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "read with known key",
+  "method_basis": "sartine1775 key_v3 (contemporary values) merged with a key built independently on this letter; no measurement of the merged key.",
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "key": "partial",
+  "gaps": [
+   {
+    "item": "36 unresolved words (codes 97, 630, 300, 555, 116, 561, 120, 442, 452, 392, 534, 579, 453, 391, 354, 92, 115, 485)",
+    "blocker": "open-codes",
+    "detail": "Codes absent from both keys, one or two occurrences each; sense guessed in words.tsv, no value fixed."
+   },
+   {
+    "item": "252 probable words",
+    "blocker": "workable",
+    "detail": "154 differ from the decode only by spelling (au -> aux); the rest rest on one-occurrence values or decided conflicts."
+   },
+   {
+    "item": "reading_review",
+    "blocker": "workable",
+    "detail": "Read by its author (model) and re-read in part by a second model; no person has read it as sentences."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "an-aebi133-f119-135",
+    "transcription": "transcriptions/transcription.txt",
+    "decryption": "texts/words.tsv",
+    "reading": "texts/reading_fr.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "Cipher words: 1,624; sure 1,303 (80.2%), probable 252 (15.5%), restored 33 (2.0%), unresolved 36 (2.2%). Decoded and read by its author only; marked decoded, not read until a reviewer records a reading_review (Daniel Bourdeau, #2819).",
+    "summary": "Vallière reports the long negotiation with the dey of Algiers over the new form of the French Admiralty passports (congés), the secret donatives it cost, the English precedent of Cleveland and the English passports, and the rumour of a truce between Spain and Morocco."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "key or decipherment used",
+    "note": "sartine1775 key_v3 (issue #1619) merged into key.tsv; 170 = mon confirmed from the 1762 decipherment in PR #2907"
+   },
+   {
+    "who": "vandergalien",
+    "role": "key or decipherment used",
+    "note": "1762 values of the Algiers code transcribed (PR #1889), part of key_v3"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-21",
+    "note": "transcription, first key, merge and reading (Claude Opus 5.5 agents for Brice Dudout); blind re-transcription and re-reading of the doubtful lines by Claude Fable 5.2 through the API"
+   }
+  ],
+  "notes": "Decoded, not read (Daniel Bourdeau, #2819: 'attempted, open' or 'decoded, not read'). 80.2% of cipher words sure by the count in words.tsv; not solved."
+ }
+}
