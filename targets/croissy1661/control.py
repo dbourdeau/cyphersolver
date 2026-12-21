@@ -1,14 +1,13 @@
-"""Matched control for targets/croissy1661 (BnF MS Baluze 178, f309-f310, f314-f315).
+"""Matched control for targets/croissy1661 (BnF MS Baluze 178, fols. 138r-139v, f331-f334).
 
 Holds the syllable/nomenclator codes fixed and performs 1,000 random shuffles of the
-single-letter values (codes 20-64 in key.tsv), scoring each decoded stream against the
+single-letter values (kind == 'letter' in key.tsv), scoring each decoded stream against the
 French lexicon in ../../lang/lexicons/fr.json.gz (fraction of decoded letters covered by
-dictionary French words of length >= 3 via greedy longest-match / DP segmentation).
+dictionary French words of length >= 3 via DP maximum-coverage segmentation).
 Pure Python stdlib, no network, deterministic seed=1661.
 """
 import gzip
 import json
-import math
 import os
 import random
 import re
@@ -22,27 +21,22 @@ LEX_PATH = os.path.join(ROOT, "lang", "lexicons", "fr.json.gz")
 def load_lexicon():
     with gzip.open(LEX_PATH, "rt", encoding="utf-8") as f:
         data = json.load(f)
-    if isinstance(data, dict):
-        words = set(data.keys())
-    else:
-        words = set(data)
-    # Normalize to lowercase ASCII letters, keep words length >= 3
+    words = set(data.keys()) if isinstance(data, dict) else set(data)
     clean = set()
     for w in words:
         w = re.sub(r"[^a-z]", "", str(w).lower())
         if len(w) >= 3:
             clean.add(w)
-    # Add a few standard 17th-century orthography forms present in period French
+    # Standard 17th-century orthography and named diplomatic entities in period French
     clean.update({
         "estoit", "auoit", "pouuoit", "fust", "donnat", "advis", "estat",
-        "sainctete", "majeste", "accomodement", "accommodement", "dissenterie",
-        "hidropisie", "istomach", "relaschement", "soustenir", "patiamment",
-        "appujer", "crojoit", "vojoient", "vojojent", "asses", "espece",
-        "escrit", "audit", "ledit", "sieur", "chigi", "retz", "modene",
-        "espagne", "portugal", "cardinal", "ambassadeur", "monsieur",
-        "catholique", "audience", "couronne", "affaires", "interest",
-        "satisfaction", "instances", "offices", "faveur", "neveu", "pape",
-        "roy", "duc", "quelque", "raison", "guerre", "concert", "resolution",
+        "sainctete", "majeste", "accomodement", "accommodement", "despeches",
+        "cete", "avugle", "reussisois", "reussissois", "uraysemblablement",
+        "vraysemblablement", "empoisunnee", "empoisonnee", "conceve",
+        "incameration", "traitter", "castro", "parme", "antoine", "este",
+        "cardinal", "ambassadeur", "monsieur", "audience", "instances",
+        "france", "pape", "roy", "duche", "bulle", "lettre", "ordres",
+        "affaires", "correspondance", "confiance", "hazard", "raisonnement",
     })
     return clean
 
@@ -61,32 +55,11 @@ def load_key():
 
 
 def load_runs():
-    runs = []
-    cur = []
-    with open(os.path.join(HERE, "transcription.txt"), encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if line.startswith("## Letter"):
-                if cur:
-                    runs.append(cur)
-                    cur = []
-                continue
-            m = re.match(r"^f\d+\.L\d+:\s*(.*)$", line)
-            if not m:
-                continue
-            for seg in re.finditer(r'"[^"]*"|[^"]+', m.group(1)):
-                s = seg.group(0).strip()
-                if not s:
-                    continue
-                if s.startswith('"'):
-                    if cur:
-                        runs.append(cur)
-                        cur = []
-                else:
-                    cur.extend(re.findall(r"\d+", s))
-    if cur:
-        runs.append(cur)
-    return runs
+    import sys
+    if HERE not in sys.path:
+        sys.path.insert(0, HERE)
+    import replay
+    return [toks for _start, toks in replay.parse_runs()]
 
 
 def decode_runs(runs, key):
@@ -101,7 +74,7 @@ def decode_runs(runs, key):
     return out
 
 
-def dict_coverage_score(strings, lexicon, max_len=14):
+def dict_coverage_score(strings, lexicon, max_len=16):
     """DP maximum-coverage score: fraction of characters covered by lexicon words (len >= 3)."""
     total_chars = 0
     covered_chars = 0

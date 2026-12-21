@@ -1,50 +1,27 @@
-# Prior Art & Repository Overlap Check — `croissy1661`
+# Prior art — `croissy1661` (Colbert de Croissy, Rome, January 1661, BnF MS Baluze 178)
 
-**Target:** Charles Colbert de Croissy to Jean-Baptiste Colbert / Cardinal Mazarin  
-**Archive & Shelfmark:** Bibliothèque nationale de France (BnF), MS Baluze 178 (`ark:/12148/btv1b9001581s`)  
-**Target Leaves:**
-- **Letter 1:** `f309`–`f310` (fols. 128r–128v), undated (just before 10 January 1661) — 37 cipher-bearing lines, 508 numeric groups
-- **Letter 2:** `f314`–`f315` (fols. 130v–131r), Rome, 10 January 1661 — 28 cipher-bearing lines, 290 numeric groups  
-*(Note: Later bare cipher leaves in the same volume, such as `f324`–`f327` / fols. 135v–137r, are excluded from this target folder.)*
+Four letters in the Colbert–Croissy cipher: fols. 128r–128v (letter 1), 130v–131r (letter 2), 135v–137r (letter 3) and 138r–139v (letter 4). Images: Gallica ark:/12148/btv1b9001581s, canvases f309–f310, f314–f315, f324–f327, f331–f334. They are linked, not committed.
 
-**IIIF v3 Links (BnF Gallica):**
-- `f309`: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9001581s/f309/full/2000,/0/default.jpg`
-- `f310`: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9001581s/f310/full/2000,/0/default.jpg`
-- `f314`: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9001581s/f314/full/2000,/0/default.jpg`
-- `f315`: `https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9001581s/f315/full/2000,/0/default.jpg`
+## Sources checked, and what each gives
 
----
+| Source | What it gives for these letters |
+|---|---|
+| S. Tomokiyo, *Ciphers of Louis XIV (Part 0)*, Cryptiana, louisxiv0.htm, section "Colbert-Croissy Cipher (1660-1661) (DE=91)" | The key chart this reading rests on (`louisxiv_0croissy1660.png`). Tomokiyo names the letters of the mission in Baluze 178 ("f.79, f.84, f.88, f.106, f.114, f.121 (undeciphered copy at f.126), etc."). He says the key allows reading f.130, f.135, f.138 and f.162, and quotes their opening words: f.130 "la maladie du pape continue ..." (letter 2), f.135 "Monsieur le Cardinal Antoine et l'ambassadeur eussent renouvele ..." (letter 3) and f.138 "que pour luy il ne jugeoit pas ..." (letter 4). Nothing further of these letters is printed there. The "undeciphered copy at f.126" is the duplicata whose end is our letter 1. |
+| Contemporary decipherment, Baluze 178 fols. 121r–125v (f297–f301) | The original of letter 1 (to Mazarin, signed "A Rome le 10e Januier 1661"), in the same cipher, with the clerk's decipherment between the lines. Transcribed in `contemporary_letter1.md` for the passage letter 1 covers, and compared word by word in NOTES.md. Pointed out by Dan Bourdeau in the review of PR #2822 (20 Dec 2026). |
+| Other glossed DE=91 leaves of Baluze 178 (f261–f487) | The interlinear glosses that give the 24 codes added to Tomokiyo's chart in `key.tsv` (each key row names its leaf and line). |
+| DECODE (de-crypt.org) | Not searched for this target; no DECODE record is cited by Tomokiyo or the catalogue. |
+| Auvray and Poupardin, *Catalogue des manuscrits de la collection Baluze* (1921) | Calendars the letters (e.g. "17 janvier 1661 (fol. 135)") without their text. |
+| P. Clément, *Lettres, instructions et mémoires de Colbert*, vol. I (1861) | Cites Baluze 178 among its sources; no decipherment of these folios found in searches of the volume (not paged through in full). |
+| G. Hanotaux, *Recueil des instructions … Rome* | No edition of these dispatches. |
+| cyphersolver repository (targets, catalogue, leads, open pull requests), checked 21 Dec 2026 | No other target or lead for Baluze 178 or these letters. `targets/colbert` covers Mélanges de Colbert 127, 168bis and 172 (1665–1675), a different series and cipher. |
+| Web, exact phrase | The Latin sentence of letter 2 ("aegre patimur quod semper eximia virtus tua persecutionem patiatur"): no match in print or online. |
 
-## 1. Live `cyphersolver` Repository Overlap (Checked 19 Dec 2026)
+## The originals of the duplicatas
 
-Checked against live `origin/main` HEAD `10b6e5bce2494d2f902a41d96afa4238842b3729` (2026-12-19T19:17:51Z):
-- **`docs/catalogue.json`** (7,552 entries): 0 matches for `Baluze 178`, `btv1b9001581s`, `Colbert 1661`, `Retz 1661`. `Croissy` matches only one unrelated 1688 entry (`id: 8828`). `Chigi` matches only unrelated entries (`2371`, `4199`, `4744`, `4749`, `8782`, `8785`).
-- **`research/leads.json`** (1,346 leads): 0 matches for `Baluze 178`, `btv1b9001581s`, or Croissy 1661 (`Chigi` matches only unrelated lead `2549`).
-- **`targets/`** (1,571 folders) & **87 open PRs**: 0 matches for `Baluze 178` or `croissy1661`. (`targets/colbert` covers Mélanges de Colbert 127, 168bis, and 172 from 1665–1675 — a different series and cipher.)
-- **Repository verdict:** **CLEAR** (no overlap).
+- **Letter 1** is the end of a duplicata (heading on fol. 126r, "Duplicata de la l.re de V.E. du Xe Januier 1661"). Its original, fols. 121r–125v, carries a full interlinear decipherment (see above). Letter 1 is therefore classed as read from an existing decipherment.
+- **Letter 4** is a duplicata (docket on fol. 138r, "Duplicata de la l.re de V.E. du 17.e Januier 1661"). We looked for the original in canvases f311–f351 and did not find it. The glossed letter at f339–f345 is the duplicata of 20 Dec 1660. The rest of the volume has not been searched for it.
+- **Letter 3** is an original (clear opening "a Rome ce 17e Januier 1661" on fol. 135r, signature on fol. 137v).
 
----
+## Verdict
 
-## 2. Prior Publication & Key Credit — S. Tomokiyo (Cryptiana)
-
-- **Source:** S. Tomokiyo, *Ciphers of Louis XIV (Part 0)*, Cryptiana (`https://cryptiana.web.fc2.com/code/louisxiv0.htm`; first posted 4 December 2017, Colbert section added 2021, last modified 7 December 2025).
-- **Published Key:** S. Tomokiyo reconstructed and published the base key chart `louisxiv_0croissy1660.png` (**Colbert–Croissy Cipher (1660–1661), `DE=91`**) from glossed Roman-mission letters in BnF Baluze 178 (citing collective mission letters `f.79, f.84 [Modena, 10 Nov 1660], f.88, f.106, f.114, f.121 (undeciphered copy at f.126), etc.`). Full credit for the base key belongs to **S. Tomokiyo (Cryptiana)**.
-- **Coverage of Target Leaves on Cryptiana:**
-  - **`f.128` (`f309`–`f310`):** Does **not** appear on Cryptiana.
-  - **`f.130` (`f314`):** Cited by S. Tomokiyo with **only a 5-word opening snippet** (`"la maladie du pape continue ..."`), without specifying recto vs. verso or printing the remainder of the dispatch.
-  - **`f.131` (`f315`):** Does **not** appear on Cryptiana.
-- **Key Extensions Beyond Tomokiyo's Chart:** 16 codes missing from or uncertain on `louisxiv_0croissy1660.png` (`53=d`, `114=gu`, `117=ha`, `123=ho`, `312=audience`, `314=advis`, `324=Cardinal Chigi`, `345=Espagne`, `350=estat`, `392=neveu`, `400=pape`, `411=quelque`, `414=Roy`, `422=raison`, `426=S. E.`, `431=sieur`), plus `73=bo`, were confirmed directly from contemporary interlinear glosses on sister `DE=91` leaves across BnF Baluze 178 (`f261`–`f487`).
-
----
-
-## 3. Printed Editions & Secondary Literature Checked
-
-- **BnF Gallica Catalogue:** `https://gallica.bnf.fr/ark:/12148/btv1b9001581s` — digital manuscript only, no full transcription or decipherment published.
-- **Pierre Clément**, *Lettres, instructions et mémoires de Colbert*, Tome I (Paris, 1861) — cites Baluze 178 among its sources (`https://www.chateauversailles-recherche.fr/corpus/article727.html`); no printed decipherment of fols. 128r–v or 130v–131r found in indexed searches (note: full page-by-page inspection of Tome I p. 365 was not manually paged).
-- **Gabriel Hanotaux**, *Recueil des instructions données aux ambassadeurs et ministres de France: Rome* (`https://books.openedition.org/efr/2014`) — no printed edition of these two cipher dispatches located.
-- **NetDBA Biography of Charles Colbert de Croissy:** `https://www.alsace-histoire.org/netdba/colbert-charles-marquis-de-croissy/` — no text of these dispatches.
-- **Exact-Phrase Web Search:** Exact-phrase query for the deciphered Latin quotation in Letter 2 (`"aegre patimur quod semper eximia virtus tua persecutionem patiatur"`) returned **0 matches** in print or online.
-
-## 4. Overall Prior-Art Verdict
-
-**PARTLY READ (5-word snippet only):** Only the 5-word opening of `f.130` (`"la maladie du pape continue ..."`) appears on S. Tomokiyo's Cryptiana page; no full transcription, decipherment, or translation of `f309`–`f310` (fols. 128r–v) or `f314`–`f315` (fols. 130v–131r) was found in `cyphersolver` or in print.
+Read in part before: Tomokiyo's key was published for this correspondence. The opening words of letters 2, 3 and 4 are on Cryptiana, and a contemporary decipherment of letter 1 exists in the same volume. No transcription, decipherment or translation of these four letters as a whole had been published.
