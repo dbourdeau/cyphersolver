@@ -1,6 +1,39 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "marinus1641": {
+   "writeup": "https://cyphersolver.com/marinus1641.html",
+   "hold": "HOLD: contributed transcription, key and reading (Viktor Kvant, PR #2901); release the transcription, the reading and the key file to DECODE only with his agreement (credit as in the profile). The metadata corrections below may go now.",
+   "key": {
+    "file": "targets/marinus1641/key.tsv",
+    "lang": "Latin",
+    "how": "Letter table recovered from the ciphertext of Marinus's bare 1641 duplicate (Riksarkivet R0003228, images 455-456) by Viktor Kvant with AI agents: the 23-letter alphabet written down a 6 x 4 table and read across, three homophones a letter on 20-42, 43-65 and 66-88 (55 cells attested, 14 from the pattern); applied unchanged to this letter. Three-digit name codes 113, 132, 146, 199 (and 150 in 1641) open."
+   },
+   "cite": "DECODE's own note points to the edited and decrypted text in the Riksarkivet digital archive (AOSB II:15, Brev från Carl Marinus till Axel Oxenstierna 1633-1649, ed. Arne Jönsson, record ao_4173); not collated, the record is behind a CAPTCHA.",
+   "fields": {
+    "cipher_type": "homophonic substitution with nomenclator (two-digit letter homophones 20-88, three homophones per letter; three-digit name codes above 100); DECODE has Unknown",
+    "symbol_set": "numerical (two- and three-digit numbers separated by dots)"
+   },
+   "records": {
+    "R7688": {
+     "decode_status": "Decrypted",
+     "proposed": "Decrypted",
+     "note": "Carl Marinus to Axel Oxenstierna, ex loco solito (Zurich), 6 May 1644. The cipher (pp. 1-2) is in the same letter table as Marinus's bare duplicate of 3/13 June 1641 in Riksarkivet R0003228 (Diplomatica Gallica, Grotius papers, images 455-456), from which cyphersolver recovered the key from the ciphertext alone (Viktor Kvant, PR #2901). Page 1: two cipher words glossed at the time (res, perditis); the key gives both. Page 2: nine unglossed cipher words read with the key (invidiam sustinent, pagus, accusatus, iussu, faventium, Tigurinos, acuant, tripudiatum). Three-digit codes 113, 146, 132 (twice) and 199 have no value. Status left as Decrypted on the strength of the edition DECODE cites, which was not checked.",
+     "reading": [
+      {
+       "file": "targets/marinus1641/reading_1644.md"
+      },
+      {
+       "file": "targets/marinus1641/translation_1644.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/marinus1641/transcription_1644.txt"
+     ]
+    }
+   }
+  },
   "hesse1634": {
    "writeup": "https://cyphersolver.com/hesse1634.html",
    "hold": "HOLD: contributed transcription, linkage and presentation of the period reading (Andrew Beling, PR #2245); not cleared with him for DECODE. Do not send the transcriptions or readings until he agrees (credit as in the profile). The metadata corrections below may go now.",
@@ -15461,7 +15494,30 @@
    "skip": "Not on DECODE: ASF Mediceo del Principato 384 has no DECODE records for this gathering; key, transcriptions and reading are in targets/farnese1547/ (Brice Dudout)."
   },
   "pandolfini1514": {
-   "skip": "Not on DECODE: ASF Mediceo avanti il Principato LXXII has no DECODE records for these letters; keys, transcriptions and readings are in targets/pandolfini1514/ (Brice Dudout)."
+   "writeup": "https://cyphersolver.com/pandolfini1514.html",
+   "key": {
+    "file": "targets/pandolfini1514/key_v7.json",
+    "lang": "it",
+    "how": "Brice Dudout's key v6, learnt from the cipher/decipherment pairs of the time in MAP LXXII (345/346, 340/341, 342/343), with Attila Kormos's value table over it (key v7, 21 Dec 2026: values from Gabbrielli's key no. 120, DECODE R5807, from the keys of MAP CXXXVII 666 and from further pairs of the filza); declared, not measured"
+   },
+   "cite": "Transcriptions, value table and reading of 307, 309, 310, 311 and 322 by Attila Kormos (aiasz, https://aiasz.hu/history/) with AI models, issue #2902 and pull request #2947, 20-21 Dec 2026, CC BY 4.0; key v6 and the reading of 333 by Brice Dudout, pull requests #348 and #354, 9 Nov 2026",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "ASF, Mediceo avanti il Principato, filza LXXII, docs. 307 (c. 369r), 309 (c. 378r), 310 (cc. 380r-381v), 311 (cc. 382r-v), 322 (c. 401r) and 333 (c. 417r)",
+     "what": "Francesco Pandolfini, Florentine orator at the French court, to Rome (322, 20 Oct 1514), to Lorenzo de' Medici (333, 27 Dec 1514; 309, 26 Feb 1515) and to the Otto di Pratica (copies 307, 16 Feb 1515; 310, 26 Feb - 2 Mar 1515; 311, 4 Mar 1515): six letters with cipher passages between clear text, no decipherment of the time found. Syllabic cipher with raised vowel figures (1-5 = u o i e a), bare vowel signs, homophones, word signs and a nomenclator between points; the same system as Acciaioli's cipher of 1512-14 (Gabbrielli no. 120, DECODE R5807). Read, 2,025 of 2,054 cipher words (98.6%), codes .48. and .17. open; key v7 declared, not measured; no person has checked the readings against the manuscript. Images: ASF MAP site, filza 72. Suggested as new DECODE records linked to R5807. HOLD: the transcriptions and readings of 307, 309, 310, 311 and 322 are Attila Kormos's contributed work (CC BY 4.0): send them only with his agreement. 333 is Brice Dudout's reading and the key rests on his v6: ask his agreement too.",
+     "transcription": [
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_307.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_309.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_310.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_311.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_322.txt",
+      "targets/pandolfini1514/transcription_333.txt"
+     ],
+     "sent": false
+    }
+   ]
   },
   "flak1940": {
    "skip": "Not on DECODE: NARA RG 242 T405 roll 9 has no DECODE records for these messages; keys, transcriptions and reading are in targets/flak1940/ (Harumi-Matsuba; the message of 4 June 1940, frames 0863-0867, added by Brice Dudout)."
@@ -18365,8 +18421,12 @@
    "hold": "HOLD: contributed transcription and reading (William L. L. Williams V, PR #2965); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
   },
   "reyes1885": {
-   "skip": "Not on DECODE (CEHM-Carso, Mexico; catalogue 1446, 10747); no DECODE record, so no edit to send.",
+   "skip": "Not on DECODE (CEHM-Carso, Mexico; catalogue 1446, 10747); no DECODE record, so no edit to send. Covers DLI.2.283.1, 2.292.1, 2.299.1 and 3.409.1; Cervantes's DLI.2.333.1 moved to cervantes1885 on 21 Dec 2026.",
    "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2670); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "cervantes1885": {
+   "skip": "Not on DECODE (CEHM-Carso, Mexico, Fondo DLI, DLI.2.333.1; catalogue 1446); no DECODE record, so no edit to send. Split from reyes1885 on 21 Dec 2026 (a different two-digit key); attempted, open.",
+   "hold": "HOLD: contributed transcription and partial key (Feng-Yi (Hamilton) Wang, PR #2670); not cleared with him for DECODE. Do not send the transcription or the two words read until he agrees."
   },
   "chichester1608": {
    "skip": "Not a DECODE record: the letter is TNA SP 63/223 no. 69 (catalogue 1040, from an Internet Archive calendar sweep); no DECODE record is known, so there is nothing to correct."
@@ -18836,8 +18896,8 @@
    "skip": "Not a DECODE record: seven letters printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale vols. LXXIV and LXXVI (catalogue 11051-11057, no decode_ids; PRIOR_ART.md found no DECODE record), as for the other Mazzini pages; nothing on DECODE to correct. Hold: Feng-Yi (Hamilton) Wang has not been asked about DECODE use of his transcription and reading."
   },
   "acciaiuoli1513sep": {
-   "writeup": null,
-   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key identified, decoded, not read. The letter is in Acciaiuoli's own cipher, the one read in targets/acciaiuoli1513 (Gabbrielli's key no. 120, table by Andrew Aymeloglu, PR #841). All 71 cipher lines are now transcribed and ... DECODE records named in the target files: R5807 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "writeup": "https://cyphersolver.com/acciaiuoli1513sep.html",
+   "skip": "Not a DECODE record: BNCF Ginori Conti 29.79, cc. 1r-2v; the search of 18 Dec 2026 (Acciaiuoli, Capponi, Amiens, Ginori Conti) found no record for it, so there is nothing on DECODE to correct. The key record R5807 (Gabbrielli no. 120) needs no change from this work. Read with known key, written up 21 Dec 2026.",
    "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
   },
   "agsgym461552": {
@@ -18933,7 +18993,7 @@
   "noetzlin1907": {
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Decoded in part, not read. The 1908 telegrams of the same correspondents have contemporary decode lists in the same fund; their values, carried back to 1907, cover 234 of the 335 code words (0.699). The pre-registered bar ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
-   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+   "hold": "HOLD: contributed work (Brice Dudout; Vincent Johansson for the 1900-1903 telegrams, catalogue 10764 and 10773-10775, telegrams_1900_1903/, added 21 Dec 2026; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
   },
   "nyconsulate1903": {
    "writeup": null,

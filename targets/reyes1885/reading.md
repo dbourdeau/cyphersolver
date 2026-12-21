@@ -47,14 +47,3 @@ Normalized Spanish text reconstructed from `key_1885.tsv` (verified `high`/`medi
 > Los **quejosos** están en la **inteligencia** de que todo ello será en **conocimiento** de la **Cámara de Senadores**. Hoy ciudadanos de **representación** dirigieron telegrama al **Senado** pidiendo **Gobernador provisional** y ofrecieron mandar **ocurso** en **forma**, que irá **suscrito** por **multitud** de **persona** *[= personas]*.
 >
 > Suplico me acuse recibo.
-
-## 5. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key; 2 cipher words read)
-
-Only two cipher words are securely read (*aprehendasele* and *aprehenderlo*; 64/110 digits = 58.2% held out from `DLI.2.285.1`):
-- `23.81.82.11.68.17.73.64.14.74.11.67.2` -> **aprehendasele**
-- `23.81.82.11.68.17.73.64.2.30.5.35` -> **aprehenderlo**
-- The remaining 6 groups (75 digits) remain open.
-
-## 6. DLI.4.649.1 (15 Apr 1886 — excluded from reyes1885 counts)
-
-Uses the 1886 codebook and has an existing word-for-word clear draft in `DLI.4.648.1` (used as training data in `targets/diaz1886/KEY_FROZEN.tsv`). Not counted as a reading here.

@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Carl Marinus (Zurich) → Axel Oxenstierna**, two Latin letters with two-digit homophonic cipher passages, Riksarkivet, Diplomatica Gallica SE/RA/2105/I/A/7/10 (R0003228) images 455-456 (1641 duplicate) and Oxenstiernska samlingen E 657 (DECODE 7688; 1644) (not in the catalogue; contributed by Viktor Kvant, PR #2901)",
+     "date": "3/13 Jun 1641; 6 May 1644",
+     "landed": "21 Dec 2026",
+     "extent": "partial (35 of 42 cipher words, 83.3%; 1641 24 of 26, 1644 11 of 16)",
+     "result": "**Key recovered from ciphertext-only** by Viktor Kvant with AI agents: the 23-letter alphabet down a 6 x 4 table, three homophones a letter on 20-88, found from the bare 1641 duplicate (mod-23 coincidence, Latin-model annealing) and applied unchanged to the 1644 letter, where it agrees with the two words glossed at the time; statistical test pass (z 10.8 against random keys, 9.6 against shuffled refits). A lordship under a name code (by the sense, the Bernese) may reject its friends' mediation and call in a neighbour (1641); Zurich accused over supplies for Überlingen (1644). Open: five three-digit name codes (seven occurrences), no key sheet; Jönsson's online edition (AOSB II:15), which DECODE 7688 says holds the decrypted 1644 text, is behind a CAPTCHA and was not checked and may also have the 1641 letter, so this is not claimed as a first decipherment; AI transcription and review, no person.",
+     "where": "[`targets/marinus1641/`](targets/marinus1641/) · [write-up](https://cyphersolver.com/marinus1641.html)"
+    },
+    {
      "target": "**Carlo Martelli ('Amicus noster', Rome) → Domenico Bonsi**, letter almost wholly in a homophonic sign cipher without word division, Florence, BNCF Ginori Conti 29.91.e, c. 62r-v (catalogue 11297, removed; with Brice Dudout, issue #2794 and PR #2926: first attempt, independent key from c. 64r and held-out test)",
      "date": "15 Oct 1496",
      "landed": "21 Dec 2026",
@@ -2325,11 +2333,19 @@
    ],
    "rows": [
     {
+     "target": "**Francesco Pandolfini (French court) → Lorenzo de' Medici and the Otto di Pratica, six bare cipher letters**, ASF Mediceo avanti il Principato LXXII docs 307, 309, 310, 311, 322 and 333 (lead 2389; contributed by Brice Dudout, PRs #348 and #354; fuller reading by Attila Kormos, PR #2947)",
+     "date": "Oct 1514 – Mar 1515",
+     "landed": "9 Nov 2026; 21 Dec 2026",
+     "extent": "complete (2,025 of 2,054 cipher words, 98.6%)",
+     "result": "**Key learnt from cipher and decipherment pairs of the same filza (345/346, 340/341)**: consonant signs with superscript vowels, homophones, word signs and a nomenclator. Partial on three held-out tests (0.788, 0.691, a lenient 0.613); later keys declared, not measured, the last (v7, 21 Dec 2026) Attila Kormos's values from Gabbrielli's key no. 120 for the same system, the keys of MAP CXXXVII 666 and further pairs. All six letters read with sure words at 95% or more each (333 by Brice Dudout, the other five by Kormos); codes .48. and .17., 18 probable words and 5 words of 310 where the reading departs from the decryption stay holes. The clear answer from Rome of 31 Oct 1514 (Desjardins-Canestrini II, pp. 667-668) confirms .51. Robertet and .64. San Severino in 322. No person has checked the readings against the manuscript.",
+     "where": "[`targets/pandolfini1514/`](targets/pandolfini1514/) · [write-up](https://cyphersolver.com/pandolfini1514.html)"
+    },
+    {
      "target": "**Gen. Bernardo Reyes (Monterrey) → President Porfirio Díaz**, four messages in the 1885 code, CEHM-Carso, Fondo DLI, DLI.2.283.1, DLI.2.292.1, DLI.2.299.1, DLI.3.409.1 (catalogue items 1446, class A, narrowed to the Cervantes telegram DLI.2.333.1, and 10747, class B, removed; contributed by Feng-Yi (Hamilton) Wang, PR #2670, #2774)",
      "date": "10–27 Nov 1885",
      "landed": "21 Dec 2026",
      "extent": "partial (71 of 98 cipher words: 12 of 19, 21 of 33, 25 of 33, 13 of 13; 27 holes, 26 groups with no value and one bracketed name)",
-     "result": "**Key recovered based on plaintext from external sources**: a numerical code of three-digit syllables and four- and five-digit dictionary words with written plural and verb operators, not the 1886 table (23 conflicts); the 1885 table rebuilt from the translations and clear drafts on eleven sibling sheets of Nov-Dec 1885 (DLI.2.283.2 the clear minute of 2.283.1), 28 values added from the 1886 table by a shift rule (syllables -50, words a constant per initial letter), each confirmed by its sentence; DLI.3.409.1 matched to Reyes's boxed clear draft on the same sheet. Treviño and the Governor will propose Villarreal; the State Government suspends the elections where the opposition won; Cisneros is preparing armed men; citizens ask the Senate for a provisional governor. Open: 26 groups in neither table (no key material) and one spelled name kept in brackets. Not counted: Cervantes's telegram DLI.2.333.1 (a different two-digit key, two words deciphered; stays open as catalogue 1446) and DLI.4.649.1 (1886 table, see diaz1886).",
+     "result": "**Key recovered based on plaintext from external sources**: a numerical code of three-digit syllables and four- and five-digit dictionary words with written plural and verb operators, not the 1886 table (23 conflicts); the 1885 table rebuilt from the translations and clear drafts on eleven sibling sheets of Nov-Dec 1885 (DLI.2.283.2 the clear minute of 2.283.1), 28 values added from the 1886 table by a shift rule (syllables -50, words a constant per initial letter), each confirmed by its sentence; DLI.3.409.1 matched to Reyes's boxed clear draft on the same sheet. Treviño and the Governor will propose Villarreal; the State Government suspends the elections where the opposition won; Cisneros is preparing something that stays unread, and Reyes will act if he brings armed men; citizens ask the Senate for a provisional governor. Open: 26 groups in neither table (no key material) and one spelled name kept in brackets. Not counted: Cervantes's telegram DLI.2.333.1 (a different two-digit key, two words deciphered; stays open as catalogue 1446) and DLI.4.649.1 (1886 table, see diaz1886).",
      "where": "[`targets/reyes1885/`](targets/reyes1885/) · [write-up](https://cyphersolver.com/reyes1885.html)"
     },
     {
@@ -2571,14 +2587,6 @@
      "extent": "partial (0.948; 0.671 on values confirmed twice)",
      "result": "**Key recovered from the ministry's clear draft by Andrew Beling** (with AI agents): the minute of the despatch, marked \"à chiffrer. F.\" and \"Politique N° 5\", is in the Archives diplomatiques, Correspondance politique, États-Unis vol. 48 (39CP/48) ff. 41r–42r. A table fitted on the first 568 groups and frozen predicts 36 of 43 values in the last 85 (shuffled keys at most 18; rerun at review). The draft laid on Michael Brackx's transcription (653 groups, 297 distinct, values 2–1198; issue #122) gives a partial table of 297 numbers: 136 confirmed by two or more uses, 148 on one use, 13 unsure. 23 of 444 cipher words are holes (0.948; 27 and 0.939 until Brice Dudout read four doubtful digits on the film on a blind plate, PR #990, 25 Nov 2026); the strict share is 0.671 (298 words), because 123 words rest on a single-use value and count as probable (owner's decision, 23 Nov 2026). Delacroix has Adams's speech from the consuls at New York and Boston, hopes the President does not mean to go to extremes, and orders the consuls to keep politics out of despatches in clear or to use the cipher; Létombe's reply No. 42 (Turner 1904, pp. 1076–77, from CP États-Unis 48 f. 355) answers it. Open: 25 groups (four doubtful digits on the film: 257 three times, read as written, and 1024, read 1084, not in the table; 17 with an unsure value; four where the table's value differs from the draft's letters). No second text in this code is known: 39CP/48 paged in full by the contributor, 39CP/47 (online) only spot checked and an open lead, the other volumes of the series not looked at; the received No. 5 or its decipherment would be at CADN Nantes, Philadelphia consulate, 519PO/1 art. 1, not digitised; Nasatir and Monell's calendar (1967) not seen. The project's statistical check is underdetermined, no key held here agrees with the table, the groups are Michael Brackx's transcription from the film, the draft was read by AI agents only, no person has compared the reading with the film, and the project has not seen the draft's images. The ciphertext-only attempt of 2 Nov 2026 established no value.",
      "where": "[`targets/delacroix1797/`](targets/delacroix1797/) · [write-up](https://cyphersolver.com/delacroix1797.html)"
-    },
-    {
-     "target": "**Francesco Pandolfini (French court) → Lorenzo de' Medici and the Otto di Pratica, six bare cipher letters**, ASF Mediceo avanti il Principato LXXII docs 307, 309, 310, 311, 322 and 333 (lead 2389; contributed by Brice Dudout, PRs #348 and #354)",
-     "date": "Oct 1514 – Mar 1515",
-     "landed": "9 Nov 2026",
-     "extent": "partial (about 0.8 of the words)",
-     "result": "**Key learnt from cipher and decipherment pairs of the same filza (345/346, 340/341)**: consonant signs with superscript vowels, homophones, word signs and a nomenclator. Partial on three held-out tests (0.788, 0.691, a lenient 0.613); later keys declared, not measured. One letter read (333, whose news 332 gives in clear) and five read in part, 75% to 90% by sense; unresolved codes remain. Contributor's tests; the project did not repeat them or see the images.",
-     "where": "[`targets/pandolfini1514/`](targets/pandolfini1514/) · [write-up](https://cyphersolver.com/pandolfini1514.html)"
     },
     {
      "target": "**Carsten Anker (London) → Prince Christian Frederik**, a leaf of 28 June 1814 in the symbol cipher of 1811, Arkivverket / Riksarkivet RA-EA-5938, F/Fc/L0217/0002 PDF p. 59 (contributed by Brice Dudout, PR #347)",
@@ -5633,6 +5641,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Roberto Acciaiuoli (Amiens) → Niccolò Capponi**, letter mostly in a syllabic cipher, Florence, BNCF Ginori Conti 29.79, cc. 1r–2v (catalogue 11296, class C, removed; contributed by Brice Dudout, PR #2791, KubaFracek, PR #2994, and Daniel Bourdeau, PR #3002; not on DECODE)",
+     "date": "10 Sept 1513",
+     "landed": "21 Dec 2026",
+     "extent": "complete (995 of 1,042 cipher words, 95.5%)",
+     "result": "**Read with known key**: Gabbrielli's key no. 120 for Roberto Acciaioli's cipher of 1512-14 (DECODE R5807), as tabled by Andrew Aymeloglu for `acciaiuoli1513`. Brice Dudout (with Claude) made the first transcription and found that the key gives Italian phrases; KubaFracek (with Gemini) corrected 61 signs and wrote the first partial reading; a second transcription of every line by Claude Opus 5.6 gave the full reading. Strict count: 995 words are exactly the key's output; the other 47 are 22 corrected, 15 with the 2-like sign taken as b, 5 on two proposed word signs (*sempre*, *essere*) and 5 unread. Blind transcription by separate AI agents: 2,516 of 2,577 signs agree (97.6%); shuffled-key control 0.752 against a best of 0.447. Louis XII would let the council of Pisa end but not by a public act that confesses error; he offers the Pope *la carta bianca*, refuses four cardinals as judges, and blames Leo X for uniting the Swiss, already in Burgundy. Two hands, the secretary's and one taken as Acciaiuoli's. Open: a torn edge on c. 1v, three single signs, the two proposed word signs. Reading graded A by an AI reviewer; no person has checked it against the images.",
+     "where": "[`targets/acciaiuoli1513sep/`](targets/acciaiuoli1513sep/) · [write-up](https://cyphersolver.com/acciaiuoli1513sep.html)"
+    },
     {
      "target": "**Charles Colbert de Croissy (Rome) → Cardinal Mazarin and Jean-Baptiste Colbert**, four letters with passages in the Colbert–Croissy numerical nomenclator (Tomokiyo DE=91), BnF MS Baluze 178 fols. 128r–128v (end of the duplicata of 10 Jan 1661), 130v–131r, 135v–137r (to J.-B. Colbert) and 138r–139v (duplicata of 17 Jan 1661) (Gallica btv1b9001581s, f309–f334) (not a catalogue entry; contributed by William L. L. Williams V, PRs #2822, #2828, #2894; no DECODE record known)",
      "date": "10 and 17 January 1661",

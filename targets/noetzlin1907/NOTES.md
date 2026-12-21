@@ -40,10 +40,15 @@ The convention of pull request #1014 (the freeze manifest must have left the mac
 
 `transcription_1907.txt`, `lists_1908_raw.tsv`, `key_1908.tsv`, `build_key.py`, `decode_1907.tsv` (word by word), `reading_1907.md` (decoded words, {x} = 1908 value, <x> = open), `measure.py`, `measure.json`, `replay_1907.py`, `profile.json`, `SHA256SUMS`.
 
+## 1900-1903 telegrams and the 1901 CLAVE (Vincent Johansson, 21 Dec 2026)
+
+Vincent Johansson (issue #2944, PR #2961) applied `key_1908.tsv` to four earlier Noetzlin-Limantour telegrams (catalogue 10764, 25 Sept 1900; 10773, 10774, 10775, 15-19 Dec 1903) and checked it against the 29 Nov 1901 `CLAVE.` sheet (CDLIV.2a.1901.11.24246). Of the 54 body words, 30 match the key exactly (22 of them code words), 5 pass in clear, 7 match by stem and 1 by a copying slip: 43 of 54; 11 stay open. The CLAVE sheet agrees with the key on 10 of its 10 entries. Decoded in part, not read. Submitted as `targets/noetzlin1900_1903/`, folded here into `telegrams_1900_1903/` at the merge (review round 20; one key, one entry); its README, data and replay (`replay_noetzlin_1900_1903.py`, prints REPLAY_OK) are there. This section and the gap and escalation lines it changes were added by the maintainers on 21 Dec 2026, after the freeze of this folder (tools/hash_exceptions.json).
+
 ## Remaining gaps
 
 - 101 of 335 code words have no value in the 1908 lists - blocker: open-codes; the code book is not in the fund, the lists only give the words used in 1908.
-- files 1907.18.3-6 (33 other telegrams of 1907) and the 1901 decoder (CDLIV.2a.1901.11.24246) not read - blocker: workable; they may add values and a 1907 check.
+- files 1907.18.3-6 (33 other telegrams of 1907) not read - blocker: workable; they may add values and a 1907 check. (The 1901 decoder is now done: see the 1900-1903 section; 10 of its 10 entries agree with the 1908 key.)
+- 11 of the 54 body words of the four 1900-1903 telegrams have no value (dynamite, Boulingrin, halali; accoler, beable; elevation, Clane, ours, ovine, empan; pekin; telegrams_1900_1903/README.md) - blocker: open-codes; the code book is not in the fund.
 - multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
 - no 1907 decode to measure agreement against - blocker: open-codes; none found in the fund or in print.
 
@@ -51,13 +56,13 @@ The convention of pull request #1014 (the freeze manifest must have left the mac
 
 - [x] siblings - 1908.18.2 (the key) and 1907.18.7 read; 1907.18.3-6 are not read, see the gaps.
 - [x] clear-pages - the typed lists of 1908.18.2 are the decode pages used.
-- [x] known-keys - the 1900-1903 Noetzlin telegrams (catalogue 10764, 10773-10775) use the same code family (magdaleon = vous); not applied, listed as next step.
+- [x] known-keys - the 1900-1903 Noetzlin telegrams (catalogue 10764, 10773-10775) use the same code family (magdaleon = vous); applied by Vincent Johansson on 21 Dec 2026 (telegrams_1900_1903/).
 - [ ] print - no printed edition searched.
 - [x] key-rebuild - key built from the lists, one value set per code word, with counts.
 - [n/a] retry - the key was not re-fitted after the single measure, by protocol.
 
 ## Next
 
-Read 1907.18.3-6 and the 1901 decoder, extend the key, and measure on a portion not used here, with a freeze pushed before the measure.
+Read 1907.18.3-6, extend the key, and measure on a portion not used here, with a freeze pushed before the measure.
 
 Prepared with Claude agents.

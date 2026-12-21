@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-marinus1641",
+   "label": "Carl Marinus's letter table of 1641-1644 (6 x 4 alphabet, three homophones on 20-88), recovered from the ciphertext",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant with AI agents",
+   "year": 1641,
+   "note": "The 23-letter Latin alphabet written down four columns of a 6 x 4 table and read across, repeated three times on 20-42, 43-65 and 66-88; 55 cells attested, 14 filled by the pattern; three-digit nomenclator codes (113, 132, 146, 150, 199) open. Recovered from the bare 1641 duplicate alone, PR #2901. targets/marinus1641/key.tsv."
+  },
+  {
    "id": "k-saintromain1668",
    "label": "Colbert-Schomberg-St Romain cipher of 1668, taken from the clerk's decipherment on Melanges de Colbert 149 ff. 126v-127r",
    "kind": "rebuilt here",
@@ -5022,7 +5030,7 @@
    "kind": "rebuilt here",
    "by": "Brice Dudout",
    "year": 1514,
-   "note": "Key v3 learnt from the pairs 345/346 and 340/341; later keys v4 and v6 declared, not measured; partial."
+   "note": "Key v3 learnt from the pairs 345/346 and 340/341; later keys v4, v6 and v7 (Attila Kormos's values over v6, 21 Dec 2026) declared, not measured; partial."
   },
   {
    "id": "k-batavia1800",
@@ -9127,6 +9135,12 @@
  ],
  "links": [
   {
+   "key": "k-marinus1641",
+   "target": "marinus1641",
+   "how": "rebuilt from",
+   "note": "recovered from the bare 1641 duplicate (R0003228) alone; applied unchanged to the letter of 6 May 1644 (E 657, DECODE 7688), where it agrees with the two words glossed on page 1"
+  },
+  {
    "key": "k-saintromain1668",
    "target": "saintromain1668",
    "how": "rebuilt from",
@@ -12214,7 +12228,7 @@
    "key": "k-pandolfini1514",
    "target": "pandolfini1514",
    "how": "partial",
-   "note": "learnt from pairs of the same filza; partial on three held-out tests"
+   "note": "learnt from pairs of the same filza; partial on three held-out tests; key v7 (Attila Kormos) reads all six letters"
   },
   {
    "key": "k-batavia1800",
@@ -12887,6 +12901,12 @@
    "target": "edmondes1594",
    "how": "rebuilt from",
    "note": "recovered from the 651 printed cipher letters of HMC Salisbury IV pp. 559-560 alone; no decipherment or clear copy known"
+  },
+  {
+   "key": "k-gabbrielli-120",
+   "target": "acciaiuoli1513sep",
+   "how": "adapted",
+   "note": "995 of 1,042 cipher words are the key files' output; signs for m and Sua Santità were added on this letter by sense, a double-barred sign is taken as Gabbrielli's bb, and two word signs (sempre, essere) are proposals"
   },
   {
    "key": "k-gabbrielli-120",
@@ -15248,6 +15268,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-marinus1641"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-saintromain1668"

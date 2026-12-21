@@ -42729,7 +42729,7 @@
    "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.2.333.1 (J. M. Cervantes, Saltillo 18 Nov 1885, a cipher telegram, untranslated). Formerly also DLI.2.283.1, 2.292.1, 2.299.1 (deciphered in part in targets/reyes1885, 21 Dec 2026) and DLI.4.649.1 (1886 table, clear draft DLI.4.648.1, used in targets/diaz1886).",
    "folio_note": "Two \"cartas cifradas\" and two cipher telegrams, no translation; the same fondo holds many other Reyes cipher letters of 1882-1909 whose records give the content (translated at the time)",
    "cls": "A",
-   "status": "Narrowed 21 Dec 2026 to the Cervantes telegram. 110 two-digit groups (1-86) in a homophonic key distinct from the Reyes-Díaz code; a key seeded from the translated Cervantes telegram DLI.2.285.1 gives two words (aprehendasele, aprehenderlo) and 64 of 110 held-out digits (58.2%); the rest is not read (targets/reyes1885, PR #2670).",
+   "status": "Narrowed 21 Dec 2026 to the Cervantes telegram. 110 two-digit groups (1-86) in a homophonic key distinct from the Reyes-Díaz code; a key seeded from the translated Cervantes telegram DLI.2.285.1 gives two words (aprehendasele, aprehenderlo); 64 of 110 groups have a value graded high (58.2%, not a held-out score: two of those values come from the two words); the rest is not read (PR #2670; split from targets/reyes1885 into targets/cervantes1885, 21 Dec 2026).",
    "why": "Reyes's private reports to Díaz during the 1885 Coahuila rebellion against Governor Garza Galán and the imposition of a provisional governor.",
    "importance": 3,
    "solvability": 3,
@@ -42785,8 +42785,8 @@
    },
    "repository": "cehm",
    "outcome": "attempted, open",
-   "known": "The Reyes → Díaz telegrams DLI.2.283.1, 2.292.1, 2.299.1 (with 3.409.1, was catalogue 10747) are deciphered in part with a rebuilt 1885 table, 71 of 98 cipher words (targets/reyes1885, write-up reyes1885.html, contributed by Feng-Yi (Hamilton) Wang, PR #2670). For DLI.2.333.1: two words, aprehendasele and aprehenderlo, from a key seeded on DLI.2.285.1.",
-   "open": "DLI.2.333.1: six of its eight runs not read; needs more Cervantes telegrams with translations to extend the two-digit key. If worked, it gets its own folder (a different key from reyes1885)."
+   "known": "The Reyes → Díaz telegrams DLI.2.283.1, 2.292.1, 2.299.1 (with 3.409.1, was catalogue 10747) are deciphered in part with a rebuilt 1885 table, 71 of 98 cipher words (targets/reyes1885, write-up reyes1885.html, contributed by Feng-Yi (Hamilton) Wang, PR #2670). For DLI.2.333.1: two words, aprehendasele and aprehenderlo, from a key seeded on DLI.2.285.1 (targets/cervantes1885, attempted, open).",
+   "open": "DLI.2.333.1: six of its eight runs not read (targets/cervantes1885); a constrained search with the known values fixed is untried, and more Cervantes telegrams with translations would extend the two-digit key."
   },
   {
    "id": 1452,
@@ -71432,9 +71432,9 @@
    "folio_note": "307 (c. 369, copy to the Otto di Pratica of 16 Feb 1514 st. fior., with a clear note to Lorenzo of 16 Feb): about 25 cipher lines; 309 (cc. 378/383, to Lorenzo in Rome, Paris 26 Feb 1514 st. fior.): about 10 lines; 310 (cc. 380-381, copy to the Otto, 25 Feb - 2 Mar): about 70 lines; 311 (cc. 382/379, continuation to the Otto, \"Tenuta a di iiij\"): nearly two sides; 322 (c. 401, \"Copia di 2 cap. scripti ad Roma sotto di 20 d'ottobre\" 1514): two blocks of 7 and one of 2 lines; 333 (cc. 417/427, to Lorenzo in Rome, Paris 27 Dec 1514): 3 lines. 297 (copy to the Otto, 22 Jan 1514 st. fior.) was dropped from this lead: its decipherment is very probably LXXII 368 (see vetting).",
    "cls": "A",
    "status": "No gloss on these pages (contact sheet and 800 px), and the paging matched none of them with a filed clear text; some may be covered by the unheaded clear copies 284, 306, 316, 332, 337, 344, 347, 350, 365-366 and 419 (not aligned). Pairs in the filza: 281/285, 287/288, 290/291-292, 293/335, 308 (glossed)/313, 315/316, 317/348, 320/321, 330/331, 334/332, 338/339, 340/341, 342/343, 346/345, 349/348; glossed 318, 319; decipherments 368 (\"Decifrato ... a Lorenzo\"), 366 (\"tratti di cifra\"). The first pass recorded 215 (1514, interlinear) as the key text of this system.",
-   "known": "Read in part (targets/pandolfini1514, Brice Dudout, 9 Nov 2026, recount 19 Nov): the cipher passage of MAP LXXII 333 is read (28 of 29 sure words); 307, 309, 310, 311 and 322 are read in part (sure words 70.4%, 71.1%, 66.3%, 63.9%, 46.7%). Document 297 (copy to the Otto, 22 Jan 1514 st. fior.) and other items listed here are not in the target and stay open. The catalogue says 310 begins 25 February; the target's NOTES give 26 February to 2 March (to be corrected in the date above). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked).",
-   "as_of": "2026-12-16",
-   "open": "297 and the other listed items not in the target; the unread parts of 307, 309, 310, 311 and 322.",
+   "known": "Read (targets/pandolfini1514): all six bare letters 307, 309, 310, 311, 322 and 333 at 95% or more of sure words, 2,025 of 2,054 cipher words (98.6%), with Attila Kormos's new transcriptions, key v7 values and reading of 307, 309, 310, 311 and 322 (issue #2902, PR #2947, integrated 21 Dec 2026) over Brice Dudout's key v6 and readings of 9-19 Nov 2026 (333 read by him, 28 of 29). Key v7 declared, not measured; codes .48. (309) and .17. (311), 18 probable words (17 in Kormos's five, 1 in 333) and 5 words where the reading departs from the decryption open. The clear answer from Rome of 31 Oct 1514 (Desjardins-Canestrini II, pp. 667-668) repeats the first block of 322. Document 297 (copy to the Otto, 22 Jan 1514 st. fior.) and other items listed here are not in the target and stay open. The catalogue says 310 begins 25 February; the target's NOTES give 26 February to 2 March (to be corrected in the date above). Raised in issue #2485, Craig Vander Galien, 16 Dec 2026 (no solve credit asked).",
+   "as_of": "2026-12-21",
+   "open": "297 and the other listed items not in the target; in the six letters only the codes .48. (309) and .17. (311), 18 probable words and 5 words where the reading departs from the decryption (310).",
    "why": "A full key can be rebuilt from the pairs, and the seven letters read; the embassy covers Louis XII's last months, Francis I's accession and the run-up to Marignano.",
    "importance": 3,
    "solvability": 5,
@@ -527565,87 +527565,6 @@
    "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
    "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
    "as_of": "2026-12-20"
-  },
-  {
-   "id": 11296,
-   "counted": true,
-   "place": "Amiens",
-   "language": "Italian",
-   "region": "Italy",
-   "seen": "image",
-   "source": "Manus Online API (ICCU; Internet Culturale's manuscript records), sweep_2026-12-18_internetculturale",
-   "needs_archive_scan": "no",
-   "access_note": "BNCF Teca viewer, public, no login; images fetched by plain HTTP (teca_get.py)",
-   "prior_art": "open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)",
-   "year": 1513,
-   "date": "10 Sept 1513",
-   "title": "Roberto Acciaiuoli, Florentine orator in France, to Niccolo Capponi: letter with about 24 lines of cipher, no decipherment",
-   "correspondents": "Roberto Acciaiuoli -> Niccolo Capponi",
-   "period": "1497-1559",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.79, cc. 1r-2v (Manus record 612681; BNCF inv. 3421656)",
-   "folio_note": "c. 1r clear; c. 1v viewed: 4 clear lines, about 14 cipher lines, 2 clear, about 8 more cipher lines (last ones faded); letters and symbols with superscript digits 2-4 over many signs (homophone or nulls marks); no gloss. c. 2r not viewed",
-   "cls": "C",
-   "status": "Manus: 'Carteggio, 1r-2v (CIFRATA)'. Scans c. 1r and 1v viewed 18 Dec 2026.",
-   "why": "Same orator, place and season as the ASF Mediceo glossed pair (Acciaiuoli, Amiens, 23 Oct 1513, 'Copia di lettera ... in clear'; sweep_2026-11_asf_florence_2 items 190/191), so the key can very likely be rebuilt from that pair and applied here.",
-   "importance": 4,
-   "solvability": 5,
-   "difficulty": 2,
-   "score_note": "Scored from the image (c. 1v)",
-   "verify": "Rebuild the Acciaiuoli 1513 key from the ASF 190/191 pair, then transcribe c. 1v-2r here; check Acciaiuoli's printed legation letters (Desjardins, Négociations II) first.",
-   "links": [
-    {
-     "label": "BNCF Teca images",
-     "href": "https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003831109"
-    },
-    {
-     "label": "Manus record",
-     "href": "https://manus.iccu.sbn.it/o/manus-api/title?id=612681"
-    }
-   ],
-   "ark": "",
-   "scored": "vetted",
-   "vetting": {
-    "seen": {
-     "kind": "scan",
-     "where": "BNCF Ginori Conti 29.79 (Teca idr BNCF0003831109), cc. 1r, 1v, 2r, 2v and the next leaf c. 3r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs",
-     "extent": "c. 1v: 4 clear lines, then about 14 cipher lines, 2 clear, about 8 cipher lines (the last ones faded); c. 2r: a full page of about 27 cipher lines; c. 2v: about 16 cipher lines, then a clear paragraph, then a closing cipher passage of 2 lines and the clear dating 'Ex Amiens, Die x Septemb. MDXIII' and signature Robertus Acciaiolus",
-     "cipher": "Syllabary-like sign cipher: consonant-like letters and symbols with small superscript digits 2-4 over many signs, numerals in runs. Enlarged crops of 1v, 2r and 2v show no interlinear or marginal gloss; c. 1r is a clear letter, and the next leaf c. 3r is an unrelated clear letter of 19 Feb 1525 (Montegufoni). No decipherment is written on or filed with the leaves."
-    },
-    "prior_art": {
-     "decode": "decode_search.py 'Acciaiuoli', 'Capponi', 'Amiens' (18 Dec 2026): 5 rows, all the Portuguese nuncio Acciaiuoli of 1757-61 (R197-R201); nothing for Roberto Acciaiuoli or Ginori Conti; not on DECODE.",
-     "tomokiyo": "Tomokiyo's italian.htm and Lasry's GL.htm fetched 18 Dec 2026 and grepped for Acciaiuoli, Capponi, Amiens, 1513: the only Acciaiuoli item is Lasry's Donato Acciaiuoli to Lorenzo, Rome 13 Jun 1478 (R4800); no 1513 Amiens letter.",
-     "lasry": "GL.htm lists Lasry's Acciaiuoli 1478 solution (R4800) and no Roberto Acciaiuoli or Amiens item; no Lasry paper on Florentine ciphers of 1513 found.",
-     "edition": "Desjardins and Canestrini, Negociations diplomatiques de la France avec la Toscane, vol. II (archive.org gri_33125010469852, OCR searched 18 Dec 2026): Acciaiuoli's legation prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 (to the Dieci), not this letter of 10 Sept to Niccolo (Capponi); the 1513 letter in clear to Giuliano de' Medici that this letter promises to send a copy of is not printed either.",
-     "literature": "Web search 'Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione': only HistoCrypt papers on other ciphers (Marco Vito's Florentine polyalphabetic cipher, Charles V 1547, Henri IV 1592); none names this letter."
-    },
-    "key_check": "No decipherment of this letter exists in the volume or in print. The same Florentine superscript-digit syllabary was read in the repository for Acciaiuoli's Amiens letter of 23 Oct 1513 (targets/acciaiuoli1513: key.tsv, Gabbrielli no. 120) and for Pandolfini 1514-15; it was not tested on this letter (not a solving task).",
-    "key_held": "targets/acciaiuoli1513 (key.tsv; gabbrielli-120.md, Gabbrielli's reconstruction of Acciaiuoli's 1512-14 cipher; glossed pair ASF Mediceo LXXII 190/191) and targets/pandolfini1514: the same system by its superscripts, not tested here.",
-    "duplicates": "known.py 'Ginori Conti 29.79' and 'Acciaiuoli' (catalogue, leads, targets, sweeps): no hit for this shelfmark; the Acciaiuoli hits are Lasry 1478 and the target acciaiuoli1513 (a different letter, ASF LXXII 190-192, 23 Oct 1513); Ginori Conti 29.104 (catalogue 2216) and 29.137 (lead 2217) are other letters.",
-    "searches": [
-     {
-      "query": "known.py 'Ginori Conti 29.79' 'Acciaiuoli' over catalogue, leads, targets, sweeps",
-      "result": "no hit for the shelfmark; Acciaiuoli hits are only Lasry's 1478 solution and the 23 Oct 1513 letter (targets/acciaiuoli1513)"
-     },
-     {
-      "query": "decode_search.py 'Acciaiuoli' 'Capponi' 'Amiens' 'Ginori Conti'",
-      "result": "0 rows for Amiens, Capponi and Ginori Conti; 5 rows for Acciaiuoli, all the 1757-61 Portuguese nuncio"
-     },
-     {
-      "query": "Desjardins-Canestrini vol. II OCR (archive.org gri_33125010469852), Acciaiuoli legation, Amiens September 1513",
-      "result": "prints Amiens 26 Sept 1513 and Malines 20 Nov 1513 only; no letter of 10 Sept 1513 and none to Capponi"
-     },
-     {
-      "query": "WebSearch Roberto Acciaiuoli Amiens 1513 cifra lettera Capponi Ginori Conti 29 decifrazione",
-      "result": "no source on this letter or its decipherment; HistoCrypt hits concern other ciphers"
-     }
-    ],
-    "verdict": "open",
-    "date": "2026-12-18",
-    "by": "dbourdeau with Claude (Ginori Conti vetting)"
-   },
-   "repository": "bncf",
-   "known": "Key identified: Acciaiuoli's own cipher (Gabbrielli no. 120, the key.tsv of targets/acciaiuoli1513); all 71 cipher lines transcribed and decoded, not read (about 48% of words the key's clean output, about 65% with words one sign off): targets/acciaiuoli1513sep (Brice Dudout, PR #2791).",
-   "open": "A reading file; better images (the 825 px public images do not separate the superscript vowels); the files behind the two held-out measures."
   },
   {
    "id": 11298,

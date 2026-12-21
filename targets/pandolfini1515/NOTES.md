@@ -202,6 +202,15 @@ The transcription and the reading are WAINUT's (lccompany). Our corrections bear
   transcription, but they do not count as a sign check of this target.
 - The checker of every sheet is the author of the PR; the label claims nothing about the key.
 
+## 21 Dec 2026: code .64. is San Severino
+
+Key v6 of `targets/pandolfini1514` gives the code .64. as *santita*; it is San Severino (Cardinal Federico Sanseverino):
+Gabbrielli's key no. 120 for the same system (`targets/acciaiuoli1513`), Acciaiuoli's doc. 190 against its clear 191, and the
+clear answer from Rome of 31 Oct 1514 to Pandolfini's 322 (Desjardins-Canestrini II, pp. 667-668). The corrected value is in
+key v7 of pandolfini1514 (Attila Kormos's values, PR #2947). `key.tsv` here, imported from v6, is corrected the same way;
+`key_frozen.tsv` stays as frozen. Doc. 666 has no .64., so `decryption_666.txt` and the reading do not change. Key v7 also
+takes from this folder Lasry's values (bare T sempre, ff, bare t before 7 = f) and WAINUT's Φ = x.
+
 ## Independent CTTS transcription and reading (George Lasry, 25 Nov 2026)
 
 `ctts_lasry/` holds an independent transcription of doc. 666 made in CTTS, a key recovered from the ciphertext alone,

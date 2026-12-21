@@ -45,7 +45,3 @@ English translation of the four 1885 Reyes–Díaz telegrams (71/98 cipher words
 > The **complainants** are under the **understanding** that all of this will be brought to the **knowledge** of the **Chamber of Senators**. Today citizens of **standing** sent a telegram to the **Senate** requesting a **provisional Governor** and offered to send a formal **petition** in **due form**, which will be **signed** by a **multitude** of **persons**.
 >
 > Please acknowledge receipt.
-
-## 5. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key)
-
-Two cipher words read: **aprehendasele** ("let him be arrested") and **aprehenderlo** ("to arrest him"); remaining 6 groups open.
