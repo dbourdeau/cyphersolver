@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "MdP 335 c. 570r",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 335, c. 570r",
       "date": "24 Dec 1538",
       "year": 1538,
@@ -123,7 +123,7 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered from ciphertext-only",
     "fraction_read": 0.656,
@@ -147,13 +147,18 @@
         "role": "transcription",
         "date": "2026-12-19",
         "note": "Diplomatic transcription of 7 cipher lines (178 tokens) from ASF MdP 335, c. 570r with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 2336."
       }
     ],
     "texts": [
       {
         "doc": "MdP 335 c. 570r",
         "label": "cipher lines L1-L7",
-        "state": "read in part",
+        "state": "decoded, not read",
         "language": "it",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -167,8 +172,9 @@
     ],
     "gaps": [
       {
-        "item": "11 rare/hapax tokens (0, 2^3, 6, 8^2, 23, 26, 28, 30, 33, 34, 39; 14/178 tokens) unmapped",
-        "blocker": "no-key-material"
+        "item": "11 rare/hapax tokens (0, 2^3, 6, 8^2, 23, 26, 28, 30, 33, 34, 39) and unparsed lines (L1, L5)",
+        "blocker": "workable",
+        "detail": "Text does not yet read as connected Italian sentences (docs/_check_reading.py finds 1 sentence in 17); digit-stream segmentation and rare-token assignments remain workable."
       }
     ],
     "first_break": true
