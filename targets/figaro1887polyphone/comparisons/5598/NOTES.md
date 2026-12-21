@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 44-digit eight-group notice ('28368 62012 631169 269965 16 26402 2622637761 68201.'). Every single digit across all 8 words (including 10-letter '2622637761' -> '1677362262' = tendresses) matches the published polyphonic table with zero emendations, achieving z = 16.85 (0/5000 exceedances) on random bucket permutation control.
+
+## Prior art
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, Nov 2026); checked in `research/figaro_1887_1888_polyphone/README.md`.

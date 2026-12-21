@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 41-digit eleven-group notice ('2212 8620 261 69 3161 09 1217 68201 61 636267 62761.'). Reading each group backwards in standard left-to-right word order yields fluent French prose ('Suis avec toi le jour, la nuit ; t'aime, te dévore, Tonie.') with 100% adherence to the published polyphonic table and zero emendations, confirming continuity of the 1887 Tonie correspondence into August–September 1888.
+
+## Prior art
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, Nov 2026); checked in `research/figaro_1887_1888_polyphone/README.md`.

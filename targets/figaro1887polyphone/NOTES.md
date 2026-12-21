@@ -34,7 +34,7 @@ What was tried for the closing group of 5953, 11 December 2026:
 
 ## Independent check (issue 2455, 15 Dec 2026)
 
-Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of both notices from the images: identical to ours (`08 66820762g 6262761 69928 236220g 62761.` and `77014 2631763 11 08 67263 61 23!68 67 6377263161.`); the g is a real lower-case g (twice, at the end of a group) and the ! a real exclamation mark. The count stays 70/75 signs. The signature 62761 (five identical polyphonic signs, 72 strings possible) is still open and none was favoured by the image. The facsimiles were not opened here.
+Brice Dudout, a maintainer, with Claude drafting, made a blind transcription of both notices from the images: identical to ours (`08 66820762g 6262761 69928 236220g 62761.` and `77014 2631763 11 08 67263 61 23!68 67 6377263161.`); the g is a real lower-case g (twice, at the end of a group) and the ! a real exclamation mark. The count stays 70/75 signs. The signature 62761 (five identical polyphonic signs, 72 strings possible) is still open (recurs in #5952, #5596, #5667; Reinhard proposes *Tonio*, while *Tonie* is also compatible among the 72 polyphonic strings — see `comparisons/` and `../../research/figaro_1887_1888_polyphone/README.md`) and none was favoured by the image. The facsimiles were not opened here.
 
 ## Sources and verification
 
@@ -44,23 +44,12 @@ The [key](key.tsv) replay: `python docs/_replay.py figaro1887polyphone --check` 
 
 ## Additional sibling notices (`comparisons/`)
 
-Six further notices from the same 1887–1888 reversed polyphonic digit correspondence are archived under `comparisons/{5952,5956,5596,5598,5600,5667}/` (each with visual transcription, `key.tsv`, mechanical `replay.py`, 5,000-trial polyphonic control, and `sources.tsv`; crops not redistributed):
+Eight further notices from the 1887–1888 reversed polyphonic digit correspondence (`#5952`, `#5956`, `#5596`, `#5598`, `#5600`, `#5602`, `#5667`, `#5668`) are archived under `comparisons/` (each with visual transcription, `key.tsv`, mechanical `replay.py`, 5,000-trial polyphonic control, and `sources.tsv`; crops not redistributed).
 
-| Cat. | Date | Didier Müller crop (SHA-256) | Control | Reading |
-|---|---|---|---|---|
-| `#5952` | 1887-08-14 | `18870814.jpg` (`de5fe5cbca83cffc…`) | z = 7.28 (0/5,000) | *Merci [lettres], t'aime comme jamais, {Tonie}.* |
-| `#5956` | 1887-09-20 | `18870920.jpg` (`15701c578cfdafbd…`) | z = 7.03 (0/5,000) | *Je t'aime et je désire ma {Mimille}, viens ma chérie.* |
-| `#5596` | 1888-08-09 | `18880809.jpg` (`8682f3b68a28601e…`) | z = 6.06 (0/5,000) | *Suis avec toi le jour, la nuit ; t'aime, te dévore, {Tonie}.* |
-| `#5598` | 1888-08-17 | `18880817.jpg` (`4dbb800168edc4a4…`) | z = 16.85 (0/5,000) | *Merci suave lettre ; folles et sages tendresses, t'aime.* |
-| `#5600` | 1888-08-24 | `18880824.jpg` (`c81d6975fb8633fc…`) | z = 6.48 (0/5,000) | *Moi aussi t'aime, je rêve, je désire, t'appelle [le] [jour].* |
-| `#5667` | 1888-09-14 | `18880914.jpg` (`119918b84b7a8d45…`) | z = 5.19 (0/5,000) | *{Tonie} sage voudrait manger {Mimille} sage et toi.* |
-
-### Resolution of recurring names `62761` and `6992828`
-- **`62761` (reversed `16726`) = `Tonie`**: Appears as signature in `#5952` and `#5596` and as subject with feminine adjective `sage` in `#5667` (*Tonie sage voudrait manger Mimille sage et toi*), resolving the previously open signature group `62761`.
-- **`6992828` (reversed `8282996`) = `Mimille`**: Appears after feminine possessive `ma` in `#5956` (*ma Mimille*) and with `sage` in `#5667`.
-
-### Additional 1888 siblings (`comparisons/5602/` and `comparisons/5668/`)
-| Cat. | Date | Didier Müller crop (SHA-256) | Control | Reading |
-|---|---|---|---|---|
-| `#5602` | 1888-09-01 | `18880901.jpg` (`4fda12ae138abd50…`) | z = 10.75 (0/5,000) | *{Lager} [dîna] hier ici ; oreilles dû [tinter]. T'aime, t'aime.* (`3640g` = `36409` with `g` typeset for cursive `9=l`) |
-| `#5668` | 1888-09-21 | `18880921.jpg` (`326d9178e4ce794a…`) | z = 9.64 (0/5,000) | *[Partons] mardi retraite, {Vivi}, avec {Lager}, sans te voir.* |
+- **Prior art & credits**: The six notices `#5952`, `#5956`, `#5596`, `#5598`, `#5600`, and `#5667` were previously read by **Reinhard** (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, November 2026) and checked in [`research/figaro_1887_1888_polyphone/README.md`](../../research/figaro_1887_1888_polyphone/README.md). Our readings agree with Reinhard's published selections (credited on each notice), and `#5602` / `#5668` extend the same table to two further September 1888 witnesses (*Lager* and *Vivi*).
+- **Recurring names `62761` (*Tonio* / *Tonie*) and `6992828` (*Mimille*)**: Both names were first proposed by Reinhard (`CATALOGUE.md` lines 240–250). Because the French adjective *sage* in `#5667` is epicene (identical in masculine and feminine) and `62761` permits 72 strings under the polyphone table (`6 = e/o/z`), *sage* does not settle the grammatical gender; Reinhard's *Tonio* and our alternative *Tonie* are both compatible, with *Tonio* credited first as the prior proposal.
+- **Comparison with `research/figaro_1887_1888_polyphone/README.md` notes**:
+  - **`#5952` (`2631159` -> `LPTTRES` / `[lettres]`)**: Printed `5` (`f/p/y`) instead of `6` (`e/o/z`) in the second letter, matching the `LPTTRES` note in the research README.
+  - **`#5596` (`61 636267` -> `te dévore` vs Reinhard's `je désire` / `DESERE`)**: Reversed `636267` = `762636`. Under the table (`7=d/n, 6=e/o/z, 2=i/s/v, 3=h/r/w`), the 4th digit is `6` (`e/o/z`, not `2=i`), so `d-e-v-o-r-e` (*te dévore*) matches all 6 digits without an error, whereas Reinhard's *je désire* requires reading `6` as `i` (`DESERE` in the research README). Both readings are noted.
+  - **`#5600` (`61 3162` -> `[le] [jour]` vs Reinhard's `je veux`)**: `61` = `je` directly (`1=j, 6=e`); `3162` reversed = `2613` (`v-e-u-h/r/w`, 1 digit off `4=x` for *veux*), whereas our parallel with `#5596` (`69 3161` = *le jour*) requires 2 slips (`61` for `69` and `2` for `1`). Reinhard's *je veux* is cleaner (1 slip) and is noted alongside our comparison.
+  - **`#5602` & `#5668`**: Two additional 1888 witnesses (`z = 10.75` and `z = 9.64`, 0/5,000 exceedances): `#5602` (*{Lager} [dîna] hier ici ; oreilles dû [tinter]. T'aime, t'aime.*, with `3640g` = `36409` where `g` is typeset for cursive `9=l`) and `#5668` (*[Partons] mardi retraite, {Vivi}, avec {Lager}, sans te voir.*).

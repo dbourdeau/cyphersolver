@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 39-digit ten-group notice ('61 68201 16 61 632267 08 6992828 27622 08 623638.'). Every single digit across all 10 groups conforms strictly to the published polyphonic table with zero emendations! Crucially, '08 6992828 ... 08 623638' ('ma Mimille, viens ma chérie') proves that 6992828 (reversed 8282996 = Mimille, French diminutive of Émilie/Camille) is a feminine pet name addressed with feminine possessive 'ma', matching its recurrence a year later in #5667 (1888-09-14).
+
+## Prior art
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, Nov 2026); checked in `research/figaro_1887_1888_polyphone/README.md`.
