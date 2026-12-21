@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "target": "figaro1877labunow",
+  "title": "Labunow cipher notice in Le Figaro, 1877-06-21 (catalogue 5624)",
+  "documents": [
+    {
+      "id": "5624",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1877-06-21, classified notices, Labunow; Müller crop 18770621-LABUNOW.jpg",
+      "year": 1877,
+      "date": "1877-06-21",
+      "country": "France",
+      "language": "Polish",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Jeudi 21.6.1877 - 18770621-LABUNOW.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 85,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770621-LABUNOW.jpg).jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Polish reciprocal 6-pair substitution (MA-GE-RO-LI-PU-TY: m<->a, g<->e, r<->o, l<->i, p<->u, t<->y; remaining consonants in plaintext), with the key printed in clear as the signature.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "keyword-derived"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: blind transcription from Müller's Gallica crop, reciprocal-pair key extraction from signature Mageroliputy, mechanical replay, and 5,000-trial Polish trigram control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 85 ciphertext letters (14 words) and signature Mageroliputy from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Recognized signature Mageroliputy as a Polish reciprocal 6-pair swap key (MA-GE-RO-LI-PU-TY) and mechanically decoded all 14 Polish words.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/pl.json.gz Polish character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Reciprocal pair-swap key read directly from the printed signature Mageroliputy and verified by Polish trigram control; matches prior attribution to Daniel Navarro Leiva.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the key (printed as signature) and Polish reading in Dani-Navarr0/Ciphers (7 Dec 2026)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the key (printed as signature) and Polish reading in Dani-Navarr0/Ciphers (7 Dec 2026)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5624, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5624",
+        "language": "pl",
+        "state": "read",
+        "summary": "I send my dearest little wife and little children a warm kiss each; I have sent you six letters.",
+        "read_share": 0.9333,
+        "cipher_words": 14,
+        "holes": 1,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.9333,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "14 of 15 words exact (1 marked compositor slip: printed digit 1 for l -> [i]; 84/85 letters exact); graded read under the Figaro short-text rule.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/pl.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
