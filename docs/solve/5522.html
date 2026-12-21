@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5522 · class B · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5522 · class B · priority 5.0 · attempted, open</p>
   <h1>Héctor F. López to Álvaro Obregón, cipher telegram No. 28 from Acapulco, 24 April 1920</h1>
   <p class="sub">A separately identifiable original cipher telegram in the Álvaro Obregón papers.</p>
   <dl class="facts">
@@ -91,8 +91,10 @@ THE CIPHER
     - UNM contemporary reply: https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=78
 
 WHAT IS KNOWN
-  Status: Original numerical ciphertext visually verified. The same-day failure notice f.233 supplies no reading. The earlier No. 12 is by a different sender and has a different incipit, office and routing.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 20 Dec 2026): Attempted by Brice Dudout with Claude agents (issue #2815, 19 Dec 2026): 41 two-digit groups, 19 distinct (all in 41-68 but one 99), transcription frozen before decoding, line 3 (12 groups) held out and never used. Keys tried, all gibberish on lines 1-2: the key of 5521 (maiocotte1920, issue #2807) and 19 mod-20 variants, Clave no. 10 (Mexico 1913), both huerta1920 tables (TGUZ, ECP), a tens x units grid. Keyless annealing (80 starts) does not converge; cribs from the reply (pesos, lancha, gasolina, aduana) do not discriminate. Obregón's reply no. 88 of the same day (fol. 233) says 'Clave no sirvió': the addressee could not decode it either. Doubtful digits: L1g1 64, L1g6 62/82, L1g13 99/49/59, L2g8 61/62, L2g14 52/59.
+  Still open: The whole telegram; too short for a keyless solve. Next: another López cipher telegram in inventories 66(3)/66(4), or the key Obregón sent him. The frozen transcription (41 groups, line 3 marked as held out) is asked of the contributor for a small targets/lopez1920 folder.
+  History and prior art: Original numerical ciphertext visually verified. The same-day failure notice f.233 supplies no reading. The earlier No. 12 is by a different sender and has a different incipit, office and routing.
+  Outcome so far: attempted, open: not read; the reply of the time says 'Clave no sirvió' (Dudout, issue #2815)
   Check first: Compare the original facsimile and the associated messages before transcribing.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
 
@@ -159,10 +161,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> About 42 numeric groups. A clear sequence near the beginning is 56-62-46-53-60-51-52-50-46-65-42-99-66-45. (https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=76; checked 2026-12-08 by dbourdeau with Codex) <a href="https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=76" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> Attempted by Brice Dudout with Claude agents (issue #2815, 19 Dec 2026): 41 two-digit groups, 19 distinct (all in 41-68 but one 99), transcription frozen before decoding, line 3 (12 groups) held out and never used. Keys tried, all gibberish on lines 1-2: the key of 5521 (maiocotte1920, issue #2807) and 19 mod-20 variants, Clave no. 10 (Mexico 1913), both huerta1920 tables (TGUZ, ECP), a tens x units grid. Keyless annealing (80 starts) does not converge; cribs from the reply (pesos, lancha, gasolina, aduana) do not discriminate. Obregón's reply no. 88 of the same day (fol. 233) says 'Clave no sirvió': the addressee could not decode it either. Doubtful digits: L1g1 64, L1g6 62/82, L1g13 99/49/59, L2g8 61/62, L2g14 52/59.</p><p class="ko"><i class="o">open</i> The whole telegram; too short for a keyless solve. Next: another López cipher telegram in inventories 66(3)/66(4), or the key Obregón sent him. The frozen transcription (41 groups, line 3 marked as held out) is asked of the contributor for a small targets/lopez1920 folder.</p>
 
-
-<p><b>Status and prior art.</b> Original numerical ciphertext visually verified. The same-day failure notice f.233 supplies no reading. The earlier No. 12 is by a different sender and has a different incipit, office and routing.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Original numerical ciphertext visually verified. The same-day failure notice f.233 supplies no reading. The earlier No. 12 is by a different sender and has a different incipit, office and routing.</p>
+<p><b>Outcome so far.</b> attempted, open: not read; the reply of the time says 'Clave no sirvió' (Dudout, issue #2815)</p>
 <p><b>Check first.</b> Compare the original facsimile and the associated messages before transcribing.</p>
 
 
@@ -187,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=714478f5"></script>
+<script src="catalogue-data.js?v=5917051b"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

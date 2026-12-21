@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11297 · class C · priority 8.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11297 · class C · priority 8.0 · attempted, open</p>
   <h1>'Amicus noster' (Carlo Martelli, Rome) to Domenico Bonsi: letter almost wholly in letter cipher, no decipherment</h1>
   <p class="sub">A long, apparently simple substitution in a dated Roman letter of the Alexander VI years, with clear context words and clear sibling letters from the same writer: a straight ciphertext-only target.</p>
   <dl class="facts">
@@ -90,20 +90,23 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=612825
 
 WHAT IS KNOWN
-  Status: Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 20 Dec 2026): targets/martelli1496: pass B sign transcription of c. 62r, 811 signs (658 training, 153 held out on L12-L15, never decoded), 36 types, IC 0.049 (Brice Dudout with Claude agents, issue #2794, 19 Dec 2026); a second transcription by Claude Fable 5.2 agrees at 0.942 on the training lines. Negative: homophonic annealing (about 116 restarts, solver calibrated at 94% on a Florentine 1513 plaintext), nulls and doubled-letter signs, the key sheets of Ginori Conti 29.114.a (incl. the c. 14r 'Nihil importantes' signs), cribs from the clear sister letters cc. 61r and 63r.
+  Still open: All of it. Key material now known in the same file, untried: c. 64r (lead 11353, late Oct 1496, its cipher block written out in plaintext below in a second hand) and c. 54r (lead 11351, glosses); first check that they use the c. 62r sign set, then build on the training lines and measure once on L12-L15. Siblings cc. 49r (11350) and 60r (11352).
+  History and prior art: Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).
+  Outcome so far: attempted, open: no key (Dudout, issue #2794; targets/martelli1496); sibling key material in the same file untried
   Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)
   Check first: Transcribe c. 62r-v; frequency analysis in Italian; use the clear siblings cc. 60-63 for names (Bonsi's supplica, the piombo).
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/martelli1496/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/martelli1496/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/martelli1496/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/martelli1496/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11297&amp;target=catalogue+11297
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Single-alphabet letter cipher in unfamiliar letter-like signs (Greek-looking forms), continuous lines, word spaces few. Enlarged crops show nothing written between the lines or in the margins. The clear letters of Carlo Martelli on cc. 61r (13 Oct 1496) and 63r (22 Oct 1496) are in clear throughout, and no decipherment is filed with c. 62. (BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 121-125), c. 62r-v and the neighbouring cc. 61r, 61v, 63r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs; checked 2026-12-18 by dbourdeau with Claude (Ginori Conti vetting))</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> targets/martelli1496: pass B sign transcription of c. 62r, 811 signs (658 training, 153 held out on L12-L15, never decoded), 36 types, IC 0.049 (Brice Dudout with Claude agents, issue #2794, 19 Dec 2026); a second transcription by Claude Fable 5.2 agrees at 0.942 on the training lines. Negative: homophonic annealing (about 116 restarts, solver calibrated at 94% on a Florentine 1513 plaintext), nulls and doubled-letter signs, the key sheets of Ginori Conti 29.114.a (incl. the c. 14r 'Nihil importantes' signs), cribs from the clear sister letters cc. 61r and 63r.</p><p class="ko"><i class="o">open</i> All of it. Key material now known in the same file, untried: c. 64r (lead 11353, late Oct 1496, its cipher block written out in plaintext below in a second hand) and c. 54r (lead 11351, glosses); first check that they use the c. 62r sign set, then build on the training lines and measure once on L12-L15. Siblings cc. 49r (11350) and 60r (11352).</p>
 
-
-<p><b>Status and prior art.</b> Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
+<p><b>History and prior art.</b> Manus: 'LETTERA CIFRATA'. Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct 1496 sit beside it (cc. 60-63).</p>
+<p><b>Outcome so far.</b> attempted, open: no key (Dudout, issue #2794; targets/martelli1496); sibling key material in the same file untried Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
 <p><b>Check first.</b> Transcribe c. 62r-v; frequency analysis in Italian; use the clear siblings cc. 60-63 for names (Bonsi's supplica, the piombo).</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/martelli1496/NOTES.md" rel="noopener">targets/martelli1496/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/martelli1496" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=714478f5"></script>
+<script src="catalogue-data.js?v=5917051b"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>
