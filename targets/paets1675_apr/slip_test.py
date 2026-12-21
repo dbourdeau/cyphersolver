@@ -1,7 +1,9 @@
 """List every slip as an alignment of figures and expected letters, and ask whether a wrong figure is the right letter's
 number in ANOTHER table. Usage: slip_test.py [decryption tsv ...]; without arguments, this letter and then the three letters of paets1673_1674.
-The definitions were fixed before the sibling letters were run. Letters the reading supplies are taken as the letters meant."""
+The definitions were fixed before the sibling letters were run. Letters the reading supplies are taken as the letters meant.
+No chance is printed for the counts per slip: most are a few slips repeated, so they are not independent. by_kind() counts each kind once."""
 import csv,glob,os,re,sys
+from math import comb
 L="abcdefghilmnopqrstuwxyz"
 T={"A":{c:10+i for i,c in enumerate(L)},"B":{**{c:9+i for i,c in enumerate(L) if i},"a":32},"C":{c:33+i for i,c in enumerate(L)},
    "D":{c:77-i for i,c in enumerate(L)},"E":{c:78+i for i,c in enumerate(L)}}
@@ -45,18 +47,31 @@ def analyse(paths,show=True):
             alt=[v for v in T[t].values() if v!=right]; od=[v for v in alt if onedigit(v,right)]
             good={T[u][l] for u in "ABCDE" if u!=t}
             probs.append((sum(v in good for v in alt)/len(alt),sum(v in good for v in od)/len(od)))
-    def tail(ps,k):
-        d=[1.0]
-        for p in ps: d=[(d[i] if i<len(d) else 0)*(1-p)+(d[i-1]*p if i else 0) for i in range(len(d)+1)]
-        return sum(d[k:])
     a=[p[0] for p in probs]; b=[p[1] for p in probs]
     print(f"wrong figures {len(subs)}, missing {sum(x[3]=='miss' for x in S)}, extra {sum(x[3]=='extra' for x in S)}")
-    print(f"right letter's number in another table: {hit}; expected if any other figure of the table: {sum(a):.2f} (P {tail(a,hit):.2g}); if any one-digit error: {sum(b):.2f} (P {tail(b,hit):.2g})")
+    print(f"right letter's number in another table: {hit}; expected if any other figure of the table: {sum(a):.2f}; if any one-digit error: {sum(b):.2f}")
     ab=[(t,f-T[t][l]) for r,t,n,op,i,f,l in subs if t in "AB" and abs(f-T[t][l])==1 and l!="a"]
     d=sum((t=="A")==(x==-1) for t,x in ab); print(f"off by one in tables A/B: {len(ab)}, in the direction of the other table {d}")
+def by_kind(paths):
+    """Off-by-one slips in tables A and B, each kind (table, letter meant, figure written) once. Added after the per-slip count."""
+    kinds={}
+    for p in paths:
+        for r,t,n,op,i,f,l in rows(p):
+            if op=="sub" and t in "AB" and l!="a" and abs(f-T[t][l])==1: kinds[t,l,f]=kinds.get((t,l,f),0)+1
+    c={(t,w):0 for t in "AB" for w in (True,False)}
+    for (t,l,f),k in sorted(kinds.items()):
+        w=(f<T[t][l])==(t=="A"); c[t,w]+=1
+        print(f"  {t}: {l} written {f} for {T[t][l]}, {k} time(s), {'towards' if w else 'away from'} the other table")
+    a,b,x,y=c["A",True],c["A",False],c["B",True],c["B",False]; n=a+b+x+y; k=a+x
+    sign=sum(comb(n,i) for i in range(k,n+1))/2**n
+    down=a+y                                   # figures one too low: A towards, B away
+    fish=sum(comb(down,i)*comb(n-down,a+b-i) for i in range(a,min(down,a+b)+1))/comb(n,a+b)
+    print(f"by kind: {k} towards the other table (A {a}, B {x}), {n-k} away (A {b}, B {y}); one-sided sign test {sign:.2f}, one-sided Fisher test {fish:.2f}")
 if __name__=="__main__":
     here=os.path.dirname(os.path.abspath(__file__))
     if sys.argv[1:]: analyse(sys.argv[1:])
     else:
-        print("# this letter"); analyse([os.path.join(here,"decryption_1675-04-10.tsv")])
-        print("# paets1673_1674"); analyse(sorted(glob.glob(os.path.join(here,"..","paets1673_1674","decryption_*.tsv"))))
+        this=[os.path.join(here,"decryption_1675-04-10.tsv")]; sib=sorted(glob.glob(os.path.join(here,"..","paets1673_1674","decryption_*.tsv")))
+        print("# this letter"); analyse(this)
+        print("# paets1673_1674"); analyse(sib)
+        print("# both sets, each kind of off-by-one slip once"); by_kind(this+sib)
