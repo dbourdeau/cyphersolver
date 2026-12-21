@@ -246,7 +246,7 @@ unassigned or unresolved signs as `[SIGN]`.
 - [x] siblings - Compared six held-out dispatches across 1682–85 against five 1683 training pairs in MSS/7945.
 - [x] clear-pages - Located the five 1683 *Descifrado* sheets, the Feb 1684 *Descifrado*, and five left-margin office summaries.
 - [ ] known-keys - No matching official Madrid key sheet has yet been located. Devos’s general keys for Carlos II (Cg.51–Cg.53, listed on Cryptiana) and the BRAH 9/15 keys on DECODE are untried.
-- [x] print - Searched DECODE, Tomokiyo’s Cryptiana, Lasry’s GL.htm, Klausis Krypto Kolumne, the BNE inventory and catalogue, the Villagarcía scholarship and Google Books on 20 Dec 2026; no decipherment, key or printed edition found. HathiTrust was not reachable (see Prior art).
+- [x] print - Searched DECODE, Tomokiyo’s Cryptiana, Lasry’s GL.htm, Klausis Krypto Kolumne, the BNE inventory and catalogue, the Villagarcía scholarship and Google Books on 20 Dec 2026; no decipherment, key or printed edition found in two passes (see Prior art).
 - [x] key-rebuild - Rebuilt the 170-sign frozen table and 201-sign expanded table deterministically.
 - [x] retry - Applied the frozen 1683 table to Part 3 dispatches (Jun 1684, Aug 1684, Mar 1685) once scans were obtained locally.
 
@@ -272,13 +272,39 @@ reading.
 | J. Sánchez García de la Cruz, chapter in *La Casa de Medinaceli: entre la república de los grandes y el cambio dinástico (1671-1711)*, Napoli, 2024, pp. 69–89; and “El sitio de Luxemburgo ¿causa de la caída de un primer ministro (1682-1684)?”, *Cuadernos Dieciochistas* 25 (2024) | volume read in full; article abstract | Cites Villagarcía letters from AHN, Estado, Libro 176, not MSS/7945. No cipher discussion |
 | Google Books | `"Villagarcía" "Medinaceli" Venecia 1683 cifra` | Nothing on MSS/7945. One near miss: the 1922 catalogue of the ducal Medinaceli archive, for 1687–1708 |
 | Internet Archive | metadata search, Villagarcía / Medinaceli / Venecia | 0 hits; full-text results could not be read |
-| HathiTrust | full-text search | Not reachable (403) |
+| HathiTrust | full-text search | Not reachable (403) on this pass |
 
-Not checked: the full text of the Rodríguez Pérez thesis and of Mesa Coronado’s
-chapter; HathiTrust and Internet Archive full text; the full BNE catalogue
-record; and the undated seventeenth-century Spanish keys on DECODE from BRAH
-9/15 (records 9815–9832, 9486). Whether this table is one of Devos’s general
-keys, Cg.52 in particular, is untested and belongs under `known-keys`.
+A second pass the same day, run separately, repeated the DECODE, Cryptiana,
+GL.htm and Klausis Krypto Kolumne queries with the same empty results and
+reached what the first could not:
+
+| Source | Query | Result |
+|---|---|---|
+| DECODE | `BRAH`, `9/15` | 19 key records from BRAH 9/15, dated only 1600–1699, no correspondent named; images need a login. Not compared with this table |
+| [BNE catalogue, full record](https://catalogo.bne.es/permalink/34BNE_INST/f0qo1i/alma991031618319708606) | `MSS/7945` | II + 629 ff., 1677–1685, “Texto en español y cifrado”. No decipherment or edition cited |
+| BNE *Inventario general de manuscritos*, XII (Madrid, 1988), pp. 212–213 | entry 7938–7957 read in full, from an online OCR copy | No edition reference, no mention of decipherment |
+| Rodríguez Pérez, thesis | full text; searched `7945` | A section from p. 540 on autograph and enciphered writing concerns the Genoa embassy: marginal decipherments and separate deciphered sheets. No match for `7945`; no reconstruction or edition of the Venice letters |
+| Mesa Coronado 2023 | full text; searched `cifra`, `descifrado`, `7945`, `Biblioteca Nacional`, `BNE`, `Medinaceli` | No matches. Sources are AGS, AHN and the Vatican archives |
+| Sánchez García de la Cruz, “El ocaso del VIII duque de Medinaceli. La caída de un primer ministro (1683–1685)” (the Napoli chapter) and the *Cuadernos Dieciochistas* article | both in full text | AHN, Estado, libro 176. No reference to MSS/7945 or to the cipher |
+| Google Books, Internet Archive, HathiTrust (full text reachable on this pass) | `"Mss. 7945"` | Unrelated shelfmarks only: Internet Archive 4 results, all read; HathiTrust 8 limited-view results, judged from titles |
+| Google Books, Internet Archive, HathiTrust | `"Villagarcía" "Medinaceli" Venecia 1683 cifra`; `"marqués de Villagarcía" embajador Venecia correspondencia` | Hundreds to thousands of loose matches; nothing on this correspondence among those reviewed, and not every result was opened |
+
+The two passes differ on reach, not on findings: HathiTrust returned 403 on
+the first and opened on the second, and the BNE’s own inventory PDF opened in
+excerpt on the first and not at all on the second.
+
+Still not checked: Sánchez García de la Cruz’s doctoral thesis on Medinaceli as
+prime minister (Universidad Autónoma de Madrid, 2024); Devos, *Les chiffres de
+Philippe II (1555-1598) et du Despacho universal durant le XVIIe siècle*
+(Brussels, 1950), known here only through Cryptiana; the BRAH 9/15 keys on
+DECODE; and most of the loose full-text matches. Whether this table is one of
+Devos’s general keys, Cg.52 (1675–1689) in particular, is untested and belongs
+under `known-keys`. The second pass also reported a calendar entry for
+December 1681 on a change of ciphers for Spanish ministers in northern Europe
+and Italy (Cuvelier and Lefèvre, *Correspondance de la Cour d’Espagne sur les
+affaires des Pays-Bas au XVIIe siècle*, V, Brussels, 1935, pp. 368–369, item
+911). The volume could not be opened to confirm it; if it holds, it bears on
+the change of cipher seen here between June and October 1682.
 
 ## Prior work and credit
 
