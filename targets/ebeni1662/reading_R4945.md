@@ -9,7 +9,7 @@ Puspök uram beiövetelevel nem hiszem sokat vigyen vegben, valameddig {Ember is
 Azok, uram, mindent tudnak, meni erövel legien {Kegielmednek}; minden nap hozton hoszak Baniarol es Huztrol; ök az taboron az {Kgtek} allapatiat iobban tudgiak mi nallunknal, leven factorok Banian.
 Engemetis kisirtet Apafi uram, Redai Lazlo es Kereztesi Ferencz altal, de mint hogy meg hittel nem sokat kerestem, könniü valazt irtam nekik, noha bizoni sok kegielmesseget igirtek.
 Ez utannis, ha lehet, bennem ne ketelkegiek {Kgtek}, mert masban nem talal, noha bizoni sok gialazatokat es iniuriakat karokkal eggyüt kel elszenvednem az nemetektöl, mind it {s} mind Kolosvarat.
-Elesönk, edes komam uram, meg istennek hala alkolmasint vagyon, ket harom holnapigis meg ernük velle, de borunk bizoni kegyes, mert {102} szabad prebendara ide eleteben ez özzel anni bor ivot rendelt volt, hogy azt bizoni iol meg ittak volt meg akkor.
+Elesönk, edes komam uram, meg istennek hala alkolmasint vagyon, ket harom holnapigis meg ernük velle, de borunk bizoni [?kegyes], mert {102} szabad prebendara ide eleteben ez özzel anni bor ivot rendelt volt, hogy azt bizoni iol meg ittak volt meg akkor.
 De mi haszon, edes komam, az it valo elesben, mert ha Kolosvarat nem tarthatiak, en nem hizem ezekis it megmaradgianak; ugis latom valoban kezölnek, nem töltik az üdöt heaban.
 Nem tudom, edes komam uram, az kolosvari commendans mit ir oda ki, de az mint nekem az szolgam Kolosvarrol iria, valoban kezölnek, ejel napal czinalliak az szekereket.
 Ezzel istennek aianlom kegielmedet.

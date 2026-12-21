@@ -26,7 +26,7 @@ The solver read a dotted 11 and a plain 11 as the same letter, m. The keys of te
 The writer has had a note from the recipient. The people meant by C. V. and R. are inconstant. There is a rumour that R. would marry his daughter to Thököly. The recipient must be careful not to be made a fool of. V. is said to want to hire two thousand men, perhaps for a revenge. The writer asks for true news so as to steer his own affairs, and mentions that P. has died. The initials C. V., R., A., K., P., V. and q. are not explained and are not identified here.
 
 ## Who read it before
-No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* was not opened.
+No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* was not opened (no free copy of the volumes wanted was found), so whether the letter is new is not settled.
 
 ## Corrections in the reading, each counted as a hole
 | place | key gives | read as | ground |
@@ -46,6 +46,7 @@ No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none.
 - Three slips of the writer (G04, G05, H13) - blocker: none can lift them; the figures are plain and the words not in doubt.
 - 43, used once (H14) - blocker: no-key-material; a second letter in this key would settle it.
 - Clear words at G08 ("az mar nin z üttig") and H10 ("firmat") are not surely read; they are not cipher and are not counted - blocker: illegible to this reader.
+- Whether *Teleki Mihály levelezése* prints this letter - blocker: no free copy found; a library copy or a subscription database would settle it.
 - The initials - blocker: no-key-material; other letters of the same correspondents would be needed.
 
 ## Escalation
@@ -60,4 +61,4 @@ No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none.
 - Photographs: DECODE database (de-crypt.org), record 4944, from the Romanian National Archives, Sibiu. Not included here.
 - Letter model: *Régi magyar levelestár, XVI-XVII. század*, https://mek.oszk.hu/06200/06208/ (text not included). The scripts in `solver/` expect the model files made by `targets/ebeni1662/solver/buildlm.py`.
 - Catalogue entry 11321 and its vetting: Daniel Bourdeau, 18 Dec 2026.
-- Work by Andrew Beling with AI agents (Claude Opus 5.6), 21 Dec 2026. No person has checked the transcription, key or reading yet.
+- Work by Andrew Beling with AI agents (Claude Opus 5.6), 21 Dec 2026. A second AI agent (Claude Opus 5.5) recounted the words with its own script: the same 48 of 52. No person has checked the transcription, key or reading yet.

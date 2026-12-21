@@ -7,8 +7,8 @@ Az mi az Szamos[?ujvari] fizetet szolgak es gyalagok dolgat illeti, sükseges ig
 Adgyon azert kegyelmed az magaeb[o]l ez egy uttal, assecuralom kegyelmedet, contentalom.
 Nem tudom, edes Ebeni uram, mit czinalnak azak az kolosvari es szamosuivari nemet tistek, mert mind ellenkezöt irnak kegyelmed irasaval, es bisztatiak magokat.
 Többi közöt az kolosvari kommendans aszt iria, ket uttalis, hogy mar az török nem löteti, söt el akar meni alo[la].
-Ez illyennel mind elrontiak udvarnal az mi informationkat, es kesleltetik az segitseget, aszt velven oda fel, nincz oly szorosan az dolog.
-Min[d] mi informalyuk; igyekezze azert kegyelmetek az hirek felöl valo tudositast ugy megegyestet[ni], [?folyanak] egy nyomban.
+Ez illyennel mind elrontiak udvarnal az mi informationkat, es kesleltetik az segitseget, aszt velven oda fel, nincz oly szorosan az dolog, min[t] mi informalyuk.
+Igyekezze azert kegyelmetek az hirek felöl valo tudositast ugy megegyestet[ni], [?folyanak] egy nyomban.
 Banfi uramek most it ninczenek, husztban levö [?egyetmasakert] mentenek.
 
 (second page) Mostan ket kurirunk es egy követünk van ö felsegehez, azaknak megerkezesekböl alkalmasint kitanulhatyuk, mit akarianak, miis mihez alkalmasztassuk magunkat.

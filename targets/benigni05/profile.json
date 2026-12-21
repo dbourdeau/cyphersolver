@@ -64,7 +64,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "No reading found: catalogue vetting 18 Dec 2026; Láng, Real Life Cryptology (2018). Teleki Mihály levelezése not opened.",
+   "where": "No reading found: catalogue vetting 18 Dec 2026; Láng, Real Life Cryptology (2018). Teleki Mihály levelezése not opened (no free copy found), so novelty is not settled.",
    "found": "not found",
    "used": false
   },
@@ -149,9 +149,48 @@
    "what": "Whole letter read and translated: 48 of 52 cipher words by the strict count; three slips of the writer and one figure used once are holes.",
    "result": "worked"
   },
-  {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 304 tokens, 33 types, hu-modern order 4: reading -2.537 per letter; random keys -5.594 (z 10.6); key annealed onto shuffled ciphertext best -3.434 (mean -3.576, z 9.6); annealer on the real text -2.891. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 304 tokens, 33 types, hu-modern order 4: reading -2.537 per letter; random keys -5.594 (z 10.6); key annealed onto shuffled ciphertext best -3.434 (mean -3.576, z 9.6); annealer on the real text -2.891. Verdict: pass.",
+   "result": "worked"
+  }
  ],
- "outcome": {"validation": {"date": "2026-12-21", "model": "hu-modern", "file": "validation.tsv", "tokens": 304, "types": 33, "tokens_per_type": 9.21, "score": -2.537, "nulls": {"random keys": {"n": 200, "mean": -5.594, "sd": 0.29, "max": -4.881, "z": 10.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.576, "sd": 0.108, "max": -3.434, "z": 9.6, "p": 0.1429}}, "power": -2.891, "verdict": "pass", "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.891"}, 
+ "outcome": {
+  "validation": {
+   "date": "2026-12-21",
+   "model": "hu-modern",
+   "file": "validation.tsv",
+   "tokens": 304,
+   "types": 33,
+   "tokens_per_type": 9.21,
+   "score": -2.537,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -5.594,
+     "sd": 0.29,
+     "max": -4.881,
+     "z": 10.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.576,
+     "sd": 0.108,
+     "max": -3.434,
+     "z": 9.6,
+     "p": 0.1429
+    }
+   },
+   "power": -2.891,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.537; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.891"
+  },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -165,7 +204,10 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "48 of 52 cipher words of reading_R4944.md by count_words.py (COUNTS.json); clear words not counted; every corrected word is a hole.",
-  "verification": ["matched control", "statistical test"],
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "key_evidence": "Each side of the letter solved alone gives nearly the same key as the other (122 of 130 and 148 of 163 figures).",
@@ -182,6 +224,11 @@
    {
     "item": "The persons behind the clear initials",
     "blocker": "no-key-material"
+   },
+   {
+    "item": "Teleki Mihály levelezése not opened: whether the letter is printed there is not settled",
+    "blocker": "needs-physical-access",
+    "detail": "No free copy found; a library copy or subscription database would settle it."
    }
   ],
   "credits": [

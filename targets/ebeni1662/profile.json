@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "DECODE photographs of record 4947",
     "image_quality": "good",
-    "notes": "One AI reader, by shape label, not blind to the language; doubtful signs settled on enlarged crops. No second transcription."
+    "notes": "Page 2 transcribed again by a second AI reader without sight of the first; the rest by one reader. The first reader was not blind to the language. Doubtful signs settled on enlarged crops."
    }
   },
   {
@@ -62,7 +62,7 @@
     "by": "llm from images",
     "source": "DECODE photographs of record 4945",
     "image_quality": "good",
-    "notes": "One AI reader, by shape label, not blind to the language; doubtful signs settled on enlarged crops. No second transcription. About four signs lost in a tear."
+    "notes": "The postscript transcribed again by a second AI reader without sight of the first; the rest by one reader. The first reader was not blind to the language. Doubtful signs settled on enlarged crops."
    }
   },
   {
@@ -83,7 +83,7 @@
     "source": "No decipherment with the letter; a modern pencil gloss of the greeting on R4947 only."
    },
    "length": {
-    "tokens": 708,
+    "tokens": 707,
     "distinct": 26,
     "unit": "symbols",
     "measured": false,
@@ -93,7 +93,7 @@
     "by": "llm from images",
     "source": "DECODE photographs of record 4946",
     "image_quality": "good",
-    "notes": "One AI reader, by shape label, not blind to the language; doubtful signs settled on enlarged crops. No second transcription."
+    "notes": "The postscript and the first four lines transcribed again by a second AI reader without sight of the first; the rest by one reader. The first reader was not blind to the language. Doubtful signs settled on enlarged crops."
    }
   }
  ],
@@ -125,7 +125,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "A modern pencil hand on the originals glossed the greeting of R4947 and named the writer of R4945 and R4946; no full reading found (catalogue vetting 18 Dec 2026; web searches; Láng, Real Life Cryptology, 2018). Teleki Mihály levelezése II not opened.",
+   "where": "A modern pencil hand on the originals glossed the greeting of R4947 and named the writer of R4945 and R4946; no full reading found (catalogue vetting 18 Dec 2026; web searches; Láng, Real Life Cryptology, 2018). Erdélyi országgyűlési emlékek XIII searched in full: not printed there. Teleki Mihály levelezése II not opened (no free copy found), so novelty is not settled.",
    "found": "during attempt",
    "used": false
   },
@@ -141,7 +141,8 @@
    "replay.py"
   ],
   "models": [
-   "Claude Opus 5.6"
+   "Claude Opus 5.6",
+   "Claude Opus 5.5"
   ],
   "first_date": "2026-12-21",
   "last_date": "2026-12-21"
@@ -156,7 +157,7 @@
   {
    "date": "2026-12-21",
    "kind": "transcription",
-   "what": "All six written pages transcribed by shape label from the DECODE photographs: 3,892 signs, 740 cipher words. A blind second transcription was planned but not made.",
+   "what": "All six written pages transcribed by shape label from the DECODE photographs: 3,888 signs, 740 cipher words.",
    "result": "partial"
   },
   {
@@ -203,12 +204,22 @@
    "technique": [
     "contextual inference"
    ],
-   "what": "All three letters read and translated: 721 of 740 cipher words by the strict count. Three typing slips on the build pages corrected on the image after the test.",
+   "what": "All three letters read and translated: 720 of 740 cipher words by the strict count. Three typing slips on the build pages corrected on the image after the test.",
    "result": "worked"
   },
-  {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3889 tokens, 26 types, hu-modern order 4: reading -2.367 per letter; random keys -6.39 (z 8.7); key annealed onto shuffled ciphertext best -4.699 (mean -4.732, z 70.9); annealer on the real text -4.383. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Second AI agent that did not build the folder: 25 lines on four pages transcribed without sight of the first transcription, 749 of 806 signs the same (92.9%); of 43 differences the image bore out the first reader at 30, the second at one, and 12 stay doubtful (at most four counted words). Word counts and held-out test reproduced. One sign, two readings and four translations corrected; one more word (kegyes) counted as a hole.",
+   "result": "worked"
+  },
+  {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3888 tokens, 26 types, hu-modern order 4: reading -2.366 per letter; random keys -6.39 (z 8.7); key annealed onto shuffled ciphertext best -4.706 (mean -4.732, z 156.6); annealer on the real text -2.366. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {"validation": {"date": "2026-12-21", "model": "hu-modern", "file": "validation.tsv", "tokens": 3889, "types": 26, "tokens_per_type": 149.58, "score": -2.367, "nulls": {"random keys": {"n": 200, "mean": -6.39, "sd": 0.463, "max": -4.945, "z": 8.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.732, "sd": 0.033, "max": -4.699, "z": 70.9, "p": 0.1429}}, "power": -4.383, "verdict": "pass", "notes": "claimed per-occurrence score -2.367; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -4.383"}, 
+ "outcome": {
+  "validation": {"date": "2026-12-21", "model": "hu-modern", "file": "validation.tsv", "tokens": 3888, "types": 26, "tokens_per_type": 149.54, "score": -2.366, "nulls": {"random keys": {"n": 200, "mean": -6.39, "sd": 0.463, "max": -4.945, "z": 8.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.732, "sd": 0.015, "max": -4.706, "z": 156.6, "p": 0.1429}}, "power": -2.366, "verdict": "pass", "notes": "claimed per-occurrence score -2.366; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.366"},
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -219,10 +230,10 @@
    "sender or date identified",
    "catalogue correction"
   ],
-  "fraction_read": 0.974,
+  "fraction_read": 0.973,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "721 of 740 cipher words of reading_R4947.md, reading_R4945.md, reading_R4946.md by count_words.py (COUNTS.json); clear words not counted; every word with a doubtful, lost, supplied or corrected sign or doubtful sense is a hole.",
+  "fraction_read_source": "720 of 740 cipher words of reading_R4947.md, reading_R4945.md, reading_R4946.md by count_words.py (COUNTS.json); clear words not counted; every word with a doubtful, lost, supplied or corrected sign or doubtful sense is a hole.",
   "verification": ["matched control", "statistical test", "historical consistency"],
   "provenance": "contributed",
   "key_file": "key.tsv",
@@ -237,8 +248,17 @@
     "blocker": "needs-physical-access"
    },
    {
-    "item": "R4945: four words clear as signs but not sure in sense, two slips; R4946: one slip",
+    "item": "R4945: five words clear as signs but not sure in sense, two slips; R4946: one slip",
     "blocker": "no-key-material"
+   },
+   {
+    "item": "Twelve signs on which two readers differ (at most four counted words)",
+    "blocker": "illegible"
+   },
+   {
+    "item": "Teleki Mihály levelezése II not opened: whether any of the letters is printed there is not settled",
+    "blocker": "needs-physical-access",
+    "detail": "No free copy found; a library copy or subscription database would settle it."
    }
   ],
   "credits": [
@@ -281,9 +301,9 @@
     "translation": "translation_R4945.md",
     "language": "hu",
     "state": "read",
-    "read_share": 0.978,
+    "read_share": 0.975,
     "cipher_words": 357,
-    "holes": 8,
+    "holes": 9,
     "summary": "Ebeni tells Bánffy that Apafi has tried to win him over through László Rhédey and Ferenc Keresztesi, that food will last two or three months, that the Germans insult and rob him, and that they seem to be preparing to leave Kolozsvár.",
     "clear_markup": "{}"
    },

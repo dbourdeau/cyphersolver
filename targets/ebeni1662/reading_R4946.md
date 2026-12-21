@@ -11,4 +11,4 @@ Ezzel istennek aianlom {Kgdt}.
 Uivar, {14} iuni, ezer hatzaz hatvan kettö.
 {Kd szolgaia} meg el Ebeni Istvan.
 
-(outer side, a postscript) Felette kerem {Kgdt}, edes Keme[n]y Simon uram, {küldgiön} clavist ö kegelmenek, s irionnis neki, ne neheztellienek ream, mert nehez az ö kegelmek neheztellese, {kivalkeppen az hugom Aszonnai, mivel ha lehetne, soha bizoni mas ember buzaiat nem aratnam, mint hogi nemis arattam.}
+(outer side, a postscript) Felette kerem {Kgdt}, edes Keme[n]y Simon uram, {küldgiön} clavist ö kegelmenek, s irionis neki, ne neheztellienek ream, mert nehez az ö kegelmek neheztellese, {kivalkeppen az hugom Aszonnai, mivel ha lehetne, soha bizoni mas ember buzaiat nem aratnam, mint hogi nemis arattam.}
