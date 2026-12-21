@@ -40,7 +40,7 @@ Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni
 ## How the key was found
 1. Letter model from *Régi magyar levelestár* (MEK 06208), as in `targets/ebeni1662`, with most spaces taken out to match a cipher without word division.
 2. Eight made-up ciphers of this length and number of figures: 93.1-100% of the letters came back.
-3. The letter: -2.78 per figure, the same key from 8 of 8 starts; three shuffles gave -3.66 to -3.70 (`solver/results.txt`).
+3. The letter: -2.80 per figure, the same key from 8 of 8 starts; three shuffles gave -3.66 to -3.70 (`solver/results.txt`).
 4. **Cross-check between the two sides.** The key found from page H alone gives 122 of the 130 figures on page G that it covers the same letter as the settled key; the key from page G alone gives 148 of 163 on page H.
 5. Two figures were changed from context: 42 = c (parancsolatrul, cselekedgiek) and 43 = j, used once.
 The solver read a dotted 11 and a plain 11 as the same letter, m. The keys of teleki1678 do not fit: at most 1 of 19 shared figures has the same letter.
@@ -49,7 +49,7 @@ The solver read a dotted 11 and a plain 11 as the same letter, m. The keys of te
 The writer has had a note from the recipient. The people meant by C. V. and R. are inconstant. There is a rumour that R. would marry his daughter to Thököly. The recipient must be careful not to be made a fool of. V. is said to want to hire two thousand men, perhaps for a revenge. The writer asks for true news so as to steer his own affairs, and mentions that P. has died. The initials C. V., R., A., K., P., V. and q. are not explained and are not identified here.
 
 ## Who read it before
-No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* I-VIII (ed. Sámuel Gergely, 1905-1926; free scans at https://eda.eme.ro/handle/10598/9109) was searched on 21 Dec 2026 by a spelling-tolerant match of the whole reading against every page, and by names and phrases in volumes VII and VIII. The letter is not printed there: no page shares more than 0.07 of its seven-letter pieces, against 0.94 to 0.99 for a printed page respelt as a control. The edition stops in 1679 and the letter is undated, so it may be later than anything printed there. We know of no earlier reading.
+No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* I-VIII (ed. Sámuel Gergely, 1905-1926; free scans at https://eda.eme.ro/collections/aec6664c-6128-42ba-b9a1-ecd36b16f86a) was searched on 21 Dec 2026 by a spelling-tolerant match of the whole reading against every page, and by names and phrases in volumes VII and VIII. The letter is not printed there: no page shares more than 0.07 of its seven-letter pieces, against 0.94 to 0.99 for a printed page respelt as a control. The edition stops in 1679 and the letter is undated, so it may be later than anything printed there. We know of no earlier reading.
 
 ## Corrections in the reading, each counted as a hole
 | place | key gives | read as | ground |

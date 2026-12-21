@@ -1,6 +1,6 @@
 # R4947: English. `[...]`-bracketed words rest on a doubtful or corrected cipher word; ( ) = added for sense.
 My dear lord Ebeni, I have received your lordship's letter; I have understood what you write.
-As to the relief not having arrived so far, I cannot help that, but there was truth in the matter. Be easy in your minds, your lordships: truly we are not passing the time uselessly, but labour night and day at how we may set our poor [country] on a [good] footing, and meanwhile free your lordships too, the good fruit of which your lordships will yet come to feel within a few days.
+As to the relief not having arrived so far, I cannot help that, but there was truth in the matter. Be easy in your minds, your lordships: truly we are not passing the time uselessly, but labour night and day at how we may [set] our poor [country] on a [good] footing, and meanwhile free your lordships too, the good fruit of which your lordships will yet come to feel within a few days.
 As for the paid servants and foot soldiers of Szamos[újvár], it is very necessary to keep them, if for nothing else then so that the German may not have the better of your lordships; and we would gladly send them a month's pay as well, if only there were a means.
 So let your lordship give it this once [out of your own]; I assure your lordship, I will make it good.
 I do not know, my dear lord Ebeni, what those German officers at Kolozsvár and Szamosújvár are doing, for they all write the opposite of your lordship's letter, and reassure themselves.
