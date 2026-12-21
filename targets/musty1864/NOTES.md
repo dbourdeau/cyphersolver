@@ -1,6 +1,6 @@
 # musty1864: Peter H. Musty's diary, 25 June - 16 September 1864, in a figure code (catalogue 765)
 
-Status: read. The 21 coded entries of the diary are read in full: 821 of 828 coded words read (0.992), 7 doubtful (819 and 9 before the doubt review of 20 December 2026).
+Status: read. The 21 coded entries of the diary are read in full: 822 of 828 coded words read (0.993), 6 doubtful (819 and 9 before the doubt review of 20 December 2026).
 The key, figures 1-9 = a e i o u l m n r with every other letter written plain, was recovered from the ciphertext
 alone. The system, and seven of its nine values, were published by the William L. Clements Library in 2018 from two
 words in Musty's letters (Jakob Dopp's blog post, below); our key agrees with every one of those values. The reading
@@ -128,7 +128,7 @@ fever" (3 Sept); a war meeting at Hunsberger's school house. Most entries end wi
 
 ## Counts
 
-`python scripts/count.py`: 913 tokens; 828 coded; 7 coded words doubtful, so 821 of 828 read (0.992; 819 before 20 December 2026). The four doubtful
+`python scripts/count.py`: 913 tokens; 828 coded; 6 coded words doubtful, so 822 of 828 read (0.993; 819 before 20 December 2026). The four doubtful
 figures outside the code (two "0", "a", "al", all before "o'clock") and one unread squiggle are not coded words and
 are not counted.
 
@@ -141,7 +141,7 @@ are not counted.
 ## Transcription doubts
 
 - le19st (p2 l4) - read: Learst [?]; checked: image, decode, both transcriptions; letters clear; a surname after "miss"? Not identified.
-- t59d52ş (p2 l9) - read: turdues [Purdue's?]; checked: image, decode, both transcriptions; first letter an unlooped stem with a hook, t or P.
+- P59d52ş (p2 l9) - read: Purdues [Purdue's]; checked: image (20 Dec 2026, see the doubt review below), decode; the first sign is Musty's capital P, with a faint loop at the top opening to the right. Was t59d52ş, turdues [Purdue's?]. Settled.
 - 8y (p3 l7) - read: my; checked: image (20 Dec 2026, two further readers, one blind), decode; a complete 8 whose lower loop is lighter ink, with no other figure under it. Settled.
 - 0 (p3 l21, p4 l7) - read: 0 [?]; checked: image, decode, both transcriptions; a bold 0 or letter O before "o'clock"; the hour is not clear.
 - a (p4 l4) - read: a [1?]; checked: image, decode, both transcriptions; probably the hour 1 written as its code letter.
@@ -214,8 +214,8 @@ folder.
 
 The fourteen doubtful places listed under Transcription doubts were reviewed on the full Clements scans (native resolution, about 4,000 pixels wide). A blind AI reader of ours (Claude Opus 5.5), given only crops with the place boxed and no transcription, key or reading, built an exemplar sheet of Musty's own signs from clear places and called each place sign by sign; the comparing agent (Claude Opus 5.5) called each place too; both sets of calls were frozen by sha256 before they were compared. No person has looked at them.
 
-- **Settled, count changes:** 8y (p3 l7) is a complete 8 (my); the fifth sign of B26tzş (p7 l10) is a cursive z (Beltz's). 819 -> 821 of 828.
+- **Settled, count changes:** 8y (p3 l7) is a complete 8 (my); the fifth sign of B26tzş (p7 l10) is a cursive z (Beltz's); the first sign of P59d52ş (p2 l9) is Musty's capital P (Purdue's). 819 -> 822 of 828.
 - **Settled signs, sense still open (no change to the count):** le19st (p2 l4: Learst, a name after "miss", not identified; the t has its bar), f928ch (p8 l15: french, "on a french", meaning not settled), a (p4 l4) and al (p4 l16), legible but not explained, and the wavy line of p12 l2 (minims, not code).
 - **Image-limited (the deciding stroke is not on the scan):** the blotted 0 of p3 l21; 1t (p9 l4) and S22p (p9 l21) on the faint page 9; the first sign of G19718ş (p10 l2), whose top is crossed by a descender from the line above; the last signs of C162st (p11 l13), which touch the margin rule. Better images (or the diary itself) would decide them, not a person looking at these scans.
-- **Worth a person's look:** the first sign of t59d52ş (p2 l9): a tall stem with a faint loop at the top (the blind reader: l or t; the other reader: t, no loop). The evidence is there but faint, and the word is a surname, so the sense cannot help.
-- Both readers call the last sign of t59d52ş and of G19718ş the hand's flat-based s, as filed.
+- **p2 l9, first sign:** the first two readers disagreed (the blind reader: l or t; the comparing agent: t, no loop). An independent checking agent then matched it to Musty's capital P in Pr21ch38g (p7 l13), and a fresh blind reader, shown only the crop and an exemplar sheet of his P, t and l, also called P (medium): a faint loop at the top opens to the right and returns to the stem, as in his P; there is no t-bar, and his l loops to the left. Two agreeing calls, so it is settled as P (Purdue's). No place in this review is left for a person.
+- Both readers call the last sign of P59d52ş and of G19718ş the hand's flat-based s, as filed.
