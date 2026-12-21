@@ -48,7 +48,7 @@
         "source": "No cleartext copy; prior partial reading (lines 1-4) in JOPPA5/hcsolve ciphers/hcp-1396/SOLUTION.md."
       },
       "length": {
-        "tokens": 73,
+        "tokens": 74,
         "distinct": 19,
         "unit": "letters",
         "measured": true,
@@ -196,7 +196,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Applied and verified the Caesar -1 shift established in JOPPA5/hcsolve across all three 1907 W. Abbott postcards, completing the readings of 7200 and 7203 and preserving the unresolved 3-letter group on 7204.",
@@ -247,7 +247,7 @@
         "state": "read",
         "summary": "My Dearest, how strange we are both alike with this Interior. Thanks for yours. L. K. own L. Girl.",
         "read_share": 1.0,
-        "cipher_words": 19,
+        "cipher_words": 20,
         "holes": 0,
         "transcription": [
           "cards/7201/transcription.txt"
@@ -305,10 +305,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9901,
+    "fraction_read": 0.9902,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "100 of 101 cipher words read across all 5 cards (19/19 on 7200, 19/19 on 7201, 24/24 on 7202, 21/21 on 7203, 17/18 on 7204); all 332 letters mechanically reproduced by replay.py.",
+    "fraction_read_source": "101 of 102 cipher words exact in replay.tsv across 5 cards (1 unread group yef on 7204; 0 marked; 7204 is 17/18 = 94.4% below the 95% read bar).",
     "gaps": [
       {
         "item": "7204 L03 w1 (yef -> xde)",

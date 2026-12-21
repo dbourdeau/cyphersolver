@@ -6,5 +6,5 @@ Clear English framing: header 'Sunday. G. H.' and left-margin note 'Fearfull wea
 # @L02: strange we are both
 # @L03: alike with this
 # @L04: Interior thanks for
-# @L05: yours L. K. own
+# @L05: yours L. K. s own
 # @L06: L. Girl

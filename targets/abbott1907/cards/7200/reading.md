@@ -5,6 +5,6 @@ Clear English framing: header *G. H. Thursday.* and footer *May 2nd 1907.* (post
 # @L01: My Own Dearest I
 # @L02: cant say I am
 # @L03: in favour with
-# @L04: Tea trips L. K.
+# @L04: {Tea} {trips} L. K.
 # @L05: from your L.
 # @L06: Girl.
