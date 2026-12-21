@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v2.json",
+ "name": "aubeterre1584 H2: key_v1 (unchanged) on the cipher of the sister letter BnF fr. 15566 f. 74v, against the period interlinear decipherment",
+ "measured_at": "2026-12-21T00:54:05Z",
+ "manifest": "MANIFEST_v2.sha256",
+ "manifest_sha256": "2860ec40420baf0abaea68bd8158bf7e527a871bb0f95846383fccc79821ad18",
+ "frozen_files": {
+  "PROTOCOL_v2.json": "97ad3e77baddbd1d61431ad9257d53a64f11ef20c9d5fac1ce8143a5d07636c1",
+  "key_v1.tsv": "0eed47c231a798183b5c8cc539a712e0f19ad48cc153575a20fbd5aab3f5fbc9",
+  "holdout_v2.txt": "ead4046597b8c0589db458c3d5dd5df82f979ba7547064859f8e2d52be4d1e1d",
+  "reference_v2.txt": "175784240fda454824b8fdddc18cbf419762169588264b72408b97ece1a93576"
+ },
+ "git": {
+  "manifest_commit": "7bc5d796c5659fbcff6b80e54650977e706d2797",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v2.sha256.tsr",
+   "time": "2026-12-21T00:54:02Z"
+  },
+  "head_at_measure": "7bc5d796c5659fbcff6b80e54650977e706d2797"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 100,
+ "coverage": 0.96,
+ "score": 0.6122,
+ "controls": {
+  "n": 200,
+  "seed": 15660740,
+  "best": 0.3301,
+  "p95": 0.2887,
+  "mean": 0.2047,
+  "sd": 0.0512,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 7.96,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}
