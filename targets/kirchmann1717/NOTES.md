@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: read in part (recounted 20-21 Dec 2026 after two independent checks, every disputed group settled by a blind reader who was not a party and an unsettled dispute counted as a hole). Two figures: **1,273 of 1,509 cipher words (0.844)** by the read bar's rules, of which 97 rest on the one-digit slip rule after a look at the image and 7 only on an interlinear gloss of the time, each marked in the word ledgers `READING_*_words.md`; **1,169 of 1,509 (0.775) from the key alone**. With 0068R, newly counted: 1,320 of 1,586 (0.832) and 1,216 of 1,586 (0.767). The whole of N1 (clear text and cipher) is in `N1_LETTER.md`, in English in `N1_LETTER_en.md`. The earlier figures (449/505, 554/616, 1,310/1,509 of 18 and 20 Dec; 1,275/1,509 of 20 Dec, night) are superseded; see the sections of 20 Dec 2026 (night) and of 20-21 Dec (final). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: read in part (21 Dec 2026). **1,603 of 1,694 cipher words (0.946)** in nine papers: N1 436 of 505 (0.863), the eight papers of the section of 21 Dec 2026 1,167 of 1,189 (0.981). **By the key alone 1,346 of 1,694 (0.795)**; with the one-digit slips looked at on the image 1,444 (0.852); the rest, 159 words, only from a plain text or gloss of the time. Each class is marked in the ledgers (`READING_N1_words.md`, `READING_papers_words.md`) and in the letters. Whole texts in French and English: `N1_LETTER.md`, `N1_LETTER_en.md`, `letters/`. The earlier figures (449/505, 554/616, 1,310/1,509, 1,275/1,509, 1,273/1,509 and, with 0068R, 1,320/1,586) are superseded. Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -18,10 +18,24 @@ Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, L
 |---|---|---|---|---|
 | G1 Kirchmann to Manteuffel, 26 Dec 1716, copy, items 1-2 | 0046R-0047L | 604 | the office's decipherment on receipt, 0048R-0049L (headed '131. 26 Xbre', another hand) | 0.842 (null max 0.069), pass |
 | G3 the same letter, items 3-10 and P.S. | 0050R-0051R | 463 | the same decipherment, 0049L-0049R, as a summary (each item's opening, then 'etc.') | 0.806 (0.101), pass |
-| G2 Manteuffel to Kirchmann, 5 Jan 1717, copy | 0052R | 257 | Manteuffel's own clear minute, 0054R, in a freer wording: not a decipherment | **0.658 (0.127), a miss** |
+| G2 Manteuffel to Kirchmann, 5 Jan 1717, copy | 0052R | 257 | a clear text in a freer wording, 0054R (taken for Manteuffel's own minute on 18 Dec 2026; more likely the chancery's decipherment, see the section of 21 Dec 2026) | **0.658 (0.127), a miss** |
 | N1 Kirchmann to Manteuffel, The Hague, 3 Jan 1717, copy | 0059R-0062R | 296 + 2,141 | none in full; 40 short interlinear glosses (partial decipherments) | language test 0.862 and 0.894 (null maxima 0.713 and 0.678), pass |
-| G4 Manteuffel to Kirchmann, mid-Jan 1717 | 0063R-0064L | 816 | Manteuffel's clear minute, 0065R-0067R: a draft with corrections, the words to be coded underlined; the text the cipher was made from | 0.805 (0.083), pass |
+| G4 Manteuffel to Kirchmann, mid-Jan 1717 | 0063R-0064L | 816 | a clear text with corrections and underlined words, 0065R-0067R (taken for Manteuffel's minute on 18 Dec 2026; for 0066L-0067R a decipherment is more likely, see the section of 21 Dec 2026) | 0.805 (0.083), pass |
 | G5 Manteuffel, *Pro memoria pour 126* [Loss], right column | 0080R | 162 | the clear left column of the same encipherment sheet (the cipher column is struck through with one diagonal line) | 0.821 (0.128), pass |
+
+The eight papers read whole on 21 Dec 2026 (no test: the key had been tested before; groups counted in the files the
+count uses, `transcriptions/<page>_p.tsv` or the latest earlier one):
+
+| Item | Frames | Groups | Plain text of the time | Cipher words read | By the key alone |
+|---|---|---|---|---|---|
+| G5b end of the *Pro memoria* for Loss, points 3-5 | 0081L-R, right column | 322 | the clear left column of the same sheet | 62 of 62 (1.000) | 43 (0.694) |
+| L8 Manteuffel to Flemming, Berlin, 8 Jan 1717, no. 5, first part | 0083R-0087L | 1,867 | the chancery's decipherment, 0099R, 0100L-R, 0101L | 326 of 328 (0.994) | 261 (0.796) |
+| L67 the same letter, second part (audience with the King of Prussia) | 0088R-0097L | 1,434 | the same decipherment, 0102R, 0103L; a few glosses | 252 of 255 (0.988) | 206 (0.808) |
+| G2b rest of G2 | 0053L | 381 | 0054R (as G2) | 71 of 74 (0.959) | 57 (0.770) |
+| P41 end of the same letter | 0056R, 0058L | 973 | 0055L-R (as G2) | 207 of 211 (0.981) | 177 (0.839) |
+| L68 second half of G4, mid-Jan 1717 | 0068R, 0069L-R | 870 | 0066R-0067R (as G4) | 152 of 159 (0.956) | 103 (0.648) |
+| L110 two letters of an unnamed informant at Berlin to Manteuffel, copies | 0109R-0110R | 414 | none | 80 of 82 (0.976) | 73 (0.890) |
+| C5 Manteuffel to Flemming, 5 Jan 1717, and P.S. 2 of 8 Jan 1717 | 0044R-0045L, 0107R-0108L | 55 | glosses on 0107R and 0108L | 17 of 18 (0.944) | 14 (0.778) |
 
 The ground-truth score is the share of decoded letters in matching blocks of three or more against the clear of the
 time; the language score is the strict French word cover used in `flemming1716`. With struck numbers dropped as nulls,
@@ -398,12 +412,105 @@ second cold check, output/verify_kirchmann2_2026-12-20/NOTES.md.
 - **Count rerun twice** after every change, identical outputs; files of the third batch, the January files, the
   covering letter and 0068R unchanged; only `reading/COUNT_N1.txt` changes (0061R runs 8 and 14).
 
+## Eight papers read whole, with their clear text (21 Dec 2026)
+
+Work by Claude Opus 5.6 (lead agent, reader A) with three Claude Opus 5.6 helpers (B1, B2, C); no person has checked it.
+Until now these papers had only a word ledger and an English summary. Their clear text is now transcribed, the cipher
+stands in its place in it, and each has a full English translation: `letters/<paper>.md` and `<paper>_en.md`. The frames
+used are the archive's, downloaded on 5 Dec 2026; nothing new was fetched.
+
+| Paper | Cipher words | Key alone | + one-digit slips | + clear text of the time (ᵈ, ᵐ, ᵍ) | Holes | State |
+|---|---|---|---|---|---|---|
+| G5b | 62 | 43 (0.694) | 49 (0.790) | 62 (1.000): 13, 0, 0 | 0 | read |
+| L8 | 328 | 261 (0.796) | 290 (0.884) | 326 (0.994): 35, 0, 1 | 2 | read |
+| L67 | 255 | 206 (0.808) | 227 (0.890) | 252 (0.988): 22, 0, 3 | 3 | read |
+| G2b | 74 | 57 (0.770) | 62 (0.838) | 71 (0.959): 0, 9, 0 | 3 | read |
+| P41 | 211 | 177 (0.839) | 188 (0.891) | 207 (0.981): 0, 19, 0 | 4 | read |
+| L68 | 159 | 103 (0.648) | 103 (0.648) | 152 (0.956): 0, 49, 0 | 7 | read |
+| L110 | 82 | 73 (0.890) | 80 (0.976) | 80 (0.976): 0, 0, 0 | 2 | read |
+| C5 | 18 | 14 (0.778) | 14 (0.778) | 17 (0.944): 0, 0, 3 | 1 | read (short-text floor) |
+
+Together 1,167 of 1,189 cipher words (0.981); 934 (0.786) by the key alone. **This figure leans on the clear texts the
+Saxon office kept.** Without them, on key and slips, it is 1,013 (0.852). Without the 77 words marked ᵐ (below, "What the
+plain texts are") it is 1,090, and G2b, P41 and above all L68 would fall below the bar.
+
+- **Clear text** (`transcriptions/papers_clear/`). Rule written and time-stamped before either reading (`RULE_PAPERS.md`,
+  FreeTSA 21 Dec 2026 20:49:23 GMT). Reader A, the lead agent, is not blind: it knew the ledgers. B1 and B2 (each half of
+  the pages) saw only the frames and a brief. On 49 pages A and B agree on 4,452 of 4,539 words (98.1%); the 53 places
+  where they differ were settled on the frame by the helper who had not read that page. 0109R was read by A and B2 afterwards: one
+  word differs (*quelquesfois*, kept as A has it). `scripts/papers_letters.py` puts
+  the n-th cipher run of a page in the n-th slot of its clear text and stops if the numbers differ.
+- **The letter of 8 January 1717 has a decipherment of the time.** 0099R, 0100L-R, 0101L, 0102R and 0103L ("Manteuffel le
+  8ten Jan:") give its cipher passages in the chancery's hand. These notes said until today that no decipherment
+  existed and that the cipher was the only witness: wrong. Our decode was made before we saw it, so the two are
+  independent as far as the key gives the word.
+- **L8 and L67 are one letter**, no. 5, Berlin, 8 January 1717: the catchword *V.E.* at the foot of 0087L is taken up on
+  0088R, and the signature is on 0097L. L67 was dated "[January 1717]" before. The report of Löllhöffel that it quotes is of 26
+  December (codes 20 and 6), not 20 December as our summary had it.
+- **G2, G2b and P41 are one letter** (5 January 1717, to Kirchmann), **G4 and L68 another** (mid-January).
+- **L110 is not Manteuffel's.** It is the copy of two letters by an unnamed informant at Berlin to Manteuffel; the first
+  begins on 0109R, in clear, not listed before. Manteuffel's P.S. 2 of 8 January (0107R) says that he encloses "la copie de 2.
+  billets". One group on 0109R, struck out, with "du Czar" above the line, is a hole.
+- **C5**: the name on 0107R is glossed *voithwort*: Whitworth. "Le tapissier" of 0044R seems a cover name for Görtz (our inference).
+
+**What the plain texts are, and which words come from them.** README, Conventions: a word is read when the key gives it "or the
+plain text beside it does, with nothing supplied". A word the key does not give was taken from the clear text of the time only
+where that text has the word between the same neighbours; `reading/PLAINTEXT_FILLS.tsv` lists each word with page and line, and
+`scripts/papers_count.py` stops if it does not stand there.
+
+- ᵈ (70 words): the decipherment 0099R-0103L, or the clear column beside the cipher (0081L-R).
+- ᵐ (77 words): 0054R-0055R and 0066R-0067R. On 18 Dec 2026 we called these Manteuffel's own minutes. The hand, the place
+  among the enclosures (0044R says that copies were sent) and corrections that confuse neighbouring codes (0066L, 0066R)
+  make the chancery's decipherment more likely; not proved. The wording is freer than a decipherment letter by letter, as
+  is that of 0102R-0103L. So the stricter rule written for minutes was kept: at least half the letters of the word must also
+  stand in our decode.
+- ᵍ (7 words): glosses between the lines (0085R, 0094L, 0095L, 0107R, 0108L).
+- A word the clear text has in other words stays a hole, and where key and clear text differ on a word the key gives, the key's
+  word stands (list below).
+
+**Corrections to the cipher transcription.** Joining the cipher with the clear text showed places where our digits looked
+wrong. They were not changed on sense: a helper who had seen no key, code or decode read the numbers on the image, under rules
+stamped before (`RULE_NUMBERS.md`, `RULE_0069.md`, `RULE_LOOKS.md`). 67 groups changed (`reading/NUMBERS_papers.tsv`, first and
+last value), 32 of them on 0069L-R, which was read anew by reader C (416 of 456 groups equal to the old reading) and the
+differences judged by B1. On the control lines reader C agreed with the filed transcription in 376 of 386 groups. One change is
+not a reading: 0110R run 2 group 138, a number the clerk deleted, `{~34|~94}`, is now written `~34`; it is dropped either way. New
+files `transcriptions/<page>_p.tsv`; the stamped files are unchanged.
+
+- Limit: B1 knew the clear texts of the pages 0083R-0103L, which it had transcribed, when it judged four groups there (0085L run
+  3 group 130; 0088R run 3 groups 69, 72 and 75). It was shown only the numbers beside each group.
+- Limit: 60 runs were divided into words or worded anew with the clear text at hand (`reading/READING_CHANGES_papers.tsv`). A word
+  still counts as the key's only when the key gives its letters.
+- Three words now rest on the clerk's slip after a blind look (0088R run 3 group 72; 0110R run 3 groups 43 and 55).
+- The disputed group 0087L run 4 group 56 stays a hole, although the decipherment of the time (0101L) has *de* there.
+
+**New cipher counted.** 0095L, 0095R, 0096L and 0096R (nine short runs, read twice, stamped before decoding), 0069L-R, 0109R.
+
+**Where the clear text of the time and the key differ** (the key's word stands in the French; notes in the English):
+
+- 0084R *lesdits dissidents* / "les droits des dissidents"; 0084L *vetandi* / "votandi"; 0085L *auoit a* / "avoit dit au".
+- 0088R *a la Cour de Prusse* / "au Roy de Prusse"; *par quel canal elle m'auroit ete communique en y de rendre* / "en avoit eté
+  avertis et elle rendroit par la".
+- 0092L *un le Roy* / "un Roy de Pologne"; 0092R code 262, *Danemarck* / "Ilgen" (code 202), which the sense wants; 0094L
+  Manteuffel speaks to the King / the same in the third person.
+- 0053L *l'auroit on* / "nous auroiton"; *la Suede* / "Roy de Suede"; *l'Empereur* / "vienne". 0058L *hettler* / "Stetteler".
+- 0068R *les Etats de Suede* / "le Roy de Suede"; 0069L *me uint uoir hier* / "m'etant venu voir"; *se retablir* / "s'etablir"; 0069R
+  *deguise* / "depuis".
+
+**Stamps** (`transcriptions/papers_clear/freeze/`, FreeTSA, 21 Dec 2026, 20:49:23 to 21:42:16 GMT): rules, readings A and B,
+places, calls, each before the next step. All 15 receipts verify. A few files the manifests name are not here: image strips and
+crops (licensed images) and the four scripts that cut them. `first/` holds `RULE_0069.md` and `RULE_LOOKS.md` as first stamped, with
+their manifests and receipts; the second part of each was stamped with its places. `B2/DONE.txt` had a line added for 0109R after
+its stamp. That each step came after its stamp rests on local file times. `freeze/MANIFEST_papers.sha256` hashes the counted state.
+
+**Rebuild:** `python3 scripts/papers_count.py`, then `python3 scripts/papers_letters.py`. The translations are by an AI agent.
+
 ## Escalation
 
 - [x] siblings: the volume's other items in this key are listed under Remaining gaps; `flemming1716` holds the 1716
   letters in key v1; the 1717-18 items of Loc. 00695/05-07 are in the period table Loc. 00675/10 file 0080 (a third key).
 - [x] clear-pages: the office's clear versions of G1-G5 found and used as ground truth.
 - [x] known-keys: DECODE R5075 identified and applied; its images 29253-29254 are a second system of the same record (letter-pair syllabary and nomenclator), which no counted page uses; tested against 0104R on 20 Dec 2026 (night): not its key.
+- [x] clear-pages and retry (21 Dec 2026): the chancery's decipherment of the letter of 8 Jan 1717 found in the same volume (0099R-0103L); the clear text of the eight papers read twice and settled; 0069L-R read anew.
 - [ ] print: no edition or modern reading found by the contributor; not searched further here.
 - [ ] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
@@ -414,56 +521,63 @@ second cold check, output/verify_kirchmann2_2026-12-20/NOTES.md.
 
 ## Remaining gaps
 
-The bar of 0.95 is out of reach on this film: if every open place that could matter went the favourable way the count
-would be 1,291 of 1,509 (0.856; 18 open places of one word each on the final count of 1,273). The gaps and their
-blockers (counts of 20-21 Dec 2026, final):
+Counts of 21 Dec 2026. Every group below was looked at on the frames we hold; the archive's site (archiv.sachsen.de) has been
+unreachable since 12 Dec 2026. "Colour image" means a colour image of the original, or a look at it in Dresden.
 
-- The copyist's own faults (extra or missing groups, struck numbers written plain, values one digit off that the image
-  confirms as written) - blocker: none can be supplied; this copy is the only witness of these letters.
-- One counted word rests on an assumption: 0086L run 1 *uous* counts only if the doubtful group {182|82|x82} after it
-  does not cancel the *s* (61) before it; if it is a struck 82, the word is a hole (found by the third check,
-  output/verify_kirchmann3_2026-12-21/).
+**Two places where a person's look could settle a word:**
 
-- N1: 69 holes of 505 cipher words - blocker: illegible: copyist's faults in the cipher (extra groups, struck numbers
-  written plain, values one digit off that the image confirms as written); codes the key sheet leaves blank (137, 139,
-  142, 192; DECODE image 29251 leaves 132-143 and 189-197 blank: no key material); 12 doubtful groups the blind settler
-  left open (5 with the ink absent, chiefly 0060L at the gutter: a colour image of the original; the rest ambiguous or
-  a call outside the options). 0062R run 9 group 12 (x200/x210/x260): IMAGE-LIMITED (the strike and the 0/6 junction
-  are below film resolution). **0061R run 16 group 31 (struck 211, 214 or 219; one word, *sur* if 219): PERSON-WORTHY**,
-  three calls and no two blind calls agreeing (frame 0061, about x 3337, y 2927).
-- Files 0081 and 0083-0094: 84 holes of 616 - blocker: illegible: 35 doubtful groups the blind settlers could not decide
-  (21 of them with the deciding ink absent, as are 5 in N1, 1 in the covering letter and 4 on 0068R: under the later
-  cancellation lines, blots, the gutter; a colour image of the original or a look in Dresden, the archive's site
-  archiv.sachsen.de unreachable since 12 Dec 2026); struck numbers the key lacks; letters more than one digit off.
-  0089L: P1 and P4 IMAGE-LIMITED, P2 open after three blind readers (219 struck or not: a hairline at film resolution).
-  The four struck groups read x204 or x264 (0086L run 3 group 57, 0086R run 2 groups 54 and 125, 0088R run 2 group 21):
-  IMAGE-LIMITED after the stamped population test of 21 Dec 2026 (this clerk's 0 before 4 cannot be told from a 6 on
-  this film): a colour image of the original.
-  **0087L run 4 group 56 (x204 or x404; one word, *e*): PERSON-WORTHY**, one of the two places (with 0061R run 16) where a person's
-  look could settle a word: four blind calls give four values (x404, x484, x204, x264), split 2-2 on the first digit (2 or 4;
-  the key has no x404). Crop: `output/verify_kirchmann2_2026-12-20/crops/0087L_run4l1.jpg` (working folder, not
-  included; frame 0087, about x 1425, y 2317 of the full frame).
-- Files 0053L, 0056R, 0058L, 0110L-R: 79 holes of 370 - blocker: illegible (22 doubtful groups the image did not
-  decide; struck numbers both readers saw as plain; extra groups and missing letters in the cipher). L09 and L26
-  IMAGE-LIMITED (a saturated blot; a junction under the strike); L18 and L19 open after three blind readers; L21 read
-  as struck 268, a value the key lacks (the clerk's slip or a hole).
-- Covering letter, 0107R, 0108L: 4 holes of 18 - blocker: illegible (0044R group 15 under a blot; 0107R under a long
-  cancellation line; 0108L group 5 ambiguous, one blind call).
-- 0068R: 30 holes of 77 - blocker: illegible: 16 in runs 1-6 (4 doubtful groups open; the copyist's slips, extra or
-  missing groups) and 14 in runs 7-12, where the 2xx groups the sense would want struck show no stroke to either new
-  blind reader (the copyist omitted it or the film does not show it: a colour image would tell; 3 doubtful groups open). 0069L-R, the continuation: decoded only in pieces on the earlier transcription; not redone.
-- 0027R-0032R: a copy whose cipher runs are crossed out by continuous lines (transcribed once, blind; not decoded) -
-  blocker: illegible (the cancellation line hides each number's own stroke, which decides letter against name in this
-  key; a colour image of the original or a look at it in Dresden would be needed); the glosses of the time give some names.
-- 0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher (codes to about 970: Kniphausen
-  57.75.44.645.67.499.747, le Czaar 918, la Cour d'Angleterre 939), with interlinear glosses of the time - blocker:
-  no-key-material: tested on 20 Dec 2026 against both systems of DECODE R5075 (images 29251-29254): not this key; no
-  key for Görtz's cipher with Manteuffel is known; the glosses give the reading.
-- G3-G5: 23 of 62 doubtful groups left open after the blind settlement of 20 Dec 2026 - blocker: illegible (under the
-  long cancellation lines, blots, and the heavy line across 0051R run 9); the plain texts of the time cover them.
+- **0087L run 4 group 56** (struck 204 or 404; one word, *de*): four blind calls, four values, split on whether the first digit
+  is 2 or 4; the key has no struck 404. The decipherment of the time has *de* there. Frame 0087, about x 1425, y 2317.
+- **0061R run 16 group 31** (struck 211, 214 or 219; one word, *sur* if 219): three calls, no two agree. Frame 0061, about x 3337, y 2927.
+
+**N1: 69 holes of 505 cipher words** - blocker: illegible. This is the one paper still under the bar (0.863), and it has no full
+decipherment of the time that we know of.
+
+- Most are the copyist's faults in the cipher (extra groups, struck numbers written plain, values one digit off that the image
+  confirms): nothing on this copy can mend them. An original or a second copy could; none is known to us.
+- Codes 137, 139, 142 and 192: the key sheet leaves 132-143 and 189-197 blank (DECODE image 29251): no key material.
+- 12 doubtful groups the blind settler left open, 5 with the ink absent, chiefly 0060L at the gutter, among them 0062R run 9 group 12
+  (struck 200, 210 or 260): colour image.
+
+**The eight papers: 22 holes of 1,189 cipher words** - blocker: illegible (the clerk's faults, or signs the film does not decide),
+and the clear text of the time, where there is one, has no word there or another wording:
+
+- L8: 0084R run 1 *-nir* (36 and struck 216, *ir*: the *n* is missing); 0087L run 4 *de* (above).
+- L67: 0088R run 3 *certain* (92, *l*, where *n* is wanted); 0091R run 2 *en* (46 10: *na*) and the last
+  group (55, one letter).
+- G2b: 0053L run 5 *nous* (written *nuun*); run 6 *qu* (215 and struck 201: no letters from the key) and a word after
+  *chargeat*.
+- P41: 0056R run 3 *qui* (extra groups), run 6 *a* (22, *e*); 0058L run 1 *est* (one letter written); run 6, one letter for the name the
+  clear text gives as "Czar".
+- L68: 0069L run 1 *retablir*, run 7 *a*, run 8 *me*, *uint*, *tout*; 0069R run 1 *deguise*, *et*: numbers from 200 to 225 without a stroke
+  to any reader, or a sign too few.
+- L110: 0109R, one group struck out with "du Czar" above it; 0110R run 4 *elle* (a sign too few).
+- C5: 0044R run 5 *des* (a blot): colour image.
+
+Groups inside words that the clear text of the time now reads stay open as signs: 0089L run 1 (three struck or unstruck), and the
+struck 204 or 264 of 0086L run 3 and 0086R run 2 (IMAGE-LIMITED, population test of 21 Dec 2026): colour image.
+
+One counted word rests on an assumption: 0086L run 1 *uous* counts only if the doubtful group {182|82|x82} after it does not cancel
+the *s* before it.
+
+**Other pages:**
+
+- 0026R-0036L: copies whose cipher runs are crossed out by continuous lines (0027R-0032R transcribed once, blind; not decoded) - blocker:
+  illegible: the line hides each number's own stroke, which decides letter against name in this key: colour image. The glosses of the time
+  give some names.
+- 0040R-0043L, 0070R-0071, 0073R and 0075R-0079L: other papers of the volume with cipher, seen while turning the frames on 21 Dec 2026 and
+  not part of this target; their key is not tested.
+- 0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher (codes to about 970), with glosses of the time that
+  give its reading - blocker: no-key-material: tested on 20 Dec 2026 against both systems of DECODE R5075: not this key.
+- G3-G5: 23 of 62 doubtful groups open after the blind settlement of 20 Dec 2026 - blocker: illegible (long cancellation lines, blots, the
+  heavy line across 0051R run 9); the clear texts of the time cover them.
 
 ## Transcription doubts
 
+- The eight papers (21 Dec 2026): 67 groups corrected after blind looks, each with its rule and grade in `reading/NUMBERS_papers.tsv`; every
+  slip in `reading/CHECKS_papers.tsv`; places and calls in `transcriptions/papers_clear/settle/`. Clear text: *juste* or *jusste*
+  (0081L), the initials on 0108L and the words blotted out in the heading of 0109R stay open (`{A|B}`, `[?]` in
+  `transcriptions/papers_clear/settled/`).
 - Every doubtful group is kept as `{a|b}` (both readings) in `transcriptions/*_settled.tsv` and decodes as `?` in
   `decode/`; 65 in N1 0060L-0062R and 57 in G3-G5 were merged by the frozen rule and not settled on crops; those of
   0046R-0059R were settled on enlarged crops. Struck numbers are the weakest call: both readers missed some, which
@@ -494,8 +608,12 @@ blockers (counts of 20-21 Dec 2026, final):
 
 ## Files
 
-- `README.md` (the contributor's account), `READING_0059R.md`, `READING_0059R-0062R.md` (N1, with English summaries),
-  `READING_N1_words.md` (every N1 cipher word with its class, 18 Dec 2026).
+- `README.md` (the contributor's account); `N1_LETTER.md`, `N1_LETTER_en.md` (N1 whole); `letters/` (the eight papers
+  whole, French and `_en.md` English); `READING_N1_words.md`, `READING_papers_words.md` (every cipher word with its
+  class). `READING_0059R.md`, `READING_0059R-0062R.md` (N1, 9 Dec 2026, with elisions).
+- Superseded on 21 Dec 2026 and kept as the record of the earlier counts: `READING_jan1717.md`,
+  `READING_jan1717_words.md`, `READING_k2_words.md`, `READING_cov_words.md`, `READING_0068R_words.md`, and
+  `reading/COUNT_jan1717.txt`, `COUNT_k2.txt`, `COUNT_cov.txt`, `COUNT_0068R.txt`.
 - `glosses/` (the N1 glosses, two readings and settled, with the test results), `reading/` (word ledgers, image checks,
   counts), `scripts/` (gloss test, counts, settlement).
 - `transcriptions/` (A and B readings and the settled files), `decode/` (unedited decodes), `clear/` (the office's clear
