@@ -39,3 +39,13 @@ Models/tools: `Gemini Helium High` orchestrated by `Gemini Neon` with `KubaFrace
 6. **Status decision & validators**
    - Conservatively kept `outcome.class: "not read"` (`state: "decoded, not read"`) and omitted `reading_review` (maintainers grade it), because `_check_reading.py` reports `clean_share: 0.25` (32/128 sentences) on `reading.md` due to honest `[?...]`/`[...]` bracketing at 825 px.
    - Ran `docs/_check_profile.py`, `docs/_check_reading.py`, and `docs/_reading_verdict.py` with `PYTHONUTF8=1` (exact outputs in PR description).
+
+## 2026-12-21 — Second transcription, reading, blind check (Claude Opus 5.6 for Daniel Bourdeau)
+
+1. Found PR #2994 open on this letter; worked on top of it instead of starting again.
+2. BNCF viewer: images 1-18 fetched, 825 px confirmed as the largest; cc. 3r-9v clear, no key.
+3. 4x line crops; all lines transcribed again into `aligned.txt`; G120 word signs and code numbers applied; π = m and barred bb found; two hands seen.
+4. First count 984 of 1,048 words as key output, before false flags were removed.
+5. Blind transcription by four agents. Caught errors of mine: *a cedere [el] suo* (now *del desiderio suo*), *[m]ai* (*noi*), a T for F, *fructuo[s]a* and several superscripts silently normalised. All corrected or marked.
+6. Final count 994 of 1,043 (95.3%); control S = 0.751 against best 0.446.
+7. Web search for a print of the letter: nothing found. DECODE not searched.

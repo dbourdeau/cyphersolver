@@ -1,6 +1,6 @@
 # acciaiuoli1513sep: Roberto Acciaiuoli to Niccolò Capponi, Amiens, 10 September 1513 (lead 11296)
 
-Status: in progress. **Key identified, decoded, not read.** The letter is in Acciaiuoli's own cipher, the one read in `targets/acciaiuoli1513` (Gabbrielli's key no. 120, table by Andrew Aymeloglu, PR #841). All 71 cipher lines are now transcribed and decoded with that key: 12 by Claude Opus 5.5 and 59 by Claude Fable 5.2 through the API. By a hand count on the raw decode, about 495 of about 1,024 words are the key's output with nothing supplied, and about 171 more are one sign or one superscript off: about 65% of words read as sense (about 48%, 495 of 1,024, on the clean key output alone), under the 95% bar. No reading file has been built yet. The 825 px public images do not separate the superscript vowels reliably.
+Status: read, write-up pending. **Read with the known key** (Gabbrielli no. 120): 994 of 1,043 words (95.3%) are the unedited key output, counted by `check_aligned.py`; five places are unread. See "Second transcription and reading (21 Dec 2026)" at the end, which supersedes the figures, the gaps and the "not read" state in the sections before it. Those sections are kept as the record of PRs #2791 and #2994.
 
 ## The document
 
@@ -36,7 +36,7 @@ The council (*concilio*, the cardinals, "rebels and enemies of the Church") fits
 - The other 59 lines: transcribed by Claude Fable 5.2 (API, one request) from the page images and line strips, with five calibration lines and an inventory of shapes but no key values. Agreement with Opus on the seven lines both did: 0.84 on shapes, 0.71 on shapes with superscripts. Decoded with the key unchanged; a second measurement, planned and hashed before scoring, on those 59 lines (3,391 letters): S = 0.429 against 200 shuffled keys (best 0.390, median 0.243), again above every control and under the bar: not validated. The raw decode had been seen before the plan was written; neither key nor transcription was changed after.
 - Review plate AC2 (19 Dec 2026): 37 signs (three controls) of Fable's lines, one crop per shape class, answered by Brice Dudout. Two controls right; the third (S against a flat 5, already named S on plate AC1) was missed, so the four S-or-5 questions are not counted. Two questions were badly framed and two unanswered. Confirmed: *cose*, *quello* (2r L8), *cardinali*, *conosciamo*, *della*, *preservare*, *procedere*, *manderà*, *facto*. Brice saw at four places a "barred 6 or barred b" that the plate never offered: it is the b-like sign with a flagged top that Gabbrielli lists under I and key.tsv names W (= i); Fable had written it 6. With it *l'intentione*, *in mano*, *noi* and *noi siamo* are the key's output. The sign before r in *nostro*, *nostra*, *nostri* was seen as a phi (four times), not the dash-and-loop t of the key, so those words stay probable. A D with a raised 3, in no key, stands where *del* fits (2r L7).
 
-## Remaining gaps
+## Remaining gaps as of 19 Dec 2026 (superseded)
 
 - About 358 unread words (of about 1,024) - blocker: illegible (superscript 3, 4 and 5 and the tilde are not told apart at 825 px; sigma, small circle and reversed c; looped delta and round d; z with a hooked tail against 9)
 - About 171 words one sign or superscript off (among them nostro, nostra, nostri, questo, questi) - blocker: illegible (phi against the circle with a stroke; S against a flat 5 not told apart even on a review plate)
@@ -44,7 +44,7 @@ The council (*concilio*, the cardinals, "rebels and enemies of the Church") fits
 - Shapes Fable could not name ([~°], [Cu], [&], barred p) - blocker: illegible
 - No reading file yet (sentences with holes marked, translation) - blocker: workable
 
-## Escalation
+## Escalation as of 19 Dec 2026 (superseded)
 
 - [x] siblings: `acciaiuoli1513` (23 Oct 1513, same writer and place) and `pandolfini1514` share the system; key.tsv of acciaiuoli1513 applied unchanged
 - [x] clear-pages: cc. 1r, 1v and 2v clear passages read for context; c. 3r of the folder fetched, it is another letter
@@ -164,3 +164,40 @@ Checked `targets/acciaiuoli1513/` and `targets/acciaiuoli1513sep/` on `upstream/
 
 `Gemini Helium High` orchestrated by `Gemini Neon` with `KubaFracek` (PR #10): BNCF Teca download and resolution check, 2x–4x crop generation (Python/Pillow), visual glyph audit (`corrections.tsv`, `key-hand.tsv`), reproducible matched control (`score_control.py`, Python 3 + `lang/lexicons/it.json.gz`), `reading.md`, `translation_en.md`, `WORKLOG.md`, and documentation/schema updates. Prior PR #2791 work by Brice Dudout (`Claude Opus 5.5` and `Claude Fable 5.2`) and `key.tsv` by Andrew Aymeloglu (PR #841, Gabbrielli no. 120) are preserved and credited.
 
+## Second transcription and reading (21 Dec 2026, Claude Opus 5.6 for Daniel Bourdeau)
+
+Built on PR #2994 (KubaFracek), whose 61 corrections and first reading were the starting point. The 825 px images are the largest served, but 4x line crops of them do separate the superscripts.
+
+**Files.** `aligned.txt` (all signs again from the images, divided into words), `key-11296.tsv` (values added), `check_aligned.py` (decodes it, writes `literal2.txt`, counts), `reading.md`, `translation_en.md`, `blind_check.txt` and `compare_transcriptions.py` (blind second transcription), `score_aligned.py` (control).
+
+**What was wrong before.** 6 (p) had been read 8 (t); G (g) and δ (d) were merged; the tildes of 1v were missed; the word signs E^t *fare*, crossed Q *per*, plain Q *perché*, P *ogni*, V^0 *tempo*, Q^0 *però* are in Gabbrielli's key but had not been applied; the code numbers 2 *Papa*, 4 *Cristianissimo* and 20 *Svizzeri* were read as letters. Two signs are new here: π = m (campo, tempi, temporalibus, quoniam, tempus, enim, autem) and the double-barred b = bb (habbi, debba).
+
+**Two hands.** 1v L01 to L16 (*passate*) and 2v L18-19 are in the hand of the clear text, darker, with ß, ϖ, a tall h and a different G; from *Voi havete* in 1v L16 the cipher is in a second, paler hand. The letter says so itself: *parte el secretario et parte io l'habbiamo conducta a fine*. That the second hand is Acciaiuoli's own follows from that sentence; no autograph was compared.
+
+**Count** (`check_aligned.py`): 1,043 words. 994 key output; 14 where the 2-like sign is read b (Gabbrielli has two such signs, 2 = b and a z-like 2 = c; they are not told apart by shape here); 5 on a word sign proposed here (T = *sempre*, four places; F^e = *essere*, one); 24 corrected; 6 unread. The strict share, everything but the first group a hole, is 95.3%. The hole at the torn edge of 1v L21 is counted as one word though perhaps a dozen signs are gone; counted as four words the share is 95.0%.
+
+**Checks.**
+- Blind transcription: four separate agents were given the line crops and a list of shape names, without key, language, text or repository. After corrections 2,515 of 2,577 signs agreed (97.6%), counting the pairs in `EQ` of `compare_transcriptions.py` (S and flat 5, r and δ and Γ, T^s and T^5, and so on) as one shape. The comparison changed the reading: *del desiderio suo* (I had written *a cedere [el] suo*), *non faremo noi* (*[m]ai*), *et noi lo sappiamo* (*[?sempre]*), and *fructuo[s]a*, *har[à]*, *c[o]se*, *sp[i]ditione* are now marked as corrected. The agents are the same model as the transcriber, so a shared misreading of a shape would not show.
+- Control: `score_aligned.py`, the measure of `score_control.py`: S = 0.751 against 200 shuffled keys (best 0.446, median 0.348). The word signs added by sense are in the key when it is scored, but T and F^e are 5 signs of 2,572.
+- Two Latin tags come out that nothing in the method favoured: *quoniam nunc est tempus acceptabile* (cf. 2 Cor. 6:2) and *ille enim equitatu, hi autem peditatu valent*.
+- No person has checked the reading against the images.
+
+**Content.** Louis XII, through Robertet, wants the council of Pisa ended but not by an act that confesses error; he offers the Pope a blank sheet; he objects to four cardinals of Julius II's making as judges; he blames Leo X for uniting the Swiss, *già in Borgogna a danni nostri*, who wear the keys on the breast; he will not give up the castle of Milan. Acciaiuoli argues for helping the French, since only France with the Swiss could resist the Turk. The Robertet attribution of the long speech rests on the clear opening of 1v (*mi è parso leggierlo a Robertet ... replicherò quello ne respose*). The date agrees with the Swiss siege of Dijon (September 1513, from general knowledge, not looked up here).
+
+## Remaining gaps
+
+- 1v L21, torn lower edge, about a dozen signs and the two after them - blocker: illegible (paper lost)
+- 1v L10, one sign before *un simile acto* (square L, p in the key) - blocker: too-short
+- 1v L11, one joined sign between *imporre* and *[u]na* - blocker: illegible
+- 2r L07, the g between *quanti* and *e' vorrà* (a in the key) - blocker: too-short
+- 2v L18, a bare 6 after *di Salerno a* - blocker: open-codes (6 is Inghilterra in the key, but it has no comma below as the code numbers do)
+- word signs T (four places, *sempre* proposed) and F^e (*essere* proposed) - blocker: open-codes (not in Gabbrielli's key)
+
+## Escalation
+
+- [x] siblings: the key of `acciaiuoli1513`; T, F^e not found there
+- [x] clear-pages: clear passages of cc. 1v and 2v read; cc. 3r-9v of the folder looked at, all clear, no key
+- [x] known-keys: Gabbrielli no. 120, now with its word signs and code numbers
+- [x] print: as under Prior art; one web search on 21 Dec 2026 found no print of this letter; Desjardins not reopened
+- [x] key-rebuild: two sign values and three word signs added (`key-11296.tsv`)
+- [x] retry: second transcription, blind transcription, retry of every open place on zooms
