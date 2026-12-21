@@ -4,7 +4,8 @@ Translation of `N1_LETTER.md` by an AI agent (Claude Opus 5.5, 21 Dec 2026); no 
 plain type; the passages in cipher in ⟦ ⟧. Holes are kept as in the French: `[?]` an unread cipher word; a word in
 square brackets inside ⟦ ⟧ is a hole whose sense is supplied from the context, not read from the key. The marks for the
 one-digit slip rule and for words given by a gloss of the time are not repeated here (see the French). `[code]` is a
-number in the clear text that is not one of the counted runs. Names in cipher are given in English.
+number in the clear text that is not one of the counted runs. Names in cipher are given in English. The clerk uses the code for *Guerre* (war) also for *guère* (hardly); it is
+translated by the sense of each place.
 
 **0059R (folio 42)**
 
@@ -14,7 +15,7 @@ with the Court of Prussia⟧. I now have the honour to give Your Excellency an e
 "I do not see," he said, "what advantage ⟦[?] [?]⟧ could draw from ⟦[detaching] the King of Prussia⟧ from ⟦the league by a
 separate accommodation⟧. The great aim of [code: Prussia] has been ⟦to conquer Stettin and its district, and⟧ having
 ⟦[succeeded] by the fortune of war and [by] the support of a formidable alliance⟧, this Prince would never ⟦come to terms
-separately with Sweden⟧ unless he could ⟦secure the possession of his conquests⟧, a thing he is not at all sure of
+separately with Sweden⟧ unless he could ⟦secure the possession of his conquests⟧, a thing he is not entirely sure of
 obtaining ⟦by a general peace⟧. If, then, ⟦[?]⟧ were to resolve to ⟦give⟧ him ⟦[some]thing⟧, he would have to be moved to
 it by two motives: the harm he has to fear and the good he could hope for from ⟦the Court of Prussia⟧. As for the harm,"
 he said, "it could do no other than help effectively to ⟦[make easy] a [landing]⟧
@@ -24,8 +25,8 @@ he said, "it could do no other than help effectively to ⟦[make easy] a [landin
 ⟦in Scania⟧, supposing that harmony were so well established among ⟦[the] [allies] of the [north]⟧ that they seriously
 thought of carrying it out; and in that case ⟦the King of Prussia⟧, having already attained his great aim, would be too
 ⟦[miserly] to [be willing to] furnish money or troops for nothing and⟧ without gaining anything more than to be able to
-flatter a little more the hopes he has for the ⟦possession of his [conquests]⟧. And as for ⟦[the other] [allies]⟧, there is
-not ⟦[?] [?] war in⟧ and ⟦[?] [?]⟧ take ⟦[?] the King of Prussia under⟧ ⟦onerous⟧ conditions. As to the advantage that
+flatter a little more the hopes he has for the ⟦possession of his [conquests]⟧. And as for ⟦[the other] [allies]⟧, they find
+themselves ⟦[?] [?] hardly in⟧, and ⟦[?] [?]⟧ to take ⟦[?] the King of Prussia under⟧ ⟦onerous⟧ conditions. As to the advantage that
 ⟦the King of Sweden⟧ might wish to stipulate with ⟦the King of Prussia⟧ in case of an ⟦accommodation⟧, it would be the
 same, since ⟦the King of Sweden⟧ knew ⟦the Court of Prussia⟧ too well and knew that it was too ⟦cowardly to [de]clare
 in his favour⟧; and that being so, ⟦the King of Sweden would give⟧ (which would be the worst case) without gaining
@@ -36,7 +37,7 @@ state it is in, until ⟦the King of Prussia⟧ has something to ⟦fear⟧. But
 
 **0060R (folio 43)**
 
-⟦and concerted⟧: the affairs of ⟦the King of Sweden⟧ will not be ⟦[made worse] by the war⟧, since ⟦if the allies of the north⟧
+⟦and concerted⟧: the affairs of ⟦the King of Sweden⟧ will ⟦hardly⟧ be ⟦[made worse] by that⟧, since ⟦if the allies of the north⟧
 undertake ⟦this landing with an army of 100,000 men⟧ and took it into their heads ⟦to advance⟧ into the ⟦country⟧, they
 will not be able to ⟦subsist⟧ for want of ⟦magazines⟧; they would be obliged to keep ⟦to the [edge]⟧ and the ⟦border of the
 [kingdom]⟧, unable to do any other harm than ⟦to ravage Scania⟧; and if they ⟦[stayed] there with an army of 50,000

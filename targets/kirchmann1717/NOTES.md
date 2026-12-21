@@ -318,7 +318,7 @@ its own transcriber; cov/MERGE_NOTE.md changed after its stamp; and two lines of
   2026) or a look at it in Dresden. Hand-form questions 6: 0084-0088 x204 against x264 four times (P159, P164, P167,
   P174: "a bowl with a short upward hook", the clerk's 0 or a 6), 0061R x211/x214/x219 (P067) and 0062R x200/x210/x260
   (P083): one blind call each, ambiguous; a second blind call with an exemplar sheet of this clerk's 0, 6, 1 and 4 is
-  the next machine step before any of them could go to a person. [Done 20-21 Dec 2026: the four x204/x264 places IMAGE-LIMITED after a population test, P067 settled x219 by a third blind call, P083 IMAGE-LIMITED; see the final section.] Rule-bound 1: 0081L P091, where the settler reads a
+  the next machine step before any of them could go to a person. [Done 20-21 Dec 2026: the four x204/x264 places IMAGE-LIMITED after a population test, P067 given a third blind call (x219) but left open, PERSON-WORTHY, since no two blind calls agree; P083 IMAGE-LIMITED; see the final section.] Rule-bound 1: 0081L P091, where the settler reads a
   deletion ~60 (likely), which decodes like the option ~66, but rule c takes a third value only when sure. PERSON-WORTHY 1: 0087L group 56 (three blind calls,
   three values), one word.
 
@@ -335,7 +335,10 @@ second cold check, output/verify_kirchmann2_2026-12-20/NOTES.md.
   18:42:47 EST, after the 23:20:43 GMT (18:20:43 EST) stamp, and the frozen copy was not kept; the current script
   (before the change below) still gives the filed counts byte for byte. `freeze/MANIFEST_fix.sha256` is kept unchanged.
   `freeze/MANIFEST_final.sha256` (FreeTSA 21 Dec 2026 00:28:39 GMT) hashes the state with P067 settled, since reverted
-  (below); it is kept as a record. The current script and all data are hashed in `freeze/MANIFEST_final2.sha256`.
+  (below); it is kept as a record and is superseded by `freeze/MANIFEST_final2.sha256` (FreeTSA 00:52:03 GMT), which
+  hashes the current script and all data and verifies line for line. 12 lines of MANIFEST_final no longer match: the
+  3 files removed with the P067 revert and 9 changed after it (the count script, the N1 run file and count, the
+  ledgers).
 - **Two counts, both shown.** By the read bar's rules: 1,273 of 1,509 (0.844), of which 1,169 by the key alone, 97 by
   the one-digit slip rule after a look at the image (README, Conventions) and 7 only by an interlinear gloss of the time
   (sort, donneroit, une, sentimens, article, ancienne, tout). From the key alone: 1,169 of 1,509 (0.775). With 0068R:
@@ -415,6 +418,12 @@ The bar of 0.95 is out of reach on this film: if every open place that could mat
 would be 1,291 of 1,509 (0.856; 18 open places of one word each on the final count of 1,273). The gaps and their
 blockers (counts of 20-21 Dec 2026, final):
 
+- The copyist's own faults (extra or missing groups, struck numbers written plain, values one digit off that the image
+  confirms as written) - blocker: none can be supplied; this copy is the only witness of these letters.
+- One counted word rests on an assumption: 0086L run 1 *uous* counts only if the doubtful group {182|82|x82} after it
+  does not cancel the *s* (61) before it; if it is a struck 82, the word is a hole (found by the third check,
+  output/verify_kirchmann3_2026-12-21/).
+
 - N1: 69 holes of 505 cipher words - blocker: illegible: copyist's faults in the cipher (extra groups, struck numbers
   written plain, values one digit off that the image confirms as written); codes the key sheet leaves blank (137, 139,
   142, 192; DECODE image 29251 leaves 132-143 and 189-197 blank: no key material); 12 doubtful groups the blind settler
@@ -479,8 +488,9 @@ blockers (counts of 20-21 Dec 2026, final):
   - 0061R run 12 {204|x204}: struck 204.
   - 0061R run 12 {61|67}: 67 (lieu).
   - 0062R run 8 {x311|x34}: struck 311, written 3H as struck 211 is written 2H: Congres.
-- The other doubtful groups of N1 stay as `{a|b}`; 26 words that hold one of them count as read by the one-digit rule
-  (`reading/COUNT_N1.txt`), the rest are holes.
+- The other doubtful groups of N1 stay as `{a|b}` unless the blind settler of rule c settled them (20 Dec 2026, night);
+  under rule c no word that holds an unsettled one counts as read (`reading/COUNT_N1.txt`; the 18 Dec figure of 26 such
+  words by the one-digit rule is superseded).
 
 ## Files
 
