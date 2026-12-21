@@ -1,0 +1,931 @@
+{
+ "_source": "Key v7 of pandolfini1514 (21 Dec 2026, integration of PR #2947): Brice Dudout's key v6 (key_v6.json, SHA-256 a2f1c942aa90d76ec9173b6fc711b69ad50cfc1617612dca847d1133738e3a2b, unchanged) with the value table of Attila Kormos (kormos_2026-12-20/values.tsv, 20 Dec 2026) laid over it. Declared, NOT measured: no held-out test has been run on v7; the key state stays partial. Every value below is copied from values.tsv with its grade, first publisher and evidence; 'key_v6' gives the v6 value of the same sign ('–' = not in v6).",
+ "_rules": "Sign names follow frozen/LEGENDE.md with the additions in kormos_2026-12-20/README.md (Γ = h, Δ = m, A = ben, dq = b, Φ = x, J# = ss, ...). kind 'vowel': bare vowel figure or superscript; 'consonant': a consonant sign, value bare, before_vowel the value when a superscript vowel stands on it; 'word': a word sign; 'double': the sign with # (doubled consonant); 'code': a nomenclator group between points. Where a value holds two letters (c/b, v/z, cristianissimo/maesta) the reading takes the one the sense needs; bare r is d or h on c. 380v only (Γ and r not kept apart there). kormos_2026-12-20/spell.py applies this table to the transcriptions and writes decryption_<doc>.txt (unedited) and spelled_<doc>.txt.",
+ "_changes_from_v6": {
+  ".64.": "San Severino, not Santità: Gabbrielli's key no. 120 (targets/acciaiuoli1513), Aymeloglu's 190/191 calibration (190 r.11 'amico di S. Severino'), and the clear answer from Rome of 31 Oct 1514 as quoted by the contributor (Desjardins-Canestrini II, pp. 667-668; not reopened here).",
+  "A": "ben (v6: m); the small closed triangle Δ is m.",
+  "P": "ogni (v6: per; the sign for per is α).",
+  "Q^0": "però (v6: per).",
+  "r": "bare r = d, Γ = h (v6: bare r = h); on c. 380v not kept apart.",
+  "t": "bare t directly before 7 = f; t with a vowel = n + vowel, as v6.",
+  "2": "c or b (flat 2 = b, looped 2 = c: Dudout's proposal v6b; the transcription writes 2 for both); v6 bare 2 = o.",
+  "9": "v or z (z in forze, Svizero, indirizare, franzesi; v6: v).",
+  "T": "bare T = sempre (only in the letter pairs); senza is T^~ (v6 T^2).",
+  ".iij^m.": "3000 (310 D17), checked on the ASF image of c. 381r on 21 Dec 2026; the earlier reading had .uij."
+ },
+ "values": [
+  {
+   "sign": "1",
+   "kind": "vowel",
+   "value": "u",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "u"
+  },
+  {
+   "sign": "2",
+   "kind": "vowel",
+   "value": "o",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "o"
+  },
+  {
+   "sign": "3",
+   "kind": "vowel",
+   "value": "i",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "i"
+  },
+  {
+   "sign": "4",
+   "kind": "vowel",
+   "value": "e",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "e"
+  },
+  {
+   "sign": "5",
+   "kind": "vowel",
+   "value": "a",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "a"
+  },
+  {
+   "sign": "2",
+   "kind": "consonant",
+   "value": "c/b",
+   "before_vowel": "c/b",
+   "grade": "certain",
+   "first_published": "flat 2 = b: Brice Dudout, proposal v6b, 19 Nov 2026; looped 2 = c: key v6",
+   "here": "16 Dec 2026, b confirmed",
+   "key_v6": "o",
+   "evidence": "The transcription writes 2 for both shapes, so both values are allowed (KEY_V6B_PROPOSAL.md, sign2_forms.tsv). b in bono, Borbon, breve (307 L12, L7)"
+  },
+  {
+   "sign": "0",
+   "kind": "consonant",
+   "value": "c",
+   "before_vowel": "c",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "c"
+  },
+  {
+   "sign": "3",
+   "kind": "consonant",
+   "value": "a",
+   "before_vowel": "d",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "a"
+  },
+  {
+   "sign": "x",
+   "kind": "consonant",
+   "value": "l",
+   "before_vowel": "l",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "l"
+  },
+  {
+   "sign": "c",
+   "kind": "consonant",
+   "value": "l",
+   "before_vowel": "l",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "l"
+  },
+  {
+   "sign": "5",
+   "kind": "consonant",
+   "value": "m",
+   "before_vowel": "m",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "m"
+  },
+  {
+   "sign": "Δ",
+   "kind": "consonant",
+   "value": "m",
+   "before_vowel": "m",
+   "grade": "key v6",
+   "first_published": "key v6, where the sign is written A",
+   "here": "16 Dec 2026, renamed",
+   "key_v6": "–",
+   "evidence": "The small closed triangle Δ = m is a separate sign from the open A = ben. 307 L20 la i-m-presa; 309 A1 Angule-m"
+  },
+  {
+   "sign": "y",
+   "kind": "consonant",
+   "value": "n",
+   "before_vowel": "f",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "n"
+  },
+  {
+   "sign": "t",
+   "kind": "consonant",
+   "value": "f",
+   "before_vowel": "n",
+   "grade": "certain",
+   "first_published": "bare t before 7 = f: George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026; Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "n",
+   "evidence": "A crossed t directly before 7: fra, frate, franzesi, Francia, frontiere (310 passim; 322 L6 è fra). With a vowel above: n + vowel, as key v6"
+  },
+  {
+   "sign": "L",
+   "kind": "consonant",
+   "value": "p",
+   "before_vowel": "p",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "p"
+  },
+  {
+   "sign": "S",
+   "kind": "consonant",
+   "value": "qu",
+   "before_vowel": "qu",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "qu"
+  },
+  {
+   "sign": "7",
+   "kind": "consonant",
+   "value": "r",
+   "before_vowel": "r",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "r"
+  },
+  {
+   "sign": "d",
+   "kind": "consonant",
+   "value": "r",
+   "before_vowel": "r",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "r"
+  },
+  {
+   "sign": "6",
+   "kind": "consonant",
+   "value": "s",
+   "before_vowel": "p",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "s"
+  },
+  {
+   "sign": "r",
+   "kind": "consonant",
+   "value": "d",
+   "before_vowel": "s",
+   "grade": "certain",
+   "first_published": "Γ = h against bare r = d: George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026; Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "h",
+   "evidence": "Key v6 reads bare r as h. Here h is the separate sign Γ, and bare r is d. On c. 380v the two are not kept apart, so there bare r = d or h (page flag in transcription_310.txt)"
+  },
+  {
+   "sign": "8",
+   "kind": "consonant",
+   "value": "t",
+   "before_vowel": "t",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "t"
+  },
+  {
+   "sign": "Z",
+   "kind": "consonant",
+   "value": "t",
+   "before_vowel": "t",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "t"
+  },
+  {
+   "sign": "9",
+   "kind": "consonant",
+   "value": "v/z",
+   "before_vowel": "v/z",
+   "grade": "certain",
+   "first_published": "v: key v6; z: we have not checked whether others had it",
+   "here": "16 Dec 2026",
+   "key_v6": "v",
+   "evidence": "z in forze, Svizero, indirizare (322 L8), franzesi"
+  },
+  {
+   "sign": "Q",
+   "kind": "consonant",
+   "value": "e",
+   "before_vowel": "e",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "e"
+  },
+  {
+   "sign": "W",
+   "kind": "consonant",
+   "value": "i",
+   "before_vowel": "i",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "i"
+  },
+  {
+   "sign": "O",
+   "kind": "consonant",
+   "value": "o",
+   "before_vowel": "o",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "o"
+  },
+  {
+   "sign": "G",
+   "kind": "consonant",
+   "value": "g",
+   "before_vowel": "g",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "g"
+  },
+  {
+   "sign": "4",
+   "kind": "consonant",
+   "value": "g",
+   "before_vowel": "g",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "g"
+  },
+  {
+   "sign": "p",
+   "kind": "consonant",
+   "value": "u",
+   "before_vowel": "u",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "u"
+  },
+  {
+   "sign": "Γ",
+   "kind": "word",
+   "value": "h",
+   "grade": "certain",
+   "first_published": "key v6 (as bare r = h); the separate sign: George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026; Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "See bare r"
+  },
+  {
+   "sign": "D",
+   "kind": "word",
+   "value": "che",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "che"
+  },
+  {
+   "sign": "D^n",
+   "kind": "word",
+   "value": "con",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "con"
+  },
+  {
+   "sign": "D^~",
+   "kind": "word",
+   "value": "come",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "310 C9 come era; the same broken squiggle as in F^~"
+  },
+  {
+   "sign": "F",
+   "kind": "word",
+   "value": "et",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "et"
+  },
+  {
+   "sign": "M",
+   "kind": "word",
+   "value": "non",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "non"
+  },
+  {
+   "sign": "α",
+   "kind": "word",
+   "value": "per",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "per"
+  },
+  {
+   "sign": "B",
+   "kind": "word",
+   "value": "ancora",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "ancora"
+  },
+  {
+   "sign": "qu",
+   "kind": "word",
+   "value": "più",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "piu"
+  },
+  {
+   "sign": "ql",
+   "kind": "word",
+   "value": "poi",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "poi"
+  },
+  {
+   "sign": "q^oo",
+   "kind": "word",
+   "value": "poco",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 315/316 ogni giorno non poco tempo; 310 D10 qualche poco di difficultà"
+  },
+  {
+   "sign": "q^e",
+   "kind": "word",
+   "value": "pure",
+   "grade": "probable",
+   "first_published": "HDecode",
+   "here": "17 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Context: 310 A13 o pure per intractenimento"
+  },
+  {
+   "sign": "Q^0",
+   "kind": "word",
+   "value": "però",
+   "grade": "certain",
+   "first_published": "George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026 ([pero]); Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "per",
+   "evidence": "Key v6 has per. 307 L21 senza restringersi però a tempo alcuno; 310 C3 et però essere stato"
+  },
+  {
+   "sign": "v",
+   "kind": "word",
+   "value": "tanto",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "The idiom fino a tanto che: 309 B1, 311 B10"
+  },
+  {
+   "sign": "v^0",
+   "kind": "word",
+   "value": "tempo",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "307 L21 a tempo alcuno; 309 B3 al tempo assegnatoli; 322 L5 in breve tempo"
+  },
+  {
+   "sign": "R^0",
+   "kind": "word",
+   "value": "quanto",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 315/316 and 310: io per quanto possa raccorre"
+  },
+  {
+   "sign": "P",
+   "kind": "word",
+   "value": "ogni",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "per",
+   "evidence": "Key v6 has per (that sign is α). Pair 315/316 ad ogni modo, questa fama ogni dì cresce; 322 L8; 311 A2, A4; 310 A7"
+  },
+  {
+   "sign": "A",
+   "kind": "word",
+   "value": "ben",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026 (bene)",
+   "here": "16 Dec 2026",
+   "key_v6": "m",
+   "evidence": "Key v6 has A = m (here Δ). Pair 320/321 ma pensiamo ben menati; pair 330/331 se bene sua Maestà; 322 L13 se ben ci ricorda"
+  },
+  {
+   "sign": "A^~",
+   "kind": "word",
+   "value": "benché",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026 (A^e = benché)",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 320 verso L20 A^e = 321 benché; 307 L18"
+  },
+  {
+   "sign": "F^~",
+   "kind": "word",
+   "value": "essere",
+   "grade": "certain",
+   "first_published": "Andrew Aymeloglu, 21 Nov 2026, one place under F^0 (190 v.3)",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 320/321 esser; nine places in the five letters (spell.py --where F^~)"
+  },
+  {
+   "sign": "F^0",
+   "kind": "word",
+   "value": "effecto",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "effecto"
+  },
+  {
+   "sign": "T^0",
+   "kind": "word",
+   "value": "secondo",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "secondo"
+  },
+  {
+   "sign": "T^m",
+   "kind": "word",
+   "value": "Sua Maestà",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "suamaesta"
+  },
+  {
+   "sign": "T^~",
+   "kind": "word",
+   "value": "senza",
+   "grade": "key v6",
+   "first_published": "key v6, where the sign is written T^2",
+   "here": "16 Dec 2026, renamed",
+   "key_v6": "–",
+   "evidence": "Pair 320/321 sanza dubio alcuno; 307 L9, L20"
+  },
+  {
+   "sign": "T^t",
+   "kind": "word",
+   "value": "Sua Santità",
+   "grade": "certain",
+   "first_published": "Andrew Aymeloglu, 21 Nov 2026, one place under T^5/T^s (190 r.21)",
+   "here": "16 Dec 2026; proved 20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 320 verso L3 l'animo di T^t = 321 lo animo di S. S.tà; pair 330 L10 twice and L12 = 331 S. S.tà; 310 D9, 311 C3"
+  },
+  {
+   "sign": "T^x",
+   "kind": "word",
+   "value": "Sua Excellentia",
+   "grade": "probable",
+   "first_published": "HDecode",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Context: 322 L11 alcune terre che Sua Excellentia dice (the Duke of Ferrara)"
+  },
+  {
+   "sign": "T^s",
+   "kind": "word",
+   "value": "Sua Signoria",
+   "grade": "probable",
+   "first_published": "HDecode",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Context: 322 L14 crediamo che Sua Signoria ne fussi investita"
+  },
+  {
+   "sign": "L^~",
+   "kind": "word",
+   "value": "volere",
+   "grade": "key v6",
+   "first_published": "key v6, where the sign is written Ł",
+   "here": "16 Dec 2026, renamed",
+   "key_v6": "–",
+   "evidence": "volere"
+  },
+  {
+   "sign": "M^n",
+   "kind": "word",
+   "value": "nondimeno",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026 (nientedimeno)",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 320 L3 più momento M^n ce ne raportiamo = 321 nondimeno; 311 C9"
+  },
+  {
+   "sign": "Ē",
+   "kind": "word",
+   "value": "fare",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026 (E with a small t)",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 320/321 né fare alcuno fructo; 322 L10 per fare opera. A separate sign from E: the long top bar carries a second short stem"
+  },
+  {
+   "sign": "E",
+   "kind": "word",
+   "value": "forse",
+   "grade": "probable",
+   "first_published": "HDecode",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Context: 310 B8 con ordine forse ancora; 311 B11 per via forse del papa. No second stem, unlike Ē"
+  },
+  {
+   "sign": "B^1",
+   "kind": "word",
+   "value": "assai",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "20 Dec 2026; certain 21:02 CET",
+   "key_v6": "–",
+   "evidence": "Context in five places of two writers: 307 L8, 310 C4, 315 verso L6, and Acciaiuoli's 192 V15 in assai buon riposo, V16 rallargato assai el tempo. No clear copy"
+  },
+  {
+   "sign": "N",
+   "kind": "word",
+   "value": "maxime",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "310 C5; the shape N, not M, confirmed by the drawing of Attila Kormos, 20 Dec 2026"
+  },
+  {
+   "sign": "V^0",
+   "kind": "word",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "(no value)"
+  },
+  {
+   "sign": "dq",
+   "kind": "word",
+   "value": "b",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 315 bL7 di b-re-c-ta-g-na; 310 B5 su-b-missivamente, C6 u-n b-re-ve, D14 and D16 b-re-vi"
+  },
+  {
+   "sign": "Φ",
+   "kind": "word",
+   "value": "x",
+   "grade": "certain",
+   "first_published": "WAINUT, key.tsv of 666, 12-13 Nov 2026; Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "310 A5 and D9 e-x-pedit-, C4 prefi-x-o, D12 pro-x-imo, Suri-x"
+  },
+  {
+   "sign": "ff",
+   "kind": "word",
+   "value": "ff",
+   "grade": "certain",
+   "first_published": "George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "ff"
+  },
+  {
+   "sign": "J#",
+   "kind": "word",
+   "value": "ss",
+   "grade": "certain",
+   "first_published": "Brice Dudout, proposal v6b, 19 Nov 2026",
+   "here": "16 Dec 2026, confirmed",
+   "key_v6": "–",
+   "evidence": "310 A8 disse, B5 submissivamente, D8"
+  },
+  {
+   "sign": ".iij^m.",
+   "kind": "word",
+   "value": "3000",
+   "grade": "certain",
+   "first_published": "HDecode (drawing of Attila Kormos)",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "310 D17: three minims between the points, as the last three of .xxiij. in 311 B1, with a raised m. The write-up has .uij."
+  },
+  {
+   "sign": "T",
+   "kind": "word",
+   "value": "sempre",
+   "grade": "certain",
+   "first_published": "George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026",
+   "here": "16 Dec 2026",
+   "key_v6": "senza",
+   "evidence": "Pair 330/331 dicendomi sempre io mi voglio chiarire. Key v6 gives bare T as senza, which is T^~ (written T^2) here. Only in the letter pairs, not in these five letters"
+  },
+  {
+   "sign": "B^~",
+   "kind": "word",
+   "value": "altrimenti",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "B with a small mark above. Pair 330/331 se bene sua Maestà altrimenti expresse non mi habbi commesso. Only in the letter pairs, not in these five letters"
+  },
+  {
+   "sign": "4",
+   "kind": "double",
+   "value": "ll",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "ll"
+  },
+  {
+   "sign": "c",
+   "kind": "double",
+   "value": "cc",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "cc"
+  },
+  {
+   "sign": "r",
+   "kind": "double",
+   "value": "rr",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "rr"
+  },
+  {
+   "sign": "t",
+   "kind": "double",
+   "value": "tt",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "tt"
+  },
+  {
+   "sign": "6",
+   "kind": "double",
+   "value": "bb",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; George Lasry, key of 666 (targets/pandolfini1515), 25 Nov 2026 (b#)",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "322 L5 ha-bb-ia; 307 L5 potre-bb-e, L11 -re-bb-e, L15 ha-bb-ia"
+  },
+  {
+   "sign": "m",
+   "kind": "double",
+   "value": "mm",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "mm"
+  },
+  {
+   "sign": "n",
+   "kind": "double",
+   "value": "nn",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "nn"
+  },
+  {
+   "sign": "g",
+   "kind": "double",
+   "value": "gg",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "gg"
+  },
+  {
+   "sign": ".2.",
+   "kind": "code",
+   "value": "papa",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "papa"
+  },
+  {
+   "sign": ".3.",
+   "kind": "code",
+   "value": "imperadore",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "imperadore"
+  },
+  {
+   "sign": ".4.",
+   "kind": "code",
+   "value": "cristianissimo/maesta",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "cristianissimo"
+  },
+  {
+   "sign": ".5.",
+   "kind": "code",
+   "value": "cattolico",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "cattolico"
+  },
+  {
+   "sign": ".6.",
+   "kind": "code",
+   "value": "inghilterra",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "inghilterra"
+  },
+  {
+   "sign": ".16.",
+   "kind": "code",
+   "value": "fiorentini",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "16 Dec 2026",
+   "key_v6": "–",
+   "evidence": "Pair 330/331: 3^4 .16. = et de' Fiorentini (the decipherer first wrote et de V.S., struck it and wrote et de' Fiorentini); 311 C6, C11"
+  },
+  {
+   "sign": ".20.",
+   "kind": "code",
+   "value": "svizeri",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "svizeri"
+  },
+  {
+   "sign": ".22.",
+   "kind": "code",
+   "value": "lanzichenech",
+   "grade": "certain",
+   "first_published": "Brice Dudout, a guess, Nov 2026; Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026",
+   "here": "16 Dec 2026, proved",
+   "key_v6": "–",
+   "evidence": "Pair 315/316 pensa soldare qualche numero di lanzichenech"
+  },
+  {
+   "sign": ".23.",
+   "kind": "code",
+   "value": "duca di Milano",
+   "grade": "probable",
+   "first_published": "HDecode",
+   "here": "20 Dec 2026, 21:02 CET",
+   "key_v6": "–",
+   "evidence": "310 C2: the league is .3., .5., .20. and .23.; Guicciardini XII.10, Sanuto XX and CSP Spain II no. 208 name the Duke of Milan beside the Emperor, the Catholic King and the Swiss; .24. is Milano. No clear copy"
+  },
+  {
+   "sign": ".24.",
+   "kind": "code",
+   "value": "milano",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "milano"
+  },
+  {
+   "sign": ".26.",
+   "kind": "code",
+   "value": "arciduca",
+   "grade": "key v6",
+   "first_published": "Brice Dudout, key v6, 9 Nov 2026",
+   "here": "taken over",
+   "key_v6": "arciduca"
+  },
+  {
+   "sign": ".42.",
+   "kind": "code",
+   "value": "Messer Gio. Jacomo Triulcio",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "20 Dec 2026, 21:02 CET",
+   "key_v6": "–",
+   "evidence": "Pair 330 L6 si troverrà .42. quale viene di Ombrun = 331 si troverrà M. Gio. Jac.o triulcio, read on the image. Only in the letter pairs, not in these five letters"
+  },
+  {
+   "sign": ".51.",
+   "kind": "code",
+   "value": "Rubertet",
+   "grade": "certain",
+   "first_published": "Andrew Aymeloglu, 21 Nov 2026 (190/191, lines r.15, r.18, r.19)",
+   "here": "20 Dec 2026, 21:02 CET",
+   "key_v6": "–",
+   "evidence": "322 L4-L6 is repeated in clear by the Medici in Rome on 31 Oct 1514: come Robertet di già vi prediceva che gli interverrebbe il medesimo con San Severino (Desjardins-Canestrini II, pp. 667-668)"
+  },
+  {
+   "sign": ".64.",
+   "kind": "code",
+   "value": "San Severino",
+   "grade": "certain",
+   "first_published": "Gabbrielli's key no. 120 (Acciaiuoli 1512-14), transcribed by Andrew Aymeloglu, targets/acciaiuoli1513, 21 Nov 2026; Andrew Aymeloglu, 21 Nov 2026 (190 r.11, amico di S. Severino)",
+   "here": "20 Dec 2026, 21:02 CET",
+   "key_v6": "santita",
+   "evidence": "Key v6 has santita, which does not fit. The same printed letter of 31 Oct 1514, see .51."
+  },
+  {
+   "sign": ".77.",
+   "kind": "code",
+   "value": "Inghilesi",
+   "grade": "certain",
+   "first_published": "HDecode",
+   "here": "20 Dec 2026, 21:02 CET",
+   "key_v6": "–",
+   "evidence": "Pair 320 verso L20 and L21 li oratori .77. = 321 li oratori inghilesi, twice, read on the image. Gabbrielli has 78 = Spagnoli. Only in the letter pairs, not in these five letters"
+  },
+  {
+   "sign": ".xxiij.",
+   "kind": "code",
+   "value": "xxiii",
+   "grade": "certain",
+   "first_published": "–",
+   "here": "20 Dec 2026",
+   "key_v6": "–",
+   "evidence": "A number between points is a plain number (pair 338/339); 311 B1 Roma de .xxiij."
+  }
+ ]
+}

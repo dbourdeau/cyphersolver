@@ -15461,7 +15461,30 @@
    "skip": "Not on DECODE: ASF Mediceo del Principato 384 has no DECODE records for this gathering; key, transcriptions and reading are in targets/farnese1547/ (Brice Dudout)."
   },
   "pandolfini1514": {
-   "skip": "Not on DECODE: ASF Mediceo avanti il Principato LXXII has no DECODE records for these letters; keys, transcriptions and readings are in targets/pandolfini1514/ (Brice Dudout)."
+   "writeup": "https://cyphersolver.com/pandolfini1514.html",
+   "key": {
+    "file": "targets/pandolfini1514/key_v7.json",
+    "lang": "it",
+    "how": "Brice Dudout's key v6, learnt from the cipher/decipherment pairs of the time in MAP LXXII (345/346, 340/341, 342/343), with Attila Kormos's value table over it (key v7, 21 Dec 2026: values from Gabbrielli's key no. 120, DECODE R5807, from the keys of MAP CXXXVII 666 and from further pairs of the filza); declared, not measured"
+   },
+   "cite": "Transcriptions, value table and reading of 307, 309, 310, 311 and 322 by Attila Kormos (aiasz, https://aiasz.hu/history/) with AI models, issue #2902 and pull request #2947, 20-21 Dec 2026, CC BY 4.0; key v6 and the reading of 333 by Brice Dudout, pull requests #348 and #354, 9 Nov 2026",
+   "fields": {},
+   "records": {},
+   "new_records": [
+    {
+     "shelfmark": "ASF, Mediceo avanti il Principato, filza LXXII, docs. 307 (c. 369r), 309 (c. 378r), 310 (cc. 380r-381v), 311 (cc. 382r-v), 322 (c. 401r) and 333 (c. 417r)",
+     "what": "Francesco Pandolfini, Florentine orator at the French court, to Rome (322, 20 Oct 1514), to Lorenzo de' Medici (333, 27 Dec 1514; 309, 26 Feb 1515) and to the Otto di Pratica (copies 307, 16 Feb 1515; 310, 26 Feb - 2 Mar 1515; 311, 4 Mar 1515): six letters with cipher passages between clear text, no decipherment of the time found. Syllabic cipher with raised vowel figures (1-5 = u o i e a), bare vowel signs, homophones, word signs and a nomenclator between points; the same system as Acciaioli's cipher of 1512-14 (Gabbrielli no. 120, DECODE R5807). Read, 2,025 of 2,054 cipher words (98.6%), codes .48. and .17. open; key v7 declared, not measured; no person has checked the readings against the manuscript. Images: ASF MAP site, filza 72. Suggested as new DECODE records linked to R5807. HOLD: the transcriptions and readings of 307, 309, 310, 311 and 322 are Attila Kormos's contributed work (CC BY 4.0): send them only with his agreement. 333 is Brice Dudout's reading and the key rests on his v6: ask his agreement too.",
+     "transcription": [
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_307.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_309.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_310.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_311.txt",
+      "targets/pandolfini1514/kormos_2026-12-20/transcription_322.txt",
+      "targets/pandolfini1514/transcription_333.txt"
+     ],
+     "sent": false
+    }
+   ]
   },
   "flak1940": {
    "skip": "Not on DECODE: NARA RG 242 T405 roll 9 has no DECODE records for these messages; keys, transcriptions and reading are in targets/flak1940/ (Harumi-Matsuba; the message of 4 June 1940, frames 0863-0867, added by Brice Dudout)."
