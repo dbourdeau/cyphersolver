@@ -32,7 +32,7 @@
     "by": "mixed",
     "source": "Claude Opus 5.5 for Brice Dudout, 21 Dec 2026: one pass from deskewed line crops of the Gallica full-size images (Source gallica.bnf.fr / BnF), shapes labelled after Tomokiyo's table (LABELS.md). The f. 70r passage was transcribed as shapes and frozen before any decoding.",
     "image_quality": "good",
-    "notes": "Single pass by Claude Opus 5.5; a second, independent shape transcription by Claude Fable 5.2 through the API (21 Dec 2026, no key given) is compared in NOTES.md. Labels G9, B8 and 7zE added after the period decipherment was found (LABELS.md)."
+    "notes": "Single pass by Claude Opus 5.5; a second, independent shape transcription by Claude Fable 5.2 through the API (21 Dec 2026, no key given) is texts/transcription_fable.tsv (compared in NOTES.md). Labels G9, B8 and 7zE added after the period decipherment was found (LABELS.md)."
    }
   }
  ],
@@ -173,6 +173,11 @@
     "note": "transcription, key additions, two held-out tests, transcription and alignment of the decipherment of the time on f. 69r (Claude Opus 5.5 for Brice Dudout; second shape transcription by Claude Fable 5.2 through the API); the decipherment itself is the work of the secretary of the time who wrote f. 69r",
     "date": "2026-12-21",
     "source": "this folder"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 11373 (Vienna/Paris sweep of 20 Dec 2026, #2917)."
    }
   ],
   "notes": "Not 'solved' by this folder: the letter was deciphered at the time (f. 69r). Decoded, not read; two held-out tests not validated (v1 metric too permissive; v2 under the bar with z 7.96). reading_review left to the reviewer."

@@ -29,7 +29,7 @@ Two pre-registered held-out tests, neither validated (v2: score 0.612 against be
 4. **Second transcription of f. 68v/70r** by Claude Fable 5.2 (same run, shapes only): it agrees with the first on
    most signs; it reads the large 9 of l. 7 apart from the small 9 (hence G9), sees on l. 18 two barred x's where the
    first read TZ (the "Roy" of f. 69r, as on f. 74v), and differs on f. 70r l. 3 (4S a / TZ a before "mourir").
-   Its table is kept with the run (not in this folder).
+   Its table (shapes only) is texts/transcription_fable.tsv.
 
 ## Credit (unchanged, plus the secretary of f. 69r)
 
@@ -45,11 +45,12 @@ letter. Images: Source gallica.bnf.fr / BnF.
 - Letter of d'Aubeterre (signature on f. 70r, endorsement "d'Aubeterre ce 3 may"), begun on f. 68r in clear (thanks
   for a pension, a Huguenot condemned to be beheaded). Cipher: f. 68v ll. 4-18 (after "il faict son bouclier et",
   with clear words "à l'aventure", "à quoy", "m'au seroit", "auparavant") and f. 70r ll. 1-5 (after "honnorés moy tant
-  monsieur :"). f. 69r is clear text in another layout.
-- A period hand glossed about 20 signs in letters on f. 68v ll. 15-17. Nothing else is deciphered on the leaves.
+  monsieur :"). f. 69r is the decipherment of the time of all this cipher, in a secretary hand (see the update above).
+- A period hand also glossed about 20 signs in letters on f. 68v ll. 15-17.
 - Prior art (21 Dec 2026): catalogue 11373 and PR #2917 (no decipherment), Tomokiyo (table, no reading), gh search
   of PRs and issues for "aubeterre", "11373", "15568" (only the Matignon and Hautefort targets, other folios); no
-  DECODE record (catalogue vetting). Not read elsewhere as far as found.
+  DECODE record (catalogue vetting). The only decipherment found is the one of the time on f. 69r; no modern reading of
+  this letter was found (not a guarantee that none exists).
 
 ## Method and test
 
@@ -64,36 +65,45 @@ letter. Images: Source gallica.bnf.fr / BnF.
    keys then cover 79% of the letters on average, so the margin of 0.30 was out of reach whatever the key. The run is
    reported as failed; the passage is burnt. A future test should use min_word 4 or a group/char metric against a
    plaintext (fr. 15566 f. 74, deciphered, is the natural reference).
-5. After the run, f. 70r decodes to French nobody had seen before ("de me randre esclaircy de sa voulonté ... je ne
-   vouldrois ... à luy desplût"), and the two values added on f. 68v only (7 = c, 9 = y) give "esclaircy" there.
-   That is a sense check, not a measurement.
+5. After the run, f. 70r decoded to French that we had not seen before ("de me randre esclaircy de sa voulonté ... je ne
+   vouldrois ... à luy desplût"), and the two values added on f. 68v only (7 = c, 9 = y) gave "esclaircy" there. That
+   was a sense check, not a measurement. The same day f. 69r showed that the passage was already known: it reads "de me
+   randre esclaircy de sa volonté ... je ne vouldrois chose qui luy desplust".
 
 ## Reading
 
-See texts/reading.md (French, marks {probable}, [?] unresolved; English sense). Counts: 49 sure, 6 probable
-({Prince}, {ville}, {volontiers}, {faillir}, {randre}, {voulonté}), 0 restored, about 22 unresolved, of about 77 words.
+See texts/reading.md: the decode aligned line by line with the decipherment of the time (f. 69r), plus an English
+sense. The counts of the first version (49 sure, 6 probable, 22 unresolved of about 77 words, "read in part") were made
+by sense before f. 69r was found and are withdrawn: with the contemporary text at hand they no longer measure a
+reading. The state is "decoded, not read" (profile.json); the count of signs still without a value is under Remaining
+gaps.
 
 ## Transcription doubts
 
-- One pass only, no blind second transcription. Doubtful shapes, to put on a plate: 9 vs 9S vs Tomokiyo's b/g
-  (f. 68v ll. 7, 8, 17; f. 70r l. 2); ∂ (DL, l) vs δ (DO, o) on f. 68v l. 13 and f. 70r ll. 2-3; X8 (f. 68v l. 11,
-  f. 70r l. 4); the blot after "mon" (f. 68v l. 4); "1" glossed i in "faillir" (f. 68v l. 17); small "a" (f. 70r l. 3)
-  vs OS; 4 written like A (f. 70r l. 5). Checks done: enlarged crops of each, decoded text; no independent
-  transcription exists.
+- Two passes: the first by Claude Opus 5.5 (texts/transcription.txt), the second independent by Claude Fable 5.2 through
+  the API (texts/transcription_fable.tsv, shapes only, no key). They agree on most signs; the open points are the
+  ones in the update above (large vs small 9; f. 68v l. 18; f. 70r l. 3). Other doubtful shapes: ∂ (DL, l) vs δ (DO,
+  o) on f. 68v l. 13 and f. 70r ll. 2-3; X8 (f. 68v l. 11, f. 70r l. 4; Fable also reads the blot of f. 68v l. 4 as X8);
+  "1" glossed i in "faillir" (f. 68v l. 17); 4 written like A (f. 70r l. 5). No third pass was made.
 
 ## Remaining gaps
 
-- f. 68v l. 18 (about 15 signs): open-codes — no French with the key.
-- Signs 7z, X8, UU, c, M, a, EQ: open-codes — one or two occurrences each.
-- f. 68v ll. 15-17 around the glosses and the struck-out signs of l. 16: workable — second transcription needed.
-- Sign XX (barred X): workable — sense wants l/ol.
+- f. 68v l. 18 ("que le Roy le trouvast bon" on f. 69r): the two transcriptions differ on most of its signs (Fable sees
+  barred x's where the first pass read TZ, and an f); values for it are not settled.
+- Signs B8, 7zE, EQ, a (and the sign before it, "car pour"), the 4 standing for "Mais", f in "bon": one or two
+  occurrences each; f. 69r gives the words, not the signs. (7z, X8, UU, c, M and XX are settled from f. 69r, never
+  measured.)
+- f. 68v ll. 13-16 around the glosses and the struck-out signs of l. 16: the two transcriptions differ and f. 69r is
+  hard to read there.
+- f. 70r l. 3 (4S a vs TZ a before "mourir"): second look at the image.
 
 ## Escalation
 
 - [x] Published key applied (Tomokiyo).
 - [x] Period glosses used (f. 68v ll. 15-17).
-- [x] One pre-registered held-out test (failed at the margin, see above).
-- [ ] Sister letter fr. 15566 f. 74 (deciphered, same cipher per Tomokiyo): not yet used; it can fix 7z/X8/M and
-      give a plaintext reference for a v2 test.
+- [x] Pre-registered held-out tests (v1 and v2, neither validated, see above).
+- [x] Sister letter fr. 15566 f. 74v used (test v2).
+- [x] Second blind transcription of f. 68v / f. 70r (Fable 5.2, texts/transcription_fable.tsv).
+- [x] Decipherment of the time (f. 69r) found, transcribed and aligned.
 - [ ] Tomokiyo's source letter fr. 15567 ff. 71-72: not re-read here.
-- [ ] Second blind transcription of the doubtful signs (plate listed above).
+- [ ] A reader other than the author to read the decode against f. 69r (reading_review is left to the reviewer).
