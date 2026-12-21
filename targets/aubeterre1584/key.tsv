@@ -1,0 +1,54 @@
+# Aubeterre's cipher, key v1 (frozen before the held-out measurement).
+# Columns: shape label <TAB> value <TAB> source. Labels are described in ../LABELS.md.
+# Source "Tomokiyo" = S. Tomokiyo's reconstructed table "Aubeterre's Cipher" (Cryptiana, henryiii.htm, from BnF fr. 15567 f. 71).
+# Source "DEV" = established on f. 68v only (contemporary interlinear glosses on ll. 15-17, or reading by sense). Nothing from f. 70r.
+# Source "f. 69r" (added 21 Dec 2026, AFTER both held-out tests): the decipherment of the time on f. 69r of the same volume, which
+# renders the cipher of f. 68v and f. 70r in full (texts/contemporary_f69r.txt). These values were not in key_v1 and were never measured.
+OS	a	Tomokiyo (a, 1st form)
+CA	a	Tomokiyo (a, caret)
+4	a	Tomokiyo (a, 4-form)
+HS	a	Tomokiyo (a, crossed 4, cursive) ; DEV gloss "a" on f. 68v l. 15
+CB	c	Tomokiyo (c)
+7	c	DEV f. 68v l. 11 "sain7t" (Sainct); not in Tomokiyo
+TD	d	Tomokiyo (d, three dots; often written as two)
+3	d	Tomokiyo (d)
+PI	e	Tomokiyo (e, pi with cap)
+x	e	Tomokiyo (e, x)
+D	e	Tomokiyo (e, triangle) ; DEV gloss "e" l. 15
+9S	f	DEV gloss "f" f. 68v l. 17 (9-shape with crossbar); column f empty in Tomokiyo
+T	i	Tomokiyo (i, inverted T)
+w	i	Tomokiyo (i, omega) ; DEV gloss l. 17
+E	i	Tomokiyo (i, epsilon) ; DEV gloss l. 17
+DL	l	Tomokiyo (l, curl-d) ; DEV gloss l. 17
+k	l	Tomokiyo (l, k) ; DEV gloss l. 17
+TO	m	Tomokiyo (m, cross over o)
+8	m	Tomokiyo (m, 8; also written 8 with a cross on top)
+o	n	Tomokiyo (n, o)
+Z7	n	Tomokiyo (n, 3 over 7) ; DEV gloss "n" l. 17
+R	o	Tomokiyo (o, r-like)
+DO	o	Tomokiyo (o, delta with long stroke)
+PH	p	Tomokiyo (p, phi/box)
+Y4	p	Tomokiyo (p, ch-shape) ; DEV "presques", "parvenir"
+Q	q	Tomokiyo (q, three bars)
+1	r	Tomokiyo (r) ; DEV gloss "r" l. 16
+m	r	Tomokiyo (r, m-shape) ; DEV gloss "r" l. 16
+S	s	Tomokiyo (s, looped) ; DEV gloss "s" l. 15
+PW	s	Tomokiyo (s, pi-omega) ; DEV gloss "s" l. 15
+TZ	t	Tomokiyo (t, crossed z)
+4S	t	Tomokiyo (t, 4 with crossed stem) ; DEV "metrois", "trouuer"
+H	u	Tomokiyo (u, two-barred #)
+LZ	u	Tomokiyo (u, l+3) ; DEV "monsieur"
+OO	u	Tomokiyo (u, sigma-o) ; DEV "trouuer", "parvenir"
+MU	y	Tomokiyo (y, underlined m) ; DEV "luy"
+9	y	DEV f. 68v l. 8 "mo9en" (moyen); Tomokiyo's b and g are drawn as g/9 - this small 9 is read y here
+NUL		Tomokiyo (null)
+BAR		DEV: vertical stroke between words, read as a null
+LA	la	Tomokiyo (la)
+Z	il	Tomokiyo (il)
+G9	b	f. 69r 'bien' (f. 68v l. 7, large open 9 = Tomokiyo's b drawn as g; the small 9 stays y)
+c	n	f. 69r 'bien' (f. 68v l. 7)
+UU	pou	f. 69r 'pourrois' (f. 68v l. 6: UU-r-o-i-s); one occurrence
+M	le	f. 69r 'me randre le plus fort' (f. 68v l. 10) and 'le Roy le trouvast' (l. 18, twice)
+X8	ville	f. 69r 'dans la ville de St Jehan' (f. 68v l. 11); the blotted sign of f. 70r l. 4 is labelled B8 apart
+XX	l	f. 69r 'volontiers' (f. 68v l. 13) and 'volonté' (f. 70r l. 3)
+7z	prince	f. 69r 'prince de Condé' (f. 68v l. 5: 7z CB = 'prince de C[ondé]'); the 7z-like sign closing f. 70r is labelled 7zE apart (no counterpart: null or closing mark)
