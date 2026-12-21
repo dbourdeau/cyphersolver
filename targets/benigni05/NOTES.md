@@ -1,7 +1,30 @@
 # An unsigned Hungarian letter in figures, about Thököly's marriage (Sibiu, Benigni_05; DECODE R4944)
 
 Status: read in part. 48 of 52 cipher words by the strict count (92.3%). Catalogue 11321. Every figure has a value and every word is understood; the four holes are three slips of the writer and one figure used once, and nothing here can lift them.
-Key state: recovered from the ciphertext alone. 33 figures for 21 letters, one to five figures a letter; no nulls or code words.
+Key state: recovered from the ciphertext alone. 33 figures for 23 letters (ö and ü counted apart), one to four figures a letter; no nulls or code words.
+
+## How the cipher works
+Figures stand for single letters, one figure (up to 90) for one letter; the sign *m* is used as a figure too. Common letters have several figures to choose from: *e* is 3, 88 or m, and *a* is 19, 20 or 40, so that counting the commonest figure does not give the letter away. Most have only one: *t* is always 2.
+
+Two things mislead. The figures run on with no gap between words, so the reader must find where each word ends. And ordinary Hungarian stands between the figures, so half a sentence is open and half hidden. Names are cut to initials.
+
+The start of page G, checked on the photograph (words in brackets are in clear; one struck figure is left out):
+
+| figures | (V. ugy hallom) | 90 3 2 | 88 50 m 83 | 3 11 7 m 83 2 | (akar) | 5 15 30 20 60 25 6 |
+|---|---|---|---|---|---|---|
+| letters | | k e t | e z e r | e m b e r t | | f o g a d n i |
+| English | V., so I hear, | two | thousand | men | wants | to hire |
+
+## What was happening
+We do not know who wrote this slip, to whom, or when. The one full name in it is Thököly ("Tököli").
+
+Imre Thököly was the young leader of the Hungarian exiles whose army Transylvania had sheltered. He dealt with Vienna and with the Turks at once, and often broke his agreements with Prince Apafi [1]. In 1679 he was offered the hand of Ilona Zrínyi [2]; the same history treats him as her husband in its account of 1682 [3].
+
+The writer passes on a rumour that "R." would have his daughter marry Thököly. That suggests a time when he was still unmarried, but this is our inference. The rest is private news: "V." is said to want two thousand men, "P." has died, and the reader should take care not to be made a fool of.
+
+The slip adds a rumour, not an event. The initials are not explained, and we have not tried to guess the people behind them.
+
+[1] *History of Transylvania* II (Ágnes R. Várkonyi), pp. 2-352 to 2-354, https://mek.oszk.hu/03400/03407/html/244.html. [2] The same, p. 2-353. [3] The same, p. 2-357.
 
 ## What did not go to plan (read first)
 - **The first solver failed its plants.** The annealer that read ebeni1662 (letter model only) returned 20-34% of the letters on made-up ciphers of this size, because it let too many figures share a letter. A term for how the signs divide among the letters was added (`solver/ann2.c`), and the plants were run again before its result on the letter was used.
@@ -12,7 +35,7 @@ Key state: recovered from the ciphertext alone. 33 figures for 21 letters, one t
 ## Document
 Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05; DECODE record 4944, two photographs (28671 = page G here, 28672 = page H). A small slip written on both sides, 304 figures with clear Hungarian words between them. Neither writer nor recipient is named. Page H opens with the receipt of a note and is taken as the first side.
 
-**Catalogue correction.** The entry dates the letter c. 1681 from a blue archive slip in the photograph. That slip describes another document: a sultan's firman of 20-29 April 1681 to the beylerbey of Eger about Prince Apafi. The letter has no date. It speaks of a rumour that R. would marry his daughter to Thököly, which fits a time before Thököly married Ilona Zrínyi in June 1682.
+**Catalogue correction.** The entry dates the letter c. 1681 from a blue archive slip in the photograph. That slip describes another document: a sultan's firman of 20-29 April 1681 to the beylerbey of Eger about Prince Apafi. The letter has no date. It speaks of a rumour that R. would marry his daughter to Thököly, which suggests a time before his marriage to Ilona Zrínyi (see "What was happening").
 
 ## How the key was found
 1. Letter model from *Régi magyar levelestár* (MEK 06208), as in `targets/ebeni1662`, with most spaces taken out to match a cipher without word division.
@@ -60,5 +83,6 @@ No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none.
 ## Sources and credits
 - Photographs: DECODE database (de-crypt.org), record 4944, from the Romanian National Archives, Sibiu. Not included here.
 - Letter model: *Régi magyar levelestár, XVI-XVII. század*, https://mek.oszk.hu/06200/06208/ (text not included). The scripts in `solver/` expect the model files made by `targets/ebeni1662/solver/buildlm.py`.
+- *History of Transylvania* II, From 1606 to 1830, chapter VI by Ágnes R. Várkonyi (English edition online, Hungarian Electronic Library), https://mek.oszk.hu/03400/03407/.
 - Catalogue entry 11321 and its vetting: Daniel Bourdeau, 18 Dec 2026.
 - Work by Andrew Beling with AI agents (Claude Opus 5.6), 21 Dec 2026. A second AI agent (Claude Opus 5.5) recounted the words with its own script: the same 48 of 52. No person has checked the transcription, key or reading yet.

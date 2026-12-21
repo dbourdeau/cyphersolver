@@ -3,6 +3,31 @@
 Status: read. 720 of 740 cipher words by the strict count (97.3%): R4947 231 of 241 (95.9%), R4945 348 of 357 (97.5%), R4946 141 of 142 (99.3%). Catalogue 11319.
 Key state: recovered from the ciphertext alone. 26 signs, one for each letter (one sign for gy); no nulls, no code words, word division kept.
 
+## How the cipher works
+Each letter of the alphabet has one sign of its own, and it never changes. The words are kept apart as in ordinary writing. There are no signs for whole names, and none that mean nothing.
+
+The trap is that many signs look like letters or figures but stand for something else: what looks like *h* is v, *a* is h, *d* is n, and 7 is a. A short bar makes a different letter: *d* is n but barred *d* is i; 7 is a but barred 7 is g. A reader who misses a bar gets a wrong word. Hungarian *gy* has a sign of its own in Ebeni's two letters; Simon Kemény writes it with two signs, g and y.
+
+The first five words of R4947, checked on the photograph. The signs are given by their labels in `SIGNS.tsv` (E is the barred t, J the barred 7, q the g with a crossed tail):
+
+| signs | 8 q 8 E | 8 O 8 d D | m y 7 g | h p n n 8 g | c 8 J 4 8 f g 8 q |
+|---|---|---|---|---|---|
+| letters | e d e s | e b e n i | u r a m | v ö t t e m | k e g y e l m e d |
+| English | dear | Ebeni | my lord | I have received | your lordship('s) |
+
+The next word, *levelet*, is "letter": "My dear lord Ebeni, I have received your lordship's letter."
+
+## What was happening
+Transylvania lay between the Ottoman and Habsburg empires. Prince János Kemény, who had looked to the Emperor for help, fell in battle on 23 January 1662 [1]. Mihály Apafi, the Ottomans' choice, was now prince. Kemény's followers met at Aranyosmeggyes and chose Simon Kemény as leader; Vienna sent six thousand men to hold the fortresses it occupied. In late April Apafi had to join Mehmed Küçük's siege of Kolozsvár. In May the party asked the Emperor to drive the Turks out or, if he made peace, to have them restored [2].
+
+Simon was the late prince's son [3]. Ebeni signed in February 1662 as captain of Szamosújvár, and Dénes Bánffy as count of Doboka [4].
+
+The letters show this from inside. On 27 May Simon says it is not his fault that help has not come, and that he has an envoy with the Emperor. On 14 June Ebeni writes of offers from Apafi and doubts that the Germans will hold Kolozsvár.
+
+Not known: who carried the letters, whether they arrived, and how they came to Sibiu. That "Bánffy" is Dénes is our inference.
+
+[1] *History of Transylvania* II (Ágnes R. Várkonyi), p. 2-242, https://mek.oszk.hu/03400/03407/html/224.html. [2] The same, pp. 2-244 to 2-247, https://mek.oszk.hu/03400/03407/html/225.html. [3] *Erdélyi országgyűlési emlékek* XIII, p. 12. [4] The same, p. 95.
+
 ## What did not go to plan (read first)
 - **The second transcription covers only part of the letters.** One reader made the full transcription. After the package was built, a second AI reader that had not made it transcribed 25 lines on four pages without seeing it: the postscript of R4945, the postscript and first four lines of R4946, and page 2 of R4947. It worked from the first reader's flattened photographs and sign chart. The two agree on 749 of 806 signs (92.9%). Of the 43 places where they differ, enlargements bore out the first reader at 30 and the second at one (C02, corrected). Twelve stay doubtful; at most four counted words would be lost if all went against this reading. They are listed under `## Transcription doubts`. The other pages have one reader only.
 - **The first reader was not blind to the language.** A modern pencil gloss, "Edes Ebenyi uram", stands over the first three words of R4947 and gives ten letters away, and many words can be recognised while the signs are being copied. The transcription was written by shape label (`SIGNS.tsv`), but the reader knew what many words said.
@@ -42,7 +67,7 @@ After Prince János Kemény was killed in January 1662, his son Simon led what w
 **People.** The Bánffy of R4945 is taken to be Dénes Bánffy: the cover reads "Banfi Dienes" or "Dijenes", and the September letter spells him "Dienes". "Bánya" is taken to be Nagybánya. "Medgyes" is taken to be Aranyosmeggyes in Szatmár, not the Saxon town: the Kemény party met there and chose Simon Kemény as its leader there on 29 March 1662 (*Erdélyi országgyűlési emlékek* XIII, ed. Sándor Szilágyi, 1888, pp. 12, 20, 137). "The bishop" is taken to be Ferenc Szentgyörgyi, bishop of Vác and the Emperor's envoy, who went into Transylvania without warning at the start of June, came to Apafi's camp on 6 June and wrote from the camp before Kolozsvár on 14 June, the day of Ebeni's two letters (the same, pp. 13, 23, 26, 169). László Rhédey and one Keresztessy were among Apafi's closest men there (p. 26). Ferenc Rhédey wrote to Dénes Bánffy on 15 May 1662 urging him to go over to Apafi (pp. 143-145); this suits "good lord Rhédey" in R4945 and supports Bánffy as its recipient. "Oprat" and "Jonak" are not identified.
 
 ## Who read them before
-A modern hand, not identified, wrote in pencil on the originals: "Edes Ebenyi uram" over the first signs of R4947, a date "1662-1663", and "Ebeni István levele" and "Ebeni István írta" on the others. That reader had at least the greeting and the signatures. No full reading or edition was found: the catalogue vetting of 18 Dec 2026, two web searches, and Benedek Láng's *Real Life Cryptology* (2018), whose appendix lists cipher letters between Teleki and Ebeni, Simon Kemény and Bánffy in *Teleki Mihály levelezése* but none from the Benigni collection. *Erdélyi országgyűlési emlékek* XIII (1661-1664) was searched in full, by names and by phrases of the letters, and does not print them. **Teleki Mihály levelezése II (1661-1663) has not been opened:** no free copy was found, and HathiTrust answered with a bot check. Until it is, whether these letters are new is not settled.
+A modern hand, not identified, wrote in pencil on the originals: "Edes Ebenyi uram" over the first signs of R4947, a date "1662-1663", and "Ebeni István levele" and "Ebeni István írta" on the others. That reader had at least the greeting and the signatures. No full reading or edition was found: the catalogue vetting of 18 Dec 2026, two web searches, and Benedek Láng's *Real Life Cryptology* (2018), whose appendix lists cipher letters between Teleki and Ebeni, Simon Kemény and Bánffy in *Teleki Mihály levelezése* but none from the Benigni collection. *Erdélyi országgyűlési emlékek* XIII (1661-1664) was searched in full, by names and by phrases of the letters, and does not print them. **Teleki Mihály levelezése II (1661-1663) has not been opened:** no free copy was found, and HathiTrust answered with a bot check. That volume does print another letter by Ebeni, to Teleki, written from Szamosújvár in September 1662 (no. 262, pp. 350-352; reprinted as no. 211 of *Régi magyar levelestár*, https://mek.oszk.hu/06200/06208/html/rml5211.html, which heads it 20 September but gives 10 September in the text). So it is the volume to check. Until it is, whether these letters are new is not settled.
 
 ## Conventions
 Readings keep the spelling the key gives (z for sz, cz for cs, i for j, no long vowels). A stands where the standard language has o in several words of R4947 (azak, gyalagok); it is left as written. `count_words.py` counts every cipher word with a bracket as a hole; clear words are not counted. `decrypt.py` writes the unedited output, `replay.py` checks the readings against it.
@@ -104,5 +129,6 @@ Readings keep the spelling the key gives (z for sz, cz for cs, i for j, no long 
 - Letter model: *Régi magyar levelestár, XVI-XVII. század*, ed. Emil Hargittay, Hungarian Electronic Library, https://mek.oszk.hu/06200/06208/.
 - Benedek Láng, *Real Life Cryptology: Ciphers and Secrets in Early Modern Hungary* (Amsterdam University Press, 2018), open access.
 - *Erdélyi országgyűlési emlékek* XIII, ed. Sándor Szilágyi (Budapest, 1888), https://real-eod.mtak.hu/2898/.
+- *History of Transylvania* II, From 1606 to 1830, chapter VI by Ágnes R. Várkonyi (English edition online, Hungarian Electronic Library), https://mek.oszk.hu/03400/03407/.
 - Catalogue entry 11319 and its vetting: Daniel Bourdeau, 18 Dec 2026.
 - Work by Andrew Beling with AI agents (Claude Opus 5.6), 21 Dec 2026. A second AI agent (Claude Opus 5.5) made the partial blind transcription, recounted the words with its own scripts and reran the held-out test. No person has checked the transcription, key or readings yet.
