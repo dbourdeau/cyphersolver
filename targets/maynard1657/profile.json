@@ -82,7 +82,7 @@
    "Anthropic Claude Opus 5.5 (checked the numbers and letters against Birch, name test, this folder)"
   ],
   "first_date": "2026-12-18",
-  "last_date": "2026-12-18"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -112,6 +112,15 @@
    ],
    "what": "control.py: of 172 English male given names of the period, only Nathaniel fits the pattern (9 letters, 1st = 6th, 2nd = 5th, 8th = e, no b, u, c, r).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "After D. Bourdeau's review: all of Maynard's letters in Birch VI-VII found on British History Online read for code numbers; only 29 Jan 1657 (VI pp. 4-5) has any (158, 160, 282), consistent with 158 = Cadiz but not settling it and giving no letter numbers. DECODE and Tomokiyo checked. Count unchanged.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -155,7 +164,7 @@
    {
     "item": "The code number 158 (Cadiz)",
     "blocker": "too-short",
-    "detail": "occurs once; inferred from Maynard's later letters and the context, not printed as an equivalence."
+    "detail": "it occurs once in this letter and twice in Maynard's letter of 29 Jan 1657, never next to its meaning; inferred from context."
    },
    {
     "item": "The given name Nathaniel",
