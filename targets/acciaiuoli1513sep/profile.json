@@ -60,7 +60,7 @@
    "present": true
   },
   "key_order": "unknown",
-  "sibling_key": "acciaiuoli1513 key.tsv (Gabbrielli's key no. 120 for Acciaioli), applied unchanged; extra shapes of this hand in key-hand.tsv."
+  "sibling_key": "acciaiuoli1513 key.tsv (Gabbrielli's key no. 120 for Acciaioli), applied unchanged; extra shapes of this hand in key-hand.tsv, further values in key-11296.tsv."
  },
  "conditions": {
   "prior_solution": {
@@ -142,7 +142,7 @@
   },
   {
    "kind": "transcription",
-   "what": "All cipher lines transcribed again on 4x line crops and divided into words (aligned.txt). p/t, g/d and the tildes separated; Gabbrielli word signs (fare, per, perché, ogni, tempo, però) and code numbers 2, 4, 20 applied; pi-like sign = m and double-barred b = bb found.",
+   "what": "All cipher lines transcribed again on 4x line crops and divided into words (aligned.txt). p/t, g/d and the tildes separated; Gabbrielli word signs (fare, per, perché, ogni, tempo, però) and code numbers 2, 4, 20 applied; pi-like sign = m found, and the double-barred b taken as Gabbrielli's bb.",
    "result": "worked",
    "date": "2026-12-21"
   },
@@ -163,22 +163,20 @@
    "what": "Reading review by a separate agent (grade A) and key replay (docs/_replay.py: 1,016 of 1,042 words as the key files give them, 22 marked, 0 unmarked). Corrected from it: subito, posiamo, si giudica resti, 6 = Inghilterra, clear-text words and four translation passages.",
    "result": "worked",
    "date": "2026-12-21"
-  }
+  },
+  {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 2552 tokens, 129 types, it-cinquecento order 4: reading -1.961 per letter; random keys -3.483 (z 11.7); key annealed onto shuffled ciphertext best -2.594 (mean -2.606, z 52.4); annealer on the real text -2.399. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-21", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 2552, "types": 129, "tokens_per_type": 19.78, "score": -1.961, "nulls": {"random keys": {"n": 200, "mean": -3.483, "sd": 0.13, "max": -3.2, "z": 11.7, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.606, "sd": 0.012, "max": -2.594, "z": 52.4, "p": 0.1429}}, "power": -2.399, "verdict": "pass", "notes": "claimed per-occurrence score -1.961; polyphony 0.0; 21 unread tokens left out; annealer on the real text from random keys reached -2.399"}, 
   "class": "read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; key-hand.tsv adds only shapes of this hand from Gabbrielli's alphabet and key.tsv (plus gallows = h).",
+  "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; key-hand.tsv adds shapes of this hand from Gabbrielli's alphabet and key.tsv (plus gallows = h); key-11296.tsv adds his word signs and code numbers, and values fixed on this letter by sense: m, Sua Santità and the proposals sempre and essere.",
   "first_break": false,
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "verification": [
-   "matched control",
-   "key confirms"
-  ],
+  "verification": ["matched control", "key confirms", "statistical test"],
   "provenance": "mixed",
   "credits": [
    {
