@@ -1675,7 +1675,7 @@ PAGES = [
          rights='Archivio di Stato di Firenze, Mediceo avanti il Principato XLIX 223, c. 362r (crop; reuse terms not checked); key and reading by Andrew Beling with AI agents'),
     dict(slug='martelli1496', label='Martelli to Bonsi 1496', year='15 October 1496', footer_date='December 2026', y=1496.79, place='Rome', st='partial', stt='key from the ciphertext &middot; partial',
          title='Carlo Martelli to Domenico Bonsi, Rome, 15 October 1496',
-         blurb='A letter from Rome to Domenico Bonsi, nearly all in a sign cipher without word division. Two keys were recovered independently, one from the ciphertext alone and one (Brice Dudout) from a decipherment written at the time under a sibling letter, and they agree. 179 of 181 cipher words are read; two words and a few signs stay open, and no person has reviewed the reading.',
+         blurb='A letter from Rome to Domenico Bonsi, nearly all in a sign cipher without word division. Two keys were recovered, one from the ciphertext alone and one (Brice Dudout) from a decipherment written at the time under a sibling letter, and they agree on 27 of 33 values. 179 of 181 cipher words are read; two words and a few signs stay open, and no person has reviewed the reading.',
          quote='pareua alli amici uostri di qua che uoi doue[ss]i tenere praticha s[e]greta a napoli &hellip; liuorno e perso',
          rights='Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, via the BNCF Teca viewer'),
     dict(slug='siena18', label='Siena no. 18, Maximilian I 1496', year='November 1496', y=1496.87, place='Maximilian I (Pisa) &harr; the orators of Siena', st='solved', stt='key from the ciphertext',

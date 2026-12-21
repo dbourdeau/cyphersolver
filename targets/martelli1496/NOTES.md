@@ -1,9 +1,10 @@
 # martelli1496: Carlo Martelli to Domenico Bonsi, Rome, 1496 (catalogue 11297; leads 11350-11353)
 
-Status: read in part, open avenues (21 Dec 2026). Two keys were recovered independently and agree. Brice Dudout's
+Status: read in part, open avenues (21 Dec 2026). Two keys were recovered, neither side seeing the other's, and they largely agree. Brice Dudout's
 (PR #2926) comes from the decipherment of the time on c. 64r and the glosses on c. 54r and passed one pre-registered
 held-out test on lines L12-L15 of c. 62r. Daniel Bourdeau's session recovered one from the ciphertext of c. 62r alone
-(20 Dec 2026, unpushed until the 22nd), without that plaintext. 28 of the 33 values of `key.tsv` are the values of
+(20 Dec 2026, unpushed until merged), building no value from that plaintext, though the session had read it before its
+later corrections. 27 of the 33 values of `key.tsv` are the values of
 `key_ct.tsv`. The reading of c. 62r is from the second: 179 of 181 cipher words (`python docs/_replay.py martelli1496`:
 166 as the key gives them, 13 with marked emendations, 2 unread; counted line by line, 176 of 178 with three line-split
 words joined). Under the read bar because signs are still open, not for coverage. The reading is the model's, graded B
@@ -174,27 +175,38 @@ session; the models were Claude Fable 5.2, Sonnet 5.5 and Opus 5.5 in turn.
    "del papa" do here: the same sign stands for b and d in this transcription. The sibling runs with the final key:
    "de lo imperadore", "secreta molto", "e uenuto a ...", "del re".
 
-## The two keys compared (22 Dec 2026)
+## The two keys compared (21 Dec 2026)
 
-`key.tsv` (Dudout, pass B / pass C codes) and `key_ct.tsv` (Bourdeau's session, its own codes) were made without
-sight of each other. Matched by the shapes each file describes (this session's matching, not checked by a person), 28 of the 33 values of `key.tsv` are the same in
-`key_ct.tsv`: h, c (in ch), o (two signs), l, e (three signs), p (two signs), a (three signs), u (two signs), n, d, t,
-s, i (three signs), m, r (two signs), g, f, b. They differ on four signs:
+Neither side saw the other's key. They are not fully independent in other ways: the ciphertext-only session had seen
+the pass B transcription of issue #2794 (steps 4 and 10) and had read the clear of c. 64r before its sense
+corrections (steps 5, 8, 9), and Brice Dudout's route to c. 64r came from this project's Ginori Conti sweep.
 
-- the joined o-o: t in `key.tsv` (Fabritio, benefitii), c in `key_ct.tsv` (Fabricio, beneficii, credenca, ualenca,
-  oficii). Both spell the same words; c fits all five, t fits three.
-- the q with a 3-shaped curl: ri in `key.tsv` (marked weak), double s in `key_ct.tsv` (essendo, auesse, chalassi,
-  adosso, douessi).
+`key.tsv` (Dudout, pass B / pass C codes, 33 values) and `key_ct.tsv` (own codes) were matched by aligning the two
+transcriptions of c. 62r line by line, first by this session and then by a separate review agent, whose count stands:
+27 of the 33 values agree (U, d, K, H, 8, q, L, b, +, a, w, W, M, i, o, e, f, J, n, x, 3, D, C, c, F, T, Q of
+`key.tsv`). T = e and Q = r, both among them, were set in `key.tsv` after the held-out measurement; against the frozen
+32-value key (`frozen/cle64r/KEY.tsv`) the agreement is 25. Five values differ:
+
+- the joined o-o (Z in `key.tsv`): t there (Fabritio, benefitii), c in `key_ct.tsv` (Fabricio, beneficii, credenca,
+  ualenca, oficii). c fits all five words, t three.
 - the p-like sign: n in `key.tsv` (marked weak), l in `key_ct.tsv` (cholonna, deuoluto, lo auesse, lo ritene).
-- the square: d in `key.tsv` (from "diavolo" on c. 64r), no value in `key_ct.tsv` (it stands before "centomilia" and
-  "scriueua", where d does not fit); open.
+- the square (N in `key.tsv`): d there (from "diavolo" on c. 64r), no value in `key_ct.tsv` (it stands before
+  "centomilia" and "scriueua", where d does not fit); open.
+- the epsilon (E in `key.tsv`): i there (c. 64r "animo"), t in `key_ct.tsv` ("in stato" at L10, where `key.tsv` gives
+  "instaio"). `frozen/cle64r/PAIRES-64r-54r.md` already notes the same doubt (t on c. 54r, i on c. 64r, not settled).
+- g of `key.tsv` (i, from "Medici"): it stands where the other transcription has the figure-eight sign (z, "sanza";
+  `key.tsv` gives "sania") once and the plain q (e, "medice") once.
 
-One sign of `key.tsv` (g = i, from "Medici") was not matched to a code of the other set. The raw output of `key.tsv`
-on c. 62r (`c62r/decryption.txt`) and that of `key_ct.tsv` (`decryption_c62r.txt`) give the same text where the four
-signs do not occur: "ducati trentacinuue mila et lachasa", "daua di chontanti", "scriueuaalla reina doue", "perdoue
-uedato", "liuornoeperso". The clear words are also read differently in places (`codewords.md` has "la supplica",
-"probo", "compania", "comparitione", "irregularita"; the other reading "supp.ne", "piombo", "compartitori",
-"irregulare"); neither reading of that small hand was checked by a person.
+The 33rd entry, R = ri, is a two-sign group (q + 3) that reads r + i in both keys. The sign separated here as double
+s (the q with a 3-shaped curl) is not separated in pass C: it is the hooked q (Q = r) there in four of its five places
+("chomeerendo" against "essendo", "doueri" against "douessi", "anorr" against "adosso"). Pass B / C also write one
+code where this transcription has two in two more pairs: the triangle and the double-t sign ("tuuo" against "tutto"),
+the alpha u and the alpha q ("uuesto" against "questo").
+
+Where those signs do not occur the two raw outputs for c. 62r (`c62r/decryption.txt`, `decryption_c62r.txt`) are the
+same: "daua di chontanti", "scriueuaalla reina doue", "liuornoeperso". The clear words are read differently in places
+(`codewords.md` has "la supplica", "probo", "compania", "comparitione", "irregularita"; the other reading "supp.ne",
+"piombo", "compartitori", "irregulare"); neither reading of that small hand was checked by a person.
 
 ## Reader's review (21 Dec 2026)
 
@@ -266,7 +278,7 @@ source; no account of such a plan was found in that search.
 - doubtful clear words - blocker: workable; "et la mannon degli anno" (L07), "ordinarie questo sono" (L13), "al presso" (L17), "et le narra ma quello mezo" (L21), a small hand; they need a better image.
 - the cover words "piombo", "irregulare", ".12. et .14." - blocker: workable; "compartitori" is Ferrando on c. 64r, yet L02 names "el re Ferando" in cipher and L17 has ill will against "li compartitori".
 - no review by a person; the plan the letter reports not found in any source - blocker: workable.
-- the four signs on which the two keys differ (joined o-o, curled q, p-like sign, square) - blocker: workable; see "The two keys compared".
+- the five values on which the two keys differ (joined o-o, p-like sign, square, epsilon, the g of key.tsv) and the curled q that pass C does not separate - blocker: workable; see "The two keys compared".
 - c. 49r, 54r, 60r: second transcription and reading (single AI passes in `c49r/`, `c54r/`, `c60r/`) - blocker: workable.
 - image resolution: one size only on Teca (about 10 px per letter) - blocker: needs-physical-access; a reproduction from the BNCF was not ordered.
 
@@ -286,9 +298,8 @@ source; no account of such a plan was found in that search.
 ## Credits
 
 Brice Dudout directed the first attempt (issue #2794) and the work of PR #2926: transcriptions (pass B, pass C, the
-sibling leaves), the key from c. 64r and c. 54r, the pre-registered held-out measurement and the decoding of the five
-leaves, by Claude Opus 5.5 agents (Anthropic) run by him, with one Claude Fable 5.2 API run (an independent
+sibling leaves), the key from c. 64r and c. 54r, the pre-registered held-out measurement and the decoding of cc. 49r, 54r, 60r and 62r, by Claude Opus 5.5 agents (Anthropic) run by him, with one Claude Fable 5.2 API run (an independent
 transcription of c. 62r). Daniel Bourdeau supplied the leads (11297 from the Internet Culturale sweep, 18 Dec 2026;
 11350-11353 from the Ginori Conti paging sweep, 19 Dec 2026); his session with Claude (Fable 5.2, Sonnet 5.5,
-Opus 5.5), 20-22 Dec 2026, recovered the ciphertext-only key, made the reading and translation of c. 62r and the
+Opus 5.5), 20-21 Dec 2026, recovered the ciphertext-only key, made the reading and translation of c. 62r and the
 write-up. The decipherer of c. 64r and the glossator of c. 54r, of the time, are not identified.

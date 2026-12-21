@@ -215,14 +215,14 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout chose the target and set the rules (held-out lines from 19 Dec 2026, protocol hashed before the measurement, one measurement). AI agents transcribed, built the key and measured; no human checked the transcription or the reading. Separately, 20-22 Dec 2026, Daniel Bourdeau directed a Claude session that attacked c. 62r from the images alone and did not supply readings; it read the clear of c. 64r during the attempt and used it only as a test.",
+  "human_role": "Brice Dudout chose the target and set the rules (held-out lines from 19 Dec 2026, protocol hashed before the measurement, one measurement). AI agents transcribed, built the key and measured; no human checked the transcription or the reading. Separately, 20-21 Dec 2026, Daniel Bourdeau directed a Claude session that attacked c. 62r from the images alone and did not supply readings; it read the clear of c. 64r during the attempt and used it only as a test.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, key, measurement, write-up)",
    "Claude Fable 5.2 (Anthropic), one API run: independent transcription of c. 62r (issue #2794)",
-   "Claude Fable 5.2, Claude Sonnet 5.5, Claude Opus 5.5 (Anthropic; Daniel Bourdeau's Claude Code session, 20-22 Dec 2026: ciphertext-only key, reading)"
+   "Claude Fable 5.2, Claude Sonnet 5.5, Claude Opus 5.5 (Anthropic; Daniel Bourdeau's Claude Code session, 20-21 Dec 2026: ciphertext-only key, reading)"
   ],
   "first_date": "2026-12-19",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -401,12 +401,12 @@
    "result": "partial"
   },
   {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "kind": "verification",
    "technique": [
     "key matching"
    ],
-   "what": "The two keys compared after PR #2926 was found on main: 28 of the 33 values of key.tsv (from c. 64r and c. 54r) equal those of key_ct.tsv (ciphertext-only), matched by the shapes each file describes; they differ on four signs (joined o-o t/c, curled q ri/ss, p-like n/l, square d/none). Their raw outputs on c. 62r agree where those signs do not occur.",
+   "what": "The two keys compared after PR #2926 was found on main, by aligning the two transcriptions of c. 62r (this session, then a separate review agent whose count stands): 27 of the 33 values of key.tsv (from c. 64r and c. 54r) equal those of key_ct.tsv (ciphertext-only); five differ (joined o-o t/c, p-like n/l, square d/none, epsilon i/t, g i against z or e); the double-s sign of key_ct.tsv is the hooked q (r) in pass C. Raw outputs on c. 62r agree where those signs do not occur.",
    "result": "worked"
   }
  ],
@@ -414,7 +414,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Two independent recoveries. Daniel Bourdeau's session: hill climbing with an Italian n-gram and word-segmentation score on the cipher of c. 62r alone, corrected by sense after the sibling leaves had been seen; no value taken from a plaintext. Brice Dudout (PR #2926): values from the clear of the time on c. 64r and the glosses of c. 54r, completed by sense on training lines of c. 62r, validated once on held-out lines. 28 of 33 values agree.",
+  "method_basis": "Two recoveries, neither side seeing the other's key (the ciphertext-only session had seen the pass B transcription and had read the clear of c. 64r before its sense corrections). Daniel Bourdeau's session: hill climbing with an Italian n-gram and word-segmentation score on the cipher of c. 62r alone, corrected by sense after the sibling leaves had been seen; no value taken from a plaintext. Brice Dudout (PR #2926): values from the clear of the time on c. 64r and the glosses of c. 54r, completed by sense on training lines of c. 62r, validated once on held-out lines. 27 of 33 values agree.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -497,6 +497,15 @@
     "language": "it",
     "state": "decoded, not read",
     "label": "c. 49r, 26 June 1496"
+   },
+   {
+    "doc": "gc29-91e-c64r",
+    "label": "c. 64r, late Oct 1496",
+    "transcription": "frozen/cle64r/PAIRES-64r-54r.md",
+    "decryption": "c64r_key_test.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "note": "The cipher block has its clear written below it at the time. Sign-to-clear pairs used for key.tsv are in frozen/cle64r/PAIRES-64r-54r.md (Brice Dudout); the other session's reading of that clear and the test of key_ct.tsv on 15 runs are in c64r_plaintext_second_hand.txt and c64r_key_test.md. No full transcription of the block."
    }
   ],
   "first_break": true,
@@ -514,7 +523,7 @@
     "basis": "key.tsv; pre-registered measurement on L12-L15 passed (0.646 against 0.322); 80 of 160 cipher words sure in his own reading draft"
    }
   ],
-  "key_evidence": "Brice Dudout's key (key.tsv), built from the clear of the time on c. 64r and the glosses of c. 54r without sight of the ciphertext-only key, has the same values for 28 of its 33 signs and passed a pre-registered held-out test on L12-L15 of c. 62r. Also: the ciphertext-only key decodes 13 of 15 runs of c. 64r to the words of that clear (not blind; four of the 13 on a reading revised after the decode).",
+  "key_evidence": "Brice Dudout's key (key.tsv), built from the clear of the time on c. 64r and the glosses of c. 54r without sight of the ciphertext-only key, has the same values for 27 of its 33 signs (25 of the 32 in the frozen key that was tested) and passed a pre-registered held-out test on L12-L15 of c. 62r. Also: the ciphertext-only key decodes 13 of 15 runs of c. 64r to the words of that clear (not blind; four of the 13 on a reading revised after the decode).",
   "fraction_read": 0.989,
   "fraction_read_method": "measured",
   "fraction_read_source": "docs/_replay.py on reading_c62r.md: 181 words in the cipher passages; 166 as the key gives them, 13 with marked emendations, 2 unread (one holds a sign without a value, which the replay leaves out of its 180); 179 of 181 read.",
@@ -548,20 +557,20 @@
     "blocker": "workable"
    },
    {
-    "item": "c. 54r not transcribed; c. 49r and c. 60r in short runs only",
-    "blocker": "workable"
-   },
-   {
     "item": "no review by a person; the reported plan not found in any source",
-    "blocker": "workable"
-   },
-   {
-    "item": "four signs on which the two keys differ (joined o-o, curled q, p-like sign, square)",
     "blocker": "workable"
    },
    {
     "item": "image resolution: one size only on Teca",
     "blocker": "needs-physical-access"
+   },
+   {
+    "item": "five values on which the two keys differ (joined o-o, p-like sign, square, epsilon, g of key.tsv) and the curled q not separated in pass C",
+    "blocker": "workable"
+   },
+   {
+    "item": "c. 49r, 54r, 60r: one AI transcription each, decoded in part",
+    "blocker": "workable"
    }
   ],
   "notes": "The reading and its count are from key_ct.tsv on transcription_c62r.txt. Under the read bar because signs are open, not for coverage. outcome.validation is Brice Dudout's pre-registered held-out test of key.tsv; docs/_validate.py on key_ct.tsv (validation.tsv, 21 Dec 2026): reading -2.253 per letter, random keys -4.730 (z 6.9), shuffled refit -3.054 (z 39.2), pass. The ciphertext-only solve used all lines, so the held-out test does not apply to it. Reading by the model, graded B by two separate AI readers; no person."
