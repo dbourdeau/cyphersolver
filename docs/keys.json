@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-marinus1641",
+   "label": "Carl Marinus's letter table of 1641-1644 (6 x 4 alphabet, three homophones on 20-88), recovered from the ciphertext",
+   "kind": "rebuilt here",
+   "by": "Viktor Kvant with AI agents",
+   "year": 1641,
+   "note": "The 23-letter Latin alphabet written down four columns of a 6 x 4 table and read across, repeated three times on 20-42, 43-65 and 66-88; 55 cells attested, 14 filled by the pattern; three-digit nomenclator codes (113, 132, 146, 150, 199) open. Recovered from the bare 1641 duplicate alone, PR #2901. targets/marinus1641/key.tsv."
+  },
+  {
    "id": "k-saintromain1668",
    "label": "Colbert-Schomberg-St Romain cipher of 1668, taken from the clerk's decipherment on Melanges de Colbert 149 ff. 126v-127r",
    "kind": "rebuilt here",
@@ -9127,6 +9135,12 @@
  ],
  "links": [
   {
+   "key": "k-marinus1641",
+   "target": "marinus1641",
+   "how": "rebuilt from",
+   "note": "recovered from the bare 1641 duplicate (R0003228) alone; applied unchanged to the letter of 6 May 1644 (E 657, DECODE 7688), where it agrees with the two words glossed on page 1"
+  },
+  {
    "key": "k-saintromain1668",
    "target": "saintromain1668",
    "how": "rebuilt from",
@@ -15248,6 +15262,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-marinus1641"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-saintromain1668"

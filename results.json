@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Carl Marinus (Zurich) → Axel Oxenstierna**, two Latin letters with two-digit homophonic cipher passages, Riksarkivet, Diplomatica Gallica SE/RA/2105/I/A/7/10 (R0003228) images 455-456 (1641 duplicate) and Oxenstiernska samlingen E 657 (DECODE 7688; 1644) (not in the catalogue; contributed by Viktor Kvant, PR #2901)",
+     "date": "3/13 Jun 1641; 6 May 1644",
+     "landed": "21 Dec 2026",
+     "extent": "partial (35 of 42 cipher words, 83.3%; 1641 24 of 26, 1644 11 of 16)",
+     "result": "**Key recovered from ciphertext-only** by Viktor Kvant with AI agents: the 23-letter alphabet down a 6 x 4 table, three homophones a letter on 20-88, found from the bare 1641 duplicate (mod-23 coincidence, Latin-model annealing) and applied unchanged to the 1644 letter, where it agrees with the two words glossed at the time; statistical test pass (z 10.8 against random keys, 9.6 against shuffled refits). A lordship under a name code (by the sense, the Bernese) may reject its friends' mediation and call in a neighbour (1641); Zurich accused over supplies for Überlingen (1644). Open: five three-digit name codes (seven occurrences), no key sheet; Jönsson's online edition (AOSB II:15), which DECODE 7688 says holds the decrypted 1644 text, is behind a CAPTCHA and was not checked and may also have the 1641 letter, so this is not claimed as a first decipherment; AI transcription and review, no person.",
+     "where": "[`targets/marinus1641/`](targets/marinus1641/) · [write-up](https://cyphersolver.com/marinus1641.html)"
+    },
+    {
      "target": "**Carlo Martelli ('Amicus noster', Rome) → Domenico Bonsi**, letter almost wholly in a homophonic sign cipher without word division, Florence, BNCF Ginori Conti 29.91.e, c. 62r-v (catalogue 11297, removed; with Brice Dudout, issue #2794 and PR #2926: first attempt, independent key from c. 64r and held-out test)",
      "date": "15 Oct 1496",
      "landed": "21 Dec 2026",

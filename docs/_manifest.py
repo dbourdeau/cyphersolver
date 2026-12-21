@@ -1108,6 +1108,11 @@ PAGES = [
          blurb='A clear letter with two cipher passages, catalogued on DECODE with writer and recipient unknown; the signature and endorsement identify Robert Reade, Secretary Windebank&rsquo;s nephew, writing from the exiled household. The Deciphering Branch&rsquo;s reconstruction of the Windebank cipher (DECODE R9115), filed in another volume, was found to fit; with 8 values rebuilt here, 93% of the significant groups are deciphered. The passages weigh whether Windebank can safely return under a summons.',
          quote='&ldquo;they have not enough against him to confiscate his fortune, and they would be [willing] to take the advantage of his refusall to return&rdquo;',
          rights='British Library, via DECODE'),
+    dict(slug='marinus1641', label='Marinus to Oxenstierna 1641, 1644', year='3/13 June 1641 and 6 May 1644', footer_date='December 2026', y=1641.45, place='Zurich &rarr; Axel Oxenstierna', st='partial', stt='key from the ciphertext &middot; partial',
+         title='Carl Marinus to Axel Oxenstierna, 1641 and 1644',
+         blurb='Two Latin letters of the Swedish resident at Zurich to the Chancellor, with passages in a two-digit homophonic cipher and a few three-digit name codes. Viktor Kvant recovered the letter table from the bare cipher of the 1641 duplicate alone; it decodes the 1644 letter unchanged, agreeing with the two words glossed there. 35 of 42 cipher words are read; five name codes stay open, and J&ouml;nsson&rsquo;s online edition, which DECODE says holds a decipherment of the 1644 letter and which may also have the 1641 letter, could not be checked.',
+         quote='metuunt ne &lt;150&gt; qui pro magnis principibus haberi &hellip; volunt',
+         rights='Riksarkivet, Stockholm (R0003228, Public Domain Mark, via the Riksarkivet IIIF server; E 657 via DECODE 7688); key and transcription by Viktor Kvant with AI agents'),
     dict(slug='joao1642', label='Jo&atilde;o IV to Nisa 1642&ndash;44', year='1642&ndash;1644', y=1642.95, place='Lisbon &rarr; Paris', st='partial', stt='read in part',
          title='Jo&atilde;o IV to the marqu&ecirc;s de Nisa, 1642&ndash;44',
          blurb='Six letters of Jo&atilde;o IV to his ambassador in Paris, copied into the embassy letter-book (ANTT Manuscritos da Livraria 1017) with passages in cipher. Two substitution alphabets were rebuilt from clear text in the same volume: clear copies of three 1642 letters, and a leaf listing two 1645 passages in clear. The 1642 letters concern the captive Infante D. Duarte and Richelieu&rsquo;s death; the 1644 letter, which had no decipherment, keeps the marriages of Prince Teod&oacute;sio and the Infantas secret. 398 of 438 cipher words read; the 1643 runs are illegible at the scan resolution.',
@@ -5928,6 +5933,7 @@ IMAGES['kain1915'] = None
 IMAGES['hyde1818'] = None
 IMAGES['bensberg1908'] = None
 IMAGES['cappelli1494'] = None
+IMAGES['marinus1641'] = ('marinus1641_lead.jpg', 'Lines 3 to 10 of the 1641 duplicate: runs of two-digit cipher numbers with the name codes 150 and 132 among the clear Latin', 'Riksarkivet, Stockholm, SE/RA/2105/I/A/7/10 (R0003228), image 00455 right, Public Domain Mark, via the Riksarkivet IIIF server')
 IMAGES['martelli1496'] = ('martelli1496_lead.jpg', 'Lines 10 to 15 of the cipher on c. 62r, with the clear words et come, et il piombo and et alla supp.ne between the runs of signs', 'Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 62r, crop, via the BNCF Teca viewer')
 IMAGES['chicherin1919caw6241'] = None
 IMAGES['claveenrique1927'] = None
