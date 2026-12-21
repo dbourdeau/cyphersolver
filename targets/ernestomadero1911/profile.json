@@ -8,6 +8,11 @@
       "shelfmark": "CEHM-Carso, Fondo José Yves Limantour, CDLIV.2a.1910.19.90 (paired with contemporary translation CDLIV.2a.1910.19.89)",
       "year": 1911,
       "date": "1911-10-01",
+      "route": "Mexico City -> Paris",
+      "places": {
+        "from": "Mexico City",
+        "to": "Paris"
+      },
       "country": "Mexico",
       "language": "Spanish",
       "cleartext_in_document": "interspersed",
@@ -18,7 +23,7 @@
         "source": "CEHM-Carso CDLIV.2a.1910.19.89.0001.jpg (contemporary decipherment docketed 'Recibido, París 1º 8bre 1911')"
       },
       "length": {
-        "tokens": 77,
+        "tokens": 78,
         "distinct": 62,
         "unit": "mixed",
         "measured": true,
@@ -38,7 +43,7 @@
       "code",
       "monoalphabetic"
     ],
-    "summary": "Hybrid Spanish telegraphic codebook mixing 1- to 5-digit numerical groups, Spanish dictionary codewords (e.g., MOLLETE=de, NUDILLO=Ud., GUISANTE=á, CIZANA=para), clear Spanish words, and a Caesar +10 (ROT-16) letter-enciphered sender signature (OBXOCDY WKNOBY = ERNESTO MADERO).",
+    "summary": "Hybrid Spanish telegraphic codebook mixing 1- to 5-digit numerical groups, Spanish dictionary codewords (e.g., MOLLETE=de, NUDILLO=Ud., GUISANTE=á, CIZANA=para), clear Spanish words, and a Caesar +10 letter-enciphered sender signature (OBXOCDY WKNOBY = ERNESTO MADERO).",
     "symbol_kind": "digits and letters",
     "distinct_symbols": 62,
     "key_order": "not applicable",
@@ -103,7 +108,7 @@
       "technique": [
         "statistical test"
       ],
-      "what": "5,000-trial random bijection control on the 13-letter encrypted signature yields z = 13.76 (0/5,000 exceedances).",
+      "what": "5,000-trial random bijection control on the 13-letter encrypted signature yields z = 13.76 (0/5,000 exceedances); 13.47 on the 21 Dec 2026 rerun after control.py was corrected to assert 13 (see outcome.validation).",
       "result": "worked"
     }
   ],
@@ -119,7 +124,8 @@
         "who": "agp1p7",
         "role": "transcription",
         "date": "2026-12-19",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): collation of tape CDLIV.2a.1910.19.90 with contemporary decipherment 19.89 and Caesar +10 signature verification."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): collation of tape CDLIV.2a.1910.19.90 with contemporary decipherment 19.89 and Caesar +10 signature verification.",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2782"
       },
       {
         "who": "contemporary",
@@ -149,7 +155,7 @@
     "fraction_read": 0.971,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "67 of 69 words (0.971) of the telegram text are read from the verbatim contemporary decipherment sheet CDLIV.2a.1910.19.89 (method: read from existing decipherment); mechanical tape-code replay aligns 35/37 mapped words (42 remaining codebook numbers have no external codebook entry).",
+    "fraction_read_source": "67 of 69 words (0.971) of the telegram text are read from the verbatim contemporary decipherment sheet CDLIV.2a.1910.19.89 (method: read from existing decipherment); mechanical tape-code replay aligns 36/37 mapped words (41 remaining codebook numbers have no external codebook entry).",
     "verification": [
       "key confirms",
       "statistical test",

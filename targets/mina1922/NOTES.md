@@ -25,10 +25,10 @@ The recovered key follows a zero-free-parameter algebraic construction:
 
 ## Transcription doubts
 - `1` (`L13`, between `Crisoforo` and `Ocampo`, yielding `crisoforonocampo`) - read: `Crisóforo [O]campo` (extra `1` = `n` may be a middle initial `N.` rather than a slip); checked: image (`p2_spans_L11_L15.jpg`), decode.
-- `...-18-A-8-E-y` (L01 end, `crops/p1_spans_L01_L03.jpg`) - read: `Manuel Ferrer Vega` + clear `y`; checked: image, decode; trailing lowercase `y` is the Spanish conjunction *y* ('and'), confirmed by `L08` repeating the identical 16-token name without `-y`.
-- `3-33-05-17-I-16-33` (L05, `crops/p1_spans_L04_L05.jpg`) - read: `la Junta`; checked: image, decode; fifth token uses typewriter uppercase `I` for digit `1` (vs. `L04` `3-33-05-17-1-16-33`), recorded in `key.tsv` as `I -> n`.
-- `ca[t]olicos` (L12, `crops/p2_spans_L11_L15.jpg`) - read: `ca[t]olicos`; checked: image, decode; mechanical output is `cauolicos` (`17 = u` for adjacent `16 = t`), marked explicitly as a 1-digit enciphering slip.
-- `Crisoforo [O]campo` (L13, `crops/p2_spans_L11_L15.jpg`) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
+- `...-18-A-8-E-y` (L01 end, zoomed crop p1_spans_L01_L03.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `Manuel Ferrer Vega` + clear `y`; checked: image, decode; trailing lowercase `y` is the Spanish conjunction *y* ('and'), confirmed by `L08` repeating the identical 16-token name without `-y`.
+- `3-33-05-17-I-16-33` (L05, zoomed crop p1_spans_L04_L05.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `la Junta`; checked: image, decode; fifth token uses typewriter uppercase `I` for digit `1` (vs. `L04` `3-33-05-17-1-16-33`), recorded in `key.tsv` as `I -> n`.
+- `ca[t]olicos` (L12, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `ca[t]olicos`; checked: image, decode; mechanical output is `cauolicos` (`17 = u` for adjacent `16 = t`), marked explicitly as a 1-digit enciphering slip.
+- `Crisoforo [O]campo` (L13, zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)) - read: `Crisoforo [O]campo`; checked: image, decode; mechanical output is `crisoforonocampo` with one stray `1` (`n`) token before `Ocampo`, marked explicitly.
 
 ## Escalation
 - [ ] siblings: other Mina/Ariza letters in DCXXI not yet searched; DCXXI.3.244.1 and 3.250.2 are Argumedo's letters, read with Narváez's table in targets/argumedo1921.
@@ -36,5 +36,5 @@ The recovered key follows a zero-free-parameter algebraic construction:
 - [x] known-keys: checked all Mexican Revolutionary numeric/alphanumeric keys in `targets/` and Narváez (2015); confirmed this 1922 four-block algebraic homophonic table (`33..37`, `9..1`, `11..22`, `04..09`, plus `E/A/Z/W/V`) is a new key (`first_break: true`)
 - [x] print: checked CEHM catalogue metadata, Narváez (2015), DECODE, HCPortal, Cryptiana, and `cyphersolver` history; no prior decipherment of `DCXXI.3.328.1` exists
 - [x] key-rebuild: recovered all 31 attested symbol values directly from ciphertext-only contextual cribs (`la Junta`, `jefe de aviacion`, `movimiento armado`, `felicistas`) and verified zero unassigned codes
-- [x] retry: re-checked both 1-token encipherer slips (`L12 ca[t]olicos` and `L13 Crisoforo [O]campo`) on zoomed crops (`crops/p2_spans_L11_L15.jpg`), keeping both explicitly marked (`unmarked 0 (0.0%)`)
+- [x] retry: re-checked both 1-token encipherer slips (`L12 ca[t]olicos` and `L13 Crisoforo [O]campo`) on zoomed crops (zoomed crop p2_spans_L11_L15.jpg (removed 21 Dec 2026: CEHM reserves all rights; reopen the scan)), keeping both explicitly marked (`unmarked 0 (0.0%)`)
 - [n/a] physical: the high-resolution CEHM-Carso typewritten scans are sharp and fully legible throughout

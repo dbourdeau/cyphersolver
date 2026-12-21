@@ -22,4 +22,4 @@ Status: read (8 of 8 cipher words read, `read_share: 1.0`, reading the final clu
 - [x] print: checked published editions and catalogue prior art (`PRIOR_ART.md`).
 - [x] key-rebuild: verified mechanical replay (`docs/_replay.py --check`) and statistical controls (`control.py`).
 - [x] retry: re-checked ambiguous glyphs/codes against enlarged scan crops.
-- [ ] physical: too-short: Final 4-rune cluster ᚴᚯᚢ + ᚦ ('kou + d') at end of Line 2.
+- [n/a] physical: all 32 runes are read (the final cluster as `gou d`); a sharper image would only confirm the four signs listed under Transcription doubts.

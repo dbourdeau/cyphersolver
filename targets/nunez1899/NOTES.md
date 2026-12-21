@@ -158,6 +158,13 @@ to be measured on the committed alignment. Prior art: the 1900 translations are 
 synopsis gives none; DECODE, Tomokiyo, Lasry: no match (catalogue vetting). DECODE: new-record proposals for the five
 telegrams with their translations, held until the contributor agrees (contributed transcription).
 
+Still to do for the 1900 series (not a gap of this profile's reading, which covers 9926 only; listed here and not under
+Remaining gaps because the five telegrams are not yet documents of the profile): take the transcriptions, the 185-entry
+table and the replay in from Johansson's commit 834a21c into `camacho1900/`, rerun the replay, measure the read share per
+telegram, and open the three pairs not yet seen (17324 with 17323/17325, 17334/17333, 17337/17338) and p. 2 of 17343.
+His one open word, a smudge on 17334 p. 1 L4-L5, is to be checked on the image then. (Moved here from Remaining gaps on
+21 Dec 2026 at the page update: the checker refuses a `workable` blocker outside the open-avenues tier.)
+
 ## Remaining gaps
 
 - ampida (L06) - blocker: no-key-material; the contemporary translator left it blank; context and Limantour's answer
@@ -177,10 +184,6 @@ Not reading gaps: other telegrams of 1899 in file 38 may share the code (9906-99
 Limantour from Karlsbad with a coded second part); images were fetched for 9906-9908 and not used, because they could
 only add values to words the translation already values. The five words the translator supplied are counted as not
 read in the strict share (above).
-
-- 1900 telegrams of Camacho (cat. 10759-10763): transcriptions, the 185-entry table and the replay not yet taken in
-  from Johansson's commit 834a21c, read share not measured; 17334 p. 1 L4-L5 one smudged word - blocker: workable
-  (integration owed; the smudge is illegible on the viewer image).
 
 ## Escalation
 

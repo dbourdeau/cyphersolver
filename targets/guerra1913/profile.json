@@ -9,6 +9,11 @@
       "year": 1913,
       "date": "1913-11-22",
       "country": "Mexico",
+      "route": "Lampazos → Monterrey, Coronel J. Guerra → Teniente Coronel Ernesto Robert",
+      "places": {
+        "from": "Lampazos",
+        "to": "Monterrey"
+      },
       "language": "Spanish",
       "cleartext_in_document": "interspersed",
       "plaintext": {
@@ -29,14 +34,14 @@
         "image_quality": "good",
         "notes": "Transcribed from CEHM scans DLXXIII.1.32.21-41.0001.jpg and 0002.jpg (165 two-digit cipher tokens)."
       },
-      "read": "read"
+      "read": "read in part"
     }
   ],
   "system": {
     "types": [
       "homophonic"
     ],
-    "summary": "3x9 homophonic-row two-digit Polybius grid (tens digit 1..9 selects column; units digit {3,4,5,6}, {0,1,2}, {7,8,9} selects row A..I, J..R, S..Z/Ñ), with deliberate mid-syllable clear/cipher splitting.",
+    "summary": "3x9 homophonic-row two-digit Polybius grid (tens digit 1..9 selects column; units digit {3,4,5,6}, {0,1,2}, {7,8,9} selects row A..I, J..R, S..Z/Ñ); the writer switches between clear and cipher inside words.",
     "symbol_kind": "digits",
     "distinct_symbols": 46,
     "key_order": "alphabetical",
@@ -92,7 +97,7 @@
         "exhaustive search",
         "simulated annealing"
       ],
-      "what": "Tested all 126 3-row partitions of the 8 active units digits against 9 tens columns, recovering the exact alphabetical 3x9 table.",
+      "what": "Tested all 126 3-row partitions of the 9 active units digits against 9 tens columns, recovering the exact alphabetical 3x9 table.",
       "result": "worked"
     },
     {

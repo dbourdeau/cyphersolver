@@ -30,7 +30,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Direct visual transcription of all 15 hyphenated cipher spans from CEHM-Carso high-resolution scans (https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg and .0002.jpg), archived as zoomed crops in crops/.",
+        "source": "Direct visual transcription of all 15 hyphenated cipher spans from CEHM-Carso high-resolution scans (https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg and .0002.jpg). The zoomed crops made for it were removed on 21 Dec 2026 (CEHM reserves all rights); the scans are linked.",
         "image_quality": "good"
       }
     }
@@ -123,7 +123,8 @@
         "who": "agp1p7",
         "role": "solution",
         "note": "First break, visual transcription, algebraic homophonic key recovery, reading, and 5,000-trial control (with AI assistance (Gemini))",
-        "date": "2026-12-20"
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2860"
       },
       {
         "who": "bourdeau",
@@ -160,7 +161,7 @@
     ],
     "fraction_read": 0.941,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
+    "fraction_read_unit": "words",
     "fraction_read_source": "32/34 cipher words verbatim (180/182 tokens = 98.9%; 2 marked encipherer slips: L12 ca[t]olicos and L13 Crisoforo [O]campo)",
     "first_break": true,
     "validation": {

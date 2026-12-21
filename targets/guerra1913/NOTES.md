@@ -6,7 +6,7 @@ Status: read in part (35 of 38 cipher words read, `read_share: 0.921`; 3 holes: 
 
 ## Cryptanalysis
 
-Exhaustive partition search over the 9 active units digits `{0,1,2,3,4,5,6,7,9}` (`0` occurrences of `8`) uncovered a zero-free-parameter `3 × 9` Polybius grid (`tens 1..9` = columns `1..9`; `units {3..6}` = `A..I`, `units {0..2}` = `J..R`, `units {7..9}` = `S..Z, Ñ`). Notably, Colonel J. Guerra split words mid-syllable across clear/cipher transitions (`ARREGL-es`, `inmediata-MENTE V-en-GAN`, `DRAGON-es`, `C-aba-LLOS`, `pre-JUZGUE`, `AP-en-AS`) to defeat word-length cribbing.
+Exhaustive partition search over the 9 active units digits `{0,1,2,3,4,5,6,7,9}` (`0` occurrences of `8`) uncovered a zero-free-parameter `3 × 9` Polybius grid (`tens 1..9` = columns `1..9`; `units {3..6}` = `A..I`, `units {0..2}` = `J..R`, `units {7..9}` = `S..Z, Ñ`). Notably, Colonel J. Guerra split words mid-syllable across clear/cipher transitions (`ARREGL-es`, `inmediata-MENTE V-en-GAN`, `DRAGON-es`, `C-aba-LLOS`, `pre-JUZGUE`, `AP-en-AS`) (the source does not say why; the effect is to hide word lengths).
 
 ## Remaining gaps
 - `65` (L06, `correran [f?] dias`) - blocker: too-short; single figure decodes to `f` in the 3×9 grid and cannot encode a five-letter word; likely an abbreviation or clerk slip for a numeral/word.

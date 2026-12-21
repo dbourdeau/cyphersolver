@@ -6,7 +6,7 @@ open slot waits on an image of the original (HL E. 1704/7). Written up later (pa
 
 Hadtörténelmi Levéltár, Budapest, Kuruckori gyűjtemény, E. 1704/7: autograph letter of Rákóczi to Bercsényi, Taksony,
 25 April 1704. Three lines of graphic signs (dots, loops, strokes) between the clear "kire nézve lefelé megyek," and
-"töb hírem nincsen hanem maradok". Seen only as the plate in Láng 2015 (MEK 04995, image 20; copyright: linked, never
+"töb hírem nincsen hanem maradok". Seen only as the plate in the Military History Archive's picture book A Hadtörténelmi Levéltár képeskönyve (MEK 04995, item 14; image 20; copyright: linked, never
 copied). Láng lists it as undeciphered (megfejtetlen); the military-archive edition, item 14, skips the cipher.
 
 This folder is not `targets/rakoczi1704/`, which holds another target (catalogue 44, the French letters to Rákóczi of
@@ -96,7 +96,7 @@ to send unless Daniel wants a new-record proposal; it would be a contributed tra
 
 ## Sources
 
-- Plate: Láng 2015, MEK 04995, https://mek.oszk.hu/04900/04995/html/images/20.jpg (address panel: images/21.jpg).
+- Plate: A Hadtörténelmi Levéltár képeskönyve (not Láng 2015, as the contributor's README says; corrected in the claims review of 21 Dec 2026), MEK 04995 item 14, https://mek.oszk.hu/04900/04995/html/images/20.jpg (address panel: images/21.jpg).
 - Key: Thaly, Archivum Rákóczianum I/4 (1875), melléklet, https://archive.org/details/szkesigrfber01bercuoft (leaf
   n0782).
 - Láng, Titkosírás a kora újkori Magyarországon (2015), C.Rah.02 p. 300, T.Rak.100 p. 231,

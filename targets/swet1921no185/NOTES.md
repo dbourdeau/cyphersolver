@@ -13,7 +13,7 @@ Status: read in part (10 of 13 cipher words literal, 76.92%).
 
 ## Verification
 - Mechanical fixed-key decode (`replay.py` and `docs/_replay.py swet1921no185 --check`) reproduces 58 of 59 pairs directly with zero refitting.
-- Fixed-order permutation control (`control.py`, 1,000 random width-20 column orders scored by Russian Cyrillic trigram log-likelihood) gives `0` exceedances (`verdict: "pass"`).
+- Fixed-order permutation control (`control.py`, 5,000 random shufflings of the 20 columns of order 072, scored by a hit rate on common Russian bigrams less a penalty for 3-vowel / 4-consonant runs; corrected in the claims review of 21 Dec 2026) gives `0` exceedances (`verdict: "pass"`).
 
 ## Remaining gaps
 - Group 2 `?3172` -> `дев[я]носто` (1 missing leading digit on paper, confirmed 4-digit `3172` by blind digit plate) - blocker: needs-physical-access; only a Moscow/Berlin file copy could preserve the omitted digit.
