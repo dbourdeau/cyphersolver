@@ -5,7 +5,7 @@ usage: python3 -I consolidate.py CONSOLIDATION_DIR  (écrit INDE1766-consolidee.
 Règles de niveau (fixées avant calcul, voir CONSOLIDATION.md §Méthode)."""
 import sys, os, re, json, unicodedata, collections
 SPILL = 14
-root = sys.argv[1]
+root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')  # default: verification/consolidation, relative to this script
 keys = os.path.join(root, '..', 'keys')
 def norm(s):
     s = unicodedata.normalize('NFD', s.lower()).replace('œ', 'oe').replace('æ', 'ae')

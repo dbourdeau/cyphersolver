@@ -1,4 +1,7 @@
 
+# law-lauriston-c2-099-1767: frozen key tables end their rows with a tab; their SHA-256 is recorded, so the bytes stay and git diff --check is told to skip them
+targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
+targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
 
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
@@ -450,9 +453,12 @@ targets/kun1919/* -text
 targets/law-lauriston-c2-099-1767/* -text
 targets/law-lauriston-c2-099-1767/verification/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/* -text
+targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/inputs/* -text
 targets/law-lauriston-c2-099-1767/verification/consolidation/scripts/* -text
+targets/law-lauriston-c2-099-1767/verification/keys/* -text
 targets/law-lauriston-c2-099-1767/verification/scripts/* -text
+targets/law-lauriston-c2-099-1767/verification/transcription/* -text
 targets/lee1813/dudout/planche-2511/* -text
 targets/lee1813/second_reading/* -text
 targets/leticia1932/verification/* -text

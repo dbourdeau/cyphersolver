@@ -1,11 +1,11 @@
 """Consolidation « Inde 1766 » : fusionne K_AB (F5A 45, keys/K_F5A_AB.tsv) et K_A (EM sur C2 99 portion A, keys/KA_key.tsv),
 avec la 3e opinion KJ (EM joint F5A-B + C2 99 A) et un test de concordance au niveau de la ligne.
 NE LIT AUCUN FICHIER DE LA VUE 088 (H_088.txt, H_measure.txt) ; aucune mesure sur une pièce tenue à l'écart.
-usage: python3 -I consolidate.py CONSOLIDATION_DIR  (écrit INDE1766-consolidee.tsv, conflits.tsv, stats.json dans CONSOLIDATION_DIR/out/)
+usage: python3 -I consolidate.py [CONSOLIDATION_DIR]  (écrit INDE1766-consolidee.tsv, conflits.tsv, stats.json dans CONSOLIDATION_DIR/out/)
 Règles de niveau (fixées avant calcul, voir CONSOLIDATION.md §Méthode)."""
 import sys, os, re, json, unicodedata, collections
 SPILL = 14
-root = sys.argv[1]
+root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')  # default: verification/consolidation, relative to this script
 keys = os.path.join(root, '..', 'keys')
 def norm(s):
     s = unicodedata.normalize('NFD', s.lower()).replace('œ', 'oe').replace('æ', 'ae')

@@ -4,10 +4,10 @@ en appliquant l'arbitrage de lecture-fable-088/COMPARAISON-FABLE.md §3-4. Règl
  - tout nombre portant ? ou lu seulement par un lecteur est exclu ;
  - glose : ligne R03 (désaccord de glose, faible) et R16 (désaccord, deux mots) exclues ; début de R02 (« orable », illisible) coupé ;
  - ligne = rangée de la vue 088 (R01..R19, dans l'ordre de H_088.txt).
-usage: python3 -I make_h088_arbitre.py ROOT_DIR_DOSSIER"""
+usage: python3 -I make_h088_arbitre.py [VERIFICATION_DIR] (reads ../T_088_glossed.txt, which is byte-identical to the frozen H_088.txt)"""
 import sys, os, re
-root = sys.argv[1]
-lines = [l.rstrip('\n') for l in open(os.path.join(root, 'transcription', 'H_088.txt'), encoding='utf-8') if not l.startswith('#') and '|' in l]
+root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')  # default: the verification folder, relative to this script
+lines = [l.rstrip('\n') for l in open(os.path.join(root, '..', 'T_088_glossed.txt'), encoding='utf-8') if not l.startswith('#') and '|' in l]
 assert len(lines) == 19
 DROP_LINES = {3, 16}
 SUBST = {10: {('671', 6): '674'}}          # (code lu, position 0-based) -> valeur arbitrée

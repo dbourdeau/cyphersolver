@@ -1,8 +1,8 @@
 """Assemble keys/INDE1766-consolidee-v2.tsv à partir de out/table.tsv (v1) et out_v2/table.tsv (v2 : A + 088 arbitrée).
 Règle : un code dont AUCUNE occurrence n'est dans la vue 088 arbitrée garde sa ligne v1 (pas de nouvelle preuve ; les p changent seulement par le taux de base).
-Les autres prennent le niveau v2 (mêmes règles, mêmes seuils que v1). usage: python3 -I build_v2_table.py DOSSIER"""
+Les autres prennent le niveau v2 (mêmes règles, mêmes seuils que v1). usage: python3 -I build_v2_table.py [VERIFICATION_DIR] (reads keys/INDE1766-consolidee.tsv and consolidation/out*/, writes consolidation/INDE1766-consolidee-v2.tsv)"""
 import sys, os, csv, re
-root = sys.argv[1]
+root = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')  # default: the verification folder, relative to this script
 def load(p): return {r['code']: r for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t')}
 v1 = load(os.path.join(root, 'consolidation/out/table.tsv')); v2 = load(os.path.join(root, 'consolidation/out_v2/table.tsv'))
 occ88 = {}
@@ -51,7 +51,7 @@ head = ['# Table « Inde 1766 » consolidée v2 — K_AB de F5A 45 + C2 99 porti
         '# DÉCLARATION : la vue 088 est GRILLÉE (déjà mesurée à S=0,49 avec K_AB, voir MESURES.md) ; ici elle sert de matériel d\'apprentissage d\'une clé partielle publiée. Aucune mesure de cette table n\'existe ; ne jamais la mesurer sur 088.',
         '# Règles et seuils identiques à v1 (CONSOLIDATION.md), corpus C2 99 = A + 088 arbitrée. Codes sans occurrence en 088 : ligne v1 reprise. Les colonnes occ_C2A / conc_C2A / p_C2A des lignes mises à jour comptent A+088 (fenêtres d\'une même ligne non indépendantes : p indicatifs).',
         '# value vide = non tranché ou sans valeur : à IGNORER par tout script de mesure. Colonnes finales : niveau_v1, valeur_v1, occ_088, changement_v2, source_v2, contest_088.']
-with open(os.path.join(root, 'keys/INDE1766-consolidee-v2.tsv'), 'w', encoding='utf-8') as fh:
+with open(os.path.join(root, 'consolidation/INDE1766-consolidee-v2.tsv'), 'w', encoding='utf-8') as fh:
     fh.write('\n'.join(head) + '\n' + '\t'.join(allc) + '\n')
     for d in out: fh.write('\t'.join(str(d.get(k, '')) for k in allc) + '\n')
 import collections
