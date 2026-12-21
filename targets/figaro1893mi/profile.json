@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "target": "figaro1893mi",
+  "title": "Le Figaro MI personal cipher notices (1893-09-14 and 1893-10-04, cat. 6088 and 6090)",
+  "documents": [
+    {
+      "id": "6088",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-09-14, classified notices, MI; Müller crop 18930914-MI.jpg",
+      "year": 1893,
+      "date": "1893-09-14",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No prior published plaintext located for this dated notice."
+      },
+      "length": {
+        "tokens": 59,
+        "unit": "symbols",
+        "file": "notices/6088/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller Gallica crop 18930914-MI.jpg (SHA-256 5c231c586fccc075863502b099327f584e6d7c2d475461d0e328b40c591b601a; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6090",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-10-04, classified notices, MI. Luchois; Müller crop 18931004-MI.jpg",
+      "year": 1893,
+      "date": "1893-10-04",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No prior published plaintext located for this dated notice."
+      },
+      "length": {
+        "tokens": 31,
+        "unit": "symbols",
+        "file": "notices/6090/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller Gallica crop 18931004-MI.jpg (SHA-256 8f569bff69fc937c034e4abee65b15018d14ec44e69489d4c2e20352d3c8efb5; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1893 MI hybrid substitution: reciprocal letter involution on the first 18 letters (a..r <-> r..a, C+P=17, with uppercase B consistently encoding q) paired with a 27-complement numeric tail for the final 9 letters (9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Listed as unsolved under Non décryptées in Didier Müller's 1893 Le Figaro index and open in catalogue.json (#6088: 'No published series key located'); note that sibling notice #8424 (1893-09-29) carries an unchecked external pointer in catalogue.json."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, joint ciphertext-only cryptanalysis of 1893 MI notices #6088 and #6090, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 59 enciphered tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "1893 MI hybrid substitution: reciprocal letter involution on the first 18 letters (a..r <-> r..a, C+P=17, with uppercase B consistently encoding q) paired with a 27-complement numeric tail for the final 9 letters (9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Zero-free-parameter reciprocal involution (a..r <-> r..a) + 27-complement numeric tail (9..1 = r..z) recovered jointly from #6088 and #6090.",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #6088 and #6090 in cyphersolver."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed both Gallica facsimiles under Non décryptées (1893)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-21",
+        "note": "Recovered the reciprocal involution + 27-complement digit key jointly across #6088 and #6090, transcribed from facsimile, and validated with 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6088",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "I kiss you from head to toe, with a long stop at two stations that I miss very much.",
+        "read_share": 0.5625,
+        "cipher_words": 16,
+        "holes": 7,
+        "transcription": "notices/6088/transcription.txt",
+        "decryption": "notices/6088/decryption.txt",
+        "reading": "notices/6088/reading.md",
+        "translation": "notices/6088/translation.md"
+      },
+      {
+        "doc": "6090",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Heartbroken, being alone until Saturday; if anything (siquid), Tuesday, no.",
+        "read_share": 0.571429,
+        "cipher_words": 7,
+        "holes": 3,
+        "transcription": "notices/6090/transcription.txt",
+        "decryption": "notices/6090/decryption.txt",
+        "reading": "notices/6090/reading.md",
+        "translation": "notices/6090/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.5652,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Replay across 2 notices: 13/23 words exact (56.5%), 10 marked abbreviations/compositor slips (all 89/90 enciphered symbols decode cleanly; digit 0 in #6090 fr90 left open).",
+    "first_break": true,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6088 z = 7.56; #6090 z = 6.55); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}
