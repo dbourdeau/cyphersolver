@@ -470,7 +470,8 @@ they are read in part** (0.880, 0.934 and 0.742). N1, at 0.945, stays just under
 - **Third blind reading, 21 Dec 2026.** An independent check found numbers above the line that both our transcriptions had dropped. So a new
   helper, H, transcribed every cipher number of the nine papers (42 pages, 8,766 numbers) from the frames alone, under a rule stamped first; H had no key, clear text,
   transcription or list of doubtful places. H's file was stamped before it was compared. 8,462 of our 8,753 groups agree (96.7%). The lead agent looked at every difference on the
-  enlarged frame without decoding it; the verdicts were stamped, then applied, and none was changed afterwards. All in `transcriptions/third/`.
+  enlarged frame, and the verdicts were stamped before the changed groups were decoded. This look was not blind: the lead agent knew the key and our earlier readings, and had the key's list of
+  struck values on screen shortly before it closed the verdicts. Two verdicts are not applied, the two open places of Remaining gaps; the others stand as stamped. All in `transcriptions/third/`.
 - **Nine numbers had been left out**: three in N1 (131 in the heading and 198 in run 7a of 0059R, which our notes had called clear text; 50 above the line in 0060L), six in
   P41 (four in 0056R and one in 0058L above the line, one in 0058L in it). None in L110. Two "numbers" were not there: a flourish (0091R) and the sign NB (0084R). 221 doubtful or wrong
   values were settled. H had the project's general instructions in view, which name no key or reading.
@@ -548,7 +549,8 @@ crops (licensed images) and the four scripts that cut them. `first/` holds `RULE
 their manifests and receipts; the second part of each was stamped with its places. `B2/DONE.txt` had a line added for 0109R after
 its stamp. That each step came after its stamp rests on local file times. `freeze/MANIFEST_papers.sha256` hashes the counted state.
 
-**Key test on other pages, 21 Dec 2026** (`transcriptions/third/keytest/`). Lines of six pages were transcribed and hashed before the key was applied. The key fits Manteuffel's
+**Key test on other pages, 21 Dec 2026** (`transcriptions/third/keytest/`). Lines of six pages were transcribed and hashed before the key was applied. The
+transcriber was the lead agent, who knew the key and saw the office's words above the line, so this is not a blind test; the hash was not time-stamped; numbers from 200 to 225 were taken as struck. The key fits Manteuffel's
 P.S. of 5 January (0070R-0071R), his letter on 0073R and the copy of Loss's letter to him from The Hague (0075R-0079L): 0.866 of the letters the office wrote above the line come
 out in order, against at most 0.374 for 200 shuffled keys. It does not fit the copy of Nostitz's letter from Hanover, 27 November 1716 (0040R-0042L: codes up to 918; 0.35, no better than
 shuffled keys). The fitting pages hold about 900 numbers (our estimate), all deciphered by the office between the lines.
