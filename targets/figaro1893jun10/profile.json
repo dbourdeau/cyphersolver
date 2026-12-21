@@ -14,9 +14,9 @@
       "cleartext_in_document": "separate passages",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "source": "No plaintext outside the contributor's reading."
+        "source": "Prior decipherment by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md, committed 13 Dec 2026); Didier Müller also lists three earlier Mimi ads (26 Apr, 3 and 6 May 1893) under the same -9 key."
       },
       "length": {
         "tokens": 32,
@@ -101,11 +101,10 @@
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
+    "method": "read from existing decipherment",
     "method_basis": "Exhaustive 26-shift Caesar sweep on the 32-letter ciphertext uniquely recovers shift +9 (encrypt -9, decrypt +9 mod 26), yielding telegraphic abbreviated French (te prep lg letp mard a pl lev tad jr e nuit).",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
     "provenance": "contributed",
     "verification": [
@@ -116,18 +115,23 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "Catalogued as #7216."
+        "note": "Catalogued #7216 in cyphersolver."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key (-9) and reading in Dani-Navarr0/Ciphers (Samedi 10.6.1893 - 18930610-Mimi.md, 13 Dec 2026)."
       },
       {
         "who": "didier-muller",
         "role": "pointer",
-        "note": "Cropped and indexed 18930610-Mimi.jpg as unresolved."
+        "note": "Cropped and indexed 18930610-Mimi.jpg and three earlier Mimi ads (26 Apr, 3 and 6 May 1893) with the same key."
       },
       {
         "who": "agp1p7",
-        "role": "solution",
-        "note": "First break: visual transcription, ciphertext-only Caesar +9 recovery, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
-        "date": "2026-12-21"
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))."
       }
     ],
     "texts": [
@@ -135,9 +139,9 @@
         "doc": "7216",
         "language": "fr",
         "state": "read in part",
-        "summary": "Mimi. Prepare yourself long ahead of time, Tuesday at the square [or in place] rising late, day and night.",
-        "read_share": 0.25,
-        "cipher_words": 12,
+        "summary": "Mimi: preparing a long letter for Tuesday; adore you day and night.",
+        "read_share": 0.307692,
+        "cipher_words": 13,
         "holes": 9,
         "transcription": [
           "transcription.txt"
@@ -150,11 +154,11 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.25,
+    "fraction_read": 0.3077,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "3 of 12 words exact in replay.tsv (9 marked telegraphic French abbreviations; all 32/32 alphabetic units exact).",
-    "first_break": true,
+    "fraction_read_source": "Replay: 4/13 words exact (30.8%), 9 marked telegraphic abbreviations.",
+    "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
