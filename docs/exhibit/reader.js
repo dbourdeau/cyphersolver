@@ -7,7 +7,9 @@ function chapters(){
   const list=$('select',nav)
   headings.forEach((e,i)=>{
     if(!e.id)e.id='section-'+(i+1)
-    list.add(new Option(e.textContent.trim().replace(/#$/,''),e.id))
+    const name=e.cloneNode(true)
+    all('.hlink',name).forEach(a=>a.remove())
+    list.add(new Option(name.textContent.trim(),e.id))
   })
   list.onchange=()=>$('#'+CSS.escape(list.value)).scrollIntoView({behavior:motion?'smooth':'instant'})
   const update=()=>{
@@ -29,14 +31,21 @@ async function reader(page){
   ])
   const full=all('details.ftext')
   const text=label=>full.filter(d=>$( 'summary',d)?.textContent.trim()===label && $('pre',d))
-  const lead=$('.hero-ms img')||$('main figure img')
+  const lead=$('.op-fig img')||$('main figure img')
   const src=lines?.image||lead?.getAttribute('src')
   const views=[]
+  // the opening shows the page and the reading room lets it be studied: a third copy of it in the text gives its caption to the room
+  const copy=src&&all('main figure').find(f=>all('img',f).length===1&&$('img',f).getAttribute('src')===src&&!f.closest('.creveal'))
   if(src)views.push('Original')
   if(dec?.tokens?.length||lines||text('Transcription').length)views.push('Ciphertext')
   if(dec?.tokens?.length||text('Decryption').length||lines?.lines.some(l=>l.gloss))views.push('Plaintext')
   if(text('Translation').length)views.push('Translation')
   if(views.length<2)return
+  const caption=copy&&$('figcaption',copy)?.innerHTML
+  if(copy){
+    if(copy.id)copy.replaceWith(Object.assign(make('span'),{id:copy.id}))
+    else copy.remove()
+  }
   const block=make('section','x-reader',`<div class="x-rhead"><span class="x-cap">Reading room</span></div><div class="x-stage"></div>`)
   block.id='reading-room'
   const jump=make('a','x-button x-primary','Open the reading room ↓')
@@ -100,7 +109,10 @@ async function reader(page){
           }
         }
       }
-      if(mode==='Original')return
+      if(mode==='Original'){
+        if(caption)stage.append(make('small','',caption))
+        return
+      }
     }
     if(dec?.tokens?.length && mode!=='Translation'){
       const start=mode==='Ciphertext'?0:dec.tokens.length
@@ -196,8 +208,6 @@ export async function article(){
     }
     map.prepend(btn)
   }
-  const stamp=[p.y,...(p.places||[]).slice(0,3)].filter(Boolean)
-  if(stamp.length)$('.hero h1')?.before(make('div','x-date',esc(stamp.join('  ·  '))))
   chapters()
   const scores=Object.entries(data.pages).filter(([k])=>k!==here).map(([k,v])=>{
     const overlap=field=>(v[field]||[]).filter(x=>p[field]?.includes(x)).length

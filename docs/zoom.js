@@ -3,7 +3,7 @@
 // reading, and a switch hides them.  Data: {image, source, iiif?, lines:[{x, y, w, h, text, gloss}]}, box in
 // fractions of the image; "iiif" (an info.json URL) replaces the local image with the archive's full-resolution one.
 (()=>{
-  const imgs=[...document.querySelectorAll('main figure img, figure.lead img')].filter(i=>!i.closest('a'));
+  const imgs=[...document.querySelectorAll('main figure img, .op-fig img')].filter(i=>!i.closest('a'));
   if(!imgs.length) return;
   const OSD='https://cdn.jsdelivr.net/npm/openseadragon@4.1.1/build/openseadragon/openseadragon.min.js';
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

@@ -361,7 +361,9 @@ def frame_info(e):
         m = re.search(r'https?://\S+', sn.get('where') or '')
         return ('confirmed', f"{sn.get('cipher', '')} ({sn.get('where', '')}; checked {v.get('date', '')} by {v.get('by', 'an LLM')})",
                 m.group(0).rstrip(').,;') if m else '')
-    if e.get('seen') != 'catalogue':
+    if not seen_image(e) and e.get('seen') != 'catalogue':      # a finding aid, a printed regest, someone's transcription
+        return ('described', f"The cipher is known from {SEEN_AS.get(e['seen'], 'a written description')}; no one here has seen an image of the page.", '')
+    if seen_image(e):
         return ('viewed', 'The cipher was viewed on the image when the entry was written; the frame is not recorded separately.', '')
     return ('unconfirmed', 'No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.', '')
 
@@ -398,10 +400,16 @@ def row(e):
     tip = (f' title="being worked in targets/{", targets/".join(f for f, _, _ in progress(e))}/"' if progress(e) else
            f' title="claimed by {esc(", ".join(c["who"] for c in claimed(e)))}"' if claimed(e) else '')
     hk = help_kind(e)
-    # "Help solve" is the default and goes unmarked; the two other kinds of help keep their label
-    pill = ((f'<span class="pill help-{hk}" title="{esc(HELP[hk][1])}">{HELP[hk][0]}</span>' if hk != 'solve' else '')
-            + f'<span class="pill{" att" if e.get("outcome") or tip else ""}"{tip}>{esc(short_outcome(e))}</span>')
-    pill += ''.join(f'<span class="pill {FLAG_PILLS[c][0]}" title="{FLAG_PILLS[c][1]}">{FLAG_PILLS[c][2]}</span>' for c in flags(e))
+    # one tag to a row, the most telling: what has been tried, else the kind of help, else the first flag. The rest are in
+    # its tooltip and in the filters; an open cipher nobody has tried, the default, goes unmarked
+    tags = [('att', tip, esc(short_outcome(e)))] if e.get('outcome') or tip else []
+    if hk != 'solve': tags.append((f'help-{hk}', f' title="{esc(HELP[hk][1])}"', HELP[hk][0]))
+    tags += [(FLAG_PILLS[c][0], f' title="{FLAG_PILLS[c][1]}"', FLAG_PILLS[c][2]) for c in flags(e)]
+    pill = ''
+    if tags:
+        also = ' · also: ' + ', '.join(t[2] for t in tags[1:]) if len(tags) > 1 else ''
+        tt = tags[0][1][:-1] + also + '"' if tags[0][1] else f' title="{also[3:]}"' if also else ''
+        pill = f'<span class="pill {tags[0][0]}"{tt}>{tags[0][2]}</span>'
     t, h = row_link(e) or ('', None)
     link = f'<a href="{html.escape(h)}" rel="noopener">{esc(t)}</a>' if h else esc(t)
     rating = f'<b>{priority(e):.1f}</b>{meter(e)}' if priority(e) >= 0 else '<span title="Unrated">—</span>'
@@ -478,8 +486,14 @@ def source_key(e):
     return 'sweep'
 
 
+# what `seen` says when it is neither an image nor the bare catalogue description, in words
+SEEN_AS = {'finding aid': 'the archive’s finding aid', 'finding-aid': 'the archive’s finding aid', 'archive regest': 'the archive’s summary',
+           'print': 'print', 'transcription': 'a transcription', 'description': 'a written description', 'catalogue description only': 'a catalogue description'}
+
+
 def seen_image(e):
-    return e['seen'] != 'catalogue'
+    """Someone here looked at the cipher itself, not at a description of it. The one test behind every 'viewed on the image'."""
+    return bool(re.match(r'(?:images?|scan|viewed|partly)\b', str(e.get('seen') or '')))
 
 
 def access_unchecked(e):
@@ -542,7 +556,7 @@ def is_blocked(e):
 # numbers that have left. 'try' and 'archive' are cut on the access keys; CAT_JS inView() is the same test.
 VIEWS = [('try', 'Try from a desk', 'The cipher, and any key material, is online: open a row and hand its page to your agent.'),
          ('archive', 'Needs an archive', 'The ciphertext, or the key that would unlock it, is not online: the first step is a scan from the archive or a reading-room photograph. Grouped by the archive that holds it; requests and volunteers are on the <a href="archives.html">To the archive</a> page.'),
-         ('all', 'All open', 'Every open entry, whatever its access.'),
+         ('all', 'All entries', 'Every entry, whatever its access: the open ciphers, and those since found read or explained elsewhere.'),
          ('gone', 'Left the catalogue', 'Numbers deciphered, explained or found in print, grouped by how the reading was reached; each links to the write-up that took it out.')]
 
 
@@ -564,17 +578,18 @@ def summary_html(E, keys, n_gone, prs):
     n_try_all = sum(in_view(k, 'try') for k in keys)
     n_arch_all = sum(in_view(k, 'archive') for k in keys)
     n_unc = len(E) - n_try_all - n_arch_all
+    n_open = sum(map(is_open, E))       # 'open ciphers' means this everywhere on the site (home page, iceberg, help band)
     # the list opens on ciphers nobody has attempted here (default status filter, 27 Nov 2026): the two view tiles count those
     n_try = sum(in_view(k, 'try') and k['status'] == 'new' for k in keys)
     n_arch = sum(in_view(k, 'archive') and k['status'] == 'new' for k in keys)
     n_prog = sum(1 for e in E if progress(e) or claimed(e))
-    tiles = [('all', '', len(E), 'open ciphers', f'{sum(e["counted"] for e in E)} counted targets, the rest noted'),
+    tiles = [('all', '', n_open, 'open ciphers', f'of {len(E):,} entries; the rest were found read or explained elsewhere'),
              ('try', 'new', n_try, 'to try from a desk', 'not yet attempted; online, or the key material at hand'),
              ('archive', 'new', n_arch, 'need an archive first', 'not yet attempted; a scan or a photograph comes first'),
              ('all', 'progress', n_prog, 'in progress here', 'a target folder or a claim on GitHub is working on them'),
              ('gone', '', n_gone, 'have left the catalogue', 'deciphered, explained or found in print')]
     t = ''.join(f'<a class="tile t-{v}{" t-prog" if st == "progress" else ""}" href="#v={v}{"&status=" + st if st else ""}" data-go="{v}"{f' data-status="{st}"' if st else ""}>'
-                f'<b>{n}</b><span>{lab}</span><small>{sub}</small></a>' for v, st, n, lab, sub in tiles)
+                f'<b>{n:,}</b><span>{lab}</span><small>{sub}</small></a>' for v, st, n, lab, sub in tiles)
     bar = (f'<div class="sbar" role="img" aria-label="{n_try_all} to try from a desk, {n_arch_all} need an archive, {n_unc} with access not yet checked">'
            f'<i class="b-try" style="flex:{n_try_all}"></i><i class="b-arch" style="flex:{n_arch_all}"></i><i class="b-unc" style="flex:{n_unc}"></i></div>'
            f'<p class="skey"><span class="k-try">{n_try_all} from a desk</span><span class="k-arch">{n_arch_all} need an archive</span>'
@@ -649,7 +664,7 @@ def sources_html(E, town):
     labels = collections.Counter(e.get('source') or 'unknown' for e in E)
     every = ' · '.join(f'{esc(s)}&nbsp;<b>{k}</b>' for s, k in sorted(labels.items(), key=lambda x: (-x[1], x[0])))
     return f'''<h2 id="where">Where the ciphers are</h2>
-<p class="lede">The {len(E)} open entries are held by <b>{n_rep}</b> archives, libraries and collections in <b>{len(cs)}</b> countries; {sum(k for r, k in n.items() if RP.info(r)['kind'] == 'print')} are known only from a printed edition and {sum(k for r, k in n.items() if RP.info(r)['kind'] == 'unknown')} sit in an archive not yet identified. Data: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/repositories.json" rel="noopener">repositories.json</a>.</p>
+<p class="lede">The {len(E):,} entries are held by <b>{n_rep}</b> archives, libraries and collections in <b>{len(cs)}</b> countries; {sum(k for r, k in n.items() if RP.info(r)['kind'] == 'print')} are known only from a printed edition and {sum(k for r, k in n.items() if RP.info(r)['kind'] == 'unknown')} sit in an archive not yet identified. Data: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/repositories.json" rel="noopener">repositories.json</a>.</p>
 <p class="am-lede jsonly">{n_placed} of the {len(E)} are drawn at the town of their archive, in {len(set(town.values()))} towns. A ring grows with the ciphers held there and follows the filters and the years chosen above; click one to list only its ciphers.</p>
 <div class="amap-wrap jsonly">
   <div class="amap" id="cmap">
@@ -720,8 +735,12 @@ var HELP=D.help,FP=D.flags;
 function dots(v,c){var s='<span class="dots'+(c?' '+c:'')+'" title="'+v+' of 5">';for(var i=0;i<5;i++)s+='<i class="'+(i<v?'on':'')+'"></i>';return s+'</span>';}
 // the same markup as row() in _catalogue_page.py
 function row(e){var href=e.h||('solve/'+e.id+'.html'),a=A[e.r]||['','','',''];
- var p=(e.k==='solve'?'':'<span class="pill help-'+e.k+'" title="'+esc(HELP[e.k][1])+'">'+HELP[e.k][0]+'</span>')+'<span class="pill'+(e.at?' att':'')+'"'+(e.pg?' title="being worked in targets/'+esc(e.pg)+'/"':e.cb?' title="claimed by '+esc(e.cb)+'"':'')+'>'+esc(e.o)+'</span>';
- (e.x||'').split('').forEach(function(c){var f=FP[c];p+='<span class="pill '+f[0]+'" title="'+esc(f[1])+'">'+f[2]+'</span>';});
+ var g=[],p='';
+ if(e.at)g.push(['att',e.pg?'being worked in targets/'+esc(e.pg)+'/':e.cb?'claimed by '+esc(e.cb):'',esc(e.o)]);
+ if(e.k!=='solve')g.push(['help-'+e.k,esc(HELP[e.k][1]),HELP[e.k][0]]);
+ (e.x||'').split('').forEach(function(c){var f=FP[c];g.push([f[0],esc(f[1]),f[2]]);});
+ if(g.length){var al=g.length>1?'also: '+g.slice(1).map(function(t){return t[2];}).join(', '):'',tt=[g[0][1],al].filter(Boolean).join(' · ');
+  p='<span class="pill '+g[0][0]+'"'+(tt?' title="'+tt+'"':'')+'>'+g[0][2]+'</span>';}
  var ln=e.l?(e.l[1]?'<a href="'+esc(e.l[1])+'" rel="noopener">'+esc(e.l[0])+'</a>':esc(e.l[0])):'';
  var seen=e.im?'<span class="seen img" title="viewed on the image">●</span>':'<span class="seen cat" title="catalogue description only">◇</span>';
  var rating=e.i==null?'<span title="Unrated">—</span>':'<b>'+prio(e).toFixed(1)+'</b><span class="mx" title="importance '+e.i+' of 5 · solvability '+e.so+' of 5 · difficulty '+e.df+' of 5"><i style="height:'+e.i*20+'%"></i><i style="height:'+e.so*20+'%"></i><i class="df" style="height:'+e.df*20+'%"></i></span>';
@@ -771,9 +790,9 @@ var YS=E.map(function(e){return e.y;}).filter(Boolean),Y0=Math.floor(Math.min.ap
 function timeline(){var n=[],mx=1,tot=0,r=drag||(state.yr&&[(state.yr[0]-Y0)/10,(state.yr[1]-Y0)/10]);for(var i=0;i<ND;i++)n.push([0,0,0]);
  E.forEach(function(e){if(!e.y||!inView(e,state.v)||!match(e,'yr'))return;var i=Math.floor(e.y/10)-Y0/10;n[i][inView(e,'try')?0:inView(e,'archive')?1:2]++;});
  n.forEach(function(c){mx=Math.max(mx,c[0]+c[1]+c[2]);});
- tbars.forEach(function(b,i){var c=n[i],k=b.children,on=!r||(i>=r[0]&&i<=r[1]);k[2].style.height=c[0]/mx*100+'%';k[1].style.height=c[1]/mx*100+'%';k[0].style.height=c[2]/mx*100+'%';
+ tbars.forEach(function(b,i){var c=n[i],k=b.children,on=!r||(i>=r[0]&&i<=r[1]);t=c[0]+c[1]+c[2],h=t?Math.log(1+t)/Math.log(1+mx)*100/t:0;k[2].style.height=c[0]*h+'%';k[1].style.height=c[1]*h+'%';k[0].style.height=c[2]*h+'%';
   b.classList.toggle('off',!on);b.title=(Y0+i*10)+'s: '+(c[0]+c[1]+c[2])+' cipher'+(c[0]+c[1]+c[2]===1?'':'s');if(on)tot+=c[0]+c[1]+c[2];});
- tllab.innerHTML=r?'<b>'+(Y0+r[0]*10)+'–'+(Y0+r[1]*10+9)+'</b> · '+tot+' dated cipher'+(tot===1?'':'s'):'<b>'+Math.min.apply(null,YS)+'–'+Math.max.apply(null,YS)+'</b> by decade · drag across the bars to keep only those years';
+ tllab.innerHTML=r?'<b>'+(Y0+r[0]*10)+'–'+(Y0+r[1]*10+9)+'</b> · '+tot+' dated cipher'+(tot===1?'':'s'):'<b>'+Math.min.apply(null,YS)+'–'+Math.max.apply(null,YS)+'</b> by decade, on a log scale (hover for the count) · drag across the bars to keep only those years';
  tlclr.hidden=!state.yr;}
 function tli(ev){var b=tlb.getBoundingClientRect();return Math.max(0,Math.min(ND-1,Math.floor((ev.clientX-b.left)/b.width*ND)));}
 tlb.addEventListener('pointerdown',function(ev){if(ev.button)return;var i=tli(ev);drag=[i,i];drag.a=i;try{tlb.setPointerCapture(ev.pointerId);}catch(x){}timeline();ev.preventDefault();});
@@ -815,8 +834,8 @@ var qm=/[?&]q=([^&#]+)/.exec(location.search);if(qm){var qv=decodeURIComponent(q
 // the header: a random desk-ready cipher, and the tile numbers counting up once
 var dn0=document.getElementById('dfnote');if(dn0)dn0.addEventListener('click',function(ev){if(ev.target.closest('button')){delete state.f.status;reset();render();}});
 var deal=document.getElementById('deal');if(deal)deal.addEventListener('click',function(){var L=E.filter(function(e){return inView(e,'try')&&e.f.status==='new';}),e=L[Math.floor(Math.random()*L.length)];if(e)location.href=e.h||'solve/'+e.id+'.html';});
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)[].forEach.call(document.querySelectorAll('.tiles .tile b'),function(b){var n=+b.textContent;if(!n)return;
- var t0=Date.now(),iv=setInterval(function(){var p=Math.min(1,(Date.now()-t0)/800);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p>=1)clearInterval(iv);},16);b.textContent='0';});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)[].forEach.call(document.querySelectorAll('.tiles .tile b'),function(b){var n=+b.textContent.replace(/,/g,'');if(!n)return;
+ var t0=Date.now(),iv=setInterval(function(){var p=Math.min(1,(Date.now()-t0)/800);b.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString('en');if(p>=1)clearInterval(iv);},16);b.textContent='0';});
 if(hm&&G[hm[1]])state.v='gone';else load();
 render(!location.hash||hm||location.hash.indexOf('=')<0);
 if(hm&&G[hm[1]]){var gi=document.getElementById('e'+hm[1]+'g');if(gi)gi.classList.add('hit');document.getElementById('hashnote').scrollIntoView();}
@@ -914,7 +933,7 @@ def build_html():
   {dropdown('Status', facet('status', 'Status', STATUSES, keys) + facet('pieces', 'Known pieces', [('known', 'some pieces already read')], keys) + facet('access', 'Access', ACCESS, keys) + facet('help', 'Help needed', [('solve', 'Help solve'), ('read', 'Help read'), ('obtain', 'Help obtain')], keys), 'status pieces access help')}
   {dropdown('More', facet('source', 'Found via', SOURCES, keys)
             + facet('seen', 'Checked on', [('image', 'the image'), ('catalogue', 'catalogue description only')], keys)
-            + facet('frame', 'Cipher located on a frame', [('confirmed', 'confirmed'), ('missing', 'none at the named frame'), ('viewed', 'viewed earlier'), ('unconfirmed', 'not yet confirmed')], keys)
+            + facet('frame', 'Cipher located on a frame', [('confirmed', 'confirmed'), ('missing', 'none at the named frame'), ('viewed', 'viewed earlier'), ('described', 'described only'), ('unconfirmed', 'not yet confirmed')], keys)
             + facet('counted', 'Ranking', [('counted', 'counted'), ('noted', 'noted only')], keys)
             + f'''<div class="facet weights"><span class="flabel">Priority</span><span class="opts">
     <label>importance <input type="range" id="w_imp" min="0" max="100" value="{int(W['importance']*100)}"><span class="wv" id="v_imp"></span></label>
@@ -1137,7 +1156,7 @@ STK = {'obtain': ' arc', 'read': ' alt', 'solve': ''}
 
 def frame_html(e):
     st, txt, href = frame_info(e)
-    lab = {'confirmed': 'Cipher located and confirmed', 'missing': 'No cipher at the named frame', 'viewed': 'Cipher viewed', 'unconfirmed': 'Cipher location not yet confirmed'}[st]
+    lab = {'confirmed': 'Cipher located and confirmed', 'missing': 'No cipher at the named frame', 'viewed': 'Cipher viewed', 'described': 'Known from a description', 'unconfirmed': 'Cipher location not yet confirmed'}[st]
     link = f' <a href="{esc(href)}" rel="noopener">open that page</a>' if href else ''
     return f'<h2>Where the cipher is</h2>\n<p class="frame {st}"><b>{lab}.</b> {esc(txt)}{link}</p>\n'
 

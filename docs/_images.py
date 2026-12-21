@@ -74,7 +74,8 @@ def annotate(s, base=HERE):
             # screen of density 3 from fetching the original
             # a scan at least as wide as the wide measure (--widew, 1240 px) may leave the text column on a screen with room
             # for it; style.css finds those figures by this sizes value
-            sizes = ('96px' if 'class="sc"' in tag else '(max-width: 760px) 62vw, 420px' if small else
+            sizes = ('(max-width: 1000px) 100vw, 1300px' if 'op-wide-img' in tag else '(max-width: 1000px) 100vw, 620px' if 'op-side-img' in tag else   # _openings.py
+                     '96px' if 'class="sc"' in tag else '(max-width: 760px) 62vw, 420px' if small else
                      '(max-width: 1000px) 100vw, (min-width: 1800px) 1240px, 940px' if wh[0] >= 1240 else '(max-width: 1000px) 100vw, 940px')
             add += ' srcset="' + ', '.join(f'{cp[w]} {w}w' for w in sorted(cp)) + f', {name} {wh[0]}w" sizes="{sizes}"'
         return tag.replace(f'src="{name}"', f'src="{name}"{add}', 1)

@@ -24,7 +24,7 @@ body.pg-highlights .hl-ix{margin:0;min-width:0}
 body.pg-highlights .hl-ix h3{margin:0;padding:0;border:0;font-size:var(--fs-xl);line-height:1.2}
 body.pg-highlights .hl-ix h3 .hlink{display:none}
 body.pg-highlights .hl-ix h3 a{display:block;border:0;color:var(--head)}
-body.pg-highlights .hl-ix h3 img{display:block;width:100%;aspect-ratio:5/2;object-fit:cover;object-position:50% 30%;border:0;border-radius:8px;box-shadow:none;margin:0 0 .7rem;background:var(--bg2)}
+body.pg-highlights .hl-ix h3 img{display:block;width:100%;aspect-ratio:5/2;object-fit:cover;object-position:50% 30%;border:0;border-radius:var(--r-sm);box-shadow:none;margin:0 0 .7rem;background:var(--bg2)}
 body.pg-highlights .hl-ix h3 span{display:block;padding-bottom:.5rem;border-bottom:3px solid var(--c)}
 body.pg-highlights .hl-ix ol{list-style:none;margin:0;padding:0}
 body.pg-highlights .hl-ix li{margin:0;border-bottom:1px solid var(--rule)}
@@ -50,11 +50,11 @@ body.pg-highlights .hl-lede{font-size:var(--fs-lg);color:var(--ink2);max-width:7
 body.pg-highlights .hl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:2.6rem;border-top:3px solid var(--c);padding-top:1.6rem}
 
 /* an entry */
-body.pg-highlights .hl{min-width:0;scroll-margin-top:8rem;border-radius:8px}
+body.pg-highlights .hl{min-width:0;scroll-margin-top:8rem;border-radius:var(--r-sm)}
 body.pg-highlights .hl.flash{animation:hlflash 1.6s ease}
 body.pg-highlights .hl-media{min-width:0}
 body.pg-highlights .hl-fig{margin:0}
-body.pg-highlights .hl-fig img{display:block;width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;object-position:0 25%;cursor:zoom-in;border:1px solid var(--rule);border-radius:8px;box-shadow:none;margin:0;background:var(--bg2)}
+body.pg-highlights .hl-fig img{display:block;width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;object-position:0 25%;cursor:zoom-in;border:1px solid var(--rule);border-radius:var(--r-sm);box-shadow:none;margin:0;background:var(--bg2)}
 body.pg-highlights .hl-fig.who{display:grid;grid-template-columns:minmax(0,12rem) minmax(0,1fr);gap:0 1.1rem}
 body.pg-highlights .hl-fig.who img{width:100%;height:auto;aspect-ratio:1;object-position:50% 20%}
 body.pg-highlights .hl-fig.who .hl-glyph{display:flex;align-items:center;font:var(--fs-base)/1.75 var(--mono);color:var(--c);overflow-wrap:anywhere}

@@ -3,8 +3,8 @@
 @media screen {
   body:not(:has(.observatory)) {
     --spread:min(88%,1300px);
-    --book:400 clamp(2.4rem,4.5vw,4.55rem)/1.03 "Times New Roman",serif;
-    --chapter:400 clamp(1.85rem,2.8vw,2.65rem)/1.14 "Times New Roman",serif;
+    --book:400 clamp(2.4rem,4.5vw,4.55rem)/1.03 var(--display);
+    --chapter:400 clamp(1.85rem,2.8vw,2.65rem)/1.14 var(--display);
     --fine:1px solid color-mix(in srgb,var(--gold) 27%,transparent);
     --radius:9px;
     --wash:color-mix(in srgb,var(--bg2) 80%,transparent);
@@ -44,8 +44,8 @@
       linear-gradient(#0009,#000 25%,#000a 58%,transparent);
     mask-composite:intersect;opacity:.48;
   }
-  body > section.hero:has(> .hero-ms,.ahero-grid,.pgrid)::after {opacity:.13}
-  body > section.hero:has(.facts,.seal)::after {opacity:.21}
+  body > section.hero:has(.ahero-grid,.pgrid)::after {opacity:.13}
+  body > section.hero:has(.facts)::after {opacity:.21}
   :root[data-theme="light"] body > section.hero::after {filter:brightness(.54);opacity:.22}
   body > section.hero .cipherstrip,body.pg-catalogue section.hero::before {display:none}
   body > section.hero:not(:has(.observatory)) h1 {
@@ -53,7 +53,7 @@
     text-wrap:balance;overflow-wrap:anywhere;color:var(--head);
   }
   body:is(.pg-solve,.pg-person) > section.hero h1,
-  body > section.hero:has(.outcome,.hero-ms) h1 {font-size:clamp(2.1rem,3.65vw,3.65rem);line-height:1.07}
+  body > section.hero:has(.outcome) h1 {font-size:clamp(2.1rem,3.65vw,3.65rem);line-height:1.07}
   body > section.hero .kicker {
     font:600 clamp(.7rem,.82vw,.79rem)/1.7 var(--ui);letter-spacing:.15em;
     margin:0 0 1.12rem;color:var(--gold);text-wrap:pretty;
@@ -69,10 +69,9 @@
   }
   body > section.hero :is(.credits,.outcome,.meta) {font:400 .875rem/1.65 var(--ui);text-wrap:pretty}
   body > section.hero .meta {margin-bottom:.3rem}
-  body > section.hero .hero-ms img {filter:sepia(.45) saturate(.82) contrast(1.15)}
   body > section.hero .readjump a,body .jump a,body nav.toc a {
     font:500 .875rem/1.45 var(--ui);letter-spacing:0;border:var(--fine);
-    color:var(--gold2);background:var(--wash);border-radius:6px;padding:.58rem .92rem;
+    color:var(--gold2);background:var(--wash);border-radius:var(--r-sm);padding:.58rem .92rem;
   }
   body > section.hero .readjump a,body .jump a:hover,body nav.toc a:is(.on,:hover) {
     background:var(--gold);color:var(--gold-ink);border-color:transparent;
@@ -108,7 +107,7 @@
   body.pg-solve .hero dl.facts {margin:1.65rem 0 0;border-block:var(--fine);padding:1.35rem 0}
   body.pg-solve .hero dl.facts dd {min-width:0;font:400 .98rem/1.55 var(--ui);overflow-wrap:anywhere}
   body.pg-solve main .agentbox pre {padding-top:4.3rem;font-size:.88rem;line-height:1.72}
-  body.pg-solve main .urlline {border:var(--fine);color:var(--gold2);background:var(--bg2);border-radius:6px}
+  body.pg-solve main .urlline {border:var(--fine);color:var(--gold2);background:var(--bg2);border-radius:var(--r-sm)}
   body.pg-solve main .agentbox .copy {left:auto;right:1rem;top:1rem;margin:0;min-width:6rem;min-height:2.45rem}
   body.pg-solve main .agentbox .sticker {top:.72rem;left:1rem;right:auto;transform:none;margin:0}
   body .hero h1 .stk,body.pg-catalogue .hero h1 .stk,body.pg-further .hero h1 .stk {white-space:normal}
@@ -118,7 +117,7 @@
   html body :is(.hero h1 .stk,.agentbox) .sticker > span {
     display:inline-flex;flex-flow:row wrap;align-items:center;gap:.35rem;clip-path:none;
     font:600 .72rem/1.3 var(--ui);text-shadow:none;letter-spacing:.09em;text-transform:uppercase;
-    background:var(--wash);color:var(--gold);border:var(--fine);border-radius:4px;
+    background:var(--wash);color:var(--gold);border:var(--fine);border-radius:var(--r-xs);
     width:auto;height:auto;padding:.5rem .72rem;transform:none;box-shadow:none;
   }
   body :is(.hero h1,.agentbox) .sticker small {display:none}
@@ -135,25 +134,25 @@
   }
   body.pg-catalogue .stand a.tile:first-child {border:0;padding-left:0}
   body.pg-catalogue .stand a.tile:hover {background:var(--panel2)}
-  body.pg-catalogue .stand a.tile b {font:400 clamp(2rem,3vw,2.9rem)/1 "Times New Roman",serif}
+  body.pg-catalogue .stand a.tile b {font:400 clamp(2rem,3vw,2.9rem)/1 var(--display)}
   body.pg-catalogue .stand a.tile small {font:400 .8rem/1.5 var(--ui)}
   body.pg-catalogue .hero > .sub + p {font:400 .94rem/1.7 var(--ui);color:var(--ink2)}
   body.pg-catalogue .hero button.deal,body .pgrid .pshare .btn:not(.alt),body .kofi a.btn {
-    background:var(--gold);border-radius:6px;color:var(--gold-ink);font:600 .93rem/1.5 var(--ui);
+    background:var(--gold);border-radius:var(--r-sm);color:var(--gold-ink);font:600 .93rem/1.5 var(--ui);
   }
   body.pg-catalogue .hero button.deal:hover,body .kofi a.btn:hover {background:var(--gold2)}
-  body.pg-archives main .kinds .n {font-family:"Times New Roman",serif;font-weight:400;color:var(--gold)}
+  body.pg-archives main .kinds .n {font-family:var(--display);font-weight:400;color:var(--gold)}
   body.pg-person .cab-leg {flex-wrap:wrap;gap:.4rem .85rem}
   body .hero .prank {padding:1.5rem}
-  body .hero .pshare .btn.alt {border-radius:6px;box-shadow:none;border:var(--fine)}
+  body .hero .pshare .btn.alt {border-radius:var(--r-sm);box-shadow:none;border:var(--fine)}
   body .hero .pshare .btn.alt:hover {background:var(--panel2);border-color:var(--gold)}
-  body .prank :is(.rk-n,.pstats b) {font-family:"Times New Roman",serif;color:var(--gold)}
+  body .prank :is(.rk-n,.pstats b) {font-family:var(--display);color:var(--gold)}
   body .hero .pav {border:var(--fine);outline:1px solid var(--gold);outline-offset:4px}
   body .hero .pid {gap:1.5rem}
   body .hero .pid h1 {margin:0}
   body .hero .psum {font:400 1.15rem/1.6 var(--ui);color:var(--ink2)}
   body main :is(.cfilters,.qbar) :is(input[type=search],input[type=text],input:not([type]),select,details.dd > summary) {
-    background-color:var(--bg2);border-radius:6px;border-color:var(--rule);
+    background-color:var(--bg2);border-radius:var(--r-sm);border-color:var(--rule);
     min-height:2.6rem;padding:.56rem .8rem;font:500 .9rem/1.5 var(--ui);
   }
   body main .cfilters details.dd.act > summary {background:var(--gold);color:var(--gold-ink)}
@@ -179,7 +178,7 @@
   body.pg-key-evolution .klegend.wide {grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
   body.pg-key-evolution .ksec h2 {font:var(--chapter);letter-spacing:-.03em}
   body.pg-secret main .sl > *,body.pg-secret main .sl-form > * {min-width:0}
-  body.pg-secret main .sl-form :is(input,textarea) {background:var(--bg2);border:var(--fine);border-radius:6px}
+  body.pg-secret main .sl-form :is(input,textarea) {background:var(--bg2);border:var(--fine);border-radius:var(--r-sm)}
   body.pg-secret main .sl-form :is(input,textarea):focus {border-color:var(--gold)}
   body.pg-secret main .sl-form label {color:var(--gold);font-weight:600}
   @media(max-width:1000px) {
@@ -201,8 +200,6 @@
   @media(max-width:760px) {
     body > section.hero:not(:has(.observatory)) {padding-block:2rem 1.25rem}
     body > section.hero:not(:has(.observatory))::after {max-height:18rem;width:80%;background-position:right -9rem top -6rem;opacity:.16}
-    body > section.hero:has(.hero-ms)::after {display:none}
-    body > section.hero .hero-ms {margin-top:-2rem}
     body > section.hero .kicker::before {width:1.8rem;margin-right:.6rem}
     body > section.hero .sub:not(.small) {font-size:.965rem}
     body > section.hero :is(.credits,.meta,.outcome) {font-size:.82rem}

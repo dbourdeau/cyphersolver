@@ -68,7 +68,7 @@ export async function support(){
   const data=await collection()
   const pages=Object.values(data.pages)
   const stats=make('div','x-stats')
-  for(const [n,label] of [[pages.length,'Indexed studies'],[Object.keys(data.names).length,'Contributors'],[new Set(pages.flatMap(p=>p.places||[])).size,'Places in the atlas']]){
+  for(const [n,label] of [[data.writeups||pages.length,'Write-ups'],[Object.keys(data.names).length,'Contributors'],[new Set(pages.flatMap(p=>p.places||[])).size,'Places in the atlas']]){
     stats.append(make('div','',`<strong>${n.toLocaleString('en-US')}</strong>${label}`))
   }
   if ($('.hero-fund')) {

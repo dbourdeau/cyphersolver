@@ -668,17 +668,12 @@
     if(!engine && location.protocol!=='file:') {
       await model(map).catch(err=>console.warn('Using flat cipher dial',err));
     }
-    const compare=document.querySelector('.version-link');
-    if(!engine) {
-      compare.href='?version=2';
-      compare.textContent='Try the Grand Cipher Engine (WebGL 2) ↗';
-      compare.hidden=false;
-    }
+    dial.classList.add('ready');        // the still behind the instrument has done its work
     last=0;
     if(!paused && !running) assembly=duration;
     schedule();
   }
   setPaused(paused);
-  if (!paused) decodeTitle();
+  if (!paused && performance.now()<4000) decodeTitle();      // not when the wheel is woken later, on a phone
   start();
 })();

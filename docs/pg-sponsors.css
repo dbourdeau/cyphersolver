@@ -22,7 +22,7 @@
 }
 .hero-fund .eyebrow,.hero-fund .actions a:not(.gold) {color:var(--brass)}
 .hero-fund h1 {
-  font:400 clamp(3.4rem,6.25vw,6.3rem)/.98 "Times New Roman",serif;
+  font:400 clamp(3.4rem,6.25vw,6.3rem)/.98 var(--display);
   letter-spacing:-.045em;color:#fff7e9;margin:.85rem 0 1.2rem;
 }
 .hero-fund em {color:#f8d59a}
@@ -32,7 +32,7 @@
 .actions a,.tier-heading a,.gift a,.research a {font:600 .96rem/1.4 var(--ui)}
 .pg-sponsors .gold,.choose {
   display:inline-flex;align-items:center;justify-content:center;min-height:46px;
-  font:650 .96rem/1.35 var(--ui);border-radius:5px;padding:.8rem 1.25rem;
+  font:650 .96rem/1.35 var(--ui);border-radius:var(--r-sm);padding:.8rem 1.25rem;
   background:var(--brass);color:#111c2b;border:0;text-align:center;
 }
 .pg-sponsors .gold:hover,.lead .choose:hover {background:#ffdda3;color:#111c2b}
@@ -42,10 +42,10 @@
 .tiers,.steps {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.75rem 0 1rem}
 body .tiers .tiercard {
   display:flex;flex-direction:column;gap:0;background:var(--panel);border:1px solid var(--rule);
-  border-radius:9px;padding:clamp(1.1rem,1.65vw,1.65rem);font: .95rem/1.5 var(--ui);
+  border-radius:var(--r-sm);padding:clamp(1.1rem,1.65vw,1.65rem);font: .95rem/1.5 var(--ui);
 }
 body .tiers .tiercard.lead {border-color:var(--gold);background:linear-gradient(155deg,#e9bb701c,transparent 78%),var(--panel)}
-.tiercard .price {font:400 clamp(2.55rem,3.5vw,3.65rem)/1 "Times New Roman",serif;letter-spacing:-.04em;color:var(--head)}
+.tiercard .price {font:400 clamp(2.55rem,3.5vw,3.65rem)/1 var(--display);letter-spacing:-.04em;color:var(--head)}
 .tiercard .period,.pg-sponsors .small,.pg-sponsors main .meta,.past {color:var(--muted);font-size:.88rem}
 .tiercard .period {margin:.25rem 0 1.1rem;padding-bottom:1.05rem;border-bottom:1px solid var(--rule)}
 .tiercard strong,.steps strong,.gift strong {font-weight:600;color:var(--head)}
@@ -55,8 +55,8 @@ body .tiers .tiercard.lead {border-color:var(--gold);background:linear-gradient(
 .choose {padding:.7rem .4rem}
 .tiercard:not(.lead) .choose {background:transparent;color:var(--gold2);border:1px solid var(--gold)}
 .tiercard:not(.lead) .choose:hover {background:var(--gold);color:var(--gold-ink)}
-.gift,.contact {border:var(--fine);border-radius:9px;background:var(--panel);padding:1.5rem 2rem;margin-top:1.8rem}
-.gift strong,.steps strong {display:block;font:400 1.55rem/1.15 "Times New Roman",serif;letter-spacing:-.02em}
+.gift,.contact {border:var(--fine);border-radius:var(--r-sm);background:var(--panel);padding:1.5rem 2rem;margin-top:1.8rem}
+.gift strong,.steps strong {display:block;font:400 1.55rem/1.15 var(--display);letter-spacing:-.02em}
 .gift p,.contact p {margin-top:.35rem}
 .gift a,.contact .gold {flex-shrink:0}
 .pg-sponsors main details {border-bottom:1px solid var(--rule);margin:0;padding:1rem 0}
@@ -77,7 +77,7 @@ body .tiers .tiercard.lead {border-color:var(--gold);background:linear-gradient(
 .contact a:has(img) {display:inline-block;margin-top:.6rem;border:0}
 body.pg-sponsors main {padding-bottom:3rem}
 #checkout {
-  width:min(92%,28rem);border:1px solid var(--gold);border-radius:10px;
+  width:min(92%,28rem);border:1px solid var(--gold);border-radius:var(--radius);
   background:var(--bg2);padding:2rem;color:var(--ink2);margin:auto;
 }
 #checkout::backdrop {background:#030a13c9}

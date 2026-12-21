@@ -148,11 +148,8 @@ def table_html(rows, reg, first='', models=None, last=None, sts=None, today='', 
     return f'<div class="tw wide an"><table class="ctable">\n<thead>{head}</thead>\n<tbody>\n' + '\n'.join(body) + '\n</tbody></table></div>'
 
 
-def card_html(w, ent, reg, pages_by_folder, profiles):
-    c = reg[w]
-    bits = [f'{CR.ROLE_LABEL[r]} &times;{n}' if n > 1 else CR.ROLE_LABEL[r]
-            for r, n in sorted(ent['roles'].items(), key=lambda rn: CR.ROLES.index(rn[0]))]
-    gh = ''.join(f' <a class="gh" href="https://github.com/{e(g)}" rel="noopener">@{e(g)}</a>' for g in c.get('github', []))
+def credit_items(ent, pages_by_folder, profiles):
+    """Every target a person is credited on, with each credit's role, note and source, oldest target first."""
     items = []
     by_folder = collections.defaultdict(list)
     for f, cr in ent['items']: by_folder[f].append(cr)
@@ -165,9 +162,19 @@ def card_html(w, ent, reg, pages_by_folder, profiles):
             src = f' <a class="src" href="{e(cr["source"])}" rel="noopener">source</a>' if str(cr.get('source', '')).startswith('http') else ''
             roles.append(f'<b>{lab}</b>{note}{src}')
         items.append(f'<li>{target_link(f, pages_by_folder, profiles)} &mdash; ' + '; '.join(roles) + '</li>')
+    return items
+
+
+def card_html(w, ent, reg, pages_by_folder, profiles):
+    c = reg[w]
+    bits = [f'{CR.ROLE_LABEL[r]} &times;{n}' if n > 1 else CR.ROLE_LABEL[r]
+            for r, n in sorted(ent['roles'].items(), key=lambda rn: CR.ROLES.index(rn[0]))]
+    gh = ''.join(f' <a class="gh" href="https://github.com/{e(g)}" rel="noopener">@{e(g)}</a>' for g in c.get('github', []))
+    items = credit_items(ent, pages_by_folder, profiles)
     more = ''
     if len(items) > 8:
-        more = (f'<details class="cmore"><summary>{len(items) - 5} more</summary><ul>' + ''.join(items[5:]) + '</ul></details>')
+        # the full list is on the person's own page; repeating it here made this page 2.4 MB
+        more = f'<p class="cmore"><a href="{PP.href(w)}#credits">{len(items) - 5} more, with notes and sources, on {e(c["name"])}&rsquo;s page &rarr;</a></p>'
         items = items[:5]
     return (f'<article class="ccard" id="{w}">\n<h3>{name_html(c)}{gh}</h3>\n'
             + (f'<p class="cnote">{e(PP.short_desc(c))}</p>\n' if PP.short_desc(c) else '')
@@ -549,7 +556,7 @@ def page(pages, profiles, reg, dates, version, today, sponsors=()):
 </tbody></table></div>
 
 <h2 id="people"><span class="num">05</span> Contributions in detail</h2>
-<p>Each contributor with every target they are credited on, and for what. An earlier solution that was never published is marked as unpublished and is credited only with the solver&rsquo;s agreement.</p>
+<p>Each contributor with what they are credited for; the full list of a person&rsquo;s targets is on their own page. An earlier solution that was never published is marked as unpublished and is credited only with the solver&rsquo;s agreement.</p>
 <div class="ccards">
 {cards}
 </div>
@@ -599,7 +606,7 @@ def helpband(pages, profiles, dates=None, today=None):
                 f'<span class="hb-t"><b>{verb}</b> <span class="hb-n">{count:,} {what}</span></span><span class="hb-d">{how}</span></a>')
     return f'''<!-- help:start -->
 <section class="helpband" id="help" aria-labelledby="hb-h">
-<h2 id="hb-h">Three ways to help</h2>
+<h2 id="hb-h">Help decipher one</h2>
 {mom}<div class="hb-grid">
 {way('catalogue.html', 'Help<br>Solve!', '', 'Solve a cipher', still_open, 'ciphers with no known decipherment', 'Pick one and try it, by hand or with an AI agent: each has instructions to hand over.')}
 {way('further.html', 'Finish<br>It!', ' alt', 'Finish a reading', fn, 'readings left partial', 'A value for a code group, a better reading of a line, a key found in another volume.')}
@@ -641,12 +648,12 @@ def leaderboard(pages, profiles, reg, dates, n=10):
     return f'''<!-- board:start -->
 <section class="homeboard" id="leaderboard" aria-labelledby="lb-h">
 <h2 id="lb-h">Leaderboard</h2>
-<p class="lb-intro">{ctx["n_ranked"]} people are credited so far, ranked by points. A full solve earns the most, weighted by how the key was found (ciphertext-only counts three times a plain solve) and by the target&rsquo;s score on the solved ranking; checks, new ciphers and other credits add a fixed amount. <a href="contributors.html#points">How points work</a>. {lead_txt}</p>
+<p class="lb-intro">{ctx["n_ranked"] + len(leads(reg))} people are credited so far. All but the project lead are ranked, by points. A full solve earns the most, weighted by how the key was found (ciphertext-only counts three times a plain solve) and by the target&rsquo;s score on the solved ranking; checks, new ciphers and other credits add a fixed amount. <a href="contributors.html#points">How points work</a>. {lead_txt}</p>
 <div class="tw"><table class="ctable lboard">
 <thead><tr><th class="n">#</th><th>Contributor</th><th class="n">Points</th><th class="n">Full solves</th><th class="n">Solutions</th><th class="n">Checks</th><th class="n">Targets</th><th>Models</th><th class="n">Last credit</th><th>Badges</th></tr></thead>
 <tbody>{"".join(rows)}</tbody></table></div>
 <script>{A.TIP_JS}</script>
-<p class="cs-all"><a href="contributors.html">All {ctx["n_ranked"]} contributors, the checkers and what each added &rarr;</a> &middot; <a href="credits.html">The credits ledger &rarr;</a></p>
+<p class="cs-all"><a href="contributors.html">All {ctx["n_ranked"] + len(leads(reg))} people credited, the checkers and what each added &rarr;</a> &middot; <a href="credits.html">The credits ledger &rarr;</a></p>
 </section>
 <!-- board:end -->'''
 
