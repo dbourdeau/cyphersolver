@@ -49,7 +49,7 @@ The solver read a dotted 11 and a plain 11 as the same letter, m. The keys of te
 The writer has had a note from the recipient. The people meant by C. V. and R. are inconstant. There is a rumour that R. would marry his daughter to Thököly. The recipient must be careful not to be made a fool of. V. is said to want to hire two thousand men, perhaps for a revenge. The writer asks for true news so as to steer his own affairs, and mentions that P. has died. The initials C. V., R., A., K., P., V. and q. are not explained and are not identified here.
 
 ## Who read it before
-No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* was not opened (no free copy of the volumes wanted was found), so whether the letter is new is not settled.
+No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none. Benedek Láng, *Real Life Cryptology* (2018), lists no letter from the Benigni collection. *Teleki Mihály levelezése* I-VIII (ed. Sámuel Gergely, 1905-1926; free scans at https://eda.eme.ro/handle/10598/9109) was searched on 21 Dec 2026 by a spelling-tolerant match of the whole reading against every page, and by names and phrases in volumes VII and VIII. The letter is not printed there: no page shares more than 0.07 of its seven-letter pieces, against 0.94 to 0.99 for a printed page respelt as a control. The edition stops in 1679 and the letter is undated, so it may be later than anything printed there. We know of no earlier reading.
 
 ## Corrections in the reading, each counted as a hole
 | place | key gives | read as | ground |
@@ -69,7 +69,6 @@ No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none.
 - Three slips of the writer (G04, G05, H13) - blocker: none can lift them; the figures are plain and the words not in doubt.
 - 43, used once (H14) - blocker: no-key-material; a second letter in this key would settle it.
 - Clear words at G08 ("az mar nin z üttig") and H10 ("firmat") are not surely read; they are not cipher and are not counted - blocker: illegible to this reader.
-- Whether *Teleki Mihály levelezése* prints this letter - blocker: no free copy found; a library copy or a subscription database would settle it.
 - The initials - blocker: no-key-material; other letters of the same correspondents would be needed.
 
 ## Escalation
