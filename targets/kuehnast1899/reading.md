@@ -13,9 +13,9 @@
 # @L10: Sonnenkarte. Ich bin froh, dass ich
 # @L11: sie selbst vom Postboten entgegen-
 # @L12: nahm. Auhserdem muhs ich jede Ver-
-# @L13: antwortung für diesige Post-
-# @L14: verhältnisse ablehnen. Schluhs u. Kuhs
+# @L13: antwortung für Küdinghovener Filial-
+# @L14: postverhältnisse ablehnen. Schluhs u. Kuhs
 
 ## Continuous German text (rejoining the five line-end `=` hyphenations; clear printed caption in *italics*)
 # Clear printed caption: hol' die Ansichtskarten!
-**Ja verd....! Nicht einmal dir kann ich's mehr recht machen, wie deine letzte, im übrigen ja, wie auch die andern zwei Künstlerkarten; sehr hübsche und daher von mir mit herzlichem Dank entgegengenommene, in etwas merkwürdigem Tone abgefasste Sonnenkarte. Ich bin froh, dass ich sie selbst vom Postboten entgegennahm. Auhserdem muhs ich jede Verantwortung für diesige Postverhältnisse ablehnen. Schluhs u. Kuhs**
+**Ja verd....! Nicht einmal dir kann ich's mehr recht machen, wie deine letzte, im übrigen ja, wie auch die andern zwei Künstlerkarten; sehr hübsche und daher von mir mit herzlichem Dank entgegengenommene, in etwas merkwürdigem Tone abgefasste Sonnenkarte. Ich bin froh, dass ich sie selbst vom Postboten entgegennahm. Auhserdem muhs ich jede Verantwortung für Küdinghovener Filial-postverhältnisse ablehnen. Schluhs u. Kuhs**

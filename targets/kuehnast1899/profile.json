@@ -25,7 +25,7 @@
         "source": "No decipherment appears on the postcard or in the HCPortal 905 record."
       },
       "length": {
-        "tokens": 334,
+        "tokens": 346,
         "distinct": 24,
         "unit": "symbols",
         "measured": true,
@@ -64,12 +64,14 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no"
+      "exists": "online",
+      "where": "https://github.com/JOPPA5/hcsolve/blob/48e850e2/ciphers/hcp-905/SOLUTION.md",
+      "used": true
     },
     "inputs": [
       "images"
     ],
-    "attack": "ciphertext-only",
+    "attack": "published key",
     "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
     "models": [
       "gemini-3-pro"
@@ -113,8 +115,8 @@
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "first_break": true,
+    "method": "read from existing decipherment",
+    "first_break": false,
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
@@ -127,10 +129,25 @@
     "provenance": "contributed",
     "credits": [
       {
+        "who": "pavuk",
+        "role": "prior solution",
+        "note": "Published the complete Pigpen key and reading in JOPPA5/hcsolve (ciphers/hcp-905/SOLUTION.md, commit 48e850e2)."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "note": "Prior key and reading in JOPPA5/hcsolve (ciphers/hcp-905/SOLUTION.md)."
+      },
+      {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-19",
-        "note": "Recovered the 25-letter Bonn Pigpen variant from ciphertext alone and transcribed/read all 14 lines (334 glyphs, 60/60 words (65/65 line-segments)), with AI assistance (Gemini)."
+        "note": "Sign-by-sign Pigpen transcription (346 signs across 14 rows) and mechanical replay verifying Pavuk's reading, with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 7181."
       }
     ],
     "texts": [
