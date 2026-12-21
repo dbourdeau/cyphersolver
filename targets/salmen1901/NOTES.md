@@ -53,6 +53,7 @@ Run `python replay.py` in this folder to check the literal output, validation pa
 OpenAI GPT-6.3 Astra transcribed the numbers and chose the word divisions with the alphabet as printed by offgramercy and Eugen Antal’s partial reading in hand. Anthropic Claude Opus 5.5 saw that proposal before checking the lower column and margins on the image and reapplying the key. OpenAI Codex prepared the files and checked the readings against the scans. No person collated the signs for this submission. See [earlier readings and search limits](PRIOR_ART.md).
 
 ## Added sibling cards (`cards/7175`, `cards/7178`, `cards/7179`, `cards/7180`)
+- **Catalogue `#7178` (5 July 1900; HCPortal 1084, `cards/7178/`):** Dortmund Fredenbaum streetcar card (`fritzsalmen-05`; Eugen Antal report 05). 45 of 48 cipher words read (3 watermark-obscured holes = 93.75%, `read in part`); completes the multi-panel reading order.
 
 Four additional cards in the same Salmen–Braun 1–25 alphabet are stored under `cards/<id>/` (scans linked via HCPortal URLs, not republished):
 

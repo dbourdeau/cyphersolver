@@ -1,6 +1,6 @@
 # Franziska ("Fränz") Braun to Fritz Salmen, New Year Clover Postcard (1 January 1902; Catalogue #7175 / HCPortal 930)
 
-Status: read (40 of 41 cipher words read verbatim, `0.974`; 191 cipher code units, 1 marked haplography `[Mitternacht]` counted as 1 hole; `first_break: false`, `read with known key`). Completes the full 12-line New Year message on the unresized 3410×2265 master scan, resolving the previously unread six-line rhyming middle stanza (`L03`–`L08`: *Um Mit[t]ernacht die Glocken klingen / in feierlichem Schall; / ein neues Jahr hebt seine Schwingen, / o möge es dir Segen bringen, / dir und [dein] deinen all!*).
+Status: read (40 of 41 cipher words read verbatim, `0.976`; 191 cipher code units, 1 marked haplography `[Mitternacht]` counted as 1 hole; `first_break: false`, `read with known key`). Completes the full 12-line New Year message on the unresized 3410×2265 master scan, resolving the previously unread six-line rhyming middle stanza (`L03`–`L08`: *Um Mit[t]ernacht die Glocken klingen / in feierlichem Schall; / ein neues Jahr hebt seine Schwingen, / o möge es dir Segen bringen, / dir und den Deinen all!*).
 
 ## 1. Archival & Postal Context
 - **Object:** Embossed four-leaf clover New Year postcard printed *Glückliches 1902*, Tobias Schrödel collection, HCPortal 930 (`cpc_1902-01-01_DE_Dortmund_DE_Dortmund_fritzsalmen-21`), Cyphersolver catalogue `#7175`.
@@ -16,7 +16,7 @@ Status: read (40 of 41 cipher words read verbatim, `0.974`; 191 cipher code unit
 
 ## Transcription doubts
 - `129195171313819.` (`L03` group 2) - read: `Mit[t]ernacht`; checked: image, decode, transcription; the manuscript has only one `19` (`t`) between `9` (`i`) and `5` (`e`), reflecting haplography of doubled `t` in cipher.
-- `4513.` (`L08` group 3) - read: `dein`; checked: image, decode, transcription; the leading `4` is slightly blotted where the writer hesitated before writing the full dative plural `45913513.` (`deinen`) right after it.
+- `4513.` (`L08` group 3) - read: `den`; checked: image, decode, transcription; the leading `4` is slightly blotted where the writer hesitated before writing the full dative plural `45913513.` (`deinen`) right after it.
 - `11111!` (`L08` group 5) - read: `all!`; checked: image, decode, transcription; five consecutive vertical `1` strokes segment uniquely as `1` (`a`) + `11` (`l`) + `11` (`l`) rhyming with `183811111.;` (`Schall;`) in `L05`.
 
 ## Escalation

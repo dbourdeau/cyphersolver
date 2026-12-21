@@ -1,6 +1,6 @@
 # Franziska ("Fränz") Braun to Fritz Salmen, Dortmund Fredenbaum Postcard (5 July 1900; Catalogue #7178 / HCPortal 1084)
 
-Status: read in part (46 of 49 cipher words read verbatim, `0.939`; 197 valued cipher code units plus 3 watermark-obscured holes; `first_break: false`, `read with known key`). Recovers the full multi-panel reading order (right margin `L01`–`L04` → bottom margin `L05`–`L09` → top sky margin `L10`–`L13`) and resolves the adjoining numerical body left unread in earlier summaries.
+Status: read in part (45 of 48 cipher words read verbatim, `0.9375`; 197 valued cipher code units plus 3 watermark-obscured holes; `first_break: false`, `read with known key`). Recovers the full multi-panel reading order (right margin `L01`–`L04` → bottom margin `L05`–`L09` → top sky margin `L10`–`L13`) and resolves the adjoining numerical body left unread in earlier summaries.
 
 ## 1. Archival & Postal Context
 - **Object:** Illustrated streetcar postcard *Gruss aus Dortmund / Dortmund, Fredenbaum* (Heinrich Cramer, Dortmund), Tobias Schrödel collection, HCPortal 1084 (`cpc_1900-07-05_DE_Dortmund_DE_Hier_fritzsalmen-05`), Cyphersolver catalogue `#7178`.
@@ -31,5 +31,4 @@ Status: read in part (46 of 49 cipher words read verbatim, `0.939`; 197 valued c
 
 ## Prior work & contribution
 - **Eugen Antal** (`HCPortal_FritzSalmen_05_report.pdf`, 3 Nov 2026) already read the top note and parts of the body.
-- **Lisa** (Cipherbrain comment, 11 Feb 2020, linked in `targets/salmen1901/NOTES.md`) read both 1900 Salmen cards using the same alphabet.
-- **This contribution (`agp1p7`):** full digit-by-digit transcription, mechanical replay, and completion of the remaining body lines (46 of 49 words read, 3 open).
+- **This contribution (`agp1p7`):** full digit-by-digit transcription, mechanical replay, and completion of the remaining body lines (45 of 48 words read, 3 open).
