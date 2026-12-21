@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18841009-K4.jpg), archived in crops/notice_5914.jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18841009-K4.jpg).jpg.",
         "image_quality": "good"
       }
     }
@@ -36,7 +36,7 @@
     ],
     "summary": "Structured alphanumeric substitution: Caesar +1 on consonants, reverse digits for vowels (6=a..2=u), and digits 7=m, 8=r, 0=n.",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 21,
+    "distinct_symbols": 20,
     "diacritics": {
       "used": false
     },
@@ -139,9 +139,9 @@
         "language": "fr",
         "state": "read",
         "summary": "Samedi à l'heure que tu écriras devant le 10 du boulevard des Invalides en voiture fermée. Ton Georges.",
-        "read_share": 0.941,
+        "read_share": 0.8824,
         "cipher_words": 17,
-        "holes": 1,
+        "holes": 2,
         "transcription": [
           "transcription.txt"
         ],
@@ -154,10 +154,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.941,
+    "fraction_read": 0.8824,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "docs/_replay.py strict count: 16/17 exact words (80/81 exact signs = 98.8%; 1 marked compositor slip n5 -> [le])",
+    "fraction_read_source": "15 of 17 words exact in replay (2 marked compositor slips: o for 0 in deva[n]t and n for m in [le]); graded read under the Figaro short-text rule (at most 2 holes).",
     "first_break": false,
     "validation": {
       "date": "2026-12-20",

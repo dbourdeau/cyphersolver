@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810618-83.jpg), archived in crops/notice_5686.jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810618-83.jpg).jpg.",
         "image_quality": "good"
       }
     }
@@ -36,7 +36,7 @@
     ],
     "summary": "Alphanumeric monoalphabetic substitution of Italian (digits 0–8 and letters b–h, x; typesetter 'o' for '0' in o4c4 = bene).",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 18,
+    "distinct_symbols": 17,
     "diacritics": {
       "used": false
     },
@@ -140,9 +140,9 @@
         "language": "it",
         "state": "read",
         "summary": "Understood well, my adored Lucia. Always buy Figaro Saturday and Tuesday. I send you a kiss. T.",
-        "read_share": 1.0,
+        "read_share": 0.9412,
         "cipher_words": 16,
-        "holes": 0,
+        "holes": 1,
         "transcription": [
           "transcription.txt"
         ],
@@ -154,10 +154,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9412,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "All 72 of 72 printed cipher signs mechanically reproduced via replay.py.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "16 of 17 words exact in replay (1 marked slip: o for 0 in [b]ene); graded read under the Figaro short-text rule.",
     "first_break": false,
     "validation": {
       "date": "2026-12-20",

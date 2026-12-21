@@ -2,7 +2,7 @@
 
 Three-line French *K. 4.* personal notice in *Le Figaro* (9 October 1884) encrypted with a structured alphanumeric substitution: Caesar +1 on consonants (`b->c`, `c->d`, `d->e`, `f->g`, `g->h`, `h->i`, `l->m`, `q->r`, `s->t`, `t->u`, `v->w`), reverse vowel digits (`2=u`, `3=o`, `4=i`, `5=e`, `6=a`), and frequent-consonant digits (`7=m`, `8=r`, `0=n`). The street number `10` (*10, boulevard des Invalides*) appears in cleartext.
 
-# @L01: samedi a lheure que tu ecriras devant [le]
+# @L01: samedi a lheure que tu ecriras deva[n]t [le]
 # @L02: du boulevard des invalides en voiture
 # @L03: fermee ton georges
 

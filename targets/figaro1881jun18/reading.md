@@ -2,7 +2,7 @@
 
 Personal notice under rubric `83.` in *Le Figaro* (1881-06-18), enciphered in Italian.
 
-# @L01: capito bene mia adorata lucia compra
+# @L01: capito [b]ene mia adorata lucia compra
 # @L02: sempre figaro sabato e martedi ti mando
 # @L03: un bacio t
 
