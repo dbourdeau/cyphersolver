@@ -1,0 +1,16 @@
+{
+  "name": "sperling1679 H1 (frozen key v4 on virgin blind bare dispatches R0003391 00153L + 00161R-00162L, 373 groups, lex)",
+  "manifest": "MANIFEST_v1.sha256",
+  "key": "key_v4_folded.tsv",
+  "holdout": "holdout_00153L_00161R_00162L.txt",
+  "lexicon": "lexicon_sv_v1.txt",
+  "metric": "lex",
+  "min_word": 4,
+  "min_groups": 2,
+  "threshold": 0.35,
+  "margin": 0.2,
+  "controls": 200,
+  "seed": 20261221,
+  "result": "RESULT_v1.json",
+  "notes": "Blind single-pass AI transcriptions of two completely unseen, non-doublet bare System 3 dispatches in R0003391 (00153L, 31 Jan/3 Feb 1679, 187 groups; 00161R-00162L, 19 Feb 1679, 186 groups). Round 37 proposed 00133L was excluded after discovering it is the bare doublet of newly found glossed leaf 00132L. Lexicon is verbatim lang/lexicons/sv.json.gz; key values folded v/w->u and j->i to match sv.json.gz."
+}
