@@ -72,7 +72,7 @@ body .tiers .tiercard.lead {border-color:var(--gold);background:linear-gradient(
 .steps li::before {counter-increment:step;content:counter(step,decimal-leading-zero);color:var(--gold);font:500 .95rem var(--mono)}
 .steps strong {margin:.6rem 0}
 .wall {display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1rem}
-#backers:has(.wall .empty):not(:has(.past)) {display:none}
+#backers:has(.wall p.empty):not(:has(.past)) {display:none}
 .contact img.email {max-width:100%;height:auto;width:13rem}
 .contact a:has(img) {display:inline-block;margin-top:.6rem;border:0}
 body.pg-sponsors main {padding-bottom:3rem}
