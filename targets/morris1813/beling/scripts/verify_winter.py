@@ -9,7 +9,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import decode650
+import decode650_winter
 
 target = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(target))
@@ -33,10 +33,10 @@ def body(path):
 def verify(folder, doc):
     base, marked, carriers = copies[folder.name]
     f = folder / 'transcription.txt'
-    decode = subprocess.check_output([sys.executable, '-B', decode650.__file__, f])
+    decode = subprocess.check_output([sys.executable, '-B', decode650_winter.__file__, f])
     assert decode.decode('utf-8').splitlines() == (folder / 'line_by_line_decode.txt').read_text(encoding='utf-8').splitlines(), folder
-    counts = Counter(token[0] for _, tokens in decode650.load(f) for token in tokens)
-    unusual = [(label, t[1]) for label, tokens in decode650.load(f)
+    counts = Counter(token[0] for _, tokens in decode650_winter.load(f) for token in tokens)
+    unusual = [(label, t[1]) for label, tokens in decode650_winter.load(f)
                for t in tokens if t[0] == 'code' and not 1 <= t[1] <= 1600]
     expected = [('F52R.L05', 1832), ('F53L.L15', 1856)] if doc == 'f0039' else []
     assert unusual == expected, (folder, unusual)

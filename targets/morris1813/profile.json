@@ -34,7 +34,7 @@
     "by": "llm from images",
     "source": "NARA M31 roll 14 frames 0036-0038; M37 roll 2 391R-392L read on the image at this copy's holes",
     "image_quality": "good",
-    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 88 doubtful or disputed groups re-read on the image alone by two readers (24 settled, 64 kept doubtful); the 22 changes made after decoding in the first package undone (2 settled to the digit first written, 20 not settled). 47 words carried by the M37 copy's groups, settled on its image by both readers. Group count by decode650.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
+    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 88 doubtful or disputed groups re-read on the image alone by two readers (24 settled, 64 kept doubtful); the 22 changes made after decoding in the first package undone (2 settled to the digit first written, 20 not settled). 47 words carried by the M37 copy's groups, settled on its image by both readers. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
    }
   },
   {
@@ -70,7 +70,7 @@
     "source": "NARA M31 roll 14 frames 0038, 0039, 0052, 0053, 0054 (free images)",
     "corrections": 3,
     "image_quality": "good",
-    "notes": "Six pages of the Duplicate. The first pass used the existing page 4 digits. Two readers reconsidered all 272 doubtful places from images before applying the key, retaining 184 doubts. The marked copy and carriers.tsv identify 130 words from the other coded copies. See checks.md and seven_sites.tsv. Group count by decode650.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
+    "notes": "Six pages of the Duplicate. The first pass used the existing page 4 digits. Two readers reconsidered all 272 doubtful places from images before applying the key, retaining 184 doubts. The marked copy and carriers.tsv identify 130 words from the other coded copies. See checks.md and seven_sites.tsv. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
    }
   },
   {
@@ -104,7 +104,7 @@
     "by": "llm from images",
     "source": "NARA M31 roll 14 frames 0057-0058; Duplicate 0067R-0068 transcribed in full by the blind reader; original 0066/0069R read at 17 places",
     "image_quality": "good",
-    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 45 doubtful or disputed groups re-read on the image alone by two readers (13 settled, 32 kept doubtful); the six changes made after decoding undone (1 settled to the digit first written, 5 not settled). 16 words carried by the Duplicate, 3 by the original, each settled on its image by both readers. Group count by decode650.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
+    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 45 doubtful or disputed groups re-read on the image alone by two readers (13 settled, 32 kept doubtful); the six changes made after decoding undone (1 settled to the digit first written, 5 not settled). 16 words carried by the Duplicate, 3 by the original, each settled on its image by both readers. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
    }
   },
   {
@@ -1157,7 +1157,7 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "The JQA code table (../jqa/code_table.tsv), rebuilt in targets/jqa for JQA's 1811-1812 St Petersburg despatches and not tied to Morris, found here to fit Morris's groups once his sixteen blocks of 100 are taken in reverse order (block_map.tsv, recovered from the ciphertext). The fifteen readings apply the surviving State Department sheet WE028 (M97 roll 13, frames 1056 and 1057) under that reversal. The marked readings identify 196 words using other coded copies. One of these, consent, already counts under the one-digit rule in the base copy. Three of those on 14 January were checked with a clerk’s words in view. Clear texts supply no counted word there.",
@@ -1472,7 +1472,7 @@
     "decryption": "beling/letters/1813-12-17_Triplicate/line_by_line_decode.txt",
     "reading": "beling/letters/1813-12-17_Triplicate/reading.txt",
     "language": "en",
-    "state": "read",
+    "state": "read in part",
     "cipher_words": 575,
     "holes": 21,
     "read_share": 0.963,
@@ -1493,7 +1493,7 @@
     ],
     "reading": "beling/letters/1814-01-04/reading.txt",
     "language": "en",
-    "state": "read",
+    "state": "read in part",
     "read_share": 0.979,
     "reading_review": {
      "grade": "A",
@@ -1517,7 +1517,7 @@
     "decryption": "beling/letters/1814-01-14_Triplicate/line_by_line_decode.txt",
     "reading": "beling/letters/1814-01-14_Triplicate/reading.txt",
     "language": "en",
-    "state": "read",
+    "state": "read in part",
     "cipher_words": 353,
     "holes": 6,
     "read_share": 0.983,
@@ -1792,7 +1792,7 @@
    "block_map.tsv",
    "beling/key/codebook_M97_13_transcription.csv"
   ],
-  "notes": "Contributed by WAINUT (catalogue 650, PR #114: the block reversal and frame 0039) and Andrew Beling, with AI agents (PR #200: the WE028 key sheet, five letters and frame 0039 reread; PR #415: Nos. 18, 19, 24, 25, 28). Integrated 12 Nov 2026: read_share on every letter is the word share of word_share.py (README read bar: unread groups, guessed words and supplied letters are holes); the contributor's own figure for the five PR #415 letters is a share of groups (0.981, 0.955, 0.980, 1.000, 1.000; beling/scripts/read_share.py). The earlier profile covered only page 4 of the January proposal and cover letter. Its October review still concerns that page alone. The 20 December count uses the full letter and adds the Triplicates of 17 December and 14 January. All fifteen pass the word threshold when read as letters, as with No. 27. The three winter base copies alone each fall short. The older codes_open inventory is limited to the seven decode650 letters covered by the November audit. Brice Dudout’s three Claiborne letters are separately recorded from the contemporary decipherments in the Madison edition.",
+  "notes": "Contributed by WAINUT (catalogue 650, PR #114: the block reversal and frame 0039) and Andrew Beling, with AI agents (PR #200: the WE028 key sheet, five letters and frame 0039 reread; PR #415: Nos. 18, 19, 24, 25, 28). Integrated 12 Nov 2026: read_share on every letter is the word share of word_share.py (README read bar: unread groups, guessed words and supplied letters are holes); the contributor's own figure for the five PR #415 letters is a share of groups (0.981, 0.955, 0.980, 1.000, 1.000; beling/scripts/read_share.py). The earlier profile covered only page 4 of the January proposal and cover letter. Its October review still concerns that page alone. The 20 December count uses the full letter and adds the Triplicates of 17 December and 14 January. All fifteen pass the word threshold when read as letters, as with No. 27. The three winter base copies alone each fall short, so the class and those three texts stay read in part. The older codes_open inventory is limited to the seven decode650 letters covered by the November audit. Brice Dudout’s three Claiborne letters are separately recorded from the contemporary decipherments in the Madison edition.",
   "fraction_read_unit": "words"
  }
 }

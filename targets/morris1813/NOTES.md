@@ -1,8 +1,9 @@
 # Anthony Morris to James Monroe, Cadiz/Madrid 1813-15: the State Department code with its blocks reversed
 
 The fifteen Morris texts give **5,094 of 5,179 cipher words (98.4%)**, with 85 holes. The profile counts a letter once across its
-coded copies, following No. 27. Each letter meets the threshold on that basis. The table gives the alternative if only the base copy
-of each of the three winter letters counts. Each of those copies falls short on its own.
+coded copies, following No. 27. If only the base copy of each of the three winter letters counts, the figure is **4,899 of 5,180
+(94.6%)**, with 281 holes. Each of those three copies falls short of 95% on its own, so the class stays *read in part* and the
+three letters are recorded as read in part (maintainers' review of PR #2903, 20 Dec 2026). The table gives both counts.
 
 | Morris text | Base copy | Across the coded copies | Additional evidence |
 |---|---:|---:|---|
@@ -18,10 +19,10 @@ and read part of frame 0039 (PR #114). Andrew Beling and AI agents contributed t
 neighbouring Triplicates, and corrects the old frame list. The earlier dates and counts below describe their own stages.
 Brice Dudout independently verified the system (PR #570). No claim of previously unknown contents is made.
 
-**Two decisions for review.** The catalogue originally listed runs of code. By 3 November it had narrowed entry 650 to
+**For review.** The catalogue originally listed runs of code. By 3 November it had narrowed entry 650 to
 Nos. 18, 28 and the despatch on 0220–0221 (Nos. 24 and 25), already covered. We include both Triplicates as further texts
-of the same series. Should the December letter also be listed under 650? Does the precedent of No. 27 apply to these three
-letters, where other coded witnesses were consulted at the base copy's holes after decoding? The October review of 0039
+of the same series. Should the December letter also be listed under 650? In these three letters the other coded copies were
+consulted at the base copy's holes after decoding. The October review of 0039
 applies only to that page. The expanded text and the additions need review.
 
 **Reproduction.** Run `python3 word_share.py` in this folder for every hole and `python3 beling/scripts/verify_winter.py`
@@ -32,10 +33,11 @@ C supplies 393 (ent) directly where B has 293. The other 129 marks replace holes
 The two Triplicates mark 66 more words. Every code group comes from a transcription and the values come from
 `beling/key/codebook_M97_13_transcription.csv`. Clear copies inform the sense and supply no counted words.
 
-The transcription length counts one group per entry returned by `decode650.load`, excluding clear text. The letters have
+The transcription length counts one group per entry returned by `decode650_winter.load`, excluding clear text. The letters have
 845, 3,372 and 536 groups in their base copies, including respectively two, one and zero cut groups. This is a custom
-count because of the mixed text and doubt annotations. The decoder now recognizes numeric groups with parentheses,
-a comma or the double stroke, and leaves cut groups explicitly unread. The six pages of copy B are printed in reading
+count because of the mixed text and doubt annotations. For these letters `beling/scripts/decode650_winter.py` recognizes numeric
+groups with parentheses, a comma or the double stroke, and leaves cut groups explicitly unread. `decode650.py`, hashed in
+`beling/SHA256SUMS.txt`, is unchanged. The six pages of copy B are printed in reading
 order. Frame 0039 uses the numeric transcription with image verdicts. The earlier transcription with marks beneath the
 figures is retained in `beling/frame39/`. The profile uses the complete letter once, keeping the identifier `f0039`.
 
@@ -795,13 +797,14 @@ These are not gaps in the reading (12 Nov 2026):
 - `beling/letters/<date>_No<n>/` (catalogue 650 letters Nos. 18, 19, 24, 25, 28): `transcription.txt`,
   `line_by_line_decode.txt` (output of `beling/scripts/decode650.py`), `reading.txt`; for Nos. 24 and 25 the clerk's
   decipherment and the test against it
-- `beling/scripts/`: `decode650.py`, `score_interlinear.py`, `read_share.py` (Python standard library)
+- `beling/scripts/`: `decode650.py`, `score_interlinear.py`, `read_share.py`; for the three winter letters `decode650_winter.py`
+  and `verify_winter.py` (Python standard library)
 - `beling/letters/1814-11-20_Cevallos/` and `beling/letters/1814-06-21_No17/` (added at integration, 12 Nov 2026):
   `transcription.txt`, `line_by_line_decode.txt`, `reading.txt`; the first also `translation.txt`
 - `word_share.py`, `word_share.txt`: the share of coded words read in each letter reading, by one rule
 - `beling/slips_2026-11-22/` (22 Nov 2026): the image check of the three one-digit places, `README.md`,
   `readings.tsv` with the frame links and pixel boxes the two blind readings were cut from (the crops are not committed)
-- `beling/letters/1814-01-04/` (18-19 Dec 2026): the letter of 4 January 1814: `transcription.txt` (copy B, version 3, all six pages, open doubts marked), `line_by_line_decode.txt` (decode650.py on it), `reading.txt` (three coded copies, counted), `reading_copyB_alone.txt`, `reading_three_copy_marked.txt`, `carriers.tsv`, `checks.md`, `image_verdicts.tsv`, `collation_three_copies.tsv`, `copy_agreement.txt`, the builder's two readers' files and settlement tables, `collation_B_C.tsv`, `frame0039_blind_reread_diff.tsv`
+- `beling/letters/1814-01-04/` (18-19 Dec 2026): the letter of 4 January 1814: `transcription.txt` (copy B, version 3, all six pages, open doubts marked), `line_by_line_decode.txt` (decode650_winter.py on it), `reading.txt` (three coded copies, counted), `reading_copyB_alone.txt`, `reading_three_copy_marked.txt`, `carriers.tsv`, `checks.md`, `image_verdicts.tsv`, `collation_three_copies.tsv`, `copy_agreement.txt`, the builder's two readers' files and settlement tables, `collation_B_C.tsv`, `frame0039_blind_reread_diff.tsv`
 - `beling/claiborne_reading_period.txt` (18 Dec 2026): the three Claiborne letters as read at the time, from the Madison edition
 - `claiborne/` (folded in on 14 Nov 2026 from `targets/claiborne1806`, PR #564 and PR #581, Brice Dudout): `transcription.txt`
   (the groups of the three letters lined up with the period readings), `transcription_corrections.tsv` (three corrections seen on
@@ -996,7 +999,7 @@ The tables include the candidates and their image verdicts.
 | Cadiz, Friday 17 Dec 1813, "(Triplicate)" | 0036, 0037, 0038 top | 575 words, 68 holes, **0.882** (read in part) | 575 words, 21 holes, **0.963** (read) | 47 from M37 |
 | Cadiz, 14 Jan 1814, "(Triplicate)", P.S. 19 Jan | 0057 left (lower) and right, 0058 | 353 words, 25 holes, **0.929** (read in part) | 353 words, 6 holes, **0.983** (read) | 16 from the Duplicate, 3 from the original (clerk's words in view) |
 
-By the README read bar each letter is *read in part* on its own copy and *read* on the collated reading. The review question is above, and the precedent in this target is No. 27 ("Text follows Copy A, using Copy B where A is at
+By the README read bar each letter is *read in part* on its own copy and would be *read* on the collated reading. It is recorded as read in part (see the top of this file). The precedent in this target is No. 27 ("Text follows Copy A, using Copy B where A is at
 fault"). In both letters the other copies were read **after** this copy had been decoded, at this copy's holes (unlike No. 18, where
 the copies were collated before decoding); the agreement of the copies over every place is reported below so that the collation can be
 judged.
