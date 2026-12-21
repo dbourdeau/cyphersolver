@@ -14,7 +14,7 @@ Stockholm, Riksarkivet, *Riksregistraturet*, `SE/RA/1112.1/B/156` (1626–1627),
 
 ## System (`key.tsv`) and distinction from `targets/casimir1629`
 
-The active alphabet occupies the exact 72-code block **`14–85`**, arranged as a **6 × 4 column-major × 3-homophone Latin table** (`base(r, c) = 14 + 12(r-1) + 3(c-1)`), with 27 observed nulls strictly outside `14–85` (`8, 10, 86–92, 94–97, 99–101, 107, 112, 130, 456`, capital letters `D, M, N, O, S`, and planetary symbols `♂, ☿`).
+The active alphabet occupies the exact 72-code block **`14–85`**, arranged as a **6 × 4 column-major × 3-homophone Latin table** (`base(r, c) = 14 + 12(r-1) + 3(c-1)`), with 27 observed nulls strictly outside `14–85` (`8, 10, 86–92, 94–97, 99–101, 107, 112, 130, 456`, capital letters `D, M, N, O, S`, Mars symbol `♂`, and an oblong looped-box null `▭`).
 
 **One key, one entry — why this is a distinct sibling table from `targets/casimir1629`:**
 This table shares the same `14–85` grid and 60 of 66 attested letter assignments with `targets/casimir1629` (Pfalzgraf Johann Casimir to Ludwig Camerarius, 1629, BSB Clm 10382), and is the Latin variant of the same chancery template. However, **six letter codes in two entire 3-homophone blocks directly conflict** between the two targets, with every conflicting value directly attested in multiple unambiguous words:
@@ -25,7 +25,7 @@ This table shares the same `14–85` grid and 60 of 66 attested letter assignmen
 | `59, 60, 61` | **`v` (`v/w`)** (all 3 codes attested) | **`x`** (`61` × 1 on 470) | `59 41 47` = *vix*; `44 14 59` = *Paw*; `62 60 63 21 23 36 82` = *eventus*; `40 41 60 42 23 14 24 43 80` = *civitatis*; `20 14 60 41 26 35 80` = *navibus*; `61 63 66` = *vel*; `75 15 61 62 16 22 25` = *faveant* | `69 62 61` = *Rex* (scan 470.29, status `ok`) |
 | `56, 57, 58` | **`q`** (`56, 57` attested) | `?` (not seen) | `56 35 32 36 81 57 37 64` = *quousque*; `57 37 16 51 41 34` = *Quadio* | not seen in `casimir1629` |
 
-In addition, `salvius1627` attests `71 = y` (blindly in `cyfras` in Letter 2) and non-numeric word-internal nulls (`D, M, N, O, S, ♂, ☿`, e.g. `39 32 77 M 78 36 20 41 81` = *communis*, `♂ 42 112 52 62 92 79` = *idem*). Because `47–49` and `59–61` are transposed between the Latin (`x` / `v`) and German (`w` / `x`) tables, a single `key.tsv` cannot decode both `salvius1627` and `casimir1629` without corrupting every `v`, `w`, and `x`.
+In addition, `salvius1627` attests `71 = y` (blindly in `cyfras` in Letter 2) and non-numeric word-internal nulls (`D, M, N, O, S, ♂, ▭`, e.g. `39 32 77 M 78 36 20 41 81` = *communis*, `♂ 42 112 52 62 92 79` = *idem*, `22 34 ▭ 88 79 37` between *omnino* and *mutet*). Because `47–49` and `59–61` are transposed between the Latin (`x` / `v`) and German (`w` / `x`) tables, a single `key.tsv` cannot decode both `salvius1627` and `casimir1629` without corrupting every `v`, `w`, and `x`.
 
 Note also that in Letter 2 (`2 Mar 1627`, fol. 332), Salvius warns Camerarius that an intercepted letter of 15/25 September 1626 has reached Stockholm from Germany with a full decryption (*cum explicatione totali*), ordering in cipher `ut omnino mutet cyfras illas` (*that he completely change those ciphers*). By May 1628 (`SE/RA/1112.1/B/161`, added in this PR to `targets/camerarius1630`), Salvius and Camerarius had indeed switched to the inverted `15–83` matrix of `camerarius1630`.
 
@@ -50,8 +50,9 @@ Note also that in Letter 2 (`2 Mar 1627`, fol. 332), Salvius warns Camerarius th
 
 ## Transcription doubts
 
-Readers were AI sessions (Gemini agents directed by Viktor Kvant); no human eye check on the Riksarkivet IIIF scans yet.
+Readers were AI sessions (Gemini agents directed by Viktor Kvant); Viktor Kvant checked the `fol. 332` (`A0038651_00187.jpg`) null sign by eye on the full 6032×4696 IIIF scan (other tokens remain AI-transcribed).
 
+- `▭` (Letter 2, fol. 332, between `34` and `88` in *omnino [▭ 88] mutet*, `A0038651_00187.jpg`) - read: `▭` (oblong rectangle with two elliptical loops at the ends); checked: image, decode; previously misread as Mercury `☿` in PR `#2895`; re-inspection of the full 6032×4696 IIIF scan by Viktor Kvant by eye following Daniel Bourdeau's review confirms an oblong rectangle with elliptical ends, not `☿` (decoding unchanged, as it is a null).
 - `15 77 76 63 39 25 41 29 37 81` (Letter 1, fol. 321, *pro malis illius civitatis [amfectihus] moderandis*) - read: `amfectihus` (for intended *affectibus*); checked: image, decode; `77` (m) is written where `74/75` (f) is expected and `29` (h) where `26/27/28` (b) is expected; preserved verbatim as a scribal slip and counted as a hole in `word_ledger.tsv`.
 - `81 70 41 27 37 22 25 35 70` (Letter 2, fol. 333, *Tryphon et Turni undique mortui [sribuntur]*) - read: `sribuntur` (for intended *scribuntur*); checked: image, decode; the clerk omitted the code for `c` between `81` (s) and `70` (r), with a small caret mark in the register; preserved verbatim and counted as a hole in `word_ledger.tsv`.
 - `15 20 23 63 61 62 68 20 16 25` (Letter 2, fol. 333, *ut is potissimum id [antevernat] et impediat*) - read: `antevernat` (for intended *antevertat*); checked: image, decode; `20` (n) is written where `23/24/25` (t) is expected; preserved verbatim and counted as a hole in `word_ledger.tsv`.

@@ -1,6 +1,68 @@
 {
  "keys": [
   {
+   "id": "k-saintromain1668",
+   "label": "Colbert-Schomberg-St Romain cipher of 1668, taken from the clerk's decipherment on Melanges de Colbert 149 ff. 126v-127r",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini and Claude",
+   "year": 1668,
+   "note": "82 entries: grave-accented numbers 15'-36' for the alphabet, letters and barred digits as homophones (the round-backed d for i and o), 37 trema-marked numbers for syllables, words and names; every value from the contemporary interlinear decipherment of the original letter. PR #2965. targets/saintromain1668/key.tsv."
+  },
+  {
+   "id": "k-tomokiyo-croissy1660",
+   "label": "Tomokiyo's chart of the Colbert-Croissy cipher, Rome 1660-1661 (Cryptiana, louisxiv0, DE=91)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1660,
+   "note": "Numerical nomenclator of Charles Colbert de Croissy's Roman mission (BnF Baluze 178): numbers for letters with homophones, syllables, an alphabetical word list and nulls. Tomokiyo names ff. 130, 135 and 138 as readable with it."
+  },
+  {
+   "id": "k-nassau1525",
+   "label": "Heinrich III of Nassau's sign cipher to his brother Wilhelm, 1523-1525: invented signs for letters, ch, st and sch, null fillers (targets/nassau1525/key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V, with Google Gemini and Anthropic Claude",
+   "year": 1525,
+   "note": "Rebuilt from the cipher of the letter of 28 October 1525 (HHStAW 170 III Nr. 30) against the contemporary clear copy on ff. 128r-129r; extended with four signs and a closing null from the clear copy and glosses of the letter of 20 March 1523 (Nr. 29)."
+  },
+  {
+   "id": "k-reyes1885",
+   "label": "Reyes-Diaz code of 1885: partial table (key_1885.tsv)",
+   "kind": "rebuilt here",
+   "by": "Feng-Yi (Hamilton) Wang with Google Gemini and Claude",
+   "year": 1885,
+   "note": "Three-digit syllables and four- and five-digit dictionary words; 93 values graded high and 54 medium from the contemporary translations and clear drafts on eleven CEHM-Carso sheets of Nov-Dec 1885, 28 more from the 1886 table by the shift rule (syllables -50, words a constant per initial letter). PR #2670, #2774. targets/reyes1885/key_1885.tsv."
+  },
+  {
+   "id": "k-frankfurt256",
+   "label": "The eleven-row Hebrew reciprocal table of Frankfurt Ms. hebr. oct. 256 f. 54v (rows labelled by letter pairs, keyword Eliezer)",
+   "kind": "contemporary key",
+   "by": "the writer of the notes (very probably Eliezer ben Samuel)",
+   "year": 1560,
+   "note": "Written out on f. 54v, facing the notes: the first eleven letters paired with the last eleven at a different shift in each row; a keyword letter picks the row whose label contains it. The keyword אליעזר was recovered from the notes (PR #2715; control.py: unique among 1,771,561 six-row keys). targets/frankfurt256/key.md.",
+   "image": {
+    "src": "frankfurt256_f54v.jpg",
+    "credit": "Universitätsbibliothek J. C. Senckenberg, Frankfurt am Main, Ms. hebr. oct. 256 f. 54v, via the library's digital collections (Public Domain Mark 1.0)",
+    "caption": "F. 54v: the eleven rows of the table, each labelled by two letters",
+    "page": "frankfurt256.html"
+   }
+  },
+  {
+   "id": "k-frankfurt256-albam-atbash",
+   "label": "The two classic Hebrew letter swaps Albam and Atbash, written out as reference rows on f. 55r of Frankfurt Ms. hebr. oct. 256",
+   "kind": "contemporary key",
+   "by": "the writer of the notes (very probably Eliezer ben Samuel)",
+   "year": 1560,
+   "note": "Written between the dated notes on f. 55r; they do not give the cipher words (targets/frankfurt256/NOTES.md, known-keys)."
+  },
+  {
+   "id": "k-maynard1657",
+   "label": "Thomas Maynard's letter cipher to Thurloe, Lisbon 1657: eleven letters and one place code, rebuilt from the name of his informant",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini and Claude",
+   "year": 1657,
+   "note": "22 b, 50 u, 21 c, 30 e, 75 r from the clear \"Mr. Bucer\" of Maynard's letters of 16/26 March and 18/28 April 1657 (Birch VI pp. 118, 210); 96 n, 20 a, 66 t, 31 h, 39 i, 2 l from the given name's pattern (Nathaniel, probable); 158 = Cadiz probable from context. PR #2713. targets/maynard1657/key.tsv."
+  },
+  {
    "id": "k-rosander1882",
    "label": "Swedish schoolbook runic row, C. J. Rosander, Den kunskapsrike skolmastaren (Stockholm, 1882), p. 61",
    "kind": "contemporary key",
@@ -9048,14 +9110,64 @@
   },
   {
    "id": "k-martelli1496",
-   "label": "Martelli-Bonsi sign alphabet of 1496 (key.tsv)",
+   "label": "Martelli-Bonsi sign alphabet of 1496, from the ciphertext (key_ct.tsv)",
    "kind": "rebuilt here",
    "by": "Daniel Bourdeau with Claude",
    "year": 1496,
-   "note": "targets/martelli1496/key.tsv. Recovered from the ciphertext of c. 62r; agrees with the contemporary plaintext under the cipher of c. 64r."
+   "note": "targets/martelli1496/key_ct.tsv. Recovered from the ciphertext of c. 62r; 28 of 33 values agree with Brice Dudout's key from c. 64r."
+  },
+  {
+   "id": "k-martelli1496-c64r",
+   "label": "Martelli-Bonsi sign alphabet of 1496, from the clear of c. 64r and the glosses of c. 54r (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout with AI agents",
+   "year": 1496,
+   "note": "targets/martelli1496/key.tsv; pre-registered held-out test on c. 62r passed (PR #2926)."
   }
  ],
  "links": [
+  {
+   "key": "k-saintromain1668",
+   "target": "saintromain1668",
+   "how": "rebuilt from",
+   "note": "applied to the blind transcription of the duplicate, ff. 116v-117r: 149 of 167 words exact, 13 with one letter marked"
+  },
+  {
+   "key": "k-tomokiyo-croissy1660",
+   "target": "croissy1661",
+   "how": "adapted",
+   "note": "chart plus 24 codes read from glosses of the time on other DE=91 leaves of Baluze 178; replay 715 of 742 words exact over four letters, 0 unmarked"
+  },
+  {
+   "key": "k-nassau1525",
+   "target": "nassau1525",
+   "how": "rebuilt from",
+   "note": "rebuilt against the clear copies of both letters; replay 867 of 905 words exact (1525: 620 of 648; 1523: 247 of 257), 0 unmarked"
+  },
+  {
+   "key": "k-reyes1885",
+   "target": "reyes1885",
+   "how": "rebuilt from",
+   "note": "four messages of 10-27 Nov 1885: 71 of 98 cipher words; DLI.3.409.1 matched to Reyes's clear draft"
+  },
+  {
+   "key": "k-diaz-reyes1886",
+   "target": "reyes1885",
+   "how": "adapted",
+   "note": "28 values of the 1885 table derived from the 1886 table by the 1885/1886 shift rule, each confirmed by its sentence; unchanged, the 1886 table conflicts with the 1885 translations in 23 places"
+  },
+  {
+   "key": "k-frankfurt256",
+   "target": "frankfurt256",
+   "how": "read unchanged",
+   "note": "the three notes of f. 55r with the keyword אליעזר (recovered here): 7 of 8 cipher words"
+  },
+  {
+   "key": "k-maynard1657",
+   "target": "maynard1657",
+   "how": "rebuilt from",
+   "note": "the 20 numbers of Birch VI p. 49: 2 of 4 words certain (Bucer twice); Nathaniel and Cadiz probable"
+  },
   {
    "key": "k-rosander1882",
    "target": "sassnitz1900",
@@ -15097,6 +15209,12 @@
    "target": "martelli1496",
    "how": "rebuilt from",
    "note": "recovered from the ciphertext of c. 62r alone; 179 of 181 cipher words"
+  },
+  {
+   "key": "k-martelli1496-c64r",
+   "target": "martelli1496",
+   "how": "rebuilt from",
+   "note": "from the contemporary plaintext of c. 64r and the glosses of c. 54r; independent of the ciphertext-only key, 28 of 33 values the same"
   }
  ],
  "sources": [
@@ -15130,6 +15248,26 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-saintromain1668"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-tomokiyo-croissy1660"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-nassau1525"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-reyes1885"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-maynard1657"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-mina1922"
@@ -17833,6 +17971,10 @@
   {
    "source": "s-cyphersolver",
    "key": "k-martelli1496"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-martelli1496-c64r"
   }
  ],
  "unlinked": {
@@ -17952,6 +18094,11 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-frankfurt256-albam-atbash",
+   "target": "frankfurt256",
+   "note": "the Albam and Atbash rows on the same page do not give the text; the f. 54v table does (NOTES known-keys)"
+  },
   {
    "key": "k-narvaez-argumedo",
    "target": "mina1922",

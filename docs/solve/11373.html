@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11373 · class A · priority 6.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11373 · class A · priority 6.5 · contemporary translation found</p>
   <h1>d'Aubeterre, letter of 3 May [1584]: about 19 lines of sign cipher in Aubeterre's cipher, no decipherment</h1>
   <p class="sub">A full page in a cipher whose table Tomokiyo has partly reconstructed from the glossed f. 71 of fr. 15567: a direct test and extension of that table.</p>
   <dl class="facts">
@@ -90,19 +90,22 @@ THE CIPHER
     - Tomokiyo, French ciphers (Henry III): https://cryptiana.web.fc2.com/code/henryiii.htm
 
 WHAT IS KNOWN
-  Status: Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Dec 2026): f. 69r of fr. 15568 is the decipherment of the time of the cipher of f. 68v and f. 70r, in a secretary hand (found 21 Dec 2026; the first version of targets/aubeterre1584 had taken it for clear text). Brice Dudout with Claude agents (PR #2925) decoded ff. 68v and 70r with Tomokiyo's table, the period glosses of f. 68v ll. 15-17 and the sister letter fr. 15566 f. 74v; two pre-registered held-out tests, neither validated (v2: 0.612 against best shuffled key 0.330). The decode follows f. 69r word for word on f. 68v ll. 4-12 and f. 70r, apart from single signs; ll. 13-18 diverge. Second blind transcription by Claude Fable 5.2 (texts/transcription_fable.tsv).
+  Still open: f. 68v ll. 13-18 (l. 18 and the glossed/struck lines differ between the two transcriptions); signs B8, 7zE, EQ, a, the 4 for "Mais", f; f. 70r l. 3; Tomokiyo's source letter fr. 15567 ff. 71-72 not re-read; a reader other than the author.
+  History and prior art: Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.
+  Outcome so far: contemporary translation found: deciphered at the time on f. 69r of the same volume (the secretary's decipherment of ff. 68v and 70r); our decode is decoded, not read (Brice Dudout, PR #2925; targets/aubeterre1584)
   Check first: Read the folio number and the date on the leaf; apply Tomokiyo's Aubeterre table.
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/aubeterre1584/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/aubeterre1584/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/aubeterre1584/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/aubeterre1584/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11373&amp;target=catalogue+11373
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Sign cipher in dense blocks, far over 12 symbols; no interlinear plain words and no marginal decipherment seen at 1400 px. (Gallica fr. 15568, views 76-77, viewed at 1400 px on 20 Dec 2026; checked 2026-12-20 by claude session 20 Dec 2026 (Claude Sonnet 5.5), Vienna/Paris deep-paging sweep)</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> f. 69r of fr. 15568 is the decipherment of the time of the cipher of f. 68v and f. 70r, in a secretary hand (found 21 Dec 2026; the first version of targets/aubeterre1584 had taken it for clear text). Brice Dudout with Claude agents (PR #2925) decoded ff. 68v and 70r with Tomokiyo's table, the period glosses of f. 68v ll. 15-17 and the sister letter fr. 15566 f. 74v; two pre-registered held-out tests, neither validated (v2: 0.612 against best shuffled key 0.330). The decode follows f. 69r word for word on f. 68v ll. 4-12 and f. 70r, apart from single signs; ll. 13-18 diverge. Second blind transcription by Claude Fable 5.2 (texts/transcription_fable.tsv).</p><p class="ko"><i class="o">open</i> f. 68v ll. 13-18 (l. 18 and the glossed/struck lines differ between the two transcriptions); signs B8, 7zE, EQ, a, the 4 for "Mais", f; f. 70r l. 3; Tomokiyo's source letter fr. 15567 ff. 71-72 not re-read; a reader other than the author.</p>
 
-
-<p><b>Status and prior art.</b> Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.</p>
+<p><b>Outcome so far.</b> contemporary translation found: deciphered at the time on f. 69r of the same volume (the secretary's decipherment of ff. 68v and 70r); our decode is decoded, not read (Brice Dudout, PR #2925; targets/aubeterre1584)</p>
 <p><b>Check first.</b> Read the folio number and the date on the leaf; apply Tomokiyo's Aubeterre table.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/aubeterre1584/NOTES.md" rel="noopener">targets/aubeterre1584/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/aubeterre1584" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=0694efaf"></script>
+<script src="catalogue-data.js?v=8540d505"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

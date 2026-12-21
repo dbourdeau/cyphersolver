@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "target": "abbott1907",
+  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1385, 1389, 1391, 1394, 1396; catalogues 7200–7204)",
+  "documents": [
+    {
+      "id": "7200",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1389, pc_hcp_70 (catalogue 7200)",
+      "date": "1907-05-02",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading (40 letters) in JOPPA5/hcsolve ciphers/hcp-1389/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 58,
+        "distinct": 21,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7200/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1389 scan (see sources.tsv), extending the partial JOPPA5/hcsolve reading to the closing lines."
+      }
+    },
+    {
+      "id": "7201",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1396, pc_hcp_77 (catalogue 7201)",
+      "date": "1907-04-21",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading (lines 1-4) in JOPPA5/hcsolve ciphers/hcp-1396/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 74,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7201/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1396 scan (see sources.tsv), completing L05 zpvst (yours) and closing initials."
+      }
+    },
+    {
+      "id": "7202",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1391, pc_hcp_72 (catalogue 7202)",
+      "date": "1907-05-11",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading (44 letters) in JOPPA5/hcsolve ciphers/hcp-1391/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 79,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7202/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1391 scan (see sources.tsv), reading lines 3-7 (card I only have this one to send, Hard Times, closing)."
+      }
+    },
+    {
+      "id": "7203",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1394, pc_hcp_75 (catalogue 7203)",
+      "date": "1907-04-28",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading in JOPPA5/hcsolve ciphers/hcp-1394/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 76,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7203/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1394 scan (see sources.tsv), resolving L03 vtvbm (usual) and the closing initials."
+      }
+    },
+    {
+      "id": "7204",
+      "read": "read in part",
+      "shelfmark": "Historical Cryptology Portal 1385, pc_hcp_66 (catalogue 7204)",
+      "date": "1907-11-21",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading in JOPPA5/hcsolve ciphers/hcp-1385/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 46,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7204/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1385 scan (see sources.tsv), agreeing with JOPPA5/hcsolve on the unresolved 3-letter group yef (xde) at L03 w1."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Standard 26-letter English Caesar shift (+1 encryption, -1 decryption: cipher B->a .. A->z) shared across the 1907 W. Abbott postcard series.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "JOPPA5/hcsolve (ciphers/hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396) by pavuk, establishing the Caesar -1 key and prior partial readings for all five cards.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "Visual verification of all three HCPortal scans, completion of the closing lines on 7200 and 7203, and honest verification of the unresolved group on 7204.",
+    "models": [
+      "Gemini (contributor)"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Visual transcription of HCPortal scans 1389 (7200), 1394 (7203), and 1385 (7204), extending prior JOPPA5/hcsolve partial readings.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "date": "2026-12-21",
+      "what": "Mechanical Caesar -1 replay across all three cards (180 letters, 57/58 words read; 1 unresolved 3-letter group on 7204).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2941, AI agent review): 7204 L03 re-transcribed as the card shows (n l, the ampersand as clear text); the second readings Tea trips (7200) and L. K. (7204) counted as holes; replay rerun, 97/102 words; yef blocker set to too-short; Status no write-up pending a page decision; reading reviews recorded.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Applied and verified the Caesar -1 shift established in JOPPA5/hcsolve across all three 1907 W. Abbott postcards, completing the readings of 7200 and 7203 and preserving the unresolved 3-letter group on 7204.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #7200–#7204."
+      },
+      {
+        "who": "pavuk",
+        "role": "solution",
+        "note": "Established the Caesar -1 key and prior partial readings in JOPPA5/hcsolve (hcp-1385, 1389, 1391, 1394, 1396)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcriptions completing 7200, 7201, 7202, and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7200",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "language": "en",
+        "state": "read",
+        "summary": "My Own Dearest, I cant say I am in favour with {Tea trips}. L. K. from your L. Girl.",
+        "read_share": 0.8947,
+        "floor_used": true,
+        "cipher_words": 19,
+        "holes": 2,
+        "transcription": [
+          "cards/7200/transcription.txt"
+        ],
+        "decryption": "cards/7200/decryption.txt",
+        "reading": "cards/7200/reading.md",
+        "translation": "cards/7200/translation.md"
+      },
+      {
+        "doc": "7201",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "language": "en",
+        "state": "read",
+        "summary": "My Dearest, how strange we are both alike with this Interior. Thanks for yours. L. K. own L. Girl.",
+        "read_share": 1.0,
+        "cipher_words": 20,
+        "holes": 0,
+        "transcription": [
+          "cards/7201/transcription.txt"
+        ],
+        "decryption": "cards/7201/decryption.txt",
+        "reading": "cards/7201/reading.md",
+        "translation": "cards/7201/translation.md"
+      },
+      {
+        "doc": "7202",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "language": "en",
+        "state": "read",
+        "summary": "My Own Dearest, Many thanks for card. I only have this one to send. \"Hard Times.\" L. K. s from your own L. Girl.",
+        "read_share": 1.0,
+        "cipher_words": 24,
+        "holes": 0,
+        "transcription": [
+          "cards/7202/transcription.txt"
+        ],
+        "decryption": "cards/7202/decryption.txt",
+        "reading": "cards/7202/reading.md",
+        "translation": "cards/7202/translation.md"
+      },
+      {
+        "doc": "7203",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "language": "en",
+        "state": "read",
+        "summary": "My own Dearest, what a nice change to the usual this morning. Many thanks. L. K. from your own K. Girl.",
+        "read_share": 1.0,
+        "cipher_words": 21,
+        "holes": 0,
+        "transcription": [
+          "cards/7203/transcription.txt"
+        ],
+        "decryption": "cards/7203/decryption.txt",
+        "reading": "cards/7203/reading.md",
+        "translation": "cards/7203/translation.md"
+      },
+      {
+        "doc": "7204",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
+        "language": "en",
+        "state": "read in part",
+        "summary": "My Own D. K. Boy, very wet night {xde?}. My {L. K.} from your Own D. K. Girl.",
+        "read_share": 0.8333,
+        "cipher_words": 18,
+        "holes": 3,
+        "transcription": [
+          "cards/7204/transcription.txt"
+        ],
+        "decryption": "cards/7204/decryption.txt",
+        "reading": "cards/7204/reading.md",
+        "translation": "cards/7204/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.951,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "97 of 102 cipher words exact in replay.tsv across 5 cards (5 unread: yef on 7204, and the second readings Tea trips on 7200 and L. K. on 7204, counted as holes; 7200 is 17/19, read under the short-text floor; 7204 is 15/18 = 83.3%).",
+    "gaps": [
+      {
+        "item": "7204 L03 w1 (yef -> xde)",
+        "blocker": "too-short",
+        "detail": "3-letter cursive group yields literal xde under Caesar -1; left unresolved in agreement with JOPPA5/hcsolve."
+      },
+      {
+        "item": "7200 L04 w1-w2 (Ufb usjqt)",
+        "blocker": "too-short",
+        "detail": "Second reading Tea trips against Pavuk's Pa. trust; counted as two holes."
+      },
+      {
+        "item": "7204 L03 w3-w4 (N. & L.)",
+        "blocker": "too-short",
+        "detail": "The card has N. & L.; the key gives M. K.; read L. K. by analogy with the sister cards; counted as two holes."
+      }
+    ],
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "docs/_replay.py --check reproduces all 5 cards under shared key.tsv with 0 unmarked differences."
+    }
+  }
+}

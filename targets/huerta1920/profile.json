@@ -204,6 +204,12 @@
    "kind": "control",
    "what": "Other wires of the papers compared with the tables: 5507 (Alvarado, Oct 1920) uses the Palermo reciprocal table already read by akmathes (#1893); 5520 (García Vigil) is a different, unresolved system; the April 1920 wires 5521/5522 (UNM 5845) give noise with T-G-U-Z.",
    "result": "ruled out"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (issue #2951, AI agent review): catalogue 5520 (García Vigil, UNM 2768 pp. 28-29) is not another system but the sibling table F-G-U-P (rows 2-3 shared with T-G-U-Z), read in part by Lance Skarada; UNM 2768 p. 4 (6 July 1920) carries a contemporary interlinear decipherment using row 1 = F. NOTES lines and the gap corrected.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -283,9 +289,9 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "UNM 5520 and 5521/5522",
+    "item": "UNM 5521/5522",
     "blocker": "no-key-material",
-    "detail": "other systems; T-G-U-Z gives noise"
+    "detail": "another system; T-G-U-Z gives noise. UNM 5520 (García Vigil) is no longer a gap here: it is the sibling table F-G-U-P (rows 2-3 shared), read in part by Lance Skarada in issue #2951; row 1 = F is confirmed by the contemporary interlinear decipherment of the 6 July 1920 telegram on p. 4 of the same UNM file 2768."
    }
   ],
   "notes": "No full reading of any wire is claimed: the target is in progress (NOTES.md, Status)."

@@ -1,6 +1,6 @@
 # c. 62r, Carlo Martelli to Domenico Bonsi, Rome, 15 October 1496: reading
 
-Key `key.tsv` applied to `transcription_c62r.txt`, divided into words here (the cipher runs on). Spelling as the
+Key `key_ct.tsv` applied to `transcription_c62r.txt`, divided into words here (the cipher runs on). Spelling as the
 cipher gives it; u/v not distinguished. *Italic* = words written in clear in the letter, several of them cover
 words (`supp.ne` = the pope and `duo compartitori` = Ferrando on the sibling leaf c. 64r; `piombo` not identified).
 `[..]` = one unread word; `[x]` = letters supplied or changed against the key's output. Line 2 was unread until 21 Dec 2026; it reads once the double-s sign is separated (below). The other

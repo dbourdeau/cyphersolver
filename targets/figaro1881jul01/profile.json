@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "figaro1881jul01",
+  "title": "Anonyme cipher notice in Le Figaro, 1881-07-01 (catalogue 5687)",
+  "documents": [
+    {
+      "id": "5687",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1881-07-01, classified notices, Anonyme; Müller crop 18810701-ANONYME.jpg",
+      "year": 1881,
+      "date": "1881-07-01",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading listed for Daniel Navarro Leiva (Vendredi 1.7.1881 - 18810701-ANONYME.md); independently transcribed, solved, and mechanically verified here."
+      },
+      "length": {
+        "tokens": 62,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810701-ANONYME.jpg).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "17-symbol simple monoalphabetic letter substitution over telegraphic French.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, French trigram simulated annealing, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 62 enciphered alphabetic tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "French trigram simulated annealing recovered all 17 cipher-to-plaintext letter mappings with zero conflicts.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; reading review recorded.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Recovered all 17 monoalphabetic substitutions directly from the facsimile ciphertext via French trigram simulated annealing and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the monoalphabetic key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the monoalphabetic key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5687, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5687",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent French under a one-to-one substitution with the writer's dropped final consonants."},
+        "language": "fr",
+        "state": "read",
+        "summary": "Ne puis lutter avec vous, pas de réponses demandées, n'écris plus, mensonge toujours, adieu.",
+        "read_share": 1.0,
+        "cipher_words": 13,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 62 of 62 enciphered symbols mechanically reproduced via replay.py with zero compositor errors.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}

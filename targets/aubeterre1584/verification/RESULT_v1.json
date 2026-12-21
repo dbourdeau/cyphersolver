@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "aubeterre1584 H1: Tomokiyo's Aubeterre table (+ f. 68v additions) on the cipher lines of f. 70r",
+ "measured_at": "2026-12-21T00:24:50Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "7f5ba7fa3000eb087ab7aacd855899eccdb9ecc17f76bae38aefeced5f6c7ecb",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "52e6ec6b2aabd7a4a8e3dbfd6d791de4c3501b31be5c971f66e8c1a585acc443",
+  "key_v1.tsv": "0eed47c231a798183b5c8cc539a712e0f19ad48cc153575a20fbd5aab3f5fbc9",
+  "holdout_v1.txt": "b320f34f83eee3aec698efe91e30308999454e515eaaaa31cd27a6298d886d54",
+  "lexicon_v1.txt": "3245bb0cfd175f08c0e100b16244660bbe4d4242479bad474f98f787f9401c71"
+ },
+ "git": {
+  "manifest_commit": "6ad23dff45e5931b06e55db2b706809f53d1d7b7",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-21T00:24:24Z"
+  },
+  "head_at_measure": "6ad23dff45e5931b06e55db2b706809f53d1d7b7"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.3",
+ "metric": "lex",
+ "groups": 74,
+ "coverage": 0.9324,
+ "score": 0.9265,
+ "controls": {
+  "n": 200,
+  "seed": 15840503,
+  "best": 0.9265,
+  "p95": 0.8824,
+  "mean": 0.7925,
+  "sd": 0.0575,
+  "at_or_above_real": 1
+ },
+ "p_empirical": 0.01,
+ "z": 2.33,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 1.2265
+ },
+ "verdict": "NOT VALIDATED"
+}

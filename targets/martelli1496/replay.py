@@ -1,4 +1,4 @@
-"""Adapter for docs/_replay.py: key.tsv applied to transcription_c62r.txt, against reading_c62r.md.
+"""Adapter for docs/_replay.py: key_ct.tsv applied to transcription_c62r.txt, against reading_c62r.md.
 
 The cipher runs on without word division, so words are counted over the reading. Clear words of the letter are
 anchor text; struck-out runs ({x: ..}) are left out. Signs S and u (no value seen) are nulls; Y has no value.
@@ -7,13 +7,13 @@ import os, re, csv
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIVIDED = False
 POLYPHONY = {}
-SOURCES = {'key': 'key.tsv', 'transcription': 'transcription_c62r.txt', 'reading': 'reading_c62r.md'}
+SOURCES = {'key': 'key_ct.tsv', 'transcription': 'transcription_c62r.txt', 'reading': 'reading_c62r.md'}
 LABEL = 'c62r'
 
 
 def _key():
     k = {}
-    for ln in open(os.path.join(HERE, 'key.tsv'), encoding='utf8'):
+    for ln in open(os.path.join(HERE, 'key_ct.tsv'), encoding='utf8'):
         if ln.startswith('#') or ln.startswith('sign\t'):
             continue
         p = ln.rstrip('\n').split('\t')

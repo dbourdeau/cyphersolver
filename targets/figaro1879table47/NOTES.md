@@ -79,3 +79,15 @@ f86ec99d3bc09c5753df7afe02084b28e2e82b1b7e5c798e59e8053c3492b186  18890109-2F.jp
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+### Comparison notice outside the reading claim
+- **Catalogue 5949** (`1887-01-25`, same-day sibling of 5950): filed under `comparisons/5949/` (9 of 24 words exact, 15 marked expansions/slips, exceeding the folder's short-text rule of at most 2 holes per notice; `gomys` transcribed as printed).
+- Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870125-2.jpg` (`SHA-256: 87ceebb48c290f5b09dd3ec7a2b367512acdfaab024002b253ca40aa40404297`; BnF Gallica `https://gallica.bnf.fr/ark:/12148/cb34355551z/date18870125`).
+
+| Notice | Crop | Reading | Exact | Summary |
+|---|---|---|---|---|
+| [5949](https://cyphersolver.com/solve/5949.html) | [18870125-2.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870125-2.jpg) | comparisons/5949 | [9/24](comparisons/5949/decryption.tsv) | Same-day sibling of 5950 (kept in `comparisons/` due to 15 marked expansions/slips). |
+| [5821](https://cyphersolver.com/solve/5821.html) | [18790318.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790318.jpg) (`SHA-256: a60349592b09ab5445d36a68b8dc984c536bbc49b6729253fef0df7e664d07f4`) | comparisons/5821 | 5/10 | 1879-03-18: I will arrive on Wednesday at one or three o'clock. Tenderest kisses, friends. |
+| [5905](https://cyphersolver.com/solve/5905.html) | [18890606-2F.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890606-2F.jpg) (`SHA-256: a683b93da4d1ad422d3ee854bfe649a9f4e98df0b28efaa7bf561571c8fa48d5`) | comparisons/5905 | 1/9 | 1889-06-06: I wish to beg to come to you on Tuesday. I desire important direct advice. |
+
+5811, 5867, 5874, 5915 and 5948 are compared in comparisons/README.md. The 5821 and 5905 counts are from their reading.md, each bracketed word counted as a hole. Daniel Navarro Leiva and Reinhard published readings of 5821, 5905 and 5949 first; their files are linked in each sources.tsv.

@@ -1,49 +1,123 @@
-# martelli1496: 'Amicus noster' (Carlo Martelli, Rome) to Domenico Bonsi, 15 October 1496 (catalogue 11297)
+# martelli1496: Carlo Martelli to Domenico Bonsi, Rome, 1496 (catalogue 11297; leads 11350-11353)
 
-Status: read in part, open avenues (21 Dec 2026). Key recovered from the ciphertext of c. 62r alone (20 Dec 2026) and
-confirmed on the sibling leaves of the same file: the contemporary plaintext under the cipher of c. 64r, the short
-runs of c. 49r and c. 60r, and the independent transcription of c. 62r from Brice Dudout's issue. 179 of 181 cipher
-words of c. 62r read (`python docs/_replay.py martelli1496`: 166 as the key gives them, 13 with marked emendations,
-2 unread, one of them holding a sign without a value; the replay counts 180 without that word; the count is line by
-line, so three words split across a line end count twice: 176 of 178 with those joined). Under the read bar
-only because signs are still open (one sign read as both b and d, two signs with no value, one unread) and two words
-are unread. The reading is the model's, graded B by two separate AI readers; no person has read it.
-
-The first attempt (Brice Dudout, issue #2794, 19 Dec 2026) is kept below unchanged in substance.
+Status: read in part, open avenues (21 Dec 2026). Two keys were recovered independently and agree. Brice Dudout's
+(PR #2926) comes from the decipherment of the time on c. 64r and the glosses on c. 54r and passed one pre-registered
+held-out test on lines L12-L15 of c. 62r. Daniel Bourdeau's session recovered one from the ciphertext of c. 62r alone
+(20 Dec 2026, unpushed until the 22nd), without that plaintext. 28 of the 33 values of `key.tsv` are the values of
+`key_ct.tsv`. The reading of c. 62r is from the second: 179 of 181 cipher words (`python docs/_replay.py martelli1496`:
+166 as the key gives them, 13 with marked emendations, 2 unread; counted line by line, 176 of 178 with three line-split
+words joined). Under the read bar because signs are still open, not for coverage. The reading is the model's, graded B
+by two separate AI readers; no person has read it. Brice Dudout's own count on his transcription and key, "decoded,
+not read" (80 of 160 words sure), stands beside it in `c62r/reading-draft.md`.
 
 ## The document
 
 Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64), c. 62r-v (Manus record 612825; Teca book
 BNCF0003832102, seq. 123). Dated and signed in clear, "Rome xv octobris 1496 / Amicus noster"; about 20 lines, nearly
-all cipher, with clear words between ("alla supp.ne", "al piombo", "duo compartitori", "ordinarie", ".12. et .14.").
-The public image is 1003 x 821 px, about 10 px per letter; Teca serves one size only (checked 20 Dec 2026). No page
-image is committed in this folder.
+all cipher, with clear words between ("alla supplica", "al piombo", "ordinario", ".12. et .14."). The public image is
+1003 x 821 px, about 10 px per letter. No image is in this folder.
 
 Same file, same writer and correspondent (Ginori Conti paging sweep, `research/sweep_2026-12-19_ginori_conti_paging`,
 19 Dec 2026): c. 49r (26 Jun 1496, catalogue 11350), c. 54r (8 Aug 1496, lead 11351, five cipher runs partly glossed in
-a second hand), c. 60r (Sept-Oct 1496, catalogue 11352) and c. 64r (late Oct 1496, lead 11353, a cipher block with its
-plaintext written below in a second hand). c. 49r, c. 60r and c. 64r use the sign set and key of c. 62r (below);
-c. 54r was downloaded and not transcribed.
+a second hand), c. 60r (Sept-Oct 1496, catalogue 11352) and c. 64r (late Oct 1496, lead 11353, a 4-line cipher block
+with its plaintext written below in a second hand). Martelli's clear letters to Bonsi of 11 Sept, 13 Oct and 22 Oct
+1496 are at cc. 60-63. The five leaves use the same sign set (checked by eye on 21 Dec 2026; see Key).
+
+## Witnesses
+
+Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e (cc. 47-64, Manus record 612825), letters of Carlo Martelli in Rome to Domenico Bonsi, 1496. Images: BNCF Teca, volume idr BNCF0003832102, one size only (about 840-1,000 px wide); no image is reproduced here.
+
+| Leaf | Teca image idr | Date | Cipher | Lead |
+|---|---|---|---|---|
+| c. 49r | BNCF0003832199 | 26 June 1496 | 6 short runs, 80 signs | 11350 |
+| c. 54r | BNCF0003832209 | 8 Aug 1496 | 5 runs, 49 signs; glosses of the time on two runs | 11351 |
+| c. 60r | BNCF0003832221 | Sept-Oct 1496 | 2 lines, 51 signs | 11352 |
+| c. 62r | BNCF0003832225 | 15 Oct 1496 | about 20 lines, 811 signs | 11297 |
+| c. 64r | BNCF0003832229 | late Oct 1496 | 5-line block with the clear of the time below it (second hand) | 11353 |
 
 ## Files
 
-- `transcription_c62r.txt`: the project's transcription v6 of the cipher lines (sign codes in `signs.md`), numbered
-  as pass B (L02-L21). `transcription_c49r_c60r.txt`: the short cipher runs of the two sibling leaves.
-- `key.tsv`: the key (39 signs with a value, 2 with none seen, 1 unread).
-- `decryption_c62r.txt` (raw key output), `reading_c62r.md` (divided into words, holes and emendations marked),
-  `translation_c62r.md` (English).
-- `c64r_plaintext_second_hand.txt` and `c64r_key_test.md`: the contemporary plaintext of c. 64r and the test of the
-  key against it.
-- `validation.tsv`, `replay.py`, `replay.tsv`, `replay.json`: statistical validation and key replay.
-- `tools/`: the solver scripts as run (hill climbing with word segmentation; they read scratch paths and are kept as
-  a record, not as runnable tools).
 - `transcription_B.txt`: pass B, copied unchanged from issue #2794 (one character per sign, clear text in `{}`, codes in
   its header). Transcription by Claude Opus 5.5 agents, corrected by a blind shape sheet (MT1-1912, 39 questions, two
-  of three controls right, the third badly placed) answered by Brice Dudout.
-- `signs_training.txt`: the cipher signs of lines L02-L11 and L16-L21 of pass B (658 signs).
-- `signs_heldout.txt`: lines L12-L15 of pass B (153 signs). **No longer a clean hold-out**: see "The held-out lines".
+  of three controls right, the third badly placed) answered by Brice Dudout. The byte-frozen copy used for the
+  measurement is `frozen/transcription/c62r_passB.txt` (without the intake header).
+- `signs_training.txt`: the cipher signs of lines L02-L11 and L16-L21, one token per sign, clear and struck-out text
+  removed (658 signs; `python docs/_check_profile.py --measure targets/martelli1496/signs_training.txt --drop-first`).
+- `signs_heldout.txt`: lines L12-L15 (153 signs). **No longer held out:** decoded once on 21 Dec 2026 in the pre-registered
+  test below (`frozen/cle64r/MESURE-H-2112.txt`). Do not use it as an untouched test again.
+- The protocol was hashed by the contributor before any computation; the hashes are in `frozen/SHA256SUMS`.
+- From Daniel Bourdeau's session (20-21 Dec 2026), in the folder root: `transcription_c62r.txt` (its own transcription
+  of c. 62r, sign codes in `signs.md`; not the pass B / pass C codes), `key_ct.tsv` (the ciphertext-only key),
+  `decryption_c62r.txt`, `reading_c62r.md`, `translation_c62r.md`, `transcription_c49r_c60r.txt`,
+  `c64r_plaintext_second_hand.txt` and `c64r_key_test.md` (its reading of the clear of c. 64r and the test of its key
+  against it), `validation.tsv`, `replay.py`, `replay.tsv`, `replay.json`, and `tools/` (solver scripts as run; they read
+  scratch paths and are kept as a record).
 
-## How the key was recovered (Daniel Bourdeau's session with Claude, 20-21 Dec 2026)
+## What was tried (Brice Dudout with Claude agents, 19 Dec 2026; issue #2794)
+
+- Homophonic annealing, about 80 + 36 restarts on two transcription variants: every run falls to the same gibberish
+  score. Control: the same solver recovers 94% of letters of a Florentine 1513 plaintext enciphered homophonically at
+  the same length.
+- Nulls and doubled-letter signs as in Florentine keys; the "Nihil importantes" signs of the key sheet Ginori Conti
+  29.114.a c. 14r; the other key sheets of 29.114.a (none matches these signs): negative.
+- Cribs from the clear sister letters c. 61r (13 Oct) and c. 63r (22 Oct): Ascanio, San Piero in Vincula, Pisa, Livorno
+  ("allivorno"), Napoli, armata. Homophones leave 100-500 compatible positions per name, so none anchors.
+- Follow-up (comment of 19 Dec 2026): Claude Fable 5.2 (via API) transcribed L02-L11 and L16-L21 again from 48 strips of
+  the Teca image, without seeing pass B; it agrees with pass B at 0.942 (620 of 658 signs; differences o/a 8, x/v 3,
+  F/v 2, H/J, K/x and single signs). That second transcription was not posted and is not in this folder. Its annealing
+  was unstable (2 of 33 signs stable over 4 restarts).
+- Statistics (contributor's, not rerun here): kappa at distance 2 is 0.019 against 0.049 +/- 0.008 for shuffled
+  controls (z about -3.8), below chance at distances 1, 3, 4 and 6 and normal from 7: the writer seems to avoid
+  repeating a sign at short distance (analysis, not fact). 30 repeated 4-grams against 1.3 +/- 1.2 in controls.
+  Pairs in excess: dU 11 (0.9 expected), iM 8 (1.7), LD 7 (1.6), perhaps double signs or word signs. A two-class split
+  {q o e L + H K 3 C} against the rest may separate vowels from consonants (no control).
+
+Recounted by the round-18 review from the pass B block: 658 training signs, 153 held-out, 36 sign types, IC 0.0485;
+`F+cJeoo3` three times (L05, L09, L16) and `8eaHJw` twice (L21). `aHiMq3` occurs once (L18); the second instance the
+issue counts is L20 `oHiMq3`, which counts only if that o is read a.
+
+## Prior work
+
+The leaves were found by Daniel Bourdeau's page-by-page pass through Ginori Conti on 19 Dec 2026 (research/sweep_2026-12-19_ginori_conti_paging). The earlier attempts on c. 62r alone (issue #2794) are recorded under "What was tried" above. Searches of pull requests and issues for 11350-11353, 11356 and "martelli" found no other work on these leaves (21 Dec 2026). The cipher block of c. 64r was deciphered at the time: that reading is EXISTING, and here it is used only as key material.
+
+## Key
+
+The system is a letter cipher with homophones (Greek-like and Latin signs) and code words written as ordinary words (codewords.md). `key.tsv` gives each value with its source:
+
+- c. 64r: the cipher block aligned with the clear of the time ("io so chosa", "vuole", "lo stato", "per", "animo", "prosperando", "fiero", "diavolo", "liva").
+- c. 54r: the gloss "ha molto tentato" aligns sign for sign with its run (14 of 14).
+- c. 62r training lines (L02-L11, L16-L21): values completed by sense (Liuorno twice, Fabritio three times, landare, honore, pareua, Napoli, beneficii, alla chiesa).
+
+The key used for the measurement is frozen as `frozen/cle64r/KEY.tsv`. After the measurement two values were changed from new evidence: T = e (frozen: r), and Q = r (q with a crossed or hooked tail, separated from q = e in transcription pass C). Words that depend on them count as probable.
+
+## Measurement
+
+The protocol is in French and frozen byte for byte: `frozen/PREREG.md` (19 Dec 2026), `frozen/AVENANT-1-PREREG.md` (pass B) and `frozen/AVENANT-2-PREREG.md` (key and reductions, 21 Dec 2026). Hashes are in `frozen/SHA256SUMS`. Lines L12-L15 of c. 62r (153 signs) were held out from 19 Dec 2026. They were not decoded or counted before the single run; since then they are decoded and no longer held out.
+
+- The criterion was lexical cover of the decoded held-out lines (lexmeasure.py: repository Italian lexicon, words of 4 letters or more), at 0.55 or more and at least 0.20 above the best of 200 keys with shuffled values.
+- The result was a cover of **0.646**, against a best control of 0.322 (mean 0.145). It passed. The output is in `frozen/cle64r/MESURE-H-2112.txt`.
+- The gate on the training lines before the run was 0.5577, just above 0.55.
+
+Deviations from the protocol:
+
+- The key was tuned on the training lines by sense.
+- Reductions R3 (oo -> one sign) and R4 (q3 -> one sign) were chosen on the training lines.
+- The freeze was local only: the manifest did not leave the machine before the run.
+
+`frozen/scripts/lexmeasure.py` differs from the hashed file (SHA-256 b5a46cd7…) by one line only: the path of the repository clone (`CS`). With it, `python -I frozen/scripts/measure2.py measure` (run from `frozen/`) reproduces the published output on this repository: lexicon 20,620 words, SHA-256 prefix c24b3739, S_H 0.6463.
+
+The lexicon is built by a glob over other folders of `targets/`, so the score reproduces only while those files do not change. The 20,620 words are therefore frozen in `frozen/lexicon/lexicon_20620.txt` (hash in `frozen/SHA256SUMS`, README beside it). `python3 -I frozen/scripts/replay_frozen_lexicon.py` replays the gate and the single measurement from that file alone (S_T 0.5577, S_H 0.6463, best witness 0.3224); `--compare-live` says whether the glob still gives the same set. `measure2.py`, `lexmeasure.py` and the key are unchanged.
+
+## Readings with key.tsv (Brice Dudout; decoded, not read)
+
+- c. 62r (`c62r/`): transcription pass C, decryption, and a reading draft. Of 160 cipher words, 80 are read, 35 probable, 2 restored and 43 unread: 50% strict, 73% with probable and restored words. The former held-out lines read best: 28 of 36 words are sure, 32 with the four probable ones. They tell of "ducati trentacinque mila et la chasa" given by the pope "di chontanti", of "cento milia", of a census that "se è scoperto", and of a brief that the pope "scriveva alla reina dove tutto questo si conteneva, che capitò alle mane del re". Elsewhere: Fabritio (three times), re Alfonso, del papa, alla chiesa, che la reina, chastello nuovo, e dispensato, devoluto alla, benefitii, stanno di male voglia, ha male animo, pareva alli amici vostri, tenere pratiche segrete, s'a Napoli, l'andare a Livorno … Livorno è perso (the siege of Livorno, Oct 1496).
+- c. 64r: the clear of the time; see `frozen/cle64r/PAIRES-64r-54r.md`.
+- c. 54r (`c54r/`): run 2 is glossed "ha molto tentato" (EXISTING) and decodes to it; run 5 decodes "del reame". The other runs are not read.
+- c. 60r (`c60r/`): decodes in part ("e venuto…", "volentieri"). Not read.
+- c. 49r (`c49r/`): decodes in part ("secreto", "molto"). Not read.
+- The transcriptions of 60r, 49r and 54r are single passes by an AI agent on the public images, with doubtful signs marked `?` (French headers).
+
+## The ciphertext-only key (Daniel Bourdeau's session with Claude, 20-21 Dec 2026)
 
 The work started from the two page images alone, before issue #2794 and the sibling leaves were known to the
 session; the models were Claude Fable 5.2, Sonnet 5.5 and Opus 5.5 in turn.
@@ -100,6 +174,28 @@ session; the models were Claude Fable 5.2, Sonnet 5.5 and Opus 5.5 in turn.
    "del papa" do here: the same sign stands for b and d in this transcription. The sibling runs with the final key:
    "de lo imperadore", "secreta molto", "e uenuto a ...", "del re".
 
+## The two keys compared (22 Dec 2026)
+
+`key.tsv` (Dudout, pass B / pass C codes) and `key_ct.tsv` (Bourdeau's session, its own codes) were made without
+sight of each other. Matched by the shapes each file describes (this session's matching, not checked by a person), 28 of the 33 values of `key.tsv` are the same in
+`key_ct.tsv`: h, c (in ch), o (two signs), l, e (three signs), p (two signs), a (three signs), u (two signs), n, d, t,
+s, i (three signs), m, r (two signs), g, f, b. They differ on four signs:
+
+- the joined o-o: t in `key.tsv` (Fabritio, benefitii), c in `key_ct.tsv` (Fabricio, beneficii, credenca, ualenca,
+  oficii). Both spell the same words; c fits all five, t fits three.
+- the q with a 3-shaped curl: ri in `key.tsv` (marked weak), double s in `key_ct.tsv` (essendo, auesse, chalassi,
+  adosso, douessi).
+- the p-like sign: n in `key.tsv` (marked weak), l in `key_ct.tsv` (cholonna, deuoluto, lo auesse, lo ritene).
+- the square: d in `key.tsv` (from "diavolo" on c. 64r), no value in `key_ct.tsv` (it stands before "centomilia" and
+  "scriueua", where d does not fit); open.
+
+One sign of `key.tsv` (g = i, from "Medici") was not matched to a code of the other set. The raw output of `key.tsv`
+on c. 62r (`c62r/decryption.txt`) and that of `key_ct.tsv` (`decryption_c62r.txt`) give the same text where the four
+signs do not occur: "ducati trentacinuue mila et lachasa", "daua di chontanti", "scriueuaalla reina doue", "perdoue
+uedato", "liuornoeperso". The clear words are also read differently in places (`codewords.md` has "la supplica",
+"probo", "compania", "comparitione", "irregularita"; the other reading "supp.ne", "piombo", "compartitori",
+"irregulare"); neither reading of that small hand was checked by a person.
+
 ## Reader's review (21 Dec 2026)
 
 A separate Claude agent, given only the decryption, the reading and the translation, read them as Tuscan of the period:
@@ -118,10 +214,10 @@ review, whose points on L02, L08 and L16-L18 the second pass answered.
 
 ## The held-out lines
 
-Issue #2794 asked that nobody tune on L12-L15. This session solved from all lines before it knew of the issue, so
-those lines are **not** a held-out test of this key and no frozen hold-out (`tools/holdout/`) exists for it. The
-evidence from outside c. 62r is instead the c. 64r plaintext (step 9) and the c. 49r / c. 60r runs (step 7), neither
-frozen in advance. The corrections of step 8 were made after step 7 and were chosen by sense.
+Lines L12-L15 were held out by Brice Dudout from 19 Dec 2026 and decoded once, with his key, in the pre-registered
+test above (Measurement): passed. The ciphertext-only solve used all lines before its session knew of the hold-out, so
+that test does not apply to `key_ct.tsv`; its outside evidence is the agreement with `key.tsv` (above), the c. 64r
+plaintext (step 9) and the c. 49r / c. 60r runs (step 7), none frozen in advance. Its corrections were chosen by sense.
 
 ## What the letter says
 
@@ -145,25 +241,6 @@ given up by the doctors, "sanza heredi", "don Federigho ... fare re" and the pla
 identities of Fabricio Cholonna, Ghandia, Valencia and "piombo", and the plan itself, were not checked against any
 source; no account of such a plan was found in that search.
 
-## What was tried first (Brice Dudout with Claude agents, 19 Dec 2026; issue #2794)
-
-- Homophonic annealing, about 80 + 36 restarts on two transcription variants: every run falls to the same gibberish
-  score. Control: the same solver recovers 94% of letters of a Florentine 1513 plaintext enciphered homophonically at
-  the same length.
-- Nulls and doubled-letter signs as in Florentine keys; the "Nihil importantes" signs of the key sheet Ginori Conti
-  29.114.a c. 14r; the other key sheets of 29.114.a (none matches these signs): negative.
-- Cribs from the clear sister letters c. 61r (13 Oct) and c. 63r (22 Oct): Ascanio, San Piero in Vincula, Pisa, Livorno
-  ("allivorno"), Napoli, armata. Homophones leave 100-500 compatible positions per name, so none anchors.
-- Follow-up (comment of 19 Dec 2026): Claude Fable 5.2 (via API) transcribed L02-L11 and L16-L21 again from 48 strips of
-  the Teca image, without seeing pass B; it agrees with pass B at 0.942 (620 of 658 signs). That second transcription
-  was not posted and is not in this folder. Its annealing was unstable (2 of 33 signs stable over 4 restarts).
-- Statistics (contributor's, not rerun here): kappa at distance 2 is 0.019 against 0.049 +/- 0.008 for shuffled
-  controls; 30 repeated 4-grams against 1.3 +/- 1.2 in controls. Pairs in excess: dU 11, iM 8, LD 7. In the key these
-  are ch (d O), st (i M) and eu / ue (L V): ordinary Italian digraphs, not double signs.
-
-Recounted by the round-18 review from the pass B block: 658 training signs, 153 held-out, 36 sign types, IC 0.0485;
-`F+cJeoo3` three times (L05, L09, L16; = "fabricio"), `8eaHJw` twice (L21; = "liuorn").
-
 ## Transcription doubts
 
 - joined o-o against two small circles (L05, L06, L09, L11, L16) - read: one sign, c; checked: image, decode, transcription; 9x strips show the joining stroke; "Fabricio", "credenca", "beneficii", "oficii" read only so; pass B writes "oo" in the same places.
@@ -177,6 +254,7 @@ Recounted by the round-18 review from the pass B block: 658 training signs, 153 
 - sign s (L14, once, before "breue") - read: no value; checked: image, decode, transcription; a shape not matched to any other sign; unresolved.
 - signs S (square) and u (ticked circle), word-initial (L04, L05, L13, L14) - read: no value; checked: image, decode, transcription; the decode reads without them; nulls or a mark; unresolved.
 - the clear words (mannon, narra, mezo, presso, capitoli; "de copiste" of the first passes is now read "d oppinione") - read: as in the transcription; checked: image, decode, transcription; they are not cipher and the decode does not test them; small secretary hand, doubtful; pass B reads several differently.
+- pass B / pass C doubts of issue #2794 and PR #2926 (ɑ against σ, ε against ξ on 54r and 64r, f against ϕ on 54r and 64r, λ against ω at L09, the capital D of 49r and 54r, the barred Λ of 60r and 54r, ϛ against c) - read: as in `c62r/transcription-passC.txt` and the sibling transcriptions; checked: image, decode, transcription; listed by the contributor for a review sheet that has not been built; open on the 1003 px image.
 
 ## Remaining gaps
 
@@ -187,13 +265,15 @@ Recounted by the round-18 review from the pass B block: 658 training signs, 153 
 - words right by sense with unproved signs - blocker: workable; L02 "sa[pp]iate" (the key gives "saaaiate"), the p of "disfidapto", L06 "io", L07 "p[ro]metteua" (blotted), L09 "p[oi]".
 - doubtful clear words - blocker: workable; "et la mannon degli anno" (L07), "ordinarie questo sono" (L13), "al presso" (L17), "et le narra ma quello mezo" (L21), a small hand; they need a better image.
 - the cover words "piombo", "irregulare", ".12. et .14." - blocker: workable; "compartitori" is Ferrando on c. 64r, yet L02 names "el re Ferando" in cipher and L17 has ill will against "li compartitori".
-- c. 54r (lead 11351), not transcribed; c. 49r and c. 60r read only in short runs - blocker: workable.
 - no review by a person; the plan the letter reports not found in any source - blocker: workable.
+- the four signs on which the two keys differ (joined o-o, curled q, p-like sign, square) - blocker: workable; see "The two keys compared".
+- c. 49r, 54r, 60r: second transcription and reading (single AI passes in `c49r/`, `c54r/`, `c60r/`) - blocker: workable.
+- image resolution: one size only on Teca (about 10 px per letter) - blocker: needs-physical-access; a reproduction from the BNCF was not ordered.
 
 ## Escalation
 
 - [x] siblings: c. 49r, c. 60r and c. 64r of 29.91.e transcribed and decoded with the key (20 Dec 2026); c. 54r
-  downloaded, not transcribed
+  transcribed and decoded by Brice Dudout (`c54r/`, PR #2926), who also built his key from c. 64r and c. 54r
 - [x] clear-pages: the plaintext under the cipher of c. 64r read and used as the test of the key; the clear sister
   letters c. 61r and c. 63r were used for cribs by Brice Dudout (negative)
 - [x] known-keys: the key sheets of Ginori Conti 29.114.a, including the c. 14r "Nihil importantes" signs (Dudout,
@@ -205,7 +285,10 @@ Recounted by the round-18 review from the pass B block: 658 training signs, 153 
 
 ## Credits
 
-Brice Dudout (direction, review sheet), with Claude Opus 5.5 agents (transcription and attacks) and Claude Fable 5.2
-(second transcription and statistics), issue #2794: the first attempt, pass B and the hold-out protocol. The lead
-(catalogue 11297) and the sibling leads come from Daniel Bourdeau's sweeps of Internet Culturale (18 Dec 2026) and
-Ginori Conti (19 Dec 2026). Key recovery and reading: Daniel Bourdeau's session with Claude, 20-21 Dec 2026.
+Brice Dudout directed the first attempt (issue #2794) and the work of PR #2926: transcriptions (pass B, pass C, the
+sibling leaves), the key from c. 64r and c. 54r, the pre-registered held-out measurement and the decoding of the five
+leaves, by Claude Opus 5.5 agents (Anthropic) run by him, with one Claude Fable 5.2 API run (an independent
+transcription of c. 62r). Daniel Bourdeau supplied the leads (11297 from the Internet Culturale sweep, 18 Dec 2026;
+11350-11353 from the Ginori Conti paging sweep, 19 Dec 2026); his session with Claude (Fable 5.2, Sonnet 5.5,
+Opus 5.5), 20-22 Dec 2026, recovered the ciphertext-only key, made the reading and translation of c. 62r and the
+write-up. The decipherer of c. 64r and the glossator of c. 54r, of the time, are not identified.

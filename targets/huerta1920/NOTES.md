@@ -7,7 +7,7 @@ Contribution status: partial. These are keys and partial readings, not a solved 
 ## What this adds (facts)
 1. **Table T-G-U-Z ("clave de la Huerta")**: four rows starting at signs 01, 27, 53, 79, each counting forward A-Z, starting letters T, G, U, Z. Found on Alvarado's wire of 19 May 1920 (UNM 2522 pp. 1-3: cipher on pp. 1-2, Spanish clear on p. 3; hand-written digits, some 1/7 and 3/5 ambiguities). Then **tested on a separate wire** whose clear text is on the next page: Obregón to de la Huerta, 8 May 1920 (UNM 5830 pp. 2-3, typed digits): **86 of 86 signs read as the clear text** (rows T 31 signs, G 26, U 19, Z 10, all agreeing). The key was written down before 5830 was opened, but not hashed or pushed beforehand, so this is an informal out-of-sample check, not a holdout run under your convention.
 2. **Table E-C-P-? ("Clave llekens")**, from de la Huerta's wire of 10 May 1920 (UNM 5830 p. 7, typed digits, pencilled letters under the groups): three rows start at E, C, P (row 4 unused but for one sign). 180 signs; first reading in `reading_llekens_5830p7.md`: probable, with doubtful words listed there. Not measured.
-3. Catalogue 5507 (Alvarado, Oct 1920) is **not** in these tables: it uses the Palermo reciprocal letter table already read by akmathes in #1893. 5520 (García Vigil) is a different, unresolved system. The April 1920 wires 5521/5522 (UNM 5845) are also another system (T-G-U-Z gives noise).
+3. Catalogue 5507 (Alvarado, Oct 1920) is **not** in these tables: it uses the Palermo reciprocal letter table already read by akmathes in #1893. 5520 (García Vigil, 9 Oct 1920) is a sibling table, F-G-U-P (rows 2-3 shared with T-G-U-Z, rows 1 and 4 different): Lance Skarada read it in issue #2951 (21 Dec 2026, read in part: 4 telegraph slips and 2 lost digits). The same UNM file 2768 carries on p. 4 (Mexico DF, 6 July 1920, to Obregón, about Elizondo) a contemporary interlinear decipherment that uses row 1 = F ("su intervencion"), so rows 1-3 of that table were in the file with a decipherment. The April 1920 wires 5521/5522 (UNM 5845) are also another system (T-G-U-Z gives noise).
 
 ## Credits
 Method and four-row model from the zertuche1920 / villarreal1920 / pesqueira1916 folders (their authors); Palermo context from akmathes (#1893). Transcription and key search: Brice Dudout with Claude. Documents: FAPECFT, via UNM Libraries (images linked, not copied).
@@ -19,7 +19,7 @@ Method and four-row model from the zertuche1920 / villarreal1920 / pesqueira1916
 - E-C-P table, row 4 (signs 79 onward): its start letter is not established, only one sign (92) falls in it - blocker: no-key-material; the one wire gives a single sign
 - Held-out gate on other May 1920 Sonora wires (key frozen and pushed before the wire is opened) - blocker: not-attempted; the 86/86 check on 5830 pp. 2-3 was not hashed or pushed beforehand
 - English translations, replay.py and controls - blocker: not-attempted
-- UNM 5520 (García Vigil) and the April 1920 wires 5521/5522 (UNM 5845): other systems, T-G-U-Z gives noise - blocker: no-key-material
+- the April 1920 wires 5521/5522 (UNM 5845): another system, T-G-U-Z gives noise - blocker: no-key-material. (UNM 5520, García Vigil, is no longer a gap here: it is the sibling table F-G-U-P, read in part in issue #2951; its own target, `garciavigil1920`, waits for the maintainers' go-ahead.)
 
 ## Escalation
 - [ ] siblings: 5830 pp. 2-3 and p. 7 used; 5507, 5520 and 5521/5522 checked against the tables (see What this adds, 3); the other May 1920 Sonora wires of the Obregón papers not opened

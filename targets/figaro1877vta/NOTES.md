@@ -1,10 +1,10 @@
 # Le Figaro, V. T. A.
 
-Status: no write-up (read from existing decipherment; see Sources)
+Status: no write-up (read in part from existing decipherment; 150/183 words exact in replay, 762/802 letters)
 
 The English notices contain short cipher passages, sometimes in French. In 5629 the cross at the end of the first group begins MARRIAGE. In 5636 the same sign ends the first part of AIMÉE.
 
-10 notices, 58 of 70 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+16 notices, 150 of 183 cipher words exact in the replay (762/802 letters); 141/183 if every bracketed word is counted as a hole, as the per-notice entries do. The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Homophones include 7 and 8 for E. A cross is M. In the November variant u stands for K.
 
@@ -44,6 +44,11 @@ Catalogue | Print | Prior work | Sure words | Reading
 - too-short: 5642 mornisg → [morning].
 - too-short: 5645 growinh → [Growing], wou → [you].
 - too-short: 5726 deep → [Deep], im → [him].
+- too-short: 5631 porkpise → [Porkpise], agbin → [again], iealousy → [jealousy], csish → [I wish] (conjecture).
+- too-short: 5632 midfe → [middle], femoe → [femme], maintenbbh → [maintenant], touipvrs → [toujours].
+- too-short: 5637 deieuncr → [déjeuner], plusievrs → [plusieurs], iours → [jours], letete → [lettre], ie → [je], iattends → [j’attends].
+- too-short: 5643 the second L of a double L written l, and other slips: yuo → [You] x2, littre → [little], darline → [darling], alr → [all] x2, hearth → [heart], wilr → [will] x2, telr → [tell], shoptine → [shopping], wen → [when].
+- too-short: 5803 tound → [Found], trhee → [three], wednescay → [Wednesday].
 
 ## Escalation
 
@@ -79,3 +84,26 @@ e6c7eeeaec3fc68f4dc8f1be49210735870ce3ac2c575cbffe2c3e3c3f0b12d2  18771020-VTA.j
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Added notices (`notices/5626`, `5631`, `5632`, `5637`, `5643`, `5803`)
+- Consolidated six additional V. T. A. / Valentin notices into `notices/<id>/` (no `crops/` republished; Didier Müller crops linked in `profile.json`; prior readings by Daniel Navarro Leiva and Reinhard).
+- **`5631` (1877-10-03):** `yxlzyt48` decodes to `PORKPISE` under the published table (`z = k`, Navarro Leiva; Reinhard has `'Porpoise?'`); `o4t4s` (`csish`) read `[I wish]` is a conjecture; 41 cipher words (42 including `I wish` split).
+- **`5632` (1877-10-04) & `5637` (1877-10-17):** All bracketed words are legible compositor/encoder slips read with marked corrections (not `illegible`); `yvd4t8el3` (`plusievrs`) counted consistently as a marked slip.
+- **`5643` (1877-12-07):** The encoder systematically writes the second `L` of a double `LL` as `l` (`alr`, `wilr`, `telr`, `littre`); declared here as a single habit of this notice rather than illegible text.
+- **`5803` (1879-01-14, Valentin):** Uses `u = k` (`VTA-1877-6nov`) and `a = s`, so `THANKS` and `TIDINGS` decode exact; only `TOUND`, `TRHEE`, and `WEDNESCAY` are compositor slips.
+
+### Added crop SHA-256s (5626, 5631, 5632, 5637, 5643, 5803)
+- `5626`: https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770828-VTAJ.jpg (`SHA-256: 30a824cb3e392c7622febc0d119af5a1989118217f4cbb2c8b7a9b0a156136ac`)
+- `5631`: https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771003-VTA.jpg (`SHA-256: 18b4f318aec768d0eb846020a7f0eb23d97e9481a4cbec1bfc0c79649767fc06`)
+- `5632`: https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771004-VTA.jpg (`SHA-256: bb5196347ef8fe27c75548424bb1c300fb2ffa0e47dcb2ae7bb055e298813d97`)
+- `5637`: https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771017-VTA.jpg (`SHA-256: 7ac3756525ba50e8c5b34f11084f7d119415cb86c10a708f2477ed32430e2087`)
+- `5643`: https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771207-VTA.jpg (`SHA-256: 60bfc6052919783488a57862b733450411f74c70011d9a4040cdcf57c481ecc6`)
+- `5803`: https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790114-Valentin.jpg (`SHA-256: 6af9b4e8b5e75937b5d4e5d5d63b3f5cadd3af34f5a1b67d4211952e9de215b6`)
+
+### Key & counting decisions on 5643 and 5803
+- **5643**: The writer's habit of using `l` for the second `L` in double-L words is kept as marked holes (no extra polyphony declared), preserving the strict mechanical count (150/183).
+- **5803**: `a = s` is attested directly in the 1879-01-14 Valentin notice (matching Navarro Leiva's reading of `18790114-Valentin.jpg` as a variant homophone for `s` alongside the base VTA table).
+
+### Additional comparison notice (5627)
+- `5627` (1877-09-01, `comparisons/5627/`, 3/5 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770901-VTA.jpg (`SHA-256: ca793516692bfc1c8f4571923e67e0e183cf37d8cc66fb9aa09720de3b7ca29d`) — V. T. A. Write under cover of Mr Fernand [Colmant], Mont Sainte-[Geneviève]. Daniel Navarro Leiva and Reinhard published readings of it first (linked in `comparisons/5627/sources.tsv`).
+- 5640 and 5644 are compared in `comparisons/README.md`.

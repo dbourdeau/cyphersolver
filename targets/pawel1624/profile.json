@@ -217,6 +217,12 @@
       "kind": "verification",
       "what": "Review round 18 (PR #2895, AI agent review): verify_rasche_1628.py rerun (63 tokens, ledger 6/6); grade B reading_review recorded on the Rasche 5 Jul 1628 text.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2964, AI agent review): key.tsv header, gap item and NOTES line checked against key.tsv rows (nothing at 1-9, 53-55 unseen, nulls 10, 83, 86, 90, 99 from Rasche 1628); outcome.class reverted from read in part to already solved (documents 1-2 deciphered at the time; no Remaining gaps / Escalation / fraction_read for read in part).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -295,7 +301,7 @@
         "blocker": "too-short"
       },
       {
-        "item": "numbers 1-10, 53-55 and 83 up not seen; nulls not seen",
+        "item": "numbers 1-9 and 53-55 not seen; nulls seen only in Rasche 1628 (10, 83, 86, 90, 99)",
         "blocker": "not-attempted"
       },
       {
