@@ -7,9 +7,9 @@
    "id": "3700",
    "read": "read",
    "shelfmark": "Frankfurt am Main, Universitätsbibliothek J. C. Senckenberg, Ms. hebr. oct. 256, f. 55r (table on f. 54v)",
-   "date": "Adar I 5320 (February 1560) and 4 Marcheshvan 5324 (October 1563)",
+   "date": "9 Adar I 5320 (6 February 1560, Julian) to 4 Marcheshvan 5324 (21 October 1563, Julian)",
    "year": 1560,
-   "country": "unknown (Ashkenazi hand)",
+   "country": "Holy Roman Empire (Ashkenazi hand; the writer's note on f. 55v mentions Worms)",
    "route": "private notes in a personal miscellany",
    "language": "Hebrew",
    "pages": 2,
@@ -78,7 +78,7 @@
    "Anthropic Claude Opus 5.5 (checked rows and words on the images, dates, control, this folder)"
   ],
   "first_date": "2026-12-18",
-  "last_date": "2026-12-18"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -109,6 +109,15 @@
    ],
    "what": "control.py: all 1,771,561 six-row keys applied to the four checkable words; only one key, אליעזר, makes all four common Hebrew words (3 keys make three).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "After D. Bourdeau's review: the signature on f. 55v checked at full size (הקטן אליעזר בן שמואל ז״ל, same-looking hand, note dated Tammuz [5]319), so the keyword is very probably the writer's own name; dates given in the Julian calendar; note 2 read as 'that is, the night of Monday, 2[8/9] Adar I'; Raspe 2016 and 2006, DECODE and Tomokiyo added to PRIOR_ART.md.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -138,10 +147,18 @@
     "date": "2026-12-18",
     "note": "William L. L. Williams V, with Google Gemini (table, keyword, reading) and Anthropic Claude (checks, control).",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "date": "2026-12-21",
+    "note": "Daniel Bourdeau's review pointed to the Raspe literature, the signature 'Eliezer ben Samuel' on f. 55v, the Julian dates and the day of note 2.",
+    "source": "review of PR #2715"
    }
   ],
   "contribution": [
-   "key recovered"
+   "key recovered",
+   "sender or date identified"
   ],
   "key_file": "key.md",
   "fraction_read": 0.875,
@@ -153,11 +170,6 @@
     "item": "block1 word 2",
     "blocker": "illegible",
     "detail": "two letters crossed by a descender at 2000 px."
-   },
-   {
-    "item": "the writer's identity",
-    "blocker": "no-key-material",
-    "detail": "the keyword gives the name Eliezer; the catalogue record names no writer."
    }
   ],
   "texts": [
@@ -174,7 +186,7 @@
     "holes": 1,
     "floor_used": true,
     "read_share": 0.875,
-    "summary": "A husband's private record, in cipher, that his wife went to the mikveh (ritual immersion), on dates in February 1560 and October 1563, with a third note 'my wife was ...'."
+    "summary": "Eliezer ben Samuel's private record, in cipher, that his wife went to the mikveh (ritual immersion), on dates in February 1560 and October 1563 (Julian), with a third note 'my wife was ...'."
    }
   ]
  }
