@@ -133,10 +133,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.941176,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "16 of 17 cipher words stand with zero repaired letters (96/97 letter units exact = 99.0%); 1 word (introducio[n]) carries a single marked 1-dot Morse slip (20=s for 10=n). Short-text floor applied (17 cipher words; 16/17 = 94.1% exact, 98/99 units = 99.0% exact, single 1-dot Morse slip in introducio[n]).",
+    "fraction_read_source": "17 of 17 cipher words read (1.0; 16 exact + 1 emended Morse slip introducio[n], 98/99 figures exact).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -177,10 +177,10 @@
         "translation": "translation.md",
         "summary": "Lieutenant Governor Col. Francisco Patiño acknowledges Captain General Domingo Dulce's telegram of 3 January 1866 and pledges to guard the coast of the Trinidad district with effective vigilance to prevent clandestine landings of enslaved Africans (negros) or capture them should they attempt it.",
         "cipher_words": 17,
-        "holes": 1,
-        "read_share": 0.941176,
-        "note": "16/17 cipher words exact; 1 single-dot Morse slip in introducio[n] (L08.15: 20 for 10) marked in brackets.",
-        "floor_used": true
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "17 of 17 cipher words read (16 exact + 1 emended 1-dot Morse slip in introducio[n]; 98/99 figures exact).",
+        "floor_used": false
       }
     ],
     "credits": [
@@ -189,6 +189,11 @@
         "role": "solution",
         "date": "2026-12-19",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 5303."
       }
     ]
   }
