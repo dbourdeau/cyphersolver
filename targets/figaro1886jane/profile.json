@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "target": "figaro1886jane",
+  "title": "Jane cipher notices in Le Figaro, 1886-09-06 and 1886-09-08 (catalogues 5939, 5941)",
+  "documents": [
+    {
+      "id": "5939",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1886-09-06, classified notices, Jane; Müller crop 18860906-Jane.jpg",
+      "year": 1886,
+      "date": "1886-09-06",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers; independently transcribed and mechanically verified here under the shifted-alphabet + vowel-decade rule."
+      },
+      "length": {
+        "tokens": 97,
+        "unit": "symbols",
+        "file": "notices/5939/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18860906-Jane.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "5941",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1886-09-08, classified notices, Jane; Müller crop 18860908-Jane.jpg",
+      "year": 1886,
+      "date": "1886-09-08",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers; independently transcribed and mechanically verified here under the Jane shifted-alphabet + vowel-decade rule."
+      },
+      "length": {
+        "tokens": 132,
+        "unit": "symbols",
+        "file": "notices/5941/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18860908-Jane.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "25-letter French alphabet (omitting w) shifted -1 (1=b..24=z) plus decade vowel homophones (25-39=a, 40-49=e, 50-59=i, 60-69=o, 70-79=u).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 52,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Prior proposed readings in Dani-Navarr0/Ciphers.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "published key",
+    "human_role": "Visual verification of both Gallica crops and consolidation under one shared key table.",
+    "models": [
+      "Gemini (contributor)"
+    ]
+  },
+  "solution": [
+    {
+      "kind": "transcription",
+      "what": "Visual transcription of both 1886 Jane notices (cat. 5939 and 5941) from Didier Müller Gallica crops.",
+      "result": "worked"
+    },
+    {
+      "kind": "verification",
+      "date": "2026-12-21",
+      "what": "Consolidated shared homophonic numerical key table and verified mechanical replay across both notices (229/229 tokens).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Verified the prior Dani-Navarr0/Ciphers readings for both 1886 Jane notices against the Gallica facsimile crops under one shared structured homophonic numerical key.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #5939 and #5941."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior proposed readings in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed both Gallica facsimiles (18860906-Jane.jpg, 18860908-Jane.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription of both notices, shared key table, and mechanical replay (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5939",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Je t'aime et vis dans ta pensé[e], mon cœur saigne et souf[f]re de notre séparation à perpétuité. Guéris-toi, sera consolati[o]n à 1925. — Jane.",
+        "read_share": 0.875,
+        "cipher_words": 24,
+        "holes": 3,
+        "transcription": [
+          "notices/5939/transcription.txt"
+        ],
+        "decryption": "notices/5939/decryption.txt",
+        "reading": "notices/5939/reading.md",
+        "translation": "notices/5939/translation.md"
+      },
+      {
+        "doc": "5941",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Le format de ce journal ne peut suf[f]ire à envelop[p]er les élans [épans] de mon cœur, les baisers, les cares[s]es, tous les sentiments de mon amour que j'envoie [à l']Hôtel de Genève à M. A. — Jane.",
+        "read_share": 0.9211,
+        "cipher_words": 38,
+        "holes": 3,
+        "transcription": [
+          "notices/5941/transcription.txt"
+        ],
+        "decryption": "notices/5941/decryption.txt",
+        "reading": "notices/5941/reading.md",
+        "translation": "notices/5941/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.9032,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "56 of 62 cipher words exact in replay.tsv (6 marked single-letter editorial slips; all 229 units reproduced).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "docs/_replay.py --check reproduces both notices under shared key.tsv with 0 unmarked differences."
+    },
+    "gaps": [
+      {
+        "item": "5939 L02 [pensee]",
+        "blocker": "illegible",
+        "detail": "Author/compositor omitted second e in pense (pensée)."
+      },
+      {
+        "item": "5939 L02 [souffre]",
+        "blocker": "illegible",
+        "detail": "Single f printed in soufre (souffre)."
+      },
+      {
+        "item": "5939 L04 consolati[o]n",
+        "blocker": "illegible",
+        "detail": "Author/compositor omitted o in consolatina (consolation à)."
+      },
+      {
+        "item": "5941 L02 [suff] ire",
+        "blocker": "illegible",
+        "detail": "Single f printed in sufire (suffire)."
+      },
+      {
+        "item": "5941 L03 [opper]",
+        "blocker": "illegible",
+        "detail": "Single p printed in enveloper (envelopper)."
+      },
+      {
+        "item": "5941 L04 [caress] es",
+        "blocker": "illegible",
+        "detail": "Single s printed in careses (caresses)."
+      }
+    ]
+  }
+}
