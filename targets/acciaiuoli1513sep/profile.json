@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "acciaiuoli1513sep",
- "title": "Roberto Acciaiuoli to Niccolò Capponi from Amiens, 10 September 1513: his own cipher, decoded, not read (lead 11296)",
+ "title": "Roberto Acciaiuoli to Niccolò Capponi from Amiens, 10 September 1513: his own cipher, read with the known key (catalogue 11296)",
  "documents": [
   {
    "id": "gc-29-79",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.79, cc. 1r-2v (Manus record 612681; BNCF inv. 3421656)",
    "date": "10 September 1513",
    "year": 1513,
@@ -25,15 +25,15 @@
     "source": "No decipherment on the leaves or found in print (Desjardins-Canestrini vol. II prints the letters of 26 Sept and 20 Nov 1513 only)."
    },
    "length": {
-    "tokens": 2609,
-    "distinct": 157,
+    "tokens": 2573,
+    "distinct": 135,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "aligned.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "All 71 cipher lines from the BNCF viewer images (825 px). 1v lines 1-7 and 2v lines 1-5: Claude Opus 5.5 (1v with the key in hand, corrected after review plate AC1; 2v shape by shape, frozen before decoding). The other 59 lines: Claude Fable 5.2 through the API, from the images and line strips with an inventory of shapes and no key values; doubtful signs checked on review plate AC2 answered by Brice Dudout.",
+    "source": "All 70 cipher lines (non-cipher comment row 2vL20 dropped) from the BNCF viewer images (825 px max public). Base transcription: Claude Opus 5.5 (12 lines) and Claude Fable 5.2 through the API (59 lines), checked on review plates AC1 and AC2 by Brice Dudout. 61 visually verified token corrections (corrections.tsv) and 5 G120/key.tsv shapes (key-hand.tsv) added on 21 Dec 2026 by Gemini Helium High / Gemini Neon with KubaFracek. Transcribed again on 4x crops by Claude Opus 5.6 (aligned.txt, 21 Dec 2026) and checked by a blind transcription of the whole letter.",
     "image_quality": "poor"
    }
   }
@@ -45,7 +45,7 @@
   ],
   "summary": "Consonant sign with the vowel as a superscript figure (1-5 = u, o, i, e, a), bare letter signs with homophones, doubled-consonant signs and word signs: the cipher of acciaiuoli1513.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 157,
+  "distinct_symbols": 135,
   "diacritics": {
    "used": true,
    "note": "The superscript figure is the vowel."
@@ -67,7 +67,7 @@
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec 2026); DECODE not searched."
+   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec and 21 Dec 2026); DECODE searched in the vetting of 18 Dec 2026: not there."
   },
   "inputs": [
    "images",
@@ -75,17 +75,21 @@
    "key from archive"
   ],
   "attack": "sibling key",
-  "human_role": "Brice Dudout directed the work and answered two review plates (30 and 37 signs).",
+  "human_role": "Brice Dudout directed the initial PR #2791 work and answered two review plates (30 and 37 signs). KubaFracek directed the 21 Dec 2026 visual audit, reproducible control, and partial reading pass.",
   "models": [
    "Claude Opus 5.5 (Anthropic)",
-   "Claude Fable 5.2 (Anthropic, API)"
+   "Claude Fable 5.2 (Anthropic, API)",
+   "Gemini Helium High (Google)",
+   "Gemini Neon (Google)",
+   "Claude Opus 5.6 (Anthropic)"
   ],
   "tools": [
-   "Python 3, decode.py",
+   "Python 3, decode.py, score_control.py",
+   "lang/lexicons/it.json.gz",
    "BNCF digitized manuscript images"
   ],
   "first_date": "2026-12-19",
-  "last_date": "2026-12-19"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -117,27 +121,77 @@
    "what": "Review plate AC2 (37 signs, three controls; one control missed, so the S-or-flat-5 questions are not counted): nine words confirmed; the barred-b sign Brice saw at four places, missing from the plate, identified as key.tsv W (= i, Gabbrielli's I) and applied to all 89 bare б; phi seen where nostro wants t, so those words stay probable; a D with a raised 3 found, no value.",
    "result": "worked",
    "date": "2026-12-19"
+  },
+  {
+   "kind": "transcription",
+   "what": "Visual audit on 2x-4x enhanced crops (21 Dec 2026): 61 token corrections logged in corrections.tsv (phi->Ø 24, 5^4->S^4 15, g#->t# 10, [Cu]->Q^u 3, D^3->D^n 2, t->Γ 2, 5^5->S^5 1, D^2->D^e 1, D^n->D^e 1, 6#->g# 1, [p barré]->p# 1), non-cipher row 2vL20 dropped, and 5 G120/key.tsv shapes added to key-hand.tsv (bare g=a, Ø=t, t#=tt, p#=pp, Q^u=più). Public viewer max confirmed at 825 px.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Reproducible matched control (score_control.py) on lang/lexicons/it.json.gz (18,464 words len>=4, count>=20; DP max non-overlapping coverage; 200 shuffled keys per class, seed 20261221): updated 70 lines S = 0.5741 (2,480/4,320), +3.21 pp over PR #2791 baseline (0.5420, 2,306/4,255); shuffled median 0.3217, p95 0.4014, max 0.4315, margin +0.1425 (beats 200/200). Subset 2vL01-L05 S = 0.5407 (166/307).",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "transcription",
+   "what": "First partial Italian reading (reading.md) and English translation (translation_en.md) drafted from literal.txt: 749 plain (75.7%) + 8 code (0.8%) = 757 (76.5%) unedited key output, 138 [?proposed] (13.9%) -> 895 (90.4%), 95 [...] gaps (9.6%) of 990 cipher words; folded substring check 499/543 (91.9%) exact + 10 (1.8%) ff/ss equiv.",
+   "result": "partial",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "transcription",
+   "what": "All cipher lines transcribed again on 4x line crops and divided into words (aligned.txt). p/t, g/d and the tildes separated; Gabbrielli word signs (fare, per, perché, ogni, tempo, però) and code numbers 2, 4, 20 applied; pi-like sign = m and double-barred b = bb found.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Blind transcription of the whole letter by four separate agents without key, language or text: 2,516 of 2,577 signs agree (97.6%) after corrections. It exposed several words written by sense, now corrected or marked.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Shuffled-key control on aligned.txt (score_aligned.py): S = 0.752 against 200 shuffled keys, best 0.447, median 0.348.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Reading review by a separate agent (grade A) and key replay (docs/_replay.py: 1,016 of 1,042 words as the key files give them, 22 marked, 0 unmarked). Corrected from it: subito, posiamo, si giudica resti, 6 = Inghilterra, clear-text words and four translation passages.",
+   "result": "worked",
+   "date": "2026-12-21"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; this letter adds only shape names of this hand, all but the gallows = h from Gabbrielli's alphabet.",
+  "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; key-hand.tsv adds only shapes of this hand from Gabbrielli's alphabet and key.tsv (plus gallows = h).",
   "first_break": false,
   "contribution": [
-   "transcription"
+   "transcription",
+   "key extended or corrected"
   ],
   "verification": [
-   "none"
+   "matched control",
+   "key confirms"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
     "date": "2026-12-19",
     "note": "Transcription of 12 lines, decoding, two held-out measurements, this folder, with Claude Opus 5.5 agents (Anthropic); transcription of the other 59 lines by Claude Fable 5.2 through the API; Brice Dudout answered the two review plates."
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "date": "2026-12-21",
+    "note": "61 visually verified corrections (corrections.tsv), 5 G120/key.tsv shapes in key-hand.tsv, reproducible 200-key matched control (score_control.py, S=0.5741 vs max 0.4315), first partial reading.md and translation_en.md, WORKLOG.md (Gemini Helium High orchestrated by Gemini Neon with KubaFracek)."
    },
    {
     "who": "aymeloglu",
@@ -153,42 +207,61 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "lead 11296 (vetting of 18 Dec 2026)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "date": "2026-12-21",
+    "note": "Second transcription, key additions, blind check, full reading and translation, with Claude Opus 5.6."
    }
   ],
   "key_file": [
+   "key-11296.tsv",
    "key-hand.tsv",
    "../acciaiuoli1513/key.tsv"
   ],
   "texts": [
    {
     "doc": "gc-29-79",
-    "transcription": "transcription.txt",
-    "decryption": "literal.txt",
+    "transcription": "aligned.txt",
+    "decryption": "literal2.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "clear_markup": "*",
     "language": "it",
-    "state": "decoded, not read",
-    "note": "All 71 cipher lines. By a hand count on the raw decode about 495 of about 1,024 words are the key's output with nothing supplied and about 171 are one sign or superscript off (about 65% read as sense); no reading file yet (see NOTES.md)."
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 1042,
+    "holes": 47,
+    "summary": "Roberto Acciaiuoli reports to Niccolò Capponi what Robertet told him: Louis XII wants the council of Pisa ended without a public confession of error, offers the Pope a blank sheet, refuses four cardinals of Julius II's making as judges, and blames Leo X for uniting the Swiss, already in Burgundy. Acciaiuoli argues for helping France, whose union with the Swiss could alone resist the Turk.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6 (separate AI agent, not the transcriber)",
+     "date": "2026-12-21",
+     "note": "Read as sentences against the translation; three sentences checked sign by sign on the images. Continuous Florentine prose with few holes; its corrections were checked on the images and applied. Not a person."
+    },
+    "note": "995 of 1,042 words are unedited key output (check_aligned.py). 15 words with the 2-like sign read b, 5 on a proposed word sign (T = sempre, F^e = essere), 22 corrected, 5 unread. No person has checked the reading against the images."
    }
   ],
   "gaps": [
    {
-    "item": "about 358 unread words of about 1,024",
+    "item": "1v L21, torn lower edge",
     "blocker": "illegible",
-    "detail": "superscript vowels and several letter shapes are not told apart at the 825 px of the public images"
+    "detail": "about a dozen signs and the two after them; paper lost"
    },
    {
-    "item": "about 171 words one sign or superscript off (nostro, nostra, questo, questi among them)",
+    "item": "1v L10 and L11, 2r L07, one sign each",
     "blocker": "illegible",
-    "detail": "phi against the circle with a stroke; S against a flat 5, missed even on a review plate"
+    "detail": "square L before \"un simile acto\"; joined sign after \"imporre\"; g between \"quanti\" and \"e' vorrà\""
    },
    {
-    "item": "word signs M with a raised 1, T with a raised 5, D with a raised 3",
+    "item": "word signs T (4) and F^e (1)",
     "blocker": "open-codes",
-    "detail": "not in Gabbrielli's key no. 120 or in key.tsv; del proposed for D^3 at 2r L7"
-   },
-   {
-    "item": "no reading file (sentences with holes marked, translation)",
-    "blocker": "workable"
+    "detail": "not in Gabbrielli's key with a value that fits; sempre and essere proposed"
    }
-  ]
+  ],
+  "fraction_read": 0.955,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "check_aligned.py on aligned.txt: 995 of 1,042 words are unedited key output; the 47 holes are 15 words with the 2-like sign read b, 5 on a proposed word sign, 22 corrected and 5 unread."
  }
 }
