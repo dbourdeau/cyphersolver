@@ -18,10 +18,10 @@ Dudout, with Claude agents; written up 15 Dec 2026 as asked in issue #1135.
 ## System (table f. 261r, nomenclator f. 259r)
 
 - Two-digit codes: letters with homophones (a 21/24, e 91/14, … z 67) and syllables or short words (al 00, che 01,
-  … to 25). Nulls 3 and 80-88; full stop 38; start of chapter 83.
+  … to 25). Nulls 3, 80-82 and 84-88; full stop 38; start of chapter 83.
 - Three-digit nomenclator in alphabetical order (106 Amb.re di Francia, 111 Amici, 200 Fiandra, 202 Francia, 257
   Ministri, 405 Prencipe, 419 Re, 420 Religione Cattolica, 429 Roma, 452 Texeira …).
-- Every nomenclator code in these letters is followed by a null (80-88 or 3).
+- Every nomenclator code in these letters is followed by a null (3, 80-82 or 84-88).
 - Key file: `key.tsv` (155 entries, the two tables as transcribed; last column = uses in the four letters).
   `dudout/nomenclator_f259.json`: `[..]` = letters lost in the binding, `?` = doubtful.
 
@@ -68,7 +68,7 @@ the words they give are marked probable.
 
 - 9142691 (f. 113, run 9) - read: 19 14 26 91 = mele; checked: image (by the main agent, not blind), decode; the blind transcriber had noted 19142691 as the alternative. Counted probable.
 - 11 59 11 91 45 (f. 130v, run 1) - read: 11 15 91 19 14 5[9] = et temer; checked: image (by the main agent, not blind), decode; last digit in the binding. "temer" counted probable.
-- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, the original f. 110 run 2 (71 91 = xe), and the image of f. 113 (19 Dec 2026: Brice Dudout, blind sheet DM1-1912, one digit per question with shape options, control digit right; he read 5 5 4 7, as transcribed). The copy really has 55 47: a copyist's slip, so the hole stays and xe is restored from the original. Counted probable.
+- 55 47 (f. 113, run 4) - read: as transcribed ("Brunesles"), Bruxelles by sense; checked: decode, f. 110 run 2 (71 91 = xe; f. 110 is another letter, no. 87 of 6 August, which uses the same formula, not the original of this copy), and the image of f. 113 (19 Dec 2026: Brice Dudout, blind sheet DM1-1912, one digit per question with shape options, control digit right; he read 5 5 4 7, as transcribed). The copy really has 55 47: a copyist's slip, so the hole stays and xe is restored from f. 110. Counted probable.
 - 420 (t. 10 f. 259r, nomenclator) - read: 420 Religione Cattolica; checked: image of the table (third digit under a blot), decode (f. 133 runs 1 and 4, "contro la nostra"), alphabetical place; 424 possible. Counted probable (f. 133 runs 1 and 4).
 - 221 (t. 10 f. 259r, nomenclator) - read: "[..]landa"; checked: image of the table, decode (f. 113 run 3, "ridotta l'"), first letters in the binding. Unresolved.
 - Struck-out run (f. 130v, run 1) - read: struck "agli nemici" replaced by 111 82 written above the line; checked: image, decode; the final form is transcribed.
