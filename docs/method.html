@@ -243,7 +243,7 @@
 </tbody>
 </table>
 <p>The other rules (the statistical test, the credit for earlier readings, the human check, the catalogue vetting list) are checked by scripts run by hand. They do not block a merge.</p>
-<p>Today 11 of the 1,236 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
+<p>Today 10 of the 1,235 targets that present a reading would not pass the Reading check if a pull request changed them.</p>
 <p><b>Merging.</b> A change to a result enters the repository through a pull request approved by a maintainer who is not its author (CONTRIBUTING, &ldquo;Review and merging&rdquo;). A ruleset on <code translate="no">main</code> enforces part of this: it requires a pull request and a code owner&rsquo;s review (<a href="https://github.com/dbourdeau/cyphersolver/blob/main/.github/CODEOWNERS" rel="noopener"><code translate="no">CODEOWNERS</code></a>), but not that the two checks pass, which CONTRIBUTING also asks. The repository&rsquo;s administrator and the site&rsquo;s rebuild job (through a deploy key) can push to <code translate="no">main</code> without a pull request, and the owner has pushed directly, so the rule does not bind every change.</p>
 
 <h2 id="ai"><span class="num">10</span> The part played by AI</h2>
