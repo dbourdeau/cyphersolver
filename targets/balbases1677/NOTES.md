@@ -1,6 +1,6 @@
 # Balbases (Nijmegen) to Fuenmayor (Copenhagen), 1677–78 — DECODE R985–R998
 
-Status: read in part (20 Dec 2026: the ten margined letters read, each at 95% of words or more, 2,235 of 2,261; R992, R996, R997, R998 decoded, not read, 746 of 933 words; every gap blocked from outside. Reading audit 22 Oct 2026; was: read)
+Status: in progress. read in part (reading audit, 22 Oct 2026; was: read)
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read in part**.
 The ten margined letters read, from their contemporary margin decipherments. **R992, R996, R997 and R998 are
@@ -133,81 +133,18 @@ R986 glosses it twice: "[al] que franceses" stands under the margin's "despues q
 [cun]" under "y despues de haver hecho" (`read/R986.txt`). The same value is in the margins of ronquillo1676 R980 and
 R981. `al` = despues is now in `key.json`. No reading changes: R986 was read from its margin.
 
-## Re-read and strict count, 20 Dec 2026
-
-Swarm re-read (Claude Opus 5.5). Strict count by words (README Conventions; `research/reading_audit/v10_relabel.measure_text`
-on each reading file, holes sized by words).
-
-- **Before:** ten margined letters 2,230 of 2,260 words; R986 0.946 (read in part, the only one under the bar). The four
-  letters without a margin, holes unsized, 720 of 892, decoded, not read.
-- **Why the target was downgraded:** on 22 Oct the reading audit (Lasry's gate) found R992, R996-R998 to be syllable
-  streams that do not build sentences, so "read" (97% of groups covered by the key) was withdrawn; on 24 Oct the
-  per-document 95% bar put R986 (0.946) under it.
-- **R986:** the margin read again on the image at 2-3x. aturdimiento (transcribed "sentimiento?"), "quexarnos si"
-  (transcribed [?] [?]) and "Justicia" (transcribed "desafecion?") are legible; the foot line keeps only "...pondido"
-  (respondido). 145 of 149 words, 0.973: **read**.
-- **The four without a margin:** an image re-check found that this hand writes 4 with an f-like loop, read as 8 in R992
-  (88 -> 48 three times, 89 -> 49), and 4 and 9 alike (R996 l. 24, R997 l. 3). Second values of key.json groups are now
-  in `key_variants.json`, each with its evidence: from the aligner on the ten margins, from three or more words of the
-  four letters, and from the margins of the sibling letters to Fuenmayor in the same key (`targets/ronquillo1676`
-  keyx.py: fol ocasión, bon fuerza, fis negocio, fos ningún, on electo, 187 tiempo, 161 resolución, 17 o). Every word
-  that neither file gives for the signs is marked. **After:** R992 165 of 195 (0.846), R996 272 of 346 (0.786), R997
-  170 of 205 (0.829), R998 139 of 187 (0.743); 746 of 933 (0.800). New readings include "en ocasión del
-  desolvimiento de la asamblea de Bremen", "la hija del Duque", "los ducados de Bremen y Verden" (R992), "de fuerzas
-  propias", "la poca constancia del elector de [..]bourg", "cartas de 22 del passado" (R996, the date confirmed by
-  its clear opening), "ningún acto formal", "de aquí a mayo para las respuestas", "que darán consejo" (R997).
-- They stay **decoded, not read**: about one word in five is a hole, most are single-syllable slips of the
-  encipherment, and the sentences clean with explicit holes are 0.19-0.59 (`v2_score`), under the 0.60 bar the audit
-  used. Whole target: 2,981 of 3,194 words (0.933); fraction_read (letters that read only) 2,235 of 3,194 = 0.700.
-
 ## Remaining gaps
-- R992, R996, R997, R998 (decoded, not read; 746 of 933 words): unvalued code groups (150, 30, 187 in R992; i8, 800, 93, fy in R996; 189, 2 in R998; yao in R997) that occur in no margined letter and in no ronquillo1676 margin - blocker: no-key-material; no key survives, and neither the ten margins nor the twenty sibling margins gloss them
-- the same four: words carried only in part by the figures (a syllable or letter wrong or missing, about three quarters of their holes) - blocker: needs-physical-access; a sample of six checked on the 1616-px DECODE scans is as transcribed (slips of the encipherment), so only a clear minute or register copy (AGR SEG 2559, AGS Estado; not online) or the originals could settle them; R992 l. 8 lies under the archive stamp
-- R986: el [?] de las de Flandes, havian [?respondido], a [?V.S.] (4 of 149 words; the letter reads) - blocker: illegible; the margin and its foot line are faded at these words on the scan
+- R992, R996, R997, R998 decoded, not read (2,295 cipher tokens; partial readings 0.13-0.41 clean sentences, re-read 22 Oct 2026): rare groups with no value in the key (fol, 85, 150, 182, 187, 17, 189, bon, i8 ...) - blocker: no-key-material
+- the same four: stretches where the homophones do not segment and the 1616-px greyscale scans do not settle the doubtful figures (struck, overwritten) - blocker: needs-physical-access (originals at the AGR Brussels, SEG 2559)
 
 ## Escalation
 
-Added by the reading audit (22 Oct 2026). Re-read 22 Oct 2026 (b12) and 20 Dec 2026 (swarm):
+Added by the reading audit (22 Oct 2026), which relabelled the documents that do not build sentences as decoded,
+not read. Re-read 22 Oct 2026 (b12):
 
-- [x] siblings: the ten margined letters and Ronquillo 1676 (same key) used for second values; 20 Dec 2026: the code values glossed in the ronquillo1676 margins applied (fol, bon, fis, fos, on, 187, 161, 17, 82); catalogue.json, research/leads.json and research/*/candidates.json searched for Balbases and Fuenmayor (no other Balbases letter to Fuenmayor; the Ronquillo letters to Balbases of 1675, cat. 4027-4032, are in other systems); DECODE record pages R984, R999-R1001 open without login (metadata only; the images need an account)
-- [x] clear-pages: the clear opening and closing paragraphs of each letter checked; they are not the decipherment (R996's opening confirms the date "22" of its cipher)
-- [x] known-keys: the eight Brussels keys R958-R965 did not fit (19 Sept); key.json and key_variants.json used
-- [x] print: none known (19 Sept); 20 Dec 2026 web search (Balbases, Fuenmayor, Nimega 1678, cartas, edición): no edition of the letters found
-- [x] key-rebuild: second values found across the letters (22 Oct); 20 Dec 2026 key_variants.json with the evidence for each value
-- [x] retry: 20 Dec 2026 all four re-segmented sentence by sentence with both key files, the 8x and 79 groups checked on the images, every hole sized
-
-## Transcription doubts
-- 88 (R992 l. 4, 22, 26) - read: 48; checked: image, decode; the first figure is the hand's f-like 4 (todo, llevado, dado)
-- 89 (R992 l. 30) - read: 49; checked: image, decode; f-like 4 (du-ca-do-s, ducados)
-- 48 (R992 l. 10) - read: 42; checked: image, decode; vi-o-le-n-ta, violenta (22 Oct)
-- 88 (R992 l. 31, R996 l. 11) - read: 88; checked: image, decode; a true looped 88 (Verden, Bransviques)
-- [sign] (R997 l. 2) - read: 88; checked: image, decode; the same looped double curl as the 88 of R992 and R996, in b-ra-n-s-?-i-que-s
-- 79 (R997 l. 3, R996 l. 24) - read: 74; checked: image, decode; the hand's 4 and 9 are not told apart; ti-tu-lo, tu-r-va-r
-- 79 (R996 l. 25) - read: 79; checked: image, decode; a-un, aun
-- 28 (R997 l. 9) - read: 28; checked: image, decode; plainly 28 though acerca wants 23: a slip, kept as a hole
-- 71 (R992 l. 3) - read: 71; checked: image, decode; a flat-topped 7, unlike the curved 2 of 21 in the same line: asamblea stays a hole
-- 43 (R992 l. 22, 23) - read: 43; checked: image, decode; 43 or 93, not 23 or 73: tratar casamiento stay holes
-- 23 (R992 l. 25) - read: 23; checked: image, decode; penetrado stays a hole
-- 85 (R992 l. 8) - read: 85?; checked: image, decode; under the archive stamp, not settled ([?queda])
-- 88 81 92 78 83 71 (R992 l. 15) - read: as transcribed, doubtful; checked: image, decode; the image may also be 88 81 46 74 71; neither segments, two-word hole
-- 89 85 (R992 l. 16) - read: 89 85?; checked: image, decode; 49 45 (duda) is not settled, one-word hole
-- 88 (R996 l. 25) - read: 88?; checked: image, decode; empeza-do wants 48, not settled, kept as a hole
-- R986 margin (aturdimiento, quexarnos si, Justicia, ...pondido) - read: as given; checked: image, decode; read at 2-3x on the DECODE scan
-
-## Maintainer decisions, 20 Dec 2026
-
-- The four letters without a margin stay "decoded, not read", though 74-85% of their words now read: the holes are not
-  scattered and the explicit-hole sentence shares (0.19-0.59) stay under the 0.60 bar of the 22 Oct audit. Their
-  measured counts are recorded in profile.json but not in the extent.
-- Second values enter `key_variants.json` only with two or more margin alignments, three or more independent words in
-  the four letters, or a gloss in a sibling margin of the same key (ronquillo1676). Values with one attestation are
-  used only where a margin also gives them (83 = or, 116 = carta, or = Dinamarca, fe = nuestro with four words).
-  71 = a (four places in the four letters) is not admitted: a te/a homophone is unlike the key, and those words stay holes.
-- A word with a one-syllable slip of the encipherment is a hole (the one-digit rule applies only to a surviving
-  period key). Where the hand's 4/9 or 4/8 cannot be told apart, the transcription follows the sense and the doubt is
-  listed; where the image settles the figure against the sense, the figure is kept and the word is a hole.
-- R986 "quexarnos" is counted read: the margin's letters q.x.arnos are legible and the figures give que-?-r-no-s;
-  "respondido" is not (its first letters are lost).
-- 22+ in R996 is read as the date 22 (marked figures; the clear opening names the letters of the 15th and 22nd).
-- "pravedad" (R998) and "desolvimiento" (R992) are read as the key gives them; "suedeses" (R992) is kept a hole.
-- Status set to "read in part" (finished as a partial reading): every remaining gap has an outside blocker.
+- [x] siblings: the ten margined letters and Ronquillo 1676 (same key) used for the second values; none is a copy of these four
+- [x] clear-pages: the clear opening and closing paragraphs of each letter checked; they are not the decipherment
+- [x] known-keys: the eight Brussels keys R958-R965 did not fit (19 Sept); key.json used
+- [x] print: none known (19 Sept); not searched again
+- [x] key-rebuild: second values 63 = s, 77 = t, r = stra/tra, 69 = ru, 116 = carta found across the letters
+- [x] retry: all four segmented sentence by sentence; images checked at the breaks; below the bar
