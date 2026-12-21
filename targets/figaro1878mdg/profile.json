@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
   "target": "figaro1878mdg",
-  "title": "Le Figaro M. D. G. / G. D. M. personal notices series (1878-1879, 3 notices: cat. 5711, 5713, 5834)",
+  "title": "Le Figaro M. D. G. / G. D. M. personal notices series (1878-1879, 4 notices: cat. 5710, 5711, 5713, 5834)",
   "documents": [
+    {
+      "id": "5710",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1878-07-07, classified notices, G. D. M. P.; Müller crop 18780707-GDMP.jpg",
+      "year": 1878,
+      "date": "1878-07-07",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior reading by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 18780707-GDMP.md: PLANDULOUVRE); verified against Müller crop."
+      },
+      "length": {
+        "tokens": 12,
+        "unit": "symbols",
+        "file": "notices/5710/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18780707-GDMP.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
     {
       "id": "5711",
       "read": "read",
@@ -57,7 +83,7 @@
     },
     {
       "id": "5834",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Le Figaro, Paris, 1879-05-10, classified notices, G. D. M.; Müller crop 18790510-GDM.jpg",
       "year": 1879,
       "date": "1879-05-10",
@@ -149,7 +175,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "Verified the prior Dani-Navarr0/Ciphers reading against the Gallica facsimile crop (18781109-MDG.jpg), encoding the prefix-free decimal key table (1-9 and multiples of ten), mechanical replay, and 5,000-trial French lexicon control.",
@@ -186,6 +212,20 @@
     ],
     "texts": [
       {
+        "doc": "5710",
+        "language": "fr",
+        "state": "read",
+        "floor_used": true,
+        "summary": "Asks whether the recipient received the sender's Plan du Louvre; clear framing says 'I long to see you again, my little queen'.",
+        "read_share": 1.0,
+        "cipher_words": 3,
+        "holes": 0,
+        "transcription": "notices/5710/transcription.txt",
+        "decryption": "notices/5710/decryption.txt",
+        "reading": "notices/5710/reading.md",
+        "translation": "notices/5710/translation.md"
+      },
+      {
         "doc": "5711",
         "language": "fr",
         "state": "read",
@@ -196,7 +236,8 @@
         "transcription": "notices/5711/transcription.txt",
         "decryption": "notices/5711/decryption.txt",
         "reading": "notices/5711/reading.md",
-        "translation": "notices/5711/translation.md"
+        "translation": "notices/5711/translation.md",
+        "floor_used": true
       },
       {
         "doc": "5713",
@@ -209,16 +250,17 @@
         "transcription": "notices/5713/transcription.txt",
         "decryption": "notices/5713/decryption.txt",
         "reading": "notices/5713/reading.md",
-        "translation": "notices/5713/translation.md"
+        "translation": "notices/5713/translation.md",
+        "floor_used": true
       },
       {
         "doc": "5834",
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
         "summary": "Heartbroken; I long [mtar], are you [ursane] in Smyrna? I am writing to you poste restante. Love me and do not despair.",
-        "read_share": 0.882353,
+        "read_share": 0.823529,
         "cipher_words": 17,
-        "holes": 2,
+        "holes": 3,
         "transcription": "notices/5834/transcription.txt",
         "decryption": "notices/5834/decryption.txt",
         "reading": "notices/5834/reading.md",
@@ -228,15 +270,25 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.8919,
+    "fraction_read": 0.9,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 3 notices: 33/37 words exact or i/y (89.2%), 4 marked slips/abbreviations (at most 2 holes per notice under the Figaro short-text rule).",
+    "fraction_read_source": "Replay across 4 notices: 36/40 words exact or i/y (90.0%), 4 marked holes (#5710 3/3, #5711 4/5, #5713 14/15, #5834 14/17 read in part).",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
       "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
-    }
+    },
+    "gaps": [
+      {
+        "item": "#5834 L01 MTARTUESURSANEASMIRNE ([me] [tarde] and unresolved [ursane])",
+        "blocker": "too-short"
+      },
+      {
+        "item": "#5711 L01 [cruelle]/Quelle and #5713 L02 m[a]lade",
+        "blocker": "too-short"
+      }
+    ]
   }
 }
