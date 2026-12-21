@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "acciaiuoli1513sep",
- "title": "Roberto Acciaiuoli to Niccolò Capponi from Amiens, 10 September 1513: his own cipher, decoded, not read (lead 11296)",
+ "title": "Roberto Acciaiuoli to Niccolò Capponi from Amiens, 10 September 1513: his own cipher, read with the known key (catalogue 11296)",
  "documents": [
   {
    "id": "gc-29-79",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.79, cc. 1r-2v (Manus record 612681; BNCF inv. 3421656)",
    "date": "10 September 1513",
    "year": 1513,
@@ -25,15 +25,15 @@
     "source": "No decipherment on the leaves or found in print (Desjardins-Canestrini vol. II prints the letters of 26 Sept and 20 Nov 1513 only)."
    },
    "length": {
-    "tokens": 2594,
-    "distinct": 142,
+    "tokens": 2573,
+    "distinct": 135,
     "unit": "symbols",
     "measured": true,
-    "file": "transcription.txt"
+    "file": "aligned.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "All 70 cipher lines (non-cipher comment row 2vL20 dropped) from the BNCF viewer images (825 px max public). Base transcription: Claude Opus 5.5 (12 lines) and Claude Fable 5.2 through the API (59 lines), checked on review plates AC1 and AC2 by Brice Dudout. 61 visually verified token corrections (corrections.tsv) and 5 G120/key.tsv shapes (key-hand.tsv) added on 21 Dec 2026 by Gemini Helium High / Gemini Neon with KubaFracek.",
+    "source": "All 70 cipher lines (non-cipher comment row 2vL20 dropped) from the BNCF viewer images (825 px max public). Base transcription: Claude Opus 5.5 (12 lines) and Claude Fable 5.2 through the API (59 lines), checked on review plates AC1 and AC2 by Brice Dudout. 61 visually verified token corrections (corrections.tsv) and 5 G120/key.tsv shapes (key-hand.tsv) added on 21 Dec 2026 by Gemini Helium High / Gemini Neon with KubaFracek. Transcribed again on 4x crops by Claude Opus 5.6 (aligned.txt, 21 Dec 2026) and checked by a blind transcription of the whole letter.",
     "image_quality": "poor"
    }
   }
@@ -45,7 +45,7 @@
   ],
   "summary": "Consonant sign with the vowel as a superscript figure (1-5 = u, o, i, e, a), bare letter signs with homophones, doubled-consonant signs and word signs: the cipher of acciaiuoli1513.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 142,
+  "distinct_symbols": 135,
   "diacritics": {
    "used": true,
    "note": "The superscript figure is the vowel."
@@ -67,7 +67,7 @@
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec and 21 Dec 2026); DECODE not searched."
+   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec and 21 Dec 2026); DECODE searched in the vetting of 18 Dec 2026: not there."
   },
   "inputs": [
    "images",
@@ -80,7 +80,8 @@
    "Claude Opus 5.5 (Anthropic)",
    "Claude Fable 5.2 (Anthropic, API)",
    "Gemini Helium High (Google)",
-   "Gemini Neon (Google)"
+   "Gemini Neon (Google)",
+   "Claude Opus 5.6 (Anthropic)"
   ],
   "tools": [
    "Python 3, decode.py, score_control.py",
@@ -138,10 +139,34 @@
    "what": "First partial Italian reading (reading.md) and English translation (translation_en.md) drafted from literal.txt: 749 plain (75.7%) + 8 code (0.8%) = 757 (76.5%) unedited key output, 138 [?proposed] (13.9%) -> 895 (90.4%), 95 [...] gaps (9.6%) of 990 cipher words; folded substring check 499/543 (91.9%) exact + 10 (1.8%) ff/ss equiv.",
    "result": "partial",
    "date": "2026-12-21"
+  },
+  {
+   "kind": "transcription",
+   "what": "All cipher lines transcribed again on 4x line crops and divided into words (aligned.txt). p/t, g/d and the tildes separated; Gabbrielli word signs (fare, per, perché, ogni, tempo, però) and code numbers 2, 4, 20 applied; pi-like sign = m and double-barred b = bb found.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Blind transcription of the whole letter by four separate agents without key, language or text: 2,516 of 2,577 signs agree (97.6%) after corrections. It exposed several words written by sense, now corrected or marked.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Shuffled-key control on aligned.txt (score_aligned.py): S = 0.752 against 200 shuffled keys, best 0.447, median 0.348.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Reading review by a separate agent (grade A) and key replay (docs/_replay.py: 1,016 of 1,042 words as the key files give them, 22 marked, 0 unmarked). Corrected from it: subito, posiamo, si giudica resti, 6 = Inghilterra, clear-text words and four translation passages.",
+   "result": "worked",
+   "date": "2026-12-21"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "Gabbrielli's reconstruction of Acciaioli's cipher (no. 120), as tabled in acciaiuoli1513/key.tsv by Andrew Aymeloglu (PR #841), gives the text; key-hand.tsv adds only shapes of this hand from Gabbrielli's alphabet and key.tsv (plus gallows = h).",
@@ -154,7 +179,7 @@
    "matched control",
    "key confirms"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "dudout",
@@ -182,45 +207,61 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "lead 11296 (vetting of 18 Dec 2026)."
+   },
+   {
+    "who": "bourdeau",
+    "role": "solution",
+    "date": "2026-12-21",
+    "note": "Second transcription, key additions, blind check, full reading and translation, with Claude Opus 5.6."
    }
   ],
   "key_file": [
+   "key-11296.tsv",
    "key-hand.tsv",
    "../acciaiuoli1513/key.tsv"
   ],
   "texts": [
    {
     "doc": "gc-29-79",
-    "transcription": "transcription.txt",
-    "decryption": "literal.txt",
+    "transcription": "aligned.txt",
+    "decryption": "literal2.txt",
     "reading": "reading.md",
     "translation": "translation_en.md",
     "clear_markup": "*",
     "language": "it",
-    "state": "decoded, not read",
-    "read_share": 0.756,
-    "cipher_words": 990,
-    "holes": 241,
-    "summary": "Roberto Acciaiuoli writes from Amiens (10 September 1513) to Niccolò Capponi about the winding down of the Pisa-Lyon schism and negotiations between King Louis XII and Pope Leo X (following the death of Julius II), reporting the cardinals' concern over submitting their fate to hostile judges and defending the honor of the French crown, as well as the French position regarding the castle of Milan.",
-    "note": "All 70 cipher lines (non-cipher comment row 2vL20 dropped). After 61 visually verified corrections (corrections.tsv) and 5 G120 shapes in key-hand.tsv, reading.md has 749/990 plain key output (75.7%) + 8 code words (0.8%) = 76.5% unedited, + 138 [?proposed] (13.9%) = 90.4%, and 95 [...] gaps (9.6%). Kept conservatively as 'decoded, not read' (no reading_review; maintainers grade it) because _check_reading.py clean_share is 0.25 at 825 px. Maintainers may promote to 'read in part'."
+    "state": "read",
+    "read_share": 0.955,
+    "cipher_words": 1042,
+    "holes": 47,
+    "summary": "Roberto Acciaiuoli reports to Niccolò Capponi what Robertet told him: Louis XII wants the council of Pisa ended without a public confession of error, offers the Pope a blank sheet, refuses four cardinals of Julius II's making as judges, and blames Leo X for uniting the Swiss, already in Burgundy. Acciaiuoli argues for helping France, whose union with the Swiss could alone resist the Turk.",
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6 (separate AI agent, not the transcriber)",
+     "date": "2026-12-21",
+     "note": "Read as sentences against the translation; three sentences checked sign by sign on the images. Continuous Florentine prose with few holes; its corrections were checked on the images and applied. Not a person."
+    },
+    "note": "995 of 1,042 words are unedited key output (check_aligned.py). 15 words with the 2-like sign read b, 5 on a proposed word sign (T = sempre, F^e = essere), 22 corrected, 5 unread. No person has checked the reading against the images."
    }
   ],
   "gaps": [
    {
-    "item": "241 holes / proposals of 990 cipher words (95 [...] gaps, 138 [?proposed], 8 code words counted in reading.md)",
+    "item": "1v L21, torn lower edge",
     "blocker": "illegible",
-    "detail": "superscript vowels 3/4/5/tilde, r/t, z/2, c/0, h/n, n/p, and left end of 1vL21 are not reliably separated at the 825 px public viewer ceiling"
+    "detail": "about a dozen signs and the two after them; paper lost"
    },
    {
-    "item": "unmapped word/hand signs: T^5 (10), M^1 (1), D^3 (2 remaining), [~°] (3), [&] (1), 0^2 (1), 0^5 (1), σ^2 (5), σ^5 (2)",
+    "item": "1v L10 and L11, 2r L07, one sign each",
+    "blocker": "illegible",
+    "detail": "square L before \"un simile acto\"; joined sign after \"imporre\"; g between \"quanti\" and \"e' vorrà\""
+   },
+   {
+    "item": "word signs T (4) and F^e (1)",
     "blocker": "open-codes",
-    "detail": "not in Gabbrielli's key no. 120 or in key.tsv"
-   },
-   {
-    "item": "2vL18-19 postscript and 2rL26 c/b ambiguities",
-    "blocker": "illegible",
-    "detail": "marked as [?...] / [...] pending higher-resolution BNCF reproductions"
+    "detail": "not in Gabbrielli's key with a value that fits; sempre and essere proposed"
    }
-  ]
+  ],
+  "fraction_read": 0.955,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "check_aligned.py on aligned.txt: 995 of 1,042 words are unedited key output; the 47 holes are 15 words with the 2-like sign read b, 5 on a proposed word sign, 22 corrected and 5 unread."
  }
 }
