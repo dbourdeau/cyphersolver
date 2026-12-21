@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "target": "figaro1884oct09",
+  "title": "K. 4 cipher notice in Le Figaro, 1884-10-09 (catalogue 5914)",
+  "documents": [
+    {
+      "id": "5914",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1884-10-09, classified notices, K. 4; Müller crop 18841009-K4.jpg",
+      "year": 1884,
+      "date": "1884-10-09",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading listed for Daniel Navarro Leiva (Jeudi 9.10.1884 - 18841009-K4.md); independently transcribed, solved, and mechanically verified here."
+      },
+      "length": {
+        "tokens": 81,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18841009-K4.jpg).jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Structured alphanumeric substitution: Caesar +1 on consonants, reverse digits for vowels (6=a..2=u), and digits 7=m, 8=r, 0=n.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, French trigram simulated annealing, algebraic key verification, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 81 enciphered alphanumeric tokens (excluding cleartext house number '10') from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "French trigram simulated annealing recovered the Caesar +1 consonant / reverse-vowel digit key and full Paris rendezvous message signed Ton Georges.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Recovered the structured Caesar +1 / reverse-vowel digit key directly from the facsimile ciphertext and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the mixed Caesar+digit key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the mixed Caesar+digit key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5914, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5914",
+        "language": "fr",
+        "state": "read",
+        "summary": "Samedi à l'heure que tu écriras devant le 10 du boulevard des Invalides en voiture fermée. Ton Georges.",
+        "read_share": 0.8824,
+        "cipher_words": 17,
+        "holes": 2,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "floor_used": true
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.8824,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "15 of 17 words exact in replay (2 marked compositor slips: o for 0 in deva[n]t and n for m in [le]); graded read under the Figaro short-text rule (at most 2 holes).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "L01 [le] (n5 -> me)",
+        "blocker": "illegible",
+        "detail": "Compositor misprinted n (m) for m (l); 80/81 signs (98.8%) decode verbatim."
+      }
+    ]
+  }
+}

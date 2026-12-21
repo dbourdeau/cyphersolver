@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "target": "figaro1888aug12",
+  "title": "Le Figaro personal advertisement (97), 1888-08-12 (catalogue 5597)",
+  "documents": [
+    {
+      "id": "5597",
+      "read": "read",
+      "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1888-08-12, unique 97 notice, facsimile 18880812-97",
+      "year": 1888,
+      "date": "1888-08-12",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior reading in Dani-Navarr0/Ciphers."
+      },
+      "length": {
+        "tokens": 36,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880812-97.jpg).jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "26-letter Caesar cipher (encipherment shift +11, decipherment shift +15 mod 26) applied to abbreviated telegraphic French.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true,
+      "found": "after reading"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, blind Caesar shift recovery (+15/-11), mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 36 ciphertext letters from Müller's Gallica facsimile crop (verifying final 'c' in Cprc).",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Blind Caesar shift sweep recovered encipherment shift +11 (decipherment +15 mod 26), decoding all 13 abbreviated French word clusters.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis",
+        "exhaustive search"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random injective key control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Pure 26-letter Caesar shift (+15 mod 26) recovered blind from ciphertext-only and confirmed by 5,000-trial French trigram control.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the Caesar +15 key and reading in Dani-Navarr0/Ciphers (18880812-97.md, dated 6 Dec, committed 13 Dec 2026)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the Caesar +15 key and reading in Dani-Navarr0/Ciphers (18880812-97.md, dated 6 Dec, committed 13 Dec 2026)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5597, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "date": "2026-11-29",
+        "note": "Published partial reading of cat. 5597 on 29 Nov 2026."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5597",
+        "language": "fr",
+        "state": "read",
+        "summary": "Regret the gossip/chatter, have confidence, doing very well, if unwell say so, kissing you everywhere.",
+        "read_share": 1.0,
+        "cipher_words": 14,
+        "holes": 0,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "All 36 of 36 enciphered letters mechanically reproduced via replay.py under exact Caesar shift +15.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random injective key control against lang/lexicons/fr.json.gz passed with 0 exceedances (z > 4.5); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}

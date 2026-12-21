@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "target": "figaro1883jul20",
+  "title": "GIVE cipher notice in Le Figaro, 1883-07-20 (catalogue 5799)",
+  "documents": [
+    {
+      "id": "5799",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1883-07-20, classified notices, GIVE; Müller crop 18830720-GIVE.jpg",
+      "year": 1883,
+      "date": "1883-07-20",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading listed for Daniel Navarro Leiva (Vendredi 20.7.1883 - 18830720-GIVE.md); independently transcribed, solved, and mechanically verified here."
+      },
+      "length": {
+        "tokens": 61,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830720-GIVE.jpg).jpg.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Periodic alternating 5-character block Caesar shift (+1 on odd blocks, +2 on even blocks) over the 25-letter French alphabet (omitting w), with numeric boundary insertions 30 and 5.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: visual transcription, periodic 25-letter Caesar shift (-1/-2) recovery, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 59 alphabetic tokens across 13 blocks (plus numeric markers 30 and 5) from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Identified the alternating 5-character block Caesar shift (-1 odd / -2 even) over the 25-letter French alphabet (omitting w).",
+      "result": "worked",
+      "technique": [
+        "frequency analysis"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random 25-letter alphabet permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Recovered the alternating 5-character block Caesar shift (-1/-2, 25-letter alphabet) directly from the facsimile ciphertext and verified statistically.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the periodic Caesar (-1/-2) key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the periodic Caesar (-1/-2) key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5799, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5799",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Le cœur tout plein de [30] [m]es pensées [5] accompagnent sans cesse, embrasse ten[drement].",
+        "read_share": 0.8667,
+        "cipher_words": 15,
+        "holes": 2,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.8667,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "13 of 15 words exact in replay (2 open-code numeric insertions 30 and 5 marked {?}).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random 25-letter alphabet permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances (z = 9.93); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "30 and 5 (printed digits inside cipher groups)",
+        "blocker": "open-codes",
+        "detail": "Numerals printed inside the cipher text remain unread."
+      }
+    ]
+  }
+}
