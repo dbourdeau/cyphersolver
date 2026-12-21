@@ -29,14 +29,23 @@ if SYS[0] == '2a':
 elif SYS[0] == '2b':
     key = dict(K['system2b_sperling_bonde'])
 else:
-    key = dict(K['system3_sperling_syllabary'])
+    kv4_path = HERE / 'key_sperling1679_v4.tsv'
+    if kv4_path.exists():
+        key = {}
+        with open(kv4_path, encoding='utf-8') as f:
+            for row in csv.DictReader(f, delimiter='\t'):
+                key[row['code']] = row['value']
+    else:
+        key = dict(K['system3_sperling_syllabary'])
 val = lambda v: v['val'] if isinstance(v, dict) else v
 NOM = r'Eders Kongl\. Maj:t[sz]?|Guarnizonen|Flottan|Landskrona|Christianstad'
 
 # Image-checked overlays (contributor_kvant/ deposit left untouched)
 ct_fixes = collections.defaultdict(list)
 rd_fixes = collections.defaultdict(list)
-fa_path = HERE / 'transcription_fixes_image_only.tsv'
+fa_path = HERE / 'transcription_fixes_v4.tsv'
+if not fa_path.exists():
+    fa_path = HERE / 'transcription_fixes_image_only.tsv'
 if fa_path.exists():
     with open(fa_path, encoding='utf-8') as f:
         for row in csv.DictReader(f, delimiter='\t'):
@@ -84,10 +93,10 @@ for i, l in enumerate(lines):
     if m:
         folio, lineno, ct_str = m.group(1), m.group(2), m.group(3)
         toks = [t for t in re.split(r'[\s.]+', re.sub(r'\[[^\]]*\]', ' ', ct_str)) if t]
-        last_overlaid = False
+        last_overlaid = (SYS[0] == '3' and (HERE / 'key_sperling1679_v4.tsv').exists())
         for old_c, new_c in ct_fixes.get((cur, folio, lineno), []):
             idx = len(toks) - 1 - toks[::-1].index(old_c)
-            toks[idx] = new_c
+            toks[idx:idx + 1] = [x for x in new_c.split('.') if x]
             last_overlaid = True
         out = []
         for t in toks:
@@ -112,7 +121,7 @@ print(f'{FOLDER}: system {SYS[0]}, {sum(d["tokens"] for d in docs.values())} cip
       f'{sum(unkeyed.values())} {dict(unkeyed)}')
 if fa_path.exists():
     print(f'  overlays applied: {sum(len(v) for v in ct_fixes.values())} transcription fixes, {sum(len(v) for v in rd_fixes.values())} reading fixes '
-          f'(transcription_fixes_image_only.tsv)')
+          f'({fa_path.name}; key: {"key_sperling1679_v4.tsv" if (HERE / "key_sperling1679_v4.tsv").exists() else "malmo_all4_keys.json"})')
 
 tot_w = tot_h = 0
 for d, v in docs.items():
