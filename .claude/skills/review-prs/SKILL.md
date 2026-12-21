@@ -67,7 +67,7 @@ each comment, and still ask for the list above.
 1. `git status -sb` in the shared checkout and leave it alone: other sessions use it. All work happens in scratch
    worktrees under the scratchpad (`<sp>` below).
 2. `git fetch origin --prune` then
-   `git -c core.longpaths=true worktree add <sp>/rv-main -b review-<YYYYMMDD> origin/main`.
+   `git -c core.longpaths=true worktree add <sp>/rv-main --no-track -b review-<YYYYMMDD> origin/main`.
 3. Snapshot and triage:
    `python .claude/skills/review-prs/triage.py <sp>/review [numbers...] [--prs-only|--issues-only]`.
    It writes `snapshot.json` (every thread, comments, reviews, commits, files, checks) and `triage.json` and prints
@@ -354,3 +354,4 @@ xargs -n1 git update-ref -d`). Add any new lesson to the list below and to the `
 - Merging `origin/main` into the write-up branch after the bot rebuilt #1's pages conflicts on those pages: take ours (they carry the content edits); the post-push rebuild regenerates the built parts. Before opening the PR, compare `git diff --numstat` with `--ignore-cr-at-eol` per file: built pages are LF in the repo and come back CRLF.
 - A reading solved first by someone else (Pavuk, Raimund Mair) gets `Status: no write-up` on the perwich1670 precedent, not a page; say so in the round's report.
 - 21 Dec round 20: commit the reading_review blocks for targets being written up with the merge-fix commit, or CI's `reading` fails on the integration PR. A write-up agent's `landed` date is the day the folder reached main, not its PR date. When the write-up claims reviews finish before the build, apply their fixes after the build (the build rewrites the pages). Re-anchor contributor-note appends per contributor id (`reanchor.py` with the id substituted). Fold a same-codebook submission into the existing folder as a subfolder, but leave the parent's hash-frozen NOTES/profile to its author.
+- 21 Dec, after round 20: name the destination on every push of a review branch, `git push origin HEAD:refs/heads/<branch>`. A branch made from `origin/main` tracks main, and with `push.default=upstream` a plain `git push origin <branch>` landed on main with no PR and no `reading` check. Run the reading check (`.github/workflows/reading-check.yml`) locally before any push. A target whose every text is "decoded, not read" keeps the class "not read", also when a decipherment of the time exists (aubeterre1584).
