@@ -92,7 +92,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "Not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) lists the key as Unknown and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence.",
+      "where": "Not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) lists the key as Unknown and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence. The online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open.",
       "found": "not found",
       "used": false
     },
@@ -178,7 +178,7 @@
     "credits": [
       {
         "who": "kvant",
-        "role": "solution",
+        "role": "new cipher with solution",
         "note": "new cipher, blind AI transcriptions of 1641 and 1644 letters, ciphertext-only 6x4x3 mod-23 key recovery, word ledgers, Latin readings, English translations, and in-repo validation, with AI agents",
         "date": "2026-12-20"
       }
@@ -208,6 +208,11 @@
         "item": "<199> (1644, E 657 p. 2: in favorem tam <199> quam <132> acta sunt)",
         "blocker": "no-key-material",
         "detail": "single-occurrence unglossed 3-digit nomenclator code paired with <132> (contextually Suecia/Sueci, Sweden); unrecoverable without Marinus's nomenclator key sheet"
+      },
+      {
+        "item": "Prior art: Jönsson's online edition of the Marinus letters (AOSB II:15, Riksarkivet record ao_4173 and the Marinus list) not checked",
+        "blocker": "needs-physical-access",
+        "detail": "the records are behind a CAPTCHA that only a person may clear; the edition may print the cipher solved (editorial principles), and if so it would also give values for the open codes"
       }
     ],
     "texts": [
@@ -221,6 +226,7 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.923,
+        "reading_review": {"grade": "B", "by": "PR review of #2901 (AI agent, for the maintainers); not a person", "date": "2026-12-20", "note": "Read the whole letter: fluent Latin; the 26 cipher words fit the clear text (Bernese lords, the neighbour's aid, the creditors), 2 nomenclator codes open. verify_replay 153/153 tokens, ledger 24/26, blind collation 152/153 reproduced; runs of 00455R checked against the Riksarkivet IIIF image in round 18."},
         "summary": "Warns Oxenstierna during the 1641 Bernese peasant revolt that Bernese authorities wishing to act like absolute princes may reject mediation and call in a neighboring power, risking war across all Switzerland; deplores moral decay and misgovernment; and reports that Baron Lorenz von Hofkirchen's creditors are about to seize his furniture in Zurich."
       },
       {
@@ -233,6 +239,7 @@
         "language": "la",
         "state": "read in part",
         "read_share": 0.688,
+        "reading_review": {"grade": "B", "by": "PR review of #2901 (AI agent, for the maintainers); not a person", "date": "2026-12-20", "note": "6 May 1644, E 657: 2 words glossed by the recipient (res, perditis), 9 bare words on p. 2 read with the key recovered from 1641 alone, no new cell (invidiam, sustinent, pagus, accusatus, iussu, faventium, Tigurinos, acuant, tripudiatum); each fits the clear Latin. 5 nomenclator codes open. verify_replay 85/85, ledger 11/16. DECODE scans not reopened by this review."},
         "summary": "Reports rumors of Swedish setbacks in Denmark making observers fear the cause is lost (glossed on p. 1), and in unglossed cipher on p. 2 describes the political backlash over the siege of Uberlingen: the canton of Zurich is accused by an imprisoned Thurgau man (Tribler) of ordering supplies for Uberlingen on behalf of pro-French senators, prompting Catholic cantons and Austrians to inflame hatred against the Zurichers and cite intercepted Marinus letters to Field Marshal Horn about rejoicing over the 1633 siege of Constance; closes with a desperate plea for his overdue salary."
       }
     ],
