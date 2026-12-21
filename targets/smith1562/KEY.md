@@ -38,20 +38,3 @@ whom  woman  you  your Majestie  your  yet  young.  Also: Ÿ come, :ſ captain, 
 ## Nulls ("Nothings")
 Garnesy, London, Lyn, Boston, Poole, Dover, Hastings, and, bycause, don, for, yf, hul, Calais, Jersey, Andwerpe,
 Lyn, Sandwich, Dunkirke, by, do (and "enos" = none?). Clear words in the passages are these nulls.
-
-## Word list values re-read on full-resolution crops (20 Dec 2026)
-
-Checked on IMG_R9261_I43290_P1.jpg at full resolution for the signs of nos. 12 and 14 (swarm session, Claude Opus 5.5).
-The word list holds more than the summary above; these are the entries now used by the readings:
-- ṙ (Γ-shaped r with a dot) can; ṙ+ϑ crown; r̈ carry; ṛ̇ came; :ṙ captain.
-- Hooked T family (Ꞇ, distinct from the capital T): ·Ꞇ that; Ꞇ with a dot under the hook thing; Ꞇ with a dot below
-  trust; Ꞇ̇ think; Ꞇ: they; Ꞇ̈ this. Capital T: T̈ to, T: there. Where the copy's dot sits between "thing" and "trust"
-  the word is a hole.
-- h family: ·h he (dot left), h here (plain), ḣ him, h. had, h with two dots below his, ·h house (dot left, as for he:
-  a dot-place doubt is a hole).
-- n̄ no; n̲ nor/not; ṇ never; N̈ nothing; m̤ many; M̄ more.
-- w: where; ·w whither; :w were; Ẅ with; :W which; the C-family (Ꮚ) underlined who, plain will, Ꮚ: upon, Ꮚ̄ whom,
-  :Ꮚ woman.
-- Endings: bꝛ = -ed, bo = -eth.
-- Ligatures at the foot of the alphabet: ꟿ, ſſ, {{ = st/ss (ꟿπ⊽ = still in no. 14).
-- "bearer" is not on the key: the sign Forbes copies there in nos. 12 and 14 is the key's "his".

@@ -1,6 +1,6 @@
 # Sir Thomas Smith to Cecil and the Queen, 1562-1566 — BL Add MS 4136 (DECODE R9236, R9248-R9254)
 
-Status: read in part, open avenues
+Status: in progress
 
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read in part** (was
 "read"). Six letters build English sentences: no. 02 (27 Jan 1562/3, decipher_A Letter 1, with Forbes's print),
@@ -168,9 +168,6 @@ Nos. 01, 03-06, 08, 09, 11, 13, 15-20 and 22 were closed on 22 Oct 2026 (batch b
 - no. 23 (advertisements from France, 31 Jan 1562/3, R9236 f. 140) decoded, not read - blocker: too-short; no clear or
   printed text (not in Forbes, not found in CSP Foreign vi), and its unknown signs (ſ., ξ̤, L8T̈, ξ‡⊓2ξ) occur once
 - nos. 07 and 10 decoded, not read (v3 check 23 Oct 2026: 0.4; 0.345 by run) - blocker: needs-physical-access; the originals in TNA SP 70 carry the contemporary decipherment ('portions in cipher deciphered', CSP Foreign vii 103, 714); Forbes copied the cipher only; State Papers Online not reached
-- no. 07: no07_reading.md leaves out signed stretches of the 19-line block (20 Dec 2026: line 5 'and though [Ꞇ̣] doth', line 6 'you be glad to a[c]count[?]'), so its measured 89 of 107 (0.832) overstates - blocker: workable; a full sign-by-sign transcription with the fuller key list (KEY.md, 20 Dec 2026) is still to do, besides the SP 70 original
-- no. 10: 258 of 314 words carried (0.822) but the runs do not build sentences - blocker: workable; re-read the hooked-T and h code signs against the key list of 20 Dec 2026
-- no. 12: 109 of 126 (0.865); open: [bearer] (the sign is the key's "his"), p[erceive], [?least], [?He], [?here], [?thing], the run 'and […] as […] [?he] could, and […] […] is glad', passage (3) but for 'he had … procured … of him' - blocker: no-key-material; the signs are copied as seen and give no key value, and the clear text (SP 70) is not in print; CSP vii 806 paraphrases (1)-(2) only
 
 ## Escalation
 
@@ -182,34 +179,3 @@ Added by the reading audit (22 Oct 2026); worked through by the re-read of the s
 - [x] print: Forbes, A Full View ii (italics = deciphered words) used for nos. 01, 03, 04, 05, 19, 20; CSP Foreign vi-viii for the rest; no verbatim print of the 1563-66 letters found
 - [x] key-rebuild: key values confirmed or added (M̈ = my in no. 03, m̄ = marriage, ·∂ = sea, ‖ = i; key-sheet words checked); see no01-no23_reread_log.md
 - [x] retry: every decoded-not-read document re-read passage by passage against the images (22 Oct 2026)
-- [x] key-rebuild (20 Dec 2026): the R9261 word list re-read at full resolution (can, the hooked-T, h, n, w and C families, -ed/-eth endings, st ligature); added to KEY.md
-- [x] retry (20 Dec 2026): nos. 12 and 14 re-read sign by sign on the full-resolution image; no. 07 lines 1-7 viewed (reading found to omit stretches)
-- [ ] retry: no. 07 full transcription of the block; no. 10 code signs against the new key list (workable, not done)
-
-## Maintainer decisions, 20 Dec 2026
-
-Swarm session (Claude Opus 5.5), branch swarm/smith1562. Strict count before: 1733 of 1805 cipher words over the
-counted letters (0.960); after: 1747 of 1817 (0.961). fraction_read 0.78 (passages) -> 0.961 (measured words).
-
-- Counted set: letters read or read in part; nos. 07, 10, 15, 23 (decoded, not read) and 09 (not prose) left out, as
-  the read bar says. With 07, 10, 15 counted as measured the figure would be 0.933, but no. 07's reading omits signed
-  stretches, so that figure is not used.
-- No. 12: "bearer" kept as a hole. The sign is the key's h with two dots below (= his), so no key value gives
-  "bearer"; CSP vii 806 is a calendar paraphrase, not the clear text, and is a crib only.
-- No. 14: the same sign, read "bearer" unmarked until now, is made a hole [?bearer] for consistency with no. 12
-  (0.930 -> 0.923).
-- No. 12: the T with a dot below after "no" is the key's thing or trust by the dot's place; "thing" is the only sense,
-  but the shape does not settle it, so [?thing] is a hole. The dotted h before "who" is here or him by the dot's
-  place: [?here]. "Hume['s]" keeps its supplied 's.
-- No. 12: the one […] that stood for about eight signs before "glad" is now counted sign by sign (holes by words);
-  this adds holes, and is why the gain is smaller than the words read.
-- No. 14: {5θbo ! read [?loked] in: the ending is between the key's bꝛ (-ed) and bo (-eth) on the copy; a hole.
-- No. 13: the short-text floor applies (9 cipher words, 1 hole): state read, floor_used. Not a judgement on the signs.
-- No. 07 is not promoted to read in part although its sentences hold: its reading leaves out signed stretches, so its
-  share is not measured; it stays decoded, not read (conservative), with the gap marked workable.
-- Status "in progress" -> "read in part, open avenues" (README Conventions, 9 Dec 2026): 96.1% of the counted cipher
-  words are read (over 80%), no counted letter is under 60% (lowest no. 12, 86.5%), the key is DECODE R9261 (from
-  outside the texts), siblings, clear pages, known keys and print are done, and the gaps on nos. 07 and 10 are
-  workable. The page now has an "Open avenues" section. The documents under 95% (08, 11, 12, 14, 16, 17, 21, 22)
-  keep their holes. Sources needing a browser: none tried this session; DECODE images and the CSP pages were
-  already in the main checkout (targets/smith1562/decode/, csp/).

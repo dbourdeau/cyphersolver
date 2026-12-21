@@ -770,10 +770,7 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "solver",
-   "technique": [
-    "key matching"
-   ],
+   "kind": "solver", "technique": ["key matching"],
    "what": "Two agents deciphered the passages sign by sign with key R9261; new variant: double bar = i.",
    "result": "partial"
   },
@@ -785,11 +782,7 @@
   },
   {
    "date": "2026-09-21",
-   "kind": "crib",
-   "technique": [
-    "crib testing",
-    "plaintext matching"
-   ],
+   "kind": "crib", "technique": ["crib testing", "plaintext matching"],
    "what": "Located 20 Oct 1562 in Forbes ii 122 (CSP F. 5 no. 880) and 4 Nov 1563 in CSP F. 6 no. 1366; resolved 'garden'/'side'/'chamillion' and 'La Rochelle'. 31 Jan 1562/3 advertisements not found in print; only (2) 'queen of Navarre' read.",
    "result": "worked"
   },
@@ -810,10 +803,7 @@
    "kind": "verification",
    "what": "Reading audit (George Lasry's sentence test, 22 Oct 2026): decipher_A-E.md read letter by letter. Nos. 02, 07, 10, 12, 14 and 21 read as English sentences or as passages that build them with the printed text (reviewed B); the other fifteen transcribed letters are isolated names, code items and fragments, and nos. 01 and 04 are not transcribed: relabelled decoded, not read. Class read -> read in part; fraction_read unknown -> ~0.45 (estimated by passages).",
    "result": "failed",
-   "technique": [
-    "language-model scoring",
-    "statistical test"
-   ]
+   "technique": ["language-model scoring", "statistical test"]
   },
   {
    "date": "2026-10-22",
@@ -826,49 +816,35 @@
    "kind": "crib",
    "what": "Found that Forbes sets every deciphered word in italic; the cipher passages of nos. 01, 03, 04, 05, 19, 20 align one to one with the italic stretches and were checked on the glyphs (01 all 13; 04 passages 1-24 and spot checks on f. 168). Nos. 01 and 04, never transcribed, now read from the print aligned with the figures.",
    "result": "worked",
-   "technique": [
-    "plaintext matching",
-    "crib testing"
-   ]
+   "technique": ["plaintext matching", "crib testing"]
   },
   {
    "date": "2026-10-22",
    "kind": "transcription",
    "what": "Nos. 06, 08, 11, 13, 15-18, 22, 23 re-read passage by passage on full-resolution crops with key R9261; label corrections in no01-no23_corrections.tsv. Values that hold across documents: m̄ = marriage (nos. 11, 13, 15), ·∂ = sea (nos. 11, 15), ‖ = i on ff. 140/159; M̈ = my in no. 03 (my or marry in no. 08); key-sheet words checked on R9261 p. 1 (secret, crown, carry, came, king, overmuch, privy, she, woman, whom).",
    "result": "worked",
-   "technique": [
-    "manual reconstruction",
-    "contextual inference"
-   ]
+   "technique": ["manual reconstruction", "contextual inference"]
   },
   {
    "date": "2026-10-22",
    "kind": "reading",
    "what": "Readings and English written for 16 letters (no<NN>_reading.md, _en.md); _check_reading.py clean share 0.50-1.0 (15 lowest: short sentences with one hole). State decoded, not read -> read for nos. 01, 03, 04, 05, 06, 08, 09, 11, 13, 15, 16, 17, 18, 19, 20, 22; fraction_read ~0.45 -> ~0.99 (estimated by passages).",
    "result": "worked",
-   "technique": [
-    "manual reconstruction",
-    "language-model scoring"
-   ]
+   "technique": ["manual reconstruction", "language-model scoring"]
   },
   {
    "date": "2026-10-22",
    "kind": "reading",
    "what": "No. 23 (advertisements from France, 31 Jan 1562/3) re-read on the image: only \"Monsieur de [?]uy\" and \"the queen of Navarre\" read; not in Forbes or CSP Foreign vi, signs not in the key, each once. Left decoded, not read.",
    "result": "failed",
-   "technique": [
-    "manual reconstruction"
-   ]
+   "technique": ["manual reconstruction"]
   },
   {
    "date": "2026-10-23",
    "kind": "reading",
    "what": "Verification 3 (v3_below_b): nos. 02, 07, 10, 12, 14 were scored on the shared passage tables decipher_A/C/D.md (0.42-0.51). Per-letter readings written: no02_reading.md from Forbes ii 315-318 with the 32 cipher stretches marked (1.0 explicit holes); no12_reading.md (0.625) and no14_reading.md (0.833) from decipher_D, kept read; no07_reading.md (0.4) and no10_reading.md (0.745 by passage, 0.345 by run, hole rate 0.175) demoted to decoded, not read; their originals in SP 70 carry decipherments (CSP: 'portions in cipher deciphered'), not reached.",
    "result": "partial",
-   "technique": [
-    "manual reconstruction",
-    "statistical test"
-   ]
+   "technique": ["manual reconstruction", "statistical test"]
   },
   {
    "date": "2026-10-23",
@@ -879,114 +855,30 @@
   {
    "date": "2026-10-23",
    "kind": "reading",
-   "technique": [
-    "plaintext matching"
-   ],
+   "technique": ["plaintext matching"],
    "what": "v6 spelling check (23 Oct 2026, research/reading_audit/v6_spelling_files.txt): the modernised spelling of 22 Oct restored: nos. 01, 03, 04, 05, 19, 20 word by word from the OCR of Forbes, A Full View ii (1741), which prints the originals' spelling (v6_align.py --ocr: long s, recurrence check, OCR slips refused by hand); nos. 06, 08, 11, 15, 16, 17, 22 by hand from the figures' spellings recorded in no01-no23_reread_log.md, decipher_*.md and the corrections tsv (kepe, terme, sonnes, hote, bel awaye, hir, ernest, congratulacion, condoleaunce, intervewe, forain realmes, dispach, unserched, lokes, Scotish, speake, Secretarie, feate, somwhat, tyme, necessarie); no. 18 has nothing to restore (names and code signs); holes and brackets kept, no word changed. Rescored with research/reading_audit/v2_score.py: no01_reading.md plain 0.935 -> 0.516, explicit holes 1.0 -> 1.0; no03_reading.md plain 1.0 -> 0.654, explicit holes 1.0 -> 1.0; no04_reading.md plain 0.918 -> 0.689, explicit holes 1.0 -> 1.0; no05_reading.md plain 0.895 -> 0.474, explicit holes 1.0 -> 1.0; no06_reading.md plain 1.0 -> 1.0, explicit holes 1.0 -> 1.0; no08_reading.md plain 0.87 -> 0.87, explicit holes 0.913 -> 0.913; no11_reading.md plain 0.889 -> 0.778, explicit holes 0.889 -> 0.889; no15_reading.md plain 0.5 -> 0.5, explicit holes 0.833 -> 0.833; no16_reading.md plain 0.8 -> 0.8, explicit holes 0.8 -> 0.8; no17_reading.md plain 0.882 -> 0.824, explicit holes 0.941 -> 0.941; no18_reading.md plain 0.333 -> 0.333, explicit holes 1.0 -> 1.0; no19_reading.md plain 0.833 -> 0.667, explicit holes 1.0 -> 1.0; no20_reading.md plain 1.0 -> 0.5, explicit holes 1.0 -> 1.0; no22_reading.md plain 0.714 -> 0.429, explicit holes 0.857 -> 0.857. The plain share falls with period spelling against a modern word list; the explicit-hole share, the bar for period spelling, is unchanged or the change comes from the new header lines in files without a '## Reading' heading. No state changes.",
    "result": "worked"
   },
-  {
-   "date": "2026-10-24",
-   "kind": "verification",
-   "what": "Read bar applied per document (v10): 2 of 18 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "verification",
-   "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only, for every letter marked read. Clear text taken out by the readings' own marks: ⟨ ⟩ in nos. 01, 03, 04, 05, 19 and 20 (clear_markup declared), italics for the cipher in no. 02 (cipher_markup declared); the other readings are all cipher (Forbes copied only the cipher stretches), and their header comments, which quote the calendar and had been counted, are not the reading. No. 21 counted from the plaintext column of decipher_E.md section 3. Read -> read in part: 08 0.965 -> 0.912, 11 0.971 -> 0.900, 13 0.981 -> 0.889, 16 0.984 -> 0.900, 17 0.966 -> 0.904, 21 0.972 -> 0.935, 22 0.988 -> 0.944. Stay read: 06 0.994 -> 0.958, 18 0.982 -> 0.958, 03 0.998 -> 0.990; 01, 02, 04, 05, 19, 20 unchanged at 1.0. Read 16 -> 9, read in part 2 -> 9. Class read in part and fraction_read (0.78, passages in letters that build sentences) unchanged.",
-   "result": "partial"
-  },
-  {
-   "date": "2026-11-16",
-   "kind": "verification",
-   "what": "No. 21: Forbes, A Full View, vol. II (1741), p. 238 (archive.org 10622892bsb) checked as a possible independent text of the letter. It prints the four doubtful words (treason, their trust, sone), but Forbes deciphered the passages himself from the originals with the key filed in Add MS 4136 (his deciphering file; the 1735 testimonial in the volume praises his decyphering), so the print is an earlier decipherment of the same cipher, not an independent text. No. 21 stays read in part at 0.935.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "verification",
-   "what": "Strict word count established over outcome.texts with research/reading_audit/v10_relabel.measure_detail (holes by words; probable, supplied and partial words holes): counted letters 1733 of 1805 cipher words read (0.960); with the decoded-not-read nos. 07, 10, 15 as measured, 2118 of 2271 (0.933). cipher_words and holes recorded on every counted entry; no. 21 counted by hand (62, 4) since its reading is a table in decipher_E.md.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "key from source",
-   "what": "Key rebuild: the word list of R9261 p. 1 (Add MS 4136 f. 179) re-read on full-resolution crops for the signs used in nos. 12 and 14: ṙ can, ṙ+ϑ crown, r̈ carry; the hooked-T family ·Ꞇ that, Ꞇ (dot under the hook) thing, Ꞇ (dot below) trust, Ꞇ̇ think, Ꞇ: they, Ꞇ̈ this; the h family ·h he, h here, ḣ him, h with two dots below his; n̄ no, ṇ never, N̈ nothing; m̤ many; w: where, :a at; bꝛ = -ed, bo = -eth; ꟿ = st (alphabet foot). Added to KEY.md.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "transcription",
-   "what": "No. 12 (Arles, 20 Nov 1564, f. 166) passage (2) and its tail re-read sign by sign on the full-resolution DECODE image R9253 against the key; CSP Foreign vii 806 used as crib ('He laid this time with the Ambassador of Scotland here, who suspects him...'). Read: laye, in (the cipher has '!', not 'with'), who, as, I, think, can, understand, no, whereat, marvel, procured. Holes left: [?He], [?here], [?thing] (T with a dot below: thing or trust on the key), the run '·A a·: a· a· ε̇ γ66:{ξ ·A Ẅ⊔ T J̣' (and … as … he could, and … is) counted per sign, passage (3) except 'he had' and 'procured'. 96/116 (0.828) -> 109/126 (0.865).",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "transcription",
-   "what": "No. 14 (Arles, 24 Nov 1564) lines 4, 6, 10 re-checked on the image: ꟿπ⊽ = still; {5θbo ! = [?loked] in; the 'bearer' sign is the key's h with two dots below (his), no key value for bearer, so now a hole (CSP vii 815 has 'The bearer'). Line 6 ⊽ 66·L8:25π10 and :oba give no key sense ([?opened] kept). 119/128 -> 120/130 (0.923).",
-   "result": "partial"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "verification",
-   "what": "Short-text floor applied to no. 13 (9 cipher words, 1 hole): read, floor_used. Nos. 16 (30 words, 3 holes) and 11 (50, 5) do not meet the floor.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "transcription",
-   "what": "No. 07 (25 Jan 1563/4, f. 159) block lines 1-7 viewed on full-resolution strips: the reading in no07_reading.md omits signed stretches (line 5 'and though [Ꞇ̣] doth', line 6 'you be glad to a[c]count[?]', line 4 '‖4' = in read where the reading had [?in]); its measured 0.832 overstates. Not re-transcribed in full this session; stays decoded, not read.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "access",
-   "what": "CSP Foreign vii (British History Online pages saved in the main checkout, targets/smith1562/csp/) re-read for nos. 12 and 14 (entries 806, 815): calendar paraphrase only, no verbatim clear text of the ciphered passages; used as crib, never as a source of sure words.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "verification",
-   "what": "Status set to 'read in part, open avenues' (README Conventions, 9 Dec 2026): 1747 of 1817 counted cipher words read (96.1%), lowest counted letter no. 12 at 86.5%, key evidence DECODE R9261 (key sheet outside the texts); workable gaps on nos. 07 and 10 recorded; page given an Open avenues section.",
-   "result": "worked"
-  }
+  {"date": "2026-10-24", "kind": "verification", "what": "Read bar applied per document (v10): 2 of 18 documents marked read measure under 95% of words read as sense (v2_score explicit holes) and are now read in part; read_share recorded for each.", "result": "partial"},
+  {"date": "2026-11-16", "kind": "verification", "what": "Read share recounted over cipher words only (README Conventions, 16 Nov 2026), holes by words, sure words only, for every letter marked read. Clear text taken out by the readings' own marks: ⟨ ⟩ in nos. 01, 03, 04, 05, 19 and 20 (clear_markup declared), italics for the cipher in no. 02 (cipher_markup declared); the other readings are all cipher (Forbes copied only the cipher stretches), and their header comments, which quote the calendar and had been counted, are not the reading. No. 21 counted from the plaintext column of decipher_E.md section 3. Read -> read in part: 08 0.965 -> 0.912, 11 0.971 -> 0.900, 13 0.981 -> 0.889, 16 0.984 -> 0.900, 17 0.966 -> 0.904, 21 0.972 -> 0.935, 22 0.988 -> 0.944. Stay read: 06 0.994 -> 0.958, 18 0.982 -> 0.958, 03 0.998 -> 0.990; 01, 02, 04, 05, 19, 20 unchanged at 1.0. Read 16 -> 9, read in part 2 -> 9. Class read in part and fraction_read (0.78, passages in letters that build sentences) unchanged.", "result": "partial"},
+  {"date": "2026-11-16", "kind": "verification", "what": "No. 21: Forbes, A Full View, vol. II (1741), p. 238 (archive.org 10622892bsb) checked as a possible independent text of the letter. It prints the four doubtful words (treason, their trust, sone), but Forbes deciphered the passages himself from the originals with the key filed in Add MS 4136 (his deciphering file; the 1735 testimonial in the volume praises his decyphering), so the print is an earlier decipherment of the same cipher, not an independent text. No. 21 stays read in part at 0.935.", "result": "failed"}
  ],
  "outcome": {
   "method": "read with known key",
   "method_basis": "The key is filed in the same manuscript as the letters: DECODE R9261 p. 1 = Add MS 4136 f. 179, 'Sr Thomas Smith's Cipher', in Forbes's deciphering file; the readings were checked against Forbes's A Full View (1740-41) and CSP Foreign.",
-  "contribution": [
-   "transcription",
-   "sender or date identified",
-   "catalogue correction"
-  ],
+  "contribution": ["transcription", "sender or date identified", "catalogue correction"],
   "class": "read in part",
-  "fraction_read": 0.961,
+  "fraction_read": 0.78,
   "grades": "unknown",
   "verification": [
    "key confirms",
    "contemporary decipherment"
   ],
-  "notes": "Most passages read; code signs in the hooked-T family read from context. 22 Oct 2026, re-read (batch b03): nos. 01 and 04 aligned with Forbes's italics (Forbes prints the deciphered words in italic) and read; nos. 03, 05, 19, 20 read in their printed sentences; nos. 06, 08, 09, 11, 13, 15-18, 22 re-read on the images (m̄ = marriage, ·∂ = sea, ‖ = i, key-sheet words checked on R9261) and read as the passages themselves, set by the CSP calendar. No. 23 (advertisements, 31 Jan 1562/3) stays decoded, not read: no clear text, unknown signs once each. Single unread signs remain in nos. 08, 11, 15, 16, 17, 18 (no01-no23_reread_log.md). 20 Dec 2026: strict count over the counted letters (read and read in part; nos. 07, 10, 15 and 23 decoded, not read, and no. 09 not prose left out): 1747 of 1817 cipher words read (0.961); before the image re-check of nos. 12 and 14 it was 1733 of 1805 (0.960). With nos. 07, 10 and 15 counted as measured, 0.933, but no. 07's reading omits signed stretches. Class read in part unchanged.",
+  "notes": "Most passages read; code signs in the hooked-T family read from context. 22 Oct 2026, re-read (batch b03): nos. 01 and 04 aligned with Forbes's italics (Forbes prints the deciphered words in italic) and read; nos. 03, 05, 19, 20 read in their printed sentences; nos. 06, 08, 09, 11, 13, 15-18, 22 re-read on the images (m̄ = marriage, ·∂ = sea, ‖ = i, key-sheet words checked on R9261) and read as the passages themselves, set by the CSP calendar. No. 23 (advertisements, 31 Jan 1562/3) stays decoded, not read: no clear text, unknown signs once each. Single unread signs remain in nos. 08, 11, 15, 16, 17, 18 (no01-no23_reread_log.md).",
   "credits": [
-   {
-    "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "'Sr Thomas Smith's Cipher', Add MS 4136 f. 179 (DECODE R9261), filed in Forbes's deciphering file"
-   },
-   {
-    "who": "tomokiyo",
-    "role": "pointer",
-    "note": "located Smith's key at Add MS 4136 f. 179",
-    "date": "2024"
-   },
-   {
-    "who": "forbes",
-    "role": "key or decipherment used",
-    "note": "A Full View prints the 1562/3 letters deciphered; used as confirmation cribs",
-    "date": "1740",
-    "source": "Patrick Forbes, A Full View of the Public Transactions in the Reign of Q. Elizabeth, 2 vols (1740-41)"
-   }
+    {"who": "contemporary", "role": "key or decipherment used", "note": "'Sr Thomas Smith's Cipher', Add MS 4136 f. 179 (DECODE R9261), filed in Forbes's deciphering file"},
+    {"who": "tomokiyo", "role": "pointer", "note": "located Smith's key at Add MS 4136 f. 179", "date": "2024"},
+    {"who": "forbes", "role": "key or decipherment used", "note": "A Full View prints the 1562/3 letters deciphered; used as confirmation cribs", "date": "1740", "source": "Patrick Forbes, A Full View of the Public Transactions in the Reign of Q. Elizabeth, 2 vols (1740-41)"}
   ],
   "texts": [
    {
@@ -1007,9 +899,7 @@
     },
     "read_share": 1.0,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints around the passages is marked ⟨ ⟩ (clear_markup declared) and left out: 222 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 222,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints around the passages is marked ⟨ ⟩ (clear_markup declared) and left out: 222 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "02",
@@ -1028,9 +918,7 @@
     "reading": "no02_reading.md",
     "read_share": 1.0,
     "cipher_markup": "*",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher stretches are in italics (cipher_markup declared) and the clear text around them is left out: 310 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 310,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the cipher stretches are in italics (cipher_markup declared) and the clear text around them is left out: 310 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "03",
@@ -1050,9 +938,7 @@
     },
     "read_share": 0.99,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 103 words read and one hole, [?musters]: 0.998 -> 0.99. Stays read.",
-    "cipher_words": 104,
-    "holes": 1
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 103 words read and one hole, [?musters]: 0.998 -> 0.99. Stays read."
    },
    {
     "doc": "04",
@@ -1072,9 +958,7 @@
     },
     "read_share": 1.0,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 314 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 314,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 314 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "05",
@@ -1094,9 +978,7 @@
     },
     "read_share": 1.0,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 61 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 61,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 61 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "06",
@@ -1115,9 +997,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vi no. 1078. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 0 replaced; 1.0 clean (unchanged)."
     },
     "read_share": 0.958,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 23 words read and one hole, [?nor]: 0.994 -> 0.958. Stays read.",
-    "cipher_words": 24,
-    "holes": 1
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 23 words read and one hole, [?nor]: 0.994 -> 0.958. Stays read."
    },
    {
     "doc": "07",
@@ -1147,9 +1027,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 642. Open: four single signs ((2), (11), ẓ, ï). Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 4 words bracketed (1 supplied: [The] Lord of Murray, passage 7 has no article; 3 partly: [?The Earl of] Huntly, passage 14, the first sign is not on the key sheet), 1 replaced (passage 10 \"that way\" -> \"that wise\", .T ξπ9:L); clean 0.913 -> 0.870, stays read."
     },
     "read_share": 0.912,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 114 words read and 11 holes: […] four times, [The], [?some], [?my] twice, [?marry], and [?The Earl of], which stands for one sign (the key's Earl sign with a doubt, decipher_D.md) and counts as one hole: 0.965 -> 0.912 (114 of 125). Under 95%: read in part. v10_relabel.py gives 0.905 because it sizes [?The Earl of] as three words.",
-    "cipher_words": 126,
-    "holes": 12
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 114 words read and 11 holes: […] four times, [The], [?some], [?my] twice, [?marry], and [?The Earl of], which stands for one sign (the key's Earl sign with a doubt, decipher_D.md) and counts as one hole: 0.965 -> 0.912 (114 of 125). Under 95%: read in part. v10_relabel.py gives 0.905 because it sizes [?The Earl of] as three words."
    },
    {
     "doc": "09",
@@ -1191,9 +1069,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 793. ·∂ read [?sea] from the calendar here and in no. 15; ⊙ read [?Dieppe]; two signs open. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 1 replaced (passage 4 \"Into\" -> \"In\", the sign is ! = in); 0.889 clean (unchanged)."
     },
     "read_share": 0.9,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 45 words read and 5 holes: […], [?he], [?Dieppe] (the key has Calais for this sign, the calendar Dieppe), [?sea] (the key's 'doubt' sign) and the supplied [bear]: 0.971 -> 0.900 (45 of 50). Under 95%: read in part.",
-    "cipher_words": 50,
-    "holes": 5
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 45 words read and 5 holes: […], [?he], [?Dieppe] (the key has Calais for this sign, the calendar Dieppe), [?sea] (the key's 'doubt' sign) and the supplied [bear]: 0.971 -> 0.900 (45 of 50). Under 95%: read in part."
    },
    {
     "doc": "12",
@@ -1210,10 +1086,8 @@
     "state": "read in part",
     "language": "en",
     "reading": "no12_reading.md",
-    "read_share": 0.865,
-    "note": "24 Oct 2026: 82.8% of the words of no12_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 20 Dec 2026 (swarm, image re-check of passage (2) and its tail with key R9261 p. 1): 'lay' (laye, every sign a key letter) and 'in' (!, the cipher has no 'with') read; 'here who, as I think' (ꟿ̲ who, a· as, Ꞇ̇ think on the key; the dotted h [?here]); 'I can understand no [?thing] by Hume['s] small errand, whereat I marvel' (ṙ can, n̄ no, w: where, :a at on the key; the T with a dot below is the key's thing or trust, read by sense, so a hole); 'procured' (96·6γ6:6·Lξ); the run before 'glad' now counted sign by sign ('and […] as […] [?he] could, and […] […] is glad'), so holes are counted by words where one […] had stood for about eight signs. 96/116 (0.828) -> 109/126 (0.865). Still read in part.",
-    "cipher_words": 126,
-    "holes": 17
+    "read_share": 0.828,
+    "note": "24 Oct 2026: 82.8% of the words of no12_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {
     "doc": "13",
@@ -1221,7 +1095,7 @@
     "summary": "Smith to Cecil, Arles, 22 Nov 1564: the Emperor's house (the Archduke Charles) and a marriage with the Queen's Majesty (CSP vii 808).",
     "transcription": "decipher_D.md",
     "decryption": "decipher_D.md",
-    "state": "read",
+    "state": "read in part",
     "language": "en",
     "reading": "no13_reading.md",
     "translation": "no13_en.md",
@@ -1232,10 +1106,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 808. Two passages; T: in the second unexplained. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 0 replaced; 1.0 clean (unchanged)."
     },
     "read_share": 0.889,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. Two passages: the Emperor sign, and 'Marriage with [?there] the Queen's Majesty'; 8 words read (the word split of v10_relabel.py, Queen's as two) and one hole: 0.981 -> 0.889. Under 95%: read in part. 20 Dec 2026: the short-text floor (README Conventions, 19 Nov 2026) applies: 9 cipher words, 1 hole ([?there]), at most 2 allowed under 40 words, so the letter is read by the floor (floor_used). Its read share stays 0.889.",
-    "cipher_words": 9,
-    "holes": 1,
-    "floor_used": true
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. Two passages: the Emperor sign, and 'Marriage with [?there] the Queen's Majesty'; 8 words read (the word split of v10_relabel.py, Queen's as two) and one hole: 0.981 -> 0.889. Under 95%: read in part."
    },
    {
     "doc": "14",
@@ -1252,10 +1123,8 @@
     "state": "read in part",
     "language": "en",
     "reading": "no14_reading.md",
-    "read_share": 0.923,
-    "note": "24 Oct 2026: 93.0% of the words of no14_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part. 20 Dec 2026 (swarm, image re-check with key R9261 p. 1): line 4 ꟿπ⊽ = still (ꟿ = st on the key alphabet), ·h = [?house]; line 6 {5θbo ! = [?loked] in; line 10, the sign read 'bearer' is the key's h with two dots below (= his), so 'bearer' has no key value and is now a hole [?bearer] (it had been read unmarked, while the same word in no. 12 was a hole). 119/128 (0.930) -> 120/130 (0.923).",
-    "cipher_words": 130,
-    "holes": 10
+    "read_share": 0.93,
+    "note": "24 Oct 2026: 93.0% of the words of no14_reading.md read as sense (v2_score explicit holes); coherent sentences but under the 95% read bar, so read in part."
    },
    {
     "doc": "15",
@@ -1292,9 +1161,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vii no. 979. The first five signs of (1) open. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 1 word bracketed (supplied: [the] French, passage 7 is :F alone), 0 replaced; 0.80 clean (unchanged)."
     },
     "read_share": 0.9,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 27 words read and 3 holes: […] twice in passage 1 (its first five signs are not on the key sheet) and the supplied [the]: 0.984 -> 0.900. Under 95%: read in part.",
-    "cipher_words": 30,
-    "holes": 3
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 27 words read and 3 holes: […] twice in passage 1 (its first five signs are not on the key sheet) and the supplied [the]: 0.984 -> 0.900. Under 95%: read in part."
    },
    {
     "doc": "17",
@@ -1313,9 +1180,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign viii no. 208. 23 of 27 passages read; five single signs open. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 0 replaced (\"be in that\" is the second line of passage 5, ! ·T); 0.941 clean (unchanged)."
     },
     "read_share": 0.904,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 103 words read and 11 holes: [?Not], [?King], Spain['s] (a supplied letter), [?hands], [?Go], [?came], and […] five times: 0.966 -> 0.904. Under 95%: read in part.",
-    "cipher_words": 114,
-    "holes": 11
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 103 words read and 11 holes: [?Not], [?King], Spain['s] (a supplied letter), [?hands], [?Go], [?came], and […] five times: 0.966 -> 0.904. Under 95%: read in part."
    },
    {
     "doc": "18",
@@ -1334,9 +1199,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign viii no. 327. One sign open in (3). Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 0 replaced; 0.667 clean (unchanged)."
     },
     "read_share": 0.958,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 23 words read and one hole, […]: 0.982 -> 0.958. Stays read.",
-    "cipher_words": 24,
-    "holes": 1
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 23 words read and one hole, […]: 0.982 -> 0.958. Stays read."
    },
    {
     "doc": "19",
@@ -1356,9 +1219,7 @@
     },
     "read_share": 1.0,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 28 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 28,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 28 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "20",
@@ -1378,9 +1239,7 @@
     },
     "read_share": 1.0,
     "clear_markup": "⟨⟩",
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 11 cipher words, no hole, 1.0 (unchanged).",
-    "cipher_words": 11,
-    "holes": 0
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the clear text Forbes prints is marked ⟨ ⟩ (clear_markup declared) and left out: 11 cipher words, no hole, 1.0 (unchanged)."
    },
    {
     "doc": "21",
@@ -1397,9 +1256,7 @@
     "state": "read in part",
     "language": "en",
     "read_share": 0.935,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading is the plaintext column of decipher_E.md section 3 (the six passages of 15/17 Dec 1562); the 0.972 recorded before was measured over the whole file, five letters and its commentary. 62 cipher words, 58 read; holes: treason[?] (F. taken as the treason code from Forbes, not confirmed by the key image), their trust (T·7·, read as their + trust [?], two words) and the b[?] sign in 'as soon as ever' (one word): 0.972 -> 0.935. The codes for reason, trust, they and will are on the key sheet (KEY.md) and count as read. The four doubtful words stand in Forbes, A Full View, vol. II (1741), p. 238, but that print is Forbes's own decipherment of the same cipher with the same key (Add MS 4136 is his deciphering file), not an independent text of the letter, so they stay holes (checked 16 Nov 2026). Under 95%: read in part. Not reproducible with v10_relabel.py: the reading is a table, which the tool does not measure, and the file holds four other letters.",
-    "cipher_words": 62,
-    "holes": 4
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): the reading is the plaintext column of decipher_E.md section 3 (the six passages of 15/17 Dec 1562); the 0.972 recorded before was measured over the whole file, five letters and its commentary. 62 cipher words, 58 read; holes: treason[?] (F. taken as the treason code from Forbes, not confirmed by the key image), their trust (T·7·, read as their + trust [?], two words) and the b[?] sign in 'as soon as ever' (one word): 0.972 -> 0.935. The codes for reason, trust, they and will are on the key sheet (KEY.md) and count as read. The four doubtful words stand in Forbes, A Full View, vol. II (1741), p. 238, but that print is Forbes's own decipherment of the same cipher with the same key (Add MS 4136 is his deciphering file), not an independent text of the letter, so they stay holes (checked 16 Nov 2026). Under 95%: read in part. Not reproducible with v10_relabel.py: the reading is a table, which the tool does not measure, and the file holds four other letters."
    },
    {
     "doc": "22",
@@ -1418,9 +1275,7 @@
      "note": "Cipher passages re-read on the DECODE image with key R9261 (no01-no23_reread_log.md, no01-no23_corrections.tsv). The clear text of the letter is not in print, so the reading is the passages themselves; the CSP Foreign summary gives their setting and agrees with them. CSP Foreign vi no. 1366. Every word now carried; \"sent\" for the copy's :b marked [?]. Verified word by word 22 Oct 2026 (verify2_smith_mark.py: passages checked against the glyph strings and, where unsettled, the DECODE image and key sheet): 0 words bracketed, 1 replaced (l. 4 \"of that same matter\" -> \"of the same matter\", T. = the); 0.714 clean (unchanged)."
     },
     "read_share": 0.944,
-    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 68 words read and 4 holes: [?do], [?sent], [?whom], [?other]: 0.988 -> 0.944. Under 95%: read in part.",
-    "cipher_words": 72,
-    "holes": 4
+    "note": "16 Nov 2026, read share over cipher words only (README Conventions): Forbes copied only the cipher stretches, so the reading is all cipher; the header comment (with the calendar's summary), counted before, is not the reading. 68 words read and 4 holes: [?do], [?sent], [?whom], [?other]: 0.988 -> 0.944. Under 95%: read in part."
    },
    {
     "doc": "23",
@@ -1434,8 +1289,8 @@
    }
   ],
   "key_file": "KEY.md",
-  "fraction_read_source": "20 Dec 2026, strict word count (README Conventions: holes by words, sure words only, cipher words only): 1747 of 1817 cipher words read over the letters counted as read or read in part (cipher_words and holes on each outcome.texts entry; v10_relabel.measure_detail, no. 21 by hand). Nos. 07, 10, 15 and 23 (decoded, not read) and no. 09 (not prose) are left out, as the read bar says. Before the 20 Dec image re-check: 1733 of 1805 (0.960). Earlier figure: 0.78 by numbered passages in letters that build sentences (23 Oct 2026). 22 Oct 2026, re-read (batch b03): estimated by numbered cipher passages, since Forbes copied only the cipher stretches and no token counts exist. 23 letters, about 335 passages (01: 13, 02: 32, 03: 16, 04: 58, 05: 12, 06: 2, 07: 1 block, 08: 31, 09: 2, 10: ~62, 11: 12, 12: 3, 13: 2, 14: 12 lines, 15: 7, 16: 10, 17: 27, 18: 5, 19: 6, 20: 4, 21: 6, 22: 7 lines, 23: 4); the 22 letters that read hold about 331 of them, no. 23 (4) does not: about 0.99. Earlier: ~0.45 (reading audit, same day). Verification 3, 23 Oct 2026: nos. 07 (1 block) and 10 (~62 passages) demoted, and no. 15 (7, demoted 22 Oct) taken out as well: about 260 of 334 passages in letters that read = 0.78. Verification 4, 23 Oct 2026: no. 09 (2 passages, two names) relabelled not prose; its names are deciphered and stay counted: 0.78 unchanged.",
-  "fraction_read_method": "measured",
+  "fraction_read_source": "22 Oct 2026, re-read (batch b03): estimated by numbered cipher passages, since Forbes copied only the cipher stretches and no token counts exist. 23 letters, about 335 passages (01: 13, 02: 32, 03: 16, 04: 58, 05: 12, 06: 2, 07: 1 block, 08: 31, 09: 2, 10: ~62, 11: 12, 12: 3, 13: 2, 14: 12 lines, 15: 7, 16: 10, 17: 27, 18: 5, 19: 6, 20: 4, 21: 6, 22: 7 lines, 23: 4); the 22 letters that read hold about 331 of them, no. 23 (4) does not: about 0.99. Earlier: ~0.45 (reading audit, same day). Verification 3, 23 Oct 2026: nos. 07 (1 block) and 10 (~62 passages) demoted, and no. 15 (7, demoted 22 Oct) taken out as well: about 260 of 334 passages in letters that read = 0.78. Verification 4, 23 Oct 2026: no. 09 (2 passages, two names) relabelled not prose; its names are deciphered and stay counted: 0.78 unchanged.",
+  "fraction_read_method": "estimated",
   "gaps": [
    {
     "item": "single code signs in nos. 08, 11, 15, 16, 17, 18 (about 15 signs, one occurrence each)",
@@ -1456,20 +1311,8 @@
     "item": "nos. 07 (25 Jan 1563/4, CSP vii 103) and 10 (Avignon 4 Oct 1564, CSP vii 714): decoded, not read",
     "blocker": "needs-physical-access",
     "detail": "Forbes's copy has the cipher only; the originals in TNA SP 70, calendared as 'portions in cipher deciphered', carry the contemporary decipherments and the clear text; State Papers Online not reached"
-   },
-   {
-    "item": "no. 07 (25 Jan 1563/4, f. 159): no07_reading.md omits signed stretches of the 19-line block (20 Dec 2026 check: 'and though … doth', 'you be glad to account')",
-    "blocker": "workable",
-    "detail": "a full sign-by-sign transcription of the block with the key R9261 word list (KEY.md, 20 Dec 2026) is still to do; the SP 70 original with its contemporary decipherment is not online"
-   },
-   {
-    "item": "no. 10 (Avignon, 4 Oct 1564, ~62 passages): decoded, not read; 258 of 314 words carried (0.822) but the runs do not build sentences without the calendar",
-    "blocker": "workable",
-    "detail": "the hooked-T and h families can now be checked against the fuller key list (KEY.md, 20 Dec 2026); not re-read this session"
    }
   ],
-  "key": "partial",
-  "fraction_read_unit": "words",
-  "key_evidence": "The key is a separate key sheet of the period: 'Sr Thomas Smith's Cipher', BL Add MS 4136 f. 179 (DECODE key record R9261 p. 1), filed in Forbes's deciphering file; for the 1562/3 letters Forbes's printed text (A Full View ii, 1741) gives the same words in italic."
+  "key": "partial"
  }
 }
