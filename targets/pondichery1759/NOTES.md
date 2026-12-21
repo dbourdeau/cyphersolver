@@ -19,6 +19,7 @@ A one-part numerical nomenclator of the Compagnie des Indes: codes of 1 to 3 dig
 - This repository (clone 80afc1b5af5 and origin/main 07657d3edbd): no hit for C2 95, Lally, Leyrit, Vandavachy/Wandiwash; « Pondich » only in an unrelated 1777 lead. No pull request or issue.
 - Martineau, Correspondance du Conseil supérieur de Pondichéry et de la Compagnie, t. V (1755-1759, archive.org bub_gb_QRxXAAAAMAAJ): the letter of 11 Nov 1759 is not printed (the volume stops at 15 Nov 1759).
 - Not checked: the printed memoirs of the Lally trial (1766), Joly de Fleury's papers, the C2 copy registers, DECODE.
+- Brice Dudout's search for a clear text of this letter (issue #2805, 19 Dec 2026), negative: Martineau t. V, the archive.org Mallet / Conseil de Pondichéry correspondence of 1738-47, and 12 Gallica memoirs of the Lally trial searched by OCR for "11 novembre 1759", "9bre 1759" and "Renault a perdu son chiffre": 0 hits. ANOM C2 80-98 screened: only C2 95 (1759) carries cipher. Not checked here.
 - The glosses on the letter are a partial decipherment of the time; the credit for them goes to the Company's decipherer (name unknown).
 
 ## Before the held-out test (state on 19 Dec, morning)
@@ -32,9 +33,9 @@ The protocol set for this target required at least 60 sure gloss pairs before ha
 
 ## Escalation
 - Full-resolution images: done (IIIF full/max).
-- Printed edition: Martineau t. V done (not printed); Lally trial memoirs: not done.
+- Printed edition: Martineau t. V done (not printed); Lally trial memoirs: 12 Gallica memoirs searched by OCR, no hit (Dudout, issue #2805, 19 Dec 2026); the rest not done.
 - Second, independent reader of the glosses: one independent human reader on planches 203b and 203c; the disagreements of 203c were arbitrated by two further independent readers (see the sections below).
-- Sibling letters in the same Company code (C2 94-97 have no cipher, per a check of 19 Dec 2026): other C2 volumes not searched.
+- Sibling letters in the same Company code (C2 94-97 have no cipher, per a check of 19 Dec 2026): C2 80-98 screened by Brice Dudout (issue #2805), only C2 95 carries cipher; ANOM C4 10-13 (Île de France 1758-61) are microfilm only, no online images.
 
 ## Corrections after a human and a blind re-reading (19 Dec 2026)
 The transcription was revised after an independent human re-reading (Brice Dudout), then checked by a blind re-reading at full resolution (an agent that saw neither the transcription nor the human answers). Four numbers were corrected and two grades lowered. File 095 was not opened.

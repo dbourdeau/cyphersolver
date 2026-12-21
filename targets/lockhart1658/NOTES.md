@@ -1,10 +1,10 @@
 # lockhart1658: [Ambassador Lockhart] to Thurloe, Paris, 31 March / 10 April 1658 (catalogue 10725)
 
-Status: read. 3 cipher words (5 number groups), all read with nothing supplied (short-text floor: 0 holes in 3 words).
+Status: read. 3 cipher words (6 number groups, 5 distinct), all read with nothing supplied (short-text floor: 0 holes in 3 words).
 
 ## What it is
 
-An extract printed in the Calendar of State Papers, Domestic 1657-8, p. 352 (Vol. CLXXX), from a dispatch the editor attributes to Ambassador William Lockhart in Paris. Mary Anne Everett Green printed the passages already deciphered in italics and left five figures "undecyphered": 486 (twice) and the run 23, 150, 222, 264.
+An extract printed in the Calendar of State Papers, Domestic 1657-8, p. 352 (Vol. CLXXX), from a dispatch the editor attributes to Ambassador William Lockhart in Paris. Mary Anne Everett Green printed the passages already deciphered in italics and left six figures, five of them distinct, "undecyphered": 486 (twice) and the run 23, 150, 222, 264.
 
 It reports a Royalist intrigue in Madrid: Charles II's agent there was to send a bill for 3,000 crowns "on a merchant in [London]"; the man who managed the business was "one [Barrier], who was formerly with the Protector from Charles Stuart"; finding his correspondent in [London] would tell more.
 
@@ -27,7 +27,7 @@ Probably Monsieur de Barrière, the Prince of Condé's agent: Birch prints his l
 
 ## Transcription doubts
 
-- none: the five figures are clear on the page image of p. 352 (Internet Archive leaf n411), and Green's text agrees with the OCR; the manuscript SP 18/180 was not seen.
+- none: the six figures (five distinct) are clear on the page image of p. 352 (Internet Archive leaf n411), and Green's text agrees with the OCR; the manuscript SP 18/180 was not seen.
 
 ## Remaining gaps
 

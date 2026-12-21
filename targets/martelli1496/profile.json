@@ -1,0 +1,155 @@
+{
+ "schema_version": 1,
+ "target": "martelli1496",
+ "title": "'Amicus noster' (Carlo Martelli, Rome) to Domenico Bonsi, 15 October 1496 (catalogue 11297)",
+ "documents": [
+  {
+   "id": "c62r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.91.e, c. 62r-v (Manus 612825; Teca BNCF0003832102 seq. 123)",
+   "date": "15 October 1496",
+   "year": 1496,
+   "country": "Italy",
+   "route": "Carlo Martelli ('Amicus noster'), Rome, to Domenico Bonsi",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf. Sister letter c. 64r of the same file has a plaintext of its own cipher block written below it (lead 11353), not yet compared."
+   },
+   "length": {
+    "tokens": 811,
+    "distinct": 36,
+    "unit": "symbols",
+    "measured": true,
+    "file": "signs_training.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Pass B by Claude Opus 5.5 agents from the Teca image, corrected by a blind shape sheet (MT1-1912) answered by Brice Dudout (issue #2794); a second pass by Claude Fable 5.2 agrees at 0.942 on the training lines (not posted).",
+    "image_quality": "poor",
+    "notes": "1003 x 821 px, about 10 px per letter; the only size served. Length: 658 training signs (signs_training.txt) + 153 held-out signs (signs_heldout.txt), each measured with docs/_check_profile.py --measure --drop-first; 36 types over both (round-18 recount of the pass B block)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "A letter cipher in Greek-looking signs, apparently with homophones and probably nulls (contributor's analysis); clear words between the cipher.",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 36,
+  "diacritics": "unknown",
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic; contributor's agents)",
+   "Claude Fable 5.2 (Anthropic, via API; second transcription and statistics)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-20"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Pass B sign transcription of c. 62r (L01-L22) from the Teca image, corrected by a blind shape sheet MT1-1912 (39 questions, two of three controls right). Protocol hashed before any computation; L12-L15 held out and never decoded.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing"
+   ],
+   "what": "Homophonic annealing, about 80 + 36 restarts on two transcription variants; every run falls to the same gibberish score.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "The same solver recovers 94% of letters of a Florentine 1513 plaintext enciphered homophonically at the same length.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "The 'Nihil importantes' signs of Ginori Conti 29.114.a c. 14r and the other key sheets of 29.114.a compared with these signs: none matches.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "crib",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Cribs from the clear sister letters c. 61r and c. 63r (Ascanio, San Piero in Vincula, Pisa, allivorno, Napoli, armata): 100-500 compatible positions per name, none anchors.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "statistics",
+   "what": "Second transcription by Claude Fable 5.2 (0.942 agreement, 620/658); kappa(2) 0.019 against 0.049 +/- 0.008 for shuffles; 30 repeated 4-grams (z about +24); excess pairs dU, iM, LD (contributor's figures, not rerun).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Round-18 review recount of the pass B block: 658 training and 153 held-out signs, 36 types, IC 0.0485, F+cJeoo3 x3 (L05, L09, L16); aHiMq3 once (L18) and oHiMq3 once (L20). Sibling key material found by the 19 Dec Ginori Conti sweep (c. 64r deciphered below, c. 54r glossed) named as the next step.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "not solved",
+  "method_basis": "No key obtained; annealing, key sheets and cribs negative; sibling key material untried.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "key": "none",
+  "notes": "Attempted, open. Next: compare the sign set of c. 64r (plaintext below its cipher) and c. 54r (glosses) with c. 62r; build on the training lines only; measure once on L12-L15.",
+  "gaps": [
+   {
+    "item": "The whole cipher of c. 62r",
+    "blocker": "workable",
+    "detail": "c. 64r (lead 11353) and c. 54r (lead 11351) of the same file carry period plaintext for the Martelli sign set; untried."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-19",
+    "note": "Brice Dudout with Claude Opus 5.5 agents and Claude Fable 5.2: pass B transcription, held-out protocol, attacks and statistics (issue #2794)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2794"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "lead 11297 from the Internet Culturale sweep (18 Dec 2026); sibling leads from the Ginori Conti paging sweep (19 Dec 2026)"
+   }
+  ]
+ }
+}

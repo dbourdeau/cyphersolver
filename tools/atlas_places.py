@@ -15,6 +15,8 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Iguala': [18.3448, -99.5397],  # maiocotte1920: Maycotte's telegram No. 12 from Iguala, 24 Apr 1920
+    'Chilpancingo': [17.5514, -99.5006],  # maiocotte1920: Obregón at Ciudad Bravos (Chilpancingo)
     'Lugano': [46.0, 8.95],  # mazzini1870
     'Bern': [46.95, 7.45],  # polyak80263, polyak80264
     'Glückstadt': [53.79, 9.43],  # pentz1630

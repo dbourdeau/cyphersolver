@@ -11,6 +11,7 @@ Status: read in part (60 of 73 cipher words literal, 82.19%).
 - p. 65 row 1 group 5 reads `-2164` (`?2164`); p. 65 row 14 group 5 has a digit crossed out with `3` written clearly above it (`77330`, `crops/p65_close_sig.jpg`).
 - Indicator extraction (skipping opener `48602`, middle digits of groups 2–11, and late groups `14104 77330`): `early = 9209005044`, `late = 1410477330` -> `a=050, b=180, c=634, e=634`. Matches `swet1921` bank order **`050`** (width 30) and **exact** trimmed length `634` (`fill=1`, 317 pairs).
 - **Independent blind digit-plate verification (`bdudout`, 19 Dec 2026, PR #2799):** Four disputed groups were checked on a blind digit plate (2 controls, both right): group 25 (`99971`, yielding literal `воздействовать`), group 76 (`14292`, yielding literal `практического`), group 95 (`59649`, yielding `ратификаци[и]`), and group 42 (`70458`, keeping `домбс[ки]й` marked as a restoration from sense); group 99 (`80147`, `стечковский`) was confirmed as transcribed.
+- **Which word each plate digit fixes (checked by replay at the write-up, 20 Dec 2026):** the digits of the plate stand, but the words named for groups 25 and 76 above (and in the PR thread, where group 25 was said to give `девяносто`) are not the ones they change. Changing one digit in `transcription.txt` and re-running the fixed decode shows: `99971` gives `практического` (`89971` gives `пракбоческого`); `14292` gives `воздействовать` (`14202` gives `воздеиствоваре`); `59649` gives `ратификаци` (`69649` gives `ратилеикаци`); `70458` gives `домбспеи` (`80458` would give `домбскии`, but the plate reads 7). No group of the plate touches `девяшисто`, so `девя[но]сто` stays a restoration and the count stays 60 of 73.
 
 ## Verification
 - Mechanical fixed-key decode (`replay.py` and `docs/_replay.py swet1921no187 --check`) reproduces 316 of 317 pairs directly with zero refitting (`unmarked 0 (0.0%)`).
@@ -21,7 +22,7 @@ Status: read in part (60 of 73 cipher words literal, 82.19%).
 - `по[ст]`, `[по]сла`, `уд[алится]`, and abbreviated `польпра` (plus `девя[но]сто`, `[и]`, `француз[с]ких`, `отказыва[ется]`, `[ехать]`, `давление[м]`, `окон[ча]тельно`, `ратификаци[и]`, `ож[и]дается`) - blocker: illegible; minor radio/enciphering slips and one omitted leading digit (`?2164`) remain explicitly bracketed (`60/73 = 82.19%` literal).
 
 ## Transcription doubts
-- `99971`, `14292`, `59649`, `70458`, `80147` (groups 25, 76, 95, 42, 99) - read: `воздействовать`, `практического`, `ратификаци[и]`, `домбс[ки]й`, `стечковский`; checked: image, decode, blind digit plate (`bdudout`); updated to match the blind digit-plate verification.
+- `99971`, `14292`, `59649`, `70458`, `80147` (groups 25, 76, 95, 42, 99) - read: `практического`, `воздействовать`, `ратификаци[и]`, `домбс[ки]й`, `стечковский`; checked: image, decode, blind digit plate (`bdudout`); updated to match the blind digit-plate verification.
 - `?2164` (p. 65 row 1 group 5) - read: missing leading digit in `отказыва[ется]`; checked: image, decode; the paper prints `-2164` with a dash in the first position.
 - `77330` (p. 65 row 14 group 5, `crops/p65_close_sig.jpg`) - read: `77330`; checked: image, decode; crossed-out digit with `3` written clearly above it, matching indicator `c=e=634`.
 

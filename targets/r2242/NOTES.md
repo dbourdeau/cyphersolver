@@ -277,6 +277,25 @@ no letter changed: *heb[t]*, *[a]ntwoort*, *[de] Sitter*, *zelve [n]og*, with a 
 The replay now finds every difference marked. The check is fair for the digit pairs (the square was recovered from
 R1892, not from this letter) and weak for the word signs, whose M and I values come from this letter's context.
 
+## Independent check (Mikael Hammarlind, Nov 2026; issue #2802, recorded 20 Dec 2026)
+
+Mikael Hammarlind reports that he derived the R2242/R1892 key on his own, from photographs of copies of the manuscripts,
+in October-November 2026 (working notes dated 3 Nov 2026), before he saw this project's page (which he noted on
+24 Nov 2026). That order is his statement; his notes are not attached and it cannot be checked here. His route: the
+one-word cipher on R2242 p. 2 (vertical pairs 24 43 25 55 15 15 65 = FAMILLE, giving F, A, M, I, L, E), then the
+contemporary clear text under the cipher of R2242 p. 1 (95 pairs, 17 symbols), decoded mechanically and agreeing word
+for word with it. All 23 of his values agree with ours (11 t, 12 w, 13 ij, 15 l, 21 z, 22 o, 23 k, 24 f, 25 m, 31 d,
+32 n, 33 v, 34 h, 35 b, 41 g, 42 u, 43 a, 44 s, 45 p, 51 c, 52 r, 55 i, 65 e); ours also has 14 = x and 54 = q, which he
+lists as unattested in what he read. His three controls: (a) pairs read lower digit first give nonsense (FAMILLE becomes
+"UHRICC?"); (b) 20,000 random keys reach at best 38% word cover against 86% for the key, a test he himself calls partly
+circular, since the word list came partly from his decipherment; (c) simulated annealing with a character-trigram model
+built only from the letter's own clear text (1,379 letters) converges in all 120 restarts on a solution sharing 9 of the
+17 symbols with the key (65 E, 32 N, 11 T, 31 D, 35 B, 52 R, 55 I, 34 H, 13 IJ; 73 of the 95 characters). His two G's in
+"tegenwoordig" (45 where 41 is expected) and the 13 for 43 at the start of "antwoort" are the places our transcription
+already marks as doubtful or as the writer's slip (1 for 4). Pair 53 occurs once in R1892 and is unread in his
+derivation. He sent the same material to HistoCrypt 2027 on 15 Dec 2026. Recorded as an independent check by a second
+solver; the key, the reading and the outcome method are unchanged. Credit: Mikael Hammarlind (independent check).
+
 ## Remaining gaps
 - signs that occur twice (plain Δ: p3 l11 and p4 l1; %: p3 l10 and p4 l4; crossed diamond, value voor at I only) - blocker: no-key-material; no value fits both occurrences, retried 2 and 3 Oct 2026
 - nineteen signs that occur once (T-bar, S-stroke, square bracket, H with P, dagger, V-with-cross, C-hook, crossed o, vertical bracket, x mark, Δ with tail, H with loop, ψ, P.S. S / crossed ø / ⊖, and X, &, + whose context-only values weinig / Engeland / mogelyk are counted unread) - blocker: no-key-material; a single context cannot fix a word sign, none occurs in R1892, no key sheet, not in print

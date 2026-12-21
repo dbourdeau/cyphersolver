@@ -80489,6 +80489,87 @@
    "access_note": "Images free on sok.riksarkivet.se (bildvisning) and lbiiif.riksarkivet.se (IIIF, Referer https://sok.riksarkivet.se/), no login",
    "ark": "",
    "scored": "sweep"
+  },
+  {
+   "id": 11389,
+   "counted": true,
+   "year": 1866,
+   "period": "1851-1900",
+   "language": "Italian",
+   "region": "Italy",
+   "cls": "A",
+   "source": "Mazzini Epistolario census (research/mazzini_epistolario_census_2026-12, bare L-band passage 82:280; census by Malcolm McBratney); solution by Hasan Aktürk (Marabunta159), issue #2778, 19-20 Dec 2026",
+   "seen": "transcription",
+   "needs_archive_scan": "no",
+   "access": "online",
+   "date": "20 July 1866",
+   "title": "Giuseppe Mazzini, letter VMMMCCIII of 20 July 1866 (Ed. Naz. vol. LXXXII pp. 267-268): 14 groups in his verse cipher, key the Carmagnola chorus",
+   "correspondents": "Giuseppe Mazzini -> unknown addressee",
+   "place": "unknown",
+   "shelfmark": "Edizione Nazionale degli scritti di Giuseppe Mazzini, Epistolario vol. LXXXII, pp. 267-268, letter VMMMCCIII (archive.org scrittieditiedin82mazz, page n279); autograph in the Museo del Risorgimento, Rome, fondo Nathan (not seen)",
+   "status": "Read in part by Hasan Aktürk (issue #2778, with Claude): 14 numeric groups in Mazzini's verse cipher (Roman numeral = line, Arabic = letter position), key text Manzoni, Il Conte di Carmagnola, chorus of Act II ('S'ode a destra uno squillo di tromba'), lines I-XIX, found from cribs in the clear context (SOLDATI, SU, ROMA) and applied unchanged; it is the key Mazzini names to Alberto Mario (Nov 1859, vol. LXV p. 284) and to Venturini (Jan 1867). Reading: 'appena finita guerra marci{a}re su Roma con volontari ... spinger lavoro ... con soldati [rpi] etc. ... sorp{r}esa sul nem{i}c[o]'. The round-18 review decoded the 14 groups with the chorus and got his output exactly, and checked all 14 groups on the archive.org image of p. 268. By the read bar 10 of 14 cipher words are read (marci{a}re, sorp{r}esa and nem{i}c[o] have supplied or corrected letters; RPI open): read in part, the autograph in Rome being the outside blocker. Not built into a target this round (fold-into-existing-folders rule); write-up owed.",
+   "why": "A new Mazzini cipher passage read with his own named key; the plan to march on Rome with volunteers after the war of 1866.",
+   "importance": 2,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by hand from the issue and the review.",
+   "links": [
+    {
+     "label": "Issue #2778",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/2778"
+    },
+    {
+     "label": "Ed. Naz. vol. LXXXII on archive.org",
+     "href": "https://archive.org/details/scrittieditiedin82mazz"
+    }
+   ],
+   "verify": "Build the target (transcription, key text, decode, reading, profile) and write it up; try the other bare passages of vol. LXXXII with this key.",
+   "repository": "unidentified",
+   "vetting": {
+    "verdict": "partly_read",
+    "closed": "Read in part by Hasan Aktürk with Mazzini's Carmagnola-chorus key (issue #2778): 10 of 14 cipher words, checked on the archive.org image of p. 268 and replayed by the round-18 review; target and write-up owed",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 11390,
+   "counted": true,
+   "year": 1584,
+   "period": "1560-1589",
+   "language": "English",
+   "region": "British Isles",
+   "cls": "A",
+   "source": "Satoshi Tomokiyo, Cryptiana (elizabeth.htm, 'Partly in cipher, not deciphered'; CottonMSDavison.txt); key and reading by Vincent Johansson (OrjanLax345), issue #2911, 20 Dec 2026",
+   "seen": "transcription",
+   "needs_archive_scan": "no",
+   "access": "online",
+   "date": "27 July 1584",
+   "title": "William Davison to Sir Francis Walsingham, 27 July 1584: letter partly in a reversed-halves letter cipher with number codes (BL Cotton Caligula C VIII f. 95)",
+   "correspondents": "William Davison -> Sir Francis Walsingham",
+   "place": "Scotland (Davison's embassy)",
+   "shelfmark": "British Library, Cotton MS Caligula C VIII, f. 95",
+   "status": "Not yet vetted for the catalogue: Calendar of State Papers, Scotland, vol. VII (1913) should calendar this letter and may print the sense of the cipher from a contemporary decipherment; not yet seen (BHO premium, HathiTrust 403 to scripts: a Chrome route is owed). The folio image was not seen (Tomokiyo's cottonmsdavison.png returns 404). Johansson's key (issue #2911, with Gemini): plaintext a..m under reversed M..A and n..y under reversed N..Y, homophones for E (h, T, T2, T3), O (y, phi, 01), I (d, 02), A (m, w), 03 = '&'. The round-18 review replayed it on Tomokiyo's CottonMSDavison.txt: 370 of 370 tokens map and the output is exactly his raw column; English sense ('license & letter to Master Iohn Graham', 'the frendes of Cassils, Menteth, Gowry', 'finde no resistance'). 13 number codes (80, 90, 120, 155, 160, 165, 175, 195, 205, 210, 305, 365, 600) open, and 7 odd spellings unresolved without the image; part of the text comes from Tomokiyo's unpublished draft in an HTML comment of elizabeth.htm (acknowledge as such). Read in part, pending the CSP check.",
+   "why": "Davison's 1584 Scottish embassy (the Gowrie, Cassillis, Menteith and Argyll faction); a letter catalogued as not deciphered, now with a key.",
+   "importance": 3,
+   "solvability": 5,
+   "difficulty": 1,
+   "score_note": "Scored by hand from the issue and the review.",
+   "links": [
+    {
+     "label": "Issue #2911",
+     "href": "https://github.com/dbourdeau/cyphersolver/issues/2911"
+    },
+    {
+     "label": "Tomokiyo, CottonMSDavison.txt",
+     "href": "https://cryptiana.web.fc2.com/code/CottonMSDavison.txt"
+    },
+    {
+     "label": "Tomokiyo, Elizabethan ciphers (elizabeth.htm)",
+     "href": "https://cryptiana.web.fc2.com/code/elizabeth.htm"
+    }
+   ],
+   "verify": "Search CSP Scotland vii (Boyd 1913) for the letter in Chrome (HathiTrust or BHO); see the folio; then vet and promote, and build targets/davison1584 with credit to Tomokiyo (transcription, finder) and Johansson (key, reading).",
+   "repository": "bl"
   }
  ]
 }

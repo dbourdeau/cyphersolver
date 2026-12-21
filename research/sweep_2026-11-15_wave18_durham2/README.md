@@ -113,7 +113,7 @@ tried. No clear copy or decode in HIL/57; the rest of the collection was not sea
   letters under "irsil lana jawab halan". Read in part only.
 - **HIL/203/301**: typescript "Deckadressen für Schafik Pascha" (cover addresses, Athens and Switzerland);
   203/294-295 synthetic (secret) ink formula, German and French.
-- **HIL/155**: manuscript one-part French code, 0001 "A (lettre)" to about 9999, 100 numbers a page (page p holds
+- **HIL/155**: manuscript one-part French code, 0001 "A (lettre)" to 9950 (the last entries, 9941-9950, are percentages, 9950 = "6 1/2 %"; checked on HIL/155/101, 20 Dec 2026), 100 numbers a page (page p holds
   (p-2)x100+1 ... ), label "... Pacha, Chef du Cabinet de S.A. le Khédive" (name not read). Words, phrases,
   syllables "(syll.)" and names. It does not decode 57/77-80 directly (above).
 - **HIL/152, HIL/154**: Arabic one-part numbered codes (four figures; 152 begins 0001, 154 about 1111), with name and
@@ -173,6 +173,27 @@ volumes and unrelated finding aids); its partial log is in `raw/search_log.txt`.
 - Sudan Archive items not digitised (Hicks telegram registers SAD.866/5, SAD.600/2; Wingate SAD.246/7/54) and the
   Wingate items not checked one by one (SAD.141/3-4, 223/2/1).
 - Open-code telegrams in clear French or Arabic: they cannot be told from clear text on a contact sheet.
+
+## Second reader and codebook ranges (20 Dec 2026, issue #2748)
+
+Vincent Johansson (OrjanLax345, with Gemini) read the 143 groups of HIL/57/77-80 a second time at 1,600 px with canvas
+mapping. His groups are identical to the first read above, 143 of 143 (sheets 36 + 38 + 35 + 34), so the transcription
+is now collated by two readers (his file was read in his public repository, commit 875a7ce; nothing copied from it:
+the repository has no licence and the groups are ours). Counts reproduce: 110 distinct, range 0023-9980, 17 groups with
+a leading 0, 66 zeros; 19 groups above 8788; 3 above 9950 (9980 twice, 9958).
+
+Range tests on the four codebooks (his; the bounds checked on the Durham images by the round-18 review at 1,400 px):
+
+- HIL/155 ends at 9950 (HIL/155/101), so the three groups above it exclude plain use. The earlier "to about 9999" above
+  is corrected.
+- HIL/152 begins at 0001 (HIL/152/3: the list opens with 1111 for the article, then 0001, 0002 ..., and 0023 is on that
+  page; his "starts 0119" comes from a later frame) and ends at 8788 (HIL/152/153-154): the 19 groups above 8788
+  exclude plain use.
+- HIL/154 is zero-free from about 1111 and HIL/150 is a printed five-figure book (his descriptions; not opened here):
+  plain use excluded.
+
+Range tests exclude only plain lookups. All four books are "not used plain"; an additive or offset on any of them is
+untested. Catalogue 2922 carries the same correction.
 
 ## Files
 

@@ -240,6 +240,7 @@ His open codes (547 audienza?, 858 gennaro?, 300, 134, 583, 713, 845, 538, 197) 
 - The 1633 clerk values reported by Jason Alan Merchant (rounds 34 and 35) are in `key.tsv` as leads (17 Dec 2026), not used by the pages - blocker: workable; check the clerk leaves on DECODE, then re-decode the 22 record pages with the values that hold.
 - His decodes of R5635 and R5636 (gist c1c4837, rev d61c813): decoded, not read - blocker: workable; an image check of his digit copies and confirmation of the plausible values.
 - The 17 records in other signs (R5667, R5668, R5672 to R5686) - blocker: not-attempted; a test before the key found another system.
+- Prabal Gupta's report of 12 Dec 2026 on R5667 and R5672-R5686 (issue #2102; recorded in catalogue 880 as a report, extent not counted) - blocker: workable; issue closed under the four-day rule on 20 Dec 2026 with these items still owed by him: (1) for each record, how many cipher words (or letters) read as Italian over all of them; (2) the key-fitting code or log for R5673, R5676 p. 2 and R5678 p. 1, and the file that applies the frozen key, with the key table and the rule for alternates; (3) whether any key value was chosen after he saw the clear Italian around the cipher (ciphertext-only or adjacent plaintext). The method label stays open until his preprint and solver are public. The DECODE misbinding (the decipherment of R5678 p. 1 bound into R5677 p. 3) is queued as a DECODE correction; nothing of his goes to DECODE.
 
 ## Escalation
 

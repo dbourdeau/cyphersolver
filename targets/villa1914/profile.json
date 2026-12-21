@@ -146,6 +146,13 @@
     "note": "Recovered and applied the partial key and contributed both Spanish readings and translations.",
     "date": "2026-11-21",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/845"
+   },
+   {
+    "who": "mcintyre",
+    "role": "key corrected",
+    "note": "Seth McIntyre, with Claude Fable 5.2: the full 3 x 10 key grid (issue #2813), which fills groups 33, 37, 69 and 99; grid_mcintyre.tsv, not yet adopted in key.tsv",
+    "date": "2026-12-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2813"
    }
   ]
  },
@@ -179,6 +186,15 @@
    "kind": "access",
    "what": "Integration review (AI agent, for the maintainers): fetched the CEHM visor fronts of the 1914 records listed with these in catalogue 1462. CMXV.35.3433.1-2 (27 Jul 1914) and CMXV.35.3492.2-3 (24 Aug 1914) are two-digit group telegrams with clear words between, untranscribed; CMXV.35.3464.1 (2 Aug 1914) is a plain-word code telegram. A glance at the first line of 3433.1-2 with the June values gave no Spanish; not a test. Next step: transcribe both and test the March and June keys on them.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "sibling key",
+   "what": "Issue #2813 (Seth McIntyre, with Claude Fable 5.2): one alphabetical grid, 30 letters in 3 rows of 10, row digits 1/6/9, 2/5/8, 3, column order 6 3 1 9 4 2 8 5 0 7. Round-18 review: agrees with 40 of the 41 valued groups of key.tsv (87: grid q, key.tsv p, a slip); replays all 137 groups of our transcriptions, giving 33 = rr, 37 = z (TERRAZAS) and 69 = 99 = ch (CHAO). Residue: first DA, 87 for p, DICHHO. Recorded in grid_mcintyre.tsv and NOTES.md; key.tsv, readings and class unchanged pending the maintainer.",
+   "result": "worked",
+   "technique": [
+    "key-structure hypothesis"
+   ]
   }
  ]
 }

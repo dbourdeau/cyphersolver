@@ -528,3 +528,10 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - HHStA AIS Polen I Kt. 66-74 and Frankreich Varia 2-3: not digitised. Gallica fr. 15567, 15568, 4687, NAF 6638 paged in full (`sweep_2026-12-20_vienna_paris_deep`).
 - CEHM letter-books (`sweep_2026-12-20_cehm_letterbooks`): Limantour Libro2 200-600, Libro5 470-600, Reyes DLI-1 vols 1, 7, 17, 35, 39 around known items; resume points in log.md.
 - BL (`sweep_2026-12-20_bl_siblings`): 158 of 160 shelfmarks not digitised; Add MS 18981 and Stowe 174 offline.
+
+## VOC GLOBALISE text screen and ANOM negatives (19 Dec 2026, Brice Dudout, issue #2805; recorded in `sweep_2026-12-02_india2/README.md`)
+- **VOC 1.04.02 Overgekomen brieven, GLOBALISE HTR (CC0, doi 10.34894/K7IVEW; inv. 1053-4454 and 7527-11024, 3,350 inventories): text-level keyword screen done** (cijffer/cyfer/ontcijfer/gecijfer/in cijffer/met cijffer/dechiffr, long number runs, HTR failure pages). Most hits are noise (cijfferletters = Arabic numerals, Van Cijffert = a person, schrijven en cijfferen = arithmetic). Two mentions only, no cipher page located: Coromandel 1670s (inv. 1291, 1294; key_leads in india2) and La Nerolle 1706 (inv. 1722 f. 13, added to the india2 key lead). Not done: an image-level look at the inventories.
+- **ANOM COL C13 A 44** (Louisiane 1764, 1140 views) and **45** (1765-68, 523 views; view 206 missing at ANOM): all clear. **C13 A 46:** partial, 155 of 611 views fetched, stopped on ANOM HTTP 503, not screened.
+- **ANOM COL C2 80-98** (India): screened, only C2 95 (1759) carries cipher (targets/pondichery1759). C2 98 (1763-65, 525 views): all clear.
+- **ANOM COL C4 10-13** (Île de France 1758-61): microfilm only, no online images.
+- ANOM answered scripts for this sweep (it was listed as blocked on 16 Nov 2026), until the 503 on C13 A 46.

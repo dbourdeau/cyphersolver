@@ -44,3 +44,27 @@ back (`dropped_weak.json`). `key_leads.json` holds 25 key entries (not merged an
   the BL facet `ssim` is ignored, use `f[collection_area_ssi][]`; NGMCP `allNGMCP:*term*` works but indexes titles only (cipher,
   cypher, code, secret, gudha, guptalipi, ankalipi: 0).
 - **Prior art:** DECODE was checked only against the local dump of 19 Sept 2026; Tomokiyo's and Lasry's lists only by name grep.
+
+## Follow-up: GLOBALISE text screen of the VOC letters (Brice Dudout, issue #2805, 19 Dec 2026)
+
+Recorded here by the round-18 intake (20 Dec 2026); not rerun.
+
+- Brice Dudout downloaded the CC0 GLOBALISE transcriptions of VOC 1.04.02 (doi 10.34894/K7IVEW, 3.2 GB, inv. 1053-4454
+  and 7527-11024) and searched them for `cijffer/cyfer/ontcijfer/gecijfer/in cijffer/met cijffer/dechiffr`, long number
+  runs and HTR failure pages. Most hits are noise: `cijfferletters` are Arabic numerals (bookkeeping), `Van Cijffert` is a
+  person, `schrijven en cijfferen` is arithmetic teaching. Long number runs (e.g. inv. 4374 ff. 205-209) are tables.
+- New mention (added to `key_leads.json`): inv. 1291 ff. 91 and 1150, and inv. 1294 f. 1730 (Coromandel, 1670s): a French
+  letter from the Director (Baron) to the Viceroy of Goa, intercepted by the Moors, with an appendix "in Caracters"
+  deciphered by the Dutch under-merchant Herbert de Jager; the deciphered copy is announced as enclosed. The cipher is
+  not in the neighbouring folios checked (inv. 1291 ff. 1154, 1156; inv. 1294 f. 1735); enclosure no. 15 ("getranslateert
+  frans advijs") not located. Not a catalogue lead: no ciphertext seen.
+- inv. 1722 f. 13 (Ceylon, 1706): the table of contents lists La Nerolle's letter to Governor Simons "in cijffer
+  geschreven" and translated into French (inventory pp. 1048-1051); page not located. This is the La Nerolle key lead
+  above (inv. 8595, 8921, 8922); the reference is added to it, not made a new lead.
+- inv. 1079 (1623) is already covered by `targets/vocbatavia/letters/1623_1634`.
+- Image URL template (no account): `https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@N/file/NL-HaNA_1.04.02_N_NNNN`.
+- Negative coverage of the same issue (ANOM C13 A 44-46, C2 80-98, C4 10-13; BnF fr. 15573 views 41-241, sign ciphers
+  with period decipherment already used in `mayenne1586c2` / `matignon1586c3`, ff. 103v-104r not re-found) is in
+  `research/COVERAGE.md`; the negative search for a clear of the Pondichéry letter of 11 Nov 1759 is in
+  `targets/pondichery1759/NOTES.md`.
+- Credit: GLOBALISE for the HTR transcriptions (CC0); Brice Dudout, with Claude agents.

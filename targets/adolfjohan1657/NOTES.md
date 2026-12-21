@@ -21,11 +21,11 @@ Both dispatches use the Royal Swedish Chancery **`+37/+28` homophonic alphabet**
 
 Comparing `targets/adolfjohan1657/key.tsv` with `targets/kock1655/key.tsv` across all 79 shared numeric codes shows agreement on 77 active letter cells and **2 directly attested conflicting cells**, plus a systematic difference in the null band:
 
-1. **`27`: `i` in `kock1655` vs. `NULL` in `adolfjohan1657` (11 word-boundary occurrences in Elbing 1657):**
+1. **`27`: `i` in `kock1655` vs. `NULL` in `adolfjohan1657` (10 word-boundary occurrences in Elbing 1657; recounted from the transcription at the round-18 claims review, 20 Dec 2026):**
    - `A12` `schwirigkeit [27] halben`, `A30` `wedter [27] nicht`, `A33` `konig [27] casimirus`, `A37` `[109 24] bromberg [27]`, `A42` `custrin [27]`, `A43` `pommern [27]`, `A45` `wirdt [27]`, `A56` `die [27] moscowiter`, `A57` `[27] dergleichen`, `A58` `also [27]`. Reading `27=i` produces garbled non-words at every single occurrence.
-2. **`109`: `ö` in `kock1655` vs. `NULL` in `adolfjohan1657` (10 word-boundary occurrences across both dispatches):**
+2. **`109`: `ö` in `kock1655` vs. `NULL` in `adolfjohan1657` (9 word-boundary occurrences across both dispatches: 5 in Elbing, 4 in Marienburg; recounted 20 Dec 2026):**
    - `A32` `[109] pleitner`, `A34` `der [109] zu`, `A37` `[109 24] bromberg`, `A39` `oder [109]`, `A61` `schweden [109]`, `B12` `tractaten [109] einzulassen [109]`, `B24b` `nister [119 109] isola`, `B24c` `des seinen [109] durch`. Actual `ö` in `adolfjohan1657` is encoded by `40` (`könig`, `göritz`, `österreich`) and `77` (`österreichis`), never `109`.
-3. **Inter-band gap nulls (`21–29` and `51–59`):** `adolfjohan1657` deploys 13 distinct codes inside `21–29` and `51–59` actively as single/double word-separating nulls, whereas `kock1655` restricts nulls to `1–3` and `110+` (`110–2092`).
+3. **Inter-band gap nulls (`21–29` and `51–59`):** `adolfjohan1657` deploys all 18 codes inside `21–29` and `51–59` actively as single/double word-separating nulls, whereas `kock1655` restricts nulls to `1–3` and `110+` (`110–2092`).
 
 Earlier letters in `E 1329` itself show the operational evolution of Adolf Johan's key: May 1657 (`00109–00112`, with contemporary `Translat`) uses leading-zero vowel codes (`01–010`) and century markers (`200/300/800`); August 1657 (`00130–00133`, with `Translat`) transitions to the pure `1–108` `+37/+28` alphabet; November 1657 & April 1658 (bare, solved here) add single/double gap nulls; January 1659 (`E 1330`) adds 3-code guard-null brackets.
 

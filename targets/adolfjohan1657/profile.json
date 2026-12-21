@@ -76,7 +76,7 @@
   "types": [
    "homophonic"
   ],
-  "summary": "Royal Swedish Chancery +37/+28 homophonic letter alphabet of 80 active codes across bands 4–20, 31–50, 63–87, 91–108, interspersed with single- and double-code inter-band gap nulls (1–3, 21–29, 51–59, 109–112, 119). Sibling variant of targets/kock1655/key.tsv: agrees on 77 of 79 shared numeric codes but differs directly on two attested cells (27=NULL vs. kock1655 27=i across 11 Elbing word-boundary positions; 109=NULL vs. kock1655 109=ö across 10 Elbing/Marienburg word-boundary positions, with actual ö at 40 and 77) and deploys inter-band gap nulls 21–29 and 51–59 actively.",
+  "summary": "Royal Swedish Chancery +37/+28 homophonic letter alphabet of 80 active codes across bands 4–20, 31–50, 63–87, 91–108, interspersed with single- and double-code inter-band gap nulls (1–3, 21–29, 51–59, 109–112, 119). Sibling variant of targets/kock1655/key.tsv: agrees on 77 of 79 shared numeric codes but differs directly on two attested cells (27=NULL vs. kock1655 27=i across 10 Elbing word-boundary positions; 109=NULL vs. kock1655 109=ö across 9 Elbing/Marienburg word-boundary positions, with actual ö at 40 and 77) and deploys inter-band gap nulls 21–29 and 51–59 actively.",
   "symbol_kind": "digits",
   "distinct_symbols": 94,
   "diacritics": {
@@ -140,9 +140,10 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2683, AI agent review): the two cells that differ from kock1655 (27, 109) checked against main's key; verify_replay.py rerun (1114/1114 tokens, ledger 136/144); Escalation lines key-rebuild (n/a) and retry added; grade B reading_review recorded on both texts.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-20", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1114 tokens, 94 types, de-1640s order 4: reading -2.143 per letter; random keys -6.233 (z 8.8); key annealed onto shuffled ciphertext best -3.434 (mean -3.461, z 34.7); annealer on the real text -2.76. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-20", "model": "de-1640s", "file": "validation.tsv", "tokens": 1114, "types": 94, "tokens_per_type": 11.85, "score": -2.143, "nulls": {"random keys": {"n": 200, "mean": -6.233, "sd": 0.467, "max": -5.184, "z": 8.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.461, "sd": 0.038, "max": -3.434, "z": 34.7, "p": 0.1429}}, "power": -2.76, "verdict": "pass", "notes": "claimed per-occurrence score -2.143; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.76"}, 
   "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
@@ -156,10 +157,7 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "136 of 144 cipher words read across both dispatches (94.4%, tabulated in word_ledger.tsv and verified by verify_replay.py): 101/101 (100.0%, 0 holes) in Dispatch A (Elbing 6/16 Nov 1657) and 35/43 (81.4%, 8 physical torn-margin lacunae on image 00294) in Dispatch B (Marienburg 15/25 Apr 1658); 1,114/1,114 (100.00%) intact tokens decoded.",
   "first_break": true,
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "credits": [
    {
     "who": "kvant",
