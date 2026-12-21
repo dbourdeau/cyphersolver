@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
   "target": "figaro1878mdg",
-  "title": "M. D. G. cipher notice in Le Figaro, 1878-11-09 (catalogue 5713)",
+  "title": "Le Figaro M. D. G. / G. D. M. personal notices series (1878-1879, 3 notices: cat. 5711, 5713, 5834)",
   "documents": [
+    {
+      "id": "5711",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1878-09-28, classified notices, M. D. G.; Müller crop 18780928-MDG.jpg",
+      "year": 1878,
+      "date": "1878-09-28",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers (18780928-MDG.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 26,
+        "unit": "symbols",
+        "file": "notices/5711/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18780928-MDG.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
     {
       "id": "5713",
       "read": "read",
@@ -21,11 +47,37 @@
       "length": {
         "tokens": 61,
         "unit": "symbols",
-        "file": "transcription.txt"
+        "file": "notices/5713/transcription.txt"
       },
       "transcription": {
         "by": "mixed",
         "source": "Transcribed from Didier Müller Gallica crop 18781109-MDG.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "5834",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1879-05-10, classified notices, G. D. M.; Müller crop 18790510-GDM.jpg",
+      "year": 1879,
+      "date": "1879-05-10",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers (18790510-GDM.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 66,
+        "unit": "symbols",
+        "file": "notices/5834/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18790510-GDM.jpg (see sources.tsv).",
         "image_quality": "good"
       }
     }
@@ -134,6 +186,19 @@
     ],
     "texts": [
       {
+        "doc": "5711",
+        "language": "fr",
+        "state": "read",
+        "summary": "Cruel disappointment, my beloved rose.",
+        "read_share": 0.8,
+        "cipher_words": 5,
+        "holes": 1,
+        "transcription": "notices/5711/transcription.txt",
+        "decryption": "notices/5711/decryption.txt",
+        "reading": "notices/5711/reading.md",
+        "translation": "notices/5711/translation.md"
+      },
+      {
         "doc": "5713",
         "language": "fr",
         "state": "read",
@@ -141,21 +206,32 @@
         "read_share": 0.9333,
         "cipher_words": 15,
         "holes": 1,
-        "transcription": [
-          "transcription.txt"
-        ],
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md"
+        "transcription": "notices/5713/transcription.txt",
+        "decryption": "notices/5713/decryption.txt",
+        "reading": "notices/5713/reading.md",
+        "translation": "notices/5713/translation.md"
+      },
+      {
+        "doc": "5834",
+        "language": "fr",
+        "state": "read",
+        "summary": "Heartbroken; I long [mtar], are you [ursane] in Smyrna? I am writing to you poste restante. Love me and do not despair.",
+        "read_share": 0.882353,
+        "cipher_words": 17,
+        "holes": 2,
+        "transcription": "notices/5834/transcription.txt",
+        "decryption": "notices/5834/decryption.txt",
+        "reading": "notices/5834/reading.md",
+        "translation": "notices/5834/translation.md"
       }
     ],
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9333,
+    "fraction_read": 0.8919,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "14 of 15 words exact in replay.tsv (1 marked slip: m[a]lade; all 61 tokens reproduced); graded read under the Figaro short-text rule (at most 2 holes on a short notice).",
+    "fraction_read_source": "Replay across 3 notices: 33/37 words exact or i/y (89.2%), 4 marked slips/abbreviations (at most 2 holes per notice under the Figaro short-text rule).",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
