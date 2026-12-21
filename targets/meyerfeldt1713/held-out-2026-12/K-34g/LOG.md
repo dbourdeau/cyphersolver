@@ -1,0 +1,9 @@
+# LOG — mesure K, page 34g, 3e mesure (agent de mesure)
+
+- 2026-12-21T17:30:12Z — Étape 0 : toutes les sommes du gel OK (GEL .sha256 ; PREREG-K3 ; 15 lignes du gel dont clair_K, avenant, brutes, prétraitées, mesure_I.py, key.tsv, decode.py, K_34g-34.jpg, 4 pass*.txt ; chemins « (scratchpad)/ » = /private/tmp/claude-501/s/129075132856/scratchpad/meyerfeldt-blind/). Prétraité identique au brut (cmp) pour A et B ; aucun `|` seul. Aucun écart. Note : AGENTS.md cite une skill /Users/bdudout/.codex/skills/brice-cyber-expertise/SKILL.md, introuvable (dossier absent) ; sans effet sur la mesure.
+- 2026-12-21T17:30:12Z — Étape 1 : mode d'emploi relu (K2 : `python3 -I -B gel/mesure_I.py key.tsv clair_K.txt gel/pretraite/K_33d_lecteurX.pretraite.txt > RESULTAT-brut-X.txt`, graines dans l'outil SEED_TABLES=1713070101, SEED_SHUFFLE=1713070102, 200+200). Reproduit dans run_K3.sh (entrées 34g ; clair_K.txt lu à son emplacement inchangé ../mesure-K-33d-2e-tentative/). INPUTS.sha256 écrit avant lancement.
+- 2026-12-21T17:30:17Z — AVANT mesure A
+- 2026-12-21T17:30:18Z — APRÈS mesure A (rc voir ci-dessous) ; AVANT mesure B
+- 2026-12-21T17:30:19Z — APRÈS mesure B. Une exécution par lecteur, aucune relance.
+- 2026-12-21T17:30:29Z — Étape 3 descriptif post hoc lancé (après verdict)
+- 2026-12-21T17:31:12Z — Verdict officiel (critère PREREG-K3) : A S=0,8891, meilleur témoin 0,2971, seuil 0,5971 : critère ATTEINT ; B S=0,8559, meilleur témoin 0,2969, seuil 0,5969 : critère ATTEINT. Alignement : positions 499 à 952 sur 1349 (suite directe de 33d, 0-498). Descriptif post hoc : descriptif/ (premier lancement de variantes_K3.py échoué pour chemin de clé mal formé dans la ligne de commande, relancé avec le bon chemin ; mesure officielle non concernée). Un rm tapé par erreur a été bloqué par le système, sans effet ; descriptif/err.txt (vide) laissé en place. Aucun mv, aucun réseau, aucun fichier existant modifié.
