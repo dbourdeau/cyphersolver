@@ -73,3 +73,10 @@ af658936c7b228f27a0b6b5abe377524093ac3ba3758809ba5ee24cb3b8e21c9  18820405.jpg
 - **Catalogue 6171** (`1883-03-27`, DJA family): filed under `comparisons/6171/` (6 marked expansions/slips, exceeding the short-text 2-hole rule).
 - Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830327.jpg` (`SHA-256: 975c8c0f5ccba82f665bd71632b6d01b7a629a011c439aae55af993b550ed4d1`).
 - Reading: *[Partirai] sans [trêve] mardi [N][D][H] mille [baisers].*
+
+### Additional N. D. J. / heading-2 comma-modified siblings (`comparisons/{5732,8289,8290}/`)
+| Cat. | Date | Header | Didier Müller crop (SHA-256) | Control (0/5,000) | Reading |
+|---|---|---|---|---|---|
+| `#8289` | 1879-06-03 | `N. D. J.` | `18790603-NDJ.jpg` (`4913d7c45197f040…`) | z = 4.26 | *Partie bien triste ; écris à {Cambrai}, rue {Saint} {Jean}, [mardi] et [vendredi]. Je t'adore.* |
+| `#8290` | 1879-06-06 | `N. D. J.` | `18790606-NDJ.jpg` (`e3c05e1097e88c20…`) | z = 4.62 | *Rien ; bien fou vous [aimerai] ainsi que [m'oubliez].* (resolves `9 6,86 1,` = `b[ien] fou v[ous]`) |
+| `#5732` | 1882-04-07 | `2` | `18820407-2.jpg` (`4a2f276970597b27…`) | z = 5.33 | *Ma petite femme, t'adore et [couvre] ; [retard] fin, [aimée], pardon, baisers.* (`7,53`=pin misprint for `6,53`=fin) |
