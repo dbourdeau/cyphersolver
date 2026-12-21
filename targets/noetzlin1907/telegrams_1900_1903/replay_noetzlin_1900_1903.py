@@ -139,7 +139,7 @@ def main() -> int:
     )
     ap.add_argument(
         "--key",
-        default=os.path.join(here, "..", "noetzlin1907", "key_1908.tsv"),
+        default=os.path.join(here, "..", "key_1908.tsv"),
         help="Path to targets/noetzlin1907/key_1908.tsv",
     )
     args = ap.parse_args()

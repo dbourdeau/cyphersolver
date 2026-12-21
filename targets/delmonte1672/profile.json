@@ -240,6 +240,12 @@
    "kind": "verification",
    "what": "f. 113 run 4 read on the image by Brice Dudout with the blind shape sheet DM1-1912 (control right; the sheet was built by an agent, the reading of the image was his): 5 5 4 7, as transcribed; a copyist's slip, xe restored from f. 110 run 2",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2963, AI agent review): nulls 3, 80-82, 84-88 and 83 = start of chapter checked against key.tsv; NOTES 55 47 doubt line given a comma for the semicolon so the writeup check reads its checked: field again; outcome.human_check removed (sheet DM1-1912 was built by an agent and checks 4 digits with 1 control: neither human_check nor sign_check by the schema; it stays in NOTES and the 19 Dec step).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -384,13 +390,6 @@
     "blocker": "workable"
    }
   ],
-  "key_evidence": "The key is a table of the time kept in the same collection (H 258 t. 10 f. 261r, with the alphabetical nomenclator f. 259r), transcribed from the table alone and not fitted to these letters; every nomenclator code in the letters is followed by a null from the table's own null set (3, 80-82, 84-88). The pre-registered lexical test on the blind transcription failed on its level (0.505 < 0.567) and passed on its margin (+0.31 over 200 permuted tables).",
-  "human_check": {
-   "date": "2026-12-19",
-   "by": "Brice Dudout",
-   "passage": "f. 113, run 4 (55 47, Bruxelles): one digit per question with shape options on the blind sheet DM1-1912, control digit right",
-   "result": "confirmed",
-   "note": "He read 5 5 4 7, as transcribed; the copy really has 55 47 (a copyist's slip), so the hole stays and xe is restored from f. 110 run 2. The sheet was built by an agent; the reading of the image was his. One run, four digits, one control."
-  }
+  "key_evidence": "The key is a table of the time kept in the same collection (H 258 t. 10 f. 261r, with the alphabetical nomenclator f. 259r), transcribed from the table alone and not fitted to these letters; every nomenclator code in the letters is followed by a null from the table's own null set (3, 80-82, 84-88). The pre-registered lexical test on the blind transcription failed on its level (0.505 < 0.567) and passed on its margin (+0.31 over 200 permuted tables)."
  }
 }

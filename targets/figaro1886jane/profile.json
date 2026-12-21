@@ -105,6 +105,12 @@
       "date": "2026-12-21",
       "what": "Consolidated shared homophonic numerical key table and verified mechanical replay across both notices (229/229 tokens).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2939, AI agent review): checked both notices against the replay (56/62 words, 229/229 units); blocker of the six legible single-letter slips changed from illegible to too-short; Status kept as no write-up; reading reviews recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -145,6 +151,7 @@
     "texts": [
       {
         "doc": "5939",
+        "reading_review": {"grade": "B", "by": "PR review of #2939 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Every number of both notices checked against Müller's crops; coherent French love notices under one homophonic table; six single-letter slips marked; epans (élans?) kept literally with a doubts line."},
         "language": "fr",
         "state": "read in part",
         "summary": "Je t'aime et vis dans ta pensé[e], mon cœur saigne et souf[f]re de notre séparation à perpétuité. Guéris-toi, sera consolati[o]n à 1925. — Jane.",
@@ -160,6 +167,7 @@
       },
       {
         "doc": "5941",
+        "reading_review": {"grade": "B", "by": "PR review of #2939 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Every number of both notices checked against Müller's crops; coherent French love notices under one homophonic table; six single-letter slips marked; epans (élans?) kept literally with a doubts line."},
         "language": "fr",
         "state": "read in part",
         "summary": "Le format de ce journal ne peut suf[f]ire à envelop[p]er les élans [épans] de mon cœur, les baisers, les cares[s]es, tous les sentiments de mon amour que j'envoie [à l']Hôtel de Genève à M. A. — Jane.",
@@ -190,32 +198,32 @@
     "gaps": [
       {
         "item": "5939 L02 [pensee]",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Author/compositor omitted second e in pense (pensée)."
       },
       {
         "item": "5939 L02 [souffre]",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Single f printed in soufre (souffre)."
       },
       {
         "item": "5939 L04 consolati[o]n",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Author/compositor omitted o in consolatina (consolation à)."
       },
       {
         "item": "5941 L02 [suff] ire",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Single f printed in sufire (suffire)."
       },
       {
         "item": "5941 L03 [opper]",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Single p printed in enveloper (envelopper)."
       },
       {
         "item": "5941 L04 [caress] es",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "Single s printed in careses (caresses)."
       }
     ]

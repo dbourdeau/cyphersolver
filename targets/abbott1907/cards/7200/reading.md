@@ -5,6 +5,8 @@ Clear English framing: header *G. H. Thursday.* and footer *May 2nd 1907.* (post
 # @L01: My Own Dearest I
 # @L02: cant say I am
 # @L03: in favour with
-# @L04: {Tea} {trips} L. K.
+# @L04: [..] [..] L. K.
 # @L05: from your L.
 # @L06: Girl.
+
+L04 w1-w2: read Tea trips (Ufb usjqt); Pavuk reads Qb. usvtu. = Pa. trust. A second reading, counted as two holes.

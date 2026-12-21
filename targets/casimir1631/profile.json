@@ -389,10 +389,16 @@
         "beam/DP decoding"
       ],
       "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2909, AI agent review): verify_replay.py passes (K5 manifest 7/7, Rosetta 5/5, 5349 12/13); fraction 12 of 541 added up; target-level outcome.class kept at not read (5349 is read in part as a document); the two restored transcription caveats made a paragraph; grade B reading_review recorded on 5349.",
+      "result": "worked"
     }
   ],
   "outcome": {"validation": {"date": "2026-12-21", "verdict": "not applicable", "notes": "Polyphonic two-digit key: the pre-registered held-out test of frozen Key K5 (verification/MESURE-K5-0104-0107.out) is the validation and ended OVERALL VERDICT: FAIL (combined S_seg 0.792 vs 0.85 bar; 17th-c LM Viterbi passed both languages and 0104R French passed S_seg 0.917). Six of seven dispatches remain decoded, not read; only catalogue 5349 (12/13 cipher words, Rosetta-attested) is read in part."}, 
-    "class": "read in part",
+    "class": "not read",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
     "method_basis": "Polyphonic 24-code letter table and 64 nomenclator codes recovered from two contemporary glossed Doublets in R0002222 (5 March 1632 German, Dudout; 20 February 1632 French, Kvant). Catalogue 5349 is strictly read in part (12/13 = 92.3% cipher words from Rosetta-attested values; 1 open code 393). Pre-registered blind held-out test of frozen Key K5 on fresh 0104R+0107R passed both 17th-c LM Viterbi tests (z=+5.1 Fr, z=+5.0 De) and French 0104R S_seg=0.917, but failed the combined 0.85 S_seg bar at 0.792; the six longer dispatches stay decoded, not read.",
@@ -503,7 +509,13 @@
         "state": "read in part",
         "cipher_words": 13,
         "holes": 1,
-        "summary": "Three-line cipher postscript warning Gustav II Adolf that [393] is rumored to be taking possession of the Archbishopric of Bremen (12/13 cipher words = 92.3% strictly read from 0305 + 0220 Rosetta-attested values; 1 open code 393)."
+        "summary": "Three-line cipher postscript warning Gustav II Adolf that [393] is rumored to be taking possession of the Archbishopric of Bremen (12/13 cipher words = 92.3% strictly read from 0305 + 0220 Rosetta-attested values; 1 open code 393).",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2909 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "13 cipher words of the 12 March 1632 postscript; each value attested in the glossed pairs of 5 March and 20 February 1632 (word_ledger_5349.tsv), 364 and 842 from the Rosetta nomenclator, 393 open. The German is loose but builds the sentence. Polyphonic table: short text, read in part only; the target stays in progress (K5 held-out test FAIL). verify_replay passes."
+        }
       },
       {
         "doc": "0104R",

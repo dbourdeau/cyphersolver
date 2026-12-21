@@ -1,10 +1,10 @@
 # Le Figaro, L. C. 15
 
-Status: read in part (34/80 words = 42.5% exact in replay across 9 notices; 310/315 units exact; 1880 notices are heavily abbreviated expansions).
+Status: no write-up (read in part from existing decipherment; 34/80 words exact in replay, 310/315 units)
 
 The two September 1879 messages repeat BIEN T’ADORE. The spacing is editorial. This is the earlier system, separate from the second key in issue #2039. The edited reading follows Daniel Navarro Leiva for 5370. The literal table follows Reinhard.
 
-9 notices, 34 of 80 words exact in replay (310/315 units exact) cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+9 notices, 34 of 80 cipher words exact in the replay (310/315 units). Each bracketed word counts as a hole, except the `M.B.` signature initials, which the replay counts as read (9 words; 25/80 if they are counted as holes). The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Read continuous letters and digits under Reinhard’s first LC15 table. Both 0 and o can represent S. Both 5 and y give M here.
 
@@ -24,12 +24,15 @@ Catalogue | Print | Prior work | Sure words | Reading
 
 - too-short: 5859 mais → [Vais].
 - too-short: 5861 lettes → lett[r]es, mais → [Vais].
+- open-codes: 1880 notices (5569, 5570, 5571, 5572, 5573, 5578). Abbreviated telegraphic French words (7-10 marked expansions per notice) exceed the short-text 2-hole rule.
+- open-codes: 5865 w13 (dgm0 = unes) and 3 slips. Unidentified referent unes plus [revenu], [baise], [tristement].
 
 ## Escalation
 
 - [x] print and known-keys. Compared the Gallica crops with the published transcriptions and reapplied the tables.
 - [x] siblings. Compared recurring groups in the published series where available.
 - [n/a] clear-pages. These are short newspaper notices.
+- [x] print and known-keys: Reinhard's 1880 readings compared.
 
 ## Reproduction
 
@@ -46,6 +49,13 @@ Crop SHA-256
 ~~~
 8c25f6de76a4b9c4a07c5c6611f866d18e9041de8be10a5b636553396d61a377  18790917-LC15.jpg
 a7caba8b6787151dc798af5b40addc3075a65a8a536bd55634112b043de64018  18790924-LC15.jpg
+eb419fd461fdcc120d731a3baf1a33904ef263cb9a66d59e6b00800e503106d5  18791007-LC15.jpg
+84f28122a9e371707fa02ba44b6730f608f35de5acc960fdf2bed41fcf004ac4  18800905-LC15.jpg
+00c42c47ae13883475f1e78281d2c999a291dd57bfcb80beae15a48d83ad9bb7  18800912-LC15.jpg
+cb164054933c7e3d1bac1edca702669184084158e85345e35df645d7e51df65f  18800919-LC15.jpg
+50c42b5c7df8e41b44efd89e0a1c41075d766936f812b7b119bdbe7d49664a3b  18800926-LC15.jpg
+874f77f7dd3d386890c8fdad14870a80f6ec5073686bc210324e988babeb66fb  18801003-LC15.jpg
+1f1cd758fbb9632367ac123ccdaf1fa4d25b61aef9202933f70b6b29c8fcea6f  18801026-LC15.jpg
 ~~~
 
 ## Related notices

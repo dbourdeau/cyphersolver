@@ -96,12 +96,18 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2970, AI agent review): method set to read from existing decipherment (key and reading published by Navarro Leiva); agp1p7 role set to transcription; the aureleindicia credit dropped (no line for this notice found in CATALOGUE.md or transcriptions.tsv at 06406c39); sibling 6138 listed as a gap; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read",
     "key": "recovered",
-    "method": "read with known key",
+    "method": "read from existing decipherment",
     "method_basis": "Caesar shift (-5 decryption / +5 encryption) on the 25-letter French alphabet omitting W, enciphering the geographic rendezvous locations inside an abbreviated French personal notice headed FFCC.",
     "contribution": [
       "transcription"
@@ -118,14 +124,9 @@
         "note": "Catalogued #6140 in cyphersolver."
       },
       {
-        "who": "aureleindicia",
-        "role": "key or decipherment used",
-        "note": "Catalogue entry and series reference in figaro-cryptogrammes."
-      },
-      {
         "who": "daniel-navarro-leiva",
         "role": "prior solution",
-        "note": "Parallel proposed reading on record in Dani-Navarr0/Ciphers."
+        "note": "Published the FFCC key and the reading (Solved/Le Figaro/1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md, Dani-Navarr0/Ciphers at commit 96bc407f)."
       },
       {
         "who": "didier-muller",
@@ -139,7 +140,7 @@
       },
       {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-21",
         "note": "Independent visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))."
       }
@@ -147,6 +148,7 @@
     "texts": [
       {
         "doc": "6140",
+        "reading_review": {"grade": "A", "by": "PR review of #2970 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Decryption reads as two French place names, Rarécourt and Clermont-en-Argonne (Meuse); every letter exact; agrees with Navarro Leiva."},
         "language": "fr",
         "state": "read",
         "summary": "Rarécourt, Clermont-en-Argonne. [Framing clear text: Sad without news of you. Thought does not leave you. Free the 18th. Paris. ... Tendresses.]",
@@ -166,6 +168,13 @@
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "All 4/4 enciphered words (26/26 letters) reproduced exactly under key.tsv with 0% unmarked differences.",
+    "gaps": [
+      {
+        "item": "6138 (1898-05-12), the FFCC sibling with the same key in Navarro Leiva's FFCC family",
+        "blocker": "not-attempted",
+        "detail": "Not yet in the folder; the key is published and shared, so no permutation test is needed to add it."
+      }
+    ],
     "first_break": false,
     "validation": {
       "date": "2026-12-21",

@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770621-LABUNOW.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770621-LABUNOW.jpg).",
         "image_quality": "good"
       }
     }
@@ -94,6 +94,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2932, AI agent review): count corrected to 13 of 14 cipher words (the printed 1 is an open code in the replay), stray ).jpg. removed from the transcription source, NOTES print line corrected, Status no write-up added, reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -137,10 +143,12 @@
     "texts": [
       {
         "doc": "5624",
+        "reading_review": {"grade": "A", "by": "PR review of #2932 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Every letter decodes to correct Polish under the printed MA-GE-RO-LI-PU-TY pair-swap key; the printed digit 1 (for l -> i) is transcribed as printed and left as an open code; same as Navarro Leiva's reading."},
         "language": "pl",
         "state": "read",
         "summary": "I send my dearest little wife and little children a warm kiss each; I have sent you six letters.",
-        "read_share": 0.9333,
+        "read_share": 0.9286,
+        "floor_used": true,
         "cipher_words": 14,
         "holes": 1,
         "transcription": [
@@ -154,10 +162,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9333,
+    "fraction_read": 0.9286,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "14 of 15 words exact (1 marked compositor slip: printed digit 1 for l -> [i]; 84/85 letters exact); graded read under the Figaro short-text rule.",
+    "fraction_read_source": "13 of 14 cipher words exact; the printed digit `1` (for `l` -> i) is an open code in the replay; 84 of 85 letters; graded read under the Figaro short-text rule.",
     "first_break": false,
     "validation": {
       "date": "2026-12-20",

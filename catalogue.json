@@ -8516,7 +8516,10 @@
     "duplicates": "known.py 'Johan Casimir': catalogue 453 and Scandinavia/Riksarkivet sweep files only; the word 'duplett' means a duplicate of a letter whose original may sit elsewhere in 757/36, not searched.",
     "verdict": "open"
    },
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "The primary witness of this finance report is Riksarkivet, Skrivelser till Gustav II Adolf, R0002222 image 0107R; it is in targets/casimir1631 as document \"453\" (Viktor Kvant, PR #2909): blind transcription and a decode with the frozen key K5 in a pre-registered held-out test that failed overall (combined S_seg 0.792 against 0.85); decoded, not read (0 of 63 cipher words read).",
+   "open": "All of it: a chancery nomenclator (Kanslichiffer, SE/RA/202/1) or glossed copies outside R0002222; the duplicate SE/RA/757/36/II/48 itself not scanned.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 456,
@@ -12462,10 +12465,10 @@
     "verdict": "open"
    },
    "repository": "an",
-   "outcome": "attempted, open: 1,186 of 1,624 cipher words sure (73.0%) with a merged key (Dudout, issue #2819)",
-   "known": "Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions) the letter reads 1,186 of 1,624 cipher words sure (73.0%), 369 probable, 33 restored, 36 unresolved; no person has read it as sentences. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.",
-   "open": "36 unresolved words and 19 single-source values; the merged key not measured (earlier held-out tests spent); a blind re-reading by a reader who has not seen the text; a second Vallière dispatch of 1766-68; an image check of the doubtful groups. Asked of him: the transcription, merged key with the 27 decisions and word table as a pull request into targets/valliere1767/ (text only).",
-   "as_of": "2026-12-20"
+   "outcome": "attempted, open: decoded, not read; 1,302 of 1,629 cipher words sure (79.9%), 1,554 with probable (95.4%), with a merged key (Brice Dudout, PR #2927; targets/valliere1767)",
+   "known": "Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.",
+   "open": "36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 544,
@@ -129237,8 +129240,8 @@
      "href": "https://doi.org/10.5281/zenodo.25401238"
     }
    ],
-   "known": "The authors transcribe the two groups as onsuedeebil and uedeebile. They identify separate cipher-table corrections for the table at f. 59r, which account for much of the rest of the leaf. 18 Dec 2026: Joshua Wicoff (Zenodo 10.5281/zenodo.25401238, CC BY 4.0; issue #2755) identifies both strings, read backwards, as overlapping pieces of Virgil, Eclogue 1.6 in the spelling 'Melibee deus nobis'; checked by the round-18 review: the reversed line contains both strings exactly, onsuedeebil and uedeebile, overlapping. He proposes that the verse ordered the alphabets of the 200 tables of Urb. lat. 948/949; that table analysis is not published and not checked. 20 Dec 2026: Joshua Wicoff (dataset 'How Virgil's first Eclogue fits the Urbino tables' v1.0, CC BY 4.0, issue #2943) reconstructs the rule that ordered the 200 tables. The heading gives a passage of Ecl. 1.6; it is reversed and used as a columnar key on a narrowing fill of the alphabet. Exact on all 22 letters at 161 of 200 tables in both copies (170 in 948, 165 in 949); the best other Eclogue line gives 8. Reproduced by the round-19 review, with a control of 300 letter shuffles (at most 27 with any start) and the first rows of ff. 1r, 72r and 69r checked on the scans. The two f. 101v strings are the reversed key passages for the tables ALM (f. 84v) and AML (f. 59r, the replacement order).",
-   "open": "Parisi 2025 (Koinè 7, p. 199) not yet checked for the same finding; four large misses (tables 13, 84, 142, 151) unexplained; target folder and page not yet built.",
+   "known": "The authors transcribe the two groups as onsuedeebil and uedeebile. They identify separate cipher-table corrections for the table at f. 59r, which account for much of the rest of the leaf. 18 Dec 2026: Joshua Wicoff (Zenodo 10.5281/zenodo.25401238, CC BY 4.0; issue #2755) identifies both strings, read backwards, as overlapping pieces of Virgil, Eclogue 1.6 in the spelling 'Melibee deus nobis'; checked by the round-18 review: the reversed line contains both strings exactly, onsuedeebil and uedeebile, overlapping. He proposes that the verse ordered the alphabets of the 200 tables of Urb. lat. 948/949; that table analysis is not published and not checked. 20 Dec 2026: Joshua Wicoff (dataset 'How Virgil's first Eclogue fits the Urbino tables' v1.0, CC BY 4.0, issue #2943) reconstructs the rule that ordered the 200 tables. The heading gives a passage of Ecl. 1.6; it is reversed and used as a columnar key on a narrowing fill of the alphabet. Exact on all 22 letters at 161 of 200 tables in both copies (170 in 948, 165 in 949); the best other Eclogue line gives 8. Reproduced by the round-19 review, with a control of 300 letter shuffles (at most 27 with any start) and the first rows of ff. 1r, 72r and 69r checked on the scans. The two f. 101v strings are the reversed key passages for the tables ALM (f. 84v) and AML (f. 59r, the replacement order). Parisi 2025 (Koinè 7, pp. 195-200) leaves the f. 101v strings undeciphered and does not propose the rule (checked 21 Dec 2026).",
+   "open": "Target folder and page not yet built. Of the 39 tables that miss, four large misses (13, 84, 142, 151) are explained by Wicoff (#2943, 21 Dec 2026) as one displaced or inserted column, from the scribes' correction marks (13 checked on 948 f. 7r; 84 tentative). Scores left unadjusted.",
    "vetting": {
     "date": "2026-12-06",
     "by": "dbourdeau, Codex archival research",
@@ -212298,18 +212301,21 @@
      "edition": "The earlier distinct July ciphers on pp.4–5 and 9–12 have matched copies on pp.6 and 13. No equivalent October text or reading was found in the 35-page file.",
      "literature": "Exact searches by sender, date and archive reference found no matching public reading."
     },
-    "key_check": "No matching key and full clear text located in the folder.",
-    "duplicates": "The earlier distinct July ciphers on pp.4–5 and 9–12 have matched copies on pp.6 and 13. No equivalent October text or reading was found in the 35-page file.",
+    "key_check": "Rows 1-3 of the table (F-G-U) were in the folder: the 6 July 1920 telegram on p. 4 (Mexico DF, to Obregón, about Elizondo) carries a contemporary interlinear decipherment using row 1 = F ('su intervencion'), and rows 2-3 are shared with huerta1920's T-G-U-Z. Row 4 (P) is new from this telegram (Lance Skarada, issue #2951; checked by the round-20 review, 21 Dec 2026). No clear text of the October telegram itself was found in the 35-page file.",
+    "duplicates": "The earlier July ciphers on pp. 4-5 and 9-12 (matched copies on pp. 6 and 13) share the table, at least row 1 (F); they are siblings, not distinct systems. No equivalent October text or reading was found in the 35-page file.",
     "searches": [
      {
       "query": "Manuel García Vigil → Álvaro Obregón 1920-10-09 telegrama cifrado FAPECFT 2768 28–29",
       "result": "Exact facsimile checked. No equivalent public plaintext or current catalogue target located."
      }
-    ]
+    ],
+    "key_held": "Rows 1-3 (F-G-U) were in the same UNM file 2768, p. 4 (6 July 1920), with a contemporary interlinear decipherment; row 4 (P) is new from 5520."
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "21 Dec 2026: Lance Skarada (issue #2951; lskarada/code-breaking publications/obregon_5520_garcia_vigil_1920, commit ad6b0f1; with Antigravity (Gemini)) reads both cipher blocks with a four-row shifted numeric table, rows 01-26/27-52/53-78/79-99 starting at F, G, U, P, recovered by an exhaustive search of the ciphertext (he reports no use of the July witnesses): 'le recuerd[o] lo que me tiene ofrecido respecto al Gral [El]izondo; tengo en mi poder documentos comprobatorios de su intervencion oficial en las elecciones de diputados al C[ongreso] de la Unión en favor de nuestros enemigos'. The round-20 review reproduced the decode letter for letter and checked block 2 lines 1-5 on p. 28. Rows 2-3 are shared with huerta1920's T-G-U-Z; row 1 = F is confirmed by the contemporary decipherment of the 6 July 1920 telegram on p. 4. Read in part: 4 telegraph slips (inter{v}encion, {o}ficial, {l}as, di{p}utados) and 2 lost digits count as holes, about 30-32 of 36 cipher words exact.",
+   "open": "The 4 telegraph slips and 2 lost digits (only copy); target folder garciavigil1920 not yet built (waits for the maintainers' go-ahead). Optional: the July telegrams pp. 4-6 and 9-13 under F-G-U, to say which rows they use."
   },
   {
    "id": 5522,
@@ -215004,8 +215010,8 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "Compared, not read, in targets/figaro1881dja/comparisons/README.md (the comparison names this notice). Prior proposals on record, pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked): Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 55; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1883 N. D. J. family/Lundi 22.3.1880 - 18800322.md, section Solution; the file exists). No reading is adopted here.",
-   "open": "The notice stays open with the reservations in the comparison."
+   "known": "Read from existing decipherment in targets/figaro1881dja/notices/5565/ (Feng-Yi (Hamilton) Wang, PR #2955): M'aimes-tu [bien] ? Moi je suis tout à fait fou de ma D. J. A.; 11 of 12 words, one expansion (b = bien). Agrees with Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 55) and Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1883 N. D. J. family/Lundi 22.3.1880 - 18800322.md).",
+   "open": "The expansion b = [bien] only."
   },
   {
    "id": 5566,
@@ -217039,7 +217045,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read from existing decipherment in targets/figaro1888aug12 (plain Caesar under the rubric 97; transcription and replay by Feng-Yi (Hamilton) Wang, PR #2933). Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Dimanche 12.8.1888 - 18880812-97.md) (full) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 391) (partial)."
   },
   {
    "id": 5598,
@@ -218988,7 +218995,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1877-1879 VTA family/Samedi 1.9.1877 - 18770901-VTA.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1877vta/comparisons/5627/ (crop hash checked; Feng-Yi (Hamilton) Wang, PR #2937). Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1877-1879 VTA family/Samedi 1.9.1877 - 18770901-VTA.md) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 309), both credited in the comparison's sources.tsv.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -226068,7 +226075,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Mardi 18.3.1879 - 18790318.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1879table47/comparisons/5821/ (transcription checked against Müller's crop; Feng-Yi (Hamilton) Wang, PR #2936). Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Mardi 18.3.1879 - 18790318.md) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 315), both credited in the comparison's sources.tsv.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -229586,7 +229593,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1889 CHERY family/Vendredi 8.11.1889 - 18891108-CHERY.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1889chery/comparisons/5888/ (crop hash checked; Feng-Yi (Hamilton) Wang, PR #2967): Ta lettre m'affole, mais je ne peux t'aimer davantage; me [retrouveras] [t'idolâtrant]. Ne doute pas de moi, t'adore. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1889 CHERY family/Vendredi 8.11.1889 - 18891108-CHERY.md) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 396), both credited there.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -230318,7 +230325,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Jeudi 6.6.1889 - 18890606-2F.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1879table47/comparisons/5905/ (transcription checked against Müller's crop; Feng-Yi (Hamilton) Wang, PR #2936). Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Jeudi 6.6.1889 - 18890606-2F.md) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 395), both credited in the comparison's sources.tsv.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -233087,7 +233094,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Mardi 25.1.1887 - 18870125-2.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1879table47/comparisons/5949/ (transcription checked against Müller's crop; Feng-Yi (Hamilton) Wang, PR #2936). Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1889 47 and 2 F. family/Mardi 25.1.1887 - 18870125-2.md) and Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 386), both credited in the comparison's sources.tsv.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -242002,7 +242009,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review."
   },
   {
    "id": 6089,
@@ -242148,7 +242156,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review."
   },
   {
    "id": 6093,
@@ -243540,7 +243549,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review."
   },
   {
    "id": 6113,
@@ -245265,8 +245275,8 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "Cipher spans read by Daniel Navarro Leiva (Solved/Le Figaro/1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md at commit 96bc407f, Dani-Navarr0/Ciphers): Caesar +5 on the 25-letter alphabet without W, giving RARECOURT CLERMONT EN ARGONNE; the abbreviated clear text stays as printed. The method was re-run here on his transcribed cipher letters and gives the same words (15 Dec 2026); the notice's image was not compared. Raised in issue #2466, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked).",
-   "open": "The clear abbreviations and whether the transcribed cipher letters match the print; not checked against the image here."
+   "known": "Cipher spans read by Daniel Navarro Leiva (Solved/Le Figaro/1898 FFCC family/Samedi 3.9.1898 - 18980903-FFCC.md at commit 96bc407f, Dani-Navarr0/Ciphers): Caesar +5 on the 25-letter alphabet without W, giving RARECOURT CLERMONT EN ARGONNE. Read from existing decipherment in targets/figaro1898ffcc; the transcription was checked against Müller's crop 18980903-FFCC.jpg (Feng-Yi (Hamilton) Wang, PR #2970). Raised in issue #2466, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked).",
+   "open": "The clear abbreviations of the framing text; the sibling 6138 (12 May 1898, same key) is not yet in the folder."
   },
   {
    "id": 6141,
@@ -310380,7 +310390,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). His notes give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review."
   },
   {
    "id": 7217,
@@ -384244,7 +384255,7 @@
    "region": "France",
    "period": "1801-1900",
    "source": "Bibliothèque nationale de France, Gallica, newspaper clipping indexed by Didier Müller",
-   "folio_note": "Seven letter groups with a final lquh, also seen on 1 July. Group locator (tentative) jlbqhd/oclgf.",
+   "folio_note": "Seven letter groups with a final luqh, also seen on 1 July. Group locator (tentative) jlbqhd/oclgf.",
    "cls": "C",
    "status": "Müller lists 18820601-5 without a reading. No decipherment for the alphabetic groups was located in the sources checked.",
    "why": "Compare lquh and nphcqh in the Berami clipping of 12 October 1881. The shared strings suggest a link. The earlier notices headed 5 use different conventions.",
@@ -492978,7 +492989,9 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (foliaces grillees aiguille dynamite petrissent argile declorees fulminique ceinture boulingrin magdaleon debrutiez halali fulminique). The November 1901 Noetzlin decoder (CEHM 218504) pairs Magdaleon with vous. No other exact code word of the September message was located on that sheet. The later pairing is unconfirmed here."
-   }
+   },
+   "known": "21 Dec 2026: Vincent Johansson (issue #2944, PR #2961) applied the 1908 decode lists of noetzlin1907 (key_1908.tsv, the same codebook, 1900-1908) to this telegram (25 Sept 1900, CDLIV.2a.1900.8.17322): 14 of 17 code words matched (8 code, 1 plain, 2 clear French, 3 stems), 3 open, among them halali. Over the four telegrams 31 of 54 tokens are exact entries of key_1908.tsv (reproduced by Brice Dudout and by the round-20 review), 43 of 54 with stems and the slip. Decoded in part, not read: the key is an AI transcription of the 1908 lists (0.799 blind agreement on a sample) and five stem values rest on single attestations. Files in targets/noetzlin1907/telegrams_1900_1903/.",
+   "open": "Decoded in part, not read: the open code words have no value in the 1908 lists; the stems and the key itself want a human check of the list pages."
   },
   {
    "id": 10767,
@@ -493418,7 +493431,9 @@
      }
     ],
     "key_held": "The 1901 decoder has vous in the clear column opposite Magdaleon. It does not decode the neighboring words accoler or beable."
-   }
+   },
+   "known": "21 Dec 2026: Vincent Johansson (issue #2944, PR #2961) applied the 1908 decode lists of noetzlin1907 (key_1908.tsv, the same codebook, 1900-1908) to this telegram (15 Dec 1903, CDLIV.2a.1903.11.129): 3 of 5 matched (1 code, 1 plain, 1 stem), 2 open (accoler, beable). Over the four telegrams 31 of 54 tokens are exact entries of key_1908.tsv (reproduced by Brice Dudout and by the round-20 review), 43 of 54 with stems and the slip. Decoded in part, not read: the key is an AI transcription of the 1908 lists (0.799 blind agreement on a sample) and five stem values rest on single attestations. Files in targets/noetzlin1907/telegrams_1900_1903/.",
+   "open": "Decoded in part, not read: the open code words have no value in the 1908 lists; the stems and the key itself want a human check of the list pages."
   },
   {
    "id": 10774,
@@ -493543,7 +493558,9 @@
      }
     ],
     "key_held": "No exact input for the four opening words in the November 1901 decoder. The January 1903 annotated message gives no direct value for Ganelon or cerveau."
-   }
+   },
+   "known": "21 Dec 2026: Vincent Johansson (issue #2944, PR #2961) applied the 1908 decode lists of noetzlin1907 (key_1908.tsv, the same codebook, 1900-1908) to this telegram (17 Dec 1903, CDLIV.2a.1903.11.130): 15 of 20 matched (8 code, 5 plain, 1 clear French, 1 stem), 5 open, among them ours and ovine (bracketed as numbers). Over the four telegrams 31 of 54 tokens are exact entries of key_1908.tsv (reproduced by Brice Dudout and by the round-20 review), 43 of 54 with stems and the slip. Decoded in part, not read: the key is an AI transcription of the 1908 lists (0.799 blind agreement on a sample) and five stem values rest on single attestations. Files in targets/noetzlin1907/telegrams_1900_1903/.",
+   "open": "Decoded in part, not read: the open code words have no value in the 1908 lists; the stems and the key itself want a human check of the list pages."
   },
   {
    "id": 10775,
@@ -493656,7 +493673,9 @@
      }
     ],
     "key_held": "The 1901 decoder lacks the three quoted words. The annotated cable of January 1903 contains chevaler. Its form differs from the apparent chevaliez here, so no value has been transferred."
-   }
+   },
+   "known": "21 Dec 2026: Vincent Johansson (issue #2944, PR #2961) applied the 1908 decode lists of noetzlin1907 (key_1908.tsv, the same codebook, 1900-1908) to this telegram (19 Dec 1903, CDLIV.2a.1903.11.131): 11 of 12 matched (5 code, 1 plain, 2 clear French, 2 stems, 1 copy slip carapacon for caparacon), 1 open (pekin). Over the four telegrams 31 of 54 tokens are exact entries of key_1908.tsv (reproduced by Brice Dudout and by the round-20 review), 43 of 54 with stems and the slip. Decoded in part, not read: the key is an AI transcription of the 1908 lists (0.799 blind agreement on a sample) and five stem values rest on single attestations. Files in targets/noetzlin1907/telegrams_1900_1903/.",
+   "open": "Decoded in part, not read: the open code words have no value in the 1908 lists; the stems and the key itself want a human check of the list pages."
   },
   {
    "id": 10776,
@@ -528020,10 +528039,10 @@
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
    "repository": "bncf",
-   "outcome": "attempted, open: no key (Dudout, issue #2794; targets/martelli1496); sibling key material in the same file untried",
-   "known": "targets/martelli1496: pass B sign transcription of c. 62r, 811 signs (658 training, 153 held out on L12-L15, never decoded), 36 types, IC 0.049 (Brice Dudout with Claude agents, issue #2794, 19 Dec 2026); a second transcription by Claude Fable 5.2 agrees at 0.942 on the training lines. Negative: homophonic annealing (about 116 restarts, solver calibrated at 94% on a Florentine 1513 plaintext), nulls and doubled-letter signs, the key sheets of Ginori Conti 29.114.a (incl. the c. 14r 'Nihil importantes' signs), cribs from the clear sister letters cc. 61r and 63r.",
-   "open": "All of it. Key material now known in the same file, untried: c. 64r (lead 11353, late Oct 1496, its cipher block written out in plaintext below in a second hand) and c. 54r (lead 11351, glosses); first check that they use the c. 62r sign set, then build on the training lines and measure once on L12-L15. Siblings cc. 49r (11350) and 60r (11352).",
-   "as_of": "2026-12-20"
+   "outcome": "attempted, open: decoded, not read; key recovered from adjacent plaintext (decipherment of the time on c. 64r, glosses on c. 54r), one pre-registered held-out test passed on c. 62r; 50% of cipher words strict, 73% with probable and restored (Brice Dudout, PR #2926; targets/martelli1496)",
+   "known": "targets/martelli1496 (Brice Dudout with Claude agents, issue #2794 and PR #2926): pass B sign transcription of c. 62r (811 signs); key rebuilt from the block of c. 64r (lead 11353) deciphered below in a second hand and the glosses of c. 54r (lead 11351); the five leaves use the same sign set. Pre-registered held-out test on L12-L15 (frozen/cle64r/MESURE-H-2112.txt): S_H 0.6463 against best witness 0.3224, gate 0.5577, replayed from the frozen 20,620-word lexicon. Of 36 held-out words 28 sure, 32 with the probable ones. Earlier negative attempts (annealing, the 29.114.a key sheets, cribs from cc. 61r/63r) are in the folder.",
+   "open": "c. 62r under 95% of the cipher giving sense (50% strict / 73% with probable and restored words); a second transcription and reading; no printed edition of the Martelli-Bonsi letters searched. Leads 11351 and 11353 stay leads (key sources, unvetted).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11298,
@@ -528981,7 +529000,11 @@
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
     "key_held": "Ginori Conti 29.91.e c. 64r: contemporary decipherment of a cipher block in the same sign set."
-   }
+   },
+   "outcome": "attempted, open: decoded in part, not read, with the martelli1496 key (Brice Dudout, PR #2926; targets/martelli1496/c49r/)",
+   "known": "Same sign set as catalogue 11297 (checked by eye 21 Dec 2026); decoded with the key recovered from c. 64r and c. 54r: decodes in part (\"secreto\", \"molto\"). Not read. targets/martelli1496.",
+   "open": "Second transcription and reading (workable).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11352,
@@ -529064,7 +529087,11 @@
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)",
     "key_held": "Ginori Conti 29.91.e c. 64r: contemporary decipherment of a cipher block in the same sign set."
-   }
+   },
+   "outcome": "attempted, open: decoded in part, not read, with the martelli1496 key (Brice Dudout, PR #2926; targets/martelli1496/c60r/)",
+   "known": "Same sign set as catalogue 11297 (checked by eye 21 Dec 2026); decoded with the key recovered from c. 64r and c. 54r: decodes in part (\"e venuto\", \"volentieri\"). Not read. targets/martelli1496.",
+   "open": "Second transcription and reading (workable).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11355,
@@ -529221,7 +529248,11 @@
     }
    ],
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "outcome": "contemporary translation found: deciphered at the time on f. 69r of the same volume (the secretary's decipherment of ff. 68v and 70r); our decode is decoded, not read (Brice Dudout, PR #2925; targets/aubeterre1584)",
+   "known": "f. 69r of fr. 15568 is the decipherment of the time of the cipher of f. 68v and f. 70r, in a secretary hand (found 21 Dec 2026; the first version of targets/aubeterre1584 had taken it for clear text). Brice Dudout with Claude agents (PR #2925) decoded ff. 68v and 70r with Tomokiyo's table, the period glosses of f. 68v ll. 15-17 and the sister letter fr. 15566 f. 74v; two pre-registered held-out tests, neither validated (v2: 0.612 against best shuffled key 0.330). The decode follows f. 69r word for word on f. 68v ll. 4-12 and f. 70r, apart from single signs; ll. 13-18 diverge. Second blind transcription by Claude Fable 5.2 (texts/transcription_fable.tsv).",
+   "open": "f. 68v ll. 13-18 (l. 18 and the glossed/struck lines differ between the two transcriptions); signs B8, 7zE, EQ, a, the 4 for \"Mais\", f; f. 70r l. 3; Tomokiyo's source letter fr. 15567 ff. 71-72 not re-read; a reader other than the author.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11375,

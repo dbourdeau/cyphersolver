@@ -1,10 +1,10 @@
 # `noetzlin1900_1903` — Catalogue `10764`, `10773–10775` + 1901 `CLAVE.` (`CDLIV.2a.1901.11.24246`)
 
-Status: **decoded in part, not read.** The contemporary 1908 decode-list key from [`targets/noetzlin1907/key_1908.tsv`](../noetzlin1907/key_1908.tsv) (`2,857` normalized entries, SHA-256 `eb8c7c01099a916ffbe38621447312e399059cfff1a2114d7001380fdb09b594`) is applied to four earlier Noetzlin–Limantour telegrams (1900 and 1903) and cross-checked against the 29 Nov 1901 `CLAVE.` sheet (`CDLIV.2a.1901.11.24246`).
+Status: **decoded in part, not read.** The contemporary 1908 decode-list key from [`targets/noetzlin1907/key_1908.tsv`](../key_1908.tsv) (`2,857` normalized entries, SHA-256 `eb8c7c01099a916ffbe38621447312e399059cfff1a2114d7001380fdb09b594`) is applied to four earlier Noetzlin–Limantour telegrams (1900 and 1903) and cross-checked against the 29 Nov 1901 `CLAVE.` sheet (`CDLIV.2a.1901.11.24246`).
 
 - **No copyrighted images included:** No CEHM-Carso scans (PNG/JPG/PDF) are committed here. Source image SHA-256 hashes are recorded below and in `noetzlin_1900_1903_verified.json` for independent verification.
-- **License:** All files in `targets/noetzlin1900_1903/` (`README.md`, `noetzlin_1900_1903_verified.json`, `replay_noetzlin_1900_1903.py`, `SHA256SUMS`) are released under this repository's **MIT License** (`LICENSE`).
-- **Relation to `targets/noetzlin1907/`:** This folder does not edit `targets/noetzlin1907/`. Maintainers may keep it standalone or fold it into `targets/noetzlin1907/` if preferred.
+- **License:** All files in `targets/noetzlin1907/telegrams_1900_1903/` (submitted as `targets/noetzlin1900_1903/`, PR #2961) (`README.md`, `noetzlin_1900_1903_verified.json`, `replay_noetzlin_1900_1903.py`, `SHA256SUMS`) are released under this repository's **MIT License** (`LICENSE`).
+- **Relation to `targets/noetzlin1907/`:** Submitted as a separate folder `targets/noetzlin1900_1903/` (PR #2961, issue #2944); the maintainers folded it into `targets/noetzlin1907/telegrams_1900_1903/` at the merge (review round 20, 21 Dec 2026), because these telegrams are read with the same key (one key, one entry). The replay's default key path was changed to `../key_1908.tsv` and SHA256SUMS refreshed for the two edited files.
 
 ## Attribution & Key Limits
 
@@ -79,13 +79,13 @@ Full breakdown across all **`N = 54`** body tokens (reclassifying `ne` as clear 
 
 ## Replay
 
-From the repository root (standard library only, defaults to `../noetzlin1907/key_1908.tsv`):
+From the repository root (standard library only, defaults to `../key_1908.tsv`):
 
 ```bash
-python3 targets/noetzlin1900_1903/replay_noetzlin_1900_1903.py
+python3 targets/noetzlin1907/telegrams_1900_1903/replay_noetzlin_1900_1903.py
 ```
 
-Or from inside `targets/noetzlin1900_1903/`:
+Or from inside `targets/noetzlin1907/telegrams_1900_1903/`:
 
 ```bash
 python3 replay_noetzlin_1900_1903.py

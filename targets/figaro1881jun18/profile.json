@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810618-83.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810618-83.jpg).",
         "image_quality": "good"
       }
     }
@@ -94,6 +94,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; 5686 count corrected to 15 of 16 words and the older o4c4 doubts line removed; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -137,10 +143,12 @@
     "texts": [
       {
         "doc": "5686",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent Italian under a one-to-one substitution; same as Navarro Leiva's reading; o4c4 is a printer's o for 0."},
         "language": "it",
         "state": "read",
         "summary": "Understood well, my adored Lucia. Always buy Figaro Saturday and Tuesday. I send you a kiss. T.",
-        "read_share": 0.9412,
+        "read_share": 0.9375,
+        "floor_used": true,
         "cipher_words": 16,
         "holes": 1,
         "transcription": [
@@ -154,10 +162,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9412,
+    "fraction_read": 0.9375,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "16 of 17 words exact in replay (1 marked slip: o for 0 in [b]ene); graded read under the Figaro short-text rule.",
+    "fraction_read_source": "15 of 16 words exact in replay (1 marked: o for 0 in [b]ene); graded read under the Figaro short-text rule.",
     "first_break": false,
     "validation": {
       "date": "2026-12-20",

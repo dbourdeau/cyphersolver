@@ -193,6 +193,12 @@
       "date": "2026-12-21",
       "what": "Mechanical Caesar -1 replay across all three cards (180 letters, 57/58 words read; 1 unresolved 3-letter group on 7204).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2941, AI agent review): 7204 L03 re-transcribed as the card shows (n l, the ampersand as clear text); the second readings Tea trips (7200) and L. K. (7204) counted as holes; replay rerun, 97/102 words; yef blocker set to too-short; Status no write-up pending a page decision; reading reviews recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -228,12 +234,14 @@
     "texts": [
       {
         "doc": "7200",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
         "language": "en",
         "state": "read",
-        "summary": "My Own Dearest, I cant say I am in favour with Tea trips. L. K. from your L. Girl.",
-        "read_share": 1.0,
+        "summary": "My Own Dearest, I cant say I am in favour with {Tea trips}. L. K. from your L. Girl.",
+        "read_share": 0.8947,
+        "floor_used": true,
         "cipher_words": 19,
-        "holes": 0,
+        "holes": 2,
         "transcription": [
           "cards/7200/transcription.txt"
         ],
@@ -243,6 +251,7 @@
       },
       {
         "doc": "7201",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
         "language": "en",
         "state": "read",
         "summary": "My Dearest, how strange we are both alike with this Interior. Thanks for yours. L. K. own L. Girl.",
@@ -258,6 +267,7 @@
       },
       {
         "doc": "7202",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
         "language": "en",
         "state": "read",
         "summary": "My Own Dearest, Many thanks for card. I only have this one to send. \"Hard Times.\" L. K. s from your own L. Girl.",
@@ -273,6 +283,7 @@
       },
       {
         "doc": "7203",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
         "language": "en",
         "state": "read",
         "summary": "My own Dearest, what a nice change to the usual this morning. Many thanks. L. K. from your own K. Girl.",
@@ -288,12 +299,13 @@
       },
       {
         "doc": "7204",
+        "reading_review": {"grade": "B", "by": "PR review of #2941 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Plain English love-card messages under Caesar -1; 7200 lines 1-2 and 7204 L03 checked on the 1024 px scans; 7200 L04 (Tea trips / Pa. trust) and 7204 N. & L. (read L. K.) are second readings counted as holes; 7204 yef open."},
         "language": "en",
         "state": "read in part",
-        "summary": "My Own D. K. Boy, very wet night {xde?}. My L. K. from your Own D. K. Girl.",
-        "read_share": 0.9444,
+        "summary": "My Own D. K. Boy, very wet night {xde?}. My {L. K.} from your Own D. K. Girl.",
+        "read_share": 0.8333,
         "cipher_words": 18,
-        "holes": 1,
+        "holes": 3,
         "transcription": [
           "cards/7204/transcription.txt"
         ],
@@ -305,15 +317,25 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9902,
+    "fraction_read": 0.951,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "101 of 102 cipher words exact in replay.tsv across 5 cards (1 unread group yef on 7204; 0 marked; 7204 is 17/18 = 94.4% below the 95% read bar).",
+    "fraction_read_source": "97 of 102 cipher words exact in replay.tsv across 5 cards (5 unread: yef on 7204, and the second readings Tea trips on 7200 and L. K. on 7204, counted as holes; 7200 is 17/19, read under the short-text floor; 7204 is 15/18 = 83.3%).",
     "gaps": [
       {
         "item": "7204 L03 w1 (yef -> xde)",
-        "blocker": "illegible",
+        "blocker": "too-short",
         "detail": "3-letter cursive group yields literal xde under Caesar -1; left unresolved in agreement with JOPPA5/hcsolve."
+      },
+      {
+        "item": "7200 L04 w1-w2 (Ufb usjqt)",
+        "blocker": "too-short",
+        "detail": "Second reading Tea trips against Pavuk's Pa. trust; counted as two holes."
+      },
+      {
+        "item": "7204 L03 w3-w4 (N. & L.)",
+        "blocker": "too-short",
+        "detail": "The card has N. & L.; the key gives M. K.; read L. K. by analogy with the sister cards; counted as two holes."
       }
     ],
     "first_break": false,

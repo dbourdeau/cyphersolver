@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790915-OR.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790915-OR.jpg).",
         "image_quality": "good"
       }
     }
@@ -93,6 +93,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; 5857 doubts, key-rebuild and Remaining gaps lines brought into line with z = p (six marked words, 62.5%); reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -136,6 +142,7 @@
     "texts": [
       {
         "doc": "5857",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent French under Caesar +9 with z = p; the z-for-r and 6-for-r compositor slips are marked."},
         "language": "fr",
         "state": "read in part",
         "summary": "Vous avez douté de moi ; venez mardi vers onze heures chez moi, rue Taitbout ; j'attendrai jusqu'à midi. Après j'irai chez vous... nous verrons mardi pour la dernière fois. Albert.",

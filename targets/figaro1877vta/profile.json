@@ -548,6 +548,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 330 tokens, 48 types, en-modern order 4: reading -2.492 per letter; random keys -6.594 (z 7.1); key annealed onto shuffled ciphertext best -3.15 (mean -3.235, z 11.9); annealer on the real text -3.056. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2937, AI agent review): checked the six added notices against the replay; Status kept as no write-up, count convention stated (150/183 replay, 141/183 per-notice), new slips listed under Remaining gaps with blocker too-short, 5626 set to read under the short-text floor, duplicate comparisons 5640 and 5644 dropped (README.md stands), Navarro Leiva and Reinhard credited on 5627, reading reviews recorded.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -596,7 +602,7 @@
   "fraction_read": 0.8197,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "150 of 183 cipher words exact in replay.tsv across 16 notices (33 marked editorial slips/abbreviations; 762/802 letters exact).",
+  "fraction_read_source": "16 notices, 150 of 183 cipher words exact in the replay (762/802 letters); 141/183 if every bracketed word is counted as a hole, as the per-notice entries do.",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -885,13 +891,15 @@
    },
    {
     "doc": "cat-5626",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'V. T. A.' notice, 1877-08-28 (cat. 5626)",
     "transcription": "notices/5626/transcription.txt",
     "decryption": "notices/5626/decryption.tsv",
     "reading": "notices/5626/reading.txt",
     "translation": "notices/5626/english.txt",
     "language": "en",
-    "state": "read in part",
+    "state": "read",
+    "floor_used": true,
     "cipher_words": 15,
     "holes": 1,
     "read_share": 0.933333,
@@ -899,6 +907,7 @@
    },
    {
     "doc": "cat-5631",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'V. T. A.' notice, 1877-10-03 (cat. 5631)",
     "transcription": "notices/5631/transcription.txt",
     "decryption": "notices/5631/decryption.tsv",
@@ -913,6 +922,7 @@
    },
    {
     "doc": "cat-5632",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'V. T. A.' notice, 1877-10-04 (cat. 5632)",
     "transcription": "notices/5632/transcription.txt",
     "decryption": "notices/5632/decryption.tsv",
@@ -927,6 +937,7 @@
    },
    {
     "doc": "cat-5637",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'V. T. A.' notice, 1877-10-17 (cat. 5637)",
     "transcription": "notices/5637/transcription.txt",
     "decryption": "notices/5637/decryption.tsv",
@@ -941,6 +952,7 @@
    },
    {
     "doc": "cat-5643",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'V. T. A.' notice, 1877-12-07 (cat. 5643)",
     "transcription": "notices/5643/transcription.txt",
     "decryption": "notices/5643/decryption.tsv",
@@ -955,6 +967,7 @@
    },
    {
     "doc": "cat-5803",
+    "reading_review": {"grade": "B", "by": "PR review of #2937 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent English/French under the V. T. A. tables in all six notices; crops hash-checked; marked compositor slips (fect, plusievrs, tound, trhee, wednescay); porkpise and I wish are conjectures; 5643's l for the second L kept as holes; 5803 agrees with Navarro Leiva's raw decryption."},
     "label": "Le Figaro 'Valentin.' notice, 1879-01-14 (cat. 5803)",
     "transcription": "notices/5803/transcription.txt",
     "decryption": "notices/5803/decryption.tsv",
@@ -971,7 +984,7 @@
   "gaps": [
    {
     "item": "5631, 5632, 5637, 5643, 5803 marked slips/abbreviations",
-    "blocker": "open-codes",
+    "blocker": "too-short",
     "detail": "Five added notices have >2 marked slips/abbreviations each (including 5643 l-for-second-L kept as holes without declaring extra polyphony)."
    }
   ]

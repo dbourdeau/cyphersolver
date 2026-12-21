@@ -186,10 +186,11 @@ Builds on Viktor Kvant's original transcriptions and polyphony hypothesis (issue
 
 ## Transcription doubts
 
-- none checked here: the transcriptions are his (two AI readers) and were not compared with the images in round 29; his own
-  notes flag 4/9 confusions and blotted digits on 94L L17, 100L, 151L L5, L8, L12, L13.
-- Dudout's blind transcriptions of the five dispatches (two per letter, four agents, 93% agreement) were arbitrated
-  mechanically (`transcriptions/heldout_arbitrated.txt`); the divergent groups were not checked on the images by a person.
+Two caveats from the earlier rounds. In round 29 nothing was checked here: the transcriptions are his (two AI readers)
+and were not compared with the images; his own notes flag 4/9 confusions and blotted digits on 94L L17, 100L, 151L L5,
+L8, L12, L13. Dudout's blind transcriptions of the five dispatches (two per letter, four agents, 93% agreement) were
+arbitrated mechanically (`transcriptions/heldout_arbitrated.txt`); the divergent groups were not checked on the images
+by a person.
 
 20 Dec 2026 update: all blind transcriptions of `0104R` and `453` (`0107R`) (`heldout_0104_0107_readerA.txt`, `readerB.txt`) were performed by two independent AI reader sessions with no key or repository access; full-resolution image checks of `00173R`, `00158`-`00160`, `00150R`, and `00100L` were also AI-assisted (no independent human-eye review yet).
 

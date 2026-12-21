@@ -1,10 +1,10 @@
 # Le Figaro, V. T. A.
 
-Status: read in part (150/183 words = 82.0% exact in replay across 16 notices; 762/802 letters exact).
+Status: no write-up (read in part from existing decipherment; 150/183 words exact in replay, 762/802 letters)
 
 The English notices contain short cipher passages, sometimes in French. In 5629 the cross at the end of the first group begins MARRIAGE. In 5636 the same sign ends the first part of AIMÉE.
 
-16 notices, 150 of 183 words exact in replay (762/802 letters) cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+16 notices, 150 of 183 cipher words exact in the replay (762/802 letters); 141/183 if every bracketed word is counted as a hole, as the per-notice entries do. The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Homophones include 7 and 8 for E. A cross is M. In the November variant u stands for K.
 
@@ -44,6 +44,11 @@ Catalogue | Print | Prior work | Sure words | Reading
 - too-short: 5642 mornisg → [morning].
 - too-short: 5645 growinh → [Growing], wou → [you].
 - too-short: 5726 deep → [Deep], im → [him].
+- too-short: 5631 porkpise → [Porkpise], agbin → [again], iealousy → [jealousy], csish → [I wish] (conjecture).
+- too-short: 5632 midfe → [middle], femoe → [femme], maintenbbh → [maintenant], touipvrs → [toujours].
+- too-short: 5637 deieuncr → [déjeuner], plusievrs → [plusieurs], iours → [jours], letete → [lettre], ie → [je], iattends → [j’attends].
+- too-short: 5643 the second L of a double L written l, and other slips: yuo → [You] x2, littre → [little], darline → [darling], alr → [all] x2, hearth → [heart], wilr → [will] x2, telr → [tell], shoptine → [shopping], wen → [when].
+- too-short: 5803 tound → [Found], trhee → [three], wednescay → [Wednesday].
 
 ## Escalation
 
@@ -99,7 +104,6 @@ e6c7eeeaec3fc68f4dc8f1be49210735870ce3ac2c575cbffe2c3e3c3f0b12d2  18771020-VTA.j
 - **5643**: The writer's habit of using `l` for the second `L` in double-L words is kept as marked holes (no extra polyphony declared), preserving the strict mechanical count (150/183).
 - **5803**: `a = s` is attested directly in the 1879-01-14 Valentin notice (matching Navarro Leiva's reading of `18790114-Valentin.jpg` as a variant homophone for `s` alongside the base VTA table).
 
-### Additional comparison notices (5627, 5644)
-- `5627` (1877-09-01, `comparisons/5627/`, 3/5 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770901-VTA.jpg (`SHA-256: ca793516692bfc1c8f4571923e67e0e183cf37d8cc66fb9aa09720de3b7ca29d`) — V. T. A. Write under cover of Mr Fernand [Colmant], Mont Sainte-[Geneviève].
-- `5644` (1877-12-20, `comparisons/5644/`, 16/21 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771220-VTA.jpg (`SHA-256: ccc576175f487096670cea7e17ced99e4ebe5e79f18fb4afd6ad81121d225bf1`) — V. T. A. [Chère] petite [folle], que notre amour ne te rende [pas] [malheureuse]...
-- `5640` (1877-11-06, `comparisons/5640/`): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18771106-VTA.jpg (`SHA-256: 5936e799a5fda2b69aed0403e0f9347c50f14b60b73d21102d437697dc2c08c0`) — V. T. A. Got Jack's answer and so, have written to him under false pretense to quieten your mind. Have you got letter sent in parcel yesterday and did you like your 'petite chose chérie'? Shirley Saturday.
+### Additional comparison notice (5627)
+- `5627` (1877-09-01, `comparisons/5627/`, 3/5 exact): https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770901-VTA.jpg (`SHA-256: ca793516692bfc1c8f4571923e67e0e183cf37d8cc66fb9aa09720de3b7ca29d`) — V. T. A. Write under cover of Mr Fernand [Colmant], Mont Sainte-[Geneviève]. Daniel Navarro Leiva and Reinhard published readings of it first (linked in `comparisons/5627/sources.tsv`).
+- 5640 and 5644 are compared in `comparisons/README.md`.

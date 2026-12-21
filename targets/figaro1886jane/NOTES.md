@@ -1,6 +1,6 @@
 # Jane cipher notices in Le Figaro, September 1886 (Catalogues #5939 and #5941)
 
-Status: read in part (56/62 words = 90.3% exact in replay; 3 marked single-letter slips per notice exceed the Figaro short-text rule of at most 2; 229/229 units reproduced).
+Status: no write-up (read in part from existing decipherment; 56/62 words = 90.3% exact in replay, 229/229 units; three marked single-letter slips per notice, over the Figaro short-text rule of two)
 
 ## Overview
 - **Documents**:
@@ -19,12 +19,12 @@ Status: read in part (56/62 words = 90.3% exact in replay; 3 marked single-lette
 - `2 25 17 4 18 4 18` (5941 L04–L05, `careses`) - read: `[caress] es`; checked: image, decode (single `s` in ciphertext for *caresses*).
 
 ## Remaining gaps
-- `5939 L02 [pensee]` — single `e` printed for *pensée* (blocker: illegible).
-- `5939 L02 [souffre]` — single `f` printed for *souffre* (blocker: illegible).
-- `5939 L04 consolati[o]n` — `o` omitted in *consolation* (blocker: illegible).
-- `5941 L02 [suff] ire` — single `f` printed for *suffire* (blocker: illegible).
-- `5941 L03 [opper]` — single `p` printed for *envelopper* (blocker: illegible).
-- `5941 L04 [caress] es` — single `s` printed for *caresses* (blocker: illegible).
+- `5939 L02 [pensee]` — single `e` printed for *pensée* (blocker: too-short).
+- `5939 L02 [souffre]` — single `f` printed for *souffre* (blocker: too-short).
+- `5939 L04 consolati[o]n` — `o` omitted in *consolation* (blocker: too-short).
+- `5941 L02 [suff] ire` — single `f` printed for *suffire* (blocker: too-short).
+- `5941 L03 [opper]` — single `p` printed for *envelopper* (blocker: too-short).
+- `5941 L04 [caress] es` — single `s` printed for *caresses* (blocker: too-short).
 
 ## Escalation
 - [x] siblings: Consolidated both September 1886 Jane notices (#5939 and #5941) into this folder.

@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801125-7.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18801125-7.jpg).",
         "image_quality": "good"
       }
     }
@@ -95,6 +95,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -138,6 +144,7 @@
     "texts": [
       {
         "doc": "5580",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent abbreviated French under a clean 25-letter Atbash; same as Navarro Leiva's reading."},
         "language": "fr",
         "state": "read",
         "summary": "Write only 1 line and very rarely; affectionately; [the paper] is not bought; thinking of you just as much. G. J. Leaving Monday. Never write a letter.",

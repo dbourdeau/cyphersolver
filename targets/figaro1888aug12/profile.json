@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880812-97.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1888/18880812-97.jpg).",
         "image_quality": "good"
       }
     }
@@ -95,6 +95,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -144,6 +150,7 @@
     "texts": [
       {
         "doc": "5597",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Abbreviated French under a plain Caesar shift; coherent as a telegraphic message; same key and raw text as Navarro Leiva."},
         "language": "fr",
         "state": "read",
         "summary": "Regret the gossip/chatter, have confidence, doing very well, if unwell say so, kissing you everywhere.",

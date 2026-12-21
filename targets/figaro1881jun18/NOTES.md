@@ -1,6 +1,6 @@
 # Notes on figaro1881jun18 (Le Figaro, 1881-06-18, Catalogue #5686)
 
-Status: read (fraction_read=0.9412; verified against Didier Müller Gallica crop).
+Status: read (fraction_read=0.9375; verified against Didier Müller Gallica crop).
 
 ## Summary
 
@@ -8,11 +8,10 @@ A three-line personal notice under rubric `83.` in *Le Figaro* (18 June 1881), c
 
 ## Transcription doubts
 - `o4c4` (word `bene`) - read: `[b]ene` (printer's slip: letter `o` printed for digit `0` = `b`, counted as a marked correction); checked: image, decode, Navarro Leiva.
-- `o4c4.` (Line 1 word 2, `Didier Müller Gallica crop`) - read: `bene` (typesetter `o` for `0`); checked: image, decode; prints lowercase letter `o` instead of digit `0` (whereas `f808hg.` = *sabato* and `0873g.` = *bacio* print digit `0`), both faithfully transcribed and mapped to `b` in `key.tsv`.
 
 ## Escalation
 - [x] siblings: Standalone Italian notice under rubric `83.`; all 16 words resolve internally without needing sibling notices.
-- [x] clear-pages: Every printed character across all three lines is sharp in `Didier Müller Gallica crop`.
+- [x] clear-pages: Every printed character across all three lines is sharp in the Didier Müller Gallica crop linked in sources.tsv.
 - [x] known-keys: Blind Italian simulated annealing recovered the entire key from ciphertext-only; matches the prior proposed reading by Daniel Navarro Leiva (`Samedi 18.6.1881 - 18810618-83.md`).
 - [x] print: Verified against Didier Müller's Gallica crop (`18810618-83.jpg`); documented the single `o`/`0` glyph variant in `o4c4`.
 - [x] key-rebuild: Built `key.tsv` from scratch directly from the Italian plaintext recovery and verified full mechanical replay.

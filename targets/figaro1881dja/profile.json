@@ -256,6 +256,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 187 tokens, 19 types, fr-modern order 4: reading -2.524 per letter; random keys -7.321 (z 6.1); key annealed onto shuffled ciphertext best -3.926 (mean -4.085, z 10.9); annealer on the real text -2.524. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 20 (PR #2955, AI agent review): 5565 checked against the replay (58/65 words for the folder); duplicate comparisons/6171 dropped (README.md has the better DJA-o reading); fraction_read and the notice count corrected; floor_used and the reading review recorded on 5565; Reinhard and Navarro Leiva credited.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -301,10 +307,10 @@
    "key confirms",
    "statistical test"
   ],
-  "fraction_read": 0.8769,
+  "fraction_read": 0.8923,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "57 of 65 cipher words exact across 6 notices (added cat. 5565: 11/12 exact, 1 marked abbreviation [bien]).",
+  "fraction_read_source": "58 of 65 cipher words exact in replay.tsv across 6 notices (added cat. 5565: 11/12, 1 marked abbreviation [bien]).",
   "key_file": "key.tsv",
   "key_evidence": "Published tables linked in NOTES.md. The key file lists only the signs encountered.",
   "provenance": "mixed",
@@ -468,10 +474,12 @@
    },
    {
     "doc": "5565",
+    "reading_review": {"grade": "B", "by": "PR review of #2955 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Decryption read as French sentences: M'aimes-tu [bien] ? Moi je suis tout à fait fou de ma D. J. A. One expansion (b = bien). Agrees with Reinhard and Navarro Leiva."},
     "language": "fr",
     "state": "read",
-    "summary": "M’aimes-tu [bien]? Moi je suis tout à fait fou de ma.",
+    "summary": "M’aimes-tu [bien]? Moi je suis tout à fait fou de ma D. J. A.",
     "read_share": 0.916667,
+    "floor_used": true,
     "cipher_words": 12,
     "holes": 1,
     "transcription": "notices/5565/transcription.txt",

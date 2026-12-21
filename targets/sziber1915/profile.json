@@ -147,6 +147,12 @@
       ],
       "what": "Ran 5,000 unbiased DP re-segmenting random key permutations against the Hungarian period lexicon (control.py): 0/5,000 exceedances.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2931, AI agent review): stray 1. in 7187 L07 written as an unread hole; replay rerun, 28/32 words; fraction_read, Status, the 7187 texts entry and Remaining gaps brought into line; L03 doubts entry corrected; reading reviews recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -155,10 +161,10 @@
     "method": "read from existing decipherment",
     "first_break": false,
     "key_evidence": "Shared Hungarian numeric-punctuation key (1=i, .1=u, :1=ű, 1.=a, 1'=á, 1:=e) verified sign-by-sign across both HCPortal 1172 (cat. 7187) and HCPortal 1173 (cat. 7188).",
-    "fraction_read": 0.9062,
+    "fraction_read": 0.875,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "29 of 32 cipher words exact in replay.tsv (3 marked slips/gaps across both cards).",
+    "fraction_read_source": "28 of 32 cipher words exact in replay.tsv (3 marked, 1 stray sign unread)",
     "verification": [
       "key confirms"
     ],
@@ -201,6 +207,7 @@
     "texts": [
       {
         "doc": "cat-7187",
+        "reading_review": {"grade": "B", "by": "PR review of #2931 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "7187 L02, L05, L07 checked sign by sign on the 3468 px master; coherent Hungarian; agrees with Pavuk's hcp-1172 except L05 (írjál); slips k[é]r, szere[t], se[n]ki marked, stray 1. in L07 and the two L09 signs under the trademark left open."},
         "label": "10-line Hungarian cipher message from Árpád ('Sz. A.') to Margitka Sziber, 2 November 1915",
         "transcription": "cards/7187/transcription.txt",
         "decryption": "cards/7187/decryption.txt",
@@ -209,14 +216,15 @@
         "language": "hu",
         "state": "read in part",
         "cipher_words": 26,
-        "holes": 3,
-        "read_share": 0.8846,
+        "holes": 4,
+        "read_share": 0.8462,
         "floor_used": false,
         "summary": "Árpád ('Sz. A.') addresses 'Kedves Margitkám', recalls asking on the postcard whether she loves him, urges her to always write with numbers too so that others cannot read it ('Te is írjál mindig számokkal, hogy ne tudják mások elolvasni!'), and closes 'Countless times I kiss you all' ('Számtalanszor cs[ók]ollak mindnyájatokat').",
-        "note": "20 of 25 physical line-words (18 of 22 rejoined Hungarian words) decode verbatim; 5 line-word holes come from {kártyá[j]án}, k[é]-rdeztem (split across L03-L04, only L03 half repaired), szere[t]-e (2 tokens in parse: szere[t] + e), and stamp-occluded cs[..]ollak."
+        "note": "22 of 26 cipher words exact in the replay; the 4 holes are the marked slips k[é]r (L03), szere[t]-e (L04), se[n]ki (L07) and the stray 1. before olvas- (L07, unread). The two L09 signs under the trademark in cs[ók]ollak are an open code, not counted."
       },
       {
         "doc": "cat-7188",
+        "reading_review": {"grade": "B", "by": "PR review of #2931 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "7187 L02, L05, L07 checked sign by sign on the 3468 px master; coherent Hungarian; agrees with Pavuk's hcp-1172 except L05 (írjál); slips k[é]r, szere[t], se[n]ki marked, stray 1. in L07 and the two L09 signs under the trademark left open."},
         "label": "Hungarian cipher salutation and signature on postcard to Margitka Sziber, 25 May 1916",
         "transcription": "cards/7188/transcription.txt",
         "decryption": "cards/7188/decryption.txt",

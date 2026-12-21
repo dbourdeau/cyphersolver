@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810701-ANONYME.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810701-ANONYME.jpg).",
         "image_quality": "good"
       }
     }
@@ -93,6 +93,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -136,6 +142,7 @@
     "texts": [
       {
         "doc": "5687",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent French under a one-to-one substitution with the writer's dropped final consonants."},
         "language": "fr",
         "state": "read",
         "summary": "Ne puis lutter avec vous, pas de réponses demandées, n'écris plus, mensonge toujours, adieu.",

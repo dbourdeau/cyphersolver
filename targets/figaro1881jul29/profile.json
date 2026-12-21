@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810729-TELLY.jpg).jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810729-TELLY.jpg).",
         "image_quality": "good"
       }
     }
@@ -94,6 +94,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; 5688 texts cipher_words set to the replay count of 21; reading review recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -137,11 +143,12 @@
     "texts": [
       {
         "doc": "5688",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Fully coherent French; the alternate-ends transposition gives every letter; same as Navarro Leiva apart from the sixth letter e."},
         "language": "fr",
         "state": "read",
         "summary": "That is wrong, [you] had promised to write, I adore you, write I beg you, or [I] bid you farewell, love you.",
         "read_share": 1.0,
-        "cipher_words": 17,
+        "cipher_words": 21,
         "holes": 0,
         "transcription": [
           "transcription.txt"

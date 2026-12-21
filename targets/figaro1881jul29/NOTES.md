@@ -9,11 +9,11 @@ A single uninterrupted 67-letter alphabetic cryptogram printed over two lines un
 ## Transcription doubts
 - `e` (6th letter of ciphertext) - read: `e` (confirmed on Didier Müller's crop; Navarro Leiva's ciphertext line prints `c`); checked: image, decode, Navarro Leiva.
 
-- None. All 67 printed letters are sharp in Didier Müller's Gallica crop (`Didier Müller Gallica crop`), and the outside-in transposition reproduces continuous, uncorrupted French from the opening capital `C` through the final `e`.
+- None. All 67 printed letters are sharp in Didier Müller's Gallica crop, and the outside-in transposition reproduces continuous, uncorrupted French from the opening capital `C` through the final `e`.
 
 ## Escalation
 - [x] siblings: Checked nearby 1881 *Le Figaro* notices; `TELLY.` is a standalone notice and does not require sibling material.
-- [x] clear-pages: Every letter on both lines is crisp and unobstructed in `Didier Müller Gallica crop`.
+- [x] clear-pages: Every letter on both lines is crisp and unobstructed in the Didier Müller Gallica crop linked in sources.tsv.
 - [x] known-keys: Transposition rule recovered directly from letter frequency (`IC = 0.0764`) and outside-in fold search; matches the prior proposed reading by Daniel Navarro Leiva (`Vendredi 29.7.1881 - 18810729-TELLY.md`).
 - [x] print: Verified against `18810729-TELLY.jpg`; no smudging or typesetter errors.
 - [x] key-rebuild: Reconstructed the exact 67-position outside-in permutation (`key.tsv`) and verified mechanical replay via `replay.py`.

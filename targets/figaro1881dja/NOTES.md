@@ -4,7 +4,7 @@ Status: no write-up (read from existing decipherment; see Sources)
 
 Compare 8,19062,17121 in 5734 and 6172. Both begin JE BRÛLE DE TE. The comma following 2 makes the L in BRÛLE.
 
-5 notices, 46 of 53 cipher words read. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
+6 notices, 58 of 65 cipher words exact in the replay. Each bracketed word counts as a hole. The short-text rule is applied to each notice separately. It allows up to two holes.
 
 Commas are part of some signs. Thus 8 gives O and 8, gives J. The published variants extend this to a semicolon or add o for R.
 
@@ -68,8 +68,6 @@ af658936c7b228f27a0b6b5abe377524093ac3ba3758809ba5ee24cb3b8e21c9  18820405.jpg
 - Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800322.jpg` (`SHA-256: 275406f034619298fd2e8ce4f229973ab1615dd2fb7892ff6d9476184226e7ea`; BnF Gallica `https://gallica.bnf.fr/ark:/12148/cb34355551z/date18800322`).
 - Extends `DJA` table with `6, = f` (attested twice: `6, n 5 2` = *fait*, `6, 8 6` = *fou*); 11 of 12 words exact, 1 marked abbreviation (`9` = `b` → `[bien]`).
 - Transcription doubt: `9` (5565 w3, `b`) - read: `[bien]`; checked: image, decode (single-letter abbreviation `b` for *bien*).
+- Prior readings: Reinhard ([CATALOGUE.md line 55](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L55)) and Daniel Navarro Leiva ([Lundi 22.3.1880 - 18800322.md](https://github.com/Dani-Navarr0/Ciphers/blob/96bc407fd2a5be3fe55d695d7d4d7f5a2a27b04e/Solved/Le%20Figaro/1879-1883%20N.%20D.%20J.%20family/Lundi%2022.3.1880%20-%2018800322.md)) read this notice first, with the same words; `6, = f` is already in their DJA table.
 
-### Comparison notice outside the reading claim
-- **Catalogue 6171** (`1883-03-27`, DJA family): filed under `comparisons/6171/` (6 marked expansions/slips, exceeding the short-text 2-hole rule).
-- Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830327.jpg` (`SHA-256: 975c8c0f5ccba82f665bd71632b6d01b7a629a011c439aae55af993b550ed4d1`).
-- Reading: *[Partirai] sans [trêve] mardi [N][D][H] mille [baisers].*
+6171 (1883-03-27) is compared in `comparisons/README.md` (Reinhard's DJA-o reading).
