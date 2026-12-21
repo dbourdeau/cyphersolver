@@ -1653,6 +1653,11 @@ PAGES = [
          blurb='Three lines of word-spaced sign cipher, with code numbers, in a clear letter of the chancellor Francesco Cappelli to Piero de\' Medici, dated at Celle on 1 August 1494 (Archivio di Stato di Firenze, Mediceo avanti il Principato XLIX 223, catalogue 2563). The alphabet was rebuilt from a contemporary interlinear decipherment of Cappelli\'s letter of 5 May 1494; an earlier table built from the August text alone failed its planned test and is not used. 16 of 20 cipher words read: strange things are heard from day to day of 29 (Dionigi) and 31 (Maestrino), and Piero is to clear the matter up from 30. Code 30 is open. By Andrew Beling with AI agents.',
          quote='&ldquo;cose strane&rdquo;',
          rights='Archivio di Stato di Firenze, Mediceo avanti il Principato XLIX 223, c. 362r (crop; reuse terms not checked); key and reading by Andrew Beling with AI agents'),
+    dict(slug='martelli1496', label='Martelli to Bonsi 1496', year='15 October 1496', footer_date='December 2026', y=1496.79, place='Rome', st='partial', stt='key from the ciphertext &middot; partial',
+         title='Carlo Martelli to Domenico Bonsi, Rome, 15 October 1496',
+         blurb='A letter from Rome to Domenico Bonsi, nearly all in a sign cipher without word division. The key was recovered from the ciphertext alone and then agreed with a decipherment written at the time under a sibling letter of the same file. 179 of 181 cipher words are read; two words and a few signs stay open, and no person has reviewed the reading.',
+         quote='pareua alli amici uostri di qua che uoi doue[ss]i tenere praticha s[e]greta a napoli &hellip; liuorno e perso',
+         rights='Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, via the BNCF Teca viewer'),
     dict(slug='siena18', label='Siena no. 18, Maximilian I 1496', year='November 1496', y=1496.87, place='Maximilian I (Pisa) &harr; the orators of Siena', st='solved', stt='key from the ciphertext',
          title='Siena no. 18: the League articles of Maximilian I',
          blurb='The articles Maximilian I put to the Sienese orators at Pisa in November 1496, subscribed by his secretary Niklas Ziegler, with every sensitive word in cipher (Concistoro 2308 fasc. 2 no. 18, DECODE R4806). The homophonic key was recovered from the ciphertext alone twice: here in September 2026 (87.1%), and independently by George Lasry with CTTS and Claude in October 2026, whose complete reading and dating the page gives; the two keys agree on 35 of his 38 letter signs. Siena to join the Holy League, lend the King 5,000 ducats and open war at Ponte a Valiano.',
@@ -5890,6 +5895,7 @@ IMAGES['kain1915'] = None
 IMAGES['hyde1818'] = None
 IMAGES['bensberg1908'] = None
 IMAGES['cappelli1494'] = None
+IMAGES['martelli1496'] = ('martelli1496_lead.jpg', 'Lines 10 to 15 of the cipher on c. 62r, with the clear words et come, et il piombo and et alla supp.ne between the runs of signs', 'Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 62r, crop, via the BNCF Teca viewer')
 IMAGES['chicherin1919caw6241'] = None
 IMAGES['claveenrique1927'] = None
 IMAGES['dederding1903'] = None

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "c62r",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Florence, BNCF, Ginori Conti 29.91.e, c. 62r-v (Manus 612825; Teca BNCF0003832102 seq. 123)",
    "date": "15 October 1496",
    "year": 1496,
@@ -17,20 +17,20 @@
     "location": [
      "none"
     ],
-    "source": "No decipherment on the leaf. Sister letter c. 64r of the same file has a plaintext of its own cipher block written below it (lead 11353), not yet compared."
+    "source": "No decipherment on the leaf. Sister letter c. 64r of the same file has the plaintext of its own cipher block written below it in a second hand; used as a test of the key, not as its source."
    },
    "length": {
-    "tokens": 811,
-    "distinct": 36,
+    "tokens": 799,
+    "distinct": 38,
     "unit": "symbols",
     "measured": true,
-    "file": "signs_training.txt"
+    "file": "validation.tsv"
    },
    "transcription": {
     "by": "mixed",
-    "source": "Pass B by Claude Opus 5.5 agents from the Teca image, corrected by a blind shape sheet (MT1-1912) answered by Brice Dudout (issue #2794); a second pass by Claude Fable 5.2 agrees at 0.942 on the training lines (not posted).",
+    "source": "Pass B by Claude Opus 5.5 agents from the Teca image, corrected by a blind shape sheet (MT1-1912) answered by Brice Dudout (issue #2794); a second pass by Claude Fable 5.2 agrees at 0.942 on the training lines (not posted). The reading uses the project's own transcription v6 (transcription_c62r.txt), made by Claude from deskewed 7x-9x colour strips, 20-21 Dec 2026.",
     "image_quality": "poor",
-    "notes": "1003 x 821 px, about 10 px per letter; the only size served. Length: 658 training signs (signs_training.txt) + 153 held-out signs (signs_heldout.txt), each measured with docs/_check_profile.py --measure --drop-first; 36 types over both (round-18 recount of the pass B block)."
+    "notes": "1003 x 821 px, about 10 px per letter; the only size served. Length: 658 training signs (signs_training.txt) + 153 held-out signs (signs_heldout.txt), each measured with docs/_check_profile.py --measure --drop-first; 36 types over both (round-18 recount of the pass B block). Project transcription: 799 signs with a value, 38 types (validation.tsv, struck-out runs left out); not blind from v4 on, with sense-led corrections."
    }
   }
  ],
@@ -38,34 +38,66 @@
   "types": [
    "homophonic"
   ],
-  "summary": "A letter cipher in Greek-looking signs, apparently with homophones and probably nulls (contributor's analysis); clear words between the cipher.",
+  "summary": "A homophonic letter substitution in about 40 Greek-looking signs, written without word division, with clear words and cover words between the cipher.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 36,
+  "distinct_symbols": 41,
   "diacritics": "unknown",
-  "homophones": "unknown",
-  "nomenclator": "unknown",
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 3,
+   "per_letter": {
+    "a": 3,
+    "b": 1,
+    "c": 2,
+    "d": 2,
+    "e": 3,
+    "f": 1,
+    "g": 1,
+    "h": 1,
+    "i": 2,
+    "l": 2,
+    "m": 2,
+    "n": 1,
+    "o": 3,
+    "p": 3,
+    "q": 1,
+    "r": 2,
+    "s": 1,
+    "t": 2,
+    "u": 2,
+    "z": 1
+   }
+  },
+  "nomenclator": {
+   "present": false
+  },
   "nulls": "unknown",
-  "key_order": "unknown"
+  "key_order": "unknown",
+  "word_division": "partial",
+  "notes": "Cover words stand in clear (supp.ne = papa, duo compartitori = Ferrando per c. 64r). One sign is a double t. Two word-initial signs have no value seen."
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
-   "used": false
+   "exists": "partial",
+   "where": "BNCF Ginori Conti 29.91.e c. 64r, a different letter of the same file: contemporary second-hand plaintext of its own cipher block, same key; no decipherment of c. 62r found.",
+   "found": "during attempt",
+   "used": true
   },
   "inputs": [
    "images",
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers).",
+  "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers). 20-21 Dec 2026: Daniel Bourdeau directed a Claude session (attach images, 'try to solve', 'push further', find and download siblings, relabel, test) and did not supply readings.",
   "models": [
    "Claude Opus 5.5 (Anthropic; contributor's agents)",
-   "Claude Fable 5.2 (Anthropic, via API; second transcription and statistics)"
+   "Claude Fable 5.2 (Anthropic, via API; second transcription and statistics)",
+   "Claude Fable 5.2, Claude Sonnet 5.5, Claude Opus 5.5 (Anthropic; Claude Code session of 20-21 Dec 2026)"
   ],
   "sessions": "unknown",
   "first_date": "2026-12-19",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -115,26 +147,220 @@
    "kind": "verification",
    "what": "Round-18 review recount of the pass B block: 658 training and 153 held-out signs, 36 types, IC 0.0485, F+cJeoo3 x3 (L05, L09, L16); aHiMq3 once (L18) and oHiMq3 once (L20). Sibling key material found by the 19 Dec Ginori Conti sweep (c. 64r deciphered below, c. 54r glossed) named as the next step.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Own transcription of c. 62r from the image into letter codes (v1-v3): 815 signs, 35 types, IC 0.0457. Made before the session knew of issue #2794.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "hill climbing",
+    "language-model scoring"
+   ],
+   "what": "Annealing and hill climbing on the it-cinquecento 5-gram model collapsed to runs of i; with a letter-frequency penalty and a triple-letter penalty, 320 restarts gave partly Italian text.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "solver",
+   "technique": [
+    "hill climbing",
+    "language-model scoring",
+    "beam/DP decoding"
+   ],
+   "what": "Word-segmentation score (143,907-word lexicon) added to the 5-gram score; twelve basins refined, ten reach the same key; first phrases (ducati trentacinque mila, dispensato dar la reina per donna, liuorno e perso). Used all lines, including L12-L15 held out in issue #2794.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Web search for a published reading of the letter: none found. Found the project's issue #2794 and the Ginori Conti sweep with the sibling leaves.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Fetched c. 49r, 54r, 60r, 64r from Teca (one size only) and read the second-hand plaintext of c. 64r; supp.ne stands for papa, duo compartitori for Ferrando.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "c. 62r transcribed again from deskewed 7x colour strips with shape codes (v4) and solved from random starts (240 hill climbs): same key, same phrases.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "sibling key",
+   "what": "c. 62r key applied unchanged to the short runs of c. 49r and c. 60r: 25% of letters in lexicon words against mean 2.5%, max 12% for 200 shuffled keys.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "what": "Corrections by sense on 9x strips (v5, v6): joined o-o = c, lambda capital = tt, epsilon = t, k = d, tau = e, n = g, psi = f; the recurring group reads Fabricio.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "15 cipher runs of c. 64r decoded with the key and compared with the contemporary plaintext below them: 13 agree, 2 differ in one sign (d read as the b sign). Not blind.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Key mapped to the pass B codes and applied to Brice Dudout's independent transcription: the same text line by line, differing only where pass B merges sign pairs.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 799 tokens, 38 types, it-cinquecento order 4: reading -2.253 per letter; random keys -4.73 (z 6.9); key annealed onto shuffled ciphertext best -3.024 (mean -3.054, z 39.2); annealer on the real text -2.263. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Claims review of the page and a reader's review of the reading by separate Claude agents: grade B; L04 parse corrected (the cover word, not Alfonso, dies without heirs); counts corrected to 171 of 185 words and 49 signs in L02; four of the 13 agreeing c. 64r runs rest on a reading of the second hand revised after the decode.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Second pass on 6x-9x crops: a q- or e-like sign with a 3-shaped curl below separated as double s (essendo, auesse, chalassi, adosso, douessi); the y-like sign as double n (Cholonna); line 2 read (sappiate chome essendo disfidapto da medice el re Ferando); segreta, adosso. Replay 166 exact, 13 marked, 2 unread of 181 words; validation rerun pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Second reader's review by a separate Claude agent: grade B, close to A; its d'oppinione (clear words of L15) and uedato (L20) adopted. Web search on the events: Ferdinand II of Naples died childless in autumn 1496 and Federico succeeded; the reported plan not found.",
+   "result": "partial"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "method": "not solved",
-  "method_basis": "No key obtained; annealing, key sheets and cribs negative; sibling key material untried.",
+  "validation": {
+   "date": "2026-12-21",
+   "model": "it-cinquecento",
+   "file": "validation.tsv",
+   "tokens": 799,
+   "types": 38,
+   "tokens_per_type": 21.03,
+   "score": -2.253,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -4.73,
+     "sd": 0.358,
+     "max": -3.688,
+     "z": 6.9,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -3.054,
+     "sd": 0.02,
+     "max": -3.024,
+     "z": 39.2,
+     "p": 0.1429
+    }
+   },
+   "power": -2.263,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.253; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.263"
+  },
+  "class": "read in part",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "A first key came from hill climbing with an Italian n-gram and word-segmentation score on the cipher of c. 62r alone; it was corrected by sense after the sibling leaves had been seen (one sign, m, occurs only on c. 49r and c. 60r). No value was taken from a plaintext. The key decodes 13 of 15 runs of c. 64r to the words of the contemporary plaintext under them (four of the 13 on a reading of that hand revised after the decode), and the pass B transcription of issue #2794 to the same text.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
-  "fraction_read": 0,
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "docs/_replay.py on reading_c62r.md: 181 words in the cipher passages; 166 as the key gives them, 13 with marked emendations, 2 unread (one holds a sign without a value, which the replay leaves out of its 180); 179 of 181 read.",
   "verification": [
-   "none"
+   "independent clear copy",
+   "matched control",
+   "statistical test"
   ],
-  "key": "none",
-  "notes": "Attempted, open. Next: compare the sign set of c. 64r (plaintext below its cipher) and c. 54r (glosses) with c. 62r; build on the training lines only; measure once on L12-L15.",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "The contemporary plaintext written under the cipher block of c. 64r of the same file (a different letter; no key value was taken from it): 13 of 15 runs decode to its words, eight of them against the first reading of that hand and four against a reading revised after the decode; not blind. Also the short runs of c. 49r and c. 60r, and the pass B transcription of c. 62r from issue #2794, which the key decodes to the same text.",
+  "notes": "Under the read bar because signs are open (one sign read as b and d, two with no value, one unread), not for coverage. No frozen held-out test: the L12-L15 hold-out of issue #2794 was used in the solve before the session knew of it. Corrections of v5-v6 and of the second pass were chosen by sense with the image. Reading by the model; graded B by two separate AI readers; no person.",
+  "texts": [
+   {
+    "doc": [
+     "c62r"
+    ],
+    "label": "Carlo Martelli to Domenico Bonsi, Rome, 15 October 1496 (c. 62r)",
+    "transcription": "transcription_c62r.txt",
+    "decryption": "decryption_c62r.txt",
+    "reading": "reading_c62r.md",
+    "translation": "translation_c62r.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.989,
+    "cipher_words": 181,
+    "holes": 2,
+    "summary": "Martelli reports from Rome that, King Ferando being given up by the doctors, the pope has given 'the kingdom' to a person named by a cover word, as a thing devolved to the Church under the articles of the pope and King Alfonso; that Fabricio Cholonna was sent for and two briefs went, one to the queen and one to Don Federigho promising to make him king; that the plan, with a dispensation to marry the queen and payments in ducats, was discovered through another brief; that others think Fabricio played the pope false; and that at Pisa two small castles are to be taken that bar the way to Livorno, which is lost. Ferdinand II of Naples did die childless in autumn 1496 and Federico succeeded; the plan itself was not found in any source.",
+    "reading_review": {
+     "grade": "B",
+     "by": "a separate Claude agent (second reader, 21 Dec 2026), not the session that made the reading; no person",
+     "date": "2026-12-21",
+     "note": "Read the decryption, reading and translation as Tuscan of the period without the key or transcription. L02-L15 is one continuous, translatable narrative and L16 and L18-L21 connect to it; 'disfidato da medici' and 'la chalassi' are real idioms that fit the context. Not A: L06 'io', L09 'p[oi]', L17-L18 'al presso honore' and several clear words misread from the small image stay weak, and 'sa[pp]iate' is the right word with unproved signs. 179 read of 181 total cipher words."
+    }
+   }
+  ],
   "gaps": [
    {
-    "item": "The whole cipher of c. 62r",
+    "item": "L05 one word (dieodonli; most likely diedonoli)",
+    "blocker": "workable"
+   },
+   {
+    "item": "L14 one word before breue",
     "blocker": "workable",
-    "detail": "c. 64r (lead 11353) and c. 54r (lead 11351) of the same file carry period plaintext for the Martelli sign set; untried."
+    "detail": "two signs, one unread"
+   },
+   {
+    "item": "sign C as b and d; signs S and u without value; the s-like sign of L14 unread",
+    "blocker": "workable",
+    "detail": "to settle on c. 64r and c. 54r, which have period plaintext"
+   },
+   {
+    "item": "words right by sense with unproved signs: sa[pp]iate, disfidapto, io, p[ro]metteua, p[oi]",
+    "blocker": "workable"
+   },
+   {
+    "item": "doubtful clear words in L07, L13, L17, L21",
+    "blocker": "workable",
+    "detail": "small hand on a 1003-px image"
+   },
+   {
+    "item": "cover words piombo, irregulare, .12. et .14., compartitori",
+    "blocker": "workable"
+   },
+   {
+    "item": "c. 54r not transcribed; c. 49r and c. 60r in short runs only",
+    "blocker": "workable"
+   },
+   {
+    "item": "no review by a person; the reported plan not found in any source",
+    "blocker": "workable"
    }
   ],
   "credits": [
@@ -142,7 +368,7 @@
     "who": "dudout",
     "role": "transcription",
     "date": "2026-12-19",
-    "note": "Brice Dudout with Claude Opus 5.5 agents and Claude Fable 5.2: pass B transcription, held-out protocol, attacks and statistics (issue #2794)",
+    "note": "Brice Dudout with Claude Opus 5.5 agents and Claude Fable 5.2: pass B transcription, held-out protocol, first attacks and statistics (issue #2794); his transcription served as the independent check of the key",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2794"
    },
    {
