@@ -71,3 +71,19 @@ c67c0a1bd6d152aa54b1c9370a18f2794fcd657931523d107b72938823f7ddb0  18840227-E.jpg
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+
+### Additional 1884 Table 42b / 42bis comparison notices (7229–7244)
+Nine sibling notices using the same Table 42b / 42bis key (filed under `comparisons/<id>/` to keep the main `notices/` reading claim and `profile.json` unchanged):
+
+| Notice | Date | Crop (SHA-256) | Folder | Summary |
+|---|---|---|---|---|
+| [7229](https://cyphersolver.com/solve/7229.html) | 1884-01-08 | [18840108-I.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840108-I.jpg) (`ebbc9fb1b2caedde...`) | `comparisons/7229/` | I. Just getting up; good morning my little wife, happy with your letter, ask fl. Léonie. |
+| [7230](https://cyphersolver.com/solve/7230.html) | 1884-01-09 | [18840109-N.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840109-N.jpg) (`3513d3a1d82af0e9...`) | `comparisons/7230/` | N. Only knew this evening your doings, too late to wire. I love dearly; will try probably [or if possible] to bring back so we can see each other. |
+| [7234](https://cyphersolver.com/solve/7234.html) | 1884-01-15 | [18840115-S.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840115-S.jpg) (`6da8cbe6bca24c1a...`) | `comparisons/7234/` | S. Figaro not received [or no regret], furious, not my fault; adore you more and more, dear wife. |
+| [7236](https://cyphersolver.com/solve/7236.html) | 1884-01-17 | [18840117-T.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840117-T.jpg) (`8ed036525561e5b5...`) | `comparisons/7236/` | T. Two words in Saturday's Figaro. Back before end of month. Adore you, my love. |
+| [7238](https://cyphersolver.com/solve/7238.html) | 1884-01-20 | [18840120-I.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840120-I.jpg) (`c61fbbc7c9001fdf...`) | `comparisons/7238/` | I. Such infinite distress knowing you are suffering; awaiting your letter impatiently, my wife, love you. |
+| [7239](https://cyphersolver.com/solve/7239.html) | 1884-01-21 | [18840121-E.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840121-E.jpg) (`751325a8cdb26996...`) | `comparisons/7239/` | E. Leave Thursday, boulevard [Monde / Montmartre?] evening, alone or to see you, love you. |
+| [7240](https://cyphersolver.com/solve/7240.html) | 1884-01-21 | [18840121-L.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840121-L.jpg) (`b69b378d79c60cce...`) | `comparisons/7240/` | L. Glad for your letter, was anxious; better use L.M. if necessary, adore you. |
+| [7241](https://cyphersolver.com/solve/7241.html) | 1884-01-25 | [18840125-I.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840125-I.jpg) (`8f9fcd1ba1c1a96c...`) | `comparisons/7241/` | I. — Have written. I start tomorrow [demain]. Love you my wife forever. |
+| [7244](https://cyphersolver.com/solve/7244.html) | 1884-02-24 | [18840224-0.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840224-0.jpg) (`379d6a8a2fdf95ce...`) | `comparisons/7244/` | 0. Write more; Lux lives at the Cercle de la Méditerranée [Nice]; ask Flow/Flora & Léon; don't forget me at the ball; long for your letter, love you. |
