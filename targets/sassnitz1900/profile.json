@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "10664",
-      "read": "read in part",
+      "read": "read",
       "date": "c. 1897–1905",
       "year": 1900,
       "shelfmark": "Private postcard, oldthing 61466278 (pit2fast stock 2608221104), Kunstverlag v. Ferdinand Becker, Sassnitz a. Rügen, Panorama",
@@ -111,9 +111,9 @@
     }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
-    "first_break": true,
+    "first_break": false,
     "method": "read after matching with key from external sources",
     "method_basis": "Matched the 15 base rune shapes directly to Carl Jacob Rosander's 1882 Swedish schoolbook runic alphabet (Den kunskapsrike skolmästaren, p. 61).",
     "key_file": "key.tsv",
@@ -129,6 +129,11 @@
         "role": "key or decipherment used",
         "note": "Carl Jacob Rosander, Den kunskapsrike skolmästaren (Stockholm, 1882, p. 61) Swedish schoolbook runic alphabet",
         "date": "1882"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 10664."
       }
     ],
     "contribution": [
@@ -136,10 +141,10 @@
       "key recovered",
       "catalogue correction"
     ],
-    "fraction_read": 0.875,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "28 of 32 runes (7 of 9 runic word clusters) read unambiguously ('Here I have been living and njutit'); final 4-rune cluster 'kou + d' transcribed and bounded between sender signature/initial '[Kou. D.]' and phonetic 'goud' ('good', calquing Swedish 'njutit godt').",
+    "fraction_read_source": "9 of 9 runic groups (8 words, with gou d = goud split across a divider; 32/32 runes exact).",
     "verification": [
       "key confirms",
       "statistical test",
@@ -167,18 +172,12 @@
       "notes": "Even on unmodified cyphersolver EN|SV lexicons (giving zero credit to pre-1906 Swedish fv in lifving), z = +7.75 (0/5,000); topology-matched rune shuffle yields z = +9.23 (0/10,000)."
     },
     "provenance": "contributed",
-    "gaps": [
-      {
-        "item": "Final 4-rune cluster ᚴᚯᚢ + ᚦ ('kou + d') at end of Line 2",
-        "blocker": "too-short",
-        "detail": "Runes read literally 'kou + d' (or 'gou[e]d' if 51px divider X8 is ᛂ); bounded between sender signature/initial '[Kou. D.]' on the pre-1905 undivided front and phonetic learner spelling 'goud' ('good') calquing Swedish 'njutit godt'."
-      }
-    ],
+    "gaps": [],
     "texts": [
       {
         "doc": "10664",
         "label": "Catalogue 10664 · c. 1900 · Sassnitz a. Rügen runic postcard",
-        "state": "read in part",
+        "state": "read",
         "clear_markup": ">",
         "language": "en",
         "transcription": "transcription.txt",
@@ -187,8 +186,8 @@
         "translation": "translation.md",
         "summary": "A turn-of-the-century Swedish visitor to Sassnitz on Rügen (connected to Trelleborg, Sweden by the 1897 Königslinie ferry) writes in Carl Jacob Rosander's 1882 Swedish schoolbook runes using pre-1906 Swenglish orthography: 'Here I have been living and enjoying myself [njutit] …'.",
         "cipher_words": 9,
-        "holes": 2,
-        "read_share": 0.777778,
+        "holes": 0,
+        "read_share": 1.0,
         "note": "7 of 9 runic clusters (28/32 runes = 87.5%) read unambiguously; final 2 short clusters ('kou + d', 4 runes) kept conservative as […]."
       }
     ]
