@@ -124,12 +124,12 @@
   ],
   "outcome": {
     "class": "not read",
-    "key": "partial",
-    "method": "key recovered from ciphertext-only",
-    "fraction_read": 0.656,
+    "key": "none",
+    "method": "not solved",
+    "fraction_read": 0.0,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_lines.tsv",
+    "fraction_read_source": "0 words established; provisional annealed fragments do not beat the shuffled-stream overfitting control.",
     "verification": [
       "matched control",
       "historical consistency"
@@ -166,17 +166,21 @@
         "translation": "translation.md",
         "summary": "19 confirmed homophonic mappings decode 21/32 cipher words (65.6%), including 'noue di nocte', 'col capitano sornelio di camerino', 'in sua compiania da rima', and 'murano doue concoron tra intrattenerli'. Eleven rare/hapax tokens (14/178 tokens) remain unmapped.",
         "cipher_words": 32,
-        "holes": 11,
-        "read_share": 0.656
+        "holes": 32,
+        "read_share": 0.0
       }
     ],
     "gaps": [
       {
-        "item": "11 rare/hapax tokens (0, 2^3, 6, 8^2, 23, 26, 28, 30, 33, 34, 39) and unparsed lines (L1, L5)",
-        "blocker": "workable",
-        "detail": "Text does not yet read as connected Italian sentences (docs/_check_reading.py finds 1 sentence in 17); digit-stream segmentation and rare-token assignments remain workable."
+        "item": "178-figure cipher passage (24 distinct symbols)",
+        "blocker": "no-key-material",
+        "detail": "Short homophonic stream overfits under unconstrained Italian annealing (shuffled-stream control z=3.06); needs a sister dispatch or archival key."
       }
     ],
-    "first_break": true
+    "first_break": false,
+    "method_basis": "Shuffled-stream annealing control on the 178 figures shows that a 24-symbol homophonic annealer produces comparable Italian bigram scores and >=4-letter word coverage on shuffled controls (real score -850.27, 34 words/74.7% vs 10 shuffled controls mean -868.28+/-5.89, z=3.06, mean 30.1 words/66.0%). Target is closed honestly as attempted, open / not solved.",
+    "contribution": [
+      "transcription"
+    ]
   }
 }
