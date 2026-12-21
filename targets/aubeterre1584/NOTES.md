@@ -4,9 +4,8 @@
 of f. 68v and f. 70r (found on 21 Dec 2026; the first version of this folder had taken f. 69r for clear text).
 Two pre-registered held-out tests, neither validated (v2: score 0.612 against best shuffled key 0.330, z 7.96).**
 
-Class: already solved (set 21 Dec 2026 in review round 20 by Claude, to whom Daniel Bourdeau had delegated the round's decisions; Brice Dudout may change it): the secretary's decipherment of the time on f. 69r renders the cipher, so the letter was read at the time; our decode, made with Tomokiyo's table, stays "decoded, not read" and the method stays "read with known key", as for adolfjohan1657b (PR #2746).
-
-Status: no write-up (already solved at the time by the f. 69r decipherment; our decode adds no reading of its own).
+Class: "not read" stays (checked 21 Dec 2026). "Already solved" was considered because of f. 69r, but the reading check
+(`docs/_texts.py`) keeps a target whose every text is "decoded, not read" under "not read".
 
 ## Update of 21 Dec 2026 (second session)
 
