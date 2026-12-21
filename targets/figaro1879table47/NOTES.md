@@ -79,3 +79,9 @@ f86ec99d3bc09c5753df7afe02084b28e2e82b1b7e5c798e59e8053c3492b186  18890109-2F.jp
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Added notice `5949` (1887-01-25, same-day sibling of `5950`)
+- Added under `notices/5949/` (no `crops/` republished; Didier Müller crop linked in `profile.json`). Prior reading by Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, pointed to in `#2435`).
+- **`gomys`:** transcribed as printed with `y` (marked as correction `pr[é]t[e]x[te]`).
+- **`v04l8` / `v0418`:** `l` (*trahi*) is plausible on the crop and differs from Navarro Leiva's `1` (*trami*).
+- Unexpanded abbreviations and `seo`, `pro`, `bls` are counted as holes under the series convention.
