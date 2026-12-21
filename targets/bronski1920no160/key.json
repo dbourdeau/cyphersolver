@@ -1,0 +1,58 @@
+{
+  "indicator": "02110/23913",
+  "system": "NINA",
+  "length": 391,
+  "width": 13,
+  "order": [
+    1,
+    6,
+    12,
+    3,
+    11,
+    2,
+    10,
+    9,
+    0,
+    4,
+    7,
+    5,
+    8
+  ],
+  "wire_block_for_each_plain_column_zero_based": [
+    8,
+    0,
+    5,
+    3,
+    9,
+    11,
+    1,
+    10,
+    12,
+    7,
+    6,
+    4,
+    2
+  ],
+  "convention": "Write plaintext across rows of width W from left to right (last row ragged). Transmit columns top to bottom in zero-based `order`.",
+  "pages": [
+    "page021_low.txt"
+  ],
+  "alignment": {
+    "68": {
+      "before": [
+        "aeaeeiisnken"
+      ],
+      "after": [
+        "aeaei",
+        "snken"
+      ]
+    },
+    "4": {
+      "before": [],
+      "after": [
+        "?????",
+        "?????"
+      ]
+    }
+  }
+}
