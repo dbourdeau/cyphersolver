@@ -10,7 +10,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import T, BASE, k1_frozen, _rows
 
 K1 = {c: ch for c, (ch, g) in k1_frozen().items() if g in 'AB' and c != '1735'}
-KEY = {r['code']: (r['character'], r['layer']) for r in _rows(os.path.join(T, 'key.tsv'))}
 K5 = {r['code']: r['char'] for r in _rows(os.path.join(BASE, 'collation_7142', 'K5_7142_collation.tsv'))}
 K2 = {r['code']: r['char'] for r in _rows(os.path.join(T, 'data', 'K2_wu_key.tsv')) if r['grade'] == 'I'}
 SET = {(r['cat'], int(r['row_index'])): r['settled'] for r in _rows(os.path.join(BASE, 'settlement', 'SETTLEMENT_E.tsv'))}
