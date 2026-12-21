@@ -20,7 +20,7 @@ Context (general, not from this file): Charles V passed the winter of 1532-33 in
 
 A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 62 distinct signs occur in the letter.
 
-The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). One sign used in the letter is not on it: a crossed oval (θ), 58 times, always where the clear copy has s. It is entered as S3, with that source. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
+The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 
 Method claim: key recovered based on adjacent plaintext. The key sheet gives most values; the clear copy in the same file confirms them and gives the one missing sign. The reading is the key's output; the copy was used to mark letters the key does not give, never to change a sign.
 
@@ -90,6 +90,18 @@ William L. L. Williams V, 19 December 2026, three rounds (15 + 4 + 17 questions;
 
 262 of 287 words read exactly (91.3 %), 1,198 of 1,237 letter units (96.8 %). Most of the 25 holes are single letters. Three image rounds checked 41 signs; most of the remaining holes are the clerk's own slips (letters left out where two signs touch: anges[t]elt, anhe[n]gig, furs[t]en, hochs[t]en; a wrong sign written: so[ll]e with the ff sign, [p]otschaft), which no better reading of the ink can remove. What could still move: f140v.L06 and L11 (5 words) with a closer transcription of the binding side and a palaeographer's reading of the copy at the same place; f140r.L14 (the sign before g); and Wille 1882, which may quote the letter.
 
+## Cross-check by Brice Dudout (PR #2804, 21 Dec 2026)
+
+Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. He agrees on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On his points:
+
+- s: θ is on the sheet under s (scan 0009, checked). S3 now cites the sheet; the reading does not change.
+- r / i: on the sheet a plain cross stands under i and a cross with a small loop under r. In this letter the cross is r throughout (as the clear copy shows); I3, the i form, is not used in the letter. No change to the reading.
+- auch: he confirms the word sign ‡o as *auch* from its six uses here.
+- w at f140r.L02: the sheet has a plain X for w, which gives weak support to *widerumb*. The doubt stays listed.
+- g[e]gen at f140r.L03: the sheet has a looped ꝺ-shaped sign among the e forms. That fits the *e* the reading supplies. W. Williams's blind eye check chose the round-d (g) sign there, so the transcription and the mark stay as they are.
+
 ## Credits
+
+- Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026).
 
 William L. L. Williams V directed the work and answered the image questions. Google Gemini (AI Relay) made a blind transcription and searched the neighbouring files. Anthropic Claude made the first transcription, the clear-copy reading, the key table, the tie-breaker and blind passes, the reading, translation, control and this folder. Prior work: research/leads.json lead 1624 (the Eck "chiffrierter Briefwechsel", HStAM 3 Nr. 2550 and 2547) and the catalogue entry 563.

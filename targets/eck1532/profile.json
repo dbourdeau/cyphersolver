@@ -137,6 +137,12 @@
    "kind": "reading",
    "what": "Reading divided into words from the key's output; every difference marked (docs/_replay.py: 262 of 287 words exact, 22 marked, 3 unread); English translation.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Applied Brice Dudout's cross-check of the key sheet: θ found under s on scan 0009, so S3 now cites the sheet; W1 described as the sheet's X; r/i forms and the support for w and g[e]gen noted in NOTES. No change to the transcription or the reading.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -165,6 +171,13 @@
     "date": "2026-12-19",
     "note": "William L. L. Williams V, with Google Gemini (location, blind transcription) and Anthropic Claude (transcriptions, tie-breaker, clear copy, key table, reading, control); blind image checks by W. Williams.",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "independent reading of the 1532 key sheet and cross-check of key.tsv (S3 on the sheet as θ; r/i forms; auch; support for w and g[e]gen)",
+    "date": "2026-12-21",
+    "source": "PR #2804 review"
    }
   ],
   "contribution": [
