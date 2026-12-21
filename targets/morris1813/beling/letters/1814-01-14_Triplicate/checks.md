@@ -10,7 +10,7 @@ words stand over the groups of the original (0066, 0069R); this is a check of hi
 - `image_verdicts.tsv`: the 45 groups of this copy re-read on the image (13 settled, 32 not settled), with both readers' answers.
 - `line_by_line_decode.txt`: the key applied to `transcription.txt`, no overrides.
 - `reading_this_copy.txt`: this copy alone, 353 cipher words, 25 holes, 0.929 (read in part).
-- `reading.txt` (source marks in `reading_marked.txt`): collated, 353 words, 6 holes, 0.983 (read); 16 words <Dup>, 3 words <Orig> (read with the clerk's words in view).
+- `reading.txt` (source marks in `reading_marked.txt`): collated, 353 words, 6 holes, 0.983 (over the bar if collated; recorded as read in part); 16 words <Dup>, 3 words <Orig> (read with the clerk's words in view).
   `collation.tsv`, `duplicate_places.tsv`, `original_places.tsv`: every place read on the other copies, both readers, verdicts.
   `duplicate_transcription_blind_reader.txt`: the blind reader's full transcription of the Duplicate (0067R-0068); aligned with this copy,
   509 of 533 paired groups identical (0.955).

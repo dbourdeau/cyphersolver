@@ -996,8 +996,8 @@ The tables include the candidates and their image verdicts.
 
 | Letter | Copy read | This copy alone | With the other coded copies | Words carried by another copy |
 |---|---|---|---|---|
-| Cadiz, Friday 17 Dec 1813, "(Triplicate)" | 0036, 0037, 0038 top | 575 words, 68 holes, **0.882** (read in part) | 575 words, 21 holes, **0.963** (read) | 47 from M37 |
-| Cadiz, 14 Jan 1814, "(Triplicate)", P.S. 19 Jan | 0057 left (lower) and right, 0058 | 353 words, 25 holes, **0.929** (read in part) | 353 words, 6 holes, **0.983** (read) | 16 from the Duplicate, 3 from the original (clerk's words in view) |
+| Cadiz, Friday 17 Dec 1813, "(Triplicate)" | 0036, 0037, 0038 top | 575 words, 68 holes, **0.882** (read in part) | 575 words, 21 holes, **0.963** (over the bar if collated) | 47 from M37 |
+| Cadiz, 14 Jan 1814, "(Triplicate)", P.S. 19 Jan | 0057 left (lower) and right, 0058 | 353 words, 25 holes, **0.929** (read in part) | 353 words, 6 holes, **0.983** (over the bar if collated) | 16 from the Duplicate, 3 from the original (clerk's words in view) |
 
 By the README read bar each letter is *read in part* on its own copy and would be *read* on the collated reading. It is recorded as read in part (see the top of this file). The precedent in this target is No. 27 ("Text follows Copy A, using Copy B where A is at
 fault"). In both letters the other copies were read **after** this copy had been decoded, at this copy's holes (unlike No. 18, where
