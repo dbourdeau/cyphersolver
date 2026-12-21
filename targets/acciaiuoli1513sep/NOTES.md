@@ -1,6 +1,6 @@
 # acciaiuoli1513sep: Roberto Acciaiuoli to Niccolò Capponi, Amiens, 10 September 1513 (lead 11296)
 
-Status: read, write-up pending. **Read with the known key** (Gabbrielli no. 120): 994 of 1,043 words (95.3%) are the unedited key output, counted by `check_aligned.py`; five places are unread. See "Second transcription and reading (21 Dec 2026)" at the end, which supersedes the figures, the gaps and the "not read" state in the sections before it. Those sections are kept as the record of PRs #2791 and #2994.
+Status: read, write-up pending. **Read with the known key** (Gabbrielli no. 120): 995 of 1,042 words (95.5%) are the unedited key output, counted by `check_aligned.py`; four places are unread. See "Second transcription and reading (21 Dec 2026)" at the end, which supersedes the figures, the gaps and the "not read" state in the sections before it. Those sections are kept as the record of PRs #2791 and #2994.
 
 ## The document
 
@@ -56,6 +56,20 @@ The council (*concilio*, the cardinals, "rebels and enemies of the Church") fits
 
 ## Transcription doubts
 
+Second transcription (21 Dec 2026), signs of `aligned.txt`:
+
+- hole of about a dozen signs (1v L21, torn edge) - read: not read; checked: image, decode, transcription; the paper is lost, and the two signs after it (saa in the key) make no word
+- square L (1v L10, before *un simile acto*) - read: not read; checked: image, decode, transcription; p in the key gives no word
+- joined sign (1v L11, after *imporre*) - read: not read; checked: image, decode, transcription; s in the key gives no word
+- g (2r L07, between *quanti* and *e' vorrà*) - read: not read; checked: image, decode, transcription; a in the key gives no sense there
+- bare 6 (2v L18, after *di Salerno a*) - read: 6 = Inghilterra, as the key gives it; checked: image, decode, transcription; the same hand writes 4 = Cristianissimo without a comma too (1v L07, L09), and its p always has a vowel figure
+- J against r^3 (2r L24) - read: r^3, so *posiamo* and no hole; checked: image, decode; found by the reading review
+- the 2-like sign, b or c (15 words) - read: b; checked: image, decode, transcription; the two shapes of Gabbrielli's key are not told apart here, so the words count as holes
+- T^t, T^s against T^5 (*Sua Santità*) - read: T with a raised letter; checked: image, decode, transcription; the blind readers wrote 5 or s, the sense fixes it
+- S against flat 5, r against δ and Γ - read: as in `aligned.txt`; checked: image, decode, transcription; look-alike shapes, counted as one in `compare_transcriptions.py`
+
+First transcription (19 Dec 2026), signs of `transcription.txt`, kept as the record:
+
 - superscript figures 3 / 4 / 5 / tilde throughout (e.g. 1v L01 t in *spedire*, 2v L01 the vowels of *Milano*) - read: as transcribed; checked: image, decode; plate AC1 settled eight of them; the others stay holes
 - sigma / six / small circle (1v L01, L03, L04; 2v L04) - read: sigma = s, six = p with a vowel; checked: image, decode, plate AC1 (S1-S3: six)
 - bare б, the b-like sign with a barred top (89 places; 2r L01, L10, L13, L21 on plate AC2) - read: W = i (key.tsv, Gabbrielli's I); checked: image, decode, plate AC2 (remarks "barred 6 or barred b" at all four)
@@ -69,7 +83,7 @@ The council (*concilio*, the cardinals, "rebels and enemies of the Church") fits
 
 ## Prior art
 
-Lead 11296 (Dan Bourdeau, vetting of 18 Dec 2026): Desjardins-Canestrini vol. II has Acciaiuoli's letters of 26 Sept and 20 Nov 1513, not this one; known.py on the shelfmark no hit. Searches of the repository's issues and pull requests (19 Dec 2026) for 11296, Acciaiuoli and Ginori found only the vetting PR and the work on the letter of 23 October. DECODE not searched.
+Lead 11296 (Dan Bourdeau, vetting of 18 Dec 2026): Desjardins-Canestrini vol. II has Acciaiuoli's letters of 26 Sept and 20 Nov 1513, not this one; known.py on the shelfmark no hit. Searches of the repository's issues and pull requests (19 Dec 2026) for 11296, Acciaiuoli and Ginori found only the vetting PR and the work on the letter of 23 October. DECODE was searched in the vetting of 18 Dec 2026 (catalogue entry 11296: Acciaiuoli, Capponi, Amiens, Ginori Conti): the letter is not there.
 
 ## Tools
 
@@ -174,12 +188,14 @@ Built on PR #2994 (KubaFracek), whose 61 corrections and first reading were the 
 
 **Two hands.** 1v L01 to L16 (*passate*) and 2v L18-19 are in the hand of the clear text, darker, with ß, ϖ, a tall h and a different G; from *Voi havete* in 1v L16 the cipher is in a second, paler hand. The letter says so itself: *parte el secretario et parte io l'habbiamo conducta a fine*. That the second hand is Acciaiuoli's own follows from that sentence; no autograph was compared.
 
-**Count** (`check_aligned.py`): 1,043 words. 994 key output; 14 where the 2-like sign is read b (Gabbrielli has two such signs, 2 = b and a z-like 2 = c; they are not told apart by shape here); 5 on a word sign proposed here (T = *sempre*, four places; F^e = *essere*, one); 24 corrected; 6 unread. The strict share, everything but the first group a hole, is 95.3%. The hole at the torn edge of 1v L21 is counted as one word though perhaps a dozen signs are gone; counted as four words the share is 95.0%.
+**Count** (`check_aligned.py`): 1,042 words. 995 key output; 15 where the 2-like sign is read b (Gabbrielli has two such signs, 2 = b and a z-like 2 = c; the shapes differ in places, as in *subito*, but were not told apart throughout); 5 on a word sign proposed here (T = *sempre*, four places; F^e = *essere*, one); 22 corrected; 5 unread. The strict share, everything but the first group a hole, is 95.5%. The hole at the torn edge of 1v L21 is counted as one word though perhaps a dozen signs are gone; counted as four words the share is 95.2%. The first count (994 of 1,043) was made before the reading review and included one null as a word.
 
 **Checks.**
-- Blind transcription: four separate agents were given the line crops and a list of shape names, without key, language, text or repository. After corrections 2,515 of 2,577 signs agreed (97.6%), counting the pairs in `EQ` of `compare_transcriptions.py` (S and flat 5, r and δ and Γ, T^s and T^5, and so on) as one shape. The comparison changed the reading: *del desiderio suo* (I had written *a cedere [el] suo*), *non faremo noi* (*[m]ai*), *et noi lo sappiamo* (*[?sempre]*), and *fructuo[s]a*, *har[à]*, *c[o]se*, *sp[i]ditione* are now marked as corrected. The agents are the same model as the transcriber, so a shared misreading of a shape would not show.
-- Control: `score_aligned.py`, the measure of `score_control.py`: S = 0.751 against 200 shuffled keys (best 0.446, median 0.348). The word signs added by sense are in the key when it is scored, but T and F^e are 5 signs of 2,572.
+- Blind transcription: four separate agents were given the line crops and a list of shape names, without key, language, text or repository. After corrections 2,516 of 2,577 signs agreed (97.6%), counting the pairs in `EQ` of `compare_transcriptions.py` (S and flat 5, r and δ and Γ, T^s and T^5, and so on) as one shape. The comparison changed the reading: *del desiderio suo* (I had written *a cedere [el] suo*), *non faremo noi* (*[m]ai*), *et noi lo sappiamo* (*[?sempre]*), and *fructuo[s]a*, *har[à]*, *c[o]se*, *sp[i]ditione* are now marked as corrected. The agents are the same model as the transcriber, so a shared misreading of a shape would not show.
+- Control: `score_aligned.py`, the measure of `score_control.py`: S = 0.752 against 200 shuffled keys (best 0.447, median 0.348). The word signs added by sense are in the key when it is scored, but T and F^e are 5 signs of 2,572.
 - Two Latin tags come out that nothing in the method favoured: *quoniam nunc est tempus acceptabile* (cf. 2 Cor. 6:2) and *ille enim equitatu, hi autem peditatu valent*.
+- Key replay (`replay.py`, `docs/_replay.py`): 1,016 of 1,042 words of `reading.md` are what the key files give, 22 differ and are marked, none differs without a mark. The rate is higher than the strict count because the b words and the two proposed word signs are values in the key files.
+- Reading review by a separate agent (Claude Opus 5.6, 21 Dec 2026) that had not made the reading: grade A. It checked three sentences sign by sign on the images and found errors, all checked again on the images and corrected: *subito* (I had *su[s]citò ... [che]*), *posiamo* (I had *poss[i]amo [...]*), *si giudica resti* (*si giudicaresti*), 6 = *Inghilterra* in 2v L18, *questo ragionamento*, *condocta* and *Lorentio* in the clear text, and four passages of the translation.
 - No person has checked the reading against the images.
 
 **Content.** Louis XII, through Robertet, wants the council of Pisa ended but not by an act that confesses error; he offers the Pope a blank sheet; he objects to four cardinals of Julius II's making as judges; he blames Leo X for uniting the Swiss, *già in Borgogna a danni nostri*, who wear the keys on the breast; he will not give up the castle of Milan. Acciaiuoli argues for helping the French, since only France with the Swiss could resist the Turk. The Robertet attribution of the long speech rests on the clear opening of 1v (*mi è parso leggierlo a Robertet ... replicherò quello ne respose*). The date agrees with the Swiss siege of Dijon (September 1513, from general knowledge, not looked up here).
@@ -190,7 +206,6 @@ Built on PR #2994 (KubaFracek), whose 61 corrections and first reading were the 
 - 1v L10, one sign before *un simile acto* (square L, p in the key) - blocker: too-short
 - 1v L11, one joined sign between *imporre* and *[u]na* - blocker: illegible
 - 2r L07, the g between *quanti* and *e' vorrà* (a in the key) - blocker: too-short
-- 2v L18, a bare 6 after *di Salerno a* - blocker: open-codes (6 is Inghilterra in the key, but it has no comma below as the code numbers do)
 - word signs T (four places, *sempre* proposed) and F^e (*essere* proposed) - blocker: open-codes (not in Gabbrielli's key)
 
 ## Escalation

@@ -7,7 +7,7 @@ H = Path(__file__).resolve().parent
 key = D.keys()
 for kind, d in D.load(H / 'key-11296.tsv').items():
     key.setdefault(kind, {}).update(d)
-CODE = {'#2': '[Papa]', '#4': '[Cristianissimo]', '#20': '[Svizzeri]'}
+CODE = {'#2': '[Papa]', '#4': '[Cristianissimo]', '#6': '[Inghilterra]', '#20': '[Svizzeri]'}
 words, cur, lines = [], None, []
 for line in (H / 'aligned.txt').read_text(encoding='utf-8').splitlines():
     if not line.strip() or line.startswith('#'):
@@ -32,6 +32,7 @@ for line in (H / 'aligned.txt').read_text(encoding='utf-8').splitlines():
 PROP = {'T', 'F^e'}
 n = dict(clean=0, b_by_sense=0, proposed_word_sign=0, emended=0, unread=0); tk = dict(n); lst = []
 for w in words:
+    if w['toks'] == ['Λ°']: continue            # a null, not a word
     v = ''.join(w['vals'])
     c = ('unread' if w['em'] == '?' or ('?' in v and not w['em']) else 'emended' if w['em'] else
          'proposed_word_sign' if PROP & set(w['toks']) else 'b_by_sense' if any(t.startswith('b^') for t in w['toks']) else 'clean')

@@ -48,4 +48,5 @@ Models/tools: `Gemini Helium High` orchestrated by `Gemini Neon` with `KubaFrace
 4. First count 984 of 1,048 words as key output, before false flags were removed.
 5. Blind transcription by four agents. Caught errors of mine: *a cedere [el] suo* (now *del desiderio suo*), *[m]ai* (*noi*), a T for F, *fructuo[s]a* and several superscripts silently normalised. All corrected or marked.
 6. Final count 994 of 1,043 (95.3%); control S = 0.751 against best 0.446.
-7. Web search for a print of the letter: nothing found. DECODE not searched.
+7. Web search for a print of the letter: nothing found. DECODE had been searched in the vetting of 18 Dec 2026: not there.
+8. Reading review by a separate agent (grade A) and key replay: *subito*, *posiamo*, *si giudica resti*, 6 = Inghilterra and four translation passages corrected; the null no longer counted as a word. Count now 995 of 1,042 (95.5%); control S = 0.752 against best 0.447.

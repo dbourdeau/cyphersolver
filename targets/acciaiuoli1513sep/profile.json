@@ -67,7 +67,7 @@
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec and 21 Dec 2026); DECODE not searched."
+   "where": "Lead 11296 vetting (Desjardins-Canestrini vol. II) and searches of this repository's issues and pull requests (19 Dec and 21 Dec 2026); DECODE searched in the vetting of 18 Dec 2026: not there."
   },
   "inputs": [
    "images",
@@ -148,13 +148,19 @@
   },
   {
    "kind": "verification",
-   "what": "Blind transcription of the whole letter by four separate agents without key, language or text: 2,515 of 2,577 signs agree (97.6%) after corrections. It exposed several words written by sense, now corrected or marked.",
+   "what": "Blind transcription of the whole letter by four separate agents without key, language or text: 2,516 of 2,577 signs agree (97.6%) after corrections. It exposed several words written by sense, now corrected or marked.",
    "result": "worked",
    "date": "2026-12-21"
   },
   {
    "kind": "verification",
-   "what": "Shuffled-key control on aligned.txt (score_aligned.py): S = 0.751 against 200 shuffled keys, best 0.446, median 0.348.",
+   "what": "Shuffled-key control on aligned.txt (score_aligned.py): S = 0.752 against 200 shuffled keys, best 0.447, median 0.348.",
+   "result": "worked",
+   "date": "2026-12-21"
+  },
+  {
+   "kind": "verification",
+   "what": "Reading review by a separate agent (grade A) and key replay (docs/_replay.py: 1,016 of 1,042 words as the key files give them, 22 marked, 0 unmarked). Corrected from it: subito, posiamo, si giudica resti, 6 = Inghilterra, clear-text words and four translation passages.",
    "result": "worked",
    "date": "2026-12-21"
   }
@@ -173,7 +179,7 @@
    "matched control",
    "key confirms"
   ],
-  "provenance": "contributed",
+  "provenance": "mixed",
   "credits": [
    {
     "who": "dudout",
@@ -224,11 +230,17 @@
     "clear_markup": "*",
     "language": "it",
     "state": "read",
-    "read_share": 0.953,
-    "cipher_words": 1043,
-    "holes": 49,
+    "read_share": 0.955,
+    "cipher_words": 1042,
+    "holes": 47,
     "summary": "Roberto Acciaiuoli reports to Niccolò Capponi what Robertet told him: Louis XII wants the council of Pisa ended without a public confession of error, offers the Pope a blank sheet, refuses four cardinals of Julius II's making as judges, and blames Leo X for uniting the Swiss, already in Burgundy. Acciaiuoli argues for helping France, whose union with the Swiss could alone resist the Turk.",
-    "note": "994 of 1,043 words are unedited key output (check_aligned.py). 14 words with the 2-like sign read b, 5 on a proposed word sign (T = sempre, F^e = essere), 24 corrected, 6 unread. No person has checked the reading against the images."
+    "reading_review": {
+     "grade": "A",
+     "by": "Claude Opus 5.6 (separate AI agent, not the transcriber)",
+     "date": "2026-12-21",
+     "note": "Read as sentences against the translation; three sentences checked sign by sign on the images. Continuous Florentine prose with few holes; its corrections were checked on the images and applied. Not a person."
+    },
+    "note": "995 of 1,042 words are unedited key output (check_aligned.py). 15 words with the 2-like sign read b, 5 on a proposed word sign (T = sempre, F^e = essere), 22 corrected, 5 unread. No person has checked the reading against the images."
    }
   ],
   "gaps": [
@@ -243,13 +255,13 @@
     "detail": "square L before \"un simile acto\"; joined sign after \"imporre\"; g between \"quanti\" and \"e' vorrà\""
    },
    {
-    "item": "word signs T (4) and F^e (1), bare 6 in 2v L18",
+    "item": "word signs T (4) and F^e (1)",
     "blocker": "open-codes",
     "detail": "not in Gabbrielli's key with a value that fits; sempre and essere proposed"
    }
   ],
-  "fraction_read": 0.953,
+  "fraction_read": 0.955,
   "fraction_read_method": "measured",
-  "fraction_read_source": "check_aligned.py on aligned.txt: 994 of 1,043 words are unedited key output; the 49 holes are 14 words with the 2-like sign read b, 5 on a proposed word sign, 24 corrected and 6 unread."
+  "fraction_read_source": "check_aligned.py on aligned.txt: 995 of 1,042 words are unedited key output; the 47 holes are 15 words with the 2-like sign read b, 5 on a proposed word sign, 22 corrected and 5 unread."
  }
 }
