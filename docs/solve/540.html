@@ -89,22 +89,23 @@ THE CIPHER
     - FranceArchives: https://francearchives.gouv.fr/fr/facomponent/6458f171b95a3b3e0f911be1ce222e400b7868d0
 
 WHAT IS KNOWN
-  Known so far (checked 20 Dec 2026): Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions) the letter reads 1,186 of 1,624 cipher words sure (73.0%), 369 probable, 33 restored, 36 unresolved; no person has read it as sentences. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.
-  Still open: 36 unresolved words and 19 single-source values; the merged key not measured (earlier held-out tests spent); a blind re-reading by a reader who has not seen the text; a second Vallière dispatch of 1766-68; an image check of the doubtful groups. Asked of him: the transcription, merged key with the 27 decisions and word table as a pull request into targets/valliere1767/ (text only).
+  Known so far (checked 21 Dec 2026): Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.
+  Still open: 36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.
   History and prior art: AN inventory: 'Document non décrypté pour la partie chiffrée, notamment les f° 119 à 132'. Dozens of Algiers 'lettres chiffrées' of 1750-73 in the same series are summarised (deciphered). The 24 Oct Archives nationales sweep closed the consular letters whose content the inventory summarises; this inventory marks these folios as not deciphered.
-  Outcome so far: attempted, open: 1,186 of 1,624 cipher words sure (73.0%) with a merged key (Dudout, issue #2819)
+  Outcome so far: attempted, open: decoded, not read; 1,302 of 1,629 cipher words sure (79.9%), 1,554 with probable (95.4%), with a merged key (Brice Dudout, PR #2927; targets/valliere1767)
   Prior-art check: open (checked 26 Oct 2026: repo known.py, web search)
   Check first: Consult the volume; key from deciphered Algiers siblings (Lemaire 1750-51).
   Class A: a sibling letter with a decipherment is in the same volume or series, so matching it is the first move.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/valliere1767/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/sartine1775/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/sartine1775/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/valliere1767/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/sartine1775/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/valliere1767/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -145,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/sartine1775/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/valliere1767/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+540&amp;target=catalogue+540
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
 <div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
-<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions) the letter reads 1,186 of 1,624 cipher words sure (73.0%), 369 probable, 33 restored, 36 unresolved; no person has read it as sentences. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.</p><p class="ko"><i class="o">open</i> 36 unresolved words and 19 single-source values; the merged key not measured (earlier held-out tests spent); a blind re-reading by a reader who has not seen the text; a second Vallière dispatch of 1766-68; an image check of the doubtful groups. Asked of him: the transcription, merged key with the 27 decisions and word table as a pull request into targets/valliere1767/ (text only).</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions), recounted after review (PR #2927, 21 Dec 2026), the letter reads 1,302 of 1,629 cipher words sure (79.9%), 252 probable, 33 restored, 36 unresolved, 5 still illegible (Q) and the four-digit sum 2529 unresolved; no person has read it as sentences. Transcription, key and word table in targets/valliere1767. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.</p><p class="ko"><i class="o">open</i> 36 unresolved words (codes absent from both keys); 5 Q words and the group 2529 (illegible / no key value); 252 probable words; f. 136r (enciphered état des donatives secrètes) and f. 137r (its plaintext) of the same bundle not used; no print search; no person has read it as sentences.</p>
 
 <p><b>History and prior art.</b> AN inventory: 'Document non décrypté pour la partie chiffrée, notamment les f° 119 à 132'. Dozens of Algiers 'lettres chiffrées' of 1750-73 in the same series are summarised (deciphered). The 24 Oct Archives nationales sweep closed the consular letters whose content the inventory summarises; this inventory marks these folios as not deciphered.</p>
-<p><b>Outcome so far.</b> attempted, open: 1,186 of 1,624 cipher words sure (73.0%) with a merged key (Dudout, issue #2819) Prior-art check: open (checked 26 Oct 2026: repo known.py, web search).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded, not read; 1,302 of 1,629 cipher words sure (79.9%), 1,554 with probable (95.4%), with a merged key (Brice Dudout, PR #2927; targets/valliere1767) Prior-art check: open (checked 26 Oct 2026: repo known.py, web search).</p>
 <p><b>Check first.</b> Consult the volume; key from deciphered Algiers siblings (Lemaire 1750-51).</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sartine1775/NOTES.md" rel="noopener">targets/sartine1775/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sartine1775" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/valliere1767/NOTES.md" rel="noopener">targets/valliere1767/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/valliere1767" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/sartine1775/NOTES.md" rel="noopener">targets/sartine1775/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/sartine1775" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=0694efaf"></script>
+<script src="catalogue-data.js?v=e81c81ba"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11352 · class C · priority 5.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11352 · class C · priority 5.0 · attempted, open</p>
   <h1>Carlo Martelli to Domenico Bonsi (Rome, Sept-Oct 1496): clear letter with two cipher runs, no decipherment</h1>
   <p class="sub">Another cipher passage of the Martelli-Bonsi letters of 1496 in the same letter-like sign set as catalogue 11297 (c. 62r): the clear surroundings give cribs and the two or three pieces together form a longer text for the same key.</p>
   <dl class="facts">
@@ -91,20 +91,23 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=612825
 
 WHAT IS KNOWN
-  Status: Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Dec 2026): Same sign set as catalogue 11297 (checked by eye 21 Dec 2026); decoded with the key recovered from c. 64r and c. 54r: decodes in part ("e venuto", "volentieri"). Not read. targets/martelli1496.
+  Still open: Second transcription and reading (workable).
+  History and prior art: Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).
+  Outcome so far: attempted, open: decoded in part, not read, with the martelli1496 key (Brice Dudout, PR #2926; targets/martelli1496/c60r/)
   Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found)
   Check first: Transcribe the runs of cc. 49r, 60r, 62r, 64r (and 54r with its glosses) together; test whether c. 54r's marginal glosses ('papa', 'Savoia') fix any signs.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/martelli1496/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/martelli1496/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/martelli1496/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/martelli1496/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11352&amp;target=catalogue+11352
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Two runs (about 2 and 1.5 lines, some 90 signs) in the same Greek-looking letter signs, each introduced by clear 'alla supp(lica)' ('questa sera', 'a tempo'); no gloss. (BNCF Ginori Conti 29.91.e (Teca idr BNCF0003832102, seq. 119), c. 60r viewed 19 Dec 2026 at full size and in enlarged crops; checked 2026-12-19 by dbourdeau with Claude (Ginori Conti paging))</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Same sign set as catalogue 11297 (checked by eye 21 Dec 2026); decoded with the key recovered from c. 64r and c. 54r: decodes in part ("e venuto", "volentieri"). Not read. targets/martelli1496.</p><p class="ko"><i class="o">open</i> Second transcription and reading (workable).</p>
 
-
-<p><b>Status and prior art.</b> Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found).</p>
+<p><b>History and prior art.</b> Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, correspondent and year as catalogue 11297 (c. 62r, 15 Oct 1496, a Greek-looking single alphabet). A held key source: c. 64r of the same series (Martelli to Bonsi, late Oct 1496) has its cipher block deciphered below in a second hand, which gives plaintext for this sign set (vetting.key_held).</p>
+<p><b>Outcome so far.</b> attempted, open: decoded in part, not read, with the martelli1496 key (Brice Dudout, PR #2926; targets/martelli1496/c60r/) Prior-art check: open as far as checked (19 Dec 2026: known.py on the shelfmark, Manus not describing this piece as cipher; no edition, DECODE, Tomokiyo or Lasry hit found).</p>
 <p><b>Check first.</b> Transcribe the runs of cc. 49r, 60r, 62r, 64r (and 54r with its glosses) together; test whether c. 54r's marginal glosses ('papa', 'Savoia') fix any signs.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/martelli1496/NOTES.md" rel="noopener">targets/martelli1496/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/martelli1496" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=0694efaf"></script>
+<script src="catalogue-data.js?v=e81c81ba"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>
