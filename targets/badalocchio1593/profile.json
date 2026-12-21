@@ -1,0 +1,151 @@
+{
+ "schema_version": 1,
+ "target": "badalocchio1593",
+ "title": "Vincenzo Badalocchio / Tommaso Bozio to the Duke of Nevers, 20 February 1593 (catalogue 3995)",
+ "documents": [
+  {
+   "id": "3995",
+   "read": "not read",
+   "shelfmark": "BnF, MS Français 4687, no. 41, f. 89r (Gallica ark:/12148/btv1b90075058/f97.item and f98.item)",
+   "date": "20 February 1593",
+   "year": 1593,
+   "country": "Italy",
+   "route": "unknown",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   },
+   "length": {
+    "tokens": 453,
+    "distinct": 66,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://gallica.bnf.fr/ark:/12148/btv1b90075058/f98.item",
+    "notes": "Full 11-line visual sign transcription (453 active base+diacritic tokens plus 1 struck-out mark on L02) verified against both Gallica exposures f97 and f98; corrects prior 0-7 note to full 0-9 (double-loop w=8, g-shaped 9, tall long-s S distinct from 5)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator"
+  ],
+  "summary": "Two-digit pairs (12..55), capital-prefixed codes ({A,B,C,D,G,L,M,R,S} + two digits), special glyphs, non-caret superscripts, and caret (^c) null marks placed exclusively on even digits at pair boundaries; same family as Badalocchio's Jan 1592 key (BnF MS fr. 3995 no. 56) but a distinct 1593 key.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 66,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found. Checked BnF MS Français 3995 (nos. 56, 57, 62-64, 73, 74, 76); no. 56 (Jan 1592 Badalocchio key) confirms the cipher family but does not decrypt f. 89r."
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "sibling key"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Jakub Frąckiewicz directed the investigation, visual verification, and PR review.",
+  "models": [
+   "Gemini Helium High (transcription, key-book inspection, cryptanalysis)",
+   "Gemini Neon (orchestration and packaging)"
+  ],
+  "tools": [
+   "Python (analyze_and_control.py — structural proofs and equal-budget matched shuffled controls)"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Full 11-line visual sign transcription (453 active tokens) from Gallica f97 and f98; corrected prior 0-7 note to full 0-9 (oo=8, g=9) and separated tall long-s S from 5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "statistics",
+   "technique": [
+    "statistical test",
+    "repeat/pattern analysis"
+   ],
+   "what": "Proved caret (^c) is a null mark on even digits (32/32, p=2.3e-10) at even run positions (31/32, p=7.7e-9); established strict 12..55 pairing (MI=0.4578 bits), CAP->pair clustering (p=0.013), and NO_C trigram repeats (z=+6.6 vs 2,000 shuffles).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Inspected digitized Nevers key book BnF MS Français 3995 (btv1b525085665): located Badalocchio's Jan 1592 key (no. 56, ff. 100v-101r) confirming the same null-diacritic + capital-prefix family, and ruled out nos. 56, 57, 62-64, 73, 74, 76.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Equal-budget homophonic simulated annealing on the parsed NO_C stream (256 tokens, 68 distinct types) scored 1.4513 vs five matched shuffled controls (mean 1.3907 +/- 0.0637, z=+0.95); multi-language (Italian, Latin, French, Spanish) mono/homophonic/bigram/transposition sweeps also stay inside the shuffled-control distribution.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Below ciphertext-only unicity (256 parsed NO_C tokens over 68 distinct types including capital-prefixed nomenclator codes and superscripts); equal-budget matched shuffled controls (z=+0.95) confirm no break without the 1593 key sheet.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "verification": [],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "date": "2026-12-21",
+    "note": "Full sign transcription, caret null-mark proof, BnF fr. 3995 no. 56 check, and equal-budget matched controls (with Gemini Helium High / Gemini Neon)."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "3995: no 1593 key sheet",
+    "blocker": "no-key-material",
+    "detail": "BnF MS fr. 3995 no. 56 (Jan 1592) shares the family structure but does not decrypt this Feb 1593 letter"
+   },
+   {
+    "item": "ciphertext-only unicity",
+    "blocker": "too-short",
+    "detail": "256 parsed NO_C tokens across 68 distinct types beat no matched shuffled control (z=+0.95)"
+   }
+  ]
+ }
+}
