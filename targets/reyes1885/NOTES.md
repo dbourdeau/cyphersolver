@@ -1,11 +1,17 @@
-# Bernardo Reyes to Porfirio Díaz, 1885 Codebook Telegrams & Cervantes Two-Digit Cipher (Catalogues 1446 & 10747)
+# Bernardo Reyes to Porfirio Díaz, 1885 Codebook Telegrams (Catalogues 1446 & 10747)
 
-Status: read in part (71 of 98 cipher words read across four 1885 codebook telegrams = `72.4%` using the unified `key_1885.tsv` and the 1885/1886 per-initial-letter shift law against `targets/diaz1886/KEY_FROZEN.tsv`; Cervantes two-digit telegram `DLI.2.333.1` holds 2 cipher words read and `64/110` held-out digits = `58.2%`).
+Status: read in part (71 of 98 cipher words read across four 1885 codebook telegrams = `72.4%` using the unified `key_1885.tsv` and the 1885/1886 per-initial-letter shift law against `targets/diaz1886/KEY_FROZEN.tsv`). Cervantes's two-digit telegram `DLI.2.333.1` was split off on 21 Dec 2026 into `targets/cervantes1885/` (see section 1a).
 
 ## 1. Series consolidation (Catalogues 1446 & 10747)
-- Per `#2495` point 5 and your 20 Dec review comments on `#2670` and `#2774`, this folder keeps **one shared 1885 codebook key** (`key_1885.tsv`) covering both catalogue `1446` (`DLI.2.283.1`, `DLI.2.292.1`, `DLI.2.299.1`, plus Cervantes `DLI.2.333.1`) and catalogue `10747` (`DLI.3.409.1`, Reyes to Díaz, 27 Nov 1885, folded in from `#2774`).
-- `DLI.4.649.1` uses the 1886 codebook and its clear draft is `DLI.4.648.1` (`targets/diaz1886/KEY_FROZEN.tsv`); it is excluded from counts here.
-- Write-up (21 Dec 2026): `docs/reyes1885.html` covers the four 1885 codebook telegrams only. The Cervantes telegram `DLI.2.333.1` is a different key (one key, one entry): the page mentions it, and it stays open as catalogue `1446` (narrowed to it). If it is worked further it should get its own folder. No CEHM image is reproduced (the site reserves all rights); the page links the scans.
+- Per `#2495` point 5 and your 20 Dec review comments on `#2670` and `#2774`, this folder keeps **one shared 1885 codebook key** (`key_1885.tsv`) covering both catalogue `1446` (`DLI.2.283.1`, `DLI.2.292.1`, `DLI.2.299.1`) and catalogue `10747` (`DLI.3.409.1`, Reyes to Díaz, 27 Nov 1885, folded in from `#2774`).
+- `DLI.4.649.1` uses the 1886 codebook and its clear draft is `DLI.4.648.1` (`targets/diaz1886/KEY_FROZEN.tsv`); it is excluded from counts here and is not a document of this target (section 1a).
+- Write-up (21 Dec 2026): `docs/reyes1885.html` covers the four 1885 codebook telegrams only. No CEHM image is reproduced (the site reserves all rights); the page links the scans.
+
+## 1a. One key, one entry (split of 21 Dec 2026)
+- The round-20 review found that `profile.json` still listed two documents that are not in the 1885 code, and that both showed under "Full texts" on the new page. The owner decided on 21 Dec 2026 to split them out. Each document was checked against the key:
+- **`DLI.2.333.1`** (Gen. Julio M. Cervantes, Saltillo, to Reyes, 18 Nov 1885): runs of two-digit numbers 1-86 joined by dots, a letter substitution with homophones (`key_cervantes_2digit.tsv`: `e` = 2, 11, 17; `a` = 7, 14, 23), not the 1885 code of three-digit syllables and four- and five-digit words. A different key, so it moved with its transcription, its key and its coverage check to **`targets/cervantes1885/`** (`Status: attempted, open`; two of eight runs read, no page). Catalogue `1446` was already narrowed to it on 21 Dec 2026.
+- **`DLI.4.649.1`** (Reyes to Díaz, 15 Apr 1886): a telegram of 40 code groups in the 1886 table, with its word-for-word clear draft `DLI.4.648.1`. It is a message, not a key table, so it is not key material of the 1885 code either: its key is the 1886 table, which has its own entry, `targets/diaz1886/`, and its `KEY_FROZEN.tsv` already cites the pair `DLI.4.649.1:p1->4.648.1:p1` as evidence. A new folder would split the 1886 key over two entries, so none was made. It left `documents` and `outcome.texts`; its transcription `texts/DLI.4.649.1.txt` stays here as context only (`key_1885.tsv` cites it once, for the *cuarenta y tres centavos* subjunctive marker), and `sources.tsv` marks it "context only".
+- `key_1885.tsv` is unchanged: its rows that name *Cervantes* are the general's name spelled in the 1885 syllables (`DLI.2.300.1`), not his two-digit key. The four telegrams' counts (71/98) do not change.
 
 ## 2. The 1885/1886 shift law (`key_1885.tsv` vs `targets/diaz1886/KEY_FROZEN.tsv`)
 - Every confirmed 3-digit syllable code in the 1885 codebook equals its 1886 `KEY_FROZEN.tsv` code shifted by **`-50`**.
@@ -15,11 +21,10 @@ Status: read in part (71 of 98 cipher words read across four 1885 codebook teleg
   - **`DLI.2.292.1` (21/33 words = 63.6%):** *por decreto de hoy manda suspender ... generales de elección en los lugares donde consiguió triunfo la oposición*; *Si lo cree conveniente, es el momento de obrar ... personalmente obrar ... hombre*.
   - **`DLI.2.299.1` (25/33 words = 75.8%):** *un general = Cisneros ... dadas por el otro ... tengo noticia de que Cisneros an[da] preparando ... ya mandó á alguien ... procederé luego en su contra ... proceder de lleno contra la gente de Lampazos*.
   - **`DLI.3.409.1` (13/13 words = 100.0%, cat. 10747):** anchored by Reyes's boxed draft above the 8 coded lines.
-- **Cervantes two-digit cipher (`DLI.2.333.1`):** separate 2-digit key; `scripts/replay_1446.py` measures **64/110 held-out digits (58.2%)** and 2 cipher words read (*aprehendasele*, *aprehenderlo*).
+- **Cervantes two-digit cipher (`DLI.2.333.1`):** a separate key, moved to `targets/cervantes1885/` (section 1a).
 
 ## Remaining gaps
 - Open 1885 codebook groups absent from `targets/diaz1886/KEY_FROZEN.tsv` (`1446`, `3689`, `11448`, `454`, `6369`, `4945` in `2.283.1`; `11400`, `2558`, `4548`, `571`, `2657`, `5335`, `3148`, `2527`, `5280`, `11725`, `7261`, `12036` in `2.292.1`; `11754`, `164`, `1144`, `4061`, `1232`, `9503`, `1900`, `2311` in `2.299.1`) - blocker: no-key-material; these 4- and 5-digit groups do not appear in the 1886 frozen key and require additional 1885 Reyes–Díaz cipher/clear pairs.
-- Cervantes two-digit telegram `DLI.2.333.1` (only 2 cipher words read; 64/110 held-out digits = 58.2%) - blocker: no-key-material; different 2-digit key from the 1885 Reyes codebook with limited parallel clear text.
 
 ## Transcription doubts
 - `366-250-310-312-110` (`DLI.2.283.1`, Villarreal syllable chain) - read: `Villarreal` (struck and corrected on the CEHM scan); checked: image, decode, parallel minute `DLI.2.283.2`.

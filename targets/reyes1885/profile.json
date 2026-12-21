@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "reyes1885",
-  "title": "Bernardo Reyes to Porfirio Díaz, 1885 codebook telegrams & Cervantes 2-digit cipher (catalogues 1446 & 10747)",
+  "title": "Bernardo Reyes to Porfirio Díaz, 1885 codebook telegrams (catalogues 1446 & 10747)",
   "documents": [
     {
       "id": "DLI.2.283.1",
@@ -101,67 +101,6 @@
       }
     },
     {
-      "id": "DLI.2.333.1",
-      "read": "not read",
-      "shelfmark": "CEHM-Carso, Fondo DLI, DLI.2.333.1",
-      "date": "18 Nov 1885",
-      "year": 1885,
-      "country": "Mexico",
-      "route": "Julio M. Cervantes (Saltillo) to Bernardo Reyes (Monterrey)",
-      "language": "Spanish",
-      "pages": 1,
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "none"
-        ]
-      },
-      "length": {
-        "tokens": 110,
-        "unit": "code groups",
-        "measured": true,
-        "file": "texts/DLI.2.333.1.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/333/1/DLI.2.333.1.0001.jpg",
-        "notes": "Separate Cervantes 2-digit homophonic cipher (1..86); 110 two-digit groups across 8 runs."
-      },
-      "places": {
-        "from": "Saltillo",
-        "to": "Monterrey"
-      }
-    },
-    {
-      "id": "DLI.4.649.1",
-      "read": "not applicable",
-      "shelfmark": "CEHM-Carso, Fondo DLI, DLI.4.649.1",
-      "date": "15 Apr 1886",
-      "year": 1886,
-      "country": "Mexico",
-      "route": "Bernardo Reyes (Monterrey) to Porfirio Díaz (Mexico City)",
-      "language": "Spanish",
-      "pages": 1,
-      "cleartext_in_document": "interspersed",
-      "plaintext": {
-        "location": [
-          "separate folio"
-        ],
-        "source": "DLI.4.648.1 (word-for-word clear draft, used as training data in targets/diaz1886/KEY_FROZEN.tsv)."
-      },
-      "length": {
-        "tokens": 40,
-        "unit": "code groups",
-        "measured": true,
-        "file": "texts/DLI.4.649.1.txt"
-      },
-      "transcription": {
-        "by": "llm from images",
-        "source": "http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/4/649/1/DLI.4.649.1.0001.jpg",
-        "notes": "Excluded from reyes1885 counts: uses the 1886 codebook and already has clear draft DLI.4.648.1 in targets/diaz1886."
-      }
-    },
-    {
       "id": "DLI.3.409.1",
       "read": "read",
       "shelfmark": "CEHM-Carso, Fondo DLI (Bernardo Reyes), DLI.3.409.1 (cat. 10747)",
@@ -198,10 +137,9 @@
   ],
   "system": {
     "types": [
-      "code",
-      "homophonic"
+      "code"
     ],
-    "summary": "Two distinct Nov 1885 systems: (1) 1885 Reyes–Díaz codebook (3-digit syllables 100..420 + 4/5-digit alphabetical dictionary 1000..12036 + qqs. plural + centavos verb suffixes, distinct from 1886 diaz1886/KEY_FROZEN.tsv with 23 confirmed conflicts); (2) Gen. Julio M. Cervantes's 2-digit homophonic substitution (1..86) in DLI.2.333.1.",
+    "summary": "1885 Reyes–Díaz codebook: 3-digit syllables 100..420 and a 4/5-digit alphabetical dictionary 1000..12036 with qqs. plural and centavos verb suffixes, distinct from the 1886 table (diaz1886/KEY_FROZEN.tsv, 23 confirmed conflicts).",
     "symbol_kind": "digits",
     "diacritics": {
       "used": false
@@ -217,14 +155,14 @@
     },
     "key_order": "alphabetical",
     "word_division": "kept",
-    "distinct_symbols": 112
+    "distinct_symbols": 101
   },
   "conditions": {
     "prior_solution": {
       "exists": "partial",
       "found": "during attempt",
       "used": true,
-      "where": "DLI.4.649.1 has clear draft DLI.4.648.1 (used in targets/diaz1886); DLI.2.283.1 has parallel clear minute DLI.2.283.2; sibling translated telegrams on CEHM-Carso provide key pairs (PRIOR_ART.md)."
+      "where": "DLI.2.283.1 has parallel clear minute DLI.2.283.2; sibling translated telegrams on CEHM-Carso provide key pairs (PRIOR_ART.md)."
     },
     "inputs": [
       "images"
@@ -280,6 +218,12 @@
       "kind": "verification",
       "what": "Write-up: profile brought in line with NOTES and the reading (DLI.2.292.1 read in part, 21/33 words; DLI.3.409.1 date and route; places for the atlas). The page covers the four 1885 codebook telegrams only: the Cervantes telegram DLI.2.333.1 is a different key (one key, one entry) and stays open in catalogue 1446, and DLI.4.649.1 belongs to the 1886 table (diaz1886). No CEHM image reproduced (rights reserved); the page links the scans.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "One key, one entry (round-20 review, owner's decision of 21 Dec 2026): Cervantes's two-digit telegram DLI.2.333.1, a different key, moved with its transcription, key_cervantes_2digit.tsv and its coverage check to targets/cervantes1885; DLI.4.649.1, a telegram in the 1886 table (diaz1886 KEY_FROZEN cites it as evidence), removed from documents and outcome.texts and kept only as context. Counts of the four 1885 telegrams unchanged (scripts/replay_1446.py: 71/98); distinct code groups measured 101.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -294,7 +238,7 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on plaintext from external sources",
-    "method_basis": "Partial 1885 codebook recovered from contemporary CEHM translations (including DLI.2.283.2) and Cervantes 2-digit key seeded from DLI.2.285.1; DLI.2.292.1, DLI.2.299.1, and DLI.2.333.1 remain incomplete.",
+    "method_basis": "Partial 1885 codebook recovered from contemporary CEHM translations (including DLI.2.283.2) and Reyes's boxed draft on DLI.3.409.1, extended by 28 sentence-confirmed values shifted from the 1886 table; DLI.2.283.1, DLI.2.292.1 and DLI.2.299.1 remain incomplete.",
     "key_evidence": "Cross-document agreement across DLI.2.283.2, 2.300.1, 2.306.1, 2.387.1, 2.388.1, 3.452.1, 3.455.1, 3.535.1 (e.g. 4794=orden in 3 documents, 310=r in Garcia/Cervantes/Villarreal) plus strict alphabetical ordering.",
     "verification": [
       "independent clear copy",
@@ -338,11 +282,6 @@
         "item": "Open 1885 codebook groups absent from diaz1886/KEY_FROZEN.tsv",
         "blocker": "no-key-material",
         "detail": "Remaining 4- and 5-digit groups across DLI.2.283.1, 2.292.1, and 2.299.1 are not in the 1886 frozen key."
-      },
-      {
-        "item": "Cervantes two-digit telegram DLI.2.333.1 (2 words read, 64/110 held-out digits = 58.2%)",
-        "blocker": "no-key-material",
-        "detail": "Different 2-digit key from the 1885 Reyes codebook."
       }
     ],
     "texts": [
@@ -405,28 +344,6 @@
         "holes": 12,
         "read_share": 0.6364,
         "summary": "Reyes reports that the state governor by decree ordered the suspension of elections where the opposition won, and asks whether it is the moment to act."
-      },
-      {
-        "doc": "DLI.2.333.1",
-        "label": "Cervantes to Reyes (DLI.2.333.1, separate 2-digit key)",
-        "transcription": "texts/DLI.2.333.1.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md",
-        "language": "es",
-        "state": "decoded, not read",
-        "summary": "Separate two-digit key (2 cipher words read: aprehendasele, aprehenderlo; 64/110 held-out digits = 58.2%)."
-      },
-      {
-        "doc": "DLI.4.649.1",
-        "label": "DLI.4.649.1 (1886 codebook, excluded — left to targets/diaz1886)",
-        "transcription": "texts/DLI.4.649.1.txt",
-        "decryption": "decryption.txt",
-        "reading": "reading.md",
-        "translation": "translation.md",
-        "language": "es",
-        "state": "not prose",
-        "note": "Uses the 1886 codebook (word-for-word clear draft DLI.4.648.1 in targets/diaz1886/KEY_FROZEN.tsv); excluded from 1885 counts."
       },
       {
         "doc": "DLI.3.409.1",
