@@ -60,14 +60,14 @@
 <p class="readjump"><a href="#texts">Go to the full text &darr;</a></p><!-- /readjump -->
 <p class="sub">A letter from the Prussian campaign, almost all in numbers. The chancery wrote its decipherment over most lines but left six lines without one. The letter table rebuilt from the other lines reads them.</p>
 <p class="meta">Daniel Bourdeau &middot; posted <time datetime="2026-12-09">9 December 2026</time> &middot; updated <time datetime="2026-12-16">16 December 2026</time></p>
-<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: partial (92% of cipher words sure, not the sign count)</p><!-- /outcome -->
+<p class="outcome">Method: <a href="glossary.html#adjpt" title="key recovered based on adjacent plaintext">key from adjacent plaintext</a> &middot; Extent: partial (94% of cipher words sure, not the sign count)</p><!-- /outcome -->
 <p class="credits">Contributed by <a href="contributors.html#kvant">Viktor Kvant</a> (solution) and <a href="contributors.html#dudout">Brice Dudout</a> (verification)</p><!-- /credits -->
 <div class="seal partial" aria-hidden="true"><span class="long">adjacent plaintext</span></div>
 </section>
 <main>
 <nav class="toc" aria-label="On this page"><span>On this page</span><a href="#the-letter">The letter</a><a href="#the-cipher">The cipher and the key</a><a href="#how-it-was-found">How the key was found</a><a href="#the-reading">The reading</a><a href="#how-it-was-checked">How it was checked</a><a href="#what-remains-open">What remains open</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <div class="callout glance">
-<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial (92% of cipher words sure, not the sign count)</span></p>
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key from adjacent plaintext &middot; partial (94% of cipher words sure, not the sign count)</span></p>
 <dl>
 <dt>The letter</dt><dd>Herman Wrangel to King Gustav II Adolf, headed &ldquo;20 Aug: 628&rdquo;: a German letter written almost entirely in dot-separated numbers.</dd>
 <dt>Where</dt><dd>Stockholm, Riksarkivet, letters to Gustav II Adolf, SE/RA/1133/1133.07/34, fol. 56r&ndash;v (image series R0002229, images 334 right and 335 left). Catalogue 5304 is the six lines in the middle of 334 right that carry no decipherment of their own.</dd>
@@ -153,6 +153,26 @@ forstecket, und wi die Draguner wi Dra-</pre></details>
 
 it happened that four companies of Cossacks and three companies of dragoons hid themselves behind the village in a
 hollow, and when the dragoons, when the dra[goons came into the village] ...</pre></details>
+<h3>Philipp Sadler to Axel Oxenstierna, Wormditt, 2 Oct 1628 (bare, Riksregistraturet A0038656_00159)</h3>
+<p>Sadler relays field orders during the autumn 1628 Prussian campaign: if the enemy&#x27;s main force cannot be hindered in its crossing without hazard, the commander shall join his troops with His Majesty.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wrangel1628/transcription_sadler_1628.txt">transcription_sadler_1628.txt</a></p><pre translate="no"># Wormditt, 2 October 1628 (Riksarkivet, Riksregistraturet SE/RA/1112.1/B/161, A0038656_00159, fol. 269)
+# Philipp Sadler to Chancellor Axel Oxenstierna
+# Completely bare (zero contemporary glosses). 38 tokens (37 active letter/nomenclator + 1 null 105; {203} = Ihro Maj:t confirmed by clear clause six words later).
+
+Dass feindes meiste oder gantze macht [10 102 61 16 34 35 107 65 52] sonder hazard, [11 70 53 60 74 11 28 34 35 15] soll Er mit seinen trouppen [105 46 74 22 60 102 74 58] {203} [22 17 11 70 61 13 57 70 35 34 15], und anhero, mit den meisten trouppen sich mit Ihro Maj:t zu conjungiren.</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wrangel1628/decryption_sadler_1628.txt">decryption_sadler_1628.txt</a></p><pre translate="no"># Wormditt, 2 October 1628 (Riksregistraturet SE/RA/1112.1/B/161, A0038656_00159, fol. 269)
+# Deterministic replay with targets/wrangel1628/key.tsv (+ 52=g, 57=g, 107=z, 105=null, 203=Ihro Maj:t).
+
+Dass feindes meiste oder gantze macht &lt;amuberzug&gt; sonder hazard, &lt;nithindern&gt; soll Er mit seinen trouppen &lt;sichmit&gt; {203=Ihro Maj:t} &lt;coniungiren&gt;, und anhero, mit den meisten trouppen sich mit Ihro Maj:t zu conjungiren.</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wrangel1628/reading_sadler_1628.md">reading_sadler_1628.md</a></p><pre translate="no"># Philipp Sadler to Chancellor Axel Oxenstierna, Wormditt, 2 October 1628
+
+# Source: Riksarkivet (Stockholm), Riksregistraturet SE/RA/1112.1/B/161, A0038656_00159, fol. 269.
+# Completely bare (zero contemporary glosses). 8/8 cipher words (38/38 tokens) decoded cleanly with targets/wrangel1628/key.tsv.
+
+Dass feindes meiste oder gantze macht am uberzug sonder hazard nit hindern, soll Er mit seinen trouppen sich mit Ihro Majestaet coniungiren, und anhero mit den meisten trouppen sich mit Ihro Majestaet zu conjungiren.</pre></details>
+<details class="ftext"><summary>Translation</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wrangel1628/translation_sadler_1628.md">translation_sadler_1628.md</a></p><pre translate="no"># English translation: Philipp Sadler to Chancellor Axel Oxenstierna, Wormditt, 2 October 1628
+
+If he cannot hinder the greater or whole force of the enemy in their crossing without hazard, he shall join his troops with His Majesty, and come hither with the greater part of his troops to join His Majesty.</pre></details>
 <p class="ftext">Key: <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/wrangel1628/key.tsv">key.tsv</a></p>
 <!-- texts:end -->
 <!-- replay:start -->
@@ -166,13 +186,13 @@ hollow, and when the dragoons, when the dra[goons came into the village] ...</pr
 <p class="muted">Transcription, key, decryption, reading, translation and review notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/wrangel1628">targets/wrangel1628/</a>.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Viktor Kvant and Brice Dudout, “Herman Wrangel to Gustav II Adolf, 20 August 1628 (Riksarkivet R0002229)”, Cyphersolver, posted 9 December 2026, updated 16 December 2026, repository commit 9d2b0a0b65, https://cyphersolver.com/wrangel1628.html.</p>
-<p class="citebtns"><button type="button" data-copy="Viktor Kvant and Brice Dudout, “Herman Wrangel to Gustav II Adolf, 20 August 1628 (Riksarkivet R0002229)”, Cyphersolver, posted 9 December 2026, updated 16 December 2026, repository commit 9d2b0a0b65, https://cyphersolver.com/wrangel1628.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-wrangel1628,
+<p class="citetext">Viktor Kvant and Brice Dudout, “Herman Wrangel to Gustav II Adolf, 20 August 1628 (Riksarkivet R0002229)”, Cyphersolver, posted 9 December 2026, updated 16 December 2026, repository commit 8acb00da08, https://cyphersolver.com/wrangel1628.html.</p>
+<p class="citebtns"><button type="button" data-copy="Viktor Kvant and Brice Dudout, “Herman Wrangel to Gustav II Adolf, 20 August 1628 (Riksarkivet R0002229)”, Cyphersolver, posted 9 December 2026, updated 16 December 2026, repository commit 8acb00da08, https://cyphersolver.com/wrangel1628.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-wrangel1628,
   author = {Viktor Kvant and Brice Dudout},
   title = {Herman Wrangel to Gustav II Adolf, 20 August 1628 (Riksarkivet R0002229)},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 9 December 2026, updated 16 December 2026, repository commit 9d2b0a0b65},
+  note = {posted 9 December 2026, updated 16 December 2026, repository commit 8acb00da08},
   url = {https://cyphersolver.com/wrangel1628.html}
 }">Copy BibTeX</button></p>
 </details>
