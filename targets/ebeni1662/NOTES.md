@@ -75,7 +75,7 @@ Readings keep the spelling the key gives (z for sz, cz for cs, i for j, no long 
 - Clear words of R4945 lines A01-A02 and R4946 D17-D19 are read in part; they are not cipher and are not counted - blocker: illegible to this reader; someone used to the hand could read more.
 
 ## Escalation
-- [x] siblings: the other Benigni records on DECODE that were looked at (R4943, R4944, R4948-R4957) are figure ciphers as far as reported; no key sheet in these signs was seen. R4954, described as mostly signs, was not compared sign by sign.
+- [x] siblings: the key sheets R4950, R4951, R4953 and R4954 of the same collection were looked at: figures, or in R4954 a different set of signs. R4944 is a figure cipher (`targets/benigni05`); R4943 and the other letters are figure ciphers as catalogued.
 - [x] clear-pages: covers and outer sides read; they give the names and the pencil notes only.
 - [x] known-keys: none in these signs in this repository (teleki1678 uses figures; kemeny1628's R4933 uses letters).
 - [x] print: see "Who read them before"; *Teleki Mihály levelezése* II not opened.
