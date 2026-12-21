@@ -218,6 +218,16 @@
    "kind": "transcription",
    "what": "Pull request #2740 (Vincent Johansson, follow-up of #2700; merged in review round 18, 20 Dec 2026): DLXXIII.1.30.15-49 (Clave #10, the Bravo table shifted by -1) paragraphs 1-2 transcribed as clave10_1-30-15-49_p1p2.runs (62 runs, 447 groups, 3 '?') and sheet 2 as clave10_1-30-15-49_sheet2.runs (14 runs, 124 groups, 5 '?'), each a single pass by one reader with no second reader yet; paragraph 3 decoded with the -1 shift in clave10_1-30-15-49_p3_decode.md (decoded in part, 14 provisional values in {...}, 13 [N] open; no reading claimed); the Clave #10 letter block, 25 codes under 51, in clave10_letter_block_johansson.tsv (codes 8, 15, 18, 19, 27, 28, 40 of P1-P2 and sheet 2 left unfitted). The review (AI agent) recounted every run, group and per-code count (0 mismatches) and matched P1 L3-L7c and sheet 2 L1-L2b on the CEHM scans; the '?' at P1 L4 are under the blue stain. Brice Dudout's cross-check: 52 codes agree with his independent syllabary under the -1 shift, 0 conflicts, one divergence at es (79 in Clave #10 against 81 in the Bravo traffic, a one-slot local difference). No value adopted into the Téllez tables and no count changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Follow-up PR to #2740 (merged in 0970e2b): adds full raw mechanical decode of DLXXIII.1.30.15-49 paragraphs 1-2 (62 runs, 447 groups, 3 '?') and sheet 2 (14 runs, 124 groups, 5 '?') in clave10_1-30-15-49_p1p2_sheet2_decode.md (decoded in part, single reader), 25-row provenance-tiered code inventory in clave10_new_discoveries.tsv (0 zero-occ; out-of-sample Bravo hits at 236=seis -> 237 oct8.consensus:L8, tentative 166=ve -> 167 sib_1-32-3-41_p2.runs:L4 Rivero, table-confirmed 136=pi and 164=va; 13 clave10_only_provisional >=51 codes with 0 Bravo hits), and standalone verifier verify_clave10_p1p2_sheet2.py. Notes Brice Dudout's independent 7/7 convergence and 221 198 = Secretaria de Guerra / 192 = destac(a) proposals from PR #2740. No value adopted into the unshifted Bravo tables and no count changed; SHA256SUMS untouched. Verifier rerun in review round 19 (AI agent): all counts and Bravo hits reproduce.",
+   "result": "partial"
   }
  ],
  "outcome": {

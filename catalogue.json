@@ -12418,8 +12418,8 @@
    "language": "French",
    "region": "France",
    "period": "1701-1800",
-   "shelfmark": "Archives nationales, AE/B/I/115-145 (Correspondance reçue du consulat d'Alger), f. 119-137",
-   "folio_note": "14 folios of cipher",
+   "shelfmark": "Archives nationales, AE/B/I/133 (Correspondance consulaire, Alger, 1767-1769), ff. 119r-135r (series AE/B/I/115-145)",
+   "folio_note": "17 leaves of mixed clear and cipher, ff. 119r-135r (Vallière to the duc de Praslin, Algiers, 30 Dec 1767, dispatch no. 86, by way of Mahon); f. 136r an enciphered 'état des donatives secrètes', f. 137r its plaintext (Brice Dudout, issue #2819).",
    "cls": "A",
    "status": "AN inventory: 'Document non décrypté pour la partie chiffrée, notamment les f° 119 à 132'. Dozens of Algiers 'lettres chiffrées' of 1750-73 in the same series are summarised (deciphered). The 24 Oct Archives nationales sweep closed the consular letters whose content the inventory summarises; this inventory marks these folios as not deciphered.",
    "why": "French-Algerian relations and Mediterranean corsairing in 1767.",
@@ -12461,7 +12461,11 @@
     "duplicates": "known.py run on the shelfmark and correspondents (2 Nov 2026): only this entry's own rows in catalogue.json/CATALOGUE.md/candidates.json; no other catalogue id or target folder covers it. no overlap.",
     "verdict": "open"
    },
-   "repository": "an"
+   "repository": "an",
+   "outcome": "attempted, open: 1,186 of 1,624 cipher words sure (73.0%) with a merged key (Dudout, issue #2819)",
+   "known": "Attempted by Brice Dudout with Claude agents (issue #2819, 25 Nov and 19 Dec 2026), from a reproduction ordered from the Archives nationales (private use, not republished). A numeric nomenclator of about 680 codes, the same code as Vallière's 1765 dispatches (AE/B/I/132 ff. 36r-46r, with a period interlinear decipherment of about 330 groups) and as the Algiers consulate code of targets/sartine1775 (243 of 286 shared codes agree with its key_v3; post hoc, not pre-registered). Two blind transcriptions (2,836 groups, 99.7% agreement). With a merged key (his, key_v3 where he had no value, and 27 written decisions) the letter reads 1,186 of 1,624 cipher words sure (73.0%), 369 probable, 33 restored, 36 unresolved; no person has read it as sentences. His 170 = mon (7 of 7 places) agrees with the 1762 clerk's value that Andrew Beling's PR #2907 adopted for sartine1775.",
+   "open": "36 unresolved words and 19 single-source values; the merged key not measured (earlier held-out tests spent); a blind re-reading by a reader who has not seen the text; a second Vallière dispatch of 1766-68; an image check of the doubtful groups. Asked of him: the transcription, merged key with the 27 decisions and word table as a pull request into targets/valliere1767/ (text only).",
+   "as_of": "2026-12-20"
   },
   {
    "id": 544,
@@ -37034,71 +37038,6 @@
    }
   },
   {
-   "id": 1172,
-   "counted": true,
-   "language": "French",
-   "region": "Scandinavia",
-   "cls": "C",
-   "seen": "image",
-   "source": "Calames/Biblissima/FranceArchives sweep",
-   "score_note": "Scored from the catalogue description during the Oct 2026 Calames/Biblissima/FranceArchives sweep (research/calames_biblissima/); not viewed",
-   "prior_art": "open (checked 28 Oct 2026: Calames notice, web search for published decipherment found nothing, repo ledgers/DECODE via known.py) Printed edition: not found in the printed edition checked (Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text).",
-   "links": [
-    {
-     "label": "Calames notice, 1 Oct 1672",
-     "href": "https://calames.abes.fr/pub/ms/Calames-201912315123998119"
-    },
-    {
-     "label": "Foli@ H 258 t. 9",
-     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3647"
-    },
-    {
-     "label": "Foli@ H 258 t. 10 (period tables ff. 257-261)",
-     "href": "https://folia.scdi-montpellier.fr/recherche-folia/3634"
-    }
-   ],
-   "year": 1672,
-   "date": "16 Jul - 8 Oct 1672",
-   "title": "Queen Christina of Sweden (Rome) → marquis del Monte and Texeira, four partly ciphered letters",
-   "correspondents": "Christine de Suède → marquis del Monte; Texeira",
-   "place": "Rome",
-   "period": "1651-1700",
-   "shelfmark": "Bibliothèque universitaire historique de médecine de Montpellier (Université de Montpellier), H 258 (Manuscrits de la reine Christine), letters nos. 87 (f. 110), 90 (f. 113), 100 (ff. 130-131), 102 (f. 133)",
-   "folio_note": "'Lettre en partie chiffrée', originals with red wax seal; 87 and 102 concern Norrköping and the diet",
-   "status": "Catalogue: 'Lettre en partie chiffrée'. No decipherment noted. Not on DECODE. Checked 28 Oct 2026: 28 Oct 2026 verify: no. 100 (ff. 130-131) confirmed 'en partie chiffrée'; no images online; no decipherment found. Printed-edition check, 28 Oct 2026: Not found in the printed edition checked. Arckenholtz t. III prints Christina's 1672 instruction for the marquis del Monte (Diet of 1672) and mentions Texeira; the four letters of 16 Jul-8 Oct 1672 were not found in t. III or t. IV text OCR search only. Update 2 Dec 2026: online on Foli@ (t. 9 ff. 110, 113, 130v, 133; t. 10 holds the period tables). By Brice Dudout's report (issue #1135, follow-up of 1 Dec 2026), the period table of t. 10 f. 261 with the nomenclator of f. 259 reads the four letters: 29 cipher runs, 467 digits (transcribed by a reader who did not have the table), about 380 characters, 70 units, 63 sure, 5 probable, 2 unresolved ('97% read by sense'); every nomenclator code followed by a null 80-88 or 3; content on Christina's jewels (to the internuncio at Brussels, via Antwerp), 'turbolenze nella Fiandra', Texeira, the French ambassador's visit. His lexical-coverage test failed (0.505 against 0.567); two digit corrections were made after the measurement by a reader who was not blind. Not counted as read here: the read bar decides it, and the reading is expected as a target folder by PR with the unresolved and probable units in Remaining gaps and a reading review by someone other than the contributor's agents. Images: BU historique de médecine, Université de Montpellier (Foli@); finds by Brice Dudout (with Claude Opus 5.5 agents), issue #1135, 1 Dec 2026 [contributor's report, not checked here: the Folia host was not reachable from the maintainers' session on 2 Dec 2026]. Decision by Daniel Bourdeau, 2 Dec 2026.",
-   "why": "The ex-queen's own cipher in her Roman years, instructing her Swedish agent.",
-   "importance": 3,
-   "solvability": 2,
-   "difficulty": 3,
-   "verify": "Check the contributor's PR (target folder): apply t. 10 ff. 261 + 259 to the four letters, list the 2 unresolved and 5 probable units, reading review.",
-   "ark": "",
-   "scored": "vetted",
-   "access": "online",
-   "access_note": "online on Foli@ (Montpellier), IIIF, public domain per the manifests; Calames says reproduction needs authorisation, so images are linked, not committed (issue #1135)",
-   "vetting": {
-    "date": "2026-12-02",
-    "by": "claude vetting batch 06; updated 2 Dec 2026 by Claude (AI agent) for Daniel Bourdeau from issue #1135",
-    "seen": {
-     "kind": "scan",
-     "where": "Foli@ H 258 t. 9 (https://folia.scdi-montpellier.fr/recherche-folia/3647) ff. 110, 113, 130v, 133, viewed by Brice Dudout (issue #1135, 1 Dec 2026); not opened by the maintainers (Folia host refused from this session, 2 Dec 2026).",
-     "extent": "Four partly ciphered letters, 16 Jul - 8 Oct 1672: 29 cipher runs, 467 digits (contributor's count).",
-     "cipher": "By the contributor's report: Italian 2-digit letter and syllable codes with an alphabetical nomenclator, each name code followed by a null; no decipherment of the time is on or with the letters and no clear copy was found."
-    },
-    "prior_art": {
-     "decode": "Searched the DECODE dumps in the repo via known.py (Christine de Suede, H 258, Hacki, Montpellier): no record; not on DECODE.",
-     "tomokiyo": "Tomokiyo's cryptiana: no page on Queen Christina's Montpellier H 258 ciphers found by known.py or web search.",
-     "lasry": "No Lasry paper or GL.htm entry on Christina's Montpellier papers found by known.py or web search.",
-     "edition": "Arckenholtz t. III prints Christina's 1672 instruction for del Monte but the four letters were not found in t. III or t. IV by OCR search.",
-     "literature": "Web search (French) on Hacki, Christine de Suede, lettres chiffrees, Pologne, H 258 returned only kingkristina.blogspot.com transcriptions of clear letters; no cipher study. H 258 is credited as a digitised Montpellier collection (Collections Universite de Montpellier) on kingkristina.blogspot.com, which transcribes other H 258 letters; the lead says images of these sheets are not online, which I could not confirm either way."
-    },
-    "key_check": "Period tables in t. 10 ff. 257-261 (lead 1173): f. 261 + f. 259 fit by the contributor's report; not tested here (images not opened).",
-    "duplicates": "known.py on 'Christine de Suede', 'H 258' and 'Hacki': hits only the sibling Montpellier leads 1169-1173 and research/calames_biblissima/candidates.json; no catalogue entry or target covers H 258.",
-    "verdict": "open",
-    "key_in_volume": "H 258 t. 10 ff. 261 (small Italian table: a 21/24 ... z 67, syllables al 00 ... to 25, nulls 3 and 80-88) and 259 (alphabetical Italian nomenclator 101-552): by Brice Dudout's report (issue #1135) they read the four letters (70 units, 63 sure); not tested here."
-   },
-   "repository": "montpellier"
-  },
-  {
    "id": 1175,
    "counted": true,
    "language": "French",
@@ -43436,9 +43375,9 @@
    },
    "repository": "cehm",
    "outcome": "attempted, open",
-   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6 and 34.3344.1 (targets/villa1914, status in progress, no page; 17 of 18 and 7 of 10 coded words under the contributor's preferred readings). In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66).",
-   "open": "14.1354.1 (one 45-number telegram) and 18.1770.1-4 (numeric code groups): viewed only, not attempted. 17.1648.2-3 (pencil note 'No se entiende'): not read; the page of 1795.1 that would cover 27 April is missing from the scans. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3433.1-2 (two-digit system, online) and 35.3464.1 (plain-word code telegram), not attempted. The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
-   "as_of": "2026-12-14"
+   "known": "Read: CMXV.15.1420.3-6 and 15.1430.3-3 with the Hernández key card (targets/hernandez1911, written up; class read, 14 of 14 cipher words; 1430.3-3 also carries a pencil decipherment of the time). Read in part: 18.1770.2-4 with the signer's key card (targets/mexico1911, written up; 59 of 65 letters, 90.8%); 15.1432.1-4 and 16.1561.7-13 with the Clave G.A. card (targets/mccarty1911, written up; 39 of 41 words, 95.1%), with 17.1695.1-2 read from the decipherment of the time and 1695.2-2 decoded, not read; 16.1551.3-4, 16.1561.3-13, 16.1561.5-13 and 16.1569.3-10 with a turning grille (targets/nuevaclave1911, written up; 64 of 77 words sure, 83%); 18.1777.1-6 (targets/duron1911, written up; 15 of 19 words, 78.9%, key not validated); 31.3092.3-6 and 34.3344.1 (targets/villa1914, status in progress, no page; 17 of 18 and 7 of 10 coded words under the contributor's preferred readings; 20 Dec 2026: Seth McIntyre's full 3 x 10 key grid, issue #2813, agrees with 40 of 41 values of its key.tsv and fills 33 = rr, 37 = z, 69 = 99 = ch, giving CHAO and TERRAZAS; recorded in targets/villa1914/grid_mcintyre.tsv, not yet adopted). 33.3231.2-2 (15 groups): decoded with the same grid by McIntyre, 'AL ING BONILLA COMO' (not checked on the image). 35.3464.1 (2 Aug 1914, Consul Hernández's relay of Villa's offer to President Carbajal, a plain-word code in which each code word stands a little earlier in the alphabet than its plain word): read in part by Seth McIntyre (issue #2813, with Claude Fable 5.2): 20 sure and 12 doubtful code words, 4 unread (custodia, sobreverterse, contender, durable); Villa through Consul Hernández puts forward [?a civilian] president, with General Felipe Ángeles as the fallback, and undertakes to respect the lives of soldiers and civilians. The round-18 review checked his transcription against the CEHM image word for word and the 32 code/plain pairs keep alphabetical order with no break; not built into a target. In targets/duron1911/siblings, not filed as targets: 15.1420.5-6 read in part with the Hernández card (10 of 19 words); 15.1420.6-6, 15.1432.3-4 and 15.1447.1-3 decoded, not read. 16.1561.4-13 was deciphered at the time and 16.1561.10-13 is clear text (typed in CMXV.18.1795.1, entry 66).",
+   "open": "14.1354.1 (one 45-number telegram) and 18.1770.1-4 (numeric code groups): viewed only, not attempted. 17.1648.2-3 (pencil note 'No se entiende'): not read; the page of 1795.1 that would cover 27 April is missing from the scans. 15.1420.6-6, 15.1432.3-4, 15.1447.1-3 and 17.1695.2-2: decoded, not read. 16.1561.12-13 (listed by the CEHM as partly read): three words and \"armisticio\" decoded with the Clave G.A. card from the groups Craig Vander Galien gives (issue #2215; the sender's version, Vazquez Gomez, Memorias politicas, part I, ch. XI; targets/mccarty1911, not counted); the rest of the wire not worked here. 1914: 35.3433.1-2 (two-digit system, online), not attempted; 35.3464.1 read in part by McIntyre (see known): the 4 unread and 12 doubtful code words (cerodos = civil reads badly in two places; ciudadano keeps the alphabetical order and is untried), and the plain original that the secret-service report 35.3468.1 says was attached, to be looked for in legajo 35. The unread words of the read-in-part telegrams above. The CEHM images are online; no outside blocker is recorded for these.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 1463,
@@ -43586,16 +43525,16 @@
    "shelfmark": "CEHM-Carso, Fondo DLXXIII (Manuscritos del General Guillermo Rubio Navarrete), DLXXIII.1.29.11-30, 1.29.12-30, 1.30.15-49 (clave núm. 10, Lampazos 10 Jul 1913), 1.30.17-49 (transcribes in cipher an order of President Huerta, 19 Jul 1913), 1.31.29-30, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.17-41, 2.41.18-41, 2.41.22-41, 2.41.23-41; 2.41.39-41 (Jan 1918)",
    "folio_note": "About 20 telegrams and letters recorded only as \"EN CLAVE\" (some incomplete); the same legajos hold the keys: DLXXIII.1.28.8-23 (alphabet and syllables), 1.28.14-23 (\"Clave núm. 109, Secretaría de Guerra y Marina\", military vocabulary), 1.29.15-30 (alphabets, syllables and numbers, Zacatecas)",
    "cls": "A",
-   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913). Narrowed 17 Dec 2026: the two telegrams of 28 Apr 1914 carrying one report from the Veracruz front (2.41.1-41 in Clave nº 99, 2.41.19-41 in a presidential table) were read in part, 42 of 51 cipher words, each table recovered from the other telegram's clear words (Hamilton, agp1p7, PR #2592; write-up veracruz1914).",
+   "status": "CEHM: \"EN CLAVE\", no translation; a few siblings carry summaries (1.29.9-30, 2.41.18-41: railway repaired to Gutiérrez north of Fresnillo). Key sheets of the Secretaría de Guerra filed with them. Narrowed 30 Oct 2026: three telegrams in Clave núm. 109 (1.30.16-49, 2.41.9-41, 2.41.13-41) were read by Brice Dudout (write-up rubio1913); the other pieces use other tables and are unread. Narrowed 14 Dec 2026: the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41 and 2.41.41-41) were read with a key recovered from the ciphertext alone (write-up atoyac1918). Narrowed 17 Dec 2026: the two telegrams in a four-row two-figure table (1.30.5-49, José Posada; 1.30.27-49, Rubio to the President, 8 Aug 1913) were read with keys recovered from the ciphertext alone (write-up rubionavarrete1913). Narrowed 17 Dec 2026: the two telegrams of 28 Apr 1914 carrying one report from the Veracruz front (2.41.1-41 in Clave nº 99, 2.41.19-41 in a presidential table) were read in part, 42 of 51 cipher words, each table recovered from the other telegram's clear words (Hamilton, agp1p7, PR #2592; write-up veracruz1914). Narrowed 21 Dec 2026: DLXXIII.1.32.21-41 (Lampazos, 22 Nov 1913, Coronel J. Guerra to Lt. Col. Ernesto Robert), a two-figure alphabetical 3x9 grid, was read in part, 35 of 38 cipher words, with a key recovered from the ciphertext alone (Hamilton, agp1p7, PR #2792; targets/guerra1913). The key sheets 1.28.8-23 (Clave No. 10, a 3x9 grid in another order), 1.28.14-23 (Clave 109) and 1.29.15-30 (Zacatecas syllabary) are not its key; 1.32.3-41 and 1.32.6-41 use a 1-255 syllabary.",
    "why": "Federal army operations against Pablo González and Carranza in the Northeast (Lampazos, Candela, Cañón de Sabinas, Nov 1913) and the defence of Zacatecas before June 1914; Huerta-side cipher is rarely seen.",
    "importance": 3,
    "solvability": 5,
    "difficulty": 1,
    "score_note": "Scored from the CEHM online catalogue record during the Oct 2026 Mexico sweep (research/latam_mexico/); not viewed",
    "outcome": "attempted, open",
-   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone. targets/rubionavarrete1913 (written up, docs/rubionavarrete1913.html; class read, 25 of 29 cipher words, William L. L. Williams V): José Posada (1.30.5-49) and Rubio to the President, 8 Aug 1913 (1.30.27-49), a table of four rows of 26 two-figure groups with a key per telegram, keys recovered from the ciphertext alone. targets/veracruz1914 (written up, docs/veracruz1914.html; class read in part, 42 of 51 cipher words, Hamilton (agp1p7)): DLXXIII.2.41.1-41 (Clave nº 99) and 2.41.19-41 (presidential table), 28 Apr 1914, one report in two tables, each key recovered from the other telegram's clear words. The presidential table does not read 2.41.17-41 (23 of 101 groups valued, no Spanish).",
-   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), and a presidential code (1.31.29-30, 2.41.17-41; 2.41.17-41 is not in the table of 2.41.19-41, read with 2.41.1-41 in veracruz1914). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 1.32.21-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here.",
-   "as_of": "2026-12-17",
+   "known": "targets/rubio1913 (written up, docs/rubio1913.html; class read, 67 of 67 cipher words, Brice Dudout): three telegrams in Clave núm. 109 (DLXXIII.1.30.16-49, 2.41.9-41, 2.41.13-41), read with the printed key sheet 1.28.14-23 and validated on the contemporary pair 2.41.18-41 / 1.29.9-30. targets/atoyac1918 (written up, docs/atoyac1918.html; class read, 45 of 46 cipher words, Craig Vander Galien): the two Clave Atoyac telegrams of 22 Jan 1918 (2.41.40-41, 2.41.41-41), key recovered from the ciphertext alone. targets/rubionavarrete1913 (written up, docs/rubionavarrete1913.html; class read, 25 of 29 cipher words, William L. L. Williams V): José Posada (1.30.5-49) and Rubio to the President, 8 Aug 1913 (1.30.27-49), a table of four rows of 26 two-figure groups with a key per telegram, keys recovered from the ciphertext alone. targets/veracruz1914 (written up, docs/veracruz1914.html; class read in part, 42 of 51 cipher words, Hamilton (agp1p7)): DLXXIII.2.41.1-41 (Clave nº 99) and 2.41.19-41 (presidential table), 28 Apr 1914, one report in two tables, each key recovered from the other telegram's clear words. The presidential table does not read 2.41.17-41 (23 of 101 groups valued, no Spanish). targets/guerra1913 (written up, docs/guerra1913.html; class read in part, 35 of 38 cipher words, Hamilton (agp1p7), PR #2792): DLXXIII.1.32.21-41, Coronel J. Guerra (Lampazos) to Lt. Col. Ernesto Robert, 22 Nov 1913, an alphabetical 3x9 two-figure grid (A-I / J-R / S-Z), key recovered from the ciphertext alone; figure 65 and two clerk slips (s[e], Vill[a]) are the holes.",
+   "open": "The other 'en clave' pieces, which use other tables (rubio1913 NOTES: these tables are not in the file): an alphabetical numerical syllabary 1-255 for the traffic with Téllez and the División del Bravo (the draft 1.30.17-49 carries a pencil interlinear decipherment), and a presidential code (1.31.29-30, 2.41.17-41; 2.41.17-41 is not in the table of 2.41.19-41, read with 2.41.1-41 in veracruz1914). The rest of the listed pieces (1.29.11-30, 1.29.12-30, 1.30.15-49, 1.32.3-41, 1.32.5-41, 1.32.6-41, 2.41.22-41, 2.41.23-41, 2.41.39-41) not attempted here. 1.32.3-41 and 1.32.6-41 (Laredo 8 Oct and 15 Oct 1913) use the 1-255 numbered syllabary, not the 3x9 grid of 1.32.21-41 (PR review #2792).",
+   "as_of": "2026-12-21",
    "verify": "View the key sheets (1.28.8-23, 1.28.14-23, 1.29.15-30) and one telegram (1.30.17-49) at CEHM.",
    "links": [
     {
@@ -47322,6 +47261,91 @@
    "repository": "estense"
   },
   {
+   "id": 1564,
+   "counted": true,
+   "year": 1555,
+   "date": "8 May 1555",
+   "title": "Giuliano Gosellini (Ferrante Gonzaga's secretary) → Ferrante Gonzaga, Milan, 8 May 1555: clear letter with four short numeric cipher passages (123 digits) (the Rossi and Muzio letters formerly listed here are read in part: targets/rossi1537/, targets/muzio1550/)",
+   "correspondents": "Giuliano Gosellini (Ferrante's secretary) → Ferrante I Gonzaga",
+   "place": "Milan",
+   "language": "Italian",
+   "region": "Italy",
+   "period": "1501-1600",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori: Lettera G, Gosellini, Giuliano, cc. 11-14",
+   "folio_note": "08-05-1555: Lettera G, Gosellini, Giuliano, cc. 11-14 (not flagged as cipher in the Estense record). Four short numeric passages, 123 digits in all, three on 12v and one on 13r, inside clear sentences. The record flagged 'Lettera parzialmente cifrata' is cc. 7-10 (4 Apr 1555), which is in clear.",
+   "cls": "B",
+   "status": "Estense catalogue (Lodovico Media Library / Estense Digital Library): Lettera parzialmente cifrata. No decipherment mentioned in the record. Not on DECODE, not in the repo (known.py on the names: no hits). Narrowed and returned to the leads 12 Nov 2026: this entry held five letters. The two Rossi di San Secondo letters of 4 and 8 Nov 1537 (cc. 31-34, issue #428, targets/rossi1537/) and the two Muzio letters of 11 and 12 Jan 1550 (cc. 3-6, issue #405, targets/muzio1550/) are read in part, each in its own cipher, and left this entry. The Gosellini letter was NOT viewed in the vetting of 29 Oct 2026 and was not looked at since; the contributor's first manifest (11 Nov 2026) lists a file with Gosellini in its name that was not sent. Deciphered Italian siblings in the fonds: Francesco d'Este → Ferrante, 13 Apr 1546 (Lettera E, cc. 42-45, interlinear). Update 2026-12-01 (issue #1125, Brice Dudout with Claude, 30 Nov 2026; decision by Daniel Bourdeau, 1 Dec 2026): the cipher is not in cc. 7-10. All eight images of cc. 7-10 (Milan, 4 Apr 1555; manifest 271052f1-dae2-4862-9c25-f7075a7a1cb9, 7r-10v) are clear Italian, 9r-10r blank, 10v address and a clear endorsement: the Estense flag 'Lettera parzialmente cifrata' seems misplaced. The cipher is in the next letter, cc. 11-14, Milan, 8 May 1555, which the catalogue does not flag: four short numeric passages, 123 digits, three on 12v and one on 13r, names or short phrases inside clear sentences (e.g. \"ch'egli per <14 digits>, che fu ammazzato\"), no period decipherment; Gosellini says the matter is safe 'per esser in cifra'. The other Gosellini letters to Ferrante in the series (cc. 15-39, 31 May 1555 to 21 Apr 1556) show no cipher at thumbnail level. Key test (contributor's report, unverified; no pre-registration on file here): the Capilupi 1545-1546 key (capilupi1546, PR #497) does not read the passages. Not read; at 123 digits probably too short for a key recovery without a sibling or a clear copy. Images seen by the contributor's AI agent, not by a person or by the project. Update 2026-12-03 (PR #1178, Malcolm McBratney with Claude, 24 Nov 2026; decision by Daniel Bourdeau, 3 Dec 2026) [contributor's report, not checked here]: the digits of 12v and 13r, transcribed and frozen before the key was opened (research/vetting_2026-12-02_mcbratney_loose_ends/gosellini1564_cc12v-13r_digits.tsv), decoded once with the Muzio household key (targets/muzio1550/key.tsv): 65 of 115 digits valued (0, 1, 7 and 9 have no value), not Italian; 2,808 and 2,785 of 5,000 shuffles score as well or better. The Muzio key does not read it. Their count is 115 digits against 123 in #1125, not reconciled; their reading of the clear word after P2 is 'amalato' where #1125 has 'ammazzato'. Shuffle figures not rerun here (scripts not filed).",
+   "why": "Ferrante's Italian network in cipher: Gosellini as his secretary in 1555; a short numeric cipher of his circle.",
+   "importance": 3,
+   "solvability": 4,
+   "difficulty": 3,
+   "score_note": "Scored from the archive description during the Oct 2026 Italy sweep; location corrected 1 Dec 2026 from Brice Dudout's viewing of the images (issue #1125); not viewed by the project",
+   "verify": "View cc. 11-14 (12v-13r) at full size and transcribe the four passages; look for a sibling in the same numeric cipher or a clear minute of the 8 May 1555 letter; ask the contributor for the Capilupi test files.",
+   "links": [
+    {
+     "label": "Estense record, Gosellini cc. 11-14 (8 May 1555)",
+     "href": "https://lodovico.medialibrary.it/media/schedadl.aspx?id=8e8521e5-fb51-44a4-99e7-09f02c3fa9a9"
+    },
+    {
+     "label": "IIIF manifest, cc. 11-14",
+     "href": "https://edl-jarvis.cultura.gov.it/meta/iiif/8e8521e5-fb51-44a4-99e7-09f02c3fa9a9/manifest"
+    }
+   ],
+   "seen": "image",
+   "source": "Biblioteca Estense (Lodovico Media Library) sweep",
+   "prior_art": "open as far as checked (checked 29 Oct 2026: known.py (your repo + DECODE + Cryptoole list), web search)",
+   "access": "online",
+   "needs_archive_scan": "no",
+   "access_note": "online: Biblioteca Estense, Lodovico Media Library (Mirador viewer from the record page; IIIF manifest edl-jarvis.cultura.gov.it/meta/iiif/<id>/manifest); licence stated CC BY-NC-SA",
+   "ark": "",
+   "scored": "vetted",
+   "repository": "estense",
+   "as_of": "2026-12-03",
+   "vetting": {
+    "date": "2026-12-20",
+    "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+    "seen": {
+     "kind": "scan",
+     "where": "Biblioteca Estense IIIF manifest 8e8521e5-fb51-44a4-99e7-09f02c3fa9a9 ('Lettera di Gosellini, Giuliano a Gonzaga, Ferrante I', cc. 11-14), fetched 20 Dec 2026 without a login from edl-jarvis.cultura.gov.it, which now resolves (it did not on 5 Dec). Eight canvases, 0011r to 0014v, about 3,050 x 4,300 px. The server refuses whole images above about 1,000 px, so 12v and 13r were fetched as 1,024 px tiles at full resolution and stitched to 3,051 px across; the other six pages were read at 764 px.",
+     "extent": "One letter of two bifolia: 11r-14r text, 14v address ('Al Ill.mo et Ecc.mo S. mio p.ne oss.mo il S. don Ferrando Gonzaga', seal). Dated at the foot of 14r 'Di Milano a gli otto di Maggio del LV', signed 'Humil.mo et ecc. ... Giul.o Gosellini'. Cipher only on 12v (three runs) and 13r (one run); all other pages clear Italian.",
+     "cipher": "Four runs of bare digits written in the line of the clear text, about 115 digits in all, with no spaces that mark groups: 12v line 8-9 after 'et dice' (about 36 digits, beginning 6734078568 4 / 7544974 5928 7346 ...), 12v line 10 after 'ch'egli per' (about 14 digits, 7640747403 1927, followed by 'che fu amallato' (ammalato), not 'ammazzato'), 12v lines 15-16 after 'Da' (about 44 digits, beginning 76402 792018 0 / 0138934 ...), 13r lines 8-9 after 'di far saper' (about 19 digits, 76 / 2406592197059 27). Three of the four runs open with 76 or 7640, which looks like a name code. Nothing is written above, below or beside the runs at 3,051 px, and no decipherment is on any of the eight pages. The writer says of the matter 'per esser in cifra, niun danno gliene puo avvenire'."
+    },
+    "prior_art": {
+     "decode": "decode_search.py 'Gosellini', 'Goselini' and 'Estense' (20 Dec 2026): 0 records each; 'Ferrante Gonzaga': one row, BNE MSS/20212/14/1 (1548, Spanish), another letter in another fonds.",
+     "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm (copy of 20 Dec 2026) has the Estense Autografoteca Campori only for the 1544 letter of Cardinal Ercole to Ferrante Gonzaga (reciprocal half-alphabet, WAINUT and D. Corso); unsolved.htm and crypto.htm have no Gosellini, Goselini or Ferrante item of 1555.",
+     "lasry": "cryptiana.web.fc2.com/code/GL.htm (copy of 20 Dec 2026) searched for Gosellini, Goselini, Ferrante and Campori: no occurrence; its two 1555 rows are French (Clairambault 1161, Du Bellay in Francais 3142).",
+     "edition": "Lettere di Giuliano Goselini, secretario gia di D. Ferrante Gonzaga (Venice 1592; archive.org bub_gb__CSx0NHid_gC, OCR text searched for 1555, maggio, cifra, Ferrante): the printed letters are of 1573-1583, none of 1555, so this letter is not in his own collection. No edition of Ferrante Gonzaga's Milanese correspondence of 1555 was found.",
+     "literature": "Two web searches of 20 Dec 2026 on Gosellini/Goselini, Ferrante Gonzaga, 8 May 1555 and 'in cifra' found Goselini's Vita of Ferrante (1574) and general studies of Ferrante's recall from Milan, nothing on this letter; contributors' work on file: issue #1125 (closed) and PR #1178, which tested the Capilupi and Muzio keys on the digits and read nothing."
+    },
+    "key_check": "Not tested by me. On file: the Capilupi 1545-46 key (capilupi1546, PR #497) and the Muzio household key (targets/muzio1550/key.tsv) were tried by contributors (issue #1125; PR #1178 with research/vetting_2026-12-02_mcbratney_loose_ends/gosellini1564_cc12v-13r_digits.tsv) and do not read the runs. The Ercole Gonzaga cipher of 1544 in the same fonds is a letter cipher and does not apply to digits.",
+    "key_held": "Capilupi 1545-46 (capilupi1546) and Muzio 1550 (targets/muzio1550) keys, both tested by contributors with no reading; no key of Gosellini or of Ferrante's Milan chancery of 1555 is held here or on DECODE.",
+    "duplicates": "known.py 'Gosellini' 'Goselini' 'Autografoteca Campori' (20 Dec 2026): Gosellini only in this lead's own row; the Campori hits in catalogue.json are other letters (Ercole Gonzaga, Ippolito Capilupi, Philip II). Open issues and pull requests (list of 20 Dec 2026) name neither 1564 nor Gosellini.",
+    "searches": [
+     {
+      "query": "Estense IIIF manifest 8e8521e5 (Gosellini cc. 11-14): eight canvases, 12v and 13r as full-resolution tiles",
+      "result": "Four bare digit runs on 12v and 13r, about 115 digits, no gloss; rest of the letter clear."
+     },
+     {
+      "query": "known.py 'Gosellini' 'Goselini' 'Autografoteca Campori'; decode_search.py 'Gosellini' 'Goselini' 'Ferrante Gonzaga' 'Estense'",
+      "result": "Own row only; DECODE 0 records for the writer and the library."
+     },
+     {
+      "query": "archive.org bub_gb__CSx0NHid_gC_djvu.txt (Goselini, Lettere, 1592) searched for 1555, maggio, cifra, Ferrante",
+      "result": "Letters of 1573-1583 only; the 1555 letter is not printed."
+     },
+     {
+      "query": "web: Giuliano Gosellini Ferrante Gonzaga lettera 8 maggio 1555 Milano cifra decifrata",
+      "result": "Context on Ferrante's recall and other 1555 cipher dispatches; nothing on this letter."
+     },
+     {
+      "query": "web: Goselini Ferrante Gonzaga 1555 carteggio edizione lettere 'in cifra' Milano",
+      "result": "Goselini's Vita (1574) and studies of Ferrante's government; no edition of the 1555 letters."
+     }
+    ],
+    "verdict": "open"
+   }
+  },
+  {
    "id": 1565,
    "counted": true,
    "year": 1546,
@@ -47812,8 +47836,8 @@
    "repository": "agad",
    "outcome": "attempted, open",
    "known": "No. 131 is read in part in targets/agad131/ (agad131.html, read after matching with the key of letter 446 from branicki1757, Prabal Gupta): 576 French cipher words with 22 holes (96.3%), held at read in part because three cipher signs and code 190 are unread and the two transcription passes are not settled on the scans. Nos. 129, 132-136, 138 and 140-142 carry a decipherment of the time (catalogue description; not checked here).",
-   "open": "Nos. 128, 130 and 143 (143 'częściowo szyfr nierozwiązany'): no decipherment noted, not attempted here, scans online; the 446 key not tried on them. Nos. 137 and 139 are in neither list. In no. 131: code 190, three cipher signs, the conjectures 185 and 275.",
-   "as_of": "2026-11-27"
+   "open": "Nos. 128, 130 and 143 (143 'częściowo szyfr nierozwiązany'): no decipherment noted, scans online. No. 128 p. 1 attempted by Jakub Frąckiewicz (issue #2732, 12 Dec 2026, with Grok 4.7): 17 lines, 312 letters, French letter statistics (IC 0.069); simple substitution, keyed columnar widths 15-18, rail fence 2-8 and the 17 x 17 grille of 129 negative with matched controls, and the 18 x 18 grille of targets/agad130 negative (round-18 review); a grille on the real cell layout of the page is the open route; recorded in targets/agad130/NOTES.md (his transcription not filed yet; the vetting counted about 13 lines on 128 p. 1 against his 17). No. 143 p. 3: his provisional 378-letter reading of 12 of 18 lines (not filed) rejects the 446 key, as targets/agad130 did. No. 130 is read in part in targets/agad130 (scans 5-6). Nos. 137 and 139 are in neither list. In no. 131: code 190, three cipher signs, the conjectures 185 and 275.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 1582,
@@ -68922,7 +68946,7 @@
    "access_note": "scans public on ASF PAD (archividigitali), no login, curl works: unit page /archividigitali/unita-archivistica/?id=<ua> lists carte; each /archividigitali/riproduzione/?id=<id>&ua=<ua> names the ptif; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/<filza>/<seq>_C_<carta>_<R|V>.ptif (2000 px). PAD holds filze 330-460 only (1537-1557).",
    "seen": "image",
    "needs_archive_scan": "no",
-   "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, \"Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573\", 3 filze), not online; DECODE's ASFi \"Governo Mediceo - cifre\" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run.",
+   "prior_art": "open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, \"Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573\", 3 filze), not online; DECODE's ASFi \"Governo Mediceo - cifre\" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo unsolved.htm and Lasry GL.htm searched 21 Dec 2026: nothing.",
    "ark": "",
    "scored": "vetted",
    "vetting": {
@@ -68965,7 +68989,11 @@
     "since": "2026-12-20",
     "until": "2027-01-03",
     "kind": "claim"
-   }
+   },
+   "known": "Key recovered from the ciphertext alone and read in part by Yassin En Naimi (issue #2812, 19-20 Dec 2026): homophonic table of 30 values (two-digit figures and letter-like signs), 9 nulls, bb-with-bar = o, box T = z (two cells) or o (one cell); figure layout 21-91 = a b d e g h l m in steps of ten and 92 83 74 65 56 = a e i o u. 310 positions in four passages. The round-18 review rebuilt the decoder from the posted key table and transcription: the output is his unedited output letter for letter. 62 cipher words, 57 read by the strict count (0.919, read in part); holes: franzese and voi (values 83 and 56 occur once), al[t]ro, [c]he, alega[n]do (slips). The cipher completes the clear sentences on both sides (Montemurlo, 1 Aug 1537: 'aspettasi d'hora in hora il felice successo').",
+   "open": "Not yet built into a target (round-18 rule). Owed before a page: a maintainer check of a sample of signs on the ASF images (ASF host unreachable from our machine 19-21 Dec 2026). A second text in this table would settle 83 and 56: Yassin En Naimi compared the 'in cifra' letters of MdP 330-333 and 335 (issue #2812, 20 Dec 2026; none uses this table); MdP 334 and the Carte Strozziane (CS V 1207 ins. 1, CS III 135 n. 34 cc. 322-324, CS III 95 and 97, CS I 100; not online) are still to search. The key sheet (ASF Cifrari II serie, 'Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573') is not online.",
+   "outcome": "attempted, open: key recovered from ciphertext-only and read in part by Yassin En Naimi, 57 of 62 cipher words (issue #2812); images not yet checked",
+   "as_of": "2026-12-21"
   },
   {
    "id": 2336,
@@ -72666,8 +72694,8 @@
    "repository": "asmi",
    "scored": "vetted",
    "known": "R5422 (cart. 1597 no. 122) page 1: partial reading reported by prabal-rje (issue #2103, filed 12-13 Dec 2026; commit 94f37ad of 12 Dec 2026 07:27 UTC in prabal-rje/branicki-1757, folder sforza-160-records): 933 active signs in 18 cipher rows split into six stretches by six inline clear phrases; a key of 52 sign shapes recovered from the ciphertext alone (his statement; solver and logs held for a preprint); readable Italian runs of a 15th-century military dispatch to the Duke of Milan (circa quaranta a cavalli, pigliare bon partito ne asperare la risposta, piu uolte, ueniciani, cinquecento o seicento paghe, trecento paghe). We applied his key-r5422-page1.tsv to his transcription on 13 Dec and these runs are there, so the cipher is real; unverified: the key file gives several values for some signs and his printed decode uses per-position choices that are not in the file, and the share of the page read is not counted. His opening lines C01-C02, C07, C15-C18 and the names are open. Not credited as a solved record; no DECODE transcription of his is used.",
-   "open": "The other ten records of the family; for R5422 the exact sign-to-letter table with the rule for alternates, the share of the page read, and the solver log (asked of the contributor on 13 Dec); a second reader.",
-   "as_of": "2026-12-15"
+   "open": "The other ten records of the family; for R5422 the exact sign-to-letter table with the rule for alternates, the share of the page read, and the solver log (asked of the contributor on 13 Dec; issue #2103 closed under the four-day rule on 20 Dec 2026 with these still owed; his result stays recorded here as unverified and nothing of his goes to DECODE); a second reader.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 2407,
@@ -77989,84 +78017,6 @@
    "correction_note": "Corrected 6 Dec 2026 (round 17, PR #1364): ASF MAP image 52 (id 56239) viewed 6 Dec 2026"
   },
   {
-   "id": 2558,
-   "counted": true,
-   "year": 1485,
-   "date": "31 Jul 1485",
-   "title": "\"Loisius\", Rome, to Lorenzo de' Medici, 31 July 1485: about 14 lines of sign cipher between clear phrases, bare (MAP LII doc. 11)",
-   "correspondents": "\"Loisius\" (signs 'Loisius') -> Lorenzo de' Medici",
-   "place": "Rome",
-   "language": "Italian (sign cipher)",
-   "region": "Italy",
-   "period": "15th century",
-   "shelfmark": "Archivio di Stato di Firenze, Mediceo avanti il Principato, filza LII, doc. 11",
-   "folio_note": "Image position(s) 23, 25 (viewer id 64575). pos 23 (c. 12): about 14 lines, roughly 600 signs, opening \"Mco Lorenzo\" with clear words between cipher runs; pos 25 (c. 12 bis) a 4-line cipher slip.",
-   "cls": "A",
-   "status": "Bare on the image viewed 13 Nov 2026. Found by the Code Breaking project's MAP paging (sweep5, 11 Nov 2026); filza LII was not paged by the repo's ASF passes (research/sweep_2026-11_asf_map_paging covers LXXII-LXXV, XLVIII, CXXXVII). Hold before promotion to catalogue.json (R4 check, 12 Nov 2026): the notes of the printed Lettere di Lorenzo VII-IX (ed. Fubini, Rubinstein, Mallett, Butters), which cite incoming MAP letters, were not reachable, so the edition and prior-art claim is not complete until they are checked.",
-   "why": "A Roman informant writing to Lorenzo in summer 1485, months before the Barons' War broke out; the glossed sister talks of Genoese affairs and Terrasanta.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "Scored from the images viewed during the b169 backfill pass, 13 Nov 2026",
-   "verify": "Transcribe at 1272 px; look for a glossed letter by the same writer in the filza; compare with the LXXII 178-188 key sheets.",
-   "links": [
-    {
-     "label": "MAP filza LII doc. 11 (viewer)",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/riproduzione/?id=64575"
-    },
-    {
-     "label": "IIIF image pos 23",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100052/A0000023.ptif/full/1272,/0/default.jpg"
-    },
-    {
-     "label": "filza search",
-     "href": "https://archiviodistatofirenze.cultura.gov.it/map/ricerca/ricerca-su-filza/?f=52&d=11&c="
-    }
-   ],
-   "seen": "image",
-   "source": "ASF Mediceo avanti il Principato images (MAP filza paging), b169 backfill, Nov 2026",
-   "prior_art": "open as far as checked (13 Nov 2026): DECODE live search 0 for 'Loisius' and 'Mediceo avanti'; Tomokiyo italian.htm nothing; no edition prints letters to Lorenzo/Piero.",
-   "needs_archive_scan": "no",
-   "access_note": "scans public on the ASF MAP site, no login, curl works; IIIF /iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/001000FF/A0000NNN.ptif (1272 px max)",
-   "vetting": {
-    "date": "2026-11-13",
-    "by": "claude cloud sweep 13 Nov b169_backfill",
-    "seen": {
-     "kind": "scan",
-     "where": "ASF MAP filza LII pos 23, 25 via IIIF (https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mediceo_avanti_principato/00100052/A0000023.ptif), viewed at 450-600 px on 13 Nov 2026",
-     "extent": "pos 23 (c. 12): about 14 lines, roughly 600 signs, opening \"Mco Lorenzo\" with clear words between cipher runs; pos 25 (c. 12 bis) a 4-line cipher slip",
-     "cipher": "Sign cipher of Latin letters, digits and marks; the glossed sister doc 13 (pos 29, 22 Aug 1485, same hand and sign set) has its decipherment written under the cipher lines, doc 11 has none."
-    },
-    "prior_art": {
-     "decode": "de-crypt.org/decrypt-web/RecordsList?search=Loisius returned 0 records; search='Mediceo avanti' 0 and search='Firenze' only ASFi Cifrari serie II vol. 9 keys (17th-18th c.), 13 Nov 2026. [Checked for filza LII, doc. 11, 31 Jul 1485.]",
-     "tomokiyo": "cryptiana.web.fc2.com/code/italian.htm fetched 13 Nov 2026 (50,193 bytes) and grepped: no 'Loisius'; its 1480s Italian items are Ferrara-Hungary letters (Sadoleto, Beatrice) and the Forlì 1428 informant, nothing from MAP filza LII. Repo copy unsolved.htm: no 'Loisius'. [Checked for filza LII, doc. 11, 31 Jul 1485.]",
-     "lasry": "Repo docs/lasry/ (56 folders) has no Florentine 15th-c. item; web search 'George Lasry Medici cipher letters 1480s ... Archivio di Stato di Firenze' returned the Mary Stuart papers and HistoCrypt items, nothing on MAP filza LII. [Checked for filza LII, doc. 11, 31 Jul 1485.]",
-     "edition": "No edition of letters to the Medici for this item: Lettere di Lorenzo prints Lorenzo's own letters (incoming ones only cited in notes; the volume for 1485 is not online and its notes were not opened). The Warwick 'Italian elites' companion (opened 13 Nov 2026) is a prosopography of names in the correspondence 1480-86, with no texts or decipherments. [Checked for filza LII, doc. 11, 31 Jul 1485.]",
-     "literature": "Web searches naming \"Loisius\" (signs 'Loisius'), 31 Jul 1485 and MAP LII (below) returned Warwick prosopography pages and general studies; no transcription or decipherment of this document. [Checked for filza LII, doc. 11, 31 Jul 1485.]"
-    },
-    "key_check": "Glossed sister doc 13 (pos 29) in the same filza. This project tried it (trackB b2_map, 12 Nov 2026): the gloss runs about 50 letters over 27 signs, so the system has syllable and code signs and is not letter for letter; trackB b42 ciphertext-only solves on 440 frozen signs failed.",
-    "duplicates": "Searched catalogue.json, research/leads.json, SOLVED_CATALOGUE.md, targets/*/NOTES.md and research/ for 'filza LII', 'f=52&d=', '00100052' and the writer: no row, target or sweep holds filza LII.",
-    "verdict": "open",
-    "searches": [
-     {
-      "query": "\"Loisius\" OR \"Aloisius\" Roma 31 luglio 1485 lettera a Lorenzo de' Medici cifra Mediceo avanti il Principato LII",
-      "result": "Warwick prosopography pages, Romei documents PDF, Newberry MS 101.1; nothing on this letter"
-     },
-     {
-      "query": "\"MAP, LII, 11\" OR \"Mediceo avanti il Principato, LII, 11\" Lorenzo 1485",
-      "result": "ASF 'archivi carteggio Lorenzo' guide and general studies; no citation of doc. 11"
-     },
-     {
-      "query": "de-crypt.org RecordsList?search=Loisius",
-      "result": "0 records"
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "asf"
-  },
-  {
    "id": 2560,
    "counted": true,
    "year": 1489,
@@ -82953,7 +82903,7 @@
    "score_note": "Scored from the OeNB catalogue record during the 15 Nov 2026 OeNB deep pass (research/sweep_2026-11-15_oenb_deep/); not viewed on an image",
    "seen": "image",
    "needs_archive_scan": "yes",
-   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and names searched with known.py in catalogue.json, leads.json, decode_updates, every candidates.json / key_leads.json and the targets: not found; no web, Tomokiyo, Lasry or DECODE search made in this pass",
+   "prior_art": "open as far as checked (15 Nov 2026): shelfmark and names searched with known.py in catalogue.json, leads.json, decode_updates, every candidates.json / key_leads.json and the targets: not found; no web, Tomokiyo, Lasry or DECODE search made in this pass; 20 Dec 2026: Bernhart, 'Kronauer's Liber Amicorum (1783-1792)', Ars Quatuor Coronatorum 69 (1957), p. 115, is a partial earlier reading of fol. 28r (heading, date line, signature; no body, no key), found after the reading (issue #2830).",
    "region": "Central Europe",
    "year": 1784,
    "date": "1783-1791",
@@ -82965,7 +82915,7 @@
    "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. Ser. n. 4832",
    "folio_note": "Entries 'in Geheimschrift' on fol. 24r, 28r, 78v (undated), fol. 31r (25.09.1784), fol. 37r (with a silhouette); fol. 51r a signature in Geheimschrift (Wentzel Tobias Franz Epstein, Edler von Ankersberg). AC14378542",
    "cls": "C",
-   "status": "Fol. 28r deciphered (key recovered from the ciphertext alone, 84 of 85 words; targets/kronauer1784, written up 18 Dec 2026). Open: fol. 24r, another key, 6 of 9 words read by Youngwoo Yoon (issue #1738; targets/kronauer1784b, in progress); fol. 31r (a name of 5 + 7 square signs) and 78v (a 5-sign pigpen signature), too short; fol. 37r and 37v are clear Latin and Greek; fol. 51r not found as cipher.",
+   "status": "Fol. 28r deciphered (key recovered from the ciphertext alone, 84 of 85 words; targets/kronauer1784, written up 18 Dec 2026). Open: fol. 24r, another key, 6 of 9 words read by Youngwoo Yoon (issue #1738; targets/kronauer1784b, in progress); fol. 31r (a name of 5 + 7 square signs) and 78v (a 5-sign pigpen signature), too short; fol. 37r and 37v are clear Latin and Greek; fol. 51r not found as cipher. Earlier partial reading of fol. 28r in print, found 20 Dec 2026 after ours (issue #2830, fauxnatty): F. Bernhart, AQC 69 (1957), p. 115, entry 'Page 23 s.', gives the sense of the heading, date line and signature ('The free man from my Republic'; 'Vienna, Oct., 5875 ... Paul Malvieux'; his prose says 5785) but no text of the eight lines and no key; he reports the name Malvieux again near the end of the album ('p. 62 r.'), not yet found.",
    "why": "Several short ciphered album entries of the 1780s plus a signature in the same script that gives a known-plaintext name.",
    "importance": 2,
    "solvability": 4,
@@ -83007,7 +82957,8 @@
     "verdict": "open"
    },
    "repository": "unidentified",
-   "outcome": "attempted, open: fol. 28r deciphered (targets/kronauer1784); fol. 24r in progress (targets/kronauer1784b)"
+   "outcome": "attempted, open: fol. 28r deciphered (targets/kronauer1784); fol. 24r in progress (targets/kronauer1784b)",
+   "as_of": "2026-12-20"
   },
   {
    "id": 2838,
@@ -85961,11 +85912,15 @@
      "edition": "No edition of the Abbas Hilmi papers is known; the Durham finding aid lists the file as Crowned Heads and mentions code only in its description",
      "literature": "No study found; no web search specific to this telegram was made. The sweep README records a failed direct lookup of the groups in the Khedive Cabinet code HIL/155 (0560 gives Arrivé, 3063 S'être entendu, 1316 Cessionnaire: nonsense in context)."
     },
-    "key_check": "Codebooks of the Khedive's Cabinet are digitised in the same collection: HIL/155 (French one-part code 0001-9999), HIL/150, 152 and 154. A direct lookup in HIL/155 gives nonsense; an additive or offset on HIL/155 and the other codebooks were not tried.",
+    "key_check": "Codebooks of the Khedive's Cabinet are digitised in the same collection: HIL/155 (French one-part code 0001-9950; corrected 20 Dec 2026: its last entries 9941-9950 are percentages, 9950 = '6 1/2 %'), HIL/150, 152 and 154. A direct lookup in HIL/155 gives nonsense; an additive or offset on HIL/155 and the other codebooks were not tried. 20 Dec 2026 (Vincent Johansson, issue #2748, checked on the Durham images by the round-18 review): plain use of all four books is excluded by range: HIL/155 ends at 9950 and 3 groups lie above it; HIL/152 runs 0001-8788 and 19 groups lie above 8788; HIL/154 is zero-free from about 1111; HIL/150 is a printed five-figure book. Additive or offset use of any of them is untested.",
     "duplicates": "known.py HIL/57, Abbas Hilmi, Fouad (16 Nov 2026): the wave 15 to 18 Durham records only (HIL/64 and HIL/65 telegrams, other items); not the same telegram.",
     "verdict": "open"
    },
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "143 groups (sheets 36 + 38 + 35 + 34) read a second time by Vincent Johansson (issue #2748, 1,600 px with canvas mapping): identical to the first read of 16 Nov 2026, so the transcription is collated by two readers; 110 distinct groups, range 0023-9980, repeats 3063 x5, 0560 x5, 3645 x4. The four Khedivial codebooks HIL/150, 152, 154, 155 are not used plain (range tests; see vetting.key_check).",
+   "open": "The code: an additive or offset on HIL/155 or the other books (untested); a sibling telegram in the same code; the identity of 'Fouad'.",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-20"
   },
   {
    "id": 2923,
@@ -129276,10 +129231,14 @@
     {
      "label": "Urb. lat. 949 parallel copy of cipher tables",
      "href": "https://digi.vatlib.it/view/MSS_Urb.lat.949"
+    },
+    {
+     "label": "Wicoff, Zenodo 10.5281/zenodo.25401238 (issue #2755)",
+     "href": "https://doi.org/10.5281/zenodo.25401238"
     }
    ],
-   "known": "The authors transcribe the two groups as onsuedeebil and uedeebile. They identify separate cipher-table corrections for the table at f. 59r, which account for much of the rest of the leaf.",
-   "open": "Read the two residual strings, identify which table was used if possible, and establish whether these are an example or part of another correction.",
+   "known": "The authors transcribe the two groups as onsuedeebil and uedeebile. They identify separate cipher-table corrections for the table at f. 59r, which account for much of the rest of the leaf. 18 Dec 2026: Joshua Wicoff (Zenodo 10.5281/zenodo.25401238, CC BY 4.0; issue #2755) identifies both strings, read backwards, as overlapping pieces of Virgil, Eclogue 1.6 in the spelling 'Melibee deus nobis'; checked by the round-18 review: the reversed line contains both strings exactly, onsuedeebil and uedeebile, overlapping. He proposes that the verse ordered the alphabets of the 200 tables of Urb. lat. 948/949; that table analysis is not published and not checked. 20 Dec 2026: Joshua Wicoff (dataset 'How Virgil's first Eclogue fits the Urbino tables' v1.0, CC BY 4.0, issue #2943) reconstructs the rule that ordered the 200 tables. The heading gives a passage of Ecl. 1.6; it is reversed and used as a columnar key on a narrowing fill of the alphabet. Exact on all 22 letters at 161 of 200 tables in both copies (170 in 948, 165 in 949); the best other Eclogue line gives 8. Reproduced by the round-19 review, with a control of 300 letter shuffles (at most 27 with any start) and the first rows of ff. 1r, 72r and 69r checked on the scans. The two f. 101v strings are the reversed key passages for the tables ALM (f. 84v) and AML (f. 59r, the replacement order).",
+   "open": "Parisi 2025 (Koinè 7, p. 199) not yet checked for the same finding; four large misses (tables 13, 84, 142, 151) unexplained; target folder and page not yet built.",
    "vetting": {
     "date": "2026-12-06",
     "by": "dbourdeau, Codex archival research",
@@ -129315,7 +129274,9 @@
     ]
    },
    "ark": "",
-   "scored": "vetted"
+   "scored": "vetted",
+   "as_of": "2026-12-21",
+   "outcome": "explained: f. 101v strings identified as key passages of the table-generation rule (Wicoff, #2755, #2943)"
   },
   {
    "id": 4198,
@@ -149002,7 +148963,7 @@
    "title": "Manuel Carrasco i Formiguera to Rafel Closas, coded Generalitat telegram",
    "correspondents": "Manuel Carrasco i Formiguera → Rafel Closas, Generalitat de Catalunya",
    "place": "Hotel Inglaterra (city unstated) → Barcelona",
-   "language": "Unknown",
+   "language": "Spanish (code telegram)",
    "region": "Spain",
    "period": "1901-1950",
    "shelfmark": "Archivo Histórico de Euskadi, signatura 3.2, Badator 3430984, digital folder 0001/025623, scan 5",
@@ -149068,7 +149029,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read by Richard Bean (issue #2490, 15-19 Dec 2026, with the tool he names, 'Fable 5.2 Extra'): the 18 code words are entries of Gonzalo Pelligero's code book Clave para obtener secreto y economía (Madrid 1893; BNE 2/27542, public domain), plain entry = code entry minus 33. Reading: 'Réplica último bombardeo pueblo asaltado cárcel matando ciento sesenta detenidos. Gobierno está consternado ante momentáneo fracaso autoridad. Manuel.' The book tells the user to choose an offset; his solver tried every offset from -32159 to +32159, scored with a Spanish word list, and 33 is the only one that gives a sentence. Checked by the round-17 and round-18 reviews: sorted by code word, the 18 entry numbers rise strictly, and sorted by plain word the plain numbers (entry minus 33) rise strictly; 18 of 18 words give one grammatical telegram signed with the sender's first name. The BNE pages of the code book were not seen by the reviews (BNE Digital needs Chrome: a bot check, 'Verificación de seguridad'); Bean reports all 18 entries checked on the BNE page images. Date: undated on the form (folder Dec 1936-Feb 1937); late December 1936 or early January 1937, after the Santander prison-ship killings (27 Dec 1936) or the Bilbao prison killings (4 Jan 1937); the figure of 160 does not settle which, and neither toll was checked in print.",
+   "open": "Not yet built into a target or written up (round-18 rule: no new target folders this round). Owed: a maintainer look at one or two Pelligero pages on BNE Digital in Chrome (e.g. the entries for sesenta and detenidos) before a page; the date (Santander or Bilbao).",
+   "outcome": "attempted, open: 18 of 18 code words read by Richard Bean with the Pelligero 1893 code book, offset 33 (issue #2490); not yet built into a target",
+   "as_of": "2026-12-20"
   },
   {
    "id": 4559,
@@ -149148,7 +149113,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Attempted by Mikael Hammarlind (issue #2743, 18-19 Dec 2026, with Muse (Meta)): transcription of the four lines (63 units, 37 distinct; checked against AHEA004 p. 7 at 400 dpi by the round-18 review, two readers); key tests negative: AHEA011 Clave Vigilancia, Luna, SAFO, Lealtad, F, several orientations; a ciphertext-only annealing solver whose same-size control was not recovered (best 31.75% of letters), so its output is not reported; a 26-word crib screen (694 placements) with no coherent output. 0% read.",
+   "open": "The key (the 'clave' named with the special letter, which the review reads as an accented E (É or Ê) rather than Ñ; to be rechecked); siblings in A00122 in the same table. Line 1 group 6 is faint (6317 or 6517) and stays doubtful. Owed by him: the santander1937 folder as a pull request, without page images (the AHEA facsimiles' publisher restricts republication); his zip attachment was not opened.",
+   "outcome": "attempted, open",
+   "as_of": "2026-12-20"
   },
   {
    "id": 4560,
@@ -158784,6 +158753,10 @@
     {
      "label": "Comparative Ogiński keys",
      "href": "https://cyphersolver.com/oginski1772.html#05-the-polish-series-and-the-crib"
+    },
+    {
+     "label": "Polski Słownik Biograficzny, Roch Lasocki (in Pera 1771-74; KubaFracek, issue #2786)",
+     "href": "https://www.ipsb.nina.gov.pl/a/biografia/roch-lasocki-1741-1791-podkomorzy-sochaczewski-konfederat-barski"
     }
    ],
    "access": "online",
@@ -158869,6 +158842,10 @@
     {
      "label": "Comparative Ogiński keys",
      "href": "https://cyphersolver.com/oginski1772.html#05-the-polish-series-and-the-crib"
+    },
+    {
+     "label": "Polski Słownik Biograficzny, Roch Lasocki (in Pera 1771-74; KubaFracek, issue #2786)",
+     "href": "https://www.ipsb.nina.gov.pl/a/biografia/roch-lasocki-1741-1791-podkomorzy-sochaczewski-konfederat-barski"
     }
    ],
    "access": "online",
@@ -178521,6 +178498,10 @@
     {
      "label": "Konopczyński, nearby Piasecki excerpt dated 28 April",
      "href": "https://bc.radom.pl/Content/46307/PU-758.pdf#page=102"
+    },
+    {
+     "label": "Polski Słownik Biograficzny, Antoni Piasecki (also cited in 4937-4939; KubaFracek, issue #2786)",
+     "href": "https://www.ipsb.nina.gov.pl/a/biografia/antoni-piasecki-ur-ok-1730-konsyliarz-krakowski-konfederacji-barskiej"
     }
    ],
    "seen": "image",
@@ -178545,7 +178526,7 @@
      "literature": "Konopczyński's cited letter is dated one day later, and the letter from 17 April in Pułaski is also in this correspondence. The author also used Pierzchała and is identified under this surname by the Polish biographical dictionary."
     },
     "key_check": "The other Piasecki–Wessel alphabetic groups and roughly similar Chomentowski–Wessel comparison have no independently verified key. No table or continuous plaintext accompanies the dispatch.",
-    "duplicates": "Exact archive unit and identifier currently had no project entry. Three same-sender cases in unit 154 have distinct dates. The two cipher runs here have the same stated date and are treated as one dispatch.",
+    "duplicates": "Exact archive unit and identifier currently had no project entry. Three same-sender cases in unit 154 have distinct dates. The two cipher runs here have the same stated date and are treated as one dispatch. 20 Dec 2026: same writer as catalogue 4937-4939 (Antoni Piasecki; the iPSB biography indexes Piasecki and Pierzchała Piasecki together and names his correspondence in the Bartoszewicz collection; KubaFracek, issue #2786); kept as separate dispatches, the name as written in each source.",
     "searches": [
      {
       "query": "\"Piasecki\" \"27 kwietnia 1771\" \"Wessla\" OR \"39/592/0/1.4/163\"",
@@ -200522,75 +200503,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 5303,
-   "counted": true,
-   "year": 1866,
-   "date": "January 1866",
-   "title": "Trinidad cipher telegram no. 31 to Cuba’s superior civil governor",
-   "correspondents": "Francisco Patiño (probable signature), lieutenant governor at Trinidad → Governor Superior Civil of Cuba",
-   "place": "Trinidad, Cuba, to the Estación de Gobierno",
-   "language": "Spanish with a numerical cipher",
-   "region": "Americas",
-   "period": "1801-1900",
-   "shelfmark": "Eugenio de Quesada, The Creation of Telegraph Stamps in Cuba, Journal of Cuban Philately, Special Studies Monograph 8, p. 25, facsimile of Dirección de Telégrafos Servicio Oficial telegram no. 31. Original holding not identified in the caption.",
-   "folio_note": "One reproduced original, PDF p. 25. The manuscript has a clear salutation and about eight dense rows containing numerical groups. Count the cipher passage only.",
-   "cls": "B",
-   "status": "The published facsimile was visually checked. The cipher is readable enough for a manual transcription, though the right edge is clipped and some figures are ambiguous. No exact decipherment was found.",
-   "why": "The surviving 1866 form dates from the Spanish administration’s early official telegraph service in Cuba, two years before the start of the Ten Years’ War.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Substantial numeric body with a Spanish crib and some blurred or clipped figures.",
-   "verify": "Use PDF p. 25 and transcribe the groups from the image. Preserve unclear digits and exact punctuation. Compare the contemporaneous Cuban reserved correspondence keys in ULTRAMAR,2468,Exp.45 if available. A key match has not been demonstrated.",
-   "source": "Eugenio de Quesada, Journal of Cuban Philately, Special Studies Monograph No. 8, p. 25 (2017), facsimile and bilingual caption.",
-   "links": [
-    {
-     "label": "Online original facsimile, p. 25",
-     "href": "https://www.rahf.es/wp-content/uploads/2017/12/ICPS-Monografico_Eugenio-de-Quesada-compresion-alta.pdf#page=25"
-    },
-    {
-     "label": "Local historical context for Francisco Patiño",
-     "href": "https://www.latinamericanstudies.org/book/Historia_Trinidad.pdf#page=31"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://www.rahf.es/wp-content/uploads/2017/12/ICPS-Monografico_Eugenio-de-Quesada-compresion-alta.pdf#page=25",
-     "extent": "PDF p. 25, centered facsimile. Neighboring pp. 24 and 26 were checked, and all 32 PDF pages screened for related images.",
-     "cipher": "The manuscript combines Spanish framing text and a long sequence of handwritten numerical groups. The form is marked SERVICIO OFICIAL, its left field records number 31, and the upper margin contains a separate annotation 32. The caption confirms Trinidad, Government Station and 1866."
-    },
-    "prior_art": {
-     "decode": "No matching indexed record surfaced.",
-     "tomokiyo": "No matching published reading surfaced.",
-     "lasry": "No matching published reading surfaced.",
-     "edition": "The illustrated study explains why official messages could be encoded and provides date, route and physical description. It prints no continuous decipherment for this facsimile. Searches by the date, route and quoted delay notation located no matched reading.",
-     "literature": "The same editor discusses a different Cuban 1866 official wire from Puerto Príncipe about stolen stamps. The locations and message forms distinguish the present record."
-    },
-    "key_check": "Archivo Histórico Nacional ULTRAMAR,2468,Exp.45 covers reserved correspondence keys of 1840–1867. No fit or plaintext has yet been established.",
-    "duplicates": "No matching Trinidad 1866 wire in working catalogue and research leads. Count the photographed telegram once, even if the same illustration is repeated in philatelic editions.",
-    "searches": [
-     {
-      "query": "\"demorado por mala comunicación\" Trinidad \"1866\" telegrama cifrado descifrado",
-      "result": "Exact published photo and caption; no decipherment located."
-     },
-     {
-      "query": "\"Trinidad\" \"Estación de Gobierno\" \"1866\" Quesada cipher telegram decipher",
-      "result": "Exact visual witness, related telegraph history only."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5305,
    "counted": true,
    "year": 1890,
@@ -200657,7 +200569,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "nara"
+   "repository": "nara",
+   "known": "prinz-ai (issue #2747, 18-19 Dec 2026, with GPT-6.3 Astra) identifies the English office copy in the same file: frame 20, 'No 202', paper 481, a small '24' at the top left, 'Sir J. Pauncefote to Lord Stanley of Preston (Telegram) 13th April 1890', heading 'PARAPHRASE' struck through; the '24' ties it to item 24 of the schedule on frame 1478 ('24. Sir J. Pauncefote to Lord Stanley, Cypher 13 April 1890'). Checked on frames 20, 24 and 1478 by the round-18 review: 120 figures, 30 groups of four, all distinct, the doubtful figure at digit 97. The substance is known from this contemporary paraphrase. The code itself is decoded only in part: he proposes 3067 = Your telegram, 4681 = today, 4150 = Government, 2966 = of (from other wires of the file) and, conditionally, 767 = in; 25 of 30 groups open. His own dated publication: prinz-ai/historical-ciphers commit 1d9c868, 18 Dec 2026 (no licence, so linked, not copied).",
+   "open": "The code book (a Foreign Office code of 1889-90) and the 25 open groups; Bering Sea wires in FO 5 and the Sessional Papers as comparison texts. Owed by him: a licence or a pull request into targets/pauncefote1890/ for the tables and scripts he wants kept (asked).",
+   "outcome": "attempted, open: plaintext known from the contemporary office paraphrase (frame 20, no. 202; prinz-ai, issue #2747); code decoded in part, 4 of 30 groups proposed",
+   "as_of": "2026-12-20"
   },
   {
    "id": 5306,
@@ -212177,10 +212093,14 @@
      }
     ]
    },
-   "language": "Czech",
+   "language": "Czech and German",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read by M2gabyte (issue #2827, 19-20 Dec 2026, with Claude Opus 5.5): no substitution; the 55 places of the six-row grid are split among four parts, each read left to right and top to bottom, the parts following one another with words running across the joins: 'Srdečně blahopřeje k nešnímu dnu. Werde auch ein Glässchen auf Ihr Wohl tringen. Pa Ž.' (Warm congratulations on this day. I will also drink a little glass to your health. Bye, Ž.). The round-18 review replayed the place map (55 places, each used once; the four parts give the text exactly) and checked the grid on the veselihistoricke.cz scan: it agrees, except that at (2,8) the scan shows an 'a', read 'd' to fit 'werde' (one letter forced). The place map is free cell by cell, so the evidence is the fluent Czech greeting formula and German toast, with the joins falling inside words (blahopř|eje, dn|u.). Spellings as on the card (nešnímu for dnešnímu, Glässchen, tringen).",
+   "open": "Not yet built into a target or written up (round-18 rule: no new target folders). Owed before a page: a Czech and German speaker's look at the reading; the terms of the Veselí historické site for a snip (the scans are Vladimír Groš's private collection: link only).",
+   "outcome": "attempted, open: read by M2gabyte as a four-part place transposition, Czech and German (issue #2827), one letter forced; not yet built into a target",
+   "as_of": "2026-12-20"
   },
   {
    "id": 5507,
@@ -212392,75 +212312,6 @@
    "repository": "unidentified"
   },
   {
-   "id": 5521,
-   "counted": true,
-   "year": 1920,
-   "date": "1920-04-24",
-   "title": "Fortunato Maiocotte to Álvaro Obregón, cipher telegram No. 12 from Iguala, 24 April 1920",
-   "correspondents": "Fortunato Maiocotte → Álvaro Obregón",
-   "place": "Iguala → Chilpancingo, Guerrero, Mexico",
-   "language": "Spanish framing with numeric cipher",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inventory 66 (3), fols. 226–227, UNM item 5845.",
-   "folio_note": "The manuscript April date and the 25 April reply on f.228 contextualize the distinct No. 12. Its open framing mentions the earlier incoming No. 83 and is followed by lengthy numeric blocks.",
-   "cls": "B",
-   "status": "Original numerical ciphertext visually verified. The f.228 reply acknowledges a cipher and asks to cancel the conference with Ramírez. The opposite direction No. 83 survives in ff.223–224 with separate matching reading on ff.222 and 225.",
-   "why": "A separately identifiable original cipher telegram in the Álvaro Obregón papers.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 3,
-   "score_note": "Legible numeric passages with a clear service header or identifying filing context.",
-   "verify": "Compare the original facsimile and the associated messages before transcribing.",
-   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca. Digitized by the University of New Mexico Libraries and archival partners.",
-   "links": [
-    {
-     "label": "UNM original facsimile, PDF page 71",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=71"
-    },
-    {
-     "label": "UNM archive item description",
-     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/5845"
-    },
-    {
-     "label": "UNM contemporary reply",
-     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=73"
-    }
-   ],
-   "seen": "image",
-   "access": "image",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=71",
-     "extent": "The manuscript April date and the 25 April reply on f.228 contextualize the distinct No. 12. Its open framing mentions the earlier incoming No. 83 and is followed by lengthy numeric blocks.",
-     "cipher": "First cipher groups begin 21-76-88-59-46-32-44-88-11-56-24-36-22-58."
-    },
-    "prior_art": {
-     "decode": "No exact existing record located in the local catalogue checks.",
-     "tomokiyo": "No exact public reading located.",
-     "lasry": "No exact public reading located.",
-     "edition": "The f.228 reply acknowledges a cipher and asks to cancel the conference with Ramírez. The opposite direction No. 83 survives in ff.223–224 with separate matching reading on ff.222 and 225.",
-     "literature": "Exact searches by sender, date and archive reference found no matching public reading."
-    },
-    "key_check": "No matching key and full clear text located in the folder.",
-    "duplicates": "The f.228 reply acknowledges a cipher and asks to cancel the conference with Ramírez. The opposite direction No. 83 survives in ff.223–224 with separate matching reading on ff.222 and 225.",
-    "searches": [
-     {
-      "query": "Fortunato Maiocotte → Álvaro Obregón 1920-04-24 telegrama cifrado FAPECFT 5845 226–227",
-      "result": "Exact facsimile checked. No equivalent public plaintext or current catalogue target located."
-     }
-    ]
-   },
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified"
-  },
-  {
    "id": 5522,
    "counted": true,
    "year": 1920,
@@ -212527,7 +212378,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "outcome": "attempted, open: not read; the reply of the time says 'Clave no sirvió' (Dudout, issue #2815)",
+   "known": "Attempted by Brice Dudout with Claude agents (issue #2815, 19 Dec 2026): 41 two-digit groups, 19 distinct (all in 41-68 but one 99), transcription frozen before decoding, line 3 (12 groups) held out and never used. Keys tried, all gibberish on lines 1-2: the key of 5521 (maiocotte1920, issue #2807) and 19 mod-20 variants, Clave no. 10 (Mexico 1913), both huerta1920 tables (TGUZ, ECP), a tens x units grid. Keyless annealing (80 starts) does not converge; cribs from the reply (pesos, lancha, gasolina, aduana) do not discriminate. Obregón's reply no. 88 of the same day (fol. 233) says 'Clave no sirvió': the addressee could not decode it either. Doubtful digits: L1g1 64, L1g6 62/82, L1g13 99/49/59, L2g8 61/62, L2g14 52/59.",
+   "open": "The whole telegram; too short for a keyless solve. Next: another López cipher telegram in inventories 66(3)/66(4), or the key Obregón sent him. The frozen transcription (41 groups, line 3 marked as held out) is asked of the contributor for a small targets/lopez1920 folder.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 5529,
@@ -301325,7 +301180,9 @@
     "verdict": "open",
     "key_held": "targets/bourdeaux1806/applied_key.tsv (from dispatches 57 and 94) and targets/bourdeaux1799 Berlin table; the page was not tested with either."
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "open": "Four more despatches (nos. 65 and 81 of 1806, 65 and 97 of 1807) each have a period clear copy filed next to them (Muthana03, research/vetting_2026-12-20c_Muthana03/notes/7049.md), besides nos. 57 and 94 in targets/bourdeaux1806; the other despatches unchecked. Owed by the project: whether scan 0041R is the end of no. 57.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7050,
@@ -301399,7 +301256,11 @@
     "verdict": "open",
     "key_held": "targets/buys1800/key/TABLE-BUYS-v5-mesure.tsv (574 values), a table that does not read No. 26 yet."
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "outcome": "read elsewhere: a contemporary clear copy on record (No. 26 on scan 0451R of inv. 313, signed W. Buys; found by Muthana03, PR #2841); to be added to targets/buys1800 as a 17th pair",
+   "known": "The clear copy of No. 26 is on scan 0451 (right page) of Nationaal Archief 2.01.08 inv. 313: 'N° 26 Secreet / van den Minister Buys / Wilhelmsberg by Norkoping den 29e Maart 1800', clear Dutch beginning 'Met den persoon dien De L'Isle en ik na Rusland wilden zenden ...', signed '(:get:) W: Buys'. Found by Muthana03 (PR #2841, 19-20 Dec 2026); opened at 2400 px by the round-18 review. This entry existed only because No. 26 was thought to have no copy.",
+   "open": "Transcribe the cipher (scan 0450R) and the clear copy (0451R) as a 17th pair in targets/buys1800 and use it to test or extend table v5.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 7053,
@@ -308961,7 +308822,10 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Key and partial reading by Tomáš Pavuk, JOPPA5/hcsolve ciphers/hcp-1448/NOTES.md (30 Oct 2026): key and most of lines 1-5 and 9. targets/calvet1906 (class read, 58 of 59 cipher words, Hamilton (agp1p7), PR #2850): full sign-by-sign transcription, replay, and the faint lines 6-8 read with Pavuk's key (method read with known key); addressee Mlle A. Calvet, Lévaré, Écorpain 26 June 1906.",
+   "open": "Nothing in the message (p[ou]r is the writer's abbreviation, counted as a hole); the 9-glyph private emblem on the recto and verso is not part of the message and is not read.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7192,
@@ -313245,7 +313109,7 @@
    "period": "1651-1700",
    "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0048 (right) and 0049 (left)",
    "folio_note": "11 cipher passages, 99 groups in all, inside clear Dutch text about the Brandenburg court. Two other Van der Tocht letters in the same inv. 270 carry a contemporary interlinear decipherment: 21/31 August 1676 (scan 0108, your catalogue 4424) and 5 November 1676 (scans 0158-0159). From these two we drew a table of about 30 codes (e.g. 377 = dat, 133 = Churfurst / Chur-Brandenburg, 424 = van, 366 = aen, 417 = souden). This table is not the Paets key of inv. 385 (Paets 209 = Elector of Brandenburg; here 133).",
-   "status": "Seen on the NA scans (8 Dec 2026). Not read. The table from the two glossed letters was frozen and a single pre-registered test run on this letter (protocol hash timestamped RFC 3161, DigiCert, 8 Dec 2026 08:36:32 GMT): score 0.121 against 200 controls (median 0.152, max 0.232), so the bar was not met. The table covers only about a quarter of the groups. A partial decode gives about 7 sure words (aen, van, hadde, dat) out of about 35-40; no reading is claimed. Our lexical metric is weak for a nomenclator made mostly of word codes; we say so.",
+   "status": "Read in part (21 Dec 2026, review round 19): 29/31 cipher words by the contributor, 28/31 strict (0.903), research/tocht7274_2026-12-20_Muthana03; folded into targets/tocht1676 as its second document (muthana7274/). Muthana03 with Claude Code (PR #2920) applied the tocht1676 key (Craig Vander Galien) and Brice Dudout's v4 table, with 206 = Vranckryck and 50 = c from the period decipherment at the foot of scan 0149 right and 317 = heer, Brasser from the gloss on scan 0081 left: 87 K, 3 P, 8 D, 1 U of 99 groups. Transcription checked on scans 0048R (P1-P4) and 0049L (P6-P11) by the review (AI agent).",
    "prior_art": "Checked 9 Dec 2026: catalogue.json, research/leads.json (main): only 4424 (the August letter, scans 0107-0108) for this volume; no row for scans 0048-0049. DECODE basic search (Tocht, Raadpensionaris, Fagel: 90 records, all in 1.01.02 or 1.10.29): no record for 3.01.18 inv. 270. Cryptiana dutch.htm: Fagel codebooks mentioned in general only. One web search found no printed edition of this letter. Not checked: printed editions in print only (e.g. Japikse), and the NA inventory text (download returned 503). Re-checked here 9 Dec 2026 with known.py on the shelfmark and names: inv. 270 is in catalogue 4424 (scans 0107-0108, target targets/tocht1676, in progress, glossed by the contributions of issue #1601 and issue #1656) only; scans 0048-0049 are in no catalogue entry, lead or target.",
    "verify": "Find more Van der Tocht letters with glosses in inv. 270 (204 scans) or his register; extend the table and test again on this letter. Name codes (R.J., B.B. in clear initials) also need a key. Also apply the 130-value key aligned by Craig Vander Galien from the glossed sibling on scan 0087 (targets/tocht1676/vandergalien/key.json), a second source for the same key; check whether the finder’s unglossed Anklam letter (scan 0089) is the same letter as that glossed 0087.",
    "links": [
@@ -313305,7 +313169,11 @@
     "verdict": "open",
     "key_held": "targets/tocht1676/vandergalien/key.json (130 values from the glossed sibling letter, scan 0087) and the 30-code table of the contributor; neither is applied to scans 0048-0049 here."
    },
-   "repository": "nanl"
+   "repository": "nanl",
+   "known": "Swerin (R.I.) had at that time received 18,000 rixdollars from France, as de Lionne himself had said, and 'has sold the Elector to France'; the Electress wants the eldest prince of the second marriage made Prince of Halberstadt in E.'s lifetime. 28 of 31 cipher words read (strict).",
+   "open": "Za^r (P1: clear abbreviation such as zaliger, or a cipher group; needs another za^r in this hand or a Brasser death date); 309 = Furst (from the clear parallel only; needs a glossed 309); the 43 clerk slip in duysen[t]; nulls 99/100 and o = i rest on this letter alone. Pages not yet learned: 0030-0034, 0038-0041, 0045-0047, 0059, 0091-0092.",
+   "outcome": "read in part: read with known key (tocht1676 key, Dudout v4, period glosses of 0149 and 0081), 28 of 31 cipher words; targets/tocht1676",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7282,
@@ -418511,7 +418379,7 @@
      "edition": "The calendar gives no expansion for the Brocard passage. Searching Legg’s Matthew Prior study for Brocard and cipher references yielded no reading of the run.",
      "literature": "No reading of the Brocard groups located in the numeric and correspondent searches or the checked HistoCrypt and Cryptologia metadata."
     },
-    "key_check": "The p. 274 footnote supplies a partial alphabet for related correspondence, including 9 for a and 114 for y. It does not supply values for 859 or 1339. Look for the associated nomenclator.",
+    "key_check": "The p. 274 footnote supplies a partial alphabet for related correspondence, including 9 for a and 114 for y. It does not supply values for 859 or 1339. Look for the associated nomenclator. 20 Dec 2026: the nomenclator is the one of Legg 1921 App. B No. 31 (Prior to Jersey, 15/25 July 1699): shared codes 540, 637, 865, 1035, 1454 (Johansson, issue #2814).",
     "duplicates": "One letterbook copy. The Hamilton passage above it belongs to XI, 233–235. Project #797 is Vernon writing to Manchester. DECODE’s 1700 Vernon record and #1798 have different correspondents.",
     "searches": [
      {
@@ -418541,7 +418409,11 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Vincent Johansson (issue #2814, 19 Dec 2026, with Gemini) identifies the nomenclator: Prior's letter to Jersey of 15/25 July 1699, printed in L. G. Wickham Legg, Matthew Prior (1921), App. B No. 31, p. 303, uses the same codes, with Legg's expansions: 540 went, 637 this, 865 week, 1035 the King, 1454 England; with 9 = a (HMC Bath III p. 274 footnote) that decodes 6 of the 21 groups of the Brocard run (6 of 19 distinct). Checked by the round-18 review on the archive.org text of Legg: the five codes print as he says, and the overlap is far from chance (hypergeometric p about 2e-05 for 5 of 19 distinct groups among No. 31's 30 numbers). Decoded in part, not read. His other points (corrections to two HMC p. 370 glosses, 1127 = France and 833 = our from Legg No. 31; a homophone 44 = g; Brocard = 'Tr...' (Trant) per HMC p. 360 and Legg p. 78; a separate Manchester table of 1700) are not yet checked against the calendar.",
+   "open": "The other 13 codes of the run. More Prior letters in this cipher are needed; places to look (his list): the SP 78 and SP 104 France letter books of 1698-99, Longleat Prior Papers XI-XII, the Jersey papers. Check HMC Bath III p. 370 before recording his gloss corrections.",
+   "outcome": "attempted, open: nomenclator identified (Legg 1921 No. 31; Johansson, issue #2814), 6 of 21 groups decoded",
+   "as_of": "2026-12-20"
   },
   {
    "id": 8706,
@@ -484563,91 +484435,6 @@
    "scored": "vetted"
   },
   {
-   "id": 10664,
-   "counted": true,
-   "year": 1900,
-   "date": "Circa 1900 (seller estimate for the card)",
-   "title": "Rune-like inscription below a panorama of Sassnitz on Rügen",
-   "correspondents": "Writer and intended recipient unknown",
-   "place": "Sassnitz, Rügen (depicted place only)",
-   "language": "Unknown",
-   "region": "Central Europe",
-   "period": "1801-1900",
-   "shelfmark": "Private postcard, oldthing 61466278, pit2fast stock 2608221104, Sassnitz a. Rügen, Panorama",
-   "source": "oldthing, pit2fast, Sassnitz a. Rügen, Panorama, 61466278",
-   "folio_note": "Both faces inspected at preview resolution. Two short lines run beside and below the printed Sassnitz caption. The reverse has unused address lines and no visible cancellation. The upper corners are damaged.",
-   "cls": "C",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "status": "Unclassified inscription. No reading located. The date of the handwriting is unknown and it may represent an ordinary alphabet.",
-   "why": "Upright stems with distinct diagonal branches alternate with B-like, forked and crossed forms. Several small crosses appear between clusters. These resemble runes, but neither an alphabet nor a continuous reading is established.",
-   "score_note": "The short text, uncertain date and small preview limit identification. Repeated signs allow a first inventory.",
-   "verify": "Obtain a sharper view of the bottom margin. Compare the signs in order with historical and revival rune alphabets before trying substitution. Check whether the crosses function as word breaks.",
-   "links": [
-    {
-     "label": "Picture face with inscription",
-     "href": "https://img.oldthing.net/i/webp/53858/61/46/62/61466278_0_s.webp?t=1796825207"
-    },
-    {
-     "label": "Blank address face",
-     "href": "https://img.oldthing.net/i/webp/53858/61/46/62/61466278_1_s.webp?t=1796825207"
-    },
-    {
-     "label": "Seller catalogue entry",
-     "href": "https://oldthing.de/Sassnitz-a-Ruegen-ca-1900-Panorama-Mecklenburg-Geheimschrift-Ansichtskarte-AK-CPA-0061466278"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://img.oldthing.net/i/webp/53858/61/46/62/61466278_0_s.webp?t=1796825207",
-     "extent": "Both faces inspected at preview resolution. Two short lines run beside and below the printed Sassnitz caption. The reverse has unused address lines and no visible cancellation. The upper corners are damaged.",
-     "cipher": "Upright stems with distinct diagonal branches alternate with B-like, forked and crossed forms. Several small crosses appear between clusters. These resemble runes, but neither an alphabet nor a continuous reading is established."
-    },
-    "prior_art": {
-     "decode": "No Sassnitz or matching listing ID identified in DECODE or Cryptoole. No matched entry in the checked HCPortal catalogue or decipherment register.",
-     "tomokiyo": "No Sassnitz card identified in the saved Cryptiana index.",
-     "lasry": "No Sassnitz reference found in the GL index.",
-     "edition": "Checked both listing images and the Rügen virtual postcard museum transcription page. No matching reading located. The commercial description gives no transcription.",
-     "literature": "No matching solution in the checked HistoCrypt or Cryptologia metadata or searches for a Sassnitz panorama with runic writing."
-    },
-    "key_check": "No key on either face or in the checked indexes. A straight runic transcription remains possible. Do not infer a substitution from the seller’s Geheimschrift label alone.",
-    "duplicates": "No match by listing, stock number, seller or Sassnitz in known.py, catalogue or leads. The preview bears a Delcampe watermark. Treat another sale with the same inscription and corner losses as the same card.",
-    "searches": [
-     {
-      "query": "Private postcard, oldthing 61466278, pit2fast stock 2608221104, Sassnitz a. Rügen, Panorama",
-      "result": "Upright stems with distinct diagonal branches alternate with B-like, forked and crossed forms. Several small crosses appear between clusters. These resemble runes, but neither an alphabet nor a continuous reading is established."
-     },
-     {
-      "query": "Sassnitz cipher postcard Rügen runes cryptogram decoded Rune postcard Schleswig Panorama",
-      "result": "Checked both listing images and the Rügen virtual postcard museum transcription page. No matching reading located. The commercial description gives no transcription."
-     },
-     {
-      "query": "Sassnitz Geheimschrift Runenschrift Postkarte gelöst kryptogramm Schmeh HCPortal Runenpostkarte",
-      "result": "No matching solution in the checked HistoCrypt or Cryptologia metadata or searches for a Sassnitz panorama with runic writing."
-     },
-     {
-      "query": "Sassnitz Saßnitz 61466278 2608221104 | DECODE HCPortal Cryptoole Cryptiana GL",
-      "result": "No Sassnitz or matching listing ID identified in DECODE or Cryptoole. No matched entry in the checked HCPortal catalogue or decipherment register. No Sassnitz card identified in the saved Cryptiana index. No Sassnitz reference found in the GL index."
-     },
-     {
-      "query": "known.py Sassnitz Saßnitz pit2fast 61466278 2608221104",
-      "result": "No match by listing, stock number, seller or Sassnitz in known.py, catalogue or leads. The preview bears a Delcampe watermark. Treat another sale with the same inscription and corner losses as the same card."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "print"
-  },
-  {
    "id": 10665,
    "counted": true,
    "year": 1943,
@@ -488447,7 +488234,7 @@
    "counted": true,
    "year": 1704,
    "date": "25 April 1704",
-   "title": "Ferenc II Rákóczi to Miklós Bercsényi, two cipher lines at Taksony",
+   "title": "Ferenc II Rákóczi to Miklós Bercsényi, three cipher lines at Taksony",
    "correspondents": "Ferenc II Rákóczi to Miklós Bercsényi",
    "place": "Taksony",
    "language": "Hungarian",
@@ -488548,7 +488335,11 @@
     ]
    },
    "repository": "unidentified",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Deciphered in part by Vincent Johansson (issue #2793, PR #2919, with Gemini/Antigravity) with Thaly's printed key T.Rak.100: three lines between the clear 'lefelé megyek,' and 'töb hírem'; 84 slots, 78 unambiguous, round trip 78/78 (replay rerun in review round 19); tentative Hungarian 'és pata[?]nál ehhez ha ... alkalmato[s?]ság ... munkámat elkezdem azon helység megin ehet mely föld', about 10 of 15 words (round-18 estimate about 12 of 20); Bercsényi's reply of 28 April corroborates. Files in targets/rakoczi1704b/.",
+   "open": "Six flagged slots (L1.07, L2.01, L2.05, L2.15, L2.21, L2.23) and 'meginehet'; blocker: an image of the original HL E. 1704/7 (the plate is from Láng's book, in copyright: linked, not copied). The permutation control (z = +4.17, seed 17040425) not rerun here. Written up: docs/rakoczi1704b.html (claims review owed).",
+   "outcome": "read in part: read after matching with key from external sources (T.Rak.100), about 10 of 15 words; targets/rakoczi1704b",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10709,
@@ -489957,94 +489748,6 @@
      {
       "query": "\"Plumleigh\" \"Humphrey\" \"Ross\" Nicholas cipher 1658 royalist pseudonyms",
       "result": "No applicable decipherment located in HistoCrypt or Cryptologia metadata or searches for the correspondence."
-     }
-    ]
-   },
-   "repository": "unidentified",
-   "scored": "vetted"
-  },
-  {
-   "id": 10725,
-   "counted": true,
-   "year": 1658,
-   "date": "31 March / 10 April 1658",
-   "title": "Unresolved figures in a Paris report to Thurloe on negotiations in Madrid",
-   "correspondents": "[William Lockhart] → John Thurloe",
-   "place": "Paris",
-   "language": "English",
-   "region": "England",
-   "period": "1651-1700",
-   "shelfmark": "Mary Anne Everett Green (ed.), Calendar of State Papers, Domestic Series, 1657–8, vol. CLXXX, p. 352, French correspondence, extract attributed to Ambassador Lockhart",
-   "folio_note": "One extract. Only the numeric groups in the Madrid report are in scope. The ambassador’s name appears in brackets.",
-   "cls": "C",
-   "status": "The page prints “486” twice and “23, 150, 222, 264” once. The editor distinguishes the deciphered italics from the “figures undecyphered”. No later reading located.",
-   "why": "The repeated group follows references to a merchant and a correspondent in the same location. The four-number sequence appears to designate one intermediary.",
-   "importance": 2,
-   "solvability": 2,
-   "difficulty": 3,
-   "score_note": "Two contexts for the same group and one short sequence. Parallel dispatches may help identify the referents.",
-   "verify": "Compare the manuscript with the printed numbers before assigning a cipher system. No applicable key found. Compare the office keys in BL Add MS 4166 and parallel diplomatic copies. The extract does not establish whether the numbers were copied from the Madrid letter or added in reporting it.",
-   "source": "Mary Anne Everett Green (ed.), Calendar of State Papers, Domestic Series, 1657–8, vol. CLXXX, p. 352, French correspondence, extract attributed to Ambassador Lockhart",
-   "links": [
-    {
-     "label": "Printed extract, p. 352",
-     "href": "https://archive.org/download/cu31924091770457/cu31924091770457.pdf#page=412"
-    },
-    {
-     "label": "Thurloe papers and keys, BL Add MS 4166",
-     "href": "https://searcharchives.bl.uk/catalog/040-002109623"
-    }
-   ],
-   "seen": "transcription",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "transcription",
-     "where": "https://archive.org/download/cu31924091770457/cu31924091770457.pdf#page=412",
-     "extent": "One extract. Only the numeric groups in the Madrid report are in scope. The ambassador’s name appears in brackets.",
-     "cipher": "The page prints “486” twice and “23, 150, 222, 264” once. The editor distinguishes the deciphered italics from the “figures undecyphered”."
-    },
-    "prior_art": {
-     "decode": "No match by date or sequence in DECODE, HCPortal or Cryptoole. The Thurloe reference in DECODE R4880 does not identify this extract.",
-     "tomokiyo": "The saved Cryptiana index mentions Thurloe. No matching solution by sequence, parties and date found.",
-     "lasry": "No item-specific solution identified in the GL bibliography.",
-     "edition": "Checked the printed calendar against the image. Searched the OCR of A Collection of the State Papers of John Thurloe, volumes VI and VII, for matching groups and wording. No parallel giving the expansions found. OCR may miss numbers.",
-     "literature": "No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
-    },
-    "key_check": "No applicable key found. Compare the office keys in BL Add MS 4166 and parallel diplomatic copies. The extract does not establish whether the numbers were copied from the Madrid letter or added in reporting it.",
-    "duplicates": "No exact date and number match in known.py, catalogue or leads. The Lockhart material in 972 and 973 dates to 1659. The figures in Hyde’s March 1658 letter in 10718 differ.",
-    "searches": [
-     {
-      "query": "Mary Anne Everett Green (ed.), Calendar of State Papers, Domestic Series, 1657–8, vol. CLXXX, p. 352, French correspondence, extract attributed to Ambassador Lockhart",
-      "result": "The page prints “486” twice and “23, 150, 222, 264” once. The editor distinguishes the deciphered italics from the “figures undecyphered”."
-     },
-     {
-      "query": "known.py 31 March 1658, 10 April 1658, Lockhart to Thurloe, 23 150 222 264",
-      "result": "No exact date and number match in known.py, catalogue or leads. The Lockhart material in 972 and 973 dates to 1659. The figures in Hyde’s March 1658 letter in 10718 differ."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia, Lockhart Thurloe 23 150 222 264",
-      "result": "No match by date or sequence in DECODE, HCPortal or Cryptoole. The Thurloe reference in DECODE R4880 does not identify this extract. No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
-     },
-     {
-      "query": "\"Lockhart\" \"Thurloe\" \"486\" \"1658\" March 31 Madrid 23 150 222 264 cypher",
-      "result": "Checked the printed calendar against the image. Searched the OCR of A Collection of the State Papers of John Thurloe, volumes VI and VII, for matching groups and wording. No parallel giving the expansions found. OCR may miss numbers. No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
-     },
-     {
-      "query": "\"23, 150, 222\" Lockhart Madrid Protector \"486\" Thurloe 1658 letter",
-      "result": "Checked the printed calendar against the image. Searched the OCR of A Collection of the State Papers of John Thurloe, volumes VI and VII, for matching groups and wording. No parallel giving the expansions found. OCR may miss numbers. No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
-     },
-     {
-      "query": "\"Lockhart\" to \"Thurloe\" cypher key Tomokiyo decrypt Paris 1658 cipher nomenclator",
-      "result": "Checked the printed calendar against the image. Searched the OCR of A Collection of the State Papers of John Thurloe, volumes VI and VII, for matching groups and wording. No parallel giving the expansions found. OCR may miss numbers. No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
-     },
-     {
-      "query": "site:british-history.ac.uk Lockhart \"march 31\" \"1658\" design Flanders Madrid letter Thurloe April 10",
-      "result": "Checked the printed calendar against the image. Searched the OCR of A Collection of the State Papers of John Thurloe, volumes VI and VII, for matching groups and wording. No parallel giving the expansions found. OCR may miss numbers. No matching decipherment located in HistoCrypt or Cryptologia metadata or web searches for the numbers and correspondents."
      }
     ]
    },
@@ -491612,106 +491315,6 @@
    }
   },
   {
-   "id": 10742,
-   "counted": true,
-   "year": 1922,
-   "date": "16 January 1922",
-   "title": "José Mina to R. W. Greer, coded names in a report on the felicista movement",
-   "correspondents": "José Mina [Pablo Ariza] → R. W. Greer [Félix Díaz]",
-   "place": "Mexico City",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, DCXXI.3.328.1",
-   "folio_note": "Both typewritten pages inspected. Hyphenated number and letter groups interrupt the Spanish prose on each page. Count the letter once, including repeated sequences.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "Page two includes “35-Z-14-33” and “37-1-5-33”. No aligned decipher accompanies the runs. CEHM flags unresolved codes, though it identifies some names. Narváez (2015) discusses DCXXI.3.244.1 and 3.250.2. His article does not identify this January letter. The Greer and Mina identifications in the catalogue are not a running translation.",
-   "why": "The same long run occurs on both pages. Compare the surrounding introductions and the November letters for recurring aliases.",
-   "score_note": "Several long sequences within clear prose provide context for comparing repeated groups.",
-   "verify": "No matching Mina table found. The Argumedo table in targets/argumedo1921/key.tsv lacks Z and 33 as inputs in the first four tokens on page two. The published Wellington example does not establish a key for this letter.",
-   "source": "Centro de Estudios de Historia de México Carso, Archivo de Félix Díaz, DCXXI.3.328.1, record 91132",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg"
-    },
-    {
-     "label": "CEHM scan, page 2",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0002.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/91132?Tipo=A"
-    },
-    {
-     "label": "Narváez, 2015",
-     "href": "https://revistas.ucm.es/index.php/DOCU/article/download/49742/46239"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg",
-     "extent": "Both typewritten pages inspected. Hyphenated number and letter groups interrupt the Spanish prose on each page. Count the letter once, including repeated sequences.",
-     "cipher": "Page two includes “35-Z-14-33” and “37-1-5-33”. No aligned decipher accompanies the runs. CEHM flags unresolved codes, though it identifies some names."
-    },
-    "prior_art": {
-     "decode": "No Mina or shelfmark match in DECODE, HCPortal or Cryptoole. HCPortal identifies an October 1921 Argumedo letter separately.",
-     "tomokiyo": "No corresponding letter by shelfmark or names in the Cryptiana material checked.",
-     "lasry": "No matching solution by shelfmark or names in the GL index.",
-     "edition": "Narváez (2015) discusses DCXXI.3.244.1 and 3.250.2. His article does not identify this January letter. The Greer and Mina identifications in the catalogue are not a running translation.",
-     "literature": "No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
-    },
-    "key_check": "No matching Mina table found. The Argumedo table in targets/argumedo1921/key.tsv lacks Z and 33 as inputs in the first four tokens on page two. The published Wellington example does not establish a key for this letter.",
-    "duplicates": "The two Mina letters listed in item 1445 are from November 1921. Its shelfmark list excludes 3.328.1. The mixed runs here are separate from the October Argumedo letters and the Sánchez letter.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, Archivo de Félix Díaz, DCXXI.3.328.1, record 91132",
-      "result": "Page two includes “35-Z-14-33” and “37-1-5-33”. No aligned decipher accompanies the runs. CEHM flags unresolved codes, though it identifies some names."
-     },
-     {
-      "query": "known.py Pablo Ariza, José Mina, R.W. Greer, DCXXI.3.328.1, 91132, 16 January 1922",
-      "result": "The two Mina letters listed in item 1445 are from November 1921. Its shelfmark list excludes 3.328.1. The mixed runs here are separate from the October Argumedo letters and the Sánchez letter."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia Pablo Ariza, José Mina, R.W. Greer, DCXXI.3.328.1, 91132, 16 January 1922",
-      "result": "No Mina or shelfmark match in DECODE, HCPortal or Cryptoole. HCPortal identifies an October 1921 Argumedo letter separately. No matching reading in HistoCrypt or Cryptologia metadata or the recorded searches on Mexican cryptography."
-     },
-     {
-      "query": "https://revistas.ucm.es/index.php/DOCU/article/download/49742/46239",
-      "result": "No matching Mina table found. The Argumedo table in targets/argumedo1921/key.tsv lacks Z and 33 as inputs in the first four tokens on page two. The published Wellington example does not establish a key for this letter."
-     },
-     {
-      "query": "\"Mina\" \"Pablo Ariza\" \"Narváez\" clave 1922 criptografía Félix Díaz \"Greer\" 1922 clave",
-      "result": "No full reading of DCXXI.3.328.1 located."
-     },
-     {
-      "query": "\"DCXXI.3.328.1\" OR \"91132\" \"Félix Díaz\" criptografía 1922 Mina enero",
-      "result": "No full reading of DCXXI.3.328.1 located."
-     },
-     {
-      "query": "\"Félix Díaz\" \"16 de enero de 1922\" \"Mina\" cifrado mensajes criptogramas clave Moneglia",
-      "result": "No full reading of DCXXI.3.328.1 located."
-     },
-     {
-      "query": "\"José Mina\" Félix Díaz criptografía sistemas Narváez \"clave\" Pablo Ariza cifra 1922",
-      "result": "No full reading of DCXXI.3.328.1 located."
-     }
-    ]
-   }
-  },
-  {
    "id": 10743,
    "counted": true,
    "year": 1913,
@@ -492524,116 +492127,6 @@
    }
   },
   {
-   "id": 10757,
-   "counted": true,
-   "year": 1911,
-   "date": "13 April 1911",
-   "title": "Mixed numerical and word groups on a Paris telegram to Limantour",
-   "correspondents": "Unsigned → José Yves Limantour",
-   "place": "Mexico to Paris",
-   "language": "Spanish",
-   "region": "Americas",
-   "period": "1901-1950",
-   "shelfmark": "CEHM-Carso, CDLIV.2a.1910.19.90",
-   "folio_note": "Image one shows the Paris address. Image two carries the Western Union message on strips with groups of three to five digits and words separated by STOP.",
-   "cls": "B",
-   "importance": 2,
-   "solvability": 3,
-   "difficulty": 3,
-   "seen": "image",
-   "access": "online",
-   "needs_archive_scan": "no",
-   "repository": "cehm",
-   "scored": "vetted",
-   "status": "The message includes “EMPASTES 3252 RAGUSO NUDILLO”. No aligned decipher on the inspected images. CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1910.19.90.",
-   "why": "Compare the repeated 3252 and NUDILLO with their neighboring groups. Preserve leading zeroes in the closing numbers.",
-   "score_note": "Image one shows the Paris address. Image two carries the Western Union message on strips with groups of three to five digits and words separated by STOP.",
-   "verify": "No exact match for any quoted token in the frozen or working tables of targets/nunez1899 and targets/limantour1905. The two-digit units of targets/limantour1909 do not directly accept 3252 or the word groups.",
-   "source": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1910.19.90, record 278208",
-   "links": [
-    {
-     "label": "CEHM scan, page 1",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/19/90/CDLIV.2a.1910.19.90.0001.jpg"
-    },
-    {
-     "label": "CEHM scan, page 2",
-     "href": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/19/90/CDLIV.2a.1910.19.90.0002.jpg"
-    },
-    {
-     "label": "CEHM catalogue",
-     "href": "https://www.cehm.org.mx/Buscador/FichaBasica/278208?Tipo=A"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-13",
-    "by": "dbourdeau with Codex (GPT-6)",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1910/19/90/CDLIV.2a.1910.19.90.0001.jpg",
-     "extent": "Image one shows the Paris address. Image two carries the Western Union message on strips with groups of three to five digits and words separated by STOP.",
-     "cipher": "The message includes “EMPASTES 3252 RAGUSO NUDILLO”. No aligned decipher on the inspected images."
-    },
-    "prior_art": {
-     "decode": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole.",
-     "tomokiyo": "No shelfmark match in the Cryptiana index checked.",
-     "lasry": "No shelfmark match in the GL index checked.",
-     "edition": "CEHM flags coded material. Its synopsis gives no continuous translation. No published reading located for CDLIV.2a.1910.19.90.",
-     "literature": "No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-    },
-    "key_check": "No exact match for any quoted token in the frozen or working tables of targets/nunez1899 and targets/limantour1905. The two-digit units of targets/limantour1909 do not directly accept 3252 or the word groups.",
-    "duplicates": "No matching shelfmark in known.py, the catalogue or the leads. The adjacent Madero letters are dated September and August. The isolated telegram has neither a signature nor a clear attribution to Madero. The Noetzlin files in item 1457 cover 1907 and 1908.",
-    "searches": [
-     {
-      "query": "Centro de Estudios de Historia de México Carso, CDLIV.2a.1910.19.90, record 278208",
-      "result": "The message includes “EMPASTES 3252 RAGUSO NUDILLO”. No aligned decipher on the inspected images."
-     },
-     {
-      "query": "known.py CDLIV.2a.1910.19.90 Unsigned → José Yves Limantour 13 April 1911",
-      "result": "No matching shelfmark in known.py, the catalogue or the leads. The adjacent Madero letters are dated September and August. The isolated telegram has neither a signature nor a clear attribution to Madero. The Noetzlin files in item 1457 cover 1907 and 1908."
-     },
-     {
-      "query": "DECODE HCPortal Cryptoole Tomokiyo Lasry HistoCrypt Cryptologia CDLIV.2a.1910.19.90",
-      "result": "No corresponding record by shelfmark in DECODE, HCPortal or Cryptoole. No matching shelfmark in HistoCrypt or Cryptologia metadata or reading in the searches below."
-     },
-     {
-      "query": "Related project tables for Unsigned → José Yves Limantour",
-      "result": "No exact match for any quoted token in the frozen or working tables of targets/nunez1899 and targets/limantour1905. The two-digit units of targets/limantour1909 do not directly accept 3252 or the word groups."
-     },
-     {
-      "query": "\"CDLIV.2a.1910.19.90\" Limantour",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"EMPASTES\" \"RAGUSO\" \"NUDILLO\" Limantour cifra código",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "Limantour Madero \"13 de abril de 1911\" telegrama París clave traducción criptografía",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"3252\" \"RAGUSO\" \"EMPASTES\" \"NUDILLO\" telegrama numerado Limantour código",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "\"CUDORIGO\" \"MOLLETE\" Limantour telegrama abril 1911 descifrado",
-      "result": "No decipher of this passage located."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/278207?Tipo=A",
-      "result": "CDLIV.2a.1910.19.89 dated París, Septiembre 1° de 1911. The adjacent Madero letters are dated September and August. The isolated telegram has neither a signature nor a clear attribution to Madero."
-     },
-     {
-      "query": "https://www.cehm.org.mx/Buscador/FichaBasica/278209?Tipo=A",
-      "result": "CDLIV.2a.1910.19.91 dated México, Agosto 11 de 1911. The adjacent Madero letters are dated September and August. The isolated telegram has neither a signature nor a clear attribution to Madero."
-     }
-    ]
-   },
-   "known": "Reported: the Paris address and Western Union strips (CDLIV.2a.1910.19.90, images 1-2) go with Ernesto Madero's signed text (19.89, image 1); the clear words SOBRINO and INGERENCIA occur in order around the first STOP; the receipt reads '1o 8bre 1911' (1 October) and the Paris stamp agrees, so the catalogue date of 13 April 1911 is questioned; the wire announces a correction and the handwritten reading leaves doubts. Pointer from issue #2445, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the pages were not opened here.",
-   "open": "The date (1 October 1911 against 13 April 1911) and the code values, both unchecked here."
-  },
-  {
    "id": 10758,
    "counted": true,
    "year": 1912,
@@ -492868,7 +492361,11 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (indice raton emulsion credencial necios harpoon terceto). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — indice = Hoy, emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   }
+   },
+   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17323 + 17325 filed one number from the telegram 17324; this pair not opened by the review. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries.",
+   "open": "Integration into targets/nunez1899/camacho1900/ owed: his transcriptions, the 185-entry table and the replay from his commit 834a21c (MIT), rerun, and the read share measured per telegram.",
+   "outcome": "contemporary translation found: read from existing decipherment once integrated into targets/nunez1899 (issue #2942)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10760,
@@ -492989,7 +492486,11 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (amsterdam plagiar helmeted disputo final monterey transito). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — final = emprestito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   }
+   },
+   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17327 filed one number from the telegram 17326; aligned word for word with it on the CEHM viewer by the review (round 19, AI agent), including the pencilled ^Empréstito after contrato. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries.",
+   "open": "Integration into targets/nunez1899/camacho1900/ owed: his transcriptions, the 185-entry table and the replay from his commit 834a21c (MIT), rerun, and the read share measured per telegram.",
+   "outcome": "contemporary translation found: read from existing decipherment once integrated into targets/nunez1899 (issue #2942)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10761,
@@ -493114,7 +492615,11 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (huge distillery blotted clydebank abejeras centralise remero raton). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — remero = Presidente. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   }
+   },
+   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17333 filed one number from the telegram 17334; this pair not opened by the review. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries.",
+   "open": "Integration into targets/nunez1899/camacho1900/ owed: his transcriptions, the 185-entry table and the replay from his commit 834a21c (MIT), rerun, and the read share measured per telegram. One smudged word open on p. 1 L4-L5.",
+   "outcome": "contemporary translation found: read from existing decipherment once integrated into targets/nunez1899 (issue #2942)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10762,
@@ -493235,7 +492740,11 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (cablegrama emulsion credencial supurante harness excursion siete dias). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — emulsion = deposito. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   }
+   },
+   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17338 filed one number from the telegram 17337; this pair not opened by the review. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries.",
+   "open": "Integration into targets/nunez1899/camacho1900/ owed: his transcriptions, the 185-entry table and the replay from his commit 834a21c (MIT), rerun, and the read share measured per telegram.",
+   "outcome": "contemporary translation found: read from existing decipherment once integrated into targets/nunez1899 (issue #2942)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10763,
@@ -493360,7 +492869,11 @@
      }
     ],
     "key_held": "Sample checked without inferring missing words or conjugations (credencial hemlock impulsar harvest colonial vario abrego corchado emulsiones). The frozen and working Núñez tables in targets/nunez1899 give these possible matches across the two tables — vario = telegrafio, abrego = Ud., corchado = autorizado, emulsiones = depositos. No exact match in the corresponding Speyer tables in targets/limantour1905. These isolated proposals do not establish a reading or key continuity."
-   }
+   },
+   "known": "Contemporary translation found (issue #2942, Vincent Johansson, 21 Dec 2026): the TRADUCCIÓN/COPIA leaf CDLIV.2a.1900.8.17342 filed one number from the telegram 17343; aligned word for word with it on the CEHM viewer by the review (round 19, AI agent), p. 1, including the pencilled 'crédito' over dosel. Same Hacienda word code as targets/nunez1899 (Aug 1899): the 1899 key matches 20 of 20 forms across the series by his count; his code table has 185 entries.",
+   "open": "Integration into targets/nunez1899/camacho1900/ owed: his transcriptions, the 185-entry table and the replay from his commit 834a21c (MIT), rerun, and the read share measured per telegram.",
+   "outcome": "contemporary translation found: read from existing decipherment once integrated into targets/nunez1899 (issue #2942)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 10764,
@@ -494354,8 +493867,10 @@
      }
     ]
    },
-   "known": "Reported: Chousal's repeat (DLI.4.629.1) explicitly cites 22 March and, after 5743, gives 2003 4045 where the earlier sheet (DLI.4.627.1) has 200 3404; the sequence through 293 305 347 445 368 agrees; the reverse of 627/1 gives Diaz's request for daily news of the disturbance at Lampazos. Pointer from issue #2445, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the pages were not opened here.",
-   "open": "Both versions of the groups after 5743 stay on record; the code values are not decoded here."
+   "known": "Reported: Chousal's repeat (DLI.4.629.1) explicitly cites 22 March and, after 5743, gives 2003 4045 where the earlier sheet (DLI.4.627.1) has 200 3404; the sequence through 293 305 347 445 368 agrees; the reverse of 627/1 gives Diaz's request for daily news of the disturbance at Lampazos. Pointer from issue #2445, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the pages were not opened here. 20 Dec 2026 (round-18 review of PR #2775, Feng-Yi (Hamilton) Wang): DLI.4.629.1 is Chousal's repeat of Díaz's coded telegram of 22 March 1886, first received as DLI.4.627.1, whose reverse carries the contemporary decipherment ('Necesito tener diariamente noticia del carácter que toma motín de Lampazos'); targets/diaz1886 (KEY_FROZEN.tsv, test/evidence_pairs.tsv) already uses the 627.1 pair for these codes and records the 629.1 repairs (2003 from 200, 4045 from 3404). The image of 629.1 was checked against his transcription. Closed as covered by diaz1886.",
+   "open": "None for this entry. His transcription of 629.1 may go into targets/diaz1886 in a later diaz1886 pull request.",
+   "outcome": "read elsewhere: a repeat of DLI.4.627.1, whose contemporary decipherment is read in targets/diaz1886 (agp1p7, PR #2775; pointer Craig Vander Galien, issue #2445)",
+   "as_of": "2026-12-20"
   },
   {
    "id": 10779,
@@ -494490,7 +494005,7 @@
    "counted": true,
    "year": 1898,
    "date": "1898-1903",
-   "title": "Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols)",
+   "title": "Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols): the pages not online and the minute script (eight online leaves deciphered in part, rinzi1898)",
    "correspondents": "Ernest Rinzi (1836-1909), jeweller and miniaturist (journal)",
    "place": "London",
    "language": "Italian",
@@ -494499,7 +494014,7 @@
    "shelfmark": "University of Illinois Urbana-Champaign, Rare Book & Manuscript Library, Post-1650 MS 0668",
    "folio_note": "About 175 pages (Gaffney; EBL gives 140). Some pages are online: four on Cipherbrain and about eight on the library's blog.",
    "cls": "B",
-   "status": "Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. Some of those readings were disputed, and the order of the numeral signs is tentative. The library wrote in 2020 that a majority of the journal, written in miniature characters, is still unknown. No reading of the bulk is on record.",
+   "status": "Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. On the eight leaves photographed online, 301 cipher words not read before were deciphered with Gaffney's key, its digits 5, 6 and 7 settled from the first page's index (Feng-Yi (Hamilton) Wang, PR #2696; targets/rinzi1898, written up 20 Dec 2026). Open: about 162 of some 175 pages are not online, and the minute background script on the eight leaves is not legible in the web photographs; both need the library's scans.",
    "why": "A private journal of a London Italian craftsman with a known key; the unread bulk is open to transcription and reading.",
    "importance": 2,
    "solvability": 4,
@@ -494552,7 +494067,8 @@
     "duplicates": "known.py \"Rinzi\": research/dpla_smithsonian/README.md left it out in Nov 2026 as broken by Gaffney; under the 3 Nov 2026 rule a key in print does not block the unread bulk. No catalogue entry or lead.",
     "key_held": "Gaffney's key, Cipherbrain 10 Oct 2017 and HistoCrypt 2019 (ECP 158/011); in print, not tested here. Its reading is on record only for about seven lines of one page; the numeral signs are tentative."
    },
-   "repository": "uiuc-rbml"
+   "repository": "uiuc-rbml",
+   "outcome": "attempted, open: eight online leaves deciphered in part (targets/rinzi1898); the unphotographed pages and the minute script open"
   },
   {
    "id": 10782,
@@ -519213,7 +518729,7 @@
    "correspondents": "Viktor Kopp → Georgy Chicherin",
    "place": "Berlin via Nauen → Moscow",
    "region": "Germany",
-   "language": "Latin letters, likely Russian in transliteration",
+   "language": "Russian (Latin transliteration)",
    "period": "1901-1950",
    "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 20–21 upper, no. 554",
    "folio_note": "The German wrapper dates the message 23 November, service no. 203 on the 24th. The last two lines on the reverse end in Kopp above a dashed rule.",
@@ -519267,7 +518783,11 @@
       "result": "The 23 November entries in Soviet Foreign Policy Documents III gave no identified Berlin 554 text."
      }
     ]
-   }
+   },
+   "known": "Key recovered from the ciphertext alone by Harumi-Matsuba (issue #2888, 20 Dec 2026), with Andrew Beling's annealer (fit.cpp, model.py from targets/kopp1920no551, unchanged; 551 recovered first as a control): single columnar transposition of width 21, column order 4,15,7,16,18,10,8,11,1,5,13,9,12,2,6,14,17,19,0,3,20; 195 groups (974 letters) received against the indicator's 999 (64999), five groups lost after group 112; 999 = 21 x 47 + 12. The round-18 review replayed the key from his ciphertext.txt and key.json with its own script: 992 of 999 positions agree with his decryption.txt, the 7 differences being unread marks; the heading, the 64999 indicator and the first two cipher lines were checked on CAW I.301.8.660 part 1, PDF p. 20. Russian: Piłsudski, Polish isolation, Upper Silesia, the reparations decision after the plebiscite; it continues dispatch 553. Counts (his): 862 of 999 letters (86.3%) inside words not counting 113 changed letters (31 supplied, 54 near confusions, 28 far); 351 of 999 (35.1%) in words with no change; 7 letters near the end unread. Read in part. His data are CC BY 4.0 (repository Harumi-Matsuba/kopp1920no554-public).",
+   "open": "Not yet built into a target (round-18 rule). The garbled reception counts as blocked only once every copy has been looked for: parts 2-4 and the rest of part 5 (he searched parts 1, 6, 7 and 86 of 140 pages of part 5) of CAW I.301.8.660, for a second copy of 554 and for 553; DVP SSSR vol. 3 not searched. His LICENSE names NARA (RG 242, T405, roll 9) as the holder while the source is CAW I.301.8.660 (asked); a NARA copy would be a second witness.",
+   "outcome": "attempted, open: key recovered from ciphertext-only by Harumi-Matsuba (issue #2888), read in part (35% of letters in unchanged words); second copy not yet searched",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11176,
@@ -520684,132 +520204,6 @@
     ]
    },
    "outcome": "attempted, open"
-  },
-  {
-   "id": 11200,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-04-05",
-   "title": "Berlin to Moscow, Viktor Kopp dispatch 185 for Chicherin (1921-04-05)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "region": "Germany",
-   "language": "German heading, numeric body, likely Russian",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 63, no. 185",
-   "folio_note": "Berlin 75 w.41, inner date 5 April. Chicherin address and Kopp signature. No interlinear reading on p. 63.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 185 found in the comparisons below.",
-   "why": "Part of the same run as 181, 183 and 184. Compare the neighboring telegrams and service counts before assigning an order.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Part of the same run as 181, 183 and 184. Compare the neighboring telegrams and service counts before assigning an order.",
-   "verify": "Short single sheet between 192 and 187. Different from relay 69 w.108 on pp. 57–58 and 69, which begins 64028 85723. No matching run found in the sampled M316 frame OCR or previous WBH proposals.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept p. 63",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=63"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=63",
-     "extent": "Berlin 75 w.41, inner date 5 April. Chicherin address and Kopp signature. No interlinear reading on p. 63.",
-     "cipher": "SWET. First group uncertain, possibly 98064. A short 3172 precedes 92928 04135 34776 00222. Ends 55943 27542 34800."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 185 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin dispatch under decipher or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-04-05, Viktor Kopp, 185 by marker or opening.",
-     "edition": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland.",
-     "literature": "No matching sequence surfaced in the HistoCrypt or Cryptologia indexes or the project SWET studies. Compare the related reading of 184."
-    },
-    "key_check": "The SWET syllabary is documented. No order tied to this 185 opening in the project wires, copies or reserve lists.",
-    "duplicates": "Short single sheet between 192 and 187. Different from relay 69 w.108 on pp. 57–58 and 69, which begins 64028 85723. No matching run found in the sampled M316 frame OCR or previous WBH proposals.",
-    "searches": [
-     {
-      "query": "SWET 185 98064 Kopp 5 April 1921 Chicherin telegram decipher",
-      "result": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland."
-     }
-    ]
-   }
-  },
-  {
-   "id": 11201,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-04-05",
-   "title": "Berlin to Moscow, Viktor Kopp dispatch 187 for Chicherin (1921-04-05)",
-   "correspondents": "Viktor Kopp → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "region": "Germany",
-   "language": "German heading, numeric body, likely Russian",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF pp. 64–65, no. 187",
-   "folio_note": "Berlin 76 w.148, inner date 5 April. Chicherin address and Kopp signature. No interlinear reading on pp. 64–65.",
-   "cls": "B",
-   "status": "No matching reading for Viktor Kopp no. 187 found in the comparisons below.",
-   "why": "Part of the same run as 181, 183 and 184. Compare the neighboring telegrams and service counts before assigning an order.",
-   "importance": 3,
-   "solvability": 4,
-   "difficulty": 3,
-   "score_note": "Part of the same run as 181, 183 and 184. Compare the neighboring telegrams and service counts before assigning an order.",
-   "verify": "The two folios 63–64 form one message. Different from part 4 p. 64, which has relay 71 w.106 and begins 20846 93769. No matching run found in the sampled M316 frame OCR or previous WBH proposals.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "WBH intercept pp. 64–65",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=64"
-    },
-    {
-     "label": "Kopp signature and conclusion",
-     "href": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=65"
-    }
-   ],
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "unidentified",
-   "vetting": {
-    "date": "2026-12-16",
-    "by": "Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=64",
-     "extent": "Berlin 76 w.148, inner date 5 April. Chicherin address and Kopp signature. No interlinear reading on pp. 64–65.",
-     "cipher": "SWET. 48602 31945 30241 21081 25916. The continuation marked ciąg dalszy begins 08540 23731 and closes with 13570."
-    },
-    "prior_art": {
-     "decode": "No Viktor Kopp no. 187 match by opening or closing indicator in the local DECODE metadata.",
-     "tomokiyo": "Cryptiana index gave no matching Berlin dispatch under radiogram or the opening groups.",
-     "lasry": "GL bibliography gave no reading tied to 1921-04-05, Viktor Kopp, 187 by marker or opening.",
-     "edition": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland.",
-     "literature": "No matching sequence surfaced in the HistoCrypt or Cryptologia indexes or the project SWET studies. Compare the related reading of 184."
-    },
-    "key_check": "The SWET syllabary is documented. No order tied to this 187 opening in the project wires, copies or reserve lists.",
-    "duplicates": "The two folios 63–64 form one message. Different from part 4 p. 64, which has relay 71 w.106 and begins 20846 93769. No matching run found in the sampled M316 frame OCR or previous WBH proposals.",
-    "searches": [
-     {
-      "query": "SWET 187 Kopp 48602 31945 5 April 1921 deciphered radiogram",
-      "result": "No corresponding Kopp dispatch identified in Soviet Foreign Policy Documents IV around 5 April. Document 31 of that date concerns Finland."
-     }
-    ]
-   }
   },
   {
    "id": 11203,
@@ -528218,7 +527612,10 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "known": "Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PR #2789, Brice Dudout): 523 words, 137 sure and 21 probable; the preregistered held-out test failed (0.546 against a best control of 0.314).",
+   "open": "Rebuild the 1507-08 table from the sibling letter cc. 1r-2r (interlinear decipherment) and test it on a fresh reserved portion; the reading stays decoded, not read until then.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11292,
@@ -528297,7 +527694,11 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "outcome": "attempted, open: no letter key (Dudout, issue #2800; targets/rucellai1487)",
+   "known": "targets/rucellai1487: pass A transcription, 157 tokens in 7 runs (R03, 72 tokens, held out; 85 training), about 36 types (Brice Dudout with Claude agents, issue #2800, 19 Dec 2026). The Medici chancery alphabet (ASF MAP LXXII 183 = 189 bis = 29.114.a cc. 1r, 18r) measured and rejected (S 0.126 against a best permuted control of 0.311); 29.114.a cc. 3r, 7r, 14r, 15r, 16r, 19r, the rucellai1482 HP key and Gabbrielli no. 14 ruled out by sight. Hypothesis, not a reading: the name codes are those of the Naples nomenclator ASF MAP LXXII 181 (Δ = Re Ferrando fits 'per la pratica di 16 col Δ ... prima col duca').",
+   "open": "The letter table of the 1486-87 Naples embassy: Ginori Conti 29.114.a cc. 8r, 11r, 12r, 17r and ASF MAP LXXII 178-180, 182, 184-188 untested; the Meli edition and Comanducci 1996 not opened; R03 held out for one measurement.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11293,
@@ -528455,7 +527856,11 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11296,
@@ -528614,7 +528019,11 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "outcome": "attempted, open: no key (Dudout, issue #2794; targets/martelli1496); sibling key material in the same file untried",
+   "known": "targets/martelli1496: pass B sign transcription of c. 62r, 811 signs (658 training, 153 held out on L12-L15, never decoded), 36 types, IC 0.049 (Brice Dudout with Claude agents, issue #2794, 19 Dec 2026); a second transcription by Claude Fable 5.2 agrees at 0.942 on the training lines. Negative: homophonic annealing (about 116 restarts, solver calibrated at 94% on a Florentine 1513 plaintext), nulls and doubled-letter signs, the key sheets of Ginori Conti 29.114.a (incl. the c. 14r 'Nihil importantes' signs), cribs from the clear sister letters cc. 61r and 63r.",
+   "open": "All of it. Key material now known in the same file, untried: c. 64r (lead 11353, late Oct 1496, its cipher block written out in plaintext below in a second hand) and c. 54r (lead 11351, glosses); first check that they use the c. 62r sign set, then build on the training lines and measure once on L12-L15. Siblings cc. 49r (11350) and 60r (11352).",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11298,
@@ -528692,7 +528101,11 @@
     "date": "2026-12-18",
     "by": "dbourdeau with Claude (Ginori Conti vetting)"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11299,
@@ -529338,7 +528751,7 @@
    "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.d (cc. 27-46), c. 41r (Manus record 612819; BNCF inv. 3422135-3422140)",
    "folio_note": "c. 41r: clear letter with a run of about 4 lines of mixed signs near the foot",
    "cls": "C",
-   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491).",
+   "status": "Not described as cipher in Manus; found by visual paging 19 Dec 2026. Same hand, place and months as catalogue 11298 (c. 40r, 27 Jan 1491). Reported first by Brice Dudout in issue #2801 (19 Dec 2026, 13:00 UTC), with a pass A transcription, about eleven hours before the paging sweep promoted it; the vetting block does not mention him.",
    "why": "Another letter of the same series as catalogue 11298 with runs of the same sign set (division sign, digits, Greek-like letters), so the runs of cc. 40r, 41r and others can be read together.",
    "importance": 3,
    "solvability": 3,
@@ -529399,7 +528812,11 @@
     "verdict": "open",
     "date": "2026-12-19",
     "by": "dbourdeau with Claude (Ginori Conti paging)"
-   }
+   },
+   "outcome": "attempted, open: no key (Dudout, issue #2801; targets/dacolle1491)",
+   "known": "targets/dacolle1491 (Brice Dudout with Claude agents, issue #2801, 19 Dec 2026): pass A transcriptions of 11298 c. 40r (152 tokens, 28 types), 11348 c. 41r (63 / 24) and 11294 29.137 c. 16r (50 / 22); 14 period tables measured and rejected under a hashed protocol (Ginori Conti 29.114.a cc. 1r, 3r, 5r, 7r, 12r and reversed, 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82), best S 0.086 against 0.236.",
+   "open": "All of it; untested Ginori Conti 29.114.a cc. 8r, 10v-11r, 18r; a crib on the repeated group e r q π ÷ 6 (probably a name) under a fresh protocol; the sister letter c. 44r (catalogue 11349) not transcribed; the other da Colle letters of 29.91 cc. 27-46.",
+   "as_of": "2026-12-20"
   },
   {
    "id": 11349,

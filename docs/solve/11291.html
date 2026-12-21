@@ -90,12 +90,15 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=610820
 
 WHAT IS KNOWN
-  Status: Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.
+  Known so far (checked 21 Dec 2026): Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PR #2789, Brice Dudout): 523 words, 137 sure and 21 probable; the preregistered held-out test failed (0.546 against a best control of 0.314).
+  Still open: Rebuild the 1507-08 table from the sibling letter cc. 1r-2r (interlinear decipherment) and test it on a fresh reserved portion; the reading stays decoded, not read until then.
+  History and prior art: Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)
   Check first: Transcribe cc. 1r-2r with the interlinear decipherment, build the key, apply to cc. 3r-4r. Check the Ridolfi legation edition first.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ridolfi1646/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/ridolfi1508/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letter wholly in a sign cipher (Latin-looking letters, digits, crosses, boxes and loops, with one recurring long word-group), one hand, continuous lines. Enlarged crops of 3r-4r show nothing written between the lines or in the margins; no decipherment is on cc. 3r-4v, and the folder ends at c. 4v. The sibling letter cc. 1r-2v (Blois, 25 Nov 1507) carries an interlinear decipherment in another hand, seen on c. 1r. (BNCF Ginori Conti 29.111 (Teca idr BNCF0003826827, 8 images), cc. 1r-4v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs; checked 2026-12-18 by dbourdeau with Claude (Ginori Conti vetting))</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PR #2789, Brice Dudout): 523 words, 137 sure and 21 probable; the preregistered held-out test failed (0.546 against a best control of 0.314).</p><p class="ko"><i class="o">open</i> Rebuild the 1507-08 table from the sibling letter cc. 1r-2r (interlinear decipherment) and test it on a fresh reserved portion; the reading stays decoded, not read until then.</p>
 
-
-<p><b>Status and prior art.</b> Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.</p>
+<p><b>History and prior art.</b> Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
 <p><b>Check first.</b> Transcribe cc. 1r-2r with the interlinear decipherment, build the key, apply to cc. 3r-4r. Check the Ridolfi legation edition first.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ridolfi1646/NOTES.md" rel="noopener">targets/ridolfi1646/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ridolfi1646" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ridolfi1646/NOTES.md" rel="noopener">targets/ridolfi1646/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ridolfi1646" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/ridolfi1508/NOTES.md" rel="noopener">targets/ridolfi1508/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/ridolfi1508" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=36b19a2a"></script>
+<script src="catalogue-data.js?v=e9aad537"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

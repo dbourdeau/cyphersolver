@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11292 · class C · priority 7.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11292 · class C · priority 7.5 · attempted, open</p>
   <h1>Bernardo Rucellai to Lorenzo de' Medici from Naples: letter in part cipher, no decipherment</h1>
   <p class="sub">Medici diplomacy at Naples in the 1480s; cipher runs set in clear context make cribs easy (papa, re, duca).</p>
   <dl class="facts">
@@ -90,12 +90,15 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=611159
 
 WHAT IS KNOWN
-  Status: Manus: 'Lettera in parte cifrata'; summary of the clear content (talks with the Duke of Calabria and King Ferrante, the pope and Girolamo Riario). Scan c. 5r viewed 18 Dec 2026.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 20 Dec 2026): targets/rucellai1487: pass A transcription, 157 tokens in 7 runs (R03, 72 tokens, held out; 85 training), about 36 types (Brice Dudout with Claude agents, issue #2800, 19 Dec 2026). The Medici chancery alphabet (ASF MAP LXXII 183 = 189 bis = 29.114.a cc. 1r, 18r) measured and rejected (S 0.126 against a best permuted control of 0.311); 29.114.a cc. 3r, 7r, 14r, 15r, 16r, 19r, the rucellai1482 HP key and Gabbrielli no. 14 ruled out by sight. Hypothesis, not a reading: the name codes are those of the Naples nomenclator ASF MAP LXXII 181 (Δ = Re Ferrando fits 'per la pratica di 16 col Δ ... prima col duca').
+  Still open: The letter table of the 1486-87 Naples embassy: Ginori Conti 29.114.a cc. 8r, 11r, 12r, 17r and ASF MAP LXXII 178-180, 182, 184-188 untested; the Meli edition and Comanducci 1996 not opened; R03 held out for one measurement.
+  History and prior art: Manus: 'Lettera in parte cifrata'; summary of the clear content (talks with the Duke of Calabria and King Ferrante, the pope and Girolamo Riario). Scan c. 5r viewed 18 Dec 2026.
+  Outcome so far: attempted, open: no letter key (Dudout, issue #2800; targets/rucellai1487)
   Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)
   Check first: Transcribe the runs; try the Ginori Conti 29.114.a Florentine key sheets and a homophonic solve with the clear context; check Lorenzo de' Medici, Lettere (1486-87 volumes) for a printed text.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rucellai1482/NOTES.md
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rucellai1487/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letter cipher of letters, digits and signs (n, p, q, 4, 8, 9, 2 and Greek-like forms) in short runs inside a clear Italian letter, in the same hand as the text. Enlarged crops show nothing written between the lines or in the margins, and no decipherment is on c. 5r-v. (BNCF Ginori Conti 29.140 (Teca idr BNCF0003828101), c. 5r-v and c. 6r viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs; checked 2026-12-18 by dbourdeau with Claude (Ginori Conti vetting))</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> targets/rucellai1487: pass A transcription, 157 tokens in 7 runs (R03, 72 tokens, held out; 85 training), about 36 types (Brice Dudout with Claude agents, issue #2800, 19 Dec 2026). The Medici chancery alphabet (ASF MAP LXXII 183 = 189 bis = 29.114.a cc. 1r, 18r) measured and rejected (S 0.126 against a best permuted control of 0.311); 29.114.a cc. 3r, 7r, 14r, 15r, 16r, 19r, the rucellai1482 HP key and Gabbrielli no. 14 ruled out by sight. Hypothesis, not a reading: the name codes are those of the Naples nomenclator ASF MAP LXXII 181 (Δ = Re Ferrando fits 'per la pratica di 16 col Δ ... prima col duca').</p><p class="ko"><i class="o">open</i> The letter table of the 1486-87 Naples embassy: Ginori Conti 29.114.a cc. 8r, 11r, 12r, 17r and ASF MAP LXXII 178-180, 182, 184-188 untested; the Meli edition and Comanducci 1996 not opened; R03 held out for one measurement.</p>
 
-
-<p><b>Status and prior art.</b> Manus: 'Lettera in parte cifrata'; summary of the clear content (talks with the Duke of Calabria and King Ferrante, the pope and Girolamo Riario). Scan c. 5r viewed 18 Dec 2026.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
+<p><b>History and prior art.</b> Manus: 'Lettera in parte cifrata'; summary of the clear content (talks with the Duke of Calabria and King Ferrante, the pope and Girolamo Riario). Scan c. 5r viewed 18 Dec 2026.</p>
+<p><b>Outcome so far.</b> attempted, open: no letter key (Dudout, issue #2800; targets/rucellai1487) Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
 <p><b>Check first.</b> Transcribe the runs; try the Ginori Conti 29.114.a Florentine key sheets and a homophonic solve with the clear context; check Lorenzo de' Medici, Lettere (1486-87 volumes) for a printed text.</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rucellai1482/NOTES.md" rel="noopener">targets/rucellai1482/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rucellai1482" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rucellai1482/NOTES.md" rel="noopener">targets/rucellai1482/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rucellai1482" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rucellai1487/NOTES.md" rel="noopener">targets/rucellai1487/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rucellai1487" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=36b19a2a"></script>
+<script src="catalogue-data.js?v=e9aad537"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

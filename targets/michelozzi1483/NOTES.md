@@ -37,6 +37,10 @@ the Pope in the War of Ferrara key sheet MAP LXXII 185 ("Papa — 00", "Conte Hi
 - LXXII 183 (Milan embassy, 1494) and the other sheets of LXXII 176-189 bis and CXIX 115-127 (summary in
   `targets/mazzinghi1478/keysheets.md`): not this alphabet.
 
+## Related family: the da Colle letters (targets/dacolle1491, 20 Dec 2026)
+
+Ser Antonio da Colle's cipher letters to Niccolò Michelozzi of 1491-92 (Ginori Conti 29.91.d cc. 40r, 41r, 44r; catalogue 11298, 11348, 11349) and the Baglioni letter Ginori Conti 29.137 c. 16r (catalogue 11294) use Latin letters with ÷, π and ħ, like this letter. Brice Dudout's 14 table tests on them (issue #2801), including the castellani crib table of this folder, all failed; his transcriptions are in `targets/dacolle1491`. Whether the two families share a key is untested.
+
 ## Sibling with a contemporary decipherment: MAP LI no. 275
 
 Michelozzi, Milan, 12 Nov 1483 (A0726-A0727, outer leaf A0729 stamped 275), same hand and the same signs, with

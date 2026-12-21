@@ -1,9 +1,12 @@
 # Jacob van der Tocht to Gaspar Fagel, headquarters near Anklam, 21/31 August 1676 (catalogue 4424)
 
-Status: finished, read from existing decipherment (10 Dec 2026). The contemporary interlinear gloss over the cipher was
+Status: read in part, open avenues (21 Dec 2026, review round 19, when the second letter, catalogue 7274, was folded in:
+53 of 57 cipher words over both letters). The 0108 letter itself: finished, read from existing decipherment (10 Dec 2026). The contemporary interlinear gloss over the cipher was
 confirmed on the contributor's crops of scan 0108 left and 0087 right on 10 Dec 2026 (see "Checked here"). 25 read of 26
 total cipher words (0.962); the hole is *duysent*, whose first group is blotted. The catalogue vetting of 6 Dec 2026 missed
 the gloss: it is small and written close above the numbers.
+A second letter under the same key, Wittstock 19/29 June 1676 (catalogue 7274), was added on 21 Dec 2026: read in part,
+28 of 31 cipher words (0.903); see its section below.
 
 Nationaal Archief, The Hague, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0107-0108 (letter begins 0107 right;
 cipher near the top of 0108 left; signature and dual date on 0108 right; docket on 0109 left, 31 August 1676). Jacob van der
@@ -102,9 +105,59 @@ form of 0), not the Paets key of inv. 385 (there 209 = the Elector). The crop of
 and the transcriptions of those pages are in `research/dudout_leads_2026-12-09_tamis/working/a1-vandertocht1676/`
 (PR #1657); the unglossed letter of Wittstock, 19/29 June 1676 (scans 0048-0049), is lead 7274.
 
+## Second letter under the same key: Wittstock, 19/29 June 1676 (lead and catalogue 7274)
+
+Added in review round 19 (21 Dec 2026) from PR #2920 (Muthana03, with Claude Code, Opus 5.5), merged as the research
+record `research/tocht7274_2026-12-20_Muthana03/` (README rounds 1 and 2, `transcription.txt`, `key7274.tsv`, `tools/`).
+The working copies used here are in `muthana7274/`: `transcription.txt` (copied unchanged), `key7274.tsv` (copied
+unchanged), `decryption.txt` (the output of the PR's `tools/decode.py`, rerun 21 Dec 2026), `reading_nl.md` and
+`translation_en.md` (taken from the PR's round-2 reading, holes marked). The README's "Bottom line", section 5 and
+section 6 are round 1 (206 guessed, 28/31) and are superseded by its Round 2; a line saying so was added under the Bottom
+line.
+
+Nationaal Archief, NL-HaNA 3.01.18 inv. 270, scans 0048 right (P1-P5) and 0049 left (P6-P11): Jacob van der Tocht to
+Gaspar Fagel from Wittstock, 19/29 June 1676, the same sender, volume and system as the 0108 letter above. Eleven cipher
+passages, 99 groups, no gloss. Lead found by Brice Dudout ("new cipher", PR #1657, with his v4 table of 173 codes from 14
+glossed pages); vetted and promoted 19 Dec 2026.
+
+Keys used: K1 = `vandergalien/key.json` (Craig Vander Galien, aligned on the glosses of 0087 and 0108); K2 = Dudout's
+`TABLE-CLE-v4.tsv` ("sûr" values only). Values new to the tocht1676 key, from period decipherments elsewhere in inv. 270
+(round 2 of the PR): **206 = Vranckryck** (decipherment at the foot of scan 0149 right, *sich van Vranckryck te doen
+caiolleren*, over 416.424.206.421.382.50.67...), **50 = c** (same decipherment, *caiolleren*), **317 = heer** and the
+name **Brasser** (interlinear gloss *den heer Brasser* on scan 0081 left, line 34). Values derived from this letter alone:
+o = i (*achtien*), 2 = x (*ryxdaelders*), nulls 99 and 100, 309 = Furst (medium, from the clear parallel).
+
+Checked in the PR review (round 19, AI agent): `tools/decode.py` gives 87 K / 3 P / 8 D / 1 U of 99 groups; the
+0087-only key on 0108 gives 18/24 words and 71/77 groups with no wrong letter; K1 against K2, 101 agree and 14 disagree;
+the transcription compared on scans 0048 right (P1-P4) and 0049 left (P6-P11) at 1600 px: every group as written
+(43 in P3 is plainly 43; the P11 sign looks more like 6 than b, d either way). P5 and scan 0081 not checked. The check
+of the 0149 gloss in round 18, called "the maintainer's check" in the PR text, was made by the AI review agent.
+
+The reading (`muthana7274/reading_nl.md`): Swerin (R.I.) had at that time received 18,000 rixdollars from France, as de
+Lionne himself had said; Swerin "has sold the Elector to France"; the Electress (CC.) wants the eldest prince of the
+second marriage made Prince of Halberstadt in E.'s lifetime, as E. had been in the late Electoral Prince's.
+
+Count (31 cipher words, nulls not words, B.B. counted as one word; short-text floor of 2 holes):
+
+| count | holes | share |
+|---|---|---|
+| contributor's strict count | Za^r, Furst (309, medium) | 29/31 = 0.935 |
+| with the 43 clerk slip in *duysen[t]* as a hole (round-19 rule; no one-digit correction gives a t-code) | Za^r, Furst, duysent | **28/31 = 0.903** |
+| every value derived from this letter alone a hole (o = i, 2 = x, nulls 99/100, 309) | Za^r, Furst, duysent, achtien, ryxdaelders, tweede, de | 24/31 = 0.774 |
+
+Three holes, over the floor of two, and 0.903 < 0.95: **read in part** (28/31), reading_review grade B. Key state for
+this letter: partial. Method for this part: read with known key (K1, K2 and the period glosses of 0149 and 0081), with
+eight values derived here. It would meet the floor only if Za^r were shown to be clear text (30 words, 2 holes) and the
+nulls and o = i were accepted as key values. No outside reading found (round 18 prior-art search); Dudout's partial of
+8 Dec 2026 read about 20% of the words. Not a contributed DECODE transcription to send until Muthana03 agrees.
+
 ## Remaining gaps
 
 - *duysent*, first group blotted (?38/58) - blocker: illegible; the gloss writes the word over it, and the other six groups spell -uysent
+- 7274 P1 *Za^r* (a z and a with superscript r between *Brasser* and *aen*): clear abbreviation (perhaps *zaliger*) or a cipher group - blocker: workable; needs another za^r in this hand in inv. 270 or a death date for Brasser before June 1676
+- 7274 P10 code 309 (*Furst*, from the clear parallel only) - blocker: workable; needs a glossed 309 in another inv. 270 letter
+- 7274 P3 *duysen[t]*: 43 (s in both keys) where t is needed, a clerk's slip - blocker: illegible (a slip of the writer; no one-digit correction gives a t-code)
+- 7274 values resting on this letter alone: nulls 99 and 100, o = i - blocker: workable; a glossed occurrence on the pages not yet learned would confirm them
 
 ## Escalation
 
@@ -114,6 +167,9 @@ and the transcriptions of those pages are in `research/dudout_leads_2026-12-09_t
 - [x] print: contributor's searches and the catalogue vetting: nothing printed.
 - [n/a] key-rebuild: every word but one is spelled by sibling or gloss values.
 - [n/a] retry: nothing left but the blotted group, whose first figure cannot be read.
+- [ ] 7274 siblings: the inv. 270 pages Dudout lists as not learned, 0030-0034, 0038-0041, 0045-0047, 0059, 0091-0092, for a za^r, a glossed 309 and the nulls 99/100 (not done).
+- [x] 7274 known-keys: K1 (key.json) and K2 (Dudout v4) applied; the 0149 and 0081 period decipherments give 206, 50, 317 and Brasser (PR #2920, round 2).
+- [ ] 7274 print: Brasser's identity and death date (Amerongen's letters 1672 name him; first name not found).
 
 ## Transcription doubts
 

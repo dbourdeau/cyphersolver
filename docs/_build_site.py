@@ -1129,6 +1129,9 @@ def _sponsor_item(x, with_message):
         return f'<a class="sp t-{e(t)}" href="{e(x["url"])}" rel="noopener sponsored">{face}</a>{msg}'
     return f'<span class="sp t-{e(t)}">{face}</span>{msg}'
 
+def _logo_invite():
+    return '<a class="sp empty" href="sponsors.html#tiers">Your logo here</a>'
+
 def sponsors_band():
     act = [x for x in sponsor_list() if x.get('tier') != 'friend']
     patrons = [x for x in act if x.get('tier') == 'patron']
@@ -1136,7 +1139,7 @@ def sponsors_band():
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
     row = ''.join(_sponsor_item(x, False) for x in rest)
-    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}</div></div>\n'
+    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}{_logo_invite()}</div></div>\n'
                if row else '')
     return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top + credits +
             '  <div class="sp-pitch">\n'
@@ -1153,7 +1156,7 @@ def sponsors_wall():
     body = ''.join(_sponsor_item(x, True) for x in act) or '<p class="empty">No sponsors yet. Yours could be the first name here.</p>'
     past = sponsor_list(active=False)
     pastp = ('<p class="past"><b>Past backers:</b> ' + ', '.join(html.escape(x['name']) for x in past) + '.</p>') if past else ''
-    return f'<!-- sponsors:start --><div class="wall">{body}</div>{pastp}<!-- sponsors:end -->'
+    return f'<!-- sponsors:start --><div class="wall">{body}{_logo_invite() if act else ""}</div>{pastp}<!-- sponsors:end -->'
 
 def sponsor_footer():
     top = [x for x in sponsor_list() if x.get('tier') in ('patron', 'sponsor')]
@@ -1433,7 +1436,7 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['perf844', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # three project findings and three contributed
+FEATURED = ['perf844', 'barocci122', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # four project findings and three contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():

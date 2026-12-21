@@ -1,0 +1,111 @@
+{
+ "2222": {
+  "unvetted": "Too short to analyse: 4 groups. Held 21 Dec 2026 after review, following the coordinator's hold of 19 Dec: the Gergely edition (Teleki Mihály levelezése I no. 191, p. 221, EME PDF) prints four bare groups (020, 550207, 4y04, 9100), footnoted 'Megfejtetlen titkos írásjelek'. Bare and unread, but scattered code groups far below a cryptanalysable text; not for the catalogue unless the manuscript has more. Block kept in blocks_held.json."
+ },
+ "2220": {
+  "unvetted": "Too short to analyse: 2 groups. Held 21 Dec 2026 after review, following the coordinator's hold of 19 Dec: the Gergely edition (Teleki Mihály levelezése II no. 417, p. 615, EME PDF) prints two bare cipher words, '02gba4bc gng4g6fn', footnoted 'Megfejtetlen titkos írás'. Bare and unread, but far below a cryptanalysable text; not for the catalogue unless the manuscript has more. Block kept in blocks_held.json."
+ },
+ "2219": {
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "transcription",
+   "where": "EME Digitális Archívum (eda.eme.ro, public, no login), PDF of Teleki Mihály levelezése VIII (ed. Gergely, 1926), handle 10598/15581, PDF pages 338-340 (no. 266, pp. 290-292) and 354-355 (no. 283, pp. 306-307), text layer and page scans read.",
+   "extent": "Two letters, both mostly clear Hungarian. No. 266, Teleki to Ferenc Rhédey, Kővár, 10 Oct 1678 (contemporary copy in the Kővárhosszúfalu letter-book): one run '73. 124. 139.' (three numbers). No. 283, Rhédey to Teleki, Fehérvár, 23 Oct 1678 (Miss. 635): '[140 131 124 123] leggonoszabbak', four numbers and one word that was in cipher and is printed deciphered.",
+   "cipher": "No. 266 p. 290: '73. 124. 139. ám fussanak', footnote 2 'Meg nem fejtett chiffre-ek'. No. 283 p. 307: '[140 131 124 123] leggonoszabbak', footnote 1 'Meg nem fejtett chiffre-ek, megfejtetlen nevek titkos írással'. Láng (2015) p. 68 explains that 'leggonoszabbak' was enciphered and the editor prints it deciphered, while the numbers before it, acting as a nomenclator for names, stay unread. 124 occurs in both letters."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Rhedey\" (0 records) and \"Teleki\" (R4830-R4834, Cluj Reformed archive, 1650-1690, not these printed letters), 20 Dec 2026.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Rhédey, Teleki, 1678: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Rhédey and Teleki: no item.",
+   "edition": "Teleki Mihály levelezése VIII nos. 266 and 283 opened: the letter-cipher word in no. 283 is printed deciphered ('leggonoszabbak', in italics); the seven name numbers in the two letters are printed bare and footnoted as undeciphered.",
+   "literature": "Láng Benedek, Titkosírás a kora újkori Magyarországon (2015, MTA doctoral thesis PDF real-d.mtak.hu/922): repertory p. 292 C.Tel.30 'megfejtetlen' (numbers, probably homophonic) and C.Rhéd.01 'részben megfejtve, részben megfejtetlenül közli'; p. 68 discusses the Rhédey passage and n. 87 lists C.Tel.30 among undeciphered texts. Hegedűs 2020 (Nyelv Világ 23) reads the January 1678 letter C.Tel.15, not these."
+  },
+  "key_check": "targets/teleki1678/key.tsv (K1-K4 and H15, letters of Jan-Mar 1678) checked for the values 73, 123, 124, 131, 139, 140: only 73 is present, as the letter z in K2, which cannot stand for a person; 123-140 have no value. The seven numbers are name codes outside the held tables. Not otherwise tested.",
+  "key_held": "targets/teleki1678/key.tsv (1678 letter keys K1-K4, H15): no values for 123-140; 73 = z in K2 does not fit a name. The editor's reading of 'leggonoszabbak' shows a key for the letter part existed in 1926, but no table is printed.",
+  "duplicates": "known.py \"Rhédey\" (no hits), \"C.Tel.30\" (only this lead), 20 Dec 2026. targets/teleki1678 = catalogue 2218 covers 13 letters of 11 Jan-4 Mar 1678 (nos. 9-87 of vol. VIII); nos. 266 and 283 of October 1678 are not among them. Open issues and pull requests (fetched 20 Dec 2026) and a search for 2219: none names them.",
+  "searches": [
+   {
+    "query": "EME Teleki VIII PDF text search 'Rhédey Ferencznek|Rhédey Ferencz Teleki', pp. 290-292 and 306-307 read",
+    "result": "Two runs of name numbers (3 and 4) footnoted as undeciphered; one cipher word printed deciphered."
+   },
+   {
+    "query": "Láng 2015 thesis PDF search 'C.Tel.30|C.Rhéd.01', pp. 68 and 292",
+    "result": "C.Tel.30 megfejtetlen; C.Rhéd.01 partly deciphered in the edition; p. 68 explains the passage."
+   },
+   {
+    "query": "web: Teleki Mihály Rhédey Ferenc 1678 október titkosírás számok megfejtetlen nevek 'leggonoszabbak'",
+    "result": "Only Hegedűs 2020 on the January 1678 letter; nothing on October 1678."
+   },
+   {
+    "query": "targets/teleki1678/key.tsv grep for 73, 123, 124, 131, 139, 140",
+    "result": "Only 73 (= z, K2); no name values."
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Teleki Mihály levelezése VIII (Gergely 1926), no. 283 p. 307: the letter-cipher part of Rhédey's letter of 23 Oct 1678 is printed deciphered ('leggonoszabbak'); what stays unread in the two letters is seven name numbers (no. 266 p. 290 '73. 124. 139.'; no. 283 p. 307 '140 131 124 123'), footnoted by the editor as undeciphered names. Láng 2015 p. 68 and repertory p. 292 say the same."
+ },
+ "3971": {
+  "unvetted": "Too short to analyse: 13 number groups. Held 21 Dec 2026 after review: Colebrooke 1884 vol. I p. 106 (page image seen) prints Elphinstone's 13 bare numbers (21, 43, 78, 88, 116, 98, 15 ... 32, 31, 86, 118, 18, 88) with 'I use your own cypher' and no reading. Bare, but scattered code numbers far below a cryptanalysable text; not for the catalogue unless the original (BL Mss Eur F128/163, not seen) has more. Block kept in blocks_held.json."
+ },
+ "2217": {
+  "unvetted": "Lorenzo de' Medici, Lettere VI (1481-82) not opened (archive.org lending copy needs a login); it may print this biglietto deciphered. The Teca images are capped at 985 px, below the 1,500 px the brief asks for.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "scan",
+   "where": "BNCF Teca viewer, Ginori Conti 29.137, book idr BNCF0003827870, images BNCF0003827895 ('Carta: 13r') and BNCF0003827896 (13v), fetched 20 Dec 2026 without a login. The server's full size is 985 x 217 px for the whole strip (the readBook XML gives that as the image size), so single signs are about 10 px high.",
+   "extent": "A narrow strip (about 40 x 209 mm per the earlier note) with four lines wholly in sign cipher, roughly 250 signs, no clear word. 13v is blank apart from the BNCF stamp and inventory number 3423197, with bleed-through.",
+   "cipher": "Four lines of connected signs (loops, hooks, numeral-like and letter-like forms, some with superscript strokes), the same family as the sign runs on c. 16r (lead 11294). No gloss between the lines and no clear text at the 985 px the host serves; finer marks cannot be ruled out at that size."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Michelozzi\", \"Ginori\" and \"Biblioteca nazionale centrale\" (20 Dec 2026): 0 records each.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Michelozzi, Ginori, Lorenzo and Medici: no item for this note.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for Michelozzi, Medici and Florence: no item for this note.",
+   "edition": "Not opened: Lorenzo de' Medici, Lettere VI (1481-1482, ed. Mallett, Giunti-Barbera 1990). The 1964 Censimento lists two Lorenzo-to-Michelozzi pieces of 1481 in GC 29.137, so the volume may print this note deciphered. It is on archive.org only as a lending copy behind a login; no other copy was found online.",
+   "literature": "Lead 11294 (GC 29.137 c. 16r, same signs) has attempt notes in issue #2801 (14 key tables rejected) and is in pull request #2759; neither reads c. 13r. No study of c. 13r was found."
+  },
+  "key_check": "Not tested. Candidate keys in this fund are the Ginori Conti 29.114.a key sheets and the tables tried on c. 16r in issue #2801 (all rejected there).",
+  "duplicates": "known.py \"3423197\" \"29.137 (cc. 1-39)\" (20 Dec 2026): only this lead and lead 11294 (c. 16r, a different leaf). Catalogue 2216 (GC 29.104) is another document. No target. Open issues and pull requests (fetched 20 Dec 2026): #2801 and #2759 name 11294 and other Ginori Conti leads, not 2217.",
+  "searches": [
+   {
+    "query": "BNCF Teca readBook BNCF0003827870, seq. 24-26 (12v, 13r, 13v) at server full size",
+    "result": "Four lines of sign cipher, no gloss, 985 px maximum."
+   },
+   {
+    "query": "known.py '3423197' '29.137 (cc. 1-39)'; decode_search.py Michelozzi / Ginori",
+    "result": "Only leads 2217 and 11294; no DECODE record."
+   }
+  ]
+ },
+ "10787": {
+  "unvetted": "McCormick, Love in Code (1980) p. 167 and its text not opened: the book says how much of the diary was read and is the only source; no online copy found, and only one photographed page (600 px) of the cipher is seen.",
+  "date": "2026-12-20",
+  "by": "Muthana03, with Claude Code (Anthropic Opus 5.5)",
+  "seen": {
+   "kind": "facsimile",
+   "where": "Photograph of the printed page of Donald McCormick, Love in Code (1980), p. 167, on Klaus Schmeh's blog (scienceblogs.de/klausis-krypto-kolumne/files/2013/12/00024-Loretta-Diary.jpg), 600 x 402 px, fetched 20 Dec 2026.",
+   "extent": "One diary opening, 'June 6' and 'June 7': two lines of signs under June 6 and two or three signs under June 7, with a pen drawing of a guitarist and a river scene. The rest of the diary is not reproduced anywhere found.",
+   "cipher": "Mixed signs, digits ('53', '6', '853') and Latin letters ('DO', 'H'), with zodiac-like or pictographic symbols, about 25 signs in all on June 6. At 600 px across a photographed book page the signs are only roughly legible."
+  },
+  "prior_art": {
+   "decode": "decode_search.py \"Loretta\" (20 Dec 2026): 0 records.",
+   "tomokiyo": "cryptiana.web.fc2.com/code/unsolved.htm, italian.htm and crypto.htm (fetched 20 Dec 2026, Shift_JIS decoded) searched for Loretta, McCormick and diary: no item.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm (Lasry's list, fetched 20 Dec 2026) searched for McCormick and Loretta: no item.",
+   "edition": "Not opened: McCormick, Love in Code (Eyre Methuen 1980), the only source, which reproduces the page and, per Schmeh, explains what was read. No copy on archive.org (title + creator search, 0 hits).",
+   "literature": "Schmeh, Encrypted Book List entry 00024 (list page fetched 20 Dec 2026): 'broken (some parts are still unbroken)', no breaker named, owner unknown; says the writer was apparently under drug influence. A web search found no other treatment."
+  },
+  "key_check": "No key known or tested.",
+  "duplicates": "known.py \"Love in Code\" \"EBL 00024\" \"Loretta\" (20 Dec 2026): only this lead. No catalogue entry or target. Open issues and pull requests (fetched 20 Dec 2026): none names it.",
+  "searches": [
+   {
+    "query": "Schmeh EBL list page, entry 00024",
+    "result": "'broken (some parts are still unbroken)'; no breaker, no further pages."
+   },
+   {
+    "query": "web: 'Loretta' diary cipher McCormick 'Love in Code' Schmeh solved",
+    "result": "Nothing on Loretta beyond the EBL; a 2018 Schmeh post on another anonymous diary is unrelated."
+   }
+  ]
+ }
+}

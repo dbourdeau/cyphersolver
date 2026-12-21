@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "target": "calvet1906",
+  "title": "Trackside cipher postcard from 'S.' at Écorpain to Mlle A. Calvet (Lévaré, Mayenne) on a Circuit de la Sarthe postcard, 26 June 1906 (HCPortal 1448, catalogue 7190)",
+  "documents": [
+    {
+      "id": "hcportal1448",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1448, pc_hcp_129",
+      "date": "1906-06-26",
+      "year": 1906,
+      "country": "France",
+      "route": "'S.' (Écorpain, Sarthe) -> Mlle A. Calvet, Institutrice (Lévaré, Mayenne)",
+      "places": {
+        "from": "Écorpain, Sarthe",
+        "to": "Lévaré, Mayenne"
+      },
+      "language": "French",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the postcard or in the HCPortal 1448 record."
+      },
+      "length": {
+        "tokens": 213,
+        "distinct": 24,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/4404/pc_hcp_129_pic.JPG",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Partial numerical monoalphabetic substitution in French: digits 1..5 encode the five vowels (a, e, i, o, u) and digits 6..9 encode the four primary sonorants (l, m, n, r) in alphabetical order, while all remaining consonants stand in clear.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": false,
+      "note": "Accented French vowels (à, é, ê, ô) share the base vowel digits 1, 2, 4; ç stands in clear."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/JOPPA5/hcsolve/blob/main/ciphers/hcp-1448/NOTES.md",
+      "used": true,
+      "found": "after reading"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-20"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Retrieved unresized 1785x1175 master scans of HCPortal 1448 (pc_hcp_129_pic.JPG and pc_hcp_129_adr.JPG).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "frequency analysis",
+        "key-structure hypothesis"
+      ],
+      "what": "Identified alphabetical digit mapping 1..5 = a, e, i, o, u and 6..9 = l, m, n, r from clitics (J'13 = J'ai, J2 = Je, c2 74728t = ce moment) across L01-L09.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Decoded the complete 9-line French message written at 6:30 a.m. on 26 June 1906 at Écorpain during the opening lap of the inaugural 1906 ACF French Grand Prix, and corrected the recipient surname from Galvet to Mlle A. Calvet.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random digit-assignment permutations against the French lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read with known key",
+    "first_break": false,
+    "fraction_read": 0.983,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count over all 59 word/clitic tokens (58 exact verbatim + 1 standard epistolary abbreviation p[ou]r)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "pavuk",
+        "role": "prior solution",
+        "date": "2026-10-30",
+        "note": "Found the key, read most of the text, and corrected the address to Mlle A. Calvet in JOPPA5/hcsolve (ciphers/hcp-1448/NOTES.md)."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "date": "2026-10-30",
+        "note": "Prior key and reading in JOPPA5/hcsolve (ciphers/hcp-1448/NOTES.md)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Full sign-by-sign transcription, mechanical replay, and reading of the faint lower roadway lines (lines 6-8 and the end), with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 7190."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal1448",
+        "label": "9-line trackside cipher message from 'S.' at Écorpain to Mlle A. Calvet, 26 June 1906, 6:30 a.m.",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "fr",
+        "state": "read",
+        "cipher_words": 59,
+        "holes": 1,
+        "read_share": 0.983,
+        "floor_used": false,
+        "summary": "Writing at 6:30 a.m. on 26 June 1906 from Écorpain on a Circuit de la Sarthe postcard (the 1906 ACF Grand Prix; not checked), 'S.' tells schoolteacher Mlle A. Calvet (in Lévaré, Mayenne) how gripping and 'almost terrifying' the race unfolding before his eyes is, wishes she were beside him, places a kiss on the card for her, thanks her for her letter, and promises a full letter to follow.",
+        "note": "All 59 words/clitics decode cleanly (58 exact + 1 abbreviation p[ou]r); a separate 9-glyph private monogram emblem on the car hood and verso divider is documented in NOTES.md.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2850 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "French sentences throughout; lines 1-4 and 9 checked on the master scan and agree with the earlier partial reading; lower lines faint but plausible; s/r/9 allocation is a transcription choice that does not change the text."
+        }
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

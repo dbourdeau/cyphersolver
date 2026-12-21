@@ -1,346 +1,377 @@
 {
- "schema_version": 1,
- "target": "martelli1496",
- "title": "Carlo Martelli to Domenico Bonsi, Rome, 1496 (BNCF Ginori Conti 29.91.e cc. 49r, 54r, 60r, 62r, 64r): key recovered from the decipherment of the time on c. 64r, validated on held-out lines of c. 62r; decoded, not read",
- "documents": [
-  {
-   "id": "gc29-91e-c62r",
-   "read": "not read",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 62r (Manus record 612825)",
-   "date": "15 Oct 1496",
-   "year": 1496,
-   "country": "Italy",
-   "route": "Carlo Martelli -> Domenico Bonsi",
-   "places": {
-    "from": "Rome",
-    "to": "Florence"
-   },
-   "language": "Italian",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+  "schema_version": 1,
+  "target": "martelli1496",
+  "title": "Carlo Martelli to Domenico Bonsi, Rome, 1496 (BNCF Ginori Conti 29.91.e cc. 49r, 54r, 60r, 62r, 64r): key recovered from the decipherment of the time on c. 64r, validated on held-out lines of c. 62r; decoded, not read",
+  "documents": [
+    {
+      "id": "gc29-91e-c62r",
+      "read": "not read",
+      "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 62r (Manus record 612825)",
+      "date": "15 Oct 1496",
+      "year": 1496,
+      "country": "Italy",
+      "route": "Carlo Martelli -> Domenico Bonsi",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "none known",
+        "partial": false
+      },
+      "length": {
+        "tokens": 811,
+        "unit": "symbols",
+        "measured": true,
+        "file": "c62r/transcription-passC.txt",
+        "distinct": 36
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
+        "image_quality": "poor",
+        "notes": "One size served (about 10 px per letter); doubtful signs marked."
+      }
+    },
+    {
+      "id": "gc29-91e-c64r",
+      "read": "not read",
+      "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 64r (Manus record 612825)",
+      "date": "late Oct 1496",
+      "year": 1496,
+      "country": "Italy",
+      "route": "Carlo Martelli -> Domenico Bonsi",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate paragraph"
+        ],
+        "source": "clear of the time written below the cipher block by a second hand",
+        "partial": true
+      },
+      "length": {
+        "tokens": "unknown",
+        "unit": "symbols",
+        "measured": true,
+        "file": "frozen/cle64r/PAIRES-64r-54r.md"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
+        "image_quality": "poor",
+        "notes": "One size served (about 10 px per letter); doubtful signs marked."
+      }
+    },
+    {
+      "id": "gc29-91e-c54r",
+      "read": "not read",
+      "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 54r (Manus record 612825)",
+      "date": "8 Aug 1496",
+      "year": 1496,
+      "country": "Italy",
+      "route": "Carlo Martelli -> Domenico Bonsi",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "glosses of the time over two runs",
+        "partial": true
+      },
+      "length": {
+        "tokens": 49,
+        "unit": "symbols",
+        "measured": true,
+        "file": "c54r/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
+        "image_quality": "poor",
+        "notes": "One size served (about 10 px per letter); doubtful signs marked."
+      }
+    },
+    {
+      "id": "gc29-91e-c60r",
+      "read": "not read",
+      "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 60r (Manus record 612825)",
+      "date": "Sept-Oct 1496",
+      "year": 1496,
+      "country": "Italy",
+      "route": "Carlo Martelli -> Domenico Bonsi",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "none known",
+        "partial": false
+      },
+      "length": {
+        "tokens": 51,
+        "unit": "symbols",
+        "measured": true,
+        "file": "c60r/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
+        "image_quality": "poor",
+        "notes": "One size served (about 10 px per letter); doubtful signs marked."
+      }
+    },
+    {
+      "id": "gc29-91e-c49r",
+      "read": "not read",
+      "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 49r (Manus record 612825)",
+      "date": "26 June 1496",
+      "year": 1496,
+      "country": "Italy",
+      "route": "Carlo Martelli -> Domenico Bonsi",
+      "places": {
+        "from": "Rome",
+        "to": "Florence"
+      },
+      "language": "Italian",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "none known",
+        "partial": false
+      },
+      "length": {
+        "tokens": 80,
+        "unit": "symbols",
+        "measured": true,
+        "file": "c49r/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
+        "image_quality": "poor",
+        "notes": "One size served (about 10 px per letter); doubtful signs marked."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
     ],
-    "source": "none known",
-    "partial": false
-   },
-   "length": {
-    "tokens": 811,
-    "unit": "symbols",
-    "measured": true,
-    "file": "c62r/transcription-passC.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
-    "image_quality": "poor",
-    "notes": "One size served (about 10 px per letter); doubtful signs marked."
-   }
+    "summary": "Letter cipher with homophones in Greek-like and Latin signs (o and H = o, q and L = e, two signs for t, a = u/v); persons and powers written as ordinary words (la supplica = the pope, moratore = cardinal, la dispensa = the king of France); see codewords.md and key.tsv.",
+    "symbol_kind": "letters and symbols",
+    "distinct_symbols": "unknown",
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "word_division": "partial",
+    "key_order": "unknown",
+    "diacritics": {
+      "used": false
+    }
   },
-  {
-   "id": "gc29-91e-c64r",
-   "read": "not read",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 64r (Manus record 612825)",
-   "date": "late Oct 1496",
-   "year": 1496,
-   "country": "Italy",
-   "route": "Carlo Martelli -> Domenico Bonsi",
-   "places": {
-    "from": "Rome",
-    "to": "Florence"
-   },
-   "language": "Italian",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "separate paragraph"
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "c. 64r carries the clear of its own cipher block (second hand); c. 54r has glosses over two runs. No decipherment of c. 62r, 60r or 49r known; no edition found.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "known plaintext"
     ],
-    "source": "clear of the time written below the cipher block by a second hand",
-    "partial": true
-   },
-   "length": {
-    "tokens": "unknown",
-    "unit": "symbols",
-    "measured": true,
-    "file": "frozen/cle64r/PAIRES-64r-54r.md"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
-    "image_quality": "poor",
-    "notes": "One size served (about 10 px per letter); doubtful signs marked."
-   }
+    "attack": "known plaintext",
+    "human_role": "Brice Dudout chose the target and set the rules (held-out lines from 19 Dec 2026, protocol hashed before the measurement, one measurement). AI agents transcribed, built the key and measured; no human checked the transcription or the reading.",
+    "models": [
+      "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, key, measurement, write-up)",
+      "Claude Fable 5.2 (Anthropic), one API run: independent transcription of c. 62r (issue #2794)"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-21"
   },
-  {
-   "id": "gc29-91e-c54r",
-   "read": "not read",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 54r (Manus record 612825)",
-   "date": "8 Aug 1496",
-   "year": 1496,
-   "country": "Italy",
-   "route": "Carlo Martelli -> Domenico Bonsi",
-   "places": {
-    "from": "Rome",
-    "to": "Florence"
-   },
-   "language": "Italian",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "interlinear"
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Pass B sign transcription of c. 62r (L01-L22) from the Teca image, corrected by a blind shape sheet MT1-1912 (39 questions, two of three controls right). Protocol hashed before any computation; L12-L15 held out and never decoded.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing"
+      ],
+      "what": "Homophonic annealing, about 80 + 36 restarts on two transcription variants; every run falls to the same gibberish score.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "what": "The same solver recovers 94% of letters of a Florentine 1513 plaintext enciphered homophonically at the same length.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "key from source",
+      "what": "The 'Nihil importantes' signs of Ginori Conti 29.114.a c. 14r and the other key sheets of 29.114.a compared with these signs: none matches.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "crib",
+      "technique": [
+        "crib testing"
+      ],
+      "what": "Cribs from the clear sister letters c. 61r and c. 63r (Ascanio, San Piero in Vincula, Pisa, allivorno, Napoli, armata): 100-500 compatible positions per name, none anchors.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "statistics",
+      "what": "Second transcription by Claude Fable 5.2 (0.942 agreement, 620/658); kappa(2) 0.019 against 0.049 +/- 0.008 for shuffles; 30 repeated 4-grams (z about +24); excess pairs dU, iM, LD (contributor's figures, not rerun).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Round-18 review recount of the pass B block: 658 training and 153 held-out signs, 36 types, IC 0.0485, F+cJeoo3 x3 (L05, L09, L16); aHiMq3 once (L18) and oHiMq3 once (L20). Sibling key material found by the 19 Dec Ginori Conti sweep (c. 64r deciphered below, c. 54r glossed) named as the next step.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "key from source",
+      "technique": [
+        "plaintext matching",
+        "contextual inference"
+      ],
+      "what": "Key built from the cipher block of c. 64r against its clear of the time and from the gloss 'ha molto tentato' of c. 54r, then completed on the training lines of c. 62r; frozen with reductions R3/R4 (frozen/AVENANT-2-PREREG.md).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "One pre-registered measurement on held-out lines L12-L15 of c. 62r (153 signs): lexical cover 0.646 vs best of 200 shuffled keys 0.322 (mean 0.145); criterion >= 0.55 and >= best + 0.20 held. Deviations: key tuned on the training lines by sense; freeze local only.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "reading",
+      "what": "c. 62r decoded with pass C (q / crossed q split) and T = e, Q = r set after the measurement: 160 cipher words, 80 read, 35 probable, 2 restored, 43 unread (50% strict). cc. 49r, 54r, 60r transcribed once and decoded in part.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Values from the clear of the time on c. 64r and the glosses of c. 54r, completed by sense on training lines of c. 62r; validated once on held-out lines of c. 62r.",
+    "contribution": [
+      "transcription",
+      "key recovered"
     ],
-    "source": "glosses of the time over two runs",
-    "partial": true
-   },
-   "length": {
-    "tokens": 49,
-    "unit": "symbols",
-    "measured": true,
-    "file": "c54r/transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
-    "image_quality": "poor",
-    "notes": "One size served (about 10 px per letter); doubtful signs marked."
-   }
-  },
-  {
-   "id": "gc29-91e-c60r",
-   "read": "not read",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 60r (Manus record 612825)",
-   "date": "Sept-Oct 1496",
-   "year": 1496,
-   "country": "Italy",
-   "route": "Carlo Martelli -> Domenico Bonsi",
-   "places": {
-    "from": "Rome",
-    "to": "Florence"
-   },
-   "language": "Italian",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+    "verification": [
+      "statistical test",
+      "contemporary decipherment"
     ],
-    "source": "none known",
-    "partial": false
-   },
-   "length": {
-    "tokens": 51,
-    "unit": "symbols",
-    "measured": true,
-    "file": "c60r/transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
-    "image_quality": "poor",
-    "notes": "One size served (about 10 px per letter); doubtful signs marked."
-   }
-  },
-  {
-   "id": "gc29-91e-c49r",
-   "read": "not read",
-   "shelfmark": "Florence, Biblioteca nazionale centrale, Ginori Conti 29.91.e, c. 49r (Manus record 612825)",
-   "date": "26 June 1496",
-   "year": 1496,
-   "country": "Italy",
-   "route": "Carlo Martelli -> Domenico Bonsi",
-   "places": {
-    "from": "Rome",
-    "to": "Florence"
-   },
-   "language": "Italian",
-   "pages": 1,
-   "cleartext_in_document": "interspersed",
-   "plaintext": {
-    "location": [
-     "none"
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "file": "frozen/cle64r/MESURE-H-2112.txt",
+      "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, AVENANT-2-PREREG.md; SHA256SUMS): lexical cover 0.646 vs 0.322 best of 200 shuffled keys. Reservations: lexical cover, not a clear of the time; held-out part small (153 signs); key tuned on the training lines; freeze not published before the run."
+    },
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "dudout",
+        "role": "solution",
+        "note": "transcriptions, key from c. 64r and c. 54r, held-out measurement on c. 62r, decoding of cc. 49r, 54r, 60r, 62r; with Claude Opus 5.5 agents and one Claude Fable 5.2 API run (independent transcription of c. 62r)",
+        "date": "2026-12-21",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2794"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "catalogue 11297 from the Internet Culturale sweep (18 Dec 2026); catalogue 11350 and 11352 (with leads 11351, 11353) from the Ginori Conti paging sweep (19 Dec 2026)"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "anonymous decipherer of c. 64r and glossator of c. 54r"
+      }
     ],
-    "source": "none known",
-    "partial": false
-   },
-   "length": {
-    "tokens": 80,
-    "unit": "symbols",
-    "measured": true,
-    "file": "c49r/transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "BNCF Teca, volume idr BNCF0003832102; images not reproduced",
-    "image_quality": "poor",
-    "notes": "One size served (about 10 px per letter); doubtful signs marked."
-   }
+    "texts": [
+      {
+        "doc": "gc29-91e-c62r",
+        "transcription": "c62r/transcription-passC.txt",
+        "decryption": "c62r/decryption.txt",
+        "language": "it",
+        "state": "decoded, not read",
+        "label": "c. 62r, 15 Oct 1496",
+        "note": "Reading draft in c62r/reading-draft.md: 80 read, 35 probable, 2 restored, 43 unread of 160 cipher words (50% strict)."
+      },
+      {
+        "doc": "gc29-91e-c54r",
+        "transcription": "c54r/transcription.txt",
+        "decryption": "c54r/decryption.txt",
+        "language": "it",
+        "state": "decoded, not read",
+        "label": "c. 54r, 8 Aug 1496",
+        "note": "Run 2 = 'ha molto tentato' (gloss of the time, EXISTING); run 5 'del reame'; other runs not read."
+      },
+      {
+        "doc": "gc29-91e-c60r",
+        "transcription": "c60r/transcription.txt",
+        "decryption": "c60r/decryption.txt",
+        "language": "it",
+        "state": "decoded, not read",
+        "label": "c. 60r"
+      },
+      {
+        "doc": "gc29-91e-c49r",
+        "transcription": "c49r/transcription.txt",
+        "decryption": "c49r/decryption.txt",
+        "language": "it",
+        "state": "decoded, not read",
+        "label": "c. 49r, 26 June 1496"
+      }
+    ]
   }
- ],
- "system": {
-  "types": [
-   "homophonic",
-   "nomenclator"
-  ],
-  "summary": "Letter cipher with homophones in Greek-like and Latin signs (o and H = o, q and L = e, two signs for t, a = u/v); persons and powers written as ordinary words (la supplica = the pope, moratore = cardinal, la dispensa = the king of France); see codewords.md and key.tsv.",
-  "symbol_kind": "letters and symbols",
-  "distinct_symbols": "unknown",
-  "homophones": {
-   "used": true
-  },
-  "nomenclator": {
-   "present": true
-  },
-  "nulls": {
-   "present": "unknown"
-  },
-  "word_division": "partial",
-  "key_order": "unknown",
-  "diacritics": {
-   "used": false
-  }
- },
- "conditions": {
-  "prior_solution": {
-   "exists": "in archive",
-   "where": "c. 64r carries the clear of its own cipher block (second hand); c. 54r has glosses over two runs. No decipherment of c. 62r, 60r or 49r known; no edition found.",
-   "found": "before attempt",
-   "used": true
-  },
-  "inputs": [
-   "images",
-   "known plaintext"
-  ],
-  "attack": "known plaintext",
-  "human_role": "Brice Dudout chose the target and set the rules (held-out lines from 19 Dec 2026, protocol hashed before the measurement, one measurement). AI agents transcribed, built the key and measured; no human checked the transcription or the reading.",
-  "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcriptions, key, measurement, write-up)",
-   "Claude Fable 5.2 (Anthropic), one API run: independent transcription of c. 62r (issue #2794)"
-  ],
-  "first_date": "2026-12-19",
-  "last_date": "2026-12-21"
- },
- "solution": [
-  {
-   "date": "2026-12-19",
-   "kind": "transcription",
-   "what": "c. 62r transcribed sign by sign (pass A, then pass B after a review sheet); lines L12-L15 held out; protocol hashed (frozen/PREREG.md).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "solver",
-   "technique": [
-    "simulated annealing",
-    "crib testing"
-   ],
-   "what": "Ciphertext-only attack on c. 62r (homophonic annealing, cribs, an independent Fable transcription); no key.",
-   "result": "failed"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "key from source",
-   "technique": [
-    "plaintext matching",
-    "contextual inference"
-   ],
-   "what": "Key built from the cipher block of c. 64r against its clear of the time and from the gloss 'ha molto tentato' of c. 54r, then completed on the training lines of c. 62r; frozen with reductions R3/R4 (frozen/AVENANT-2-PREREG.md).",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "verification",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "One pre-registered measurement on held-out lines L12-L15 of c. 62r (153 signs): lexical cover 0.646 vs best of 200 shuffled keys 0.322 (mean 0.145); criterion >= 0.55 and >= best + 0.20 held. Deviations: key tuned on the training lines by sense; freeze local only.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "reading",
-   "what": "c. 62r decoded with pass C (q / crossed q split) and T = e, Q = r set after the measurement: 160 cipher words, 80 read, 35 probable, 2 restored, 43 unread (50% strict). cc. 49r, 54r, 60r transcribed once and decoded in part.",
-   "result": "partial"
-  }
- ],
- "outcome": {
-  "class": "not read",
-  "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values from the clear of the time on c. 64r and the glosses of c. 54r, completed by sense on training lines of c. 62r; validated once on held-out lines of c. 62r.",
-  "contribution": [
-   "transcription",
-   "key recovered"
-  ],
-  "verification": [
-   "statistical test",
-   "contemporary decipherment"
-  ],
-  "validation": {
-   "date": "2026-12-21",
-   "verdict": "pass",
-   "file": "frozen/cle64r/MESURE-H-2112.txt",
-   "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, AVENANT-2-PREREG.md; SHA256SUMS): lexical cover 0.646 vs 0.322 best of 200 shuffled keys. Reservations: lexical cover, not a clear of the time; held-out part small (153 signs); key tuned on the training lines; freeze not published before the run."
-  },
-  "provenance": "contributed",
-  "credits": [
-   {
-    "who": "dudout",
-    "role": "solution",
-    "note": "transcriptions, key from c. 64r and c. 54r, held-out measurement on c. 62r, decoding of cc. 49r, 54r, 60r, 62r; with Claude Opus 5.5 agents and one Claude Fable 5.2 API run (independent transcription of c. 62r)",
-    "date": "2026-12-21",
-    "source": "https://github.com/dbourdeau/cyphersolver/issues/2794"
-   },
-   {
-    "who": "bourdeau",
-    "role": "pointer",
-    "note": "found cc. 49r, 54r, 60r and 64r (with its clear of the time) in the page-by-page pass of 19 Dec 2026",
-    "date": "2026-12-19",
-    "source": "research/sweep_2026-12-19_ginori_conti_paging"
-   },
-   {
-    "who": "contemporary",
-    "role": "key or decipherment used",
-    "note": "anonymous decipherer of c. 64r and glossator of c. 54r"
-   }
-  ],
-  "texts": [
-   {
-    "doc": "gc29-91e-c62r",
-    "transcription": "c62r/transcription-passC.txt",
-    "decryption": "c62r/decryption.txt",
-    "language": "it",
-    "state": "decoded, not read",
-    "label": "c. 62r, 15 Oct 1496",
-    "note": "Reading draft in c62r/reading-draft.md: 80 read, 35 probable, 2 restored, 43 unread of 160 cipher words (50% strict)."
-   },
-   {
-    "doc": "gc29-91e-c54r",
-    "transcription": "c54r/transcription.txt",
-    "decryption": "c54r/decryption.txt",
-    "language": "it",
-    "state": "decoded, not read",
-    "label": "c. 54r, 8 Aug 1496",
-    "note": "Run 2 = 'ha molto tentato' (gloss of the time, EXISTING); run 5 'del reame'; other runs not read."
-   },
-   {
-    "doc": "gc29-91e-c60r",
-    "transcription": "c60r/transcription.txt",
-    "decryption": "c60r/decryption.txt",
-    "language": "it",
-    "state": "decoded, not read",
-    "label": "c. 60r"
-   },
-   {
-    "doc": "gc29-91e-c49r",
-    "transcription": "c49r/transcription.txt",
-    "decryption": "c49r/decryption.txt",
-    "language": "it",
-    "state": "decoded, not read",
-    "label": "c. 49r, 26 June 1496"
-   }
-  ]
- }
 }

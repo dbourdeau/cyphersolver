@@ -124,6 +124,7 @@ open rather than forced: L36 `7` may carry a small 1 (17 du, *duda*), and L57's 
   3 second values chosen for a sign (`82` Reyna, `b_bar` g in peligro, the blotted `gam2` in consiguiente), 2 signs
   under ink blots (L21, L31), 1 target-only singleton (`d_bar_dot` m in embaxador) - blocker: illegible; the slips are
   the writer's, and the blots and smudges cannot be read on the DARA scan.
+- Thomas J. Sablyar's four proposals (issue #2411, closed under the four-day rule on 20 Dec 2026): line 6, lines 11-12, lines 46-47 and line 61, all already among the holes in `holes.md`. His percentages are model estimates and change no count; a hole becomes read only when its sign is read on the AHPZ scan - blocker: illegible on the DARA scan as above; still owed by him, if he resumes: a crop of the disputed signs at each place with his reading of the sign itself. Nothing from his CC BY-NC 4.0 package was downloaded or used, and nothing from the issue goes to DECODE.
 - **Recovered codes without a gloss** (`fa`, `fi`, `fo`, `96`, `99`) - blocker: open-codes; counted as read, but a gloss
   or key sheet would confirm them, and García Larragan reads `fa` and `fo` differently.
 

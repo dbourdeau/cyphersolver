@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "tocht1676",
-  "title": "Jacob van der Tocht to Gaspar Fagel, headquarters near Anklam, 21/31 August 1676: a numeric cipher passage with a reported contemporary gloss (Nationaal Archief 3.01.18 inv. 270; catalogue 4424)",
+  "title": "Jacob van der Tocht to Gaspar Fagel, Wittstock, 19/29 June, and headquarters near Anklam, 21/31 August 1676: two letters in one numeric cipher, one with a contemporary gloss (Nationaal Archief 3.01.18 inv. 270; catalogue 4424 and 7274)",
   "documents": [
     {
       "id": "nl-hana-3.01.18-270-0108",
@@ -35,6 +35,41 @@
         "source": "Nationaal Archief scan 0108 (3500 px IIIF), by the contributor",
         "image_quality": "good",
         "notes": "Contributor's transcription (OpenAI Codex), with four doubtful groups kept as alternatives; all 77 groups compared with his crop of scan 0108 left on 10 Dec 2026 (double-loop sign read as 8): no differences; the first figure of ?38/58 stays blotted. The gloss is small and close above the numbers."
+      }
+    }
+,
+    {
+      "id": "nl-hana-3.01.18-270-0048",
+      "read": "read in part",
+      "shelfmark": "Nationaal Archief, Raadpensionaris Fagel, NL-HaNA 3.01.18 inv. 270, scans 0048 right (P1-P5) and 0049 left (P6-P11); catalogue 7274",
+      "date": "19/29 June 1676",
+      "year": 1676,
+      "country": "Netherlands",
+      "route": "Wittstock -> The Hague",
+      "places": {
+        "from": "Wittstock",
+        "to": "The Hague"
+      },
+      "language": "Dutch",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No gloss on this letter; values from the tocht1676 key, Dudout's v4 table and the period decipherments on scans 0149 right and 0081 left of the same volume.",
+        "partial": true
+      },
+      "length": {
+        "tokens": 99,
+        "unit": "code groups",
+        "measured": true,
+        "file": "muthana7274/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Nationaal Archief scans 0048 and 0049 (5000 px), by Claude Code (Opus 5.5) for Muthana03, PR #2920",
+        "image_quality": "good",
+        "notes": "11 passages, 99 groups; agrees with Dudout's TRANSCRIPTION-B2 apart from notation. Review round 19 (AI agent) compared P1-P4 (0048 right) and P6-P11 (0049 left) with the scans at 1600 px: every group as written; P5 not checked."
       }
     }
   ],
@@ -139,10 +174,44 @@
         "key matching"
       ],
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Lead 7274 (Wittstock, 19/29 June 1676, scans 0048 right and 0049 left), PR #2920 by Muthana03 with Claude Code (Opus 5.5): 11 cipher passages, 99 groups, transcribed from the 5000 px scans (muthana7274/transcription.txt).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "what": "PR #2920: the tocht1676 key (K1, key.json) and Dudout's v4 table (K2, 'sur' values) applied to 7274: 87 of 99 groups from existing keys; K1 against K2 101 agree, 14 disagree, the three that occur in 7274 (w, 2, 5) settled by the 7274 context; control: the 0087-only key on 0108 gives 18/24 words, 71/77 groups, no wrong letter.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "key from source",
+      "what": "PR #2920 round 2: period decipherments elsewhere in inv. 270 give 206 = Vranckryck and 50 = c (foot of scan 0149 right, 'sich van Vranckryck te doen caiolleren') and 317 = heer, Brasser (gloss on scan 0081 left, line 34); derived from 7274 alone: o = i, 2 = x, nulls 99 and 100, 309 = Furst (medium). Za^r stays unread.",
+      "technique": [
+        "plaintext matching",
+        "contextual inference"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 19 (PR #2920, AI agent review): decode.py (87 K / 3 P / 8 D / 1 U of 99 groups), control.py (18/24, 71/77) and keyagree.py (101/14) rerun and reproduced; transcription compared on scans 0048 right (P1-P4) and 0049 left (P6-P11) at 1600 px, all groups as written. Count: 28 of 31 cipher words (0.903), holes Za^r, 309 and the 43 slip in duysen[t]; 24/31 if every value derived from this letter is a hole. Read in part; folded into tocht1676 as a second document.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
     "method_basis": "A contemporary gloss stands word by word over every cipher line of scan 0108 left (seen on the contributor's crop, 10 Dec 2026); his key, aligned on the glossed sibling 0087, reproduces it.",
@@ -156,10 +225,11 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.962,
+    "fraction_read": 0.93,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "vandergalien/words.tsv: 25 read of 26 total cipher words (133 counted as three words); the hole is duysent (first group blotted). Sibling key alone: 20 of 26.",
+    "fraction_read_source": "Both letters: 53 read of 57 cipher words. Scan 0108: vandergalien/words.tsv, 25 read of 26 total cipher words (133 counted as three words); the hole is duysent (first group blotted); sibling key alone 20 of 26. Catalogue 7274: muthana7274/reading_nl.md, 28 of 31 (holes Za^r, 309, the 43 slip in duysen[t]).",
+    "key_evidence": "For 7274: the tocht1676 key aligned on the glossed letters of scans 0087 and 0108, Dudout's v4 table from 14 glossed pages of inv. 270, and the period decipherments of scans 0149 right (206, 50) and 0081 left (317, Brasser); the 0087-only key reproduces 0108 with no wrong letter.",
     "codes_open": {
       "open": 0,
       "total": "unknown",
@@ -186,6 +256,20 @@
         "note": "independent report of the contemporary gloss over the cipher on scan 0108 left (confirmed on the image 10 Dec 2026; his readings 'wilde dat' and 'geextrasoort' are not), and of a third glossed Van der Tocht letter (scans 0158-0159), with AI agents",
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1656"
+      },
+      {
+        "who": "muthana03",
+        "role": "solution",
+        "note": "catalogue 7274: transcription, key application, round-2 period glosses (0149, 0081) and reading, with Claude Code (Opus 5.5)",
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2920"
+      },
+      {
+        "who": "dudout",
+        "role": "new cipher",
+        "note": "lead 7274 (the unglossed Wittstock letter) and the v4 table of 173 codes from 14 glossed pages of inv. 270, with AI agents",
+        "date": "2026-12-09",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/1657"
       }
     ],
     "gaps": [
@@ -193,6 +277,21 @@
         "item": "duysent: first group blotted (?38/58)",
         "blocker": "illegible",
         "detail": "the gloss writes the word over it; the other six groups spell -uysent"
+      },
+      {
+        "item": "7274 P1 Za^r",
+        "blocker": "workable",
+        "detail": "clear abbreviation (perhaps zaliger) or a cipher group; needs another za^r in this hand or a death date for Brasser"
+      },
+      {
+        "item": "7274 P10 code 309 (Furst, from the clear parallel only)",
+        "blocker": "workable",
+        "detail": "needs a glossed 309 on the inv. 270 pages not yet learned"
+      },
+      {
+        "item": "7274 P3 duysen[t]: 43 where t is needed",
+        "blocker": "illegible",
+        "detail": "a clerk's slip; no one-digit correction gives a t-code"
       }
     ],
     "texts": [
@@ -207,6 +306,8 @@
         "language": "nl",
         "state": "read",
         "read_share": 0.962,
+        "cipher_words": 26,
+        "holes": 1,
         "summary": "Van der Tocht reports in confidence that the Elector of Brandenburg had to approach one of his servants who had grown rich for a thousand rixdollars, and that they would be excused.",
         "reading_review": {
           "grade": "A",
@@ -216,12 +317,49 @@
           "reader_kind": "model",
           "independent": false
         }
+      },
+      {
+        "doc": "nl-hana-3.01.18-270-0048",
+        "label": "Lead 7274, Wittstock, 19/29 June 1676, scans 0048 right and 0049 left",
+        "transcription": "muthana7274/transcription.txt",
+        "decryption": "muthana7274/decryption.txt",
+        "reading": "muthana7274/reading_nl.md",
+        "translation": "muthana7274/translation_en.md",
+        "language": "nl",
+        "state": "read in part",
+        "read_share": 0.903,
+        "cipher_words": 31,
+        "holes": 3,
+        "cipher_markup": "*",
+        "reading_section": "Reading",
+        "summary": "Van der Tocht reports that Schwerin had received 18,000 rixdollars from France, as de Lionne himself had said, and had sold the Elector to France, and that the Electress wants the eldest son of the second marriage made Prince of Halberstadt in the Electoral Prince's lifetime.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2920 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Coherent Dutch with English translation; transcription checked on NA inv. 270 scans 0048R (P1-P4) and 0049L (P6-P11) at 1600 px, all groups as written; decode.py reproduces 87 K / 3 P / 8 D / 1 U of 99 groups; control 18/24 words, 71/77 groups, keyagree 101/14 reproduced. Read in part: strict 28/31 (0.903) with Za^r, 309 and the 43 slip in duysent as holes; 24/31 if every value derived from this letter is a hole."
+        }
       }
     ],
     "key_file": [
       "vandergalien/key.json",
-      "vandergalien/key_extensions.tsv"
+      "vandergalien/key_extensions.tsv",
+      "muthana7274/key7274.tsv"
     ],
-    "notes": "Issue #1601 by Craig Vander Galien (CraigVG). Gloss confirmed on his crops of the scans on 10 Dec 2026; written up 10 Dec 2026."
+    "parts": [
+      {
+        "label": "Scan 0108, 21/31 August 1676 (catalogue 4424)",
+        "method": "read from existing decipherment",
+        "extent": "complete",
+        "basis": "the interlinear gloss of the time over the cipher"
+      },
+      {
+        "label": "Scans 0048-0049, Wittstock 19/29 June 1676 (catalogue 7274)",
+        "method": "read with known key",
+        "extent": "partial",
+        "basis": "the tocht1676 key, Dudout's v4 table and the period decipherments of scans 0149 and 0081; 28 of 31 cipher words, eight values derived from the letter itself"
+      }
+    ],
+    "notes": "Issue #1601 by Craig Vander Galien (CraigVG). Gloss confirmed on his crops of the scans on 10 Dec 2026; written up 10 Dec 2026. Second letter, catalogue 7274 (Wittstock, June 1676), added 21 Dec 2026 from PR #2920 (Muthana03; research/tocht7274_2026-12-20_Muthana03): read in part, 28 of 31 cipher words. Contamination: Dudout's partial of 8 Dec 2026 read about 20% of its words; no outside reading found. Contributed transcription: not to be sent to DECODE until the contributor agrees."
   }
 }

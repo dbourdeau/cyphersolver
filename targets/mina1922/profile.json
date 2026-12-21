@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "mina1922",
+  "title": "José Mina to R. W. Greer, coded names in a report on the felicista movement (catalogue 10742)",
+  "documents": [
+    {
+      "id": "10742",
+      "read": "read",
+      "shelfmark": "CEHM-Carso, Archivo de Félix Díaz, DCXXI.3.328.1 (record 91132)",
+      "year": 1922,
+      "date": "1922-01-16",
+      "route": "Mexico City -> New Orleans",
+      "places": {
+        "from": "Mexico City",
+        "to": "New Orleans"
+      },
+      "country": "Mexico",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment on the document or in published literature."
+      },
+      "length": {
+        "tokens": 182,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Direct visual transcription of all 15 hyphenated cipher spans from CEHM-Carso high-resolution scans (https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/328/1/DCXXI.3.328.1.0001.jpg and .0002.jpg). The zoomed crops made for it were removed on 21 Dec 2026 (CEHM reserves all rights); the scans are linked.",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Algebraic mixed-alphanumeric homophonic cipher: 33..37 = A..E, 9..1 descending = F..N, 11..22 = O..Z, 04..09 = I..N homophones, and E=A, A=E, Z=O, W=R, V=S letter homophones.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 31,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "No prior decipherment in CEHM catalogue, Narváez (2015), DECODE, HCPortal, Cryptiana, or cyphersolver.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: blind transcription from CEHM-Carso scans, algebraic homophonic key recovery from Spanish contextual cribs, replay adapter, and 5,000-trial trigram control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 15 hyphenated cipher spans (182 tokens, 31 distinct symbols) across both typewritten pages.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "crib",
+      "what": "Recovered the complete 31-sign algebraic homophonic key from Spanish contextual cribs (la Junta, jefe de aviacion, movimiento armado, felicistas) without external key material.",
+      "result": "worked",
+      "technique": [
+        "crib testing",
+        "frequency analysis",
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/es.json.gz Spanish character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Algebraic homophonic key recovered directly from ciphertext-only using Spanish contextual cribs across 15 embedded spans; zero prior decipherment exists.",
+    "contribution": [
+      "key recovered",
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "First break, visual transcription, algebraic homophonic key recovery, reading, and 5,000-trial control (with AI assistance (Gemini))",
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/pull/2860"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 10742."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "10742",
+        "language": "es",
+        "state": "read",
+        "summary": "José Mina (Pablo Ariza) reports to R. W. Greer (Félix Díaz) on coordination with Manuel Ferrer Vega, Sales Díaz, the Chief of Aviation, Col. Antonio Tovar, Gen. Miguel Morales, Crisóforo Ocampo, and Enríquez de Rivera regarding a planned armed Felicista-Catholic uprising in Jalisco and four other states.",
+        "read_share": 0.941,
+        "cipher_words": 34,
+        "holes": 2,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "floor_used": true,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2860 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "15 runs of names and key words, one table consistent across all; each fits its clear sentence in the typed letter; L15 is Enríquez de Rivera; two enciphering slips counted as holes (32 of 34)."
+        }
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.941,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "32/34 cipher words verbatim (180/182 tokens = 98.9%; 2 marked encipherer slips: L12 ca[t]olicos and L13 Crisoforo [O]campo)",
+    "first_break": true,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/es.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "L12 ca[t]olicos (17=u for 16=t)",
+        "blocker": "illegible",
+        "detail": "Single-digit enciphering slip (17 adjacent to 16) producing mechanical cauolicos."
+      },
+      {
+        "item": "L13 Crisoforo [O]campo (stray 1=n)",
+        "blocker": "illegible",
+        "detail": "Single stray token 1 (n) before Ocampo producing mechanical crisoforonocampo."
+      }
+    ]
+  }
+}

@@ -18,16 +18,16 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,227** entries report a full or partial reading. The site has **1,291** [write-ups](https://cyphersolver.com/writeups.html) and **7,404** [open targets](https://cyphersolver.com/catalogue.html).
+**1,244** entries report a full or partial reading. The site has **1,308** [write-ups](https://cyphersolver.com/writeups.html) and **7,385** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete |
 |---|---:|---:|
-| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 282 | 71 |
-| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 53 | 17 |
-| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 238 | 73 |
-| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 108 | 30 |
-| [Read with known key](RESULTS.md#read-with-known-key) | 184 | 84 |
-| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 362 | 312 |
+| [Key recovered from ciphertext-only](RESULTS.md#key-recovered-from-ciphertext-only) | 286 | 73 |
+| [Key recovered based on plaintext from external sources](RESULTS.md#key-recovered-based-on-plaintext-from-external-sources) | 54 | 17 |
+| [Key recovered based on adjacent plaintext](RESULTS.md#key-recovered-based-on-adjacent-plaintext) | 240 | 74 |
+| [Read after matching with key from external sources](RESULTS.md#read-after-matching-with-key-from-external-sources) | 111 | 32 |
+| [Read with known key](RESULTS.md#read-with-known-key) | 189 | 84 |
+| [Read from existing decipherment](RESULTS.md#read-from-existing-decipherment) | 364 | 312 |
 | [Not solved](RESULTS.md#not-solved) | 109 | &mdash; |
 | [Not applicable](RESULTS.md#not-applicable) | 28 | &mdash; |
 | [In progress](RESULTS.md#in-progress) | 8 | &mdash; |

@@ -91,19 +91,22 @@ THE CIPHER
     - Other face: https://api.hcportal.eu/media/4405/conversions/pc_hcp_129_adr-large.jpg
 
 WHAT IS KNOWN
-  Status: Exact cipher face visually inspected. HCPortal lists it as Not solved and no exact running reading was found.
+  Known so far (checked 21 Dec 2026): Key and partial reading by Tomáš Pavuk, JOPPA5/hcsolve ciphers/hcp-1448/NOTES.md (30 Oct 2026): key and most of lines 1-5 and 9. targets/calvet1906 (class read, 58 of 59 cipher words, Hamilton (agp1p7), PR #2850): full sign-by-sign transcription, replay, and the faint lines 6-8 read with Pavuk's key (method read with known key); addressee Mlle A. Calvet, Lévaré, Écorpain 26 June 1906.
+  Still open: Nothing in the message (p[ou]r is the writer's abbreviation, counted as a hole); the 9-glyph private emblem on the recto and verso is not part of the message and is not read.
+  History and prior art: Exact cipher face visually inspected. HCPortal lists it as Not solved and no exact running reading was found.
   Outcome so far: not yet attempted by the project
   Check first: Transcribe in the orientation of the handwritten message, preserving spacing and uncertain marks.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/calvet1906/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/calvet1906/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/calvet1906/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -143,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/calvet1906/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7190&amp;target=catalogue+7190
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +162,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Several lines of variable-length numeric groups cross the sky and road on a Circuit de la Sarthe picture card. A clear time and date sit above the groups. (https://api.hcportal.eu/media/4404/conversions/pc_hcp_129_pic-large.jpg; checked 2026-12-08 by Codex archival research) <a href="https://api.hcportal.eu/media/4404/conversions/pc_hcp_129_pic-large.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Key and partial reading by Tomáš Pavuk, JOPPA5/hcsolve ciphers/hcp-1448/NOTES.md (30 Oct 2026): key and most of lines 1-5 and 9. targets/calvet1906 (class read, 58 of 59 cipher words, Hamilton (agp1p7), PR #2850): full sign-by-sign transcription, replay, and the faint lines 6-8 read with Pavuk's key (method read with known key); addressee Mlle A. Calvet, Lévaré, Écorpain 26 June 1906.</p><p class="ko"><i class="o">open</i> Nothing in the message (p[ou]r is the writer's abbreviation, counted as a hole); the 9-glyph private emblem on the recto and verso is not part of the message and is not read.</p>
 
-
-<p><b>Status and prior art.</b> Exact cipher face visually inspected. HCPortal lists it as Not solved and no exact running reading was found.</p>
+<p><b>History and prior art.</b> Exact cipher face visually inspected. HCPortal lists it as Not solved and no exact running reading was found.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Transcribe in the orientation of the handwritten message, preserving spacing and uncertain marks.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/calvet1906/NOTES.md" rel="noopener">targets/calvet1906/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/calvet1906" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=36b19a2a"></script>
+<script src="catalogue-data.js?v=e9aad537"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

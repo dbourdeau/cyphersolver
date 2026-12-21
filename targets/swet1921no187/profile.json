@@ -11,6 +11,10 @@
       "year": 1921,
       "country": "Germany",
       "route": "Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
       "language": "Russian",
       "pages": 2,
       "cleartext_in_document": "separate passages",
@@ -94,6 +98,27 @@
       "kind": "sibling key",
       "what": "Applied the published swet1921 decimal indicator table, transposition order 050 (width 30), and fixed Russian dinome table unchanged; decoded immediately with zero refitting.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "control.py: 1,000 random width-30 column orders with the fixed table, scored by a Russian common-bigram rate: 0 reach the order-050 decode.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "verification",
+      "what": "Brice Dudout (PR #2799): independent decode of the same telegram with the frozen swet1921 table and order 050, then a blind digit plate on five disputed groups (2 controls right): 99971, 14292, 59649, 80147 as now transcribed, 70458 (so Dąbski stays a restoration). Applied by the contributor in 49c911e3a.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Write-up check by replay (one digit changed at a time): 99971 fixes практического, 14292 воздействовать, 59649 ратификаци, 70458 gives домбспеи; no plate group touches девяшисто, so девя[но]сто stays a restoration and the count stays 60 of 73. NOTES' group-to-word pairing corrected.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -117,6 +142,12 @@
     "fraction_read_unit": "words",
     "fraction_read_source": "60 of 73 cipher words literal in reading.md after blind digit-plate verification (excluding transmitted stops and clear envelope).",
     "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-16",
+        "note": "catalogue 11201 (vetted 16 Dec 2026, Polish intercept CAW-WBH I.301.8.660 part 1, pp. 64-65), which the folder takes up; added at the write-up (review round 18, PR #2799)."
+      },
       {
         "who": "agp1p7",
         "role": "solution",

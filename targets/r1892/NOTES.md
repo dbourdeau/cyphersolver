@@ -21,7 +21,7 @@ Lasry review (25 Sept 2026): In private communications, Lasry wrote that he inde
 
 DECODE R1892 ("unkmown (Germany) to Prince William V", dated 1 Jan 1795, Non-decrypted, 2 pp.). KHA The Hague,
 Prins Willem V, bundel A18 nr. 339. The archivist's pencil note on page 1: "brief uit KHA bundel A18 nr 339 —
-Onderdaad geen nomenclatuur" (no nomenclator found). Images: DECODE IMG_R1892_I9358_P1, IMG_R1892_I9359_P2
+inderdaad geen nomenclatuur" (indeed no nomenclator; corrected 20 Dec 2026 from "Onderdaad", after Mikael Hammarlind's reading in issue #2802, who places it on page 2; not yet re-checked on the DECODE image). The note says that no key list is in the bundle; it does not tell against the word signs, whose values the clear Dutch under the R2242 p. 1 cipher gives for about a dozen of them. Images: DECODE IMG_R1892_I9358_P1, IMG_R1892_I9359_P2
 (photocopies, photographed sideways; login images, git-ignored in `img/`).
 
 ## System
@@ -331,6 +331,25 @@ signs and the struck runs as holes. v2_score: explicit holes 0.70 (14/20), hole 
 spellings). Every sentence holds. Keeps read, grade B.
 
 **23 Oct 2026, verification 5 (plain bar; research/reading_audit/VERIFY5_BRIEF.md)**: the letter is of 1795 (the folder is named for DECODE R1892). texts/p1_reading.md: plain 0.55, explicit 0.70; the plain failures are 1795 spellings (pouroit, pourez, cesseroit), names (Nagel, Vundas = Dundas), letters supplied at word ends and four unread signs. Each sentence builds. Rescored with research/reading_audit/v2_score.py (plain word-list share and explicit-hole share); both figures are in each entry's reading_review note. Keeps read.
+
+## Independent check (Mikael Hammarlind, Nov 2026; issue #2802, recorded 20 Dec 2026)
+
+Mikael Hammarlind reports that he derived the R2242/R1892 key on his own, from photographs of copies of the manuscripts,
+in October-November 2026 (working notes dated 3 Nov 2026), before he saw this project's page (which he noted on
+24 Nov 2026). That order is his statement; his notes are not attached and it cannot be checked here. His route: the
+one-word cipher on R2242 p. 2 (vertical pairs 24 43 25 55 15 15 65 = FAMILLE, giving F, A, M, I, L, E), then the
+contemporary clear text under the cipher of R2242 p. 1 (95 pairs, 17 symbols), decoded mechanically and agreeing word
+for word with it. All 23 of his values agree with ours (11 t, 12 w, 13 ij, 15 l, 21 z, 22 o, 23 k, 24 f, 25 m, 31 d,
+32 n, 33 v, 34 h, 35 b, 41 g, 42 u, 43 a, 44 s, 45 p, 51 c, 52 r, 55 i, 65 e); ours also has 14 = x and 54 = q, which he
+lists as unattested in what he read. His three controls: (a) pairs read lower digit first give nonsense (FAMILLE becomes
+"UHRICC?"); (b) 20,000 random keys reach at best 38% word cover against 86% for the key, a test he himself calls partly
+circular, since the word list came partly from his decipherment; (c) simulated annealing with a character-trigram model
+built only from the letter's own clear text (1,379 letters) converges in all 120 restarts on a solution sharing 9 of the
+17 symbols with the key (65 E, 32 N, 11 T, 31 D, 35 B, 52 R, 55 I, 34 H, 13 IJ; 73 of the 95 characters). His two G's in
+"tegenwoordig" (45 where 41 is expected) and the 13 for 43 at the start of "antwoort" are the places our transcription
+already marks as doubtful or as the writer's slip (1 for 4). Pair 53 occurs once in R1892 and is unread in his
+derivation. He sent the same material to HistoCrypt 2027 on 15 Dec 2026. Recorded as an independent check by a second
+solver; the key, the reading and the outcome method are unchanged. Credit: Mikael Hammarlind (independent check).
 
 ## Remaining gaps
 - page 2 (Dutch postscript) decoded, not read: word-divided reading texts/p2_reading.md (23 Oct 2026), first half does not build - blocker: no-key-material; the open word signs below

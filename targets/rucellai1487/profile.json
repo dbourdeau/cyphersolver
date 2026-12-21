@@ -1,0 +1,140 @@
+{
+ "schema_version": 1,
+ "target": "rucellai1487",
+ "title": "Bernardo Rucellai to Lorenzo de' Medici, Naples, 24 April [1486-87] (catalogue 11292)",
+ "documents": [
+  {
+   "id": "c5r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.140, c. 5r (Manus 611159; Teca BNCF0003828101 seq. 9)",
+   "date": "24 April [1486 or 1487]",
+   "year": 1487,
+   "country": "Italy",
+   "route": "Bernardo Rucellai, Naples, to Lorenzo de' Medici",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf; the clear text around the runs is the only context."
+   },
+   "length": {
+    "tokens": 157,
+    "distinct": 37,
+    "unit": "symbols",
+    "measured": true,
+    "file": "tokens_training.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Pass A by Claude Opus 5.5 agents under Brice Dudout's direction (issue #2800); no blind second pass.",
+    "image_quality": "poor",
+    "notes": "1017 x 1097 px, the only size served. Length: 85 training tokens (tokens_training.txt) + 72 held-out tokens of R03 (tokens_heldout.txt), measured with --drop-first; the contributor gives 36 types, a plain split 37 strings (doubtful forms in parentheses count apart). The year 1487 is the later of the two possible years."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "undetermined"
+  ],
+  "summary": "Seven cipher runs of letters, figures and signs in a clear letter; probably a letter table with name codes (the contributor's hypothesis: the name codes of ASF MAP LXXII 181).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 36,
+  "diacritics": "unknown",
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic; contributor's agents)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-20"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Pass A of the seven runs of c. 5r (157 tokens); protocol hashed before decoding; R03 held out.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "Medici chancery alphabet ASF MAP LXXII 183 (= 189 bis = 29.114.a cc. 1r, 18r) applied: shape gate 0.78, S = 0.126 against best permuted control 0.311 (bar S >= 0.55 and control + 0.20): rejected.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "Ginori Conti 29.114.a cc. 3r, 7r, 14r, 15r, 16r, 19r, the rucellai1482 HP key and Gabbrielli no. 14 ruled out by sight (impossible values for the frequent signs m, 9, 4); not measured (declared departure from the protocol).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Name codes of the Naples nomenclator ASF MAP LXXII 181: Δ = Re Ferrando fits 'per la pratica di 16 col Δ ... prima col duca'; ⊙ (Don Federigo) x4 and + (Dota) x5 in the runs. Not a reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Round-18 review: 157 tokens reproduced from the posted pass A; R03 is 72 tokens and the training runs 85 (the issue gives 90 and 67). No sibling in 29.140 in the 19 Dec Ginori Conti paging.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "not solved",
+  "method_basis": "No letter key obtained; the one measured period alphabet is rejected; the name-code identification is a hypothesis.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "key": "none",
+  "notes": "Attempted, open. Next: the untested sheets (29.114.a cc. 8r, 11r, 12r, 17r; MAP LXXII 178-180, 182, 184-188), trained on R01, R02, R04-R07 and measured once on R03.",
+  "gaps": [
+   {
+    "item": "The letter table of the 1486-87 Naples embassy",
+    "blocker": "workable",
+    "detail": "Ginori Conti 29.114.a cc. 8r, 11r, 12r, 17r and ASF MAP LXXII 178-180, 182, 184-188 untested."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-19",
+    "note": "Brice Dudout with Claude Opus 5.5 agents: pass A transcription, held-out protocol, key tests and the LXXII 181 hypothesis (issue #2800)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2800"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "lead 11292 from the Internet Culturale sweep (18 Dec 2026)"
+   }
+  ]
+ }
+}

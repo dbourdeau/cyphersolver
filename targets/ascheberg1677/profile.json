@@ -145,7 +145,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Bilingual German/Swedish 3x9 transposed alphabetical homophonic grid (27-128, +9 row step) featuring a dedicated 9th column for Swedish ä (35,44), ö (69,78,87), and å (103,112), combined with 1-26 word-boundary nulls and sparse 3-digit nomenclators/fillers (191=Christianstad).",
+    "summary": "Bilingual German/Swedish 3x9 transposed alphabetical homophonic grid (27-128, +9 row step) with a 9th column for ä (35,44), ö (69,78,87) and å (103,112); ä and å occur only in the Swedish letter 0021, ö also in the German letters, combined with 1-26 word-boundary nulls and sparse 3-digit nomenclators/fillers (191=Christianstad).",
     "symbol_kind": "digits and symbols",
     "distinct_symbols": 125,
     "diacritics": {
@@ -236,6 +236,18 @@
       "date": "2026-12-20",
       "kind": "verification",
       "what": "Review round 18 (PR #2516, AI agent review): prior art checked on Runeberg (HRSH vol. 5 pp. 262-264), verify_replay rerun (1242/1298, REPLAY OK); 0011-0012 recounted to 80/89 (nine <...> holes, the header said eight), target 214/230 = 0.930; credit role set to new cipher with solution; grade B reading_review recorded on the four texts.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "sibling key",
+      "what": "Write-up check: the key compared with Göran Sperling's Malmö table of 1677-1678 (targets/sperling1677/key.tsv, System 2A, rebuilt by Viktor Kvant from Riksarkivet R0003390 glosses). 116 of the 118 numbers in both files have the same value (1: null here, och there; 128: z here, å there). Sperling's 109 = s confirms the contextual Wes[terkiotland] in 0011; its 129 = å does not complete the word at 0021 L12. No reading changes.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Claims review of the write-up: the ä/ö/å column claim corrected from the transcriptions (0021 has 35, 44, 69, 103, 112 and no 78 or 87; the German texts use 69, 78, 87 but none of 35, 44, 103, 112) in NOTES, README, reading_0021.md and system.summary; code 109 taken out of the open gaps (read as s).",
       "result": "worked"
     }
   ],
@@ -391,9 +403,9 @@
         "detail": "unattested 3-digit filler/Kurrent symbols with no surviving key table in MS E 472"
       },
       {
-        "item": "0011–0012: unattested codes 197, 541, 109 and pre-name signs [SYM_L]/[SYM_O]",
+        "item": "0011–0012: unattested codes 197, 541 and pre-name signs [SYM_L]/[SYM_O]",
         "blocker": "no-key-material",
-        "detail": "sparse nomenclator/title signs not attested in the glossed 1677 letter"
+        "detail": "sparse nomenclator/title signs not attested in the glossed 1677 letter; 109, listed here before, is read (s, from context in Wes[terkiotland], confirmed by Sperling's table, 20 Dec 2026)"
       },
       {
         "item": "0011–0012: spine-fold gutter clips on 0012 (d[i]strict, [a]n, aus[g]ang, [n]ötig, [üb]eral[l])",

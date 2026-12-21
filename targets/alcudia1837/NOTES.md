@@ -96,7 +96,8 @@ transcribed and the emended words checked at the images.
 - Images 22-32 (no. 746 after page 1), 34-36, 47 lines 8 onward, 48 and 49-58 - blocker: workable; not transcribed; both keys known.
 - The 62 emended words of round 33: 49 re-read by the contributor at the images (64 letters changed in `transcription.txt`, round 34) and 13 kept as the writer's slips - blocker: workable; a second reader at the PARES images.
 - The unread word of the 15 Sept dispatch (image 60 line 9, "qfrl", read by sense as "mano del") - blocker: workable; recheck at the image.
-- The triplicate of no. 728 (images 42-43) - blocker: workable; not transcribed (a control on no. 728's transcription).
+- The triplicate of no. 728 (images 42-43) - blocker: workable; not transcribed (a control on no. 728's transcription). Thomas J. Sablyar reported a transcription of it (issue #2249, 11 Dec 2026) whose plaintext column fits the key but differs from ours at many lines; his files came only as a zip attachment, not opened here. Issue closed under the four-day rule on 20 Dec 2026; still owed by him: the transcription as a pull request under `targets/alcudia1837/sablyar/` (key phase per line, reading, licence line), to be compared with ours.
+- Thomas J. Sablyar's independent decipherment of letters 746, 747, 750, 751 and 752 (issue #2051): sent only as five zip attachments, not opened here; recorded as a second recovery of AMABILISIMO (public here 10 Dec 2026, #1714), with his own date - blocker: workable; issue closed under the four-day rule on 20 Dec 2026. Still owed by him: the files as a pull request under `targets/alcudia1837/sablyar/` (transcription one line per manuscript line with the key phase, decipherment and Spanish reading with uncertain letters marked, a licence line such as CC BY 4.0), and how and when he got the key from letters 746 and 747, and which letters he checked on the PARES scans.
 
 ## Escalation
 

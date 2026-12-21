@@ -501,7 +501,11 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 
 ## Arabic: Vienna papyri image screen and Qalamos (18 Dec 2026)
 - **Swept:** all 6,131 Arabic papyri and paper documents of the ONB Papyrussammlung with images (ONB Alma SRU records, api.onb.ac.at IIIF; `sweep_2026-12-18_onb_arabic_papyri`): no new ciphertext, one low lead (11300, A. P. 06736). Qalamos full text, first pass, in Chrome (`sweep_2026-12-18_qalamos`): it opens now (proof-of-work clears by itself); 76 records read in context for strong terms; leads 11301-11307.
-- **Not done:** Qalamos terms geheime, secret, unbekannte, Brillenbuchstaben (read only with a second term); ONB Greek, Coptic and Hebrew papyri; ONB records without images (catalogue text only); Gotha A 2094 ff. 1v-2r (Jena viewer bot check, needs Daniel's click); Geniza letters at full resolution (about 22,000 images, not run).
+- **Swept 19 Dec:** the Qalamos second-tier terms (geheime, secret, unbekannte, Abjad, aqlam, Brillenbuchstaben; 235 records, no lead); Decourdemanche, *Journal asiatique* 1899 (`lit_2026-12-19_decourdemanche1899`: the Barbary tadmouri key, and lead 11395, a 1775 Algiers spy report in it, location unknown).
+- **Swept 20 Dec:** BnF Archives et manuscrits, every record under Decourdemanche's name (360; Supplément turc 1328 holds the 1775 report's clear copy of the spy's list, not digitised); ANOM online inventories for the 1775 expedition and Ḥamdān Khoja (nothing itemised); *Revue africaine* 1859 Turkish relation of 1775 (not the same document); FranceArchives for the expedition (French consular letters only).
+- **Swept 20 Dec (parallel search, `sweep_2026-12-20_arabic_swarm`):** Castries *Sources inédites* (20 vols), *Revue africaine* (107 vols), *Hespéris*/*Hespéris-Tamuda*/*Archives marocaines*/*Revue tunisienne* (archive.org runs), Rieu BM Persian/Turkish/Arabic suppl., Ethé India Office Persian, Bankipore 1-26, Rampur, Salar Jung Persian, Ivanow, Bodleian Persian/Turkish I and III, WAAMD (West African Arabic Manuscript Database, API) 33 terms, Ottoman narratives of 1775. Leads 11389-11394.
+- **Not done 20 Dec:** Qatar Digital Library Arabic/Persian terms (blocked); PARES Arabic cipher terms (429 rate limit in Chrome, 403 to curl); Archives nationales d'Algérie for the 1869 original (no online inventory); SHD only through FranceArchives' index.
+- **Not done:** Qalamos unleserlich and unidentified (only with a second term); ONB Greek, Coptic and Hebrew papyri; ONB records without images (catalogue text only); Gotha A 2094 ff. 1v-2r (Jena viewer bot check, needs Daniel's click); Geniza letters at full resolution (about 22,000 images, not run).
 
 
 ## DECODE residue, PARES in Chrome, held leads (18 Dec 2026, `sweep_2026-12-18_decode_residue`, `vetting_2026-12-18_*`)
@@ -528,3 +532,10 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - HHStA AIS Polen I Kt. 66-74 and Frankreich Varia 2-3: not digitised. Gallica fr. 15567, 15568, 4687, NAF 6638 paged in full (`sweep_2026-12-20_vienna_paris_deep`).
 - CEHM letter-books (`sweep_2026-12-20_cehm_letterbooks`): Limantour Libro2 200-600, Libro5 470-600, Reyes DLI-1 vols 1, 7, 17, 35, 39 around known items; resume points in log.md.
 - BL (`sweep_2026-12-20_bl_siblings`): 158 of 160 shelfmarks not digitised; Add MS 18981 and Stowe 174 offline.
+
+## VOC GLOBALISE text screen and ANOM negatives (19 Dec 2026, Brice Dudout, issue #2805; recorded in `sweep_2026-12-02_india2/README.md`)
+- **VOC 1.04.02 Overgekomen brieven, GLOBALISE HTR (CC0, doi 10.34894/K7IVEW; inv. 1053-4454 and 7527-11024, 3,350 inventories): text-level keyword screen done** (cijffer/cyfer/ontcijfer/gecijfer/in cijffer/met cijffer/dechiffr, long number runs, HTR failure pages). Most hits are noise (cijfferletters = Arabic numerals, Van Cijffert = a person, schrijven en cijfferen = arithmetic). Two mentions only, no cipher page located: Coromandel 1670s (inv. 1291, 1294; key_leads in india2) and La Nerolle 1706 (inv. 1722 f. 13, added to the india2 key lead). Not done: an image-level look at the inventories.
+- **ANOM COL C13 A 44** (Louisiane 1764, 1140 views) and **45** (1765-68, 523 views; view 206 missing at ANOM): all clear. **C13 A 46:** partial, 155 of 611 views fetched, stopped on ANOM HTTP 503, not screened.
+- **ANOM COL C2 80-98** (India): screened, only C2 95 (1759) carries cipher (targets/pondichery1759). C2 98 (1763-65, 525 views): all clear.
+- **ANOM COL C4 10-13** (Île de France 1758-61): microfilm only, no online images.
+- ANOM answered scripts for this sweep (it was listed as blocked on 16 Nov 2026), until the 503 on C13 A 46.

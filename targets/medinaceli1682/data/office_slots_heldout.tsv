@@ -1,0 +1,65 @@
+# Hand alignment of the six held-out cipher transcriptions to the Venice office text (texts/<date>/period.txt).
+# One row per cipher line; one slot per counted cipher token, in order (same tokens as scripts/decode.py counts).
+# A slot holds the office letters that token stands for, in the office's spelling.
+#   _      the office text has nothing at this token (framing or null position)
+#   ?      cannot be aligned: office text clipped in the gutter, doubtful, or worded differently
+#   ~xyz   the token falls inside the office letters xyz but its exact share of them is not determinable
+#   (..)   letters the office left out by abbreviation (Armam.to, ord.s, pa, nra)
+#   [..]   letters lost in the binding gutter and supplied in period.txt; not legible
+# The notes column gives pos=reason for individual tokens (pos counts from 0).
+dispatch	page_line	slots	notes
+1682-10-07	292R L06	? ? ? la s ord (e)s que ? ? ? ?	0=block opening, margin start clipped; 9=M02-M03 doubtful and do not follow the cipher wording
+1682-10-07	292R L07	? ? ? ? ? ? ? ? ? ? ?	0=M02-M03 doubtful and do not follow the cipher wording
+1682-10-07	292R L08	? ? ha ? ? ? ? la li ga ?	1=M04 has q[ue] where the decode has para; margin wording unclear; 3=clipped
+1682-10-07	292R L09	? ? ? ? ll e ga n ? ? [l]a	0=defensiva lost in the gutter
+1682-10-07	292R L10	sa z o n se ? ? ? po ? tu ra	1=sazon; 9=M08 postura or positura, doubtful; 10=either reading needs tu
+1682-10-07	292R L11	? ? ? [c]o sa s de ue ? ? ?	8=esperar lost in the gutter
+1682-10-07	292R L12	? que fo me n te ? [es] ta materia
+1682-10-07	292R L13	? le fu er e po[sible] [g]o ue r	6=[g]ouernandose
+1682-10-07	292R L14	na n do se ? ? ? ord (e)s de
+1682-10-07	292R L15	[S.M.] y da n do [cuen]ta d[e] todo lo	5=frozen table has null where the margin has [cuen]ta
+1682-10-07	292R L16	? ? ? ? ? ? ? ? ? en e	2=fuere ofre[ciendo]: cipher order does not follow the margin
+1682-10-07	292R L17	llas
+1683-11-18	385R L09	? ? ? ? ? ? ?	0=M01 dara parecer does not follow the cipher wording
+1683-11-18	385R L10	? ? ? ? ess a Rep.ca el ? ? ?	8=[arm]amento: only the tail amento is legible
+1683-11-18	385R L11	? me n to que se ? ? ? en Mi	6=clipped
+1683-11-18	385R L12	la n p[ara] [a] [te] [n] [d]e r al a ?	10=margin a las opresi= does not follow the decode from here
+1683-11-18	385R L13	? ? ? ? ? [de] Ma n tu a	0=margin a las opresi= does not follow the decode
+1683-11-18	385R L14	_ di s ? ? ? [e]n do se ? ?	4=clipped; period.txt supplies [ponie]; 9=margin has el arm.to, cipher worded differently
+1683-11-18	385R L15	? ? [co] n fe de ra ? ? ?	7=margin has confederacion el, cipher confederarse al
+1683-11-18	385R L16	? ? y Polonia ? ? ? ? el Turco	5=contra lost in the gutter
+1683-11-18	385R L17	? ?	0=margin ends at el Turco.
+1684-02-24	403R L04	_ _ He Vi s to por lo que ~Ve.represen ~Ve.represen ~Ve.represen ~Ve.represen ~Ve.represen	0=office text begins He Visto; 9=five groups against Ve. represen-, shares not determinable
+1684-02-24	403R L05	ta al Rey el a zi er to co n que ha
+1684-02-24	403R L06	di s cu r ri do y respond i do Ve. al a	11=a la
+1684-02-24	403R L07	ze n su ra de l romp i mi en to y de
+1684-02-24	403R L08	la mi s ma ma ne ra que algu nos ha n
+1684-02-24	403R L09	co no ci do se r in di s pe n sa
+1684-02-24	403R L10	b le lo de ui an co no ze r todo s
+1684-02-24	403R L11	no so lo para co n fe sa r n(uest)ra _ razon	10=office has nra razon with nothing between
+1684-02-24	403R L12	si no p(ar)a a yu da r no s a e lla co
+1684-02-24	403R L13	mo in te re s co mu n _
+1684-02-24	403R L14	_ ? Tambien he Vi s to el otro discur so que me
+1684-02-24	403R L15	ha ze Ve. sobre el Arma m(e) (n) to Ma ri	6=Armam.to
+1684-02-24	403R L16	ti mo de ess a Rep.ca y si en to la
+1684-02-24	403R L17	le n ti tu d co n que en el se
+1684-02-24	403R L18	ca mi na ?
+1684-06-01	425R L01	? ? in c lu	0=clipped
+1684-06-01	425R L02	ir se ? la li ga de l ? ?	2=clipped
+1684-06-01	425R L03	? Rey de Po.[lo]nia y es ta Rep.ca ?	0=gutter between S.[r] and Rey
+1684-08-24	437R L01	? ? ? ? ?	0=clipped
+1684-08-24	437R L02	a la li ga ? ? ? ? ? ?	4=clipped; M02 sena doubtful
+1684-08-24	437R L03	y me hu el [go] de la s co r
+1684-08-24	437R L04	ta s es [pe] ra n za s que da
+1684-08-24	437R L05	? de en t ra r en ? ? e s	0=clipped; 7=clipped
+1684-08-24	437R L06	ta Rep.ca ? ? ? a l se de ue	2=clipped
+1684-08-24	437R L07	ra ? ? ? ? ? ? ? ? ? ?	1=period.txt M08 delo q.e auiso does not fit the decode al [84-] e lo y a ci [>>] to; needs a recheck against the image
+1684-08-24	437R L08	? ? ?
+1685-03-20	481R L01	? ?
+1685-03-20	481R L02	? ? [do] ta n a ze le ra	0=clipped
+1685-03-20	481R L03	da [qu]e no s a u me n ta el ?	10=clipped
+1685-03-20	481R L04	[cui]dado de lo _ que ? ? e re ?	3=margin has de lo que; 5=M04 uere temar doubtful
+1685-03-20	481R L05	? ? su ? ? ? ? ? y el	3=clipped
+1685-03-20	481R L06	? ? o de que ha ya ? Paris qu i	1=clipped
+1685-03-20	481R L07	en ? ? ~tra ~tra ? se a su s ?	3=tr + ra against tra; 5=period.txt tragese, decode pe; needs a recheck against the image
+1685-03-20	481R L08	? ? ? ? ?	1=M09 gouaciones doubtful
