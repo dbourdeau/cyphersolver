@@ -1,5 +1,6 @@
 import re,sys,difflib,unicodedata,json
-D="/Users/bdudout/Documents/cypher/dechiffrements-europe/delagardie-e1329-1657/"
+from pathlib import Path
+D=str(Path(__file__).resolve().parent)+"/"   # the v2/ folder
 def load(f):
     lots={};cur=None
     for l in open(D+f,encoding="utf-8").read().split("\n"):
@@ -53,11 +54,11 @@ for lot in ["L1","L2","L3","L4"]:
     cons[lot]=" ".join(out)
     skel[lot]="".join(c5[b.a:b.a+b.size] for b in smc.get_matching_blocks())
 res["TOTAL"]=dict(accord_mots=round(2*tot["wm"]/tot["wn"],3),accord_lettres=round(2*tot["cm"]/tot["cn"],3))
-open(D+"ACCORD-R5-R6.json","w").write(json.dumps(res,indent=1,ensure_ascii=False))
+open(D+"ACCORD-R5-R6.json","w",encoding="utf-8").write(json.dumps(res,indent=1,ensure_ascii=False))
 with open(D+"CONSENSUS-TRANSLAT.txt","w",encoding="utf-8") as f:
     f.write("# Consensus R5/R6 (V2). Mots concordants gardés ; désaccords {R5|R6} gardés. Lignes de recouvrement ôtées (version de la bande précédente), ‹…› ôté.\n")
     for lot in cons: f.write(f"##### {lot}\n{cons[lot]}\n")
-with open(D+"CONSENSUS-SQUELETTE.txt","w") as f:
+with open(D+"CONSENSUS-SQUELETTE.txt","w",encoding="utf-8") as f:
     f.write("# Squelette (lettres normalisées concordantes entre R5 et R6, blocs difflib autojunk=False), par lot\n")
     for lot in skel: f.write(f"{lot}\t{skel[lot]}\n")
 print(json.dumps(res,indent=1))

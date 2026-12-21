@@ -1,14 +1,19 @@
 import re,random,difflib,json
-D="/Users/bdudout/Documents/cypher/dechiffrements-europe/delagardie-e1329-1657/"
-src=open(D+"scripts-v2/v2agree.py").read().split("r5=load")[0]; exec(src)
+from pathlib import Path
+HERE=Path(__file__).resolve().parent   # targets/adolfjohan1657b/v2/
+ROOT=HERE.parent                       # targets/adolfjohan1657b/
+D=str(HERE)+"/"
+src=open(HERE/"v2agree.py",encoding="utf-8").read().split("r5=load")[0]; exec(src)
 key={}
-for l in open(D+"cle-2683/key.tsv").read().splitlines()[1:]:
-    c,v,b,t,s=l.split("\t"); key[c]=None if t=="null" else v.lower()
-for l in open(D+"CLE-COMPLEMENT-OMEGA.tsv").read().splitlines():
+for l in open(ROOT/"key.tsv",encoding="utf-8").read().splitlines()[1:]:   # code, value, type, source
+    c,v,t,s=l.split("\t")
+    if not c.isdigit(): continue   # omega rows of the merged key.tsv: the measurement took them from CLE-COMPLEMENT-OMEGA.tsv (ASCII "w" codes), not from the #2683 key
+    key[c]=None if t=="null" else v.lower()
+for l in open(ROOT/"v1"/"CLE-COMPLEMENT-OMEGA.tsv",encoding="utf-8").read().splitlines():
     if l.startswith("#") or l.startswith("code"): continue
     c,v,_=l.split("\t"); key[c]=None if v=="NULL" else v
 segs=[]
-for l in open(D+"TRANSCRIPTION-NOMBRES.tsv").read().splitlines()[1:]:
+for l in open(ROOT/"v1"/"TRANSCRIPTION-NOMBRES.tsv",encoding="utf-8").read().splitlines()[1:]:
     d,img,s,toks=l.split("\t")
     if d=="D2": segs.append((s,toks.split(".")))
 toks=[t for s,ts in segs for t in ts]
@@ -23,7 +28,7 @@ def dec(k):
 def score(k,T):
     d=dec(k); sm=difflib.SequenceMatcher(None,d,T,autojunk=False)
     return sum(b.size for b in sm.get_matching_blocks())/len(d)
-skel=[l for l in open(D+"CONSENSUS-SQUELETTE.txt") if l.startswith("L2")][0].strip().split("\t")[1]
+skel=[l for l in open(HERE/"CONSENSUS-SQUELETTE.txt",encoding="utf-8") if l.startswith("L2")][0].strip().split("\t")[1]
 r5=load("LECTEUR-R5.txt")["L2"]; r6=load("LECTEUR-R6.txt")["L2"]
 T5="".join(n for _,n in words(r5)); T6="".join(n for _,n in words(r6))
 cons=[l for l in open(D+"CONSENSUS-TRANSLAT.txt",encoding="utf-8").read().split("##### ")if l.startswith("L2")][0].split("\n",1)[1]

@@ -16,6 +16,8 @@ German letters with enciphered passages (63 segments, 1,592 groups). Each Transl
 ## Relation to PR #2683
 PR #2683 (Precatio, with Viktor Kvant) reads two other dispatches in the same volume (00178-00181, Nov 1657; 00293-00294, Apr 1658). It does not cover these images. Its key decodes these letters directly. Example, 20/30 April: `30.37.10.32.33.18.65.8.36…` → "trouppen ein versuch auff die littwische zu thun". The Translat has "seinen trouppen ein verzuk auff die Littawische zu thun". All key credit for the base alphabet goes to PR #2683.
 
+**Merge order:** this folder depends on #2683 (the key it extends and tests; not merged at the time of writing), so it is merged after, or together with, #2683.
+
 ## Additions
 - 30 and 60 are nulls (pairs with the 20/30 April Translat).
 - The 26 April and 4 May letters use extra codes written with an omega-shaped glyph (ω). Values were inferred from the German context of the 4 May letter only: ω = e, ω2 = e, ωo = s, ω3 = l, ω4 = r, ω6 = d, 6ω = h, 7ω = f, 9ω = u, 10ω = i, and 2ω is a null. The glyph is transcribed as it appears on the page. Whether "7ω" and "70" are the same sign is the main uncertainty in the transcription.
@@ -36,7 +38,7 @@ Version 1 (above, files in `v1/`) missed its bar on the 26 April letter by 0.016
 - **Measurement (once, 23 April dispatch, images 00102-00103, never used to build the key or the omega values).** Coverage 1.000 (189 of 189 groups). Character agreement of the 164 deciphered letters with the consensus skeleton (937 letters): **0.854**. Best of 200 shuffled keys (seed 1657): 0.488 (mean 0.306). Bar (coverage >= 0.85, agreement >= 0.85, best witness + 0.30): **met**, with 0.004 to spare on the 0.85. Against each reader alone: 0.878 (R5), 0.866 (R6); not used for the decision. Details: `v2/MESURE-D2.md`, `v2/MESURE-D2.out`, `v2/mesure_d2.py`.
 - **Limits (analysis).** The score is a precision against a Translat much longer than the deciphered passage, so shuffled keys already reach 0.49. The Translat of 23 April (image 00101) stops in mid-sentence. The decipherment of this dispatch had been seen before version 2 (it was held out from the key, not from our eyes). The readers are models; no human has checked the Translat readings. One short dispatch (164 letters): evidence that the key fits, not a proof for the whole volume.
 - **Comparison with the first-pass Translat readings (R3/R4), made after the consensus was built:** character agreement 0.84-0.91 per dispatch; no clear gain. The shortfall of version 1 is therefore not explained by reader quality alone.
-- The scripts keep local absolute paths (`D = ...`); adjust before replaying.
+- The two scripts now find their inputs relative to their own location (`pathlib`; `key.tsv` and `v1/` one level up) and open files as UTF-8. Replayed from this folder (no numpy needed), `mesure_d2.py` prints exactly `v2/MESURE-D2.out`, and `v2agree.py` regenerates `ACCORD-R5-R6.json`, `CONSENSUS-SQUELETTE.txt` and `CONSENSUS-TRANSLAT.txt` byte for byte. `mesure_d2.py` skips the omega rows of the merged `key.tsv` and reads those codes from `v1/CLE-COMPLEMENT-OMEGA.tsv`, as the measurement did (the 200 shuffled keys depend on that). Neither script is listed in the freeze manifest (`v2/GEL-MANIFESTE.md`); the figures are unchanged.
 
 ## Limits
 - Transcriptions are AI-only, with no human eye-check. The Translats were read by AI only (first pass: enciphered passages of two dispatches; second pass: all four, whole pages).
