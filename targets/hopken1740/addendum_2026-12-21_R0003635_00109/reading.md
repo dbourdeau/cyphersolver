@@ -1,0 +1,7 @@
+# Reading: R0003635, image 00109 (early 1741)
+
+Words in [ ] are not given by the key (names and syllables recovered from context, see key_additions.tsv); [..] = not read. Words in italics stand in clear in the letter.
+
+*Derpå har bemelte Ibrahim Effendi fört honom till* [Kiai]han, wij m[?] begynner nu att hafwa stor credit, *hvilken med särdeles wänlighet emottagit honom; Och då bemelte Ibrahim Effendi fört honom på den discoursen angående ofvannämnde Gewähr, har han sagt: I kunnen berätta Edre Principaler, att Porten ärnar aldrig begiära deße resterande Gewähr. Han har lagt dertill,* detta är en liten sak *och* af föga wärde; men storviziren har sagt *och* jag säger, att torde hända, Ottomaniske Porten innan kort få tilfälle att giöra Swerige långt större *och* ansenligare faveur | grace | än detta. I weten, att wij intet begiära af Swerige annat än sådane rörelser | motus | som anstå wår wänskap. *Och som* kunna wara Ottomaniske Porten behagelige.
+
+*[...] åt hwilken han berättat alt hwad* [Kiaihan] sagt honom, *hwar*öfwer effendin wijst sig ganska förnö[gd] *och* bedt honom *wänta något litet till des han kom tillbaka; Derpå har han gådt ut och kommit straxt igen, då han påmint wår Drogueman, at det nu woro tid att* regléra de presenter som wij borde giöra til erkäntzlo för gewärens eftergift, *hwarigenom* wij tilika kunde insinuera oss *och* giöra oss wänner, *till hwilken ända han stämt möte med honom till i morgon, Imedlertid har [han] hållit honom qwar twenne timmars tid, till att* hielpa sig att öfwersättja *och* notera
