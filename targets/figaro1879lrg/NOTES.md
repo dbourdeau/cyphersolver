@@ -25,3 +25,4 @@ Status: read in part (114 of 125 cipher words exact = `91.2%` across 9 notices u
 - [x] key-rebuild: verified unified mechanical replay (`replay.py`, `docs/_replay.py figaro1879lrg --check`) across all 9 notices.
 - [x] retry: reconciled word counts (5740 = 19 words, 5741 = 20 words, 5863 = 8 words with 4 marked endings) and verified every doubtful sign against the crops.
 - [n/a] physical: all 9 notices are legible on the linked crops and read in full in sense.
+- **Related sibling outside this PR**: Catalogue #5845 (L. G. R., 1879-08-08, `18790808-LGR.jpg`) belongs to the same family per Navarro Leiva; it is omitted here because it has not yet been transcribed and verified (left for a follow-up addition under `notices/5845/`).
