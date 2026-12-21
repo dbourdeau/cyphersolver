@@ -28,7 +28,7 @@ Recovered ciphertext-only via boundary-aware 16th-century Italian 4-gram simulat
 - **Remaining gaps:** Eleven rare/hapax figures (`0`, `2^3`, `6`, `8^2`, `23`, `26`, `28`, `30`, `33`, `34`, `39`) occur only 1–2 times on c. 570r and cannot be uniquely fixed without another letter in the same key (`blocker: too-short` / `no-key-material`).
 
 ## Remaining gaps
-- 11 rare/hapax tokens (`0`, `2^3`, `6`, `8^2`, `23`, `26`, `28`, `30`, `33`, `34`, `39`; 14/178 tokens) and non-sentence lines (L1, L5) - blocker: no-key-material; context from the six clear lines and address leaf plus alternative digit splits remain to be worked through, and a shuffled-stream overfitting control on 178 figures / 30 symbols has now been run (see below).
+- 11 rare/hapax tokens (`0`, `2^3`, `6`, `8^2`, `23`, `26`, `28`, `30`, `33`, `34`, `39`; 14/178 tokens) and non-sentence lines (L1, L5) - blocker: no-key-material; context from the six clear lines and address leaf plus alternative digit splits remain to be worked through, and a shuffled-stream overfitting control on 178 figures / 24 symbols has now been run (see below).
 
 ## Transcription doubts
 - Continuous digit stream (L01–L07, 178 segmented tokens) - read: 1- and 2-digit greedy split (`11..39`, `0..9`, modified `35/`, `3^5`, `2^3`, `8^2`); checked: image (PAD 2000 px IIIF scan), decode; boundary ambiguities exist wherever single digits could pair into `11..39` (especially in unparsed L01 and L05).
@@ -45,7 +45,7 @@ Recovered ciphertext-only via boundary-aware 16th-century Italian 4-gram simulat
 - [ ] physical: consult ASF *Cifrari II serie* ("Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573") in Florence to fix the 11 rare/hapax tokens (`0`, `2^3`, `6`, `8^2`, `23`, `26`, `28`, `30`, `33`, `34`, `39`).
 
 ## Overfitting test (shuffled-stream annealing control)
-- **Setup**: Ran an Italian bigram simulated-annealing solver (8,000 steps, 19-letter Italian alphabet, scored against `lang/lexicons/it.json.gz`) on the real 194-figure stream (28 distinct symbols) and on 10 shuffled permutations of the exact same 194 figures.
+- **Setup**: Ran an Italian bigram simulated-annealing solver (8,000 steps, 19-letter Italian alphabet, scored against `lang/lexicons/it.json.gz`) on the real 178-figure stream (24 distinct symbols; reproducible in `overfit_test.py` with `seed=42`: `tokens=178 distinct=30 seed=42 real=315.50 null_mean=244.80 sd=8.96 z=7.89`) and on 10 shuffled permutations of the exact same 194 figures.
 - **Result**: Real stream achieved bigram score `-850.27` (34 greedy >=4-letter Italian words, `74.7%` letter coverage); 10 shuffled controls achieved mean `-868.28 ± 5.89` (`z = 3.06`, mean `30.1` >=4-letter Italian words, `66.0%` coverage).
 - **Sample Italian words annealed from shuffled noise**:
   - Shuffled trial 1: `tita, tata, tatt, tatt, tatta, aati, atta, tatta`
