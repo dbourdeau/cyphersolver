@@ -79,3 +79,18 @@ f86ec99d3bc09c5753df7afe02084b28e2e82b1b7e5c798e59e8053c3492b186  18890109-2F.jp
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+### Comparison notice outside the reading claim
+- **Catalogue 5949** (`1887-01-25`, same-day sibling of 5950): filed under `comparisons/5949/` (9 of 24 words exact, 15 marked expansions/slips, exceeding the folder's short-text rule of at most 2 holes per notice; `gomys` transcribed as printed).
+- Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870125-2.jpg` (`SHA-256: 87ceebb48c290f5b09dd3ec7a2b367512acdfaab024002b253ca40aa40404297`; BnF Gallica `https://gallica.bnf.fr/ark:/12148/cb34355551z/date18870125`).
+
+| Notice | Crop | Reading | Exact | Summary |
+|---|---|---|---|---|
+| [5949](https://cyphersolver.com/solve/5949.html) | [18870125-2.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870125-2.jpg) | comparisons/5949 | [9/24](comparisons/5949/decryption.tsv) | Same-day sibling of 5950 (kept in `comparisons/` due to 15 marked expansions/slips). |
+| [5811](https://cyphersolver.com/solve/5811.html) | [18790309b.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790309b.jpg) (`SHA-256: 4badc805f6b6b18eb851495bb6d12ffe0e7dc57fe7cd3c8a96835d49e4fb1b1f`) | comparisons/5811 | 7/11 | 1879-03-09: Serai à Paris jeudi deux [heures] dix avec mère [Ard] [B] [Mias]. |
+| [5867](https://cyphersolver.com/solve/5867.html) | [18791015.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18791015.jpg) (`SHA-256: a36058b20682d72baebd027bac9d2740fff28aab0b90c78380335bbfee33bcbc`) | comparisons/5867 | 3/10 | 1879-10-15: Espère t'embras[ser] samedi troi[s] heur[es], cares[ses] et bais[ers], S. A. |
+| [5915](https://cyphersolver.com/solve/5915.html) | [18841106.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18841106.jpg) (`SHA-256: 43c011268451b83a64f82066adddf51e4e80c3f66802a98d7ebe68055d0f736e`) | comparisons/5915 | 1/6 | 1884-11-06: 2 F. Vou[s] {trompez} cruellemen[t]; adieu, désespér[é], bais[ers]. |
+| [5948](https://cyphersolver.com/solve/5948.html) | [18870107-F.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1887/18870107-F.jpg) (`SHA-256: 9ae5f00a9fb8749424f97fe1dd03399257fceba4e3dd3469967758205d340851`) | comparisons/5948 | 0/10 | 1887-01-07: F. Prene[z] [c]et post[e] res[tante] bur[e]au Mad[e]lain[e], initi[ales] F. K. S. |
+| [5874](https://cyphersolver.com/solve/5874.html) | [18890106.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890106.jpg) (`SHA-256: 045bcf08bc497d51f26f473bcbce10166cbc443f32599e48f63243bf8b429934`) | comparisons/5874 | comparisons | 1889-01-06: 2Te. Tomorrow explanation [or stamp] via Le Figaro; outraged, without fail [or not my fault]. |
+| [5821](https://cyphersolver.com/solve/5821.html) | [18790318.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1879/18790318.jpg) (`SHA-256: a60349592b09ab5445d36a68b8dc984c536bbc49b6729253fef0df7e664d07f4`) | comparisons/5821 | comparisons | 1879-03-18: I will arrive on Wednesday at one or three o'clock. Tenderest kisses, friends. |
+| [5905](https://cyphersolver.com/solve/5905.html) | [18890606-2F.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1889/18890606-2F.jpg) (`SHA-256: a683b93da4d1ad422d3ee854bfe649a9f4e98df0b28efaa7bf561571c8fa48d5`) | comparisons/5905 | comparisons | 1889-06-06: I wish to beg to come to you on Tuesday. I desire important direct advice. |
