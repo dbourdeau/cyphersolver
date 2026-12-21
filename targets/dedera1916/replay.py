@@ -1,4 +1,4 @@
-"""Antonie Dederová to Anton Dedera, 1916 (catalogue 7128): a letter in two parts in which some letters are written
+"""Antonie Dederová to Anton Dedera, 1914-1918 (catalogue 7128): a letter in two parts in which some letters are written
 as digits or strokes. Apply key.tsv to transcription.txt and compare with reading.md. Run: python replay.py [--write]"""
 import csv
 import re
