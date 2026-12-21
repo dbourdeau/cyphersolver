@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "osuna1913",
-  "title": "Colonel Osuna to Lt. Col. Ernesto Robert, Lampazos 3x9 grid cipher telegram of 22 November 1913 (DLXXIII.1.32.21-41, Catalogue 1468)",
+  "title": "Colonel J. Guerra to Lt. Col. Ernesto Robert, Lampazos 3x9 grid cipher telegram of 22 November 1913 (DLXXIII.1.32.21-41, Catalogue 1468)",
   "documents": [
     {
       "id": "DLXXIII.1.32.21-41",
@@ -116,10 +116,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.921053,
+    "fraction_read": 0.9737,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "All 165 cipher tokens read; bracketed tokens reflect deliberate mid-word clear/cipher syllable splits on the original form.",
+    "fraction_read_source": "37 of 38 cipher words read (0.9737; 1 open hole: single-figure 65 = [f?] before 'dias').",
     "verification": [
       "key confirms",
       "statistical test",
@@ -160,9 +160,9 @@
         "translation": "translation.md",
         "summary": "Colonel Osuna wires Lt. Col. Ernesto Robert in Monterrey from Lampazos on 22 November 1913 requesting the immediate return of the paymaster, escort, and dragoons, warning that rail traffic may halt within eight days and mutual support between Lampazos, Laredo, and Villa Aldama will be difficult.",
         "cipher_words": 38,
-        "holes": 3,
-        "read_share": 0.921053,
-        "floor_used": true
+        "holes": 1,
+        "read_share": 0.9737,
+        "floor_used": false
       }
     ],
     "credits": [
@@ -171,6 +171,18 @@
         "role": "solution",
         "date": "2026-12-19",
         "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 1468."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "65 ([f?] before 'dias' in L06)",
+        "blocker": "too-short",
+        "detail": "Single figure decodes to f in the 3x9 grid; likely an abbreviation or clerk slip for a numeral/word."
       }
     ]
   }
