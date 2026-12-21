@@ -4,7 +4,7 @@ decryption_1675-04-10.tsv has one row per cipher word or code: its numbers in pa
 by the last one-digit indicator before it in transcription_1675-04-10.txt (6 = A, 3 = B, 5 = C). One label per page side;
 a word that runs over the page belongs to the side it starts on. The copyist runs words together, so words are counted
 over the reading (DIVIDED = False). In the reading *{...}* is a code with its value, *[NNN]* an open code, and letters in
-[ ] are not given by the numbers.
+[ ] are not given by the numbers. [...] is a word lost from the letter: it has no numbers and stands outside the italics.
 
 Run as a script it checks that the numbers of the table are those of the transcription and recounts words and holes.
 """
@@ -81,10 +81,12 @@ if __name__ == '__main__':
     R = rows()
     mine = [(r['table'], n) for r in R for n in r['numbers'].split(',')]
     same = mine == [(t, n) for _, t, n in transcribed()]
-    w, h = len(R), sum('[' in r['reading'] for r in R)
+    with open(os.path.join(HERE, f'reading_{DATE}.md'), encoding='utf-8') as f:
+        lost = f.read().split('\n## Reading\n', 1)[1].split('\n## ', 1)[0].count('[...]')
+    w, h = len(R) + lost, sum('[' in r['reading'] for r in R) + lost
     t = json.load(open(os.path.join(HERE, 'profile.json'), encoding='utf-8'))['outcome']['texts'][0]
     ok = same and (w, h) == (t['cipher_words'], t['holes']) and round((w - h) / w, 4) == t['read_share']
     print(f"numbers of the table = numbers of the transcription: {same} ({len(mine)})")
-    print(f"{w} cipher words, {h} holes, read share {(w - h) / w:.4f}")
+    print(f"{w} cipher words, {h} holes ({lost} of them lost words), read share {(w - h) / w:.4f}")
     print('result:', 'ok' if ok else 'DIFFERS')
     raise SystemExit(0 if ok else 1)

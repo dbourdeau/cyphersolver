@@ -1,9 +1,9 @@
 # paets1675_apr: Adriaen Paets, Madrid, 10 April 1675, with a postscript (register copy, States General)
 
-Status: read in part, with a known key: 575 of 633 cipher words by the strict count (90.8%). Every hole is blocked from outside.
+Status: read in part, with a known key: 575 of 635 cipher words by the strict count (90.6%). Every hole is blocked from outside.
 Key state: published (minimumnz; codes added by Craig Vander Galien), used unchanged. Two codes, 221 and 341, have no known value.
 
-The letter reads from end to end. What keeps it under the 95% bar is the copyist: 56 of the 58 holes are words in which the register's figures are wrong, missing or, in two places, not certain. The words meant are seldom in doubt, but only the original letter can show them.
+The letter reads from end to end. What keeps it under the 95% bar is slips in the figures, by the encipherer or the copyist; 13 of them look like the encipherer's. Of the 60 holes, 54 are words with a wrong or missing figure, 2 have a figure that cannot be told, 2 are lost words and 2 are codes of unknown value. The words meant are seldom in doubt. The clerk's decipherment on the letter as received, if it has one, would settle them.
 
 ## How the cipher works
 The States General gave their Madrid embassy this cipher in 1672. It has five number alphabets. Each is a run of 23 numbers in alphabetical order (one number for u and v, one for i and j; c also stands for k). A single figure says which alphabet follows: 6, 3, 5, 9 or 4. This letter uses three of them:
@@ -25,7 +25,22 @@ One worked line, scan 0201 left, lines 9-10, checked on the image. The 3 calls a
 
 "How necessary it will be *to undeceive these people*."
 
-The trap is the copyist. He often writes 20 where 21 is meant. In alphabet A that turns n into m: *hadden* becomes *haddem*. In alphabet B 20 is n, so he had probably carried it over.
+The trap is that A and B share the numbers 10 to 32. In eight places a passage in A has 20 where 21 is meant, so that *hadden* comes out as *haddem*. In B, 20 is n: the encipherer had probably used the wrong alphabet.
+
+## The slips: a number taken from the wrong alphabet
+`slip_test.py` lists every slip whose figures are certain enough to align, with the figure, the letter meant and whether that figure is the letter's number in another alphabet.
+
+| | wrong figures | right letter, wrong alphabet | expected from random one-digit errors | chance |
+|---|---|---|---|---|
+| this letter | 28 | 13 | 1.8 | about 1 in 10^9 |
+| `paets1673_1674`, three letters | 37 | 13 | 3.3 | about 1 in 160,000 |
+
+- The 13 here are n (eight times), r (twice), e and d in alphabet A, and n once in B. One of them, *ae[n]* on 0199 left, has an uncertain figure. Missing figures (36) cannot be tested this way.
+- The pattern was first seen in this letter. The three sibling letters are the independent test: 4 of 12, 9 of 23 and 0 of 2.
+- A letter's numbers in A and B differ by one (except a), so a habit of miscopying could look the same. But it would push the figures the same way in both alphabets. Taking both sets together, errors of one run 19 down to 2 up in A, and 7 up to 2 down in B, each towards the other alphabet (Fisher test, P = 0.0005; this test was added after the pattern was seen).
+- So many of these slips were made by someone working from the alphabets, the encipherer. The other slips may be the encipherer's or the copyist's.
+- **The order of the alphabets.** The letter goes through them in turn, C, A, B, C, A, B ... In 11 of its 12 changes the next one in the order A, B, C, A follows; in `paets1675_mar` 9 of 11. The runs have no fixed length (55 to 446 numbers).
+- **No rule for the slips.** We compared the slips with the same letters written correctly, for ten features: place in the line, the word and the page, the stop or clear text after them, the number before them, and the distance from the change of alphabet. Only "after e" stood out, and that is because most are the *n* of an *-en* ending. Nothing predicts a slip without looking at the sense, so no hole is counted as read on this ground.
 
 ## What was happening
 In 1672 France attacked the Dutch Republic. Spain bound itself to the Dutch by the treaties of 30 August 1673 [1]. By 1675 the alliance was going badly. The campaign of 1674 had failed for want of one commander over the Prince of Orange, Souches and Monterey [2]; Messina had risen against Spain, and the Spanish fleet had sailed to Sicily instead of joining the Dutch plan [3].
@@ -37,9 +52,9 @@ It was received on 30 April, as the register's margin says. The same day the dep
 [1] F.J.L. Krämer, *De Nederlandsch-Spaansche diplomatie vóór den Vrede van Nijmegen* (Utrecht 1892), p. 155. [2] The same, p. 167. [3] p. 179. [4] pp. 213-214. [5] p. 216, from the secret resolutions of 30 April 1675. Text: https://archive.org/details/denederlandschs00krgoog.
 
 ## What the letter says
-- **The letter.** Paets has had no answer. He gathers that Madrid means to put its strength into winning back Messina, leave the Spanish Netherlands to the allies and above all to the Dutch, and sacrifice most of them if need be: they serve the crown only to keep the French busy, away from Spain and Italy. A Spaniard of rank had told him that if the ministers gave up their pensions for one year, an army could be raised and the war ended.
+- **The letter.** Paets has had no answer. He gathers that Madrid means to put its strength into winning back Messina, leave the Spanish Netherlands to the allies and above all to the Dutch, and sacrifice most of them to its own peace and to its fears for Sicily: they serve the crown only to keep the French busy, away from Spain and Italy. A Spaniard of rank had told him that if the ministers gave up their pensions for one year, an army could be raised and the war ended.
 - **The armistice.** A man with access to the grandees hinted that Spain might agree to an armistice if France were bound not to help Messina. Paets thought France would refuse.
-- **The Queen Regent's answer (postscript).** Spain entered the war to save the Dutch and has lost Burgundy (the county, Franche-Comté), Navagne and Argenteau by it. The Dutch ordered their fleet home without a word and sent another to the Indies. The Prince of Orange departed from what was agreed on the command. The Dutch do not pay the Emperor's subsidies. They must fit out more ships, against the French and to guard the galleons. If not, Spain will take its own way to keep the Netherlands.
+- **The Queen Regent's answer (postscript).** Spain entered the war to save the Dutch and has lost Burgundy (the county, Franche-Comté), Navagne and Argenteau by it. The Dutch ordered their fleet home without a word and sent another to the Indies. The Prince of Orange departed from what was agreed on the command. The Dutch do not pay the Emperor's subsidies. They must fit out more ships, against the French and to guard the galleons. If the Dutch do not keep to what was agreed, Spain will take its own way so as not to lose the Netherlands.
 - **Paets's comment.** This is a mistaken reckoning. The Dutch paid equal subsidies and had more than 40,000 men and 60 capital ships; Spain fielded 8,000 men in the Netherlands and 8,000 in Catalonia. Burgundy was lost by "inexcusable nonchalance" and Messina by bad conduct. Spain must be bound to certain and defined efforts beyond the subsidies.
 
 ## Document
@@ -50,13 +65,13 @@ The register does not name the addressee. The salutation and "u' Ed: gest:" are 
 This is not one of the letters in the Fagel folder (3.01.18 inv. 385) that the other `paets*` targets read.
 
 ## Who read it before
-- **F.J.L. Krämer, 1892**, read the original, which carried a clerk's decipherment as most of Paets's letters did, and checked it with a key he compiled himself (preface). He quotes and paraphrases this letter at pp. 191 and 213-217, dated 10 April. He printed neither the whole letter nor the key.
+- **F.J.L. Krämer, 1892**, probably read the original: he preferred the originals to the registers where he could, and says that most carried a clerk's decipherment, which he corrected with a key he compiled himself (preface). We have not confirmed either point for this letter. He quotes and paraphrases this letter at pp. 191 and 213-217, dated 10 April. He printed neither the whole letter nor the key.
 - **The clerks of the States General** usually wrote their decipherment on the original (Krämer, preface). It was not copied into this register.
 - **The key** was rebuilt from clerks' glosses and published here by minimumnz (`paets1673_feb` to `paets1675_jun`, 7-8 December 2026). Craig Vander Galien added nine code values (`paets1673_1674`, 12 December 2026); this letter uses three of them: 380, 381 and 391.
 - We found no full text of this letter in print or online.
 
 ## Checks
-1. **Krämer's quotations as an outside test** (`kramer_1892.tsv`). He worked from the original, not from this register. His quotations cover 125 of our cipher words. 104 agree: 77 letter for letter, 16 but for spelling, and 11 codes with the values in `key.tsv`. At 10 more, where the register's figures fail, he prints the word we had supplied: *laeten, aen, uytvoeren, contemplatie, van* (twice), *herstelt, geruineert, notabel, visible*. 11 differ, nearly all in an ending (*wilde/wilden, souden/soude*); one is another word, *secerlycc* here and *saeckelyck* in Krämer. The figures had been transcribed, hashed and decoded before his book was fetched. The reading, with its supplied letters, was written after his pages had been seen, so at those ten places he confirms the word but we were not blind to him.
+1. **Krämer's quotations as an outside test** (`kramer_1892.tsv`). He probably worked from the original, not from this register. His quotations cover 125 of our cipher words. 104 agree: 77 letter for letter, 16 but for spelling, and 11 codes with the values in `key.tsv`. At 10 more, where the register's figures fail, he prints the word we had supplied: *laeten, aen, uytvoeren, contemplatie, van* (twice), *herstelt, geruineert, notabel, visible*. 11 differ, nearly all in an ending (*wilde/wilden, souden/soude*); two are other words, *secerlycc* here and *saeckelyck* in Krämer, *precautioneren* here and *cautioneren* in Krämer. The figures had been transcribed, hashed and decoded before his book was fetched. The reading, with its supplied letters, was written after his pages had been seen, so we were not blind to him at those ten places. He also says that he repaired errors in the cipher, so he confirms the sense there, not the figures of the original.
 2. **A second reader** transcribed the figures of 0197 right, 0200 left, 0201 left and 0201 right, and 27 strips of three lines from the other pages, with no sight of the first transcription, the key or any decode. On the four pages all 1,418 numbers agree (one stood as 12 in the first draft and was corrected to 13, on the enlarged image, before the transcription was hashed); on the strips 787 of 790, the three differences being two figures, both already counted as holes (`second_reading/`). The other lines of 0198, 0199 and 0200 right have one reader and the archive's machine transcription, which was compared number by number; every likely difference was settled on the image.
 3. **Every slip was looked at on the image** and the figures are as recorded.
 4. **Statistical validation** (`validation.tsv`, `docs/_validate.py`): reading -3.073 per letter, random keys -6.523, best key fitted to shuffled figures -4.317. Pass.
@@ -69,7 +84,8 @@ No person has checked the images, the reading or the translation.
 - **The count is strict.** A word with any letter the figures do not give is a hole, as in `paets1673_1674`. 22 of the holes are one wrong digit in one number; the README rule that lets such slips count needs a surviving period key, and this key was rebuilt, so it was not used.
 - **The clear text** has one reader and is not a critical text.
 - Two phrases are written twice (0200 right to 0201 left, "te landt en"; 0201 left, "{oorlogh} vier mael meer hebben"). They are kept, and counted, as they stand.
-- 0198 left, "vanden societeyt van tot op desen tijt": a word is missing after *van*, probably the code for war.
+- Two words are lost and marked [...]: 0198 left, "vanden societeyt van [...] tot op desen tijt", probably the code for war; and 0199 right, "volgens voorgaende beloften aen [...]", the person or state to whom the promises were made. There is no gap on the page at either place. They are counted as holes.
+- *d[e] [v]ereyste* (0198 left) could also be divided *de [ve]reyste*, with one hole. The count takes the cautious one.
 - 364 is given as "Coninck Sicilien" in the published key. Here it follows *het*, so the kingdom is meant, and the translation has "Kingdom of Sicily".
 
 ## The holes
@@ -141,21 +157,22 @@ Figures as written, the letters they give, and the reading. The last column mark
 ## Transcription doubts
 - 36 (0199L line 10, *[d]e*) - read: 36; checked: image, decode, transcription; the first figure could be 5 and the second reader reads 56. Counted as a hole.
 - 20 (0199L line 37, *ae[n]*) - read: 20; checked: image, decode, transcription; last number, in the gutter; the second reader reads 21. A hole either way we count it, since the figure cannot be told.
-- 15 (0200L line 26, *g[e]ruineert*) - read: 15; checked: image, decode, transcription; a 5 written as a closed loop with a high bar, unlike this clerk's plain 4. The word is a hole anyway.
-- 15 (0200R line 41, *defensie*) - read: 15; checked: image, decode; the same form of 5, beside a plain 14 in the same word. One reader only.
-- 15 (0201L line 12, *overtuygen*) - read: 15; checked: image, decode, transcription; the same form of 5.
-- 15 (0201L line 21, *gedaen*) - read: 15; checked: image, decode, transcription; the same form of 5.
-- 15 (0201L line 30, *[c]atalogne*) - read: 15; checked: image, decode, transcription; the same form of 5. The word is a hole anyway.
+- 15 (0200L line 25, *g[e]ruineert*) - read: 15; checked: image, decode, transcription; a 5 written as a closed loop with a high bar, unlike this clerk's plain 4. The word is a hole anyway.
+- 15 (0200R line 40, *defensie*) - read: 15; checked: image, decode; the same form of 5, beside a plain 14 in the same word. One reader only.
+- 15 (0201L line 11, *overtuygen*) - read: 15; checked: image, decode, transcription; the same form of 5.
+- 15 (0201L line 20, *gedaen*) - read: 15; checked: image, decode, transcription; the same form of 5.
+- 15 (0201L line 29, *[c]atalogne*) - read: 15; checked: image, decode, transcription; the same form of 5. The word is a hole anyway.
 - 13 (0200L line 12, *begeren*) - read: 13; checked: image, decode, transcription; last number but one, could be 12.
 - 364 (0197R line 20) - read: 364; checked: image, decode, transcription; the first figure is blotted and could be 2. The key has no 264.
 - 397 (0200R line 36) - read: 397; checked: image, decode, transcription; the last two figures are blotted; the archive's machine text has 398.
 
-"Transcription" means the second reader's. If every doubt on a counted word went the other way, six more words would be holes (569 of 633, 89.9%).
+"Transcription" means the second reader's. If every doubt on a counted word went the other way, six more words would be holes (569 of 635, 89.6%).
 
 ## Remaining gaps
-- 54 words with a copying slip or lost figure - blocker: needs-physical-access; the figures are plain on the scan and wrong. The original letter should be in NL-HaNA 1.01.02 inv. 7072 (incoming letters concerning Spain, 1675), which the archive lists as not digitised (looked up 21 December 2026). Nobody has confirmed for us that it is in that bundle.
-- 2 words with an uncertain figure (0199L lines 10 and 37) - blocker: illegible; the figure cannot be told on the only scan. The original would settle these too.
-- code 221 (0200R) - blocker: open-codes; a prince or princes who, with the King of Denmark, were to have 120,000 escudos from the Emperor's subsidies. No gloss is known. The original's decipherment would give it.
+- 54 words with a wrong or missing figure - blocker: needs-physical-access; the figures are plain on the scan and wrong. The original may have the same wrong figures, since many of the slips look like the encipherer's; what would settle the words is the letter as received, with the clerk's decipherment, if it has one. It should be in NL-HaNA 1.01.02 inv. 7072 (incoming letters concerning Spain, 1675), which the archive lists as not digitised (looked up 21 December 2026). Nobody has confirmed for us that it is in that bundle.
+- 2 lost words (0198L line 36, 0199R line 7) - blocker: needs-physical-access; the register has no gap and no figures there. The same letter as received would show whether they were ever written.
+- 2 words with an uncertain figure (0199L lines 10 and 37) - blocker: illegible; the figure cannot be told on the only scan. The letter as received would settle these too.
+- code 221 (0200R) - blocker: open-codes; a prince or princes who, with the King of Denmark, were to have 120,000 escudos from the Emperor's subsidies. No gloss is known. The clerk's decipherment on the letter as received, if it has one, would give it.
 - code 341 (0199R) - blocker: open-codes; plain on the scan, probably a slip for 381, *Leger*, army.
 
 ## Escalation
