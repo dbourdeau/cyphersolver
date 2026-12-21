@@ -1,6 +1,6 @@
 # ridolfi1508: Giovanni Ridolfi to Piero Soderini, Blois, 20 January 1508 (catalogue lead 11291)
 
-Status: **key identified; decoded, not read.** BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
+Status: **in progress.** Key identified; decoded, not read. BNCF, Ginori Conti 29.111, cc. 3r-4r (Manus 610820). Images: [BNCF Teca](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0003826827) (public, no login; no image is reproduced here).
 
 Contributed by Brice Dudout. The key work, test, decode and 3r lines 1-9 were made by an AI agent (Claude Opus 5.5, Anthropic) on 19 December 2026; the transcription of 3r line 10 to 4r was made the same day by Claude Fable 5.2 (Anthropic, via API). Brice Dudout answered one review plate of 18 doubtful signs (two controls, both right). No person has compared the decode with the manuscript.
 
@@ -21,11 +21,17 @@ About 50 cipher lines (3r 22 lines; 3v 8 lines and a copy of the letter of 17 Ja
 - No new measurement was made: H is spent and no fresh portion had been reserved before the Fable run.
 
 ## Remaining gaps
-- The key: the 1507-08 table differs from VI/82 in many entries. The way forward is to rebuild it entry by entry from the glossed letter cc. 1r-2r, then test it once on a fresh, reserved portion of that letter (e.g. c. 1r lines 15-21).
-- The transcription of 3r l10 - 4r is a single machine pass (about one sign in five may differ). Signs told apart only by a small circle, dot or bar at the public resolution (821-865 px): n/pi, q/q0/9/9 with circle, 3/30/Ʒ/barred Ʒ, d/a0, C/G and C dotted/c, g/q, the crossed strokes (con/sa/plain cross), th/con.
-- Shapes with no label yet: y + raised 9 (about 12 cases), y + circle, g + circle, a bar with two circles (4r l5, l9; 3v C02).
-- The value of 9 with a raised circle (3r l2) is not in VI/82.
-- A second, blind transcription pass of cc. 3r-4r.
+- The 1507-08 key table differs from VI/82 in many entries; rebuild it entry by entry from the glossed letter cc. 1r-2r, then test it once on a fresh, reserved portion of that letter (e.g. c. 1r lines 15-21) - blocker: workable; not yet attempted beyond the three post-test label corrections of `key/KEY_1508b.tsv`
+- 3r line 10 to 4r: a single machine transcription pass (about one sign in five may differ); signs told apart only by a small circle, dot or bar at the public resolution (821-865 px): n/pi, q/q0/9, 3/30/Ʒ/barred Ʒ, d/a0, C/G, g/q, the crossed strokes, th/con - blocker: illegible; a second, blind pass would help but the images stay at 821-865 px
+- Shapes with no label yet (y + raised 9 about 12 cases, y + circle, g + circle, a bar with two circles at 4r l5, l9 and 3v C02) and the value of 9 with a raised circle (3r l2), which is not in VI/82 - blocker: open-codes; no gloss or printed text for cc. 3r-4r
+
+## Escalation
+- [x] siblings: the sister letter cc. 1r-2r (Ridolfi to Soderini, 25 Nov 1507) in the same file carries a contemporary interlinear decipherment and gave the key; the sibling key `targets/machiavelli1510v134` applied
+- [x] clear-pages: no gloss or clear copy found for cc. 3r-4r; only cc. 1r-2r are glossed
+- [x] known-keys: Carte Machiavelli VI/82 c. 2r ("Cifera a li Oratori di Francia et Roma") fits the glosses and is applied; no other key of the series tried
+- [x] print: Desjardins II has no Ridolfi dispatch of Nov 1507-Jan 1508; no other edition searched
+- [ ] key-rebuild: not done; see the first gap (rebuild from the glosses of cc. 1r-2r, test on a fresh reserved portion)
+- [ ] retry: not done; to follow the key rebuild
 
 ## Files
-Frozen files are kept byte for byte, so their comment lines stay in French: `key/KEY_1508.tsv`, `transcription/H_chiffre.txt` (hashes in `protocol/GEL-1.sha256`, written with local paths), and, added after the test, `transcription/H_glose.txt` and `protocol/MESURE_H.txt`. `key/KEY_1508b.tsv` = the frozen key plus the corrections made after the test. `transcription/LEGEND.md` is the English version of the frozen legend. Decoder: `python3 key/decode.py key/KEY_1508b.tsv transcription/C_3r_l1-9.txt` (same for `transcription/C_3r_l10-4r_fable.txt`). A key replay (docs/_replay.py) does not apply: there is no reading to replay.
+Frozen files are kept byte for byte, so their comment lines stay in French: `key/KEY_1508.tsv`, `transcription/H_chiffre.txt` (hashes in `protocol/GEL-1.sha256`, paths relative to `protocol/`; `transcription/LEGENDE.md` is the French frozen legend and `transcription/C_3r_l1-4.txt` the first four-line pass, both hashed before the test), and, added after the test, `transcription/H_glose.txt` and `protocol/MESURE_H.txt`. `key/KEY_1508b.tsv` = the frozen key plus the corrections made after the test. `transcription/LEGEND.md` is the English version of the frozen legend. Decoder: `python3 key/decode.py key/KEY_1508b.tsv transcription/C_3r_l1-9.txt` (same for `transcription/C_3r_l10-4r_fable.txt`). A key replay (docs/_replay.py) does not apply: there is no reading to replay.
