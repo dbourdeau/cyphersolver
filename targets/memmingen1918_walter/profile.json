@@ -29,7 +29,7 @@
       },
       "transcription": {
         "by": "mixed",
-        "source": "https://api.hcportal.eu/media/2839/conversions/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr-large.jpg",
+        "source": "Transcribed from HCPortal 926 3410x2265 master scan (https://api.hcportal.eu/media/2839/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr.jpg, SHA-256 in sources.tsv; crops removed).",
         "image_quality": "good",
         "notes": "Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Sofie!'. Purple military stamp partially overlaps v48 on line 2."
       }
@@ -143,10 +143,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.8,
+    "fraction_read": 0.871,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "24 of 31 cipher tokens read directly (excluding 7 tokens marked {...} in reading.md and reading_lines.tsv: 3fd1z, v48, m3d29, z5h, d8z2, g4, M1932d.).",
+    "fraction_read_source": "27 of 31 cipher words read (4 open words on L3/L8: {zuh}, {dnze}, {go}, {Maried.}); replay.tsv reproduces all 31 words with 0 unmarked differences (ch ligature transcribed as ch; writer spelling retained).",
     "verification": [
       "key confirms",
       "statistical test"
@@ -175,22 +175,22 @@
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "state": "read in part",
-        "cipher_words": 30,
-        "holes": 6,
-        "read_share": 0.8
+        "cipher_words": 31,
+        "holes": 4,
+        "read_share": 0.871
       }
     ],
     "first_break": true,
     "gaps": [
       {
-        "item": "Line 3 (m3d29 z5h d8z2 k4728.)",
-        "blocker": "illegible",
-        "detail": "Same digit key; Kurrent consonant shapes (m/w, z/h) remain ambiguous on the scan."
+        "item": "L3 w2-w3 ({zuh}, {dnze})",
+        "blocker": "no-key-material",
+        "detail": "Sharp on 3410x2265 master scan; literal Kurrent + digit values do not yet match a clear German phrase."
       },
       {
-        "item": "Line 8 (g4 M1932d.)",
-        "blocker": "illegible",
-        "detail": "Closing Kurrent word and sender signature remain ambiguous on the scan."
+        "item": "L8 w2-w3 ({go}, {Maried.})",
+        "blocker": "no-key-material",
+        "detail": "Sharp on 3410x2265 master scan; short closing token and signature remain unconfirmed."
       }
     ]
   }
