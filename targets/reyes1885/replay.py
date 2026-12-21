@@ -6,20 +6,20 @@ DIVIDED = True
 POLYPHONY = {}
 SOURCES = {
     'key': 'key_1885.tsv',
-    'transcription': 'texts/DLI.2.283.1.txt, texts/DLI.2.292.1.txt, texts/DLI.2.299.1.txt',
+    'transcription': 'texts/DLI.2.283.1.txt, texts/DLI.2.292.1.txt, texts/DLI.2.299.1.txt, texts/DLI.3.409.1.txt',
     'reading': 'decryption.txt',
 }
 
-DOCS = ['DLI.2.283.1', 'DLI.2.292.1', 'DLI.2.299.1']
+DOCS = ['DLI.2.283.1', 'DLI.2.292.1', 'DLI.2.299.1', 'DLI.3.409.1']
 # Dates in clear headers / body text that are not cipher codes
-CLEAR_NUMBERS = {'10', '85', '12', '1885', '13', '9'}
+CLEAR_NUMBERS = {'10', '85', '12', '1885', '13', '9', '27', '10747', '409', '3', '1'}
 
 
 def _load_key():
     k = {}
     for line in (HERE / 'key_1885.tsv').read_text(encoding='utf-8').splitlines()[1:]:
         parts = line.split('\t')
-        if len(parts) >= 3 and parts[2].strip() in ('high', 'medium'):
+        if len(parts) >= 3 and parts[2].strip() in ('high', 'medium', 'shift'):
             k[parts[0].strip()] = parts[1].strip()
     return k
 

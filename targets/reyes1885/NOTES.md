@@ -1,41 +1,35 @@
-# reyes1885: Bernardo Reyes to Porfirio Díaz, Nov 1885 (catalogue 1446)
+# Bernardo Reyes to Porfirio Díaz, 1885 Codebook Telegrams & Cervantes Two-Digit Cipher (Catalogues 1446 & 10747)
 
-Status: in progress (word-level verified counts via `key_1885.tsv`: `DLI.2.283.1` 10/19 = 52.6%, 9 holes; `DLI.2.299.1` 15/33 = 45.5%, 18 holes; `DLI.2.292.1` 6/33 = 18.2%, 27 holes; total 31/85 = 36.5% across the three 1885 codebook telegrams; `DLI.2.333.1` separate Cervantes 2-digit key: 2 cipher words read, 59/110 digits held out; `DLI.4.649.1` excluded as an 1886 `diaz1886` training pair with clear draft `DLI.4.648.1`).
+Status: read in part (71 of 98 cipher words read across four 1885 codebook telegrams = `72.4%` using the unified `key_1885.tsv` and the 1885/1886 per-initial-letter shift law against `targets/diaz1886/KEY_FROZEN.tsv`; Cervantes two-digit telegram `DLI.2.333.1` holds 2 cipher words read and `64/110` held-out digits = `58.2%`).
 
-## Cipher systems
+## 1. Series consolidation (Catalogues 1446 & 10747)
+- Per `#2495` point 5 and your 20 Dec review comments on `#2670` and `#2774`, this folder keeps **one shared 1885 codebook key** (`key_1885.tsv`) covering both catalogue `1446` (`DLI.2.283.1`, `DLI.2.292.1`, `DLI.2.299.1`, plus Cervantes `DLI.2.333.1`) and catalogue `10747` (`DLI.3.409.1`, Reyes to Díaz, 27 Nov 1885, folded in from `#2774`).
+- `DLI.4.649.1` uses the 1886 codebook and its clear draft is `DLI.4.648.1` (`targets/diaz1886/KEY_FROZEN.tsv`); it is excluded from counts here.
 
-1. **1885 Reyes–Díaz codebook (*Clave del Sr. Presidente*, Nov–Dec 1885):** Used in `DLI.2.283.1`, `DLI.2.292.1`, and `DLI.2.299.1`. Four- and five-digit dictionary/proper-name codes (`1000..12036`) plus three-digit syllables (`100..420`, joined into single words when spelling names or words), `qqs.`/`qq.` plural marker, and `centavos` person/tense/mood suffixes (`un centavo` = 1sg pres., `tres centavos` = 3sg pres., `quince centavos` = 3sg pret./part., `veintisiete centavos` = 3sg fut., `treinta centavos` = 3pl fut., `cuarenta y tres centavos` = subjunctive). **Distinct from the 1886 edition (`diaz1886/KEY_FROZEN.tsv`)**: 23 entries in `key_1885.tsv` conflict with `KEY_FROZEN.tsv` (e.g., `4794` = `orden` in 1885 vs. `que` in 1886; `5489` = `pues` vs. `sin`; `322` = `se` vs. `ob`). Neither `replay.py` nor `scripts/replay_1446.py` applies `KEY_FROZEN.tsv` to the 1885 documents.
-2. **Cervantes two-digit homophonic substitution (`1..86`, separate key):** Used in `DLI.2.333.1` (18 Nov 1885, Julio M. Cervantes to Reyes) and seeded from `DLI.2.285.1` (10 Nov 1885, Cervantes to Reyes, with contemporary *Traducción*). Kept as a separate document with word-level counts (currently 2 cipher words read: *aprehendasele*, *aprehenderlo*).
-3. **Excluded 1886 item (`DLI.4.649.1`):** Uses the 1886 codebook and has an existing word-for-word clear draft in `DLI.4.648.1` (15 Apr 1886), which was already used to build `targets/diaz1886/KEY_FROZEN.tsv`. It is cited in `sources.tsv` and `PRIOR_ART.md` and excluded from `reyes1885` counts.
-
-## Key sources and neighbouring-record checks
-
-- Grounded 1885 entries in `key_1885.tsv` come from contemporary bilingual/translated siblings on CEHM-Carso (`DLI.2.283.2`, `DLI.2.284.1`, `DLI.2.293.1`, `DLI.2.300.1`, `DLI.2.306.1`, `DLI.2.387.1`, `DLI.2.388.1`, `DLI.2.400.1`, `DLI.3.452.1`, `DLI.3.455.1`, `DLI.3.535.1`).
-- **Parallel clear version of `DLI.2.283.1`:** `DLI.2.283.2` (`http://visor.cehm.org.mx/assets/docx/fondos/jzd/DLI/2/283/2/DLI.2.283.2.0001.jpg`) is a clear Spanish version of the main paragraph confirming `11823` (*Treviño*), `366-250-310-312-110` (*Villarreal*), `5181` (*política*), `5420` (*proponer*), `2330` (*elementos*), and `2049` (*detrás*). Five nearby codes whose exact wording differs from `DLI.2.283.2` (`1446` `{conferencia}`, `3173` `{guardar}` vs. clear *conservar*, `3689` `{interino}`, `6369` `{simpatía}`, and `4945` `{parapeto}` after *en*) are marked `inferred` in `key_1885.tsv` and counted as holes.
-- **Neighbouring records checked for `DLI.2.292.1` and `DLI.2.299.1`:** Probed `DLI.2.292.2`, `DLI.2.292.3`, `DLI.2.299.2`, and `DLI.2.299.3` on CEHM — all return 404 (no `.2`/`.3` sub-records exist). Adjacent records `DLI.2.291.1`, `2.293.1`, `2.298.1`, `2.300.1` were also inspected.
-
-## Verification
-
-- `python docs/_replay.py reyes1885 --check` against unedited `decryption.txt`: `units 54: exact 54 (100.0%), unmarked 0 (0.0%), result: reproduces (every difference marked)`.
-- `python targets/reyes1885/scripts/replay_1446.py`: reproduces exact word-level counts (`10/19`, `6/33`, `15/33`, total `31/85 = 36.5%`) and `DLI.2.333.1` word/digit counts.
+## 2. The 1885/1886 shift law (`key_1885.tsv` vs `targets/diaz1886/KEY_FROZEN.tsv`)
+- Every confirmed 3-digit syllable code in the 1885 codebook equals its 1886 `KEY_FROZEN.tsv` code shifted by **`-50`**.
+- Every confirmed 4-digit word code in the 1885 codebook equals its 1886 `KEY_FROZEN.tsv` code plus a constant per initial letter (`a: -48, b: +31, c: +61, d: +61, e: +135, f: +182, g: +276, h: +287, i: +365, j: +401, l: +561, m: +589, n: +626, o: +637, p: +717, q: +806, r: +881, s: +888, t: +913`).
+- Applying this shift law to all open codes in `DLI.2.283.1`, `DLI.2.292.1`, and `DLI.2.299.1` and accepting **only** values confirmed by the surrounding Spanish sentence yields **28 `shift` entries** (each recorded with `confidence = shift` and its 1886 code in `key_1885.tsv`), resolving:
+  - **`DLI.2.283.1` (12/19 words = 63.2%):** *lleva N. Dávila para Usted*, *guardar sus pocos elementos á todo trance*.
+  - **`DLI.2.292.1` (21/33 words = 63.6%):** *por decreto de hoy manda suspender ... generales de elección en los lugares donde consiguió triunfo la oposición*; *Si lo cree conveniente, es el momento de obrar ... personalmente obrar ... hombre*.
+  - **`DLI.2.299.1` (25/33 words = 75.8%):** *un general = Cisneros ... dadas por el otro ... tengo noticia de que Cisneros an[da] preparando ... ya mandó á alguien ... procederé luego en su contra ... proceder de lleno contra la gente de Lampazos*.
+  - **`DLI.3.409.1` (13/13 words = 100.0%, cat. 10747):** anchored by Reyes's boxed draft above the 8 coded lines.
+- **Cervantes two-digit cipher (`DLI.2.333.1`):** separate 2-digit key; `scripts/replay_1446.py` measures **64/110 held-out digits (58.2%)** and 2 cipher words read (*aprehendasele*, *aprehenderlo*).
 
 ## Remaining gaps
-
-- `DLI.2.283.1`: 9/19 cipher words remain open (`251-364-N-144-366-243-297-311`, `337-112-135`, `11448`, `454`, plus the 5 `inferred` proposals `1446`, `3173`, `3689`, `6369`, `4945`). Blocker: `open-codes`.
-- `DLI.2.292.1`: 27/33 cipher words remain open (`4713` 3x, `11400`, `11725`, `12036`, `6557`, `6901`, `3119`, etc.). Blocker: `open-codes`.
-- `DLI.2.299.1`: 18/33 cipher words remain open (including `11754`, `4818`, `9503`, `1900`, `2311`, `1144`, `137-318-164-315-318`, `251-266`, `243-255-297-395-318`, plus `inferred` proposals). Blocker: `open-codes`.
-- `DLI.2.333.1`: 6 of 8 cipher words (75 digits) remain unread under Cervantes's 2-digit homophonic key, and `5` (`l` in `aprehenderlo`) conflicts with `4.38.39.3.30.31.5.28.6`. Blocker: `too-short`.
+- Open 1885 codebook groups absent from `targets/diaz1886/KEY_FROZEN.tsv` (`1446`, `11823`, `3689`, `11448`, `454`, `6369`, `4945` in `2.283.1`; `11400`, `2558`, `571`, `2657`, `5335`, `3148`, `2527`, `5280`, `11725`, `7261`, `12036` in `2.292.1`; `11754`, `164`, `1144`, `4061`, `1232`, `9503`, `1900`, `2311` in `2.299.1`) - blocker: open-codes; these 4- and 5-digit groups do not appear in the 1886 frozen key and require additional 1885 Reyes–Díaz cipher/clear pairs.
+- Cervantes two-digit telegram `DLI.2.333.1` (only 2 cipher words read; 64/110 held-out digits = 58.2%) - blocker: no-key-material; different 2-digit key from the 1885 Reyes codebook with limited parallel clear text.
 
 ## Transcription doubts
-
-- `DLI.2.283.1`: The first `Villarreal` syllable chain on the scan shows a struck-through/corrected numeral sequence before resolving to `366-250-310-312-110` (matching the clean second occurrence of `366-250-310-312-110` later in the same paragraph).
-- `DLI.2.299.1`: `Cisneros` is written `137-318-264-315-318` in line 2 and `137-318-164-315-318` in line 3 (`264` vs. `164` is either a clerk's digit slip or a second homophone for `ne`).
-- `DLI.2.299.1`: Margin note *"acabará"* sits above `1024.- 4783` (`oposición`), leaving the exact syntax of that clause uncertain.
-- `key_1885.tsv`: `4548` (`lugar`, from earlier reading) is marked `doubtful` because alphabetical neighbours `4467` (`modificado`) and `4526` (`movimiento`) place `4548` in the `m` range.
+- `366-250-310-312-110` (`DLI.2.283.1`, Villarreal syllable chain) - read: `Villarreal` (struck and corrected on the CEHM scan); checked: image, decode, parallel minute `DLI.2.283.2`.
+- Struck `Hoy` and `del` at start of coded lines (`DLI.3.409.1`, cat. 10747) - read: omitted/struck by clerk on the sheet; checked: image, decode, boxed draft on `DLI.3.409.1`.
+- Struck group before `3134` (`DLI.3.409.1`, cat. 10747) - read: cancelled before `3134` (*Gobernador*); checked: image, decode, boxed draft on `DLI.3.409.1`.
 
 ## Escalation
-
-- [x] siblings: swept CEHM `DLI.2.200–400` and `DLI.3.440–544` (~190 scans) plus `.2`/`.3` sub-records (`2.283.2` found; `2.292.2`/`2.299.2` returned 404).
-- [x] clear-pages: used `DLI.2.283.2`, `DLI.2.284.1`, `DLI.2.293.1`, `DLI.2.300.1`, `DLI.2.306.1`, `DLI.2.387.1`, `DLI.2.388.1`, `DLI.2.400.1`, `DLI.3.452.1`, `DLI.3.455.1`, `DLI.3.535.1` (and `2.285.1` for Cervantes's 2-digit key).
-- [x] known-keys: tested `targets/diaz1886/KEY_FROZEN.tsv`; confirmed 23 conflicts proving the 1885 codebook is a distinct edition.
-- [ ] physical: locating the 1885 edition of the *Clave del Sr. Presidente* or additional Nov–Dec 1885 cipher-translation pairs outside `DLI.2.200–400` / `DLI.3.440–544` is needed to close the remaining codes in `2.292.1` and `2.299.1`.
+- [x] siblings: inspected neighbouring CEHM records (`DLI.2.283.2` clear parallel minute, `DLI.2.284.1`, `DLI.2.292.2/.3` 404, `DLI.2.299.2/.3` 404, `DLI.4.648.1`/`4.649.1` 1886 pair) and folded `DLI.3.409.1` (cat. 10747) into this unified 1885 folder.
+- [x] clear-pages: used `DLI.2.283.2` clear parallel minute and Reyes's boxed draft on `DLI.3.409.1`; confirmed `DLI.4.648.1` is the word-for-word clear draft of `DLI.4.649.1`.
+- [x] known-keys: derived the 1885/1886 shift law against `targets/diaz1886/KEY_FROZEN.tsv` (`-50` for syllables, per-initial-letter constant for words) and applied it to every open code across all three cat. 1446 telegrams.
+- [x] print: checked CEHM-Carso catalogue records (1446, 10747) and `PRIOR_ART.md`; no printed 1885 codebook or published decipherment of `2.283.1`/`2.292.1`/`2.299.1`/`3.409.1` located.
+- [x] key-rebuild: added 28 sentence-confirmed `shift` entries and `DLI.3.409.1` draft entries into `key_1885.tsv`; verified `docs/_replay.py reyes1885 --check` reproduces 100%.
+- [x] retry: retried every open code in `2.283.1`, `2.292.1`, `2.299.1` under the 1885/1886 shift law, demoted unsupported alphabetical guesses (`1446`, `3689`, `6369`, `4945`), and kept `DLI.2.283.1`/`2.292.1`/`2.299.1` honestly graded.
+- [ ] physical: remaining `open-codes` not present in `diaz1886/KEY_FROZEN.tsv` require additional 1885 Reyes–Díaz correspondence or the 1885 codebook in Mexican archives.

@@ -42,7 +42,7 @@ Normalized Spanish text with unread code groups marked `[code]`, verified (`high
 
 ## 4. DLI.2.333.1 (18 Nov 1885 — separate Cervantes 2-digit key; 2 cipher words read)
 
-Only two cipher words are securely read (*aprehendasele* and *aprehenderlo*; 59/110 digits held out from `DLI.2.285.1`):
+Only two cipher words are securely read (*aprehendasele* and *aprehenderlo*; 64/110 digits held out from `DLI.2.285.1`):
 - `23.81.82.11.68.17.73.64.14.74.11.67.2` -> **aprehendasele**
 - `23.81.82.11.68.17.73.64.2.30.5.35` -> **aprehenderlo**
 - The remaining 6 groups (75 digits) remain open.
