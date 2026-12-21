@@ -1,8 +1,38 @@
 # aubeterre1584 — d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68v-70r (catalogue 11373)
 
-**Read in part (about 71% of words by sense, 64% strict). Not validated: the single held-out test did not reach its margin.**
+**Decoded, not read. The letter was deciphered at the time: f. 69r of the same volume is the decipherment of the cipher
+of f. 68v and f. 70r (found on 21 Dec 2026; the first version of this folder had taken f. 69r for clear text).
+Two pre-registered held-out tests, neither validated (v2: score 0.612 against best shuffled key 0.330, z 7.96).**
 
-## Credit
+## Update of 21 Dec 2026 (second session)
+
+1. **Decipherment of the time on f. 69r.** It runs "De Monsieur le prince de Condé, et ne part d'auprès de luy, ou je
+   pourrois a l'advanture bien trouver moyen de l'attraper. Mais non pas sans me randre le plus fort dans la ville de
+   St Jehan ... Mais je doubte que le Roy le trouvast bon / honnorés moy tant Monsieur que de me randre esclaircy de
+   sa volonté, car pour mourir je ne vouldrois chose qui luy desplust." (texts/contemporary_f69r.txt; aligned line by
+   line with our decode in texts/reading.md). The earlier "not deciphered elsewhere" and "f. 69r is clear text" were
+   wrong: corrected in profile.json (prior_solution: in archive).
+2. **Signs settled from it** (key.tsv, source "f. 69r", added after both tests, never measured): large open 9 (G9) = b
+   ("bien"), c = n, UU = pou ("pourrois"), M = le, X8 = ville, XX = l ("volontiers", "volonté"), 7z = prince
+   ("prince de C[ondé]"). Still open: B8 (blot in "chose", f. 70r), 7zE and EQ (closing f. 70r, no counterpart), a and
+   the sign before it ("car pour"), a 4-shape standing for "Mais" (f. 68v ll. 8 and 17), f in "bon" (l. 18). l. 18 is
+   "que le Roy le trouvast bon".
+3. **Held-out test v2** on the sister letter BnF fr. 15566 f. 74v (Gallica btv1b9063929g, view 86; deciphered
+   interlinearly at the time, same cipher per Tomokiyo). Plan written and stamped before any of its cipher was
+   transcribed (local PREREG-B, freetsa 00:43:34 Z). Shapes transcribed blind by **Claude Fable 5.2 through the API**
+   (strips with the period glosses masked, LABELS.md only, no key); reference = the period glosses, read by Claude Opus
+   5.5 before decoding; key_v1 unchanged. Manifest 2860ec40... stamped (freetsa 00:54:02 Z), one run:
+   **char 0.612; 200 shuffled keys best 0.330, mean 0.205; z 7.96; 0/200 at or above -> NOT VALIDATED (bar 0.85).**
+   The key is far from random on a letter it was not built from, but the pre-set bar was not met: one long glossed
+   group could not be read in the reference, a barred x stands for "roy" (a code missing from key_v1), and about a
+   third of the shapes were given at medium or low confidence. texts/f74v_sister.md shows the decode next to the glosses.
+4. **Second transcription of f. 68v/70r** by Claude Fable 5.2 (same run, shapes only): it agrees with the first on
+   most signs; it reads the large 9 of l. 7 apart from the small 9 (hence G9), sees on l. 18 two barred x's where the
+   first read TZ (the "Roy" of f. 69r, as on f. 74v), and differs on f. 70r l. 3 (4S a / TZ a before "mourir").
+   Its table is kept with the run (not in this folder).
+
+## Credit (unchanged, plus the secretary of f. 69r)
+
 
 The key is **Satoshi Tomokiyo's reconstruction "Aubeterre's Cipher"** (Cryptiana, *French ciphers during the reigns of
 Charles IX and Henry III*, https://cryptiana.web.fc2.com/code/henryiii.htm), rebuilt by him from the interlined

@@ -1,31 +1,38 @@
-# d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68r-70r: reading of the cipher passages (read in part)
+# d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68r-70r: the cipher passages, decoded and aligned with the decipherment of the time
 
 Images: Source gallica.bnf.fr / BnF (ark btv1b9063927n, views 75-77). Key: S. Tomokiyo's "Aubeterre's Cipher"
-(Cryptiana), with the additions listed in ../key.tsv. Marks: {word} probable, [?] unresolved. Clear text of the
-letter is in round brackets, for context only; it is not part of the reading.
+(Cryptiana) with the additions of ../key.tsv. **The text is the decipherment of the time on f. 69r**
+(contemporary_f69r.txt), found on 21 Dec 2026 after the first version of this folder: the cipher of f. 68v and f. 70r
+is rendered there in full. Below, each line gives the decode of the signs (decode.txt) and the words of f. 69r it
+stands for. Clear words of the letter are in round brackets. This is a mechanical decode shown for checking
+("decoded, not read"): no reader other than the author has read it.
 
-## f. 68v (development lines)
+## f. 68v
+| line | decode (key.tsv) | f. 69r |
+|---|---|---|
+| 4 | de mon‹?›sieur le | De Monsieur le |
+| 5 | prince c · et · ne part d'aupr | prince de Condé, et ne part d'aupr- |
+| 6 | es de luy ou ie pourois | -ès de luy, ou je pourrois |
+| 7 | (a l'auanture) bien trouuer m | a l'advanture bien trouver m- |
+| 8 | oyen de l'attraper a | -oyen de l'attraper. Mais (the last sign, read 4 = a, stands for "Mais") |
+| 9 | non pas sans · me rand | non pas sans me rand- |
+| 10 | re le plus fort · dans la | -re le plus fort dans la |
+| 11 | ville de · u sainct ian | ville de St Jehan (one sign, H, before "sainct" has no counterpart) |
+| 12 | (a quoy) ie me metrois m | a quoy je me mectrois |
+| 13 | tuou lontiers ande | volontiers, sy debvois je … (the first signs do not give "vo-"; see NOTES) |
+| 14 | ueir de paruenir it | … parvenir |
+| 15 | (m'au seroit) presques aseu | de m'au seroi(?) presques asseu[ré] (period glosses over these signs) |
+| 16 | (auparauant) urer ile | … (struck passage; period glosses) |
+| 17 | ni faillrr fe doute y ‹?› | le ny faillir. Mais je doubte |
+| 18 | a le t le ttrocutst ‹f› ln | que le Roy le trouvast bon (period words; several signs here are read differently by the second transcription, NOTES) |
 
-(... toutesfoys je l'ay faict condamner d'avoir la teste tranchée ; il faict son bouclier et)
-de monsieur le {Prince} et ne part d'auprès de luy, ou je [?]rois.
+## f. 70r
+| decode (key.tsv) | f. 69r |
+|---|---|
+| (honnorés moy tant monsieur :) de me m randre esclaircy de sa uoulonte t ‹a› mourir ie ne uouldrois · cr ‹B8› use a luy despleut ‹EQ› ‹7zE› | honnorés moy tant Monsieur que de me randre esclaircy de sa volonté, car pour mourir je ne vouldrois chose qui luy desplust. |
 
-(à l'aventure) [?] je [?] trouver moyen de l'attrapera, non pas sans me randre [?] plus fort dans la {ville} de [?] Sainct Jean.
-
-(à quoy) je me metrois [?] {volontiers} sans [?] de parvenir [?] presques [?].
-
-(m'au seroit ... auparavant) [?] [?] ni {faillir} [?] doute [?].
-
-[?] [?] [?] [?]
-
-## f. 70r (held-out lines, decoded only after the single measurement)
-
-(honnorés moy tant monsieur :) de me {randre} esclaircy de sa {voulonté} et [?] mourir ; je ne vouldrois [?] à luy desplût [?].
-
-## English (sense of the read parts)
-
-f. 68v: "... and [he makes his shield] of Monsieur the Prince, and does not leave his side ... [I will try to] find a
-way to catch him, not without making myself stronger in the town of Saint-Jean [d'Angély] ... to which I would
-willingly set myself ... to succeed ... nor fail ..."
-
-f. 70r: "... do me the honour, Monsieur, of having me informed of his will, and [?] die; I
-would not wish [anything] that might displease him."
+## English (from the decipherment of the time)
+"[He makes his shield] of Monsieur the Prince of Condé and never leaves his side, where I might by chance well find a
+way to catch him, but not without making myself the stronger in the town of Saint-Jean [d'Angély], which I would
+gladly undertake, if I should succeed ... nearly sure not to fail. But I doubt the King would approve. Do me the
+honour, Monsieur, of letting me know his will, for I would not, to die for it, do anything that displeased him."

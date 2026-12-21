@@ -2,6 +2,8 @@
 # Columns: shape label <TAB> value <TAB> source. Labels are described in ../LABELS.md.
 # Source "Tomokiyo" = S. Tomokiyo's reconstructed table "Aubeterre's Cipher" (Cryptiana, henryiii.htm, from BnF fr. 15567 f. 71).
 # Source "DEV" = established on f. 68v only (contemporary interlinear glosses on ll. 15-17, or reading by sense). Nothing from f. 70r.
+# Source "f. 69r" (added 21 Dec 2026, AFTER both held-out tests): the decipherment of the time on f. 69r of the same volume, which
+# renders the cipher of f. 68v and f. 70r in full (texts/contemporary_f69r.txt). These values were not in key_v1 and were never measured.
 OS	a	Tomokiyo (a, 1st form)
 CA	a	Tomokiyo (a, caret)
 4	a	Tomokiyo (a, 4-form)
@@ -43,3 +45,10 @@ NUL		Tomokiyo (null)
 BAR		DEV: vertical stroke between words, read as a null
 LA	la	Tomokiyo (la)
 Z	il	Tomokiyo (il)
+G9	b	f. 69r 'bien' (f. 68v l. 7, large open 9 = Tomokiyo's b drawn as g; the small 9 stays y)
+c	n	f. 69r 'bien' (f. 68v l. 7)
+UU	pou	f. 69r 'pourrois' (f. 68v l. 6: UU-r-o-i-s); one occurrence
+M	le	f. 69r 'me randre le plus fort' (f. 68v l. 10) and 'le Roy le trouvast' (l. 18, twice)
+X8	ville	f. 69r 'dans la ville de St Jehan' (f. 68v l. 11); the blotted sign of f. 70r l. 4 is labelled B8 apart
+XX	l	f. 69r 'volontiers' (f. 68v l. 13) and 'volonté' (f. 70r l. 3)
+7z	prince	f. 69r 'prince de Condé' (f. 68v l. 5: 7z CB = 'prince de C[ondé]'); the 7z-like sign closing f. 70r is labelled 7zE apart (no counterpart: null or closing mark)

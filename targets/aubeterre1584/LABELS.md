@@ -30,3 +30,10 @@ source. Labels follow S. Tomokiyo's table "Aubeterre's Cipher" (Cryptiana, henry
 | c | small open c | M | M with a hooked first stroke |
 | a | small cursive a | EQ | double bar = |
 | f | f | ? | blot or illegible |
+
+Added 21 Dec 2026 (after the decipherment of the time on f. 69r was found):
+
+| label | shape | label | shape |
+|---|---|---|---|
+| G9 | large open 9 (Tomokiyo's b drawn as g), f. 68v l. 7 | B8 | blotted 8-like sign, f. 70r l. 4 (in "chose"), unread |
+| 7zE | 7z-like sign closing f. 70r after EQ (no counterpart in f. 69r) | | |
