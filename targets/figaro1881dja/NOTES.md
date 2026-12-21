@@ -63,3 +63,13 @@ af658936c7b228f27a0b6b5abe377524093ac3ba3758809ba5ee24cb3b8e21c9  18820405.jpg
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+### Catalogue 5565 (1880-03-22, added to `notices/5565/`)
+- Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1880/18800322.jpg` (`SHA-256: 275406f034619298fd2e8ce4f229973ab1615dd2fb7892ff6d9476184226e7ea`; BnF Gallica `https://gallica.bnf.fr/ark:/12148/cb34355551z/date18800322`).
+- Extends `DJA` table with `6, = f` (attested twice: `6, n 5 2` = *fait*, `6, 8 6` = *fou*); 11 of 12 words exact, 1 marked abbreviation (`9` = `b` → `[bien]`).
+- Transcription doubt: `9` (5565 w3, `b`) - read: `[bien]`; checked: image, decode (single-letter abbreviation `b` for *bien*).
+
+### Comparison notice outside the reading claim
+- **Catalogue 6171** (`1883-03-27`, DJA family): filed under `comparisons/6171/` (6 marked expansions/slips, exceeding the short-text 2-hole rule).
+- Crop: `https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830327.jpg` (`SHA-256: 975c8c0f5ccba82f665bd71632b6d01b7a629a011c439aae55af993b550ed4d1`).
+- Reading: *[Partirai] sans [trêve] mardi [N][D][H] mille [baisers].*
