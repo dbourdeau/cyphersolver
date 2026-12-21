@@ -19,10 +19,6 @@ Copied by Patrick Forbes (1730s) with the ciphered passages on ff.157-168. Image
 Digits with no mark = n/o/p; with one dot = r/s; with colon = t/u/y.
 
 ## Words: Latin-script letters with dots, colons, bars (partial; check image)
-
-Superseded in part (20 Dec 2026): where these first-pass lines differ from the section "Word list values re-read on
-full-resolution crops" below (the h, n, w, C and hooked-T families, can, more, the endings), that section holds.
-
 A. again  A̲ also  A agree  A: all  Ȧ any  Ä answer  .A and  :a at  a. as  b. battel  b: be  :b by  ḃ because
 C. convoy  :ƌ demaundes  d do  :d doubt  d. doth  e̅ ever  e. English  f for  :f favour  F: from  G̈ great  g give
 h he  ḣ here  h. had  ḣ him  hath  h have  .h house  1 it  i if  .i in  i: is  -ing = da  l letter  l. last  :l Lord
@@ -41,8 +37,7 @@ whom  woman  you  your Majestie  your  yet  young.  Also: Ÿ come, :ſ captain, 
 
 ## Nulls ("Nothings")
 Garnesy, London, Lyn, Boston, Poole, Dover, Hastings, and, bycause, don, for, yf, hul, Calais, Jersey, Andwerpe,
-Lyn, Sandwich, Dunkirke, by, do. Clear words in the passages are these nulls. "enos", at the top of the key near the
-nulls, is not a null: it is the code for Ambassador (gloss in the margin of the 20 Nov 1564 letter; NOTES.md).
+Lyn, Sandwich, Dunkirke, by, do (and "enos" = none?). Clear words in the passages are these nulls.
 
 ## Word list values re-read on full-resolution crops (20 Dec 2026)
 

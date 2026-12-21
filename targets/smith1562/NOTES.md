@@ -2,11 +2,6 @@
 
 Status: read in part, open avenues
 
-20 Dec 2026 (maintainer decisions below): strict count 1788 of 1865 cipher words over the twenty counted letters
-(0.959). Eleven read (nos. 09 and 13 under the short-text floor), nine read in part (84.4% to 94.4%: nos. 08, 11, 12,
-14, 15, 16, 17, 21, 22), three decoded, not read and out of the count (07, 10, 23). The overall figure passes 95%, but
-nine counted letters are under the bar and three are not read, so the class stays read in part.
-
 22 Oct 2026, reading audit (George Lasry's test: can sentences be built and translated?): **read in part** (was
 "read"). Six letters build English sentences: no. 02 (27 Jan 1562/3, decipher_A Letter 1, with Forbes's print),
 no. 07 (25 Jan 1563/4, Letter 4), no. 10 (Avignon 4 Oct 1564, decipher_C), nos. 12 and 14 (Arles 20 and 24 Nov 1564,
@@ -62,7 +57,7 @@ Dunkirke, by, do. The clear English place names in the passages are these nulls.
 | R9250 | 159-60 | to Cecil, "22 Mar 1566/7" = 22 Mar 1565/6 | ~12/27 | CSP F. 8 no. 208 |
 | R9250 | 160 | to Cecil, 29 Apr 1566 | all 5 | CSP F. 8 no. 327 |
 | R9236 | 140 | to Cecil, 15 Oct 1562 | all 6 ("break with you and to make war", hostages, Rollet and Vyllemort) | Forbes ii 119 |
-| R9236 | 140 | to Cecil, 20 Oct 1562 | all 4 (Newhaven not so strong; "a garden of chamillion upon the hill on this side") | Forbes ii 122-123 (cipher passage on 123); CSP F. 5 no. 880 |
+| R9236 | 140 | to Cecil, 20 Oct 1562 | all 4 (Newhaven not so strong; "a garden of chamillion upon the hill on this side") | Forbes ii 122; CSP F. 5 no. 880 |
 | R9236 | 140 | to Cecil, 15/17 Dec 1562 | all 6 ("to trust no Frenchman of what religion soever he be") | Forbes ii 238 |
 | R9236 | 140 | to the Queen, 4 Nov 1563 | all (Montaigne's carte of La Rochelle, letters to my Lord Robert and Mr Secretarie) | CSP F. 6 no. 1366 |
 | R9236 | 140 | advertisements from France, 31 Jan 1562/3 | (2) the queen of Navarre; rest fragments | not found in Forbes or CSP F. 6 |
@@ -93,7 +88,7 @@ R9236 (catalogue 94, added 21 Sept 2026): readings in decipher_E.md. New variant
 
 ## Open
 - 12 Mar 1562/3 not transcribed (it is in Forbes); 7 Mar 1562/3 half; the 1566 letter half.
-- Unread code signs: ẓ, ï, C·, F̄. Where the dot does not settle a dotted word sign (the hooked-T and h families), the word counts as a hole.
+- Unread code signs: ẓ, ï, C·, F̄; the hooked-T family (here/his/they/this/thing) is read from context.
 - Marseilles (5): the key has ⊙ as Calais where CSP has Dieppe.
 
 ## Verification 3, 23 Oct 2026: nos. 02, 07, 10, 12, 14
@@ -165,7 +160,6 @@ marked read was recounted by hand:
 
 Nos. 01, 03-06, 08, 09, 11, 13, 15-20 and 22 were closed on 22 Oct 2026 (batch b03, read); nos. 08, 11, 13, 16, 17, 21 and 22 are read in part since the cipher-word recount of 16 Nov 2026. What stays open:
 
-- no. 15 (read in part since 20 Dec 2026, 38 of 45, 0.844): four unread signs and [?posts], [?land], [?sea] - blocker: no-key-material (as below)
 - single unread signs in nos. 08, 11, 15, 16, 17, 18 - blocker: no-key-material; the signs (08: (2), (11), ẓ, ï;
   11: m̄10., the underlined sign in (5); 15: ʒ:, P̄, Γ̈⊓, Ꮚbo, ξ̣; 16: first five signs of (1); 17: ξ, ꝏ̇, the sign
   before Lennox, ωLξ⊓4:, ċ; 18: T̈ ċ) are not on the key sheet R9261 and occur once each, and the clear text of these
@@ -173,7 +167,6 @@ Nos. 01, 03-06, 08, 09, 11, 13, 15-20 and 22 were closed on 22 Oct 2026 (batch b
 - words partly carried or supplied in nos. 08, 11, 13, 16, 17, 21 and 22 ([?some], [?he], [?Dieppe], [?sea], [bear], [?there], [the], Spain['s], [?do], [?sent], treason[?], their trust [?] and others; listed in the 16 Nov 2026 section) - blocker: no-key-material; the signs give only part of the word or a value the key does not confirm, and the clear text of these letters (SP 70 originals) is not in print (CSP Foreign gives summaries only; for no. 21 Forbes prints the text, which fits the words but does not fix the signs)
 - no. 23 (advertisements from France, 31 Jan 1562/3, R9236 f. 140) decoded, not read - blocker: too-short; no clear or
   printed text (not in Forbes, not found in CSP Foreign vi), and its unknown signs (ſ., ξ̤, L8T̈, ξ‡⊓2ξ) occur once
-- no. 08: 114 of 126 (0.905, the tool's count; 20 Dec 2026) - blocker: no-key-material (the holes listed above)
 - nos. 07 and 10 decoded, not read (v3 check 23 Oct 2026: 0.4; 0.345 by run) - blocker: needs-physical-access; the originals in TNA SP 70 carry the contemporary decipherment ('portions in cipher deciphered', CSP Foreign vii 103, 714); Forbes copied the cipher only; State Papers Online not reached
 - no. 07: no07_reading.md leaves out signed stretches of the 19-line block (20 Dec 2026: line 5 'and though [Ꞇ̣] doth', line 6 'you be glad to a[c]count[?]'), so its measured 89 of 107 (0.832) overstates - blocker: workable; a full sign-by-sign transcription with the fuller key list (KEY.md, 20 Dec 2026) is still to do, besides the SP 70 original
 - no. 10: 258 of 314 words carried (0.822) but the runs do not build sentences - blocker: workable; re-read the hooked-T and h code signs against the key list of 20 Dec 2026
@@ -220,37 +213,3 @@ counted letters (0.960); after: 1747 of 1817 (0.961). fraction_read 0.78 (passag
   workable. The page now has an "Open avenues" section. The documents under 95% (08, 11, 12, 14, 16, 17, 21, 22)
   keep their holes. Sources needing a browser: none tried this session; DECODE images and the CSP pages were
   already in the main checkout (targets/smith1562/decode/, csp/).
-
-Coordinator decisions, applied by the swarm session smith2 (Claude Opus 5.5), branch swarm/smith2. README Conventions
-leave out only documents that decode but do not build sentences. Strict count before: 1747 of 1817 (0.961, nos. 09
-and 15 out); after: 1788 of 1865 (0.959).
-
-- (a) No. 15 (Narbonne, 7 Jan 1564/5) carries reading_review grade B (builds sentences). It had been kept decoded,
-  not read on a clean-sentence score (0.50), which README says cannot be the verdict. Counted: read in part, 45
-  cipher words, 7 holes (four […], [?posts], [?land], [?sea]), 38 of 45 (0.844), v10_relabel.measure_detail.
-- (b) No. 09 (3 Sep 1564, two names) has no rule to leave it out: counted under the short-text floor, 3 cipher words
-  (measure_text: Nanion Cocborne, Villeros), 0 holes, read (floor_used).
-  The reading check (docs/_texts.reading_problems) asks a reading_review A or B of every entry counted as read, so
-  no. 09 carries grade B (20 Dec 2026) with a note that two names are not a sentence and the grade carries this
-  decision; a reader who holds that names cannot be graded should set it back to "not prose" (the count would lose
-  3 words, 1785 of 1862, 0.959).
-- (c) No. 07 stays decoded, not read and out of the count: its reading omits stretches of cipher, so it cannot be
-  measured. This is a project choice, not a rule.
-- (d) No. 10: no reading_review grade of its own (the target-level review of 22 Oct 2026 in
-  research/reading_audit/reviews.json is grade C), and the v3 check of 23 Oct 2026 found its runs do not build
-  sentences without the calendar. So it decodes but does not build sentences: left out, as README says. (Measured as
-  written, 258 of 314, 0.822.)
-- (e) No. 08: one figure, the tool's count, 126 cipher words, 12 holes, 114 of 126 (0.905), in profile, NOTES and page;
-  the hand count of 16 Nov (114 of 125, 0.912) is retired.
-- Open-avenues tier re-checked: 95.9% overall (over 80%), lowest counted letter no. 15 at 84.4% (none under 60%), key
-  R9261 outside the texts, workable gaps on nos. 07 and 10 unchanged. The overall share passes 95%, but the bar is
-  per document (nine counted letters under 95%) and three letters are not read: class read in part, status
-  unchanged.
-- Letters now: read 11 (01-06, 09, 13, 18, 19, 20; 09 and 13 by the floor), read in part 9 (08, 11, 12, 14, 15, 16,
-  17, 21, 22), decoded, not read 3 (07, 10, 23).
-- No. 20's Forbes page: the OCR (forbes2.txt in the main checkout) has the letter of 20 Oct 1562 begin on ii 122 and
-  the cipher passage ("a garden of chamillion upon the hill") on ii 123; profile, NOTES and page now say ii 122-123.
-- KEY.md: "enos" corrected to a code (Ambassador), not a null; the summary lines of the word list marked superseded by
-  the 20 Dec 2026 section where they differ.
-- docs/reveal/smith1562.json made by hand from decipher_D.md D6 line 1 (Arles, 24 Nov 1564: "The Cardinal of Lorraine
-  and the Prince of Condé have had conferens and"), values as in the reading.
