@@ -79,3 +79,10 @@ e6c7eeeaec3fc68f4dc8f1be49210735870ce3ac2c575cbffe2c3e3c3f0b12d2  18771020-VTA.j
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Added notices (`notices/5626`, `5631`, `5632`, `5637`, `5643`, `5803`)
+- Consolidated six additional V. T. A. / Valentin notices into `notices/<id>/` (no `crops/` republished; Didier Müller crops linked in `profile.json`; prior readings by Daniel Navarro Leiva and Reinhard).
+- **`5631` (1877-10-03):** `yxlzyt48` decodes to `PORKPISE` under the published table (`z = k`, Navarro Leiva; Reinhard has `'Porpoise?'`); `o4t4s` (`csish`) read `[I wish]` is a conjecture; 41 cipher words (42 including `I wish` split).
+- **`5632` (1877-10-04) & `5637` (1877-10-17):** All bracketed words are legible compositor/encoder slips read with marked corrections (not `illegible`); `yvd4t8el3` (`plusievrs`) counted consistently as a marked slip.
+- **`5643` (1877-12-07):** The encoder systematically writes the second `L` of a double `LL` as `l` (`alr`, `wilr`, `telr`, `littre`); declared here as a single habit of this notice rather than illegible text.
+- **`5803` (1879-01-14, Valentin):** Uses `u = k` (`VTA-1877-6nov`) and `a = s`, so `THANKS` and `TIDINGS` decode exact; only `TOUND`, `TRHEE`, and `WEDNESCAY` are compositor slips.
