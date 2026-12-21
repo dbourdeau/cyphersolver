@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "valliere1767",
- "title": "Vallière to Praslin, Algiers, 30 Dec 1767 (AN AE/B/I/133 ff. 119r-135r, catalogue 540): the consular code of sartine1775, decoded, not read (80.2% of cipher words sure)",
+ "title": "Vallière to Praslin, Algiers, 30 Dec 1767 (AN AE/B/I/133 ff. 119r-135r, catalogue 540): the consular code of sartine1775, decoded, not read (79.9% of cipher words sure)",
  "documents": [
   {
    "id": "an-aebi133-f119-135",
@@ -111,7 +111,7 @@
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "Blind re-transcription and independent reading of the 169 doubtful lines by Claude Fable 5.2 through the API (no word, no status of ours shown; key values only after its transcription was fixed). Rule fixed before the count: a probable word becomes sure when Fable reads the same codes with high confidence AND reads the same word from them. 115 words pass; 2 more (démontrer, montré) depended only on 170 = mon, now witnessed independently (PR #2907). Sure 1,303 of 1,624 cipher words (80.2%); sure + probable 95.8%.",
+   "what": "Blind re-transcription and independent reading of the 169 doubtful lines by Claude Fable 5.2 through the API (no word, no status of ours shown; key values only after its transcription was fixed). Rule fixed before the count: a probable word becomes sure when Fable reads the same codes with high confidence AND reads the same word from them. 115 words pass; 2 more (démontrer, montré) depended only on 170 = mon, now witnessed independently (PR #2907). Sure 1,302 of 1,629 cipher words (79.9%, recount after review); sure + probable 95.4%.",
    "result": "partial"
   }
  ],
@@ -129,6 +129,11 @@
     "item": "36 unresolved words (codes 97, 630, 300, 555, 116, 561, 120, 442, 452, 392, 534, 579, 453, 391, 354, 92, 115, 485)",
     "blocker": "open-codes",
     "detail": "Codes absent from both keys, one or two occurrences each; sense guessed in words.tsv, no value fixed."
+   },
+   {
+    "item": "5 Q words (quelque, rien, pût, d'oublier, intérêt) and the group 2529",
+    "blocker": "illegible",
+    "detail": "Code groups still marked '?' after review plate 53-alger; 2529 is a four-digit number of livres with no key value."
    },
    {
     "item": "252 probable words",
@@ -149,7 +154,7 @@
     "reading": "texts/reading_fr.md",
     "language": "fr",
     "state": "decoded, not read",
-    "note": "Cipher words: 1,624; sure 1,303 (80.2%), probable 252 (15.5%), restored 33 (2.0%), unresolved 36 (2.2%). Decoded and read by its author only; marked decoded, not read until a reviewer records a reading_review (Daniel Bourdeau, #2819).",
+    "note": "Cipher words: 1,629; sure 1,302 (79.9%), probable 252 (15.5%), restored 33 (2.0%), unresolved 36 (2.2%), Q 5 (0.3%: group still marked '?' after review plate 53-alger), group 2529 not resolved 1 (0.1%). Decoded and read by its author only; marked decoded, not read until a reviewer records a reading_review (Daniel Bourdeau, #2819).",
     "summary": "Vallière reports the long negotiation with the dey of Algiers over the new form of the French Admiralty passports (congés), the secret donatives it cost, the English precedent of Cleveland and the English passports, and the rumour of a truce between Spain and Morocco."
    }
   ],
@@ -170,8 +175,12 @@
     "role": "solution",
     "date": "2026-12-21",
     "note": "transcription, first key, merge and reading (Claude Opus 5.5 agents for Brice Dudout); blind re-transcription and re-reading of the doubtful lines by Claude Fable 5.2 through the API"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher"
    }
   ],
-  "notes": "Decoded, not read (Daniel Bourdeau, #2819: 'attempted, open' or 'decoded, not read'). 80.2% of cipher words sure by the count in words.tsv; not solved."
+  "notes": "Decoded, not read (Daniel Bourdeau, #2819: 'attempted, open' or 'decoded, not read'). 79.9% of cipher words sure by the recount of 21 Dec 2026 in words.tsv (1,302 of 1,629; Q and 2529 counted as gaps); not solved."
  }
 }
