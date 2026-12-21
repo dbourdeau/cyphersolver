@@ -133,6 +133,29 @@ def main():
         ln_obj = doc.get("length", {})
         if ln_obj.get("tokens") != len(toks) or ln_obj.get("distinct") != len(set(toks)):
             errors.append(f"Length mismatch on {did}: profile=({ln_obj.get('tokens')},{ln_obj.get('distinct')}) vs transcription=({len(toks)},{len(set(toks))})")
+    doc_read_map = {d["id"]: d.get("read") for d in prof.get("documents", [])}
+    for t in (prof.get("outcome") or {}).get("texts", []):
+        did = t["doc"]
+        if "counted as read" in t.get("note", "").lower():
+            errors.append(f"outcome.texts[{did}].note still contains 'counted as read'")
+        rtxt = re.sub(r"<!--.*?-->", "", (HERE / "readings" / f"{did}.md").read_text(encoding="utf-8"), flags=re.S)
+        spans = re.findall(r"⟦(.*?)⟧", rtxt, flags=re.S)
+        cw = hl = 0
+        for sp in spans:
+            depth = 0
+            for raw_w in sp.split():
+                has_br = ("[" in raw_w) or ("]" in raw_w) or (depth > 0)
+                depth += raw_w.count("[") - raw_w.count("]")
+                depth = max(0, depth)
+                has_pl = "{+" in raw_w
+                if re.search(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9\[\]\.]", raw_w):
+                    cw += 1
+                    if has_br or has_pl:
+                        hl += 1
+        rs = round((cw - hl) / cw, 4) if cw else 0.0
+        st = "read" if rs >= 0.95 else "read in part"
+        if (t.get("cipher_words"), t.get("holes"), t.get("read_share"), t.get("state"), doc_read_map.get(did)) != (cw, hl, rs, st, st):
+            errors.append(f"Hole recount mismatch on {did}: profile={(t.get('cipher_words'), t.get('holes'), t.get('read_share'), t.get('state'), doc_read_map.get(did))} vs readings={(cw, hl, rs, st, st)}")
 
     # 6. Verify RESULT_v1.json verdict
     res_p = HERE / "verification" / "RESULT_v1.json"
