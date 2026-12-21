@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5305 · class C · priority 4.4 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5305 · class C · priority 4.4 · attempted, open</p>
   <h1>Julian Pauncefote to Lord Stanley, cipher telegram of 13 April 1890</h1>
   <p class="sub">The separately dated recorder and filled-out telegraph form establish the scope of the message.</p>
   <dl class="facts">
@@ -91,8 +91,10 @@ THE CIPHER
     - Jeff Fedor’s archival comparison: https://undeciphered.ca/ciphers/pauncefote-stanley-1890-apr13/
 
 WHAT IS KNOWN
-  Status: Ciphertext survives in a public scan. Checks of the recorder and neighboring telegrams found no matched plaintext.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 20 Dec 2026): prinz-ai (issue #2747, 18-19 Dec 2026, with GPT-6.3 Astra) identifies the English office copy in the same file: frame 20, 'No 202', paper 481, a small '24' at the top left, 'Sir J. Pauncefote to Lord Stanley of Preston (Telegram) 13th April 1890', heading 'PARAPHRASE' struck through; the '24' ties it to item 24 of the schedule on frame 1478 ('24. Sir J. Pauncefote to Lord Stanley, Cypher 13 April 1890'). Checked on frames 20, 24 and 1478 by the round-18 review: 120 figures, 30 groups of four, all distinct, the doubtful figure at digit 97. The substance is known from this contemporary paraphrase. The code itself is decoded only in part: he proposes 3067 = Your telegram, 4681 = today, 4150 = Government, 2966 = of (from other wires of the file) and, conditionally, 767 = in; 25 of 30 groups open. His own dated publication: prinz-ai/historical-ciphers commit 1d9c868, 18 Dec 2026 (no licence, so linked, not copied).
+  Still open: The code book (a Foreign Office code of 1889-90) and the 25 open groups; Bering Sea wires in FO 5 and the Sessional Papers as comparison texts. Owed by him: a licence or a pull request into targets/pauncefote1890/ for the tables and scripts he wants kept (asked).
+  History and prior art: Ciphertext survives in a public scan. Checks of the recorder and neighboring telegrams found no matched plaintext.
+  Outcome so far: attempted, open: plaintext known from the contemporary office paraphrase (frame 20, no. 202; prinz-ai, issue #2747); code decoded in part, 4 of 30 groups proposed
   Check first: Compare the opposite legation files and British Foreign Office telegram registers. Test any candidate key against independent messages before using it here.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
 
@@ -159,10 +161,10 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The form begins 30674 68155 68304 91387 and ends 38239 11253. Its 120-figure check corroborates the group count. The recorder heading reverses the route, while the telegram itself supplies addressee and signature. (https://image-uab.canadiana.ca/iiif/2/69429%2Fc0kh0dw5d99n/full/!1500,1500/0/default.jpg; checked 2026-12-08 by dbourdeau with Codex) <a href="https://image-uab.canadiana.ca/iiif/2/69429%2Fc0kh0dw5d99n/full/!1500,1500/0/default.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> prinz-ai (issue #2747, 18-19 Dec 2026, with GPT-6.3 Astra) identifies the English office copy in the same file: frame 20, 'No 202', paper 481, a small '24' at the top left, 'Sir J. Pauncefote to Lord Stanley of Preston (Telegram) 13th April 1890', heading 'PARAPHRASE' struck through; the '24' ties it to item 24 of the schedule on frame 1478 ('24. Sir J. Pauncefote to Lord Stanley, Cypher 13 April 1890'). Checked on frames 20, 24 and 1478 by the round-18 review: 120 figures, 30 groups of four, all distinct, the doubtful figure at digit 97. The substance is known from this contemporary paraphrase. The code itself is decoded only in part: he proposes 3067 = Your telegram, 4681 = today, 4150 = Government, 2966 = of (from other wires of the file) and, conditionally, 767 = in; 25 of 30 groups open. His own dated publication: prinz-ai/historical-ciphers commit 1d9c868, 18 Dec 2026 (no licence, so linked, not copied).</p><p class="ko"><i class="o">open</i> The code book (a Foreign Office code of 1889-90) and the 25 open groups; Bering Sea wires in FO 5 and the Sessional Papers as comparison texts. Owed by him: a licence or a pull request into targets/pauncefote1890/ for the tables and scripts he wants kept (asked).</p>
 
-
-<p><b>Status and prior art.</b> Ciphertext survives in a public scan. Checks of the recorder and neighboring telegrams found no matched plaintext.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Ciphertext survives in a public scan. Checks of the recorder and neighboring telegrams found no matched plaintext.</p>
+<p><b>Outcome so far.</b> attempted, open: plaintext known from the contemporary office paraphrase (frame 20, no. 202; prinz-ai, issue #2747); code decoded in part, 4 of 30 groups proposed</p>
 <p><b>Check first.</b> Compare the opposite legation files and British Foreign Office telegram registers. Test any candidate key against independent messages before using it here.</p>
 
 
@@ -187,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=714478f5"></script>
+<script src="catalogue-data.js?v=5917051b"></script>
 <script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>
