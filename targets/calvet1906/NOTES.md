@@ -1,6 +1,6 @@
 # "S." at Écorpain to Mlle A. Calvet, Circuit de la Sarthe Postcard (26 June 1906, 6:30 a.m.; Catalogue #7190 / HCPortal 1448)
 
-Status: read (59 of 60 message words/clitics read verbatim, `0.983`; 1 marked epistolary abbreviation `p[ou]r` counted as 1 hole; 213 cipher tokens / 233 replay units across 9 lines; `first_break: false`). Complete transcription and extension of HCPortal 1448 (`pc_hcp_129`), read with the key and partial reading of Tomáš Pavuk in `JOPPA5/hcsolve` `ciphers/hcp-1448/NOTES.md` (30 Oct 2026): a note headed in clear *Écorpain - 6 H 1/2 matin - 26 juin 06.* on a *Circuit de la Sarthe* postcard.
+Status: no write-up (solved by others first: Tomáš Pavuk's reading in JOPPA5/hcsolve, found after this reading through PR review #2850; kuehnast1899 and perwich1670 precedent, decided in review round 19). Reading: read (59 of 60 message words/clitics read verbatim, `0.983`; 1 marked epistolary abbreviation `p[ou]r` counted as 1 hole; 213 cipher tokens / 233 replay units across 9 lines; `first_break: false`). Complete transcription and extension of HCPortal 1448 (`pc_hcp_129`), read with the key and partial reading of Tomáš Pavuk in `JOPPA5/hcsolve` `ciphers/hcp-1448/NOTES.md` (30 Oct 2026): a note headed in clear *Écorpain - 6 H 1/2 matin - 26 juin 06.* on a *Circuit de la Sarthe* postcard.
 
 ## 1. Historical & Archival Context
 - **Object:** Illustrated motorsport postcard *191. Circuit de la Sarthe. Sortie de St-Mars-la-Brière* (L. V. & Cie, Aqua-Photo), HCPortal 1448 (`pc_hcp_129`), Cyphersolver catalogue `#7190`.

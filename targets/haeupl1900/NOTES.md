@@ -1,6 +1,6 @@
 # Maria Häupl Ternary Digit-and-Dot Postcards, Oberperfuss & Kematen (c. 1900–1905; Catalogues 7260 & 7261)
 
-Status: read (36 of 37 cipher words exact across both cards, `0.9730`: cat. 7260 Oberperfuss 25/26 = `0.9615` + cat. 7261 Kematen 11/11 = `1.0000`).
+Status: no write-up (solved by others first: Raimund Mair's readings of both cards, comment-72822 on innsbruck-erinnert.at, 29 Mar 2026; perwich1670 precedent, decided in review round 19). Reading: read (36 of 37 cipher words exact across both cards, `0.9730`: cat. 7260 Oberperfuss 25/26 = `0.9615` + cat. 7261 Kematen 11/11 = `1.0000`).
 
 ## 1. Prior work & contribution
 - **Prior solution:** On 29 March 2026, **Raimund Mair** posted readings of both cards (*"Obere Karte"* and *"Untere Karte"*) in comment-72822 on `innsbruck-erinnert.at`, without linking each reading to its facsimile or providing a sign-by-sign transcription.
