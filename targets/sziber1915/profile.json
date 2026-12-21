@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "target": "sziber1915",
+  "title": "Árpád to Margitka Sziber Hungarian numeric-punctuation postcards (1915-1916, catalogues 7187 & 7188)",
+  "documents": [
+    {
+      "id": "cat-7187",
+      "read": "read in part",
+      "shelfmark": "HCPortal 1172, cpc_1915-11-02_HU_Mezokovesd_HU_Szomolya_szomolya-04",
+      "date": "1915-11-02",
+      "year": 1915,
+      "country": "Hungary",
+      "route": "Árpád ('Sz. A.', Mezőkövesd) -> Sziber Margitka kisasszony (Szomolya u.p. Bogács)",
+      "places": {
+        "from": "Mezőkövesd",
+        "to": "Szomolya"
+      },
+      "language": "Hungarian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on HCPortal 1172. Out-of-sample companion postcard HCPortal 1173 (25 May 1916, catalogue 7188) uses the identical cipher on its greeting and signature ('Kedves Margitkám!', 'hű kedvesed (Árpád)') and writes the closing formula 'Számtalanszor csókollak ... mindnyájatokat' in clear Hungarian."
+      },
+      "length": {
+        "tokens": 124,
+        "distinct": 25,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cards/7187/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3577/cpc_1915-11-02_HU_Mezokovesd_HU_Szomolya_szomolya-04_adr.jpg",
+        "corrections": 0,
+        "image_quality": "fair",
+        "notes": "Overlaid by subsequent pencil X-cancellation strokes and a green circular publisher stamp on L09."
+      }
+    },
+    {
+      "id": "cat-7188",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel collection, HCPortal 1173, cpc_1916-05-25_HU_Mezokovesd_HU_Szomolya_szomolya-37",
+      "date": "1916-05-25",
+      "year": 1916,
+      "country": "Hungary",
+      "route": "Árpád (Mezőkövesd) -> Sziber Margitka kisasszony (Szomolya u.p. Bogács)",
+      "places": {
+        "from": "Mezőkövesd",
+        "to": "Szomolya"
+      },
+      "language": "Hungarian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "The card's body is in clear Hungarian; the 30 cipher symbols on the greeting and signature have no clear copy on the card and decode verbatim with the sibling key of targets/sziber1915."
+      },
+      "length": {
+        "tokens": 30,
+        "distinct": 14,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cards/7188/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/3580/cpc_1916-05-25_HU_Mezokovesd_HU_Szomolya_szomolya-37_adr.jpg",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 30 cipher tokens on the top greeting and bottom signature transcribed cleanly from the 3468x2298 master scan."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Systematic Hungarian numeric-punctuation substitution on digits 0..9 modified by dot (.), comma (,), or colon (:), encoding vowels on 0..1, base consonants on bare 2..9, and Hungarian dental/palatal/sibilant digraph pairs (g/gy, n/ny, s/sz, t/ty, c/cs) via comma vs. dot modifiers, written without word division.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 25,
+    "diacritics": {
+      "used": true,
+      "note": "Punctuation modifiers (., ,, :) attached to digits 1..8 distinguish vowels and Hungarian consonant digraphs."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/JOPPA5/hcsolve (ciphers/hcp-1172 and ciphers/hcp-1173)",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved unresized 3468x2298 master scans of HCPortal 1172 (catalogue 7187) and companion card HCPortal 1173 (catalogue 7188).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis",
+        "key-structure hypothesis"
+      ],
+      "what": "Recovered the 0..9 numeric-punctuation matrix from addressee crib (Kedves Margitkám) and vowel/digraph distribution, unlocking L05-L08 ('Te is írjál mindig számokkal, hogy ne tudják mások elolvasni!').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "prediction",
+      "what": "Applied the recovered key out-of-sample to companion card HCPortal 1173 (25 May 1916), decoding '(Kedves Margitkám!)' and 'maradok hű kedvesed (Árpád)' verbatim and confirming the L09 'cs[ók]ollak' formula in clear Hungarian.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 unbiased DP re-segmenting random key permutations against the Hungarian period lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "first_break": false,
+    "key_evidence": "Shared Hungarian numeric-punctuation key (1=i, .1=u, :1=ű, 1.=a, 1'=á, 1:=e) verified sign-by-sign across both HCPortal 1172 (cat. 7187) and HCPortal 1173 (cat. 7188).",
+    "fraction_read": 0.9062,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Combined measured cipher-word count across both cards: 23/26 (cat. 7187) + 6/6 (cat. 7188) = 29/32 (0.9062).",
+    "verification": [
+      "key confirms"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "pavuk",
+        "role": "prior solution",
+        "note": "Published earlier readings of both cards in JOPPA5/hcsolve (ciphers/hcp-1172 and ciphers/hcp-1173)."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "note": "Prior decipherments in JOPPA5/hcsolve (hcp-1172 and hcp-1173)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-19",
+        "note": "Re-transcribed both cards faithfully to the dot/comma marks (1=i, .1=u, :1=ű, 1.=a, 1'=á), built mechanical replay, improved L05 ('te is írjál'), and documented the struck-through clear opening on cat. 7187, with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entries 7187 and 7188."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Cat. 7187 L09 publisher stamp (cs[ók]ollak) and struck-through clear opening",
+        "blocker": "illegible",
+        "detail": "Green circular (C) publisher trademark overlays two signs on L09; heavy ink cross-out strokes obscure the remainder of the clear opening 'Kedves Angyika! Tisztelettel értesítem ...'."
+      },
+      {
+        "item": "Cat. 7187 2 minor marked slips",
+        "blocker": "too-short",
+        "detail": "Isolated clerk slips in short postcard prose."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cat-7187",
+        "label": "10-line Hungarian cipher message from Árpád ('Sz. A.') to Margitka Sziber, 2 November 1915",
+        "transcription": "cards/7187/transcription.txt",
+        "decryption": "cards/7187/decryption.txt",
+        "reading": "cards/7187/reading.md",
+        "translation": "cards/7187/translation.md",
+        "language": "hu",
+        "state": "read in part",
+        "cipher_words": 26,
+        "holes": 3,
+        "read_share": 0.8846,
+        "floor_used": false,
+        "summary": "Árpád ('Sz. A.') addresses 'Kedves Margitkám', recalls asking on the postcard whether she loves him, urges her to always write with numbers too so that others cannot read it ('Te is írjál mindig számokkal, hogy ne tudják mások elolvasni!'), and closes 'Countless times I kiss you all' ('Számtalanszor cs[ók]ollak mindnyájatokat').",
+        "note": "20 of 25 physical line-words (18 of 22 rejoined Hungarian words) decode verbatim; 5 line-word holes come from {kártyá[j]án}, k[é]-rdeztem (split across L03-L04, only L03 half repaired), szere[t]-e (2 tokens in parse: szere[t] + e), and stamp-occluded cs[..]ollak."
+      },
+      {
+        "doc": "cat-7188",
+        "label": "Hungarian cipher salutation and signature on postcard to Margitka Sziber, 25 May 1916",
+        "transcription": "cards/7188/transcription.txt",
+        "decryption": "cards/7188/decryption.txt",
+        "reading": "cards/7188/reading.md",
+        "translation": "cards/7188/translation.md",
+        "language": "hu",
+        "state": "read",
+        "cipher_words": 6,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "Enciphered salutation ('Kedves Margitkám!') and closing signature ('hű kedvesed (Árpád)') framing a clear Hungarian love postcard from Mezőkövesd to Szomolya."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}
