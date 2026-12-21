@@ -11,6 +11,7 @@
       "year": 1641,
       "country": "Sweden",
       "route": "Carl Marinus (Zurich) -> Axel Oxenstierna (contemporary duplicate forwarded to Hugo Grotius, Paris)",
+      "places": {"from": "Zurich", "to": "Paris"},
       "language": "Latin",
       "cleartext_in_document": "interspersed",
       "plaintext": {
@@ -67,7 +68,7 @@
       "homophonic",
       "nomenclator"
     ],
-    "summary": "Closed-form 6x4 column-major transposition of the 23-letter Latin alphabet (a-f, g-n, o-t, u-y) repeated across three homophone sets on codes 20-88 (mod 23: sets 20-42, 43-65, 66-88), plus 3-digit nomenclator codes above 100 (150, 132 in 1641; 113, 146, 132, 199 in 1644). Solves both the unpublished bare 1641 duplicate in R0003228 and the 6 May 1644 letter in E 657 (DECODE 7688, key listed as Unknown).",
+    "summary": "Closed-form 6x4 column-major transposition of the 23-letter Latin alphabet (a-f, g-n, o-t, u-y) repeated across three homophone sets on codes 20-88 (mod 23: sets 20-42, 43-65, 66-88), plus 3-digit nomenclator codes above 100 (150, 132 in 1641; 113, 146, 132, 199 in 1644). Decodes the bare 1641 duplicate in R0003228 and the 6 May 1644 letter in E 657 (DECODE 7688: no key record, cipher type Unknown).",
     "symbol_kind": "digits",
     "distinct_symbols": 60,
     "diacritics": {
@@ -91,9 +92,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "Not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) lists the key as Unknown and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence. The online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open.",
-      "found": "not found",
+      "exists": "online",
+      "where": "DECODE 7688 (status Decrypted) states: The edited and decrypted text can be found in the Riksarkivet's digital archive (record ao_4173, the 6 May 1644 letter); that record is behind a CAPTCHA and was not checked, so the extent of that decipherment, and whether the edition also has the 1641 letter, are not known. Otherwise: not in origin/main targets, catalogue.json, or research/leads.json; zero matches across all 1,699 key*.tsv files. Briefwisseling van Hugo Grotius XII no. 5227 note 1 confirms the 1641 Latin duplicate in RA Stockholm (Gallica 10) is unpublished. DECODE 7688 (6 May 1644, E 657) has no key record and links to captcha-gated Riksarkivet Oxenstierna web record ao_4173 (not accessed); printed AOSB Senare avdelningen vols. 1-14 do not print Marinus's correspondence. The online edition of Marinus's letters (AOSB II:15, ed. Arne Jönsson, sok.riksarkivet.se/oxenstierna) prints solved cipher by its editorial principles ('utgivningsprinciper': in italics, in angle brackets where the solution is the editor's); its letter records are behind a CAPTCHA and were not checked (21 Dec 2026), so whether it already deciphers either letter is open.",
+      "found": "during attempt",
       "used": false
     },
     "inputs": [
@@ -151,14 +152,14 @@
       ],
       "result": "worked"
     },
-    {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 220 tokens, 54 types, la-letters order 4: reading -2.37 per letter; random keys -6.173 (z 10.8); key annealed onto shuffled ciphertext best -2.891 (mean -2.952, z 9.6); annealer on the real text -2.576. Verdict: pass.", "result": "worked"}
+    {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 220 tokens, 54 types, la-letters order 4: reading -2.37 per letter; random keys -6.173 (z 10.8); key annealed onto shuffled ciphertext best -2.891 (mean -2.952, z 9.6); annealer on the real text -2.576. Verdict: pass.", "result": "worked"},
+    {"date": "2026-12-21", "kind": "control", "technique": ["other"], "what": "Write-up: DECODE 7688 re-read (record page and API view): status Decrypted, cipher type Unknown, no key record, and the note that the edited and decrypted text of the 1644 letter is in the Riksarkivet digital archive (Jönsson's edition, behind a CAPTCHA, not opened). Clear Latin compared by eye with Riksarkivet 00455-00456 and DECODE 7688 pp. 1-3: eleven clear-text slips corrected and two missing clear sentences of 00456L and the 1641 postscript added; cipher groups unchanged.", "result": "worked"}
    ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Closed-form 6x4x3 mod-23 key on 20-88 recovered ciphertext-only from the completely bare 1641 duplicate (zero glosses on 5594x4099 scans) and independently confirmed without modification on the 6 May 1644 letter (E 657, DECODE 7688), where it matches both page-1 contemporary glosses ('res', 'perditis', attesting 78=d) and decodes all 69 bare active tokens on page 2 with 0.0 polyphony.",
-    "first_break": true,
     "contribution": [
       "transcription",
       "key recovered"
@@ -244,6 +245,6 @@
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Ciphertext-only first break of Carl Marinus's 6x4x3 mod-23 Latin homophonic cipher (20-88) from the unpublished bare 1641 duplicate (R0003228), grouped under one key, one entry with his 6 May 1644 letter in Oxenstiernska samlingen E 657 (DECODE 7688, key previously listed as Unknown)."
+    "notes": "Ciphertext-only key recovery of Carl Marinus's 6x4x3 mod-23 Latin homophonic cipher (20-88) from the bare 1641 duplicate (R0003228), grouped under one key, one entry with his 6 May 1644 letter in Oxenstiernska samlingen E 657 (DECODE 7688). Not claimed as a first break: DECODE 7688 says the edited and decrypted text of the 1644 letter is in Jönsson's online edition (AOSB II:15), which is behind a CAPTCHA and was not checked; it may decipher one or both letters."
   }
 }
