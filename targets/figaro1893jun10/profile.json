@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "target": "figaro1893jun10",
+  "title": "Le Figaro Mimi cipher notice, 1893-06-10 (catalogue 7216)",
+  "documents": [
+    {
+      "id": "7216",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Correspondances personnelles, 1893-06-10, 18930610-Mimi.jpg",
+      "year": 1893,
+      "date": "1893-06-10",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No plaintext outside the contributor's reading."
+      },
+      "length": {
+        "tokens": 32,
+        "distinct": 14,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from Didier Müller Gallica crop 18930610-Mimi.jpg (https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930610-Mimi.jpg, SHA-256 in sources.tsv; not redistributed).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift +9 (each ciphertext letter advances 9 places mod 26; plaintext shifted -9 to encrypt) over abbreviated French groups following clear heading Mimi.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "None. Listed as unresolved on Didier Müller's index, vetted open in catalogue #7216, and absent from Dani-Navarr0/Ciphers and aureleindicia/figaro-cryptogrammes.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, ciphertext-only decryption, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 32 enciphered letters from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Caesar shift +9 (each ciphertext letter advances 9 places mod 26; plaintext shifted -9 to encrypt) over abbreviated French groups following clear heading Mimi.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Exhaustive 26-shift Caesar sweep on the 32-letter ciphertext uniquely recovers shift +9 (encrypt -9, decrypt +9 mod 26), yielding telegraphic abbreviated French (te prep lg letp mard a pl lev tad jr e nuit).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #7216."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed 18930610-Mimi.jpg as unresolved."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "note": "First break: visual transcription, ciphertext-only Caesar +9 recovery, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7216",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Mimi. Prepare yourself long ahead of time, Tuesday at the square [or in place] rising late, day and night.",
+        "read_share": 0.25,
+        "cipher_words": 12,
+        "holes": 9,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.25,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "3 of 12 words exact in replay.tsv (9 marked telegraphic French abbreviations; all 32/32 alphabetic units exact).",
+    "first_break": true,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z = 4.85; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "9 telegraphic French abbreviations (prep, lg, letp, mard, pl, lev, tad, jr, e)",
+        "blocker": "open-codes",
+        "detail": "Standard 19th-century Le Figaro per-word cost-saving consonant abbreviations; all 32 cipher letters decode cleanly under Caesar +9."
+      }
+    ]
+  }
+}
