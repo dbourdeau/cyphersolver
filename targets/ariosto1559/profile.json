@@ -113,11 +113,12 @@
   ],
   "attack": "ciphertext-only",
   "first_date": "2026-11-04",
-  "last_date": "2026-12-13",
-  "human_role": "For April, Brice Dudout chose the target, set the rules (protocol, held-out set and thresholds hashed before any key work, one measurement) and answered the blind shape sheet (shapes only, no values shown). AI agents transcribed, learned the key, measured, read and wrote up. No human palaeographer checked the transcription or the reading. For July, Craig Vander Galien directed AI-assisted work. The transcription, reading and reviews were internal. No human check of the July signs is claimed.",
+  "last_date": "2026-12-21",
+  "human_role": "For April, Brice Dudout chose the target, set the rules (protocol, held-out set and thresholds hashed before any key work, one measurement) and answered the blind shape sheet (shapes only, no values shown). AI agents transcribed, learned the key, measured, read and wrote up. No human palaeographer checked the transcription or the reading. For July, Craig Vander Galien directed AI-assisted work. The transcription, reading and reviews were internal. On 21 Dec 2026, Jakub Frąckiewicz (KubaFracek) directed an independent blind AI-assisted verification of July c. 1r and a spot check of April 39v:06 and 40r:22; no human palaeographer check is claimed.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "OpenAI Codex (July image check, internal review, replay and write-up)"
+   "OpenAI Codex (July image check, internal review, replay and write-up)",
+   "Gemini Helium High (independent blind July transcription and April 39v:06/40r:22 spot check, orchestrated by Gemini Neon, with KubaFracek)"
   ]
  },
  "solution": [
@@ -203,6 +204,12 @@
     "language-model scoring"
    ],
    "what": "The complete target passed docs/_validate.py with the April reading table. April dominates the result. July alone returned “too short”. See outcome.validation for the full run and validation.txt for Dudout’s original April test.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Independent blind verification of July c. 1r by Jakub Frąckiewicz (KubaFracek, with Gemini Helium High orchestrated by Gemini Neon): blind transcription frozen by SHA-256 (5b0d0d9b0d2277e40ba424975fabf1791d710b0cf4b6087b47249e16197c98d3) before reading key.tsv or target files. Matches 58/58 aligned tokens (58/60 raw marks, 0 hard disagreements) and replays identically with key.tsv unchanged (12/12 draft words). Post-freeze native spot check of April 39v:06 and 40r:22 finds all 3/3 occurrences of B precede ^6 in Italian -za slots (apparenza, senza, Gonzaga) and notes 39v:06 t^7 looks like s^7 (re) followed by l. See verification_kubafracek.md.",
    "result": "worked"
   }
  ],
@@ -304,6 +311,13 @@
     "covers": "15 July 1559",
     "note": "AI-assisted revised transcription and tentative decode with Dudout’s key",
     "date": "2026-12-13"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "covers": "15 July 1559 (blind) and 23 April 1559 (39v:06, 40r:22 spot check)",
+    "note": "Independent blind transcription of Campori A c. 1r frozen by SHA-256 before opening key or reading (58/58 aligned tokens, 58/60 raw marks, 0 hard disagreements, mechanical decode 12/12 identical); native spot check of Campori E 39v:06 and 40r:22 corroborating B = z (3/3 za slots) and noting 39v:06 t^7 looks like s^7. AI-assisted (Gemini Helium High, orchestrated by Gemini Neon).",
+    "date": "2026-12-21"
    }
   ],
   "gaps": [
@@ -369,7 +383,7 @@
     "state": "decoded, not read",
     "cipher_markup": "**",
     "summary": "The tentative decode suggests a report about an ambassador. The clause about the peace and the next king is in clear.",
-    "note": "Method: read with known key. The word count describes the draft only. Five words have marked doubts. No July word was independently verified.",
+    "note": "Method: read with known key. The word count describes the draft only. Five words have marked doubts. On 21 Dec 2026 an independent blind transcription confirmed all 58 aligned tokens (verification_kubafracek.md); the five Italian/scribal doubts remain open.",
     "cipher_words": 12,
     "holes": 5,
     "read_share": 0.5833

@@ -195,6 +195,14 @@ Site write-up: `docs/ariosto1559.html` (5 Nov 2026). Portraits: sender from an e
 For July, Dudout supplied the original lead and key, WAINUT the first transcription,
 and Craig Vander Galien the revised transcription and proposed reading.
 
+- `kubafracek` (Jakub Frąckiewicz): independent blind verification of `campori-a-1` (21 Dec 2026) and spot check of `campori-e-39-41` `39v:06` and `40r:22`, AI-assisted with Gemini Helium High (orchestrated by Gemini Neon).
+
+## Independent blind verification (21 Dec 2026)
+
+Jakub Frąckiewicz (`kubafracek`, with Gemini Helium High orchestrated by Gemini Neon; no human palaeographer) transcribed `campori-a-1` (`c. 1r`, IIIF manifest `f3fe3e9c-fffd-4baf-87d9-d5e2d4160635`) blind from native 1:1 Estense crops before opening `key.tsv` or any target reading/transcription file. The frozen file ([`blind_transcription_kubafracek_20261221.txt`](blind_transcription_kubafracek_20261221.txt), SHA-256 `5b0d0d9b0d2277e40ba424975fabf1791d710b0cf4b6087b47249e16197c98d3`) matches **58/58 (100.0%)** aligned tokens (**58/60** raw marks, counting the `o+ε` split of the ligated `e` glyph and the high trailing slash `^/` at `1r:1`, **0** hard disagreements) and reproduces `july_decryption.txt` identically (`hadettoils` / `alesandrogoneagaalllambassatordimantotamadice` / `che`; **12/12** draft words). The blind eye independently flagged the left-margin cancellation, `8 ^0 1 3` (`alll`), pointed `ν` vs rounded `υ` in `Manto[u]a`, `p ^5?` matching `f ^5` rather than `q ^3`, and the high slash after `i`.
+
+A post-freeze native spot check of `campori-e-39-41` `39v:06` and `40r:22` confirms that all **3/3** occurrences of hollow square `B` across both letters precede `^6` (`a`) in unambiguous Italian `-za` slots (`apparenza`, `senza`, `Gonzaga`), and notes that `39v:06` `t ^7` in `transcription.txt` appears visually to be `s ^7` (`re`, not `he`) followed by `l` (`λ`). Neither `key.tsv` nor any `SHA256SUMS.txt` file was modified; `campori-a-1` remains **decoded, not read** and `campori-e-39-41` remains **read in part**. Full report: [`verification_kubafracek.md`](verification_kubafracek.md).
+
 April credits follow.
 
 - `dudout`: transcription, key, validation, reading.
