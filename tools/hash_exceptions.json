@@ -704,6 +704,70 @@
    "kind": "edited-after",
    "matches_commit": "89fe1bec3e5",
    "reason": "Maintainer fix for PR #2746 (review round 19, 21 Dec 2026): the grade-B reading_review block of the review added to the four outcome.texts entries. The frozen digest matches the file before that edit."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/NOTES.md",
+   "sha256": "f5e7f18325640520a9f1b59b98a2cebb3d77a0d655d17e5d0d8e61d1a854af70",
+   "kind": "edited-after",
+   "matches_commit": "a780091d863",
+   "reason": "edited for the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts (title, status line, new section 1a, gap list). The frozen digest matches the file at a780091d863."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/profile.json",
+   "sha256": "6c9a10174d23f8566672ac472ae2fe68c518957e6fe36ff069bab8c9517373c4",
+   "kind": "never-committed",
+   "matches_commit": null,
+   "reason": "the hashed version was never committed here (no commit of the file matches the recorded hash); edited again for the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/reading.md",
+   "sha256": "1d0897dc20dd8fd22005872c17e74f79718042417b043d721d7ab54a676b24f8",
+   "kind": "edited-after",
+   "matches_commit": "a780091d863",
+   "reason": "sections 5 (DLI.2.333.1) and 6 (DLI.4.649.1) removed in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts. The frozen digest matches the file at a780091d863."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/translation.md",
+   "sha256": "1e91a697bda0aa79b0df6cf9d09930ffc998978b2c43ca3a1213e28c60ead846",
+   "kind": "edited-after",
+   "matches_commit": "a780091d863",
+   "reason": "section 5 (DLI.2.333.1) removed in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts. The frozen digest matches the file at a780091d863."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/sources.tsv",
+   "sha256": "01a008ec767b20a8489f9304b2352c02b7c021b6b53f19afc19cb58117d90c9e",
+   "kind": "edited-after",
+   "matches_commit": "a780091d863",
+   "reason": "rows DLI.2.333.1 and DLI.2.285.1 moved to targets/cervantes1885/sources.tsv and DLI.4.649.1 relabelled context only, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts. The frozen digest matches the file at a780091d863."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/scripts/replay_1446.py",
+   "sha256": "706f6d0d3c3514a9e4128fd1a9645b4aeecee554adcc5358f3572b8a829fe100",
+   "kind": "edited-after",
+   "matches_commit": "a780091d863",
+   "reason": "check_cervantes() moved to targets/cervantes1885/replay_cervantes.py in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts. The frozen digest matches the file at a780091d863."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/key_cervantes_2digit.tsv",
+   "sha256": "77e8ca36b59130d2c09dab71ddf23c6a6d975ccd171eec6df8b2676ad1974f7e",
+   "kind": "filed-elsewhere",
+   "matches_commit": null,
+   "reason": "moved unchanged (git mv) to targets/cervantes1885/key_cervantes_2digit.tsv, which matches the recorded hash, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
+  },
+  {
+   "manifest": "targets/reyes1885/SHA256SUMS.txt",
+   "file": "targets/reyes1885/texts/DLI.2.333.1.txt",
+   "sha256": "2b94553e909a43f8ddf6215c2b4b60caf75ab85cbde41696459a46be388d7a0c",
+   "kind": "filed-elsewhere",
+   "matches_commit": null,
+   "reason": "moved unchanged (git mv) to targets/cervantes1885/texts/DLI.2.333.1.txt, which matches the recorded hash, in the one key, one entry split of 21 Dec 2026 (round-20 review, owner's decision): Cervantes's two-digit telegram DLI.2.333.1 moved to targets/cervantes1885 and DLI.4.649.1 (1886 table) taken off the documents and Full texts."
   }
  ]
 }
