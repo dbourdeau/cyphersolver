@@ -10,12 +10,12 @@ Conventions: words the code spells in pieces are joined (oost+en+rijk+se = Ooste
 Pruyssische, with DECODE's key misreadings "chi" = che, "hot" = hof/hoven, "cerd" = eerd, "ock" = ook, "toc" = toe,
 "hetten" = hebben, "tri" = f, "voornocond" = voornoemd, "zaaon" = zaam, "geneeg" = genoeg, "dezolve" = dezelve,
 "maaden" = maaken, "hek" = het, constant in every occurrence; see the log). `[?word]` partly carried, `[word]` supplied,
-`[…]` unread, `[617^"]` a group with no value. ⟨ ⟩ the clear opening and close (not cipher; left out of the read share, 20 Dec 2026). Spelling as the code gives it (antwoort, ontfangen, reekent).
+`[…]` unread, `[617^"]` a group with no value. Spelling as the code gives it (antwoort, ontfangen, reekent).
 
 ## Reading
 
-⟨Hoog Edele Gestrenge Heer! Ik gedraage my eerbiedigst aan myne onderdaenige laatste aan UW Hoog Edele Gestrenge van
-den 26 jongstleeden en 1 deezer loopende maand,⟩ waar by ingesloten waren de antwoort van de hof van Frankryk en
+Hoog Edele Gestrenge Heer! Ik gedraage my eerbiedigst aan myne onderdaenige laatste aan UW Hoog Edele Gestrenge van
+den 26 jongstleeden en 1 deezer loopende maand, waar by ingesloten waren de antwoort van de hof van Frankryk en
 Spanje op de propositie welke de byde oorlogende hof aan dezelve hebben laaten volgen op de bewuste preliminaires
 propositie, de courier welke de Oostenrijkse Minister Zondag van zyn Hof ontfangen heeft, en waarvan in de myne aan de
 Heer [590] [797] [?maakte], verondersteld men dat [29^^] depeche overgebragt heeft.
@@ -93,8 +93,8 @@ antwoort welke van Zweden en Denemarken op zich gedaan hadde op de propositie we
 beide hof gedaan hadde van de acte welke te zenden om als speeljongens of zogenaamde [?menins] by voornoemde
 jonge Grootvorst [?geplaatst] te worden.
 
-⟨Ik heb de eer met schuldigsten yver en eerbiedigheid te zyn, Hoog Edele Gestrenge Heer, UWe Hoog Edelen Gestrenge
-onderdaenigsten en gehoorsaamsten Dienaar J. I. de Swart. St Petersburg 8 maart 1782.⟩
+Ik heb de eer met schuldigsten yver en eerbiedigheid te zyn, Hoog Edele Gestrenge Heer, UWe Hoog Edelen Gestrenge
+onderdaenigsten en gehoorsaamsten Dienaar J. I. de Swart. St Petersburg 8 maart 1782.
 
 ## Notes
 

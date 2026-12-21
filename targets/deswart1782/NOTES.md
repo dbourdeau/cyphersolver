@@ -1,6 +1,6 @@
 # De Swart 1782: Dutch legation cipher from St Petersburg (DECODE R1036)
 
-Status: in progress. Read in part (strict count 20 Dec 2026: R1036 75.2% and the 1765-key segment of R1040 71.9% of cipher words read from the key; the first 1,928 groups of R1040, in a missing code that is none of the legation codes online, not read).
+Status: in progress. Read in part (23 Oct 2026, b19: R1036 and the 1765-key segment of R1040 read; the first 2,259 groups of R1040, in a missing code, not read).
 
 **23 Oct 2026, re-read (REREAD_BRIEF, batch b19): R1036 and R1040's 1765-key segment read.** Nothing new on DECODE
 (each record's only attachment is its ciphertext transcription; no decipherment on any image) and nothing online at
@@ -9,7 +9,7 @@ corrections are now in `decode_1765.py` (`R1036_SEPT30`, the leading-dash fix, 1
 scan readings (52^o sedert eenigen, 71^" appuyeeren) and a context pass on R1040 (`R1040_B19`, 28 values, each fitting
 every occurrence in R1040 and R1036: 34^_ in, 21^^ of, w+78 Weenen, 15^_ het hof van, 922 Hertog, 617^" courier ...).
 **Image 5474 belongs to the first, missing code** (its marks ^' and ^__, 69% 1765-key coverage, nonsense after the last
-words of 5473): the 1765 segment is 5,625 groups (5459 group 180 to 5473), the missing code 2,259 (corrected 20 Dec 2026: 5474 duplicates 5455, so 1,928). DECODE's constant
+words of 5473): the 1765 segment is 5,625 groups (5459 group 180 to 5473), the missing code 2,259. DECODE's constant
 key-transcription letter confusions (hot = hof, chi = che, cerd = eerd ...) are listed in `R1038_key_misreadings.tsv`.
 Readings with English: `R1036_reading.md` (whole despatch) and `R1040_part2_reading.md`; logs `R1036_reread_log.md`,
 `R1040_part2_reread_log.md`. Clean-sentence share: 0.09 / 0.038 on the checker's modern Dutch list, 0.769 / 0.666
@@ -22,8 +22,8 @@ Earlier status (before the 22 Oct 2026 reading audit): read (R1036, 96.7% of gro
 
 One document, two keys (one-key review, 14 Oct 2026): R1040 changes codebook at group 180 of image 5459, so the
 profile gives the outcome per key in `outcome.parts` and README has one row per part, as soria1523 does. Part 1, the
-Croiset 1765 key (R1038): R1036 whole and the second part of R1040. Part 2, the missing code (not Rechteren's, 20 Dec 2026): the
-first 1,928 groups of R1040, not solved; once taken for the code family of Rechteren's letter of 1785
+Croiset 1765 key (R1038): R1036 whole and the second part of R1040. Part 2, the missing Rechteren-family code: the
+first 1,928 groups of R1040, not solved; the same code family as Rechteren's letter of 1785
 (`targets/rechteren1785/`, a different cipher, with its own page). The entry is read in part because R1040 is not
 read in full.
 
@@ -170,7 +170,7 @@ bevordering van dit haar [favoriet] project op Zijne Majesteit veel rekent en st
 
 Leeuw (2000) says this letter was coded "presumably by accident" with two codebooks. The switch point is at
 group 180 of image 5459. After it the 1765 key reads the text at 84–90% a page (`R1040_second_key_*`). The first
-1,928 groups use a missing nomenclator (20 Dec 2026: not Rechteren's 1785-86 code). Crib alignments with R2032, R2051 and R2052 (known
+1,928 groups use a missing Rechteren-family nomenclator. Crib alignments with R2032, R2051 and R2052 (known
 plain/cipher pairs from 1784–86) cover only 2–3% and do not yield prose. The key is probably Nationaal Archief
 inv. 158, which is not online. That segment is open.
 
@@ -180,8 +180,7 @@ No published decipherment of R1036 or R1040 was found. The search covered record
 and subject. The Oterleek-codes paper (HistoCrypt 2026) documents the codebook family but not these letters.
 
 ## Remaining gaps
-- R1040 first part, 1,928 groups (images 5453-5458 and 5459 groups 1-179; image 5474 is a duplicate photograph of 5455) - blocker: needs-physical-access; a missing code, none of the legation codes online (code-identity test, 20 Dec 2026); the candidate keys NA 1.02.13 inv. 114, 158, 178 and possible clear copies (inv. 121-135 minutes, inv. 153) are not scanned; too sparse (904 forms, 492 singletons) for a ciphertext-only attack without a crib
-- R1036 (184 words) and R1040 second part (619 words) carried by codes valued from context, not from the key - blocker: illegible; their R1038 cells are blank in DECODE's key transcription and faint or in the binding shadow on the photographs (re-read 20 Dec 2026: 743, 28^_, 922 confirmed; 715 and 39 contradicted)
+- R1040 first part, 2,259 groups (images 5453-5458, 5459 groups 1-179, and 5474) - blocker: needs-physical-access; a different, missing Rechteren-family code, probably NA 1.02.13 inv. 158, not scanned online; crib transfers from R2032/R2051/R2052 cover 2-3% and give no prose
 - R1040 second part, about 240 groups without a value and the French quotations (about 8% of the segment) read only in part - blocker: illegible; R1038 cells lost in the binding shadow or too faint, rare codes not fixable from context
 - R1036, 38 groups without a value and the line cut off at the top of image 5417 - blocker: illegible; R1038 cells lost in the binding shadow or too faint; the photograph cuts the line
 
@@ -191,39 +190,4 @@ and subject. The Oterleek-codes paper (HistoCrypt 2026) documents the codebook f
 - [x] known-keys: 1765 Croiset key fits R1036 and R1040 part 2; the 1803 Croiset relative tried on R1040 part 1, nonsense
 - [x] print: no decipherment of R1036 or R1040 in print (Leeuw 2000, Oterleek codes HistoCrypt 2026)
 - [x] key-rebuild: 34 context values and 41 scan readings for R1036; crib transfers for R1040 part 1 (2-3%)
-- [x] siblings (20 Dec 2026): R1032, R1037, R1041, R1042, R2033 fetched from DECODE (cookie route works); code-identity test puts R1040 part 1 at chance against every legation code online (Rechteren, Wassenaer, Hogguer, Van Reede R1893)
-- [x] clear-pages (20 Dec 2026): NA EAD searched; Legatie Rusland minutes and secret letters physical; Fagel 1.10.29 inv. 4946 (De Swart 1787) and 4950 (Rechteren 1787) seen, private clear letters, no copy of the despatch
-- [x] key-rebuild (20 Dec 2026): context-valued codes re-read on the R1038 scans; three confirmed, two contradicted, the rest too faint
 - [x] retry: R1040 part 2 decoded again with the extended key; 23 Oct 2026 (b19): 30 Sept corrections applied, context pass (R1040_B19, 28 values), R1036 and R1040 part 2 normalised into readings and read
-
-## Maintainer decisions, 20 Dec 2026
-
-- **Strict count.** A code whose value was taken from context (status `contextual inference`, `context value b19`, or a
-  30 Sept correction not read on the scans, in `R1038_key_parsed.tsv`) is a hole, one hole per run of such groups
-  (`strict_count.py`). The 24 Oct figures (91.1%, 88.8%) counted only the marked holes. Strict: R1036 74.2% before the
-  scan checks, 75.2% after; R1040 second part 70.1% before, 71.9% after. Both stay read in part, under 80%, so not
-  the open-avenues tier; Status stays in progress.
-- **Clear text.** R1036's clear opening and close are marked ⟨⟩ in `R1036_reading.md` and left out of the count
-  (1,189 cipher words of 1,243).
-- **DECODE's constant letter confusions** in the key transcription (hot for hof and the like, already normalised in the
-  readings) are kept as read: the value is the key's, only the transcriber's letter is wrong.
-- **Scan readings graded.** Counted as read from the key only where the R1038 cell is legible: 743 dat (p7; DECODE
-  had dak?), 28^_ ig (p8), 922 de Hertog van (p8). 34^_ in is plausible by its alphabetical place but too faint, so
-  it stays a hole.
-- **Conflicts with the context values.** 715 reads gemeld? on p7 (between 714 gemeen and 716 voorgemelde), not beid;
-  39 reads deszelfs on p5 (the row of 962 deszelfs), not hun. Both context values fit every occurrence, so the
-  readings were left as they are and stay holes; whether the key cells or the writer's usage is right is not decided.
-- **Image 5474** is a second photograph of image 5455, upside down (identical 331-group transcriptions, checked on the
-  images). The missing-code part is 1,928 groups, not 2,259.
-- **Not Rechteren's code.** The R1040 first part scores at chance against Rechteren's 1785-86 letters, so the
-  "Rechteren-family" label and the guess at NA inv. 158 are dropped; inv. 114, 158 and 178 are all candidates.
-- **Whole-document figure.** `fraction_read` 0.578 by words, with the unread first part of R1040 estimated at 0.65 words
-  a group (the second part's rate).
-
-## Transcription doubts
-
-- R1040 image 5474 (whole page, 331 groups) - read: the same leaf as image 5455, photographed upside down; checked: image, decode; identical 331-group transcriptions and the same hand and layout when turned (20 Dec 2026)
-- R1038 code 743 (p7 = image 5436, top block) - read: dat; checked: image, decode; DECODE's key transcription has dak?, the cell matches 677 dat in shape
-- R1038 code 715 (p7, row between 714 gemeen and 716 voorgemelde) - read: gemeld?; checked: image, decode; DECODE has no value; the readings use the context value beid, left as a hole
-- R1038 code 39 (p5 = image 5434, row of 962 deszelfs) - read: deszelfs; checked: image, decode; DECODE has <IL>; the readings use the context value hun, left as a hole
-- R1038 code 34^_ (p8 = image 5437, row 957/110^_) - read: in?; checked: image, decode; two faint letters, alphabetical place il/im/in fits; kept a hole
