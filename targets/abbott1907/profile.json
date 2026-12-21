@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "abbott1907",
-  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1389, 1394, 1385; catalogues 7200, 7203, 7204)",
+  "title": "W. Abbott coded postcards, April–November 1907 (HCPortal 1385, 1389, 1391, 1394, 1396; catalogues 7200–7204)",
   "documents": [
     {
       "id": "7200",
@@ -29,6 +29,62 @@
       "transcription": {
         "by": "mixed",
         "source": "Visual transcription from HCPortal 1389 scan (see sources.tsv), extending the partial JOPPA5/hcsolve reading to the closing lines."
+      }
+    },
+    {
+      "id": "7201",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1396, pc_hcp_77 (catalogue 7201)",
+      "date": "1907-04-21",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading (lines 1-4) in JOPPA5/hcsolve ciphers/hcp-1396/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 73,
+        "distinct": 19,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7201/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1396 scan (see sources.tsv), completing L05 zpvst (yours) and closing initials."
+      }
+    },
+    {
+      "id": "7202",
+      "read": "read",
+      "shelfmark": "Historical Cryptology Portal 1391, pc_hcp_72 (catalogue 7202)",
+      "date": "1907-05-11",
+      "year": 1907,
+      "country": "England",
+      "language": "English",
+      "route": "Wimborne to Mr. W. Abbott, Stokelake Farm, Chudleigh, S. Devon",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No cleartext copy; prior partial reading (44 letters) in JOPPA5/hcsolve ciphers/hcp-1391/SOLUTION.md."
+      },
+      "length": {
+        "tokens": 79,
+        "distinct": 20,
+        "unit": "letters",
+        "measured": true,
+        "file": "cards/7202/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Visual transcription from HCPortal 1391 scan (see sources.tsv), reading lines 3-7 (card I only have this one to send, Hard Times, closing)."
       }
     },
     {
@@ -113,7 +169,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "JOPPA5/hcsolve (ciphers/hcp-1389/SOLUTION.md, ciphers/hcp-1394/SOLUTION.md, ciphers/hcp-1385/SOLUTION.md) by pavuk, establishing the Caesar -1 key and partial readings for all three cards.",
+      "where": "JOPPA5/hcsolve (ciphers/hcp-1385, hcp-1389, hcp-1391, hcp-1394, hcp-1396) by pavuk, establishing the Caesar -1 key and prior partial readings for all five cards.",
       "used": true
     },
     "inputs": [
@@ -155,17 +211,17 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "Catalogued as #7200, #7203, and #7204."
+        "note": "Catalogued as #7200–#7204."
       },
       {
         "who": "pavuk",
         "role": "solution",
-        "note": "Established the Caesar -1 key and prior partial readings in JOPPA5/hcsolve (hcp-1389, hcp-1394, hcp-1385)."
+        "note": "Established the Caesar -1 key and prior partial readings in JOPPA5/hcsolve (hcp-1385, 1389, 1391, 1394, 1396)."
       },
       {
         "who": "agp1p7",
         "role": "transcription",
-        "note": "Visual transcription completing 7200 and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
+        "note": "Visual transcriptions completing 7200, 7201, 7202, and 7203, verification of 7204, consolidated key table, and mechanical replay (with AI assistance (Gemini)).",
         "date": "2026-12-21"
       }
     ],
@@ -184,6 +240,36 @@
         "decryption": "cards/7200/decryption.txt",
         "reading": "cards/7200/reading.md",
         "translation": "cards/7200/translation.md"
+      },
+      {
+        "doc": "7201",
+        "language": "en",
+        "state": "read",
+        "summary": "My Dearest, how strange we are both alike with this Interior. Thanks for yours. L. K. own L. Girl.",
+        "read_share": 1.0,
+        "cipher_words": 19,
+        "holes": 0,
+        "transcription": [
+          "cards/7201/transcription.txt"
+        ],
+        "decryption": "cards/7201/decryption.txt",
+        "reading": "cards/7201/reading.md",
+        "translation": "cards/7201/translation.md"
+      },
+      {
+        "doc": "7202",
+        "language": "en",
+        "state": "read",
+        "summary": "My Own Dearest, Many thanks for card. I only have this one to send. \"Hard Times.\" L. K. s from your own L. Girl.",
+        "read_share": 1.0,
+        "cipher_words": 24,
+        "holes": 0,
+        "transcription": [
+          "cards/7202/transcription.txt"
+        ],
+        "decryption": "cards/7202/decryption.txt",
+        "reading": "cards/7202/reading.md",
+        "translation": "cards/7202/translation.md"
       },
       {
         "doc": "7203",
@@ -219,10 +305,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.9828,
+    "fraction_read": 0.9901,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "57 of 58 cipher words read across the 3 cards (19/19 on 7200, 21/21 on 7203, 17/18 on 7204); all 180 letters mechanically reproduced by replay.py.",
+    "fraction_read_source": "100 of 101 cipher words read across all 5 cards (19/19 on 7200, 19/19 on 7201, 24/24 on 7202, 21/21 on 7203, 17/18 on 7204); all 332 letters mechanically reproduced by replay.py.",
     "gaps": [
       {
         "item": "7204 L03 w1 (yef -> xde)",
@@ -234,7 +320,7 @@
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
-      "notes": "docs/_replay.py --check reproduces all 3 cards under shared key.tsv with 0 unmarked differences."
+      "notes": "docs/_replay.py --check reproduces all 5 cards under shared key.tsv with 0 unmarked differences."
     }
   }
 }
