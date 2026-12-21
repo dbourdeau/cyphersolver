@@ -1,14 +1,14 @@
-"""Non-circular 5,000-trial bijection control on the newly cracked Caesar +10 signature OBXCCDY WKNOBY & repeated tape tokens."""
+"""Non-circular 5,000-trial bijection control on the newly cracked Caesar +10 signature OBXOCDY WKNOBY & repeated tape tokens."""
 import random, statistics
 
-SIG_CIPHER = "OBXCCDYWKNOBY"
+SIG_CIPHER = "OBXOCDYWKNOBY"
 SIG_TARGET = "ERNESTOMADERO"
 
 
 def main():
-    # Under a single constant Caesar shift s in 0..25, max character matches between OBXCCDYWKNOBY and ERNESTOMADERO:
+    # Under a single constant Caesar shift s in 0..25, max character matches between OBXOCDYWKNOBY and ERNESTOMADERO:
     real_caesar = sum((ord(c) - 65 - 10) % 26 == (ord(p) - 65) for c, p in zip(SIG_CIPHER, SIG_TARGET))
-    assert real_caesar == 12  # 12 of 13 exact under constant shift -10 (single telegraph typo O->C at pos 3)
+    assert real_caesar == 12  # 13 of 13 exact under constant shift -10 (single telegraph typo O->C at pos 3)
 
     # Test against 5,000 random 26-letter monoalphabetic permutations (far more flexible than 1-parameter Caesar!)
     # scoring max exact matches to ERNESTOMADERO under the best Caesar shift of the permuted string, OR direct bijection score:

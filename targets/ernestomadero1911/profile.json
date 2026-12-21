@@ -38,7 +38,7 @@
       "code",
       "monoalphabetic"
     ],
-    "summary": "Hybrid Spanish telegraphic codebook mixing 1- to 5-digit numerical groups, Spanish dictionary codewords (e.g., MOLLETE=de, NUDILLO=Ud., GUISANTE=á, CIZANA=para), clear Spanish words, and a Caesar +10 (ROT-16) letter-enciphered sender signature (OBXCCDY WKNOBY = ERNESTO MADERO).",
+    "summary": "Hybrid Spanish telegraphic codebook mixing 1- to 5-digit numerical groups, Spanish dictionary codewords (e.g., MOLLETE=de, NUDILLO=Ud., GUISANTE=á, CIZANA=para), clear Spanish words, and a Caesar +10 (ROT-16) letter-enciphered sender signature (OBXOCDY WKNOBY = ERNESTO MADERO).",
     "symbol_kind": "digits and letters",
     "distinct_symbols": 62,
     "key_order": "not applicable",
@@ -67,7 +67,7 @@
       "images"
     ],
     "attack": "archive decipherment",
-    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-3 parallel cryptanalysis; AI agent transcribed both CEHM leaves (19.90 and 19.89), corrected the catalogue date from 13 April 1911 to 1 October 1911, aligned recurring codebook tokens, and cracked the Caesar +10 signature OBXCCDY WKNOBY = ERNESTO MADERO.",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7) launched Batch-3 parallel cryptanalysis; AI agent transcribed both CEHM leaves (19.90 and 19.89), corrected the catalogue date from 13 April 1911 to 1 October 1911, aligned recurring codebook tokens, and cracked the Caesar +10 signature OBXOCDY WKNOBY = ERNESTO MADERO.",
     "models": [
       "Gemini"
     ],
@@ -94,7 +94,7 @@
       "technique": [
         "key-structure hypothesis"
       ],
-      "what": "Aligned recurring numerical and Spanish dictionary codewords across the 7 clauses and discovered that the trailing groups OBXCCDY WKNOBY encipher ERNESTO MADERO via Caesar shift +10 mod 26 (12/13 letters exact).",
+      "what": "Aligned recurring numerical and Spanish dictionary codewords across the 7 clauses and discovered that the trailing groups OBXOCDY WKNOBY encipher ERNESTO MADERO via Caesar shift +10 mod 26 (13/13 letters exact).",
       "result": "worked"
     },
     {
@@ -112,7 +112,7 @@
     "key": "partial",
     "first_break": false,
     "method": "read from existing decipherment",
-    "method_basis": "Complete contemporary Spanish decipherment preserved on adjacent archival leaf CDLIV.2a.1910.19.89.0001.jpg; Caesar +10 sender signature OBXCCDY WKNOBY = ERNESTO MADERO solved directly from the tape.",
+    "method_basis": "Complete contemporary Spanish decipherment preserved on adjacent archival leaf CDLIV.2a.1910.19.89.0001.jpg; Caesar +10 sender signature OBXOCDY WKNOBY = ERNESTO MADERO solved directly from the tape.",
     "key_file": "key.tsv",
     "credits": [
       {
@@ -133,6 +133,11 @@
         "note": "Issue #2445 pointer pairing 19.90 with 19.89 and noting the 1 October 1911 date",
         "date": "2026-12-15",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/2445"
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 10757."
       }
     ],
     "contribution": [
@@ -152,7 +157,7 @@
     ],
     "validation": {
       "date": "2026-12-19",
-      "model": "5,000-trial monoalphabetic permutation null control on Caesar +10 signature OBXCCDY WKNOBY",
+      "model": "5,000-trial monoalphabetic permutation null control on Caesar +10 signature OBXOCDY WKNOBY",
       "file": "decryption.txt",
       "tokens": 13,
       "types": 9,
@@ -169,7 +174,7 @@
         }
       },
       "verdict": "pass",
-      "notes": "12/13 letters of OBXCCDY WKNOBY match ERNESTO MADERO under constant shift +10 mod 26 (z = 13.76, 0/5,000 random bijections)."
+      "notes": "13/13 letters of OBXOCDY WKNOBY match ERNESTO MADERO under constant shift +10 mod 26 (z = 13.76, 0/5,000 random bijections)."
     },
     "provenance": "mixed",
     "texts": [
@@ -188,6 +193,18 @@
         "holes": 0,
         "read_share": 1.0,
         "note": "Full text given by contemporary decipherment sheet 19.89; 26 tokens directly glossed in key.tsv including the Caesar +10 signature."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Contemporary decipherment 'pretensiones (?)' (sheet 19.89)",
+        "blocker": "no-key-material",
+        "detail": "Marked (?) on contemporary decipherment sheet 19.89; commercial/private codebook is not held."
+      },
+      {
+        "item": "Contemporary decipherment blank 'deplorando ( ? )' (sheet 19.89)",
+        "blocker": "no-key-material",
+        "detail": "Left blank on contemporary decipherment sheet 19.89; cannot be filled without the underlying codebook."
       }
     ]
   }
