@@ -1,4 +1,4 @@
-"""Control for catalogue 561: does the key's output read as German because of the key, or would any key do?
+"""Control for nassau1525 (letters of 1525 and 1523, one key): does the key's output read as German because of the key, or would any key do?
 Score = letters covered by German words of 4+ letters (repository lexicon lang/lexicons/de.json.gz, modern German,
 so Early New High German spellings are often missed: the score is a floor), best non-overlapping cover of each line
 (dynamic programming). Null: the same signs and the same set of values, values shuffled among the valued signs

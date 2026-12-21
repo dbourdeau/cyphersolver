@@ -1,6 +1,10 @@
+# One key for two letters of Heinrich III of Nassau-Breda to his brother Wilhelm of Nassau-Dillenburg (key.tsv; the 1523 letter adds SP, K2, G2, NT, FLOUR).
+# Letter 1: Toledo, 28 October 1525, HHStAW Abt. 170 III Nr. 30 (catalogue 561). Letter 2: Valladolid, 20 March 1523, HHStAW Abt. 170 III Nr. 29 (lead 2026).
+#
+# ===== Letter 1 (1525) =====
 # Catalogue 561: Heinrich III of Nassau-Breda, Toledo, to his brother Wilhelm of Nassau-Dillenburg, 28 October 1525
 # Hessisches Hauptstaatsarchiv Wiesbaden (HHStAW), Abt. 170 III Nr. 30, cipher on ff. 126v, 127r, 127v, 130r (with a gutter insert), 130v.
-# Transcribed by shape from the archive's online images (digitalisate-he.arcinsys.de, about 1,000 px a page, the largest served); images not reproduced.
+# Transcribed by shape from the archive's online images (digitalisate-he.arcinsys.de, 2,500 px frames of two pages, about 1,000 px a page, the largest served); images not reproduced.
 # One token per cipher sign; sign names, values and shapes in key.tsv. Labels: b<block>.L<line> as on the page; b5g = the five-line insert in the gutter of f.130r.
 # NX, NW, NB = nulls at line ends. ? = a sign not read on the image. A struck-out run at the end of b1 l.14 is left out.
 # Block 1 = f.126v; blocks 2-3 = f.127r; block 4 = f.127v; block 5 and insert = f.130r; block 6 = f.130v.
@@ -99,3 +103,61 @@ b6.L05: W E N I G L I E B E R B R E N G E N W U T E R L A N G E N M A K U N D NW
 b6.L06: U N S B E D E N F U R D A S B E ST U N D N U T Z I CH ST E N A N S I CH T NB
 b6.L07: D A S D A N N O CH I G U T E R W I L L E N U N D F U G E N A U CH A L S O NW
 b6.L08: S E I N S O L L
+#
+# ===== Letter 2 (1523) =====
+# Heinrich III of Nassau-Breda to Wilhelm of Nassau-Dillenburg, Valladolid, 20 March 1523: HHStAW Abt. 170 III Nr. 29.
+# Cipher passages only, by sign names of key.tsv (the 1525 key of catalogue 561, plus SP, K2, NT, PSI, G2). Words in ordinary script, struck-out signs and the pen flourish under the Mt groups are left out.
+# s022 = image 022 (fol. 19r, the letter, headed 'Copy'); s023 = image 023 left page (fol. 19v; M01-M02 = margin insertion); s030 = image 030 left page (fol. 28, postscript 'aus der ziffer'); s031 = image 031 right page (fol. 30; M01-M02 = margin groups).
+# Two blind transcriptions and a blind tie-breaker (NOTES.md).
+s022.L01: D A S E I N R E I CH E R M A R G G R A F
+s022.L02: H I E I N H I SP A N I E N G N A N T NW E R M A R G G R A F U O N I E N
+s022.L03: N E T T E
+s022.L04: M A R G G R A U E N U O N I E N N E T T E B E G E N K2 G U S
+s022.L05: W O S I E D A N E I N E M H E R N U O N
+s022.L06: H I SP A N I E N D E R U O N S E I N E R S E I T E N
+s022.L07: H E R E A U CH U O N D E N M E CH T I G ST E N W E R E U E R
+s022.L08: M E H E L T S U L T W E R D E N U N D D E R S E L B I G
+s022.L09: H E R I R E G E M A H E L U I L L E I CH T D A R
+s023.L01: N A CH N I T F U R I R E M T I N D I E S E N I R E N
+s023.L02: K U N I G R E I CH E N W I E D I E N U Z U R Z E I T ST E E N
+s023.L03: S E I N U N D M I T S A M B T S E I N E R U N D S E I N E R G E
+s023.L04: M A H E L F R E U N T SCH A F T E N G E G E N I R E M T E T W A S
+s023.L05: F U R N E M E N O D E R H A N D E L N W U L T D A S D E R I R E R
+s023.L06: M T Z U M E CH T I G W E R D E N U N D S O L CH S I R E R M T Z U G R
+s023.M01: O S S E M N A CH T E I L
+s023.M02: G E L A N G E N M O CH T
+s023.L07: K E I N E M H I SP A N I SCH E N M E E CH T I G E N H E R R E N
+s023.L08: S U N D E R E I N E M A U S L E N D I SCH E N NW NB
+s023.L09: D E N M R I N T Z ST
+s023.L10: U O N O R A N I E N U N D M I CH D A R Z U H A B F U R G E N
+s023.L11: O M E N D O CH S O W U L T L I E B E R I R E M T U M B M E
+s023.L12: I N S G E T R E U E N U E R D I E N E N S W I L L E N
+s023.L13: U N D A U S D E R G N E D I G E N N E I G U N G
+s023.L14: D I E S I E S U N D E R L L I CH F U R A N D E R N Z U
+s023.L15: M I R T R A G E D A S I CH D I E H E T D A N M E
+s023.L16: I N NW NW NB SCH W A G E R NW NW NW
+s023.L17: D U R CH NW M I CH NW
+s023.L18: I CH M I CH M I T M E I N E R F R E
+s023.L19: U N T SCH A F T NW
+s023.L20: D A S S I E M I R
+s023.L21: A L L E S O L I CH S A N Z U M E M E N R A T E N
+s023.L22: M I CH U O N D I E S E M H E I R
+s023.L23: A T H W O L E R L I CH E R H A L T E N U N D D A S
+s023.L24: M E I N S O I CH I N N I D E R L A N T H A B A U
+s023.L25: F L E G E N NW NB NT NX NB NW NB NT
+s030.L01: B R U D E R W I E W O L I CH D I R SCH R E I B D A S
+s030.L02: D I E S E R D O CH T E R A L T E R U A T E R N A CH
+s030.L03: S E I N E R H A U S F R A U W E N T O D E B I SCH
+s030.L04: O F U N D C A R D I N A L S E I W O R D E N S
+s030.L05: O I ST T S D A N N O CH A L S O N I ST T U N D D I
+s030.L06: E S E R D O CH T E R U A T E R I ST B A ST A R T G E
+s030.L07: W E ST D A S H A B I CH D I R A L L E I N N I T
+s030.L08: W U L L E N U E R H A L T E N U N D D U N K2 T
+s030.L09: M I CH N I T U O N N O T E N S E I N A N D
+s030.L10: E R N D A R U O N Z U S A G E N NW NB FLOUR
+s031.L01: I ST D E S H E R T Z O G E N U O N I N
+s031.L02: F A N T A D O D E S H A U S Z U O N M E N D O T Z A O B E R
+s031.M01: ST E R
+s031.L03: B I SCH O F Z U T O L E T E U N D PSI A R
+s031.L04: D I N A L W O R D E N U N D H A T G2 A N T Z H I S N A N I
+s031.M02: E N R E G I E R T

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "nassau1525",
- "title": "Heinrich III of Nassau-Breda, Toledo, to his brother Wilhelm of Nassau, 28 October 1525 (HHStAW 170 III Nr. 30, catalogue 561): read with the key rebuilt against the contemporary clear copy in the same file - how much to demand from Philip of Hesse to settle the Katzenelnbogen dispute",
+ "title": "Heinrich III of Nassau-Breda to his brother Wilhelm of Nassau, Toledo 28 October 1525 and Valladolid 20 March 1523 (HHStAW 170 III Nr. 30 and Nr. 29; catalogue 561, lead 2026): two letters in one key, read against the contemporary decipherments in their files - Katzenelnbogen terms with Hesse, and Charles V's offer of the heiress of Zenete",
  "documents": [
   {
    "id": "hhstaw-170iii-30-1525",
@@ -37,6 +37,42 @@
     "image_quality": "poor",
     "notes": "Transcribed by shape in the sign names of key.tsv, every line twice (Gemini first pass, Claude second pass from the images); doubtful signs checked on enlarged crops by W. Williams (not blind; NOTES.md)."
    }
+  },
+  {
+   "id": "hhstaw-170iii-29-1523",
+   "read": "read",
+   "shelfmark": "Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 170 III Nr. 29, fols. 19r-19v and 30r (letter with cipher passages), fol. 28 (cipher postscript); glossed decipherment images 024-025; clear copy fols. 22-26, fol. 29",
+   "date": "20 March 1523",
+   "year": 1523,
+   "country": "Spain (imperial court)",
+   "route": "Heinrich III of Nassau-Breda, at the court of Charles V in Valladolid -> his brother Wilhelm of Nassau-Dillenburg",
+   "places": {
+    "from": "Valladolid",
+    "to": "Dillenburg"
+   },
+   "language": "German",
+   "pages": 4,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio",
+     "interlinear"
+    ],
+    "source": "Contemporary glossed decipherment (images 024-025), a later clear copy of the whole letter (fols. 22-26) and the postscript's clear text (fol. 29), in the same file (clear_copy.md).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1154,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HHStAW microfilm images, https://digitalisate-he.arcinsys.de/hhstaw/170_iii/29/ (files 022-031, 2,500 px a spread); linked, not reproduced",
+    "image_quality": "good",
+    "notes": "Two blind transcriptions by shape (Claude sessions with neutral sign names only), 38 differences judged by a blind tie-breaker (NOTES.md)."
+   }
   }
  ],
  "system": {
@@ -70,7 +106,8 @@
   },
   "inputs": [
    "images",
-   "known plaintext"
+   "known plaintext",
+   "sibling key"
   ],
   "attack": "archive decipherment",
   "human_role": "William L. L. Williams V directed the work and answered 18 image questions on enlarged crops with arrows in three rounds (rounds 1-2 not blind; round 3 named no words); his answers changed the key in one place and the transcription in eleven (NOTES.md).",
@@ -78,11 +115,13 @@
    "Python (decode.py, replay.py, control.py)"
   ],
   "models": [
+   "Anthropic Claude Opus 5.5 (blind transcriptions, blind tie-breaker, clear copy, key, reading, translation, control, this folder)",
+   "Anthropic Claude Opus 5.5 (transcription, clear copy, key check, reading, translation, control, this folder)",
    "Google Gemini (first key and transcription, 18 Dec 2026)",
-   "Anthropic Claude Opus 5.5 (transcription, clear copy, key check, reading, translation, control, this folder)"
+   "Google Gemini (location of the cipher, glosses and clear copy; first key table, report 22, 19 Dec 2026)"
   ],
   "first_date": "2026-12-18",
-  "last_date": "2026-12-19"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -144,6 +183,63 @@
    "kind": "reading",
    "what": "Reading divided into words from the key's output; every difference marked (docs/_replay.py: 620 of 648 words exact, 22 marked, 6 unread); English translation. Three spellings first marked as emendations (grosz, alls, schwere) are period forms and were unmarked.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "1523 letter: The Gemini agent located the cipher, the glossed decipherment and the clear copy in HHStAW 170 III Nr. 29 and drew a first key table from the glosses.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1523 letter: Two blind transcriptions by shape (neutral sign names, no key, no plaintext), about 97 % agreement; 38 differences judged by a blind tie-breaker.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "1523 letter: The 1525 key of catalogue 561 applied; four signs (sp, a second k, a second g, a filler null) and a closing null added from the clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "1523 letter: control.py: 896 of 1,210 letters in German words with the key; 2,000 keys with the letter values shuffled: mean 117, maximum 346.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "1523 letter: W. Williams checked the 7 doubtful signs blind; one changed (e in 'einem').",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "reading",
+   "what": "1523 letter: Reading divided into words from the key's output, every difference marked (docs/_replay.py: 247 of 257 words exact, 10 marked); English translation.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Combined the 1523 letter (PR #2817) into this target with one key.tsv after the review of 20 Dec 2026; replay over both letters 867 of 905 words exact (95.8%), 0 unmarked; control over both letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -157,9 +253,9 @@
   },
   "class": "read",
   "key": "recovered",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The values were rebuilt from the cipher against the contemporary clear copy of the same blocks in the same file (ff. 128r-129r); one sign (c) was added from the cipher itself.",
-  "key_evidence": "The key's output agrees with the clear copy block by block, almost word for word (NOTES.md, The clear copy); the cipher keeps a word the copyist left out (damit, b4 l.13) and a gutter insert the copy lacks. Control: 2,553 of 3,152 letters in German words against a maximum of 2,054 for 2,000 shuffled keys.",
+  "method": "read from existing decipherment",
+  "method_basis": "Both files hold a complete contemporary decipherment (1525: clear copy of all six blocks, ff. 128r-129r; 1523: glossed working sheet, images 024-025, and clear copy, fols. 22-26 and 29); the cipher was transcribed and checked against it, the key rebuilt from the 1525 copy and extended from the 1523 copy and glosses. The 1523 gloss and copy were recorded in the project's lead vetting of 3 Nov 2026; we first used the 1525 copy on 19 Dec 2026 and the 1523 sheet and copy on 19-20 Dec 2026.",
+  "key_evidence": "The key's output agrees with the clear copy block by block, almost word for word (NOTES.md, The clear copy); the cipher keeps a word the copyist left out (damit, b4 l.13) and a gutter insert the copy lacks. Control: 2,553 of 3,152 letters in German words against a maximum of 2,054 for 2,000 shuffled keys. The 1523 letter: Every cipher passage, decoded with the 1525 key, agrees with the clear copy of fols. 22-26 and 29 (NOTES.md, The clear copy). Control: 896 of 1,210 letters in German words against a maximum of 346 for 2,000 shuffled keys.",
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -169,8 +265,8 @@
    {
     "who": "williamsv",
     "role": "solution",
-    "date": "2026-12-19",
-    "note": "William L. L. Williams V, with Google Gemini (first key and transcription) and Anthropic Claude (transcription, clear copy, key check, reading, control); image checks by W. Williams.",
+    "date": "2026-12-21",
+    "note": "William L. L. Williams V, with Google Gemini (location of the ciphers, glosses and clear copies; first keys and transcriptions) and Anthropic Claude (transcriptions by shape and blind, clear copies, key rebuild and check, reading, control); image checks by W. Williams.",
     "source": "pull request (this folder)"
    }
   ],
@@ -179,15 +275,15 @@
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.957,
+  "fraction_read": 0.958,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 648 words of the reading, 620 exactly as the key gives them, 22 with marked letters, 6 unread; 7 unread signs.",
+  "fraction_read_source": "docs/_replay.py over both letters: 905 words of the reading, 867 exactly as the key gives them, 31 with marked letters, 6 unread; 1525: 620 of 648 (21 marked, 6 unread); 1523: 247 of 257 (10 marked).",
   "gaps": [
    {
     "item": "Seven unread signs (b1 l.3 blot, b1 l.15, b3 l.1, b3 l.8 two, b5 l.19, b5 l.22)",
     "blocker": "illegible",
-    "detail": "the archive serves microfilm images of about 1,000 px a page, no larger; the original or a colour scan would settle them."
+    "detail": "the archive serves microfilm images of 2,500 px frames of two pages, about 1,000 px a page, no larger; the original or a colour scan would settle them."
    },
    {
     "item": "Stretches not understood: b3 l.3, b3 l.8, b5 l.13, b5 l.26, b6 l.4-5, b6 l.7",
@@ -203,12 +299,27 @@
     "item": "clear_copy.txt is a first-pass reading by one reader with holes",
     "blocker": "workable",
     "detail": "a palaeographer's check of ff. 128r-129r."
+   },
+   {
+    "item": "1523 letter: 10 marked words (single letters: a p written with an x-form, writer's slips, a sign the key lacks)",
+    "blocker": "workable",
+    "detail": "an image check of the signs listed in NOTES.md, Transcription doubts."
+   },
+   {
+    "item": "1523 letter: The glossed decipherment of images 024-025 is not transcribed",
+    "blocker": "workable",
+    "detail": "it repeats the cipher passages with their plaintext and would check the key sign by sign."
+   },
+   {
+    "item": "1523 letter: clear_copy.md is a first-pass reading by one reader",
+    "blocker": "workable",
+    "detail": "a palaeographer's check of the [?] words."
    }
   ],
   "texts": [
    {
     "doc": "hhstaw-170iii-30-1525",
-    "label": "Cipher blocks 1-6 and the gutter insert (95 lines)",
+    "label": "Letter 1 (1525): cipher blocks 1-6 and the gutter insert (95 lines)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
@@ -218,7 +329,25 @@
     "read_share": 0.957,
     "summary": "Heinrich of Nassau at Charles V's court tells his brother Wilhelm that Philip of Hesse offers terms in the Katzenelnbogen dispute only out of fear of the peasants; 12,000-15,000 gulden a year is too little now that Nassau holds the 1523 judgment; ask 20,000 (at least 14,000-16,000) in lands next to Nassau, repairs and cash compensation; he expects no help from the Emperor, finds the court's practices strange, and leaves the decision to Wilhelm.",
     "cipher_words": 648,
-    "holes": 28
+    "holes": 27,
+    "reading_section": "## Letter 1",
+    "contemporary": "clear_copy.txt"
+   },
+   {
+    "doc": "hhstaw-170iii-29-1523",
+    "label": "Letter 2 (1523): cipher passages of the letter and the cipher postscript (52 lines)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "de",
+    "state": "read",
+    "read_share": 0.961,
+    "summary": "Charles V, after the death of the Marquis of Zenete, keeps the heiress and will marry her to a foreigner rather than a mighty Spanish lord; he names the Prince of Orange and Heinrich, and prefers Heinrich for his loyal service. Heinrich's friends at court advise him to accept; he will lay out his Netherlands property. The cipher postscript: the girl's grandfather did not become bishop and cardinal after his wife's death; her father was a bastard; Heinrich tells this to his brother alone. Fol. 30r: the grandfather, of the house of Mendoza, became bishop of Toledo and cardinal and ruled all Spain.",
+    "cipher_words": 257,
+    "holes": 10,
+    "reading_section": "## Letter 2",
+    "contemporary": "clear_copy_1523.md"
    }
   ],
   "human_check": {

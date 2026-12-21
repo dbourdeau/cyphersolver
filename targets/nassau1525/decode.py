@@ -1,4 +1,4 @@
-"""Catalogue 561 (nassau1525): write decryption.txt, the unedited output of key.tsv on transcription.txt.
+"""nassau1525 (letters of 1525 and 1523): write decryption.txt, the unedited output of key.tsv on transcription.txt.
 Run from the repository root: python3 targets/nassau1525/decode.py"""
 import os, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
