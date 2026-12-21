@@ -1,0 +1,198 @@
+{
+ "schema_version": 1,
+ "target": "germigny1580",
+ "title": "Constantinople, 1580: Jacques Germigny, French ambassador, to Henry III (BnF fr. 16143, Harlay): cipher of Henry III's chancery, published table checked against 16 learning lines; key partial, not validated",
+ "documents": [
+  {
+   "id": "bnf-fr16143-f64-f32",
+   "read": "not read",
+   "shelfmark": "Bibliotheque nationale de France, Manuscrits, Francais 16143 (Harlay, Correspondance de Turquie), views 32 (9 Jan 1580), 64 (11 Feb 1580), 285 (30 Sep 1581); the volume holds about 133 pieces, views 4-698",
+   "date": "9 January 1580 - 30 September 1581",
+   "year": 1580,
+   "country": "Ottoman Empire (Constantinople)",
+   "route": "Constantinople -> Henry III, King of France",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "margin",
+     "separate folio",
+     "printed edition"
+    ],
+    "source": "The manuscript holds contemporary decipherments (clear copy on a following view, or in the margin). Charriere printed 17 of the pairs: Negociations de la France dans le Levant, III-IV (1850-1853), e.g. the letter of 11 Feb 1580 at III, p. 858 ff.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 866,
+    "unit": "symbols",
+    "measured": true,
+    "file": "A.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Model readers (Claude agents) on full-resolution JPEG copies of the Gallica images of BnF fr. 16143: A.txt = 16 lines (view 32, 15 lines; view 285, 1 line; 866 glyphs, three passes and two blind-sheet rounds with the owner); V.txt = 6 lines of view 64 (one reading, 325 units). Glyph labels are forms, not values. About 130 other pieces are not transcribed.",
+    "image_quality": "fair",
+    "notes": "No BnF image is in this folder; text transcriptions with the shelfmark only."
+   },
+   "places": {
+    "from": "Constantinople",
+    "to": "Paris"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Henry III's chancery cipher of the 1580s as used by Germigny: one sign or short group per letter with several homophones, a few word signs (que, qu'il, par, la/le, les, ilz), and nulls (99, Ce, non) framing the enciphered passages inside letters written partly in clear. The sign table is published by S. Tomokiyo (Cryptiana); signs are cursive and share strokes (minims of m/n/u/i, 13/15, 8/s forms), which limits transcription.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 96,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in print",
+   "where": "The key table is published by Satoshi Tomokiyo, Cryptiana, https://cryptiana.web.fc2.com/code/henryiii.htm (section on Germigny; reconstructed on BnF NAF 22048). The plaintext exists twice over: contemporary decipherments filed in the manuscript, and 17 letters printed by Charriere (Negociations de la France dans le Levant, III-IV). Charriere (III, note to l. 63868) says the decipherment of the letter of 26 Jan 1580 no longer exists and that M. de Freville restored it. Searched 2 Nov and 19 Dec 2026: nothing on fr. 16143 or Germigny in the repository (clone at 87f0c4ba, main at 80afc1b5af5 on 19 Dec 2026), in its pull requests or issues; DECODE 19 Dec 2026: 'Germigny' and '16143' 0 records.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext",
+   "published reading"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout directed the work and answered three blind sign sheets on glyph shapes (2 Nov 2026); Claude agents transcribed, built the key and ran the measure. No human read the images of the held-out lines.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-11-02",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-11-02",
+   "kind": "transcription",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "16 lines of views 32 and 285 transcribed in four passes (segmentation rules hashed before application) and aligned line by line with their contemporary decipherment.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "key from source",
+   "technique": [
+    "EM alignment",
+    "key matching"
+   ],
+   "what": "Tomokiyo's table used as prior; EM alignment of the glyphs to the clear letters on the 16 learning lines; values kept at >= 15%. Agreement of the decoded learning lines with their clear text (in sample): 0.64 (table alone 0.50).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Key frozen, six lines of view 64 transcribed and frozen, decoded once and compared with the printed Charriere text against 200 shuffled keys. Characters 0.324; best witness 0.335. Criterion not met.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-19",
+   "verdict": "fail",
+   "notes": "One measure on the six first enciphered lines of view 64 (11 Feb 1580), held out since 2 Nov 2026: 325 units, 238 decoded letters, compared with the first 6000 characters of Charriere's printed letter (noisy Internet Archive OCR). Characters 0.324, best of 200 shuffled keys 0.335 (median 0.300); criterion >= 0.85 and >= best witness + 0.30 not met. The result does not distinguish the key from chance. It measures the transcription as much as the key: in sample the same transcription reaches only 0.64 on its own lines, and the held-out lines are one rough reading by a model. The protocol was hashed before the transcription and before the clear text was read, locally only (PR #1014 convention not met)."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "The table is Tomokiyo's; here it is only re-fitted on 16 lines against the contemporary decipherment and is not validated on held-out lines.",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Published sign table of the Germigny cipher (Cryptiana), used as the prior of the alignment.",
+    "source": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Decipherments of the time filed in BnF fr. 16143 (view 36 for the letter of 9 Jan 1580, marginal for 30 Sep 1581), and Charriere's printed text (Negociations de la France dans le Levant, III-IV) for the clear text of the held-out letter.",
+    "source": "https://archive.org/details/ngociationsdel03charuoft"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription of 16 + 6 lines and the frozen key (Claude agents); blind sheets answered by Brice Dudout.",
+    "date": "2026-12-19"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "transcription of the glyph forms is the bottleneck: in-sample agreement 0.64",
+    "blocker": "workable",
+    "detail": "Minims of m/n/u/i and the 13/15, 8/s forms cannot be settled mechanically on this scan; a second reader of the signs, or a duplicate of the same letter (views 233 and 237), would help."
+   },
+   {
+    "item": "16 of the 17 printed pairs and the pairs known only from the manuscript are not transcribed",
+    "blocker": "workable",
+    "detail": "Only 16 lines of view 32/285 and 6 lines of view 64 were read."
+   },
+   {
+    "item": "four letters without any clear text (25 Apr 1581, 2 Sep 1581, 16 Sep 1582, 27 Dec 1583) not read",
+    "blocker": "not-attempted",
+    "detail": "They would be the only new readings."
+   },
+   {
+    "item": "second system of 1583-84 not examined",
+    "blocker": "not-attempted",
+    "detail": "The table of 1580-81 is assumed to be the Tomokiyo table; this was checked on views 32 and 285 only."
+   }
+  ],
+  "notes": "Key partial, not validated. The sign table is Tomokiyo's; the plaintexts exist (manuscript and Charriere). This entry adds text transcriptions, the re-fitted values on 16 lines, and one failed held-out measure, declared as it came out.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no reading claimed; the key is decoded and read nowhere beyond the learning lines, whose clear text is the contemporary decipherment",
+  "key_file": "K1_key.tsv",
+  "texts": [
+   {
+    "doc": [
+     "bnf-fr16143-f64-f32"
+    ],
+    "label": "Held-out lines of view 64 (decoded with the frozen key)",
+    "transcription": "V.txt",
+    "decryption": "decodage-V-K1.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Decoding of six lines (238 letters) that does not match the printed text beyond chance (0.324 against a best witness of 0.335)."
+   }
+  ],
+  "key_evidence": "None beyond the learning lines: the single held-out measure failed (characters 0.324, best witness 0.335, threshold 0.85)."
+ }
+}

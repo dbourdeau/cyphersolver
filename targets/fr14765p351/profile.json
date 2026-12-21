@@ -7,8 +7,8 @@
       "id": "fr14765p351",
       "read": "read in part",
       "shelfmark": "BnF Français 14765",
-      "date": "18th century?",
-      "year": "unknown",
+      "date": "1773 (volume compiled by Denis Molinier: Alchimie de Flamel, écrite en chiffres, en 12 clefs; Biblissima, OpenEdition pupo/8428 Fig. 20); Lasry's report: 18th century?",
+      "year": 1773,
       "country": "unknown",
       "language": "French",
       "cleartext_in_document": "unknown",
@@ -55,7 +55,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "no",
-      "where": "none known to Lasry's report or to our spot-check; no literature search made here",
+      "where": "none known to Lasry's report or to our spot-check; the volume (Alchimie de Flamel, écrite en chiffres, en 12 clefs, Denis Molinier, 1773) has not been screened for Molinier's own decipherment of p. 351 (NOTES, Escalation)",
       "found": "not found"
     },
     "inputs": [
@@ -89,7 +89,8 @@
     },
     {"date": "2026-10-22", "kind": "verification", "what": "Full texts listed in outcome.texts (George Lasry's request of 22 Oct 2026): decryption = lasry_entry.md (excerpts and translation from George Lasry's BnF cipher research report); his full transcription and decryption are not in the repository (needs contributor: George Lasry).", "result": "partial"},
     {"date": "2026-10-24", "kind": "literature search", "what": "George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 14765 — p351): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.", "result": "failed"},
-    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.881 (whole), 0.982 (deciphered passages); state read in part.", "result": "partial"}
+    {"date": "2026-10-24", "kind": "reading", "what": "George Lasry's report PDF (24 Oct 2026) received and extracted to lasry/report/ (summary, key image, excerpt and translation, full Readable text by folio); outcome.texts now points at his full text. Read share 0.881 (whole), 0.982 (deciphered passages); state read in part.", "result": "partial"},
+    {"date": "2026-12-21", "kind": "literature search", "what": "Review round 19 (issue #2790, AI agent review): attribution of the volume to Denis Molinier (pseudo-Flamel, Alchimie de Flamel, écrite en chiffres, en 12 clefs, 1773) recorded from Biblissima (BnF data), OpenEdition pupo/8428 Fig. 20 (its Arsenal location is wrong) and the Alchemy Website mss2081. Order of Christ checked (Biblissima and Alchemy Website), former shelfmark Supp. fr. 680 checked (Alchemy Website, secondary); 15 April 1773 and the Jung citation not checked. MIN-AN CHU's seven proposed fills (FEN among them, as a proposal only) recorded in NOTES as held for George Lasry, not applied. The volume is not yet screened for Molinier's own decipherment.", "result": "partial"}
   ],
   "outcome": {
     "class": "read in part",
@@ -121,9 +122,16 @@
         "note": "with ChatGPT Astra 6 and Anthropic Opus 5.5; BnF cipher research",
         "date": "2026-10-10",
         "source": "BnF cipher research (report sent to Daniel Bourdeau, 13 Oct 2026)"
+      },
+      {
+        "who": "syberfisherman",
+        "role": "identification",
+        "note": "MIN-AN CHU: identified the volume as pseudo-Flamel, Alchimie de Flamel, écrite en chiffres, en 12 clefs, compiled by Denis Molinier, 1773 (former shelfmark Supp. fr. 680); his seven proposed sign fills are held for George Lasry and not credited unless Lasry accepts them",
+        "date": "2026-12-20",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2790"
       }
     ],
-    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. 93.3% identified (61 ?), so below the complete bar. Alchemical recipe, page ends with a flourish; date \"18th century?\" unverified.",
+    "notes": "Result by George Lasry, not by this project. Spot-check 13 Oct 2026 (batch A): confirmed. 93.3% identified (61 ?), so below the complete bar. Alchemical recipe, page ends with a flourish. The volume is Denis Molinier's pseudo-Flamel compilation of 1773 (NOTES, Attribution; issue #2790); whether it holds his own decipherment of p. 351 is not yet screened.",
     "first_break": true,
     "texts": [
       {

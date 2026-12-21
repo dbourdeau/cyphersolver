@@ -59,8 +59,9 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "no",
-   "found": "not found",
+   "exists": "partial",
+   "where": "F. Bernhart, \"Kronauer's Liber Amicorum (1783-1792)\", Ars Quatuor Coronatorum 69 (1957), p. 115 (entry \"Page 23 s.\" = fol. 28r): the sense of the heading, the date line and the signature (\"Dreamed and sketched, Vienna, Oct., 5875, by Paul Malvieux\"), about 16 of 85 words; no text of the eight-line body and no key",
+   "found": "after reading",
    "used": false
   },
   "inputs": [
@@ -173,6 +174,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 408 tokens, 36 types, de-1740s order 4: reading -2.05 per letter; random keys -6.709 (z 6.3); key annealed onto shuffled ciphertext best -3.342 (mean -3.426, z 21.4); annealer on the real text -2.088. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Issue #2830 (fauxnatty): Bernhart, AQC 69 (1957), p. 115 checked on the AQC PDF (PDF p. 132). The entry is fol. 28r (bracketed by the entries of 27 Nov 1791 and of J. N. Richter, 13 Oct 1784). Bernhart gives the sense of the heading, date line and signature (Paul Malvieux; year 5785 in his prose, 5875 in his dateline) and no text of the body or key. Recorded as a partial earlier reading in print found after ours; the body reading, key and method are unchanged. His report of a second Malvieux at his p. 62 r. added to Escalation.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -263,6 +270,12 @@
     "role": "transcription",
     "date": "2026-12-18",
     "note": "William L. L. Williams V: second transcription, blind sheet KR (reader 1) and the settled places (PR #2593), with the Duet agent (Anthropic Claude) and Claude (Anthropic Claude Opus 5.5)"
+   },
+   {
+    "who": "fauxnatty",
+    "role": "identification",
+    "date": "2026-12-20",
+    "note": "found Bernhart, AQC 69 (1957), p. 115, the partial earlier reading in print of fol. 28r (heading, date line, signature Malvieux), issue #2830"
    }
   ],
   "key_file": "key.json",

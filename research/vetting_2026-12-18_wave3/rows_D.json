@@ -1,0 +1,81 @@
+[
+ {
+  "year": 1718,
+  "date": "2 Feb 1718",
+  "title": "Abbe du Bourg (Radiguet), Vienna, to Abbe Dubois, 2 Feb 1718, 'part Cypher': about 140 bare number groups after a clear opening, copy in the intercepted correspondence (BL Add MS 61574 ff. 173-174)",
+  "correspondents": "Abbe Jean-Baptiste Radiguet du Bourg, French chargé d'affaires at Vienna -> Abbe Dubois",
+  "place": "Vienna",
+  "language": "French (numerical cipher, numbers 1 to about 560)",
+  "region": "France",
+  "period": "1701-1800",
+  "shelfmark": "British Library, Add MS 61574 ff. 173-174 (DECODE R8086)",
+  "folio_note": "3 images: f. 173 (clear French about the peace proposals of the Porte and the Congress, then 'J'ay appris Monsieur que parmy la 36.75.' and five lines of numbers, about 60 groups), the docket leaf ('Vienne 2 fevr 1718 a Mons. l'abbe du Bois, du Mr du Bourg, NB part Cypher'), and f. 174 (seven lines of numbers, about 80 groups, closing formula and signature in clear).",
+  "cls": "C",
+  "status": "Bare on all three images seen at 1800 px from 3000x4000, 18-19 Dec 2026: no plaintext above, between or after the number lines, whereas the sibling letters of Chateauneuf, La Marck, Rottembourg and Poussin in the volume carry a clerk's interlined plaintext. Du Bourg wrote only this one letter in the volume, so no gloss of his own key survives in it; its key must be found from the text itself or from the ministry's other du Bourg letters.",
+  "why": "A despatch of the French agent at Vienna to Dubois during the Quadruple Alliance negotiation (Porte, Congress of Passarowitz, Emperor's forces in Italy), with the secret passage after 'parmy la' left bare in the intercept copy.",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "score_note": "Scored from the images seen 19 Dec 2026: about 140 groups of a one-to-three-digit nomenclator in one hand, in a known context (the clear opening says what the letter is about), which gives cribs for names and places.",
+  "verify": "Transcribe the number groups of ff. 173-174; compare with the glossed numbers of the sibling letters in Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin: one nomenclator may be shared by the ministry) and with du Bourg's cipher letters to Gualterio (BL Add MS 20335, 1716-19, partly in cipher).",
+  "links": [
+   {
+    "label": "DECODE record 8086",
+    "href": "https://de-crypt.org/decrypt-web/RecordsView/8086"
+   },
+   {
+    "label": "BL catalogue, Add MS 61574 (searcharchives)",
+    "href": "https://searcharchives.bl.uk/catalog/040-001950571"
+   }
+  ],
+  "seen": "image",
+  "source": "DECODE residue sweep follow-up, wave 3 vetting, 19 Dec 2026",
+  "prior_art": "DECODE R8086 status N/A, no decryption text; no du Bourg record with a decipherment on DECODE; Tomokiyo, Lasry and editions: nothing for du Bourg 1718 found.",
+  "needs_archive_scan": "no",
+  "access_note": "DECODE (login, cookie); BL images are not public domain",
+  "access": "online",
+  "decode_ids": [
+   8086
+  ],
+  "key_in_volume": "The 35 sibling letters of Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin) are glossed in a clerk's hand and give partial numerical nomenclators for other correspondents; none is du Bourg's, so nothing here is a key for this letter. Not tested.",
+  "vetting": {
+   "date": "2026-12-18",
+   "by": "dbourdeau with Claude (wave 3 vetting)",
+   "seen": {
+    "kind": "scan",
+    "where": "DECODE R8086 (images I36565 P1-P3), British Library Add MS 61574 ff. 173-174, viewed at 1800 px from 3000x4000, 19 Dec 2026",
+    "extent": "About 140 number groups: f. 173 one clear half page, 'la 36.75.' and five lines of about 12 groups; f. 174 seven lines of about 11 groups, then the closing formula and signature in clear.",
+    "cipher": "Numerical nomenclator (numbers 1 to about 560 separated by full stops) inside a clear French letter; the numbers are bare, with no plaintext written above, beside or after them and no facing clear copy, unlike the glossed sibling letters in the same volume."
+   },
+   "prior_art": {
+    "decode": "R8086 status N/A with no decryption file; DECODE keyword search for 'du Bourg' returns only R8086 for this correspondent and 'Dubois' no 1718 record (decode_search.py, 19 Dec 2026).",
+    "tomokiyo": "Tomokiyo's GL.htm and french.htm fetched and searched for Bourg, Dubois, Chateauneuf and 1718: no mention.",
+    "lasry": "Not on Lasry's GL.htm list and nothing under du Bourg in docs/lasry/ (grepped).",
+    "edition": "No printed edition of du Bourg's Vienna despatches of 1718 found; the BL catalogue calls the volume intercepted correspondence, 'partly cipher, copy' (searcharchives.bl.uk 040-001950571); Bourgeois, La diplomatie secrete au XVIIIe siecle, vol. 1, covers the period from the Quai d'Orsay originals and was not opened here.",
+    "literature": "Web search on du Bourg, Vienna, 1718, Dubois and cipher found only catalogue records (BL, TNA SP 78/170 for 1720-21) and no study of this cipher."
+   },
+   "key_check": "No key tried. The glossed numbers of the sibling letters belong to other correspondents' nomenclators and were not compared number by number; the ministry may have given du Bourg a table of his own.",
+   "key_in_volume": "The 35 sibling letters of Add MS 61574 (Chateauneuf, La Marck, Rottembourg, Poussin) are glossed in a clerk's hand and give partial numerical nomenclators for other correspondents; none is du Bourg's, so nothing here is a key for this letter. Not tested.",
+   "duplicates": "known.py '61574' 'du Bourg' 'R8086': only the Dubois volume row of the DECODE residue sweep (candidates_B, verdict partly_read, which lists R8086 as bare) and CATALOGUE.md's note on catalogue 294 (keys-in-hand list, plaintext over 26 siblings, R8086 named among twelve unglossed despatches); no entry or lead has R8086 as its own row.",
+   "searches": [
+    {
+     "query": "known.py '61574' 'du Bourg' 'R8086'",
+     "result": "Only the volume-level residue row and the CATALOGUE.md note on catalogue 294 mention R8086; no separate entry or lead for this letter."
+    },
+    {
+     "query": "decode_search.py 'du Bourg' 'Dubois'",
+     "result": "R8086 is the only record for du Bourg; no DECODE record carries a decipherment of a du Bourg letter."
+    },
+    {
+     "query": "web: du Bourg Vienna 1718 despatch Dubois cipher 'Add MS 61574'",
+     "result": "BL catalogue lists f. 173 as 'partly cipher, copy' in the intercepted correspondence; no decipherment or edition is named."
+    },
+    {
+     "query": "web: du Bourg French envoy Vienna 1717 1718 Dubois cipher decipherment edition",
+     "result": "Only catalogue records (BL, TNA SP 78/170 of 1720-21) and Bourgeois's survey turned up; no study or edition of this cipher."
+    }
+   ],
+   "verdict": "open"
+  }
+ }
+]

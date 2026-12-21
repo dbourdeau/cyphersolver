@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The king&#x27;s brother-in-law, who ran Swedish finances during the German war, reporting in cipher to the king in the field in 1631. An unread cipher of 24 Mar 1631, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 453","item":"https://cyphersolver.com/solve/453.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e902955">
+<link rel="stylesheet" href="style.css?v=e0c8aaf0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 453 · class B · priority 4.8 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 453 · class B · priority 4.8 · in progress</p>
   <h1>Johan Casimir (Count Palatine) → Gustav II Adolf: own-hand report on the finance administration, partly ciphered</h1>
   <p class="sub">The king's brother-in-law, who ran Swedish finances during the German war, reporting in cipher to the king in the field in 1631.</p>
   <dl class="facts">
@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>In progress here.</strong> <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/casimir1631/NOTES.md" rel="noopener">targets/casimir1631</a> is working on this cipher (status: in progress (pre-registered held-out test of frozen Key K5 in `verification/MESURE-K5-0104-0107.out` ended OVERALL VERDICT: FAIL — combined S_seg = 0.792 against 0.85 bar, though 17th-c LM Viterbi passed both languages and French 0104R passed S_seg = 0.917; overall 12 of 541 cipher words = 2.2% read across all seven documents; only catalogue 5349 is read in part at 12/13 = 92.3% strictly from Rosetta-attested values, while the six longer dispatches remain decoded, not read; post-diagnostic Key K6 is untested and excluded from all counts)). Read its NOTES.md before you start, and hand it to your agent with this page: it records what was transcribed, tried and ruled out, and the next step.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/453.html</p>
@@ -74,6 +75,10 @@
 This page: https://cyphersolver.com/solve/453.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
+
+START HERE: the project is already working on this cipher. Read these notes before anything else and
+build on them; they record what was transcribed, tried and ruled out, and the next step:
+  https://github.com/dbourdeau/cyphersolver/blob/main/targets/casimir1631/NOTES.md  (status: in progress (pre-registered held-out test of frozen Key K5 in `verification/MESURE-K5-0104-0107.out` ended OVERALL VERDICT: FAIL — combined S_seg = 0.792 against 0.85 bar, though 17th-c LM Viterbi passed both languages and French 0104R passed S_seg = 0.917; overall 12 of 541 cipher words = 2.2% read across all seven documents; only catalogue 5349 is read in part at 12/13 = 92.3% strictly from Rosetta-attested values, while the six longer dispatches remain decoded, not read; post-diagnostic Key K6 is untested and excluded from all counts))
 
 BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+453&amp;catalogue=453
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
@@ -89,20 +94,23 @@ THE CIPHER
     - NAD record: https://sok.riksarkivet.se/arkiv/8TtlIVq4RKzLK5xGrqPuW1
 
 WHAT IS KNOWN
-  Status: Catalogue: "Ang. finansförvaltningen (duplett, delvis chiffrerad)". No decipherment noted. Not on DECODE, not in the repo. Royal chancery keys of 1620-1650 survive (SE/RA/202/1, "Kanslichiffer"; DECODE Chifferklaver låda II). Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Dec 2026): The primary witness of this finance report is Riksarkivet, Skrivelser till Gustav II Adolf, R0002222 image 0107R; it is in targets/casimir1631 as document "453" (Viktor Kvant, PR #2909): blind transcription and a decode with the frozen key K5 in a pre-registered held-out test that failed overall (combined S_seg 0.792 against 0.85); decoded, not read (0 of 63 cipher words read).
+  Still open: All of it: a chancery nomenclator (Kanslichiffer, SE/RA/202/1) or glossed copies outside R0002222; the duplicate SE/RA/757/36/II/48 itself not scanned.
+  History and prior art: Catalogue: "Ang. finansförvaltningen (duplett, delvis chiffrerad)". No decipherment noted. Not on DECODE, not in the repo. Royal chancery keys of 1620-1650 survive (SE/RA/202/1, "Kanslichiffer"; DECODE Chifferklaver låda II). Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.
+  Outcome so far: In progress here, in targets/casimir1631/.
   Prior-art check: open (checked 26 Oct 2026: known.py, DECODE list, web search)
   Check first: Order or request a scan; test the 1620s-30s chancery keys in SE/RA/202/1 and the DECODE Chifferklaver låda II records.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/casimir1631/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/casimir1631/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/casimir1631/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +150,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/casimir1631/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+453&amp;target=catalogue+453
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -159,12 +167,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
 <div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> The primary witness of this finance report is Riksarkivet, Skrivelser till Gustav II Adolf, R0002222 image 0107R; it is in targets/casimir1631 as document "453" (Viktor Kvant, PR #2909): blind transcription and a decode with the frozen key K5 in a pre-registered held-out test that failed overall (combined S_seg 0.792 against 0.85); decoded, not read (0 of 63 cipher words read).</p><p class="ko"><i class="o">open</i> All of it: a chancery nomenclator (Kanslichiffer, SE/RA/202/1) or glossed copies outside R0002222; the duplicate SE/RA/757/36/II/48 itself not scanned.</p>
 
-
-<p><b>Status and prior art.</b> Catalogue: "Ang. finansförvaltningen (duplett, delvis chiffrerad)". No decipherment noted. Not on DECODE, not in the repo. Royal chancery keys of 1620-1650 survive (SE/RA/202/1, "Kanslichiffer"; DECODE Chifferklaver låda II). Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open (checked 26 Oct 2026: known.py, DECODE list, web search).</p>
+<p><b>History and prior art.</b> Catalogue: "Ang. finansförvaltningen (duplett, delvis chiffrerad)". No decipherment noted. Not on DECODE, not in the repo. Royal chancery keys of 1620-1650 survive (SE/RA/202/1, "Kanslichiffer"; DECODE Chifferklaver låda II). Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.</p>
+<p><b>Outcome so far.</b> In progress here, in targets/casimir1631/. Prior-art check: open (checked 26 Oct 2026: known.py, DECODE list, web search).</p>
 <p><b>Check first.</b> Order or request a scan; test the 1620s-30s chancery keys in SE/RA/202/1 and the DECODE Chifferklaver låda II records.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/casimir1631/NOTES.md" rel="noopener">targets/casimir1631/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/casimir1631" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -187,7 +195,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9ef9faee"></script>
-<script src="site.js?v=9e902955"></script>
+<script src="catalogue-data.js?v=1a78f734"></script>
+<script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

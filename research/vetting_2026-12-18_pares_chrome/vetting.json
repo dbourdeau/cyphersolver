@@ -1,0 +1,279 @@
+{
+ "7275": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/2210540 (AHN ESTADO,1153, dbCode 35020395), image 075. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+   "extent": "Image 075: four lines of numbers and signs (about 60 groups) inside a clear Spanish letter, Rome, early 1646.",
+   "cipher": "Four lines of numeric and sign groups in the body of the letter ('ha: 26q oc ... 20 167 569 ...'); no gloss between the lines, in the margin or on the leaf. The decipherment of images 125 and 133-134 of the same unit is a separate item."
+  },
+  "prior_art": {
+   "decode": "decode_search.py on 'Albornoz' found no record; not on DECODE.",
+   "tomokiyo": "No Albornoz 1646 page found on Cryptiana (site and web search).",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "No edition of Albornoz's Rome letters to Castel-Rodrigo found.",
+   "literature": "Web search found no decipherment of AHN ESTADO,1153 image 075."
+  },
+  "key_check": "Key rebuilt in the repository from glossed Philip IV letters (targets/albornoz1646/NOTES.md); not required for the verdict.",
+  "duplicates": "known.py 'ESTADO,1153' and 'Albornoz': the target targets/albornoz1646 (Part 1, AHN ESTADO,1153 image 075, in progress) is this same passage.",
+  "searches": [
+   {
+    "query": "known.py ESTADO,1153 Albornoz",
+    "result": "Hits targets/albornoz1646/NOTES.md Part 1: same image 075, status in progress"
+   },
+   {
+    "query": "decode_search.py Albornoz",
+    "result": "0 records on DECODE (shallow keyword search)"
+   },
+   {
+    "query": "web search Gil de Albornoz 1646 cifra Castel-Rodrigo ESTADO 1153",
+    "result": "nothing on this letter"
+   }
+  ],
+  "verdict": "duplicate",
+  "closed": "Same passage as targets/albornoz1646 Part 1 (AHN ESTADO,1153 image 075, four cipher lines, partial decode already recorded there); not a new entry."
+ },
+ "7043": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4735509 (AGS Guerra y Marina leg. 19, dbCode 18854211), images 366-368 (cipher) and 365, 369 (neighbours). Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+   "extent": "Three pages of cipher, images 366-368 (old f. 118 and its continuation): about 45 lines of invented signs in itemised paragraphs, each opening with the same sign pair; running totals 104 U, 188 U, 210 U in clear in the margin. Image 365 is the endorsement of the preceding document; image 369 is a blank or endorsed verso. Coordinator re-check 18 Dec 2026 in Chrome.",
+   "cipher": "Invented letter-like signs in paragraphs of 3 to 5 lines, each item opening with the same sign pair; a short line of signs closes the second leaf. The left margin has clear numerals (amounts) and the clear words 'galeras' and a short heading, but no decipherment between the lines or in the margin of either leaf; neighbouring leaves 366 and 369 were not opened, so a clear copy filed beside them is not excluded. The margins carry a clerk's clear notes per paragraph (amounts in ducats, 'U'; a few words such as 'galeras', 'bituallas', 'pan'): a précis of sums, not a decipherment of the text. No clear copy filed beside it (images 365, 369 checked)."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Guerra y Marina': 0 records; not on DECODE.",
+   "tomokiyo": "Cryptiana web search for Simancas Guerra y Marina 1545 sign cipher: nothing.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "Not in a printed calendar (Guerra y Marina leg. 19 has only the PARES inventory).",
+   "literature": "Web search for the legajo and a 1545 sign cipher found no decipherment (Benavent's Simancas cipher papers do not cite it)."
+  },
+  "key_check": "No key seen in the unit's description or on the leaves; none known in this repository for this item.",
+  "duplicates": "known.py 'Guerra y Marina, leg. 19' and 'GYM,LEG,19': only this lead's own rows (and the Dudout TAMIS candidate file it came from).",
+  "searches": [
+   {
+    "query": "known.py Guerra y Marina leg. 19",
+    "result": "only the lead's own rows"
+   },
+   {
+    "query": "web: Guerra y Marina leg. 19 Simancas cifra signos 1545 descifrado",
+    "result": "no document on this legajo or a 1545 sign cipher"
+   },
+   {
+    "query": "PARES description 4735509 notes",
+    "result": "'El folio 118 en cifra', no decipherment recorded"
+   }
+  ],
+  "verdict": "open"
+ },
+ "4409": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/12878378 (AHNOB SANTA CRUZ C.51 D.198-215, dbCode 40351379), images 41-43; image 42 opened at full size, 38-53 viewed as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom. D.212 is placed at images 41-43 from the PARES inventory order (D.211 Villanueva 20 Dec at 38-40, D.213 envelope at 44); the leaves carry no D. number.",
+   "extent": "Three leaves (images 41-43): a letter of Philip IV, Madrid 21 Dec 1635, in clear Spanish with short runs of numeric groups.",
+   "cipher": "Short runs of numerals and signs inside the clear text. On image 42 the cipher run at the head carries a margin note 'de Santa Margarita y S. Honorato no eran menester ocho dias' and another run has the margin note 'el Estrecho en que estaban las cosas del de Milan'; an interlinear 'assistiendo la contra gente de la armada' stands over a further run."
+  },
+  "prior_art": {
+   "decode": "decode_search.py not run for 'Santa Cruz' (too broad); the Santa Cruz 1635 letters are on the site as targets/santacruz1635.",
+   "tomokiyo": "No Cryptiana page on the Santa Cruz 1635 letters.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "PARES inventory 12878378 lists D.212 as 'parcialmente cifrada' with no decipherment entry, but the leaves carry contemporary glosses.",
+   "literature": "Brackx (issue 183) and Vander Galien edited the 1635 cipher letters of this unit; D.212 is not among their readings."
+  },
+  "key_check": "Key held: the 1635 general cipher sheet in targets/santacruz1635 (key_held); not tested on D.212.",
+  "duplicates": "known.py 'SANTA CRUZ,C.51,D.212': lead 4409 and targets/santacruz1635 (which lists D.212 as not seen).",
+  "searches": [
+   {
+    "query": "known.py SANTA CRUZ,C.51,D.212",
+    "result": "lead 4409 itself and targets/santacruz1635 NOTES (D.212 not seen)"
+   },
+   {
+    "query": "PARES description 12878378 scope D.212",
+    "result": "'Carta, parcialmente cifrada' of Philip IV, Madrid 1635-12-21"
+   },
+   {
+    "query": "web search Santa Cruz 1635 Felipe IV carta cifrada Santa Margarita San Honorato",
+    "result": "no decipherment of D.212 found"
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Images 41-43 (identified by order, see seen.where): at least two cipher runs on image 42 have contemporary margin glosses and a third an interlinear gloss; the remaining runs on 41 and 43 were not checked for glosses.",
+  "key_held": "1635 general cipher sheet in targets/santacruz1635 (not tested on D.212)."
+ },
+ "7042": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/1353807 (AHN Diversos-Titulos_Familias 3550 Leg.14 Exp.59, dbCode 11102020), images 24 and 26. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+   "extent": "Image 24: clear letter of Baracaldo with one numeric group of six numbers; image 26: a two-column list of code names (Espana = la familia, Francia = la vecindad, ...). The other two units (1353834, 1354008) were not opened.",
+   "cipher": "Image 24 has the cipher group '4.15.14.28.2.18' with letters written above the figures by the recipient (a period gloss); image 26 is the code-name list in the same unit."
+  },
+  "prior_art": {
+   "decode": "decode_search.py on 'Baracaldo' and 'Riansares': 0 records.",
+   "tomokiyo": "No Cryptiana page on the Riansares papers.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "No edition of the Riansares papers' cipher letters found.",
+   "literature": "Issue 1519 and 1656 reports (Dudout) only."
+  },
+  "key_check": "Key in the unit: code-name list on 1353807 image 26 and alphabet key on 1353834 image 47 (per the lead; image 26 seen).",
+  "duplicates": "known.py 'Baracaldo': only this lead, the Dudout TAMIS files and sweep_2026-11_spain_nobility_aca (sibling unit 1353704 left out as partial existing decipherment).",
+  "searches": [
+   {
+    "query": "known.py Baracaldo",
+    "result": "lead 7042, issue 1519 files, ACA sweep README on sibling 1353704"
+   },
+   {
+    "query": "decode_search.py Baracaldo Riansares",
+    "result": "0 records each"
+   },
+   {
+    "query": "PARES description 1353807",
+    "result": "'Contiene cartas cifradas y lista de nombres en clave'"
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "Period glosses written over the cipher on 1353807 image 24; per the lead the glosses cover part of the letters in all three units and the unglossed remainder is a separate question. Only image 24 and the name list on image 26 were opened here.",
+  "key_in_volume": "Code-name list on 1353807 image 26; alphabet table on 1353834 image 47 (not opened here)."
+ },
+ "2707": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3939375 (AHNOB OSUNA CT.15 D.5, dbCode 12312008), image 2; show/3935263 (CT.18 D.45, 8 images) and show/3936479 (CT.18 D.56, 5 images) as records and thumbnails only. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+   "extent": "D.5: two lines of letter-and-number groups at the foot of image 2 (Brussels, 18 Feb 1651).",
+   "cipher": "D.5: two lines of mixed letters and numbers in a clear letter, with a margin note in the same hand block 'quiera Dios se disponga la mat.a de manera que ... un buen ano' beside them, i.e. a gloss. D.56 record: 'Carta parcialmente cifrada y descifrada'. D.45(2) record: 'parcialmente cifrado'; no cipher found in its thumbnails."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Galarreta': 0 records.",
+   "tomokiyo": "No Cryptiana page.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "No edition of the Infantado embassy letters.",
+   "literature": "targets/antequera1654 NOTES records the same hits."
+  },
+  "key_check": "No key seen.",
+  "duplicates": "known.py 'OSUNA,CT.15,D.5' and 'Galarreta': lead 2707, its sweep candidate and targets/antequera1654 (which notes the lead stays a lead).",
+  "searches": [
+   {
+    "query": "known.py OSUNA,CT.15,D.5 Galarreta",
+    "result": "lead, sweep candidate, targets/antequera1654"
+   },
+   {
+    "query": "PARES description 3936479 (CT.18 D.56)",
+    "result": "'Carta parcialmente cifrada y descifrada'"
+   },
+   {
+    "query": "PARES description 3935263 (CT.18 D.45)",
+    "result": "'parcialmente cifrado'; no signs found on thumbnails"
+   }
+  ],
+  "verdict": "partly_read",
+  "closed": "D.5 has a margin gloss beside its two cipher lines (image 2) and D.56 is catalogued as deciphered; D.45(2) was not seen to carry cipher."
+ },
+ "2706": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3937262 (AHNOB OSUNA CT.260 D.151-194, dbCode 43600348), image 65 full size, images 61-80 as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom.",
+   "extent": "Images 63-66 (D.177): about 60 lines of a ciphered copy; images 67-70 a clear copy (the translation, D.178).",
+   "cipher": "D.177 is a vowel-for-numeral substitution ('b6gn3' = buena, 'g69' = que); the unit's description reads 'Copia de una carta cifrada y traduccion de la misma (D.177 y D.178)' and a clear copy follows. All other letters in the 44 documents are plain Spanish."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Tercia': 0 records.",
+   "tomokiyo": "No Cryptiana page.",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "No edition of the Tercia letters.",
+   "literature": "None found."
+  },
+  "key_check": "No key needed: the cipher is a vowel-to-figure substitution and the clear copy is filed.",
+  "duplicates": "known.py 'OSUNA,CT.260' and 'Tercia': only this lead and its sweep candidate.",
+  "searches": [
+   {
+    "query": "known.py OSUNA,CT.260 Tercia",
+    "result": "lead and candidate only"
+   },
+   {
+    "query": "PARES description 3937262 scope",
+    "result": "'Copia de una carta cifrada y traduccion de la misma (D.177 y D.178)'"
+   },
+   {
+    "query": "image 65 and thumbnails 67-70",
+    "result": "cipher copy followed by clear copy"
+   }
+  ],
+  "verdict": "read",
+  "closed": "Unit CT.260 D.151-194: the only cipher is D.177 (images 63-66), and its translation D.178 (images 67-70) is filed with it."
+ },
+ "2705": {
+  "date": "2026-12-18",
+  "by": "dbourdeau with Claude (PARES Chrome vetting)",
+  "seen": {
+   "kind": "scan",
+   "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/3920970, /3920971, /3920972 (AHNOB OSUNA CT.80 D.10, D.11, D.12; dbCodes 16326919, 16326927, 16326934): D.10 images 1-8 (image 2 full size), D.11 images 1-4 and D.12 images 1-4 as thumbnails. Viewed 18 Dec 2026 in Claude in Chrome (Spanish VPN); PARES image service serves at most about 915 x 1250 px per leaf, so 'full size' here is that maximum, checked by zoom. Coordinator re-check 18 Dec 2026: D.11 images 1-7 (cipher on images 4-5) and D.12 images 1-7 (cipher on images 1-2) opened at the PARES maximum; bare.",
+   "extent": "D.10 (Brussels/Madrid, 22 Aug 1685): cipher on images 1, 2, 4, 5 (about 60 lines); D.11 and D.12: numeric/sign runs of 8-12 lines on pages 4 of D.11 and 2 of D.12. About 100 lines in all.",
+   "cipher": "Runs of numerals and letters with over-bars and hooks (e.g. '24 m 20 p o 30 J 11 . 20 30 z f') inside clear Spanish letters of Antonio de la Pena Zuniga; nothing written between the lines or in the margins of the pages viewed, and no decipherment on images 6-8 of D.10 (clear close, endorsement)."
+  },
+  "prior_art": {
+   "decode": "decode_search.py 'Pena Zuniga' and 'Osuna': 0 records.",
+   "tomokiyo": "No Cryptiana page on this correspondence (web search).",
+   "lasry": "cryptiana.web.fc2.com/code/GL.htm fetched 18 Dec 2026 and searched for the correspondents, archive and place: no match.",
+   "edition": "No edition of the Duke of Bejar's Flanders correspondence; PARES notes 'Mensaje parcialmente cifrado. Posiblemente destinado al Duque de Bejar'.",
+   "literature": "Web search (Pena Zuniga, Bejar, Neuhausel 1685, cifra) found nothing."
+  },
+  "key_check": "No key seen in the three records; none known in this repository.",
+  "duplicates": "known.py 'AHNOB, OSUNA,CT.80' and 'Pena Zuniga': this lead and its sweep candidate only.",
+  "searches": [
+   {
+    "query": "known.py OSUNA,CT.80 Pena Zuniga",
+    "result": "lead and sweep candidate only"
+   },
+   {
+    "query": "decode_search.py Pena Zuniga / Osuna",
+    "result": "0 records on DECODE (shallow keyword search)"
+   },
+   {
+    "query": "web: Antonio de la Pena Zuniga carta cifrada Amberes 1685 Bejar",
+    "result": "no source found on this letter or decipherment"
+   },
+   {
+    "query": "PARES descriptions 3920970-2",
+    "result": "'Mensaje parcialmente cifrado', no decipherment noted"
+   }
+  ],
+  "verdict": "open",
+  "key_in_volume": "None found: the unit has no key leaf among the 22 leaves viewed (D.12 images 5-7 and D.11 images 5-7 were not opened)."
+ },
+ "2710": {
+  "unvetted": "Record https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/13363563 is not digitised (PARES shows 'No images associated to the unit of description); its contents list names no cipher item beyond the title 'remitiendo dos cifras'; needs a scan from the AHNOB."
+ },
+ "2709": {
+  "unvetted": "Both records (3948294 and 3949446) have no images on PARES; record 3949446 is a different item (FRIAS C.1389 D.28, 'Cifrada en parte, con su correspondiente trascripcion'). Needs scans from the AHNOB."
+ },
+ "2704": {
+  "unvetted": "PARES record 3938963 (OSUNA CT.535 D.30) has no images online (checked 18 Dec 2026); the cipher cannot be seen without a scan from the AHNOB."
+ },
+ "2703": {
+  "unvetted": "All eight PARES records of OSUNA C.1977 D.8-33 (3941899, 3941903, 3942032, 3941896, 3941897, 3941971, 3942034, 3942039) have no images online (checked 18 Dec 2026); needs scans from the AHNOB."
+ },
+ "2702": {
+  "unvetted": "PARES records 3911374 and 3911378 (OSUNA CP.56 D.4, D.8; 'Carta cifrada en parte') have no images online (checked 18 Dec 2026); needs scans from the AHNOB."
+ },
+ "1941": {
+  "unvetted": "PARES record 3964723 (FRIAS C.1397 D.10, Milazzo, 2 Oct 1674) has no images online (checked 18 Dec 2026), so the cipher cannot be seen; needs a scan from the AHNOB."
+ },
+ "2701": {
+  "unvetted": "OSUNA C.1635 D.130-134 (PARES 5608534, 23 images): the record says D.131 and D.133 are 'cifrada', but thumbnails of all 23 images and full views of images 8 and 19 show only a fast cursive in plain Spanish (place names legible); no cipher signs seen, though the other two records (5612014, 5596134) were not opened."
+ },
+ "2700": {
+  "unvetted": "OSUNA C.1634 D.124 (PARES 6063091, 8 images) was not opened this pass; the 'cifrada' note is a series-wide cataloguer remark ('es muy probable que se trate de correspondencia cifrada') shared with 2699 and 2701."
+ },
+ "2699": {
+  "unvetted": "OSUNA C.1634 D.127-132 (PARES 6063148, 16 images; 6063155, 2 images): D.133 is clear; images 13-15 of 6063148 are a fast cursive hand that reads as plain Spanish ('castylla' legible) and probably not cipher, but a cipher in disguised letterforms is not ruled out; no verdict from one hand."
+ }
+}

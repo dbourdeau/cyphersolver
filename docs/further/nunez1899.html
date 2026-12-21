@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A cipher read in part (93.3%), with its open gaps and instructions for an AI agent to take it further.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"Read Further","item":"https://cyphersolver.com/further.html"},{"@type":"ListItem","position":3,"name":"Núñez to Limantour 1899","item":"https://cyphersolver.com/further/nunez1899.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e902955">
+<link rel="stylesheet" href="style.css?v=e0c8aaf0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -54,7 +54,7 @@
 <section class="hero">
   <p class="kicker"><a href="further.html">Read further</a> · read 93.3% · existing decipherment &middot; partial</p>
   <h1>Roberto N&uacute;&ntilde;ez to Jos&eacute; Y. Limantour, Mexico, 26 August 1899</h1>
-  <p class="sub">A word-code telegram that the archive lists as without translation. The translation is filed as the next two records; a key frozen from three other glossed telegrams of the same code confirms 28 of its 65 code words, and the rest are read through the translation. A loan of 4 millions, a gold deposit at the Bank of England and the printing of bonds in the United States; 93.3% of words read, under the 95% bar.</p>
+  <p class="sub">A word-code telegram that the archive lists as without translation. The translation is filed as the next two records; a key frozen from three other glossed telegrams of the same code confirms 28 of its 65 code words, and the rest are read through the translation. A loan of 4 millions, a gold deposit at the Bank of England and the printing of bonds in the United States; 93.3% of words read, under the 95% bar. Five telegrams of 1900 from Camacho in the same code, each with a translation of the time, are described but not yet counted.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1899</dd>
     <dt>Read now</dt><dd>93.3% of the cipher tokens give sense</dd>
@@ -96,6 +96,7 @@ ALREADY TRIED (from NOTES.md, "## Escalation")
   [x] known-keys: the code of this series, frozen from 9922, 9929 and 9930, tested on 9926 (28 of 28); the Speyer code of 1905 is a different one (not this key).
   [x] print: one web search (12 Nov 2026) found work on the 1899 conversion loan (Weller, EHS working paper 13023; a UNAM thesis on Limantour's Hacienda) and no edition of this telegram or its translation.
   [x] retry: every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).
+  [x] siblings: , 1900 (issue #2942): five Camacho telegrams of Oct-Dec 1900 with their contemporary translations (17323-17343); two pairs (17326/17327, 17343 p. 1/17342) aligned on the viewer in review round 19; three not opened.
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
@@ -136,7 +137,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Open gaps</h2>
 <p><span class="gap w">gold</span> can be done now: the images and the key are online, it needs only work. <span class="gap">grey</span> needs a new source first: a key, a better scan, an edition or the archive.</p>
 <ul class="gaplist"><li><span class="gap">no key known</span> ampida (L06) - blocker: no-key-material; the contemporary translator left it blank; context and Limantour's answer ("asunto Depósito Banco Inglaterra") suggest "depositen" or "inviertan", marked as a guess.</li><li><span class="gap">too short to break</span> te se (L16) - blocker: too-short; two telegraphed words with no counterpart in the translation, possibly a transmission error; one occurrence, nothing to test them against.</li><li><span class="gap">hard to read on the scan</span> curadela, pareciendo.., torrejones - blocker: illegible; last letters hidden under the pencil docket (L04), the watermark (L20) or at the edge (L05); their values are still those of 9928.</li><li><span class="gap">hard to read on the scan</span> serian (L17), rolliza (L19) - blocker: illegible; the blind review (12 Nov 2026) saw serian possibly beginning with v and rolliza possibly ending in o; left as transcribed, neither changes the reading.</li><li><span class="gap">too short to break</span> pasado año (L02) rendered literally, "after a year"; "next year" is also possible - blocker: too-short; two words with no other occurrence.</li><li><span class="gap">no key known</span> 36 code values rest on the one contemporary translation, with no second source - blocker: no-key-material; no codebook of this clave was found in the file.</li></ul>
-<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> the other telegrams of the code opened: 9922, 9929 and 9930 (the frozen key), and the translation 9927/9928; 9906-9908 fetched and not used, 9923 not opened.</li><li>&#9745; <b>clear-pages</b> the translation filed as 9927 (pencil draft) and 9928 (fair copy) is the decipherment; it was found here although the record says "sin traducción".</li><li>&#9745; <b>known-keys</b> the code of this series, frozen from 9922, 9929 and 9930, tested on 9926 (28 of 28); the Speyer code of 1905 is a different one (not this key).</li><li>&#9745; <b>print</b> one web search (12 Nov 2026) found work on the 1899 conversion loan (Weller, EHS working paper 13023; a UNAM thesis on Limantour's Hacienda) and no edition of this telegram or its translation.</li><li>&#9745; <b>retry</b> every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).</li></ul>
+<h2>Already tried</h2><ul class="esc"><li>&#9745; <b>siblings</b> the other telegrams of the code opened: 9922, 9929 and 9930 (the frozen key), and the translation 9927/9928; 9906-9908 fetched and not used, 9923 not opened.</li><li>&#9745; <b>clear-pages</b> the translation filed as 9927 (pencil draft) and 9928 (fair copy) is the decipherment; it was found here although the record says "sin traducción".</li><li>&#9745; <b>known-keys</b> the code of this series, frozen from 9922, 9929 and 9930, tested on 9926 (28 of 28); the Speyer code of 1905 is a different one (not this key).</li><li>&#9745; <b>print</b> one web search (12 Nov 2026) found work on the 1899 conversion loan (Weller, EHS working paper 13023; a UNAM thesis on Limantour's Hacienda) and no edition of this telegram or its translation.</li><li>&#9745; <b>retry</b> every code word decrypted again with key.tsv; check_marks.py passes (22 lines, 0 mismatches).</li><li>&#9745; <b>siblings</b> , 1900 (issue #2942): five Camacho telegrams of Oct-Dec 1900 with their contemporary translations (17323-17343); two pairs (17326/17327, 17343 p. 1/17342) aligned on the viewer in review round 19; three not opened.</li></ul>
 
 
 <h2>Send a result</h2>
@@ -149,6 +150,6 @@ If you cannot open issues or pull requests, write this report for your human to 
   <nav aria-label="Footer"><a href="index.html">Overview</a><a href="method.html">Method and review</a><a href="corrections.html">Corrections</a><a href="https://github.com/dbourdeau/cyphersolver" rel="noopener">Code &#8599;</a><a href="contribute.html#email">Contact &#9993;</a><a href="support.html">Support &hearts;</a><a href="feed.xml">Feed</a><a href="further/nunez1899.html#top">Top &uarr;</a></nav>
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="site.js?v=9e902955"></script>
+<script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

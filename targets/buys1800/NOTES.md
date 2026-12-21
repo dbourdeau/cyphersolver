@@ -1,8 +1,8 @@
 # buys1800 — W. Buys at Stockholm, 1800 (Nationaal Archief 2.01.08 inv. 313)
 
 Status: in progress (maintainer review, 9 Dec 2026, PR #1590). The 16 dispatches transcribed are already solved by
-their clear copies of the time; the open cipher text is No. 26 (March 1800), which has no clear copy and is not yet
-decoded (no image of it in this tree; 9 Dec 2026 sweep). The texts entries, translations and reading reviews of the
+their clear copies of the time; No. 26 (March 1800), long thought to have no clear copy, has one on scan 0451R (found by
+Muthana03, PR #2841, 20 Dec 2026), not yet transcribed here. The texts entries, translations and reading reviews of the
 other 15 dispatches are still to do before a page. Method in the profile: read from existing decipherment (the table alone places about half the letters).
 
 **Lead 7050 (issue #1519).** Found in the TAMIS visual sweep on 8 Dec 2026. Class **already solved**: every dispatch tested has a contemporary clear copy inserted next to it in the volume. The contribution is the cipher (new to the catalogue), 16 transcribed dispatches (9,098 groups), and a rebuilt table that passed a pre-registered blind test.
@@ -50,16 +50,16 @@ Bar: S ≥ 0.85 and ≥ best of 200 shuffled tables + 0.30. S_mono (metric propo
 - Profile made valid: method `read from existing decipherment` (was the non-schema "key recovered from adjacent
   plaintext"; the texts come from the copies, the key is partial), `contemporary` field for the clear copy, an English
   translation of No. 46 (`translation_U341.md`), credit roles and enum values fixed.
-- Lead 7050 stays open in `research/leads.json` until No. 26 is decoded or found to have a copy elsewhere.
+- Lead 7050 stays open in `research/leads.json` until No. 26 is decoded or found to have a copy elsewhere. (20 Dec 2026: 7050, by then a catalogue entry for No. 26, is closed as read elsewhere, since No. 26's clear copy is on scan 0451R; see Remaining gaps.)
 
 ## Remaining gaps
-- No. 26 (March 1800, scan 0450 right), no clear copy - blocker: needs-physical-access (no image or transcription of it in this tree; the Nationaal Archief images are not public and nationaalarchief.nl was refused by this session's network, 9 Dec 2026); with an image, decode it with table v5, then extend the table from what reads
+- No. 26 (March 1800, scan 0450 right) - blocker: workable. **Its clear copy has been found (20 Dec 2026):** Muthana03 (PR #2841) located it on scan 0451 (right page) of inv. 313, and the round-18 review opened scan 0451 at 2400 px: "N° 26 Secreet / van den Minister Buys / Wilhelmsberg by Norkoping den 29e Maart 1800", clear Dutch beginning "Met den persoon dien De L'Isle en ik na Rusland wilden zenden ...", signed "(:get:) W: Buys". No. 26 is therefore a cipher with a contemporary clear copy like the other 16, and catalogue 7050 is closed as read elsewhere (the contemporary copy). Still to do here: transcribe the cipher of scan 0450R and the clear copy of 0451R as a 17th pair, and use it to test or extend table v5 (credit Muthana03 for the find).
 - One-letter values and many homophones (920 doubtful codes of table v4) - blocker: open-codes; settle them from the 16 pairs
 - Texts entries, translations and reading reviews for the other 15 dispatches with clear copies - blocker: not-attempted; needed before a write-up
 
 ## Escalation
 - [x] siblings: the 16 dispatches of inv. 313 with clear copies transcribed; Buys's St Petersburg dispatches of 1801-02 (inv. 317-318, toulon1803) not compared
-- [x] clear-pages: every clear copy in inv. 313 found by the sweep used; none for No. 26
+- [x] clear-pages: every clear copy in inv. 313 found by the sweep used; No. 26's clear copy found on scan 0451R by Muthana03 (PR #2841, 20 Dec 2026), not yet transcribed
 - [x] known-keys: Berlin 1796-1800 table (PREREG-313: other code), Van Haeften's Vienna 1798 table (PREREG-313b: indeterminate)
 - [ ] print: not searched (Colenbrander's Gedenkstukken for 1795-1840 is the likely edition)
 - [x] key-rebuild: table v1 to v5 from the pairs; blind test PREREG-313e PASS (S_mono 0.949)

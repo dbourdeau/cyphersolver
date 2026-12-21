@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="The one de Cointet book still open; his other books were enciphered quotations, so the remaining blocks probably hide quoted texts. An unread cipher of 1975, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 10782","item":"https://cyphersolver.com/solve/10782.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e902955">
+<link rel="stylesheet" href="style.css?v=e0c8aaf0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -66,7 +66,6 @@
 </section>
 
 <main>
-<div class="callout blue"><p><strong>Being worked on.</strong> benhammersley announced work on this cipher on 2026-12-17; the notice stands until 2026-12-31. It is there to avoid double work and holds nothing back: a verified result from anyone is still merged and credited.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/10782.html</p>
@@ -93,20 +92,23 @@ THE CIPHER
     - MoMA 1642.2012: https://www.moma.org/collection/works/163394
 
 WHAT IS KNOWN
-  Status: Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext.
+  Known so far (checked 21 Oct 2026): Grid transcribed; one turning-grille traversal and crib tests give no reading; the 21 blocks avoid immediate letter repeats (targets/cointet1975, Ben Hammersley, PR #2608). Clear quotations identified by Yefim Shifrin (2022).
+  Still open: The whole grid and every other letter block and number group: no key; needs the other pages of the book (Vimeo video unavailable) and evidence of the construction or a matching source text.
+  History and prior art: Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext. Attempted 17-19 Dec 2026 by Ben Hammersley (targets/cointet1975, PR #2608): the 13x13 grid transcribed and tested against one turning-grille traversal (row-major) and against cribs, with no key or reading; the 21 letter blocks avoid immediate repeats (adjacent-repeat statistic). Kept open.
   Outcome so far: not yet attempted by the project
   Prior-art check: Cipherbrain 2022 comments: quotations identified on some pages; grid and other blocks unread.
   Check first: Transcribe the open blocks from the Vimeo video. Test the 13x13 grid as a turning grille, and the blocks against the identified source texts.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/cointet1975/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/cointet1975/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/cointet1975/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -146,7 +148,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/cointet1975/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10782&amp;target=catalogue+10782
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,12 +164,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> A square of capital letters with no word breaks (first row S A M O L H U X B E G Q R). No decipherment on or with the page. (https://scienceblogs.de/klausis-krypto-kolumne/files/2022/01/Cointet-Few-Drawings-2.png (still from the Air de Paris video https://vimeo.com/310600001, reproduced in Schmeh 2022), viewed 15 Dec 2026; checked 2026-12-15 by Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import) <a href="https://scienceblogs.de/klausis-krypto-kolumne/files/2022/01/Cointet-Few-Drawings-2.png" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Grid transcribed; one turning-grille traversal and crib tests give no reading; the 21 blocks avoid immediate letter repeats (targets/cointet1975, Ben Hammersley, PR #2608). Clear quotations identified by Yefim Shifrin (2022).</p><p class="ko"><i class="o">open</i> The whole grid and every other letter block and number group: no key; needs the other pages of the book (Vimeo video unavailable) and evidence of the construction or a matching source text.</p>
 
-
-<p><b>Status and prior art.</b> Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext.</p>
+<p><b>History and prior art.</b> Schmeh EBL 00113, unsolved (listed by the publisher's name 'Quelle/Source' on the list index; titled A Few Drawings in the entry and the 2022 posts). Readers traced several clear quotations (Mishima, Sacher-Masoch's Venus in Furs, the Durrell-Miller letters). Still unread: the 13x13 letter grid (a turning grille is suspected), the other letter blocks and the number groups. One reader measured an index of coincidence of 0.045 and English-like frequencies, so some blocks may be pseudo-ciphertext. Attempted 17-19 Dec 2026 by Ben Hammersley (targets/cointet1975, PR #2608): the 13x13 grid transcribed and tested against one turning-grille traversal (row-major) and against cribs, with no key or reading; the 21 letter blocks avoid immediate repeats (adjacent-repeat statistic). Kept open.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: Cipherbrain 2022 comments: quotations identified on some pages; grid and other blocks unread..</p>
 <p><b>Check first.</b> Transcribe the open blocks from the Vimeo video. Test the 13x13 grid as a turning grille, and the blocks against the identified source texts.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/cointet1975/NOTES.md" rel="noopener">targets/cointet1975/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/cointet1975" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9ef9faee"></script>
-<script src="site.js?v=9e902955"></script>
+<script src="catalogue-data.js?v=1a78f734"></script>
+<script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

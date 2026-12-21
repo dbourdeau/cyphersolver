@@ -1,0 +1,17 @@
+cipher: 43 groups, 43 distinct, range 57-1450
+  two-digit groups: [(5, 71), (8, 61), (9, 57), (38, 99)]
+  groups >= 100: 39; no values from 100 through 425
+1789 candidate: 41 whitespace/lexical tokens including ampersands
+  repeated normalized tokens: {'a': 3, '&': 2, 'une': 2}
+  extra cipher groups if every token is encoded: 2
+  strict one-part alignments with any null positions: 0
+1900 candidate: 45 whitespace/lexical tokens including ampersands
+  repeated normalized tokens: {'a': 3, 'et': 2, 'une': 2, 'mon': 2}
+  extra cipher groups if every token is encoded: -2
+  strict one-part alignments with any null positions: 0
+1789 candidate without ampersands: 39 tokens
+  ciphertext groups >= 100: 39
+  wrote unverified null/alignment hypothesis: alignment_1789_h2.tsv
+matched synthetic one-part control: recovered key; 48 null placements consistent
+two-part/homophonic word-code hypothesis: not falsified, but every assignment is underdetermined because no cipher group repeats
+analysis complete

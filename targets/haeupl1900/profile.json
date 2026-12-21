@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "haeupl1900",
+  "title": "Maria Häupl ternary digit-and-dot cipher postcards, Oberperfuss & Kematen (c. 1900-1905, catalogues 7260 & 7261)",
+  "documents": [
+    {
+      "id": "cat-7260-oberperfuss",
+      "read": "read",
+      "shelfmark": "Kurt Klieber collection, Maria Häupl postcard, Gruss aus Oberperfuss, printed publisher number 34742",
+      "date": "c. 1900-1905",
+      "year": 1902,
+      "country": "Austria",
+      "route": "Unidentified sender -> Maria Häupl (Innsbruck)",
+      "places": {
+        "from": "Oberperfuss",
+        "to": "Innsbruck"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear text on the card. Raimund Mair's 29 Mar 2026 comment on innsbruck-erinnert.at (comment-72822) proposed a reading of an 'Obere Karte' without naming the card or transcribing the marks; here the scan is transcribed and verified sign-by-sign."
+      },
+      "length": {
+        "tokens": 122,
+        "distinct": 23,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cards/7260/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://innsbruck-erinnert.at/wp-content/uploads/2025/10/Klieber_1.webp",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Transcribed from the 1640x2500 facsimile across the central block (L01-L06), lower-right corner (L07), right vertical margin (L08), and inverted top margin (L09)."
+      }
+    },
+    {
+      "id": "cat-7261-kematen",
+      "read": "read",
+      "shelfmark": "Kurt Klieber collection, Maria Häupl postcard, Gruss aus Kematen, printed publisher number 8136",
+      "date": "c. 1900-1905",
+      "year": 1902,
+      "country": "Austria",
+      "route": "Baar -> Maria Häupl ('Midele', Innsbruck)",
+      "places": {
+        "from": "Kematen in Tirol",
+        "to": "Innsbruck"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No clear text on the card. Independently verified sign-by-sign against Raimund Mair's 29 Mar 2026 comment-72822 on innsbruck-erinnert.at."
+      },
+      "length": {
+        "tokens": 48,
+        "distinct": 17,
+        "unit": "symbols",
+        "measured": true,
+        "file": "cards/7261/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://innsbruck-erinnert.at/wp-content/uploads/2025/11/Klieber_3.webp",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 4 lines (48 tokens) transcribed cleanly from the 2500x1637 facsimile."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Ternary digit-and-dot substitution on digits 1..8 with 1, 2, or 3 dots in alphabetical order (4. = ch; 7.. = v, 7... = u), with diaeresis dots placed above 5... and 7... for ö and ü, and word spacing preserved.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": true,
+      "note": "1 to 3 dots follow each digit 1..8; umlaut diaeresis dots above 5... and 7... denote ö and ü."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://innsbruck-erinnert.at/chiffrierte-liebesbotschaften/#comment-72822",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "access",
+      "what": "Downloaded the 1640x2500 facsimile Klieber_1.webp from innsbruck-erinnert.at and cropped the central block, rotated right margin, and inverted top margin.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis"
+      ],
+      "what": "Transcribed all 122 digit-and-dot tokens independently and recovered the exact 23-sign alphabetical ternary table (including 4.=ch and diaeresis ö/ü).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations against the German lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "first_break": false,
+    "key_evidence": "Shared ternary digit-and-dot alphabet (digits 1..8 with 1..3 dots) verified sign-by-sign across both Klieber_1 (cat. 7260, 122 symbols) and Klieber_3 (cat. 7261, 48 symbols), confirming Raimund Mair's 29 Mar 2026 readings and identifying which card is 'Obere Karte' (7260) vs 'Untere Karte' (7261).",
+    "fraction_read": 0.973,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Combined measured cipher-word count across both cards: 25/26 (cat. 7260, 1 marked slip) + 11/11 (cat. 7261) = 36/37 (0.9730).",
+    "verification": [
+      "key confirms",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "raimund-mair",
+        "role": "prior solution",
+        "date": "2026-03-29",
+        "note": "Published the readings of both cards ('Obere Karte' and 'Untere Karte') in comment-72822 on innsbruck-erinnert.at."
+      },
+      {
+        "who": "raimund-mair",
+        "role": "key or decipherment used",
+        "date": "2026-03-29",
+        "note": "Prior decipherment on innsbruck-erinnert.at (comment-72822) confirmed sign-by-sign and linked to Klieber_1 (cat. 7260) and Klieber_3 (cat. 7261)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Transcribed both Klieber_1 (cat. 7260) and Klieber_3 (cat. 7261) sign-by-sign, built the mechanical replay, and confirmed which card corresponds to Raimund Mair's 'Obere Karte' (7260) and 'Untere Karte' (7261), with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entries 7260 and 7261."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "cat-7260-oberperfuss",
+        "label": "9-line German cipher message on Gruss aus Oberperfuss postcard to Maria Häupl",
+        "transcription": "cards/7260/transcription.txt",
+        "decryption": "cards/7260/decryption.txt",
+        "reading": "cards/7260/reading.md",
+        "translation": "cards/7260/translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 26,
+        "holes": 1,
+        "read_share": 0.9615,
+        "floor_used": false,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2930 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Dialect German sentences, consistent with the digit-dot alphabet and with Raimund Mair's published reading; one clipped letter marked. Not compared sign by sign with the Klieber_1 facsimile (from the #2853 review)."
+        },
+        "summary": "Affectionate Tyrolean postcard thanking Maria ('Liebstes Weibi') for her lovely cards, sending warm kisses, and arranging to meet on Saturday when she is home ('Bussi mein Herz!')."
+      },
+      {
+        "doc": "cat-7261-kematen",
+        "label": "4-line German cipher message on Gruss aus Kematen postcard to Maria Häupl",
+        "transcription": "cards/7261/transcription.txt",
+        "decryption": "cards/7261/decryption.txt",
+        "reading": "cards/7261/reading.md",
+        "translation": "cards/7261/translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 11,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2930 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Checked line by line against the Klieber_3 facsimile in the #2854 review; every sign decodes; plain German, agrees with Mair."
+        },
+        "summary": "Short Tyrolean postcard asking Maria ('Midele') why she was so moody yesterday, signed by Baar."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

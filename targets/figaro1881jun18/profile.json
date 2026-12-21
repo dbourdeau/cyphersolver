@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "target": "figaro1881jun18",
+  "title": "83 cipher notice in Le Figaro, 1881-06-18 (catalogue 5686)",
+  "documents": [
+    {
+      "id": "5686",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1881-06-18, classified notices, 83.; Müller crop 18810618-83.jpg",
+      "year": 1881,
+      "date": "1881-06-18",
+      "country": "France",
+      "language": "Italian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Proposed reading by Daniel Navarro Leiva (Samedi 18.6.1881 - 18810618-83.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 72,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1881/18810618-83.jpg).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Alphanumeric monoalphabetic substitution of Italian (digits 0–8 and letters b–h, x; typesetter 'o' for '0' in o4c4 = bene).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/Dani-Navarr0/Ciphers",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 20 Dec 2026: blind visual transcription, cross-language simulated annealing recovery of Italian plaintext, mechanical replay, and 5,000-trial Italian control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 72 printed signs across three lines from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Cross-language simulated annealing (lang/lexicons/it.json.gz) recovered all 16 Italian words cleanly.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis",
+        "simulated annealing"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/it.json.gz Italian character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 20 (PR #2933, AI agent review): stray ).jpg. removed from the transcription source and the pasted crop parentheticals from NOTES; 5686 count corrected to 15 of 16 words and the older o4c4 doubts line removed; reading review recorded.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Alphanumeric monoalphabetic key independently recovered via blind Italian simulated annealing; matches prior attribution to Daniel Navarro Leiva.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "date": "2026-12-06",
+        "note": "Published the Italian monoalphabetic key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "key or decipherment used",
+        "date": "2026-12-06",
+        "note": "Published the Italian monoalphabetic key and reading in Dani-Navarr0/Ciphers (pointed to in #2435)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-20",
+        "note": "Sign-by-sign transcription check against Didier Müller's crop / Gallica and mechanical replay for catalogue #5686, with AI assistance (Gemini)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "new cipher",
+        "note": "Hosted Le Figaro personal-notice crop (linked with SHA-256 in sources.tsv, not republished)."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5686",
+        "reading_review": {"grade": "B", "by": "PR review of #2933 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Coherent Italian under a one-to-one substitution; same as Navarro Leiva's reading; o4c4 is a printer's o for 0."},
+        "language": "it",
+        "state": "read",
+        "summary": "Understood well, my adored Lucia. Always buy Figaro Saturday and Tuesday. I send you a kiss. T.",
+        "read_share": 0.9375,
+        "floor_used": true,
+        "cipher_words": 16,
+        "holes": 1,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.9375,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "15 of 16 words exact in replay (1 marked: o for 0 in [b]ene); graded read under the Figaro short-text rule.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-20",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/it.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}

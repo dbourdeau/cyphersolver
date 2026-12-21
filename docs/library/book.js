@@ -27,19 +27,55 @@ const EXT = BOOK !== 'ljs51';                     // a book described by a confi
 const VOY = BOOK === 'voynich';
 // ?book=w-<slug>: a write-up from the closed stacks, bound in the browser from its own page (genbook.js)
 const GEN = /^w-/.test(BOOK);
-const gen = GEN ? await (await import('./genbook.js')).makeGenBook(BOOK) : null;
 const BASE = GEN ? 'gen:' : !EXT ? '' : VOY ? (params.get('data') || 'voynich/') : `books/${BOOK}/`;
-const config = GEN ? gen.config : EXT ? await (await fetch(BASE + 'config.json')).json() : null;
+// Start independent requests together. Reuse the shelf list for the chooser below.
+const useStage = (!EMBED || MOGILA) && !DESK;
+const bookFirst = !EMBED && !MOGILA && params.get('view') === 'book' && params.get('intro') !== '1';
+const hashOpening = new URLSearchParams(location.hash.slice(1)).get('o');
+const initialOpening = bookFirst && /^[0-9]+$/.test(hashOpening) ? hashOpening : params.get('open');
+function openingFor(count) {
+  return Math.max(0, Math.min(count, parseInt(initialOpening ?? (MOGILA && !EXT ? '66' : '0'), 10) || 0));
+}
+const firstScans = new Map();
+async function loadPages() {
+  const list = await fetch(BASE + 'pages.json').then(r => r.json());
+  if (bookFirst && (!EXT || VOY)) {
+    const c = openingFor(VOY ? list.length - 1 : (list.length - 1) / 2);
+    // Start the visible scans while the outlines are still downloading.
+    const faces = VOY ? [list[c - 1]?.back, list[c]?.front] : [list[2*c - 1], list[2*c]];
+    for (const face of faces) if (face?.id && face !== list.at(-1)) {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.fetchPriority = 'high';
+      const path = BASE + 'pages/' + face.id + '.jpg';
+      img.src = path;
+      firstScans.set(path, img);
+      img.decode().catch(() => firstScans.delete(path));
+    }
+  }
+  return list;
+}
+const shelfList = !EMBED || MOGILA || EXT ? fetch('books/index.json').then(r => r.ok ? r.json() : []).catch(() => []) : Promise.resolve([]);
+const [gen, fileConfig, filePages, meshes, FINISH, atmosphere, stage, soundMod, library, shelfEntry] = await Promise.all([
+  GEN && import('./genbook.js').then(m => m.makeGenBook(BOOK)),
+  !GEN && EXT && fetch(BASE + 'config.json').then(r => r.json()),
+  !GEN && loadPages(),
+  !GEN && loadCutMeshes(),
+  !DESK ? import('./materials.js') : null,
+  useStage && !bookFirst && import('./atmosphere.js'),
+  useStage ? import('./stage.js') : null,
+  useStage ? import('./sound.js') : null,
+  !EMBED && !MOGILA && !bookFirst && import('./library.js'),
+  EXT && !GEN && !VOY ? shelfList.then(list => list.find(b => b.id === BOOK)) : null,
+]);
+const config = GEN ? gen.config : fileConfig;
 const LTR = EXT && (config.direction ?? 'ltr') !== 'rtl';   // read left to right: the model is mirrored
 // A dispatch is laid on the table as a folded letter (letter.js), not as a bound book: the shelf lists say which
 // (books/index.json and books/writeups.json carry form 'letter' and the docket, from the target's profile).
 // ?form=book shows it bound; ?form=letter folds any book from the shelf.
-const shelfEntry = EXT && !GEN && !VOY ? await fetch('books/index.json').then(r => r.ok ? r.json() : []).then(l => l.find(b => b.id === BOOK)).catch(() => null) : null;
 const formEntry = GEN ? gen.entry : shelfEntry;
 const LETTER = EXT && !VOY && params.get('form') !== 'book' && (params.get('form') === 'letter' || formEntry?.form === 'letter');
 const letterMod = LETTER ? await import('./letter.js') : null;
-// In the Ẓāhirīya room the book on the table gets the room's surface finishes (materials.js): paper fibre, leather grain
-const FINISH = !DESK ? await import('./materials.js') : null;   // in every room (the desk view keeps it plain)
 const S = EXT ? config.dims.heightMm / 180 : 1;
 // The model is built for a right-to-left codex. A left-to-right one is that model mirrored in x: every
 // x written to a mesh is multiplied by MX, and faces are drawn on the other side. (A negative scale on the
@@ -51,26 +87,47 @@ if (MOGILA) {
   document.body.classList.add('mogila');
   document.getElementById('gothicViewport').hidden = false;
 }
-const pages = GEN ? gen.pages : await (await fetch(BASE + 'pages.json')).json();   // LJS 51: 225 images, the last is the spine
-// The cut-out leaves' outlines: leaf-meshes.bin + .meta.json (written by the build from leaf-meshes.json; a third the
-// bytes and no large JSON to parse), else the JSON itself.
+const pages = GEN ? gen.pages : filePages;   // LJS 51: 225 images, the last is the spine
+// Undo compress_reader_meshes in the site build. Fall back to the original
+// binary on older browsers or when the compressed asset is unavailable.
+async function meshBytes() {
+  if ((!EXT || (VOY && !params.has('data'))) && typeof DecompressionStream === 'function') {
+    try {
+      const r = await fetch(BASE + 'leaf-meshes.delta.gz');
+      if (r.ok) {
+        const stream = r.body.pipeThrough(new DecompressionStream('gzip'));
+        return { bin: await new Response(stream).arrayBuffer(), delta: true };
+      }
+    } catch { /* use the uncompressed file */ }
+  }
+  const r = await fetch(BASE + 'leaf-meshes.bin');
+  if (!r.ok) throw new Error('missing outlines');
+  return { bin: await r.arrayBuffer(), delta: false };
+}
 async function loadCutMeshes() {
   try {
-    const [meta, bin] = await Promise.all([fetch(BASE + 'leaf-meshes.meta.json').then(r => r.ok ? r.json() : Promise.reject()),
-      fetch(BASE + 'leaf-meshes.bin').then(r => r.ok ? r.arrayBuffer() : Promise.reject())]);
+    const [meta, { bin, delta }] = await Promise.all([fetch(BASE + 'leaf-meshes.meta.json').then(r => r.ok ? r.json() : Promise.reject()), meshBytes()]);
     if (bin.byteLength !== (meta.v * 4 + meta.i) * 2) throw new Error('size');
     const V = new Uint16Array(bin, 0, meta.v * 4), I = new Uint16Array(bin, meta.v * 8, meta.i), out = {};
+    if (delta) {
+      const fields = V.slice();
+      let n = 0;
+      for (let k = 0; k < 4; k++) {
+        let prev = 0;
+        for (let j = k; j < V.length; j += 4) V[j] = prev = (prev + fields[n++]) & 65535;
+      }
+      for (let j = 1; j < I.length; j++) I[j] += I[j - 1];
+    }
     let v = 0, i = 0;
     for (const [id, nv, ni, rest] of meta.leaves) {
-      const vertices = new Array(nv);
-      for (let k = 0; k < nv; k++, v += 4) vertices[k] = [V[v] / 100, V[v + 1] / 100, V[v + 2] / 100, V[v + 3] / 100];
-      out[id] = { vertices, indices: Array.from(I.subarray(i, i + ni)), ...rest };
+      out[id] = { packed: V.subarray(v, v + nv * 4), indices: I.subarray(i, i + ni), ...rest };
+      v += nv * 4;
       i += ni;
     }
     return out;
   } catch { return (await fetch(BASE + 'leaf-meshes.json')).json(); }
 }
-const cutMeshes = GEN ? gen.cutMeshes : await loadCutMeshes();
+const cutMeshes = GEN ? gen.cutMeshes : meshes;
 const leaves = [];
 let spineImg;
 if (EXT) {                                                 // one object per leaf, plus the spine photograph
@@ -129,7 +186,7 @@ const pixelRatio = () => Math.max(Math.min(devicePixelRatio, 2), Math.min(device
 renderer.setPixelRatio(pixelRatio());
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-renderer.shadowMap.autoUpdate = !EMBED;
+renderer.shadowMap.autoUpdate = !EMBED && !bookFirst;
 let redraw = true;
 const tickers = [];   // things in the room that animate on their own for a while (each returns true while it moves)
 renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -161,13 +218,14 @@ const fill = new THREE.DirectionalLight(0xd8e4ff, 0.35); fill.position.set(2, 1.
 // linear radiance. Tone mapping a bright window before blending the pane
 // clips its highlight and makes even sunlit glass look uniformly gray.
 let roomBuffer, displayScene, displayCamera;
-let roomReady = Promise.resolve();
+let roomReady = Promise.resolve(), requestRoom;
+let roomBuilding = false, deskOnly = bookFirst;
 const roomOffset = new THREE.Vector3();
 // The room's air and lens (atmosphere.js): shade, sunlight through the windows, glow, depth of field, grain. It
 // draws the scene into its own half-float buffer, so the glass's linear blending below is kept.
-const atmos = (!EMBED || MOGILA) && !DESK ? (await import('./atmosphere.js')).createAtmosphere({ renderer, scene, camera }) : null;
+let atmos = atmosphere ? atmosphere.createAtmosphere({ renderer, scene, camera }) : null;
 if (atmos && MOGILA) atmos.set('bakedTone', 1);   // the photographed scan keeps the light it was photographed in
-if (!atmos && !EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
+if (!bookFirst && !atmos && !EMBED && !MOGILA && renderer.extensions.has('EXT_color_buffer_float')) {
   const gl = renderer.getContext();
   const samples = gl.getInternalformatParameter(gl.RENDERBUFFER, gl.RGBA16F, gl.SAMPLES);
   roomBuffer = new THREE.WebGLRenderTarget(1, 1, {
@@ -230,6 +288,31 @@ if (MOGILA) {
     status.textContent = `${SULTANHASAN ? 'The Sultan Hasan complex' : 'The Gothic library'} could not load. The book is still available.`;
     console.error(error);
   });
+} else if (bookFirst) {
+  // Match the Damascus desk without building the room or capturing its reflections.
+  const wood = new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .66 });
+  const desk = addReadingTable(scene, wood, { width: 10.6, depth: 4.8, floor: -4.15 });
+  new THREE.TextureLoader().load('zahiriyya/walnut.jpg', map => {
+    if (!desk.parent) { map.dispose(); return; }
+    map.colorSpace = THREE.SRGBColorSpace;
+    map.anisotropy = maxAniso;
+    wood.color.set(0xffffff);
+    wood.map = map; wood.needsUpdate = true; redraw = true;
+  });
+  // Resolve once, even if several controls ask for the room while it loads.
+  roomReady = new Promise(resolve => { requestRoom = resolve; }).then(async () => {
+    const [room, air] = await Promise.all([import('./library.js'), import('./atmosphere.js')]);
+    roomOffset.copy(room.libraryOffset);
+    atmos = air.createAtmosphere({ renderer, scene, camera });
+    atmos?.resize(renderer.domElement.width, renderer.domElement.height, renderScale);
+    renderer.shadowMap.autoUpdate = true;
+    roomBuilding = true;
+    const ready = room.furnishLibrary(scene, renderer, maxAniso);
+    desk.removeFromParent();
+    desk.children.forEach(part => part.geometry.dispose());
+    wood.map?.dispose(); wood.dispose();
+    return ready;
+  }).finally(() => { roomBuilding = false; deskOnly = false; redraw = true; });
 } else if (DESK) {
   addReadingTable(scene, new THREE.MeshStandardMaterial({ color: 0x62412a, roughness: .88 }));
 } else if (EMBED) {
@@ -238,18 +321,16 @@ if (MOGILA) {
   table.rotation.x = -Math.PI / 2; table.position.y = -0.0005; table.receiveShadow = true;
   scene.add(table);
 } else {
-  const { furnishLibrary, libraryOffset } = await import('./library.js');
+  const { furnishLibrary, libraryOffset } = library;
   roomOffset.copy(libraryOffset);
   roomReady = furnishLibrary(scene, renderer, maxAniso);
 }
 // Coming in and going out (stage.js): the first visit to a room this session flies in to the table out of the dark;
 // the panels step back while the reader is still; leaving goes down into the dark.
-const stage = (!EMBED || MOGILA) && !DESK ? await import('./stage.js') : null;
 const introPlan = stage?.planIntro({ room: SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya' });
 let introPending = !!introPlan;   // the flight in is still to come or under way
 if (stage) { stage.quietUI(); stage.fadeLinks(); }
 // the room's sound (sound.js): its air, what comes in from outside, footsteps, pages; the Sound button and N
-const soundMod = stage ? await import('./sound.js') : null;
 soundMod?.sound.setRoom(SULTANHASAN ? 'sultanhasan' : MOGILA ? 'mogila' : 'zahiriyya');
 {
   const b = document.getElementById('soundBtn');
@@ -330,6 +411,19 @@ function serviceTextures() {
   const turning = leaves.some(moving);
   let uploads = 0;
   for (const entry of pending) {
+    // Don't spend the first frames uploading pile edges or hidden pages.
+    if (bookFirst && !LETTER && !pageShown && texturePriority(entry) !== 0) continue;
+    if (entry.state === 'queued' && firstScans.has(entry.path)) {
+      const img = firstScans.get(entry.path);
+      if (!img.complete) continue;
+      firstScans.delete(entry.path);
+      if (img.naturalWidth) {
+        const t = new THREE.Texture(img);
+        prepareTexture(entry, t);
+        t.needsUpdate = true;
+        entry.state = 'decoded';
+      }
+    }
     if (entry.state === 'decoded' && uploads < 2 &&
         (!turning || texturePriority(entry) <= 5)) {
       renderer.initTexture(entry.texture);
@@ -353,14 +447,17 @@ function serviceTextures() {
           finish('failed');
         }
       }, undefined, () => finish('failed'));
-      t.colorSpace = THREE.SRGBColorSpace;
-      t.anisotropy = maxAniso;
-      t.channel = entry.channel;
-      t.wrapS = entry.wrap;
-      if (entry.mirror) { t.repeat.x = -1; t.offset.x = 1; }
-      entry.texture = t;
+      prepareTexture(entry, t);
     }
   }
+}
+function prepareTexture(entry, t) {
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = maxAniso;
+  t.channel = entry.channel;
+  t.wrapS = entry.wrap;
+  if (entry.mirror) { t.repeat.x = -1; t.offset.x = 1; }
+  entry.texture = t;
 }
 // Load new master crops after settling, and keep loaded ones on exposed or turning leaves.
 const details = new Map();
@@ -515,12 +612,19 @@ function fitPiles() {
 // Each damaged leaf has one physical mesh for turning, shadow casting and picking.
 function makeCutGeometry(cut) {
   const g = new THREE.BufferGeometry(), frontUV = [], backUV = [];
-  for (const [x, y, bx, by] of cut.vertices) {
+  function addUV(x, y, bx, by) {
     frontUV.push(LTR ? 1 - x / 450 : x / 450, 1 - y / 650);
     backUV.push(EXT && config.backUV === 'photo' ? 1 - bx / 450 : bx / 450, 1 - by / 650);
   }
-  g.setIndex(cut.indices);
-  g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(cut.vertices.length * 3), 3));
+  if (cut.packed) {
+    const v = cut.packed;
+    for (let i = 0; i < v.length; i += 4) addUV(v[i]/100, v[i+1]/100, v[i+2]/100, v[i+3]/100);
+    g.setIndex(new THREE.BufferAttribute(cut.indices, 1));
+  } else {
+    for (const [x, y, bx, by] of cut.vertices) addUV(x, y, bx, by);
+    g.setIndex(cut.indices);
+  }
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(frontUV.length / 2 * 3), 3));
   g.setAttribute('uv', new THREE.Float32BufferAttribute(frontUV, 2));
   if (cut.coveredUV) {
     const photoUV = cut.coveredFace > 0 ? frontUV.slice() : backUV;
@@ -854,6 +958,17 @@ for (let i = 0; i < N; i++) {
     L.shape = () => shapeBoard(L);
   } else {
     L.cut = cutMeshes[L.front.id];
+    L.group = new THREE.Group(); L.group.visible = false;
+    if (L.fold) makeFold(L);
+    L.shape = () => shapePaper(L);
+  }
+  book.add(L.group);
+}
+function dress(L) {
+  if (L.dressed) return;
+  // Hidden leaves need only their position in the binding. Create their
+  // surfaces the first time they enter the texture preload window.
+  if (!L.geo) {
     L.geo = L.cut ? makeCutGeometry(L.cut) : makeLeafGeometry();
     L.frontMat = pageMat(THREE.FrontSide); L.frontMat.shadowSide = THREE.DoubleSide;
     L.backMat = pageMat(THREE.BackSide);
@@ -862,14 +977,8 @@ for (let i = 0; i < N; i++) {
     f.userData.leaf = b.userData.leaf = L; L.pick = [f, b];
     L.wave = paperUndulation(L);
     L.rim = makeRim(L);
-    L.group = new THREE.Group(); L.group.add(f, b, L.rim); L.group.visible = false;
-    if (L.fold) makeFold(L);
-    L.shape = () => shapePaper(L);
+    L.group.add(f, b, L.rim);
   }
-  book.add(L.group);
-}
-function dress(L) {
-  if (L.dressed) return;
   queueTexture(`${BASE}pages/${L.front.id}.jpg`, L.frontMat, { leaf: L, channel: L.cut?.coveredFace > 0 ? 2 : 0, mirror: FLIP_FRONT });
   queueTexture(`${BASE}pages/${L.back.id}.jpg`, L.backMat, {
     leaf: L, channel: L.cut ? 1 : 0, mirror: FLIP_BACK,
@@ -1058,7 +1167,8 @@ function refresh() {
     if (L.board) continue;
     const distance = L.i - current;
     const ahead = distance * turnDirection > 0;
-    if (Math.abs(distance) <= (ahead ? 8 : 5) || L.group.visible) dress(L);
+    const preload = bookFirst && !turnDirection ? 2 : ahead ? 8 : 5;
+    if (Math.abs(distance) <= preload || L.group.visible) dress(L);
     else if (Math.abs(distance) > 8) undress(L);
   }
   updateUI();
@@ -1219,6 +1329,7 @@ $('fwd').onclick = forward; $('back').onclick = backward;
 let tourOpen = null;
 const keepParams = u => {
   for (const k of ['room', 'embed', 'desk', 'tour', 'stop', 'play']) if (params.has(k)) u.searchParams.set(k, params.get(k));
+  if (bookFirst) u.searchParams.set('view', 'book');
   if (tourOpen !== null) u.searchParams.set('open', tourOpen);
   return u;
 };
@@ -1232,7 +1343,6 @@ const bookURL = id => keepParams(new URL(id === 'ljs51' ? 'index.html' : `index.
     const a = $(id); if (a) a.href = bookURL(id === 'pickVoynich' ? 'voynich' : 'ljs51');
   }
 }
-const shelfList = fetch('books/index.json').then(r => r.ok ? r.json() : []).catch(() => []);
 shelfList.then(list => {   // every book on the shelf, as a plain list for keyboards and small screens
   const nav = $('manuscripts');
   if (!nav || !list.length) return;
@@ -1490,7 +1600,7 @@ function resize() {
 }
 new ResizeObserver(resize).observe(host === document.body ? document.documentElement : host);
 resize(); resetView();
-window.__b = { THREE, scene, camera, atmos, controls, roomReady, get letter() { return letter; }, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
+window.__b = { THREE, scene, camera, get atmos() { return atmos; }, controls, roomReady, get letter() { return letter; }, roomOffset, goTo, setOpening, leaves, refresh, markDirty: () => { dirty = true; }, redraw: () => { redraw = true; } };   // for inspection from the console
 
 // ---- English overlay -------------------------------------------------------------------------
 const translationToggle = $('translation-toggle');
@@ -1772,7 +1882,7 @@ function pageAt(hit) {
 let shelf = null, camGlide = null;
 // A book opened by its address (the front door, the catalogue, a link) is first seen from the room, and the reader
 // comes down to it once the table is ready.
-if (!wide && !EMBED && !letter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+if (!bookFirst && !wide && !EMBED && !letter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const from = MOGILA ? { p: [2.6, 5.6, 16.5], q: [0, 4.6, -1.8], fov: 67 } : { p: [1.3, 2.8, 6.9], q: [0, .85, 0], fov: 63 };
   const glide = camGlide = { t0: Infinity, p0: new THREE.Vector3().fromArray(from.p), q0: new THREE.Vector3().fromArray(from.q),
     p1: camera.position.clone(), q1: controls.target.clone(), f0: from.fov, f1: camera.fov };
@@ -1802,7 +1912,8 @@ Promise.resolve(roomReady).then(() => {
 // The Ẓāhirīya's daylight (atmosphere.js): the sun stands high over Damascus and comes in through the south
 // windows, a little from the east; its shafts cross the air to the floor, and the glazing looks out on the sky and
 // the street. The book's own sun is turned to come from the same side, so its shadow falls the same way.
-if (atmos && !MOGILA && !DESK) Promise.resolve(roomReady).then(async () => {
+if (useStage && !MOGILA) Promise.resolve(roomReady).then(async () => {
+  if (!atmos) return;
   const { dressWindows } = await import('./atmosphere.js');
   const south = new THREE.Vector3(-.85, 0, .52), east = new THREE.Vector3(-.52, 0, -.85);
   const dir = south.multiplyScalar(.75).addScaledVector(east, .25).add(new THREE.Vector3(0, -.62, 0)).normalize();
@@ -1836,7 +1947,7 @@ if (stage) Promise.resolve(roomReady).then(async () => {
 }).catch(error => console.warn('props', error));
 // the Sultan Hasan model has no bookcase (nothing documents the complex's library): its lent books lie flat on a
 // second reading table (sultanhasan/scene.js), with no label or sign
-if (!EMBED || MOGILA) Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
+const shelfReady = (!EMBED || MOGILA) && Promise.resolve(roomReady).then(() => Promise.all([import('./shelf.js'),
   SULTANHASAN ? import('./sultanhasan/scene.js') : MOGILA ? import('./mogila/scene.js') : null])).then(([{ addShelf }, room]) => addShelf({
   layout: room?.sultanHasanShelfLayout ?? room?.mogilaShelfLayout ?? null, look: SULTANHASAN ? 'table' : MOGILA ? 'scan' : 'room',
   world: scene, camera, element: el, current: BOOK, tableBook: root, anisotropy: maxAniso,
@@ -1868,6 +1979,37 @@ function goToShelf(bay = 0) {
   redraw = true;
 }
 $('shelfView').onclick = () => goToShelf();
+if (bookFirst) {
+  $('shelfView').hidden = false;
+  const roomButtons = document.querySelectorAll('#libraryView, #fly, #shelfView, [data-angle]');
+  async function loadRoom(event) {
+    event.stopImmediatePropagation();
+    const button = event.currentTarget;
+    for (const b of roomButtons) b.disabled = true;
+    const status = document.createElement('div');
+    status.setAttribute('role', 'status');
+    status.className = 'glass';
+    status.style.cssText = 'position:fixed;top:45%;left:50%;transform:translateX(-50%);padding:1em;z-index:40';
+    status.textContent = 'Loading the room…';
+    document.body.append(status);
+    try {
+      requestRoom();
+      await roomReady;
+      if (button === $('shelfView')) await shelfReady;
+      for (const b of roomButtons) b.removeEventListener('click', loadRoom, true);
+      status.remove();
+    } catch (error) {
+      console.error(error);
+      status.textContent = 'Room unavailable. Reload to try again.';
+      setTimeout(() => status.remove(), 4000);
+      return;
+    } finally {
+      for (const b of roomButtons) b.disabled = false;
+    }
+    button.click();
+  }
+  for (const b of roomButtons) b.addEventListener('click', loadRoom, true);
+}
 // From the catalogue: go to the bay where the book stands, then take it down.
 function fetchFromShelf(id) {
   const m = shelf?.books.find(b => b.userData.entry.id === id && b.visible);
@@ -1876,8 +2018,8 @@ function fetchFromShelf(id) {
   setTimeout(() => shelf.take(id), 900);
 }
 // The catalogue (catalogue.js): every book, with the shelf's books fetched from the shelf and the rest opened.
-Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(async ([shelfBooks]) => {
-  let list = shelfBooks;
+shelfList.then(async list => {
+  if (!bookFirst) await Promise.resolve(roomReady).catch(() => null);
   const button = $('catalogueBtn');
   if (!list.length || !button) return;
   await new Promise(r => setTimeout(r, 0));
@@ -1897,7 +2039,7 @@ Promise.all([shelfList, Promise.resolve(roomReady).catch(() => null)]).then(asyn
 }).catch(error => console.error(error));
 
 // opening to start at (?open=N: N leaves already turned)
-const OPEN = Math.max(0, Math.min(N, parseInt(params.get('open') ?? (MOGILA && !EXT ? '66' : '0'), 10) || 0));
+const OPEN = openingFor(N);
 setOpening(letter ? 0 : OPEN);
 // a letter arrives folded; a tour or a link to an opening (?open=N, N leaves of the bound form) opens it at its first page
 if (letter) { letterReady = true; letterGo(OPEN ? Math.min(letter.steps, Math.max(1, OPEN - 1)) : 0, false); }
@@ -2050,10 +2192,10 @@ function frame(now) {
   updateDetails(now);
   if (translationEnabled) updateTranslations();
   if (annotator || annotated.size) updateAnnotations();
-  if (!shadersReady) { redraw = true; return; }   // nothing is drawn until the shaders are compiled
+  if (!shadersReady || roomBuilding) { redraw = true; return; }   // hold the last frame during room construction
   if (doorOpen()) { if (++underDoor > 3) { drewLast = false; lastFrame = now; return; } } else underDoor = 0;
-  drewLast = redraw || !EMBED;
-  if (EMBED && !redraw) return;
+  drewLast = redraw || (!EMBED && !deskOnly);
+  if (!drewLast) return;
   redraw = false;
   if (atmos) {
     atmos.setFocus(camera.position.distanceTo(controls.target), wide || fly?.active ? 0 : 1);   // reading: the room behind softens
@@ -2071,6 +2213,7 @@ function frame(now) {
 var shadersReady = false;
 setTimeout(() => { pageShown = true; liftVeil(); }, 15000);   // a page picture that failed to load must not keep the veil up
 const shadersDone = () => { if (shadersReady) return; shadersReady = true; redraw = true; liftVeil(); };
+if (bookFirst && !LETTER) serviceTextures();
 {
   const previousTarget = renderer.getRenderTarget();
   renderer.setRenderTarget(atmos?.target || roomBuffer || null);   // the target the frames draw into decides the shader variants

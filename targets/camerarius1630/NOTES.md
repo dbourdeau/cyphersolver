@@ -190,3 +190,15 @@ cross-reference. His third item, BSB Clm 10420 (Rusdorf's letters to Camerarius,
   running text of those letters, and the spelled passages the letter table was learned from, are not in the folder.
 - `documents[].read` says "read" for 438-440 and 444 (they carry decipherments of the time); the texts entries say
   what this folder holds of them. Nothing in the reading of 442 or in the figures changed.
+
+
+## Update 20 Dec 2026 (Viktor Kvant / Precatio, with AI agents): earlier bare dispatch from Pillau, 16 May 1628 (Riksregistraturet SE/RA/1112.1/B/161, A0038656_00082-00083)
+
+Stockholm, Riksarkivet, *Riksregistraturet*, `SE/RA/1112.1/B/161` (1628), `A0038656_00082-00083`, fols. 128-129 (Public Domain Mark 1.0; Zenodo `10.5281/zenodo.25375526`). Bare Latin dispatch from Johan Adler Salvius (Pillau, 16 May 1628) to Ludwig Camerarius (The Hague) — predating the 1630 Diplomatica Hollandica letters by two years and demonstrating that Salvius and Camerarius implemented the cipher replacement ordered on 2 March 1627 (`targets/salvius1627`, *ut omnino mutet cyfras illas*) by adopting this inverted `15-83` table and 4-digit nomenclator.
+
+- **Exact key match, 0 conflicts:** All 57 existing letter assignments in `key.tsv` match Pillau 1628 with zero conflicts. The bare dispatch adds newly attested letter homophones (`22 = f` in *Frico*; `43 = k` in *Bickerum*, `42, 44 = k` by block extension; `57, 58, 59 = v` in *devoveas*, *videtur*, *utere utroqve*; plus block extensions `67 = h`, `36-37 = x`) and nulls outside `15-83` (`14, 84-87, 100-102`).
+- **Nomenclator match:** Three of the seven 3-4 digit nomenclator codes match `codes.tsv` directly (`683 = Camerarius`, `2110 = Rex Sueciae`, `3090 = naves`); four (`1952, 1364, 208, 404`) remain open (`blocker: workable`, as additional glossed leaves of `R0003234` and `425R` are not yet transcribed).
+- **Replay & ledger (`verify_pillau_1628.py --perm`):** `109/109` letter/null tokens decoded (`97` active, `12` nulls); `word_ledger_pillau_1628.tsv`: `14/14` spelled cipher words + `3/7` nomenclator groups = **`17/21` (`81.0%`, `read in part`)**. Seeded in-repo `la-letters` (order 4 nospace, `n = 500`, `seed = 1628`): `real = -2.589`, `null = -6.621 +/- 0.624`, **`z = +6.47` (`500/500` beaten)**.
+- **Transcription doubts (Pillau 1628):** AI reader only (Gemini agents directed by Viktor Kvant; no human eye check yet); no ambiguous letter-table signs; four unseen nomenclator codes (`1952, 1364, 208, 404`) left open in angle brackets.
+- **Remaining gaps (Pillau 1628):**
+  - `<1952>`, `<1364>`, `<208>`, `<404>` (fols. 128-129) - blocker: workable; four 3-4 digit nomenclator groups not yet seen in `codes.tsv` or `codes_438-444.tsv`.

@@ -1,0 +1,53 @@
+[
+  {
+    "year": 1440,
+    "date": "Undated addition to a manuscript of 1430–1450 (c. 1440 per Leng)",
+    "title": "Anonymous German recipe for invulnerability, partly in cipher, added to a Büchsenmeisterbuch",
+    "correspondents": "unknown",
+    "place": "unknown",
+    "language": "German",
+    "region": "Central Europe",
+    "period": "15th century",
+    "shelfmark": "Wien, Österreichische Nationalbibliothek, Cod. 3064 HAN MAG (olim Philos. 145), f. 93v",
+    "folio_note": "ÖNB canvas 194 of 206, pencil 93v. Three handwritten lines at the top include roughly four short opaque alphabetic words amid German prose. No decipherment between the lines or in the margins. The remaining page is blank.",
+    "cls": "A",
+    "status": "Manuscripta.at identifies a partly enciphered recipe in a different hand on 93v. Menhardt and Leng transcribe the opaque forms. Leng cites 73v, but the scan marked 73v is blank. Schulte’s inserted notes give readings for 7r, 7v and 8v. No reading for 93v located. Class A reflects those other passages in the same volume only. No matching DECODE record found.",
+    "why": "The addition documents how a later reader concealed selected words in a protective recipe in a German technical handbook.",
+    "importance": 2,
+    "solvability": 2,
+    "difficulty": 4,
+    "score_note": "Scored from the ÖNB scan in the December 2026 manuscripta.at sweep. Very little text is concealed, and the relationship to the earlier passages is unknown. The year and period refer to the host manuscript.",
+    "verify": "Check Schulte’s separate ÖNB Cod. Ser. n. 3270 and specialist editions of protective recipes for a reading under either folio number. Confirm the date of the added hand before assigning a date to the recipe. The Scite-identified book Magia daemoniaca, magia naturalis, zouber is also unchecked in full.",
+    "links": [
+      {
+        "label": "Manuscripta.at, Cod. 3064",
+        "href": "https://manuscripta.at/?ID=12052"
+      },
+      {
+        "label": "ÖNB IIIF manifest, AC13951474",
+        "href": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131ABDAF"
+      },
+      {
+        "label": "ÖNB 93v, original size",
+        "href": "https://api.onb.ac.at/iiif/image/v3/131ABDAF/uk4nGb4ngFZdq3d3/full/max/0/default.jpg"
+      },
+      {
+        "label": "ÖNB 93v, 1800 px",
+        "href": "https://api.onb.ac.at/iiif/image/v3/131ABDAF/uk4nGb4ngFZdq3d3/full/1800,/0/default.jpg"
+      },
+      {
+        "label": "Menhardt II (1961), pp. 853–854",
+        "href": "https://manuscripta.at/_scripts/php/cat_onb2pdf.php?cat1=menhardt&lit=8196&ms_code=AT8500-3064"
+      },
+      {
+        "label": "Leng, KdiH 39.1.9, item 7",
+        "href": "https://kdih.badw.de/datenbank/handschrift/39/1/9"
+      }
+    ],
+    "seen": "image",
+    "source": "Manuscripta.at / Österreichische Nationalbibliothek sweep",
+    "prior_art": "Possibly open (19 Dec 2026). Menhardt II, p. 853, item 2 and Leng, KdiH 39.1.9, item 7 retain the obscured words. Schulte’s appended 1909 notes concern other folios. No expansion found in the repository’s unsolved.htm or searches of Cryptiana, Lasry, HistoCrypt, digitized books, Exa, Tavily and Scite. Specialist literature has not been exhaustively checked. DECODE queries of shelfmark and terms yielded no matching record. known.py and the target tree have no exact item, and no open GitHub issue or PR was identified. Four full-repository GitHub code searches for shelfmark, title and ÖNB identifiers returned zero.",
+    "needs_archive_scan": "no",
+    "access_note": "Public ÖNB IIIF image. Worker viewed the 3431 × 4991 image at native zoom; a second reader independently inspected the working 1800 × 2619 derivative. The native-image replay gave 502 and the viewer redirected to a 500 error, so the 1800 px link is the verified alternative."
+  }
+]

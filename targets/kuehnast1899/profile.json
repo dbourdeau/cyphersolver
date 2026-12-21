@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "target": "kuehnast1899",
+  "title": "Bonn Pigpen cipher postcard to Fräulein Marie Kühnast in Berlin, 21 December 1899 (HCPortal 905, catalogue 7181)",
+  "documents": [
+    {
+      "id": "hcportal905",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel cryptographic postcard collection, HCPortal 905, cpc_1899-12-21_DE_Bonn_DE_Berlin_mariechen-03",
+      "date": "1899-12-21",
+      "year": 1899,
+      "country": "Germany",
+      "route": "Bonn -> Fräulein Marie Kühnast, Berlin S 59, Kottbuser Damm 72 II",
+      "places": {
+        "from": "Bonn",
+        "to": "Berlin"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment appears on the postcard or in the HCPortal 905 record."
+      },
+      "length": {
+        "tokens": 346,
+        "distinct": 24,
+        "unit": "symbols",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://api.hcportal.eu/media/2775/cpc_1899-12-21_DE_Bonn_DE_Berlin_mariechen-03_pic.jpg",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "25-letter German Pigpen substitution (I/J merged in cell 9 of the undotted 3x3 grid; dotted 3x3 grid for K..S; vertical bar |=t, wedges V=u, <=v, ^=w, cross-barred chevron A=z; umlaut strokes above ä and ü; period 'hs' digram for ß), with hyphen word separators.",
+    "symbol_kind": "symbols",
+    "distinct_symbols": 24,
+    "diacritics": {
+      "used": true,
+      "note": "Two vertical umlaut strokes placed above TL (ä) and VU (ü)."
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "separator symbol"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "where": "https://github.com/JOPPA5/hcsolve/blob/48e850e2/ciphers/hcp-905/SOLUTION.md",
+      "used": true,
+      "found": "after reading"
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Downloaded unresized 3410x2265 master scans of HCPortal 905 (media 2775 and 2776).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "repeat/pattern analysis",
+        "key-structure hypothesis"
+      ],
+      "what": "Identified the 25-letter I/J-merged 3x3 Pigpen grid and the shifted tail (|=t, V=u, <=v, ^=w, A=z) plus hs=ß orthography from apostrophe contraction ich's and compound patterns Künstlerkarten, entgegengenommene, and Postverhältnisse.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Transcribed all 334 Pigpen glyphs across L01-L14 and verified 100.0% exact lexical reproduction across all 60 German words (65 line-segments).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 random key permutations over all 24 attested glyph types against the German period lexicon (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "first_break": false,
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict count (65/65 physical line-words = 60/60 rejoined German words, 0 holes)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "pavuk",
+        "role": "prior solution",
+        "note": "Published the complete Pigpen key and reading in JOPPA5/hcsolve (ciphers/hcp-905/SOLUTION.md, commit 48e850e2)."
+      },
+      {
+        "who": "pavuk",
+        "role": "key or decipherment used",
+        "note": "Prior key and reading in JOPPA5/hcsolve (ciphers/hcp-905/SOLUTION.md)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-19",
+        "note": "Sign-by-sign Pigpen transcription (346 signs across 14 rows) and mechanical replay verifying Pavuk's reading, with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 7181."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "hcportal905",
+        "label": "14-line Pigpen cipher postcard from Bonn to Marie Kühnast in Berlin, 21 December 1899",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "state": "read",
+        "cipher_words": 65,
+        "holes": 0,
+        "read_share": 1.0,
+        "floor_used": false,
+        "summary": "An exasperated yet affectionate note complaining that the writer cannot please Marie anymore—judging by her pretty 'Sonnenkarte' (which, like two other artist postcards, he received with heartfelt thanks, though it was written in a somewhat peculiar tone)—adding that he is glad he took it from the postman himself, disclaiming all responsibility for the postal conditions of the Küdinghoven branch office, and closing 'Schluhs u. Kuhs' ('End and kiss').",
+        "note": "65 physical line-words (60 complete German words after joining 5 line-end '=' hyphens), 100.0% exact output of key.tsv with 0 repairs and 0 holes.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2809 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Pavuk's reading reproduced from an independent 346-sign transcription that matches the master scan row by row; German sentences throughout."
+        }
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

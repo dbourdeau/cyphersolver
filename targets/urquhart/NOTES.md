@@ -174,6 +174,48 @@ word, n-th letter of the page, line sums |L1+L2|, differences |L1−L2|, either 
 Jewel* and *Logopandecteision*, every starting page: best −2.94/char (English 4-gram), five shuffled controls
 −2.72 to −2.97. Chance.
 
+## 6a. Replication and text versions (P-MASTER-01, 20 Dec 2026)
+
+Contributed by P-MASTER-01 (Malcolm McBratney's project; work done by AI agents, Claude Fable 5.2 and Claude Opus 5.5).
+AI-checked; no person has checked this by hand. Offered as a confirmation for the maintainer to weigh, not a change of outcome.
+
+**Credit.** The reading and the rule are Vals AI's (Geby Jaff, 31 Aug 2026, Claude Fable 5.1; `src/vals.txt`): number
+i of a line is a word index into Proquiritation i, take the first letter. Vals cites the 1834 *Works* pp. 412–417 as
+its text. The point that the 1834 and 1653 Proquiritations are **different texts** was made before us, and the credit
+for it is theirs: Vera Wren, "The key is a printing" (11 Sep 2026, 62/64 on 1834; seen through the tracker below, post not opened here);
+Anand S, `github.com/sanand0/research` `cyphral-distich/README.md` (64/64 on 1834, the 1653 Proquiritation 1 "a different
+petition", and the 33 → 38 reading); `github.com/aaymeloglu/unsolved-ciphers` `SHORTLIST.md` ("Reticuli's refutation ...
+tested the wrong book"); David Oranchak, `doranchak.github.io/thomas-urquhart-ciphers/Proquiritations_Table.html`
+(1653 against "the revised version in the Maitland Club reprint ... pp. 412–416"); summary of the debate in
+`github.com/lcb931023/ai-breakthrough-tracker` `claims/2026-09-15-cyphral-distich-decipherment.md`.
+
+**Which text the 34/64 above was counted on.** §6's first-occurrence test ran on `src/reticuli_proquiritations.json`.
+Reticuli's report (`src/reticuli_replication_report.json`) gives its input as SHA-256
+`a99c64baa51ab09e97118069a2dfa110dd4df2c7267f45d7c9b4322df741a3a0`, which is this folder's `src/tcp_A64608.xml`
+(EEBO-TCP A64608, the 1653 text without the distich leaf). Its Proquiritation 1 begins "THat he whose good name ...";
+the 1834 Proquiritation 1 begins "Seeing, from the creation of the world ...". So the 34/64 and Reticuli's "ten
+infeasible places" measure the rule on the 1653 TCP version, not on the 1834 version printed with the distich.
+
+**Replication.** Rule exactly as published; line 2 position 24 = 38 (1834 p. 417, as `ct.py`).
+
+| Witness | Tokenisation | Exact | Source and SHA-256 |
+|---|---|---|---|
+| 1834 *Works* pp. 412–416, archive.org OCR | automatic, no hand edits (`distich_two_texts.py`) | **61/64**; the other 3 (line 1 pos. 19, line 2 pos. 15 and 17) are each one word off | `worksofsirthomas00mait_djvu.txt`, `334509ec5099252a5d74ab0f91faa1dc958adc233478e38d1a95445f0e570f84` (git-ignored as `src/maitland1834.txt`) |
+| 1834 *Works*, NLS scan, tesseract 5.3.4 OCR (separate blind agent, images and OCR only) | automatic | **60/64**; 4 one word off: 2 hyphenated compounds counted as two, 1 OCR split, 1 open | p. 417 image `https://deriv.nls.uk/dcn30/8250/82504679.30.jpg`, `fe2dcef124466073ec72171649a864b0033042becc98c90dc735f0fb11c8c2b3` |
+| control for the row above | paragraph order shuffled 10,000 times, English 4-gram score | real −617.1; controls mean −763.4, sd 26.5, best −657.4; **0 of 10,000** reach it; z 5.5 | |
+| 1653, EEBO-TCP A64608 | Reticuli's (`src/reticuli_proquiritations.json`) | **6/64** | `src/tcp_A64608.xml`, `a99c64ba...a3a0` |
+| 1653, EEBO-TCP A64608, VEP simple text | automatic | **6/64** | `raw.githubusercontent.com/uwgraphics/VEP2_TCP_SimpleText/master/A6/A64608.txt`, `7565d7600294ac15c75b0b6076d3481d0b5a5a249b65db8d8b36d6f75f6c1bc0` |
+
+The blind agent also found that only 19 of the 32 TCP Proquiritations have a close counterpart in 1834, and only 4
+hold the same number. On the 1834 text the rule reads; on the TCP text it must fail whatever its truth.
+
+**Still open.** One place of 64 (one word off on both OCRs, cause not identified), and the bibliographical question:
+which 1653 state carries the 1834 Proquiritations. What would settle both: the Proquiritation pages and the distich
+leaf of NLS H.32.a.39 (the copy Scheers photographed). Not seen by us.
+
+**Suggestion for the maintainer, not applied here.** On this evidence the distich could move from "not solved" to a
+reading from existing decipherment (Vals AI), with the text-version note. `outcome` and the page are left unchanged.
+
 ## 8. Measuring sense (`measure_sense.py`, `measure_sense.txt`; 5 Oct 2026)
 
 The 16 Sept figure (275/349 = 0.788) counted every position that produced a letter, right or wrong, so it did not
@@ -203,7 +245,7 @@ text was the book it is printed in, and the poem said so.
 ## Remaining gaps
 - octastich position 149 (one letter of line 5) - blocker: illegible; p. 149 word 2 is "Colonel" on the EEBO images too (Scheers), so 149 is a slip in the book. Position 158 resolved 20 Oct 2026 from Scheers's photographs (printed [158] used twice)
 - octastich 9 other positions (55, 66, 106, 151, 207, 232, 239, 250, 283) - blocker: illegible (writer's/compositor's slips; numbers re-checked on the 1983 photographs, letter fixed by context only)
-- distich, 64 numbers - blocker: no-key-material; claimed Proquiritation rule gives 34/64, chance; page-index variants on The Jewel and Logopandecteision at chance; letter-index on the Proquiritations at chance (23 Oct 2026, b36); key text not identified
+- distich, 64 numbers - blocker: no-key-material; claimed Proquiritation rule gives 34/64 (counted on the 1653 TCP text), chance; 20 Dec 2026 (§6a): the same rule gives 61/64 on the 1834 Proquiritations, a different version, so the maintainer may wish to revisit this blocker (one place and the 1653 state would then be needs-physical-access, NLS H.32.a.39); page-index variants on The Jewel and Logopandecteision at chance; letter-index on the Proquiritations at chance (23 Oct 2026, b36); key text not identified
 
 ## Escalation
 - [n/a] siblings: printed cryptograms in a book, no archival sibling records exist

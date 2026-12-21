@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-19",
+ "by": "dbourdeau with Claude (wave 4 vetting)",
+ "seen": {
+  "kind": "scan",
+  "where": "NARA catalog.archives.gov media host, M1085 roll 302 frame 0442 (M1085-302-0442.jpg, 1552 px wide), fetched 19 Dec 2026",
+  "extent": "One Postal Telegraph cablegram, San Juan PR to Attorney General Gregory, 17 April 1917, signed Martin United States Attorney.",
+  "cipher": "Eight lines of dictionary words (intercession gutturalize diffusively clicker perpetuities scribe ...) with a few letter strings (yepdtpovias, iasmidas); no decipherment on the frame."
+ },
+ "prior_art": {
+  "decode": "decode_search.py on Martin San Juan: 0 records.",
+  "tomokiyo": "Cryptiana WWI pages have no DoJ Puerto Rico telegram.",
+  "lasry": "Buzanval 1603 not in GL.htm key list.",
+  "edition": "FRUS 1916-17 search found only a plain Gregory cable about the Porto Rico attorney, not this one.",
+  "literature": "Web search found no study of the DoJ telegraphic code used in 1917."
+ },
+ "key_check": "No code book held; replies in clear on frames 0433, 0443 and 0445 per the lead are possible cribs.",
+ "duplicates": "Catalogue 698 is frames 39 and 42 of roll 302, a different message; frame 0442 is in no entry (known.py, 19 Dec 2026).",
+ "searches": [
+  {
+   "query": "known.py 'M1085' roll 302 with Gregory",
+   "result": "Catalogue 698 (other frames of roll 302); nothing for frame 0442."
+  },
+  {
+   "query": "decode_search.py Martin San Juan",
+   "result": "Zero DECODE records."
+  },
+  {
+   "query": "web search Gregory 1917 San Juan coded telegram Department of Justice telegraphic code",
+   "result": "No decipherment and no code book; only FRUS and Bureau of Investigation background pages."
+  }
+ ],
+ "verdict": "open"
+}

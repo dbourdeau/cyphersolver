@@ -1,0 +1,55 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "moderados-1856-1859 H1 (Baracaldo N + Remisa/Carriquiri N)",
+ "measured_at": "2026-12-03T07:24:28Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "235638d54df6660fa64160509b3a1172c9c76a1174d8c6982d04f49de8bc30a2",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "873645ee518af8b337e981fd39f742591f4c69e8f1115290ac60607ffc27ca22",
+  "key_v1.tsv": "0b597277c550eddad9cff7aef0eb2034d683c4ed6c64b90cff84122fd461b76c",
+  "holdout_v1.txt": "c42e0f23a492b4c4336ecafffbfb504e6a8adeae999411f035329bbe28a54411",
+  "lexicon_v1.txt": "a404de8816c9005d7155647b6dc4dda05ce545c737aa5004952dbd76d3c041fa",
+  "PREREG.md": "0d934e7e6180d43ae7ad0ff0f26ca0b305e2edf6c18fb2b12e6fd647de5adf8e",
+  "tools/build_v1.py": "eb2fa108de1b110d166870f9f9f5457267a38b43cd178c956e9ff2282f072f9c",
+  "tools/measure_v.py": "a46527d70b2d2d7e0a50a8153d3fe169a79b40b619e01a26bb31074ddfabbfba"
+ },
+ "git": {
+  "manifest_commit": "87a003fc8dc5734a1a234cf329d2ec9bfa94c217",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-03T07:24:24Z"
+  },
+  "head_at_measure": "87a003fc8dc5734a1a234cf329d2ec9bfa94c217"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.9.6",
+ "metric": "lex",
+ "groups": 1113,
+ "coverage": 0.9048,
+ "score": 0.4107,
+ "controls": {
+  "n": 200,
+  "seed": 1856,
+  "best": 0.0724,
+  "p95": 0.0527,
+  "mean": 0.0254,
+  "sd": 0.0144,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 26.73,
+ "criterion": {
+  "threshold": 0.85,
+  "margin": 0.3,
+  "bar": 0.85
+ },
+ "verdict": "NOT VALIDATED"
+}

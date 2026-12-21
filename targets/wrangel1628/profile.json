@@ -31,6 +31,35 @@
         "image_quality": "good",
         "notes": "Two AI readers by the contributor, 121/121 groups agree on the six lines. Compared here with the full-size IIIF image of 334 right (round 29): agrees; the group after 30 in line 4 is heavily overwritten (read 34 by him)."
       }
+    },
+    {
+      "id": "A0038656_00159_sadler_1628",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Riksregistraturet, SE/RA/1112.1/B/161 (1628), fol. 269 (digitized volume A0038656, image 159)",
+      "date": "2 Oct 1628",
+      "year": 1628,
+      "country": "Sweden",
+      "route": "Philipp Sadler (Wormditt, Prussia) -> Chancellor Axel Oxenstierna",
+      "language": "German",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare (zero contemporary glosses); decoded with targets/wrangel1628/key.tsv (+ 52/57=g, 107=z, 105=null, 203=Ihro Maj:t)",
+        "partial": false
+      },
+      "length": {
+        "tokens": 39,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_sadler_1628.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Transcribed from Riksarkivet IIIF scan A0038656_00159 by AI agents directed by Viktor Kvant (Zenodo 10.5281/zenodo.25375526); no human palaeographic check yet. 38 letter/null tokens + 1 nomenclator code {203}."
+      }
     }
   ],
   "system": {
@@ -85,7 +114,7 @@
       "maintainer review by Claude (AI agent) for Daniel Bourdeau, round 29"
     ],
     "first_date": "2026-12-09",
-    "last_date": "2026-12-09"
+    "last_date": "2026-12-20"
   },
   "solution": [
     {
@@ -152,7 +181,31 @@
       ],
       "result": "partial"
     },
-    {"date": "2026-12-15", "kind": "verification", "what": "Second-reader blind transcription of the six lines (121 groups) and decode with the published key (Brice Dudout, a maintainer, with Claude drafting, issue 2455); doubtful signs put to a human reader on shape plates (3/3 and 3/3 controls right): L4 g13 = 34 (e) as read, [h]inten = 36 confirmed, L4 g17 = 70, L1 g20 = 46, L5 g7 = 98 confirmed. Not strictly blind (cannot rule out having seen transcription.txt). The D[o]rff gap is relabelled a writer's slip (too-short), counts unchanged at 23/25. Image not re-opened here.", "result": "worked", "technique": ["other"]}
+    {
+      "date": "2026-12-15",
+      "kind": "verification",
+      "what": "Second-reader blind transcription of the six lines (121 groups) and decode with the published key (Brice Dudout, a maintainer, with Claude drafting, issue 2455); doubtful signs put to a human reader on shape plates (3/3 and 3/3 controls right): L4 g13 = 34 (e) as read, [h]inten = 36 confirmed, L4 g17 = 70, L1 g20 = 46, L5 g7 = 98 confirmed. Not strictly blind (cannot rule out having seen transcription.txt). The D[o]rff gap is relabelled a writer's slip (too-short), counts unchanged at 23/25. Image not re-opened here.",
+      "result": "worked",
+      "technique": [
+        "other"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "what": "Added bare 2 Oct 1628 Wormditt dispatch (Sadler -> Oxenstierna, SE/RA/1112.1/B/161, A0038656_00159) by Viktor Kvant (with AI agents): 38/38 letter/null tokens + {203=Ihro Maj:t} decoded (8/8 cipher words = 100.0%), adding 52/57=g, 107=z, 105=null; verify_sadler_1628.py --perm de-1640s z +5.40 (500/500).",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Review round 18 (PR #2895, AI agent review): verify_sadler_1628.py rerun (38 tokens + {203}, ledger 8/8); fraction_read set to 31/33 = 0.939 with the Sadler dispatch (was 0.92, 23/25, the 1628 Wrangel lines only); grade B reading_review recorded on the Sadler text.",
+      "result": "worked"
+    }
   ],
   "outcome": {
     "validation": {
@@ -198,10 +251,10 @@
       "key confirms"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.92,
+    "fraction_read": 0.939,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "reading.txt: 25 cipher words, 23 read, 2 holes ([h]inten, D[o]rff), by research/reading_audit/v10_relabel.py measure_text",
+    "fraction_read_source": "31 of 33 cipher words: reading.txt 25 cipher words, 23 read, 2 holes ([h]inten, D[o]rff), by research/reading_audit/v10_relabel.py measure_text; plus the Sadler dispatch of 2 Oct 1628 (PR #2895), 8 of 8 in word_ledger_sadler_1628.tsv (verify_sadler_1628.py). Combined at the round-18 review, 20 Dec 2026.",
     "codes_open": {
       "open": 0,
       "total": 35,
@@ -215,7 +268,19 @@
         "date": "2026-12-09",
         "source": "https://github.com/dbourdeau/cyphersolver/issues/1572"
       },
-      {"who": "dudout", "role": "verification", "note": "Blind transcription and decode with the published key; doubtful signs put to a human reader on shape plates with control questions (Claude for Brice Dudout). Not strictly blind: the transcription was made before reading transcription.txt in detail, but having seen it cannot be ruled out. 23/25 confirmed; D[o]rff = 34 read by a human.", "date": "2026-12-15", "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"}
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "Blind transcription and decode with the published key; doubtful signs put to a human reader on shape plates with control questions (Claude for Brice Dudout). Not strictly blind: the transcription was made before reading transcription.txt in detail, but having seen it cannot be ruled out. 23/25 confirmed; D[o]rff = 34 read by a human.",
+        "date": "2026-12-15",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/2455"
+      },
+      {
+        "who": "kvant",
+        "role": "solution",
+        "note": "second document, bare German field dispatch Philipp Sadler to Axel Oxenstierna (Wormditt, 2 Oct 1628, SE/RA/1112.1/B/161, A0038656_00159), adding 52/57=g, 107=z, 105=null, 203=Ihro Maj:t, word ledger, reading, translation, and verify_sadler_1628.py, with AI agents (Zenodo 10.5281/zenodo.25375526)",
+        "date": "2026-12-20"
+      }
     ],
     "gaps": [
       {
@@ -248,6 +313,24 @@
           "note": "Read as German sentences against the image and the gloss on the neighbouring lines: coherent; two letters marked as holes; the run-on into line 7 corrected (his 'wider a[nkommen]' is 'wi Dra-guner').",
           "reader_kind": "model",
           "independent": false
+        }
+      },
+      {
+        "doc": "A0038656_00159_sadler_1628",
+        "label": "Philipp Sadler to Axel Oxenstierna, Wormditt, 2 Oct 1628 (bare, Riksregistraturet A0038656_00159)",
+        "transcription": "transcription_sadler_1628.txt",
+        "decryption": "decryption_sadler_1628.txt",
+        "reading": "reading_sadler_1628.md",
+        "translation": "translation_sadler_1628.md",
+        "language": "de",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Sadler relays field orders during the autumn 1628 Prussian campaign: if the enemy's main force cannot be hindered in its crossing without hazard, the commander shall join his troops with His Majesty.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #2895 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "Eight cipher words decode with key.tsv plus 52/57=g, 107=z; 203 = Ihro Maj:t confirmed by the clear clause that follows. Image not opened."
         }
       }
     ],

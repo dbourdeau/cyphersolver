@@ -1,0 +1,220 @@
+# Blind reader A. Digits read from the ink only; no key, no decoding, interlinear words ignored for digits.
+# The supplied strip*_2x.png files are exact LANCZOS 2x enlargements of page.png (checked by pixel
+#   difference), so they hold no extra detail.
+# Method: page.png cut into my own tiles with PIL (plain crop + LANCZOS resize, nothing else).
+#   Pass 1: 2x tiles in three columns (crops/p1_rNN_cM.png). Pass 2: per-row 2.8x tiles cut at other
+#   edges (crops/rowNN.png). Doubtful groups again at 4x-8x (crops/z*.png). First ~8 and last ~10 groups
+#   of every row checked a third time against leftedge_2x.png and rightedge_2x.png.
+# Layout: 30 main-hand lines with number groups (R01-R30). No margin groups found (no M rows). The strip
+#   left of the fold belongs to the facing page and is not transcribed. Nothing is struck out.
+# Separators: I always write a dot between groups. Where the ink has no dot and only a space, or a
+#   comma/semicolon-like mark, that is still written as a dot here.
+# Digit forms as settled:
+#   0 = small plain circle, about 60% of digit height, no tail (60, 40, 130, 220, 260, 101, 209).
+#   1 = slanted stroke, sometimes with a foot hook. 7 = bar with a tick at its left end, stem often with a
+#       blob at mid height. 2 = round head and looped or flat base; in a few places the 2 is run into the
+#       next digit and a stroke of the interlinear hand hangs below it, so that it looks like an open 4 or
+#       a "y" (R11 fourth group 25, R15 22, R20 22, R24 209 and 29). 4 is otherwise always closed, triangular.
+#   3 = two bowls ending in a dot at lower left, also a flat-topped form. 5 = S-like with a flag to the
+#       right at the top. 6 = bowl with tall ascender curling right. 9 = closed bowl with long descender.
+#   8 HAS TWO FORMS and I write both as 8:
+#       (a) closed two-loop 8 (18, 28, 38, 58, 98, 128, 158, 84);
+#       (b) an open form: a loop on the baseline with a tail rising to full height at upper right,
+#           sometimes U-shaped with a tall right arm.
+#       Below, & stands for form (b). Reasons for reading (b) as 8 and not 0: it stands next to plain small zeros (R30 "3&. 30",
+#       R06 "&0", R29 "20 ... 2&", R17 "10&"); it is full height while zeros are small; it leads groups
+#       (&7, &2, &1, &&). Against: both forms occur side by side (R08 "2&. 158"), and the page has
+#       three-way contrasts such as 150 / 158(closed) / 15&(open) and 20 / 28(closed) / 2&(open).
+#       Count from my own rows: closed 8 occurs 33 times, 32 of them in R02-R17 and one in R21, none below;
+#       the open form occurs 87 times and takes over below R17 (the group 28: closed 20 times in R02-R17
+#       and once in R21; open 3 times in R02-R17 and 14 times in R18-R30). That fits one digit whose
+#       shape drifts down the page. My doubtful cases are all open-8 against small 0 (R08, R13, R16),
+#       none open-8 against closed 8.
+#       If form (b) is a different sign, or another reader takes it as 0, use the OPEN-8 MAP at the end
+#       of this file, which repeats every row with form (b) written as &.
+# Counting rule: a slashed group is one group; main-hand words in {braces} are not groups; X1 is not
+#   in the page total.
+
+R01 | {Diese Tage, hat man stark geredet daß} 149. 156. 103. 34. 131. 61. 33. 16. 92.
+R02 | 298. 311. 145. 27. 42. 122. 35. 60. 39. 24. 32. 177. 18/78. 54. 146. 58. 77. 66. 124. 28. 143. 44.
+R03 | 124. 36. 59/39. 98. 146. 209. 204. 165. 34. 27. 177/117. 154. 196. 33. 17. 121. 54. 127. 38. 156. 317.
+R04 | 131. 25. 92. 29. 133. 21. 223. 156. 49. 22. 34. 150. 157. 101. 28. 17. 131. 87. 28. 49. 28. 33. 133.
+R05 | 88. 122. 28. 101. 33. 127. 28. 215. 209. 107. 38. 28. 167. 166. 76. 93. 54. 145. 15. 123. 28. 87. 54.
+R06 | 154. 49. 22. 53. 231. 18. 101. 80. 28. 47. 150. 157. 122. 177. 33. 131. 21. 87. 102. 21. 34. 215.
+R07 | 76. 162. 159. 14. 16. 133. 35. 49. 131. 34. 67. 114. 27. 107. 54. 222. 157. 109. 87. 159. 82. 35.
+R08 | 29. 123. 132. 28. 158. 94. 82. 33. 101. 33. 27. 28. 204. 14. 26. 18. 231. 33. 133. 27. 188/108. 21.
+R09 | 209. 112. 22. 107. 54. 156. 317. 222. 77. {nothwendig durch ein} 14. 26. 87. 107. 38.
+R10 | 112. 33. 157. 14. 77. 25. 74. 28. 35. 55. 73. 122. 28. 215. 231. 18. 28. 122. 177. 33. 131. 21.
+R11 | 73/23. 27. 82. 25. 77. 91. 25. 132. 28. 110. 33. 127. 54. {dise entreprise nun} 122. 157.
+R12 | 128. 18. 156. 157. 101. 29. 17. 131. 87. 28. 130. 42. 92. 54. 162. 145. 34. 122. 23. 67.
+R13 | 128/28. 220. 115. 34. 145. 67. 129. 32/33. 87. 54. 179. 154. 156. 317. 162. 159. 127. 33. 109/189. 34.
+R14 | 137. 25. 158. 209. 33. 134. 32. 67. 112. 54. 218. 71. 54. 69. 39. 102. 32. 59. 21. 113. 28. 59. 98.
+R15 | 33. 231. 18. 27. 121. 34. 22. 145. 84. 25. 87. 159. 23. 60. 22. 124. 113. 126. 208. 33. 231.
+R16 | 166. 30. 123. 28. 34. 142/144. 28. 145. 67. 137. 32. 16. 50. 59. 132. 25. 103. 187/107. 28. 67. 19. 103.
+R17 | 33. 12. 17. 28. 127. 38. 28. 222. 77. 129. 165. 239. 18. 54. 159. 14. 26. 93. 18. 128. 87. 108.
+R18 | 113. 33. 60. 123. 21. 316. 188. 215. 269. 188. 165. 127. 23. 132. 28. 94. 33. 60. 114. 34.
+R19 | 93. 21. 145. 127. 38. 28. 154. 67. 126. 21. 132. 27. 298. 311. 28. 220. 33. 231. 18. 116. 58. 34.
+R20 | 92. 38. 127. 22. 58. 40. 15. 87. 114. 33. 167. 28. 295. 165. 233. 139. 25. 14. 28. 54. 29. 16.
+R21 | 22. 159. 139. 38. 939/139. 157. 211. 119. 127. 54. 215. 128. 121. 18/78. 44. 28. 223. 149. 156. 260.
+R22 | 211. 75. 25. 53. 196. 129. 127. 48/401. 32. 18. 37. 14. 109. 122. 103. 67. 32. 131. 133. 59. 31. 61. 40.
+R23 | 127. 35. 23. 54. 78. 16. 131. 18. 75. 118. 78. 112. 215. 156/150. 204. 33. 41. 91. 34. 65. 107. 23. 59.
+R24 | 132. 58/59. 141. 209/409. 38. 59. 98. 221. 27. 211. 157. 107. 18/118. 73/23. 33. 24. 231. 101. 29/20. 87. 59. 107/103. 67.
+R25 | 28. 209. 33. 56. 129. 16. 92. 28. 225. 17. 33. 231. 44. 128/728. 23. 132. 91. 51. 132. 28. 81/87. 59.
+R26 | 34. 156. 231. 34. 143. 87. 179. 129. 169. 157. 123. 33. 59. 132. 92. 34. 74. 28. 23. 35. 29.
+R27 | 42. 133. 27. 218. 159. 114. 32. 107. 87. 21. 123. 19. 82. 28. 215. 192. 231. 18. 27. 87. 25. 17.
+R28 | 130. 15. 128. 78. 54. 40. 33. 128. 59. 133. 58. 34. 222. 157. 109. 16. 22. 132. 76. 192.
+R29 | 165. 204. 19. 122. 61. 28. 77. 106. 42. 92. 28. 215. 192. 156. 165. 95. 25. 20. 159. 101. 28.
+R30 | 43. 131. 87. 76. 158. 317. 33. 116. 32. 60. 92. 38. 30. 121. 35. 14. 103. 122. 28. 129. 51.
+X1 | 132. 78. 59. 129. 25. 35. 23. 122.
+
+CLERK
+R01 | auch der Littauische Feldtherr (above the groups only; the left half of the line is main-hand words)
+R02 | Zifer(?) Comitz(?) reichen(?) können(?). Baron Zierowskj aber versichert mich
+R03 | daß nichts daran sey; der König solle hefftig wieder ihn auf den Landtägen
+R04 | instigiren laßen, und [..] dahin zu bringen, daß ihm eine
+R05 | Ladung auf den Reichstag [..] und [..] dadurch die Activität be-
+R06 | nommen werden möge. [..] Favoriten des Hoffes laßen sich alle-
+R07 | [..]stimmung(?) vernehmen, [..]
+R08 | (none)
+R09 | allgemeines (above the last five groups only)
+R10 | [dotted leader] den Adel con[..] und einen Reichstag im Felde
+R11 | halten müsten (above the first groups); werden (above 122. 157)
+R12 | sie auf den Landtägen suchen(?) [..]treiben; Weil ihnen zu besorgen
+R13 | ist daß der König durch dieses Mittel, des verstorbenen UnterCantzlers
+R14 | Gninskj seinem Rath [..] folge, die inthronisation seines Printzen
+R15 | zu bewerckstelligen, beflißen seyn werde, so trachten die hall[..]schen(?)
+R16 | Ministri von Kayserl. und Churfürstl. Seiten höchst [..]
+R17 | zu seyn, daß besagtem Feldherrn, ferner(?) seine Parthey sehr abzuneh-
+R18 | men; und so, ob wohl annoch die Woywoden von Posen und
+R19 | Siradien, wie auch der Bischoff von Culm, nicht so sehr ex amore
+R20 | Libertatis quam vindictae cupidine, und der Cron Schatzmeister Za-
+R21 | moyskj, welchem von den Medicis kein langes Leben versprochen
+R22 | wird, seine Seite halten, fast der eintzige ist, so für dem Hoff
+R23 | stehet, conjunctim unter die Arme gegriffen und mit einem
+R24 | geldt subsidio assistirt werden möchte, damit er sich formida-
+R25 | [..] machen und mit deren Hülff die Landtage, da des [..] Parthey
+R26 | praevaliren solte, dissolviren möchte. (above the first eleven groups or so; nothing above the rest)
+R27 | (none)
+R28 | (none)
+R29 | (none)
+R30 | (none)
+
+NOTES
+Marks on the page (none of them changes a digit unless said):
+- Short horizontal dash in the left margin before R08, R10, R19, R21, R24 and R27; before R23 a dash crosses the first digit (the 1 of 127 looks like an "f").
+- R08 has a ruled line above and below it. The line above ends after the second 33 in a heavier hook, and a cross-like mark stands on the line between that 33 and the following 27.
+- R09: after 77 the main hand goes on in words ({nothwendig durch ein}); an ink bracket/vertical stroke stands near the change.
+- R10: a dotted leader (row of dots) runs above the first part of the row; the interlinear words begin after it.
+- R11: a ruled line above the first part of the row comes down in a bracket after 54; then words ({dise entreprise nun}), then 122. 157. Two small ticks above the 0 of 110.
+- R13: an underline stroke sits under the first two digits of the first group and joins its first stroke (see LEAST SURE).
+- R15/R16: a short ruled line between the rows, under 84. 25 of R15 and over 145. 67 of R16.
+- R25/R26: a ruled line under the right half of R25 (over 59 ... 29 of R26).
+- R26 to R30 have ruled lines between them, full width.
+- R27: three small dots under the first digits of 114. In 192 (R27, R28, R29) the final 2 is small and raised; it is part of the group.
+- R28: the 7 of the fourth group (78) is very heavy and thick, re-inked or written over something; the 7 is on top and I cannot see what is under it. Two dots after 16.
+- R30: a small 4-like tick above the last digit of 131, on the ruled line; two small ticks above 121. I take them as marks, not digits.
+- R07: two small ticks above 109.
+- Dots missing or not visible between groups (space only), written with a dot here; the list is not exhaustive: R07 222 157 and 109 87; R09 209 112; R18 94 33 and 114 34; R24 33 24; R27 32 107 and 192 231 18; R28 132 76; R29 122 61, 28 77, 92 28, 95 25, 20 159; R30 131 87 76 and 158 317.
+- R26: 157 is followed at once by 123 with strokes of the interlinear hand between them; a "!"-like mark of the interlinear hand stands between 143 and 87.
+- X1: the next page opens with one line of twelve groups under a ruled line that ends in a bracket, with no interlinear words above it; main-hand words follow on the same line. The whole line reads 132. 78. 59. 129. 25. 35. 23. 122. 54. 99. 54. 132. (the 78 has the open-form 8; two ticks above 99).
+
+LEAST SURE
+(g = position of the group in its row, counting groups only)
+- GENERAL: the open-form 8 (see top). Every group marked & in the OPEN-8 MAP depends on that one decision.
+- R02 g13 18/78: a horizontal bar lies on top of the first stroke (T shape). I take the bar as the base flourish of the interlinear capital above it, so 1; if it is the scribe's, 7.
+- R03 g3 59/39: smeared and overlapped by an interlinear descender. First digit S-like with a flag (5) but could be a 3. A small raised circle between the two digits may be a loop of the interlinear hand; if it is a zero the group is 509/309.
+- R03 g11 177/117: middle stroke has only a faint bar.
+- R08 g21 188/108: 1 then two looped glyphs; the first is smaller and its tail is short, the second is a clear open 8. Compare R18 188 (twice), where both are clear.
+- R09 g12 87: crossed by an interlinear descender; open 8 and 7 still made out.
+- R11 g1 73/23: the first digit is run through by a tall stroke of the interlinear line below. Angular top with a tick (7); no base stroke seen, but a 2 is possible.
+- R13 g1 128/28: before the 2 there is a slanted stroke that joins an underline under the first two digits (L shape). Read as a 1 belonging to the group; it could be only the start of the underline.
+- R13 g8 32/33: last digit small with a hooked tail.
+- R13 g19 109/189: the middle glyph is a large oval, bigger than the usual zero, touched at the top by interlinear ink.
+- R16 g6 142/144: last digit crossed by a slanting interlinear stroke.
+- R16 g18 187/107: middle glyph has a rising tail (open 8) but is cramped; the 7 is blotted.
+- R17 g2-g3 "12. 17": the ink shows 1 2 1 7 with no dot that I can see and only a slightly wider gap after the 2. Written as two groups, 12 and 17. Other ways to cut it: 121. 7, or one group 127 with a stray stroke. If it is one group the row has 21 groups, not 22.
+- R19 g17 33: first digit crossed by an interlinear stroke, which makes its top look closed; read as 3 after enlarging.
+- R21 g5 939/139: the first digit has a small hooked head and a long descender that runs into the interlinear line below; shape is closer to 9 than to this hand's plain 1. No other group on the page is above 317, which speaks for 139.
+- R21 g14 18/78: a small tick stands before the first stroke at the top; taken as stray, but it could be the tick of a 7 (same doubt as R02 g13).
+- R22 g8 48/401: 4, then a loop, then a separate upright stroke. I take loop + stroke as an open 8 whose tail is detached; read literally it is 4-0-1.
+- R23 g14 156/150: third digit is a large oval with a dot inside, overlapped by interlinear ink; an ascender for 6 is not clear.
+- R24 g2 58/59: the 5 is small and raised with a dot under it; the second glyph is an open loop with a rising tail (8) but a stroke also runs down from it to a dot below (9, or interlinear ink).
+- R24 g4 209/409: first digit has a nearly straight head and looks like an open 4 or "y"; I take it as the run-on 2 with the interlinear u-hook hanging under it (same shape in g19 of this row). The other run-on 2s (R11 g4, R15 g7, R20 g4, R24 g19) have a curved head and are not slashed on that account; only this one has a straight head.
+- R24 g13 18/118: after a large interlinear flourish come a tall 1, a shorter stroke, and a loop with a tick. Short stroke + loop taken as a U-shaped open 8; if the short stroke is a digit the group is 118 (or 110).
+- R24 g14 73/23: first digit has a ticked top and a long stem that runs into an interlinear loop; no base stroke seen.
+- R24 g19 29/20: 2 of the run-on form; second digit is a bowl crossed by a long interlinear stroke, descender probable.
+- R24 g22 107/103: an interlinear stroke comes up into the group from the left; last digit has a ticked flat top and a small hook at the foot (7, or a flat-topped 3).
+- R24 g9 27: the 7 has a tail that merges with interlinear ink below; bar and tick are clear at 6x, so 7.
+- R25 g14 128/728: first digit blotted and crossed by an interlinear tail; third digit is an open 8 with a tick above it.
+- R25 g21 81/87: second digit is a slanted stroke with a blot at mid height.
+- R25 g22 59: second digit crossed by a stroke; bowl and descender made out.
+- R26 g17 74: the 7 is narrow, but its tick at upper left is there in both passes.
+
+COUNTS
+R01 | 9
+R02 | 22
+R03 | 21
+R04 | 23
+R05 | 23
+R06 | 22
+R07 | 22
+R08 | 22
+R09 | 14
+R10 | 22
+R11 | 15
+R12 | 20
+R13 | 20
+R14 | 23
+R15 | 21
+R16 | 22
+R17 | 22 (21 if g2-g3 are one group, see LEAST SURE)
+R18 | 20
+R19 | 22
+R20 | 22
+R21 | 20
+R22 | 23
+R23 | 23
+R24 | 23
+R25 | 22
+R26 | 21
+R27 | 22
+R28 | 20
+R29 | 21
+R30 | 21
+X1 | 8 (not in the page total)
+ROWS | 30
+TOTAL | 623 (R01-R30; a slashed group counts once; no struck groups; X1 excluded; 622 if R17 g2-g3 are one group)
+
+# OPEN-8 MAP: the same rows again, with every open-form 8 (see the # lines at the top) written as &
+# and every closed two-loop 8 written as 8, so that the 8 = & decision can be audited or undone.
+# R01 | {Diese Tage, hat man stark geredet daß} 149. 156. 103. 34. 131. 61. 33. 16. 92.
+# R02 | 29&. 311. 145. 27. 42. 122. 35. 60. 39. 24. 32. 177. 18/78. 54. 146. 58. 77. 66. 124. 28. 143. 44.
+# R03 | 124. 36. 59/39. 98. 146. 209. 204. 165. 34. 27. 177/117. 154. 196. 33. 17. 121. 54. 127. 38. 156. 317.
+# R04 | 131. 25. 92. 29. 133. 21. 223. 156. 49. 22. 34. 150. 157. 101. 28. 17. 131. &7. 28. 49. 28. 33. 133.
+# R05 | &&. 122. 2&. 101. 33. 127. 28. 215. 209. 107. 38. 28. 167. 166. 76. 93. 54. 145. 15. 123. 28. &7. 54.
+# R06 | 154. 49. 22. 53. 231. 1&. 101. &0. 28. 47. 150. 157. 122. 177. 33. 131. 21. &7. 102. 21. 34. 215.
+# R07 | 76. 162. 159. 14. 16. 133. 35. 49. 131. 34. 67. 114. 27. 107. 54. 222. 157. 109. &7. 159. &2. 35.
+# R08 | 29. 123. 132. 2&. 158. 94. &2. 33. 101. 33. 27. 28. 204. 14. 26. 1&. 231. 33. 133. 27. 1&&/10&. 21.
+# R09 | 209. 112. 22. 107. 54. 156. 317. 222. 77. {nothwendig durch ein} 14. 26. &7. 107. 38.
+# R10 | 112. 33. 157. 14. 77. 25. 74. 28. 35. 55. 73. 122. 28. 215. 231. 1&. 2&. 122. 177. 33. 131. 21.
+# R11 | 73/23. 27. &2. 25. 77. 91. 25. 132. 28. 110. 33. 127. 54. {dise entreprise nun} 122. 157.
+# R12 | 128. 1&. 156. 157. 101. 29. 17. 131. &7. 28. 130. 42. 92. 54. 162. 145. 34. 122. 23. 67.
+# R13 | 128/28. 220. 115. 34. 145. 67. 129. 32/33. &7. 54. 179. 154. 156. 317. 162. 159. 127. 33. 109/1&9. 34.
+# R14 | 137. 25. 15&. 209. 33. 134. 32. 67. 112. 54. 21&. 71. 54. 69. 39. 102. 32. 59. 21. 113. 28. 59. 98.
+# R15 | 33. 231. 1&. 27. 121. 34. 22. 145. 84. 25. &7. 159. 23. 60. 22. 124. 113. 126. 20&. 33. 231.
+# R16 | 166. 30. 123. 28. 34. 142/144. 28. 145. 67. 137. 32. 16. 50. 59. 132. 25. 103. 1&7/107. 28. 67. 19. 103.
+# R17 | 33. 12. 17. 28. 127. 38. 28. 222. 77. 129. 165. 239. 1&. 54. 159. 14. 26. 93. 1&. 128. &7. 10&.
+# R18 | 113. 33. 60. 123. 21. 316. 1&&. 215. 269. 1&&. 165. 127. 23. 132. 2&. 94. 33. 60. 114. 34.
+# R19 | 93. 21. 145. 127. 3&. 2&. 154. 67. 126. 21. 132. 27. 29&. 311. 2&. 220. 33. 231. 1&. 116. 5&. 34.
+# R20 | 92. 3&. 127. 22. 5&. 40. 15. &7. 114. 33. 167. 2&. 295. 165. 233. 139. 25. 14. 2&. 54. 29. 16.
+# R21 | 22. 159. 139. 3&. 939/139. 157. 211. 119. 127. 54. 215. 12&. 121. 1&/7&. 44. 28. 223. 149. 156. 260.
+# R22 | 211. 75. 25. 53. 196. 129. 127. 4&/401. 32. 1&. 37. 14. 109. 122. 103. 67. 32. 131. 133. 59. 31. 61. 40.
+# R23 | 127. 35. 23. 54. 7&. 16. 131. 1&. 75. 11&. 7&. 112. 215. 156/150. 204. 33. 41. 91. 34. 65. 107. 23. 59.
+# R24 | 132. 5&/59. 141. 209/409. 3&. 59. 9&. 221. 27. 211. 157. 107. 1&/11&. 73/23. 33. 24. 231. 101. 29/20. &7. 59. 107/103. 67.
+# R25 | 2&. 209. 33. 56. 129. 16. 92. 2&. 225. 17. 33. 231. 44. 12&/72&. 23. 132. 91. 51. 132. 2&. &1/&7. 59.
+# R26 | 34. 156. 231. 34. 143. &7. 179. 129. 169. 157. 123. 33. 59. 132. 92. 34. 74. 2&. 23. 35. 29.
+# R27 | 42. 133. 27. 21&. 159. 114. 32. 107. &7. 21. 123. 19. &2. 2&. 215. 192. 231. 1&. 27. &7. 25. 17.
+# R28 | 130. 15. 12&. 7&. 54. 40. 33. 12&. 59. 133. 5&. 34. 222. 157. 109. 16. 22. 132. 76. 192.
+# R29 | 165. 204. 19. 122. 61. 2&. 77. 106. 42. 92. 2&. 215. 192. 156. 165. 95. 25. 20. 159. 101. 2&.
+# R30 | 43. 131. &7. 76. 15&. 317. 33. 116. 32. 60. 92. 3&. 30. 121. 35. 14. 103. 122. 2&. 129. 51.
+# X1 | 132. 7&. 59. 129. 25. 35. 23. 122.

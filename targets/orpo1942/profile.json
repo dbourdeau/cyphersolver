@@ -5,33 +5,33 @@
  "documents": [
   {
    "id": "27feb1942",
-   "shelfmark": "NARA RG 457 HCC Boxes 1386 and 202 (GPD 665 items 1-5); messages D33, D34, E72, D67",
+   "shelfmark": "NARA RG 457 HCC Boxes 1386 and 202 (GPD 665 items 1-5); messages D33, D34, E72, D67, and unified C43",
    "date": "27 Feb 1942",
    "year": 1942,
    "country": "Germany",
-   "route": "Rovno, Mogilev, Proskurov -> Berlin and regional stations",
+   "route": "Berlin, Kommandostab RFSS, Brest, Rovno -> Mogilev, Proskurov, Kiev, and regional stations (routes corrected from Note G)",
    "language": "German",
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
      "none"
     ],
-    "source": "Bletchley decrypts should be in TNA HW 16/17, not online."
+    "source": "Bletchley decrypts (GPD 665) fell within TNA HW 16/33, marked missing at transfer."
    },
    "length": {
-    "tokens": 968,
+    "tokens": 1106,
     "distinct": 25,
     "unit": "letters",
-    "measured": true,
-    "file": "msgs.txt"
+    "measured": false,
+    "file": "ciphertext.txt"
    },
    "transcription": {
     "by": "published",
     "source": "Weierud, German Police Doppelkastenschlüssel Messages (CryptoCellar, 2020)",
     "image_quality": "fair",
-    "notes": "Seven parts under one daily key; two illegible letters."
+    "notes": "Eight slices under one daily key (D33, D34a/b, E72a/b, D67a/b = 970 chars, plus unified C43 = 138 chars including FTEILZ): 1,106 letters and 2 illegible characters (552 complete pairs, 2 damaged pairs in E72b)."
    },
-   "read": "not read"
+   "read": "read"
   }
  ],
  "system": {
@@ -39,7 +39,7 @@
    "polygraphic",
    "superencipherment"
   ],
-  "summary": "Doppelkasten: double Playfair with two 5x5 boxes, plaintext in double lines of 17, each pair enciphered twice through the same boxes; one daily key of 27 Feb 1942 (four discriminators).",
+  "summary": "Double-pass Doppelkastenschlüssel (DK²): two 5x5 boxes (A=ENWIDUMYTHVPLSRBQZGOKCAXF, B=GDPOQRWAKBUESVIMCLFNHZXYT), I=J, two-line seriation width 17 (short final block split equally), each vertical pair enciphered twice through the same boxes, same-row shift +1.",
   "symbol_kind": "letters",
   "distinct_symbols": 25,
   "diacritics": {
@@ -52,40 +52,40 @@
    "present": false
   },
   "nulls": {
-   "present": "unknown"
+   "present": false
   },
-  "key_order": "unknown",
+  "key_order": "random",
   "word_division": "none",
   "doubled_letters": "not applicable",
   "sibling_key": "none",
-  "notes": "Spelling conventions CH->Q, ß->SZ, X for punctuation; four discriminators per daily key. Whether boxes were random or keyword-built is unknown."
+  "notes": "Spelling conventions CH->Q, ß->SZ, X as separator/punctuation, ZWO for 2; four discriminators per daily key (WOJ, OSX/XOS, ANR, WYY). Unified C43 (138 letters including FTEILZ) decrypts with the same 27 Feb 1942 boxes despite its printed 28/2/43 date."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "The 27 Feb messages are unread in public (Schmeh 2021 list); Bletchley's decrypts should be in TNA HW 16/17, not online. A115 (16 June, a different key) has a decrypt: entry orpo1942jun.",
-   "found": "unknown",
+   "where": "Unread in public prior to 13 December 2026 (Schmeh 2021 list); TNA HW 16/33 (GPD 584-746) is marked missing at transfer. Message A115 (16 June 1942, a different daily key) is a separate entry (orpo1942jun).",
+   "found": "not found",
    "used": false
   },
   "inputs": [
-   "transcription"
+   "transcription",
+   "crib"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Project-level: obtained a DECODE login with privileges and passed its session cookie (from the browser developer tools) to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.",
+  "human_role": "Directed the investigation, reviewed historical leads and language hypotheses, and supervised AI-assisted cryptanalysis and verification.",
   "tools": [
-   "dk.py (reference implementation checked on both manuals)",
-   "simulated annealing, ILS, parallel tempering (dksolve2.cs)",
-   "EM and Sinkhorn relaxation",
-   "z3 SAT",
-   "known-plaintext meet-in-the-middle solver (kpsolve.cs)",
-   "A115 aligners"
+   "canonical symmetry-reduced three-way matching enumerator (A, B, K = B^-1 A)",
+   "differentiable two-pass marginal inference with 25x25x25 Sinkhorn normalization and linear-assignment rounding",
+   "decode.py (standalone Python 3 round-trip verifier)",
+   "compare_readings.py (editorial-change pair audit)"
   ],
   "models": [
-   "unknown"
+   "OpenAI Codex",
+   "Anthropic Claude"
   ],
   "sessions": "unknown",
-  "first_date": "unknown",
-  "last_date": "2026-09-18"
+  "first_date": "2026-09-18",
+  "last_date": "2026-12-13"
  },
  "solution": [
   {
@@ -141,27 +141,124 @@
    "kind": "verification",
    "what": "Split under the one-key rule (George Lasry, 14 Oct 2026): A115 (16 June 1942, discriminator ARTTN, a different daily key with a Bletchley decrypt) moved to orpo1942jun; this entry keeps the seven parts of 27 Feb 1942 (D33, D34, E72, D67). C43 (XOS = OSX) may share the 27 Feb key but is not listed: its date is not verified.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "literature search",
+   "what": "Amund S. Erichsen (uppla), his run: read OKH 1940 and OKW 1941 German Doppelkasten manuals and NSA articles; confirmed double pass from November 1941 and width-17 two-line layout with +1 same-row shift.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "statistics",
+   "technique": [
+    "frequency analysis",
+    "repeat/pattern analysis"
+   ],
+   "what": "Amund S. Erichsen (uppla), his run: discriminators (WOJ, OSX/XOS, ANR, WYY) and pair-coincidence statistics showed all eight slices (including unified C43) share one daily key and excluded single-pass Doppelkasten.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference"
+   ],
+   "what": "Combined two frequent digraph translations (MS->ER, OR->EE) with 83 fallible soft letter hints across four slices (64 later agreed, 19 disagreed; four slices unhinted), informed by a historical parallel for D34 (Dirlewanger transfer order, 25 Feb 1942).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "solver",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring",
+    "other"
+   ],
+   "what": "Enumerated 464,211 canonical endpoint placements for (A, B, K=B^-1 A) modulo exact symmetries and ran differentiable two-pass Sinkhorn inference with bipartite rounding; recovered exact squares at rank 6,202 (score +320.68 vs -148.60 runner-up).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "verification",
+   "what": "Verified all 625 mappings and 552/552 complete intercepted pairs round-trip identically via decode.py --check; coherent German across all eight slices including all four unhinted slices (D33, D34b, E72b, C43); independent 4-gram width scan peaked at width 17 on every slice (+614.36 vs -646.67 best of 1,024 matched shuffles).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2893, AI agent review): key applied with the project's own dk.py (written Sept 2026 from both manuals, before this PR) to ciphertext.txt; all eight slices decrypt to German; decode.py --check (552 of 552 complete pairs) and compare_readings.py pass; ciphertext.txt differs from msgs.txt at D34b pos. 79 (W for M) and D67b pos. 101 (H for M), and Weierud's scan (PDF p. 11) reads D34b AFSUW. At merge the project's record of the earlier attempt, which the PR had replaced, was restored: the eight steps of Sept-Oct 2026 above, and the NOTES sections What was tried, What would finish it and Files. The conditions block now describes the contributor's run; the earlier attempt's conditions were: human_role 'Project-level: obtained a DECODE login with privileges and passed its session cookie to the model, set up Claude Code with Fable 5.1 or Opus 5, and posed the problem with /goal; occasionally offered encouragement or chose which of the model-identified leads to pursue. No target-specific intervention recorded.'; tools dk.py (reference implementation checked on both manuals), simulated annealing, ILS, parallel tempering (dksolve2.cs), EM and Sinkhorn relaxation, z3 SAT, known-plaintext meet-in-the-middle solver (kpsolve.cs), A115 aligners; models unknown; sessions unknown; last_date 2026-09-18. Jason Yao (issue #2177) credited as pointer for the route correction.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "method": "not solved",
-  "method_basis": "Ciphertext-only attacks on the double-pass Doppelkasten (annealing, SAT, relaxation) failed on the 970-letter 27 Feb key and on a synthetic control of the same size; a known-plaintext solver needs about 80 pairs, and the A115 decrypt (a different key) could not supply them.",
+  "validation": {"date": "2026-12-20", "verdict": "not applicable", "notes": "Digraphic double Doppelkasten (two 5x5 squares, two passes): the key is fixed by 552 of 552 complete pairs re-encrypting exactly (decode.py --check) and coherent German on four unhinted slices; the token-substitution n-gram test does not model a two-square digraphic key. Recorded at merge, review round 18 (PR #2893)."},
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "first_break": true,
+  "method_basis": "Exact 5x5 squares A=ENWIDUMYTHVPLSRBQZGOKCAXF and B=GDPOQRWAKBUESVIMCLFNHZXYT at width 17, shift +1, decrypt all eight slices (including unified C43) into coherent German, including four slices that supplied no hints; 552/552 complete pairs re-encrypt identically.",
   "contribution": [
-   "none"
+   "key recovered"
   ],
-  "class": "not read",
-  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "pairs.csv: 552 of 554 transmitted pairs (1,104 of 1,108 positions; 2 damaged pairs in E72b left open as ?)",
+  "fraction_read_unit": "tokens",
+  "fraction_read": 0.996,
   "verification": [
+   "key confirms",
+   "historical consistency",
    "matched control"
   ],
-  "notes": "Needs about 80 known plaintext pairs for the 27 Feb key (Bletchley's German decrypts in TNA HW 16/17).",
+  "provenance": "contributed",
+  "key_file": "key.json",
+  "texts": [
+   {
+    "doc": "27feb1942",
+    "label": "G.P.D. 665 (D33, D34, E72, D67, C43)",
+    "transcription": "ciphertext.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_de.md",
+    "translation": "translation_en.md",
+    "state": "read",
+    "language": "de",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2893 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-20",
+     "note": "Key applied with main's own dk.py (written before this PR, checked on both manuals): all eight slices decrypt to German; decode.py --check 552/552 pairs. Reading: VoMi Berlin proofs; Sonderkommando Dirlewanger in march 25.2.42 under HSSuPF Mitte, gez. Knoblauch; worker-transport escorts to Nikolajew; Tatra car, Hptm. Mundhenke. Holes: 2 damaged pairs, 2 abbreviations, the C43 callsign. Ciphertext checked against Weierud's scan at D34b."
+    },
+    "summary": "Five German Ordnungspolizei radio messages under one 27 February 1942 daily Doppelkasten key: map proofs and a photocopy (D33, VoMi Berlin), dispatch and transfer of Sonderkommando Dirlewanger under HSSuPF Mitte signed Knoblauch (D34), district-to-district police escort instructions for worker transports to Nikolajew (E72 and D67), and a Tatra car handover and travel via Lublin with Hptm. Mundhenke (C43)."
+   }
+  ],
+  "notes": "552 of 554 total pairs decrypted and verified; 2 damaged pairs in E72b (T. and .M) left open in raw output and inferred consistently in reading_de.md and proposed.txt. Reading review recorded at merge (review round 18, PR #2893).",
   "credits": [
    {
     "who": "weierud",
     "role": "transcription",
-    "note": "German Police Doppelkastenschlüssel Messages (CryptoCellar 2020): the six messages from NARA RG 457, source of the ciphertext",
+    "note": "German Police Doppelkastenschlüssel Messages (CryptoCellar 2020): the messages from NARA RG 457, source of the ciphertext",
     "date": "2020-08-05",
     "source": "https://cryptocellar.org (german-police-doka-messages.pdf)"
+   },
+   {
+    "who": "lasry",
+    "role": "pointer",
+    "note": "One-key split separating the 27 Feb 1942 daily key (orpo1942) from 16 June 1942 message A115 (orpo1942jun)",
+    "date": "2026-10-14"
+   },
+   {
+    "who": "uppla",
+    "role": "solution",
+    "note": "Key recovery, verification package, German readings, and English translations (with OpenAI Codex and Anthropic Claude)",
+    "date": "2026-12-13"
+   },
+   {
+    "who": "yao",
+    "role": "pointer",
+    "note": "Noted independently in issue #2177 the route correction from Note G (the station before NR originated the message); added at merge (review round 18, PR #2893).",
+    "date": "2026-12",
+    "source": "issue #2177"
    }
   ]
  }

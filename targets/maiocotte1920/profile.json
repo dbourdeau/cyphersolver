@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "target": "maiocotte1920",
+  "title": "General Fortunato Maycotte to General Álvaro Obregón, Telegram No. 12 from Iguala, 24 April 1920 (UNM FAPECFT 5845 fols. 226-227, catalogue 5521)",
+  "documents": [
+    {
+      "id": "unm-fapecft-5845-f226-227",
+      "read": "read",
+      "shelfmark": "UNM Digital Collections, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, Serie 03.01, inv. 66(3), fols. 226-227 (item 5845, PDF pp. 71-72)",
+      "date": "1920-04-24",
+      "year": 1920,
+      "country": "Mexico",
+      "route": "General Fortunato Maycotte (Iguala, Guerrero) -> General Álvaro Obregón (Ciudad Bravos / Chilpancingo, Guerrero)",
+      "places": {
+        "from": "Iguala",
+        "to": "Chilpancingo"
+      },
+      "language": "Spanish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of Telegram No. 12 exists in the dossier. Adjacent outgoing Telegram No. 83 (fols. 223-224) is followed on fol. 225 by an untagged typed sheet of about 25 clear phrases separated by dashes ('insiste Ud.---marche yo a ésa.-- Estado Morelos ... el plan general-- dicho plan'), taken as the clear text of No. 83's cipher passages (the catalogue also points to f. 222); the contributor's notes first described it as a list of 14 Spanish words, which the crop does not show, and the origin of that list is asked of him. Fol. 228 preserves Obregón's next-day clear reply acknowledging receipt."
+      },
+      "length": {
+        "tokens": 120,
+        "distinct": 45,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5845/download#page=71",
+        "corrections": 0,
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "Two-digit modulo-20 homophonic substitution table (even decades 20/40/60/80 and odd decades 30/50/70/90 repeating 10-letter rows, plus reserve decade 10..19 and u overrides 67, 97), without word division inside cipher runs.",
+    "symbol_kind": "digits",
+    "distinct_symbols": 45,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 4,
+      "max_per_consonant": 4
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no"
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "known plaintext",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "gemini-3-pro"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Retrieved full archival PDF of UNM FAPECFT item 5845 (Fondo Álvaro Obregón inv. 66(3)) and inspected fols. 223-230.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "hypothesis",
+      "technique": [
+        "plaintext matching",
+        "key-structure hypothesis"
+      ],
+      "what": "Aligned the cipher runs of adjacent outgoing Telegram No. 83 (fols. 223-224) against its clear text, exposing a modulo-20 two-digit homophonic table. As submitted, the step names an untagged typed list of 14 Spanish words on fol. 225 set against 14 runs; the crop of fol. 225 (crops/fol225_no83_keyword_list.jpg) shows a typed sheet of about 25 clear phrases instead, so the source of the 14-word list is unconfirmed and asked of the contributor (20 Dec 2026). No. 83 is not transcribed in the folder; the alignment was not checked here.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "reading",
+      "what": "Transcribed all 120 two-digit groups across the 5 cipher runs of Telegram No. 12 (fols. 226-227) and decoded all 27 Spanish words; corroborated against Obregón's 25 April 1920 clear reply on fol. 228.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Ran 5,000 non-circular random key permutations with unbiased DP Spanish lexicon segmentation (control.py): 0/5,000 exceedances.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 120 tokens, 45 types, es-modern order 4: reading -2.038 per letter; random keys -6.54 (z 8.7); key annealed onto shuffled ciphertext best -2.431 (mean -2.728, z 3.1); annealer on the real text -2.328. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "Claims review of the write-up: the folder's crop of fol. 225 shows about 25 typed clear phrases ('insiste Ud.---marche yo a ésa ... dicho plan'), not the 14-word list (fracaso ... salud) of the submitted NOTES and profile; descriptions corrected, the list's origin asked of the contributor. No. 83 is not transcribed in the folder, so the alignment and the 44-of-45 attestation are unchecked. The decode of No. 12 with key.tsv, the replay and the statistical test are unaffected.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-20",
+      "model": "es-modern",
+      "file": "validation.tsv",
+      "tokens": 120,
+      "types": 45,
+      "tokens_per_type": 2.67,
+      "score": -2.038,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -6.54,
+          "sd": 0.519,
+          "max": -4.978,
+          "z": 8.7,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.728,
+          "sd": 0.222,
+          "max": -2.431,
+          "z": 3.1,
+          "p": 0.1429
+        }
+      },
+      "power": -2.328,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.038; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.328"
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "first_break": true,
+    "key_evidence": "Modulo-20 two-digit homophonic table rebuilt independently from adjacent Telegram No. 83 (fols. 223-224) and its clear text (the typed sheet of fol. 225; the contributor's 14-word list is unconfirmed, see NOTES §2), then applied out-of-sample to Telegram No. 12 (fols. 226-227); historically confirmed by Obregón's clear reply on fol. 228.",
+    "fraction_read": 0.963,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.py strict cipher-word count (26 verbatim + 1 single-occurrence inferred {avanzar} counted as a hole = 26/27)",
+    "verification": [
+      "key confirms",
+      "historical consistency",
+      "matched control",
+      "statistical test"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "date": "2026-12-08",
+        "note": "catalogue 5521 (vetted 8 Dec 2026), which already pointed at No. 83 and ff. 222/225; added at merge (review round 18, PR #2807)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Reconstructed the April 1920 Guerrero modulo-20 homophonic table from adjacent fols. 223-225, transcribed and deciphered Telegram No. 12 (fols. 226-227), and identified Obregón's clear reply on fol. 228, with AI assistance (Gemini)."
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "Untagged contemporary typed sheet of clear phrases on fol. 225 (with f. 222, per the catalogue), taken as the clear text of adjacent outgoing Telegram No. 83 (fols. 223-224), from which the shared cipher table was reconstructed; the alignment is the contributor's and was not checked here."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "R5 {avanzar} (code 95 = v)",
+        "blocker": "too-short",
+        "detail": "Code 95 occurs once in Telegram No. 12 and is absent from No. 83; inferred from context ('pero no podemos {avanzar}') and odd-decade column-5 symmetry with 15 = v."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "unm-fapecft-5845-f226-227",
+        "label": "Telegram No. 12, Gen. Fortunato Maycotte -> Gen. Álvaro Obregón, 24 April 1920 (5 cipher runs)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "es",
+        "state": "read",
+        "cipher_words": 27,
+        "holes": 1,
+        "read_share": 0.963,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #2807 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-20",
+          "note": "All 120 figures give connected Spanish that continues the clear text, with a table taken from No. 83 and its typed plaintext; Obregón's clear reply of 25 April answers it."
+        },
+        "floor_used": false,
+        "summary": "Maycotte answers Obregón's cipher No. 83 after consulting General Figueroa, insisting that Obregón's personal presence at Iguala and whatever funds he holds are indispensable to launch an advance into Morelos, where enemy forces are concentrating at Cuernavaca amid great alarm while Maycotte's troops cannot yet advance.",
+        "note": "26 of 27 cipher words read from multi-attested key entries; {avanzar} carries single-occurrence 95 = v (marked inferred in key.tsv and counted as 1 hole)."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

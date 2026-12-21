@@ -1,0 +1,9 @@
+# Catalogue 3860 · work log
+
+- 2026-12-19 Claimed catalogue 3860 (issue #2846). Read PGP 32630, the Manchester IIIF metadata and the project vetting notes. No reading of B 5652 located; Bohak 2010 omits it.
+- 2026-12-19 Downloaded the Manchester recto and verso at native 5350 × 4017 pixels. SHA-256: recto `515ef5ba86329c91346139d6da6dafafe868c448ffe35a1e2712dbf7ec2f8f95`; verso `4f6d04b7fd9c25b89d646287917e774ec9df00f0beba454d28534a9019683ea2`.
+- 2026-12-19 Inspected both orientations and line crops. Confirmed the Proverbs 3:13 anchor and ordinary Judaeo-Arabic material; the smaller inscriptions and recto foot remain incompletely transcribed.
+- 2026-12-19 Read the supplied Bohak 2010 article, including the full K24.19 decipherment and the 22-sign table in fig. 3. The same sign classes occur on B 5652, but no sign-by-sign key application has yet been made.
+- 2026-12-19 Began sign-by-sign work on the recto foot. Adaptive-threshold/connected-component segmentation failed: 146 disconnected components from the short foot because of broken strokes, dots and paper damage. Abandoned the automatic boxes; using native line crops for a manual coordinate transcription. No key application or reading yet.
+- 2026-12-20 Packaged the attempted, open result: added `profile.json` and `segment_foot.py`; revised the notes to state method `not solved`, key `none`, zero cipher tokens read and every workable remaining gap. Registered contributor `benhammersley`.
+- 2026-12-20 Re-ran the segmentation script on the native recto: 146 components; TSV and PNG outputs byte-identical to the original experiment. Initial profile validation found the target-path and contributor-credit metadata errors; corrected both. Final profile valid with 12 explicit unknown fields, reading checker passed, credit tests passed (10 tests, 1,303 subtests), write-up gate reported 0 new violations.

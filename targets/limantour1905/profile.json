@@ -33,9 +33,10 @@
    },
    "plaintext": {
     "location": [
-     "none"
+     "separate folio"
     ],
-    "source": "No decode in CDLIV.2a.1905.12.1-12.110."
+    "source": "Contemporary English typescript CDLIV.2a.1905.12.24, image 4 (\"Telegrama\", Nueva York, 3 April 1905, to Limantour, signed S P Y): \"Refer to our wires of March 17th and 20th. Paris wires meeting has ratified sale 'Petits Bleus'.\" Identified as the translation of 12.31 by Craig Vander Galien (issue #2459); filed under another record, not pointed to by the CEHM record of 12.31. The seven code values are not checked against any key.",
+    "partial": false
    }
   },
   {
@@ -142,7 +143,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Contemporary decodes CDLIV.2a.1905.12.87 doc. 1 (of 12.86) and 12.102 (of 12.106), CEHM; no edition or modern reading found; catalogue 1461 had the 1905 records as unviewed.",
+   "where": "Contemporary decodes CDLIV.2a.1905.12.87 doc. 1 (of 12.86) and 12.102 (of 12.106), and the contemporary English typescript 12.24 image 4 (of 12.31, identified by Craig Vander Galien, issue #2459), CEHM; no edition or modern reading found; catalogue 1461 had the 1905 records as unviewed.",
    "found": "during attempt",
    "used": true
   },
@@ -161,7 +162,7 @@
    "Claude Opus 5.5 (agent and independent reviewer), viewing the images"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-19"
  },
  "solution": [
   {
@@ -200,6 +201,34 @@
   {
    "kind": "verification",
    "what": "Maintainer review (round 28): profile made valid; read share recounted on code words only (45/53 = 0.849); the readings of 12.86 and 12.106 read as sentences from the reading files (CEHM images not reachable from the review, proxy 403); method kept as read from existing decipherment; held in progress because the searches for a decode of 12.31 are not done.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "Issue #2459 (Craig Vander Galien, 15 Dec 2026): the typescript CDLIV.2a.1905.12.24 image 4 is the contemporary English translation of 12.31 (same city, date and addressee; the clear words wires, has, petits bleus fall in the same order). English text re-read on the CEHM image by an AI agent for the contributor (confirmed as quoted). Also CDLIV.2a.1904.11.43 (CEHM record 223626, one page): Speyer & Co., New York, 1 July 1904, to Limantour: a copy of their new Telegraphic Code sent under separate registered cover, to be used from 20 July 1904, the old copy to be returned; it holds no code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference",
+    "key-structure hypothesis"
+   ],
+   "what": "Order-preserving alignment of the seven code words of 12.31 with the 1905 translation, checked against the alphabetical order of the frozen key (code words and plain keywords run in the same order in the phrase and date sections): stralings = 'refer to our wires of' (between stracotto and streifmaus, both 'wire' phrases), headland and heedman = 'March 17th' and '(March) 20th' (between hawbuck = 23 Feb and heliolatry = 20 April), salzhecht = 'Paris', rogueship = 'meeting', scidarum = 'ratified', sestermos = 'sale'. Done after the translation was read, not preregistered, not measured: 12.31 is too short for a held-out test and none of the seven words is in the frozen key. Labels: probable or hypothesis (NOTES), not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "control",
+   "what": "1904 Speyer telegrams (CEHM CDLIV.2a.1904.11, fichas 44-70) transcribed and a graded 309-word code table built (speyer1904/, Brice Dudout, PR #2762); compared once with key_frozen.tsv: 21 common code words, 16 with the same meaning, 0.76 against a criterion of 0.80 set beforehand (protocol kept locally, not in the repository). Same book not established; the 1904 table is not used as key material.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Review round 18 (PR #2762, AI agent review): recounted the 1904 tables (309 graded code words, 244 in the unreviewed suite) and the comparison with key_frozen.tsv (21 common, 16 agreeing, 0.76, five differences as stated); README wording on the local protocol fixed; NOTES pointer to speyer1904/ added.",
    "result": "worked"
   }
  ],
@@ -253,6 +282,13 @@
     "role": "solution",
     "note": "decodes located for two records catalogued 'sin traducción' (12.87, 12.102); alignment and readings",
     "date": "2026-12-09"
+   },
+   {
+    "who": "vandergalien",
+    "role": "identification",
+    "note": "identified the typescript in CDLIV.2a.1905.12.24 image 4 as the contemporary English translation of 12.31",
+    "date": "2026-12-15",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2459"
    }
   ],
   "texts": [
@@ -294,8 +330,8 @@
   "gaps": [
    {
     "item": "12.31 (3 Apr 1905), 7 code words",
-    "blocker": "not-attempted",
-    "detail": "no decode in 12.1-12.110 and no code word in the frozen key; the codebook is not in the fund (no-key-material for the code itself), but the searches the contributor lists are not done: file 1905.14 (Camacho), 12.33, Speyer's letters of April 1905, Limantour's reply"
+    "blocker": "no-key-material",
+    "detail": "its contemporary English translation is 12.24 image 4 (issue #2459), so the message is known at sentence level; the seven code values (stralings, headland, heedman, salzhecht, rogueship, scidarum, sestermos) are in no glossed telegram used for the frozen key, and the codebook (sent under separate cover, 1904.11.43) is not in the fund. Candidate values in NOTES, unchecked. Next: widen the key with 1905.12.23, 12.26, 1904.11.61 and 1903.7.x"
    },
    {
     "item": "12.106, agrefant (a figure before 'thirty one thirty seconds' pence)",

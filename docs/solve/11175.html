@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A long SALAMBO message with a repeated indicator and three closely related published comparisons. An unread cipher of 1920-11-23, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 11175","item":"https://cyphersolver.com/solve/11175.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e902955">
+<link rel="stylesheet" href="style.css?v=e0c8aaf0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,14 +52,14 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11175 · class B · priority 5.9 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 11175 · class B · priority 5.9 · attempted, open</p>
   <h1>Berlin via Nauen to Moscow, Viktor Kopp dispatch 554 for Chicherin (1920-11-23)</h1>
   <p class="sub">A long SALAMBO message with a repeated indicator and three closely related published comparisons.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1920-11-23</dd>
     <dt>Correspondents</dt><dd>Viktor Kopp → Georgy Chicherin</dd>
     <dt>Place</dt><dd>Berlin via Nauen → Moscow</dd>
-    <dt>Language</dt><dd>Latin letters, likely Russian in transliteration</dd>
+    <dt>Language</dt><dd>Russian (Latin transliteration)</dd>
     <dt>Held at</dt><dd>CAW-WBH I.301.8.660 part 1, PDF pp. 20–21 upper, no. 554 · The German wrapper dates the message 23 November, service no. 203 on the 24th. The last two lines on the reverse end in Kopp above a dashed rule.</dd>
     <dt>Images</dt><dd><a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=20" rel="noopener">WBH intercept pp. 20–21 upper</a> · <a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=21" rel="noopener">Conclusion above the Vienna dispatch</a></dd>
   </dl>
@@ -83,26 +83,29 @@ THE CIPHER
   Date:           1920-11-23
   Correspondents: Viktor Kopp → Georgy Chicherin
   Place:          Berlin via Nauen → Moscow
-  Language:       Latin letters, likely Russian in transliteration (expected)
+  Language:       Russian (Latin transliteration) (expected)
   Held at:        CAW-WBH I.301.8.660 part 1, PDF pp. 20–21 upper, no. 554; The German wrapper dates the message 23 November, service no. 203 on the 24th. The last two lines on the reverse end in Kopp above a dashed rule.
   Images/records:
     - WBH intercept pp. 20–21 upper: https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=20
     - Conclusion above the Vienna dispatch: https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=21
 
 WHAT IS KNOWN
-  Status: No matching reading for Viktor Kopp no. 554 found in the comparisons below.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 20 Dec 2026): Key recovered from the ciphertext alone by Harumi-Matsuba (issue #2888, 20 Dec 2026), with Andrew Beling's annealer (fit.cpp, model.py from targets/kopp1920no551, unchanged; 551 recovered first as a control): single columnar transposition of width 21, column order 4,15,7,16,18,10,8,11,1,5,13,9,12,2,6,14,17,19,0,3,20; 195 groups (974 letters) received against the indicator's 999 (64999), five groups lost after group 112; 999 = 21 x 47 + 12. The round-18 review replayed the key from his ciphertext.txt and key.json with its own script: 992 of 999 positions agree with his decryption.txt, the 7 differences being unread marks; the heading, the 64999 indicator and the first two cipher lines were checked on CAW I.301.8.660 part 1, PDF p. 20. Russian: Piłsudski, Polish isolation, Upper Silesia, the reparations decision after the plebiscite; it continues dispatch 553. Counts (his): 862 of 999 letters (86.3%) inside words not counting 113 changed letters (31 supplied, 54 near confusions, 28 far); 351 of 999 (35.1%) in words with no change; 7 letters near the end unread. Read in part. His data are CC BY 4.0 (repository Harumi-Matsuba/kopp1920no554-public).
+  Still open: Not yet built into a target (round-18 rule). The garbled reception counts as blocked only once every copy has been looked for: parts 2-4 and the rest of part 5 (he searched parts 1, 6, 7 and 86 of 140 pages of part 5) of CAW I.301.8.660, for a second copy of 554 and for 553; DVP SSSR vol. 3 not searched. His LICENSE names NARA (RG 242, T405, roll 9) as the holder while the source is CAW I.301.8.660 (asked); a NARA copy would be a second witness.
+  History and prior art: No matching reading for Viktor Kopp no. 554 found in the comparisons below.
+  Outcome so far: attempted, open: key recovered from ciphertext-only by Harumi-Matsuba (issue #2888), read in part (35% of letters in unchanged words); second copy not yet searched
   Check first: The 64999 close and tblia atkyi pair distinguish this wire from 6208 and the December Kopp traffic. No ledger or past candidate with the same opening. The next wire starts below the rule on p. 21.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no551/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/kopp1920no551/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/kopp1920no551/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -121,7 +124,7 @@ STEPS
    numbers, unclear signs marked with ?. Keep the transcription as a file. It is worth sending even if nothing else works.
 5. If no key exists, identify the system (count the distinct symbols, tokens and repeats: simple or homophonic
    substitution, nomenclator with code words, syllabary, two-digit figures) and recover the key from the ciphertext
-   with a solver scored on a language model of the period (Latin letters, likely Russian in transliteration). In the clone, use the shared models in lang/
+   with a solver scored on a language model of the period (Russian (Latin transliteration)). In the clone, use the shared models in lang/
    (from lang import lm; lm.load('&lt;model&gt;'), lm.best_language(text)) rather than building your own; add a corpus there
    if none fits. Before trusting a result, run the same solver on a control text you encipher yourself in the same
    system and at the same length. If it cannot solve the control, its output on the real letter means nothing.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/kopp1920no551/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+11175&amp;target=catalogue+11175
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> SALAMBO, spelled-out 64999, then tblia atkyi tapvl. The reverse repeats 64999 immediately before stop kopp. (https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=20; checked 2026-12-16 by Codex) <a href="https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf#page=20" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 20 Dec 2026</span> Key recovered from the ciphertext alone by Harumi-Matsuba (issue #2888, 20 Dec 2026), with Andrew Beling's annealer (fit.cpp, model.py from targets/kopp1920no551, unchanged; 551 recovered first as a control): single columnar transposition of width 21, column order 4,15,7,16,18,10,8,11,1,5,13,9,12,2,6,14,17,19,0,3,20; 195 groups (974 letters) received against the indicator's 999 (64999), five groups lost after group 112; 999 = 21 x 47 + 12. The round-18 review replayed the key from his ciphertext.txt and key.json with its own script: 992 of 999 positions agree with his decryption.txt, the 7 differences being unread marks; the heading, the 64999 indicator and the first two cipher lines were checked on CAW I.301.8.660 part 1, PDF p. 20. Russian: Piłsudski, Polish isolation, Upper Silesia, the reparations decision after the plebiscite; it continues dispatch 553. Counts (his): 862 of 999 letters (86.3%) inside words not counting 113 changed letters (31 supplied, 54 near confusions, 28 far); 351 of 999 (35.1%) in words with no change; 7 letters near the end unread. Read in part. His data are CC BY 4.0 (repository Harumi-Matsuba/kopp1920no554-public).</p><p class="ko"><i class="o">open</i> Not yet built into a target (round-18 rule). The garbled reception counts as blocked only once every copy has been looked for: parts 2-4 and the rest of part 5 (he searched parts 1, 6, 7 and 86 of 140 pages of part 5) of CAW I.301.8.660, for a second copy of 554 and for 553; DVP SSSR vol. 3 not searched. His LICENSE names NARA (RG 242, T405, roll 9) as the holder while the source is CAW I.301.8.660 (asked); a NARA copy would be a second witness.</p>
 
-
-<p><b>Status and prior art.</b> No matching reading for Viktor Kopp no. 554 found in the comparisons below.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> No matching reading for Viktor Kopp no. 554 found in the comparisons below.</p>
+<p><b>Outcome so far.</b> attempted, open: key recovered from ciphertext-only by Harumi-Matsuba (issue #2888), read in part (35% of letters in unchanged words); second copy not yet searched</p>
 <p><b>Check first.</b> The 64999 close and tblia atkyi pair distinguish this wire from 6208 and the December Kopp traffic. No ledger or past candidate with the same opening. The next wire starts below the rule on p. 21.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/kopp1920no551/NOTES.md" rel="noopener">targets/kopp1920no551/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/kopp1920no551" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9ef9faee"></script>
-<script src="site.js?v=9e902955"></script>
+<script src="catalogue-data.js?v=1a78f734"></script>
+<script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

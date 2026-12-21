@@ -1,6 +1,66 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "hesse1634": {
+   "writeup": "https://cyphersolver.com/hesse1634.html",
+   "hold": "HOLD: contributed transcription, linkage and presentation of the period reading (Andrew Beling, PR #2245); not cleared with him for DECODE. Do not send the transcriptions or readings until he agrees (credit as in the profile). The metadata corrections below may go now.",
+   "key": {
+    "file": "targets/hesse1634/keys/key23-alphabet.tsv",
+    "lang": "DE",
+    "how": "Two period key witnesses: HCPortal key 23 (HStAM 4 d Nr. 1218 Part 1, image 0091; two-digit homophonic alphabet, matches 358/361 opening letters) and HCPortal key 92 (selected rows in keys/key92-selected-rows.tsv); the clerk's interlinear decipherment is the reading's basis."
+   },
+   "cite": "Andrew Beling, PR #2245 (merged 20 Dec 2026): transcription, linkage and presentation of the period reading of HStAM 4 d Nr. 1218, images 0003-0023.",
+   "fields": {
+    "cleartext_lang": "German",
+    "plaintext_lang": "German",
+    "cipher_types": "homophonic"
+   },
+   "note": "One packet: three linked ciphered orders, probably from the Hesse-Kassel chancery, [1633/34] (wrapper: ink 1633, pencil [16 Feb 1634?]), Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218, Arcinsys images 0003-0023, each with a period interlinear decipherment. Send R4452-R4454 together. Sibling in the same volume: R4536 (image 0248, marburg1635). The DECODE statuses of R4452 and R4454 were not fetched at queueing (20 Dec 2026); R4453 shows N/A in its metadata (lead 11316 vetting, 18 Dec 2026).",
+   "records": {
+    "R4452": {
+     "decode_status": "not checked (20 Dec 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Text I, Arcinsys 0003-0009: ciphered order in German with the clerk's interlinear decipherment; 295 of 307 cipher word places read (96.1%), 12 holes. Key witnesses HCPortal keys 23 and 92.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/a-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/a.txt"
+     ],
+     "sent": false
+    },
+    "R4453": {
+     "decode_status": "N/A",
+     "proposed": "Partially decrypted",
+     "note": "Text II, Arcinsys 0010-0014: ciphered order in German with the clerk's interlinear decipherment (not a worked example); 164 of 166 cipher word places read (98.8%), 2 holes. Same packet as R4452 and R4454.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/b-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/b.txt"
+     ],
+     "sent": false
+    },
+    "R4454": {
+     "decode_status": "not checked (20 Dec 2026)",
+     "proposed": "Partially decrypted",
+     "note": "Text III, Arcinsys 0015-0023: ciphered order in German with the clerk's interlinear decipherment; 373 of 392 cipher word places read (95.2%), 19 holes. Same packet as R4452 and R4453.",
+     "reading": [
+      {
+       "file": "targets/hesse1634/readings/c-de.txt"
+      }
+     ],
+     "transcription": [
+      "targets/hesse1634/ct/c.txt"
+     ],
+     "sent": false
+    }
+   }
+  },
   "kronauer1784": {
    "writeup": "https://cyphersolver.com/kronauer1784.html",
    "hold": "HOLD: contributed transcriptions and readings: fol. 28r by Brice Dudout (first reading, PR #733) and William L. L. Williams V (second transcription, PR #2593); fol. 24r by Youngwoo Yoon (issue #1738). Not cleared with any of them for DECODE. Do not send the transcriptions or readings until each agrees (credit as in the profiles).",
@@ -18228,6 +18288,86 @@
   "figaro1889po": {
    "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5884); no DECODE record to correct."
   },
+  "figaro1879lc15": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 5859, 5861, 5569, 5570, 5571, 5572, 5573, 5578, 5865); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2935); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1879table47": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (the 47 / 2 F. notices; comparisons 5821, 5905, 5949 added); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2936); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1877vta": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (the V. T. A. notices, with 5626, 5631, 5632, 5637, 5643, 5803 and comparison 5627 added); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2937); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1886jane": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 5939, 5941); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2939); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1877labunow": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5624); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2932); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1880nov25": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5580); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1881jul29": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5688); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1881jun18": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5686); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1888aug12": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5597); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1881jul01": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5687); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1879sep15or": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5857); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1884oct09": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5914); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1883jul20": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5799); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2933); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1881dja": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (the D. J. A. notices, with 5565 added); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2955); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1889chery": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 5883 and comparison 5888); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2967); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "figaro1898ffcc": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 6140); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2970); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "abbott1907": {
+   "skip": "No DECODE record named in the target files: HCPortal postcards (catalogue 7200-7204), read from Pavuk's JOPPA5/hcsolve with completions.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2941); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "sziber1915": {
+   "skip": "No DECODE record named in the target files: HCPortal postcards (catalogue 7187, 7188), read from Pavuk's JOPPA5/hcsolve.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2931); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "saintromain1668": {
+   "skip": "Not on DECODE: BnF Mélanges de Colbert 149 ff. 116v-117r and 126v-127r (Saint-Romain to Colbert, 20 Oct 1668); no DECODE record found (PRIOR_ART.md), so there is nothing to correct.",
+   "hold": "HOLD: contributed transcription and reading (William L. L. Williams V, PR #2965); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
+  "reyes1885": {
+   "skip": "Not on DECODE (CEHM-Carso, Mexico; catalogue 1446, 10747); no DECODE record, so no edit to send.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2670); not cleared with him for DECODE. Do not send transcriptions or readings until he agrees."
+  },
   "chichester1608": {
    "skip": "Not a DECODE record: the letter is TNA SP 63/223 no. 69 (catalogue 1040, from an Internet Archive calendar sweep); no DECODE record is known, so there is nothing to correct."
   },
@@ -18694,6 +18834,256 @@
   },
   "mazzini1863zugni": {
    "skip": "Not a DECODE record: seven letters printed in Mazzini, Scritti editi ed inediti, Edizione Nazionale vols. LXXIV and LXXVI (catalogue 11051-11057, no decode_ids; PRIOR_ART.md found no DECODE record), as for the other Mazzini pages; nothing on DECODE to correct. Hold: Feng-Yi (Hamilton) Wang has not been asked about DECODE use of his transcription and reading."
+  },
+  "acciaiuoli1513sep": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key identified, decoded, not read. The letter is in Acciaiuoli's own cipher, the one read in targets/acciaiuoli1513 (Gabbrielli's key no. 120, table by Andrew Aymeloglu, PR #841). All 71 cipher lines are now transcribed and ... DECODE records named in the target files: R5807 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "agsgym461552": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Partial strict readings, below the 95% bar, with a key validated by a pre-registered, timestamped test. Class: not read (decoded, not read) for each of the three letters; method: read after matching with key from external ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "b5652": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open. No key or cipher reading obtained. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Ben Hammersley; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "camerarius1630": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Not written up: read in part with workable gaps. The bare letters 432 and 460 have glossed originals (431R; 457R-458) and the body of 454 is glossed on 455R-456L (PR #1769, checked on the images 10 Dec 2026), so their content ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout, Viktor Kvant; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "cointet1975": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Ben Hammersley, Yefim Shifrin; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "costarica1919tinoco": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the cipher clerk's own working sheets. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the Spanish plaintext written on the same sheets by the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "cotta1453": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Read in part (method: read after matching with key from external sources). Not yet checked against Lydia Cerioni's edition of Sforza keys (1970) or the printed Sforza correspondence; a printed text of the slip is therefore not ... DECODE records named in the target files: R2853, R5437, R5443, R5444, R5467, R5495, R5496, R5497, R5498, R5499, R5507, R9784 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Andrew Beling, Jakub Frąckiewicz; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "escudero1891": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. The outcome so far is a reading in part of one short telegram (8 words: 3 secure, 4 probable, 1 restored). The key is a partial table, rebuilt from one telegram that has a translation written on it. No blind check was found ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout, Feng-Yi (Hamilton) Wang; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "francia32july1591": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (key partial, ciphertext-only; both excerpts decoded, not read). DECODE records named in the target files: R5612, R5613, R5614, R5615, R5616, R5617, R5618, R5619, R5620, R5621 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Ben Hammersley, Prabal Gupta; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "fuente1645": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress, files filed (20 Dec 2026, from issue #1635 by bdudout, Brice Dudout). The contributor's transcription of the cipher, the 1645 key with its freeze, the blind reading and the transcription of folio 10 are now in this folder ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "germigny1580": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key partial, not validated; nothing read. Class: not read (decoded, not read). The sign table is S. Tomokiyo's (Cryptiana); the plaintexts exist already (decipherments of the time in the manuscript, and 17 letters printed by ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "gordonmudir1884": {
+   "writeup": "https://cyphersolver.com/gordonmudir1884.html",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: read in part, 20 Dec 2026 (the letter key recovered from the note with a French translation printed in 1884 as crib; the core key gives 114 of 120 groups and 18 of 24 cipher words; see the section of 20 Dec 2026 at the end). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (fauxnatty, Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "hyde1657": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (20 Dec 2026). No figures: disguised language with cover names. Two cover names identified from the Clarendon calendars (Mr. White = Musgrave, strong but not certain; Nuton = London, probable); Paltipu, Deane, Lewis ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (William L. L. Williams V; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "limantour1905": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress (maintainer review, 9 Dec 2026, round 28). 12.86 and 12.106 are read from their contemporary decodes; 12.31 is not read code word by code word, but its contemporary English translation is now known (12.24 image 4, found by ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout, Craig Vander Galien; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "lorenzo1485": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress (Gabbrielli key 24 matched, with two AI-assisted partial readings in attempt_fauxnatty/; profile retains not read pending full human paleographic verification and recovery of worn lines and nine unattested signs). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Malcolm McBratney, fauxnatty; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "matignon1585c2": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Contemporary decipherment (f. 133); table checked against Tomokiyo, not validated by our own bar. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the contemporary decipherment on ff ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "mirabeau1786": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open. Outcome: not solved; 0 of 43 cipher groups has a confirmed value. The checked transcription and the correction from 42 to 43 groups are the contributions. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Michael Brackx, Ben Hammersley, fauxnatty; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "moderados1856": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read. The key is partial. It comes from the recipient's own glosses (Baracaldo) and from a key sheet of the time (Remisa, Carriquiri). Its one pre-registered held-out test gave PARTIAL: 0.411 against a bar of 0.85, with the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "morillon1566": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the contemporary interlinear decipherment (or Poullet's print). Class: not read (decoded, not read). Method: read with known key (the key sheet kept in the same volume, transcribed ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "noetzlin1907": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Decoded in part, not read. The 1908 telegrams of the same correspondents have contemporary decode lists in the same fund; their values, carried back to 1907, cover 234 of the 335 code words (0.699). The pre-registered bar ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "nyconsulate1903": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: no write-up (contemporary glosses; nothing new beyond the key identification; 20 Dec 2026). Key identified and tested once, no new reading: the plaintext is the pencil gloss written on the letter at the time. Class: not read (decoded, not ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "orpo1942": {
+   "writeup": "https://cyphersolver.com/orpo1942.html",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: read (key recovered from ciphertext-only by Amund S. Erichsen, 552 of 554 pairs; 13 Dec 2026). One pair of 5×5 squares decrypts all eight surviving slices of G.P.D. 665 (D33, D34a/b, E72a/b, D67a/b, and unified C43 including FTEILZ). See ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Frode Weierud, Amund S. Erichsen, Jason Yao; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "osuna1617": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key partial, not validated; no reading claimed. Class: not read (\"decoded, not read\" is not even claimed: only a small part of the key is shown to decode). The plaintext of every letter is the decipherment of the time filed in ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "penaranda1649": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time. One letter that has none, letter E of PARES 3939339, is read in part (76.0 % sure words, under ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "pondichery1759": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Not read. Key partial, not validated. 67 pairs sure or human-confirmed (36 + 16 + 11 + 4); held-out test v1 inconclusive. The interlinear glosses of the time give 36 sure gloss occurrences on files 092-094 (mechanical recount ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "sartine1775": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Read in part. The [20 December supplement](beling_2026-12-20/README.md) gives 1,689 of 1,842 cipher words, 153 holes. Its script checks the updated reading and key. The original replay, collation and all frozen test files ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Andrew Beling, Craig Vander Galien; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "sega1590": {
+   "writeup": "https://cyphersolver.com/sega1590.html",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: read in part (18 Nov 2026, recounted over cipher words, sure words only: 26 Nov 1590 79 of 84, 94.0%; 16 Jan 1591 46 of 52, 88.5%). Was read (Brice Dudout, 29 Oct 2026; two letters, 134 of 136 enciphered words read in their sense: 26 Nov ... DECODE records named in the target files: R5612, R5613, R5614, R5615, R5616, R5617, R5618, R5620, R5621 (not checked here record by record). Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout, Prabal Gupta; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "stade1710": {
+   "writeup": "https://cyphersolver.com/stade1710.html",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: read in part (16 Nov 2026, recounted over cipher words: 278 of 303, 91.7%; strict recount of 16 Dec 2026: 277 of 303, 91.4%; with the two Gyllenstierna dispatches of 6 Nov 1710 added on 20 Dec 2026, the target is 1,011 of 1,076 cipher ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout, Andrew Beling, Viktor Kvant; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "tellez1913": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress (decoded, not read; no page). 14 Oct 7 of 16 cipher words read, 15 Oct 3 of 29 (strict count, below). Catalogue 1468. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Andrew Beling, Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "terlon1671": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read. The key is not validated: it was rebuilt from the two sibling despatches A and C and their period clears, and its one held-out test failed (0.740 against a bar of 0.85). Despatch B has no clear. 98 cipher words: 69 sure ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "timor1703": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key only, no new reading: the plaintext is the contemporary clear copy filed with the letter. Class: not read (decoded, not read). Method: key recovered based on adjacent plaintext (the clear copy \"Copia da carta q escrevo a ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "urquhart": {
+   "writeup": "https://cyphersolver.com/urquhart.html",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: see NOTES.md. No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Vals AI, David Scheers; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "vindob6736": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: no write-up (closed, not a cipher; 19 Dec 2026): an amulet. Read in small part (about 4 probable words, none sure). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "martelli1496": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: decoded, not read (21 Dec 2026, PR #2926): key recovered from the decipherment of the time on c. 64r and the glosses on c. 54r, one pre-registered held-out test passed on c. 62r, 50% of cipher words strict (73% with probable); siblings c. 49r (catalogue 11350) and c. 60r (11352) decoded in part. Earlier: attempted, open (20 Dec 2026), attempt notes by Brice Dudout (issue #2794, 19 Dec 2026), filed here by the round-18 intake so that the transcription and the held-out lines are kept in the repository ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "aubeterre1584": {
+   "writeup": null,
+   "skip": "No DECODE record: BnF fr. 15568 ff. 68v-70r (catalogue 11373); the catalogue vetting and the target's prior-art search (21 Dec 2026) found no DECODE record, so there is nothing to correct. If it is proposed as a new record: letter of d'Aubeterre, 3 May [1584], French, bare sign cipher with Tomokiyo's table; deciphered at the time on f. 69r of the same volume; transcriptions (two passes) and decode in targets/aubeterre1584 (Brice Dudout, PR #2925). Status: decoded, not read.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "valliere1767": {
+   "writeup": null,
+   "skip": "No DECODE record: Archives nationales AE/B/I/133 ff. 119r-135r (catalogue 540); no DECODE record is named in the target files or the catalogue vetting, so there is nothing to correct. If it is proposed as a new record: Vallière to Praslin, Algiers, 30 Dec 1767, French, numeric nomenclator of about 680 codes, the Algiers consular code of targets/sartine1775; transcription, merged key and word table in targets/valliere1767 (Brice Dudout, PR #2927). Status: decoded, not read (1,302 of 1,629 cipher words sure).",
+   "hold": "HOLD: contributed work (Brice Dudout; key_v3 of sartine1775 by Andrew Beling and Craig Vander Galien; see the profile credits) not cleared for DECODE, and the images are a reproduction ordered from the Archives nationales for private use: never send them. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "rucellai1487": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (20 Dec 2026). No letter key found and nothing is read. Attempt notes by Brice Dudout (issue #2800, 19 Dec 2026), filed here by the round-18 intake so that the transcription and the held-out run R03 are kept in the ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "dacolle1491": {
+   "writeup": null,
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: attempted, open (20 Dec 2026). No key found and nothing is read. Attempt notes by Brice Dudout (issue #2801, 19 Dec 2026), filed here by the round-18 intake so that his three transcriptions are kept in the repository. Three period key ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "adolfjohan1657": {
+   "skip": "Not a DECODE record: Riksarkivet, De la Gardieska samlingen, SE/RA/720222/01/C/I/E 1329 (R7000017), images 00178-00181 and 00293-00294; the contributor checked DECODE and found no record of the volume, and it is not in the catalogue, so there is no record to correct. The transcription, key and readings are in targets/adolfjohan1657 and docs/adolfjohan1657.html. Hold: Viktor Kvant has not yet agreed to DECODE use of the transcription and readings; nothing is sent until he does."
+  },
+  "salvius1627": {
+   "skip": "Not a DECODE record: Riksarkivet, Riksregistraturet SE/RA/1112.1/B/156 (A0038651), fols. 320-324 and 332-333; the contributor checked DECODE and found no record, and it is not in the catalogue, so there is no record to correct. The transcription, key and readings are in targets/salvius1627 and docs/salvius1627.html. Hold: Viktor Kvant has not yet agreed to DECODE use of the transcription and readings; nothing is sent until he does."
+  },
+  "rinzi1898": {
+   "skip": "Not a DECODE record: University of Illinois Urbana-Champaign, RBML Post-1650 MS 0668 (catalogue 10781, no decode_ids); the DECODE keyword search for Rinzi of 15 Dec 2026 found no record, so there is nothing to correct. If it is proposed as a new record: Gaffney's key is in print (HistoCrypt 2019), and the transcription and reading of the eight online leaves are in targets/rinzi1898 and docs/rinzi1898.html. Hold: Feng-Yi (Hamilton) Wang has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does."
+  },
+  "lotti1485": {
+   "skip": "Not a DECODE record: ASF, Mediceo avanti il Principato, filza LII, no. 11 and slip (catalogue 2558, no decode_ids); DECODE searches for Loisius and Mediceo avanti returned 0 records (13 Nov and 18 Dec 2026, PRIOR_ART.md), so there is nothing to correct. If it is proposed as a new record: the transcription, key and reading are in targets/lotti1485 and docs/lotti1485.html, with the sister letters no. 12 (clear repeat) and no. 13 (glossed). Hold: William L. L. Williams V has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does."
+  },
+  "lockhart1658": {
+   "skip": "Not a DECODE record: the extract is known from the Calendar of State Papers, Domestic 1657-8, p. 352 (The National Archives SP 18/180; catalogue 10725, no decode_ids); the catalogue vetting of 13 Dec 2026 found no DECODE match by date or figures (R4880 names Thurloe but not this extract), so there is nothing to correct. The transcription, values and reading are in targets/lockhart1658 and docs/lockhart1658.html. Hold: William L. L. Williams V has not yet agreed to DECODE use of the reading; nothing is sent until he does."
+  },
+  "swet1921no187": {
+   "skip": "Not on DECODE: the catalogue 11201 vetting (16 Dec 2026) found no DECODE record of Kopp No. 187 (CAW-WBH I.301.8.660 part 1, pp. 64-65); transcription and reading are in targets/swet1921no187/ (Feng-Yi (Hamilton) Wang, PR #2799). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "delmonte1672": {
+   "skip": "Not on DECODE: the catalogue 1172 vetting (28 Oct and 2 Dec 2026) found no DECODE record of Montpellier H 258 t. 9; key (t. 10 ff. 261r, 259r), blind transcription and reading are in targets/delmonte1672/ (Brice Dudout, PRs #2479 and #2787). HOLD: a new DECODE record from his transcription needs his agreement first."
+  },
+  "maiocotte1920": {
+   "skip": "Not on DECODE: the catalogue 5521 vetting (8 Dec 2026) found no DECODE record of FAPECFT inv. 66(3) fols. 226-227 (UNM item 5845); transcription, key and reading are in targets/maiocotte1920/ (Feng-Yi (Hamilton) Wang, PR #2807). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "medinaceli1682": {
+   "skip": "Not on DECODE: the prior-art passes of 20 Dec 2026 (targets/medinaceli1682, PR #2744) found no DECODE record of BNE MSS/7945 (searched Medinaceli, MSS/7945, Villagarcía, Venecia, the years, BNE). Transcriptions, the partial key trained on the office Descifrado pairs and the mechanical decodes (decoded, not read) are in targets/medinaceli1682/ (fauxnatty, PR #2744; issue #2735). HOLD: a new DECODE record from this contributed transcription needs the contributor's agreement first."
+  },
+  "patino1866": {
+   "skip": "Not a DECODE record: the telegram is known only from the facsimile in Eugenio de Quesada, Journal of Cuban Philately monograph 8 (2017), p. 25 (catalogue 5303, no decode_ids; the catalogue vetting of 8 Dec 2026 found no matching DECODE record), so there is nothing to correct. If it is proposed as a new record: Spanish, homophonic two-digit letter cipher, Trinidad (Cuba) to Havana, 3-4 Jan 1866; transcription, key and reading in targets/patino1866 and docs/patino1866.html. Hold: Feng-Yi (Hamilton) Wang has not yet agreed to DECODE use of his transcription and reading; nothing is sent until he does."
+  },
+  "sassnitz1900": {
+   "skip": "Not a DECODE record: a private postcard offered on oldthing (listing 61466278; catalogue 10664, no decode_ids; the catalogue vetting of 13 Dec 2026 found no Sassnitz record on DECODE), so there is nothing to correct. If it is proposed as a new record: English and Swedish in Rosander's 1882 Swedish runic row, Sassnitz, about 1900; transcription, rune table and reading in targets/sassnitz1900 and docs/sassnitz1900.html. Hold: Feng-Yi (Hamilton) Wang has not yet agreed to DECODE use of his transcription and reading; nothing is sent until he does."
+  },
+  "ernestomadero1911": {
+   "skip": "Not on DECODE: the catalogue 10757 vetting (13 Dec 2026) found no DECODE record of CEHM-Carso CDLIV.2a.1910.19.90 or 19.89; the transcription and reading are in targets/ernestomadero1911/ (Feng-Yi (Hamilton) Wang, PR #2782). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "mina1922": {
+   "skip": "Not on DECODE: the catalogue 10742 vetting (13 Dec 2026) found no DECODE record of CEHM-Carso DCXXI.3.328.1; the transcription, key and reading are in targets/mina1922/ (Feng-Yi (Hamilton) Wang, PR #2860). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "guerra1913": {
+   "skip": "No DECODE record: CEHM-Carso Fondo DLXXIII, part of catalogue 1468, which lists no decode_ids, and the catalogue vetting of 29 Oct 2026 found no DECODE hit. Nothing on DECODE to correct; the key (key.tsv), transcription and reading are in targets/guerra1913/ (Feng-Yi (Hamilton) Wang, PR #2792). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "swet1921no185": {
+   "skip": "Not on DECODE: the catalogue 11200 vetting (16 Dec 2026) found no DECODE record of Kopp No. 185 (CAW-WBH I.301.8.660 part 1, p. 63); transcription and reading are in targets/swet1921no185/ (Feng-Yi (Hamilton) Wang, PR #2798). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "rakoczi1704b": {
+   "skip": "No DECODE record exists for HL E. 1704/7 (catalogue 10708); a new-record proposal would carry Vincent Johansson's contributed transcription, held until he agrees to DECODE use."
+  },
+  "maynard1657": {
+   "skip": "Not on DECODE: no record of Maynard's letter of 20 Feb 1657 N.S. (Bodleian MS. Rawl. A. 47 p. 140, printed in Birch, Thurloe State Papers VI p. 49) was found (catalogue 4724 vetting of 7 Dec 2026; web search of the site 21 Dec 2026), so there is nothing to correct. A new record could carry the 20 numbers and the partial reading in targets/maynard1657/ (William L. L. Williams V, PR #2713). HOLD: a new DECODE record from this contributed transcription and reading needs his agreement first."
+  },
+  "frankfurt256": {
+   "skip": "Not on DECODE: no record of Frankfurt UB Ms. hebr. oct. 256 ff. 54v-55r was found (catalogue 3700 vetting of 23 Nov 2026; web search of the site 21 Dec 2026), so there is nothing to correct. A new record could carry the table, the transcription and the reading in targets/frankfurt256/ (William L. L. Williams V, PR #2715). HOLD: a new DECODE record from this contributed transcription and reading needs his agreement first."
+  },
+  "nassau1525": {
+   "skip": "Not on DECODE: the catalogue 561 vetting (2 Nov 2026) and the lead 2026 vetting (3 Nov 2026) found no DECODE record of HHStAW Abt. 170 III Nr. 29 or Nr. 30; the transcriptions, key and reading are in targets/nassau1525/ (William L. L. Williams V, PRs #2795 and #2817). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
+  },
+  "croissy1661": {
+   "skip": "No DECODE record known for BnF Baluze 178 fols. 121r-139v (none cited by Tomokiyo or the catalogue, none in the project's DECODE harvest; DECODE itself not searched, PRIOR_ART.md); the transcriptions, key and reading are in targets/croissy1661/ (William L. L. Williams V, PRs #2822, #2828, #2894). HOLD: a new DECODE record from this contributed transcription needs his agreement first."
   }
  },
  "rauchhaupt1580": {

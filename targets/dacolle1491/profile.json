@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "dacolle1491",
+ "title": "Ser Antonio da Colle to Niccolò Michelozzi, Rome 1491-92, and a Medici-circle letter on the Baglioni (catalogue 11298, 11348, 11349, 11294)",
+ "documents": [
+  {
+   "id": "c40r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.91.d, c. 40r (catalogue 11298; Teca BNCF0003832102 seq. 79)",
+   "date": "27 January 1491",
+   "year": 1491,
+   "country": "Italy",
+   "route": "Ser Antonio da Colle to Niccolò Michelozzi",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf."
+   },
+   "length": {
+    "tokens": 152,
+    "distinct": 28,
+    "unit": "symbols",
+    "measured": true,
+    "file": "tokens_c40r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Pass A by Claude Opus 5.5 agents under Brice Dudout's direction (issue #2801), one pass, not checked.",
+    "image_quality": "poor",
+    "notes": "Measured with --drop-first; types counted with the '?' marks folded, as the contributor counts them."
+   }
+  },
+  {
+   "id": "c41r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.91.d, c. 41r (catalogue 11348; Teca BNCF0003832102 seq. 81)",
+   "date": "25 February [1491 Florentine style, probably 1492]",
+   "year": 1492,
+   "country": "Italy",
+   "route": "Ser Antonio da Colle, Rome, to Niccolò Michelozzi",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf."
+   },
+   "length": {
+    "tokens": 63,
+    "distinct": 24,
+    "unit": "symbols",
+    "measured": true,
+    "file": "tokens_c41r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Pass A by Claude Opus 5.5 agents under Brice Dudout's direction (issue #2801), one pass, not checked.",
+    "image_quality": "poor",
+    "notes": "Measured with --drop-first; types counted with the '?' marks folded, as the contributor counts them."
+   }
+  },
+  {
+   "id": "c16r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.137, c. 16r (catalogue 11294; Teca BNCF0003827870 seq. 31)",
+   "date": "about 1488-89",
+   "year": 1488,
+   "country": "Italy",
+   "route": "Medici-circle letter on the Baglioni of Perugia",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf."
+   },
+   "length": {
+    "tokens": 50,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "tokens_c16r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Pass A by Claude Opus 5.5 agents under Brice Dudout's direction (issue #2801), one pass, not checked.",
+    "image_quality": "poor",
+    "notes": "Measured with --drop-first; types counted with the '?' marks folded, as the contributor counts them."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Latin letters with π, ÷, σ, λ, ħ, h°, digits and probably name codes, in runs within clear letters; the family of targets/michelozzi1483 (contributor's analysis).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": "unknown",
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers).",
+  "models": [
+   "Claude Opus 5.5 (Anthropic; contributor's agents)"
+  ],
+  "sessions": "unknown",
+  "first_date": "2026-12-19",
+  "last_date": "2026-12-20"
+ },
+ "solution": [
+  {
+   "date": "2026-12-19",
+   "kind": "transcription",
+   "what": "Pass A of 29.91.d c. 40r (152 tokens), c. 41r (63) and 29.137 c. 16r (50); c. 41r found as an unreported sister letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "key from source",
+   "what": "14 period tables measured under a hashed protocol (I >= 0.80, S >= 0.55 and >= best of 2,000 permuted controls + 0.20): 29.114.a cc. 1r, 3r, 5r, 7r, 12r (and reversed), 14r, 15r, 16r, 17r, 19r; ASF MAP LXXII 185; the michelozzi1483 castellani table; Machiavelli VI/82. All rejected; best S 0.086 (11298, c. 5r) against 0.236.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Round-18 review: token and type counts of the three pieces reproduced exactly (152/28, 63/24, 50/22); the shared groups found where stated. c. 41r is catalogue 11348 (promoted by the 19 Dec paging sweep about 11 hours after the issue); the sweep also found c. 44r (11349), not transcribed.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "not solved",
+  "method_basis": "No key obtained; 14 period tables rejected.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "none"
+  ],
+  "key": "none",
+  "notes": "Attempted, open. Next: transcribe c. 44r (11349); test 29.114.a cc. 8r, 10v-11r, 18r; cribs on e r q π ÷ 6 under a fresh protocol.",
+  "gaps": [
+   {
+    "item": "The key of the da Colle cipher",
+    "blocker": "workable",
+    "detail": "29.114.a cc. 8r, 10v-11r, 18r untested; cribs untried; c. 44r untranscribed."
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-19",
+    "note": "Brice Dudout with Claude Opus 5.5 agents: pass A transcriptions and 14 key-table tests (issue #2801)",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2801"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-19",
+    "note": "reported c. 41r (catalogue 11348) first, in issue #2801"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "leads 11298 and 11294 (Internet Culturale sweep, 18 Dec 2026) and 11348, 11349 (Ginori Conti paging sweep, 19 Dec 2026)"
+   }
+  ]
+ }
+}

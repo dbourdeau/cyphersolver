@@ -1,0 +1,63 @@
+# noetzlin1907: Noetzlin to Limantour, Paris code telegrams of 1907 (catalogue 1457)
+
+Status: in progress. **Decoded in part, not read.** The 1908 telegrams of the same correspondents have contemporary decode lists in the same fund; their values, carried back to 1907, cover 234 of the 335 code words (0.699). The pre-registered bar (0.85) is not met. Class: not read (decoded, not read). Method: key recovered based on plaintext from external sources (the contemporary decode lists). No `reading_review` is recorded and none is claimed. Not a new decipherment of the 1908 telegrams, which were decoded at the time.
+
+Credit: the Fondo CDLIV (Colección José Y. Limantour), Centro de Estudios de Historia de México (CEHM-Carso), which keeps the telegrams and the typed decode lists; the author of the lists, unknown, made at the time. Transcription of the lists and the measure: Brice Dudout with Claude agents. No image is in this folder: the viewer images are not under a licence we can pass on.
+
+## The document
+
+CEHM-Carso, Fondo CDLIV, CDLIV.2a.1907.18.7 (record 233854): 12 Mexican Telegraph Company forms, Paris to Limantour, May-Dec 1907. Image 0001 is a clear telegram (congratulations of Édouard Noetzlin, Banque de Paris et des Pays-Bas). Images 0002-0012 hold seven code telegrams (nos. 204, 200, 173, 278, 192, 15, 150), 337 words, 335 of them code words (two numbers, 446 and 442, left out). Signatures: frontignan, maraskino. Files 1907.18.3-6 (33 more telegrams of 1907) were not viewed.
+
+## The code
+
+A private one-part word code: French dictionary words (and a few invented or English words) stand for words or phrases; many common words go in clear. These are the **same telegrams' code as 1908**: CDLIV.2a.1908.18.2 (174 documents, 2 Jan - 9 Sep 1908, 306 images) holds the handwritten code telegrams and typed decode lists in both directions (Paris to Mexico: code left, clear right; Mexico to Paris: clear left, code right). Catalogue 1457 asked whether those lists translate the 1907 telegrams; they do, in part.
+
+## How it was done
+
+1. Prior art by script and `gh` (read only, 18-19 Dec 2026): no target, catalogue reading or open pull request on Noetzlin, 1907.18 or 1457; Limantour pull requests concern other files (nunez1899, limantour1905, limantour1909, tellez/blanquet). The 1908 telegrams have decodes of the time in the fund.
+2. Protocol written and hashed before any calculation (SHA-256 `c9d4c2c3fd63489d8c8d6d8f03a28e5b6cf56483929e858ce53c29a8da264545` of the French working file, 18 Dec 2026): coverage of the 1907 code words by the frozen 1908 key; criterion "the key applies" if coverage >= 0.85 and >= best of 200 witnesses + 0.30; "same code, partial key" if only the second holds; one measure.
+3. 1907 transcription: two independent blind AI readers (neither saw the other or any key): 325/337 words agree (0.964), 0.985 by character; the 12 differences are kept as variants in `transcription_1907.txt` (reader B printed, reader A in [A:...]).
+4. Key: 181 list pages of 1908.18.2 transcribed by seven AI readers (batches), code then clear, built by `build_key.py` into `key_1908.tsv`: 2,857 distinct code words, values with their counts and pages (`lists_1908_raw.tsv` holds the page transcriptions). Second blind reader on 19 pages (10%): 686/693 code words found (0.990), clear value identical for 548/686 (0.799), differences mostly the alignment of multi-word lines.
+5. Key and scripts frozen (SHA-256, 18 Dec 2026, 23:09 UTC; key file `eb8c7c01099a916ffbe38621447312e399059cfff1a2114d7001380fdb09b594`), then one measure (`measure.py`, `measure.json`).
+
+## Freeze: local only
+
+The convention of pull request #1014 (the freeze manifest must have left the machine before the measurement) was **not respected**: hashes were written to local files only, and the first public appearance is this pull request. The measure is a locally frozen protocol, not a verifiable pre-registration. `SHA256SUMS` lists the files of this folder.
+
+## Measure (one, 19 Dec 2026)
+
+- Coverage of the 335 code words of 1907 by the 1908 key: **0.699** (234/335; reader B alone 0.690; excluding words the lists pass in clear 0.594).
+- 200 witnesses (random French vocabularies of the same size from an 1890s French text): best 0.084, mean 0.045; threshold best + 0.30 = 0.384. Same code, partial key. **The 0.85 bar is not met.**
+- Trigram readability of the decode: rank 1 of 201 against 200 shuffled keys (log-p -2.066 against -2.103 at best). A descriptive check, not a validation.
+- The witnesses draw words uniformly over types, so function words weigh less in them than in the key; the 0.594 figure is given for that reason. The language model is an 1890s Canadian French text with OCR noise, not a telegraphic corpus.
+- Limits: readers and key transcribers are models, not checked by a human; the multi-word lines of the lists are imperfectly aligned (a value may be shifted by one word); the code is assumed unchanged between 1907 and 1908; no 1907 decode exists to measure agreement against.
+
+## Replay
+
+`python3 -I targets/noetzlin1907/replay_1907.py` (standard library) applies `key_1908.tsv` to `transcription_1907.txt`, reproduces the three coverage figures of `measure.json` and every line of `decode_1907.tsv`. It does not replay the 200 witnesses or the trigram ranking (`measure.py` needs a French text that is not in the repository). It is not named `replay.py` because `docs/_replay.py` expects a reading to compare with, and there is none.
+
+## Files
+
+`transcription_1907.txt`, `lists_1908_raw.tsv`, `key_1908.tsv`, `build_key.py`, `decode_1907.tsv` (word by word), `reading_1907.md` (decoded words, {x} = 1908 value, <x> = open), `measure.py`, `measure.json`, `replay_1907.py`, `profile.json`, `SHA256SUMS`.
+
+## Remaining gaps
+
+- 101 of 335 code words have no value in the 1908 lists - blocker: open-codes; the code book is not in the fund, the lists only give the words used in 1908.
+- files 1907.18.3-6 (33 other telegrams of 1907) and the 1901 decoder (CDLIV.2a.1901.11.24246) not read - blocker: workable; they may add values and a 1907 check.
+- multi-word lines of the lists are misaligned in places - blocker: workable; a human re-reading of the list pages would fix the values.
+- no 1907 decode to measure agreement against - blocker: open-codes; none found in the fund or in print.
+
+## Escalation
+
+- [x] siblings - 1908.18.2 (the key) and 1907.18.7 read; 1907.18.3-6 are not read, see the gaps.
+- [x] clear-pages - the typed lists of 1908.18.2 are the decode pages used.
+- [x] known-keys - the 1900-1903 Noetzlin telegrams (catalogue 10764, 10773-10775) use the same code family (magdaleon = vous); not applied, listed as next step.
+- [ ] print - no printed edition searched.
+- [x] key-rebuild - key built from the lists, one value set per code word, with counts.
+- [n/a] retry - the key was not re-fitted after the single measure, by protocol.
+
+## Next
+
+Read 1907.18.3-6 and the 1901 decoder, extend the key, and measure on a portion not used here, with a freeze pushed before the measure.
+
+Prepared with Claude agents.

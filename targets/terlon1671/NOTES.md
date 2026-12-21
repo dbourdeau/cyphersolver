@@ -1,0 +1,134 @@
+# Terlon to Queen Christina, Copenhagen, 24 January 1671 (despatch B, Montpellier H 258 t. 4 ff. 375-376; lead 1171)
+
+Status: decoded, not read. The key is **not validated**: it was rebuilt from the two sibling despatches A and C and their
+period clears, and its one held-out test failed (0.740 against a bar of 0.85). Despatch B has no clear. 98 cipher words:
+69 sure (0.704, strict count), so under the 80% of the "read in part, open avenues" tier, with workable gaps left. By
+letters, 370 of 444 are sure (0.833) and 410 give sense with the probable ones (0.923). Brice Dudout, with Claude agents.
+
+## Sources
+
+- Montpellier, BU historique de médecine (Université de Montpellier), **H 258** (papers of Queen Christina), t. 4,
+  the three cipher despatches of Hugues de Terlon, French envoy in Copenhagen, to Christina in Rome:
+  - **A**, 13 December 1670, ff. 372-373 (views 389-391). Its period clear is letter no. 233 in **H 258 t. 5**,
+    ff. 289-290 ("Lettere communi"), not in t. 4.
+  - **B**, 24 January 1671, ff. 375-376 (views 393-394): **this target**. No clear known.
+  - **C**, 10 March 1671, ff. 377-378 (views 395-396). Its period clear is t. 4 f. 379 (view 397).
+- Foli@ 3642 (H 258 t. 4): https://folia.scdi-montpellier.fr/recherche-folia/3642. Calames notice of no. 268:
+  https://calames.abes.fr/pub/ms/Calames-201911811411115657.
+- The scans are of a microfilm. The IIIF manifests say "Domaine public", but Calames says reproduction needs
+  permission, so **no image or crop is committed here**. Several final digits sit in the binding fold of the volume.
+
+## System
+
+- Two-digit codes: letters with homophones (a 12/29, e 62/92, i 47/56, n 52/76, r 67/71, s 19/64, t 75) and short
+  syllables or words (son 00, si 01, se 02, sa 04, qui 05, pas 06, ou 09, on 10, ne 22, ce 25/42, les 49, le 50, la 55,
+  de 61/69, je 70, aux 72, et 74, en 77, au 79, du 90, qu 94, des 96).
+- Three-digit nomenclator in alphabetical order (101 Altenau, 110 Catholique(s), 115 Dannemarque, 121 Eglise, 144
+  France, 152 Jesuite, 160 Maistre, 162 Ministre(s), 164 Monsieur, 176 Pape, 195 Prince, 197 Privilege, 201 Religion,
+  204 Rome, 205 Roy, 209 Sieur, 221 V.M.), each followed by a null: a final 3 (four-digit groups such as 2043) or a
+  final 80-89 (five-digit groups such as 16480). The same idea as the Italian tables of H 258 t. 10 (see delmonte1672),
+  but another table.
+- Terlon says in A that Christina had sent him "un chiffre". None of the five period tables of H 258 t. 10 is this one.
+- Key files: `key/key.tsv` (value, votes in A and C, decisions), `key/key.json` (the same for the script),
+  `key/align_A.tsv` and `key/align_C.tsv` (the alignments of A and C on their clears; working notes partly in French).
+
+## What was done
+
+1. **Transcription** (1 Dec 2026). A, B and C transcribed digit by digit by a Claude sub-agent that had no key; the
+   clears of A and C by another sub-agent. Frozen files: `test/RELEVE-A-13dec1670.txt`, `test/RELEVE-B-24jan1671.txt`,
+   `test/RELEVE-C-10mar1671.txt`, `test/CLAIR-233-13dec1670.txt`, `test/CLAIR-C-10mar1671.txt` (French working files,
+   kept as frozen). Format: view|column (g left, d right)|line, then the tokens; `[..]` = clear text of the letter.
+2. **Key v1** from A and its clear only (`test/KEY-terlon-v1.json`).
+3. **One pre-registered measurement** (`test/PREREG-terlon-v1.md`, a French note kept as frozen;
+   `test/MANIFEST-v1.sha256`, RFC 3161 token from freetsa, **1 Dec 2026 18:22:07 GMT**, `MANIFEST-v1.tsq`, `.tsr`).
+   Key v1 applied to C, scored against C's period clear cut into 32 units (`test/REF-C-unites.tsv`) by character
+   agreement (`test/tools/mesure.py`). Bar: 0.85 **and** best of 200 permuted keys + 0.30. Result
+   (`test/RESULTAT-v1.json`): **0.740**, best control 0.149 (mean 0.085). The margin holds, the level does not:
+   **fail**, reported as it is. Missing codes and names in an A-only key explain much of it, after the fact; that is
+   an explanation, not a new test. C is spent.
+4. **Key v2** (after the measurement): votes of A and of C, each aligned on its clear.
+5. **Three blind digit checks on the images** (1-2 Dec 2026), shape sheets answered by Brice Dudout, rules and
+   thresholds fixed and hashed before the sheets were built, hidden controls all passed:
+   - B, 21 questions (3 controls): 7 of 13 suspect digits were misread (96→56, 94→97, 91→51 twice, 69→64 three times),
+     6 were as transcribed. The threshold set in advance (8 of 13) was not reached, so the explanation "4 and 5 misread
+     as 9" was **not** adopted for B.
+   - A and C, 27 questions (3 controls): 18 of 24 suspect 9s were a 4 or a 5 (threshold 15): adopted for A and C.
+     Settled: Monsieur 164, Dannemarque 115, Roy 205; 59 = f only, 19 = s only, 97 = o only. Key v3.
+   - B, 12 questions (4 controls): 16980 is 16480 (Monsieur), so 169 leaves the key (**key v4**); 7 digits were as
+     transcribed. Announced before the sheet: it could not raise B above 92.1% by letters, and it did not.
+   The corrected transcriptions are `transcription_A.txt`, `transcription_B.txt`, `transcription_C.txt`; their
+   headers list every change. The frozen originals are untouched in `test/`.
+6. **Decode and reading** of B with key v4: `scripts/decode.py` (output `decryption_B.txt`, unedited), reading by
+   sense `reading_B.md`, translation `translation_B_en.md`.
+7. **One independent model reading** (3 Dec 2026): Claude Fable 5.2 through the Anthropic API, from the text files only
+   (the run failed to analyse any image). One proposal accepted, as probable: `{39}` at 394|g|2 is a misread 54 = d
+   ("{d}'aller"); 39 = d was **not** added to the key, because the only other `{39}` (in A) is glossed c. Rejected:
+   "je pretands" for ‹pettass› (it needs a 5 where the image check confirmed a 9, and 74 = et cannot give "re"), and
+   "d(e)cate" / "l'estat de ce paye" for ‹?cate› (not a word; two unsupported changes to the frozen transcription).
+
+Reproduce (from `targets/terlon1671`):
+
+    cd test && shasum -a 256 -c MANIFEST-v1.sha256
+    python3 -I tools/mesure.py KEY-terlon-v1.json REF-C-unites.tsv --mesure
+    cd .. && python3 -I scripts/decode.py key/key.json transcription_B.txt
+
+## The reading (decoded, not read)
+
+Terlon has had favourable answers from the Pope, from the nuncio "who is at {Paris}" (code 177, not in the key, read
+from its place between 176 Pape and 195 Prince) and from "sa M." (most likely Christian V). He will "adroitement
+travailler a la reucite" of the affair (by the clears of A and C: the Catholics' worship in Copenhagen, a privilege, a
+former cloister for a church). Once it succeeds he means to go to Rome and pay his respects to Christina and the Pope,
+bringing the "previleige" with him, and to keep his post until all is carried out. He asks for secrecy. The full text,
+the count and every hole with its reason are in `reading_B.md`.
+
+The count, strict (a word with any probable, supplied or unresolved letter is a hole): **69 of 98 cipher words sure =
+0.704**. Our working sheet had counted "tenir" sure; its `{96}` decodes "des" where the sense wants i, so it is a hole
+here (370 sure letters, not 371).
+
+## Transcription doubts
+
+- 393|d|4 {96} (B) - read: 56; checked: image (blind sheet, Brice Dudout), decode; corrected in transcription_B.txt.
+- 394|g|3, 18, 19 69 (B) - read: 64 = s; checked: image (blind sheet), decode; corrected.
+- 394|g|6 {94} (B) - read: 97; checked: image (blind sheet), decode; corrected.
+- 394|g|8 and 10 91 (B) - read: 51 = g; checked: image (blind sheet), decode; corrected.
+- 393|d|8 16980 (B) - read: 16480 (Monsieur); checked: image (blind sheet, 2 Dec), decode; corrected.
+- 393|d|7, 393|d|4, 394|g|8, 394|g|10, 394|g|16, 394|g|20, 394|g|24 (B, six digits) - read: as transcribed; checked: image (blind sheet), decode.
+- 394|g|5 {75}, 394|g|3 {55}, 394|g|19 {19} (B) - read: as transcribed (t, la, s); checked: image (blind sheet of 2 Dec), decode.
+- 394|g|24 97 of {c}hose, 394|g|16 {74}, 394|g|17 56 (B) - read: as transcribed; checked: image (blind sheet), decode; the sense is not given.
+- 394|g|2 and 22 {39} (B) - read: unresolved (39 has no value; 394|g|2 read probable d by the model reading); checked: decode only; not on the image. Open.
+- 394|g|24 {96} (B) - read: as transcribed ("des" where "tenir" wants i); checked: decode only. Open.
+- final digits in the binding fold (394|g|1, 3, 8, 9, 13, 14, 16, 17, 18, 24, 25) - read: `?`; checked: image, illegible on the microfilm.
+
+## Remaining gaps
+
+- The key is not validated: fitted on A and C, the one held-out test failed, and B has no clear - blocker: no-key-material; another Terlon despatch in this cipher with a period clear would allow a test.
+- Codes with no value in the key: 17 (twice), 39 (twice), 177 (read Paris by alphabetical place) - blocker: no-key-material.
+- Final digits lost in the binding fold of the microfilmed volume (eleven places) - blocker: illegible; the original volume, not the microfilm, may show them.
+- ‹pettass› and ‹ejepsif› (394|g|16-17): digits confirmed on the image, values in the key, no sense - blocker: workable.
+- The two `{39}` and the `9?` of 394|g|16: a small blind digit sheet (gain at most 11 letters, so not to 95%) - blocker: workable.
+- Probable words read by sense against the decode ({Sa Sa}inteté 09 02, ten{i}r with {96}, prev{ile}i{g}e 96 90, {desire}, {c}hose with 97) - blocker: workable.
+- No person has read the reading; no second transcription of the digits - blocker: workable.
+- Printed editions of Terlon's papers and Arckenholtz not searched for despatch B - blocker: not-attempted.
+
+## Escalation
+
+- [x] siblings: A and C, the two other Terlon despatches of the series, gave the key; Christina's own 1668 letters to Rosenbach (t. 8 no. 176; bis 1 ff. 110-111; bis 2 no. 30) are in another system, which neither this key nor the five t. 10 tables read.
+- [x] clear-pages: clears found for A (no. 233, t. 5) and C (t. 4 f. 379); none found for B.
+- [x] known-keys: the five period tables of H 258 t. 10 (ff. 257-261) compared: none is this cipher (it is Terlon's own table, sent by Christina).
+- [ ] print: Arckenholtz, *Mémoires concernant Christine*, and the printed *Mémoires* of Terlon not searched for B.
+- [x] key-rebuild: v1 (A), v2 (A + C), v3 and v4 (after the digit checks).
+- [x] retry: B re-decoded with each key version and after each digit check; one independent model reading.
+
+## Prior art
+
+- Lead 1171 (research/leads.json, Calames/Biblissima/FranceArchives sweep): no decipherment noted, not on DECODE.
+- Checked 19 Dec 2026 on dbourdeau/cyphersolver main (10b6e5b): no target on Terlon's 1670-71 despatches; pull requests
+  and issues searched for "Terlon", "Montpellier", "1171": only our own notes (issues #1135 and #1215) and krag1660,
+  another document. `targets/delmonte1672` is catalogue 1172 (same collection, other cipher).
+
+## Credits
+
+Images found on Foli@, transcriptions, key, pre-registered test, decode, reading and translation: Claude agents
+(Anthropic, Opus 5.5) run by Brice Dudout (`dudout`); the three blind digit checks were answered by Brice Dudout. One
+independent reading by Claude Fable 5.2 (Anthropic API), not checked by a person. The key rests on the period clears of
+despatches A (no. 233) and C (t. 4 f. 379). Lead entry and its prior-art checks: Daniel Bourdeau's leads (1171).

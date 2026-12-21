@@ -32,7 +32,7 @@ Only p.7 and, since the sign plate of 26 Nov 2026, p.13 (119 of 125, 95.2%) reac
 - Kohn's two leaves (scans 0265, 0266) and the first six lines of p.8 (130 signs) compared with the Wellcome IIIF images: group structure, word dividers and shapes agree with the labels; "multen" and the following words decode as the reading says. The other pages were not compared with the images.
 - The contributor's word-list test (decoded words found in 64,029 spellings of 116 texts of 1500-1599: 77% to 96% per page; 1,000 shuffled keys per page at most 30%), his sign-agreement figures between transcribers (91.6% to 99.6%) and the blind p.8 control (firm 92.4%) were not re-run: lists and scripts were not sent. The p.8 control's order of events is by his record (a SHA-256 manifest of 70 files, RFC 3161 time 11 Nov 2026 22:41:32 UTC, stated in the issue, not recomputed).
 - Pp.16-18 rest on single non-Claude readers (p.18 two, adjudicated) and are not rated.
-- Prior art: the Wellcome catalogue says Kohn's key is inserted; the contributor found no published reading; German literature, Kohn's papers and the Wellcome files not checked. A reading with an existing key, not a first break.
+- Prior art: the Wellcome catalogue says Kohn's key is inserted; German literature, Kohn's papers and the Wellcome files not checked. A reading with an existing key, not a first break. The contributor's statement here that he "found no published reading" is withdrawn by him (20 Dec 2026): Gilles Maranda's deposit of 4 Nov 2026, with George Lasry's decryption inside it, came first (section "Prior readings" at the end).
 
 ## Independent verification by Brice Dudout (PR #570, 14 Nov 2026): p.7 re-read on the image
 
@@ -336,7 +336,7 @@ Done in a worktree by one AI session (a different session from the decodes and r
 - [x] siblings: pp.124-137 (the folios the margin of p.19 points to) decoded blind with the frozen key, 16 Nov 2026: 92.9% strict, shuffle 0/5,000 at two seeds; pp.138, 139, 140, 150 decoded blind with key_v2, 16 Nov 2026: 95.2% strict, shuffle 0/5,000 at two seeds; pp.141-149, 151-155, 157, 148a-157a, 158-160 decoded blind with key_v2 in three batches, 24 Nov 2026: 99.2%, 97.5%, 98.95% strict, shuffle 0/5,000 at two seeds each; pp.20-123 and 161-178 decoded blind with key_v2 in twelve batches, 27-28 Nov 2026: 96.0% strict overall (88.8% to 97.9% per batch), shuffle 0/5,000 at two seeds each, with a German reading and English translation awaiting review; pp.179-180 have no cipher; so every cipher page of pp.7-178 now has a transcription and decode except pp.11-12 (no scan) and p.156 (opening only); no sibling manuscript seen
 - [x] clear-pages: Kohn's key sheet (pp.260-261) is the only key or decipherment seen; no clear copy of the recipes was looked for beyond the contributor's searches
 - [x] known-keys: Kohn's key (1889) applied; no other key tried
-- [x] print: the contributor searched online 10-11 Nov 2026: no published reading found; German specialist literature, Kohn's papers and Wellcome files not checked
+- [x] print: the contributor searched online 10-11 Nov 2026 (web only, not Zenodo); his "no published reading found" is withdrawn (20 Dec 2026): Maranda's Zenodo deposit of 4 Nov 2026, with Lasry's decryption of pp.7-10 and 13-30, was published first (section "Prior readings"); German specialist literature, Kohn's papers and Wellcome files not checked
 - [x] key-rebuild: Kohn's key not rebuilt; its groups were re-aligned (u, t, s) as above; key_v2 (16 Nov 2026) adds the two signs of Kohn's sheet that key.tsv left out (k OAR, l 4C), no value changed; key_v3 (4 Dec 2026, second pass) keeps every value and adds five reading rules for blind-reader labels, tested on ten fresh pages; key_v3.1 drops the rule that failed (R2); key_v3.1 applied unchanged to batches D-J, M, N and pp.124-160 in the second passes filed 5 Dec 2026 (R1, R3, R4, R5 fire where their batches are; R5 untested)
 - [x] retry: the de call (I, N, P1) and rule R4 rechecked on 6 Dec 2026 (de not confirmed by a single blind judge; R4 lexical only); the pages read are unchanged; the 195 doubt-marked signs of pp.188-207 were retried on the images later on 6 Dec 2026 (image pass, section at the end), not on the images
 
@@ -684,4 +684,28 @@ Files: `source_2026-12-11/` (Malcolm McBratney with Claude; AI work, no person c
 - **Was open, for the maintainers.** Maranda's deposit is a full working transcription and decipherment of MS pp.7-207
   (made with Claude, signs checked by him on the images; it also cites George Lasry's independent decryption of
   pp.7-10 and 13-30), dated 4 Nov 2026, before issue #439 (10-11 Nov). It is not yet in `conditions.prior_solution`
-  or compared with our reading.
+  or compared with our reading. (20 Dec 2026: Lasry now named in `conditions.prior_solution` and credits; the
+  comparison is still open. Section "Prior readings".)
+
+## Prior readings (added 20 Dec 2026, contributor)
+
+Malcolm McBratney with Claude (AI work; no person checked each record by hand).
+
+- Gilles Maranda, Zenodo 10.5281/zenodo.23949770, created 4 Nov 2026 17:02 UTC: full working transcription and
+  decipherment of MS pp.7-207 (`TRANSCRIPTION_v13.md`, dated 3 Nov 2026), made with Claude, doubtful signs checked by
+  him on the images. Before issue #439 (opened 11 Nov 2026 23:53 UTC) by 7.3 days (Zenodo API `created`; GitHub API
+  `created_at`).
+- George Lasry: independent CTTS decryption of MS pp.7-10 and 13-30 (`Lasry_decryption/decryption.txt` dated
+  15 Oct 2026 and CTTS files dated 19 Oct 2026 inside Maranda's part 3a; file dates, not proof of when he made them),
+  not published by him; public only inside Maranda's deposit, included with his permission. Maranda reports his text
+  agrees sign by sign with Lasry's at 99.64% (10,232 of 10,269 letter signs, his count, not re-run here).
+- A few decoded headings of pp.14-15 were also shown publicly before #439: a slide reproducing Lang, Zotov and Piorko's
+  survey work in Richard Bean's talk of 30 June 2026 (slide 29). That the slide dates from HistoCrypt 2024 is not checked.
+- Withdrawn by the contributor: "the contributor found no published reading" (Integration check, Prior art line) and
+  the Escalation `print` item's "no published reading found". The 10-11 Nov 2026 search covered the web, Cyphersolver
+  and DECODE but not Zenodo.
+- Order: Lasry (decryption, unpublished, by mid-Oct 2026), Maranda (publication, 4 Nov 2026), this project
+  (11 Nov 2026 for pp.7-19; 16-28 Nov 2026 for pp.20-178). On the contributor's records the reading here was made
+  from the images with Kohn's key, without Maranda's or Lasry's text.
+- Still open: a sign-by-sign comparison of our pp.7-19 and pp.20-178 text with Maranda's v13 and Lasry's decryption,
+  frozen and stamped before it runs.

@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "terlon1671",
+ "title": "Hugues de Terlon (French envoy, Copenhagen) to Queen Christina, 24 January 1671 (Montpellier H 258 t. 4 ff. 375-376, lead 1171): despatch B decoded with a key fitted on the two sibling despatches and their period clears; key not validated, decoded, not read",
+ "documents": [
+  {
+   "id": "h258-t4-f375",
+   "shelfmark": "Montpellier, BU historique de médecine (Université de Montpellier), H 258 t. 4, ff. 375-376 (Foli@ 3642, views 393-394)",
+   "date": "24 Jan 1671",
+   "year": 1671,
+   "country": "Denmark",
+   "route": "Hugues de Terlon, Copenhagen -> Queen Christina, Rome",
+   "language": "French",
+   "pages": 2,
+   "read": "not read",
+   "cleartext_in_document": "interspersed",
+   "places": {
+    "from": "Copenhagen",
+    "to": "Rome"
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter and no clear copy found (the siblings A and C have theirs).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 367,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_B.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Foli@ 3642 (scan of the microfilm), linked, not reproduced",
+    "image_quality": "fair",
+    "notes": "Digits transcribed by a Claude sub-agent without the key (test/RELEVE-B-24jan1671.txt, frozen 1 Dec 2026). Eight digits corrected after two blind digit checks on the image answered by Brice Dudout (shape sheets with hidden controls, all passed); several final digits are lost in the binding fold of the microfilmed volume. 367 cipher groups outside the clear text (including 12 with a digit lost in the fold), 444 deciphered letters."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "French two-digit table: letters with homophones (a 12/29, e 62/92, i 47/56, n 52/76, r 67/71, s 19/64, t 75 ...) and short syllables or words (son 00, si 01, se 02, sa 04, je 70, et 74, des 96 ...). Alphabetical three-digit nomenclator (101 Altenau ... 115 Dannemarque, 164 Monsieur, 176 Pape, 197 Privilege, 204 Rome, 205 Roy, 221 V.M.), each followed by a null: a final 3 (four-digit groups) or 80-89 (five-digit groups). Christina had sent Terlon this cipher (despatch A: 'l'envoy d'un chiffre').",
+  "symbol_kind": "digits",
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 17,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "nulls": {
+   "present": true
+  },
+  "diacritics": {
+   "used": false
+  },
+  "distinct_symbols": 63
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Lead 1171 (research/leads.json): no decipherment noted, not on DECODE. dbourdeau/cyphersolver main 10b6e5b (19 Dec 2026): no target, pull request or issue by another contributor on Terlon's 1670-71 despatches (searched 'Terlon', 'Montpellier', '1171'). Arckenholtz and editions of Terlon's papers not searched for despatch B.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout chose the collection, set the rules (a transcriber without the key, one pre-registered measurement with an RFC 3161 timestamp) and answered three blind digit-shape sheets on the images (1-2 Dec 2026). AI agents matched the despatches to their clears, transcribed them, built the key, measured, decoded and read. No person has read the reading.",
+  "models": [
+   "Claude agents (Anthropic, Opus 5.5), run by Brice Dudout: blind transcription, key building, pre-registered measurement, digit-check sheets, decoding, reading, translation, write-up",
+   "Claude Fable 5.2 (Anthropic API), one independent reading from the text files only (run of 2 Dec 2026; it analysed no image): one proposal accepted as probable, two rejected"
+  ],
+  "first_date": "2026-12-01",
+  "last_date": "2026-12-19"
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "access",
+   "what": "Foli@ 3642 (H 258 t. 4) views 389-397 and Foli@ for H 258 t. 5 ff. 289-290, scans of the microfilm; linked, not reproduced.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "transcription",
+   "what": "Despatches A (13 Dec 1670), B (24 Jan 1671) and C (10 Mar 1671) transcribed digit by digit by a sub-agent without any key; the period clear of A (no. 233, t. 5 ff. 289-290) and of C (t. 4 f. 379) transcribed by another sub-agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "Key v1 built from A aligned on its period clear: 54 two-digit codes and an alphabetical nomenclator 101-221 with nulls.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Pre-registered single measurement of key v1 on C against C's period clear (test/PREREG-terlon-v1.md, MANIFEST-v1.sha256, RFC 3161 freetsa 1 Dec 2026 18:22:07 GMT): character agreement 0.740, best of 200 permuted keys 0.149; bar 0.85 and +0.30. Fail on the level, pass on the margin. C is spent.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "Key v2 = votes of A and of C aligned by hand on their clears (after the measurement).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "transcription",
+   "what": "Three blind digit-shape sheets on the images answered by Brice Dudout (21, 27 and 12 questions with 3, 3 and 4 hidden controls, all passed; rules and thresholds fixed beforehand): 4 and 5 misread as 9 in A and C (18 of 24, threshold 15), adopted; in B 8 digits corrected. Key v3, then v4 (169 dropped, Monsieur = 164).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "reading",
+   "what": "B decoded with key v4 (scripts/decode.py, decryption_B.txt) and read by sense (reading_B.md): 370 of 444 cipher letters sure, 69 of 98 cipher words sure.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "reading",
+   "what": "Independent reading by Claude Fable 5.2 (API) from the text files only: {39} at 394|g|2 read as a misread 54 = d (accepted as probable, key unchanged); 'je pretands' and two readings of '?cate' rejected (they contradict digits confirmed on the image or rewrite the frozen transcription).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "literature search",
+   "what": "dbourdeau/cyphersolver (main 10b6e5b): pull requests and issues searched for Terlon, Montpellier and 1171; only our own notes (#1135, #1215) and krag1660, another document.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key was rebuilt here from two sibling despatches of the same writer and the same weeks, each aligned on its period clear (A with no. 233, H 258 t. 5 ff. 289-290; C with t. 4 f. 379). Despatch B has no clear; the key was never tested on a text it had not seen except once (A-only key on C: failed, 0.740 < 0.85).",
+  "key_evidence": "Period clears of the sibling despatches A (no. 233) and C (t. 4 f. 379); one pre-registered held-out test of the A-only key on C, failed on the level (0.740 vs bar 0.85; best of 200 controls 0.149).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.704,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "reading_B.md: 69 sure of 98 cipher words (strict count: a word with any probable, supplied or unresolved letter is a hole); 370 of 444 cipher letters sure (0.833), 410 with the probable letters (0.923).",
+  "verification": [
+   "key confirms",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-01",
+   "verdict": "fail",
+   "model": "character agreement with the period clear of C (Levenshtein, normalised)",
+   "score": 0.74,
+   "notes": "Contributor's pre-registered single measurement (not docs/_validate.py) of the A-only key v1 on C: 0.740 against a bar of 0.85, best of 200 permuted keys 0.149 (margin +0.59 met). Reported as a failure. No independent test of key v4 on B is possible."
+  },
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the period clears of despatches A (no. 233, H 258 t. 5 ff. 289-290) and C (H 258 t. 4 f. 379), from which the key was rebuilt"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Brice Dudout, with Claude agents (Anthropic, Opus 5.5) and one independent reading by Claude Fable 5.2 (API): transcriptions, key, pre-registered test, three blind digit checks answered by Brice Dudout, decode and reading of despatch B, decoded, not read, Dec 2026"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the key is not validated: fitted on A and C, the one held-out test failed, and B has no clear",
+    "blocker": "no-key-material",
+    "detail": "another Terlon despatch in this cipher with a period clear would allow a test"
+   },
+   {
+    "item": "codes with no value in the key: 17 (twice), 39 (twice), 177 (read Paris by alphabetical place)",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "final digits lost in the binding fold of the microfilmed volume (394|g|1, 3, 8, 9, 13, 14, 16, 17, 18, 24, 25)",
+    "blocker": "illegible",
+    "detail": "the original volume, not the microfilm, may show them"
+   },
+   {
+    "item": "'pettass' and 'ejepsif' (394|g|16-17): digits confirmed on the image, values in the key, no sense",
+    "blocker": "workable"
+   },
+   {
+    "item": "the two {39} (394|g|2 and 22) and the 9? of 394|g|16: a small blind digit sheet (gain at most 11 letters)",
+    "blocker": "workable"
+   },
+   {
+    "item": "probable words read by sense against the decode (Sa Sainteté 09 02, tenir with {96}, previleige 96 90, desire, chose with 97)",
+    "blocker": "workable"
+   },
+   {
+    "item": "no person has read the reading; no second transcription of the digits",
+    "blocker": "workable"
+   },
+   {
+    "item": "printed editions of Terlon's papers and Arckenholtz not searched for despatch B",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "h258-t4-f375",
+    "label": "Terlon to Christina, Copenhagen, 24 January 1671 (despatch B), Brice Dudout",
+    "transcription": "transcription_B.txt",
+    "decryption": "decryption_B.txt",
+    "reading": "reading_B.md",
+    "translation": "translation_B_en.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "cipher_words": 98,
+    "holes": 29,
+    "summary": "Decode, not read: Terlon has favourable answers from the Pope, from the nuncio (at Paris?) and from 'Sa M.' (the King of Denmark?); he will work skilfully for the success of the affair (by the sibling clears, the Catholics' worship in Copenhagen), then go to Rome to pay his respects to Christina and the Pope and bring the privilege with him, keeping his post until it is carried out; he asks for secrecy.",
+    "note": "Key not validated (fitted on the sibling despatches A and C and their period clears; the one held-out test failed). 69 of 98 cipher words sure (0.704), under the 80% of the 'read in part, open avenues' tier, with workable gaps: decoded, not read."
+   }
+  ],
+  "key_file": "key/key.tsv",
+  "notes": "No image in the repository: Calames says reproduction of H 258 needs permission, although the IIIF manifests say 'Domaine public'. Images on Foli@ 3642."
+ }
+}

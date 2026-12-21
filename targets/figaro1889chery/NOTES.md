@@ -43,3 +43,10 @@ Crop SHA-256
 ~~~
 5e5e57907fe603e5bb042b937dd2d5e045870ea1965a55de995510dce6b603ac  18891019-CHERY.jpg
 ~~~
+
+## Additional sibling notice (`comparisons/5888/`)
+
+- **Catalogue `#5888`** (*Le Figaro*, 1889-11-08, `Chery.`, Didier Müller crop `18891108-CHERY.jpg`, SHA-256 `c5ec82343417b2bf8646357ad56889beaee28d83cdb7215ed463b63f93bcf531`; not redistributed) is archived under `comparisons/5888/` using the same 25-letter (`O=1..N=25`, no `W`) table with literal letters (`a, e, f, t`) and interspersed cleartext `mais je ne peux`.
+- **Replay & control**: 16/18 words exact, 2 marked compositor slips (`6.12.3` = `taq` -> `[ta]`, `retroveras` missing `7=u`, `25.8` -> `[idolatrant]`), 75 symbols, 5,000-trial control `z = 6.87` (0/5,000 exceedances).
+- **Reading**: *Ta lettre m'affole, mais je ne peux t'aimer davantage ; me [retrouveras] t'[idolâtrant]. Ne doute pas de moi, t'adore.*
+- **Prior readings**: Daniel Navarro Leiva ([Vendredi 8.11.1889 - 18891108-CHERY.md](https://github.com/Dani-Navarr0/Ciphers/blob/96bc407fd2a5be3fe55d695d7d4d7f5a2a27b04e/Solved/Le%20Figaro/1889%20CHERY%20family/Vendredi%208.11.1889%20-%2018891108-CHERY.md)) and Reinhard ([CATALOGUE.md line 396](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L396)) read this notice before this comparison; the reading here agrees with both.

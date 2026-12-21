@@ -105,6 +105,8 @@ Sign numbers are line.position, as in `frozen/transcription.tsv`. "transcription
 - 4.17 and 4.18 (word 28, *Kutt*) - read: `VD.1 VD.1`; checked: image, decode, transcription; all five readers a dot on each, and both dots are clear on the image. *Kuss* is not what is written.
 - the other 27 signs where a reader's reading or alternative differs from the frozen text (`frozen/transcription.tsv`, column `alternatives`) - read: the reading most readers gave; checked: image, decode, transcription; each reads its word as frozen, and the Gemini review checked every word against the cut-outs.
 
+Independent verification (issue #2924, 21 Dec 2026): an AI reader (Claude Opus 5.5) working for Brice Dudout transcribed all four lines blind from the Commons scan, seeing only `key.tsv`, and decoded them with the published key unchanged. 151 of 158 signs agree (the 158 against 159 here is the pair BR.1 + X, 1.07b1-b2 in `frozen/transcription.tsv`, 1.08-1.09 in the issue, taken as one sign) and 24 of 30 words. On re-check at x4, five of the seven differences go to the repository, one (3.03) was a coding slip, and 4.08 (first h of *-haften*, g or h) stays open, as listed above. The reading, the counts and the key are unchanged; no person checked the image.
+
 ## Remaining gaps
 
 - Three probable words, *lieb* (2.01), *schreibst* (3.03) and *Geheim* (3.28) - blocker: illegible; a blot, a second spot and a dot outside the sign: the scan (6556 x 4150) does not settle them, AI readers split, and by the project's rule only a person's blind shape call can move them. The original card is private.

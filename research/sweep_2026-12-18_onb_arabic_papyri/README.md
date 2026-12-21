@@ -41,7 +41,7 @@ looks like Pahlavi cursive catalogued as Arabic (not checked by a specialist).
 
 | Lead | Shelfmark | Date | What | Verdict |
 |---|---|---|---|---|
-| 11300 | P.Vindob. A. P. 06736 | 2nd-3rd c. AH | about 11 lines of letters written one by one, mostly Arabic forms, some Greek- or foreign-looking; catalogue "magischer Text (?)"; max image 829x989 px | low lead, most likely magic; transliteration test not done |
+| 11300 | P.Vindob. A. P. 06736 | 2nd-3rd c. AH | about 11 lines of letters written one by one, mostly Arabic forms, some Greek- or foreign-looking; catalogue "magischer Text (?)"; max image 829x989 px | low lead, most likely magic (letter test 19 Dec, below) |
 
 ## Limits
 
@@ -49,3 +49,13 @@ looks like Pahlavi cursive catalogued as Arabic (not checked by a specialist).
   (the Geniza follow-up showed sheet screens miss short passages inside letters).
 - Records without images (about 70% of the 21,488 harvested) were covered only by the catalogue-text filter.
 - Greek, Coptic and Hebrew papyri of the collection were not screened.
+
+## A. P. 06736: letter test (19 Dec 2026)
+
+The recto was read again at twice the size, contrast stretched (the largest ONB image is 829 x 989 px). The lines are
+single, unjoined Arabic letters and short ligatures (ط ر ز ا س; ها د), Arabic-style numeral signs, a sign shaped like a
+4, and one line where Greek or Coptic capitals run as a word (roughly ϨΛΟΥΝΝ...) beside Arabic letters. Lone letters,
+numeral signs and Greek voces magicae together are the make-up of Egyptian Arabic amulets of the 2nd-4th c. AH; a
+substitution cipher would not change script inside a line. **Verdict: magic, not cipher.** The lead stays in leads.json
+for the record, but it should not be vetted further unless a better image shows a repeating sign set.
+

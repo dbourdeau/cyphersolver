@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "target": "mirabeau1786",
+ "title": "Mirabeau's secret Berlin mission, despatch X of 12 August [1786] (catalogue 717)",
+ "documents": [
+  {
+   "id": "53md1884-f29r",
+   "read": "not read",
+   "shelfmark": "Archives diplomatiques (La Courneuve), Mémoires et documents, France, 53MD/1884, f. 29r",
+   "date": "12 Aug [1786?]",
+   "year": 1786,
+   "country": "France",
+   "route": "Berlin -> Paris (Mirabeau to the abbé de Périgord / Calonne)",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The 1789 and 1900 printed letters are unconfirmed external-plaintext candidates, not identified decipherments."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "ciphertext.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "MEAE exhibition facsimile, checked against Satoshi Tomokiyo's transcription of 14 July 2026",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "43 groups in 11 lines; line 2 has five groups. Every value agrees with Tomokiyo."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "undetermined"
+  ],
+  "summary": "Numeric diplomatic code, 43 singleton groups from 57 to 1450; a word-level two-part or homophonic system is compatible but unconfirmed.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "dots"
+  },
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown",
+   "unread_groups": 43
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "doubled_letters": "unknown",
+  "sibling_key": "No related key obtained. The five Périgord decipherments are described in 53MD/1884 but their folios are not online.",
+  "notes": "The 1789 printed letter gives an exact but wholly unverified 39-word/39-high-group alignment if four two-digit groups are nulls and ampersands are unencoded."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "MEAE (2025) exhibits the page as undeciphered; Tomokiyo (2026) transcribes it without a decipherment; no later reading found.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "crib"
+  ],
+  "attack": "crib",
+  "human_role": "Provided the catalogue task and source links; no archive login or additional manuscript images.",
+  "tools": [
+   "Kimi Code",
+   "Python 3 (analyze.py)",
+   "Pillow (image inspection)"
+  ],
+  "models": [
+   "kimi"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-20",
+  "last_date": "2026-12-20"
+ },
+ "solution": [
+  {
+   "date": "2026-12-20",
+   "kind": "literature search",
+   "what": "Checked MEAE, Tomokiyo, Histoire secrète (1789), Welschinger (1900), web prior art and the archive portal; no decipherment or key found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "access",
+   "what": "Recovered the archive portal record for 53MD/1884: 230 folios including five Périgord decipherments; only the inventory is exposed, not manuscript scans.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Transcribed f. 29r from the MEAE facsimile and checked every group at enlarged scale and against Tomokiyo: 43 groups, all distinct.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "statistics",
+   "technique": [
+    "repeat/pattern analysis"
+   ],
+   "what": "Measured 43/43 singleton groups, range 57-1450; four two-digit groups and 39 groups >=426, with no values 100-425.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "Exhaustively tested strict one-part word-code alignments of both printed candidates under arbitrary null placement: zero consistent alignments.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "exhaustive search"
+   ],
+   "what": "Ran the same alignment test on a synthetic one-part encipherment of the 1789 candidate with two added nulls at the same total length: recovered the control key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "Saved an exact but unverified alignment: 39 high groups to the 39 non-ampersand words of the 1789 letter, with 57, 61, 71 and 99 as hypothetical nulls.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Enhanced and horizontally flipped f. 29r to inspect show-through; no verso group could be transcribed reliably.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "method": "not solved",
+  "method_basis": "Attempted; neither key nor text obtained. Strict one-part word-code alignments fail with a working matched control, while the homophonic/two-part candidate alignment has no independent verification.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "class": "not read",
+  "key": "none",
+  "fraction_read": 0,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "transcription.txt: 43 code groups, all without confirmed values",
+  "fraction_read_unit": "tokens",
+  "codes_open": {
+   "open": 43,
+   "total": 43,
+   "tokens_open": 43
+  },
+  "verification": [
+   "matched control"
+  ],
+  "notes": "The catalogue note's 42-group count is corrected to 43. Welschinger prints a variant candidate dated 22 August and says a following cipher despatch remained untranslated; the printed clear letter is not treated as this page's decipherment.",
+  "gaps": [
+   {
+    "item": "f. 29r, all 43 groups",
+    "blocker": "no-key-material",
+    "detail": "Every group is a singleton; no code table or independently confirmed value is available."
+   },
+   {
+    "item": "f. 29v and neighbouring leaves",
+    "blocker": "needs-physical-access",
+    "detail": "The archive portal describes the volume but provides no page scans."
+   },
+   {
+    "item": "Five Périgord decipherments and any related key",
+    "blocker": "needs-physical-access",
+    "detail": "Reproduction of the relevant folios of 53MD/1884 is needed for sibling-key or adjacent-plaintext work."
+   }
+  ],
+  "credits": [
+   {
+    "who": "brackx",
+    "role": "new cipher",
+    "note": "Catalogue lead and source links, GitHub issue #118",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/118"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "transcription",
+    "note": "Independent 43-group transcription used as a check",
+    "date": "2026-07-14",
+    "source": "https://cryptiana.blogspot.com/2026/07/mirabeaus-undecoded-letter-1787.html",
+    "published": true
+   },
+   {
+    "who": "benhammersley",
+    "role": "transcription",
+    "note": "43-group transcription checked on the MEAE facsimile (correcting the catalogue's 42), the printed-witness comparison and the controlled one-part alignment tests (PR #2913)",
+    "date": "2026-12-20",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2913",
+    "published": true
+   },
+   {
+    "who": "fauxnatty",
+    "role": "historical research",
+    "note": "Dating of despatch X to 12 Aug [1786] from Mirabeau's itinerary, against the exhibition's 12 Apr 1787, and the archive concordance Prusse 16 = France 1884 = 53MD/1884 and 40MD/14 (former Prusse 15, microfilm 8609) (issue #2831)",
+    "date": "2026-12-19",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2831",
+    "published": true
+   }
+  ]
+ }
+}

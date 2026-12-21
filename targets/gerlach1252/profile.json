@@ -644,7 +644,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "where": "Gilles Maranda's Zenodo deposit of 4 Nov 2026 (doi:10.5281/zenodo.23949770) is a full working transcription and decipherment of MS pp.7-207, made with Claude, with the signs checked by him on the images; it also cites George Lasry's independent decryption of pp.7-10 and 13-30. It predates issue #439 (10-11 Nov 2026) and was found here only on 11 Dec 2026 (review of PR #1832); our reading was made without it and has not yet been compared with it. Before that: a key by Julius Kohn (1889) is written into the volume (pp.260-261), so the cipher was known to be solvable and its key was recorded; the Wellcome catalogue says 'Kohn's key inserted'. No published reading found by the contributor (10-11 Nov 2026); German specialist literature, Kohn's papers and the Wellcome files not checked.",
+      "where": "Gilles Maranda's Zenodo deposit of 4 Nov 2026 (doi:10.5281/zenodo.23949770) is a full working transcription and decipherment of MS pp.7-207, made with Claude, with the signs checked by him on the images; it also includes George Lasry's independent CTTS decryption of pp.7-10 and 13-30 (files dated 15-19 Oct 2026; not published by Lasry himself, included in Maranda's deposit with his permission; 99.64% sign agreement with Maranda's text by Maranda's count). It predates issue #439 (10-11 Nov 2026) and was found here only on 11 Dec 2026 (review of PR #1832); our reading was made without it and has not yet been compared with it. Before that: a key by Julius Kohn (1889) is written into the volume (pp.260-261), so the cipher was known to be solvable and its key was recorded; the Wellcome catalogue says 'Kohn's key inserted'. The contributor's earlier 'no published reading found' (10-11 Nov 2026, web search, not Zenodo) is withdrawn (20 Dec 2026). German specialist literature, Kohn's papers and the Wellcome files not checked.",
       "found": "after reading",
       "used": false
     },
@@ -1428,6 +1428,12 @@
       "kind": "control",
       "what": "Source of pp.40-106 (PR #1832, Malcolm McBratney with Claude; source_2026-12-11/): the Practica (pp.40-98) and multiplicatio (pp.99-106) are an earlier German redaction of the pseudo-Lullian Tractatus de benedicti lapidis philosophici praeparatione and the Arcanum de multiplicatione printed by Figulus (Thesaurinella Olympica, 1608, pp.112-143). The identification is Gilles Maranda's (Zenodo deposit of 4 Nov 2026, doi 10.5281/zenodo.23949770, TRANSCRIPTION_v13.md, 'Printed parallels'), found by the contributor after his PR (PRIOR_ART_CORRECTION.md). The PR adds a word-level alignment with controls (words in common: pp.40-68 22/1,664, pp.69-98 584/3,276, pp.99-106 173/768, pp.107-178 0/3,240; control tracts at most score 13 against a threshold of 14) and a 4-word-run count against Aureum vellus (Rorschach 1598). Both reproduced in review of 11 Dec 2026 (align4 log and json identical; Aureum vellus recount equal). The decoded German of pp.69-106 agrees with a printed text it could not have been made from, an outside check on the key_v2 decode of those pages; the reading class is not changed.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "literature search",
+      "what": "Prior-art re-check after the 11 Dec 2026 ruling (contributor, Malcolm McBratney with Claude): Zenodo API, OpenAlex, HistoCrypt 2024-2026, arXiv, Cyphersolver issues, PRs and branches, GitHub, web, each with a positive control. Maranda's deposit (4 Nov 2026) is the first published full decipherment; George Lasry's CTTS decryption of pp.7-10 and 13-30 (files dated 15-19 Oct 2026) is inside it, with his permission, and was not published by him; a slide in Richard Bean's talk of 30 June 2026 shows a few decoded headings of pp.14-15. The contributor's 'no published reading found' (10-11 Nov 2026, web only, not Zenodo) is withdrawn. Lasry added to conditions.prior_solution and credits. Our text is not yet compared with Maranda's or Lasry's.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -1550,6 +1556,14 @@
         "role": "prior solution",
         "note": "full working transcription and decipherment of MS pp.7-207 (Zenodo, 4 Nov 2026), made with Claude, signs checked by him on the images; it predates this project's reading (issue #439, 10-11 Nov 2026) and was found here on 11 Dec 2026",
         "date": "2026-11-04",
+        "source": "https://doi.org/10.5281/zenodo.23949770"
+      },
+      {
+        "who": "lasry",
+        "role": "prior solution",
+        "note": "independent CTTS decryption of MS pp.7-10 and 13-30, made by about mid-October 2026 (files dated 15-19 Oct 2026 inside Maranda's deposit, part 3a); not published by him; public inside Maranda's Zenodo deposit of 4 Nov 2026, with his permission; it predates this project's reading (issue #439)",
+        "date": "2026-10-15",
+        "published": false,
         "source": "https://doi.org/10.5281/zenodo.23949770"
       },
       {

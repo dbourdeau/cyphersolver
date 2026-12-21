@@ -28,6 +28,19 @@ Not settled. Numerals are written plainly in no. 194 (90? 37) and no. 215 (2000)
 moins trois cents Suisses" (Villiers 1904 p. 51, found by our second agent); but no. 207 uses 90 as a code (*tant*), so
 numbers and codes cannot be told apart by form. The reading keeps "300 [?]": the numeral 300 or a code group.
 
+**Settled, 18 Dec 2026 (AI agent, from how the clerks read numerals elsewhere): the numeral 300.** In the 30
+glossed despatches now transcribed, a number written among the code groups right before a counted noun is always read
+by the ministry's clerks as a number, even when it lies inside the code range (1-700) and so could be a code group:
+"90 françois" and "37" Swiss (no. 194), "23 juillet" (no. 86), "5 à 600 p%" and "40 ans" (no. 226), "15 avril" and
+"15 jours" (no. 245), "700 hommes" (no. 72 f. 105v l. 7, underlined), "1229 hommes" (no. 150), "18 sols"
+(no. 308). Code 300 itself occurs nine times in the glosses (nos. 87 twice, 103, 138, 143, 145, 146, 226, Aug 1758) and is
+*France* every time: six times straight after 116 *de*, once in "en France" (567 300), once in "nouvelle France",
+once at the head of a line; never after *et* and never before a noun. In no. 206
+the group stands after 185 *et* and before *troupes suisses*: *et France troupes* is not French, *et 300 troupes* is the
+clerks' pattern, and Kerlérec had asked for "au moins trois cents Suisses" in 1754 (Villiers 1904 p. 51). The full-size
+image (view 0163) shows "300," whole, with no group hidden after it before the line ends. Read as the numeral; counted
+read. What remains inferred: that the writer meant a number; the shape alone (a round-topped 3) cannot exclude a slip.
+
 ## Clerk's encoding slips (both passes agree on what is written)
 
 | where | written | decodes to | needed | why chosen |
@@ -45,3 +58,5 @@ numbers and codes cannot be told apart by form. The reading keeps "300 [?]": the
 | 207 f. 97v l. 1 last group | "54..." in the gutter | *dont* (54) | *la* (547, *à la vue*) | the group is cut; 547 fits |
 
 The upper number of a stacked pair is ignored in decoding except where it shows the lower is a slip.
+
+The 20 December ledger supersedes the above counts. The numeral 300 is outside the cipher count.

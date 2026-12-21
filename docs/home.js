@@ -53,6 +53,31 @@
   }
 
 })();
+// Version the dismissal key by update date so earlier dismissals don't hide new notices.
+(function(){
+  const KEY='notice-crypto-restrict-2026-12-21';
+  try{ if(localStorage.getItem(KEY)==='off' || sessionStorage.getItem(KEY)==='seen') return; }catch(e){}
+  if(new URLSearchParams(location.search).has('nonotice')) return;
+  const host=document.querySelector('#project');
+  if(!host) return;
+  const wrap=document.createElement('details');
+  wrap.className='hc-notice';
+  wrap.open=true;
+  wrap.innerHTML=`<summary>Notice &middot; AI providers are restricting cryptanalysis</summary>
+    <p><strong>Update, 21 December 2026.</strong> Anthropic has released <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Claude Opus 5.6</a>. We tried it on a historical cryptanalysis request, and it worked. Based on that experience, we recommend Claude for historical research on Cyphersolver. Anthropic&rsquo;s cryptography safeguards still apply, so other requests may get different results.</p>
+    <p>OpenAI and Anthropic said on 5 December 2026 that they are adding safeguards so their models do not help develop attacks on modern cryptography (<a href="https://openai.com/index/joint-statement-recent-advances-cryptography" target="_blank" rel="noopener">joint statement</a>). In our own work, OpenAI models now refuse cryptanalysis requests even when the cipher is historical and centuries old. We expect similar limits may reach the other major models, Google's included. If that happens, new readings on this site may slow down or stop. The results already published, and the keys and transcriptions behind them, stay up.</p>
+    <p>We will also evaluate other models, such as Mistral and DeepSeek, on historical ciphers and report back here. We encourage our contributors to experiment with ways to continue this historical research as these restrictions arrive, and to tell us what works.</p>
+    <div class="row"><label><input type="checkbox"> Don't show this again</label><button class="ok" type="button">Close</button></div>
+`;
+  wrap.querySelector('.ok').addEventListener('click',()=>{
+    try{
+      if(wrap.querySelector('input').checked) localStorage.setItem(KEY,'off');
+      sessionStorage.setItem(KEY,'seen');
+    }catch(e){}
+    wrap.remove();
+  });
+  host.append(wrap);
+})();
 // Keep the community announcement available without covering the page.
 (function(){
   const KEY='notice-hc2027-v2';

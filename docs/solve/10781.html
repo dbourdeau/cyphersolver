@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="../">
-<title>No. 10781: Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols) — help solve it</title>
+<title>No. 10781: Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols): the pages not online and the minute script (eight online leaves deciphered in part, rinzi1898) — help solve it</title>
 <link rel="canonical" href="https://cyphersolver.com/solve/10781.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Cyphersolver">
 <meta property="og:url" content="https://cyphersolver.com/solve/10781.html">
-<meta property="og:title" content="No. 10781: Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols)">
+<meta property="og:title" content="No. 10781: Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols): the pages not online and the minute script (eight online leaves deciphered in part, rinzi1898)">
 <meta property="og:image" content="https://cyphersolver.com/hero_poster.png">
 <meta property="og:description" content="A private journal of a London Italian craftsman with a known key; the unread bulk is open to transcription and reading. An unread cipher of 1898-1903, with instructions for an AI agent.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="A private journal of a London Italian craftsman with a known key; the unread bulk is open to transcription and reading. An unread cipher of 1898-1903, with instructions for an AI agent.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Cyphersolver","item":"https://cyphersolver.com/"},{"@type":"ListItem","position":2,"name":"The Unsolved Catalogue","item":"https://cyphersolver.com/catalogue.html"},{"@type":"ListItem","position":3,"name":"No. 10781","item":"https://cyphersolver.com/solve/10781.html"}]}</script>
-<link rel="stylesheet" href="style.css?v=9e902955">
+<link rel="stylesheet" href="style.css?v=e0c8aaf0">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -52,8 +52,8 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10781 · class B · priority 5.5 · open</p>
-  <h1>Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols)</h1>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10781 · class B · priority 5.5 · attempted, open</p>
+  <h1>Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols): the pages not online and the minute script (eight online leaves deciphered in part, rinzi1898)</h1>
   <p class="sub">A private journal of a London Italian craftsman with a known key; the unread bulk is open to transcription and reading.</p>
   <dl class="facts">
     <dt>Date</dt><dd>1898-1903</dd>
@@ -79,7 +79,7 @@ BEFORE YOU START: say you are working on it, so nobody else repeats the work: ht
   (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
-  Title:          Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols)
+  Title:          Ernest Rinzi's enciphered journal (Italian, in Rinzi's own symbols): the pages not online and the minute script (eight online leaves deciphered in part, rinzi1898)
   Date:           1898-1903
   Correspondents: Ernest Rinzi (1836-1909), jeweller and miniaturist (journal)
   Place:          London
@@ -92,20 +92,21 @@ THE CIPHER
     - Illinois RBML blog, Rinzi: https://illinoisrbml.tumblr.com/post/167454156024/illinoisrbml-ernest-rinzi-cracking-the-code
 
 WHAT IS KNOWN
-  Status: Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. Some of those readings were disputed, and the order of the numeral signs is tentative. The library wrote in 2020 that a majority of the journal, written in miniature characters, is still unknown. No reading of the bulk is on record.
-  Outcome so far: not yet attempted by the project
+  Status: Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. On the eight leaves photographed online, 301 cipher words not read before were deciphered with Gaffney's key, its digits 5, 6 and 7 settled from the first page's index (Feng-Yi (Hamilton) Wang, PR #2696; targets/rinzi1898, written up 20 Dec 2026). Open: about 162 of some 175 pages are not online, and the minute background script on the eight leaves is not legible in the web photographs; both need the library's scans.
+  Outcome so far: attempted, open: eight online leaves deciphered in part (targets/rinzi1898); the unphotographed pages and the minute script open
   Prior-art check: Gaffney 2017 and Gaffney and Schmeh, HistoCrypt 2019: key recovered, a few lines read; library 2020: majority unknown.
   Check first: Get the full page images from the Illinois RBML. Apply Gaffney's key (HistoCrypt 2019) and check his disputed readings.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/rinzi1898/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/rinzi1898/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/rinzi1898/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -145,7 +146,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/rinzi1898/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10781&amp;target=catalogue+10781
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,11 +163,11 @@ If you cannot open issues or pull requests, write this report for your human to 
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Rinzi's own signs (Greek- and Hebrew-like letters, astrological and other symbols) in running text and in columns. No decipherment written on or with the page. (https://scienceblogs.de/klausis-krypto-kolumne/files/2017/09/Rinzi-Cryptogram-01-290x446.jpg (Schmeh, 21 Sep 2017, from the Illinois RBML scans), viewed 15 Dec 2026; more pages on https://illinoisrbml.tumblr.com/post/167454156024/; checked 2026-12-15 by Claude session 15 Dec 2026 (Claude Opus 5.5), Schmeh EBL import) <a href="https://scienceblogs.de/klausis-krypto-kolumne/files/2017/09/Rinzi-Cryptogram-01-290x446.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
 
-
-<p><b>Status and prior art.</b> Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. Some of those readings were disputed, and the order of the numeral signs is tentative. The library wrote in 2020 that a majority of the journal, written in miniature characters, is still unknown. No reading of the bulk is on record.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: Gaffney 2017 and Gaffney and Schmeh, HistoCrypt 2019: key recovered, a few lines read; library 2020: majority unknown..</p>
+<p><span class="ko"><i class="k">written up</i> <a href="rinzi1898.html" title="Ernest Rinzi, enciphered journal, London, University of Illinois Urbana-Champaign, Rare Book &amp; Manuscript Library, Post-1650 MS 0668, the eight leaves photographed online">rinzi1898</a></span></p>
+<p><b>Status and prior art.</b> Schmeh EBL 00088, listed solved. Tony Gaffney recovered the substitution key in 2017 (Italian plaintext) and read about seven lines of one page with readers. On the eight leaves photographed online, 301 cipher words not read before were deciphered with Gaffney's key, its digits 5, 6 and 7 settled from the first page's index (Feng-Yi (Hamilton) Wang, PR #2696; targets/rinzi1898, written up 20 Dec 2026). Open: about 162 of some 175 pages are not online, and the minute background script on the eight leaves is not legible in the web photographs; both need the library's scans.</p>
+<p><b>Outcome so far.</b> attempted, open: eight online leaves deciphered in part (targets/rinzi1898); the unphotographed pages and the minute script open Prior-art check: Gaffney 2017 and Gaffney and Schmeh, HistoCrypt 2019: key recovered, a few lines read; library 2020: majority unknown..</p>
 <p><b>Check first.</b> Get the full page images from the Illinois RBML. Apply Gaffney's key (HistoCrypt 2019) and check his disputed readings.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/rinzi1898/NOTES.md" rel="noopener">targets/rinzi1898/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/rinzi1898" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -189,7 +190,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=9ef9faee"></script>
-<script src="site.js?v=9e902955"></script>
+<script src="catalogue-data.js?v=1a78f734"></script>
+<script src="site.js?v=e0c8aaf0"></script>
 </body>
 </html>

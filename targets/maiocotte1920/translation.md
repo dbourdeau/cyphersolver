@@ -1,0 +1,3 @@
+# English Translation — Fortunato Maycotte to Álvaro Obregón, Telegram No. 12 (24 April 1920)
+
+Having taken note of your cipher message No. 83 and having carefully studied its contents together with General [Rómulo] Figueroa, I state to you that **despite everything I insist that your presence here** is **extremely necessary**, as well as **whatever funds there may be there**, which are indispensable in order **to be able to initiate an advance**; they are concentrating the Morelos forces at Cuernavaca; I know that there is great alarm in that State, **but we cannot {advance}**; at Puente de Ixtla the enemy cannot hold out, it is a poor military position. I greet you affectionately. Divisional General F. Maycotte.

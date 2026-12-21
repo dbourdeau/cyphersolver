@@ -828,9 +828,34 @@ def pack_leaf_meshes():
         binf.write_bytes(verts.tobytes() + idx.tobytes())
         meta.write_text(json.dumps({'v': len(verts) // 4, 'i': len(idx), 'leaves': leaves}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
+def compress_reader_meshes():
+    """Store coordinate deltas for the two large manuscripts. Keep the original
+    binary for older readers. Each field starts at zero and wraps at 16 bits."""
+    import array, gzip, sys
+    for folder in (HERE / 'library', HERE / 'library' / 'voynich'):
+        src = folder / 'leaf-meshes.bin'
+        meta = folder / 'leaf-meshes.meta.json'
+        dest = folder / 'leaf-meshes.delta.gz'
+        if not src.exists() or not meta.exists():
+            continue
+        if dest.exists() and dest.stat().st_mtime >= max(src.stat().st_mtime, meta.stat().st_mtime):
+            continue
+        n = json.loads(meta.read_text(encoding='utf-8'))['v'] * 4
+        raw = array.array('H', src.read_bytes())
+        if sys.byteorder == 'big': raw.byteswap()
+        packed = array.array('H')
+        for field in [raw[k:n:4] for k in range(4)] + [raw[n:]]:
+            prev = 0
+            for value in field:
+                packed.append((value - prev) & 65535)
+                prev = value
+        if sys.byteorder == 'big': packed.byteswap()
+        dest.write_bytes(gzip.compress(packed.tobytes(), compresslevel=6, mtime=0))
+
 def build_library():
     refresh_shelf()
     pack_leaf_meshes()
+    compress_reader_meshes()
     path = HERE / 'library' / 'index.html'
     s = site_navigation(path.read_text(encoding='utf-8'), 'library')
     s = re.sub(r'(href="style\.css|src="site\.js)(?:\?v=[^"]*)?"', rf'\1?v={VERSION}"', s)
@@ -1104,6 +1129,9 @@ def _sponsor_item(x, with_message):
         return f'<a class="sp t-{e(t)}" href="{e(x["url"])}" rel="noopener sponsored">{face}</a>{msg}'
     return f'<span class="sp t-{e(t)}">{face}</span>{msg}'
 
+def _logo_invite():
+    return '<a class="sp empty" href="sponsors.html#tiers">Your logo here</a>'
+
 def sponsors_band():
     act = [x for x in sponsor_list() if x.get('tier') != 'friend']
     patrons = [x for x in act if x.get('tier') == 'patron']
@@ -1111,7 +1139,7 @@ def sponsors_band():
     top = (f'  <div class="sp-top"><p class="sp-h">Supported by</p><div class="sp-row">{"".join(_sponsor_item(x, False) for x in patrons)}</div></div>\n'
            if patrons else '')
     row = ''.join(_sponsor_item(x, False) for x in rest)
-    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}</div></div>\n'
+    credits = (f'  <div class="sp-credits"><p class="sp-h">Made possible by</p><div class="sp-row">{row}{_logo_invite()}</div></div>\n'
                if row else '')
     return ('<!-- sponsors:start -->\n<section class="spband" aria-labelledby="sp-h">\n' + top + credits +
             '  <div class="sp-pitch">\n'
@@ -1128,7 +1156,7 @@ def sponsors_wall():
     body = ''.join(_sponsor_item(x, True) for x in act) or '<p class="empty">No sponsors yet. Yours could be the first name here.</p>'
     past = sponsor_list(active=False)
     pastp = ('<p class="past"><b>Past backers:</b> ' + ', '.join(html.escape(x['name']) for x in past) + '.</p>') if past else ''
-    return f'<!-- sponsors:start --><div class="wall">{body}</div>{pastp}<!-- sponsors:end -->'
+    return f'<!-- sponsors:start --><div class="wall">{body}{_logo_invite() if act else ""}</div>{pastp}<!-- sponsors:end -->'
 
 def sponsor_footer():
     top = [x for x in sponsor_list() if x.get('tier') in ('patron', 'sponsor')]
@@ -1408,15 +1436,20 @@ def mirror_findings(s, n=RECENT_VISIBLE):
             f'<p class="allws"><a href="writeups.html">All {len(LISTED_WRITEUPS)} write-ups &rarr;</a></p>')
     return s[:m.start(2)] + head + s[m.end(2):]
 
-FEATURED = ['perf844', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # three project findings and three contributed
+FEATURED = ['perf844', 'barocci122', 'burr1804', 'siena12', 'stade1710', 'lejava1921', 'army1902']   # four project findings and three contributed
 BROWSE_LANGS = 6        # languages listed under "Browse the write-ups"; the filter on writeups.html has the rest
 
 def press_html():
-    """Show published coverage from press.json, newest first."""
+    """Show published coverage from press.json, newest first. Pieces from one outlet (same label or outlet name) share
+    one slot: its name links to the newest piece, and a line of dates under it links each piece."""
     items = [x for x in json.loads((HERE.parent / 'press.json').read_text(encoding='utf-8'))['items'] if x.get('url')]
     if not items:
         return '<!-- press:start -->\n<!-- press:end -->'
-    def link(x):
+    MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()
+    def when(x):
+        d = x.get('date') or ''
+        return f'{MON[int(d[5:7]) - 1]} {d[:4]}' if re.match(r'\d{4}-\d\d', d) else 'undated'
+    def link(x, posts=()):
         tip = ' title="' + html.escape(x['title'], quote=True) + '"' if x.get('title') else ''
         lang = f' hreflang="{x["lang"]}"' if x.get('lang') else ''
         name = html.escape(x.get('label') or x['outlet'])
@@ -1425,12 +1458,23 @@ def press_html():
         logo = x.get('logo')
         if logo and (HERE / logo).exists():
             cls = 'lg' if x.get('logo_colours') else 'lg press-ink'
-            return (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
-                    f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
-        return f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
+            a = (f'<a class="haslogo" href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>'
+                 f'<img class="{cls}" src="{html.escape(logo, quote=True)}" alt="{name}" loading="lazy"></a>')
+        else:
+            a = f'<a href="{html.escape(x["url"], quote=True)}" rel="noopener"{lang}{tip}>{name}</a>'
+        if len(posts) < 2:
+            return a
+        dates = ' · '.join(
+            f'<a href="{html.escape(p["url"], quote=True)}" rel="noopener"'
+            + (' title="' + html.escape(p['title'], quote=True) + '"' if p.get('title') else '') + f'>{when(p)}</a>'
+            for p in posts)
+        return f'<span class="press-group">{a}<span class="press-posts">{dates}</span></span>'
+    groups = {}                                       # outlet -> its pieces, newest first; a slot sits at its newest piece
+    for x in reversed(items):
+        groups.setdefault(x.get('label') or x['outlet'], []).append(x)
     return ('<!-- press:start -->\n<section class="coverage" aria-labelledby="press-title">\n'
             '  <h2 id="press-title">As seen in</h2>\n  <div class="press-links">\n    '
-            + '\n    '.join(link(x) for x in reversed(items)) + '\n  </div>\n</section>\n<!-- press:end -->')
+            + '\n    '.join(link(g[0], g) for g in groups.values()) + '\n  </div>\n</section>\n<!-- press:end -->')
 
 
 def browse_html():
@@ -2131,7 +2175,7 @@ if __name__ == '__main__':
     print('corrections:', CO.build_html(VERSION, folder_page=FOLDER_PAGE, profiles=PROFILES,
                                         contrib=CONTRIB, author=shared_author('corrections')), 'curated entries')
     import _contributors_page as CP
-    (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY), encoding='utf-8')
+    (HERE / 'contributors.html').write_text(CP.page(PAGES, PROFILES, CONTRIB, DATES['pages'], VERSION, TODAY, sponsors=sponsor_list()), encoding='utf-8')
     import _credits_page as CL          # credits.html: the credits ledger, one row per write-up (8 Dec 2026)
     print('credits ledger:', CL.build_html([p for p in LISTED_WRITEUPS if p['slug'] not in SURVEYS], PROFILES, CONTRIB, DATES['pages'], VERSION), 'rows')
     print('join.txt:', join_txt(), 'lines')

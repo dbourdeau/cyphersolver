@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "aubeterre1584",
+ "title": "d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68v-70r (catalogue 11373): sign cipher in Tomokiyo's 'Aubeterre's Cipher', deciphered at the time on f. 69r; decoded, not read",
+ "documents": [
+  {
+   "id": "ff68v-70r",
+   "read": "not read",
+   "shelfmark": "BnF, Manuscrits, Français 15568 ff. 68r-70r (cipher on f. 68v ll. 4-18 and f. 70r ll. 1-5; Gallica ark btv1b9063927n, views 75-77; f. 68v = view 76 left, f. 70r = view 77 right). Images: Source gallica.bnf.fr / BnF",
+   "date": "3 May [1584] (endorsement at the foot of f. 70r: 'd'Aubeterre ce 3 may'; year from the volume)",
+   "year": 1584,
+   "country": "France",
+   "route": "d'Aubeterre (signature and endorsement; probably David Bouchard d'Aubeterre, per Tomokiyo) -> 'Monsieur' at court (addressee not named in what was read)",
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear",
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "f. 69r of the same volume holds the decipherment of the time of all the cipher of f. 68v and f. 70r, written out as running text in a secretary hand (texts/contemporary_f69r.txt, transcribed 21 Dec 2026). A period hand also glossed about 20 signs on f. 68v ll. 15-17. The clear passages of the letter itself are not transcribed here."
+   },
+   "length": {
+    "tokens": 291,
+    "unit": "symbols",
+    "measured": true,
+    "file": "texts/transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Claude Opus 5.5 for Brice Dudout, 21 Dec 2026: one pass from deskewed line crops of the Gallica full-size images (Source gallica.bnf.fr / BnF), shapes labelled after Tomokiyo's table (LABELS.md). The f. 70r passage was transcribed as shapes and frozen before any decoding.",
+    "image_quality": "good",
+    "notes": "Single pass by Claude Opus 5.5; a second, independent shape transcription by Claude Fable 5.2 through the API (21 Dec 2026, no key given) is texts/transcription_fable.tsv (compared in NOTES.md). Labels G9, B8 and 7zE added after the period decipherment was found (LABELS.md)."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Aubeterre's cipher (Tomokiyo's table): homophonic substitution of graphic signs for French letters (2-4 signs for a, e, i, u, s), two code signs (il, la) and a null; f has no sign in Tomokiyo's table (a crossed 9 is glossed f here).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 50,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 4,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ],
+   "unread_groups": 6
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown",
+  "word_division": "none",
+  "doubled_letters": "unknown",
+  "sibling_key": "Tomokiyo's 'Aubeterre's Cipher' (cryptiana henryiii.htm), reconstructed from the interlined fr. 15567 f. 71; the sister letter fr. 15566 f. 74v (period glosses) was used for held-out test v2",
+  "notes": "Values from the decipherment of the time (key.tsv source 'f. 69r'): G9 = b, c = n, UU = pou, M = le, X8 = ville, XX = l, 7z = prince. Still open: B8, 7zE, EQ, a (f. 70r; 'car pour' in f. 69r), 4 standing for 'Mais' (f. 68v l. 8, l. 17), f in 'bon' (l. 18). In the sister letter fr. 15566 f. 74v a barred x is the code for roy."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The decipherment of the time on f. 69r of the same volume renders all the cipher of f. 68v and f. 70r (found on 21 Dec 2026, after the first version of this folder, which had taken f. 69r for clear text). Tomokiyo publishes the table and names fr. 15568 f. 68v as using it, without a reading; catalogue 11373 says no decipherment; no PR, issue or target on these folios (checked 21 Dec 2026).",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout directed the work; Claude Opus 5.5 transcribed, extended the key, read the decipherment of the time and ran the two pre-registered tests; Claude Fable 5.2 (through the API) made the second, blind shape transcription.",
+  "tools": [
+   "tools/holdout/freeze.py",
+   "tools/holdout/measure.py"
+  ],
+  "models": [
+   "Claude Opus 5.5",
+   "Claude Fable 5.2"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Held-out test v1 (verification/): passage = every cipher sign of f. 70r (74 counted groups), chosen before transcription and decoded only after the run; key_v1 = Tomokiyo's table + 5 additions from f. 68v; manifest 7f5ba7fa... stamped RFC 3161 (freetsa, 2026-12-21 00:24:24 Z) before the run. Lex metric (fr-henri4 words, count >= 20, length >= 2): score 0.9265, best of 200 shuffled keys 0.9265, mean 0.7925, z = 2.33. NOT VALIDATED: the pre-set bar (best control + 0.30) cannot be met because the metric, with two-letter words, lets shuffled keys reach 0.79 on average. The passage is burnt; the failure is of the protocol's discrimination, not evidence against the key.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Reading by sense after the run: 49 words sure, 6 probable, 22 unresolved of about 77 (71% by sense, 64% strict). The f. 70r decode, never seen before the run, reads as French ('de me randre esclaircy de sa voulonté ... je ne vouldrois ... à luy desplût'), and two values set on f. 68v only (7 = c in 'Sainct', 9 = y in 'moyen') recur in it in 'esclaircy'. Superseded the same day: f. 69r is the decipherment of the time (see below).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Held-out test v2 (verification/PROTOCOL_v2.json): key_v1 UNCHANGED on the cipher of the sister letter BnF fr. 15566 f. 74v (100 signs), plan stamped before its download was used (local PREREG-B, freetsa 00:43:34 Z); shapes transcribed blind by Claude Fable 5.2 through the API from strips with the period glosses masked, no key given; reference = the period interlinear glosses, read before any decoding; metric char; manifest 2860ec40... stamped RFC 3161 (freetsa 00:54:02 Z) before the run. Score 0.612; 200 shuffled keys: best 0.330, mean 0.205; z = 7.96; 0/200 at or above. NOT VALIDATED: under the 0.85 bar (missing values XX = roy, unglossed long group, shape doubts).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "f. 69r found to be the decipherment of the time of f. 68v and f. 70r; transcribed (texts/contemporary_f69r.txt) and aligned line by line with the decode (texts/reading.md). Seven values added from it (key.tsv source 'f. 69r', never measured). Second shape transcription of f. 68v/70r by Claude Fable 5.2 compared in NOTES.md.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "method": "read with known key",
+  "method_basis": "Tomokiyo's Aubeterre table applied to the letter he attributes to it; values added from the period glosses, the sense, and (after both tests) the decipherment of the time on f. 69r. Two pre-registered held-out tests, both under the bar (v2: strong signal, z 7.96).",
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "key": "partial",
+  "gaps": [
+   {
+    "item": "Signs B8, 7zE, EQ, a and the sign before it on f. 70r ('car pour'); 4 standing for 'Mais'; f in 'bon'",
+    "blocker": "open-codes",
+    "detail": "One or two occurrences each; f. 69r gives the words, not the sign values."
+   },
+   {
+    "item": "f. 68v ll. 13-16 ('sy debvois je parvenir de m'au seroi... presques asseuré') and the struck passage of l. 16",
+    "blocker": "workable",
+    "detail": "The two transcriptions differ on several signs; f. 69r is itself hard to read there."
+   },
+   {
+    "item": "reading_review",
+    "blocker": "workable",
+    "detail": "Decoded, not read: no reader other than the author has read the decode against f. 69r."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "ff68v-70r",
+    "transcription": "texts/transcription.txt",
+    "decryption": "texts/decode.txt",
+    "reading": "texts/reading.md",
+    "contemporary": "texts/contemporary_f69r.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "note": "The decode is aligned line by line with the decipherment of the time on f. 69r (texts/reading.md), which gives the whole text; nobody other than the author has read it, so it is not counted as a reading.",
+    "summary": "d'Aubeterre on the Huguenot who shelters behind the Prince of Condé: he might catch him, not without making himself stronger in Saint-Jean[-d'Angély]; he doubts the King would approve and asks to be told the King's will."
+   }
+  ],
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "'Aubeterre's Cipher' table (reconstructed from fr. 15567 f. 71) and the attribution of fr. 15568 f. 68v to it",
+    "source": "https://cryptiana.web.fc2.com/code/henryiii.htm"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "transcription, key additions, two held-out tests, transcription and alignment of the decipherment of the time on f. 69r (Claude Opus 5.5 for Brice Dudout; second shape transcription by Claude Fable 5.2 through the API); the decipherment itself is the work of the secretary of the time who wrote f. 69r",
+    "date": "2026-12-21",
+    "source": "this folder"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 11373 (Vienna/Paris sweep of 20 Dec 2026, #2917)."
+   }
+  ],
+  "notes": "Not 'solved' by this folder: the letter was deciphered at the time (f. 69r). Decoded, not read; two held-out tests not validated (v1 metric too permissive; v2 under the bar with z 7.96). reading_review left to the reviewer."
+ }
+}

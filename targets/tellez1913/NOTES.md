@@ -147,6 +147,17 @@ Checked here on the CEHM scans:
   "Lista de alfabetos, sílabas y números. Zacatecas"). He reports its syllables 11-15 below this table and its word
   codes 13-14 below (118 OR / 131 or, 181 FUERZA / 195); not checked here.
 
+Pull request #2740 (Vincent Johansson, merged in review round 18, 20 Dec 2026) added paragraphs 1-2 and sheet 2 of
+1.30.15-49 (`clave10_1-30-15-49_p1p2.runs`, 62 runs, 447 groups; `clave10_1-30-15-49_sheet2.runs`, 14 runs, 124
+groups; single reader each), a paragraph 3 decode under the -1 shift (`clave10_1-30-15-49_p3_decode.md`, decoded in
+part) and the Clave #10 letter block (`clave10_letter_block_johansson.tsv`, 25 codes under 51). The round-18 review
+recounted every count and matched P1 L3-L7c and sheet 2 L1-L2b on the scans. Brice Dudout's cross-check gives 52 codes in
+agreement with his independent syllabary under the -1 shift and one divergence: es is 79 in Clave #10 but 81 in the
+Bravo traffic, a one-slot local difference (the author's reply); he offered his 255-line table, not in this folder.
+In the same thread 221 198 is read Secretaría de Guerra. The 92 at 8 Oct sheet 1 line 3 stays a doubt (below).
+
+Follow-up (Clave #10 P1-P2 and sheet 2 decode, decoded in part, rebased on `0970e2b`): `clave10_1-30-15-49_p1p2_sheet2_decode.md` decodes all 62 P1-P2 runs (447 groups, 3 `?`) and all 14 sheet 2 runs (124 groups, 5 `?`) under the `-1` shift (plus `verify_clave10_p1p2_sheet2.py`), and `clave10_new_discoveries.tsv` inventories 25 newly fitted or cross-checked codes across all three sections of `1.30.15-49` with exact provenance tiers (1 `bravo_cross_confirmed`: `236=seis` -> Bravo `237` at `oct8.consensus:L8` (Bravo has [237] cien s [227]; the frame fits seis but also other hundreds, so this is consistent, not a confirmation); 1 `bravo_cross_tentative`: `166=ve` -> Bravo `167` at `sib_1-32-3-41_p2.runs:L4`, *Rivero*; 2 `bravo_table_confirmed`: `136=pi`, `164=va`; 5 `clave10_multi_run_fitted` + 1 `clave10_multi_run_upgraded` `<51`; 1 `clave10_singleton_fitted` `40=x`; 1 `unresolved_singleton` `<19>`; and 13 `clave10_only_provisional` `>=51` codes with 0 hits at `c+1` in the five unshifted Bravo files). Brice Dudout independently converged 7/7 on `[72]=di, [81]=ex, [85]=fi, [101]=ja, [102]=je, [124]=ño, [145]=ren` and proposed `221 198 = Secretaría de Guerra` and `192 = destac(a)` in the PR #2740 thread. No value is adopted into the unshifted Bravo tables and no README count is changed.
+
 What would let the values in: with the runs now in this folder (#2700), the four documents are to be recounted under
 the README rule with the blind-reading checks of this folder (not yet run); Andrew Beling's files stay as they are.
 

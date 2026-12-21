@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "target": "agsgym461552",
+ "title": "AGS Guerra y Marina leg. 46 (PARES 4783054), Genoa and Piedmont, May 1552: Imperial Cipher key K5 tested once on a held-out Figueroa letter, partial strict readings of three enciphered letters",
+ "documents": [
+  {
+   "id": "gym46-184-186",
+   "read": "not read",
+   "shelfmark": "Archivo General de Simancas, Guerra y Marina (GYM), leg. 46 (PARES 4783054), images 184-186 (fol. 45)",
+   "date": "17 May 1552 (Genoa; the letter says 14 or 17 May)",
+   "year": 1552,
+   "country": "Italy",
+   "route": "Gomez Suarez de Figueroa, ambassador at Genoa -> Prince Philip",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A contemporary decipherment on separate sheets, images 190-193 ('De la carta del embaxador Figueroa de xvij de mayo 1552').",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1378,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/T184_ARB.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind passes (Claude agents) plus an arbitration on the image by a third; frozen T184-T186_ARB.txt. PARES images, about 1100 px; none in this folder.",
+    "image_quality": "fair"
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Prince Philip"
+   }
+  },
+  {
+   "id": "gym46-195-196",
+   "read": "not read",
+   "shelfmark": "AGS, GYM leg. 46 (PARES 4783054), images 194-196 (fol. 47)",
+   "date": "21 May 1552",
+   "year": 1552,
+   "country": "Italy",
+   "route": "Gomez Suarez de Figueroa, Genoa -> Prince Philip",
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "A contemporary decipherment on separate sheets, images 200-203 ('De la carta del embaxador de Genova de xxj de mayo 1552').",
+    "partial": false
+   },
+   "length": {
+    "tokens": 1022,
+    "unit": "symbols",
+    "measured": true,
+    "file": "prereg/HELDOUT_195-196_ARB.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Same method; T195_ARB and T196_ARB, held out of the key and frozen before decoding.",
+    "image_quality": "fair"
+   },
+   "places": {
+    "from": "Genoa",
+    "to": "Prince Philip"
+   }
+  },
+  {
+   "id": "gym46-206-209",
+   "read": "not read",
+   "shelfmark": "AGS, GYM leg. 46 (PARES 4783054), images 206-209 (back 204-205: 'Copia de la letra a S. Mta da Cervere a xvj? di maggio')",
+   "date": "about 16 May 1552 (Cervere, Piedmont)",
+   "year": 1552,
+   "country": "Italy",
+   "route": "Ferrante Gonzaga (governor of Milan) -> Emperor Charles V, copy sent to Prince Philip",
+   "language": "Italian",
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment found in the whole bundle (393 images swept)."
+   },
+   "length": {
+    "tokens": 1534,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcriptions/T206_ARB.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Same method (two blind passes and an arbitration); the Italian copy is by a different hand with signs outside the key.",
+    "image_quality": "fair"
+   },
+   "places": {
+    "from": "Cervere",
+    "to": "Charles V"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Imperial Cipher of 1544-1554 (Charles V's chancery), in the hand of the secretariat of Figueroa at Genoa: letters, syllables and code signs, with nulls. Key K5 = K4 of targets/figueroa1534 plus 8 candidate shape labels.",
+  "symbol_kind": "digits and symbols",
+  "distinct_symbols": 71,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Contemporary decipherments filed in the same bundle: images 190-193 for 184-186 and images 200-203 for 195-196, transcribed by us (ref/). No decipherment of 206-209 (Gonzaga's Italian copy) found. Repository (clone 87f0c4ba): no target on this bundle; PARES 4783054 appears only as lead material (research/dudout_existing_2026-12-04, pointer issue #1251, closed). The key itself is the published Imperial Cipher (Tomokiyo after Bertomeu Masia; AGS table of 1545), tested in targets/figueroa1534.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "published key",
+   "known plaintext"
+  ],
+  "attack": "published key",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus) transcribed, decoded and read. No human read the images, except the shape labels of figueroa1534 (planche 312d).",
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "first_date": "2026-12-03",
+  "last_date": "2026-12-04"
+ },
+ "solution": [
+  {
+   "date": "2026-12-04",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key K5 applied unchanged to blind transcriptions of the Figueroa letter of 21 May 1552 (images 195-196, held out) and compared with the contemporary decipherment; then strict readings of 184-186, 195-196 and 206-209.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-04",
+   "verdict": "not applicable",
+   "notes": "Pre-registered test (PREREG-GYM46.md, RFC 3161 timestamp 2026-12-03 23:03:44 GMT by freetsa.org, before any decoding of 195-196): 1022 tokens, LCS character precision 0.858; best of 200 intra-class shuffled keys 0.536 (gap +0.322), whole-key best 0.521; 5.0% of tokens off the key. Criterion (>= 0.85, >= best witness + 0.30, off-key <= 20%) met. The reference is a contemporary decipherment excerpt, which may summarise or rephrase. Transcriptions by models; no human second reader."
+  },
+  "class": "not read",
+  "verification": [
+   "statistical test",
+   "independent clear copy",
+   "contemporary decipherment"
+  ],
+  "method": "read after matching with key from external sources",
+  "key": "partial",
+  "method_basis": "K5 is the published key of the Imperial Cipher, extended with candidate shape labels in targets/figueroa1534, applied here unchanged; it is tested on a held-out letter with a contemporary decipherment and the decoded letters are read strictly.",
+  "contribution": [
+   "transcription",
+   "decipherment with ambiguous key"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "lead 3992 of research/leads.json (Dudout pointers, 4 Dec 2026, research/dudout_existing_2026-12-04/); the folder's documents (PARES 4783054, images 184-209) are in that lead and the lead is older than the folder; the decipherments of the time are filed with the letters, not printed (credit for the lead's finder, issue #969)",
+    "date": "2026-12-04"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "key or decipherment used",
+    "note": "Key of the Imperial Cipher of 1544-1554 (after Bertomeu Masia) and the pointer to the 1545 AGS table.",
+    "source": "http://cryptiana.web.fc2.com/code/spanish2.htm",
+    "published": true
+   },
+   {
+    "who": "bertomeu-masia",
+    "role": "key or decipherment used",
+    "note": "Reconstruction of the Imperial Cipher of 1544-1554 (2009), via Tomokiyo.",
+    "published": true
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The decipherments of the time in the same bundle (images 190-193 and 200-203) and the marginal glosses of images 140-141, used as references. Images consulted, none reproduced here.",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4783054"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcriptions, pre-registered test and strict readings made with Claude agents",
+    "date": "2026-12-04"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "images 206-209 (Gonzaga's Italian copy): 44% of words sure, 78% with probable words; the key is not yet extended to the signs peculiar to this hand, and the print search is not done",
+    "blocker": "workable",
+    "detail": "PARES resolution about 1100 px; dots and bars of signs not separable; signs outside the key peculiar to this hand (c-diaeresis-o = di, 56 times; ligature = che). The only part with no contemporary text."
+   },
+   {
+    "item": "images 184-186 and 195-196: 58.5% and 69.2% of words sure",
+    "blocker": "illegible",
+    "detail": "Same limit; their text is already given by the contemporary decipherments, which our sure words confirm at 93-96%."
+   },
+   {
+    "item": "images 140-141 (two glossed blocks) used only for training; other enciphered pages of the bundle: none found",
+    "blocker": "not-attempted",
+    "detail": "393 images swept; no other enciphered page."
+   }
+  ],
+  "notes": "Partial strict readings below the 95% bar (sure words: 184-186 58.5%, 195-196 69.2%, 206-209 44.4%; with probable words 81%, 82%, 78%). The key is validated by a pre-registered test. 184-186 and 195-196 already have their contemporary decipherment; 206-209 is the only part without one.",
+  "fraction_read": 0.561,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading/FICHE-*.md strict count, sure words only: (317 + 283 + 252) of (542 + 409 + 568) words.",
+  "key_file": "K5.tsv",
+  "texts": [
+   {
+    "doc": [
+     "gym46-184-186"
+    ],
+    "label": "Figueroa to Prince Philip, Genoa, 17 May 1552 (images 184-186)",
+    "transcription": "transcriptions/T184_ARB.txt",
+    "decryption": "decodes/DECODE-184.txt",
+    "reading": "reading/FICHE-184-186.md",
+    "state": "decoded, not read",
+    "language": "es",
+    "summary": "Pope returns the forts to the French; Ferrante takes Bra and Saluzzo; changes and galley money. 317 of 542 words sure (58.5%), 81% with probable; collated with the contemporary decipherment (295 of 317 sure words confirmed).",
+    "note": "Blind reading frozen before the contemporary decipherment was opened."
+   },
+   {
+    "doc": [
+     "gym46-195-196"
+    ],
+    "label": "Figueroa to Prince Philip, Genoa, 21 May 1552 (images 195-196)",
+    "transcription": "transcriptions/T195_ARB.txt",
+    "decryption": "decodes/DECODE-195.txt",
+    "reading": "reading/FICHE-195-196.md",
+    "state": "decoded, not read",
+    "language": "es",
+    "summary": "Calm in Germany and Piedmont; French galleys; Salah Rais at Algiers with 12 galleys; request to honour bills of exchange. 283 of 409 words sure (69.2%), 82% with probable; 271 confirmed by the contemporary decipherment.",
+    "note": "The held-out portion of the pre-registered test."
+   },
+   {
+    "doc": [
+     "gym46-206-209"
+    ],
+    "label": "Ferrante Gonzaga to Charles V, Cervere, about 16 May 1552 (images 206-209, Italian copy)",
+    "transcription": "transcriptions/T206_ARB.txt",
+    "decryption": "decodes/DECODE-206.txt",
+    "reading": "reading/FICHE-206-209.md",
+    "state": "decoded, not read",
+    "language": "it",
+    "summary": "French at Carmagnola, Gonzaga at Cervere then Fossano; no money, garrison soldiers unpaid for five months; asks for a decision and remedies. 252 of 568 words sure (44.4%), 78% with probable; no contemporary text to check it.",
+    "note": "The only part without a contemporary decipherment; no reading_review recorded."
+   }
+  ],
+  "key_evidence": "Key K5 applied unchanged to the 1022 tokens of images 195-196, held out before decoding, against the contemporary decipherment of images 200-203: LCS precision 0.858, best of 200 intra-class shuffled keys 0.536, pre-registered and timestamped (RFC 3161)."
+ }
+}
