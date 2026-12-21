@@ -113,7 +113,7 @@
     {
       "date": "2026-12-20",
       "kind": "reading",
-      "what": "First reading, 35 literal of 61 words after two reviews of doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
+      "what": "First reading, 35 literal of 61 words with stops as words (35 of 61 without), after two reviews of doubtful letters on the scan and an independent check; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
       "result": "partial"
     },
     {
@@ -138,7 +138,7 @@
     "fraction_read": 0.57377,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "35 literal lexical words of 61 in evidence/reading.tsv; 20 restorations and 6 unresolved words count as holes; separators and stops excluded.",
+    "fraction_read_source": "35 literal lexical words of 61 in evidence/reading.tsv (no transmitted stops); 20 restorations and 6 unresolved words count as holes; separators excluded.",
     "verification": [],
     "credits": [
       {
@@ -170,9 +170,9 @@
         "detail": "24 letters in evidence/remaining-letters.tsv: 24 reception errors (10 fitted losses), 0 image-limited, 0 ambiguous on the scan. A second reception or the sender's copy would settle them."
       },
       {
-        "item": "Placement of the fitted losses",
+        "item": "Fitted losses (key limit)",
         "blocker": "needs-physical-access",
-        "detail": "The edits in key.json are fitted; a second reception would fix them."
+        "detail": "Without the fitted losses the order scores at the level of random orders; the reading depends on loss placements that are fitted, not seen. Only a second reception can confirm them."
       },
       {
         "item": "Restored and unresolved words",

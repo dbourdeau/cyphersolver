@@ -93,3 +93,5 @@ if __name__ == '__main__':
     lex = n['L'] + n['R'] + n['U']
     print(f"{L} cells re-enciphered; projection matches. Lexical words {lex}: literal {n['L']}, restored {n['R']}, "
           f"unresolved {n['U']}; strict share {n['L'] / lex:.3f}; stops {n['S']}, separators {n['M']}.")
+    print(f"Counting each transmitted stop as a word (SALAMBO convention): {n['L'] + n['S']} literal of {lex + n['S']} "
+          f"({(n['L'] + n['S']) / (lex + n['S']):.3f}).")

@@ -113,7 +113,7 @@
     {
       "date": "2026-12-20",
       "kind": "reading",
-      "what": "First reading, 64 literal of 142 words after two reviews of doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
+      "what": "First reading, 70 literal of 146 words with stops as words (66 of 142 without), after two reviews of doubtful letters on the scan and an independent check; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
       "result": "partial"
     },
     {
@@ -135,10 +135,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.450704,
+    "fraction_read": 0.479452,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "64 literal lexical words of 142 in evidence/reading.tsv; 50 restorations and 28 unresolved words count as holes; separators and stops excluded.",
+    "fraction_read_source": "70 literal of 146 words counting the 4 transmitted stops as words (SALAMBO convention); without stops 66 of 142 lexical words in evidence/reading.tsv. 48 restorations and 28 unresolved words count as holes; separators excluded.",
     "verification": [],
     "credits": [
       {
@@ -167,12 +167,12 @@
       {
         "item": "Letters the restored words still change",
         "blocker": "needs-physical-access",
-        "detail": "86 letters in evidence/remaining-letters.tsv: 55 reception errors (10 fitted losses), 15 image-limited, 16 ambiguous on the scan. A second reception or the sender's copy would settle them."
+        "detail": "83 letters in evidence/remaining-letters.tsv: 55 reception errors (10 fitted losses), 16 image-limited, 12 ambiguous on the scan. A second reception or the sender's copy would settle them."
       },
       {
-        "item": "Placement of the fitted losses",
+        "item": "Fitted losses (key limit)",
         "blocker": "needs-physical-access",
-        "detail": "The edits in key.json are fitted; a second reception would fix them."
+        "detail": "Without the fitted losses the order scores at the level of random orders; the reading depends on loss placements that are fitted, not seen. Only a second reception can confirm them."
       },
       {
         "item": "Restored and unresolved words",
@@ -201,7 +201,7 @@
         "summary": "Continuation of a report from Łapiński on Polish politics during the Riga peace talks: the calm course of the negotiations is stressed as a bluff; the parties fight to take the conclusion of peace into their own hands; Sapieha sent his note without the Riga delegation's knowledge and stands nearer the National Democrats and Skulski than Piłsudski; the *Rzeczpospolita* attacks Piłsudski's adventurist policy and presses for a quick peace.",
         "cipher_words": 142,
         "holes": 93,
-        "read_share": 0.387324
+        "read_share": 0.479452
       }
     ],
     "provenance": "contributed"

@@ -113,7 +113,7 @@
     {
       "date": "2026-12-20",
       "kind": "reading",
-      "what": "First reading, 16 literal of 77 words after two reviews of doubtful letters on the scan; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
+      "what": "First reading, 16 literal of 77 words with stops as words (16 of 77 without), after two reviews of doubtful letters on the scan and an independent check; a blind second reading agrees on most read words (evidence/second-reading.tsv).",
       "result": "partial"
     },
     {
@@ -137,7 +137,7 @@
     "fraction_read": 0.207792,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "16 literal lexical words of 77 in evidence/reading.tsv; 15 restorations and 46 unresolved words count as holes; separators and stops excluded.",
+    "fraction_read_source": "16 literal lexical words of 77 in evidence/reading.tsv (no transmitted stops); 15 restorations and 46 unresolved words count as holes; separators excluded.",
     "verification": [],
     "credits": [
       {
@@ -169,9 +169,9 @@
         "detail": "24 letters in evidence/remaining-letters.tsv: 20 reception errors (5 fitted losses), 3 image-limited, 1 ambiguous on the scan. A second reception or the sender's copy would settle them."
       },
       {
-        "item": "Placement of the fitted losses",
+        "item": "Fitted losses (key limit)",
         "blocker": "needs-physical-access",
-        "detail": "The edits in key.json are fitted; a second reception would fix them."
+        "detail": "Without the fitted losses the order scores at the level of random orders; the reading depends on loss placements that are fitted, not seen. Only a second reception can confirm them."
       },
       {
         "item": "Restored and unresolved words",
@@ -200,7 +200,7 @@
         "summary": "On the Sovietisation of Armenia: Moscow regards it with reserve before an accomplished fact; part of the Dashnaks with Dro at their head went over to Soviet power; a revolutionary committee; the Armenian peasants themselves; detachments of communists.",
         "cipher_words": 77,
         "holes": 63,
-        "read_share": 0.194805
+        "read_share": 0.207792
       }
     ],
     "provenance": "contributed"
