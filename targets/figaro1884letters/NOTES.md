@@ -106,3 +106,10 @@ Nine sibling notices using the same Table 42b / 42bis key (filed under `comparis
 | [7259](https://cyphersolver.com/solve/7259.html) | 1884-03-18 | [18840318-O.jpg](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840318-O.jpg) (`980b5cb971736ad2...`) | `comparisons/7259/` | You are giving in to laziness again, girl; I scold you while loving you, my soul. |
 
 - **Cross-notice key extension (`42bis s = q`)**: Attested five times across four notices (`7233` *dès que*, `7252` *tranquille* & *conquêtes*, `7254` *que*, `7258` *bouquet*).
+
+## Additional Table 42b / 42bis sibling notices (`comparisons/`)
+
+Eleven new notices not previously listed in `comparisons/README.md` are archived under `comparisons/{7231,7232,7233,7235,7242,7248,7252,7253,7254,7255,7257}/` (each with visual transcription, mechanical replay, 5,000-trial control, and live-verified crop SHA-256 in `sources.tsv`; crops not redistributed):
+
+- `#7231` (crop SHA-256 `a7c07d7d0ee48081…`), `#7232` (crop SHA-256 `4cb8af843c78031b…`), `#7233` (crop SHA-256 `2a0cd9774bf794d0…`), `#7235` (crop SHA-256 `694d894979f26886…`), `#7242` (crop SHA-256 `38fea3c806cee8af…`), `#7248` (crop SHA-256 `444a869704ab11c4…`), `#7252` (crop SHA-256 `c6bbac5cb1be81f0…`), `#7253` (crop SHA-256 `71e5418730c48a9c…`), `#7254` (crop SHA-256 `a1cedeb3869777fb…`), `#7255` (crop SHA-256 `b3574bed9535f0e3…`), `#7257` (crop SHA-256 `75e0c287affdce78…`).
+- **Prior art & credits**: All eleven notices were previously read by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md`; the `s = q` value comes from Reinhard's `42bis-q` table) and appear in Daniel Navarro Leiva's `Dani-Navarr0/Ciphers` (*1881–1887 one writer* family). Both are credited on each notice.
