@@ -1,6 +1,6 @@
-"""Apply the two-digit key (key.tsv) to the Swedish passages of R0003590 (Nov 1739) and write the unedited decryption.
+"""Apply the two-digit key (key.tsv) to the Swedish passages of R0003590 (Nov and Dec 1739) and write the unedited decryption.
 Run from the repository root: python targets/hopken1739_treaty2digit/decode_swedish.py [--check]
-Marks: N~ doubles the letter; N° gives a ring (å); N'' two dots (ä, ö); C* is printed as '<C>'; ^N interlinear groups are decoded in place;
+Marks: N~ doubles the letter; N° gives a ring (å); N'' two dots (ä, ö; over 20, y); C* is printed as '<C>'; ^N interlinear groups are decoded in place;
 [NNNN] four-digit groups, {clear text} and punctuation are copied as they are; N? prints the key value followed by '?'; '1?' prints '?'."""
 import sys, re, os
 D = os.path.dirname(os.path.abspath(__file__)) + os.sep
@@ -10,7 +10,7 @@ for l in open(D + 'key.tsv', encoding='utf-8'):
         continue
     c, v = l.split()[:2]
     key[int(c)] = v.lower()
-MARK = {('a', '°'): 'å', ('a', "''"): 'ä', ('a', "'"): 'ä', ('o', "''"): 'ö', ('o', '°'): 'ö'}
+MARK = {('a', '°'): 'å', ('a', "''"): 'ä', ('a', "'"): 'ä', ('o', "''"): 'ö', ('o', '°'): 'ö', ('l', "''"): 'y', ('e', "'"): 'é'}
 def dec(tok):
     if tok.startswith('{') or tok.startswith('[') or tok in ',.:;/' : return tok
     if tok.startswith('C*'): return '<C>'
@@ -29,8 +29,13 @@ def lines(path):
         lab, toks = l.rstrip('\n').split('\t')
         toks = re.findall(r'\{[^}]*\}|\[[^\]]*\]|\S+', toks)
         yield lab, ''.join(dec(t) if not (t.startswith('{') or t.startswith('[')) else ' ' + t + ' ' for t in toks).strip()
-out = ''.join(f'{lab}\t{re.sub(" +", " ", s)}\n' for lab, s in lines(D + 'transcription_R0003590_nov1739.txt'))
-if '--check' in sys.argv:
-    old = open(D + 'decryption_R0003590_nov1739.txt', encoding='utf-8').read().split('\n', 2)[2]
-    print('reproduces' if old == out else 'DIFFERS'); sys.exit(old != out)
-open(D + 'decryption_R0003590_nov1739.txt', 'w', encoding='utf-8').write('# Unedited output of decode_swedish.py (key.tsv applied to transcription_R0003590_nov1739.txt); no word division, nothing supplied.\n# <C> = the C-like sign, not in the key.\n' + out)
+bad = 0
+for doc in ('R0003590_nov1739', 'R0003590_dec1739'):
+    out = ''.join(f'{lab}\t{re.sub(" +", " ", t)}\n' for lab, t in lines(D + f'transcription_{doc}.txt'))
+    path = D + f'decryption_{doc}.txt'
+    if '--check' in sys.argv:
+        same = open(path, encoding='utf-8').read().split('\n', 2)[2] == out
+        print(doc, 'reproduces' if same else 'DIFFERS'); bad |= not same
+    else:
+        open(path, 'w', encoding='utf-8').write(f'# Unedited output of decode_swedish.py (key.tsv applied to transcription_{doc}.txt); no word division, nothing supplied.\n# <C> = the C-like sign, not in the key.\n' + out)
+sys.exit(bad)

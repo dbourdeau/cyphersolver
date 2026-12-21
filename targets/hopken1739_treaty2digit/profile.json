@@ -95,6 +95,37 @@
     "notes": "The right page of image 292 is cut at the outer edge of the scan: a few groups at the ends of lines 1-4 are lost ([cut]). The clear text between the runs is not copied."
    },
    "read": "read in part"
+  },
+  {
+   "id": "R0003590-dec1739",
+   "shelfmark": "Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/24 (R0003590), images 320-325: Höpken and Carlson to the Chancery President, despatch No. 31 (duplicate), in Swedish",
+   "date": "Pera (Constantinople), 20/31 December 1739",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik von Höpken and Edvard Carlson (Pera) -> the President of the Chancery, Stockholm",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment is known: the groups are bare (no interlinear gloss), and no printed text was found. Words left in clear between the groups give the context.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 3201,
+    "distinct": 22,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_R0003590_dec1739.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet viewer, https://sok.riksarkivet.se/bildvisning/R0003590_00320 to _00325, read by Claude for W. L. L. Williams V, 21 Dec 2026; every line compared with the images a second time by the same reader.",
+    "image_quality": "good",
+    "notes": "Same reader twice, not an independent transcription."
+   },
+   "read": "read in part"
   }
  ],
  "system": {
@@ -211,7 +242,7 @@
     "who": "williamsv",
     "role": "solution",
     "date": "2026-12-21",
-    "note": "Read the Swedish despatch of 9/20 Nov 1739 (R0003590 images 289-294, catalogue 2245) with this key: transcription of 2,000+ groups from the images, the marks (bar = doubled letter; ring and dots = å, ä, ö), the C-like sign = -lig and 26 = r from context; working with Anthropic Claude (transcription, reading) after a first partial pass by Google Gemini.",
+    "note": "Read the Swedish despatches of 9/20 Nov 1739 (R0003590 images 289-294, catalogue 2245) and 20/31 Dec 1739 (images 320-325) with this key: transcription of 5,300+ groups from the images, the marks (bar = doubled letter; ring and dots = å, ä, ö), the C-like sign = -lig and 26 = r from context; working with Anthropic Claude (transcription, reading) after a first partial pass by Google Gemini.",
     "source": "this PR"
    }
   ],
@@ -268,6 +299,18 @@
     "state": "read in part",
     "read_share": 0.938,
     "summary": "The envoys informed the Turks 'in fitting colours' of the murder of Major Sinclair; the French ambassador at the army forbade his suite to mention it; the Turks' resentment turns on the Russian negotiator Cangioni and Colonel Brown; Swedish mistrust is being stirred at the Porte; Bonneval keeps quiet; Johan Otter has gone from Isfahan to Basra for the French East India Company; postscript: the full powers have arrived and are being deciphered."
+   },
+   {
+    "doc": "R0003590-dec1739",
+    "label": "Höpken and Carlson, Pera, 20/31 December 1739: the French ambassador's part in the peace (images 320-325)",
+    "transcription": "transcription_R0003590_dec1739.txt",
+    "decryption": "decryption_R0003590_dec1739.txt",
+    "reading": "reading_R0003590_dec1739.md",
+    "translation": "translation_R0003590_dec1739.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.928,
+    "summary": "The envoys attack the French ambassador, who mediated the newly ratified peace while acting as plenipotentiary for one side, refute his excuses, hint at the negotiator Cangioni's empty purse, and criticise the frontier and the title 'imperatrice di tutta la parte del nord'."
    }
   ],
   "gaps": [
