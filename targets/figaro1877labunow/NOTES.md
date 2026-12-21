@@ -11,14 +11,14 @@ Daniel Navarro Leiva (`daniel-navarro-leiva`) published a proposed reading (`Jeu
 
 ## Transcription doubts
 - `1` (L01 end) - read: `[i]` (printed digit `1` for letter `l` -> `i` in the Polish cipher); checked: image, decode, Navarro Leiva.
-- `bpslmkp` (word 9, `(Didier Müller crop linked with SHA-256 in sources.tsv; not republished)`) - read: `busiaku`; checked: image, decode; prints `s` rather than `z` (for standard Polish *buziaku*), reflecting original phonetic/orthographic spelling preserved without emendation.
-- `dzlgclpira` (word 6, `(Didier Müller crop linked with SHA-256 in sources.tsv; not republished)`) - read: `dzieciulom`; checked: image, decode; affectionate Polish diminutive for *dzieciom* ('to the little children').
+- `bpslmkp` (word 9, `Didier Müller crop 18770621-LABUNOW.jpg`) - read: `busiaku`; checked: image, decode; prints `s` rather than `z` (for standard Polish *buziaku*), reflecting original phonetic/orthographic spelling preserved without emendation.
+- `dzlgclpira` (word 6, `Didier Müller crop 18770621-LABUNOW.jpg`) - read: `dzieciulom`; checked: image, decode; affectionate Polish diminutive for *dzieciom* ('to the little children').
 
 ## Escalation
 - [x] siblings: searched `catalogue.json` (1877 Le Figaro Polish notices) and `Dani-Navarr0/Ciphers` for other Labunow-signed notices; no second notice uses this key.
 - [x] clear-pages: The key itself (`Mageroliputy`) is printed in clear as the notice's signature.
 - [x] known-keys: Reciprocal 6-pair swap `MA-GE-RO-LI-PU-TY` (`m<->a, g<->e, r<->o, l<->i, p<->u, t<->y`); matches prior attribution to Daniel Navarro Leiva.
-- [x] print: Directly verified from Didier Müller's Gallica facsimile crop archived in `(Didier Müller crop linked with SHA-256 in sources.tsv; not republished)`.
+- [x] print: Directly verified from Didier Müller's Gallica facsimile crop archived in `Didier Müller crop 18770621-LABUNOW.jpg`.
 - [x] key-rebuild: Directly read from the signature `Mageroliputy` and confirmed by 5,000-trial Polish trigram permutation control (0 exceedances).
 - [x] retry: Mechanical replay via `docs/_replay.py figaro1877labunow --check` reproduces with `unmarked 0 (0.0%)`.
 - [n/a] physical: No archival visit required; the Gallica print crop is fully legible.

@@ -25,7 +25,7 @@
       },
       "transcription": {
         "by": "llm from images",
-        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770621-LABUNOW.jpg), archived in crops/notice_5624.jpg.",
+        "source": "Directly transcribed from Didier Müller's Gallica facsimile crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1877/18770621-LABUNOW.jpg).jpg.",
         "image_quality": "good"
       }
     }
@@ -140,9 +140,9 @@
         "language": "pl",
         "state": "read",
         "summary": "I send my dearest little wife and little children a warm kiss each; I have sent you six letters.",
-        "read_share": 1.0,
+        "read_share": 0.9333,
         "cipher_words": 14,
-        "holes": 0,
+        "holes": 1,
         "transcription": [
           "transcription.txt"
         ],
@@ -154,10 +154,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9333,
     "fraction_read_method": "measured",
-    "fraction_read_unit": "tokens",
-    "fraction_read_source": "All 85 of 85 printed ciphertext letters mechanically reproduced via replay.py.",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "14 of 15 words exact (1 marked compositor slip: printed digit 1 for l -> [i]; 84/85 letters exact); graded read under the Figaro short-text rule.",
     "first_break": false,
     "validation": {
       "date": "2026-12-20",
