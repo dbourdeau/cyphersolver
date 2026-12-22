@@ -307,3 +307,19 @@ Files in `addendum_2026-12-17_johansson/`: `proposal_263_264L.tsv` (his value ag
   `heldout.tsv` (the last only after its held-out test is closed) to the key build and recount. His five fillers
   (1621 ho, 1106 pe, 1507 pu, 1415 me, 1481 st) agree with the guesses already noted in `key.tsv` but rest on his
   unglossed Swedish only; they stay open.
+
+## Addendum: Relation No. 30 of 2/13 Dec 1739, images 263-269, and its glossed copy 248R-253R (21 Dec 2026)
+
+William L. L. Williams V, worked with Claude (Anthropic). Files, method, limits and credit in
+[addendum_2026-12-21_williams](addendum_2026-12-21_williams/README.md). `key.tsv`, its statuses and the counts above are not changed.
+
+- Image 263 is not a postscript. It opens Relation No. 30 (images 263-269, bare), and images 248R-253R are the same
+  relation with the decipherment of the time between the lines. All 55 groups of 263 stand on 248R in the same order.
+- The published Swedish and French values (WAINUT, Prabal Gupta, Viktor Kvant) were pooled and frozen, 333 groups, before images
+  264-269 were decoded: 607 of 814 cipher words exact against the gloss (74.6%). With values corrected from the gloss,
+  so not held out: 743 of 814 (91.3%).
+- The last paragraph (268R line 18 to 269 line 5, 48 groups) stands only in the bare copy. It reads from the frozen key's groups:
+  the Turkish version of the defensive alliance was finished the evening before, the Grand Vizier is to go through it that day,
+  and no answer has come from Russia.
+- 133 of the 141 values in Johansson's proposal are the values this gloss gives; see the README there for the rest.
+- [Swedish](addendum_2026-12-21_williams/reading_sv.md) · [English](addendum_2026-12-21_williams/translation_en.md) · [Key changes with places](addendum_2026-12-21_williams/key_changes.tsv)
