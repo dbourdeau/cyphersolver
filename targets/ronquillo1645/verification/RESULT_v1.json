@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "ronquillo1645 (#6184) blind holdout v1 (external K1 + FRIAS,C.28,D.1 witnesses)",
+ "measured_at": "2026-12-21T10:24:48Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "4ec1ca805bea3e0687eb314b95a378bc983cb5d7c34569812a407dd0ecf48190",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "28421064cd89d22256d445b9b1c96dba272ca070d82b9c6a66b78bf0115ee1e6",
+  "key_v1.tsv": "f163621d8e323394b12b95f88132356a6ee222603ff75b17596e02519481bb95",
+  "holdout_v1.txt": "78cd8786fa4e4838b9b1558f1a22fd1ffe9d5fbb56105d298bb6869152a82151",
+  "lexicon_es.txt": "5724b325f52ae839fab232f24ca355e8b898085c9769f2b5a478bf248c004635"
+ },
+ "git": {
+  "manifest_commit": "0c9f9b79ff504d25149c13ad2c88022535d09acf",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-21T10:23:54Z"
+  },
+  "head_at_measure": "0c9f9b79ff504d25149c13ad2c88022535d09acf"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 264,
+ "coverage": 0.7348,
+ "score": 0.1538,
+ "controls": {
+  "n": 9999,
+  "seed": 20261221,
+  "best": 0.0482,
+  "p95": 0.0144,
+  "mean": 0.002,
+  "sd": 0.0054,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 28.27,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.3,
+  "bar": 0.45
+ },
+ "verdict": "NOT VALIDATED"
+}
