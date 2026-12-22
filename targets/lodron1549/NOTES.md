@@ -34,12 +34,18 @@ The transcription of 5 November confused close shapes (barred and plain *a*, `zo
 
 ## Check of the first letter on the page (23 December 2026)
 
-The seven runs of 1r and 1v were read again by sign shape, from screenshots taken by hand by Brice Dudout; that reading was hashed before this folder's signs and key were opened. **80 of 81 signs are the same.** The other one settles the doubt in 1v:03: the blotted barred *a* has a dot under it, so it is a null, and the run gives *ferara*. The reader could see the glosses, which stand over the signs: the check bears on the shapes and is not a test of the key. Details in `captures_check/`. The second letter (cc. 4-6) is not checked.
+The seven runs of 1r and 1v were read again by sign shape, from screenshots taken by hand by Brice Dudout; that reading was hashed before this folder's signs and key were opened. **80 of 81 signs are the same.** The other one settles the doubt in 1v:03: the blotted barred *a* has a dot under it, so it is a null, and the run gives *ferara*. The reader could see the glosses, which stand over the signs: the check bears on the shapes and is not a test of the key. Details in `captures_check/`.
+
+## Check of the second letter on the page (23 December 2026)
+
+The 15 runs of 4r, 4v and 6r were read again in the same way, by an agent that had not seen this folder's signs or key. **128 of 132 signs are the same.** Two of the other four are plain dots which that reading left out and the screenshots show. One is a barred *h* that has no bar in 4r:13 (kept as `hs`, with a note). One is the word sign of 4v:10, struck through and blotted, now marked doubtful. The check also adds three nulls: `tar.` before 4r:05 and a dot in 4v:11 and 4v:14, so the letter has 135 signs. No letter value and no decrypted word changes. The same limits hold: the glosses were visible, and this is not a test of the key.
 
 ## Transcription doubts
 
 - a=. (1v:03, fourth sign) - read: blotted, with a dot under it; checked: screenshot of 23 December; settled as a null
 - L (1v:07, eleventh sign) - read: L, where *n* is expected in *inclinato*; checked: image, decode, second reading; kept as seen
+- hs (4r:13, first sign) - read: h without its bar; checked: screenshot of 23 December; kept as hs
+- fac? (4v:10) - read: *far* or *fac*, blotted under the stroke; checked: screenshot of 23 December; stays doubtful
 - t3, p+, Q, tor - each rests on one or two places
 
 ## Prior art (22 December 2026)
@@ -52,5 +58,5 @@ The seven runs of 1r and 1v were read again by sign shape, from screenshots take
 
 ## Remaining gaps
 
-- an independent transcription of the second letter, then a new test
+- a reading of the signs by a person, and a new test on another letter in this cipher
 - the clear text of the two letters
