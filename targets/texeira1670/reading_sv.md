@@ -18,7 +18,7 @@ Men iag seer af alla saker at hans [Excellentz] wil giöra mig wäsendet swårt.
 
 ## Notes on the holes
 
-- [Excellentz]: the last pair, 25, occurs once in the letter and has no fixed value.
+- [Excellentz]: the pairs 49 and 25 occur only in this word; x and z come from the sense, not from anything else in the letter.
 - [rader]: the writer put 43 (l) for 21 (e), radlr. [wid]: 43 (l) for 53 (w), lid. [hiälp]: 57 (ö) for 97 (p), hiälö.
 - [befordrat]: the cipher has befodrat, without the first r.
 - [maintinerat]: the second digit of the pair before the last is under an ink blot. [contractet]: a blot on the 8 of 85 (r).

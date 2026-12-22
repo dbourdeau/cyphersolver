@@ -14,11 +14,11 @@
    ],
    "rows": [
     {
-     "target": "**Unnamed servant of Queen Christina → a “dear brother” in Rome**, a Swedish letter mostly in a two-digit cipher, Riksarkivet, Stockholm, Azzolino collection, K 419, image R0003795_00291 (not a catalogue entry; contributed by Viktor Kvant, issue #1314, Zenodo 10.5281/zenodo.24869570; DECODE not searched)",
+     "target": "**Unnamed servant of Queen Christina → a “dear brother” in Rome**, a Swedish letter mostly in a two-digit cipher, Riksarkivet, Stockholm, Azzolino collection, K 419, image R0003795_00291 (not a catalogue entry; contributed by Viktor Kvant, issue #1314, Zenodo 10.5281/zenodo.24869570; no DECODE record found)",
      "date": "received 13 Aug 1670",
      "landed": "11 Dec 2026",
      "extent": "complete (176 of 184 cipher words, 95.7%)",
-     "result": "**Key recovered from ciphertext-only**: one two-digit number with an odd second digit for each letter, 25 values found by Viktor Kvant’s solver from the digits alone, under a plan fixed before the transcription. Statistical test pass (−3.27 per letter against −6.84 for random keys and −4.09 for the best key fitted to shuffled digits); no held-out test. The digits were checked here on the full-size scan. The writer says the Governor-General wants someone more obedient in the post, asks for the Queen’s written order to correspond with the brother, and reports that the King has given a lawman’s office to Erik Sparre. The rest of the volume was paged: no other cipher page. Open: eight words (blots, a deletion, the writer’s slips, one number seen once) and the names of the people. Checked by AI agents, not by a person.",
+     "result": "**Key recovered from ciphertext-only**: one two-digit number with an odd second digit for each letter, found by Viktor Kvant’s solver from the digits alone (25 numbers, two of them seen once), under a plan fixed before the transcription. Statistical test pass (−3.27 per letter against −6.84 for random keys and −4.09 for the best key fitted to shuffled digits); no held-out test. Viktor Kvant settled twelve doubtful words on the full-size scan (PR #2620) and seven were corrected here. The writer says the Governor-General wants someone in the post who depends on him alone, not on the Queen, asks for the Queen’s written order to correspond with the brother, and reports that the King has given a lawman’s office to Erik Sparre. The rest of the volume was paged: no other cipher page. Open: eight words (blots, a deletion, the writer’s slips, two numbers seen once, both in one word) and the names of the people. Checked by AI agents, not by a person.",
      "where": "[`targets/texeira1670/`](targets/texeira1670/) · [write-up](https://cyphersolver.com/texeira1670.html)"
     },
     {
@@ -2441,7 +2441,7 @@
      "date": "22 Nov 1540",
      "landed": "22 Dec 2026",
      "extent": "complete (19 of 20 cipher words, 95.0%)",
-     "result": "**Key recovered based on plaintext from external sources**: another letter of Campana in the same cipher (341, c. 21r, 14 Nov 1539) was matched with its clear copy of the time (c. 22r), with the glossed 351, c. 201v. The key gives a value for all 79 signs. Something is to be done at Mirandola; the prior of Rome has been in Bologna, the legate has had him at table four times, and he would say nothing. Open: the end of *prio[re]*, in the binding. Signs and key checked on the images by an AI agent, two extra figures corrected; graded A by an AI reviewer, not a person. No first-decipherment claim. The other three letters of the entry are in two other ciphers and in progress (`targets/delvezzo1539`, `targets/delvezzo1541`).",
+     "result": "**Key recovered based on plaintext from external sources**: another letter of Campana in the same cipher (341, c. 21r, 14 Nov 1539) was matched with its clear copy of the time (c. 22r), with the glossed 351, c. 201v. The key gives a value for all 79 signs. If Pagni's adversaries make any move against him, they will do it at Mirandola, and Pagni's \"friend\" will learn all that is done there. The prior of Rome has been in Bologna; the legate has had him at table four times and made much of him, and Campana could learn nothing more. Open: the end of *prio[re]*, in the binding. Signs and key checked on the images by an AI agent, two extra figures corrected; graded A by an AI reviewer, not a person. No first-decipherment claim. The other three letters of the entry are in two other ciphers and in progress (`targets/delvezzo1539`, `targets/delvezzo1541`).",
      "where": "[`targets/campana1540/`](targets/campana1540/) · [write-up](https://cyphersolver.com/campana1540.html)"
     },
     {
@@ -7369,7 +7369,7 @@
    ],
    "rows": [
     {
-     "target": "**“Ring” (probably José Y. Limantour, Mexico City) → Hugo Scherer Jr. (Paris; Marienbad)**, two telegrams in the private word code of the Scherer firm, CEHM-Carso, CDLIV.2a.1905.9.44 (catalogue 10827, removed, and 10826, kept; contributed by Vincent Johansson, issue #2975; not on DECODE)",
+     "target": "**“Ring” (probably José Y. Limantour) → Hugo Scherer Jr., Paris, and an unsigned telegram to Scherer in Marienbad**, both in the private word code of the Scherer firm, CEHM-Carso, CDLIV.2a.1905.9.44 (catalogue 10827, removed, and 10826, kept; contributed by Vincent Johansson, issue #2975; not on DECODE)",
      "date": "about 30 Oct 1905 (10827); undated, 1905 (10826)",
      "landed": "22 Dec 2026",
      "extent": "partial (10827: 14 of 14 code words; 10826: 6 of 15, decoded, not read)",

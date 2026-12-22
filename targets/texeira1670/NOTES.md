@@ -84,7 +84,7 @@ The repository: no catalogue entry, lead or target for R0003795 or K 419 image 2
 The Riksarkivet papers sweep of November 2026 (`research/sweep_2026-11-11_riksarkivet_papers/README.md`) paged K 419 on
 images 2-228 only and found them clear; image 291 was not reached. Catalogue entry 1172 (Texeira's partly ciphered
 letters of 1672 in Montpellier H 258) is another affair. His print search was not re-run: archive.org, where his OCR
-texts are, is refused by this session's network. DECODE (login), Tomokiyo and Lasry not searched here.
+texts are, is refused by this session's network. Tomokiyo and Lasry not searched here. DECODE searched on 22 Dec 2026: the summary list of all 10,106 records, and the full record of each of the 230 from Swedish holdings, for Azzolino, Texeira, Christina, K 419, R0003795 and the years 1669-1670. Only key sheets came up (R4300, a key sheet with Christina as sender); no record of this letter.
 
 ## 17 Dec 2026 full-resolution image re-read (2,528 px scan `R0003795_00291.jpg`)
 
@@ -145,17 +145,21 @@ corrected digits are in the notes of `reading.txt`.
   21 pairs, and Christina's Italian table of 1672 (`delmonte1672`) on 1 of 18. Bildt's *cifra piccola* has nulls and Italian syllables, by the
   contributor's print check, so it is another kind of key; it was not compared pair by pair.
 - **Print.** Web searches for the letter, Texeira, the Governor-General and Sparre found nothing. The HCPortal AI register has no such
-  item. Nygren's inventory (1923) and *Handlingar rörande Skandinaviens historia* were not seen, and DECODE was not searched.
+  item. Nygren's inventory (1923) and *Handlingar rörande Skandinaviens historia* were not seen; for DECODE see Prior art (searched 22 Dec 2026, no record).
 - **Class.** Over the 95% bar, with no gap left that work on this page or volume could close: read. The people stay unidentified; that is a
   question about the letter, not a hole in the text.
 - **Image rights.** The IIIF manifest of R0003795 carries the Public Domain Mark, as for `orlyk1713` and `marinus1641`, so a crop is on the page.
+
+Close call (claims review, 22 Dec 2026): in 25.3 *ifrån* the ninth digit is overwritten; a tail below the ink shows 7, an arc above it looks like a 6
+(61 would give *ifråt*). Kept as read. As a hole the count is 175 of 184, 95.1%. All digits of 10.6 *saker* are visible on the full-size scan, so
+the brackets in the entry of 11 Dec no longer apply.
 
 ## Remaining gaps
 
 - 2 words under blots or a deletion: `24.2` (six digits struck out by the writer) and `19.1` *maintinerat* (one digit under a blot) - blocker: illegible; checked on the full-size scan.
 - `28.1` *contractet* (a blot on the 8 of 85) - blocker: illegible; checked on the full-size scan.
 - 4 words the writer misspelled in cipher: `12.2` *radlr* for *rader*, `20.5` *lid* for *wid*, `24.8` *befodrat* for *befordrat*, `27.4` *hiälö* for *hiälp* - blocker: too-short; the digits are clear, and there is no second copy to correct them from.
-- `10.9` *excellentu*: pair 25 occurs once - blocker: too-short; no other page of the volume uses the table.
+- `10.9` *excellentu*: pairs 49 and 25 occur only here - blocker: too-short; no other page of the volume uses the table.
 
 ## Open questions
 
@@ -172,7 +176,7 @@ corrected digits are in the notes of `reading.txt`.
 - [x] clear-pages: no page of the volume is a clear copy or decipherment; the clear opening of the same page is not one.
 - [x] known-keys: 532 number keys of the repository compared, best 5 of 21 pairs; `delmonte1672` 1 of 18.
 - [x] print: the contributor's search (Arckenholtz I-IV, Bildt 1899 and 1906) and web searches of 22 Dec 2026: nothing. Nygren 1923 is on paper only.
-- [x] key-rebuild: 24 of 25 pairs fixed; 25 occurs once.
+- [x] key-rebuild: 23 of 25 pairs fixed; 49 (x) and 25 occur once each, both in *Excellentz* (10.9).
 - [x] retry: the scan re-read on 17, 21 and 22 Dec 2026.
 
 ## Transcription doubts
@@ -199,4 +203,6 @@ The other unsure chains are listed in `reading.txt`. They were compared with the
 Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the blind key, the null tests, the
 word test and the print search. The replay, the two image corrections, the word division and count, the summary and the
 statistics were made here (Claude, AI agent, for the maintainer, 11 Dec 2026).
-The checks of 17, 21 and 22 Dec 2026 were made by AI agents for the maintainer; no person has checked the reading against the scan.
+PR #2620 (17 Dec 2026), which settled twelve chains on the full-size scan (166 to 178), is Viktor Kvant's own. Nineteen words now read differ from
+his deposited text: those twelve, and seven corrected here (*iag*, *saker*, *giöra*, *hwad*, *pwncten* 15.4, *ifrån*, *tiänare*). The key is his, unchanged.
+The reviews of 21 and 22 Dec 2026 were made by AI agents for the maintainer; no person has checked the reading against the scan.

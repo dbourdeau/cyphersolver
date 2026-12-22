@@ -18,7 +18,7 @@ One catalogue entry, three ciphers. Issue #3013 covers four letters in three key
 
 ## Key
 
-`key.tsv`: letters with one to four signs (vowels most), 6q = *che*, a cursive a = *zz*. It is not taken from this letter. It comes from
+`key.tsv`: letters with one to five signs (vowels most), 6q = *che*, a cursive a = *zz*. It is not taken from this letter. It comes from
 - MdP 341 c. 21r, Campana's letter of 14 November 1539 in the same cipher, against c. 22r, the same letter written out in clear at the time;
 - MdP 351 c. 201v, Campana, Bologna, 16 May, with the decipherment written between the lines.
 
@@ -43,9 +43,12 @@ Statistical test (`python docs/_validate.py campana1540`): too short for a verdi
 
 ## What it says
 
-Something is to be done at Mirandola, and an unnamed man is about to learn all of it. The prior of Rome has been in Bologna; the legate has
-had him at table four times, and Campana made much of him but could get nothing more out of him. The leaf does not name the prior or the
-legate, and they were not identified here.
+If Pagni's adversaries make any move against him, they will do it at Mirandola, and Pagni's "friend" will learn all that is done there. The prior of Rome has been in Bologna; the legate has had him at table four times and made much of him, and Campana could learn nothing more. The leaf gives no names for
+the prior or the legate; the "friend" is only *l'amico di V.S.*, and the matter is put as a lawsuit (*la lite*), which may be cover language.
+None of them was identified here.
+
+The clear text was checked on the images after the cipher signs, on 22 Dec 2026, and two words of the submission were corrected: *ha facto* (not *ho*:
+the word ends in the open a of "non ha" on the same page) and *intender* (not *retrar*: 341 c. 21r has the same abbreviation, written out as *intenderete* on c. 22r).
 
 ## Transcription doubts
 
@@ -53,11 +56,11 @@ legate, and they were not identified here.
 - 3 36 (r1, *Mirandola*) - read: a n; checked: image, decode; the figures run together as 38 3 36
 - 3 (r2, *farà*) - read: a; checked: image, decode; the contributor had 33
 - 3 (v2, *legato*) - read: a; checked: image, decode; the contributor had 33
-- u and a cut stroke (v1, *prio…*) - read: o, then nothing; checked: image, decode; the rest is in the binding, and the word is a hole
+- u and a cut stroke (v1, *prio…*) - read: o, then a cut figure that looks like 3 (38 = r would fit *prior*), not counted; checked: image, decode; the rest is in the binding, and the word is a hole
 
 ## Prior art
 
-Catalogue vetting of 6 Nov 2026: DECODE, Tomokiyo's Cryptiana, Lasry's list, the printed inventory (Carteggio universale di Cosimo I, vol. I, "Parzialmente in cifra"), Desjardins III and web searches gave no decipherment. On 22 Dec 2026 the HCPortal AI register (local copy) has no entry for these writers or volumes, and one more web search found nothing. DECODE was not searched again. No claim of a first decipherment is made.
+Catalogue vetting of 6 Nov 2026: DECODE, Tomokiyo's Cryptiana, Lasry's list, the printed inventory (Carteggio universale di Cosimo I, vol. I, "Parzialmente in cifra"), Desjardins III and web searches gave no decipherment. On 22 Dec 2026 the HCPortal AI register (local copy) has no entry for these writers or volumes, and one more web search found nothing. DECODE was not searched again. It holds key tables from the volume of Cosimo I's keys, 1536-1573 (ASFi_SIVol3; those of 1539-1546 are R6011-R6027, R6321 and R6712); whether Campana's key is among them has not been checked, and the contributor is going through them (issue #3013). No claim of a first decipherment is made.
 
 ## Remaining gaps
 - the end of *prio[re]* (c. 597v) - blocker: needs-physical-access; the word runs into the binding, and the image is the largest the archive offers. *Il … di Roma* fits *priore*
@@ -65,7 +68,7 @@ Catalogue vetting of 6 Nov 2026: DECODE, Tomokiyo's Cryptiana, Lasry's list, the
 ## Escalation
 - [x] siblings: 341 c. 21r with its clear copy c. 22r, and 351 c. 201v, give the whole key
 - [x] clear-pages: cc. 596 and 598 are other clear letters (catalogue vetting, 6 Nov 2026); no decipherment
-- [x] known-keys: the key of 341 c. 21r applies unchanged
+- [x] known-keys: the key of 341 c. 21r applies unchanged; the DECODE key tables of 1539-1546 were not compared (see Prior art)
 - [x] print: inventory, Desjardins III, Tomokiyo, Lasry, HCPortal register: nothing
 - [n/a] key-rebuild: every sign has a value
 - [x] retry: the two passages were read again on the image, 22 Dec 2026

@@ -106,7 +106,7 @@
    "technique": [
     "plaintext matching"
    ],
-   "what": "26 values taken by the contributor from the decipherment of the time between the lines of MdP 358 c. 319r; 75 of 84 figures decode.",
+   "what": "27 values taken by the contributor from the decipherment of the time between the lines of MdP 358 c. 319r; 75 of 84 figures decode.",
    "result": "worked"
   },
   {
@@ -136,7 +136,7 @@
   {
    "date": "2026-12-22",
    "kind": "verification",
-   "what": "All 84 figures read from the image before looking at the contributor's text: no difference. The 26 values seen in place on 358 c. 319r.",
+   "what": "All 84 figures read from the image before looking at the contributor's text: no difference. The values of 358 c. 319r seen in place (26 ticked off; the key has 27).",
    "result": "worked"
   },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 81 tokens, 27 types, it-cinquecento order 4: reading -2.238 per letter; Verdict: too short.", "result": "partial"}
@@ -145,7 +145,7 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
-  "method_basis": "26 values come from the decipherment of the time on another letter to the same person (358 c. 319r); four more from a key table (DECODE R6020).",
+  "method_basis": "27 values come from the decipherment of the time on another letter to the same person (358 c. 319r); four more from a key table (DECODE R6020).",
   "key_evidence": "No value is taken from this letter; 75 of 84 figures decode with the values of 358 c. 319r alone.",
   "contribution": [
    "transcription",

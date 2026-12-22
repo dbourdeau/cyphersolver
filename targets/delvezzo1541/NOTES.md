@@ -18,7 +18,7 @@ One catalogue entry, three ciphers. Issue #3013 covers four letters in three key
 
 `key.tsv`, two sources:
 
-- **MdP 358 c. 319r**, del Vezzo to Campana, 28 September 1542, with the decipherment of the time between the lines: 26 values. They give 75 of the 84 figures.
+- **MdP 358 c. 319r**, del Vezzo to Campana, 28 September 1542, with the decipherment of the time between the lines: 27 values. They give 75 of the 84 figures.
 - **DECODE R6020** (ASFi_SIVol3_25), a key table in the ASF volume of Cosimo I's keys, 1536-1573: it has the same values and adds four, 11 = u, 15 = a, 16 = g, 24 = e. These four are marked "R6020 only" in the key file. The contributor saw the table by permission of the DECODE team. The maintainers have not seen it.
 
 **No image of R6020 is held here, and none may be published, described as available or sent on.** By the contributor's account, the DECODE team said that its images are for research only.
@@ -35,7 +35,7 @@ because *dela* is written with 15. Eight holes: *[adunatione]* (13), *[frumento]
 ## Check on the image (22 Dec 2026)
 
 An AI agent read all the figures from the image first and compared them with the contributor's text afterwards: all 84 agree. The last figure of w07 is a blotted oval with a tail, as the contributor says.
-All 26 values of 358 c. 319r were seen in place under their glosses.
+The values of 358 c. 319r were seen (26 ticked off; the key has 27) in place under their glosses.
 
 The contributor's shuffle test was rerun in the review with another Italian word list (89,239 forms): the key gives 12 words, and the best of 1,000 shuffled keys gives 8.
 
@@ -44,6 +44,8 @@ The contributor's shuffle test was rerun in the review with another Italian word
 - last figure of w07 - read: not read; checked: image, decode; 0 written over 9, or 9; 30 would give *al re*
 - 42 43 (w12) - read: 42 43; checked: image, decode; the 4 has a loop at the left that can look like a 2
 - 30 (end of w03) - read: 30; checked: image, decode; the sense wants an o (*frumento*), so probably the writer's slip
+
+The clear text around the cipher is the contributor's; only the cipher signs were compared throughout.
 
 ## Prior art
 

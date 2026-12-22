@@ -50,8 +50,8 @@ here it is 94 of 137.
 ## Check on the images (22 Dec 2026)
 
 An AI agent read the signs from the image first and compared them with the contributor's text afterwards. L4 agrees sign by sign, except that the last sign
-of *Cibo* is h, not 6 (both = o). In L1 every group that is not under the show-through agrees in its reading. Three signs differ, none changing
-a word: r10 38 g (not t), r16 t 15 (not f 15, so *il vero*, not *el vero*), r21 10 t (not 10 d). The clear word after 83 in r05 is *stava*, not *stima*.
+of *Cibo* is h, not 6 (both = o). In L1 every group that is not under the show-through agrees in its reading. Three signs differ; one changes
+a word form and none the count: r10 38 g (not t), r16 t 15 (not f 15, so *il vero*, not *el vero*), r21 10 t (not 10 d). The clear word after 83 in r05 is *stava*, not *stima*.
 
 **The show-through of L1.** The verso image was mirrored and fitted onto the recto, so that ink of the two sides could be shown in two colours. That gave:
 
@@ -75,6 +75,8 @@ Statistical test (`python docs/_validate.py delvezzo1539`, codes left out): pass
 - sign after 4 (L4, *morte*) - read: not read; checked: image, decode; under a stain, 40 would give *morte*
 - g in *cardinale* (L4) - read: i; checked: image, decode; faint
 - Ll (L1 r27) - read: Ll; checked: image; the first letter is not clear, the sense wants the king
+
+The clear text around the cipher is the contributor's; only the cipher signs were compared throughout.
 
 ## Prior art
 
