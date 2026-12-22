@@ -1,31 +1,53 @@
 code	plain	confidence	evidence
-1	s	medium	DLI.2.333.1 'aprehendasele' / context
-2	e	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-4	i	high	DLI.2.285.1 'mi aprobacion'
-5	l	medium	DLI.2.333.1 'aprehenderlo' (5.35 = l-o); note conflict with 4.38.39.3.30.31.5.28.6
-7	a	high	DLI.2.285.1 'lleva', 'mi aprobacion'
-10	i	high	DLI.2.285.1 'mi aprobacion'
-11	e	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'aprehendasele'
-14	a	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'aprehendasele'
-15	o	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'
-16	o	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'
-17	e	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele'
-23	a	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-28	d	high	DLI.2.285.1 'Correspondencia'
-30	r	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehenderlo'
-31	m	high	DLI.2.285.1 'mi aprobacion'
-35	o	medium	DLI.2.333.1 'aprehenderlo'
-38	n	high	DLI.2.285.1 'Correspondencia'
-50	b	high	DLI.2.285.1 'mi aprobacion'
-53	v	high	DLI.2.285.1 'lleva'
-55	c	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'
-61	n	high	DLI.2.285.1 'mi aprobacion'
-62	l	high	DLI.2.285.1 'lleva'
-63	r	high	DLI.2.285.1 'Correspondencia'
-64	d	high	DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-67	l	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'aprehendasele'
-68	h	high	DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-73	n	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-74	s	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele'
-81	p	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'; DLI.2.333.1 'aprehendasele', 'aprehenderlo'
-82	r	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'aprehendasele', 'aprehenderlo'
+1	u	high	DLI.2.333.1 'prueba' (R1), 'efectuarlo' (R8); corrects prior medium 's'
+2	e	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'prueba' (R1), 'aprehendasele' (R2), 'le' (R3), 'aprehender' (R7), 'efectuarlo' (R8)
+3	o	high	DLI.2.333.1 'informado' (R4)
+4	i	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'informado' (R4)
+5	a	high	DLI.2.333.1 'dan' (R1), 'a' & 'capital' (R3), 'informado' (R4), 'al' (R7), 'efectuarlo' & 'reserva' (R8) (6x across 5 runs); corrects prior medium 'l'
+6	o	high	DLI.2.333.1 'informado' (R4), 'efectuarlo' (R8) (2 runs)
+7	a	high	DLI.2.285.1 'lleva', 'mi aprobacion'; DLI.2.333.1 'alguna' (R1), 'esta' (R3), 'esactitud' (R5), 'la' (R8)
+8	e	high	DLI.2.333.1 'esta' (R3), 'esactitud' (R5), 'debida' (R8) (3 runs)
+9	u	high	DLI.2.333.1 'alguna' (R1)
+10	i	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'capital' (R3), 'esactitud' (R5), 'debida' (R8)
+11	e	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'aprehendasele' (R2), 'aprehender' (R7)
+12	i	high	DLI.2.333.1 'meritos' (R6)
+13	u	high	DLI.2.333.1 'esactitud' (R5)
+14	a	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'alguna' (R1), 'aprehendasele' (R2), 'capital' (R3), 'hay' (R6), 'debida' (R8)
+15	o	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'; DLI.2.333.1 'meritos' (R6), 'con' (R8)
+16	o	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion' (not attested in DLI.2.333.1)
+17	e	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele' (R2), 'meritos' (R6), 'aprehender' (R7), 'reserva' (R8)
+18	a	high	DLI.2.333.1 'prueba' (R1)
+22	e	high	DLI.2.333.1 'efectuarlo' & 'reserva' (R8) (2x in R8)
+23	a	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele' (R2), 'aprehender' (R7)
+27	b	high	DLI.2.333.1 'prueba' (R1)
+28	d	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'dan' (R1), 'informado' (R4)
+30	r	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'prueba' (R1), 'informado' (R4), 'aprehender' (R7), 'efectuarlo' (R8)
+31	m	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'informado' (R4)
+34	c	high	DLI.2.333.1 'capital' (R3), 'efectuarlo' (R8) (2 runs)
+35	l	high	DLI.2.333.1 'le' & 'capital' (R3), 'al' (R7), 'efectuarlo' (R8) (4x across 3 runs); corrects prior medium 'o'
+38	n	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'dan' (R1), 'informado' (R4)
+39	f	high	DLI.2.333.1 'informado' (R4), 'efectuarlo' (R8) (2 runs)
+41	t	high	DLI.2.333.1 'capital' (R3), 'efectuarlo' (R8) (2 runs)
+42	p	high	DLI.2.333.1 'prueba' (R1)
+45	h	high	DLI.2.333.1 'hay' (R6)
+47	d	high	DLI.2.333.1 'debida' (R8) (2x in R8)
+50	b	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'debida' (R8)
+51	g	high	DLI.2.333.1 'alguna' (R1)
+52	s	high	DLI.2.333.1 'esta' (R3), 'esactitud' (R5) (2 runs)
+53	v	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'reserva' (R8)
+55	c	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'; DLI.2.333.1 'esactitud' (R5), 'con' (R8)
+57	p	high	DLI.2.333.1 'capital' (R3)
+59	t	high	DLI.2.333.1 'esta' (R3), 'esactitud' (R5) (2 runs)
+61	n	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'alguna' (R1)
+62	l	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'alguna' (R1), 'la' (R8)
+63	r	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'reserva' (R8) (2x)
+64	d	high	DLI.2.333.1 'aprehendasele' (R2), 'esactitud' (R5), 'aprehender' (R7) (3 runs)
+67	l	high	DLI.2.285.1 'lleva'; DLI.2.333.1 'aprehendasele' (R2)
+68	h	high	DLI.2.333.1 'aprehendasele' (R2), 'aprehender' (R7)
+73	n	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele' (R2), 'aprehender' (R7), 'con' (R8)
+74	s	high	DLI.2.285.1 'Correspondencia'; DLI.2.333.1 'aprehendasele' (R2), 'meritos' (R6), 'reserva' (R8)
+77	t	high	DLI.2.333.1 'esactitud' (R5), 'meritos' (R6) (2 runs)
+79	m	high	DLI.2.333.1 'meritos' (R6)
+81	p	high	DLI.2.285.1 'Correspondencia', 'mi aprobacion'; DLI.2.333.1 'aprehendasele' (R2), 'aprehender' (R7)
+82	r	high	DLI.2.285.1 'mi aprobacion'; DLI.2.333.1 'aprehendasele' (R2), 'meritos' (R6), 'aprehender' (R7)
+86	y	high	DLI.2.333.1 'hay' (R6)
