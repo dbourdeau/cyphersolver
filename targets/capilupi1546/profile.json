@@ -6,7 +6,7 @@
   {
    "id": "img-02r",
    "read": "read in part",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 02r (labels follow the order of the Lodovico images of cc. 80a-80h; the carta for each label is still to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 02r (labels follow the order of the Lodovico images of cc. 80a-80h; the folio number of this page has not been seen)",
    "date": "17 May, year not on the docket ('Capilupo da Civitavecchia 17 mayo'); 1546 by the catalogue, 1545 by the content (to check)",
    "year": 1546,
    "country": "Italy",
@@ -40,7 +40,7 @@
   {
    "id": "img-03r",
    "read": "not read",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 03r (carta to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 03r (folio 107, in pencil 80b)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546' (year to check, see NOTES)",
    "year": 1546,
    "country": "Italy",
@@ -74,7 +74,7 @@
   {
    "id": "img-04r",
    "read": "read",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 04r (carta to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 04r (folio 108)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546'; content points to 1545 (to check)",
    "year": 1546,
    "country": "Italy",
@@ -108,7 +108,7 @@
   {
    "id": "img-05r-05v",
    "read": "read in part",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; images 05r and 05v (one continuous passage; cartae to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; images 05r and 05v (one continuous passage; folio 109)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546'; content points to 1545 (to check)",
    "year": 1546,
    "country": "Italy",
@@ -142,7 +142,7 @@
   {
    "id": "img-06r-07r",
    "read": "read in part",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; images 06r, 06v and 07r (cartae to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; images 06r, 06v and 07r (folios 110 and 111)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546'; content points to 1545 (to check)",
    "year": 1546,
    "country": "Italy",
@@ -176,7 +176,7 @@
   {
    "id": "img-09r",
    "read": "not read",
-   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 09r (carta to be checked)",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lettera C, Capilupi Ippolito, sfasc. I, cc. 80a-80h; image 09r (folio 112)",
    "date": "10 May, docket 'di Roma alli 10 di maggio', received '7 giugno 1546' (year to check)",
    "year": 1546,
    "country": "Italy",
@@ -472,6 +472,15 @@
    ],
    "what": "Blind second reading of system Y folios 04r-07r by two AI readers (Claude Opus 5.6, for Brice Dudout), rule hashed before the readers were started, key unchanged: 23 digits recoded, 18 holes closed, 3 opened, 635 -> 650 of 692 sure words. Three further digits (fece, più, che) not applied because sign sheets C and R answered otherwise. Agreement with the published digits 99.2 % for each reader.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "System Y folios 02r-07r read again by digit shape from screenshots of the pages taken by hand by Brice Dudout; protocol and readings hashed before our signs were opened; each difference put to a blind arbiter (AI agents, Claude Opus 5.6). 4,359 of 4,372 signs the same; three places change (05r lines 3 and 16, 02r line 8), key unchanged: 650 -> 652 of 692 sure words. Side result: the transcription of 03r (system X) writes two different signs as 7.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -532,9 +541,9 @@
     "detail": "122 of 128 sure (95.3 %), read in part by rule; not blocked from outside, not re-checked on the image on 14 Dec 2026"
    },
    {
-    "item": "05r under the read bar (133 of 148 sure, 89.9 %)",
+    "item": "05r under the read bar (135 of 148 sure, 91.2 %)",
     "blocker": "illegible",
-    "detail": "read again blind on 22 Dec 2026; 9 probable, 5 restored and 1 unresolved words left. On fece and più the blind readers and the sign sheets of 18 Nov contradict each other"
+    "detail": "read again blind on 22 Dec and on screenshots on 23 Dec 2026; 7 probable, 5 restored and 1 unresolved words left. On fece and più three blind readers see a 9, the sign sheets of 18 Nov a 7, the arbiter was unsure"
    },
    {
     "item": "the key on capilupi1545 c. 48 and c. 49r",
@@ -547,9 +556,9 @@
     "detail": "the docket of the second letter reads received 7 June 1546, but the content (Orleans marriage still pending; Charles of Orleans died 9 Sept 1545) points to 1545. Docket reading and year to check"
    },
    {
-    "item": "carta for each image label",
-    "blocker": "needs-physical-access",
-    "detail": "labels 01-09 follow the order of the Lodovico images of cc. 80a-80h; the mapping to the cartae has not been checked"
+    "item": "pencil carta letters 80a, 80c, 80e-80h",
+    "blocker": "workable",
+    "detail": "folio numbers seen on 23 Dec 2026: 03r 107, 04r 108, 05r 109, 06r 110, 07r 111, 09r 112; in pencil 80b on 03r, 80d on 05r"
    },
    {
     "item": "catalogue 2188 (cc. 44-47): 8 unsettled cells, 14 restored words, a human check",
@@ -557,10 +566,10 @@
     "detail": "194 of 211 cipher words sure (91.9 %); Estense images online"
    }
   ],
-  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 650 of 692 words sure (93.9 %) since the blind second reading of 22 Dec 2026; 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) not attacked. Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
-  "fraction_read": 0.939,
+  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 652 of 692 words sure (94.2 %) since the check on screenshots of 23 Dec 2026; 650 after the blind second reading of 22 Dec, 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) not attacked. Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
+  "fraction_read": 0.942,
   "fraction_read_method": "measured",
-  "fraction_read_source": "22 Dec 2026, after the blind second reading of 04r-07r (second_reading_2212/): dudout/reading.md, system Y folios only, 692 words, 650 sure = 93.9 % strict; 28 probable, 10 restored and 4 unresolved are holes. Before: 635 = 91.8 %. System X (03r, 09r) not attacked and not counted.",
+  "fraction_read_source": "23 Dec 2026, after the check on screenshots (captures_check/): dudout/reading.md, system Y folios only, 692 words, 652 sure = 94.2 % strict; 26 probable, 10 restored and 4 unresolved are holes. Before: 650 = 93.9 % (blind second reading of 22 Dec), 635 = 91.8 %. System X (03r, 09r) not attacked and not counted.",
   "key_file": "dudout/key.txt",
   "texts": [
    {
@@ -616,13 +625,13 @@
     "translation": "dudout/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.899,
+    "read_share": 0.911,
     "summary": "Juan de Vega still thinks Ferrante should not come to Rome: the Pope would use the visit with the French, and a rumour might spread that the Emperor means to give Siena, as at Juan de Luna's visit. If Ferrante comes on his own business the Emperor will not rebuke him but would rather he stayed away.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
-     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review. 05r alone 93.9 %, with 05v 94.3 %: under the 95 % bar, read in part Integration check 13 Nov 2026: strict share (sure only) 138/158 = 87.3 %; the contributor's sure + probable figure was 94.3 %. Since the blind second reading of 22 Dec 2026: 142/158 sure."
+     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review. 05r alone 93.9 %, with 05v 94.3 %: under the 95 % bar, read in part Integration check 13 Nov 2026: strict share (sure only) 138/158 = 87.3 %; the contributor's sure + probable figure was 94.3 %. Since the blind second reading of 22 Dec 2026: 142/158 sure. Since the check on screenshots of 23 Dec 2026: 144/158 sure."
     }
    },
    {
