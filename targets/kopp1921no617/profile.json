@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "target": "kopp1921no617",
+  "title": "Kopp to Chicherin for Litvinov, MARS dispatch 617, Berlin to Moscow, 7 July 1921 (catalogue 11195)",
+  "documents": [
+    {
+      "id": "kopp-617",
+      "shelfmark": "CAW-WBH I.301.8.660 part 1, PDF p. 95 (pencil folio 94), Funkspruch 617",
+      "date": "7 Jul 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "unknown",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the sheet or found elsewhere."
+      },
+      "length": {
+        "tokens": 135,
+        "distinct": 130,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Wayback Machine copy of the WBH PDF, embedded page image",
+        "image_quality": "good",
+        "notes": "Handwritten intercept; eleven groups with an overwritten or doubtful digit, listed in NOTES.md."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "undetermined"
+    ],
+    "summary": "Five-figure groups of the shape AA B CC: AA 01-38, B one of 1 2 3 5 8, CC 01-28 and mostly 01-06; neighbouring groups have neighbouring AA. Taken as a position-lookup key (line, variant, place) named MARS; unit of a group unknown. No value of any group is known.",
+    "symbol_kind": "digits",
+    "distinct_symbols": "unknown",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": "unknown"
+    },
+    "nomenclator": {
+      "present": "unknown"
+    },
+    "nulls": {
+      "present": "unknown"
+    },
+    "key_order": "unknown",
+    "word_division": "unknown",
+    "doubled_letters": "unknown",
+    "sibling_key": "unknown"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "where": "No reading found in the catalogue vetting sources or by web search on 21 Dec 2026",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Named the target.",
+    "tools": [
+      "pdfimages",
+      "field statistics with shuffled controls",
+      "synthetic matched control"
+    ],
+    "models": [
+      "claude-fable-5-2"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-21",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "access",
+      "what": "Fetched the WBH PDF from the Wayback Machine and extracted the image of p. 95.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "literature search",
+      "what": "Repository targets and catalogue, and two web searches on number, date, correspondents and key name: no reading of no. 617 and no MARS key material.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Transcribed heading and 135 groups by eye; the total agrees with the service count of 153 words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "statistics",
+      "technique": [
+        "repeat/pattern analysis",
+        "statistical test"
+      ],
+      "what": "Field ranges, repeats and serial locality of the AA field against 2,000 shuffles: 126 of 131 shaped groups distinct, AA step 7.38 against 12.29.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "statistical test"
+      ],
+      "what": "Letter as a linear function of the three fields modulo 26-40: best IC 0.0485 against up to 0.0509 on shuffled controls.",
+      "result": "ruled out"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "hypothesis",
+      "technique": [
+        "key-structure hypothesis",
+        "statistical test"
+      ],
+      "what": "Synthetic line/variant/place grid enciphered at the same length: reuse count matches (126 of 131), place distribution does not (0.36 against 0.76 in places 01-06).",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "method": "not solved",
+    "method_basis": "One 135-group message in a position-lookup system with 126 of 131 groups distinct; no key text, crib or second message found.",
+    "contribution": [
+      "transcription"
+    ],
+    "class": "not read",
+    "fraction_read": 0,
+    "key": "none",
+    "verification": [],
+    "notes": "Blocked on the MARS key text or more traffic in the same key. Catalogue 6521, 6286 and 6355 show the same group shape under other key names.",
+    "credits": []
+  }
+}
