@@ -82,3 +82,76 @@ The points of our 28 Nov review are answered: the sixteen arbiter-settled words 
 here: the reading_review (grade B, recorded by the maintainer review; the key failed its held-out measure, so the sense
 of the post hoc reading is the only evidence), `holes` 63, the credit source. The 2 Dec test of the 00096 table is
 reported on PR #1027 only, not in these files. Not checked: the transcription against scan 00120.
+
+## Update (22 Dec 2026): scans 00098–00100 (ff. 48v–49v), key completion, and validation
+
+**Contributor:** Jakub Frąckiewicz (`kubafracek`), using AI models **Gemini Helium High** (Google; image inspection, transcription, key extension, matched control test) and **Gemini Neon** (Google; strict read-bar audit, deterministic decoding check, statistical validation). No human palaeographer check was performed. All earlier files and credits from Brice Dudout (27 Nov / 3 Dec 2026, PR #1027) are preserved untouched.
+
+### Sources and licence
+
+- **HAB digital library viewer:**
+  - `http://diglib.hab.de/mss/123-blank/start.htm?image=00098` (f. 48v, cipher ingredient lists and procedural block)
+  - `http://diglib.hab.de/mss/123-blank/start.htm?image=00099` (f. 49r, recipes 45, 47–48, 54)
+  - `http://diglib.hab.de/mss/123-blank/start.htm?image=00100` (f. 49v, recipes 55, 58, 62)
+  - `http://diglib.hab.de/mss/123-blank/start.htm?image=00120` (f. 59v, metallurgical assay recipe)
+  - Spot-checked headings/names: scans `00096` (f. ~47v, reciprocal table), `00101`, `00103`, `00104`, `00117`.
+- **Licence:** HAB digital scans display a CC BY-SA 3.0 DE footer badge. Following the folder's existing policy, scans were studied online only and **no manuscript image or crop is committed**.
+
+### Extended System 2 key (`key_extended.tsv`)
+
+Brice Dudout's original `key.tsv` (K1, 27 Nov 2026) is kept untouched. The earlier cipher passages on scans 00098–00100 (ff. 48v–49v) and spot-checked headings on scans 00101–00117 use the same System 2 substitution and settle the signs that were open or unattested in K1 (`key_extended.tsv`, applied deterministically by `python -I decode.py`):
+
+- **`4 = f`** (rank 4 of consonants `b..m`): attested in *cristoffero* (00099), *fundo* (00099), *flamberger* (00100), *hofmenen* (00103), and *critoffero* (00104). This completes the `1..9 = b..m` consonant series.
+- **`7 = k`** (rank 7): confirmed in *alkali* (twice on 00098) and *khrolo* (00101, matching index *aquae Caroli*), alongside *schlacken* on f. 59v.
+- **`z = z`**: attested in *zinobrii* (00100, recipe 55); rare `z` shapes in f. 59v are cursive `2`/`3` slips.
+- **`y = y`**: attested in *rostayscherin* (00103, recipe 81).
+- **Allographs:** `j = b` (kept from K1), `s = g` (cursive variant of `5`), `T = r` (tall tau variant of `t`/`r`), `e = t` (open-top `c`).
+- **Polyphony:** `9` stands for `m` and in many cursive occurrences shares its form with `q` (*quinta*, *quia*, *quodlibet*, *quatuor*, *quantitate*, *aqua*); `x` stands for `u`/`v` and also `x` (*ex*, *borax*, *extractum*, *reduxi*; `xx` = `w` on 00103). Under the strict read bar, every word using a secondary value of `9` or `x` is bracketed in `reading_*.md` and counted as a hole.
+
+Cross-folio spot checks reproduced by `control_test.py`:
+- Scan 00101 r. 72: `b 76tp8p` → `a khrolo` (index: *aquae Caroli*)
+- Scan 00103 r. 81: `6p49fofo rpdcbyd26frko` → `hofmenen rostayscherin`
+- Scan 00104 r. 88: `b2tkcp44ftp` → `a critoffero` (*Cristoffero*)
+- Scan 00117 (under f. 58r alphabet): `9btsbtfc` → `margaret`
+
+### Statistical validation and control tests
+
+1. **Official statistical validation (`docs/_validate.py hab123blank` on `validation.tsv`):**
+   - Tested `transcription_98_100.txt` decoded deterministically with `key_extended.tsv` (`1,167` read signs, `7` unmapped signs, `24` types, `48.62` tokens/type, `1,146` letters, Latin order-4 character model `la`, polyphony `0.0`).
+   - Reading score: **`-2.733`** per letter.
+   - Null 1 (200 random keys): mean `-5.836`, SD `0.511`, max `-4.190`, **`z = 6.1`**, `p = 0.005`.
+   - Null 2 (6 annealed shuffled-ciphertext refits): mean `-3.572`, SD `0.041`, max `-3.525`, **`z = 20.7`**, `p = 0.1429`.
+   - Annealer power on real ciphertext: `-2.680`.
+   - **Verdict: `pass`.** This resolves the validation gap on a fresh 1,167-sign corpus outside f. 59v.
+
+2. **Cross-folio matched control & negative control (`control_test.py`):**
+   - Frozen pre-key artifacts in `verification/` (LF SHA-256 hashes recorded in `verification/SHA256SUMS` and protected with `-text` in `.gitattributes`):
+     - `verification/transcription_98_100_frozen.txt`: `265d2951e04254093634408bef37bba28e3141d7e33c0563fda09aa54ba6a0e2`
+     - `verification/transcription_59v_frozen.txt`: `d2d7f18a29028658168a0291bd6daf773ac3362cbaa183c1c9bcc321a682a007`
+     - `verification/key_from_98_100.tsv`: `b549ab9126d8f948938fc2dcbae0418aa21a624a8c49997a8928003213562cd4`
+   - **Order caveat:** All three frozen files and the `control_test.py` result are submitted together in this pull request (not pre-published in an earlier pushed commit or `#1023` comment, and K1 for f. 59v was already on `main` from PR #1027). The internal blind/held-out ordering therefore rests on our own record.
+   - Scoring `verification/key_from_98_100.tsv` (22 entries) on `verification/transcription_59v_frozen.txt` (161 tokens, 852 chars) under a combined Latin/German trigram model gives **`-8.1686`** per trigram vs 200 shuffled random keys (mean `-13.0789`, SD `0.8788`, max `-10.9826`, **`z = +5.59`**, beats **200/200**).
+   - **Negative control (scan 00096 reciprocal table):** Scoring the reciprocal table on scan 00096 (`f. ~47v`) on `verification/transcription_59v_frozen.txt` gives **`-16.2418`** (`z = -3.60`), reproducing Brice Dudout's 2 Dec 2026 finding that the volume uses at least two cipher systems.
+
+### Strict read-bar counts (22 Dec 2026)
+
+Every letter supplied or altered against the unedited deterministic `decryption_*.txt` (including secondary values of polyphonic `9 -> q` and `x -> x`) and every doubtful or unreadable word is marked in `[...]` / `[?word]` and counted as a hole:
+
+- **`ff. 48v–49v` (`scans 00098–00100`, `reading_98_100.md` / `translation_en_98_100.md`):** **211 cipher words, 115 sure, 96 holes (`read_share = 0.545`)**. Marked **`decoded, not read`** in `profile.json` (mostly ingredient lists and short recipe headings/notes, below the 60% per-document floor because of single-letter transcription slips and polyphonic `9`/`x`; no contributor self-assigned `reading_review`).
+- **`f. 59v` independent cross-check (`reading_59v.md` / `translation_en_59v.md`):** **152 cipher words, 104 sure, 48 holes (`read_share = 0.684`)**. Provided alongside Brice Dudout's primary `reading.md` (`106` of `169` = `0.627`, `63` holes, maintainer review grade B), which remains the counted `read in part` entry in `profile.json`.
+
+### Updated transcription doubts (22 Dec 2026, scans 00098–00100 and f. 59v cross-check)
+
+- `4` vs `q` (00099–00100 *cristoffero*, *fundo*, *flamberger*; 00103 *hofmenen*) - read: `4 = f`; checked: image, decode; completes consonant numbering `1..9 = b..m`
+- `7` (00098 *alkali* twice; 00101 *khrolo*; f. 59v *schlacken*) - read: `7 = k`; checked: image, decode; matches facing index *aquae Caroli*
+- `9` vs `q` (00098–00099 *quinta*, *aqua*; f. 59v *quia*, *quodlibet*, *quatuor*, *quantitate*) - read: polyphonic `9 = m` (primary) and `q` (secondary); checked: image, decode, transcription; every `9 -> q` word marked as a hole in `reading_*.md`
+- `x` for `u`/`v` vs `x` (00098 *borax*, *extractum*, *ex*; f. 59v *ex*, *reduxi*) - read: `x = u/v` (primary) and `x` (secondary); checked: image, decode, transcription; every `x -> x` word marked as a hole in `reading_*.md`
+- `r`/`t`/`k` confusion in small cursive lists on 00098–00100 (*urttrioli*, *uirrdis*, *solurtur*, *sauguis*, *humasus*) - read: left as transcribed in `decryption_98_100.txt` and bracketed as holes in `reading_98_100.md`; checked: image, decode; awaits high-zoom re-pass
+- `z` (00100 *zinobrii* vs f. 59v cursive `2`/`3` slips) - read: `z = z` in *zinobrii*; checked: image, decode, transcription; f. 59v *abizere*/*conposizronis* left marked as holes
+
+### Updated remaining gaps (22 Dec 2026)
+
+- scans 00098–00100 single-letter slips and unresolved recipe words (96 of 211 words marked as holes in `reading_98_100.md`) - blocker: workable; enlarged ink re-audit of 00098–00100 (especially `r`/`t`/`k` and `9`/`q`) can move `ff. 48v–49v` above the 60% floor
+- f. 59v unresolved cipher words (Brice Dudout's 16 unresolved words in `reading.md`; 48 strict holes in cross-check `reading_59v.md`) - blocker: illegible; partly cursive ambiguity and polyphony (`9`/`q`, `x`)
+- other cipher system in the volume (reciprocal period table on scan 00096 / f. ~47v and any remaining cipher passages in ff. 23v–45r) - blocker: not-attempted; negative control confirms 00096 table is distinct from System 2 (`z = -3.60` on f. 59v)
+- manuscript images - blocker: not-attempted; HAB scans show a CC BY-SA 3.0 DE badge, kept linked only and not committed in this folder

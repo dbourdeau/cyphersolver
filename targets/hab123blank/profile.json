@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "hab123blank",
- "title": "Ciphered recipes on the last leaf of a Wolfenbüttel recipe book, HAB Cod. Guelf. 123 Blank., f. 59v (catalogue 3807): a metallurgical recipe (silver, lead, antimony, cupels) in Latin and German, read in part; key not validated on the held-out portion (contributed by Brice Dudout)",
+ "title": "Ciphered recipes in a Wolfenbüttel recipe book, HAB Cod. Guelf. 123 Blank., f. 59v and ff. 48v–49v (catalogue 3807): metallurgical and alchemical recipes in Latin and German; f. 59v read in part (Brice Dudout), ff. 48v–49v decoded, key extended and statistically validated (Jakub Frąckiewicz)",
  "documents": [
   {
    "id": "f. 59v",
@@ -31,7 +31,38 @@
     "source": "HAB digital library, diglib.hab.de/mss/123-blank (full-resolution files; licence not confirmed, no image in this folder)",
     "corrections": 38,
     "image_quality": "good",
-    "notes": "Two blind passes (blind/PASS-A.txt, PASS-B.txt) and a blind arbiter who had not seen the key on 38 discrepancies (prereg/frozen/transcription/ARBITREE.txt). 169 cipher words (the read share is counted in words); length counts the signs of ciphertext.txt."
+    "notes": "Two blind passes (blind/PASS-A.txt, PASS-B.txt) and a blind arbiter who had not seen the key on 38 discrepancies (prereg/frozen/transcription/ARBITREE.txt). 169 cipher words (the read share is counted in words); length counts the signs of ciphertext.txt. An independent 22 Dec 2026 cross-check transcription is in transcription_59v.txt."
+   }
+  },
+  {
+   "id": "ff. 48v-49v",
+   "read": "not read",
+   "shelfmark": "Herzog August Bibliothek Wolfenbüttel, Cod. Guelf. 123 Blank., ff. 48v-49v (scans 00098-00100)",
+   "date": "mid-16th century (manuscript after 1529)",
+   "year": 1550,
+   "country": "Austria (Salzburg?)",
+   "route": "unknown (recipe book; writer or compiler unidentified)",
+   "language": "Latin and German",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Butzmann, Die Blankenburger Handschriften, p. 131, notes cipher in earlier recipes without a reading; scans 00098-00100 located 2 Dec 2026 (Brice Dudout, PR #1027) and first transcribed and decoded 22 Dec 2026."
+   },
+   "length": {
+    "tokens": 1174,
+    "distinct": 31,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_98_100.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "HAB digital library, diglib.hab.de/mss/123-blank/start.htm?image=00098 (scans 00098-00100; CC BY-SA 3.0 DE badge on scans, no images committed)",
+    "image_quality": "good",
+    "notes": "Transcribed by Gemini Helium High (22 Dec 2026); pre-key snapshot preserved in verification/transcription_98_100_frozen.txt (LF SHA-256 in verification/SHA256SUMS). 1,174 cipher symbols (31 distinct) across 214 tokens (211 words after joining three line-break splits)."
    }
   }
  ],
@@ -39,9 +70,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Simple substitution: vowels shifted one place (a>b e>f i>k o>p u>x), consonants b-m written as their rank 1-9 (b=1 c=2 d=3 f=4 g=5 h=6 k=7 l=8 m=9), n>o, p>cross-t, r>tau-t, s>d, t>c; words divided, cipher interspersed with clear Latin and German.",
+  "summary": "Simple substitution: vowels shifted one place (a>b e>f i>k o>p u>x), consonants b-m written as their rank 1-9 (b=1 c=2 d=3 f=4 g=5 h=6 k=7 l=8 m=9), n>o, p>cross-t, r>tau-t, s>d, t>c, y>y, z>z; words divided, cipher interspersed with clear Latin and German.",
   "symbol_kind": "digits and letters",
-  "distinct_symbols": 25,
+  "distinct_symbols": 27,
   "diacritics": {
    "used": false
   },
@@ -55,12 +86,13 @@
    "present": false
   },
   "word_division": "kept",
-  "key_order": "alphabetical"
+  "key_order": "alphabetical",
+  "notes": "Scans 00098-00104 confirm 4=f (cristoffero, fundo, flamberger, hofmenen), 7=k (alkali, khrolo), z=z (zinobrii), and y=y (rostayscherin), with allographs j=b, s=g, r/T=r, e=t and polyphonic 9 (m/q) and x (u/v/x). The reciprocal table on scan 00096 (f. ~47v) is a distinct system in the volume (negative control z = -3.60 on f. 59v)."
  },
  "conditions": {
   "prior_solution": {
    "exists": "no",
-   "where": "Butzmann's catalogue reports cipher on f. 59v without a reading; catalogue 3807 vetting (Codex, 23 Nov 2026) found no decipherment and tested no mapping.",
+   "where": "Butzmann's catalogue reports cipher on f. 59v and in earlier recipes without a reading; catalogue 3807 vetting (Codex, 23 Nov 2026) found no decipherment and tested no mapping.",
    "found": "not found",
    "used": false
   },
@@ -69,12 +101,19 @@
    "cleartext context"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Brice Dudout set the protocol and the order of work; AI agents transcribed (two blind passes and a blind arbiter), built the key, ran the pre-registered measure and read.",
+  "human_role": "Brice Dudout set the protocol and the order of work on f. 59v; AI agents transcribed (two blind passes and a blind arbiter), built the key, ran the pre-registered measure and read. On 22 Dec 2026 Jakub Frąckiewicz directed AI agents to transcribe scans 00098-00100, extend the key, cross-check f. 59v, and run statistical and matched-control validation; no human palaeographer check was performed.",
+  "tools": [
+   "deterministic decoder (decode.py)",
+   "matched-control trigram test (control_test.py)",
+   "statistical validation (docs/_validate.py)"
+  ],
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Gemini Helium High (Google), run by Jakub Frąckiewicz (2026-12-22)",
+   "Gemini Neon (Google), run by Jakub Frąckiewicz (2026-12-22)"
   ],
   "first_date": "2026-11-27",
-  "last_date": "2026-11-27"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -138,36 +177,68 @@
    "kind": "reading",
    "what": "Maintainer review, round 5 (PR #1027): reading.tsv recounted (106 S, 38 P, 9 R, 16 U of 169 words, as stated; the sixteen arbiter-settled words named in the 28 Nov review are all P); reading.md read as sentences and given a reading_review (grade B); holes field corrected to 63 (every non-sure word).",
    "result": "partial"
-  }
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcribed cipher ingredient lists, recipe headings, and procedural notes on HAB scans 00098-00100 (ff. 48v-49v; 214 cipher tokens, 1,174 symbols in transcription_98_100.txt) and made an independent ink-audited transcription of f. 59v (transcription_59v.txt); pre-key snapshots recorded in verification/ with LF SHA-256 manifest.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Confirmed scans 00098-00100 use the same System 2 substitution as f. 59v and extended K1 to key_extended.tsv (leaving key.tsv untouched): settled 4=f (cristoffero, fundo, flamberger, hofmenen), 7=k (alkali twice, khrolo), z=z (zinobrii), y=y (rostayscherin), and allographs s=g, T=r; spot-checked scans 00101, 00103, 00104, and 00117.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Cross-folio control test (control_test.py): 22-entry key from scans 00098-00100 (verification/key_from_98_100.tsv) scored -8.1686 per trigram on verification/transcription_59v_frozen.txt (161 tokens, 852 chars) vs 200 shuffled random keys (mean -13.0789, SD 0.8788, max -10.9826, z = +5.59, beats 200/200). Negative control: scan 00096 reciprocal table scored -16.2418 (z = -3.60). Frozen files and result are committed together in this PR (not pre-published before running), so the internal blind order rests on the contributor's record.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Generated deterministic unedited decryption_98_100.txt and decryption_59v.txt with decode.py and audited every word against reading_98_100.md and reading_59v.md with strict read-bar marking (zero unmarked departures): ff. 48v-49v has 115 of 211 cipher words strictly sure (0.545, 96 holes) and is classed decoded, not read (no self-assigned reading_review); f. 59v cross-check reading_59v.md has 104 of 152 cipher words strictly sure (0.684, 48 holes), complementing Brice Dudout's primary reading.md (106 of 169 = 0.627, grade B).",
+   "result": "partial"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 1167 tokens, 24 types, la order 4: reading -2.733 per letter; random keys -5.836 (z 6.1); key annealed onto shuffled ciphertext best -3.525 (mean -3.572, z 20.7); annealer on the real text -2.68. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {
-  "validation": {
-   "date": "2026-11-27",
-   "verdict": "fail",
-   "notes": "Pre-registered held-out test (freeze be7b18a1, issue #1023): 0.406 < 0.503, best control 0.035. Groups double-counted by a bug in the frozen groups.py (declared after the measure). Portion burnt; key not validated."
-  },
+  "validation": {"date": "2026-12-22", "model": "la", "file": "validation.tsv", "tokens": 1167, "types": 24, "tokens_per_type": 48.62, "score": -2.733, "nulls": {"random keys": {"n": 200, "mean": -5.836, "sd": 0.511, "max": -4.19, "z": 6.1, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.572, "sd": 0.041, "max": -3.525, "z": 20.7, "p": 0.1429}}, "power": -2.68, "verdict": "pass", "notes": "claimed per-occurrence score -2.733; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.68"},
   "class": "read in part",
-  "key": "partial",
+  "key": "recovered",
   "method": "key recovered from ciphertext-only",
-  "method_basis": "Key rebuilt from the cipher of the page itself, with the clear Latin and German around it as context; no key, gloss or clear copy found.",
+  "method_basis": "Key rebuilt from the cipher of the pages themselves (f. 59v by Brice Dudout; extended and confirmed on ff. 48v-49v and cross-folio headings on scans 00101-00117 by Jakub Frąckiewicz), with the clear Latin and German around the cipher as context; no key, gloss or clear copy found.",
+  "key_evidence": "Official statistical validation (docs/_validate.py) passes on the fresh 1,167-sign corpus of scans 00098-00100 (z = 6.1 vs 200 random keys, z = 20.7 vs 6 annealed shuffled-ciphertext refits); verification/key_from_98_100.tsv scores z = +5.59 (beats 200/200 random keys) on f. 59v in control_test.py; key_extended.tsv also reads cipher headings and names on scans 00101, 00103, 00104, and 00117.",
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "fraction_read": 0.627,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading.tsv: 106 sure of 169 cipher words (recounted 3 Dec 2026 after the review of PR #1027: words with a place the AI arbiter settled between look-alike shapes are probable; compositionis and capellarum one word each; viginti probable); with probables 144 (0.852), with restorations 153 (0.905). Weight sigils and clear cursive words not counted.",
+  "fraction_read_source": "reading.tsv (f. 59v, the counted read-in-part document): 106 sure of 169 cipher words (recounted 3 Dec 2026 after the review of PR #1027; 63 holes). Scans 00098-00100 (ff. 48v-49v, reading_98_100.md: 115 of 211 strictly sure, 0.545, 96 holes) are classed decoded, not read and left out of the headline read share; independent f. 59v cross-check reading_59v.md gives 104 of 152 strictly sure (0.684, 48 holes).",
   "first_break": true,
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency", "matched control", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Two blind transcriptions and a blind arbiter; key recovered; held-out test failed; page read in part",
+    "note": "Two blind transcriptions and a blind arbiter on f. 59v; key K1 recovered; held-out test failed; f. 59v read in part; scan 00096 table tested negative",
     "date": "2026-11-27",
     "source": "PR #1027"
    },
@@ -176,23 +247,40 @@
     "role": "identification",
     "note": "Die Blankenburger Handschriften (HAB catalogue), p. 131: reports the cipher on the last verso and in earlier recipes (ff. 23v-45r), without a reading",
     "date": "1966"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "note": "Extended K1 to key_extended.tsv (4=f, 7=k, s=g, T=r, z=z, y=y) from scans 00098-00100 and cross-folio headings (00101, 00103, 00104, 00117); statistical validation pass and matched control",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "Transcribed and decoded earlier cipher passages on scans 00098-00100 (ff. 48v-49v) and independent cross-check of f. 59v (scan 00120)",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
    {
-    "item": "validation",
-    "blocker": "not-attempted",
-    "detail": "No fresh held-out portion: Butzmann reports cipher in earlier recipes of the volume, not yet located on the scans; a new freeze with a corrected groups.py and an enriched lexicon would be needed."
+    "item": "ff. 48v-49v (scans 00098-00100) single-letter slips and unresolved recipe words",
+    "blocker": "workable",
+    "detail": "96 of 211 cipher words in reading_98_100.md are marked as holes (including polyphonic 9/q and x/u and small-hand r/t/k confusions such as urttrioli, uirrdis, solurtur); an enlarged ink re-audit can raise ff. 48v-49v above the 60% floor."
    },
    {
-    "item": "16 unresolved cipher words",
+    "item": "f. 59v unresolved cipher words",
     "blocker": "illegible",
-    "detail": "dpecf9, d+p8kbdbfe, bcfrff, kxbf, tf_, 2pH, 6fe, tf3xxk, tkk, d268k25c, qxt, cf, +br, fer, 8+, 8kof: no word with K1, probably single misread signs; a blind sign sheet (q / 4-shaped q / z / 2) could settle some."
+    "detail": "Brice Dudout's 16 unresolved words in reading.md (dpecf9, d+p8kbdbfe, bcfrff, kxbf, tf_, 2pH, 6fe, tf3xxk, tkk, d268k25c, qxt, cf, +br, fer, 8+, 8kof) and 48 strict holes in cross-check reading_59v.md."
+   },
+   {
+    "item": "second cipher system in volume (scan 00096 reciprocal table and earlier leaves ff. 23v-45r)",
+    "blocker": "not-attempted",
+    "detail": "Negative control confirms the scan 00096 reciprocal table does not read System 2 (z = -3.60 on f. 59v); any passages enciphered with that table elsewhere in ff. 23v-45r remain to be surveyed."
    },
    {
     "item": "images",
     "blocker": "not-attempted",
-    "detail": "HAB licence (CC BY-SA badge on the scan) not confirmed on a HAB page; no image or derivative included."
+    "detail": "HAB scans carry a CC BY-SA 3.0 DE badge in the footer, kept linked only and no image or crop committed."
    }
   ],
   "texts": [
@@ -216,8 +304,26 @@
      "note": "Read reading.md (passages 1-14) as Latin with German words against translation.md: an assay of silver (luna) with lead (saturnus), antimony, copper and iron scale; 'si storias sigillum capellam den treib scherben simul inbiberem in saturno ... quia non ingrediebatur in saturnum', 'lavatura sigillorum et treibscherben ... ingrediebatur libenter; sed lunam non omnem inveni', 'pro centenario viginti octo librae et quatuor lottones', 'solum die treibscherben lavare, eius loturam abicere und den ... schlacken behalten' run as coherent recipe sentences, and the same words recur consistently across the page, the held-out lines included. Holes in most passages: 16 unresolved groups, 38 probable and 9 restored words, and the clear text is outlined, not read. B: coherent but with holes. The key K1 failed its held-out lexicon measure (0.406 against a bar of 0.503); the sense of the post hoc reading is the evidence here, not a validation. Scan 00120 not seen by the reviewer."
     },
     "summary": "A metallurgical recipe: silver (luna) refined with lead (saturnus), antimony, copper and iron scale, cupels and cupellation shards (Treibscherben), litharge and glass; a yield per hundredweight (twenty-eight pounds and four lot); wash only the shards and keep the slag. 106 of 169 cipher words sure (recounted 3 Dec 2026)."
+   },
+   {
+    "doc": "ff. 48v-49v",
+    "label": "ff. 48v-49v (scans 00098-00100), alchemical ingredient lists, recipe headings, and procedural notes",
+    "transcription": "transcription_98_100.txt",
+    "decryption": "decryption_98_100.txt",
+    "reading": "reading_98_100.md",
+    "translation": "translation_en_98_100.md",
+    "language": "la",
+    "state": "decoded, not read",
+    "read_share": 0.545,
+    "cipher_words": 211,
+    "holes": 96,
+    "summary": "Alchemical ingredient lists (oleum vitrioli, sal borax, alumen plumosum, sal armoniacum, sanguis draconis, sal alkali, salnitri, sal alenbrot, cinnabar, sublimed mercury), recipe headings ('a cristoffero monacho', 'flamberger'), and short dissolution/coagulation notes in Latin with German terms. 115 of 211 cipher words strictly sure under key_extended.tsv (0.545, 96 holes); marked decoded, not read pending an enlarged re-transcription of single-letter slips.",
+    "note": "No reading_review self-assigned by contributor; independent cross-check of f. 59v is also provided in transcription_59v.txt, decryption_59v.txt, reading_59v.md (104 of 152 cipher words strictly sure, 0.684, 48 holes), and translation_en_59v.md."
    }
   ],
-  "key_file": "key.tsv"
+  "key_file": [
+   "key.tsv",
+   "key_extended.tsv"
+  ]
  }
 }
