@@ -274,9 +274,9 @@
    "key recovered",
    "catalogue correction"
   ],
-  "fraction_read": 0.942,
+  "fraction_read": 0.962,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only (16 Nov 2026), sure words only, counted by hand over the three letters whose reading can be set against its decryption (the greeting, the closing and the written numerals are clear and not counted): 13 May 132 of 147 words, 15 May 106 of 111, 26 May 136 of 139, 374 of 397 (94.2%). The long letter of 15 May (the other letter) is not split: its cipher and clear passages are not marked in the files and only 174 symbols of it are transcribed here, so it is left out of this figure. Before 0.999, 1,952 of 1,953 transcribed signs counted in signs.",
+  "fraction_read_source": "Cipher words only, sure words only, over the three letters whose reading can be set against its decryption: 13 May 132 of 147 words, 15 May 111 of 111, 26 May 139 of 139, 382 of 397 (96.2%) on 22 Dec 2026, after eight slips of the first copies were settled by the second ciphered copies (images 71 and 39), read by a fresh model reader without key or text (NOTES). Before: 374 of 397 (94.2%), 16 Nov 2026. The long letter of 15 May (the other letter) is not split and is left out of this figure: its cipher and clear passages are not marked in the files and only 174 symbols of it are transcribed here.",
   "first_break": true,
   "verification": [
    "matched control",
@@ -290,6 +290,12 @@
     "role": "solution",
     "note": "key recovered; four letters of May 1663 read, Portuguese text and English translation; catalogue date corrected to 1663",
     "date": "2026-10-27"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "second ciphered copies of the 15 and 26 May letters read (images 71 and 39), with AI agents: eight slips settled",
+    "date": "2026-12-22"
    }
   ],
   "gaps": [
@@ -299,9 +305,9 @@
     "detail": "one copy only of the 13 May letter, so no second enciphered copy to settle the slips; the sign used once and the struck-out name are not checkable on the 1060 px DigitArq images"
    },
    {
-    "item": "a few doubtful signs in the other letters (15 May five slips settled by the second copy only on the contributor's record, 26 May [p]ara and parec{e}r)",
+    "item": "the long 15 May letter: its cipher beyond the 174 symbols transcribed here",
     "blocker": "illegible",
-    "detail": "DigitArq serves 1060 px images only"
+    "detail": "DigitArq serves 1060 px images only; the cipher and clear passages are not marked in the files, so no share is measured"
    }
   ],
   "texts": [
@@ -358,8 +364,8 @@
      "date": "2026-10-27",
      "note": "Decryption read line by line against the reading: every line forms Portuguese sentences; the five slips of this copy (espera{i}s, a[o], conse[q]uencias, d{o}, q{ue}) are settled by the second copy."
     },
-    "read_share": 0.955,
-    "note": "16 Nov 2026, cipher words only: 106 of 111 words read (95.5%), the greeting and the date being clear; the five slips (espera{i}s, a[o], conse[q]uencias, d{o}, q{ue}) counted as holes although the second copy settles them, because that copy is not transcribed here. Counting them as read, 1.0. Stays read. v10_relabel.py gives 0.973 (whole file, clear included), not the measure."
+    "read_share": 1.0,
+    "note": "22 Dec 2026: 111 of 111 cipher words; the five slips of the first copy (esperais, ao, consequencias, do, que) are written in full in the second copy (image 71, texts/1663-05-15_transcription_copy2.txt), whose lines were read by a fresh model reader without key or text. Before: 106 of 111 (95.5%), 16 Nov 2026."
    },
    {
     "doc": "lmp2-1663-05-26",
@@ -377,8 +383,8 @@
      "date": "2026-10-27",
      "note": "All 26 lines decode with K1 into the reading's Portuguese, checked symbol by symbol against key_K1.tsv; the only departures are the symbol lost in the tear ([p]ara) and 'parecor' for parecer."
     },
-    "read_share": 0.978,
-    "note": "16 Nov 2026, cipher words only: 136 of 139 words read (97.8%), the greeting and the closing being clear; holes parec{e}r (the encipherer wrote parecor), q[u]e (u omitted) and the restored [p]ara. Stays read. v10_relabel.py gives 0.966 (whole file, clear included), not the measure."
+    "read_share": 1.0,
+    "note": "22 Dec 2026: 139 of 139 cipher words; parecer and que are written in full in the second copy (image 39), para is p a r there and a r a in the first copy (texts/1663-05-26_transcription_copy2_lines.txt, read by a fresh model reader without key or text). Before: 136 of 139 (97.8%), 16 Nov 2026."
    }
   ],
   "key_file": [
