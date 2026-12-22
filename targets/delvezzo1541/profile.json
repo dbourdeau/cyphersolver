@@ -142,7 +142,7 @@
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 81 tokens, 27 types, it-cinquecento order 4: reading -2.238 per letter; Verdict: too short.", "result": "partial"}
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 81, "types": 27, "tokens_per_type": 3.0, "score": -2.238, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.238; polyphony 0.0; 3 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "key recovered based on plaintext from external sources",
   "method_basis": "27 values come from the decipherment of the time on another letter to the same person (358 c. 319r); four more from a key table (DECODE R6020).",
