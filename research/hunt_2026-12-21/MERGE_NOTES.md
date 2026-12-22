@@ -6,7 +6,7 @@
 - velikie: the two-digit table from TsDAHOU f.1 op.18 spr.37 opens catalogue 9614; test it before anything else is said of 9614.
 - uk_india: IOR/L/PS/9/67/88 (Malcolm 1810) belongs with target morier1808, not in the catalogue.
 - pending_route.json: Daniel decided on 21 Dec to keep these records; restored to ready.json except the Conde 1792 scan (Archives nationales) and incomplete records.
-- letter_dbs: Gustav II Adolf to Oxenstierna, 23 July 1632 reads with the project's 1633 key: work it as a target.
+- letter_dbs: Gustav II Adolf to Oxenstierna, 23 July 1632 reads with the project's 1633 key. Not a new solution: Torpadie solved it in print in 1888 (pp. 376-383; evidence in `hunt_2026-12-22/print/catalogue_corrections.json`). Do not work it as a target.
 - Sidónio Pais, Berlin 1916: Nos 17, 22, 23, 24 are printed in the Portuguese White Book (scratch copy, imprensanacional.pt sc-7352). The other eight items are being worked in a side session: do not promote. Check other Portuguese diplomatic items of 1914-16 against the White Book.
 - commonwealth_asia: Daniel kept the four National Library of Israel records and left out the Australian War Memorial one (21 Dec).
 - DECODE check, 21 Dec evening: views*.jsonl and list.json were missing from this worktree and known.py skips missing files silently. Copied
