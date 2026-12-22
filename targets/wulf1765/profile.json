@@ -244,10 +244,10 @@
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series and extended from the contemporary clear copy of Wulf's letter (00007-00010); Wulf's main letter (00011-00013) is read at 823/847 cipher words (97.17%), and Wenström's glossed and struck-row passages total 1,061/1,065 words.",
+  "method_basis": "Key rebuilt from the decipherments written over Wenström's cipher rows in the same series and extended from the contemporary clear copy of Wulf's letter (00007-00010); Wulf's main letter (00011-00013) is read at 823/847 cipher words (97.17%), and Wenström's glossed and struck-row passages total 1,061/1,065 words by count_glosses.py, which counts only [?] as unread (about 1,052 if every doubtful bracketed word is a hole). The short cipher passages in Wulf's other letters (R0003632 00018, 00022, 00024) are at 33 of about 54 words, so the group is read in part.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -295,6 +295,7 @@
     "language": "sv",
     "state": "read",
     "read_share": 0.972,
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Swedish, letter of 21 April 1764; recounted from reading.txt: about 97% of cipher words, 24 holes. 204 of the read words come from the period clear copy, not from the key."},
     "summary": "Wulf reports the peace concluded with Morocco, six Swedish seamen freed for 5,200 pesos duros, Jacob Beneder's request to be Swedish vice-consul at Tangier, the shortfall of funds sent through Hans Wittfoth, the wreck of the Swedish ship Magdalena Dorothea off Tetouan and Captain Jeremias Berg's death, and the Moroccan Emperor's reiterated request for a Swedish carpenter, stonemason, and gardener with garden seeds in place of the Danish masters.",
     "note": "823 of 847 cipher words read (97.17%, 24 holes outside the clear copy) by wulf_words.py; 619 exact by key, 204 from the contemporary clear copy 00007-00010 where the key differs. Additional R0003632 rows (00018, 00022, 00024) are read in reading/other_passages_reading.md."
    },
@@ -310,14 +311,29 @@
      "contributor_kvant/D/3633_019_R.tsv"
     ],
     "contemporary": "reading/wenstrom_glosses_reading.md",
-    "decryption": "reading/wenstrom_glosses_reading.md",
     "reading": "reading/wenstrom_glosses_reading.md",
     "translation": "reading/wenstrom_glosses_translation_en.md",
     "language": "sv",
     "state": "read",
     "read_share": 1.0,
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Swedish in the period glosses; count_glosses.py re-run. The passage 3633_023_R has 8 more doubtful words in brackets than the script counts (it counts only [?])."},
     "summary": "Wenström reports from Salé on Moroccan naval movements at Tetouan and Larache, the Emperor's failed overtures to Madrid after besieging Melilla (asking Spain for a copy of the peace treaty because Morocco keeps no archive), the Cádiz shipping blockade, the Emperor's sudden three-year declaration of war on the Dutch Republic, and the Dutch squadron commander's mortifying refusal to negotiate.",
     "note": "Compiled from the contemporary interlinear Stockholm decipherments (620/620 words in reading/gloss_counts.json); struck-through passages 00023R/00024L/00027L and 00013R bring the total Wenström gloss/clear count to 1,061/1,065 words."
+   },
+   {
+    "doc": "R0003632_18-24",
+    "label": "Peter Christian Wulf, short cipher passages in other letters (R0003632 00018, 00022, 00024)",
+    "transcription": "reading/other_passages_transcription.txt",
+    "decryption": "reading/other_passages_3632_decode.txt",
+    "reading": "reading/other_passages_reading.md",
+    "translation": "reading/other_passages_reading.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.611,
+    "cipher_words": 54,
+    "holes": 21,
+    "summary": "Four short passages on the peace presents still owed to Morocco and the delay in sending them.",
+    "reading_review": {"grade": "B", "by": "PR review of #3133 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Fragments only: 33 of about 54 words by the contributor's count; 00022 right rows 1-2 do not read."}
    }
   ],
   "key_file": "reading/key_clearcopy.tsv",

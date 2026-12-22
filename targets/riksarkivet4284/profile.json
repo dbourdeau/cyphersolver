@@ -215,6 +215,7 @@
   ],
   "class": "read in part",
   "key": "partial",
+  "key_evidence": "The alphabet strip of DECODE R4325, an archival key sheet found apart from this letter, gives 743 of 761 cipher tokens; the 1888 print of another copy (AOSB II:1 no. 296) carries the same text.",
   "fraction_read": 0.804,
   "fraction_read_method": "measured",
   "fraction_read_source": "word_ledger.tsv (127 of 158 cipher words read strictly by the archival R4325 alphabet strip on transcription_verified.txt, verified by verify_replay.py; 743/761 = 97.6% of cipher tokens mapped; zero values borrowed from the 1888 print)",
@@ -267,7 +268,14 @@
   "texts": [
    {
     "doc": "R4284",
+    "label": "Gustav II Adolf to Axel Oxenstierna, 18 November 1627, last part (R4284)",
+    "language": "sv",
     "state": "read in part",
+    "read_share": 0.804,
+    "cipher_words": 158,
+    "holes": 31,
+    "summary": "The last part of the king's letter, in Swedish mixed with Latin: if the chancellor can negotiate a secure settlement for some years he should do so, but keeping all the captured places, because others already hold so many harbours on the Baltic.",
+    "reading_review": {"grade": "B", "by": "PR review of #3128 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "127 of 158 cipher words recounted from word_ledger.tsv; the read words follow the key. Swedish and Latin connect around the 31 holes. The 11 transcription changes were not checked on the image."},
     "transcription": "transcription_verified.txt",
     "decryption": "decryption_verified.txt",
     "reading": "reading.md",

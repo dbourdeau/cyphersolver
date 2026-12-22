@@ -30,7 +30,7 @@ The table is in order of date; the letter numbers are working numbers.
 |---|---|---|---|---|---|---|
 | 28 | 14 March 1696 | 325v-326v | 180 | 159 | 88.3% | 95.0% |
 | 27 | 17 March [1696] | 324r-325v | 269 | 245 | 91.1% | 99.3% |
-| 25 | 5 and 12 May [1696] | 344r-344v | 159 | 151 | 95.0% | 95.0% |
+| 25 | 5 and 12 May [1696] | 344r-344v | 159 | 151 | 94.97%, one word under the bar | 95.0% |
 | 26 | April-June 1696 (extracts of several letters) | 329r-331v | 412 | 368 | 89.3% | 95.1% |
 | 19 | May 1696 | 339r-340v | 395 | 374 | 94.7% | 98.7% |
 | 18 | 2 June 1696 | 343r-343v | 102 | 94 | 92.2% | 95.1% |

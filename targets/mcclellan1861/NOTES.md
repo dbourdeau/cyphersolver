@@ -1,7 +1,7 @@
 # mcclellan1861: thirty-one Union route-cipher telegrams from General McClellan's papers, June and July 1861
 
-Status: read in part. All thirty-one telegrams read. In C the film hides the beginnings of the last three lines: four words are supplied and three are seen only in part. In E the ends of two words are damaged, and in Y one word is blacked out.
-2,089 of the 2,099 message words are seen whole on the sheets (0.995).
+Status: read in part. Twenty-eight of the thirty-one telegrams read; C, T and U read in part. In C the film hides the beginnings of the last three lines: four words are supplied and three are seen only in part. In E the ends of two words are damaged, and in Y one word is blacked out.
+2,089 of the 2,099 message words are seen whole on the sheets (0.995). Forty-six of these were changed or supplied for the sense in the readings, and count as holes: 2,043 of 2,099 (0.973) are read. T stands at 78 of 90 (0.867) and U at 125 of 132 (0.947).
 
 In June 1861 General Thomas A. Morris held Grafton in western Virginia with a small Union force and feared an attack. He wired George B. McClellan for help, with the words of the telegrams in a mixed order, so that nobody on the line could read them. "Delay may be fatal", says one.
 In the same way Allan Pinkerton, writing as E. J. Allen, sent news of the Confederates on the Kanawha, and McClellan told Colonel Lew Wallace, later the author of *Ben-Hur*: "This is not a time to calculate personal chances, nor is that ever the true spirit of a soldier."
@@ -335,6 +335,7 @@ We did not search other archives.
 - C, the left half of the last three lines: *have*, *and*, *of*, *men* are supplied, and *large*, *rumor*, *extremity* are seen only in part; a check word, probably *James*, is hidden too - blocker: needs-physical-access; the sheet is folded under on the film. A photograph of the back of stamp 2850, opened flat, would settle it (Library of Congress, Manuscript Division).
 - E, the ends of *timber* and *two* - blocker: illegible; damage to the sheet.
 - Y, section 3, one word blacked out by the operator - blocker: illegible; the worksheet of this section is not on reel 9. If it is found, it would settle the word and the first sentence.
+- T, twelve words, and U, seven words, garbled by the wire or the pen and changed for the sense in the readings - blocker: illegible; the sheets have the wrong words. A second copy of either telegram would settle them.
 
 ## Escalation
 

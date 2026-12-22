@@ -255,7 +255,7 @@
     {
       "date": "2026-12-22",
       "kind": "reading",
-      "what": "Decoded and translated R0002224 00090R-00091L via verify_1625_04_09.py (22/33 = 66.7% cipher words/codes read cleanly without repair; 15/17 spelled words exact + 2 single-digit scribal slips + 7/16 glossed nomenclator tokens + 9 unglossed nomenclator tokens left as holes).",
+      "what": "Decoded and translated R0002224 00090R-00091L via verify_1625_04_09.py (24/33 = 72.7% cipher words/codes; 17/17 spelled words + 7/16 glossed nomenclator tokens; 9 unglossed nomenclator tokens left as holes). Two groups first taken for writer's slips were misread (70 and 16, not 40 and 15; review of PR #3076).",
       "result": "partial"
     }
   ],
@@ -294,15 +294,16 @@
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "George Lasry recovered the letter table with CTTS's cryptanalysis and the 24-step rule, and the codes with Claude Opus 5.5 from context and the nomenclator's alphabetical order; no clear copy or outside key was used.",
+    "parts": [{"label": "Two letters of February 1625 to Oxenstierna", "records": "R4336, R4337", "method": "key recovered from ciphertext-only", "extent": "complete", "basis": "George Lasry: letter table with CTTS, codes from context and alphabetical order; 436 of 438 tokens."}, {"label": "Letter of 9/19 April 1625", "records": "R0002224, images 89-91", "method": "read with known key", "extent": "partial", "basis": "Read with the same key, checked on the glossed Bellin copy in the same volume; 24 of 33 cipher words and codes."}],
     "contribution": [
       "transcription",
       "key recovered",
       "catalogue correction",
       "sender or date identified"
     ],
-    "fraction_read": 0.9786,
+    "fraction_read": 0.9804,
     "fraction_read_method": "measured",
-    "fraction_read_source": "decode.py --counts (436/438 tokens in R4336-R4337) + verify_1625_04_09.py (113/123 tokens in R0002224 00090R-00091L; 22/33 = 66.7% cipher words/codes read cleanly without repair) = 549/561 tokens.",
+    "fraction_read_source": "decode.py --counts (436/438 tokens in R4336-R4337) + verify_1625_04_09.py (114/123 tokens in R0002224 00090R-00091L; 24/33 = 72.7% cipher words/codes) = 550/561 tokens.",
     "codes_open": {
       "open": 2,
       "total": 38,
@@ -343,7 +344,7 @@
         "detail": "Not among the DECODE photographs of E 701."
       },
       {
-        "item": "7 distinct unglossed nomenclator codes (9 occurrences: 114 x2, 263 x2, 316, 455, 542, 626, 677res) and 2 single-digit scribal slips on R0002224 00090R-00091L",
+        "item": "7 distinct unglossed nomenclator codes (9 occurrences: 114 x2, 263 x2, 316, 455, 542, 626, 677res) on R0002224 00090R-00091L",
         "blocker": "no-key-material",
         "detail": "Not attested in the contemporary Bellin glosses (00085R-00089L); alphabetical and historical identifications (Angleterre, Comte, Duc, Holland, Marquis, Papistes, procedures) are noted in translation_1625_04_09.md without entering key_bellin_1625.tsv."
       }
@@ -377,18 +378,18 @@
         "decryption": "decryption_1625_04_09.txt",
         "reading": "reading_1625_04_09.md",
         "translation": "translation_1625_04_09.md",
+        "reading_review": {"grade": "B", "by": "PR review of #3076 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the French as sentences against the decryption and the English: it construes throughout; nine unglossed code groups are holes. Images 00090 right and 00091 left compared at full size: two groups corrected (70 for 40, 16 for 15), so espouser and Bukingham stand as written. 24 of 33 words and codes."},
         "language": "fr",
         "state": "read in part",
         "cipher_words": 33,
-        "holes": 11,
-        "read_share": 0.667,
+        "holes": 9,
+        "read_share": 0.727,
         "summary": "From London 13 days after King James I's death, Rusdorff reports to Queen Elizabeth of Bohemia that King Charles I has swiftly sent instructions and a proxy commission (procuration) to the Duc de Chevreuse to marry Henrietta Maria on his behalf because Buckingham can no longer travel to Paris, and discusses the French ambassador Marquis d'Effiat, English ambassadors Holland and Carlisle, and Papal Legate Cardinal Barberini."
       }
     ],
     "key_file": [
       "lasry2026/ctts/key.txt",
       "key_bellin_1625.tsv"
-    ],
-    "first_break": false
+    ]
   }
 }

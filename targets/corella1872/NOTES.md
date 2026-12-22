@@ -1,6 +1,6 @@
 # corella1872: D. Corella, San Luis Potosí, to the Minister of War, cipher telegram of 5 January 1872
 
-Status: read in part. Of the words spelt out in letter numbers, 47 of 52 (90.4%) are exactly what the key gives and 5 need a one-letter correction. The telegram also uses code numbers above 29 for short words and names: 23 places, 13 different numbers, none known; they are left as `[..]` and are not in that count. Counted with them as holes, 47 of 75 word places are read (63%).
+Status: read in part. 49 of 75 word places (65.3%) are read by the strict count of the read bar. Of the words spelt out in letter numbers, 49 of 52 (94.2%) are exactly what the key gives and 3 need a correction. The telegram also uses code numbers above 29 for short words and names: 23 places, 13 different numbers, none known; they are left as `[..]` and count as holes.
 Method: key recovered from ciphertext-only (crib from the clear words; the consonants run backwards through the alphabet).
 Catalogue: 11476.
 
@@ -20,25 +20,25 @@ Numbers 1-29 are letters. The consonants run backwards through the Spanish alpha
 
 1. Crib: between *Ayer por la tarde y* and *en la misma noche* the twelve numbers 25.1.14.8.10.28.15.28.10.25.19.1 have the pattern of *contramarchó* (c o n t r a m a r c h o), which gave eight letters.
 2. With those letters, *hombres*, *caballería*, *rompieron el fuego* and *torpeza* followed, and the consonants were seen to run backwards in order; the rest of the table followed from that order and the words.
-3. `control.py`: the key scores -2.631 against a mean of -4.999 and a best of -3.615 for 5,000 shufflings of its letters among its numbers (z = 5.5).
+3. `control.py`: the key scores -2.578 against a mean of -4.999 and a best of -3.610 for 5,000 shufflings of its letters among its numbers (z = 5.6).
 
 Transcription by Anthropic Claude from the PDF at 150 dpi. One reader, not blind. No check by a person.
 
 ## Transcription doubts
 
-- `c.p25` "setecientos", 27.28.23 - read: `28`; the sense wants 25 (*c*); checked: image, decode
+- `c.p25` "setecientos", 27.25.23 - read: `25`; the first transcription had 28, corrected in the review of PR #3163 on an enlarged image; checked: image, enlarged crop, decode
 - `c.p25` "Venad nado", 14.28.22.1 after *Venad* - read: `14.28.22.1`, as written; the sense wants *Venado* once; checked: image, decode
 - `c.p25` "Gucione", 20.2.25.23.1.14.27, also on c.p26 - read: `20.2.25.23.1.14.27`, as written; a name not identified; checked: image, enlarged crop, decode
 - `c.p26` "extravió", 16 - read: `16`; the sense wants 10 (*r*); checked: image, decode
 - `c.p26` "confusión", 19 - read: `19`; the sense wants 14 (*n*); checked: image, decode
-- `c.p26` "setenta", 7 - read: `7`; the sense wants 8 (*t*); checked: image, decode
+- `c.p26` "setenta", 14.8.28 - read: `8`; the first transcription had 7, corrected in the same review; checked: image, enlarged crop, decode
 - `c.p26` "..", clear word before 25.27.22 - read: struck through, not legible; checked: image, decode (no letter numbers there)
 
 ## Remaining gaps
 
-- code numbers 58, 61, 62, 84, 86, 108, 114, 121, 128, 151, 179, 189, 215 (23 places) - blocker: open-codes; the code list is not in the folder; context senses given above, none certain
+- code numbers 58, 61, 62, 84, 86, 108, 114, 121, 128, 151, 179, 189, 215 (23 places) - blocker: no-key-material; the code list is not in the folder; context senses given above, none certain
 - "Gucione" - blocker: no-key-material; probably a name, not identified in the sources searched
-- corrected words (4) - blocker: no-key-material; the numbers on the page are wrong and the draft is not in the folder
+- corrected words (3) - blocker: no-key-material; the numbers on the page are wrong and the draft is not in the folder
 
 ## Escalation
 

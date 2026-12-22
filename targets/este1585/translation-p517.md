@@ -1,6 +1,6 @@
 # este1585 - English translation of p. 517 (working translation of reading-p517.md)
 
-Strict read share (21 Dec 2026, #2991): **207/229 = 90.4%** certain words only (certain + probable = **227/229 = 99.1%**; **100% confirmed** word by word against the contemporary clear copy on Colbert 338 p. 515, see `p515-clear-copy.md`). `[Spain]` = the code word `y`, attested by the p. 513 margin decipherment and p. 515 clear copy; `[Savoy]` and `[you may please]` = restored from p. 515 (`‡` sign at L4 end and faint/cut final `z` at L29).
+Strict read share (21 Dec 2026, #2991): **207/229 = 90.4%** certain words only (certain + probable = **227/229 = 99.1%**; every word has a counterpart in the contemporary clear copy on Colbert 338 p. 515, from which the garbled or cut words are restored, see `p515-clear-copy.md`). `[Spain]` = the code word `y`, attested by the p. 513 margin decipherment and p. 515 clear copy; `[Savoy]` and `[you may please]` = restored from p. 515 (`‡` sign at L4 end and faint/cut final `z` at L29).
 
 "… since I wrote to you; and just now I have been told by a person who has in the past told me things that proved true, that the pope has
 been informed from the court of [Savoy] that this duke had received letters from the King of [Spain] asking him resolutely to make war on the

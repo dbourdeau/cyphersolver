@@ -10,7 +10,7 @@
 
 It is too lengthy to report what effort it cost to avert this storm and to keep myself here, inasmuch as **to encourage the Cardinal [Primate Radziejowski] I had to make use of the Bishop of [Poznań] and other confidants and friends of his.**
 
-Furthermore, on the occasion when the Cardinal conveyed the Royal resolution to me, **I did not fail to commend Your Royal Majesty's high interest to him most vigorously, also with the assurance of Your Royal Majesty's high [gratitude], and [found] him so well disposed that he declared he could give assurance that [the] Republic would not of its own accord consent to this undertaking.**
+Furthermore, on the occasion when the Cardinal conveyed the Royal resolution to me, **I did not fail to commend Your Royal Majesty's high interest to him most vigorously, also with the assurance of Your Royal Majesty's high gratitude, and [found] him so well disposed that he declared he could give assurance that [the] Republic would not of its own accord consent to this undertaking.**
 
 He only feared **that they might not [avoid being] drawn into it. I replied that His Eminence's powerful authority and influence could contribute much to ensure [that] this does not happen, and clearly noticed that he would gladly see his good intention seconded by a vigorous resistance in Livonia—just as he wondered greatly that the relief force (*Succurs*) from Finland,** of which people have already spoken for so long, **had not yet appeared, and that Dünamünde might [meanwhile] suffer distress.**
 

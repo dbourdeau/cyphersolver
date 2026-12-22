@@ -99,7 +99,7 @@ deciphered passages 1.0. His status: 5/6 pages transcribed; 1 more in part; 3/6 
 - **AI disclosure:** AI-assisted verification with `Gemini Helium High` (orchestrated by `Gemini Neon`); no human palaeographer check.
 - **Result (`verification_kubafracek/compare_blind_kubafracek.py`):** Strict 1-to-1 primary crosswalk to `lasry/report/images/key_1.png` (no context-sensitive rules) against `lasry/report/readable.md` gives **177 / 215 = 82.33%** aligned chars on f. 9r, **160 / 182 = 87.91%** on f. 10r, and **337 / 397 = 84.89%** overall. Visual adjudication on 3×–4× raw crops confirms Lasry's key and reading in substance.
 - **Minor discrepancies flagged for maintainers** (see `verification_kubafracek/report.md`):
-  - f. 9r line 2: `readable.md` writes `dilla`, while raw cipher ink clearly reads `della` (`a o p+~ 7`, matching interlinear *della*).
+  - f. 9r line 2: `readable.md` writes `dilla`; the cipher probably has `della` (`a o p+~ 7`, as in the interlinear *della*). The sign is an oval with a thin line running into it from above, which can be taken for `δ` (`i`); the frozen blind file has `d` here. Not certain (maintainers' review, 22 December 2026).
   - f. 9r lines 2 & 4: `expeditione`, `medesimi`, and `ascoltando` are printed in plain Roman text (cleartext) in `readable.md` even though all three are written in cipher on the manuscript scan (only the interlinear glosses are clear).
   - f. 10r line 2: `readable.md` reads `prolongare` (following the interlinear gloss), while the cipher encodes `q+` (`u`) → `prolungare`.
   - `key_1.png` omits/merges two clear f. 10r glyph variants: a crossed `λ`/`7` sign used 3× for `n` (`non`, `in`, `alcun`) and a wide-barred looped `b` used for `ss` in `esser`.

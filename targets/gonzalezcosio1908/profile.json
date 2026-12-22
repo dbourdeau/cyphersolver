@@ -448,17 +448,16 @@
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
   "method_basis": "No plaintext of these telegrams was used: the key comes from cribs suggested by the clear words written between the numbers. The one telegram deciphered at the time (jl10) was used only to check it.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "key_evidence": "Cribs in the clear context; checked on the pencil decipherment of jl10 (PDF 83): 47 of 47 numbers.",
-  "fraction_read": 0.865,
+  "fraction_read": 0.828,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py gonzalezcosio1908: 148 of 171 cipher words exactly as the key gives them; 23 corrected; 9 open code words not counted.",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 149 of 180 word places. docs/_replay.py: 150 of 171 words exact, 21 corrected, 9 open code places; jl02b *por* has one number too many.",
   "verification": [
    "matched control",
    "key confirms",
@@ -466,6 +465,12 @@
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11488: file, page and description.",
+    "date": "2026-12-21"
+   },
    {
     "who": "williamsv",
     "role": "solution",
@@ -483,23 +488,23 @@
   "gaps": [
    {
     "item": "code numbers 73, 77, 78, 82, 85, 89, 90",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "Words of a code list that is not in the folder."
    },
    {
-    "item": "21, 29, 59",
+    "item": "29, 59",
     "blocker": "too-short",
     "detail": "One number each where the sense wants another letter or none."
    },
    {
-    "item": "23 corrected words",
+    "item": "21 corrected words",
     "blocker": "no-key-material",
     "detail": "The numbers on the page are wrong, nearly always one figure; the ministry's drafts are not in the folder."
    },
    {
     "item": "jl04",
     "blocker": "no-key-material",
-    "detail": "4 of its 9 cipher words need a correction; the numbers on the page are wrong and the draft is not in the folder."
+    "detail": "4 of its 8 cipher words need a correction; the numbers on the page are wrong and the draft is not in the folder."
    }
   ],
   "texts": [
@@ -515,9 +520,16 @@
     "language": "es",
     "cipher_markup": "**",
     "cipher_words": 22,
-    "holes": 5,
-    "read_share": 0.773,
-    "summary": "Fifty men of the 18th to march to Casas Grandes, with the district judge, because a party of rebels has appeared there."
+    "holes": 7,
+    "read_share": 0.682,
+    "summary": "Fifty men of the 18th to march to Casas Grandes, with the district judge, because a party of rebels has appeared there.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; the order is clear, but two codes are open and five words are corrected."
+    }
    },
    {
     "doc": "j27b",
@@ -530,10 +542,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 16,
-    "holes": 0,
-    "read_share": 1.0,
-    "summary": "Authorises sixty more men for Ciudad Juárez, besides the fifty ordered to Casas Grandes."
+    "cipher_words": 17,
+    "holes": 3,
+    "read_share": 0.824,
+    "summary": "Authorises sixty more men for Ciudad Juárez, besides the fifty ordered to Casas Grandes.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; every letter word follows from the key; three code places are open."
+    }
    },
    {
     "doc": "jl02a",
@@ -546,10 +565,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 30,
-    "holes": 2,
-    "read_share": 0.933,
-    "summary": "Authorises bringing the first cadre of the Regiment in Durango by rail, and free use of the forces of the zone in urgent cases."
+    "cipher_words": 28,
+    "holes": 5,
+    "read_share": 0.821,
+    "summary": "Authorises bringing the first cadre of the Regiment in Durango by rail, and free use of the forces of the zone in urgent cases.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; the order is clear; three code places are open and two words are completed."
+    }
    },
    {
     "doc": "jl02b",
@@ -562,10 +588,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 18,
-    "holes": 0,
-    "read_share": 1.0,
-    "summary": "Asks the source of the report of an attack on Ciudad Juárez by a thousand men, which the ministry thinks unbelievable."
+    "cipher_words": 16,
+    "holes": 1,
+    "read_share": 0.938,
+    "summary": "Asks the source of the report of an attack on Ciudad Juárez by a thousand men, which the ministry thinks unbelievable.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Two plain sentences; one word has a doubled number."
+    }
    },
    {
     "doc": "jl03",
@@ -578,10 +611,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 18,
+    "cipher_words": 17,
     "holes": 3,
-    "read_share": 0.833,
-    "summary": "18,000 cartridges loaded for the Third Regiment and 8,000 for the Regiment in Durango."
+    "read_share": 0.824,
+    "summary": "18,000 cartridges loaded for the Third Regiment and 8,000 for the Regiment in Durango.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain dispatch note; three words corrected by one letter."
+    }
    },
    {
     "doc": "jl04",
@@ -594,9 +634,9 @@
     "state": "decoded, not read",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 9,
+    "cipher_words": 8,
     "holes": 4,
-    "read_share": 0.556,
+    "read_share": 0.5,
     "summary": "Authorises transport of dragoons to Temósachic and asks for the latest news from Palomas."
    },
    {
@@ -610,10 +650,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 33,
+    "cipher_words": 24,
     "holes": 3,
-    "read_share": 0.909,
-    "summary": "An escort to bring fifty prisoners from Casas Grandes by rail; a detachment of 25 men stays there."
+    "read_share": 0.875,
+    "summary": "An escort to bring fifty prisoners from Casas Grandes by rail; a detachment of 25 men stays there.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain order; three words corrected."
+    }
    },
    {
     "doc": "jl09",
@@ -627,9 +674,16 @@
     "language": "es",
     "cipher_markup": "**",
     "cipher_words": 17,
-    "holes": 3,
-    "read_share": 0.824,
-    "summary": "Asks the commander's opinion of the record of Santana Pérez of Yepómera, district of Guerrero."
+    "holes": 1,
+    "read_share": 0.941,
+    "summary": "Asks the commander's opinion of the record of Santana Pérez of Yepómera, district of Guerrero.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Plain question about Santana Pérez; only *pueblo* is corrected."
+    }
    },
    {
     "doc": "jl10",
@@ -645,7 +699,14 @@
     "cipher_words": 10,
     "holes": 0,
     "read_share": 1.0,
-    "summary": "The first cadre of the Regiment is not to be moved from Durango."
+    "summary": "The first cadre of the Regiment is not to be moved from Durango.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "One plain sentence; the pencil decipherment of the time on the form gives the same letters."
+    }
    },
    {
     "doc": "jl13",
@@ -658,10 +719,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 23,
-    "holes": 3,
-    "read_share": 0.87,
-    "summary": "The Third Corps of Rurales goes toward Casas Grandes, the consul at El Paso reporting arms smuggled that way."
+    "cipher_words": 21,
+    "holes": 4,
+    "read_share": 0.81,
+    "summary": "The Third Corps of Rurales goes toward Casas Grandes, the consul at El Paso reporting arms smuggled that way.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3158 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; one code is open and three words are corrected."
+    }
    }
   ]
  }

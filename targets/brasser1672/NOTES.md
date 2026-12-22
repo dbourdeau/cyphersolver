@@ -42,7 +42,7 @@ Both are on the archive's site in open viewing. Inv. 1622-1624 were looked throu
 
 ## The second copy
 The register copy has a different cipher: numbers going down from 31 = a to 9 = y, with a few larger numbers for whole words. We read it from the numbers before finding that the clerk's decipherment follows it with the note "naer het cijffer geaccordt", agreed with the cipher. From the numbers alone 179 of its 208 words are read; three code words come from the clerk. It is given in `parallel/` as a witness. It is not counted here.
-- **It bears out this reading.** 95.6% of the letters agree in order (`parallel/compare.py`); the best of 1,000 keys with shuffled values reaches 32.0%.
+- **It bears out this reading.** 95.4% of the letters agree in order (`parallel/compare.py`); the best of 1,000 keys with shuffled values reaches 32.0%.
 - **This letter fills the clerk's blank.** He wrote "om in ____ door te breecken" for the number 65. It is Holland.
 - **It corrects the clerk.** He has the lands lost "soo wel in Weden als in gulickerlant". The W is the same as in his "wel" just before it (checked on the archive's full image). "Weden" makes no sense here. This letter has "in neder als gvlicker landt": in the Netherlands and in Jülich. The numbers of the register copy itself give the same, "in neder alr in gvlickerlandt" (r for s in the third word), so the error is in the clerk's decipherment, not in the cipher.
 - The fifteen words that are holes in this letter all stand in the register: saecken, mogen, des, waer, offereert, breecken, t'attacqueren, geven, crychsvolck, staet, ick, by, treffen, howde, simpelyck. ("offereett" there has a slip of its own, in another letter.) They stay holes here, since the count is of what this letter's key gives.

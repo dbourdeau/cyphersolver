@@ -124,7 +124,7 @@
   {
    "date": "2026-12-22",
    "kind": "verification",
-   "what": "Review round 22 (PR #3045, AI agent review): counts, key replay and the comparison with the clear copy reproduce (52 of 54 words with the six code words from the clear copy, 43 of 54 by the key alone). The 48-settings test and its scores were not rerun: script, language model and rule file are not filed; a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones. Six passages seen on scan 0569. English of 'twee duysent ruiters off drie off meerder volck' corrected.",
+   "what": "Review round 22 (PR #3045, AI agent review): counts, key replay and the comparison with the clear copy reproduce (52 of 54 words with the six code words from the clear copy, 43 of 54 by the key alone). The 48-settings test could not be rerun then, because its files were not in the folder; they came with PR #3235 (settings_test/) and the rerun of 22 Dec 2026 gives the filed output exactly. In round 22 a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones. Six passages seen on scan 0569. English of 'twee duysent ruiters off drie off meerder volck' corrected.",
    "result": "partial"
   },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 225 tokens, 114 types, nl-modern order 4: reading -3.264 per letter; random keys -5.722 (z 8.4); key annealed onto shuffled ciphertext best -2.156 (mean -2.22, z -16.7); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"}

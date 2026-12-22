@@ -189,7 +189,7 @@
   {
    "date": "2026-12-22",
    "kind": "reading",
-   "what": "Mechanically decoded R0003744 00083R-00085R with Dörffler's original archival key (key_original.tsv + key_corrections.tsv, Chifferklaver vol. 3, III:20, transcribed by Mike German) via verify_1700_04_02.py: 0 unmapped codes across 682 groups; 207 of 220 cipher words read (94.1%, read in part: 201 exact + 6 single-digit scribal slips, 13 strict holes from Wachschlager's enciphering errors and one gutter-clipped ending).",
+   "what": "Mechanically decoded R0003744 00083R-00085R with Dörffler's original archival key (key_original.tsv + key_corrections.tsv, Chifferklaver vol. 3, III:20, transcribed by Mike German) via verify_1700_04_02.py: 0 unmapped codes across 682 groups; 207 of 220 cipher words read (94.1%, read in part: 204 exact + 3 single-digit scribal slips, 13 strict holes from Wachschlager's enciphering errors and one gutter-clipped ending).",
    "result": "worked"
   }
  ],
@@ -203,7 +203,7 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_27feb1699.md (12/16 sure) + verify_1700_04_02.py (207/220 = 94.1%, 201 exact + 6 one-digit slips, 13 strict holes) = 219/236 cipher words (92.8%).",
+  "fraction_read_source": "dudout/reading_27feb1699.md (12/16 sure) + verify_1700_04_02.py (207/220 = 94.1%, 204 exact + 3 one-digit slips, 13 strict holes) = 219/236 cipher words (92.8%).",
   "fraction_read": 0.928,
   "verification": [
    "key confirms",
@@ -237,7 +237,7 @@
     "detail": "Binding gutter hides the digits after 17 on 00084L."
    },
    {
-    "item": "[1700-04-02] Twelve Wachschlager enciphering omissions/multi-digit/whole-word slips (paepariret, psen, reconnfuissaece, 195 for die, zo, idesssen, schden, moinan, kuhllen, munte, interessn, nepetrirei)",
+    "item": "[1700-04-02] Twelve Wachschlager enciphering omissions/multi-digit/whole-word slips (paepariret, psen, 195 for die, hinei, zo, idesssen, schden, moinan, kuhllen, munte, interessn, and penetrirei, where the last digit of 112 is also hidden in the gutter)",
     "blocker": "no-key-material",
     "detail": "Digits are clear in ink and reflect the writer's own errors against Chifferklaver vol. 3, III:20."
    }
@@ -271,6 +271,7 @@
     "decryption": "decryption_1700-04-02.txt",
     "reading": "reading_1700-04-02.md",
     "translation": "translation_1700-04-02.md",
+    "reading_review": {"grade": "B", "by": "PR review of #3079 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the translation: it construes throughout (the Cardinal and the Republic, the succour from Finland, Dünamünde, the Oliva manifesto), with 13 holes marked. The replay gives 207 of 220 words. About 60 groups, every one-digit slip and most of the holes compared with the Riksarkivet images 00083-00085: five digits of the transcription corrected (84L_09 55 for 85, 84R_09 96 for 98, 84R_10 58 for 48, 84R_11 112 for 122, 85L_05 117.11[2] for 112 117), so three supposed writer's slips are not slips; 'hinei' is now a hole. The total does not change. The clerk's decipherment stands between most lines."},
     "language": "de",
     "state": "read in part",
     "cipher_words": 220,

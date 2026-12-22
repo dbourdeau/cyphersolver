@@ -4,7 +4,7 @@ Clear words of the telegrams are in roman type, deciphered words in **bold**. Ac
 
 ## r1 — Durango, 26 June 1908, no. 1
 
-Enterado superior telegrama de Ud. relativo **revoltosos** de **Viesca. Estoy list[o]** para [..]**ar** con el cuadro. Comunicaré a **cualqui**era **n[o]ticia**.
+Enterado superior telegrama de Ud. relativo **revoltosos** de **Viesca. Estoy listo** para [..]**ar** con el cuadro. Comunicaré a **cualqui**era **n[o]ticia**.
 
 ## r15 — Durango, 26 June 1908, no. 15
 

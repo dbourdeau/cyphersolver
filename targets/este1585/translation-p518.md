@@ -1,6 +1,6 @@
 # este1585 - English translation of p. 518 (working translation of reading-p518.md)
 
-Strict read share (21 Dec 2026, #2991): **96/108 = 88.9%** certain words only (certain + probable = **103/108 = 95.4%**; **100% confirmed** word by word against the contemporary clear copy on Colbert 338 p. 515, see `p515-clear-copy.md`). Combined letter pp. 517-518: **303/337 = 89.9% strict**. `[…]` = restored from p. 515 where the cipher has a clerk slip, garble, or gutter loss.
+Strict read share (21 Dec 2026, #2991): **96/108 = 88.9%** certain words only (certain + probable = **103/108 = 95.4%**; every word has a counterpart in the contemporary clear copy on Colbert 338 p. 515, from which the garbled or cut words are restored, see `p515-clear-copy.md`). Combined letter pp. 517-518: **303/337 = 89.9% strict**. `[…]` = restored from p. 515 where the cipher has a clerk slip, garble, or gutter loss.
 
 "[… I thought I should write these things to you, and that you should] refer them to His Majesty, being of the nature they are;
 so that it seems to me I must believe they are not likely to succeed [following] the pacification and reconciliation of the said marshal, as

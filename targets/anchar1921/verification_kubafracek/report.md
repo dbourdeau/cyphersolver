@@ -57,7 +57,7 @@ All disputed positions were inspected on raw 4× nearest-neighbor crops from the
 | `g30` | `eegff` | `?????` (note `ee?II`) | `35766` | masked | **Five letter-shift glyphs `eegff`** (or `eeqff`); final two characters are Hughes `f` rather than `I`. Masked in full in `witness.txt`. |
 | `g31` | `079?20` | `07920` | `07920` | — | **Worn/double-struck `9`.** Matches both `witness.txt` and NARA. |
 | `g37` | `161302` | `?????` (note `161302`) | `11302` | masked | **Exact match** with `witness.txt` comment (`161302`, 6 digits on tape). |
-| `g47` | `03313?` | **`03318`** | **`03313`** | p141 (`47.5`: NARA/blind `32=и` in `италии`, witness `82=ть`) | **Genuine discrepancy — error in `witness.txt`.** At 4× zoom d5 is unmistakably **`3`** with an open left side (identical to d2–d3 `33`; only a tiny ink speck sits near the gap, not a closed loop of `8`). Matches NARA `03313` and restores `32=и` in `италии`. |
+| `g47` | `03313?` | **`03318`** | **`03313`** | p141 (`47.5`: NARA/blind `32=и` in `италии`, witness `82=ть`) | **Probable error in `witness.txt`.** At 4× zoom d5 has the top of a **`3`**, but with extra ink at the left of the lower bowl that the clean `33` before it does not have; `3` is more likely than `8`, not certain. Matches NARA `03313` and restores `32=и` in `италии`. |
 | `g51` | `67319?` | `67319` | `67319` | — | **Worn/double-struck `9`.** Matches both `witness.txt` and NARA. |
 | `g58` | `34?714` | `39714` | `39714` | p110 (`58.2`: `90=п` in `зпт`, blind `40=ш`) | **Blind slip due to tape crease.** A sharp diagonal paper fold cuts through d2–d3, making the U-cup `9` resemble `4` compared against the intact `4` at d5. Ink supports `witness.txt` and NARA `39714`. |
 | `g67` | `1249:56` | `?????` (note `1249?56`) | `22456` | masked | **Exact match** with `witness.txt` comment (`1249?56`); separator is a literal colon `:`. |
@@ -68,7 +68,7 @@ All disputed positions were inspected on raw 4× nearest-neighbor crops from the
 ### Key findings
 
 1. **High overall agreement:** Blind transcription of the CAW-WBH witness agrees with `texts/ARAP177/witness.txt` at **379/382 (99.21%)** of mutually known digits and **198/205** decoded pairs.
-2. **One genuine transcription error found in `witness.txt`:** `g47` reads **`03313`** (not `03318`), matching NARA `03313` and restoring `32 = и` in `италии` (pair 141).
+2. **One probable transcription error found in `witness.txt`:** `g47` probably reads **`03313`** (not `03318`), matching NARA `03313` and restoring `32 = и` in `италии` (pair 141).
 3. **Additional ink readings for masked `?` slots:** `g22` d4 (`7` overstruck → `57 = бо` in `больше`), `g27` d1 (`5` faint → `95 = "` opening quote), `g05` d1 (`1`, reception error vs NARA `4`), `g08` d3 (`3`, indicator), and `g85` d5 (`1:`, indicator).
 4. **Two blind slips adjudicated in favor of `witness.txt`:** `g58` d2 (`9`, distorted by a diagonal crease in the paper tape) and `g13` d3 (`6`, partly obscured by a brown ink stain).
 
@@ -80,4 +80,4 @@ All disputed positions were inspected on raw 4× nearest-neighbor crops from the
 - **`g22` d4 (`7` overstruck):** Faint diagonal stroke beside the stem gives a `V`-like outline; both NARA and `57 = бо` (`больше`) confirm `7`.
 - **`g30` (`eegff`):** Non-numeric five-letter Hughes glitch; the `g` could also be read as `q`.
 - **Service header/trailer spellings:** `osno do msx` (damaged Hughes `k` vs `x`), `ldz 5/9: "=` (slash vs `7`). Neither affects cipher decoding.
-- **Note on `SHA256SUMS.txt`:** `targets/anchar1921/SHA256SUMS.txt` records the digest of `NOTES.md` alongside the edition files. Per verification protocol, `SHA256SUMS.txt` and all existing transcription, key, reading, translation, and replay files are left untouched in this PR; appending the verification note to `NOTES.md` will therefore show a changed digest for `NOTES.md` until a maintainer updates `SHA256SUMS.txt`.
+- **Note on `SHA256SUMS.txt`:** `targets/anchar1921/SHA256SUMS.txt` records the digest of `NOTES.md` alongside the edition files. All existing transcription, key, reading, translation, and replay files are left untouched in this PR; only the `NOTES.md` line of `SHA256SUMS.txt` was updated, for the added note.

@@ -164,9 +164,9 @@
   "outcome": {
     "class": "not read",
     "key": "partial",
-    "method": "key recovered based on plaintext from external sources",
+    "method": "key recovered based on adjacent plaintext",
     "method_basis": "Opener 6 (k=6) and 15 alphabetical nomenclator codes were recovered from contemporary glosses on sibling leaf f444 (48902534); openers 33 (k=4) and 34 (k=5) were recovered from the 11 bare spelled-out words of f524 (48902614). 38 distinct nomenclator codes remain open, so both texts are honestly classed 'decoded, not read'.",
-    "key_evidence": "Opener 6 reproduces 9/9 contemporary glossed words on f444 (48902534) and 3/3 bare words on f524; openers 33 and 34 reproduce 8/8 remaining bare words on f524 (including Dutch 'scheepsmeter', corroborated by clear-text ship-measuring on f523r). Statistical check on 91 body-letter tokens gives z=6.3 (p=0.005) vs random keys.",
+    "key_evidence": "Opener 6 reproduces 9/9 contemporary glossed words on f444 (48902534) and 3/3 bare words on f524; openers 33 and 34 reproduce 8/8 remaining bare words on f524 (including Dutch 'scheepsmeter', corroborated by clear-text ship-measuring on f523r). Statistical check on 90 body-letter tokens gives z=6.1 (p=0.005) vs random keys.",
     "fraction_read": 0.2353,
     "fraction_read_method": "measured",
     "fraction_read_source": "16 of 68 cipher words/codes (11/11 spelled words on f524 + 5/57 nomenclator code occurrences across f522r-f524; 106/158 = 67.1% of raw numeric tokens) deterministically decoded via verify_replay.py.",

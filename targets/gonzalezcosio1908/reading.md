@@ -32,7 +32,7 @@ Sírvase Ud. ordenar **vay[a a] Casas** Grande**s** es**colta compet**en**te** p
 
 ## jl09 — México, 9 July 1908, no. 10; signed José M. Mier
 
-Sírvase Ud. **decir por** esta **vía** con**cepto** que **tiene** forma**do** Hante**cedent**es del Fosan**tana Pérez** que es**tá en el pueb[lo]** de **Yepom** es **distrito** de **[G]uerr[e]r[o]** de ese **esta[d]o**.
+Sírvase Ud. **decir por** esta **vía** con**cepto** que **tiene** forma**do** Hante**cedent**es del Fosan**tana Pérez** que es**tá en el pueb[lo]** de **Yepom** es **distrito** de **Guerrero** de ese **estado**.
 
 ## jl10 — México, 10 July 1908, no. 22; signed G. Cosío
 

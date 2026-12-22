@@ -118,23 +118,28 @@
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
   "method_basis": "No plaintext of this telegram was used: the key comes from a crib suggested by the clear words around the numbers and the order of the consonants.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "key_evidence": "Crib contramarchó; the letters fall in reverse alphabetical order; control z = 5.5.",
-  "fraction_read": 0.904,
+  "fraction_read": 0.653,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py corella1872: 47 of 52 words spelt in letter numbers exactly as the key gives them; 5 corrected; 23 code places (13 numbers) open and not counted. With them counted as holes, 47 of 75.",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 49 of 75 word places. docs/_replay.py: 49 of 52 words spelt in letters exact, 3 corrected; 23 code places (13 numbers) open.",
   "verification": [
    "matched control",
    "historical consistency"
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11476: file, page and description.",
+    "date": "2026-12-21"
+   },
    {
     "who": "williamsv",
     "role": "solution",
@@ -146,7 +151,7 @@
   "gaps": [
    {
     "item": "code numbers 58-215",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "23 places, 13 numbers; the code list is not in the folder."
    },
    {
@@ -172,15 +177,16 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 52,
-    "holes": 5,
-    "read_share": 0.904,
+    "cipher_words": 75,
+    "holes": 26,
+    "read_share": 0.653,
     "summary": "A column sent toward Venado against the bands marches back at night; the infantry scouts lose their way, fire is exchanged, and 130 men run off in the confusion.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude Opus 5.5 (the solver's own session; not independent)",
+     "by": "PR review of #3163 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
      "date": "2026-12-22",
-     "note": "Coherent report with 23 code places open as [..]; the senses of the commonest codes are clear from context but left unread; \"Gucione\" unidentified."
+     "note": "Connected Spanish report where the letter words follow from the key; 23 code places are open, so the links between some phrases are not certain."
     }
    }
   ]

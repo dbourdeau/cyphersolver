@@ -109,8 +109,9 @@ Lasry sent his report on this item as a PDF, extracted with `research/reading_au
   - Zero unaccounted character diffs across all 16 spans (2,227 normalised characters) after the 4 documented token divergences.
 - **Visual adjudication (5×–6× raw scan crops; see `verification_kubafracek/report.md`):**
   - *Blind slips (3):* `f312 L05 tok2` (`192?` vs ink `112` = `com` in `compties`), `f315 L09 tok14` (`11?` vs sublinear double-caret on `388` = `occasion`), and `f315 L07 tok12` (missed truncation underline on `455_` = `pou`).
-  - *Ambiguous ink (1):* `f316 L11 tok11` (`397` vs `337` = `mi` in `Niemirova`; middle digit has a closed upper bowl closely resembling `9`, resolved to `337` by historical/plaintext context).
+  - *Blind slip, called ambiguous in the report (1):* `f316 L11 tok11` (`397` vs `337` = `mi` in `Niemirova`). The scan has `337` (maintainers' AI review, 22 December 2026).
+  - *Mark missed by the check (1):* `f316 L03` has the same underline under `228` as under `133`. Neither the blind file nor the strict count (809/815) records it; *favorables* does not change (maintainers' AI review, 22 December 2026).
   - *Genuine discrepancies flagged for maintainers (2):*
-    1. `f316` (fol. 146r) `L10 tok4`: ink clearly shows **`36`** (matching the scribe's open-curved `3` in `325` and `394`), a scribal truncation of `367` (`ni`) in `plé[ni]potenciaires`, rather than `96 ?` in `lasry/report/images/key_3.png`.
+    1. `f316` (fol. 146r) `L10 tok4`: ink clearly shows **`36`** (matching the scribe's open-curved `3` in `325` and `394`), probably `367` (`ni`) with the last digit left out, in `plé[ni]potenciaires`, rather than `96 ?` in `lasry/report/images/key_3.png`.
     2. `f315` (fol. 145v) `L02 tok13`: ink clearly shows a diagonal truncation underline **`133_`** (`cou`, dropping final `r` from `133` = `cour`, parallel to `46_` = `ave` and `48_` = `avoi`), yielding `decouvrir` rather than Lasry's `decourvrir`.
 - Existing Lasry readings, key images, scores, and `reading_review` were left unchanged.

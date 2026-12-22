@@ -492,7 +492,7 @@
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "Full diplomatic transcription of contemporary clear French copy Colbert 338 p. 515 (p515-clear-copy.md, incl. French postscript) and word-by-word comparison with pp. 517 (229/229 confirmed; strict 207/229 = 90.4%) and 518 (108/108 confirmed; strict 96/108 = 88.9%). Updated p. 523 reading copy, key.tsv value_reading, and mechanical decryption (strict 165/195 = 84.6%, up from 73.0%); p. 513 (41/47 = 87.2%); f. 271 v (137/160 = 85.6%). Transcribed contemporary interlinear glosses of f. 272 r (128/179 = 71.5%) and f. 272 v (82/120 = 68.3%, plus partial clear foot; K-C05 remains failed). Negative result: no clear copy of p. 523 found in Colbert 338 views f260-f269, f274 (p. 521), f276-f280.",
+   "what": "Full diplomatic transcription of contemporary clear French copy Colbert 338 p. 515 (p515-clear-copy.md, incl. French postscript) and word-by-word comparison with pp. 517 (strict 207/229 = 90.4%) and 518 (strict 96/108 = 88.9%). Updated p. 523 reading copy, key.tsv value_reading, and mechanical decryption (strict 165/195 = 84.6%, up from 73.0%); p. 513 (41/47 = 87.2%); f. 271 v (137/160 = 85.6%). Transcribed contemporary interlinear glosses of f. 272 r (128/179 = 71.5%) and f. 272 v (82/120 = 68.3%, plus partial clear foot; K-C05 remains failed). Negative result: no clear copy of p. 523 found in Colbert 338 views f260-f269, f274 (p. 521), f276-f280.",
    "result": "partial"
   }
  ],
@@ -508,7 +508,7 @@
   "fraction_read": 0.846,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "README read bar applied strictly, per page, never pooled (certain words only; probable, restored and unresolved words are holes). fraction_read is p. 523, the page first written up: 165/195 = 84.6% (up from 146/200 = 73.0% at PR #767; 5 non-word null tokens removed; certain + probable 181/195 = 92.8%). Other pages (21 Dec 2026, #2991): p. 517 207/229 = 90.4% (was 203/231 = 87.9%; 'vueillez' counted as 1 word instead of 3 fragments; 229/229 confirmed vs p. 515; certain + probable 227/229 = 99.1%), p. 518 96/108 = 88.9% (was 87/108 = 80.6%; 108/108 confirmed vs p. 515; certain + probable 103/108 = 95.4%), p. 513 41/47 = 87.2% (was 39/47 = 83.0%; certain + probable 43/47 = 91.5%), BnF fr. 16041 f. 271 v 137/160 = 85.6% (was 136/160 = 85.0%; certain + probable 152/160 = 95.0%), f. 272 r 128/179 = 71.5% (was 125/179 = 69.8%; certain + probable 158/179 = 88.3%), f. 272 v 82/120 = 68.3% (was 79/120 = 65.8%; certain + probable 93/120 = 77.5%). All seven remain read in part.",
+  "fraction_read_source": "README read bar applied strictly, per page, never pooled (certain words only; probable, restored and unresolved words are holes). fraction_read is p. 523, the page first written up: 165/195 = 84.6% (up from 146/200 = 73.0% at PR #767; 5 non-word null tokens removed; certain + probable 181/195 = 92.8%). Other pages (21 Dec 2026, #2991): p. 517 207/229 = 90.4% (was 203/231 = 87.9%; 'vueillez' counted as 1 word instead of 3 fragments; certain + probable 227/229 = 99.1%), p. 518 96/108 = 88.9% (was 87/108 = 80.6%; certain + probable 103/108 = 95.4%), p. 513 41/47 = 87.2% (was 39/47 = 83.0%; certain + probable 43/47 = 91.5%), BnF fr. 16041 f. 271 v 137/160 = 85.6% (was 136/160 = 85.0%; certain + probable 152/160 = 95.0%), f. 272 r 128/179 = 71.5% (was 125/179 = 69.8%; certain + probable 158/179 = 88.3%), f. 272 v 82/120 = 68.3% (was 79/120 = 65.8%; certain + probable 93/120 = 77.5%). All seven remain read in part.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -657,14 +657,14 @@
     "language": "fr",
     "state": "read in part",
     "read_share": 0.904,
-    "summary": "The writer hears that the pope was told, from the court of [Savoy] (distinct sign ‡, confirmed by p. 515), that 'this duke' had letters from the King of [Spain] urging him to make war on the King and protect Marshal de Montmorency; he doubts it, explains Montmorency's fears of Joyeuse around Clermont-de-Lodève and his letters to [Spain], and hopes Poigny's mission has calmed him, as the levy of 4,000 foot in the State of Milan has melted away. 229/229 confirmed against contemporary clear copy p. 515.",
+    "summary": "The writer hears that the pope was told, from the court of [Savoy] (distinct sign ‡, confirmed by p. 515), that 'this duke' had letters from the King of [Spain] urging him to make war on the King and protect Marshal de Montmorency; he doubts it, explains Montmorency's fears of Joyeuse around Clermont-de-Lodève and his letters to [Spain], and hopes Poigny's mission has calmed him, as the levy of 4,000 foot in the State of Milan has melted away. Compared word by word with the contemporary clear copy p. 515.",
     "reading_review": {
      "grade": "A",
      "by": "an AI model (for Brice Dudout)",
      "date": "2026-11-13",
      "note": "Read as sentences 13 Nov 2026 by one AI reader: 201 certain, 22 probable, 3 restored, 5 unresolved of 231 words (96.5%), each probable word justified in reading-p517.md; the code word y restored as Spain by sense only. No palaeographer checked the page."
     },
-    "note": "read_share is the strict share (21 Dec 2026, #2991): 207 certain of 229 words = 90.4% (up from 203/231 = 87.9%; original 231 split 'vueillez' into 3 fragments); 20 probable, 2 restored ([Savoye], [vueillez]), 0 unresolved. 229/229 confirmed word by word against contemporary clear copy p. 515 (p515-clear-copy.md). Certain + probable = 227/229 = 99.1%. Existing reading_review preserved untouched."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 207 certain of 229 words = 90.4% (up from 203/231 = 87.9%; original 231 split 'vueillez' into 3 fragments); 20 probable, 2 restored ([Savoye], [vueillez]), 0 unresolved. Every word has a counterpart in the contemporary clear copy p. 515 (p515-clear-copy.md); the restored words are taken from it. Certain + probable = 227/229 = 99.1%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p518",
@@ -676,14 +676,14 @@
     "language": "fr",
     "state": "read in part",
     "read_share": 0.889,
-    "summary": "End of the p. 517 letter: the writer asks that the news be referred to His Majesty and doubts it bodes well for the pacification with Montmorency; going to his audience before closing his letters, he discussed Languedoc with the Pope, who ordered him to do all he can so that the King comes to terms with Marshal de Montmorency to calm the troubles in such [countries]. 108/108 confirmed against contemporary clear copy p. 515 (which also preserves the postscript in clear French).",
+    "summary": "End of the p. 517 letter: the writer asks that the news be referred to His Majesty and doubts it bodes well for the pacification with Montmorency; going to his audience before closing his letters, he discussed Languedoc with the Pope, who ordered him to do all he can so that the King comes to terms with Marshal de Montmorency to calm the troubles in such [countries]. Compared word by word with the contemporary clear copy p. 515 (which also preserves the postscript in clear French).",
     "reading_review": {
      "grade": "B",
      "by": "an AI model (for Brice Dudout)",
      "date": "2026-11-14",
      "note": "Read as sentences 13 Nov 2026 by one AI reader, updated 14 Nov 2026 after a blind shape sheet answered by Brice Dudout (L1 '6' = plain o): 87 certain, 16 probable, 1 restored, 4 unresolved of 108 words (95.4%); each probable word justified in reading-p518.md; new shapes take probable, unvalidated values. With p. 517 the letter is 96.2%. No palaeographer checked the page."
     },
-    "note": "read_share is the strict share (21 Dec 2026, #2991): 96 certain of 108 words = 88.9% (up from 87/108 = 80.6%); 7 probable (incl. {la} with 'a' in gutter), 5 restored ([suivant], [fermer], [Sa], [m'a donné], [pays]), 0 unresolved. 108/108 confirmed word by word against p. 515 (p515-clear-copy.md). Certain + probable = 103/108 = 95.4%. Existing reading_review preserved untouched."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 96 certain of 108 words = 88.9% (up from 87/108 = 80.6%); 7 probable (incl. {la} with 'a' in gutter), 5 restored ([suivant], [fermer], [Sa], [m'a donné], [pays]), 0 unresolved. Every word has a counterpart on p. 515 (p515-clear-copy.md); the restored words are taken from it. Certain + probable = 103/108 = 95.4%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p513",

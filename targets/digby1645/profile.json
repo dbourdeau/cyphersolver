@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "digby1645",
- "title": "George Lord Digby to George Lord Goring (4 July 1645, cat. 4703) and to John Lord Culpeper (12 August 1645, cat. 4704), HMC Portland I pp. 231–232 and 245–246: combination-code nomenclator with Rothwell's 1894 partial key audited, 301/301 groups verified on scans, f1/f2→e1/e2 typo fixed, and Johansson's 1–89 nulls hypothesis tested and refuted (read in part)",
+ "title": "George Lord Digby to George Lord Goring (4 July 1645, cat. 4703) and to John Lord Culpeper (12 August 1645, cat. 4704), HMC Portland I pp. 231–232 and 245–246: combination-code nomenclator with Rothwell's 1894 partial key audited, 301/301 groups verified on scans, f1/f2→e1/e2 typo fixed, and Johansson's 1–89 nulls hypothesis tested and refuted (decoded, not read)",
  "documents": [
   {
    "id": "4703",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Oxford, Bodleian Libraries, MS. Nalson 4, item 7 (HMC Portland I, 1891, pp. 231–232)",
    "date": "4 July 1645",
    "year": 1645,
@@ -37,7 +37,7 @@
   },
   {
    "id": "4704",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Oxford, Bodleian Libraries, MS. Nalson 4, item 34 (HMC Portland I, 1891, pp. 245–246)",
    "date": "12 August 1645",
    "year": 1645,
@@ -152,7 +152,7 @@
     "repeat/pattern analysis",
     "key-structure hypothesis"
    ],
-   "what": "Tested Vincent Johansson's hypothesis (#2637: only multiples of 10 below 90 are nulls) and Rothwell's assertion (all 1–89 are uniform nulls) via control_test.py (20,000 seeded trials). Both pure models are refuted: multiples of 10 occur 1/99 (p=0.00035; 20–89: 1/56, p=0.01970; 90+: 7/80 = 8.8%), 6 (x14) behaves as a favoured null; yet 20–89 IC=0.0416 (p<0.00005), 8/8 doubletons split (1,1) (p=0.00375), and 5 low-touch trigrams repeat vs 0.39 expected (p=0.00020).",
+   "what": "Tested Vincent Johansson's hypothesis (#2637: only multiples of 10 below 90 are nulls) and Rothwell's assertion (all 1–89 are uniform nulls) via control_test.py (20,000 seeded trials). Johansson's rule is refuted, and the numbers were not chosen evenly (nulls as such are not excluded): multiples of 10 occur 1/99 (p=0.00035; 20–89: 1/56, p=0.01970; 90+: 7/80 = 8.8%), 6 (x14) behaves as a favoured null; yet 20–89 IC=0.0416 (p<0.00005), 8/8 doubletons split (1,1) (p=0.00375), and 5 low-touch trigrams repeat vs 0.39 expected (p=0.00020).",
    "result": "ruled out"
   },
   {
@@ -183,7 +183,7 @@
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "not read",
   "key": "partial",
   "method": "read with known key",
   "first_break": false,
@@ -193,10 +193,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.479,
+  "fraction_read": 0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "decode.py on transcription.tsv + key.tsv, excluding contested low numbers 1–89 (113 tokens) and clear text: 90 sure of 188 non-(1–89) cipher groups (4703: 38/85 = 0.447; 4704: 52/103 = 0.505). Including multi-occurrence Rothwell guesses: 126/188 (0.670). Including all guesses/prose glosses: 161/188 (0.856).",
+  "fraction_read_source": "Decoded, not read: the cipher passages do not build sentences without the guessed words. Decoded share, not a read share: decode.py on transcription.tsv + key.tsv, excluding contested low numbers 1–89 (113 tokens) and clear text: 90 sure of 188 non-(1–89) cipher groups (4703: 38/85 = 0.447; 4704: 52/103 = 0.505). Including multi-occurrence Rothwell guesses: 126/188 (0.670). Including all guesses/prose glosses: 161/188 (0.856).",
   "codes_open": {
    "open": 21,
    "total": 101,
@@ -209,6 +209,12 @@
   ],
   "provenance": "mixed",
   "credits": [
+   {
+    "who": "rothwell",
+    "role": "prior solution",
+    "date": "1894",
+    "note": "Printed the partial key and a partial reading of both letters in HMC Portland III, pp. xi-xiii"
+   },
    {
     "who": "aymeloglu",
     "role": "pointer",
@@ -239,9 +245,9 @@
    },
    {
     "who": "kubafracek",
-    "role": "solution",
+    "role": "key corrected",
     "date": "2026-12-22",
-    "note": "Verified remaining 21/301 groups on HMC Portland I scans, corrected Rothwell's f1/f2->e1/e2 typo, refuted l4=turn and tested both #2637 and Rothwell's uniform-nulls assertion, and built decode.py and control_test.py (with Gemini Helium High and Gemini Neon; no independent human check). Prior partial key and reading by Col. J. S. Rothwell (1894)."
+    "note": "Verified remaining 21/301 groups on HMC Portland I scans, corrected Rothwell's f1/f2->e1/e2 typo, refuted l4=turn and tested #2637 and Rothwell's statement that 1-89 are nulls, and built decode.py and control_test.py (with Gemini Helium High and Gemini Neon; no independent human check). Prior partial key and reading by Col. J. S. Rothwell (1894)."
    }
   ],
   "gaps": [
@@ -274,7 +280,7 @@
     "decryption": "decryption_4703.txt",
     "reading": "reading_4703.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 85,
     "holes": 47,
     "read_share": 0.447,
@@ -288,7 +294,7 @@
     "decryption": "decryption_4704.txt",
     "reading": "reading_4704.md",
     "language": "en",
-    "state": "read in part",
+    "state": "decoded, not read",
     "cipher_words": 103,
     "holes": 51,
     "read_share": 0.505,

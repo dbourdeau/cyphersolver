@@ -190,23 +190,28 @@
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
-  "first_break": true,
   "method_basis": "No plaintext of these telegrams was used: the key comes from cribs suggested by the clear words written between the numbers.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "key_evidence": "Cribs in the clear context; the key's letters fall in an ordered alphabet; the pencil letters p r e p on PDF 14 agree.",
-  "fraction_read": 0.898,
+  "fraction_read": 0.83,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py rivera1908: 44 of 49 cipher words exactly as the key gives them; 5 corrected; 4 open code words not counted.",
+  "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 44 of 53 word places. docs/_replay.py: 45 of 49 words exact, 4 corrected, 4 open code places; *noticia* in r1 has one number too many.",
   "verification": [
    "matched control",
    "historical consistency"
   ],
   "provenance": "contributed",
   "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11490: file, page and description.",
+    "date": "2026-12-21"
+   },
    {
     "who": "williamsv",
     "role": "solution",
@@ -218,11 +223,11 @@
   "gaps": [
    {
     "item": "code numbers 73, 74, 91, 92",
-    "blocker": "open-codes",
+    "blocker": "no-key-material",
     "detail": "Words of a code list that is not in the folder."
    },
    {
-    "item": "5 corrected words",
+    "item": "4 corrected words",
     "blocker": "no-key-material",
     "detail": "The numbers on the page are wrong; the draft is not in the folder."
    }
@@ -239,10 +244,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 7,
-    "holes": 1,
-    "read_share": 0.857,
-    "summary": "Acknowledges the order about the rebels of Viesca; ready to move with the cadre."
+    "cipher_words": 8,
+    "holes": 2,
+    "read_share": 0.75,
+    "summary": "Acknowledges the order about the rebels of Viesca; ready to move with the cadre.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected Spanish; the sense is clear; one code is open and one word has a doubled number."
+    }
    },
    {
     "doc": "r15",
@@ -258,7 +270,14 @@
     "cipher_words": 10,
     "holes": 2,
     "read_share": 0.8,
-    "summary": "Has 2,050 cartridges, enough for eighteen a man."
+    "summary": "Has 2,050 cartridges, enough for eighteen a man.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "One plain sentence; two words corrected by one letter."
+    }
    },
    {
     "doc": "r13",
@@ -271,10 +290,17 @@
     "state": "read in part",
     "language": "es",
     "cipher_markup": "**",
-    "cipher_words": 32,
-    "holes": 2,
-    "read_share": 0.938,
-    "summary": "Hornos besieged, fifty rebels toward Jimulco, a fight at Matamoros; Guadalupe and Cuencamé told to scout and arm."
+    "cipher_words": 35,
+    "holes": 5,
+    "read_share": 0.857,
+    "summary": "Hornos besieged, fifty rebels toward Jimulco, a fight at Matamoros; Guadalupe and Cuencamé told to scout and arm.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3159 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Connected report with places that fit June 1908; three codes open and two words corrected."
+    }
    }
   ]
  }

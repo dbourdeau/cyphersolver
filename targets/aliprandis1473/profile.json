@@ -257,12 +257,7 @@
     "holes": 61,
     "read_share": 0.838,
     "note": "Strict count (22 Dec 2026 blind R5512 sign audit): 316 of 377 non-code words unmarked (83.8%), 61 holes (39 loop-O [b/h] words incl. L11.10 hLRv1O5, 15 unclear/emended slots, 6 ?-marked bracketed groups, and [22]). Of 391 total slots, 14 are certain unexpanded code-groups ([Lxxxx], [80] x 8, [20], [70] x 3, [90]). Prior PR #2987 strict count was 302/379 (79.7%, 77 holes).",
-    "reading_review": {
-     "grade": "B",
-     "by": "PR review of #2987 (AI agent, for the maintainers); not a person",
-     "date": "2026-12-21",
-     "note": "Key replay exact (391 slots, 0 mismatches). Lines 1-3 and 19-20 were checked on the DECODE image in the review of #2736. The Italian reads in sentences and agrees with the printed summary, CSP Milan I no. 245. Not A: 348 of 379 slots are counted read but only 302 are unmarked, and the transcription is not blind."
-    }
+    "reading_review": {"grade": "B", "by": "PR review of #3190 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read reading.md against r5512_decryption_v2.txt: the Italian builds sentences from start to end (the Guelders match, the talks with the three estates, the galleys at Bruges, the ban on lading) and agrees with the printed summary, CSP Milan I no. 245. decode.py --v2 replays 391 slots with no mismatch. B, not A: 61 of 377 words are holes, 39 of them the b/h loop sign, and five or six settled words rest on worn or blotted signs."}
    }
   ],
   "notes": "Follow-up to #2699, #2736, and #2987. Sibling Family K records R5511 and R5513 stay untouched in targets/sforza1598/outside_prabal-rje_2026-11-19/ as decoded, not read. Blind sign-by-sign transcription of R5512 P1 completed 2026-12-22 (transcription_r5512_fresh_kuba.txt, LF SHA-256 6ec49f463f6578bda3e037883e3d4221ffe3494403dcffdcb74f590a289ccea3; blind order rests on our own record since first published here). No DECODE images included."

@@ -89,7 +89,7 @@
     },
     {
       "id": "17020731",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Academia das Ciências de Lisboa, Série Azul 554, ff. 272–273",
       "date": "31 July 1702",
       "year": 1702,
@@ -222,7 +222,7 @@
       "technique": [
         "manual reconstruction"
       ],
-      "what": "Independent blind verification (Jakub Frąckiewicz, AI-assisted with Gemini Helium High; no human palaeographer check) of all 309 cipher groups across all 4 letters (ma0554_md.pdf pp. 45-46, 49, 228, 275): 304/309 (98.38%) raw exact, 307/309 (99.35%) normalized agreement (17010330: 85/85, 17010406: 125/125, 17020426: 50/50, 17020731: 47/49). Frozen blind LF SHA-256 49f22efb7631002e571af313620fba5952e22821298efe3acdb497a9dbad2dad. Two ink discrepancies in 17020731: #2 reads 36 (nam, not 56 nim; resolves [?nim]) and #26 reads 26 (literal ncutros, probable scribal slip for 16 neutros). Existing transcriptions, readings, and scores left unchanged; see verification_kubafracek/report.md.",
+      "what": "Independent blind verification (Jakub Frąckiewicz, AI-assisted with Gemini Helium High; no human palaeographer check) of all 309 cipher groups across all 4 letters (ma0554_md.pdf pp. 45-46, 49, 228, 275): 304/309 (98.38%) raw exact, 307/309 (99.35%) normalized agreement (17010330: 85/85, 17010406: 125/125, 17020426: 50/50, 17020731: 47/49). Frozen blind LF SHA-256 49f22efb7631002e571af313620fba5952e22821298efe3acdb497a9dbad2dad. Two differences in 17020731, both checked on the scan in the PR review (AI agent): #2 reads 36 (nam, not 56 nim) and was corrected here; #26 stays 16 (neutros), the blind 26 being a slip. See verification_kubafracek/report.md.",
       "result": "worked"
     }
   ],
@@ -262,10 +262,10 @@
     "method": "key recovered from ciphertext-only",
     "method_basis": "The March and April 1701 passages supplied the training signs. A letter of 13 April identifies the cipher previously used as that of the Viscount of Fonte Arcada. Later image and word checks supplied the readings 51=l and 31=b.",
     "key_evidence": "The planted alphabet gave 202/204 correct. On 26 April and 31 July 1702 the frozen fit mapped 46/50 and 49/49 groups. Zero of 1,000 fixed-key controls matched either held-out score. Independent image transcription agreed on 59/59 groups.",
-    "fraction_read": 0.813,
+    "fraction_read": 0.827,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 61 of 75 = 0.813. letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17010330 17/23; 17010406 25/28; 17020426 9/13; 17020731 10/11. Holes by cause: 10 sign without a value, 4 spelling. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
+    "fraction_read_source": "Whole letters, unit words: strict words over all word slots, 62 of 75 = 0.827 (61 before the correction of 22 December 2026). letters/*/words.tsv divides every cipher group of each letter into word slots (positions in audit-transcription.tsv where present, otherwise transcription.tsv); a slot is read only when its signs, under the table frozen before the test (the local June key for 21 June 1698), spell an accepted historical form. Counted by read_share() in targets/foyos1697/edition.py, which replay.py runs and checks against this field. Per letter: 17010330 17/23; 17010406 25/28; 17020426 9/13; 17020731 11/11. Holes by cause: 10 sign without a value, 3 spelling. A lower bound: words that read only with values settled after the test are holes. Clear writing is excluded.",
     "gaps": [
       {
         "item": "Code groups without a value: 8 word slots (the larger codes for names or powers, such as 139, 166, 169 and 170)",
@@ -278,7 +278,7 @@
         "detail": "two occurrences only; a clear copy or the key would confirm them."
       },
       {
-        "item": "Spelling under the frozen table: 4 word slots (liga twice and bombas, which read with 51 = l and 31 = b found after the fit, and one word on 31 July 1702)",
+        "item": "Spelling under the frozen table: 3 word slots (liga twice and bombas, which read with 51 = l and 31 = b found after the fit)",
         "blocker": "no-key-material",
         "detail": "51 = l and 31 = b rest on these same letters; a clear copy (BNP COD. 9595–9599 or BnF Portugais 18) or the Fonte Arcada key would let them count."
       }
@@ -304,7 +304,7 @@
         "who": "kubafracek",
         "role": "verification",
         "date": "2026-12-22",
-        "note": "Independent blind verification of all 309 groups across 4 letters (AI-assisted with Gemini Helium High; 307/309 normalized, 2 ink discrepancies documented in 17020731)."
+        "note": "Independent blind verification of all 309 groups across 4 letters (AI-assisted with Gemini Helium High; 307/309 normalized; of the 2 differences in 17020731 one corrected our transcription, 56 to 36, and one was a slip of the check)."
       }
     ],
     "texts": [
@@ -368,7 +368,7 @@
       {
         "doc": "17020731",
         "language": "pt",
-        "state": "read in part",
+        "state": "read",
         "transcription": "letters/17020731/transcription.tsv",
         "decryption": "letters/17020731/decryption.tsv",
         "reading": "letters/17020731/reading.md",
@@ -377,11 +377,11 @@
         "summary": "I have arranged for us to remain neutral … given the difficulty of obtaining the requested aid.",
         "reading_review": {
           "grade": "B",
-          "by": "PR review of #1867 (AI agent, for the maintainers); not a person",
-          "date": "2026-12-11",
+          "by": "PR review of #3111 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
           "reader_kind": "model",
           "independent": true,
-          "note": "One sentence (11 word slots, 10 read): the news is not good for us since I have arranged that we stay neutral, with this court's consent, given the difficulty of the aid requested. One [?nim] left (the pointer reads it as Spanish). Fragment but a complete thought and matches the political situation: B."
+          "note": "One sentence, all 11 word slots read after the correction 56 to 36 (nam): this news is not good for us, because I have arranged that we stay neutral, with this court's consent, given the difficulty of the aid requested. A fragment, but a complete thought that fits the clear text around it."
         }
       }
     ],

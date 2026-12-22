@@ -152,7 +152,7 @@ Following the PR #2987 review invitation, a fresh sign-by-sign transcription of 
 | --- | --- | --- | --- | --- |
 | L04.17 | `6v9?v?` | `6v97v` | `manda` | Clear `6` + `v` + `9` + flat-topped `7` (`d`) + `v` (`a`) immediately before `v8LR3` (`altri`). |
 | L07.02 | `R3hKZ?Lv` | `R3hKZhLv` | `risposta` | Clear `h` (`s`) between `K Z` and `L v`. |
-| L12.16 | `Z?93` | `Z693` | `omni` | Clear `6` (`m`, closed lower-right loop matching `1:.67o` above it in L11.17); *omni iorno*. |
+| L12.16 | `Z?93` | `Z693` | `omni` | `6` (`m`), smudged on the scan; closed lower-right loop matching `1:.67o` above it in L11.17); *omni iorno*. |
 | L18.11 | `R3hKZ?Lv` | `R3hKZhLv` | `risposta` | Clear `h` (`s`) crossed only by a descender from line 17. |
 | L18.15 | `6?97vL3` | `6v97vL3` | `mandati` | Clear `v` (`a`) between `6` and `9`. |
 | L19.01 | `KZ?` | `KZ3` | `poi` | Clear `K` + `Z` + `3`, zero blot or damage. |

@@ -1,6 +1,6 @@
 # Consul J. A. Molinari's letters from Tunis, 1764-1770: a French 3-digit code run together with nulls 0 and 9 (Riksarkivet R0003585, lead 2260)
 
-Status: in progress (all glosses counted, awaiting review)
+Status: read (from the period decipherment)
 
 Stockholm, Riksarkivet, *Diplomatica Turcica, bihang Tunisica*, SE/RA/2119/2119.7/2 (image series R0003585, Public Domain
 Mark), letters of the Swedish consul Johan Adam Molinari at Tunis. Lead 2260 was closed by vetting on 6 Nov 2026 as read:
@@ -108,7 +108,7 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), transcription 
 
 ## Remaining gaps
 
-- R0003585 00132_R bottom row (1 unglossed cipher row preceding 00133_L) - blocker: not-attempted; every cipher letter has its glossed copy transcribed, compiled into prose, translated, and counted (4,383/4,383 words)
+None. The digit row at the foot of 00132_R was listed here as unglossed. Its gloss is the line written above it, *Ce qui donne, Monseigneur, un peu plus à penser* (read on the image in the review of PR #3134, 22 Dec 2026; the key gives the same words). It opens Letter 6. With it: 4,392 gloss words, 5 of them doubtful in brackets. `reading/count_glosses.py` does not count these 9 words.
 
 ## Escalation
 

@@ -126,7 +126,7 @@
     "language-model scoring",
     "key-structure hypothesis"
    ],
-   "what": "Tested Rail Fence (rails 2-20), Route/Scytale (widths 2-40), periodic block permutations (periods 3-7), 19 contextual keywords (single and double columnar), the 1942 recto 22-column key, and single columnar transposition SA (widths 2-30, both decryption and encryption directions, lengths 275/280/290) against planted 9317 controls and matched shuffled controls. Planted single columnar recovers cleanly (-2.6567 at W=7, -3.4456 at W=12, -3.3163 at W=17); real A 2398/77 (-4.0110 best at W=27) matches shuffled controls (-4.0487 at W=25).",
+   "what": "Tested Rail Fence (rails 2-20), Route/Scytale (widths 2-40), periodic block permutations (periods 3-7), 19 contextual keywords (single and double columnar), the 1942 recto 22-column key, and single columnar transposition SA (widths 2-30, both decryption and encryption directions, lengths 275/280/290) against planted 9317 controls and matched shuffled controls. Planted single columnar comes back fully at W=7 (-2.6567), in part at W=12 and 17 (-3.4456, -3.3163) and not at W=22 and 27, so single columnar is excluded only at small widths; real A 2398/77 (-4.0110 best at W=27) matches shuffled controls (-4.0487 at W=25).",
    "result": "ruled out"
   },
   {

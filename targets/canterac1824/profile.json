@@ -172,15 +172,25 @@
   "fraction_read_unit": "words",
   "fraction_read_source": "reading.md counted by replay.py: 73 cipher words, 29 holes (23 with an x read as a, 4 misprints, 2 unread).",
   "key_file": "key.tsv",
-  "provenance": "project",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: transcription from the print, key, reading and translation (PR #3226)",
+    "date": "2026-12-22"
+   }
+  ],
   "texts": [
    {
+    "reading_review": {"grade": "B", "by": "PR review of #3226 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Reads as sentences in the reading and translation: coherent Spanish military prose; 23 of the 29 holes are one sign read as a where the key gives r, all marked."},
     "doc": "oleary-xi-521-7",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading.md",
     "translation": "translation.md",
     "language": "Spanish",
+    "state": "read in part",
     "cipher_words": 73,
     "holes": 29,
     "read_share": 0.603

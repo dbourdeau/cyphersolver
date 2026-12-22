@@ -1,6 +1,6 @@
 # gonzalezcosio1908: ten cipher telegrams of the Ministry of War to the commander at Chihuahua, 27 June - 13 July 1908
 
-Status: read in part. 148 of 171 deciphered words (86.5%) are exactly what the key gives; 23 more need a correction, nearly always one figure or one dropped letter; 12 code numbers above 61 (10 different) are open except 79, *Regimiento*. jl04 is the weakest (5 of 9 words exact). By the strict count of the read bar a corrected word is a hole.
+Status: read in part. 149 of 180 word places (82.8%) by the strict count of the read bar, where a corrected word and an open code are holes. 150 of the 171 words spelt in letters (87.7%) are exactly what the key gives; 21 need a correction, nearly always one figure or one dropped letter; code numbers above 61 stand open in 9 places (7 different numbers), and 29 in one more. jl04 is the weakest (4 of 8 words).
 Method: key recovered from ciphertext-only (cribs from the clear words between the numbers); the one decipherment of the time was used only as a check.
 Catalogue: 11488.
 
@@ -42,14 +42,14 @@ Two figures for each letter, mixed with clear words, no word division inside the
 | 15-17 | r | 40-41 | n | 58 | j |
 | 18-20 | u | 42 | f | 60-61 | l |
 
-Numbers above 61 stand for words: 79 is *Regimiento* (pencil over it on PDF 83, and the sense in jl02a, jl03); 73, 77, 78, 82, 85, 89 and 90 are open. 21, 29 and 59 stand once each where no letter fits. The clerk often splits a word between cipher and clear: *se*-**s**-*en*-**ta hombr**-*es* is "sesenta hombres".
+Numbers above 61 stand for words: 79 is *Regimiento* (pencil over it on PDF 83, and the sense in jl02a, jl03); 73, 77, 78, 82, 85, 89 and 90 are open. 29 and 59 stand once each where no letter fits. The clerk often splits a word between cipher and clear: *se*-**s**-*en*-**ta hombr**-*es* is "sesenta hombres".
 
 ## How it was read
 
 1. Clear words around the numbers gave cribs: **13.37.15.22.45.48.38** between *una* and *de* is *partida*; **16.10.35.32.60.23.33.2.33.3** after it *revoltosos*; **49.37.15.22.20.49.57.31.2** after *mil* is *cartuchos*.
 2. Letters fell into short runs of numbers (p 13, a 37, r 15, ...), which gave most of the table above; the rest followed from words.
-3. `control.py`: the key scores -2.575 against a mean of -4.806 and a best of -3.970 for 5,000 shufflings (z = 9.1). The key built from the first four telegrams only (47 numbers) scores -2.597 on the other six, against a best of -3.837 (z = 8.6). This split was chosen after the reading, so it is not a pre-registered test.
-4. Check from outside: PDF 83 (jl10) has a pencil decipherment of the time over every number, and PDF 85 a pencil clear copy of the same telegram. Read after the key was fixed, it gives the same letters on all 47 numbers (*no es conveniente que disponga Ud. que el primer cuadro Regimiento se mueva de Durango*) and supplies *Regimiento* for 79.
+3. `control.py`: the key scores -2.560 against a mean of -4.805 and a best of -3.964 for 5,000 shufflings (z = 9.1). The key built from the first four telegrams only (47 numbers) scores -2.582 on the other six, against a best of -3.696 (z = 8.7). This split was chosen after the reading, so it is not a pre-registered test.
+4. Check from outside: PDF 83 (jl10) has a pencil decipherment of the time over every number, and PDF 85 a pencil clear copy of the same telegram. Read after the key was fixed, it gives the same letters on all 47 numbers (*no es conveniente que disponga Ud. que el primer cuadro Regimiento se mueva de Durango*) and supplies *Regimiento* for 79. PDF 51 (jl03) has faint pencil letters over the first eight numbers, *e m b a r c a n*, which also agree with the key.
 
 Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was looked at again on an enlarged crop (PDF 19, 40, 48, 51, 72, 101). One reader, not blind. No check by a person.
 
@@ -71,8 +71,8 @@ Transcription by Anthropic Claude from the PDF at 170 dpi; every misfit was look
 - `jl06.p59` "destacamento", 17.49 - read: `49`; the sense wants 47 or 48; checked: image, decode
 - `jl06.p59` "mandó", 50 - read: `50`; the sense wants 47 or 48; checked: image, decode
 - `jl09.p72` "pueblo", 8.51.10 - read: `51.10`, then nothing; the sense wants *blo*; checked: image, enlarged crop, decode
-- `jl09.p72` "Guerrero", 3 ... 11 ... 21 - read: `3`, `11`, `21`; the sense wants 53-55, 8-10, 31-33; checked: image, enlarged crop, decode
-- `jl09.p72` "estado", 44 - read: `44`; the sense wants 47 or 48; checked: image, enlarged crop, decode
+- `jl09.p72` "Guerrero", "estado" - read: `53.18.9.17.15.10.17.31` and `10.2.23.39.47.32`; the first transcription had 3, 11, 21 and 44, corrected in the review of PR #3158 on an enlarged image; checked: image, enlarged crop, decode
+- `jl03.p51` date - read: 3 July; the figure may also be a 5; checked: image, decode (the text does not decide it)
 - `jl13.p101` "Casas Grandes", 39.X.38 - read: a stroke read as `1`; and 53.2.37, read `2`, the sense wants 15-17; checked: image, enlarged crop, decode
 - `jl13.p101` "cónsul", 31.41.2 - read: `41`, the second figure struck through; checked: image, enlarged crop, decode
 
@@ -80,10 +80,10 @@ Clear words are given as written, also where they look wrong: *Hante* and *es de
 
 ## Remaining gaps
 
-- code numbers 73, 77, 78, 82, 85, 89, 90 (11 places) - blocker: open-codes; words in a code list that is not in the folder; the sense suggests 73 *p*, 77 *Zona*, 78 *Batallón*, none certain
-- 21, 29, 59 - blocker: too-short; one number each, standing where the sense wants another letter or none
-- corrected words (23) - blocker: no-key-material; the numbers on the page are wrong and the ministry's draft is not in the folder
-- jl04 - blocker: no-key-material; 4 of its 9 cipher words need a correction, below the 60% bar for a document; it is counted as decoded, not read
+- code numbers 73, 77, 78, 82, 85, 89, 90 (9 places) - blocker: no-key-material; words in a code list that is not in the folder; the sense suggests 73 *p*, 77 *Zona*, 78 *Batallón*, none certain
+- 29, 59 - blocker: too-short; one number each, standing where the sense wants another letter or none
+- corrected words (21) - blocker: no-key-material; the numbers on the page are wrong and the ministry's draft is not in the folder
+- jl04 - blocker: no-key-material; 4 of its 8 cipher words need a correction, below the 60% bar for a document; it is counted as decoded, not read
 
 ## Escalation
 
@@ -91,7 +91,7 @@ Clear words are given as written, also where they look wrong: *Hante* and *es de
 - [x] clear-pages -; contact sheets and the top of all 118 pages looked at, not every page read in full; no key sheet; PDF 85 is a pencil clear copy of jl10; PDF 118 is a typed report of the Comandancia at Villa Ahumada, in clear
 - [x] known-keys -; not the key of Mier y Terán 1879 (exp. 9925) nor of Canales 1878 (exp. 9921)
 - [x] print -; see PRIOR_ART.md
-- [x] key-rebuild -; every number up to 61 that occurs has a value except 21, 29, 59
+- [x] key-rebuild -; every number up to 61 that occurs has a value except 29 and 59
 - [x] retry -; every misfit looked at again on an enlarged crop
 
 ## Reproduce

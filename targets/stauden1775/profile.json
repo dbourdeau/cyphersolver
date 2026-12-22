@@ -138,8 +138,8 @@
   "outcome": {
     "class": "read",
     "key": "partial",
-    "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Contemporary 1775 Stockholm interlinear Swedish decipherment covers all four cipher blocks (B1-B4, 278/278 words); banded Semi-Markov EM rebuilt the 223-code key table (key_stauden1775.tsv) and passed a disjoint held-out test (train B1+B2+B4 -> held-out B3: coverage 86.4%, SM 0.7547 vs 200 shuffled controls best 0.3163, z=+11.55).",
+    "method": "read from existing decipherment",
+    "method_basis": "Contemporary 1775 Stockholm interlinear Swedish decipherment covers all four cipher blocks (B1-B4, 278/278 words); banded Semi-Markov EM rebuilt the 223-code key table (key_stauden1775.tsv; the training script is not in the folder, so the rebuild itself cannot be repeated here, and 134 codes occur once) and passed a disjoint held-out test (train B1+B2+B4 -> held-out B3: coverage 86.4%, SM 0.7547 vs 200 shuffled controls best 0.3163, z=+11.55).",
     "first_break": false,
     "contribution": [
       "transcription",
@@ -193,6 +193,7 @@
         "language": "sv",
         "state": "read",
         "clear_markup": "⟨⟩",
+        "reading_review": {"grade": "B", "by": "PR review of #3137 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Swedish in all four blocks, no brackets. Gloss and digits compared with image 00076 in sample and found to agree."},
         "read_share": 1.0,
         "summary": "Lieutenant-Colonel Abraham von Stauden reports from Meknès that a chest containing public documents and all of Sweden's ship-pass counterfoils (Pass-toppar) has been stolen from Consul Wulf's counting-house, urgently requesting replacements to prevent misuse by corsairs; he warns Stockholm not to trust the Moroccan Emperor's flattering audience speeches over the Swedish gifts (sconces and vases), noting that despite war with Spain and a Dutch naval blockade the Emperor has kept the French Chargé des affaires waiting over six weeks without an audience."
       }

@@ -1,6 +1,6 @@
 # lutovinov1921no541: Radiogram Nr 541 from Yuri Lutovinov and Boris Stomonyakov to Georgy Chicherin, Berlin to Moscow, 18 June 1921 (CAW-WBH I.301.8.660/1, pp. 134–136; catalogue #11249)
 
-Status: read in part (strict cipher-word share `66 / 88 = 75.0%` on `docs/_replay.py` with `0.0%` unmarked differences using the pre-existing `targets/krassin1921/key.tsv` table; `510 / 524 = 97.3%` of valued replay units and `521 / 541 = 96.3%` of non-filler digit pairs on the `33 × 33 = 1,089`-digit square).
+Status: read in part (66 of 92 cipher words, 71.7%, with the four open words shown as [..] counted as holes; `66 / 88 = 75.0%` on `docs/_replay.py`, which leaves them out, with `0.0%` unmarked differences using the pre-existing `targets/krassin1921/key.tsv` table; `510 / 524 = 97.3%` of valued replay units and `521 / 541 = 96.3%` of non-filler digit pairs on the `33 × 33 = 1,089`-digit square).
 
 ## 1. Archival Witness and Historical Context
 
@@ -36,7 +36,8 @@ Historically, Radiogram Nr 541 (internal no. 53 of 18 June 1921) is the direct s
 
 ## Transcription doubts
 
-- `175806` (`L03.G1`, PDF p. 134 line 5 group 1) - read: `175806` (6 digits on manuscript); checked: image, decode, transcription; the Polish operator carried over a leading `1` from `L02.G6` (`17583`) before writing `75806`, kept verbatim in `transcription.txt` and trimmed via `key.json`.
+- `175806` (`L03.G1`, PDF p. 134 line 5 group 1) - read: `175806` (6 digits on manuscript); checked: image, decode, transcription; the Polish operator carried over a leading `1` from `L02.G6` (`17583`) before writing `75806`, kept verbatim in `transcription.txt` and trimmed via `key.json`. PR review of #3089 (AI agent, scan of p. 134): the sheet reads `75806`; the "1" is the first stroke of this writer's 7, as in `78360` and `79244` on the same page. The decode is the same.
+- `05797` (`L04.G3`, PDF p. 134) - read: `05797`; the PR review reads `05737` on the scan; checked: image, decode; the decode does not settle it.
 - `99999` and `57395 - / 84900 - . 57395 - 84900 -` (`L15.G6–L16.G3`, PDF p. 135 lines 8–9) - read: `99999 57395` and `84900 57395 84900`; checked: image, decode, transcription; `99999` stands at slot 95 (garbled `90939`, supplying three exact `9`s and two bracketed slips in `[врэд]`, `[произоидет]`, `несогласовано[с]ти`, `[создавшихся]`, `[отношэниях]`), while `57395 - 84900 - .` before the period is repeated verbatim after the period and dropped via `key.json`.
 - `73758`, `60139`, `00839`, `57304`, `47574`, `08995`, `99608`, `37394`, `94950` (`L01.G2`, `L03.G3`, `L05.G3`, `L12.G6`, `L13.G7`, `L14.G6–G7`, `L21.G3`, `L27.G4`) - read: as listed; checked: image, decode, transcription; verified at full 3,290-px scan resolution (Macielewski consistently writes `7` with a horizontal crossbar `7̵`, `3` with an open upper-left hook, and `9` with a closed top oval).
 - `12291` (`L17.G5`, PDF p. 135 line 10 group 5) and `62677` (`L22.G2`, PDF p. 135 line 15 group 2) - read: `12291` and `62677`; checked: image, decode, transcription; genuine wireless/reception garbles on the sheet (giving `[окончания]`, `[необходимым]`, `[полпредом]`, `[Берлине]`), preserved verbatim and bracketed in `reading.md`.

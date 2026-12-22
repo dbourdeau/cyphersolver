@@ -176,7 +176,7 @@
  "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 198, "types": 20, "tokens_per_type": 9.9, "score": -2.95, "nulls": {"random keys": {"n": 200, "mean": -6.886, "sd": 0.628, "max": -4.89, "z": 6.3, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.938, "sd": 0.101, "max": -3.79, "z": 9.8, "p": 0.1429}}, "power": -3.04, "verdict": "pass", "notes": "claimed per-occurrence score -2.95; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -3.04"}, 
   "class": "read in part",
   "key": "partial",
-  "method": "key recovered based on plaintext from external sources",
+  "method": "key recovered based on adjacent plaintext",
   "first_break": false,
   "method_basis": "The period translation of No. 13 gives 17 of 20 values; three were added from the words of No. 14.",
   "key_evidence": "The 17 values give 12 new words in No. 14; none of 100,000 random deals of the same letters does as well (control/).",
@@ -228,6 +228,7 @@
   "texts": [
    {
     "doc": "deleon_13",
+    "reading_review": {"grade": "A", "by": "PR review of #3060 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read against the period translation: 11 of 11 words, coherent English. decode.py --check rerun. No page image opened."},
     "label": "De Leon to Benjamin, No. 13, Paris, 23 December 1863",
     "transcription": "ct/deleon_13.txt",
     "decryption": "decryption/deleon_13.txt",
@@ -242,6 +243,7 @@
    },
    {
     "doc": "deleon_14",
+    "reading_review": {"grade": "B", "by": "PR review of #3060 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read with the clear words around it: the marked passages make English sentences; six of 32 words are holes, and spelling is modernised in the reading. decode.py --check and the wrong-key test rerun (0 of 100,000). No page image opened."},
     "label": "De Leon to Benjamin, No. 14, Paris, 20 January 1864",
     "transcription": "ct/deleon_14.txt",
     "decryption": "decryption/deleon_14.txt",

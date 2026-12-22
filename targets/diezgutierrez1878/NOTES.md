@@ -1,6 +1,6 @@
 # Carlos Díez Gutiérrez to Secretary of War, San Luis Potosí, 12–13 July 1878 (catalogue 11479)
 
-Status: read in part (T1 13 July 1878: read, 279/279 groups mapped, 53/54 cipher words exact; T2 12 July 1878: read in part, 82/82 groups mapped, 12/14 cipher words exact with 1 single-code slip and 1 five-group trailing telegraph corruption).
+Status: read in part (T1 13 July 1878: read, 279/279 groups mapped, 49/51 cipher words exact = 96.1%, one-letter slips in *unión* and *capturó*; T2 12 July 1878: read in part, 82/82 groups mapped, 14/16 cipher words exact = 87.5%, with 1 single-code slip and 1 five-group trailing telegraph corruption).
 
 ## 1. Source documents
 
@@ -35,8 +35,9 @@ Reported openly as `NOT VALIDATED` without adjusting the test: the reason `lex` 
 
 Both dispatches report the July 1878 rebel incursion into Zaragoza, Galeana, and Doctor Arroyo (southern Nuevo León) near the San Luis Potosí border (Matehuala), part of the Lerdo/Escobedo anti-Díaz movement tracked throughout `exp. XI/481.4/9920`.
 
-Three minor transmission/clerk artifacts appear in the ink (documented verbatim in the decryptions rather than silently altered in the key):
+Four minor transmission/clerk artifacts appear in the ink (documented verbatim in the decryptions rather than silently altered in the key):
 - **T1 R02 (`p. 56`, line 5):** `33 36 35 5 8 36` decodes `unuion` (extra `35=u` inserted inside *unión*).
+- **T1 R10 (`p. 57`):** the verb after *una partida y* decodes `cauturo` (`33=u` written where `23=p` is needed in *capturó*).
 - **T2 R01 (`p. 58`, line 3):** `54 22 27 42 13 9 54 22` decodes `zaragiza` (`9=i` written for `8/10/12=o` in *Zaragoza*).
 - **T2 R01 (`p. 58`, line 6):** `27 35 31 17 20` after `sobre aquel` decodes `rutdj` (three corrupted trailing groups; context strongly suggests *rumbo*, `27 35 30 21 10/12`, left bracketed `[?]` in `T2_reading.md`).
 

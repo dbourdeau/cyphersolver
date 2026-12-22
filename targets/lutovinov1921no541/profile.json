@@ -157,7 +157,7 @@
       },
       {
         "who": "bourdeau",
-        "role": "pointer",
+        "role": "new cipher",
         "note": "Catalogue entry #11249"
       },
       {
@@ -184,16 +184,17 @@
         "detail": "Kept out of key.tsv pending a further witness beyond Nr 541 and m316-042-1267-02 ([50]в)"
       }
     ],
-    "fraction_read": 0.75,
+    "fraction_read": 0.717391,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured identically by docs/_replay.py over reading.md against unchanged targets/krassin1921/key.tsv: 66 of 88 cipher words exact (75.0%), 22 marked, 0 unmarked (510 of 524 valued units exact = 97.3%; 58 of 88 words = 65.9% on the 28-letter 5x6 core block alone).",
+    "fraction_read_source": "66 of 92 cipher words (71.7%): the replay count below plus four open words shown as [..] (two numbers, the day, one code), counted as holes by the PR review. Measured by docs/_replay.py over reading.md against unchanged targets/krassin1921/key.tsv: 66 of 88 cipher words exact (75.0%), 22 marked, 0 unmarked (510 of 524 valued units exact = 97.3%; 58 of 88 words = 65.9% on the 28-letter 5x6 core block alone).",
     "key_file": [
       "key.tsv",
       "key.json"
     ],
     "texts": [
       {
+        "reading_review": {"grade": "B", "by": "PR review of #3089 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Connected Russian from the fixed krassin1921 table on a 33 x 33 square named in the heading; decode rebuilt from the committed groups. 66 of 92 words literal, counting the four open number and code words as holes."},
         "doc": "caw-660-1-p134-136",
         "label": "Nr 541 (internal no. 53), Lutovinov and Stomonyakov to Chicherin, Berlin to Moscow, 18 June 1921",
         "transcription": [
@@ -204,9 +205,9 @@
         "translation": "translation.md",
         "language": "ru",
         "state": "read in part",
-        "read_share": 0.75,
-        "cipher_words": 88,
-        "holes": 22,
+        "read_share": 0.717391,
+        "cipher_words": 92,
+        "holes": 26,
         "summary": "Replying to Moscow's June telegram, Yuri Lutovinov and Boris Stomonyakov declare Viktor Kopp's appointment as Soviet plenipotentiary representative (polpred) in Berlin prior to completion of the audit unacceptable in principle and harmful to RSFSR prestige, warn that any gain from Kopp's alleged Berlin connections will be outweighed by uncoordinated work under current strained relations, and ask to be replaced in representational duties and left solely as members of the auditing commission until the audit ends if Moscow insists on appointing Kopp."
       }
     ]

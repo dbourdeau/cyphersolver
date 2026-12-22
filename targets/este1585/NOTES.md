@@ -307,7 +307,7 @@ By KubaFracek, with AI agents (Gemini Helium High orchestrated by Gemini Neon). 
 | fr. 16041 f. 272 r (`reading-f16041-272r.md`) | 125/179 = **69.8%** | 128/179 = **71.5%** | **+1.7 pp** | 128 / 30 / 0 / 21 = 179 | 158/179 = 88.3% |
 | fr. 16041 f. 272 v (`reading-f16041-272v.md`) | 79/120 = **65.8%** | 82/120 = **68.3%** | **+2.5 pp** | 82 / 11 / 1 / 26 = 120 | 93/120 = 77.5% |
 
-All seven passages stay **read in part** (under 95% strict). On pp. 517-518, **337/337 = 100%** of words are confirmed word by word against the contemporary clear copy on **p. 515** (`p515-clear-copy.md`). Note that p. 517's denominator drops 231 -> 229 because the three broken fragments `‹ue› ‹iles› ‹?e›` are the single word `[vueillez]`; p. 523's drops 200 -> 195 after removing 5 non-word null tokens (`oob` x4, L4 `M`).
+All seven passages stay **read in part** (under 95% strict). On pp. 517-518 each of the 337 words has its counterpart in the contemporary clear copy on **p. 515** (`p515-clear-copy.md`); words garbled or cut in the cipher are restored from that copy, not confirmed by it. Note that p. 517's denominator drops 231 -> 229 because the three broken fragments `‹ue› ‹iles› ‹?e›` are the single word `[vueillez]`; p. 523's drops 200 -> 195 after removing 5 non-word null tokens (`oob` x4, L4 `M`).
 
 ### Key and visual audit across all 7 passages
 

@@ -209,7 +209,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Agreement with the register copy, an independent cipher: 0.956 of the letters in order, against at most 0.320 for 1,000 shuffled keys.",
+   "what": "Agreement with the register copy, an independent cipher: 0.954 of the letters in order, against at most 0.320 for 1,000 shuffled keys.",
    "result": "worked"
   },
   {
@@ -296,7 +296,7 @@
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "The solver gives the same key from the letters alone in 16 of 16 starts; 0.956 agreement with a second copy in another cipher, against at most 0.320 for 1,000 shuffled keys; De Witt's office's own decipherments of Brasser's other letters in this cipher use the same swaps. The key stands at the foot of Brasser's letter of 12 January 1672, under his signature and in the hand of the letter (3.01.17 inv. 1624, scan 2): 'Ba-te-li-go-ru'.",
+  "key_evidence": "The solver gives the same key from the letters alone in 16 of 16 starts; 0.954 agreement with a second copy in another cipher, against at most 0.320 for 1,000 shuffled keys; De Witt's office's own decipherments of Brasser's other letters in this cipher use the same swaps. The key stands at the foot of Brasser's letter of 12 January 1672, under his signature and in the hand of the letter (3.01.17 inv. 1624, scan 2): 'Ba-te-li-go-ru'.",
   "gaps": [
    {
     "item": "saecken (L02): one letter in the fold",
@@ -332,6 +332,7 @@
   "texts": [
    {
     "doc": "dewitt",
+    "reading_review": {"grade": "A", "by": "PR review of #3054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Dutch and English read in full: connected sentences on Waldeck, the States and the troops, with scattered holes that do not break the sense. 183 of 198 words by the key. First cipher lines compared with scan 140: agree."},
     "label": "Brasser to De Witt, Hameln, 3 July 1672",
     "transcription": "transcription_dewitt.txt",
     "decryption": "decryption_dewitt.txt",
@@ -347,6 +348,7 @@
    },
    {
     "doc": "may1672",
+    "reading_review": {"grade": "B", "by": "PR review of #3054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Dutch and English read in full: short cipher passages, 28 of 40 words, three unread stretches. Read with the clear text around them. Scan not compared."},
     "label": "Brasser to De Witt, 7/17 May 1672",
     "transcription": "transcription_may1672.txt",
     "decryption": "decryption_may1672.txt",
@@ -362,6 +364,7 @@
    },
    {
     "doc": "june1672",
+    "reading_review": {"grade": "B", "by": "PR review of #3054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Dutch and English read in full: fragments of sentences, 28 of 39 words, understood with the clear text around them. Scan not compared."},
     "label": "Brasser to De Witt, Celle, 21 June 1672",
     "transcription": "transcription_june1672.txt",
     "decryption": "decryption_june1672.txt",
@@ -377,6 +380,7 @@
    },
    {
     "doc": "feb1672dup",
+    "reading_review": {"grade": "B", "by": "PR review of #3054 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Dutch and English read in full: 17 cipher words, 15 read, too short to stand alone; the sense is carried by the clear text. Scan not compared."},
     "label": "Brasser to De Witt, duplicate of 9 Feb 1672 (Hannover)",
     "transcription": "transcription_feb1672dup.txt",
     "decryption": "decryption_feb1672dup.txt",

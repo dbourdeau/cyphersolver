@@ -1,6 +1,6 @@
 # rivera1908: three cipher telegrams of Colonel Miguel Rivera, Durango, to the commander at Chihuahua, 26 June 1908
 
-Status: read in part. 44 of 49 deciphered words (89.8%) are exactly what the key gives; 5 more need a correction of one number; 4 code numbers above 63 are open. By the strict count of the read bar a corrected word is a hole.
+Status: read in part. 44 of 53 word places (83.0%) by the strict count of the read bar, where a corrected word and an open code are holes. 45 of the 49 words spelt in letters are what the key gives (one of them, *noticia*, with a doubled number); 4 need a correction of one number; 4 code numbers above 63 are open.
 Method: key recovered from ciphertext-only (cribs from the clear words between the numbers).
 Catalogue: 11490.
 
@@ -40,14 +40,14 @@ f to a run down from 1; l to g run down from 19; m to z run up from 32. Numbers 
 
 1. Clear words gave cribs: after *Enterado superior telegrama de Ud. relativo* the ten numbers **47.4.58.39.19.51.40.49.38.48** occur four times in these telegrams and fit *revoltosos*; after *Jefes Políticos*, **31.52.14.7.15.19.53.42.5.62.11.54.3.34.10.15.32.4** is *Guadalupe y Cuencamé*.
 2. Letters fell into short runs of numbers; the runs fill an alphabet that goes down then up, which gave the rest.
-3. `control.py`: the key scores -2.683 against a mean of -4.704 and a best of -3.837 for 5,000 shufflings (z = 7.5). The key built from r13 alone scores -2.719 on r1 and r15 (z = 5.8). The split was chosen after the reading, so it is not a pre-registered test.
+3. `control.py`: the key scores -2.653 against a mean of -4.704 and a best of -3.835 for 5,000 shufflings (z = 7.6). The key built from r13 alone scores -2.607 on r1 and r15 (z = 6.1). The split was chosen after the reading, so it is not a pre-registered test.
 4. The pencil letters *p r e p* over the first four numbers of r13 (PDF 14) agree with the key.
 
 Transcription by Anthropic Claude from the PDF at 170 dpi, one reader, not blind. No check by a person.
 
 ## Transcription doubts
 
-- `r1.p12` "listo", last number - read: `31`; the sense wants 38-40; checked: image, decode
+- `r1.p12` "listo", last number - read: `39`; the first transcription had 31, corrected in the review of PR #3159 on an enlarged image; checked: image, enlarged crop, decode
 - `r1.p12` "noticia", 34.38.38 - read: `38` twice; checked: image, decode
 - `r1.p12` "noticia", 10.27.16 - read: `27`, struck through on the page; checked: image, decode
 - `r15.p13` "dos", "cartuchos" - read: `46` twice; the sense wants 48 or 49; 46 is *r* nine times elsewhere; checked: image, decode
@@ -56,8 +56,8 @@ Transcription by Anthropic Claude from the PDF at 170 dpi, one reader, not blind
 
 ## Remaining gaps
 
-- code numbers 73, 74, 91, 92 - blocker: open-codes; words of a code list that is not in the folder; the sense suggests 91 *march-*, 92 *march-* or *pas-*, 74 a sender of news, none certain
-- corrected words (5) - blocker: no-key-material; the numbers on the page are wrong and the draft is not in the folder
+- code numbers 73, 74, 91, 92 - blocker: no-key-material; words of a code list that is not in the folder; the sense suggests 91 *march-*, 92 *march-* or *pas-*, 74 a sender of news, none certain
+- corrected words (4) - blocker: no-key-material; the numbers on the page are wrong and the draft is not in the folder
 
 ## Escalation
 

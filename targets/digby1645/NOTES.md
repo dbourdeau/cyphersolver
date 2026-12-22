@@ -8,13 +8,13 @@ Colonel J. S. Rothwell (1894) published a partial key and reading of both letter
 
 ## Summary of findings (22 December 2026)
 
-1. **Full scan verification (301 of 301 printed groups):** Checked the remaining 21 groups on HMC *Portland* I page images (`manuscriptsofhis01grea`, `p. 232` = `n263` for `4703/126–138`, `p. 245` = `n276` for `4704/1–8`). All 21 agree verbatim with Dudout's TSV. Also checked `p. 231` (`n262`), `p. 246` (`n277`), and *Portland* III `p. xiii` (`n18`).
+1. **Full scan verification (301 of 301 printed groups):** Checked the remaining 21 groups on HMC *Portland* I page images (`manuscriptsofhis01grea`, `p. 232` = `n263` for `4703/126–138`, `p. 245` = `n276` for `4704/1–8`). All 21 agree verbatim with Dudout's TSV. Also checked `p. 231` (`n262`), `p. 246` (`n277`), and *Portland* III `p. xiii` (`n16`).
 2. **Test of Johansson's `1–89` hypothesis (#2637) — refuted:**
    - Multiples of 10 below 90 (`10, 20, ..., 80`) occur **only once** (`60`, at `4703/28`) out of 99 strict `1–89` tokens (excluding `1, 11–18`): **1.0%** vs 10.0% uniform (`p = 0.00035`, 20,000 Monte Carlo trials; in `20–89` alone: 1/56 = 1.8%, `p = 0.01970`; control on `90+` word list: 7/80 = 8.8%, normal).
    - Single digits `2–9` make up **43/99 (43.4%)** of strict `1–89` tokens (`6` ×14, `8` ×10, `9` ×8), plus `79` ×8.
    - `6` (12× in `#4704`, 2× in `#4703`) is never doubled and sits directly between known complete words (`also [6] find`, `so [6] some`, `again [6] any`, `danger [6] for`, `of [6] 1`, `Scots [6].`) — incompatible with either a single letter spelling an English word or a grammatical function word.
    - Strict `1–89` run lengths are mostly singletons (37) and pairs (21), with only 5 triples and 1 quintuple (`4704/117–121`), unlike the 4–8+ letter runs seen when spelling proper nouns in Digby/Charles I homophonic ciphers (e.g. HMC *Portland* I, 1642–43 Henrietta Maria cipher).
-3. **Test of Rothwell's assertion ("all 1–89 are nulls") — also refuted as uniform/arbitrary nulls:**
+3. **Test of Rothwell's assertion ("all 1–89 are nulls"): the numbers were not chosen evenly. This does not show that they carry meaning, since a clerk can favour or repeat some nulls:**
    - In `20–89` alone (56 tokens across 70 slots), IC = **0.0416** vs uniform 0.0143 (`p < 0.00005`, 20,000 trials; excluding `79`: IC = **0.0319**, `p = 0.00040`).
    - Cross-letter overlap in `20–89`: **12** shared numbers (`23, 31, 48, 56, 61, 69, 71, 73, 75, 79, 83, 87`) vs ~5.0 uniform (`p = 0.02975`).
    - All **8 of 8** tokens with total count 2 (`5, 7, 61, 71, 73, 75, 83, 87`) split **`(1, 1)`** across `#4703` and `#4704` (`p = 0.00375` under permutation of observed counts).
@@ -22,7 +22,7 @@ Colonel J. S. Rothwell (1894) published a partial key and reading of both letter
      - Low-touch repeated bigrams: **12** vs 4.65 expected (`p = 0.00135`).
      - Rare-low (`freq ≤ 4`) repeated bigrams: **4** (`9 3`, `9 73`, `73 11`, `69 83`) vs 1.14 expected (`p = 0.02770`; holding `{6,8,9,79}` fixed: `p = 0.01760`).
      - Low-touch repeated trigrams: **5** (`u8 9 3`, `9 73 11`, `k4 79 h6`, `79 h6 n10`, `457 8 e7`) vs 0.39 expected (`p = 0.00020`).
-   - **Conclusion:** Neither pure uniform nulls (Rothwell) nor multiples-of-10-only nulls with `1–89` letters (Johansson) fits the data. High-frequency low tokens (`6`, and likely `8, 9, 79` in part) behave as favoured nulls, while the cross-letter repeated sequences (`9 73 l1`, `69 83`, `k4 79 h6 n10`, `u8 9 and 3`, `457 8 e7`) and 8/8 `(1, 1)` doubleton split show that either a subset of `1–89` carries semantic content (short words/codes/names) or the clerk reused fixed short null/filler phrases across both letters. No unverified values are assigned to `1–89`.
+   - **Conclusion:** Neither evenly chosen nulls (Rothwell says only that they are nulls, not how they were chosen) nor multiples-of-10-only nulls with `1–89` letters (Johansson) fits the data. High-frequency low tokens (`6`, and likely `8, 9, 79` in part) behave as favoured nulls, while the cross-letter repeated sequences (`9 73 l1`, `69 83`, `k4 79 h6 n10`, `u8 9 and 3`, `457 8 e7`) and 8/8 `(1, 1)` doubleton split show that either a subset of `1–89` carries semantic content (short words/codes/names) or the clerk reused fixed short null/filler phrases across both letters. No unverified values are assigned to `1–89`.
 4. **Key audit and corrections (`key.tsv`, `control_test.py`):**
    - **Typo fixed (`f1`/`f2` → `e1`/`e2`):** Rothwell's *Portland* III `p. xiii` key grid puts `far` at `f1` and `fear` at `f2`. Neither `f1` nor `f2` appears in either letter. Both *Portland* I (`pp. 232, 246`) and Rothwell's own *Portland* III prose reprint (`pp. xi–xii`) print **`e1`** (×2: `4704/54, 127`) and **`e2`** (×1: `4703/128`).
    - **Monotonicity verified (5,000 shuffles):**

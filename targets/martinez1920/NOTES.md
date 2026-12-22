@@ -1,6 +1,6 @@
 # martinez1920: A. Martínez, Teloloapan, to Álvaro Obregón and to Trinidad Mastache, two cipher telegrams of 22 April 1920
 
-Status: read. 32 of 35 words (91.4%) are what the key gives: 26 exactly and 6 through two declared double values; 3 need a one-letter correction. No code numbers, no unread places.
+Status: read in part. By the strict count of the read bar 26 of 35 words (74.3%) are exactly what the key gives: 14 of 16 in the copy to Obregón (2 holes, read under the short-text floor) and 12 of 19 in the copy to Mastache (63%). 6 more words follow from two declared double values and 3 need a one-letter correction. No code numbers, and the sense is complete in both.
 Method: key recovered from ciphertext-only (simulated annealing on the two copies, nothing else given).
 Catalogue: 11826.
 
@@ -14,7 +14,7 @@ In mid-April 1920 Obregón slipped out of Mexico City in disguise and reached Gu
 
 ## The cipher
 
-One number for each letter, written in two figures from 11 to 41 with no word division: a 11, d 12, s 17 (and 14 once), p 16, b 21, e 22, q 26, t 27, c 31, f 32, i 33, l 34, o 35 (and 41 once), r 36, u 37, y 38. In the Obregón copy m is 15 and n is 25; in the Mastache copy they are the other way round, all six times, so the clerk held two versions of the table or misread one. Both copies also write *que* with 35 for q; these values are declared in replay.py.
+One number for each letter, written in two figures from 11 to 41 with no word division: a 11, d 12, s 17 (and 14 once), p 16, b 21, e 22, q 26, t 27, c 31, f 32, i 33, l 34, o 35 (and 41 once), r 36, u 37, y 38. In the Obregón copy m is 15 and n is 25; in the Mastache copy they are the other way round, in all four words where they occur, so the clerk held two versions of the table or misread one. Both copies also write *que* with 35 for q; these values are declared in replay.py.
 
 ## How it was read
 
@@ -34,6 +34,7 @@ Transcription by Anthropic Claude from the PDF at 300 dpi. One reader, not blind
 
 ## Remaining gaps
 
+- second values, 15 n and 25 m in four words of the Mastache copy and 35 q in *que* - blocker: no-key-material; the clerk's table is not known
 - corrected words (3) - blocker: no-key-material; the numbers on the forms do not give the letter, and there is no draft in the file
 
 ## Escalation

@@ -1,5 +1,5 @@
 group	table	value	status	occ_total	note
-1-89	numbers	(contested_null)	contested_null	113	Rothwell: all nulls. Johansson (#2637): only mult-of-10 nulls. Control tests refute both pure models (see control_test.py).
+1-89	numbers	(contested_null)	contested_null	113	Rothwell: all nulls. Johansson (#2637): only mult-of-10 nulls. Control tests rule out Johansson's rule and an even choice of nulls, not nulls as such (see control_test.py).
 91	word list	any	guessed_single	1	single occurrence, counted as hole under strict policy
 92	word list		listed_no_value	0	listed blank on Portland III p. xiii but absent from both 4703 and 4704
 93	word list	and / as	guessed_multi	2	bracketed alternatives

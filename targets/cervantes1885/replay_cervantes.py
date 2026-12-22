@@ -61,7 +61,7 @@ def main():
     print(f"positions graded high: {n_high}/{total} ({n_high/total*100:.1f}%)")
     print(f"positions independently attested in DLI.2.285.1: {n_seed}/{total} ({n_seed/total*100:.1f}%)")
     assert decoded == EXPECTED, f"Decoded mismatch:\n got: {decoded}\n exp: {EXPECTED}"
-    print("runs read as words: 8 of 8 (100.0% — all 21 cipher words)")
+    print("runs read as words: 8 of 8 (100.0% — all 19 cipher words)")
 
 
 if __name__ == '__main__':

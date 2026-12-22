@@ -1,6 +1,6 @@
 # Swedish consuls at Salé, 1764 and 1775-1776: the 3-digit consular code of P. C. Wulf and J. M. Wenström (Riksarkivet R0003632, R0003633; leads 2314 and 2366)
 
-Status: in progress
+Status: read in part (22 Dec 2026: Wulf's letter of 21 April 1764 823 of 847 cipher words, 97.2%; Wenström's glossed letters read from the period decipherment; the short cipher passages on R0003632 00018, 00022 and 00024 33 of about 54 words, 61%)
 
 Stockholm, Riksarkivet, *Diplomatica Maroccana* (Public Domain Mark):
 

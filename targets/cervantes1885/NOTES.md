@@ -1,6 +1,6 @@
 # Julio M. Cervantes to Bernardo Reyes, Saltillo, 18 November 1885: two-digit cipher telegram (catalogue 1446)
 
-Status: read (8 of 8 cipher runs, 110 of 110 two-digit groups, 21 of 21 cipher words).
+Status: read (8 of 8 cipher runs, 110 of 110 two-digit groups, 19 of 19 cipher words).
 
 ## 1. Origin of this folder
 

@@ -115,7 +115,7 @@
     },
     {
       "id": "rigsarkivet-tkua-261380-f284r-5493",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit 261380, frame 284r (dated/signed on 285l; catalogue 5493)",
       "date": "1660-04-03 / 1660-04-13 (3 / 13 Aprill Anno 1660)",
       "year": 1660,
@@ -290,7 +290,7 @@
       "key extended or corrected"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "379 of 585 cipher words read across all 4 documents (#5490: 303/500 decoded, not read; #5491: 20/21 read; #5492: 41/47 read in part; #5493: 15/17 read in part; repaired slips and uncertain words counted as holes under the rebuilt-key rule).",
+    "fraction_read_source": "379 of 585 cipher words read across all 4 documents (#5490: 303/500 decoded, not read; #5491: 20/21 read; #5492: 41/47 read in part; #5493: 15/17 read, short-text floor; repaired slips and uncertain words counted as holes under the rebuilt-key rule).",
     "fraction_read_unit": "words",
     "fraction_read": 0.6479,
     "codes_open": {
@@ -369,6 +369,7 @@
         "decryption": "decryption_5491.txt",
         "reading": "reading_5491.md",
         "translation": "translation_5491.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes throughout; one supplied letter marked, F{+r}ieden. 20 of 21 words. Replay passes. Images of this letter not opened in this round."},
         "state": "read",
         "language": "de",
         "read_share": 0.9524,
@@ -382,6 +383,7 @@
         "decryption": "decryption_5492.txt",
         "reading": "reading_5492.md",
         "translation": "translation_5492.md",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: it construes, with six holes marked (three repaired slips; berkennen, s and aleinen left as doubtful). 41 of 47 words, recounted. Replay passes."},
         "state": "read in part",
         "language": "de",
         "read_share": 0.8723,
@@ -395,15 +397,17 @@
         "decryption": "decryption_5493.txt",
         "reading": "reading_5493.md",
         "translation": "translation_5493.md",
-        "state": "read in part",
+        "reading_review": {"grade": "B", "by": "PR review of #2616 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: short and coherent, two supplied letters marked (d{+e}ren, {+i}st). 15 of 17 words; read under the short-text floor (17 words, 2 holes). The opening 4 36 21 6 seen on the full-size scan."},
+        "state": "read",
         "language": "de",
         "read_share": 0.8824,
         "cipher_words": 17,
+        "floor_used": true,
         "holes": 2,
         "summary": "Hague dispatch of 3 / 13 Apr 1660 (#5493): one duplicate of the 30 Mar / 9 Apr dispatch sent under the States' cover and the other sent forward by post."
       }
     ],
-    "notes": "Catalogue #5491 (20/21 = 95.2%, read), #5492 (41/47 = 87.2%, read in part), and #5493 (15/17 = 88.2%, read in part) decoded using key K3 extended by 1 Stratum-1 entry (66=z) and 5 Stratum-2 codes in key_5491_5493.tsv (160 entries, verified by verify_5491_5493.py; repaired slips and uncertain words counted as holes under the rebuilt-key rule). Dispatch No. 12 (#5490, Frames 21r-22l) remains decoded, not read (303 of 500 words = 60.6%, 89 open codes).",
+    "notes": "Catalogue #5491 (20/21 = 95.2%, read), #5492 (41/47 = 87.2%, read in part), and #5493 (15/17 = 88.2%, 2 holes of 17 words: read under the short-text floor) decoded using key K3 extended by 1 Stratum-1 entry (66=z) and 5 Stratum-2 codes in key_5491_5493.tsv (160 entries, verified by verify_5491_5493.py; repaired slips and uncertain words counted as holes under the rebuilt-key rule). Dispatch No. 12 (#5490, Frames 21r-22l) remains decoded, not read (303 of 500 words = 60.6%, 89 open codes).",
     "first_break": false
   }
 }

@@ -120,7 +120,7 @@
         "contextual inference",
         "manual reconstruction"
       ],
-      "what": "Fixed the 27 high-confidence values and solved all 22 unmapped codes plus corrected the 3 prior medium values (1: s->u, 5: l->a, 35: o->l, reading run 7 as aprehender al rather than aprehenderlo), reading all 8 runs (110/110 groups, 21/21 cipher words) with 13 of the 25 newly solved/corrected codes cross-confirmed across multiple independent positions or runs.",
+      "what": "Fixed the 27 high-confidence values and solved all 22 unmapped codes plus corrected the 3 prior medium values (1: s->u, 5: l->a, 35: o->l, reading run 7 as aprehender al rather than aprehenderlo), reading all 8 runs (110/110 groups, 19/19 cipher words) with 13 of the 25 newly solved/corrected codes cross-confirmed across multiple independent positions or runs.",
       "result": "worked"
     },
     {
@@ -148,7 +148,7 @@
     "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "tokens",
-    "fraction_read_source": "replay_cervantes.py on ciphertext.txt: all 8 runs (110/110 two-digit groups, 21/21 cipher words) mapped and read as continuous grammatical Spanish.",
+    "fraction_read_source": "replay_cervantes.py on ciphertext.txt: all 8 runs (110/110 two-digit groups, 19/19 cipher words) mapped and read as continuous grammatical Spanish.",
     "key_file": "key_cervantes_2digit.tsv",
     "texts": [
       {
@@ -158,7 +158,8 @@
         "decryption": "decryption.txt",
         "reading": "reading.md",
         "translation": "translation.md",
-        "note": "All 8 cipher runs (110/110 groups, 21/21 cipher words) read; 59/110 positions independently pinned by DLI.2.285.1."
+        "note": "All 8 cipher runs (110/110 groups, 19/19 cipher words) read; 59/110 positions independently pinned by DLI.2.285.1.",
+        "reading_review": {"grade": "A", "by": "PR review of #3087 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "All 110 groups compared with the CEHM scan; the key replays 110 of 110; every cipher word is Spanish and fits the clear words around it (19 of 19, 0 holes)."}, "cipher_words": 19, "holes": 0
       }
     ],
     "credits": [
