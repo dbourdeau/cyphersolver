@@ -4,7 +4,7 @@
 
 Status: **already solved at the time**: a reader of 1549 wrote the clear text over the signs. New here: a corrected transcription of the 22 runs and a key that accounts for them. No new reading is claimed; no write-up.
 
-Contributed by Brice Dudout, with Claude agents (claude-opus-5-5 on 5 November 2026, claude-opus-5-6 on 22 December). No person has checked the signs against the images.
+Contributed by Brice Dudout, with Claude agents (claude-opus-5-5 on 5 November 2026, claude-opus-5-6 on 22 and 23 December). No person has checked the signs against the images.
 
 Lead 2158 was found by WAINUT, who had located the pairs and started a key (3 November 2026).
 
@@ -19,7 +19,7 @@ Letters written with Latin-looking signs, several of them joined pairs (`gl` = r
 What the cipher shows beyond the gloss:
 
 - 1v:08a, thought to be without a gloss, is the end of the phrase before it: *Salviati è inclinato a Franza*. The runs thought bare on 1v and 4v are all covered by glosses that run on.
-- 1v:08b-09 gives *la tardeza del scriver **de** S. M.ta*, where the gloss has *a* S. M.ta: the slowness of the Emperor's writing, not of writing to him. The same *de* and word sign stand in 1v:06, *il voler de* [the Emperor]. **To be confirmed by a second reader.**
+- 1v:08b-09 gives *la tardeza del scriver **de** S. M.ta*, where the gloss has *a* S. M.ta: the slowness of the Emperor's writing, not of writing to him. The same *de* and word sign stand in 1v:06, *il voler de* [the Emperor], where the gloss itself has *dell'Imp.re*. The second reading of 23 December has the same signs in both places. The clear text goes on *fa zelar li animi* (chills men's spirits), which suits the Emperor's delay. That reader had seen the glosses, so a person should still look.
 
 ## Test
 
@@ -32,10 +32,14 @@ Key from the runs of the second letter, applied to the first letter in the trans
 
 The transcription of 5 November confused close shapes (barred and plain *a*, `zo`, the barred *s*). The signs were read again on the images after the test, by the agent who had the key and the glosses. So the good fit of `decryption.tsv` is **not evidence** of its own. No second measurement was made.
 
+## Check of the first letter on the page (23 December 2026)
+
+The seven runs of 1r and 1v were read again by sign shape, from screenshots taken by hand by Brice Dudout; that reading was hashed before this folder's signs and key were opened. **80 of 81 signs are the same.** The other one settles the doubt in 1v:03: the blotted barred *a* has a dot under it, so it is a null, and the run gives *ferara*. The reader could see the glosses, which stand over the signs: the check bears on the shapes and is not a test of the key. Details in `captures_check/`. The second letter (cc. 4-6) is not checked.
+
 ## Transcription doubts
 
-- L? a=? (1v:03) - read: one of the two is a blot; checked: image, decode; stays doubtful
-- L (1v:07, eleventh sign) - read: L, where *n* is expected in *inclinato*; checked: image, decode; kept as seen
+- a=. (1v:03, fourth sign) - read: blotted, with a dot under it; checked: screenshot of 23 December; settled as a null
+- L (1v:07, eleventh sign) - read: L, where *n* is expected in *inclinato*; checked: image, decode, second reading; kept as seen
 - t3, p+, Q, tor - each rests on one or two places
 
 ## Prior art (22 December 2026)
@@ -48,5 +52,5 @@ The transcription of 5 November confused close shapes (barred and plain *a*, `zo
 
 ## Remaining gaps
 
-- an independent transcription of the signs, then a new test
+- an independent transcription of the second letter, then a new test
 - the clear text of the two letters

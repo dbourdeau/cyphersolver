@@ -28,7 +28,7 @@
     "by": "llm from images",
     "source": "Estense IIIF images, about 1330 pixels; not in this repository",
     "image_quality": "fair",
-    "notes": "Runs of cipher only. Read with the key and the glosses known. The clear text is not transcribed."
+    "notes": "Runs of cipher only. Read with the key and the glosses known. The clear text is not transcribed. Checked on 23 Dec 2026 by a second AI reading by shapes, from screenshots taken by hand by Brice Dudout (captures_check/)."
    }
   },
   {
@@ -111,7 +111,7 @@
    "claude-opus-5-6"
   ],
   "first_date": "2026-11-05",
-  "last_date": "2026-12-22"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -148,6 +148,15 @@
    "date": "2026-12-22",
    "kind": "literature search",
    "what": "Repository (leads, targets, pull requests), HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing but the lead. DECODE inconclusive.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Runs of the first letter (1r, 1v) read again by shapes by an AI agent (Claude Opus 5.6, for Brice Dudout), from screenshots taken by hand by Brice Dudout, hashed before the folder's signs and key were opened; the glosses were visible. 80 of 81 signs the same; one doubtful sign settled as a null. Key values unchanged. Not a test of the key. Second letter not checked.",
    "result": "partial"
   }
  ],
@@ -188,7 +197,7 @@
   ],
   "gaps": [
    {
-    "item": "independent transcription and a new test",
+    "item": "independent transcription of the second letter and a new test",
     "blocker": "workable"
    },
    {
@@ -198,7 +207,7 @@
    {
     "item": "'de' or 'a' S. M.ta on 1v",
     "blocker": "workable",
-    "detail": "second reader needed"
+    "detail": "a second AI reader, who had seen the gloss, has the same signs; a person should look"
    }
   ],
   "texts": [
