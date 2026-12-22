@@ -20,6 +20,9 @@
 - digital: held Mexican army telegrams read with Narvaez's tables (15) and by us (4, plus most of exp. 11632, 1876): target write-up candidates. Unopened key files 0020_1061-1067 are on disk.
 - Placeholder years: mss_museums smuggler's letter (Dresden police board, year 1920 is a placeholder), italy_north has four estimates, cehm Aguilar y Marocho undated, movements inv. 743 c. 1907. Mark as estimated in the title or date field at merge, never as a fact.
 - cehm: catalogue 11345 (DLI.28.5406.1) is from Limantour and DLI.28.5409.1 gives its full text: correct sender and close it after opening both scans. Own readings XXI.9.962.2-2 and XXI.152.17415.1-4, .3-4: write-up candidates.
-- pais1916: the diplomatic code is page (last three digits) and position (first two), alphabetical within the page. Test the same design on the colonial telegrams.
+- pais1916: the diplomatic code is page (last three digits) and position (first two), alphabetical within the page. The colonial-ministry code does not share it
+  (tested in the pais1916 side session on 89 glossed values, reported 21 Dec, not rechecked here): of 22 pairs within 40 of each other in number, 20 are in alphabetical
+  order and 19 share an initial, so pages look like runs of consecutive numbers, alphabetical inside, with the pages shuffled. Narrow an unglossed group from known
+  values close to it in number.
 - latam_spain2: three 1932 telegrams to Calles read by key test: write-up candidates. claveenrique1927: New Mexico item 7079 p. 11 is a clear draft matching its Cajeme telegram; its NOTES say none exists, so correct them.
 - letter_dbs: Haga 1622 may read with key R2118 (targets/haga1620): test before promoting. DECODE R4282/4284/4294/4306 are ciphertexts, not keys.
