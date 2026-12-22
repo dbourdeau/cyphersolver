@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1921no335",
+  "title": "Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 14 July 1921: Urgent SWET Radiogram Nr 335 (internal Nr 4295) on German consortium proposals for Petrograd plants, Motovilikha, Tsaritsyn, Putilov, and Obukhov works (CAW-WBH I.301.8.660/3 pp. 5-6, catalogue 9033)",
+  "documents": [
+    {
+      "id": "caw-660-3-p5-6-cat9033",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 5-6",
+      "date": "1921-07-14",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 5-6 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 142,
+        "distinct": 142,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=5",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 5-6, preserving all 142 groups verbatim including opener 20866 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] over 658 payload digits (329 pairs), framed with opener 20866, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 2 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #9033 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 142 groups from I_301_8_660_3.pdf pp. 5-6, aligned 25-group counters and dual SWET decimal indicators, applied 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 142 handwritten 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 5-6.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 098 (width 22) and 658 payload digits (329 pairs, terminal zero fill = 2).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 658 payload digits via 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 43/64 exact words (67.19%) and 301/328 exact scored pairs (91.8%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 7.50, 0/5000 exceedances), 22-column transposition permutation (z = 12.06, 0/5000 exceedances), and 658-digit stream permutation (z = 11.66, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21]; 43 of 64 cipher words are exact (67.19%, 301/328 scored pairs exact = 91.8%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (43/64 exact words = 67.2%, 301/328 exact pairs = 91.8%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 7.50 / 12.06 / 11.66, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF pp. 5-6"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9033"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 142 groups from I_301_8_660_3.pdf pp. 5-6, recovered brand-new 22-column SWET Order 098 permutation [8, 20, 17, 10, 13, 3, 4, 18, 15, 7, 5, 2, 6, 14, 0, 19, 16, 1, 11, 12, 9, 21], aligned SWET counters and dual indicators with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "21 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 5-6 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.671875,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 22-column Order 098: 43 of 64 cipher words exact (67.19%), 21 marked, 0 unread, 0 unmarked (301/328 scored pairs exact = 91.8%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p5-6-cat9033",
+        "label": "Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 14 July 1921: Urgent SWET Radiogram Nr 335 (internal Nr 4295) on German consortium proposals for Petrograd plants, Motovilikha, Tsaritsyn, Putilov, and Obukhov works (CAW-WBH I.301.8.660/3 pp. 5-6, catalogue 9033)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.671875,
+        "cipher_words": 64,
+        "holes": 21,
+        "summary": "Sent by Georgy Chicherin in Moscow (`Sehr dringend`, 14 July 1921, NKID Nr 4295, Radiogram Nr 335) to Soviet envoy Viktor Kopp in Berlin using newly recovered 22-column SWET Order `098`: sets out urgent negotiation points 4 and 5 regarding a German industrial consortium's secret talks to revive Soviet defense industry, asking whether production will stay in Petrograd or involve re-equipping the Motovilikha (Perm) and Tsaritsyn artillery plants by transferring machinery from the Putilov and Obukhov works."
+      }
+    ]
+  }
+}

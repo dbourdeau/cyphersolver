@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "target": "lutovinov1921no430",
+  "title": "Yuri Lutovinov (relaying Leonid Krasin Nr 111a of 25 May) to Central Committee, Lenin, Chicherin, Lezhava, Krzhizhanovsky, and Lunacharsky, Berlin to Moscow, 26 May 1921: SWET Radiogram Nr 430 opposing publisher Zinovii Grzhebin's mission abroad (CAW-WBH I.301.8.660/3 p. 98, catalogue 6255)",
+  "documents": [
+    {
+      "id": "caw-660-3-p98-cat6255",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 98",
+      "date": "1921-05-26",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 98 in I_301_8_660_3.pdf."
+      },
+      "length": {
+        "tokens": 155,
+        "distinct": 153,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=98",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 98, preserving all 155 groups verbatim including opener 28604 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26] over 756 payload digits (378 pairs), framed with opener 28604, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #6255 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 155 groups from I_301_8_660_3.pdf pp. 98, aligned 25-group counters and dual SWET decimal indicators, applied 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 155 handwritten 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 98.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 031 (width 27) and 756 payload digits (378 pairs, terminal zero fill = 4).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Deciphered 756 payload digits via 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 35/83 exact words (42.17%) and 292/319 exact scored pairs (91.5%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation/redeal (z = 5.47, 0/5000 exceedances), 27-column transposition permutation (z = 7.52, 0/5000 exceedances), and 756-digit stream permutation (z = 7.48, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26]; 35 of 83 cipher words are exact (42.17%, 292/319 scored pairs exact = 91.5%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (35/83 exact words = 42.2%, 292/319 exact pairs = 91.5%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 5.47 / 7.52 / 7.48, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification plus SWET Order 031 permutation"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 3, PDF p. 98"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6255"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed 155 groups from I_301_8_660_3.pdf pp. 98, aligned SWET counters and dual indicators, applied 27-column SWET Order 031 permutation [4, 19, 23, 14, 24, 2, 3, 6, 12, 15, 17, 5, 9, 0, 25, 11, 18, 1, 22, 7, 8, 13, 21, 10, 16, 20, 26] with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "48 bracketed word(s) affected by single-digit wireless reception slips or dropped groups in single-witness Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in I_301_8_660_3.pdf pp. 98 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.421687,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 27-column Order 031: 35 of 83 cipher words exact (42.17%), 48 marked, 0 unread, 0 unmarked (292/319 scored pairs exact = 91.5%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-3-p98-cat6255",
+        "label": "Yuri Lutovinov (relaying Leonid Krasin Nr 111a of 25 May) to Central Committee, Lenin, Chicherin, Lezhava, Krzhizhanovsky, and Lunacharsky, Berlin to Moscow, 26 May 1921: SWET Radiogram Nr 430 opposing publisher Zinovii Grzhebin's mission abroad (CAW-WBH I.301.8.660/3 p. 98, catalogue 6255)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.421687,
+        "cipher_words": 83,
+        "holes": 48,
+        "summary": "Relayed by Yuri Lutovinov (SWET Radiogram Nr 430) from People's Commissar of Foreign Trade Leonid Krasin (internal Nr 111a of 25 May 1921) to the RCP(b) Central Committee, Vladimir Lenin, Andrei Lezhava, Gleb Krzhizhanovsky, and Anatoly Lunacharsky: opposes creating a competing foreign publishing apparatus under Zinovii Grzhebin after hearing Lutovinov and Boris Stomonyakov's report, accusing Grzhebin of colluding with German printers to inflate prices on Soviet orders."
+      }
+    ]
+  }
+}
