@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "G1",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0046R-0047L, 0050R-0051R",
       "date": "26 Dec 1716",
       "year": 1716,
@@ -37,12 +37,12 @@
         "source": "archiv.sachsen.de digital copy",
         "corrections": "unknown",
         "image_quality": "poor",
-        "notes": "Two transcriptions per page (lead agent and blind helpers); 0046R-0059R settled on enlarged crops, the rest merged by a frozen rule with doubtful groups kept as {a|b}. Low-resolution scans; struck numbers are the weakest call."
+        "notes": "Numbers: the counted files of readers A and B (settled blind, 18-20 Dec 2026) and a third blind reading H, settled under RULE_C55 (transcriptions/g_2026-12-22/). Clear text: two blind readers, H and K, collated and settled on the frame."
       }
     },
     {
       "id": "G2",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0052R",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -74,7 +74,7 @@
         "source": "archiv.sachsen.de digital copy",
         "corrections": "unknown",
         "image_quality": "poor",
-        "notes": "Two transcriptions per page (lead agent and blind helpers); 0046R-0059R settled on enlarged crops, the rest merged by a frozen rule with doubtful groups kept as {a|b}. Low-resolution scans; struck numbers are the weakest call."
+        "notes": "Numbers: the counted files of readers A and B (settled blind, 18-20 Dec 2026) and a third blind reading H, settled under RULE_C55 (transcriptions/g_2026-12-22/). Clear text: two blind readers, H and K, collated and settled on the frame."
       }
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "id": "G4",
-      "read": "not read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0063R-0064L",
       "date": "Jan 1717",
       "year": 1717,
@@ -148,12 +148,12 @@
         "source": "archiv.sachsen.de digital copy",
         "corrections": "unknown",
         "image_quality": "poor",
-        "notes": "Two transcriptions per page (lead agent and blind helpers); 0046R-0059R settled on enlarged crops, the rest merged by a frozen rule with doubtful groups kept as {a|b}. Low-resolution scans; struck numbers are the weakest call."
+        "notes": "Numbers: the counted files of readers A and B (settled blind, 18-20 Dec 2026) and a third blind reading H, settled under RULE_C55 (transcriptions/g_2026-12-22/). Clear text: two blind readers, H and K, collated and settled on the frame."
       }
     },
     {
       "id": "G5",
-      "read": "not read",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0080R (right column)",
       "date": "Jan 1717 (inferred)",
       "year": 1717,
@@ -181,7 +181,7 @@
         "source": "archiv.sachsen.de digital copy",
         "corrections": "unknown",
         "image_quality": "poor",
-        "notes": "Two transcriptions per page (lead agent and blind helpers); 0046R-0059R settled on enlarged crops, the rest merged by a frozen rule with doubtful groups kept as {a|b}. Low-resolution scans; struck numbers are the weakest call."
+        "notes": "Numbers: the counted files of readers A and B (settled blind, 18-20 Dec 2026) and a third blind reading H, settled under RULE_C55 (transcriptions/g_2026-12-22/). Clear text: two blind readers, H and K, collated and settled on the frame."
       }
     },
     {
@@ -517,7 +517,7 @@
     },
     {
       "id": "M3",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0072R-0074L",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -808,14 +808,14 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read after matching with key from external sources",
-    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 91 of the 1,656 words counted as read are the office's reading, not ours: they stand in a decipherment, clear text or gloss of the time where the key does not give them (marked wordᵈ, wordᵐ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 79 words rest on the one-digit slip rule after an image look (marked wo{+r}d).",
+    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 269 of the 2,395 words counted as read are the office's reading, not ours (91 in the nine papers, 114 in M1-M4, 64 in the G papers); 82 more rest on one-digit slips of the clerk seen on the image: they stand in a decipherment, clear text or gloss of the time where the key does not give them (marked wordᵈ, wordᵐ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 79 words rest on the one-digit slip rule after an image look (marked wo{+r}d).",
     "contribution": [
       "transcription"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.95,
-    "fraction_read_source": "reading/COUNT_papers.txt and reading/COUNT_new.txt (scripts/papers_count.py, scripts/new_count.py, 22 Dec 2026): thirteen papers, 1,919 of 2,019 cipher words (0.950). The nine papers of 21 Dec 2026: 1,656 of 1,699 (0.975); N1 481/509, the other eight 1,175/1,190; in layers 1,487 by the key alone (0.875), 1,602 with 79 one-digit slips looked at on the image and 36 words of the chancery's decipherment, clear column or glosses (0.943), 1,656 with 54 words of the freer clear texts. The four letters of 22 Dec 2026 (M1-M4): 263 of 320 (0.822); 146 by the key alone, 3 by slips, 114 by the office's words between the lines. G1, G2, G4 and G5 are decoded, not read, and not counted.",
+    "fraction_read": 0.946,
+    "fraction_read_source": "reading/COUNT_papers.txt, reading/COUNT_new.txt, reading/COUNT_g.txt (scripts/papers_count.py, new_count.py, g_count.py, 22 Dec 2026): seventeen papers, 2,395 of 2,531 cipher words read with the plain texts of the time (0.946), 2,045 by the key alone (0.808); 2,296 (0.907) with the close texts only. The nine papers of 21 Dec 2026: 1,656 of 1,699 (key alone 1,487). The four letters M1-M4: 263 of 320 (key alone 146; 3 slips, 114 words of the office's decipherment between the lines). G1, G2, G4, G5: 476 of 512 (key alone 412; 19 words of the office's decipherment or clear column, 45 of its freer clear text).",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -923,80 +923,95 @@
         "doc": "G1",
         "label": "Kirchmann to Manteuffel, 26 Dec 1716, items 1-10 and P.S. (0046R-0047L, 0050R-0051R)",
         "transcription": [
-          "transcriptions/0046R_settled.tsv",
-          "transcriptions/0047L_settled.tsv",
-          "transcriptions/0050R_settled.tsv",
-          "transcriptions/0051L_settled.tsv",
-          "transcriptions/0051R_settled.tsv"
+          "transcriptions/g_2026-12-22/settled/0046R.tsv",
+          "transcriptions/g_2026-12-22/settled/0047L.tsv",
+          "transcriptions/g_2026-12-22/settled/0050R.tsv",
+          "transcriptions/g_2026-12-22/settled/0051L.tsv",
+          "transcriptions/g_2026-12-22/settled/0051R.tsv"
         ],
         "decryption": [
-          "decode/0046R.txt",
-          "decode/0047L.txt",
-          "decode/0050R.txt",
-          "decode/0051L.txt",
-          "decode/0051R.txt"
+          "decode/g/G1.txt"
         ],
         "contemporary": [
           "clear/C0048R_0049L.txt",
           "clear/C0049_items3-PS.txt"
         ],
         "language": "fr",
-        "state": "decoded, not read",
+        "state": "read in part",
         "summary": "Kirchmann met Görtz at night at the edge of The Hague: Sweden sees no point in negotiating with Prussia, Charles XII might deal with the Tsar on acceptable terms, Sparr is recalled and three governors dismissed; Görtz goes to Paris.",
-        "note": "Ground-truth tests 0.842 (items 1-2) and 0.806 (items 3-10, P.S.) against the office's decipherment of the time (0048R-0049R), which is the reading of this letter: our decode is independent of it and checks it. Word count by alignment (reading/COUNT_G1_*.txt, an estimate): items 1-2 153 cipher words, 101 given by the key as transcribed, 44 more by the decipherment, 8 not covered; items 3-10 and P.S. 119 words, 63 by key, 39 within the summary's openings, 17 not covered. The clear files are the office's work, listed as contemporary, not as our decryption."
+        "note": "244 of 262 cipher words read: 228 by the key alone (one-digit doubt rule included), 16 only by the office's decipherment or clear column, 0 only by its freer clear text; 18 holes. scripts/g_count.py, 22 Dec 2026; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "reading": "letters/G1.md",
+        "translation": "letters/G1_en.md",
+        "cipher_words": 262,
+        "holes": 18,
+        "read_share": 0.931
       },
       {
         "doc": "G2",
         "label": "Manteuffel to Kirchmann, 5 Jan 1717 (0052R)",
         "transcription": [
-          "transcriptions/0052R_settled.tsv"
+          "transcriptions/g_2026-12-22/settled/0052R.tsv"
         ],
         "decryption": [
-          "decode/0052R.txt"
+          "decode/g/G2.txt"
         ],
         "contemporary": [
           "clear/C0054R.txt"
         ],
         "language": "fr",
-        "state": "decoded, not read",
+        "state": "read in part",
         "summary": "Manteuffel replies that there must be a secret negotiation between the King of Sweden and the Tsar, and that the Saxon side should be brought into it.",
-        "note": "Ground-truth test 0.658, a miss: 0054R is a clear text in a freer wording (more likely the chancery's decipherment than Manteuffel's minute, NOTES.md 21 Dec 2026). 70 cipher words by alignment (reading/COUNT_G2.txt), 33 given by the key as transcribed; that text does not give the cipher's exact words."
+        "note": "54 of 59 cipher words read: 42 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 12 only by its freer clear text; 5 holes. scripts/g_count.py, 22 Dec 2026; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "reading": "letters/G2.md",
+        "translation": "letters/G2_en.md",
+        "cipher_words": 59,
+        "holes": 5,
+        "read_share": 0.915
       },
       {
         "doc": "G4",
         "label": "Manteuffel to Kirchmann, mid-January 1717 (0063R-0064L)",
         "transcription": [
-          "transcriptions/0063R_settled.tsv",
-          "transcriptions/0064L_settled.tsv"
+          "transcriptions/g_2026-12-22/settled/0063R.tsv",
+          "transcriptions/g_2026-12-22/settled/0064L.tsv"
         ],
         "decryption": [
-          "decode/0063R.txt",
-          "decode/0064L.txt"
+          "decode/g/G4.txt"
         ],
         "contemporary": [
           "clear/C0065_0067.txt"
         ],
         "language": "fr",
-        "state": "decoded, not read",
+        "state": "read in part",
         "summary": "Manteuffel answers that Görtz is right about Prussia but wrong otherwise: Augustus can still make a diversion; Ilgen reports Görtz hiding at Amsterdam.",
-        "note": "Ground-truth test 0.805 against 0065R-0067R, a clear text of the same letter with corrections (Manteuffel's minute or, more likely for 0066L-0067R, the chancery's decipherment; NOTES.md 21 Dec 2026). 179 cipher words by alignment (reading/COUNT_G4.txt, an estimate): 108 given by the key as transcribed, the other 71 by that text."
+        "note": "139 of 150 cipher words read: 106 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 33 only by its freer clear text; 11 holes. scripts/g_count.py, 22 Dec 2026; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "reading": "letters/G4.md",
+        "translation": "letters/G4_en.md",
+        "cipher_words": 150,
+        "holes": 11,
+        "read_share": 0.927
       },
       {
         "doc": "G5",
         "label": "Manteuffel, Pro memoria pour 126 [Loss] (0080R, right column)",
         "transcription": [
-          "transcriptions/0080R_settled.tsv"
+          "transcriptions/g_2026-12-22/settled/0080R.tsv"
         ],
         "decryption": [
-          "decode/0080R.txt"
+          "decode/g/G5.txt"
         ],
         "contemporary": [
           "clear/C0080L_col.txt"
         ],
         "language": "fr",
-        "state": "decoded, not read",
+        "state": "read",
         "summary": "Loss is to watch the Tsar so that he makes no separate peace without Saxony, and to learn on what terms he would make peace.",
-        "note": "Ground-truth test 0.821 against the left column of 0080R, the clear from which the right column was enciphered on the same sheet. 43 cipher words by alignment (reading/COUNT_G5.txt, an estimate): 31 given by the key as transcribed, 10 by the clear column, 2 not covered."
+        "note": "39 of 41 cipher words read: 36 by the key alone (one-digit doubt rule included), 3 only by the office's decipherment or clear column, 0 only by its freer clear text; 2 holes. scripts/g_count.py, 22 Dec 2026; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "reading": "letters/G5.md",
+        "translation": "letters/G5_en.md",
+        "cipher_words": 41,
+        "holes": 2,
+        "read_share": 0.951
       },
       {
         "doc": "G5b",
@@ -1227,14 +1242,15 @@
         "decryption": [
           "decode/new/M1.txt"
         ],
-        "reading": "READING_new_words.md",
+        "reading": "letters/M1.md",
         "state": "read in part",
         "language": "fr",
         "summary": "Hunt for Steenpflicht's coffer; Manteuffel kept from Nostitz that the courts of Prussia and of the Tsar would act for Saxony; Ilgen tells Jablonski that Flemming aims at sovereignty in Poland, spares the bishop of Cujavia at the dissidents' expense, and keeps the Prince Royal travelling until he comes back Catholic; Luderitz, Hattenbach's offer to Prussia of a separate peace and Stettin.",
         "cipher_words": 87,
         "holes": 26,
         "read_share": 0.701,
-        "note": "61 of 87 cipher words read: 55 by the key alone, 3 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 26 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+        "note": "61 of 87 cipher words read: 55 by the key alone, 3 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 26 holes. French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "translation": "letters/M1_en.md"
       },
       {
         "doc": "M2",
@@ -1247,14 +1263,15 @@
         "decryption": [
           "decode/new/M2.txt"
         ],
-        "reading": "READING_new_words.md",
+        "reading": "letters/M2.md",
         "state": "read in part",
         "language": "fr",
         "summary": "Lagnasco corresponds with Schulenburg; Manteuffel suspects a secret commission to bring Schulenburg back into Saxon service, since Flemming wishes to give up his offices; Loss and Kirchmann are to find out.",
         "cipher_words": 41,
         "holes": 6,
         "read_share": 0.854,
-        "note": "35 of 41 cipher words read: 11 by the key alone, 0 by the one-digit slip rule after an image look, 24 only by the office's words between the lines; 6 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+        "note": "35 of 41 cipher words read: 11 by the key alone, 0 by the one-digit slip rule after an image look, 24 only by the office's words between the lines; 6 holes. French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "translation": "letters/M2_en.md"
       },
       {
         "doc": "M3",
@@ -1268,14 +1285,15 @@
         "decryption": [
           "decode/new/M3.txt"
         ],
-        "reading": "READING_new_words.md",
-        "state": "read in part",
+        "reading": "letters/M3.md",
+        "state": "read",
         "language": "fr",
         "summary": "Covering letter for Loss's letter, its copy, the memoir of Havelberg and two letters of Nostitz; Ilgen has turned 'Imperialist' all at once.",
         "cipher_words": 3,
         "holes": 0,
         "read_share": 1.0,
-        "note": "3 of 3 cipher words read: 0 by the key alone, 0 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 0 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+        "note": "3 of 3 cipher words read: 0 by the key alone, 0 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 0 holes. French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "translation": "letters/M3_en.md"
       },
       {
         "doc": "M4",
@@ -1292,14 +1310,15 @@
         "decryption": [
           "decode/new/M4.txt"
         ],
-        "reading": "READING_new_words.md",
+        "reading": "letters/M4.md",
         "state": "read in part",
         "language": "fr",
         "summary": "Loss on his talk with Shafirov: the triple alliance of France, England and Holland will plan the peace of the North and press the Tsar, Poland and Prussia; England, its credit at Vienna lost, will follow France; the remedy is that the Tsar, the King of Poland and the King of Prussia agree and become masters of the negotiation.",
         "cipher_words": 189,
         "holes": 25,
         "read_share": 0.868,
-        "note": "164 of 189 cipher words read: 80 by the key alone, 0 by the one-digit slip rule after an image look, 84 only by the office's words between the lines; 25 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+        "note": "164 of 189 cipher words read: 80 by the key alone, 0 by the one-digit slip rule after an image look, 84 only by the office's words between the lines; 25 holes. French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "translation": "letters/M4_en.md"
       }
     ],
     "gaps": [
@@ -1334,14 +1353,9 @@
         "detail": "Tested on three passages, 21 Dec 2026: not this key (codes up to 918; decoded letters match the office's text no better than with shuffled keys). The office's decipherment gives the reading."
       },
       {
-        "item": "G3-G5: 23 of 62 doubtful groups open after a blind settlement",
+        "item": "G1, G2, G4, G5: 36 holes of 512 cipher words",
         "blocker": "illegible",
-        "detail": "Under the long cancellation lines, blots, or a heavy line across 0051R run 9. The clear texts of the time cover these passages; the frozen ground-truth tests are not re-scored."
-      },
-      {
-        "item": "G1, G2, G4 and G5: decoded, not read",
-        "blocker": "workable",
-        "detail": "Not an outside blocker. A second clear-text reading, a reviewed settlement of the numbers and word readings are owed; not done in this round (22 Dec 2026). G2 and G4 are the first halves of letters read here (G2b-P41, L68)."
+        "detail": "Mostly numbers whose stroke or digit the readers saw differently under the long cancellation lines (kept as both options), and names in runs the plain texts of the time leave out or word otherwise; 0050R line 2 is either the words \"l'Esp.\" or the code 252 (Görtz). A colour image of the original, or the original in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
       }
     ],
     "notes": "Split from flemming1716 at review (round 31): another key. The key table is our transcription, included since 11 Dec 2026 with DECODE's agreement (keys/). The time-stamped language and ground-truth tests are the contributor's own scores (README.md, verify.py); no statistical validation of the repository kind (_validate.py) has been run."

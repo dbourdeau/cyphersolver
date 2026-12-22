@@ -27,6 +27,11 @@ office's close texts (decipherment, clear column, glosses) 1,602 (0.943) are rea
 43 stay holes. The last step matters for three papers, G2b, P41 and L68: without the freer texts they are read in part. Each class is
 marked in the text. See NOTES.md, section of 21 December 2026.
 
+On 22 December 2026 four more letters in this key (0026R-0036L, 0070R-0079L: Manteuffel to Flemming, 2 and 5 January 1717, and Loss to
+Manteuffel, 27 December 1716) and the papers G1, G2, G4 and G5 were read the same way and given whole in French and English. Over all
+seventeen papers, 2,395 of 2,531 cipher words are read with the plain texts of the time (0.946), and 2,045 by the key alone (0.808).
+See NOTES.md, sections of 22 December 2026.
+
 Andrew Beling (ajbeling), with AI agents. Nothing here has been checked by a person.
 
 ## Manuscripts

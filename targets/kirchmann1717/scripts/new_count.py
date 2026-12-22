@@ -24,11 +24,23 @@ def clean(w):   # a stroke on 10-199 is dropped: the key has no struck value for
             if f(o) not in os_: os_.append(f(o))
         return os_[0] if len(os_)==1 else '{'+'|'.join(os_)+'}'
     return f(w)
-def letter_runs(L):
+CHANGES=[r for r in csv.DictReader(open(N/'CLEAR_CHANGES.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE)]
+FOOTS={r['page']:r['foot'] for r in csv.DictReader(open(N/'FOOT.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE)}
+def page_rows(p):
+    for r in csv.DictReader(open(N/'settled'/f'{p}.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE):
+        for c in CHANGES:
+            if c['page']==p and c['line']==r['line']: r['text']=r['text'].replace(c['in_A'],c['settled'],1)
+        yield r
+def letter_runs(L,emit=None):
+    """runs of one letter; with emit, also the clear text with a slot (index of the run) where each run starts"""
     R=[];prev=False;last=''
     for p in LETTERS[L]:
-        for r in csv.DictReader(open(N/'settled'/f'{p}.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE):
-            if (p,r['line']) in CLEARNUM: prev=False; continue
+        if emit is not None: emit.append(('page',p))
+        for r in page_rows(p):
+            if (p,r['line']) in CLEARNUM:
+                prev=False
+                if emit is not None: emit.append(('w',r['text']))
+                continue
             t=re.sub(r'<\d+>|\[gl\]|\^\(|\)\^',' ',r['text'])
             t=re.sub(r'(?<![x{|\d])(\d{4})(?=\D|$)',r'#\1',t)
             t=re.sub(r'(?<![x{|\d])(\d{1,4})(?=\s?[.,]\s?\)?(\s|$)(?!$))',lambda m:'#'+m.group(1) if (int(m.group(1))<32 or int(m.group(1))>=1000) else m.group(1),t)
@@ -36,11 +48,16 @@ def letter_runs(L):
             for w in re.findall(r'#\d+\.?|'+NUM+r'|[^\s\d{}#]+',t):
                 if prev and w.startswith('#') and 10<=int(w[1:].rstrip('.'))<1000: w=w[1:].rstrip('.')
                 if re.fullmatch(NUM,w):
-                    if not prev: cur=dict(page=p,run=len(R)+1,anchor=last.strip(),nums=[],lines=[]); R.append(cur)
+                    if not prev:
+                        cur=dict(page=p,run=len(R)+1,anchor=last.strip(),nums=[],lines=[]); R.append(cur)
+                        if emit is not None: emit.append(('run',cur['run']))
                     cur['nums'].append(clean(w))
                     if p+':'+r['line'] not in cur['lines']: cur['lines'].append(p+':'+r['line'])
                     prev=True
-                elif re.search(r'\w',w): last=(last+' '+w)[-40:]; prev=False
+                else:
+                    if re.search(r'\w',w): last=(last+' '+w)[-40:]; prev=False
+                    if emit is not None: emit.append(('w',w.lstrip('#')))
+        if emit is not None and p in FOOTS: emit.append(('foot',FOOTS[p]))
     return R
 def norm(s):
     s=''.join(c for c in unicodedata.normalize('NFD',s.lower()) if unicodedata.category(c)!='Mn')
@@ -116,5 +133,30 @@ def main():
         'Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no person has checked them. Names in < > as the key gives them.','',
         '| Letter | Run | Page | Lines | Word | Class |','|---|---|---|---|---|---|']+[f'| {a} | {b} | {c} | {d} | {e} | {f} |' for a,b,c,d,e,f in rows]
     (H/'READING_new_words.md').write_text('\n'.join(md)+'\n')
+    MARK={'key':'{}','key (one-digit doubt)':'{}','slip seen on the image':'{}ˢ','office, between the lines':'{}ᵈ','hole':'[{}]'}
+    byrun={}
+    for L,run,pg,ln,w,c in rows: byrun.setdefault((L,run),[]).append(w if w=='[?]' else MARK[c].format(w))
+    (H/'letters').mkdir(exist_ok=True)
+    for L in LETTERS:
+        E=[]; letter_runs(L,E)
+        o=[f'# {TITLE[L]}: French text','','HStA Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames '+LETTERS[L][0]+'-'+LETTERS[L][-1]+'.','',
+           'Clear text: readers A and H, collated and settled (`transcriptions/new_2026-12-22/`); places not decided are `«A|H»`; a later hand\'s corrections are left out.',
+           'Cipher: the words as counted in `READING_new_words.md` (key DECODE R5075), in ⟦ ⟧. Marks: `[word]` a hole (our reading, not given by the key',
+           'or by a text of the time); `wordˢ` a one-digit slip of the clerk seen on the image; `wordᵈ` given by the office\'s decipherment written between',
+           'the lines, not by the key; `<Name>` a name code. Spelling as written; line ends not kept. Written by `scripts/new_count.py`; no person has checked it.',
+           f'English: `{L}_en.md`.','']
+        cur=[]
+        def flush():
+            if cur: o.append(' '.join(cur)); o.append(''); cur.clear()
+        for k,v in E:
+            if k=='page': flush(); o.append(f'**{v}**'); o.append('')
+            elif k=='run': cur.append('⟦'+' '.join(byrun.get((L,str(v)),['[?]']))+'⟧')
+            elif k=='foot': flush(); o.append(f'(at the foot, another hand: {v})'); o.append('')
+            elif v:
+                if cur and cur[-1].endswith('-') and len(cur[-1])>1 and not cur[-1].startswith('⟦'): cur[-1]=cur[-1][:-1]+v
+                else: cur.append(v)
+        flush()
+        txt='\n'.join(o)+'\n'; txt=re.sub(r'⟧ ([,.;:])',r'⟧\1',txt); txt=re.sub(r'(\d)\. \)',r'\1.)',txt); txt=txt.replace(' :/',' :/')
+        (H/'letters'/f'{L}.md').write_text(txt)
     print('\n'.join(lines))
 if __name__=='__main__': main()
