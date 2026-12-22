@@ -100,3 +100,15 @@ The Russian adapter uses the repository validator with a four-letter model built
 ## Credit and AI disclosure
 
 Contributed by Craig Vander Galien, who reviewed the reading; OpenAI Codex recovered the key and prepared the edition; Google Gemini checked the scans and tested the result. All model reviews were internal. Thanks to the Polish intercept staff and Cipher Bureau, CAW-WBH and the Internet Archive for the records, Wikipedia contributors and tttzqw with Gemini 4 Carbon for the Stomoniakov corpus, and the TRUD, NATISK and Rewolucja contributors for replay and Russian validation methods.
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+Jakub Frąckiewicz (`kubafracek`, AI-assisted with `Gemini Helium High`, orchestrated by `Gemini Neon`; no human palaeographer check) blindly re-transcribed four complete CAW-WBH `I.301.8.657` Part 3 dispatches (`6196`, `6197`, `6204`, `6198`; 222 groups) before opening any file in `targets/xviarmy1921/`, froze the LF file (`aa9050f53b2db1eab43919bd8974c896046e64799e76d58f363b923e7fb25a1b`; blind order rests on our own record), and compared and replayed it with [`verification_kubafracek/compare_blind_kubafracek.py`](verification_kubafracek/compare_blind_kubafracek.py). See [`verification_kubafracek/report.md`](verification_kubafracek/report.md) for the full table and zoomed-ink adjudications.
+
+- **Combined match (primary witness):** **216/222 exact groups (97.30%)** stripping `?` (**204/222, 91.89%** strict), **1321/1327 digits (99.55%)** stripping `?`. Per dispatch: `6196` 47/49 (95.92%), `6197` 30/32 (93.75%; `@second` already resolves `#16` `324252`), `6204` 51/53 (96.23%), `6198` 88/88 (100.00%, 220/220 decoded pairs identical).
+- **Three genuine discrepancies flagged for maintainers (existing target files left unchanged):**
+  - **`6204` #22** (PDF 3.105 L4): raw ink shows **`495967`**, not `496967` (pencil circle touches top-left of `5`). Changes slot 54 from `69='в'` to `59='к'`, turning `!своба=)` in `texts/6204/division.txt` into exact **`скоба`**.
+  - **`6204` #20** (PDF 3.105 L3): raw ink shows **`545987`**, not `345987` (discarded first digit; no decode change).
+  - **`6196` #30** (PDF 3.131 L5): raw ink shows **`083341`**, not `085341` (inside skipped repeat run 22–31; no edition/score change).
+- **Two blind `?`/slips supporting the repo:** `6196` #29 (`275467`) and `6197` #21 (`532669`).
+
