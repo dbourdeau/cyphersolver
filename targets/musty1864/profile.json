@@ -156,6 +156,15 @@
    "kind": "verification",
    "what": "Write-up (docs/musty1864.html), results and catalogue ledgers: catalogue entry 765 removed (read here) and archive request ar-349 closed; the page states the contamination answer (prior_solution found before attempt, not used) and the held-out test with its limits.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Doubt review of the 14 listed places on the full Clements scans: a blind AI reader (Claude Opus 5.5; crops with the place boxed, no transcription, key or reading) built an exemplar sheet of Musty's signs and called each place sign by sign; a second AI reader (Claude Opus 5.5) called them too; both frozen by sha256 before comparison; an independent checking agent and, for p2 l9, a fresh blind reader with exemplars of Musty's P, t and l, added calls. Settled: p3 l7 8y (my), p7 l10 B26tzş (the fifth sign a cursive z with descender; Beltz's), p2 l9 P59d52ş (first sign a capital P; Purdue's). Image-limited: p3 l21, p9 l4, p9 l21, p10 l2 (first sign), p11 l13 (last signs). 819 -> 822 of 828 coded words.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -198,8 +207,8 @@
    "transcription"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/count.py: 819 of 828 coded words read; 9 doubtful coded words counted as holes; clock times, number figures and plain words not counted.",
-  "fraction_read": 0.989,
+  "fraction_read_source": "scripts/count.py: 822 of 828 coded words read; 6 doubtful coded words counted as holes; clock times, number figures and plain words not counted. 819 of 828 before the doubt review of 20 Dec 2026 (NOTES).",
+  "fraction_read": 0.993,
   "codes_open": {
    "open": 0,
    "total": 9,
@@ -250,9 +259,9 @@
     "reading": "reading_musty1864.txt",
     "language": "en",
     "state": "read",
-    "read_share": 0.989,
+    "read_share": 0.993,
     "cipher_words": 828,
-    "holes": 9,
+    "holes": 6,
     "summary": "A young man at home in Stark County, Ohio, in the summer of 1864 records his courtship of Hattie: rides to Uniontown, East Liberty and Massillon, the Fourth of July at Massillon, an album given on her eighteenth birthday, singing school and woods meetings, Curly's return from Camp Chase, the National Guards' return from the war (late August), Hattie's fever and a war meeting (early September), and the hour he got home most nights.",
     "note": "read_share = scripts/count.py over coded words; the writer's spellings are kept with the intended word in [ ].",
     "reading_review": {
