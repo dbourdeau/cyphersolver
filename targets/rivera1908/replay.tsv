@@ -1,0 +1,11 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+r1	19 25 48 50 31	listg	list[o]	marked
+r1	91	{91}	#	no-value
+r15	6 38 46	dor	do[s]	marked
+r15	10 15 45 51 53 8 38 46	cartuchor	cartucho[s]	marked
+r13	47 4 58 39 19 51 40 49 13 48	revoltosbs	revoltos[o]s	marked
+r13	92	{92}	#	no-value
+r13	47 4 58 39 19 51 40 39 38 48	revoltooos	revolto[s]os	marked
+r13	73	{73}	#	no-value
+r13	74	{74}	#	no-value
