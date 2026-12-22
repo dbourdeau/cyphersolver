@@ -14,6 +14,14 @@
    ],
    "rows": [
     {
+     "target": "**Anonymous advertiser (KSV) → an unnamed correspondent**, personal notice in Le Figaro, Paris, 16 Jul 1885, Gallica cb34355551z/date18850716, Müller crop 18850716-KSV.jpg (catalogue item 5918; contributed by Anxo (@jgs), issue #2052)",
+     "date": "16 Jul 1885",
+     "landed": "13 Dec 2026",
+     "extent": "complete (49 of 50 letters; 11 of 11 words)",
+     "result": "**Key recovered from the ciphertext alone**: one letter (the fourth, b) set aside, the other 49 swapped in pairs and shifted by 1, 2, 1, 2, 1 in blocks of ten. *Mon cœur suit partout le cher objet de ses tendres pensées.* The reading ranks first of 861,900 settings in the contributor's search and in a rerun here (−1.628, against −4.064 for the best of 20 shuffled texts); the family was chosen after seeing the text. Open: the b, a null or a printing error; no second notice tests the key. No earlier reading found (Müller's index, Reinhard and Navarro Leiva checked 22 Dec 2026).",
+     "where": "[`targets/figaro1885ksv/`](targets/figaro1885ksv/) · [write-up](https://cyphersolver.com/figaro1885ksv.html)"
+    },
+    {
      "target": "**Marinus van Crommon and J. van der Nijenburgh (Maastricht) → the States' deputies at Brussels**, a letter with six passages in cipher, Nationaal Archief 1.01.02 inv. 11670 scan 0569 (not a catalogue entry; contributed by Andrew Beling, PR #3045; no DECODE record found)",
      "date": "27 June 1672",
      "landed": "22 Dec 2026",
@@ -7336,6 +7344,22 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Anonymous advertiser → CRAD**, personal notice, Le Figaro, Paris, 10 Sep 1896, Müller crop 18960910-CRAD.jpg (catalogue item 6051; readings by Mikael Hammarlind, in Didier Müller's index, and Anxo (@jgs), issue #2037)",
+     "date": "10 Sep 1896",
+     "landed": "13 Dec 2026",
+     "extent": "complete (167 of 167 letters)",
+     "result": "**Read from existing decipherment**: Hammarlind's reading is credited in Müller's index and reached Müller a day before Anxo's, as Anxo reports. **Independent re-solution** by Anxo from the ciphertext alone, reproduced here: a cycle of 37 shifts, with printed numbers that mark the place in the cycle. *Figaro m'apprend le grave événement. Si êtes à Paris, vous supplie me le dire et j'irai de suite.* Open: the last printed number is 17, the cycle gives 16. Navarro Leiva found that the same shifts read two notices headed NE (1894 and 1895). No write-up.",
+     "where": "[`targets/figaro1896crad/`](targets/figaro1896crad/)"
+    },
+    {
+     "target": "**Anonymous advertiser (B.) → Po.**, personal notice, Le Figaro, Paris, 23 Oct 1889, Müller crop 18891023-PO.jpg (catalogue item 5884; readings by Reinhard (aureleindicia), Anxo (@jgs), issue #2053, and Daniel Navarro Leiva; key by Didier Müller)",
+     "date": "23 Oct 1889",
+     "landed": "13 Dec 2026",
+     "extent": "complete (32 of 32 coded signs; 7 of 9 cipher words are the writer's abbreviations, expanded in brackets)",
+     "result": "**Read from existing decipherment**: a substitution of digits and letters, Müller's POYA table of 16 Oct 1889. *R[eçu] tes let[tres]. Merci. Recevr[ai/as] let[tre] sam[edi] post[e] rest[ante].* Reinhard published the reading on 25 Nov 2026; Anxo matched the key independently on 12 Dec and Navarro Leiva on 13 Dec. Open: *recevrai* or *recevras*. Checked against the crop and Müller's table; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1889po/`](targets/figaro1889po/)"
+    },
     {
      "target": "**Mageroliputy → Labunow**, personal notice, Le Figaro, Paris, 21 Jun 1877, Müller crops (catalogue item 5624; key and reading by Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2932)",
      "date": "21 Jun 1877",

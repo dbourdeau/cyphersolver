@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KSV in Le Figaro (16 July 1885)</title>
+<meta name="description" content="A personal notice in Le Figaro of 16 July 1885, headed KSV: 50 letters run together. The key was recovered from the notice alone, and 49 of the 50 letters give a French sentence of love.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>Pndbofpsvvtvkcrvtwqnvdffipskcufgfguvupg tftffqtofft.</span><br><span>Mon c&oelig;ur suit partout le cher objet de ses tendres pens&eacute;es.</span></div>
+<p class="kicker">Paris &middot; personal notice in a newspaper &middot; swapped pairs and shifted letters &middot; 16 July 1885 &middot; key recovered from the ciphertext alone</p>
+<h1>KSV in Le Figaro, 16 July 1885</h1>
+<p class="sub">Fifty letters in a Paris newspaper hide one French sentence about a heart that follows the person it loves; one of the fifty letters has no explanation.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; 49 of 50 letters</span></p>
+<dl>
+  <dt>The notice</dt><dd>A personal notice in <em>Le Figaro</em>, Paris, 16 July 1885, headed KSV. It has no addressee and no signature. Catalogue number 5918.</dd>
+  <dt>Where</dt><dd>Biblioth&egrave;que nationale de France, Gallica, <em>Le Figaro</em> of 16 July 1885. Didier M&uuml;ller made and indexed the crop used here.</dd>
+  <dt>The cipher</dt><dd>Each pair of neighbouring letters is swapped. The letters are also moved forward in the alphabet, by one place for ten letters, by two for the next ten, and so on in turn.</dd>
+  <dt>How it was deciphered</dt><dd>From the notice alone. A search over 861,900 settings of this kind of cipher puts the reading first. The search was run again here with the same result.</dd>
+  <dt>What it says</dt><dd><em>Mon c&oelig;ur suit partout le cher objet de ses tendres pens&eacute;es</em>: My heart follows the dear object of its tender thoughts everywhere.</dd>
+  <dt>Still open</dt><dd>The fourth letter, b, has to be left out. It may be a dummy letter or a printing error. The meaning of KSV is not known.</dd>
+  <dt>Credit</dt><dd>Anxo (@jgs), with OpenAI Codex, found the procedure and the reading (issue #2052, 12 December 2026).</dd>
+</dl>
+</div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<figure data-credit="Le Figaro, 16 July 1885, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)"><img src="figaro1885ksv_notice.jpg" alt="A printed notice in two lines: KSV, a full stop, then fifty letters without spaces, from Pndbofps to qtofft" loading="lazy"><figcaption>The notice as printed. The heading KSV is outside the cipher; 39 letters follow on the first line and 11 on the second.</figcaption></figure>
+<p>The letters run on without spaces, and the cipher does not start again at the line break. The advertiser, the reader and the meaning of the heading are not known.</p>
+<p>No other notice headed KSV was found among the file names of the 4,054 crops in Reinhard&rsquo;s copy of M&uuml;ller&rsquo;s collection, so there is no second message to test the key on.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>Leave out the fourth letter, b. Swap each pair of the 49 letters that remain; the last one has no partner and stays. Then go back one place in the alphabet for the first ten letters, two places for the next ten, then one, two and one again. The first ten letters show the steps:</p>
+<table>
+<thead><tr><th>Step</th><th>First ten letters</th></tr></thead>
+<tbody>
+<tr><td>Printed, without the b</td><td translate="no">P N D O F P S V V T</td></tr>
+<tr><td>Each pair swapped</td><td translate="no">N P O D P F V S T V</td></tr>
+<tr><td>One place back</td><td translate="no">M O N C O E U R S U</td></tr>
+</tbody>
+</table>
+<p>The full table, letter by letter, is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1885ksv/key.tsv">key.tsv</a>.</p>
+<p><strong>How it was found.</strong> Anxo, working with OpenAI Codex (GPT-6), reports finding the procedure from the ciphertext alone. A search then tried every choice of omitted letter, 25 block lengths and every pair of shifts, always with the pairs swapped. Out of 861,900 settings, the reading came first under French letter statistics.</p>
+<p>The search was repeated here on 22 December 2026, with a separate script and other French texts. The reading came first again, with a score of &minus;1.628 (closer to zero is better French). The same search on 20 random orders of the 50 letters never did better than &minus;4.064. So the size of the search does not explain the sentence. The type of cipher was chosen after the text had been seen, so this is not a blind test.</p>
+<p>A notice headed GIVE, of 20 July 1883, also shifts its letters by one and two places in turn. It does so in blocks of five, on an alphabet without w, and swaps nothing. Nothing else is known to connect the two.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<p>In French: <em>Mon c&oelig;ur suit partout le cher objet de ses tendres pens&eacute;es.</em> In English: <em>My heart follows the dear object of its tender thoughts everywhere.</em></p>
+<p>All 11 words come straight from the key, with 49 letters. The word divisions, the accents and the punctuation are the reader&rsquo;s.</p>
+
+<h2 id="uncertain"><span class="num">04</span> What remains uncertain</h2>
+<ul>
+<li><strong>The fourth letter.</strong> The b is plainly printed, but the sentence only appears without it. It may be a dummy letter put in on purpose, or a printing error. Leaving out the fifth letter instead gives <em>moac&oelig;ur</em> for <em>mon c&oelig;ur</em>, which is not French. One copy of the notice cannot settle it.</li>
+<li><strong>One short text.</strong> The key rests on 49 letters. The evidence is the unbroken French sentence and the search described above.</li>
+<li><strong>Checks.</strong> The letters were compared with the crop, and the reading graded, by AI agents. No person has checked the signs.</li>
+</ul>
+<p><strong>Earlier readings.</strong> None was found. On 22 December 2026 M&uuml;ller&rsquo;s index credited this notice to jgs, with the same procedure. Daniel Navarro Leiva&rsquo;s collection had no reading of it until 21 December 2026 and now credits Anxo too. Reinhard&rsquo;s collection, last changed on 29 November 2026, has the image and no reading.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><em>Le Figaro</em>, 16 July 1885, <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date18850716">Gallica issue</a>; crop by Didier M&uuml;ller: <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1885/18850716-KSV.jpg">18850716-KSV.jpg</a>. The terms of use of the crop itself were not checked.</li>
+<li>Didier M&uuml;ller, <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/index.php">index of the Figaro notices</a>, queried by date on 22 December 2026.</li>
+<li>Anxo (@jgs), <a href="https://github.com/dbourdeau/cyphersolver/issues/2052">issue #2052</a>, 12 and 13 December 2026: transcription, procedure, reading and decoder, with OpenAI Codex (GPT-6).</li>
+<li>Daniel Navarro Leiva, <a href="https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1878-1896%20decrypted%20by%20others/Jeudi%2016.7.1885%20-%2018850716-KSV.md">transcription and later note</a>.</li>
+<li>Reinhard (aureleindicia), <a href="https://github.com/aureleindicia/figaro-cryptogrammes">Les cryptogrammes du Figaro</a>, searched for an earlier reading.</li>
+</ul>
+<p class="muted">Transcription, key, decoder, search and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1885ksv">targets/figaro1885ksv/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

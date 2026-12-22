@@ -15,7 +15,7 @@
     "location": [
      "none"
     ],
-    "source": "Didier Müller's index is reported by the contributor to credit a reading to jgs (same key); not seen here."
+    "source": "None known before the contributor's reading. Didier Müller's index credits the reading to the contributor (jgs), seen 22 Dec 2026."
    },
    "length": {
     "tokens": 50,
@@ -59,10 +59,10 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "online",
-   "found": "after reading",
+   "exists": "no",
+   "found": "not found",
    "used": false,
-   "where": "Didier Müller's index of the Figaro notices is reported by the contributor (13 Dec 2026) to credit this notice to jgs with the same reading; no earlier reading was found by the contributor or here. The index could not be queried from the review."
+   "where": "No earlier reading found. Checked 22 Dec 2026: Didier Müller's index (credits this notice to jgs, the contributor), Reinhard's repository (image only, no reading, last commit 29 Nov 2026), Daniel Navarro Leiva's repository (unsolved until 21 Dec 2026, then credited to jgs), the HCPortal AI register and a web search."
   },
   "inputs": [
    "images",
@@ -79,7 +79,7 @@
    "docs/_replay.py"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-13"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -118,6 +118,21 @@
    "kind": "literature search",
    "what": "The contributor reports that Müller's index now credits the notice to jgs with the same method; Navarro Leiva's repository lists it as unsolved. No earlier reading found; the index was not queried here.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "language-model scoring"
+   ],
+   "what": "Reran the search with a separate script (search_control.py) and the repository's fr-gutenberg corpus: of 861,900 settings the reading ranks first (-1.628 per four letters; omitting letter 5 gives -1.747). The same search on 20 random orders of the 50 letters reaches -4.064 at best (mean -4.340).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Prior art checked again before the write-up: Müller's index queried by date (credited to jgs); Reinhard's repository has the image but no reading; Navarro Leiva's moved the notice to 'decrypted by others' on 21 Dec 2026, crediting jgs; no Figaro record in the HCPortal AI register. No earlier reading. The crop was compared with the transcription again: 50 letters agree.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -130,7 +145,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "first_break": true,
-  "method_basis": "The contributor's account is of a retrospective search over the family (pair reversal, omitted letter, block shifts) with no plaintext supplied; it was not reproduced. Here the stated procedure applied to the printed letters reproduces the reading exactly. The family was fitted after seeing the text, and no second notice tests it.",
+  "method_basis": "The contributor's account is of a retrospective search over the family (pair reversal, omitted letter, block shifts) with no plaintext supplied. The search was rerun here with another corpus and ranks the reading first of 861,900 settings, far above 20 shuffled texts. The stated procedure applied to the printed letters reproduces the reading exactly. The family was fitted after seeing the text, and no second notice tests it.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -155,17 +170,17 @@
     "who": "didier-muller",
     "role": "pointer",
     "source": "https://www.apprendre-en-ligne.net/crypto/Figaro/index.php",
-    "note": "Cropped and indexed the Gallica facsimile; his index is reported to list the reading."
+    "note": "Cropped and indexed the Gallica facsimile; his index lists the reading, credited to jgs (seen 22 Dec 2026)."
    },
    {
     "who": "daniel-navarro-leiva",
     "role": "transcription",
     "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Jeudi%2016.7.1885%20-%2018850716-KSV.md",
-    "note": "Published a transcription of the notice (listed as unsolved there)."
+    "note": "Published a transcription of the notice (listed as unsolved there until 21 Dec 2026, then credited to jgs)."
    }
   ],
   "key_file": "key.tsv",
-  "key_evidence": "The procedure gives continuous French over 49 of the 50 letters; the shifts are used 10, 10, 10, 10, 9 times and the pair swap on every letter.",
+  "key_evidence": "The procedure gives continuous French over 49 of the 50 letters; the shifts are used 10, 10, 10, 10, 9 times and the pair swap on every pair. In a rerun of the search the reading ranks first of 861,900 settings (-1.628), against -4.064 for the best of 20 shuffled texts.",
   "texts": [
    {
     "doc": "5918",

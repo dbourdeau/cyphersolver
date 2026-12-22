@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-figaro1885-ksv",
+   "label": "KSV notice, Le Figaro 16 July 1885: letter 4 left out, pairs swapped, shifts 1 and 2 in blocks of ten (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Anxo (@jgs), with OpenAI Codex",
+   "year": 1885,
+   "note": "Recovered from the 50 letters of the notice alone; no second notice is known to use it. targets/figaro1885ksv/key.tsv."
+  },
+  {
    "id": "k-crommon1672",
    "label": "Shifted number alphabet of the States' deputies at Maastricht, June 1672",
    "kind": "rebuilt here",
@@ -9302,6 +9310,12 @@
  ],
  "links": [
   {
+   "key": "k-figaro1885-ksv",
+   "target": "figaro1885ksv",
+   "how": "rebuilt from",
+   "note": "49 of 50 letters, 11 of 11 words"
+  },
+  {
    "key": "k-crommon1672",
    "target": "crommon1672",
    "how": "rebuilt from",
@@ -15567,6 +15581,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-figaro1885-ksv"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-crommon1672"
