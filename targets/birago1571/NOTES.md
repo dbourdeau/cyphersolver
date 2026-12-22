@@ -108,3 +108,11 @@ Measured: whole text 0.993 (v10_relabel.measure); deciphered passages alone 1.0.
 - [x] print: only the editions his report cites; none closes the unread groups (24 Oct 2026)
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+- AI-assisted blind verification (`Gemini Helium High`, orchestrated by `Gemini Neon`; no human palaeographer check) against BnF OpenAPI IIIF v3 scans of Français 3252, ff. 36r–37r (`ark:/12148/btv1b9060232m`, canvases `f37` and `f38`, returned at 4296 × 2920 px).
+- Blind transcription saved before opening any existing `targets/birago1571/` file: `verification_kubafracek/blind_transcription.txt` (LF SHA-256: `c161a54ff7320ad1491887831ec13abc257ebcc41293d0d50aa8ac97d0243149`, protected by `.gitattributes` `-text`). Note: the blind order rests on our own record, since the digest is first published together with the result in this PR.
+- Script-verified results (`verification_kubafracek/compare_blind_kubafracek.py`): 28 cipher lines / 932 tokens (vs 923 reported by Lasry, +9) / 59 unique base signs (vs 60 reported, −1); 908 / 932 (97.4%) mapped through `lasry/report/images/key_2.png`. Strict single-value `key_2.png` replay aligned against the bold deciphered spans in `lasry/report/readable.md` yields **708 / 797 = 88.8%** (`f36r`: 436 / 494 = 88.3%; `f36v`: 243 / 268 = 90.7%; `f37r`: 29 / 35 = 82.9%).
+- Nearly all single-character replay differences stem from visual polyphones (`≠` = `o`/`t`, single-bar `θ-` = `f` vs double-bar `θ=` = `r`, `b` = `s`/`l`/`m`, `Bbar` = `t`/`r`, `x` = `l`/`b`, plain `8` = `et`/`a`). Adjudication confirms Lasry's reading and notes extra readable cipher text omitted or left as `?` in `readable.md` (notably `f36r.2.10` after *non se* up to `◇`, `f36r.2.7` plain `8` between *il* and *hauendomi*, `f36v.1.6` containing *come noi* alongside `2 7` / `4 7` / `ng`, and `f37r.1.1` 16 tokens before *et di subito sarebe*).
+- Full report, crosswalk, mismatch table, and doubts: [verification_kubafracek/report.md](verification_kubafracek/report.md). Existing scores, readings, and files are unchanged.
