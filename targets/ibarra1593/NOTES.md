@@ -137,3 +137,16 @@ fraction 0); the contributor's "about 0.266" with gur = -mente is an estimate, n
 re-opened (its text is the b28 transcription `texts/f131_decipherment.txt`). In no. 68, 77 = pi gives no sense at
 l. 14 (`vis 77 11 cle`) or l. 17 (`43 11 77 90 8`): left open.
 
+
+## 22 Dec 2026: no. 68 transcribed again with the clerk's marks (contributed by bdudout)
+
+`ct68.txt` had dropped the marks. `texts/ct68_marks.txt` restores them (finals, inserted r and l, doubling, the v-mark)
+from the Gallica image, and corrects a few groups. Two values are held by the f. 131 decipherment: 13 + v-mark = ze
+("para haser"), 12 + v-mark = zi ("servicio", "negocio"); 67 is qui, not quo ("de aqui", "quales quiera"). pra = V.S.a by
+the sense at all six places of no. 68 and in f. 143. Whole clauses now build: don Alonso de Idiaquez's cavalry, a man
+back from the king of Navarre's side with 800 English, the truce, "ad judicium boni viri". Reading, English and value
+table: `texts/no68_reading_marks.md`.
+
+**The measure failed**: 0.212 clean sentences (b17_score, 7/33) against 0.258 before and a bar of 0.358 hashed
+beforehand. The control (`marks68.py`) gives 0.633 of the letters in Spanish words with the marks, 0.501 without, at most
+0.327 for 200 shuffled keys. Class unchanged (not read). About 45 word-code groups stay holes.
