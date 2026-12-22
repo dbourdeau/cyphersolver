@@ -328,8 +328,8 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_A.md and reading_B.md, README word rule (sure words: every unread, doubtful or supplied word is a hole): letter A 349 words read and 17 holes of 366 (0.954, after the 14 Dec 2026 sign corrections of PR #2318; 344 of 367 = 0.937 before; the five words closed rest on one blind reader, the submitter), letter B 156 read and 10 holes of 166 (0.940, after the plate a edits of 25 Nov 2026: viver and di read; before, 154 and 12, 0.928), both 505 of 532 = 0.949 (500 of 533 = 0.938 before 14 Dec); holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread. Labelled other figures, not the read share (dudout/RECOMPTE-2511.md, 25 Nov 2026): read by sense (sure + probable + restored words, d/t by context) letter A 353 of 364 = 0.970, letter B 162 of 166 = 0.976, both 515 of 530 = 0.972; units with the blind classes and the two plates' answers: A verso 670 of 703 = 95.31%, B 730 of 755 = 96.69%, both 2,229 of 2,368 = 94.13%.",
-    "fraction_read": 0.949,
+    "fraction_read_source": "reading_A.md and reading_B.md, README word rule (sure words: every unread, doubtful or supplied word is a hole): letter A 349 words read and 17 holes of 366 (0.954, after the 14 Dec 2026 sign corrections of PR #2318; 344 of 367 = 0.937 before; the five words closed rest on one blind reader, the submitter), letter B 156 read and 9 holes of 165 (0.945, after \"le uarli\" was read as one word, levarli, on 22 Dec 2026; 156 of 166 = 0.940 after the plate a edits of 25 Nov 2026: viver and di read; before, 154 and 12, 0.928), both 505 of 531 = 0.951 (505 of 532 = 0.949 before 22 Dec; 500 of 533 = 0.938 before 14 Dec); holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread. Labelled other figures, not the read share (dudout/RECOMPTE-2511.md, 25 Nov 2026): read by sense (sure + probable + restored words, d/t by context) letter A 353 of 364 = 0.970, letter B 162 of 166 = 0.976, both 515 of 530 = 0.972; units with the blind classes and the two plates' answers: A verso 670 of 703 = 95.31%, B 730 of 755 = 96.69%, both 2,229 of 2,368 = 94.13%.",
+    "fraction_read": 0.951,
     "verification": [
       "key confirms",
       "historical consistency"
@@ -376,6 +376,12 @@
         "note": "letter A: seven sign corrections checked blind by human readers (five words closed, one reader, no hashes), with Google Gemini and Claude",
         "date": "2026-12-14",
         "source": "https://github.com/dbourdeau/cyphersolver/pull/2318"
+      },
+      {
+        "who": "dudout",
+        "role": "verification",
+        "note": "levarli (letter B, B10) read as one word, with AI agents; one hole closed",
+        "date": "2026-12-22"
       }
     ],
     "gaps": [
@@ -440,7 +446,7 @@
         "translation": "translation_B.md",
         "language": "it",
         "state": "read in part",
-        "read_share": 0.94,
+        "read_share": 0.945,
         "summary": "Four days later. The second retreat of 'this coward Astolfo' was forty miles as foretold, with twelve guns lost; Pinerolo and Turin are relieved; there is no money. Men from Mirandola have raided the Cremonese and sacked Piadena and another place. He breaks off to keep company with 'your prince of Luzara', who must be put to bed after supper.",
         "reading_review": {
           "grade": "A",
@@ -449,7 +455,7 @@
           "date": "2026-12-03",
           "note": "Re-read reading_B.md as Italian sentences after the plate a edits of PR #995, against translation_B.md: coherent throughout (Astolfo's second retreat of forty miles, the twelve guns lost, Pinerolo and Turin relieved, no money, the Mirandola raid on the Cremonese, the evening with the prince of Luzara); 'non mi lassa viver di com[...]gie' now reads up to the lost sign. Holes: '[?uarli] [?meglio] la [?comodità]' (valli, contradicted by the plate's z, withdrawn; the clause is not understood), the place after 'Castel', [?vedeti], one unread sign after 'aciò' and three supplied letters. Replaces the integration reader's review of 12 Nov 2026 (grade A). Images not seen by the reviewer."
         },
-        "note": "read_share 0.928 is our count of the README word rule on reading_B.md (154 words read and 12 holes, 166 in all). By cipher units letter B is 94.97% (blind d/t) to 95.89% (non-blind d/t)."
+        "note": "read_share 0.945 is the count of the README word rule on reading_B.md: 156 words read and 9 holes, 165 in all, after levarli (22 Dec 2026, one blind model reader); 156 of 166 = 0.940 after the plate of 25 Nov 2026, 154 of 166 = 0.928 before. By cipher units letter B is 94.97% (blind d/t) to 95.89% (non-blind d/t)."
       }
     ],
     "key_file": "key.tsv",

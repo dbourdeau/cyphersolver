@@ -189,6 +189,26 @@ Busta corrected from 1911 to 1906 by Andrew Beling with AI agents (issue #896); 
 | scripts/build.py | makes units.tsv, the decryption files, dt_ledger.tsv and counts.txt from the stamped inputs (standard library) |
 | timestamps/ | two stamps and the stamped files |
 
+## *levarli* in letter B (22 Dec 2026)
+
+Brice Dudout, with Claude agents. In B10 the key gives "le uarli" and the plate of 25 Nov 2026 had settled u29 as z (r), against
+*valli*. The six signs with the l and e before them are one word, **levarli** (*lev-ar-li*, "to take from them"): `D i 8 H z D :`.
+Nothing is supplied and no value changes; only the word division does, which these files add anyway.
+
+The rule was written and hashed before the reading (SHA-256 370d10e5...a96d13, local, not timestamped outside). A fresh Claude
+Sonnet reader, with a list of shapes but no key, value or question, transcribed eight enlarged passages. A model reading, not a
+person's. It gives `S i z D i 8 H z D : V i 0 D : 4 D H F 4 V 4 D :` for the passage, with no gap marked anywhere in it.
+
+- **Counted:** levarli. Two words, one of them a hole, become one word read: letter B 156 of 166 -> 156 of 165 (0.940 -> 0.945);
+  both letters 505 of 532 -> **505 of 531 (0.949 -> 0.951)**. The number of words read does not rise; a hole goes. Letter B is
+  under the bar, so the folder stays read in part, and the reserve on five words of letter A (section below) holds here too.
+- **Not confirmed:** *comodità* (B10-B11). The reader gives D (l) where the word needs P, for the last sign of B10. It stays a hole.
+- **Not counted:** *meglio* (the reader gives D, l, as the plate of 25 Nov did; the check of 14 Dec said otherwise);
+  *com'a vano* (A L06), whose letters `F 4 V y 8 H 7 4` it confirms, but whose sense stays a matter of judgement.
+- **Seen, nothing closed:** B16, the sign before the hole at the edge is z (r), not V (m) as transcribed, which leaves "cor[.]gie"; the hole itself is
+  illegible. B12, the second sign after "Castel" is 8 (u), not S (p): "castel-t/d-u-t/d-u-m", still no place. V03, the two signs
+  after "so" read F i, the second faint. The transcription files are not changed for these three: one reader each.
+
 ## Tools
 
 Claude (Anthropic) models for the transcriptions, the solving, the scripts and the checks. Own Python: an annealer with Italian quadgrams, a shuffled-key baseline, a per-unit counter. Images: Estense Digital Library IIIF. The repository's scripts were not run by the contributor.

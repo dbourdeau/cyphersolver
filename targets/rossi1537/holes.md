@@ -39,7 +39,7 @@ Unit counts are those of the ledger stamped on 11 Nov 2026 (`units.tsv`): 47 uni
 |---|---|---|---|
 | B03, B04 `ta[n]to` | 0 | "tato" twice | n supplied |
 | B07 after "aciò" | 1 | sign T (z) | unread |
-| B10 `[?uarli] [?meglio] la [?comodità]` | 0 | "uarli megtio la comoti/ta" | sense doubtful. Blind sign plate of 25 Nov 2026 (`dudout/`): u29 is z (r), so the earlier emendation *valli* is contradicted and the word stays unread; u35 is l, the shape of *meglio*, whose sense stays doubtful |
+| B10 `[?meglio] la [?comodità]` (was `le [?uarli] [?meglio] la [?comodità]`) | 0 | "uarli megtio la comoti/ta" | sense doubtful. Blind sign plate of 25 Nov 2026 (`dudout/`): u29 is z (r), so the earlier emendation *valli* is contradicted and the word stays unread; u35 is l, the shape of *meglio*, whose sense stays doubtful. 22 Dec 2026: "le uarli" is one word, *levarli* (lev-ar-li), read `D i 8 H z D :` by a blind model reader; no longer a hole. *comodità* stays: the same reader gives D, not P, for its last sign on the line |
 | B12 `Castel[...]` | 5 | P S P 8 V: "tptum" by the key, d or t for each P | a place near Piadena, not identified. Casteldidone and Castelponzone lie near; neither fits the signs as transcribed |
 | B12 `[?vedeti]` | 6 | "ueteti" | seen on the image 12 Nov 2026: 8 i P i P :. The stamped ledger counts these six as unread |
 | B16 `viver di` | 7 | "ui perti": 8 : S i z P : | read: the blind sign plate of 25 Nov 2026 (`dudout/`, two passes) gives 8 (u) at u38; r kept, d by context. No longer a hole |
