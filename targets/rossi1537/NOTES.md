@@ -1,6 +1,6 @@
 # Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Autografoteca Campori, Rossi cc. 31-34)
 
-Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 0.938 of the two letters is read (letter A 0.937, letter B 0.940 after Brice Dudout's blind sign plate of 25 Nov 2026, 0.928 before; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
+Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 509 of 528 words of the two letters are read, 0.964 (letter A 351 of 364, letter B 158 of 164, after the check on screenshots of 23 Dec 2026; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). Sent as issue #428; checked by Daniel Bourdeau on 11-12 Nov 2026, who asked for these files and raised the points answered under "Answers to the check on issue #428". Integrated on 12 Nov 2026 (see "Integration check").
 
@@ -221,3 +221,33 @@ Method (all four targets, 14 Dec 2026): Google Gemini proposed sign corrections 
 - Applied: `transcription_A.txt`, `reading_A.md`, `translation_A.md`, `holes.md` (letter A rows). `units.tsv`, `validation.tsv` and `counts.txt` are not regenerated.
 - Count by the word rule on letter A: 349 read, 17 holes, 366 words (0.954; 349 of 367 on the old basis, 0.951). Letter B stays 156 of 166 (0.940). The figure of record is not changed here.
 - Weight of the check (maintainers, 14 Dec 2026): the five closed holes of letter A (vernaza, voce, capi, campo, Vicencio) rest on one blind reader, the submitter, on form choices built by Claude, with the proposals by Gemini; no hashed rule, as in Dudout's plates. On the new count letter A is above 95% (349 of 366, 0.954) only on that one reader's confirmation, and the two letters together are 505 of 532 = 0.949. The status stays read in part, no reading_review is set for the new reading of letter A, and letter A is not moved to read until a second reader or a hashed plate confirms A3 to A7. A5 (the H under the ink blot, c[a]mpo) is the least certain call. The profile carries the step and the new count; the credit for the submitter waits for the contributors.json entry of PR #2214.
+
+## Both letters checked blind on screenshots, 23 Dec 2026
+
+Brice Dudout, with Claude agents (claude-opus-5-6). Files: `captures_check/`.
+
+### Letter A
+
+- **Source.** Five screenshots of cc. 31r and 31v taken by hand by Brice Dudout in the library's viewer on 22 Dec 2026. All 36 cipher lines are on them. They are not in the repository; their SHA-256 are in `captures_check/README.md`.
+- **Method.** Protocol hashed first. A fresh AI reader transcribed the 36 lines by shape, with no key, reading, value or question, the lines with holes first; its file was hashed before it was compared with `transcription_A.txt`. The agent that compared them had seen the list of holes and the key, so the second look at the places that differ is not blind.
+- **Agreement.** 1,540 of 1,617 signs the same (0.952), the two loop signs f and F, both c, taken as one. The rest: 23 differ only between P and D, 8 between o and q (both i), 38 are other differences, 8 are missing and 9 added.
+- **Four holes closed:** *serò breve* (L02), *havevo falito* (L05), *et Astolfo* (L08), *orechie* (L21). The sign A, a 4 with a top bar, is o in both its places. No other value changes.
+- **One hole made smaller:** V02-V03 `so[...]` is `so c[h]e`, h supplied, still counted as a hole.
+- **Four words read otherwise:** *truarsi* (V02, was truaresi), *l'ho pur detto* (V04, was le o), *vi agiongevo* (V05, was poi), *negotio* (V08, was negotia).
+- **The five words of 14 Dec 2026** (A3 to A7): the blind reader, who did not know of them, gives the corrected signs in every place: *voce*, *capi*, *campo* (the H under the blot marked doubtful), *Vicencio* (last sign 4, q as second choice); also T in *vernaza*. For A2 (*le cose*) it hesitates between d and l. This is a second reader and a hashed rule, but a model, not a person.
+- **Count, README word rule, letter A:** 349 of 366 with 17 holes before, **351 of 364 with 13 holes** after (0.954 -> 0.964), an elided article counted as a word, as before. Words read rise by two only (*orechie*, *so*): two closed groups were ends of words already counted (*havevo*, *et*) and one was no word at all.
+- **d and t.** The hat touches the stem on 37 of the 66 signs read d and on 7 of the 102 read t. Shape still does not settle d or t sign by sign.
+
+### Letter B
+
+- **Source and method.** Two screenshots of c. 33r, all 17 cipher lines, and two of the address leaf c. 34v (no cipher), taken by hand by Brice Dudout on 23 Dec 2026. Same method, with another fresh reader.
+- **Agreement.** 721 of 755 signs the same (0.955); 25 differ only between P and D, 9 are other differences, none is missing.
+- **Three holes closed.** *aciò posiate* (B07: the sign after *aciò* is a P struck out by the writer), *comodità* (B10-B11), *vedeti* (B12). No value changes.
+- **Still holes.** *ta[n]to* twice, *[?meglio]* (B10), the place after *Castel* (B12), *[?coregie]* (B16-B17, its fourth sign is lost), *forz[a]* (B17).
+- **Count, README word rule, letter B:** 156 of 165 with 9 holes before, **158 of 164 with 6 holes** after (0.945 -> 0.963).
+- **d and t.** Here the hat touches the stem on 22 of the 25 signs read d and on 1 of the 52 read t, for a reader who did not know the question. On c. 33r the two shapes are told apart; on cc. 31r-31v they are not.
+
+### Both letters
+
+- 505 of 531 -> **509 of 528** (0.951 -> 0.964). Each letter is now over 95% by the word rule, on model readings only. The state is left as it was, read in part, for the maintainers to judge.
+- **Not redone:** `decryption_A.txt`, `decryption_B.txt`, `units.tsv`, `dt_ledger.tsv`, `counts.txt` and `validation.tsv` still follow the earlier transcription.
