@@ -1,0 +1,50 @@
+{
+ "scheme": "single ragged columnar transposition",
+ "width": 27,
+ "cells": 385,
+ "indicator": "22385",
+ "indicator_rule": "last three digits = number of cells; first two = key family",
+ "wire_block_for_each_plain_column_zero_based": [
+  18,
+  19,
+  13,
+  9,
+  6,
+  22,
+  0,
+  20,
+  8,
+  1,
+  23,
+  7,
+  21,
+  24,
+  25,
+  11,
+  2,
+  26,
+  3,
+  10,
+  14,
+  12,
+  15,
+  4,
+  16,
+  5,
+  17
+ ],
+ "layout": [
+  {
+   "at": 79,
+   "delta": 5
+  },
+  {
+   "at": 80,
+   "delta": 5
+  }
+ ],
+ "ciphertext_sha256": "0fd7f4e26f650d8c97fe22be841ce5d61dbaed02afdfa37b7bc2d96e0bb357f8",
+ "layout_note": "Edits that map the received stream onto the indicator length: one unknown cell inside each short group, one dropped letter inside each long group, and free whole-group losses, placed by annealing and then exhaustive descent with the order fixed. Placements are fitted, not observed.",
+ "previous_ciphertext_sha256": "432cfce890f3e20e36b5b757984c88566adbc6978c43d395470676d4f3e9d606",
+ "round2_ciphertext_sha256": "0d5cf1a1b843adb9f247be2eb49d12cb07d038893b65ef597177cbf89cb37394"
+}
