@@ -406,7 +406,8 @@
     "human_role": "Craig Vander Galien reviewed the original reading. The additional material has had internal model review only.",
     "models": [
       "OpenAI Codex",
-      "Google Gemini"
+      "Google Gemini",
+      "Gemini Helium High"
     ]
   },
   "solution": [
@@ -482,6 +483,12 @@
       "kind": "reading",
       "what": "Apply 83 = бе after the fits, from the earlier contexts in 533, 1142 and 297. Leave the October fragment outside the reading total and retain 00469. Validate all twelve original streams at their stated orders.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "AI-assisted blind verification (Gemini Helium High, orchestrated by Gemini Neon; no human palaeographer check) of the CAW-WBH witness of ARAP177 (I.301.8.660/1, PDF pp. 44–45): 379/382 (99.21%) mutually known digits match witness.txt, 198/205 decoded pairs match; found g47 reads 03313 (not 03318), matching NARA and restoring pair 141 = 32 (и in италии), plus 5 additional ink readings for witness-masked digits (g22 7 -> бо, g27 5 -> \", g05 1, g08 3, g85 1:). Blind order rests on contributor record.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -500,7 +507,8 @@
     ],
     "verification": [
       "matched control",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "provenance": "contributed",
     "credits": [
@@ -515,6 +523,13 @@
         "role": "identification",
         "date": "2026-12",
         "note": "Cyphersolver catalogue 669 and the Constantinople intercept series."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-22",
+        "covers": "ARAP177 (CAW-WBH I.301.8.660/1 pp. 44–45)",
+        "note": "AI-assisted blind transcription and ink check (Gemini Helium High; orchestrated by Gemini Neon); no human palaeographer check. See verification_kubafracek/report.md."
       }
     ],
     "texts": [
