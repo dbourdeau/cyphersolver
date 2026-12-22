@@ -43,7 +43,7 @@ if __name__ == '__main__':
     for k in ('images 1-70 (Jan-Apr)', 'images 71-274 (Apr-Jul)'):
         print(line(k, P[k])); allc.update(P[k])
     print(line('all, July code apart', allc))
-    print(line('July code', P['July code']))
+    print(line('July code (key sheet only)', P['July code']))
     tel = [t for t in C if t not in JULY]
     print('telegrams read (July apart):', len(tel))
     if '--per' in sys.argv:
