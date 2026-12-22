@@ -37,7 +37,7 @@ Terms of use of the images: the page https://www.gda.bayern.de/footer/nutzungsbe
 | v477 | Le Ministre de Saxe m'a fait une communication suivant laquelle la Prusse, en concentrant des forces près de Torgau, irait sommer la Saxe d'évacuer les Duchés. On dit à Berlin que la Prusse aurait déclaré à Dresde et à Hannovre son intention d'occuper militairement Hannovre et Leipzig dans le cas que les troupes fédérales n'auraient pas évacué le Holstein dans l'espace de cinq jours. Demandez au Comte Mensdorf ce qu'il en sait, et quelle attitude prendrait l'Autriche si ces nouvelles venaient à se confirmer. | The Minister of Saxony has informed me that Prussia, massing forces near Torgau, is about to summon Saxony to evacuate the Duchies. It is said in Berlin that Prussia has declared at Dresden and Hanover that it intends to occupy Hanover and Leipzig if the federal troops have not left Holstein within five days. Ask Count Mensdorff what he knows of it, and what attitude Austria would take if this news were confirmed. |
 | v097 | begins in clear: Hompesch left last night by Vienna for Athens; the cipher is glossed in part: de rester à Vienne jusqu'à nouveaux ordres ... | that he is to stay at Vienna until new orders ... |
 
-Accents and punctuation are supplied in this table and in `reading/`, which holds the same texts; the files in `transcription/` have none. In `profile.json` seven pieces are marked "read" because their text of the time is complete, or has one blank (v549); that state does not come from the key. v097 is only partly legible and is marked "decoded, not read", like v172.
+Accents and punctuation are supplied in this table and in `reading/`, which holds the same texts; the files in `transcription/` have none. In `profile.json` six pieces are marked "read" because their text of the time is complete, and v549 is marked "read in part" because its text has one blank; neither state comes from the key. v097 is only partly legible and is marked "decoded, not read", like v172.
 
 **v546 was not read with the key.** The frozen key gave 5 of its 19 groups. The text comes from the draft reply. The link rests on: the same day and correspondents; 4 of the 5 known values in place in the first paragraph, which none of 200 permuted keys reaches (best 0.60); six groups shared with the ciphered reply, each with the same value; and 19 units of text for 19 groups, a division made after the draft was seen.
 
@@ -93,7 +93,27 @@ A second Claude agent transcribed the groups from straightened strips in which t
 
 Searched: this repository (catalogue, leads, targets, pull requests and issues; nothing on Wien 1704 or 1705; Wien 1703, `targets/sicilies1862`, holds Two Sicilies telegrams in other codes); the web, some ten queries on the Bavarian side of the Greek succession of 1863, Srbik and *Die auswärtige Politik Preußens*; *Das Staatsarchiv* (Aegidi and Klauhold), vols IV and VII, by word search in the Internet Archive text: Greek papers from British, French, Russian, Danish and Greek sources, no telegram of Schrenck.
 
-**Not opened, so nothing is claimed about them:** H. von Srbik, *Quellen zur deutschen Politik Österreichs 1859-1866*, vols III and IV; *Die auswärtige Politik Preußens 1858-1871*, vols III to V; *Das Staatsarchiv*, vols V and VI; studies of the Bavarian claim to the Greek throne. No full text of the first two was found online. DECODE was not searched for these two shelfmarks.
+**Not opened, so nothing is claimed about them:** H. von Srbik, *Quellen zur deutschen Politik Österreichs 1859-1866*, vols III and IV; *Die auswärtige Politik Preußens 1858-1871*, vols III to V; *Das Staatsarchiv*, vols V and VI; studies of the Bavarian claim to the Greek throne. No full text of the first two was found online.
+
+### DECODE and Cryptiana, searches of 22 Dec 2026
+
+DECODE (https://de-crypt.org/decrypt-web/RecordsList, public list, no account, basic search set to "Exact match", which also matches inside words; no CAPTCHA, 403 or 429 met). Only the list rows were read, no record page or image.
+
+| Term | Records | What was seen |
+|---|---|---|
+| Gesandtschaft Wien | 0 | |
+| Bayerisches Hauptstaatsarchiv | 0 | DECODE names the archive "Bavaria Main State Archive" |
+| Schrenck | 0 | |
+| Bray | 3 | British Library Add MS 32256, ff. 82 and 84 ("Cambray"); Biblioteca Nacional de España ms. 994 |
+| Pfistermeister | 0 | |
+| Wien (added as a control) | 18 | Mantua, Windischgrätz family papers, Dresden keys, a Vienna letter of 1640, postcards of 1886-1904 |
+| 1863 | 2 | record no. 1863 (Venice, 1580); a Freemasons' handbook printed at Leipzig in 1863 |
+| Bavaria | 154 | 141 from Kurbayern Äußeres Archiv 4591, 11 British Library, 1 Lille, 1 Brussels; no row dated 1863 or 1864 |
+| Bavière | 1 | British Library Add MS 32270, ff. 196-197 (1814-1830) |
+
+No record seen concerns Gesandtschaft Wien 1704 or 1705.
+
+Cryptiana: the site's article index (https://cryptiana.web.fc2.com/code/crypto.htm) and the 23 pages linked in its sections "German (and Germanic) Ciphers" and "Telegraph Codes" were searched for whole words. Gesandtschaft Wien, Bayerisches Hauptstaatsarchiv, Schrenck, Bray, Pfistermeister and Bavière: 0 pages. 1863: 1 page (the index: a cipher of the American Civil War). Bavaria: 1 page (`german.htm`, 20 occurrences, all about the 16th century or the Napoleonic age). The other pages of the site were not searched. One web search restricted to Cryptiana (site and blog) with these names returned only the forum's front page, nothing on this code.
 
 ## Transcription doubts
 
