@@ -21,7 +21,7 @@
    },
    "length": {
     "tokens": 453,
-    "distinct": 66,
+    "distinct": 67,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -29,7 +29,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://gallica.bnf.fr/ark:/12148/btv1b90075058/f98.item",
-    "notes": "Full 11-line visual sign transcription (453 active base+diacritic tokens plus 1 struck-out mark on L02) verified against both Gallica exposures f97 and f98; corrects prior 0-7 note to full 0-9 (double-loop w=8, g-shaped 9, tall long-s S distinct from 5)."
+    "notes": "Full 11-line visual sign transcription (453 active base+diacritic tokens, 67 distinct, plus 1 struck-out mark on L02) verified on 2026-12-21 and rechecked line-by-line on zoomed Gallica f97/f98 crops on 2026-12-22 (fixes on L04, L09, L11b); corrects earlier 0-7 note to full 0-9 (double-loop w=8, g-shaped 9, tall long-s S distinct from 5)."
    }
   }
  ],
@@ -37,9 +37,9 @@
   "types": [
    "nomenclator"
   ],
-  "summary": "Two-digit pairs (12..55), capital-prefixed codes ({A,B,C,D,G,L,M,R,S} + two digits), special glyphs, non-caret superscripts, and caret (^c) null marks placed exclusively on even digits at pair boundaries; same family as Badalocchio's Jan 1592 key (BnF MS fr. 3995 no. 56) but a distinct 1593 key.",
+  "summary": "Two-digit pairs (12..55), capital-prefixed codes ({A,B,C,D,G,L,Lo,M,R,S} + two digits), special glyphs, non-caret superscripts, and caret (^c) marks showing a strong even-digit/pair-boundary pattern (33/33 even digits, 32/33 even run positions; not a proof that ^c is a null). Distinct from Badalocchio's Jan 1592 key (BnF MS fr. 3995 no. 56) and Pangoleen's rebuilt fr. 4700 key.",
   "symbol_kind": "digits and symbols",
-  "distinct_symbols": 66,
+  "distinct_symbols": 67,
   "diacritics": {
    "used": true
   },
@@ -59,7 +59,7 @@
    "exists": "no",
    "found": "not found",
    "used": false,
-   "where": "None found. Checked BnF MS Français 3995 (nos. 56, 57, 62-64, 73, 74, 76); no. 56 (Jan 1592 Badalocchio key) confirms the cipher family but does not decrypt f. 89r."
+   "where": "None found. Checked Gennaro Cassiani (2014, Rivista di storia della Chiesa in Italia 68, pp. 387-409, pp. 393-395 & n. 40; identifies f. 89r without reading it), Pangoleen's badalocchio-1593.html and nevers-1593.html (also reporting a full-text check of Cassiani 2014 and 2016), Satoshi Tomokiyo's Cryptiana Nevers catalogue, and BnF MS Français 3995 (nos. 56, 57, 62-64, 73, 74, 76)."
   },
   "inputs": [
    "images",
@@ -67,33 +67,42 @@
    "sibling key"
   ],
   "attack": "ciphertext-only",
-  "human_role": "Jakub Frąckiewicz directed the investigation, visual verification, and PR review.",
+  "human_role": "Jakub Frąckiewicz directed the investigation, visual verification, and PR review fixes.",
   "models": [
    "Gemini Helium High (transcription, key-book inspection, cryptanalysis)",
    "Gemini Neon (orchestration and packaging)"
   ],
   "tools": [
-   "Python (analyze_and_control.py — structural proofs and equal-budget matched shuffled controls)"
+   "Python (analyze_and_control.py — structural stats, B->25..32 test, 4-language equal-budget SA controls; test_pangoleen_key.py — test of Pangoleen's fr. 4700 keys)"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "transcription",
-   "what": "Full 11-line visual sign transcription (453 active tokens) from Gallica f97 and f98; corrected prior 0-7 note to full 0-9 (oo=8, g=9) and separated tall long-s S from 5.",
+   "what": "Full 11-line visual sign transcription (453 active tokens, 67 distinct) from Gallica f97 and f98; rechecked all 11 lines on zoomed crops (corrected L04 ^2 placement, L09 w / w^c / sq, and L11b Lo / 9^5 / 3^3). Corrects earlier 0-7 note to full 0-9 (oo=8, g=9) and separates tall long-s S from 5.",
    "result": "worked"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "statistics",
    "technique": [
     "statistical test",
     "repeat/pattern analysis"
    ],
-   "what": "Proved caret (^c) is a null mark on even digits (32/32, p=2.3e-10) at even run positions (31/32, p=7.7e-9); established strict 12..55 pairing (MI=0.4578 bits), CAP->pair clustering (p=0.013), and NO_C trigram repeats (z=+6.6 vs 2,000 shuffles).",
+   "what": "Caret (^c) shows a strong pattern (not a proof of a null): 33/33 on even digits (p=1.16e-10) and 32/33 at even run positions (p=3.96e-9). Strict 12..55 pairing has n=163, MI=0.4536 bits. Capital-prefix B is followed by 25..32 in 9/10 cases (p=0.00001 uncorrected, post-hoc window). Removing ^c raises bigram z (+3.21 vs +2.77) and 4-gram z (+14.87 vs +12.87), but does NOT raise trigram repeats (+6.69 vs +6.94, 2,000 shuffles).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Tested Pangoleen's rebuilt 1592-93 Badalocchio key (BnF fr. 4700 ff. 85r, 65r, 80r) and Nevers 1 May 1593 minute key (f. 72r) in test_pangoleen_key.py: digits 8 and 9 are only 9.5% of f. 89r (vs 14/21 letter pairs in 8x/9x in Pangoleen's key); Italian bigram scores sit inside 200 digit shuffles across all four stream variants (z=-0.02 to +1.06) and Nevers key (z=+0.45).",
+   "result": "failed"
   },
   {
    "date": "2026-12-21",
@@ -101,18 +110,18 @@
    "technique": [
     "key matching"
    ],
-   "what": "Inspected digitized Nevers key book BnF MS Français 3995 (btv1b525085665): located Badalocchio's Jan 1592 key (no. 56, ff. 100v-101r) confirming the same null-diacritic + capital-prefix family, and ruled out nos. 56, 57, 62-64, 73, 74, 76.",
+   "what": "Inspected digitized Nevers key book BnF MS Français 3995 (btv1b525085665): located Badalocchio's Jan 1592 key (no. 56, ff. 100v-101r), whose nulls have a division sign over both odd and even numbers and whose word codes are a number followed by a symbol (it does NOT support the caret rule or capital-letter codes), and ruled out nos. 56, 57, 62-64, 73, 74, 76.",
    "result": "failed"
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "kind": "solver",
    "technique": [
     "simulated annealing",
     "language-model scoring",
     "statistical test"
    ],
-   "what": "Equal-budget homophonic simulated annealing on the parsed NO_C stream (256 tokens, 68 distinct types) scored 1.4513 vs five matched shuffled controls (mean 1.3907 +/- 0.0637, z=+0.95); multi-language (Italian, Latin, French, Spanish) mono/homophonic/bigram/transposition sweeps also stay inside the shuffled-control distribution.",
+   "what": "Equal-budget homophonic SA on parsed NO_C stream (256 tokens, 69 distinct types, 5 matched shuffled controls per language in analyze_and_control.py): Italian 1.4596 vs 1.4504+/-0.0863 (z=+0.11), Latin 1.5712 vs 1.5341+/-0.0191 (z=+1.94), French 1.5551 vs 1.5223+/-0.0493 (z=+0.66), Spanish 1.4687 vs 1.4099+/-0.0346 (z=+1.70). No coherent plaintext; earlier exploratory monoalphabetic/bigram/Caesar/Vigenere/transposition sweeps are not reproducible from the repository.",
    "result": "failed"
   }
  ],
@@ -120,7 +129,7 @@
   "class": "not read",
   "key": "none",
   "method": "not solved",
-  "method_basis": "Below ciphertext-only unicity (256 parsed NO_C tokens over 68 distinct types including capital-prefixed nomenclator codes and superscripts); equal-budget matched shuffled controls (z=+0.95) confirm no break without the 1593 key sheet.",
+  "method_basis": "Below ciphertext-only unicity (256 parsed NO_C tokens over 69 distinct types); neither BnF fr. 3995 no. 56 nor Pangoleen's fr. 4700 keys fit f. 89r, and equal-budget homophonic SA across Italian, Latin, French, and Spanish yields no coherent plaintext (z=+0.11 to +1.94).",
   "contribution": [
    "transcription",
    "catalogue correction"
@@ -131,20 +140,37 @@
    {
     "who": "kubafracek",
     "role": "transcription",
-    "date": "2026-12-21",
-    "note": "Full sign transcription, caret null-mark proof, BnF fr. 3995 no. 56 check, and equal-budget matched controls (with Gemini Helium High / Gemini Neon)."
+    "date": "2026-12-22",
+    "note": "Full 11-line sign transcription (rechecked 2026-12-22), caret pattern analysis, Pangoleen key tests, BnF fr. 3995 no. 56 check, and 4-language equal-budget matched controls (with Gemini Helium High / Gemini Neon)."
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-11-25",
+    "note": "Lead from Brice Dudout's list (research/dudout_leads_2026-11-25b/, catalogue 3995)."
+   },
+   {
+    "who": "rosson",
+    "role": "historical research",
+    "date": "2026-10-14",
+    "note": "Pangoleen's readings of three Badalocchio letters of 1592-93 (badalocchio-1593.html) with rebuilt key, Open work note on fr. 4687 f. 89r (nevers-1593.html), and full-text check of Cassiani (2014, 2016)."
+   },
+   {
+    "who": "tomokiyo",
+    "role": "pointer",
+    "note": "Cryptiana catalogue of the Duke of Nevers's cipher keys in BnF MS fr. 3995, including key no. 56."
    }
   ],
   "gaps": [
    {
     "item": "3995: no 1593 key sheet",
     "blocker": "no-key-material",
-    "detail": "BnF MS fr. 3995 no. 56 (Jan 1592) shares the family structure but does not decrypt this Feb 1593 letter"
+    "detail": "BnF MS fr. 3995 no. 56 (Jan 1592), Pangoleen's rebuilt fr. 4700 Badalocchio key, and Nevers's 1 May 1593 minute key do not decrypt fr. 4687 f. 89r"
    },
    {
     "item": "ciphertext-only unicity",
     "blocker": "too-short",
-    "detail": "256 parsed NO_C tokens across 68 distinct types beat no matched shuffled control (z=+0.95)"
+    "detail": "256 parsed NO_C tokens across 69 distinct types yield no coherent plaintext under equal-budget SA controls (Italian z=+0.11, Latin z=+1.94, French z=+0.66, Spanish z=+1.70)"
    }
   ]
  }
