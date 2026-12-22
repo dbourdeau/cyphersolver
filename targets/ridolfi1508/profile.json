@@ -80,15 +80,17 @@
    "BNCF Teca",
    "label decoder (key/decode.py)",
    "protocol/measure.py",
-   "Claude Fable 5.2 via API (transcription)"
+   "Claude Fable 5.2 via API (transcription)",
+   "h3/tools/measure.py"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-19",
-  "last_date": "2026-12-19",
+  "last_date": "2026-12-22",
   "human_role": "Brice Dudout set the rules (pre-registration, frozen key, one held-out test) and answered one review plate of doubtful signs; AI agents transcribed, decoded, measured and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Claude Fable 5.2 (Anthropic), via API, transcription of 3r line 10 to 4r"
+   "Claude Fable 5.2 (Anthropic), via API, transcription of 3r line 10 to 4r",
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout, unified key and re-test of 22 Dec 2026"
   ]
  },
  "solution": [
@@ -115,13 +117,25 @@
    "kind": "reading",
    "what": "3r line 10 to 4r transcribed once by Claude Fable 5.2 (API) and decoded with KEY_1508b: 137 sure and 21 probable words of about 523, mostly function words; no sentence reads.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Key read from the VI/82 sheets (c. 2r, c. 3r, c. 3v) with sign distinctions the first labels merged, plus five 1507-08 additions (h3/key/KEY_UNIFIED.tsv). PRs #2986 and #2990 (KubaFracek) used the same sheets first.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "what": "Pre-registered re-test on the glossed sister letter: 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-19",
-   "verdict": "weak",
-   "notes": "protocol/MESURE_H.txt: 0.546 vs best control 0.314, below the 0.85 threshold; freeze not published before the test."
+   "date": "2026-12-22",
+   "verdict": "not applicable",
+   "notes": "docs/_validate.py not run: no reading is claimed. Pre-registered re-test (h3/protocol/MESURE_H3.txt): 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306. First test (protocol/MESURE_H.txt): 0.546 against 0.314, bar not met. Neither freeze was published before the measurement."
   },
   "class": "not read",
   "key": "partial",
@@ -137,7 +151,7 @@
   "key_file": "key/KEY_1508.tsv",
   "gaps": [
    {
-    "item": "1507-08 key table differs from VI/82 in many entries; rebuild from the glosses of cc. 1r-2r and test on a fresh portion",
+    "item": "cc. 3r-4r: re-transcribe with the sign distinctions of h3/key/KEY_UNIFIED.tsv and read",
     "blocker": "workable"
    },
    {
@@ -175,13 +189,20 @@
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Brice Dudout, Europe chiffrée: key identification, pre-registered test, fragmentary decode (AI agents: Claude Opus 5.5; transcription of 3r l10 - 4r by Claude Fable 5.2 via API)",
+    "note": "Brice Dudout, Europe chiffrée: key identification, pre-registered test, fragmentary decode (AI agents: Claude Opus 5.5; transcription of 3r l10 - 4r by Claude Fable 5.2 via API); 22 Dec 2026: unified key and pre-registered re-test on lines not strictly held out (Claude Opus 5.6)",
     "date": "2026-12-19"
    },
    {
     "who": "bourdeau",
     "role": "new cipher",
     "note": "catalogue lead 11291 (Ridolfi to Soderini, Blois, 20 January 1508)."
+   },
+   {
+    "who": "kubafracek",
+    "role": "pointer",
+    "note": "key map of PR #2986 (VI/82 cc. 2r, 3r, 3v; 32 = king of France), read before our key was built",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2986"
    }
   ],
   "provenance": "contributed",
