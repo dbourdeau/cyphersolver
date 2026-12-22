@@ -10,7 +10,7 @@
       "year": 1757,
       "country": "France",
       "language": "French",
-      "read": "read in part",
+      "read": "read",
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
@@ -37,7 +37,7 @@
       "year": 1757,
       "country": "France",
       "language": "French",
-      "read": "read in part",
+      "read": "read",
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
@@ -173,10 +173,17 @@
     {"date": "2026-12-03", "kind": "transcription", "technique": ["other"], "what": "The 200-group Vaudreuil passage on the ANOM original (F3 15 p. 373, viewer image 645, full-resolution IIIF tiles): fresh blind AI reader C (no key, no reading, no LAC transcription seen) transcribed the 19 figure lines (222 groups); every group settled on the image by the reading agent, who knew the key and the copy's reading. The LAC copy differs from the settled original in 6 groups (5 read as 4 three times, open 3 as 0 twice, 8 as 6 once); the original settles 2 groups the copy left uncertain; 3 digits unsettled (support/levis1759/original_2026-12-03/).", "result": "worked"},
     {"date": "2026-12-03", "kind": "reading", "technique": ["other"], "what": "Code W v2 frozen (1757 index + key/W_v2_levis1759.tsv; FreeTSA 11:41:07 UTC) before the original was opened; decode of the settled original figures: 178 of 200 groups valued. Group-by-group reading: 156 of 200 (0.78) read with their value unchanged, 8 as spelling or sound variants, 12 read otherwise, 20 supplied, 4 not read. The valued groups spell Levis's judgement of Vaudreuil (good relations; good intentions, no talent for war, little reach of mind). Decoded in part, not read; no person has checked.", "result": "partial"},
     {"date": "2026-12-03", "kind": "literature search", "technique": ["other"], "what": "Print check for the passage: Casgrain I-XII (every Levis letter of Nov-Dec 1759 in vol. II), Montcalm et Levis (1891, 1898), the 1887 and 1899 calendars, RAPQ 1920-42, NYCD X, Doughty, DCB, Internet Archive full text: not found; no clear crib for its critical clauses; nearest print is Bougainville's cipher 'M. de Vaudreuil, connu sans talent' (18 Mar 1759, Casgrain III p. 104). RAPQ after 1942, Google Books and Gallica not searched.", "result": "failed"},
-    {"date": "2026-12-03", "kind": "verification", "technique": ["other"], "what": "Integration of PR #1220 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: support/levis1759/run_all.py reproduces the registered result (0.2997, failed against 0.55) and the post hoc 0.639 and leaves tracked files unchanged; the passage statuses in original_2026-12-03/reading_annotation.txt count 156 U, 8 P, 12 D, 20 S, 2 X, 2 Q (the 4 not read are the X and Q groups), as stated; the declared units 179 and 180, their readings and key/W_1757_attestations.tsv are unchanged. Fixup: Andrew Beling's credit for this follow-up added with the PR as source. The page docs/montcalm1757w.html needs re-review against the new NOTES section.", "result": "worked"}
+    {"date": "2026-12-03", "kind": "verification", "technique": ["other"], "what": "Integration of PR #1220 (Claude, AI agent, for Daniel Bourdeau, maintainer review round 5): merged as sent. Checked: support/levis1759/run_all.py reproduces the registered result (0.2997, failed against 0.55) and the post hoc 0.639 and leaves tracked files unchanged; the passage statuses in original_2026-12-03/reading_annotation.txt count 156 U, 8 P, 12 D, 20 S, 2 X, 2 Q (the 4 not read are the X and Q groups), as stated; the declared units 179 and 180, their readings and key/W_1757_attestations.tsv are unchanged. Fixup: Andrew Beling's credit for this follow-up added with the PR as source. The page docs/montcalm1757w.html needs re-review against the new NOTES section.", "result": "worked"},
+    {"date": "2026-12-18", "kind": "verification", "technique": ["other"], "what": "Record check against the README read bar (Claude Opus 5.5, AI agent of Andrew Beling; not a person). measure_reading.py re-run on main 23c633451a: 427/431 (179) and 213/217 (180), 640/648 = 0.988; the recorded 637/648 counted the glossed period spelling bonheur (group 744) as three holes. Every hole is a small word with no group under it, or the word wanting at the copyist's '++sic' on p. 511: blocked, needs the originals. The two unsettled numerals (6?0, 2?5) are withheld from the key, but the words they stand in are given by the period decipherment, so they are not holes in the readings; the 63-for-s conflict is a slip settled by the siblings; the held-out test is a test of the key. The Escalation steps that kept the class partial at the 14 Nov integration were done on 14 Nov. Both declared units meet the bar, so the class, both text states and the prose part are set to read / complete; the key stays partial. The Lévis 1759 letter in support/ stays outside the declared documents, as recorded.", "result": "worked"},
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #3010, AI agent review): measure_reading.py rerun, 427/431 and 213/217 (640 of 648); the class read accepted by the maintainers, the key recorded separately as partial.",
+      "result": "worked"
+    }
   ],
   "outcome": {
-    "class": "read in part",
+    "class": "read",
     "key": "partial",
     "method": "read from existing decipherment",
     "verification": [
@@ -234,7 +241,7 @@
         "contemporary": "contemporary_179.txt",
         "reading": "reading_fr_179.txt",
         "translation": "translation_en_179.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "summary": "Reports Louisbourg’s weak defences and the food crisis: reduced bread, horse meat and public leadership through frugality.",
         "reading_review": {
@@ -243,8 +250,8 @@
           "date": "2026-11-15",
           "note": "Read the period decipherment (our edition, reading_fr_179.txt) as French against translation_en_179.txt: coherent and complete for the declared cipher-extract scope, the few supplied words bracketed; the translation follows it. This pull request does not change the reading. Images (reel C-12578) not re-checked by this reviewer."
         },
-        "read_share": 0.9837587006960556,
-        "note": "Share of words in our edition of the period decipherment that carry no uncertainty mark (bracketed supplied words counted as holes; reading_measurements.json). Not cipher-group coverage and not a measure of accuracy."
+        "read_share": 0.991,
+        "note": "Share of words in our edition of the period decipherment that carry no uncertainty mark (bracketed supplied words counted as holes; reading_measurements.json). Not cipher-group coverage and not a measure of accuracy. 18 Dec 2026: re-run of measure_reading.py on main 23c633451a gives 427 of 431 (4 holes: three small words supplied where the cipher has no group, and one word wanting after 'malheurs' on copy p. 511, where the copyist wrote '++sic'). The earlier 424 of 431 counted the period spelling 'bonheur' (one group, 744, glossed [= de bonne heure]) as three holes, which research/reading_audit/v2_score.py no longer does for a glossed value."
       },
       {
         "doc": "180",
@@ -253,7 +260,7 @@
         "contemporary": "contemporary_180.txt",
         "reading": "reading_fr_180.txt",
         "translation": "translation_en_180.txt",
-        "state": "read in part",
+        "state": "read",
         "language": "fr",
         "summary": "Outlines defence of Quebec between Montmorency and the Saint-Charles and plans for field expeditions and supply to western posts.",
         "reading_review": {
@@ -262,8 +269,8 @@
           "date": "2026-11-15",
           "note": "Read the period decipherment of the annexed sheet (reading_fr_180.txt) as French against translation_en_180.txt: coherent and complete, the supplied words bracketed; the translation follows it. This pull request does not change the reading. Images (reel C-12578) not re-checked by this reviewer."
         },
-        "read_share": 0.9815668202764977,
-        "note": "Share of words in our edition of the period decipherment that carry no uncertainty mark (bracketed supplied words counted as holes; reading_measurements.json). Not cipher-group coverage and not a measure of accuracy."
+        "read_share": 0.982,
+        "note": "Share of words in our edition of the period decipherment that carry no uncertainty mark (bracketed supplied words counted as holes; reading_measurements.json). Not cipher-group coverage and not a measure of accuracy. 18 Dec 2026: re-run unchanged, 213 of 217 (4 holes, each a small word supplied where the cipher has no group)."
       }
     ],
     "gaps": [
@@ -280,7 +287,12 @@
       {
         "item": "A clean held-out test of the code W additions (key/W_v2_levis1759.tsv)",
         "blocker": "needs-physical-access",
-        "detail": "Needs code W figures the table has never seen: Montcalm's letters at Vincennes, SHD GR A1 3498 (23 Feb 1758, memoir on the limits) and GR A1 3540 (12 Apr 1759, piece 40), not found online. The registered test on Lévis 1759 failed (0.2997 against 0.55; NOTES, follow-up of 3 December 2026)."
+        "detail": "A test of the key, not a gap in the two readings. Needs code W figures the table has never seen: Montcalm's letters at Vincennes, SHD GR A1 3498 (23 Feb 1758, memoir on the limits) and GR A1 3540 (12 Apr 1759, piece 40), not found online. The registered test on Lévis 1759 failed (0.2997 against 0.55; NOTES, follow-up of 3 December 2026)."
+      },
+      {
+        "item": "The eight holes of the two readings: seven small words supplied where the cipher has no group (179: de, des, et; 180: Y, de, de, et) and one word wanting after 'malheurs' on copy p. 511 (179), where the copyist wrote '++sic' with no correction",
+        "blocker": "needs-physical-access",
+        "detail": "No group stands under the supplied words in the LAC copy (line_by_line_179.txt, line_by_line_180.txt), so no key value can give them: they are omissions of the encipherer or of the copyist. Only the French originals (SHD GR A1 3457 pièces 179-180) would show whether the copy dropped figures. Counted as holes."
       }
     ],
     "first_break": "unpublished prior",
@@ -295,14 +307,14 @@
       {
         "label": "1757 French prose",
         "method": "read from existing decipherment",
-        "extent": "partial",
+        "extent": "complete",
         "basis": "Anonymous period decipherer, copied by Public Archives of Canada; no first-decipherment claim."
       }
     ],
     "notes": "Source-and-key contribution: documents are the complete cipher extracts of pièce 179 and the complete cipher annex 180. Clear portions of 179 and the supporting 1756-59 letters are outside the claimed scope. Code W is not the Vaudreuil table of targets/vaudreuil1760 (0 of 243 shared numbers agree).",
-    "fraction_read": 0.9830246913580247,
+    "fraction_read": 0.988,
     "fraction_read_method": "measured",
-    "fraction_read_source": "measure_reading.py: 637/648 words of reading_fr_179.txt and reading_fr_180.txt carry no uncertainty mark (holes counted after explicit-hole conversion). Edition of the period decipherment; not cipher-group coverage and not a measure of accuracy.",
+    "fraction_read_source": "measure_reading.py, re-run 18 Dec 2026 on main 23c633451a: 640/648 words (427/431 in 179, 213/217 in 180; the earlier 637/648 counted the glossed period spelling bonheur as three holes) of reading_fr_179.txt and reading_fr_180.txt carry no uncertainty mark (holes counted after explicit-hole conversion). Edition of the period decipherment; not cipher-group coverage and not a measure of accuracy.",
     "validation": {
       "date": "2026-11-13",
       "verdict": "not applicable",

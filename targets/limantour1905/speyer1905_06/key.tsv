@@ -1,0 +1,561 @@
+# MIT License. Merged key table for targets/limantour1905/speyer1905_06/ (issues #2985, #2998, #3001).
+# 557 unique codewords from #2985/#2998/#3001 + 1 cross-witness (salzhecht, 1904 set) = 558 rows. key_frozen.tsv, key.tsv, and pairs.tsv left untouched.
+code_word	value	telegram	decode_image	status	notes
+abendmahl	2%	12.76p1,1906.9.50p1,1906.9.54p1	CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#2985; also #3001 (1906.9.50p1,1906.9.54p1)
+absanden	4%	1906.9.50p1,1906.9.54p1	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: 3x across 2 telegrams
+abstersed	5 1/2%	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: cf. key_frozen abstand='5%'
+acutangle	7 1/2%	1906.9.54p2	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+ageless	1	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998: Article 1
+agilemente	10	1906.9.50p1,1906.9.54p2	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: 2x across 2 telegrams (p2 of 9.54 writes 'agilement')
+agminating	18	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998: 2x in 9.13p2
+allonging	11,000	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+alpentrift	250,000	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	AMBIGUOUS_SPAN	#2998: additive split with antappen (6,250,000); note amtsname=250,000 in 12.106 (synonym or currency unit)
+ambuling	100,000	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985: check boundary with rosenlied (frs.)
+amplitudes	180,000	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+anisapfel	1,500,000	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+anjammern	1,750,000	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985: followed by rosenlied = frs. and sarampion = payment to be made
+anleitung	3,000,000	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+antappen	6,000,000	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	AMBIGUOUS_SPAN	#2998: additive split with alpentrift (6,250,000); check 1904 table if needed
+ardent	Coahuila & Pacific	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: note nachtkerze also translates Coahuila & Pacific on p1
+armborst	400,000 bonds	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+armendosse	60,000	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: translation p6 adds handwritten '60,000 shares'
+armlaenge	3,000,000	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	AMBIGUOUS_SPAN	#2998: 2x in 9.12p9; p12 prints '$3,000,000.' (cf. #2985 anleitung='3,000,000')
+harsos	we are	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+hawfinch	February 24th	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: date slot: hawbuck (Feb 23) < hawfinch (Feb 24) < headful (Mar 16)
+haystalks	11th March	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: date-section h-entry matching hawbuck/heliolatry/helmles/hemigale
+headful	March 16th	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998: date slot: hawfinch (Feb 24) < headful (Mar 16) < heliolatry (Apr 20)
+heroical	June 10th	1905.12.74p2	CDLIV.2a.1905.12.74.0003.jpg;CDLIV.2a.1905.12.74.0004.jpg	NEW	#2998: date slot: hemigale (May 6) < heroical (Jun 10) < hidebound (Jun 30)
+hidebound	June 30th	1905.12.74p2	CDLIV.2a.1905.12.74.0003.jpg;CDLIV.2a.1905.12.74.0004.jpg	NEW	#2998: date slot: heroical (Jun 10) < hidebound (Jun 30)
+highland	1904	12.26p1,1906.9.51p1	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.51.0003.jpg	RESOLVES_2985_AMBIGUOUS	#2985/#3001: Resolves #2985 AMBIGUOUS_SPAN; year slot highland (1904) < hilarating (1909) < hipocras (1926).
+hilarating	1909	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: year slot: highland (1904) < hilarating (1909) < hipocras (1926)
+hipocras	1926	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+histonomy	1st July	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+honening	26 September	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	RESOLVES_2985_AMBIGUOUS	#2985/#3001: '26 September 1904' is honening + highland; highland = 1904 is settled by 1906.9.51
+kammerherr	Grand Trunk 4% Perpetual Consolidated Debenture Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kammertopf	Grand Trunk Consolidated Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kammfett	Grand Trunk Guaranteed 4% Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kampflos	Grand Trunk 1st. Preferred Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kampflust	Grand Trunk IInd. Preferred Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kampfnoth	Grand Trunk IIIrd. Preferred Stock	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 32
+kaufopfer	National Railroad preferred stock	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+kirchengut	Change Bethlehem Steel & Shipbuilding Co. Stock to Bethlehem Steel Co. Stock	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 39
+kirchenuhr	Boston Copper & Gold Mining Co. Stock	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 39
+koeniglich	Granby Consolidated Mining, Smelting & Power Co. Stock	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 40
+koeningshof	Great Northern Ry Iron Ore Property Stock	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 40
+korallroth	Sears, Roebuck & Co. Preferred Shares	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 42
+labefy	Read "Albany & Susquehanna 1. 3 1/2's 1946, A. O." instead "Albany & Susquehanna Cons. 6's 1906 A. O."	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 45
+lagopede	Read Chicago, Burlington & Quincy Illinois Div'n 4's 1949 J & J.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 48
+landleute	Chicago, Rock Island & Pacific Ry Co. 4 1/2's 1908 A. O.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 50
+languished	1st 5s 1930 F & A	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+lapidarent	Delaware & Hudson Convertible 4's 1916 June 15 - Dec. 15.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 52
+lehnsherr	Missouri, Kansas & Texas First Refunding 4's	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 60
+lehntafel	Missouri Pacific 4% Gold Bonds of 1904, M & S.	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 60
+lehrbild	Missouri, Kansas & Texas Genl 4 1/2's 1936 J. J.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 60
+leibbursch	National Railroad of Mexico P.L. 4 1/2% Bonds 1926 J. & J.	1906.9.12p9,1906.9.13p6,1906.9.13p11	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg;CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998: 3x across 3 telegrams
+leinacker	Norfolk & Western Convertible 4% Bonds	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 62
+lesekranz	Read Pennsylvania Company Notes 1907 M & N.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 64
+lesekunst	Pennsylvania Co. 15-25 Year 4's 1931 A & O.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 64
+lichthell	Rock Island, Arkansas & Louisiana 1. 4's 1956 J. J.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 66
+liebegluth	St. Louis Memphis & South Eastern 4 1/2% Bonds 1909 J. D.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 67
+lilien	Southern Railway General Mtge and Development 4's 1956 A & O.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 68
+locabit	American Telephone & Telegraph Conv. 4's 1936 M & S.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 72
+localizing	American Tobacco 4's 1951 F. A.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 72
+lochring	Bethlehem Steel Co. 1st Ext'n Mtge guar. 5% Bonds 1926 J. & J.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 72
+lockmeise	Consolidated Indiana Coal 5s, J & D.	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 72
+lockmittel	Cumberland Corporation 5% Notes June 15, 1912	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 72
+lockpfeife	Consolidated Gas Company of New York Conv. 6's 1909 J & J.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 72
+loewenmau	Interborough Metropolitan 4 1/2% Bonds 1956 A. O.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 73
+logenliste	Lackawanna Steel Co. 5 Year 5% Notes 1910 M. & S.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 74
+logenrang	Lackawanna Steel Co. 1st Cons. Mtge. 5% Bonds 1935 M & S.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 74
+loquacious	Westinghouse Conv. 5's 1931 J & J.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 75
+luddite	New York City 4% Bonds	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 79
+lumpenvolk	Costa Rica Refunding 5% Bonds	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 82
+luskish	Guatemala 4% Bonds	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 83
+lustiness	Japanese 4 1/2% Loan of 1904, I Series	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 83
+lustlager	Japanese 4 1/2% Loan of 1904, II Series	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 83
+lustless	Japanese Exchequer 6% Bonds 5th Series	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 83
+lustwald	San Domingo 4% Bonds	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 84
+lustwaldes	San Domingo 2 3/4% Bonds	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 84
+luxuriance	U.S. of Mexico 4% Gold Bonds 1904	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.17)
+madonna	J. S. Bache & Co.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 85
+mahljahr	Cravath, Henderson & de Gersdorff	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 86
+maifliege	Eyre, Edward	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 87
+maivogel	H. C. Frick	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 87
+malerin	Gould	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 88
+malerisch	Wade Gardner	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 88
+malerlicht	Take out Guthrie, Cravath & Henderson (reused in List No. 12 as St. Goar, F.)	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 88
+mandarin	Henry, Philip W.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 89
+mannrecht	Jones, E. Clarence & Co.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 90
+mansioned	Kuhn, Loeb & Co.	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 3x in 9.51
+marauding	Ladenburg, Thalmann & Co.	12.26p2,1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p2	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	NEW	#2985/#3001: Standardized punctuation (Ladenburg, Thalmann & Co.).
+marktbude	Take out Arnold Marcus	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 91
+marktgast	J. G. Metcalfe	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 91
+marktplatz	Miller, Roswell P.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 91
+marterort	Take out John A. McCall	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 92
+masico	James R. Morse	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 92
+masita	Milburn, John G.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 92
+massloser	Change New York Security & Trust Co. to New York Trust Co.	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 93
+masterdom	North British Mercantile Insurance Company	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 93
+mastwangen	Read "Charles A. Peabody" instead "Charles H. Peabody"	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 93
+matchable	Henry Clay Pierce	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	CONFIRMS_KEY_TSV	#3001
+matgrass	Patterson, Teele & Dennis	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 94
+mauerkies	Read "Rouse Estate."	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 94
+mauersalz	H. H. Rogers	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 94
+maulesel	Rosenblatt, Sig. H. & Co.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 94
+mauskoenig	Schuster, Richard	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 95
+medica	Speyer & Co.	1906.9.50p1,1906.9.51p1,1906.9.51p2,1906.9.59p1,1906.9.59p2	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	CONFIRMS_FROZEN	#3001
+medikus	James Speyer	12.23p3,1906.9.12p6,1906.9.51p2,1906.9.59p2	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg;CDLIV.2a.1906.9.12.0007.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.22, 12.81; spelled 'medicus' in 12.22); also #2998 (1906.9.12p6); also #3001 (1906.9.51p2,1906.9.59p2)
+meekening	Speyer & Co. and National City Bank	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 95
+meekness	Agency the Sovereign Bank of Canada	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 95
+meeresarm	Speyer & Co. and Kuhn, Loeb & Co.	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 3x in 9.51p1
+meerkohl	Steinhart, F.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 96
+meersand	Sutro Brothers & Co.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 96
+mehlsuppe	Isaac Untermyer	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 97
+meister	Van Horne, Sir William	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 98
+meisterlos	John N. Wallace	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 98
+melodizing	George S. Wickersham	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	VARIANT_OF_2985	#2998/#3001: Typed in 1905.12.26p6 & 1906.9.13p7 as 'George S. Wickersham'; typed List No. 12 (p. 98) amends to 'Read George W. Wickersham'. Variant of melodozing (#2985).
+melodozing	George S. Wickersham	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+mendicant	Yerkes' Executor	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 98
+mendicity	Read "Yerkes Estate" instead "Charles T. Yerkes"	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 98
+menecrate	Read "Mrs. Charles T. Yerkes" instead "Charles T. Yerkes"	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 98
+mercership	Albany	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 99
+merciable	National Commercial Bank	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 99
+mercified	Pruyn, Robert C.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 99
+mericarp	Hersh, Grier	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 99
+merriness	Andrews, Horace E.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 100
+metallkalk	Cuyler, C. DeWitt (updated in List No. 12 to T. De Witt)	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 102
+nachtkerze	Coahuila & Pacific	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+nadelholz	Grand Trunk Pacific Railway	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 107
+nadelknopf	Havana Central Railway	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 107
+nadelloch	Western Railroad of Havana	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 107
+naerrische	Japanese Private Railways	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 107
+nagleartig	Japanese State Railways	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 107
+nameplate	Mexican Central Railway Co Ltd.	12.26p2,1906.9.51p1,1906.9.51p2	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.51.0003.jpg	CONFIRMS_KEY_TSV	#2985: matches live key.tsv L20 (12.86); also #3001 (1906.9.51p1,1906.9.51p2)
+narcissus	Mexican International	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	CONFIRMS_FROZEN	#3001
+nascent	The Manila Railroad Company	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 108
+naschhaft	National Railroad of Mexico	12.26p2,1906.9.12p8,1906.9.12p9,1906.9.13p6,1906.9.50p1,1906.9.51p1,1906.9.51p2	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg;CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.51.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.41, 12.81); also #2998 (1906.9.12p8,1906.9.12p9,1906.9.13p6); also #3001 (1906.9.50p1,1906.9.51p1,1906.9.51p2)
+nebelgrau	Change Southern Pacific R. R. of California to Southern Pacific Railroad Company	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 110
+nebenlade	Western Pacific Railway	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 111
+nebulize	American Trading Company	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 112
+necropolis	Bethlehem Steel Company	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 112
+neidsack	Central Railway Company	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 113
+nettlewort	The Mohawk Valley Company	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 114
+nipplewort	United Fruit Company	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 116
+novations	West India Improvement Co.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 117
+oberschiff	Deutsche Bank	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998: matches speyer1904/README.md L62
+objurgated	Lücke, S. Roland	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 120
+oblate	Joachimssohn Schoenberger & Co.	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 120
+obstkuchen	Fould & Co.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 122
+occupiers	Read "Kjobenhavns Laane-og diskontobank"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 123
+omoplate	Wille, Theodor	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 127
+omphalic	Hoepfner	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 127
+onlooking	Greenwood, G. F., Havana	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 127
+onomastic	Hanson, Edwin, Havana	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 127
+opalescent	Read Morgan, Edwin V.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 128
+opernwesen	Anglo Austrian Bank	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 128
+orchestra	Gibb, Sir George S.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 130
+organized	Minor C. Keith	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 131
+organizing	John M. Keith	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 131
+orthodox	North British Mercantile Insurance Company	1905.12.77p1_No6	CDLIV.2a.1905.12.77.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 6 (14 Jul 1905); codebook p. 132
+osierholt	Sergeant, Charles S.	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 133
+ottrelite	E. F. Turner & Sons	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 134
+outblown	Read "Sueddeutsche Disconto Gesellschaft A. G." instead "W. H. Ladenburg & Soehne."	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 134
+outcome	E. N. Brown	12.26p3,p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 2x in 12.26 (p4 'President Brown')
+outdare	Jose Y. Limantour	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.10)
+outdares	Jose Y. Limantour's	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	INFLECTION_VARIANT	#2985: possessive inflection of frozen 'outdare'
+outdazzled	Read Scherer, Hugo Jr.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 135
+outdone	Substitute "James Walker" for "J. G. Metcalfe"	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 135
+outdrinks	Change Scherer Brothers to H. Scherer & Co.	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 135
+outdwell	Emilio Velasco	12.26p1,p3,p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 3 occurrences in 12.26 (p4 'outdwellto' = outdwell + to)
+outerly	Banco Central Mexicano	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 135
+outfacing	Banco de Londres y Mexico	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 135
+outfall	Banco Mexicano de Comercio y Industria	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 135
+outlearns	Banque Francaise pour le Commerce et l'Industrie	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985: 2x in 12.23p3
+outmeasure	Credit Lyonnais	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+outromance	Société Générale de Crédit Industriel et Commercial	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 137
+outrooms	Villars, Lucien	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 137
+outrooted	Kahn, Albert	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 137
+overacted	Gebr. S. & M. Reitzes	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 139
+overpass	Minister of Finance	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	VARIANT_OF_FROZEN	#2985: key_frozen.tsv has 'moverpass' (leading m typo/variant)
+overtrip	Coal Company	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 143
+overtrust	Steel Company	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 143
+overtumble	Steel & Iron Company	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 143
+overturned	Mining and Smelting Co.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 143
+overvailed	Manufacturing Co.	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 143
+overview	Holding Company	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 143
+pachspels	conversations	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+pachtest	abroad	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	NEW	#3001
+pachtkorn	absolute	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998; k clear on the image (review of PR #3036, first given as pachthorn); 1904 suite pachtkornly = absolutely
+packhorse	Shall be absent from here for	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 144
+packsheet	accept	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+packthier	cannot accept	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+palanque	joint account	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+pallacios	acquires	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998: inflection of pallaco='acquire'
+pallaco	acquire	1906.9.12p8,1906.9.13p11	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998: cf. pallacios='acquires' (9.13p6)
+palmalium	Read, address wires (to) ---------- care of	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 150
+palmamus	Read, address letters (to) ---------- do.	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 150
+palmarias	Read "Address will be until further notice"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 150
+palmesciss	advances	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998
+panificems	agrees	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	INFLECTION_OF_FROZEN	#2998: inflection of key_frozen panificem='agree'
+pannikell	would not agree	1906.9.59p1,1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: 2x in 9.59; cf. panificem='agree'
+pannikin	You agree	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 155
+panolies	agreeing	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+pansways	Speyer & Co. do not agree	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	AMBIGUOUS_SPAN	#3001: composite/phrase before stopanker
+panxit	agreement	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51p1
+pappilho	amount	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+pappoforor	a large amount	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+parafonia	A fair amount	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 159
+paralian	and if	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+parascide	And for	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 160
+parasites	We must answer	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 160
+parassimo	What shall we answer	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 160
+parcendum	Antofagasta	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 161
+parlassi	approval	12.26p3,1906.9.12p9	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2985; also #2998 (1906.9.12p9)
+parriga	they are	12.76p2	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+parsos	We are	1906.9.15p1,1905.12.76p5	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg;CDLIV.2a.1905.12.76.0006.jpg	NEW	#2998: 2x across 2 telegrams
+pasceva	Read "as arranged per telephone"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 166
+pasiones	Rearrangement	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 166
+pasividad	Articles of Association	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 166
+pasivo	Articles of Incorporation	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 166
+passrecht	asked	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+pastaccia	as to	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	NEW	#3001
+pasteur	assenting	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+patalear	asset	1906.9.50p2	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+patois	attend to	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+patrullar	authority	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+pecilgos	balance	12.26p2,1906.9.13p1	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2985; also #2998 (1906.9.13p1)
+pectoral	Bank	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998: 3x in 9.13p1
+pectorals	Bank's	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998: possessive of pectoral='Bank'
+pectoroso	bankers	1906.9.58p1,1906.9.59p1,1906.9.59p2	CDLIV.2a.1906.9.58.0002.jpg;CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: 3x across 2 telegrams; cf. pectoral='Bank'
+pectuntur	Bankers'	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: precedes readjourn='group'
+pedidaros	can be	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: cf. pediduras='can be' (9.15p1)
+pediduras	can be	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998: cf. pedidaros='can be' (9.12p9)
+pedunde	may be	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+peenbed	must be	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: cf. peguntar='must be' in 9.51p1
+peetlap	shall be	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998
+peewit	should be	12.26p3,p4,1906.9.51p1,1906.9.59p1,1906.9.59p2	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	CONFIRMS_FROZEN	#2985: 2x in 12.26; matches key_frozen.tsv (12.17); also #3001 (1906.9.51p1,1906.9.59p1,1906.9.59p2)
+peguntar	must be	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: cf. peenbed='must be' in 9.51p2
+peille	to be	12.26p1,1906.9.54p1	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#2985; also #3001 (1906.9.54p1)
+pejoration	will be	12.76p1,1906.9.54p1	CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#2985: 2 occurrences in 12.76p1; also #3001 (1906.9.54p1)
+pelagonum	would be	1906.9.12p8,1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: 2x in 9.12
+pelignusin	have been in	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: cf. live key.tsv L9 'relivesin = interested in' (-in suffix)
+pelonies	believe	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+peltifide	Have every reason to believe	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 181
+peperino	bond	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	INFLECTION_OF_FROZEN	#3001: singular of key_frozen peperinos='bonds'
+peperinos	bonds	12.26p2,p3;12.76p2,1906.9.13p6	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.34); p3 spelled 'perperinos'; also #2998 (1906.9.13p6)
+pergamos	first mortgage bonds	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+periderm	bonds	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	AMBIGUOUS_SPAN	#3001: check vs peperinos='bonds' (synonym or 'new bonds'?)
+perinfame	prior lien bonds	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+perlens	bondholders	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.41)
+perpello	borrow	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: cf. perpells (9.12p8)
+perpells	borrow	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: inflection/variant of perpello='borrow' (9.12p10)
+persepolis	have bought	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+persubtile	we have bought	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+persway	we have bought to-day	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+pervasive	Budget (s)	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 196
+pervisunt	business	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 3x in 9.51
+pfadlosen	Buy for our account at closing price not above	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 200
+phaedimus	buying	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998
+phobetor	call	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+phoenician	Read "Will call"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+pholerite	Read "Will not call"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+phonascum	Call will be made	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+phonetical	Call will not be made	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+phonetico	Call should be made	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+phonic	Call should not be made	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 208
+phrasons	can you	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+pickardens	certificates	12.26p1,p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 2 occurrences (p2 spelled 'picardens')
+pictural	capital	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+pieceless	capital stock	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+pietage	carried	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: precedes clear 'through'
+pietanza	carry	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+pietrone	in which case	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+pifferava	cash	1906.9.50p1,1906.9.54p2	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: 2x across 2 telegrams (matches table_1904.tsv 'cash')
+pigolone	Cebu	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 213
+pilgerstab	Central America	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 214
+pilotavate	Shall charge	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 215
+pilotero	Will charge	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 215
+pilotin	Shall not charge	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 215
+pilotism	Will not charge	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 215
+pilrete	charter	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998: 2x in 9.13p1
+pincho	claim	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51
+pindarical	first class	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+pintado	collateral	1906.9.12p10,1906.9.50p1	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.50.0003.jpg	NEW	#2998: red-underlined on p10; p12 confirms 'collateral'; also #3001 (1906.9.50p1)
+piophila	combination	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51
+piosoca	combined	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+pisadura	What commission may we allow	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 220
+pisanorum	Purchase commission	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 220
+pisaturas	Sales commission	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 220
+pittorico	have communicated with	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+pitying	communication	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+pitzings	communications	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: 2x in 9.59p2
+pivanes	Company	1906.9.12p8,1906.9.13p11,1906.9.15p1,1906.9.51p2,1906.9.59p1	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0012.jpg;CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	CONFIRMS_FROZEN	#2998: matches key_frozen.tsv; also #3001 (1906.9.51p2,1906.9.59p1)
+piverts	new Company's	1906.9.50p2	CDLIV.2a.1906.9.50.0003.jpg	INFLECTION_OF_2985	#3001: cf. pivanes='Company', pivaness='Company's'
+plantainss	conferences	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: plural -s on 'plantains'
+plantias	confidential	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+plantier	strictly confidential	12.23p3,1906.9.51p1,1906.9.58p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg;CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.58.0002.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (1906.9.9); also #3001 (1906.9.51p1,1906.9.58p1)
+plastifico	strictly confidential please note	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+plattzange	congratulate you	1906.9.12p6	CDLIV.2a.1906.9.12.0007.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+platzfrage	In connection with	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 227
+plipiavitly	considerably	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+pochetto	Inconvenient	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 233
+poderale	so far copy	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+poemizzo	Read "Please forward copies of private correspondence"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 235
+poemones	correspondents'	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	CONFIRMS_TABLE_1904	#3001 (corrected per maintainer review): 9.59 p. 3 decode reads "their and european correspondents' offices", matching table_1904.tsv ('correspondent's'). No difference to report.
+poento	costing	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+poisonable	we could not	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+pokstofs	coupons	1906.9.58p1,1906.9.59p1	CDLIV.2a.1906.9.58.0002.jpg;CDLIV.2a.1906.9.59.0003.jpg	INFLECTION_OF_FROZEN	#3001: plural of key_frozen pokstof='coupon'
+polidor	coupon payment	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+porcile	cumulative	1906.9.50p1,1906.9.54p1	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: 4x across 2 telegrams
+porcio	non-cumulative	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: cf. porcile='cumulative'
+porgemmo	In conjunction with	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 245
+portuosa	several days	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+poscendum	next week	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998: p2 typo 'next wekk', p3 confirms 'next week.'
+postbezirk	six months	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+potenzada	two years	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: cf. potenzas='one year's' in #2998 9.12p10
+potenzas	one year's	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: p11 'one year', p12 'one year's'
+potiner	five years	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+poverello	debt	12.76p2	CDLIV.2a.1905.12.76.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (1906.9.9)
+praecepto	decision	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	NEW	#3001
+prellarum	depositing	1906.9.13p11	CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998
+preluzirs	desires	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+prematuro	if you desire	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998
+prenados	determine	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+presumida	difficulty	1906.9.13p11	CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998
+primatial	Discontinue	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 262
+prologize	we do not	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+proteanly	doubtless	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+purello	net earnings	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+purzeltest	Electrification	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 284
+puzzammo	Ennom	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 286
+rabaneras	are entitled	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+rabenfisch	etc.	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.17)
+rabenkins	Berlin	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+rabenlocke	even if	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+racamasat	exchange at	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+rafferemo	expect	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: matches speyer1904 S1
+ramicorne	favor	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+ramitibus	Read "If you are in favor of it" instead "If you are in favor of it you may buy on speculation."	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 296
+ramskin	finance	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+ramulosos	financing	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+rapatelle	fiscal agents	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51
+raperonzo	flat	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	NEW	#2998: 2x in 9.13p14
+rarezas	fund	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+rastellite	Standard gauge	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 304
+rastiammo	Narrow gauge	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 304
+rauschkorn	good will	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+ravines	French Government	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CORRECTS_FROZEN	#2985: Corrects key_frozen.tsv ('French', 12.22); matches table_1904.tsv ('French Government'). key_frozen.tsv left unchanged.
+rayonnait	Governor	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+razago	take it for granted	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	NEW	#3001
+razzolava	Chilian Government	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 308
+reachest	Argentine Government	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 308
+readjourn	group	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: matches speyer1904/README.md L62
+realwerth	guaranteed by	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+reasoning	guaranty	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+rebufaron	half	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51
+recalzes	could have	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+recebabas	have you	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+recognized	we have not	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 12.26 p3 L8-9: 'but recognized given them our parlassi' -> 'but we have not given them our approval'
+recova	will have	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+redderen	holding	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+reddoren	Holding	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	VARIANT_OF_2985	#2998: note: redderen='holding' in #2985 (12.23p3)
+reflagito	Iloilo	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 323
+refolding	Read consider very important	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 324
+regagado	this refers to your letter of	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998: cf. revuelto='this refers to our letter of'
+regneront	For your information	1906.9.12p10,1906.9.50p1	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.50.0003.jpg	CONFIRMS_KEY_TSV	#2998: matches key.tsv (12.106); also #3001 (1906.9.50p1)
+rehogo	Insider (s)	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 329
+reinante	insure	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	CONFIRMS_FROZEN	#3001
+rejetable	and accrued interest	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	NEW	#2998: 2x in 9.13p14
+rejetons	Interest charges	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 334
+relazada	interest	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	INFLECTION_VARIANT	#2985: singular inflection of frozen 'relazadas = interests' (12.41)
+reliefles	to protect our interests	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+relumines	intermediary	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+remoroso	It is not	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 339
+remozan	issue	12.76p1,1906.9.12p9,1906.9.13p1	CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2985; also #2998 (1906.9.12p9,1906.9.13p1)
+remozans	issues	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	INFLECTION_OF_2985	#3001: plural of #2985 remozan='issue'
+renatavit	issued	1906.9.12p9,1906.9.13p6	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	VARIANT_OF_2985	#2998: matches #2985 renativit='issued' (12.76p1); confirms overtyped 1904.11.61 p3
+renativit	issued	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985: precedes 'for paving etcetera' (translation p3 clerk typo 'paying')
+reniform	Expect (s) issuing.	1905.12.16p1	CDLIV.2a.1905.12.16.0001.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list (2 Mar 1905, unnumbered); codebook p. 341
+renvers	judgment	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+reopposings	junior securities	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+repinserit	leave it to	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 2x in 12.26p3 (first written 'repuisevit')
+repintado	known	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+replumbes	Laoag	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 347
+repudium	at least	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998: matches speyer1904 S1
+repurified	Leave for Berlin	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+reputaban	Leave for Frankfort	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+reputado	Leave for London	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+reputalis	Leave for Amsterdam	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+reputamur	Leave for Paris	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+reputant	Leave for New York	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 349
+revincing	letter	1905.12.74p2	CDLIV.2a.1905.12.74.0003.jpg;CDLIV.2a.1905.12.74.0004.jpg	NEW	#2998: 2x w/ 12.53p2 (omitted from key_frozen.tsv); matches table_1904
+revueles	this refers to letter of	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	INFLECTION_OF_FROZEN	#2998: inflection of key_frozen revuelto='this refers to our letter of'
+ricopertos	lines	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998
+ricreata	Main Line	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 364
+ridgelet	loan	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (1906.9.9)
+rigoglio	London	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	CONFIRMS_KEY_TSV	#2998: 2x in 9.13p14; matches key.tsv 'in London' (12.106)
+riluceva	too low	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	NEW	#2998
+rincaro	majority	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+rinceron	make	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998
+rinderhirt	Co-Managers	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 371
+ringbolzen	how many	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+rionoro	bond market	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	NEW	#2998
+rodentia	matter	12.26p3,p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 3x in 12.26 (p3 'rodentiaat' = rodentia+at; p4 'rodentias' = matters)
+rognure	meet	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	VARIANT_OF_2998	#3001: singular of #2998 rognures='meets'
+rognures	meets	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+rogueship	meeting	1906.9.51p2,1906.9.59p1	CDLIV.2a.1906.9.51.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	PROVES_12_31	#3001: Attested as written in 1906.9.51p2 and 1906.9.59p1; confirms 12.31 word 'meeting' (one of two 12.31 words attested as written, alongside salzhecht).
+rollwagen	method	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+rollzunge	Mexico	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	CLERK_SLIP	#2985: CLERK_SLIP: r for s vs key_frozen.tsv 'sollzunge = Mexico' (12.41)
+rompedor	minimum	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+rondreis	modify	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+rondzien	Read "Present moment"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 384
+rongeurs	money	1906.9.12p8,1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: 4x total (p8 spelled 'rougeurs', p10 3x 'rongeurs')
+ropillero	Money market	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 385
+rosenhonig	dollars	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: 2 occurrences in 12.26p2
+rosenlied	frs.	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985: 2x in 12.23p3 (resolved via live key.tsv sarampion = 'payment to be made')
+rosigsten	mortgage	1906.9.12p9,1906.9.13p6,1906.9.13p11	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg;CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998: 3x across 3 telegrams
+rosining	General Mortgage	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 387
+rosmarine	Prior Lien Mortgage	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 387
+rossmarkt	very much	1905.12.76p5	CDLIV.2a.1905.12.76.0006.jpg	NEW	#2998
+rostendes	you must	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+rothkohl	In what name	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 390
+rothkopf	In name of	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 390
+rotolasse	negotiate	12.76p2	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+rousselet	Negros	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 392
+rubatori	new	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	NEW	#3001
+rubellos	New York	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	CONFIRMS_FROZEN	#2998: 3x in 9.13p14; matches key_frozen.tsv
+rudimented	Read "Promissory Notes"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 395
+ruebenbau	5% notes	1906.9.50p2	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+rugriem	Much obliged	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 398
+ruheposten	offer	1906.9.13p14,1906.9.50p1	CDLIV.2a.1906.9.13.0015.jpg;CDLIV.2a.1906.9.50.0003.jpg	NEW	#2998: matches speyer1904 S1; also #3001 (1906.9.50p1)
+ruhrlerche	Offers outstanding	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 399
+ruhrnuss	Have offers outstanding for	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 399
+runcario	offered	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+rupicella	onerous	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+russavate	opinion	12.76p1,p2	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985: 2 occurrences in 12.76
+saepsimus	Order good until end of next month	1905.12.77p2_No7	CDLIV.2a.1905.12.77.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 7 (14 Jul 1905; + 4 page-level alterations pp. 43/67/75/602); codebook p. 408
+salbacus	organizing	1906.9.13p11	CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998
+salgamis	Amount outstanding	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 410
+salzhecht	Paris	1904.11.61p1	CDLIV.2a.1904.11.61.0003.jpg	CROSS_WITNESS_1904	#2998 cross-witness from 1904 set (CDLIV.2a.1904.11.61.0001.jpg / 0003.jpg); code has two words for Paris (outlast and salzhecht). Attests 12.31 word 'salzhecht' as written.
+samenkrone	Offer participation in our name	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 415
+samenlack	Participants	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 415
+saphenous	should be payable	1906.9.59p1	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+sapiencal	payable	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+saporoger	payment	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001: follows pifferava='cash' (matches table_1904.tsv 'payment')
+sarampion	payment to be made	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_KEY_TSV	#2985: matches live key.tsv L30 (12.106)
+sarcling	Call payment	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 420
+sarcobase	May we call payment	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 420
+sardonal	per annum	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+sargados	per share	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001: follows pifferava saporoger='cash payment'
+saspires	period	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+sassersly	permanently	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+satepoza	Pesos	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 422
+satzglied	plan	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	VARIANT_OF_2985	#2998: singular of #2985 satzglieds='plans'
+satzglieds	plans	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+sauromate	possible	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+scalarlo	Would prefer	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 427
+scalisif	preferable if	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	INFLECTION_OF_FROZEN	#2998: inflection of key_frozen scalis='preferable'
+scalprum	prepared	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998
+scamnella	present	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+scandito	Read "Is there any special reason for"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 447
+scarify	Market price	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 429
+schaebiger	proceeded	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+schandname	property	12.26p2,1906.9.13p11	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.13.0012.jpg	NEW	#2985; also #2998 (1906.9.13p11)
+scheingut	proposed	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	CONFIRMS_KEY_TSV	#2998: matches key.tsv (12.86)
+schifferin	provision	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+schlaegel	purchase	12.26p1,1906.9.12p6	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1906.9.12.0007.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2985; also #2998 (1906.9.12p6)
+schlaguhr	purchased	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998: pixel-verified 'schlaguhr' on 1906.9.13 p6 L8
+schlagwerk	purpose	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: 2x in 9.12p9
+schrank	quotation	12.23p3,1906.9.13p14	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg;CDLIV.2a.1906.9.13.0015.jpg	CORRECTS_FROZEN	#2985/#2998: Corrects key_frozen.tsv ('will agree [quotation]', 12.22); matches table_1904.tsv ('quotation'). key_frozen.tsv left unchanged.
+schrill	granted	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+schuttbett	Railroad	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+scialbata	Read "Cable Rate"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 446
+scornful	receive	1906.9.54p2	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: matches table_1904.tsv 'receive'
+scrivello	recommend	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+sechssamig	redemption	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+seeluft	regret	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	CONFIRMS_FROZEN	#2998: matches key_frozen.tsv
+seesprache	Remain here till	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 455
+selbstlos	reorganization	1906.9.51p1,1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001: 2x in 9.51
+selbstsinn	reorganization completed	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001
+seleniate	reorganizing	1906.9.51p1	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+sementero	reply	1905.12.74p2	CDLIV.2a.1905.12.74.0003.jpg;CDLIV.2a.1905.12.74.0004.jpg	NEW	#2998
+senderabas	representations	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+senderos	representative	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+sendreche	representing	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+sendrecht	representing	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	VARIANT_OF_2985	#3001: matches #2985 sendreche='representing' (12.26p2)
+senkbaum	Read "Financial requirements"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 464
+sepios	Respectively	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 465
+septifores	revenues	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985: 2 occurrences in 12.76p1
+serenar	road	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	CONFIRMS_KEY_TSV	#2998: matches key.tsv (12.86)
+sesbania	safe	12.76p2	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+sexennal	scheme	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+shawling	securities	1906.9.13p11	CDLIV.2a.1906.9.13.0012.jpg	NEW	#2998: resolves CONFLICTS_suite shawling/shebanders
+shebander	security	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+sheepfold	do not see	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+shepster	sell	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+shrimper	How may we sell	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 474
+siccated	Sell for our account at closing price not below	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 475
+sightsman	selling	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+siphoned	settled	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+siromusin	share	1906.9.54p2	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: follows clear 'per' ('per share')
+siseberts	shareholders	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+snakeweed	South America	1906.9.18p2_No10	CDLIV.2a.1906.9.18.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 10 (12 Apr 1906, eff. 1 May 1906); codebook p. 489
+soberano	english stamp	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	CONFIRMS_FROZEN	#2998: matches key_frozen.tsv
+socavar	stock	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+socordia	new preferred stock	1906.9.50p1,1906.9.54p1	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001: 3x across 2 telegrams
+sodadas	preferred stock	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+sokmans	stockholders	1906.9.50p1,1906.9.54p1	CDLIV.2a.1906.9.50.0003.jpg;CDLIV.2a.1906.9.54.0003.jpg	CONFIRMS_FROZEN	#3001
+sombrait	substantially	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998
+sonnenrads	suggestions	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+sontico	surrender	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: pencil (x) separator on 12.26 p2 L5 splits 'sontico' + clear English 'of'
+soplenlos	Stock Exchange	1906.9.12p10	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: red-underlined on p10; p12 confirms 'Stock Exchange'
+spanning	temporary	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+sparrow	Special tax	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 505
+speckegiss	terms	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+speckigess	terms	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	VARIANT_OF_2998	#3001: spelling variant of speckegiss (#2998 9.13p6)
+speckmaus	Read "Same terms"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 506
+speisewein	with the	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+sperrdorn	these	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+spiegelei	think	1906.9.12p8,1906.9.15p1	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg;CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998: 2x across 2 telegrams
+spielhaus	do you think	12.76p1	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+spinnstuhl	we think	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001: 2x in 9.50p1
+spinozesm	we think well of it	1906.9.12p2	CDLIV.2a.1906.9.12.0003.jpg	NEW	#2998: phrase
+spongioso	time	1906.9.59p2	CDLIV.2a.1906.9.59.0003.jpg	NEW	#3001: matches speyer1904 S1
+sporodons	Read "Tomorrow morning"	1906.9.55p2-3_No12	CDLIV.2a.1906.9.55.0002.jpg;CDLIV.2a.1906.9.55.0003.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 12 (11 Dec 1906, eff. 1 Jan 1907); codebook p. 514
+spukhaft	treasury	1906.9.50p2	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001: matches speyer1904 S1
+spurned	try	12.26p3	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+squawking	trying	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+stagnoso	unable	12.26p4	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+stallratte	we understand	12.26p1,p2,p3;12.76p1,1906.9.13p1	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2985: 4 occurrences across TWO telegrams (12.26 & 12.76)!; also #2998 (1906.9.13p1)
+starocco	unfavorable	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+stechgabel	unusual	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+stelzen	value	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+stereotype	Veracruz	12.76p1,1905.12.76p5	CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1905.12.76.0006.jpg	NEW	#2985: 4 occurrences in 12.76p1 (city/State/port/State Veracruz); also #2998 (1905.12.76p5)
+sternscher	view	1906.9.12p8	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: cf. sternstein='in view of' in 1906.9.13p14
+sternstein	in view of	1906.9.13p14	CDLIV.2a.1906.9.13.0015.jpg	NEW	#2998
+sternzeit	views	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+stopanker	they will	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	AMBIGUOUS_SPAN	#3001: p2 writes 'stopanker' (with clerk mark)
+stortkar	you will	1906.9.13p2	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	NEW	#2998
+stosszeug	wire	12.24p1	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	CONFIRMS_FROZEN	#2985: matches key_frozen.tsv (12.10)
+strainable	please wire	1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998
+stralinged	refer to our wires of	12.26p1	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985: Supports 12.31 candidate 'stralings' through another ending (-ed/-s), not as an exact-form attestation.
+streitbar	we shall wire shortly	1906.9.13p6	CDLIV.2a.1906.9.13.0007.jpg;CDLIV.2a.1906.9.13.0009.jpg	NEW	#2998
+sturmkegel	Read, we have wired James Speyer	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 550
+sturmlaerm	Read, we have wired Edgar Speyer	1906.9.41p2_No11	CDLIV.2a.1906.9.41.0002.jpg	TYPED_LIST	#3001: Typed Speyer & Co. list No. 11 (12 Jul 1906, eff. 1 Aug 1906; + pp. 622-623 notes); codebook p. 550
+sturmregen	James Speyer wired	12.23p3	CDLIV.2a.1905.12.24.0002.jpg;CDLIV.2a.1905.12.24.0003.jpg	NEW	#2985
+stutznases	wishes	1906.9.51p2	CDLIV.2a.1906.9.51.0003.jpg	NEW	#3001
+subiratos	with us	1906.9.13p1,1906.9.51p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg;CDLIV.2a.1906.9.51.0003.jpg	NEW	#2998; also #3001 (1906.9.51p1)
+subiremo	with you	1906.9.58p1	CDLIV.2a.1906.9.58.0002.jpg	VARIANT_OF_2998	#3001: cf. #2998 subiremor='with your'
+subiremor	with your	1906.9.12p8,1906.9.12p9	CDLIV.2a.1906.9.12.0011.jpg;CDLIV.2a.1906.9.12.0012.jpg	NEW	#2998: 2x in 9.12
+sublidunt	on the withdrawal	12.26p2	CDLIV.2a.1905.12.26.0006.jpg	NEW	#2985
+subsisto	we would	12.76p2	CDLIV.2a.1905.12.76.0003.jpg	NEW	#2985
+subsolano	would be	1906.9.54p1	CDLIV.2a.1906.9.54.0003.jpg	NEW	#3001
+subspargo	would not	1906.9.50p1	CDLIV.2a.1906.9.50.0003.jpg	NEW	#3001
+subsume	we shall write	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	NEW	#2998
+subtenses	we have written	1905.12.74p2	CDLIV.2a.1905.12.74.0003.jpg;CDLIV.2a.1905.12.74.0004.jpg	CORRECTS_FROZEN	#2998: Corrects key_frozen.tsv split ('we have', 12.53; cf. 12.53p2 'Subtenses suedpoles'). key_frozen.tsv left unchanged.
+subtrifid	We have not written	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 555
+subtriple	Have you written	1906.9.2p2_No9	CDLIV.2a.1906.9.2.0002.jpg	TYPED_LIST	#2998: Typed Speyer & Co. list No. 9 (12 Jan 1906, eff. 1 Feb 1906); codebook p. 555
+suedpoles	you	1906.9.15p1	CDLIV.2a.1906.9.15.0002.jpg;CDLIV.2a.1906.9.15.0003.jpg	CORRECTS_FROZEN	#2998: Corrects key_frozen.tsv split ('written you', 12.53); matches table_1904.tsv ('you'). key_frozen.tsv left unchanged.
+suedsonne	to you	12.26p3,1905.12.76p5	CDLIV.2a.1905.12.26.0006.jpg;CDLIV.2a.1905.12.76.0006.jpg	REFINES_2985_BOUNDARY	#2985/#2998: Refined from #2985 initial 'you' to 'to you'.
+suedspitze	your	12.76p2,1906.9.59p2	CDLIV.2a.1905.12.76.0003.jpg;CDLIV.2a.1906.9.59.0003.jpg	NEW	#2985; also #3001 (1906.9.59p2)
+utoerungto	when to	1906.9.13p1	CDLIV.2a.1906.9.13.0003.jpg;CDLIV.2a.1906.9.13.0004.jpg	AMBIGUOUS_SPAN	#2998: likely run-together/slip for 'utoerung to' (code + clear 'to')

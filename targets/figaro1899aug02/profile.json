@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "figaro1899aug02",
+  "title": "Le Figaro S. B. 26 cipher notice, 1899-08-02 (catalogue 7226)",
+  "documents": [
+    {
+      "id": "7226",
+      "read": "not read",
+      "shelfmark": "Le Figaro, Correspondances personnelles, 1899-08-02, 18990802-SB26.jpg",
+      "year": 1899,
+      "date": "1899-08-02",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer to Navarro Leiva (18990802-SB26.md) via issue #2435."
+      },
+      "length": {
+        "tokens": 64,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18990802-SB26.jpg, SHA-256 in sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) across three lines of heavily abbreviated French following clear header S. B. 26.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 21,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard, aureleindicia/figaro-cryptogrammes, dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv line 11 (29 Nov 2026, with reservations); Daniel Navarro Leiva, Dani-Navarr0/Ciphers (6 Dec 2026).",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 64 enciphered symbols from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) across three lines of heavily abbreviated French following clear header S. B. 26.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), control reproduced (z 6.89, 0 exceedances). Reading and translation cut to the words both earlier solvers give; class set to not read; Reinhard's reading of 29 Nov 2026 credited.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) across three lines of heavily abbreviated French following clear header S. B. 26.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #7226."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "date": "2026-11-29",
+        "note": "Read the notice with reservations in figaro-cryptogrammes (dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv, line 11)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior reading in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18990802-SB26.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription, Caesar key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7226",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Clipped French under a Caesar shift. Sure words only: yesterday ... fresh and pardon ... that I would have liked very much ...; 14 clipped words are left open.",
+        "read_share": 0.1667,
+        "cipher_words": 30,
+        "holes": 25,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.1667,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "5 of 30 cipher words are whole and sure (et, j', un, et, un); 11 are clipped with a supplied ending and 14 are left open. The replay gives 64 of 64 units; it also counts the 14 open words as key output, which is not a reading.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z >= 3.5; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "25 clipped words",
+        "blocker": "open-codes",
+        "detail": "11 clipped words with a supplied ending and 14 left open (t sor d t li tt, fleur cm, fr sav, mor, s, p cea); the two earlier solvers expand several of them differently."
+      }
+    ]
+  }
+}

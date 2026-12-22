@@ -1,30 +1,30 @@
 # lee1813: error accounts (errors.py). One cheapest explanation per stretch; see the docstring for the model.
 
 ## Tally of mistake types
-   52  other wrong figure
-   22  a figure off by one place
-    9  a letter left out (key letter used up)
+   47  other wrong figure
+   20  a figure off by one place
     8  a key letter skipped
-    6  a tens figure added or lost
-    5  a key letter used twice
+    8  a letter left out (key letter used up)
     5  two figures run together (no dot)
     4  look-alike figures (could be our misreading)
+    4  a tens figure added or lost
     3  a larger key jump
-    3  a figure with no letter in the reading
+    3  a key letter used twice
     3  a letter left out
     2  one figure with the next or previous key letter
+    2  a figure with no letter in the reading
     2  one figure split by a stray dot
 
 ## Single wrong figures by key letter (wrong / figures enciphered with that key letter)
-  W:  25 /  310 = 0.081
+  W:  22 /  310 = 0.071
   I:   6 /  300 = 0.020
   N:   5 /  285 = 0.018
   C:  18 /  280 = 0.064
   H:   1 /  271 = 0.004
-  E:   7 /  482 = 0.015
-  S:   6 /  247 = 0.024
-  T:  13 /  233 = 0.056
-  R:   3 /  210 = 0.014
+  E:   5 /  481 = 0.010
+  S:   5 /  247 = 0.020
+  T:  11 /  233 = 0.047
+  R:   2 /  210 = 0.010
 
 ## Accounts
 == 1813-02-01
@@ -41,22 +41,14 @@ D (98 figures, cost 9.7): who had not y[e]t seen it, and that he thought the who
 E (40 figures, cost 2.0): indemniti[e]s would be insisted on by us, as in [t]hat
    figure 10, letter 10: wrote 15 for 14 (counted one place off)
    figure 37, letter 37: wrote 3 for 2 (counted one place off)
-G (93 figures, cost 15.5): opinion o[f] [he]r husband that wi<i>thout [i]ndemnities the P[r]esident wo[u]ld not sanction the Treaty. The [D]uke Dalberg
+G (92 figures, cost 14.0): opinion o[f] [he]r husband that without [i]ndemnities the P[r]esident wo[u]ld not sanction the Treaty. The [D]uke Dalberg
    figure 9, letter 9: wrote 10 for 2 (no simple explanation)
    figure 11, letter 11: wrote 8 for 9 (counted one place off)
    figure 20, letter 20: key letter skipped
-   figure 26, letter 26: key letter used twice
-   figure 32, letter 32: key letter skipped
-   figure 47, letter 47: wrote 7 for 24 (no simple explanation)
-   figure 57, letter 57: wrote 10 for 2 (no simple explanation)
-   figure 83, letter 83: wrote 25 for 2 (no simple explanation)
-H (33 figures, cost 7.5): mind of the Emperor wa[s] [th]e inde[m]nities
-   figure 19, letter 19: letter S left out (its key letter used up)
-   figure 21, letter 22: figure 22 has no letter in the reading (extra letter enciphered)
-   figure 22, letter 22: key letter used twice
-   figure 27, letter 27: wrote 22 for 20 (no simple explanation)
-I (27 figures, cost 1.0): France was [n]ot now in a situation
-   figure 10, letter 10: wrote 23 for 22 (counted one place off)
+   figure 31, letter 31: key letter skipped
+   figure 46, letter 46: wrote 7 for 24 (no simple explanation)
+   figure 56, letter 56: wrote 10 for 2 (no simple explanation)
+   figure 82, letter 82: wrote 25 for 2 (no simple explanation)
 J (17 figures, cost 3.5): indem[ni]ties through
    figure 6, letter 6: 17 is two figures 1 and 7 run together (no dot)
    figure 15, letter 16: key letter skipped
@@ -72,17 +64,15 @@ M (7 figures, cost 2.5): su[c]ceed
 N (57 figures, cost 2.5): e[f]forts the nation is now making, they will try to dictate terms to you
    figure 2, letter 2: wrote 24 for 23 (counted one place off)
    figure 28, letter 28: key letter skipped
-O (15 figures, cost 4.0): they do n[o]t succe[e]d
-   figure 8, letter 8: wrote 24 for 21 (no simple explanation)
+O (15 figures, cost 1.5): they do not succe[e]d
    figure 14, letter 14: letter E left out (its key letter used up)
 P (26 figures, cost 2.5): in your power [t]o obtain justice
-   figure 12, letter 12: wrote 8 for 11 (no simple explanation)
+   figure 12, letter 12: wrote 5 for 11 (no simple explanation)
 Q (29 figures, cost 4.8): proves favorab[l]e [?to] their policy
    figure 14, letter 14: letter L left out
    figure 15, letter 16: figure 16 has no letter in the reading (extra letter enciphered)
    figure 16, letter 16: 1.5 is one figure 15 (stray dot)
-R (15 figures, cost 3.5): regret t[h]at eve[n]t
-   figure 8, letter 8: wrote 18 for 15 (no simple explanation)
+R (15 figures, cost 1.0): regret that eve[n]t
    figure 14, letter 14: wrote 12 for 11 (counted one place off)
 T (11 figures, cost 2.5): unfortu[n]ate
    figure 8, letter 8: wrote 2 for 20 (no simple explanation)
@@ -90,24 +80,17 @@ U (17 figures, cost 1.5): injudicious letter
    figure 12, letter 12: key letter skipped
 V (12 figures, cost 2.5): his to Latro[b]e
    figure 11, letter 11: wrote 2 for 6 (no simple explanation)
-X (28 figures, cost 3.5): admit the pr[i]nciple of i[n]demnity
+X (28 figures, cost 2.5): admit the pr[i]nciple of indemnity
    figure 11, letter 11: wrote 9 for 13 (no simple explanation)
-   figure 21, letter 21: wrote 7 for 17 (tens figure added or lost)
 Y (54 figures, cost 5.5): Mr [B]arlow’s correspondence with the Dukes of Bassano and Dalberg
    figure 3, letter 3: wrote 6 for 15 (no simple explanation)
    figure 9, letter 9: key jumps -3 places
-AB (28 figures, cost 4.5): point [fu]lly [a]djusted be[t]ween them
+AB (28 figures, cost 2.0): point [fu]lly adjusted be[t]ween them
    figure 6, letter 6: 23 is two figures 2 and 3 run together (no dot)
-   figure 10, letter 11: wrote 8 for 5 (no simple explanation)
    figure 20, letter 21: wrote 22 for 23 (counted one place off)
 AF (23 figures, cost 2.5): distra[c]ted state of Europe
    figure 7, letter 7: wrote 13 for 11 (no simple explanation)
-AG (23 figures, cost 1.0): contest with Great Br[i]tain
-   figure 19, letter 19: wrote 6 for 5 (counted one place off)
-AH (26 figures, cost 2.5): satisfacto[r]y to the President
-   figure 11, letter 11: wrote 24 for 21 (no simple explanation)
-AI (20 figures, cost 2.0): to the licence sys[t]e[m] is
-   figure 16, letter 16: wrote 5 for 15 (tens figure added or lost)
+AI (20 figures, cost 1.0): to the licence syste[m] is
    figure 18, letter 18: wrote 18 for 19 (counted one place off)
 AJ (36 figures, cost 3.7): induce you to accede t[o] thes[e] arrangements
    figure 19, letter 19: wrote 16 for 10 (look-alike figures; could be our reading)

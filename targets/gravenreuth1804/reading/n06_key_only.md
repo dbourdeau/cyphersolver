@@ -1,0 +1,9 @@
+# Montgelas to Gravenreuth, no 6, 1 June 1804: end of the despatch as the key alone gave it
+
+This is the reading made before image 251 was seen. It is kept as a record and has **not** been corrected from the minute. The only change is the rule on transcription: a group counts as read only where two independent transcriptions agree or where the image settles their difference; groups left undecided are marked `[?]`.
+
+Marks: plain word = value attested in the letters with a contemporary clear text; `{word}` = probable; `[word]` = restored from context only, not counted as read; `[1234]` = group without a value at that time.
+
+que je dois {courrir} [1585] [3304] [1008]. Je {vois} par les depeches de {Petersbourg} du [1143] que la {haine} contre [3637] est au {comble} en {Russie}. [1720] a eu à ce sujet un [2111] [1952] avec prince {Czartorysky} [3081] [3101] et dans la quelle [3281] a fait {valoir} l' [3142] de la Prusse pour [3213] l'Autriche à un [1838] {moins} [3588] si [2694] [3403] [3124] me [2248] la France en lui [1349] {ant} la [3341] [3074] de {temoigner} en dernier lieu aux [?] de [l'ambassadeur] de France pour le [3693] ment des [3589] [3752].
+
+[1073] [3498] [1518] [2525] le [3091] la France de la [?] gouvernement par [3545] en l' {assurant} que {j'} etois très [2848] à ne me {prêter} ni à des {echanges} ni à des arrangements [1159] [2891] aux principes {convenus} avec elle. {J'attends} très [1395] le {resultat} du [3426] que [2923] a fait à l'Empereur, mais comme ce ministre n'a {trouvé} [3152] {point} d' [1270] à ce que je {prenne} en {attendant} {ma} des bases sur les quelles on [1187] {établir} cette {negociation}, vous [pourrez] [1006] en [3195] {vis à vis de} l' [ambassadeur] de {Russie} avec les [3681] et les [1960] que je vous {ai} [3198] [2998] [3380] dans ma dernière depeche.

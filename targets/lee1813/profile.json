@@ -287,6 +287,15 @@
       "kind": "verification",
       "what": "Blind human check of 6 Feb (and one 2 Feb) numerals, planche lee1813-2511 (dudout/planche-2511/): 13 questions answered by Brice Dudout on single-figure options shown by examples of the same hand, selection rule hashed before the vignettes, clerk's pencil kept out of view, 3 hidden controls. Controls 3 of 3 right. Corrected: F6-21 n20 and F6-35 n11 16 -> 10, F6-69 n13 13 -> 18 ('exhausted', 'of', 'made'). Confirmed as transcribed: F6-01 n29-30, F6-02 n5, F6-47 n18-19, 2 Feb J n6, F6-37 n7, F6-25 n26 (the F6-01/02 and F6-47 proposals get no support from the figures). Not concluded: F6-65 n9 (remark '11', not an option, gives no word). 6 Feb read_share 0.929 -> 0.932, cipher words 426 -> 429 of 528; decode.py ok, error_accounts.txt regenerated (look-alikes 7 -> 4).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Second reading of the numerals of 1 and 2 Feb by an independent blind AI reader (Claude Opus 5.5), from frames 0099-0101 and 0106-0107 only, frozen by sha256. Disagreements settled on enlarged crops of the frames by the comparing agent (Claude Opus 5.5; not a party, but not blind to which reading was filed) under a rule hashed and timestamped first (FreeTSA RFC 3161), calls frozen before decoding. 1 Feb: 110 of 110 identical. 2 Feb: 1,085 of 1,097 identical; 11 of 12 differences settled for the second reader: G has one 5, not two; in H the 14 is not struck, there are two 22s, not three, and numeral 27 is 20; and I 10, O 8, P 12, R 8, X 21, AB 10, AG 19 (after a third, agreeing call by an independent checking agent), AH 11 and AI 16. One left open: the blotted 24 in L. Eleven words lose their supplied letter and one becomes doubtful: 2 Feb 171 -> 181 of 216 (0.838); three letters 429 -> 439 of 528 (0.831). decode.py ok; error_accounts.txt regenerated.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -324,10 +333,10 @@
         "basis": "reading_1813-02-06.md: the 32 stretches with no decipherment on this copy (603 numerals) deciphered; F6-26 and F6-01/02 proposals, F6-47 tail unread; read_share 0.932 whole reading, 0.816 over cipher words with supplied letters as holes"
       }
     ],
-    "fraction_read": 0.812,
+    "fraction_read": 0.831,
     "fraction_read_method": "measured",
-    "fraction_read_source": "Cipher words of the three readings (528): 429 with no supplied, dropped, guessed or unread letter. Every word in which a letter Lee mis-enciphered is supplied counts as a hole (README read bar). 426 before the planche of 26 Nov 2026 (NOTES section 13).",
-    "fraction_coherent": 0.987,
+    "fraction_read_source": "Cipher words of the three readings (528): 439 with no supplied, dropped, guessed or unread letter. Every word in which a letter Lee mis-enciphered is supplied counts as a hole (README read bar). 429 before the second reading of 1 and 2 Feb of 20 Dec 2026 (NOTES section 14); 426 before the planche of 26 Nov 2026 (NOTES section 13).",
+    "fraction_coherent": 0.985,
     "verification": [
       "contemporary decipherment",
       "statistical test",
@@ -394,6 +403,11 @@
         "item": "2 Feb Q, the word before 'their policy'",
         "blocker": "illegible",
         "detail": "'[?to]' is supplied from the sense; the figures between 'favorable' and 'their policy' give SHIO"
+      },
+      {
+        "item": "2 Feb L, the excluded second 24 after numeral 5 ('game')",
+        "blocker": "needs-physical-access",
+        "detail": "the 2 is blotted, with no bar or cross; whether Lee cancelled the figure or only over-inked it cannot be told on the microfilm. Kept excluded, which gives 'game'; counted as a hole until the original (NARA RG 59) is seen."
       }
     ],
     "texts": [
@@ -423,7 +437,7 @@
         "contemporary": "https://rotunda.upress.virginia.edu/founders/MONR-01-06-02-0283",
         "language": "en",
         "state": "read in part",
-        "read_share": 0.896,
+        "read_share": 0.91,
         "summary": "Barlow's treaty is to go before Napoleon, who would sanction it except for the indemnities the United States demands; France will spin out the negotiations and offer commercial advantages instead; Lee cites Barlow's correspondence with the Dukes of Bassano and Dalberg and cannot send a copy of the treaty.",
         "reading_review": {
           "grade": "A",

@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "target": "figaro1882berthe",
+  "title": "Le Figaro heading-5 ('Berthe') personal notices series (1882, 3 notices: cat. 8296, 8297, 8300)",
+  "documents": [
+    {
+      "id": "8296",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1882-06-01, classified notices, heading 5; Müller crop 18820601-5.jpg",
+      "year": 1882,
+      "date": "1882-06-01",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer via issue #2435 to aureleindicia/figaro-cryptogrammes; key recovered independently from ciphertext across #8296, #8297, #8300."
+      },
+      "length": {
+        "tokens": 37,
+        "unit": "symbols",
+        "file": "notices/8296/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18820601-5.jpg (SHA-256 a9f59402f026274baeadb059ecfe279782cf7a96d02283d5482de0b921919463; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "8297",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1882-07-01, classified notices, heading 5; Müller crop 18820701-5.jpg",
+      "year": 1882,
+      "date": "1882-07-01",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer via issue #2435 to aureleindicia/figaro-cryptogrammes; key recovered independently from ciphertext across #8296, #8297, #8300."
+      },
+      "length": {
+        "tokens": 39,
+        "unit": "symbols",
+        "file": "notices/8297/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18820701-5.jpg (SHA-256 0f28a6339f57dde4259c395f3245c501b091f5d25993c6aee65934543eea5549; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "8300",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1882-12-24, classified notices, heading 5; Müller crop 18821224-5.jpg",
+      "year": 1882,
+      "date": "1882-12-24",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer via issue #2435 to aureleindicia/figaro-cryptogrammes; key recovered independently from ciphertext across #8296, #8297, #8300."
+      },
+      "length": {
+        "tokens": 77,
+        "unit": "symbols",
+        "file": "notices/8300/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18821224-5.jpg (SHA-256 0d92aaf71a964ef7eee265b1e1032acf506b0e5d5ade01f5c12c5686f80eadb5; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Word-divided French monoalphabetic letter substitution of the 1882 heading-5 ('Berthe') correspondence.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Pointer via issue #2435 to Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 7 Dec 2026); key recovered independently from ciphertext across #8296, #8297, and #8300 via simulated annealing.",
+      "used": false
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription from facsimile crop, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 77 enciphered tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Word-divided French monoalphabetic letter substitution of the 1882 heading-5 ('Berthe') correspondence.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2969, AI agent review): crop hashes matched, replay reproduced (32 of 34 words, 151 of 153 units), repository root corrected in the three control.py files and rerun (z 6.21, 4.62, 6.85; 0 exceedances). Lance Skarada's independent confirmation (issue #2949) credited.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Word-divided French monoalphabetic substitution recovered jointly across #8296, #8297, and #8300.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #8296, #8297, and #8300 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Published key and readings for the 1882 heading-5 ('Berthe') notices (29 Nov 2026, figaro-cryptogrammes)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published readings for the 1881–1882 Berthe family (7 Dec 2026, Dani-Navarr0/Ciphers, Solved/Le Figaro/1881-1882 Berthe family/)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimiles."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out prior references in issue #2435."
+      },
+      {
+        "who": "lskarada",
+        "role": "verification",
+        "date": "2026-12-21",
+        "note": "Issue #2949: recovered the same key and readings of the three notices independently, with Antigravity (Gemini), and noted that the last word of #8296 is printed luqh."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "8296",
+        "reading_review": {"grade": "B", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Sense is clear; one marked hole in 7 words."},
+        "language": "fr",
+        "state": "read",
+        "summary": "Why not write? You cause great sorrow, my friend.",
+        "read_share": 0.857143,
+        "cipher_words": 7,
+        "holes": 1,
+        "transcription": "notices/8296/transcription.txt",
+        "decryption": "notices/8296/decryption.txt",
+        "reading": "notices/8296/reading.md",
+        "translation": "notices/8296/translation.md",
+        "floor_used": true
+      },
+      {
+        "doc": "8297",
+        "reading_review": {"grade": "A", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Reads as connected French; 11 of 11 words."},
+        "language": "fr",
+        "state": "read",
+        "summary": "Love me a little, I love you and desire so much to kiss you.",
+        "read_share": 1.0,
+        "cipher_words": 11,
+        "holes": 0,
+        "transcription": "notices/8297/transcription.txt",
+        "decryption": "notices/8297/decryption.txt",
+        "reading": "notices/8297/reading.md",
+        "translation": "notices/8297/translation.md",
+        "floor_used": true
+      },
+      {
+        "doc": "8300",
+        "reading_review": {"grade": "A", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Reads as connected French; one marked hole in 16 words."},
+        "language": "fr",
+        "state": "read",
+        "summary": "Sad at such a cold farewell, I love you all the same, desire you madly, kiss you everywhere, my darling Berthe.",
+        "read_share": 0.9375,
+        "cipher_words": 16,
+        "holes": 1,
+        "transcription": "notices/8300/transcription.txt",
+        "decryption": "notices/8300/decryption.txt",
+        "reading": "notices/8300/reading.md",
+        "translation": "notices/8300/translation.md",
+        "floor_used": true
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.9412,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Replay across 3 notices: 32/34 words exact (94.1%), 2 marked single-letter slips (at most 1 hole per notice under the Figaro short-text rule).",
+    "first_break": false,
+  "gaps": [
+   {
+    "item": "#8296 faties, read [faites]",
+    "blocker": "too-short",
+    "detail": "Uncertain among faites, fait très and fatigué; one word in a seven-word notice."
+   },
+   {
+    "item": "#8300 follemen, read [follement]",
+    "blocker": "too-short",
+    "detail": "The last letter is not printed."
+   }
+  ],
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#8296 z = 6.21, #8297 z = 4.62, #8300 z = 6.85); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    }
+  }
+}

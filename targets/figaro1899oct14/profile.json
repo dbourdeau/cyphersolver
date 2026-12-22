@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "target": "figaro1899oct14",
+  "title": "Le Figaro P. cipher notice, 1899-10-14 (catalogue 7227)",
+  "documents": [
+    {
+      "id": "7227",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Correspondances personnelles, 1899-10-14, 18991014-P.jpg",
+      "year": 1899,
+      "date": "1899-10-14",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer to Navarro Leiva (18991014-P.md) via issue #2435."
+      },
+      "length": {
+        "tokens": 34,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991014-P.jpg, SHA-256 in sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift -5 (each ciphertext letter shifts back five places in the 26-letter alphabet) over dot-separated abbreviated French groups ending with clear initial P.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 13,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard, aureleindicia/figaro-cryptogrammes, dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv line 10 (29 Nov 2026, with reservations); Daniel Navarro Leiva, Dani-Navarr0/Ciphers (6 Dec 2026).",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 34 enciphered symbols from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Caesar shift -5 (each ciphertext letter shifts back five places in the 26-letter alphabet) over dot-separated abbreviated French groups ending with clear initial P.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (3 of 13 words, 33 of 34 units) and control (z 5.69, 0 exceedances) reproduced; Reinhard's reading of 29 Nov 2026 credited.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Caesar shift -5 (each ciphertext letter shifts back five places in the 26-letter alphabet) over dot-separated abbreviated French groups ending with clear initial P.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #7227."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "date": "2026-11-29",
+        "note": "Read the notice with reservations in figaro-cryptogrammes (dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv, line 10)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior reading in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18991014-P.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription, Caesar key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "7227",
+        "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; 10 of 13 words are expansions and 'ce tai' is uncertain."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Love you [or S., love]; send at once what I asked of you along with news of your health, a thousand kisses. P.",
+        "read_share": 0.2308,
+        "cipher_words": 13,
+        "holes": 10,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.2308,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "3 of 13 words exact in replay.tsv (10 marked telegraphic abbreviations; 33/34 units exact).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z >= 3.5; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "10 abbreviated telegraphic words",
+        "blocker": "open-codes",
+        "detail": "Abbreviated French stems expanded in brackets in reading.md."
+      }
+    ]
+  }
+}

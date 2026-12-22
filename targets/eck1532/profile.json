@@ -18,11 +18,11 @@
     "location": [
      "separate folio"
     ],
-    "source": "Contemporary clear copy (the Hessian chancery's decipherment), another hand, in the same file, ff. 142r-142v (clear_copy.txt); it lacks 'raten' (f140v.L09) and differs in a few words (NOTES.md).",
+    "source": "Contemporary clear copy (the Hessian chancery's decipherment), another hand, in the same file, ff. 142r-142v (clear_copy.txt); it differs in a few words (NOTES.md).",
     "partial": false
    },
    "length": {
-    "tokens": 1237,
+    "tokens": 1238,
     "unit": "symbols",
     "measured": true,
     "file": "transcription.txt"
@@ -46,7 +46,7 @@
   ],
   "summary": "Homophonic substitution of invented signs and numerals with signs for ch, ff, ll, sch, nn, rr, ss, st, eight word signs, twelve name signs and 14 nulls; no word division. Early New High German. Key sheet dated 11 Feb 1532 in the same file; one sign (crossed oval = s) added from the clear copy.",
   "symbol_kind": "symbols",
-  "distinct_symbols": 62,
+  "distinct_symbols": 59,
   "diacritics": {
    "used": false
   },
@@ -75,7 +75,7 @@
    "key from archive"
   ],
   "attack": "archive decipherment",
-  "human_role": "William L. L. Williams V directed the work and answered 36 blind image questions (three rounds) on the 15 closest calls between the transcriptions; his answers settled nine, added the r of 'raten' (a word the clear copy lacks), and left five as marked doubts (NOTES.md).",
+  "human_role": "William L. L. Williams V directed the work and answered 47 blind image questions (four rounds) on the 15 closest calls between the transcriptions; those answers settled nine, fixed the r of 'raten', and left five as marked doubts (NOTES.md).",
   "tools": [
    "Python (decode.py, replay.py, control.py)"
   ],
@@ -129,13 +129,13 @@
    "technique": [
     "statistical test"
    ],
-   "what": "control.py: 1,198 of 1,502 letters in German words of 4+ letters with the key; 2,000 keys with the letter values shuffled: mean 365, maximum 625.",
+   "what": "control.py: 1,216 of 1,509 letters in German words of 4+ letters with the key; 2,000 keys with the letter values shuffled: mean 373, maximum 629.",
    "result": "worked"
   },
   {
    "date": "2026-12-19",
    "kind": "reading",
-   "what": "Reading divided into words from the key's output; every difference marked (docs/_replay.py: 262 of 287 words exact, 22 marked, 3 unread); English translation.",
+   "what": "Reading divided into words from the key's output; every difference marked (docs/_replay.py, 19 Dec: 262 of 287 words exact, 22 marked, 3 unread; 274 of 290 since 21 Dec); English translation.",
    "result": "partial"
   },
   {
@@ -143,22 +143,40 @@
    "kind": "verification",
    "what": "Applied Brice Dudout's cross-check of the key sheet: θ found under s on scan 0009, so S3 now cites the sheet; W1 described as the sheet's X; r/i forms and the support for w and g[e]gen noted in NOTES. No change to the transcription or the reading.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "f140v.L06 and L11 read; marked words tried again on enlargements and put to a fourth blind check by W. Williams; clear copy read again at seven lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #3018, AI agent review): f140v.L06 and L11 compared with the scan, the Kayser sign with the key sheet (scan 0010), and f. 142v of the clear copy opened: both new readings hold; replay (274 of 290 words) and control reproduce. Corrected: the end of clear_copy.txt (the copy closes \"Aus Augspurgk den Acht[en] decembris\"; the Latin date line belongs to the cipher page), the sign count 1,237 -> 1,238 and the transcription header. The reading review of the earlier text is replaced (grade B).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Write-up check of scan 0148: the paragraph words \"pro secundo\", \"pro tertio\", \"pro quarto\" and \"pro quinto\" stand in clear Latin on f. 140r (lines L07, L15, L19, L24), where NOTES had said the cipher letter lacked them. NOTES corrected; transcription and reading hold the cipher signs only, so no count changes.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "model": "none",
    "file": "decryption.txt",
-   "tokens": 1237,
+   "tokens": 1238,
    "verdict": "not applicable",
    "notes": "Reading against the key by docs/_replay.py; the contemporary clear copy and the key sheet are the check; control.py is the statistical test."
   },
   "class": "read in part",
   "key": "recovered",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key sheet of the same file gives most values; the contemporary clear copy of the letter in the same file confirms them, settles three look-alike sign groups and gives one sign the sheet lacks (crossed oval = s, 58 times).",
-  "key_evidence": "A key sheet dated 11 Feb 1532 in the same file, and the contemporary clear copy of this letter (ff. 142r-142v), against which the key's output agrees line by line (NOTES.md, The clear copy). The cipher keeps a word the copy lacks ('raten', f140v.L09), read by shape before the word was known. Control: 1,198 of 1,502 letters in German words against a maximum of 625 for 2,000 shuffled keys.",
+  "method_basis": "The key sheet of the same file gives the values; the contemporary clear copy of the letter in the same file confirms them and settles three look-alike sign groups.",
+  "key_evidence": "A key sheet dated 11 Feb 1532 in the same file, and the contemporary clear copy of this letter (ff. 142r-142v), against which the key's output agrees line by line (NOTES.md, The clear copy). Control: 1,216 of 1,509 letters in German words against a maximum of 629 for 2,000 shuffled keys.",
   "verification": [
    "contemporary decipherment",
    "statistical test"
@@ -185,25 +203,15 @@
    "key recovered"
   ],
   "key_file": "key.tsv",
-  "fraction_read": 0.913,
+  "fraction_read": 0.945,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "docs/_replay.py: 287 words of the reading, 262 exactly as the key gives them, 22 with marked letters, 3 unread.",
+  "fraction_read_source": "docs/_replay.py: 290 words of the reading, 274 exactly as the key gives them, 16 with marked letters, none unread.",
   "gaps": [
    {
-    "item": "f140v.L06 end and f140v.L11 (about 6 words)",
+    "item": "16 marked words, mostly one letter each (listed in NOTES.md, Remaining gaps)",
     "blocker": "workable",
-    "detail": "the signs decode but do not make words; a closer transcription of the binding side of f.140v and a second reading of the copy."
-   },
-   {
-    "item": "22 marked words, mostly one letter each; most are the clerk's slips (letters left out, a wrong sign), confirmed in three image rounds",
-    "blocker": "workable",
-    "detail": "a sign-by-sign check of those signs against every other occurrence."
-   },
-   {
-    "item": "Two signs at the end of f140v.L06 in the binding",
-    "blocker": "illegible",
-    "detail": "the scan does not show them; a photograph of the open volume would."
+    "detail": "most are the clerk's slips, confirmed in four image rounds; f140r.L08, L14 and L24 could still move with a better image."
    },
    {
     "item": "clear_copy.txt is a first-pass reading by one reader with holes",
@@ -214,6 +222,7 @@
   "texts": [
    {
     "doc": "hstam-3-1450-1532-12-08",
+    "reading_review": {"grade": "B", "by": "PR review of #3018 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Replaces the review of the text merged in #2804 (B. Dudout, grade B, 287 words, 25 holes). German reads as sentences and is translated. 274 of 290 words as the key gives them (94.5%), 16 marked, none unread. f140v.L06 and L11 compared with the scan, the Kayser sign with the key sheet, and f. 142v of the clear copy opened: they support the new readings. The other lines were not compared sign by sign."},
     "label": "Cipher letter, f.140r-140v (48 lines)",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
@@ -221,25 +230,18 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "read_share": 0.913,
-    "summary": "Eck tells Philip of a Saxon-arranged meeting at Candlemas against Coburg and urges Hesse and Bavaria to confer first; Saxony has an embassy with the Emperor at Mantua, where Bavaria has been summoned to settle with Ferdinand and will not go; Poland mediates between Ferdinand and Hungary; a French embassy offered Bavaria the money and will bring it; the young prince of Württemberg has disappeared; the Palatinate's alliance with its neighbours, which Eck asks Philip to explain so he can advise Bavaria to join; Bavaria refuses to extend the Swabian League; Philip is to keep the letter secret.",
-    "cipher_words": 287,
-    "holes": 25,
-    "reading_review": {
-      "grade": "B",
-      "by": "B. Dudout (review assisted by Claude, Sonnet 5.5)",
-      "reader_kind": "model",
-      "date": "2026-12-21",
-      "note": "Review by a model reader (B. Dudout with Claude Sonnet 5.5), 21 Dec 2026, of the reading as running German text. (1) I compared the running text of reading.md with the contemporary clear copy (ff. 142r-142v): of 287 words, 206 align exactly and most of the rest are spelling variants (u/v, Bayern/bayrn, sachsen/sachssen); the real differences are few (e.g. pei/an, the clause ending 'so uer auch'). (2) I looked at the copy on scan 0150: the numbered points (pro secundo to pro quinto) and the first lines agree with clear_copy.txt. (3) The key sheet of 11 Feb 1532 was cross-checked earlier by an independent reading of the same sheet (14 nulls, 8 double-letter signs, 12 name signs and the letters agree; theta for s is on the sheet). Not done: a sign-by-sign comparison of the 48 cipher lines with the images, and the clear copy was transcribed by the same author with an AI reading, so (1) is not fully independent. The state stays read in part with the 25 holes stated."
-    }
+    "read_share": 0.945,
+    "summary": "Eck tells Philip of a Saxon-arranged meeting at Candlemas against Coburg and urges Hesse and Bavaria to confer first; Saxony has an embassy with the Emperor at Mantua, where Bavaria has been summoned to settle with Ferdinand and will not go; Poland mediates between Ferdinand and Hungary; a French embassy offered Bavaria the money and will bring it; the young prince of Württemberg has disappeared; the Palatinate's alliance with its neighbours, which Eck asks Philip to explain, with the princes in it, so he can advise Bavaria to join; the Emperor courts Bavaria and wants the Swabian League extended, which Bavaria refuses; Philip is to keep the letter secret.",
+    "cipher_words": 290,
+    "holes": 16
    }
   ],
   "human_check": {
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "by": "williamsv",
-   "passage": "The 15 closest calls between the transcriptions (f140r.L01, L02, L08, L11, L14, L16, L19, L22, L23, L25, L27; f140v.L03, L09, L10, L12), 19 blind questions in two rounds; round 3: 17 signs behind the marked words",
+   "passage": "The 15 closest calls between the transcriptions (f140r.L01, L02, L08, L11, L14, L16, L19, L22, L23, L25, L27; f140v.L03, L09, L10, L12), 19 blind questions in two rounds; round 3: 17 signs behind the marked words; eye check 4 (21 Dec 2026): 11 signs",
    "result": "corrected",
-   "note": "William L. L. Williams V answered by eye on crops prepared by Claude: whole line with a red arrow, a close-up, and examples of the candidate signs; captions named no words. Agreed with the tie-breaker in six places; settled three by his notes; f140v.L09 is the r sign ('raten', a word the clear copy lacks); five stayed doubtful (marked in the reading). Round 1 arrows missed three signs; they were redrawn for round 2. Round 3 (17 questions, A/B shuffled): five signs changed (r02 A4, r09 and r11 R2, v08 E3, v12 LL), the rest confirmed."
+   "note": "William L. L. Williams V answered by eye on crops prepared by Claude: whole line with a red arrow, a close-up, and examples of the candidate signs; captions named no words. Agreed with the tie-breaker in six places; settled three by his notes; f140v.L09 is the r sign ('raten'); five stayed doubtful (marked in the reading). Round 1 arrows missed three signs; they were redrawn for round 2. Round 3 (17 questions, A/B shuffled): five signs changed (r02 A4, r09 and r11 R2, v08 E3, v12 LL), the rest confirmed. Eye check 4 (11 questions, A/B shuffled): seven new sign readings confirmed (gegen, angesezt, seinen, khan, gedacht, zukhomen, untertenigklich), four could not be told and keep the earlier sign."
   }
  }
 }

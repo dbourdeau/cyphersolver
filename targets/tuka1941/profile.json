@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "target": "tuka1941",
+ "title": "Vojtech Tuka to the Slovak mission in Moscow, cipher telegram 28041, header K 14 183 (c. 14 February 1941; catalogue 5280)",
+ "documents": [
+  {
+   "id": "5280",
+   "read": "not read",
+   "shelfmark": "Slovenský národný archív, Bratislava, fond Ministerstvo zahraničných vecí (MZV), box 40, registration 28041, header K 14 183 (HistoCrypt 2020, fig. 6, p. 29)",
+   "date": "c. 14 Feb 1941",
+   "year": 1941,
+   "country": "Slovakia",
+   "route": "Vojtech Tuka, Slovak Foreign Ministry (Bratislava) -> Slovak mission in Moscow (Do rúk vyslanca)",
+   "places": {
+    "from": "Bratislava",
+    "to": "Moscow"
+   },
+   "language": "Slovak",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No reading found online: Antal, Zajac & Grošek (HistoCrypt 2020, p. 27) publish Figure 6 as an open challenge; Antal & Zajac (Cryptologia 2021/2023) and Antal, Reuvers & Zajac (Cryptologia 2024/2025) describe the Štolba machine without a reading of 28041; HCPortal AI Decipherment Register and MysteryTwister returned 0 hits.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 188,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Native Figure 6 XObject p09_img01_Im0.jpg (2986x3901 px) extracted from ecp2020_171_004.pdf p. 9 (frames.tsv)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "Independent dual-pass visual transcription (Pass A forward, Pass B reverse) agreed on 188/188 lowercase typewriter letters (37 five-letter groups plus PNQ), checked on a 16x comparative plate covering five heavy-ribbon lookalike glyphs (yhlmc c, cmakv c, hfcpm c, mmzkg z, gmhuh m), two red-ink specks (rbzfj, aechu), and the elevated 183 header. Seven of seven sibling System K facsimiles in siblings_system_k.tsv match their stated header count exactly, indicating that MZV K headers count total typed letters including the 6-letter indicator and that 183 is a 1-group clerk miscount of 188."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyalphabetic"
+  ],
+  "summary": "Slovak MZV System K cipher machine telegram, with strong structural and archival evidence linking System K to Col. Josef Štolba's 25-letter (W-less) pneumatic 9-rotor cipher machine (Antal & Zajac, Cryptologia 2021/2023; Antal, Reuvers & Zajac, Cryptologia 2024/2025). On S_188_full (188 letters, 25 distinct, W absent), IC1=0.03942 (25-letter uniform 0.04000), H1=4.5583 bits, and chi2_unif_25=21.31 (df=24, p~0.62); on S_182_drop_head6 (dropping 6-letter indicator CZJCKL), IC1=0.03940 and chi2_unif_25=21.30. Across all 8 accessible System K facsimiles (1,264 pooled letters in siblings_system_k.tsv), W occurs 0 times (26-letter null p=2.95e-22).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 25,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "none",
+  "notes": "Štolba uses 6 pneumatic cipher rotors (R1-R6), 2 entry discs (ED1/ED2), and 3 control rotors (R7-R9) with a 9-letter daily key and a 6-letter doubled (3+3) message indicator (CZJCKL on #5280, where c1=c4=C). All 11 published 25-letter wirings (R1-R9, ED1, ED2) are verified bijections in reproduce_controls.py, while the air-vent blocking pins and Selector wiring remain unresolved despite >170,000 CPU hours (Antal & Zajac 2021/2023). Endorsement 'Vidi p. šéf prezídia:' indicates Figure 6 is the Bratislava MZV HQ outgoing file copy; sibling 280xx/1941 dispatches (including 28033 dated 8/II. 41 = 8 Feb 1941) and the header 'K 14' give c. 14 February 1941, inferred; the sheet carries no date."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found: HistoCrypt 2020 (ecp2020_171_004.pdf), Antal & Zajac (Cryptologia 2021/2023), Antal, Reuvers & Zajac (Cryptologia 2024/2025), Crypto Museum Štolba page, HCPortal AI Decipherment Register, and MysteryTwister.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributor impossiblebearclaw ran the post-2020 Štolba literature audit, 8-telegram System K sibling transcription and audit, 16x heavy-ribbon glyph audit, dual-pass 188-letter transcription, and reproducible pure-stdlib Slovak control suite with Gemini.",
+  "tools": [
+   "reproduce_controls.py (stdlib 105k-char Slovak bigram/trigram/quadgram LM, 7 indicator slices, 8-telegram sibling audit, published Štolba wiring/stepping screen, and n_ctrl=20 equal-effort shuffled + synthetic controls across 5 cipher models)",
+   "siblings_system_k.tsv (8 visually verified System K facsimiles, 1,264 pooled letters)",
+   "verify_tuka1941.py (CRLF-safe bundle integrity and parity verifier)"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "sessions": 2,
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Audited post-2020 Cryptologia literature (Antal & Zajac 2021/2023 DOI 10.1080/01611194.2021.1998809; Antal, Reuvers & Zajac 2024/2025 DOI 10.1080/01611194.2024.2372254; Crypto Museum Štolba page): Col. Josef Štolba's 25-letter (W-less) pneumatic 9-rotor machine uses a 9-letter daily key plus a doubled 3+3 (6-letter) message indicator and was used by WWII Slovak army and diplomatic services; all 9 rotor wirings and ED1/ED2 are published while air-vent blocking pins and Selector wiring remain unresolved after >170,000 CPU hours. Endorsement 'Vidi p. šéf prezídia:' indicates Figure 6 is the Bratislava MZV HQ outgoing file copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "access",
+   "what": "Transcribed and audited all 7 accessible System K sibling facsimiles in catalogue.json (#5353 28013/1941, #5354 28017/1941, #5454 28020/1941, #5355 28033/1941 dated 8/II. 41 = 8 Feb 1941, #5366 8487/1940, #5367 11010/1940, #5368 11353/1940) into siblings_system_k.tsv: 7/7 siblings match their stated header count exactly, 0/1,264 pooled letters are W (26-letter null p=2.95e-22, pooled IC1=0.03980), 0 same-day pairs, 0 repeated 6-letter indicators, and #5368 (315 letters) is a single continuous block.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Verified 188/188 letters on native Figure 6 XObject (37x5+3) via dual-pass transcription and 16x comparative glyph audit covering five heavy-ribbon lookalikes (yhlmc c, cmakv c, hfcpm c, mmzkg z, gmhuh m), two red-ink specks (rbzfj, aechu), and elevated 183 header (1-group clerk miscount of 188).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Ran reproduce_controls.py --full (strict equal effort n_ctrl=20 shuffled + 20 length-matched held-out Slovak synthetic controls on S_182_drop_head6 across all 5 cipher models plus Štolba wiring/stepping screen): S_188_full chi2_unif_25=21.31 (df=24), S_182_drop_head6 chi2_unif_25=21.30 / IC1=0.03940 / chi2_sk_25=1028.68; Model 1 monoalphabetic Cipher C mod25 syn 13/20 (mean 0.808, max 1.0, real z_fwd=+0.80, z_rev=-0.33), mod26 syn 8/20 (mean 0.659, max 1.0, real z_fwd=-0.57, z_rev=+0.73); Model 2 columnar transposition real z=-1.87 (syn 3/20); Model 3 periodic Vig/Beau/VarBeau p=1..25 (all 3 modes on real and shuffled) mod25 real z=-0.57 (syn p5 15/20, p8 16/20, p12 9/20, p18 0/20) and mod26 real z=-2.99 (syn p5 19/20, p8 18/20, p12 16/20, p18 1/20); Model 4 autokey L=1..12 (iters=25) mod25 syn 20/20 (mean 0.987, real z=-1.61) and mod26 syn 18/20 (mean 0.930, real z=-1.37), progressive syn 20/20 (mod25 z=-1.82, mod26 z=-0.20); Model 5 straight-stator Kryha-39 mod25 syn 2/20 (real z=+0.59) and mod26 syn 2/20 (real z=+0.73); Štolba 11 bijections verified, static 200 states z=+2.67 and R1 odometer 500 states z=+1.59 (both noise-level).",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #3004, AI agent review): all 38 groups compared with the facsimile in HistoCrypt 2020 fig. 6: 188 letters, no difference; reproduce_controls.py --full rerun to the end and the figures compared match NOTES. The seven sibling transcriptions were not checked again. The date is now worded as inferred (c. 14 February 1941), since the sheet carries none.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Strong structural and archival evidence links System K to Col. Josef Štolba's 25-letter pneumatic 9-rotor cipher machine (Antal & Zajac 2021/2023), whose air-vent blocking pins and Selector wiring remain unresolved and whose 9-letter daily key for the day (c. 14 February 1941) is absent. Filed complete 188-letter 16x-audited transcription, 8-telegram System K sibling audit (siblings_system_k.tsv), a date of c. 14 February 1941, inferred from the registration numbers of dated siblings and the header 'K 14', Bratislava HQ provenance note, and reproducible equal-effort Slovak controls (reproduce_controls.py).",
+  "contribution": [
+   "transcription",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "fraction_read": 0,
+  "gaps": [
+   {
+    "item": "Unresolved Štolba pneumatic Selector / control-rotor blocking-pin logic and missing 9-letter daily key for the day (c. 14 February 1941, inferred)",
+    "blocker": "no-key-material",
+    "detail": "All 9 rotor wirings and ED1/ED2 are published, while Selector/pin stepping remains unreconstructed despite >170,000 CPU hours (Antal & Zajac 2021/2023); flat 25-letter IC1=0.03940 and chi2_unif_25=21.30 indicate polyalphabetic machine output."
+   },
+   {
+    "item": "Slovenský národný archív (Bratislava) fond MZV box 40 / 1941 Presidium Podací protokol and outgoing cleartext koncept for 28041/1941 (endorsed Vidi p. šéf prezídia:), plus Štolba files in ABS Prague (BF 395), VÚA Prague, and VHA Bratislava",
+    "blocker": "needs-physical-access",
+    "detail": "Not digitized online; physical archival inspection in Bratislava and Prague is required."
+   }
+  ],
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Dual-pass 188-letter 16x-audited facsimile transcription of Figure 6 and 8-telegram System K sibling table (siblings_system_k.tsv)",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "identification",
+    "note": "Štolba System K literature and 8-telegram W-absence/header audit, inferred date c. 14 Feb 1941, and Bratislava HQ provenance note",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "Attempt, not solved: reproducible equal-effort Slovak controls and Štolba wiring/stepping screen (reproduce_controls.py)",
+    "date": "2026-12-21"
+   }
+  ]
+ }
+}

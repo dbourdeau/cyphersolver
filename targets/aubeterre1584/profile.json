@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "target": "aubeterre1584",
- "title": "d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68v-70r (catalogue 11373): sign cipher in Tomokiyo's 'Aubeterre's Cipher', deciphered at the time on f. 69r; decoded, not read",
+ "title": "d'Aubeterre, letter of 5 May 1584, BnF fr. 15568 ff. 68v-70r (catalogue 11373): sign cipher in Tomokiyo's 'Aubeterre's Cipher', deciphered at the time on f. 69r; decoded, not read",
  "documents": [
   {
    "id": "ff68v-70r",
    "read": "not read",
    "shelfmark": "BnF, Manuscrits, Français 15568 ff. 68r-70r (cipher on f. 68v ll. 4-18 and f. 70r ll. 1-5; Gallica ark btv1b9063927n, views 75-77; f. 68v = view 76 left, f. 70r = view 77 right). Images: Source gallica.bnf.fr / BnF",
-   "date": "3 May [1584] (endorsement at the foot of f. 70r: 'd'Aubeterre ce 3 may'; year from the volume)",
+   "date": "5 May 1584 (foot of f. 70r: 'd'Aubeterre ce 5 may'; docket on f. 70v: 'Mr Daubeterre du(?) 5e May 1584')",
    "year": 1584,
    "country": "France",
-   "route": "d'Aubeterre (signature and endorsement; probably David Bouchard d'Aubeterre, per Tomokiyo) -> 'Monsieur' at court (addressee not named in what was read)",
+   "route": "d'Aubeterre (signature and endorsement; probably David Bouchard d'Aubeterre, per Tomokiyo) -> Nicolas de Neufville, seigneur de Villeroy, secretary of state (address on f. 70v)",
    "language": "French",
    "pages": 2,
    "cleartext_in_document": "separate passages",
@@ -136,7 +136,7 @@
     "detail": "One or two occurrences each; f. 69r gives the words, not the sign values."
    },
    {
-    "item": "f. 68v ll. 13-16 ('sy debvois je parvenir de m'au seroi... presques asseuré') and the struck passage of l. 16",
+    "item": "f. 68v ll. 13-16 ('en debvoir de parvenir et m'an serois presque asseuré') and the struck passage of l. 16",
     "blocker": "workable",
     "detail": "The two transcriptions differ on several signs; f. 69r is itself hard to read there."
    },
@@ -178,6 +178,20 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "catalogue 11373 (Vienna/Paris sweep of 20 Dec 2026, #2917)."
+   },
+   {
+    "who": "shimakaze-maker",
+    "role": "identification",
+    "note": "issue #2979: date 5 May (not 3 May), addressee Villeroy, 'f[air]e' in the last line of f. 69r; found the decipherment on f. 69r independently, after PR #2925",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2979"
+   },
+   {
+    "who": "alis-wq",
+    "role": "pointer",
+    "note": "issue #2978: 'en debvoir de parvenir' on f. 69r; found the decipherment independently, after PR #2925",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2978"
    }
   ],
   "notes": "Not 'solved' by this folder: the letter was deciphered at the time (f. 69r). Decoded, not read; two held-out tests not validated (v1 metric too permissive; v2 under the bar with z 7.96). reading_review left to the reviewer."

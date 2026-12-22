@@ -230,6 +230,27 @@
    "kind": "verification",
    "what": "Review round 18 (PR #2762, AI agent review): recounted the 1904 tables (309 graded code words, 244 in the unreviewed suite) and the comparison with key_frozen.tsv (21 common, 16 agreeing, 0.76, five differences as stated); README wording on the local protocol fixed; NOTES pointer to speyer1904/ added.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Issues #2985, #2998, #3001 (Vincent Johansson): 18 further glossed Speyer telegrams of 1905-1906 and seven supplement lists located in the same fund; rogueship = meeting (1906.9.51, 9.59) and salzhecht = Paris (1904.11.61) attested outside 12.31, stralinged = refer to our wires of (12.26). His tables and transcriptions are not in the folder yet.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (AI agent): the 72 CEHM images fetched, SHA-256 equal to the issues'; twelve of the telegrams and all seven lists opened; values seen are in speyer1905_1906/values_checked.tsv. Four rows of key_frozen.tsv corrected there (subtenses, suedpoles, schrank, ravines), the frozen file unchanged. Read share not changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3036, AI agent review): merged key table (558 rows), 18 transcriptions, seven supplement lists (222 entries) and the replay of Vincent Johansson taken in as speyer1905_06/; replay passes; nine more CEHM images (12.26, 9.13, 9.50, 9.54, 9.58) agree with the transcriptions except one word, corrected to pachtkorn; honening = 26 September settled; a remark on 9.54 removed. Frozen key and key.tsv unchanged; read share unchanged, 45 of 53.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -289,8 +310,15 @@
     "note": "identified the typescript in CDLIV.2a.1905.12.24 image 4 as the contemporary English translation of 12.31",
     "date": "2026-12-15",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2459"
-   }
-  ],
+   },
+  {
+   "who": "johansson",
+   "role": "key corrected",
+   "note": "18 further glossed telegrams of 1905-1906 and seven supplement lists located and transcribed, merged key table of 558 code words (speyer1905_06/, PR #3036); rogueship, highland, suedpoles and subtenses settled",
+   "date": "2026-12-21",
+   "source": "https://github.com/dbourdeau/cyphersolver/issues/3001"
+  }
+ ],
   "texts": [
    {
     "doc": "86",
@@ -331,7 +359,7 @@
    {
     "item": "12.31 (3 Apr 1905), 7 code words",
     "blocker": "no-key-material",
-    "detail": "its contemporary English translation is 12.24 image 4 (issue #2459), so the message is known at sentence level; the seven code values (stralings, headland, heedman, salzhecht, rogueship, scidarum, sestermos) are in no glossed telegram used for the frozen key, and the codebook (sent under separate cover, 1904.11.43) is not in the fund. Candidate values in NOTES, unchecked. Next: widen the key with 1905.12.23, 12.26, 1904.11.61 and 1903.7.x"
+    "detail": "its contemporary English translation is 12.24 image 4 (issue #2459), so the message is known at sentence level; the seven code values (stralings, headland, heedman, salzhecht, rogueship, scidarum, sestermos) are in no glossed telegram used for the frozen key, and the codebook (sent under separate cover, 1904.11.43) is not in the fund. Update 21 Dec 2026 (issues #2985, #2998, #3001): rogueship = meeting and salzhecht = Paris are attested in other telegrams, stralings through the form stralinged; headland, heedman, scidarum and sestermos are in no glossed telegram seen"
    },
    {
     "item": "12.106, agrefant (a figure before 'thirty one thirty seconds' pence)",

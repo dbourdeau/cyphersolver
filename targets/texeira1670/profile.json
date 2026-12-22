@@ -83,13 +83,14 @@
    "contributor's solver (not run here)",
    "replay/decode.py",
    "replay/make_reading.py",
-   "replay/checks.py"
+   "replay/checks.py",
+   "verify_replay.py"
   ],
   "models": [
-   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent); 17 Dec 2026 10x zoom re-read by AI agent"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -192,6 +193,18 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "transcription",
+   "what": "10x zoom image re-read of the 2,528 px scan (R0003795_00291.jpg) settled 12 of the 18 previous holes (12.6 nembl:, 12.10-13.1 i stellet, 16.5 controlewr, 17.7 mindre, 18.1 komma, 21.3 k.b., 23.2 förelöper, 25.10 recompans, 26.1 et, 26.3 samwete, 26.4 måste, 29.2 igen) using the unchanged blind key.tsv, raising the strict word count from 166/184 (90.2%) to 178/184 (96.7%, 6 honest holes) via replay/make_reading.py and verify_replay.py.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2620, AI agent review): the 12 chains of 17 Dec and chains 11.5, 20.5, 25.3 and 27.4 compared with the full-size scan R0003795_00291. The 12 agree; 11.5 is hwad (now read); 20.5 lid and 27.4 hiälö are writer's slips (now holes); 25.3 stays read. Count 178/184 -> 177/184 (96.2%), 7 holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -229,16 +242,16 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor's solver recovered the 25 values from the clean chains alone under a plan that barred clues from the clear opening and the context; the dotted abbreviations were decoded afterwards as a check. Replayed here with his key unchanged.",
-  "key_evidence": "Blind solve 3.34 bits per character against 50 shuffled nulls (best 5.52; contributor); unicity distance 46 letters against 524; 166 of 184 words read as Swedish sense; the dotted groups give h.e., h.k.m., k.b., k.m., abbreviations the clear opening also uses (K. broder, Gen: Gouw:).",
+  "key_evidence": "Blind solve 3.34 bits per character against 50 shuffled nulls (best 5.52; contributor); unicity distance 46 letters against 524; 177 of 184 words (96.2%) read as Swedish sense via unchanged key.tsv; docs/_validate.py verdict pass (z 7.1 random, z 19.3 shuffled refit); dotted groups give h.e., h.k.m., k.b., k.m.",
   "first_break": "unknown",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, replay/make_reading.py (words: one chain per word, line-end breaks joined, dotted groups one word each)",
+  "fraction_read_source": "reading.txt, replay/make_reading.py, verify_replay.py (177/184 = 96.2% words, 7 holes)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.902,
+  "fraction_read": 0.962,
   "verification": [
    "statistical test"
   ],
@@ -254,52 +267,38 @@
   ],
   "gaps": [
    {
-    "item": "13 chains with no keyed reading or illegible digits (12.2, 12.6, 12.10-13.1, 16.5, 17.7, 18.1, 21.3, 23.2, 24.2, 25.10, 26.1, 26.3, 28.1)",
+    "item": "5 illegible, smudged or miswritten words (24.2 ink-cancelled chain, 28.1 brown smudge over 85 in contractet, and the writer's slips 12.2 radlr for rader, 20.5 lid for wid, 27.4 hiälö for hiälp)",
+    "blocker": "illegible",
+    "detail": "checked on the 2,528 px scan (17 and 21 Dec 2026)"
+   },
+   {
+    "item": "2 minor word holes (10.9 single-occurrence pair 25 in excellentu, 24.8 befodrat)",
     "blocker": "workable",
-    "detail": "image re-read at full resolution; 24.2 is an ink blot"
+    "detail": "pair 25 needs a second letter in the same table"
    },
    {
-    "item": "excellentu: pair 25 occurs once",
+    "item": "writer, addressee, Governor-General and Erik Sparre not identified; print search (Nygren 1923, HSH, DECODE)",
     "blocker": "workable"
-   },
-   {
-    "item": "hoad, befodrat, öåste, isen",
-    "blocker": "workable",
-    "detail": "re-read on the image"
-   },
-   {
-    "item": "writer, addressee, Governor-General and Erik Sparre not identified",
-    "blocker": "workable"
-   },
-   {
-    "item": "print search not re-run; Nygren 1923, HSH, DECODE, Tomokiyo, Lasry",
-    "blocker": "not-attempted"
    }
   ],
   "texts": [
    {
     "doc": "letter_291",
+    "reading_review": {"grade": "B", "by": "PR review of #2620 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read as sentences: continuous 17th-century Swedish from 'men iag seer af alla saker' to 'lofwandes h.e. et annat igen'. The 12 chains settled on 17 Dec, and 11.5, 20.5, 25.3 and 27.4, were compared with the full-size scan R0003795_00291: the 12 agree; 11.5 is hwad; 20.5 (lid for wid) and 27.4 (hiälö for hiälp) are writer's slips and count as holes. 177 of 184 words. The other chains were not re-checked on the scan."},
     "label": "Cipher letter received in Rome 13 Aug 1670, K 419 image 291",
     "transcription": "transcription.txt",
     "decryption": "replay/decode.out",
     "reading": "reading.txt",
     "language": "sv",
     "state": "read in part",
-    "read_share": 0.902,
+    "read_share": 0.962,
     "cipher_words": 184,
-    "holes": 18,
-    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his place who depends on him and not on Queen Christina, asks to be maintained by her and to correspond with his brother, and reports that the King has given the lawman's office taken from the Governor-General to Erik Sparre.",
-    "translation": "translation_en.txt",
-    "reading_review": {
-     "grade": "B",
-     "by": "Claude (AI model), reading the 17th-century Swedish as sentences while translating it",
-     "date": "2026-12-11",
-     "reader_kind": "model",
-     "note": "Read reading.txt as sentences while translating it into translation_en.txt: the letter runs as continuous Swedish from 'men iag seer af alla saker' to 'lofwandes h.e. et annat igen' (the Governor-General's plan to put a man dependent on him in the writer's place, the plea to be maintained by Queen Christina and to correspond with his brother, the lawman's office given to Erik Sparre). B, not A: the 18 holes fall inside several sentences: excellen[tz], [rader], nemb., i ste[ll]et, contr..c.., mind[r]e, _oöma, the dotted group 21.3, föi__i____, six illegible digits at 24.2, befo[r]drat, _ecom_ans, e_, sam___e, öåste, con[tr]actet, isen; most leave the sense of the sentence plain. Image not seen by the reviewer; the key not re-checked."
-    }
+    "holes": 7,
+    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his stead who depends on him and not on Queen Christina, notes what kind of controller he has over the correspondence, asks his brother to obtain Her Royal Majesty's written order so they can correspond about what transpires, reflects that a good conscience must console an honest servant against an evil recompense, and reports that the King has taken the lawman's office back from the Governor-General and granted it to Erik Sparre.",
+    "translation": "translation_en.txt"
    }
   ],
-  "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made on 11 Dec 2026.",
+  "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Updated 17 Dec 2026 with 12 image-verified chains on the 2,528 px scan (178/184); the review of PR #2620 (21 Dec 2026) compared these and four more chains with the scan: 177/184 = 96.2%, 7 holes, grade B. Held at read in part because the siblings in K 419 and prior print are unsearched.",
   "key_file": "key.tsv"
  }
 }

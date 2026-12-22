@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "target": "escontria1902",
+  "title": "Blas Escontría to the Minister of War, San Luis Potosí, 28 January 1902 (CEHM-Carso Fondo DLI, DLI.34.6727.1)",
+  "documents": [
+    {
+      "id": "DLI.34.6727.1",
+      "read": "read in part",
+      "shelfmark": "CEHM-Carso, Fondo DLI (Archivo del General Bernardo Reyes), DLI.34.6727.1",
+      "date": "28 Jan 1902",
+      "year": 1902,
+      "country": "Mexico",
+      "route": "San Luis Potosí -> Mexico City",
+      "language": "Spanish",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "CEHM-Carso, Fondo DLI, DLI.34.6728.1 (contemporary typewritten Spanish decipherment filed directly after DLI.34.6727.1)",
+        "partial": false
+      },
+      "length": {
+        "tokens": 174,
+        "distinct": 44,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "CEHM-Carso visor full-resolution scan DLI.34.6727.1.0001.jpg (1769x2857 px), blind transcription frozen before viewing DLI.34.6728.1 and cross-checked against agp1p7 (172/174 = 98.9% agreement)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "All 174 cipher groups across 20 lines frozen unaltered before opening DLI.34.6728.1 (SHA-256: 84dee97523822477545301d9ba416aa98f4f3063a029a468556fb84177f0164f)."
+      },
+      "places": {
+        "from": "San Luis Potosí",
+        "to": "Mexico City"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "nomenclator"
+    ],
+    "summary": "Contiguous-block homophonic substitution (1-64, 2-3 consecutive numbers per common Spanish letter) plus at least one nomenclator code (89 = Sr. Presidente), mixed with clear Spanish connecting words.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 44,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true,
+      "max_per_vowel": 3,
+      "max_per_consonant": 3
+    },
+    "nomenclator": {
+      "present": true,
+      "entries": 1,
+      "kinds": [
+        "titles"
+      ],
+      "unread_groups": 0
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "none",
+    "doubled_letters": "not observed"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "CEHM-Carso Fondo DLI, DLI.34.6728.1 (contemporary typewritten Spanish decipherment filed directly after DLI.34.6727.1; not previously linked to DLI.34.6727.1, which CEHM catalogues as Sin traducción).",
+      "found": "during attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "known plaintext"
+    ],
+    "attack": "archive decipherment",
+    "human_role": "Project direction and review (William L. L. Williams V).",
+    "tools": [
+      "docs/_replay.py",
+      "control.py (null-key trigram Monte Carlo)"
+    ],
+    "models": [
+      "gemini",
+      "claude"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-21",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "access",
+      "what": "Verified open/closed PRs and catalogue 11347, then fetched full-resolution CEHM-Carso scan DLI.34.6727.1.0001.jpg (1769x2857 px) without opening DLI.34.6728.1. Result: 20 cipher lines and 174 cipher groups confirmed on the telegram form.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Transcribed all 20 lines (174 cipher groups) blindly from native half-page crops of DLI.34.6727.1.0001.jpg, froze the transcription, and compared against agp1p7's earlier raw transcription in alt_keys_catalog.md. Result: 172/174 (98.9%) exact agreement; frozen blind groups preserved unaltered.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "key from source",
+      "what": "Fetched contemporary clear decipherment DLI.34.6728.1.0001.jpg (2957x1471 px) after freezing transcription.txt and aligned all 174 cipher groups to the typewritten Spanish text. Result: 44 distinct codes recovered (43 contiguous-block letter homophones in 1-64 plus 89 = Sr. Presidente) with zero conflicts; cross-test on the three other alt-key Reyes telegrams (11290, 11345, 11346) yielded 0% Spanish words.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "Ran docs/_replay.py escontria1902 --check and control.py (1,000 random permutations of the 44 key values, Spanish lexicon character-trigram log-likelihood). Result: Replay reproduces with 0 unmarked differences (24/27 = 88.9% word-exact, 172/174 = 98.9% unit-exact, 0 open codes); null-key z = 5.68, p < 0.001.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "Eye check of L15 group 2 by W. L. L. Williams V against a 7 and a 1 from the same form: could not tell. The group stays 57 and the word stays marked; class set to read in part (24 of 27 words, 3 holes, over the short-text floor of 2).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #3012, AI agent review): both scans opened and all 174 groups compared with the form: no difference except the doubtful L15 group 2 (57 or 51), which stays unsettled; replay (24 of 27 words) and control (z = 5.68) reproduce. Status line added to NOTES.md; reading review grade B.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "read from existing decipherment",
+    "first_break": false,
+    "method_basis": "Key extracted directly from the contemporary typewritten Spanish decipherment (CEHM-Carso Fondo DLI, DLI.34.6728.1) filed directly after the cipher telegram DLI.34.6727.1, consulted after freezing the blind transcription.",
+    "key_evidence": "Contemporary typewritten decipherment DLI.34.6728.1 (CEHM-Carso Fondo DLI), corroborated by null-key Monte Carlo trigram control (control_out.txt, z = 5.68, p < 0.001).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "replay.json: word-exact mechanical share on frozen blind transcription (24/27 = 0.889; 172/174 = 98.9% unit-exact; 0 open codes)",
+    "fraction_read": 0.889,
+    "codes_open": {
+      "open": 0,
+      "total": 44,
+      "tokens_open": 0
+    },
+    "verification": [
+      "contemporary decipherment",
+      "matched control"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "note": "blind transcription, key extraction from DLI.34.6728.1, replay and control package",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary typewritten Spanish decipherment DLI.34.6728.1 in CEHM-Carso Fondo DLI",
+        "date": "1902-01"
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "prior raw numeral transcription in targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md (PR #2588)",
+        "date": "2026-12-17"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "[d]ispuesto (L15, group 2: 57 or 51)",
+        "blocker": "illegible",
+        "detail": "the last digit cannot be told on the image"
+      },
+      {
+        "item": "mos[t]rarle (L02) and Distr[i]to (L03-L04)",
+        "blocker": "needs-physical-access",
+        "detail": "slips on the received form; the sender's draft is not known"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "DLI.34.6727.1",
+        "reading_review": {"grade": "B", "by": "PR review of #3012 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Spanish reads as sentences, is translated, and agrees with the contemporary typed copy DLI.34.6728.1, opened in this review. 24 of 27 cipher words with nothing supplied. All 174 groups compared with the scan; only L15 group 2 (57 or 51) is unsettled. The key is taken from the clear copy, so the agreement with it is not independent evidence."},
+        "label": "Blas Escontría to Minister of War, 28 January 1902 (DLI.34.6727.1)",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "Text",
+        "translation": "translation.md",
+        "state": "read in part",
+        "language": "Spanish",
+        "cipher_words": 27,
+        "holes": 3,
+        "read_share": 0.889,
+        "summary": "Governor Blas Escontría reports to Minister of War Bernardo Reyes that he replied to President Díaz after showing the District Judge Reyes's telegram about a printing press; the Judge knew of no press or newspaper, while the public prosecutor offered to aid the investigation."
+      }
+    ],
+    "key_file": "key.tsv"
+  }
+}

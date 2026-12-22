@@ -49,15 +49,16 @@
     "partial": false
    },
    "length": {
-    "tokens": 1300,
+    "tokens": 707,
+    "distinct": 94,
     "unit": "symbols",
-    "measured": false,
-    "file": "NOTES.md"
+    "measured": true,
+    "file": "transcription/V125_full_l1-17.txt"
    },
    "transcription": {
     "by": "llm from images",
     "image_quality": "poor",
-    "notes": "Not transcribed beyond a first look at line 1."
+    "notes": "Full 17-line transcription (707 tokens, 94 distinct labels, EXP20 post-review labels) from BNCF Teca image BNCF0003856940 (909x1266 px). Supersedes the 3 Dec 2026 lines 1-3 draft (transcription/T_V125_l1-3.txt, kept intact). Not blind: Fachard VI (2011) doc. 276 and VI/82 (2r/3r/3v) were consulted during EXP20 crosswalk and review."
    },
    "read": "not read"
   }
@@ -89,8 +90,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "BNCF Carte Machiavelli VI/82 c. 2r (period key used); Fachard, Legazioni VI (2011), documents 270 and 276 (published decipherments identified during review on 19 November, after the attempt).",
+   "exists": "in print",
+   "where": "Fachard, Legazioni, commissarie, scritti di governo VI (2011): document 276, pp. 505-507, is the existing decipherment of V/125, and document 270, p. 493, that of V/134 (identified on 19 November 2026, after the first decode of V/134; document 276 was used in the V/125 collation of 21 December). Period key: BNCF Carte Machiavelli VI/82 c. 2r.",
    "found": "during attempt",
    "used": true
   },
@@ -102,14 +103,17 @@
   "attack": "key from archive",
   "tools": [
    "BNCF Teca",
-   "label decoder (key/decode.py)"
+   "label decoder (key/decode.py)",
+   "V/125 replay decoder (key/decode_v125.py)",
+   "Python, Pillow, two Italian language models (EXP18-20)"
   ],
   "sessions": 1,
   "first_date": "2026-11-17",
-  "last_date": "2026-11-17",
-  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key and pre-registration before the held-out test, two blind transcription passes, prior-work search); AI agents transcribed, decoded, measured and wrote up.",
+  "last_date": "2026-12-21",
+  "human_role": "Brice Dudout chose the target from the catalogue and set the rules (frozen key and pre-registration before the held-out test, two blind transcription passes, prior-work search); AI agents transcribed, decoded, measured and wrote up. On 2026-12-21 Jakub Frąckiewicz (KubaFracek) added the full 17-line V/125 transcription, replay decode, VI/82 3r nomenclator notes, reading, and translation from EXP18-20 (Fachard doc. 276 consulted during EXP20 review; not blind).",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "OpenAI Codex (EXP18-20 collation) and Gemini Helium High (PR packaging), run for Jakub Frąckiewicz (KubaFracek)"
   ]
  },
  "solution": [
@@ -148,6 +152,18 @@
    "kind": "reading",
    "what": "Located V/125 (c. 252r, Teca image BNCF0003856940, 909x1266 px) and fetched the printed text (Fachard 2011, document 276) from portalemachiavelli.it. Opening of line 1 matches the printed 'La somma di quanto' on the period key (theta la, rr so, y ma, aa di, 9 qua) but only by eye; at this resolution rr/y/aa/9/5 and the ga-pa, ma shapes cannot be told apart reliably. No full transcription made. No higher-resolution image reachable (Teca serves one size; Internet Culturale not available in the session). Then one-pass transcription of lines 1-3 (149 signs, made after the printed text was read, so not blind; sha256 frozen before scoring) decoded with the period key and scored against the printed text: 23.0% of 187 decoded letters in agreeing runs of 3+, against a median of 7.0% and a maximum of 13.4% for 200 shuffled-token controls. Runs include 'la soma ... di ... quan' for 'La somma di quanto' and 'de la ... di[spo]sizion'. Far below the read bar; lines 4-18 not transcribed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "V/125 (catalogue 2910) expanded to all 17 cipher lines (707 tokens, 94 distinct labels) by Jakub Frąckiewicz (KubaFracek) from EXP18-20: transcription/V125_full_l1-17.txt, key/V125_key_map.tsv (mapping to KEY.tsv plus VI/82 c. 3r nomenclator 32=re, 43=papa, 3name=ciamonte), key/decode_v125.py, reading/V125_decoded_raw.txt, reading/V125_reading_it.md, and reading/V125_translation_en.md. Not blind: Fachard VI (2011) doc. 276 and VI/82 (2r/3r/3v) were consulted during EXP20. Frozen pre-comparison EXP19 scored 199 edits (83.73%) on 1,223 normalised chars vs best of 200 shuffled keys = 984 edits; EXP20 crosswalk 124 edits (89.86%) (these three are the contributor's record; files not in the repository); EXP20 post-review 78 edits (93.62%). 13 triangular {d/cc} forks and line 14 cancellation [?ink] remain explicit. Italian reading has 268/284 unmarked words (94.37%). V/134 and frozen key/protocol files untouched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2986, AI agent review): decode_v125.py reproduces V125_decoded_raw.txt; 284 words, 16 marked, 268 unmarked; 78 edits against Fachard doc. 276 recomputed. The 199, 984 and 124 edit figures could not be rerun (files not in the repository). Printed text recorded as the existing decipherment of V/125.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -159,10 +175,11 @@
   "class": "not read",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "Period key BNCF Carte Machiavelli VI/82 c. 2r applied to V/134. The 2011 published text was found after the decode.",
+  "method_basis": "Period key BNCF Carte Machiavelli VI/82 c. 2r applied to V/134 (Fachard 2011 doc. 270 found after decode). For V/125 (EXP18-20), 86 local labels plus VI/82 2r/3r/3v comparisons (including 3r nomenclator 32=re, 43=papa, 3name=ciamonte) were applied; Fachard VI (2011) doc. 276 was consulted during EXP20 crosswalk and review (not blind).",
   "contribution": [
    "transcription",
-   "decipherment with ambiguous key"
+   "decipherment with ambiguous key",
+   "key extended or corrected"
   ],
   "fraction_read_method": "estimated",
   "fraction_read_source": "Two secure words in the cipher (Giovanni Girolami), out of approximately 152. About 30% by sense was the contributor’s original estimate.",
@@ -170,14 +187,17 @@
   "verification": [
    "matched control"
   ],
-  "key_file": "key/KEY.tsv",
+  "key_file": [
+   "key/KEY.tsv",
+   "key/V125_key_map.tsv"
+  ],
   "gaps": [
    {
     "item": "V/134: single transcription pass at 900 px; most lines read only in fragments",
     "blocker": "illegible"
    },
    {
-    "item": "V/125: not decoded",
+    "item": "V/125: 13 triangular {d/cc} forks unresolved at 909 px; line 14 cancellation [?ink] unreadable; 3name marks obscured; post-review collation (not blind) at 268/284 unmarked words (94.37%)",
     "blocker": "illegible"
    }
   ],
@@ -192,6 +212,20 @@
     "read_share": 0.013,
     "summary": "Giovanni Girolami is secure. Most of the cipher of V/134 remains fragmentary in this single-pass decode.",
     "note": "About two securely decoded words of approximately 152 (1.3%). The author estimated 30% with readings by sense."
+   },
+   {
+    "doc": "V125_1510-08-22",
+    "transcription": "transcription/V125_full_l1-17.txt",
+    "language": "it",
+    "decryption": "reading/V125_decoded_raw.txt",
+    "reading": "reading/V125_reading_it.md",
+    "translation": "reading/V125_translation_en.md",
+    "state": "decoded, not read",
+    "read_share": 0.9437,
+    "cipher_words": 284,
+    "holes": 16,
+    "summary": "Summary of the Dieci di Balìa's dispatch of 18 August 1510 to Machiavelli at the French court: thanks to the king of France, Pier Francesco Tosinghi sent to Rome on 14 August alongside the incumbent envoy, the reply to Chaumont's herald on withholding troops from Lombardy during peace talks, and the urgency of keeping troops together in light of the Ferrara campaign and Pope Julius II's conduct.",
+    "note": "Full 17-line EXP20 post-review collation (707 tokens; 93.62% char agreement vs Fachard doc. 276; 268/284 unmarked Italian words = 94.37%, or 258/284 if all 13 words with {d/cc} forks are excluded). Not blind: Fachard VI (2011) doc. 276 and VI/82 (2r/3r/3v) were consulted during EXP20. Marked 'decoded, not read' pending maintainer review and reading_review grading."
    }
   ],
   "credits": [
@@ -200,6 +234,13 @@
     "role": "solution",
     "note": "Brice Dudout, Europe chiffrée (https://bdudout.github.io/europe-chiffree/): key identification, pre-registered test, fragmentary decode",
     "date": "2026-11-17"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "Jakub Frąckiewicz (KubaFracek): full 17-line V/125 transcription (707 tokens), key map with VI/82 3r nomenclator (32=re, 43=papa, 3name=ciamonte), deterministic replay decode, Italian reading, and English translation (EXP18-20, collated against Fachard VI doc. 276; not blind).",
+    "date": "2026-12-21",
+    "covers": "V/125 (catalogue 2910)"
    }
   ],
   "provenance": "contributed"

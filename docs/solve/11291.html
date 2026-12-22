@@ -66,6 +66,7 @@
 </section>
 
 <main>
+<div class="callout blue"><p><strong>Being worked on.</strong> mikaelhammarlind-spec announced work on this cipher on 2026-12-22; the notice stands until 2027-01-05. It is there to avoid double work and holds nothing back: a verified result from anyone is still merged and credited.</p></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/11291.html</p>
@@ -90,8 +91,8 @@ THE CIPHER
     - Manus record: https://manus.iccu.sbn.it/o/manus-api/title?id=610820
 
 WHAT IS KNOWN
-  Known so far (checked 21 Dec 2026): Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PR #2789, Brice Dudout): 523 words, 137 sure and 21 probable; the preregistered held-out test failed (0.546 against a best control of 0.314).
-  Still open: Rebuild the 1507-08 table from the sibling letter cc. 1r-2r (interlinear decipherment) and test it on a fresh reserved portion; the reading stays decoded, not read until then.
+  Known so far (checked 22 Dec 2026): Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PRs #2789 and #3031, Brice Dudout): about 618 words, 143 sure and 28 probable, mostly function words; no sentence reads. The first held-out test failed (0.546 against a best control of 0.314). A re-test with the fuller VI/82 key on the glossed sister letter (c. 1v lines 1-6) gave 0.937 (best control 0.320), on lines not strictly held out; the key is supported, not validated.
+  Still open: A new transcription of cc. 3r-4r with the sign distinctions of the unified key (targets/ridolfi1508/h3/key/KEY_UNIFIED.tsv), then the reading (issue #2922). The letter stays decoded, not read until then.
   History and prior art: Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.
   Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter)
@@ -163,7 +164,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Letter wholly in a sign cipher (Latin-looking letters, digits, crosses, boxes and loops, with one recurring long word-group), one hand, continuous lines. Enlarged crops of 3r-4r show nothing written between the lines or in the margins; no decipherment is on cc. 3r-4v, and the folder ends at c. 4v. The sibling letter cc. 1r-2v (Blois, 25 Nov 1507) carries an interlinear decipherment in another hand, seen on c. 1r. (BNCF Ginori Conti 29.111 (Teca idr BNCF0003826827, 8 images), cc. 1r-4v viewed 18 Dec 2026; BNCF Teca viewer images, which serve one size only (825-1,160 px across; the height, reduce and zoom parameters of the viewer were tried and change nothing); crops enlarged 2-3x on screen to read single signs; checked 2026-12-18 by dbourdeau with Claude (Ginori Conti vetting))</p>
 <h2>What is known</h2>
-<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PR #2789, Brice Dudout): 523 words, 137 sure and 21 probable; the preregistered held-out test failed (0.546 against a best control of 0.314).</p><p class="ko"><i class="o">open</i> Rebuild the 1507-08 table from the sibling letter cc. 1r-2r (interlinear decipherment) and test it on a fresh reserved portion; the reading stays decoded, not read until then.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 22 Dec 2026</span> Key identified (VI/82 family, 1507-08 variant) and the letter decoded in part (targets/ridolfi1508, PRs #2789 and #3031, Brice Dudout): about 618 words, 143 sure and 28 probable, mostly function words; no sentence reads. The first held-out test failed (0.546 against a best control of 0.314). A re-test with the fuller VI/82 key on the glossed sister letter (c. 1v lines 1-6) gave 0.937 (best control 0.320), on lines not strictly held out; the key is supported, not validated.</p><p class="ko"><i class="o">open</i> A new transcription of cc. 3r-4r with the sign distinctions of the unified key (targets/ridolfi1508/h3/key/KEY_UNIFIED.tsv), then the reading (issue #2922). The letter stays decoded, not read until then.</p>
 
 <p><b>History and prior art.</b> Manus: 'In scrittura cifrata' for cc. 3-4; the sibling letter cc. 1r-2v (Blois, 25 Nov 1507) is 'per la maggior parte in scrittura cifrata (decrittata in interlinea da una mano diversa)'. Scan c. 3r viewed 18 Dec 2026.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (18 Dec 2026: known.py on the shelfmark and Ginori Conti numbers, no hit; Lorenzo de' Medici, Lettere, Tomokiyo, Lasry and DECODE not searched for this letter).</p>
@@ -191,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6ee6e8c3"></script>
+<script src="catalogue-data.js?v=da4e67eb"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

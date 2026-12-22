@@ -146,3 +146,70 @@ Not checked by the project: the boxed signs against the Gallica views, and the c
   labels that lump shapes (`p`, `o-`, `o~`) are not comparable. Table in `cremona_key_f101v.md`.
 - Not done: the sheet settled on a better image; f. 392 decoded with the full sheet under a test written down first.
   Class and method unchanged.
+
+## 21 Dec 2026: first f. 392 decode with the Cremona 1460 key, paleographic check, and published regesto
+
+Files: `kuba_f392_2112/` (`c392_v2.txt`, `key_cremona_1464.tsv`, `decode.py`, `decryption.txt`, `reading_partial.md`,
+`translation_partial_en.md`). Contributed by `kubafracek` with `Gemini Helium High` (orchestrated by `Gemini Neon`).
+Existing files (`c392.txt`, `key_full_v1.json`, `dudout/`, `cremona_key_f101v.md`) are unchanged. No Gallica images are
+committed (BnF Gallica public-domain / non-commercial reuse terms; scans fetched via `openapi.bnf.fr` IIIF for views 284,
+285, 286, 393, 394).
+
+### Prior-art discovery (missed in 11 Nov vetting and earlier passes)
+- **Published regesto (summary, not a decipherment):** Emilia Di Maio, *Dispacci Sforzeschi da Napoli, Regesti:
+  Inventario 1590* (`https://www.cdlstoria.unina.it/storia/dipartimentostoriaold/sforza/inventario1590.html`), lists
+  `BNF, Italien, 1590, 392 p. s. in cifra`, **8 Sept 1464**, *[campo presso Vasto]*, marked *"Da pubblicare in
+  Dispacci Sforzeschi, VI"*:
+  > *Contrordine segreto del re: Antonio Piccolomini, duca di Amalfi, deve assicurarsi della buona disposizione del nuovo pontefice (Paolo II), prima di cedergli Castel Sant'Angelo. L'elezione di un papa veneziano suscita qualche timore in Ferrante.*
+  Found **after** our independent decode below; no word in `kuba_f392_2112/` was supplied from it.
+- **Covering clear letter (`f. 393r`, Gallica view 394):** place-date reads `Ex felicibus castris regijs apud castrum amonis die viij Septembris 1464` (**Vasto Aimone / Vasto**, Abruzzo), matching the regesto.
+
+### Visual check on Gallica view 393 (2x-3x zoom; recorded in `kuba_f392_2112/c392_v2.txt`)
+Eight corrections to `c392.txt` (plus two scribal strikeouts at `392.05 #6 fo` and `392.05 #11 ff?`):
+- `392.04 #1`: `h` -> `y`
+- `392.05 #10`: `Lt` -> `t`
+- `392.05 #18`: `Lt?` -> `E` (matches `392.07 #4`)
+- `392.06 #8`: `to?` -> `đ` (crossed-stem shape)
+- `392.07 #5`: `to` -> `đ` (same crossed-stem shape)
+- `392.07 #10`: `δ~` -> `δ^u` (independently confirms Dudout plate 2511)
+- `392.09 #14`: `δ~` -> `δ^u` (independently confirms Dudout plate 2511)
+- `392.10 #14`: `L^a` -> `L^?` (L with caret above; independently confirms Dudout plate 2511)
+
+### Deterministic replay (`kuba_f392_2112/decode.py`) and transcription doubts
+First deterministic sign-by-sign replay of f. 392 combining `cremona_key_f101v.md` (Albertoni 97, f. 101v, 26 Aug 1460)
+and `key_full_v1.json` (16 July 1464 sibling). No language model, no regesto input.
+- Two of the three Cremona/1464 disagreements noted on 12 Dec resolve on f. 392 itself: `ar = en` (not `ug`, confirmed in
+  `-atamente` / `onestamente`, lines 1-3) and `δ = id` (not `ib`, confirmed in `desiderio`, line 6). `L^a` updates from
+  1460 `la Ex.tia sua` to `la Maesta sua` (15 tokens in `c_full_aligned.txt`, the full letter, vs 14 `maestasua` in `t281_full.txt`); `L^u` = `la S.V.`
+  (12 vs 12); `Lu` = `perche` (13 vs 15).
+- Tentative assignments flagged in `key_cremona_1464.tsv`: `4f = uc` (`392.01 d[uc]a`), `p- = r` (`392.11 vost[r]i`).
+- **Outcome:** no full sentence; 3 mostly clear clauses (`392.06`, `392.07`, `392.13`) and 5 partial clauses (`392.04`, `392.05`,
+  `392.08`, `392.10`, `392.11`). `392.11` was first given as a sentence, `che io a la S.V. sono esposte cioe poco vostri amici`; the key gives
+  `es t os at e`, not *esposte*, and *io*, *poco* and *vostri* need a letter chosen or supplied (review of PR #2993, 21 Dec 2026). High
+  table coverage (377/398 tokens mapped) reflects lumped `kv1` shapes (`p`, `q`, `o~`, `o-`, `pz`), not 95% prose read;
+  `outcome.class` **stays `"not read"`**.
+
+## Transcription doubts (21 Dec 2026)
+- `392.02 #15-16`: `q-^a? pz?` (unclear strokes in `c[a]s[t]el[lo] s[an]ct[an]g[el]o`).
+- `392.05 #6 fo`, `#11 ff?`: scribal strikeouts / overstrikes retained for positional fidelity.
+- `392.07 #18 f`: absent from `283r-284r` (`de questo <f>o habia`).
+- `392.10 #14 L^?`: L with caret above (unresolved; confirms Dudout plate 2511).
+- `392.13` right edge: `δ` at margin (`medes[ima]`); check whether a faint trailing stroke was trimmed.
+- Lumped shapes across `c392.txt` and `c283.txt`: `p` (`t`/`r`/`p`), `pz` (`t`/`s`), `q` (`ed`/`an`/`e`), `o~` (`e`/`i`/`n`),
+  `o-` (`i`/`a`/`e`), `δ~` (`or`/`ot`/`o`).
+
+## Remaining gaps (updated 21 Dec 2026)
+- Full sentence-level reading of f. 392 still blocked by the ~15 unattested signs (`Lo`, `Lo~`, `fo`, `-δ^o`, `-δ^u`,
+  `q-^a`, `ct`, `r^a`, `f`, `4'`, `pπ`, `go`, `4p`, `o~^u`, `L^?`) and lumped shapes listed above.
+- High-resolution scan of Cremona, Biblioteca Statale, ms. Albertoni 97, f. 101v (DECODE R9981) still needed (login-gated;
+  only ~880 px image read on 12 Dec 2026).
+- *Dispacci Sforzeschi da Napoli*, vol. VI (1464) remains unpublished.
+- Cerioni (1970) Trezzo table still unopened (print only).
+
+## Escalation (updated 21 Dec 2026)
+- [x] siblings: ff. 283r-284r + translation ff. 281r-282r aligned and cross-checked against f. 392 rare signs
+- [x] clear-pages: f. 393r place-date verified (`apud castrum amonis`, Vasto Aimone, 8 Sept 1464)
+- [x] print/online prior art: Emilia Di Maio's regesto (`cdlstoria.unina.it`) found; full text still unpublished (`Dispacci`, VI)
+- [x] Cremona 1460 key test: first deterministic replay of f. 392 run (`kuba_f392_2112/decode.py`)
+- [ ] known-keys: high-res DECODE R9981 (Albertoni 97 f. 101v) / R5329-R5344 (login) and Cerioni 1970 (print)
+- [ ] retry: full re-transcription of ff. 283r-284r and f. 392 splitting `p`, `q`, `o~`, `o-`, `pz`, `δ~`

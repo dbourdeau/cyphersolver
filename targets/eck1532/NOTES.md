@@ -1,6 +1,6 @@
 # eck1532: Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (catalogue 563)
 
-Status: read in part, open avenues (262 of 287 words exactly as the key gives them, 91.3 %; 22 marked and 3 unread words are counted as holes). 48 cipher lines on f.140r-140v, 1,237 signs; homophonic key with nomenclator from the 1532 key sheet in the same file, one sign (θ = s) added from the contemporary clear copy. Key replay: 287 words, 262 as the key gives them, 22 marked, 3 unread, none unmarked; letters 1,198 of 1,237 units exact (96.8 %).
+Status: read in part, open avenues (274 of 290 words exactly as the key gives them, 94.5 %; 16 marked words are counted as holes, none is unread). 48 cipher lines on f.140r-140v, 1,238 signs; homophonic key with nomenclator from the 1532 key sheet in the same file. Letters 1,226 of 1,238 units exact (99.0 %).
 
 ## What it is
 
@@ -12,30 +12,31 @@ Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipp) N
 
 Writer: Dr. Leonhard von Eck (c.1480-1550), chancellor of the Bavarian dukes Wilhelm IV and Ludwig X, writing from Augsburg to Landgrave Philip of Hesse. The letter is a confidential news report from the anti-Habsburg side, written in the months after the Treaty of Scheyern (May 1532), which joined Bavaria, Saxony and Hesse with France against Ferdinand's election as King of the Romans.
 
-What it says: Saxony has arranged a meeting at Candlemas (2 February 1533) "against Coburg"; Eck urges that Hesse and Bavaria confer beforehand. Saxony has an embassy with the Emperor at Mantua; the Emperor has summoned Bavaria there to settle its quarrel with King Ferdinand, with gracious offers, but Bavaria will not go. The King of Poland has sent an embassy to the Emperor to make peace between Ferdinand and Hungary (John Zápolya). Last Saturday a French embassy came to Bavaria and offered to pay "the money" (the French subsidy); it has left and is to bring it. "The young [prince] of Württemberg" (Christoph, son of the exiled Duke Ulrich, who fled the Habsburg court in 1532) has disappeared, but Eck hopes he will find his way. The Palatinate has told Bavaria of its alliance with its neighbours; Eck supposes Hesse is one of them, and asks to be told how the alliance is framed, so that he might advise Bavaria to join it, provided it does not hinder "the election matter" and "the Württemberg matter". The Palatinate presses to extend the Swabian League ("den pund zuerstrecken") with commissaries; Bavaria has refused. He asks Philip to let no one know he wrote.
+What it says: Saxony has arranged a meeting at Candlemas (2 February 1533) "against Coburg"; Eck urges that Hesse and Bavaria confer beforehand. Saxony has an embassy with the Emperor at Mantua; the Emperor has summoned Bavaria there to settle its quarrel with King Ferdinand, with gracious offers, but Bavaria will not go. The King of Poland has sent an embassy to the Emperor to make peace between Ferdinand and Hungary (John Zápolya). Last Saturday a French embassy came to Bavaria and offered to pay "the money" (the French subsidy); it has left and is to bring it. "The young [prince] of Württemberg" (Christoph, son of the exiled Duke Ulrich, who fled the Habsburg court in 1532) has disappeared, but Eck hopes he will find his way. The Palatinate has told Bavaria of its alliance with its neighbours; Eck supposes Hesse is one of them, and asks to be told who among the princes is in the League and how the alliance is framed, so that he might advise Bavaria to join it, provided it does not hinder "the election matter" and "the Württemberg matter". The Emperor courts Bavaria hard and now has the League (the Swabian League) to extend, with commissaries; Bavaria has refused. He asks Philip to let no one know he wrote.
 
 Context (general, not from this file): Charles V passed the winter of 1532-33 in Italy (Mantua, then Bologna with Clement VII). The Swabian League ran out in 1534 and was not renewed; Bavaria's refusal is part of that end. Duke Ulrich was restored in Württemberg by Philip of Hesse in 1534.
 
 ## The system and the key
 
-A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 62 distinct signs occur in the letter.
+A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
 
 The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 
 Method claim: key recovered based on adjacent plaintext. The key sheet gives most values; the clear copy in the same file confirms them and gives the one missing sign. The reading is the key's output; the copy was used to mark letters the key does not give, never to change a sign.
 
-control.py: with the key, 1,198 of 1,502 letters fall in German words of 4+ letters (modern lexicon, so a floor); 2,000 keys with the single-letter values shuffled among the letter signs (word, name and double-letter signs kept): mean 365, maximum 625, none as high.
+control.py: with the key, 1,216 of 1,509 letters fall in German words of 4+ letters (modern lexicon, so a floor); 2,000 keys with the single-letter values shuffled among the letter signs (word, name and double-letter signs kept): mean 373, maximum 629, none as high.
 
 ## The clear copy
 
 The copy (f.142r-142v) follows the cipher closely. Where they differ:
 
-- f140v.L09: the cipher has "raten mochte" ("dan ich Bayern auch raten mochte", "that I might also advise Bavaria"); the copy has a word I could not read in this place ("auch [?] mochte"). The first sign was settled by W. Williams by shape alone (round 2, Q3: a B-shaped sign, the r sign of the key), before the word was known to him.
-- f140v.L05: the cipher reads "so uer auch e.f.g. nit zugegen ware" ("insofar as Your Grace were not against it"); my first reading of the copy has "Dann [?]" here.
+- f140v.L09: cipher and copy both have "raten mochte". An earlier version of this folder said the copy lacked the word; that was a gap in our reading of the copy. W. Williams settled the first sign by shape before the word was known to him.
+- f140v.L05: both have "so uer auch / Souer auch e.f.g. nit zugegen"; the first reading of the copy ("Dann [?]") was wrong.
 - f140r.L11: the cipher has "zwischen K. Ferdinand und Bayern", the copy "den konig Ferdinand und Bayrn".
 - f140r.L21: cipher "pei Bayern gehebt", copy "an Bayrn gehabt".
-- f140v.L11: the copy reads "Pfaltz steet umb ein itz den pund zuerstrecken". My first, copy-guided transcription gave exactly that; both blind readers and the tie-breaker instead read the Bayern and hat signs in the middle of the line and no Pfaltz sign at its start. The blind reading is kept: "[..] umb, Bayern hat [..] den pundt" (gap below). This is the clearest case of a copy-guided transcription seeing what it expected.
-- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not in the cipher.
+- f140v.L06-L07: the copy has "mich verstendigen, wer von fursten in dem bund".
+- f140v.L11: the copy has "Keiser plelt sehr umb Beyern, hat ytz den bundt zuerstrecken". The first reading of the copy ("Pfaltz steet umb ein itz den pund") was wrong, and the first cipher transcription had followed it; the blind readers, who saw Bayern and hat, were right.
+- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not enciphered, but they are on the cipher page: f.140r has "pro secundo", "pro tertio", "pro quarto" and "pro quinto" in clear Latin, on lines L07 (before "Ist Bayern bericht"), L15 (before "So hat"), L19 (before "So[ll]en e.f.g.") and L24 (before "Ist der iung") (seen on scan 0148 for the write-up, 21 Dec 2026). transcription.txt and reading.md hold the cipher signs only and leave these clear words out; the word count is not affected. An earlier version of this note said they were not in the cipher letter.
 - Spelling: the cipher writes "konik", "uorergangne", "eruolgen", "wirdet", "wegk", "wellen", "zu Kayser", "puntnus", "wirtenwergisch", "unterteniger", "niemanz", where the copy has "konig", "vorgangne", "erfolgen", "werde", "weg", "wollen", "zum Kayser", "pundtnus", "wirtembergisch", "underthaniger", "niemants". The reading keeps the cipher's spelling.
 
 clear_copy.txt is a first-pass diplomatic reading by one reader (Claude) with holes marked [?].
@@ -56,25 +57,36 @@ W. Williams then answered 19 questions on the 15 closest calls (two rounds), bli
 
 William L. L. Williams V, 19 December 2026, three rounds (15 + 4 + 17 questions; round 3 with the A/B order shuffled). Agreed with the tie-breaker: f140r.L01 (upright with two bars, h), f140r.L08 (n-arch, d), f140r.L11 Bayern sign (bar with legs meeting under it), f140r.L22 (round body with upstroke, g), f140r.L25 (two bars, h), f140v.L03 (y with hooked foot, ch). Settled by his notes: f140r.L16, a separate backward-c sign (ff) between q and 9; f140v.L10, a B-shaped sign (r) between q and 3; f140r.L14, no extra sign before the crossed oval (the mark is the hooked dash already counted). Round 2: f140v.L09 first sign is the B-shaped r sign ("raten"), not the 6-shaped b. Round 3 changed five signs (tag, warumb, uertrag, gestelt, sollen; see doubts) and confirmed the rest. Could not tell, or matched neither example: f140r.L02 (x-sign, w or k), f140r.L23 (blot between πe and 4), f140r.L27 (looped d), f140r.L19 (z with dash), f140v.L12 (triangle with tall stroke).
 
+## Fuller reading, 21 December 2026
+
+After the merge the two open lines and the marked words were read again on enlargements, against the key sheet and the same signs elsewhere in the letter.
+
+- f140v.L06 ends "uerstendigen, wer uon" and f140v.L11 reads "Kayser plelt ser umb Bayern, hat izt den pundt". Both were read from the signs first; the copy was then read again at these places and has the same words.
+- Changed by sign shape and confirmed by W. Williams in a blind round (eye check 4, 21 Dec 2026; 11 signs, whole line with an arrow, a close-up, two examples, order shuffled, no words named): f140r.L03 E3 (gegen) and Z2 (angesezt), f140r.L27 E3 (seinen), f140r.L28 H1 (khan), f140v.L02 D2 (gedacht), f140v.L10 H1 (zukhomen), f140v.L19 N2 (untertenigklich).
+- He could not tell four: f140r.L08 (Mant[u]a), f140r.L14 (uormal[s]), f140v.L14 (alle[s]) and f140v.L18 (p[itt]e). These keep the earlier sign and stay marked.
+- Changed by shape, not put to a blind check: f140v.L06 (the last fourteen signs), f140v.L11 (the Kayser sign and the i of izt), f140v.L12 (one double-s sign, not two round s) and f140r.L24 (the k-shaped l sign where the word needs u, so "[u]erloren" is now marked).
+- f140r.L04 "pos sein" stands as the key gives it (it had been marked p[esser]).
+- The reader of these enlargements (Claude) knew the text by then, so this pass was not blind.
+
 ## Transcription doubts
 
 - W1 (f140r.L02, "widerumb", the sign after the Sachsen sign 31) - read: W1 (tie-breaker); checked: image, decode, transcription; W. Williams could not tell w from k on the crop; w gives "widerumb", as in the copy.
 - R2 (f140r.L23, "pringen") - read: R2; checked: image, decode, transcription; a blotted sign; W. Williams could not tell; the reading needs r here.
-- G2 (f140r.L27, "seingn") - read: G2; checked: image, decode, transcription; W. Williams: neither the looped e nor the plain d of the examples; the reading marks sein[e]n.
+- E3 (f140r.L27, "seinen") - read: E3; checked: image, decode, transcription; an earlier round left it open; W. Williams (eye check 4): the 3-shaped e.
 - Q2 (f140r.L19, "soqen") - read: Q2; checked: image, decode, transcription; W. Williams: neither the hooked dash (ll) nor the key's z-with-dash; the reading marks So[ll]en.
-- S2 (f140v.L12, "commissari") - read: S2; checked: image, decode, transcription; W. Williams: neither example; the letters around it read.
-- G2 for e (f140r.L03 "gggen") - read: G2; checked: image, decode, transcription; two readers disagreed (G2 / E2); W. Williams (round 3): G2; the reading marks g[e]gen. In f140v.L08 W. Williams saw E3 where the tie-breaker had G2; E3 kept ("gestelt").
+- SS (f140v.L12, "commissari") - read: SS; checked: image, decode, transcription; read before as two round s signs; W. Williams (round 2): neither example.
+- E3 (f140r.L03, "gegen") - read: E3; checked: image, decode, transcription; W. Williams chose G2 in round 3 and E3 in eye check 4, with better-centred examples; E3 kept.
 - FF and Q2 where the copy has ll (f140r.L25 "soffe", f140r.L19 "soqen") - read: FF, Q2; checked: image, decode, transcription; all three are "sollen/solle"; the reading marks [ll]; the third, f140v.L12, is an ɔ with a dash, the key's LL (tie-breaker and W. Williams agree; "sollen" now reads exactly); the r25 sign is a bare ɔ like the ff of "uerhoffe" in the same line (W. Williams, round 3), so the clerk wrote the ff sign for ll there.
-- R2 (f140r.L09 "warumb", f140r.L11 "uertrag") and A4 (f140r.L02 "tag") - read: R2, R2, A4 (W. Williams, round 3); checked: image, decode, transcription; the tie-breaker had read the Wirtenberg sign, E4 and D1 here; W. Williams, blind and with examples of both, chose the r and a signs; his reading is kept and the disagreement recorded.
-- clerk's forms confirmed (f140r.L12, L14, L21, L28; f140v.L02, L12, L14, L15, L18, L19) - read: as transcribed; checked: image, decode, transcription; round 3 confirmed the signs and the copy still differs (clerk's slips or forms the key does not give): f140r.L12 M1 for n (erpiete[n]); f140r.L21 A1 for p ([p]otschaft); f140r.L28 and f140v.L15 L1 for u (N[u]n, mein[u]ng); f140v.L14 N1 for s (alle[s]); f140v.L12 F1 for c, f140v.L18 Q2 for i, f140v.L19 C2 for n (W. Williams: neither or can't tell); f140r.L14 the sign before g (W. Williams: neither the null nor the crossed oval; the tie-breaker: crossed oval, s); f140v.L02 A1 or D2 (can't tell).
-- K2 G1 (f140v.L10, "zukgomen") - read: two signs; checked: image, decode, transcription; the tie-breaker saw two signs (an ω-like double bowl, then a # with a tall upright) where the copy has one letter; the reading marks zu[k]omen.
-- end of f140v.L06 - read: as far as the signs show; checked: image, decode; the line runs into the binding; the tie-breaker could not tell two signs; the reading has [..].
+- R2 (f140r.L09 "warumb", f140r.L11 "uertrag") and A4 (f140r.L02 "tag") - read: R2, R2, A4 (W. Williams, round 3); checked: image, decode, transcription; the tie-breaker had read the Wirtenberg sign, E4 and D1 here; W. Williams, blind and with examples of both, chose the r and a signs; that reading is kept and the disagreement recorded.
+- clerk's forms confirmed (f140r.L12, L14, L21, L28; f140v.L12, L14, L15, L18) - read: as transcribed; checked: image, decode, transcription; round 3 confirmed the signs and the copy still differs (clerk's slips or forms the key does not give): f140r.L12 M1 for n (erpiete[n]); f140r.L21 A1 for p ([p]otschaft); f140r.L28 and f140v.L15 L1 for u (N[u]n, mein[u]ng); f140v.L14 N1 for s (alle[s]); f140v.L12 F1 for c, f140v.L18 Q2 for i (W. Williams: neither or can't tell); f140r.L14 the sign before g (W. Williams: neither the null nor the crossed oval; the tie-breaker: crossed oval, s).
+- K2 H1 (f140v.L10, "zukhomen") - read: two signs, k and h; checked: image, decode, transcription; W. Williams (eye check 4): the h sign.
+- end of f140v.L06 (T1 E1 N1 D1 I2 G2 E3 N1 W2 E1 R2 U4 O1 N1) - read: uerstendigen wer uon; checked: image, decode, transcription; the line runs towards the binding.
+- L1 (f140r.L24, "lerloren") - read: L1; checked: image, decode, transcription; no crossbar seen on the stem; the reading marks [u]erloren.
+- D2 (f140r.L08) and NULL (f140r.L14) - read: as before; checked: image, decode, transcription; W. Williams (eye check 4): can't tell; marked Mant[u]a, uormal[s].
 
 ## Remaining gaps
 
-- f140v.L06 end and f140v.L11 (about 6 words: "uerst[and] [..]", "[..] umb, Bayern hat [..]") - blocker: workable; the signs decode but do not make the copy's words; a closer transcription of the two lines (the binding side of f.140v) and a second reading of the copy at the same place.
-- 22 marked words (single letters the key does not give, mostly one sign each) - blocker: workable; most fall on a few sign pairs (G2/E, FF-Q2/ll, θ/name sign); a check of those signs against every other occurrence could turn several into exact readings.
-- Two signs at the end of f140v.L06 in the binding - blocker: illegible; the scan does not show them; a photograph of the open volume would.
+- 16 marked words, mostly one letter each (anhe[n]gig, erpiete[n], So[ll]en, [p]otschaft, so[ll]e, [u]erloren, N[u]n, furs[t]en, [in], [c]ommissari, alle[s], mein[u]ng, hochs[t]en, p[itt]e, Mant[u]a, uormal[s]) - blocker: workable; most are letters the clerk left out or wrote with another sign, confirmed in four image rounds.
 - clear_copy.txt is a first pass by one reader with holes - blocker: workable; a palaeographer's reading of f.142r-142v.
 
 ## Escalation
@@ -84,24 +96,28 @@ William L. L. Williams V, 19 December 2026, three rounds (15 + 4 + 17 questions;
 - [x] known-keys: the key sheet dated 11 Feb 1532 in the same file; the 1530 "Beyerische Ziffern" of PA 1448 and the PA 1452 sheets were compared by the Gemini agent and are different keys.
 - [x] print: web searches found no edition or calendar of this letter (PRIOR_ART.md); Wille 1882 (Restitution Ulrichs) works from this correspondence and is digitised, but its text was not searched (open avenue).
 - [ ] key-rebuild: one sign added (θ = s); the ll forms and the g-like e are open.
-- [ ] retry: the doubtful signs were retried in two blind image rounds; f140v.L06 and L11 still to retry.
+- [x] retry: the doubtful signs were tried again in four blind image rounds; f140v.L06 and L11 were read again on 21 Dec 2026 and now read.
 
 ## Open avenues
 
-262 of 287 words read exactly (91.3 %), 1,198 of 1,237 letter units (96.8 %). Most of the 25 holes are single letters. Three image rounds checked 41 signs; most of the remaining holes are the clerk's own slips (letters left out where two signs touch: anges[t]elt, anhe[n]gig, furs[t]en, hochs[t]en; a wrong sign written: so[ll]e with the ff sign, [p]otschaft), which no better reading of the ink can remove. What could still move: f140v.L06 and L11 (5 words) with a closer transcription of the binding side and a palaeographer's reading of the copy at the same place; f140r.L14 (the sign before g); and Wille 1882, which may quote the letter.
+274 of 290 words read exactly (94.5 %), 1,226 of 1,238 letter units (99.0 %). The 16 holes are single letters or short pieces; most are the clerk's own slips, which no better reading of the ink can remove. What could still move: f140r.L08 (d or u), f140r.L14 (the sign before g), f140r.L24 (l or u); and Wille 1882, which may quote the letter.
 
 ## Cross-check by Brice Dudout (PR #2804, 21 Dec 2026)
 
-Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. He agrees on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On his points:
+Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. The two agree on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On the points raised:
 
 - s: θ is on the sheet under s (scan 0009, checked). S3 now cites the sheet; the reading does not change.
 - r / i: on the sheet a plain cross stands under i and a cross with a small loop under r. In this letter the cross is r throughout (as the clear copy shows); I3, the i form, is not used in the letter. No change to the reading.
 - auch: he confirms the word sign ‡o as *auch* from its six uses here.
 - w at f140r.L02: the sheet has a plain X for w, which gives weak support to *widerumb*. The doubt stays listed.
-- g[e]gen at f140r.L03: the sheet has a looped ꝺ-shaped sign among the e forms. That fits the *e* the reading supplies. W. Williams's blind eye check chose the round-d (g) sign there, so the transcription and the mark stay as they are.
+- g[e]gen at f140r.L03: he supported the e. The later blind check (eye check 4) agrees, and the word now reads exactly.
 
 ## Credits
 
 - Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026).
 
 William L. L. Williams V directed the work and answered the image questions. Google Gemini (AI Relay) made a blind transcription and searched the neighbouring files. Anthropic Claude made the first transcription, the clear-copy reading, the key table, the tie-breaker and blind passes, the reading, translation, control and this folder. Prior work: research/leads.json lead 1624 (the Eck "chiffrierter Briefwechsel", HStAM 3 Nr. 2550 and 2547) and the catalogue entry 563.
+
+## Review of PR #3018, 21 December 2026
+
+The reviewer (AI agent, for the maintainers; not a person) compared f140v.L06 and L11 with the scan and opened f. 142v of the clear copy: both new readings hold. The end of clear_copy.txt was corrected: the copy closes "geschriben Aus Augspurgk den Acht[en] decembris"; the Latin line "Ex augusta octava Decembris Anno xxxij" stands under the cipher on f. 140v, not in the copy.

@@ -1,0 +1,2 @@
+<!-- f. 250r, lines 1-4, above the seven planetary figures. The joined German is Larry Beck and Sonny Panesar's (editorial-notes.md), from 250r-literal.tsv; conventions as 249r-reading.md. [?un]: the first sign is doubtful, a hole. The seven drawn planetary characters follow; the text continues below them in continuation/reading.md. -->
+[?un] wil ich dir ſchreiben der ſiben planeten karacter, zuo erst den ſaturnum, darnach die andern nach ordnung.

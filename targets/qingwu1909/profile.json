@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "qingwu1909",
- "title": "The Qing Foreign Ministry 午 (Wu) code book, partly recovered from a cipher telegram and its clear copy, and five Shanghai Opium Commission telegrams of 1908-09 (catalogue 7142, 7146, 7147, 7151, 7152): one known from the Ministry's own text, four decoded",
+ "title": "The Qing Foreign Ministry 午 (Wu) code book, partly recovered from a cipher telegram and its clear copy, and five Shanghai Opium Commission telegrams of 1908-09 (catalogue 7142, 7146, 7147, 7151, 7152): one known from the Ministry's own text, four decoded in part, not read",
  "documents": [
   {
    "id": "ffa-wqgjhy-7-item4",
@@ -22,7 +22,7 @@
    "transcription": {
     "by": "llm from images",
     "image_quality": "fair",
-    "notes": "Two blind AI readers (A, B) in full, a third (C) on the disputed groups of 7152; settled where they agree (data/settled_<cat>.tsv). No person checked the images."
+    "notes": "Two blind AI readers (A, B) in full, a third (C) on the disputed groups of 7152; settled where they agree (data/settled_<cat>.tsv). No person checked the images. 20 Dec 2026: further key-blind AI readers read nine disputed groups (four settled, one unsettled); 232 of 247 groups read by collation with item 10 and item 8."
    },
    "read": "read in part",
    "plaintext": {
@@ -195,7 +195,7 @@
    "Claude (Anthropic), AI agents run for Andrew Beling, 9 Dec 2026; independent check by a separate Claude agent the same day"
   ],
   "first_date": "2026-12-09",
-  "last_date": "2026-12-09"
+  "last_date": "2026-12-20"
  },
  "solution": [
   {
@@ -304,22 +304,71 @@
     "other"
    ],
    "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching",
+    "manual reconstruction"
+   ],
+   "what": "7142 collated by hand, group by group, with the Ministry's decryption (item 10) and, for the passages item 10 omits, the taotai's clear telegram (item 8): 232 of 247 body groups read (finish_2026-12-20/collation_7142/). Further key-blind AI readers (D, E) settled four disputed groups; one (231) became unsettled. K5 = 141 codes fixed by the collation (43 new; 1001 務 replaces K3-S 外; 1853 何 held as provisional, its only group read 1853/1553/1653), added to key.tsv as K5-P; it agrees with the contributor's key on all 137 shared codes. The same collation shows 10 of the 41 K4 values of 11 Dec to be wrong: 5 one-place slips at 示俾憑轉達至禱, 5 item-10 characters placed across the passage item 10 omits.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "K5 held-out test, plan and inputs stamped by DigiCert RFC 3161 (20:19:15 GMT) before the run: on 7146, 7147, 7151, 7152 against bigrams of the clear copy of no. 267 and items 128 and 129 (not items 8 or 10), 17 of 88 pairs (0.193) against permuted maximum 0.080 and random-code mean 0.015: pass. After the run, not registered: 13 of 78 without any code K2 held. The 34 untested K4 values, same design (stamped 20:10:40 GMT): 13 pairs, undecided.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "AB-BA page-pair law of the contributor's key, stamped 20:05:27 GMT before the run: nearest K1 neighbour in standard-code order predicts the page pair of 28.9% of 52 K3 codes (shuffled keys max 13.5%), but random pairings of the 100 pages do as well (mean 27.7%, max 34.6%): the mirror pairing is not supported.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Book structure, plants first (rerun after the independent check with K5 in place of K4): pages group characters by radical, but within a page code order carries no usable information (leave-one-out bracketing 10 of 24, median span 68; within-page shuffles 25-50%; order-keeping plant books 89-99%, spans 4-8, at the same data volume with or without 10% digit noise); no global column/row relabelling fits (178, inside the 120-212 range of within-page shuffles; plants recovered, columns exactly). No value inferred from code order.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "transcription",
+   "what": "Item 128 read a second time, blind (589 of 592 characters agree with the first reading); item 129 (Duanfang's clear telegram of 11 Feb 1909) read twice, blind (710 of 848 characters agree as first choices, 767 with alternatives); both collated, with Duanfang's opening speech printed in 申報 of 2 Feb 1909, against 7146, 7147 and 7152: paraphrases sharing short phrases only, no value taken. Reader E also read the 22 unsettled groups of 7146, 7147, 7152 that would decode: 11 settled by two readers, 11 open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "what": "Independent check by a separate AI agent (Claude Opus 5.5): reproduced the collation, K5, the stamped tests and the structure results; found the count script took reader A's reading where readers disagreed and counted three 7142 holes, overstated the K4 errors as one-place slips, and that 1853 rests on a disputed digit. All corrected; shares re-measured: K1 alone 456 (35.3%), K1 and K5 743 of 1,291 (57.6%); 7142 232 of 247.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "K1 from a 午 cipher telegram filed in the same volume (Duanfang's no. 267, item 133, part 06 pp. 29-35) and the Ministry's clear copy of it (item 134, pp. 38-40); K3 from 7142 and the clear telegram it forwards (item 8); K2 inferred from context. The tests use K1 only. 7142's full text is known from the Ministry's 咨 (item 10).",
+  "method_basis": "K1 from a 午 cipher telegram filed in the same volume (Duanfang's no. 267, item 133, part 06 pp. 29-35) and the Ministry's clear copy of it (item 134, pp. 38-40); K3 from 7142 and the clear telegram it forwards (item 8); K2 inferred from context. The first tests use K1 only; K5, the layer fixed by collating 7142 with items 10 and 8, has its own test (finish_2026-12-20). 7142's full text is known from the Ministry's 咨 (item 10).",
   "contribution": [
    "key recovered",
    "transcription",
    "catalogue correction"
   ],
-  "fraction_read": 0.356,
+  "fraction_read": 0.576,
   "fraction_read_method": "measured",
   "fraction_read_unit": "tokens",
-  "fraction_read_source": "K1 codes only (grades A and B, code 1735 excluded) over the 1,291 body groups of the five telegrams; per telegram and per layer in data/fractions.json and NOTES.md",
+  "fraction_read_source": "Settled transcriptions only (groups the readers disagree on count as unread unless settled by a third reader); K1 (frozen, grades A and B, code 1735 excluded) and K5 (codes of 7142 fixed by its collation with the Ministry's decryption, item 10, and item 8; held-out tested; 1853 provisional, excluded) over the 1,291 body groups of the five telegrams: 743 groups; 7142 counted from the collation itself, 232 of 247; finish_2026-12-20/count.json. K1 alone: 456 (0.353)",
   "first_break": true,
   "provenance": "contributed",
   "verification": [
@@ -332,8 +381,14 @@
    {
     "who": "ajbeling",
     "role": "solution",
-    "note": "午 code book partly recovered from telegram no. 267 and its clear copy; two held-out tests; blind transcriptions; five telegrams decoded; 7142 redated to 1908; with AI agents",
+    "note": "午 code book partly recovered from telegram no. 267 and its clear copy; two held-out tests; blind transcriptions; five telegrams decoded; 7142 redated to 1908; with AI agents; 20 Dec 2026: 7142 collated by hand with item 10 and item 8 (232/247), K5 (tested), K4 audit, AB-BA and structure tests",
     "date": "2026-12-09"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the Foreign Ministry's decryption of 7142, quoted in its 咨 to Duanfang of Guangxu 34/7 (item 10), and the clear text of the telegram of the Shanghai taotai Cai Naihuang that 7142 forwards (item 8); 7142 is read by collation with both",
+    "date": "1908-08"
    },
    {
     "who": "fhac",
@@ -350,7 +405,7 @@
    {
     "who": "yao",
     "role": "verification",
-    "note": "with Gemini: a 431-value key with basis, table of 170 group changes, 124 code-order groups, 7152 gap list, repair of the 7142 contradictions and strict counts (issue #2190); held in yao_2026-12-14/ and not merged",
+    "note": "with Gemini: a 431-value key with basis, table of 170 group changes, 124 code-order groups, 7152 gap list, repair of the 7142 contradictions and strict counts (issue #2190); held in yao_2026-12-14/ and not merged; 1001 務 adopted and 1853 何 held provisional 20 Dec 2026; the hand collation of 7142 agrees with his key on all 137 shared codes",
     "date": "2026-12-14"
    },
    {
@@ -362,49 +417,44 @@
   ],
   "gaps": [
    {
-    "item": "unread groups of the five telegrams (47% of 7142 and 53-68% of the others have no K1 code)",
-    "blocker": "open-codes",
-    "detail": "the key is partial; listed per telegram in readings/"
+    "item": "7142: 5 groups with no clear text (5807 before 據; postscript 7386 5142 8104 3109)",
+    "blocker": "no-key-material",
+    "detail": "neither item 8 nor item 10 has them; code order cannot fix a value (tested 20 Dec 2026)"
    },
    {
-    "item": "code 1735 (允?) and the pair 8170 1735 in 7152",
-    "blocker": "open-codes",
-    "detail": "K1 grade B entry that does not fit its contexts"
+    "item": "7142: 2 groups with a faint digit the readers dispute (body 2; body 231, so 1853 何 is provisional); 36 unsettled groups in the other telegrams after a third reading (11 would decode)",
+    "blocker": "needs-physical-access",
+    "detail": "the Commons scan of the edition is the only image found; the First Historical Archives' originals"
    },
    {
-    "item": "49 unsettled groups (7152: 36)",
+    "item": "7142: 3 groups whose code differs from a K1 grade-A code read on no. 267 (嚴, 似, 鈞); one-digit conflicts between K1 and K2",
+    "blocker": "needs-physical-access",
+    "detail": "a better image of no. 267 pp. 29-35 (First Historical Archives of China); no other digitised copy found"
+   },
+   {
+    "item": "7142: 5 groups that are the encoder's slip or differ from the Ministry's decryption (body 27, 134, 144, 237, 214)",
+    "blocker": "no-key-material",
+    "detail": "holes by the repository's rule"
+   },
+   {
+    "item": "7151, 7146, 7147, 7152: 41-56% of groups with no K1 or K5 value",
+    "blocker": "needs-physical-access",
+    "detail": "the Ministry's decryptions are not in the volume (7146 docket: 缺譯件); Foreign Ministry archive (First Historical Archives of China) or the Waiwubu files of the Academia Sinica Institute of Modern History Archives; items 128, 129 and Duanfang's speech collated, not parallel texts"
+   },
+   {
+    "item": "code 1735 (contributor's 司), 6110, 7274",
+    "blocker": "no-key-material",
+    "detail": "code order and sense only"
+   },
+   {
+    "item": "the 34 K4 values untested on 11 Dec",
+    "blocker": "no-key-material",
+    "detail": "tested 20 Dec 2026 against new clear texts: undecided (13 pairs); 10 of the 41 K4 values were alignment errors, superseded by K5"
+   },
+   {
+    "item": "item 129: two blind readings agree on 767 of 848 characters, 81 open",
     "blocker": "illegible",
-    "detail": "data/settled_<cat>.tsv status DIFF"
-   },
-   {
-    "item": "no. 267 pp. 31-35 and the one-digit conflicts between K1 and K2",
-    "blocker": "illegible",
-    "detail": "faint and struck scans; a better image would settle them"
-   },
-   {
-    "item": "whether item 10 (the Ministry's quotation of the decrypted 7142) counts as its decipherment for the read bar: 165 of 247 groups face a settled character of it (item10_k4/, 11 Dec 2026)",
-    "blocker": "workable",
-    "detail": "maintainers' decision; counts unchanged"
-   },
-   {
-    "item": "K4, 41 values from the item-10 alignment (item10_k4/freeze/K4.tsv), not merged into key.tsv",
-    "blocker": "open-codes",
-    "detail": "stamped held-out test passed by its rule (0.310 vs permuted max 0.214), but every hit involves one of 7 values already in K2; the 34 others are untested"
-   },
-   {
-    "item": "item 128, the clear letter of the same day as 7146, not collated with the 7146 decode",
-    "blocker": "open-codes",
-    "detail": "one blind transcription since 11 Dec 2026 (item10_k4/transcription/B_item128.txt), no second reading, not collated"
-   },
-   {
-    "item": "the six values of the contributor's key that differ from key.tsv (1001, 1735, 1853, 6110, 7274; 0123 a variant) and the 43 open groups of 7152 (yao_2026-12-14/)",
-    "blocker": "workable",
-    "detail": "1001 務 and 1853 何 follow from the item 10 collation already here and could be taken after a maintainers' decision; the rest need the scan"
-   },
-   {
-    "item": "the AB-BA page-pair law behind 205 values of the contributor's key, not tested against item 8 for 7142",
-    "blocker": "workable",
-    "detail": "write the scoring rule first, score with a shuffled-key control"
+    "detail": "running hand on the only image; a paraphrase, no value rests on it"
    }
   ],
   "texts": [
@@ -412,79 +462,77 @@
     "doc": "ffa-wqgjhy-7-item4",
     "language": "zh",
     "state": "read in part",
-    "read_share": 0.356,
+    "read_share": 0.939,
     "cipher_words": 247,
-    "holes": 159,
+    "holes": 15,
     "transcription": "data/settled_7142.tsv",
-    "decryption": "readings/T7142_reading.tsv",
+    "decryption": "finish_2026-12-20/collation_7142/collation_manual_7142.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
-    "summary": "Duanfang forwards the Shanghai taotai's report of the Japanese consul's inquiry about an international opium conference and asks whether the Ministry has been notified and will send a high official (14 Aug 1908); the same text is quoted by the Ministry in item 10.",
-    "note": "K1 alone reads 36% (88 of 247 groups); 87 of them agree with the Ministry's text in item 10 (烟/煙, 于/於 as the same), the 88th stands after the signature. With K3 (taken from the forwarded clear telegram) and K2, 75%. The sense rests on items 8 and 10, not on the key alone.",
+    "summary": "Duanfang forwards the Shanghai taotai's report: the Japanese consul asks about an international opium conference, which The Times has reported with a call to forbid morphine imports; Duanfang asks whether the United States has notified the Ministry and what is being prepared (14 Aug 1908).",
+    "note": "232 of 247 groups read by collating the cipher with the Ministry's decryption (item 10) and the taotai's clear text (item 8), 15 holes; 88 of them also come from K1 alone (0.356; 86, or 0.348, in count.json, which leaves out groups 63 and 245, marked settled_further in the collation file). A reading with the decipherment of the time.",
     "reading_review": {
      "grade": "B",
-     "by": "Claude (AI agent) for Daniel Bourdeau, maintainer review (round 31), not the author of the reading",
-     "reader_kind": "model",
-     "independent": true,
-     "date": "2026-12-09",
-     "note": "Read the 7142 section of reading.md and translation.md: with all layers the text builds the sentences of the Shanghai taotai's telegram that Duanfang forwards (the Japanese consul's letter, the conference called by the United States, what the Ministry has arranged) and Duanfang's closing request, which matches the Ministry's quotation in item 10. Grade B: only 88 of 247 groups come from the tested key K1; most of the sentence frame rests on K3, taken from the clear text itself, and on probable K2 values, with many holes. Scans not seen."
+     "by": "PR review of #2918 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Replaces the review of 9 Dec, written for an earlier text. 232 of 247 groups read (0.939), 15 holes, each with its blocker. The text comes from collating the cipher with the Ministry's decryption (item 10) and the taotai's clear text (item 8); only 88 groups also come from K1 alone. Coherent Chinese, and the translation follows it. Scripts rerun with identical output. Groups 0-60 were compared with the Commons scan in the previous review; the rest was not. Just under the 95% bar, so read in part."
     }
    },
    {
     "doc": "ffa-wqgjhy-7-item109",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.398,
+    "read_share": 0.563,
     "cipher_words": 103,
-    "holes": 62,
+    "holes": 45,
     "transcription": "data/settled_7151.tsv",
-    "decryption": "readings/T7151_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7151_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on the American delegates, the commission and a report to the American government; closes 玉麟 (Liu Yulin).",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 58 of 103 groups (K1 alone 41); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item127",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.469,
+    "read_share": 0.575,
     "cipher_words": 113,
-    "holes": 60,
+    "holes": 48,
     "transcription": "data/settled_7146.tsv",
-    "decryption": "readings/T7146_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7146_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on shortening the opium phase-out, foreign opium imports and a monopoly; closes 麟.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 65 of 113 groups (K1 alone 52); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item130",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.414,
+    "read_share": 0.586,
     "cipher_words": 162,
-    "holes": 95,
+    "holes": 67,
     "transcription": "data/settled_7147.tsv",
-    "decryption": "readings/T7147_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7147_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments seeking instructions on Duanfang's monopoly proposal; closes 麟.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 95 of 162 groups (K1 alone 67); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    },
    {
     "doc": "ffa-wqgjhy-7-item135",
     "language": "zh",
     "state": "decoded, not read",
-    "read_share": 0.317,
+    "read_share": 0.44,
     "cipher_words": 666,
-    "holes": 455,
+    "holes": 373,
     "transcription": "data/settled_7152.tsv",
-    "decryption": "readings/T7152_reading.tsv",
+    "decryption": "finish_2026-12-20/decode/T7152_text.tsv",
     "reading": "reading.md",
     "translation": "translation.md",
     "summary": "Decoded fragments on a monopoly (專賣), reducing foreign opium imports, British doubts and an edict on cultivation; closes 方.",
-    "note": "Decoded with K1 (frozen), K3 and K2; the decoded phrases fit the edition's caption, but too many groups are unread for a reading."
+    "note": "Decoded with K1 (frozen) and K5, 293 of 666 groups (K1 alone 210); K2 characters are shown in the text but not counted. The decoded phrases fit the edition's caption, but too many groups are unread for a reading."
    }
   ],
   "key_file": "key.tsv",

@@ -137,7 +137,22 @@
   {"kind": "verification", "date": "2026-11-14", "technique": ["key matching", "other"], "what": "Project check of PR #565 (Brice Dudout): his independent decoder re-run (22 lines identical to decryption_9926.txt, 65 code tokens, 1 hole). CEHM scan p. 2 (CDLIV.1a.1883.38.9926.0002) compared with L01-L07: 41 words, all as transcribed (L04 curadela under the pencil docket). Strict word count re-done by own script: holes {+de} x2, {+aquí}, {+empréstito}, {+en}, {-te se}, [?depositen]; the recorded 0.933 stands (read in part). research/reading_audit/v10_relabel.measure gives 0.990 because v2_score.holes does not count {+x}/{-x} markers as holes: v10_relabel.py --apply must not be run on this target (tooling note, not fixed here).", "result": "worked"},
   {"kind": "literature search", "date": "2026-12-20", "what": "Issue #2942 (Vincent Johansson, OrjanLax345, with AI assistance; files at his commit 834a21c, MIT): contemporary TRADUCCION/COPIA leaves found one number away from the five Camacho telegrams of Oct-Dec 1900 (CEHM-Carso CDLIV.2a.1900.8.17324, 17326, 17334, 17337, 17343; translations 17323+17325, 17327, 17333, 17338, 17342), catalogue 10759-10763, vetted open on 13 Dec 2026 with no translation seen.", "result": "worked"},
   {"kind": "sibling key", "date": "2026-12-20", "technique": ["key matching"], "what": "Issue #2942: the Aug 1899 key of this folder tested on the 1900 telegrams by the contributor: 20 of 20 forms match (26 occurrences, 0 contradictions), two flagged near-misses (coseme/coseo, roncha/ronco); code table extended from 90 to 185 entries from the aligned translations; replay 119/119 coded units. Not rerun here (his repository only).", "result": "worked"},
-  {"kind": "verification", "date": "2026-12-21", "technique": ["plaintext matching", "key matching"], "what": "Review round 19 (issue #2942, AI agent review): 17326/17327 and 17343 p. 1/17342 opened on the CEHM viewer and aligned word for word, including the pencilled ^Empréstito after contrato and crédito over dosel; the 1899 values he uses found in key_frozen.tsv and key.tsv. Other three pairs, the replay and the 185-entry table not checked; files not yet taken into camacho1900/, so no 1900 document or reading is counted in this profile.", "result": "partial"}
+  {"kind": "verification", "date": "2026-12-21", "technique": ["plaintext matching", "key matching"], "what": "Review round 19 (issue #2942, AI agent review): 17326/17327 and 17343 p. 1/17342 opened on the CEHM viewer and aligned word for word, including the pencilled ^Empréstito after contrato and crédito over dosel; the 1899 values he uses found in key_frozen.tsv and key.tsv. Other three pairs, the replay and the 185-entry table not checked; files not yet taken into camacho1900/, so no 1900 document or reading is counted in this profile.", "result": "partial"},
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Issue #2976 (Vincent Johansson): the 1899 tables tested on four press copies of Aug 1893 and Nov 1895 (catalogue 10820, 10823-10825). Review round 21 compared the texts with the CEHM images and recounted: 5 word types, 6 occurrences, match exactly. Same code probable for 1893, not shown for 1895; decoded in part, not read. Data in copiadores1893/.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3041, AI agent review): the 185-entry table of 1899-1900 taken in as camacho1900/, 183 entries with a definite value, 16 of the 54 words of key.tsv in it; imprimen = hablan seen on 17333. The five transcriptions of issue #2942 and their replay copied from the contributor's commit 834a21c (MIT): 119 of 119 coded units, 26 of 26 occurrences of 1899 words, 117 of 120 coded units with a definite value. The table was made from the same alignments, so the replay tests consistency only. 17334: the open word is cassowary, probably Desde entonces (put to the contributor). Copiadores 1893: seven of about 65 words with a value. The 1900 telegrams are not counted in this profile.",
+   "result": "partial"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -183,8 +198,15 @@
    {"who": "johansson", "role": "solution", "note": "1900 telegrams of Camacho (catalogue 10759-10763): contemporary translations located, 1899 key tested on them, code table extended to 185 entries, replay; issue #2942, with AI assistance", "date": "2026-12-20", "source": "https://github.com/dbourdeau/cyphersolver/issues/2942"},
    {"who": "johansson", "role": "transcription", "note": "the five 1900 telegrams, six translations and two replies (his commit 834a21c, MIT)", "date": "2026-12-20", "source": "https://github.com/dbourdeau/cyphersolver/issues/2942"},
    {"who": "contemporary", "role": "key or decipherment used", "note": "the 1900 translations of the Camacho telegrams", "date": "1900", "source": "CEHM-Carso, CDLIV.2a.1900.8.17323, 17325, 17327, 17333, 17338, 17342"},
-   {"who": "bourdeau", "role": "new cipher", "note": "catalogue 10759-10763 (vetting of 13 Dec 2026, with Codex)", "date": "2026-12-13"}
-  ],
+   {"who": "bourdeau", "role": "new cipher", "note": "catalogue 10759-10763 (vetting of 13 Dec 2026, with Codex)", "date": "2026-12-13"},
+  {
+   "who": "johansson",
+   "role": "transcription",
+   "note": "four press copies of 1893 and 1895 (catalogue 10820, 10823-10825) and the match with the 1899 tables",
+   "date": "2026-12-21",
+   "source": "https://github.com/dbourdeau/cyphersolver/issues/2976"
+  }
+ ],
   "texts": [
    {
     "doc": "9926",

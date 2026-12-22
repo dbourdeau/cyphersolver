@@ -92,3 +92,66 @@ Status: in progress. **Decoded, not read** (class "not read"; method: read with 
 - DECODE (de-crypt.org; Beáta Megyesi and the DECODE team), which photographed Albertoni 97 and published it as records 2853 and 9678-10169.
 - Mazzatinti (1887) and the repository's catalogue 1321 (vetting of 4 Nov 2026), which located and described the letter.
 - Andrew Beling (ajbeling), with AI agents (Claude Opus 5.5): pairing, transcriptions, frozen test, decode and partial reading.
+
+## 21 Dec 2026 update (v4 refinements, full-resolution visual checks, and ff. 131-133 check)
+Work by Jakub Frąckiewicz (`kubafracek`) with Gemini Helium High (orchestrated by Gemini Neon). All prior files and `ajbeling`'s
+DigiCert-stamped frozen verification protocol (`verification/freeze/`) remain untouched; new material lives under `verification/v4/`,
+`decryption_f348_v4.txt`, `reading_f348_v4.txt`, `f348_en_v4.md`, and `WORKLOG.md`.
+
+### Negative check: BnF italien 1591 ff. 131-135
+- Gallica `btv1b100373919` views 136-143 (`ff. 131-135`, including the 1465 key sheets on ff. 131-133) were inspected visually.
+  All five are **different keys** and do not apply to Bianco's f. 348r-v letter:
+  - f. 131 (`view 138`) & f. 132 (`view 139`): `adi xx augti 1465. Zifra cum quodam amico` (clean copy on f. 132).
+  - f. 133 (`view 140`): distinct key with grid nomenclator.
+  - f. 134 (`view 141`): `Cum Cristoforo Sagramoro`.
+  - f. 135 (`view 142`): `cu Nicolao de Secco Regio secretario`.
+
+### Full-resolution Gallica visual checks and `key_v4.tsv`
+Re-inspected 2x-3x zoomed crops from full-resolution Gallica IIIF scans of `btv1b100373919`:
+- `f. 348r` (view 358, 3869x2724): https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100373919/f358/full/max/0/default.jpg
+- `f. 348v` (view 359, 3877x2716): https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100373919/f359/full/max/0/default.jpg
+- Reuse terms: Bibliothèque nationale de France / Gallica public-domain heritage scans (non-commercial research and educational reuse;
+  no large scans committed to this repository).
+
+Nine key updates (three of them resting on one place, provisional) added in `verification/v4/key_v4.tsv` (building on `verification/v3/key_v3.tsv`, replayed
+deterministically by `verification/v4/decode_v4.py` -> `decryption_f348_v4.txt`):
+1. `n {dot-dash}` = `l` (all 16 fuzzy tail matches resolved).
+2. `r 4` = `in` (3/3: `intervenga`, `sinistra`, `principe`).
+3. `a' 4` = `as` (replaces `ap`: `cosa sinistra`, `casa sua` x2, `passa`, `astar`; +0.0078 on frozen `lex_italian.txt`).
+4. `t' 4` = `un` (replaces `uq`: `una difficulta`, `uno trato` x2).
+5. `c' t` = `im` (replaces `il`: `imediate`, `matrimonio`; consistent with `key_B.tsv` noting `c" t?|c' t` for `im`; +0.0098).
+6. `e_` = `et` (`R04_3` `getare`, `V06_1` `aptar etanto`; +0.0038; note `V06_1` visually shows `e^_` with both bars, which leaves
+   `e_` itself in one place, `R04_3`: **provisional**).
+7. `c~` = `od` (`tutode`, `inlo`, `essoduca`, `daegsoda`; +0.0090).
+8. `x' t` = `od` (`R01_2` `iodubito`; +0.0039). **One place, provisional.**
+9. `e t {div}` = `ll` (`V01_2` `quella`). **One place, provisional.**
+
+### Measured on the same letter the values were fitted to (not an independent test)
+The v4 values were chosen from this letter's own words and measured on this letter: the rise shows a better fit, not an independent
+confirmation (review of PR #2992, 21 Dec 2026). Strict share, with corrected words as holes: 116 of 247 words, 47.0%.
+
+| Version | Fixed frozen `lex_italian.txt` cov. | Unparsed holes | Fuzzy matches | `_check_reading.py` clean_share (hole_rate) |
+|---|---|---|---|---|
+| `key_settled` (frozen, 12 Dec) | 0.2141 | 26 | 36 | 0.429 (0.162) |
+| `key_v3` (ajbeling, 12 Dec) | 0.2772 | 23 | 21 | 0.607 (0.116) |
+| `key_v4` (this update, 21 Dec) | **0.3198** | **13** | **0** | **0.724** (0.068; `coverage=0.801`) |
+
+`reading_f348_v4.txt` word count: 116 plain (frozen key, 47.0%) + 87 `~` (`v3`/`v4` recurring corrections or visual re-read) + 44 `?`
+(unresolved holes / single-occurrence signs / one-off emendations) = 247 cipher words (**203/247 = 82.2%** with `v3+v4` corrections).
+
+## Transcription doubts
+- `V06_1`: transcribed `e_` in `transcription_f348.txt`; full-res crop `btv1b100373919` view 359 clearly shows both overbar and underbar (`e^_` = `et`).
+- `R05_1`: `x^,` in `adf<x^,>o` shows `x^` (`oc`) with a dot/smudge, consistent with `ad foco et fiama`.
+- `R12_2`: `x~?` in `arogagnano` matches `x"` (`om`) in `R02_2`'s `romagnano`.
+- `V05_1`: `c 4` in `figlia` (`afinl*ia`) resembles a straight upright `t` (`c t` = `ig`), consistent with `figlia`, `ligare` (`V03_2`), and `consilio` (`R05_3`).
+- `V05_2`: `. o', .` shows a clear dot below and flanking dots; any dot above is faint/uncertain. Kept `re ferdinando` from `key_B.tsv` and context.
+- `R06_2` and `V05_1`: `o/` (diagonal-slashed `o`) is visually unmistakable on both leaves (`dux Venetorum` in `key_B.tsv`). Historical caution: in June 1466 Doge Cristoforo Moro had no known unmarried daughter under six years old (`non passa sex anni`), so the nomenclator assignment of `o/` should be re-checked on a high-resolution image of Cremona ms. Albertoni 97 f. 150v (not altered in the decode).
+- `x',` reads as both `ol` (`foliberata`, `volentieri`, `sola`, `picola`) and `ot` (`potinano`, `tempo`, `uno trato`, `potentie`, `tanto`); dot position vs tail dot cannot be reliably separated in `transcription_f348.txt` and remains noted rather than split post hoc.
+- `a'` similarly reads as `ag` (`romagnano` x2) and `al` (`deliberarono`, `altro`, `la hora`, `la vostra`, `altra`, `liberatione`, `al principe`).
+- **Remaining opaque passage:** `R05_1-2` (`ogiisvaboga iaagtrodiso`) and the single-occurrence signs `e,` (2), `m~/` (1), `n,` (1), `x^,` (1), `{div}` (2), `a^'` (1), `c',` (5).
+
+## Prior art status
+- Checked: `targets/bianco1466` (this repository), `catalogue 1321`, Gallica `btv1b100373919` ff. 131-135 & f. 348r-v, local `HistoricalCiphers` archive (no Albertoni 97 f. 150v or Cerioni 1970 II copy).
+- Still unchecked (physical/login blockers): Ilardi, *Dispatches* III (1981), Mandrot IV (1923), Cerioni 1970 II, and higher-resolution image of Cremona ms. Albertoni 97 f. 150v (DECODE R2853/R10067).
+
+Status remains honestly **`decoded, not read`** (`class: "not read"`) pending a higher-resolution key image and prior-art verification.

@@ -1,0 +1,100 @@
+sign	value	source	cremona_1460	kv1_1464	notes
+# Merged sign table for f. 392 replay (kuba_f392_2112/decode.py).
+# Sources:
+#   both     = Cremona Albertoni 97 f. 101v (../cremona_key_f101v.md) and ../key_full_v1.json agree
+#   cremona  = Cremona Albertoni 97 f. 101v (value preferred where kv1 is noisy/partial)
+#   kv1      = ../key_full_v1.json top value (where Cremona is silent or lumps shapes)
+#   resolved = Cremona vs kv1 conflict resolved directly from f. 392 / 283r-284r context
+#   unresolved = absent from both sources or not yet safely assigned
+-o	c	both	c	c	
+-δ^o	?	unresolved		(none)	absent from 283r-284r and cremona_key_f101v.md
+-δ^u	?	unresolved		(none)	absent from 283r-284r and cremona_key_f101v.md
+1	am	both	am	am	
+2	ac	both	ac	ac	in 392.13 possibly co/o (cosamedes[ima])
+4	ab	cremona	ab	b	cremona gives ab; kv1 top is b (392.07 habia)
+4'	?	unresolved		(none)	absent from 283r-284r
+4^	us	kv1	lambda-form	us	cremona differs (lambda-form); kv1 weight 1
+4^a	ec	cremona	ec	c	confirmed in 392.05 effecto, 392.07 electione, 392.10 [s/d]ecreto
+4a	et	both	et	et	
+4δ	ev	both	eu	ev	eu/ev same Renaissance spelling
+4e	es	both	es	es	
+4f	uc	tentative		iav	only 1x in c283; 392.01 gives al d[uc]a de amalf[i]
+4l	at	both	at	at	
+4ll	ep	both	ep	ep	
+4o	ar	both	ar	ar	
+4p	?	unresolved		(none)	absent from key_full_v1.json; line end 392.06
+4π	er	both	er	er	
+7	af	both	af	af	
+8	al	both	al	al	
+9	g	kv1		gua/g	392.06 g[r]a[n]de
+^	un	both	un	un	
+a	u	both	u	u	in 392.13 possibly c
+ap	v	both	v	v	also u in kv1 (weight 14 vs 32)
+ar	en	resolved	ug	en	kv1 weight 43; confirmed on f. 392 in -atamente / onestamente
+cs	uc	kv1		uc	cremona acs=ub; 392.04 restitucione
+ct	?	unresolved		(none)	absent from 283r-284r
+δ	id	resolved	ib	id	kv1 weight 8; confirmed on f. 392 in 392.06 desiderio
+δ'	ov	kv1		ov	only 3x in c283 (ov/on/i)
+δ-	of	kv1		of	392.09 soferai
+δ^o	om	kv1		om	392.06 [d]omande
+δ^u	on	both	on	on	confirmed by Dudout plate 2511 at 392.07 #10 and 392.09 #14
+δa	oc	both	oc	oc	392.11 poco
+δf	qu	kv1		qu	only 2x in c283 (qu/is)
+δll	os	both	os	os	392.11 es t os at e / vostri
+δo	it	both	it	it	392.04 restitucione
+δπ	in	both	in	in	
+δr	il	both	il	il	kv1 splits l (3) / il (3)
+δt	ig	both	ig	ig	
+δu	os	both	os	os	392.13 [op]inione suggests op variant
+δ~	or	kv1		or/ot/o	lumped label in c392 (15 or / 10 ot / 2 o); split from δ^u at 392.07 #10 and 392.09 #14 (Dudout plate 2511)
+đ	l	kv1		l	1x in c283; 392.06 gli, 392.07 como la
+E	como	both	como	como	392.07 como la electione
+f	?	unresolved		(none)	absent from 283r-284r (392.07 #18: de questo f oo habia)
+ff	v	kv1		v	only 5x in c283 (v/us/i)
+fo	?	unresolved		_/re/g	only 3x in c283, flat distribution
+go	?	unresolved		(none)	absent from 283r-284r
+h	qu	kv1		qu/non	splits qu (22) vs non (12); h' = non on cremona
+hr	ll	both	ll	ell	392.13 quella
+L	qua	both	qua	qu	
+L^	?	unresolved		(none)	392.10 #14 (L^?): L with caret (Dudout plate 2511)
+L^?	?	unresolved		(none)	alias of L^ (392.10 #14)
+L^a	la Maesta sua	resolved	la Ex.tia sua	sua	15x in the full letter (c_full_aligned.txt) vs 14 maestasua in t281_full (updated from 1460 Ex.tia)
+L^u	la S.V.	both	la S.V.	lasv	12x in the full letter (c_full_aligned.txt) vs 12 lasv in t281_full
+Lo	?	unresolved		(none)	absent from 283r-284r
+Lo~	?	unresolved		(none)	absent from 283r-284r
+Lt	qual	kv1		qual	2x qual in c283; 392.05 quali
+o	a	both	a	a	
+o-	i	kv1		i/a/e	lumped label in c392 (85/15/5)
+o7	e	both	e	e	
+ol	g	both	g	g	
+oπ	g	both	g	g	
+op	a	both	a	a	
+o~	e	kv1		e/i/n	lumped label in c392 (28/18/16)
+o~^u	?	unresolved		(none)	absent from key_full_v1.json (392.13 #14)
+o^u	e	kv1		e	
+ot	d	both	d	d	
+oto	o	both	o	o	
+oo	o	kv1		o	common o-compound
+p	t	kv1		t/r/p	severely lumped label in c392 (51 t / 51 r / 35 p)
+p-	r	tentative		za/z	only 3x in c283; 392.11 gives vost[r]i
+p^c	s	both	s	s	392.11 sono
+p7	s	both	s	s	392.11 sono (es t os at e)
+pπ	?	unresolved		(none)	absent from 283r-284r
+pz	t	both	t	t/s	lumped with s in kv1 (56 t / 49 s)
+q	ed	both	ed	ed/an/e	severely lumped label in c392 (31 ed / 23 an / 17 e)
+q-	e	kv1		e	only 5x in c283
+q-^a	?	unresolved		(none)	absent from 283r-284r (392.02 #15)
+q^a	eb	both	eb	eb	
+q^c	ef	kv1		ef	392.05 effecto
+q^u	el	both	el	el	
+q~	el	kv1		el/ap	392.07 electione
+qa	et	both	et	et	
+r	r	kv1		r	
+r^a	?	unresolved		(none)	absent from 283r-284r (392.05 #11)
+t	che	both	che	che	confirmed in 9/9 places on f. 392
+to	i	both	i	i	
+xδ	ic	both	ic	ic	
+xo	d	kv1		d/s	only 5x in c283
+y	t	kv1		t	kv1 weight 10
+z	ad	both	ad	ad	
+[blot]	[blot]	unresolved		(none)	ink blot hiding sign at 392.07 #25

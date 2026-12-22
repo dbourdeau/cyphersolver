@@ -71,3 +71,10 @@ c67c0a1bd6d152aa54b1c9370a18f2794fcd657931523d107b72938823f7ddb0  18840227-E.jpg
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Additional Table 42b / 42bis sibling notices (`comparisons/`)
+
+Eleven new notices not previously listed in `comparisons/README.md` are archived under `comparisons/{7231,7232,7233,7235,7242,7248,7252,7253,7254,7255,7257}/` (each with a visual transcription, the literal key output, a reading, a translation, and the crop SHA-256 in `sources.tsv`; crops not redistributed). Contributed by Feng-Yi (Hamilton) Wang (agp1p7), PR #2956. They are comparisons only, outside the reading claim and the word totals:
+
+- `#7231` (crop SHA-256 `a7c07d7d0ee48081…`), `#7232` (crop SHA-256 `4cb8af843c78031b…`), `#7233` (crop SHA-256 `2a0cd9774bf794d0…`), `#7235` (crop SHA-256 `694d894979f26886…`), `#7242` (crop SHA-256 `38fea3c806cee8af…`), `#7248` (crop SHA-256 `444a869704ab11c4…`), `#7252` (crop SHA-256 `c6bbac5cb1be81f0…`), `#7253` (crop SHA-256 `71e5418730c48a9c…`), `#7254` (crop SHA-256 `a1cedeb3869777fb…`), `#7255` (crop SHA-256 `b3574bed9535f0e3…`), `#7257` (crop SHA-256 `75e0c287affdce78…`).
+- **Prior art & credits**: All eleven notices were previously read by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md`; the `s = q` value comes from Reinhard's `42bis-q` table) and appear in Daniel Navarro Leiva's `Dani-Navarr0/Ciphers` (*1881–1887 one writer* family). Both are credited in each notice's `reading.md`. The raw key outputs agree with Reinhard's lines, apart from single signs in `7231` (*cxmp*, Reinhard *cbmp*) and `7248` (*det*, *tacrif*; Reinhard *des*, *sacrif*); expansions beyond the key output are in square brackets. The `s = q` sign occurs in `7233` (*dès q*), `7252` (*tranq*, *conquêtes*) and `7254` (*que*).

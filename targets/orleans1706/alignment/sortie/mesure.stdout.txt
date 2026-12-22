@@ -1,0 +1,61 @@
+{
+ "time_utc": "2026-12-21T11:47:15Z",
+ "params": {
+  "alpha": 0.2,
+  "beta": 2.0,
+  "sweeps": 25,
+  "nseeds": 30,
+  "minsup": 1,
+  "best_seed": 8,
+  "train_logscore": -1130.8112395411538
+ },
+ "n_tokens_test": 59,
+ "n_jokers_test": 5,
+ "n_nonjoker_test": 54,
+ "n_covered": 33,
+ "lex_size": 98,
+ "C": 0.559322033898305,
+ "M_reel": 0.4375,
+ "letters_good": 28,
+ "letters_pred": 64,
+ "per_line": {
+  "13": {
+   "good": 14,
+   "pred": 21,
+   "covered": 11,
+   "nonjoker": 13
+  },
+  "14": {
+   "good": 4,
+   "pred": 13,
+   "covered": 8,
+   "nonjoker": 14
+  },
+  "15": {
+   "good": 5,
+   "pred": 11,
+   "covered": 5,
+   "nonjoker": 13
+  },
+  "16": {
+   "good": 5,
+   "pred": 19,
+   "covered": 9,
+   "nonjoker": 14
+  }
+ },
+ "perm": {
+  "max": 0.19696969696969696,
+  "mean": 0.08676741792750091,
+  "p95": 0.1527777777777778
+ },
+ "shift": {
+  "max": 0.18333333333333332,
+  "mean": 0.10115392618818185
+ },
+ "max_all": 0.19696969696969696,
+ "n_witness_ge_real": 0,
+ "criterion_initial": {
+  "ok": false
+ }
+}

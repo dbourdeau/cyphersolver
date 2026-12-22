@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "calvelli1538",
+  "title": "Luzio Calvelli to Gaspare Masolini, chancellor of Prato, 24 December 1538 (ASF MdP 335, c. 570r, catalogue 2336)",
+  "documents": [
+    {
+      "id": "MdP 335 c. 570r",
+      "read": "not read",
+      "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 335, c. 570r",
+      "date": "24 Dec 1538",
+      "year": 1538,
+      "country": "Italy",
+      "language": "it",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": []
+      },
+      "length": {
+        "tokens": 178,
+        "unit": "symbols"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "image",
+        "notes": "Transcribed from 2000 px public IIIF scan (PAD id=475959&ua=377)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "16th-century Italian homophonic figure cipher (1-2 digit numbers plus slashed 35/ and superscripted 3^5, 2^3, 8^2), no word breaks; 19 provisional mappings (164/178 tokens = 92.1%), 11 rare/hapax tokens unmapped.",
+    "symbol_kind": "digits and symbols",
+    "distinct_symbols": 30,
+    "diacritics": {
+      "used": true,
+      "note": "Superscript figures 5, 3, 2 on 3^5, 2^3, 8^2 and diagonal slash through 35/."
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "catalogue.json entry 2336 (vetted 6 Nov 2026); DECODE, Tomokiyo, and Lasry show no published reading."
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "tools": [
+      "C++17 simulated annealing solver (boundary-aware Italian 4-gram model from lang/lexicons/it.json.gz)",
+      "Python (replay.py, control.py)"
+    ],
+    "models": [
+      "Gemini (AI assistance for visual transcription, cryptanalysis, and packaging)"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "technique": [
+        "other"
+      ],
+      "what": "Downloaded full 2000 px IIIF scan of ASF MdP 335, c. 570r (id=475959&ua=377).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Transcribed 7 cipher lines (178 tokens, 30 distinct signs including 35/, 3^5, 2^3, 8^2).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ],
+      "what": "Built boundary-aware 16th-century Italian 4-gram model from repo/lang/lexicons/it.json.gz and ran multi-threaded C++17 frequency-regularized simulated annealing.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Tried to match 'col capitano sornelio di camerino' to a person in Dall'Aglio (2015); no page found, dropped.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "control",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "5,000 shuffled-key trials in control.py (z=+8.61, 0 exceedances, p=0.0002, verdict pass).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Review round 21 (PR #2797, AI agent review): reran overfit_test.py (178 figures, 30 symbols, 20 shuffles, z 7.17) and the replay (178/178); corrected the counts and the conclusion drawn from the test. The ASF scan could not be opened, so the transcription was not checked against the image.",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "none",
+    "method": "not solved",
+    "fraction_read": 0.0,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "0 words established; the key output is provisional and does not yet read as sentences.",
+    "verification": [
+      "matched control",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-19",
+        "note": "Diplomatic transcription of 7 cipher lines (178 tokens) from ASF MdP 335, c. 570r with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 2336."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "MdP 335 c. 570r",
+        "label": "cipher lines L1-L7",
+        "state": "decoded, not read",
+        "language": "it",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "summary": "Provisional key output, not a reading: 19 homophonic mappings give fragments such as 'noue di nocte', 'col capitano sornelio di camerino', 'in sua compiania da rima' and 'murano doue concoron'. Eleven rare/hapax tokens (14/178 tokens) remain unmapped.",
+        "cipher_words": 32,
+        "holes": 32,
+        "read_share": 0.0
+      }
+    ],
+    "gaps": [
+      {
+        "item": "178-figure cipher passage (30 distinct symbols)",
+        "blocker": "no-key-material",
+        "detail": "The real order scores well above shuffled streams (z 7.17), so the figures carry language; the key is provisional because the lines do not yet read as sentences. Needs a second letter in the same key or the archival key."
+      }
+    ],
+    "first_break": false,
+    "method_basis": "A provisional key was fitted to the ciphertext alone. The real order scores well above shuffled streams (overfit_test.py: 178 figures, 30 symbols, 20 shuffles, z 7.17), so the figures carry language; the key is provisional because the lines do not yet read as sentences. Attempted, open / not solved.",
+    "contribution": [
+      "transcription"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Earlier work
 
-The letter has its own contemporary decipherment: a clear copy in another hand, filed in the same volume (HStAM Best. 3 Nr. 1450, ff. 142r–142v), and the key sheet it was written with is in the same file (scans 0006–0010, dated 11 February 1532). This folder transcribes the cipher, checks the key sheet against the cipher and the copy, adds the one sign the sheet lacks, and reads the letter with the key. No modern reading of this cipher was found.
+The letter has its own contemporary decipherment: a clear copy in another hand, filed in the same volume (HStAM Best. 3 Nr. 1450, ff. 142r–142v), and the key sheet it was written with is in the same file (scans 0006–0010, dated 11 February 1532). This folder transcribes the cipher, checks the key sheet against the cipher and the copy, and reads the letter with the key. No modern reading of this cipher was found.
 
 | Source | Searched (19 December 2026) | Result |
 |---|---|---|

@@ -4,6 +4,7 @@
 #  K2-I: inferred from repeated contexts in the five telegrams after the K1 test; probable only.
 # The book is a re-ordered telegraph code book; codes are not a shift of the public standard code.
 # Departures from frozen/K1_wu_key.tsv are marked DEPARTS in the evidence column (one: 5880).
+#  K5-P: from 7142 collated by hand with item 10 (the Ministry's decryption of the time) and item 8; values not already in K1/K3/K2. Passed a stamped held-out test on 7146, 7147, 7151 and 7152 (finish_2026-12-20/tests/). One K3-S entry corrected (1001); 1853 何 is K5-provisional (one faint group, readers disagree) and not counted.
 code	character	layer	evidence
 0074	徽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0116	再	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 2
@@ -17,6 +18,8 @@ code	character	layer	evidence
 0182	南	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
 0199	協	K3-S	7142 aligned with the taotai telegram (item 8)
 0200	倘	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0209	俾	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
+0259	備	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 0272	尚	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0277	偕	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0290	俱	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -31,11 +34,13 @@ code	character	layer	evidence
 0423	拔	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0444	有	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 0454	律	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0465	復	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 2 places (finish_2026-12-20/collation_7142/)
 0471	得	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0472	後	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0632/B
 0473	從	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 0480	雖	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0560	淨	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+0575	據	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 0604	若	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0623	擬	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0624	毅	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -48,6 +53,7 @@ code	character	layer	evidence
 0692	為	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 3
 0711	起	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 0712	江	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 3
+0718	泰	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 0726	機	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 0769	浙	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 0771	入	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
@@ -55,9 +61,10 @@ code	character	layer	evidence
 0849	息	K3-S	7142 aligned with the taotai telegram (item 8)
 0884	地	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 0891	惟	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
-1001	外	K3-S	7142 aligned with the taotai telegram (item 8)
+1001	務	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/); replaces K3-S 外 (item 8 has 外部 here, item 10 外務部; the cipher has three groups 6153 1001 4379)
 1010	亦	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
 1039	深	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1040	及	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1041	又	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1766/B
 1052	受	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1066	五	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -73,6 +80,7 @@ code	character	layer	evidence
 1224	滌	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1280	數	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1305	敢	K3-S	7142 aligned with the taotai telegram (item 8)
+1315	照	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1331	烟	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1335	烈	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1336	荷	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -108,9 +116,11 @@ code	character	layer	evidence
 1807	似	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
 1826	來	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 1835	使	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1826/C
+1841	作	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1846	任	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
-1853	蒞	K3-S	7142 aligned with the taotai telegram (item 8)
+1853	何	K5-provisional	PROVISIONAL, not counted: Duanfang's closing in 7142 (body 231), item 10 作何預備; one faint group that three readers read 1853, 1553 and 1653 (finish_2026-12-20/collation_7142/SETTLEMENT_7142.tsv); replaces K3-S 蒞, which item 8 cannot give (Duanfang's closing is not in item 8)
 1854	償	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+1865	代	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 1866	令	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
 1873	係	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 1973/B
 1876	伏	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
@@ -143,6 +153,10 @@ code	character	layer	evidence
 2178	物	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 2188	補	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 2391	趁	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+2455	祈	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
+2461	示	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 2 places (finish_2026-12-20/collation_7142/)
+2498	禱	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
+2588	表	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 2592	發	K3-S	7142 aligned with the taotai telegram (item 8)
 2622	盡	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 2623	處	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 2653/B
@@ -167,6 +181,7 @@ code	character	layer	evidence
 3083	西	K1-B	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
 3086	國	K1-A	telegram 267 aligned with its clear copy; occurrences 13, agreeing readings 11
 3088	運	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3091	士	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 3092	過	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 3101	方	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
 3103	于	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -176,14 +191,17 @@ code	character	layer	evidence
 3202	禁	K1-A	telegram 267 aligned with its clear copy; occurrences 20, agreeing readings 17
 3203	釐	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 3245	能	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 2
+3261	至	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 3266	肯	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 3423	察	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 3437	家	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 3446	俟	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 3458	運	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 3088/B
 3537	要	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3583	西	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 3591	見	K3-S	7142 aligned with the taotai telegram (item 8)
 3602	逾	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+3604	蒞	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 3625	慮	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 3632	酌	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 3695	萬	K2-I	萬國禁烟大會 twice in 7142, 萬國 in 7152; not in T267
@@ -202,6 +220,7 @@ code	character	layer	evidence
 4122	辦	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 4127	會	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
 4128	曾	K3-S	7142 aligned with the taotai telegram (item 8)
+4143	晤	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 4164	許	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4173	旨	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
 4179	昨	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -212,6 +231,7 @@ code	character	layer	evidence
 4219	私	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4222	痼	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4231	種	K1-A	telegram 267 aligned with its clear copy; occurrences 13, agreeing readings 5
+4243	稟	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 4260	栽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4278	稱	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4283	稅	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -231,8 +251,10 @@ code	character	layer	evidence
 4658	降	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4724	誥	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4791	輸	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4793	轉	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 4800	謂	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4851	言	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+4868	詢	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 2 places (finish_2026-12-20/collation_7142/)
 4871	誡	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4878	設	K3-S	7142 aligned with the taotai telegram (item 8)
 4880	頒	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1; doubtful: 頒 is 5880 at its first place (see 5880)
@@ -242,35 +264,44 @@ code	character	layer	evidence
 4942	釋	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 4955	責	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 4962	貴	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+4969	賜	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 4991	賣	K2-I	專賣 x11 in targets (6107 4991); T267 B read 4991 at 專賣 p33r13; K1 4911 = misread
 5001	是	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 5007	旦	K3-S	7142 aligned with the taotai telegram (item 8)
+5033	擬	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 2 places (finish_2026-12-20/collation_7142/)
 5054	正	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 5059	此	K2-I	於此事是否 (7142); x11; T267 B alt 5059 at p29r8
+5061	懇	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 5076	次	K3-S	7142 aligned with the taotai telegram (item 8)
 5091	日	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 5691/B
 5109	在	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 1
 5112	塵	K3-S	7142 aligned with the taotai telegram (item 8)
 5268	確	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 5323	藥	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+5343	職	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 5344	聞	K3-S	7142 aligned with the taotai telegram (item 8)
 5406	開	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0406/B
 5492	關	K3-S	7142 aligned with the taotai telegram (item 8)
 5691	日	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+5701	馬	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 5744	龍	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 5800	領	K3-M	7142 aligned with the taotai telegram (item 8)
 5801	苟	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 5880	頒	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; DEPARTS from frozen K1, which gives 預: the clear copy reads 頒 (告已頒令與止進口; two blind readers and the image)
 5883	須	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+5894	預	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 6015	殆	K3-S	7142 aligned with the taotai telegram (item 8)
 6041	片	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 6047	多	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 6066	將	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+6105	對	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 6107	專	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 6110	乞	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 6131	布	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6153	外	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 6173	既	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 6209	知	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+6210	由	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 6213	甚	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 6223	廣	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 6225	當	K1-A	telegram 267 aligned with its clear copy; occurrences 4, agreeing readings 4
@@ -284,6 +315,7 @@ code	character	layer	evidence
 6335	英	K2-I	英人之疑 (7152, echoing T267 釋英人之疑); T267 B 6305/6735
 6371	起	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 0711/B
 6391	自	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+6401	非	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 6416	隨	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 6446/B
 6446	隨	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 6447	電	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 0
@@ -297,8 +329,10 @@ code	character	layer	evidence
 7016	滿	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7036	洋	K2-I	洋藥進口 twice (7152, 7146); K1 7136
 7082	消	K3-S	7142 aligned with the taotai telegram (item 8)
+7110	向	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 7117	奉	K1-A	telegram 267 aligned with its clear copy; occurrences 5, agreeing readings 1
 7122	名	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7126	吾	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 7131	商	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 7135	同	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7136	洋	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
@@ -316,14 +350,17 @@ code	character	layer	evidence
 7232	省	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 4
 7274	沉	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7288	必	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
+7340	答	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 7364	等	K2-I	closing 玉麟等 (7151, 7146); T267 B 7366
 7366	等	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 7377	籌	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7444	看	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7448	請	K1-A	telegram 267 aligned with its clear copy; occurrences 7, agreeing readings 5
+7461	識	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 7472	議	K1-A	telegram 267 aligned with its clear copy; occurrences 8, agreeing readings 6
 7480	語	K3-S	7142 aligned with the taotai telegram (item 8); K1 has 8870/B
 7485	計	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+7494	諸	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 7510	鴉	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7550	麟	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 7591	黑	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
@@ -334,6 +371,7 @@ code	character	layer	evidence
 7997	產	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 8005	斷	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 8024	意	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 9020/B
+8035	憑	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 8101	助	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 8121	人	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 3
 8173	其	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
@@ -342,6 +380,8 @@ code	character	layer	evidence
 8223	呈	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 8308	絕	K1-B	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 1
 8394	罪	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+8429	踴	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
+8478	躍	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 8609	勒	K1-B	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 8867	情	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
 8870	公	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1; code collision in frozen K1 (both entries grade B), ambiguous
@@ -362,9 +402,13 @@ code	character	layer	evidence
 9227	飭	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 2
 9232	未	K3-M	7142 aligned with the taotai telegram (item 8); K1 has 9222/B
 9323	縮	K1-A	telegram 267 aligned with its clear copy; occurrences 3, agreeing readings 2
+9404	道	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 2 places (finish_2026-12-20/collation_7142/)
 9455	追	K3-S	7142 aligned with the taotai telegram (item 8)
 9460	迫	K1-A	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 9467	遽	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
+9470	迅	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 9482	進	K1-A	telegram 267 aligned with its clear copy; occurrences 2, agreeing readings 1
+9483	達	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
+9497	遵	K5-P	catalogue 7142 collated by hand with the Ministry's decryption (item 10) and the taotai's clear telegram (item 8), 1 place (finish_2026-12-20/collation_7142/)
 9498	違	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1
 9882	隸	K1-B	telegram 267 aligned with its clear copy; occurrences 1, agreeing readings 1

@@ -37,6 +37,108 @@
         "image_quality": "good",
         "notes": "Transcribed strictly blind across 9 contiguous chunks (63 page sides, 1,177 lines, 10,441 groups, 689 distinct; measured across all 9 transcription_*.txt files by scripts/verify_code3.py; length.measured kept false because docs/_check_profile.py requires a single file path) from ffmpeg half-page band crops into SHA-256 frozen blind_pass_*.txt files; 34 post-decode digit revisions (0.33%, all retaining ? in transcription_*.txt, enforced by scripts/verify_code3.py) plus 61 clear-text cursive revisions across 56 lines logged in about_reading_*.md and NOTES.md. Checked by AI sessions only; no human palaeographer."
       }
+    },
+    {
+      "id": "R0003637_00198",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/28 (image series R0003637, catalogue 2244), image 00198",
+      "date": "8/19 April 1742",
+      "year": 1742,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson, Constantinople -> Chancery President (Carl Gyllenborg), Stockholm",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or gloss on R0003637 image 00198. Decoded mechanically using targets/hopken1740_code3/key.tsv (owner: uppla, PR #1428)."
+      },
+      "length": {
+        "tokens": 230,
+        "distinct": 125,
+        "unit": "code groups",
+        "measured": true,
+        "file": "addendum_2026-12-21_R0003637_00198/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://sok.riksarkivet.se/bildvisning/R0003637_00198",
+        "corrections": 1
+      }
+    },
+    {
+      "id": "R0003637_00246",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/28 (image series R0003637, catalogue 2244), image 00246",
+      "date": "10/21 May 1742",
+      "year": 1742,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson, Constantinople -> Chancery President (Carl Gyllenborg), Stockholm",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 2,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or gloss on R0003637 image 00246. Decoded mechanically using targets/hopken1740_code3/key.tsv (owner: uppla, PR #1428)."
+      },
+      "length": {
+        "tokens": 115,
+        "distinct": 78,
+        "unit": "code groups",
+        "measured": true,
+        "file": "addendum_2026-12-21_R0003637_00246/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://sok.riksarkivet.se/bildvisning/R0003637_00246",
+        "corrections": 0
+      }
+    },
+    {
+      "id": "R0003637_00378",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/28 (image series R0003637, catalogue 2244), image 00378",
+      "date": "10/21 July 1742",
+      "year": 1742,
+      "country": "Sweden",
+      "route": "Carl Fredrik von Höpken and Edvard Carlson, Constantinople -> Chancery President (Carl Gyllenborg), Stockholm",
+      "places": {
+        "from": "Constantinople",
+        "to": "Stockholm"
+      },
+      "language": "Swedish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No contemporary decipherment or gloss on R0003637 image 00378. Decoded mechanically using targets/hopken1740_code3/key.tsv (owner: uppla, PR #1428)."
+      },
+      "length": {
+        "tokens": 88,
+        "distinct": 61,
+        "unit": "code groups",
+        "measured": true,
+        "file": "addendum_2026-12-21_R0003637_00378/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://sok.riksarkivet.se/bildvisning/R0003637_00378",
+        "corrections": 0
+      }
     }
   ],
   "system": {
@@ -162,9 +264,64 @@
       "what": "Five rounds of independent AI audit plus one independent adversarial AI audit (catching and resolving NNNN000 enciphered numerals, speculative hole glosses, 12 English translation errors, clear-text cursive fixes, 1069=y, 7 unused EM spill-over singletons, hopken1735 0/115 comparison, and pre-PR split/reference checks) plus deterministic scripts/verify_code3.py verification across PYTHONHASHSEED=1 and 999 under python3 -O (identical output, 25/25 frozen SHA-256 checks passed, 3-point tamper self-test passed). Checked by AI sessions only; no human palaeographer.",
       "result": "worked"
     },
-    {"date": "2026-12-07", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 9916 tokens, 483 types, sv-modern order 4: reading -2.415 per letter; random keys -4.148 (z 12.6); key annealed onto shuffled ciphertext best -2.59 (mean -2.602, z 25.9); annealer on the real text -2.517. Verdict: pass.", "result": "worked"}
-   ],
-  "outcome": {"validation": {"date": "2026-12-07", "model": "sv-modern", "file": "validation.tsv", "tokens": 9916, "types": 483, "tokens_per_type": 20.53, "score": -2.415, "nulls": {"random keys": {"n": 200, "mean": -4.148, "sd": 0.138, "max": -3.763, "z": 12.6, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.602, "sd": 0.007, "max": -2.59, "z": 25.9, "p": 0.1429}}, "power": -2.517, "verdict": "pass", "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 399 unread tokens left out; annealer on the real text from random keys reached -2.517"}, 
+    {
+      "date": "2026-12-07",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical validation (docs/_validate.py): 9916 tokens, 483 types, sv-modern order 4: reading -2.415 per letter; random keys -4.148 (z 12.6); key annealed onto shuffled ciphertext best -2.59 (mean -2.602, z 25.9); annealer on the real text -2.517. Verdict: pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "technique": [
+        "key matching",
+        "statistical test"
+      ],
+      "what": "key.tsv of this folder applied to three 1742 despatch pages (R0003637), transcribed blind; shuffled-key controls of 1,000 keys per page, none reaches the key.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #3016, AI agent review): image 198 (left page, 19 lines) and image 378 (lines 1-16) of R0003637 compared with the scans, no difference found; image 246 not compared. Replays and controls reproduce; holes recounted, 4 of 122, 2 of 52 and 2 of 44. Reading reviews grade B on the three pages.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-07",
+      "model": "sv-modern",
+      "file": "validation.tsv",
+      "tokens": 9916,
+      "types": 483,
+      "tokens_per_type": 20.53,
+      "score": -2.415,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -4.148,
+          "sd": 0.138,
+          "max": -3.763,
+          "z": 12.6,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.602,
+          "sd": 0.007,
+          "max": -2.59,
+          "z": 25.9,
+          "p": 0.1429
+        }
+      },
+      "power": -2.517,
+      "verdict": "pass",
+      "notes": "claimed per-occurrence score -2.428; polyphony 0.0; 399 unread tokens left out; annealer on the real text from random keys reached -2.517"
+    },
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
@@ -182,7 +339,12 @@
       "total": 689,
       "tokens_open": 413
     },
-    "verification": ["contemporary decipherment", "matched control", "historical consistency", "statistical test"],
+    "verification": [
+      "contemporary decipherment",
+      "matched control",
+      "historical consistency",
+      "statistical test"
+    ],
     "provenance": "contributed",
     "key_file": [
       "key.tsv",
@@ -209,6 +371,18 @@
         "date": "1740-1742",
         "source": "Riksarkivet R0003582; R0003637",
         "published": false
+      },
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "note": "three 1742 despatch pages of vol. I/9/28 (R0003637) read with the key of this folder (uppla); the key is not changed",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "williamsv",
+        "role": "transcription",
+        "note": "the same pages, two blind AI readers and a tie-breaker, then every group compared with the scan again",
+        "date": "2026-12-21"
       }
     ],
     "gaps": [
@@ -231,6 +405,11 @@
         "item": "Human palaeographer verification of the 63-page transcription and reading",
         "blocker": "needs-physical-access",
         "detail": "All image readings and audits were performed by AI sessions only."
+      },
+      {
+        "item": "R0003637 images 00198, 00246, 00378: code groups the key does not give",
+        "blocker": "open-codes",
+        "detail": "listed in NOTES.md, section on the added pages; values from context stay bracketed"
       }
     ],
     "texts": [
@@ -293,6 +472,51 @@
           "note": "Read pages 430L-433R of the reading and translation as sentences against the marked alignment: 18th-century chancery Swedish that construes (the Porte's belief, through its ministers and the dragoman Ghika, that Sweden would not join the war; the Russian money spent on the Reis Effendi), with holes marked in place. B, not A: 9.1% of cipher words are holes, guesses or repairs, 11% more rest on ?-flagged digits, and the transcription is by AI sessions only. Spot check against the image: R0003582 image 430, lines 1-4 of 430L (2378 1467 ... 2066 2412 samt ... 2928 1231 ...) match the transcription group for group. verify_code3.py re-run in the review (500 shuffles, seed 42): all strict checks PASS."
         },
         "note": "Verbatim share 0.909 (4,614 of 5,075 rejoined cipher words); excluding the words that rest on ?-flagged digits it is 0.889 (4,510 of 5,075), so under the 0.95 bar either way."
+      },
+      {
+        "doc": "R0003637_00198",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 4 holes in 122 words (96.7%). Left page, 19 lines, compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 3.67."},
+        "label": "R0003637_00198: despatch no. 6, 8/19 April 1742",
+        "transcription": "addendum_2026-12-21_R0003637_00198/transcription.txt",
+        "decryption": "addendum_2026-12-21_R0003637_00198/decryption.txt",
+        "reading": "addendum_2026-12-21_R0003637_00198/reading.md",
+        "translation": "addendum_2026-12-21_R0003637_00198/translation.md",
+        "language": "sv",
+        "state": "read",
+        "cipher_words": 122,
+        "holes": 4,
+        "read_share": 0.967,
+        "summary": "Höpken tells the Khan (apparently the Khan of Crimea, then at Constantinople) that the Porte is bound to help Sweden and that Russia must not get her hands free; the Khan agrees, lays the Porte's delay on the times, and promises to press the Swedish case with the Grand Vizier the next day."
+      },
+      {
+        "doc": "R0003637_00246",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 2 holes in 52 words (96.2%). Known key; replay has no unmarked difference; control z = 4.38. The transcription was not compared with the scan in this review."},
+        "label": "R0003637_00246: despatch no. 9, 10/21 May 1742",
+        "transcription": "addendum_2026-12-21_R0003637_00246/transcription.txt",
+        "decryption": "addendum_2026-12-21_R0003637_00246/decryption.txt",
+        "reading": "addendum_2026-12-21_R0003637_00246/reading.md",
+        "translation": "addendum_2026-12-21_R0003637_00246/translation.md",
+        "language": "sv",
+        "state": "read",
+        "cipher_words": 52,
+        "holes": 2,
+        "read_share": 0.962,
+        "summary": "The Persian troubles take all the Grand Vizier's attention; the Porte only waits to settle them before turning her power to weakening Russia, and meanwhile means to help the King of Sweden with money."
+      },
+      {
+        "doc": "R0003637_00378",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 2 holes in 44 words (95.5%). Lines 1-16 compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 4.75."},
+        "label": "R0003637_00378: despatch of 10/21 July 1742, last page",
+        "transcription": "addendum_2026-12-21_R0003637_00378/transcription.txt",
+        "decryption": "addendum_2026-12-21_R0003637_00378/decryption.txt",
+        "reading": "addendum_2026-12-21_R0003637_00378/reading.md",
+        "translation": "addendum_2026-12-21_R0003637_00378/translation.md",
+        "language": "sv",
+        "state": "read",
+        "cipher_words": 44,
+        "holes": 2,
+        "read_share": 0.955,
+        "summary": "Carlson says most foreign ministers will write that war with Persia is certain, partly from poor information and partly from interest; his own account comes from the best source; Ekeblad in Paris has word that war was already declared by 24 May."
       }
     ],
     "notes": "Complete 63-page bare October 1740 Secret Riksdag Relation in Code 3 (catalogue 1771, with cross-volume 1742 gloss verification from catalogue 2244). Reading review recorded in the maintainer review (round 20)."

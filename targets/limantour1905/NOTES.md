@@ -81,7 +81,7 @@ read here; the 7 code words stay unread in the count (0/7) although the message 
   Speyer telegrams not yet used (1905.12.23, 12.26, 1904.11.61, 1903.7.x) and test the candidate values below on any
   of them that contains one of the seven code words.
 - More glossed Speyer telegrams (1903.7.68/71/95/97, 1904.11.61, 1905.12.26 long telegram, 12.76) would widen the
-  frozen key; 12.23 and 12.26 are long code telegrams with no decode in their records.
+  frozen key. 12.23 and 12.26 do have decodes: 12.24 images 2-3 and 12.26 image 6 (issue #2985; corrected 21 Dec 2026).
 - 1904 data (PR #2762, Brice Dudout): `speyer1904/` holds transcriptions of the 1904 Speyer telegrams (CEHM
   CDLIV.2a.1904.11, fichas 44-70) and a graded 309-word code table. Against `key_frozen.tsv`: 21 common code words,
   16 agreeing, 0.76, under the 0.80 set beforehand, so the same book is **not established**; the 1904 table is data,
@@ -102,6 +102,14 @@ read here; the 7 code words stay unread in the count (0/7) although the message 
   images here. The readings of 12.86 and 12.106 read as English sentences (the contributor's blind review is grade A).
 - Profile fixes: length unit "mixed", plaintext location "none", nomenclator kinds within the schema, the 12.31 text
   entry removed (no decryption), the "key" credit made a verification credit.
+
+## Glossed telegrams and lists of 1905-1906 (issues #2985, #2998, #3001; review round 21, 21 Dec 2026)
+
+Vincent Johansson reported 18 more glossed Speyer telegrams (1905.12.23-12.76 and 1906.9.12-9.59) and seven supplement lists. The check on
+the images, the values seen and the corrections are in `speyer1905_1906/README.md`. For 12.31, rogueship = meeting is attested in two
+telegrams of 1906 and salzhecht = Paris in the 1904 telegrams; stralings has a sibling form, stralinged = refer to our wires of. The other
+four stay candidates. His transcriptions, lists and merged key table came in with PR #3036 (`speyer1905_06/`, 22 Dec 2026); the read share stays 45/53. Four rows of `key_frozen.tsv` are
+corrected there (subtenses, suedpoles, schrank, ravines) and a fifth is doubtful (pannicolo); the frozen file itself is not edited.
 
 ## Transcription doubts
 

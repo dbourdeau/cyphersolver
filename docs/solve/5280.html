@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5280 · class C · priority 4.4 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 5280 · class C · priority 4.4 · attempted, open</p>
   <h1>Vojtech Tuka to the Slovak mission in Moscow, cipher telegram 28041</h1>
   <p class="sub">One full typewritten telegram in six lines, 183 letters. Opening CZJCK LZLSA EVMYN KBIBL. Ending MLBAQ YHOTN PNQ. The exact calendar date is unknown.</p>
   <dl class="facts">
@@ -90,19 +90,22 @@ THE CIPHER
     - HistoCrypt article conclusion: https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=7
 
 WHAT IS KNOWN
-  Status: Exact original facsimile verified. No running plaintext appears in the paper, and no exact later reading was located.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Dec 2026): Attempted, not read (targets/tuka1941, impossiblebearclaw, PR #3004): 188 letters transcribed under the header K 14 183, all 38 groups agree with the HistoCrypt 2020 facsimile in the review. Date c. 14 February 1941, inferred from the registration numbers of dated siblings and the header 'K 14'; the sheet carries none. System K is linked to the Štolba cipher machine; controls on five hand and machine models found nothing.
+  Still open: The machine's selector and pin settings and the 9-letter daily key are not known; the outgoing register or clear draft for 28041/1941 may be in SNA Bratislava, MZV (not digitised).
+  History and prior art: Exact original facsimile verified. No running plaintext appears in the paper, and no exact later reading was located.
+  Outcome so far: attempted, open: not read (targets/tuka1941, PR #3004)
   Check first: Transcribe the facsimile and request the associated dated dispatch register or a contemporary clearer copy from box 40.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/tuka1941/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/tuka1941/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/tuka1941/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/tuka1941/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+5280&amp;target=catalogue+5280
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> One full typewritten telegram in six lines, 183 letters. Opening CZJCK LZLSA EVMYN KBIBL. Ending MLBAQ YHOTN PNQ. The exact calendar date is unknown. (https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=9; checked 2026-12-08 by dbourdeau with Codex) <a href="https://ep.liu.se/ecp/171/004/ecp2020_171_004.pdf#page=9" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Attempted, not read (targets/tuka1941, impossiblebearclaw, PR #3004): 188 letters transcribed under the header K 14 183, all 38 groups agree with the HistoCrypt 2020 facsimile in the review. Date c. 14 February 1941, inferred from the registration numbers of dated siblings and the header 'K 14'; the sheet carries none. System K is linked to the Štolba cipher machine; controls on five hand and machine models found nothing.</p><p class="ko"><i class="o">open</i> The machine's selector and pin settings and the 9-letter daily key are not known; the outgoing register or clear draft for 28041/1941 may be in SNA Bratislava, MZV (not digitised).</p>
 
-
-<p><b>Status and prior art.</b> Exact original facsimile verified. No running plaintext appears in the paper, and no exact later reading was located.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Exact original facsimile verified. No running plaintext appears in the paper, and no exact later reading was located.</p>
+<p><b>Outcome so far.</b> attempted, open: not read (targets/tuka1941, PR #3004)</p>
 <p><b>Check first.</b> Transcribe the facsimile and request the associated dated dispatch register or a contemporary clearer copy from box 40.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/tuka1941/NOTES.md" rel="noopener">targets/tuka1941/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/tuka1941" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6ee6e8c3"></script>
+<script src="catalogue-data.js?v=da4e67eb"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

@@ -1,0 +1,51 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "sperling1679 H1 (frozen key v4 on virgin blind bare dispatches R0003391 00153L + 00161R-00162L, 373 groups, lex)",
+ "measured_at": "2026-12-21T20:16:06Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "223da4dfc0a0f8f7ed12e0119ad1f4a5580080134a849696224eab9fc820ce04",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "91f6bebdc0a972760c938e18439c4f7cbeb7a23da4b4333bcc3f59a14a1ba4f4",
+  "key_v4_folded.tsv": "7b42ea278733cdd4513d8b84955f095a9471f74e825d0733783545328ae2ba93",
+  "holdout_00153L_00161R_00162L.txt": "eae7540cc0b38b833f6ca82c98bf71564e2e7bb5bc9677b06f934efaef51e4f4",
+  "lexicon_sv_v1.txt": "8da0d7786ffe646bbc9940a7b5075289acb619ff50dd9fc27d4797bd3fe918a1"
+ },
+ "git": {
+  "manifest_commit": "d7bca2d95f6ca85c122cd2af67a7a7ccbc8831d7",
+  "manifest_commit_on_remote": [
+   "fork/sperling1679-v4"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "d7bca2d95f6ca85c122cd2af67a7a7ccbc8831d7"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 364,
+ "coverage": 0.9698,
+ "score": 0.3387,
+ "controls": {
+  "n": 200,
+  "seed": 20261221,
+  "best": 0.1433,
+  "p95": 0.1091,
+  "mean": 0.074,
+  "sd": 0.0208,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 12.71,
+ "criterion": {
+  "threshold": 0.35,
+  "margin": 0.2,
+  "bar": 0.35
+ },
+ "verdict": "NOT VALIDATED"
+}

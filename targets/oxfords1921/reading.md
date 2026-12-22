@@ -24,8 +24,10 @@ Do yo[ug]et leave from owners to manoeuvre over fields
 
 ## In modern English
 
-O1: With reference to today's Irish papers: report the rebels in the Killenaule area who are likely to back up de Valera.
-O2: Do you get leave from the owners to manoeuvre over their fields?
+O1: With reference to today's Irish papers: report the re[be]ls in the Killenaule area [wh]o are li[ke]ly to back up de Valera.
+O2: Do yo[u g]et leave from the owners to manoeuvre over their fields?
+
+Letters in [ ] are restored from the sense, as in the readings above; the modern English keeps the marks.
 
 ## Notes on the readings
 

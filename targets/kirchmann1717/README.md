@@ -16,10 +16,23 @@ are tests of a key identification, not held-out tests of a recovered key.
 
 Five ground-truth tests were run against the clear versions that the Saxon office kept. **One misses: G2, Manteuffel to
 Kirchmann, 5 January 1717, scores 0.658 against the pass mark of 0.80** (its clear is a free version, below). The other
-four pass. Five of the six items have clear versions kept by the Saxon cabinet office; only Kirchmann's letter
-from The Hague of 3 January 1717 has no full decipherment of the time (period glosses stand over some of its words).
-That letter passes two language tests and is read in `READING_0059R.md` and `READING_0059R-0062R.md`; this reading is
-new.
+four pass. Five of the six items tested have clear versions kept by the Saxon cabinet office. Kirchmann's letter
+from The Hague of 3 January 1717 (N1) has none in full, only period glosses over some of its words. It passes two
+language tests; the whole letter is in `letters/N1.md`, in English in `letters/N1_en.md`. That reading is new.
+
+Eight more papers of the volume in the same key are given whole, clear text and cipher, in French and English, in
+`letters/` (21 December 2026). For most of them the office kept a decipherment or a clear text, and their readings lean
+on it. Of the 1,699 cipher words of all nine papers the key alone gives 1,487 (0.875); with the clerk's one-digit slips and the
+office's close texts (decipherment, clear column, glosses) 1,602 (0.943) are read; with its freer clear texts 1,656 (0.975).
+43 stay holes. The last step is not counted (maintainers' review, 22 December 2026), so G2b, P41 and L68 are read in part. Each class is
+marked in the text. See NOTES.md, section of 21 December 2026.
+
+On 22 December 2026 four more letters in this key (0026R-0036L, 0070R-0079L: Manteuffel to Flemming, 2 and 5 January 1717, and Loss to
+Manteuffel, 27 December 1716) and the papers G1, G2, G4 and G5 were read the same way and given whole in French and English. Over all
+seventeen papers, 2,323 of 2,529 cipher words are read (0.919), 2,045 of them by the key alone (0.809). The office's freer clear texts would give
+104 more (2,427, 0.960); those are counted as holes. Nine papers are read, eight in part
+(after two independent checks and two further blind looks at the undecided places, 22 December 2026).
+See NOTES.md, sections of 22 December 2026.
 
 Andrew Beling (ajbeling), with AI agents. Nothing here has been checked by a person.
 
@@ -100,10 +113,35 @@ The key table is in `keys/R5075_key.tsv` (our transcription, included since 11 D
 - **Pro memoria for Loss (G5).** Loss is to watch the Tsar so that he makes no separate peace without Saxony, and to
   find out on what terms the Tsar would make peace.
 
+The papers in `letters/`:
+
+- **8 Jan 1717, Manteuffel to Flemming (L8 and L67, one letter).** A friend had read a secret report of the Prussian
+  envoy Löllhöffel of 26 December: the King of Poland promises the Confederates a Diet with the free veto, and Flemming
+  is called the greatest scourge of the dissidents. Then Manteuffel's audience with Frederick William I on "the great
+  affair". The King fears that a sovereign king of Poland, less a friend than the present one, would one day drive him or
+  his successor out of Berlin. Manteuffel fears that Prussia, enlarged, would cut Poland off from the Baltic. "Often two
+  neighbours get on together like thieves at a fair," he says, "and then the third is the dupe of it"; the King laughs.
+- **5 Jan 1717, Manteuffel to Kirchmann, the rest (G2b and P41).** Sweden should declare to the Tsar that it wishes to be
+  reconciled with Saxony too; Saxony hopes to be master of the negotiation at Brunswick if Görtz helps; the court of
+  Cassel works to detach the allies one by one.
+- **Mid-Jan 1717, Manteuffel to Kirchmann, the end (L68).** Sweden's affairs are not so good as it says; harmony among
+  the allies could finish reducing its King. Ilgen came with the news that Görtz had left The Hague and was hiding at
+  Amsterdam. Manteuffel does not believe it.
+- **Two letters of an unnamed informant at Berlin (L110)**, sent on in copy by Manteuffel. The writer offers a secret
+  correspondence and sets the terms: what is secret is to be copied in cipher in his presence and his draft given back.
+- **Two covering letters to Flemming (C5)**, 5 and 8 January 1717: why Kirchmann was sent to Holland, Görtz's
+  mistress from Paris, and a second correspondent, Whitworth, "very ill content with his court".
+- **The end of the Pro memoria for Loss (G5b).** He is to put the Tsar on his honour: Saxony, his oldest ally, is the
+  worst off of all.
+
 ## Who read these before
 
-- The Saxon cabinet office deciphered G1, G3 and G4 at the time (0048R-0049R, 0065R-0067R), and wrote or kept the clear
-  versions of G2 (0054R) and G5 (the left column of 0080R). Its decipherers are not named on these pages.
+- The Saxon cabinet office deciphered G1 and G3 at the time (0048R-0049R), and wrote or kept the clear versions of G2
+  with its continuation (0054R-0055R), of G4 with its continuation (0065R-0067R), and of the *Pro memoria* (the left
+  columns of 0080R and 0081). Its decipherers are not named on these pages.
+- **The cipher of the letter of 8 January 1717 (L8 and L67) was also deciphered at the time**, on 0099R, 0100L-R, 0101L,
+  0102R and 0103L of the same volume. We found this on 21 December 2026, after our own decode; until then these pages said
+  that no decipherment existed.
 - Interlinear glosses of the time stand over some words of N1 (for example "les raisons", "le sort de", "lisière du",
   "en le détachant", "sur le premier venu"). They are a partial reading of the time; they were not used in the tests,
   and those checked agree with the decode.
@@ -161,11 +199,10 @@ table as a local file. Run on 9 Dec 2026, every decode was identical and every f
 
 ## Not done
 
-- 695/05 items in this key not attempted: 0053-0054L (rest of G2), 0056-0058, 0068-0069, the rest of the *Pro memoria*
-  (0081-0096), Manteuffel's letters with cipher at 0027-0033 and 0104-0110, and the covering letter 0045R.
-- The office decipherments were read once, by one AI reader.
-- The glosses on N1 were not transcribed or compared systematically.
-- DECODE R5075 images 29253-29254 hold a larger table (codes to about 800); it was not transcribed or tried.
+Brought up to date on 21 December 2026 (the list of 9 December is superseded):
+
+- 0040R-0042L (Nostitz to Manteuffel, 27 November 1716) and 0104R-0106L (Görtz) are in other ciphers.
+- DECODE R5075 images 29253-29254 hold a second system of the same record. No page counted here uses it.
 
 ## Cold check (9 Dec 2026)
 

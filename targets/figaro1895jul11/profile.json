@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "target": "figaro1895jul11",
+  "title": "Le Figaro personal advertisement (AF), 1895-07-11 (catalogue 6178)",
+  "documents": [
+    {
+      "id": "6178",
+      "read": "read in part",
+      "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1895-07-11, unique AF notice, facsimile 18950711-AF",
+      "year": 1895,
+      "date": "1895-07-11",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointer to Navarro Leiva (18950711-AF.md) via issue #2435."
+      },
+      "length": {
+        "tokens": 32,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1895/18950711-AF.jpg, SHA-256 in sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) following clear header A.F., with three lowercase cursive h->k compositor misreadings.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 14,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Prior reading in Dani-Navarr0/Ciphers.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 32 enciphered symbols from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) following clear header A.F., with three lowercase cursive h->k compositor misreadings.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (3 of 11 words, 27 of 32 units) and control (z 4.55, 0 exceedances) reproduced.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Caesar shift +1 (each ciphertext letter advances one place in the 26-letter alphabet) following clear header A.F., with three lowercase cursive h->k compositor misreadings.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #6178."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior reading in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18950711-AF.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription, Caesar key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6178",
+        "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; the key output supports the sense, but 8 of 11 words are expansions."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "A.F. Letter makes me mad with joy; I long for tender kisses.",
+        "read_share": 0.2727,
+        "cipher_words": 11,
+        "holes": 8,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.2727,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "3 of 11 words exact in replay.tsv (8 marked telegraphic abbreviations; 27/32 units exact).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z >= 3.5; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "8 abbreviated telegraphic words",
+        "blocker": "open-codes",
+        "detail": "Abbreviated French stems expanded in brackets in reading.md."
+      }
+    ]
+  }
+}

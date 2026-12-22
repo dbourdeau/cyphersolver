@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2336 · class B · priority 3.0 · in progress</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 2336 · class B · priority 3.0 · open</p>
   <h1>Luzio Calvelli to Gaspare Masolini, chancellor of Prato, 24 December 1538: about eight lines of figures among clear text, bare</h1>
   <p class="sub">Short private figure cipher in the Medici chancery papers; low value until the context is known.</p>
   <dl class="facts">
@@ -66,7 +66,6 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@agp1p7</b>, since 2026-12-19, last activity 2026-12-21: <a href="https://github.com/dbourdeau/cyphersolver/pull/2797" rel="noopener">pull request #2797</a></li></ul></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/2336.html</p>
@@ -76,10 +75,8 @@ This page: https://cyphersolver.com/solve/2336.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @agp1p7, since 2026-12-19, last activity 2026-12-21: pull request #2797 https://github.com/dbourdeau/cyphersolver/pull/2797
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+2336&amp;catalogue=2336
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Luzio Calvelli to Gaspare Masolini, chancellor of Prato, 24 December 1538: about eight lines of figures among clear text, bare
@@ -94,20 +91,22 @@ THE CIPHER
     - c. 570v: https://archiviodistatofirenze.cultura.gov.it/archividigitali/riproduzione/?id=475960&amp;ua=377
 
 WHAT IS KNOWN
-  Status: Bare (900 px); c. 569 is an unrelated clear letter.
-  Outcome so far: Claimed on GitHub by @agp1p7, since 2026-12-19, last activity 2026-12-21: pull request #2797 https://github.com/dbourdeau/cyphersolver/pull/2797.
+  Known so far (checked 21 Oct 2026): Attempted, open (targets/calvelli1538; Feng-Yi (Hamilton) Wang, PR #2797): a provisional key is on file. Its output gives fragments, not a reading, and 0 words are counted as read. The transcription has not been checked against the image. A second letter in the same cipher would test the key.
+  History and prior art: Bare (900 px); c. 569 is an unrelated clear letter.
+  Outcome so far: not yet attempted by the project
   Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze), not online; DECODE's ASFi "Governo Mediceo - cifre" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run.
   Check first: Transcribe; compare with the Campana-network figures (row below).
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/calvelli1538/NOTES.md
   Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); targets/esp318/NOTES.md (everything
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/calvelli1538/NOTES.md (everything
    already tried on this cipher, with the files it used); and lang/README.md (shared language models).
-   Put all your work in targets/esp318/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   Put all your work in targets/calvelli1538/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
    under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
@@ -148,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/esp318/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/calvelli1538/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+2336&amp;target=catalogue+2336
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -164,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Short figure cipher in a private letter. Nothing written over or beside the figures; c. 569 (Raffaello Corbinelli, clear), c. 568 (clear letter), c. 571 (a clear letter signed Averardo [Serristori?]) and the slip c. 572 (clear avviso) are unrelated, so no decipherment is filed beside it. Inventory vol. I p. 89: "Parzialmente in cifra". (ASF PAD (archividigitali) via curl/iipsrv, 6 Nov 2026: Mediceo del Principato 335 (PAD unit 377) cc. 567-572 recto and verso at 900 px; checked 2026-11-06 by claude leads review batch n12)</p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Attempted, open (targets/calvelli1538; Feng-Yi (Hamilton) Wang, PR #2797): a provisional key is on file. Its output gives fragments, not a reading, and 0 words are counted as read. The transcription has not been checked against the image. A second letter in the same cipher would test the key.</p>
 
-
-<p><b>Status and prior art.</b> Bare (900 px); c. 569 is an unrelated clear letter.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @agp1p7, since 2026-12-19, last activity 2026-12-21: pull request #2797 https://github.com/dbourdeau/cyphersolver/pull/2797. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze), not online; DECODE's ASFi "Governo Mediceo - cifre" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run..</p>
+<p><b>History and prior art.</b> Bare (900 px); c. 569 is an unrelated clear letter.</p>
+<p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: open as far as checked (6 Nov 2026): known.py finds nothing on the filza, the carta or the correspondent; the inventory notes no decipherment and none is written on or beside the page (neighbouring carte checked); ASF holds the chancery keys (Cifrari II serie, "Chiavi delle cifre del Carteggio di Cosimo I dal 1536 al 1573", 3 filze), not online; DECODE's ASFi "Governo Mediceo - cifre" volumes (R5687-R7459) are 17th-18th c.; Tomokiyo and Lasry not searched in this run..</p>
 <p><b>Check first.</b> Transcribe; compare with the Campana-network figures (row below).</p>
-<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md" rel="noopener">targets/esp318/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/esp318" rel="noopener">the folder</a>)</li></ul>
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/calvelli1538/NOTES.md" rel="noopener">targets/calvelli1538/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/calvelli1538" rel="noopener">the folder</a>)</li><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/esp318/NOTES.md" rel="noopener">targets/esp318/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/esp318" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -192,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6ee6e8c3"></script>
+<script src="catalogue-data.js?v=da4e67eb"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

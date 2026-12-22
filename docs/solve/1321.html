@@ -80,10 +80,8 @@ START HERE: the project is already working on this cipher. Read these notes befo
 build on them; they record what was transcribed, tried and ruled out, and the next step:
   https://github.com/dbourdeau/cyphersolver/blob/main/targets/bianco1466/NOTES.md  (status: in progress. **Decoded, not read** (class "not read"; method: read with known key). Ilardi, *Dispatches* III, which covers this date, has not been seen; a printed text of the letter is therefore not excluded.)
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @KubaFracek, since 2026-12-21, last activity 2026-12-21: pull request #2992 https://github.com/dbourdeau/cyphersolver/pull/2992
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+1321&amp;catalogue=1321
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Giovanni Bianco → the Duke of Milan, cipher letter from Lyon
@@ -97,7 +95,9 @@ THE CIPHER
     - Mazzatinti 1887 inventory: https://archive.org/details/InventarioDeiManoscrittiItalianiT2
 
 WHAT IS KNOWN
-  Status: Mazzatinti 'In cifre'; no decipherment noted.
+  Known so far (checked 21 Dec 2026): targets/bianco1466: decoded, not read, with the key sheet of 31 Aug 1465 (Cremona, Albertoni 97 f. 150v), matched by Andrew Beling; the frozen test passed on 12 Dec 2026. Key version 4 (Jakub Frąckiewicz, PR #2992, 21 Dec 2026) leaves 13 signs without a value; strict count 116 of 247 words (47.0%), 203 with values corrected on this same letter.
+  Still open: The corrected values need a sharper image of Albertoni 97 f. 150v. Ilardi, Dispatches III (1981), and Mandrot IV (1923) not seen.
+  History and prior art: Mazzatinti 'In cifre'; no decipherment noted.
   Outcome so far: In progress here, in targets/bianco1466/.
   Prior-art check: open as far as checked (28 Oct 2026: cryptiana unsolved.htm mentions only ital. 1584 f. 68/69 and key DECODE R1857; DECODE has only ital. 1583 ff. 68-158, R7898-R7915; known.py no hit for ital. 1584-1591). Many leaves carry interlinear or filed contemporary decipherments that Mazzatinti does not always note (seen: 1584 f. 15 followed by an unlisted clear f. 16 of the same date; a cipher block on canvas 235 has interlinear glosses), so 'read at the time' must be ruled out leaf by leaf. Not checked: Mandrot IV.
   Check first: Check Mandrot, Dépêches des ambassadeurs milanais IV (1923); test the Panigarola/Maletta keys (ital. 1593 'Traduzioni').
@@ -167,9 +167,9 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Continuous strings of a few stroked shapes (m, n, c, e, a-like forms with bars, dots and a crossed variant), no word division, set in the middle of the clear letter. No interlinear or marginal plaintext on either leaf; neighbouring leaves are other letters (f.347 a copy of a Venetian letter of 6 June, f.349 a clear letter of Firmo de Landriano of 11 June, f.360 another letter), so no separate decipherment is filed beside it. (Gallica BnF italien 1591 (https://gallica.bnf.fr/ark:/12148/btv1b100373919), images 358 and 359 fetched at 1400 px from https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100373919/f358/full/1400,/0/default.jpg and f359, plus f357, f360 and f361 at 700-1400 px, viewed 4 Nov 2026. Microfilm (black and white) copy.; checked 2026-11-04 by Claude Sonnet 5.5 vetting agent) <a href="https://gallica.bnf.fr/ark:/12148/btv1b100373919" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> targets/bianco1466: decoded, not read, with the key sheet of 31 Aug 1465 (Cremona, Albertoni 97 f. 150v), matched by Andrew Beling; the frozen test passed on 12 Dec 2026. Key version 4 (Jakub Frąckiewicz, PR #2992, 21 Dec 2026) leaves 13 signs without a value; strict count 116 of 247 words (47.0%), 203 with values corrected on this same letter.</p><p class="ko"><i class="o">open</i> The corrected values need a sharper image of Albertoni 97 f. 150v. Ilardi, Dispatches III (1981), and Mandrot IV (1923) not seen.</p>
 
-
-<p><b>Status and prior art.</b> Mazzatinti 'In cifre'; no decipherment noted.</p>
+<p><b>History and prior art.</b> Mazzatinti 'In cifre'; no decipherment noted.</p>
 <p><b>Outcome so far.</b> In progress here, in targets/bianco1466/. Prior-art check: open as far as checked (28 Oct 2026: cryptiana unsolved.htm mentions only ital. 1584 f. 68/69 and key DECODE R1857; DECODE has only ital. 1583 ff. 68-158, R7898-R7915; known.py no hit for ital. 1584-1591). Many leaves carry interlinear or filed contemporary decipherments that Mazzatinti does not always note (seen: 1584 f. 15 followed by an unlisted clear f. 16 of the same date; a cipher block on canvas 235 has interlinear glosses), so 'read at the time' must be ruled out leaf by leaf. Not checked: Mandrot IV..</p>
 <p><b>Check first.</b> Check Mandrot, Dépêches des ambassadeurs milanais IV (1923); test the Panigarola/Maletta keys (ital. 1593 'Traduzioni').</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/bianco1466/NOTES.md" rel="noopener">targets/bianco1466/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/bianco1466" rel="noopener">the folder</a>)</li></ul>
@@ -195,7 +195,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6ee6e8c3"></script>
+<script src="catalogue-data.js?v=da4e67eb"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

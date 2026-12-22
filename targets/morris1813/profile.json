@@ -1,12 +1,46 @@
 {
  "schema_version": 1,
  "target": "morris1813",
- "title": "Anthony Morris to James Monroe, Cadiz, Seville and Madrid, 1814-15: thirteen coded texts in the State Department code (the = 1385) with its sixteen blocks in reverse order (NARA M31 roll 14, catalogue 650); with three letters of W. C. C. Claiborne to Madison, 1805-06 (NARA T260), in a copy with the same reversed blocks (in progress)",
+ "title": "Anthony Morris to James Monroe, Cadiz, Seville and Madrid, 1813-15: fifteen coded texts in the State Department code (the = 1385) with its sixteen blocks in reverse order (NARA M31 roll 14, catalogue 650); with three letters of W. C. C. Claiborne to Madison, 1805-06 (NARA T260), in a copy with the same reversed blocks, read from the decipherment of the time",
  "documents": [
   {
+   "id": "1813-12-17_Triplicate",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0036, 0037 and 0038 top ('(Triplicate)', the base text); second coded copy NARA M37 roll 2 frames 391R-392L; clear text M31 roll 14 frames 0040-0045",
+   "date": "17 December 1813",
+   "year": 1813,
+   "country": "United States",
+   "route": "Anthony Morris, Cadiz -> James Monroe, Secretary of State, Washington",
+   "places": {
+    "from": "Cadiz",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "partial": false,
+    "source": "Contemporary clear text, M31 roll 14 frames 0040-0045 (read 24 Oct 2026); not a carrier of any word. The text was never unknown; the M37 coded copy was decoded by us on 30 Oct 2026 as the blind control of pull request 200."
+   },
+   "length": {
+    "tokens": 845,
+    "unit": "code groups",
+    "measured": false,
+    "file": "beling/letters/1813-12-17_Triplicate/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA M31 roll 14 frames 0036-0038; M37 roll 2 391R-392L read on the image at this copy's holes",
+    "image_quality": "good",
+    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 88 doubtful or disputed groups re-read on the image alone by two readers (24 settled, 64 kept doubtful); the 22 changes made after decoding in the first package undone (2 settled to the digit first written, 20 not settled). 47 words carried by the M37 copy's groups, settled on its image by both readers. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
+   }
+  },
+  {
    "id": "f0039",
-   "read": "read in part",
-   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frame 0039, page headed '4' (catalogue 650)",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645): copy B, headed '(Duplicate)', frames 0038 (lower half), 0039 (page '4'), 0052 right ('5'), 0053 left ('6') and right ('7'), 0054 left ('8'); other coded copies 0054 right to 0057 left (C, Triplicate) and 0050-0052 left (A, proposal only) (catalogue 650)",
    "date": "4 January 1814",
    "year": 1814,
    "country": "United States",
@@ -16,27 +50,61 @@
     "to": "Washington"
    },
    "language": "English",
-   "pages": 1,
+   "pages": 6,
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate folio",
+     "separate collection"
     ],
-    "source": "Clear copies exist: the cover letter on M37 roll 2 frames 395-396, the enclosed proposal on M31 roll 14 frames 0059-0060. No contemporary decipherment on the frame. A few phrases are written in clear among the groups (lines 1-6)."
+    "source": "Clear copies exist: the cover letter on M31 roll 14 frames 0046-0047 (end on M37 roll 2 frames 395-396), the enclosed proposal on M31 roll 14 frames 0059-0064. No contemporary decipherment on copy B. Phrases in clear among the groups on 0038 and 0039. Two other coded copies (C, A) are witnesses."
    },
    "length": {
-    "tokens": 554,
-    "distinct": 288,
+    "tokens": 3372,
     "unit": "code groups",
-    "measured": true,
-    "file": "morris1813_transcription.txt"
+    "measured": false,
+    "file": "beling/letters/1814-01-04/transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "NARA M31 roll 14 frame 0039 (full frame and enlarged crops)",
+    "source": "NARA M31 roll 14 frames 0038, 0039, 0052, 0053, 0054 (free images)",
     "corrections": 3,
     "image_quality": "good",
-    "notes": "26 written lines. 554 groups (552 numbers 1-1600, one group 5127 out of range, one group cut by the frame edge), counted by decode.py (groups joined by dots are counted one by one; python docs/_check_profile.py --measure counts words, not groups). Lines 1-6 and 10-12 read in a first pass, the rest in a second. A second agent re-read 144 groups blind (lines 3, 7, 9, 13, 18, 24 in full, parts of 12 and 17): 140 agree. Its three clear corrections (L9 721 for 724, L9 13 for 131, L24 608 for 108) are applied; L24 518 may be 548. About 74% of the groups were read once only."
+    "notes": "Six pages of the Duplicate. The first pass used the existing page 4 digits. Two readers reconsidered all 272 doubtful places from images before applying the key, retaining 184 doubts. The marked copy and carriers.tsv identify 130 words from the other coded copies. See checks.md and seven_sites.tsv. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
+   }
+  },
+  {
+   "id": "1814-01-14_Triplicate",
+   "read": "read",
+   "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0057 left (lower) and right, 0058 (signature) ('(Triplicate)', the base text); original with interlinear decipherment 0066 and postscript 0069R; Duplicate 0067R-0068",
+   "date": "14 January 1814, postscript 19 January 1814",
+   "year": 1814,
+   "country": "United States",
+   "route": "Anthony Morris, Cadiz -> James Monroe, Secretary of State, Washington",
+   "places": {
+    "from": "Cadiz",
+    "to": "Washington"
+   },
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": false,
+    "source": "First deciphered in 1814 by a State Department clerk, whose words stand over the groups of the original (frames 0066, 0069R); ours is a check of that decipherment with the code sheet. The clerk's words carry no word of the reading; three words are carried by the original's groups, read with his words in view."
+   },
+   "length": {
+    "tokens": 536,
+    "unit": "code groups",
+    "measured": false,
+    "file": "beling/letters/1814-01-14_Triplicate/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "NARA M31 roll 14 frames 0057-0058; Duplicate 0067R-0068 transcribed in full by the blind reader; original 0066/0069R read at 17 places",
+    "image_quality": "good",
+    "notes": "Two readers settled before decoding (18-19 Dec 2026); round 2 (19 Dec): 45 doubtful or disputed groups re-read on the image alone by two readers (13 settled, 32 kept doubtful); the six changes made after decoding undone (1 settled to the digit first written, 5 not settled). 16 words carried by the Duplicate, 3 by the original, each settled on its image by both readers. Group count by decode650_winter.load including cut groups, excluding clear text, also reproduced in verify_winter.py."
    }
   },
   {
@@ -76,7 +144,7 @@
   },
   {
    "id": "1814-04-11_No13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0084 ('No 13 Duplicate') and 0088 (left side, 'No 13 Cadiz April 11 Extract')",
    "date": "11 April 1814",
    "year": 1814,
@@ -214,7 +282,7 @@
   },
   {
    "id": "1814-10-27_No19",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, Despatches from US Ministers to Spain vol. 12, microfilm M31 roll 14 (naId 188606645), frames 0137 (page 1, in clear; filmed again on 0138, copies on 0146 and 0148) and 0139 (the coded passage, which catalogue 650 groups with No. 18), with copies of the coded passage on 0147 and 0149",
    "date": "27 October 1814",
    "year": 1814,
@@ -459,7 +527,7 @@
   },
   {
    "id": "claiborne-1805-10-24",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, T260 roll 7, images 0224-0226 (Claiborne to Madison)",
    "date": "24 Oct 1805",
    "year": 1805,
@@ -477,7 +545,7 @@
      "interlinear",
      "printed edition"
     ],
-    "source": "Jacob Wagner's decipherment of the time between the lines (seen on the NARA image), printed in the Papers of James Madison, Secretary of State series, by the contributor's record (the edition was read through search snippets only). The text is his. Measure of the key: 228 of 250 coded words (91.2%) are given by the code sheet under the reversal by the mechanical rule; 241 with the hand classification (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
+    "source": "Interlinear decipherment attributed by the Papers of James Madison, Secretary of State Series (Founders Online, checked 18 December 2026). Jacob Wagner, 24 October 1805, Madison/02-10-02-0432. The key supplies 489 (wise). Measure of the key: 228 of 250 coded words (91.2%) are given by the code sheet under the reversal by the mechanical rule; 241 with the hand classification (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
    },
    "length": {
     "tokens": 389,
@@ -494,7 +562,7 @@
   },
   {
    "id": "claiborne-1806-01-13",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "NARA RG 59, T260 roll 8, image 0045 (Claiborne to Madison)",
    "date": "13 Jan 1806",
    "year": 1806,
@@ -512,7 +580,7 @@
      "interlinear",
      "printed edition"
     ],
-    "source": "Jacob Wagner's decipherment of the time between the lines (seen on the NARA image), printed in the Papers of James Madison, Secretary of State series, by the contributor's record (the edition was read through search snippets only). The text is his. Measure of the key: 40 of 51 coded words (78.4%) by the mechanical rule (the misses are numerals written as digits, two re-splits and spellings); 51 with the hand classification (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
+    "source": "Interlinear decipherment attributed by the Papers of James Madison, Secretary of State Series (Founders Online, checked 18 December 2026). An unnamed State Department clerk, 13 January 1806, Madison/02-11-02-0056. The key supplies 936 (men) on image 0045. Measure of the key: 40 of 51 coded words (78.4%) by the mechanical rule (the misses are numerals written as digits, two re-splits and spellings); 51 with the hand classification (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
    },
    "length": {
     "tokens": 99,
@@ -547,7 +615,7 @@
      "interlinear",
      "printed edition"
     ],
-    "source": "Jacob Wagner's decipherment of the time between the lines (seen on the NARA image), printed in the Papers of James Madison, Secretary of State series, by the contributor's record (the edition was read through search snippets only). The text is his. Measure of the key: 27 of 27 coded words by the mechanical rule (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
+    "source": "Interlinear decipherment attributed by the Papers of James Madison, Secretary of State Series (Founders Online, checked 18 December 2026). Jacob Wagner, 25 November 1806, Madison/02-13-02-0088. The word are is in clear on image 0409. Measure of the key: 27 of 27 coded words by the mechanical rule (claiborne/we028_check.py, NOTES 'Claiborne's letters of 1805-06')."
    },
    "length": {
     "tokens": 62,
@@ -604,7 +672,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Clerks' decipherments on other copies: No. 17 (frames 0102, 0106), No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and the letter of 24 March 1815 (frames 0206-0207, compared at disputed places on 10 Dec 2026). None on the frames of Nos. 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. Claiborne's three letters (claiborne/): Jacob Wagner's decipherments stand between the lines and are printed in the Papers of James Madison, Secretary of State series, with the note 'State Department code; key not found' (by the contributor's record and search snippets; Founders Online was not opened); known before the work and used as the plaintext.",
+   "where": "Clerks' decipherments on other copies: No. 17 (frames 0102, 0106), No. 24 (frame 0196), No. 25 (frame 0174), the Cevallos note (frames 0169-0170), and the letter of 24 March 1815 (frames 0206-0207, compared at disputed places on 10 Dec 2026). None on the frames of Nos. 18, 19 and 28 or on frame 0039, whose text has clear copies (M37 roll 2 frames 395-396; M31 roll 14 frames 0059-0060). H. L. Dufour Woolfley, A Quaker Goes to Spain (2013), quotes coded passages of 4 and 11 April 1814 (Ebook Central p. 78) and parts of Nos. 18, 19 and 24 (pp. 98-99, 100, 106); all found after the readings; the page references were not checked at integration. W. R. Manning (1925) vol. 3 searched: none found. Papers of James Monroe vol. 7 searched by Google Books snippets only (catalogue vetting, 3 Nov 2026: 20 September 1814 and 12 May 1815 not printed there as far as snippets show). American State Papers, Foreign Relations, not searched beyond two web searches on 12 Nov 2026. The Anthony Morris Family Papers at the Historical Society of Pennsylvania (2018-A) not seen. The 17 December 1813 clear copy survives on 0040–0045. The 4 January proposal is in clear on 0059–0064. The 14 January original carries a State Department clerk's decipherment (0066, 0069R). For the three Claiborne letters the November survey referred only to snippets. The Papers of James Madison texts and notes were read on Founders Online on 18 December. The editors attribute the October 1805 and November 1806 interlinear decipherments to Jacob Wagner and the January 1806 decipherment to a State Department clerk.",
    "found": "after reading",
    "used": true
   },
@@ -1068,20 +1136,38 @@
    "kind": "verification",
    "what": "Escalation record for the read-in-part stop rule: all six steps were already recorded; the remaining gaps labelled open-codes (1569, 209.13 and 572.1101 read from context, the No. 27 groups 1466 and 1407, the coded 1520, Claiborne's 1077 for tro-) are encoder slips or private usages that the complete code sheet (WE028) has no other value for, so they were reclassified no-key-material, with the Historical Society of Pennsylvania copybook as the one route left. No new reading and no count changed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Letter of 4 January 1814 after an independent cold check (Claude Opus 5.5, AI agents): the 32 doubts settled after the decode were undone; every doubtful group of copy B (272 places, the 62 on 0039 included) re-read on enlarged crops by two readers blind to the decode, the clear text and each other, under a settling rule written and hashed first: 88 settled, 184 kept marked; of the 32, 1 stood on the image, 10 reverted to the digit first written, 21 open. Copies C and A read on their own images at every hole of copy B (155 places) against the 31 Oct 2026 transcription; copy C agrees with B at 90 of 98 random undoubted groups, A at 31 of 31. Copy B alone 1,991 words, 159 holes (0.920); read from the three coded copies (convention of No. 27) 1,990 words, 36 holes (0.982). Class back to read in part."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "verification",
+   "result": "partial",
+   "what": "Letter of 4 January 1814, round 3 (Claude Opus 5.5, AI agents): copy A's frame 0051 (pages 2 and 3, never transcribed before) transcribed in full by two readers blind to the decode, the clear text and each other, the nine holes in its range set aside first; 144 differing or doubtful sites re-read on crops under round 2's settling rule: 1,170 of 1,336 group places settled, 166 kept marked. A equals B at 1,067 of 1,124 settled places, C (31 Oct transcription) at 1,077 of 1,147. A carries ancient (49 528 393; B and C 449); not, his, collected, declare, named, [264] are written the same in A; are and those are not settled in A. Of 32 words taken from C in the range, A agrees at 24, is open at 7, differs at 1 (legitimacy, A's slip 1080); no word changes. Three-copy reading 1,990 words, 35 holes (0.982); copy B alone unchanged (1,991 words, 159 holes, 0.920). Class stays read in part."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "verification",
+   "result": "worked",
+   "what": "Added the 17 December and 14 January Triplicates, checked the seven remaining disputed places of 4 January on both additional witnesses, and compared six entries against the original code sheet. No new word from that last inspection. The collated readings give 554/575, 1,949/1,990 and 347/353. See the base counts in NOTES and verify_winter.py. The three Claiborne readings follow the period decipherments, separately. The independent check caught joined candidate strings in copy B. The same one-digit limit now applies to each word in all three letters. Twelve more B words are holes, six supported in the collation. See winter_recheck.tsv."
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The JQA code table (../jqa/code_table.tsv), rebuilt in targets/jqa for JQA's 1811-1812 St Petersburg despatches and not tied to Morris, found here to fit Morris's groups once his sixteen blocks of 100 are taken in reverse order (block_map.tsv, recovered from the ciphertext).",
+  "method_basis": "The JQA code table (../jqa/code_table.tsv), rebuilt in targets/jqa for JQA's 1811-1812 St Petersburg despatches and not tied to Morris, found here to fit Morris's groups once his sixteen blocks of 100 are taken in reverse order (block_map.tsv, recovered from the ciphertext). The fifteen readings apply the surviving State Department sheet WE028 (M97 roll 13, frames 1056 and 1057) under that reversal. The marked readings identify 196 words using other coded copies. One of these, consent, already counts under the one-digit rule in the base copy. Three of those on 14 January were checked with a clerk’s words in view. Clear texts supply no counted word there.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "Over the thirteen texts worked: 2,611 coded words in the readings, 27 of them holes (word_share.py for the twelve letters in beling/letters/, 2,261 words and 17 holes, and the same rule by hand for frame 0039: 350 words, 10 holes). A hole is an unread group, a guessed [?word] or a word with supplied letters. The 10 Dec 2026 collation of No. 27 resolved 12 of the 62 holes recorded on 22 Nov (the contributor counted 14; at review the negative in 'lose no time', which has no group in any coded copy, stays a supplied word, and the despatch number stays a hole because the coded group 1520 gives 'seventeen' and 27 comes from C's clear heading). The two Spanish enclosures of Erving’s December dispatch resolved six more for the Cevallos note. The No. 24 clerk and the explanation of 842.145[3] resolved four further places in Nos. 18 and 24. Expanding the bracketed country name added one counted word. The manuscript and key checks for cautiously and both occurrences of actual resolved three more holes in Nos. 19 and 28. No. 17 Triplicate resolves two more on frame 0106. Two one-digit corrections in No. 14 resolve threaten and Louisianna. The postscript and the March 1815 clerk support two further one-digit corrections in No. 12. The rereading of 1554 in No. 26 resolves Great Britain and adds one word to the denominator. The No. 18 re- and end- syllables were repaired by one-digit corrections. On 11 Dec 2026 the 1457 group of No. 18 was regraded as read (more, by Morris's usage of the same group in No. 27 and Woolfley's print), 28 holes to 27. Since 22 Nov 2026 three one-digit slips seen on the film are counted as read under the one-digit rule (No. 13 sour{+ce}, vis{+it}; No. 24 {+Si}r; before that 65 holes, 0.975). Since 14 Nov 2026 the sign 370 is counted as punctuation, neither word nor hole (22 places; before that 2,631 words, 87 holes, 0.967). This is a share of words, not of groups, and it does not cover the other coded frames of the roll, which are further copies or carry a clerk's decipherment and were not worked here.",
-  "fraction_read": 0.990,
+  "fraction_read_source": "word_share.py counts 5,094 of 5,179 cipher words across fifteen Morris readings, with 85 holes. One text per letter as for No. 27. Keeping only the base copies of the three winter letters gives 4,899 of 5,180, with 281 holes (0.946). The code for a stop in the collated text accounts for the one-word difference. See beling/scripts/verify_winter.py. The three period Claiborne readings are separate.",
+  "fraction_read": 0.984,
   "parts": [
    {
     "label": "Code identification: the JQA table with Morris's sixteen blocks of 100 in reverse order (block_map.tsv)",
@@ -1090,27 +1176,27 @@
     "basis": "decode.py --controls: function-word share 0.353 under block_map.tsv against a maximum of 0.297 over 20,000 random block orders; Ford bigrams put the block_map.tsv block first for 15 of 16 Morris blocks; confirmed with independent code by the maintainer's review (0.348 / max 0.288)"
    },
    {
-    "label": "Frame 0039: end of the letter of 4 January 1814 and start of the enclosed proposal (554 groups)",
+    "label": "Three Morris letters, 17 December 1813, 4 and 14 January 1814, each read once across its coded copies",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
-    "basis": "morris1813_reading.md: 0.971 of the coded words read as sense (350 words, 10 holes, 370 not counted; Andrew Beling's count in PR #200 was 0.965), with non-blind rereads and clear copies; beling/frame39/frame0039_rereads.md"
+    "extent": "complete",
+    "basis": "NARA M31 roll 14, with M37 roll 2 for December. Coded words read 554/575, 1,949/1,990 and 347/353. The base copies give 507/575, 1,820/1,991 and 328/353. See the two counts and the source of each restored word in beling/letters/."
    },
    {
     "label": "Letters of 4 and 11 April and 11 May 1814, 27 January and 24 March 1815 (PR #200)",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "beling/letters/: word shares 0.994, 1.000, 0.975, 0.979 and 0.994 (word_share.py); two readers on the first four, one on the initial transcription of the last, with its contested words checked against the third copy in December; Woolfley (2013) quotes the two April passages"
    },
    {
     "label": "Nos. 18, 19 and 28 (20 September and 27 October 1814, 12 May 1815): no decipherment on the frames",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "word shares 0.987, 0.981 and 1.000 (word_share.py); all groups reproduce with an independent decoder; one reader; Woolfley (2013) quotes parts of Nos. 18 and 19"
    },
    {
     "label": "Nos. 24 and 25 (30 December 1814, 6 January 1815) and the Cevallos note of 20 November 1814: a clerk's decipherment on another copy",
     "method": "read after matching with key from external sources",
-    "extent": "partial",
+    "extent": "complete",
     "basis": "the readings confirm contemporary decipherments: key-only decode against the clerk's words 0.904 (No. 24, frame 0196) and 0.945 (No. 25, frame 0174), shuffled keys at most 0.343, neither test blind; word shares 1.000, 1.000 and 1.000; the Cevallos numerals were transcribed with the clerk's copy already seen. Its six uncertain words were subsequently confirmed against two uncoded Spanish copies"
    },
    {
@@ -1120,10 +1206,10 @@
     "basis": "53 groups including heading and signature. Triplicate 0102/0106 supplies an interlinear decipherment. 34/34 coded words supported, previously 32/34."
    },
    {
-    "label": "Claiborne to Madison, 24 Oct 1805, 13 Jan and 25 Nov 1806 (NARA T260 rolls 7-8; claiborne/): the same reversed-block numbering; in progress",
-    "method": "read after matching with key from external sources",
-    "extent": "partial",
-    "basis": "The texts are Jacob Wagner's decipherments of the time. The code sheet under the block reversal, unchanged, gives his word for 295 of 328 coded words by a mechanical rule (228/250, 40/51, 27/27; claiborne/we028_check.py); 319 with a hand classification. The contributor's own 261 values, built from Wagner's words, agree with the reversed sheet on 223 (0 read directly; at most 102 for 2,000 random block orders; each of the sixteen blocks matches its reversed block and no other). Not counted in fraction_read."
+    "label": "Claiborne to Madison, 24 Oct 1805, 13 Jan and 25 Nov 1806 (NARA T260 rolls 7-8; claiborne/)",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "Interlinear decipherments attributed to Jacob Wagner for 24 October 1805 and 25 November 1806, and to an unnamed State Department clerk for 13 January 1806, printed in the Papers of James Madison, Secretary of State Series 10, 11 and 13 (editors' notes read on Founders Online 18 Dec 2026); the code sheet (M97 roll 13, entry 577 = tra seen on frame 1057, 18 Dec 2026) under the reversal gives 295 of 328 of their words mechanically, 319 by hand"
    }
   ],
   "codes_open": {
@@ -1241,21 +1327,21 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "Claiborne to Madison, 24 Oct 1805, 13 Jan and 25 Nov 1806 (NARA T260 rolls 7-8): the groups transcribed and lined up with Wagner's words (328 words); second pass on image 0226",
+    "note": "Claiborne to Madison, 24 Oct 1805, 13 Jan and 25 Nov 1806 (NARA T260 rolls 7-8): the groups transcribed and lined up with the period readings (328 words); second pass on image 0226",
     "date": "2026-10-27",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/564"
    },
    {
     "who": "dudout",
     "role": "solution",
-    "note": "Claiborne's code: 261 values and the block structure rebuilt from Wagner's interlinear decipherments, before the table was matched with the reversed code sheet (by the contributor's record); three corrections to the printed text (489 wise; the slips 235 and 611); the 1077 = tra argument (PR #581)",
+    "note": "Claiborne's code: 261 values and the block structure rebuilt from the interlinear decipherments, before the table was matched with the reversed code sheet (by the contributor's record); three corrections to the printed text (489 wise; the slips 235 and 611); the 1077 = tra argument (PR #581)",
     "date": "2026-10-27",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/581"
    },
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "Jacob Wagner's decipherments between the lines of Claiborne's three letters, State Department, 1805-06; printed in the Papers of James Madison, Secretary of State series",
+    "note": "Interlinear decipherments of Claiborne's letters by Jacob Wagner (October 1805 and November 1806) and an unnamed clerk (January 1806), State Department, 1805-06; printed in the Papers of James Madison, Secretary of State series",
     "date": "1805-1806"
    },
    {
@@ -1279,7 +1365,7 @@
   ],
   "gaps": [
    {
-    "item": "the exact mark that 370 stands for (22 places in the thirteen texts, each directly after the full stop 364)",
+    "item": "The exact punctuation mark for 370 (the 22 places cited in the November inventory)",
     "blocker": "illegible",
     "detail": "its meaning as punctuation is settled: on both halves of the code sheet (NARA M97 roll 13 frames 1056 and 1057, seen 14 Nov 2026) it is the last entry of the list of punctuation marks, and it is not counted as a word. The mark itself, a small S-like sign with a second curl under it, like a section sign, cannot be named with certainty on the bitonal film; Weber's print of WE028 was not seen"
    },
@@ -1289,7 +1375,7 @@
     "detail": "780.400.35 occurs only in No. 18, no printed text found; only a clear copy (HSP Morris copybook) would settle the groups (1457 = more, no longer a gap: read from Morris's usage in No. 27, 11 Dec 2026)"
    },
    {
-   "item": "other words read from context where Morris's group does not give the word wanted, counted as holes: 1569 for United States (No. 26), 209.13, 572.1101 (No. 19), and the inferred words of the PR #200 letters and frame 0039",
+    "item": "other words read from context where Morris's group does not give the word wanted, counted as holes: 1569 for United States (No. 26), 209.13, 572.1101 (No. 19), here (No. 12), he, true, citizens and who (No. 14), delay[ed] and [going] (No. 18)",
     "blocker": "no-key-material",
     "detail": "the key sheet is complete for these numbers; they are slips or private usages of the writer, and each needs another occurrence or a clear copy to settle"
    },
@@ -1309,31 +1395,146 @@
     "detail": "the digit is a blot under Wagner's gloss; 179 riv and 1087 lea would fit"
    },
    {
-    "item": "No. 27 (24 March 1815): 1466, marked 1407 and the word after while",
+    "item": "No. 27 (24 March 1815), 1466, marked 1407, missing no and the number 1520",
     "blocker": "no-key-material",
-    "detail": "C leaves the first group unglossed, labels the second cypher unintelligible and has heavy ink over the proposed those. See beling/letters/1815-03-24/third_copy.md."
+    "detail": "C leaves 1466 unglossed and calls 1407 unintelligible. No copy codes no. The number 1520 means seventeen. The heading gives 27. Another correctly coded copy is needed."
+   },
+   {
+    "item": "No. 27, those after while",
+    "blocker": "illegible",
+    "detail": "Heavy ink in C and a doubtful group in A and B. Needs a clearer image of the word."
+   },
+   {
+    "item": "4 January, 24 words with missing or faulty groups: enclosed, unknown, presented, adoption, now, thing, sensibility, prudent, 1763, August, by, causes, not, his, collected, declare, named, [264], are, case, sheltered, efforts, anti, whose",
+    "blocker": "no-key-material",
+    "detail": "The coded witnesses lack a usable group or repeat the error. A further correctly coded copy could supply it. See checks.md for each place."
+   },
+   {
+    "item": "Letter of 4 January 1814: is (0038 L2), those (0053R L11, 0054L L17), place (0054L L24)",
+    "blocker": "illegible",
+    "detail": "not settled on the image by two blind readers in copy B nor in copy C (blot; Morris's 1 or 7); at 0053R L11 copy A's frame 0051 is not settled either (105? or 1057; those = 1051)"
+   },
+   {
+    "item": "4 January, Bonaparte, transformation, cultivation, obtained, acquired, renegados, [601.140.101.637]",
+    "blocker": "illegible",
+    "detail": "Two readers checked the seven places in each of A and C on 20 December. The legible groups still misfit and at least one witness at each place has a disputed sign or division. See seven_sites.tsv. Need clearer original leaves of M31/14 0052 and 0056 or another coded witness."
+   },
+   {
+    "item": "17 Dec 1813: des[1353], [1357], distrust (745.800)",
+    "blocker": "no-key-material",
+    "detail": "Read directly on M97/13 1056 and 1057. Entries 253 and 257 give sort and speci. The numerical sheet is blank at 900. A correctly coded witness is needed."
+   },
+   {
+    "item": "17 Dec 1813: frequent, had, and (36.14), He, out, assurances, much, in (37.15), them, he (37.25)",
+    "blocker": "illegible",
+    "detail": "groups blotted, overwritten, faint or at the gutter on both coded copies, not settled by two readers; better images of M31/14 0036-0037 and M37/2 391R-392L, or the paper at NARA"
+   },
+   {
+    "item": "17 Dec 1813: conversations, conversation, mature",
+    "blocker": "illegible",
+    "detail": "Readers disagree where the cancellation strokes fall. A sharper image or examination of the original is needed."
+   },
+   {
+    "item": "17 Dec 1813: causes, correct, [733.846], very (ever-Y), discus[s]",
+    "blocker": "no-key-material",
+    "detail": "Wrong, short or conflicting forms in the copies. Another correctly coded witness would be needed."
+   },
+   {
+    "item": "14 January, is (120) and no[t] (1252)",
+    "blocker": "no-key-material",
+    "detail": "On M97/13, 1420 gives igue. The numerical sheet has no at 352. Another correctly coded witness would be needed."
+   },
+   {
+    "item": "14 Jan 1814: holding, important, soon",
+    "blocker": "illegible",
+    "detail": "not settled on any of the three copies (last digit of 1488; 124 or 1244; 1351 or 1357); a person's check or better images"
+   },
+   {
+    "item": "14 January, instructions (1524)",
+    "blocker": "illegible",
+    "detail": "M97/13 entry 24. The numerical sheet suggests struct, but the printed ending on 1056 is faint and unresolved in the key file. Need clearer images of the sheet and the overwritten group on M31/14 0069R."
+   },
+   {
+    "item": "4 January, Anglo-American, injuries, purposely, philanthropy, Perdido and usurpation",
+    "blocker": "illegible",
+    "detail": "More than one disputed digit or a disputed digit and a slip in B. On the images of A and C the two readers could not settle all the groups. See winter_recheck.tsv. Need clearer originals of M31 roll 14 frames 0039, 0050, 0052, 0054, 0055 and 0056."
    }
   ],
   "texts": [
    {
-    "doc": "f0039",
-    "label": "Morris to Monroe, Cadiz, 4 January 1814 and enclosed proposal, M31 roll 14 frame 0039 (page '4'), catalogue 650",
+    "doc": "1813-12-17_Triplicate",
+    "label": "Cadiz, 17 December 1813, Triplicate, M31 roll 14 frames 0036-0038 top (M37 roll 2 391R-392L collated; other copies read after decoding, at this copy's holes)",
     "transcription": [
+     "beling/letters/1813-12-17_Triplicate/transcription.txt",
+     "beling/letters/1813-12-17_Triplicate/blind_reader_transcription.txt",
+     "beling/letters/1813-12-17_Triplicate/main_reader_transcription.txt"
+    ],
+    "decryption": "beling/letters/1813-12-17_Triplicate/line_by_line_decode.txt",
+    "reading": "beling/letters/1813-12-17_Triplicate/reading.txt",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 575,
+    "holes": 21,
+    "read_share": 0.963,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2903 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Read as sentences against line_by_line_decode.txt and reading_marked.txt in the 20 Dec review: coherent English, 21 holes marked in place, 47 words carried from the M37 copy and listed. The base copy alone is 507/575 (88.2%), so the text stays read in part."
+    },
+    "summary": "Morris's first interview with the new secretary of state Luyando (14 Dec): unofficial conversations agreed by the Regency on Morris's terms; goodwill to the United States and dislike and distrust of Britain; recognition of the Regency by most powers, Swedish and Prussian envoys said to be held in London by British intrigue; the Cortes and Regency moving to Madrid; no change expected for the Floridas.",
+    "note": "Base copy alone (beling/letters/1813-12-17_Triplicate/reading_this_copy.txt): 575 words, 68 holes, 0.882. See reading_marked.txt and collation.tsv for the other coded copies."
+   },
+   {
+    "doc": "f0039",
+    "label": "Morris to Monroe, Cadiz, 4 January 1814 and the enclosed proposal, read from its three coded copies: B (Duplicate, base) M31 roll 14 frames 0038 lower, 0039, 0052R, 0053, 0054L; C (Triplicate) 0054R-0057L; A 0050-0052L; catalogue 650",
+    "transcription": [
+     "beling/letters/1814-01-04/transcription.txt",
      "beling/frame39/frame0039_transcription_updated_2026-11-01.txt",
      "morris1813_transcription.txt"
     ],
-    "decryption": "morris1813_decryption.txt",
-    "reading": "morris1813_reading.md",
+    "decryption": [
+     "beling/letters/1814-01-04/line_by_line_decode.txt",
+     "morris1813_decryption.txt"
+    ],
+    "reading": "beling/letters/1814-01-04/reading.txt",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.971,
+    "read_share": 0.979,
     "reading_review": {
      "grade": "A",
-     "by": "Andrew Beling",
-     "date": "2026-10-31",
-     "note": "Read as sentences: coherent with scattered holes. The page starts and ends mid-sentence, and the digit rereads behind it were made by agents with the clear text in view (beling/frame39/frame0039_rereads.md)."
+     "by": "PR review of #2903 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "The whole dispatch and the enclosed Keane proposal, read as sentences in the 20 Dec review: coherent, 41 holes marked, 130 carried words listed in carriers.tsv. The base copy alone is 1,820/1,991 (91.4%), so the text stays read in part. Replaces the author's review of 31 Oct, which covered page 0039 only."
     },
-    "summary": "The end of Morris's cover letter of 4 January 1814, signed in code: the US should keep a force near Florida against the British, and a change in the Regency would help them. Then the start of the proposal he enclosed, whose allegations are its author's: that Jefferson and Madison worked to separate Spain's American colonies, instigated the West Florida insurrection, seized Baton Rouge and encouraged the revolutionaries of Caracas."
+    "summary": "Morris sends Monroe an extraordinary proposal made in secret to the Spanish government by R. R. Keane of Maryland, thinks it will not be adopted, and advises a force near Florida against the British. The proposal, whose allegations are its author's, accuses Jefferson and Madison of working to separate Spain's colonies and argues that Louisiana could easily be detached from the United States and made an independent kingdom, guaranteed by Spain, England, Russia and Sweden, as a barrier for Mexico.",
+    "cipher_words": 1990,
+    "holes": 41,
+    "note": "Across three coded copies 1,949/1,990, with the sources of 130 words listed in carriers.tsv. Copy B alone 1,820/1,991, 171 holes (0.914). A single doubtful digit or a single qualifying repair is allowed in a word, never both. All 272 image verdicts, the seven later comparisons and the twelve regraded words are documented in checks.md."
+   },
+   {
+    "doc": "1814-01-14_Triplicate",
+    "label": "Cadiz, 14 January 1814 with P.S. of 19 January, Triplicate, M31 roll 14 frames 0057-0058 (Duplicate 0067R-0068 and original 0066/0069R collated; other copies read after decoding, at this copy's holes)",
+    "transcription": [
+     "beling/letters/1814-01-14_Triplicate/transcription.txt",
+     "beling/letters/1814-01-14_Triplicate/blind_reader_transcription.txt",
+     "beling/letters/1814-01-14_Triplicate/main_reader_transcription.txt"
+    ],
+    "decryption": "beling/letters/1814-01-14_Triplicate/line_by_line_decode.txt",
+    "reading": "beling/letters/1814-01-14_Triplicate/reading.txt",
+    "language": "en",
+    "state": "read in part",
+    "cipher_words": 353,
+    "holes": 6,
+    "read_share": 0.983,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2903 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Read as sentences in the 20 Dec review: coherent, 6 holes; 16 words from the Duplicate and 3 from the original, where the clerk's 1814 words are written over the groups. The base copy alone is 328/353 (92.9%), so the text stays read in part."
+    },
+    "summary": "San Carlos arrived in Madrid from France with a reported invitation to the peace congress; Morris's direct dealings with the Regency postponed; attention urged to Florida, whose cession to Britain he expects to be pressed in a peace; the Hackley-Yznardi consulate dispute; letters to go under cover to Joseph E. Bloomfield. P.S.: Britain declined Russian mediation but will treat directly; Castlereagh left Harwich for Holland.",
+    "note": "Base copy alone (beling/letters/1814-01-14_Triplicate/reading_this_copy.txt): 353 words, 25 holes, 0.929. See reading_marked.txt and collation.tsv for the other coded copies."
    },
    {
     "doc": "1814-04-04_No12",
@@ -1354,7 +1555,9 @@
      "date": "2026-11-12",
      "note": "Read as sentences against the line-by-line decode: coherent, with three inferred words and the unread sign after two full stops."
     },
-    "summary": "East Florida might be bought on moderate terms, partly paid in produce of the United States, but only with presents or douceurs of perhaps ten thousand dollars; Morris is still waiting at Cadiz for a reply to his proposal."
+    "summary": "East Florida might be bought on moderate terms, partly paid in produce of the United States, but only with presents or douceurs of perhaps ten thousand dollars; Morris is still waiting at Cadiz for a reply to his proposal.",
+    "cipher_words": 179,
+    "holes": 1
    },
    {
     "doc": "1814-04-11_No13",
@@ -1371,7 +1574,9 @@
      "date": "2026-11-12",
      "note": "Two coherent sentences; two word endings inferred. Until 14 Nov 2026 the sign 370, which stands twice, was counted as two unread words (0.946, read in part); it is a punctuation sign of the code sheet and is no longer counted, so 70 of 72 coded words (0.972). Added by Andrew Beling in PR #901, 22 Nov 2026, not by the reviewer of PR #415: sour[?ce] and vis[?it] are the writer's one-digit slips 510 and 146, seen on both copies (frames 0084, 0088) and counted as read under the one-digit rule (sour{+ce}, vis{+it}): 72 of 72 (1.000). The sentences are unchanged. Integration review of PR #901 (AI agent, for the maintainers; not a person), 24 Nov 2026, grade B for these places only: 510 and 146 seen on the film as written, on frames 0084 and 0088 (our own crops, round 4 of the review); the one-digit rule applies; the rest of the text was not re-read."
     },
-    "summary": "Morris means to go to Madrid shortly, to be nearer the source of authentic information; he has not heard from Monroe since reaching Europe and acts on his own discretion."
+    "summary": "Morris means to go to Madrid shortly, to be nearer the source of authentic information; he has not heard from Monroe since reaching Europe and acts on his own discretion.",
+    "cipher_words": 72,
+    "holes": 0
    },
    {
     "doc": "1814-05-11_No14",
@@ -1388,7 +1593,9 @@
      "date": "2026-11-12",
      "note": "Read as sentences: coherent with six inferred words, among them [?Louisiana], which needs a slip by Morris (1327 for 1527)."
     },
-    "summary": "Detained at Seville on the way to Madrid as the king returns: the fear that he will not take the oath to the constitution; and Morris blames the failure to free the American captives at Algiers on an agent he distrusts. Noah’s agreement identifies the Algiers agent as R. R. Keene."
+    "summary": "Detained at Seville on the way to Madrid as the king returns: the fear that he will not take the oath to the constitution; and Morris blames the failure to free the American captives at Algiers on an agent he distrusts. Noah’s agreement identifies the Algiers agent as R. R. Keene.",
+    "cipher_words": 157,
+    "holes": 4
    },
    {
     "doc": "1814-06-21_No17",
@@ -1429,7 +1636,9 @@
      "by": "PR review of #1858 (AI agent, for the maintainers); not a person",
      "date": "2026-12-11",
      "note": "Re-read after PR #1858 marked 131 -> 831 (re-) and 1040 -> 1048 (end-) as one-digit repairs inside words: both key values checked in codebook_M97_13_transcription.csv (831 re, 1310 present, 764 ation; 1048 end, 1014 eav, 608 or, 129 ing), both parallels found in the No. 27 decode (831=re 1310=present at 192R.00; 1048=end in friend at 192R.07; 1040=embass in embassy at 125.02), word_share.py reproduced 303 of 308 (0.984) then; after the regrade of 1457 below, 304 of 308 (0.987). Every sentence still coherent; [?liberal], [?liberality], delay[ed] and [going] stay holes; the [?more] (1457) was regraded as read on 11 Dec 2026 (Morris's usage in No. 27 and Woolfley's print). Earlier review (integration review of PR #415, 12 Nov 2026, grade A): Read as sentences against the line-by-line decode: coherent with scattered holes. 'liberal' and 'liberality' (li-er-al) are now marked as inferences, with the two supplied words already marked. Andrew Beling recorded his own review of the same file on 12 Nov 2026 (grade A, with two independent AI-agent readings): every sentence coherent, the holes a few marked inferences and Morris's stop sign, one choice between copies (1363 'understanding') disclosed."
-    }
+    },
+    "cipher_words": 308,
+    "holes": 4
    },
    {
     "doc": "1814-10-27_No19",
@@ -1446,7 +1655,9 @@
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
      "note": "Three coherent sentences; four of 104 coded words are holes ('approbation', ap-pro-bat-ad, marked as inferred with them): 0.962. Until 14 Nov 2026 the sign 370, which stands twice, was counted as two more holes (six of 106, 0.943, read in part); it is a punctuation sign of the code sheet and is no longer counted. Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings): three coherent sentences, three marked spots (actual, carefully, the unread adverb 575.1060); he added a note that 'office' in 'post office' is read by the stroke rule, with no clerk's check."
-    }
+    },
+    "cipher_words": 104,
+    "holes": 2
    },
    {
     "doc": "1814-11-20_Cevallos",
@@ -1464,7 +1675,9 @@
      "note": "Spanish, read as sentences from the decode and translated; six words inferred where the groups do not give the word. Transcribed and read by the same reviewer on 12 Nov 2026, with the clerk's decipherment on another copy seen beforehand."
     },
     "summary": "The Spanish secretary of state answers Morris: the king resents the conduct of the United States, the appointment of Erving does not repair the refusal to recognise the minister Spain sent in 1809, and satisfaction must begin with that recognition; even so, Morris may deal with Cevallos on matters between the two states.",
-    "translation": "beling/letters/1814-11-20_Cevallos/translation.txt"
+    "translation": "beling/letters/1814-11-20_Cevallos/translation.txt",
+    "cipher_words": 306,
+    "holes": 0
    },
    {
     "doc": "1814-12-30_No24",
@@ -1482,7 +1695,9 @@
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
      "note": "Read as sentences against the decode and the clerk's words on frame 0196: coherent. 'United States' is group 1569 (December in the key) and was marked as inferred in this November review. On 10 Dec the recheck of frame 0196 confirmed the clerk wrote U States over it. Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings): reads in full and agrees with the clerk's decipherment on frame 0196, which was read after the decode, so the agreement supports and is not independent; he leaves the opening groups 593.813 as numbers, where this reading has [?Sir] (593 probably a slip for 598) and counts it as a hole. Added by Andrew Beling in PR #901, 22 Nov 2026, not by the reviewer of PR #415: 593 is on all three copies (frames 0220, 0205, 0196), a one-digit slip for 598 si before 813 R, counted as read under the one-digit rule ({+Si}r): 128 of 130 (0.985). Integration review of PR #901 (AI agent, for the maintainers; not a person), 24 Nov 2026, grade B for these places only: 593 seen on the film as written, clearly on frame 0220 and less clearly on the dark frame 0196 (our own crops, round 4 of the review); the one-digit rule applies; frame 0205 and the rest of the text were not re-read."
-    }
+    },
+    "cipher_words": 131,
+    "holes": 0
    },
    {
     "doc": "1815-01-06_No25",
@@ -1500,7 +1715,9 @@
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
      "note": "Read as sentences against the decode and the clerk's decipherment on frame 0174: coherent, no holes. Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings): coherent, word for word the clerk's decipherment on frame 0174, which he saw before the figures were transcribed."
-    }
+    },
+    "cipher_words": 74,
+    "holes": 0
    },
    {
     "doc": "1815-01-27_No26",
@@ -1517,7 +1734,9 @@
      "date": "2026-11-12",
      "note": "One coherent sentence; the two country names are inferred (1569 again where United States is wanted). On 10 Dec the manuscript and both key sheets confirmed Great Britain in line 5. United States remains conjectural in line 4. See january_checks.md in the letter folder."
     },
-    "summary": "The messenger has left with dispatches for Onis, much modified, Morris believes, by the new situation of Spain with the United States after the peace with Great Britain."
+    "summary": "The messenger has left with dispatches for Onis, much modified, Morris believes, by the new situation of Spain with the United States after the peace with Great Britain.",
+    "cipher_words": 47,
+    "holes": 1
    },
    {
     "doc": "1815-03-24",
@@ -1534,7 +1753,9 @@
      "date": "2026-11-12",
      "note": "The longest letter; read as sentences throughout, with inferred words bunched in one sentence on those shut out of employment. One reader in PR #200."
     },
-    "summary": "No change in relations with Spain; Erving's instructions about the new secretary of legation, Brent, who left Madrid for Valencia; then a long account of discontent under Ferdinand VII: palace favourites, arrests and exiles, the ayuntamientos of 1807 restored, a treasury that cannot pay the army."
+    "summary": "No change in relations with Spain; Erving's instructions about the new secretary of legation, Brent, who left Madrid for Valencia; then a long account of discontent under Ferdinand VII: palace favourites, arrests and exiles, the ayuntamientos of 1807 restored, a treasury that cannot pay the army.",
+    "cipher_words": 778,
+    "holes": 5
    },
    {
     "doc": "1815-05-12_No28",
@@ -1551,7 +1772,9 @@
      "by": "integration review of PR #415 (a model reading, not a person)",
      "date": "2026-11-12",
      "note": "Read as sentences against the decode: coherent; one hole, the supplied al of actu[al] (marked by the contributor after integration). Andrew Beling recorded his own review on 12 Nov 2026 (grade A, with two independent AI-agent readings) and marked 'actu[al]' as supplied (10.1151.1255 is act + UV + non; nothing gives -al); counted here as a hole, so 70 of 71 coded words (0.986) read; his figure stays 1.000 by groups."
-    }
+    },
+    "cipher_words": 71,
+    "holes": 0
    },
    {
     "doc": [
@@ -1559,18 +1782,27 @@
      "claiborne-1806-01-13",
      "claiborne-1806-11-25"
     ],
-    "label": "Claiborne to Madison, New Orleans, 24 October 1805, 13 January and 25 November 1806: the coded words decoded with the code sheet for checking against the decipherment of the time, NARA T260 roll 7 images 0224-0226 and roll 8 images 0045 and 0409 (in progress)",
+    "label": "Claiborne to Madison, New Orleans, 24 October 1805, 13 January and 25 November 1806, NARA T260 roll 7 images 0224-0226 and roll 8 images 0045 and 0409: read from the decipherment of the time, checked against the code sheet",
     "transcription": [
      "claiborne/transcription.txt",
      "claiborne/transcription_corrections.tsv"
     ],
     "decryption": "claiborne/we028_decode.txt",
+    "reading": "beling/claiborne_reading_period.txt",
     "contemporary": "claiborne/decryption.txt",
     "language": "en",
-    "state": "decoded, not read",
-    "read_share": 0.899,
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2903 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "The period interlinear decipherment (Jacob Wagner or a State Department clerk) as printed in the Papers of James Madison: coherent. In the 20 Dec review it was checked against the code sheet, 295/328 mechanically. A reading from an existing decipherment."
+    },
     "summary": "Claiborne reports Spanish troops arriving at Pensacola and ordered to Baton Rouge and Mobile and asks that the forts be strengthened and gunboats stationed (1805); gives the strength of the regular troops at New Orleans and an order of General Wilkinson (January 1806); and writes that a conspiracy injurious to the United States is formed, with persons of high standing concerned (November 1806).",
-    "note": "A mechanical decode shown for checking, not a new reading: the text of these letters is Jacob Wagner's decipherment of the time (claiborne/decryption.txt, lined up with the groups in transcription.txt). The coded words are scattered words and phrases inside letters otherwise in clear. read_share is the share of Wagner's words that the code sheet under the reversal gives by a mechanical rule, all three letters: 295 of 328. Per letter: 228/250 (0.912), 40/51 (0.784), 27/27 (1.000). With a hand classification 319 of 328. Not pooled with the Morris texts."
+    "note": "Read from the decipherment of the time between the lines (claiborne/decryption.txt): Jacob Wagner's, per the Papers of James Madison for 24 Oct 1805 and 25 Nov 1806 ('copytext is Wagner's interlinear decoding'); for 13 Jan 1806 the edition says 'the interlinear decoding by a State Department clerk' (PJM-SS 11:182, an abstract quoting the coded passage). Editors' notes read in full on Founders Online, 18 Dec 2026. The key gives 489 (wise) and 936 (men) where there is no separate gloss visible. The word are on 0409 is clear text. The code sheet under the reversal gives 295 of the 328 words mechanically (228/250, 40/51, 27/27) and 319 by hand: a check of the key, not our reading. Not pooled with the Morris texts.",
+    "cipher_words": 328,
+    "holes": 0
    }
   ],
   "key_file": [
@@ -1578,6 +1810,7 @@
    "block_map.tsv",
    "beling/key/codebook_M97_13_transcription.csv"
   ],
-  "notes": "Contributed by WAINUT (catalogue 650, PR #114: the block reversal and frame 0039) and Andrew Beling, with AI agents (PR #200: the WE028 key sheet, five letters and frame 0039 reread; PR #415: Nos. 18, 19, 24, 25, 28). Integrated 12 Nov 2026: read_share on every letter is the word share of word_share.py (README read bar: unread groups, guessed words and supplied letters are holes); the contributor's own figure for the five PR #415 letters is a share of groups (0.981, 0.955, 0.980, 1.000, 1.000; beling/scripts/read_share.py). On frame 0039 it is the project's recount by the same rule (350 words, 10 holes, 0.971; Andrew Beling's count in PR #200 was 0.965, and the recount at integration, with 370 as a hole, 0.963). The Cevallos note and the No. 17 lines were transcribed and read at integration by one reader. codes_open covers the seven letters in the decode650 format (1,709 groups, 512 distinct): the groups with no reading at all are 575 and 1060. Rule of 12 Nov amended on 14 Nov 2026 (owner's decision, after Brice Dudout's observation in PR #570 and a look at the code sheet on NARA M97 roll 13 frames 1056-1057): the sign 370 is the eleventh and last entry of the sheet's list of punctuation marks and follows the full stop 364 at all 22 places, so it is punctuation, neither a word nor a hole; before that each [370] was one hole (2,631 words, 87 holes, 0.967; No. 13 0.946, No. 19 0.943, No. 17 0.914; codes_open 3 open, 16 tokens). Nos. 13 and 19 are now over the 95% bar; No. 17 (0.941) is not, so the class stays read in part. 24 Nov 2026 (owner's decision of 23 Nov on PR #901): No. 17 is read under the short-text floor (34 cipher words, 2 holes); the class still stays read in part, because the mark 370 and the group 575.1060 in No. 19 are open and frame 0039 is a fragment reread with the clear copies in view. The order of the contributor's work (numerals frozen before decoding) is by the contributor's record: the pull request is a single commit. Same code as ../jqa; Morris's block order is in block_map.tsv. 14 Nov 2026: the former target claiborne1806 (Brice Dudout, PR #564 and PR #581) is folded in under claiborne/ (one key, one entry): Claiborne's 1805 copy has the same reversed blocks. That part is in progress (the letters of 18 and 19 Nov 1806 at the Library of Congress and the printed edition were not seen); its texts are Wagner's decipherments and its figures (295 of 328 words mechanically) are kept apart from fraction_read, which covers the thirteen Morris texts only."
+  "notes": "Contributed by WAINUT (catalogue 650, PR #114: the block reversal and frame 0039) and Andrew Beling, with AI agents (PR #200: the WE028 key sheet, five letters and frame 0039 reread; PR #415: Nos. 18, 19, 24, 25, 28). Integrated 12 Nov 2026: read_share on every letter is the word share of word_share.py (README read bar: unread groups, guessed words and supplied letters are holes); the contributor's own figure for the five PR #415 letters is a share of groups (0.981, 0.955, 0.980, 1.000, 1.000; beling/scripts/read_share.py). The earlier profile covered only page 4 of the January proposal and cover letter. Its October review concerned that page alone; the whole letter was reviewed on 21 December 2026. The 20 December count uses the full letter and adds the Triplicates of 17 December and 14 January. All fifteen pass the word threshold when read as letters, as with No. 27. The three winter base copies alone each fall short, so the class and those three texts stay read in part. The older codes_open inventory is limited to the seven decode650 letters covered by the November audit. Brice Dudout’s three Claiborne letters are separately recorded from the contemporary decipherments in the Madison edition.",
+  "fraction_read_unit": "words"
  }
 }

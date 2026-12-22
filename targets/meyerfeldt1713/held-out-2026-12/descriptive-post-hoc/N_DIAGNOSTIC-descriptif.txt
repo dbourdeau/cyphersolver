@@ -1,0 +1,75 @@
+# DESCRIPTIF — confusion code -> lettre attendue (I = étalonnage, A et B = page 52)
+GH     I[57]: h21 d18 e5 z5 t3 ∅2 | A[24]: w8 v7 c3 e2 b1 d1 | B[4]: z2 e1 d1
+RS     I[31]: t16 h10 d2 o1 ∅1 s1 | A[32]: h14 d7 i3 ∅3 t2 u1 | B[42]: h18 d13 ∅5 c2 f1 p1
+SB     I[7]: w3 c2 v1 d1 | A[6]: d3 e2 h1 | B[17]: w7 c3 v3 i1 d1 e1
+WW     I[5]: c2 w2 h1 | A[12]: c6 i2 d1 e1 w1 ∅1 | B[2]: ∅2
+HO     I[23]: w13 v10 | A[1]: w1 | B[0]: 
+NB     I[17]: c12 b2 w2 d1 | A[6]: ∅4 h1 d1 | B[20]: ∅15 b2 w1 a1 e1
+TV     I[2]: f2 | A[7]: c3 f2 d1 ∅1 | B[22]: c7 ∅5 v4 f2 w2 p1
+LN     I[9]: s4 t4 ∅1 | A[31]: t11 ∅9 m3 l2 r2 a1 | B[35]: t12 ∅6 e5 r4 m3 h2
+DM     I[18]: m16 k1 l1 | A[11]: ∅4 m2 f2 h1 l1 k1 | B[12]: ∅5 m4 k2 u1
+DK     I[4]: k2 r1 f1 | A[5]: ∅3 r1 h1 | B[0]: 
+XB     I[8]: e4 i4 | A[6]: e3 i3 | B[10]: i5 e4 ∅1
+CB     I[28]: o23 u3 t2 | A[30]: o15 ∅7 u5 l1 d1 z1 | B[20]: o17 ∅2 u1
+TK     I[40]: a36 e1 u1 t1 s1 | A[34]: a12 i8 e8 ∅3 u2 o1 | B[20]: a14 ∅3 u1 r1 s1
+BX     I[9]: b9 | A[1]: b1 | B[4]: ∅3 b1
+CU     I[20]: u20 | A[0]:  | B[5]: u5
+MM     I[3]: p3 | A[2]: p1 n1 | B[1]: n1
+BB     I[39]: i38 ∅1 | A[18]: i10 ∅7 e1 | B[33]: i26 ∅7
+BS     I[86]: e84 w1 t1 | A[49]: e40 ∅3 a2 i2 r1 d1 | B[62]: e48 ∅6 r3 t2 h2 a1
+DS     I[12]: g11 ∅1 | A[10]: g6 ∅2 c1 h1 | B[8]: g6 ∅2
+HU     I[66]: n65 e1 | A[59]: n46 ∅6 p2 l1 a1 m1 | B[65]: n44 ∅12 u4 p2 v1 l1
+JOKER  I[13]: ∅4 r3 e2 a2 t1 l1 | A[14]: ∅6 e3 h1 i1 u1 b1 | B[3]: ∅2 z1
+LH     I[33]: l30 r3 | A[14]: l5 t3 r3 ∅1 e1 h1 | B[8]: l8
+LY     I[55]: s54 ∅1 | A[32]: s27 ∅4 m1 | B[37]: s26 ∅6 l3 u1 d1
+UL     I[37]: r34 l1 e1 t1 | A[49]: r18 ∅18 l4 k2 f1 i1 | B[32]: r18 ∅5 f3 e2 a1 m1
+
+# DESCRIPTIF — accord A/B code à code
+L1: A=35 B=37 accord=21 subst=14 indels=2 taux=0.57
+L2: A=31 B=37 accord=18 subst=13 indels=6 taux=0.49
+L3: A=35 B=40 accord=21 subst=12 indels=9 taux=0.53
+L4: A=38 B=36 accord=18 subst=17 indels=4 taux=0.47
+L5: A=36 B=36 accord=23 subst=12 indels=2 taux=0.64
+L6: A=39 B=35 accord=20 subst=15 indels=4 taux=0.51
+L7: A=37 B=38 accord=24 subst=11 indels=5 taux=0.63
+L8: A=38 B=39 accord=14 subst=24 indels=1 taux=0.36
+L9: A=29 B=29 accord=20 subst=8 indels=2 taux=0.69
+L10: A=9 B=9 accord=6 subst=3 indels=0 taux=0.67
+L11: A=31 B=36 accord=20 subst=11 indels=5 taux=0.56
+L12: A=36 B=36 accord=22 subst=12 indels=4 taux=0.61
+L13: A=38 B=34 accord=18 subst=15 indels=6 taux=0.47
+L14: A=18 B=15 accord=11 subst=4 indels=3 taux=0.61
+TOTAL accord=256 subst=171 indels=53 ; accord/positions alignées=0.533
+Substitutions A->B les plus fréquentes: TK->BB:6, GH->SB:6, TK->BS:6, UL->NB:6, GH->TV:6, LN->BS:5, UL->LN:5, WW->TV:5, UL->LH:4, WW->SB:4, CB->LY:4, ·->HU:4, SB->BS:3, UL->BS:3, GH->NB:3
+
+# DESCRIPTIF — décodé par ligne
+== lecture-N/lecteurA/N_52.txt
+L1 maldlmorrfdgottsqontanarensorozassi
+L2 noninsqczednzgenqsstronfdhenof·
+L3 zerhenodnehs·getonnznrt·solzaranzar
+L4 qenzarnenhelarltesnabsistenfz·onrhlhmm
+L5 men·sistzerrhezalrheekfahernnortthet
+L6 meingesi·lhotanmo·qgkt·eorormreicworinzar
+L7 elhenrzarsinmrensoisltanhetrzarrassi·
+L8 ·nrhenamksotocemorkanrotrahenakrelnrtr
+L9 totnigstentrlecisinsgracchint
+L10 ·ntertahn
+L11 ilzozarneltezorgeqashehehnenrri
+L12 pratensiqhnofhhseinzinte·naqhsqzanen
+L13 hzgehenanfghqersrorzaterrozonrhapsqh·t
+L14 seihenn·azhsqdzahen
+== lecture-N/lecteurB/N_52.txt
+L1 mitherhulrregotesdontinairensorsdassi
+L2 noninsdhdehencdegencdsimarsnchhienotn
+L3 zrhencdenehisigetrcfnfnenetsorsditencder
+L4 zencdeilenheitarslesucsisetnfennchhmlr
+L5 hecnsistcdethecalcheerfnahernnohthat
+L6 meingesetczotanmodhetcforleihdolinher
+L7 erchencdersinmensosismanhiercderlasse·
+L8 nnchinammestubetshranchomitinammenfnter
+L9 tehnigstenterubisinsgnrabbint
+L10 nnetrtahn
+L11 it·ofernetteforge·fisqhieqhehnenfnte
+L12 hariernsifhnofhhsianhfinternafhsfonn
+L13 zugeetnanfhhietosrohietrfonfipsfhf
+L14 seitennafhsfddhn

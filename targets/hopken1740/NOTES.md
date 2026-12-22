@@ -863,3 +863,43 @@ The R06 doubled stroke is nonnumeric and its meaning is open. See the
 [adjudication](addendum_image53/adjudication.tsv) and [mark ledger](addendum_image53/marks_B.tsv).
 
 Checked on 13 Dec 2026 against the glossed copy of the same dispatch on image 50 (issue #2048): 346 of 405 groups agree letter for letter, 375 of the 381 read groups give the same word, and the gloss supplies 23 of the 24 unread groups; R06 group 1 of image 53 reads 1603 on the image. Four conflicts with the base key (1240 twice, 1882, 1659) are recorded, not corrected. See `addendum_image53/gloss50/README.md`.
+
+## Added pages of vol. I/9/26, R0003635 (catalogue 2247, W. Williams, 21 Dec 2026)
+
+Three pages of 1741 that carry no gloss, read with `key_1742.tsv` of this folder. The key is the work of D. Bourdeau and lccompany and is not changed. Each page has its own sub-folder `addendum_2026-12-21_R0003635_<image>/`.
+
+| image | date | groups | words read | state | what it says |
+|---|---|---|---|---|---|
+| 00109 | early 1741 | 246 | 94 of 98 (95.9 %) | read | The Swedish dragoman is taken to a high Ottoman officer, read as the kiaya, who says the Porte will never ask for the remaining muskets and may soon do Sweden a far greater favour; it is time to settle the thank-you presents. |
+| 00157 | early 1741 | 223 | 80 of 86 (93.0 %) | read in part | The Russian ambassador moved up from Silivri without leave; the Porte's dragoman told him to make his entry on Saturday, so that he had no time to bargain over the ceremonial. The dragoman also explains how the negotiation with Count Ulfeld was closed, and passes on Bonneval's word on the French ambassador's pretended illness. |
+| 00193 | 6/17 March 1741 | 158 | 57 of 60 (95.0 %) | read | The Russian ambassador still camps outside the city while the Russian councillors press for the ceremonial Count Ulfeld had; the French ambassador is kept back by headwinds and his predecessor is calling in money lent at interest before going home. |
+
+Words with a bracketed part count as holes. Two blind AI readers and a tie-breaker transcribed each page (`transcription_blind_frozen.txt`); every group was then compared with the scan again, and each sub-folder's NOTES.md lists what that changed. The page's own replay reproduces: `python3 docs/_replay.py hopken1740/addendum_2026-12-21_R0003635_<image> --check`. outcome.fraction_read of this target is left as it was; it counts the earlier documents.
+
+The values in each `key_additions.tsv` are marked "glossed" (a contemporary gloss gives them; used by the page's replay.py) or "recovered from context" (bracketed in the reading, not used).
+
+New from this work: **1887 = if**. At the foot of image 00193 the writers cancelled a line of code (1887 1364 1749 ... 1451 1227 1277 1702) and wrote its words above it in clear, "ifrån ... Cagnonis huus". Read from context: 1476 1508 = ki-ai, "Kiaihan", the kiaya, the Grand Vizier's deputy; both values stood already, from context, in other parts of this folder.
+
+### Transcription doubts on the added pages
+
+- 00109: 1507 (R02 g9) - read: 1507; checked: image, decode, transcription; the tie-breaker had 1502 with 1507 as the alternative.
+- 00109: 1502 (R01 g2) - read: 1502; checked: image, decode, transcription; the last digit could be an 8; 1508 stands after 1476 on the left page, and 1476 1508 han would be the same title; left as read.
+- 00109: 1330 (L01 g5) - read: 1330; checked: image, decode, transcription; gives "wij" where Swedish wants "som" (1300); a clerk's slip as far as the scan shows.
+- 00109: 1476, 1508 (L01) - read: 1476, 1508; checked: image, decode, transcription; both readers agree; not in the key.
+- 00157: 1662 (L11 g13) - read: 1662; checked: image, decode, transcription; overwritten, 1762 possible (pa in the key, which does not fit); left as read.
+- 00157: 1222 (L02 g14) - read: 1222; checked: image, decode, transcription; the tie-breaker noted 1282.
+- 00157: 1183 (L06 g11) - read: 1183; checked: image, decode, transcription; gives ég in "égit".
+- 00157: 1611 (L01 g2) - read: 1611; checked: image, decode, transcription; both readers agree; not in the key.
+- 00193: 1618 (L12 g8) - read: 1618; checked: image, decode, transcription; an ink blot touches the last digit.
+- 00193: 1800 (L10 g8) - read: 1800; checked: image, decode, transcription; both blind readers had 1500.
+- 00193: 1136 (L11 g3) - read: 1136; checked: image, decode, transcription; both readers agree; not in the key.
+
+### Remaining gaps on the added pages
+
+- 00109: 1476 1508 in [Kiai]han (L01, R01) - blocker: open-codes; ki and ai come from context in two other parts of this folder, not from a gloss.
+- 00109: 1694 in förnö[gd] (R02) - blocker: open-codes; value from context only.
+- 00157: 1611 (L01, "n[..]tit up ifrån Selivre", a verb of moving) - blocker: open-codes; not in the key and not guessed.
+- 00157: 1307, 1530 in [Ul]fe[ld] and 1045 [Bonneval] - blocker: open-codes; values from context only.
+- 00157: 1662 in an[na]n, 1243 in repe[te]rade, 1209 in [we]ta - blocker: open-codes; values from context only.
+- 00193: 1307, 1530 in [Ul]fe[ld] and 1045 [Bonneval] (L02, L08) - blocker: open-codes; values from context only.
+- 00193: 1136 in [sy]sselsatt (L11) - blocker: open-codes; value from context only (also in V. Kvant's table, context only).

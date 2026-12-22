@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "target": "figaro1898shifted",
+  "title": "Le Figaro header-shifted A=N numeric notices series (1898-1899, 5 notices: cat. 6139, 6141, 6143, 6144, 6146)",
+  "documents": [
+    {
+      "id": "6139",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1898-07-02, classified notices, header 2.; Müller crop 18980702-2.jpg",
+      "year": 1898,
+      "date": "1898-07-02",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointers via issues #2435/#2466 to aureleindicia/figaro-cryptogrammes and Dani-Navarr0/Ciphers; visually verified against Müller crop."
+      },
+      "length": {
+        "tokens": 16,
+        "unit": "symbols",
+        "file": "notices/6139/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18980702-2.jpg (SHA-256 ed2419234d0e8bfb207fec2490d74c9819f57f605319323f2a219186b6c0ed9f; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6141",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1898-09-17, classified notices, header 5.; Müller crop 18980917.jpg",
+      "year": 1898,
+      "date": "1898-09-17",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointers via issues #2435/#2466 to aureleindicia/figaro-cryptogrammes and Dani-Navarr0/Ciphers; visually verified against Müller crop."
+      },
+      "length": {
+        "tokens": 17,
+        "unit": "symbols",
+        "file": "notices/6141/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18980917.jpg (SHA-256 06791005f289de307239389a62a54fec32d1cfff93293c55f112b787cd801de8; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6143",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1898-10-16, classified notices, header 2.; Müller crop 18981016-2.jpg",
+      "year": 1898,
+      "date": "1898-10-16",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointers via issues #2435/#2466 to aureleindicia/figaro-cryptogrammes and Dani-Navarr0/Ciphers; visually verified against Müller crop."
+      },
+      "length": {
+        "tokens": 20,
+        "unit": "symbols",
+        "file": "notices/6143/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18981016-2.jpg (SHA-256 413133df346f33fd286612c5e2216ee556c8ad3ef045282b9db649fa741b56fa; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6144",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1898-10-22, classified notices, header 2.; Müller crop 18981022-2.jpg",
+      "year": 1898,
+      "date": "1898-10-22",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointers via issues #2435/#2466 to aureleindicia/figaro-cryptogrammes and Dani-Navarr0/Ciphers; visually verified against Müller crop."
+      },
+      "length": {
+        "tokens": 20,
+        "unit": "symbols",
+        "file": "notices/6144/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18981022-2.jpg (SHA-256 db3500540207e5c50acf0554ff799ff08f0675a38e72a508b1dc2e92ee61cff0; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6146",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1899-02-23, classified notices, header 3.; Müller crop 18990223.jpg",
+      "year": 1899,
+      "date": "1899-02-23",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Pointers via issues #2435/#2466 to aureleindicia/figaro-cryptogrammes and Dani-Navarr0/Ciphers; visually verified against Müller crop."
+      },
+      "length": {
+        "tokens": 20,
+        "unit": "symbols",
+        "file": "notices/6146/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18990223.jpg (SHA-256 be6a15d5c130192115672fed429619ad749c4994db2dbbcda77c0fbcfa3e3074; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "26-letter shifted numerical substitution keyed by the printed prefix number 2. (A=2).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 13,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "partial"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 294, 297, 448–450) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 1898-1899 2 family); pointers via issue #2435.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription from facsimile crop, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 20 enciphered tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "26-letter shifted numerical substitution keyed by the printed prefix number 2. (A=2).",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2973, AI agent review): control.py path fixed and the five controls re-run (z = 4.60, 5.61, 5.88, 7.25, 7.83, 0/5,000); prior_solution restored to the author's first record (found before the attempt through issue #2435, not used), which a later revision had changed to \"after reading\"; words left open counted as holes (10 of 33); expansions bracketed in the readings.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Header-shifted 26-letter numeric alphabet where the leading heading numeral N sets A = N (mod 26; A=2 in #6139/#6143/#6144, A=5 in #6141, A=3 in #6146).",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #6139, #6141, #6143, #6144, and #6146 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Published readings in dechiffrements/CATALOGUE.md (lines 294, 297, and 448–450)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published readings for all five notices in Dani-Navarr0/Ciphers (1898-1899 2 family)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimiles."
+      },
+      {
+        "who": "vandergalien",
+        "role": "pointer",
+        "note": "Pointed out prior references in issues #2435/#2466."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6139",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Telegraphic; four of six words are expansions, tm is open and there is an unread mark at the right edge."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Suffering, waiting, begging, write; [tm, open] madly.",
+        "read_share": 0.166667,
+        "cipher_words": 6,
+        "holes": 5,
+        "transcription": "notices/6139/transcription.txt",
+        "decryption": "notices/6139/decryption.txt",
+        "reading": "notices/6139/reading.md",
+        "translation": "notices/6139/translation.md"
+      },
+      {
+        "doc": "6141",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Forgetting you torments me; hard to live like this.",
+        "read_share": 0.333333,
+        "cipher_words": 6,
+        "holes": 4,
+        "transcription": "notices/6141/transcription.txt",
+        "decryption": "notices/6141/decryption.txt",
+        "reading": "notices/6141/reading.md",
+        "translation": "notices/6141/translation.md"
+      },
+      {
+        "doc": "6143",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear, but fai : t may be fai[re] t[ant] or fai[s]-t[u]."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Tell me what is wrong with you to make me suffer so much.",
+        "read_share": 0.272727,
+        "cipher_words": 11,
+        "holes": 8,
+        "transcription": "notices/6143/transcription.txt",
+        "decryption": "notices/6143/decryption.txt",
+        "reading": "notices/6143/reading.md",
+        "translation": "notices/6143/translation.md"
+      },
+      {
+        "doc": "6144",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; ecoute and priere are exact, the rest is expansion."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Listen, supreme prayer, write.",
+        "read_share": 0.5,
+        "cipher_words": 4,
+        "holes": 2,
+        "transcription": "notices/6144/transcription.txt",
+        "decryption": "notices/6144/decryption.txt",
+        "reading": "notices/6144/reading.md",
+        "translation": "notices/6144/translation.md"
+      },
+      {
+        "doc": "6146",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "The opening, pleure av[ec] t[oi], makes sense; cherit and sou are left open."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Weeping with you, your [cherit] [sou] (right edge cut; left open).",
+        "read_share": 0.333333,
+        "cipher_words": 6,
+        "holes": 4,
+        "transcription": "notices/6146/transcription.txt",
+        "decryption": "notices/6146/decryption.txt",
+        "reading": "notices/6146/reading.md",
+        "translation": "notices/6146/translation.md"
+      }
+    ],
+    "key_file": [
+      "notices/6139/key.tsv",
+      "notices/6141/key.tsv",
+      "notices/6143/key.tsv",
+      "notices/6144/key.tsv",
+      "notices/6146/key.tsv"
+    ],
+    "fraction_read": 0.303,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "10 of 33 cipher words sure, 23 holes: 20 telegraphic expansions and 3 words left open in braces (tm in #6139, cherit and sou in #6146). The replay across 5 notices (93 units) gives 13/33 words exact, 20 marked.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "All 5 notices pass 5,000-trial random key permutation controls with 0/5,000 exceedances (z = 4.60 to 7.83); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "Dense telegraphic abbreviations across #6139/#6141/#6143/#6144/#6146 and open spans {tm} in #6139 and {cherit}/{sou} at the cut right edge of #6146",
+        "blocker": "too-short"
+      }
+    ]
+  }
+}

@@ -671,7 +671,9 @@ def check_slug(slug):
     print(f'{slug}: write-up surfaces')
     item(bool(page), f'docs/{slug}.html exists')
     if page:
-        item('<section class="hero">' in page, 'page has a <section class="hero"> (kicker, h1, sub, meta)')
+        # _openings.py turns class="hero" into class="hero op ..." when it builds the page's opening
+        hero = re.search(r'<section class="hero(?: op[^"]*)?">', page)
+        item(bool(hero), 'page has a <section class="hero"> (kicker, h1, sub, meta)')
         item('<p class="meta">' in page, 'hero has the <p class="meta"> byline the builder stamps')
         # the builder adds the outcome and credits lines from the profile; a slug the builder cannot match to its
         # folder (paets1673-feb vs paets1673_feb, 8 Dec 2026) builds a page without them and nothing else notices
@@ -700,7 +702,7 @@ def check_slug(slug):
             item(bool(rec.get('claims')), 'a separate reviewer checked the page\'s claims against its sources (python docs/_check_writeup.py '
                  f'--reviewed {slug} --claims-reviewed; see .claude/skills/writeup/claims-review.md)', warn=True)
         item(bool(re.search(r'<h2[^>]*>.*?Sources', page, re.S)), 'a Sources section', warn=True)
-        hero_end = page.find('</section>', page.find('<section class="hero">'))
+        hero_end = page.find('</section>', hero.start()) if hero else -1
         item(hero_end >= 0 and bool(re.match(r'\s*<main>', page[hero_end + 10:])),
              '<main> opens right after the hero (without it the body has no margins and no contents strip)')
         item(bool(re.search(r'<main>\s*(<nav class="toc".*?</nav>\s*)?(<figure class="lead">.*?</figure>\s*)?<div class="callout[" ]', page, re.S)),

@@ -307,6 +307,102 @@
     "image_quality": "good",
     "notes": "Two separately frozen transcriptions of one image agree on 404 of 405 baseline groups. L03 group 7 reads 1834 by comparison with 1833 of the same line. A supralinear 1825 stays outside the baseline count."
    }
+  },
+  {
+   "id": "R0003635_00109",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/26 (image series R0003635), image 00109 (left and right pages, complete bare spread)",
+   "date": "early 1741",
+   "year": 1741,
+   "country": "Sweden",
+   "route": "Carl Fredrik Höpken and Edvard Carlson, Constantinople -> Chancellery President, Stockholm",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 2,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Bare cipher page with no contemporary interlinear gloss."
+   },
+   "length": {
+    "tokens": 246,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_2026-12-21_R0003635_00109/transcription.txt",
+    "distinct": 100
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF native-resolution scan (lbiiif.riksarkivet.se, R0003635, image 00109)",
+    "image_quality": "good",
+    "notes": "Pre-counted 20 cipher lines; two independent blind AI readers (245/246 (99.59%) [L: 144/144 = 100.00%; R: 101/102 = 99.02%] agreement) plus blind tie-breaker; frozen SHA-256 654b831a3e2de215f82d4cf4466062583259c524bb70f21fca6b59d37b83594c recorded before decoding.",
+    "corrections": 1
+   }
+  },
+  {
+   "id": "R0003635_00157",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/26 (image series R0003635), image 00157 (left page, 15 bare cipher lines)",
+   "date": "early 1741",
+   "year": 1741,
+   "country": "Sweden",
+   "route": "Carl Fredrik Höpken and Edvard Carlson, Constantinople -> Chancellery President, Stockholm",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Bare cipher page with no contemporary interlinear gloss."
+   },
+   "length": {
+    "tokens": 223,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_2026-12-21_R0003635_00157/transcription.txt",
+    "distinct": 104
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF native-resolution scan (lbiiif.riksarkivet.se, R0003635, image 00157)",
+    "image_quality": "good",
+    "notes": "Pre-counted 15 cipher lines; two independent blind AI readers (219/223 (98.21%) agreement) plus blind tie-breaker; frozen SHA-256 b585eb12cc7ac7fc246fa840a79ad6adbeed99db6565b9150058d8f0f312ea57 recorded before decoding.",
+    "corrections": 4
+   }
+  },
+  {
+   "id": "R0003635_00193",
+   "read": "read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/26 (image series R0003635), image 00193 (left page; right page is cleartext dated Pera i Constantinople d. 6/17 Martii 1741, signed Fr. Höpken, Edv. Carlson)",
+   "date": "6/17 March 1741",
+   "year": 1741,
+   "country": "Sweden",
+   "route": "Carl Fredrik Höpken and Edvard Carlson, Constantinople -> Chancellery President, Stockholm",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 1,
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "Bare cipher page with no contemporary interlinear gloss."
+   },
+   "length": {
+    "tokens": 158,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_2026-12-21_R0003635_00193/transcription.txt",
+    "distinct": 89
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF native-resolution scan (lbiiif.riksarkivet.se, R0003635, image 00193)",
+    "image_quality": "good",
+    "notes": "Pre-counted 13 cipher lines; two independent blind AI readers (157/158 (99.37%) agreement) plus blind tie-breaker; frozen SHA-256 d2c7bbe2b10d6d45376d0d27f2b858c7f46cfb3b475a09dd3b46ddc3fbb8fe52 recorded before decoding.",
+    "corrections": 1
+   }
   }
  ],
  "system": {
@@ -768,6 +864,22 @@
    "kind": "verification",
    "result": "worked",
    "what": "Catalogue 2246: the image 53 key reading, frozen on 12 Dec, compared with the chancery gloss on image 50, the glossed copy of the same dispatch (issue #2048). 346 of 405 groups agree letter for letter; 375 of the 381 read groups give the same word; the gloss supplies 23 of the 24 unread groups; four conflicts with the base key are recorded. Image 53 R06 group 1 reads 1603. One reader (Claude Opus 5.5) transcribed the gloss. addendum_image53/gloss50/."
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "solver",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "key_1742.tsv of this folder applied to three pages of 1741 (R0003635), transcribed blind; shuffled-key controls of 1,000 keys per page, none reaches the key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #3015, AI agent review): images 109 (left page), 157 and 193 of R0003635 compared with the scans, no difference found; replays and controls reproduce. Page 109 recounted: four words with something supplied, not three, so 94 of 98 (95.9%), corrected in the profile and the two notes. Reading reviews grade B on the three pages.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -1000,6 +1112,18 @@
     "date": "2026-12-12",
     "source": "addendum_image53/README.md",
     "covers": "catalogue 2246, R0003628 image 53"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "three pages of 1741 of vol. I/9/26 (R0003635) read with the key of this folder (D. Bourdeau and lccompany); the key is not changed",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "williamsv",
+    "role": "transcription",
+    "note": "the same pages, two blind AI readers and a tie-breaker, then every group compared with the scan again",
+    "date": "2026-12-21"
    }
   ],
   "key_file": [
@@ -1138,6 +1262,11 @@
     "item": "Image 53 of I/9/25: supralinear 1825 and doubled tall stroke on R06",
     "blocker": "illegible",
     "detail": "The digits of 1825 are visible. Its possible insertion and the function of the R06 mark are unresolved."
+   },
+   {
+    "item": "R0003635 images 00109, 00157, 00193: code groups the key does not give",
+    "blocker": "open-codes",
+    "detail": "listed in NOTES.md, section on the added pages; values from context stay bracketed"
    }
   ],
   "texts": [
@@ -1294,6 +1423,51 @@
     "clear_markup": "⟨⟩",
     "summary": "The dispatch fears an outbreak of open rebellion and describes complaints to the Ottoman Porte over runaway slaves. It says the minister has little time beyond hearing the complainants.",
     "note": "Known-key application of the published second-code base. There are 345 confirmed groups of 405 baseline groups. Weak values, supplied passages and later witnesses are marked. Pending an independent word-level audit, the opening is outside the existing dossier aggregate."
+   },
+   {
+    "doc": "R0003635_00109",
+    "reading_review": {"grade": "B", "by": "PR review of #3015 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 94 of 98 words with nothing supplied (95.9%). All lines of the left page compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 3.80."},
+    "label": "R0003635_00109: despatch of early 1741",
+    "transcription": "addendum_2026-12-21_R0003635_00109/transcription.txt",
+    "decryption": "addendum_2026-12-21_R0003635_00109/decryption.txt",
+    "reading": "addendum_2026-12-21_R0003635_00109/reading.md",
+    "translation": "addendum_2026-12-21_R0003635_00109/translation.md",
+    "language": "sv",
+    "state": "read",
+    "cipher_words": 98,
+    "holes": 4,
+    "read_share": 0.959,
+    "summary": "The Swedish dragoman is taken to a high Ottoman officer, read as the kiaya, who says the Porte will never ask for the remaining muskets and may soon do Sweden a far greater favour; it is time to settle the thank-you presents."
+   },
+   {
+    "doc": "R0003635_00157",
+    "reading_review": {"grade": "B", "by": "PR review of #3015 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 80 of 86 words with nothing supplied (93.0%), read in part. All 15 lines compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 3.71."},
+    "label": "R0003635_00157: despatch of early 1741, on the ambassadors' entries",
+    "transcription": "addendum_2026-12-21_R0003635_00157/transcription.txt",
+    "decryption": "addendum_2026-12-21_R0003635_00157/decryption.txt",
+    "reading": "addendum_2026-12-21_R0003635_00157/reading.md",
+    "translation": "addendum_2026-12-21_R0003635_00157/translation.md",
+    "language": "sv",
+    "state": "read in part",
+    "cipher_words": 86,
+    "holes": 6,
+    "read_share": 0.93,
+    "summary": "The Russian ambassador moved up from Silivri without leave; the Porte's dragoman told him to make his entry on Saturday, so that he had no time to bargain over the ceremonial. The dragoman also explains how the negotiation with Count Ulfeld was closed, and passes on Bonneval's word on the French ambassador's pretended illness."
+   },
+   {
+    "doc": "R0003635_00193",
+    "reading_review": {"grade": "B", "by": "PR review of #3015 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 57 of 60 words with nothing supplied (95.0%), exactly at the bar. All 13 lines and the cancelled gloss compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 4.42."},
+    "label": "R0003635_00193: despatch of 6/17 March 1741",
+    "transcription": "addendum_2026-12-21_R0003635_00193/transcription.txt",
+    "decryption": "addendum_2026-12-21_R0003635_00193/decryption.txt",
+    "reading": "addendum_2026-12-21_R0003635_00193/reading.md",
+    "translation": "addendum_2026-12-21_R0003635_00193/translation.md",
+    "language": "sv",
+    "state": "read",
+    "cipher_words": 60,
+    "holes": 3,
+    "read_share": 0.95,
+    "summary": "The Russian ambassador still camps outside the city while the Russian councillors press for the ceremonial Count Ulfeld had; the French ambassador is kept back by headwinds and his predecessor is calling in money lent at interest before going home."
    }
   ],
   "notes": "Not part of this target and not worked: other glossed or first-code pages of the volumes, a three-digit code, catalogue 2241 and the rest of 2244 (volume I/9/28 beyond images 227-229; image 482 is in another code) (see NOTES). The Khan of Crimea's letter (images 227-229 of I/9/28) is a glossed page read from its contemporary gloss and tested on the frozen key (487 of 602 groups); like Lit. A it is not counted in fraction_read. The rest of the Castellane exchange (image 50 right page, images 51-54, 1,961 groups) was contributed on 16 Nov 2026 as reply_oct1741_cont and is not counted in fraction_read.",

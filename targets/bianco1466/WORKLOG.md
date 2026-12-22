@@ -1,0 +1,27 @@
+# WORKLOG: targets/bianco1466 (Catalogue #1321)
+
+- 2026-12-12 (ajbeling, Claude Opus 5.5): Paired BnF italien 1591 f. 348r-v with Cremona, Biblioteca Statale, ms. Albertoni 97, f. 150v (DECODE R2853/R10067, "Zifra cum Johanne Blanco ducali cancellario", 31 Aug 1465).
+- 2026-12-12 (ajbeling, Claude Opus 5.5): Two blind AI helper transcriptions of f. 348r-v settled into `transcription_f348.txt` (958 tokens, 90.9% agreement pre-settlement, 69 blocks settled on crops); key read twice (`key_A.tsv`, `key_B.tsv`) into `key_albertoni97_f150v.tsv`.
+- 2026-12-12 01:39:01 GMT (ajbeling): Frozen test plan stamped with DigiCert (`verification/freeze/MANIFEST_digicert.tsr`). Result: Italian word coverage 0.214 vs 1,000 shuffled keys (max 0.117, z = 9.0). Pass.
+- 2026-12-12 (ajbeling): Post-test key corrections (`verification/v3/key_v3.tsv`): coverage 0.277, 23 holes, 21 fuzzy matches. Reading (`reading_f348.txt`): 117/240 (48.8%) strict, 169/240 (70.4%) with v3 corrections. Class: `not read`.
+- 2026-12-21 (kubafracek, Gemini Helium High orchestrated by Gemini Neon): Collision check for `1321`, `bianco`, `1591`; confirmed `targets/bianco1466` already exists on `upstream/main` ("one key, one entry" — extended in place, no duplicate folder).
+- 2026-12-21 (kubafracek, Gemini Helium High): Downloaded full-resolution Gallica IIIF scans of BnF italien 1591 (`btv1b100373919`) views 358 (`f. 348r`, 3869x2724) and 359 (`f. 348v`, 3877x2716) into local temp workspace (not committed).
+- 2026-12-21 (kubafracek, Gemini Helium High): Checked Gallica views 136-143 (`ff. 131-135` of BnF italien 1591) for possible 1465 key clues; ruled out all five as different keys (`f. 131/132`: `adi xx augti 1465, Zifra cum quodam amico`; `f. 133`: grid-nomenclator key; `f. 134`: `Cum Cristoforo Sagramoro`; `f. 135`: `cu Nicolao de Secco`).
+- 2026-12-21 (kubafracek, Gemini Helium High): Checked local workspace for higher-res Cremona Albertoni 97 f. 150v or Cerioni 1970 II; none available locally (only ff. 48r and Alessandro Sforza keys in `HistoricalCiphers`). DECODE requires login; Ilardi III (1981) and Mandrot IV (1923) remain unchecked.
+- 2026-12-21 (kubafracek, Gemini Helium High): Visually inspected 2x-3x zoomed crops of `f. 348r` (lines R01-R12) and `f. 348v` (lines V01-V06). Key visual findings:
+  - `V06_1`: token transcribed `e_` clearly has both overbar and underbar (`e^_`, = `et`).
+  - `R05_1`: `x^,` in `adf<x^,>o` shows `x^` (`oc`) with dot/smudge, matching `ad foco et fiama`.
+  - `R12_2`: `x~?` in `arogagnano` matches `x"` (`om`) in `R02_2`'s `romagnano`.
+  - `R06_2` and `V05_1`: `o/` (diagonal-slashed `o`) visually confirmed on both leaves (`dux Venetorum` in `key_B.tsv`; historical anomaly noted for `f. 348v`).
+  - `V05_2`: `. o', .` shows dot below and flanking dots (very faint/uncertain dot above; kept `re ferdinando` from `key_B.tsv` and context, flagged as doubt).
+  - `V05_1`: `c 4` in `figlia` resembles straight `c t` (`ig`), consistent with `figlia` (also `R05_3` `consilio`, `V03_2` `ligare`).
+  - `R04_3`: `e_` clearly lacks overbar (distinct from nearby `e^_`), yet reads `et` in `getare` (`et getare ad foco et fiama`).
+  - `R03_2`/`R10_1`/`V04_2`/`V06_1`: `x',` shows dot above + dot below/tail across both `ol` (`foliberata`, `volentieri`, `sola`, `picola`) and `ot` (`potinano`, `tempo`, `uno trato`, `potentie`, `tanto`) contexts.
+- 2026-12-21 (kubafracek, Gemini Helium High): Tested Italian 4-gram LM scan (noisy due to TSV corpus headers — rejected, not relied on) and exact marginal coverage tests on the fixed frozen `lex_italian.txt` from `verification/freeze/`. Built `verification/v4/key_v4.tsv` with 9 evidence-backed entries (`n {dot-dash}=l`, `r 4=in`, `a' 4=as`, `t' 4=un`, `c' t=im`, `e_=et`, `c~=od`, `x' t=od`, `e t {div}=ll`). [Review of PR #2992: `x' t`, `e t {div}` and `e_` rest on one place each and are provisional; the coverage below is measured on the letter the values were fitted to, so it is not an independent test.]
+- 2026-12-21 (kubafracek, Gemini Helium High): Ran `decode_v4.py` -> `decryption_f348_v4.txt`. Metrics vs prior versions:
+  - Fixed frozen `lex_italian.txt` coverage: 0.2141 (frozen) -> 0.2772 (v3) -> 0.3198 (v4; 1035 spelled letters).
+  - Unparsed key holes: 26 (frozen) -> 23 (v3) -> 13 (v4).
+  - Fuzzy tail matches: 36 (frozen) -> 21 (v3) -> 0 (v4).
+  - `docs/_check_reading.py` on unspaced decode: 0.429 (frozen, 12/28, holes 0.162) -> 0.607 (v3, 17/28, holes 0.116) -> 0.724 (v4, 21/29, holes 0.068; `coverage=0.801`).
+  - `reading_f348_v4.txt`: 116 plain (47.0%) + 87 `~` + 44 `?` = 247 cipher words (203/247 = 82.2% with v3+v4 corrections).
+- 2026-12-21 (kubafracek, Gemini Helium High): Preserved `class: "not read"` honestly because strict frozen-key read share remains under 80%, `verification/v3` and `v4` key corrections still need checking against a higher-res image of Cremona ms. Albertoni 97 f. 150v, and Ilardi III / Mandrot IV have not been checked.

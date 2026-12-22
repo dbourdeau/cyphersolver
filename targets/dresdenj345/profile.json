@@ -57,7 +57,7 @@
    "year": "unknown",
    "country": "unknown",
    "language": "German",
-   "read": "not read",
+   "read": "read",
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
@@ -81,7 +81,7 @@
    "year": "unknown",
    "country": "unknown",
    "language": "German",
-   "read": "read in part",
+   "read": "read",
    "cleartext_in_document": "none",
    "plaintext": {
     "location": [
@@ -159,10 +159,17 @@
    "kind": "reading",
    "what": "Applied the manuscript alphabet on f. 248v to 62 continuation lines beginning below the drawings on f. 250r. The first 20 were frozen as visual sign rows before applying the key. The remaining 42 were transcribed with the key known.",
    "result": "worked"
+  },
+  {"date": "2026-12-18", "kind": "verification", "what": "Record check against the README read bar (Claude Opus 5.5, AI agent of Andrew Beling; not a person; no image opened). The f. 250r opening (four lines, 18 cipher words) builds a clear sentence, Beck and Panesar's joined text in editorial-notes.md: 17 of 18 words read, the hole is the doubtful first sign. Beck and Panesar's editorial-notes.md already identified these lines as the opening of a third text, with seven diagrams following, and asked to keep them as \"a separate, partial item\"; the item stays separate and out of the recipes' counts, but since the continuation now carries the rest of that text it is proposed as read (their call and the maintainers'): given its reading and translation files and set to read under the short-text floor; with the continuation it is 397 of 405 words (0.980). research/reading_audit/v10_relabel.py on the continuation's reading.md gives 0.941 only because it scores the editorial marks for drawings ([figures], [terminal marks], [drawing on verso], [dark mark], [℞]: 10) and counts each two-letter alternative such as [s|t] as two holes; without those, 0.979. Every hole is an illegible or doubtful sign, so the class is set to read for ff. 249r-251v.", "result": "worked"},
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #3010, AI agent review): replay rerun (380 of 387); the class read accepted by the maintainers for ff. 249r-251v; reading review recorded for f. 250r, lines 1-4. No image opened.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "read with known key",
   "method_basis": "The facing manuscript alphabet on f. 248v gives the sign values.",
@@ -171,7 +178,7 @@
   ],
   "fraction_read": 0.9952,
   "fraction_read_method": "measured",
-  "fraction_read_source": "In the earlier transcription, 1,463 of 1,470 signs carry values, including 710 on f. 249r, 664 on f. 249v and 89 in the opening on f. 250r. Seven signs remain unread. Clear numerals are excluded. The earlier word count covers the two recipes only, 150/154 on f. 249r and 155/156 on f. 249v, or 305/310. The continuation has 1,799 unambiguous sign positions out of 1,806. Its sign count is separate from both earlier measures.",
+  "fraction_read_source": "In the earlier transcription, 1,463 of 1,470 signs carry values, including 710 on f. 249r, 664 on f. 249v and 89 in the opening on f. 250r. Seven signs remain unread. Clear numerals are excluded. The earlier word count covers the two recipes only, 150/154 on f. 249r and 155/156 on f. 249v, or 305/310. The continuation has 1,799 unambiguous sign positions out of 1,806. Its sign count is separate from both earlier measures. By words (18 Dec 2026): 150/154 (f. 249r), 155/156 (f. 249v), 17/18 (f. 250r lines 1-4, short-text floor) and 380/387 (continuation), every hole an illegible or doubtful sign. The target covers ff. 249r-251v, ending at the ruled blank on f. 251v; the cipher leaves after it, to f. 259r, are catalogue 1164 and outside this target.",
   "verification": [
    "key confirms"
   ],
@@ -239,10 +246,23 @@
     "doc": "250r",
     "transcription": "250r-transcription.txt",
     "decryption": "250r-literal.tsv",
-    "state": "decoded, not read",
-    "summary": "The first four cipher lines of a third text, announcing the characters of the seven planets, Saturn first; a fragment, not part of either recipe.",
+    "reading": "250r-reading.md",
+    "translation": "250r-translation.md",
+    "state": "read",
+    "read_share": 0.944,
+    "cipher_words": 18,
+    "holes": 1,
+    "floor_used": true,
+    "summary": "The four cipher lines above the seven planetary drawings on f. 250r: the writer announces that he will now write the characters of the seven planets, Saturn first, then the others in order. The drawings follow, and the text goes on below them (the continuation entry).",
     "language": "de",
-    "label": "Folio 250r, the opening of a third text"
+    "label": "Folio 250r, lines 1-4: the opening of the third text",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3010 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "Opening of the third text, four lines: one coherent German sentence, translated. 17 of 18 cipher words read, the first word open ([?un], Nun by sense); read under the short-text floor. Larry Beck and Sonny Panesar filed it as a partial item, before the continuation on ff. 250r-251v was read. Replay rerun; the image was not opened for this review."
+    },
+    "note": "18 Dec 2026: 17 of 18 cipher words read; the one hole is the first word, whose first sign is doubtful ([?un], Nun by sense). Read under the short-text floor (fewer than 40 cipher words, at most 2 holes). The joined German and the English are Larry Beck and Sonny Panesar's (editorial-notes.md), copied unchanged into 250r-reading.md and 250r-translation.md. Counted with the continuation as one text, the third text is 397 of 405 cipher words (0.980, the continuation's own 380 of 387 plus these lines), so its class does not depend on the floor. Earlier labelled decoded, not read. Beck and Panesar identified the lines as the opening of a third text and asked to keep them as a separate, partial item (editorial-notes.md); the item stays separate, and is recorded as read because the continuation now carries the rest of the text (accepted by the maintainers on 21 Dec 2026, PR #3010)."
    },
    {
     "doc": "250r-251v-continuation",
@@ -276,9 +296,9 @@
     "blocker": "illegible"
    },
    {
-    "item": "beginning of the third text on f. 250r",
+    "item": "first sign of the third text on f. 250r ([?un], Nun by sense)",
     "blocker": "illegible",
-    "detail": "The first cipher sign is doubtful. The later leaves are outside the scope of these two recipes."
+    "detail": "The first cipher sign is doubtful; it is the one hole of the four opening lines. The leaves after f. 251v (catalogue 1164) are outside this target."
    },
    {
     "item": "Doubtful signs in the continuation on ff. 250r–251v",

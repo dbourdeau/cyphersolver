@@ -13,10 +13,21 @@ P1/P5/P9/P12 are 1024-px page overviews, the rest high-resolution strips). Image
 
 Tomokiyo's Nevers cipher **no. 35**, BnF fr. 3995 f. 64 ("Per Cavare 1590"), Gallica `btv1b525085665` canvas 131
 (7348 × 6032, fetch with a browser User-Agent; canvas 130 is the blank verso). Figures 11–40 letters with homophones:
-11 m 12 f 13 a 14 h 15 e 16 n 17 p 18 g 19 b 20 z 21 d 22 a 23 t 24 u 25 o 28 u 30 l 31 r 32 i 33 c 34 t 35 o 36 e
+11 m 12 f 13 a 14 h 15 e 16 n 17 p 18 g 19 b 20 z 21 d 22 a 23 t 24 u 25 o 28 u 30 l 31 r 32 i 33 q 34 i 35 o 36 e
 37 i 38 a 39 o 40 s (26 Inglesi, 27 Venetia, 29 Consiglio); 41–99 words and names (80 Francesi, 81 Spagna, 84 Francia,
 96 Spagnoli, 97 Roma …); overbarred figures and signs for names and words (● che, ⊡ S. Ecc.za, ⊕ S. Alt.a …).
-An overbar on a letter figure doubles it. No prior decipherment found (DECODE: Non-decrypted; Tomokiyo lists the key,
+An overbar on a letter figure doubles it.
+
+Correction of 22 Dec 2026: 33 is q and 34 is i on the sheet; `key.tsv` had c and t. Brice Dudout's transcription of the
+sheet (issue #3021, with Claude agents) has 34 = i and left 33 open between R, l and a tailed Q; an AI review of the
+issue then looked at the sheet on Gallica and settled 34 = i and 33 = q. The letter confirms 33 ("alla qu|ale", "in quello"), and
+34 = i was already used in the reading ("si vede", "Italiani"). `dec.py` also had 32 = t and 36 = c; the sheet has i and e.
+The list 11–40 on the sheet has no c: 36 carries the same E as 15, and the letter uses 36 for c ("contro", "cotesto",
+"come") as well as for e ("effetti"). The decoders were run again with these values: "alla qu", "in que" and "il [60]" now
+come out directly, the unread stretches stay unread, and the reading and its counts do not change. The other numbers of
+the sheet that this file does not list are in Brice Dudout's transcription in the issue (`n35.tsv`), not yet added here.
+
+No prior decipherment found (DECODE: Non-decrypted; Tomokiyo lists the key,
 not this letter).
 
 ## Reading so far (f. 92r, `ct_92r.txt`, `beam.py`)

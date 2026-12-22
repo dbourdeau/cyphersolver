@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "swet1921",
-  "title": "SWET, Berlin and Moscow, April–August 1921 · 115 dispatches under the Russian table (669 and Polish copies)",
+  "title": "SWET, Berlin and Moscow, April–August 1921 · 116 dispatches under the Russian table (669 and Polish copies)",
   "documents": [
     {
       "id": "638",
@@ -3797,6 +3797,39 @@
         "from": "Berlin",
         "to": "Moscow"
       }
+    },
+    {
+      "id": "590",
+      "read": "read in part",
+      "shelfmark": "CAW-WBH I.301.8.660 part 3, PDF p. 95 (pencil folio 374) · catalogue 6254",
+      "date": "30 June 1921",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin to Moscow",
+      "language": "Russian",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false
+      },
+      "length": {
+        "tokens": 120,
+        "unit": "code groups",
+        "measured": true,
+        "file": "texts/590/cipher.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "source": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=95",
+        "notes": "Typed Polish interception copy. Transcribed for David Oranchak with Claude Opus 5.5 (issue #3005); compared once with the page image in the review of the issue (AI agent), no difference. Counts the opener and 119 body fields, one of them lost (six typed dots), excluding three service counters."
+      },
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      }
     }
   ],
   "system": {
@@ -3839,7 +3872,7 @@
       "cleartext context",
       "crib"
     ],
-    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 has had internal model review. Nos. 621, 619, 676 and 322 have a single model reader of the Russian and no human reader.",
+    "human_role": "Craig Vander Galien reviewed the earlier edition. The additional reading of 458 has had internal model review. Nos. 621, 619, 676 and 322 have a single model reader of the Russian and no human reader. No. 590 was submitted by David Oranchak, worked with Claude; no human reader of the Russian is recorded.",
     "models": [
       "OpenAI Codex",
       "Google Gemini",
@@ -4054,6 +4087,15 @@
       "kind": "reading",
       "what": "Readings by one model reader, who also ran the measurement. Words restored after the measurement by a one-digit repair are listed apart and not counted: 621 1, 619 6, 676 1, 322 14.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "exhaustive search"
+      ],
+      "result": "worked",
+      "what": "No. 590 (David Oranchak, issue #3005): both indicators give order 090 and 572 digits. The bank's order 090 (dispatch 369) gives damaged Russian; exchanging the read-out of columns 3 and 7 (order 090b), picked from 231 single exchanges, gives connected Russian. Table unchanged. Rechecked 21 Dec 2026 with the edition's own pair score: 090 -0.218 per pair, 090b 0.556, next best exchange -0.201; best of 232 orders over 999 shuffles of the groups -1.136."
     }
   ],
   "outcome": {
@@ -4106,6 +4148,13 @@
         "role": "solution",
         "date": "2026-12-18",
         "note": "Extension to Nos. 621, 619, 676 and 322: transcription, order prediction (621, 619, 676) and search (322), one measurement per document, readings. Prepared with Claude agents."
+      },
+      {
+        "who": "oranchak",
+        "role": "solution",
+        "date": "2026-12-21",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/3005",
+        "note": "No. 590 (catalogue 6254): transcription, the match with the SWET table, order 090b, reading and translation, with Claude Opus 5.5. The table and order 090 are Craig Vander Galien's."
       }
     ],
     "texts": [
@@ -7191,39 +7240,64 @@
           "date": "2026-12-18",
           "note": "Coherent Russian on Polish policy, May 1921 (sanctions, Brussels conference, Hymans, Dąbski and Witos, army cuts); replay gives 72/90 with the width-22 order, fill 4 and three doublons dropped; 14 words restored after the measurement and немер (word 79) not counted. First page checked on PDF p. 55."
         }
+      },
+      {
+        "doc": "590",
+        "label": "No. 590 · catalogue 6254",
+        "language": "ru",
+        "state": "read in part",
+        "transcription": "texts/590/cipher.txt",
+        "decryption": [
+          "texts/590/literal.txt",
+          "texts/590/pairs.tsv"
+        ],
+        "reading": "texts/590/ru.txt",
+        "translation": "texts/590/en.txt",
+        "clear_markup": "⟨⟩",
+        "summary": "A question for the Dashnaks about a Central Committee delegation to Riga, Kopp's reports on Wiedenfeld, and visas for fur traders.",
+        "cipher_words": 67,
+        "holes": 24,
+        "read_share": 0.641791,
+        "note": "Only words given in full by the typed digits count. Oranchak's page counts 45 of 67; here Цека and Литвинову are also holes, because the pair beside each word (a quotation mark) has a masked digit.",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3005 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-21",
+          "note": "Connected Russian throughout: the Dashnaks' question about the Tseka delegation to Riga, Kopp's nos. 561 and 573 on Wiedenfeld, visas for the fur traders. Decode rebuilt from the issue's groups with key.tsv unchanged; 43/67 words literal, 24 holes, one word (выенымара) unread. Groups compared with the page image."
+        }
       }
     ],
-    "fraction_read": 0.763727,
+    "fraction_read": 0.762666,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read_source": "5828/7631 estimated cipher words over the 108 bodies read or read in part. The seven decoded, not read (181, 269, 446, 0120, 240, 241, 278 of 21 April) are not counted. Every doubtful or supplied word counts as a hole. Excludes clear matter, punctuation and duplicate receptions. See division.txt and NOTES.",
     "validation": {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "model": "ru-caw",
       "file": "validation.tsv",
-      "tokens": 32217,
+      "tokens": 32467,
       "types": 96,
-      "tokens_per_type": 335.59,
-      "score": -2.545,
+      "tokens_per_type": 338.2,
+      "score": -2.547,
       "nulls": {
         "random keys": {
           "n": 200,
           "mean": -4.877,
           "sd": 0.114,
-          "max": -4.591,
+          "max": -4.593,
           "z": 20.4,
           "p": 0.005
         },
         "shuffled refit": {
           "n": 6,
-          "mean": -4.127,
-          "sd": 0.011,
-          "max": -4.113,
-          "z": 144.6,
+          "mean": -4.123,
+          "sd": 0.006,
+          "max": -4.116,
+          "z": 259.3,
           "p": 0.1429
         }
       },
-      "power": -3.566,
+      "power": -3.696,
       "verdict": "pass",
       "notes": "Full primary bodies with fixed routes. Russian Wikipedia model via ru_validate.py. Punctuation and unknown values break windows. The target adapter raises the default scoring cap to cover all wires."
     },
@@ -7301,7 +7375,12 @@
       {
         "item": "11199 (No. 193)",
         "blocker": "no-key-material",
-        "detail": "The indicator 071 is not in the order bank, and an order search over widths 12 to 40 found no order that stands out. It was not measured and is not read."
+        "detail": "The indicator 071 is not in the order bank, and an order search over widths 12 to 40 found no order that stands out. It was not measured and is not read. An order 071 reported since by David Oranchak (issue #3005) gives connected German with the swet1921_latin table; not taken in yet."
+      },
+      {
+        "item": "590, masked and repaired words",
+        "blocker": "illegible",
+        "detail": "One group is lost (six typed dots) and several figures are overstruck; 23 words need a masked or corrected digit, and выенымара, the subject of просит, is not read. No second reception is known."
       }
     ]
   }

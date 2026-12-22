@@ -59,3 +59,7 @@ Context, not reading gaps: which Oxfordshire battalion this was, and who sent an
 - [x] print: Mulcahy (BMH WS 1468 p. 8) on military Playfair; no printed reading of these messages found.
 - [x] key-rebuild: found by the dictionary search and independently by keyword-free annealing.
 - [x] retry: 15 Dec 2026, each of the four garbled pairs tried against every cipher pair under the square: exactly one gives the letters the sense needs, and it differs from the copy in one letter. The copy's letters are kept and the four stay marked.
+
+## Independent check, 20 December 2026
+
+A third AI reader of ours (Claude Opus 5.5), given only the page images of IE-MA-CP-05-02-01 p. 104 and no transcription, key or reading, transcribed both messages again: 80 + 45 letters, identical to `transcription.txt`, with the struck group read as a cancelled TPFUT as before. A separate script of ours rebuilt the HALCYON square from the keyword and decrypted that transcription: 15 of 18 words of O1 and 8 of 10 of O2 come out unchanged, 23 of 28 as recorded. The words given literally by the key in O1 are: ref, today's, Irish, papers, stop, report, in, Kilenfaule, area, are, to, back, up, de, Valera; rebels, who and likely each rest on one restored pair. The summaries in `profile.json` and the modern English in `reading.md` now carry the same brackets as the readings. No person has checked this. The blind transcription, the script and its output are in `verification/`.

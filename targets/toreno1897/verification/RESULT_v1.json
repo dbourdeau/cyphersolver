@@ -1,0 +1,52 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "toreno1897 12-doc unseen-Clave (P,S,T) and intra-Clave (R,D,B) holdout v1",
+ "measured_at": "2026-12-20T09:54:07Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "8f73658d866c1dfe59d6ac32b4ea8d81c882636e1a4ff857926ccb208561a0e4",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "2aec58eeb3db24b95f3a501a4482e2483f146835d9bb1897bcb1b3348fefeab7",
+  "key_v1.tsv": "3a045bfc33624f0d3d928710cdcf2a868bf3540ce6cc538b56dff4193a14a1d4",
+  "holdout_v1.txt": "fdbdc52878e381df59a9a5fedfbce9ee6b6b4616a28fea9ffe92104736fddd1a",
+  "lexicon_es.txt": "5724b325f52ae839fab232f24ca355e8b898085c9769f2b5a478bf248c004635"
+ },
+ "git": {
+  "manifest_commit": "8d23a174f9378a296388c8e595b88bc8ca65a858",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v1.sha256.tsr",
+   "time": "2026-12-20T09:53:18Z"
+  },
+  "head_at_measure": "8d23a174f9378a296388c8e595b88bc8ca65a858"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "99094c8d463e0b25c3d21243be68a3e2e5d9633e2f83b31d3c170021ad0058bf"
+ },
+ "python": "3.12.10",
+ "metric": "lex",
+ "groups": 1169,
+ "coverage": 0.9974,
+ "score": 0.6955,
+ "controls": {
+  "n": 9999,
+  "seed": 20261220,
+  "best": 0.1372,
+  "p95": 0.084,
+  "mean": 0.0567,
+  "sd": 0.0158,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.0001,
+ "z": 40.45,
+ "criterion": {
+  "threshold": 0.45,
+  "margin": 0.3,
+  "bar": 0.45
+ },
+ "verdict": "VALIDATED"
+}

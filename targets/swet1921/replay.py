@@ -269,6 +269,7 @@ def edition(n, literal):
         w["close"]
         .replace("Lutovinov", "Лутовинов")
         .replace("Kopp", "Копп")
+        .replace("Brodowski", "Бродовский")
         .replace("Chicherin", "Чичерин")
         .replace("July", "июля")
     )
@@ -313,7 +314,7 @@ def state(n, counts):
 
 def check_index(counts):
     index = list(csv.DictReader(read("catalogue.tsv").splitlines(), delimiter="\t"))
-    assert len(index) == len(counts) == 115
+    assert len(index) == len(counts) == 116
     assert {r["doc"] for r in index} == set(counts)
     individual = set()
     for row in index:
@@ -328,8 +329,8 @@ def check_index(counts):
         assert int(row["fill"]) == w["fill"] and row["state"] == state(n, c)
         assert (int(row["words"]), int(row["holes"])) == (c["cipher_words"], c["holes"])
         assert float(row["read_share"]) == c["read_share"]
-    assert len(individual) == 71
-    assert sum(r["extent"] == "continuous" for r in index) == 80
+    assert len(individual) == 72
+    assert sum(r["extent"] == "continuous" for r in index) == 81
 
 
 def audit(write=False):
@@ -349,7 +350,7 @@ def audit(write=False):
     counted = [r for n, r in counts.items() if state(n, r) != "decoded, not read"]
     total = sum(r["cipher_words"] for r in counted)
     holes = sum(r["holes"] for r in counted)
-    assert (len(counted), total - holes, total) == (108, 5828, 7631)
+    assert (len(counted), total - holes, total) == (109, 5871, 7698)
     print(f"{total - holes}/{total} words, {holes} holes")
     if not write:
         check_index(counts)

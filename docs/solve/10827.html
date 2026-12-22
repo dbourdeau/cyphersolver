@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10827 · class B · priority 4.0 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 10827 · class B · priority 4.0 · read from existing decipherment (targets/scherer1905, issue #2975)</p>
   <h1>Coded telegram to Scherer in Paris on railway negotiations</h1>
   <p class="sub">One of two separately addressed forms filed under 1905 without a date. The added word SINGLENESS and a Spanish copying instruction in the margin are visible.</p>
   <dl class="facts">
@@ -92,19 +92,22 @@ THE CIPHER
     - Comparison record 226694: https://www.cehm.org.mx/Buscador/FichaBasica/226694?Tipo=A
 
 WHAT IS KNOWN
-  Status: Open as far as checked. No full reading found for CDLIV.2a.1905.9.44, Page 3, Paris draft.
-  Outcome so far: not yet attempted by the project
+  Known so far (checked 21 Dec 2026): Read from its contemporary decode (issue #2975, Vincent Johansson, 21 Dec 2026): the typed sheet 'Translation of Telegrams', 30 October 1905, CDLIV.2a.1906.8.150 p. 1, with the Spanish draft on p. 2. 14 of 14 code words; checked on the images. Private code of Hugo Scherer Junior y Cia. (targets/scherer1905).
+  Still open: Nothing in the text. The sender's name 'Ring' is probably Limantour's alias; no document seen states it.
+  History and prior art: Open as far as checked. No full reading found for CDLIV.2a.1905.9.44, Page 3, Paris draft.
+  Outcome so far: read from existing decipherment (targets/scherer1905, issue #2975)
   Check first: Compared CEHM 232610, three images of a separate November translation table. Its second sheet gives ALMA = Mexican Government. These are candidate values, not a full reading of this dispatch. No exact match in the Núñez and Speyer project tables for the sampled groups. The file’s other dispatch has a different destination, opening and subject. Nearby file 45 discusses negotiations and silver in letters. Check for shared passages. The 1905 Speyer records in 1461 have different recipients.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/scherer1905/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/scherer1905/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/scherer1905/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -144,7 +147,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/scherer1905/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10827&amp;target=catalogue+10827
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -160,12 +163,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> The page is newly addressed to Hotel Mercedes, Paris. It begins ACCLAMIEZ SPULRAD and repeats ZOBELMAUS around the railway merger passage. Ring is written below the last line. No complete reading or aligned translation on the inspected form. (https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1905/9/44/CDLIV.2a.1905.9.44.0003.jpg; checked 2026-12-16 by dbourdeau with Codex (GPT-6)) <a href="https://visor.cehm.org.mx/assets/docx/fondos/jzd/CDLIV/2a/1905/9/44/CDLIV.2a.1905.9.44.0003.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Dec 2026</span> Read from its contemporary decode (issue #2975, Vincent Johansson, 21 Dec 2026): the typed sheet 'Translation of Telegrams', 30 October 1905, CDLIV.2a.1906.8.150 p. 1, with the Spanish draft on p. 2. 14 of 14 code words; checked on the images. Private code of Hugo Scherer Junior y Cia. (targets/scherer1905).</p><p class="ko"><i class="o">open</i> Nothing in the text. The sender's name 'Ring' is probably Limantour's alias; no document seen states it.</p>
 
-
-<p><b>Status and prior art.</b> Open as far as checked. No full reading found for CDLIV.2a.1905.9.44, Page 3, Paris draft.</p>
-<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
+<p><b>History and prior art.</b> Open as far as checked. No full reading found for CDLIV.2a.1905.9.44, Page 3, Paris draft.</p>
+<p><b>Outcome so far.</b> read from existing decipherment (targets/scherer1905, issue #2975)</p>
 <p><b>Check first.</b> Compared CEHM 232610, three images of a separate November translation table. Its second sheet gives ALMA = Mexican Government. These are candidate values, not a full reading of this dispatch. No exact match in the Núñez and Speyer project tables for the sampled groups. The file’s other dispatch has a different destination, opening and subject. Nearby file 45 discusses negotiations and silver in letters. Check for shared passages. The 1905 Speyer records in 1461 have different recipients.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/scherer1905/NOTES.md" rel="noopener">targets/scherer1905/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/scherer1905" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -188,7 +191,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=6ee6e8c3"></script>
+<script src="catalogue-data.js?v=da4e67eb"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

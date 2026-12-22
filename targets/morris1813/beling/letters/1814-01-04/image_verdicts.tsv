@@ -1,0 +1,276 @@
+# Every doubtful place of copy B re-read on the image, 19 Dec 2026 (SETTLING_RULE.md of the work folder output/finish_morris1813_r2_2026-12-18, sha256 in SETTLING_RULE.sha256).
+# reader 1 = Claude Opus 5.5 (main agent), reader 2 = Claude Opus 5.5 helper, both blind to the decode, the clear text and each other (reader 1 saw reader 2's summary values for S002 S074 S089 S102 S103 S159 S178 S234 before reading them).
+# Confidence per digit: S sure, L likely, U cannot tell. Verdict: settled = same digits from both, no U. Effect on copy B alone: OK word stands; CLAUSE README "read either way" (syllable group, the key's own group allowed by both readers); SLIP README one-digit rule {+x}; HOLE; ALREADY a hole before; NA not a word.
+# site	line	pos	group before this round	why doubtful	reader 1	conf 1	reader 2	conf 2	verdict	word	effect on copy B alone
+S001	F38.L02	11	143	pre-decode-twin:R1=143|R2=1143?	143	LSS	143	SSS	settled	relative	OK
+S002	F38.L02	23	130	post-decode:130>136;pre-decode-image+twin:R1=136|R2=130	130	SSU	1361	LSLS	not settled (partial: edge, blot or not found)	is	HOLE
+S003	F38.L03	3	1104	post-decode:1104>1164;coldcheck:mine=1104	1104	SSLS	1104	SSLS	settled	very	HOLE
+S004	F38.L03	12	968	pre-decode-twin:R1=958|R2=968	968	SLS	968	SLS	settled	and	OK
+S005	F38.L03	15	400	pre-decode-twin:R1=1400|R2=400	400	SSS	400	SSS	settled	supporters	OK
+S006	F38.L03	19	1504	post-decode:1504>1564;coldcheck:mine=1504	1504	SSLS	1564	SSLS	not settled (readers differ)	unknown	ALREADY
+S007	F38.L04	1	126	pre-decode-twin:R1=126|R2=124	126	SSL	126	SSL	settled	in	OK
+S008	F38.L04	5	524	post-decode:524>521;mark[?];pre-decode-keep:R1=524|R2=521	521	SSL	521	SSL	settled	certain	OK
+S009	F38.L04	6	204	post-decode:204>264;mark[?]	264	SUS	14	LL	not settled (readers differ)	certain	HOLE
+S010	F38.L04	13	1067	pre-decode-twin:R1=1067|R2=1017?	1067	SSLS	1067	SSLL	settled	Native	OK
+S011	F38.L04	18	1356	pre-decode-twin:R1=1350|R2=1356	1350	SSSU	1356	SSSL	not settled (readers differ)	Spanish	CLAUSE
+S012	F38.L07	10	1067	pre-decode-twin:R1=1067|R2=1007?	1067	SSUS	1067	SSLL	not settled (same digits, a digit marked U)	relative	CLAUSE
+S013	F38.L07	16	953	pre-decode-twin:R1=953|R2=653	953	USS	653	LSS	not settled (readers differ)	territories	HOLE
+S014	F38.L08	0	-	interlined-354	354	SSS	354	SSL	settled	has	OK
+S015	F38.L08	2	1304	post-decode:1304>1364	1304	SSLS	1304	SSSS	settled	State	HOLE
+S016	F38.L08	6	1069	mark[?];pre-decode-keep:R1=1069|R2=1009?	1069	SSUS	1069	SSLS	not settled (same digits, a digit marked U)	to	HOLE
+S017	F38.L08	9	280	mark[?]	280	SSL	280	SSL	settled	Cortes	OK
+S018	F38.L08	12	1203	coldcheck:mine=1403	1203	SUSS	1103	SUSS	not settled (readers differ)	change	ALREADY
+S019	F38.L08	14	1260	post-decode:1260>1266;pre-decode-twin:R1=1260|R2=1266;coldcheck:mine=1260	1260	SSSL	1260	SSLL	settled	now	HOLE
+S020	F38.L08	18	393	mark[?];pre-decode-keep:R1=393|R2=493?;coldcheck:mine=273	393	UUS	343	SLS	not settled (readers differ)	adopted	ALREADY
+S021	F38.L09	12	1590	pre-decode-twin:R1=1599?|R2=1590?	1590	SSSU	1590	SSLL	not settled (same digits, a digit marked U)	should	HOLE
+S022	F38.L10	8	10	post-decode:10>16	16	SU	10	SL	not settled (readers differ)	afforded	CLAUSE
+S023	F38.L11	1	472 593	pre-decode-twin:R1=472? 593|R2=272 503	472 593	LSS SLS	472 503	LSS SLS	not settled (readers differ)	shall / what	HOLE, OK
+S024	F38.L11	7	949	pre-decode-twin:R1=940|R2=949	949	SSL	949	SLL	settled	determination	OK
+S025	F38.L11	13	1067	pre-decode-twin:R1=1067|R2=1069?	1069	SSLU	1069	SSLL	not settled (same digits, a digit marked U)	relative	SLIP
+S026	F38.L11	17	80	pre-decode-twin:R1=80?|R2=90?	80	US	80	UL	not settled (same digits, a digit marked U)	recognition	CLAUSE
+S027	F38.L12	1	1356	pre-decode-twin:R1=1350?|R2=1356	1350	SSSU	1356	SSSL	not settled (readers differ)	Spanish	CLAUSE
+S028	F38.L12	12	799	post-decode:799>709;mark[?];pre-decode-twin:R1=720?|R2=799?	709	SUL	739	SUL	not settled (readers differ)	pride	CLAUSE
+S029	F38.L12	21	136	mark[?];pre-decode-keep:R1=136|R2=130?	136	SSS	136	SSS	settled	is	OK
+S030	F38.L13	1	1382	post-decode:1382>1389;mark[?];pre-decode-keep:R1=1382?|R2=1362?	1382	SSLU	1382	SSSL	not settled (same digits, a digit marked U)	excited	SLIP
+S031	F38.L13	4	900	post-decode:900>906;mark[?]	900	SUU	900	SUS	not settled (same digits, a digit marked U)	Madrid	HOLE
+S032	F38.L13	5	361	mark[?];pre-decode-keep:R1=361|R2=301?	301	SUS	361	SLS	not settled (readers differ)	,	NA
+S033	F39.L01	11	451	f39-diff:target=451|helper=457	457	SSL	457	LSL	settled	policy	SLIP
+S034	F39.L02	1	359	f39-diff:target=359|helper=350?	350	SSL	350	SSU	not settled (same digits, a digit marked U)	have	HOLE
+S035	F39.L02	4	567	f39-diff:target=567|helper=507	507	SUS	507	SUS	not settled (same digits, a digit marked U)	always	CLAUSE
+S036	F39.L02	8	682	f39-diff:target=682|helper=692	682	SLS	682	LSS	settled	force	OK
+S037	F39.L04	4	401	f39-diff:target=401?|helper=40?	401	SLL	461	SLS	not settled (readers differ)	troops	ALREADY
+S038	F39.L05	6	750	f39-diff:target=750|helper=757	750	SSL	752	SLL	not settled (readers differ)	disposition	HOLE
+S039	F39.L05	11	1546 486	f39-diff:target=1546 486|helper=1540? 480	1546 486	SSSU SSL	1548 480	SSLL SSS	not settled (readers differ)	circumstances / will	HOLE
+S040	F39.L06	10	839	f39-diff:target=839|helper=830	830	SSU	830	SSL	not settled (same digits, a digit marked U)	Regency	SLIP
+S041	F39.L06	13	1169	f39-diff:target=1169|helper=1109?	1109	SSUS	1169	SSLS	not settled (readers differ)	views	HOLE
+S042	F39.L06	16	1204	f39-diff:target=1204|helper=1206?	1204	SSSU	1204	SSSL	not settled (same digits, a digit marked U)	facilitated	ALREADY
+S043	F39.L07	6	1093	f39-diff:target=1093|helper=1043	1093	SSUS	1093	SSLS	not settled (same digits, a digit marked U)	left	HOLE
+S044	F39.L07	15	1351	f39-diff:target=1351|helper=1357	1357	SSSL	1357	SSSL	settled	soon	HOLE
+S045	F39.L07	19	280	f39-diff:target=280|helper=28?	28	SS	285	SSU	not settled (partial: edge, blot or not found)	Cortes	HOLE
+S046	F39.L08	6	966	f39-diff:target=966|helper=965	966	SSU	365	LLS	not settled (readers differ)	organized	HOLE
+S047	F39.L08	22	136	f39-diff:target=136|helper=13?	13	SS	135	SSU	not settled (partial: edge, blot or not found)	Morris	HOLE
+S048	F39.L09	2	721	f39-diff:target=721|helper=724	721	SSL	721	SSL	settled	democratic	OK
+S049	F39.L10	5	1351	f39-diff:target=1351|helper=1357?	1357	SSSL	1351	SSSL	not settled (readers differ)	Jefferson	CLAUSE
+S050	F39.L10	8	101 1351	f39-diff:target=101 1351|helper=51 1357?	101 1357	SLS SSSL	101 1351	LSL SSSL	not settled (readers differ)	Madison	CLAUSE, OK
+S051	F39.L11	1	396 51	f39-diff:target=396 51|helper=390 57	390 57	SSU SL	390 57	SLS SS	not settled (same digits, a digit marked U)	epocha	HOLE (both groups of epocha slipped: no read group left)
+S052	F39.L11	9	51	f39-diff:target=51|helper=57	57	SL	57	SS	settled	strong	SLIP
+S053	F39.L11	13	1013 1319 1201	f39-diff:target=1013 1319 1201|helper=1073 1310? 1217?	1013 1319 1201	SSSS SSSL SSSU	1073 1310 1207	SLLS SSSS SSLL	not settled (readers differ)	proofs / repeated	CLAUSE, HOLE
+S054	F39.L11	22	12	f39-diff:target=12?|helper=129	12	SS	129	SSL	not settled (partial: edge, blot or not found)	intentions	ALREADY
+S055	F39.L12	3	1018 1151	f39-diff:target=1018 1151|helper=1078 1157	1078 1157	SSUS SSSL	1078 157	SUSS SSS	not settled (readers differ)	effectuate	HOLE, SLIP
+S056	F39.L12	10	133	f39-diff:target=133|helper=106	133	SLS	133	SUL	not settled (same digits, a digit marked U)	separation	CLAUSE
+S057	F39.L12	14	138	f39-diff:target=138|helper=135	138	SSU	138	SSL	not settled (same digits, a digit marked U)	Spanish	CLAUSE
+S058	F39.L12	23	126	f39-diff:target=126|helper=120	120	SSU	126	SSL	not settled (partial: edge, blot or not found)	in	HOLE
+S059	F39.L13	7	659	f39-diff:target=659?|helper=1069	659	SSL	1069	SLLS	not settled (readers differ)	1810	HOLE
+S060	F39.L13	19	470	f39-diff:target=470|helper=476	470	LSL	470	LSL	settled	West	OK
+S061	F39.L13	25	892	f39-diff:target=892|helper=8?	8	S	8	S	not settled (partial: edge, blot or not found)	by	HOLE
+S062	F39.L14	3	787 1565 1101	f39-diff:target=787 1565 1101|helper=757 1505 1151?	787 1565 1101	SSS SSUS SSSU	787 1505 1101	LLL SSLS SSLS	not settled (readers differ)	American / Anglo	CLAUSE, OK
+S063	F39.L14	14	431 3	f39-diff:target=431 3|helper=1313	431 3	LSL S	43 13	LS LL	not settled (readers differ)	despicable	CLAUSE, HOLE
+S064	F39.L14	20	1463	f39-diff:target=1463|helper=1453?	1453	SSUS	1453	SLLS	not settled (same digits, a digit marked U)	stimulated	SLIP
+S065	F39.L14	23	1069	f39-diff:target=1069|helper=10?	1069	SSUU	102	SLL	not settled (partial: edge, blot or not found)	to	HOLE
+S066	F39.L15	1	1323	f39-diff:target=1323|helper=1322?	1323	SSSL	1323	SSSL	settled	profit	OK
+S067	F39.L15	5	126 146	f39-diff:target=126 146|helper=120? 140	120 140	SSU SSU	126 140	SSL LSL	not settled (readers differ)	injuries	CLAUSE
+S068	F39.L15	23	1290	f39-diff:target=1290?|helper=129?;coldcheck:mine=129	129	SSS	1290	SSLU	not settled (partial: edge, blot or not found)	Peninsula	ALREADY
+S069	F39.L16	2	1069	f39-diff:target=1069|helper=1029?	1039	SUUS	1039	SLLS	not settled (same digits, a digit marked U)	to	HOLE
+S070	F39.L16	14	192	f39-diff:target=192?|helper=1921?	192	SLS	192	SLS	settled	Rouge	OK
+S071	F39.L16	23	285	f39-diff:target=285?|helper=28?	28	SS	285	SSU	not settled (partial: edge, blot or not found)	the	HOLE
+S072	F39.L17	23	1578	f39-diff:target=1578|helper=157	157	SSS	157	SSL	not settled (partial: edge, blot or not found)	President	HOLE
+S073	F39.L18	2	101 1351 1200	f39-diff:target=101 1351 1200|helper=106 1357 1206?	101 1357 1200	SLS SSSL SSSS	106 1351 1200	SSL SSSL SSLL	not settled (readers differ)	Madison / was	CLAUSE, HOLE
+S074	F39.L18	22	1556	f39-diff:target=1556?|helper=165?	1656	SSSU	1656	SLSL	not settled (partial: edge, blot or not found)	notwithstanding	HOLE
+S075	F39.L19	19	956	f39-diff:target=956|helper=976	956	SUS	956	LSL	not settled (same digits, a digit marked U)	year	ALREADY ([?and] of the builder)
+S076	F39.L19	23	1285	f39-diff:target=1285|helper=1286?	1285	SSSL	1285	SSSL	settled	successively	OK
+S077	F39.L20	6	49	f39-diff:target=49|helper=44	49	SL	49	SL	settled	an	OK
+S078	F39.L20	17	655	f39-diff:target=655|helper=65?	659	SSU	659	SSU	not settled (same digits, a digit marked U)	1763	HOLE (1763: with S079)
+S079	F39.L20	19	654	f39-diff:target=654|helper=652?	654	SSU	652	SLL	not settled (readers differ)	1763	HOLE
+S080	F39.L20	24	7	f39-diff:target=7?|helper=703?	765	SUL	705	SLL	not settled (readers differ)	August	ALREADY
+S081	F39.L21	4	654	f39-diff:target=654|helper=154	654	SSL	1524	SLLL	not settled (readers differ)	1813	HOLE
+S082	F39.L21	12	133 938	f39-diff:target=133 938?|helper=135? 958	133 938	SLS SSS	133 938	SSL SLL	settled	insurrection / mentioned	OK
+S083	F39.L21	16	126	f39-diff:target=126|helper=124	126	SSL	126	SSL	settled	in	OK
+S084	F39.L22	19	1351	f39-diff:target=1351|helper=1357	1357	SSSL	1357	SSSL	settled	Madison	SLIP
+S085	F39.L23	16	1185	f39-diff:target=1185|helper=1186	1186	SSSL	1186	SSSL	settled	involving	SLIP
+S086	F39.L23	21	1065 968	f39-diff:target=1065 968|helper=1066 9?	1066 9	SSSU S	1066 9	SSLL S	not settled (partial: edge, blot or not found)	and / corruption	HOLE
+S087	F39.L24	1	855 1351	f39-diff:target=855 1351|helper=865 1357	855 1357	SSS SSSL	865 1351	SLS SSSL	not settled (readers differ)	treason	CLAUSE, HOLE
+S088	F39.L24	9	568	f39-diff:target=568|helper=518?	518	SLS	568	SUS	not settled (readers differ)	said	HOLE
+S089	F39.L25	4	512 7	f39-diff:target=512 7|helper=5127?	5127	SSSS	5127	SSSL	not settled (division into two groups uncertain)	Caracas	HOLE
+S090	F39.L25	13	1351	f39-diff:target=1351|helper=1357	1357	SSSL	1357	SSSL	settled	Madison	SLIP
+S091	F39.L25	24	1001	f39-diff:target=1001|helper=1000	1000	SSSU	1000	SSSL	not settled (partial: edge, blot or not found)	expressive	HOLE
+S092	F39.L26	3	725	f39-diff:target=725|helper=726	726	SLL	726	LSL	settled	deep	HOLE (deep is the whole-word group 725)
+S093	F39.L26	9	1371	f39-diff:target=1371|helper=137	137	SSS	1371	SSSU	not settled (readers differ)	success	HOLE
+S094	F39.L26	25		f39-diff:target=-|helper=4?	4	U	4	U	not settled (partial: edge, blot or not found)	similar	ALREADY
+S095	F52R.L01	19	568	mark[?]	568	SLL	565	SUS	not settled (readers differ)	said	HOLE
+S096	F52R.L02	20	286	mark[?]	286	SSL	286	SSL	settled	their	OK
+S097	F52R.L02	22	1060	pre-decode-twin:R1=1060|R2=1066?	1060	SSLL	1060	SSLL	settled	political	OK
+S098	F52R.L02	25	1065	mark[?]	1005	SSUS	1005	SSLS	not settled (same digits, a digit marked U)	constitutions	CLAUSE
+S099	F52R.L03	20	575 380	mark[?];pre-decode-twin:R1=575 380?|R2=670? 330?;coldcheck:mine=678 330	67 330	SU SUS	67 320	SL LUS	not settled (readers differ)	seduction	CLAUSE, HOLE
+S100	F52R.L03	21	380	mark[?]	330	SUS	320	LUS	not settled (readers differ)	seduction	CLAUSE
+S101	F52R.L04	8	136	post-decode:136>196;mark[?];pre-decode-twin:R1=136?|R2=196	196	SUS	196	SLL	not settled (same digits, a digit marked U)	purposely	CLAUSE
+S102	F52R.L05	9	1057 1332	pre-decode-twin:R1=1057 132?|R2=1067 1832?	1067 1832	SSUS SLSS	1057 1832	SSLS SLSS	not settled (readers differ)	philanthropy	CLAUSE, SLIP
+S103	F52R.L05	10	1332	mark[?]	1832	SLSS	1832	SLSS	settled (reader 1 had seen reader 2's summary)	philanthropy	SLIP
+S104	F52R.L05	16	1357	post-decode:1357>1351	1357	SSSL	1357	SSSL	settled	sons	HOLE
+S105	F52R.L05	20	1565 365	mark[?];pre-decode-twin:R1=1565|R2=1505 305	1505 365	SSUS SSS	1505 365	SSLS SLS	not settled (same digits, a digit marked U)	! / America	HOLE, NA
+S106	F52R.L05	24	1043	pre-decode-image+twin:R1=365 1043|R2=1048?	1043	SSLU	1043	SLUU	not settled (same digits, a digit marked U)	Emissaries	CLAUSE
+S107	F52R.L05	26	649	pre-decode-twin:R1=649|R2=699	649	SUS	649	LLS	not settled (same digits, a digit marked U)	Emissaries	CLAUSE
+S108	F52R.L07	5	966	mark[?]	966	SLU	960	SLL	not settled (readers differ)	organize	CLAUSE
+S109	F52R.L07	22	274	pre-decode-image+twin:R1=279?|R2=270	279	SSU	270	SSL	not settled (readers differ)	temporary	SLIP
+S110	F52R.L08	4	1200	pre-decode-twin:R1=1200|R2=12000?	1200	SSSS	1200	SSLL	settled	was	OK
+S111	F52R.L08	23	163	mark[?]	163	LSS	1138	SSLS	not settled (readers differ)	revolutionists	HOLE
+S112	F52R.L09	7	278	coldcheck:mine=270	278	SSL	278	SSL	settled	intention	OK
+S113	F52R.L09	12	286	coldcheck:mine=285	286	SSL	286	SSL	settled	their	OK
+S114	F52R.L10	13	500	post-decode:500>506;mark[?]	500	SSU	500	SLL	not settled (same digits, a digit marked U)	can	HOLE
+S115	F52R.L10	19	1308	mark[?];pre-decode-twin:R1=138?|R2=13	1308	SUUS	1300	SSUL	not settled (readers differ)	precision	HOLE
+S116	F52R.L10	23	1104	mark[?];pre-decode-twin:R1=110?|R2=1102	1104	SSSL	1109	SSSU	not settled (readers differ)	names	HOLE
+S117	F52R.L11	15	649	pre-decode-twin:R1=649|R2=644	649	SSL	649	LLS	settled	Lowry	OK
+S118	F52R.L11	21	1004	post-decode:1004>1064	1004	SSUS	1004	SSLS	not settled (same digits, a digit marked U)	destined	CLAUSE
+S119	F52R.L12	2	951	pre-decode-twin:R1=951|R2=957	957	SSL	957	SSL	settled	Mexico	SLIP
+S120	F52R.L12	8	512	mark[?];pre-decode-twin:R1=512|R2=572	572	SLS	572	SSS	settled	Caracas	SLIP
+S121	F52R.L12	25	568	mark[?]	508	SUS	508	SUS	not settled (same digits, a digit marked U)	said	CLAUSE
+S122	F52R.L12	27	1364	mark[?];pre-decode-twin:R1=1364|R2=1304	1304	SSLS	1304	SSLS	settled	States	HOLE
+S123	F52R.L14	23	734	mark[?]	734	SSU	734	SSL	not settled (same digits, a digit marked U)	Perdido	CLAUSE
+S124	F52R.L14	24	51	mark[?];pre-decode-twin:R1=51|R2=57	57	SL	57	SS	settled	Perdido	SLIP
+S125	F52R.L14	26	370	pre-decode-twin:R1=370|R2=570	570	USS	570	SSL	not settled (partial: edge, blot or not found)	[370]	NA
+S126	F52R.L15	1	218	mark[?];pre-decode-twin:R1=218|R2=216?;coldcheck:mine=216	216	SSU	210	SSL	not settled (readers differ)	Before	HOLE
+S127	F52R.L15	6	380	post-decode:380>386;mark[?];pre-decode-keep:R1=386|R2=380;coldcheck:mine=380	380	SSU	380	SSU	not settled (same digits, a digit marked U)	during	HOLE
+S128	F52R.L15	15	1351	mark[?]	1351	SSSL	1351	SSSL	settled	Jefferson	OK
+S129	F52R.L16	24	571	mark[?]	571	USS	571	USS	not settled (same digits, a digit marked U)	same	HOLE
+S130	F52R.L20	19	951	mark[?];pre-decode-twin:R1=951|R2=957	957	SSL	957	SSL	settled	Mexico	SLIP
+S131	F52R.L21	8	101	mark[?];pre-decode-twin:R1=107|R2=101	107	SSL	101	SLL	not settled (readers differ)	insidious	CLAUSE
+S132	F52R.L21	18	649 136 1197	pre-decode-image+twin:R1=649 136 117?|R2=644 1361 1197	649 136 1197	SLL SSL SSLS	649 136 1197	LLS SSL SSLL	settled	Emissary / is / wanting	OK
+S133	F52R.L22	24	540	post-decode:540>546	546	SSL	540	SSL	not settled (readers differ)	Cortes	CLAUSE
+S134	F52R.L23	21	1564	post-decode:1564>1564;pre-decode-image+twin:R1=156?|R2=1564?	1564	SSLL	1564	SSUS	not settled (same digits, a digit marked U)	known	ALREADY
+S135	F52R.L24	12	302	mark[?]	302	LSS	302	SLS	settled	instigated	OK
+S136	F52R.L24	20	1565 1101	mark[?];pre-decode-twin:R1=1565 1101|R2=1505 1107	1505 1107	SSUS SSSU	1505 1101	SSLS SSLS	not settled (readers differ)	American	CLAUSE
+S137	F52R.L24	21	1101	mark[?]	1107	SSSU	1101	SSLL	not settled (readers differ)	American	CLAUSE
+S138	F52R.L25	17	164	mark[?];pre-decode-twin:R1=164|R2=1164?	1164	USSS	1114	SULS	not settled (readers differ)	Rio	HOLE
+S139	F53L.L01	19	96	mark[?];pre-decode-keep:R1=76|R2=96?	96	LS	96	LL	settled	of	ALREADY
+S140	F53L.L01	21	1565 1101	mark[?];pre-decode-twin:R1=1565 1101|R2=1505 1001	1505 1101	SSUS SLSS	1505 1101	SSLS SSLL	not settled (same digits, a digit marked U)	American	CLAUSE, OK
+S141	F53L.L01	29	1389 115	mark[?];pre-decode-twin:R1=1389 1?|R2=1289 15?	1389 1	SUSS S	1384 15	SLLS SU	not settled (partial: edge, blot or not found)	exist	HOLE
+S142	F53L.L01	30	115	mark[?]	1	S	15	SU	not settled (partial: edge, blot or not found)	exist	HOLE
+S143	F53L.L03	1	972	mark[?]	972	SSS	972	SSS	settled	annihilate	OK
+S144	F53L.L03	3	1000	mark[?];pre-decode-twin:R1=1000?|R2=1069?;coldcheck:mine=1069	10	SS	1069	SSUL	not settled (partial: edge, blot or not found)	annihilate	HOLE
+S145	F53L.L03	25	623	mark[?]	623	LUL	623	LUL	not settled (same digits, a digit marked U)	promote	CLAUSE
+S146	F53L.L04	6	966	mark[?]	966	SUU	960	SLU	not settled (readers differ)	aggrandizement	CLAUSE
+S147	F53L.L04	14	637	pre-decode-image+twin:R1=637?|R2=1137	1137	UUSS	1137	SSLS	not settled (same digits, a digit marked U)	iniquitous	HOLE
+S148	F53L.L05	20	563	mark[?];pre-decode-twin:R1=56?|R2=568?	568	SSU	568	SLL	not settled (same digits, a digit marked U)	securely	CLAUSE
+S149	F53L.L07	3	1136	mark[?]	1136	SSSL	1136	SSSL	settled	New	OK
+S150	F53L.L08	4	400	post-decode:400>406;mark[?];pre-decode-twin:R1=400|R2=406	406	SSU	406	SLL	not settled (same digits, a digit marked U)	companion	CLAUSE
+S151	F53L.L09	16	506 1206	mark[?];pre-decode-twin:R1=56? 1260?|R2=566 1266	506 1206	SUL SSUL	500 1200	SLU SSLU	not settled (readers differ)	can / not	HOLE
+S152	F53L.L09	17	1206	post-decode:1206>1260;mark[?];coldcheck:mine=1206	1206	SSUL	1200	SSLU	not settled (readers differ)	not	HOLE
+S153	F53L.L10	5	733	mark[?];pre-decode-twin:R1=73?|R2=785?	785	SUU	703	SLU	not settled (readers differ)	divine	HOLE
+S154	F53L.L10	7	1001	mark[?];pre-decode-twin:R1=1001|R2=1061	1061	SSUS	1061	SSLS	not settled (same digits, a digit marked U)	divine	SLIP
+S155	F53L.L11	22	46	mark[?];pre-decode-twin:R1=46|R2=10	46	SU	16	LL	not settled (readers differ)	calamities	HOLE
+S156	F53L.L11	23	876	mark[?]	876	SSL	870	SSL	not settled (readers differ)	calamities	HOLE
+S157	F53L.L12	2	1054	mark[?]	1054	SSSU	1054	SSSU	not settled (same digits, a digit marked U)	threaten	CLAUSE
+S158	F53L.L12	20	700	post-decode:700>706	700	SSU	700	SLU	not settled (same digits, a digit marked U)	dangerous	CLAUSE
+S159	F53L.L15	7	1356	mark[?];pre-decode-twin:R1=1356|R2=1856?;coldcheck:mine=1856	1856	SLSL	1856	SSSL	settled (reader 1 had seen reader 2's summary)	Spain	HOLE
+S160	F53L.L16	10	1151	pre-decode-image+twin:R1=111?|R2=1151	1151	SSLS	1161	SSLS	not settled (readers differ)	preservation	HOLE
+S161	F53L.L16	20	1013	pre-decode-image+twin:R1=1012?|R2=1013	1012	SSSU	1013	SSLS	not settled (readers differ)	threatened	CLAUSE
+S162	F53L.L16	22	364	pre-decode-twin:R1=364|R2=304	304	SSLS	304	SLS	settled	.	NA
+S163	F53L.L17	28	1020	mark[?]	1020	UUSS	20	SL	not settled (partial: edge, blot or not found)	retroceded	HOLE
+S164	F53L.L18	15	1375	mark[?]	1375	SLSS	1375	SLSS	settled	Etruria	OK
+S165	F53L.L19	4	284	mark[?];pre-decode-twin:R1=28?|R2=280?	280	SSU	280	SLL	not settled (same digits, a digit marked U)	that	HOLE
+S166	F53L.L19	22	364	pre-decode-twin:R1=364|R2=304	304	SSLS	304	SLS	settled	.	NA
+S167	F53L.L20	12	507	post-decode:507>567	507	SUS	507	SLS	not settled (same digits, a digit marked U)	always	CLAUSE
+S168	F53L.L21	1	1484	mark[?]	1484	SUUS	1484	SLUL	not settled (same digits, a digit marked U)	his	HOLE
+S169	F53L.L21	2	1453	pre-decode-twin:R1=1453|R2=1463?	1453	SSLS	1453	SSLS	settled	most	OK
+S170	F53L.L21	22	651 654	mark[?];pre-decode-image+twin:R1=65? 65?|R2=652? 651	652 654	SSU SSL	652 651	SSU LSL	not settled (readers differ)	year1803	HOLE in B (1803; word_share cannot mark a digit slip)
+S171	F53L.L23	1	1093	mark[?];pre-decode-keep:R1=193?|R2=1093?	1093	UUSS	1093	SUSS	not settled (same digits, a digit marked U)	according	ALREADY
+S172	F53L.L24	20	1350	mark[?]	1350	SSSL	1350	SSSL	settled	Jefferson	OK
+S173	F53L.L25	1	1469	pre-decode-twin:R1=1469|R2=1449	1469	SSLS	1469	SLLS	settled	he	OK
+S174	F53L.L25	5	1388	pre-decode-twin:R1=1388|R2=1588	1588	SUSS	1588	SLSS	not settled (same digits, a digit marked U)	knew	CLAUSE
+S175	F53R.L01	12	456	pre-decode-twin:R1=456|R2=450	450	SSU	450	SSL	not settled (same digits, a digit marked U)	possession	CLAUSE
+S176	F53R.L01	16	136	mark[?];pre-decode-internal:R1=136|R2=130?	130	SSL	136	SSL	not settled (readers differ)	Louisiana	CLAUSE
+S177	F53R.L01	24	1086	pre-decode-twin:R1=1086|R2=1066?	1086	SSUL	1006	SSLL	not settled (readers differ)	legitimacy	HOLE
+S178	F53R.L03	1	1567	coldcheck:mine=1067	1607	SUSS	1607	SLLS	not settled (same digits, a digit marked U)	Monarchy	HOLE
+S179	F53R.L03	13	585	pre-decode-twin:R1=585|R2=685	585	SSS	585	SSS	settled	assert	OK
+S180	F53R.L03	17	286	mark[?]	286	SSL	286	SSL	settled	their	OK
+S181	F53R.L03	23	1549	mark[?];coldcheck:mine=1529	1529	SSUS	1529	SSUS	not settled (same digits, a digit marked U)	United States	HOLE
+S182	F53R.L04	2	757	post-decode:757>751	757	SSL	757	SLS	settled	distinguished	SLIP
+S183	F53R.L05	23	1204	pre-decode-twin:R1=1204|R2=1209?	1209	SSSU	1209	SSUS	not settled (same digits, a digit marked U)	faculty	SLIP
+S184	F53R.L06	23	1453	mark[?]	1453	SLSS	1453	SLSS	settled	most	OK
+S185	F53R.L07	6	1546	pre-decode-twin:R1=1546|R2=1540	1540	SSSU	1540	LSSL	not settled (same digits, a digit marked U)	circumstances	HOLE
+S186	F53R.L08	2	546 452	pre-decode-twin:R1=546 452|R2=540 1452	546 452	SSU SSS	540 1452	SSL SLSS	not settled (readers differ)	incorporation	CLAUSE, HOLE
+S187	F53R.L08	13	101	mark[?];pre-decode-twin:R1=101|R2=-	101	UUU	101	UUU	not settled (same digits, a digit marked U)	I	HOLE
+S188	F53R.L08	18	966	mark[?]	966	SLU	966	SLL	not settled (same digits, a digit marked U)	authorized	CLAUSE
+S189	F53R.L08	25	1018	pre-decode-twin:R1=1018|R2=1069?	1018	SSUU	1002	SLUL	not settled (partial: edge, blot or not found)	collected	HOLE
+S190	F53R.L09	1	968	pre-decode-twin:R1=968|R2=958	958	SUS	958	SSS	not settled (same digits, a digit marked U)	and	HOLE
+S191	F53R.L09	5	805	mark[?];coldcheck:mine=804	805	SSU	804	SSL	not settled (readers differ)	subsequent	CLAUSE
+S192	F53R.L11	22	1057	post-decode:1057>1051	1057	SSSL	1057	SSLL	settled	those	HOLE
+S193	F53R.L12	4	470	post-decode:470>476	470	SSU	476	SSL	not settled (readers differ)	which	HOLE
+S194	F53R.L13	9	1157	post-decode:1157>1151	1157	SSSL	1157	SSSL	settled	vulgarities	SLIP
+S195	F53R.L14	5	35	pre-decode-twin:R1=35|R2=85	85	US	85	SS	not settled (same digits, a digit marked U)	scandalous	SLIP
+S196	F53R.L14	9	764	mark[?];pre-decode-twin:R1=74?|R2=704	704	SLS	704	SLS	settled	degradation	SLIP
+S197	F53R.L14	26	532	mark[?];pre-decode-twin:R1=532?|R2=582?	5?2	SUS	532	SUS	not settled (readers differ)	catholic	CLAUSE
+S198	F53R.L15	4	104	coldcheck:mine=1004	1004	SSLS	1004	SSLS	settled	apostolic	HOLE
+S199	F53R.L15	13	1284	pre-decode-twin:R1=1284|R2=128	128	SSS	1284	SSSU	not settled (partial: edge, blot or not found)	subject	HOLE
+S200	F53R.L15	19	164	mark[?]	164	SLU	164	SLU	not settled (same digits, a digit marked U)	authority	CLAUSE
+S201	F53R.L15	26	881	coldcheck:mine=381	381	LSS	381	SSL	not settled (partial: edge, blot or not found)	tribunals	HOLE
+S202	F53R.L16	5	507	post-decode:507>567	507	SUS	567	SLS	not settled (readers differ)	always	CLAUSE
+S203	F53R.L16	17	1165	pre-decode-twin:R1=1165|R2=1105	1105	SSUS	1105	SSLS	not settled (same digits, a digit marked U)	inveterate	CLAUSE
+S204	F53R.L16	21	1196	mark[?]	1196	SSLU	1196	SSLL	not settled (same digits, a digit marked U)	Jews	CLAUSE
+S205	F53R.L17	15	766	pre-decode-twin:R1=766|R2=700?	700	SUU	700	SLU	not settled (same digits, a digit marked U)	slaves	HOLE
+S206	F53R.L17	20	792	mark[?]	792	SSL	792	SLS	settled	cultivation	ALREADY
+S207	F53R.L18	5	968	pre-decode-twin:R1=968|R2=966	966	SLU	966	SLL	not settled (same digits, a digit marked U)	and	HOLE
+S208	F53R.L19	7	364	mark[?]	364	ULS	364	SLS	not settled (same digits, a digit marked U)	.	NA
+S209	F53R.L20	1	1154 1158	pre-decode-twin:R1=1154 118?|R2=1454 165?	1154 1168	LSSS SSUU	1154 1168	SSSL SSLU	not settled (same digits, a digit marked U)	value	CLAUSE, SLIP
+S210	F53R.L20	24	1089	pre-decode-twin:R1=1089|R2=1069?	1089	SSUL	1084	SSSU	not settled (readers differ)	least	HOLE
+S211	F53R.L20	26	453	mark[?]	453	SSL	453	LLL	not settled (partial: edge, blot or not found)	exportation	CLAUSE
+S212	F53R.L21	3	1529	pre-decode-twin:R1=1529|R2=1539	1539	SSUS	1539	SSLS	not settled (same digits, a digit marked U)	consequence	HOLE
+S213	F53R.L21	21	365	mark[?];pre-decode-twin:R1=365?|R2=364?	36	SS	364	SLU	not settled (partial: edge, blot or not found)	!	NA
+S214	F53R.L22	2	515	pre-decode-twin:R1=515|R2=575	575	SLS	575	SSS	settled	causes	HOLE
+S215	F53R.L24	21	469	pre-decode-twin:R1=469|R2=1069	469	LSS	469	SLS	settled	were	OK
+S216	F53R.L24	26	763	pre-decode-twin:R1=763|R2=703	703	SUS	763	SLS	not settled (readers differ)	violated	CLAUSE
+S217	F53R.L25	9	126	pre-decode-twin:R1=126|R2=124	126	SSU	126	SSL	not settled (same digits, a digit marked U)	intrigues	CLAUSE
+S218	F53R.L25	19	1357	post-decode:1357>1351	1357	SSSL	1357	SSSL	settled	Jefferson	SLIP
+S219	F53R.L26	7	456	pre-decode-twin:R1=456|R2=450	456	SSU	450	SSL	not settled (readers differ)	possession	CLAUSE
+S220	F53R.L26	23	1086	pre-decode-twin:R1=1086|R2=1066	1086	SSUL	1006	SSLL	not settled (readers differ)	legitimacy	HOLE
+S221	F54L.L01	11	1170	mark[?]	1170	SSSL	1170	SSSL	settled	fraudulently	OK
+S222	F54L.L01	12	393	mark[?];pre-decode-keep:R1=393?|R2=373?	373	SUS	373	SUS	not settled (same digits, a digit marked U)	fraudulently	SLIP
+S223	F54L.L01	15	1569	mark[?]	1569	SSLS	1569	SSLS	settled	deceitfully	OK
+S224	F54L.L02	2	844	pre-decode-twin:R1=844|R2=840	844	SSU	840	SSU	not settled (readers differ)	renegade	HOLE
+S225	F54L.L02	3	1206	post-decode:1206>1026	1206	SSLU	1206	SSLL	not settled (same digits, a digit marked U)	renegade	HOLE
+S226	F54L.L02	16	414	mark[?]	414	SUS	414	SLU	not settled (same digits, a digit marked U)	usurpation	CLAUSE
+S227	F54L.L04	2	1116	pre-decode-twin:R1=1186?|R2=1116	1116	SSLL	1116	SSSL	settled	sound	OK
+S228	F54L.L04	5	457	post-decode:457>451;mark[?];pre-decode-keep:R1=457|R2=451	457	SSL	457	SSL	settled	policy	SLIP
+S229	F54L.L04	14	329	mark[?]	329	USS	329	LSS	not settled (partial: edge, blot or not found)	Government	CLAUSE
+S230	F54L.L04	25	1426	mark[?]	1426	SSSU	1426	SLLL	not settled (same digits, a digit marked U)	converting	ALREADY ([?converting])
+S231	F54L.L05	12	1403	mark[?]	1403	SSUS	1403	SLSS	not settled (same digits, a digit marked U)	prejudicial	ALREADY
+S232	F54L.L05	13	733	mark[?]	799	SLL	793	SUS	not settled (readers differ)	prejudicial	ALREADY
+S233	F54L.L05	18	146 101	pre-decode-twin:R1=146 101|R2=1116? 102	146 101	SLS SSU	106 101	SSL SLL	not settled (readers differ)	injurious	CLAUSE, HOLE
+S234	F54L.L05	30	3	pre-decode-twin:R1=3|R2=-					not settled (partial: edge, blot or not found)	impregnable	HOLE
+S235	F54L.L06	23	953	mark[?]	953	SSL	953	SLL	settled	Monarchy	OK
+S236	F54L.L07	8	101	pre-decode-twin:R1=101|R2=107?	107	SSL	107	SLS	settled	inimical	SLIP
+S237	F54L.L08	8	224	mark[?]	224	SSL	224	SSS	settled	beneficial	OK
+S238	F54L.L08	22	598	mark[?]	598	SLS	598	SLL	settled	feasible	OK
+S239	F54L.L09	9	937	pre-decode-twin:R1=937|R2=987?	987	SUS	987	SLS	not settled (same digits, a digit marked U)	establishment	CLAUSE
+S240	F54L.L09	16	131	pre-decode-twin:R1=131|R2=181;coldcheck:mine=181	181	SLS	181	SSS	settled	into	HOLE
+S241	F54L.L10	1	338	pre-decode-twin:R1=338|R2=330?	338	SUU	330	LUL	not settled (readers differ)	guaranteed	CLAUSE
+S242	F54L.L10	15	968	pre-decode-twin:R1=968|R2=958	958	SLS	958	SSS	settled	and	HOLE
+S243	F54L.L10	22	249	post-decode:249>299;mark[?];pre-decode-keep:R1=249|R2=244?	249	SUU	244	SLL	not settled (readers differ)	this	HOLE
+S244	F54L.L10	24	1	mark[?]	1	S	1	L	not settled (partial: edge, blot or not found)	project	ALREADY
+S245	F54L.L11	5	1338	pre-decode-twin:R1=1338|R2=1238?	1338	SLSS	1338	SSLS	settled	requisite	OK
+S246	F54L.L11	15	436	pre-decode-twin:R1=436|R2=486	436	SUS	485	SSL	not settled (readers differ)	placing	HOLE
+S247	F54L.L12	3	683	mark[?]	683	LSS	683	SSL	settled	form	OK
+S248	F54L.L12	9	400	pre-decode-twin:R1=400|R2=1100	1100	UUSS	1180	SSUL	not settled (readers differ)	counterpoise	HOLE
+S249	F54L.L13	1	1260	mark[?]	1260	SSLL	1260	SLLL	settled	not	OK
+S250	F54L.L13	16	133	pre-decode-twin:R1=133|R2=183	183	SLS	183	SLS	settled	dominions	SLIP
+S251	F54L.L13	26	692	pre-decode-twin:R1=692?|R2=69?	69	SS	69	SU	not settled (partial: edge, blot or not found)	France	HOLE
+S252	F54L.L14	17	164	mark[?];pre-decode-twin:R1=104?|R2=1064	1064	SLUS	1044	SSLL	not settled (readers differ)	Rio	HOLE
+S253	F54L.L14	28	76	pre-decode-twin:R1=76|R2=7?	7	S	7	U	not settled (partial: edge, blot or not found)	of	HOLE
+S254	F54L.L15	7	499	pre-decode-twin:R1=499|R2=1499?	1499	USSS	499	LSS	not settled (readers differ)	would	HOLE
+S255	F54L.L15	26	49	mark[?]	49	SL	49	SU	not settled (partial: edge, blot or not found)	with	ALREADY
+S256	F54L.L16	23	938	mark[?]	938	SSS	988	SLS	not settled (readers differ)	mentioned	HOLE
+S257	F54L.L17	23	1051	mark[?]	1051	SLSL	1051	SSUS	not settled (same digits, a digit marked U)	those	HOLE
+S258	F54L.L17	24	299	post-decode:299>279;mark[?]	299	SLS	299	SSL	settled	territories	SLIP
+S259	F54L.L17	28	9	mark[?]	9	S	9	U	not settled (partial: edge, blot or not found)	and	ALREADY
+S260	F54L.L18	7	1316	pre-decode-twin:R1=1316|R2=1310	1316	SSSL	1316	SSSL	settled	principle	OK
+S261	F54L.L18	13	593	mark[?];pre-decode-twin:R1=993?|R2=-	593	UUS	3	L	not settled (readers differ)	sheltered	ALREADY
+S262	F54L.L19	3	946	mark[?]	946	SUL	946	SLL	not settled (same digits, a digit marked U)	might	HOLE
+S263	F54L.L20	24	869	pre-decode-twin:R1=869|R2=809	869	SUS	869	SLS	not settled (same digits, a digit marked U)	future	CLAUSE
+S264	F54L.L22	8	1310	mark[?]	1310	SSLS	1310	SSLL	settled	present	OK
+S265	F54L.L23	20	563	pre-decode-twin:R1=503|R2=563	563	SLS	563	SLS	settled	secured	OK
+S266	F54L.L24	3	101	mark[?]	101	SLS	101	LSS	settled	efficient	OK
+S267	F54L.L24	10	1430	mark[?]	1436	SSSU	1436	SSLU	not settled (same digits, a digit marked U)	place	ALREADY
+S268	F54L.L24	24	12	mark[?]	12	SS	12	SS	not settled (partial: edge, blot or not found)	ceasing	ALREADY
+S269	F54L.L25	23	953	mark[?]	953	SSL	953	SSL	settled	Monarchy	OK
+S270	F54L.L26	18	3	pre-decode-twin:R1=3|R2=2	3	U	3	L	not settled (same digits, a digit marked U)	irreparable	CLAUSE
+S271	F54L.L26	19	791	mark[?]	791	SSL	791	SLS	settled	loss	OK
+S272	F54L.L26	28	364	mark[?]	364	SLL	364	SLU	not settled (same digits, a digit marked U)	.	NA

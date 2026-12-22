@@ -1,0 +1,239 @@
+{
+ "schema_version": 1,
+ "target": "scherer1905",
+ "title": "\"Ring\" to Hugo Scherer Jr., 1905 (catalogue 10826, 10827): two telegrams in the private code of the Scherer firm; one read through the decode sheet of the time, the other decoded in part, not read",
+ "documents": [
+  {
+   "id": "10826",
+   "read": "not read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1905.9.44 pp. 1-2",
+   "date": "undated, 1905",
+   "year": 1905,
+   "country": "Mexico",
+   "route": "\"Ring\" (probably J. Y. Limantour), Mexico City -> Hugo Scherer Jr., Marienbad",
+   "language": "English",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 15,
+    "distinct": 12,
+    "unit": "code groups",
+    "measured": true,
+    "file": "codewords_10826.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer JPEG files (visor.cehm.org.mx), issue #2975",
+    "image_quality": "good",
+    "notes": "Typed forms; compared word by word with the images in review round 21."
+   },
+   "plaintext": {
+    "location": [
+     "none"
+    ]
+   }
+  },
+  {
+   "id": "10827",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo CDLIV (Colección José Y. Limantour), CDLIV.2a.1905.9.44 p. 3",
+   "date": "undated; decode sheet of 30 October 1905",
+   "year": 1905,
+   "country": "Mexico",
+   "route": "\"Ring\" (probably J. Y. Limantour), Mexico City -> Hugo Scherer Jr., Paris",
+   "language": "English",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "length": {
+    "tokens": 14,
+    "distinct": 13,
+    "unit": "code groups",
+    "measured": true,
+    "file": "codewords_10827.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM viewer JPEG files (visor.cehm.org.mx), issue #2975",
+    "image_quality": "good",
+    "notes": "Typed forms; compared word by word with the images in review round 21."
+   },
+   "plaintext": {
+    "location": [
+     "separate collection"
+    ],
+    "source": "Typed sheet \"Translation of Telegrams exchanged with Mr. Hugo Scherer Jr., Paris\", 30 Oct 1905 (CDLIV.2a.1906.8.150 p. 1), and the Spanish pencil draft (p. 2), in another volume of the same fund.",
+    "partial": false
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Private code of Hugo Scherer Junior y Cia.: dictionary words of several languages for words, phrases, names, sums and rates, mixed with clear English, German and Spanish.",
+  "symbol_kind": "letters",
+  "distinct_symbols": 42,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 42,
+   "kinds": [
+    "common words",
+    "names",
+    "phrases"
+   ],
+   "unread_groups": 9
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "kept",
+  "notes": "key.tsv: the 42 code words of the decode sheets of 30 Oct and 27 Nov 1905. The code book itself was not found."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "CEHM-Carso CDLIV.2a.1906.8.150 (decode sheet and draft of 10827). None found for 10826.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Daniel Bourdeau's catalogue entries 10826 and 10827 set the lead; Vincent Johansson submitted the work in issue #2975.",
+  "tools": [
+   "scripts/replay.py"
+  ],
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-16",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-16",
+   "kind": "key from source",
+   "what": "Catalogue vetting (Daniel Bourdeau with Codex): the translation table CEHM 232610 (CDLIV.2a.1906.8.149, 27 Nov 1905) gives alma = Mexican Government and kopfputz = Mexican Dollars.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Issue #2975 (Vincent Johansson): the decode sheet of 30 Oct 1905 and the Spanish draft of 10827 located in CDLIV.2a.1906.8.150; key table of 42 code words from the two sheets.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "10827 aligned with the sheet: 14 of 14 code words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The 42 values applied to 10826: 6 of 15 code words (alma, kopfputz three times, kneading twice by its stem kneaded); nine open. The issue counted 5 of 14.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (AI agent): the eight CEHM images fetched, their SHA-256 equal to the issue's; both telegrams, the draft and the four sheets read on the images; key.tsv written from the sheets (42, as in the issue).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "Neighbouring records 1905.9.42, 43, 45, 46 and 1906.8.147, 148, 151, 152 opened: no decode of 10826. Web search: no edition or earlier reading.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read from existing decipherment",
+  "method_basis": "10827 is read from the decode sheet of 30 October 1905 (CDLIV.2a.1906.8.150 p. 1), checked against the Spanish draft on p. 2; the sheet's values and those of 27 November give 6 of 15 code words of 10826.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.69,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "scripts/replay.py on codewords_10826.txt and codewords_10827.txt: code words with a value, 6/15 and 14/14 = 20/29.",
+  "verification": [
+   "contemporary decipherment",
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the decode sheets of 30 October and 27 November 1905 and the Spanish draft",
+    "date": "1905",
+    "source": "CEHM-Carso, CDLIV.2a.1906.8.149 and 150"
+   },
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "located the decode sheet and the draft of 10827, aligned them, built the 42-word key, applied it to 10826",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2975"
+   },
+   {
+    "who": "johansson",
+    "role": "transcription",
+    "note": "10826 and 10827",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2975"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 10826 and 10827, with the pointer to record 232610 and two of its values (vetting with Codex)",
+    "date": "2026-12-16"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "10827",
+    "label": "\"Ring\" to Hugo Scherer Jr., Paris, about 30 October 1905: talks on a railway merger, and irrigation",
+    "transcription": "transcription.txt",
+    "reading": "reading_10827.md",
+    "language": "en",
+    "state": "read",
+    "summary": "Ring asks Scherer to find out whether the Mexican Central group and Speyer & Co. are talking about a railway merger, fearing that Speyer is hiding something; irrigation enterprises are worth promoting, as the government will protect and subsidise them; Ribon left on 27 October.",
+    "note": "14 of 14 code words from the decode sheet of the time.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2975 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-21",
+     "note": "10827 compared word by word on the CEHM images with the typed decode sheet CDLIV.2a.1906.8.150 p. 1 (30 Oct 1905) and the Spanish pencil draft p. 2: all 14 code words have the value given on the sheet, the clear words fall in step, and the draft says the same thing. The three spellings that differ on the sheet (Spultad, Steimblume, Taranbana) are typing slips."
+    },
+    "read_share": 1.0
+   }
+  ],
+  "gaps": [
+   {
+    "item": "10826, nine code words (terrontera, staalboek, stutzbart, spraak, sitzgeld, trucidando, spottname, osteocolla, subumbonal)",
+    "blocker": "no-key-material",
+    "detail": "none is on the two decode sheets; no decode of 10826 and no code book found in the fund"
+   }
+  ]
+ }
+}

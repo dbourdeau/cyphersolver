@@ -1,0 +1,3 @@
+med deße saker är det o[mö]geligit at kunna draga hans attention uppå våre affairer. Detlikwähl lärer man snart kunna se dag härutinnan och säges det, att man nu öfwerlägger om de Instructioner för de Lagkloke män, hwilcka komma att gå till Persien.
+
+Imedlertid kan jag med trygghet ödmiukeligen försäkra, att porten väntar allenast på at komma til rätta med desse persiska troubler, til at sedan använda all sin håg och förmåga uppå rysslands försvagande, samt at hon imedlertid, så framt ingen fatalitet emellan kommer, ärnar bi[spri]nga hans kongl. maj:t med penninga subsidier, hvar på jag efter …

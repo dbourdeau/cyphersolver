@@ -186,3 +186,42 @@ python3 targets/hopken1740_code3/scripts/build_code3_key.py \
 - Image `R0003582_00430`, lines 1-4 of 430L, compared with `transcription_430_433.txt`: the groups agree. The rest of the 10,441 groups were not compared with the images here.
 - Class: read in part (0.909 or 0.889, under 0.95), grade B. The AI tool names and versions the contributor listed were replaced by a generic description in `NOTES.md` and `profile.json`; `conditions.attack` was changed from "archive decipherment" to "known plaintext" (the key came from glossed pages of the same code, none of this document). The contributor's held-out tests stand beside the statistical test run at the write-up (7 Dec 2026): `validation.tsv` was made by applying `key.tsv` mechanically to the 9,916 four-digit groups of the report that it values (399 left out), and `python docs/_validate.py hopken1740_code3 --write` scored it with `sv-modern` (a 1800-1920 Swedish letter model, later than the 1740 text): reading -2.415 per letter, random keys -4.148 (z 12.6), key annealed onto shuffled ciphertext at best -2.590, verdict pass, recorded as `outcome.validation`. That tests whether the key's output reads as Swedish better than a fitted key, not the transcription. The site page is `docs/hopken1740-code3.html` (a hyphen, because the checker's slug pattern does not accept an underscore); the folder keeps its name.
 - Catalogue 1771 is a whole 568-image volume and 2244 a second one; this target reads 63 page sides of 1771.
+
+## Added pages of vol. I/9/28, R0003637 (catalogue 2244, W. Williams, 21 Dec 2026)
+
+Three 1742 despatch pages that carry no gloss, read with `key.tsv` of this folder. The key is the work of uppla and is not changed. Each page has its own sub-folder `addendum_2026-12-21_R0003637_<image>/`.
+
+| image | date | groups | words read | state | what it says |
+|---|---|---|---|---|---|
+| 00198 | 8/19 April 1742, despatch no. 6 | 230 | 118 of 122 (96.7 %) | read | Höpken tells the Khan (apparently the Khan of Crimea, then at Constantinople) that the Porte is bound to help Sweden and that Russia must not get her hands free; the Khan agrees, lays the Porte's delay on the times, and promises to press the Swedish case with the Grand Vizier the next day. |
+| 00246 | 10/21 May 1742, despatch no. 9 | 115 | 50 of 52 (96.2 %) | read | The Persian troubles take all the Grand Vizier's attention; the Porte only waits to settle them before turning her power to weakening Russia, and meanwhile means to help the King of Sweden with money. |
+| 00378 | 10/21 July 1742, signed Edv. Carlson | 88 | 42 of 44 (95.5 %) | read | Carlson says most foreign ministers will write that war with Persia is certain, partly from poor information and partly from interest; his own account comes from the best source; Ekeblad in Paris has word that war was already declared by 24 May. |
+
+Words with a bracketed part count as holes. Two blind AI readers and a tie-breaker transcribed each page (`transcription_blind_frozen.txt`); every group was then compared with the scan again, and each sub-folder's NOTES.md lists what that changed. The page's own replay reproduces: `python3 docs/_replay.py hopken1740_code3/addendum_2026-12-21_R0003637_<image> --check`. outcome.fraction_read of this target is left as it was; it counts the earlier documents.
+
+The values in each `key_additions.tsv` come from context only; they are bracketed in the reading and not used by the replay.
+
+For the owner of the key: 1452 has the value "hvadtry". Its only gloss (train_1742_E.tsv, 555R_08, "hvad trygghet") and its two places here, efter[try]ck and [try]gghet, fit "try". 1565 "serali" rests on one gloss and reads oddly on image 00378. key.tsv is not changed.
+
+### Transcription doubts on the added pages
+
+- 00198: 2824 (198R L02 g3) - read: 2824; checked: image, decode, transcription; both blind readers had 2624 and flagged 6 or 8.
+- 00198: 1867 (198L L07 g7, L09 g3) - read: 1867; checked: image, decode, transcription; one reader had 1267, the tie-breaker 1867.
+- 00198: 2243 (198L L01 g4) - read: 2243; checked: image, decode, transcription; blot on the last digit, both readers agree.
+- 00198: 1978 (198R L07 g10) - read: 1978; checked: image, decode, transcription; one reader had 1976, the tie-breaker 1978.
+- 00246: 2824 (246R L15 g13) - read: 2824; checked: image, decode, transcription; cut off in one reader's strip, clear on the full scan.
+- 00246: 1377 (246L L10 g4) - read: 1377; checked: image, decode, transcription; both readers agree; not in the key.
+- 00246: 1802 (246R L18 g8) - read: 1802; checked: image, decode, transcription; both readers agree; not in the key.
+- 00378: 1928 (L01 g5) - read: 1928; checked: image, decode, transcription; one reader had 1926, the tie-breaker 1928.
+- 00378: 1452 (L11 g3) - read: 1452; checked: image, decode, transcription; ink clear; the key's value "hvadtry" is doubtful (see gaps).
+- 00378: 1565 (L13 g9) - read: 1565; checked: image, decode, transcription; both readers agree; the key has "serali" from one gloss.
+
+### Remaining gaps on the added pages
+
+- 00198: 2391 (198L L14, a word before "af någon annan") - blocker: open-codes; not in the key and the sense does not fix it.
+- 00198: 1577 in in[bro]tt and 2101 in [puissan]ce (198L L08, L15) - blocker: open-codes; values from context only, bracketed.
+- 00198: 1452 in efter[try]ck (198R L06) - blocker: open-codes; the key has "hvadtry"; its only gloss (train_1742_E.tsv, 555R_08, "hvad trygghet") fits "try" alone.
+- 00246: 1377 in o[mö]geligit (246L L10) - blocker: open-codes; value from context only.
+- 00246: 1802 in bi[spri]nga (246R L18) - blocker: open-codes; value from context only.
+- 00378: 1452 in [try]gghet (L11) - blocker: open-codes; the key has "hvadtry"; its only gloss (train_1742_E.tsv, 555R_08, "hvad trygghet") fits "try" alone.
+- 00378: 1565 "[serali]" (L13) - blocker: open-codes; one gloss only; "the best and surest seraglio" is odd Swedish and may hide another word.

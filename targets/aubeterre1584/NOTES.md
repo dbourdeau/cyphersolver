@@ -1,4 +1,4 @@
-# aubeterre1584 — d'Aubeterre, letter of 3 May [1584], BnF fr. 15568 ff. 68v-70r (catalogue 11373)
+# aubeterre1584 — d'Aubeterre, letter of 5 May 1584, BnF fr. 15568 ff. 68v-70r (catalogue 11373)
 
 **Decoded, not read. The letter was deciphered at the time: f. 69r of the same volume is the decipherment of the cipher
 of f. 68v and f. 70r (found on 21 Dec 2026; the first version of this folder had taken f. 69r for clear text).
@@ -10,9 +10,9 @@ Class: "not read" stays (checked 21 Dec 2026). "Already solved" was considered b
 ## Update of 21 Dec 2026 (second session)
 
 1. **Decipherment of the time on f. 69r.** It runs "De Monsieur le prince de Condé, et ne part d'auprès de luy, ou je
-   pourrois a l'advanture bien trouver moyen de l'attraper. Mais non pas sans me randre le plus fort dans la ville de
-   St Jehan ... Mais je doubte que le Roy le trouvast bon / honnorés moy tant Monsieur que de me randre esclaircy de
-   sa volonté, car pour mourir je ne vouldrois chose qui luy desplust." (texts/contemporary_f69r.txt; aligned line by
+   pourrois a l'advanture bien trouver moyen de l'atraper. Mais non pas sans me randre le plus fort dans la ville de
+   St Jehan ... Mais je doubte que le Roy le trouvast bon / honnorés moy tant Monsieur de me randre esclarcy de
+   sa volunté, car pour mourir je ne voudrois f[air]e chose qui luy desplust." (texts/contemporary_f69r.txt; aligned line by
    line with our decode in texts/reading.md). The earlier "not deciphered elsewhere" and "f. 69r is clear text" were
    wrong: corrected in profile.json (prior_solution: in archive).
 2. **Signs settled from it** (key.tsv, source "f. 69r", added after both tests, never measured): large open 9 (G9) = b
@@ -34,6 +34,21 @@ Class: "not read" stays (checked 21 Dec 2026). "Already solved" was considered b
    first read TZ (the "Roy" of f. 69r, as on f. 74v), and differs on f. 70r l. 3 (4S a / TZ a before "mourir").
    Its table (shapes only) is texts/transcription_fable.tsv.
 
+## Corrections of 21 Dec 2026 (issues #2978 and #2979)
+
+Two readers reported the decipherment of f. 69r on the day this folder was merged: alis-wq (#2978) and shimakaze-maker
+(#2979). Neither mentions this folder. Both came after PR #2925 (opened 00:30 UTC; the issues are from 14:47 UTC). Checked on the
+Gallica images (views 76-78) in the review of the issues by an AI agent, not a person:
+
+- The letter is of **5 May**, not 3 May, and the docket on f. 70v gives the year 1584 (#2979).
+- The address on f. 70v is to Monsieur de Villeroy, secretary of state (#2979).
+- f. 69r is the folio of the decipherment. #2978 calls the two pages of view 76 ff. 69v and 70r; the number on the leaf is 69.
+- f. 69r ll. 5-6 read "en debvoir de parvenir / et m'an serois presque asseuré de n'y faillir" (we had "sy debvois je
+  parvenir / de m'au seroi(?) ... le ny faillir"). Our decode of f. 68v ll. 13-14, "ande / ueir deparuenir", fits "en de[b]voir
+  de parvenir". L. 10 has "voudrois f[air]e chose"; the cipher of f. 70r l. 4 has no sign for "faire".
+
+#2979 also lists a 74-entry key and a transcription of 292 signs, held as attachments and not compared here.
+
 ## Credit (unchanged, plus the secretary of f. 69r)
 
 
@@ -45,7 +60,7 @@ letter. Images: Source gallica.bnf.fr / BnF.
 
 ## Document
 
-- Letter of d'Aubeterre (signature on f. 70r, endorsement "d'Aubeterre ce 3 may"), begun on f. 68r in clear (thanks
+- Letter of d'Aubeterre (signature on f. 70r, note at the foot of f. 70r "d'Aubeterre ce 5 may"; docket on f. 70v "Mr Daubeterre / du(?) 5e May / 1584"; address on f. 70v to Monsieur de Villeroy, secretary of state), begun on f. 68r in clear (thanks
   for a pension, a Huguenot condemned to be beheaded). Cipher: f. 68v ll. 4-18 (after "il faict son bouclier et",
   with clear words "à l'aventure", "à quoy", "m'au seroit", "auparavant") and f. 70r ll. 1-5 (after "honnorés moy tant
   monsieur :"). f. 69r is the decipherment of the time of all this cipher, in a secretary hand (see the update above).
@@ -71,7 +86,7 @@ letter. Images: Source gallica.bnf.fr / BnF.
 5. After the run, f. 70r decoded to French that we had not seen before ("de me randre esclaircy de sa voulonté ... je ne
    vouldrois ... à luy desplût"), and the two values added on f. 68v only (7 = c, 9 = y) gave "esclaircy" there. That
    was a sense check, not a measurement. The same day f. 69r showed that the passage was already known: it reads "de me
-   randre esclaircy de sa volonté ... je ne vouldrois chose qui luy desplust".
+   randre esclarcy de sa volunté ... je ne voudrois f[air]e chose qui luy desplust".
 
 ## Reading
 

@@ -1,8 +1,8 @@
 # Montcalm’s War code (“code W”) and the cipher texts of 4 November 1757
 
-Status: read in part (written up: docs/montcalm1757w.html)
+Status: read (record check of 18 December 2026 below, accepted by the maintainers on 21 December 2026, PR #3010; written up: docs/montcalm1757w.html)
 
-Class: read in part (read from existing decipherment; the partial key index is drawn from the same adjacent plaintext). The partial key is rebuilt from the period interlinear decipherment, and the French prose is that decipherment, transcribed and normalized. This is a source-and-key contribution, not an independent solution.
+Class: read (read from existing decipherment; the partial key index is drawn from the same adjacent plaintext). Both declared units meet the read bar: 640 of 648 words, 427/431 and 213/217, every hole blocked from outside (record check of 18 December 2026). The key stays partial. The partial key is rebuilt from the period interlinear decipherment, and the French prose is that decipherment, transcribed and normalized. This is a source-and-key contribution, not an independent solution.
 
 **The anonymous period clerks who deciphered these passages read them first.** Andrew Beling, with AI agents, transcribed the archival copies, rebuilt the code evidence and translated the texts in November 2026.
 
@@ -42,6 +42,8 @@ Follow-up done on 13 November 2026 by one of our AI agents (not yet rechecked by
 
 - Unsettled 1757 numerals, p. 506 6?0 (670 or 690, read “rt”) and p. 518 2?5 (read “em”) - blocker: needs-physical-access; the LAC copy is ambiguous and the readers disagree, so both are withheld from the key; the French originals at Vincennes would settle them.
 - Conflicting 1757 values, chiefly 63 written over “s” where the usual reading is “vivres”: the sibling letters now show 63 = vivres and 83 = s throughout 1758, so this is a slip; whether the encipherer's or the copyist's - blocker: needs-physical-access (the original at Vincennes).
+
+- The eight holes of the two readings (18 December 2026): seven small words supplied where the cipher has no group (179: [de], [des], [et]; 180: [Y], [de], [de], [et]) and the word wanting after "malheurs" on copy p. 511, where the copyist wrote "++sic" with no correction - blocker: needs-physical-access; no group stands under them in the LAC copy, so no key value can give them; only the originals at Vincennes (SHD GR A1 3457 pièces 179-180) would show whether the copy dropped figures.
 
 - A clean held-out test of the extended table needs code W figures it has never seen. The ones known to exist are Montcalm's letters at Vincennes: SHD GR A1 3498 (23 Feb 1758, with the memoir on the limits "en chiffre") and GR A1 3540 (12 Apr 1759, piece 40; the LAC copy gives only the clear between brackets) - blocker: needs-physical-access (SHD order or visit).
 
@@ -84,7 +86,7 @@ One of our own AI agents (the coordinating model, not a person) read both comple
 
 ## Coverage and validation
 
-`measure_reading.py` counts editorial holes in the two normalized French reading units, treating every unmarked word as known: **637 of 648 words unmarked** (424/431 in 179, 213/217 in 180; `reading_measurements.json`). This is the share of words in our edition of the period decipherment that carry no uncertainty mark. It is not cipher-group coverage and not a measure of accuracy; both units stay “read in part” because of the withheld digits and source slips above. The French sentence checker gives 0.946 and 0.950 clean sentence shares, a different measure.
+`measure_reading.py` counts editorial holes in the two normalized French reading units, treating every unmarked word as known: **640 of 648 words unmarked** (427/431 in 179, 213/217 in 180; `reading_measurements.json`, re-run 18 December 2026; the first run gave 637 of 648, 424/431 in 179, when the glossed period spelling "bonheur" counted as three holes). This is the share of words in our edition of the period decipherment that carry no uncertainty mark. It is not cipher-group coverage and not a measure of accuracy. Until 18 December 2026 both units stayed “read in part” because of the withheld digits and source slips above; the record check of that date found that neither is a hole in the readings (see below). The French sentence checker gives 0.946 and 0.950 clean sentence shares, a different measure.
 
 Held-out statistical validation is recorded as not applicable (`docs/_validate.py --na`): the table was built from these same period cipher/plain pairs and the prose is the existing decipherment, so a shuffled-key test would not validate an independent recovery. Testing the table on a new W ciphertext remains possible future work.
 
@@ -279,6 +281,16 @@ GR A1 3540 (12 Apr 1759), not found online.
 were paged for cipher by an AI agent (thumbnails, then full size for every flag); the only cipher found is three Marine
 letters to Montcalm in code I (C-363 frames 768-773 and 799-801), which Casgrain III prints. No other code W text was
 found in the frames paged. Record: `support/levis1759/CHECKS_2026-12-03.md`.
+
+## Record check against the read bar, 18 December 2026
+
+Done by one of our AI agents (Claude Opus 5.5), from the files only; no image was opened and no person has checked it. Nothing in the transcriptions, readings, translations or key changes.
+
+- **The count.** `python3 measure_reading.py` on main 23c633451a gives 427 of 431 words in 179 and 213 of 217 in 180: 640 of 648, 0.988. The first run's 424 of 431 counted "de bonheur [= de bonne heure]" as three holes. "Bonheur" is one group (744), written so by the clerk, a period spelling of "bonne heure"; the gloss gives its sense, and `research/reading_audit/v2_score.py` has read a glossed value as read since 16 November 2026.
+- **What the holes are.** In 179, [de], [des] and [et]; in 180, [Y], [de], [de] and [et]: each a small word with no group under it in the copy (`line_by_line_*.txt`), so no key value could give it. The eighth is the word wanting after "malheurs" on copy p. 511, where the copyist's "++sic" stands with no correction. All eight are blocked: only the originals at Vincennes would show whether the copy dropped figures.
+- **What kept the class partial, and why it does not now.** The contributor kept both units "read in part" for the two withheld numerals and the source slips; the integration of 14 November 2026 kept the class while four Escalation steps were open. Those steps were done the same day (siblings, known keys, print, retry; see the follow-up below). The two numerals, 6?0 and 2?5, are withheld from the key, but the words they stand in ("rt" and "em" in the clerk's French) are given by the period decipherment, so they are not holes in the readings. The 63 written for "s" is a slip that the siblings settle. The held-out test is a test of the key, which stays partial and is recorded apart (`outcome.key`).
+- **The four conditions of the read bar.** (1) 0.991 and 0.982, measured from the reading files. (2) No gap untried: every Escalation step is done, and each remaining item needs the originals at Vincennes. (3) Every document covered: the target's documents are the two declared units, all cipher extracts of pièce 179 and all of the annex 180, and both are read. The Lévis letter of 10 November 1759 in `support/` was added as key evidence and stays outside the declared documents; its 200-group passage on Vaudreuil is decoded in part and does not count either way. (4) What stays open is two numerals, a slip and eight omitted or wanting words, all blocked from outside. So the class is read; the key is partial.
+- **For the maintainers.** Whether the Lévis 1759 passage should stay support material in this folder, or be a document of its own (a target or a lead), is their call. If they count it as a document of this target, the class goes back to read in part.
 
 ## Transcription doubts
 

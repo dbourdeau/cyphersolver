@@ -79,11 +79,12 @@
   ],
   "models": [
    "claude-opus-5.5",
-   "three blind AI helpers (two letter readers, one key reader)"
+   "three blind AI helpers (two letter readers, one key reader)",
+   "Gemini Helium High (orchestrated by Gemini Neon)"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-12",
-  "last_date": "2026-12-12"
+  "last_date": "2026-12-21"
  },
  "solution": [
   {
@@ -115,6 +116,27 @@
    ],
    "what": "Read the decode as Italian: 117 of 240 cipher words read strictly with the key as transcribed; 169 with ten recurring corrections made after the test (counted as holes).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Ruled out BnF ital. 1591 ff. 131-135 as different keys on Gallica; re-checked zoomed full-resolution crops of f. 348r-v (views 358-359) and flagged V06_1 e^_, R05_1 x^, R12_2 x\", V05_1 c t, o/ and . o', . doubts.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Built verification/v4/key_v4.tsv with 9 updates chosen from this letter (x' t, e t {div} and e_ rest on one place each: provisional), measured on the same letter, so a better fit and not an independent test: fixed frozen lex_italian.txt coverage 0.2141 -> 0.2772 -> 0.3198; unparsed holes 26 -> 23 -> 13; fuzzy matches 36 -> 21 -> 0; _check_reading.py unspaced clean_share 0.429 -> 0.607 -> 0.724 (hole_rate 0.068). Strict frozen-key share remains under 80%.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2992, AI agent review): decode_v4.py reruns to the committed files; coverage 0.2141, 0.2772 and 0.3198 and holes 26, 23 and 13 reproduced with the frozen measure.py; the heading 'non-overfitting' replaced and one-place values marked provisional. Class not changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -126,25 +148,25 @@
   "class": "not read",
   "fraction_read": 0.488,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading_f348.txt: 240 cipher words; 117 read with the frozen key; 52 read only with the post-test corrections (~) and 71 holes (?) counted unread; 169/240 = 0.704 with the corrections.",
+  "fraction_read_source": "reading_f348.txt (baseline): 240 cipher words, 117 strict frozen key (0.488), 169 with v3 corrections (0.704). reading_f348_v4.txt (21 Dec 2026): 247 cipher words, 116 strict frozen key (0.470), 203 with v3+v4 corrections (0.822), 44 holes (0.178).",
   "key": "partial",
   "verification": [
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). Decoded, not read: under 80% with workable gaps, chiefly the low resolution of the key image.",
+  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). v4 update (21 Dec 2026) raises fixed frozen lex_italian.txt coverage to 0.3198, measured on the letter its values were fitted to (not an independent test) (13 unparsed holes, 0 fuzzy matches) and unspaced _check_reading.py clean_share to 0.724 (hole_rate 0.068). Still classified 'not read' honestly because strict frozen-key share is under 80% and v3/v4 corrections await a higher-resolution image of Cremona ms. Albertoni 97 f. 150v.",
   "gaps": [
    {
-    "item": "26 signs not in the settled key (c~, c',, r 4, p__, e_, e, and single others)",
+    "item": "13 unparsed sign occurrences remaining in key_v4 (c', 5, e, 2, {div} 2, x^, 1, m~/ 1, n, 1, a^' 1)",
     "blocker": "workable"
    },
    {
-    "item": "about 45 hole words from homophone cells misread at the key image's resolution",
+    "item": "opaque passage in R05_1-2 (ogiisvaboga iaagtrodiso) and remaining hole words awaiting higher-res key image",
     "blocker": "workable"
    },
    {
-    "item": "ten recurring key values corrected from context after the test, not counted",
-    "blocker": "workable"
+    "item": "v3 and v4 post-test key corrections (plus nomenclator o/ on f. 348v) need verification on a higher-resolution image of Cremona ms. Albertoni 97 f. 150v",
+    "blocker": "needs-physical-access"
    },
    {
     "item": "printed decipherment not excluded: Ilardi, Dispatches III (11 March - 29 June 1466; 1981) and Mandrot IV (1923) not seen",
@@ -166,6 +188,11 @@
     "who": "ajbeling",
     "role": "solution",
     "note": "pairing, transcriptions, frozen test and partial decode with AI agents (Claude Opus 5.5), 12 Dec 2026"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "note": "ff. 131-135 negative check, full-resolution Gallica f. 348r-v visual checks, verification/v4/key_v4.tsv (lex_cov 0.2772 -> 0.3198, _check_reading 0.607 -> 0.724), reading_f348_v4.txt, f348_en_v4.md and WORKLOG.md with Gemini Helium High (orchestrated by Gemini Neon), 21 Dec 2026"
    }
   ],
   "texts": [
@@ -175,7 +202,8 @@
     "transcription": "transcription_f348.txt",
     "decryption": [
      "decryption_f348_frozen.txt",
-     "decryption_f348_v3.txt"
+     "decryption_f348_v3.txt",
+     "decryption_f348_v4.txt"
     ],
     "summary": "Decode, read only in parts: Galeazzo Maria's detention by the Savoyards (probably at Novalesa, March 1466), Ser Antonio da Romagnano, the fear of further trouble at a parliament, and three marriages: a daughter to King Ferdinand, Madonna Bona to the Duke of Milan, and one touching the Prince of Piedmont. Identities and the place are inferred.",
     "language": "it",

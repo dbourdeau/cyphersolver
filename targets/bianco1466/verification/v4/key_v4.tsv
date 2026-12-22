@@ -1,0 +1,165 @@
+# v4 post-test refinements (21 Dec 2026, kubafracek with Gemini Helium High; building on ajbeling v3 and frozen Albertoni 97 f.150v key).
+# Evidence-backed updates verified against full-resolution Gallica BnF ital. 1591 f.348r-v scans (btv1b100373919 views 358-359) and fixed frozen lex_italian.txt:
+#   l = n {dot-dash} (16/16 fuzzy matches), in = r 4 (3/3: intervenga, sinistra, principe), as = a' 4 (5/6 vs ap: sinistra, casa sua x2, passa, astar),
+#   un = t' 4 (3/3 vs uq: una difficulta, uno trato x2), im = c' t (2/2 vs il: imediate, matrimonio), et = e_ (R04_3 getare; V06_1 visually e^_),
+#   od = c~ (essoduca, daegsoda, tutode, inlo), od = x' t (R01_2 iodubito), ll = e t {div} (V01_2 quella).
+# v3 context corrections (after the test; each recurs in the letter): of/os swapped (x= = os), us = t=, m {dot-dash} = v, p 4 = que (key header read 'perche'), p__ = per (not in either key reading).
+# v2 (after the frozen test, 12 Dec 2026): es = 'e 4' and eg = 'e t' as reader B read them; or also 'x~ 4'; bb dropped (its sign is eg's). Settled key, Albertoni 97 f. 150v (Zifra cum Johanne Blanco ducali cancellario, Milan 31 Aug 1465), from reading A (key/key_A.tsv) and blind reading B (blindK/key_B.tsv), settled 12 Dec 2026 on the enlarged DECODE image before any decoding. value<TAB>sign (tokens as in letter/NOTATION.md). Values: letters, syllables, words, names; NULL = sign meaning nothing; double letters as 'bb' etc.
+a	i
+a	i^
+a	i .
+b	. i
+b	. i .
+c	i=
+c	i^'
+d	- i
+d	i -
+e	i,
+e	j'
+e	i :
+f	i^_
+f	i^,
+g	n
+h	n^
+h	n_
+i	n'
+i	n',
+i	n_,
+k	n^_
+k	n'_
+l	. n .
+l	n {div}
+m	n~
+n	n,,
+n	n',,
+o	n 4
+o	n :
+p	m
+q	m_
+q	m^
+r	m'
+r	m,
+s	m',
+s	m~
+t	m^_
+t	m"
+v	m :
+v	m {dot-dash}
+v	m t
+v	. m'
+x	m=
+x	m__
+z	m {div}
+et	m 4
+et	m°
+ab	a
+ac	a_
+ad	a^
+af	a=
+ag	a'
+al	a' -
+am	a {dot-dash}
+an	a 4
+as	a' 4
+aq	a~
+ar	a {div}
+as	a t
+at	a,
+au	a',
+ax	a°
+eb	e
+ec	e^
+ed	e=
+ef	e -
+eg	e t
+es	e 4
+el	e'
+em	e"
+en	e',
+ep	e~
+eq	e' 4
+er	e {div}
+et	e^_
+eu	e/
+ex	e°
+ib	c
+ic	c^
+id	c'
+if	c=
+ig	c t
+im	c' t
+im	c" t
+in	c 4
+ip	c' 4
+ir	c {div}
+ir	c' {div}
+is	c°
+it	c #
+iu	c' #
+ob	x
+oc	x^
+od	x'
+of	x {div}
+og	x~
+ol	x',
+om	x"
+on	x 4
+op	x' 4
+or	x^ 4
+or	x~ 4
+os	x=
+ot	x,
+ou	x",
+ox	. x .
+ub	t
+uc	t^
+ud	t'
+uf	t=?
+us	t=
+ug	t {div}
+ul	t~
+um	t t
+un	t' t
+up	t 4
+un	t' 4
+ur	t #
+ut	t°
+uu	t :
+ux	t° 4
+cc	e t t
+ll	e t :
+mm	e= t
+nn	e^_ t
+pp	e t°
+rr	e' t
+qua	p
+quam	p^
+como	p^'
+pur	p=
+que	p 4
+como	p {div}
+la signoria vostra	. p .
+la signoria sua	p°
+la excellentia sua	p #
+piu	p_
+per	p__
+qui	p t
+NULL	phi
+NULL	d
+NULL	6
+NULL	s
+NULL	q
+NULL	g
+re ferdinando	o',
+duca di venezia	o/
+papa	o
+imperatore	o^
+re di francia	o i
+re di spagna	o'
+re d'inghilterra	o"
+l	n {dot-dash}
+in	r 4
+et	e_
+od	c~
+od	x' t
+ll	e t {div}

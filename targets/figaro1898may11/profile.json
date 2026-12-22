@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "target": "figaro1898may11",
+  "title": "Le Figaro personal advertisement (unheaded cipher), 1898-05-11 (catalogue 6137)",
+  "documents": [
+    {
+      "id": "6137",
+      "read": "read in part",
+      "shelfmark": "Le Figaro (Paris), Correspondances personnelles, 1898-05-11, unique unheaded cipher notice, facsimile 18980511",
+      "year": 1898,
+      "date": "1898-05-11",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Compared in research/figaro_checks_other/README.md; pointers to Reinhard (line 293) and Navarro Leiva (18980511.md) via issue #2435."
+      },
+      "length": {
+        "tokens": 30,
+        "unit": "symbols",
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop (https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg, SHA-256 in sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Caesar shift -1 (each ciphertext letter shifts back one place in the Latin alphabet) over abbreviated French groups, framed by clear initials MA. and T.a.l.",
+    "symbol_kind": "letters",
+    "distinct_symbols": 17,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Reinhard, aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md line 293; Daniel Navarro Leiva, Dani-Navarr0/Ciphers.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, key verification, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 30 enciphered symbols from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Caesar shift -1 (each ciphertext letter shifts back one place in the Latin alphabet) over abbreviated French groups, framed by clear initials MA. and T.a.l.",
+      "result": "worked",
+      "technique": [
+        "key matching"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (4 of 13 words, 30 of 30 units) and control (z 4.81, 0 exceedances) reproduced.",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Caesar shift -1 (each ciphertext letter shifts back one place in the Latin alphabet) over abbreviated French groups, framed by clear initials MA. and T.a.l.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #6137."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Published reading in figaro-cryptogrammes (CATALOGUE.md line 293)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior reading in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18980511.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription, Caesar key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6137",
+        "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; 9 of 13 words are expansions; the closing T. a. l. is open."},
+        "language": "fr",
+        "state": "read in part",
+        "summary": "MA. Le Figaro does not stop me from saying that I long to rejoice in your arms. T.a.l.",
+        "read_share": 0.3077,
+        "cipher_words": 13,
+        "holes": 9,
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.3077,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "4 of 13 words exact in replay.tsv (9 marked telegraphic abbreviations; 30/30 units exact).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control passed with 0 exceedances and z >= 3.5; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "9 abbreviated telegraphic words",
+        "blocker": "open-codes",
+        "detail": "Abbreviated French stems expanded in brackets in reading.md."
+      }
+    ]
+  }
+}
