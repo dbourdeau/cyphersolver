@@ -9,3 +9,7 @@ La vue 189 avait été vue en réduit avant le PREREG ; des bouts d'interligne s
 Après la mesure (descriptif) : glose.py, PAIRES-PROPOSEES.tsv. Aucune paire ajoutée à une clé.
 Le chiffre et l'interligne ne coïncident pas partout : fin L8 et début L9, le chiffre semble dire « n'agira qu'avec beaucoup de [2289] »,
 absent de l'interligne ; « également » est dans l'interligne et n'a pas de groupe repéré. L11 : 1036 (du) deux fois, là où le clair porte « essays du ».
+
+## Ajout du 22/12/2026, après la seconde lecture (le texte ci-dessus est inchangé)
+La lecture 1 n'était pas totalement aveugle : le clair n'était pas transcrit avant le gel des chiffres, mais des fragments d'interligne avaient été aperçus, et quelques groupes fréquents étaient connus, dont 3034, utilisé pour reconnaître la forme du 3.
+Second lecteur (reader2/) : mêmes chiffres dans 204 groupes sur 207 ; même mesure, clé A : 85/203, score 0,909, meilleur témoin 0,250. Désaccords non arbitrés.

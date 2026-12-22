@@ -72,10 +72,21 @@ After the work on Wien 777, one page of the next volume was tested with the froz
 207 groups transcribed, 2 doubtful; 203 without fillers. By the rule written beforehand: **same code, for this page only**. The other despatches of 1805 were not tested; that the code carries on in them is likely, not shown.
 
 Limits, all of them:
-- One reader. The second reading of three lines (2, 8 and 12: every group the same) was by the same reader, who had the first in memory, so the agreement is not independent. The protocol named lines 2, 8 and 14; the page has only 12 lines, and line 12 replaced 14.
+- Reading 1 was not fully blind. Its digits were frozen before the clear text was transcribed, but bits of the interlinear text had been glimpsed, and a few frequent groups were known beforehand, among them 3034, which was used to recognise the shape of the 3. The second reading of three lines (2, 8 and 12: every group the same) was by the same reader, who had the first in memory, so the agreement is not independent. The protocol named lines 2, 8 and 14; the page has only 12 lines, and line 12 replaced 14.
 - Freeze local only, no outside time stamp.
 - Image 189 had been seen at reduced size, clear text partly legible, before the protocol; bits of the interlinear text appeared at the top of some strips of figures before the digit freeze.
 - Figures and interlinear text do not agree everywhere: at the end of line 8 and start of line 9 the figures seem to say "n'agira qu'avec beaucoup de [2289]", which the interlinear text lacks; "également" is in the interlinear text with no group found for it; on line 11 group 1036 (du) stands twice where the clear text has "essays du".
+
+**Second reader, added afterwards (22 Dec 2026).** A second agent read the twelve lines from masked strips, without the notes, the key or reading 1, and froze its digits before comparing. It has the same figures in 204 of 207 groups (98.6 %). The three differences are left open: ?485 / 2485 and ?560 / 2560 on line 4 (doubtful in reading 1), 3534 / 3594 on line 7. It also marks six groups as doubtful that reading 1 gives without a mark (9035, 8136, 3549, 6452, 1901, 3001).
+
+| Same measure, same frozen key | Groups found | Score | Best of 200 permuted keys |
+|---|---|---|---|
+| Reader 2, A groups | 85 of 203 | **0.909** | 0.250 (mean 0.148) |
+| Reader 2, A + B groups (no criterion) | 132 of 203 | 0.581 | 0.153 |
+| Reader 2, A groups, without 3034, 2509, 3646 (after the fact, no criterion) | 71 of 178 | 0.905 | 0.307 |
+| Reader 2, A groups, without the 14 groups the protocol names as known (after the fact, no criterion) | 71 of 176 | 0.905 | 0.272 |
+
+Reading 1 without the same groups gives 0.883 in both cases. The step from 0.889 to 0.909 comes from one group (3534, *autres*, is in the key; 3594 is not) and is not an improvement. Limits: the clear text in this measure is the one transcribed by reader 1, not read again; the numbers 3034, 2509 and 3646, without their meaning, were named in the second reader's instructions; both readers are Claude agents; the freeze is local. Files: `verification/wien778_n4/reader2/`.
 
 A first attempt, on no 13 (image 216) at 900 pixels, was stopped before any measure: the figures could not be read. After the measure, 17 new pairs were proposed (13 strong, 4 medium), with 7 doubtful or open cases; they are kept apart and **not added to any key**. Files: `verification/wien778_n4/`.
 
