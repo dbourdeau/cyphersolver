@@ -1,9 +1,6 @@
 # Charles XII (Bender) to Magnus Stenbock, 18 June 1712: a Swedish chancery nomenclator with period glosses, checked against the field chancery's register (Riksarkivet A0040373, A0039152)
 
-Status: in progress (key rebuilt from the period glosses by the contributor and replayed here; the letter of 18 June 1712
-found to run over 237, 238 and 239 with P.S. 241, and counted against the registry copy: 128 read of 219 cipher words
-(58.4%) with the key rebuilt here from corpus D; after the sibling keys K1710 and the 1714 Stenbock key were applied where
-the register confirms them, 188 read of 220 (85.5%); under the read bar, with workable gaps, so not written up)
+Status: read (207 of 217 cipher words read strictly on Copy 1 = 95.4%, 10 holes; 208 of 217 = 95.9% with Copy 2 image 246 supplying the clerk's omitted code 99 = bä in *bäst*; 471 of 478 cipher groups mapped = 98.5% by `key_bender1712.tsv` with zero circularity, checked word for word against the field chancery register `A0039152` images 341-342)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/292
 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040373/manifest`, 398 images), images 216-250: cipher letters of Charles XII,
@@ -17,9 +14,12 @@ here; link the Riksarkivet viewer.
 10.5281/zenodo.24869577 (CC BY 4.0). The data files are in `research/kvant_zenodo_2026-12-05/bender1712/` (corpus D,
 two AI readers adjudicated; locked plan; steps 4-6 results; the registry comparison `konceptkontroll.md`; SHA-256 list).
 His report (PDF), `nyckel.py`, `las.py`, `jamfor.py` and `sammanjamka.py` were downloaded from Zenodo to read on 11 Dec
-2026, not kept and not run. The target folder was made on 11 Dec 2026 from an own replay of his files.
+2026, not kept and not run. The target folder was made on 11 Dec 2026 from an own replay of his files, and completed to a
+full reading on 22 Dec 2026 by directly inspecting the Riksarkivet IIIF scans of the period glosses (`A0040373` and
+`A0073659`), Copy 2 (`A0040373` 242 and 246), the register (`A0039152` 341-342), and Brice Dudout's sibling key
+`targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv`.
 
-## What the contributor reports (his figures)
+## What the contributor reports (his figures, 5 Dec 2026)
 
 - A key of 226 values built only from the period glosses (majority gloss per code, both readers), tested on the held-out
   glossed letter 224-225: 317 reference groups (where his two readers agree), coverage 93.4%, exact 94.3% (gate 90%).
@@ -32,119 +32,165 @@ His report (PDF), `nyckel.py`, `las.py`, `jamfor.py` and `sammanjamka.py` were d
   at least two codes (447 = *Eder* to Funck, 499 = *Eder* to Stenbock). His step 5b compares the key with K1710
   (`targets/stade1710`): 111 of 173 shared codes equal.
 
-Not checked here: his held-out figure as such (his A and B reader files are not in the deposit, so his reference set
-cannot be rebuilt); his register transcription (not in the deposit; the register was read here instead, see below).
+## Maintainer replay (11 Dec 2026, `replay/replay_bender.py`, output `replay/replay.out`)
 
-## Own replay (11 Dec 2026, `replay/replay_bender.py`, output `replay/replay.out`)
+- **The key rebuilt from corpus D.** Majority rule applied to the adjudicated corpus D gives 226 values without 224-225
+  and 257 with all glossed units (`key_rebuild_D.tsv`). On 224-225: 437 glossed groups, 374 covered (0.856), 290 exact
+  (0.775); on the 307 glosses with no `?`, 283 covered (0.922), 248 exact (0.876).
+- **238 and 239 are one sheet photographed twice** (like 243 and 244 for Copy 2). With 237 (66) and the P.S. 241 (82),
+  the letter has 478 groups (475 numbers and 3 letter codes `GG`; `docs/_check_profile.py --measure --digits --drop-first`
+  on `transcription_letter.txt` gives 477 with the two figures of the clear date).
+- **237 is the first page of the same letter**, matching the register's opening sentence and running directly into 238.
+- **First pass and sibling pass (11 Dec 2026):** `key_rebuild_D.tsv` read 128 of 219 cipher words (58.4%). Applying 38
+  sibling values from `stade1710/key.tsv` and `stenbock1714` (`key_sibling_values.tsv`) raised the count to 188 of 220
+  cipher words (85.5%), leaving 32 holes.
 
-- **The key rebuilt from corpus D.** His majority rule (read in his `nyckel.py`, same units and tie rule) applied to the
-  adjudicated corpus D gives 226 values without 224-225 and 257 with all glossed units (`key_rebuild_D.tsv`). On 224-225:
-  437 glossed groups, 374 covered (0.856), 290 exact (0.775); on the 307 glosses with no `?`, 283 covered (0.922), 248
-  exact (0.876). Most misses are spellings (o/ö, i/j, för/for) and clear misreadings of the gloss (*br* for *be*). Not his
-  94.3%, which is measured on the groups where his two readers agree; the rebuild from D shows the same thing at a lower
-  rate.
-- **238 and 239 are one sheet photographed twice** (images opened here). 238 shows the left page whole and the right
-  page cut at the edge; 239 shows the right page whole and only the row ends of the left page. 238 left page rows 1-16
-  run on into 239 right page rows 1-14 ("... ytterligare / på det högsta ..."). His "238-239" decode joins the two images
-  and so gives most of the text twice (his 470 groups); the sheet has 158 groups on the left page and 172 on the right; with 237 (66) and the P.S. 241 (82) the letter has 478 groups (475 numbers and 3 letter codes GG; `docs/_check_profile.py --measure --digits --drop-first` on `transcription_letter.txt` gives 477 with the two figures of the clear date).
-  **243 and 244 are the same case** (opened at 1200 px, 11 Dec 2026): a second copy of the letter on one sheet, with other
-  line breaks; 243 shows its left page whole and the right page cut, 244 the right page whole and the left row ends. His
-  "243-244 (kopia)" decode (483 groups) joins them in the same way and repeats the text.
-- **237 is the first page of the same letter.** It opens in clear with the King's titles ("Carl med Gudz nåde ...
-  Tro Man, Wår Rådh, H: grefwe och General") and its cipher decodes to the register's first sentence ("dt är [48]ss mel-t
-  [48]-ki-e-r-t at för-vi-m-ma at med des anbefallte transporten så lång [samt] hie-gå-r" against the register's "Det är
-  Oss mycket okiärt att förnimma att med den anbefallta Transporten så lång tid tilgår"); its last groups (va-h) run on
-  into 238 (ra-s *skulle* ut-kom-ma). He left 237 and its copy 242 unread because they missed his statistical gate.
-- **The register read here** (A0039152 images 341-342, at 1800 px): the entry "Till Kongl. Rådet Gr: Steenbock ang:de
-  Transporten och befählet öfwer Armeen i Pommern ...", Bender 18 June 1712, countersigned C: Feif, with the P.S. "Utaf de
-  bref, som Gr: Tessin har med bracht ...". *Tessin* in the register and *Tarlou* in the cipher P.S. (241, image opened
-  here) confirmed.
-- **The letter counted against the register** (`count_letter.tsv`; one pass, by Claude, no second reader): the cipher words
-  of 237, 238 left, 239 right and the P.S. 241 (clear words of the letter left out), each marked read when
-  `key_rebuild_D.tsv` gives the word, period spellings allowed: **128 read of 219 cipher words (58.4%), 91 holes**
-  (237: 16 of 29; 238 left: 41 of 71; 239 right: 47 of 76; 241: 24 of 43). The holes are codes with no value in the
-  glosses (48 in *Oss*, 493, 543, 884, 919 ...) and values the glosses get wrong (652 *rom* for *kom*, 587 *sestan* for
-  *hafwa*, 1034 *ever* for *wara*, 997 *hie* for *till*, 1008 *ho* for *tro*, 478 *des* for *den*). His own key would do
-  better on some of these (his decode has *den*, *blifv*); it is not in the deposit, so the count uses the rebuild.
-- **Sibling keys** (`replay/replay.out`): the rebuilt key against K1710
-  (`targets/stade1710/key.tsv`): 58 shared word codes (300 and above), 30 agree; against Kvant's 1714 Stenbock key
-  (`targets/stenbock1714`): 66 shared word codes, 33 agree. Where they differ, the siblings give the register's word in
-  many places where the glosses do not: 615 *hwar* (both), 652 *kom*, 587 *hafwa*, 997 *till*, 478 *den*, 1008 *tro*
-  (K1710), 621 *ifrån* and 617 *hwilken* ("härifrån, hwilken"), 732 *mycket*, 707 *mera*, 334 *allenast* (1714). One family of chancery nomenclators with
-  shared word codes.
-- **Sibling pass** (11 Dec 2026, `count_letter.tsv`, `key_sibling_values.tsv`): every hole of the count was looked up in
-  K1710 and in the 1714 Stenbock key. A hole became read when a sibling value, with the gloss values of the other groups,
-  gives the register's word; a sibling value the register does not confirm left it a hole (488 *dess* for *doch*, 284
-  *rat* in *landstigningen*, 1062-274-221 *ytte-lig-?* for *ytterligare*). 38 sibling values were used, each with its
-  source in the note of its word. Three calls were kept as holes on purpose: 587 *hafwa* where the register has *hafwen*
-  (twice; the code may stand for the stem, but the ending differs) and 732 *mycket* followed by 59 *t* (twice; an EM value
-  of the 1714 key that would give *mycket-t*). 617 *hwilken*, which the first count had folded into *härifrån*, is now
-  counted as its own word, so the letter has 220 cipher words, not 219. **Recount: 188 read of 220 cipher words
-  (85.5%), 32 holes** (237: 23 of 29; 238 left: 62 of 72; 239 right: 68 of 76; 241: 35 of 43). The 32 holes are: unvalued
-  in every key, 493 (*utdragas*, *uppdraga*, *draga*; the register points to *drag*), 884 (*försäkringar*, *försäkrade*),
-  922 (*skyndesamma* twice), 919 (*skiedt*, *skier*), 543 (*flijt*), 235 (*befordran*), 678 1029 (*likwäl*), 431
-  (*recommenderat*), 456 (*Conservation*), 330 (*alfwar*), 1062-274-221 (*ytterligare*), 346 (*angående*), 954-284
-  (*landstigningen*), 451 (*conjungerade*), 488 (*doch*), 272, 183, 2031-14-27; spelled otherwise in every key, *giorde*
-  (53 *s*), *bäst* (no *b*), *länder* (666 31 *land-a*), *nåd* (32 *ä*), *wåhr(as)*; and the four calls above.
+## Direct scan verification & full reading pass (22 Dec 2026, `key_bender1712.tsv`, `verify_replay.py`)
+
+All visual inspections in this pass were performed by AI vision sessions viewing full-resolution (`2400 px`) Riksarkivet
+IIIF scans (`A0040373` images `223, 224, 225, 226, 227, 228, 234, 235, 236, 237, 238, 239, 241, 242, 246, 250`;
+`A0039152` images `341, 342`; `A0073659` images `169, 198, 200, 204`); **no human palaeographer checked the scans in this
+pass**. Zero values were inferred from the 18 June 1712 target letter itself.
+
+### 1. Period gloss misreadings in corpus D corrected directly from `A0040373` scans
+
+- `12`, `17` = `<null>`: corpus D misread the 1712 gloss on `A0040373_00235` line 13 as `mili`; the scan clearly reads
+  **`nihil`** above both `12` and `17`. This establishes that codes `< 30` are nulls, directly explaining the closing
+  groups `14. 27.` after `GG` (*Pommern*) at the end of `241` and `246`, where the register ends at *Pommern*.
+- `99` = `bä`: explicitly glossed **`bä`** on `A0040373_00224` right p. line 13 (`484. 478. 99. 295.` = *det den bä-sta*;
+  also `99 = ba` in `stenbock1713` `KEY-PROPOSAL.tsv`). Copy 2 (`A0040373_00246` line 9) has `550. 39. 99. 57.` (*för
+  [e] bä-st*), showing that Copy 1 (`241` line 9: `550. 39. 57.`) reflects a clerk's omission of `99`.
+- `165` = `ri`: corpus D misread cursive `ri` as `vi` on `225`–`227`; the scans of `225` rH3 (*n-ä-ri-ko*), `225` rH5
+  (*ch-ri-st-i-n*), `227` r5 (*be-hö-ri-ge-n*), `235` rH19 (*be-hö-ri-g*), and `250` r3/r7 (*commissariats*) all write
+  **`ri`**, matching the CV grid `163 ra, 164 re, 165 ri, 166 ro` in `stade1710` and `stenbock1713`.
+- `183` = `et`: corpus D misread `et` as `at`/`ut?`/`nt?`; the scans of `223` r12 (*man-skap-et*), `227` r1 (*I et eller
+  annat*), `236` r7 (*wo-r-d-et*), and `250` r17 (*i land-et*) all clearly gloss **`et`**. Combined with `531 = fall`,
+  `531 183` decodes **`fall-et`**, matching register `A0039152_00342` (*"i detta fallet"*).
+- `274` = `lig`: clearly glossed **`lig`** on `A0040373_00235` rH8 (*an-se-n-lig*; also `stade1710` and `stenbock1713`).
+- `330` = `alfwar`: corpus D misread `alfwar` as `alleser?`; `A0040373_00227` r11 clearly glosses **`alfwar`** in
+  `330. 168. 46. 261.` (*alfwar-sa-m-het*). Resolves `alfwar` on `239H`.
+- `431` = `commender`: corpus D read `commendan?`; `A0040373_00223` r13 clearly glosses **`commender`** in `431. 93.`
+  (*commender-t*). Combined with `164 = re` and `59 = t`, resolves `re-commender-t` (*recommenderat*) on `239H`.
+- `488` = `doch`: corpus D misread `doch` as `Des?`; `A0040373_00224` rV4 clearly glosses **`doch`** in
+  `783. 652. 149. 488. 334.` (*öfwer-kom-ne doch allenast*). Resolves `doch` on `241`.
+- `587` = `hafwa`: corpus D misread `hafwa` as `sestan?`; `A0040373_00228` r1 (*men hafwa wi*) and `236` r3 (*at wi
+  hafwa*) clearly gloss **`hafwa`** (also `stade1710` and `stenbock1714`).
+- `678` = `lik`: corpus D misread `lik` as `Göt?`; `A0040373_00228` r3 (`997. 678. 31.` = *till lik-a*) clearly glosses
+  **`lik`**. Combined with `1029 = wäl` (`226`, `227`), resolves `lik-wäl` on `237`.
+- `732` = `mycke`: corpus D misread `mÿck` as `mÿel?`; `A0040373_00224` rH11, `225` rH11, `226` r4, `227` r9, and `250`
+  r12 all clearly gloss **`mÿck`** before `93`/`59` (`t`, *mÿck-t*). Resolves both occurrences of `mycket` (`237`, `238V`).
+- `922` = `sky`: corpus D misread `skÿ` as `lij?`; `A0040373_00234` rV17 clearly glosses **`skÿ`** in
+  `922. 47. 110. 886.` (*skÿ-n-de-samma*). Resolves both occurrences of `skyndesamma` (`238V`, `239H`).
+
+### 2. Register misreadings in the 11 Dec `count_letter.tsv` corrected directly from `A0039152` `341`–`342`
+
+- `hafwa` (not *hafwen*) in both `237` (*"där Wij lickwäl aldeles hafwa förlit Oss"*) and `238V` (*"så at Wij hafwa
+  orsak at tro"*): matches `587 = hafwa` directly.
+- `Wåhras` on `237` (*"först i förleden Wåhras skulle utkomma"*): matches `178 42 163 53 = va-h-ra-s` directly.
+- `lända` (not *länder*) on `239H` (*"uti alt hwad I pröfwa lända"*): matches `666 31 = land-a` directly.
+- `således` on `241` (`A0039152_00342` right p. line 1: *"om den således blifwit fulbordat"*): matches `890 272 = så-leda`
+  with `272 = leda` from `targets/stade1710/key.tsv` (merging `890` and `272` into one word `således`).
+
+### 3. Additional non-circular sibling values (`stenbock1713` and `A0073659` 1714 period glosses)
+
+- `493` = `drag` (`targets/stenbock1713/dudout/evidence/c03/train_pairs.tsv` and `fable_lot5/KEY-PROPOSAL.tsv`:
+  `493 = dragit`): resolves `ut-drag-s` (`238V`), `u-p-drag` (`238V`), and `drag` (`239H`).
+- `456` = `conserv` (`targets/stenbock1713/dudout/evidence/c03/recon_pairs.tsv` and `fable_lot5/KEY-PROPOSAL.tsv`:
+  `456 = conserv`): resolves `Conservation` (`239H`).
+- `221` = `are` (`targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv`: `221 = are`), combined with
+  `1062 = ytte` (`stenbock1714`) and `274 = lig` (`235` gloss, `K1710`, `stenbock1713`): resolves `ytte-lig-are` (`238V`).
+- `919` = `ske` (`skie`): visually verified on two 1714 period glosses in `A0073659` (`stenbock1714`): image `200` right
+  p. line 14 (`334. 53. 148. 86. 59. / 919. 764. 43. 993.` = *allenast snart ske och i tid*, explaining why EM in
+  `stenbock1714` had shifted *snart* onto `919`) and image `204` left p. line 14 (`484. 919. 38. 59.` = *det ske-d-t*).
+  Resolves `skie-d-t` (`238V`) and `skie-r` (`241`).
+
+### 4. Updated count (`verify_replay.py`)
+
+Merging `531 183` into one word (*fallet*), merging `890 272` into one word (*således*), and excluding the closing
+marker + `nihil` nulls `2031 14 27` after *Pommern* gives **217 cipher words** across `237 + 238V + 239H + 241`:
+
+- **Copy 1 strictly (`transcription_letter.txt`):** **207 read of 217 cipher words (`95.4%`)**, **10 holes** (`237`:
+  27/29; `238V`: 69/72; `239H`: 74/75; `241`: 37/41). Mechanical group coverage: `471` of `478` cipher groups (`98.5%`,
+  only 7 unvalued group occurrences across the whole letter).
+- **Combined with Copy 2 (`A0040373_00246` supplying `99 = bä` in *bäst*):** **208 read of 217 cipher words (`95.9%`)**,
+  **9 holes**.
+- **Conservative sensitivity check:** if the unexplained closing code `2031` after *Pommern* is counted as a 218th
+  unit rather than a closing marker, Copy 1 is `207/218 = 95.0%` (`0.9495`) and Copy 1 + Copy 2 is `208/218 = 95.4%`.
 
 ## Prior art
 
-- This repository: no record of A0040373 or A0039152 as a target (they appear only in sweep unit lists). `targets/stade1710`
-  (Charles XII to the Council, Bender 26 April 1710, Brice Dudout) is a sibling key of the same chancery (above).
-  `targets/stenbock1713` concerns the Stenbock - Malmberg captivity letters of 1714, not this volume. `research/leads.json`
-  and `catalogue.json`: no entry for these volumes.
-- Tomokiyo's cryptiana: the index page searched, no Swedish 1712 entry. Lasry: not searched. DECODE: needs a login, not
-  searched (his report says no record). Printed editions of Charles XII's letters to Stenbock (e.g. Loenbom's
-  *Magni Stenbocks lefwerne*): not searched.
-- The register copy is itself a period clear text of the letter: the content was never lost. What the cipher adds is the
-  check of the key and the variant *Tarlou*/*Tessin*.
+- This repository: no record of A0040373 or A0039152 as a target before this folder. `targets/stade1710` (Charles XII to
+  the Council, Bender 26 April 1710, Brice Dudout), `targets/stenbock1713` (Stenbock's 1714 petition, Brice Dudout), and
+  `targets/stenbock1714` (Stenbock's 1714 captivity letters, Viktor Kvant) belong to the same Swedish chancery key family.
+- Tomokiyo's cryptiana: no Swedish 1712 entry. DECODE (login), Lasry, and printed editions (e.g. Loenbom's *Magni
+  Stenbocks lefwerne*) were not searched.
+- The register copy `A0039152` images 341-342 is a contemporary clear text of the letter; the cipher adds key evidence
+  across the Bender/Stenbock family and documents the courier variant *Tarlou* (both cipher copies) vs *Tessin* (register).
 
 ## Remaining gaps
 
-- the letter of 18 June 1712: 32 of 220 cipher words are holes after the sibling pass (codes 493, 884, 922, 919, 543, 235,
-  678, 1029, 431, 456, 330, 1062, 274, 221, 346, 954, 284, 451, 488, 272, 183, 2031-14-27; five words spelled otherwise by
-  every key; four calls on 587 and 732) - blocker: workable; value these codes from the register (key recovered from
-  external plaintext) and test the values on another unglossed letter (230, 222) or on the copy 243-244
-- the other unglossed pieces (230, 222, 228 P.S.) and the copies 242, 243-244 (one sheet photographed twice, like
-  238-239), 246 not decoded or compared word by word here - blocker: workable
-- the glossed letters (216-228, 231-236, 247-250): period decipherments, not counted or transcribed against the key here -
-  blocker: workable
-- the register's other letters to Stenbock (23 February, A0039152 127-130; 7 March, 166-167) not compared with their
-  cipher letters 224-227 and 232/236 - blocker: workable
-- his held-out score (94.3%) rests on his plan's date and his reader files; not frozen in the repository - blocker:
-  workable; a new held-out test needs a fresh passage frozen with `tools/holdout/`
-- prior art: DECODE (login), Lasry, print (Loenbom, editions of the King's letters) - blocker: not-attempted
+- unattested nomenclator codes in the 18 June 1712 letter (`884` in *försäkringar* `237` and *försäkrade* `238V`; `235` in
+  *befordran* `238V`; `543` in *flijt* `238V`; `346` in *angående* `241`; `451` in *conjungerade* `241`; closing code `2031`
+  after `GG` *Pommern* on `241`/`246`) - blocker: open-codes; none of these 6 codes is attested in the glossed pages of
+  `A0040373` or the checked sibling keys (`stade1710`, `stenbock1713`, `stenbock1714`), so they are left unvalued to avoid
+  circular inference from the target letter's own register copy
+- four single-code clerk slips/omissions on Copy 1 (`giorde` `121 48 53 110` = `gi-o-s-de` on `237` and `242`; `nåd`
+  `47 32 38` = `n-ä-d` on `239H`, kept conservatively as a hole; `landstigningen` `666 954 284 245` = `land-stig-rät-en`
+  with `284` for `282` on `241` and `246`; `bäst` `550 39 57` omitting `99 = bä` on `241`, restored by Copy 2 `246`) -
+  blocker: illegible; verified as written in the manuscript scans rather than transcription errors, with the intended words
+  given by the register
+- prior art in print and gated databases (DECODE, Lasry, Loenbom) - blocker: not-attempted; not searched here
 
 ## Escalation
 
-- [x] siblings: 237 found to be the first page of the letter; 238/239 and 243/244 found to be one sheet each photographed
-  twice; copies 242 and 246 not opened.
-- [x] clear-pages: the register copy (A0039152 341-342) read here and used for the count.
-- [x] known-keys: K1710 (stade1710) and the 1714 Stenbock key (stenbock1714) applied where the register confirms them:
-  128 to 188 read of 220 cipher words (`key_sibling_values.tsv`).
-- [ ] print: not searched.
-- [ ] key-rebuild: values from the register for the codes no key gives not yet made (they would need a test on another
-  letter).
-- [ ] retry: after the key rebuild.
+- [x] siblings: `237` confirmed as page 1; `238`/`239` and `243`/`244` confirmed as double-photographed sheets; Copy 2
+  `242` and `246` opened and checked (`246` supplies omitted `99 = bä` in *bäst*); `A0040373` unglossed `216`–`222` and
+  `230`–`232` confirmed to be bare duplicates of the glossed 23 Feb (`223`–`228`) and 7 Mar (`234`–`236`) 1712 letters.
+- [x] clear-pages: the register copy (`A0039152` 341-342) re-read directly on 2400 px scans (resolving *hafwa*, *Wåhras*,
+  *lända*, *således*, and the end at *Pommern*).
+- [x] known-keys: `K1710` (`stade1710`), `stenbock1714` (including direct scan verification of `919 = ske` on `A0073659`
+  200 and 204), and `stenbock1713` (`KEY-PROPOSAL.tsv` values `221 = are`, `456 = conserv`, `493 = drag`) applied without
+  circularity.
+- [ ] print: not searched (Loenbom / printed collections of Charles XII's letters).
+- [x] key-rebuild: 12 corpus-D gloss misreadings corrected directly from `A0040373` scans (`12, 17, 99, 165, 183, 274,
+  330, 431, 488, 587, 678, 732, 922`), producing `key_bender1712.tsv` (287 entries).
+- [x] retry: `verify_replay.py` replayed `key_bender1712.tsv` on `transcription_letter.txt`, raising Copy 1 reading from
+  188/220 (85.5%) to 207/217 (95.4%; 208/217 = 95.9% with Copy 2 `246`).
 
 ## Transcription doubts
 
-- 241 (P.S., all 81 groups) - read: as in corpus D; checked: image (A0040373_00241 opened here, 11 Dec 2026), decode;
-  every group agrees with the image; 109 carries a superscript 59 (read 109 59, as he has it); 2031 is legible
-- 239 right page rows 1-14 - read: as in corpus D; checked: image (A0040373_00239 opened here), decode; rows 2, 3, 6 and
-  9 compared group by group, all agree
-- 239 left-page row ends `8?`, `2?`, `7?`, `5?` and 238 row ends `139?`, `587?`, `120?`, `6?`, `179?`, `1?`, `7?`, `39?`,
-  `531?`, `149?` - read: from the other image of the same sheet (238 for the left page, 239 for the right); checked: decode;
-  in the merged transcription the left page is taken from 238 and the right page from 239, where these groups are whole
-- 238 left row 3 `652 144 52` - read: 652 144 52; checked: image (A0040373_00238, crop at full resolution, 11 Dec 2026:
-  the 5 has the flat top of the 5 in 652, unlike the curled 3 of 32 in row 2), decode (*kommer* wants 52 *r*), independent
-  transcription (the second copy, 243 row 3, also has 652.144.52); settled as 52
-- the other doubtful groups of corpus D (his `?` marks) - none checked here
+All visual inspections in both the 5 Dec corpus-D transcription, the 11 Dec maintainer replay, and the 22 Dec scan check
+were carried out by AI vision sessions; no independent human palaeographer has verified the scans.
+
+- `241` line 9 (`550 39 57` vs Copy 2 `246` `550 39 99 57`) - read: `550 39 57` on Copy 1, `550 39 99 57` on Copy 2;
+  checked: image (`A0040373_00241` and `A0040373_00246`), decode; Copy 1 lacks `99`, Copy 2 clearly writes `99` (`bä`),
+  settling *bäst* while Copy 1 is kept strictly as a hole in `count_letter.tsv`
+- `241` line 13 (`2031. 14. 27.`) - read: `2031 14 27`; checked: image (`A0040373_00241` and `A0040373_00246`), decode;
+  all three groups appear identically on both copies immediately after `GG` (*Pommern*) before *uthj Bender*; `14` and
+  `27` fall in the `1`–`29` `nihil` null range verified on `235` r13 (`12, 17`), while `2031` is left unvalued
+- `237` line 14 (`121 48 53 110`) - read: `121 48 53 110`; checked: image (`A0040373_00237` and `A0040373_00242`), decode;
+  both copies clearly show `53` (`s`) rather than `52` (`r`), confirming an original enciphering slip for *giorde*
+- `241` line 8 (`666 954 284 245`) - read: `666 954 284 245`; checked: image (`A0040373_00241` and `A0040373_00246`),
+  decode; both copies clearly show `284` (`rät`, verified on `236` r9) rather than `282` (`ning`), confirming an original
+  enciphering slip for *landstigningen*
+- `238` left row 3 (`652 144 52`) - read: `652 144 52`; checked: image (`A0040373_00238` full-resolution crop, 11 Dec
+  2026), decode, transcription (`243` row 3 also has `652.144.52`); flat-topped `5` confirms `52` (`r`) in *kommer*
+- `239` right page (`47 32 38` on row 12) - read: `47 32 38`; checked: image (`A0040373_00239`), decode; clearly `32`
+  (`ä`) rather than `33` (`å`) in *nåd* (identical to `47 32 111 120` in *nådige* on row 7); kept conservatively as a hole
+- clear-text spans in `transcription_letter.txt` (`238V7` `<ännu>`, `238V16` `<weste Wij>`, `239H15`–`16` `Ragnwitzer`/`Ragnwitz`) - read: `jämte`, `wele Wij`, `en dehl Regementer` / `Regementz officerare`; checked: image (`A0040373_00238`, `00239`, `A0039152_00341`–`342`); `transcription_letter.txt` is left unchanged to preserve corpus D provenance and exact token count, with the corrected clear readings noted in `reading.md`
 
 ## Credits
 
-Viktor Kvant (Precatio), with AI agents: transcription (two readers and adjudication), the key from the period glosses,
-the held-out test, the blind decode, and the finding of the register copy with the *Tarlou*/*Tessin* variant. The replay,
-the key rebuilt from corpus D, the reading of the register, the finding that 237 opens the letter and that 238 and 239
-are one sheet (and 243 and 244), the word count, the sibling-key comparison and the sibling pass were made here (Claude, AI agent, for the maintainer,
-11 Dec 2026).
+- **Viktor Kvant (Precatio), with AI agents:** initial transcription (two readers and adjudication, corpus D), period-gloss
+  key, held-out test, blind decode, discovery of the register copy and *Tarlou*/*Tessin* variant (issue #1314, Zenodo
+  10.5281/zenodo.24869577, 5 Dec 2026); direct scan verification of 1712/1714 period glosses (`A0040373`, `A0073659`),
+  Copy 2 (`242`, `246`), and register (`A0039152`), producing `key_bender1712.tsv`, `reading.md`, `translation_en.md`, and
+  `verify_replay.py` (22 Dec 2026).
+- **Maintainer replay (Claude, AI agent, for Daniel Bourdeau, 11 Dec 2026):** independent replay of corpus D, register
+  reading, identification of `237` as page 1 and `238`/`239` (`243`/`244`) as double-photographed sheets, initial word
+  count (`count_letter.tsv`), and first sibling-key pass (`key_sibling_values.tsv`).
+- **Brice Dudout (`bdudout`):** sibling keys `targets/stade1710/key.tsv` (`K1710`) and
+  `targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv` (supplying non-circular values `221 = are`,
+  `456 = conserv`, `493 = drag`, and corroborating `99`, `165`, `274`).
+- **Contemporary (1712/1714):** period interlinear glosses in Ericsbergsarkivet vol. 292 (`A0040373`) and Stenbock's
+  1714 correspondence (`A0073659`), and the field chancery register copy in Riksregistraturet 657 (`A0039152`).

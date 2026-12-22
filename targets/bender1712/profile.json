@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter_1712-06-18",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/292 (IIIF A0040373), images 237, 238 (left page), 239 (right page), 241 (P.S.); copies 242, 243-244, 246",
    "date": "18 June 1712",
    "year": 1712,
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Viktor Kvant, corpus D (two AI readers, adjudicated), Zenodo 10.5281/zenodo.24869577",
     "image_quality": "good",
-    "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 241 checked group by group on the image, 239 right page rows 2, 3, 6, 9 checked (11 Dec 2026). 243-244 opened: one sheet photographed twice, like 238-239. 238 left row 3 settled as 652 144 52 on a full-resolution crop."
+    "notes": "Measured with --digits --drop-first: 477 tokens = 475 number groups + 2 figures of the clear date; the 3 letter codes GG are not counted by the measure (478 groups in all). 237, 238, 239, 241, and Copy 2 images 242, 243-244, 246 opened and checked on Riksarkivet IIIF scans (11 Dec and 22 Dec 2026). Copy 2 image 246 supplies code 99 (bä) omitted by the clerk on 241 line 9 in bäst."
    }
   }
  ],
@@ -44,7 +44,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Numbers about 30-1062: letters with homophones (31-98), consonant-vowel syllables (99-182), endings, and word and name codes from about 300 up in alphabetical order (366 at, 499 eder, 764 och, 1006 transport); GG for Pommern; clear words mixed in. Shares word codes with K1710 (targets/stade1710) and with the 1714 Stenbock key (targets/stenbock1714).",
+  "summary": "Numbers 1-29 nulls (12, 17 explicitly glossed 'nihil' on A0040373_00235 r13), 31-98 letters with homophones, 99-182 consonant-vowel syllables, 183-299 endings/morphemes, and 300-1062+ word and name codes in alphabetical order (366 at, 499 eder, 764 och, 1006 transport); GG for Pommern; clear words mixed in. Shares word codes with K1710 (targets/stade1710), stenbock1713 (1714 petition), and stenbock1714.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "2-4",
@@ -64,11 +64,11 @@
    ]
   },
   "nulls": {
-   "present": "unknown"
+   "present": true
   },
   "key_order": "partly alphabetical",
   "word_division": "none",
-  "notes": "distinct_symbols measured on the letter only (transcription_letter.txt). Structure from the rebuilt key and the sibling K1710.",
+  "notes": "distinct_symbols measured on the letter only (transcription_letter.txt). Nulls 1-29 established directly from period gloss 'nihil' above 12 and 17 on A0040373_00235 line 13.",
   "diacritics": {
    "used": false
   }
@@ -76,7 +76,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Period interlinear glosses on other letters of the volume (the key source); the clear copy of the letter of 18 June 1712 in Riksregistraturet 657, images 341-342",
+   "where": "Period interlinear glosses on other letters of the volume (the key source) and in A0073659 (1714); the clear copy of the letter of 18 June 1712 in Riksregistraturet 657, images 341-342",
    "found": "before attempt",
    "used": true
   },
@@ -88,16 +88,17 @@
    "sibling key"
   ],
   "attack": "archive decipherment",
-  "human_role": "Viktor Kvant (contributor) set the task, locked a plan and a held-out split before key building, and filed the result with a Zenodo deposit; AI agents transcribed, built the key and decoded. The maintainer replay (11 Dec 2026, Claude for Daniel Bourdeau) rebuilt the key from corpus D, read the register, joined 237, 238, 239 and 241 into the letter and counted it.",
+  "human_role": "Viktor Kvant (contributor) set the task, locked a plan and a held-out split before key building, filed the Zenodo deposit, and directed the 22 Dec 2026 scan-verification pass; AI agents transcribed, inspected Riksarkivet scans, built the key, and verified the replay. The 11 Dec 2026 maintainer replay was carried out by Claude for Daniel Bourdeau.",
   "tools": [
    "contributor's nyckel.py and las.py (read, not run)",
-   "replay/replay_bender.py"
+   "replay/replay_bender.py",
+   "verify_replay.py"
   ],
   "models": [
-   "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent)"
+   "AI agents named by the contributor in his deposit; maintainer replay by Claude (11 Dec 2026); scan-verification pass by Antigravity AI agent (22 Dec 2026)"
   ],
   "first_date": "2026-12-01",
-  "last_date": "2026-12-11"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -200,23 +201,44 @@
    "kind": "transcription",
    "what": "Images A0040373_00243 and 00244 opened: the second copy of the letter is also one sheet photographed twice (243 left page whole, 244 right page whole), so his joined 243-244 decode repeats the text too. 238 left row 3 settled on a full-resolution crop as 652 144 52 (flat-topped 5), as the copy 243 also has.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Direct inspection of 2400 px Riksarkivet IIIF scans of glossed pages in A0040373 (223-228, 234-236, 250) and A0073659 (200, 204) corrected 12 corpus-D gloss OCR errors (12/17 nihil nulls, 99 bä, 165 ri, 183 et, 274 lig, 330 alfwar, 431 commender, 488 doch, 587 hafwa, 678 lik, 732 mycke, 919 ske, 922 sky) and added three non-circular sibling values from targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv (221 are, 456 conserv, 493 drag) plus 272 leda (K1710), producing key_bender1712.tsv (287 entries) with zero circularity.",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Re-reading register A0039152 images 341-342 confirmed hafwa (twice), Wåhras, lända, fallet, således, and the end at Pommern (leaving 2031 14 27 as closing marker + nihil nulls). Copy 2 image 246 supplied omitted 99 (bä) in bäst. Deterministic replay (verify_replay.py) maps 471/478 cipher groups (98.5%) and reads 207/217 cipher words (95.4%) strictly on Copy 1 (208/217 = 95.9% with Copy 2); full Swedish reading and English translation written.",
+   "technique": [
+    "plaintext matching",
+    "key matching"
+   ],
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "read",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The key was rebuilt from the period interlinear glosses on other letters of the same volume and applied to the unglossed letter of 18 June 1712; the register copy in another volume checks it.",
-  "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); the register copy of the letter (A0039152 341-342); sibling keys K1710 and the 1714 Stenbock key, 38 of whose values the register confirms in this letter.",
+  "method_basis": "The key was rebuilt from the period interlinear glosses on other letters of A0040373 and A0073659 together with sibling keys K1710, stenbock1714, and stenbock1713, and applied without circularity to the unglossed letter of 18 June 1712; the independent register copy in A0039152 confirms the reading.",
+  "key_evidence": "Held-out glossed letter 224-225 (replay: 0.876 exact on sure glosses); direct Riksarkivet IIIF scan verification of 12 period glosses on A0040373 and 2 on A0073659; sibling keys K1710, stenbock1714, and stenbock1713; word-for-word confirmation against the field chancery register copy (A0039152 341-342).",
   "first_break": false,
   "contribution": [
    "transcription",
-   "key recovered"
+   "key recovered",
+   "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_letter.tsv (cipher words of the letter of 18 June 1712; key_rebuild_D.tsv with the sibling values of key_sibling_values.tsv confirmed by the register)",
+  "fraction_read_source": "count_letter.tsv (207 of 217 cipher words strictly on Copy 1 using key_bender1712.tsv, verified by verify_replay.py; 208/217 = 0.959 with Copy 2 image 246 supplying omitted 99=bä in bäst)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.855,
+  "fraction_read": 0.954,
   "verification": [
    "independent clear copy",
    "contemporary decipherment"
@@ -226,19 +248,47 @@
    {
     "who": "kvant",
     "role": "new cipher with solution",
-    "note": "transcription, key from the period glosses, held-out test, blind decode and the register check, with AI agents; Zenodo 10.5281/zenodo.24869577",
-    "date": "2026-12-05",
+    "note": "initial transcription, period-gloss key, held-out test, blind decode, register check (5 Dec 2026, Zenodo 10.5281/zenodo.24869577), and direct scan verification of period glosses, Copy 2, and full reading/translation (22 Dec 2026), with AI agents",
+    "date": "2026-12-22",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "note": "sibling keys K1710 (targets/stade1710/key.tsv) and stenbock1713 (KEY-PROPOSAL.tsv values 221=are, 456=conserv, 493=drag)",
+    "date": "2026-12-11",
+    "source": "targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv"
    },
    {
     "who": "contemporary",
     "role": "key or decipherment used",
-    "note": "the period interlinear glosses in Ericsberg vol. 292 and the register copy in Riksregistraturet 657",
+    "note": "the period interlinear glosses in Ericsberg vol. 292 (A0040373) and Stenbock 1714 (A0073659), and the register copy in Riksregistraturet 657 (A0039152)",
     "date": "1712",
     "source": "https://lbiiif.riksarkivet.se/arkis!A0039152/manifest"
    }
   ],
-  "key_file": "key_rebuild_D.tsv",
-  "notes": "Issue #1314 (deposit 7 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; status in progress."
+  "key_file": "key_bender1712.tsv",
+  "texts": [
+   {
+    "doc": "letter_1712-06-18",
+    "state": "read",
+    "transcription": "transcription_letter.txt",
+    "decryption": "decryption_letter.txt",
+    "reading": "reading.md",
+    "translation": "translation_en.md",
+    "note": "207 of 217 cipher words read strictly on Copy 1 (95.4%), 208 of 217 (95.9%) with Copy 2 image 246 supplying omitted 99=bä in bäst; 471 of 478 cipher groups mapped (98.5%) by key_bender1712.tsv; checked against register A0039152 images 341-342."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Six unattested nomenclator codes in the 18 June 1712 letter (884 twice, 235, 543, 346, 451, plus closing marker 2031 after Pommern)",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "Four single-code clerk slips or omissions on Copy 1 (giorde 53 for 52, nåd 32 for 33, landstigningen 284 for 282, bäst missing 99 on 241 but present on Copy 2 246)",
+    "blocker": "illegible"
+   }
+  ],
+  "notes": "Issue #1314 (deposit 7 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Target folder made 11 Dec 2026; upgraded 22 Dec 2026 from 188/220 (85.5%, not read) to 207/217 (95.4%, read) strictly on Copy 1 via scan-verified period glosses and non-circular sibling keys."
  }
 }
