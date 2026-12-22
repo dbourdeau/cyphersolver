@@ -122,8 +122,17 @@
       "technique": [
         "crib testing"
       ],
-      "what": "Ten values proposed from context (30 a, 34 n, 40 e, 44 l, 50 i, 55 r, 59 s, 60 o, 70 u, and 20 f for e). The test on the glossed letter of scans 121-122 needed 10 positions and 5 of the numbers; it holds one position (20 = f in Frankendal). Not measurable, not applied, count unchanged.",
+      "what": "Values proposed from context: nine numbers with no letter gloss (30 a, 34 n, 40 e, 44 l, 50 i, 55 r, 59 s, 60 o, 70 u), and 20 f for e. The test needed 10 positions and 5 of the numbers. Scans 121-122 hold one position (20 = f in Frankendal); scans 113-114, glossed and of the same date as this letter, hold too few. Not measurable, not applied, count unchanged.",
       "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "technique": [
+        "plaintext matching"
+      ],
+      "what": "Key v2, kept apart in key-v2.tsv: 9 = h (three glosses on scan 114) and 20 = f (glosses on scans 122, 114 and 112, against one struck-out gloss for e). The frozen key and its score of 79/89 are unchanged. The hashed counting rule admits no other key, so the count stays 6/55; the sure word 'eilen' needs 20 = e and is in doubt under v2.",
+      "result": "partial"
     },
     {
       "date": "2026-12-22",
@@ -144,7 +153,7 @@
     "fraction_read": 0.1091,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "counts.tsv: 6 sure words of 55 (53 spelled words and 2 codes, every code a hole). With 16 probable words: 22/55 = 40.0%. With the codes left out as well: 22/53 = 41.5%.",
+    "fraction_read_source": "counts.tsv: 6 sure words of 55 (53 spelled words and 2 codes, every code a hole). With 16 probable words: 22/55 = 40.0%. With the codes left out as well: 22/53 = 41.5%. The sure word 'eilen' needs 20 = e, which key v2 replaces by f.",
     "codes_open": {
       "open": 2,
       "total": 2,
@@ -181,9 +190,9 @@
     ],
     "gaps": [
       {
-        "item": "ten proposed letter values (nine numbers with no gloss, and 20)",
+        "item": "nine proposed letter values (numbers with no letter gloss)",
         "blocker": "workable",
-        "detail": "a glossed passage in the same cipher that contains them would settle them; scans 121-122 hold only one position"
+        "detail": "a glossed passage in the same cipher that contains them would settle them; scans 113-114 and 121-122 do not. The rest of the volume was seen mostly as thumbnails, which is not conclusive"
       },
       {
         "item": "31 open and 16 probable spelled words",

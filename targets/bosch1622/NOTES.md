@@ -27,7 +27,7 @@ This is **not** the cipher of `rusdorf1622` (scans 73-77 of the same volume, pul
 4. **Two blind transcriptions** of scans 89-90 without a key: same number at 245 of 276 positions (88.8%).
 5. **Language test**, applied once: the decoded letters score above all 5,000 shuffled keys, z = 5.40 for German and 5.33 for Latin; 4 was required. That bar was set beforehand but is lower than the 5 used for `rusdorf1622`, because this letter is shorter.
 6. **Two text readers** (AI agents, different models) worked separately from the key output alone, without the clear text, shelfmark, date or language. A word is *sure* when both give it, both transcriptions agree and every letter is in the key; *probable* when both give it but one of these fails; otherwise *open*.
-7. **Extension of the key: could not be measured, so not applied** (`H-bosch/PREREG-I.md`, `RESULTAT-I.md`). See below.
+7. **Extension of the key: could not be measured, so not applied** (`H-bosch/PREREG-I.md`, `RESULTAT-I.md`). Two values later found in glosses are kept apart as key v2. See below.
 
 | scan | sure | probable | open | codes | strict, sure only | strict, sure + probable | codes left out |
 |---|---|---|---|---|---|---|---|
@@ -35,15 +35,36 @@ This is **not** the cipher of `rusdorf1622` (scans 73-77 of the same volume, pul
 | 90 | 1 | 3 | 9 | 1 | 1/14 | 4/14 | 4/13 |
 | both | 6 | 16 | 31 | 2 | **6/55 = 10.9%** | 22/55 = 40.0% | 22/53 = 41.5% |
 
-By letter positions: 104 sure, 30 probable, 140 open of 274. The sure words are *bis, sed, lantag, eilen, in, rgis*. The hashes were made on one machine, with no outside timestamp.
+By letter positions: 104 sure, 30 probable, 140 open of 274. The sure words are *bis, sed, lantag, eilen, in, rgis* (*eilen* is in doubt, see key v2). The hashes were made on one machine, with no outside timestamp.
 
-## Ten values proposed, not in the key
+## Two values with glosses: key v2, kept apart
 
-Nine numbers come back in scans 89-90 without a gloss on scans 111-112. From the context, and in part from the two readers: 30 = a, 34 = n, 40 = e, 44 = l, 50 = i, 55 = r, 59 = s, 60 = o, 70 = u. A tenth, 20, is *e* in the frozen key from a single struck-out gloss, and the context wants *f*.
+Glosses of the time found after the key was frozen settle two numbers. They are in `key-v2.tsv`; the frozen key (`key.tsv`, `H-bosch/cle-111-112.json`) is unchanged, and **79 of 89 is the score of the frozen key, not of v2**. An AI agent checked each source below on the image.
 
-The test was to be made on another glossed letter in the same cipher, scans 121-122 (French, August 1624), which had taught none of these values. The bar was fixed first: at least 10 positions and 5 of the ten numbers. Those scans hold **one** such position, so there is no measure, the values stay out of the key and the count does not change. No other glossed passage in this cipher is known among the scans looked at (110-112, 120-123, 168-170, 298-300, 492-503); the rest of the volume was not searched for one.
+| number | v2 | frozen key | glosses |
+|---|---|---|---|
+| 9 | h | no value | scan 114, three times: 9.6.22.27.19.24 "halten"; 9.6.7.19[..] "habent"; 10.8.9.27.19.24.26 inside "Lichtenstein" |
+| 20 | f | e | scan 122: 20.14.6.24.11.19.24.18.6.22 "la ville de Frankendal"; scan 114: 20.10[..]19.23 "fine[m]"; also 18.10.20.20[..] "diferendo" on scan 112. The *e* rests on one struck-out gloss (scan 112) |
 
-That one position supports 20 = f: 20.14.6.24.11.19.24.18.6.22 has the marginal gloss "la ville de Frankendal". It is evidence, not a measure.
+On scan 114 a second *f* ("uf zu halten") stands over a number written over another (10 or 20); it is not used.
+
+**The count stays 6 of 55.** The rule hashed before the two text readers worked does not admit another key: `H-bosch/ADDENDUM-H1.md` keeps the frozen key and holds any letter that departs from it at *probable* at best, and `PREREG-I.md` leaves the count at 6/55 when the wider key is not validated. The readers also saw only the output of the frozen key. `decryption.txt` prints the v2 output beside the frozen one, uncounted.
+
+**One of the six sure words is in doubt under v2.** *eilen* (scan 89, 20.10.22.19.24) needs 20 = e; v2 gives *filen*. It stays in the count because the rule fixed it, and a reader who prefers v2 should take it out (5 of 55). In the other direction v2 suits *iagerndorf* (one reader had already corrected the key there), *infr..* and *diff..*. In 29.50.20 (scan 90, before "heimlich") v2 does not give an obvious word. So 20 = f is well supported, not proved for every place.
+
+## Nine other values proposed, in neither key
+
+Nine numbers come back in scans 89-90 without a letter gloss anywhere we looked. From the context, and in part from the two readers: 30 = a, 34 = n, 40 = e, 44 = l, 50 = i, 55 = r, 59 = s, 60 = o, 70 = u.
+
+- **For**: 30, 40, 50, 60, 70 would be a, e, i, o, u, the vowels in order on the round tens. This is an observation made afterwards, not a test.
+- **Against, or at least a caution**: on scan 114 two of them stand for persons. "Le 71 et 30" is glossed with two names, the second "le vieil Prince d'Anhalt", and "monsieur 50 et 110" send their greetings.
+
+They could not be tested. The bar was fixed first each time: at least 10 positions and 5 of the numbers under test (these nine and 20 = f).
+
+- **Scans 121-122** (French, August 1624, glossed): one position, 20 in "Frankendal" (`H-bosch/PREREG-I.md`, `RESULTAT-I.md`).
+- **Scans 113-114** (f. 56, French draft, glossed, same cipher), of the **same date as this letter, 26 June / 6 July 1622**, and telling the same events. The numbers under test are almost absent: 20 and 30 once each in the one transcription made, a few more at most on the image, and 30 and 50 there are persons. Fewer than 10 positions and fewer than 5 numbers, so the early stop written in the protocol applied: no second transcription, no score. The protocol was hashed before the transcription (SHA-256 fc531f73..., file not included here).
+
+**The rest of the volume** was gone through once for other passages in this cipher, on reduced images: 24 scans at 640 px wide, 40 at 480 px, the other written pages at 330 px, and 114 pages that a script sorted as nearly blank at 190 px. For everything under 400 px, which is most of the volume: **thumbnails only, not conclusive**. A short group of numbers can be missed at that size. Nothing else in this cipher was recognised, apart from one unglossed run on scan 93 (German, September 1624) whose cipher is not determined. Runs with many numbers above 30 (scans 242, 308, 335, 507) were taken for other ciphers by their look, without a test.
 
 With these values several passages would become plain (for example *itineris*, *incredibile*, *Jägerndorff*, *neutralisten*, *in campo*), which is a lead for the next worker and is not counted here.
 
@@ -73,7 +94,7 @@ Not opened: VD17; Tübingen Fo XII a 413; Halle; the 1727 issue of Loen.
 
 ## Remaining gaps
 
-- the ten proposed values above - blocker: workable. A glossed passage in the same cipher that contains them would settle them.
+- the nine proposed values above - blocker: workable. A glossed passage in the same cipher that contains them would settle them; scans 113-114 and 121-122 do not.
 - 31 open and 16 probable spelled words - blocker: workable. Most wait on those values.
 - 2 codes (82, 35), whose glosses from scans 111-112 do not clearly fit here - blocker: open-codes.
 - line ends lost in the binding on scan 90 - blocker: illegible.
@@ -84,6 +105,7 @@ Not opened: VD17; Tübingen Fo XII a 413; Halle; the 1727 issue of Loen.
 | file | content |
 |---|---|
 | `key.tsv`, `decryption.txt`, `counts.tsv` | frozen key, unedited key output, counts; rebuilt by `tools/export.py` (`--check` compares) |
+| `key-v2.tsv` | the frozen key with 9 = h and 20 = f, each with its glosses; not used for any count |
 | `H-bosch/releve-gloses.tsv`, `cle.py`, `cle-111-112.json`, `resultat-ecart.json` | glosses, key script, frozen key, test on the words kept aside |
 | `H-bosch/transcription-A.txt`, `transcription-B.txt` | the two transcriptions, with the clear text |
 | `H-bosch/langue.py`, `resultat-langue.json` | language test |
@@ -94,4 +116,4 @@ The scripts are kept as hashed. `langue.py` still carries a folder path of the m
 
 ## Credits
 
-- The glosses of scans 111-112 are the work of an unknown hand of the time; the key comes from them.
+- The glosses of scans 111-112 are the work of an unknown hand of the time; the key comes from them. Key v2 adds glosses of scans 114 and 122.
