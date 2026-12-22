@@ -213,6 +213,42 @@
     "corrections": 1,
     "notes": "Two independent passes on the same image. The image review favors 1437. 1098/1998 and 1606/1608 remain disputed in the collation."
    }
+  },
+  {
+   "id": "rel30_263_269",
+   "read": "not read",
+   "shelfmark": "Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/21 (image series R0003582), images 263 to 269",
+   "date": "Relation No. 30, Constantinople, 2/13 December 1739 (received 20 February 1740)",
+   "year": 1739,
+   "country": "Sweden",
+   "route": "Carl Fredrik Höpken and Edvard Carlson, Constantinople -> the King of Sweden",
+   "language": "Swedish",
+   "cleartext_in_document": "interspersed",
+   "pages": 12,
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Contemporary Swedish decipherment between the lines of another copy of the same relation, images 248R to 253R of the same volume (received 10 February 1740). The last paragraph, 268R line 18 to 269 line 5 (48 groups), is not in that copy.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 2094,
+    "unit": "code groups",
+    "measured": true,
+    "file": "addendum_2026-12-21_williams/transcription_263_269.txt",
+    "distinct": 259
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Riksarkivet IIIF images, full size (lbiiif.riksarkivet.se, R0003582)",
+    "image_quality": "good",
+    "notes": "One reader, no blind second pass. The 48 groups of the last paragraph were read again on enlarged crops, no change."
+   },
+   "places": {
+    "from": "Constantinople",
+    "to": "Stockholm"
+   }
   }
  ],
  "system": {
@@ -441,6 +477,21 @@
    ],
    "what": "PR review of #2534 (AI agent, for the maintainers): Johansson's 'Code 1' table (225 values) compared with key.tsv on the 141 groups of the postscript 263 + 264L: 60 agree, 51 are not in our key, 21 differ (ours single, mixed or a code word), 5 fill unresolved EM fillers by sense, 4 contradict confirmed values (1084 c/ci, 1220 a/e, 1624 ku/ble, 1639 dro/d). Held as a proposal in NOTES (addendum_2026-12-17_johansson/); key.tsv, statuses and counts not changed; the postscript stays decoded, not read.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "William L. L. Williams V with Claude: values of WAINUT, Prabal Gupta and Viktor Kvant pooled and frozen (333 groups, addendum_2026-12-21_williams/key_frozen.tsv) before images 264-269 were decoded, then scored against the decipherment on images 249L-253R: 607 of 814 words exact, 90.2% of letters; shuffled values mean 43.1%, maximum 45.8% of letters over 100 runs. Image 263 is included in the counts but was set beside 248R before the freeze.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Relation No. 30 (images 263-269) read in Swedish with an English translation: from the gloss of images 248R-253R where it exists, 743 of 814 words exact with the corrected key; the last 48 groups, which have no gloss, from the key alone. key.tsv not changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
