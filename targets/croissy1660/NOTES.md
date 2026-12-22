@@ -68,6 +68,8 @@ We looked at all leaves from f. 62 to f. 104 for other letters from Danzig in th
 ## Who read it before
 Tomokiyo found the letter, says it is "not deciphered", rebuilt the key from ff. 93 and 98 and says that the letter can be read with it (https://cryptiana.web.fc2.com/code/louisxiv0.htm). He prints no text from it. The transcription and the reading are ours. Mazarin's office of course read the original.
 
+DECODE has the letter as record R2765, created by Tomokiyo in 2021: status "Decrypted", dated 9 May 1660 at Danzig, with the key as its only listed document and no transcription or plaintext (public record page, looked up 22 December 2026). On the same day the HCPortal AI Decipherment Register (2,184 entries, searched for Croissy, Baluze 178, Danzig and Mazarin) and two web searches gave no earlier reading.
+
 We found no print or quotation in: Pribram's *Lisola* (which uses Croissy's reports from Vienna in Paris, not this one), Haumant, *Lettres de Mazarin* t. IX, *Urkunden und Actenstücke* t. II, the *Recueil des instructions* for Austria, or in web searches. Polish editions were not searched.
 
 The four letters of Croissy from Rome in the same volume (`targets/croissy1661`) use another cipher.

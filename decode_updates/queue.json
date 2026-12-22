@@ -1,6 +1,28 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "croissy1660": {
+   "writeup": "https://cyphersolver.com/croissy1660.html",
+   "key": null,
+   "cite": "Key: Satoshi Tomokiyo, Cryptiana, louisxiv0.htm (Croissy-Mazarin Cipher (1660), DE=42~). Transcription, 22 added values and reading: Andrew Beling, PR #3044.",
+   "hold": "HOLD: contributed work (Andrew Beling, PR #3044) not cleared for DECODE. Do not send the transcription, the key additions or the reading until the contributor agrees; metadata corrections may go.",
+   "fields": {},
+   "records": {
+    "R2765": {
+     "decode_status": "Decrypted",
+     "proposed": "Partially decrypted",
+     "fields": {},
+     "note": "BnF, Baluze 178 ff. 73r-74v. The record lists only Tomokiyo's key, no transcription or plaintext (public record page, 22 Dec 2026), and Tomokiyo's page calls the letter 'not deciphered'. Read in part since: 484 of 524 visible cipher words. The date, 9 May 1660, cannot be seen on the film; the letter was written on 4 May 1660 or later.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true,
+     "transcription": [
+      "targets/croissy1660/transcription.txt"
+     ]
+    }
+   },
+   "note": "Status and note may go; transcription, added key values and reading held."
+  },
   "aliprandis1473": {
    "writeup": null,
    "key": null,
@@ -74,7 +96,7 @@
    "hold": "HOLD: contributed work (Craig Vander Galien, Brice Dudout; David Oranchak, no. 590, issue #3005) not cleared for DECODE. Do not send the transcriptions, key or readings until the contributor agrees; metadata corrections may go."
   },
   "nucheze1662": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/nucheze1662.html",
    "hold": "HOLD: contributed transcriptions and readings (William L. L. Williams V, PR #3025; asked on the pull request on 22 Dec 2026). Do not send them until the contributor agrees (credit as in the profile). Metadata corrections may go.",
    "records": {
     "R2674": {
@@ -112,12 +134,12 @@
    }
   },
   "delallave1911": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/delallave1911.html",
    "skip": "Not on DECODE: CEHM-Carso CDLIV.2a.1910.18.212 (catalogue 10776); the catalogue vetting of 13 Dec 2026 found no record.",
    "hold": "HOLD: contributed transcription, table and reading (William L. L. Williams V, PR #3023) not cleared for DECODE. Do not send them until the contributor agrees."
   },
   "chigi1649": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/chigi1649.html",
    "skip": "Not on DECODE: BAV Chig.A.II.44; the project's list of DECODE records of 30 Oct 2026 has no Chigi or Panzirolo record.",
    "hold": "HOLD: contributed transcriptions, key and readings (William L. L. Williams V, PR #3026) not cleared for DECODE. Do not send them until the contributor agrees."
   },
@@ -18078,7 +18100,7 @@
    "skip": "not on DECODE (no Strasbourg AVES record found by the contributor, 9 Dec 2026); no record to correct"
   },
   "kirchmann1717": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/kirchmann1717.html",
    "key": {
     "decode": "R5075 (the key record itself)"
    },
@@ -18677,8 +18699,32 @@
    "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2957); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
   },
   "memmingen1918_walter": {
-   "skip": "Not a DECODE record as far as the target's files show: a field postcard in HCPortal (cryptogram 926, catalogue 5457); no DECODE record to correct.",
-   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2796); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+   "writeup": null,
+   "key": {
+    "file": "targets/memmingen1918_walter/key.tsv",
+    "lang": "DE",
+    "how": "digits 1-5 = a e i o u, 6-9 and 0 = l m n r s, other consonants in plain Kurrent; the same key is in Eugen Antal's report of 10 Dec 2026"
+   },
+   "cite": "Eugen Antal with OpenAI GPT-6.2 Sol, HCPortal AI Decipherment Register entry 2166 (10 Dec 2026), https://ai.hcportal.eu/register/docs/HCPortal_926_report.pdf. Read again independently by Feng-Yi (Hamilton) Wang with Google Gemini (PR #2796, 19-22 Dec 2026).",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2796); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees; metadata and the pointer to Antal's report may go.",
+   "fields": {
+    "plaintext_lang": "German",
+    "cipher_types": "monoalphabetic substitution, digits for vowels and l m n r s, other letters in clear",
+    "date": "7 Apr 1918",
+    "place": "Memmingen",
+    "receiver": "Maria Walter, Mauerstetten",
+    "sender": "Gottfried (sender line: Schütze Reisach)"
+   },
+   "records": {
+    "R3133": {
+     "decode_status": "N/A",
+     "proposed": "Decrypted",
+     "note": "Field postcard, Memmingen to Mauerstetten, 7 April 1918 (postcard_033; HCPortal cryptogram 926). The public list showed no status, language or cipher type on 22 Dec 2026. Deciphered by Eugen Antal (HCPortal AI register 2166). The first word is endlich (first sign 2 on the scan), not andlich as in the report's literal line.",
+     "reading": null,
+     "sent": false,
+     "reading_not_needed": true
+    }
+   }
   },
   "figaro1883apr26": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5794); no DECODE record to correct.",
@@ -19354,7 +19400,7 @@
    }
   },
   "thokoly1682": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/thokoly1682.html",
    "hold": "HOLD: contributed transcription, key and reading (Attila Kormos, issue #3035; Zenodo 10.5281/zenodo.25509118, CC BY 4.0). Do not send them until the contributor agrees; metadata may go. No image may be sent: publishing needs the permission of the content provider.",
    "cite": "Attila Kormos (aiasz), https://aiasz.hu/thokoly-1682/, issue #3035 (22 Dec 2026); Zenodo 10.5281/zenodo.25509118.",
    "new_records": [
@@ -19615,6 +19661,15 @@
   },
   "targets/ronquillo1645": {
    "skip": "No DECODE record found for AHNOB FRIAS,C.28,D.1 ff. 201-202 (the contributor's check of 21 Dec 2026); transcription, key and witness table are in targets/ronquillo1645/ (impossiblebearclaw, PR #2981); write-up https://cyphersolver.com/ronquillo1645.html. HOLD: a new DECODE record from this contributed transcription needs the contributor's agreement first."
+  },
+  "targets/eckertdana1864": {
+   "skip": "No DECODE record found for Huntington mssEC 35 (the contributor's search, NOTES.md); decoded words, Cipher Book No. 2 and readings are in targets/eckertdana1864/ (Andrew Beling, PR #3030); write-up https://cyphersolver.com/eckertdana1864.html. HOLD: a new DECODE record from this contributed transcription needs the contributor's agreement first."
+  },
+  "targets/paets1675_apr": {
+   "skip": "No DECODE record for NA 1.01.02 inv. 11673 scans 0197-0201 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/paets1675-apr.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3027) needs the contributor's agreement first."
+  },
+  "targets/crommon1672": {
+   "skip": "No DECODE record for NA 1.01.02 inv. 11670 scan 0569 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/crommon1672.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3045) needs the contributor's agreement first."
   }
  },
  "rauchhaupt1580": {

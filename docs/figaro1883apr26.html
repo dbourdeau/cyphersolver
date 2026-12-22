@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P. 37. B. in Le Figaro (26 April 1883)</title>
+<meta name="description" content="A personal notice in Le Figaro of 26 April 1883, headed P. 37. B.: 30 numbers, one for each letter. The key was recovered from the notice alone. Four of the seven words are sure; the other three, Lugano among them, contain letters that rest on the sense.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no"><span>38, 37, 7, 6, 3, 7, 2, 9, 6, 120, 2, 4, 14, 10, 4, 7, 6, 3, 7, 7, 10, 3, 12, 2, 9, 3, 10, 4, 4, 10.</span><br><span>{J&rsquo;y} suis, &agrave; {Lugano}, en Suisse {italienne}.</span></div>
+<p class="kicker">Paris &middot; personal notice in a newspaper &middot; numbers for letters &middot; 26 April 1883 &middot; key recovered from the ciphertext alone, partial</p>
+<h1>P. 37. B. in Le Figaro, 26 April 1883</h1>
+<p class="sub">Thirty numbers in a Paris newspaper appear to tell someone that the writer is in Lugano, in Italian Switzerland; three of the seven words contain letters supplied by the sense.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial &middot; 4 of 7 words</span></p>
+<dl>
+  <dt>The notice</dt><dd>A personal notice in <em>Le Figaro</em>, Paris, 26 April 1883, headed P. 37. B. It opens in clear French, <em>Huit francs la ligne, 13.</em>, and goes on in 30 numbers. Catalogue number 5794.</dd>
+  <dt>Where</dt><dd>Biblioth&egrave;que nationale de France, Gallica, <em>Le Figaro</em> of 26 April 1883. Didier M&uuml;ller made and indexed the crop used here and lists it as not deciphered.</dd>
+  <dt>The cipher</dt><dd>Each number stands for one letter, with no spaces between words. Twelve different numbers occur.</dd>
+  <dt>How it was deciphered</dt><dd>A computer search for French text, using the notice alone. Seven numbers that repeat carry 25 of the 30 places. The other five occur once each.</dd>
+  <dt>What it says</dt><dd><em>J&rsquo;y suis, &agrave; Lugano, en Suisse italienne</em>: I am there, in Lugano, in Italian Switzerland.</dd>
+  <dt>Still open</dt><dd>The j and y of <em>J&rsquo;y</em>, the g and o of <em>Lugano</em> and the t of <em>italienne</em> rest on the sense. How the writer chose the numbers is not known.</dd>
+  <dt>Credit</dt><dd>Feng-Yi (Hamilton) Wang, with Google Gemini, recovered the key and sent the reading (pull request #2980, 21 December 2026). Daniel Navarro Leiva published a matching reading the next day.</dd>
+</dl>
+</div>
+
+<h2 id="notice"><span class="num">01</span> The notice</h2>
+<figure data-credit="Le Figaro, 26 April 1883, Biblioth&egrave;que nationale de France, via Gallica; crop by Didier M&uuml;ller (apprendre-en-ligne.net)"><img src="figaro1883apr26_notice.jpg" alt="A printed notice in three lines: P. 37. B., the words Huit francs la ligne, 13, a dash, then 30 numbers separated by commas" loading="lazy"><figcaption>The notice as printed. The heading and <em>Huit francs la ligne, 13.</em> are in clear; the 30 numbers follow the dash.</figcaption></figure>
+<p>The clear opening means &ldquo;eight francs a line&rdquo;. The notes take it as a reference to the newspaper&rsquo;s own charge for such notices. The number 13 after it is printed apart from the rest, before the dash, and is not counted as part of the cipher.</p>
+<p>Two other notices carry the same heading, on 21 April (catalogue 5793, 16 numbers) and 30 April 1883 (5796, 12 numbers). Each also has a number set before the cipher, 53 and 51. The table of 26 April gives no words in either, and both remain open.</p>
+
+<h2 id="key"><span class="num">02</span> The key</h2>
+<p>The search tried tables of one letter per number and scored the result as French. The outcome, in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1883apr26/key.tsv">key.tsv</a>, falls into two parts:</p>
+<table>
+<thead><tr><th>Support</th><th>Numbers</th></tr></thead>
+<tbody>
+<tr><td>Repeated in the notice</td><td>2 = a, 3 = i, 4 = n, 6 = u, 7 = s, 9 = l, 10 = e</td></tr>
+<tr><td>Occur once, letter from the sense</td><td>38 = j, 37 = y, 120 = g, 14 = o, 12 = t</td></tr>
+</tbody>
+</table>
+<p>As a control, the twelve letters were dealt out to the twelve numbers at random 5,000 times. None of these keys scored as well as the recovered one (z = 3.79). The test covers the table as a whole. It does not prove the five letters that occur once.</p>
+<p><strong>Where the numbers may come from.</strong> One hypothesis is that the writer and the reader shared a numbered set of passages. The 13 would name the passage, and each number would be the place where a letter first appears in it. That would explain why common letters have small numbers and g has 120. No such text has been found, and the two sibling notices do not test the idea, because each would use another passage. It is a guess about the method, and the reading does not depend on it.</p>
+
+<h2 id="reading"><span class="num">03</span> The reading</h2>
+<figure class="creveal" data-src="reveal/figaro1883apr26.json"></figure>
+<p>In French: <em>{J&rsquo;y} suis, &agrave; {Lugano}, en Suisse {italienne}.</em> In English: <em>I am there, in Lugano, in Italian Switzerland.</em> Braces mark the words that contain a letter supplied by the sense. The word divisions, accents and punctuation are the reader&rsquo;s.</p>
+<p><em>Suis</em>, <em>&agrave;</em>, <em>en</em> and <em>Suisse</em> use repeated numbers only: 4 of 7 words are sure (57.1%). The place name and the region support each other, since Lugano is in Italian-speaking Switzerland.</p>
+
+<h2 id="uncertain"><span class="num">04</span> What remains uncertain</h2>
+<ul>
+<li><strong>J&rsquo;y</strong> (38, 37). Neither number occurs again. <em>Je</em> would also fit if 37 were a second number for e. Navarro Leiva leaves both unread, mentions <em>Ch[&egrave;re]</em> as possible, and notes that they may belong with the 13 before them.</li>
+<li><strong>Lugano</strong> (9, 6, 120, 2, 4, 14). The l, u, a and n come from repeated numbers. The g and the o do not.</li>
+<li><strong>italienne</strong> (3, 12, 2, 9, 3, 10, 4, 4, 10). Only the t is supplied; the other eight letters come from repeated numbers.</li>
+</ul>
+<p>The notice is too short to settle these five letters. Another message in the same table, or the text behind the numbers if there is one, could do it.</p>
+<p><strong>Earlier and parallel readings.</strong> A review on 21 December 2026 found no reading of the notice in the collections of Navarro Leiva, who then listed it among those without a solution, or of Reinhard, who listed it as not established. The pull request was opened that day. Navarro Leiva committed a reading on 22 December: <em>&hellip; suis &agrave; Lugano, en Suisse italienne</em>, with the same ten letter values. It was found while this page was being written and was not used. No earlier reading was found in the places searched.</p>
+<p>The reading was graded by an AI agent reviewing the pull request, not by a person.</p>
+
+<!-- texts:start -->
+<!-- texts:end -->
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li><em>Le Figaro</em>, 26 April 1883, <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date18830426">Gallica issue</a>; crop by Didier M&uuml;ller: <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830426-P37.jpg">18830426-P37.jpg</a>. The terms of use of the crop itself were not checked.</li>
+<li>The sibling notices: M&uuml;ller&rsquo;s crops of <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830421-P37.jpg">21 April</a> and <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830430-P37.jpg">30 April 1883</a>.</li>
+<li>Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/2980">pull request #2980</a>, 21 December 2026: transcription, key, reading and control, with Google Gemini.</li>
+<li>Daniel Navarro Leiva, <a href="https://github.com/Dani-Navarr0/Ciphers/commit/19ea223fdce1dd8cacd7c8e94d9c62e5304308fa">reading committed on 22 December 2026</a>.</li>
+<li>The searches for an earlier reading are listed in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1883apr26/PRIOR_ART.md">PRIOR_ART.md</a>.</li>
+</ul>
+<p class="muted">Transcription, key, replay, control and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1883apr26">targets/figaro1883apr26/</a> in the repository.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Clave "Damasco": confidential telegram of 5 March 1917 from the Under-Secretary of the Interior to General Manuel M. Diéguez, Governor of Jalisco (catalogue 10815)
 
-Status: read in part (sure words only: 112 of 119 cipher words = 94.1%, under the 95% bar; with the 3 probable words 115 of 119 = 96.6%; with the 3 restored words too, 118 of 119 = 99.2%; 1 word unresolved). **Key recovered from the ciphertext alone**, by a measured test (below). Transcription, search, measurement and reading by the AI agent (Claude, Anthropic) for Brice Dudout (Europe chiffrée), who chose the target and set the rules and is not independent of the reading. Nothing here has been reviewed by a second human; `reading_review` is left to the reviewer.
+Status: read in part, open avenues (sure words only: 112 of 119 cipher words = 94.1%, under the 95% bar; with the 3 probable words 115 of 119 = 96.6%; with the 3 restored words too, 118 of 119 = 99.2%; 1 word unresolved). **Key recovered from the ciphertext alone**, by a measured test (below). Transcription, search, measurement and reading by the AI agent (Claude, Anthropic) for Brice Dudout (Europe chiffrée), who chose the target and set the rules and is not independent of the reading. Nothing here has been reviewed by a second human; `reading_review` is left to the reviewer.
 
 ## The document
 
