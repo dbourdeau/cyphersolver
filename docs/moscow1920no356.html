@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moscow to Kopp: SALAMBO radiogram 356 (19 November 1920)</title>
+<meta name="description" content="A SALAMBO radio telegram of 19 November 1920 from Moscow to Viktor Kopp in Berlin, with three short messages from Lozovsky, Lentsman and Lezhava. The 27-column order was recovered from the ciphertext alone; 35 of 61 words stand as received.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span class="ct">IOOQO TRCOA XZNIX PSSEC ENXUE TOTET</span><br><span class="pt">nemedlenno pereshlite &hellip; rukopisq v germanii ne nado</span></div>
+<p class="kicker">Moscow &rarr; Berlin &middot; columnar transposition, width 27 &middot; 19 November 1920 &middot; key recovered from the ciphertext alone, partly deciphered</p>
+<h1>Moscow to Kopp: SALAMBO radiogram 356, 19 November 1920</h1>
+<p class="sub">Three officials share one telegram to the Soviet envoy in Berlin: one wants the manuscript of his book fetched, one asks about a summons, and one orders two engineers taken off all work.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial, 35 of 61 words as received</span></p>
+<dl>
+  <dt>The radiogram</dt><dd>Moscow to Viktor Kopp in Berlin, number 356, 19 November 1920. The heading of the Polish copy has 20 November, 00:35.</dd>
+  <dt>Where</dt><dd>Central Military Archive of the Military Historical Bureau (CAW-WBH), Warsaw, Division II of the Polish High Command, I.301.8.660 part 5, folio 683, PDF page 123. Catalogue number 9202.</dd>
+  <dt>The cipher</dt><dd>Russian in Latin letters, written in rows of 27 and sent column by column in a fixed order. The system is labelled SALAMBO on the copy.</dd>
+  <dt>How it was deciphered</dt><dd>The column order was searched from the ciphertext alone with a model of Russian and no guessed words. The search also placed ten letters lost in reception.</dd>
+  <dt>What it says</dt><dd>Messages from Lozovsky, Lentsman and Lezhava: a book manuscript, a summons, and two engineers to be removed.</dd>
+  <dt>Still open</dt><dd>Twenty words are restored and six are unread, mostly names: the publisher, the person summoned and the two engineers.</dd>
+  <dt>Credit</dt><dd>Andrew Beling with AI agents (pull request #3006): transcription, column order, reading and translation. Daniel Bourdeau catalogued the intercept.</dd>
+</dl>
+</div>
+
+<h2 id="the-radiogram"><span class="num">01</span> The radiogram</h2>
+<p>This is one of the Soviet radio telegrams that Polish stations took down and filed with the papers of Division II of the High Command. The single sheet, <a href="https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=123">PDF page 123</a> of the archive file, is headed for Kopp in Berlin as <em>Nummer 356</em> and dated 19 November at the foot. The word SALAMBO stands in a box before the number 22385, which is spelled out in Russian and repeated after the last group. No image of the sheet is shown here, because the archive&rsquo;s terms for reusing it are not known.</p>
+<p>Telegrams in the other direction have pages of their own: <a href="kopp1920no534.html">534</a>, <a href="kopp1920no551.html">551</a> and <a href="kopp1920no627.html">627</a>, each with a different column order.</p>
+
+<h2 id="the-key"><span class="num">02</span> The cipher and the key</h2>
+<p>The copy has 375 letter positions in 75 groups of five, three of them unreadable. The last three digits of the indicator, 22<b>385</b>, give the length of the original, 385 letters, so ten are missing. The search placed them as two whole groups of five.</p>
+<p>Thirty-three known SALAMBO orders were tried unchanged, and all missed. Then every width from 12 to 34 columns was searched. Width 27 scored 0.264 per letter and the next best 0.135; the same search on two copies with the letters shuffled also reached 0.135 at most. A longer run raised the score to 0.355. Counting from zero, the block of the telegram that fills each column of the text is:</p>
+<p><code translate="no">18 19 13 9 6 22 0 20 8 1 23 7 21 24 25 11 2 26 3 10 14 12 15 4 16 5 17</code></p>
+<p>The two lost groups matter. Without them the order scores no better than random orders do: &minus;2.46 against a mean of &minus;2.68 and a best of &minus;2.37 over 2,000 tries. Their places were fitted and cannot be seen on the sheet.</p>
+
+<h2 id="what-it-says"><span class="num">03</span> What it says</h2>
+<p>With the order applied and nothing edited, plain Russian already shows in the output: <code translate="no">NEMEDLENNO PERESHLITE</code> (&ldquo;send immediately&rdquo;), <code translate="no">RUKOPISQ V GERMANII NE NADO</code> (&ldquo;the manuscript in Germany is not to be &hellip;&rdquo;), <code translate="no">LOZOVSKII</code>. Words in square brackets below are restored from damaged letters.</p>
+<ul>
+<li><b>Lozovsky</b> wants a Petrograd publisher found and the manuscript of his book fetched: &ldquo;send it to me immediately. The manuscript is [not to be printed] in Germany.&rdquo; The title, partly restored, is <em>[Trade] [Unions] and the [October] [Revolution]</em>. It is taken from the letters of the telegram only and was not matched to a printed book.</li>
+<li><b>Lentsman</b>, in a paragraph for Eiduk, asks for an urgent wire on how a summons stands, no. 187 (the eight is restored).</li>
+<li><b>Lezhava</b> tells Kopp: &ldquo;[Immediately] [remove] the [engineers] [OYBURA] and [IAUBRIHA] from [all] work.&rdquo; No reason is given.</li>
+</ul>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>The count.</b> 35 of 61 words are exactly as received (57.4%). Twenty restored words and six unread ones count as gaps, so the result is partial.</li>
+<li><b>A second reader.</b> Another AI reader, who had not seen the other&rsquo;s work, also counted 35 of 61. Of the 55 words the first made out, 51 are the same in both.</li>
+<li><b>The transcription.</b> AI readers transcribed the scan and re-examined the doubtful letters in two reviews under rules fixed beforehand, which changed six groups and then one letter. An AI reviewer for the maintainers compared all 75 groups by eye with the sheet and found nothing to correct. The reading was graded B, coherent but raw. No person has checked a letter.</li>
+</ul>
+
+<h2 id="earlier"><span class="num">05</span> Earlier readings</h2>
+<p data-term-ok>No claim is made that this is the first decipherment. The third volume of the Soviet foreign ministry&rsquo;s <em>Dokumenty vneshnei politiki SSSR</em> was searched by number, date and names, and no printed text was found. One edition is still to be checked: G. F. Matveev (ed.), <em>Sovetsko-polskie otnosheniya 1918&ndash;1945</em>, volume 1 (2017), which prints other dispatches of Kopp&rsquo;s from November 1920.</p>
+
+<h2 id="still-open"><span class="num">06</span> What remains open</h2>
+<ul>
+<li>The publisher, <code translate="no">ORUSEBIDA</code>. Both readers thought of Grzhebin, but that is a guess and is not counted.</li>
+<li>The person summoned, <code translate="no">BELIN BRTNTA</code>, and the engineers <code translate="no">OYBURA</code> and <code translate="no">IAUBRIHA</code>.</li>
+<li>24 letters that the restored words still change: 14 that both readers see as transcribed, so the error was made in reception, and the ten lost letters.</li>
+</ul>
+<p>A second reception, the outgoing copy in the Soviet foreign ministry archive or a British decrypt would be needed. No second copy was found in the parts of the Warsaw files that were searched.</p>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>CAW-WBH, I.301.8.660 part 5, folio 683: <a href="https://web.archive.org/web/20200703135346id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_5.pdf#page=123">Internet Archive copy of the public PDF</a>.</li>
+<li><em>Dokumenty vneshnei politiki SSSR</em>, vol. III (Moscow, 1959): searched for this telegram, and the main source of the Russian model used in the search.</li>
+<li>The search and the transliteration follow the <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/stomoniakov1921">Stomoniakov work</a> by tttzqw. That the first digits of the indicator name a family of keys follows earlier work by Andrew Beling and by Feng-Yi (Hamilton) Wang.</li>
+</ul>
+<p class="muted">The transcription, key, replay, screen scores and letter reviews are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/moscow1920no356">targets/moscow1920no356/</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

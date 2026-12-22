@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An unsigned Hungarian cipher letter about Thököly&rsquo;s marriage (Benigni 05, undated)</title>
+<meta name="description" content="A small unsigned, undated Hungarian letter in numbers and clear words, passing on a rumour that R. would marry his daughter to Thököly. The key was recovered from the ciphertext alone; 48 of 52 cipher words are sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+
+<section class="hero">
+<div class="cipherstrip" translate="no"><span class="ct"><em>V. ugy hallom</em> &nbsp; 90 3 2 &nbsp; 88 50 m 83 &nbsp; 3 11 7 m 83 2</span><br><span class="pt"><em>V. ugy hallom</em> &nbsp; k e t &nbsp; e z e r &nbsp; e m b e r t</span></div>
+<p class="kicker">Transylvania &middot; numbers for letters, mixed with clear Hungarian &middot; undated &middot; key recovered from the ciphertext alone, partial</p>
+<h1>An unsigned letter about Thököly&rsquo;s marriage</h1>
+<p class="sub">A small slip of paper, half in numbers and half in plain Hungarian, warns its reader to be careful and passes on a rumour of a marriage; nobody in it is named in full except Thököly.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext alone &middot; partial, 48 of 52 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>A slip written on both sides in Hungarian. It has no signature, no address and no date.</dd>
+  <dt>Where</dt><dd>Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE record 4944). Catalogue number 11321.</dd>
+  <dt>The cipher</dt><dd>Numbers up to 90, and the letter <em>m</em> used as a sign, each stand for one letter of the alphabet. Common letters have up to four choices. Clear Hungarian words stand in between.</dd>
+  <dt>How it was deciphered</dt><dd>A computer search with no guessed words gave the same key from all eight starts. Two rare numbers were then set from context.</dd>
+  <dt>What it says</dt><dd>There is a rumour that &ldquo;R.&rdquo; would have his daughter marry Thököly, and &ldquo;V.&rdquo; is said to want to hire two thousand men.</dd>
+  <dt>Still open</dt><dd>Three slips of the writer and one number used only once, which cost four words. Who wrote it, to whom, when, and who the initials are.</dd>
+  <dt>Credit</dt><dd>Andrew Beling with AI agents (pull request #3017): transcription, key, reading and translation. Daniel Bourdeau catalogued the letter.</dd>
+</dl>
+</div>
+
+<h2 id="the-letter"><span class="num">01</span> The slip</h2>
+<figure data-credit="Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05, via DECODE R4944"><img src="benigni05_h.jpg" width="1200" height="549" alt="Lines of comma-separated numbers with Hungarian words in ordinary handwriting between them" loading="lazy"><figcaption>The side taken as the first. It opens in clear, <em>az Cedulat el v&ouml;ttem, s meg ertettem</em>, &ldquo;I have received the note and understood it&rdquo;, and goes on in numbers.</figcaption></figure>
+<p>There are 304 numbers on the two sides, with clear words between them, so that half a sentence is open and half hidden. The side that opens with the receipt of a note is taken as the first.</p>
+<p>The catalogue dated the letter to about 1681, from a blue archive slip lying beside it in the photograph. That slip describes another document, a sultan&rsquo;s order of 20&ndash;29 April 1681 to the governor of Eger. The letter itself has no date.</p>
+<p>Imre Thököly was the young leader of the Hungarian exiles whose army Transylvania had sheltered. In 1679 he was offered the hand of Ilona Zr&iacute;nyi, and the history used here treats him as her husband in its account of 1682. A rumour of another match suggests a time when he was still unmarried, but that is an inference.</p>
+
+<h2 id="the-key"><span class="num">02</span> The cipher and its key</h2>
+<p>Thirty-three numbers and signs stand for 23 letters. The commonest letters have the most choices: <em>e</em> is 3, 88 or <em>m</em>, and <em>a</em> is 19, 20 or 40. Others have one only: <em>t</em> is always 2. Two things make it harder: the numbers run on with no gap between words, and people appear only as initials. The whole table is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/benigni05/key.tsv">key.tsv</a>.</p>
+<p>The search method that worked on <a href="ebeni1662.html">three letters of 1662 in the same collection</a>, a different cipher with its own page, failed its trial here. On made-up ciphers of this size it returned only 20&ndash;34% of the letters, because it let too many numbers share a letter. With a rule added for how the numbers are divided among the letters, it returned 93.1&ndash;100% on eight made-up ciphers.</p>
+<p>Only then was its result on the letter used: &minus;2.80 per number, with the same key from eight of eight starts, against &minus;3.66 to &minus;3.70 on three shuffled copies. Two values were changed afterwards from context: 42 is <em>c</em>, and 43, which occurs once, is taken as <em>j</em>.</p>
+
+<h2 id="what-it-says"><span class="num">03</span> What it says</h2>
+<figure data-credit="Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05, via DECODE R4944"><img src="benigni05_g.jpg" width="1200" height="621" alt="Ten lines of numbers and Hungarian words, the first beginning V. ugy hallom" loading="lazy"><figcaption>The other side. The first line runs <em>V. ugy hallom</em>, then the numbers for <em>ket ezer embert</em>, then <em>akar</em>: &ldquo;V., so I hear, wants two thousand men&rdquo;.</figcaption></figure>
+<p>The writer has had the reader&rsquo;s note and agrees that it is right to be on one&rsquo;s guard. The people meant by &ldquo;C. V.&rdquo; and &ldquo;R.&rdquo; are inconstant. Then comes the news, partly in clear and partly in cipher:</p>
+<blockquote lang="hu" translate="no"><p>hire hogy R. leaniat vetetne el T&ouml;k&ouml;livel</p></blockquote>
+<p>&ldquo;There is a rumour that R. would have his daughter marry Thököly.&rdquo; The writer would be sorry if the reader were made a fool of. On the other side, V. is said to want to hire two thousand men, &ldquo;perhaps he wants to pursue a revenge&rdquo;. The writer asks for true news of the reader&rsquo;s own condition, as a guide in the writer&rsquo;s own affairs, and mentions that P. has died.</p>
+<p>The initials C. V., R., A., K., P., V. and q. are not explained in the letter, and no guess is made here.</p>
+
+<h2 id="how-sure"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>The count.</b> 48 of 52 cipher words are sure (92.3%), under the 95% that a complete decipherment needs. Words in clear are not counted.</li>
+<li><b>One side against the other.</b> Each side was also searched alone. The key from the first side gives the settled letter for 122 of 130 numbers on the second; the key from the second does so for 148 of 163 on the first. This was done after the letter had been deciphered and is not a frozen test.</li>
+<li><b>Against chance.</b> Under a Hungarian letter model the text scores &minus;2.537 per letter. Random keys average &minus;5.594, and keys fitted to the shuffled numbers reach at best &minus;3.434. Verdict: pass.</li>
+<li><b>The transcription.</b> It was made by one AI reader, with no second one. An AI reviewer for the maintainers compared the ten lines of the second side with the photograph, as far as legible, and they agree. The reading was graded B, coherent but raw. No person has checked it.</li>
+</ul>
+
+<h2 id="earlier"><span class="num">05</span> Earlier readings</h2>
+<p>No decipherment is written on the slip, and none was found. The searches covered Benedek L&aacute;ng&rsquo;s <em>Real Life Cryptology</em> and volumes I&ndash;VIII of <em>Teleki Mih&aacute;ly levelezése</em>. That edition stops in 1679, so an undated letter may simply be later than anything in it. The five known keys of <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/teleki1678">Teleki&rsquo;s letters of 1678</a> were compared and do not fit: at most one of 19 shared numbers has the same letter.</p>
+
+<h2 id="still-open"><span class="num">06</span> What remains open</h2>
+<ul>
+<li>Three slips of the writer, corrected in brackets and counted as gaps: <em>tudos[i]cson</em>, <em>allapotiar[u]l</em> and <em>[v]igia[z]on</em>. The numbers are plain on the paper and the words are not in doubt.</li>
+<li>The number 43, used once, in what is taken as <em>[j]&uuml;</em>, &ldquo;comes&rdquo;. A second letter in this key would settle it.</li>
+<li>Two spots in the clear text, <em>az mar nin z &uuml;ttig</em> and <em>firmat</em>, are not surely made out.</li>
+<li>The writer, the reader, the date and the people behind the initials.</li>
+</ul>
+
+<h2 id="sources"><span class="num">07</span> Sources</h2>
+<ul>
+<li>Photographs: <a href="https://de-crypt.org/decrypt-web/RecordsView/4944">DECODE record 4944</a>, from the Romanian National Archives, Sibiu.</li>
+<li><em>History of Transylvania</em> II, chapter by &Aacute;gnes R. V&aacute;rkonyi, <a href="https://mek.oszk.hu/03400/03407/html/244.html">pp. 2-352 to 2-354</a> and p. 2-357.</li>
+<li>Benedek L&aacute;ng, <em>Real Life Cryptology: Ciphers and Secrets in Early Modern Hungary</em> (Amsterdam University Press, 2018).</li>
+<li><em>Teleki Mih&aacute;ly levelezése</em> I&ndash;VIII, ed. S&aacute;muel Gergely (1905&ndash;1926): <a href="https://eda.eme.ro/collections/aec6664c-6128-42ba-b9a1-ecd36b16f86a">scans</a>.</li>
+<li><em>Régi magyar levelest&aacute;r, XVI&ndash;XVII. sz&aacute;zad</em>, <a href="https://mek.oszk.hu/06200/06208/">Hungarian Electronic Library</a>: the source of the letter model.</li>
+</ul>
+<p class="muted">The transcription, key, scripts and list of doubtful numbers are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/benigni05">targets/benigni05/</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

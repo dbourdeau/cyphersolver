@@ -14,6 +14,54 @@
    ],
    "rows": [
     {
+     "target": "**Moscow (Lozovsky, Lentsman, Lezhava) → Viktor Kopp (Berlin)**, SALAMBO radiogram no. 356, CAW-WBH I.301.8.660 part 5, f. 683, PDF p. 123 (catalogue 9202, removed; contributed by Andrew Beling, PR #3006)",
+     "date": "19 Nov 1920",
+     "landed": "20 Dec 2026",
+     "extent": "partial (35 of 61 words as received, 57.4%)",
+     "result": "**Key recovered from ciphertext-only**: a 27-column transposition of Russian in Latin letters, 385 cells, found by a screen of widths 12-34 (0.264 per letter; next width and shuffled copies at most 0.135), with two lost groups placed by the search (fitted, not seen). Lozovsky asks for the manuscript of his book on the trade unions and the October revolution to be fetched from a Petrograd publisher; Lentsman asks Eiduk about a summons; Lezhava orders two engineers removed from all work. 20 words restored, 6 unread, mostly names. No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) is not checked. Needs a second reception or the sending copy. Graded B by an AI reviewer, who compared the 75 groups with the sheet; no person has.",
+     "where": "[`targets/moscow1920no356/`](targets/moscow1920no356/) · [write-up](https://cyphersolver.com/moscow1920no356.html)"
+    },
+    {
+     "target": "**Viktor Kopp (Berlin) → Georgy Chicherin (Moscow)**, SALAMBO dispatch 627, CAW-WBH I.301.8.660 part 5, ff. 692-694, PDF pp. 132-134 (not a catalogue entry; contributed by Andrew Beling, PR #3006)",
+     "date": "2 Dec 1920",
+     "landed": "20 Dec 2026",
+     "extent": "partial (70 of 146 words as received, 47.9%)",
+     "result": "**Key recovered from ciphertext-only**: a 26-column transposition of Russian in Latin letters, 999 cells, found by a screen of widths 12-34 (0.234 per letter; next width -0.050; shuffled copies at most -0.048). Without the fitted losses the order scores like a random one, so the text rests on loss places that are fitted, not seen. A report from Łapiński on Polish parties fighting over the Riga peace, Sapieha's note and the Rzeczpospolita against Piłsudski; 48 words restored, 28 unread (stops counted as words in the 146). No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) is not checked. Needs a second reception or the sending copy. Graded B by an AI reviewer, not a person.",
+     "where": "[`targets/kopp1920no627/`](targets/kopp1920no627/) · [write-up](https://cyphersolver.com/kopp1920no627.html)"
+    },
+    {
+     "target": "**Unsigned Hungarian letter about Thököly's marriage**, numbers with clear words, writer and recipient unknown, Romanian National Archives, Sibiu, Benigni_05 (DECODE R4944; catalogue 11321; contributed by Andrew Beling, PR #3017)",
+     "date": "undated (before June 1682 by content)",
+     "landed": "21 Dec 2026",
+     "extent": "partial (48 of 52 cipher words, 92.3%)",
+     "result": "**Key recovered from ciphertext-only**: 33 numbers for 23 letters, no crib, the same key from 8 of 8 starts after eight made-up ciphers (93.1-100% of letters); each side solved alone agrees with the settled key on 122 of 130 and 148 of 163 numbers of the other. A rumour that R. would marry his daughter to Thököly; V. is said to want to hire two thousand men; the reader should be careful. The catalogue's date of c. 1681 came from an archive slip about another document. No earlier decipherment found. Open: three slips of the writer, the number 43 (used once), the writer, recipient, date and initials. One AI transcription; graded B by an AI reviewer, not a person.",
+     "where": "[`targets/benigni05/`](targets/benigni05/) · [write-up](https://cyphersolver.com/benigni05.html)"
+    },
+    {
+     "target": "**Simon Kemény → István Ebeni; István Ebeni → a Bánffy (taken as Dénes Bánffy) and → Simon Kemény**, three Hungarian letters in invented signs, Romanian National Archives, Sibiu, Benigni_07-01, 06-01, 06-02 (DECODE R4947, R4945, R4946; catalogue 11319; contributed by Andrew Beling, PR #3017)",
+     "date": "27 May and 14 Jun 1662",
+     "landed": "21 Dec 2026",
+     "extent": "complete (720 of 740 cipher words, 97.3%: R4947 231 of 241, R4945 348 of 357, R4946 141 of 142)",
+     "result": "**Key recovered from ciphertext-only**: one invented sign for each letter, 26 signs, from R4947 and R4945 without a crib (same key from 8 of 8 starts; three rare signs from context); the frozen, time-stamped key then gave 0.690 of 113 test words of R4946 against 0.062 for the best scrambled key (held out from the key, not from the transcriber). Kemény explains the Emperor's missing relief and complains of the German officers' reports; Ebeni reports Apafi's offers, doubts that Kolozsvár will be held and asks for a cipher key for Péter Kemény. The catalogue had all three as letters to Ebeni; two are his own. No earlier decipherment found beyond a modern pencil gloss of the greeting. Open: 20 words (blots, tears, slips, five of doubtful sense). Graded A, B, A by an AI reviewer; no person has checked the images.",
+     "where": "[`targets/ebeni1662/`](targets/ebeni1662/) · [write-up](https://cyphersolver.com/ebeni1662.html)"
+    },
+    {
+     "target": "**Camilo Campos (Manzanillo) ↔ Manuel López Gamundi (Havana)**, with one telegram signed Ramírez, seven telegrams in the Cifra especial, AHNOB Toledo, TORENO,C.7,D.1-2 (PARES 4036120, 4036122) (catalogue items 5320, 5328, 5332, 5333, 5335, 5414, 5431, removed; contributed by impossiblebearclaw, PR #2962; not on DECODE)",
+     "date": "3–28 Jan 1897",
+     "landed": "21 Dec 2026",
+     "extent": "partial (88 of 104 cipher words, 84.6%; 5414 complete)",
+     "result": "**Key recovered from ciphertext-only**: one number for one letter in three alphabetical blocks (1-9, 11-19, 20-32), 35 and 37 as full stop and comma. Found from five telegrams; time-stamped held-out test on the other two: 0.5423 against 0.2391 for the best of 9,999 controls. Campos tries to arrange an interview, with or without members of the insurgent government at Najasa; Ramírez writes that events are moving very favourably and that the interview is urgent; López Gamundi confirms a letter and contracts, with the name Palmerola. The signature on 5431 reads Ramírez, not López Gamundi as catalogued. Open: 16 words with slips or missing letters; no figure was compared with the scans in the review (PARES 403).",
+     "where": "[`targets/campos1897/`](targets/campos1897/) · [write-up](https://cyphersolver.com/campos1897.html)"
+    },
+    {
+     "target": "**Spanish army in Cuba, Clave A–Z telegrams (General Weyler's headquarters ↔ field commanders)**, 51 telegrams, AHNOB Toledo, TORENO,C.7,D.1-2 (PARES 4036120, 4036122) (catalogue items 5318, 5319, 5321, 5322, 5323, 5324, 5325, 5329, 5330, 5331, 5334, 5336, 5337, 5341, 5342, 5343, 5344, 5346, 5347, 5393, 5394, 5395, 5396, 5397, 5399, 5400, 5401, 5402, 5403, 5404, 5405, 5408, 5413, 5416, 5419, 5420, 5421, 5422, 5427, 5428, 5429, 5430, 5432, 5433, 5434, 5435, removed; contributed by impossiblebearclaw, PR #2896; not on DECODE)",
+     "date": "31 Dec 1896 – 29 Jan 1897",
+     "landed": "21 Dec 2026",
+     "extent": "partial (898 of 1,039 cipher words, 86.4%; 19 of 51 telegrams at 95% or more)",
+     "result": "**Key recovered from ciphertext-only**: a 90-number homophonic table (10-99) on a 26-letter Spanish alphabet, shifted by the Clave letter named in the telegram, the digits cut again into groups of three (four in 5413 and one group of 5410) with zeros as filling. Found from 31 telegrams; time-stamped held-out test on 12 others, eight of them in unseen Claves: 0.6955 against 0.1372 for the best of 9,999 controls. Five telegrams summarised in Weyler's memoirs (5327, 5406, 5407, 5410, 5418) were kept apart until the key was finished and agree; a partial decipherment of 5396 printed by Truxa (1986-87) was found after the reading. Movements of Máximo Gómez, convoys to Bayamo and the Cauto, the siege of Arroyo Blanco, burnt cane at foreign-owned mills, the Ciges Aparicio letters. Labels corrected: 5401 is Clave P, 5427 Clave T. Open: 103 words with slips put right by the sense and 38 with missing or doubtful letters; 5322, 5325 and 5396 under 60%; no figure was compared with the scans in the review (PARES 403). Fourteen other January 1897 telegrams of the bundles are in other systems and stay in the catalogue.",
+     "where": "[`targets/toreno1897/`](targets/toreno1897/) · [write-up](https://cyphersolver.com/toreno1897.html)"
+    },
+    {
      "target": "**Carl Marinus (Zurich) → Axel Oxenstierna**, two Latin letters with two-digit homophonic cipher passages, Riksarkivet, Diplomatica Gallica SE/RA/2105/I/A/7/10 (R0003228) images 455-456 (1641 duplicate) and Oxenstiernska samlingen E 657 (DECODE 7688; 1644) (not in the catalogue; contributed by Viktor Kvant, PR #2901)",
      "date": "3/13 Jun 1641; 6 May 1644",
      "landed": "21 Dec 2026",
@@ -2796,6 +2844,14 @@
    ],
    "rows": [
     {
+     "target": "**Leonhard von Eck (Augsburg) → Landgrave Philip of Hesse**, cipher letter, Hessisches Staatsarchiv Marburg, Best. 3 Nr. 1450 ff. 140r–140v (one piece of catalogue 563, narrowed, not removed; contributed by William L. L. Williams V, PRs #2804 and #3018; no DECODE record found)",
+     "date": "8 Dec 1532",
+     "landed": "21 Dec 2026",
+     "extent": "partial (274 of 290 words, 94.5%; read in part, open avenues)",
+     "result": "Read in part with the key sheet of 11 February 1532 in the same file, confirmed by the clear copy the Hessian chancery made. Bavaria's chancellor reports the Emperor's summons to Mantua, a French embassy that offered the money and *sol das gelt pringen*, the disappearance of the young prince of Württemberg and Bavaria's refusal to extend the League, and asks that nobody learn he wrote. Open: 16 marked words, mostly slips of the clerk; the rest of catalogue 563 was not worked.",
+     "where": "[`targets/eck1532/`](targets/eck1532/) · [write-up](https://cyphersolver.com/eck1532.html)"
+    },
+    {
      "target": "**Fortunato Maycotte (Iguala) → Álvaro Obregón**, cipher telegram No. 12, FAPECFT, Archivo Fernando Torreblanca, Fondo Álvaro Obregón, inv. 66(3), fols. 226–227 (UNM item 5845, PDF pp. 71–72) (catalogue 5521, class B, removed; catalogued as Maiocotte; contributed by Feng-Yi (Hamilton) Wang, PR #2807; not on DECODE)",
      "date": "24 Apr 1920",
      "landed": "19 Dec 2026",
@@ -4731,6 +4787,14 @@
    ],
    "rows": [
     {
+     "target": "**Antonio Ronquillo (Rome) → Diego de Saavedra Fajardo (Münster)**, letter partly in the royal cipher K1, AHNOB FRIAS,C.28,D.1, PARES 3964726 frames 201–202 (catalogue 6184, removed; contributed by impossiblebearclaw, PR #2981; no DECODE record found)",
+     "date": "15 Nov 1645",
+     "landed": "21 Dec 2026",
+     "extent": "partial (115 of 123 cipher words, 93.5%; read in part, open avenues)",
+     "result": "Read after matching with the royal cipher K1 rebuilt by Brice Dudout, extended by impossiblebearclaw from decipherments of the time in the same volume. Trauttmansdorff will be of no use to the King, the Turk is arming, all Italy will be in confusion and *Franceses no perderan la ocasion*; the Pope's resolve against the Barberini weakens for fear of France. The pre-registered test of the early key missed its bar. Open: code 109, places under bleed-through, and two signs to be confirmed on the scan.",
+     "where": "[`targets/ronquillo1645/`](targets/ronquillo1645/) · [write-up](https://cyphersolver.com/ronquillo1645.html)"
+    },
+    {
      "target": "**Eliezer ben Samuel (very probably), dated cipher notes in a Hebrew miscellany**, Universitätsbibliothek J. C. Senckenberg, Frankfurt am Main, Ms. hebr. oct. 256, f. 55r, with the cipher table on f. 54v (catalogue item 3700, class B, removed; contributed by William L. L. Williams V, PR #2715; not on DECODE)",
      "date": "6 Feb 1560 – 21 Oct 1563",
      "landed": "21 Dec 2026",
@@ -5641,6 +5705,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Denis de La Haye-Vantelet (Constantinople) → Louis XIV and Jean-Baptiste Colbert**, four letters with passages in the Colbert–De la Haye numerical nomenclator, BnF Mélanges de Colbert 134bis fols. 694v–709r and 138 fols. 438r, 441r–442r (not a catalogue entry; contributed by William L. L. Williams V, PRs #2839 and #2885; no DECODE record found)",
+     "date": "23 Dec 1665 – 11 June 1666",
+     "landed": "21 Dec 2026",
+     "extent": "partial (1820 of 2268 cipher words, 80.2%; read in part, open avenues)",
+     "result": "Read in part with Satoshi Tomokiyo's chart of the Colbert–De la Haye cipher, seven values from a clerk's glosses of 1667 and 21 values recovered from context (bracketed, not counted). Genoa has obtained Capitulations; the Grand Vizier received the ambassador on 15 December 1665 without rising; a written protest was read to the Porte; the Turks ask for French ships; in May 1666 the Vizier is sent to take Candia *ou per[d]re sa teste*. Open: code 54, an officer of the Porte; about twenty rarer codes; 47 signs cut at the binding.",
+     "where": "[`targets/delahaye1665/`](targets/delahaye1665/) · [write-up](https://cyphersolver.com/delahaye1665.html)"
+    },
     {
      "target": "**Roberto Acciaiuoli (Amiens) → Niccolò Capponi**, letter mostly in a syllabic cipher, Florence, BNCF Ginori Conti 29.79, cc. 1r–2v (catalogue 11296, class C, removed; contributed by Brice Dudout, PR #2791, KubaFracek, PR #2994, and Daniel Bourdeau, PR #3002; not on DECODE)",
      "date": "10 Sept 1513",
@@ -7184,6 +7256,70 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**P. (anonymous advertiser) → an unnamed correspondent**, personal notice, Le Figaro, Paris, 14 Oct 1899, Müller crops (catalogue item 7227; key and reading by Reinhard (aureleindicia) and Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2957)",
+     "date": "14 Oct 1899",
+     "landed": "21 Dec 2026",
+     "extent": "partial (3 of 13 cipher words, 23.1%)",
+     "result": "**Read from existing decipherment**: a Caesar shift of five letters back, read by Reinhard with reservations (29 Nov 2026) and by Navarro Leiva (6 Dec 2026). *[T']aim[e], env[oie] suit[e] ...* 33 of 34 letters are the key's output. Open: ten abbreviated words, expanded in brackets; *ce tai* is uncertain. Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1899oct14/`](targets/figaro1899oct14/)"
+    },
+    {
+     "target": "**Anonymous advertiser → an unnamed correspondent**, personal notice without a heading, Le Figaro, Paris, 11 May 1898, Müller crops (catalogue item 6137; key and reading by Reinhard (aureleindicia) and Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2957)",
+     "date": "11 May 1898",
+     "landed": "21 Dec 2026",
+     "extent": "partial (4 of 13 cipher words, 30.8%)",
+     "result": "**Read from existing decipherment**: a Caesar shift of one letter back, published with readings by Reinhard and Navarro Leiva. *Fig[aro] n[e] m'emp[êche] p[as] dir[e] q[ue] je dés[ire] jouir d[an]s t[es] bras.* All 30 letters decode. Open: nine abbreviated words, expanded in brackets, and the closing *T. a. l.* Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1898may11/`](targets/figaro1898may11/)"
+    },
+    {
+     "target": "**A. F. (anonymous advertiser) → an unnamed correspondent**, personal notice, Le Figaro, Paris, 11 Jul 1895, Müller crops (catalogue item 6178; key and reading by Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2957)",
+     "date": "11 Jul 1895",
+     "landed": "21 Dec 2026",
+     "extent": "partial (3 of 11 cipher words, 27.3%)",
+     "result": "**Read from existing decipherment**: a Caesar shift of one letter, published with the reading by Navarro Leiva. *[Lettre] m[e] rend f[olle] de [joie] ...* 27 of 32 letters are the key's output. Open: eight words, abbreviated in print and expanded in brackets. Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1895jul11/`](targets/figaro1895jul11/)"
+    },
+    {
+     "target": "**Anonymous advertiser → Mimi**, personal notice, Le Figaro, Paris, 10 Jun 1893, Müller crops (catalogue item 7216; key and reading by Reinhard (aureleindicia) and Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2959)",
+     "date": "10 Jun 1893",
+     "landed": "21 Dec 2026",
+     "extent": "partial (3 of 13 cipher words whole and sure, 23.1%)",
+     "result": "**Read from existing decipherment**: a Caesar shift (each cipher letter moved nine places on), read by Reinhard with reservations (29 Nov 2026) and published by Navarro Leiva (13 Dec 2026). *Te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit.* All 32 letters decode; eight words are clipped and filled in brackets. Open: *pl. lev.* Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1893jun10/`](targets/figaro1893jun10/)"
+    },
+    {
+     "target": "**Anonymous advertiser (heading 5) → Berthe**, three personal notices, Le Figaro, Paris, 1 Jun – 24 Dec 1882, Müller crops (catalogue items 8296, 8297, 8300; key and readings by Reinhard (aureleindicia) and Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2969; the same key and readings sent independently by Lance Skarada, issue #2949)",
+     "date": "1 Jun – 24 Dec 1882",
+     "landed": "21 Dec 2026",
+     "extent": "partial (32 of 34 cipher words, 94.1%; read under the short-text rule, applied to each notice)",
+     "result": "**Read from existing decipherment**: a letter-for-letter substitution, published by Reinhard (29 Nov 2026) and Navarro Leiva (7 Dec 2026). *Aime-moi un peu, je t'aime et désire tant te baiser.* (1 Jul 1882). Lance Skarada recovered the same key and readings independently on 21 Dec 2026 (confirmation). Open: *[faites]* (printed jlbqhd) and *[follement]*, whose last letter is not printed. Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1882berthe/`](targets/figaro1882berthe/)"
+    },
+    {
+     "target": "**Anonymous advertiser (M. D. G. / G. D. M.) → an unnamed correspondent**, four personal notices, Le Figaro, Paris, 7 Jul 1878 – 10 May 1879, Müller crops (catalogue items 5710, 5711, 5713, 5834; key and readings by Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2938)",
+     "date": "7 Jul 1878 – 10 May 1879",
+     "landed": "21 Dec 2026",
+     "extent": "partial (36 of 40 cipher words, 90.0%)",
+     "result": "**Read from existing decipherment**: Navarro Leiva's number table (1 to 9 and seven multiples of ten, one letter each). *Merci petite Rose chérie, navré de te savoir m[a]lade, n'espère plus te voir ici.* (9 Nov 1878). Open: *[cruelle]* or *Quelle* in 5711, and three words of 5834, one of them (*ursane*) not understood. Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1878mdg/`](targets/figaro1878mdg/)"
+    },
+    {
+     "target": "**Anonymous advertiser (L. R. G. / L. G. R.) → an unnamed correspondent**, eleven personal notices, Le Figaro, Paris, 8 Aug 1879 – 22 Jul 1882, Müller crops (catalogue items 5845, 5849, 5851, 5853, 5856, 5862, 5863, 5566, 5740, 5741, 5742; key and readings by Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2934)",
+     "date": "8 Aug 1879 – 22 Jul 1882",
+     "landed": "21 Dec 2026",
+     "extent": "partial (142 of 155 cipher words, 91.6%)",
+     "result": "**Read from existing decipherment**: Navarro Leiva's letter-and-digit table, published with the readings on 6 Dec 2026. *Mal compris, Georges est avec moi, je m'ennuie beaucoup, vais pas très bien, t'embrasse avec amour.* (16 Aug 1879). One sign is corrected against the print: the third sign of 5849 is the letter l (*mal compris*), where Navarro Leiva has the digit 1 (*m'as-tu compris ?*). Open: 13 words with printer's slips, writer's habits or cut endings (5740 and 5863 in part). Replayed on transcriptions checked against the Gallica crops; no write-up (nothing added beyond the check and the one sign).",
+     "where": "[`targets/figaro1879lrg/`](targets/figaro1879lrg/)"
+    },
+    {
+     "target": "**Blas Escontría (San Luis Potosí) → General Bernardo Reyes, Minister of War**, cipher telegram, CEHM-Carso, Fondo DLI, DLI.34.6727.1, with the contemporary typed decipherment DLI.34.6728.1 (catalogue item 11347, class C, removed; contributed by William L. L. Williams V, PR #3012; earlier transcription by Feng-Yi (Hamilton) Wang, PR #2588; not on DECODE)",
+     "date": "28 Jan 1902",
+     "landed": "21 Dec 2026",
+     "extent": "partial (24 of 27 cipher words, 88.9%)",
+     "result": "**Read from existing decipherment**: the archive lists the telegram as untranslated, but the typed clear copy is the next item in the file. The 174 numbers were transcribed and frozen before it was opened; aligned with it they give 43 letter numbers in neighbouring runs (1-64) and 89 = Sr. Presidente, with no contradiction. The district judge knows of no printing press or newspaper; the public prosecutor is ready to help, and both should be urged on. Open: two slips on the form (mos[t]rarle, Distr[i]to) and one number that cannot be told on the scan (57 or 51, [d]ispuesto); the clear copy has all three words. The table does not fit catalogue 11290, 11345 or 11346.",
+     "where": "[`targets/escontria1902/`](targets/escontria1902/) · [write-up](https://cyphersolver.com/escontria1902.html)"
+    },
     {
      "target": "**Heinrich III of Nassau-Breda (Valladolid; Toledo) → Wilhelm of Nassau-Dillenburg**, two letters with passages in one sign cipher, Hessisches Hauptstaatsarchiv Wiesbaden, Abt. 170 III Nr. 29 (fols. 19r–19v, 28, 30r; glossed sheet images 024–025; fair copy fols. 22–26, 29) and Nr. 30 (ff. 126v–127v, 130r–130v; clear copy ff. 128r–129r) (catalogue 561, C, removed, and lead 2026; contributed by William L. L. Williams V, PRs #2795 and #2817; not on DECODE)",
      "date": "20 March 1523 and 28 October 1525",
