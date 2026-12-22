@@ -1,10 +1,29 @@
-# CR_E379G_14 (DECODE record 5050, Uppsala UB E 379 G, The Hague, March 1625 (two letters, one dated 5 March n.st.)): every number run, with the clear words around it ([run] marks its place)
-# image page | run | numbers ("?" = digit or number not legible or cut by the photograph) | clear context
-P1 | 01 | 19,10,14,46,13,23,15,20,48,26,9 | cursor missus est in Tusciam [run] cum mandatis
-P1 | 02 | 1,29,8,21,53,28,35,74 | Dn. [run] nondum a Ptolomaeo rediit
-P2 | 03 | 38,32,69,15,83,47 | ut procedat hoc loco ille [con|run] cui dies dicta fuit 20/30 Aprilis
-P4 | 04 | 47,11,20,10,7?,21,82 | adveniente Dn. [run]. Interim haec pauca
-P6 | 05 | 5,19,8,53,21,30 | scripsisse ex [run]
-P6 | 06 | 1,20,68,28,10,33,23,9 | [run] a se cum Ptolomaeo
-P6 | 07 | 60,29,113,33,51,40,81 | exspectanda nobis est [run] [relatio]
-P6 | 08 | 31,19,?4,15,13,26,46,41,48,38,47 | Misit [run] ex Tuscia ad Menelaum
+# CR_E379G_14 (DECODE record 5050, Uppsala UB E 379 G, The Hague, 5 March n.s. and 4/14 March 1625 (two letters)): every number run, in the order of the letter.
+# image page | run | numbers on the copy ("?" = lost or not legible on the photograph; "~" after a number = its shape does not decide, see runs.tsv; "-" = page not fetched) | numbers in Schybergson 1881 (page:line) | numbers used | clear words around ([run] marks the place)
+P1 | 01 | 19,10,14,46,13,23,15,20,48,26,9 | 19,10,14,46,13,23,15,20,48,26,9 (162:12) | 19,10,14,46,13,23,15,20,48,26,9 | cursor missus est in Tusciam [run] cum mandatis
+P1 | 02 | 1,29,8,21,53,28,35,74 | 1,29,8,21,53,28,35,74 (162:16) | 1,29,8,21,53,28,35,74 | Dn. [run] nondum a Ptolomaeo rediit
+P2 | 03 | 2,?,?,38,32,69,15,83,47 | 2,22,51,38,32,69,15,83,47 (163:8) | 2,22,51,38,32,69,15,83,47 | ut procedat hoc loco ille [con|run] cui dies dicta fuit 20/30 Aprilis
+P6 | 05 | 5,19,8,53,21,30 | 5,19,8,53,21,30 (164:6) | 5,19,8,53,21,30 | scripsisse ex [run]
+P6 | 06 | 1,20,68,28,10,33,23,9 | 1,20,68,28,10,33,23,9 (164:6) | 1,20,68,28,10,33,23,9 | [run] a se cum Ptolomaeo
+P6 | 07 | 60,29,113,33,51,40,81 | 60,29,113,33,51,40,81 (164:14) | 60,29,113,33,51,40,81 | exspectanda nobis est [run] [relatio]
+P6 | 08 | 31,19,14,15,13,26,46,41,48,38,47 | 31,19,14,15,13,26,46,41,48,38,47 (164:16) | 31,19,14,15,13,26,46,41,48,38,47 | Misit [run] ex Tuscia ad Menelaum
+P- | XVII.4 | - | 12,23,19,15,26,22,13,11,81,3,33,46,83,52,9,21,8,53,28,31 (165:1) | 12,23,19,15,26,22,13,11,81,3,33,46,83,52,9,21,8,53,28,31 | us ab Ulysse (rege Daniae) attulit velle hunc [run] et mille 80. 12. 86. 41. 75. 83. 69. (eq
+P- | XVII.5 | - | 80,12,86,41,75,83,69 (165:2) | 80,12,86,41,75,83,69 | 53. 28. 31. (quatuor peditum millia) et mille [run] sustentare, si Ucalegon (rex Angliae) 47
+P- | XVII.6 | - | 47,32,77,9,33,68,113,21 (165:4) | 47,32,77,9,33,68,113,21 | quitum) sustentare, si Ucalegon (rex Angliae) [run] illorum, et totidem horum, cum reliquo a
+P- | XVII.7 | - | 50,48,21,51,59,28,71,33,60,23,14 (165:6) | 50,48,21,51,59,28,71,33,60,23,14 | ratu bellico in se suscipere vellet: tum se a [run] Hispaniae (Germaniae) impetraturum, ut t
+P- | XVII.8 | - | 10,38,52,32,48,38,14 (165:8) | 10,38,52,32,48,38,14 | um, ut tantum et ipsi praestarent, quo possit [run] confici 83. 81. 5. 21. 51. 15. 50. 59. 5
+P- | XVII.9 | - | 83,81,5,21,51,15,50,59,58,88,46,26,52 (165:9) | 83,81,5,21,51,15,50,59,58,88,46,26,52 | ossit 10.38.52.32.48.38.14. (numerus) confici [run] et 5000 41. 49. 35. 21. 15. 26. 9. (equi
+P- | XVII.10 | - | 41,49,35,21,15,26,9 (165:10) | 41,49,35,21,15,26,9 | 46. 26. 52. (viginti millia peditum) et 5000 [run] . Et quidem Ulyssem (Regem Daniae) velle
+P- | XVII.11 | - | 3,26,62,29,48,32 (165:11) | 3,26,62,29,48,32 | . Et quidem Ulyssem (Regem Daniae) velle hunc [run] nec 11. 19. 59. 41. 52. (pacem) facere s
+P- | XVII.12 | - | 11,19,59,41,52 (165:12) | 11,19,59,41,52 | elle hunc 3. 26. 62. 29. 48. 32. (ducere) nec [run] facere sine 2. 22. 70. 4. 27. 20. 3. 29.
+P- | XVII.13 | - | 2,22,70,4,27,20,3,29,13,42,15,34,48,86,112,62,22,70,74,80,10,14,26 (165:12) | 2,22,70,4,27,20,3,29,13,42,15,34,48,86,112,62,22,70,74,80,10,14,26 | ) nec 11. 19. 59. 41. 52. (pacem) facere sine [run] . Addita fuerunt et alia quaedam special
+P- | XVII.14 | - | 39,60,8,19,15,30 (165:17) | 39,60,8,19,15,30 | non minus, quam quae a Gedeone (rege Sueciae) [run] fuerunt, approbavit, remisitque ilico nu
+P- | XVII.15 | - | 14,50,92,111,74,21,39 (165:20) | 14,50,92,111,74,21,39 | et, ut nobis hic narravit, simul egit cum Dn. [run] ut cuncta in hanc rem acta statim referr
+P- | XVII.16 | - | 50,31,17,28,10,15,29,108 (165:26) | 50,31,17,28,10,15,29,108 | or esse vult, ut certa constansque semper sit [run] Gedeonem (regem Sueciae) et Ulyssem (reg
+P- | XVII.17 | - | 59,82,10,95,32,51,15,23,45 (165:28) | 59,82,10,95,32,51,15,23,45 | gem Sueciae) et Ulyssem (regem Daniae), et ut [run] ille, de quo saepius iam monui, certo pr
+P- | XVII.18 | - | 57,82,41,58,26,14,80,10,89,48,20 (165:30) | 57,82,41,58,26,14,80,10,89,48,20 | iam monui, certo procedat, in quo cuncti, qui [run] cupiunt, suos hic habeant, qui cuncta tr
+P- | XVII.19 | - | 13,20,5,26,52,59,27,10,62,35,48,14,38 (166:6) | 13,20,5,26,52,59,27,10,62,35,48,14,38 | quorum fides nobis perspecta est, qui in hoc [run] ita censent, ut et Gedeon (rex Sueciae)
+P- | XVII.20 | - | 32,44,41,73,119,21,46,38,52 (166:9) | 32,44,41,73,119,21,46,38,52 | sses (rex Daniae) seorsim, quisque peculiarem [run] habeant, utque unicuique et Menelaus (re
+P- | XVII.21 | - | 11,48,28,70,59,33,11,20,47 (166:11) | 11,48,28,70,59,33,11,20,47 | enelaus (rex Angliae) et Ungariae (Germaniae) [run] aequaliter contribuant, et simul Veneti
+P- | XVII.22 | - | 48,32,65,83,69 (166:15) | 48,32,65,83,69 | tatuit, non sine Dei providentia et ductu tot [run] corda trahi ad commune desiderium restit
+P4 | 04 | 47,11,20,10,74,21,82 | 47,11,20,10,74,21,82 (167:6) | 47,11,20,10,74,21,82 | adveniente Dn. [run]. Interim haec pauca

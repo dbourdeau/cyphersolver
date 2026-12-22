@@ -1,36 +1,38 @@
-# R5058 (The Hague, 10/20 April 1625, and the opening of 15/25 April): the enciphered words read in their sentences
+# R5058: Ludwig Camerarius to Axel Oxenstierna, The Hague, 10/20 April 1625, with the opening of the letter of 15/25 April
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 16; strict (decode = reading): 6; read with corrections or gaps: 10; not read: 0.
+Runs of numbers: 16. Given by the key: 12, namely 10 on the copy's own numbers (no mark) and 2 with lost numbers taken from the print (⁺). Words taken from the print: 4 (°). Open: 0.
 
-- P2 run 01: -ceptum fuisse. Sed {evangelicorum~} in Antonia magna habenda est  
-  English: of the Protestants
-- P2 run 02: Verum ... cum nondum huc venerit [line break] {Salvius~} Varro et Mansuetus urgent  
-  English: Salvius
-- P2 run 03: quid de futuro ... mox {conventu} Sc. Africanus  
-  English: assembly (abl.)
-- P2 run 04: Nam si nulla ad eum [line break] {mandata} dederit, verendum est  
-  English: instructions
-- P2 run 05: et ni-hil {sincere~} agatur. Sed certus  
-  English: sincerely
-- P2 run 06: semper in promptu sunt. De {Pomeraniae~} Ducem non dubito  
-  English: of Pomerania
-- P3 run 07: accesserit. Scripsit proculdubio D. {Salvius} quid in 47,19,...  
-  English: Salvius
-- P3 run 08: 14. quid in {Saxonia~} concernum(?) ... sum sit. Nobis de re ipsa  
-  English: Saxony
-- P3 run 09: Nobis de re ipsa nondum satis liquet. {Landgravii Mauritii~} -ue agit, ut Gedeon (right page)  
-  English: of Landgrave Maurice
-- P3 run 10: nullam sui rationem ha-bitam, et quid {Tillius} obtinuerit  
-  English: Tilly
-- P3 run 11: obtinuerit ... ab eius {filio} ex adiuncta charta  
-  English: son (dat./abl.)
-- P3 run 12: Inter alia, nos veremur ... ne {Anstruterus~} in Cypro Germ-...  
-  English: Anstruther
-- P3 run 13: primus sit, qui ... hoc novo {rege} adscribatur  
-  English: king (abl.)
-- P3 run 14: adscribatur ... -us {ordini~} Legatus Venetorum  
-  English: to the order / States
-- P4 run 15: Domine, Misit ad Varronem Dn. {Spensi[us]~} Scipionis Africani ad se 13 Martij scriptam  
-  English: Spens
-- P5 run 16: [P.S.] Dn. {[Be]lin[ius]~} liberatus a febri  
-  English: Bellin
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5058.md.
+
+## Letter of 10/20 April 1625 (Schybergson no. XXIV, pp. 197-202)
+
+S. P. Illustris ac Generose Domine. Etsi ante paucos dies cum ordinario tabellario perscripsi fere omnia, quae tum mihi comperta, piaculum tamen duxi, Generosum Virum, Dn. Spensium, Equitem, sine meis dimittere. Venerunt etiam interea in manus meas ex Polonia, quae his adiunxi. Non dubito iam in Sueciam ista quoque pervenisse; mittere tamen volui, ac debui. In litteris cuiusdam Pontificii Warsaviae scriptis inerat, exitum horum Comitiorum inter iram et indignationem tam Regis, quam Procerum, talem fuisse, ut horum memoriam in aeternum aboleri expediat. Addita erant haec verba in fine: Sed meliores hic pro Gustavo, quam Regis partibus iamdiu procuratores habemus. Reliqua erant privata et nullius pretii, ideoque describenda non curavi. Ceterum ex Fabii (Radzivilii) nuper a me sub fidei cautela communicatis litteris Gedeonis (Regis Sueciae) prudentia statuet, quid sit e reip. et Regni sui utilitate, et Josephus (Camerarius) operam dabit, ut Ottonis (Radzivilii) utamur ope et consiliis in posterum quoque. Si quid unquam Ulysses (Rex Daniae) tentavit in Antonia (Polonia), spero illum iam spe sua deceptum fuisse. Sed ⟦evangelicorum⟧⁺ in Antonia (Polonia) magna habenda est ratio, qui nunc quoque sub iugo gemunt, et meliora tempora, atque adeo Gedeonem (regem Sueciae) aliquem exspectant.
+
+Maximi mihi momenti res videtur, non posse amplius sine Comitiorum consensu Severum (Caesarem) ex Antonia (Polonia) milites educere, in quorum collectione ille semper potissimam spem collocavit. Certe illorum metu etiam ipsum Ptolomaeum (Regem Galliae) a nostris partibus divertere studuerunt. Verum ad nostras res ut iam redeam, cum nondum huc venerit D. ⟦Salvius⟧ Varro (Rutgersius) et Mansuetus (Camerarius) valde sunt solliciti, quid de futuro hic mox ⟦conventu⟧ Sc. Africanus (Rex Sueciae) decreverit. Nam si nulla ad eum ⟦mandata⟧ dederit, verendum est, ne iterum Ulysses (Rex Daniae) maiorem sibi reip. curam attribuat, quamvis in speciem ab ipso forte cuncta, et nihil ⟦sincere⟧° agatur. Sed certus sum, Gedeonem (Regem Sueciae) omnem eius astutiam singulari sua prudentia et heroica magnanimitate superaturum esse. Hoc unum dolendum, quod temporis pretiosissima pars elabitur, si per tantos anfractus missionibus ultro citroque in tanto locorum intervallo res illae tanti momenti peragendae sunt.
+
+Utinam Sc. Africanus (Rex Sueciae) ex una, ex altera Alexander (Bethlen Gabor) mox versus Sueciam (Bohemiam) aut Sicambriam (Silesiam) saltem mediocres copias adducere possent, certe multa millia statim ad illos confluerent. Nervum vero reperirent in illis locis paratum ac sufficientem ad diuturnum bellum. Julius Vindex (Caesar) non posset exercitum X millium illis opponere, nec huic Alcimus (Rex Hispaniae) tot locis distractus vel unam centuriam in auxilium transmittere. Areopagitae (Ordines Belgici) hoc unice agent ut Gedeon (Rex Sueciae) aequales cum Lentulo (rege Daniae) copias habeat, nec de mediis adeo difficilis erit expeditio, sed tempus tamen inter deliberandum frustra elabitur, nec occasiones adeo praeclarae semper in promptu sunt. De ⟦Pomeraniae⟧ Duce non dubito, quin ad Gedeonis (Regis Sueciae) partes libenter, accessurus sit, cum ab Ulysse (rege Daniae) non parum alienus sit, et hoc pacto etiam contra Sostenem (Regem Poloniae) se tueri posset. Idem optaret procul dubio Andreas (elector Brandeburg.) in occulto, sed palam metu Primislai (regis Poloniae) se coniungere non auderet. Ex qua causa etiam fieri potest, ut iam Lentuli (Regis Daniae) consiliis accesserit.
+
+Scripsit procul dubio D. ⟦Salvius⟧ quid in ⟦Saxonia⟧° conclusum sit. Nobis de re ipsa nondum satis liquet. ⟦Landgravius Mauricius⟧° conqueritur, nullam sui rationem habitam, et quid ⟦Tillius⟧ obtinuerit ab eius ⟦filio⟧ ex adiuncta charta apparet. Si talia eo tendunt ut securi reddantur hostes, bene esset, sed terrent me vestigia. Vereor ne Ulysses (Rex Daniae) in novum nos labyrinthum coniiciat, fallacium tractationum. Si vero serio agit, facile etiam temeritate peccare posset. Quod si cladem acciperet, quod Deus avertat, unde illud damnum, et a quo resarciri posset? Profecto si Reip. restitutionem ex animo sibi propositam habet, optare et promovere modis omnibus debet, ut simul etiam Sc. Africanus (Rex Sueciae) alibi progrediatur. Si aut invidet eius gloriae, aut privatis desideriis indulget, non iuvabit nos, sed funditus perdet sine ulteriori spe resurgendi. Sed dies cuncta patefaciet; interim nos agamus officium.
+
+Cetera Dn. Spensius referet. Inter alia, nos vereri ne ⟦Amstruterus⟧° in Cypro (Anglia) Germanici (Principis Walliae) animum nimis Lentulo (Regi Daniae) devinciat, iniecta etiam hac tragula, ac si Gedeon (Rex Sueciae) Menelaum (Regem Daniae) praecedere cupiat. Ille scrupulus sine mora in Cicilia (Anglia) eximendus erit. Novi enim Drusum (Principem Walliae) singulari affectu ferri in Sc. Africanum (Regem Sueciae), et Josephus (Camerarius) hoc agit, ut Gedeon (Rex Sueciae) primus sit, qui ab hoc novo ⟦rege⟧ adscribatur suo ⟦ordini⟧. Legatus Venetorum (Ordin. Belg.) mox ibit ad Lentulum (regem Daniae) inde etiam in Biscaiam (Sueciam). Tali rerum statu ubique locorum res sunt, ut non nisi Gedeonis (regis Sueciae) fortitudine et singulari ac inopinata expeditione restitui possint. Nam de illo nullus in animis hominum conflictus inter spem et metum, qualis in plurimis se exserit de Ulysse (Rege Daniae). Sed ne nimium tamen eiusmodi affectibus tribuamus, precemur Deum, ut tantorum Regum corda ita dirigat, ut promoveatur eius immensa gloria et salus afflictae ecclesiae. De his igitur hactenus.
+
+Principis Auraici valetudo fere desperata est. De liberatione Bredae incerta spes. Sed valida est manus Domini. Equites Hispani ad seditionem proni promissa stipendiorum solutione intra X dies facienda utcunque retenti sunt in officio. Ex Gallia privatorum litteris confirmatur, transactum cum Subizio, et hunc classem suam coniuncturum cum Sabaudi navibus in mari Mediterraneo. In Italia fervet bellum, et Genuam iam obsessam ferunt. Certiora de his hodie vel cras habebimus. Gallos ex Metensi agro in Lucenburgensem irruisse nunciatur, et in Picardia magnae quoque ad fines Belgii copiae in promptu sunt. Galliae Rex magno ubique conatu Hispanicam potentiam infringere satagit. Mari quoque contra illam magni apparatus fiunt. Si cum Anglis et Batavis Suecorum et Daniae Reges iam suas classes coniungerent et variis locis adorirentur Hispaniae Regem, facile hunc ex cunctis Regnis eiecturi essent. Sed fatales sunt Imperiorum periodi, et Deus iustus vindex tyrannidis non semper indulgebit nimiae cupiditati et insolentiae hostium. Eius misericordiae Sereniss. Regem nostrum, et Ill. Gen:tem Tuam commendans, in eius clementia, et tua gratia unice acquiescor. Hagae Comitis 10/20 Aprilis anno 1625.
+
+P. S. Dn. ⟦Belin⟧ liberatus a febri diutius tamen hic subsistet, accepturus ab Aurelio (electore Brandeb.) mandata ad conventum 20/30 Aprilis hic celebrandum. Jubae (Mansfeldii) copiae admodum diminutae sunt, et ex illis, quas ex Cypro (Anglia) adduxit, vix 3 millia supersunt. Eius tota militia in fumum tandem abibit. Nec aliter fieri potest, cum nec verae gloriae, nec salutis pub. scopum habeat, sed ut aliena pecunia diu magnus esse queat. Spero tandem hunc Siciliae (Angliae) Regem Gedeoni (Regi Sueciae) potius daturus cum bono reip. quod hactenus datum Jubae (Mansfeldio) fuit sine ullo fructu.
+
+Nunc Venetus Legatus mihi nunciare iussit, Sabaudum et Ledigerium occupato Rossiglione oppido tantum tribus a Genua milliaribus abesse cum exercitu. Litteras interceperant. Feriae ducem Mediolano misisse 4,000 mill. peditum et mille equites Genuam. Alios 500 selectos ad Castellum quoddam occupandum. Praevenit hos Crequus, Gener Diguerii, et omnes trucidavit in itinere. Occupato illo Castello reperta in eo sunt 70:m nummorum, quos Hispani regales vocant. Dux Guisius duas naves Barcellona Genuam tendentes intercepit, in quibus fuerunt 81 cistae, in unaquaque illarum 2,300 Regalium nummorum. Sic bellum in Italia terra marique geretur, et praeclara haec eius sunt initia.
+
+## Letter of 15/25 April 1625, opening (it follows on the photographs of R5058) (Schybergson no. XXV, pp. 203-208)
+
+S. P. Illustris ac Generose Domine. Misit ad Varronem (Rutgersium) Dn. ⟦Spensius⟧⁺ Scipionis Africani (Regis Sueciae) ad se 13 Martii scriptam Epistolam, eamque mecum communicari voluit. Illa ut gravissime et prudentissime negotii maxime ardui cunctas circumstantias accurate examinat, ita Josephum (Camerarium) aliqua ex parte sollicitum reddidit. Nondum de re ipsa cum Gellio (Rutgersio) conferre Mansuetus (Camerarius) potuit, sed hoc faciet quamprimum ei hunc videre licebit. Interim cum tabellarius ordinarius hinc discessurus esset, voluit paucis saltem suas cogitationes exprimere, donec maturiore deliberatione cum Varrone (Rutgersio) habita aliquid statuatur certius ac firmius. Submisse autem sibi veniam dari petit, si forte ex imprudentia peccaverit, aut si ex nimio desiderio tam diu speratae liberationis plus exoptaverit, quam forte praestari possit. In hoc autem fundamento acquiescit, quod exacte novit, Gedeonem (regem Sueciae) tam magno ac heroico animo esse, ut cunctas suas vires atque adeo se ipsum pro rep. ac communi salute semper devoverit.
+

@@ -1,170 +1,81 @@
 # key replay (docs/_replay.py): every word where the reading is not the key output
 line	cipher	key_output	reading	class
-R5048_01	120?8211028239	be{?8}inium	Be # inium	unread
-R5048_02	?5?1415482646291333	{?}{5?}struteri	# struteri	unread
-R5048_03	2225??70753852	co{5?}{?}ntum	co # ntum	unread
-R5048_05	?42596325241	{?}acheme	# ach[i]m[i]	unread
-R5048_06	3384859	durc	#	unread
+R5048_03	22251357270753852	conuqntum	conv[e]ntum	marked
+R5048_06	427413384859	foedurc	foed[e]r[e]	marked
+R5048_05	332742596325241	ioacheme	Joach[i]m[i]	marked
 R5050_02	12982153283574	belilius	Beli[n]ius	marked
-R5050_03	383269158347	uemtus	[con]ue[n]tus	marked
-R5050_04	471120107?2182	spen{7?}io	Spen # io	unread
-R5050_08	3119?41513264641483847	aa{?4}truterus	A[n] # truterus	unread
+R5050_03	22251383269158347	conuemtus	conve[n]tus	marked
+R5050_08	3119141513264641483847	aastruterus	A[n]struterus	marked
+R5050_XVII.4	1223191526221311813334683529218532831	quatuorpiditummillia	quatuorp[e]ditummillia	marked
+R5050_XVII.5	80128641758369	equetum	equ[i]tum	marked
+R5050_XVII.6	4732779336811321	sexmilli	sexmilli[a]	marked
+R5050_XVII.9	8381521511550595888462652	uigintpcditum	vigint[i]p[e]ditum	marked
+R5050_XVII.17	598210953251152345	conuentuv	conventu[s]	marked
+R5050_XVII.18	5782415826148010894820	foedusenere	foedus #	unread
 R5052_01	120821532314	belilus	Beli[n]us	marked
-R5052_02	471129107428?	spensi{?}	Spensi #	unread
-R5052_03	6068335?4027	bli{5?}io	B[e]li # io	unread
+R5052_03	606833514027	blinio	B[e]linio	marked
 R5052_04	7350817074	rpins	[S]p[e]ns	marked
-R5052_05	107191734709?	saxon{9?}	Saxon #	unread
+R5052_05	107191734708930	saxonea	Saxon[i]a	marked
 R5052_07	1320568114	regis	reg[e]s	marked
-R5052_08	29443248??815269	exer{?}{?8}tum	exer # tum	unread
-R5052_09	?735279	{?}rma	# rma	unread
-R5052_10	?344133847	{?}oedus	# oedus	unread
-R5052_11	?109077	{?}nax	#	unread
-R5052_12	55837476101	husve	h[o]s[t]e	marked
-R5052_13	5027673482274	pokolos	Po[l]o[n]os	marked
+R5052_12	55837475101	huste	h[o]ste	marked
+R5052_13	5027673482274	pokolos	#	unread
 R5052_16	693948198233309	moraoiam	Mora[v]iam	marked
-R5052_19	4289?75112	fim{?}tm	#	unread
-R5052_21	1093013466286227	qarthico	[B]a[l]thico	marked
-R5052_22	553514215?3569	husi{5?}um	#	unread
-R5052_24	?172251403020	{?}xoniae	# xoniae	unread
-R5053_03	642803?6?22101941880?2	hae{3?}{6?}onaele{?2}	#	unread
-R5053_04	13201193?	rec{3?}	#	unread
-R5053_05	71294819602915	perabet	#	unread
-R5053_06	5730931?	fama{?}	#	unread
-R5053_08	8793247411319?	laesera{?}	laesera #	unread
-R5053_09	6479868804?	falle{4?}	falle #	unread
-R5053_11	301132832103?	alien{3?}	alien #	unread
-R5053_13	191124746138315207327	amstrutero	A[n]strutero	marked
+R5052_19	112291395112	pomrum	po[rt]um	marked
+R5052_XIX.24	313587998056901186668915917019	aulamegapuhetana	aulaMegap[oli]tana	marked
 R5053_18	2225147482811153327514074	consriptionis	cons[c]riptionis	marked
 R5053_21	10719173551213032	saxuniae	Sax[o]niae	marked
 R5053_25	106416711440389	tekkium	T[ill]ium	marked
-R5053_26	14794482108?7980	saxon{8?}ae	Saxon # a[m]	unread
+R5053_26	1479448210887980	saxoniae	Saxonia[m]	marked
 R5053_28	47905787102191	safonia	Sa[x]onia	marked
-R5053_29	199141513954629482314	amstruterus	A[n]struterus	marked
 R5053_31	572732583573	foedur	foedu[s]	marked
-R5053_32	1?9391038415115269	{1?9}onuentum	# onventum	unread
-R5053_36	630526023195269	hambuagum	Hambu[r]gum	marked
-R5053_37	1332112360	repub	repub[lica]	marked
 R5053_38	26295130483341701481	uenariensi	V[i]nariensi	marked
-R5055_05	?89171192340758139511019	{?}expeditionem	# expeditionem	unread
-R5055_10	?13263547	{?}ruus	#	unread
-R5055_11	26463213	uter	uter[que]	marked
+R5053_03	6428039622210144188042	haeoconselea	hae[c]cons[i]l[i]a	marked
+R5053_05	71294819602915	perabet	perab[i]t	marked
 R5055_16	609288150883814	belipius	Beli[n]ius	marked
-R5055_18	6227704?42058291379462139	conf{?4}ederatio	conf # ederatio	unread
-R5055_20	539814	lus	[p]lus	marked
-R5055_22	192279	aoa	#	unread
-R5055_23	58?9712??132?1341	d{?9}p{2?}{?1}d{2?}re	#	unread
-R5055_24	69231599613384014	mutobilis	mut[a]bilis	marked
-R5055_25	11?81103547	{11?}inus	#	unread
-R5055_26	?438471133119408351209	{?4}uspiciunem	# uspici[o]nem	unread
-R5056_01	199141513234620482647	amstruterus	A[n]struterus	marked
-R5056_03	?82851333947	{?}linios	# lini[u]s	unread
-R5056_08	599510988951?2347	cunuen{?}us	c[o]nven # us	unread
-R5056_09	297732135?331?264?	exer{5?}i{1?}u{4?}	exer # i # u #	unread
-R5056_10	623?868401168146	c{3?}lligit	c # lligit	unread
-R5056_11	52394?903?	mo{4?}a{3?}	#	unread
-R5056_12	501????1?57221596269	p{1?}{??}{?}{1?}fotyum	#	unread
-R5056_13	603?352?7327	b{3?}u{2?}ro	#	unread
-R5056_14	197180109?1?39	apen{9?}{1?}o	#	unread
-R5056_15	47118?1?7?122614	sp{8?}{1?}{7?}qus	#	unread
-R5056_17	?7348?10113547	{?7}o{8?}npus	#	unread
-R5056_18	11927514948933213924693?	confoedereti{?}	confoeder[a]ti #	unread
-R5056_19	281741131932462369	ixeraetum	[e]xer[ci]tum	marked
-R5056_20	18??8010119	z{??}enpm	#	unread
-R5056_21	89910833251158614	lonuentus	[c]onventus	marked
-R5056_22	477?443?2?623?	s{7?}x{3?}{2?}c{3?}	#	unread
-R5056_23	7934682??13809?	aol{2?}{?}re{9?}	#	unread
-R5056_24	604?6010?9?	b{4?}b{10?}{9?}	#	unread
-R5056_25	65?91?6990703314	g{?9}{1?}manis	G # manis	unread
-R5056_26	14712010149	spensm	Spens[iu]m	marked
-R5057_01	?10	{?}n	#	unread
-R5057_06	48759344117	rtifex	[a]rtifex	marked
-R5057_07	4252471067338158083107	amstruteus	A[n]strute[r]us	marked
-R5057_09	?770989210752369	{?7}nuentum	# nventum	unread
-R5057_10	5892101	dee	d[i]e	marked
-R5057_13	11482851593250294?	princepe{4?}	princ[i]pe #	unread
+R5055_22	132274	ros	[n]os	marked
+R5055_26	1438471133119408351209	suspiciunem	suspici[o]nem	marked
+R5056_08	599510988951462347	cunuentus	c[o]nventus	marked
+R5056_15	4711897074922614	spenseus	Spens[i]us	marked
+R5056_19	3217411311932462369	exercetum	exerc[i]tum	marked
+R5056_20	141108010149	spensm	Spen[s]	marked
+R5056_23	7434682314132074	solusres	solusre[m]	marked
+R5056_24	60296211299	becmo	be[ll]o	marked
+R5056_11	5239489035819131	morauiaa	Moravia[m]	marked
+R5056_26	14712010149	spensm	Spen[s]	marked
+R5057_10	5892101	dee	[die]	marked
+R5057_13	114828515932502947	princepes	princ[i]pes	marked
 R5057_14	734164809	refem	re[g]em	marked
-R5057_15	59779248119?158652	cxerc{?}tum	[e]xerc # tum	unread
-R5057_17	64632614	fdus	f[oe]dus	marked
-R5057_18	59227047461?2110519?	const{1?}inga{?}	const # inga #	unread
-R5057_19	142470592013	syncer	syncer[e]	marked
 R5057_20	291041168844890706333	explyrandi	expl[o]randi	marked
-R5057_23	29532868333814	elilius	[B]eli[n]ius	marked
-R5057_28	1019519?592532859941395112	eua{?}gelicorum	eva # gelicorum	unread
-R5058_01	2023191052982?2221326	euangel{2?}coru	evangel # coru[m]	unread
-R5058_02	1430533528?847	salui{?8}s	Salvi # s	unread
+R5057_23	129532868333814	belilius	Beli[n]ius	marked
 R5058_05	742410624832	syncre	s[i]nc[e]re	marked
-R5058_06	503469417?9010339180	pome{7?}aniae	Pome # aniae	unread
-R5058_07	10?1071026886819514	{10?}saluius	# Salvius	unread
-R5058_08	47191739708?30	saxon{8?}a	Saxon # a	unread
-R5058_09	11330105856733169319813886293?	landgramaurici{?}	Landgra[vii]Mauri[t]i #	unread
-R5058_12	42914467323159292647	amstrutemus	A[n]strute[r]us	marked
-R5058_14	821?639370100	o{1?}dini	o # dini	unread
-R5058_15	141120104721?	spensi{?}	Spensi #	unread
-R5058_16	??0532810	{?}{?0}lin	# lin[ius]	unread
-R5059_01	?51915269	{?}gatum	# gatum	unread
+R5058_08	47191739708930	saxonea	Saxon[i]a	marked
+R5058_09	113301058567331693198138862932314	landgramauricius	Landgra[vius]Mauricius	marked
+R5058_12	42914467323159292647	amstrutemus	Amstrute[r]us	marked
 R5059_04	107507014288314	spnsius	Sp[e]nsius	marked
-R5059_05	?3?357644058807075813089	{?3}{?3}ffidentiae	# ffidentiae	unread
-R5059_06	7229104	qex	#	unread
-R5059_07	321741486280152352	exercetum	exerc[i]tum	marked
-R5059_11	?2112297319108830	{?2}merania	# merania	unread
 R5059_14	2017297359881058314	exercivus	exerci[t]us	marked
-R5059_17	79778210817989	axoniae	[S]axoniae	marked
-R5060_01	141120104721?7	spensi{?7}	Spensi #	unread
-R5060_04	41177180340758922?929	expediteo{?}em	expedit[i]o # em	unread
-R5060_06	23453682942388139	colleauio	coll[oq]uio	marked
-R5060_08	63934820577510087112952	direftiopem	dire[c]tio[n]em	marked
-R5060_09	32444173622115?	exercit{?}	exercit #	unread
-R5060_10	931853411380	mallere	#	unread
-R5060_11	89502847597142159547	episcpatus	episc[o]patus	marked
-R5060_14	147722103?	sxon{3?}	S[a]xon #	unread
-R5060_17	62282110	holin	#	unread
-R5060_19	261513359	utrum	utrum[que]	marked
-R5060_24	129135340881269	berlilium	#	unread
-R5060_26	7588868359	tillum	Till[i]um	marked
-R5061_01	??32013261015	{?}{?3}erunt	#	unread
-R5061_04	?5215368288314	{?5}illius	# illius	unread
-R5061_05	322106?	dot{?}	#	unread
-R5061_06	1127523248?1704042	pomer{?1}nia	Pomer # nia	unread
-R5061_08	?138956901589	{?13}egate	#	unread
-R5061_09	1?3410869270468374	{1?}onuentus	# onventus	unread
-R5062_04	5939502128?	copii{?}	copii #	unread
-R5062_07	?71263887095112	{?7}qdinum	# [r]dinum	unread
-R5062_08	1199447902599911?	cosacco{11?}	Cosacco #	unread
-R5062_09	802391?11689688829974	eua{?}gelicos	eva # gelicos	unread
-R5062_11	10010572111830?12101	infida{?1}ce	infida # ce	unread
-R5062_17	452954010313257274715737941	veginaefostrae	[r]eginae[n]ostrae	marked
-R5062_20	62225211277421152??483569	composit{2?}{?}rum	composit # rum	unread
-R5062_23	?29532110282314	{?}elinius	# elinius	unread
-R5062_24	?0881946867532482614	{?0}iatuterus	#	unread
-R5062_25	?41917877033534047	{?4}axonilis	#	unread
-R5062_27	330?3514	da{?}us	Da # us	unread
-R5062_28	603268407019	belina	Belin[us]	marked
-R5062_29	584270468114227?6134133847748879	dantisco{?}borussia	Dantisco # Borussia	unread
-R5062_30	?11075924759839	{?1}ntescum	#	unread
-R5062_34	602374011?1992134	buki{11?}amio	Bu[c]ki # amio	unread
-R5068_01	?111472815	{?1}psit	#	unread
+R5059_07	321741486280152352	exercetum	exerc[i]tum	marked
+R5060_01	1411201047212370	spensiun	Spensiu[s]	marked
+R5060_04	4117718034075892270929	expediteonem	expedit[i]onem	marked
+R5060_14	14772210337941	sxoniae	S[a]xoniae	marked
+R5060_17	612282110	bolin	B[e]lin	marked
+R5060_24	129135340881269	berlilium	Berli[n]ium	marked
+R5061_08	438956901589	zegate	[l]egat[i]	marked
+R5061_09	93410869270468374	monuentus	[c]onventus	marked
+R5062_17	452954010313251274715737941	veginaenostrae	[r]eginaenostrae	marked
+R5062_28	603268407019	belina	Beli[n]	marked
+R5062_30	63791075924759839	dantescum	Dant[i]scum	marked
+R5062_24	30521446867532482614	amstuterus	Amst[r]uterus	marked
+R5062_XXIX.12	82117331474219655328597974	librasaaglicas	librasA[n]glicas	marked
+R5062_34	602374010111992134	bukinpamio	Bukin[g]amio	marked
 R5068_02	2322741204855326107	uosberglus	Vosberg[i]us	marked
-R5068_03	7332564014?54159811980	regis{?5}eciae	regis # eciae	unread
-R5068_04	7289745027107438	qesponsu	[r]esponsu[m]	marked
+R5068_04	7389745027107438	responsu	respons[o]	marked
 R5068_06	1481506210173839	sipcerum	si[n]cerum	marked
-R5068_09	?21375939873	{?2}rtiur	#	unread
-R5068_10	3817414811992152374	uxercetus	[e]xerc[i]tus	marked
-R5068_11	23910264172?09869	conueq{?0}um	conve[n] # um	unread
-R5068_12	677658070?4720112	hxgen{?}sem	H[a]gen # sem	unread
-R5068_13	19268?7410?32	au{8?}s{10?}e	#	unread
-R5068_17	46295271?72814	temp{?7}is	temp # is	unread
-R5068_21	?7311230	{?}rma	# rma	unread
-R5068_23	42112599970621132363805162269	amconcludencum	a[d]concluden[d]um	marked
+R5068_09	321375939873	ertiur	ertiu[s]	marked
+R5068_13	1426527410732	sumsse	su[o]sse	marked
+R5068_17	4629527117732814	tempxris	temp[o]ris	marked
 R5068_27	59871014741084070116463813	conssringtur	cons[t]ring[a]tur	marked
 R5068_30	588857649334110158019	diffidentea	diffident[i]a	marked
-R5068_31	55100?629910238951152614	hi{?}conuentus	hi # conventus	unread
-R5068_34	28710494205832137911?	confoedera{11?}	confoedera #	unread
 R5069_01	2191446132145	castriv	castri[s]	marked
-R5069_05	4294775733510629483874	amstruterus	A[n]struterus	marked
-R5069_09	67965338010?473314	hagien{?}sis	Hagien # sis	unread
-R5069_12	1063014748046	tasset	#	unread
-R5069_13	60808401081	belini	Belini[us]	marked
-R5085_03	3352?6381488370145989	duc{?6}ubrunsce	duc # uBruns[vi]c[ensi]	unread
-R5085_04	59291114792	cense	#	unread
-R5085_05	?2631131194110608613580514792	{?2}harcenburgense	#	unread
-R5085_07	582273631320625521	dordrechi	Dordrech[t]i	marked
+R5069_13	60808401081	belini	[Bellin]	marked
+R5085_03	33523046381488370145989	ducatubrunsce	ducatuBruns[vi]	marked
+R5085_05	1462631131194110608613580514792	scharcenburgense	Sch[w]ar[z]enburgens[i]	marked

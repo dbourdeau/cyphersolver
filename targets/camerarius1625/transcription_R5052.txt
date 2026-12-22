@@ -1,27 +1,28 @@
-# CR_E379G_16 (DECODE record 5052, Uppsala UB E 379 G, The Hague, 17/27 March 1625): every number run, with the clear words around it ([run] marks its place)
-# image page | run | numbers ("?" = digit or number not legible or cut by the photograph) | clear context
-P1 | 01 | 1,20,8,21,53,23,14 | S.P. Illustris ac Generose Domine, [run] 27 Februar. praeteriti scripsit Josepho
-P2 | 02 | 47,11,29,10,74,28,? | communicatum fuit Dn. [run] et tale esse
-P2 | 03 | 60,68,33,5?,40,27 | cum hoc et Dn. [run] acta et condicta sunt
-P2 | 04 | 73,50,81,70,74 | Si Dn. [run] ad nos redierit
-P2 | 05 | 107,19,17,34,70,9? | conventus etiam Ordinum in [run] quid pro reip. salute decreverit
-P2 | 06 | 6,31,5,42,92 | De conventu [run] indicto
-P2 | 07 | 13,20,56,81,14 | quomodo inter [run] conveniet
-P2 | 08 | 29,44,32,48,?,?8,15,26,9 | unusquisque peculiarem habeat [run] et ut Ucalegon
-P2 | 09 | ?,73,52,79 | ad Alexandrum, ut hunc adhortaretur, quo [run] contra Severum resumeret
-P2 | 10 | ?,34,41,3,38,47 | Ut in commune [run] recipiatur
-P2 | 11 | ?,10,90,77 | Ne se inscio [run] cum ullo
-P2 | 12 | 55,83,74,76,101 | cum ullo [run] fiat
-P2 | 13 | 50,27,67,34,8,22,74 | ad fines Antoniae, quo [run] a Castilia avertere queat
-P2 | 14 | 23,21,32,10,51,42,52 | Alterum contra Severum versus [run]
-P2 | 15 | 14,15,28,13,33,19,9 | Tertium versus [run]
-P4 | 16 | 69,39,48,19,82,33,30,9 | vel in [run]. Hoc et Marcus
-P4 | 17 | 11,19,59,80,112 | quibuscunque modis fieri possit [run] a Spartaco et Gundelariis rediment
-P4 | 18 | 61,101,8,21,10,88,86,14 | Vereor enim, quae [run] cum Ptolomaeo egit
-P4 | 19 | 4,28,9,?,75,112 | Nam et Scipionem Africanum [run] in mari
-P4 | 20 | 9,19,13,28 | in [run]
-P4 | 21 | 109,30,13,46,6,28,62,27 | in mari [run] expectare
-P4 | 22 | 55,35,14,21,5?,35,69 | mihi nunc certum, S. [run] ... prodidisse
-P4 | 23 | 93,10,57,92,13,88,87,48,81,47 | ex Consiliariis Principum [run]
-P4 | 24 | ?,17,22,51,40,30,20 | Principum Inferioris [run]. Quid etiam Ulysses
-P4 | 25 | 38,40,41,10,51,42,112 | qui cuncta [run] deferat
+# CR_E379G_16 (DECODE record 5052, Uppsala UB E 379 G, The Hague, 17/27 March 1625): every number run, in the order of the letter.
+# image page | run | numbers on the copy ("?" = lost or not legible on the photograph; "~" after a number = its shape does not decide, see runs.tsv; "-" = page not fetched) | numbers in Schybergson 1881 (page:line) | numbers used | clear words around ([run] marks the place)
+P1 | 01 | 1,20,8,21,53,23,14 | 1,20,8,21,53,23,14 (174:6) | 1,20,8,21,53,23,14 | S.P. Illustris ac Generose Domine, [run] 27 Februar. praeteriti scripsit Josepho
+P2 | 02 | 47,11,29,10,74,28,? | 47,11,29,10,74,28,22 (174:13) | 47,11,29,10,74,28,22 | communicatum fuit Dn. [run] et tale esse
+P2 | 03 | 60,68,33,51,40,27 | 60,68,33,51,40,27 (174:15) | 60,68,33,51,40,27 | cum hoc et Dn. [run] acta et condicta sunt
+P2 | 04 | 73,50,81,70,74 | 73,50,81,70,74 (174:16) | 73,50,81,70,74 | Si Dn. [run] ad nos redierit
+P2 | 05 | 107,19,17,34,70,?,? | 107,19,17,34,70,89,30 (174:23) | 107,19,17,34,70,89,30 | conventus etiam Ordinum in [run] aliquid pro reip. salute decrevit
+P2 | 06 | 6,31,5,42,92 | 6,31,5,42,92 (174:25) | 6,31,5,42,92 | De conventu [run] indicto
+P2 | 07 | 13,20,56,81,14 | 13,20,56,81,14 (175:4) | 13,20,56,81,14 | quomodo inter [run] conveniet
+P2 | 08 | 29,44,32,48,?,?,15,26,9 | 29,44,32,48,2,88,15,26,9 (175:8) | 29,44,32,48,2,88,15,26,9 | unusquisque peculiarem habeat [run] et ut Ucalegon
+P2 | 09 | 42,73,52,79 | 42,73,52,79 (175:17) | 42,73,52,79 | ad Alexandrum, ut hunc adhortaretur, quo [run] contra Severum resumeret
+P2 | 10 | ?,34~,41,3,38,47 | 4,34,41,3,38,47 (175:19) | 4,34,41,3,38,47 | Ut in commune [run] recipiatur
+P2 | 11 | 110,90,77 | 110,90,77 (175:20) | 110,90,77 | Ne se inscio [run] cum ullo
+P2 | 12 | 55,83,74,75,101 | 55,83,74,75,101 (175:20) | 55,83,74,75,101 | cum ullo [run] fiat
+P2 | 13 | 50,27,67,34,8,22,74 | 50,27,67,34,8,22,74 (175:27) | 50,27,67,34,8,22,74 | ad fines Antoniae, quo [run] a Castilia avertere queat
+P2 | 14 | 23,21,32,10,51,42,52 | 23,21,32,10,51,42,52 (175:29) | 23,21,32,10,51,42,52 | Alterum contra Severum versus [run]
+P2 | 15 | 14,15,28,13,33,19,9 | 14,15,28,13,33,19,9 (175:30) | 14,15,28,13,33,19,9 | Tertium versus [run]
+P4 | 16 | 69,39,48,19,82~,33,30,9 | 69,39,48,19,82,33,30,9 (175:32) | 69,39,48,19,82,33,30,9 | vel in [run]. Hoc et Marcus
+P4 | 17 | 11,19,59,80,112 | 11,19,59,80,112 (176:17) | 11,19,59,80,112 | quibuscunque modis fieri possit [run] a Spartaco et Gundelariis rediment
+P4 | 18 | 61,101,8,81~,10,88~,86,14 | 61,101,8,81,10,88,86,14 (176:24) | 61,101,8,81,10,88,86,14 | Vereor enim, quae [run] cum Ptolomaeo egit
+P4 | 19 | 11,22,9,13,95,112 | 11,22,9,15,95,112 (176:30) | 11,22,9,13,95,112 | Nam et Scipionem Africanum [run] in mari
+P4 | 20 | 9,19,13,28 | 9,19,13,28 (176:31) | 9,19,13,28 | in [run]
+P4 | 21 | 120,30,53,46,6,28,62,27 | 120,30,53,46,6,28,62,27 (176:31) | 120,30,53,46,6,28,62,27 | in mari [run] expectare
+P4 | 22 | 55,35,14,31,51,35,69 | 55,35,14,31,51,35,69 (176:32) | 55,35,14,31,51,35,69 | mihi nunc certum, D. [run] ... prodidisse
+P4 | 23 | 93,10,57,92,13,88,87,48,81,47,? | 93,10,57,92,13,88,87,48,81,47,14 (177:3) | 93,10,57,92,13,88,87,48,81,47,14 | ex Consiliariis Principum [run]
+P4 | 24 | ?,17,22,51,40,30,20 | 42,17,22,51,40,30,20 (177:3) | 42,17,22,51,40,30,20 | Principum Inferioris [run]. Quid etiam Ulysses
+P4 | 25 | 38,40,41,10,51,42,112 | 38,40,41,10,51,42,112 (177:7) | 38,40,41,10,51,42,112 | qui cuncta [run] deferat
+P5 | XIX.24 | 31,35,8,79,9,80,56,90,11,86,66,89,15,91,70,19 | 31,35,8,79,9,80,56,90,11,86,66,89,15,91,70,19 (177:13) | 31,35,8,79,9,80,56,90,11,86,66,89,15,91,70,19 | c malo remedium tempestivum inveniat. Utraque [run] illi inprimis est obnoxia. Et haec occul

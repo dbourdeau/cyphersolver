@@ -1,30 +1,28 @@
-# R5069 (The Hague, 1/11 July 1625): the enciphered words read in their sentences
+# R5069: Ludwig Camerarius to Axel Oxenstierna, The Hague, 1/11 July 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 13; strict (decode = reading): 9; read with corrections or gaps: 3; not read: 1.
+Runs of numbers: 13. Given by the key: 11, namely 10 on the copy's own numbers (no mark) and 1 with lost numbers taken from the print (⁺). Words taken from the print: 2 (°). Open: 0.
 
-- P1 run 01: Illustris ac Generose Domine, Heri ex {castris~} Juba reversus  
-  English: camp (abl.)
-- P1 run 02: errores suos excusare nititur, et laborat, ut a {regibus} ipse contineantur stipendia  
-  English: kings (dat./abl.)
-- P1 run 03: quae me de Lentulo et {Saxonicis} dubitare faciunt  
-  English: Saxon (abl. pl.)
-- P1 run 04: Sane ex ijs, quae de his {adiunxi} hisce, non obscure apparet  
-  English: I have added
-- P1 run 05: Rediit tamen ex Sicilia ad Ulyssem {Anstruterus~} et pecu[nia]  
-  English: Anstruther
-- P2 run 06: [...] misit Menelaus. Interim {Tillius} copias suas auxit  
-  English: Tilly
-- P2 run 07: cum damno insigni Andreae, et non sine metu Venetorum. {Vosbergius} ad me scripsit  
-  English: Vosbergen
-- P2 run 08: Omnino nisi fallor {conventus} 6,79... (after a dot)  
-  English: assembly, congress
-- P2 run 09: nisi fallor ...23,107. {Hagiensis} necessarius est, in quo de rerum summa  
-  English: of The Hague
-- P2 run 10: Valde enim metuo, ne huius {anni} comoditas iam fere praeterlapsa sit  
-  English: of the year
-- P2 run 11: negligentiones fiunt in illo loco. {classis} illa in Sicilia  
-  English: fleet
-- P2 run 12: quae ab initio Gedeoni in Sicilia promissa fuerunt, Ulysses non {[...]} Sed quaecunque etiam sequentur eventus  
-  English: (not read; decodes tasset)
-- P3 run 13: Hoc omnino addere debui. Misit ad Ulyssem Aurelius Dn. {Belini[us]~} qui ab eo huc venturus est  
-  English: Bellin
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5069.md.
+
+## Letter of 1/11 July 1625 (Schybergson no. XXXVII, pp. 254-257)
+
+S. P. Illustris ac Generose Domine. Heri ex ⟦castris⟧° Jubae (Mansfeldii) reversus, nunc ad scribendi officium redeo. Illud una tantum septimana neglexi, absens peregre. Jugurtha (Mansfeldius) sic hactenus rem gessit, ut magnam pecuniae vim sine ullo fructu consumpserit. Copiae omnes, quas ex Cypro (Anglia), et a Ptolomaeo (rege Galliae) habuit, dilapsae sunt, aut morbis absumptae. Miserae ex Hispania (Germania) reliquiae cum fame et paupertate conflictantur. Josephus (Camerarius) nunquam vidit tam acerbum spectaculum. Ipse Juba (Mansfeldius) hic errores suos excusare nititur, et laborat, ut a ⟦regibus⟧ ipsi continuentur stipendia. Si faciunt, in Danaidum dolium aquas infundent. An meliora et firmiora ab Ulysse (rege Daniae) speranda nobis sint, haud scio. Multa sunt quae me de Lentulo (rege Daniae) et ⟦Saxonicis⟧ dubitare faciunt. Sane ex iis, quae de his ⟦adiunxi⟧ hisce, non obscure apparet, nihil magni solidique ex iis locis nobis exspectandum esse.
+
+Rediit tamen ex Sicilia (Anglia) ad Ulyssem (regem Daniae) ⟦Amstruterus⟧ et pecuniam promissam misit Menelaus (rex Angliae). Interim ⟦Tillius⟧ copias suas auxit, easque iam intermedias habet inter Lentulum (regem Daniae) et Jugurtham (Mansfeldium) cum damno insigni Andreae (electoris Brandeb.) et non sine metu Venetorum (Ordinum). ⟦Vosbergius⟧ ad me scripsit, se ad Gedeonem (regem Sueciae) profectum esse. Vir bonus est, et amans bonarum partium. Non dubito, illum feliciter negotium confecturum esse. Omnino, nisi fallor, ⟦conventus Hagiensis⟧ necessarius est, in quo de rerum summa recte agatur, non tantum in praesens, sed etiam in futurum. Valde enim metuo, ne huius ⟦anni⟧ commoditas iam fere praeterlapsa sit. Julius Vindex (Caesar) Conventum urget in Hungaria (Germania). Revera sub specie legum armata celebrabit Comitia, in quibus tyrannidem suam stabiliat, et per latus Davidis (regis Bohemiae) cunctos confodiat Evangelicos in Hungaria (Germania). Nos apud Menelaum (regem Angliae) exaggeramus infelicem illam catastrophem, sed in Sicilia (Anglia) rerum Hungaricarum (Germanicarum) imperitissimi sunt, nec recta nec constantia consilia ineunt, sed potius cum impetu res magnas incipiunt, et mox sub pondere se flectunt et remittunt.
+
+Intellexi Sc. Africanum (regem Sueciae) Legatum in Cyprum (Angliam) mittere. Spero illum in tempore adventurum, et quod agit, effecturum esse: Mansvetus (Camerarius) in Cyprum (Angliam) scripsit, monuitque ut pro dignitate Heri sui tractaretur. In quo alioquin negligentiores sunt in illo loco. ⟦Classis⟧ illa in Sicilia (Anglia), de qua fama late percrebuit, nondum progreditur. Culpa quidem in Venetos (Ordines) reiicitur, qui Menelai (regis Angliae) desideriis satisfacere nolint; sed revera vitium est gentis, cuius naturam iam paucis expressi. De successu felici Deus orandus est. Sed multa me reddunt anxium, ne tantus conatus tandem in fumum desinat. Alcimus (rex Hispaniae) sibi ab hoc apparatu metuens, ubique locorum in defensionem intentus esse dicitur. Nos intempestive hostes monemus, neque cito et ex improviso in illos irruimus, quo uno illorum vires frangi posse, ego quidem existimo. Quod etiam sperandum nobis fuisse non dubito, si quae ab initio Gedeoni (regi Sueciae) in Sicilia (Anglia) promissa fuerunt, Ulysses (rex Daniae) non ⟦turbasset⟧⁺. Sed quicunque etiam sequentur eventus, Josephum (Camerarium) hoc unum tamen erigit, quod sciat Sc. Africanum (regem Sueciae) in heroico suo proposito constanter perseveraturum esse. Forte etiam Deus illi soli hanc gloriam reservare vult, ut in Annalibus celebretur vindex et restaurator collapsae libertatis. Et haec quidem hactenus.
+
+Venit tandem Londinum nova Regina, celebratis ac confectis Cantabrigiae nuptiis. Faxit Deus, ut haec coniunctio utrique Regno salutaris, et hostibus formidolosa sit. In Gallia Hispanica factio praeclara consilia saepius moratur, atque ex eo bellum in Italia feliciter coeptum progreditur lentius. Hispani deiectis suis ad Bredam munitionibus discesserunt versus Brabantiam. An aliam aliquam obsidionem tentaturi, aut copias reficiendi causa in praesidia distributuri sint, mox intelligemus. Ego domum reversus tantum litterarum variis ex locis allatarum cumulum reperi, ut ob illas perlegendas has cogar abrumpere. Scribam proxime, volente Deo, plura, et quidem diligentius. Bene valeat Ill:ris Gen:tas Tua, et commoda mea promovere nunquam desistat. Loco consveto, 1/11 Julii, 1625.
+
+Hoc omnino addere debui. Misit ad Ulyssem (regem Daniae) Aurelius (elector Brandeb.) Dn. ⟦Bellin⟧° qui ab eo huc venturus est, ut intersit conventui, si procedet. Spero Gedeonem (regem Sueciae) quoque aliquem missurum, aut certe plena mandata ad Varronem (Rutgersium). Huius valetudo nunc sane infirmior est. Deus virum bonum et eruditum servet. Habemus hic ex Anglia Legatum extraordinarium ad Regem Bohemiae et D:nos Ordines, Secretarium Mortonium. Nondum cum eo loqui potui, et hodie audientia illi concedetur.
+

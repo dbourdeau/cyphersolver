@@ -1,56 +1,34 @@
-# R5056 (The Hague, 11 April 1625): the enciphered words read in their sentences
+# R5056: Ludwig Camerarius to Axel Oxenstierna, The Hague, 1/11 April 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 26; strict (decode = reading): 6; read with corrections or gaps: 10; not read: 10.
+Runs of numbers: 26. Given by the key: 18, namely 13 on the copy's own numbers (no mark) and 5 with lost numbers taken from the print (⁺). Words taken from the print: 8 (°). Open: 0.
 
-- P1 run 01: ad vindicationem oppressae libertatis [line break] ...a {Anstruterus~} a nobis in Cy-  
-  English: Anstruther
-- P1 run 02: triduo post ex Si-cilia ad nos venerunt {Spensius} et  
-  English: Spens
-- P1 run 03: venerunt 74,...,14. et [line break] {[Be]linius~} An ille non  
-  English: Bellin
-- P1 run 04: An ille non {revocatus} Menelao, et una cum  
-  English: recalled
-- P1 run 05: Menelao, et una cum {Spensio} jus-...s tractare inter  
-  English: Spens (dat./abl.)
-- P1 run 06: in Ulyssem affectu consilia et {iter} praecipitans, docebit eventus  
-  English: journey
-- P1 run 07: Certe [line break] Menelai {legatus} qui hic est, aegerrime  
-  English: envoy
-- P1 run 08: hoc tulit, quod ex eo {conventus~} qui hic esse debuit  
-  English: assembly, congress
-- P2 run 09: foederatis, ut pars {exercitus~} quem Ulysses  
-  English: army
-- P2 run 10: pars ... quem Ulysses {colligit~} Gedeonem ... deleatur, ut numero  
-  English: gathers
-- P2 run 11: Dauid illi petenti eo casu {[...]} promisit ad dies vitae  
-  English: (not read; decodes mo?a?)
-- P2 run 12: Ptolomaeo clam egit, per {[...]} quem antea Marcus Le-  
-  English: (not read; decodes p????fotyum)
-- P2 run 13: tum apud Aurelium habuerat, [line break] {[...]} pecunia corruptum hunc  
-  English: (not read; decodes b?u?ro)
-- P3 run 14: et quibusdam fidei ea ... singulis, praesente Dn. {[...]} forte remedia idonea invenire  
-  English: (not read; decodes apen??o)
-- P3 run 15: ut ... discedet in Biscaiam Dn. {[...]} Hoc intelligo, velle Veneti  
-  English: (not read; decodes sp???qus)
-- P3 run 16: velle Veneti ... ad utramque {regem} mittere, ha-  
-  English: king
-- P3 run 17: ut adhuc communis ille ap- [line break] {[...]} et 119,27  
-  English: (not read; decodes ?o?npus)
-- P3 run 18: 35,47. et {confoederatio~} procedat, et ut tam Sc. Africanus  
-  English: confederation
-- P3 run 19: quam Lentulus, separatim cum ... quisque {exercitum~} habeat  
-  English: army (acc.)
-- P3 run 20: Sicilia gesta, pluribus exponet ... [line break] {[...]} sine per litteras  
-  English: (not read; decodes z?enpm)
-- P3 run 21: adhuc pauca. De exitu {conventus~} 47,77,44,33  
-  English: assembly, congress
-- P3 run 22: De exitu 8,...,86,14. {[...]} nihil adhuc certi scimus  
-  English: (not read; decodes s?x??c?)
-- P3 run 23: Lentulus non admittat multa ... -alia, sed {[...]} quorum  
-  English: (not read; decodes aol??re?)
-- P3 run 24: -amen Ulyssem quoque {[...]} in- ...  
-  English: (not read; decodes b?b??)
-- P3 run 25: -num ex eo {Germanis~} Principibus longe gravius  
-  English: Germans
-- P4 run 26: (end of previous page: impetrare posse a con-) [page start] Dn. {Spensium~} scribam, aut hic ipse plenius referet  
-  English: Spens (acc.)
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5056.md.
+
+## Letter of 1/11 April 1625 (Schybergson no. XXII, pp. 187-191)
+
+S. P. Illustris ac Generose Domine. Res nostrae ob nimiam locorum distantiam multis mutationibus et impedimentis sunt obnoxiae. Nec ideo tamen desperandum, sed potius omni cura et fide laborandum, ut in communi periculo communis et idem sit omnibus scopus, ad bonum publicum, et vindicationem oppressae libertatis. Vix ⟦Amstruterus⟧ a nobis in Cyprum (Londinium) discesserat, et triduo post ex Sicilia (Anglia) ad nos venerunt ⟦Spensius⟧ et ⟦Belinius⟧⁺. An ille non ⟦revocatus⟧ a Menelao (rege Angliae) et una cum ⟦Spensio⟧ iussus tractare inter Gedeonem (regem Sueciae) et Lentulum (Regem Daniae) tutam ac perpetuam coniunctionem, recto fecerit, nimio forte in Ulyssem (regem Daniae) affectu consilia et ⟦iter⟧ praecipitans, docebit eventus. Certe Menelai (regis Angliae) ⟦legatus⟧ qui hic est, aegerrime hoc tulit, quod ex eo ⟦conventus⟧° qui hic esse debuit, et de quo saepius scripsi, interruptus fuerit.
+
+In tanta rerum incertitudine consultum et necessarium nobis visum, in arcano de illis iterum communicare cum Pericle (principe Auraico), et quibusdam fidis ex Areopagitis (Ordinibus), praesente Dn. ⟦Spensio⟧ si forte remedia idonea inveniri possent. Factum igitur hoc est diligenter, et post accuratam ab illis institutam deliberationem hodie responsum accepturi sumus, quo audito ilico discedet in Biscaiam (Sueciam) Dn. ⟦Spensius⟧°. Hoc intelligo, velle Venetos (Ordines) ad utrumque ⟦regem⟧ mittere, hortaturosque, ut adhuc communis ille ⟦conventus⟧⁺ et ⟦confoederatio⟧⁺ procedat, et ut tam Sc. Africanus (rex Sueciae) quam Lentulus (Rex Daniae), separatim unusquisque ⟦exercitum⟧° habeat. Sed haec et cuncta alia, maxime quae in Sicilia (Anglia) gesta, pluribus exponet ipse ⟦Spens⟧° sive per litteras, sive coram, ubi in Biscaiam (Sueciam) venerit. Itaque nolo nunc esse prolixior, maxime cum fieri possit, ut eius adventus has meas praeventat. Addam tamen adhuc pauca.
+
+De exitu ⟦conventus Saxonici⟧⁺ nihil adhuc certi scimus. Ulysses (rex Daniae) de illo pollicetur sibi omnia, sed Josephus (Camerarius) de quorundam animis subdubitat, qui semper ab eo alieni fuerunt. De Graecis (Hanseaticis) iam nihil dicam. Hoc ipsi quoque Veneti (Ordines) pro certo habent, si Lentulus (Rex Daniae) non admittat nostra consilia, sed ⟦solus rem⟧° gerere velit, tum sua illum tantum quaerere, non salutem publicam, aut veram gloriam. Certe in Gedeonem (regem Sueciae) proniores sunt, de cuius magnanimitate et sinceritate tot documenta habent, et postrema etiam oblatione militis valde confirmati sunt. Vellent tamen Ulyssem (regem Daniae) quoque ⟦bello⟧° implicari, ut semel hoc divulso a Severi (Caesaris) amicitia nullus ei regressus foret. Menelaus (rex Angliae), quod semper timui, iterum ingenio suo usus est, et quia Lentulus (rex Daniae) minus, quam Sc. Africanus (rex Sueciae) proposuit, illud potius arripuit. Sed cum ex eo ⟦Germanis⟧ Principibus longe gravius onus accrescat, haud scio, quo tandem res illae evasurae sint.
+
+Quidquid sit, Mansvetus (Camerarius) sibi pollicetur, Gedeonem (regem Sueciae) rediturum ad heroica illa priora consilia de expeditione in Sicambriam (Silesiam). Quo casu, promissum Venetis (Hollandis) militem retinere, et illis in locis eo uti posset. Nam plus utilitatis ex illa diversione ad hos reditura esset, quam si illas copias apud se haberent. Ego omnino spero, impetrari posse a confoederatis, ut pars ⟦exercitus⟧ quem Ulysses (rex Daniae) ⟦colligit⟧ Gedeoni (regi Sueciae) detur, ut numero ab hoc Menelao (regi Angliae) oblato tantum addatur, ut ad minimum 20 millia posset versus Sicambriam (Silesiam) educere. Simul vero et ante omnia optandum esset, ut posset Sc. Africanus (rex Sueciae) sine mora per fidum hominem cum Alexandro (Bethlen Gabor) agere, ut quemadmodum nuper scripsi, eodem ille tempore quatuor locis indicatam irruptionem faceret. David (R. Bohemiae) illi petenti eo casu ⟦Moraviam⟧° promisit ad dies vitae. Et quia pecuniam aliquam inprimis expetit, cum Lacedaemoniis (Hanseaticis) nunc agimus, ut aliquam illi repraesentent. Nam profecto eiusmodi diversionem magno pretio redimere debebant, ut ita Julium Vindicem (Caesarem) a suis terris arcerent.
+
+Nec dubitandum est, si Gedeon (R. Sueciae) expeditionem illam suscipit, inprimis Fabium (Radzivilium), et complures ex Antoniae (Poloniae) proceribus favituros coeptis, imo clam iuvaturos esse Sc. Africanum (R. Sueciae). Nulla est potior ratio, qua infringi nimis excrescens potentia Alcimi (Regis Hispaniae) et Severi (Caesaris) possit, quam haec una omnium praeclarissima. Illa etiam Andreae (elect. Brand.) res in tuto collocarentur, qui alioquin in summo versabitur discrimine. Nam quae eius Legatus nuper cum Ptolomaeo (Rege Galliae) clam egit, per ⟦Marescottum⟧⁺ quem antea Marcus (Rex Galliae) Legatum apud Aurelium (elect. Brandeb.) habuerat, a ⟦Bavaro⟧ pecunia corruptum huic, et per hunc Severo (Caesari) sunt prodita. Neque in ipso Ptolomaeo (Rege Galliae) certa nobis collocanda fiducia, qui ab Alchimistis (Jesuitis) saepe in transversum abripitur, et quidquid sit, Peregrino (Papae) iuramento obstrictus est. Utamur tamen eius ope et pecunia, consiliis quoque, sed cum magna circumspectione. Nam nova cum Germanico (Principe Walliae) affinitas consideranda, et quantum fieri potest, ad nostram utilitatem reducenda est.
+
+Ucalegon (Rex Angliae) quidem periculose nunc aegrotat. Si ad plures iret, certissimum est, Drusum (Principem Walliae) aperte cum Tryphone (Rege Hispaniae) bellum gesturum esse. Alcimus (Rex Hispaniae) vero magnum amicum amitteret. Verum haec et alii eventus in Dei manu sita sunt. Agamus itaque officium nostrum, felices successus ab eo precantes, qui solus hos largiri potest. Cetera aut per Dn. ⟦Spens⟧° scribam, aut hic ipse plenius referet. Communicabo enim cum hoc fideliter omnia, quae mihi comperta sunt. Nunc extra arcanum scribendi modum paucula adhuc adnectam.
+
+Princeps Auriacus lento morbo paene consumitur. Interim tamen ex consuetis negotiis nihil omittit. Eius loco hodie in castra it Princeps Henricus frater, postquam superioribus diebus nuptias celebravit cum comitissa Solmensi, quae fuit in Gynecaeo Reginae nostrae. Hoc agunt, ut si ulla ratione fieri queat, Bredanam obsidionem vel vi interrumpant. Magnae molis et periculi conatus erit. Deus adsit cordatis viris, ut strenue et prudenter rem conficiant. In Anglia classis navium paene C. iam fere instructa est. Princeps et Bukingamius in eam fecerunt sumptus et rem magnam aggressuri videntur. Motus civiles in Gallia valde intempestivi sunt. Utinam commoda aliqua interventione sedari possent! In Italia bellum contra Genuenses inceptum est, occupatis a Sabaudo aliquot illorum oppidis. In Valle Telina extra Rivam iam recepta sunt a confoederatis omnia. Litteras Legatorum, quas D:ni Ordines accipiunt, procul dubio communicabit Dn. Rutgersius. Constantinopolitanae confirmant, alienos esse Turcas a pace inter Caesarem et Bethlenium, et Polonis certum imminere ab his bellum, cum Cosacos Zaprovienses cohercere aut nolint, aut non possint. Scribunt ex Silesia et aliis locis finita vel prorogata potius esse Comitia Polonica, qua de re certiora mox expecto. Bene valeat Ill:ris Gen:tas Tua. Deus S. R. M:tem et illam servet quam diutissime incolumes. Hagae Comitis 1/11 Aprilis, 1625.
+
+Audio Fickium, qui est apud Magdeburg. Administratorem, in Sueciam venturum esse. Homo est vanus, et ad res magnas ac secretas non tantum ineptus, sed etiam dubiae fidei. Circumspecte igitur cum illo agendum. Multa hic Principi et Ordinibus promisit, sed nihil praestitit. Haec, ut debui, candide monere volui.
+

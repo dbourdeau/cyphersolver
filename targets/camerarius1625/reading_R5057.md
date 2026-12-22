@@ -1,60 +1,30 @@
-# R5057 (The Hague, 8/18 April 1625): the enciphered words read in their sentences
+# R5057: Ludwig Camerarius to Axel Oxenstierna, The Hague, 8/18 April 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 28; strict (decode = reading): 14; read with corrections or gaps: 13; not read: 1.
+Runs of numbers: 28. Given by the key: 23, namely 15 on the copy's own numbers (no mark) and 8 with lost numbers taken from the print (⁺). Words taken from the print: 5 (°). Open: 0.
 
-- P1 run 01: ut Va-legon serio reip. curam susciperet, [line break] {[...]} 23,28,26,33,14 esse  
-  English: (not read; decodes ?n)
-- P1 run 02: susciperet, ?,10. {vivis} esse  
-  English: the living
-- P1 run 03: 23,28,26,33,14 esse {desiit} Germa-nus Alcimo vel maxime  
-  English: ceased
-- P1 run 04: In horas exspe-ctamus ab eo {legatum} ad Eutropium  
-  English: envoy
-- P1 run 05: pro singulari sua prudentia statim in {regni} prim-...  
-  English: of the kingdom
-- P1 run 06: Qualis enim ille [line break] {[a]rtifex~} sit, in praesenti negotio  
-  English: craftsman, schemer
-- P1 run 07: Scripsit enim Dauid (quamvis {Anstruterus~} hoc fieri non posse  
-  English: Anstruther
-- P1 run 08: nobis affirmaverit) se {legatos} suos ad  
-  English: envoys (acc.)
-- P1 run 09: se 53,...,47. suos ad [line break] {conventum~} huc missurum consti-  
-  English: assembly (acc.)
-- P1 run 10: huc missurum consti-tuto {die~} quem saepius in meis  
-  English: day
-- P1 run 11: illum in tempore quam amplissi-ma {mandata} ad Varronem trans-  
-  English: instructions
-- P2 run 12: et nunc quoque plaerosque {Saxoniae} 11,48,28,...  
-  English: of Saxony
-- P2 run 13: plaerosque 14,...,30,20. {principes~} nolentes volentes ad se traxerit  
-  English: princes
-- P2 run 14: cum Pericle adhuc censent, unum- quemque {regem~} seorsum  
-  English: king
-- P2 run 15: quemque 73,...,9. seorsum {exercitum~} ducere debere, et de mediis  
-  English: army (acc.)
-- P2 run 16: neque dubium est, in dicto {conventu} ea facile inveniri posse  
-  English: assembly (abl.)
-- P2 run 17: Omne fundamentum in eo erit, ut commune {foedus~} fiat, quo Ulysses  
-  English: alliance
-- P2 run 18: fiat, quo Ulysses {constringatur~} ne elabi posset  
-  English: be bound
-- P2 run 19: Statim tum apparebit, an {syncere~} Lentulus publicam, an suam rem  
-  English: sincerely
-- P2 run 20: an suam rem ... agat: {explorandi~} causa huc ingeret(?)  
-  English: of finding out
-- P2 run 21: -serit, an juvandi {nos} Et ex eo Sextum  
-  English: us
-- P2 run 22: nec- ...naturae {mandata} accipiat  
-  English: instructions
-- P2 run 23: accipiat. {[B]elinius~} ... febri laborans adhuc hic  
-  English: Bellin
-- P2 run 24: De Al-cimo(?) nihil prorsus audimus. Dn. {Spens} ... vicinia hodie huc venturus  
-  English: Spens
-- P2 run 25: quae isthic ... -esse poterit. Veneti {legationem} adornant ad Ulyssem  
-  English: embassy
-- P2 run 26: Toto ... coniungat, qui Lentulo minus {fidunt} et Gedeoni securitatem  
-  English: trust
-- P3 run 27: ad ... -ptam ferent. Ab {unitis} etiam ... tam Principibus quam Civitatibus  
-  English: united (abl.)
-- P3 run 28: Inter alia nos roga-vit, ut curam haberemus {evangelicorum~} in Antonia, qui inter spem  
-  English: of the Protestants
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5057.md.
+
+## Letter of 8/18 April 1625 (Schybergson no. XXIII, pp. 192-196)
+
+S. P. Illustris ac Generose Domine. Dum nos anxie laboramus, ut Ucalegon (Rex Angliae) serio Reip. curam susciperet, is ⟦in vivis⟧ esse ⟦desiit⟧. Germanicus (Princ. Walliae) Alcimo (Regi Hispaniae) vel maxime infensus officium spero faciet. In horas exspectamus ab eo ⟦legatum⟧ ad Eutropium (Regem Bohemiae) atque interim ipsi per nos nihil praetermittemus, ut Drusus (Princeps Walliae) salutaria consilia amplectatur. Non dubito, Gedeonem (regem Sueciae) pro singulari sua prudentia statim in ⟦regni⟧ primordio curaturum, ut eius animum sibi devinciat. Nam alioquin Ulysses (Rex Daniae) pro more praeveniet, et hoc praecipue aget, ut ad nutum suum Germanicum (Principem Walliae) habeat. Qualis enim ille ⟦artifex⟧⁺ sit, in praesenti negotio et rerum statu experiemur. Scripsit enim Davidi (regi Bohemiae), quamvis ⟦Amstruterus⟧⁺ hoc fieri non posse nobis affirmaverit, se ⟦legatos⟧ suos ad ⟦conventum⟧⁺ huc missurum constituto ⟦die⟧°, quem saepius in meis indicavi, et ursi, ut Sc. quoque Africanus (Rex Sueciae) ad illum in tempore quam amplissima ⟦mandata⟧ ad Varronem (Rutgersium) transmitteret. Quod sane ut fiat, necesse omnino est, et Josephus (Camerarius) eam ob causam non est sine sollicitudine.
+
+Quamvis enim Lentulus (Rex Angliae) suo ingenio optimas Gedeonis (Regis Sueciae) rationes nonnihil perturbaverit, et nunc quoque plaerosque ⟦Saxoniae principes⟧° nolentes volentes ad se traxerit, certum tamen est, longe plures maiori affectu et certiori confidentia in Sc. Africanum (regem Sueciae) ferri, inprimis etiam Areopagitas (Ordines Belgicos). Hi enim una cum Pericle (Auraico) adhuc censent unumquemque ⟦regem⟧° seorsim ⟦exercitum⟧⁺ ducere debere, etiam de mediis iam etiam inter nos consultatur, neque dubium est, in dicto ⟦conventu⟧ ea facile inveniri posse. Omne fundamentum in eo erit, ut commune ⟦foedus⟧⁺ fiat, quo Ulysses (Rex Daniae) ⟦constringatur⟧⁺ ne elabi posset, aut Gedeoni (Regi Sueciae) laudabilem suam intentionem infringere. Statim tum apparebit, an ⟦syncere⟧⁺ Lentulus (Rex Daniae), publicam, an suam rem agat: ⟦explorandi⟧° causa huc miserit, an iuvandi ⟦nos⟧. Et Sc. Africanus (Rex Sueciae) certior fiet, quid de futuris iudicare ac statuere debeat. Toto igitur animo exopto, ut nisi alius ex Biscaia (Suecia) mox venit, saltem Gellius (Rutgersius) mature ⟦mandata⟧ accipiat.
+
+⟦Belinius⟧° ex febri laborans adhuc hic subsistit, ab Andrea (elect. Brandeb.), ad quem accurate perscripsit, litteras exspectans. Lentulus (Rex Daniae) ad Aurelium (elect. Brandeb.) venire voluit, et iam fortassis inter se collocuti sunt. De Aloisio (elect. Saxonico) nihil prorsus audimus. Dn. ⟦Spens⟧ ex vicinia hodie huc venturus, et simul iter in Biscaiam (Sueciam) ingressurus est, ut iam mihi indicatum fuit. Cum eo aut denuo scribam, aut certe oretenus cuncta conferam quae isthic referre poterit. Nescio an ex Cypro (Anglia) interea aliquid litterarum acceperit.
+
+Veneti (Ord. Belgici) ⟦legationem⟧ adornant ad Ulyssem (Regem Daniae) cui persuadere conabuntur, ut Gedeonem (Regem Sueciae) impellere potius, quam impedire velit, et cetera, quae ad remp. sunt necessaria. Postea cum Gedeone (Rege Sueciae) quoque eadem ratione agent. Vir bonus est, qui mittitur, et quamvis antea in Tuscia (Dania) laute habitus fuit, tamen magno est in Sc. Africanum (Regem Sueciae) studio et affectu. Reip. autem et bonae causae inprimis amans, bona fide, ut spero, geret hoc negotium. Mihi consultum videtur, ut Sc. Africanus (Rex Sueciae) sine mora cum Graecis (Hanseaticis) agat ut hos sibi coniungat, qui Lentulo (Regi Daniae) minus ⟦fidunt⟧ et Gedeoni (Regi Sueciae) securitatem suam acceptam ferent. Ab. ⟦unitis⟧ etiam tam Principibus quam Civitatibus pronior in Sc. Africanum (Regem Sueciae) animus, et promptiora subsidia ab illis exspectanda. Mansuetus (Camerarius) a Gedeonis (Regis Sueciae) nota sibi magnitudine animi, prudentia et heroica virtute cuncta sibi pollicetur, illum tali tempore verae laudis iter continuaturum esse.
+
+Fabius (Radzivilius) ad Eutropium (Regem Bohemiae) breviter, sed nervose scripsit. Excerpta quaedam ex eius litteris hic adiunxi, quae velim in arcano habeantur, vel lecta potius in ignem coniiciantur. Quod ut de sua epistola fieret, Fabius (Radzivilius) iusserat, et nos fecimus. Nam si de hoc litterarum inter Fabium (Radzivilium) et Eutropium (Regem Bohemiae) commercium quidquam Sostheni (Regi Poloniae) innotesceret, mehercle Otto (Radzivilius) in summum discrimen incideret. Inter alia nos rogavit, ut curam haberemus ⟦evangelicorum⟧⁺ in Antonia (Polonia), qui inter spem et metum exspectent meliora tempora. Certe si Sc. Africanus (Rex Sueciae) versus Sicambriam (Silesiam) moveret, existimandum est, multos ex illis ad eum accessuros esse. Ad Alexandrum (Bethlen Gabor) etiam respiciunt, quem Severum (Caesarem) hactenus circumducere certum, donec videat, quo in Hispania (Germania) res evasurae sint. Et de his quidem hactenus. Nunc pro more alia quaedam breviter subiungam.
+
+Principis Auraici infirmitas longa et diuturna est, et una in Deo spes recuperandae valetudinis. Praevisa autem in casum humanum omnia. Princeps Henricus cum magno validoque exercitu tentabit, si ulla ratione, sive vi, sive diversione aliqua, Bredam ab obsidione liberare possit. In hac non tam annonae gravitas, quam varii morbi grassantur, et M. Spinola vitam potius, quam urbem deserere velle videtur. Iam mihi nunciatur, Equitatum eius paene omnem a castris seditiose secessisse, et plaerosque milites cum tumultu postulare panem et pecuniam. Se Deus tali ratione miseram Civitatem servare vellet, ipsius omnis futura esset gloria. Eremitae victoria in mari Peruano, qua 16 Hispanorum naves depressisse, 12 captivas abduxisse, iam saepius ex ipsa Hispania perscriptum fuit, confirmatur. Classis Anglica 80 navium numerum superat. Vehet 10:m militum. In Lusitania et Castilia Portus nullis fere navibus bellicis in tuto sunt, si eo Angli appellerent, res esset maximi momenti. In Gallia Jesuitae turbare omnia pro more satagunt. Sed spes bona, fluctus illos brevi compositos iri. In Italia gliscit bellum, et Genua iam obsideri a Sabaudo et Diguerio sperant. Certiora mox habebimus. Cetera ex adiunctis chartis percipi possunt, et plura, ut puto, Dn. Rutgersius perscribet et mittet. Bene valeat Ill:ris Gen:tas Tua, consueto favore me prosequens. Loco solito, 8/18 Aprilis, anno 1625.
+

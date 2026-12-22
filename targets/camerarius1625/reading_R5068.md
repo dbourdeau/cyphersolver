@@ -1,74 +1,28 @@
-# R5068 (The Hague, 17/27 June 1625): the enciphered words read in their sentences
+# R5068: Ludwig Camerarius to Axel Oxenstierna, The Hague, 17/27 June 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 35; strict (decode = reading): 18; read with corrections or gaps: 14; not read: 3.
+Runs of numbers: 35. Given by the key: 27, namely 21 on the copy's own numbers (no mark) and 6 with lost numbers taken from the print (⁺). Words taken from the print: 8 (°). Open: 0.
 
-- P1 run 01: prioribusque addere licuit. {[...]} interea  
-  English: (not read; decodes ?psit)
-- P1 run 02: ...28,15. interea {Vosbergius~} hunc [...]rum, et aliquam  
-  English: Vosbergen
-- P1 run 03: Insperato enim rectius {regis Sueciae~} 72,89... (after a dot)  
-  English: of the King of Sweden
-- P1 run 04: ...19,80. {responsum~} Ulyssis  
-  English: answer
-- P1 run 05: 74,38. Ulyssis {legato} [...]te apparuisse, non recte  
-  English: envoy (dat./abl.)
-- P1 run 06: non recte illud acceptum, [in]commodum illud ac {sincerum~} fuis-[se]  
-  English: sincere
-- P1 run 07: ac ...83,9. fuis-[se]. {Danum} igitur in eo perstitisse  
-  English: the Dane (acc.)
-- P1 run 08: [im]possibile esse, ut a ceteris {sustentetur} (next line) ?2,13,75...  
-  English: be supported
-- P1 run 09: ut a ceteris ...95,108. {[...]} aliquas  
-  English: (not read; decodes ?rtiur)
-- P1 run 10: 98,73. aliquas {exercitus~} Sed [...] vidisset alter  
-  English: army
-- P1 run 11: rem aliter se habere, [at]que ideo {conventum~} 6,77... (after a dot)  
-  English: assembly (acc.)
-- P1 run 12: ideo ...98,69. {Hagensem~} prosequendum, hunc tandem  
-  English: of The Hague
-- P1 run 13: tandem annuisse, [...] promissisque {[...]} 9,100... (after a dot)  
-  English: (not read; decodes au?s?e)
-- P1 run 14: ...107,32. {missurum} Gedeon  
-  English: about to send
-- P1 run 15: 83,9. [...] Gedeon {idem} 4,90... (after a dot)  
-  English: the same
-- P1 run 16: Gedeon 21,63,41,52. {facturus} esset. Quae [cu]m ita sint  
-  English: about to do
-- P1 run 17: accuratius, quid facto opus sit, ut et {temporis~} 59,91... (after a dot)  
-  English: of time
-- P1 run 18: ut et ...28,14. {causae} ipsius habeatur ratio  
-  English: of the cause
-- P1 run 19: [...]m peculiarem {legatum} 69,33... (after a dot)  
-  English: envoy
-- P1 run 20: peculiarem ...38,52. {mitti} [...]causa non est, forte Gellio  
-  English: be sent
-- P1 run 21: forte Gellio in solemni {[a]rma~} 9,31... (after a dot)  
-  English: arms
-- P1 run 22: ...112,30. {mandari} posset, etiam in  
-  English: be entrusted
-- P1 run 23: posset, etiam in [con]ventum {ad concludendum~} si Scip. [A]fricani  
-  English: to conclude
-- P1 run 24: si Scip. [A]fricani {conditionibus} satisfa[...]  
-  English: conditions
-- P2 run 25: In quibus tamen omne[m] {moderationem} quantum fieri potest  
-  English: moderation
-- P2 run 26: Sunt etiam alia plura, qu[ae] {conventum} illum suadent, ac postula[re]  
-  English: assembly (acc.)
-- P2 run 27: ut etiam Vcale-gon {constringatur~} ad servand[um]  
-  English: be bound
-- P2 run 28: ad servand[um] {promissa} et inter Gedeonem ac  
-  English: promises
-- P2 run 29: et inter Gedeonem ac {Danum} tollatur in futurum omnis  
-  English: the Dane (acc.)
-- P2 run 30: tollatur in futurum omnis {diffidentia~} tum ut etiam respectu Sosthenis  
-  English: distrust
-- P2 run 31: quantum fecit hactenus. Certe {hic conventus~} multorum corda aperiet  
-  English: this assembly
-- P2 run 32: quod Marcus cum expressa [...] conditione {pecuniam} promisit, si  
-  English: money
-- P2 run 33: promisit, si {Hagae} fiat inter ceteros  
-  English: at The Hague
-- P2 run 34: (ipse enim [...] pars esse non cupit) {confoederat[io]~} Scio 55,90... (next line)  
-  English: confederation
-- P2 run 35: pars esse non cupit) ... Scio {hanc} non cariturum suis difficultatibus  
-  English: this
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5068.md.
+
+## Letter of 17/27 June 1625 (Schybergson no. XXXVI, pp. 251-253)
+
+S. P. Illustris ac Generose Domine. Dilato Josephi (Camerarii) itinere ad dies aliquot ex inopinato impedimento has etiam submittere, prioribusque addere licuit. ⟦Scripsit⟧⁺ interea ⟦Vosbergius⟧° huc iterum, et aliquam meliorem nobis spem praebuit. Inspecto enim rectius ⟦Regis Sueciae responso⟧° Ulyssis (regis Daniae) ⟦legato⟧ dato, apparuisse, non recte illud acceptum, sed commodum illud ac ⟦sincerum⟧° fuisse. ⟦Danum⟧ igitur in eo perstitisse, impossibile esse, ut a ceteris ⟦sustentetur tertius⟧° aliquis ⟦exercitus⟧. Sed cum ursisset alter, rem aliter se habere, atque ideo ⟦conventum Hagensem⟧ prosequendum, hunc tandem annuisse, promisisseque ⟦suos se missurum⟧° si Gedeon (rex Sueciae) ⟦idem facturus⟧ esset.
+
+Quae cum ita sint, ne Sc. Africanus (rex Sueciae) Reip. deficisse dici possit, deliberandum erit accuratius, quid facto opus sit, ut et ⟦temporis⟧° et ⟦causae⟧ ipsius habeatur ratio. Sin peculiarem ⟦legatum mitti⟧ causa non est, forte Gellio (Rutgersio) in solemni ⟦forma mandari⟧⁺ posset, etiam in eventum ⟦ad concludendum⟧ si Scip. Africani (regis Sueciae) ⟦conditionibus⟧ satisfactum fuerit. In quibus tamen omnem ⟦moderationem⟧ quantum fieri potest, adhibitam iri non dubitat Mansvetus (Camerarius). Sunt etiam alia plura, quae ⟦conventum⟧ illum suadent, ac postulare videntur, inprimis ut etiam Ucalegon (rex Angliae) ⟦constringatur⟧° ad servanda ⟦promissa⟧ et inter Gedeonem (regem Sueciae) ac ⟦Danum⟧ tollatur in futurum omnis ⟦diffidentia⟧° tum ut etiam respectu Sosthenis (regis Poloniae) ineatur ratio, ut et Sc. Africano (regi Sueciae) inde aliqua utilitas accedere et in posterum Primislaus (rex Poloniae) tantum Reip. in Hispania nocere non possit, quantum fecit hactenus.
+
+Certe ⟦hic conventus⟧⁺ multorum corda aperiet, et saltem in futurum res nostras firmabit, ne prorsus causa communis pro desperata ac deserta habenda sit. Accedit, quod Marcus (rex Galliae) cum expressa hac conditione ⟦pecuniam⟧ promisit, si ⟦Hagae⟧ fiat inter ceteros (ipse enim pars esse non cupit) ⟦confoederatio⟧⁺. Scio ⟦hanc⟧ non carituram suis difficultatibus, sed consultandum tamen esse videtur de rei summa, et eventus permittendus Deo, qui benedicet rectis consiliis.
+
+Dicitur Severus (Caesar) Legatos misisse ad Graecos (Hanseaticos), quod si verum est, forte ad Ulyssem (regem Daniae) potissimum venient. Nisi magno animo persistamur in praeclare coeptis, satius fuisset, nunquam se movisse. Josephus (Camerarius) brevi, nisi profectio eius impediet, scribet plura. Iterum atque iterum quam opt. valeat Ill:ris Gen:tas Tua, atque ut facit causae communi, mihique favere perget. Loco solito, 17/27 Junii, anno 1625.
+
+P. S. Illustris ac Generose Domine. Cum obsignatum fasciculum misissem ad Dn. Rutgersium nunciari mihi iussit, se ob imbecillitatem virium nunc in Sueciam scribere non posse, petereque, ut hanc intermissionem eius nomine excusarem apud Ill. Gen:tem Tuam. Certe ab aliquo iam tempore non bene valet, et videtur metuendus esse morbus chronicus. Appetitus fere prostratus est. Spero tamen divina misericordia et Medici diligentia rem fore extra periculum. Inclusi hisce inscriptiones quasdam Bredae pub. affixas. De quatuor Regibus coniurantibus vanitas est insignis Hispanica ex ingenio gentis. Iterum B. V. Vir Illustris ac Generose. Dat. ut in litteris, 17/27 Junii anno 1625. Illustri ac Generoso D:no, Dn. Axelio Oxenstiern. S. R. M. Regnique Suecorum Cancellario. etc. etc. Domino s. s. obs. (L. S.)
+
