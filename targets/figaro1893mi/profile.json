@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "target": "figaro1893mi",
+  "title": "Le Figaro MI personal cipher notices (Sept-Oct 1893, 4 notices: cat. 6088, 6112, 8424, 6090)",
+  "documents": [
+    {
+      "id": "6088",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-09-14, classified notices, MI; Müller crop 18930914-MI.jpg",
+      "year": 1893,
+      "date": "1893-09-14",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+      },
+      "length": {
+        "tokens": 61,
+        "unit": "symbols",
+        "file": "notices/6088/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller Gallica crop 18930914-MI.jpg (SHA-256 5c231c586fccc075863502b099327f584e6d7c2d475461d0e328b40c591b601a; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6112",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-09-23, classified notices, MI; Müller crop 18930923-MI.jpg",
+      "year": 1893,
+      "date": "1893-09-23",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+      },
+      "length": {
+        "tokens": 10,
+        "unit": "symbols",
+        "file": "notices/6112/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18930923-MI.jpg (SHA-256 aa22014d4db0c346d89e96ac1a0db3c05a8f5308e41f71fd5d311889248343d8; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "8424",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-09-29, classified notices, Mi.; Müller crop 18930929-MI.jpg",
+      "year": 1893,
+      "date": "1893-09-29",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+      },
+      "length": {
+        "tokens": 18,
+        "unit": "symbols",
+        "file": "notices/8424/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18930929-MI.jpg (SHA-256 9a4ba20c9dfe7a91ea0365a76cdd97127d32662dabd98482072b385102266876; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6090",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1893-10-04, classified notices, MI. Luchois; Müller crop 18931004-MI.jpg",
+      "year": 1893,
+      "date": "1893-10-04",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+      },
+      "length": {
+        "tokens": 31,
+        "unit": "symbols",
+        "file": "notices/6090/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Directly transcribed from Didier Müller Gallica crop 18931004-MI.jpg (SHA-256 8f569bff69fc937c034e4abee65b15018d14ec44e69489d4c2e20352d3c8efb5; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1893 MI hybrid substitution: reciprocal letter involution on the first 18 letters (a..r <-> r..a, C+P=17, with uppercase B consistently encoding q) paired with a 27-complement numeric tail for the final 9 letters (9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 19,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "partly alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, mi-table-alphanumerique.md lines 39-40 and reprise5-lectures.tsv line 4, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026), and Lance Skarada (cyphersolver issue #2950)."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, joint ciphertext-only cryptanalysis of 1893 MI notices #6088 and #6090, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 59 enciphered tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "1893 MI hybrid substitution: reciprocal letter involution on the first 18 letters (a..r <-> r..a, C+P=17, with uppercase B consistently encoding q) paired with a 27-complement numeric tail for the final 9 letters (9=r, 8=s, 7=t, 6=u, 5=v, 4=w, 3=x, 2=y, 1=z).",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Zero-free-parameter reciprocal involution (a..r <-> r..a) + 27-complement numeric tail (9..1 = r..z) recovered jointly from #6088 and #6090.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #6088, #6112, #8424, and #6090 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read on 29 Nov 2026 (mi-table-alphanumerique.md lines 39–40 for #6088/#6090; reprise5-lectures.tsv line 4 for #8424)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key and readings for all four Sept–Oct 1893 MI notices on 7 Dec 2026 (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/)."
+      },
+      {
+        "who": "lskarada",
+        "role": "verification",
+        "note": "Independent confirmation of the same key and readings in cyphersolver issue #2950."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed all four Gallica facsimiles."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Independent visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6088",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "I kiss you from head to toe, with a long stop at two stations that I miss very much.",
+        "read_share": 0.588235,
+        "cipher_words": 17,
+        "holes": 7,
+        "transcription": "notices/6088/transcription.txt",
+        "decryption": "notices/6088/decryption.txt",
+        "reading": "notices/6088/reading.md",
+        "translation": "notices/6088/translation.md"
+      },
+      {
+        "doc": "6112",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "MI — Bar — Dra de sam — hope for news, letter — Bran.",
+        "read_share": 0.0,
+        "cipher_words": 3,
+        "holes": 3,
+        "transcription": "notices/6112/transcription.txt",
+        "decryption": "notices/6112/decryption.txt",
+        "reading": "notices/6112/reading.md",
+        "translation": "notices/6112/translation.md"
+      },
+      {
+        "doc": "8424",
+        "language": "fr",
+        "state": "decoded, not read",
+        "summary": "Decoded raw output `q bon te ret ru vied vit` (Reinhard proposes 'Bon, ta lettre lue. Viens vite'); marked decoded, not read.",
+        "read_share": 0.285714,
+        "cipher_words": 7,
+        "holes": 5,
+        "transcription": "notices/8424/transcription.txt",
+        "decryption": "notices/8424/decryption.txt",
+        "reading": "notices/8424/reading.md",
+        "translation": "notices/8424/translation.md"
+      },
+      {
+        "doc": "6090",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Heartbroken, being alone until Saturday; if anything (siquid), Tuesday, no.",
+        "read_share": 0.571429,
+        "cipher_words": 7,
+        "holes": 3,
+        "transcription": "notices/6090/transcription.txt",
+        "decryption": "notices/6090/decryption.txt",
+        "reading": "notices/6090/reading.md",
+        "translation": "notices/6090/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.4706,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Replay across 4 notices: 16/34 words exact (47.1%), 18 marked holes (`in` = `je` included in #6088; #8424 marked `decoded, not read`).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6088 z = 7.56; #6090 z = 6.55); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "#6088/#6112/#8424/#6090 telegraphic abbreviations, compositor slips, and open digit 0 in #6090 fr90",
+        "blocker": "too-short"
+      }
+    ]
+  }
+}
