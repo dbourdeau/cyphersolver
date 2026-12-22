@@ -1,6 +1,6 @@
-# krag1660 (Catalogue #5490): Frederick III's Chancery to Otto Krag and Gosche von Buchwaldt, Dispatch No. 12 (1660)
+# krag1660 (Catalogue #5490, #5491, #5492, #5493): Frederick III's Chancery and Otto Krag / Gosche von Buchwaldt (The Hague, 1660)
 
-Status: attempted, open (decoded in part; key replay 303 of 500 words = 60.6% across Frames 21r-22l; classified as `not read` / `decoded, not read`).
+Status: read in part (#5491 read at 20/21 = 95.2%; #5492 read in part at 41/47 = 87.2%; #5493 read in part at 15/17 = 88.2% using rebuilt key `K3` extended by `66=z` and 5 Stratum-2 codes in `key_5491_5493.tsv`, counting every repaired slip/uncertain word as a hole; #5490 Dispatch No. 12 remains `decoded, not read` at 303 of 500 words = 60.6% across Frames 21r-22l).
 
 ## Document and Archival Context
 
@@ -185,9 +185,58 @@ Because `docs/_check_reading.py` reports `not a reading` and unanchored nomencla
 - `38` (p2_L38) - read: 38; checked: image, decode, transcription; restored missed 38 after 1717 on 4435x3436 full-resolution scan (saafremt).
 - `97.21.58...16` (p2_L40) - read: 97, 58, 16; checked: image, decode, transcription; corrected from 94/56/71 on 4435x3436 full-resolution scan (instruction).
 
+## Unit 261380 Dispatches (#5491, #5492, #5493): Full Readings (17 Dec 2026)
+
+Three open catalogue dispatches written by Otto Krag and Gosche von Buchwaldt in The Hague to King Frederick III in February-April 1660 (Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit `261380`) use the exact same key `K3` (`key.tsv`, Stratum 1 `1-99` and Stratum 2 `100-2025+`), written in German prose with interspersed cipher runs:
+
+- **Catalogue #5491** (28 Feb / 9 Mar 1660, frame `263r`, scan `48902001`; dated/signed on `264r`, `48902002`): 85 numeric groups (33 distinct, 0 unread), **20/21 cipher words read (95.2%, `read`)** - 1 hole (single-letter scribal omission `f{+r}ieden`, counted as a hole under the rebuilt-key rule). Clear text `f263r_L07` corrected to `Schweden machen`. Files: `transcription_5491.txt`, `decryption_5491.txt`, `reading_5491.md`, `translation_5491.md`.
+- **Catalogue #5492** (26 Mar / 5 Apr 1660, frames `277r`, `278r`, `279l`, scans `48902015-48902017`; signed on `279r`): 3 cipher blocks, 218 numeric groups (52 distinct, 0 unread), **41/47 cipher words read (87.2%, `read in part`)** - 6 holes (3 repaired slips `al{s/t}o`, `mocht{e/c}n`, `sa{+c}he`; `[?b]erkennen` at `f278r_L04-L05` where `2` stands at the edge before `erkennen` against marginal `zuerkennen`; and `[?s]` + `[?aleinen]` in `f279l_L03` `damit [?s] [?aleinen] schaden tuhn` against marginal `... ihnen auch ... thuen bey ... tractaten`; plus clear-text ink-blot loss `[blot:er]wegen`). Clear text `f277r_L01` corrected to `deswegen fort gesandt`, and Block 3 translation/context corrected for German *damit* ("so that", not "lest"). Files: `transcription_5492.txt`, `decryption_5492.txt`, `reading_5492.md`, `translation_5492.md`.
+- **Catalogue #5493** (3 / 13 Apr 1660, frame `284r`, scan `48902022`; dated/signed on `285l`, `48902023`): 69 numeric groups (27 distinct, 0 unread), 100% Stratum 1 (`1-99`), **15/17 cipher words read (88.2%, `read in part`)** - 2 holes (`d{+e}ren` from `4 36 21 6 = ddren` on `f284r_L01`, closed-loop `6` verified on full-size scan; and single-letter scribal omission `{+i}st` on `f284r_L05`). Files: `transcription_5493.txt`, `decryption_5493.txt`, `reading_5493.md`, `translation_5493.md`.
+
+### Six Newly Attested Key Entries (`key_5491_5493.tsv`)
+
+Original `key.tsv` (154 entries) is preserved untouched for `verify_5490.py` SHA-256 integrity. `key_5491_5493.tsv` (160 entries, 0 conflicts with `key.tsv`, verified by `verify_5491_5493.py`) adds one missing Stratum-1 letter homophone (`66 = z`, Series 2 `z` right between `65 = -` and `68 = a`, discovered on human eye check of `#5491` `f263r_L01`) and five alphabetically ordered Stratum-2 codes attested in `#5491-#5492` (none of which occur in `#5490`):
+
+| code | value | alphabetical bounds in `key.tsv` | witness |
+| ---: | :--- | :--- | :--- |
+| 66 | z | `64 y`, `65 -` .. `68 a` (Series 2) | `#5491` `f263r_L01-L02` (`66 98 2 74 38 1 9 21 74 16 = zubefahren`) |
+| 267 | churfürst | `206 at` .. `500 -` | `#5491` `f263r_L02` (confirmed by marginal note `der Käyser undt Churfürst`) |
+| 590 | englischen | `589 england` .. `591 engelske` | `#5492` `f278r_L02` (`670 [franske] undt 590`) |
+| 1080 | käyser | `1077 kand` .. `1084 komme` | `#5491` `f263r_L02` (confirmed by marginal note `der Käyser undt Churfürst`) |
+| 1422 | pohlen | `1375 os` .. `1441 paa` | `#5491` `f263r_L05`, `f263r_L08` (confirmed by interlinear gloss `Pohlen`) |
+| 1703 | schwedische | `1702 sverrig` .. `1704 suenske` | `#5492` `f277r_L05` (confirmed by marginal note `in Schwedische hände`) |
+
+### Independent Blind Transcription and Paleographic Audit (#5491-#5493)
+
+The initial blind double transcription was performed by two isolated AI sessions (`Blind Reader A` and `Blind Reader B`). Each received only cropped cipher-only images of all 5 blocks without `key.tsv` or marginalia; raw token agreement was 341/372 (91.7%, ~97% modulo virgule/dot splits). Every disagreement and reader-flagged doubt was settled on 6x-12x full-resolution zooms from the 4473x3436 Rigsarkivet scans, and the most doubtful groups (`#5491` `f263r_L01` `66`, `#5492` `f277r_L02` `97`, `f277r_L06` `23 3 16`, `f278r_L01-L05` `22 1 / 9 74 / 2 / 74 21`, and `f279l_L03` `9 4 [smudged] 11 23` and `22 31 86 6 84 49 37 16`) were additionally checked by human eye (Viktor Kvant) on unannotated/annotated zoom crops. Applying the pre-existing Stratum-1 table (`key.tsv`, 1-99 only, excluding `66 = z` and all 5 new S2 codes) to all 364 Stratum-1 letters of `#5491-#5493` yields a 17th-century German 5-gram Kneser-Ney score (`de17`) of 2.8412 bpt vs 100 random key permutations mean 6.8886 +/- 0.1685 (z = +24.02, beats 100/100 nulls; every individual block scores z = +11.96 to +14.94, 100/100 nulls).
+
+### Transcription doubts (#5491-#5493)
+
+- `66` (#5491 f263r_L01) - read: 66; checked: image, decode, transcription; initially read as null `65` by AI, human eye check (Viktor Kvant) noted a closed loop on the second digit (`68`/`66`), identifying the two identical cursive `6`s of Series-2 `z` (`66 = z`, between `65 = -` and `68 = a`), yielding `zubefahren` verbatim.
+- `97` (#5492 f277r_L02) - read: 97; checked: image, decode, transcription; confirmed `97` by human eye (Viktor Kvant), scribal slip `97` (`t`) for adjacent `96` (`s`) in `al{s/t}o`.
+- `23 3 16` (#5492 f277r_L06) - read: 23 3 16; checked: image, decode, transcription; confirmed `23 3` and cursive `b`-shaped `6` in `16` by human eye (Viktor Kvant), scribal slip `3` (`c`) for `6` (`e`) in `mocht{e/c}n`.
+- `22 1 / 9 74` (#5492 f278r_L01-L02) - read: 22 1, 9 74; checked: image, decode, transcription; confirmed by human eye (Viktor Kvant) that no dot separates `22` and `1` (`221.`) and left-margin gloss overlaps the start of L02 (`P` before `9 74`), obscuring the `c` group of `sa{+c}he`.
+- `2 / 74 21` (#5492 f278r_L04-L05) - read: 2 (`b`), 74 21; checked: image, decode, transcription; `2` sits at the edge of L04 before `erkennen` (`[?b]erkennen`, marked as a hole; marginal note has `zuerkennen`, so `2` may be a clipped `29` = `z` or writer's slip).
+- `36` (#5493 f284r_L01) - read: 36 (`d`); checked: image, decode, transcription; corrected from `37` after PR #2616 image review and re-check on full-size scan `48902022` - closed loop of `6` matches `36` on L04, giving `4 36 21 6 = ddren` (writer's slip `d{+e}ren`, counted as a hole).
+- `74 16` (#5491 f263r_L02) - read: 74 16; checked: image, decode, transcription; Reader B flagged missing dot (`7416?`), 6x zoom shows `74` (`e`) + `16` (`n`, hooked-foot `1` matching `16` throughout) before virgule (`befahren`).
+- `37` (#5491 f263r_L03, #5492 f278r_L01, #5493 f284r_L03/L04/L05) - read: 37; checked: image, decode, transcription; scribe's `7` carries a small horizontal left hook that both blind readers flagged as `34?`/`37?`; 6x zoom confirms hooked `7` (`37 = e`) in `werden`, `diese`, `couuert`, `ander`, `gesendet`.
+- `16` (#5491 f263r_L04-L05) - read: 16; checked: image, decode, transcription; Reader A/B read `26` under interlinear gloss, 6x zoom shows curved-foot `16` (`n`) in `f{+r}ieden` and `aufzuhalten`.
+- `97` (#5491 f263r_L05) - read: 97; checked: image, decode, transcription; Reader A/B read `94`, 6x zoom confirms hooked `7` (`97 = t`) in `ist`.
+- `17` (#5492 f277r_L04, f279l_L01-L02, #5493 f284r_L03/L04/L05/L06) - read: 17; checked: image, decode, transcription; scribe's hooked `7` in `17` (`o`) resembled `14` (`m`) to both blind readers; 6x zoom confirms `17` (`o`) in `durchkommen`, `so`, `moglich`, `couuert`, `post`, `fort`, `worden`.
+- `47` (#5492 f277r_L04) - read: 47; checked: image, decode, transcription; Reader A/B read `44` (flagged `44/47`), 6x zoom confirms hooked `7` (`47 = m`) in `durchkommen`.
+- `670` (#5492 f278r_L02) - read: 670; checked: image, decode, transcription; Reader A/B flagged `640?` (competing `670`), 6x zoom confirms hooked `7` (`670 = franske`, already in `key.tsv`).
+- `876` (#5492 f278r_L04) - read: 876; checked: image, decode, transcription; Reader A read `876`, Reader B flagged `846?` (competing `876`), 6x zoom confirms `876` (`holland`, already in `key.tsv`).
+- `12` (#5492 f278r_L05) - read: 12; checked: image, decode, transcription; paper fold/blot clips the leading `1` of `12` (`k`) after virgule, leaving `2` clearly visible (`berkennen`).
+- `4` (#5492 f279l_L02) - read: 4; checked: image, decode, transcription; verso show-through over `4` (`d`) caused Reader A/B to flag `42?`/`43?`; 12x zoom confirms `4` (`differiren`).
+- `4 1 14` (#5492 f279l_L03) - read: 4 1 14; checked: image, decode, transcription; descender from `7` above splits `84 3 9` (`ich`) from `4 1 14 11 23` (`damit`); human eye check (Viktor Kvant) noted no visible dot between `9` and `4` (`94`) and show-through smudging on `1 14` before `11 23`.
+- `84` (#5492 f279l_L03) - read: 84; checked: image, decode, transcription; Reader A/B flagged `84?` (competing `89`), confirmed `84` (`i`, `aleinen`) by human eye (Viktor Kvant) alongside the scribe's hooked-`7` `37` (`e`, visually `34`-like).
+- `57` (#5493 f284r_L02, L05) - read: 57; checked: image, decode, transcription; Reader A read `57`, Reader B flagged `54?` (competing `57`), 6x zoom confirms hooked `7` (`57 = t`, `staten`, `fort`).
+- `97` (#5493 f284r_L05 pos 1) - read: 97; checked: image, decode, transcription; Reader A/B read `94`, 6x zoom confirms hooked `7` (`97 = t`, completing `post`, followed by scribal omission `{+i}st`).
+
 ## Remaining gaps
 
 - Unanchored codes across Frames 21r-22l (86 distinct 3-4-digit nomenclator types [96 tokens] and 3 open Stratum-1 types [4 tokens]) - blocker: open-codes; Letter A (frames 5r-9r, Blocks 1-4, bundled in LETTER-A.md and LETTER-A-CODES.tsv), unit 261375 frames f10-f20 & f23-f29, and external unit 261383/261380 glosses (verbatim snippets recorded; scans not in repository) have been aligned and mined, and remaining singletons require additional 1660 Hague witnesses.
+- Nine confirmed in-ink writer's slips, edge damage, or uncertain words across `#5491-#5493` (`#5491`: `F{+r}ieden`; `#5492`: `al{s/t}o`, `mocht{e/c}n`, `Sa{+c}he`, `[?b]erkennen`, `[?s]`, `[?aleinen]`; `#5493`: `d{+e}ren`, `{+i}st`) - blocker: illegible; counted as holes under the rebuilt-key rule (`#5491` 20/21 = 95.2% `read`, `#5492` 41/47 = 87.2% `read in part`, `#5493` 15/17 = 88.2% `read in part`).
 
 ## Escalation
 
