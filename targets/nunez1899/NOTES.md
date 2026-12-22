@@ -165,6 +165,13 @@ telegram, and open the three pairs not yet seen (17324 with 17323/17325, 17334/1
 His one open word, a smudge on 17334 p. 1 L4-L5, is to be checked on the image then. (Moved here from Remaining gaps on
 21 Dec 2026 at the page update: the checker refuses a `workable` blocker outside the open-avenues tier.)
 
+## Telegrams of 1893 and 1895 (cat. 10820, 10823-10825, issue #2976)
+
+Vincent Johansson found words of the 1899 tables in four press copies from Limantour to the financial agent in London. Five words match
+exactly (abrego, desvario, consulto, tornaguia, baba). The same code is probable for August 1893; the one match of November 1895 is too
+little to show it. Decoded in part, not read: six of about 65 words have a value. The texts and the check are in `copiadores1893/`. They are
+not documents of this profile.
+
 ## Remaining gaps
 
 - ampida (L06) - blocker: no-key-material; the contemporary translator left it blank; context and Limantour's answer
