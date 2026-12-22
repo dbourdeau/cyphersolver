@@ -63,3 +63,7 @@ Searched on 22 Dec 2026:
 ## Files
 
 `verification/` holds the two blind transcriptions, the hand seeds, the alignment and measuring scripts, and the frozen key (a copy of `key.tsv`). Run `python verification/measure.py` to repeat the test. `common.py` had its path made relative after the freeze, and trailing spaces were removed from `common.py`, `measure.py` and `seed.tsv`. Their hashes therefore differ from `FREEZE1.sha256`; the result is the same.
+
+## A second test, also failed
+
+A second, independent attempt by another AI agent also failed its registered test: 0.654 on page 2 of 81/34 (control 0.292; bar 0.85), and 0.610 on 81/36, reported only (control 0.258). Its protocol let image 26 show the clear text of the first three and a half lines of that page; with that limit corrected after the fact and the key unchanged it gives 0.762, still under the bar. That attempt and its key are not in this folder.
