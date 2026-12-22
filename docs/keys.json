@@ -1,6 +1,22 @@
 {
  "keys": [
   {
+   "id": "k-lanfredini1537",
+   "label": "Lanfredini's cipher, Lyon 1537 (numbers and drawn signs)",
+   "kind": "rebuilt here",
+   "by": "Yassin En Naimi (with Gemini, Claude and Codex)",
+   "year": 1537,
+   "note": "Homophonic: 21 to 91 in tens = a b d e g h l m; 92 83 74 65 56 = a e i o u; drawn signs for the rest. Recovered from the ciphertext alone, two signs corrected from DECODE R6000. targets/lanfredini1537/key.tsv."
+  },
+  {
+   "id": "k-decode-r6000",
+   "label": "Cifra Lanfredini Giovanni, 1537 (DECODE R6000)",
+   "kind": "DECODE key record",
+   "by": "Volume of cipher alphabets, Archivio di Stato di Firenze; dated 1865 by Yassin En Naimi",
+   "year": 1537,
+   "note": "Key table with a reference to filza 333. Probably drawn up from the letter itself by an earlier reader."
+  },
+  {
    "id": "k-figaro1885-ksv",
    "label": "KSV notice, Le Figaro 16 July 1885: letter 4 left out, pairs swapped, shifts 1 and 2 in blocks of ten (key.tsv)",
    "kind": "rebuilt here",
@@ -9310,6 +9326,18 @@
  ],
  "links": [
   {
+   "key": "k-lanfredini1537",
+   "target": "lanfredini1537",
+   "how": "rebuilt from",
+   "note": "Recovered from this letter alone; 59 of 62 cipher words"
+  },
+  {
+   "key": "k-decode-r6000",
+   "target": "lanfredini1537",
+   "how": "partial",
+   "note": "Found after the key was filed: corrected the barred 8 (e) and the plain b (t), and has 83 = e and 56 = u"
+  },
+  {
    "key": "k-figaro1885-ksv",
    "target": "figaro1885ksv",
    "how": "rebuilt from",
@@ -15581,6 +15609,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lanfredini1537"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-figaro1885-ksv"

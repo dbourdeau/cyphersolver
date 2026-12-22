@@ -5482,6 +5482,7 @@ Feuquières and Catinat); **B** partial key in print (Tomokiyo) or known family;
 
 ## Read or resolved here, and removed
 
+- **2333 — Giovanni Lanfredini, Lyon, 4 August 1537 (ASF, Mediceo del Principato 333, c. 225)**: key recovered from ciphertext-only by Yassin En Naimi (issue #2812), two signs corrected from the key table DECODE R6000; 59 of 62 cipher words, read; the cipher page is dated 30 July; removed 22 Dec 2026. See [`targets/lanfredini1537/`](targets/lanfredini1537/) and the [write-up](https://cyphersolver.com/lanfredini1537.html).
 - **6051 — Le Figaro personal advertisement headed CRAD, 1896-09-10**: read from existing decipherment (Mikael Hammarlind, credited in Didier Müller's index; solved again independently from the ciphertext alone by Anxo (@jgs), issue #2037), 167 of 167 letters; no write-up; removed 22 Dec 2026.
 - **5884 — Le Figaro personal advertisement headed PO, 1889-10-23**: read from existing decipherment (Reinhard, 25 Nov 2026, with Didier Müller's POYA table; matched independently by Anxo (@jgs), 12 Dec 2026, issue #2053), 32 of 32 coded signs; no write-up; removed 22 Dec 2026.
 - **5918 — KSV cipher notice in Le Figaro, 1885-07-16**: key recovered from the ciphertext alone, 49 of 50 letters; contributed by Anxo (@jgs) (issue #2052); removed 22 Dec 2026; [write-up](https://cyphersolver.com/figaro1885ksv.html).

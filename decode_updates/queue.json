@@ -1,6 +1,37 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "lanfredini1537": {
+   "writeup": "https://cyphersolver.com/lanfredini1537.html",
+   "hold": "HOLD: contributed transcription, key and reading (Yassin En Naimi, issue #2812, CC BY 4.0). Do not send them until the contributor agrees to DECODE use; metadata corrections may go. No image may be sent.",
+   "cite": "Yassin En Naimi, issue #2812 (19-22 Dec 2026): transcription, key, reading and the match of R6000 with the letter.",
+   "records": {
+    "R6000": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "fields": {
+      "sender": "Giovanni Lanfredini",
+      "origin_city": "Lyon",
+      "end_year": "1537"
+     },
+     "note": "Key table 'Cifra Lanfredini Giovanni', 1537, 'Carteggio Universale Mediceo Filza N. 333'. The ciphertext is identified: Archivio di Stato di Firenze, Mediceo del Principato 333, c. 225r, Lyon, 30 July 1537 (letter finished 4 August). The table's values decipher it. It repeats shapes that occur once in that letter, so it was probably drawn up from it. Two null signs are listed under the table.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    }
+   },
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 333, c. 225r-v (PAD 333/0464_C_225_R, 0465_C_225_V)",
+     "what": "Giovanni Lanfredini, Lyon, 30 July and 4 August 1537, to an unnamed prelate. Italian, mostly clear, with ten lines holding homophonic cipher in two-figure numbers and drawn signs (303 signs, nulls). Key: recovered from the ciphertext by the contributor; key table R6000. 59 of 62 cipher words deciphered. Suggested as a new record linked to R6000, proposed status Decrypted.",
+     "transcription": [
+      "targets/lanfredini1537/transcription.txt"
+     ],
+     "reading": "targets/lanfredini1537/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "croissy1660": {
    "writeup": "https://cyphersolver.com/croissy1660.html",
    "key": null,
