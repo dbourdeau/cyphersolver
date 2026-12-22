@@ -30,7 +30,7 @@
     "image_quality": "good"
    },
    "length": {
-    "tokens": 685,
+    "tokens": 686,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
@@ -138,6 +138,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Period 7 from the index of coincidence, key learned on 23 segments and measured on 11 held-out segments against 200 controls; the recovered key word is the code word of the telegram heading.",
+  "key_evidence": "Held-out passages: the key learned on 23 of the 34 segments scores -2.495 on the 11 held out, against -7.794 for the best of 200 controls. The key word it spells, DAMASCO, is the code word typed in the telegram's own heading, which the search was not given.",
   "contribution": [
    "transcription",
    "key recovered"

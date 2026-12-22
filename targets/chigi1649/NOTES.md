@@ -5,7 +5,7 @@ Method: key recovered based on adjacent plaintext. The nunciature's clear regist
 
 ## The letters
 
-Giovanni Giacomo Panzirolo, secretary of state of Innocent X, to Fabio Chigi, nuncio at Cologne and papal mediator at Münster, later Pope Alexander VII. Rome, 2, 9 and 23 January (two letters) and 6 and 13 February 1649 (two letters each). They come in the first weeks after the Peace of Westphalia: whether it will be carried out, the money to pay off the Swedish army, the war still going on between France and Spain, the Catholics of Holland, Lingen and Jülich, Venice asking for help against the Turks, and the troubles in France.
+Giovanni Giacomo Panzirolo, secretary of state of Innocent X, to Fabio Chigi, nuncio at Cologne and papal mediator at Münster, later Pope Alexander VII. Rome, 2, 9 and 23 January (two letters) and 6 and 13 February 1649 (two letters each). They come in the first months after the Peace of Westphalia: whether it will be carried out, the money to pay off the Swedish army, the war still going on between France and Spain, the Catholics of Holland, Lingen and Jülich, Venice asking for help against the Turks, and the troubles in France.
 
 Scans: `https://digi.vatlib.it/view/MSS_Chig.A.II.44` (ff. 2r, 10r, 21r, 22r, 30r, 31r, 37r, 38r) and `https://digi.vatlib.it/view/MSS_Chig.A.II.47`.
 
@@ -42,7 +42,7 @@ Digits were set down as they look on the page, also where they do not fit.
 ## Open
 
 - Groups with no value: 563 at the end of f. 2r, 366 at the end of f. 10r, 3 and a blot at the end of f. 21r (the register has *hora*), 219 and a blot at the end of f. 30r (the register has *grandemente*), 36 at the end of f. 37r, 3645 at the head of f. 38r.
-- 26045, 19745 and 22845 end in 45 and not 46. Whether 45 is a third ending or a way of writing 46 is not settled.
+- 19745, 20645, 22845, 26045, 26345, 67645 and 70245 end in 45 and not 46. Whether 45 is a third ending or a way of writing 46 is not settled.
 - The volume holds 52 more cipher letters of Panzirolo, from 9 January (f. 9r) to 4 December 1649 (f. 277r). By date, each has an entry in the register, ff. 210v-232r; the texts were not compared one by one.
 - Test on a letter not used for the key: f. 194r, 14 August 1649. The first 40 groups or so give *Si e inteso l'[7935] che la Republica di Venezia ha dato al Sig Contarini, e pero N.S. pigliara quanto prima*. The register, f. 226r, has the same words, with *ordine* for 7935, a code the key does not have.
 

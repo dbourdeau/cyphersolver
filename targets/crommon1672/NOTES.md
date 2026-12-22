@@ -35,7 +35,7 @@ Both are on the archive's site in open viewing. The register's clear copy was fo
 4. The six code words have no value from the ciphertext. The clear copy gives each, and each fits every place it occurs: 573 van (3 times), 371 doen (twice; once as "doen" + clear "lick" = doenlick), 355 daer, 564 Trouppes, 569 tijdt, 521 Stadt.
 
 ## Who read it before
-The States General's office: their register holds the same letter in clear (scans 0549-0550), so it was readable in 1672. Our contribution is the alphabet key, found from the ciphertext, and the check against the clear copy. We found no print and nothing in this repository's catalogue, leads or targets.
+The States General's office: their register holds the same letter in clear (scans 0549-0550), so it was readable in 1672. Our contribution is the alphabet key, found from the ciphertext, and the check against the clear copy. We found no print and nothing in this repository's catalogue, leads or targets. Searched again on 22 December 2026 for the write-up: the HCPortal AI Decipherment Register (2,184 entries; Crommon, Nijenburgh, Maastricht, inv. 11670), the project's copy of the DECODE record list (10,106 records) and the web: nothing.
 
 ## Conventions
 The reading keeps the spelling of the key; word division is ours (the cipher has none). °word = a code word whose value comes from the clear copy. A bracket marks a hole. `count_words.py` gives both counts. `decrypt.py` writes `decryption_maastricht.txt` (code values from key.tsv) and, with `--key-alone`, `decryption_maastricht_key_alone.txt`. `letter_dutch.md` and `letter_english.md` give the whole letter, from the clear copy, with the passages in cipher in our reading.

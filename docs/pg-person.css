@@ -1,0 +1,121 @@
+/* docs/people/<id>.html, one contributor's page (_people_pages.py). Linked after style.css on those pages alone. */
+body.pg-person:not(:has(.observatory)){--maxw:min(calc(88% + 2.4rem),1180px)}
+
+/* ---- hero: portrait in its mix ring, rank card, ribbon of figures */
+.pg-person .pgrid{grid-template-columns:minmax(0,1fr) 310px;gap:2.5rem;align-items:center}
+.pg-person .hero .pid{gap:1.6rem;margin:.2rem 0 1.2rem}
+.pring{position:relative;flex:none;width:148px;height:148px;display:grid;place-items:center}
+.pring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.pring circle{fill:none;stroke-width:5}
+.pring circle.base{stroke:var(--panel2)}
+.pring .mx-solve{stroke:var(--s3)}.pring .mx-find{stroke:var(--s2)}.pring .mx-check{stroke:var(--s1)}
+.pring .mx-scribe{stroke:var(--s4)}.pring .mx-point{stroke:var(--s5)}.pring .mx-built{stroke:var(--muted)}
+.pring circle[data-tip]:hover{stroke-width:8}
+body.pg-person .hero .pring .pav{width:118px;height:118px;border:0;outline:0}
+.pring .pav.ini{font-size:var(--fs-5xl);font-family:var(--display);font-weight:500}
+.pg-person .hero .pbio{margin:0 0 .4rem}
+.pg-person .pmedals{padding:0;border:0;background:none;gap:.9rem;margin:1rem 0 .3rem}
+.pg-person .pmedals .mstrip{gap:.4rem}
+.pg-person .pmedals:hover .pml{color:var(--gold2)}
+.pg-person .pshare{align-items:stretch;margin-top:1.1rem}
+.pg-person .pshare .btn{display:inline-flex;align-items:center;margin:0;padding:.55rem 1rem;font:600 var(--fs-sm)/1.4 var(--ui);letter-spacing:0;color:var(--gold2)}
+.pg-person .prank .rk-n{font-size:clamp(2.5rem,4vw,3.4rem);line-height:1.1;letter-spacing:-.03em;margin:.15rem 0 .4rem}
+.pg-person .prank .rk-s{margin-bottom:.7rem;line-height:1.5}
+.prank .rk-b{height:6px;border-radius:var(--r-xs);background:var(--panel2);overflow:hidden}
+.prank .rk-b i{display:block;height:100%;background:var(--gold);border-radius:var(--r-xs)}
+.ribbon{list-style:none;display:flex;flex-wrap:wrap;margin:2.2rem 0 0;padding:0;border-block:1px solid color-mix(in srgb,var(--gold) 27%,transparent)}
+.ribbon li{flex:1 1 8rem;border-left:1px solid var(--rule)}
+.ribbon li:first-child{border-left:0}
+.ribbon a{display:block;height:100%;padding:1.05rem 1.1rem;border:0;color:var(--ink2);transition:background .15s}
+.ribbon li:first-child a{padding-left:.2rem}
+.ribbon a:hover{background:var(--panel2)}
+.ribbon b{display:block;font:400 clamp(1.7rem,2.5vw,2.3rem)/1.1 var(--display);color:var(--gold);letter-spacing:-.02em}
+.ribbon span{display:block;margin-top:.3rem;font:400 var(--fs-sm)/1.35 var(--ui)}
+
+/* ---- sections */
+.pg-person main > p{max-width:72ch;font:400 var(--fs-base)/1.65 var(--ui);color:var(--ink2)}
+.pcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:1rem 0 1.4rem;align-items:stretch}
+.pcols.solo{grid-template-columns:minmax(0,1fr)}
+.pg-person .dcard{padding:1.2rem 1.3rem}
+.pg-person .dcard h3{margin:0 0 .8rem;font:500 var(--fs-xl)/1.3 var(--display);color:var(--head)}
+.pg-person .dcard .cmuted{font:400 var(--fs-sm)/1.5 var(--ui);margin:.6rem 0 0}
+.pg-person .dcard .hmap,.pg-person .dcard .hbars{margin-bottom:0}
+
+/* the legend as a table: each kind and its count */
+.pg-person .pcols #mix .mixleg{display:grid;gap:0;margin:.9rem 0 0}
+.pcols #mix .mixleg li{display:flex;gap:.6rem;padding:.38rem 0;border-top:1px solid var(--rule)}
+.pcols #mix .mixleg li:first-child{border-top:0}
+.pcols #mix .mixleg b{margin-left:auto}
+
+/* best solves: the cipher pages themselves */
+.gal{list-style:none;margin:1.2rem 0 1rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 1.1rem}
+.gal li{min-width:0}
+.gal a{display:block;border:0;color:var(--ink2)}
+.gp{position:relative;display:block;aspect-ratio:8/5;overflow:hidden;border:1px solid var(--rule);border-radius:var(--radius);background:var(--panel2);margin-bottom:.75rem;transition:border-color .2s}
+.gp img{width:100%;height:100%;object-fit:cover;object-position:30% 30%;display:block;transition:transform .5s}
+.gal a:hover .gp{border-color:var(--gold)}
+.gal a:hover img{transform:scale(1.04)}
+.gy{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--gold) 13%,transparent),transparent 65%);display:grid;place-items:center;padding:1rem;text-align:center;font:400 var(--fs-5xl)/1.1 var(--display);color:var(--gold)}
+.gn{position:absolute;left:.6rem;bottom:.6rem;padding:.25rem .6rem;border-radius:var(--r-xs);background:var(--navbg);color:var(--gold2);font:600 var(--fs-sm)/1.4 var(--ui);font-variant-numeric:tabular-nums}
+.gal b{display:block;font:500 var(--fs-lg)/1.3 var(--display);color:var(--head)}
+.gal a:hover b{color:var(--gold2)}
+.gm{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin-top:.35rem;font:400 var(--fs-sm)/1.4 var(--ui)}
+.gm i,.mnav a i{width:.6rem;height:.6rem;border-radius:50%;flex:none}
+.gc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:.3rem;font:400 var(--fs-xs)/1.45 var(--ui);color:var(--muted)}
+.pg-person ol.ptop{columns:2;column-gap:2rem;font-size:var(--fs-ui);padding-left:1.6rem;margin-top:1.4rem}
+.pg-person ol.ptop li{break-inside:avoid}
+
+/* badges: earned ones as cards, the rest in a quiet row */
+.pg-person .cabinet{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:.8rem}
+.lock-h{margin:1.2rem 0 .5rem;font:600 var(--fs-sm)/1.5 var(--ui);color:var(--muted)}
+.locked{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;margin:0 0 1.4rem;padding:0;font:400 var(--fs-sm)/1.35 var(--ui);color:var(--muted)}
+.locked li{display:flex;align-items:center;gap:.5rem}
+.locked b{display:block;font-weight:600;color:var(--ink2)}
+
+/* points */
+.pg-person .pcols .scurve{max-width:none;margin:0}
+.pg-person table.ptsb{max-width:none;width:100%}
+.pg-person .pcols .tw{margin-top:0}
+.ptsb td{vertical-align:middle}
+.ptsb .pb{width:28%;padding-left:.2rem}
+.ptsb .pb i{display:block;height:8px;border-radius:var(--r-xs);background:var(--gold)}
+.phow{font:400 var(--fs-ui)/1.6 var(--ui);color:var(--ink2);margin-top:.9rem}
+.phow summary{cursor:pointer;color:var(--gold2)}
+
+/* the timeline as bars */
+.tlsvg .grid{stroke:var(--rule)}
+.tlsvg rect{stroke:none}
+.tlsvg rect.hit{fill:transparent}
+.tlsvg .tb:hover .hit{fill:var(--panel2)}
+.tlsvg text.lab{fill:var(--head);font-weight:600}
+
+/* outcome methods over the worklist */
+.mm-ct{background:var(--m-ct)}.mm-extpt{background:var(--m-extpt)}.mm-adjpt{background:var(--m-adjpt)}
+.mm-extkey{background:var(--m-extkey)}.mm-known{background:var(--m-known)}.mm-deciph{background:var(--m-deciph)}
+.mm-notsolved{background:var(--m-notsolved)}.mm-na,.mm-other{background:var(--m-na)}
+.mnav{margin:1.2rem 0 1.6rem}
+.mnav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:.7rem 0 0;padding:0}
+.mnav a{display:inline-flex;align-items:center;gap:.45rem;border:0;color:var(--ink2);font:400 var(--fs-sm)/1.6 var(--ui)}
+.mnav a:hover{color:var(--gold2)}
+.mnav b{color:var(--head);font-weight:600}
+
+@media (max-width:900px){
+  .pg-person .pgrid{grid-template-columns:minmax(0,1fr);gap:1.6rem}
+  .pcols{grid-template-columns:minmax(0,1fr)}
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pg-person ol.ptop{columns:1}
+}
+@media (max-width:640px){
+  .pring{width:104px;height:104px}
+  body.pg-person .hero .pring .pav{width:82px;height:82px}
+  .pring .pav.ini{font-size:var(--fs-3xl)}
+  .pg-person .hero .pid{flex-direction:row;align-items:center;gap:1rem}
+  .pg-person .pmedals{flex-wrap:wrap;gap:.5rem .9rem}
+  .ptsb .pb{display:none}
+  .ribbon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ribbon li{border-left:0;border-top:1px solid var(--rule)}
+  .ribbon li:nth-child(-n+2){border-top:0}
+  .ribbon a,.ribbon li:first-child a{padding:.8rem .2rem}
+}
+@media (max-width:480px){.gal{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.gp img{transition:none}.gal a:hover img{transform:none}}

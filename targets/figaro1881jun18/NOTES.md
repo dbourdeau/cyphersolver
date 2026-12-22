@@ -1,6 +1,6 @@
 # Notes on figaro1881jun18 (Le Figaro, 1881-06-18, Catalogue #5686)
 
-Status: read (fraction_read=0.9375; verified against Didier Müller Gallica crop).
+Status: no write-up (read from existing decipherment; 15 of 16 cipher words = 93.8%; checked against Müller's crop).
 
 ## Summary
 

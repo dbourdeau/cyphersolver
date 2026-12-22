@@ -4,7 +4,7 @@ Status: read in part (4 of 7 words = 57.1% supported purely by repeated symbols,
 
 ## Source & Facsimile
 - **Publication**: *Le Figaro*, personal notices (*Petite Correspondance*), 1883-04-26, BnF Gallica `ark:/12148/cb34355551z/date18830426`.
-- **Facsimile crop**: `https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830426-P37.jpg` (SHA-256 `fb1e731efe509171779526d75ad711ddbe41576f365096b123a1fde0f6869b05`, linked in `sources.tsv`; not redistributed).
+- **Facsimile crop**: `https://www.apprendre-en-ligne.net/crypto/Figaro/1883/18830426-P37.jpg` (SHA-256 `fb1e731efe509171779526d75ad711ddbe41576f365096b123a1fde0f6869b05`, linked in `sources.tsv`; shown on the write-up page as `docs/figaro1883apr26_notice.jpg`; the terms of use of the crop itself were not checked).
 - **Cleartext framing**: `P. 37. B. — Huit francs la ligne, 13. —` (*Eight francs a line*, referring to *Le Figaro*'s classified line rate, followed by passage selector `13.`).
 - **Cipher length**: `N = 30` numeric tokens, `V = 12` distinct (`IC = 0.0805`, `H = 3.3362` bits).
 

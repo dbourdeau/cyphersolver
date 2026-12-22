@@ -15,6 +15,10 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'Marienbad': [49.965, 12.701],  # scherer1905: telegram of 1905
+    'Maastricht': [50.849, 5.688],  # crommon1672: the States' deputies at Maastricht, 27 June 1672
+    'Majorca': [39.570, 2.650],  # nucheze1662: Nuchèze off Majorca, April 1662
+    'San Andrés Tuxtla': [18.449, -95.213],  # delallave1911: telegram of 6 May 1911
     'San Luis Potosí': [22.152, -100.976],  # escontria1902: Governor Escontría's telegram of 28 Jan 1902
     'Manzanillo, Cuba': [20.343, -77.117],  # toreno1897, campos1897: telegrams of January 1897
     'Santiago de Cuba': [20.021, -75.829],  # toreno1897

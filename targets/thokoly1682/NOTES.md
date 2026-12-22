@@ -1,6 +1,6 @@
 # Imre Thököly to István Szirmay and Zsigmond Jánoky, Dobronyva, 12 October 1682 (HHStA Wien, Ungarische Akten, Verschwörerakten VII, Fasc. 327 Konv. C, fol. 41-42; part of catalogue 1230)
 
-Status: read in part, open avenues (84 of 102 cipher words, 82.4%; key recovered from the ciphertext alone; two code words inferred from the clear letter of the same day). Deciphered by Attila Kormos (aiasz) with Claude Code, issue #3035. The maintainers replayed the key on the transcription but have not seen the images. Write-up owed.
+Status: read in part, open avenues (84 of 102 cipher words, 82.4%; key recovered from the ciphertext alone; two code words inferred from the clear letter of the same day). Deciphered by Attila Kormos (aiasz) with Claude Code, issue #3035. The maintainers replayed the key on the transcription but have not seen the images. Written up 22 Dec 2026: https://cyphersolver.com/thokoly1682.html.
 
 ## The document
 
@@ -26,6 +26,10 @@ Homophonic substitution with two alphabetical number series over 24 letters (i =
 Control reported by the contributor and not rerun here: the two series shifted along the alphabet give 576 keys of the same form. With a character 5-gram model of early 18th-century Hungarian letters this key scores -2.12 per letter and the best other key -4.34. The script is in the Zenodo record. The 17 alphabet tables among the keys of Konv. D were compared by the contributor: none is this key.
 
 Checked at the review (22 Dec 2026): the key rebuilt from the rule decodes all 31 lines to the output given in the issue, with no difference: 556 groups, of which 521 have one value, 18 two values and 17 are special signs (`python decrypt.py --check`).
+
+Statistical test run here (22 Dec 2026, `docs/_validate.py`, pairs from `mk_validation.py`, model hu-modern, order 4): the reading scores -2.709 per letter; the best of 200 random keys of the same structure -5.486 (z 8.1); the best key fitted to shuffled copies of the ciphertext -3.789 (six shuffles, z 11.2). Verdict: pass. The model is of 19th-century Hungarian. No held-out test was made: the whole letter was used to find the key.
+
+No key replay (`docs/_replay.py`) was made: `reading.md` is in modern spelling, so it differs from the key's old spelling (szal/száll, kölömben/különben, visza/vissza) in many words that carry no mark. "As the key gives them" in the word count means the same word in the old spelling; `decrypt.py --check` compares the key with `decryption.txt`.
 
 ## Reading
 
@@ -55,7 +59,7 @@ The clear word at the end of 41v07 is read Datum (checked on the image).
 
 ## Prior art
 
-None found by the contributor (19-21 Dec 2026): DECODE, this repository, Zenodo, OpenAlex and Crossref, Internet Archive, HistoCrypt 2018-2024, MTMT, MAMUL, Arcanum, Cryptiana and web searches; and in the literature Angyal 1888 (uses only the clear letter of the same day), Deák 1882, Thaly 1868-1873, Varga 2005 and 2007, Láng 2011-2018, Lehofer 2018, Kardos 2012, Kármán 2019. The review found nothing on Thököly in Tomokiyo's list or Lasry's GL.htm.
+None found by the contributor (19-21 Dec 2026): DECODE, this repository, Zenodo, OpenAlex and Crossref, Internet Archive, HistoCrypt 2018-2024, MTMT, MAMUL, Arcanum, Cryptiana and web searches; and in the literature Angyal 1888 (uses only the clear letter of the same day), Deák 1882, Thaly 1868-1873, Varga 2005 and 2007, Láng 2011-2018, Lehofer 2018, Kardos 2012, Kármán 2019. The review found nothing on Thököly in Tomokiyo's list or Lasry's GL.htm. At the write-up (22 Dec 2026) the HCPortal AI decipherment register (2,184 records) had no Thököly, Szirmay or Kormos entry, and four web searches found neither a decipherment of this letter nor the text of Vámos and Vadai 2013. A news report on Vámos's and Vadai's work (eduline.hu) speaks of about thirty deciphered documents, mostly diplomatic letters of the 16th and 17th centuries, without naming Thököly.
 
 Not seen by anyone here: Hanna Vámos and István Vadai, "Kuruc titkosírások megfejtése", in *Kuruc(kodó) irodalom* (Nyíregyháza 2013), pp. 216-228, whose authors said that they had read Thököly letters, and Gábor Szirmay, *Gróf Szirmay István* (Budapest 2018). So no claim is made that this is the first decipherment.
 
@@ -70,7 +74,7 @@ Not seen by anyone here: Hanna Vámos and István Vadai, "Kuruc titkosírások m
 
 ## Escalation
 
-- [x] siblings: the clear letter of the same day (fol. 37) gives the sense of the two code words. Not tried: catalogue 2480 (MNL OL G 15, Caps. A1, Fasc. 20, fol. 40-43), a Thököly letter wholly in undeciphered signs, not online.
+- [x] siblings: the clear letter of the same day (fol. 37) gives the sense of the two code words. Not tried: catalogue 2480 (MNL OL G 15, Caps. A1, Fasc. 20, fol. 40-41 and 42-43), a Thököly letter and an anonymous one, both wholly in undeciphered signs, not online.
 - [x] clear-pages: fol. 37 and 38 are the clear letter and its Latin translation; they are another text, not a copy of this one.
 - [x] known-keys: the 17 alphabet tables among the keys of Konv. D, compared by the contributor; none fits.
 - [x] print: see Prior art. Two works not seen.
@@ -81,4 +85,4 @@ Not seen by anyone here: Hanna Vámos and István Vadai, "Kuruc titkosírások m
 
 Attila Kormos (aiasz), https://aiasz.hu/thokoly-1682/. Attila Kormos chose the letter, directed the work and approved the result; Claude Code (Claude Opus 5.5) transcribed, recovered the key, decrypted and translated. Texts CC BY 4.0 (Zenodo 10.5281/zenodo.25509118); the contributor's scripts, not copied here, are MIT. `decrypt.py` was written here from the key rule.
 
-Files: `transcription.txt`, `key.tsv`, `decrypt.py`, `decryption.txt`, `reading.md`, `translation.md`, `profile.json`.
+Files: `transcription.txt`, `key.tsv`, `decrypt.py`, `decryption.txt`, `reading.md`, `translation.md`, `mk_validation.py`, `validation.tsv`, `profile.json`.
