@@ -41,7 +41,7 @@
    "date": "7/17 May 1672",
    "year": 1672,
    "country": "Germany",
-   "route": "Bruchhuijsen -> The Hague",
+   "route": "Bruckhuijsen -> The Hague",
    "language": "Dutch",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -215,7 +215,7 @@
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "187 of 198 words read; the clerk's blank in the register copy filled (Hollandt) and one of his readings corrected.",
+   "what": "183 of 198 words of the 3 July letter read (254 of 294 over the four letters); the clerk's blank in the register copy filled (Hollandt) and one of his readings corrected.",
    "result": "worked"
   },
   {
@@ -225,7 +225,7 @@
     "statistical test",
     "language-model scoring"
    ],
-   "what": "Statistical validation (docs/_validate.py): 1088 tokens, 22 types, nl-modern order 4: reading -2.893 per letter; random keys -7.461 (z 6.7); key annealed onto shuffled ciphertext best -4.666 (mean -4.706, z 27.8); annealer on the real text -2.893. Verdict: pass.",
+   "what": "Statistical validation (docs/_validate.py): 1088 tokens, 22 types, nl-modern order 4: reading -2.909 per letter; random keys -7.460 (z 6.7); key annealed onto shuffled ciphertext best -4.629 (mean -4.701, z 24.9); annealer on the real text -2.909. Verdict: pass.",
    "result": "worked"
   },
   {
@@ -243,40 +243,40 @@
    "technique": [
     "key matching"
    ],
-   "what": "The writer's own statement of the key, found after the key was recovered: at the foot of Brasser's letter of 12 January 1672 (3.01.17 inv. 1624, scan 2), 'Ba-te-li-go-ru', consonants for vowels and vowels for consonants. It gives the five swaps of key.tsv.",
+   "what": "The key as it stands at the foot of Brasser's letter of 12 January 1672 (3.01.17 inv. 1624, scan 2), under his signature and in the hand of the letter, found after the key was recovered: 'Ba-te-li-go-ru', consonants for vowels and vowels for consonants. It gives the five swaps of key.tsv.",
    "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "model": "nl-modern",
    "file": "validation.tsv",
    "tokens": 1088,
    "types": 22,
    "tokens_per_type": 49.45,
-   "score": -2.893,
+   "score": -2.909,
    "nulls": {
     "random keys": {
      "n": 200,
-     "mean": -7.461,
-     "sd": 0.682,
-     "max": -5.897,
+     "mean": -7.46,
+     "sd": 0.681,
+     "max": -5.906,
      "z": 6.7,
      "p": 0.005
     },
     "shuffled refit": {
      "n": 6,
-     "mean": -4.706,
-     "sd": 0.065,
-     "max": -4.666,
-     "z": 27.8,
+     "mean": -4.701,
+     "sd": 0.072,
+     "max": -4.629,
+     "z": 24.9,
      "p": 0.1429
     }
    },
-   "power": -2.893,
+   "power": -2.909,
    "verdict": "pass",
-   "notes": "claimed per-occurrence score -2.893; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.893"
+   "notes": "claimed per-occurrence score -2.909; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -2.909; rerun 22 Dec 2026 after R01 and R10 were corrected (recorded by hand: the repository's --write needs a newer Python than this machine has)"
   },
   "class": "read in part",
   "key": "recovered",
@@ -286,17 +286,17 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.895,
+  "fraction_read": 0.864,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "263 of 294 cipher words over the four letters by count_words.py (COUNTS.json): 3 July 187 of 198, May 31 of 40, June 30 of 39, duplicate of February 15 of 17; every word with a doubtful or corrected letter is a hole.",
+  "fraction_read_source": "254 of 294 cipher words over the four letters by count_words.py (COUNTS.json): 3 July 183 of 198, May 28 of 40, June 28 of 39, duplicate of February 15 of 17; every word with a doubtful or corrected letter is a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
   ],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "The solver gives the same key from the letters alone in 16 of 16 starts; 0.956 agreement with a second copy in another cipher, against at most 0.320 for 1,000 shuffled keys; De Witt's office's own decipherments of Brasser's other letters in this cipher use the same swaps. Brasser wrote the key at the foot of his letter of 12 January 1672 (3.01.17 inv. 1624, scan 2): 'Ba-te-li-go-ru'.",
+  "key_evidence": "The solver gives the same key from the letters alone in 16 of 16 starts; 0.956 agreement with a second copy in another cipher, against at most 0.320 for 1,000 shuffled keys; De Witt's office's own decipherments of Brasser's other letters in this cipher use the same swaps. The key stands at the foot of Brasser's letter of 12 January 1672, under his signature and in the hand of the letter (3.01.17 inv. 1624, scan 2): 'Ba-te-li-go-ru'.",
   "gaps": [
    {
     "item": "saecken (L02): one letter in the fold",
@@ -304,12 +304,12 @@
     "detail": "The letter runs into the binding on the archive's full image; the leaf itself or a new photograph of the opening would show it."
    },
    {
-    "item": "geven (R02): the second letter may be t or b",
+    "item": "geven (R02), mogen (L03), simpelijck (R18) in the 3 July letter, and eight words in the added letters: a letter that could not be settled on the image (t or b, m or n, c or o, h or k)",
     "blocker": "illegible",
-    "detail": "The image is sharp, but in this hand b and a final t with a closed foot look alike. The register copy has 'geven'; it is not counted."
+    "detail": "The images are sharp; in this hand these letter pairs can share one shape. The second copy or the duplicates show what was meant; they are not counted."
    },
    {
-    "item": "Nine words with a slip of the writer (L07, L09, L10, L12, R03, R05, R06, R09, R16)",
+    "item": "Eleven words with a slip of the writer in the 3 July letter and fourteen in the added letters, with three May words the key gives but nobody can read",
     "blocker": "no-key-material",
     "detail": "The writer enciphered these letters wrongly or left them in clear; no source can change what he wrote. The register copy shows the intended words and is not counted."
    }
@@ -339,9 +339,9 @@
     "translation": "translation_dewitt.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.944,
+    "read_share": 0.924,
     "cipher_words": 198,
-    "holes": 11,
+    "holes": 15,
     "summary": "Brasser reports that the Count of Waldeck offers to raise a corps in Germany at the States' cost in some prince's name, warns that in winter the enemy may break into Holland and attack the towns over the ice, and asks that his interests be remembered.",
     "clear_markup": "{}"
    },
@@ -354,9 +354,9 @@
     "translation": "translation_may1672.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.775,
+    "read_share": 0.7,
     "cipher_words": 40,
-    "holes": 9,
+    "holes": 12,
     "summary": "Brasser reports in cipher that the Duke, as soon as there is a prospect of an alliance, will send an extraordinary embassy to Spain to help persuade that crown to break with France.",
     "clear_markup": "{}"
    },
@@ -369,9 +369,9 @@
     "translation": "translation_june1672.md",
     "language": "nl",
     "state": "read in part",
-    "read_share": 0.769,
+    "read_share": 0.718,
     "cipher_words": 39,
-    "holes": 9,
+    "holes": 11,
     "summary": "Brasser reports in cipher that the Emperor has resolved to help the Elector of Brandenburg with fifteen thousand men without waiting for the Elector's own notification, and that the Republic's holding out would weigh with the Duke.",
     "clear_markup": "{}"
    },
