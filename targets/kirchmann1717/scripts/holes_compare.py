@@ -24,5 +24,4 @@ for f in sorted(glob.glob(H+'/letters/*_en.md')):
         a,b=holes(A.get(p,'')),holes(B.get(p,''))
         if a!=b: bad+=1; print(f'{os.path.basename(fr)[:-3]} {p}: French {a}, English {b}')
 print('pages that differ:',bad)
-if '--list' in sys.argv:
-    pass; sys.exit(1 if bad else 0)
+sys.exit(1 if bad else 0)

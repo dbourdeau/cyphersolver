@@ -7,7 +7,7 @@ again here (see the French). Names in cipher are given in English. Places where 
 
 The letter goes on in `L68_en.md`.
 
-**0063R** NB. The Hamburg post brought me yesterday your letter of the 3rd of this month. ⟦Görtz's⟧ reasoning seems to me «right enough» with
+**0063R** NB. The Hamburg post brought me yesterday your letter of the 3rd of this month. ⟦Görtz's⟧ reasoning seems to me right enough with
 regard to ⟦the Court of Prussia⟧; but as for the rest, it seems to me built on principles which, if not entirely false, are at least open to much
 dispute. I have told you, and I repeat it, that ⟦the engagements we have with the Tsar and the King of Prussia are not such that they make us
 depend on their good pleasure⟧. On the contrary, ⟦it depends on us whether to pull at the oar or to stay quiet⟧. We are almost sure that ⟦Sweden

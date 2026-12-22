@@ -314,7 +314,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0052R | 4 | gout | hole |
 | 0052R | 5 | <Goertz> | key |
 | 0052R | 5 | pourroit | plain text of the time (freer clear text) |
-| 0052R | 5 | bien | key |
+| 0052R | 5 | bien | key (one-digit doubt) |
 | 0052R | 5 | se | key |
 | 0052R | 5 | tromper | key |
 | 0052R | 5 | s'il | plain text of the time (freer clear text) |
@@ -390,7 +390,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0063R | 6 | en | key |
 | 0063R | 6 | <la Scanie> | key |
 | 0063R | 6 | et | key |
-| 0063R | 6 | en | plain text of the time (freer clear text) |
+| 0063R | 6 | en | key (one-digit doubt) |
 | 0063R | 6 | <la Suede> | key |
 | 0063R | 6 | et | key |
 | 0063R | 6 | qu'elles | plain text of the time (freer clear text) |
@@ -447,7 +447,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 7 | la | key |
 | 0064L | 7 | subsistance | plain text of the time (freer clear text) |
 | 0064L | 7 | des | key |
-| 0064L | 7 | flottes | plain text of the time (freer clear text) |
+| 0064L | 7 | flottes | key (one-digit doubt) |
 | 0064L | 7 | qui | hole |
 | 0064L | 7 | iront | key |
 | 0064L | 7 | le | key |

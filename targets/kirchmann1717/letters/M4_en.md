@@ -10,7 +10,7 @@ a later hand altered the copy to the first person ("je", "j'ai"); the clerk's wo
 
 In a conversation that ⟦Loss⟧ had with ⟦Vice-Chancellor Shafirov⟧, he held to him the enclosed reasoning, but he spoke to him on that occasion
 only as ⟦Loss⟧ to ⟦Shafirov⟧, and not as minister to minister. It even came about without any affectation, ⟦Loss⟧ having taken the occasion to
-hold this reasoning to ⟦Shafirov⟧ when the latter told him he was very little edified by the alliance about to be concluded between France,
+hold this reasoning to ⟦[Shafirov]⟧ when the latter told him he was very little edified by the alliance about to be concluded between France,
 England and Holland. The only thing ⟦[Shafirov]⟧ objected to ⟦Loss⟧ was that, supposing the powers in question made a plan together for the peace
 of the North, they would find it very difficult to carry it out and to force the Tsar, and the allies ⟦who would hold firm with him⟧, to agree
 to it. Moreover ⟦Shafirov⟧ seemed fairly to enter into this reasoning, and he gave ⟦Loss⟧ to understand that one must see what resolution
@@ -49,12 +49,12 @@ has a great interest in not allowing Sweden to be brought too low. It is therefo
 situation to restore in some manner the ruined affairs of Sweden by a ⟦peace⟧ which she will try ⟦to [procure] for her⟧ one way or another,
 first ⟦with the King of England⟧,
 
-(at the foot, another hand: [?] Manteuffel, 15 Jan.)
+(at the foot, another hand: Loss (written above Manteuffel, which is struck out), 15 Jan.)
 
 **0078L** who, as I have said, will enter into ⟦the views of France in this respect⟧, above all if he is given his convenience with regard to
 ⟦Bremen and Verden⟧, and who will also draw in ⟦Holland⟧, by threats or otherwise. After these three powers have agreed together on a ⟦plan for
 peace in the North⟧, into which they will easily bring ⟦the King of Denmark⟧, who lets himself be led by ⟦the King of England⟧, they will not fail
-to speak ⟦as arbiters to the three other allies of the North⟧, to make them accept the peace on the conditions they have agreed among
+to speak ⟦as arbiters to the three other [allies] of the North⟧, to make them accept the peace on the conditions they have agreed among
 themselves, which will not be very advantageous to ⟦the Tsar, the King and the King of Prussia⟧; and if these make difficulties about
 agreeing, ⟦the King of England and the King of Denmark will make⟧ their ⟦separate peace with Sweden⟧ and ⟦will abandon⟧ the other allies; or
 else the said powers, I mean France, England and Holland, will make a ⟦plan⟧ together ⟦to oblige Sweden and the King of Prussia to⟧

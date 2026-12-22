@@ -12,9 +12,9 @@ The letter goes on in `G2b_P41_en.md`.
 I have duly received, Sir, your letter of the 26th with its postscript, as well as the previous one you wrote me from Amsterdam. I have to tell
 you in short, on both, that I ⟦do not doubt that our patron approves everything you have done⟧, and that I await with impatience the details you
 promise to send me. I believe, as you do, that there is ⟦some secret negotiation between the King of Sweden and the Tsar⟧, although we were
-assured of the contrary ⟦at Havelberg; Loss and Ost[ermann?]⟧. I am even assured that ⟦a [new] project has been sent to Sweden lately, the first,
-it is said, not [having] been to the [taste]⟧. I am persuaded that you will omit nothing to clear this up. ⟦Görtz could
-well be mistaken [if he] believes that we have no [credit]⟧
+assured of the contrary ⟦at Havelberg; Loss and Ost⟧. I am even assured that ⟦a [new] project has been sent to Sweden lately, the first,
+it is said, not [having] been [to the] [taste]⟧. I am persuaded that you will omit nothing to clear this up. ⟦Görtz could
+well be mistaken if he believes that we have not [any] [credit]⟧
 
 (at the foot: Manteuffel, 5 Jan.)
 

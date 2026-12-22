@@ -4,9 +4,9 @@ Layers: key alone (one-digit doubt rule included); + the office's decipherment o
 
 G1 (Kirchmann to Manteuffel, The Hague, 26 Dec 1716 (copy), items 1-10): 262 cipher words; key alone 228 (0.870); + close text 250 (0.954); + freer text 250 (0.954); holes 12
 G2 (Manteuffel to Kirchmann, Berlin, 5 Jan 1717, first part (copy; continued in G2b and P41)): 59 cipher words; key alone 42 (0.712); + close text 42 (0.712); + freer text 53 (0.898); holes 6
-G4 (Manteuffel to Kirchmann, Berlin, mid-January 1717, first part (continued in L68)): 150 cipher words; key alone 102 (0.680); + close text 102 (0.680); + freer text 144 (0.960); holes 6
+G4 (Manteuffel to Kirchmann, Berlin, mid-January 1717, first part (continued in L68)): 150 cipher words; key alone 104 (0.693); + close text 104 (0.693); + freer text 144 (0.960); holes 6
 G5 (Manteuffel, Pro memoria for Loss, points 1-3, cipher column (continued in G5b)): 41 cipher words; key alone 36 (0.878); + close text 40 (0.976); + freer text 40 (0.976); holes 1
-ALL: 512 cipher words; key alone 408 (0.797); + close 434; + freer 487 (0.951); holes 25
+ALL: 512 cipher words; key alone 410 (0.801); + close 436; + freer 487 (0.951); holes 25
 
 Per run (count_reading.py --detail):
 0046R	0	<Kirchmann>
@@ -114,13 +114,13 @@ Per run (count_reading.py --detail):
 0052R	2	quelque <Negotiation> secrete(hole) entre(hole) <le Roi de Suede> et(hole) <le Czaar>
 0052R	3	a hauenberg(read-doubt) <Mr de Loos> et ost
 0052R	4	en a enuoie depuis peu un nouueau(hole) proiet en <la Suede> le premier(hole) dit on n'y aiant(hole) pas ete(hole) de(hole) gout(hole)
-0052R	5	<Goertz> pourroit(hole) bien se tromper s'il(hole) croit que nous n'auons pas(hole) de(hole) credit(hole)
+0052R	5	<Goertz> pourroit(hole) bien(read-doubt) se tromper s'il(hole) croit que nous n'auons pas(hole) de(hole) credit(hole)
 0063R	1	<Goertz>
 0063R	2	<la Cour de Prusse>
 0063R	3	les engagements(hole) que(hole) nous auons auec <le Czaar> et(hole) <le Roy de Prusse>(read-doubt) ne sont(hole) pas(hole) tels qu'ils nous fassent(read-doubt) dependre de leur bon plaisir
 0063R	4	il depend depend de nous de pousser(hole) a la rame ou de rester(hole) tranquiles(read-doubt)
 0063R	5	<la Suede> ne fera pas(read-doubt) de <Paix> a notre exclusion(hole) et que s'il(hole) la fait ce ne(hole) sera(hole) qu'a(read-doubt) dessein de duper(hole) <la Suede>
-0063R	6	-s(fragment, read) descentes(hole) se(hole) font en <la Scanie> et en(hole) <la Suede> et qu'elles(hole)
+0063R	6	-s(fragment, read) descentes(hole) se(hole) font en <la Scanie> et en(read-doubt) <la Suede> et qu'elles(hole)
 0063R	7	<les Etats de Suede>(hole) doiuent(hole) les traiter(hole) tant de bagatelles(hole)
 0063R	8	partager ses for-
 0064L	1	-ces(read) et qu'il attaquera(hole)
@@ -129,7 +129,7 @@ Per run (count_reading.py --detail):
 0064L	4	seront(hole) les(hole) premiers(hole) uenus euitent de se batre
 0064L	5	seront(hole) debarquez(hole) de l'autre(hole) cote(hole) soient a port(hole) et(hole) retranchez(hole) auantageusement(hole)
 0064L	6	sur le bord(read-doubt) de la mer sans s'exposer(hole) au combat(hole) et tirer
-0064L	7	la subsistance(hole) des flottes(hole) qui(hole) iront le dos(hole) <le Roy de Pologne> n'est pas tant epuise(hole)
+0064L	7	la subsistance(hole) des flottes(read-doubt) qui(hole) iront le dos(hole) <le Roy de Pologne> n'est pas tant epuise(hole)
 0064L	8	faire(hole) une diuersion(hole) de(read-doubt) consequence(hole) au(hole) <le Roi de Suede>
 0064L	9	notre(hole) rancune contre les danois et(read-doubt) l'esperance de faire reussir(hole) uotre(hole)
 0080R	1	<Mr de Loos>
@@ -151,11 +151,11 @@ Per run (count_reading.py --detail):
 0050R: 64 cipher words, 8 holes, read 56 (0.875); of them by key alone 42, doubt-rule 14, slip-rule 0, period gloss 0
 0051L: 26 cipher words, 1 holes, read 25 (0.962); of them by key alone 21, doubt-rule 4, slip-rule 0, period gloss 0
 0051R: 23 cipher words, 7 holes, read 16 (0.696); of them by key alone 15, doubt-rule 1, slip-rule 0, period gloss 0
-0052R: 59 cipher words, 17 holes, read 42 (0.712); of them by key alone 39, doubt-rule 3, slip-rule 0, period gloss 0
-0063R: 79 cipher words, 20 holes, read 59 (0.747); of them by key alone 54, doubt-rule 5, slip-rule 0, period gloss 0
-0064L: 71 cipher words, 28 holes, read 43 (0.606); of them by key alone 39, doubt-rule 4, slip-rule 0, period gloss 0
+0052R: 59 cipher words, 17 holes, read 42 (0.712); of them by key alone 38, doubt-rule 4, slip-rule 0, period gloss 0
+0063R: 79 cipher words, 19 holes, read 60 (0.759); of them by key alone 54, doubt-rule 6, slip-rule 0, period gloss 0
+0064L: 71 cipher words, 27 holes, read 44 (0.620); of them by key alone 39, doubt-rule 5, slip-rule 0, period gloss 0
 0080R: 41 cipher words, 5 holes, read 36 (0.878); of them by key alone 30, doubt-rule 6, slip-rule 0, period gloss 0
-TOTAL: 512 cipher words, 104 holes, read 408 = 0.7969; by key alone 351, doubt-rule 57, slip-rule 0, period gloss 0
+TOTAL: 512 cipher words, 102 holes, read 410 = 0.8008; by key alone 350, doubt-rule 60, slip-rule 0, period gloss 0
 GROUPS TO LOOK AT (one digit from the value the word needs):
   LOOK	0046R	1	12	67	auis	61
   LOOK	0046R	1	12	67	auis	62
@@ -172,8 +172,6 @@ GROUPS TO LOOK AT (one digit from the value the word needs):
   LOOK	0063R	3	21	x218	que	x215
   LOOK	0063R	4	58	66	rester	60
   LOOK	0063R	6	2	x200	descentes	x203
-  LOOK	0063R	6	30	x211	en	x212
   LOOK	0064L	5	28	x226	l'autre	x216
   LOOK	0064L	5	30	83	cote	84
-  LOOK	0064L	7	22	x218	flottes	x213
   LOOK	0080R	8	8	x212	du	x219

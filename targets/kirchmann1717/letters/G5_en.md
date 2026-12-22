@@ -16,6 +16,6 @@ that we could then find our account on the side ⟦of the Turks⟧.
 peace⟧, in case it ⟦should come to that⟧. To represent to him, on the occasion of the report of ⟦Gersdorff⟧, or of any other whatever, that
 ⟦the King of England⟧ seeks only to ⟦[?]⟧
 
-(at the foot: Manteuffel, [5?] Jan.)
+(at the foot: Manteuffel, 5 Jan.)
 
 Note. "du" in point 3 is read from the clear column (*tirer du Czaar*); the cipher has *tirer dn* and no name.

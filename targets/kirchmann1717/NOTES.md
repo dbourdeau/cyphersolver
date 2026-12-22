@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: read in part (22 Dec 2026, after check 6). **Seventeen papers: 2,434 of 2,529 cipher words read with the plain texts of the time (0.962); 2,061 by the key alone (0.815).** With the close texts only (the office's decipherment, clear column, glosses and words between the lines, and the clerk's one-digit slips seen on the image): 2,327 (0.920). By group: the nine papers of 21 Dec 2026, 1,656 of 1,699 with the texts of the time, 1,487 by the key alone; the four letters M1-M4 (0026R-0036L, 0070R-0079L), 291 of 318, 166 by the key alone; G1, G2, G4 and G5, 487 of 512, 408 by the key alone. Every paper is given whole in French with the cipher in place and in English (`letters/`). Read (0.95 and over), 13: G1 (0.954), G4 (0.960), G5 (0.976), G5b, L8, L67, G2b, P41, L68, L110, C5, M3, M4 (0.973). Read in part, 4: N1 (0.945), G2 (0.898), M1 (0.791), M2 (0.902). G2b, P41, L68, G2 and G4 reach their share only with the office's freer clear texts. Each class is marked in the ledgers (`READING_papers_words.md`, `READING_new_words.md`, `READING_g_words.md`). All earlier figures are superseded, among them 2,395 of 2,531, 1,919 of 2,019 and 1,656 of 1,699 as a total (earlier on 22 and 21 Dec 2026). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: read in part (22 Dec 2026, after check 7 and the fourth look). **Seventeen papers: 2,428 of 2,529 cipher words read with the plain texts of the time (0.960); 2,052 by the key alone (0.811).** With the close texts only (the office's decipherment, clear column, glosses and words between the lines, and the clerk's one-digit slips seen on the image): 2,323 (0.919). By group: the nine papers of 21 Dec 2026, 1,656 of 1,699 with the texts of the time, 1,487 by the key alone; the four letters M1-M4 (0026R-0036L, 0070R-0079L), 285 of 318, 155 by the key alone; G1, G2, G4 and G5, 487 of 512, 410 by the key alone. Every paper is given whole in French with the cipher in place and in English (`letters/`). Read (0.95 and over), 13: G1 (0.954), G4 (0.960), G5 (0.976), G5b, L8, L67, G2b, P41, L68, L110, C5, M3, M4 (0.963). Read in part, 4: N1 (0.945), G2 (0.898), M1 (0.744), M2 (0.902). G2b, P41, L68, G2 and G4 reach their share only with the office's freer clear texts. Each class is marked in the ledgers (`READING_papers_words.md`, `READING_new_words.md`, `READING_g_words.md`). All earlier figures are superseded, among them 2,434 of 2,529 (after check 6), 2,395 of 2,531, 1,919 of 2,019 and 1,656 of 1,699 as a total. Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account; its figures were brought up to date in December 2026. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -568,13 +568,13 @@ decoded with the frozen key and counted. Nothing new was fetched.
 
 | Letter | Frames | What it is | Cipher words | Key alone | + slips seen and the office's words | Holes |
 |---|---|---|---|---|---|---|
-| M1 | 0026R-0036L | Manteuffel to Flemming, Berlin, 2 Jan 1717 (signed; "à S. E. Mgr. le C. de Flemming") | 86 | 61 (0.709) | 68 (0.791): 3, 4 | 18 |
+| M1 | 0026R-0036L | Manteuffel to Flemming, Berlin, 2 Jan 1717 (signed; "à S. E. Mgr. le C. de Flemming") | 86 | 57 (0.663) | 64 (0.744): 3, 4 | 22 |
 | M2 | 0070R-0071R | Manteuffel to Flemming, Berlin, 5 Jan 1717, P.S. (docket in another hand: "Varsau d 12 Jan") | 41 | 11 (0.268) | 37 (0.902): 0, 26 | 4 |
 | M3 | 0072R-0074L | Manteuffel to Flemming, Berlin, 5 Jan 1717, a second letter of that day | 3 | 0 | 3 (1.000): 0, 3 | 0 |
-| M4 | 0075R-0079L | Loss to Manteuffel, The Hague, 27 Dec 1716, copy sent on by Manteuffel (M3 encloses it; docket "Loss", over "Manteuffel" struck out, "15 Jan.") | 188 | 94 (0.500) | 183 (0.973): 0, 89 | 5 |
-| All four | | | 318 | 166 (0.522) | 291 (0.915): 3, 122 | 27 |
+| M4 | 0075R-0079L | Loss to Manteuffel, The Hague, 27 Dec 1716, copy sent on by Manteuffel (M3 encloses it; docket "Loss", over "Manteuffel" struck out, "15 Jan.") | 188 | 87 (0.463) | 181 (0.963): 0, 94 | 7 |
+| All four | | | 318 | 155 (0.487) | 285 (0.896): 3, 127 | 33 |
 
-Counts after check 6 and the third look (below); the first count of this section (263 of 320, key alone 146) is superseded.
+Counts after check 7 and the fourth look (below); earlier counts of this section (263 of 320; 291 of 318) are superseded.
 
 **What they say** (our reading; French text with the cipher in place and English translation in `letters/M1.md` to `M4_en.md`; clear text read by A and H, collated and settled, `transcriptions/new_2026-12-22/CLEAR_CHANGES.tsv`):
 - **M1, 2 Jan 1717.** The hunt for Steenpflicht's coffer: the commandant of Frankfurt has searched every carriage, so the coffer will have been held back.
@@ -624,9 +624,9 @@ Work by Claude Opus 5.5 with one blind Claude Opus 5.5 helper (K); no person has
 |---|---|---|---|---|---|---|---|
 | G1 | 0046R-0047L, 0050R-0051R | Kirchmann to Manteuffel, The Hague, 26 Dec 1716, copy, items 1-10 | 262 | 228 (0.870) | 250 (0.954) | 250 (0.954) | 12 |
 | G2 | 0052R | Manteuffel to Kirchmann, Berlin, 5 Jan 1717, copy, first part (goes on as G2b, P41) | 59 | 42 (0.712) | 42 | 53 (0.898) | 6 |
-| G4 | 0063R-0064L | Manteuffel to Kirchmann, Berlin, mid-January 1717, first part (goes on as L68) | 150 | 102 (0.680) | 102 | 144 (0.960) | 6 |
+| G4 | 0063R-0064L | Manteuffel to Kirchmann, Berlin, mid-January 1717, first part (goes on as L68) | 150 | 104 (0.693) | 104 | 144 (0.960) | 6 |
 | G5 | 0080R, right column | Manteuffel, *Pro memoria* for Loss, points 1-3 (goes on as G5b) | 41 | 36 (0.878) | 40 (0.976) | 40 (0.976) | 1 |
-| All four | | | 512 | 408 (0.797) | 434 (0.848) | 487 (0.951) | 25 |
+| All four | | | 512 | 410 (0.801) | 436 (0.852) | 487 (0.951) | 25 |
 
 - **Numbers.** Reader 1 is the counted transcription (readers A and B, settled by blind settlers, 18-20 Dec 2026); reader 2 is H, the blind third reading of
   21 Dec 2026. Under `RULE_C55.md` and `RULE_C55_addenda.md` (G part written and stamped before the decode, FreeTSA 22 Dec 2026 00:36:42 GMT) a place stands where they agree and
@@ -661,17 +661,35 @@ translation errors and stale lines. All are mended here.
   letters or more and stand between its matched neighbours. Two *de* in G2 that had been matched out of place are holes now. For G4 the main plain
   text is now reader H's 0065R and the settled two readings of 0066L-0067R (the reading of 9 Dec 2026 is the check), and `&` counts as *et*.
 - **Readings.** M1 run 19 and M4 run 16: the first number is cancelled by the struck number after it, so no word (`reading/new_readings.tsv`).
-- **Third look.** 166 places left as `{a|b}` in runs that held a hole (M1-M4 and the G papers) went to a third blind reader, K3, with the line's
-  numbers and the options in a seeded order, no key, decode or reading (`transcriptions/third_2026-12-22/`; rule stamped 22 Dec 2026 01:12:31 GMT,
-  answers 01:48:44, applied files 01:49:13). 116 were decided (all "likely": the film allows no "sure"); 50 stay undecided and are holes unless a
-  text of the time gives the word. The rule was the one of the first settlement: a number is struck only if its own stroke is seen beside the
-  long ruled line. The decisions raised M1 and M4 by the key alone (55 to 61, 80 to 94) and lowered G4 (106 to 102), where a one-digit doubt that
-  had counted was decided against the word. So "the film does not decide" is now tested at these places: it holds for the 50.
-- **Clear text.** K3 also compared the clear text of M2-M4 and the G pages word by word with the frames: 24 remarks, 20 graded likely or sure and
-  applied (`transcriptions/new_2026-12-22/CLEAR_CHANGES.tsv`, `g_2026-12-22/clear_settled/`), 4 undecided and kept as `«a|b»`. At 0075R and 0076L
-  K3 reads *quel* and *l'ai*, perhaps corrections by the later hand that turned the copy into Loss's own first person.
+- **Third look.** 166 places left as `{a|b}` in runs that held a hole (M1-M4 and the G papers) went to a third blind reader, K3
+  (`transcriptions/third_2026-12-22/`; rule stamped 22 Dec 2026 01:12:31 GMT, answers 01:48:44). K3 decided 116. Check 7 found K3 unreliable (of 20
+  drawn decisions the checker agreed with 6), mostly struck numbers called plain; K3's answers are therefore not used alone any more: see the next
+  section, which supersedes the counts and statements of this paragraph.
+- **Clear text.** K3 also compared the clear text of M2-M4 and the G pages word by word with the frames (24 remarks). The 20 changes made from
+  it were looked at again on the frames after check 7: 13 hold, 7 do not (next section).
 - **Translations.** M1, M2, M4, G1, G2, G4, G5 mended; `scripts/holes_compare.py` checks that every page has as many holes in the English as in
   the French (all agree).
+
+## Check 7 and the fourth look (22 Dec 2026)
+
+Check 7 (`../kirchmann_check7_2026-12-21/DEFECTS.md`, outside the package) found the counts, the crediting and the statuses rebuilt identically, but the
+third look unreliable, three wrong clear-text changes among eight drawn, and some English and PR lines to mend. Done:
+- **Fourth look.** All 166 places went to a fourth blind reader, K4 (frames, brief and list only: no key, decode, office text, earlier calls or check),
+  who first made sheets of clearly struck and clearly plain numbers from each page and judged every place on enlarged full-resolution crops. 20 control
+  places were mixed in by seed: numbers from 200 to 225 on the G pages that the three blind readers A, B and H had given identically, 10 struck and 10
+  plain. The rule (`transcriptions/fourth_2026-12-22/RULE_FOURTH.md`), stamped before K4 began (22 Dec 2026 02:19:53 GMT): if fewer than 18 controls
+  are right the look is not used and all 166 places go back to `{a|b}`; otherwise a place is settled only where K4 and K3 give the same option, both
+  graded sure or likely, and every other place goes back to `{a|b}`. K4's answers were stamped (02:42:38) before they were compared or applied.
+- **Result.** K4 got 20 of the 20 controls right. K3 and K4 agree on 70 of the 166 places, which are settled; 96 are `{a|b}` again (K4 undecided at 59,
+  the two readers different at the rest). Of the 11 places where check 7 differed from K3, five are settled by K3 and K4 agreeing against the checker's
+  call (Q010, Q020, Q061, Q099, Q110), and six are open again. Nothing was settled toward the sense; the counts fall as they fall: by the key alone
+  M1 61 -> 57, M4 94 -> 87, G4 102 -> 104; with the texts of the time M1 68 -> 64, M4 183 -> 181. All statuses stay as they were.
+- **Clear text.** The 20 changes made from K3's word-by-word check were looked at again (Claude Opus 5.5, not blind): 13 hold (among them
+  *Meklenbourg*, *dificulté*, *diferé*, "5ce", the docket "Loss" over "Manteuffel" struck out on 0077R); 7 do not: 0046R line 18 «le|la»,
+  0050R line 15 «se|le» (a long s, as check 7 saw), 0051R line 8 «sa|la», 0063R lines 4, 6 and 37 back to `«a|b»`; 0076L line 29 *l'a* (the *i* is
+  the later hand's) and «manimere|maninere»; 0075R line 12 stays *que* (the *quel* of K3 is the later hand's *qu'il* and was never applied).
+- **English.** G2, G4, G5 and M4 mended; the holes of French and English agree on every page (`scripts/holes_compare.py`, which now exits with an
+  error when a page differs).
 
 ## Fixes after the independent check of 21 Dec 2026 (check 5)
 
@@ -708,10 +726,10 @@ translation errors and stale lines. All are mended here.
 ## Remaining gaps
 
 Counts of 22 Dec 2026. In the nine papers of 21 Dec 2026 every group below was looked at on the frames we hold; in M1-M4 and the G papers the
-undecided places in runs with holes were looked at by a blind third reader (section "Check 6 and the third look"). The archive's site
+undecided places in runs with holes were looked at by two blind readers, and a place counts as settled only where both agree (section "Check 7 and the fourth look"). The archive's site
 (archiv.sachsen.de) has been unreachable since 12 Dec 2026. "Colour image" means a colour image of the original, or a look at it in Dresden.
 
-**Two places where a person's look could settle a word:**
+**Two places where our readers disagree, one word each (blocker: a better image or the original):**
 
 - **0087L run 4 group 56** (struck 204 or 404; one word, *de*): four blind calls, four values, split on whether the first digit
   is 2 or 4; the key has no struck 404. Reader H (21 Dec 2026) read struck 204 and the lead agent's look agreed; one more call does not settle it. The decipherment of the time has *de* there. Frame 0087, about x 1425, y 2317.
@@ -739,11 +757,11 @@ and the clear text of the time, where there is one, has no word there or another
 
 **Other pages:**
 
-- **The four letters of 0026R-0036L and 0070R-0079L (M1-M4): 27 holes of 318 cipher words** (22 Dec 2026, after the third look). Most sit on a number whose stroke (struck or
+- **The four letters of 0026R-0036L and 0070R-0079L (M1-M4): 33 holes of 318 cipher words** (22 Dec 2026, after the fourth look). Most sit on a number whose stroke (struck or
   not: letter or name) or digit the two readers saw differently and the film does not decide, because the long lines ruled through every run hide the
   number's own stroke - blocker: illegible on the bitonal film: a colour image, or the original in Dresden. The rest are the clerk's faults where the office
-  wrote another word or none; M1 (Manteuffel, 2 Jan 1717) has no decipherment of the time, only some names glossed, so its 18 holes rest on the key alone.
-- **G1, G2, G4 and G5: 25 holes of 512 cipher words** (22 Dec 2026, after the third look). Mostly numbers whose stroke or digit the readers saw differently under the long
+  wrote another word or none; M1 (Manteuffel, 2 Jan 1717) has no decipherment of the time, only some names glossed, so its 22 holes rest on the key alone.
+- **G1, G2, G4 and G5: 25 holes of 512 cipher words** (22 Dec 2026, after the fourth look). Mostly numbers whose stroke or digit the readers saw differently under the long
   cancellation lines (kept as both options), and names in passages the plain texts of the time leave out (the items 3-10 of G1 are only summarised
   there); 0050R line 2 is either the words "l'Esp." or the code 252, Görtz - blocker: illegible on the film: a colour image or the original.
 - 0040R-0042L: Nostitz to Manteuffel, Hanover, 27 Nov 1716, a copy in another cipher (codes up to 918), with the office's decipherment between the lines - blocker: no-key-material. 0043R is in clear but for one number.
