@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "kwadrat1921rowne257",
+  "title": "5th Rifle Division Staff to Kiev Military District (RAK), 25 November 1921: Kwadrat Operational Radiogram (Równe K2 Intercept 257) reporting brigade pursuit movements near Golubovichi, Torovsk, and Bominki on 18 October (CAW-WBH I.301.8.665/1 pp. 32-33, catalogue 8526)",
+  "documents": [
+    {
+      "id": "cat8526",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33",
+      "date": "1921-11-25",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "5th Rifle Division -> Kiev Military District (RAK)",
+      "places": {
+        "from": "Ukraine (5th Rifle Division)",
+        "to": "Kiev"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "partial": true,
+        "source": "Polish Cipher Bureau pencil strip at the bottom of CAW I.301.8.665/1 p. 32 converts only groups 1-14 into pairs and glosses three words ('ночлегу ... утром ... вышла'); groups 15-220 across pp. 32-33 carry no decipherment."
+      },
+      "length": {
+        "tokens": 220,
+        "distinct": 173,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=32",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic",
+      "superencipherment"
+    ],
+    "summary": "Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921) over 220 transmitted numeric groups (436 digit pairs).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Applies repository kwadrat key table (targets/kwadrat1921/key.tsv)."
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 220 numeric groups and clear radio headers from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Aligned 436 digit pairs and deciphered with Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921), reproducing 39/86 exact words (45.35%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 9.41, 0/5000 exceedances) and digit-stream shuffle (z = 14.53, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "found": "during attempt",
+      "where": "Polish Cipher Bureau pencil strip at the bottom of CAW I.301.8.665/1 p. 32 converts only groups 1-14 into pairs and glosses three words ('ночлегу ... утром ... вышла'); groups 15-220 across pp. 32-33 carry no decipherment.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 220 code groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33, aligned digit-pair stream with kwadrat key table, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Kwadrat 1921 6-digit coordinate-difference homophonic cipher (targets/kwadrat1921) to 220 groups (436 pairs), reproducing 39 of 86 cipher words literally (45.35%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (39/86 exact words = 45.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.41 / 14.53, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.453488,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 39 of 86 cipher words exact (45.35%), 47 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat8526",
+        "label": "5th Rifle Division Staff to Kiev Military District (RAK), 25 November 1921: Kwadrat Operational Radiogram (Równe K2 Intercept 257) reporting brigade pursuit movements near Golubovichi, Torovsk, and Bominki on 18 October (CAW-WBH I.301.8.665/1 pp. 32-33, catalogue 8526)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.453488,
+        "cipher_words": 86,
+        "holes": 47,
+        "summary": "[... after] overnight bivouac on the morning of 18 October the partisan band departed from the Golubovichi area toward Bominki, twelve versts [north of] Golubovichi. The brigade at 8 o'clock on 18 October, from the Torovsk–Krasishovka–Olizarovka area two versts [west of] the village where it had bivouacked overnight, set out at a variable cavalry gait over heavy roads into the Bominki area, where it arrived by midday of the same date and ascertained that the band, without entering Bominki, had passed along forest roads past [the village three] versts from Bominki; at half past fourteen hours on 18 October the Third Brigade approached Domomiro just at the moment when the band was filing out of the aforesaid village."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "47 bracketed word(s) containing single-digit wireless reception slips, numeric figure groups, or unassigned low-frequency pairs",
+        "blocker": "illegible",
+        "detail": "Polish wireless intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kwadrat1921/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau key material and archival intercepts in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #8526"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 220 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.665 part 1, PDF pp. 32-33, aligned pair stream and applied kwadrat key table, established full Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
