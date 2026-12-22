@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "ericsberg289-1674",
- "title": "Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers and period glosses transcribed by two readers; partial number table validated against the glosses only",
+ "title": "Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers, the period interlinear decipherment, and a number table recovered from it",
  "documents": [
   {
    "id": "e289-1674-10-21",
@@ -22,8 +22,8 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
-    "partial": true
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "partial": false
    },
    "length": {
     "tokens": 535,
@@ -58,8 +58,8 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
-    "partial": true
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "partial": false
    },
    "length": {
     "tokens": 397,
@@ -94,8 +94,8 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
-    "partial": true
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "partial": false
    },
    "length": {
     "tokens": 757,
@@ -130,8 +130,8 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear glosses (a word or fragment) over many groups of numbers, hand not identified. No clear text of the letter is known; none found in images 108-136.",
-    "partial": true
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "partial": false
    },
    "length": {
     "tokens": 72,
@@ -153,7 +153,7 @@
    "nomenclator",
    "homophonic"
   ],
-  "summary": "Dot-separated numbers of two to four digits (11 to 3525) mixed with clear Swedish, with period interlinear glosses over many groups. From the glosses only: many numbers behave as single letters with several numbers per letter, some as nulls, two- to four-letter syllables, or whole words (777 alliance, 1281 efter, 1495 den, 1009 armee). Partial table of 151 numbers (version 2), validated against glosses, not a key.",
+  "summary": "Dot-separated numbers of two to four digits (11 to 3525) mixed with clear Swedish, with a running period decipherment between the lines. Single letters with several numbers each, letter groups, code words (777 Alliance, 1281 Chur, 1289 Churförst-, 1283 Churbrandenburg, 1495 den, 1009 armee) and nulls (all multiples of 10). Table version 2 (151 numbers) was measured on held-out glosses; version 3 (219 values and 35 nulls), set from the corrected glosses, was not.",
   "symbol_kind": "digits",
   "digit_groups": {
    "width": "2-4",
@@ -180,8 +180,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "partial",
-   "where": "Contemporary interlinear glosses over many groups of numbers in the volume (hand not identified). No key, clear copy or edition found for these letters in the sources searched (origin/main, DECODE, Cryptiana, web search); Alvin, Zenodo and printed editions not searched.",
+   "exists": "in archive",
+   "where": "Contemporary interlinear decipherment in the volume itself, over all the enciphered words we can make out (hand not identified). No key sheet, separate clear copy or edition found for these letters in the sources searched (origin/main, DECODE, Cryptiana, web search); Alvin, Zenodo and printed editions not searched.",
    "found": "before attempt",
    "used": true
   },
@@ -200,7 +200,7 @@
   ],
   "sessions": 1,
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -264,16 +264,26 @@
    "kind": "prediction",
    "what": "One pre-registered measurement of table v2 on the glosses of image 135 (2 Dec 1674), held out until then: reader A 24/37 = 0.649, reader B 22/33 = 0.667 (18 groups each); best of 200 permuted controls 0.216 and 0.273, frequency controls 0.108 and 0.091; criterion (0.50, control + 0.15, at least 30 known) met for both readers. Small portion, about two thirds of the glosses doubtful, the gloss attached to the neighbouring group gives the control level; without 1009 = armee (learned on 18 Nov) 0.629 and 0.645 (post hoc).",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "what": "After the maintainer's reading of image 135, the glosses of all twelve images re-read as running Swedish with the numbers in view (glosses_corrected.tsv): 383 words over 1669 of 1761 numbers, 87 nulls, 2 repeated catchwords, 3 numbers not explained. Table version 3 set from it: 219 values and 35 nulls of 260 numbers. Not blind, not measured, not checked by a person.",
+   "result": "partial",
+   "technique": [
+    "plaintext matching"
+   ]
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
-  "method": "not solved",
-  "method_basis": "A partial table learned from the interlinear glosses of three letters predicts the glosses of a fourth above controls (two one-shot pre-registered measurements met their criterion, on 18 Nov and on 2 Dec 1674; an earlier one on image 112 did not); no clear text exists and a gloss is not a clear text, so no reading is claimed.",
-  "key_evidence": "Held-out measurements on the glosses of 18 Nov 1674 (table v1: 0.629 A, 0.581 B against at most 0.22 for 200 permuted controls) and of 2 Dec 1674 (table v2: 0.649 A, 0.667 B against at most 0.273); criteria fixed beforehand met. Leave-one-letter-out cross-validation of v2: 0.662 against 0.174. An earlier measurement on image 112 alone was not conclusive.",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The number table was recovered from the contemporary interlinear decipherment of the same letters. The text was readable in its own time; no independent reading is claimed here, and the class stays not read.",
+  "key_evidence": "Held-out measurements on the glosses of 18 Nov 1674 (table v1: 0.629 A, 0.581 B against at most 0.22 for 200 permuted controls) and of 2 Dec 1674 (table v2: 0.649 A, 0.667 B against at most 0.273); criteria fixed beforehand met. Leave-one-letter-out cross-validation of v2: 0.662 against 0.174. An earlier measurement on image 112 alone was not conclusive. These measurements use the glosses as the two readers first wrote them; table version 3, set later from the corrected glosses of all four letters, has no held-out test.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
   "verification": [
    "none"
@@ -286,18 +296,47 @@
     "detail": "re-read the images at full resolution"
    },
    {
-    "item": "numbers outside the table (about a third of those of 18 Nov; 33-37 of the 72 numbers of 2 Dec are known) and most four-digit numbers",
-    "blocker": "no-key-material"
+    "item": "six numbers without a value in table version 3 (8, 173, 315, 393, 394, 1036); 82 values rest on one use",
+    "blocker": "workable"
    },
    {
     "item": "no new held-out portion left among images 108-136: a further measurement needs a new, longer piece read blind (for example vol. 290, image 269, April 1678, no glosses)",
     "blocker": "not-attempted"
    },
    {
-    "item": "no clear text of the three letters",
-    "blocker": "no-key-material"
+    "item": "the clear Swedish between the cipher groups is not transcribed, so the four letters are not given as full texts",
+    "blocker": "workable"
+   },
+   {
+    "item": "glosses_corrected.tsv: one agent's reading, not blind; 52 words with unclear gloss letters; no person has checked it",
+    "blocker": "workable",
+    "detail": "a second reading of the glosses on the images"
    }
   ],
-  "notes": "Class not read: the table is partial and validated against period glosses only. See NOTES.md for the measurements, the deviations and the earlier measurement that did not reach its criterion. Verification is 'none' in the schema's sense (no reading to verify); the held-out measurements against the glosses are in key_evidence."
+  "notes": "Class not read: no independent reading is claimed; the letters carry a period decipherment (glosses_corrected.tsv). See NOTES.md for the measurements, the deviations and the earlier measurement that did not reach its criterion. Verification is 'none' in the schema's sense; the held-out measurements against the glosses are in key_evidence.",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "found the four letters in Ericsbergsarkivet vol. 289 and brought them in, with Claude agents (PR #2974)",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2974"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "the running interlinear decipherment of the four letters in Ericsbergsarkivet vol. 289, hand not identified, from which the number table was recovered",
+    "date": "1674",
+    "source": "https://lbiiif.riksarkivet.se/arkis!A0040370/manifest"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "read the glosses of image 135 as a running decipherment and corrected the statement that no clear text is known (comment on PR #2974, drafted by an AI model for the maintainers)",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2974",
+    "covers": "the letter of 2 December 1674"
+   }
+  ]
  }
 }

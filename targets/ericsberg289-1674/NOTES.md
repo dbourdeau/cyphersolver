@@ -1,6 +1,6 @@
 # Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers with period glosses (Riksarkivet, Ericsbergsarkivet vol. 289, A0040370)
 
-Status: in progress (transcription of the numbers and glosses of four letters by two readers; a partial number-to-value table (version 2) learned from the period glosses and validated twice, each time once against held-out glosses; no clear text known; the cipher is not read; no write-up)
+Status: in progress (transcription of the numbers of four letters by two readers; the period interlinear decipherment re-read as running Swedish on 22 Dec 2026; number table version 2 validated twice, each time once against held-out glosses; version 3, set from the corrected glosses, not measured; no independent reading claimed; no write-up)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/289 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040370/manifest`, 408 images, caption *Karl XI:s brev till Bengt Oxenstierna*). The letters are from King Karl XI at Stockholm to his extraordinary legate Bengt Oxenstierna at Vienna. Cipher numbers are on images 109, 111, 112 (letter of 21 Oct 1674), 123, 126, 127 (30 Oct 1674), 128-132 (18 Nov 1674) and 135 (2 Dec 1674; images 133, 134 and 136 hold the clear text of that letter, and a folded flap on 134 shows the left ends of the number lines of 135). An arrival note on the letter of 30 Oct (images 124-125, seen at low resolution in a triage, not transcribed here) gives its presentation at Vienna on 26 Nov 1674. No image is reproduced or copied into this folder.
 
@@ -8,7 +8,9 @@ Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronolo
 
 Claimed (all measured, see below): a transcription of the numbers and glosses by two readers; a list of where they differ; a table of 123 numbers (version 1) whose learned values predicted the held-out glosses of 18 Nov better than controls, and a table of 151 numbers (version 2, learned on 21 Oct, 30 Oct and 18 Nov) whose values predicted the held-out glosses of 2 Dec better than controls.
 
-Not claimed: any decipherment or reading of the letters, any recovered key, any value for a number outside the table. There is no known clear text of these letters. A period gloss is a word or fragment written over a group of numbers by a hand that has not been identified; it can itself be wrong, and it is not a clear text.
+Added on 22 Dec 2026: the period decipherment written between the lines, re-read as running Swedish (`glosses_corrected.tsv`), and a table set from it (`key_v3_from_corrected_glosses.tsv`); see the section "The glosses are a running decipherment".
+
+Not claimed: a first reading of the letters (a contemporary had deciphered them between the lines), a complete key, or a measured accuracy for table version 3. The deciphering hand is not identified, and it can itself be wrong in places.
 
 ## Prior art
 
@@ -39,7 +41,7 @@ All doubtful signs are in `disagreements.tsv` (61 rows: 53 positions in 51 rows 
 
 ## The table, version 1 (`key_v1_used_for_D.tsv`)
 
-This is the table as it stood for the measurement of 18 November; `key_v1_used_for_D.tsv` now holds version 2 (next section but one).
+This is the table as it stood for the measurement of 18 November; `key.tsv` now holds version 2 (see "The table, version 2" below).
 
 Method. Each number is given a value of nothing (null), one letter, two to four letters or a longer string (a word or fragment); each glossed group is aligned, in order and contiguously, to its gloss; the values are learned by expectation-maximisation (30 iterations, smoothing 1). Gloss normalisation: case ignored, ß to ss, å ä to a, ö to o, w to v, fragments joined; glosses marked doubtful (a `?`, braces, a bar or parentheses) count at weight 0.5; glosses marked struck, unreadable, a blot or quoted are left out. A number counts as known when its majority value has an expected count of at least 1 and a share of at least 0.5. Training: images 109, 111, 112, 123, 126, 127, both readers (337 glossed groups; A and B read many of the same groups, so about half are repeats).
 
@@ -121,9 +123,37 @@ Deviations and sensitivity, reported without changing the verdict:
 - Disclosure: the coordinating agent had seen several glosses of 2 Dec (till, Churförsten, exprimera, resolve, armeén, land, i Churbrandenburg) in the readers' summaries before the protocol was written, and the instruction given to the measuring agent quoted them. They were not used for learning: the table comes from the frozen training files by script, with no manual entry. The table does hold 1009 = armee, learned on 18 Nov.
 - The letter of 2 Dec is now used up as held-out data.
 
+## The glosses are a running decipherment (22 Dec 2026)
+
+The maintainer read the glosses of image 135 in order and found running Swedish, not isolated words (comment on pull request 2974, drafted by an AI model for the maintainers). We checked this on the image, word by word, and it is right. With the clear words of the letter in brackets, image 135 reads:
+
+> uthi brefwet till Churförsten [widare] exprimera de(r) orsaker skull hafwe(r) resolverat att låta [om det icke alreda skedt ähr] feltherren gåå med armeen i Churbrandenburgs land
+
+The numbers spell *de* and *hafwe*; the gloss seems to end both words with one more stroke, which the maintainer also reads as r. One number was misread by both readers: the last line has 1283.71, *Churbrandenburg* + s, not 283 (reader A) or 283 or 289 (reader B); the 1 had been taken for the hook of the arc. 1283 is the number the person read on image 123, where A has 1280 and B 1288, and there too the gloss is *Ch. Brandeburg*.
+
+The other eleven images were then re-read the same way. **Every enciphered word we can make out carries a gloss.** Per letter:
+
+| Letter | Numbers | Under a word of the period decipherment | Words | Nulls | Repeated catchword | Not explained |
+|---|---:|---:|---:|---:|---:|---:|
+| 21 Oct 1674 | 535 | 496 | 111 | 38 | 0 | 1 |
+| 30 Oct 1674 | 397 | 375 | 89 | 20 | 1 | 1 |
+| 18 Nov 1674 | 757 | 730 | 164 | 25 | 1 | 1 |
+| 2 Dec 1674 | 72 | 68 | 19 | 4 | 0 | 0 |
+| Total | 1761 | 1669 | 383 | 87 | 2 | 3 |
+
+(On image 135 the clear words are not counted. Numbers with no gloss of their own in the transcriptions are mostly the rest of a glossed word, or nulls.)
+
+**What was already readable, and what the table adds.** The recipient's side could read all 383 words in 1674. The table adds no word to that text. It adds: the value of each number; the nulls (all 87 are multiples of 10, 35 different numbers); the spelling under the gloss where the two differ (41 words, for example *slutne* under the gloss slutna); help with 52 words whose gloss letters are unclear to us on the image (marked ? in the list); and 44 numbers settled or corrected (12 agree with the person's check, 5 are seen on the image, 27 rest on the word alone). Of the 383 words, 342 are spelled by the numbers as the gloss has them, small spelling variants set aside. That figure is not a validation: the same agent read the glosses with the numbers and the table in view.
+
+**What was wrong before.** Only 144 (reader A) and 140 (reader B) of the 383 words stand in the transcriptions in the form read now. Some misreadings went into the tables: 1281 is *Chur*, not efter; 1289 is *Churförst*, not efterforst; 3468 is *wapen*; 3285 is *Tyskland*; 94, 44 and 257, which version 2 has as nulls, are h. Of the 151 entries of version 2, 111 have the same value in version 3 and 40 do not (two of these, 1280 and 1288, are misreadings of 1283).
+
+**Table version 3** (`key_v3_from_corrected_glosses.tsv`): 219 numbers with one value each and 35 nulls, of 260 different numbers; 82 values rest on one use. It was set by hand from all four letters, so no held-out portion is left and **it has not been measured**. `key.tsv` stays the measured table.
+
+**Do the measurements still stand?** Yes, for what they measured: values learned on some letters predict the gloss strings of the next letter, as the two readers wrote them, better than shuffled values. The scripts, tables, inputs and results are unchanged, and the maintainer re-ran them with identical output. Three limits: the reference strings were often misread, so 0.58-0.67 is agreement with those strings and not the accuracy of the table; the coordinating agent had seen some glosses of 18 Nov and of 2 Dec before the protocols were frozen (disclosed below each measurement; the tables were learned by script from the training files only); and the corrected list was made after both measurements and with the table in view, so re-scoring against it would be no held-out test. For the record only: on 2 Dec, 46 of the 68 numbers under words are in version 2, and 44 of the 46 have the same value in version 3.
+
 ## Limits
 
-- A gloss is not a clear text. Its hand is not identified; it may be the decipherer's, but that is not established.
+- The glosses are a period decipherment, by a hand that is not identified. The measurements used them as the two readers first wrote them, with many misreadings (see the section just above).
 - Glosses are doubtful for about half of the training groups and about two thirds of the groups measured, on 18 Nov and on 2 Dec.
 - The scoring is tolerant, and the controls share it. It was changed after the earlier measurement failed.
 - The portion of 2 Dec is very small: 18 groups and 33 to 37 known numbers per reader. In the simulation at 30 known numbers the 5th percentile of the real agreement is 0.49 for a median of 0.67, so the uncertainty is wide.
@@ -141,7 +171,8 @@ Deviations and sensitivity, reported without changing the verdict:
 - The 63 differing positions and the one doubtful string (61 rows of `disagreements.tsv`) are still to be settled at full resolution (20 of them were re-read by a person on 22 Dec, 18 with a probable number, not applied to the files); nothing else has been checked by a person - blocker: workable. The 10 rows of 2 Dec in particular await a third reading.
 - A further held-out measurement: no untouched piece with glosses is left in images 108-136. It needs a new, longer piece read blind and measured with table version 2 frozen as it is - blocker: not-attempted.
 - Numbers outside the table (about a third of those in the letter of 18 Nov) and most four-digit numbers - blocker: no-key-material.
-- No clear text of any of the four letters is known. Images 108-136 hold clear text between the cipher groups of each letter (not transcribed here, and not matched to the numbers); an earlier triage at low resolution listed the letter of 2 Dec as clear, but it carries cipher at the foot of image 135 - blocker: no-key-material.
+- The clear Swedish between the cipher groups is not transcribed here. Read together with `glosses_corrected.tsv` it would give the full text of the four letters - blocker: workable.
+- Six numbers have no value in table version 3 (8, 173, 315, 393, 394, 1036), and 82 of its values rest on one use - blocker: workable for the readings, no-key-material for the single uses.
 - Another letter of 1678 (vol. 290, A0040371, image 269, Karl XI, April 1678) has numbers 14-131 and no glosses; whether it shares a table with this one is not tested.
 
 ## Escalation
@@ -150,11 +181,11 @@ Deviations and sensitivity, reported without changing the verdict:
 - [x] clear-pages: no clear copy of the four letters found in images 108-136 (triage at low resolution, then reading of 133-136).
 - [ ] known keys: `bonde1676` (Carl Bonde to Karl XI, 1674-78, numbers 10-997) not compared.
 - [x] print, in part: DECODE and Cryptiana searched on 21 Dec 2026, nothing found (see Prior art for what was not asked); Alvin, Zenodo and printed editions not searched.
-- [ ] key rebuild from a clear copy: none exists to our knowledge.
+- [x] key rebuild from the period decipherment: table version 3, from the interlinear decipherment (22 Dec 2026); no separate clear copy is known to us.
 - [ ] retry: image 112 and the 63 differing positions (and the one doubtful string) not re-read.
 
 ## Credits
 
-Images: Riksarkivet, Stockholm (Ericsbergsarkivet). Protocol and decisions: Brice Dudout. Readers, learning, measurement and write-up: Claude agents.
+Images: Riksarkivet, Stockholm (Ericsbergsarkivet). Period decipherment: the unidentified contemporary hand between the lines. The reading of the glosses of image 135 as a running decipherment: the cyphersolver maintainers (comment on pull request 2974, 22 Dec 2026). Letters brought in, protocol and decisions: Brice Dudout. Readers, learning, measurement and write-up: Claude agents.
 
 Prepared with Claude agents, for Brice Dudout.
