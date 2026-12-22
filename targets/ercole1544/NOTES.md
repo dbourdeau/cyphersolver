@@ -293,6 +293,8 @@ checked: the signs against the images, and whether each `[?word]` proposal is so
 
 Not unread pieces of this target: cc. 103r and 109r-v (transcription jobs, covered by the contemporary decipherments on cc. 104r and 107r-v) and the neighbouring cc. 88-92 and 93-98 of the same file: c. 89r was sampled and fits the table (Escalation), the rest was not transcribed; they are no part of the two letters read here.
 
+c. 89r, next step (22 Dec 2026): Lance Skarada (lskarada, issue #2725) reports a transcription and decrypt of all 28 lines, but the text was not posted, so only our 7-line sample stands. To do: transcribe the 28 lines, compare them with cc. 90-91, and settle the date (18 or 22 June 1544).
+
 ## Escalation
 
 - [x] siblings: tested 30 Nov 2026 on c. 89r of cc. 88-92 (the cipher enclosure of Ercole's letter of 28 June 1544, clear decipherment on cc. 90-91), which turned out to be in this same table: a 7-line sample (291 signs, rough, not blind) decoded with key.tsv unchanged gives Italian runs (confederatione, congregatione, Venetiani, ambasciator, papa) and beats 500 of 500 letter-permuted controls (-2.73 against a mean of -5.39 logp/char). Files: `sibling_c0089r/`, `scripts/sibling_test.py`. Still not done: cc. 88r, 91-92 and cc. 93-98 were not transcribed, and the clear text on cc. 90-91 was not aligned to the cipher
