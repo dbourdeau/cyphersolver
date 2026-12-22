@@ -524,6 +524,15 @@ targets/macdonald1891_vanhorne/* -text
 targets/machiavelli1510v134/key/* -text
 targets/machiavelli1510v134/protocol/* -text
 targets/maisse1593/beling/transcription/second_reading/* -text
+targets/malcolm1810/transcription/A/* -text
+targets/malcolm1810/transcription/B/* -text
+targets/malcolm1810/verification/* -text
+targets/malcolm1810/verification/p0007/* -text
+targets/malcolm1810/verification/p0007/scripts/* -text
+targets/malcolm1810/verification/p0007/sorties/* -text
+targets/malcolm1810/verification/p0010/* -text
+targets/malcolm1810/verification/p0010/scripts/* -text
+targets/malcolm1810/verification/p0010/sorties/* -text
 targets/marburg1635/r4536/blind/* -text
 targets/matignon1584c1/f24/test_D/* -text
 targets/matignon1584c1/retest_C/* -text
@@ -581,6 +590,7 @@ targets/monterrey1675/verification/heldout2_readings/* -text
 targets/monterrey1675/verification/heldout3_readings/* -text
 targets/monterrey1675/verification/heldout_readings/* -text
 targets/monterrey1675/verification/training/* -text
+targets/morier1808/* -text
 targets/morillon1566/* -text
 targets/mornay1593/dudout_keytest_1595_1598/gel/* -text
 targets/moscow1920no356/* -text
@@ -810,3 +820,6 @@ targets/zablocki1780/verification/v8_H3/* -text
 targets/zablocki1780/verification/v8_H3/scripts/* -text
 targets/zablocki1780/verification/v8_H3/src/* -text
 # hashed:end
+
+# malcolm1810: frozen PREREG whose hash was taken with a trailing space on one line
+targets/malcolm1810/verification/p0007/PREREG.md -whitespace
