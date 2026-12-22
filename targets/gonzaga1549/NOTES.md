@@ -429,7 +429,8 @@ All WAINUT's work; details in `wainut/NOTES_ferrante1549.md`.
 | 23 May 1547, cc. 9r-9v | covered by c. 11; table extended on it, lines 11-16 of 9v held out | | `transcription_1547_c09.txt`, `clear_1547_c11.txt` |
 | 25 Jun 1546, 14 Mar 1553, the letter catalogued 16 Jun 1563 | decoded from one rough blind pass, not read | | `decryption_philip_1546_1553_x_blind.txt` |
 | the letter catalogued 16 Jun 1563, cc. 24r-24v (dated 16 Jun 1553 by its ink date, per Youngwoo Yoon) | read in part by Youngwoo Yoon (issue #1752, 10 Dec 2026), 287 of 328 words; the ink date and five doubts checked on the Estense images by minimumnz with Gemini 4 Neon (AI only, 14 Dec 2026, issue #2299), the rest not checked on the images | | `yoon_philip1553/` (not WAINUT's; see the section of 10 Dec 2026) |
-| cc. 15-17 (cipher and clear slip), cc. 32-34 (Monzón, 6 Oct 1552) | not transcribed in full (issue #615, Brice Dudout). For the October clear sheet and sampled signs see below. | | |
+| 18 Mar 1549, c. 15r | covered by the clear slip c. 17r; transcribed by Brice Dudout with Claude, held-out test of the key 0.928 (22 Dec 2026); one reading of the cipher | | `../dudout_philip1549mar/` (not WAINUT's) |
+| cc. 32-34 (Monzón, 6 Oct 1552) | not transcribed in full (issue #615, Brice Dudout). For the October clear sheet and sampled signs see below. | | |
 
 WAINUT's catalogue corrections stand: marginal decipherments exist for c. 28r and c. 64v and for every passage of
 30 Sep and 20 Nov; c. 14r begins "De Su Mt."; the copy on c. 12r is not abridged; the letter catalogued 16 Jun 1563
@@ -595,6 +596,10 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - Provenance: the keys were committed after the answers and carry no hashes; the README's file times (keys 06:01-06:58, answers 06:14-07:00) cannot be checked in the repository.
 - Credit: William L. L. Williams V (`williamsv`), recorded in `outcome.credits` as verification (14 Dec 2026).
 
+## 18 Mar 1549, c. 15r: a held-out test on the clear slip (Brice Dudout with Claude, 22 Dec 2026)
+
+`dudout_philip1549mar/`. WAINUT's key, unchanged, gives 0.928 of the 432 letters of the slip c. 17r (best of 2,000 permuted keys 0.259; bar fixed before the transcription). Decoded, not read: one AI reader, no second blind reading of the cipher. The slip proposes values for five signs without a row (`uo` t, `qp` z, `yN` ñ, `tac` Principe, `pl+` ple) and shows b with two dots below used as a cancelled sign; `wainut/key.tsv` is not edited.
+
 ## Remaining gaps
 - 14 Nov 1549: hallarse / hallarnos (60v B21-B22), the one difference between sure words of the two readings left open on 1 Dec 2026 (22 of the 23 settled, below), and the systematic table differences (R, N, f / ff) - blocker: illegible; the two image comparisons do not agree there (Andrew Beling's two readers split; Brice Dudout reads nos, with a blind human shape check of 28 Nov 2026, and on 2 Dec 2026 described the sign in a second, non-blind pass, still favouring nos as probable; decision by Daniel Bourdeau, 3 Dec 2026: no change); a blind comparison of the sign by a second reader would settle it
 - 14 Nov 1549, reading 1: 129 tokens of sign values that do not form words (c.60v lines 7-8 and 23-27, c.61r L4-5 and L16-18, c.61v L18 and others) - blocker: not-attempted; reading 2 gives words at most of them, not yet checked sign by sign against the sign files of reading 1
@@ -606,7 +611,7 @@ Folder `williams_blindcheck_14nov1549/` (README, answers, reconciled reading, re
 - The letter catalogued 16 Jun 1563 (cc. 24-25, dated 16 Jun 1553): read in part by Youngwoo Yoon (287 of 328 words, issue #1752); 41 holes, and the transcription and the ink date not checked on the images by the maintainers; on 14 Dec 2026 minimumnz (with Gemini 4 Neon, AI only, issue #2299) checked the ink date and the five named doubts (PLi, xviij, NN, haziendole, G03), leaving the 37 proposed cancellations and 52 tentative tokens unchecked - blocker: workable; the Estense host was refused by the 10 Dec session's network but answered on 14 Dec, so a second reader can repeat the check; a person has not looked at the images
 - Philip 14 Mar 1553: decoded, not read - blocker: not-attempted; need a pass in a named sign set. For 14 March the Spanish sheet on 37r–38r supplies six reference passages for comparison with the original
 - Philip 25 Jun 1546: read in part (156 of 185 words sure after the review of 4 Dec 2026; the author's count after the blind plate was 172, `dudout_philip1546/`); 29 words not sure - blocker: not-attempted for the 16 words moved to probable (a blind plate on their shapes), open-codes for the rest; key values, not shapes: ceet (reyno, by sense, twice), 7 for y, g-o for ho, small dotted e in infantes, the crossed double stem (sabe), b̂ (havría)
-- Philip, sfasc. I cc. 15-17 (cipher c. 15r, clear slip c. 17r) and cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcriptions open (issue #615) - blocker: not-attempted; the first is a third pair for the key or a second held-out test. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552
+- Philip, sfasc. I cc. 32-34 (Monzón, 6 Oct 1552): full cipher transcription open (issue #615); cc. 15-17 (18 Mar 1549): transcribed and tested on the slip c. 17r on 22 Dec 2026 (`dudout_philip1549mar/`), second blind reading of the cipher owed - blocker: not-attempted. The October sheet on 33r–v and the sampled cipher signs are documented in beling_october1552
 - Bertomeu Masia 2009, Corpus documental de Carlos V vol. III, Druffel, the Simancas minutes (Estado 1196) - blocker: needs-physical-access; not online; whether the 14 Nov letter or its minute is printed is unknown
 - 15 Jul 1549 and 11 Aug 1542 numeric, 1 Jul 1552, cc. 131-132 - blocker: no-key-material; other ciphers, not part of this entry (`gonzaga1542`, `renard1549`)
 
