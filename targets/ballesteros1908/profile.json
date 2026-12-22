@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=2",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=9",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -140,7 +140,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=32",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -175,7 +175,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=34",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (150 dpi scans; doubtful figures checked at 300 dpi); no second blind pass, no human check except single doubtful figures (review_sheet.tsv)."
    }
   },
   {
@@ -703,7 +703,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. No person has read the images or the readings.",
+  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. He compared nine doubtful figures with samples on a review sheet (review_sheet.tsv); no person has read the full images or the readings.",
   "tools": [
    "scripts/dec.py",
    "scripts/decode.py",

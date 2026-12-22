@@ -2,7 +2,8 @@
 
 **State: decoded, not read (no reading_review yet).** All nineteen cipher telegrams decode to plain Spanish: 274 of 296 cipher
 words sure, 20 probable, 2 unresolved (99.3% with probable words). The pre-registered held-out test **failed its absolute bar**
-(0.840 < 0.85) while clearing the margin over shuffled keys by +0.403. Nothing here has been read by a person.
+(0.840 < 0.85) while clearing the margin over shuffled keys by +0.403. No person has read the
+texts; one compared nine doubtful figures with samples (`review_sheet.tsv`).
 
 ## The documents
 
