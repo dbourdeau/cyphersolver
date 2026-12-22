@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "wachschlager1699",
- "title": "Georg Wachschlager to Charles XII, Warsaw, 27 February 1699: cipher passage in Dörffler's numeric code (Riksarkivet R0003743, image 077)",
+ "title": "Georg Wachschlager to Charles XII, Warsaw, 27 February 1699 (R0003743, image 077) and 2 April 1700 (R0003744, images 083-085): cipher dispatches in Dörffler's numeric code",
  "documents": [
   {
    "id": "R0003743_v077_1699-02-27",
@@ -29,6 +29,37 @@
     "by": "llm from images",
     "image_quality": "good",
     "notes": "Two blind passes (T-A, T-B) by agents with no table and no hypothesis; three disagreements settled by eye without the table (T-W1699.txt). Three doubtful groups kept with their alternatives."
+   },
+   "read": "read in part"
+  },
+  {
+   "id": "R0003744_v083_1700-04-02",
+   "shelfmark": "Riksarkivet SE/RA/2115/I/22/110 (R0003744), Diplomatica Polonica, letters to the King 1700, letter at images 082 right to 086 left; cipher on images 083 right, 084 left/right, 085 left/right",
+   "date": "1700-04-02",
+   "year": 1700,
+   "country": "Poland",
+   "route": "Georg Wachschlager, Swedish resident, Warsaw -> Charles XII",
+   "language": "German",
+   "pages": 5,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Faint contemporary Stockholm chancery interlinear German glosses stand above most cipher lines across images 083R-085R (absent on 084R L14 & L19 and 085L top).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 682,
+    "distinct": 164,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_1700-04-02.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two independent blind AI passes on 4K Riksarkivet IIIF scans (blind_A_1700-04-02.txt, blind_B_1700-04-02.txt; 656/677 = 96.90% raw agreement) plus 4K crop adjudication; no human eye-check; images not reproduced",
+    "image_quality": "good"
    },
    "read": "read in part"
   }
@@ -86,11 +117,12 @@
   ],
   "sessions": 2,
   "first_date": "2026-11-30",
-  "last_date": "2026-12-02",
+  "last_date": "2026-12-22",
   "human_role": "Brice Dudout chose the target and set the rules (two blind transcription passes, frozen table, pre-registration timestamped before the single measure, Daniel Bourdeau's 95 % rule, images kept private) and agreed to the 'read in part' classing; AI agents swept the volume, transcribed, measured, read and wrote up.",
   "models": [
    "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
-   "Claude Sonnet (Anthropic), volume sweep"
+   "Claude Sonnet (Anthropic), volume sweep",
+   "Gemini (Antigravity)"
   ]
  },
  "solution": [
@@ -147,6 +179,18 @@
    ],
    "what": "TABLE-C06 compared with Mike German's transcription of the original key ('Clavis Positiva et Resolutiva mit Resident Dörfler', Riksarkivet, Chifferklaver vol. 3, III:20; research/dudout_dorffler1773/original_key/key_original.json) on the 48 groups of the passage: the same value for all 45 groups the original key values (36 distinct); 3 (twice) and 10 are nulls ('Mutae ... a No. 1 usque ad 13'), where C06 gave 10 = e. The reading is unchanged; the unresolved place is the single group 112. Read counts before and after: 12 of 16 words sure.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcribed Georg Wachschlager's 2 April 1700 Warsaw dispatch (Riksarkivet R0003744, images 00083R-00085R) in two independent blind AI passes without the key (656/677 = 96.90% raw exact match) plus 4K crop adjudication of the 21 disagreements, right-gutter edges, and 4-group continuation on 00085L (682 groups, 164 distinct).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Mechanically decoded R0003744 00083R-00085R with Dörffler's original archival key (key_original.tsv + key_corrections.tsv, Chifferklaver vol. 3, III:20, transcribed by Mike German) via verify_1700_04_02.py: 0 unmapped codes across 682 groups; 207 of 220 cipher words read (94.1%, read in part: 201 exact + 6 single-digit scribal slips, 13 strict holes from Wachschlager's enciphering errors and one gutter-clipped ending).",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -159,12 +203,18 @@
   ],
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "dudout/reading_27feb1699.md: 16 words, sure words only (12); 15/16 with probable and restored words",
-  "fraction_read": 0.75,
+  "fraction_read_source": "dudout/reading_27feb1699.md (12/16 sure) + verify_1700_04_02.py (207/220 = 94.1%, 201 exact + 6 one-digit slips, 13 strict holes) = 219/236 cipher words (92.8%).",
+  "fraction_read": 0.928,
   "verification": [
-   "none"
+   "key confirms",
+   "historical consistency"
   ],
-  "key_file": "../../research/dudout_dorffler1773/c06/TABLE-C06.json",
+  "key_file": [
+   "../../research/dudout_dorffler1773/c06/TABLE-C06.json",
+   "key_original.tsv",
+   "key_corrections.tsv"
+  ],
+  "first_break": false,
   "gaps": [
    {
     "item": "Image 077: the group 112 (ne; 112 may be 12) after 'Confidence' does not make a word; 10 before it is a null in the original key",
@@ -180,6 +230,16 @@
     "item": "Pre-registered key test failed (S = 0.739 < 0.85); the passage is too short to test the table again",
     "blocker": "too-short",
     "detail": "A fresh test needs a longer portion in the same code, e.g. Wachschlager 1700 (R0003744, images 083-085, about 600 groups)"
+   },
+   {
+    "item": "[1700-04-02] Final syllable of gefund[en] on R0003744 00084L L11 clipped in the binding fold",
+    "blocker": "needs-physical-access",
+    "detail": "Binding gutter hides the digits after 17 on 00084L."
+   },
+   {
+    "item": "[1700-04-02] Twelve Wachschlager enciphering omissions/multi-digit/whole-word slips (paepariret, psen, reconnfuissaece, 195 for die, zo, idesssen, schden, moinan, kuhllen, munte, interessn, nepetrirei)",
+    "blocker": "no-key-material",
+    "detail": "Digits are clear in ink and reflect the writer's own errors against Chifferklaver vol. 3, III:20."
    }
   ],
   "texts": [
@@ -203,6 +263,20 @@
      "date": "2026-12-03",
      "note": "Read reading_27feb1699.md against decryption.txt and T-W1699.txt: one coherent German clause continuing the clear sentence before it ('und [?derer] Confidence [...] mit dem Hofe nicht wenig suspect und de[m] Kayser[lichen] Envoyé gefährlich ist'); the decryption reproduces the reading group by group. Re-checked the original-key comparison: research/dudout_dorffler1773/original_key/key_original.json values 45 of the 48 group occurrences (36 distinct), all as TABLE-C06; 3 (twice) and 10 are nulls. Doubtful: the single group 112 (ne) after 'Confidence' makes no word (12, a null, in pass B); 'derer' is probable by sense although the key gives d-e-r-e-r; de[m] and Kayser[lichen] supply letters the cipher does not carry. 12 of 16 words sure. B: coherent with holes. Replaces the review recorded on 2 Dec 2026 by the agent that wrote the folder (not independent). Images not seen by the reviewer."
     }
+   },
+   {
+    "doc": "R0003744_v083_1700-04-02",
+    "label": "2 April 1700, Warsaw dispatch (R0003744, images 083R-085R)",
+    "transcription": "transcription_1700-04-02.txt",
+    "decryption": "decryption_1700-04-02.txt",
+    "reading": "reading_1700-04-02.md",
+    "translation": "translation_1700-04-02.md",
+    "language": "de",
+    "state": "read in part",
+    "cipher_words": 220,
+    "holes": 13,
+    "read_share": 0.941,
+    "summary": "At the outbreak of the Great Northern War (2 April 1700), Wachschlager reports from Warsaw on his secret talks with Cardinal Primate Radziejowski (assuring that the Polish Republic will not voluntarily join Augustus II's war in Livonia), the Cardinal's surprise that Sweden's relief force from Finland has not yet arrived while Dünamünde suffers, the prospect of winning over the Cardinal and Polish senators, Brandenburg's stance, and a Saxon manifesto alleging six infractions of the 1660 Peace of Oliva."
    }
   ],
   "credits": [
@@ -224,6 +298,12 @@
     "note": "Additions to the table (15 fills, 6 weaker values) taken into TABLE-C06 (PR #742), and his transcription of the original key (\"Clavis Positiva et Resolutiva mit Resident Dörfler\", Riksarkivet, Chifferklaver vol. 3, III:20), against which TABLE-C06 was compared on this passage on 3 Dec 2026 (the same value for all 45 valued groups; 3 and 10 are nulls)",
     "date": "2026-11",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/742"
+   },
+   {
+    "who": "kvant",
+    "role": "solution",
+    "note": "Dual blind AI transcription (656/677 = 96.90% raw agreement), 4K crop adjudication, deterministic archival-key replay (207/220 cipher words = 94.1%, 0 unmapped across 682 groups), reading and English translation of Wachschlager's 2 April 1700 Warsaw dispatch (Riksarkivet R0003744 00083R-00085R; AI-assisted; no human eye-check).",
+    "date": "2026-12-22"
    }
   ],
   "provenance": "contributed"

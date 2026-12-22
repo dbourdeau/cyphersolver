@@ -88,3 +88,31 @@ This repository (main c2af19c5): "R0003743", "2115/I/22/109", "2115/I/22", "Wach
 lists (`rik_vols.json`, `rik_units.json`; `sweep_2026-11_riksarkivet_volumes/README.md` lists 22/108-110 as "Not
 reached"). Open pull requests (24): no hit in file lists or diffs. DECODE basic search: 0 records for Wachschlager,
 R0003743, 2115/I/22, Storren, Dörffler (no record, so no Status to copy: weak evidence only).
+
+---
+
+## Update (22 Dec 2026): Warsaw dispatch of 2 April 1700 (`R0003744`, images `00083R-00085R`)
+
+Following up on the explicit lead above, the 2 April 1700 dispatch from Georg Wachschlager to King Charles XII in Stockholm, Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/22/110` (`R0003744`, images `00082R-00086L`, cipher on `00083R`, `00084L-00084R`, `00085L-00085R`; Public Domain Mark 1.0) has been transcribed, mechanically decoded with Dörffler's original archival key (`key_original.tsv` + `key_corrections.tsv`, byte-for-byte identical to `targets/dorffler1682/key.tsv` and `key_corrections.tsv`, transcribed by Mike German / Steps Ventures, CC BY 4.0), and translated.
+
+- **Contemporary witness & honesty:** At full 4K resolution, faint contemporary Stockholm chancery interlinear German glosses stand above most of the cipher lines across `00083R-00085R` (absent on `00084R` L14 & L19 and on `00085L` top `110.54.34.44`). Accordingly, this dispatch is **not** claimed as a blind held-out validation against an unknown text; it is an independent mechanical transcription and archival-key verification (matching the workflow of `targets/dorffler1682/`), confirming Wachschlager's own closing note on `00085R` (*"Die Ziffer ist die jenige so der Resident Storren braucht"*) and exposing Wachschlager's exact enciphering slips and extended nulls (`349, 350, 351, 360, 380, 381, 390`).
+- **Blind transcription & human-check status:** Two independent blind AI vision sessions (`Gemini / Antigravity`, `blind_A_1700-04-02.txt` and `blind_B_1700-04-02.txt`) transcribed all 677 cipher groups across `00083R-00085R` without consulting the key (**656/677 = 96.90% raw exact match**; 21 disagreements plus the 4-group top continuation on `00085L` and right-gutter edges on `00084L` were adjudicated on 4K crops). **No human palaeographer has yet checked individual digits directly against the Riksarkivet scans.**
+- **Strict mechanical count (`verify_1700_04_02.py`):** **682 cipher groups (164 distinct, 0 unmapped)**; **220 cipher words**: 201 exact + 6 single-digit encipherer slips inside spelled words = **207 of 220 (94.1%, `read in part`)**, with **13 strict holes** (12 Wachschlager enciphering omissions/multi-digit/whole-word slips plus 1 gutter-clipped ending `gefund[en]`).
+
+### Transcription doubts (2 April 1700, `R0003744 00083R-00085R`)
+All transcription passes and 4K visual adjudications were performed by AI sessions (`Gemini / Antigravity`); no human has checked the digits against the scans.
+- 157 (84L_01, g01) - read: 157; checked: image, decode, transcription; heavily blotted initial digit (`A=152`, `B=177`), 4K crop shows `157` (`den Cardinal`) matching gloss `den Cardi-`.
+- 108, 107, 101, 10 (84L_02 g06, 84L_10 g08, 84R_01 g12, 84R_04 g07, 84R_13 g09) - read: 108, 107, 101, 10; checked: image, decode, transcription; Wachschlager's scooped `10` ligature resembles `20` in blind passes (`208`, `207`, `20`), resolved to `10x` on 4K crops (`animiren`, `recommendiren`, `wa-n-·-n`, `Lifland`, `gemeldet`).
+- 17 (84L_11, g15) - read: 17; checked: image, decode, transcription; `gefund[en]` clipped at the physical binding fold of `00084L`, counted as a strict hole.
+- 195 (84L_13, g07) - read: 195 (`nach`); checked: image, decode, transcription; ink shows `195` (whole-word transposition slip for `159 = die`, gloss reads `auch die`), counted as a strict hole.
+- 134, 165 (84L_17 g13, 84L_20 g14) - read: 134, 165; checked: image, decode, transcription; partially tight at right gutter on initial crop, read clearly (`awtorite`, `dass er`) on uncropped `00084` gutter zoom.
+- 100.22.51.102.54 (84R_14, g06-10) - read: 100 22 51 102 54 (`kuhllen`); checked: image, decode, transcription; digits are crisp in ink (gloss reads `mit Kuhle`/`Rühle`), left unexplained as a strict hole.
+- 40 6 (84R_16, g09-10) - read: 40 6 (`a` + null); checked: image, decode, transcription; initially read `406?` by both blind passes where `g`-descender from `einige` crosses the separator dot; 4K crop shows clear dot between `40` and `6` (`andere`).
+- 110 54 34 44 (85L_01, g01-04) - read: 110 54 34 44 (`munte`); checked: image, decode, transcription; unglossed at top of `00085L` (gloss on `00084R` says `würde`, suggesting `140.58.34.44` or slip), kept as strict hole.
+- 269, 215 (85L_03 g02, 85L_05 g01) - read: 269 (`Churfürst`), 215 (`und`); checked: image, decode, transcription; overlapped by gloss descenders (`A/B` read `296?` and `28?/25?`), confirmed on 4K crop (`der Churfürst ... und thun`).
+
+### Remaining gaps (2 April 1700, `R0003744 00083R-00085R`)
+- Final syllable of `gefund[en]` on `00084L` L11 clipped in the binding fold - blocker: needs-physical-access; gutter hides the digits after `17`.
+- Twelve Wachschlager enciphering omissions/multi-digit/whole-word slips (`paepariret`, `psen`, `reconnfuissaece`, `195` for `die`, `zo`, `idesssen`, `schden`, `moinan`, `kuhllen`, `munte`, `interessn`, `nepetrirei`) - blocker: no-key-material; digits are clear on the scan and reflect the writer's own errors against the surviving original key.
+- Independent human sign check of `transcription_1700-04-02.txt` against `R0003744 00083R-00085R` - blocker: workable; only AI vision sessions have inspected the scans so far.
+
