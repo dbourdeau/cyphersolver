@@ -27,11 +27,27 @@ Grade B for R5516, R5519, R5522 and R5445: connected Italian with English; decod
 ## Doubtful places (his list, not checked here)
 See "Doubtful places" in `sforza_bonus.md`: R5516 *[concetto?]*, *quessto mod[o]* and similar emendations, the lower slip of R5516 (other cipher); R5445 *in[p<s]resa* written with the sign for s, one upright with three bars treated as a null, row 5 one struck sign.
 
+## Independent check, December 2026 (Andrew Beling, with AI agents: Claude Opus 5.5 and 5.6; `beling2026/`)
+No person has checked the images. The reading stays Jakub Frąckiewicz's, unchanged: **we propose no correction.**
+- **Worked from:** the DECODE images of R5516, R5519 and R5522 (every cipher line, copied blind as sign shapes) and the
+  whole key page, read blind from a scan the Biblioteca Statale di Cremona sent on 16 Dec 2026, for private study and research.
+  Neither the scan nor a transcription of the page is in this repository.
+- **Agrees:** 439 of 467, 867 of 894 and 541 of 581 of his signs. A second reader's blind copy of 218 signs gives 214 of
+  his. That reader also told his f from his a on shuffled crops, 55 of 55.
+- **Differs:** in 114 places. In 113 his sign stands. One is open: in R5519 row 11 the first sign of *gli* looks like the
+  key's x, though the word needs g.
+- **Key page:** dated 6 February 1453. It gives his values, and the upright with one bar (o) is on it. The plain p and the
+  ring with a bar on its right (both e) are not.
+- **His doubts settled his way:** *Bressa*, not Roma; *Sigismondo Pandolfo*; *concetto*, written with the 9-shaped sign for *con*.
+- **Suggestion on word division:** *colui* for *co lui* in R5522 row 10.
+- **Limits:** two frozen decoding tests of the page missed their bars (0.130 against 0.20; 0.084 against 0.25; from our
+  working files), and the figures above come after them. His reader and ours are models of one family. R5445 was not checked.
+
 ## Remaining gaps
 - the identification of f. 47r as the key is not confirmed: Beling's two frozen tests missed on the small image - blocker: workable (a second reader on an enlarged f. 47r, or a rerun of the frozen tests on his enlarged view)
-- his sign lists and the key values (z, x, con, nn, ss and the 45 names and words) not compared with the DECODE images - blocker: workable; images: DECODE login (a second reader)
-- plain p, ring with a tail (e), upright with one bar (o): values by sense, not on the page - blocker: workable
-- year of the key and of the letters (1453 by his reading; 1462/63 by three blind readers) - blocker: workable (digits on an enlarged f. 47r)
+- his sign list of R5445 not compared with the DECODE image (R5516, R5519, R5522 and the key page: done, `beling2026/`) - blocker: workable; image: DECODE login (a second reader)
+- plain p, ring with a tail (both e): values by sense, not on the page (the upright with one bar, o, is on it: `beling2026/`) - blocker: workable
+- year of the letters: they carry no date (the key page is dated 6 February 1453 on the library's scan: `beling2026/`) - blocker: workable
 - the lower slip of R5516 ("Idem Servitores") is another cipher, unread - blocker: workable
 - Cerioni 1970 and the printed Sforza correspondence not seen by anyone here - blocker: needs-physical-access
 - the four letters are not counted in `profile.json` as read; word shares to be measured with `docs/_replay.py` after a second reading of the signs - blocker: workable
