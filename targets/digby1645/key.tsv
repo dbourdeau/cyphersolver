@@ -1,0 +1,94 @@
+group	table	value	status	occ_total	note
+1-89	numbers	(contested_null)	contested_null	113	Rothwell: all nulls. Johansson (#2637): only mult-of-10 nulls. Control tests refute both pure models (see control_test.py).
+91	word list	any	guessed_single	1	single occurrence, counted as hole under strict policy
+92	word list		listed_no_value	0	listed blank on Portland III p. xiii but absent from both 4703 and 4704
+93	word list	and / as	guessed_multi	2	bracketed alternatives
+95	word list	all	sure	3	
+96	word list	at	guessed_single	1	single occurrence, counted as hole under strict policy
+123	word list	about	sure	1	
+124	word list	also	guessed_multi	2	
+181	word list	fled	sure	1	
+185	word list	force	sure	2	
+186	word list	find	guessed_multi	3	
+188	word list	from	guessed_single	1	single occurrence, counted as hole under strict policy
+208	word list		listed_no_value	1	
+209	word list		listed_no_value	1	
+224	word list	Hopton	guessed_single	1	"Rothwell printed ""Hopton(?)"" (roman with ""?"") on p. xiii; 1 occ (4703/1), counted as hole under strict policy"
+228	word list	horse	sure	2	
+230	word list	have / hold	guessed_single	1	alternatives; single occurrence, counted as hole under strict policy
+231	word list	hence	guessed_single	1	single occurrence, counted as hole under strict policy
+236	word list	home	guessed_single	1	single occurrence, counted as hole under strict policy
+239	word list	his	guessed_single	1	single occurrence, counted as hole under strict policy
+240	word list	how	sure	1	
+267	word list	kingdom	guessed_multi	2	
+281	word list	late	guessed_single	1	"glossed ""late"" on Portland III p. xi, blank on p. xiii; L bucket (267..312), 1 occ"
+287	word list	levies	guessed_single	1	"glossed ""levies(?)"" on Portland III p. xi, blank on p. xiii; L bucket (267..312), 1 occ"
+312	word list	men	sure	3	
+338	word list	march / or / movement	sure	1	bracketed alternatives
+340	word list	much	guessed_single	2	"glossed ""much"" (4703) / ""many"" (4704) on Portland III pp. xi-xii, blank on p. xiii; M bucket (338..341), 2 occ (4703/50 context opaque)"
+341	word list	more	sure	1	
+355	word list	Newark	guessed_single	1	"glossed ""N[ewark]"" on Portland III p. xii, blank on p. xiii; N bucket (341..361), 1 occ; clear prose mentions Newark forces"
+361	word list	or	sure	2	
+362	word list	our	sure	5	
+374	word list		listed_no_value	1	
+376	word list	return	sure	1	
+387	word list	ready	guessed_single	1	"glossed ""ready"" on Portland III p. xii, blank on p. xiii; R/S boundary (376 return .. 439 stay), 1 occ"
+401	word list		listed_no_value	0	listed blank on Portland III p. xiii but absent from both 4703 and 4704
+405	word list		listed_no_value	1	
+409	word list	Scots	guessed_single	1	"glossed ""Scots"" on Portland III p. xii, blank on p. xiii; S bucket (376..439), 1 occ; next sentence opens ""our hopes from Scotland"""
+439	word list	stay	sure	1	
+440	word list	starting	guessed_single	1	"glossed ""starting"" on Portland III p. xii, blank on p. xiii; S bucket (439 stay .. 457 the), 1 occ"
+442	word list		listed_no_value	1	scan of p. xiii unclear (could read 412); letters text p. xii has 442
+457	word list	the	sure	11	
+458	word list	them	sure	1	
+459	word list	there	guessed_single	1	single occurrence, counted as hole under strict policy
+460	word list	these	sure	1	
+462	word list	this	guessed_single	1	"glossed ""this"" on Portland III p. xii, blank on p. xiii; strictly between 460 these and 465 that, 1 occ"
+465	word list	that	sure	1	
+469	word list	those	sure	1	
+476	word list	when	sure	1	
+478	word list	while	sure	1	
+490	word list	Wales/West	guessed_single	1	"glossed ""W."" on Portland III p. xi, blank on p. xiii; W bucket (478..497), 1 occ"
+497	word list	ward	sure	1	
+501	word list		listed_no_value	1	
+502	word list		listed_no_value	1	
+504	word list	worse	guessed_multi	2	
+511	word list	write	guessed_single	1	single occurrence, counted as hole under strict policy
+561	word list		listed_no_value	0	listed blank on Portland III p. xiii but absent from both 4703 and 4704
+c1	letter-digit grid	and	sure	5	
+c6	letter-digit grid	again	guessed_multi	2	
+c9	letter-digit grid	are	guessed_multi	2	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan)
+d4	letter-digit grid	cause	guessed_single	1	single occurrence, counted as hole under strict policy
+d5	letter-digit grid	draw	guessed_single	1	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan); single occurrence, counted as hole under strict policy
+d6	letter-digit grid	danger	guessed_multi	2	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan)
+e7	letter-digit grid	foot	sure	7	
+e8	letter-digit grid	fresh	guessed_single	1	single occurrence, counted as hole under strict policy
+e9	letter-digit grid	from	guessed_single	1	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan); single occurrence, counted as hole under strict policy
+e1	letter-digit grid	far	guessed_multi	2	CORRECTED from f1 on Portland III p. xiii typo; Portland I p. 246 and Portland III p. xii both print e1 (2 occ: 4704/54, 4704/127)
+e2	letter-digit grid	fear	guessed_single	1	CORRECTED from f2 on Portland III p. xiii typo; Portland I p. 232 and Portland III p. xi both print e2 (1 occ: 4703/128); single occurrence, counted as hole under strict policy
+f6	letter-digit grid	for	sure	9	
+g2	letter-digit grid	go	sure	4	
+g7	letter-digit grid	get	sure	1	
+h1	letter-digit grid	hasten	guessed_single	1	single occurrence, counted as hole under strict policy
+h3	letter-digit grid	here	guessed_single	1	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan); single occurrence, counted as hole under strict policy
+h6	letter-digit grid	into	sure	2	
+h7	letter-digit grid	in	guessed_multi	3	
+k3	letter-digit grid	of	sure	3	
+k4	letter-digit grid	on	sure	3	
+k5	letter-digit grid	other	sure	5	
+k8	letter-digit grid	some	guessed_multi	3	
+k9	letter-digit grid	so	guessed_multi	2	roman/italic corrected after review on #2671: italic on p. xiii (Daniel; rechecked on our scan)
+k10	letter-digit grid	shall	guessed_multi	3	
+l1	letter-digit grid	to	sure	9	
+l4	letter-digit grid	turn	refuted	1	"REFUTED as general reading: printed 14 occurs 7x incl. c1 14 f6, c1 14 457 d6, c1 14 504, k4 14 e7 where ""turn"" fails grammar; then/that/this/there fit better but remain unconfirmed"
+l8	letter-digit grid	troops	guessed_single	1	single occurrence, counted as hole under strict policy
+m5	letter-digit grid	unto	guessed_single	1	single occurrence, counted as hole under strict policy
+m9	letter-digit grid	us	guessed_multi	2	
+o3	letter-digit grid	way	guessed_multi	2	
+o9	letter-digit grid	would	guessed_single	1	single occurrence, counted as hole under strict policy
+u8	letter-digit grid	supplies	guessed_multi	2	sole first-letter monotonicity violation in grid (o9=would -> u8=supplies); 2 occ in 4703
+l3	letter-digit grid	trust	guessed_single	1	"glossed ""trust"" on Portland III p. xii (4704/130, printed 13), absent from p. xiii grid; 1 occ"
+m1	letter-digit grid	use	guessed_single	1	"glossed ""use"" on Portland III p. xii (4704/90), absent from p. xiii grid; U row next to m5 unto, m9 us; 1 occ"
+n10	letter-digit grid	Wales/West	guessed_single	2	"glossed ""W."" on Portland III pp. xi-xii, absent from p. xiii grid; identical 4-token phrase k4 79 h6 n10 in both letters; n lies strictly between m=U and o=W"
+rr	other	or	guessed_single	1	"glossed ""or (?)"" on Portland III p. xii (4704/113 ""for horse rr foot""); 1 occ"
+k6	letter-digit grid		listed_no_value	2	"self-contradicted in Rothwell: ""and"" (p. xi, 4703/73) vs ""or"" (p. xii, 4704/68); lies between k5 other and k8 some (O/P/Q/R/S, not ""and"")"
