@@ -1,0 +1,44 @@
+# delallave1911: Colonel Gaudencio González de la Llave to José Yves Limantour, telegram, 6 May 1911 (catalogue 10776)
+
+Status: read (12 of 12 words sent in numbers, 40 of 40 numbers).
+Method: read from existing decipherment. A typed copy of the time gives the whole telegram in clear (CEHM-Carso, CDLIV.2a.1910.18.211). Craig Vander Galien paired the two sheets in issue #2445. New here: the transcription of the numbers, the table of 28 values, and the way the code is built.
+
+## The document
+
+CEHM-Carso, Mexico City, Limantour papers, CDLIV.2a.1910.18.212, three images of a Telégrafos Federales form. San Andrés Tuxtla, 6 May 1911, received in Mexico City. The typed copy, 18.211, is headed *San Andrés Tuxtla, 7 de mayo de 1911*, and signed *Gaudencio de la Llave*, with *González* added by hand.
+
+Corrections for catalogue 10776:
+
+- The place is San Andrés Tuxtla, Veracruz (*S. A. Tuxtla* on the form). Córdoba is where the duplicate is to be sent.
+- The sender signs *El Coronel G. G. de la Llave*.
+- 217 and the other three-figure groups are syllables. The sum in the telegram, 2,315 pesos 64 centavos, is spelled out in them.
+
+## What it says
+
+The colonel had paid 2,315 pesos 64 centavos of his own for the men under his command, and the ministry had written to acknowledge the debt. He asks for a duplicate of that letter, reports nothing new on his line, and says he will leave for Vista Hermosa. He sent only the money matter and the word *saldré* in numbers.
+
+A pencil note under the typed copy says that the order for payment had gone out on 28 April: *Corrió original el libramiento relativo el 28 de abril ppdo.*
+
+## The code
+
+One number for one syllable or letter. The list was numbered in alphabetical order: a 16, be 42, ce 58, ci 59, co 60, cu 61, do 82, dre 85, en 100, ha 147, l 181, li 184, mi 196, n 199, no 203, o 211, pe 236, pli 242, qui 252, re 255, s 264, sa 265, se 266, su 269, to 274, tre 282, tro 284.
+
+One value breaks the order: 217 = ta. A place between su 269 and to 274 would be 270 to 273, so the sender may have written 271 and the operator 217. The number is kept as it stands on the form.
+
+`control.py`: 27 of the 28 values stand in alphabetical order when sorted by number. In 100,000 random orders of the same values the longest run was 14.
+
+With this list, a number between two known ones can be placed in the alphabet at once. That should help with other telegrams sent with the same list.
+
+## Transcription doubts
+
+- `2.04` "sesenta" - read: `217`; the order of the list wants 270-273; checked: image, decode, independent transcription
+- `2.06` "haberes", stroke through the second figure - read: `255`; same number as in 1.02; checked: image, decode, independent transcription
+
+## Open
+
+- Other telegrams in this code. None found in the project's files; the Limantour papers of April and May 1911 were not searched page by page.
+- The date: 6 May on the form, 7 May on the typed copy.
+
+## Reproduce
+
+`python3 targets/delallave1911/replay.py`; `python3 docs/_replay.py delallave1911 --check`; `python3 targets/delallave1911/control.py`.
