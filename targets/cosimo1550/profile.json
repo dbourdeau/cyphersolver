@@ -1,0 +1,190 @@
+{
+ "schema_version": 1,
+ "target": "cosimo1550",
+ "title": "An unsigned report to Cosimo I, Florence, 18 July 1550 (ASF, Mediceo del Principato 398, cc. 191-192): key taken from the decipherment of the time",
+ "documents": [
+  {
+   "id": "mdp398-192",
+   "read": "read",
+   "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 398, c. 192r (cipher) and c. 191r (decipherment)",
+   "date": "18 July 1550",
+   "year": 1550,
+   "country": "Italy",
+   "route": "unsigned, Florence -> Cosimo I",
+   "language": "Italian",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Decipherment of the time on c. 191r, bound before the cipher.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 613,
+    "distinct": 52,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Progetto Archivi Digitalizzati, ASF, 2000 pixels; not in this repository",
+    "image_quality": "good",
+    "notes": "One reading, by an agent who knew the clear text. Line starts lost in the binding."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "One-figure groups marked by a dot below and two-figure groups: letters 0-24 in partly alphabetical order, second vowels at 20, 21, 30, 40, words and names from 23 up; pairs with two dots above are nulls.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 52,
+  "diacritics": {
+   "used": true,
+   "note": "a dot below marks a one-figure group; a dot above some code words; two dots above mark nulls"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "sibling_key": "Not the table of targets/pavia1548 (3 = o, 16 = n here)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment of the time on c. 191r. Repository (leads, targets, pull requests), HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing else. DECODE not searched live.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout chose the lead list and asked for the key to be published. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/frozen/measure.py",
+   "decode.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "c. 192r transcribed, 19 lines, 613 groups, and the clear text of c. 191r.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letters and words set from lines 1-4 against the clear text, then completed from the other lines.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Key of lines 1-4 on lines 5-13, bar 0.85 set before: 0.814, best of 200 permuted keys 0.264; 267 of 288 groups covered. Failed. Not blind; one measurement.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Repository (leads, targets, pull requests), HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing but the lead. DECODE inconclusive.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the decipherment of the time on the facing leaf; the text comes from there, not from the key.",
+  "first_break": false,
+  "key_evidence": "Constant values under the clear text; frozen test failed (0.814, bar 0.85; best control 0.264).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1550",
+    "note": "decipherment on c. 191r; the key was taken from it"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "cipher transcribed, aligned with the clear, key set out; by a Claude agent run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "line starts of c. 192r",
+    "blocker": "needs-physical-access",
+    "detail": "lost in the binding on the photograph"
+   },
+   {
+    "item": "test of the completed key on another letter",
+    "blocker": "workable"
+   },
+   {
+    "item": "sender",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "mdp398-192",
+    "label": "c. 192r, with the decipherment of c. 191r",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "contemporary_clear.txt",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "summary": "Marcantonio Spinola is back and well received; the marriage of one of the Duke's daughters to a son of the King of the Romans is doubted; Cosimo is told that he could make himself master of Siena.",
+    "note": "The text is the decipherment of the time, not a reading of ours. decryption.txt is the unedited output of a key taken from it."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
