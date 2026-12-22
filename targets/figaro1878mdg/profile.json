@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "target": "figaro1878mdg",
+  "title": "Le Figaro M. D. G. / G. D. M. personal notices series (1878-1879, 4 notices: cat. 5710, 5711, 5713, 5834)",
+  "documents": [
+    {
+      "id": "5710",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1878-07-07, classified notices, G. D. M. P.; Müller crop 18780707-GDMP.jpg",
+      "year": 1878,
+      "date": "1878-07-07",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior reading by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 18780707-GDMP.md: PLANDULOUVRE); verified against Müller crop."
+      },
+      "length": {
+        "tokens": 12,
+        "unit": "symbols",
+        "file": "notices/5710/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18780707-GDMP.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "5711",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1878-09-28, classified notices, M. D. G.; Müller crop 18780928-MDG.jpg",
+      "year": 1878,
+      "date": "1878-09-28",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers (18780928-MDG.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 26,
+        "unit": "symbols",
+        "file": "notices/5711/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18780928-MDG.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "5713",
+      "read": "read",
+      "shelfmark": "Le Figaro, Paris, 1878-11-09, classified notices, M. D. G.; Müller crop 18781109-MDG.jpg",
+      "year": 1878,
+      "date": "1878-11-09",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers; independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 61,
+        "unit": "symbols",
+        "file": "notices/5713/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18781109-MDG.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "5834",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1879-05-10, classified notices, G. D. M.; Müller crop 18790510-GDM.jpg",
+      "year": 1879,
+      "date": "1879-05-10",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior proposed reading in Dani-Navarr0/Ciphers (18790510-GDM.md); independently transcribed and mechanically verified here."
+      },
+      "length": {
+        "tokens": 66,
+        "unit": "symbols",
+        "file": "notices/5834/transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from Didier Müller Gallica crop 18790510-GDM.jpg (see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Prefix-free decimal monoalphabetic substitution using single digits 1-9 and multiples of ten (10, 30, 40, 50, 60, 80, 90).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 16,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "before attempt",
+      "where": "Prior proposed reading in Dani-Navarr0/Ciphers.",
+      "used": true
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "published key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription (1x and 2x), prefix-free decimal tokenization, monoalphabetic key recovery, mechanical replay, and 5,000-trial control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription and prefix-free tokenization of all 61 numerical tokens from Müller's Gallica facsimile crop (verified at 2x magnification).",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "Recovered all 16 decimal-to-letter substitutions across 15 French words.",
+      "result": "worked",
+      "technique": [
+        "frequency analysis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz French character trigrams (0 exceedances, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "Verified the prior Dani-Navarr0/Ciphers reading against the Gallica facsimile crop (18781109-MDG.jpg), encoding the prefix-free decimal key table (1-9 and multiples of ten), mechanical replay, and 5,000-trial French lexicon control.",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued as #5713."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Prior proposed reading in Dani-Navarr0/Ciphers."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and indexed the Gallica facsimile (18781109-MDG.jpg)."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "note": "Visual transcription from Gallica crop, prefix-free decimal key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "date": "2026-12-21"
+      }
+    ],
+    "texts": [
+      {
+        "doc": "5710",
+        "language": "fr",
+        "state": "read",
+        "floor_used": true,
+        "summary": "Asks whether the recipient received the sender's Plan du Louvre; clear framing says 'I long to see you again, my little queen'.",
+        "read_share": 1.0,
+        "cipher_words": 3,
+        "holes": 0,
+        "transcription": "notices/5710/transcription.txt",
+        "decryption": "notices/5710/decryption.txt",
+        "reading": "notices/5710/reading.md",
+        "translation": "notices/5710/translation.md"
+      },
+      {
+        "doc": "5711",
+        "language": "fr",
+        "state": "read",
+        "summary": "Cruel disappointment, my beloved rose.",
+        "read_share": 0.8,
+        "cipher_words": 5,
+        "holes": 1,
+        "transcription": "notices/5711/transcription.txt",
+        "decryption": "notices/5711/decryption.txt",
+        "reading": "notices/5711/reading.md",
+        "translation": "notices/5711/translation.md",
+        "floor_used": true
+      },
+      {
+        "doc": "5713",
+        "language": "fr",
+        "state": "read",
+        "summary": "M. D. G. — Merci petite Rose chérie, navré de te savoir m[a]lade, n'espère plus te voir ici.",
+        "read_share": 0.9333,
+        "cipher_words": 15,
+        "holes": 1,
+        "transcription": "notices/5713/transcription.txt",
+        "decryption": "notices/5713/decryption.txt",
+        "reading": "notices/5713/reading.md",
+        "translation": "notices/5713/translation.md",
+        "floor_used": true
+      },
+      {
+        "doc": "5834",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Heartbroken; I long [mtar], are you [ursane] in Smyrna? I am writing to you poste restante. Love me and do not despair.",
+        "read_share": 0.823529,
+        "cipher_words": 17,
+        "holes": 3,
+        "transcription": "notices/5834/transcription.txt",
+        "decryption": "notices/5834/decryption.txt",
+        "reading": "notices/5834/reading.md",
+        "translation": "notices/5834/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.9,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Replay across 4 notices: 36/40 words exact or i/y (90.0%), 4 marked holes (#5710 3/3, #5711 4/5, #5713 14/15, #5834 14/17 read in part).",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "#5834 L01 MTARTUESURSANEASMIRNE ([me] [tarde] and unresolved [ursane])",
+        "blocker": "too-short"
+      },
+      {
+        "item": "#5711 L01 [cruelle]/Quelle and #5713 L02 m[a]lade",
+        "blocker": "too-short"
+      }
+    ]
+  }
+}
