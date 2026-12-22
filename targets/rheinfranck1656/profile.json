@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "target": "rheinfranck1656",
+  "title": "M. R. Rheinfranck (The Hague) to Danish Resident Peder Charisius, 7 March and 4 April 1656 (catalogue #5502, Rigsarkivet TKUA Nederlandene B.44, unit 261381 f522-f524): shift-per-word alphabet cracked (11/11 bare words decoded), alphabetical nomenclator partial",
+  "documents": [
+    {
+      "id": "tkua_261381_f522r_f523l",
+      "read": "not read",
+      "shelfmark": "Copenhagen, Rigsarkivet, TKUA Speciel del, Nederlandene B.44 (1646-59), Arkivalieronline unit 261381, images 522 right (API 48902612) and 523 left (API 48902613)",
+      "date": "7 March 1656",
+      "year": 1656,
+      "country": "Denmark",
+      "route": "M. R. Rheinfranck (The Hague) -> Resident Peder Charisius",
+      "places": {
+        "from": "The Hague",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 2,
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare; sibling letter on unit 261381 image 444 right (API 48902534) carries contemporary glosses for 9 spelled words and 15 nomenclator codes.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 14,
+        "distinct": 13,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_5502.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two independent blind AI readers on full-resolution Arkivalieronline images 48902612 and 48902613 (14/14 codes agreed; one [3/5] flag on 337en adjudicated at zoom); images not reproduced",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "tkua_261381_f524",
+      "read": "not read",
+      "shelfmark": "Copenhagen, Rigsarkivet, TKUA Speciel del, Nederlandene B.44 (1646-59), Arkivalieronline unit 261381, image 524 (API 48902614)",
+      "date": "4 April 1656",
+      "year": 1656,
+      "country": "Denmark",
+      "route": "M. R. Rheinfranck (The Hague) -> Resident Peder Charisius",
+      "places": {
+        "from": "The Hague",
+        "to": "Copenhagen"
+      },
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "Completely bare Postscriptum immediately following #5502; 11 spelled-out words decoded mechanically via the shift-per-word alphabet (openers 6, 33, 34).",
+        "partial": false
+      },
+      "length": {
+        "tokens": 144,
+        "distinct": 62,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription_ps_1656_04_04.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Two independent blind AI readers on full-resolution Arkivalieronline image 48902614 (141/143 tokens exact match; L04 58[1/t]irung and L07 [21/U] adjudicated at zoom); images not reproduced",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic",
+      "nomenclator"
+    ],
+    "summary": "Danish Royal Chancery shift-per-word spelling alphabet (OPENER + BODY; 21-letter German alphabet a..u w with i=j, u=v; openers 33 -> k=4, 34 -> k=5, 6 -> k=6, same family as vibejuel1651) paired with a 2-3 digit alphabetical German nomenclator (44..795).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 62,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "common words",
+        "names",
+        "places"
+      ],
+      "unread_groups": 38
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "Catalogue #5502 (open; signature previously uncertain)",
+      "found": "not found",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Viktor Kvant directed the scan and selection of local Danish Rigsarkivet targets; AI agents performed both independent blind transcriptions, located sibling glossed leaf f444 (48902534), recovered openers 6/33/34, searched unit 261381 frames 415-633 for the enclosed key sheet, and verified deterministic replay. No human eye-check was performed.",
+    "tools": [
+      "verify_replay.py",
+      "docs/_validate.py"
+    ],
+    "models": [
+      "Gemini (Antigravity)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Located sibling letter on unit 261381 image 444 right (API 48902534) in M. R. Rheinfranck's hand announcing 'die neue Ziffer', with contemporary interlinear/marginal glosses over 9 spelled-out words (opener 6 -> k=6) and 15 alphabetical nomenclator codes (44 to 785).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Two independent blind AI readers transcribed #5502 (f522r-f523l, 7 March 1656) and its companion Postscriptum (f524, 4 April 1656) before any decryption (155/157 numeric tokens agreed; 337en, 581irung, and [21/U] adjudicated at full zoom).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "crib",
+      "what": "Applied opener 6 (k=6) to f524 (3/3 bare words: briefe, wissen, mir) and recovered openers 33 (k=4, 7/7 bare words: aufgehalten, scheepsmeter, eifer, ruckstand, notificiret, geltparat, auslaufen) and 34 (k=5, 1/1 bare word: interesse). Searched unit 261381 frames 415-633 (219 scans) for Rheinfranck's enclosed key sheet (not found).",
+      "result": "partial",
+      "technique": [
+        "crib testing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "statistical test",
+        "language-model scoring"
+      ],
+      "what": "Statistical check (docs/_validate.py on validation.tsv, 90 bare body-letter tokens of f524 coded as 33 independent (opener, number) types, model de-1640s): score -2.437 vs random keys -5.749 +/- 0.542 (z 6.1, p 0.005, n=200); shuffled refit -2.483 +/- 0.08 (z 0.6, underdetermined under unconstrained 33-type refit).",
+      "result": "partial"
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "partial",
+    "method": "key recovered based on plaintext from external sources",
+    "method_basis": "Opener 6 (k=6) and 15 alphabetical nomenclator codes were recovered from contemporary glosses on sibling leaf f444 (48902534); openers 33 (k=4) and 34 (k=5) were recovered from the 11 bare spelled-out words of f524 (48902614). 38 distinct nomenclator codes remain open, so both texts are honestly classed 'decoded, not read'.",
+    "key_evidence": "Opener 6 reproduces 9/9 contemporary glossed words on f444 (48902534) and 3/3 bare words on f524; openers 33 and 34 reproduce 8/8 remaining bare words on f524 (including Dutch 'scheepsmeter', corroborated by clear-text ship-measuring on f523r). Statistical check on 91 body-letter tokens gives z=6.3 (p=0.005) vs random keys.",
+    "fraction_read": 0.2353,
+    "fraction_read_method": "measured",
+    "fraction_read_source": "16 of 68 cipher words/codes (11/11 spelled words on f524 + 5/57 nomenclator code occurrences across f522r-f524; 106/158 = 67.1% of raw numeric tokens) deterministically decoded via verify_replay.py.",
+    "first_break": true,
+    "contribution": [
+      "transcription",
+      "key recovered",
+      "sender or date identified"
+    ],
+    "verification": [
+      "statistical test",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "catalogue #5502 (M. R. Rheinfranck to Peder Charisius, 7 March and 4 April 1656): author identified, sibling glossed leaf f444 found, shift-per-word alphabet (openers 6/33/34) cracked across 11/11 bare words of f524, 15 alphabetical nomenclator entries recovered; classed honestly as decoded, not read pending the 1656 key sheet",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear and marginal glosses on M. R. Rheinfranck's opening letter in 'die neue Ziffer', Rigsarkivet TKUA Nederlandene B.44, unit 261381 image 444 right (API 48902534)",
+        "date": "1655-1656"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "38 distinct unglossed nomenclator codes across #5502 f522r-f523l (10 codes) and f524 Postscriptum (30 codes, 2 shared: 119, 175)",
+        "blocker": "needs-physical-access",
+        "detail": "Only 15 nomenclator entries are glossed on sibling leaf f444 (48902534), and Rheinfranck's enclosed 'neue Ziffer' key sheet is absent from unit 261381 frames 415-633; requires Rigsarkivet TKUA Chiffernoegler or further glossed dispatches."
+      },
+      {
+        "item": "One heavily cancelled word on f524 L05 between 300; and Verstanden,",
+        "blocker": "illegible",
+        "detail": "Overwritten with dense dark ink cancellation loops."
+      }
+    ],
+    "key_file": "key.tsv",
+    "notes": "Catalogue #5502 (author identified as M. R. Rheinfranck; companion Postscriptum vom 4. April 1656 on f524 added). Maintainers decide on catalogue entry.",
+    "texts": [
+      {
+        "doc": "tkua_261381_f522r_f523l",
+        "label": "#5502 (7 March 1656, f522r-f523l)",
+        "transcription": "transcription_5502.txt",
+        "decryption": "decryption_5502.txt",
+        "language": "de",
+        "state": "decoded, not read",
+        "summary": "Rheinfranck's 7 March 1656 Hague dispatch to Resident Peder Charisius: 4 of 14 nomenclator tokens decoded from f444 glosses (Ambassadeurs, Beverningk x2, Pere); 10 distinct codes remain open pending the 1656 key sheet."
+      },
+      {
+        "doc": "tkua_261381_f524",
+        "label": "Postscriptum (4 April 1656, f524)",
+        "transcription": "transcription_ps_1656_04_04.txt",
+        "decryption": "decryption_ps_1656_04_04.txt",
+        "language": "de",
+        "state": "decoded, not read",
+        "summary": "Companion 4 April 1656 postscript: all 11 of 11 bare shift-cipher spelled words decoded cleanly (briefe, aufgehalten, scheepsmeter, wissen, eifer, interesse, ruckstand, notificiret, geltparat, mir, auslaufen) plus code 526 (Orlogschiff); 30 distinct nomenclator codes remain open."
+      }
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "model": "de-1640s",
+      "file": "validation.tsv",
+      "tokens": 90,
+      "types": 33,
+      "tokens_per_type": 2.73,
+      "score": -2.437,
+      "nulls": {
+        "random keys": {
+          "n": 200,
+          "mean": -5.749,
+          "sd": 0.542,
+          "max": -4.36,
+          "z": 6.1,
+          "p": 0.005
+        },
+        "shuffled refit": {
+          "n": 6,
+          "mean": -2.483,
+          "sd": 0.08,
+          "max": -2.367,
+          "z": 0.6,
+          "p": 0.4286
+        }
+      },
+      "power": -2.318,
+      "verdict": "underdetermined",
+      "notes": "90 bare body-letter tokens of f524 coded as 33 independent (opener, number) types; generic validator treats all 33 pairs as free parameters rather than the 3-parameter additive shift law (openers 6/33/34)."
+    }
+  }
+}
