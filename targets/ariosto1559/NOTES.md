@@ -195,20 +195,22 @@ Site write-up: `docs/ariosto1559.html` (5 Nov 2026). Portraits: sender from an e
 For July, Dudout supplied the original lead and key, WAINUT the first transcription,
 and Craig Vander Galien the revised transcription and proposed reading.
 
-- `kubafracek` (Jakub Frąckiewicz): independent blind verification of `campori-a-1` (21 Dec 2026) and spot check of `campori-e-39-41` `39v:06` and `40r:22`, AI-assisted with Gemini Helium High (orchestrated by Gemini Neon).
-
-## Independent blind verification (21 Dec 2026)
-
-Jakub Frąckiewicz (`kubafracek`, with Gemini Helium High orchestrated by Gemini Neon; no human palaeographer) transcribed `campori-a-1` (`c. 1r`, IIIF manifest `f3fe3e9c-fffd-4baf-87d9-d5e2d4160635`) blind from native 1:1 Estense crops before opening `key.tsv` or any target reading/transcription file. The frozen file ([`blind_transcription_kubafracek_20261221.txt`](blind_transcription_kubafracek_20261221.txt), SHA-256 `5b0d0d9b0d2277e40ba424975fabf1791d710b0cf4b6087b47249e16197c98d3`) matches **58/58 (100.0%)** aligned tokens (**58/60** raw marks, counting the `o+ε` split of the ligated `e` glyph and the high trailing slash `^/` at `1r:1`, **0** hard disagreements) and reproduces `july_decryption.txt` identically (`hadettoils` / `alesandrogoneagaalllambassatordimantotamadice` / `che`; **12/12** draft words). The blind eye independently flagged the left-margin cancellation, `8 ^0 1 3` (`alll`), pointed `ν` vs rounded `υ` in `Manto[u]a`, `p ^5?` matching `f ^5` rather than `q ^3`, and the high slash after `i`.
-
-A post-freeze native spot check of `campori-e-39-41` `39v:06` and `40r:22` confirms that all **3/3** occurrences of hollow square `B` across both letters precede `^6` (`a`) in unambiguous Italian `-za` slots (`apparenza`, `senza`, `Gonzaga`), and notes that `39v:06` `t ^7` in `transcription.txt` appears visually to be `s ^7` (`re`, not `he`) followed by `l` (`λ`). Neither `key.tsv` nor any `SHA256SUMS.txt` file was modified; `campori-a-1` remains **decoded, not read** and `campori-e-39-41` remains **read in part**. Full report: [`verification_kubafracek.md`](verification_kubafracek.md).
-
 April credits follow.
 
 - `dudout`: transcription, key, validation, reading.
 - `lccompany` (WAINUT): pointer (lead 2159 from the Estense sweep, PR #242); their public transcription of c. 1 was used for
   the external test above, which failed.
 - `bourdeau`: pointer (catalogue entry 2159, vetting).
+
+Verification credit:
+
+- `kubafracek` (Jakub Frąckiewicz): second transcription of `campori-a-1` (21 Dec 2026) and spot check of `campori-e-39-41` `39v:06` and `40r:22`, AI-assisted with Gemini Helium High (orchestrated by Gemini Neon).
+
+## Independent blind verification (21 Dec 2026)
+
+Jakub Frąckiewicz (`kubafracek`, with Gemini Helium High orchestrated by Gemini Neon; no human palaeographer) transcribed `campori-a-1` (`c. 1r`, IIIF manifest `f3fe3e9c-fffd-4baf-87d9-d5e2d4160635`) from native 1:1 Estense crops before opening `key.tsv` or any target reading/transcription file; this blind order rests on our own record, since the SHA-256 hash was first published together with the result. The frozen file ([`blind_transcription_kubafracek_20261221.txt`](blind_transcription_kubafracek_20261221.txt), SHA-256 `5b0d0d9b0d2277e40ba424975fabf1791d710b0cf4b6087b47249e16197c98d3`, left unchanged) matches `july_transcription.txt` at **52/58 (89.66%)** aligned base positions (**52/60 = 86.67%** raw marks, counting the `o+ε` split of the ligated `e` glyph and the high trailing slash `^/` at `1r:1`). All **6** mismatches are three adjacent left-shifts of raised digits on `1r:2` after `ambassat` (positions 41–44 and 46–47: raised `3`, `6`, `9` placed over `σ`, `θ`, `α` instead of `θ`, `π`, `ν`). Applying `key.tsv` unchanged reproduces `1r:1` (`hadettoils`) and `1r:3` (`che`) exactly, but on `1r:2` yields `alesandrogoneagaalllambassatoridamnottamadice` instead of `alesandrogoneagaalllambassatordimantotamadice` (**9/12** draft words unchanged). On the Estense scan, those three marks stand where `july_transcription.txt` places them, so the 6-position shift is a transcription slip in the frozen blind pass. Checkable with [`compare_blind_kubafracek.py`](compare_blind_kubafracek.py). The blind pass independently flagged the left-margin cancellation, `8 ^0 1 3` (`alll`), pointed `ν` vs rounded `υ` in `Manto[u]a`, `p ^5?` matching `f ^5` rather than `q ^3`, and the high slash after `i`.
+
+A post-freeze native spot check of `campori-e-39-41` `39v:06` and `40r:22` notes **two clear cases** and **one possible case** for `B = z` across both letters: `40r:22` (`senza mostrar`, exact) and `1r:2` (`Gonzaga`, exact) are clear, while `39v:06` is possible because `B = z` yields `apparesza` (with apparent `s ^7` rather than `transcription.txt`'s `t ^7`, and `l` still standing before `B ^6`). Neither `key.tsv` nor any `SHA256SUMS.txt` file was modified; `campori-a-1` remains **decoded, not read** and `campori-e-39-41` remains **read in part**. Full report: [`verification_kubafracek.md`](verification_kubafracek.md).
 
 ## Files
 
