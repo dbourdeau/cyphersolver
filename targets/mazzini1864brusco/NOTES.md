@@ -1,8 +1,11 @@
-# Catalogue 11058, 11059, 11060, 11061, 11063 and VMMDLXXVII: Giuseppe Mazzini to Vincenzo Brusco Onnis and Maurizio Quadrio, 1864-1868
+# Catalogue 11058, 11059, 11060, 11061, 11063 and four uncatalogued letters: Giuseppe Mazzini to Vincenzo Brusco Onnis, Maurizio Quadrio and Ergisto Bezzi, 1864-1868
 
-Status: read in part. 45 of 52 cipher words read with nothing supplied; 224 of 251 numbers give the reading's letter
+Status: read in part. 64 of 79 cipher words read with nothing supplied; 335 of 391 numbers give the reading's letter
 (docs/_replay.py). By letter: 11058 read (2/2), 11063 read (5/5), VMMDLXXVII read (3/3), 11060 read (15/16, one
 misprinted number), 11059 read in part (10/13), 11061 read in part (10/13).
+
+Three letters were added on 22 Dec 2026 with the same key, unchanged: VMMMDCCLXXX read (9/9), VMMDCCXCIX read in part
+(7/11), VMMCCCXCV decoded, not read (3/7).
 
 ## What it is
 
@@ -22,6 +25,20 @@ Anc[ona] o in Brindisi"). 11063, four years later, asks Brusco to get fifty men 
 second-hand dealers of Genoa for the same kind of night raid. VMMDLXXVII (2 Nov 1864, vol. LXXIX pp. 181-182; not in the
 catalogue; added at the reviewer's request) tells Brusco to pass two notes, one to **Zugni** and one to **Bonet[...]**, the
 first by way of **Manini**: the same men as "Man[ini] — Z[ugni]" in 11060, two days before.
+
+Added 22 Dec 2026, none in the catalogue:
+
+- VMMDCCXCIX (10 May 1865, vol. LXXX pp. 235-236), to Brusco: a workman in the arms factory of Val Trompia, the number and
+  calibre of the carbines, ammunition, a surprise "at a given moment", and heads of the National Guard along the
+  frontier who would give arms or let them be taken. What is to be surprised (two groups) is not read.
+- VMMMDCCLXXX (24 Aug 1868, vol. LXXXVII pp. 161-162), to Brusco: if the rising is put off, the season matters little for a
+  movement in a city, but bands in the Alps need thought about snow and provisions; Garibaldi's side should not move
+  without Friuli.
+- VMMCCCXCV (10 June 1864, vol. LXXVIII p. 212), to Ergisto Bezzi, where the edition prints "(chiave Br[usco])". Its first
+  group gives Bonnet, spelt with two n; "bonet" in VMMDLXXVII is probably the same person, and both letters
+  seem to name Zugni beside them.
+
+Issue #3051 (warrofua) reads two further letters with this key, VMMCLXXV and VMMCCLXXVII. They are not included here.
 
 ## The system and the key
 
@@ -53,17 +70,29 @@ n198 (vol. 87 p. 201); VMMDLXXVII, n194-n195 (vol. 79 pp. 181-182). The doubts a
 - 11060 g05 `XI. 1. 2. 21. 22. 6. 3., etc.` - read: missir.; checked: image, decode, transcription; key gives missir: an unidentified name, not Missori (which would need -or-).
 - 11061 g13 `XI.1.29.11., etc.` - read: mot.; checked: image, decode, transcription; rechecked on the p. 230 image (leaf n243) at the reviewer's request: the print has 29 (the archive OCR's 20 is an OCR error).
 - VMMDLXXVII g02 `VI. 6. 17. 9. 3. 28.` - read: bonet; checked: image, decode, transcription; the group runs over the page break (p. 181 ends VI. 6. 17. 9., p. 182 begins 3. 28.); an unidentified name.
+- VMMCCCXCV g02 `III. 14. 6. 25.I` - read: ###; checked: image, decode, transcription; page image p. 212; key gives zpm, and a final Roman I with no number after it. With IV.18 after III.14 it would be zugni, as in VMMDLXXVII g01. Kept as printed.
+- VMMCCCXCV g03 `II.15.5.25.III.14.5.13.8.` - read: #######; checked: image, decode, transcription; key gives emnzani, not identified.
+- VMMCCCXCV g04 `I.2.3.II.7.14.22.2., etc.` - read: int[r]od.; checked: image, decode, transcription; key gives intvod; II.4 or II.9 would give r.
+- VMMCCCXCV g07 `VII.14.V.6.5.14.3.16.` - read: ######; checked: image, decode, transcription; key gives laulis; no place found.
+- VMMDCCXCIX g05 `I.14.7.33.11.VI.6.5.9., etc.` - read: ca[r]abin.; checked: image, decode, transcription; line I has 28 letters, so 33 has no value; 23 gives r.
+- VMMDCCXCIX g08 `II.3.4.5.6.19.10` - read: ######; checked: image, decode, transcription; key gives armasi; one number changed gives armati or armadi, and nothing decides between them.
+- VMMDCCXCIX g09 `I.16.7.4.3.9.8.` - read: ######; checked: image, decode, transcription; key gives naunep; no line of the key gives a word.
+- VMMDCCXCIX g10 `V.5.6.7.8.9., etc.` - read: [g]uard[i]a.; checked: image, decode, transcription; key gives uarda; V.4.5.6.7.8 would give guard.
+
+The three added letters were transcribed twice from the page images, the second time blind by a separate agent, with no
+difference in 27 groups. The four single-number repairs named above were looked for after the test, and none is counted as read.
 
 Two readers: the Gemini agent's transcription and Claude's from the page images agree except at 11061 g02 (decided on the image). No blind sheet: clean print. VMMDLXXVII was transcribed by Claude alone.
 
 ## Remaining gaps
 
-- 11059 g03-g05, 11060 g08, 11061 g08, g09, g11 - blocker: needs-physical-access (the autographs in Rome).
+- 11059 g03-g05, 11060 g08, 11061 g08, g09, g11, VMMDCCXCIX g05, g08-g10 - blocker: needs-physical-access (the autographs in Rome).
+- VMMCCCXCV g02-g04, g07 - blocker: needs-physical-access (the edition printed from a copy held by the R. Commissione; Locatelli-Milesi, *Ergisto Bezzi*, p. 230, not seen).
 - Bare code numbers 56., 116., 122., 150. - blocker: open-codes (the edition glosses 56 Bezzi, 116 viaggio, 150 Garibaldi).
 
 ## Escalation
 
-- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) reads, and it is added. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
+- [x] siblings: every letter with cipher groups in vols. LXXVI-XCI (archive OCR, then the page image) decoded with this key, including the 1864-1868 letters to Brusco and Quadrio outside the catalogue: only VMMDLXXVII (2 Nov 1864) was found to read, and it was added. That sweep missed three letters, added on 22 Dec 2026 (VMMCCCXCV, VMMDCCXCIX, VMMMDCCLXXX), and the two of issue #3051, so more may remain. 11051-11057 (Zugni 1863) and 11065-11067 do not read with it.
 - [x] clear-pages: the clear text of p. 229 (letter before 11061) names Ravenna, Ancona, Brindisi and a steamer, as 11061 decodes.
 - [x] print: the edition's notes print no decipherment of these groups; Sinagra's pamphlet on Mazzini's ciphers does not print Inferno XX; no other printing found (PRIOR_ART.md).
 - [x] key-rebuild: not needed; the key is a complete printed text, so every (line, position) value is known.
@@ -74,10 +103,19 @@ Two readers: the Gemini agent's transcription and Claude's from the page images 
 ## Checks
 
 - `python3 replay.py --write`; `python3 docs/_replay.py mazzini1864brusco --check`: reproduces (every difference marked).
-- `python3 control.py`: 45/45 checkable words; 2000 line-wise shuffles max 2.
+- `python3 control.py`: CONTROLLINE
+- Added letters, protocol frozen before decoding (22 Dec 2026), run together with VMMMCCXIII (mazzini1861petrarca). Score:
+  outputs that are words of the Italian lexicon in targets/medici1460_2353/verification (for "etc." groups, prefixes).
+  7 of 29 groups had been seen in an earlier probe and were left out. Held out: 8 of 22; 2000 line-wise shuffles give
+  mean 1.28, max 5. By letter: VMMDCCXCIX 3/9 (no shuffle as good), VMMMDCCLXXX 4/6 (2 of 2000 as good), VMMCCCXCV 1/6 (49 of
+  2000; the limit set was 20, so not conclusive). Names and inflected forms missing from the lexicon (Val Trompia,
+  Bonnet, nevi, viveri) count as misses there.
 - `docs/_check_profile.py`, `docs/_check_terms.py`, `docs/_check_reading.py`: results in the PR.
 
 ## Who
 
 William L. L. Williams V (williamsv) directed the work. The Gemini agent (Google) found the key by crib and made the first
 transcription. Anthropic Claude Opus 5.5 (lead) checked every group on the page images and wrote this folder.
+
+VMMCCCXCV, VMMDCCXCIX and VMMMDCCLXXX: transcribed and decoded with this key by Anthropic Claude Opus 5.6, directed by Brice
+Dudout (bdudout), 22 Dec 2026. The key is William L. L. Williams V's.

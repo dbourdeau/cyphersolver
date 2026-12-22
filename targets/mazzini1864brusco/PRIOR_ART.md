@@ -15,3 +15,8 @@ edition's own note in vol. 65).
 | Cyphersolver issues, PRs, code | Mazzini; Brusco; Inferno XX | 2026-12-17 | only our Mazzini targets and mazzini1859_lugano (Inferno I, another letter) |
 | Cyphersolver catalogue | 11058-11061, 11063 | 2026-12-17 | open, unreserved |
 | Web | "Mazzini" "Brusco Onnis" cifra; "Inferno" "Mazzini" chiave cifrario | 2026-12-17 | biographical pages only; no decipherment |
+| The edition, vol. LXXVIII p. 212 | note to VMMCCCXCV | 2026-12-22 | "Pubbl. in gran parte, da G. Locatelli-Milesi, op. cit., p. 230"; groups printed bare, "(chiave Br[usco])" |
+| G. Locatelli-Milesi, *Ergisto Bezzi* (1916), p. 230 | VMMCCCXCV | 2026-12-22 | not seen: no copy found on the Internet Archive. Issue #3051 reports that pp. 220-221 print another Bezzi letter with dots for the cipher. Whether p. 230 gives a decipherment is open |
+| The edition, vols. LXXX p. 235, LXXXVII p. 161 | notes to VMMDCCXCIX, VMMMDCCLXXX | 2026-12-22 | "Inedita. L'autografo si conserva nel Museo del Risorgimento di Roma (fondo E. Nathan)"; no decipherment |
+| F. Sinagra, I cifrari di Giuseppe Mazzini | Brusco; Bezzi; 1864-1868 | 2026-12-22 | none of the added letters |
+| Cyphersolver main, issues, PRs | VMMCCCXCV; VMMDCCXCIX; VMMMDCCLXXX | 2026-12-22 | two are bare rows of research/mazzini_epistolario_census_2026-12, no reading; #3051 covers two other letters |
