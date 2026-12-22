@@ -4,7 +4,7 @@ Status: read in part, open avenues (sure words only: 112 of 119 cipher words = 9
 
 ## The document
 
-FAPECFT (Fondo Plutarco Elías Calles), El Colegio de México, CM_CFCE_0020_1919, scan tt44ps16j, pages 1-2 (the 13-page file also holds other, plain-text pieces of the same dossier, not transcribed). Typed telegram, "MUY URGENTE. CLAVE "DAMASCO".", from Mexico City, 5 March 1917, to Guadalajara, to General Manuel M. Diéguez, Governor and Military Commander of Jalisco; closing formula "El Sub-Srio. Encargado del Despacho" (Acting Under-Secretary in charge of the Office), no name. 685 two-digit groups (values 10 to 36) in 32 cipher passages of 6 to 54 groups, separated by plain Spanish words and phrases (34 segments in the model, because two illegible groups cut one passage).
+FAPECFT (Fondo Plutarco Elías Calles), El Colegio de México, CM_CFCE_0020_1919, scan tt44ps16j, pages 1-2 (the 13-page file also holds other, plain-text pieces of the same dossier, not transcribed). Typed telegram, "MUY URGENTE. CLAVE "DAMASCO".", from Mexico City, 5 March 1917, to Guadalajara, to General Manuel M. Diéguez, Governor and Military Commander of Jalisco; closing formula "El Sub-Srio. Encargado del Despacho" (Acting Under-Secretary in charge of the Office), no name. 687 two-digit groups (values 10 to 36; 686 read, 685 when the test was run) in 32 cipher passages of 6 to 54 groups, separated by plain Spanish words and phrases (34 segments in the model, because two illegible groups cut one passage).
 
 ## System and key
 

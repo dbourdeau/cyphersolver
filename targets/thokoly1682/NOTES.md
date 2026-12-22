@@ -74,7 +74,7 @@ Not seen by anyone here: Hanna Vámos and István Vadai, "Kuruc titkosírások m
 
 ## Escalation
 
-- [x] siblings: the clear letter of the same day (fol. 37) gives the sense of the two code words. Not tried: catalogue 2480 (MNL OL G 15, Caps. A1, Fasc. 20, fol. 40-43), a Thököly letter wholly in undeciphered signs, not online.
+- [x] siblings: the clear letter of the same day (fol. 37) gives the sense of the two code words. Not tried: catalogue 2480 (MNL OL G 15, Caps. A1, Fasc. 20, fol. 40-41 and 42-43), a Thököly letter and an anonymous one, both wholly in undeciphered signs, not online.
 - [x] clear-pages: fol. 37 and 38 are the clear letter and its Latin translation; they are another text, not a copy of this one.
 - [x] known-keys: the 17 alphabet tables among the keys of Konv. D, compared by the contributor; none fits.
 - [x] print: see Prior art. Two works not seen.

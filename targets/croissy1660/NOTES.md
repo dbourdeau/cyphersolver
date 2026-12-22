@@ -112,7 +112,7 @@ Three AI readers copied the 77 lines; the second and third worked blind. Of 1,55
 
 ## Remaining gaps
 - Twenty-two words with a slip of the copyist - blocker: needs-physical-access; another copy. The original sent to Mazarin should be in the French foreign ministry archives (Correspondance politique, Pologne or Autriche, 1660), where Pribram used Croissy's reports of that spring; those volumes are not online as far as we found.
-- A whole line at the top of f. 73v, about seven words, not in the 524 - blocker: needs-physical-access; another copy, or a photograph that shows the edge.
+- A whole line at the top of f. 73v, about seven words, one hole in the 524 - blocker: needs-physical-access; another copy, or a photograph that shows the edge.
 - Twelve more words or places at the dark top edges of ff. 73v, 74r and 74v - blocker: needs-physical-access; the microfilm is black there. A colour photograph of the leaves would show them.
 - Two codes without a value: 49" (a name: probably Schlippenbach, since the clear text names La Gardie, Oxenstern and Schlippenbach and has dealt with the first two) and 9 (after the sign for i, in a number of men) - blocker: no-key-material; neither stands in the two letters with a decipherment, and no other letter in this key was found.
 - Three words resting on a code seen once - blocker: no-key-material; the same.
