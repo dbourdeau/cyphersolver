@@ -1,0 +1,186 @@
+{
+  "target": "memmingen1918_walter",
+  "schema_version": 1,
+  "title": "Alphanumeric cipher postcard to Maria Walter, Memmingen to Mauerstetten, 7 April 1918 (HCPortal 926, catalogue 5457)",
+  "documents": [
+    {
+      "id": "memmingen1918_walter",
+      "read": "read",
+      "shelfmark": "Tobias Schrödel historical cryptographic postcard collection, HCPortal cryptogram 926, cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05",
+      "date": "1918-04-07",
+      "year": 1918,
+      "country": "Germany",
+      "route": "Memmingen → Mauerstetten (Gottfried → Maria Walter; clear salutation 'Liebe Kösinn!')",
+      "language": "German",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on either side of the postcard or in the HCPortal record/register."
+      },
+      "length": {
+        "tokens": 30,
+        "distinct": 19,
+        "unit": "mixed",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "mixed",
+        "source": "Transcribed from HCPortal 926 3410x2265 master scan (https://api.hcportal.eu/media/2839/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr.jpg, SHA-256 in sources.tsv; crops removed).",
+        "image_quality": "good",
+        "notes": "Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Sofie!'. Purple military stamp partially overlaps v48 on line 2."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Partial alphanumeric monoalphabetic substitution: digits 1-5 replace the five German vowels (a,e,i,o,u) and digits 6-9,0 replace five common sonorants/sibilants (l,m,n,r,s) in alphabetical order. Remaining consonants appear in plain Kurrent, with f representing ch (and initial h in horen).",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 20,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Catalogue 5457 vetting (2026-12-08) records HCPortal 926 as 'Not solved'; no exact reading in the HCPortal AI Decipherment Register, JOPPA5/hcsolve, or cyphersolver catalogue."
+    },
+    "inputs": [
+      "images",
+      "transcription"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "tools": [
+      "Python (simulated annealing solver, replay.py, control.py)"
+    ],
+    "models": [
+      "Google Gemini"
+    ],
+    "first_date": "2026-12-19",
+    "last_date": "2026-12-19"
+  },
+  "solution": [
+    {
+      "date": "2026-12-19",
+      "kind": "access",
+      "what": "Downloaded both original postcard scans from HCPortal media API (2839 _adr-large.jpg and 2838 _pic-large.jpg).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "transcription",
+      "what": "Transcribed all 8 cipher lines (31 tokens) from zoomed crops of the message half of 2839 _adr-large.jpg.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "solver",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring",
+        "frequency analysis"
+      ],
+      "what": "German trigram/lexicon SA over lang/lexicons/de.json.gz recovered the 10-digit vowel+sonorant substitution (1=a, 2=e, 3=i, 4=o, 5=u, 6=l, 7=m, 8=n, 9=r, 0=s) and confirmed Kurrent f=ch.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "control.py runs 5,000 uniform random permutations of the 10-digit mapping against lang/lexicons/de.json.gz (129,075 words): true key 20/31 exact hits (log_freq 155.67) vs null mean 4.42 hits (max 15, log_freq max 92.61); 0/5000 exceedances (verdict: pass).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "validation": {
+      "date": "2026-12-19",
+      "model": "de.json.gz",
+      "file": "control.py",
+      "tokens": 31,
+      "types": 19,
+      "score": 155.67,
+      "nulls": {
+        "random keys": {
+          "n": 5000,
+          "mean": 23.75,
+          "max": 92.61,
+          "p": 0.0002
+        }
+      },
+      "verdict": "pass",
+      "notes": "word_hits=20/31 vs null mean 4.42 (max 15), 0/5000 exceedances; log_freq=155.67 vs null mean 23.75 (max 92.61), 0/5000 exceedances."
+    },
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Recovered from German trigram/lexicon simulated annealing and visual Kurrent verification with no prior key.",
+    "key_file": [
+      "key.tsv"
+    ],
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "All 30 of 30 cipher words (100.0%) reproduce exactly under the 10-digit vowel/sonorant key and read as coherent German.",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "key_evidence": "All 10 digits form an ordered vowel+sonorant substitution (1-5 = a,e,i,o,u; 6-9,0 = l,m,n,r,s) verified across 31 tokens with 0/5000 null exceedances.",
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-19",
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 5457."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "memmingen1918_walter",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "de",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "state": "read",
+        "cipher_words": 30,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Gottfried writes to his cousin (Maria Walter, Mauerstetten) that he arrived back safely, asks to hear from her, and expects to come on leave on Sunday."
+      }
+    ],
+    "first_break": true
+  }
+}
