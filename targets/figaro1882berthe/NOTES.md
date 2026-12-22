@@ -1,6 +1,6 @@
 # Le Figaro heading-5 ("Berthe") personal notices series (1882, cat. 8296, 8297, 8300)
 
-Status: read (32/34 words = 94.1% exact across 3 notices, 2 marked slips; at most 1 hole per notice under the Figaro short-text rule).
+Status: no write-up (read from existing decipherment; by Reinhard, 29 Nov 2026, and Daniel Navarro Leiva, 7 Dec 2026). Measured: read (32/34 words = 94.1% exact across 3 notices, 2 marked slips; at most 1 hole per notice under the Figaro short-text rule).
 
 ## Overview
 - **Series**: Three 1882 *Le Figaro* personal notices headed `5` sharing a 20-letter French monoalphabetic substitution key (`#8300` identifies the addressee as *ma Berthe chérie*).

@@ -36,7 +36,7 @@ The copy (f.142r-142v) follows the cipher closely. Where they differ:
 - f140r.L21: cipher "pei Bayern gehebt", copy "an Bayrn gehabt".
 - f140v.L06-L07: the copy has "mich verstendigen, wer von fursten in dem bund".
 - f140v.L11: the copy has "Keiser plelt sehr umb Beyern, hat ytz den bundt zuerstrecken". The first reading of the copy ("Pfaltz steet umb ein itz den pund") was wrong, and the first cipher transcription had followed it; the blind readers, who saw Bayern and hat, were right.
-- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not in the cipher.
+- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not enciphered, but they are on the cipher page: f.140r has "pro secundo", "pro tertio", "pro quarto" and "pro quinto" in clear Latin, on lines L07 (before "Ist Bayern bericht"), L15 (before "So hat"), L19 (before "So[ll]en e.f.g.") and L24 (before "Ist der iung") (seen on scan 0148 for the write-up, 21 Dec 2026). transcription.txt and reading.md hold the cipher signs only and leave these clear words out; the word count is not affected. An earlier version of this note said they were not in the cipher letter.
 - Spelling: the cipher writes "konik", "uorergangne", "eruolgen", "wirdet", "wegk", "wellen", "zu Kayser", "puntnus", "wirtenwergisch", "unterteniger", "niemanz", where the copy has "konig", "vorgangne", "erfolgen", "werde", "weg", "wollen", "zum Kayser", "pundtnus", "wirtembergisch", "underthaniger", "niemants". The reading keeps the cipher's spelling.
 
 clear_copy.txt is a first-pass diplomatic reading by one reader (Claude) with holes marked [?].

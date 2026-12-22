@@ -1,6 +1,6 @@
 # Le Figaro Mimi personal cipher notice, 1893-06-10 (Catalogue #7216)
 
-Status: read in part (3 of 13 words whole and sure, 23.1%; 8 clipped words with supplied letters; `pl` and `lev` left open; `first_break: false`, `read from existing decipherment`).
+Status: no write-up (read from existing decipherment; by Reinhard, 29 Nov 2026, with reservations, and Daniel Navarro Leiva, 13 Dec 2026). Measured: read in part (3 of 13 words whole and sure, 23.1%; 8 clipped words with supplied letters; `pl` and `lev` left open; `first_break: false`, `read from existing decipherment`).
 
 ## Overview
 - **Source**: *Le Figaro*, 1893-06-10, personal notices (`Mimi`), BnF Gallica `ark:/12148/cb34355551z/date18930610`, Didier Müller crop `18930610-Mimi.jpg` (SHA-256 `4184b3e227ee629e7fb9a9855f5434e0ce822e00cefdbbe3317dae7189b463c1`; linked in `sources.tsv`, not redistributed).

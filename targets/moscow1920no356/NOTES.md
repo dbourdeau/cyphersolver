@@ -19,7 +19,7 @@ A first reader segmented the projection into the word ledger `evidence/reading.t
 
 ## Transcription doubts
 
-- Every letter that still blocks a word is in `evidence/remaining-letters.tsv` with its class and the two blind calls; every letter the reviews changed is in `evidence/ink-settling.tsv` and `evidence/letter-review.tsv`.
+- The 24 letters that the restored words still change - read: as listed one by one in `evidence/remaining-letters.tsv`; checked: image, decode, transcription; each row has its class and the two blind calls (a fitted loss has no letter on the sheet to check). Every letter the reviews changed is in `evidence/ink-settling.tsv` and `evidence/letter-review.tsv`.
 
 ## Remaining gaps
 

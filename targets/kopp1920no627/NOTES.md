@@ -19,7 +19,7 @@ A first reader segmented the projection into the word ledger `evidence/reading.t
 
 ## Transcription doubts
 
-- Every letter that still blocks a word is in `evidence/remaining-letters.tsv` with its class and the two blind calls; every letter the reviews changed is in `evidence/ink-settling.tsv` and `evidence/letter-review.tsv`.
+- The 83 letters that the restored words still change - read: as listed one by one in `evidence/remaining-letters.tsv`; checked: image, decode, transcription; each row has its class and the two blind calls (a fitted loss has no letter on the sheet to check). Every letter the reviews changed is in `evidence/ink-settling.tsv` and `evidence/letter-review.tsv`.
 - s (part 5 p. 132, line 6, group 6, letter 3; SOVERSHENNO) - read: s; checked: image, decode; two blind calls agree on s (narrow pointed apex with a curl at bottom left, as in the clerk's s of "stop"); the transcription's o was a misreading.
 - n (part 5 p. 132, line 3, group 2, letter 4; SOVERSHENNO) - read: n; checked: image, decode; two blind calls: four minims in two pairs and no u breve, so letters 3-4 are nn.
 - s or b (part 5 p. 132, line 4, group 1, letter 1; PILSUDSKOMU) - read: s (stream unchanged); checked: image, decode; the two blind calls are s and b, neither o, so PILSUDSKOMU stays restored; which of s and b it is cannot be told on this scan (the margin rule crosses the letter).

@@ -66,7 +66,7 @@ No decipherment is on the slip. The catalogue vetting of 18 Dec 2026 found none.
 - 25 (H13, "vigiazon") - read: 25; checked: image, decode; plain, a slip of the writer.
 
 ## Remaining gaps
-- Three slips of the writer (G04, G05, H13) - blocker: none can lift them; the figures are plain and the words not in doubt.
+- Three slips of the writer (G04, G05, H13) - blocker: no-key-material; nothing here can lift them, the figures are plain and the words not in doubt.
 - 43, used once (H14) - blocker: no-key-material; a second letter in this key would settle it.
 - Clear words at G08 ("az mar nin z üttig") and H10 ("firmat") are not surely read; they are not cipher and are not counted - blocker: illegible to this reader.
 - The initials - blocker: no-key-material; other letters of the same correspondents would be needed.

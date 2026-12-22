@@ -1,6 +1,6 @@
 # Le Figaro M. D. G. / G. D. M. personal notices series (1878–1879, cat. 5710, 5711, 5713, 5834)
 
-Status: read in part (36/40 words = 90.0% exact or i/y across 4 notices, 4 marked holes; `#5710`, `#5711`, `#5713` pass the short-text read rule while `#5834` is `read in part` due to 3 holes including the unresolved passage `MTARTUESURSANEASMIRNE`).
+Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva). Measured: read in part (36/40 words = 90.0% exact or i/y across 4 notices, 4 marked holes; `#5710`, `#5711`, `#5713` pass the short-text read rule while `#5834` is `read in part` due to 3 holes including the unresolved passage `MTARTUESURSANEASMIRNE`).
 
 ## Overview
 - **Series**: Four dated *Le Figaro* personal notices headed `G. D. M. P.`, `M. D. G.`, or `G. D. M.` sharing the same prefix-free decimal monoalphabetic substitution (`1–9` and `10, 30, 40, 50, 60, 80, 90`, where `0` terminates a two-digit multiple of ten).
