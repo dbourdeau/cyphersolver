@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "brock1814b",
- "title": "L. F. Brock's Hindsgavl reports of 9 and 10 January 1814 in a four-digit code (Riksarkivet RA-EA-5938, catalogue 11406): key found in the same archive (codebook 4000-4592), pages 22, 24, 25, 27 decoded (85.9% of words sure on our count), decoded, not read: needs a reading_review by another reader",
+ "title": "L. F. Brock's Hindsgavl reports of 9 and 10 January 1814 in a four-digit code (Riksarkivet RA-EA-5938, catalogue 11406): key found in the same archive (codebook 4000-4592), all six pages decoded (89.4% of words sure on our count), decoded, not read: needs a reading_review by another reader",
  "documents": [
   {
    "id": "ra-ea5938-l0219-0009-p22-27",
@@ -25,16 +25,16 @@
     "source": "none: no decipherment on the pages or in the file; the archive's wrapper reads \"Rapporter fra Hindsgavl, jan. 1814 (udechifrerede)\""
    },
    "length": {
-    "tokens": 863,
+    "tokens": 2130,
     "unit": "code groups",
     "measured": true,
-    "file": "transcriptions/transcription_p24_p25_p27.txt"
+    "file": "transcriptions/transcription_p26.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Arkivportalen PDF of RA-EA-5938 F/Fc/L0219/0009 (public download, asset no-a1450-01000003176193)",
     "image_quality": "good",
-    "notes": "One pass by Claude Opus 5.5 on crops at 2-3x of pp. 22, 24, 25, 27 (205 + 658 groups); pp. 24, 25, 27 transcribed after the protocol was hashed and before any decoding. Pages 23 (~550 groups) and 26 not transcribed. No independent second transcription."
+    "notes": "First pass by Claude Opus 5.5 (pp. 22, 24, 25, 27; 24, 25, 27 after the protocol was hashed and before decoding) and Claude Opus 5.6 (pp. 23, 26; hashed before decoding, but with the key already seen). Second reading of every line by Claude Opus 5.6 after decoding, not blind: 31 changes in transcriptions/changes.tsv. The token count is over the four files transcriptions/transcription_p*.txt. No independent second transcription."
    }
   }
  ],
@@ -50,7 +50,7 @@
    "width": "4",
    "separation": "contiguous"
   },
-  "distinct_symbols": 218,
+  "distinct_symbols": 290,
   "diacritics": {
    "used": true,
    "note": "strokes above (double a letter) and below (void letters), a diaeresis (o -> ø, a -> æ), as the rules on the key sheet say"
@@ -83,11 +83,12 @@
    "key from archive"
   ],
   "attack": "key from archive",
-  "human_role": "Brice Dudout directs the work (choice of the lead, standing measurement rules). Claude Opus 5.5 found the codebook in the sister unit, transcribed it and the pages, wrote the protocol and metric, measured and read. No person has read it.",
+  "human_role": "Brice Dudout directs the work (choice of the lead, standing measurement rules). Claude Opus 5.5 found the codebook in the sister unit, transcribed it and four pages, wrote the protocol and metric, measured and read. Claude Opus 5.6 transcribed pages 23 and 26, read the codebook and all pages again and read the six pages. No person has read it.",
   "models": [
-   "Claude Opus 5.5"
+   "Claude Opus 5.5",
+   "Claude Opus 5.6"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-22",
   "last_date": "2026-12-22"
  },
@@ -110,7 +111,19 @@
   {
    "date": "2026-12-22",
    "kind": "reading",
-   "what": "Pages 22, 24, 25, 27 decoded and read: 453 words, 389 sure (85.9%), 35 probable, 29 unresolved. Pages 23 and 26 not transcribed.",
+   "what": "First pass: pages 22, 24, 25, 27 decoded and read: 453 words, 389 sure (85.9%), 35 probable, 29 unresolved. Superseded by the six-page reading.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Codebook read again on the image after decoding, not blind: 153 values applied over the frozen key (key_corrections.tsv, with reasons), among them 4034 Alliered, 4538 Fransk, 4300 Keiser; 4086, 4068 and 4438 confirmed as first read. The retraced group 4?38 is three groups: 4238, 4438, 4138.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Pages 23 and 26 transcribed (610 and 648 groups, hashed before decoding), all six pages read a second time and decoded: 1023 words, 915 sure (89.4%), 105 probable, 3 unresolved, counted by count_words.py. The pre-registered measurement was not repeated.",
    "result": "partial"
   }
  ],
@@ -130,18 +143,18 @@
    "date": "2026-12-22",
    "verdict": "pass",
    "file": "frozen/measure_result.txt",
-   "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, French): 0.867 vs best of 200 controls 0.551, margin 0.315 (bar 0.85 and +0.30). It validates the key on unseen pages, not the reading word by word."
+   "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, French): 0.867 vs best of 200 controls 0.551, margin 0.315 (bar 0.85 and +0.30). It validates the key on unseen pages, not the reading word by word. Run on the first-pass transcription and the frozen key; not repeated after the corrections."
   },
-  "fraction_read": 0.859,
+  "fraction_read": 0.894,
   "fraction_read_method": "measured",
-  "fraction_read_source": "texts/reading_da.md: 389 of 453 cipher words of pp. 22, 24, 25, 27 sure; 35 probable; 29 unresolved; pp. 23 and 26 not transcribed.",
+  "fraction_read_source": "count_words.py on texts/words.txt: 915 of 1023 cipher words of pp. 22-27 sure (groups spell exactly the word); 105 probable; 3 unresolved.",
   "provenance": "contributed",
   "credits": [
    {
     "who": "dudout",
     "role": "solution",
     "date": "2026-12-22",
-    "note": "codebook found and transcribed, pages transcribed, protocol and measurement, reading (Claude Opus 5.5 for Brice Dudout)"
+    "note": "codebook found and transcribed, pages transcribed, protocol and measurement, reading (Claude Opus 5.5 and 5.6 for Brice Dudout)"
    },
    {
     "who": "riksarkivet",
@@ -158,29 +171,29 @@
   "texts": [
    {
     "doc": "ra-ea5938-l0219-0009-p22-27",
-    "label": "Brock, Hindsgavl, 9 and 10 January 1814 (pp. 22, 24, 25, 27)",
-    "transcription": "transcriptions/transcription_p24_p25_p27.txt",
+    "label": "Brock, Hindsgavl, 9 and 10 January 1814 (pp. 22-27)",
+    "transcription": "transcriptions/transcription_p26.txt",
     "decryption": "texts/decode.txt",
     "reading": "texts/reading_da.md",
     "translation": "texts/translation_en.md",
     "language": "da",
     "state": "decoded, not read",
-    "read_share": 0.859,
-    "summary": "Shortage and the impossibility of feeding the army make peace necessary; an armistice to be sought; Bernadotte refuses to let forage pass to Rendsburg and threatens hostilities; the Allied generals hate and fear him as a French prince, Metternich has been disavowed; Denmark cannot help Norway with corn, troops or money; the Landgrave weeps over the advice not followed.",
-    "note": "453 cipher words on four of six pages: sure 389 (85.9%), probable 35, unresolved 29. Read by its author (model); no reading_review."
+    "read_share": 0.894,
+    "summary": "9 January: want of money makes peace necessary; Bernadotte refuses to let forage into Rendsborg, demands Norway, threatens to starve it and take Jutland and Funen, and says before Swedish generals that the King risks being dethroned; the ready silver and the papers of the duchies are in Rendsborg; an Allied general describes Bernadotte in confidence. 10 January: Brock copies Prince Friedrich's letter to the King of 28 December 1813 (date as we read it), which criticises the conduct of the war; the Landgrave weeps over advice not followed.",
+    "note": "1023 cipher words on six pages: sure 915 (89.4%), probable 105, unresolved 3. Read by its author (model); no reading_review."
    }
   ],
-  "notes": "Key found in the same archive and validated by one held-out measurement; pages 23 and 26 still to transcribe. Days before the Peace of Kiel (14 Jan 1814). No image (Arkivverket shows no reuse licence).",
+  "notes": "Key found in the same archive and validated by one held-out measurement on the first pass. Days before the Peace of Kiel (14 Jan 1814). No image (Arkivverket shows no reuse licence).",
   "gaps": [
    {
-    "item": "pages 23 and 26",
+    "item": "105 probable and 3 unresolved words",
     "blocker": "workable",
-    "detail": "About 550 + 200 groups not transcribed; same key."
+    "detail": "Mostly stems written without their ending and a few groups whose figures do not give the word wanted (texts/reading_da.md, notes)."
    },
    {
-    "item": "29 unresolved and 35 probable words",
+    "item": "independent second transcription",
     "blocker": "workable",
-    "detail": "Several come from codebook glyphs read wrongly (Allerede -> Allierede, Frankfurt -> Fransk, Kriger -> Keiser) and one retraced group 4?38; re-read key.tsv against the image."
+    "detail": "The second reading was made by a model that knew the decode."
    },
    {
     "item": "reading_review",

@@ -1,59 +1,98 @@
-# brock1814b — reading (Danish), L. F. Brock, Hindsgavl, 9 and 10 January 1814 (catalogue 11406), pages 22, 24, 25 and 27
+# brock1814b — reading (Danish), L. F. Brock, Hindsgavl, 9 and 10 January 1814 (catalogue 11406), PDF pages 22-27
 
-Decoded with the codebook 4000-4592 of RA-EA-5938 F/Fc/L0221/0003 (key.tsv) from the transcriptions in transcriptions/.
-Decode, group by group: texts/decode.txt. Marks: {x} probable (the decode needs a letter changed, a key glyph read
-otherwise, or a scribal spelling normalised); ‹x› unresolved (decoded syllables given between hyphens); [x] nomenclator.
-Spelling is normalised lightly (aa, æ, ø as the codebook gives them). Pages 23 and 26 are NOT transcribed yet.
-Counts (cipher words of these four pages): 453 words, sure 389 (85.9%), probable 35 (7.7%), unresolved 29 (6.4%).
+All six pages. Codebook 4000-4592 of RA-EA-5938 F/Fc/L0221/0003 (key.tsv) with the glyphs read again on the image
+(key_corrections.tsv), applied to the second-reading transcriptions. Group by group: texts/decode.txt.
+Marks: {x} probable (a letter changed, an ending supplied, a figure or a key glyph in doubt); ‹x› unresolved; [x] name or
+number entry. Unmarked = sure: count_words.py checks that the groups spell exactly these letters (i = j), in the spelling of
+the code. "Sure" is about the letters, not about the sense of the sentence. Capitals and paragraphs are ours; full stops, commas and semicolons are in the code.
+Counts: 1023 words, sure 915 (89.4%), probable 105 (10.3%), unresolved 3 (0.3%).
 
-## Report of 9 January 1814 — p. 22 (cipher part; the clear opening is not counted)
+## Report of 9 January 1814, p. 22 (cipher part; the clear opening is not given)
 
-I samme {Brev} skal være omtalt den store ‹var-n-ge› Mangel og Umueligheden i at forskaffe {Maden}, som ‹sa-tthi-?-d-t›
-med saa mangen anden {Lidelse} giør de Freden saa aldeles fornøden; og {jeg} for Deres Kongelige Majestæt paalagde
-[Prinds Friedrich] saa særdeles at søge en Vaabenstilstand for at vinde Tid og siden Fred. Jeg har {ogsaa} ‹l-vet-magt-st›
-en Rapport fra Kapitain {Rømling} til [Prinds Friedrich] efter en Sendelse som denne havde havt til [Kronprinsen af
-Sverrig], burde at faae de Venskabeligheder hævede, som de [svenske] Commissærer med at lade [350] Vogne Furage
-{ind}passere til Rendsborg; dette blev afslaaet, og [Kronprinsen af Sverrig] udlod sig til Kapitainen om forskjellige
-Sager, saasom at {han} vilde begynde Fiendtligheder {næst…} (continues on p. 23, not transcribed)
+I samme {Brev} skal være omtalt den store Pengemangel og Umueligheden i at {forskaffe} sig dem, som sammenholdt med
+saa mangen anden {Brøst}, giør de Freden saa aldeles fornøden og hvorfor deres Kongelige Majestæt paalagde [Prinds
+Friedrich] saa særdeles at søge en Vaabenstilstand for at vinde Tid og siden Fred. Jeg har og {læst} en Rapport fra
+Kapitain Rømling til [Prinds Friedrich] efter en Sendelse som denne havde havt til [Kronprinsen af Sverrig] burde at
+faae de Vanskeligheder hævede som de [Svensk] Commissiærer med at lade [350] Vogne Furage indpassere til Rendsborg;
+Dette blev afslaaet og [Kronprinsen af Sverrig] udlod sig til Kapitainen om {forskjellige} Sager saasom at {han} vilde
+begynde Fiendtlighederne {strax}
 
-## Report of 9 January 1814 — p. 24 (end; held-out portion)
+## p. 23 (continues p. 22)
 
-Og kan der nogensinde ventes at holdes godt {Naboskab} med ham? En af de {Allierede} Generaler har i Fortrolighed givet
-følgende Beskrivelse om ham; de østerrigske, russiske og tydske Generaler ere {yderst} opbragte paa ham, {men} de vove
-{inte} imod ham, da han er en {fransk} Prinds, og ved at slaae sig til de {Franske} samt forene sig med ‹ee-m-mu-h-l›
-vilde aldeles tilintetgiøre de {Allieredes} opnaaede Fordele. Han vil ikke ‹til-ri-?-ne-n›, og derfor ‹østs-r› alle de
-{Allierede} at Kongen giver efter for ham for at faae fra Holsteen. De {Allierede} frygte ham i den Grad, at den
-østerrigske Metternich er bleven desavouert, ligesom {Dolguruki} blev det; uagtet de for Danmark fordelagtige
-Ouverturer han havde giort, var i med efter af sin {Keisers} Befaling modtag i Overvær{el}se ‹l-se› baade af den
-russiske {Keiser} og Kongen af Preussen.
-(clear:) Gud trøste og hielpe Dem alle som sorgfulde ere ... Brock.
+Dersom Freden ikke snart blev slutet, dersom Grev {Bombelles} ikke kom i [2] [3] Dage, og dersom Tropperne bleve
+forstærkede i det Slesvigske. Fremdeles yttrede {han} at vore Tropper {vare der} for faae mod hans at {han} kiente
+nøye Rendsborgs usle Tilstand slette Proviantering, Mangel paa Brende og desligemere som desverre var sandt
+{altsammen}. Tilfylde af {Ulykker} i Rendsborg {alt} vort Rede {Sølv} [1] {Million} Species og alle Papirer af
+{Betydenhed} for begge Hertugdømmene hvilke samt lige betydelige Sager tilligemed [Prinds Friedrich] og [10] til [12]
+[1000] Mand af Landets allerbedste Folk {endnu} i denne Maaned absolut maae overgive sig til Fienden; {thi} om det er
+indtil [Prinds Friedrich]s instændigste og sidste {Bøn}, at dog en {deel} Reserven omtrent [7] [1000] Mand som stod
+ved Colding maatte blive staaende saa har endog den indtil paa det anførte Antal nær maattet trække herover.
+[Kronprinsen af Sverrig] yttrede og at vores Tropper var for adspredt til at {kunne} giøre Modstand. Om Poletik
+yttrede sig [Kronprinsen af Sverrig] til {Kapitainen} saaledes og som {han} ønskede at maatte vorde deres Kongelige
+Majestæt {meddelt}; Nemligen [Norge]s Afstaaelse og at han vilde ved Hunger tvinge Nordmændene dertil hvis de ikke
+godvilligen vilde hvortil {Erobringen} af {Jylland} og Fyen skulde tiene ham da deres Kongelige Majestæt end ikke
+skulde finde Midler til at forsyne {Siellands} ‹og› Tropperne ‹dersaamt› med ‹til-læ› af den Trudsel at {Kongen},
+dersom han ikke arangerte sig med ham [Kronprinsen af Sverrig] vilde han staae Fare for at detroniseres, hvilken
+{Meddelelse} flere [Svensk] Generaler {hørte} paa. Dersom deres Høihed ikke ville føye {dem} i de {Allieredes}
+Fordringer, saa var en Meklenborgsk Prinds {bestemt} til at træde i deres Rettigheder hvad kan ventes af en Mand som
+til een, paa saadan {Maade} afsendt Officier og i flere Generalers Overværelse
 
-## Report of 10 January 1814 — p. 25 (cipher part; held-out)
+## p. 24 (end of the report of 9 January)
 
-[Kronprinsen af Sverrig] ‹efter aet› hvad man kan ‹s-ma-tte-e-r-s› ‹va-g›, {sidder} sin Befaling til Hollande over,
-hører ‹i-g› og er hadet som frygtet af baade ‹?-e› ‹under-gi-ne› og de {Allierede}. De enkelte Officierer skjule det
-ikke, og Adlerkreutz, Cheffen for hans Generalstab, skal hans ‹u-ve-n-mer-de› ‹?› {forskjellige} Partier i [Sverrig]
-bringer denne til at holde, hvor det Rige sig fri for den engang reglerede Orden ‹…k› (continues on p. 26, not transcribed)
+Og kan der nogensinde ventes at holdes godt {Naboskab} med ham en af de {Allierede} Generaler har i {Fortrolighed}
+givet følgende Beskrivelse om ham; De {østerrigske} russiske og {tydske} Generaler {ere} {yderst} opbragte paa ham,
+men de vove intet imod ham da han er en [Fransk] Prinds og ved at slaae sig til de [Fransk]e samt forene sig med
+{Eckmühl} vilde aldeles tilintetgiøre de {Allieredes} opnaaede Fordele, han vil ikke til {Rhinen} og derfor ønsker
+alle de {Allierede} at {Kongen} giver efter for ham for at {faae} fra Holsteen. De {Allierede} {frygte} ham i den Grad
+at den {østerrigske} Metternich er blevet desavuert ligesom Dolguruki blev det; Uagtet de for Dannemark fordelagtige
+{Ouverturer} han havde giort var i {Medfør} af sin Keisers Befaling {modtagne} i {Overværelse} baade {af} den russiske
+Keiser og {Kongen} af {Preussen}
 
-## End of a report — p. 27 (held-out)
+## Report of 10 January 1814, p. 25 (cipher part, after the clear opening)
 
-‹om-r-t› ved ‹u-va-ne› til at være i Feldten i denne Aarstid intet udrette, men snarere tabe ‹aet› og ‹skippund› ‹?›
-som den militaire ‹eppendorf-æ-re› som Tropperne {hidindtil} {havde} reddet. Deres Kongelige Majestæt kan ‹?› ikke give
-Hjelp; Korn, Tropper, af Mangel paa Penge, Klæder, Vaaben, Folk og ‹haar-t› Slags {Midler} til at erstatte Afgangen. Det
-er min Pligt at fremstille denne {Sandhed}, saa smertelig den er: Tidspunktet er tabt ved {Langsomheden} af
-‹tio›-{Bevægelserne}, og derfor alene fremstiller jeg dette aabenhiertig som jeg ‹ud›. Saaledes taler [Prinds Friedrich]
-nylig; jeg haab at han ikke har tabt i Deres Høiheds Agtelse derved. {Landgreven} {græder} de bitre Taarer naar han
-taler om som det er, og som han ‹t-rige-r› det vilde have været, dersom man vilde {have} fulgt hans Raad og lade
-Tropperne gaa frem, og det ‹be› Regiment ‹me›
-(clear:) Deres Høivelbaarenheds Gunst og Bevaagenhed anbefaler sig ... Brock.
+[Kronprinsen af Sverrig] {efter} {alt} hvad man kan slutte er svag, sidder sin Befaling til Holland overhørrig og er
+hadet som frygtet af baade sine undergivne og de {Allierede}. De {enkelte} {Officierer} skiule det ikke og Adlerkreutz
+Cheffen for hans Generalstab skal være hans Uven men de {forskjellige} Partier i [Sverrig] bringer denne til at holde
 
-## Notes on probable and unresolved words
-- Allierede (4034): the codebook glyph was read "Allerede"; context everywhere (generals, Metternich) gives Allierede.
-- fransk / Franske (4538): glyph read "Frankfurt?"; "en fransk Prinds" (Bernadotte) — the entry is surely "Fransk".
-- Keiser(s) (4300): glyph read "Kriger?"; "den russiske Keiser og Kongen af Preussen".
-- Dolguruki: decode Do-L-U-Ru-Ki with "4303" (L) written over 4202 (G); the transcription took it as a replacement, the
-  name needs it as an insertion (Do-L-G-U-Ru-Ki): Prince Dolgorukov.
-- yderst: decode Y-Der-Som; Sandhed: decode Sa-Ne-D-Hed; Langsomheden: Land(-1)-G-Som-Hed-En; græder: Gr-Ø-Der.
-- ‹til-ri-?-ne-n›, ‹?-e›, Deres Majestæt kan ‹?›: the group read 4?38 (a retraced figure, three times) decodes as
-  "Matros"; it is surely another entry (4438 Sin is written as a correction once on p. 25). Unresolved.
-- Brev (p. 22): decode Bor-Re-V; group 4086 may be 4068 (B) misread.
+## p. 26 (continues p. 25; quotes Prince Friedrich's letter to the King)
+
+Gode Miner med [Kronprinsen af Sverrig] for det første; Saaledes holder og de {Allierede} med [Kronprinsen af Sverrig]
+blot saalænge han er dem nødvendig. Hvorvidt det havde været mueligt at møde [Kronprinsen af Sverrig] i Holsteen og
+der giøre Sagen af, tør jeg ikke {indlade} mig paa at bedømme men {Misnøyen} over at det ikke er skeet noget for at
+hindre Fienden fra {at} trænge {ind} i Hertugdømmene, er ubeskrivelig stor. Jeg tillader mig allerunderdanigst at
+afskrive [Prinds Friedrich]s Skrivelse til deres Kongelige Majestæt i den Anledning der under [8] og [20] de {f. M.}
+lyder som følger jeg vil i dette Øyeblik ingen Protestation giøre mod Fiendens Fremfærd i Henseende til {Courernes}
+Stopning for ikke at afbryde de Underhandlinger som deres Kongelige Majestæt allernaadigst vil aabne om Fred, og
+hvortil jeg ønsker {Held} af den Eeneste Aarsag; Fordi deres Kongelige Majestæt endnu ikke har [15] [1000] Mand samlet
+ved Colding, og fordi deres Kongelige Majestæt aldeles intet vinder ved at trække deres hele Armee {sammen} paa Fyen
+medens de øvrige Provindser {ødelægges}, og fordi Fienden {lidet} vil bryde sig om de Tropper som {staae} hiin Side
+Beltet. Hvis Troppemarschen i Masse fra {Sielland} var begyndt den [20] de dennes, istedetfor den [6] og [20] de og
+overhovedet [15] [1000] Mand Infanterie og {Cavallerie} har staaet i Dag eller i Morgen ved Colding og Landgrevens
+Corps af [5] [1000] Mand var stødt i Morgen eller Overmorgen til, saa {kunde} en offensive Operation have begyndt og
+deres Kongelige Majestæt i [5] [6] {Dage} have undsadt Rendsborg og med Garnisonen foreenet have renset Eideren lige
+fra [Fridrikstad] til {Kiel}, men nu er det for sildigt. Ikke har deres Kongelige Majestæt Penge, alle {holsteenske}
+Indtægter falde {bort}, Fienden udskriver Contributioner i begge Hertugdømmene forsaavidt Slesvig er besadt og deres
+Kongelige Majestæt kan uden Indtægter i Sølv og med Tropper som endnu {hænge} ved den gamle regelmæsige Slendrian, ved
+Bagage, Train, Oeconomi der {ødelægge} Folkene, ved Smaatting, {Ængstlighed} eller Tøilesløshed og Uorden
+
+## p. 27 (continues p. 26; end of the report)
+
+Hvor de {troe} sig {fri} for den engang reglerede Orden, kort ved Uvane til at være i Feldtene i denne Aarstid, intet
+udrette, men {snarere} tabe {alt} og selv den {militaire} Ære som Tropperne {hidindtil} {have} reddet. Deres Kongelige
+Majestæt kan end ikke give {Hielp} Korn Tropper af Mangel paa Penge, Klæder, {Vaaben} Folk og hvert Slags Middel til
+at {erstatte} Afgangen. Det er min Pligt at {fremstille} {denne} Sandhed saa smertelig den er, Tidspunktet er tabt ved
+Langsomheden af {Troppebevægelserne}, og derfor allene {fremstiller} jeg dette aabenhiertig som jeg bør. Saaledes
+taler [Prinds Friedrich] og jeg {haaber} at han ikke har tabt i deres Høiheds Agtelse derved. Landgreven {græder} de
+bitre Taarer naar han taler om som det er og som han {troer} det vilde have været dersom man ville {have} fulgt hans
+{Raad} og lade Tropperne gaa frem og det betimelig
+
+## Notes
+- The scribe often writes a stem without its ending: Alliered (Allierede), Konge (Kongen), Officier (Officierer), Kun (kunde,
+  kunne), St (staae), and "ham" where the sense wants "han". All counted probable.
+- p. 23 "Papirer af {Betydenhed}": the figure is clearly corrected to 4075 (Befalt); 4073 (Be) gives the word.
+- p. 23 "Trudsel" (threat) is clear; ‹til-læ› before it may be Tillæg (addition), ‹dersaamt› may be dersammen or desamt.
+- p. 24 {Eckmühl}: Ec-M-Mu-H-L. Davout was Prince of Eckmühl and held Hamburg; identification by sense.
+- p. 24 Dolguruki: Do-L-G-U-Ru-Ki, 4303 (L) on a caret line is an insertion. Probably a Prince Dolgorukov.
+- p. 26: "[8] og [20] de {f. M.}" is read as the 28th of last month (28 December 1813).
+- p. 27 {troe}, {troer}: the figures give 4428 (Rige); 4429 (Roe) would give the words. Not changed in the transcription.
+- p. 27 {militaire}: the figures give 4141 (Expedere); 4142 (E) would give the word.
