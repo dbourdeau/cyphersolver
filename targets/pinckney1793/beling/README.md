@@ -227,3 +227,10 @@ decodes (section 6) were made before these corrections and were not regenerated.
 groups on two copies each (NARA M23 rolls 9 and 10), transcribed by two readers, decoded with key v5 unaltered (222 of 281
 groups), with a local-values file kept out of the key, a character 5-gram control and a preliminary decode of Lear's passage
 of 9 Mar 1808. The readings are `../texts/lear_18071108_reading.txt` and `../texts/lear_18071231_reading.txt`.
+
+## Addition of 22 Dec 2026: Lear's coded passages of 1808-09, and corrected values
+
+`round_2026-12-22_lear1808/` (its README gives the detail) adds four short passages by Lear (223 groups, NARA M23 roll 10), most of them
+deciphered at the time or printed by the Madison Papers editors, 58 rows of values that go over key v5 (v5 itself is unchanged), and a run of the
+enlarged table over every Code No. 16 text here. Two groups were corrected in `witnesses/` on the image: Pinckney 1795, frame 0111, right page
+line 13, 742 (was 762); the Bey's letter of 1802, "actually", 1064 (was 1063).
