@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "amade136",
+ "title": "Saxon diplomatic cipher letter from the Amade-Üchtritz papers, box 136 (Slovenský národný archív; catalogue 5300)",
+ "documents": [
+  {
+   "id": "SNA_AmadeUchtritz_box136_fig7",
+   "read": "not read",
+   "shelfmark": "Slovenský národný archív, Bratislava, Amade-Üchtritz family archive, box 136, unique ciphertext-only letter, HistoCrypt 2023 fig. 7",
+   "date": "1814-1834 (exact date unknown)",
+   "year": 1824,
+   "country": "Saxony",
+   "route": "Detlev Graf von Einsiedel or Saxon Foreign Minister Minckwitz -> recipient unconfirmed (Saxon diplomatic service)",
+   "language": "French or German (clear salutation 'Monsieur')",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None found online. Antal et al. (HistoCrypt 2023, pp. 3-4, fig. 7) identify this as the sole dispatch among five in SNA box 136 for which no contemporary plaintext survives. The separate plaintext-paired German specimen from box 136 published in Antal & Marák (TMMP 2022, p. 73, fig. 8) uses a different key.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 101,
+    "distinct": 66,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Antal et al. (HistoCrypt 2023), p. 4, fig. 7 (PDF SHA-256 5ff4e099e901681686e71ac20ff9b60c6677b015d15326d1d5e7d4a1a782f91a; native JPEG XObject 1662x1484 px, SHA-256 e5e75e73e70249f5e6e1b6f4a47a6c8de4ff92f6bfbdea737cdab58906af3b63)",
+    "corrections": 0,
+    "image_quality": "good",
+    "notes": "269 continuous digits across 5 lines (52, 54, 56, 53, 54) verified on 2.2x zoomed overlapping-third crops; contemporary under-baseline segmentation ticks divide the 5 lines cleanly into 101 prefix-free 1/2/3/4-digit groups (66 distinct, IC 0.0111). Measured with docs/_check_profile.py --measure targets/amade136/transcription.txt. No human palaeographer check."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "code"
+  ],
+  "summary": "Continuous numerical cipher obeying a strict prefix-free 1/2/3/4-digit codebook grammar (101 tick-delimited tokens, 66 distinct, IC 0.0111) where digit '9' stands alone as a 1-digit symbol and never occurs inside any multi-digit group, '1x/2x/5x-8x' are 2-digit, '3xx/4xx' (excluding '35x/45x') are 3-digit, and '35xx/45xx' are 4-digit; estimated ~340-360 codebook capacity.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1-4",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 66,
+  "diacritics": {
+   "used": true,
+   "note": "Contemporary under-baseline pencil/ink segmentation ticks mark group boundaries; a recto horizontal underline spans two adjacent 3-digit groups (412 377) on line 2."
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "word_division": "unknown",
+  "sibling_key": "SNA box 136 German specimen with plaintext (TMMP 2022 fig. 8, 347 digits, 155 tokens, 78 distinct) uses a different key (8.4% digit '9' inside groups, 2-digit 3x, 3-digit 2xx/5xx-9xx, 0/13 diagnostic 3-digit matches). SNA boxes 138 (1831 3-digit 100-999), 139 (1806 2-digit), 141 (1758 00xx), and 150 (1805 diary uchtritz1805) are also structurally incompatible.",
+  "notes": "Prefix-free grammar parses all 5 lines cleanly to exact line end with zero leading-0 errors (1/100,000 in per-line digit shuffles, p=1e-5; 0/100,000 with zero internal '9', p<1e-5). Exact binomial P(0 '9's in 266 non-standalone digits) = 6.74e-13; P(0 '0's at pos 2 of 52 3-digit tokens) = 4.17e-3. Chao1 lower bound V >= 204 active entries."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in Antal & Marák (TMMP 2022), Antal et al. (HistoCrypt 2023), DECODE, HCPortal, this repository, or catalogue #5300.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Contributor kubafracek coordinated the investigation, transcription, sibling comparison, and controlled cryptanalysis with Gemini Neon High (no human palaeographer check).",
+  "tools": [
+   "PyMuPDF native PDF XObject extraction and 2.2x zoomed line-strip verification",
+   "reproduce_controls.py (stdlib + committed lang/lexicons/{fr,de}.json.gz: prefix-free Monte Carlo permutation test, box-136 sibling comparison, equal-budget frequency-regularised French/German SA vs 20 matched shuffled controls, and synthetic power controls)"
+  ],
+  "models": [
+   "Gemini Neon High"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "Downloaded HistoCrypt 2023 (fig. 7, p. 4) and TMMP 2022 (fig. 8, p. 9) PDFs and extracted native embedded JPEG scans.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcribed all 269 continuous digits across 5 lines of HistoCrypt 2023 fig. 7 and verified every digit and under-baseline segmentation tick on 2.2x zoomed crops; also transcribed the 6-line German plaintext-paired box-136 specimen in TMMP 2022 fig. 8.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Reconstructed the prefix-free 1/2/3/4-digit grammar from the manuscript ticks ('9' 1-digit; '1x/2x/5x-8x' 2-digit; '3xx/4xx' excl. '35x/45x' 3-digit; '35xx/45xx' 4-digit) and verified exact 5-line parsing against 100,000 per-line digit shuffles (1/100,000 clean, 0/100,000 with zero internal '9') and exact binomial exclusion of '9' (p=6.74e-13).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "plaintext matching"
+   ],
+   "what": "Recovered partial German key values from the box-136 plaintext-paired specimen (TMMP 2022 fig. 8: 558 25=die, 582=si, 583=ch/sch, 776=zu, 999=mehr, 16 87=und) and tested it plus Amade-Üchtritz boxes 138, 139, 141, and 150 (uchtritz1805) against #5300.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "simulated annealing",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Ran frequency-regularised French and German 3-gram SA across prefix-free (no-'9'), monotonic numerical-order, fixed-width 2-digit, and bijective 2-digit-only representations against 20 equal-budget matched shuffled controls plus synthetic monoalphabetic and cardinality-matched homophonic power controls (reproduce_controls.py).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "Only the 5-line opening page (269 digits, 101 prefix-free code groups, 66 distinct, IC 0.0111) is published online, and neither the separate box-136 German specimen (TMMP 2022 fig. 8) nor any other published Amade-Üchtritz key matches its prefix-free 1/2/3/4-digit codebook; French and German SA solvers remain inside matched shuffled controls, and cardinality-matched synthetic controls confirm that N=101, V=66 is underdetermined without the archival key or additional co-keyed text.",
+  "contribution": [
+   "transcription"
+  ],
+  "fraction_read": 0,
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "antal_eugen",
+    "role": "new cipher",
+    "note": "Published the SNA Amade-Üchtritz box 136 manuscript facsimile (HistoCrypt 2023 fig. 7) and comparison specimen (TMMP 2022 fig. 8), with Marák, Zajac, Lengyelová and Duchoňová",
+    "date": "2023",
+    "source": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/689/595#page=4"
+   },
+   {
+    "who": "kubafracek",
+    "role": "transcription",
+    "note": "Diplomatic transcription of HistoCrypt 2023 fig. 7 (269 digits, 101 prefix-free groups) and TMMP 2022 fig. 8 comparison specimen, verified on 2.2x zoomed crops with Gemini Neon High",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "kubafracek",
+    "role": "solution",
+    "note": "Attempt recorded (not solved): prefix-free 1/2/3/4-digit grammar discovery, box-136/138/139/141/150 key comparisons, and equal-budget French/German matched shuffled controls (reproduce_controls.py) with Gemini Neon High",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Remaining pages of the SNA box 136 ciphertext-only Saxon diplomatic dispatch (only the 5-line opening page is published)",
+    "blocker": "needs-physical-access",
+    "detail": "Order full-folio scans of fond Amade-Üchtritz, box 136 (all five encrypted dispatches) from Slovenský národný archív, Drotárska cesta 42, Bratislava."
+   },
+   {
+    "item": "1814-1834 Saxon diplomatic prefix-free 1/2/3/4-digit nomenclator key (excluding digit '9' inside multi-digit codes)",
+    "blocker": "no-key-material",
+    "detail": "No matching key is published online; candidates are 1814-1834 Saxon Foreign Ministry (Geheimes Kabinett / Ministerium der auswärtigen Angelegenheiten) cipher tables for Einsiedel, Minckwitz, Schulenburg, and Üchtritz in Sächsisches Hauptstaatsarchiv Dresden, plus unpublished plaintext-paired letters in SNA boxes 136 and 140."
+   }
+  ]
+ }
+}
