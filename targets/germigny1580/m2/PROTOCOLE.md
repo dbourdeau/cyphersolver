@@ -1,0 +1,8 @@
+# Protocole germigny1580, mesure 2 (22/12/2026), ecrit avant la lecture de la portion tenue a l'ecart
+- Cle : CLE-V2.tsv, etablie a l'oeil sur la vue 46 (lettre du 26/1/1580, clair imprime par Charriere III p. 855-857), a partir de la table publiee par S. Tomokiyo. Gelee ci-dessous ; aucune valeur ne changera avant la mesure.
+- Portion tenue a l'ecart : TOUS les passages chiffres de la vue 33 (lettre du 9/1/1580), blocs A (haut) et B (bas). Autre lettre que celle de l'apprentissage. Les 15 lignes de la vue 32 (meme lettre) etaient dans l'ancien apprentissage ; pas la vue 33.
+- Contamination declaree : vignette de la vue 33 vue a 1000 px (chiffre non lisible) ; clair de cette partie (vues 36-39, Charriere l. 63517-63792) NON ouvert par cet agent. La transcription d'une cle connue peut etre influencee par le sens ; elle se fait sans le clair et sans decodage automatique avant gel.
+- Transcription : une lecture, V-f33.txt, hachee avant la mesure. « ? » = signe douteux (compte quand meme).
+- Mesure unique : outils/mesure.py ; exactitude = 1 - distance d'edition semi-globale / longueur decodee, contre Charriere III (OCR Internet Archive, brut, l. 63517-63792). 200 cles temoins (valeurs permutees, graine 20261222).
+- Reussite : exactitude >= 0,85 ET >= meilleur temoin + 0,30. Le resultat est publie quel qu'il soit. C'est la SECONDE mesure du dossier : la premiere (vue 64, 19/12/2026, 0,324) reste un echec.
+- Suite si reussite : lecture des lettres sans clair connu (vues 282, 314, 233/237, 432-433) avec la cle gelee ; elles n'ont pas de mesure possible contre un clair, sauf l'accord du duplicata 233/237.
