@@ -10,7 +10,8 @@
    "date": "undated, 1905",
    "year": 1905,
    "country": "Mexico",
-   "route": "\"Ring\" (probably J. Y. Limantour), Mexico City -> Hugo Scherer Jr., Marienbad",
+   "route": "unsigned (Ring is named in the text) -> Hugo Scherer Jr., Marienbad",
+   "places": {"from": "Mexico City", "to": "Marienbad"},
    "language": "English",
    "pages": 2,
    "cleartext_in_document": "interspersed",
@@ -41,6 +42,7 @@
    "year": 1905,
    "country": "Mexico",
    "route": "\"Ring\" (probably J. Y. Limantour), Mexico City -> Hugo Scherer Jr., Paris",
+   "places": {"from": "Mexico City", "to": "Paris"},
    "language": "English",
    "pages": 1,
    "cleartext_in_document": "interspersed",
@@ -117,7 +119,7 @@
    "unknown"
   ],
   "first_date": "2026-12-16",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -161,6 +163,21 @@
    "kind": "literature search",
    "what": "Neighbouring records 1905.9.42, 43, 45, 46 and 1906.8.147, 148, 151, 152 opened: no decode of 10826. Web search: no edition or earlier reading.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "The nine open words of 10826 looked up in every file of limantour1905 (with the merged Speyer table of 558 words), limantour1909, nunez1899, delallave1911 and ernestomadero1911: none. McNeill's code of 1895 (bunkerhill1899) has terrontera, kopfputz, singleness and tarambana with other meanings: another code.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "10826 compared again with the two CEHM images (AI agent): no difference. scripts/decrypt.py writes the unedited decryptions of both telegrams.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -168,13 +185,30 @@
   "key": "partial",
   "method": "read from existing decipherment",
   "method_basis": "10827 is read from the decode sheet of 30 October 1905 (CDLIV.2a.1906.8.150 p. 1), checked against the Spanish draft on p. 2; the sheet's values and those of 27 November give 6 of 15 code words of 10826.",
+  "parts": [
+   {
+    "label": "10827, to Paris, about 30 October 1905",
+    "records": "10827",
+    "method": "read from existing decipherment",
+    "extent": "complete",
+    "basis": "The typed decode sheet of 30 October 1905 gives all 14 code words; the Spanish draft agrees."
+   },
+   {
+    "label": "10826, to Marienbad, 1905: decoded, not read",
+    "records": "10826",
+    "method": "not solved",
+    "extent": "none",
+    "basis": "The two decode sheets give 6 of 15 code words; nine have no value and no decode was found."
+   }
+  ],
+  "key_file": "key.tsv",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read": 0.69,
   "fraction_read_method": "measured",
-  "fraction_read_source": "scripts/replay.py on codewords_10826.txt and codewords_10827.txt: code words with a value, 6/15 and 14/14 = 20/29.",
+  "fraction_read_source": "scripts/replay.py on codewords_10826.txt and codewords_10827.txt: code words with a value, 6/15 and 14/14 = 20/29. Pooled on purpose, as the lower figure: 10826 is decoded, not read, and would otherwise drop out and leave 1.0.",
   "verification": [
    "contemporary decipherment",
    "independent clear copy"
@@ -214,6 +248,7 @@
     "doc": "10827",
     "label": "\"Ring\" to Hugo Scherer Jr., Paris, about 30 October 1905: talks on a railway merger, and irrigation",
     "transcription": "transcription.txt",
+    "decryption": "decryption_10827.txt",
     "reading": "reading_10827.md",
     "language": "en",
     "state": "read",
@@ -226,6 +261,16 @@
      "note": "10827 compared word by word on the CEHM images with the typed decode sheet CDLIV.2a.1906.8.150 p. 1 (30 Oct 1905) and the Spanish pencil draft p. 2: all 14 code words have the value given on the sheet, the clear words fall in step, and the draft says the same thing. The three spellings that differ on the sheet (Spultad, Steimblume, Taranbana) are typing slips."
     },
     "read_share": 1.0
+   },
+   {
+    "doc": "10826",
+    "label": "To Scherer, Marienbad, undated, 1905: Mexican dollars for the Russian mint",
+    "transcription": "transcription.txt",
+    "decryption": "decryption_10826.txt",
+    "language": "en",
+    "state": "decoded, not read",
+    "summary": "A proposal about silver for Russian coinage. The clear words and six code words show the drift: if Russia bought Mexican dollars instead of silver it would save alloy and refining, and the two governments could divide the saving. Nine code words have no value, so the sentences do not close.",
+    "note": "6 of 15 code words have a value (alma, kopfputz three times, kneading twice by its stem kneaded)."
    }
   ],
   "gaps": [

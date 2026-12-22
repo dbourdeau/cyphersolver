@@ -1,10 +1,10 @@
 # Notes on figaro1888aug12 (Le Figaro, 1888-08-12, Catalogue #5597)
 
-Status: read (fraction_read=1.0; verified against Didier Müller Gallica crop).
+Status: no write-up (read from existing decipherment; 13 of 13 printed words by the key, expansions bracketed; checked against Müller's crop).
 
 ## Summary
 
-A single-line personal advertisement headed `97` in *Le Figaro* (12 August 1888) with no prior published reading (`known: null` in `catalogue.json`). Word-level shift analysis recovered an exact **26-letter Caesar cipher (encipherment shift +11, decipherment shift +15 mod 26)**, mechanically decoding all 36 ciphertext letters (13 printed word/abbreviation clusters) into idiomatic 19th-century *Le Figaro* abbreviated French (`regr bavar aie confi v t b si mal l dir t emb par`).
+A single-line personal advertisement headed `97` in *Le Figaro* (12 August 1888) read before by Reinhard in part (29 Nov 2026) and by Daniel Navarro Leiva (6 Dec 2026). Word-level shift analysis recovered an exact **26-letter Caesar cipher (encipherment shift +11, decipherment shift +15 mod 26)**, mechanically decoding all 36 ciphertext letters (13 printed word/abbreviation clusters) into idiomatic 19th-century *Le Figaro* abbreviated French (`regr bavar aie confi v t b si mal l dir t emb par`).
 
 ## Transcription doubts
 - `Cprc` (word 1) - read: `regr` (*regrette*); checked: image, decode; fourth letter is clearly lowercase `c` (`= r` under Caesar +15), correcting earlier catalogue transcription `Cpre`.

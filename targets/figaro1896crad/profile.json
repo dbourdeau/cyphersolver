@@ -61,7 +61,7 @@
    "exists": "online",
    "found": "after reading",
    "used": false,
-   "where": "Didier Müller's index of the Figaro notices credits a reading of this notice to Mikael Hammarlind (mh). The contributor learned of it on 13 Dec 2026 and reports that Müller received the two solutions a day apart. Not seen by this project before the reading was reproduced."
+   "where": "Didier Müller's index of the Figaro notices credits a reading of this notice to Mikael Hammarlind (mh). The contributor learned of it on 13 Dec 2026 and reports that Müller received the two solutions a day apart. Not seen by this project before the reading was reproduced. The index row was seen here on 22 Dec 2026: the same text, credited to mh, without key or date."
   },
   "inputs": [
    "images",
@@ -78,7 +78,7 @@
    "docs/_replay.py"
   ],
   "first_date": "2026-12-12",
-  "last_date": "2026-12-13"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -153,6 +153,12 @@
    "kind": "literature search",
    "what": "Müller's index and contributor list credit this notice to Mikael Hammarlind (mh) and list the contributor (jgs) separately; the contributor reports that Müller received Hammarlind's solution a day earlier. Daniel Navarro Leiva's repository lists the notice as unsolved. No other prior reading found.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Prior art checked again: Müller's index, queried by date, prints the same reading credited to mh; Reinhard's repository has no reading; Navarro Leiva lists the notice as decrypted by mh since 21 Dec 2026 and found that the same 37 shifts read two NE notices (6 July 1894, 3 Aug 1895), which key.tsv confirms on that transcription (50 and 37 letters). The crop was compared with the transcription again: 167 letters and 12 numbers agree. Method changed to read from existing decipherment.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -163,9 +169,9 @@
   },
   "class": "read",
   "key": "recovered",
-  "method": "key recovered from ciphertext-only",
+  "method": "read from existing decipherment",
   "first_break": false,
-  "method_basis": "The contributor's routine, run here with a different French corpus and two seeds, recovers all 37 shifts from the 167 ciphertext letters with the period taken from the printed numbers and no plaintext supplied. The contributor's own account says the first reconstruction followed the printed numbers with a frequency search; the retrospective run is the one reproduced.",
+  "method_basis": "Müller's index credits the reading to Mikael Hammarlind, whose solution reached Müller a day before the contributor's (contributor's report). The contributor's solution is an independent one from the ciphertext alone: the routine, run here with a different French corpus and two seeds, recovers all 37 shifts from the 167 ciphertext letters with the period taken from the printed numbers and no plaintext supplied. The contributor's own account says the first reconstruction followed the printed numbers with a frequency search; the retrospective run is the one reproduced.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -184,7 +190,7 @@
     "role": "solution",
     "date": "2026-12-12",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/2037",
-    "note": "Found the period from the printed numbers, the 37 shifts and the reading; posted the solver and its log on 13 Dec 2026."
+    "note": "Independent solution from the ciphertext alone, a day after Hammarlind's: found the period from the printed numbers, the 37 shifts and the reading; posted the solver and its log on 13 Dec 2026."
    },
    {
     "who": "hammarlind",
@@ -202,11 +208,11 @@
     "who": "daniel-navarro-leiva",
     "role": "transcription",
     "source": "https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Jeudi%2010.9.1896%20-%2018960910-CRAD.md",
-    "note": "Published a transcription of the notice (listed as unsolved there)."
+    "note": "Published a transcription of the notice (listed as unsolved there until 21 Dec 2026)."
    }
   ],
   "key_file": "key.tsv",
-  "key_evidence": "The 37 shifts give continuous French over all 167 letters, each used four or five times, and 10 of 11 printed numbers follow the cycle without having been used to find the key.",
+  "key_evidence": "The 37 shifts give continuous French over all 167 letters, each used four or five times, and 10 of 11 printed numbers follow the cycle. The same shifts read two other notices, headed NE (Navarro Leiva, 21 Dec 2026).",
   "texts": [
    {
     "doc": "6051",

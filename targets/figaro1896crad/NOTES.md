@@ -1,6 +1,6 @@
 # CRAD in Le Figaro, 10 September 1896
 
-Status: in progress (read in full, 167 of 167 letters; the write-up page is still owed: it needs a cipher snip cut from Müller's crop and a claims review)
+Status: no write-up (read from existing decipherment; Mikael Hammarlind's reading, credited in Müller's index, reached Müller a day before Anxo's independent ciphertext-only solution; 167 of 167 letters checked)
 
 [Catalogue 6051](https://cyphersolver.com/solve/6051.html) · [Le Figaro at Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18960910) · [Didier Müller's crop](https://www.apprendre-en-ligne.net/crypto/Figaro/1896/18960910-CRAD.jpg) · [Daniel Navarro Leiva's transcription](https://github.com/Dani-Navarr0/Ciphers/blob/5b0481799d3f5b2713c0e5c915e9ca9d22126dad/Le%20Figaro%20Unsolved/Jeudi%2010.9.1896%20-%2018960910-CRAD.md) · [Issue #2037](https://github.com/dbourdeau/cyphersolver/issues/2037)
 
@@ -32,11 +32,13 @@ Reproduced in the maintainer review on 13 Dec: the posted routine, unchanged but
 
 ## Published before?
 
-Yes, a day earlier than the contributor's. Didier Müller's index credits this notice to Mikael Hammarlind (mh), whose reading is the same as this one, and lists Anxo (jgs) separately. The contributor reports that Müller received Hammarlind's solution a day before his own, and asks that the earlier credit be kept. Neither the date of Hammarlind's submission nor his key was seen here. The reading was reproduced from the crop before the index was read; it is an independent re-solution, not a first break. Daniel Navarro Leiva's repository lists the notice as unsolved. Whether Müller's Hammarlind is the GitHub contributor of the registry entry `hammarlind` is not checked.
+Yes, a day earlier than the contributor's. Didier Müller's index credits this notice to Mikael Hammarlind (mh), whose reading is the same as this one, and lists Anxo (jgs) separately. The contributor reports that Müller received Hammarlind's solution a day before the contributor's, and asks that the earlier credit be kept. On 22 Dec 2026 the index was queried by date: the row for 10 Sept 1896 prints the same French text, credited to mh, with no key and no date. The day's difference rests on the contributor's report of what Müller said. The index still listed the notice as not deciphered on 8 Dec 2026 (the catalogue vetting). Hammarlind's key was not seen. Whether Müller's Hammarlind is the GitHub contributor of the registry entry `hammarlind` is not checked. The reading was reproduced from the crop before the index was read; it is an independent re-solution, not a first break. Daniel Navarro Leiva listed the notice as unsolved until 21 Dec 2026, then as [decrypted by others](https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1878-1896%20decrypted%20by%20others/Jeudi%2010.9.1896%20-%2018960910-CRAD.md), with mh's reading and the same 37 shifts worked out from it. Reinhard's repository (last commit 29 Nov 2026) has the image and records a serious attack without a reading. The HCPortal AI register (local copy, 2,184 records) has no Figaro record.
+
+The method is therefore classed as read from existing decipherment, as for other notices read first by someone else. The recovery of the key from the ciphertext, described above, stands as the contributor's independent work.
 
 ## Transcription doubts
 
-- none: the contributor's transcription (six lines, 12 groups, 12 numbers) matched Müller's crop letter for letter in the maintainer review of 13 Dec 2026 (the crop was opened there; this intake did not reopen it), and the decode gives continuous French, so no sign is in doubt. checked: image, decode.
+- none: the contributor's transcription (six lines, 12 groups, 12 numbers) matched Müller's crop letter for letter in the maintainer review of 13 Dec 2026 (the crop was opened there) and again on 22 Dec 2026 (AI agent), and the decode gives continuous French, so no sign is in doubt. checked: image, decode.
 
 ## Remaining gaps
 
@@ -44,8 +46,8 @@ Yes, a day earlier than the contributor's. Didier Müller's index credits this n
 
 ## Escalation
 
-- [x] siblings. Other Figaro notices signed CRAD were not searched for here; the key is a cycle of 37 shifts and no sibling is known.
-- [x] known-keys and print. Müller's index and the Navarro Leiva repository were checked for a key and a reading (above).
+- [x] siblings. No other notice headed CRAD is among the file names of Müller's crops. Daniel Navarro Leiva found on 21 Dec 2026 that the same 37 shifts read two notices headed NE: [6 July 1894](https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1894-1895%20NE%20family/Vendredi%206.7.1894%20-%2018940706-NE.md) (catalogue 6115, *Un homme en chapeau de paille a couru derrière votre voiture*) and [3 August 1895](https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1894-1895%20NE%20family/Samedi%203.8.1895%20-%2018950803-NE.md) (catalogue 6179, *Les deux hommes étaient là quand êtes partie*). `key.tsv` applied here to Navarro Leiva's transcriptions gives the same letters, 50 and 37. The two crops were not opened here.
+- [x] known-keys and print. Müller's index and the repositories of Reinhard and Navarro Leiva were checked for a key and a reading (above).
 - [n/a] clear-pages, key rebuild. The whole text reads.
 
 ## Reproduction
@@ -62,4 +64,4 @@ Double brackets in the transcription mark cipher groups. Group 5 on line 2 and l
 
 The contributor used OpenAI Codex (GPT-6) for research, cryptanalysis, programming, translation and drafting, and asked that the credit read Anxo (@jgs). The review that reproduced the key and the reading was made by an AI agent for the maintainers; no human sign check is claimed. Source gallica.bnf.fr / Bibliothèque nationale de France; Didier Müller's public crop is linked only.
 
-Crop SHA-256 and a stored copy of the crop: not held in this folder. No write-up page yet: it needs a cipher snip cut from the crop and the claims review.
+Crop SHA-256 and a stored copy of the crop: not held in this folder. No write-up page: the notice was read first by someone else.

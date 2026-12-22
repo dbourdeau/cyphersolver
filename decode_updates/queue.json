@@ -1,6 +1,85 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "campana1540": {
+   "writeup": "https://cyphersolver.com/campana1540.html",
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 347, c. 597r-v",
+     "what": "Niccolò Campana, Bologna, 22 Nov 1540, to Lorenzo Pagni. Italian, mostly clear, two passages in a homophonic cipher of figures and letters (79 signs, 20 words). 19 of 20 words deciphered with the key of 341 c. 21r and its clear copy c. 22r. Suggested status Decrypted.",
+     "transcription": [
+      "targets/campana1540/transcription.txt"
+     ],
+     "reading": "targets/campana1540/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "delvezzo1539": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 337, c. 330r-v; 353, c. 337r-v",
+     "what": "Gerolamo del Vezzo, \"Barzalona\", 20 Dec 1539 and 27 Aug 1540. Italian, partly in a homophonic cipher (vowels as letters, consonants as figures) with letter-pair codes for names. In progress: 66 of 100 cipher words. Suggested status Partially decrypted.",
+     "transcription": [
+      "targets/delvezzo1539/transcription.txt"
+     ],
+     "reading": "targets/delvezzo1539/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "delvezzo1541": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. Never send or mention as available any image of DECODE R6020: by the contributor's account the DECODE team allowed research use only.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 349, c. 42r",
+     "what": "Gerolamo del Vezzo, Piacenza, 4 Feb 1541, to Niccolò Campana. Italian, mostly clear, 84 figures of a homophonic number cipher. In progress: 9 of 17 cipher words. The key agrees with the table DECODE R6020 (ASFi_SIVol3_25), so the two records should be linked. Suggested status Partially decrypted.",
+     "transcription": [
+      "targets/delvezzo1541/transcription.txt"
+     ],
+     "reading": "targets/delvezzo1541/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "lanfredini1537": {
+   "writeup": "https://cyphersolver.com/lanfredini1537.html",
+   "hold": "HOLD: contributed transcription, key and reading (Yassin En Naimi, issue #2812, CC BY 4.0). Do not send them until the contributor agrees to DECODE use; metadata corrections may go. No image may be sent.",
+   "cite": "Yassin En Naimi, issue #2812 (19-22 Dec 2026): transcription, key, reading and the match of R6000 with the letter.",
+   "records": {
+    "R6000": {
+     "decode_status": "N/A",
+     "proposed": "N/A",
+     "fields": {
+      "sender": "Giovanni Lanfredini",
+      "origin_city": "Lyon",
+      "end_year": "1537"
+     },
+     "note": "Key table 'Cifra Lanfredini Giovanni', 1537, 'Carteggio Universale Mediceo Filza N. 333'. The ciphertext is identified: Archivio di Stato di Firenze, Mediceo del Principato 333, c. 225r, Lyon, 30 July 1537 (letter finished 4 August). The table's values decipher it. It repeats shapes that occur once in that letter, so it was probably drawn up from it. Two null signs are listed under the table.",
+     "reading": null,
+     "reading_not_needed": true,
+     "sent": false
+    }
+   },
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 333, c. 225r-v (PAD 333/0464_C_225_R, 0465_C_225_V)",
+     "what": "Giovanni Lanfredini, Lyon, 30 July and 4 August 1537, to an unnamed prelate. Italian, mostly clear, with ten lines holding homophonic cipher in two-figure numbers and drawn signs (303 signs, nulls). Key: recovered from the ciphertext by the contributor; key table R6000. 59 of 62 cipher words deciphered. Suggested as a new record linked to R6000, proposed status Decrypted.",
+     "transcription": [
+      "targets/lanfredini1537/transcription.txt"
+     ],
+     "reading": "targets/lanfredini1537/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "croissy1660": {
    "writeup": "https://cyphersolver.com/croissy1660.html",
    "key": null,
@@ -149,7 +228,7 @@
    "hold": "HOLD: contributed transcriptions, key and proposed texts (fauxnatty, PR #3039) not cleared for DECODE. Do not send them until the contributor agrees."
   },
   "scherer1905": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/scherer1905.html",
    "skip": "Not on DECODE: CEHM-Carso CDLIV.2a.1905.9.44 (catalogue 10826, 10827); the catalogue vetting of 16 Dec 2026 found no record. If proposed as new records: 'Ring' to Hugo Scherer Jr., 1905, two telegrams in a private word code; 10827 read from its decode sheet of 30 Oct 1905 (CDLIV.2a.1906.8.150).",
    "consent": "Vincent Johansson (OrjanLax345) agreed on issue #2975 that the scherer1905 transcriptions go to DECODE, under the MIT License, credit OrjanLax345 / Vincent; hold removed 22 Dec 2026"
   },
@@ -18601,10 +18680,13 @@
    "writeup": "https://cyphersolver.com/kain1915.html"
   },
   "figaro1885ksv": {
-   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5918); no DECODE record to correct."
+   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5918); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcription and reading (Anxo (@jgs), issue #2052); not cleared with the contributor for DECODE. Do not send them until the contributor agrees.",
+   "writeup": "https://cyphersolver.com/figaro1885ksv.html"
   },
   "figaro1889po": {
-   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5884); no DECODE record to correct."
+   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5884); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcription and reading (Anxo (@jgs), issue #2053); not cleared with the contributor for DECODE. Do not send them until the contributor agrees."
   },
   "figaro1879lc15": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 5859, 5861, 5569, 5570, 5571, 5572, 5573, 5578, 5865); no DECODE record to correct.",
@@ -19300,7 +19382,7 @@
    "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
   },
   "ericsberg289-1674": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/ericsberg289-1674.html",
    "hold": "HOLD: contributed work (Brice Dudout, PR #2974) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
    "cite": "Brice Dudout, PR #2974 (22 Dec 2026): transcription by two AI readers, the interlinear decipherment of 1674 re-read, partial number table.",
    "new_records": [
@@ -19327,7 +19409,7 @@
    ]
   },
   "orleans1706": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/orleans1706.html",
    "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
    "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
    "new_records": [
@@ -19339,7 +19421,7 @@
    ]
   },
   "lionne1670": {
-   "writeup": null,
+   "writeup": "https://cyphersolver.com/lionne1670.html",
    "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
    "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
    "new_records": [
@@ -19648,6 +19730,7 @@
    "skip": "No DECODE record cited in the notes for SNA Bratislava MZV box 40, 28041 (DECODE not searched in the review); the unread 188-letter transcription and the System K sibling table are in targets/tuka1941/ (impossiblebearclaw, PR #3004). HOLD: a new DECODE record from this contributed transcription needs the contributor's agreement first."
   },
   "texeira1670": {
+   "writeup": "https://cyphersolver.com/texeira1670.html",
    "skip": "DECODE not searched for Riksarkivet K 419, R0003795 image 291 (NOTES.md); transcription, key and reading are in targets/texeira1670/ (Viktor Kvant, issue #1314, PR #2620). HOLD: a new DECODE record from this contributed transcription needs the contributor's agreement first."
   },
   "sperling1679": {
@@ -19670,17 +19753,34 @@
   },
   "targets/crommon1672": {
    "skip": "No DECODE record for NA 1.01.02 inv. 11670 scan 0569 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/crommon1672.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3045) needs the contributor's agreement first."
-  }
- },
- "rauchhaupt1580": {
-  "skip": "Not a DECODE target: catalogue 4590 came from the Saxon State Archives (Dresden) and its vetting of 7 Dec 2026 found no DECODE record; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
- },
- "delagardie1632": {
-  "skip": "Not a DECODE target: catalogue 2567 came from the Riksarkivet paging sweep of 13 Nov 2026, which found no DECODE record for this letter; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
- },
- "eraso1552": {
-  "writeup": "https://cyphersolver.com/eraso1552.html",
-  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there.",
+  },
+  "rauchhaupt1580": {
+   "skip": "Not a DECODE target: catalogue 4590 came from the Saxon State Archives (Dresden) and its vetting of 7 Dec 2026 found no DECODE record; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
+  },
+  "delagardie1632": {
+   "skip": "Not a DECODE target: catalogue 2567 came from the Riksarkivet paging sweep of 13 Nov 2026, which found no DECODE record for this letter; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
+  },
+  "eraso1552": {
+   "writeup": "https://cyphersolver.com/eraso1552.html",
+   "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there."
+  },
+  "paets1674-oct24": {
+   "writeup": "https://cyphersolver.com/paets1674-oct24.html",
+   "skip": "Not a DECODE target: catalogue 4337 (Nationaal Archief 3.01.18 inv. 385, scans 0124R-0128R) has no DECODE record (PRIOR_ART.md of the sibling letters: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record to correct. The corrected result is 350 of 351 cipher words read with tables A, B, C and E (indicator 4) and all 14 codes, 336 = Paus; the transcription, key and reading are in the target folder if DECODE wants them, and are minimumnz's contribution (PR #1490), so ask before sending them."
+  },
+  "paets1673-1674": {
+   "writeup": "https://cyphersolver.com/paets1673-1674.html",
+   "skip": "Not a DECODE target: catalogue 4334, 4335 and 4338 (Nationaal Archief 3.01.18 inv. 385) have no DECODE record (PRIOR_ART.md: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record whose status or metadata this work could correct. The transcriptions, decryptions and key are in the target folder if DECODE wants them; they are Craig Vander Galien's contribution (PR #1972), so ask him before sending them."
+  },
+  "lematin1895m": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) and five earlier printings in the same key (issue #2576) from the BnF collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
+  "lematin1895l13": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
+  "lematin1897jules": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9661-9662) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
   "mauborgne1919": {
    "key": {
     "none": "no key tape or depth located: a single 5-unit AT&T/Vernam printing-telegraph stream (867 symbols); see targets/mauborgne1919/NOTES.md"
@@ -19760,15 +19860,7 @@
      "sent": false
     }
    ]
-  }
- },
- "paets1674-oct24": {
-  "writeup": "https://cyphersolver.com/paets1674-oct24.html",
-  "skip": "Not a DECODE target: catalogue 4337 (Nationaal Archief 3.01.18 inv. 385, scans 0124R-0128R) has no DECODE record (PRIOR_ART.md of the sibling letters: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record to correct. The corrected result is 350 of 351 cipher words read with tables A, B, C and E (indicator 4) and all 14 codes, 336 = Paus; the transcription, key and reading are in the target folder if DECODE wants them, and are minimumnz's contribution (PR #1490), so ask before sending them."
- },
- "paets1673-1674": {
-  "writeup": "https://cyphersolver.com/paets1673-1674.html",
-  "skip": "Not a DECODE target: catalogue 4334, 4335 and 4338 (Nationaal Archief 3.01.18 inv. 385) have no DECODE record (PRIOR_ART.md: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record whose status or metadata this work could correct. The transcriptions, decryptions and key are in the target folder if DECODE wants them; they are Craig Vander Galien's contribution (PR #1972), so ask him before sending them.",
+  },
   "bensberg1908": {
    "skip": "Not a DECODE record: HCPortal 919 (Tobias Schrödel collection). The public DECODE index matched postcard_026 by filename only and the restricted transcriptions were unavailable, so there is no record to correct. The HCPortal entry should be told of the extended reading."
   },
@@ -19807,7 +19899,8 @@
    "skip": "Not a DECODE record: Le Figaro notices from Muller's archive and the catalogue (items 6005 and 6006); no DECODE record to correct."
   },
   "figaro1896crad": {
-   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 6051); no DECODE record to correct."
+   "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 6051); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcription and reading (Anxo (@jgs), issue #2037); not cleared with the contributor for DECODE. Do not send them until the contributor agrees."
   },
   "figaro1876jean": {
    "skip": "Not a DECODE record: Le Figaro notice from Müller's archive and the catalogue (item 5615); no DECODE record to correct."
@@ -19830,14 +19923,5 @@
   "ambrosiana118": {
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
   }
- },
- "lematin1895m": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) and five earlier printings in the same key (issue #2576) from the BnF collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
- },
- "lematin1895l13": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
- },
- "lematin1897jules": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9661-9662) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
  }
 }

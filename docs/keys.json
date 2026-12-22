@@ -1,6 +1,79 @@
 {
  "keys": [
   {
+   "id": "k-kvant-texeira1670",
+   "label": "Two-digit letter table of a Swedish letter to Rome, 1670 (25 numbers)",
+   "kind": "scholar's key",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1670,
+   "found": 2026,
+   "note": "One two-digit number with an odd second digit for each letter; recovered from the ciphertext alone. Numbers 49 and 25 occur once each, in one word, and are not fixed. targets/texeira1670/key.tsv; Zenodo 10.5281/zenodo.24869570."
+  },
+  {
+   "id": "k-scherer1905",
+   "label": "Private word code of Hugo Scherer Junior y Cia., 1905 (42 code words)",
+   "kind": "rebuilt here",
+   "by": "Vincent Johansson",
+   "year": 1905,
+   "note": "Dictionary words of several languages for words, phrases, names and sums; 42 values taken from the typed decode sheets of 30 October and 27 November 1905 (CEHM-Carso CDLIV.2a.1906.8.150 and 149). targets/scherer1905/key.tsv."
+  },
+  {
+   "id": "k-campana1540",
+   "label": "Niccolò Campana's cipher, 1539-1540",
+   "kind": "rebuilt here",
+   "by": "Yassin En Naimi (with AI agents)",
+   "year": 1540,
+   "note": "Homophonic, figures and letters; che = 6 joined to q. From ASF Mediceo del Principato 341 c. 21r against its clear copy of the time c. 22r, and the glossed 351 c. 201v. targets/campana1540/key.tsv."
+  },
+  {
+   "id": "k-lionne1670",
+   "label": "Hugues de Lionne, 1670: numbers for letters, syllables and words, proposed partial table, not validated",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1670,
+   "note": "Hand alignment of the numbers with the clear text of the time (key_hand.tsv): 80 of 83 numbers with a value, 38 of the 83 seen once. Not validated: the automatic line-by-line test did not reach its criterion, and the hand table has no held-out test. targets/lionne1670."
+  },
+  {
+   "id": "k-orleans1706",
+   "label": "Philippe d'Orléans, 1706: numbers for letters, syllables and words, proposed partial table, not validated",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1706,
+   "note": "Hand alignment of the numbers with the clear text of the time (key_hand.tsv): 215 of 230 places with a value. Not validated: the automatic test missed its first criterion and reached a lower one declared before the run, and the hand table has no held-out test. targets/orleans1706."
+  },
+  {
+   "id": "k-ericsberg1674",
+   "label": "Karl XI to Bengt Oxenstierna, 1674: homophonic numbers with word codes, partial table from the decipherment of the time",
+   "kind": "rebuilt here",
+   "by": "Brice Dudout, with AI agents",
+   "year": 1674,
+   "note": "Version 2 (key.tsv, 151 numbers) predicted the held-out glosses of 2 Dec 1674 at 0.649 and 0.667 against at most 0.273 for controls. Version 3 (key_v3_from_corrected_glosses.tsv, 219 values and 35 nulls), set from all four letters, is not tested. targets/ericsberg289-1674."
+  },
+  {
+   "id": "k-lanfredini1537",
+   "label": "Lanfredini's cipher, Lyon 1537 (numbers and drawn signs)",
+   "kind": "rebuilt here",
+   "by": "Yassin En Naimi (with Gemini, Claude and Codex)",
+   "year": 1537,
+   "note": "Homophonic: 21 to 91 in tens = a b d e g h l m; 92 83 74 65 56 = a e i o u; drawn signs for the rest. Recovered from the ciphertext alone, two signs corrected from DECODE R6000. targets/lanfredini1537/key.tsv."
+  },
+  {
+   "id": "k-decode-r6000",
+   "label": "Cifra Lanfredini Giovanni, 1537 (DECODE R6000)",
+   "kind": "DECODE key record",
+   "by": "Volume of cipher alphabets, Archivio di Stato di Firenze; dated 1865 by Yassin En Naimi",
+   "year": 1537,
+   "note": "Key table with a reference to filza 333. Probably drawn up from the letter itself by an earlier reader."
+  },
+  {
+   "id": "k-figaro1885-ksv",
+   "label": "KSV notice, Le Figaro 16 July 1885: letter 4 left out, pairs swapped, shifts 1 and 2 in blocks of ten (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "Anxo (@jgs), with OpenAI Codex",
+   "year": 1885,
+   "note": "Recovered from the 50 letters of the notice alone; no second notice is known to use it. targets/figaro1885ksv/key.tsv."
+  },
+  {
    "id": "k-crommon1672",
    "label": "Shifted number alphabet of the States' deputies at Maastricht, June 1672",
    "kind": "rebuilt here",
@@ -9302,6 +9375,60 @@
  ],
  "links": [
   {
+   "key": "k-kvant-texeira1670",
+   "target": "texeira1670",
+   "how": "rebuilt from",
+   "note": "Recovered from this letter alone; 176 of 184 cipher words."
+  },
+  {
+   "key": "k-scherer1905",
+   "target": "scherer1905",
+   "how": "rebuilt from",
+   "note": "Values taken from the decode sheets of the time: 14 of 14 code words of the Paris telegram, 6 of 15 of the Marienbad one."
+  },
+  {
+   "key": "k-campana1540",
+   "target": "campana1540",
+   "how": "read unchanged",
+   "note": "Key of the letter of 14 November 1539 applied unchanged; 19 of 20 cipher words."
+  },
+  {
+   "key": "k-lionne1670",
+   "target": "lionne1670",
+   "how": "rebuilt from",
+   "note": "Fitted to the clear text of the time, from which the letter is read. Not validated."
+  },
+  {
+   "key": "k-orleans1706",
+   "target": "orleans1706",
+   "how": "rebuilt from",
+   "note": "Fitted to the clear text of the time, from which the letter is read. Not validated."
+  },
+  {
+   "key": "k-ericsberg1674",
+   "target": "ericsberg289-1674",
+   "how": "rebuilt from",
+   "note": "Rebuilt from the interlinear decipherment of 1674, from which the text is read; the table adds no word to it."
+  },
+  {
+   "key": "k-lanfredini1537",
+   "target": "lanfredini1537",
+   "how": "rebuilt from",
+   "note": "Recovered from this letter alone; 59 of 62 cipher words"
+  },
+  {
+   "key": "k-decode-r6000",
+   "target": "lanfredini1537",
+   "how": "partial",
+   "note": "Found after the key was filed: corrected the barred 8 (e) and the plain b (t), and has 83 = e and 56 = u"
+  },
+  {
+   "key": "k-figaro1885-ksv",
+   "target": "figaro1885ksv",
+   "how": "rebuilt from",
+   "note": "49 of 50 letters, 11 of 11 words"
+  },
+  {
    "key": "k-crommon1672",
    "target": "crommon1672",
    "how": "rebuilt from",
@@ -15569,6 +15696,34 @@
  "source_links": [
   {
    "source": "s-cyphersolver",
+   "key": "k-scherer1905"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-campana1540"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lionne1670"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-orleans1706"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ericsberg1674"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-lanfredini1537"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-figaro1885-ksv"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-crommon1672"
   },
   {
@@ -18498,6 +18653,11 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-ascheberg1677",
+   "target": "ericsberg289-1674",
+   "note": "Compared with version 1 of the 1674 table: of 27 numbers with a letter in both, one has the same letter."
+  },
   {
    "key": "k-kopp1920",
    "target": "moscow1920no356",
