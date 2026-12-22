@@ -51,3 +51,13 @@ Crop SHA-256
 ## Related notices
 
 [Other print checks](comparisons/README.md) use related tables. They are excluded from the reading claim and word totals.
+
+## Additional sibling notices (`comparisons/{6158,6159,6160}/`)
+
+Three further September 1894 `25.` notices sharing the same 25-letter alternating `(-2, -3)` shift are archived under `comparisons/` (crops not redistributed; URLs and SHA-256 hashes in each `sources.tsv`):
+
+| Cat. | Date | Didier Müller crop (SHA-256) | Control (0/5,000) | Reading |
+|---|---|---|---|---|
+| `#6158` | 1894-09-09 | `18940909-25.jpg` (`d2574a420b31632f…`) | z = 6.28 | *Af[faire] {Flachat}, bien finie ; t'aime, mille baisers.* (smudge touching `v` in `hocfjdv`) |
+| `#6159` | 1894-09-11 | `18940911-25.jpg` (`c7ab00fd9602677e…`) | z = 5.67 | *Tous bien, vous [donne] baisers que [j'envoie].* |
+| `#6160` | 1894-09-16 | `18940916-25.jpg` (`2fd62efe883a62f9…`) | z = 7.89 | *Es-tu vraiment sage ? Tous bien, enfants [superbes] ; je t'aime et [t'envoie] baisers.* (continuous phase across line break) |
