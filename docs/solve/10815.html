@@ -90,19 +90,22 @@ THE CIPHER
     - Colmex record: https://repositorio.colmex.mx/concern/archival_documents/pv63g413r?locale=es
 
 WHAT IS KNOWN
-  Status: Hyphenated two-digit numbers interrupt Spanish clauses, beginning 29-10-13-30-10 after Varios. Page 2 resumes with 32-16-17-16-14. A correction is overtyped. No interlinear or accompanying decipherment seen.
+  Known so far (checked 22 Dec 2026): Key recovered (period-7 additive, DAMASCO); 112 of 119 cipher words, 94.1%; targets/damasco1917, PR #2602 Brice Dudout; second AI transcription by Ben Hammersley agrees, issue #3047.
+  Still open: One word, "a dalli" (a name or place?); three restored letters (oficial, reaccionario, voto) and three probable words (solicitado, injusto, escrúpulo), which need the original sheet; who signed, and who "Joaquín" is.
+  History and prior art: Hyphenated two-digit numbers interrupt Spanish clauses, beginning 29-10-13-30-10 after Varios. Page 2 resumes with 32-16-17-16-14. A correction is overtyped. No interlinear or accompanying decipherment seen.
   Outcome so far: not yet attempted by the project
   Check first: The heading names Damasco. No Damasco table or reading located in the file or target notes. No key tested. Look for the postal confirmation promised on p. 2.
   Class B: part of a key or a known cipher family of the same office is in print or on DECODE.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/damasco1917/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/damasco1917/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/damasco1917/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -142,7 +145,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/damasco1917/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+10815&amp;target=catalogue+10815
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -158,12 +161,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> Hyphenated two-digit numbers interrupt Spanish clauses, beginning 29-10-13-30-10 after Varios. Page 2 resumes with 32-16-17-16-14. A correction is overtyped. No interlinear or accompanying decipherment seen. (https://repositorio.colmex.mx/downloads/tt44ps16j?locale=es; checked 2026-12-16 by Codex) <a href="https://repositorio.colmex.mx/downloads/tt44ps16j?locale=es" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 22 Dec 2026</span> Key recovered (period-7 additive, DAMASCO); 112 of 119 cipher words, 94.1%; targets/damasco1917, PR #2602 Brice Dudout; second AI transcription by Ben Hammersley agrees, issue #3047.</p><p class="ko"><i class="o">open</i> One word, "a dalli" (a name or place?); three restored letters (oficial, reaccionario, voto) and three probable words (solicitado, injusto, escrúpulo), which need the original sheet; who signed, and who "Joaquín" is.</p>
 
-
-<p><b>Status and prior art.</b> Hyphenated two-digit numbers interrupt Spanish clauses, beginning 29-10-13-30-10 after Varios. Page 2 resumes with 32-16-17-16-14. A correction is overtyped. No interlinear or accompanying decipherment seen.</p>
+<p><b>History and prior art.</b> Hyphenated two-digit numbers interrupt Spanish clauses, beginning 29-10-13-30-10 after Varios. Page 2 resumes with 32-16-17-16-14. A correction is overtyped. No interlinear or accompanying decipherment seen.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> The heading names Damasco. No Damasco table or reading located in the file or target notes. No key tested. Look for the postal confirmation promised on p. 2.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/damasco1917/NOTES.md" rel="noopener">targets/damasco1917/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/damasco1917" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -186,7 +189,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=bea2b522"></script>
+<script src="catalogue-data.js?v=0d7c05ff"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
