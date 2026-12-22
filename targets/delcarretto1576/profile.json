@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF (uuid ca09c927-df47-423e-adbb-dc4fdac1a851; images not reproduced, no licence stated)",
     "image_quality": "good",
-    "notes": "One pass, shapes read before any value was known, frozen before any key work; not blind-checked by a second reader. 25 words depart from the key by one sign, many probably transcription slips."
+    "notes": "First pass 4 Nov 2026, frozen before any key work. Second reading 22 Dec 2026 by two blind AI readers; a sign was changed only where both gave the same other shape (second_reading_2212/)."
    }
   }
  ],
@@ -119,8 +119,30 @@
    "what": "Decrypt audit: key.tsv re-applied to transcription.txt and compared with reading.md. The 33 of 150 departing words were artefacts of the audit script (it applied the key sign by sign to the groups oPo/oP/oPo./oP., which key.tsv names 1, 2, 3; and it took the line labels for signs). With the documented tokenisation decryption.txt is reproduced word for word, the 149 certain words have the key's letters and the 33 others are all marked; no unmarked emendation. key_groups.tsv added (same values, groups written as in the transcription) and listed in outcome.key_file; after: 9 of 158, all at line labels; 0 of 148 with labels removed.",
    "result": "worked"
   },
-  {"date": "2026-11-18", "kind": "verification", "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 149 of 182 (0.819); class read -> read in part.", "result": "partial"},
-  {"date": "2026-12-14", "kind": "verification", "what": "Independent AI blind transcription and decode of L01-L11 from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2421): agrees in sense with reading.md; a longest-match replay of key_groups.tsv on transcription.txt gives the letters of decryption.txt on 16/16 lines (checked here, punctuation signs aside). The claim that nine probable words (meglio, far, nostro, apporti, difficulta, debito, per, procura, havranno) are read key-correct on the ink is not applied: no sign-level list, scan not opened here; counts unchanged. No person checked the scans.", "result": "partial", "technique": ["other"]}
+  {
+   "date": "2026-11-18",
+   "kind": "verification",
+   "what": "Read share recounted over cipher words only, sure words only (README rule of PR #728), from the reading's own count: 149 of 182 (0.819); class read -> read in part.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "verification",
+   "what": "Independent AI blind transcription and decode of L01-L11 from the Estense IIIF scan (minimumnz with Gemini 4 Neon, issue 2421): agrees in sense with reading.md; a longest-match replay of key_groups.tsv on transcription.txt gives the letters of decryption.txt on 16/16 lines (checked here, punctuation signs aside). The claim that nine probable words (meglio, far, nostro, apporti, difficulta, debito, per, procura, havranno) are read key-correct on the ink is not applied: no sign-level list, scan not opened here; counts unchanged. No person checked the scans.",
+   "result": "partial",
+   "technique": [
+    "other"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second reading of L01-L11 by two AI readers (Claude Opus 5.6, for Brice Dudout), rule hashed before the readers were started, key unchanged: 19 holes became certain, 3 certain words became holes, 149 -> 165 of 182. Control on already certain words: 95.4% for each reader (bar 95%). Eight of the nine words named in issue 2421 (minimumnz) confirmed; nostro stays probable.",
+   "result": "worked"
+  }
  ],
  "outcome": {
   "class": "read in part",
@@ -131,9 +153,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.819,
+  "fraction_read": 0.907,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (18 Nov 2026): 149 of 182 cipher words certain (block L01-L11 174, margin M1-M5 8; the reading's own count); 25 probable (one sign departing from the key, settled by the sense), 2 restored, 6 unresolved are holes. Before: 0.956 (certain + probable).",
+  "fraction_read_source": "Cipher words only, sure words only (22 Dec 2026, after the blind second reading, second_reading_2212/): 165 of 182 cipher words certain; 10 probable, 1 restored, 6 unresolved are holes. Before: 0.819 (149 of 182).",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -159,7 +181,13 @@
     "note": "catalogue entry 2164 (Estense sweep, Nov 2026)",
     "date": "2026-11-04"
    },
-   {"who": "minimumnz", "role": "verification", "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of L01-L11 from the Estense IIIF scan; the key replay reproduces the letters of decryption.txt on 16/16 lines. States that nine probable words are read correctly on the ink (unconfirmed: no sign-level list yet). No person checked the scans.", "date": "2026-12-14", "source": "https://github.com/dbourdeau/cyphersolver/issues/2421"}
+   {
+    "who": "minimumnz",
+    "role": "verification",
+    "note": "With Gemini 4 Neon (Medium), an AI: blind transcription and decode of L01-L11 from the Estense IIIF scan; the key replay reproduces the letters of decryption.txt on 16/16 lines. States that nine probable words are read correctly on the ink (unconfirmed: no sign-level list yet). No person checked the scans.",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/2421"
+   }
   ],
   "gaps": [
    {
@@ -168,9 +196,9 @@
     "detail": "the left edge of c. 10r is torn; only the line ends survive"
    },
    {
-    "item": "25 probable words departing from the key by one sign",
+    "item": "10 probable words and 1 restored (Spinula, sua, maniera, che, poi, nostro, dalli, ministri, giudi[ce], manca[to], però)",
     "blocker": "illegible",
-    "detail": "a blind second reading of the doubtful signs on the full-resolution tiles would tell our slips from the encipherer's"
+    "detail": "left after the blind second reading of 22 Dec 2026: letters changed against the published reading, the two readers disagree, or the word is cut at the edge"
    }
   ],
   "texts": [
@@ -183,15 +211,15 @@
     "translation": "translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.819,
+    "read_share": 0.907,
     "summary": "Beccaria has said that no one could carry out His Majesty's orders better than Count Espinula (Spinola); the marquis has not failed and will not fail to make the truth known, for his agents' honour and His Majesty's service, although it is awkward that the man was approved and sent to His Majesty as trustworthy; let the agents do their duty on their side, for the man is better known to His Majesty and his ministers than is believed, and neither he nor the one behind him will reach his aim.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-11-06",
-     "note": "Read as sentences 4-6 Nov 2026 by AI agents only; no human reading. The block construes as Italian sentences throughout (172 of 174 words certain or probable), but 25 probable words rest on a one-sign departure and the transcription is a single pass, so grade B rather than A."
+     "note": "Read as sentences 4-6 Nov 2026 by AI agents only; no human reading. The block construes as Italian sentences throughout (172 of 174 words certain or probable), but 25 probable words rest on a one-sign departure and the transcription is a single pass, so grade B rather than A. Counts of that date; since 22 Dec 2026 165 words are certain and the signs have had a blind second reading (AI)."
     },
-    "note": "18 Nov 2026, cipher words only, sure words only: 149 of 182 cipher words certain (81.9%); 25 probable, 2 restored and 6 unresolved (torn margin) are holes. Before 0.956, probable counted as read."
+    "note": "22 Dec 2026, cipher words only, sure words only: 165 of 182 (90.7%) after a blind second reading; 149 of 182 (81.9%) before."
    }
   ],
   "key_file": [
