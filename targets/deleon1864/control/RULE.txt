@@ -1,0 +1,6 @@
+Written before running. Question: do the 17 values fixed by T. C. De Leon's translation of No. 13 fit the words of No. 14 that are not in that item?
+Text: the 21 cipher words of No. 14 after the repeated item, cut to runs of signs that all have one of the 17 values (a run is broken by h, u, w, v or a lost sign); word edges count as a letter.
+Measure 1 (main): mean log10 probability of letter pairs, word edges included. Pair frequencies from the text of ORN II.3 (letters only, lower case, add-one smoothing). That volume does not print the passage.
+Measure 2: letters standing in exact dictionary words of 4 letters or more (/usr/share/dict/words, lower-case entries), words made only of the 17 signs.
+Comparison: the same 17 letters dealt out to the 17 signs at random, 100,000 times, seed 1864. Report the real score, the best and the mean of the random keys, and how many reach the real score, whatever comes out.
+2026-12-22T04:40:49Z
