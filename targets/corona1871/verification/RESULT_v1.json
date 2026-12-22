@@ -1,0 +1,51 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v1.json",
+ "name": "corona1871 T3 (9288/p-22, 31 January 1872, f. 18)",
+ "measured_at": "2026-12-22T14:16:31Z",
+ "manifest": "MANIFEST_v1.sha256",
+ "manifest_sha256": "91fa6ecab171c6f4cdf27e04dbfafc852a39f1f1f77839af32c8490e8ac8a989",
+ "frozen_files": {
+  "PROTOCOL_v1.json": "b3dcc3b6b1de9d35332f9ee75fa8e28e0316336b2b68725c828ef139357fcca5",
+  "key_v1.tsv": "ca29d7159393008c1bb65df9bc0417528710513c7f7f67f86ed8e70c1987a542",
+  "holdout_v1.txt": "3a2d4e20d739a6cba9ae0a67be1422f54cf4acc5403fe9bd74f3e792df3cf7f7",
+  "lexicon_es_v1.txt": "669fd25b7ba42abfd863e0c424f935c6e6ddd7d4d86ea07cca90ca0c11f8dd5a"
+ },
+ "git": {
+  "manifest_commit": "cf6e09dac40f88989f79c5227403c029f171e91a",
+  "manifest_commit_on_remote": [
+   "fork/corona1871"
+  ],
+  "issue_comment": null,
+  "rfc3161": null,
+  "head_at_measure": "cf6e09dac40f88989f79c5227403c029f171e91a"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.15.2",
+ "metric": "lex",
+ "groups": 76,
+ "coverage": 0.8947,
+ "score": 0.5972,
+ "controls": {
+  "n": 200,
+  "seed": 18720131,
+  "best": 0.338,
+  "p95": 0.2368,
+  "mean": 0.1155,
+  "sd": 0.0709,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 6.8,
+ "criterion": {
+  "threshold": 0.5,
+  "margin": 0.25,
+  "bar": 0.588
+ },
+ "verdict": "VALIDATED"
+}
