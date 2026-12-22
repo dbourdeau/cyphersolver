@@ -122,3 +122,7 @@ Web searches found no study of this cipher and no key. Not checked: the Service 
 ## Tools
 
 Model agents (Claude, Anthropic) for the transcriptions, the alignment and the write-up; a person obtained the images and chose the target. No model API calls from the scripts: they are Python standard library only.
+
+## Maintainer's note, 22 Dec 2026: who the letter may be addressed to
+
+Added while the page was written; for Brice Dudout to check. Vault and Pelet, *Mémoires militaires relatifs à la succession d'Espagne sous Louis XIV*, vol. VI (1845; archive.org bub_gb_aUPpJrix4s8C, read in the machine-made text only), pp. 341-343, prints Louis XIV's letter to the prince de Vaudémont of 26 October 1706. On pp. 340-341 the King sends the Duke of Orléans a copy, and p. 343 says the Duke had the King's letter on the 30th, the date of this one. That fits "il vous a informé ... par sa lettre" and the "26" that opens the next line. So Vaudémont is the likely addressee; this is an inference (the comte de Médavy also commanded in Lombardy). This letter itself was not found in the volume. The French and English versions in this folder were made by AI models and have not been reviewed by a person.

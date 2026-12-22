@@ -94,3 +94,7 @@ Web searches found no edition, reading or key of this letter. Not checked: the p
 ## Tools
 
 Model agents (Claude, Anthropic) for the transcriptions, the alignment and the write-up; a person obtained the images and chose the target. The scripts use the Python standard library only.
+
+## Maintainer's note, 22 Dec 2026: the printed letters
+
+Added while the page was written. *Lettres inédites de Hugues de Lionne*, ed. Ulysse Chevalier (Valence, 1879; archive.org lettresindites00lion and a second copy, searched in the machine-made text): no letter of 21 February 1670 and no mention of Fantoni. The French and English versions in this folder were made by AI models and have not been reviewed by a person.
