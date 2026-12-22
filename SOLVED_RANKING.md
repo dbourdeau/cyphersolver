@@ -1338,3 +1338,7 @@ The Devil's Handwriting: Ludovico Spoletano's conjuration and the demon Amon's "
 ## Smallwood 1777: catalogue classification correction (26 October 2026)
 
 William Smallwood → George Washington, Chester County, 19 Sept 1777 (ALS privately owned; Sprague transcript, LoC GW Papers; PGW RW 11:272; catalogue 486) was removed from the open cipher group. Five words were erased on the original and replaced by *, §, §§, †, §; § fills both a number and a route, so the marks are blanks over lost words. **Not a cipher; no cryptanalytic solution, difficulty score or solve credit.** [Write-up](https://cyphersolver.com/smallwood1777.html) · [Evidence](targets/smallwood1777/NOTES.md).
+
+## Wissbier's strokes and circles: a puzzle row, not a cipher (22 December 2026)
+
+One line of strokes and circles, Johannes Wissbier's miscellany (Ulm, about 1405), Universitätsbibliothek Augsburg, Cod. III.1.4° 1, f. 1*r. **Not a cipher; no cryptanalytic solution, difficulty score or solve credit.** The 15 strokes and 15 circles are the solution of the Josephus problem for thirty men counted off by tens; a random row has about one chance in 524,000 of fitting any step from 2 to 100. The word after the row is doubtful, and two works on the manuscript (Netzer 1981, Burmeister 1983) were not seen. Where the AI did the work: transcription, second blind reading, identification and the control. [`targets/wissbier1405/`](targets/wissbier1405/) · [write-up](https://cyphersolver.com/wissbier1405.html)

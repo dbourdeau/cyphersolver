@@ -116938,7 +116938,7 @@
    "importance": 2,
    "solvability": 2,
    "difficulty": 4,
-   "folio_note": "Bischoff describes a cipher among later astronomical annotations at the end of the manuscript. He gives a tentative partial reading, including a possible date, and mentions an image of the second line only.",
+   "folio_note": "Bischoff describes a cipher among later astronomical annotations at the end of the manuscript. He gives a tentative partial reading, including a possible date, and reproduces the second line only (table, p. 25).",
    "why": "The date and astronomical context provide a way to check a reading of the remaining signs.",
    "status": "Only a tentative, partial reading is published. The remaining text is open and requires the complete manuscript image.",
    "verify": "Obtain the full annotation from Morbio 15 and compare it with the second-line illustration and tentative reading in Bischoff no. 74.",
@@ -116975,7 +116975,7 @@
      "decode": "The local DECODE metadata search for Morbio 15 and the Göttingen holding yielded no match for this entry.",
      "tomokiyo": "No Morbio 15 target in the local Cryptiana index or results for the exact shelfmark and Cryptiana.",
      "lasry": "The local Lasry index yields no match for the Morbio shelfmark or corresponding astronomical note.",
-     "edition": "Bischoff no. 74 prints a partial, uncertain reading and mentions a plate of the second line only. The readily available MGH offprint lacks that plate.",
+     "edition": "Bischoff no. 74 prints a partial, uncertain reading and mentions a plate of the second line only. The MGH PDF does include it: line 2 is at the bottom right of the table on p. 25 (PDF page 13), ten signs with the pattern 1231234 456 (corrected 22 Dec 2026).",
      "literature": "The modern collection catalogue and the inventory of Hoffmann’s working notes corroborate the collection and shelfmark context. No later transcription or sustained reading of the note was found."
     },
     "key_check": "No alphabet or key tied to Morbio 15 was located. The published fragments of the reading are possible cribs once the whole note can be inspected.",
@@ -561963,6 +561963,62 @@
    "hunt_lane": "velikie",
    "repository": "spbii-ran",
    "repository_fixed": true
+  },
+  {
+   "id": 11952,
+   "counted": true,
+   "source": "Six medieval leads checked 22 Dec 2026 (research/sweep_2026-12-22_medieval_six)",
+   "seen": "catalogue",
+   "needs_archive_scan": "yes",
+   "prior_art": "open as far as checked (22 Dec 2026): known.py, Tomokiyo index and GL.htm (fetched 22 Dec 2026): no hit",
+   "cls": "C",
+   "importance": 2,
+   "solvability": 4,
+   "difficulty": 2,
+   "period": "unknown",
+   "correspondents": "none",
+   "title": "Italian medical recipes, partly in cipher (OeNB Cod. 3285, ff. 78v-81v)",
+   "year": 1634,
+   "date": "15th-17th century; probably after 1634",
+   "region": "Central Europe",
+   "place": "Vienna (repository)",
+   "language": "Italian",
+   "shelfmark": "OeNB, Sammlung von Handschriften und alten Drucken, Cod. 3285 (olim Rec. 1353), ff. 78v-81v",
+   "folio_note": "Paper, 81 leaves, 160 x 100 mm. Tabulae codicum II p. 253, item 5: '78b-81b. Formulæ medicinales, italicæ, partim cryptographice'. The item before it is a relation of the death of Wallenstein (1634).",
+   "status": "Not online. Catalogue: recipes partly in cipher; no key or decipherment noted.",
+   "why": "Clear Italian stands beside the cipher in short recipes, which gives strong cribs.",
+   "verify": "Wait for a digital copy; then date the hand and transcribe the cipher words with their clear context.",
+   "score_note": "Scored from the catalogue record only; the year is the earliest likely date, inferred from the item before",
+   "links": [
+    {
+     "label": "OeNB catalogue record AC13959812 (search)",
+     "href": "https://search.onb.ac.at/primo-explore/search?query=any,contains,AC13959812&tab=onb_hanna&search_scope=ONB_hanna&vid=ONB&lang=de_DE"
+    }
+   ],
+   "ark": "",
+   "access": "archive",
+   "scored": "vetted",
+   "vetting": {
+    "date": "2026-12-22",
+    "by": "claude session 22 Dec 2026 (Claude Opus 5.6), sweep_2026-12-22_medieval_six",
+    "seen": {
+     "kind": "not online",
+     "where": "ÖNB record AC13959812 (Primo and Alma SRU, 22 Dec 2026): no digital copy; Tabulae codicum II (1868), p. 253.",
+     "extent": "Up to four leaves, ff. 78v-81v (81 leaves, 160 x 100 mm); how much is in cipher is not stated.",
+     "cipher": "Catalogue text: '78b-81b. Formulæ medicinales, italicæ, partim cryptographice'. No key or decipherment is noted."
+    },
+    "prior_art": {
+     "decode": "known.py on the shelfmark and names, 22 Dec 2026 (local DECODE dumps, which are partial): not on DECODE as far as they go.",
+     "tomokiyo": "Tomokiyo's Cryptiana index (code/crypto.htm, fetched 22 Dec 2026): nothing on this item.",
+     "lasry": "Lasry's GL.htm list (fetched 22 Dec 2026, 184,922 bytes): nothing on this item.",
+     "edition": "No edition found; Tabulae codicum and the ÖNB record cite none.",
+     "literature": "Web search 22 Dec 2026 on the shelfmark and the recipes: nothing beyond the catalogue."
+    },
+    "key_check": "No key held or noted; not tested (not online).",
+    "duplicates": "known.py 'Cod. 3285' and 'Forteza' (22 Dec 2026): no hit.",
+    "verdict": "open"
+   },
+   "repository": "onb"
   }
  ]
 }
