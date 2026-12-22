@@ -26,7 +26,7 @@
    },
    "length": {
     "tokens": 53,
-    "distinct": 44,
+    "distinct": 42,
     "unit": "symbols",
     "measured": true,
     "file": "ciphertext.txt"
@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "PARES image 075",
     "image_quality": "poor",
-    "notes": "One pass, Claude Opus, 3 Dec 2026; ink of the verso shows through; not blind (glosses of images 125 and 133-134 seen); no second pass. Maintainer review 9 Dec 2026: line 3 ae corrected to ac and 43? confirmed as 43 on the PARES image."
+    "notes": "One pass, Claude Opus, 3 Dec 2026; ink of the verso shows through; not blind (glosses of images 125 and 133-134 seen); no second pass. Maintainer review 9 Dec 2026: line 3 ae corrected to ac and 43? confirmed as 43 on the PARES image. Second look 22 Dec 2026 on enlarged crops, with a second AI transcription made without the first: ʟo? now soz?, ϖ? now ec?, ϰ is x, 569+ is two signs."
    }
   },
   {
@@ -100,7 +100,7 @@
     "titles",
     "syllables"
    ],
-   "unread_groups": 4
+   "unread_groups": 2
   },
   "nulls": {
    "present": true,
@@ -133,10 +133,11 @@
   "models": [
    "Claude Opus 5.5 (Anthropic), agent run by Brice Dudout",
    "Claude Sonnet 5.5 (Anthropic), packaging",
-   "Viktor Kvant's tools for 4183 (models not named in the PR)"
+   "Viktor Kvant's tools for 4183 (models not named in the PR)",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (22 Dec 2026)"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-10"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -231,6 +232,12 @@
     "key matching"
    ],
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "what": "Values seen in Ronquillo's 1646 letters with decipherments of the time applied to image 075: 18 of 23 words sure, from 11 of 22.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -238,7 +245,7 @@
   "key": "partial",
   "method": "read after matching with key from external sources",
   "method_basis": "K1, the royal cipher rebuilt from other documents (OSUNA,CT.2,D.16 with its plain copy, by Brice Dudout; K3 from D.15), was matched to the glossed 1646 blocks of the same bundle by a pre-registered test and applied, with values from those glosses, to image 075; Viktor Kvant applied it to the 1648 letter and extended it from cipher+clear dispatches of 1644-45 that are not these letters.",
-  "key_evidence": "Pre-registered identification on the glossed 1646 blocks (images 125 and 133-134): K1 0.640 against controls with median 0.408, p99 0.516, max 0.536 (weak). Cipher+clear pairs of the time for most values used in 4183 (OSUNA,CT.2,D.13, D.15, D.16, D.18, D.20, D.23, AGS EST,LEG,3600; Kvant's witness table), and the 1646 glosses for 280 Señor, 16 r, u m, ff a. Not validated on held-out text.",
+  "key_evidence": "Pre-registered identification on the glossed 1646 blocks (images 125 and 133-134): K1 0.640 against controls with median 0.408, p99 0.516, max 0.536 (weak). Cipher+clear pairs of the time for most values used in 4183 (OSUNA,CT.2,D.13, D.15, D.16, D.18, D.20, D.23, AGS EST,LEG,3600; Kvant's witness table), and the 1646 glosses for 280 Señor, 16 r, u m, ff a. Not validated on held-out text. 22 Dec 2026: 121 Dios, hu bu, ho bo, soz cho seen in Ronquillo's 1646 letters with their decipherments (witnesses_ronquillo_1646.tsv).",
   "contribution": [
    "transcription",
    "key extended or corrected"
@@ -246,10 +253,10 @@
   "key_file": "key.tsv",
   "first_break": true,
   "provenance": "project",
-  "fraction_read": 0.709,
+  "fraction_read": 0.821,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (19 Nov 2026 rule; values inferred from context or from their series are holes). 9 March 1648 letter (reading_4183.md): 28 of 33 (holes quien, Cardenales, Condestable, Excelencia, el). Image 075 (reading.md): 11 of 22 (holes mu{cho}, m, quiera, [Dios], rebuelbe, the run 14 ta ℓ ϖ ro, 99, ambos, ∇ s ϰ, n 167, 569+ and # w). Both: 39 of 55 = 0.709. Maintainer review, 9 Dec 2026; the contributors counted 14 of 22 and 33 of 33.",
+  "fraction_read_source": "Cipher words only, sure words only. 9 March 1648 letter (reading_4183.md): 28 of 33, unchanged. Image 075 (reading.md, 22 Dec 2026): 18 of 23 (holes mucho, quiera, tablero, 99, ∇ s). Both: 46 of 56 = 0.821. Before: 39 of 55 (maintainer review, 9 Dec 2026).",
   "verification": [
    "none"
   ],
@@ -263,10 +270,10 @@
     "translation": "translation.md",
     "language": "es",
     "state": "read in part",
-    "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, in the margin of the Barberini affair: the Pope has felt it greatly and the writer hopes it will not turn out badly; the rest is broken by unread groups.",
-    "read_share": 0.5,
-    "cipher_words": 22,
-    "holes": 11,
+    "summary": "Four unglossed cipher lines from Cardinal Albornoz in Rome to Castel-Rodrigo, early 1646, after the flight of the Barberini: the Pope has felt it, and the writer prays that things are not upset in a bad way, seeing two people, not yet named, both in France.",
+    "read_share": 0.783,
+    "cipher_words": 23,
+    "holes": 5,
     "reading_review": {
      "grade": "B",
      "by": "maintainer review (Claude, for Daniel Bourdeau)",
@@ -321,6 +328,19 @@
     "note": "catalogue 4183: transcription (blind pass and adjudication), K1 extended from cipher+clear dispatches of OSUNA,CT.2 and AGS EST,LEG,3600, reading and translation (PR #1651, issue #1652); read in part",
     "date": "2026-12-09",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1651"
+   },
+   {
+    "who": "dudout",
+    "role": "key corrected",
+    "note": "image 075: 121, hu, ho, soz and the crossed sign settled from Ronquillo's letters of 1646 (OSUNA,C.3456, D.102-105); 11 of 22 words before, 18 of 23 now",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "key or decipherment used",
+    "note": "167 = Francia, from ronquillo1645/key.tsv",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2981"
    }
   ],
   "gaps": [
@@ -330,19 +350,19 @@
     "detail": "inferred from context or alphabetical place, no witness; other digitised K1 cipher+clear dispatches (OSUNA,CT.2; AHN ESTADO,1153) not yet searched for these signs"
    },
    {
-    "item": "075: codes 121, 167, 569+, 99 and signs ∇ ϰ ϖ ℓ m # w",
+    "item": "075: 99, ∇ and ℓ (tablero)",
     "blocker": "workable",
-    "detail": "no value in K1/K3 or in the glosses of images 125 and 133-134; 121 = [Dios] is only a restoration; further glossed letters of Albornoz of 1645-46 could give values"
+    "detail": "no value in K1/K3, in the glosses of images 125 and 133-134, or in the Ronquillo letters of 1645-46"
    },
    {
-    "item": "075: 25+ qui, hu bu, ho bo (quiera, rebuelbe, ambos)",
+    "item": "075: 25+ qui (quiera)",
     "blocker": "workable",
-    "detail": "filled in from their series, no observed occurrence; one glossed occurrence of each would settle them"
+    "detail": "filled in from its series; no witness found in the Ronquillo letters either"
    },
    {
-    "item": "075: doubtful signs ʟo? and ϖ?, and an independent transcription",
+    "item": "075: soz or saz (mucho), and the sign under verso ink in tablero",
     "blocker": "workable",
-    "detail": "the PARES image is online; a second transcription would settle them (not a physical-access blocker)"
+    "detail": "second AI transcription made 22 Dec 2026; a sharper image would settle them"
    },
    {
     "item": "validation of the shifted series on held-out text",
