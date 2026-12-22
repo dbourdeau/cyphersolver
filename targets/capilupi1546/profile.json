@@ -463,6 +463,15 @@
    "kind": "sibling key",
    "what": "Escalation known-keys step: the 1556 and 1560 tables tried in capilupi1545 do not fit (16 of 48 sign names; a dotted syllabary); the keys of gonzaga1542, francescoeste1546 and marignano1546 are shape-sign tables, not digit-string codes, and were not applied.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Blind second reading of system Y folios 04r-07r by two AI readers (Claude Opus 5.6, for Brice Dudout), rule hashed before the readers were started, key unchanged: 23 digits recoded, 18 holes closed, 3 opened, 635 -> 650 of 692 sure words. Three further digits (fece, più, che) not applied because sign sheets C and R answered otherwise. Agreement with the published digits 99.2 % for each reader.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -523,9 +532,9 @@
     "detail": "122 of 128 sure (95.3 %), read in part by rule; not blocked from outside, not re-checked on the image on 14 Dec 2026"
    },
    {
-    "item": "05r under the read bar (93.9 %)",
-    "blocker": "workable",
-    "detail": "139 of 148 words sure or probable; 8 restored words and 1 unresolved, to be checked on the online Estense image"
+    "item": "05r under the read bar (133 of 148 sure, 89.9 %)",
+    "blocker": "illegible",
+    "detail": "read again blind on 22 Dec 2026; 9 probable, 5 restored and 1 unresolved words left. On fece and più the blind readers and the sign sheets of 18 Nov contradict each other"
    },
    {
     "item": "the key on capilupi1545 c. 48 and c. 49r",
@@ -548,10 +557,10 @@
     "detail": "194 of 211 cipher words sure (91.9 %); Estense images online"
    }
   ],
-  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 670 of 692 words sure or probable (96.8 %), strict 91.8 % since 02r was recoded (PR #984; 668, 96.5 % and 91.2 % before); 05r+05v 94.3 %, read in part. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) not attacked. Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
-  "fraction_read": 0.918,
+  "notes": "Two letters of Ippolito Capilupi in two cipher systems. System Y (02r, 04r, 05r, 05v, 06r, 06v, 07r) read with a key proposed by Claude Fable 5.2 and measured on the held-out folio 05r. 650 of 692 words sure (93.9 %) since the blind second reading of 22 Dec 2026; 635 (91.8 %) before. System X (03r, 09r, about 1,400 of 5,773 transcribed digits) not attacked. Same system as Camillo Capilupi's c. 48 and c. 49r (capilupi1545); not the homophonic alphabet of Camillo's 8 May 1545 letter there.",
+  "fraction_read": 0.939,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Since the patch of PR #984 (02r recoded, the other folios as of 12 Nov 2026): dudout/reading.md, 692 words, 635 sure = 91.8 % strict (635 + 35 probable = 96.8 %). Before: dudout/reading.md, by words, system Y folios only: 692 words, 631 sure = 91.2 % (strict, README rule: probable, restored and unresolved words are holes). The contributor's own figure counts the 37 probable words as read: 668/692 = 96.5 %. System X (03r, 09r) not attacked and not counted.",
+  "fraction_read_source": "22 Dec 2026, after the blind second reading of 04r-07r (second_reading_2212/): dudout/reading.md, system Y folios only, 692 words, 650 sure = 93.9 % strict; 28 probable, 10 restored and 4 unresolved are holes. Before: 635 = 91.8 %. System X (03r, 09r) not attacked and not counted.",
   "key_file": "dudout/key.txt",
   "texts": [
    {
@@ -589,13 +598,13 @@
     "translation": "dudout/translation.md",
     "language": "it",
     "state": "read",
-    "read_share": 0.966,
+    "read_share": 0.983,
     "summary": "Salviati reports that his niece, wife of the Count of Santa Fiora, offers to arrange a marriage of Donna Ippolita to the lord of Piombino; he favours it as preserving that state. Capilupi committed to nothing and asks what to answer if pressed.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
-     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 114/118 = 96.6 %; the contributor's sure + probable figure was 99.2 %."
+     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 114/118 = 96.6 %; the contributor's sure + probable figure was 99.2 %. Since the blind second reading of 22 Dec 2026: 116/118 sure."
     }
    },
    {
@@ -607,13 +616,13 @@
     "translation": "dudout/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.873,
+    "read_share": 0.899,
     "summary": "Juan de Vega still thinks Ferrante should not come to Rome: the Pope would use the visit with the French, and a rumour might spread that the Emperor means to give Siena, as at Juan de Luna's visit. If Ferrante comes on his own business the Emperor will not rebuke him but would rather he stayed away.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
-     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review. 05r alone 93.9 %, with 05v 94.3 %: under the 95 % bar, read in part Integration check 13 Nov 2026: strict share (sure only) 138/158 = 87.3 %; the contributor's sure + probable figure was 94.3 %."
+     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review. 05r alone 93.9 %, with 05v 94.3 %: under the 95 % bar, read in part Integration check 13 Nov 2026: strict share (sure only) 138/158 = 87.3 %; the contributor's sure + probable figure was 94.3 %. Since the blind second reading of 22 Dec 2026: 142/158 sure."
     }
    },
    {
@@ -625,13 +634,13 @@
     "translation": "dudout/translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.906,
+    "read_share": 0.938,
     "summary": "Girolamo da Correggio reports that Cardinal Farnese will serve 'our cardinal' but not Ferrante, for the Sicilian grain dispute, Monreale and the Milan negotiation. Camillo Colonna reports Farnese telling Vittoria that the Pope now consents to her marriage with Orleans. Juan de Vega says the Emperor keeps the Pope guessing, so the Pope wants Farnese sent to him.",
     "reading_review": {
      "grade": "A",
      "by": "Claude Opus 5.5 (API), for Brice Dudout",
      "date": "2026-11-12",
-     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 261/288 = 90.6 %; the contributor's sure + probable figure was 96.5 %."
+     "note": "read as sentences by Claude Opus 5.5 (API), 12 Nov 2026; no human review Integration check 13 Nov 2026: strict share (sure only) 261/288 = 90.6 %; the contributor's sure + probable figure was 96.5 %. Since the blind second reading of 22 Dec 2026: 270/288 sure."
     }
    },
    {

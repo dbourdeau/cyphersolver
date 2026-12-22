@@ -1,4 +1,4 @@
-Status: system Y read (Brice Dudout, 12 Nov 2026; 631 sure + 37 probable of 692 words = 96.5 %, strict 91.2 %; 05r alone 93.9 %, 05r-05v read in part). Key proposed by Claude Fable 5.2, frozen, PASS on held-out 05r (M 0.7962 vs controls max 0.175). System X (03r, 09r) not attacked. No human review.
+Status: system Y read in part (Brice Dudout; 22 Dec 2026, after a blind second reading of 04r-07r: 650 sure of 692 words = 93.9 % strict, 28 probable; 631 sure on 12 Nov 2026). Key proposed by Claude Fable 5.2, frozen, PASS on held-out 05r (M 0.7962 vs controls max 0.175). System X (03r, 09r) not attacked. No human review.
 
 # capilupi1546 / dudout - Estense, Autografoteca Campori, Capilupi Ippolito, cc. 80a-80h (catalogue 1555)
 
