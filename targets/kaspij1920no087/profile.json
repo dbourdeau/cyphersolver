@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1920no087",
+  "title": "Chief of Combat Sector Sobolev and Commissar Vereshchagin, 3 December 1920: Kaspij Radiogram Nr 087 (Lwów Hughes Receipt 1534) ordering naval escort of steamer Vyatka carrying People's Commissar Huseynov to Lenkoran roadstead (CAW-WBH I.301.8.665/3 p. 26, catalogue 11285)",
+  "documents": [
+    {
+      "id": "cat11285",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26",
+      "date": "1920-12-03",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Baku Naval Command -> Caspian Escort Vessel",
+      "places": {
+        "from": "Baku",
+        "to": "Lankaran"
+      },
+      "language": "Russian",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 85,
+        "distinct": 84,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=26",
+        "image_quality": "fair",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) over 85 code groups (211 decoded units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 85 code groups and clear headers from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 211 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 13/31 exact words (41.94%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 10.59, 0/5000 exceedances) and digit-stream shuffle (z = 6.86, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on the faint purple carbon copy; solved via repository Kaspij 1920 sibling key."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 85 code groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26, recovered/aligned 211 cipher units, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 85 groups (211 units), reproducing 13 of 31 cipher words literally (41.94%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (13/31 exact words = 41.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 10.59 / 6.86, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.419355,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 13 of 31 cipher words exact (41.94%), 18 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat11285",
+        "label": "Chief of Combat Sector Sobolev and Commissar Vereshchagin, 3 December 1920: Kaspij Radiogram Nr 087 (Lwów Hughes Receipt 1534) ordering naval escort of steamer Vyatka carrying People's Commissar Huseynov to Lenkoran roadstead (CAW-WBH I.301.8.665/3 p. 26, catalogue 11285)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.419355,
+        "cipher_words": 31,
+        "holes": 18,
+        "summary": "Naval operational order directing a vessel to put to sea at dawn on 3 December 1920, rendezvous with the steamer Vyatka carrying People's Commissar Huseynov to Lenkoran, escort it to the Lenkoran roadstead, and return to the disposal of Combat Sector Chief Sobolev and Commissar Vereshchagin."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "18 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups",
+        "blocker": "illegible",
+        "detail": "Wireless intercept copy in Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau archival intercepts and key material in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11285"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 85 groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 26, deciphered 211 symbol units (13/31 exact words), established Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

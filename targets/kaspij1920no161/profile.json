@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "target": "kaspij1920no161",
+  "title": "Baku Radio Station (AZA) Kaspij Radiogram Nr 161 (Polish Station 11 Receipt 743), 30 December 1920: report on reliable radio communication with Novorossiysk (CAW-WBH I.301.8.665/2 pp. 64, 63, catalogue 9580)",
+  "documents": [
+    {
+      "id": "cat9580",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161",
+      "date": "1920-12-30",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Baku (AZA) -> Caspian Naval Network (AZA)",
+      "places": {
+        "from": "Baku",
+        "to": "Astrakhan"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 28,
+        "distinct": 28,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704052004id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_2.pdf#page=64",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) over 28 code groups (70 decoded units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 28 code groups and clear headers from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 70 cipher units via Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920), reproducing 7/11 exact words (63.64%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 8.97, 0/5000 exceedances) and digit-stream shuffle (z = 5.24, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment on the CAW-WBH sheet; solved via repository Kaspij 1920 sibling key."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 28 code groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161, recovered/aligned 70 cipher units, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Applied Kaspij 1920 2-digit Russian substitution cipher (targets/kaspij1920) to 28 groups (70 units), reproducing 7 of 11 cipher words literally (63.64%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (7/11 exact words = 63.6%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 8.97 / 5.24, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.636364,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 7 of 11 cipher words exact (63.64%), 4 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat9580",
+        "label": "Baku Radio Station (AZA) Kaspij Radiogram Nr 161 (Polish Station 11 Receipt 743), 30 December 1920: report on reliable radio communication with Novorossiysk (CAW-WBH I.301.8.665/2 pp. 64, 63, catalogue 9580)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.636364,
+        "cipher_words": 11,
+        "holes": 4,
+        "summary": "Baku radio station reports having firm and good radio communication with Novorossiysk, established in late December 1920."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "4 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups",
+        "blocker": "illegible",
+        "detail": "Wireless intercept copy in Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Base repository key table and family specification in targets/kaspij1920/key.tsv"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau archival intercepts and key material in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #9580"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 28 groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 2, PDF 64,63, no. 161, deciphered 70 symbol units (7/11 exact words), established Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
