@@ -2,4 +2,4 @@
 
 # @L01: [supplie] [venir] [pour] ppl [heure] t y [savoir] [sans] [moi] t [adore]
 
-[Supplie] venir pour {ppl} heure, t'y savoir sans moi ; t'adore.
+[Supplie] venir pour {ppl} heure, t'y savoir sans [moi?] ; t'adore.

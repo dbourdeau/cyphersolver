@@ -1,6 +1,6 @@
-# Prior Art Search — `figaro1889y7` (Catalogue #6167, #6168, #6169)
+# Prior Art — `figaro1889y7` (Catalogue #6167, #6168, #6169)
 
-- Checked `dbourdeau/cyphersolver` (`targets/` and open/closed PRs): no existing target or solution for `#6167`, `#6168`, or `#6169`.
-- Checked `Dani-Navarr0/Ciphers` and `aureleindicia/figaro-cryptogrammes`: 0 matches for `18891108-Y7`, `18891111-Y7`, `18891115-Y7`, or `Y7`.
-- Checked Didier Müller's *Le Figaro* archive: all three crops are indexed under 1889 *Non décryptées*.
-- Conclusion: `first_break: true` across all three dated notices.
+- **Reinhard (`aureleindicia/figaro-cryptogrammes`, 29 Nov 2026)**: Read all three notices (`dechiffrements/CATALOGUE.md`, lines 397–399).
+- **Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, 7 Dec 2026)**: Published key and readings under `Solved/Le Figaro/1889 Y7 family/`.
+- **Didier Müller**: Lists all three crops as decrypted on his *Le Figaro* site.
+- Marked `first_break: false` with `outcome.method: "read from existing decipherment"`.

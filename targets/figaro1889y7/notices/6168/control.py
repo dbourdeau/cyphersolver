@@ -12,7 +12,7 @@ import statistics
 import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
-REPO = HERE.parent.parent
+REPO = next(p for p in HERE.parents if (p / 'lang').is_dir())
 LANGS = ['fr']
 FIXED_PLAIN = set([])
 CASE_FOLD = True

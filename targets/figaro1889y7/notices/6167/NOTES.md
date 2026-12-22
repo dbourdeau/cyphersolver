@@ -13,4 +13,4 @@
 - **Translation**: I beg you to come for the appointed hour, knowing you are there without me; I adore you.
 
 ## Paleographical & Cryptanalytic Notes
-First break of catalogue #6167 (1889-11-08, headed Y7; slug suffixed y7 to avoid collision with Batch 32 figaro1889nov08). Solved jointly across #6167, #6168, and #6169 via a 25-letter W-less Caesar shift (+14 decrypt / +11 encrypt), where cursive manuscript m (= b) is set as digit 3 (here 3at = boi for [moi]).
+Prior solution by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026). Solved jointly across #6167, #6168, and #6169 via a 25-letter W-less Caesar shift (+14 decrypt / +11 encrypt), where cursive manuscript m (= b) is set as digit 3 (here 3at = boi for [moi]).

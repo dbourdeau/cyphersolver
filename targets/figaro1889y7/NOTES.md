@@ -1,29 +1,32 @@
 # Le Figaro Y7 personal cipher notices (November 1889, cat. 6167, 6168, 6169)
 
-Status: read in part (22/52 words = 42.3% exact in mechanical replay, 30 marked telegraphic abbreviations; first break).
+Status: read in part (22/52 words = 42.3% exact in mechanical replay across 147 total tokens, 30 marked telegraphic abbreviations; `first_break: false`, `read from existing decipherment`).
 
 ## Overview
-- **Cipher system**: 25-letter French Caesar shift omitting `W` (`a..v, x..z`; encrypt `+11`, decrypt `+14 mod 25`), recovered jointly across three *Non décryptées* 1889 `Y7` notices (`#6167`, `#6168`, `#6169`).
-- **Key paleographical finding (`3` = cursive `m` -> `b`)**: Across `#6167`–`#6169`, the compositor repeatedly typeset the correspondent's handwritten lowercase ciphertext `m` (which decrypts to `b`) as the digit `3` (`a3pt=obei`, `3lx=bal`, `l3ef=abst`, `3lt=bai`, `3.=B.`). In `#6169`, `amp` prints literal `m` (`obi`), independently confirming `3` = `m` -> `b`.
-- **Statistical controls**: All three notices pass 5,000-trial random key permutation controls against the French lexicon with **0/5,000 exceedances** (`#6167`: `z = 4.50`; `#6168`: `z = 8.07`; `#6169`: `z = 7.18`).
+- **Cipher system**: 25-letter French Caesar shift omitting `W` (`a..v, x..z`; encrypt `+11`, decrypt `+14 mod 25`), with cursive ciphertext `m` (= `b`) typeset as `3` (`a3pt=obei`, `3lx=bal`, `l3ef=abst`, `3lt=bai`; confirmed by literal `amp=obe` in `#6169`).
+- **Prior art**: Previously read by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 397–399, 29 Nov 2026) and Daniel Navarro Leiva (`Solved/Le Figaro/1889 Y7 family/`, 7 Dec 2026), and listed as decrypted on Didier Müller's site.
 
 ## Notices
-| Cat. | Date | Crop (SHA-256) | Replay (words) | Control (0/5,000) | Reading |
-|---|---|---|---|---|---|
-| `#6167` | 1889-11-08 | `18891108-Y7.jpg` (`c6e72b11bca7bc56…`) | 4/12 exact (8 marked) | z = 4.50 | *[Supplie] venir pour {ppl} heure, t'y savoir sans [moi] ; t'adore.* |
-| `#6168` | 1889-11-11 | `18891111-Y7.jpg` (`636c8ea9c9e7e7aa…`) | 12/28 exact (16 marked) | z = 8.07 | *Très triste te savoir {PT} [obéi], sauf bal {Jun} ; [abstenir] [compromettre] [imprudence] pour on. Partir après ; [voeu] ardent, triste [anniversaire]. N'ose envoyer fleurs ; mille tendres baisers.* |
-| `#6169` | 1889-11-15 | `18891115-Y7.jpg` (`645c0135f99fe978…`) | 6/12 exact (6 marked) | z = 7.18 | *Ai cru te [contenter] ; {T} [obéi] [furieux], {Plaine} {B}. Je t'adore.* |
+| Cat. | Date | Crop (SHA-256) | Tokens | Reading |
+|---|---|---|---|---|
+| `#6167` | 1889-11-08 | `18891108-Y7.jpg` (`c6e72b11bca7bc56…`) | 27 | *Supp[lie] ven[ir] p[our] {ppl} h[eu]r[e], t'y sav[oir] s[ans] [moi?] ; t'ad[ore].* |
+| `#6168` | 1889-11-11 | `18891111-Y7.jpg` (`636c8ea9c9e7e7aa…`) | 91 | *Tr[ès] tris[te] t[e] sav[oir] {PT} obé[i], sauf bal {Jun} ; abst[enir] compr[omettre] impr[udence] p[our] on. Partir après ; [voeu] ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs] ; mil[le] tend[res] bai[sers].* |
+| `#6169` | 1889-11-15 | `18891115-Y7.jpg` (`645c0135f99fe978…`) | 29 | *Ai cr[u] t[e] cont[enter] ; {T} ob[é]i furi[eux], plains {B}. Je t'ad[ore].* |
 
 ## Transcription doubts
-- **#6167 `3at` (`boi` -> `[moi]`)**: Likely author slip (`b`/`m` confusion in plaintext) or `3` misread from another glyph; marked `[moi]` in replay.
-- **#6167 `bbx` (`ppl`)**, **#6168 `B. F.` (`PT`) & `Ugz` (`Jun`)**, **#6169 `Bxltzé` (`Plaine`)**: Retained in braces as proper names/initials (`Bxltzé` preserves an unshifted acute `é`).
-- **Telegraphic abbreviations**: The author systematically truncates French words (`fd.=tr[ès]`, `fdte.=tris[te]`, `elh.=sav[oir]`, `l3ef.=abst[enir]`, `lzzth.=anniv[ersaire]`, `fpzo.=tend[res]`, `3lt.=bai[sers]`); all expansions are bracketed as holes in mechanical replay.
+- **#6167 `3at` (`boi`)**: read: `[moi?]` (uncertain; likely author/compositor slip between `b` and `m`); checked: image, decode.
+- **#6167 `bbx` (`ppl`), #6168 `B. F.` (`PT`) & `Ugz` (`Jun`), #6169 `F.` (`T`) & `3.` (`B`)**: read: proper-name initials retained in braces; checked: image, decode.
+- **#6169 `Bxltze`**: read: `plains` (plain `e` on crop decodes to `s`, not accented `é`); checked: image, decode.
+- **#6169 `amp`**: read: `obe` (literal `m` = `b`, confirming `3` = `m` -> `b` across the series); checked: image, decode.
 
 ## Remaining gaps
-- 30 of 52 words are marked telegraphic abbreviations or proper-name initials; all 147/147 enciphered letters decode cleanly under `key.tsv`. Classified `read in part` based on exact replay word share (42.3%).
+- 30 of 52 words across 147 tokens are marked telegraphic abbreviations, proper-name initials, or uncertain `[moi?]` in `#6167` - blocker: too-short; the 25-letter Caesar `+14` key decodes all 147 symbols unambiguously.
 
 ## Escalation
-- [x] Consolidated all three November 1889 `Y7` notices (`#6167`, `#6168`, `#6169`) into a single series target.
-- [x] Checked `Dani-Navarr0/Ciphers`, `aureleindicia/figaro-cryptogrammes`, and Didier Müller's 1889 *Non décryptées* index (no prior solution).
-- [x] Verified all three notices against Didier Müller's Gallica crops (full SHA-256 hashes in `sources.tsv`; crops not redistributed).
-- [ ] Physical archive inspection (not applicable; printed newspaper available on BnF Gallica).
+- [x] siblings: Consolidated all three November 1889 `Y7` notices (`#6167`, `#6168`, `#6169`) into one folder.
+- [x] clear-pages: Verified all three crops against Didier Müller's Gallica images (SHA-256 in `sources.tsv`).
+- [x] known-keys: Confirmed shared 25-letter Caesar `+14` shift and `3` = `m` -> `b` convention across all three notices.
+- [x] print: Cross-checked against Reinhard (`CATALOGUE.md` lines 397–399) and Daniel Navarro Leiva (`1889 Y7 family/`).
+- [x] key-rebuild: All 25 letters fixed; 5,000-trial controls pass (0/5,000 exceedances).
+- [x] retry: Corrected `#6169` `Bxltze` -> `plains` and `amp` -> `obe`, marked `[moi?]` uncertain.
+- [ ] physical: Printed newspaper available on BnF Gallica; no manuscript archive exists.

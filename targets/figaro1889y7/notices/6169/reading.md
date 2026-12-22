@@ -1,5 +1,5 @@
-# Reading of figaro1889nov15 (Catalogue #6169)
+# Reading of Catalogue #6169 (1889-11-15, Y7.)
 
-# @L01: ai [cru] [te] [contenter] t [obei] [furieux] plaine b je t [adore]
+# @L01: ai [cru] [te] [contenter] T [obei] [furieux] plains B je t [adore]
 
-Ai cru te [contenter] ; {T} [obéi] [furieux], {Plaine} {B}. Je t'adore.
+Ai cr[u] t[e] cont[enter] ; {T} obé[i] furi[eux], plains {B}. Je t'ad[ore].

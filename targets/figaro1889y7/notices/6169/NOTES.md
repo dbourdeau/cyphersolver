@@ -7,10 +7,10 @@
 - **Cipher length**: `N = 29` symbols, `V = 17` distinct (`IC = 0.0419`, `H = 3.9094` bits)
 
 ## Transcription & Mechanical Decryption
-- **Ciphertext**: `lt. nd. f. nazf. F. amp. qgdt Bxltzé 3. Up. f. lo.`
+- **Ciphertext**: `lt. nd. f. nazf. F. amp. qgdt Bxltze 3. Up. f. lo.`
 - **Mechanical decode**: `ai cr t cont t obe furi plaine b je t ad`
 - **Reading**: Ai cru te [contenter] ; {T} [obéi] [furieux], {Plaine} {B}. Je t'adore.
 - **Translation**: I believed I pleased you; obeyed T, furious, Plaine B. I adore you.
 
 ## Paleographical & Cryptanalytic Notes
-First break of catalogue #6169 (1889-11-15, headed Y7., 29 symbols). Group amp decodes to odc for [obéi] (cf. a3pt = obei in #6168), and Bxltzé preserves the unshifted accented é on Plaine before initial 3 = B.
+Prior solution by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026)., 29 symbols). Group amp decodes to obe for [obéi] (cf. a3pt = obei in #6168), and Bxltze preserves the unshifted accented é on Plaine before initial 3 = B.

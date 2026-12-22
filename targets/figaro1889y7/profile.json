@@ -14,9 +14,9 @@
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "source": "No prior published plaintext located."
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
       },
       "length": {
         "tokens": 27,
@@ -40,9 +40,9 @@
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "source": "No prior published plaintext located."
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
       },
       "length": {
         "tokens": 91,
@@ -66,9 +66,9 @@
       "cleartext_in_document": "none",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "source": "No prior published plaintext located."
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
       },
       "length": {
         "tokens": 29,
@@ -106,9 +106,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "Listed as unsolved under Non décryptées in Didier Müller's 1889 Le Figaro index and open in catalogue.json (#6168: empty known field; zero repository targets or open PRs/issues)."
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 397–399, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1889 Y7 family/, 7 Dec 2026), and Didier Müller's Le Figaro site."
     },
     "inputs": [
       "images",
@@ -153,11 +153,10 @@
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
+    "method": "read from existing decipherment",
     "method_basis": "25-letter Caesar shift omitting W (encrypt +11 / decrypt +14 mod 25), with cursive ciphertext m (= plaintext b) consistently typeset as digit 3 across #6167–#6169 (confirmed by amp=obi in #6169 vs a3pt=obei in #6168).",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
     "provenance": "contributed",
     "verification": [
@@ -171,15 +170,25 @@
         "note": "Catalogued #6167, #6168, and #6169 in cyphersolver."
       },
       {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read all three notices on 29 Nov 2026 (dechiffrements/CATALOGUE.md, lines 397–399)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key and readings on 7 Dec 2026 (Solved/Le Figaro/1889 Y7 family/)."
+      },
+      {
         "who": "didier-muller",
         "role": "pointer",
-        "note": "Cropped and indexed all three Gallica facsimiles under Non décryptées (1889)."
+        "note": "Cropped and listed all three notices as decrypted."
       },
       {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-21",
-        "note": "Recovered the 25-letter Caesar +14 shift and cursive m/3 typesetting quirk across #6167–#6169, transcribed from facsimile, and validated with 5,000-trial controls (with AI assistance (Gemini))."
+        "note": "Visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
       }
     ],
     "texts": [
@@ -229,12 +238,18 @@
     "fraction_read": 0.4231,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 3 notices: 22/52 words exact (42.3%), 30 marked telegraphic abbreviations (all 147/147 enciphered symbols decode cleanly under the 25-letter shift +14).",
-    "first_break": true,
+    "fraction_read_source": "Replay across 3 notices (147 total symbols): 22/52 words exact (42.3%), 30 marked telegraphic abbreviations.",
+    "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
       "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6167 z = 4.50, #6168 z = 8.07, #6169 z = 7.18); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
-    }
+    },
+    "gaps": [
+      {
+        "item": "Telegraphic abbreviations, proper-name initials ({ppl}, {PT}, {Jun}, {T}, {B}), and uncertain [moi?] in #6167",
+        "blocker": "too-short"
+      }
+    ]
   }
 }

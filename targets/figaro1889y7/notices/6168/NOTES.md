@@ -13,4 +13,4 @@
 - **Translation**: Very sad to know you obeyed PT, except for the June ball; refrain from risking imprudence before people. Leave afterwards; ardent wish on a sad anniversary. Dare not send flowers; a thousand tender kisses.
 
 ## Paleographical & Cryptanalytic Notes
-First break of catalogue #6168 (1889-11-11, headed Y7., 91 symbols across 3 lines). Every appearance of digit 3 (a3pt = obei, 3lx = bal, l3ef = abst[enir], 3lt = bai[sers]) independently confirms that the compositor read the writer's three-minim cursive m as 3 (= b under the 25-letter +14 shift).
+Prior solution by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026)., 91 symbols across 3 lines). Every appearance of digit 3 (a3pt = obei, 3lx = bal, l3ef = abst[enir], 3lt = bai[sers]) independently confirms that the compositor read the writer's three-minim cursive m as 3 (= b under the 25-letter +14 shift).
