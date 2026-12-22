@@ -1,7 +1,7 @@
 # canales1878: Servando Canales to the Ministry of War, Camargo and Matamoros, April-July 1878 (catalogue 11485)
 
 **State: decoded, not read (no reading_review yet).** Six cipher telegrams of General Servando Canales are decoded with
-every slip marked: 161 of 213 cipher words sure (75.6%), 46 probable, 6 holes. The pre-registered held-out test **failed
+every slip marked: 163 of 213 cipher words sure (76.5%), 44 probable, 6 holes. The pre-registered held-out test **failed
 its absolute bar** (0.811 < 0.85) while clearing the margin over shuffled keys (+0.39). Nothing here has been read by a
 person.
 
@@ -81,12 +81,14 @@ italics), notes on every slip and unread run in `reading_notes.md`, raw output i
 | A (27 Apr) | 28 | 9 | 1 | 38 |
 | S14 (27 Apr) | 28 | 4 | 2 | 34 |
 | S29 (14 Jun) | 23 | 10 | 3 | 36 |
-| S42 (19 Jun) | 18 | 6 | 0 | 24 |
+| S42 (19 Jun) | 20 | 4 | 0 | 24 |
 | S46 (21 Jun) | 20 | 6 | 0 | 26 |
 | H (13 Jul, held out) | 44 | 11 | 0 | 55 |
-| all | 161 (75.6%) | 46 | 6 | 213 |
+| all | 163 (76.5%) | 44 | 6 | 213 |
 
-Sure + probable 97.2%. All texts stay *decoded, not read* until another reader records a reading_review.
+Sure + probable 97.2%. Two words of S42 (*remitan*, *me*) became sure after a person compared five doubtful figures with
+samples of the same hand, no values shown (`review_sheet.tsv`, 22 Dec 2026). The other three figures (98, 68, 64) are confirmed as
+written, so they are slips of the cipher clerk. The hashed transcriptions and `texts/decryption_*.txt` keep the first readings. All texts stay *decoded, not read* until another reader records a reading_review.
 
 ## Content
 

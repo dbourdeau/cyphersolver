@@ -35,8 +35,8 @@ Notes. *fiscal* ends 40 (d); *causa* is 17 5 14 34 7 (34 = v for s); *de* is 12 
 
 ## S42
 
-Notes. *remitan* and *me* use 44 (j) where m (47) is expected, probably 47 misread in our transcription; *para* is
-"pura"; *fuerza* "fuarza"; *ni* has one figure written 68 (read 48); *contestado* ends 4 3.
+Notes. *remitan* and *me* were transcribed with 44 (j); a person reads the figure as 47 = m (`review_sheet.tsv`); *para* is
+"pura"; *fuerza* "fuarza"; *ni* has one group written 68 (confirmed on the review sheet; 48 wanted); *contestado* ends 4 3.
 
 ## S46
 
