@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "target": "escobedo1876",
+  "title": "General Mariano Escobedo to Minister of War Ignacio Mejía, San Luis Potosí, 15 April 1876 (catalogue 11474)",
+  "documents": [
+    {
+      "id": "T1",
+      "read": "read",
+      "shelfmark": "AHSEDENA, Fondo Operaciones Militares, exp. XI/481.4/10846, f. 1 (PDF p. 3)",
+      "date": "15 Apr 1876",
+      "year": 1876,
+      "country": "Mexico",
+      "route": "General Mariano Escobedo (San Luis Potosí) to Minister of War Ignacio Mejía (Mexico City)",
+      "language": "Spanish",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 37,
+        "distinct": 17,
+        "unit": "code groups",
+        "measured": true,
+        "file": "ciphertext.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_10846.pdf#page=3",
+        "notes": "Transcribed from 180 DPI scan and high-resolution zoom crop of PDF p. 3 (AI vision only)."
+      },
+      "places": {
+        "from": "San Luis Potosí",
+        "to": "Mexico City"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "5x5 column-major Polybius square over the 25-letter Spanish alphabet (a..z including ñ, without k and w), encoding each letter as a row-column pair from {x, y, k, t, z} (rows x,y,k,t,z; cols x,t,y,z,k).",
+    "symbol_kind": "letters",
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "distinct_symbols": 17
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "used": false,
+      "where": "Minister Ignacio Mejía endorsed the sheet 'El parte de la cifra esta ininteligible. Repitalo rectificando.' after a clerk glossed only the first 10 shifted pairs ('r a e u e u e s v t') and stopped."
+    },
+    "inputs": [
+      "images"
+    ],
+    "attack": "crib",
+    "human_role": "Viktor Kvant (kvant) directed the AHSEDENA target selection, verification, and packaging.",
+    "tools": [
+      "Python (exhaustive 5x5 Polybius square solver, decode.py)"
+    ],
+    "models": [
+      "Google Gemini (visual transcription, crib identification, telegraph-slip diagnosis)"
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 37 two-letter cipher pairs of exp. 10846 p. 3 (28 in Run 1, 9 in Run 2) plus the 1876 clerk's 10 interlinear pencil glosses ('r a e u e u e s v t').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "technique": [
+        "crib testing",
+        "exhaustive search",
+        "key-structure hypothesis"
+      ],
+      "what": "Matched unshifted Run 2 ('y por creerlo [9 pairs]') to 'necesario' together with the clerk's pencil glosses, uniquely determining the 5x5 column-major Spanish Polybius square (rows x,y,k,t,z; cols x,t,y,z,k; 25-letter alphabet with ñ). Diagnosed the 1-character telegraph drop of 'z' at position 2 of Run 1 (and merged trailing 'y'), recovering all 29 letters of Run 1 ('reparar fortificacion de Tampico'), independently confirmed by the clear closing line ('Teniente coronel Aldana esta en Tampico y podria ayudar').",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Verified all 56 ink letters of Run 1 and 18 ink letters of Run 2 against a zoomed crop of PDF p. 3 (AI vision only) and confirmed deterministic replay via decode.py (10/10 clerk gloss match, 29/29 Run 1 letters, 9/9 Run 2 letters).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read",
+    "key": "recovered",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "5x5 column-major Spanish Polybius square uniquely determined from unshifted Run 2 ('necesario') and 10/10 agreement with the 1876 Ministry clerk's pencil glosses ('r a e u e u e s v t'), explaining the 1-character telegraph slip that made Run 1 unreadable in 1876 and recovering 'reparar fortificacion de Tampico' (confirmed by clear-text mention of Tampico).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "first_break": true,
+    "fraction_read": 1.0,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "tokens",
+    "fraction_read_source": "decode.py on ciphertext.txt: all 37 transmitted pairs (38 plaintext letters across Run 1 and Run 2 after restoring the single dropped 'z' and merged trailing 'y') recovered and verified.",
+    "key_file": "key.tsv",
+    "texts": [
+      {
+        "doc": "T1",
+        "state": "read",
+        "transcription": "texts/T1_transcription.txt",
+        "decryption": "texts/T1_decryption.txt",
+        "reading": "texts/T1_reading.md",
+        "translation": "texts/T1_translation.md",
+        "note": "Both cipher runs read 100% ('reparar fortificacion de Tampico' and 'necesario'); reproduces all 10 of the 1876 clerk's pencil glosses on raw Run 1."
+      }
+    ],
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Viktor Kvant (kvant) with AI assistance: transcription, 5x5 Polybius square recovery, diagnosis of the 1-character telegraph slip in Run 1, and full reading."
+      },
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued entry 11474 from AHSEDENA exp. XI/481.4/10846."
+      }
+    ],
+    "gaps": []
+  }
+}
