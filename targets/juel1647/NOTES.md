@@ -7,7 +7,7 @@ after that review are listed under "Changes after the independent review".
 
 Read in part, 12 Nov 2026 (PR #457, integrated the same day; written up on the site as juel1647.html): the chancellor
 entry (p. 5) and the short run to the King above it are read in part with the 8-64 table; the p. 6 entry to Hannibal
-Sehested is not solved. **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was
+Sehested was decoded, not read, on 22 Dec 2026 with his own key, found in the archive (see "p. 6"). **The p. 115 entry to Peder Vibe is not in this key**: it is in Peder Vibe's old cipher and was
 moved at the integration to `targets/vibejuel1649/register_p115/` (one key, one entry; see "Split" below).
 
 ## Documents
@@ -20,7 +20,7 @@ passages are copied in as dotted number runs with no decipherment.
 |---|---|---|---|---|
 | king | image 5, p. 5 top (3 lines) | to King Christian IV, 20 Nov 1647 | 8-64 table | read in part (a short run: 3 cipher words and 4 codes inside clear Danish) |
 | chancellor | image 5, p. 5, entry No. 4 (13 lines) | to the chancellor Christen Thomesen Sehested, 20 Nov 1647 | 8-64 table | read in part |
-| hsehested | image 6, p. 6, entry No. 4 (3 lines) | to Hannibal Sehested, 20 Nov 1647 | 3-32 set, unknown | not solved |
+| hsehested | image 6, p. 6, entry No. 4 (3 lines) | to Hannibal Sehested, 20 Nov 1647 | Hannibal Sehested's cipher (archival key, unit 260610) | decoded, not read |
 | vibe | image 61, p. 115 (10 lines) | to Peder Vibe, 2 Sep 1648 | Vibe's old cipher (Dudout, PR #410) | **moved to vibejuel1649** |
 
 Note: the catalogue gives the p. 5 top run to the chancellor; the register puts it in the entry to the King of the same
@@ -73,7 +73,19 @@ Not the 8-64 table, and therefore no longer in this target (see "Split"). Its re
 `targets/vibejuel1649/` (NOTES, "Register p. 115"). The contributor applied Brice Dudout's published table (PR #410)
 unchanged with `scripts/decrypt.py vibeold`, which this folder keeps because the p. 6 trial uses it.
 
-## p. 6 (to Hannibal Sehested): not solved
+## p. 6 (to Hannibal Sehested): decoded with the archival key, not read (22 Dec 2026)
+
+Brice Dudout, with AI agents. The Danish chancery's key register (Rigsarkivet unit 260610) has the key of "H: Stadtholder Hannibal
+Sehested" on image 181 right (p. 41): three number alphabets 1-23, chosen by the index numbers 24-32, and a list from 33. Copied blind,
+hashed and applied without change, it gives "[86] fra general uranrel ... torstenson ... [208]", with 86 = "de Swendsche hafuer onde
+tidninger" (the Swedes have bad tidings) and 208 = "Rigens march" (Marshal of the Realm). Read "General Wrangel", with one letter
+repaired (12 where 2 is wanted; not checked on the image). None of 5000 shuffled tables scores as well. Source, protocol, controls and doubts:
+`archival_key_260610/SOURCE.md`; decryption by `scripts/decrypt_hsehested.py`. This is a key found in the archive, not one recovered here.
+Of 3 words and 2 codes, 2 words and both codes stand without repair (4 of 5). The clear Danish between the runs is only partly
+transcribed, so no sentence is complete: the passage stays "decoded, not read" and the read share of the target (17 of 37) is unchanged.
+This key is not the 8-64 table; under "one key, one entry" the passage may move to a target of its own, which is left to the maintainer.
+
+### Earlier trials (12 Nov 2026)
 
 30 numbers, 3-32, two codes (86, 208). Tested (`scripts/test_332.py`, `work/test_332.out`): Vibe's old cipher, Vibe's new
 alphabet, the 8-64 table shifted by -40..+40, and plain rank ciphers over 23- and 25-letter alphabets with all shifts.
@@ -160,8 +172,8 @@ advised against identifying the codes 124 and 158 without proof; they are left o
   no code list found. 124 (the man they would have as general) and 158 (where) are not identified; the context (winter 1647-48,
   Sweden seeking a generalissimo for the army in Germany) suggests candidates, but none is claimed.
 - the signs TT, Θ, ∞, Ψ, Δ, Ш on p. 5 - blocker: open-codes; no list of these signs found.
-- p. 6 (3-32 set, to Hannibal Sehested) - blocker: too-short; 30 numbers, no glossed sibling; the original letter to
-  Hannibal Sehested would be needed.
+- p. 6, to Hannibal Sehested - blocker: workable; the 12 for 2 in "uranrel" and the clear words not yet transcribed need image 6
+  (id 48964106); api.rigsarkivet.dk did not answer on 22 Dec 2026.
 - the held-out test is not strictly blind - blocker: too-short; image 118 was seen while the run pattern was worked
   out, and no other glossed letter of the 8-64 table was found among images 115-135.
 - one blind AI review only; no human has checked the signs or the readings - blocker: needs-physical-access; a reader
