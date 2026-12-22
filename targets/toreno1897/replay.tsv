@@ -1,0 +1,138 @@
+# key replay (docs/_replay.py): every word where the reading is not the key output
+line	cipher	key_output	reading	class
+5318	R:44 R:73 R:58 R:16 R:88 R:46 R:28 R:15	cabamlos	caba[l]los	marked
+5318	R:19 R:35 R:49 R:20 R:52 R:11 R:46 R:69 R:61	guerrilsa	guerril[l]a	marked
+5318	R:11 R:42 R:84 R:61 R:61 R:25 R:53 R:21	inhaattx	[infantería	marked
+5318	R:50	z	a]	marked
+5318	R:25 R:94 R:28 R:85 R:66	tropu	trop[a]	marked
+5318	R:24 R:67 R:15 R:63 R:26 R:48 R:61 R:52 R:73 R:24	desomparad	des[a]mparad[a]	marked
+5321	R:44 R:28 R:12 R:25 R:20 R:16 R:33 R:61 R:32 R:14 R:25 R:20 R:49	contramaevtre	Contramae[s]tre	marked
+5321	R:44 R:35 R:23 R:36	cubx	Cub[a]	marked
+5322	R:23 R:46 R:61 R:12 R:45 R:28	blango	Blan[c]o	marked
+5322	R:18 R:22 R:86 R:12	kznn	[Gómez]	marked
+5322	R:44 R:16 R:52 R:94 R:11 R:46 R:6? R:95	carril{R:6?}k	Carril[lo]	marked
+5322	R:44 R:46 R:16 R:20	clar	Clar[a]	marked
+5322	R:39 R:75 R:40 R:67	jove	Jo[s]é	marked
+5322	R:88 R:78 R:84 R:71 R:93 R:56	mjhxcf	[Miguel]	marked
+5322	R:76 R:62 R:88 R:83 R:22	gimez	[Gó]mez	marked
+5322	R:38 R:48 R:62 R:52 R:47 R:53 R:66	spiritu	Spíritu[s]	marked
+5322	R:12 R:85	np	n[o]	marked
+5323	A:25 A:37 A:27 A:25 A:40 A:56 A:26 A:79 A:20 A:53 A:16 A:27 A:99	concentracinn	concentraci[ó]n	marked
+5324	M:62 M:35 M:75 M:11 M:18 M:38 M:61 M:30 M:19 M:11 M:55 M:66 M:74	cojcentracion	co[n]centración	marked
+5324	M:76 M:16 M:45 M:11 M:19 M:20	atacam	ataca[r]	marked
+5325	T:55 T:10 T:48 T:20 T:10 T:23 T:30 T:17	partadas	part[i]das	marked
+5325	T:48 T:15 T:60 T:46	ruen	Ruen[es]	marked
+5325	T:28 T:38 T:45 T:52 T:76 T:46	quitin	Qui[n]tín	marked
+5325	T:22 T:30 T:46 T:23 T:44 T:05	bande{T:05}	Bande[ras]	marked
+5330	L:13 L:46 L:12 L:44 L:27 L:23 L:29	veguyta	Vegu[i]ta	i/y
+5330	L:41 L:84	ma	[de]	marked
+5330	L:62 L:24 L:63 L:91 L:42 L:25 L:06 L:88	bviggn{L:06}f	[recorrer]	marked
+5330	L:12 L:44 L:29 L:48 L:29 L:39 L:34 L:11 L:14	guajackbo	Guajac[a]bo	marked
+5330	L:39 L:14 L:25 L:11 L:40 L:27	conboy	con[v]oy	marked
+5334	D:84 D:75 D:51 D:36 D:32 D:44 D:17 D:52 D:63	racioncda	racion[a]da	marked
+5334	D:31 D:69 D:59 D:71 D:63	metia	me[d]ia	marked
+5336	B:25 B:76 B:18 B:15 B:50 B:92 B:67 B:46 B:34 B:82	doscientaf	doscienta[s]	marked
+5336	B:25 B:66 B:18 B:92 B:13 B:82 B:45 B:41 B:17 B:89 B:26 B:39 B:64	desemfocadura	desem[b]ocadura	marked
+5336	B:25 B:22 B:17 B:13 B:50 B:68 B:51 B:39 B:22 B:45	diamitario	di[n]amitario	marked
+5336	B:41 B:76 B:83 B:42 B:18 B:63 B:70 B:87	convsyes	conv[o]yes	marked
+5337	R:29 R:16 R:38 R:25 R:43	hasty	hast[a]	marked
+5337	R:44 R:16 R:31 R:61 R:11 R:11 R:35 R:73 R:87	cabaiiuak	Cabai[g]ua[n]	marked
+5337	R:44 R:75 R:33 R:58 R:47 R:77 R:90 R:24 R:16 R:60	combinadac	combinada[s]	marked
+5337	R:83 R:44 R:97 R:16 R:52 R:62 R:61 R:33 R:20 R:74	echariamrs	echaríam[o]s	marked
+5337	R:69 R:61 R:02 R:09 R:61	sa{R:02}{R:09}a	Sa[nt]a	marked
+5341	Z:27 Z:25 Z:85 Z:23 Z:56 Z:11	mbximo	M[á]ximo	marked
+5342	Z:58 Z:22 Z:19 Z:47 Z:68 Z:74 Z:86	ignorau	ignora[n]	marked
+5342	Z:47 Z:25 Z:52 Z:36 Z:12 Z:31 Z:28 Z:62	obzetivo	ob[j]etivo	marked
+5342	Z:33 Z:74 Z:49 Z:31 Z:56	salim	sali[r]	marked
+5343	D:20 D:71 D:23 D:54 D:70 D:21 D:37	dimigir	di[r]igir	marked
+5346	R:29 R:28 R:15 R:25 R:71 R:46 R:47 R:22 R:16 R:20	hostxlizar	host[i]lizar	marked
+5346	R:44 R:32 R:23 R:20 R:33 R:60 R:28	cebrmco	Cebr[e]co	marked
+5346	R:39 R:28 R:12 R:13 R:63 R:47	jondoi	Jondo[n]	marked
+5393	K:25 K:11 K:55 K:48 K:23 K:21	magiso	Má[x]i[m]o	marked
+5393	K:16 K:23 K:44 K:11	rsta	[e]stá	marked
+5393	K:86 K:47 K:82 K:71 K:66	ganon	[c]anón	marked
+5393	K:58 K:21 K:39 K:61 K:23	sobrs	sobr[e]	marked
+5393	K:38 K:23 K:93 K:11	lsta	[e]stá	marked
+5393	K:25 K:61 K:66 K:68 K:71	mrndo	m[a]ndo	marked
+5393	K:65 K:11 K:16 K:44 K:47 K:22 K:33	partaqe	part[ida]	marked
+5393	K:33 K:06	e{K:06}	[de]	marked
+5393	K:13 K:66 K:74 K:83 K:57 K:99 K:81 K:17 K:54	unlvfxsjo	[provincia]	marked
+5393	K:75 K:96 K:29 K:21 K:10	hozop	[Habana]	marked
+5393	K:21 K:59 K:17 K:26 K:44 K:47 K:32 K:36	objetavo	objet[i]vo	marked
+5393	K:46 K:41 K:96 K:72 K:35 K:62	dlouna	[alg]una	marked
+5394	Z:68 Z:71 Z:27 Z:21 Z:14 Z:58 Z:27 Z:33	remedims	Remedi[o]s	marked
+5395	R:19 R:73 R:88 R:32 R:22	gamez	G[ó]mez	marked
+5395	R:44 R:73 R:3? R:48 R:90 R:42 R:16	ca{R:3?}pana	Ca[m]pana,	marked
+5395	R:22 R:61 R:52 R:73 R:79 R:75 R:22 R:90	zarakoza	Zara[g]oza	marked
+5395	R:20 R:63 R:24 R:52 R:47 R:19	rodrig	Rodrig[o]	marked
+5395	R:87 R:47 R:49 R:42 R:67	kiene	[t]iene	marked
+5395	R:61 R:20 R:53 R:47 R:46 R:67 R:94 R:11 R:16	artileria	arti[ll]ería	marked
+5395	R:52 R:49 R:53 R:16 R:19 R:35 R:61 R:74 R:24 R:11 R:73	retaguasdia	retagua[r]dia	marked
+5396	X:14 X:66 X:42 X:36 X:22 X:19	barcel	Barcel[ona]	marked
+5396	X:32 X:34 X:85 X:07 X:62	jvu{X:07}n	[Miguel]	marked
+5396	X:12 X:43 X:12 X:28 X:67	rdrtj	[Ciges]	marked
+5396	X:04 X:63 X:51 X:22 X:43 X:61 X:31 X:85	{X:04}tvedfgu	[Aparicio]	marked
+5396	X:47 X:93 X:64 X:64 X:28 X:78 X:48 X:02 X:82 X:44 X:38 X:90	nhvvtnu{X:02}bhyf	[comprometido]	marked
+5396	X:55 X:38 X:42 X:23 X:22 X:11 X:28 X:76	syrgentl	s[a]rgent[o]	marked
+5396	X:30 X:66 X:42 X:63 X:92	darta	[c]arta	marked
+5396	X:48 X:12 X:50 X:50 X:47 X:75 X:80	ureente	ur[g]ente	marked
+5396	X:33 X:85 X:70 X:11	quan	[J]uan	marked
+5396	X:64 X:72 X:21 X:28 X:87 X:12 X:03 X:95	victor{X:03}o	Victor[i]o	marked
+5396	X:24 X:63 X:66 X:19 X:24 X:60 X:47 X:18	italihno	itali[a]no	marked
+5396	X:12 X:32 X:50 X:55 X:21 X:24 X:63 X:79	rjescito	[e]jé[r]cito	marked
+5396	X:35 X:11 X:85 X:43 X:56 X:47 X:63 X:50	anudknte	a[y]ud[a]nte	marked
+5396	X:36 X:48 X:92 X:66	cuaa	cu[r]a	marked
+5396	X:36 X:79 X:43 X:56 X:50 X:55 X:68 X:95 X:62 X:43 X:22 X:11 X:54 X:13 X:92	codkespondencia	co[rr]espondencia	marked
+5396	X:79 X:93 X:13 X:55 X:46 X:18	ohispo	o[b]ispo	marked
+5396	X:25 X:18 X:29 X:13 X:11 X:34 X:55 X:28 X:12 X:35 X:21 X:24 X:79 X:47	zominvstracion	[ad]min[i]stración	marked
+5396	X:36 X:58 X:45 X:63 X:79	cglto	c[u]lto	marked
+5397	Z:39 Z:46 Z:11 Z:59 Z:31 Z:64 Z:42 Z:74 Z:46 Z:58 Z:11 Z:33	propiytarios	propi[e]tarios	marked
+5397	Z:56 Z:38 Z:14 Z:58 Z:62 Z:33	madios	m[e]dios	marked
+5397	Z:66 Z:79 Z:37 Z:74	cqna	c[a]na,	marked
+5397	Z:20 Z:54 Z:39 Z:62 Z:68 Z:42 Z:74 Z:46	zeportar	[d]eportar	marked
+5397	Z:56 Z:51	my	m[i]	i/y
+5397	Z:23 Z:27 Z:19 Z:31 Z:45 Z:36 Z:76 Z:42 Z:96	imninente	i[nm]inente	marked
+5399	B:16 B:50 B:20 B:64 B:78 B:46	jibart	Jíbar[o]	marked
+5399	B:17 B:47 B:34 B:32 B:48 B:51 B:89 B:64 B:95	aqanzadas	a[v]anzadas	marked
+5399	B:22 B:32 B:46 B:66 B:83 B:46 B:84 B:49 B:53 B:76	intentpndo	intent[a]ndo	marked
+5399	B:76 B:15 B:33 B:22 B:53 B:35 B:49 B:68 B:70	ocuidente	Oc[c]idente.	marked
+5399	B:44 B:22 B:24 B:93 B:51	limla	[línea]	marked
+5399	B:46 B:63 B:95 B:97 B:06 B:46	tysp{B:06}t	[férrea]	marked
+5399	B:32	n	[y]	marked
+5399	B:94 B:41 B:79 B:83 B:45	bcsno	[plaza]	marked
+5399	B:10	h	[a]	marked
+5399	B:82 B:88 B:52 B:78 B:98 B:64 B:95	fubrzas	fu[e]rzas	marked
+5399	B:44 B:50 B:49 B:60 B:64	linla	lín[e]a	marked
+5400	L:37 L:39 L:87 L:41 L:54 L:97 L:79 L:82	acdmpado	ac[a]mpado	marked
+5400	L:78 L:96 L:89	cpn	c[o]n	marked
+5400	L:33 L:14 L:41 L:68 L:53	fomen	Fomen[to]	marked
+5400	L:15 L:28 L:12 L:44 L:46 L:25	miguen	[s]iguen	marked
+5401	P:32 P:44 P:48 P:24 P:28	canbn	can[ó]n,	marked
+5401	P:29 P:34 P:25 P:14 P:18 P:28 P:19 P:25	fortiner	fortine[s],	marked
+5401	P:27 P:19 P:35 P:45 P:55 P:52 P:60 P:53 P:17	desemparo	des[a]mparo	marked
+5401	P:35 P:93 P:77 P:63 P:60 P:89	salnar	sal[v]ar	marked
+5401	P:79 P:63 P:11 P:10 P:28 P:79 P:45 P:53 P:34 P:66	ingvnieros	ing[e]nieros	marked
+5401	P:53 P:45 P:55 P:76 P:27 P:89 P:34 P:35	remedros	Remed[ios]	marked
+5401	P:44 P:10 P:62 P:83 P:21	avgcu	[avance]	marked
+5401	P:92 P:59 P:32 P:07 P:92 P:76	shc{P:07}se	[rápido]	marked
+5401	P:49	c	[a]	marked
+5401	P:34 P:48 P:92 P:51 P:79 P:05	onsoi{P:05}	[Arroyo]	marked
+5402	U:36 U:15 U:54 U:8? U:50 U:23	ava{U:8?}ce	ava[n]ce	marked
+5402	U:22 U:27 U:81 U:87 U:44 U:52 U:58 U:72 U:33	cienfuego	Cienfuego[s]	marked
+5402	U:22 U:88 U:79 U:85 U:34 U:94 U:51 U:94 U:66 U:58 U:79	constutuyen	const[i]tuyen	marked
+5404	T:27 T:12 T:18 T:22 T:48 T:44	hombre	hombre[s]	marked
+5405	P:90 P:93 P:25 P:14 P:79 P:27 P:60 P:35	yartidas	[p]artidas	marked
+5407	R:15 R:47 R:96 R:66 R:49	sixue	si[g]ue	marked
+5410	X:68 X:19 X:70 X:21 X:22 X:28 X:18 X:55	placetos	Placet[a]s.	marked
+5410	X:31 X:87 X:14 X:24 X:22 X:77 X:63 X:87	gobierto	gobier[n]o	marked
+5410	X:25 X:66 X:53 X:79	zazo	Zaz[a]	marked
+5410	X:76 X:99	lk	L[a]	marked
+5416	D:14 D:?7 D:44 D:94 D:63	h{D:?7}nda	H[o]nda	marked
+5418	E:15 E:29 E:94 E:45 E:12 E:86	fserza	f[u]erza	marked
+5418	E:64 E:19 E:97	drs	d[o]s	marked
+5419	P:14 P:51 P:86 P:45 P:31	tomez	[G]ómez	marked
+5419	P:49 P:57 P:66 P:53 P:93	clsra	Cl[a]ra	marked
+5428	U:12 U:96 U:75 U:74	parv	par[a]	marked
+5428	U:19 U:94 U:80 U:06 U:63 U:33	juc{U:06}ro	Júc[a]ro	marked
+5429	P:56 P:18 P:66 P:94 P:64 P:66 P:70 P:79 P:32 P:97 P:51 P:28 P:76 P:66	dispossicfones	dispossic[i]ones	marked
+5435	R:44 R:16 R:92 R:82 R:75	cauvo	Cau[t]o.	marked
