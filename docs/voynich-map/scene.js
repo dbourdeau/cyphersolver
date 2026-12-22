@@ -1,7 +1,7 @@
 // The 3D landscape for the Voynich origin map. The page works without it: if WebGL is missing, the flat map stays.
 // It keeps the page's own view state v = {k: screen pixels per map pixel, x, y} and only changes how that view is drawn.
 import * as T from './three.module.min.js';
-const EX=3.6/400, FOV=30, LIFT=40, TAN=Math.tan(FOV*Math.PI/360), HW=3895, HH=2385;
+const EX=3.6/400, FOV=30, LIFT=40, TAN=Math.tan(FOV*Math.PI/360), LITE=SMALL()||matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=820, HW=LITE?1948:3895, HH=LITE?1193:2385;   // phones and small tablets get a lighter landscape
 const still=()=>matchMedia('(prefers-reduced-motion:reduce)').matches||!!window.NOANIM;
 const mapEl=document.querySelector('#map'),stageEl=document.querySelector('#stage'),pinsEl=document.querySelector('#pins');
 const lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a,b)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x)};
@@ -13,8 +13,8 @@ const soft=/swiftshader|software|basic render|llvmpipe/i.test(dbg?gl.getParamete
 renderer.autoClear=false;renderer.outputColorSpace=T.LinearSRGBColorSpace;
 
 const img=u=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error('Could not load '+u));i.src=u});
-const big_=!soft&&gl.getParameter(gl.MAX_TEXTURE_SIZE)>=8192&&!matchMedia('(max-width:820px)').matches,sfx=big_?'.webp':'-small.webp';
-const [hi,ni,ai]=await Promise.all(['height.webp','normal'+sfx,'ground'+sfx].map(img));
+const big_=!soft&&gl.getParameter(gl.MAX_TEXTURE_SIZE)>=8192&&!matchMedia('(max-width:820px)').matches,sfx=LITE?'-mobile.webp':big_?'.webp':'-small.webp';
+const [hi,ni,ai]=await Promise.all([LITE?'height-mobile.webp':'height.webp','normal'+sfx,'ground'+sfx].map(img));
 const heights=(()=>{const c=document.createElement('canvas');c.width=HW;c.height=HH;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(hi,0,0);
   const p=x.getImageData(0,0,HW,HH).data,o=new Float32Array(HW*HH);for(let i=0;i<o.length;i++)o[i]=(p[i*4]*256+p[i*4+1])/12*EX;return o})();
 function hAt(x,y){const u=cl(x/W*HW-.5,0,HW-1.01),w=cl(y/H*HH-.5,0,HH-1.01),i=u|0,j=w|0,a=u-i,b=w-j,q=(m,n)=>heights[(j+n)*HW+i+m];return (q(0,0)*(1-a)+q(1,0)*a)*(1-b)+(q(0,1)*(1-a)+q(1,1)*a)*b}
@@ -51,7 +51,7 @@ add(new T.SphereGeometry(20000,48,24),mat(`varying vec3 d;void main(){d=position
 c+=s*(.35+.65*sin(uT*(.6+r.a*2.)+r.g*30.)*.5+.3)*vec3(.8,.9,1.)*(1.-smoothstep(.05,.22,uSun.y));gl_FragColor=vec4(c,1.);}`),-10).material.depthWrite=false;
 
 /* land and water */
-const seg=soft?[324,198]:[1623,994];
+const seg=soft?[324,198]:LITE?[649,397]:[1623,994];
 add(new T.PlaneGeometry(1,1,...seg),mat(`varying vec2 q;varying vec3 p;void main(){q=vec2(position.x+.5,.5-position.y);p=vec3(q.x*SIZE.x,texture2D(tH,q).r,q.y*SIZE.y);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
 `varying vec2 q;varying vec3 p;void main(){
 vec3 alb=pow(texture2D(tA,q).rgb,vec3(2.2));float bw=dot(alb,vec3(.3,.59,.11));float snow=smoothstep(.16,.42,min(alb.r,alb.b))*smoothstep(8.,16.,p.y);alb=mix(mix(vec3(bw),alb,.86)*vec3(1.16,1.,.74),vec3(bw)*vec3(1.22,1.28,1.38),snow);alb=1.-exp(-alb*1.55);vec3 nm=texture2D(tN,q).rgb;vec2 s=nm.rg*2.-1.;float near=smoothstep(1500.,350.,uD);
@@ -68,7 +68,7 @@ float mist=exp(-max(p.y,0.)*.45)*smoothstep(.45,.85,fbm(p.xz*.0062-vec2(uT*.004,
 gl_FragColor=vec4(haze(c,p),1.);}`));
 
 /* a sea of cloud that hides the edge of the map */
-const NL=soft?2:9;for(let L=0;L<NL;L++)add(new T.PlaneGeometry(1,1),mat(`uniform float uL;varying vec3 p;void main(){p=vec3(position.x*26000.+SIZE.x*.5,uL*70.+5.,-position.y*26000.+SIZE.y*.5);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+const NL=soft?2:LITE?4:9;for(let L=0;L<NL;L++)add(new T.PlaneGeometry(1,1),mat(`uniform float uL;varying vec3 p;void main(){p=vec3(position.x*26000.+SIZE.x*.5,uL*70.+5.,-position.y*26000.+SIZE.y*.5);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
 `uniform float uL;varying vec3 p;void main(){vec2 b=min(p.xz,SIZE-p.xz);float e=min(b.x,b.y);if(e>420.)discard;vec2 q=p.xz*.0031+vec2(uT*.0050,uT*.0018);
 float big=ns(q*.42+11.),n=fbm(q);float cov=max(smoothstep(190.,-110.,e+(big-.5)*280.+(n-.5)*330.)*smoothstep(410.,260.,e),smoothstep(150.,30.,e+(n-.5)*300.+(big-.5)*190.));float den=cov*(.62+.50*big)+(n-.5)*1.15-smoothstep(230.,400.,e)*.8;float th=.16+uL*.62;float a=smoothstep(th,th+.13+.10*uL,den);if(a<.004)discard;
 float k=fbm(q+uSun.xz*.085),up=clamp((den-th)*1.7,0.,1.);float l=clamp(.34+(n-k)*4.2+uL*.50-up*.34,0.,1.);l*=mix(1.,.55+.45*smoothstep(.0,.5,uL),.8);
@@ -111,10 +111,10 @@ let day=.86;function sun(t){const a=(60+245*t)*Math.PI/180,alt=(5+47*Math.sin(Ma
  U.uSunC.value.set(i,lerp(.58,.945,w)*i,lerp(.30,.86,w)*i);U.uAmb.value.set(lerp(.20,.20,w),lerp(.23,.26,w),lerp(.33,.36,w));U.uHor.value.set(lerp(.52,.30,w),lerp(.34,.40,w),lerp(.27,.54,w));U.uZen.value.set(lerp(.07,.075,w),lerp(.12,.19,w),lerp(.27,.47,w));run(shadow,rtS)}
 
 /* camera: the page's v, plus a heading, a tilt and the free spot on screen that the view centres on */
-const C={az:0,off:0,px:0,py:0,ex:1};let pr=Math.min(devicePixelRatio||1,soft?.6:1.75),cw=0,ch=0,moved=0;
+const C={az:0,off:0,px:0,py:0,ex:1};let pr=Math.min(devicePixelRatio||1,soft?.6:LITE?1.5:1.75),cw=0,ch=0,moved=0;
 const tilt=()=>cl(lerp(.74,1.02,sm(-1.05,.75,Math.log(v.k)))+C.off,.015,1.3);
 function size(){const w=mapEl.clientWidth,h=mapEl.clientHeight;if(!w||!h)return;cw=w;ch=h;renderer.setPixelRatio(pr);renderer.setSize(w,h,false);const x=Math.max(2,Math.round(w*pr)),y=Math.max(2,Math.round(h*pr));rt?.dispose();chain.forEach(c=>c.dispose());
- rt=new T.WebGLRenderTarget(x,y,{type:T.HalfFloatType,samples:soft?0:4});chain=[];for(let i=1;i<=6&&(y>>i)>4;i++)chain.push(new T.WebGLRenderTarget(Math.max(1,x>>i),Math.max(1,y>>i),hf));fin.uniforms.r.value.set(x,y);U.uDpr.value=pr}
+ rt=new T.WebGLRenderTarget(x,y,{type:T.HalfFloatType,samples:soft?0:LITE?2:4});chain=[];for(let i=1;i<=6&&(y>>i)>4;i++)chain.push(new T.WebGLRenderTarget(Math.max(1,x>>i),Math.max(1,y>>i),hf));fin.uniforms.r.value.set(x,y);U.uDpr.value=pr}
 const tx=()=>(C.px-v.x)/v.k,ty=()=>(C.py-v.y)/v.k,setT=(x,y)=>{v.x=C.px-x*v.k;v.y=C.py-y*v.k};
 const VP=new T.Matrix4(),P3=new T.Vector3(),RAY=new T.Vector3();
 function look(){if(mapEl.clientWidth!=cw||mapEl.clientHeight!=ch)size();const X=tx(),Y=ty(),t=tilt(),d=ch/(2*v.k*TAN);cam.aspect=cw/ch;cam.setViewOffset(cw,ch,cw/2-C.px,ch/2-C.py,cw,ch);
@@ -130,8 +130,8 @@ PAN=(o,n)=>{const a=ground(...o),b=ground(...n);v.x+=(b[0]-a[0])*v.k;v.y+=(b[1]-
 const zoomNow=(x,y,f)=>{const g=ground(x,y),X=tx(),Y=ty();v.k=cl(v.k*f,.24,3.8);setT(X,Y);look();const n=ground(x,y);setT(X+g[0]-n[0],Y+g[1]-n[1]);draw()};
 zoomAt=function(x,y,f){cancelAnimationFrame(anim);if(still())return zoomNow(x,y,f);zq=cl(zq+Math.log(f),-1.6,1.6);zp=[x,y]};
 const HEAD=[0,-.16,-.26,.10,.20,-.22,.16,-.30,0,-.12,.12,.24];
-fly=function(cx,cy,k){cancelAnimationFrame(anim);if(cx==2140&&cy==1080){cx=2030;cy=1190;k*=.92}zq=0;const w=mapEl.clientWidth,h=mapEl.clientHeight,small=w<=820;
- const ox=small?w/2:(336+(card.hidden?w:w-408))/2,oy=small&&!card.hidden?h*.26:tour.hidden?h/2:Math.max(120,(h-tour.offsetHeight)/2+14);
+fly=function(cx,cy,k){cancelAnimationFrame(anim);if(cx==2140&&cy==1080){cx=2030;cy=1190;k*=.92}zq=0;const w=mapEl.clientWidth,h=mapEl.clientHeight,small=SMALL();
+ const ox=small?spot(w,h)[0]:(336+(card.hidden?w:w-408))/2,oy=small?spot(w,h)[1]:tour.hidden?h/2:Math.max(120,(h-tour.offsetHeight)/2+14);
  const a={X:tx(),Y:ty(),l:Math.log(v.k),px:C.px,py:C.py,az:C.az,off:C.off},b={X:cx,Y:cy,l:Math.log(cl(k,.24,3.8)),px:ox,py:oy,az:step>=0?HEAD[step%HEAD.length]:0,off:step>=0||!card.hidden?.06:0};
  const set=e=>{const q=n=>a[n]+(b[n]-a[n])*e;v.k=Math.exp(q('l')-Math.sin(Math.PI*e)*dip);C.px=q('px');C.py=q('py');C.az=q('az');C.off=q('off');setT(q('X'),q('Y'));draw()};
  const dist=Math.hypot(b.X-a.X,b.Y-a.Y)*Math.exp(Math.min(a.l,b.l)),dip=Math.min(.42,dist/2600);if(still()){set(1);return}
@@ -149,7 +149,7 @@ const zoom=document.querySelector('#zoom'),btn=(l,h,f)=>{const b=document.create
 const glide=(az,off)=>{cancelAnimationFrame(anim);const a=[C.az,C.off],t0=performance.now();if(still()){C.az=az;C.off=off;return draw()}(function f(t){const p=cl((t-t0)/700,0,1),e=1-(1-p)**3;C.az=lerp(a[0],az,e);C.off=lerp(a[1],off,e);draw();if(p<1)anim=requestAnimationFrame(f)})(t0)};
 const north=btn('Face north','<svg viewBox="-12 -12 24 24" width="24" height="24" style="display:block;margin:auto"><path d="M0-10 5 0H-5Z" fill="#ff8a65"/><path d="M0 10 5 0H-5Z" fill="#cfd8dc"/></svg>',()=>glide(0,C.off<-.4?-2:0));
 const flat=btn('Switch between tilted and straight-down view','<span style="font-size:15px;font-weight:700">2D</span>',()=>glide(0,C.off<-.4?0:-1.1));
-const lt=document.createElement('div');lt.className='time';lt.innerHTML='<label for="sun"><span>Sunlight</span><output id="so"></output></label><input id="sun" type="range" min="0" max="1" step=".01"><small>Drag to move. Right-drag to turn and tilt.</small>';
+const lt=document.createElement('div');lt.className='time';lt.innerHTML='<label for="sun"><span>Sunlight</span><output id="so"></output></label><input id="sun" type="range" min="0" max="1" step=".01">'+(LITE?'':'<small>Drag to move. Right-drag to turn and tilt.</small>')+'';
 document.querySelector('#yr').closest('.time').after(lt);const sl=lt.querySelector('input'),so=lt.querySelector('output');sl.value=day;
 const name=t=>t<.18?'dawn':t<.4?'morning':t<.62?'midday':t<.84?'afternoon':'dusk';so.textContent=name(day);sl.oninput=()=>{day=+sl.value;so.textContent=name(day);sunA=null;sun(day)};let sunA=null;
 
@@ -175,7 +175,7 @@ mapEl.insertBefore(canvas,pinsEl);C.px=mapEl.clientWidth/2;C.py=mapEl.clientHeig
 {const w=mapEl.clientWidth,h=mapEl.clientHeight,X=(w/2-v.x)/v.k,Y=(h/2-v.y)/v.k;setT(X,Y)}
 size();sun(day);document.body.classList.add('gl3');stageEl.style.display='none';
 const h0=location.hash.slice(1);
-if(!h0&&!still()&&sel==null&&step<0){v.k*=.62;C.off=.32;C.az=-.5;setT(2300,1500);draw();intro=1;C.ex=.12;sunA=performance.now();home()}
-else if(step>=0)go(step);else if(sel)fly(sel.x,sel.y,Math.max(v.k,.75));else{const k=mapEl.clientWidth<=820?.36:Math.max(mapEl.clientHeight/2300,mapEl.clientWidth/3700);fly(2140,1080,k)}
+if(!h0&&!still()&&!LITE&&sel==null&&step<0){v.k*=.62;C.off=.32;C.az=-.5;setT(2300,1500);draw();intro=1;C.ex=.12;sunA=performance.now();home()}
+else if(step>=0)go(step);else if(sel)fly(sel.x,sel.y,Math.max(v.k,.75));else{home()}
 draw();marks(1);render();requestAnimationFrame(loop);canvas.classList.add('in');
 if(h0=='test3')boot('test');
