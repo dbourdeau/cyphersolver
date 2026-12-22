@@ -78,3 +78,41 @@ No earlier decipherment found:
 - `decode.py` — mechanical decipherment and counts from the CTTS transcription and key.
 - `validation.tsv` — letter-sign pairs for `docs/_validate.py`.
 - `profile.json`
+---
+
+## Update (22 Dec 2026): Contemporary Bellin 1625 Key Material and Newly Discovered Bare London Dispatch of 9/19 April 1625 (`R0002224`)
+
+Following the 19 Dec 2026 key-material lead noted above (`Riksarkivet, Skrivelser till konungen, SE/RA/1133/1133.07/~/29`, `R0002224`, Public Domain Mark 1.0), full-resolution IIIF inspection of images `00085R-00091L` yielded two additions under the one-key rule (preserving all of George Lasry's `R4336-R4337` files and credits intact):
+
+### 1. Contemporary Key Verification & Corrections (`key_bellin_1625.tsv`, `R0002224` images `00085R-00089L`)
+
+Images `00085R-00087L` (*"Resolutio Donnee en Galea a Mr Bellin"*) and `00087R-00089L` (endorsed *"Hiebei communizirte abschriftt, samt aus der M[r. Bellin] Ziffern zu deziffriren"*) form a line-for-line glossed/bare twin pair in the exact same `3x24` (`+24`) homophonic letter matrix (`16-87`) and alphabetical 3-digit nomenclator as `lasry2026/ctts/key.txt`. Extracting all 72 letter homophones and 40 contemporarily glossed 3-digit codes (`119-872`) settles several tentative entries from `R4336-R4337` (while leaving `628` and `701` absent from the Bellin text):
+
+- **Three letters previously unused in `R4336-R4337` are now directly attested:** `27 = w` (*Weser*, `00088L` L02), `35 = y` and `59 = y` (*Roys*, `00088L` L12; *pays*, `00088L` L04; *Roy* x4 on `00090R-00091L`), and `39 = z` (*quatorze*, `00087R` L16; *zele*, `00091L` L03).
+- **Direct corrections to tentative codes in `lasry2026/ctts/key.txt`:**
+  - `258`: Lasry `consilia?` -> contemporary gloss **`Contribuer`** (`00085R` L06 *Contribuere*), fitting `R4337 P3` (*"et sua [258] promittit. Mentio jam facta fuit m/500 librarum turnensium"*).
+  - `636`: Lasry `princeps?` -> contemporary gloss **`Paix` (`Pax`)** (`00086R` L18, L21 *payx*), fitting `R4336 P1` (*"Palatinatu et [636] restituendis"* = restoring the Palatinate and Peace).
+  - `670`: Lasry `proceres?` -> contemporary gloss **`Princes` (`Principes`)** (`00086R` L11, L15; `00087L` L13 *Princes*).
+- **Tentative codes confirmed by contemporary glosses:** `238 = Confoederation`, `240 = Confoederats`, `363 = Electeur de Brandebourg`, alongside `418 = Galie` (France), `428 = Allemagne`, `517 = Ambassadeur`, `620 = Palatinat`, `738 = Roy de France`, `740 = Roy d'Angleterre`, `746 = Roy de Suede`.
+- **Variant `744`/`745` in the Bellin copy:** In `R4336` (Feb 1625), `744 = Rex`, `745 = Rex Daniae`, `746 = Rex Sueciae`. In the Bellin Resolution copy (`00085R-00088L`), `744` is glossed *Roy de Danmark* (`00086L` L17), `745` is glossed *Roy de Suede* once (`00085R` L02 / `00087R` L01), and `746` is glossed *Roy de Suede* three times (`00086L` L01, L06, L14) - apparently a copyist/encipherer shift of 1 on two tokens in the Bellin text; George Lasry's `744`/`745`/`746` assignments on `R4336` remain unchanged.
+
+### 2. Newly Discovered Bare French London Dispatch of 9/19 April 1625 (`R0002224` images `00089R-00091L`)
+
+Immediately following the Bellin Resolution sits a **completely bare, unglossed French dispatch** from London dated `Londres ce 19/9 Avril.` [1625] (13 days after King James I's death and King Charles I's accession), addressed to *"Madame"* (Queen Elizabeth of Bohemia, *"De Vre Alte."*). Cipher passages occupy the final paragraph of `00090R` and the top of `00091L` (**17 spelled-out homophonic words = 107 letter tokens** + **16 nomenclator tokens**, **33 cipher words/codes total**; **22/33 = 66.7%** read cleanly from `key_bellin_1625.tsv`, `read in part`).
+
+- **Pre-registered blind holdout validation (prior to unification into `rusdorff1625`):** Before viewing `00090R-00091L` or running any decryption on it, two independent blind AI reader sessions transcribed `00090R-00091L` (`120/122` cipher groups exact match), and the 72-cell `+24` letter table from `00085R-00089L` plus the raw blind transcription and independent repo lexicon (`lang/lexicons/fr.json.gz`, 43,518 words) were frozen and pushed to `Precatio/cyphersolver@ec5385baf7c` (branch `rusdorff1625_london`) before running `tools/holdout/measure.py` once (`Precatio/cyphersolver@86ff91a65b2`): `107` groups, coverage `0.9813`, `lex` score `0.8190` vs `200` shuffled controls best `0.1905`, mean `0.0495 +/- 0.0466` (`z = +16.53`, `0/200`, `p = 0.005`, bar `0.45`) -> **`VALIDATED`**. (Not copied into `targets/rusdorff1625/verification/` because the frozen manifest commit records the pre-unification path.)
+- **Deterministic replay:** `python3 targets/rusdorff1625/verify_1625_04_09.py` verifies `decryption_1625_04_09.txt` (17/17 spelled words, 106/107 letter tokens, 7/16 nomenclator tokens) and 7 sample Bellin glosses including `w`, `y`, and `z`.
+
+## Transcription doubts (`R0002224` 00090R-00091L)
+
+Two independent AI reader sessions (Reader A and Reader B) transcribed `00090R-00091L` blind from 4K Riksarkivet IIIF scans (`120/122` cipher groups agreed before adjudication). No human eye-check was performed.
+
+- `[3/8]6` (`00090R` L05, in `80, [3/8]6, 74, 40, 71, 62, 56, 58.`) - read: `86`; checked: image, decode, transcription; both blind readers flagged `[3/8]6`; 6x zoom shows closed lower loop and pinched waist of `8` (`86 = s`, decoding `espauser` = *espouser* with scribal slip `40=a` for `46=o`, counted as a hole).
+- `6[4/7]` (`00090R` L06, in `37, 6[4/7], 28, 16, 61, 80.`) - read: `64`; checked: image, decode, transcription; Reader A read `64` cleanly, Reader B flagged `6[4/7]` favoring `4`; 6x zoom confirms horizontal crossbar of `4` (`64 = a`, decoding `madame`).
+- `15` (`00090R` L08, in `20, 23, 29, 25, 18, 17, 21, 15, 37.`) - read: `15` (scribal slip for `16 = a`); checked: image, decode, transcription; both blind readers and 6x zoom confirm clear `15` (outside `16-87`), producing `bukingh[?15]m` -> `bukingh{+a}m` (counted as a hole).
+- `316` (`00090R` L08, `le 316. de Bukingham`) - read: `316`; checked: image, transcription; both blind readers and 6x zoom confirm `316` (not `356`, the `DUX` code in `lasry2026`; either an alternate code or copyist slip `1` for `5`, left as hole `[?316]`).
+
+## Remaining gaps (`R0002224` 00090R-00091L)
+
+- 7 distinct unglossed nomenclator codes across 9 occurrences on `00090R-00091L` (`114` x2, `263` x2, `316`, `455`, `542`, `626`, `677^res`) - blocker: no-key-material; not attested on `00085R-00089L` (alphabetical/historical candidates noted in `translation_1625_04_09.md` only).
+- 2 single-digit scribal slips on `00090R` (`40=a` for `46=o` in `esp{+o}user`, `15` for `16=a` in `bukingh{+a}m`) - blocker: garble; counted as holes in the 22/33 read share.
