@@ -154,7 +154,8 @@
     "models": [
       "OpenAI Codex",
       "Anthropic Claude",
-      "Google Gemini"
+      "Google Gemini",
+      "Gemini Helium High"
     ],
     "tools": [
       "Historical Portuguese character language model",
@@ -213,6 +214,15 @@
       "date": "2026-12-11",
       "kind": "access",
       "what": "Checked the reuse terms of the Academia das Ciências de Lisboa scans (Regulamento de obtenção e utilização de imagens, 2 November 2023): any use of its images needs prior authorisation (art. 5.1) and alteration of the original image is forbidden (5.4), so no crop of the cipher was cut for the write-up page; it links the public PDFs instead.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "technique": [
+        "manual reconstruction"
+      ],
+      "what": "Independent blind verification (Jakub Frąckiewicz, AI-assisted with Gemini Helium High; no human palaeographer check) of all 309 cipher groups across all 4 letters (ma0554_md.pdf pp. 45-46, 49, 228, 275): 304/309 (98.38%) raw exact, 307/309 (99.35%) normalized agreement (17010330: 85/85, 17010406: 125/125, 17020426: 50/50, 17020731: 47/49). Frozen blind LF SHA-256 49f22efb7631002e571af313620fba5952e22821298efe3acdb497a9dbad2dad. Two ink discrepancies in 17020731: #2 reads 36 (nam, not 56 nim; resolves [?nim]) and #26 reads 26 (literal ncutros, probable scribal slip for 16 neutros). Existing transcriptions, readings, and scores left unchanged; see verification_kubafracek/report.md.",
       "result": "worked"
     }
   ],
@@ -280,7 +290,8 @@
     "verification": [
       "matched control",
       "historical consistency",
-      "statistical test"
+      "statistical test",
+      "independent verification"
     ],
     "credits": [
       {
@@ -288,6 +299,12 @@
         "role": "new cipher with solution",
         "date": "2026-12-11",
         "note": "Craig Vander Galien directed the transcription, recovery and checks with AI tools."
+      },
+      {
+        "who": "kubafracek",
+        "role": "verification",
+        "date": "2026-12-22",
+        "note": "Independent blind verification of all 309 groups across 4 letters (AI-assisted with Gemini Helium High; 307/309 normalized, 2 ink discrepancies documented in 17020731)."
       }
     ],
     "texts": [
