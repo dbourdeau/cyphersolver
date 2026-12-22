@@ -1,6 +1,6 @@
 # krag1660 (Catalogue #5490, #5491, #5492, #5493): Frederick III's Chancery and Otto Krag / Gosche von Buchwaldt (The Hague, 1660)
 
-Status: read in part (#5491, #5492, #5493 read at 100% of cipher words using key `K3` extended by 1 Stratum-1 homophone `66=z` and 5 Stratum-2 codes in `key_5491_5493.tsv`; #5490 Dispatch No. 12 remains `decoded, not read` at 303 of 500 words = 60.6% across Frames 21r-22l).
+Status: read in part (#5491 read at 20/21 = 95.2%; #5492 read in part at 41/47 = 87.2%; #5493 read in part at 15/17 = 88.2% using rebuilt key `K3` extended by `66=z` and 5 Stratum-2 codes in `key_5491_5493.tsv`, counting every repaired slip/uncertain word as a hole; #5490 Dispatch No. 12 remains `decoded, not read` at 303 of 500 words = 60.6% across Frames 21r-22l).
 
 ## Document and Archival Context
 
@@ -189,9 +189,9 @@ Because `docs/_check_reading.py` reports `not a reading` and unanchored nomencla
 
 Three open catalogue dispatches written by Otto Krag and Gosche von Buchwaldt in The Hague to King Frederick III in February-April 1660 (Rigsarkivet, TKUA Speciel del, Nederlandene, Arkivalieronline unit `261380`) use the exact same key `K3` (`key.tsv`, Stratum 1 `1-99` and Stratum 2 `100-2025+`), written in German prose with interspersed cipher runs:
 
-- **Catalogue #5491** (28 Feb / 9 Mar 1660, frame `263r`, scan `48902001`; dated/signed on `264r`, `48902002`): 85 numeric groups (33 distinct, 0 unread), 21/21 cipher words read (20 verbatim using `66 = z`, 1 single-letter scribal omission `f{+r}ieden`). Files: `transcription_5491.txt`, `decryption_5491.txt`, `reading_5491.md`, `translation_5491.md`.
-- **Catalogue #5492** (26 Mar / 5 Apr 1660, frames `277r`, `278r`, `279l`, scans `48902015-48902017`; signed on `279r`): 3 cipher blocks, 218 numeric groups (52 distinct, 0 unread), 47/47 cipher words read (44 verbatim, 3 marked scribal/margin repairs `al{s/t}o`, `mocht{e/c}n`, `sa{+c}he`, plus 1 clear-text ink-blot loss `[blot:er]wegen`). Files: `transcription_5492.txt`, `decryption_5492.txt`, `reading_5492.md`, `translation_5492.md`.
-- **Catalogue #5493** (3 / 13 Apr 1660, frame `284r`, scan `48902022`; dated/signed on `285l`, `48902023`): 69 numeric groups (27 distinct, 0 unread), 100% Stratum 1 (`1-99`), 17/17 cipher words read (16 verbatim, 1 single-letter scribal omission `{+i}st`). Files: `transcription_5493.txt`, `decryption_5493.txt`, `reading_5493.md`, `translation_5493.md`.
+- **Catalogue #5491** (28 Feb / 9 Mar 1660, frame `263r`, scan `48902001`; dated/signed on `264r`, `48902002`): 85 numeric groups (33 distinct, 0 unread), **20/21 cipher words read (95.2%, `read`)** - 1 hole (single-letter scribal omission `f{+r}ieden`, counted as a hole under the rebuilt-key rule). Clear text `f263r_L07` corrected to `Schweden machen`. Files: `transcription_5491.txt`, `decryption_5491.txt`, `reading_5491.md`, `translation_5491.md`.
+- **Catalogue #5492** (26 Mar / 5 Apr 1660, frames `277r`, `278r`, `279l`, scans `48902015-48902017`; signed on `279r`): 3 cipher blocks, 218 numeric groups (52 distinct, 0 unread), **41/47 cipher words read (87.2%, `read in part`)** - 6 holes (3 repaired slips `al{s/t}o`, `mocht{e/c}n`, `sa{+c}he`; `[?b]erkennen` at `f278r_L04-L05` where `2` stands at the edge before `erkennen` against marginal `zuerkennen`; and `[?s]` + `[?aleinen]` in `f279l_L03` `damit [?s] [?aleinen] schaden tuhn` against marginal `... ihnen auch ... thuen bey ... tractaten`; plus clear-text ink-blot loss `[blot:er]wegen`). Clear text `f277r_L01` corrected to `deswegen fort gesandt`, and Block 3 translation/context corrected for German *damit* ("so that", not "lest"). Files: `transcription_5492.txt`, `decryption_5492.txt`, `reading_5492.md`, `translation_5492.md`.
+- **Catalogue #5493** (3 / 13 Apr 1660, frame `284r`, scan `48902022`; dated/signed on `285l`, `48902023`): 69 numeric groups (27 distinct, 0 unread), 100% Stratum 1 (`1-99`), **15/17 cipher words read (88.2%, `read in part`)** - 2 holes (`d{+e}ren` from `4 36 21 6 = ddren` on `f284r_L01`, closed-loop `6` verified on full-size scan; and single-letter scribal omission `{+i}st` on `f284r_L05`). Files: `transcription_5493.txt`, `decryption_5493.txt`, `reading_5493.md`, `translation_5493.md`.
 
 ### Six Newly Attested Key Entries (`key_5491_5493.tsv`)
 
@@ -216,9 +216,10 @@ The initial blind double transcription was performed by two isolated AI sessions
 - `97` (#5492 f277r_L02) - read: 97; checked: image, decode, transcription; confirmed `97` by human eye (Viktor Kvant), scribal slip `97` (`t`) for adjacent `96` (`s`) in `al{s/t}o`.
 - `23 3 16` (#5492 f277r_L06) - read: 23 3 16; checked: image, decode, transcription; confirmed `23 3` and cursive `b`-shaped `6` in `16` by human eye (Viktor Kvant), scribal slip `3` (`c`) for `6` (`e`) in `mocht{e/c}n`.
 - `22 1 / 9 74` (#5492 f278r_L01-L02) - read: 22 1, 9 74; checked: image, decode, transcription; confirmed by human eye (Viktor Kvant) that no dot separates `22` and `1` (`221.`) and left-margin gloss overlaps the start of L02 (`P` before `9 74`), obscuring the `c` group of `sa{+c}he`.
-- `2 / 74 21` (#5492 f278r_L04-L05) - read: 2, 74 21; checked: image, decode, transcription; confirmed by human eye (Viktor Kvant) around the ink blot/paper fold before clipped `12 6 16 49 37 89`.
+- `2 / 74 21` (#5492 f278r_L04-L05) - read: 2 (`b`), 74 21; checked: image, decode, transcription; `2` sits at the edge of L04 before `erkennen` (`[?b]erkennen`, marked as a hole; marginal note has `zuerkennen`, so `2` may be a clipped `29` = `z` or writer's slip).
+- `36` (#5493 f284r_L01) - read: 36 (`d`); checked: image, decode, transcription; corrected from `37` after PR #2616 image review and re-check on full-size scan `48902022` - closed loop of `6` matches `36` on L04, giving `4 36 21 6 = ddren` (writer's slip `d{+e}ren`, counted as a hole).
 - `74 16` (#5491 f263r_L02) - read: 74 16; checked: image, decode, transcription; Reader B flagged missing dot (`7416?`), 6x zoom shows `74` (`e`) + `16` (`n`, hooked-foot `1` matching `16` throughout) before virgule (`befahren`).
-- `37` (#5491 f263r_L03, #5492 f278r_L01, #5493 f284r_L01/L03/L04/L05) - read: 37; checked: image, decode, transcription; scribe's `7` carries a small horizontal left hook that both blind readers flagged as `34?`/`37?`; 6x zoom confirms hooked `7` (`37 = e`) in `werden`, `diese`, `deren`, `couuert`, `ander`, `gesendet`.
+- `37` (#5491 f263r_L03, #5492 f278r_L01, #5493 f284r_L03/L04/L05) - read: 37; checked: image, decode, transcription; scribe's `7` carries a small horizontal left hook that both blind readers flagged as `34?`/`37?`; 6x zoom confirms hooked `7` (`37 = e`) in `werden`, `diese`, `couuert`, `ander`, `gesendet`.
 - `16` (#5491 f263r_L04-L05) - read: 16; checked: image, decode, transcription; Reader A/B read `26` under interlinear gloss, 6x zoom shows curved-foot `16` (`n`) in `f{+r}ieden` and `aufzuhalten`.
 - `97` (#5491 f263r_L05) - read: 97; checked: image, decode, transcription; Reader A/B read `94`, 6x zoom confirms hooked `7` (`97 = t`) in `ist`.
 - `17` (#5492 f277r_L04, f279l_L01-L02, #5493 f284r_L03/L04/L05/L06) - read: 17; checked: image, decode, transcription; scribe's hooked `7` in `17` (`o`) resembled `14` (`m`) to both blind readers; 6x zoom confirms `17` (`o`) in `durchkommen`, `so`, `moglich`, `couuert`, `post`, `fort`, `worden`.
@@ -235,6 +236,7 @@ The initial blind double transcription was performed by two isolated AI sessions
 ## Remaining gaps
 
 - Unanchored codes across Frames 21r-22l (86 distinct 3-4-digit nomenclator types [96 tokens] and 3 open Stratum-1 types [4 tokens]) - blocker: open-codes; Letter A (frames 5r-9r, Blocks 1-4, bundled in LETTER-A.md and LETTER-A-CODES.tsv), unit 261375 frames f10-f20 & f23-f29, and external unit 261383/261380 glosses (verbatim snippets recorded; scans not in repository) have been aligned and mined, and remaining singletons require additional 1660 Hague witnesses.
+- Nine confirmed in-ink writer's slips, edge damage, or uncertain words across `#5491-#5493` (`#5491`: `F{+r}ieden`; `#5492`: `al{s/t}o`, `mocht{e/c}n`, `Sa{+c}he`, `[?b]erkennen`, `[?s]`, `[?aleinen]`; `#5493`: `d{+e}ren`, `{+i}st`) - blocker: illegible; counted as holes under the rebuilt-key rule (`#5491` 20/21 = 95.2% `read`, `#5492` 41/47 = 87.2% `read in part`, `#5493` 15/17 = 88.2% `read in part`).
 
 ## Escalation
 
