@@ -1,0 +1,213 @@
+{
+ "schema_version": 1,
+ "target": "orleans1706",
+ "title": "Philippe d'Orléans, Grenoble, 30 October 1706 (AD Isère 1 J 1300): numbers and period clear text transcribed, alignment test (initial criterion not reached, corrected criterion reached), partial key not validated",
+ "documents": [
+  {
+   "id": "adi-1J1300",
+   "read": "not read",
+   "shelfmark": "Archives départementales de l'Isère, 1 J 1300",
+   "date": "30 Oct 1706",
+   "year": 1706,
+   "country": "France",
+   "route": "Grenoble -> addressee not named",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time written line by line above each line of numbers, same hand and size as the numbers; none for L17 (two numbers before the signature).",
+    "partial": true
+   },
+   "length": {
+    "tokens": 230,
+    "distinct": 118,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two blind model readers from private images of the Archives départementales de l'Isère (not published); consensus in transcription.txt",
+    "image_quality": "good",
+    "notes": "14 disagreements and 3 shared doubts between the readers, marked in brackets; one reading by the contributor of these places (an indication only, consensus unchanged); no person has checked the other numbers against the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "Numbers of 1 to 3 digits (5 to 492), colon-separated, one number for about one syllable of the clear text; a hand alignment with the clear text of the time suggests letters, syllables and words, with homophones; not validated",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "1 to 3 digits"
+  },
+  "distinct_symbols": 118,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "The system type is not established: the partial key is an alignment hypothesis."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Clear text of the time between the lines of the letter itself. Nothing for 1 J 1300 in catalogue.json, research/leads.json, unsolved.htm, targets/, docs/ or the 50 open pull requests (main 3c1f9e85387, 21 Dec 2026); web search found no study or key. Not checked: the war-ministry volume of Oct-Dec 1706 at the Service historique de la Défense. DECODE and Cryptiana searched 22 Dec 2026: nothing for this letter or its cipher.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "A person obtained the images from the archive and chose the target. Model agents transcribed the numbers and the clear text, ran the alignment and wrote up. The contributor read the 17 doubtful places and 7 control items once; no person has checked the other numbers against the images.",
+  "models": [
+   "Claude agents (Anthropic); versions not recorded",
+   "Claude Opus 5.6 (hand alignment and searches of 22 Dec 2026)"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Numbers of 17 lines transcribed by two blind model readers; consensus with 14 disagreements and 3 shared doubts; period clear text of 16 lines transcribed separately.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "statistics",
+   "technique": [
+    "EM alignment",
+    "beam/DP decoding"
+   ],
+   "what": "Sub-test on L1-L12 only (4-fold cross-validation, nine parameter settings): best pooled M 0.36, best shuffled control 0.145; the initial criterion (M >= 0.85) judged unreachable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "prediction",
+   "technique": [
+    "EM alignment",
+    "statistical test"
+   ],
+   "what": "One run, protocol hashed before it, corrected criterion declared (level 1: M >= 0.35, +0.15 over the best of 250 controls, C >= 0.40): held-out L13-L16, C 0.56, M 0.44 against controls up to 0.197; level 1 reached, initial criterion (level 0) not reached.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Partial key from L1-L16, post hoc, not measured: 117 numbers with a segment, 13 stable. Not validated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "literature search",
+   "what": "catalogue.json, research/leads.json, unsolved.htm, targets, docs and the open pull requests searched: nothing for this letter; web search: no study or key.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "One reading by the contributor of the 17 doubtful places, with 7 control items (7 of 7 as expected); an indication only, consensus unchanged (readers/contributor_reading.tsv).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Hand alignment across the line breaks, post hoc, at the maintainers' suggestion: 215 of 230 places given a segment; of 44 undoubted numbers seen twice or more, 36 keep one segment at every place and 8 have one place left open. No held-out test, not validated.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE public record list and Cryptiana (blog search and article texts) searched by name, place, shelfmark and year; terms and results in NOTES.md. Nothing for this letter or its cipher.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The content is the period decipherer's (existing); no reading of ours is claimed and none is counted. Automatic line-by-line test: initial criterion not reached (this speaks about the method, not about whether the key can be recovered); corrected criterion (declared before the single run) reached.",
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Found 1 J 1300 on 24 Nov 2026 in the inventory of series 1 J of the Archives départementales de l'Isère, which describes the letter as in cipher, and obtained the images from the archive; no lead row before this folder; not in the catalogue, the leads, DECODE or Cryptiana (searched 21-22 Dec 2026)",
+    "date": "2026-11-24"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the clear text written line by line between the lines of the letter; the partial key was inferred from it",
+    "date": "1706"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "14 disagreements and 3 shared doubts in the numbers (one reading by the contributor, an indication only); 3 doubtful letters in the clear text",
+    "blocker": "workable"
+   },
+   {
+    "item": "15 places without a value in the hand alignment",
+    "blocker": "workable"
+   },
+   {
+    "item": "Key values seen once",
+    "blocker": "too-short"
+   },
+   {
+    "item": "Other letters in the same cipher to confirm the key",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Addressee and any copy or decipherment kept elsewhere (war-ministry volume of Oct-Dec 1706 not opened)",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "adi-1J1300",
+    "label": "Philippe d'Orléans, Grenoble, 30 October 1706",
+    "transcription": "transcription.txt",
+    "contemporary": "epoch_clear.txt",
+    "translation": "translation_en.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "The king will not send the army back into Italy before next spring; the writer hopes the addressee will keep some important places until then, regrets being unable to act now and pities the addressee. Summary of the period clear text, not of our reading.",
+    "note": "No decryption by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
+   }
+  ],
+  "key_file": "key_hand.tsv",
+  "notes": "Key values from a hand alignment, post hoc, not validated. Partial key, not validated. No image in the repository: images are held privately and their publication has not been requested; credit for the images: Archives départementales de l'Isère (1 J 1300)."
+ }
+}
