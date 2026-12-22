@@ -62,7 +62,7 @@ Screenshots taken by hand by Brice Dudout in the same viewer on 23 Dec 2026.
 | c33r_haut_capture.png | c. 33r, B01-B08 | `a1067620d857a998b97cb8780adff6b1e83e6fc0daa63c550a9d881ec86c660f` |
 | c33r_bas_capture.png | c. 33r, B08-B17 and the clear close | `f95482952fcc3a476db7bf7e4165987be49eaf66a8feefd4d1875dcc05376520` |
 | c34v_adresse_haut_capture.png | c. 34v, address and seal | `894ecffa770f08a2c51a58907001e8cd770da5133d085132b64c4f3f1036edad` |
-| c34v_adresse_bas_capture.png | c. 34v, lower half, docket | `4b1856fdef381acef3ed2a11be2c87ad889ac8a8bfbb363512c5caf1a900ea5d` |
+| c34v_adresse_bas_capture.png | c. 34v, lower half; below its cut edge, the docket on c. 33v | `4b1856fdef381acef3ed2a11be2c87ad889ac8a8bfbb363512c5caf1a900ea5d` |
 
 The leaf with the address is the last of the four images of the record cc. 33-34, so c. 34v. It has no cipher.
 
@@ -88,3 +88,22 @@ Changed in `transcription_B.txt`:
 *comodità* and *vedeti* need no change of sign: the blind reader gives the signs already transcribed, with the hook of d.
 
 Seen, not changed: B05, q for the g of *bello*; B13, i for the L of *ché*; the 25 signs where the reader's hat shapes do not separate D from P.
+
+## Close views
+
+Three more screenshots taken by hand by Brice Dudout on 23 Dec 2026.
+
+| Screenshot | SHA-256 |
+|---|---|
+| c33r_zoom_droite_B06-B15_capture.png | `d11d4d898baad1ca71daf2711d884e748ac82b2c3b5dbbcd7cf671226dc75902` |
+| c31r_zoom_L03-L12_capture.png | `3e38575492be745dffae23b4118629e7ccd4b3e3fd70b5b7e1e50220c69cf3b8` |
+| c31r_zoom_gauche_L12-L22_capture.png | `d01828bb9b51106eb296dee916326d57979f4a929d0aeb47c4a52cde9e65fdf1` |
+
+`PROTOCOL_C.md` was hashed on 22 Dec 2026, 23:37 UTC, and `blind_shapes_C.txt` at 23:40 UTC. The reader, a third fresh Claude agent, had ten lines under neutral numbers and the same legend (`LEGEND_B.md`). X01 to X10 are L06, B11, L21, L08, B10, L17, B12, L20, L11, L22.
+
+| File | SHA-256 |
+|---|---|
+| PROTOCOL_C.md | `732e7d06c3eb43e6f0cac1e4685ce25c092953a4f07916deba935ab3e51c6b72` |
+| blind_shapes_C.txt | `498af4dbe3245b743937f53fc293e991b23d7f611eba0be34394af8a2535d587` |
+
+Changed: `transcription_A.txt` L21, `P / I:` to `i P / I:`, *et* written twice over the line end; the reader gives the i as `i?`, almost washed out. Nothing else is closed.

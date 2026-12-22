@@ -1,6 +1,6 @@
 # Pier Maria Rossi di San Secondo to Ferrante Gonzaga, San Secondo, 4 and 8 Nov 1537 (Biblioteca Estense, Autografoteca Campori, Rossi cc. 31-34)
 
-Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 509 of 528 words of the two letters are read, 0.964 (letter A 351 of 364, letter B 158 of 164, after the check on screenshots of 23 Dec 2026; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
+Status: read in part (contributed, PR #451, issue #428). Key recovered from the ciphertext alone. By the README word rule 510 of 528 words of the two letters are read, 0.966 (letter A 352 of 364, letter B 158 of 164, after the check on screenshots of 23 Dec 2026; holes marked in the readings); by cipher units 93.07% with d and t taken from a blind shape test, 94.89% with a second look that was not blind.
 
 Contributed by Malcolm McBratney (Brisbane), working with Claude (Anthropic). Sent as issue #428; checked by Daniel Bourdeau on 11-12 Nov 2026, who asked for these files and raised the points answered under "Answers to the check on issue #428". Integrated on 12 Nov 2026 (see "Integration check").
 
@@ -247,7 +247,13 @@ Brice Dudout, with Claude agents (claude-opus-5-6). Files: `captures_check/`.
 - **Count, README word rule, letter B:** 156 of 165 with 9 holes before, **158 of 164 with 6 holes** after (0.945 -> 0.963).
 - **d and t.** Here the hat touches the stem on 22 of the 25 signs read d and on 1 of the 52 read t, for a reader who did not know the question. On c. 33r the two shapes are told apart; on cc. 31r-31v they are not.
 
+### Close views
+
+- Three closer screenshots (c. 31r L03-L12 and L12-L22, c. 33r B06-B15), taken by hand by Brice Dudout the same day. Ten lines with holes were transcribed by a third fresh reader under neutral numbers, with the rule for closing a hole hashed first (`captures_check/PROTOCOL_C.md`).
+- **One hole closed:** the sign before *spaventavole* (L21) is *et*, written a second time after the line end; its i is very pale and carries the reader's doubt mark. Letter A: 351 -> **352 of 364, 12 holes** (0.967).
+- **Not closed:** *meglio* (B10, this reader leans to d where the last one leaned to l), the place after *Castel* (B12, again P 8 P 8 V), L08 (again `4 z 7 H` and a small sign without a hat), *s[u]getto*, *spavent[ar]ebono*, *ocasi[o]ne*.
+
 ### Both letters
 
-- 505 of 531 -> **509 of 528** (0.951 -> 0.964). Each letter is now over 95% by the word rule, on model readings only. The state is left as it was, read in part, for the maintainers to judge.
+- 505 of 531 -> **510 of 528** (0.951 -> 0.966), with the close views below. Each letter is now over 95% by the word rule, on model readings only. The state is left as it was, read in part, for the maintainers to judge.
 - **Not redone:** `decryption_A.txt`, `decryption_B.txt`, `units.tsv`, `dt_ledger.tsv`, `counts.txt` and `validation.tsv` still follow the earlier transcription.

@@ -305,6 +305,15 @@
       ],
       "what": "Letter B (c. 33r, 17 lines) transcribed again by shape by another fresh Claude reader without key or reading, from screenshots taken by hand by Brice Dudout; protocol and transcription hashed before the comparison (captures_check/). 721 of 755 signs agree (0.955). Three holes closed (a sign struck out by the writer after acio, comodita, vedeti). The hat touches the stem on 22 of 25 signs read d and 1 of 52 read t. Words of letter B by the README word rule: 156 of 165 before, 158 of 164 = 0.963 after; both letters 505 of 531 before, 509 of 528 = 0.964 after. The places that differ were looked at again, not blind.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Ten lines with holes (L06, L08, L11, L17, L20-L22, B10-B12) transcribed by a third fresh Claude reader from three closer screenshots taken by hand by Brice Dudout, rule hashed first (captures_check/PROTOCOL_C.md). One hole closed: et, written twice over the line end L20-L21 (a very pale i, given with a doubt mark). meglio, Castel[...] and L08 stay open. Letter A 352 of 364 = 0.967; both letters 510 of 528 = 0.966.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -347,8 +356,8 @@
       "key recovered"
     ],
     "fraction_read_method": "measured",
-    "fraction_read_source": "reading_A.md and reading_B.md, README word rule (sure words: every unread, doubtful or supplied word is a hole): letter A 351 words read and 13 holes of 364 (0.964, after the check on screenshots of 23 Dec 2026, captures_check/; 349 of 366 = 0.954 after the 14 Dec 2026 sign corrections of PR #2318; 344 of 367 = 0.937 before; the five words closed then rest on one blind reader, the submitter, and since 23 Dec on a second one, a model), letter B 158 read and 6 holes of 164 (0.963, after the same check; 156 of 165 = 0.945 after \"le uarli\" was read as one word, levarli, on 22 Dec 2026; 156 of 166 = 0.940 after the plate a edits of 25 Nov 2026: viver and di read; before, 154 and 12, 0.928), both 509 of 528 = 0.964 (505 of 531 = 0.951 before 23 Dec; 505 of 532 = 0.949 before 22 Dec; 500 of 533 = 0.938 before 14 Dec); holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread. Labelled other figures, not the read share (dudout/RECOMPTE-2511.md, 25 Nov 2026): read by sense (sure + probable + restored words, d/t by context) letter A 353 of 364 = 0.970, letter B 162 of 166 = 0.976, both 515 of 530 = 0.972; units with the blind classes and the two plates' answers: A verso 670 of 703 = 95.31%, B 730 of 755 = 96.69%, both 2,229 of 2,368 = 94.13%.",
-    "fraction_read": 0.964,
+    "fraction_read_source": "reading_A.md and reading_B.md, README word rule (sure words: every unread, doubtful or supplied word is a hole): letter A 352 words read and 12 holes of 364 (0.967, after the check on screenshots of 23 Dec 2026, captures_check/; 349 of 366 = 0.954 after the 14 Dec 2026 sign corrections of PR #2318; 344 of 367 = 0.937 before; the five words closed then rest on one blind reader, the submitter, and since 23 Dec on a second one, a model), letter B 158 read and 6 holes of 164 (0.963, after the same check; 156 of 165 = 0.945 after \"le uarli\" was read as one word, levarli, on 22 Dec 2026; 156 of 166 = 0.940 after the plate a edits of 25 Nov 2026: viver and di read; before, 154 and 12, 0.928), both 510 of 528 = 0.966 (505 of 531 = 0.951 before 23 Dec; 505 of 532 = 0.949 before 22 Dec; 500 of 533 = 0.938 before 14 Dec); holes recounted at integration (A 363 words, B 166). The contributor's unit figures, given once: 2,204 of 2,368 = 93.07% with d and t from the blind shape test, 2,247 = 94.89% with the non-blind second look, 2,161 = 91.26% with the key alone (P printed t); 73 units unread. Labelled other figures, not the read share (dudout/RECOMPTE-2511.md, 25 Nov 2026): read by sense (sure + probable + restored words, d/t by context) letter A 353 of 364 = 0.970, letter B 162 of 166 = 0.976, both 515 of 530 = 0.972; units with the blind classes and the two plates' answers: A verso 670 of 703 = 95.31%, B 730 of 755 = 96.69%, both 2,229 of 2,368 = 94.13%.",
+    "fraction_read": 0.966,
     "verification": [
       "key confirms",
       "historical consistency"
@@ -405,7 +414,7 @@
       {
         "who": "dudout",
         "role": "verification",
-        "note": "both letters checked blind on screenshots of cc. 31r-31v and 33r taken by hand, with AI agents; seven holes closed (captures_check/)",
+        "note": "both letters checked blind on screenshots of cc. 31r-31v and 33r taken by hand, with AI agents; eight holes closed (captures_check/)",
         "date": "2026-12-23"
       }
     ],
@@ -416,7 +425,7 @@
         "detail": "The shapes are not reliably told apart on the image, so d or t is chosen from context. A person reading the heads on the original, or a blind re-transcription that splits the two shapes, would settle it. On 23 Dec 2026 a blind reader separated them on c. 33r (22 of 25 d, 51 of 52 t) but not on cc. 31r-31v."
       },
       {
-        "item": "Unread or doubtful places: letter A L06, L08, L17, L20, L21, V03 (a name), V14; letter B B03-B04, B10, B12 (a place near Piadena), B16-B17",
+        "item": "Unread or doubtful places: letter A L06, L08, L17, L20, V03 (a name), V14; letter B B03-B04, B10, B12 (a place near Piadena), B16-B17",
         "blocker": "illegible",
         "detail": "holes.md lists them. Both letters were looked at again on screenshots on 23 Dec 2026 (captures_check/)."
       },
@@ -449,7 +458,7 @@
         "translation": "translation_A.md",
         "language": "it",
         "state": "read in part",
-        "read_share": 0.964,
+        "read_share": 0.967,
         "summary": "Written after supper and, the count says, a good deal of wine. He mocks an Imperial commander he calls Astolfo, who had announced all over Italy that he would fight the French and has instead retreated twenty miles, with forty to follow. Cesare Pallavicino has ridden to the Marquis to see the retreat. He recalls a departure from Genoa the December before, and excuses his free speech by the wine and by not having to deal with Covos.",
         "reading_review": {
           "grade": "B",
@@ -457,7 +466,7 @@
           "date": "2026-11-12",
           "note": "Read as sentences against the translation. The letter runs as connected, jocular Italian in the writer's north-Italian spelling; the verso is close to clean. The recto has the holes: two unread groups in one sentence (L08), an unread name (L17), an unread phrase (L21), and several words whose letters are read but whose sense is doubtful ('verna fra', 'com a vano', 'tale voche')."
         },
-        "note": "read_share 0.964 is the count of the README word rule on reading_A.md after the check on screenshots of 23 Dec 2026: 351 words read and 13 holes, 364 in all. Before it: 0.954, our count after the 14 Dec 2026 sign corrections of PR #2318 (349 words read and 17 holes, 366 in all; 0.937 = 344 of 367 before; the five closed words vernaza, voce, capi, campo and Vicencio rest on one blind reader, the submitter, so this is not a confirmed pass of the 95% bar); before the corrections the count was 344 words read and 23 holes, 367 in all, and holes are counted so: unread groups, doubtful words and every word with a supplied letter count as holes. By cipher units letter A is 92.19% (blind d/t) to 94.42% (non-blind d/t). transcription_blind.txt is the blind second transcription of both letters, in its own sign names (transcription_blind_signs.tsv)."
+        "note": "read_share 0.967 is the count of the README word rule on reading_A.md after the check on screenshots of 23 Dec 2026: 352 words read and 12 holes, 364 in all. Before it: 0.954, our count after the 14 Dec 2026 sign corrections of PR #2318 (349 words read and 17 holes, 366 in all; 0.937 = 344 of 367 before; the five closed words vernaza, voce, capi, campo and Vicencio rest on one blind reader, the submitter, so this is not a confirmed pass of the 95% bar); before the corrections the count was 344 words read and 23 holes, 367 in all, and holes are counted so: unread groups, doubtful words and every word with a supplied letter count as holes. By cipher units letter A is 92.19% (blind d/t) to 94.42% (non-blind d/t). transcription_blind.txt is the blind second transcription of both letters, in its own sign names (transcription_blind_signs.tsv)."
       },
       {
         "doc": "B",
@@ -484,7 +493,7 @@
       }
     ],
     "key_file": "key.tsv",
-    "notes": "Filed as read in part: 0.964 of the two letters by the README word rule (509 of 528: A 0.964, B 0.963, after the check on screenshots of 23 Dec 2026). Both are over the 95% bar, but on blind readings by a model, not by a person, so the class is left as it was, for the maintainers to judge; by cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor.",
+    "notes": "Filed as read in part: 0.966 of the two letters by the README word rule (510 of 528: A 0.967, B 0.963, after the check on screenshots of 23 Dec 2026). Both are over the 95% bar, but on blind readings by a model, not by a person, so the class is left as it was, for the maintainers to judge; by cipher units 93.07% with d and t from the blind shape test and 94.89% with the non-blind look (the contributor's). The d/t point is the main limit: one code for two shapes, the blind test tells them apart about four times in five, so the reading chooses d or t from context. The statistical test (docs/_validate.py) is 'underdetermined': an annealer started from a random key on the real ciphertext reaches -2.323 per letter against -2.330 for the reading, so the letter model cannot tell the reading from a fitted key; shuffled-key and null controls are the contributor's own. Order of events (first transcription frozen before decoding) is by the contributor's record; the RFC 3161 imprints and stamped files agree with it. The repository's checker scripts were not run by the contributor.",
     "sign_check": [
       {
         "date": "2026-11-25",
