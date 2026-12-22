@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "target": "campana1540",
+ "title": "Niccolò Campana to Lorenzo Pagni, Bologna, 22 November 1540 (ASF, Mediceo del Principato 347, c. 597; part of catalogue 2337)",
+ "documents": [
+  {
+   "id": "L2",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 347, c. 597r-v",
+   "date": "1540-11-22",
+   "year": 1540,
+   "country": "Italy",
+   "route": "Niccolò Campana, Bologna -> Lorenzo Pagni",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter."
+   },
+   "length": {
+    "tokens": 79,
+    "distinct": 25,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/347/1204_C_597_R.ptif/full/2000,/0/default.jpg ; https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/347/1205_C_597_V.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Compared sign by sign with the images, 22 Dec 2026 (AI agent, image read first): two extra figures corrected, no word changed. Length: cipher signs only, counted by script over transcription.txt, which also holds clear text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution with figures and letters, a few codes for words and titles",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 25,
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": true,
+   "note": "struck 6, crossed d, tails on m, n, p and q"
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 2
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles"
+   ],
+   "entries": 5,
+   "unread_groups": 0
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial",
+  "notes": "The key file has 34 signs; this letter uses those counted here."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found (NOTES.md, Prior art). Sibling letters carry decipherments of the time; these letters do not."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Yassin En Naimi directed the work (issue #3013). No person among the maintainers has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini, Anthropic Claude and OpenAI Codex (the contributor's AI agents)",
+   "Claude Opus 5.6 (Anthropic): image check and this folder"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-11-06",
+   "kind": "literature search",
+   "what": "Catalogue vetting: DECODE, Tomokiyo, Lasry, inventory, Desjardins III and web searched for a decipherment.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "The contributor transcribed the cipher from the archive's 2000 px images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key built by the contributor from Campana's letter of 14 Nov 1539 in cipher (341 c. 21r) against its clear copy of the time (c. 22r), and the glossed 351 c. 201v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Key applied: 19 of 20 cipher words; prio[re] runs into the binding.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Signs read from the images before looking at the contributor's text, then compared; 30 key values seen in place on 341 cc. 21r, 22r and 351 c. 201v. Two extra figures corrected (farà, legato).",
+   "result": "worked"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 79 tokens, 25 types, it-cinquecento order 4: reading -1.991 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 79, "types": 25, "tokens_per_type": 3.16, "score": -1.991, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -1.991; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key comes from another letter of Campana in the same cipher (341 c. 21r) set against its clear copy of the time (c. 22r), and from a glossed letter (351 c. 201v).",
+  "key_evidence": "No value is taken from this letter; the key of a letter of 1539 and its clear copy gives 19 of 20 words here.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.95,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "19 of 20 cipher words given in full by the key (decryption.txt); prio[re] is a hole.",
+  "codes_open": {
+   "open": 0,
+   "total": 1,
+   "tokens_open": 0
+  },
+  "verification": ["key confirms", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "solution",
+    "note": "key, reading and translation, with AI agents (Gemini, Claude, Codex); credited as in issue #2706: Yassin En Naimi"
+   },
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "transcription",
+    "note": "from the archive's online images"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the end of prio[re] (c. 597v)",
+    "blocker": "needs-physical-access",
+    "detail": "the word runs into the binding; the image is the largest the archive offers"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "L2",
+    "label": "Campana to Pagni, 22 Nov 1540 (the two cipher passages)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "Text",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "read_share": 0.95,
+    "cipher_words": 20,
+    "holes": 1,
+    "cipher_markup": "*",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3013 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Signs compared with the images; decode reproduced; 19 of 20 cipher words as the key gives them. Two connected passages that join the clear text around them; one word cut by the binding."
+    },
+    "summary": "If Pagni's adversaries make any move against him, they will do it at Mirandola, and Pagni's \"friend\" will learn all that is done there. The prior of Rome has been in Bologna; the legate has had him at table four times and made much of him, and Campana could learn nothing more."
+   }
+  ]
+ }
+}

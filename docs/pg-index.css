@@ -757,19 +757,19 @@ footer .in nav {display:flex;flex-wrap:wrap;gap:.65rem 1.25rem}
 
 /* the Voynich origin map, below the hero */
 .mapband {width:var(--spread);margin:clamp(1.4rem,3vw,2.4rem) auto}
-.mapband a {display:block;position:relative;overflow:hidden;border-radius:var(--radius);background:#07131b;color:#fff4e1;text-decoration:none;border:1px solid #dfb36f55}
+.mapband a {display:block;position:relative;overflow:hidden;--mb-bg:#07131b;--mb-ink:#fff6e5;border-radius:var(--radius);background:var(--mb-bg);color:var(--mb-ink);text-decoration:none;border:1px solid #dfb36f55}
 .mapband img {display:block;width:100%;height:clamp(300px,33vw,430px);object-fit:cover;object-position:62% 50%;transition:transform .6s}
 .mapband a:hover img {transform:scale(1.025)}
 .mapband a:focus-visible {outline:3px solid var(--brass);outline-offset:3px}
-.mapband a::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07131bf5 0,#07131bdd 30%,#07131b00 64%)}
+.mapband a::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07131bf5 0,#07131bdd 30%,transparent 64%)}
 .mapband .vm-t {position:absolute;z-index:1;left:clamp(1.2rem,3vw,2.6rem);top:50%;transform:translateY(-50%);width:min(44%,430px);display:grid;gap:.75rem;justify-items:start}
 .mapband small {font:600 .95rem var(--ui);color:#edc788}
 .mapband b {font-size:clamp(1.5rem,2.7vw,2.25rem);line-height:1.14;font-weight:600}
-.mapband .vm-d {font:400 1rem/1.5 var(--ui);color:#d7dfe4}
-.mapband .vm-go {font:600 1rem var(--ui);background:#fff4e1;color:#07131b;border-radius:var(--r-sm);padding:.7rem 1.1rem;margin-top:.2rem}
+.mapband .vm-d {font:400 1rem/1.5 var(--ui);color:#dfe3df}
+.mapband .vm-go {font:600 1rem var(--ui);background:var(--mb-ink);color:var(--mb-bg);border-radius:var(--r-sm);padding:.7rem 1.1rem;margin-top:.2rem}
 @media (max-width:760px) {
   .mapband img {height:220px;object-position:55% 40%}
-  .mapband a::after {inset:120px 0 auto;height:101px;background:linear-gradient(#07131b00,#07131b)}
+  .mapband a::after {inset:120px 0 auto;height:101px;background:linear-gradient(transparent,var(--mb-bg))}
   .mapband .vm-t {position:relative;left:0;top:0;transform:none;width:auto;padding:.4rem 1.15rem 1.3rem;gap:.6rem}
   .mapband .vm-go {width:100%;text-align:center;min-height:48px}
 }
