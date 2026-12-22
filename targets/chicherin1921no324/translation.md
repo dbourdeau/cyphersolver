@@ -1,0 +1,3 @@
+# Translation: Georgy Chicherin to Viktor Kopp, Moscow to Berlin, 10 July 1921: SWET Radiogram Nr 324 on medical entry visas for Aleksei Rykov and family and inquiry on Mamontov's departure (CAW-WBH I.301.8.660/2 pp. 131-132, catalogue 9160)
+
+By resolution of the Central Committee, Rykov, his wife Nina Semyonovna Marshak, and his young daughter Natalia Alekseyevna are authorized to travel to Germany for medical treatment. By instruction of Business Manager Gorbunov, we ask you urgently to obtain entry visas. Paragraph, for Stepanov from Mogilevsky: when does Mamontov depart for Moscow with his companion connected to the Montchan affairs? Inform urgently. Number 603/2-bis.

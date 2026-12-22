@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "target": "gorbunov1921no325",
+  "title": "Nikolai Gorbunov to Viktor Kopp and Stefan Brodowski, Moscow to Berlin, 10 July 1921: SWET Radiogram Nr 325 on recalling Prof. Petrovsky's dismissed Berlin staff and GBP 10,000 Narkomvneshtorg payment to Joseph Schultz (CAW-WBH I.301.8.660/2 pp. 139-140, catalogue 11258)",
+  "documents": [
+    {
+      "id": "caw-660-2-p139-140-cat11258",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 139-140",
+      "date": "1921-07-10",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet accompanies PDF pp. 139-140 in I_301_8_660_2.pdf."
+      },
+      "length": {
+        "tokens": 144,
+        "distinct": 144,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704063402id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_2.pdf#page=139",
+        "image_quality": "good",
+        "notes": "Transcribed directly from archival renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 139-140, preserving all 144 groups verbatim including opener 64862 and periodic 25-group counters."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet NKID SWET 2-digit substitution table (frozen SHA-256 7d0a1868a085... from targets/swet1921/key.tsv) superenciphered by 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24] over 666 payload digits (333 pairs), framed with opener 64862, 25-group counters, 10 early indicator digits (digit 3 of body groups 1-10), 2 late indicator groups, and 4 terminal zero fill digit(s).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged (zero cells modified) together with 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24]."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked all dispatches in targets/swet1921/, targets/swet1921_latin/, repository PRs/Issues, and DVP SSSR vol. IV; catalogue #11258 is absent from all prior solutions.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 144 groups from I_301_8_660_2.pdf pp. 139-140, aligned 25-group counters and dual SWET decimal indicators, applied 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24] with unchanged targets/swet1921/key.tsv, and executed three 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 144 5-digit groups and clear radio dockets from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 139-140.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Verified SWET 25-group counter intervals and dual decimal indicators identifying Order 012 (width 28) and 666 payload digits (333 pairs, terminal zero fill = 4).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered 666 payload digits via 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24] and Craig Vander Galien's unchanged targets/swet1921/key.tsv table, recovering 49/71 exact words (69.01%) and 289/321 exact scored pairs (90.0%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Three 5,000-trial random permutation controls: table permutation (z = 8.00, 0/5000 exceedances), 28-column transposition permutation (z = 11.52, 0/5000 exceedances), and 666-digit stream permutation (z = 11.62, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Uses Craig Vander Galien's frozen targets/swet1921/key.tsv substitution table unchanged together with 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24]; 49 of 71 cipher words are exact (69.01%, 289/321 scored pairs exact = 90.0%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified",
+      "key extended or corrected"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (49/71 exact words = 69.0%, 289/321 exact pairs = 90.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and three 5,000-trial controls in control.py (z = 8.00 / 11.52 / 11.62, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-14",
+        "note": "Frozen SWET substitution table (targets/swet1921/key.tsv, SHA-256 7d0a1868a085...) and SWET framing/indicator specification"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 2, PDF pp. 139-140"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11258"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 144 groups from I_301_8_660_2.pdf pp. 139-140, aligned SWET counters and dual indicators, recovered 28-column SWET Order 012 permutation [5, 23, 0, 15, 2, 4, 7, 8, 19, 21, 13, 9, 22, 6, 25, 3, 27, 12, 14, 26, 11, 1, 10, 17, 20, 18, 16, 24] from ciphertext alone with frozen targets/swet1921/key.tsv, established the reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "22 bracketed word(s) affected by single-digit wireless reception slips, dropped groups, or mid-grid table transition in Polish intercept sheet",
+        "blocker": "illegible",
+        "detail": "Polish radio-intercept copy in I_301_8_660_2.pdf pp. 139-140 with no parallel NARA M316 or Moscow outgoing copy staged"
+      }
+    ],
+    "fraction_read": 0.690141,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged targets/swet1921/key.tsv and 28-column Order 012: 49 of 71 cipher words exact (69.01%), 22 marked, 0 unread, 0 unmarked (289/321 scored pairs exact = 90.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-2-p139-140-cat11258",
+        "label": "Nikolai Gorbunov to Viktor Kopp and Stefan Brodowski, Moscow to Berlin, 10 July 1921: SWET Radiogram Nr 325 on recalling Prof. Petrovsky's dismissed Berlin staff and GBP 10,000 Narkomvneshtorg payment to Joseph Schultz (CAW-WBH I.301.8.660/2 pp. 139-140, catalogue 11258)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.690141,
+        "cipher_words": 71,
+        "holes": 22,
+        "summary": "Moscow-to-Berlin SWET Radiogram Nr 325 of 10 July 1921 (outgoing No. 426/s) signed by SNK Business Manager Nikolai Gorbunov to Viktor Kopp and Stefan Brodowski (CAW-WBH I.301.8.660/2 pp. 139–140, with partial second reception on p. 135 bottom): orders the return to Moscow of Professor Petrovsky's dismissed Berlin staff (Broido, Rabinovich, typists Rein and Yue), confirms Narkomvneshtorg written authorization via Litvinov and Boyakov for immediate payment of 10,000 pounds sterling to Joseph Schultz, reports wire No. 609 undecipherable, and asks Brodowski to pass dispatches 322 and 323 to Orlov. Recovers previously unbanked 28-column SWET Order `012` from ciphertext alone."
+      }
+    ]
+  }
+}
