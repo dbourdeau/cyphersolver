@@ -95,3 +95,12 @@ and English translations. Catalogue 5786 and 5787 were found and vetted by the p
 - Viktor Kvant, *Four Swedish Chancery Cipher Systems from Besieged Malmö during the Scanian War (1677-1679)*, Zenodo,
   9 Dec 2026, doi:10.5281/zenodo.25002800 (files in `contributor_kvant/`).
 - Issue #1566: https://github.com/dbourdeau/cyphersolver/issues/1566
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+AI-assisted blind verification from the raw Riksarkivet IIIF scans (`R0003389_00367`, `_00368`, `_00371`), using `Gemini Helium High` (orchestrated by `Gemini Neon`); no human palaeographer check. Frozen blind transcriptions and SHA-256 digests were recorded before opening any file in `targets/fersen1677/` (note: the hashes are first published with this PR, so the blind order rests on our own record). Full report and stdlib comparison script in [`verification_kubafracek/`](verification_kubafracek/report.md).
+
+- **5787 (full, 367R L01–368L L14):** 379 / 383 (98.96%) exact aligned match; all 4 mismatches (`367R L03` tok 5, `367R L06` tok 13, `367R L09` tok 17, `368L L13` tok 5) resolved unambiguously in favour of the existing transcription on 4×/8× raw-ink crops.
+- **5786 (folio 00371L, 371 L01–L09):** 182 / 183 (99.45%) exact aligned match; the single mismatch (`371 L05` tok 16: blind `98?` vs repo `48`) resolved unambiguously in favour of `48`.
+- **Combined:** **561 / 566 (99.12%)** exact aligned match; **0 errors found** in the checked repository transcriptions. Folios `00369R` and `00370` of `5786` were not transcribed in this pass.
+- **Doubts independently confirmed on raw 8× ink:** `367R L06` tok 13 genuinely reads **`35`** (writer's slip for *meine*, properly a hole); `368L L13` tok 5 (previously noted above as not re-checked here) genuinely reads **`75`** (*t* in *sturtze*); `367R L08` tok 4 (`84`) is heavily overwritten/blotted but confirms `84`. No existing transcription, key, reading, or score was altered.
