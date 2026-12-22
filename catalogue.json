@@ -8356,7 +8356,7 @@
    "shelfmark": "Riksarkivet, Pommeranica, Skrivelser till Kungl. Maj:t från myndigheter: Generalguvernörer, SE/RA/2404/I A 2/149",
    "folio_note": "Volume 1712-1714; cipher letters not counted. Some 1713 cipher letters were moved here from SE/RA/2404/I A 1/28 (Pommerska regeringen).",
    "cls": "B",
-   "status": "Catalogue note: \"J.A. Meyerfeldt. Åtskilliga chiffrerade.\" No decipherment noted. Not on DECODE, not in the repo. Swedish chancery keys of the period are in SE/RA/202/5 (Chifferklaver 1700-1730). Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.",
+   "status": "Catalogue note: \"J.A. Meyerfeldt. Åtskilliga chiffrerade.\" Not on DECODE. Seen in part on images supplied by Riksarkivet in Nov and Dec 2026: targets/meyerfeldt1713 (in progress). The key of the time is in the same volume.",
    "why": "Governor-general's ciphered reports to Charles XII (then in Bender) on the defence of Pomerania and the Stenbock campaign, 1712-14.",
    "importance": 4,
    "solvability": 2,
@@ -8400,7 +8400,10 @@
     "duplicates": "known.py 'Meyerfeldt' hits: catalogue 451, research/riksarkivet/README.md and research/scandinavia; no second entry or DECODE duplicate; Vellingk (452) is a separate series.",
     "verdict": "open"
    },
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/meyerfeldt1713 (Brice Dudout with Claude): a key of the time, in the volume itself, reads the letter dated 15 January (1712 or 1714) in part, 37 of 67 cipher words sure. Held-out measurements of the frozen key, Dec 2026 (PR #2997): criterion met on two adjacent pages of the letter of 28 Nov / 8 Dec 1712 (S 0.80 to 0.89 against a best control of 0.30), not met on that of 16 Dec 1713. Modern copies in clear German lie beside pieces F to N. The scores rest on those copies, which are withheld, and were not recomputed here.",
+   "open": "No letter is read in full. Fourteen pieces, about 600 cipher lines, are seen; the letter of 28 Nov / 8 Dec 1712 looks readable with the key as it is. The key's h probably also stands for t. Printed Swedish editions not searched.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 452,
@@ -8416,7 +8419,7 @@
    "shelfmark": "Riksarkivet, Kanslikollegium, Inkomna handlingar, Skrivelser i utrikesärenden, SE/RA/1411/E/E VI/1",
    "folio_note": "Volume from 1714; amount of cipher not stated. His other letters are in the Diplomatica and Bremensia collections.",
    "cls": "B",
-   "status": "Catalogue: \"sände rapporter, delvis i chiffer.\" No decipherment noted. Not on DECODE, not in the repo. A \"Chiffer\" item and copies of Stenbock/Meyerfeldt enclosures sit in Vellingk's own collection (SE/RA/720626/E/E 6015), a possible key lead. Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.",
+   "status": "Catalogue: \"sände rapporter, delvis i chiffer.\" No decipherment noted. Not on DECODE; no target here. A \"Chiffer\" item and copies of Stenbock/Meyerfeldt enclosures sit in Vellingk's own collection (SE/RA/720626/E/E 6015), a possible key lead. Listed as a lead (not scanned) by the 24 Oct Riksarkivet sweep.",
    "why": "Swedish intelligence from Hamburg after the loss of Bremen-Verden to Denmark, Great Northern War.",
    "importance": 3,
    "solvability": 2,
@@ -8460,7 +8463,10 @@
     "duplicates": "known.py 'Vellingk': catalogue 452 and the Scandinavia sweep only; no duplicate of this volume found.",
     "verdict": "open"
    },
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "Nothing read. A key of the time for Meyerfeldt's letters of 1712-1713 to the King is now transcribed in targets/meyerfeldt1713 (catalogue 451) and was used on pages of 1712-1713; it has not been tried on Vellingk's reports, whose cipher has not been seen.",
+   "open": "No image seen.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 453,
@@ -13630,7 +13636,10 @@
     "duplicates": "known.py: only catalogue 563 and archivportal_d.",
     "verdict": "open"
    },
-   "repository": "hstam"
+   "repository": "hstam",
+   "known": "Nr. 1450 is digitised (digitalisate-he.arcinsys.de/hstam/3/1450/), against the 'Not digitised' above. Its letter of Leonhard von Eck to Philip of Hesse, Augsburg, 8 December 1532 (ff. 140r-140v) is in targets/eck1532 (William L. L. Williams V, PRs #2804 and #3018; cross-check by Brice Dudout): read in part, open avenues, 274 of 290 words (94.5%), with the 1532 key sheet and the contemporary clear copy of the same file.",
+   "open": "The other ciphered pieces of Nr. 1450 and the files Nr. 92, 1043 and 1170: not worked.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 564,
@@ -36697,7 +36706,7 @@
    "score_note": "Scored from the Kalliope description during the Oct 2026 Kalliope/DDB sweep (research/kalliope_ddb/); not viewed",
    "year": 1650,
    "date": "1596-1700",
-   "title": "Alchemical miscellany in secret script, the remaining leaves after f. 249v (Dresden J.345)",
+   "title": "Alchemical miscellany in secret script, the remaining leaves after f. 251v (Dresden J.345)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "German; Latin; Italian",
@@ -36706,7 +36715,7 @@
    "shelfmark": "SLUB Dresden, Mscr.Dresd.J.345",
    "folio_note": "Bl. 248 ff. \"Geheimschrift\"; Bl. 274 follows",
    "cls": "C",
-   "status": "The two complete recipes on ff. 249r–v were read with the known alphabet on f. 248v, and the start of f. 250r is filed as a fragment. The cipher section continues beyond these recipes.",
+   "status": "The two recipes on ff. 249r–v and the third text on ff. 250r–251v were deciphered with the known alphabet on f. 248v (targets/dresdenj345). The cipher section continues beyond them to about f. 259r.",
    "why": "Possible alchemical cipher of the early 17th century in a Saxon court-library manuscript.",
    "importance": 1,
    "solvability": 2,
@@ -36760,9 +36769,9 @@
    "access_note": "online (set 4 Nov 2026 from vetting.seen, scan: SLUB IIIF, manifest https://iiif.slub-dresden.de/iiif/2/479379637/manifest.json (digital.slub-dresden.de itsel)",
    "repository": "slub",
    "outcome": "attempted, open",
-   "known": "targets/dresdenj345 (dresdenj345.html, read in part; Larry Beck and Sonny Panesar, read with the known alphabet on f. 248v): the two recipes on ff. 249r and 249v are read, 305 of 310 words sure (98%); over ff. 249r, 249v and 250r, 1,463 of 1,470 signs carry a value. The four lines opening f. 250r are filed as a fragment of a third text, decoded, not read.",
-   "open": "The cipher leaves after the four lines of f. 250r, up to Bl. 274 (extent not counted): not transcribed; the alphabet of f. 248v is in hand, so no outside blocker is recorded. The first sign of f. 250r: illegible.",
-   "as_of": "2026-11-27",
+   "known": "targets/dresdenj345 (dresdenj345.html; read with the known alphabet on f. 248v): the recipes on ff. 249r and 249v, 305 of 310 words (Larry Beck and Sonny Panesar), and the third text on ff. 250r-251v, 397 of 405 words (its first four lines by Beck and Panesar, 17 of 18; the rest by Andrew Beling, 380 of 387, PR #3010).",
+   "open": "The cipher leaves after f. 251v, to about f. 259r: not transcribed; the alphabet of f. 248v is in hand, so no outside blocker is recorded.",
+   "as_of": "2026-12-21",
    "writeup": "dresdenj345.html"
   },
   {
@@ -40344,7 +40353,10 @@
     ],
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "f. 392 is summarised, not deciphered, in Emilia Di Maio's online regesti of the Sforza dispatches from Naples (cdlstoria.unina.it, Inventario 1590; found by Jakub Frąckiewicz, PR #2993, 21 Dec 2026): Antonio da Trezzo to Francesco Sforza, near Vasto, 8 Sept 1464; Antonio Piccolomini, duke of Amalfi, is to make sure of the new pope's goodwill before giving up Castel Sant'Angelo. The page marks the letter for publication in Dispacci Sforzeschi VI. targets/trezzo1464: decoded, not read, with a key rebuilt from the letter of 16 July 1464 and the key sheet Albertoni 97 f. 101v (377 of 398 signs with a value; three mostly clear clauses, no full sentence).",
+   "open": "No full sentence reads: about 15 signs without a value and several look-alike signs under one label. A sharper image of Albertoni 97 f. 101v (DECODE R9981) and the printed volume VI, when it appears, would settle it.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 1321,
@@ -40407,7 +40419,10 @@
     "duplicates": "known.py 'Bianco', 'italien 1591', 'ital. 1591', 'Lyon 1466': only lead 1321 and its research/venice_milan_print candidates row; no catalogue entry or other lead covers this letter or f.348.",
     "verdict": "open"
    },
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "targets/bianco1466: decoded, not read, with the key sheet of 31 Aug 1465 (Cremona, Albertoni 97 f. 150v), matched by Andrew Beling; the frozen test passed on 12 Dec 2026. Key version 4 (Jakub Frąckiewicz, PR #2992, 21 Dec 2026) leaves 13 signs without a value; strict count 116 of 247 words (47.0%), 203 with values corrected on this same letter.",
+   "open": "The corrected values need a sharper image of Albertoni 97 f. 150v. Ilardi, Dispatches III (1981), and Mandrot IV (1923) not seen.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 1323,
@@ -65184,9 +65199,9 @@
    },
    "repository": "riksarkivet",
    "outcome": "attempted, open",
-   "known": "Images 227-229 (the Khan of Crimea's letter, a glossed French extract) are on targets/hopken1740/ (hopken1740.html, WAINUT, PR #503): read from the contemporary gloss; against the frozen 1741 key alone 205 of 256 cipher words verbatim (80.1%), used as a test of that key. Same four-digit code as volumes 9/20-9/23 and 9/29. targets/hopken1740_code3 (uppla, PR #1428) used the glossed Sept-Dec 1742 pages, images 476-563 and others, of this volume to test and extend the third-code key (a different code from the second-code key of hopken1740); the bare runs of the volume are not read.",
-   "open": "The rest of volume I/9/28: the bare code runs, the other glossed passages and image 482 (another code), not worked. Not blocked (Riksarkivet images online).",
-   "as_of": "2026-11-27"
+   "known": "Images 227-229 (the Khan of Crimea's letter, a glossed French extract) are on targets/hopken1740/ (hopken1740.html, WAINUT, PR #503): read from the contemporary gloss; against the frozen 1741 key alone 205 of 256 cipher words verbatim (80.1%), used as a test of that key. Same four-digit code as volumes 9/20-9/23 and 9/29. targets/hopken1740_code3 (uppla, PR #1428) used the glossed Sept-Dec 1742 pages, images 476-563 and others, of this volume to test and extend the third-code key (a different code from the second-code key of hopken1740); of the bare runs, images 198, 246 and 378 are read there with the third-code key unchanged (William L. L. Williams V, PR #3016): 118 of 122, 50 of 52 and 42 of 44 words; the other bare runs are not read.",
+   "open": "The rest of volume I/9/28: the bare code runs other than images 198, 246 and 378, the other glossed passages and image 482 (another code), not worked. Not blocked (Riksarkivet images online).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 2245,
@@ -65475,9 +65490,9 @@
    },
    "repository": "riksarkivet",
    "outcome": "attempted, open",
-   "known": "Image 147 (Lit. A, a French memorandum with a French gloss) and its glossed continuation on images 148-149 are on targets/hopken1740 (read in part, hopken1740.html), where image 147 was the held-out test of the 1741 key (read, the contemporary gloss checked against the frozen key). Nothing else in the volume is worked.",
+   "known": "Image 147 (Lit. A, a French memorandum with a French gloss) and its glossed continuation on images 148-149 are on targets/hopken1740 (read in part, hopken1740.html), where image 147 was the held-out test of the 1741 key (read, the contemporary gloss checked against the frozen key). Images 109, 157 and 193 (three bare Swedish pages of early 1741) are read there with key_1742.tsv unchanged (William L. L. Williams V, PR #3015): 94 of 98, 80 of 86 and 57 of 60 words. Nothing else in the volume is worked.",
    "open": "The other glossed second-code runs of I/9/26 (images 8, 54, 100, 240 and 286): not worked; they carry interlinear plaintext, so a key lookup that should also confirm or refute the context values of hopken1740's key.",
-   "as_of": "2026-11-27"
+   "as_of": "2026-12-21"
   },
   {
    "id": 2248,
@@ -69012,7 +69027,8 @@
     "duplicates": "known.py on Calvelli, Masolini and the filza: no catalogue entry, target or other lead.",
     "verdict": "open"
    },
-   "repository": "asf"
+   "repository": "asf",
+   "known": "Attempted, open (targets/calvelli1538; Feng-Yi (Hamilton) Wang, PR #2797): a provisional key is on file. Its output gives fragments, not a reading, and 0 words are counted as read. The transcription has not been checked against the image. A second letter in the same cipher would test the key."
   },
   {
    "id": 2337,
@@ -79304,13 +79320,13 @@
    "counted": true,
    "year": 1450,
    "date": "15th century (DECODE placeholder 1450)",
-   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family K (3 records)",
+   "title": "Sforza chancery letters in cipher, ASMi Carteggio Sforzesco cart. 1598, sign family K (2 records)",
    "correspondents": "unknown",
    "place": "unknown",
    "language": "Italian",
    "region": "Italy",
    "period": "15th century",
-   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598 (cart. 1591 where marked), nos. 37, 38, 39 (DECODE R5511, R5512, R5513)",
+   "shelfmark": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco, cart. 1598, nos. 37 and 39 (DECODE R5511, R5513)",
    "folio_note": "Sign hand: numeral-like signs 7, 5, 3, 9, 8 with a z-like sign and dots. Short letters.",
    "cls": "A",
    "status": "Split from catalogue 1311 on 14 Nov 2026 (targets/sforza1598/): the 110 cart. 1598/1591 cipher records are not one cipher. Grouped here by sign hand on 110-dpi text strips of the DECODE PDFs; R5481, R5483, R5494, R5525, R5552, R5557, R5566, R5569, R5578 are clear or nearly clear leaves and are left out; the groups are a proxy for keys, not proven keys, and may split further once a key sheet is matched. DECODE: status N/A, no metadata, no decipherment on the leaves.",
@@ -79326,10 +79342,6 @@
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5511"
     },
     {
-     "label": "DECODE R5512",
-     "href": "https://de-crypt.org/decrypt-web/RecordsView/5512"
-    },
-    {
      "label": "DECODE R5513",
      "href": "https://de-crypt.org/decrypt-web/RecordsView/5513"
     }
@@ -79339,15 +79351,14 @@
    "prior_art": "open (checked 28 Oct 2026: CATALOGUE.md cat. 292 note; no published readings found)",
    "decode_ids": [
     5511,
-    5512,
     5513
    ],
    "needs_archive_scan": "no",
    "access_note": "scans on DECODE (free login)",
    "ark": "",
-   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5511 and R5513 (one page each) (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key.",
-   "open": "A reading in sentences (the decodes have no word division). R5512 is not covered. His rows were not compared with the images.",
-   "as_of": "2026-11-20",
+   "known": "Nothing read. prabal-rje recovered one key from the ciphertext alone and decoded R5511 and R5513 (one page each) (PR #825, 20 Nov 2026; targets/sforza1598/outside_prabal-rje_2026-11-19/): decoded, not read. Our own decoder reproduces his decodes; no key sheet or clear text checks the key. R5512 (no. 38), in the same key, was split off on 21 Dec 2026 into targets/aliprandis1473 (Jakub Frąckiewicz, issue #2736 and PR #2987): Pietro Aliprandi to the Duke of Milan, Ghent, 12 Feb 1473, calendared in CSP Milan I (1912), no. 245; 302 of 379 words by the strict count. His correction to the key, the paired sign AP AP = p, gives 'aliprandum' in R5511.",
+   "open": "A reading in sentences of R5511 and R5513 (the decodes have no word division). The rows were not compared with the images, apart from the AP signs of R5511.",
+   "as_of": "2026-12-21",
    "access": "online",
    "vetting_note": "Blocked: DECODE records (cart. 1598/1591) need login; no other image source. 'Da cifra' leaf unverified.",
    "vetting": {
@@ -85447,7 +85458,7 @@
    "needs_archive_scan": "no",
    "year": 1510,
    "date": "22 Aug 1510",
-   "title": "Dieci di Balìa -> Machiavelli at the French court: enclosed 'Summario di lettera de 18 di', entirely in cipher, not deciphered",
+   "title": "Dieci di Balìa -> Machiavelli at the French court: enclosed 'Summario di lettera de 18 di', entirely in cipher; text in print (Fachard VI, 2011, document 276)",
    "correspondents": "Dieci di Balìa (Florence) -> Niccolò Machiavelli, mandatario at the court of Louis XII",
    "shelfmark": "Firenze, BNCF, Autografi Palatini, Carte Machiavelli V/125",
    "folio_note": "1 leaf, enclosure (Allegato) of V/124; about 25 lines of sign cipher under the clear heading 'Summario di l(ette)ra d(e) 18 di'; Teca folder BNCF0003856930",
@@ -85496,8 +85507,10 @@
     "verdict": "open"
    },
    "repository": "bncf",
-   "known": "Already published: Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (2011), document 276, pp. 505-507 (portalemachiavelli.it #np-4533): the Dieci's summary of their letter of 18 Aug 1510 (thanks to the King, Pierfrancesco Tosinghi sent to Rome on 14 Aug, reply to Chaumont's herald on troops for Lombardy, the Ferrara campaign, doubts about the Pope). Leaf is c. 252r, Teca image BNCF0003856940 (909 px only). A 3 Dec 2026 check of lines 1-3 on the period key (VI/82) agrees with the printed text above chance (23.0% of letters in agreeing runs vs 13.4% best of 200 shuffled controls) but is not a reading; see targets/machiavelli1510v134/NOTES.md.",
-   "open": "The printed summary has not been aligned sign by sign with the cipher leaf, so no key has been recovered or checked from it here; V/124 and the other printed siblings of the 1510 Dieci cipher remain available for that."
+   "known": "Already published: Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (2011), document 276, pp. 505-507 (portalemachiavelli.it #np-4533): the Dieci's summary of their letter of 18 Aug 1510 (thanks to the King, Pierfrancesco Tosinghi sent to Rome on 14 Aug, reply to Chaumont's herald on troops for Lombardy, the Ferrara campaign, doubts about the Pope). Leaf is c. 252r, Teca image BNCF0003856940 (909 px only). A 3 Dec 2026 check of lines 1-3 on the period key (VI/82) agrees with the printed text above chance (23.0% of letters in agreeing runs vs 13.4% best of 200 shuffled controls) but is not a reading; see targets/machiavelli1510v134/NOTES.md. 21 Dec 2026 (PR #2986, Jakub Frąckiewicz): all 17 cipher lines transcribed (707 signs) and decoded with the period key and three names from VI/82 c. 3r; 78 edits against the printed text over 1,223 letters; 268 of 284 words unmarked. Made with the print in view: a transcription and check of a known text, not a new reading.",
+   "open": "Not blind. 13 signs that can be d or cc, one inked-out group on line 14 and the marks before the sign for Chaumont are not settled at 909 px.",
+   "outcome": "read elsewhere: printed in Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (2011), document 276, pp. 505-507 (read from existing decipherment); our transcription and check in targets/machiavelli1510v134 (PR #2986)",
+   "as_of": "2026-12-21"
   },
   {
    "id": 2911,
@@ -85561,7 +85574,10 @@
     "duplicates": "known.py Carte Machiavelli, V/125, V/134 (16 Nov 2026): only this sweep; no catalogue entry or lead for these shelfmarks.",
     "verdict": "open"
    },
-   "repository": "bncf"
+   "repository": "bncf",
+   "known": "Already published: Denis Fachard (ed.), Legazioni, commissarie, scritti di governo VI (2011), document 270, p. 493 (portalemachiavelli.it #np-4389), identified on 19 Nov 2026. Brice Dudout's decode with the period key (VI/82 c. 2r), made before that, is decoded, not read (targets/machiavelli1510v134).",
+   "open": "The leaf has not been transcribed reliably (about 900 px images); a draft, PR #2614, is open on it.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 2912,
@@ -198907,7 +198923,11 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Attempted, not read (targets/tuka1941, impossiblebearclaw, PR #3004): 188 letters transcribed under the header K 14 183, all 38 groups agree with the HistoCrypt 2020 facsimile in the review. Date c. 14 February 1941, inferred from the registration numbers of dated siblings and the header 'K 14'; the sheet carries none. System K is linked to the Štolba cipher machine; controls on five hand and machine models found nothing.",
+   "open": "The machine's selector and pin settings and the 9-letter daily key are not known; the outgoing register or clear draft for 28041/1941 may be in SNA Bratislava, MZV (not digitised).",
+   "as_of": "2026-12-21",
+   "outcome": "attempted, open: not read (targets/tuka1941, PR #3004)"
   },
   {
    "id": 5282,
@@ -200776,7 +200796,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 13 of 19 cipher words (68.4%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5319,
@@ -200841,7 +200863,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 14 of 14 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5320,
@@ -200906,7 +200930,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 5 of 6 cipher words (83.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5321,
@@ -200971,7 +200997,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 8 of 10 cipher words (80.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5322,
@@ -201036,7 +201064,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 14 of 24 cipher words (58.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5323,
@@ -201101,7 +201131,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 9 of 10 cipher words (90.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5324,
@@ -201166,7 +201198,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 8 of 10 cipher words (80.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5325,
@@ -201231,7 +201265,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 5 of 9 cipher words (55.6%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5326,
@@ -201361,7 +201397,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 15 of 21 cipher words (71.4%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5329,
@@ -201426,7 +201464,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 10 of 10 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5330,
@@ -201491,7 +201531,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 17 of 22 cipher words (77.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5331,
@@ -201556,7 +201598,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 5 of 5 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5332,
@@ -201621,7 +201665,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 10 of 11 cipher words (90.9%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5333,
@@ -201686,7 +201732,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 4 of 5 cipher words (80.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5334,
@@ -201751,7 +201799,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 27 of 29 cipher words (93.1%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5335,
@@ -201816,7 +201866,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 16 of 19 cipher words (84.2%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5336,
@@ -201881,7 +201933,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 39 of 43 cipher words (90.7%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5337,
@@ -201946,7 +202000,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 25 of 30 cipher words (83.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5338,
@@ -202206,7 +202262,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 9 of 10 cipher words (90.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5342,
@@ -202271,7 +202329,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 27 of 31 cipher words (87.1%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5343,
@@ -202336,7 +202396,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 9 of 10 cipher words (90.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5344,
@@ -202401,7 +202463,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 32 of 32 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5345,
@@ -202539,7 +202603,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 13 of 16 cipher words (81.2%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5347,
@@ -202612,7 +202678,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 21 of 21 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5348,
@@ -205795,7 +205863,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 31 of 43 cipher words (72.1%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5394,
@@ -205860,7 +205930,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 14 of 15 cipher words (93.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5395,
@@ -205925,7 +205997,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 74 of 81 cipher words (91.4%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5396,
@@ -205990,7 +206064,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 22 of 41 cipher words (53.7%). A partial printed decipherment (Truxa 1986-87) was found after the reading. Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5397,
@@ -206055,7 +206131,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 65 of 71 cipher words (91.5%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5398,
@@ -206190,7 +206268,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 49 of 60 cipher words (81.7%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5400,
@@ -206263,7 +206343,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 21 of 25 cipher words (84.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5401,
@@ -206308,7 +206390,7 @@
      "kind": "scan",
      "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120",
      "extent": "PARES gallery images 66–68, stamped forms 125–129, service no. 8.",
-     "cipher": "Clave D. A distinct cipher run starts 193 514 445 517 356 618 Ciego no. 28 from the previous evening in forms 154–155 (images 80–81) repeats its opening 56 groups, so the overlapping wire is grouped with this longer relay.."
+     "cipher": "Clave P. A distinct cipher run starts 193 514 445 517 356 618 Ciego no. 28 from the previous evening in forms 154–155 (images 80–81) repeats its opening 56 groups, so the overlapping wire is grouped with this longer relay.."
     },
     "prior_art": {
      "decode": "No exact indexed record located.",
@@ -206317,7 +206399,7 @@
      "edition": "Targeted searches found no exact published plaintext for the cipher run. Weyler’s Mi mando en Cuba, vol. III, is a potential source for parallel operational reports. The BNE digitization endpoint returned HTTP 403.",
      "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
     },
-    "key_check": "Clave D. No fit with a surviving key was established.",
+    "key_check": "Clave P. No fit with a surviving key was established.",
     "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 125–129 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
     "searches": [
      {
@@ -206328,7 +206410,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 57 of 67 cipher words (85.1%). The scan reads Clave P, not Clave D. Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5402,
@@ -206393,7 +206477,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 18 of 23 cipher words (78.3%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5403,
@@ -206458,7 +206544,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 10 of 10 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5404,
@@ -206523,7 +206611,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 4 of 5 cipher words (80.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5405,
@@ -206588,7 +206678,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 7 of 8 cipher words (87.5%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5408,
@@ -206653,7 +206745,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 3 of 3 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5409,
@@ -206913,7 +207007,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 9 of 9 cipher words (100.0%). Clave S, the same table blocked in 4-digit groups. Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5414,
@@ -206978,7 +207074,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read, 4 of 4 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5415,
@@ -207108,7 +207206,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 11 of 12 cipher words (91.7%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5417,
@@ -207238,7 +207338,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 9 of 11 cipher words (81.8%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5420,
@@ -207303,7 +207405,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 7 of 7 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5421,
@@ -207368,7 +207472,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 11 of 11 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5422,
@@ -207433,7 +207539,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 4 of 4 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5423,
@@ -207738,7 +207846,7 @@
      "kind": "scan",
      "where": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4036120",
      "extent": "PARES gallery image 270, stamped forms 271, service no. 17.",
-     "cipher": "Clave E. A distinct cipher run starts 181 978 164 560 687 646."
+     "cipher": "Clave T. A distinct cipher run starts 181 978 164 560 687 646."
     },
     "prior_art": {
      "decode": "No exact indexed record located.",
@@ -207747,7 +207855,7 @@
      "edition": "Targeted searches found no exact published plaintext for the cipher run. Weyler’s Mi mando en Cuba, vol. III, is a potential source for parallel operational reports. The BNE digitization endpoint returned HTTP 403.",
      "literature": "The catalogued military transcriptions of Santiago cipher telegrams date from 1898."
     },
-    "key_check": "Clave E. No fit with a surviving key was established.",
+    "key_check": "Clave T. No fit with a surviving key was established.",
     "duplicates": "The form and station docket identify this wire. Numbered continuations across forms 271 are treated together. Exact scanned forms were checked against the earlier batches and the working catalogue.",
     "searches": [
      {
@@ -207758,7 +207866,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 3 of 3 cipher words (100.0%). The scan reads Clave T, not Clave E. Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5428,
@@ -207823,7 +207933,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 8 of 10 cipher words (80.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5429,
@@ -207888,7 +208000,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read in part, 9 of 10 cipher words (90.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5430,
@@ -207953,7 +208067,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 7 of 7 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5431,
@@ -208018,7 +208134,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/campos1897 (impossiblebearclaw, PR #2962), key recovered from ciphertext-only: read in part, 34 of 38 cipher words (89.5%). The signature on form 305 reads Ramirez, not López Gamundi. Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5432,
@@ -208083,7 +208201,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 11 of 11 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5433,
@@ -208148,7 +208268,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 3 of 3 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5434,
@@ -208213,7 +208335,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 20 of 20 cipher words (100.0%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5435,
@@ -208278,7 +208402,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "Deciphered in targets/toreno1897 (impossiblebearclaw, PR #2896), key recovered from ciphertext-only: read, 34 of 35 cipher words (97.1%). Figures not checked on the scans in the review (PARES 403).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5436,
@@ -214857,7 +214983,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Lundi 5.7.1880 - 18800705-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5566/ (Feng-Yi (Hamilton) Wang, PR #2934): 5 of 5 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Lundi 5.7.1880 - 18800705-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -217190,7 +217316,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 392) reads in part: \"[…] [Nina ?] hier ici. Oreilles [ont] dû tinter. T'aime, t'aime.\"; the group 3640g is open. Navarro Leiva's repository still lists the notice as unsolved. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 5603,
@@ -219565,7 +219692,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 393) reads in part: \"Partons mardi. Retraite. [Si, si ?] Avec […], sans te voir.\"; the group 36409 is open. Navarro Leiva's repository still lists the notice as unsolved. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 5669,
@@ -222106,10 +222234,10 @@
    "region": "France",
    "period": "1801-1900",
    "shelfmark": "Le Figaro, Paris, 1878-07-07, classified notices, G. D. M. P.; Müller crop 18780707-GDMP.jpg",
-   "folio_note": "A 16-digit block, 9086980782750110, is embedded between a receipt question and clear abbreviated French.",
+   "folio_note": "A 16-digit block, 9086930782750110, is embedded between a receipt question and clear abbreviated French.",
    "cls": "C",
    "status": "The exact crop of the original newspaper was visually reviewed and listed only in the live unresolved query. No running reading of this notice was identified.",
-   "why": "A 16-digit block, 9086980782750110, is embedded between a receipt question and clear abbreviated French.",
+   "why": "A 16-digit block, 9086930782750110, is embedded between a receipt question and clear abbreviated French.",
    "importance": 1,
    "solvability": 3,
    "difficulty": 3,
@@ -222140,8 +222268,8 @@
     "verdict": "open",
     "seen": {
      "kind": "scan",
-     "cipher": "A 16-digit block, 9086980782750110, is embedded between a receipt question and clear abbreviated French.",
-     "extent": "A 16-digit block, 9086980782750110, is embedded between a receipt question and clear abbreviated French.",
+     "cipher": "A 16-digit block, 9086930782750110, is embedded between a receipt question and clear abbreviated French.",
+     "extent": "A 16-digit block, 9086930782750110, is embedded between a receipt question and clear abbreviated French.",
      "where": "https://www.apprendre-en-ligne.net/crypto/Figaro/1878/18780707-GDMP.jpg"
     },
     "prior_art": {
@@ -222164,7 +222292,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Dimanche 7.7.1878 - 18780707-GDMP.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1878mdg/notices/5710/ (Feng-Yi (Hamilton) Wang, PR #2938): 3 of 3 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Dimanche 7.7.1878 - 18780707-GDMP.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -222236,7 +222364,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 28.9.1878 - 18780928-MDG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1878mdg/notices/5711/ (Feng-Yi (Hamilton) Wang, PR #2938): 4 of 5 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 28.9.1878 - 18780928-MDG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -222378,7 +222506,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 9.11.1878 - 18781109-MDG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1878mdg/notices/5713/ (Feng-Yi (Hamilton) Wang, PR #2938): 14 of 15 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 9.11.1878 - 18781109-MDG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -223652,7 +223780,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 14.7.1882 - 18820714-M.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read in part from existing decipherment in targets/figaro1879lrg/notices/5740/ (Feng-Yi (Hamilton) Wang, PR #2934): 17 of 19 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 14.7.1882 - 18820714-M.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -223724,7 +223852,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Mardi 18.7.1882 - 18820718.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5741/ (Feng-Yi (Hamilton) Wang, PR #2934): 19 of 20 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Mardi 18.7.1882 - 18820718.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -223796,7 +223924,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Samedi 22.7.1882 - 18820722.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5742/ (Feng-Yi (Hamilton) Wang, PR #2934): 15 of 16 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Samedi 22.7.1882 - 18820722.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -226342,7 +226470,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 10.5.1879 - 18790510-GDM.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read in part from existing decipherment in targets/figaro1878mdg/notices/5834/ (Feng-Yi (Hamilton) Wang, PR #2938): 14 of 17 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1878-1879 M. D. G. family/Samedi 10.5.1879 - 18790510-GDM.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -226904,7 +227032,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 8.8.1879 - 18790808-LGR.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5845/ (Feng-Yi (Hamilton) Wang, PR #2934): 13 of 14 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 8.8.1879 - 18790808-LGR.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227048,7 +227176,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Samedi 16.8.1879 - 18790816-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5849/ (Feng-Yi (Hamilton) Wang, PR #2934): 17 of 17 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Samedi 16.8.1879 - 18790816-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227190,7 +227318,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 29.8.1879 - 18790829-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5851/ (Feng-Yi (Hamilton) Wang, PR #2934): 13 of 14 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Vendredi 29.8.1879 - 18790829-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227262,7 +227390,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Mardi 2.9.1879 - 18790902-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5853/ (Feng-Yi (Hamilton) Wang, PR #2934): 7 of 8 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Mardi 2.9.1879 - 18790902-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227474,7 +227602,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Lundi 15.9.1879 - 18790915-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5856/ (Feng-Yi (Hamilton) Wang, PR #2934): 18 of 18 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Lundi 15.9.1879 - 18790915-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227758,7 +227886,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Jeudi 25.9.1879 - 18790925-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1879lrg/notices/5862/ (Feng-Yi (Hamilton) Wang, PR #2934): 14 of 16 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Jeudi 25.9.1879 - 18790925-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -227830,7 +227958,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Dimanche 5.10.1879 - 18791005-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read in part from existing decipherment in targets/figaro1879lrg/notices/5863/ (Feng-Yi (Hamilton) Wang, PR #2934): 4 of 8 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1879-1882 L. R. G. family/Dimanche 5.10.1879 - 18791005-LRG.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -228264,7 +228392,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 66 of 68 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5872,
@@ -228337,7 +228467,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 13 of 13 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5873,
@@ -228410,7 +228542,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 252 of 257 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5874,
@@ -229588,7 +229722,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 11 of 11 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5899,
@@ -234034,7 +234170,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 49 of 52 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5974,
@@ -234107,7 +234245,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "riksarkivet"
+   "repository": "riksarkivet",
+   "known": "targets/sperling1679 (Viktor Kvant, PR #3011; two digits read by William L. L. Williams V, PR #2325): 78 of 81 cipher words by the replay with key v4, rebuilt from the chancery's decipherments on 27 other leaves of the volume. Not written up: the corrected reading is not yet a file with a translation.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 5975,
@@ -241785,7 +241925,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review."
+   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review. Read earlier, with reservations, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/mi-table-alphanumerique.md line 39): \"[and] Je trembl[e] de la tête [aux] pieds, […] à deux stations qui me manq[uent] beaucoup.\" Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6089,
@@ -241932,7 +242072,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review."
+   "known": "Navarro Leiva read the four MI notices of Sept-Oct 1893 (6088, 6112, 8424, 6090) with one key (A-Q = r ... b, R-Z = 9 ... 1): Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/ (signed solved 06/12/2026, committed 7 Dec 2026). The same key and readings were sent independently by Lance Skarada (issue #2950, 21 Dec 2026) and by agp1p7 (PR #2968, 21 Dec 2026). Found by the round-20 review. Read earlier, with reservations, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/mi-table-alphanumerique.md line 40): \"Lu [Choiseul ?]. Navré, étant seul jusqu'à samedi. […] Où v. t. d. sil. [and].\" Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6093,
@@ -244825,7 +244965,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "Compared, not read, in research/figaro_checks_other/README.md (the comparison names this notice). Prior proposals on record, pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked): Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 293; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Mercredi 11.5.1898 - 18980511.md, section Solution; the file exists). No reading is adopted here.",
+   "known": "Read in part from existing decipherment in targets/figaro1898may11/ (Feng-Yi (Hamilton) Wang, PR #2957): 4 of 13 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 293; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Mercredi 11.5.1898 - 18980511.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The notice stays open with the reservations in the comparison."
   },
   {
@@ -246083,7 +246223,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read before by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 260) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1894 25 family/, 7 Dec 2026): \"Af[faire] Flachat bien finie. T'aime. Mille baisers.\" Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6159,
@@ -246156,7 +246297,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read before by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 261) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1894 25 family/, 7 Dec 2026): \"Tous bien. Voud[rais] ... baisers que j'envoie (the middle is expanded differently by the two).\" Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6160,
@@ -246229,7 +246371,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Read before by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 262) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1894 25 family/, 7 Dec 2026): \"Es-tu vraiment sage ? Tous bien, enfants superbes, je t'aime et t'envoie baisers.\" Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6163,
@@ -246622,7 +246765,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Decoded before, much abbreviated and with open words, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 397) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1889 Y7 family/, 7 Dec 2026). Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6168,
@@ -246695,7 +246839,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Decoded before, much abbreviated and with open words, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 398) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1889 Y7 family/, 7 Dec 2026). Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6169,
@@ -246768,7 +246913,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Decoded before, much abbreviated and with open words, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/CATALOGUE.md line 399) and by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1889 Y7 family/, 7 Dec 2026). Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 6170,
@@ -247288,7 +247434,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "bnf",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Jeudi 11.7.1895 - 18950711-AF.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read in part from existing decipherment in targets/figaro1895jul11/ (Feng-Yi (Hamilton) Wang, PR #2957): 3 of 11 cipher words. Prior readings: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Jeudi 11.7.1895 - 18950711-AF.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -247512,7 +247658,9 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "ahnob"
+   "repository": "ahnob",
+   "known": "targets/ronquillo1645 (impossiblebearclaw, PR #2981): read in part, open avenues, 115 of 123 cipher words (93.5%), with the known royal cipher K1 of albornoz1646 (Dudout, kvant) and 59 witnesses from glossed letters of the same volume. Code 109 and glyph 7 on f. 201r line 11 open.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 6185,
@@ -250520,87 +250668,6 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified"
-  },
-  {
-   "id": 6254,
-   "counted": true,
-   "year": 1921,
-   "date": "1921-06-30",
-   "title": "Berlin → Moscow cipher radiogram 590 (1921-06-30)",
-   "correspondents": "Berlin dispatch office → Georgy Chicherin",
-   "place": "Berlin → Moscow",
-   "language": "German service heading; message language uncertain",
-   "region": "Germany",
-   "period": "1901-1950",
-   "shelfmark": "CAW-WBH I.301.8.660 part 3, folio 374, PDF p. 95, dispatch 590",
-   "folio_note": "Typed Polish interception witness, pencil folio 374, PDF p. 95. Berlin radio serial 4, registered 2 July at 08:55. Some figures are imperfectly recorded. The signed closing survives.",
-   "cls": "B",
-   "status": "The service heading and cipher body survive on the Polish intercept. No matching plaintext was located in the sources checked.",
-   "why": "Swet marker and a five-digit figure body. The archival sheet preserves the message-level identity and encrypted text.",
-   "importance": 3,
-   "solvability": 3,
-   "difficulty": 4,
-   "score_note": "A whole identified intercept supports comparison with related broadcasts and any surviving key material.",
-   "verify": "Compare serial 590, 1921-06-30, and ciphertext anchor 02864 54681 48547 against the independently preserved intercepts and published diplomatic correspondence.",
-   "source": "Polish Cipher Bureau intercept collection, Central Military Archives of the Military Historical Bureau, Warsaw.",
-   "links": [
-    {
-     "label": "Archival scan, PDF p. 95",
-     "href": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=95"
-    },
-    {
-     "label": "Grajek, archival survey §4.10",
-     "href": "https://ecp.ep.liu.se/index.php/histocrypt/article/download/158/114/57#page=4"
-    },
-    {
-     "label": "Soviet diplomatic documents, vol. 4",
-     "href": "https://militera.lib.ru/docs/da/dvp/04/index.html"
-    },
-    {
-     "label": "Related Kopp and Chicherin cipher traffic",
-     "href": "https://cyphersolver.com/kopp1921.html"
-    },
-    {
-     "label": "Surviving Sowiet material, applicability unverified",
-     "href": "https://web.archive.org/web/20200703182148id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_631_1.pdf#page=82"
-    },
-    {
-     "label": "Published Soviet–German diplomatic documents",
-     "href": "https://djvu.online/file/pnoXnV8OgRe8D"
-    }
-   ],
-   "vetting": {
-    "date": "2026-12-08",
-    "by": "dbourdeau with Codex",
-    "verdict": "open",
-    "seen": {
-     "kind": "scan",
-     "where": "https://web.archive.org/web/20200703190748id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_3.pdf#page=95",
-     "extent": "Typed Polish interception witness, pencil folio 374, PDF p. 95. Berlin radio serial 4, registered 2 July at 08:55. Some figures are imperfectly recorded. The signed closing survives.",
-     "cipher": "Swet marker and a five-digit figure body. Visible anchor: 02864 54681 48547."
-    },
-    "prior_art": {
-     "decode": "No exact matching record surfaced in searches by dispatch number, date and opening groups.",
-     "tomokiyo": "No exact reading surfaced in the targeted Berlin–Moscow searches.",
-     "lasry": "No exact reading surfaced in the targeted searches for published solutions.",
-     "edition": "Searches by sender, correspondent and date around Soviet Diplomatic Documents volume 4 found related traffic but no exact plaintext match.",
-     "literature": "Grajek §4.10 identifies the Berlin–Moscow intercept series. The Cyphersolver Kopp and Chicherin study treats related Soviet diplomatic traffic but does not give a reading for this dispatch."
-    },
-    "key_check": "Heading indicator Swet. Compare the surviving Sowiet material in CAW I.301.8.631 part 1, PDF p. 82. No application to this exact dispatch was verified.",
-    "duplicates": "Compared dispatch 590, route, 1921-06-30, and ciphertext anchor 02864 54681 48547 with catalogue, intake, and related Cyphersolver case pages. The six selected messages have different serials and cipher bodies.",
-    "searches": [
-     {
-      "query": "Berlin dispatch office → Georgy Chicherin 1921-06-30 590 02864 54681 48547 Soviet diplomatic dispatch cipher",
-      "result": "Related Berlin–Moscow traffic and diplomatic editions surfaced. No matching plaintext or existing message entry was found."
-     }
-    ]
-   },
-   "access": "image",
-   "seen": "image",
-   "needs_archive_scan": "no",
-   "ark": "",
-   "scored": "vetted",
-   "repository": "print"
   },
   {
    "id": 6255,
@@ -305578,13 +305645,13 @@
    "region": "Other",
    "period": "1901-1950",
    "cls": "B",
-   "status": "Original cipher visually confirmed. No exact running reading or applicable key identified in sources checked.",
+   "status": "Read in part (targets/qingwu1909): 232 of 247 groups, collated with the period decryption.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 4,
    "source": "晚清國際會議檔案 (Late Qing International Conference Archives), volume 7 facsimiles, Wikimedia Commons.",
-   "year": 1907,
-   "date": "1907-08-26",
+   "year": 1908,
+   "date": "1908-08-14",
    "title": "Duanfang’s cipher telegram on the Japanese consul’s query about the proposed Shanghai opium conference",
    "correspondents": "Duanfang (端方), Viceroy of Liangjiang → Qing Ministry of Foreign Affairs (外務部)",
    "place": "Nanking (Nanjing) → Peking (Beijing)",
@@ -305592,7 +305659,7 @@
    "folio_note": "A cover gives an administrative précis and the Guangxu 33, lunar month 7, day 18 docket date. Three Imperial Chinese Telegraph Administration forms with no. 1456 and a Seal endpoint carry the continuous ciphertext. All three are one witness.",
    "why": "This early cipher asks Peking about the status of the American proposal for an anti-opium meeting in Shanghai after the Japanese consul raised the matter with local authorities.",
    "score_note": "More than 200 four-digit groups, continuous three sheets. The plain standard telegraph codes for the address fall away immediately after 鈞鑑. The next group 0582 reads 午 in CTC. A 1906 午字本 is documented, but the exact indicated system and an applicable copy of its table were not verified.",
-   "verify": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908), one year later. No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
+   "verify": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908). The entry first took the cipher's cover date as Guangxu 33 (1907) and called this one year later; item 10 of the volume, the Ministry's decryption, gives Guangxu 34 for the cipher too (targets/qingwu1909, 21 Dec 2026). No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
    "links": [
     {
      "label": "First ciphertext form p. 11",
@@ -305626,14 +305693,14 @@
      "cipher": "More than 200 four-digit groups, continuous three sheets. The plain standard telegraph codes for the address fall away immediately after 鈞鑑. The next group 0582 reads 午 in CTC. A 1906 午字本 is documented, but the exact indicated system and an applicable copy of its table were not verified."
     },
     "prior_art": {
-     "edition": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908), one year later. No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
+     "edition": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908). The entry first took the cipher's cover date as Guangxu 33 (1907) and called this one year later; item 10 of the volume, the Ministry's decryption, gives Guangxu 34 for the cipher too (targets/qingwu1909, 21 Dec 2026). No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
      "literature": "Indexed title and identifier searches located no exact running reading.",
      "decode": "Public Chinese Telegraph Code reads the header; the body did not resolve with that table.",
      "tomokiyo": "No exact match identified.",
      "lasry": "No exact match identified."
     },
     "key_check": "More than 200 four-digit groups, continuous three sheets. The plain standard telegraph codes for the address fall away immediately after 鈞鑑. The next group 0582 reads 午 in CTC. A 1906 午字本 is documented, but the exact indicated system and an applicable copy of its table were not verified.",
-    "duplicates": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908), one year later. No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
+    "duplicates": "Use full pages 11–13 and heading at p10; p12 starts 4127 9232 5406 9183 and p13 1749 3604 1206. Applying public CTC to the beginning of the first sheet yields 外務部鈞鑑午 and then incoherent characters. Compared the related clear Foreign Office letter p25: its quoted telegram is explicitly dated Guangxu 34, lunar month 7, day 18 (1908). The entry first took the cipher's cover date as Guangxu 33 (1907) and called this one year later; item 10 of the volume, the Ministry's decryption, gives Guangxu 34 for the cipher too (targets/qingwu1909, 21 Dec 2026). No exact identifier, date or text match in the catalogue/leads or indexed edition searches.",
     "searches": [
      {
       "query": "晚清國際會議檔案, vol. 7, item 4, printed pp. 3572–3575, manuscript control no. 1456. Cipher on part 1 PDF pp. 11–13.",
@@ -305647,9 +305714,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
-   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
-   "as_of": "2026-12-14"
+   "known": "targets/qingwu1909 (午 code book partly rebuilt; Andrew Beling, PR #2918, with counts by Jason Yao, issue #2190). 232 of 247 body groups (93.9%) from the Ministry's decryption of the time (item 10) and the taotai's clear text (item 8), read in part, 20 Dec 2026.",
+   "open": "Fifteen groups, each with a named blocker: five with no clear text, two with a disputed digit, three that differ from the key page, five slips of the time.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7143,
@@ -305886,7 +305953,7 @@
    "region": "Other",
    "period": "1901-1950",
    "cls": "B",
-   "status": "Original cipher visually confirmed. No exact running reading or applicable key identified in sources checked.",
+   "status": "Decoded, not read (targets/qingwu1909): a partly rebuilt code book gives about half of the groups.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 4,
@@ -305955,9 +306022,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
-   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
-   "as_of": "2026-12-14"
+   "known": "targets/qingwu1909 (午 code book partly rebuilt; Andrew Beling, PR #2918, with counts by Jason Yao, issue #2190). With the keys K1 and K5 0.575 of its groups have a value: decoded, not read, 20 Dec 2026.",
+   "open": "The groups with no key value; the Ministry's own decryption is not in the volume and may survive in the archives in Beijing or Taipei.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7147,
@@ -305966,7 +306033,7 @@
    "region": "Other",
    "period": "1901-1950",
    "cls": "B",
-   "status": "Original cipher visually confirmed. No exact running reading or applicable key identified in sources checked.",
+   "status": "Decoded, not read (targets/qingwu1909): a partly rebuilt code book gives about half of the groups.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 4,
@@ -306035,9 +306102,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
-   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
-   "as_of": "2026-12-14"
+   "known": "targets/qingwu1909 (午 code book partly rebuilt; Andrew Beling, PR #2918, with counts by Jason Yao, issue #2190). With the keys K1 and K5 0.586 of its groups have a value: decoded, not read, 20 Dec 2026.",
+   "open": "The groups with no key value; the Ministry's own decryption is not in the volume and may survive in the archives in Beijing or Taipei.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7148,
@@ -306126,7 +306193,7 @@
    "region": "Other",
    "period": "1901-1950",
    "cls": "B",
-   "status": "Original cipher visually confirmed. No exact running reading or applicable key identified in sources checked.",
+   "status": "Decoded, not read (targets/qingwu1909): a partly rebuilt code book gives about half of the groups.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 4,
@@ -306187,9 +306254,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
-   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
-   "as_of": "2026-12-14"
+   "known": "targets/qingwu1909 (午 code book partly rebuilt; Andrew Beling, PR #2918, with counts by Jason Yao, issue #2190). With the keys K1 and K5 0.563 of its groups have a value: decoded, not read, 20 Dec 2026.",
+   "open": "The groups with no key value; the Ministry's own decryption is not in the volume and may survive in the archives in Beijing or Taipei.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7152,
@@ -306198,7 +306265,7 @@
    "region": "Other",
    "period": "1901-1950",
    "cls": "B",
-   "status": "Original cipher visually confirmed. No exact running reading or applicable key identified in sources checked.",
+   "status": "Decoded, not read (targets/qingwu1909): a partly rebuilt code book gives about half of the groups.",
    "importance": 4,
    "solvability": 3,
    "difficulty": 4,
@@ -306287,9 +306354,9 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Strict counts by Jason Yao (issue #2190, 14 Dec 2026): 7142 93.9%, 7151 58%, 7146 58%, 7147 61%, 7152 43%; not adopted (files in targets/qingwu1909/yao_2026-12-14).",
-   "open": "The AB-BA law is untested; 7142 is three holes short of the floor; six key conflicts (0123, 1001, 1735, 1853, 6110, 7274).",
-   "as_of": "2026-12-14"
+   "known": "targets/qingwu1909 (午 code book partly rebuilt; Andrew Beling, PR #2918, with counts by Jason Yao, issue #2190). With the keys K1 and K5 0.440 of its groups have a value: decoded, not read, 20 Dec 2026.",
+   "open": "The groups with no key value; the Ministry's own decryption is not in the volume and may survive in the archives in Beijing or Taipei.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 7154,
@@ -307780,7 +307847,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read with the known Salmen alphabet in targets/salmen1901/cards/7175/ (Feng-Yi (Hamilton) Wang, PR #2929): 40 of 41 cipher words. Earlier: offgramercy published a partial reading (CrackCiphers)."
   },
   {
    "id": 7178,
@@ -307847,7 +307915,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read in part with the known Salmen alphabet in targets/salmen1901/cards/7178/ (Feng-Yi (Hamilton) Wang, PR #2929): 45 of 48 cipher words. Earlier: Eugen Antal, HCPortal report 05, read the top note and parts of the body."
   },
   {
    "id": 7179,
@@ -307914,7 +307983,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read with the known Salmen alphabet in targets/salmen1901/cards/7179/ (Feng-Yi (Hamilton) Wang, PR #2929): 29 of 29 cipher words. Earlier: Eugen Antal, HCPortal report 20, partial."
   },
   {
    "id": 7180,
@@ -307981,7 +308051,8 @@
    "needs_archive_scan": "no",
    "ark": "",
    "scored": "vetted",
-   "repository": "unidentified"
+   "repository": "unidentified",
+   "known": "Read with the known Salmen alphabet in targets/salmen1901/cards/7180/ (Feng-Yi (Hamilton) Wang, PR #2929): 21 of 21 cipher words. Earlier: Eugen Antal, HCPortal report 27, 3 Nov 2026, read almost the whole message."
   },
   {
    "id": 7181,
@@ -309750,7 +309821,8 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "bnf"
+   "repository": "bnf",
+   "known": "Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/priorites-614-20261129/lectures-P1.tsv line 9), Caesar +10 without W, with reservations: \"Rétabli […] bronchite grave. […] Soigne vite. […] Mère chérie.\"; Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Vendredi 30.10.1891 - 18911030-COCO.md, committed 13 Dec 2026), same key, expands the end differently (t'ad[o]re, chérie). Didier Müller's site also lists it as decrypted, according to the round-21 review. Added after the round-21 review, 21 Dec 2026."
   },
   {
    "id": 7210,
@@ -310166,7 +310238,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). His notes give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review."
+   "known": "Read in part from existing decipherment in targets/figaro1893jun10/ (Feng-Yi (Hamilton) Wang, PR #2959): 3 of 13 cipher words. Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). The notes there give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review. Read earlier by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/lectures-p2-suite.tsv line 9, Caesar +9, with reservations)."
   },
   {
    "id": 7217,
@@ -310580,7 +310652,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Decoded, not read, in targets/figaro1899aug02/ (Feng-Yi (Hamilton) Wang, PR #2957): 5 of 30 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv line 11, with reservations); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Mercredi 2.8.1899 - 18990802-SB26.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -310641,7 +310713,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read in part from existing decipherment in targets/figaro1899oct14/ (Feng-Yi (Hamilton) Wang, PR #2957): 3 of 13 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/priorites-614-20261129/lectures-P2.tsv line 10, with reservations); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1876-1900 simple keys/Samedi 14.10.1899 - 18991014-P.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -310824,7 +310896,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 12.1.1884 - 18840112-D.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7231/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 12.1.1884 - 18840112-D.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -310885,7 +310957,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 12.1.1884 - 18840112-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7232/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 12.1.1884 - 18840112-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -310946,7 +311018,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Dimanche 13.1.1884 - 18840113-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7233/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Dimanche 13.1.1884 - 18840113-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311068,7 +311140,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mercredi 16.1.1884 - 18840116-T.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7235/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mercredi 16.1.1884 - 18840116-T.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311434,7 +311506,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Lundi 28.1.1884 - 18840128-S.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7242/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Lundi 28.1.1884 - 18840128-S.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311617,7 +311689,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 29.2.1884 - 18840229-D.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7248/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 29.2.1884 - 18840229-D.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311800,7 +311872,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 7.3.1884 - 18840307-L.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7252/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 7.3.1884 - 18840307-L.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311861,7 +311933,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 8.3.1884 - 18840308-L.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7253/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Samedi 8.3.1884 - 18840308-L.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311922,7 +311994,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mardi 11.3.1884 - 18840311-A.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7254/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mardi 11.3.1884 - 18840311-A.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -311983,7 +312055,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mercredi 12.3.1884 - 18840312-N.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7255/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Mercredi 12.3.1884 - 18840312-N.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -312105,7 +312177,7 @@
    "ark": "",
    "scored": "vetted",
    "repository": "unidentified",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 14.3.1884 - 18840314-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Compared, not read, in targets/figaro1884letters/comparisons/7257/ (Feng-Yi (Hamilton) Wang, PR #2956). Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, lines 348-351 and 353-359 for the group); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1887 one writer/Vendredi 14.3.1884 - 18840314-E.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -384101,7 +384173,7 @@
    },
    "scored": "vetted",
    "seen": "image",
-   "known": "A proposed reading, not checked here: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 76; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Jeudi 1.6.1882 - 18820601-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1882berthe/notices/8296/ (Feng-Yi (Hamilton) Wang, PR #2969): 6 of 7 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 76; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Jeudi 1.6.1882 - 18820601-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026. Confirmed independently by Lance Skarada (issue #2949, 21 Dec 2026).",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -384188,7 +384260,7 @@
    },
    "scored": "vetted",
    "seen": "image",
-   "known": "A proposed reading, not checked here: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 81; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Samedi 1.7.1882 - 18820701-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1882berthe/notices/8297/ (Feng-Yi (Hamilton) Wang, PR #2969): 11 of 11 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 81; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Samedi 1.7.1882 - 18820701-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026. Confirmed independently by Lance Skarada (issue #2949, 21 Dec 2026).",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -384445,7 +384517,7 @@
    },
    "scored": "vetted",
    "seen": "image",
-   "known": "A proposed reading, not checked here: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 91; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Dimanche 24.12.1882 - 18821224-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "Read from existing decipherment in targets/figaro1882berthe/notices/8300/ (Feng-Yi (Hamilton) Wang, PR #2969): 15 of 16 cipher words. Prior readings: Reinhard (aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md at commit 06406c39, line 91; the line names this notice); Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1881-1882 Berthe family/Dimanche 24.12.1882 - 18821224-5.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026. Confirmed independently by Lance Skarada (issue #2949, 21 Dec 2026).",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -395401,7 +395473,7 @@
    },
    "scored": "vetted",
    "seen": "image",
-   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open.",
+   "known": "A proposed reading, not checked here: Navarro Leiva (Dani-Navarr0/Ciphers at commit 96bc407f, Solved/Le Figaro/1893 MI family/Vendredi 29.9.1893 - 18930929-MI.md, section Solution; the file exists). Pointers from issue #2435, Craig Vander Galien, 15 Dec 2026 (with Gemini and OpenAI Codex as tools; no solve credit asked); the Reinhard line and the Navarro Leiva file were found to exist, their text was not read here. Contributor's note: Keep gaps and uncertain expansions open. Read earlier, with reservations, by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/reprise5-lectures.tsv line 4): \"[Dra] samedi — [Coal 2] — B. Bon, t[a] lett[re] lu[e]. Vien[s] vite.\" Added after the round-21 review, 21 Dec 2026.",
    "open": "The gaps and uncertain expansions of the proposal; the notice stays open."
   },
   {
@@ -460120,7 +460192,10 @@
     ]
    },
    "repository": "print",
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "targets/moscow1920no356 (Andrew Beling, PR #3006; key recovered from the ciphertext alone, width 27): three paragraphs signed Lozovsky, Lentsman and Lezhava, 35 of 61 words literal (0.574), read in part.",
+   "open": "Twenty restored and six unread words: reception errors in the Polish copy; a second reception of the wire or a Soviet file copy is needed. G. F. Matveev (ed.), Sovetsko-polskie otnosheniya 1918-1945, vol. 1 (2017), not checked.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 9203,
@@ -495052,7 +495127,7 @@
    "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-I.1.Libro2.387, record 248604",
    "status": "Open as far as checked. No full reading found for CDLIV.Copiadores.Ministro-I.1.Libro2.387.",
    "why": "The address identifies Mexico’s financial agent. A faded patch in the first half needs a second transcription.",
-   "verify": "Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. No exact match in either project key family. The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. No. 369 is a 10 August notice on public rumours. Nos. 386 and 389 concern appointments or employment. Compare later Camacho wires 10759–10763 only as code parallels.",
+   "verify": "Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. That comparison missed abrego = Ud., which is in both Núñez tables (corrected 21 Dec 2026, issue #2976). The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. No. 369 is a 10 August notice on public rumours. Nos. 386 and 389 concern appointments or employment. Compare later Camacho wires 10759–10763 only as code parallels.",
    "score_note": "One manuscript copybook image. The heading names Camacho in London. Six lines below it include “misiones embajadas” and “teoria convengan” among disconnected word groups.",
    "links": [
     {
@@ -495444,7 +495519,7 @@
    "source": "Centro de Estudios de Historia de México Carso, Colección José Y. Limantour, CDLIV.Copiadores.Ministro-II.3.Libro5.516, record 254967",
    "status": "Open as far as checked. No full reading found for CDLIV.Copiadores.Ministro-II.3.Libro5.516.",
    "why": "The short form is dated November 19 on the sheet. Compare the 1893 and 1900 London groups without assuming that the agent or key remained unchanged.",
-   "verify": "Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. No exact match in either project key family. The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. Libro 5 no. 515 concerns property records. No. 517 begins a sequence of budget letters. The 21 November revenue notice in Libro 7 has a different date and text.",
+   "verify": "Compared selected legible words in the scan against the working and frozen tables for Núñez 1899 and Speyer 1905. That comparison missed baba = a, which is in both Núñez tables (corrected 21 Dec 2026, issue #2976). The August 1893 key correspondence in CEHM 248659 and 248787 concerns Ventura Barrera in Chihuahua, a different route. Libro 5 no. 515 concerns property records. No. 517 begins a sequence of budget letters. The 21 November revenue notice in Libro 7 has a different date and text.",
    "score_note": "One manuscript copybook image. Three short lines between the London heading and Limantour’s signature include “diversos bala” and end in “harvest”. The guide supplies the bracketed year.",
    "links": [
     {
@@ -519931,7 +520006,10 @@
      }
     ]
    },
-   "outcome": "attempted, open"
+   "outcome": "attempted, open",
+   "known": "David Oranchak (issue #3005, Dec 2026) reports an order 071 for this dispatch. In the review of the issue (21 Dec 2026, AI agent) that order, put on our own transcription with the German table of targets/swet1921_latin, gave connected German about Georgia, Vienna and a commission of the 'two and a half' International. Not yet taken in as a reading.",
+   "open": "The order, the transcription and an edited German text with uncertain words marked are to come by pull request.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11203,
@@ -527754,9 +527832,9 @@
    "id": 11319,
    "counted": true,
    "year": 1662,
-   "date": "c. 1662-1663 (pencil note 'kb. 1662-1663' on R4947)",
-   "title": "Letters to Ebeni Istvan in a sign cipher of invented characters (Benigni 06-01, 06-02, 07-01)",
-   "correspondents": "unnamed writer -> Ebeni Istvan",
+   "date": "27 May and 14 June 1662",
+   "title": "Three Hungarian letters of István Ebeni and Simon Kemény in invented signs (Benigni 06-01, 06-02, 07-01)",
+   "correspondents": "István Ebeni -> a Bánffy (R4945) and Simon Kemény (R4946); Simon Kemény -> István Ebeni (R4947)",
    "place": "Transylvania",
    "language": "Hungarian (cipher; clear greeting 'Edes Ebeni uram')",
    "region": "Central Europe",
@@ -527764,8 +527842,8 @@
    "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_06-01, Benigni_06-02, Benigni_07-01 (DECODE R4945, R4946, R4947)",
    "folio_note": "R4945: P1 a letter with about 12 lines of continuous invented signs at the foot, P2 a full page of about 30 lines of signs under a clear heading 'Ebeni Istvan ...' and the pencil note 1662-1663, a third photograph of the folded cover; R4946: the cover 'Ebeni Istvan ...' and a full page of about 20 lines of signs under a clear greeting; R4947: a full page of about 25 lines of signs (folio mark 50, pencil '1662-1663'), a continuation of 8 lines on P2, the cover on P3 reading 'Nemzetes Ebeni Istvan uramnak adassek' with the endorsement 'Lre Simonis Kemeny' and a black seal",
    "cls": "B",
-   "status": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
-   "why": "Not read, as far as checked on 18 Dec 2026. Hungarian letters of the 1660s from the Apafi/Teleki circle (Ebeni was a privy councillor of the prince), in a substitution of invented signs (looks like a letter-for-letter alphabet with a few word signs); no decipherment above or beside the signs on the photographs seen. First pages only.",
+   "status": "Read 21 Dec 2026 (targets/ebeni1662): 720 of 740 cipher words, key recovered from the ciphertext alone. No earlier reading found.",
+   "why": "Read 21 Dec 2026 (targets/ebeni1662): 720 of 740 cipher words, key recovered from the ciphertext alone. No earlier reading found.",
    "importance": 4,
    "solvability": 4,
    "difficulty": 3,
@@ -527836,7 +527914,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "anr-cluj"
+   "repository": "anr-cluj",
+   "known": "targets/ebeni1662 (Andrew Beling, with AI agents, PR #3017; key recovered from the ciphertext alone, 26 signs): R4947 231 of 241 words, R4945 348 of 357, R4946 141 of 142; 720 of 740 (0.973). R4947 is Simon Kemény to Ebeni, 27 May 1662; R4945 and R4946 are by Ebeni, 14 June 1662. No earlier reading found.",
+   "open": "Twenty words: signs under blots, blurred or torn, slips of the writer, and five words of doubtful sense in R4945. Clear lines of R4945 and R4946 read in part.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11320,
@@ -527925,8 +528006,8 @@
    "id": 11321,
    "counted": true,
    "year": 1681,
-   "date": "c. 1681 (blue archive slip on the photograph reads 'aprilie 20-29 1681')",
-   "title": "Hungarian letter in number cipher with clear words inside (Benigni 05)",
+   "date": "undated (the blue archive slip 'aprilie 20-29 1681' in the photograph describes another document, a sultan's firman); the year is only a rough placing",
+   "title": "Unsigned Hungarian letter in number cipher about Thököly’s marriage (Benigni 05)",
    "correspondents": "unknown",
    "place": "Transylvania",
    "language": "Hungarian (cipher with clear words 'ugy hallok', 'akar', 'hogy', 'mert')",
@@ -527935,8 +528016,8 @@
    "shelfmark": "Romanian National Archives, Sibiu, J. Benigni von Mindenberg collection, Benigni_05 (DECODE R4944)",
    "folio_note": "R4944 P1: one slip of 9 lines of comma-separated figures with clear Hungarian words ('ugy hallok', 'akar', 'hogy', 'mert', 'igen'); P2: the second side, about 16 lines of the same, with an initial 'R.' (or 'P.') used as a sign in the text; the blue archive slip 'aprilie 20-29 1681' lies beside it",
    "cls": "B",
-   "status": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
-   "why": "Not read, as far as checked on 18 Dec 2026; the clear words are cribs and the numbers look like a monoalphabetic or homophonic number key of the Teleki type.",
+   "status": "Read in part 21 Dec 2026 (targets/benigni05): 48 of 52 cipher words, key recovered from the ciphertext alone. No earlier reading found.",
+   "why": "Read in part 21 Dec 2026 (targets/benigni05): 48 of 52 cipher words, key recovered from the ciphertext alone. No earlier reading found.",
    "importance": 3,
    "solvability": 4,
    "difficulty": 2,
@@ -527998,7 +528079,10 @@
    },
    "ark": "",
    "scored": "vetted",
-   "repository": "anr-cluj"
+   "repository": "anr-cluj",
+   "known": "targets/benigni05 (Andrew Beling, with AI agents, PR #3017; key recovered from the ciphertext alone, 33 figures for 23 letters): 48 of 52 cipher words (0.923), read in part. A rumour that R. would marry his daughter to Thököly.",
+   "open": "Four words: three slips of the writer and the figure 43, used once. Writer, recipient, date and the initials.",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11344,
@@ -528295,7 +528379,9 @@
     "verdict": "open",
     "key_held": "targets/diaz1886 Clave del Sr. Presidente (150-6300): does not fit this telegram's 1-64 groups."
    },
-   "scored": "vetted"
+   "scored": "vetted",
+   "known": "Contemporary decipherment found: the typed clear copy is DLI.34.6728.1, filed next to the telegram. targets/escontria1902 (William L. L. Williams V, PR #3012; earlier transcription by agp1p7): read from existing decipherment, 24 of 27 cipher words, three holes (one doubtful group, two slips on the form).",
+   "as_of": "2026-12-21"
   },
   {
    "id": 11348,
@@ -528738,7 +528824,7 @@
    "correspondents": "d'Aubeterre -> Nicolas de Neufville, seigneur de Villeroy (address on f. 70v)",
    "place": "Guyenne",
    "shelfmark": "BnF, Manuscrits, Francais 15568 ff. 68v-70r (Gallica ark btv1b9063927n, views 76-77; Tomokiyo's 'f. 68v')",
-   "status": "Seen on the image: Aubeterre letter with bare sign cipher; Tomokiyo's table of the same hand is the key lead.",
+   "status": "Letter in Aubeterre's cipher; the decipherment of the time is on f. 69r of the same volume (targets/aubeterre1584).",
    "repository": "bnf",
    "vetting": {
     "date": "2026-12-20",
@@ -528782,7 +528868,7 @@
    "solvability": 4,
    "difficulty": 2,
    "score_note": "Scored on the Gallica images (openapi.bnf.fr IIIF), 20 Dec 2026",
-   "verify": "Read the folio number and the date on the leaf; apply Tomokiyo's Aubeterre table.",
+   "verify": "Settle the open signs on f. 68v ll. 13-18 and f. 70r l. 3 against f. 69r.",
    "links": [
     {
      "label": "Gallica fr. 15568, view 76",
