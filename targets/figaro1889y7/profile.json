@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "target": "figaro1889y7",
+  "title": "Le Figaro Y7 personal cipher notices (November 1889, 3 notices: cat. 6167, 6168, 6169)",
+  "documents": [
+    {
+      "id": "6167",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1889-11-08, classified notices, Y7; Müller crop 18891108-Y7.jpg",
+      "year": 1889,
+      "date": "1889-11-08",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
+      },
+      "length": {
+        "tokens": 27,
+        "unit": "symbols",
+        "file": "notices/6167/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18891108-Y7.jpg (SHA-256 c6e72b11bca7bc56022b215e693ef2f6c9680dfd4edd15712fb16f724177ce4c; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6168",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1889-11-11, classified notices, Y7.; Müller crop 18891111-Y7.jpg",
+      "year": 1889,
+      "date": "1889-11-11",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
+      },
+      "length": {
+        "tokens": 91,
+        "unit": "symbols",
+        "file": "notices/6168/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18891111-Y7.jpg (SHA-256 636c8ea9c9e7e7aaa2ecfd697b828a24ef2351f90fa78615805f134ab3cfb97e; see sources.tsv).",
+        "image_quality": "good"
+      }
+    },
+    {
+      "id": "6169",
+      "read": "read in part",
+      "shelfmark": "Le Figaro, Paris, 1889-11-15, classified notices, Y7.; Müller crop 18891115-Y7.jpg",
+      "year": 1889,
+      "date": "1889-11-15",
+      "country": "France",
+      "language": "French",
+      "cleartext_in_document": "none",
+      "plaintext": {
+        "location": [
+          "printed edition"
+        ],
+        "source": "Prior readings by Reinhard (CATALOGUE.md lines 397–399) and Daniel Navarro Leiva (1889 Y7 family/); listed as decrypted on Didier Müller's site."
+      },
+      "length": {
+        "tokens": 29,
+        "unit": "symbols",
+        "file": "notices/6169/transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Transcribed from Didier Müller Gallica crop 18891115-Y7.jpg (SHA-256 645c0135f99fe978b26f3255c6a1a3599c7068dd7c11be98292ff120716e1e8a; see sources.tsv).",
+        "image_quality": "good"
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "homophonic"
+    ],
+    "summary": "1889 Y7 25-letter W-less Caesar shift (decrypt +14 / encrypt +11 on abcdefghijklmnopqrstuvxyz), with cursive manuscript m (= b) consistently set as digit 3.",
+    "symbol_kind": "digits and letters",
+    "distinct_symbols": 18,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "kept"
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 397–399, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1889 Y7 family/, 7 Dec 2026), and Didier Müller's Le Figaro site."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 21 Dec 2026: visual transcription, joint ciphertext-only cryptanalysis of 1889 Y7 notices #6167, #6168, and #6169, mechanical replay, and 5,000-trial random permutation control."
+    ]
+  },
+  "solution": [
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Direct visual transcription of all 91 enciphered tokens from Müller's Gallica facsimile crop.",
+      "result": "worked",
+      "technique": [
+        "manual reconstruction"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "what": "1889 Y7 25-letter W-less Caesar shift (decrypt +14 / encrypt +11 on abcdefghijklmnopqrstuvxyz), with cursive manuscript m (= b) consistently set as digit 3.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz (0 exceedances, z >= 3.5, verdict: pass).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read from existing decipherment",
+    "method_basis": "25-letter Caesar shift omitting W (encrypt +11 / decrypt +14 mod 25), with cursive ciphertext m (= plaintext b) consistently typeset as digit 3 across #6167–#6169 (confirmed by amp=obi in #6169 vs a3pt=obei in #6168).",
+    "contribution": [
+      "transcription"
+    ],
+    "provenance": "contributed",
+    "verification": [
+      "key confirms",
+      "statistical test"
+    ],
+    "credits": [
+      {
+        "who": "bourdeau",
+        "role": "new cipher",
+        "note": "Catalogued #6167, #6168, and #6169 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read all three notices on 29 Nov 2026 (dechiffrements/CATALOGUE.md, lines 397–399)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key and readings on 7 Dec 2026 (Solved/Le Figaro/1889 Y7 family/)."
+      },
+      {
+        "who": "didier-muller",
+        "role": "pointer",
+        "note": "Cropped and listed all three notices as decrypted."
+      },
+      {
+        "who": "agp1p7",
+        "role": "transcription",
+        "date": "2026-12-21",
+        "note": "Visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "6167",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Beg you to come at the appointed hour; knowing you there without me; adore you.",
+        "read_share": 0.333333,
+        "cipher_words": 12,
+        "holes": 8,
+        "transcription": "notices/6167/transcription.txt",
+        "decryption": "notices/6167/decryption.txt",
+        "reading": "notices/6167/reading.md",
+        "translation": "notices/6167/translation.md"
+      },
+      {
+        "doc": "6168",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Very sad to know you obeyed except the ball; abstain from compromising imprudence; leave afterwards; ardent wish, sad anniversary; dare not send flowers; a thousand tender kisses.",
+        "read_share": 0.428571,
+        "cipher_words": 28,
+        "holes": 16,
+        "transcription": "notices/6168/transcription.txt",
+        "decryption": "notices/6168/decryption.txt",
+        "reading": "notices/6168/reading.md",
+        "translation": "notices/6168/translation.md"
+      },
+      {
+        "doc": "6169",
+        "language": "fr",
+        "state": "read in part",
+        "summary": "Thought to please you; obeyed T, furious, Plaine B. I adore you.",
+        "read_share": 0.5,
+        "cipher_words": 12,
+        "holes": 6,
+        "transcription": "notices/6169/transcription.txt",
+        "decryption": "notices/6169/decryption.txt",
+        "reading": "notices/6169/reading.md",
+        "translation": "notices/6169/translation.md"
+      }
+    ],
+    "key_file": [
+      "key.tsv"
+    ],
+    "fraction_read": 0.4231,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "Replay across 3 notices (147 total symbols): 22/52 words exact (42.3%), 30 marked telegraphic abbreviations.",
+    "first_break": false,
+    "validation": {
+      "date": "2026-12-21",
+      "verdict": "pass",
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6167 z = 4.50, #6168 z = 8.07, #6169 z = 7.18); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+    },
+    "gaps": [
+      {
+        "item": "Telegraphic abbreviations, proper-name initials ({ppl}, {PT}, {Jun}, {T}, {B}), and uncertain [moi?] in #6167",
+        "blocker": "too-short"
+      }
+    ]
+  }
+}
