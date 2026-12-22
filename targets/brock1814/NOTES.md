@@ -1,6 +1,6 @@
 # brock1814 — L. F. Brock to Prince Christian Frederik, Hindsgavl, 10 January 1814 (catalogue 11407)
 
-Status: read in part, not validated. 102 words, all in cipher: **sure 90 (88.2%)**, probable 11 (10.8%), unresolved 1
+Status: decoded, not read (no reading_review yet; on our count, read in part), not validated. 102 words, all in cipher: **sure 90 (88.2%)**, probable 11 (10.8%), unresolved 1
 (1.0%); sure + probable 98.0%. The key is the key of the time kept in the same file; it was not rebuilt. The one
 pre-registered held-out measurement FAILED (real 0.772, best of 200 controls 0.814): the metric was badly chosen (below).
 No person has read it; no reading_review.
