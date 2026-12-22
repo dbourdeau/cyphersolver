@@ -39,3 +39,20 @@ their *{witte}* …, how *[false] so {ever}* yt ys", "what order yow have gyven 
 yow bestow … yt will *not be {kept}*". On the image the first sign has the bar of ϸ (h) and looks like the ϸ of *the* on the same line.
 The fifth sign is an 8 (= c) where d is needed. Two changes: restored at best, and not counted. The key as it stands gives *lances*.
 C01, C03g, C13a, C13c and C15 stay unresolved: the lexicon search gave no word that fits.
+
+## Six signs checked by the contributor (22 Dec, after the grades above)
+
+Brice Dudout, who declares not having seen the expected reading, was shown six signs from the images, each with two example forms
+in shuffled order (and "neither" or "cannot tell"). The effect of each answer was written before the answers. This is one
+reading by the contributor, with a forced choice: a hint only. It changes no grade and no count.
+
+| question | sign | form chosen | the reading needs |
+|---|---|---|---|
+| Q1 | C08b, last (*treters*) | Λ | Λ: agrees |
+| Q2 | C06d', last (*Wauce*) | Γ | Γ: agrees |
+| Q3 | C11b (*Barney*) | I | I: agrees |
+| Q4 | R8490 l. 10, first (*handes*) | ϸ | ϸ: agrees |
+| Q5 | R8490 l. 10, fifth (*handes*) | 8 (= c) | ∞ (= d): **does not agree** |
+| Q6 | C02d, second (*servant*) | Q (= a) | Q: agrees |
+
+*handes* therefore stays a proposal, not counted.
