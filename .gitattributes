@@ -3,6 +3,10 @@
 targets/law-lauriston-c2-099-1767/verification/keys/*.tsv whitespace=-trailing-space
 targets/law-lauriston-c2-099-1767/verification/consolidation/em_runs/*.tsv whitespace=-trailing-space
 
+# holbeck1551: hashed second-test files stay byte for byte; the reader prompts keep their trailing spaces
+targets/holbeck1551/second-test-frozen/** -text
+targets/holbeck1551/second-test-frozen/lecteurs/*.txt whitespace=-trailing-space
+
 # hashed:start (tools/frozen_attributes.py --write; do not edit by hand)
 lang/* -text
 lang/lexicons/* -text
