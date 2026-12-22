@@ -1,0 +1,4 @@
+# Translation: Target #5871 — Göran Sperling to King Charles XI, Malmö, 4 November 1678
+# Faithful English translation of texts/reading_5871.md (clear-text boundaries marked in texts/decryption_5871.txt).
+
+They have to report that the King of Denmark will not respect the Elector's parole and safe-conduct, but has sent out twelve s{+hi}ps to take away Count Königsmarck with his retinue. Which to Your Royal Majesty ... sent, when it comes to this. His Royal Majesty will in gra{+ce} care for us so that we in time be helped with troops and the remaining munitions stores; a number of artillerymen are needed here very badly, help with good gunners and matrosses. Your Royal Majesty may also as in the past winter gratify me with a number of light guns of 3- and 6-pounders, which in the event of an attack could provide great usefulness.
