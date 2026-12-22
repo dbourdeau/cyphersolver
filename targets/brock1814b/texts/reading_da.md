@@ -5,7 +5,7 @@ All six pages. Codebook 4000-4592 of RA-EA-5938 F/Fc/L0221/0003 (key.tsv) with t
 Marks: {x} probable (a letter changed, an ending supplied, a figure or a key glyph in doubt); ‹x› unresolved; [x] name or
 number entry. Unmarked = sure: count_words.py checks that the groups spell exactly these letters (i = j), in the spelling of
 the code. "Sure" is about the letters, not about the sense of the sentence. Capitals and paragraphs are ours; full stops, commas and semicolons are in the code.
-Counts: 1023 words, sure 915 (89.4%), probable 105 (10.3%), unresolved 3 (0.3%).
+Counts: 1023 words, sure 914 (89.3%), probable 106 (10.4%), unresolved 3 (0.3%).
 
 ## Report of 9 January 1814, p. 22 (cipher part; the clear opening is not given)
 
@@ -79,7 +79,7 @@ Bagage, Train, Oeconomi der {ødelægge} Folkene, ved Smaatting, {Ængstlighed} 
 
 Hvor de {troe} sig {fri} for den engang reglerede Orden, kort ved Uvane til at være i Feldtene i denne Aarstid, intet
 udrette, men {snarere} tabe {alt} og selv den {militaire} Ære som Tropperne {hidindtil} {have} reddet. Deres Kongelige
-Majestæt kan end ikke give {Hielp} Korn Tropper af Mangel paa Penge, Klæder, {Vaaben} Folk og hvert Slags Middel til
+Majestæt kan {end} ikke give {Hielp} Korn Tropper af Mangel paa Penge, Klæder, {Vaaben} Folk og hvert Slags Middel til
 at {erstatte} Afgangen. Det er min Pligt at {fremstille} {denne} Sandhed saa smertelig den er, Tidspunktet er tabt ved
 Langsomheden af {Troppebevægelserne}, og derfor allene {fremstiller} jeg dette aabenhiertig som jeg bør. Saaledes
 taler [Prinds Friedrich] og jeg {haaber} at han ikke har tabt i deres Høiheds Agtelse derved. Landgreven {græder} de

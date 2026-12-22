@@ -1,7 +1,7 @@
 # brock1814b — L. F. Brock's reports from Hindsgavl, 9 and 10 January 1814, four-digit code (catalogue 11406)
 
 Status: decoded, not read (no reading_review; no person has read it). All six pages are transcribed and decoded: 1023 cipher
-words, **sure 915 (89.4%)**, probable 105 (10.3%), unresolved 3 (0.3%). A word is sure only if its groups spell exactly its
+words, **sure 914 (89.3%)**, probable 106 (10.4%), unresolved 3 (0.3%). A word is sure only if its groups spell exactly its
 letters (count_words.py checks this); it says nothing about the sense. The key is a codebook of the time kept in the same
 archive; it was found, not rebuilt. The one pre-registered held-out measurement passed (0.867, best of 200 controls 0.551);
 it was run on the first-pass transcription and the first reading of the key, both kept in frozen/, and was not repeated.
@@ -21,7 +21,7 @@ were settled from the context of p. 22, so p. 22 is the training page. The heade
 
 key_corrections.tsv: the whole codebook read again on the image after pp. 23 and 26 were decoded; 153 values are applied over
 key.tsv, each with its reason (many differ only by an ending or by a doubt lifted). This second reading was not blind to the
-context. Without it 838 of the 915 sure words would still be exact.
+context. Without it 837 of the 914 sure words would still be exact.
 
 ## Prior art
 No target, PR, issue or lead for these pages or for the codebook (22 Dec 2026). Not checked: the Norwegian 1814 source
@@ -50,7 +50,7 @@ by count_words.py).
 | 24 | 135 | 112 | 23 | 0 |
 | 25 | 54 | 48 | 6 | 0 |
 | 26 | 306 | 284 | 22 | 0 |
-| 27 | 140 | 121 | 19 | 0 |
+| 27 | 140 | 120 | 20 | 0 |
 
 - 9 January (pp. 22-24): want of money makes peace necessary. The Crown Prince of Sweden refuses to let 350 waggons of forage
   into Rendsborg, wants Norway ceded, threatens to starve it and to take Jutland and Funen, and says before Swedish generals
@@ -68,12 +68,16 @@ by count_words.py).
 - Entries asked about: 4034 shows Alliered (not Allerede), 4538 Fransk, 4300 Keiser, on the glyphs. 4086 Bor, 4068 B and 4438
   Sin are clear: the frozen readings stand, so "Brev" on p. 22 (Bor-Re-V) stays probable.
 - 4?38 is not one group: 4238 (H) on p. 24, 4438 (Sin) twice on p. 25, 4138 (End) on p. 27. Matros (4338) is right as an entry.
+- A person (Brice Dudout) compared two of these retraced figures with sample figures of the same hand, no values shown (22 Dec
+  2026, control figure right). p. 25 line 3: a 4, as here. p. 27 line 5: a 3, where we read 1; but no sample of a 1 was
+  offered, so the question was badly built. We keep 4138, which the same phrase on pp. 23 and 26 supports, and count the word
+  as probable, not sure.
 - Glyphs still in doubt: 4033 Alt, 4526 Øn, 4143 Ec, 4580 Brød. Words that use them are counted probable.
 - p. 23: 4075 (Befalt) is a clear correction where the sense wants 4073 (Be). p. 27: 4428 (Rige) twice where 4429 (Roe) is
   wanted, and 4141 where 4142 is wanted. The figures are left as written.
 
 ## Remaining gaps
-- 105 probable and 3 unresolved words - blocker: workable; mostly stems without their ending, see texts/reading_da.md
+- 106 probable and 3 unresolved words - blocker: workable; mostly stems without their ending, see texts/reading_da.md
 - independent second transcription - blocker: workable; the second reading was by a model that knew the decode
 - reading_review - blocker: workable; no person has read it
 
