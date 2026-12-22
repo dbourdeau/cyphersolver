@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "target": "arrangoiz1864",
+ "title": "Francisco de Paula de Arrangoiz, Brussels, to Ignacio Aguilar y Marocho, 26 July 1864 (book cipher), and Aguilar to José Manuel Hidalgo, 1864 (syllable code): Maximilian's envoys, both read in part (CEHM-Carso, Fondo IX-1)",
+ "documents": [
+  {
+   "id": "1864-07-26",
+   "read": "read in part",
+   "shelfmark": "Centro de Estudios de Historia de México (CEHM-Carso, Mexico City), Fondo IX-1, IX-1.2-8.142.1, images 1-7 (cipher on image 6)",
+   "date": "1864-07-26",
+   "year": 1864,
+   "country": "Mexico",
+   "route": "Francisco de Paula de Arrangoiz (Brussels) -> Ignacio Aguilar y Marocho (Rome or Albano)",
+   "places": {
+    "from": "Brussels",
+    "to": "Rome"
+   },
+   "language": "Spanish",
+   "pages": 7,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the letter; the archive's summary passes over the ciphered lines."
+   },
+   "length": {
+    "tokens": 77,
+    "distinct": 41,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1864-07-26.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.cehm.org.mx/Buscador/FichaBasica/21464?Tipo=A",
+    "image_quality": "good",
+    "notes": "The 77 signs read by three AI readers, two of them without sight of an earlier text: no difference. The clear text has one AI reader. No person has checked the images."
+   }
+  },
+  {
+   "id": "1864_note",
+   "read": "read in part",
+   "shelfmark": "CEHM-Carso, Fondo IX-1, IX-1.1-8.26.1-2, image 1",
+   "date": "1864 (after 18 August)",
+   "year": 1864,
+   "country": "Mexico",
+   "route": "Ignacio Aguilar y Marocho (probably Rome) -> José Manuel Hidalgo (Paris)",
+   "places": {
+    "from": "unknown",
+    "to": "Paris"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the note. The values of some groups stand over Hidalgo's letter of 18 August 1864 (IX-1.2-8.164.1)."
+   },
+   "length": {
+    "tokens": 15,
+    "distinct": 15,
+    "unit": "code groups",
+    "measured": true,
+    "file": "decryption_1864_note.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://www.cehm.org.mx/Buscador/FichaBasica/21348?Tipo=A",
+    "image_quality": "good",
+    "notes": "The 15 groups read by two AI readers: no difference. No person has checked the images."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "code"
+  ],
+  "summary": "Two systems. The letter: a book cipher, each sign a page over a line of an unnamed book, one letter each. The note: numbers for single letters in alphabetical order from 34, ten numbers for each consonant with the five vowels before and after from 92, and higher numbers for names and titles.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2-4",
+   "separation": "mixed"
+  },
+  "distinct_symbols": 56,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 4,
+   "kinds": [
+    "names",
+    "titles"
+   ],
+   "unread_groups": 3
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "kept",
+  "sibling_key": "None known for the letter. The note's code is that of Hidalgo's letter of 18 August 1864 (IX-1.2-8.164.1)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "found": "after reading",
+   "used": false,
+   "where": "The note: Roberto R. Narváez, Criptografía diplomática, política y militar en México (1813-1926) (SRE, 2019), pp. 158-163, reads 'boceto inocente' and 'alarme' and leaves the same three codes open. The letter of 26 July: not in Narváez's book (index and pages on Arrangoiz and Aguilar looked at), and none found elsewhere in print, online or in this repository; three theses of the National University of Mexico, at least two on Aguilar, were not seen (see NOTES.md). The recipients read both in 1864."
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and the rules. AI agents transcribed, solved, read, checked and wrote. No person has checked the transcription or the readings.",
+  "tools": [
+   "controls/solve.py",
+   "controls/controls.py",
+   "controls/note_order.py",
+   "docs/_replay.py",
+   "docs/_validate.py"
+  ],
+  "models": [
+   "Claude Opus 5.6"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "The 77 signs of the letter and the 15 groups of the note read from the images, the signs by three AI readers (two blind) with no difference.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "what": "Arrangoiz's own letter of 19 May 1864 explains the cipher: two like books, page over line, one letter each. The book is not named.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "technique": [
+    "repeat/pattern analysis",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "The letter solved by hand from its repeats and the clear words around the cipher, twice, the second time by a reader who had not seen the first result: 14 of 17 words sure, la probable, two open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "control",
+   "technique": [
+    "automated search (unspecified)",
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "A search with no claimed value over 28,019 word forms puts the reading first of 65,547 fillings kept with the neighbouring words and 35th of 31,446 without them. Shuffled signs give no filling 29 times in 30; 24 planted passages come back with 317 of 360 words right. The search is not exhaustive.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key-structure hypothesis"
+   ],
+   "what": "The note's key rebuilt from 14 values written over Hidalgo's letter of 18 August 1864 and their regular order: 12 of 15 groups, 3 of 6 words. Of 35 possible orders, the 4 that give two words give the same two.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "hypothesis",
+   "what": "The book looked for: the letters of page 7 compared with 976 scanned texts at hand; the best match is no better than chance.",
+   "result": "failed",
+   "technique": [
+    "plaintext matching"
+   ]
+  },
+  {"date": "2026-12-21", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 72 tokens, 36 types, es-modern order 4: reading -2.286 per letter; Verdict: too short.", "result": "partial"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-21", "model": "es-modern", "file": "validation.tsv", "tokens": 72, "types": 36, "tokens_per_type": 2.0, "score": -2.286, "nulls": {}, "verdict": "too short", "notes": "claimed per-occurrence score -2.286; polyphony 0.0; 5 unread tokens left out; annealer on the real text from random keys reached n/a"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter's 36 sign values come from the ciphertext, its repeats and the clear words around it; the book is not known. The note's key comes from values written over another letter in the same code.",
+  "parts": [
+   {
+    "label": "Arrangoiz to Aguilar, 26 July 1864 (book cipher)",
+    "records": "1864-07-26",
+    "method": "key recovered from ciphertext-only",
+    "extent": "partial",
+    "basis": "36 of 41 signs valued from repeats and context; 14 of 17 words."
+   },
+   {
+    "label": "Aguilar to Hidalgo, 1864 (syllable code)",
+    "records": "1864_note",
+    "method": "key recovered based on adjacent plaintext",
+    "extent": "partial",
+    "basis": "Values written over the groups of Hidalgo's letter of 18 August 1864 and their order; 3 of 6 words. Narváez read the note from the same values in 2019; here his boceto is corrected to obgeto. first_break is true for the letter of 26 July 1864 only; the note was read before, by Narváez."
+   }
+  ],
+  "first_break": true,
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "verification": ["matched control", "historical consistency"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Letter: 15 values stand in two or more words and cover 51 of 77 signs with no conflict; 21 counted values rest on one word each. The same complaint stands in clear in the writer's letter of 13 June 1864 and in his books of 1869 and 1871-72. Note: 4 groups have contemporary glosses, 8 follow from the order these fix.",
+  "fraction_read": 0.7391,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "17 of 23 cipher words in the two readings (14 of 17 and 3 of 6), recounted by replay.py; la is probable only and counts as a hole.",
+  "codes_open": {
+   "open": 3,
+   "total": 15,
+   "tokens_open": 3
+  },
+  "gaps": [
+   {
+    "item": "Letter: 5/7 5/11 5/14, 2/4 and the l of la (three words)",
+    "blocker": "no-key-material",
+    "detail": "None of the five signs is repeated in a word that reads. The unnamed book would settle them; Aguilar chose it, and neither of Arrangoiz's letters about it names it."
+   },
+   {
+    "item": "Note: codes 360, 355 and 289",
+    "blocker": "no-key-material",
+    "detail": "Names or titles, once each, no gloss known. The key sheet Hidalgo made in August 1864 would settle them; it was not found in the fund's records."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: the letter of 26 July 1864, transcription, key, reading, translation, checks",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "ajbeling",
+    "role": "key corrected",
+    "note": "Andrew Beling, with AI agents: the note (catalogue entry 11453), 100 = ob and 133 = ge or je, so obgeto for Narváez's boceto",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "narvaez",
+    "role": "prior solution",
+    "date": "2019",
+    "note": "the note read as 'boceto inocente ... alarme' and a table of its code; also printed Arrangoiz's explanation of the book cipher",
+    "source": "Criptografía diplomática, política y militar en México (1813-1926) (SRE, 2019), pp. 158-163 and 168"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1864",
+    "note": "the values written over Hidalgo's letter of 18 August 1864, source of the note's key"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "1864-07-26",
+    "label": "Arrangoiz to Aguilar, 26 July 1864",
+    "transcription": "transcription_1864-07-26.txt",
+    "decryption": "decryption_1864-07-26.tsv",
+    "reading": "reading_1864-07-26.md",
+    "translation": "translation_1864-07-26.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "cipher_words": 17,
+    "holes": 3,
+    "read_share": 0.8235,
+    "summary": "A private letter from Maximilian's minister in Brussels to his colleague in Rome, on the Emperor's welcome in Mexico, French finance men, Sonora and the hostile Americans. In cipher he says that no crosses are to be expected: all the governments have treated the Emperor's ministers with contempt, beginning with the Belgian, although the Emperor has given so many and his subjects have had only one."
+   },
+   {
+    "doc": "1864_note",
+    "label": "Aguilar to Hidalgo, after 18 August 1864",
+    "transcription": "transcription_1864_note.txt",
+    "decryption": "decryption_1864_note.tsv",
+    "reading": "reading_1864_note.md",
+    "translation": "translation_1864_note.md",
+    "language": "es",
+    "state": "read in part",
+    "cipher_markup": "*",
+    "cipher_words": 6,
+    "holes": 3,
+    "read_share": 0.5,
+    "summary": "Aguilar asks Hidalgo to tell someone that a printed booklet has an innocent purpose and that he should not be alarmed. The person and the booklet are named in three codes that stay open."
+   }
+  ]
+ }
+}
