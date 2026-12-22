@@ -152,9 +152,9 @@ The PARLIAMENT of ENGLAND meets today; the debate is expected to be lively; the 
 ## T023 · 1937-02-26 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 26 Feb 1937, clear -->
 
-Paris Delegation: we pass on your last telegram on the searchlights matter. It is impossible to get the 15-inch ones of the Sperry firm with the specifications you give. Time is short, and there being 682927.6 no order to the contrary from you, we are proceeding to send four of 120 centimetres, without the supplementary parts, as we told you by cable yesterday. Tell us urgently whether we should contract for generators, motors, fans and travelling carriages, delivery five weeks. LIZASO
+Paris Delegation: we pass on your last telegram on the searchlights matter. It is impossible to get the 15-inch ones of the Sperry firm with the specifications you give. Time is short, and there being received no order to the contrary from you, we are proceeding to send four of 120 centimetres, without the supplementary parts, as we told you by cable yesterday. Tell us urgently whether we should contract for generators, motors, fans and travelling carriages, delivery five weeks. LIZASO
 
-<!-- notes: Clear text with one number group (reversed table: 682927,6), which looks misplaced; left as sent. -->
+<!-- notes: In clear. RECIBIDO is a clear word, not a number group (an earlier reading took it for one). -->
 
 ## T024 · 1937-02-26 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 26 Feb 1937 -->
@@ -180,9 +180,9 @@ The visit to Euzkadi of delegates of the Church of England depends on the facili
 ## T027 · undated (late February 1937) · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), no date -->
 
-ROSS* the opticians inform me they can supply binocular sets type 58260, price 22 pounds 10 shillings each set, delivery one month from the date of order. Answer. I am sending SPERRU* GIROSCOPE* catalogues. The Embassy came back from Geneva satisfied*. English opinion disappointed by HITLER*'s speech. LIZASO
+ROSS* the opticians inform me they can supply binocular sets type 58260, price 22 pounds 10 shillings* each set, delivery one month from the date of order. Answer. I am sending SPERRU* GIROSCOPE* catalogues. The Embassy came back from Geneva satisfied*. English opinion disappointed by HITLER*'s speech. LIZASO
 
-<!-- notes: Starred names are second-alphabet letter groups (context); 89321 satisfacer: page 893 missing (context). Figures by the reversed number table. -->
+<!-- notes: Starred names are second-alphabet letter groups (context); 89321 satisfacer: page 893 missing (context). Figures by the reversed number table; CHELINES is spelled in the rebuilt February alphabet (context). -->
 
 ## T028 · 1937-02-27 · from PRESIDENTE EUZKADI (signature) · to LIZASO MONROY WESDE LONDON
 <!-- Cable and Wireless form, Bilbao Presidencia, received form; 27 Feb 1937 -->

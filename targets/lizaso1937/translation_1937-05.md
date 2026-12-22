@@ -26,9 +26,9 @@ Señor Aguirre, Bilbao. We ask Your Excellency to telegraph us a statement of ab
 ## T067 · 1937-05-08 · from Lizaso (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao; inside "Para Bruno Mendiguren"
 <!-- typed sheet (outgoing copy), dated 8/5/37; "Official Account" -->
 
-For Bruno Mendiguren: NOEL BAKER* tells me he wants to know the date of the letter Steer wrote him, and the present military situation at Bilbao. I confirm* my earlier cables to you. The moment is extraordinarily favourable for propaganda. I need material for press articles [so that] English opinion may know Euzkadi in all its aspects. The work of the WRIGHT firm is most effective. Greetings. Lizaso
+For Bruno Mendiguren: NOEL BAKER tells me he wants to know the date of the letter Steer wrote him, and the present military situation at Bilbao. I confirm* my earlier cables to you. The moment is extraordinarily favourable for propaganda. I need material for press articles [so that] English opinion may know Euzkadi in all its aspects. The work of the WRIGHT firm is most effective. Greetings. Lizaso
 
-<!-- notes: NOELBAKER is spelled; its KE cell is a rebuilt letter (context). 47601 confirmar is on missing page 476 (context). "Sitiar" is the clerk's headword for situación. WRIGHT is typed VVRIGHT. Philip Noel-Baker, Labour MP; George Steer, The Times correspondent in Bilbao. -->
+<!-- notes: NOELBAKER is spelled; its KE cell is a letter read on the key strip. 47601 confirmar is on missing page 476 (context). "Sitiar" is the clerk's headword for situación. WRIGHT is typed VVRIGHT. Philip Noel-Baker, Labour MP; George Steer, The Times correspondent in Bilbao. -->
 
 ## T068 · undated (between 1937-05-08 and 1937-05-13, by file order) · from Lizaso (signature) · to Aguirre, Presidente Gobierno Vasco, Bilbao
 <!-- typed sheet (outgoing copy), no date, no hour -->
@@ -40,7 +40,7 @@ Epalza and I shall reach Toulouse* on Wednesday night. [?] you that a seat be re
 ## T069 · 1937-05-13 · from Lizaso (signature) · to Aguirre, Representante [sic] Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), two pages; ink date 13/5/37 -->
 
-I am back in London after having handed to COT, by the said person, BAKER's letter with the notes that the observer telegraphed. I travelled by aeroplane to CH*AMBERY in the south of France* and saw COT on Tuesday at ten in the morning. He told me what had happened; it upset him greatly, and he puts the failure of the attempt down to a lack of foresight. The fighters were to have reached Toulouse* at nightfall and arrived at ten in the morning in broad daylight. The pilots declared that the fighters' range made it impossible to cover the distance Toulouse*-Bilbao in a direct flight, and they wanted to make a further stop at the military aerodrome of PAU, which he had to refuse. COT fears that BLUM and other members of the French Government will refuse to authorise a new attempt. He promised me that on his return to [69] on Wednesday night he will get in touch with [12] and BLUM. [4] is also in touch with [12] and COT. I therefore consider my task finished, since it is for [69] to act, pressing COT and offering guarantees that no new oversights will be committed that would put the French Government in a compromising position. Greetings. Lizaso
+I am back in London after having handed to COT, by the said person, BAKER's letter with the notes that the observer telegraphed. I travelled by aeroplane to CH*AMBERY in the south of France* and saw COT on Tuesday at ten in the morning. He told me what had happened; it has upset him greatly, and he puts the failure of the attempt down to a lack of foresight. The fighters were to have reached Toulouse* at nightfall and arrived at ten in the morning in broad daylight. The pilots declared that the fighters' range made it impossible to cover the distance Toulouse*-Bilbao in a direct flight, and they wanted to make a further stop at the military aerodrome of PAU, which he had to refuse. COT fears that BLUM and other members of the French Government will refuse to authorise a new attempt. He promised me that on his return to [69] on Wednesday night he will get in touch with [12] and BLUM. [4] is also in touch with [12] and COT. I therefore consider my task finished, since it is for [69] to act, pressing COT and offering guarantees that no new oversights will be committed that would put the French Government in a compromising position. Greetings. Lizaso
 
 <!-- notes: Group _5731 has its first figure unprinted; read 25731 = CH (two-letter table), giving CHAMBERY with the following letters: the first figure is ours, so the word is starred. Pierre Cot, French Air Minister, was deputy for Savoie (capital Chambéry). 57104 is Dulzaina by the key and fits nothing; [con] is ours, not counted. DEBIAN is the Spanish verb "debían" spelled out, not a name. Toulouse [79] and Francia [58] are context values; [69] (probably París) is unproved and left as a hole. -->
 
@@ -54,23 +54,23 @@ Sent by the steamer THURST[ON]* 57,302 kilos of hides. For the effective sale, g
 ## T071 · 1937-05-15 · from Marina Civil* ([26], signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia ORD 147, 54 words, ETAT; handed in 15 May 1937, 19:00; received 20:19; number 2612 -->
 
-We have ordered [9] by telegraph to send urgently to INMINGHAN the captain, officers and others of the BRIQ*UETAS DE ZORROZA, to take over the CANDINA. Send INMINGHAN the necessary instructions. Marina Civil* (merchant shipping department)
+We have ordered [9] by telegraph to send urgently to INMINGHAN the captain, officers and others of the BRIQUETAS DE ZORROZA, to take over the CANDINA. Send INMINGHAN the necessary instructions. Marina Civil* (merchant shipping department)
 
-<!-- notes: "Telegrafiar Mentado" = telegráficamente (-mente). BRIQUETAS DE ZORROZA and CANDINA are ships: spelled, with dictionary pieces Zorra + ZA and Can + DINA; the IQ cell is a rebuilt letter. INMINGHAN is Immingham, as sent. -->
+<!-- notes: "Telegrafiar Mentado" = telegráficamente (-mente). BRIQUETAS DE ZORROZA and CANDINA are ships: spelled, with dictionary pieces Zorra + ZA and Can + DINA; the IQ cell is a letter read on the key strip. INMINGHAN is Immingham, as sent. -->
 
 ## T072 · 1937-05-16 · from URTANTEA [?] (signature) · to EUZKADI LONDON
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 44, 31 words, ETAT; handed in 16 May 1937, 13:40; received 2/28 (14:28?) -->
 
-Place urgently at Bayonne*, to the account of the Bank Delegation, JU*LES GOMMES ET CIE, twenty thousand, that is 20,000, pounds. URTANTEA [?]
+Place urgently at Bayonne*, to the account of the Bank Delegation, JULES GOMMES ET CIE, twenty thousand, that is 20,000, pounds. URTANTEA [?]
 
-<!-- notes: "Sitiar" is the clerk's headword for situar. 20,000 is sent as R IAAAA in the number table. The JU cell is a rebuilt letter (context); the rest of the name is in the two-letter table. 16811 is not a list number (18 - 9 is not 11): not read. -->
+<!-- notes: "Sitiar" is the clerk's headword for situar. 20,000 is sent as R IAAAA in the number table. The JU cell is a letter read on the key strip; the rest of the name is in the two-letter table. 16811 is not a list number (18 - 9 is not 11): not read. -->
 
 ## T073 · 1937-05-17 · from Marina Civil* (signature) · to EUZKADI LONDON
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 155, 96 words, ETAT; handed in 17 May 1937, 13:15; received 15:07 (?) -->
 
-Coal: the HABANO will need a thousand tons; we shall telegraph her sailing. The THURSTON will sail on Friday from IMUIDEN for TYNX*. The ALICE MARY will sail on Thursday from Bilbao [for] SWANSEA with three thousand, that is 3000, [tons of] pig iron. Her consignment: cargo not insured here; ship consigned to EMLYN JO*NES. For your guidance we inform you that the SARASTONE was formerly under contract to the rebels, who will have used their influence to have her unload at Bordeaux*. Marina Civil*
+Coal: the HABANO will need a thousand tons; we shall telegraph her sailing. The THURSTON will sail on Friday from IMUIDEN for TYNX. The ALICE MARY will sail on Thursday from Bilbao [for] SWANSEA with three thousand, that is 3000, [tons of] pig iron. Her consignment: cargo not insured here; ship consigned to EMLYN JONES. For your guidance we inform you that the SARASTONE was formerly under contract to the rebels, who will have used their influence to have her unload at Bordeaux*. Marina Civil*
 
-<!-- notes: "Habano" is the dictionary word, probably for the ship Habana. IMUIDEN is IJmuiden. TYNX: the X cell is a rebuilt letter; the Tyne is likely. "Mercachifle" is the clerk's headword for mercancía (also T075). The JO cell is rebuilt. -->
+<!-- notes: "Habano" is the dictionary word, probably for the ship Habana. IMUIDEN is IJmuiden. TYNX: the X cell is a letter read on the key strip; the Tyne is likely. "Mercachifle" is the clerk's headword for mercancía (also T075). The JO cells read on the key strip. -->
 
 ## T074 · 1937-05-18 · from Marina Civil* (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia PT 97, 17 words, ETAT; handed in 18 May 1937, 11:40; received 13:03 -->
@@ -96,9 +96,9 @@ For GARCÍA of CAMPSA. Your telegram of today: if possible be so good [as to get
 ## T077 · 1937-05-21 · from Marina Civil* (signature) · to EUZKADI LN
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao PT 233, 108 words, ETAT; handed in 21 May 1937, 17:45; received 19:02 -->
 
-We telegraphed the captain of the THURSTON to follow your instructions. This Commercial Department insists that they keep back the three hundred pounds of the owners COC that DALEBI*NK BURN [hold] until the invoices for expenses they are sending are received. [?]NA having sailed, give each crew member one pound on our account, supplying the said ship with the necessary stores and provisions. The BAURDO left yesterday for MIDDLESBROUGH; the IT*XASALDE for the same destination today. Once they have unloaded the ore they are carrying* they will be at your disposal. Marina Civil*
+We have telegraphed the captain of the THURSTON to follow your instructions. This Commercial Department insists that they keep back the three hundred pounds of the owners COC that DALEBINK BURN [hold] until the invoices for expenses they are sending are received. [?]NA having sailed, give each crew member one pound on our account, supplying the said ship with the necessary stores and provisions. The BAURDO left yesterday for MIDDLESBROUGH; the ITXASALDE for the same destination today. Once they have unloaded the ore they are carrying* they will be at your disposal. Marina Civil*
 
-<!-- notes: Group _3501 has a lost first figure: not read; "NA" ends a ship's name. ITXASALDE is spelled IT + XA (rebuilt cell) + Sal + De. BAURDO is as sent (Backworth?). 47404 conducir: page 474 missing, context. "Mina" read as mineral (same root). -->
+<!-- notes: Group _3501 has a lost first figure: not read; "NA" ends a ship's name. ITXASALDE is spelled IT + XA (cell read on the key strip) + Sal + De. BAURDO is as sent (Backworth?). 47404 conducir: page 474 missing, context. "Mina" read as mineral (same root). -->
 
 ## T078 · undated (between 1937-05-21 and 1937-05-22, by file order) · from García (list 15, tested) · to Presidencia Euzkadi, Bilbao; inside "Para CAMPSA"
 <!-- typed sheet (outgoing copy), no date; "Official account - Spanish Embassy" -->
@@ -145,23 +145,23 @@ Having seen the [?] [?] searchlights of 120 centimetres, they have four. Because
 ## T084 · undated (between 1937-05-22 and 1937-05-24, by file order) · from Gamboa* (signature, list 14) · to Presidencia Euzkadi, para Hacienda, Bilbao
 <!-- typed sheet (outgoing copy), no date; "Official account - Spanish Embassy" -->
 
-I learn in strict confidence* that the CLEARING BA*NKING OFFICE here has sent a circular from its secretariat to all the banks in England saying that the various banks of Bilbao have let them know that your Government of Euzkadi has confiscated* private deposits, and they suppose them moved to London. The information says that the British consul in Bilbao vouches for these statements. I am convinced it is a manoeuvre by hostile directors who are away from your city, but it should be refuted publicly. Gamboa*
+I learn in strict confidence* that the CLEARING BANKING OFFICE here has sent a circular from its secretariat to all the banks in England saying that the various banks of Bilbao have let them know that your Government of Euzkadi has confiscated* private deposits, and they suppose them moved to London. The information says that the British consul in Bilbao vouches for these statements. I am convinced it is a manoeuvre by hostile directors who are away from your city, but it should be refuted publicly. Gamboa*
 
-<!-- notes: 47417 confidencial and 47602 confiscar are on missing page 476/474 (context); the NK cell is rebuilt. "Tratadista" is the clerk's headword for tratarse. Three characters in line 4 are typed over with X (not counted). -->
+<!-- notes: 47417 confidencial and 47602 confiscar are on missing page 476/474 (context); the NK cells read on the key strip. "Tratadista" is the clerk's headword for tratarse. Three characters in line 4 are typed over with X (not counted). -->
 
 ## T085 · 1937-05-24 · from URTANTEA 24024 (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, 41 Parliament Street; strip "c/o Spanish Embassy 24 Belgrave Square"; Bilbao Presidencia PT 149, 26/25 words, ETAT; handed in 24 May 1937, 13:40; received 15:58 -->
 
-[?] [?] entresijo [?] nine thousand, that is 9000, the amount of the sale of the GOIZEK*PIZ*ARRA. URTANTEA 24024
+[?] [?] entresijo [?] nine thousand, that is 9000, the amount of the sale of the GOIZEKPIZARRA. URTANTEA 24024
 
-<!-- notes: Three groups are on dictionary pages not in our index; "Entresijo" (mesentery) fits nothing and is left as sent. The ship's name is sent GOIZEKPIZARRA (Goizeko Izarra), with two rebuilt cells. -->
+<!-- notes: Three groups are on dictionary pages not in our index; "Entresijo" (mesentery) fits nothing and is left as sent. The ship's name is sent GOIZEKPIZARRA (Goizeko Izarra), with two cells read on the key strip. -->
 
 ## T086 · 1937-05-24 · from CAMPSA (signature) · to EUZKADI LONDON; inside "Para García [de] CAMPSA"
 <!-- Cable and Wireless form, 20 Swallow Street office; Bilbao Presidencia SW 159, 43 words, ETAT; handed in 24 May 1937, 20:10; received 20:55 -->
 
-For García, CAMPSA. The SENOSIAIN family is at CAMBO, pension BON AIR, telephone 26. The BL*IX family: only the son is going, by aeroplane to Bayonne*. I received your letters 19 [and] 20. CAMPSA
+For García, CAMPSA. The SENOSIAIN family is at CAMBO, pension BON AIR, telephone 26. The BLIX family: only the son is going, by aeroplane to Bayonne*. I received your letters 19 [and] 20. CAMPSA
 
-<!-- notes: SENOSIAIN is sent as Seno + Si + AIN; BLIX as BL + IX (rebuilt cell). Cambo-les-Bains is near Bayonne. -->
+<!-- notes: SENOSIAIN is sent as Seno + Si + AIN; BLIX as BL + IX (cell read on the key strip). Cambo-les-Bains is near Bayonne. -->
 
 ## T087 · 1937-05-24 · from García (signature) · to Presidente Gobierno Euzkadi, Bilbao; inside "Para CAMPSA"
 <!-- typed sheet (outgoing copy), dated 24/5/37; "Official Account" -->
@@ -180,7 +180,7 @@ For García of CAMPSA. Agreed* to your proposal; protection will be arranged for
 ## T089 · 1937-05-25 · from Hacienda* ([17], signature) · to EUZKADI LONDON; inside "[11]"
 <!-- Cable and Wireless form, Central Station, circuit Bi, seven sheets; Bilbao Presidencia ORD 108, 242 words, ETAT; handed in 25 May 1937, 21:30; received 10.10 p.m.; number 4126 -->
 
-[11]. I refer to yours of yesterday about the confiscation* of bank deposits. The information received by the CLEARING BANKING OFFICE is no doubt of rebel origin, absolutely false in every particular. The British consul in Bilbao is away; nevertheless I can assure you he had nothing whatever to do with this information. On the twenty-first of May last the President had the following official note published before all the foreign press present here: "Persons representing branches of banks situated in rebel territory have been spreading falsehoods about supposed proposals of the Government of Euzkadi concerning the banks. The Government of Euzkadi, always in agreement with the [?] representation of the banks of Euzkadi whose head offices are in Bilbao, can state flatly that the ownership of deposits of securities and cash is perfectly [guaranteed], and their disposal subject only to the laws lawfully enacted; it is therefore not right to raise unjust alarms as a means of discrediting, when the conduct* of the Government of Euzkadi has been and will always be respectful of the lawful property placed in its custody." You should [pass] this note to the CLEARING BANKING OFFICE, [giving] it an official [character], and publish it likewise in all the papers there. Treasury*
+[11]. I refer to yours of yesterday about the confiscation* of bank deposits. The information received by the CLEARING BANKING OFFICE is no doubt of rebel origin, absolutely false in every particular. The British consul in Bilbao is away; nevertheless I can assure you he had nothing whatever to do with this information. On the twenty-first of May last the President had the following official note published before all the foreign press present here: "Persons representing branches of banks situated in rebel territory have been spreading falsehoods about supposed proposals of the Government of Euzkadi concerning the banks. The Government of Euzkadi, always in agreement with the [?] representation of the banks of Euzkadi whose head offices are in Bilbao, can state flatly that the ownership of deposits of securities and cash is perfectly [guaranteed], and their disposal subject only to the laws that have been lawfully enacted; it is therefore not right to raise unjust alarms as a means of discrediting, when the conduct* of the Government of Euzkadi has been and will always be respectful of the lawful property placed in its custody." You should [pass] this note to the CLEARING BANKING OFFICE, [giving] it an official [character], and publish it likewise in all the papers there. Treasury*
 
 <!-- notes: Four words are ours, not counted: 65826 is Garañón by the key ([garantizada]); 94921 Triturar ([trasladar]); 51707 Dalia ([dándole]; Dar is a few entries on); 43508 Capricho ([carácter]). The sense of each is clear from the sentence; the figures are as the form has them. 73219 is not in our index. 47405 conducta: page 474 missing (context). "Venidero" is the clerk's headword for vienen, "Numeración" for numerario. -->
 
@@ -201,16 +201,16 @@ The GARBI, like our other ships, is not insured. Telegraph whether the damage to
 ## T092 · 1937-05-26 · from Dirección Comercio (signature in clear) · to EUZKADI LONDRES; inside "Para Gamboa*"
 <!-- Cable and Wireless form, 41 Parliament Street; Bilbao Presidencia PT 151, 103 words, ETAT; handed in 26 May 1937, 13:00; received 14:14 (?) -->
 
-For Gamboa*. [69] telegraphs that the THURSTON, loading at [71] wheat, meat, sugar [and] bacon, will sail on the twenty-sixth, that is the 26th; and the JO*ICE LLEWELLYN they expect to load wheat at [71] [and] COPRA at [50] at the beginning of next week. Conturbando [71] two thousand, that is 2000, tons of wheat [and] two thousand, that is 2000, of potatoes bought by CAMPSA, telling us to LET London KNOW so they find ships to load the said cargo. We ask you to take steps to send ships to [71]; telegraph or come to an agreement with [10]. Commerce Department
+For Gamboa*. [69] telegraphs that the THURSTON, loading at [71] wheat, meat, sugar [and] bacon, will sail on the twenty-sixth, that is the 26th; and the JOICE LLEWELLYN they expect to load wheat at [71] [and] COPRA at [50] at the beginning of next week. Conturbando [71] two thousand, that is 2000, tons of wheat [and] two thousand, that is 2000, of potatoes bought by CAMPSA, telling us to LET London KNOW so they find ships to load the said cargo. We ask you to take steps to send ships to [71]; telegraph or come to an agreement with [10]. Commerce Department
 
 <!-- notes: "Conturbar" (to trouble) is the key's word; it fits nothing (perhaps a misnumbered "contar con"); left as sent, untranslated. [69], [71], [50] are unread list numbers (probably París, Rotterdam?, Amberes; none proved). -->
 
 ## T093 · 1937-05-26 · from Marina Civil* (signature) · to EUZKADI LONDRES
 <!-- Cable and Wireless form, 20 Swallow Street; Bilbao Presidencia SW 224, 36 words, ETAT; handed in 26 May 1937, 20:20; received 21:52 -->
 
-The OA*KGROVD will sail tomorrow; the BRIQ*UETAS ZORROZA* has already been sold by [9], but arrange the sale for SCRAP of the steamer MIGUEL. Marina Civil*
+The OA*KGROVD will sail tomorrow; the BRIQUETAS ZORROZA has already been sold by [9], but arrange the sale for SCRAP of the steamer MIGUEL. Marina Civil*
 
-<!-- notes: Group _1605 has a lost first figure; read 21605 = OA (two-letter table), giving OAKGROVD (Oakgrove): ours, starred. The IQ and ZA cells are rebuilt. -->
+<!-- notes: Group _1605 has a lost first figure; read 21605 = OA (two-letter table), giving OAKGROVD (Oakgrove): ours, starred. The IQ and ZA cells read on the key strip. -->
 
 ## T094 · 1937-05-27 · from Gamboa* (signature) · to Presidencia Gobierno Euzkadi, Bilbao; inside "Para Marina Civil*"
 <!-- typed sheet (outgoing copy), dated 27.5.37; "Official A/c." -->
@@ -236,14 +236,14 @@ NOELBAKER suggests to me that the Government of Euzkadi COULD buy gas masks from
 ## T097 · 1937-05-28 · from [7] (signature) · to EUZKADI LONDRES; inside "Para Gamboa*"
 <!-- Cable and Wireless form, Central Station, circuit Bi; Bilbao Presidencia ORD 213, 98 words, ETAT; handed in 28 May 1937, 21:35; received 10.52 [p.m.]; number 3932 -->
 
-For Gamboa*. The VERONICA company telegraphs asking us whether we extend the contract of the SEVEN SEAS SPRAY for three more months at the rate of three thousand pounds a month; the previous contract was two thousand five hundred. It is worth extending the charter, because that ship was the one that broke the blockade. See that you get a reduction of the price in line with the boj charter rate. We want the charter of two more ships for immediate delivery at Valencia*; we have six to seven thousand tons of goods on the quay. Come to an agreement with BL*AZ*QU*EZ*, PORTHCAWL. [7]
+For Gamboa*. The VERONICA company telegraphs asking us whether we extend the contract of the SEVEN SEAS SPRAY for three more months at the rate of three thousand pounds a month; the previous contract was two thousand five hundred. It is worth extending the charter, because that ship was the one that broke the blockade. See that you get a reduction of the price in line with the boj charter rate. We want the charter of two more ships for immediate delivery at Valencia*; we have six to seven thousand tons of goods on the quay. Come to an agreement with BLAZQUEZ, PORTHCAWL. [7]
 
-<!-- notes: "Boj" (boxwood) is the key's word; perhaps for hoy (today's rate); left as sent. BLAZQUEZ has three rebuilt cells (context). The telegram itself says the Seven Seas Spray broke the blockade (she reached Bilbao in April 1937; standard histories, not checked here). -->
+<!-- notes: "Boj" (boxwood) is the key's word; perhaps for hoy (today's rate); left as sent. BLAZQUEZ has three cells read on the key strip. The telegram itself says the Seven Seas Spray broke the blockade (she reached Bilbao in April 1937; standard histories, not checked here). -->
 
 ## T098 · 1937-05-30 · from Dirección Combustible (signature) · to EUZKADI LONDRES; inside "Para Gamboa*"
 <!-- Cable and Wireless form, Whitehall office; Bilbao Presidencia GX 72, 67 words, ETAT; handed in 30 May 1937, 13:10; received 14:45 -->
 
-For Gamboa*. The Valencia* Delegation tells us that the Economy Department says you must do the TIMECHARER hire of two ships, getting in touch with BLAZ*QU*EZ*. Ask the price for chartering the SOLAFCREST, three thousand eight hundred tons, to load at once at Valencia*. When the steps are TAKEN telegraph directly to the Euzkadi Delegation, Valencia*. Fuel Department
+For Gamboa*. The Valencia* Delegation tells us that the Economy Department says you must do the TIMECHARER hire of two ships, getting in touch with BLAZQUEZ. Ask the price for chartering the SOLAFCREST, three thousand eight hundred tons, to load at once at Valencia*. When the steps are TAKEN telegraph directly to the Euzkadi Delegation, Valencia*. Fuel Department
 
 <!-- notes: TIMECHARER as spelled (time charter). Valencia is list 80 (context). -->
 

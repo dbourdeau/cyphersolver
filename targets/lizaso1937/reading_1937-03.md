@@ -60,7 +60,7 @@ No enviar telegramas cifrados en parte; deben venir totalmente cifrados.
 ## T041 · undated (about 1937-03-16) · from not signed (text breaks off) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), no date; text breaks off -->
 
-Tengo noticias declaración MUSOLINI EN LYBIA sentido ITALIA protegerá ÁRABES contra oposición proceder INGLATERRA matanza PALESTINA; produjo enorme impresión FOREIGN OFFICE. Tono prensa gubernamental asunto guerra España fluctúa [de] acuerdo marcha acontecimientos. Stop. Congreso Trade Unions celebrado. Stop. Delegación española descontenta. Stop. Ofrécenme entrega ocho días, pago contra entrega Bilbao, tres BEECHCRAFT; garantizan velocidad 350, trescientos cincuenta [por] hora*. Stop. Son de tipo comercial; pueden adaptarse dos ametralladoras SI
+Tengo noticias declaración MUSOLINI EN LYBIA sentido ITALIA protegerá ÁRABES contra oposición proceder INGLATERRA matanza PALESTINA; ha producido enorme impresión FOREIGN OFFICE. Tono prensa gubernamental asunto guerra España fluctúa [de] acuerdo marcha acontecimientos. Stop. Congreso Trade Unions celebrado. Stop. Delegación española descontenta. Stop. Ofrécenme entrega ocho días, pago contra entrega Bilbao, tres BEECHCRAFT; garantizan velocidad 350, trescientos cincuenta [por] hora*. Stop. Son de tipo comercial; pueden adaptarse dos ametralladoras SI
 
 ## T042 · 1937-03-16 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 16/3/37 -->
@@ -75,12 +75,12 @@ No interesa oferta tres avioNES.
 ## T044 · 1937-03-23 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 23/3/37 -->
 
-Aumenta tensión internacional. Discurso MUSSOLINI hoy atacó personas Iglesia INGLATERRA y prensa inglesa [que] se mofó su viaje ÁFRICA. Oficiosamente asegúrase Alemania retirará representación diplomática VATICANO consecuencia última encíclica. Lunes asistí en representación Embajada ceremonia religiosa por paz EUROPA en Catedral WESTMINSTER; oficiará arzobispo. Stop. Ruego conteste telegrama ayer. Saludos. LIZASO
+Aumenta tensión internacional. Discurso MUSSOLINI hoy atacó personas Iglesia INGLATERRA y prensa inglesa [que] se ha mofado [de] su viaje ÁFRICA. Oficiosamente asegúrase Alemania retirará representación diplomática VATICANO consecuencia última encíclica. Lunes asistí en representación Embajada ceremonia religiosa por paz EUROPA en Catedral WESTMINSTER; oficiará arzobispo. Stop. Ruego conteste telegrama ayer. Saludos. LIZASO
 
 ## T045 · 1937-03-24 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 24/3/37 -->
 
-Reunióse ayer Comité No Intervención. Presidencia anteriormente celebró sábado reunión [?] representante RUSR, el cual accedió fuesen discutidas [en] reunión ayer simultáneamente asunto oro Gobierno y retirada voluntarios. Tal concesión hizo representante [74] [para] evitar excusa pusiera Italia [a] discusión retirada voluntarios sin discusión también [?]. Recordarás iniciación retirada todos voluntarios fue hecha por [?] nota enero. Actitud conde GRANDI, representante Italia [en] reunión, durante la cual declaró Italia no retirará un solo soldado mientras guerra dure, causó sensación mulato que postura Italia imposibilita trabajos futura Comisión, vista actitud INsincera [?]. Prensa inglesa unánime él* critica actitud Italia, y tono artículos y comentarios hacen resaltar no puede permitirse Italia seguir política hábil ABISINIA. Stop. Espero contestación telegramas anteriores. Saludos. LIZASO
+Reunióse ayer Comité No Intervención. Presidencia anteriormente celebró sábado reunión [?] representante RUSR, el cual accedió fuesen discutidas [en] reunión ayer simultáneamente asunto oro Gobierno y retirada voluntarios. Tal concesión hizo representante [74] [para] evitar excusa pusiera Italia [a] discusión retirada voluntarios sin discusión también [?]. Recordarás iniciación retirada todos voluntarios fue hecha por [?] nota enero. Actitud conde GRANDI, representante Italia [en] reunión, durante la cual declaró Italia no retirará un solo soldado mientras guerra dure, ha causado sensación mulato que postura Italia imposibilita trabajos futura Comisión, vista actitud INsincera [?]. Prensa inglesa unánime él* critica actitud Italia, y tono artículos y comentarios hacen resaltar no puede permitirse Italia seguir política hábil ABISINIA. Stop. Espero contestación telegramas anteriores. Saludos. LIZASO
 
 ## T046 · 1937-03-24 · from no signature (for CAMPSA) · to EUZKADI LONDON
 <!-- Cable and Wireless form, Bilbao Presidencia PT 204, 80 words, ETAT; handed in 24 Mar 1937, 16:25 -->
@@ -105,7 +105,7 @@ Para tratar [con] Consejero Hacienda asunto Banco Bilbao, Consejero Industria y 
 ## T050 · 1937-03 (20-29 March, the day's figure not clear) · from Lizaso (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- faint typed sheet (outgoing copy), dated 2?/3/37 -->
 
-Anuncio [?] te nueva visita STEER, con quien estoy contacto. Gestiono envío material [?] gratuito. Quiero organizar asociación amigos Euzkadi en IRLANDA, GALES y L. Estudié conjuntamente con casa WRIGHT plan* y organizar completa propaganda. Considero imprescindible entrevista con Jefatura Departamento Propaganda esa. Diga si es FACTIBLE. No recibí aún contestación cable ayer asunto reflectores. Prensa inglesa gubernamental, como consecuencia derrota itinerario, sigue táctica acostumbrada [de] cambiar postura [de] acuerdo acontecimientos. Opinión satisfecha* derrota. Oposición en Parlamento atacó eficazmente Gobierno, inculpándolo [de] descarada invasión italiana. Saludos. Lizaso
+Anuncio [?] te nueva visita STEER, con quien estoy contacto. Gestiono envío material [?] gratuito. Quiero organizar asociación amigos Euzkadi en IRLANDA, GALES y L. He estudiado conjuntamente con casa WRIGHT plan* y organizar completa propaganda. Considero imprescindible entrevista con Jefatura Departamento Propaganda esa. Diga si es FACTIBLE. No he recibido aún contestación cable ayer asunto reflectores. Prensa inglesa gubernamental, como consecuencia derrota itinerario, sigue táctica acostumbrada [de] cambiar postura [de] acuerdo acontecimientos. Opinión satisfecha* derrota. Oposición en Parlamento atacó eficazmente Gobierno, inculpándolo [de] descarada invasión italiana. Saludos. Lizaso
 
 ## T051 · undated (late March 1937) · from Marino [?] (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet, no date -->

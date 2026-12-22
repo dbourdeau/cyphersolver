@@ -110,7 +110,7 @@ PARLAMENTO INGLATERRA reunión hoy; debate esperado ser movido; intervendrá opo
 ## T023 · 1937-02-26 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 26 Feb 1937, clear -->
 
-Delegación París: trasladamos su último telegrama asunto reflectores. Stop. Imposible conseguir los de 15 pulgadas casa Sperry características indican. Stop. Falta tiempo y no habiendo 682927,6 orden en contrario de ustedes procedemos enviar cuatro 120 centímetros a falta piezas complementarias según indicábamosles cable ayer. Stop. Comuníquennos urgentemente si contratamos generadores, motores, ventiladores y carros desplazar, entrega cinco semanas. LIZASO
+Delegación París: trasladamos su último telegrama asunto reflectores. Stop. Imposible conseguir los de 15 pulgadas casa Sperry características indican. Stop. Falta tiempo y no habiendo recibido orden en contrario de ustedes procedemos enviar cuatro 120 centímetros a falta piezas complementarias según indicábamosles cable ayer. Stop. Comuníquennos urgentemente si contratamos generadores, motores, ventiladores y carros desplazar, entrega cinco semanas. LIZASO
 
 ## T024 · 1937-02-26 · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), dated 26 Feb 1937 -->
@@ -130,7 +130,7 @@ Visita Euzkadi delegados Iglesia Inglaterra depende facilidades proporciónensel
 ## T027 · undated (late February 1937) · from LIZASO (signature) · to Aguirre, Presidente Gobierno Euzkadi, Bilbao
 <!-- typed sheet (outgoing copy), no date -->
 
-Óptica ROSS* infórmanme podrán suministrar juego anteojos tipo 58260, precio 22 libras 10 chelines cada juego, plazo entrega un mes fecha pedido. Conteste. Envío catálogos SPERRU* GIROSCOPE*. Regresó Embajada Ginebra satisfecho*. Opinión inglesa defraudada discurso HITLER*. LIZASO
+Óptica ROSS* infórmanme podrán suministrar juego anteojos tipo 58260, precio 22 libras 10 chelines* cada juego, plazo entrega un mes fecha pedido. Conteste. Envío catálogos SPERRU* GIROSCOPE*. Regresó Embajada Ginebra satisfecho*. Opinión inglesa defraudada discurso HITLER*. LIZASO
 
 ## T028 · 1937-02-27 · from PRESIDENTE EUZKADI (signature) · to LIZASO MONROY WESDE LONDON
 <!-- Cable and Wireless form, Bilbao Presidencia, received form; 27 Feb 1937 -->
