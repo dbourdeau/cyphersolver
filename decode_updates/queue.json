@@ -19670,17 +19670,34 @@
   },
   "targets/crommon1672": {
    "skip": "No DECODE record for NA 1.01.02 inv. 11670 scan 0569 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/crommon1672.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3045) needs the contributor's agreement first."
-  }
- },
- "rauchhaupt1580": {
-  "skip": "Not a DECODE target: catalogue 4590 came from the Saxon State Archives (Dresden) and its vetting of 7 Dec 2026 found no DECODE record; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
- },
- "delagardie1632": {
-  "skip": "Not a DECODE target: catalogue 2567 came from the Riksarkivet paging sweep of 13 Nov 2026, which found no DECODE record for this letter; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
- },
- "eraso1552": {
-  "writeup": "https://cyphersolver.com/eraso1552.html",
-  "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there.",
+  },
+  "rauchhaupt1580": {
+   "skip": "Not a DECODE target: catalogue 4590 came from the Saxon State Archives (Dresden) and its vetting of 7 Dec 2026 found no DECODE record; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
+  },
+  "delagardie1632": {
+   "skip": "Not a DECODE target: catalogue 2567 came from the Riksarkivet paging sweep of 13 Nov 2026, which found no DECODE record for this letter; the profile has no R-number, so there is no DECODE record whose status, language or metadata this work could correct. The transcription and key are in the target folder if DECODE wants them."
+  },
+  "eraso1552": {
+   "writeup": "https://cyphersolver.com/eraso1552.html",
+   "skip": "Not a DECODE target: AGS Estado 1380 ff. 7-8 (PARES 3563861) and ff. 151-154 (PARES 3567239) have no DECODE record (none found in the catalogue vetting of entries 744 and 840), so there is nothing to correct or add there."
+  },
+  "paets1674-oct24": {
+   "writeup": "https://cyphersolver.com/paets1674-oct24.html",
+   "skip": "Not a DECODE target: catalogue 4337 (Nationaal Archief 3.01.18 inv. 385, scans 0124R-0128R) has no DECODE record (PRIOR_ART.md of the sibling letters: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record to correct. The corrected result is 350 of 351 cipher words read with tables A, B, C and E (indicator 4) and all 14 codes, 336 = Paus; the transcription, key and reading are in the target folder if DECODE wants them, and are minimumnz's contribution (PR #1490), so ask before sending them."
+  },
+  "paets1673-1674": {
+   "writeup": "https://cyphersolver.com/paets1673-1674.html",
+   "skip": "Not a DECODE target: catalogue 4334, 4335 and 4338 (Nationaal Archief 3.01.18 inv. 385) have no DECODE record (PRIOR_ART.md: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record whose status or metadata this work could correct. The transcriptions, decryptions and key are in the target folder if DECODE wants them; they are Craig Vander Galien's contribution (PR #1972), so ask him before sending them."
+  },
+  "lematin1895m": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) and five earlier printings in the same key (issue #2576) from the BnF collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
+  "lematin1895l13": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
+  "lematin1897jules": {
+   "skip": "Not a DECODE record: two newspaper notices (catalogue 9661-9662) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
+  },
   "mauborgne1919": {
    "key": {
     "none": "no key tape or depth located: a single 5-unit AT&T/Vernam printing-telegraph stream (867 symbols); see targets/mauborgne1919/NOTES.md"
@@ -19760,15 +19777,7 @@
      "sent": false
     }
    ]
-  }
- },
- "paets1674-oct24": {
-  "writeup": "https://cyphersolver.com/paets1674-oct24.html",
-  "skip": "Not a DECODE target: catalogue 4337 (Nationaal Archief 3.01.18 inv. 385, scans 0124R-0128R) has no DECODE record (PRIOR_ART.md of the sibling letters: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record to correct. The corrected result is 350 of 351 cipher words read with tables A, B, C and E (indicator 4) and all 14 codes, 336 = Paus; the transcription, key and reading are in the target folder if DECODE wants them, and are minimumnz's contribution (PR #1490), so ask before sending them."
- },
- "paets1673-1674": {
-  "writeup": "https://cyphersolver.com/paets1673-1674.html",
-  "skip": "Not a DECODE target: catalogue 4334, 4335 and 4338 (Nationaal Archief 3.01.18 inv. 385) have no DECODE record (PRIOR_ART.md: the public DECODE search found nothing for Paets or inv. 385; records visible only after login were not searched), so there is no record whose status or metadata this work could correct. The transcriptions, decryptions and key are in the target folder if DECODE wants them; they are Craig Vander Galien's contribution (PR #1972), so ask him before sending them.",
+  },
   "bensberg1908": {
    "skip": "Not a DECODE record: HCPortal 919 (Tobias Schrödel collection). The public DECODE index matched postcard_026 by filename only and the restricted transcriptions were unavailable, so there is no record to correct. The HCPortal entry should be told of the extended reading."
   },
@@ -19830,14 +19839,5 @@
   "ambrosiana118": {
    "skip": "Not a DECODE record: Milan, Biblioteca Ambrosiana A 118 inf. f. 154r (catalogue 1347, no decode_ids); nothing to queue."
   }
- },
- "lematin1895m": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9646-9647) and five earlier printings in the same key (issue #2576) from the BnF collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
- },
- "lematin1895l13": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9659-9660) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
- },
- "lematin1897jules": {
-  "skip": "Not a DECODE record: two newspaper notices (catalogue 9661-9662) from the BnF OCR collection; no DECODE or HCPortal record matches them (catalogue vetting 13 Dec 2026), so there is nothing to correct or add."
  }
 }
