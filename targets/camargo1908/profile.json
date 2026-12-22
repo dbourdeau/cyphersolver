@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "target": "camargo1908",
+ "title": "Capt. Miguel Camargo Ibáñez, Ocampo, to the commander at Chihuahua, 17 June 1908: cipher telegram on the rising planned for the 25th (catalogue 11491)",
+ "documents": [
+  {
+   "id": "14710-5",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/14710, PDF p. 5-7",
+   "date": "17 Jun 1908",
+   "year": 1908,
+   "country": "Mexico",
+   "route": "Miguel Camargo Ibáñez (Ocampo) -> Gen. José María de la Vega (Chihuahua)",
+   "places": {
+    "from": "Ocampo",
+    "to": "Chihuahua"
+   },
+   "language": "Spanish",
+   "pages": 3,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this telegram was found in the pages of the file that we opened."
+   },
+   "length": {
+    "tokens": 195,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_14710.pdf#page=5",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution, two-digit numbers 10-96; a table of three rows by ten columns: tens 4, 7, 8 = a b c ch d e f g h r, tens 1, 3, 6 = i l m n o q s, tens 2, 5, 9 = t u v y, the units digit giving the letter (1 = a / t, 2 = b / i / v, 5 = c / u, 6 = e / n ...). Four numbers fall outside it, once or twice each (35 u, 80 a, 94 n, 96 e).",
+  "symbol_kind": "digits",
+  "distinct_symbols": 55,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, recovered the key, ran the test and wrote the reading. No person has read the images or the reading.",
+  "tools": [
+   "verification/scripts/measure.py",
+   "verification/scripts/solve2.c"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcription from the PDF images; a second, blind transcription by another agent afterwards, compared number by number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "1. The other keys of the file score at the level of shuffled keys (0.10-0.22). 2. Homophonic annealing on pages 1 and 2 with the clear words as context (verification/scripts/solve2.c), then correction by hand. 3. The key was frozen, then page 3 was decoded and measured once. The absolute bar is met; the margin over the best shuffled key is +0.275, short of the +0.30 we had set. We count it as not met. 4. The three-row table shows in the key found; it was not imposed. 5. After the measurement: 33 = l (*general*), 30 = q (*que*), 24 = y (*y en caso dado*).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Held out: page 3 (PDF p. 7) (40 numbers); trained on pages 1 and 2 (PDF p. 5-6). lexical coverage 0.825; 200 keys with shuffled values: best 0.550, mean 0.292, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): NOT MET. Measured once.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 39 of 39 cipher words sure, 0 probable, 0 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "notes": "Held out: page 3 (PDF p. 7) (40 numbers); trained on pages 1 and 2 (PDF p. 5-6). lexical coverage 0.825; 200 keys with shuffled values: best 0.550, mean 0.292, none at or above. Criterion (at least 0.80 and at least the best shuffled key + 0.30): NOT MET. Measured once."
+  },
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "recovered",
+  "method_basis": "1. The other keys of the file score at the level of shuffled keys (0.10-0.22). 2. Homophonic annealing on pages 1 and 2 with the clear words as context (verification/scripts/solve2.c), then correction by hand. 3. The key was frozen, then page 3 was decoded and measured once. The absolute bar is met; the margin over the best shuffled key is +0.275, short of the +0.30 we had set. We count it as not met. 4. The three-row table shows in the key found; it was not imposed. 5. After the measurement: 33 = l (*general*), 30 = q (*que*), 24 = y (*y en caso dado*).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11491 (vetting of 21 Dec 2026): the telegram and its PDF pages.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcription, key, test and reading made with Claude agents (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "24, 30, 33 (once each)",
+    "blocker": "too-short",
+    "detail": "Values from one word each, given after the measurement."
+   }
+  ],
+  "notes": "Decoded, not read: no reading_review. Our count: 39 of 39 cipher words sure (words with one wrong number are counted sure and listed), 0 probable, 0 open.",
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Sure words graded by a second, blind reader (Claude agent): 39 of 39.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "14710-5",
+    "label": "17 June 1908: a rising planned for the 25th",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption_14710-5.txt",
+    "reading": "texts/reading_14710-5.md",
+    "language": "es",
+    "summary": "He acknowledges the warning of a rising planned for the 25th in Guerrero, Bravos and Sonora. 39 of 39 cipher words sure (34 without a slip).",
+    "translation": "texts/translation_14710-5.md",
+    "state": "decoded, not read"
+   }
+  ]
+ }
+}
