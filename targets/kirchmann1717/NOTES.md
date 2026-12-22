@@ -629,7 +629,7 @@ Work by Claude Opus 5.5 with one blind Claude Opus 5.5 helper (K); no person has
 | All four | | | 512 | 408 (0.797) | 434 (0.848) | 487 (0.951) | 25 |
 
 - **Numbers.** Reader 1 is the counted transcription (readers A and B, settled by blind settlers, 18-20 Dec 2026); reader 2 is H, the blind third reading of
-  21 Dec 2026. Under `RULE_C55.md` (G part written and stamped before the decode, FreeTSA 22 Dec 2026 00:36:42 GMT) a place stands where they agree and
+  21 Dec 2026. Under `RULE_C55.md` and `RULE_C55_addenda.md` (G part written and stamped before the decode, FreeTSA 22 Dec 2026 00:36:42 GMT) a place stands where they agree and
   takes both options where they differ; the stopped lead's verdicts are not used. The 131 of the two headings, left out before, is added. On 0050R line 2
   readers A and B read "l'Esp.", H and K a number (252, Görtz, which the office's decipherment has there); two looks did not decide it, so it is a run
   of its own and a hole (stamped again 00:48:53 GMT). `transcriptions/g_2026-12-22/`.
