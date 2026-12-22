@@ -11,12 +11,12 @@ Status: read (40 of 41 cipher words read verbatim, `0.976`; 191 cipher code unit
 1. **Four-Line Rhymed New Year Stanza (`L03`–`L08`):** Direct stroke-level segmentation of the unsplit period-terminated digit strings recovers a traditional German New Year quatrain (*klingen / Schwingen / bringen*, *Schall / all!*).
 2. **Orthographic & Self-Correction Features:**
    - In `L03` group 2 (`129195171313819.`), Franziska wrote a single `19` (`t`) in `miternacht` (*Mit[t]ernacht*), marked explicitly in `reading.md`.
-   - In `L08`, she first wrote `4513.` (*dein*) with a small ink blot over the `4`, then immediately wrote out the inflected dative plural `45913513.` (*deinen*) followed by five vertical strokes `11111!` (`1` + `11` + `11` = *all!*).
+   - In `L08`, `4513.` is *den* (small ink blot over the `4`), followed by `45913513.` (*Deinen*) and five strokes `11111!` (`1` + `11` + `11` = *all!*).
    - In `L11`, the three dotted single-letter cipher groups `4. 9. 11.` stand for the standard German intimate closing abbreviation *d[ich] i[nnig] l[iebenden]* ("your dearly loving Fränz").
 
 ## Transcription doubts
 - `129195171313819.` (`L03` group 2) - read: `Mit[t]ernacht`; checked: image, decode, transcription; the manuscript has only one `19` (`t`) between `9` (`i`) and `5` (`e`), reflecting haplography of doubled `t` in cipher.
-- `4513.` (`L08` group 3) - read: `den`; checked: image, decode, transcription; the leading `4` is slightly blotted where the writer hesitated before writing the full dative plural `45913513.` (`deinen`) right after it.
+- `4513.` (`L08` group 3) - read: `den`; checked: image, decode, transcription; the leading `4` is slightly blotted.
 - `11111!` (`L08` group 5) - read: `all!`; checked: image, decode, transcription; five consecutive vertical `1` strokes segment uniquely as `1` (`a`) + `11` (`l`) + `11` (`l`) rhyming with `183811111.;` (`Schall;`) in `L05`.
 
 ## Escalation

@@ -90,8 +90,8 @@
  },
  "conditions": {
   "prior_solution": {
-   "exists": "in archive",
-   "where": "BNCF Carte Machiavelli VI/82 c. 2r (period key used); Fachard, Legazioni VI (2011), documents 270 and 276 (published decipherments identified during review on 19 November, after the attempt).",
+   "exists": "in print",
+   "where": "Fachard, Legazioni, commissarie, scritti di governo VI (2011): document 276, pp. 505-507, is the existing decipherment of V/125, and document 270, p. 493, that of V/134 (identified on 19 November 2026, after the first decode of V/134; document 276 was used in the V/125 collation of 21 December). Period key: BNCF Carte Machiavelli VI/82 c. 2r.",
    "found": "during attempt",
    "used": true
   },
@@ -156,7 +156,13 @@
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "V/125 (catalogue 2910) expanded to all 17 cipher lines (707 tokens, 94 distinct labels) by Jakub Frąckiewicz (KubaFracek) from EXP18-20: transcription/V125_full_l1-17.txt, key/V125_key_map.tsv (mapping to KEY.tsv plus VI/82 c. 3r nomenclator 32=re, 43=papa, 3name=ciamonte), key/decode_v125.py, reading/V125_decoded_raw.txt, reading/V125_reading_it.md, and reading/V125_translation_en.md. Not blind: Fachard VI (2011) doc. 276 and VI/82 (2r/3r/3v) were consulted during EXP20. Frozen pre-comparison EXP19 scored 199 edits (83.73%) on 1,223 normalised chars vs best of 200 shuffled keys = 984 edits; EXP20 crosswalk 124 edits (89.86%); EXP20 post-review 78 edits (93.62%). 13 triangular {d/cc} forks and line 14 cancellation [?ink] remain explicit. Italian reading has 268/284 unmarked words (94.37%). V/134 and frozen key/protocol files untouched.",
+   "what": "V/125 (catalogue 2910) expanded to all 17 cipher lines (707 tokens, 94 distinct labels) by Jakub Frąckiewicz (KubaFracek) from EXP18-20: transcription/V125_full_l1-17.txt, key/V125_key_map.tsv (mapping to KEY.tsv plus VI/82 c. 3r nomenclator 32=re, 43=papa, 3name=ciamonte), key/decode_v125.py, reading/V125_decoded_raw.txt, reading/V125_reading_it.md, and reading/V125_translation_en.md. Not blind: Fachard VI (2011) doc. 276 and VI/82 (2r/3r/3v) were consulted during EXP20. Frozen pre-comparison EXP19 scored 199 edits (83.73%) on 1,223 normalised chars vs best of 200 shuffled keys = 984 edits; EXP20 crosswalk 124 edits (89.86%) (these three are the contributor's record; files not in the repository); EXP20 post-review 78 edits (93.62%). 13 triangular {d/cc} forks and line 14 cancellation [?ink] remain explicit. Italian reading has 268/284 unmarked words (94.37%). V/134 and frozen key/protocol files untouched.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2986, AI agent review): decode_v125.py reproduces V125_decoded_raw.txt; 284 words, 16 marked, 268 unmarked; 78 edits against Fachard doc. 276 recomputed. The 199, 984 and 124 edit figures could not be rerun (files not in the repository). Printed text recorded as the existing decipherment of V/125.",
    "result": "partial"
   }
  ],

@@ -1,6 +1,6 @@
 # Reading — ASF Mediceo del Principato 335, c. 570r (Catalogue 2336)
 
-> **Note:** Provisional key output only (0 words established; target closed as `attempted, open` after shuffled-stream overfitting control in `overfit_test.py`).
+> **Note:** Provisional key output only (0 words established; the target is `attempted, open`: the key is provisional because the lines do not yet read as sentences).
 
 *Luzio Calvelli to Gaspare Masolini (chancellor of Prato), 24 December 1538.*
 

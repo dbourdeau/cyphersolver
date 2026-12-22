@@ -1,5 +1,7 @@
 # Georgy Chicherin to Viktor Kopp, SALAMBO dispatch 10422, 8 December 1920 (Armenia)
 
+Status: attempted, open. Decoded with the family-12 order of dispatch 360; 16 of 77 words (0.208), not a reading.
+
 **Decoded, not read.** On the Sovietisation of Armenia: Moscow regards it with reserve before an accomplished fact; part of the Dashnaks with Dro at their head went over to Soviet power; a revolutionary committee; the Armenian peasants themselves; detachments of communists. 16 of 77 words are literal (20.8%); the wire has no transmitted stops, so the SALAMBO count with stops as words is the same. 15 restorations and 46 unresolved words count as holes; with restorations, 40% of the slots carry a reading. [Russian](reading-ru.md) · [English](translation.md) · [Word ledger](evidence/reading.tsv)
 
 The literal words do not yet build sentences: most sentences have holes, so the decryption is shown as decoded, not read (CONTRIBUTING, "From a key to a reading"). The Russian and English pages give the fragments with every restoration marked.

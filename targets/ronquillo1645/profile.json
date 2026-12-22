@@ -139,6 +139,12 @@
       "kind": "reading",
       "what": "Per-zone local recto/verso mirror registration + f200r (-191r-) optical-filter adjudication (v5: 258 tokens, 247/258 = 95.7% mapped) and strict witnessed-only Spanish reading and English translation (115/123 whole cipher words = 93.5%, 0 unmarked, 0 unread, 0 marked, 8==8 hole parity).",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2981, AI agent review): replay, verify script and controls (z = 8.27) rerun and reproduce; the Spanish read as sentences against the translation, grade B, 115 of 123 words. Status set to \"read in part, open avenues\" (code 109 and glyph 7 on f201r L11 still workable). The scans were not opened (PARES 403).",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -164,6 +170,7 @@
     "texts": [
       {
         "doc": "6184",
+        "reading_review": {"grade": "B", "by": "PR review of #2981 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read as sentences: coherent Spanish on Trauttmansdorff's arrival, the Turk's preparations and the Pope's support of the Barberini. 115 of 123 words; the 8 holes leave most sentences plain, except the clause with code 109. Replay exact apart from the declared m = u/y polyphony. PARES refused (403), so no figure was checked on the scans."},
         "label": "Antonio Ronquillo to Diego de Saavedra Fajardo, Rome, 15 Nov 1645 (cat. 6184)",
         "transcription": "transcriptions/6184.txt",
         "decryption": "decryptions/6184.txt",

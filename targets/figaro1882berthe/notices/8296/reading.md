@@ -2,4 +2,4 @@
 
 # @L01: pourquoi pas ecrire [faites] grand peine amie
 
-Pourquoi pas écrire ? Faites grand peine, amie.
+Pourquoi pas écrire ? [Faites] grand peine, amie.

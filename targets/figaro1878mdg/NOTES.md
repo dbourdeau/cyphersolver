@@ -4,7 +4,7 @@ Status: read in part (36/40 words = 90.0% exact or i/y across 4 notices, 4 marke
 
 ## Overview
 - **Series**: Four dated *Le Figaro* personal notices headed `G. D. M. P.`, `M. D. G.`, or `G. D. M.` sharing the same prefix-free decimal monoalphabetic substitution (`1–9` and `10, 30, 40, 50, 60, 80, 90`, where `0` terminates a two-digit multiple of ten).
-- **Prior art**: Prior readings published by Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`) and catalogued by Reinhard (`aureleindicia/figaro-cryptogrammes`). One root `key.tsv` and one root `replay.py` drive all four notices.
+- **Prior art**: Daniel Navarro Leiva published prior readings of all four notices (`Dani-Navarr0/Ciphers`, `1878-1879 M. D. G. family/`). Reinhard's repository (`aureleindicia/figaro-cryptogrammes`) only lists them in its inventory, marked unsolved (`non-resolus`); no reading by Reinhard was found. One root `key.tsv` and one root `replay.py` drive all four notices.
 
 ## Notices
 | Cat. | Date | Header | Crop (SHA-256) | Replay (words) | Reading |
@@ -32,4 +32,4 @@ Status: read in part (36/40 words = 90.0% exact or i/y across 4 notices, 4 marke
 - [x] print: Cross-checked against Navarro Leiva's `Dani-Navarr0/Ciphers` family readings and BnF Gallica issues.
 - [x] key-rebuild: All 16 decimal codes are fixed with zero ambiguity across 4 notices.
 - [x] retry: Re-evaluated `ursane` in `#5834` and demoted `#5834` to `read in part` (3 holes).
-- [ ] physical: Printed newspaper available on BnF Gallica; no manuscript archive exists.
+- [n/a] physical: Printed newspaper, available on BnF Gallica; no manuscript archive exists.

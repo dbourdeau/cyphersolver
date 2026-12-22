@@ -95,6 +95,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (3 of 11 words, 27 of 32 units) and control (z 4.55, 0 exceedances) reproduced.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -136,6 +142,7 @@
     "texts": [
       {
         "doc": "6178",
+        "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; the key output supports the sense, but 8 of 11 words are expansions."},
         "language": "fr",
         "state": "read in part",
         "summary": "A.F. Letter makes me mad with joy; I long for tender kisses.",

@@ -117,3 +117,7 @@ Brice Dudout read the key sheet of 11 February 1532 independently and compared i
 - Brice Dudout (bdudout): independent reading of the key sheet and cross-check of key.tsv (PR #2804 review, 21 Dec 2026).
 
 William L. L. Williams V directed the work and answered the image questions. Google Gemini (AI Relay) made a blind transcription and searched the neighbouring files. Anthropic Claude made the first transcription, the clear-copy reading, the key table, the tie-breaker and blind passes, the reading, translation, control and this folder. Prior work: research/leads.json lead 1624 (the Eck "chiffrierter Briefwechsel", HStAM 3 Nr. 2550 and 2547) and the catalogue entry 563.
+
+## Review of PR #3018, 21 December 2026
+
+The reviewer (AI agent, for the maintainers; not a person) compared f140v.L06 and L11 with the scan and opened f. 142v of the clear copy: both new readings hold. The end of clear_copy.txt was corrected: the copy closes "geschriben Aus Augspurgk den Acht[en] decembris"; the Latin line "Ex augusta octava Decembris Anno xxxij" stands under the cipher on f. 140v, not in the copy.

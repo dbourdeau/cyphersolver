@@ -101,7 +101,7 @@ figures alone. The model was built from the repository's 24 Gutenberg texts (`la
   a noted alternative or in the form of s. The frozen `PROTOCOL_H1_v1.md` says "identically" in this sense.
 - How the settled form of each coded word rests (`basis`): 657 with the same first reading and not changed; 58 a reader's
   alternative; 75 on the image; 38 by context.
-- 43 coded words with the same first reading from both readers were changed on the image. 21 are the name Hattie (below). The
+- 43 coded words with the same first reading from both readers were changed on the image (42 by `scripts/count.py` since the doubt review of 20 Dec 2026). 21 are the name Hattie (below). The
   others come mostly from the writer's 2-like s, read as the figure 2; his g and q, read as 9; his capitals E, L and
   N, read as 3, f and 3; and his unlooped t, read as l. Examples: J918d is G918d (Grand), fs9şt is f39şt (first),
   31şt f3b29ty is E1şt L3b29ty (East Liberty), 3t4t is N4t (Not), g53t2 is q53t2 (quite). The first letters of East and quite rest on the sense as much as

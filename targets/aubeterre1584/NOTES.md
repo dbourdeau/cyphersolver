@@ -10,7 +10,7 @@ Class: "not read" stays (checked 21 Dec 2026). "Already solved" was considered b
 ## Update of 21 Dec 2026 (second session)
 
 1. **Decipherment of the time on f. 69r.** It runs "De Monsieur le prince de Condé, et ne part d'auprès de luy, ou je
-   pourrois a l'advanture bien trouver moyen de l'attraper. Mais non pas sans me randre le plus fort dans la ville de
+   pourrois a l'advanture bien trouver moyen de l'atraper. Mais non pas sans me randre le plus fort dans la ville de
    St Jehan ... Mais je doubte que le Roy le trouvast bon / honnorés moy tant Monsieur de me randre esclarcy de
    sa volunté, car pour mourir je ne voudrois f[air]e chose qui luy desplust." (texts/contemporary_f69r.txt; aligned line by
    line with our decode in texts/reading.md). The earlier "not deciphered elsewhere" and "f. 69r is clear text" were

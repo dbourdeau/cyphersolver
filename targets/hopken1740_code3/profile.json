@@ -283,6 +283,12 @@
       ],
       "what": "key.tsv of this folder applied to three 1742 despatch pages (R0003637), transcribed blind; shuffled-key controls of 1,000 keys per page, none reaches the key.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #3016, AI agent review): image 198 (left page, 19 lines) and image 378 (lines 1-16) of R0003637 compared with the scans, no difference found; image 246 not compared. Replays and controls reproduce; holes recounted, 4 of 122, 2 of 52 and 2 of 44. Reading reviews grade B on the three pages.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -469,6 +475,7 @@
       },
       {
         "doc": "R0003637_00198",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 4 holes in 122 words (96.7%). Left page, 19 lines, compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 3.67."},
         "label": "R0003637_00198: despatch no. 6, 8/19 April 1742",
         "transcription": "addendum_2026-12-21_R0003637_00198/transcription.txt",
         "decryption": "addendum_2026-12-21_R0003637_00198/decryption.txt",
@@ -483,6 +490,7 @@
       },
       {
         "doc": "R0003637_00246",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 2 holes in 52 words (96.2%). Known key; replay has no unmarked difference; control z = 4.38. The transcription was not compared with the scan in this review."},
         "label": "R0003637_00246: despatch no. 9, 10/21 May 1742",
         "transcription": "addendum_2026-12-21_R0003637_00246/transcription.txt",
         "decryption": "addendum_2026-12-21_R0003637_00246/decryption.txt",
@@ -497,6 +505,7 @@
       },
       {
         "doc": "R0003637_00378",
+        "reading_review": {"grade": "B", "by": "PR review of #3016 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Swedish reads as sentences and is translated. 2 holes in 44 words (95.5%). Lines 1-16 compared with the scan, no difference found. Known key; replay has no unmarked difference; control z = 4.75."},
         "label": "R0003637_00378: despatch of 10/21 July 1742, last page",
         "transcription": "addendum_2026-12-21_R0003637_00378/transcription.txt",
         "decryption": "addendum_2026-12-21_R0003637_00378/decryption.txt",

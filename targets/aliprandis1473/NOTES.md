@@ -1,6 +1,8 @@
 # aliprandis1473: Pietro de Aliprandis to the Duke of Milan, Ghent, 12 February [1473?] (ASMi cart. 1598, no. 38; DECODE R5512; catalogue 2638, Family K)
 
-Status: **read in part** (contributed, [issue #2736](https://github.com/dbourdeau/cyphersolver/issues/2736), follow-up to [#2699](https://github.com/dbourdeau/cyphersolver/issues/2699)). Of **391** word slots in `slots.tsv`, **12** are certain unexpanded nomenclator code-groups (`[Lxxxx]`, `[80]` × 7, `[20]`, `[70]` × 2, `[90]`), **31** remain open holes (23 unclear/non-word slots including *apreoia* and *becho*, plus 8 `?`-marked bracketed groups), and **348** are read slots (**`348/379 = 91.8%`** excluding the 12 certain code-groups; **`348/391 = 89.0%`** across all 391 slots). The plain date numeral **`[22]`** (line 6, *"a li [22] del messe"*) is **not** counted as a nomenclator code-group.
+Status: in progress. Decoded in part with a sibling key: **302 of 379 words (79.7%) by the strict count**, under the 80% that a partial reading needs for a page (review of PR #2987, 21 Dec 2026). The strict count takes only the slots that agree unmarked with the machine output; corrected and supplied words, printed in braces in `reading.md`, count as holes. The contributor's count, which includes the words in braces, is 348 of 379 (91.8%). What would move it: a sign-by-sign transcription of R5512 made without the draft in view.
+
+Contributor's count (contributed, [issue #2736](https://github.com/dbourdeau/cyphersolver/issues/2736), follow-up to [#2699](https://github.com/dbourdeau/cyphersolver/issues/2699)). Of **391** word slots in `slots.tsv`, **12** are certain unexpanded nomenclator code-groups (`[Lxxxx]`, `[80]` × 7, `[20]`, `[70]` × 2, `[90]`), **31** remain open holes (23 unclear/non-word slots including *apreoia* and *becho*, plus 8 `?`-marked bracketed groups), and **348** are read slots (**`348/379 = 91.8%`** excluding the 12 certain code-groups; **`348/391 = 89.0%`** across all 391 slots). The plain date numeral **`[22]`** (line 6, *"a li [22] del messe"*) is **not** counted as a nomenclator code-group.
 
 Sibling Family K records **R5511** and **R5513** (decoded from ciphertext-only by `prabal-rje` in [PR #825](https://github.com/dbourdeau/cyphersolver/pull/825)) remain untouched in `targets/sforza1598/outside_prabal-rje_2026-11-19/` as `decoded, not read`, following the precedent for `genova1458`, `montefeltro1458`, `bonus1453`, `nicolobologna1472`, and `gradi1461`.
 
@@ -65,7 +67,7 @@ Split by certainty in `slots.tsv`:
 - **13 unambiguous groups** (no `?`): `[Lxxxx]`, `[80]` × 7, `[22]`, `[20]`, `[70]` × 2, `[90]`. This is why the earlier `exp49_r5512/count.py` reported `13` number-codes (it filtered `flags == {"group"}`).
 - **8 uncertain groups** (carrying `?`, counted in the 31 holes): `[80?]`, `[70?]`, `[M?]`, `[Lxx?]` × 2, `[Lx?]`, `[DC?]`, `[?]`.
 
-Reclassifying **`[22]`** (L06.14, *"a li [22] del messe"*) as a **plain date numeral** rather than a nomenclator code-group yields:
+Reclassifying **`[22]`** (L06.14, *"a li [22] del messe"*) as a **plain date numeral** rather than a nomenclator code-group yields (contributor's count; the strict count is 302 read, 77 holes, of 379):
 
 | Category | Earlier (`[22]` as code) | Revised (`[22]` as date) |
 | --- | ---: | ---: |
@@ -75,13 +77,13 @@ Reclassifying **`[22]`** (L06.14, *"a li [22] del messe"*) as a **plain date num
 | Share excluding certain codes | `347/378 = 91.8%` | **`348/379 = 91.8%`** |
 | Share of all 391 slots | `347/391 = 88.7%` | **`348/391 = 89.0%`** |
 
-In `reading.md` (mirroring `reading_it.txt`), 89 tokens carry `{...}` or `[...]` editorial marks and 302 agree unmarked with `r5512_decryption.txt`.
+In `reading.md` (mirroring `reading_it.txt`), 89 tokens carry `{...}` or `[...]` editorial marks and 302 agree unmarked with `r5512_decryption.txt`: 302/379 = 79.7%, the share recorded in `profile.json`. Many of the words in braces are only the b/h choice on one loop sign (*che*, *Gheler*).
 
 ## External collation: *CSP Milan*, vol. 1 (1912), no. 245
 
 Maintainer review (20 Dec 2026) located a calendared copy of this letter: **Allen B. Hinds (ed.), *Calendar of State Papers and Manuscripts in the Archives and Collections of Milan, 1385–1618*, vol. 1 (London: HMSO, 1912), no. 245, pp. 172–173** ([British History Online](https://www.british-history.ac.uk/cal-state-papers/milan/1385-1618/pp172-177)), from *ASMi, Potenze Estere, Borgogna*, dated `[1473.] Feb. 12.`, Ghent.
 
-These identifications are kept **strictly separate** as external calendar glosses and are **not** silently back-edited into `r5512_decryption.txt` or `reading.md`:
+These identifications are kept **strictly separate** as external calendar glosses and are **not** silently back-edited into `r5512_decryption.txt` or `reading.md` (one of them, *Easterlings*, is used in `translation.md` line 11 and marked there as a gloss):
 
 - **Confirmations:**
   - Date & signer: Ghent, 12 February 1473, Pietro Aliprando to Galeazzo Maria Sforza.
@@ -117,6 +119,7 @@ No blind second transcription exists for R5512.
 
 ## Remaining gaps
 
+- 46 slots in the contributor's 348 that carry an editorial mark in `reading.md` (45 words in braces and the bracketed date [22]), counted as holes in the strict share — blocker: **workable**; the blind re-transcription below would settle most of them, above all the b/h choice on loop `O`.
 - 23 non-group unclear/nonsense slots (*apreoia*, *becho*, *iru?ela*, *stra?e*, *?ono*, *pos?de*, *s?a?o*, *p?*, *alamani?*, *man?a?*, *rispo?ta*, *o?ni* × 2, *cu?*, *f?ti*, *cleue?*, *m?ndati*, *po?*, *pari?ta*, *p?trum*, *segure?a*, *ess?*) — blocker: **workable**; requires a blind sign-by-sign re-transcription of R5512 P1 without `K1.letters` in view.
 - 8 uncertain/damaged bracketed code-groups (`[80?]`, `[70?]`, `[M?]`, `[Lxx?]` × 2, `[Lx?]`, `[DC?]`, `[?]`) — blocker: **workable** (image recheck) / **open-codes**.
 - 12 certain unexpanded nomenclator groups (`[Lxxxx]`, `[80]` × 7, `[20]`, `[70]` × 2, `[90]`) — blocker: **open-codes** (external glosses available in CSP Milan no. 245, no matching Family K key sheet located).

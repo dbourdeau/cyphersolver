@@ -14,7 +14,7 @@ stands for. Clear words of the letter are in round brackets. This is a mechanica
 | 5 | prince c · et · ne part d'aupr | prince de Condé, et ne part d'aupr- |
 | 6 | es de luy ou ie pourois | -ès de luy, ou je pourrois |
 | 7 | (a l'auanture) bien trouuer m | a l'advanture bien trouver m- |
-| 8 | oyen de l'attraper a | -oyen de l'attraper. Mais (the last sign, read 4 = a, stands for "Mais") |
+| 8 | oyen de l'attraper a | -oyen de l'atraper. Mais (the last sign, read 4 = a, stands for "Mais") |
 | 9 | non pas sans · me rand | non pas sans me rand- |
 | 10 | re le plus fort · dans la | -re le plus fort dans la |
 | 11 | ville de · u sainct ian | ville de St Jehan (one sign, H, before "sainct" has no counterpart) |
@@ -23,7 +23,7 @@ stands for. Clear words of the letter are in round brackets. This is a mechanica
 | 14 | ueir de paruenir it | -voir de parvenir et |
 | 15 | (m'au seroit) presques aseu | m'an serois presque asseu- (period glosses over these signs) |
 | 16 | (auparauant) urer ile | … (struck passage; period glosses) |
-| 17 | ni faillrr fe doute y ‹?› | le ny faillir. Mais je doubte |
+| 17 | ni faillrr fe doute y ‹?› | de n'y faillir. Mais je doubte |
 | 18 | a le t le ttrocutst ‹f› ln | que le Roy le trouvast bon (period words; several signs here are read differently by the second transcription, NOTES) |
 
 ## f. 70r

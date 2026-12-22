@@ -1,5 +1,7 @@
 # Viktor Kopp to Georgy Chicherin, SALAMBO dispatch 627, 2 December 1920
 
+Status: read in part. 70 of 146 words as received (0.479); the rest needs a second reception of the wire.
+
 **Read in part.** Continuation of a report from Łapiński on Polish politics during the Riga peace talks: the calm course of the negotiations is stressed as a bluff; the parties fight to take the conclusion of peace into their own hands; Sapieha sent his note without the Riga delegation's knowledge and stands nearer the National Democrats and Skulski than Piłsudski; the *Rzeczpospolita* attacks Piłsudski's adventurist policy and presses for a quick peace. Counting each transmitted stop as a word, as the other SALAMBO targets do, 70 of 146 words are literal (47.9%); without the 4 stops, 66 literal words of 142 lexical slots (46.5%), with 48 restorations and 28 unresolved words counted as holes; with restorations, 80% of the slots carry a reading. [Russian](reading-ru.md) · [English](translation.md) · [Word ledger](evidence/reading.tsv)
 
 ## Witness and transcription

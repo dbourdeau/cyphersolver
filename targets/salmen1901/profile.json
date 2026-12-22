@@ -250,6 +250,12 @@
    ],
    "what": "Statistical validation (docs/_validate.py): 271 tokens, 23 types, de-modern order 4: reading -1.913 per letter; random keys -7.182 (z 10.5); key annealed onto shuffled ciphertext best -4.229 (mean -4.383, z 24.1); annealer on the real text -3.426. Verdict: pass.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2929, AI agent review): the four sibling cards (7175, 7178, 7179, 7180) replayed and their counts recomputed (176 of 201 words over five cards; 7178 is 45 of 48); three leftover glosses and counts corrected in the card notes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -375,6 +381,7 @@
    },
    {
     "doc": "cat-7175",
+    "reading_review": {"grade": "B", "by": "PR review of #2929 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Groups checked on the master scan in the #2847 review; New Year stanza reads as German verse; L08 group 3 is 4513 'den' (dir und den Deinen all); one haplography Mit[t]ernacht."},
     "label": "Clover-side 12-line New Year cipher poem and greeting from Franziska Braun to Fritz Salmen, 1 January 1902",
     "transcription": "cards/7175/transcription.txt",
     "decryption": "cards/7175/decryption.txt",
@@ -391,6 +398,7 @@
    },
    {
     "doc": "cat-7178",
+    "reading_review": {"grade": "B", "by": "PR review of #2929 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "45 of 48 groups decode with the I/J=9 alphabet; German sentences across the three panels; three groups under the watermark left open. Not every group compared with the scan."},
     "label": "Three-panel Fredenbaum postcard cipher message from Franziska Braun to Fritz Salmen, 5 July 1900",
     "transcription": "cards/7178/transcription.txt",
     "decryption": "cards/7178/decryption.txt",
@@ -403,10 +411,11 @@
     "read_share": 0.9375,
     "floor_used": false,
     "summary": "Franziska ('Fränz') Braun tells Fritz Salmen (at Dortmund harbor) that she must stay at the shop until lunch at 12:30 p.m., after which she has the whole afternoon free; they will wait at home until he comes, 'the good girl' will go along with them, and she asks him to pass by their house around two o'clock.",
-    "note": "46 of 49 cipher word positions decode verbatim with zero repairs; 3 faint pencil groups under the dark digital watermark are marked [...]."
+    "note": "45 of 48 cipher word positions decode verbatim with zero repairs; 3 faint pencil groups under the dark digital watermark are marked [...]."
    },
    {
     "doc": "cat-7179",
+    "reading_review": {"grade": "B", "by": "PR review of #2929 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Every group decoded and checked on the master scan in the #2808 review; German sentences throughout; the spelling explanation is a guess."},
     "label": "Picture-side 8-line cipher message from Fritz Salmen to Franziska Braun, 18 October 1901",
     "transcription": "cards/7179/transcription.txt",
     "decryption": "cards/7179/decryption.txt",
@@ -423,6 +432,7 @@
    },
    {
     "doc": "cat-7180",
+    "reading_review": {"grade": "A", "by": "PR review of #2929 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "All 21 groups decode exactly; plain German; agrees with Antal's report except two words where the digits favour this reading (12517 aber)."},
     "label": "Harbor-side 7-line cipher message from Fritz Salmen to Franziska Braun, 2 May 1902",
     "transcription": "cards/7180/transcription.txt",
     "decryption": "cards/7180/decryption.txt",

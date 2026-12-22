@@ -1,6 +1,6 @@
 # English translation of DECODE R5512
 
-Close English translation matching `reading.md` line for line. Square brackets `[...]` indicate editorial proposals, unresolved `b/h` or damaged signs, or unexpanded code-groups (`[Lxxxx]`, `[80]`, `[20]`, `[70]`, `[90]`, `[80?]`, `[70?]`, `[M?]`, `[Lxx?]`, `[Lx?]`, `[DC?]`, `[?]`). External identifications from *CSP Milan* vol. 1 (1912), no. 245 are kept strictly separate in `NOTES.md`.
+Close English translation matching `reading.md` line for line. Square brackets `[...]` indicate editorial proposals, unresolved `b/h` or damaged signs, or unexpanded code-groups (`[Lxxxx]`, `[80]`, `[20]`, `[70]`, `[90]`, `[80?]`, `[70?]`, `[M?]`, `[Lxx?]`, `[Lx?]`, `[DC?]`, `[?]`). External identifications from *CSP Milan* vol. 1 (1912), no. 245 are kept strictly separate in `NOTES.md`, except *Easterlings* on line 11 (*astorlini*), marked there as a gloss.
 
 01 [I have] been to the duke of [Guelders]. Nothing will come of the matter of his daughter with [Lxxxx], [because] of his duchy he [holds]
 02 no more [than] two towns. He expects [80] to put him in possession of his [state], occupied in the name of his son,
@@ -12,7 +12,7 @@ Close English translation matching `reading.md` line for line. Square brackets `
 08 The affairs of [M?] here are in disarray at the instigation of [Lxx?], [who] seek [every] mischief to bring about the council, and
 09 [80] attends to this to [obtain] the two hundred thousand ducats they [have] promised him. I believe discord will arise among the […]
 10 Of the envoy of [20] here I do not [fully] understand the negotiations [with] Antonio de Legnana, [who] will [receive] no money, nor will the others,
-11 where the [company] seems to have cooled and the priests are [weary?]. The dispute over the [sterlings?] with [70] is in the hands of [80]
+11 where the [company] seems to have cooled and the priests are [weary?]. The dispute over the Easterlings (gloss from *CSP Milan* no. 245) with [70] is in the hands of [80]
 12 for settlement. Yet it will be difficult to make restitution for so many [robberies] at sea, [which] they commit [every] day against the English,
 13 who, hearing that the galleys of [Lxx?] and [Lx?] were to load in [Bruges] many [goods] belonging to English merchants, [have issued]
 14 in England a [proclamation] for the confiscation of [goods], [so that] no Englishman may load [property] on those galleys.

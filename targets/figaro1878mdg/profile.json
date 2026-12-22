@@ -133,7 +133,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "Prior proposed reading in Dani-Navarr0/Ciphers.",
+      "where": "Prior readings of all four notices (#5710, #5711, #5713, #5834) by Daniel Navarro Leiva in Dani-Navarr0/Ciphers. Reinhard (aureleindicia/figaro-cryptogrammes) has only inventory entries marked unsolved.",
       "used": true
     },
     "inputs": [
@@ -172,13 +172,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2938, AI agent review): replay reproduced (36 of 40 words with i/y, 4 marked; 163 of 165 units), four crop hashes matched, cat. 5710 compared with the crop (9086930782750110 = PLANDULOUVRE); credit and method notes widened to all four notices.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "Verified the prior Dani-Navarr0/Ciphers reading against the Gallica facsimile crop (18781109-MDG.jpg), encoding the prefix-free decimal key table (1-9 and multiples of ten), mechanical replay, and 5,000-trial French lexicon control.",
+    "method_basis": "Checked Daniel Navarro Leiva's prior readings of all four notices (#5710, #5711, #5713, #5834; Dani-Navarr0/Ciphers) against the Gallica facsimile crops, with one prefix-free decimal key table (1-9 and multiples of ten) and one mechanical replay. The contributor's 5,000-trial French lexicon control was run on the 61 tokens of #5713; its script is not in the folder.",
     "contribution": [
       "transcription"
     ],
@@ -191,28 +197,29 @@
       {
         "who": "bourdeau",
         "role": "new cipher",
-        "note": "Catalogued as #5713."
+        "note": "Catalogued as #5710, #5711, #5713 and #5834."
       },
       {
         "who": "daniel-navarro-leiva",
         "role": "prior solution",
-        "note": "Prior proposed reading in Dani-Navarr0/Ciphers."
+        "note": "Prior readings of all four notices (#5710, #5711, #5713, #5834) in Dani-Navarr0/Ciphers."
       },
       {
         "who": "didier-muller",
         "role": "pointer",
-        "note": "Cropped and indexed the Gallica facsimile (18781109-MDG.jpg)."
+        "note": "Cropped and indexed the Gallica facsimiles of all four notices (sources.tsv)."
       },
       {
         "who": "agp1p7",
         "role": "transcription",
-        "note": "Visual transcription from Gallica crop, prefix-free decimal key table, mechanical replay, and 5,000-trial control (with AI assistance (Gemini)).",
+        "note": "Visual transcription of all four notices from the Gallica crops, prefix-free decimal key table, mechanical replay, and a 5,000-trial control on #5713 (with AI assistance (Gemini)).",
         "date": "2026-12-21"
       }
     ],
     "texts": [
       {
         "doc": "5710",
+        "reading_review": {"grade": "A", "by": "PR review of #2938 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "PLAN DU LOUVRE; complete, no hole, short text."},
         "language": "fr",
         "state": "read",
         "floor_used": true,
@@ -227,6 +234,7 @@
       },
       {
         "doc": "5711",
+        "reading_review": {"grade": "B", "by": "PR review of #2938 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Sense is clear; [cruelle]/Quelle is a marked doubt."},
         "language": "fr",
         "state": "read",
         "summary": "Cruel disappointment, my beloved rose.",
@@ -241,6 +249,7 @@
       },
       {
         "doc": "5713",
+        "reading_review": {"grade": "A", "by": "PR review of #2938 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Reads as connected French; one marked letter, m[a]lade."},
         "language": "fr",
         "state": "read",
         "summary": "M. D. G. — Merci petite Rose chérie, navré de te savoir m[a]lade, n'espère plus te voir ici.",
@@ -255,6 +264,7 @@
       },
       {
         "doc": "5834",
+        "reading_review": {"grade": "B", "by": "PR review of #2938 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read in part: 14 of 17 words; the opening and 'ursane' stay open."},
         "language": "fr",
         "state": "read in part",
         "summary": "Heartbroken; I long [mtar], are you [ursane] in Smyrna? I am writing to you poste restante. Love me and do not despair.",
@@ -278,7 +288,7 @@
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
-      "notes": "5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+      "notes": "On the 61 tokens of #5713, as reported by the contributor (script not in the folder): 5,000-trial random key permutation control against lang/lexicons/fr.json.gz passed with 0 exceedances; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
     },
     "gaps": [
       {

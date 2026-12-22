@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""5,000-trial random key permutation control for figaro1882jul14 (Catalogue #5740)."""
+"""5,000-trial random key permutation control for figaro1882jul14 (Catalogue #5740).
+
+Gives no result for this notice: the printed `o` (L02, `d6o4`) has no value in key.tsv, so the
+script stops with KeyError 'o'. No control figure is quoted for cat. 5740.
+"""
 from __future__ import annotations
 
 import collections
@@ -12,7 +16,7 @@ import statistics
 import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
-REPO = HERE.parent.parent
+REPO = HERE.parents[3]  # repository root, from targets/<target>/notices/<n>/
 
 
 def _norm(s: str) -> str:

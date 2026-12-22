@@ -870,7 +870,7 @@ Three pages of 1741 that carry no gloss, read with `key_1742.tsv` of this folder
 
 | image | date | groups | words read | state | what it says |
 |---|---|---|---|---|---|
-| 00109 | early 1741 | 246 | 95 of 98 (96.9 %) | read | The Swedish dragoman is taken to a high Ottoman officer, read as the kiaya, who says the Porte will never ask for the remaining muskets and may soon do Sweden a far greater favour; it is time to settle the thank-you presents. |
+| 00109 | early 1741 | 246 | 94 of 98 (95.9 %) | read | The Swedish dragoman is taken to a high Ottoman officer, read as the kiaya, who says the Porte will never ask for the remaining muskets and may soon do Sweden a far greater favour; it is time to settle the thank-you presents. |
 | 00157 | early 1741 | 223 | 80 of 86 (93.0 %) | read in part | The Russian ambassador moved up from Silivri without leave; the Porte's dragoman told him to make his entry on Saturday, so that he had no time to bargain over the ceremonial. The dragoman also explains how the negotiation with Count Ulfeld was closed, and passes on Bonneval's word on the French ambassador's pretended illness. |
 | 00193 | 6/17 March 1741 | 158 | 57 of 60 (95.0 %) | read | The Russian ambassador still camps outside the city while the Russian councillors press for the ceremonial Count Ulfeld had; the French ambassador is kept back by headwinds and his predecessor is calling in money lent at interest before going home. |
 

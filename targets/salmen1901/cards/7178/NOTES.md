@@ -17,14 +17,14 @@ Status: read in part (45 of 48 cipher words read verbatim, `0.9375`; 197 valued 
 - `4118.` (`L09` group 1) - read: `Das`; checked: image, decode, transcription; heavy pencil retracing on `18` (`s`) at lower-left corner.
 
 ## Remaining gaps
-- `L03` middle group, `L04` line under `CIPHERS . Collection`, and `L09` short group under `OF HIST` (`3` cipher word positions out of `49`) - blocker: illegible; heavy dark digital watermark lettering (`HC`, `CIPHERS`, `OF HIST`) directly overlies faint pencil strokes on the scan, requiring an unwatermarked photograph of the physical card.
+- `L03` middle group, `L04` line under `CIPHERS . Collection`, and `L09` short group under `OF HIST` (`3` cipher word positions out of `48`) - blocker: illegible; heavy dark digital watermark lettering (`HC`, `CIPHERS`, `OF HIST`) directly overlies faint pencil strokes on the scan, requiring an unwatermarked photograph of the physical card.
 
 ## Escalation
 - [x] siblings: cross-checked Dortmund siblings `#7175`, `targets/salmen1901` (`#7176`), `targets/salmen1902` (`#7177`), `targets/braun1901` (`#7179`), and `#7180` (confirming Franziska's retail shop employment *im Geschäft*, i.e., Wolff's Schuhwaarenhaus)
 - [x] clear-pages: inspected full 3468×2298 master scans of both faces (`media/3312` and `media/3313`)
 - [x] known-keys: applied the shared 25-letter `I/J=9` Dortmund numerical alphabet (`first_break: false`, `offgramercy` credited)
 - [x] print: checked CrackCiphers problem 134 solution 1 and Klausis Krypto Kolumne 2020 notes (earlier summaries captured the afternoon/clock phrases without full multi-panel alignment)
-- [n/a] key-rebuild: all 46 legible cipher words decode cleanly under the established 25-letter alphabet
+- [n/a] key-rebuild: all 45 legible cipher words decode cleanly under the established 25-letter alphabet
 - [x] retry: applied red-channel contrast enhancement to read through the circular digital watermark on `L05`–`L08`
 - [ ] physical: an unwatermarked scan from the Tobias Schrödel collection would resolve the 3 faint pencil groups under `HCPORTAL` / `OF HIST`
 

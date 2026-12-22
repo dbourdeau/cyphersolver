@@ -17,7 +17,7 @@ import statistics
 import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
-REPO = HERE.parent.parent
+REPO = HERE.parents[3]  # repository root, from targets/<target>/notices/<n>/
 
 
 def _norm(s: str) -> str:

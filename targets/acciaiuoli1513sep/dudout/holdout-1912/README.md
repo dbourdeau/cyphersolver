@@ -42,8 +42,8 @@ S is the share of decoded letters covered by Italian words of 4 or more letters 
 To recompute, run from this folder:
 
 ```
-python3 -I common/m_cov_A3.py common/key.tsv common/DELTA-L.tsv common/lexique-A3.txt measure1-2vL01-05/H-2v_L01-05.txt --controls 200 --seed 20261219
-python3 -I common/m_cov_A3.py common/key.tsv common/key-hand.tsv common/lexique-A3.txt measure2-fable-lines/T-FABLE-NOUVELLES.txt --controls 200 --seed 20261219
+python3 common/m_cov_A3.py common/key.tsv common/DELTA-L.tsv common/lexique-A3.txt measure1-2vL01-05/H-2v_L01-05.txt --controls 200 --seed 20261219
+python3 common/m_cov_A3.py common/key.tsv common/key-hand.tsv common/lexique-A3.txt measure2-fable-lines/T-FABLE-NOUVELLES.txt --controls 200 --seed 20261219
 ```
 
 On 21 Dec 2026 these files reproduced all three recorded results to four decimals. This was a recomputation on the frozen inputs, not a new measurement. The positive control gave 0.638. Its best control came out at 0.337, where A3 records 0.354: the A3 run used 50 keys in a run that was not saved, so the controls drawn may have differed.

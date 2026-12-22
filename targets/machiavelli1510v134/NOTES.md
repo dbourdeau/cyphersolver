@@ -1,5 +1,6 @@
 # Dieci di Balìa → Machiavelli at the French court, cipher letters of August 1510 (catalogue 2911 V/134, 2910 V/125)
-Status: V/134 decoded, not read (single pass); V/125 not decoded. Period key identified; its pre-registered
+Status: in progress. V/134 decoded, not read (single pass); V/125 decoded, not read as an independent reading (17 lines, 21 Dec 2026,
+checked against the text already printed in Fachard VI, 2011). Period key identified; its pre-registered
 test FAILED the 0.85 threshold (0.660 against a best control of 0.303), so the key is reported as partial.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude Opus 5.5 agents.
@@ -43,7 +44,7 @@ V/129, all printed) would settle the key.
 `reading/V134_reading_in_part.md` (single pass, decoded in part): Giovanni Girolami's arrival (in cipher), the Venetian galleys,
 "in porto et da Genova", "l'armata", "da Roma ... intendiamo che", lances, Marcantonio [Colonna], troops. Only Giovanni Girolami is secure (about two of 152 cipher words). The earlier 30% estimate included conjectures.
 
-## 5. V/125 (catalogue 2910), "Summario di l(ette)ra de 18 di", 22 Aug 1510 — not decoded
+## 5. V/125 (catalogue 2910), "Summario di l(ette)ra de 18 di", 22 Aug 1510 — not decoded at this date (17 Nov 2026; see the sections of 3 and 21 Dec)
 Hypothesis only: V/125 is enclosed with V/124 of 22 Aug, which opens "Scrivemoti a di xviij per via di Milano"; it may be a
 ciphered summary of the Dieci letter of 18 Aug 1510 printed in Opere VI pp. 72-74. Not tested.
 
@@ -66,7 +67,7 @@ The 17 November decode was made before the edition was identified. A later compa
 - Printed text: Fachard (2011), document 276, fetched from portalemachiavelli.it: the Dieci's summary of their letter of the 18th (thanks to the King, Pierfrancesco Tosinghi sent as orator to Rome on 14 August, the reply to Chaumont's herald on the troops for Lombardy, the Ferrara campaign, doubts about the Pope). This settles the open question in section 5: the summary is the letter of 18 August, and it is already published.
 - Opening checked by eye on the 3x crop: theta (la), rr (so), y (ma), aa (di), 9 (qua) agree with "La somma di quanto". Then measured on lines 1-3 (see below).
 - Measured (`transcription/T_V125_l1-3.txt`, hash in `T_V125.sha256`; `protocol/measure_v125.py`, output `protocol/MESURE_V125.txt`): 149 signs of lines 1-3, one pass, made after the printed text was read (not blind), decoded with KEY.tsv: 23.0% of 187 decoded letters lie in runs of 3+ that agree with Fachard's text, against a median 7.0% and maximum 13.4% over 200 shuffled-token controls. The system is the right one; the transcription is too uncertain to count as a reading. Result: partial, far from the 95% read bar.
-- Not done: transcription of lines 4-18 and a scored comparison of the whole leaf. Blocker: the 909 px image (the two earlier blind passes on V/131 agreed on 0.64 of signs); a higher-resolution copy from BNCF or Internet Culturale would be needed. The catalogue entry 2910 still lists the leaf as undeciphered and should be corrected to point to Fachard document 276.
+- (Note of 21 Dec 2026: the transcription and the comparison of the whole leaf have since been made, see the next section.) Not done: transcription of lines 4-18 and a scored comparison of the whole leaf. Blocker: the 909 px image (the two earlier blind passes on V/131 agreed on 0.64 of signs); a higher-resolution copy from BNCF or Internet Culturale would be needed. The catalogue entry 2910 still lists the leaf as undeciphered and should be corrected to point to Fachard document 276.
 
 ---
 
@@ -93,10 +94,13 @@ The 17 November decode was made before the edition was identified. A later compa
 - `3name` -> `ciamonte` (Chaumont; `VI/82 c. 3r` Ciamonte, correction by numeral 3; the marks before `3` are obscured in the 909 px image).
 
 ### Quantitative comparison against Fachard VI (2011) doc. 276 (1,223 normalised characters)
+(Review of PR #2986, 21 Dec 2026, AI agent: the 78 edits, the 707 groups and the 268 of 284 unmarked words were recomputed here. The 199,
+984 and 124 figures are the contributor's record; their files are not in the repository: the frozen EXP19 key and decode, the shuffle script
+and the crosswalk decode.)
 - **Frozen EXP19** (before locating doc. 276): **199 edits (83.73%)**, vs best of 200 shuffled EXP19 keys = **984 edits** (`at_least_as_good = 0`).
 - **VI/82 global crosswalk** (EXP20): **124 edits (89.86%)**, 20 unknown chars.
 - **After visual and textual review** (EXP20, `reading/V125_decoded_raw.txt`): **78 edits (93.62%)**, 14 unknown chars, 707 groups.
-- Note: Fachard's `catalogue.json` entry `2910` still has stale "not deciphered" wording and should be updated by maintainers to point to Fachard VI doc. 276 (not edited here, as `catalogue.json` is generated).
+- Catalogue entry 2910 is closed on Fachard VI, doc. 276 (review round 21, 21 Dec 2026): the text was in print, and this section is a transcription and check of it, not a new reading.
 
 ## Transcription doubts
 
@@ -127,5 +131,5 @@ V/125 (EXP20, 909 × 1266 px BNCF Teca image):
 ## Escalation
 
 - **Higher-resolution BNCF imaging:** Request high-resolution scans (≥ 2,000 px) of BNCF Carte Machiavelli **V/125 (f. 252)** and **VI/82 (c. 2r–3v)** to separate `tri` (`d`/`cc`), `3name`, and inspect the line 14 cancellation (`[?ink]`).
-- **Catalogue correction:** Maintainers should update generated `catalogue.json` entry **2910** (currently marked "not deciphered") to point to Fachard VI (2011), doc. 276, pp. 505–507, and record this full 17-line collation.
+- **Catalogue correction:** done in review round 21 (21 Dec 2026): entry **2910** points to Fachard VI (2011), doc. 276, pp. 505–507, and to this 17-line collation.
 

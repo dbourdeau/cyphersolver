@@ -16,7 +16,7 @@
         "location": [
           "printed edition"
         ],
-        "source": "Prior decipherment by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md, committed 13 Dec 2026); Didier Müller also lists three earlier Mimi ads (26 Apr, 3 and 6 May 1893) under the same -9 key."
+        "source": "Prior decipherments by Reinhard (aureleindicia/figaro-cryptogrammes, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md, committed 13 Dec 2026); Didier Müller also lists three earlier Mimi ads (26 Apr, 3 and 6 May 1893) under the same -9 key."
       },
       "length": {
         "tokens": 32,
@@ -55,9 +55,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "None. Listed as unresolved on Didier Müller's index, vetted open in catalogue #7216, and absent from Dani-Navarr0/Ciphers and aureleindicia/figaro-cryptogrammes.",
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard, aureleindicia/figaro-cryptogrammes, dechiffrements/preuves/prioreprise-20261129/lectures-p2-suite.tsv line 9 (29 Nov 2026, Caesar +9, with reservations); Daniel Navarro Leiva, Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (committed 13 Dec 2026).",
       "used": false
     },
     "inputs": [
@@ -96,13 +96,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2959, AI agent review): crop hash matched, replay (32 of 32 units) and control (z 4.85, 0 exceedances) reproduced. Reinhard's reading of 29 Nov 2026 credited, the prior-solution field and the shift direction corrected, pl. lev. left open.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "Exhaustive 26-shift Caesar sweep on the 32-letter ciphertext uniquely recovers shift +9 (encrypt -9, decrypt +9 mod 26), yielding telegraphic abbreviated French (te prep lg letp mard a pl lev tad jr e nuit).",
+    "method_basis": "Read before by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (13 Dec 2026) with the same key; the transcription and replay here agree. Exhaustive 26-shift Caesar sweep on the 32-letter ciphertext uniquely recovers shift +9 (encrypt -9, decrypt +9 mod 26), yielding telegraphic abbreviated French (te prep lg letp mard a pl lev tad jr e nuit).",
     "contribution": [
       "transcription"
     ],
@@ -116,6 +122,12 @@
         "who": "bourdeau",
         "role": "new cipher",
         "note": "Catalogued #7216 in cyphersolver."
+      },
+      {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "date": "2026-11-29",
+        "note": "Read the notice with reservations (Caesar +9) in figaro-cryptogrammes (dechiffrements/preuves/prioreprise-20261129/lectures-p2-suite.tsv, line 9)."
       },
       {
         "who": "daniel-navarro-leiva",
@@ -137,12 +149,13 @@
     "texts": [
       {
         "doc": "7216",
+        "reading_review": {"grade": "B", "by": "PR review of #2959 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Abbreviated: 9 of 13 words are expansions; the sense is clear except pl. lev., which stays open."},
         "language": "fr",
         "state": "read in part",
         "summary": "Mimi: preparing a long letter for Tuesday; adore you day and night.",
-        "read_share": 0.307692,
+        "read_share": 0.230769,
         "cipher_words": 13,
-        "holes": 9,
+        "holes": 10,
         "transcription": [
           "transcription.txt"
         ],
@@ -154,10 +167,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.3077,
+    "fraction_read": 0.2308,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay: 4/13 words exact (30.8%), 9 marked telegraphic abbreviations.",
+    "fraction_read_source": "3 of 13 words are whole and sure (te, a, nuit); 8 are clipped with supplied letters and 2 (pl, lev) are left open. The replay also counts pl and lev as key output.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
@@ -166,7 +179,7 @@
     },
     "gaps": [
       {
-        "item": "9 telegraphic French abbreviations (prep, lg, letp, mard, pl, lev, tad, jr, e)",
+        "item": "Clipped words (prep, lg, let, p, mard, tad, jr, e) and the open pl lev",
         "blocker": "open-codes",
         "detail": "Standard 19th-century Le Figaro per-word cost-saving consonant abbreviations; all 32 cipher letters decode cleanly under Caesar +9."
       }

@@ -9,7 +9,7 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `viscysiq vld hncqch jlbqhd oclgf vhqgh luqh`
 - **Mechanical decode**: `pourquoi pas ecrire faties grand peine amie`
-- **Reading**: Pourquoi pas écrire ? Faites grand peine, amie.
+- **Reading**: Pourquoi pas écrire ? [Faites] grand peine, amie.
 - **Translation**: Why not write? You cause great sorrow, my friend.
 
 ## Paleographical & Cryptanalytic Notes

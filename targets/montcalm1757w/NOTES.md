@@ -1,6 +1,6 @@
 # Montcalm’s War code (“code W”) and the cipher texts of 4 November 1757
 
-Status: read (written up: docs/montcalm1757w.html; the page still says "read in part" and needs re-review against the record check of 18 December 2026 below)
+Status: read (record check of 18 December 2026 below, accepted by the maintainers on 21 December 2026, PR #3010; written up: docs/montcalm1757w.html)
 
 Class: read (read from existing decipherment; the partial key index is drawn from the same adjacent plaintext). Both declared units meet the read bar: 640 of 648 words, 427/431 and 213/217, every hole blocked from outside (record check of 18 December 2026). The key stays partial. The partial key is rebuilt from the period interlinear decipherment, and the French prose is that decipherment, transcribed and normalized. This is a source-and-key contribution, not an independent solution.
 

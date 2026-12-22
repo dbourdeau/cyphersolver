@@ -225,7 +225,7 @@
     "key matching",
     "manual reconstruction"
    ],
-   "what": "First deterministic sign-by-sign replay of f. 392 combining Cremona Albertoni 97 f. 101v (cremona_key_f101v.md) with key_full_v1.json in kuba_f392_2112/ (c392_v2.txt, key_cremona_1464.tsv, decode.py, decryption.txt, reading_partial.md, translation_partial_en.md; c392.txt untouched). Visual check at 2x-3x zoom on Gallica view 393 applied 8 corrections (392.04 #1 h->y, 392.05 #10 Lt->t, 392.05 #18 Lt?->E, 392.06 #8 to?->đ, 392.07 #5 to->đ, and independently confirmed Dudout plate 2511 at 392.07 #10 δ^u, 392.09 #14 δ^u, 392.10 #14 L^?). Resolved two Cremona/1464 conflicts on f. 392 itself (ar = en, δ = id) and updated L^a to la Maesta sua (15x in c283 vs 14 maestasua in t281_full). Yields 1 coherent sentence (392.11: 'che io a la S.V. sono esposte cioe poco vostri amici'), 3 mostly clear clauses (392.06, 392.07, 392.13), and 4 partial clauses; ~15 unattested signs and lumped kv1 shapes (p, q, o~, o-, pz, δ~) still block full sentence reading. Class stays 'not read'.",
+   "what": "First deterministic sign-by-sign replay of f. 392 combining Cremona Albertoni 97 f. 101v (cremona_key_f101v.md) with key_full_v1.json in kuba_f392_2112/ (c392_v2.txt, key_cremona_1464.tsv, decode.py, decryption.txt, reading_partial.md, translation_partial_en.md; c392.txt untouched). Visual check at 2x-3x zoom on Gallica view 393 applied 8 corrections (392.04 #1 h->y, 392.05 #10 Lt->t, 392.05 #18 Lt?->E, 392.06 #8 to?->đ, 392.07 #5 to->đ, and independently confirmed Dudout plate 2511 at 392.07 #10 δ^u, 392.09 #14 δ^u, 392.10 #14 L^?). Resolved two Cremona/1464 conflicts on f. 392 itself (ar = en, δ = id) and updated L^a to la Maesta sua (15x in the full letter, c_full_aligned.txt, vs 14 maestasua in t281_full). Yields no full sentence, 3 mostly clear clauses (392.06, 392.07, 392.13) and 5 partial clauses (392.11 among them: the key gives 'es t os at e', not 'esposte'); ~15 unattested signs and lumped kv1 shapes (p, q, o~, o-, pz, δ~) still block full sentence reading. Class stays 'not read'.",
    "result": "partial"
   },
   {
@@ -235,6 +235,12 @@
     "other"
    ],
    "what": "Found Emilia Di Maio's online regesto (summary, not decipherment) of BnF italien 1590, f. 392 at cdlstoria.unina.it (Dispacci Sforzeschi da Napoli, Regesti: Inventario 1590; marked 'Da pubblicare in Dispacci Sforzeschi, VI') after completing the independent decode, plus f. 393r place-date 'apud castrum amonis' (Vasto Aimone, Abruzzo, 8 Sept 1464). Independent match on Duke of Amalfi, Castel Sant'Angelo, restitution, election of the pope, and King Ferrante; zero words supplied from the regesto.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2993, AI agent review): decode.py rerun, 377 of 398 tokens mapped; c392_v2.txt differs from c392.txt in the 8 listed places; the Di Maio summary read on the unina.it page; 392.11 corrected from sentence to partial clause; the counts 15 and 12 are of the full letter. Class not changed.",
    "result": "worked"
   }
  ],
@@ -275,7 +281,7 @@
     "note": "f. 392, the places where c392.txt and the contributor's own transcription differ and the shape decides a word: a diagnostic, not a sample. Corrected = delta-tilde -> delta-u at 392.07 #10 and 392.09 #14, proposed in dudout/c392-planche-2511.patch, not applied; unresolved = 392.10 #14 ('none / other shape', no remark; the 'L with a caret' description is the model's). The hashed rule numbers places on the contributor's own transcription; on line 13 the c392 places are #21 (T3 hr) and #19 (control qa). Rule and answers in one commit. Model roles not stated by the contributor; recorded from the files: the PR is signed 'Brice Dudout (with Claude)', so all five roles are listed, the conservative reading. No image."
    }
   ],
-  "notes": "Status in progress. f. 392 decoded, not read (1 coherent sentence at 392.11, 3 mostly clear clauses, 4 partial clauses; kuba_f392_2112/). Key partial: Cremona Albertoni 97 f. 101v combined with key_full_v1.json resolves ar=en, δ=id, and L^a=la Maesta sua, but ~15 rare signs and lumped labels (p, q, o~, o-, pz, δ~) remain. Open: high-res DECODE R9981 (Albertoni 97 f. 101v) / R5329-R5344 (login), Cerioni 1970 (print), and full re-transcription splitting lumped shapes. Emilia Di Maio's regesto (cdlstoria.unina.it; Dispacci VI unpublished) found 21 Dec 2026 after decoding.",
+  "notes": "Status in progress. f. 392 decoded, not read (no full sentence, 3 mostly clear clauses, 5 partial clauses; kuba_f392_2112/). Key partial: Cremona Albertoni 97 f. 101v combined with key_full_v1.json resolves ar=en, δ=id, and L^a=la Maesta sua, but ~15 rare signs and lumped labels (p, q, o~, o-, pz, δ~) remain. Open: high-res DECODE R9981 (Albertoni 97 f. 101v) / R5329-R5344 (login), Cerioni 1970 (print), and full re-transcription splitting lumped shapes. Emilia Di Maio's regesto (cdlstoria.unina.it; Dispacci VI unpublished) found 21 Dec 2026 after decoding.",
   "credits": [
    {
     "who": "arya",
@@ -299,14 +305,20 @@
    {
     "doc": "bnf-ital1590-f392",
     "label": "f. 392, 8 Sept 1464: sign transcription and fragmentary decode with the key rebuilt from the 16 July letter",
-    "transcription": "c392.txt",
+    "transcription": [
+     "c392.txt",
+     "kuba_f392_2112/c392_v2.txt"
+    ],
     "decryption": [
      "decode392_keytop.txt",
-     "decode392_refined.txt"
+     "decode392_refined.txt",
+     "kuba_f392_2112/decryption.txt"
     ],
+    "reading": "kuba_f392_2112/reading_partial.md",
+    "translation": "kuba_f392_2112/translation_partial_en.md",
     "state": "decoded, not read",
     "language": "it",
-    "note": "Italian fragments only ('restitutione', 'quali hanno effecto', 'desiderio essere', 'alcuno che', 'amici'); no sentence holds."
+    "note": "Italian fragments only ('restitutione', 'quali hanno effecto', 'desiderio essere', 'alcuno che', 'amici'); no sentence holds. The kuba_f392_2112/ files (21 Dec 2026) decode c392_v2.txt with the Cremona sheet and key_full_v1.json: three mostly clear clauses, no full sentence."
    }
   ],
   "key_file": "key_full_v1.json",

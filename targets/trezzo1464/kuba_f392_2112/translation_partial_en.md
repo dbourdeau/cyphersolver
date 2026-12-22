@@ -14,7 +14,7 @@ Header: *My Lord.*
 - **392.08:** concerning which ... [...] holds [...] anyone who, although His Majesty ...
 - **392.09:** ... content ... [...] ... suffer / endure
 - **392.10:** ... [...] which in the [s/d]ecree are those
-- **392.11:** *which I have set forth to Your Lordship, namely little [friendly] / few friends of yours* (`che io a la S.V. sono esposte cioe poco vostri amici`)
+- **392.11:** that I (?) to Your Lordship am / are [...], that is, little / few (?) friends of yours (`che [i]o a la S.V. sono es t os at e cioe [p]oco vostri amici`; partial clause)
 - **392.12:** ... that for your [...] ...
 - **392.13:** [op]inion of His Majesty to be ... and that same thing
 

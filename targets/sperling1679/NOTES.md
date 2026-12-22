@@ -182,8 +182,7 @@ Files: `contributor_kvant/r31_2026-12-09/` (`key_sperling1679_v3.tsv`, `bare_onl
 ## Remaining gaps
 
 - Thirteen words with confirmed in-ink writer's slips or unresolved short words across the six letters (all verified on full-size 5432 px Riksarkivet scans by AI sessions, awaiting human-eye confirmation): `#5871` (`s{+ke}pp`, `nå{+d}`); `#5873` (`d{+y}rt`, `s{+l}ike`, `interes{+s}es`, `offic{+i}erer`, `til{+st}ånd`); `#5973` (`pres{+e}ra`, `fö{+r}`, `[?simfat]` — plain `290.222.20` in ink, cf. glossed `00194L` `190.222.9 = komma`); `#5974` (`[?mäcken]`, `{+b}etyda`, `[?däman]`). In `#5973`, these three in-ink holes leave the letter honestly at 49 of 52 cipher words (94.2%, under the 95% per-letter bar) - blocker: illegible
-- Fifteen non-numeral codes (plus literal numeral `6`) used in the six bare letters still lack a direct contemporary chancery gloss (`code_evidence_v4.tsv`: `48=ab`, `72=bå`, `102=ed`, `116=ex`, `137=gd`, `145=gr`, `178=io`, `180=ir`, `197=kö`, `225=mu`, `235=ny`, `245=of`, `247=ock`, `317=ud`, `336=gref`; down from 40 in v3 after 17 newly found glossed System 3 leaves directly attested 25 of them). Two of the remaining 15 (`145=gr` in *några* and `317=ud` in *eludera*) also decoded cleanly in the unseen blind holdout dispatch `00162L` - blocker: open-codes
-- Line-by-line scan verification across all six letters and the 17 newly discovered glossed leaves was performed by AI sessions (no human palaeographer check yet; only Williams V's two blind-copied digits `300` and `190` on `00120R` had single lay-reader checks) - blocker: not-attempted
+- Fourteen non-numeral codes (plus literal numeral `6`) used in the six bare letters still lack a direct contemporary chancery gloss (`code_evidence_v4.tsv`: `48=ab`, `102=ed`, `116=ex`, `137=gd`, `145=gr`, `178=io`, `180=ir`, `197=kö`, `225=mu`, `235=ny`, `245=of`, `247=ock`, `317=ud`, `336=gref`; down from 40 in v3 after 17 newly found glossed System 3 leaves directly attested 26 of them). Two of the remaining 14 (`145=gr` in *några* and `317=ud` in *eludera*) also decoded cleanly in the unseen blind holdout dispatch `00162L` - blocker: open-codes
 
 ## Escalation
 
@@ -191,13 +190,13 @@ Files: `contributor_kvant/r31_2026-12-09/` (`key_sperling1679_v3.tsv`, `bare_onl
 - [x] clear-pages: the clear Swedish around each passage is in his transcription; context only.
 - [x] known-keys: Lillieroot's 1694 syllabary (`lillieroot1694`) is a different table; not compared value by value.
 - [x] print: catalogue vetting of 8 Dec 2026, nothing found.
-- [x] key-rebuild: `key_sperling1679_v4.tsv` (262 codes) and `glossed_attestations_v4.tsv` (35 entries) apply all five gloss-verified value updates (`95=då`, `133=fä`, `158=hr`, `182=it`, `293=sna`), directly gloss 25 of the 40 previously unglossed v3 codes (including three of the five order-breakers `120=ff`, `209=lü`, `228=me`), and add five glossed nomenclator entries (`337–348`).
+- [x] key-rebuild: `key_sperling1679_v4.tsv` (262 codes) and `glossed_attestations_v4.tsv` (36 entries) apply all five gloss-verified value updates (`95=då`, `133=fä`, `158=hr`, `182=it`, `293=sna`), directly gloss 26 of the 40 previously unglossed v3 codes (including three of the five order-breakers `120=ff`, `209=lü`, `228=me`), and add five glossed nomenclator entries (`337–348`).
 - [x] retry: replayed with `replay/replay_malmo.py` using `key_sperling1679_v4.tsv` and `transcription_fixes_v4.tsv` (469 of 482 cipher words = 97.3%; five letters 96.3%–100.0%, `#5973` 49 of 52 = 94.2%); frozen one-shot held-out test run on `00153L` + `00161R–00162L` (`verification/RESULT_v1.json`).
 - [x] transcription: all six bare letters (1,434 tokens) compared line by line against full-resolution 5432 px Riksarkivet scans (by AI sessions; human-eye confirmation still pending).
 
 ## Transcription doubts
 
-All visual checks below were performed by AI sessions (no human palaeographer reviewed the full lines; `300` and `190` on `00120R` were also blind-copied by one lay reader in Williams V's 14 Dec 2026 check):
+The visual checks below, and the line-by-line comparison of all six letters and the 17 newly found glossed leaves with the scans, were performed by AI sessions (no human palaeographer reviewed the full lines; `300` and `190` on `00120R` were also blind-copied by one lay reader in Williams V's 14 Dec 2026 check):
 
 - `300` vs `3` (5873, 00120R L01) - read: 300 (så); checked: image, decode, lay-reader blind copy; trailing `00` plainly visible at right edge
 - `254.37` vs `254` (5873, 00120R L02) - read: 13.254.37 (bort); checked: image, decode; `.37.` plainly visible at right edge (candidate B1)
@@ -215,7 +214,7 @@ All visual checks below were performed by AI sessions (no human palaeographer re
 - `15` vs `25` (5974, 00212R L02) - read: 15 (d in "danske"); checked: image, decode, transcription; straight `1`
 - `85` vs `65` (5974, 00212R L10) - read: 85 (de, slip for 65 be in `{+b}etyda`); checked: image, decode; closed figure-8 plain in ink; a hole
 - `93` vs `95` (5974, 00213L L06) - read: 93 (dä in `[?däman]`); checked: image, decode; plain `93` in ink; stays a hole
-- `182` (5871 00108R L02, 5872 00101R L02, 5974 00212R L08) - read: 182 = it; checked: image (all three, round 31 and 21 Dec), glossed `00118L`, `00150R`, `00164R`, `00172L`; makes `s{+ke}pp` in `#5871` a confirmed slip
+- `182` (5871 00108R L02, 5872 00101R L02, 5974 00212R L08) - read: 182 = it; checked: image (all three, round 31 and 21 Dec), decode, glossed `00118L`, `00150R`, `00164R`, `00172L`; makes `s{+ke}pp` in `#5871` a confirmed slip
 - `293` (5873 00121L L03, glossed 00174R L02, 00165L L11) - read: 293 = sna; checked: image, decode; `00174R` L02 writes `300.293.281` glossed *så snart* (identical to `#5873` `293.281`), while `00165L` L11 writes `300.293.60.37` (*så sna-ar-t*, 17th-c. double-a spelling or vowel overlap), also glossed *så snart*
 
 ## Credits
@@ -242,26 +241,37 @@ Maintainer note on PR #2325 (15 Dec 2026): `profile.json` now records fraction_r
 Follow-up by Viktor Kvant (`@Precatio`, with AI sessions via Google Antigravity) across the complete 298-image Riksarkivet series `R0003391` (`00085–00298`, confirming `00096R` of 29 Oct 1678 is the earliest System 3 dispatch in the volume). All visual checks in this pass were performed by AI sessions on full-size 5432 px Riksarkivet scans (no human palaeographer check yet; `contributor_kvant/` left untouched).
 
 - **17 newly discovered contemporary chancery-glossed System 3 leaves** (`glossed_attestations_v4.tsv`, `key_sperling1679_v4.tsv`): `00096R` (29 Oct 1678), `00103R`, `00119R`, `00127R`, `00128L` (immediately opposite bare doublet `00128R` opened in round 37), `00131R`, `00132L` (glossed principal of bare doublet `00133L`), `00135R`, `00136L`, `00136R`, `00137R`, `00164R`, `00165L`, `00172L`, `00174R`, `00175L`, `00187R` (plus `00151L` and `00194L`, where `00194L` glosses `190.222.9 = komma`).
-  - **25 of the 40 previously unglossed v3 codes directly attested by contemporary chancery glosses:** `20=f` (`00165L` *Wulf*, `00096R` *Söfde*), `33=q` (`00136L` *reqvireras*, `00132L` *domestiquer*), `43=z` (`00164R` *Görtzk*), `57=am` (`00131R` *fram*), `64=ba` (4 leaves), `100=ec` (`00096R` *knechtar*), `120=ff` (`00131R` *skaffa*), `147=gu` (5 leaves), `161=hå` (`00131R` *hårt*), `166=ic` (`00136R` *icke*), `183=ju` (`00164R` *Adjutanten*), `189=kn` (`00096R` *knechtar*), `192=kt` (`00096R` *knechtar*), `193=ku` (5 leaves), `207=lt` (3 leaves), `209=lü` (`00132L`, `00128L` *Lübeck*), `220=mi` (8 leaves), `228=me` (`00132L` *medh*, `00164R` *merckia*, `00128L` *förommälte*), `238=nö` (`00132L`, `00127R`), `250=ol` (3 leaves), `263=po` (`00136R` *post*), `283=ry` (`00096R`, `00119R`), `293=sna` (`00174R` L02 `300.293.281 = så snart`; `00165L` L11 writes `300.293.60.37` = *så sna-ar-t*, 17th-c. double-a spelling or vowel overlap), `325=us` (`00164R` *Preusen*), `331=vå` (3 leaves); plus `118=fe` (5 leaves).
+  - **26 of the 40 previously unglossed v3 codes directly attested by contemporary chancery glosses:** `20=f` (`00165L` *Wulf*, `00096R` *Söfde*), `33=q` (`00136L` *reqvireras*, `00132L` *domestiquer*), `43=z` (`00164R` *Görtzk*), `57=am` (`00131R` *fram*), `64=ba` (4 leaves), `72=bå` (`00131R` L02 `262.45.136.72.85` = *pläga både*; added in the review of PR #3011), `100=ec` (`00096R` *knechtar*), `120=ff` (`00131R` *skaffa*), `147=gu` (5 leaves), `161=hå` (`00131R` *hårt*), `166=ic` (`00136R` *icke*), `183=ju` (`00164R` *Adjutanten*), `189=kn` (`00096R` *knechtar*), `192=kt` (`00096R` *knechtar*), `193=ku` (5 leaves), `207=lt` (3 leaves), `209=lü` (`00132L`, `00128L` *Lübeck*), `220=mi` (8 leaves), `228=me` (`00132L` *medh*, `00164R` *merckia*, `00128L` *förommälte*), `238=nö` (`00132L`, `00127R`), `250=ol` (3 leaves), `263=po` (`00136R` *post*), `283=ry` (`00096R`, `00119R`), `293=sna` (`00174R` L02 `300.293.281 = så snart`; `00165L` L11 writes `300.293.60.37` = *så sna-ar-t*, 17th-c. double-a spelling or vowel overlap), `325=us` (`00164R` *Preusen*), `331=vå` (3 leaves); plus `118=fe` (5 leaves).
   - **Three of the five previously unglossed order-breakers (`120=ff`, `209=lü`, `228=me`) are now confirmed directly on contemporary glossed leaves.**
   - **All four previously unapplied gloss key fixes (`key_updates_proposed_unapplied.tsv`) verified on full-size scans and applied in `key_sperling1679_v4.tsv`:** `95=då` (`00122R`, `00131R`), `133=fä` (`00111R`, `00132L`, `00136R`, `00175L`), `158=hr` (9 leaves), `182=it` (4 leaves), plus `293=sna` (`00174R`, `00165L`) and five newly glossed nomenclator entries (`337=general`, `338=öfwerste`, `339=major`, `342=lieutnant`, `348=malmö`; 262 codes total).
-  - **Only 15 non-numeral codes** (plus literal numeral `6`) used in the six bare letters remain without a direct gloss (`code_evidence_v4.tsv`): `48=ab`, `72=bå`, `102=ed`, `116=ex`, `137=gd`, `145=gr`, `178=io`, `180=ir`, `197=kö`, `225=mu`, `235=ny`, `245=of`, `247=ock`, `317=ud`, `336=gref`.
+  - **Only 14 non-numeral codes** (plus literal numeral `6`) used in the six bare letters remain without a direct gloss (`code_evidence_v4.tsv`): `48=ab`, `102=ed`, `116=ex`, `137=gd`, `145=gr`, `178=io`, `180=ir`, `197=kö`, `225=mu`, `235=ny`, `245=of`, `247=ock`, `317=ud`, `336=gref`.
 - **Line-by-line 5432 px scan verification & replay (`transcription_fixes_v4.tsv`, `replay/replay_malmo.out`):**
   - All 6 bare letters (1,434 tokens) checked line by line on full-size scans (AI sessions). Upheld Williams V's `A1–A4` and applied image-verified `B1` (`#5873 00120R L02 .37.` *bort*), `B2` (`#5891 00173L L01 220.29.39.37` *min utsände*), `B3` (`#5974 00213L L02` *om dhet då intet*), plus the glossed key fixes (`K1–K7`, marking `s{+ke}pp` and `{+b}etyda` and restoring *uthielpas* and *svårt*).
   - **Updated replay counts (`replay/replay_malmo.out`, 0 unmarked departures across all 6 letters):**
 
-| catalogue | cipher words | holes | read (v4) | strict gloss-only (all 15 unglossed = holes) |
+| catalogue | cipher words | holes | read (v4) | strict gloss-only (all 14 unglossed = holes) |
 |---|---|---|---|---|
 | 5871 | 68 | 2 (`s{+ke}pp`, `nå{+d}`) | **66 = 97.1%** (read) | 60 = 88.2% |
 | 5872 | 13 | 0 | **13 = 100.0%** (read) | 13 = 100.0% |
 | 5873 | 257 | 5 (`d{+y}rt`, `s{+l}ike`, `interes{+s}es`, `offic{+i}erer`, `til{+st}ånd`) | **252 = 98.1%** (read) | 245 = 95.3% |
 | 5891 | 11 | 0 | **11 = 100.0%** (read) | 11 = 100.0% |
 | 5973 | 52 | 3 (`pres{+e}ra`, `fö{+r}`, `[?simfat]`) | **49 = 94.2%** (read in part) | 48 = 92.3% |
-| 5974 | 81 | 3 (`[?mäcken]`, `{+b}etyda`, `[?däman]`) | **78 = 96.3%** (read) | 74 = 91.4% |
-| **all** | **482** | **13** | **469 = 97.3%** | **451 = 93.6%** |
+| 5974 | 81 | 3 (`[?mäcken]`, `{+b}etyda`, `[?däman]`) | **78 = 96.3%** (read) | 75 = 92.6% |
+| **all** | **482** | **13** | **469 = 97.3%** | **452 = 93.8%** |
 
   - Five of the six letters now read cleanly at **96.3%–100.0%** (`#5872` and `#5891` have 0 holes and 0 unglossed codes; `#5873` crosses 95% even under zero-tolerance gloss-only counting). `#5973` stays honestly **`read in part`** at **49 of 52 (94.2%)** because all three holes (`pres{+e}ra`, `fö{+r}`, and `290.222.20` `[?simfat]`, likely Sperling's slip for `190.222.9` *komma* as glossed on `00194L`) are written plainly in ink.
 - **Frozen one-shot held-out test (`verification/PROTOCOL_v1.json`, `MANIFEST_v1.sha256`, `RESULT_v1.json`):**
   - Round 37's proposed `00133L` was **excluded before freezing** after discovering it is the bare doublet of the newly found glossed leaf `00132L`.
   - Instead, two completely unseen, non-doublet bare System 3 dispatches (`00153L`, 31 Jan / 3 Feb 1679; `00161R–00162L`, 19 Feb 1679; **364 groups** total) were transcribed in a single blind pass by independent AI subagents with zero key access, frozen with `key_v4_folded.tsv` (values folded `v/w -> u`, `j -> i` to match verbatim `lang/lexicons/sv.json.gz`), pushed to `fork/sperling1679-v4` (`d7bca2d95f`), and measured once with `tools/holdout/measure.py` (`metric = lex`, `min_word = 4`, `min_groups = 2`, `controls = 200`, `seed = 20261221`, pre-registered `threshold = 0.35`, `margin = 0.20`).
-  - **Result (reported unchanged):** `coverage = 0.9698` (353/364), **`score = 0.3387`**, controls `best = 0.1433`, `mean = 0.0740`, `sd = 0.0208`, **`0 / 200` controls at or above (`p_empirical = 0.005`)**, **`z = +12.71`**, **`verdict: NOT VALIDATED`** (missed the pre-registered `0.35` bar by `0.0113` because `sv.json.gz` omits 17th-c. Swedish spellings such as *medh*, *dhem*, *dheras*, *myckit*, *dageligh*, *öfwerste*, *knecht*, *otroligit*, *färdige*, *eludera*, *ähr*). In the resulting decode of `00162L`, two of the remaining 15 unglossed codes (`145=gr` in *några* and `317=ud` in *eludera*) also independently decoded into coherent Swedish.
+  - **Result (reported unchanged):** `coverage = 0.9698` (353/364), **`score = 0.3387`**, controls `best = 0.1433`, `mean = 0.0740`, `sd = 0.0208`, **`0 / 200` controls at or above (`p_empirical = 0.005`)**, **`z = +12.71`**, **`verdict: NOT VALIDATED`** (missed the pre-registered `0.35` bar by `0.0113` because `sv.json.gz` omits 17th-c. Swedish spellings such as *medh*, *dhem*, *dheras*, *myckit*, *dageligh*, *öfwerste*, *knecht*, *otroligit*, *färdige*, *eludera*, *ähr*). In the resulting decode of `00162L`, two of the remaining 14 unglossed codes (`145=gr` in *några* and `317=ud` in *eludera*) also independently decoded into coherent Swedish.
+
+## 21 Dec 2026: review of PR #3011
+
+The reviewer (AI agent, for the maintainers; not a person) reran the replay (469 of 482 cipher words, 97.3%) and opened five of
+the full-size scans (`00120R`, `00131R`, `00164R`, `00174R`, `00208L`): every gloss and figure sampled is as given above. On
+`00131R` L02 the groups `262.45.136.72.85` stand under *pläga både*, so `72 = bå` is directly glossed too: 26 of the 40 codes
+are now attested and 14 remain without a gloss. In the strict gloss-only count this moves one word, *både* in 5974 (74 -> 75);
+5873 (245 of 257) is unchanged. No key value and no reading changes, and the frozen files in `verification/` are untouched.
+
+Still needed before the letters can be written up: the six corrected readings as files, one per letter, each with an English
+translation, listed in `outcome.texts` in `profile.json`. They exist now only as the fixes the replay script applies.

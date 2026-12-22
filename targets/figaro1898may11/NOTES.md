@@ -4,13 +4,13 @@ Status: read in part (4/13 words = 30.8% exact in replay; 9 marked telegraphic a
 
 ## Overview
 - **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1898/18980511.jpg` (`SHA-256: 7c70e56844ecb02f5a47ef2fb20d7d9f68250d8b07bb7d48a740cc20d85c0ee9`, linked in `sources.tsv`; not redistributed).
-- **Prior art**: Prior reading published in `Dani-Navarr0/Ciphers` (`first_break: false`, `read from existing decipherment`).
+- **Prior art**: Read before by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 293) and by Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`) (`first_break: false`, `read from existing decipherment`).
 
 ## Transcription doubts
 - none: all 30 printed letters are clear on the Gallica crop; bracketed letters in `reading.md` are editorial expansions of telegraphic French abbreviations.
 
 ## Remaining gaps
-- `9 abbreviated telegraphic French words` — abbreviated stems expanded in brackets in `reading.md` (blocker: open-codes).
+- `9 abbreviated telegraphic French words` — abbreviated stems expanded in brackets in `reading.md` (blocker: open-codes). The closing `T. a. l.` is also open.
 
 ## Escalation
 - [x] siblings: Checked Didier Müller index and catalogue; standalone Caesar notice grouped in this 4-notice standalone batch.

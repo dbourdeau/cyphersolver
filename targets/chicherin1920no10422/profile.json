@@ -127,7 +127,7 @@
     "class": "not read",
     "key": "partial",
     "method": "read with known key",
-    "method_basis": "Ciphertext-only. Annealing over column orders and over the placement of reception losses, at the cell count given by the indicator, scored by a Russian four-gram model in the Polish copies' Latin transliteration. The model was trained only on the text layer of Dokumenty vneshnei politiki SSSR vol. III (pages 1-599; pages 600 and later held out for test plants) and the frozen Russian Wikipedia sample of targets/stomoniakov1921, blurred for 13% Morse noise (recovery/build_lm.py, lm_noisy.bin sha256 0b4e87f7d8ecc512). No plaintext of this message entered the search. The order is the family-12 order recovered from dispatch 360 (targets/chicherin1920no360).",
+    "method_basis": "Known key: the family-12 column order recovered from dispatch 360 (targets/chicherin1920no360), applied unchanged. Annealing only over the placement of reception losses, at the cell count given by the indicator, scored by a Russian four-gram model in the Polish copies' Latin transliteration. The model was trained only on the text layer of Dokumenty vneshnei politiki SSSR vol. III (pages 1-599; pages 600 and later held out for test plants) and the frozen Russian Wikipedia sample of targets/stomoniakov1921, blurred for 13% Morse noise (recovery/build_lm.py, lm_noisy.bin sha256 0b4e87f7d8ecc512). No plaintext of this message entered the search.",
     "key_file": [
       "key.json"
     ],

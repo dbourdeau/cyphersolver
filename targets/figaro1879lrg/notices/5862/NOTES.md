@@ -3,7 +3,7 @@
 ## Overview
 Printed personal notice under rubric `L. R. G.` in *Le Figaro* (1879-09-25). The cipher replaces the ten highest-frequency French letters (`a, e, i, l, n, o, r, s, t, u`) with digits `0–9` while leaving all other consonants in plaintext:
 - Digits: `0=l, 1=t, 2=i, 3=s, 4=a, 5=n, 6=e, 7=r, 8=o, 9=u`.
-- Ciphertext (77 signs, 17 distinct): `176325992616p4376c9061176d6p92306h921176mb06193823m404d6v423b2656c72347c4ch85`
+- Ciphertext (77 signs, 17 distinct): `176325992616p4376c9061176d6p92306b921176mb06193823m404d6v423b2656c72347c4ch85`
 - Reading: Très inquiète, pas reçu lettre depuis le huit, tremble tu sois malade, vais bien, écris Arcachon.
 
 ## Prior art

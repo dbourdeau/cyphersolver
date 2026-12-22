@@ -2,6 +2,8 @@
 
 These are comparisons only. Please leave the unresolved passages open. The table records what the published key yields before any expansion or correction. See [Reinhard’s transcriptions](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/transcriptions.tsv) and [table definitions](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/verifier.py). Braces enclose material outside the cipher. The sign row preserves the segmentation used for the key.
 
+Eleven further notices have a folder each here: 7231, 7232, 7233, 7235, 7242, 7248, 7252, 7253, 7254, 7255 and 7257.
+
 ## 7229 · 18840108-I
 
 [7229](https://cyphersolver.com/solve/7229.html) · [18840108-I](https://www.apprendre-en-ligne.net/crypto/Figaro/1884/18840108-I.jpg) · [Gallica](https://gallica.bnf.fr/ark:/12148/cb34355551z/date18840108) · [Reinhard](https://github.com/aureleindicia/figaro-cryptogrammes/blob/06406c39cfd0134eeebd78b38658706cadb890f5/dechiffrements/CATALOGUE.md#L116) · [Navarro Leiva](https://github.com/Dani-Navarr0/Ciphers/blob/7db9e9ec16bdc30110f2cb9e1fcc2b0c4000c996/Solved/Le%20Figaro/1881-1887%20one%20writer/Mardi%208.1.1884%20-%2018840108-I.md)

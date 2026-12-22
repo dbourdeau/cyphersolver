@@ -144,7 +144,7 @@ The "repo measure" is `research/reading_audit/v10_relabel.py` `share()` on the `
 Lee's clear text. The cipher-only share counts every word with a supplied or dropped letter as a hole, as the README
 asks for supplied letters. If words whose sense is not in doubt (a wrong letter of Lee's in an otherwise certain
 word) were counted as read, the cipher-only shares would be 0.995 (2 Feb) and 0.980 (6 Feb), counting as holes only
-words guessed or unread; over all three letters that is `fraction_coherent` (0.987) in the profile. We mark the two letters "read in part" because the bar as written counts
+words guessed or unread; over all three letters that is `fraction_coherent` in the profile (0.987; 0.985 since "game" in 2 Feb counts as doubtful, 20 Dec 2026). We mark the two letters "read in part" because the bar as written counts
 supplied letters; Andrew Beling, reviewing on 11 Nov 2026, kept that label.
 
 The readings mark, passage by passage, what the clerk read (italics), what he did not (bold italics, † failed,
@@ -202,7 +202,8 @@ These numerals were read with the clerk's pencil in view on the page, so neither
 
 Counted from the alignment of the mechanical text with the reading, outside the passages given only as proposals:
 59 letters supplied and 2 dropped in 6 February, 53 supplied and 1 dropped in 2 February, none in 1 February (recounted on
-11 November 2026 from the "read as" lines, after the new readings of J, L and N). The
+11 November 2026 from the "read as" lines, after the new readings of J, L and N; on 21 December 2026, after the corrections of
+sections 13 and 14, 56 supplied and 2 dropped in 6 February, 41 supplied and none dropped in 2 February). The
 transcriber's earlier count for 6 February, "at least 47", was made over letters that align one to one and left out
 the omissions. Wherever a numeral behind a wrong letter was looked at again at zoom it was clear on the page, so
 these are Lee's slips, not ours; but the single wrong letters in F6-15, F6-21, F6-22, F6-25, F6-30, F6-69 and F6-73

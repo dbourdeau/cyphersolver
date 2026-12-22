@@ -1,3 +1,3 @@
-# English translation of figaro1899aug02 (Catalogue #7226)
+# English of the sure words (Catalogue #7226): decoded, not read
 
-- English: *S. B. 26. Yesterday you stepped out of bed quite fresh, and forgive me, I weep for you/cherish you like a brother; know that I truly wished to die, and I am not a little like that.*
+- *S. B. 26. Yesterday [...] fresh and pardon. I [...] you [...] a [...] that I would have liked very much [...] and I [...] not [...] a [...].*

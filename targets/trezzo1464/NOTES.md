@@ -180,11 +180,12 @@ First deterministic sign-by-sign replay of f. 392 combining `cremona_key_f101v.m
 and `key_full_v1.json` (16 July 1464 sibling). No language model, no regesto input.
 - Two of the three Cremona/1464 disagreements noted on 12 Dec resolve on f. 392 itself: `ar = en` (not `ug`, confirmed in
   `-atamente` / `onestamente`, lines 1-3) and `δ = id` (not `ib`, confirmed in `desiderio`, line 6). `L^a` updates from
-  1460 `la Ex.tia sua` to `la Maesta sua` (15 tokens in `c283` vs 14 `maestasua` in `t281_full.txt`); `L^u` = `la S.V.`
+  1460 `la Ex.tia sua` to `la Maesta sua` (15 tokens in `c_full_aligned.txt`, the full letter, vs 14 `maestasua` in `t281_full.txt`); `L^u` = `la S.V.`
   (12 vs 12); `Lu` = `perche` (13 vs 15).
 - Tentative assignments flagged in `key_cremona_1464.tsv`: `4f = uc` (`392.01 d[uc]a`), `p- = r` (`392.11 vost[r]i`).
-- **Outcome (honest):** 1 coherent sentence (`392.11`: `che io a la S.V. sono esposte cioe poco vostri amici`), 3 mostly
-  clear clauses (`392.06`, `392.07`, `392.13`), and 4 partial clauses (`392.04`, `392.05`, `392.08`, `392.10`). High
+- **Outcome:** no full sentence; 3 mostly clear clauses (`392.06`, `392.07`, `392.13`) and 5 partial clauses (`392.04`, `392.05`,
+  `392.08`, `392.10`, `392.11`). `392.11` was first given as a sentence, `che io a la S.V. sono esposte cioe poco vostri amici`; the key gives
+  `es t os at e`, not *esposte*, and *io*, *poco* and *vostri* need a letter chosen or supplied (review of PR #2993, 21 Dec 2026). High
   table coverage (377/398 tokens mapped) reflects lumped `kv1` shapes (`p`, `q`, `o~`, `o-`, `pz`), not 95% prose read;
   `outcome.class` **stays `"not read"`**.
 

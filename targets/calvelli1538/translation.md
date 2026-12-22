@@ -1,6 +1,6 @@
 # English Translation — ASF Mediceo del Principato 335, c. 570r (Catalogue 2336)
 
-*Translation of the decoded cipher passages only (16th-century Tuscan Italian; `[...]` marks unmapped tokens).*
+*Provisional: a translation of key output, not of an established reading. Decoded cipher passages only (16th-century Tuscan Italian; `[...]` marks unmapped tokens).*
 
 - **L1–L2:** `[...] to see [...] malice [...] {depart} {Friday} [...] at nine o'clock at night`
 - **L3:** `[...] stationed/arranged with Captain Sornelio [Cornelio] of Camerino`

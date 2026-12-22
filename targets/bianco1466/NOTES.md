@@ -113,19 +113,23 @@ Re-inspected 2x-3x zoomed crops from full-resolution Gallica IIIF scans of `btv1
 - Reuse terms: Bibliothèque nationale de France / Gallica public-domain heritage scans (non-commercial research and educational reuse;
   no large scans committed to this repository).
 
-Nine evidence-backed key updates added in `verification/v4/key_v4.tsv` (building on `verification/v3/key_v3.tsv`, replayed
+Nine key updates (three of them resting on one place, provisional) added in `verification/v4/key_v4.tsv` (building on `verification/v3/key_v3.tsv`, replayed
 deterministically by `verification/v4/decode_v4.py` -> `decryption_f348_v4.txt`):
 1. `n {dot-dash}` = `l` (all 16 fuzzy tail matches resolved).
 2. `r 4` = `in` (3/3: `intervenga`, `sinistra`, `principe`).
 3. `a' 4` = `as` (replaces `ap`: `cosa sinistra`, `casa sua` x2, `passa`, `astar`; +0.0078 on frozen `lex_italian.txt`).
 4. `t' 4` = `un` (replaces `uq`: `una difficulta`, `uno trato` x2).
 5. `c' t` = `im` (replaces `il`: `imediate`, `matrimonio`; consistent with `key_B.tsv` noting `c" t?|c' t` for `im`; +0.0098).
-6. `e_` = `et` (`R04_3` `getare`, `V06_1` `aptar etanto`; +0.0038; note `V06_1` visually shows `e^_` with both bars).
+6. `e_` = `et` (`R04_3` `getare`, `V06_1` `aptar etanto`; +0.0038; note `V06_1` visually shows `e^_` with both bars, which leaves
+   `e_` itself in one place, `R04_3`: **provisional**).
 7. `c~` = `od` (`tutode`, `inlo`, `essoduca`, `daegsoda`; +0.0090).
-8. `x' t` = `od` (`R01_2` `iodubito`; +0.0039).
-9. `e t {div}` = `ll` (`V01_2` `quella`).
+8. `x' t` = `od` (`R01_2` `iodubito`; +0.0039). **One place, provisional.**
+9. `e t {div}` = `ll` (`V01_2` `quella`). **One place, provisional.**
 
-### Measured progress (strictly non-overfitting checks)
+### Measured on the same letter the values were fitted to (not an independent test)
+The v4 values were chosen from this letter's own words and measured on this letter: the rise shows a better fit, not an independent
+confirmation (review of PR #2992, 21 Dec 2026). Strict share, with corrected words as holes: 116 of 247 words, 47.0%.
+
 | Version | Fixed frozen `lex_italian.txt` cov. | Unparsed holes | Fuzzy matches | `_check_reading.py` clean_share (hole_rate) |
 |---|---|---|---|---|
 | `key_settled` (frozen, 12 Dec) | 0.2141 | 26 | 36 | 0.429 (0.162) |

@@ -55,7 +55,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "Prior reading in Dani-Navarr0/Ciphers.",
+      "where": "Reinhard, aureleindicia/figaro-cryptogrammes, dechiffrements/CATALOGUE.md line 293; Daniel Navarro Leiva, Dani-Navarr0/Ciphers.",
       "used": true
     },
     "inputs": [
@@ -95,6 +95,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2957, AI agent review): crop hash matched, transcription compared with the crop (no difference), replay (4 of 13 words, 30 of 30 units) and control (z 4.81, 0 exceedances) reproduced.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -141,6 +147,7 @@
     "texts": [
       {
         "doc": "6137",
+        "reading_review": {"grade": "B", "by": "PR review of #2957 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Heavily abbreviated; 9 of 13 words are expansions; the closing T. a. l. is open."},
         "language": "fr",
         "state": "read in part",
         "summary": "MA. Le Figaro does not stop me from saying that I long to rejoice in your arms. T.a.l.",

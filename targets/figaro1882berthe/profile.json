@@ -108,7 +108,7 @@
     "prior_solution": {
       "exists": "online",
       "found": "before attempt",
-      "where": "Pointer via issue #2435 to Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md); key recovered independently from ciphertext across #8296, #8297, and #8300 via simulated annealing.",
+      "where": "Pointer via issue #2435 to Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 7 Dec 2026); key recovered independently from ciphertext across #8296, #8297, and #8300 via simulated annealing.",
       "used": false
     },
     "inputs": [
@@ -148,6 +148,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Review round 21 (PR #2969, AI agent review): crop hashes matched, replay reproduced (32 of 34 words, 151 of 153 units), repository root corrected in the three control.py files and rerun (z 6.21, 4.62, 6.85; 0 exceedances). Lance Skarada's independent confirmation (issue #2949) credited.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -190,6 +196,12 @@
         "note": "Pointed out prior references in issue #2435."
       },
       {
+        "who": "lskarada",
+        "role": "verification",
+        "date": "2026-12-21",
+        "note": "Issue #2949: recovered the same key and readings of the three notices independently, with Antigravity (Gemini), and noted that the last word of #8296 is printed luqh."
+      },
+      {
         "who": "agp1p7",
         "role": "transcription",
         "date": "2026-12-21",
@@ -199,6 +211,7 @@
     "texts": [
       {
         "doc": "8296",
+        "reading_review": {"grade": "B", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Sense is clear; one marked hole in 7 words."},
         "language": "fr",
         "state": "read",
         "summary": "Why not write? You cause great sorrow, my friend.",
@@ -213,6 +226,7 @@
       },
       {
         "doc": "8297",
+        "reading_review": {"grade": "A", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Reads as connected French; 11 of 11 words."},
         "language": "fr",
         "state": "read",
         "summary": "Love me a little, I love you and desire so much to kiss you.",
@@ -227,6 +241,7 @@
       },
       {
         "doc": "8300",
+        "reading_review": {"grade": "A", "by": "PR review of #2969 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Reads as connected French; one marked hole in 16 words."},
         "language": "fr",
         "state": "read",
         "summary": "Sad at such a cold farewell, I love you all the same, desire you madly, kiss you everywhere, my darling Berthe.",
@@ -248,6 +263,18 @@
     "fraction_read_unit": "words",
     "fraction_read_source": "Replay across 3 notices: 32/34 words exact (94.1%), 2 marked single-letter slips (at most 1 hole per notice under the Figaro short-text rule).",
     "first_break": false,
+  "gaps": [
+   {
+    "item": "#8296 faties, read [faites]",
+    "blocker": "too-short",
+    "detail": "Uncertain among faites, fait très and fatigué; one word in a seven-word notice."
+   },
+   {
+    "item": "#8300 follemen, read [follement]",
+    "blocker": "too-short",
+    "detail": "The last letter is not printed."
+   }
+  ],
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",

@@ -129,8 +129,14 @@
    "technique": [
     "manual reconstruction"
    ],
-   "what": "Built verification/v4/key_v4.tsv with 9 evidence-backed multi-occurrence updates: fixed frozen lex_italian.txt coverage 0.2141 -> 0.2772 -> 0.3198; unparsed holes 26 -> 23 -> 13; fuzzy matches 36 -> 21 -> 0; _check_reading.py unspaced clean_share 0.429 -> 0.607 -> 0.724 (hole_rate 0.068). Strict frozen-key share remains under 80%.",
+   "what": "Built verification/v4/key_v4.tsv with 9 updates chosen from this letter (x' t, e t {div} and e_ rest on one place each: provisional), measured on the same letter, so a better fit and not an independent test: fixed frozen lex_italian.txt coverage 0.2141 -> 0.2772 -> 0.3198; unparsed holes 26 -> 23 -> 13; fuzzy matches 36 -> 21 -> 0; _check_reading.py unspaced clean_share 0.429 -> 0.607 -> 0.724 (hole_rate 0.068). Strict frozen-key share remains under 80%.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Review round 21 (PR #2992, AI agent review): decode_v4.py reruns to the committed files; coverage 0.2141, 0.2772 and 0.3198 and holes 26, 23 and 13 reproduced with the frozen measure.py; the heading 'non-overfitting' replaced and one-place values marked provisional. Class not changed.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -148,7 +154,7 @@
    "key confirms",
    "historical consistency"
   ],
-  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). v4 update (21 Dec 2026) raises fixed frozen lex_italian.txt coverage to 0.3198 (13 unparsed holes, 0 fuzzy matches) and unspaced _check_reading.py clean_share to 0.724 (hole_rate 0.068). Still classified 'not read' honestly because strict frozen-key share is under 80% and v3/v4 corrections await a higher-resolution image of Cremona ms. Albertoni 97 f. 150v.",
+  "notes": "Frozen test passed (0.214 vs shuffled max 0.117, pass mark 0.20). v4 update (21 Dec 2026) raises fixed frozen lex_italian.txt coverage to 0.3198, measured on the letter its values were fitted to (not an independent test) (13 unparsed holes, 0 fuzzy matches) and unspaced _check_reading.py clean_share to 0.724 (hole_rate 0.068). Still classified 'not read' honestly because strict frozen-key share is under 80% and v3/v4 corrections await a higher-resolution image of Cremona ms. Albertoni 97 f. 150v.",
   "gaps": [
    {
     "item": "13 unparsed sign occurrences remaining in key_v4 (c', 5, e, 2, {div} 2, x^, 1, m~/ 1, n, 1, a^' 1)",

@@ -1,6 +1,6 @@
 # Antonio Ronquillo to Diego de Saavedra Fajardo, Rome, 15 November 1645 (Catalogue #6184)
 
-Status: read in part (115 of 123 whole cipher words = 93.5%, externally witnessed values only; 247 of 258 cipher tokens = 95.7% mechanically mapped; 0 unmarked, 0 unread, 0 marked).
+Status: read in part, open avenues (115 of 123 whole cipher words = 93.5%, externally witnessed values only; 247 of 258 cipher tokens = 95.7% mechanically mapped; 0 unmarked, 0 unread, 0 marked).
 
 The scans are linked. Republication rights were not verified (Archivo Historico de la Nobleza / PARES 3964726, ff. 006-014, 029-039, 043-045, 195-204 (33 frames); images are not redistributed here).
 
@@ -50,14 +50,16 @@ Checked 21 Dec 2026 across `catalogue.json`, `results.json`, `targets/*`, 62 ope
 - `ec?` -> `ec` (`f202l L08`) - read: `ec` (`le`); checked: image, decode; 16x zoom confirms clean `ec` at right margin after `250` (`Rey`).
 - `8? 168?` -> `8 168` (`f202l L12`) - read: `8 168` (`d`, `Frances`); checked: image, decode; 16x zoom confirms foreground `8` and `168`.
 
-- `21? 24? 16` -> `21 24 16` (`f201r L09`) - read: `oyr`; checked: image (`f200r` `-191r-` optical filter), witness (`f030r`/`f032r` `24 = y`).
+- `21? 24? 16` -> `21 24 16` (`f201r L09`) - read: `oyr`; checked: image (`f200r` `-191r-` optical filter), decode, witness (`f030r`/`f032r` `24 = y`).
 
 ## Remaining gaps
 
 - Unwitnessed nomenclator code `109` and glyph `7` on `f201r L11` (16x comparison across `f030r L10` `de husar`, `f009r L19` `mucho huuiere`, `f032r L02` `hubieren`, and `f033r L07` `El hauer` shows Ronquillo uses `7 = h`, not `z`; kept out of `key.tsv` for `f201r L11`) - blocker: workable.
 - Bleed-through-obscured tokens (`?`) on `f201r L09-L11` and `f202l L07-L09, L12-L13` - blocker: illegible; heavy verso ink bleed-through overlaps foreground strokes on the PARES scans.
 
-- Word-count hole note (`CONTRIBUTING.md`): the multi-group bleed-through holes (`de los [...] Franceses`, `temo a de [...] lo comenzado`) each correspond to an estimated 1 Spanish word from syllable length and syntax; note that in-word brackets (`ha[...]e`) are counted as single-word holes in `profile.json` and may split tokens inside `_check_reading.py`.
+## Open avenues
+
+- Code `109` and the glyph `7` on `f201r L11` (*no me ha[7]e [109] ninguno*): another glossed 1645 letter in K1 (`FRIAS,C.28,D.1` or `OSUNA,CT.2`) may attest them. A guess to test, not a finding (review of PR #2981): *No me hace cuidado ninguno*. The nomenclator is alphabetical, and *cuidado* would fall between `100` *Conde* and `135` *despacho*. It needs a witness, and `7` is witnessed as `h`, not `z`, in this hand.
 
 ## Escalation
 
@@ -76,6 +78,7 @@ Checked 21 Dec 2026 across `catalogue.json`, `results.json`, `targets/*`, 62 ope
   - `4` baseline entries refined/disambiguated by `FRIAS,C.28,D.1` witnesses (`8`: `r->d`, `t`: `s->i`, `294`: `tambien->tan bien`, `m`: `u/y->u` primary with `POLYPHONY={"m":["u","y"]}`).
   - `42` brand-new entries not in `albornoz1648/key_K1.tsv`, `albornoz1646/key.tsv`, or `witness_table_osuna_ct2.tsv` (including Stage 11-13 `300‡ = toda`, `buc = ocasion`, `238 = qual`, `24 = y`, `239 = qualquier`), all `42/42` directly backed by contemporary witness rows in `witness_table_frias28.tsv` (`0` missing).
 - **Word-share denominator reconciliation:** Counting whole cipher words inside `⟦...⟧` yields **115 / 123 = 93.5%** (`115` read whole words + `8` holes: `7` standalone holes + `1` in-word hole `ha[...]e`). `replay.json` reports `117` counted words (`100.0%` with declared polyphony: `113` exact + `4` polyphony `m=y`) and `7` open/no-value words because `_replay.py` splits `ha[...]e` around its internal bracket into the two read fragments `ha` and `e` (`115 + 2 = 117`), leaving the `7` standalone holes in `no-value`.
+- **Word-count hole note (`CONTRIBUTING.md`):** the multi-group bleed-through holes (`de los [...] Franceses`, `temo a de [...] lo comenzado`) each correspond to an estimated 1 Spanish word from syllable length and syntax; in-word brackets (`ha[...]e`) are counted as single-word holes in `profile.json` and may split tokens inside `_check_reading.py`.
 - **Lead-finder credit check (`CONTRIBUTING.md` / issue `#969`):** `#6184` was isolated and vetted on `2026-12-08` by `dbourdeau with Codex` (`research/sweep_2026-12-08_scans1000_frias_mpr02`); the volume-level umbrella `#843` (`FRIAS,C.28,D.1`) was swept on `28 Oct 2026` by Brice Dudout (only images 1-32 viewed). No external `new cipher` credit is required for `#6184` (`dudout` is credited for K1 and noted above for the `#843` umbrella sweep).
 
 ## Verification

@@ -1,5 +1,7 @@
 # Anthony Morris to James Monroe, Cadiz/Madrid 1813-15: the State Department code with its blocks reversed
 
+Status: read in part (20 Dec 2026: 5,094 of 5,179 cipher words, 98.4%, across the coded copies; 4,899 of 5,180, 94.6%, on the base copies alone); written up 12 Nov 2026 (docs/morris1813.html).
+
 The fifteen Morris texts give **5,094 of 5,179 cipher words (98.4%)**, with 85 holes. The profile counts a letter once across its
 coded copies, following No. 27. If only the base copy of each of the three winter letters counts, the figure is **4,899 of 5,180
 (94.6%)**, with 281 holes. Each of those three copies falls short of 95% on its own, so the class stays *read in part* and the
@@ -23,7 +25,7 @@ Brice Dudout independently verified the system (PR #570). No claim of previously
 Nos. 18, 28 and the despatch on 0220–0221 (Nos. 24 and 25), already covered. We include both Triplicates as further texts
 of the same series. Should the December letter also be listed under 650? In these three letters the other coded copies were
 consulted at the base copy's holes after decoding. The October review of 0039
-applies only to that page. The expanded text and the additions need review.
+applied only to that page; the expanded text and the additions were reviewed as sentences on 20-21 December 2026 (PR #2903, `reading_review` in the profile).
 
 **Reproduction.** Run `python3 word_share.py` in this folder for every hole and `python3 beling/scripts/verify_winter.py`
 for the three line-by-line decodes, word-source marks and both counts. Each winter folder has the counted `reading.txt`,
@@ -649,7 +651,7 @@ project's. Andrew Beling's transcription of the sheet and WAINUT's block reversa
 - No. 27 (24 March 1815): 1466 after “arrangement of” (key *mut*, no gloss in copy C) and 1407[555]^ (C writes “cypher unintelligible”) - blocker: no-key-material; the groups are clear in all copies and no key value or one-digit neighbour gives sense. See the [manuscript comparison](beling/letters/1815-03-24/third_copy.md) (further tests: issue #1855).
 - No. 27: the first word after “while”, provisionally “those”, overinked in C and not settled by A/B - blocker: illegible. A clearer image of the original is needed.
 - No. 27: “lose [no] time” has no group in A, B or C (the word is confirmed by Erving's own copy but Morris coded nothing for it), and the coded number 1520 gives “seventeen” where C's clear heading gives No. 27 - blocker: no-key-material; both are slips of the encoder and stay holes.
-- 4 January 1814, 41 holes. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
+- 4 January 1814, 41 holes - blocker: illegible (17 of them) and no-key-material (24, missing or faulty groups in the surviving copies), split below. The exact places and the attempts in each copy are in [checks.md](beling/letters/1814-01-04/checks.md).
   - Missing or faulty groups in the surviving copies (24) - blocker: no-key-material. Enclosed, unknown, presented, adoption, now,
     thing, sensibility, prudent, 1763, August, by, causes, not, his, collected, declare, named, [264], are, case, sheltered, efforts,
     anti and whose. A further correctly coded copy could settle them.

@@ -1,8 +1,8 @@
-"""Reproducible shuffled-stream overfitting test for calvelli1538 (178 figures, 24 distinct symbols, seed=42).
+"""Reproducible shuffled-stream overfitting test for calvelli1538 (178 figures, 30 distinct symbols, seed=42).
 
-Demonstrates that unconstrained homophonic simulated annealing on shuffled copies of the
-178-figure stream produces comparable Italian-like fragments (z ~ 3.06), supporting the
-classification `attempted, open` / `not solved`.
+Anneals a homophonic key on the real stream and on 20 shuffled copies. The real order scores
+well above the shuffles (z = 7.17), so the figures carry language-like order. The test does not
+show that key.tsv is right: a new key is fitted each time and is not compared with it.
 """
 import math
 import random

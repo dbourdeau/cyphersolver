@@ -5,7 +5,7 @@ An addition to `hopken1740`, whose key does the reading. The key is the work of 
 - Source: Stockholm, Riksarkivet, Diplomatica Turcica, SE/RA/2119/2119.1/I/9/26, image 00109 (catalogue 2247), https://sok.riksarkivet.se/bildvisning/R0003635_00109
 - Two blind readers transcribed the page without the key; they agreed on 245/246 groups, a third settled the rest. That text is kept in transcription_blind_frozen.txt (SHA-256 654b831a3e2de215f82d4cf4466062583259c524bb70f21fca6b59d37b83594c).
 - Afterwards every group was compared with the scan again; transcription.txt carries the corrections below.
-- Read: 95 of 98 words exactly as the key gives them (96.9 %); words with a bracketed part count as holes. The key is `../key_1742.tsv`.
+- Read: 94 of 98 words exactly as the key gives them (95.9 %); words with a bracketed part count as holes. The key is `../key_1742.tsv`.
 key_additions.tsv marks two kinds of value: "glossed" (a contemporary gloss gives it; used by replay.py) and "recovered from context" (bracketed in the reading, not used).
 - Control: 1,000 keys with shuffled values; the real key scores z = 3.8 on Swedish letter triplets and no shuffled key reaches it.
 
