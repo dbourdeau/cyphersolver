@@ -52,7 +52,8 @@
   },
   "distinct_symbols": 79,
   "diacritics": {
-   "used": false
+   "used": "unknown",
+   "note": "dots above some figures; the hypothesis that they double the letter failed a blind test"
   },
   "homophones": {
    "used": true
@@ -83,14 +84,14 @@
    "images"
   ],
   "attack": "sibling key",
-  "human_role": "Brice Dudout found the item on the Qatar Digital Library (his Chrome, 20-21 Dec 2026), chose it and directed the work. Claude agents wrote the blind transcriptions (two readers), the two pre-registered held-out tests, the key extension and the reading. No person has checked the transcriptions or the reading against the images.",
+  "human_role": "Brice Dudout found the item on the Qatar Digital Library (his Chrome, 20-21 Dec 2026), chose it and directed the work. Claude agents wrote the blind transcriptions (two readers), the two pre-registered held-out tests, the key extension and the reading. He read 26 cropped positions blind; no person has checked the whole transcription or reading against the images.",
   "tools": [
    "tools in verification/p0010/scripts and verification/p0007/scripts (simulated annealing over figure values with a character 5-gram model, word-list score)"
   ],
   "models": [
-   "Claude Opus 5.5 and Claude Sonnet 5.5 agents run by Brice Dudout"
+   "Claude Opus 5.5, Opus 5.6, Sonnet and Fable agents run by Brice Dudout"
   ],
-  "sessions": 4,
+  "sessions": 5,
   "first_date": "2026-12-21",
   "last_date": "2026-12-22"
  },
@@ -137,6 +138,21 @@
    "what": "Key K2 refitted on all pages after both tests (not measured); reading of images 0001-0012 from the consensus of readers A and B: 527 sure, 178 probable, 64 restored, 82 unresolved of 851 cipher words; 705 read as sense (82.8 %). 103 A/B disagreements listed; 20 lines marked to re-read.",
    "result": "partial"
   },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Figures and separators re-read on the images by a Claude agent who knew the key: 554 sure, 176 probable, 60 restored, 58 unresolved of 848 cipher words; 730 read as sense (86.1 %). Every changed word is in word_changes.tsv.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "prediction",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Hypothesis that a dot above a figure doubles its letter. Test 1, blind list of dots on images 0007-0009: 20 of 28 words (0.714), control 0.034, bar 0.70 met only just. Test 2, new blind reader on images 0003, 0006, 0010, 0011: 13 of 21 (0.619), control 0.020, bar 0.70 NOT met. Not confirmed; not used in the reading.",
+   "result": "failed"
+  },
   {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 3846 tokens, 76 types, en-modern order 4: reading -2.293 per letter; random keys -7.116 (z 12.5); key annealed onto shuffled ciphertext best -4.435 (mean -4.495, z 61.0); annealer on the real text -2.668. Verdict: pass.", "result": "worked"}
  ],
  "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 3846, "types": 76, "tokens_per_type": 50.61, "score": -2.293, "nulls": {"random keys": {"n": 200, "mean": -7.116, "sd": 0.386, "max": -6.173, "z": 12.5, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -4.495, "sd": 0.036, "max": -4.435, "z": 61.0, "p": 0.1429}}, "power": -2.668, "verdict": "pass", "notes": "claimed per-occurrence score -2.293; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.668"},
@@ -149,17 +165,17 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.828,
+  "fraction_read": 0.861,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.md: sure + probable = 705 of 851 cipher words (images 0002-0011), by the consensus of two blind transcriptions; restored (64) and unresolved (82) not counted. 22 Dec 2026.",
+  "fraction_read_source": "reading.md: sure + probable = 730 of 848 cipher words (images 0002-0011); two blind transcriptions, then figures re-read on the images by a model re-reader who was not blind (knew the key). Restored (60) and unresolved (58) not counted. First published: 705 of 851 (0.828). 22 Dec 2026.",
   "verification": ["statistical test", "historical consistency"],
   "provenance": "project",
   "notes": "Two pre-registered held-out tests: one met its bar (fragile), one did not (reader A under 0.65). K2 itself is unmeasured. No reading_review: the reading is the authors' only.",
   "gaps": [
    {
-    "item": "82 unresolved cipher words (9.6 %), 64 restored words",
+    "item": "58 unresolved cipher words (6.8 %), 60 restored words",
     "blocker": "workable",
-    "detail": "mostly separator slips (point/comma) and copyist cuts; the 20 lines of verification/p0007/LIGNES-A-RELIRE.md need a second look at the image"
+    "detail": "mostly short spellings, copyist's slips and a few ambiguous figures; the dots above some figures are not explained"
    },
    {
     "item": "4087 (code word, twice)",
@@ -236,7 +252,7 @@
     "reading": "reading.md",
     "language": "en",
     "state": "read in part",
-    "read_share": 0.828,
+    "read_share": 0.861,
     "summary": "Malcolm, with the Persian court near Tabriz, gives his private opinion on the definitive treaty: Britain should pay for and officer a regular Persian infantry corps out of the subsidy, make the subsidy permanent, and consider making Abbas Mirza a party to the treaty and securing his succession, while warning of the king's character, of Russia, and of the risks of entanglement; he also suggests a post at Kharg or Kishm."
    }
   ]

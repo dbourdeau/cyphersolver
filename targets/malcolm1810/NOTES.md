@@ -1,6 +1,6 @@
 # malcolm1810: Malcolm to the Secret Committee, near Tabreez, 15 July 1810 (BL IOR/L/PS/9/67/88)
 
-Status: **read in part**. The key of Morier 1808 (`targets/morier1808`) applies to this letter, with 17 extra figures and 2 changed values. 705 of 851 cipher words (82.8 %) read as sense; under the 95 % bar. Two pre-registered held-out tests: test 1 met its bar (fragile), test 2 did not (reader A under it). No reading_review yet.
+Status: **read in part**. The key of Morier 1808 (`targets/morier1808`) applies to this letter, with 17 extra figures and 2 changed values. 730 of 848 cipher words (86.1 %) read as sense after the figures were re-read on the images (705 of 851, 82.8 %, as first published); under the 95 % bar. Two pre-registered held-out tests: test 1 met its bar (fragile), test 2 did not (reader A under it). No reading_review yet.
 
 Class: "read in part". Method: read after matching with key from external sources (the Morier key was found to fit and applied). Key: partial.
 
@@ -24,6 +24,21 @@ Key K2 (`key_K2.tsv`), over the 78 figures that occur: 59 identical to Morier's 
 
 K2 is not the key that was measured. K1 (Morier key + figures estimated on the learning pages only) was measured; it differs from K2 on 13 (m in K1, c in K2), 71 (null in K1, g in K2), 94 (d in K1, q in K2) and lacks 6 = k and 38 = q (K1 keeps Morier's values there). K2 was refitted on every page after both tests.
 
+## Dots above figures: an unconfirmed hypothesis (22 Dec 2026)
+
+The copyist puts an ink dot above some figures. The transcriptions do not record them (reader B notes that they exist). Hypothesis: a dot doubles the letter of its figure, so 77,43,47•,55,97 would be troops and not trops. **It failed its second test, and the reading does not use it.**
+
+| test | list of dots | words | dotted letter doubled gives a listed word | another letter of the same word doubled | bar 0.70 |
+|---|---|---|---|---|---|
+| 1 | images 0007-0009, blind reader | 28 | 20, 0.714 | 0.034 | met, only just |
+| 2 | images 0003, 0006, 0010, 0011, a new blind reader | 21 | 13, 0.619 | 0.020 | **not met** |
+
+- Both bars were written down before the count (local record, no outside stamp). Each test also asked for 0.40 over the control, which both reach. The bar needed both conditions, so test 2 is a failure.
+- Test 1 is weak: the hypothesis came from image 0002, seen by an agent who knew the key, and about 12 dots of the blind list (images 0004 and 0005, one of 0007) had been matched with words by eye before the bar was written. With 5 more dots whose place is ambiguous it is 23 of 33 (0.697).
+- In test 2, 9 doubtful dots were left out as planned and 1 could not be placed. Four of the 13 successes were already listed words without the doubling. The 8 failures include Meerza, a name that is not in the word list.
+- **Evidence against, from Morier 1808.** `../morier1808` has the same cipher and the same base key, and there double letters are written with two figures (addressed, following, commands): 70 of the 70 double letters that could be aligned with its reading. That count is descriptive.
+- No third test with a lower bar will be run. If the hypothesis held, the count would be 806 of 849 (94.9 %), still under the 95 % bar; that figure rests on an unconfirmed rule and is not a result.
+
 ## Held-out tests (verification/)
 
 Both are pre-registered and frozen locally: the PREREG hashed, then K1, word list, language-model text and scripts hashed (`MANIFEST_freeze.sha256` in each folder lists the frozen files by path; `GEL.sha256` and `PREREG.sha256` are the originals, with their absolute paths of the author's machine; `GEL.horodatage` is the clock time, UTC). The times come from the author's computer clock; there is no RFC 3161 stamp, no issue comment and no commit before the result, so the order is the author's record, not proof (`tools/holdout/check.py` does not apply to these folders). One run each, guarded by `MESURE_DONE`. Metric S_words: share of decoded words of 3+ letters found in a frozen word list; bar for each reader: S >= 0.65 and S >= best of 400 controls + 0.30 (200 keys with permuted letters, 200 shuffled strings). Scripts keep the absolute paths of the author's machine and need the Gutenberg texts listed below to rerun.
@@ -42,34 +57,39 @@ What they show: the Morier key, extended, deciphers pages that were not used to 
 
 ## Reading
 
-`reading.md`: the letter as sentences with marks (sure, probable, restored, unresolved), built from the consensus of readers A and B on images 0002-0011.
+`reading.md`: the letter as sentences with marks (sure, probable, restored, unresolved), built from the consensus of readers A and B on images 0002-0011, with figures and separators corrected on the images. `word_changes.tsv` lists each changed word with its figures before and after; no change rests on a dot.
 
-| class | words | share |
-|---|---|---|
-| sure | 527 | 61.9 % |
-| probable | 178 | 20.9 % |
-| restored (one or two letters supplied on a copyist's short spelling or slip) | 64 | 7.5 % |
-| unresolved | 82 | 9.6 % |
-| total cipher words | 851 | |
+| count | sure | probable | restored | unresolved | total | read as sense |
+|---|---|---|---|---|---|---|
+| as first published | 527 | 178 | 64 | 82 | 851 | 705, 82.8 % |
+| figures and separators re-read on the images | 554 | 176 | 60 | 58 | 848 | 730, 86.1 % |
 
-Read as sense (sure + probable): 705 / 851 = 82.8 %. The 64 restored words are not counted; no later rule has re-sorted them. With them, 769 / 851 = 90.4 %. "Sure" means a word of under 6 letters present at least twice in the corpus and in the word list (cleaned of 11 fragment entries after the tests), or a word of 6+ letters in that list or in /usr/share/dict/web2, with both readers agreeing and no weak figure. That is a descriptive count by the authors, not an independent measure. 8674 = Persia as in Morier (probable class); 4087 stays unresolved.
+Read as sense = sure + probable; restored words are not counted. The key and the sorting script are the same in both rows, and the figure changes were fixed before the sorting was run. The re-reader was not blind.
+
+**Restored words.** All of them are doubtful, in the first version and in this one. The 90.4 % given with them in the first version is withdrawn.
+
+- Wrong in the first version, and corrected from the figures alone: told (twice) is would; "monotheist a banishment" is "him on the establishment". Three more decode to a word as they stand, but stay in the restored class: graft (was grant), timid (was timed, image 0009), dependant as (was dependants).
+- Probably wrong, not corrected, marked `[word?]`: Posts and poles (possibly possess), rote (rotten), covers (coffers), sures (success), honor (horror). These other words depend on the dots, so they are only possible.
+
+"Sure" means a word of under 6 letters present at least twice in the corpus and in the word list (cleaned of 11 fragment entries after the tests), or a word of 6+ letters in that list or in /usr/share/dict/web2, with both readers agreeing and no weak figure. That is a descriptive count by the authors, not an independent measure. 8674 = Persia as in Morier (probable class); 4087 stays unresolved.
 
 The decryption files are the unedited output of key K2 on each reader's transcription (`decryption_A.txt`, `decryption_B.txt`); `disagreements_AB.tsv` lists the 103 blocks where A and B differ (digits, separators, one letter) with the variant kept in the reading.
 
 ## Transcription doubts
 
 - Two blind passes by Claude agents (readers A and B), each with a revision pass; the final files are the revised ones, with alternatives kept as `{a|b}?`. Notes of each reader are in `transcription/A/` and `transcription/B/`. The intermediate pass files (pass1_*, pass2_*) stay with the author.
-- The main doubt is the separator, point versus comma (readers A and B disagree on 3.8 % of the separator positions of the learning pages; reader A says another pair of eyes is needed). Digit confusions: 1/7 (a barred 7 looks like a 1), 3/8, 5/6, 4/9, 50/56, 57/37, 64/84, 90/96. `tould` (twice in image 0010) is probably 50 for 56 (would); not checked on the image.
-- Nobody has compared the transcriptions with the images since the readers made them. Both readers transcribed without decoding.
+- The main doubt is the separator, point versus comma (readers A and B disagree on 3.8 % of the separator positions of the learning pages; reader A says another pair of eyes is needed). Digit confusions: 1/7 (a barred 7 looks like a 1), 3/8, 5/6, 4/9, 50/56, 57/37, 64/84, 90/96. `tould` (twice in image 0010) is 56 on the image, so would (re-reader only).
+- Both readers transcribed without decoding, and their files are unchanged; the later corrections are in `word_changes.tsv` only. The words that did not read, and those where a third blind reader differed, were re-read on the images by a Claude agent who knew the key. Brice Dudout read 26 cropped positions blind (22 doubtful, 4 controls); he and reader A see a point, not a comma, after the 4 of 4,9,34,8 (make, image 0008), which is counted as read here.
 - 20 lines of image 0007 are listed to be re-read (`verification/p0007/LIGNES-A-RELIRE.md`); `verification/p0007/FIGURES.md` lists the figures with their values and doubts.
 
 ## Remaining gaps
 
-- 82 unresolved words and 64 restored: mostly separator slips and copyist cuts, a few likely misread figures; each needs the image.
+- 58 unresolved words and 60 restored: mostly short spellings (wil, al, sucesion), copyist's slips confirmed on the image (kilg, wsrk) and a few ambiguous figures.
+- The meaning of the dots above figures.
 - 4087 (twice): probably "English"/"British"; the sense is unconfirmed.
 - Weak figures listed above (1-8 occurrences); 15 = h or w.
 - K2 has no held-out measure of its own.
-- No person has checked the reading against the images, and no reading_review is recorded.
+- No person has checked the whole reading against the images, and no reading_review is recorded.
 
 ## Escalation
 
@@ -77,7 +97,8 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 - [x] Two blind independent transcriptions.
 - [x] Two pre-registered held-out tests (one met, one not).
 - [x] Clean word list (test 2).
-- [ ] A second look at the 20 lines and the separators on the images.
+- [x] A second look at the 20 lines and the separators on the images (by an agent who knew the key).
+- [x] A blind reading of the dots above figures (bar not met).
 - [ ] A fresh held-out measure of K2 on a page of 67/75 or 67/91 (same bundle, also noted as not deciphered).
 - [ ] A reader other than the authors for the reading (reading_review is left to the reviewer).
 
