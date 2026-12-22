@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "target": "lutovinov1921no541",
+  "title": "Yuri Lutovinov and Boris Stomonyakov to Georgy Chicherin, Berlin to Moscow, 18 June 1921: Radiogram Nr 541 protesting Viktor Kopp's appointment as polpred before completion of the Berlin audit (CAW-WBH I.301.8.660/1, catalogue 11249)",
+  "documents": [
+    {
+      "id": "caw-660-1-p134-136",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), I.301.8.660 part 1, fols. 133-135 (PDF pp. 134-136)",
+      "date": "1921-06-18",
+      "year": 1921,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian",
+      "pages": 3,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "No contemporary decipherment or Polish Cipher Bureau worksheet in CAW-WBH I.301.8.660/1."
+      },
+      "length": {
+        "tokens": 220,
+        "distinct": 216,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703132533id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_1.pdf",
+        "image_quality": "good",
+        "notes": "Transcribed directly from full-resolution scans of CAW-WBH I.301.8.660/1 PDF pp. 134-136 (handwritten Polish radio-intercept log signed by Sergeant-Major Macielewski on 20 June 1921). Preserves all 220 inked groups verbatim (1,101 digits), including 6-digit L03.G1 (175806) and the repeated 2-group burst at L15.G7-L16.G1 (57395 84900 .)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic",
+      "transposition",
+      "superencipherment"
+    ],
+    "summary": "Soviet Berlin-Moscow 1921 5 x 6 Russian dinome table (first digit 6-9 or 0, second digit 0-5, plus 06=с, 10=., 33=,, 00=filler, and stem codes 28=комисс, 77=раб, 50=член) superenciphered by writing reversed digit pairs row by row left to right into a 33 x 33 = 1,089-digit square (indicated by Polish phonetic 'tribzuttri' = тридцать три = 33) and transmitting unpermuted columns 0..32 top to bottom (Nr 523 mirror orientation of targets/krassin1921/).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Uses Harumi-Matsuba's targets/krassin1921/key.tsv table in the exact mirror orientation of Lutovinov's Nr 523 of 14 June 1921, with N = 33 ('tribzuttri')."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked repository targets (krassin1921, kopp1921, stomoniakov1921, swet1921), issues/PRs, Cryptiana, and DVP SSSR vol. IV references; no prior reading of CAW-WBH I.301.8.660/1 pp. 134-136 (Radiogram Nr 541 / internal no. 53 of 18 June 1921) exists.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 22 Dec 2026: transcribed 220 handwritten groups from CAW-WBH I.301.8.660/1 pp. 134-136, resolved Polish phonetic indicator 'tribzuttri' = 33 (33 x 33 = 1,089-digit square), identified duplicated leading digit in L03.G1 (175806) and repeated burst at L15.G7-L16.G1 (57395 84900 .), applied Harumi-Matsuba's krassin1921 table in Nr 523 mirror orientation, audited all doubtful digits at 3,290-px scan resolution, and ran 5,000-trial controls."
+    ],
+    "first_date": "2026-12-22",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcribed all 220 handwritten cipher groups (1,101 digits) and clear German/Russian/Polish dockets from CAW-WBH I.301.8.660/1 PDF pp. 134-136, followed by a full-resolution (3,290-px) palaeographic audit of Macielewski's crossbar '7', open-top '3', and closed-oval '9'.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "hypothesis",
+      "what": "Identified header indicator 'tribzuttri' as Polish phonetic spelling of Russian 'тридцать три' (33 -> 33 x 33 = 1,089-digit square) and accounted for the 12-digit excess (1,101 -> 1,089 + 1 group-rounding pad) via L03.G1's duplicated leading '1' (175806 -> 75806) and L15.G7-L16.G1's verbatim repeated burst ('57395 - 84900 - .').",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Applied Harumi-Matsuba's unchanged targets/krassin1921/key.tsv table in the Nr 523 mirror orientation across the 33 x 33 square, recovering continuous Russian diplomatic prose from opening salutation to dual signature ('Лутовинов [..] Стомо[н]яков.'), confirming 91=ц (4x), 77=раб (2x), and 28=комисс (1x), and identifying 50=член.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "control",
+      "what": "5,000-trial 28-letter table-permutation control (z = 13.44, 0/5000 exceedances) and 5,000-trial 33-column transposition control (0/5000 exceedances) scored on a strictly disjoint 18,800-letter Russian Cyrillic corpus.",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "method": "read with known key",
+    "method_basis": "Deciphered directly with Harumi-Matsuba's targets/krassin1921/key.tsv table (zero fitted entries added to key.tsv) in the Nr 523 mirror orientation on the 33 x 33 square specified by 'tribzuttri' (33); classified 'read in part' under the repository's 95% strict cipher-word threshold because single-digit wireless slips and off-table opening numbers affect 22 of 88 words (75.0% exact words, 97.3% exact valued units, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key extended or corrected",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-22",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check via prefix-free reversible Latin encoding (66/88 exact words = 75.0%, 510/524 exact units = 97.3%, 0.0% unmarked, reproduces), docs/_check_reading.py, and 5,000-trial disjoint-corpus table & column permutation controls in control.py (z = 13.44, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "harumi-matsuba",
+        "role": "key or decipherment used",
+        "date": "2026-11-10",
+        "source": "https://github.com/dbourdeau/cyphersolver/issues/370",
+        "note": "5 x 6 Russian dinome table and N x N square transposition system recovered on Krassin Nr 451 and Lutowinoff Nr 523 (targets/krassin1921/key.tsv)"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "CAW-WBH I.301.8.660 part 1, fols. 133-135 (PDF pp. 134-136), Polish radio-intercept log recorded by Sergeant-Major Macielewski on 20 June 1921"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11249"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-22",
+        "note": "Transcribed all 220 manuscript groups from CAW-WBH I.301.8.660/1 pp. 134-136, resolved Polish phonetic indicator 'tribzuttri' (33 -> 33 x 33 square) and wireless framing anomalies (L03.G1 175806 and L15.G7-L16.G1 duplicate burst), recovered full Russian text and co-signer Boris Stomonyakov using Harumi-Matsuba's krassin1921 table, confirmed 91=ц (4x), 77=раб (2x), 28=комисс (1x) and identified 50=член, and built reversible-Latin replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "Opening numeric/reference pairs [58][41] р [23][49] (radiogram number) and [76][78] (day in June)",
+        "blocker": "open-codes",
+        "detail": "Off-table numeric dinomes occur once per serial/date with no parallel copy to fix the digit mapping"
+      },
+      {
+        "item": "Pair [29] between Лутовинов and Стомо[н]яков plus single-digit wireless reception slips in 20 words",
+        "blocker": "illegible",
+        "detail": "Single-witness handwritten Polish wireless intercept log"
+      },
+      {
+        "item": "Context-identified stem pair 50 = член (оставить нас лишь [50]ами ревизионои комиссии)",
+        "blocker": "too-short",
+        "detail": "Kept out of key.tsv pending a further witness beyond Nr 541 and m316-042-1267-02 ([50]в)"
+      }
+    ],
+    "fraction_read": 0.75,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured identically by docs/_replay.py over reading.md against unchanged targets/krassin1921/key.tsv: 66 of 88 cipher words exact (75.0%), 22 marked, 0 unmarked (510 of 524 valued units exact = 97.3%; 58 of 88 words = 65.9% on the 28-letter 5x6 core block alone).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-1-p134-136",
+        "label": "Nr 541 (internal no. 53), Lutovinov and Stomonyakov to Chicherin, Berlin to Moscow, 18 June 1921",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "ru",
+        "state": "read in part",
+        "read_share": 0.75,
+        "cipher_words": 88,
+        "holes": 22,
+        "summary": "Replying to Moscow's June telegram, Yuri Lutovinov and Boris Stomonyakov declare Viktor Kopp's appointment as Soviet plenipotentiary representative (polpred) in Berlin prior to completion of the audit unacceptable in principle and harmful to RSFSR prestige, warn that any gain from Kopp's alleged Berlin connections will be outweighed by uncoordinated work under current strained relations, and ask to be replaced in representational duties and left solely as members of the auditing commission until the audit ends if Moscow insists on appointing Kopp."
+      }
+    ]
+  }
+}
