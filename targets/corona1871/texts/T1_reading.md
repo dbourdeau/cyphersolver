@@ -1,0 +1,1 @@
+De pronto puedo auxiliar a [80] con seiscientos [143] mandados por un jefe; pero este no podrá aprovechar convenientemente elementos de [184] y [193]. Si yo personalmente marcho puedo aprovechar estos elementos autorizándoseme, necesitando en este caso fortificar [173]. Pasada revista puedo auxiliar a [80] con mil [143]. Necesito cuerpos tres y once de [142]. Espero órdenes.
