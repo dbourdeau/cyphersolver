@@ -1,7 +1,7 @@
 # ballesteros1908: Luis Ballesteros, Ciudad Juárez, to the 2nd Military Zone, June-July 1908 (catalogue 11489)
 
-**State: decoded, not read (no reading_review yet).** All nineteen cipher telegrams decode to plain Spanish: 269 of 296 cipher
-words sure, 25 probable, 2 unresolved (99.3% with probable words). The pre-registered held-out test **failed its absolute bar**
+**State: decoded, not read (no reading_review yet).** All nineteen cipher telegrams decode to plain Spanish: 274 of 296 cipher
+words sure, 20 probable, 2 unresolved (99.3% with probable words). The pre-registered held-out test **failed its absolute bar**
 (0.840 < 0.85) while clearing the margin over shuffled keys by +0.403. Nothing here has been read by a person.
 
 ## The documents
@@ -75,11 +75,14 @@ only external proof of order.
 ## Reading notes (every probable and unresolved word)
 
 All transcriptions are one pass by a model. Probable words, by telegram:
-- B02: *avisó*, *visité* (57 read where s = 51 is needed: the main hand's 5-1 and 5-7 are close); *movimiento* (29 = j for i);
-  *listos* (61 for 51?).
-- B09: *pistolas* (57? for s); *promueve* (38 n for 58 v?).
-- B32: *cincuenta* (53 for 55), *sección* (32? for 39), *ataque* (43? 54? for 45 55), *herido* (43? for 40).
-- B34: *conocimiento* (19? for 39). B44: *bandoleros* (cipher gives "indoleros").
+- Settled by a person on a review sheet (`review_sheet.tsv`, 22 Dec 2026; nine figures, no values shown): *avisó*, *visité*,
+  *listos* (B02) and *pistolas* (B09) have 51 = s, and *ataque* (B32) has 45 57 = q u. These five words are now counted sure.
+  `transcription.txt` is hashed and keeps the first readings (57, 57, 61, 57?, 43? 54?), so `texts/decryption_*.txt` do too. In
+  *avisó*, *visité* and *pistolas* the stroke above the figure may belong to the 5 before it.
+- B02: *movimiento* (29 = j for i).
+- B09: *promueve* (38 n for 58 v?).
+- B32: *cincuenta* (53 for 55), *sección* (32 for 39), both figures confirmed on the review sheet, so slips of the cipher; *herido* (43? for 40).
+- B34: *conocimiento* (19 for 39, figure confirmed). B44: *bandoleros* (cipher gives "indoleros").
 - B46: *Gaudencio*, *Maese* (names, not checked elsewhere), *escribió* ("eescribió"), *verbalmente* (18 doubled).
 - B54: *Pavía* (decodes cleanly, place not identified), preceded by ‹74›, a group outside the table (7 4?).
 - B68: *cincuenta*, *individuos* (‹72?› and 6 where "a i" are needed), *distrito* (28?).
