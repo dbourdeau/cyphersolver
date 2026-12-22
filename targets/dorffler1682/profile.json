@@ -616,6 +616,42 @@
       }
     },
     {
+      "id": "1683-03-05-p327",
+      "read": "read in part",
+      "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/100 (R0003594), images 326 left (23 cipher lines), 327 left (10) and 327 right (2): the first and third of the three pages with cipher in the despatch of Warsaw, 5 March 1683, and two short lines on its last page; catalogue 1772",
+      "date": "1683-03-05",
+      "year": 1683,
+      "country": "Poland",
+      "route": "Simon Dörffler (Swedish resident, Warsaw) -> Charles XI",
+      "places": {
+        "from": "Warsaw",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "A contemporary Stockholm chancery decipherment between the lines above the cipher. It was on the crops both readers worked from. The second reader's version is in p327/work/blind/B_gloss.txt.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 751,
+        "distinct": 142,
+        "unit": "code groups",
+        "measured": true,
+        "file": "p327/transcription_1683-03-05.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Riksarkivet IIIF images R0003594_00326 (left-hand page) and R0003594_00327 (full size)",
+        "image_quality": "good",
+        "notes": "35 cipher lines, 751 groups. Two AI passes from crops, without the key, have 751 and 752 groups and differ in first reading at 9 places, most of them stumps of numbers at the binding; the consensus was frozen and hashed before decoding (p327/work/). Mike German's one-pass transcription, opened after the decode, agrees at 723 of 751. Not compared with the images by a person."
+      }
+    },
+    {
       "id": "1685-03-09-v101p277",
       "read": "read in part",
       "shelfmark": "Riksarkivet, Diplomatica Polonica, SE/RA/2115/I/19/101 (R0003595), image 277 right (cipher, 31 lines): the third of four pages with cipher in the despatch of Warsaw, 9 March 1685, which begins on image 276 right and ends on image 278 left; no catalogue entry for this volume",
@@ -1109,6 +1145,12 @@
       "kind": "reading",
       "what": "Images 301 right, 302 left and right, 303 left and 304 left, the rest of the cipher of the despatch of 6 December 1682 (Brice Dudout, with Claude agents; files in p301/). Test hashed before transcription, key frozen: the raw decode against the clerk's line 0.935 on images 302 right and 304 left (held out) and 0.918 on the other three pages, best of 200 shuffled keys 0.265 and 0.239. 307 of 373 cipher words as the key gives them (0.823). fraction_read (the seven passages of 10 Dec) unchanged.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Images 326 left, 327 left and 327 right, the rest of the cipher of the despatch of 5 March 1683 (Brice Dudout, with Claude agents; files in p327/). Test hashed before transcription, key frozen: the raw decode against the clerk's line 0.930 on images 327 (held out) and 0.933 on 326 left, best of 200 shuffled keys 0.339 and 0.233. 193 of 224 cipher words as the key gives them (0.862). fraction_read (the seven passages of 10 Dec) unchanged.",
+      "result": "partial"
     }
   ],
   "outcome": {
@@ -1295,6 +1337,12 @@
         "who": "dudout",
         "role": "transcription",
         "note": "transcription of images 301 right, 302, 303 left and 304 left (1119 groups, two blind AI passes and a third on disputed places), decipherment with the original key, German reading and English translation, read in part; worked with Claude (files in p301/)",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "dudout",
+        "role": "transcription",
+        "note": "transcription of images 326 left and 327 (751 groups, two blind AI passes), decipherment with the original key, German reading and English translation, read in part; worked with Claude (files in p327/)",
         "date": "2026-12-22"
       }
     ],
@@ -1667,6 +1715,21 @@
           "reader_kind": "model",
           "note": "Read the German as sentences against the translation and the decryption: it construes throughout (the burned cipher, the Treasurer's letter on the King's health, the Brandenburgers' alarm), with five scattered holes. Eight lines (R01, R12-R14, R19-R21, R27) compared group by group with Riksarkivet image R0003594_00326: all agree; R19 group 6 is 220 or 229 as stated. decode.py, verify.py and variants.py reproduce 197 of 202 (0.975). ablauffe[n] and weil counted as read; with both as holes 195 of 202 (0.965). Not a person's check."
         }
+      },
+      {
+        "doc": "1683-03-05-p327",
+        "label": "5 March 1683, cipher on images 326 left and 327 (35 lines)",
+        "transcription": "p327/transcription_1683-03-05.txt",
+        "decryption": "p327/decryption_1683-03-05.txt",
+        "reading": "p327/reading_1683-03-05.md",
+        "translation": "p327/translation_1683-03-05.md",
+        "language": "de",
+        "state": "read in part",
+        "summary": "How the affair of the burned cipher began. The King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it aloud until he came to the cipher, then said he could not go on and would send home for the key. The last page has the answer given to the Brandenburg ambassador, the Brandenburgers' complaint about the searching of their mail, and the Voivode of Posen as head of their faction.",
+        "read_share": 0.862,
+        "cipher_words": 224,
+        "holes": 31,
+        "note": "Counted by p327/work/segment.py (clear words left out): 224 cipher words, 193 as the key gives them with key_corrections.tsv, 4 with one digit changed inside a word (interesse, selbst, Umbgang, Wissenschafft), counted as holes, and 27 holes, 20 of them at the binding. With the slips 197 of 224 (0.879). No way of counting reaches the bar. The two words split at the page turns belong to p326. With p326 every cipher line of the despatch is transcribed and decoded."
       },
       {
         "doc": "1685-03-09-v101p277",

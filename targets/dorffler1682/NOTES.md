@@ -511,6 +511,14 @@ Key: Mike German (Steps Ventures), transcription of the original key, CC BY 4.0.
 - **Credit & Image Conditions:** Transcribed, decoded, read and translated by Andrew Aymeloglu (<https://github.com/aaymeloglu>) with Claude; one independent read-only AI review against the image (Gemini 4 Neon through Antigravity). No person compared the transcription with the image. The Stockholm clerk's decipherment is on the page and two readings lean on it (*weil*, *vierzehen*). Public Riksarkivet IIIF views only (`R0003594_00325`-`00327`, Public Domain Mark); no scans committed.
 
 
+## 5 March 1683, images 326 left, 327 left and 327 right (`p327/`, added 22 Dec 2026)
+
+- **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/100` (`R0003594`, catalogue 1772): 35 cipher lines, 751 code groups. With `p326/` this is all the cipher of the despatch.
+- **Count:** 224 cipher words: 193 as the key gives them, 4 with one digit changed inside a word, 27 holes, 20 of them at the binding. **193 of 224 (0.862), slips counted as holes: read in part.** With the slips 197 of 224 (0.879).
+- **What it says:** the King had the Königsberg mail searched and found a letter to France by the Crown Treasurer Morstin, mostly in cipher; the Treasurer read it out as far as the cipher and said he would send home for the key. The last page has the Brandenburgers' complaint about the searching of their mail.
+- **Credit & Image Conditions:** Brice Dudout with Claude agents; key transcribed by Mike German. The Stockholm clerk's decipherment is on the page and both readers saw it. No person compared the transcription with the images. Public Riksarkivet IIIF views only (Public Domain Mark); no scans committed. Details in `p327/README.md`.
+
+
 ## 19/101 image 277 right, the despatch of 9 March 1685 (`v101p277/`, added 18 Dec 2026)
 
 - **Archive:** Riksarkivet, *Diplomatica Polonica*, `SE/RA/2115/I/19/101` (`R0003595`, no catalogue entry for the volume), image `00277` right (31 cipher lines, 562 code groups). The despatch begins on `00276` right and ends on `00278` left with the place, the date and the signature. Cipher stands on four of its pages; this is the third. The other three are not read.
