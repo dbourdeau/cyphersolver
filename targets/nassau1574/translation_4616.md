@@ -1,0 +1,5 @@
+# Louis of Nassau to William of Orange, camp at Weeze, 12 April 1574 (WVO 4616): English
+A word in `[ ]` rests on a letter that the key does not give, as in the reading. Words in ( ) are ours. That "Muc" is Mook, "Ober et Nider Asselt" Over- and Nederasselt and "Wees" Weeze is our identification.
+
+## p. 1
+Sir, we arrived here this evening near Goch, and are in great difficulty about quarters for tomorrow, for [we] are told that on the far side the villages are bad for lodging, above all for the cavalry. Meanwhile we shall think rather of lodging on this side, at the village of the duke of [Cleves] called Muc (Mook), while awaiting your advice. Since then I have been [told] that we [could] lodge tomorrow at Ober and Nider Asselt (Over- and Nederasselt). We shall see tomorrow which will be the better. Meanwhile I beg you that we may have news of you as soon as may be. With this I shall end, praying the Creator to give you, Sir, health and a long and happy life. Done at the camp of Wees (Weeze), the 12th of April 1574.
