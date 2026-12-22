@@ -17,11 +17,14 @@ The cipher is a run of dot-separated numbers (11 to 3525, two to four digits) mi
 
 | File | Content |
 |---|---|
-| `transcription_1674-10-21.txt`, `transcription_1674-10-30.txt`, `transcription_1674-11-18.txt`, `transcription_1674-12-02.txt` | The numbers and glosses of each letter as written by two readers (A and B), side by side and not merged. The clear text between the groups is not transcribed. |
+| `transcription_1674-10-21.txt`, `transcription_1674-10-30.txt`, `transcription_1674-11-18.txt`, `transcription_1674-12-02.txt` | The numbers and glosses of each letter as written by two readers (A and B), side by side and not merged. The clear text is not in these files (see `text_running_swedish.md`). |
 | `disagreements.tsv` | Every position where A and B differ (61 rows: 21 + 11 + 19 + 10 rows; 63 differing positions, 23 + 11 + 19 + 10, plus one string written identically but doubtful by both readers on 2 Dec). |
 | `human_check_211.tsv`, `human_check_211_rule.md` | A person's re-reading of 20 positions where A and B differ (letters of 30 October and 18 November): readings, status (18 probable, 2 doubtful) and the tie-break rule, written after the answers were known. Not applied to any other file. One person has checked 27 positions against image crops, 7 of them controls where the two readers agree; nothing else in the transcriptions has been checked by a person. |
 | `key.tsv` | **Partial table (version 2), validated against contemporaneous glosses only**: 151 numbers with a learned value (learned on the letters of 21 Oct, 30 Oct and 18 Nov). Not a key to the letters. |
 | `glosses_corrected.tsv` | **The period decipherment re-read as running Swedish**, word by word, with the numbers under each word and the value of each number (22 Dec 2026). Read with the numbers and the table in view, by one Claude agent; not blind, not checked by a person. The frozen files beside it are unchanged. |
+| `text_running_swedish.md` | **Running Swedish text of the four letters**: period clear text, period decipherment (glosses, in brackets) and lacunae kept apart. Prepared by a model, not reviewed. |
+| `translation_EN.md`, `translation_FR.md` | English and French translations, prepared by a model, not reviewed. |
+| `SECOND_READING.md`, `glosses_second_reading.tsv` (+ `.sha256`), `glosses_comparison.tsv` | A second reading of the glosses (it saw the numbers, not the table) and its word-by-word comparison with `glosses_corrected.tsv`: 342 of 389 agree; differences left open. |
 | `key_v3_from_corrected_glosses.tsv` | Table version 3, set from that list: 219 numbers with a value and 35 nulls, of the 260 different numbers. **Not measured**: all four letters went into it. |
 | `key_v1_used_for_D.tsv` | Version 1 of the table (123 numbers, learned on 21 and 30 Oct), as used for the measurement of 18 Nov. |
 | `measurement_D/` | The pre-registered one-shot measurement on the letter of 18 November (protocol, hashes, scripts, frozen inputs, raw output). In French, as run. |

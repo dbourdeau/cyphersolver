@@ -22,7 +22,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The running text with the clear passages is in text_running_swedish.md (model reading, not reviewed).",
     "partial": false
    },
    "length": {
@@ -58,7 +58,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The running text with the clear passages is in text_running_swedish.md (model reading, not reviewed).",
     "partial": false
    },
    "length": {
@@ -94,7 +94,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The running text with the clear passages is in text_running_swedish.md (model reading, not reviewed).",
     "partial": false
    },
    "length": {
@@ -130,7 +130,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The clear passages between the cipher groups are not transcribed.",
+    "source": "Contemporary interlinear decipherment in running Swedish over the enciphered words, hand not identified; re-read word by word in glosses_corrected.tsv (22 Dec 2026). The running text with the clear passages is in text_running_swedish.md (model reading, not reviewed).",
     "partial": false
    },
    "length": {
@@ -181,7 +181,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Contemporary interlinear decipherment in the volume itself, over all the enciphered words we can make out (hand not identified). No key sheet, separate clear copy or edition found for these letters in the sources searched (origin/main, DECODE, Cryptiana, web search); Alvin, Zenodo and printed editions not searched.",
+   "where": "Contemporary interlinear decipherment in the volume itself, over all the enciphered words we can make out (hand not identified). No key sheet, separate clear copy or edition found for these letters in the sources searched (origin/main, DECODE, Cryptiana, web search); Printed editions searched in part on 22 Dec 2026 (Loenbom's Handlingar, Carlson vol. 2): these letters not found there; see NOTES.md for what was not opened.",
    "found": "before attempt",
    "used": true
   },
@@ -196,7 +196,9 @@
    "sips (enlargements, not kept)"
   ],
   "models": [
-   "Claude agents (model versions not recorded per reader session)"
+   "Claude agents (model versions not recorded per reader session)",
+   "Claude Opus 5.6 (second reading of the glosses, running text, translations)",
+   "Claude Sonnet 5.6 (integration, search for printed editions)"
   ],
   "sessions": 1,
   "first_date": "2026-12-21",
@@ -273,6 +275,12 @@
    "technique": [
     "plaintext matching"
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Running Swedish text of the four letters (clear text, period glosses, lacunae kept apart); second reading of the glosses, which saw the numbers but not the table or glosses_corrected.tsv before its freeze: 342 of 389 word positions agree; English and French translations by a model, not reviewed.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -304,13 +312,13 @@
     "blocker": "not-attempted"
    },
    {
-    "item": "the clear Swedish between the cipher groups is not transcribed, so the four letters are not given as full texts",
+    "item": "running text of the four letters not checked by a person; beginning of the letter of 21 Oct (before image 108) and countersignatures not read",
     "blocker": "workable"
    },
    {
-    "item": "glosses_corrected.tsv: one agent's reading, not blind; 52 words with unclear gloss letters; no person has checked it",
+    "item": "glosses: two model readings agree on 342 of 389 word positions; differences not settled, no person has checked them (SECOND_READING.md)",
     "blocker": "workable",
-    "detail": "a second reading of the glosses on the images"
+    "detail": "a reader of 17th-century Swedish on the images, first 2 Dec (image 135) and 18 Nov (image 131)"
    }
   ],
   "notes": "Class not read: no independent reading is claimed; the letters carry a period decipherment (glosses_corrected.tsv). See NOTES.md for the measurements, the deviations and the earlier measurement that did not reach its criterion. Verification is 'none' in the schema's sense; the held-out measurements against the glosses are in key_evidence.",
