@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "klub1920no158",
+  "title": "Twelfth Army Commander Lisovskiy Operational Directive Nr 03649 against Balakhovich's Forces toward Ovruch (Polish Station 14 Radiogram 158, 15-17 November 1920): superenciphered KLUB cipher with alternating 6-digit subtractors 164320 / 023461 (CAW-WBH I.301.8.665/1 pp. 48-52 & I.301.8.664/2 pp. 117-119, catalogue 8527)",
+  "documents": [
+    {
+      "id": "cat8527",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52",
+      "date": "1920-11-17",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "RAK (12th Army Staff, Kiev) -> 9UO (Division / Group Command)",
+      "places": {
+        "from": "Kyiv",
+        "to": "Ovruch"
+      },
+      "language": "Russian",
+      "pages": 8,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "partial": true,
+        "source": "Contemporary Polish Cipher Bureau Cyrillic interlinear worksheet on CAW-WBH I.301.8.664 part 2, PDF pp. 117-119 (covering the opening and middle sections), extended here to the unglossed closing points 7-8 and 12th Army signatures on I.301.8.665 part 1, PDF pp. 50-52."
+      },
+      "length": {
+        "tokens": 229,
+        "distinct": 206,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704022234id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_1.pdf#page=48",
+        "image_quality": "good",
+        "notes": "Transcribed from 2.0x high-resolution archival PDF renders of Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "polyalphabetic"
+    ],
+    "summary": "Superenciphered KLUB 1920 system: 29-letter Russian monoalphabetic table (targets/klub1920/key.json) plus alternating 6-digit non-carrying subtractors 164320 and 023461 (XX3333 single-letter padding and phase reset on clear delimiters) over 229 code groups (647 decoded units).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "keyword-derived",
+    "word_division": "none",
+    "sibling_key": "Repository KLUB 29-letter base alphabet specification in targets/klub1920/key.json"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 229 code groups and clear headers from Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "key from source",
+      "what": "Deciphered 647 cipher units via Superenciphered KLUB 1920 system: 29-letter Russian monoalphabetic table (targets/klub1920/key.json) plus alternating 6-digit non-carrying subtractors 164320 and 023461 (XX3333 single-letter padding and phase reset on clear delimiters), reproducing 65/105 exact words (61.90%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls: key-table permutation (z = 18.55, 0/5000 exceedances) and digit-stream shuffle (z = 22.88, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "found": "before attempt",
+      "where": "Contemporary Polish Cipher Bureau Cyrillic interlinear worksheet on CAW-WBH I.301.8.664 part 2, PDF pp. 117-119 (covering the opening and middle sections), extended here to the unglossed closing points 7-8 and 12th Army signatures on I.301.8.665 part 1, PDF pp. 50-52.",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key",
+      "key from archive"
+    ],
+    "attack": "key from archive",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 229 code groups from Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52, recovered/aligned 647 cipher units, verified historical context, and ran two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "recovered",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read from existing decipherment",
+    "method_basis": "Applied Superenciphered KLUB 1920 system: 29-letter Russian monoalphabetic table (targets/klub1920/key.json) plus alternating 6-digit non-carrying subtractors 164320 and 023461 (XX3333 single-letter padding and phase reset on clear delimiters) to 229 groups (647 units), reproducing 65 of 105 cipher words literally (61.90%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (65/105 exact words = 61.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 18.55 / 22.88, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.619048,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 65 of 105 cipher words exact (61.90%), 40 marked, 0 unread, 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat8527",
+        "label": "Twelfth Army Commander Lisovskiy Operational Directive Nr 03649 against Balakhovich's Forces toward Ovruch (Polish Station 14 Radiogram 158, 15-17 November 1920): superenciphered KLUB cipher with alternating 6-digit subtractors 164320 / 023461 (CAW-WBH I.301.8.665/1 pp. 48-52 & I.301.8.664/2 pp. 117-119, catalogue 8527)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.619048,
+        "cipher_words": 105,
+        "holes": 40,
+        "summary": "Twelfth Army operational directive no. 03649 (15-17 November 1920) ordering concentration of a strike group near Ovruch to crush Stanisław Bułak-Bałachowicz's forces, enciphered with the 29-letter KLUB alphabet superenciphered by alternating 6-digit subtractors 164320 and 023461."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "40 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups",
+        "blocker": "illegible",
+        "detail": "Wireless intercept copy in Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12",
+        "note": "Repository KLUB 29-letter base alphabet specification in targets/klub1920/key.json"
+      },
+      {
+        "who": "polish-cipher-bureau-1920",
+        "role": "key or decipherment used",
+        "note": "Contemporary Polish Cipher Bureau archival intercepts and key material in CAW-WBH Division II NDWP"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #8527"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 229 groups from Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 1, PDF pp. 48–52, deciphered 647 symbol units (65/105 exact words), established Russian reading and English translation, and verified via replay.py and two 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}
