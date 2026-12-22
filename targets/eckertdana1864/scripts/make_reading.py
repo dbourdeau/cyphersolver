@@ -42,9 +42,12 @@ for t,x in R:
     x=re.sub(r'\s+',' ',x).strip().replace('..','.') if '[...]' not in x else re.sub(r'\s+',' ',x).strip()
     x=re.sub(r'(^|(?<![apm])\. |\? )([a-z])',lambda m:m[1]+m[2].upper(),x)
     if x[-1] not in '.?': x+='.'
-    h=HEAD[t]; c=CNT[t]
-    out['19nov1863' if t in OPEN else 'read']+=[f'## {t}. {TO.get(t,"Dana to Grant")}, {WHEN[t]} (ledger {h[0]}; code words {c["cipher_words"]}, without a value {c["holes"]}; print: {PRINT[t]["print"]})','',x,'']
-NOTE={'19nov1863':'The code book of D01-D03 has not been found. The values of their code words come from clear texts of the same telegrams: the Official Records and, for D03, Stanton\'s own draft. "Washington" at the head of each is inferred from its place in the heading.\n\n'}
+    h=HEAD[t]; c=CNT[t]; inf=''
+    if t in OPEN:               # John, Judah = Washington, inferred from its place: a hole
+        assert x.startswith('Washington, ') and c['read_inferred']=='1'
+        x='[Washington]'+x[len('Washington'):]; inf=', inferred and counted as a hole 1'
+    out['19nov1863' if t in OPEN else 'read']+=[f'## {t}. {TO.get(t,"Dana to Grant")}, {WHEN[t]} (ledger {h[0]}; code words {c["cipher_words"]}, without a value {c["holes"]}{inf}; print: {PRINT[t]["print"]})','',x,'']
+NOTE={'19nov1863':'The code book of D01-D03 has not been found. The values of their code words come from clear texts of the same telegrams: the Official Records and, for D03, Stanton\'s own draft. "[Washington]" at the head of each is inferred from its place in the heading and counted as a hole: 19 of 22 code words read.\n\n'}
 for k,v in out.items():
     open(f'reading/telegrams_{k}.md','w').write('# The coded telegrams of the "Dana" ledger (mssEC 35)\n\n'+NOTE.get(k,'')+'\n'.join(v))
     for src,dst,pat,g in (('work/coded_telegrams.txt','transcription',r'(?m)^(?=#T )',3),('work/reading.txt','decode',r'(?m)^(?=== D)',3)):

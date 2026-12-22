@@ -108,7 +108,7 @@ read here; the 7 code words stay unread in the count (0/7) although the message 
 Vincent Johansson reported 18 more glossed Speyer telegrams (1905.12.23-12.76 and 1906.9.12-9.59) and seven supplement lists. The check on
 the images, the values seen and the corrections are in `speyer1905_1906/README.md`. For 12.31, rogueship = meeting is attested in two
 telegrams of 1906 and salzhecht = Paris in the 1904 telegrams; stralings has a sibling form, stralinged = refer to our wires of. The other
-four stay candidates. The read share stays 45/53 until his transcriptions and tables are in this folder. Four rows of `key_frozen.tsv` are
+four stay candidates. His transcriptions, lists and merged key table came in with PR #3036 (`speyer1905_06/`, 22 Dec 2026); the read share stays 45/53. Four rows of `key_frozen.tsv` are
 corrected there (subtenses, suedpoles, schrank, ravines) and a fifth is doubtful (pannicolo); the frozen file itself is not edited.
 
 ## Transcription doubts

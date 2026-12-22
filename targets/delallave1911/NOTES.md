@@ -39,6 +39,15 @@ With this list, a number between two known ones can be placed in the alphabet at
 - Other telegrams in this code. None found in the project's files; the Limantour papers of April and May 1911 were not searched page by page.
 - The date: 6 May on the form, 7 May on the typed copy.
 
+## Escalation
+
+- [x] siblings: Olegario Molina to Limantour, 19 March 1906, in numbers (CDLIV.2a.1906.3.98, catalogue 11441), read once from the scan on 22 Dec 2026: only 85, 269 and 274 have a value here, and its numbers go up to 557, so nothing reads and the test does not settle whether the list is the same
+- [x] clear-pages: the typed copy 18.211 is the decipherment
+- [n/a] known-keys: the whole text is known; the project's tables for this fond are code words or other numbers (PRIOR_ART.md)
+- [x] print: a web search of 22 Dec 2026 found no reading of the telegram
+- [n/a] key-rebuild: all 28 values used have a source; the rest of the list needs another telegram
+- [x] retry: replay 12 of 12 words
+
 ## Reproduce
 
 `python3 targets/delallave1911/replay.py`; `python3 docs/_replay.py delallave1911 --check`; `python3 targets/delallave1911/control.py`.

@@ -245,6 +245,12 @@
    "kind": "verification",
    "what": "Review round 21 (AI agent): the 72 CEHM images fetched, SHA-256 equal to the issues'; twelve of the telegrams and all seven lists opened; values seen are in speyer1905_1906/values_checked.tsv. Four rows of key_frozen.tsv corrected there (subtenses, suedpoles, schrank, ravines), the frozen file unchanged. Read share not changed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3036, AI agent review): merged key table (558 rows), 18 transcriptions, seven supplement lists (222 entries) and the replay of Vincent Johansson taken in as speyer1905_06/; replay passes; nine more CEHM images (12.26, 9.13, 9.50, 9.54, 9.58) agree with the transcriptions except one word, corrected to pachtkorn; honening = 26 September settled; a remark on 9.54 removed. Frozen key and key.tsv unchanged; read share unchanged, 45 of 53.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -308,7 +314,7 @@
   {
    "who": "johansson",
    "role": "key corrected",
-   "note": "18 further glossed telegrams of 1905-1906 and seven supplement lists located; rogueship, highland, suedpoles and subtenses settled",
+   "note": "18 further glossed telegrams of 1905-1906 and seven supplement lists located and transcribed, merged key table of 558 code words (speyer1905_06/, PR #3036); rogueship, highland, suedpoles and subtenses settled",
    "date": "2026-12-21",
    "source": "https://github.com/dbourdeau/cyphersolver/issues/3001"
   }

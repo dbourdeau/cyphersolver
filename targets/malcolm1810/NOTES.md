@@ -1,6 +1,6 @@
 # malcolm1810: Malcolm to the Secret Committee, near Tabreez, 15 July 1810 (BL IOR/L/PS/9/67/88)
 
-Status: **read in part**. The key of Morier 1808 (`targets/morier1808`) applies to this letter, with 17 extra figures and 2 changed values. 730 of 848 cipher words (86.1 %) read as sense after the figures were re-read on the images (705 of 851, 82.8 %, as first published); under the 95 % bar. Two pre-registered held-out tests: test 1 met its bar (fragile), test 2 did not (reader A under it). No reading_review yet.
+Status: in progress (read in part: 554 of 848 cipher words sure, 65.3%; 730, 86.1%, with the probable words; gaps still workable). The key of Morier 1808 (`targets/morier1808`) applies to this letter, with 17 extra figures and 2 changed values. The count is the one made after the figures were re-read on the images (with the probable words 705 of 851, 82.8 %, as first published). Two pre-registered held-out tests: test 1 met its bar (fragile), test 2 did not (reader A under it). Reading review: grade B, by an AI agent for the maintainers (22 Dec 2026).
 
 Class: "read in part". Method: read after matching with key from external sources (the Morier key was found to fit and applied). Key: partial.
 
@@ -62,14 +62,15 @@ What they show: the Morier key, extended, deciphers pages that were not used to 
 | count | sure | probable | restored | unresolved | total | read as sense |
 |---|---|---|---|---|---|---|
 | as first published | 527 | 178 | 64 | 82 | 851 | 705, 82.8 % |
-| figures and separators re-read on the images | 554 | 176 | 60 | 58 | 848 | 730, 86.1 % |
+| figures and separators re-read on the images | 554 | 176 | 54 | 64 | 848 | 730, 86.1 % |
 
-Read as sense = sure + probable; restored words are not counted. The key and the sorting script are the same in both rows, and the figure changes were fixed before the sorting was run. The re-reader was not blind.
+Read as sense = sure + probable; restored words are not counted. By the strict rule of the README Conventions a probable word is a hole, so the read share is the sure words only: 554 of 848, 65.3 %. The key and the sorting script are the same in both rows, and the figure changes were fixed before the sorting was run. The re-reader was not blind.
 
 **Restored words.** All of them are doubtful, in the first version and in this one. The 90.4 % given with them in the first version is withdrawn.
 
 - Wrong in the first version, and corrected from the figures alone: told (twice) is would; "monotheist a banishment" is "him on the establishment". Three more decode to a word as they stand, but stay in the restored class: graft (was grant), timid (was timed, image 0009), dependant as (was dependants).
-- Probably wrong, not corrected, marked `[word?]`: Posts and poles (possibly possess), rote (rotten), covers (coffers), sures (success), honor (horror). These other words depend on the dots, so they are only possible.
+- Printed as they decode since 22 Dec 2026 and moved to the unresolved class: suces (success, images 0005 and 0009), roten (rotten), cofers (coffers), poses (possess), horor (horror). The guesses first printed (sures, rote, covers, Posts, honor) contradicted the decryption; the clerk writes sucesion and suport the same way.
+- Probably wrong, not corrected, marked `[word?]`: poles (possibly possess; the figures give pohes).
 
 "Sure" means a word of under 6 letters present at least twice in the corpus and in the word list (cleaned of 11 fragment entries after the tests), or a word of 6+ letters in that list or in /usr/share/dict/web2, with both readers agreeing and no weak figure. That is a descriptive count by the authors, not an independent measure. 8674 = Persia as in Morier (probable class); 4087 stays unresolved.
 
@@ -84,12 +85,13 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 
 ## Remaining gaps
 
-- 58 unresolved words and 60 restored: mostly short spellings (wil, al, sucesion), copyist's slips confirmed on the image (kilg, wsrk) and a few ambiguous figures.
+- 64 unresolved words, 54 restored and 176 probable (blocker: workable): mostly short spellings (wil, al, sucesion), copyist's slips confirmed on the image (kilg, wsrk) and a few ambiguous figures.
 - The meaning of the dots above figures.
 - 4087 (twice): probably "English"/"British"; the sense is unconfirmed.
 - Weak figures listed above (1-8 occurrences); 15 = h or w.
 - K2 has no held-out measure of its own.
-- No person has checked the whole reading against the images, and no reading_review is recorded.
+- No person has checked the whole reading against the images (blocker: workable). The reading review is an AI agent's, who did not see the images.
+- Two items that may hold a clear copy or a parallel were not opened: IOR/L/PS/9/67/2 (copies of Malcolm's letters to Minto and to the Secret Committee, 1810-11, 94 pages on the QDL) and IOR/L/PS/9/68/57 (Malcolm to Jones, 15 July 1810) (blocker: workable).
 
 ## Escalation
 
@@ -100,7 +102,8 @@ The decryption files are the unedited output of key K2 on each reader's transcri
 - [x] A second look at the 20 lines and the separators on the images (by an agent who knew the key).
 - [x] A blind reading of the dots above figures (bar not met).
 - [ ] A fresh held-out measure of K2 on a page of 67/75 or 67/91 (same bundle, also noted as not deciphered).
-- [ ] A reader other than the authors for the reading (reading_review is left to the reviewer).
+- [x] A reader other than the authors for the reading: grade B, AI agent, 22 Dec 2026 (sentences only, images not seen).
+- [ ] A clear copy or parallel in IOR/L/PS/9/67/2 and 9/68/57.
 
 ## Credit
 

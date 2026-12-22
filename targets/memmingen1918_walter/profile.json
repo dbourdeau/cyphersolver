@@ -22,7 +22,7 @@
       },
       "length": {
         "tokens": 30,
-        "distinct": 19,
+        "distinct": 27,
         "unit": "mixed",
         "measured": true,
         "file": "transcription.txt"
@@ -31,7 +31,7 @@
         "by": "mixed",
         "source": "Transcribed from HCPortal 926 3410x2265 master scan (https://api.hcportal.eu/media/2839/cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05_adr.jpg, SHA-256 in sources.tsv; crops removed).",
         "image_quality": "good",
-        "notes": "Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Sofie!'. Purple military stamp partially overlaps v48 on line 2."
+        "notes": "Eight pencil lines of mixed digits (0-9) and German Kurrent consonants beneath clear heading 'Memmingen den 7. 4. 18.' and salutation 'Liebe Kösinn!' (uncertain Kurrent, perhaps Cousine). The purple military stamp covers almost all of the digit 3 of B38 on line 2; the first sign of 18g2 on line 3 is over a blot."
       }
     }
   ],
@@ -39,9 +39,9 @@
     "types": [
       "monoalphabetic"
     ],
-    "summary": "Partial alphanumeric monoalphabetic substitution: digits 1-5 replace the five German vowels (a,e,i,o,u) and digits 6-9,0 replace five common sonorants/sibilants (l,m,n,r,s) in alphabetical order. Remaining consonants appear in plain Kurrent, with f representing ch (and initial h in horen).",
+    "summary": "Partial alphanumeric monoalphabetic substitution: digits 1-5 replace the five German vowels (a,e,i,o,u) and digits 6-9,0 replace five common sonorants/sibilants (l,m,n,r,s) in alphabetical order. Remaining consonants appear in plain Kurrent, including the ch ligature.",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 20,
+    "distinct_symbols": 24,
     "diacritics": {
       "used": false
     },
@@ -59,10 +59,10 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
+      "exists": "online",
+      "found": "after reading",
       "used": false,
-      "where": "Catalogue 5457 vetting (2026-12-08) records HCPortal 926 as 'Not solved'; no exact reading in the HCPortal AI Decipherment Register, JOPPA5/hcsolve, or cyphersolver catalogue."
+      "where": "HCPortal AI Decipherment Register entry 2166 (https://ai.hcportal.eu/register/): Eugen Antal with OpenAI GPT-6.2 Sol, extent Complete, submitted 10 Dec 2026, report https://ai.hcportal.eu/register/docs/HCPortal_926_report.pdf. Found on 22 Dec 2026 during the write-up, after this reading was made (19-22 Dec) and not used. The catalogue vetting of 8 Dec 2026 predates it."
     },
     "inputs": [
       "images",
@@ -77,7 +77,7 @@
       "Google Gemini"
     ],
     "first_date": "2026-12-19",
-    "last_date": "2026-12-19"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -111,6 +111,24 @@
       ],
       "what": "control.py runs 5,000 uniform random permutations of the 10-digit mapping against lang/lexicons/de.json.gz (129,075 words): true key 20/31 exact hits (log_freq 155.67) vs null mean 4.42 hits (max 15, log_freq max 92.61); 0/5000 exceedances (verdict: pass).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Transcription corrected on 21-22 Dec 2026 after the PR review of #2796 (AI agent) named the words to re-read: gut ange komen (g5t 18g2 k4728), Las (L10), sontag (048t1g), Bin (B38), Gottfried (G4ttf932d.), and the clear salutation Kösinn instead of Sofie. 31 tokens became 30.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2796, AI agent review): corrected words re-read on the master scan and confirmed; B38 and 18g2 counted as holes (28 of 30, short-text floor); old text of the first transcription removed from key.tsv, profile.json and PRIOR_ART.md; sender line \"Schütze Reisach\" on the address side added; replay and control re-run.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "literature search",
+      "what": "Write-up pass: HCPortal's record 926 now says Solved, and the HCPortal AI Decipherment Register holds a complete earlier reading by Eugen Antal (entry 2166, 10 Dec 2026) with the same key and text. First-break claim withdrawn; card also identified as DECODE R3133.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -118,47 +136,53 @@
       "date": "2026-12-19",
       "model": "de.json.gz",
       "file": "control.py",
-      "tokens": 31,
-      "types": 19,
-      "score": 155.67,
+      "tokens": 30,
+      "types": 27,
+      "score": 220.75,
       "nulls": {
         "random keys": {
           "n": 5000,
-          "mean": 23.75,
-          "max": 92.61,
+          "mean": 27.93,
+          "max": 121.62,
           "p": 0.0002
         }
       },
       "verdict": "pass",
-      "notes": "word_hits=20/31 vs null mean 4.42 (max 15), 0/5000 exceedances; log_freq=155.67 vs null mean 23.75 (max 92.61), 0/5000 exceedances."
+      "notes": "word_hits=28/30 vs null mean 5.28 (max 16), 0/5000 exceedances; log_freq=220.75 vs null mean 27.93 (max 121.62), 0/5000 exceedances."
     },
     "class": "read",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
-    "method_basis": "Recovered from German trigram/lexicon simulated annealing and visual Kurrent verification with no prior key.",
+    "method": "read from existing decipherment",
+    "method_basis": "Eugen Antal had published a complete reading with the same key on 10 Dec 2026 (HCPortal AI register 2166), found after this reading. The key was recovered again here from the ciphertext alone (German trigram and lexicon annealing) without that report.",
     "key_file": [
       "key.tsv"
     ],
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.9333,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "All 30 of 30 cipher words (100.0%) reproduce exactly under the 10-digit vowel/sonorant key and read as coherent German.",
+    "fraction_read_source": "28 of 30 cipher words sure, 2 holes (B38, digit 3 under the stamp; 18g2, first sign over a blot: both signs taken from the sense); short-text floor used. The replay of the signs as transcribed gives 30 of 30.",
     "verification": [
       "key confirms",
       "statistical test"
     ],
-    "key_evidence": "All 10 digits form an ordered vowel+sonorant substitution (1-5 = a,e,i,o,u; 6-9,0 = l,m,n,r,s) verified across 31 tokens with 0/5000 null exceedances.",
+    "key_evidence": "All 10 digits form an ordered vowel+sonorant substitution (1-5 = a,e,i,o,u; 6-9,0 = l,m,n,r,s) verified across 30 tokens with 0/5000 null exceedances.",
     "provenance": "contributed",
     "credits": [
       {
+        "who": "antal_eugen",
+        "role": "prior solution",
+        "date": "2026-12-10",
+        "note": "Complete reading and key with OpenAI GPT-6.2 Sol, HCPortal AI Decipherment Register entry 2166.",
+        "source": "https://ai.hcportal.eu/register/docs/HCPortal_926_report.pdf"
+      },
+      {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-19",
-        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini)."
+        "note": "Feng-Yi (Hamilton) Wang (agp1p7) with AI assistance (Gemini): sign-by-sign transcription, replay and control, and the key recovered again independently of the earlier reading."
       },
       {
         "who": "bourdeau",
@@ -176,11 +200,13 @@
         "decryption": "decryption.txt",
         "state": "read",
         "cipher_words": 30,
-        "holes": 0,
-        "read_share": 1.0,
+        "holes": 2,
+        "read_share": 0.933333,
+        "floor_used": true,
+        "reading_review": {"grade": "A", "by": "PR review of #2796 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Whole card reads as coherent German; checked against the master scan. The 3 of B38 (under the stamp) and the 1 of 18g2 (over a blot) come from the sense; the salutation Kösinn is uncertain."},
         "summary": "Gottfried writes to his cousin (Maria Walter, Mauerstetten) that he arrived back safely, asks to hear from her, and expects to come on leave on Sunday."
       }
     ],
-    "first_break": true
+    "first_break": false
   }
 }

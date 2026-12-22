@@ -3,4 +3,4 @@
 # @L01: [etant] [seul] [jusqua] samedi siquid
 # @L02: [mardi] non
 
-Navré, étant seul jusqu'à samedi, {siquid}, mardi, non.
+Navré, étant [seul] jusq[u'à] samedi, {siquid}, [mardi], non.

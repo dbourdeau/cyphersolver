@@ -1,6 +1,6 @@
 # lionne1670: Hugues de Lionne, Saint-Germain, 21 February 1670 (Archives départementales de l'Isère, 1 J 865): numbers transcribed, period clear text transcribed, alignment test (criterion not reached), partial key (not validated)
 
-Status: criterion not reached by the automatic test; hand alignment across the line breaks done afterwards (post hoc, not validated). The failed test speaks about the line-by-line method, not about whether the key can be recovered. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on three held-out lines. It did not reach the criterion: a control that relearns the key on clear text shifted by one line scored 0.391, above the real score of 0.37. No reading by this project is claimed and none is counted: the letter carries its own clear text, so the sense of the cipher passage is the period decipherer's.
+Status: read from existing decipherment (the clear text of the time written between the lines); key partial, not validated. Criterion not reached by the automatic test; hand alignment across the line breaks done afterwards (post hoc, not validated). The failed test speaks about the line-by-line method, not about whether the key can be recovered. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on three held-out lines. It did not reach the criterion: a control that relearns the key on clear text shifted by one line scored 0.391, above the real score of 0.37. No decipherment by this project is claimed: the letter carries its own clear text and is read from it (91 of the 92 words of the clear text of the time over the cipher passage (L1-L14) are made out without doubt, 98.9%). The four numbers of L15 have no clear text of their own.
 
 ## Source and credit
 
@@ -66,7 +66,7 @@ Post hoc, not measured: same method on L1-L14, segments deduced from the alignme
 
 ## What this folder does not claim
 
-- No reading, decipherment or solution by this project; no validated key. The sense of the passage is the period decipherer's.
+- No decipherment or solution by this project, and no reading with the key; no validated key. The sense of the passage is the period decipherer's.
 - No validation: the clear text is by the same hand as the numbers and some period spellings are approximate.
 - M is an optimistic score on 54 letters (about +/- 0.07).
 - The numbers are not checked by a person against the images.

@@ -30,7 +30,7 @@ Both are on the archive's site in open viewing. The register's clear copy was fo
 
 ## How the key was found
 1. Two transcriptions of scan 0569, the second without sight of the first; they agree on all 234 groups and capitals.
-2. The rule was found from the ciphertext: in each passage the capital that opens it, taken as the setting of a shifted 24-letter alphabet, gives the best 4-gram score of all 48 settings (24 shifts, either direction) in 6 of 6 passages (chance about 8 x 10^-11); 1,000 keys with the 72 numbers shuffled score at best -3.453 per letter against -2.049. The rule was frozen (sha256 bdd6e8cc...) before the clear copy was found.
+2. The rule was found from the ciphertext: in each passage the capital that opens it, taken as the setting of a shifted 24-letter alphabet, gives the best 4-gram score of all 48 settings (24 shifts, either direction) in 6 of 6 passages (chance about 8 x 10^-11); 1,000 keys with the 72 numbers shuffled score at best -3.453 per letter against -2.049 (contributor's test; script not filed; not rerun at the review of 22 Dec 2026, where a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones, P3 and P6). The rule was frozen (sha256 bdd6e8cc...) before the clear copy was found.
 3. The clear copy then tests it: decrypted by the key alone, with the code words left out, 0.899 of the letters agree in order with the clear copy; the best of 1,000 shuffled alphabets under the same rule reaches 0.414 (`parallel/compare.py`).
 4. The six code words have no value from the ciphertext. The clear copy gives each, and each fits every place it occurs: 573 van (3 times), 371 doen (twice; once as "doen" + clear "lick" = doenlick), 355 daer, 564 Trouppes, 569 tijdt, 521 Stadt.
 
@@ -47,7 +47,9 @@ The reading keeps the spelling of the key; word division is ours (the cipher has
 | P6 | rhnfort | r[e]nfort | 39 gives h where e (36, 60 or 84 under S) is meant; clear copy: renfort |
 
 ## Transcription doubts
-None in the groups: the two transcriptions agree on every group and capital. The clear words at the edges of the passages differ slightly between them and are not counted.
+- none: the two transcriptions agree on all 234 groups and capitals
+
+The clear words at the edges of the passages differ slightly between them and are not counted.
 
 ## Remaining gaps
 - [o]f (P2) and r[e]nfort (P6), slips in the cipher - blocker: nothing outside can change what was written; the clear copy shows what was meant.
@@ -55,6 +57,7 @@ None in the groups: the two transcriptions agree on every group and capital. The
 ## Escalation
 - [x] siblings: the 64 register pages that name Crommon (58 in inv. 11670, 6 in 11671), in the archive's machine-read text (21 Dec 2026): no other passage in cipher; searches for each code number find them nowhere else.
 - [x] print: none found.
+- [x] check: `docs/_validate.py` (22 Dec 2026, letters of the key only, 114 types for 225 tokens): underdetermined. The key beats every random key (z 8.4), but a free key fitted to shuffled text scores higher, so on this short text the letter model alone does not decide; the evidence is the register's clear copy.
 - [x] check: the clear copy's lines that cover the passages were read on the archive's full image (scan 0549 right).
 
 ## Provenance and licence

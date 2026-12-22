@@ -6,7 +6,7 @@ Clear text of the letters is in roman type, deciphered text in **bold**. Spellin
 
 Quattro cifre si sono ricevute di V.S. in data degli xi di Xcaduto, et essendo tutti piene di varie notitie hanno conseguito da N.S.re la solita, et a Lei sempre dovuta lode.
 
-**I vanta[g]ei che va procurando per ogni verso ai Cattolici d'Holanda recheranno a V.S. gran premio presso Dio, bene detto, e molta gloria presso il mondo tutto. E pero seguiti pure con la solita incesante sua diligenza a protegerli, et certo che N.S. benedice ogni sua fatica. Intorno poi agli altri affar[i], non resta a N.S. cosa alcuna da doverle ricordare, parendole che la sua esquisiteza non habia bisogno di altro indrizo di quel che in tant[a] evidenza gli soministra la sua prudenza. Aprova poi N.S. la maniera con la quale V.S. si e governata con il ministro di Francia, non essendo bene spesso riuscibile di otener da ciascuno tutto quel che si vorrebe.**
+**I vanta[g]i che va procurando per ogni verso ai Cattolici d'Holanda recheranno a V.S. gran premio presso Dio benedetto, e molta gloria presso il mondo tutto. E pero seguiti pure con la solita incesante sua diligenza a protegerli, et certo che N.S. benedice ogni sua fatica. Intorno poi agli altri affar[i], non resta a N.S. cosa alcuna da doverle ricordare, parendole che la sua esquisiteza non habia bisogno di altro indrizo di quel che in tant[a] evidenza gli soministra la sua prudenza. Aprova poi N.S. la maniera con la quale V.S. si e governata con il ministro di Francia, non essendo bene spesso riuscibile di otener da ciascuno tutto quel che si vorrebe.**
 
 ## f. 10r — 9 January 1649
 
@@ -36,7 +36,7 @@ Le lre cifre di V.S. contengono le medesime sospensioni de' trattati senza che s
 
 **et puo essere che le novita seguite in Francia tengano in collo molt[e] cose le quali forsi per altro si sariano potute incaminare.**
 
-L'assistenza di V.S. in maniera tanto esquisita potrà sempre invitar gl'interessati alla trattat.ne
+L'assistenza di V.S. in maniera tanto esquisita potrà sempre invitar gl'interessati alla trattat.ne, e questo reca grandissima consolatione alla Santità Sua.
 
 ## f. 38r — 13 February 1649
 

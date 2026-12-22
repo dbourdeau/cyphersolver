@@ -9,7 +9,7 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `6 4 16 22 21 6, 20 22 17 19 : 17 19 10 6 19 6. 6 4 19 10.`
 - **Mechanical decode**: `ecoute supr priere ecri`
-- **Reading**: Écoute, [suprême] prière, écris.
+- **Reading**: Écoute, [suprême] prière, [écris].
 - **Translation**: Listen, supreme prayer: write.
 
 ## Paleographical & Cryptanalytic Notes

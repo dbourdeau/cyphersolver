@@ -37,7 +37,7 @@
   },
   {
    "id": "mssEC35-19nov1863",
-   "read": "read",
+   "read": "read in part",
    "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 35 (\"Dana\" ledger), telegrams D01-D03, pp. 16, 20",
    "date": "19 Nov 1863",
    "year": 1863,
@@ -169,26 +169,46 @@
    "kind": "verification",
    "what": "Dana's clear drafts of D14, D18 and D20 (M473 roll 86), found after the readings were frozen, compared with the readings from Book No. 1: the 32 code words that stand for something in the drafts all agree.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3030, AI agent review): every file rebuilt by the scripts; counts, hashes and time stamp of the frozen test hold (scorer not rerun); ledger pp. 20 and 95 and Book No. 2 p. 28 compared with the images, no difference. D01-D04 recorded apart as read from existing clear texts; the three inferred words of D01-D03 now count as holes (19 of 22; 798 of 801 overall).",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read",
+  "class": "read in part",
   "key": "recovered",
   "method": "read with known key",
-  "method_basis": "Cipher Books Nos. 2 and 1 in the same papers, the book fixed for each telegram by its time and day words and its names (D05-D20, 776 code words). Of the 25 code words of D01-D04, whose book is not held, 22 were matched word for word from clear texts of the same telegrams (16 from the Official Records, 6 from Stanton's draft of D03); John (twice) and Judah = Washington are inferred from their place in the heading.",
+  "method_basis": "Cipher Books Nos. 2 and 1 in the same papers, the book fixed for each telegram by its time and day words and its names (D05-D20, 776 code words). Of the 25 code words of D01-D04, whose book is not held, 22 were matched word for word from clear texts of the same telegrams (16 from the Official Records, 6 from Stanton's draft of D03); John (twice) and Judah = Washington are inferred from their place in the heading and counted as holes.",
+  "parts": [
+   {
+    "label": "D05-D20, sixteen telegrams of 1864 (776 code words)",
+    "method": "read with known key",
+    "extent": "complete",
+    "basis": "Cipher Books Nos. 2 (twelve telegrams) and 1 (four telegrams), held in the same papers"
+   },
+   {
+    "label": "D01-D04, four telegrams of November 1863 (25 code words)",
+    "method": "read from existing decipherment",
+    "extent": "partial",
+    "basis": "clear texts of the time laid beside the ledger (Official Records for 16 code words, Stanton's draft for 6); the code book is not held; three words inferred from their place in the heading are holes"
+   }
+  ],
   "key_evidence": "The books themselves (mssEC 43, 47, 48), the Official Records print of sixteen telegrams and the senders' clear drafts of the other four. 22 of the 801 values rest on a clear text by matching (D01-D04), which is a period text and not a decoding; three are inferred. Asia and Dawn have a second clear text in mssEC 34. Every code word that occurs has a value; the book of D01-D04 itself is not found.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 1.0,
+  "fraction_read": 0.996,
   "fraction_read_method": "measured",
-  "fraction_read_source": "work/counts.tsv: code words with a value, of all code words (801 of 801; 798 without three inferred from their place in the heading; 776 without any value of D01-D04; 712 without those and without near spellings)",
+  "fraction_read_source": "work/counts.tsv: code words read, of all code words (798 of 801; the three inferred from their place in the heading, all in D01-D03, are counted as holes; 776 without any value of D01-D04; 712 without those and without near spellings)",
   "fraction_read_unit": "words",
   "codes_open": {
-   "open": 0,
+   "open": 2,
    "total": 312,
-   "tokens_open": 0
+   "tokens_open": 3
   },
   "verification": [
    "independent clear copy",
@@ -200,7 +220,13 @@
    "verdict": "not applicable",
    "notes": "No key was fitted to the text: the values come from the period books, three printed telegrams, one clear draft and the same book in other ledgers. Control: test/test_run1.txt and test_run2_after.txt."
   },
-  "gaps": [],
+  "gaps": [
+   {
+    "item": "D01-D03: John (twice) and Judah, 3 of 22 code words",
+    "blocker": "no-key-material",
+    "detail": "Washington by their place in the heading, not word for word; the code book of November 1863 has not been found."
+   }
+  ],
   "texts": [
    {
     "doc": "mssEC35-read",
@@ -210,6 +236,12 @@
     "reading": "reading/telegrams_read.md",
     "language": "en",
     "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3030 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "D04-D20 read as sentences: coherent English throughout; two words left out by the clerk are marked."
+    },
     "read_share": 1.0,
     "cipher_words": 779,
     "holes": 0,
@@ -223,12 +255,18 @@
     "decryption": "work/decode_19nov1863.txt",
     "reading": "reading/telegrams_19nov1863.md",
     "language": "en",
-    "state": "read",
-    "read_share": 1.0,
+    "state": "read in part",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3030 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "D01-D03 read as sentences: coherent English; the code words are valued from clear texts of the same telegrams, not from a code book."
+    },
+    "read_share": 0.864,
     "cipher_words": 22,
-    "holes": 0,
+    "holes": 3,
     "summary": "Stanton asks Dana to keep pending plans out of his dispatches and answers his complaints about the railroad superintendent Anderson.",
-    "note": "Most words are clear in the ledger. 19 of the 22 values are matched word for word from a clear text of the same telegram: 13 from print and 6 from Stanton's draft of D03. The other three (John twice, Judah = Washington) are inferred from their place in the heading."
+    "note": "Most words are clear in the ledger. 19 of the 22 values are matched word for word from a clear text of the same telegram: 13 from print and 6 from Stanton's draft of D03. The other three (John twice, Judah = Washington) are inferred from their place in the heading and counted as holes: 19 of 22 (0.864)."
    }
   ],
   "key_file": [
@@ -240,7 +278,7 @@
   "credits": [
    {
     "who": "ajbeling",
-    "role": "solution",
+    "role": "new cipher with solution",
     "date": "2026-12-21",
     "note": "Andrew Beling with AI agents: Book No. 2 whole, the book of each telegram, the readings and the search in print"
    },
@@ -280,6 +318,6 @@
     "note": "Showed that the Official Records print the ledgers' telegrams and give code values (issue #352)"
    }
   ],
-  "notes": "D01-D04 are complete only because their clear texts survive. John (twice) and Judah = Washington are a match by place in the heading, not word for word; without them 798 of 801, and 19 of 22 in D01-D03."
+  "notes": "One folder for three code books, an exception approved for this ledger on 22 Dec 2026, as in eckert1862. D01-D04 could be read only because their clear texts survive. John (twice) and Judah = Washington are a match by place in the heading, not word for word; without them 798 of 801, and 19 of 22 in D01-D03."
  }
 }

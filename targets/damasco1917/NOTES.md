@@ -1,6 +1,6 @@
 # Clave "Damasco": confidential telegram of 5 March 1917 from the Under-Secretary of the Interior to General Manuel M. Diéguez, Governor of Jalisco (catalogue 10815)
 
-Status: read in part (sure words only: 111 of 119 cipher words = 93.3%, under the 95% bar; with the 4 probable words 115 of 119 = 96.6%; with the 3 restored words too, 118 of 119 = 99.2%; 1 word unresolved). **Key recovered from the ciphertext alone**, by a measured test (below). Transcription, search, measurement and reading by the AI agent (Claude, Anthropic) for Brice Dudout (Europe chiffrée), who chose the target and set the rules and is not independent of the reading. Nothing here has been reviewed by a second human; `reading_review` is left to the reviewer.
+Status: read in part (sure words only: 112 of 119 cipher words = 94.1%, under the 95% bar; with the 3 probable words 115 of 119 = 96.6%; with the 3 restored words too, 118 of 119 = 99.2%; 1 word unresolved). **Key recovered from the ciphertext alone**, by a measured test (below). Transcription, search, measurement and reading by the AI agent (Claude, Anthropic) for Brice Dudout (Europe chiffrée), who chose the target and set the rules and is not independent of the reading. Nothing here has been reviewed by a second human; `reading_review` is left to the reviewer.
 
 ## The document
 
@@ -21,18 +21,20 @@ Departures from the project's rules, said plainly: (a) the protocol was hashed o
 
 ## Reading
 
-`reading.md` (Spanish), `translation.md` (English), `decryption.txt` (group by group). Count over the cipher words (119): **111 sure; 4 probable {x}; 3 restored [x]; 1 unresolved ‹adalli›.**
-- Probable: {s}olicitado, inju{s}to, e{s}crúpulo: the group decrypts to r and the transcription, written before any decipherment, had recorded the alternative that gives s (31/32 at P1-14; 20/21 at P1-20; 28/29 at P1-22; the image shows two superimposed strikes in each case); {g}uerra: the first group of P2-09 is half hidden by a punch hole, read 16 by an independent blind re-read of the image (top of the 6 visible; 18 or 19 not excluded).
+`reading.md` (Spanish), `translation.md` (English), `decryption.txt` (group by group). Count over the cipher words (119): **112 sure; 3 probable {x}; 3 restored [x]; 1 unresolved ‹adalli›.**
+- Probable: {s}olicitado, inju{s}to, e{s}crúpulo: the group decrypts to r and the transcription, written before any decipherment, had recorded the alternative that gives s (31/32 at P1-14; 20/21 at P1-20; 28/29 at P1-22; the image shows two superimposed strikes in each case). At P1-20 the 0 and the 1 are typed over each other and their order cannot be told, so "injusto" stays probable (issue #3047).
+- Sure since 22 Dec 2026: guerra. The first group of P2-09 is half hidden by a punch hole; it was read 16 by the blind re-read below (top of the 6 visible) and again in the second transcription of issue #3047. It was counted probable before (111 of 119).
 - Restored: o[f]icial (the group 17 decrypts to v; 27 would give f, both readers see 17, so it may be the clerk's slip); rea[c]cionario (first group of P2-10 illegible, only the "1" is visible; 12 would give c); vot[o] (the passage ends after 'vot', no group for the o).
 - Unresolved: "triunfante ‹adalli›", read "triunfante a dalli" (name or place?).
 Blind re-read: a Sonnet-model agent that saw neither the transcription nor the reading re-read 14 lines on the images (236 groups): 232 identical, 4 left as "?" (no contradicting value); it read no group after the last number of P2-20 (`verification/relecture-image-aveugle.txt`).
+Second transcription (issue #3047, 21 Dec 2026): Ben Hammersley had both sheets transcribed again by an AI agent. It agrees with ours at 685 of 687 group positions (the 687 include the two groups we had left illegible, at P2-09 and P2-10; our count of 685 leaves them out). It was not made blind to this work (see #2816 and #2835), so it confirms the transcription but is not counted as a separate check of the reading.
 
 ## Transcription doubts
 
 - 31? (P1-14, 1st group) - read: 31; checked: image (superimposed strikes), decode, blind re-read; 32 gives "solicitado": probable.
 - 20? (P1-20, 5th group) - read: 20; checked: image, decode; 21 gives "injusto": probable; the blind re-read proposes 28 or 29 under the overstrike, which would not.
 - 28? (P1-22, 2nd group) - read: 28; checked: image, decode; 29 gives "escrúpulo": probable.
-- 1?? (P2-09, 1st group) - read: illegible; blind re-read 16; checked: image, decode; 16 gives g: probable.
+- 16 (P2-09, 1st group) - read: 16 (first noted illegible, punch hole); checked: image (blind re-read and second transcription of issue #3047, both 16), decode; 16 gives g: sure.
 - 1?? (P2-10, 1st group) - read: illegible; checked: image, decode; 12 would give c: restored.
 - 17 (P1-14, 17th group) - read: 17 by both readers; checked: image (transcriber and blind re-read, which also gives 17, not re-opened in the maintainers' review), decode (17 gives v in "oficial"; 27 would give f); restored.
 - 12 (P2-17, last group, edge of the page) - read: 12; checked: image (transcriber, and the blind re-read gives "13 or 12", cut by the right edge, 13 retained, not re-opened in the maintainers' review), decode (13 gives "revoludionarias", 12 gives "revolucionarias"); 12 kept (sure by sense).
@@ -41,7 +43,7 @@ Other doubts of the transcription (P1-08, P1-11, P2-03, P2-07, P2-20 and the lef
 ## Remaining gaps
 
 - ‹adalli› (P1-11, one word; letters certain, read "a dalli") - blocker: workable; a name or place: a search of the 1917 Jalisco candidates and officials could name it.
-- Three restored letters (o[f]icial, rea[c]cionario, vot[o]) and the four probable words - blocker: needs-physical-access; the watermarked scan does not settle 17/27, the P2-10 group or the overstruck groups; a reading of the original would.
+- Three restored letters (o[f]icial, rea[c]cionario, vot[o]) and the three probable words - blocker: needs-physical-access; the watermarked scan does not settle 17/27, the P2-10 group or the overstruck groups; a reading of the original would.
 - Who signed the 5 March telegram, and who "Joaquín" is (from the pp. 3-7 reading): p. 5 quotes a reply of 7 March 1917 signed "Aguirre Berlanga" by the Under-Secretary in charge of the Office, which is consistent with, but does not prove, that he signed the 5 March telegram (first name not given on these pages; the lead "Joaquín Aguirre Berlanga" above stays unverified and the "Manuel" of the other source is not settled either). It does not say who "Joaquín" is nor which election the cipher telegram means. - blocker: workable; pp. 8-13 of the PDF are not yet read, and a source naming the signatory and the election may settle it.
 
 The unresolved word; the three restored letters; a reading of the 17 / 27 and the P2-10 group on the original (not the watermarked scan) would settle them. A second human reading is missing. Who "Joaquín" is and which election this is are not established: the text says only "diputado" and "the sixteenth electoral district". A possible lead, unverified (one weak secondary source, a Wikipedia mirror, and not confirmed for 1917): a "Joaquín Aguirre Berlanga" is listed for the 16th federal district of Jalisco (1916-17, constituent congress); a Manuel Aguirre Berlanga is described as Under-Secretary of the Interior under Carranza in 1917 (dates not confirmed for 5 March). The sheet is not read as saying more than the text.

@@ -1,6 +1,6 @@
 # orleans1706: Philippe d'Orléans, Grenoble, 30 October 1706 (Archives départementales de l'Isère, 1 J 1300): numbers transcribed, period clear text transcribed, alignment test, partial key (not validated)
 
-Status: partial key, not validated. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on four held-out lines. Its initial criterion was not reached; a corrected criterion, declared before the run, was reached (see "The criterion was corrected" below). A hand alignment across the line breaks was made afterwards (post hoc, not validated). No reading by this project is claimed and none is counted: the letter carries its own clear text, so the sense of the letter is the period decipherer's, not ours.
+Status: read from existing decipherment (the clear text of the time written between the lines); key partial, not validated. The numbers (two blind model readers, consensus) and the clear text written between the lines by the period hand are transcribed. One alignment test was run on four held-out lines. Its initial criterion was not reached; a corrected criterion, declared before the run, was reached (see "The criterion was corrected" below). A hand alignment across the line breaks was made afterwards (post hoc, not validated). No decipherment by this project is claimed: the letter carries its own clear text and is read from it (about 111 of the 119 words of the clear text of the time (L1-L16) are made out without doubt, 93.3%). The two numbers of L17 have no clear text.
 
 ## Source and credit
 
@@ -95,7 +95,7 @@ Post hoc, not measured: the same method on L1-L16, segments deduced from the ali
 
 ## What this folder does not claim
 
-- No reading, decipherment or solution by this project. The sense of the letter is the period decipherer's.
+- No decipherment or solution by this project, and no reading with the key. The sense of the letter is the period decipherer's.
 - No validation of the key: no pair is given by number, and the clear text is of the same hand as the numbers, so it is unknown whether it follows the cipher's own table.
 - M is not an accuracy of reading; it is an optimistic alignment score on 64 letters (per line 0.26 to 0.67).
 - Apart from the contributor's one reading of 24 places, the numbers are not checked by a person against the images.

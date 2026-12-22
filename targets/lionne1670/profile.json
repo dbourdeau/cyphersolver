@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "adi-1J865",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Archives départementales de l'Isère, 1 J 865",
    "date": "21 Feb 1670",
    "year": 1670,
@@ -139,13 +139,22 @@
    "kind": "literature search",
    "what": "DECODE public record list and Cryptiana (blog search and article texts) searched by name, place, shelfmark and year; terms and results in NOTES.md. Nothing for this letter or its cipher.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #2996, AI agent review): the outcome is set to read from existing decipherment, key partial. The clear text of the time was read in French and against the translation: 91 of the 92 words of the clear text of the time over the cipher passage (L1-L14) are made out without doubt. The four numbers of L15 have no clear text of their own. The alignment test and the hand alignment are unchanged and the key stays not validated.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "already solved",
   "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The content is the period decipherer's (existing); no reading of ours is claimed and none is counted. Criterion of the automatic line-by-line test not reached (this speaks about the method, not about whether the key can be recovered): a shifted-line control (0.391) beat the measured score (0.37).",
+  "method": "read from existing decipherment",
+  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The text is read from the decipherment of the time written between the lines; no decipherment of our own is claimed. Criterion of the automatic line-by-line test not reached (this speaks about the method, not about whether the key can be recovered): a shifted-line control (0.391) beat the measured score (0.37).",
+  "fraction_read": 0.989,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "91 of the 92 words of the clear text of the time over the cipher passage (L1-L14) are made out without doubt; it measures how well the decipherment of the time is made out, not a decipherment with the partial key.",
   "contribution": [
    "transcription"
   ],
@@ -191,11 +200,22 @@
     "label": "Hugues de Lionne, Saint-Germain, 21 February 1670",
     "transcription": "transcription.txt",
     "contemporary": "epoch_clear.txt",
+    "decryption": "epoch_clear.txt",
+    "reading": "clear_modernized_fr.txt",
     "translation": "translation_en.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "The writer sends a copy of his reply to a letter of the abbé Fantoni; the cipher passage tells the addressee that the King exhorts his friends to keep quiet and live well with the elected King rather than stir up new troubles, in which the King could take no part. Summary of the period clear text, not of our reading.",
-    "note": "No decryption by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
+    "state": "read",
+    "read_share": 0.989,
+    "cipher_words": 92,
+    "holes": 1,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2996 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The clear text of the time over the cipher passage was read in French and against the translation: one connected sentence, with one doubtful word ('ses', L13). The autograph postscript is in clear, is only partly legible, and is not counted."
+    },
+    "summary": "The writer sends a copy of his reply to a letter of the abbé Fantoni; the cipher passage tells the addressee that the King exhorts his friends to keep quiet and live well with the elected King rather than stir up new troubles, in which the King could take no part. Summary of the clear text of the time.",
+    "note": "No decipherment by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
    }
   ],
   "key_file": "key_hand.tsv",

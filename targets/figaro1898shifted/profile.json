@@ -159,8 +159,9 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "found": "after reading",
-      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 294, 297, 448–450) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 1898-1899 2 family)."
+      "found": "before attempt",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 294, 297, 448–450) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 1898-1899 2 family); pointers via issue #2435.",
+      "used": false
     },
     "inputs": [
       "images",
@@ -199,6 +200,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2973, AI agent review): control.py path fixed and the five controls re-run (z = 4.60, 5.61, 5.88, 7.25, 7.83, 0/5,000); prior_solution restored to the author's first record (found before the attempt through issue #2435, not used), which a later revision had changed to \"after reading\"; words left open counted as holes (10 of 33); expansions bracketed in the readings.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -250,12 +257,13 @@
     "texts": [
       {
         "doc": "6139",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Telegraphic; four of six words are expansions, tm is open and there is an unread mark at the right edge."},
         "language": "fr",
         "state": "read in part",
-        "summary": "Suffering, waiting, begging, write; love you madly.",
-        "read_share": 0.333333,
+        "summary": "Suffering, waiting, begging, write; [tm, open] madly.",
+        "read_share": 0.166667,
         "cipher_words": 6,
-        "holes": 4,
+        "holes": 5,
         "transcription": "notices/6139/transcription.txt",
         "decryption": "notices/6139/decryption.txt",
         "reading": "notices/6139/reading.md",
@@ -263,6 +271,7 @@
       },
       {
         "doc": "6141",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear."},
         "language": "fr",
         "state": "read in part",
         "summary": "Forgetting you torments me; hard to live like this.",
@@ -276,6 +285,7 @@
       },
       {
         "doc": "6143",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear, but fai : t may be fai[re] t[ant] or fai[s]-t[u]."},
         "language": "fr",
         "state": "read in part",
         "summary": "Tell me what is wrong with you to make me suffer so much.",
@@ -289,6 +299,7 @@
       },
       {
         "doc": "6144",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; ecoute and priere are exact, the rest is expansion."},
         "language": "fr",
         "state": "read in part",
         "summary": "Listen, supreme prayer, write.",
@@ -302,12 +313,13 @@
       },
       {
         "doc": "6146",
+        "reading_review": {"grade": "B", "by": "PR review of #2973 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "The opening, pleure av[ec] t[oi], makes sense; cherit and sou are left open."},
         "language": "fr",
         "state": "read in part",
         "summary": "Weeping with you, your [cherit] [sou] (right edge cut; left open).",
-        "read_share": 0.285714,
-        "cipher_words": 7,
-        "holes": 5,
+        "read_share": 0.333333,
+        "cipher_words": 6,
+        "holes": 4,
         "transcription": "notices/6146/transcription.txt",
         "decryption": "notices/6146/decryption.txt",
         "reading": "notices/6146/reading.md",
@@ -321,10 +333,10 @@
       "notices/6144/key.tsv",
       "notices/6146/key.tsv"
     ],
-    "fraction_read": 0.3939,
+    "fraction_read": 0.303,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 5 notices (93 units): 13/33 words exact (39.4%), 20 marked telegraphic expansions or open spans.",
+    "fraction_read_source": "10 of 33 cipher words sure, 23 holes: 20 telegraphic expansions and 3 words left open in braces (tm in #6139, cherit and sou in #6146). The replay across 5 notices (93 units) gives 13/33 words exact, 20 marked.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
@@ -333,7 +345,7 @@
     },
     "gaps": [
       {
-        "item": "Dense telegraphic abbreviations across #6139/#6141/#6143/#6144/#6146 and open spans {cherit}/{sou} at the cut right edge of #6146",
+        "item": "Dense telegraphic abbreviations across #6139/#6141/#6143/#6144/#6146 and open spans {tm} in #6139 and {cherit}/{sou} at the cut right edge of #6146",
         "blocker": "too-short"
       }
     ]

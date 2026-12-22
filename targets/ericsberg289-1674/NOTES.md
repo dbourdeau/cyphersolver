@@ -1,6 +1,6 @@
 # Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers with period glosses (Riksarkivet, Ericsbergsarkivet vol. 289, A0040370)
 
-Status: in progress (transcription of the numbers of four letters by two readers; the period interlinear decipherment re-read as running Swedish on 22 Dec 2026; number table version 2 validated twice, each time once against held-out glosses; version 3, set from the corrected glosses, not measured; no independent reading claimed; no write-up)
+Status: in progress (read from existing decipherment, the interlinear one of 1674; key partial; transcription of the numbers of four letters by two readers; the period interlinear decipherment re-read as running Swedish on 22 Dec 2026; number table version 2 validated twice, each time once against held-out glosses; version 3, set from the corrected glosses, not measured; no decipherment of our own claimed; no write-up)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/289 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040370/manifest`, 408 images, caption *Karl XI:s brev till Bengt Oxenstierna*). The letters are from King Karl XI at Stockholm to his extraordinary legate Bengt Oxenstierna at Vienna. Cipher numbers are on images 109, 111, 112 (letter of 21 Oct 1674), 123, 126, 127 (30 Oct 1674), 128-132 (18 Nov 1674) and 135 (2 Dec 1674; images 133, 134 and 136 hold the clear text of that letter, and a folded flap on 134 shows the left ends of the number lines of 135). An arrival note on the letter of 30 Oct (images 124-125, seen at low resolution in a triage, not transcribed here) gives its presentation at Vienna on 26 Nov 1674. No image is reproduced or copied into this folder.
 
@@ -11,6 +11,8 @@ Claimed (all measured, see below): a transcription of the numbers and glosses by
 Added on 22 Dec 2026: the period decipherment written between the lines, re-read as running Swedish (`glosses_corrected.tsv`), and a table set from it (`key_v3_from_corrected_glosses.tsv`); see the section "The glosses are a running decipherment".
 
 Not claimed: a first reading of the letters (a contemporary had deciphered them between the lines), a complete key, or a measured accuracy for table version 3. The deciphering hand is not identified, and it can itself be wrong in places.
+
+Outcome (22 Dec 2026): **read from existing decipherment**, key state partial. The text comes from the interlinear decipherment of 1674, which covers every enciphered word we can make out. Of its 383 words, 331 (86.4%) are read with no doubtful letter: 98 of 111 (21 Oct), 77 of 89 (30 Oct), 137 of 164 (18 Nov) and 19 of 19 (2 Dec). The number table was recovered from that decipherment and adds no word to the text.
 
 ## Prior art
 
@@ -66,7 +68,7 @@ Result (one run, `measurement_D/sortie/mesure_D_brut.txt`):
 
 By type of group (A, B): letter-for-letter groups 0.70, 0.64; mixed groups 0.62, 0.57; single numbers over a word (5 known each) 0 of 5 and 1 of 5. By gloss quality: confident glosses 0.77 and 0.74, doubtful glosses 0.57 and 0.51. Doubtful glosses make up about two thirds of the groups measured (98 of 146 for A). With strict scoring (every number must be one letter, no tolerance), for reference only: A 49 of 380, B 42 of 375.
 
-Class: **table partially validated against the contemporary glosses.** Not read, not deciphered.
+Class of this measurement: **table partially validated against the contemporary glosses.** The measurement reads no text; the text of the letters is read from the decipherment of 1674.
 
 Deviations reported without changing the verdict:
 
@@ -109,7 +111,7 @@ Result (one run, `measurement_E/sortie/mesure_E_brut.txt`):
 | A | 18 | 64 | 37 (0.58) | 24 | **0.649** | 0.216 / 0.108 | 0 of 200 | met |
 | B | 18 | 62 | 33 (0.53) | 22 | **0.667** | 0.273 / 0.091 | 0 of 200 | met |
 
-Class: **glosses predicted: table partially validated against the contemporary glosses.** Not read, not deciphered.
+Class of this measurement: **glosses predicted: table partially validated against the contemporary glosses.** The measurement reads no text; the text of the letters is read from the decipherment of 1674.
 
 Detail (A, B; descriptive, not part of the criterion): confident glosses 0.85 and 0.80, doubtful glosses 0.54 and 0.61 (about two thirds of the groups measured have a doubtful gloss: 11 of 18 for A, 12 of 18 for B); letter-for-letter groups 13 of 15 and 10 of 10 known numbers correct; mixed groups 0.52 and 0.55; whole-word groups: one known number in the 2 groups of each reader, 0 correct. With strict scoring, for reference only: A 13 of 37, B 10 of 33.
 

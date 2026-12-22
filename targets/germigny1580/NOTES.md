@@ -18,6 +18,10 @@ Homophonic substitution with a few word signs (que, qu'il, par, la/le, les, ilz)
 2. 2 Nov 2026: 16 lines (view 32, 15 lines; view 285, 1 line) transcribed in four passes (first reading, independent second reading, consensus after blind sheets answered by Brice Dudout on glyph shapes only, third pass on minims with rules hashed before use). Values fitted by EM alignment seeded with Tomokiyo's table. Agreement of the decoded learning lines with their clear text: 0.64 (table alone 0.50), far under the 0.90 that was set as the condition for measuring. At the time no measure was run and the lines of view 64 were left intact.
 3. 19 Dec 2026: PROTOCOLE-GERMIGNY.md hashed (01:58:29 CET); key frozen (4d38038f...); one reading of the six first enciphered lines of view 64 frozen (0b3f83a4..., 01:58:42 CET); then the printed text of Charriere was used for the single measure run. AVENANT-1.md (hashed before the measure) fixes the clear window to the first 6000 characters of the printed letter.
 
+## Names in the freeze lists
+
+`m2/GEL-1.sha256` names `outils/dec.py` and `outils/mesure.py`, and `m3/GEL-3.sha256` names `../outils/dec.py`. These are the files now at `m2/dec.py` and `m2/mesure.py` (same hashes, checked in the review of PR #3034, 22 Dec 2026).
+
 ## Freeze: local only
 
 The convention of pull request #1014 (freeze manifest out of the machine before the measure) was **not respected**: hashes are in local files; their first public appearance is this pull request.

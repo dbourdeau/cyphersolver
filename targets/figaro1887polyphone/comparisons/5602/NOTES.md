@@ -9,11 +9,11 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `3640g 0727 3623 282 26992636 17 361721 68201 68201.`
 - **Mechanical decode**: `bageh dida hieh ici eheibbei dj jidjeh jaice jaice`
-- **Reading**: {Lager} [dîna] hier ici ; oreilles dû [tinter]. T'aime, t'aime.
-- **Translation**: Lager dined here yesterday; your ears must have been ringing. Love you, love you.
+- **Reading**: {Lager?} {dîna?} hier ici ; oreilles dû [tinter]. T'aime, t'aime.
+- **Translation**: [Lager?] [dined?] here yesterday; your ears must have been ringing. Love you, love you.
 
 ## Paleographical & Cryptanalytic Notes
-Unheaded 42-symbol notice in the 1888 reversed polyphonic series (open in catalogue.json; solved via the published figaro1887polyphone table). In opening group 3640g, trailing g is a compositor misreading of handwritten 9 (= l), matching 36409 = Lager in sibling notice #5668 (1888-09-21).
+Unheaded 42-symbol notice in the 1888 reversed polyphonic series (read before, see Prior art; decoded here with the published figaro1887polyphone table). In opening group 3640g, trailing g is taken as a compositor misreading of handwritten 9 (= l). `36409` in sibling notice #5668 (1888-09-21) agrees with that, but the two groups do not confirm the name.
 
 ## Prior art & uncertainty
-- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md`, line 392); *Lager* and *dîna* are uncertain (left open/queried by Reinhard).
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md`, line 392); *Lager* and *dîna* are uncertain (Reinhard leaves `3640g` open and queries `0727` as *Nina ?*).

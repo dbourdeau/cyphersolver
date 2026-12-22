@@ -98,7 +98,7 @@
     "key-structure hypothesis",
     "language-model scoring"
    ],
-   "what": "The capital that opens each passage, taken as the setting of a shifted 24-letter alphabet, is the best of 48 settings in 6 of 6 passages (chance about 8e-11); 1,000 shuffled number assignments score at best -3.453 per letter against -2.049. Rule frozen before the clear copy was found.",
+   "what": "The capital that opens each passage, taken as the setting of a shifted 24-letter alphabet, is the best of 48 settings in 6 of 6 passages (chance about 8e-11); 1,000 shuffled number assignments score at best -3.453 per letter against -2.049 (contributor's test; script not filed; not rerun by the maintainers). Rule frozen before the clear copy was found.",
    "result": "worked"
   },
   {
@@ -116,9 +116,16 @@
    "kind": "reading",
    "what": "52 of 54 cipher words read, the six code words (nine occurrences) glossed by the clear copy; 43 of 54 by the key alone.",
    "result": "worked"
-  }
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3045, AI agent review): counts, key replay and the comparison with the clear copy reproduce (52 of 54 words with the six code words from the clear copy, 43 of 54 by the key alone). The 48-settings test and its scores were not rerun: script, language model and rule file are not filed; a quick test with a modern Dutch model put the claimed setting first in 4 of 6 passages and second in the two short ones. Six passages seen on scan 0569. English of 'twee duysent ruiters off drie off meerder volck' corrected.",
+   "result": "partial"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 225 tokens, 114 types, nl-modern order 4: reading -3.264 per letter; random keys -5.722 (z 8.4); key annealed onto shuffled ciphertext best -2.156 (mean -2.22, z -16.7); annealer on the real text -2.304. Verdict: underdetermined.", "result": "partial"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "nl-modern", "file": "validation.tsv", "tokens": 225, "types": 114, "tokens_per_type": 1.97, "score": -3.264, "nulls": {"random keys": {"n": 200, "mean": -5.722, "sd": 0.294, "max": -4.932, "z": 8.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.22, "sd": 0.062, "max": -2.156, "z": -16.7, "p": 1.0}}, "power": -2.304, "verdict": "underdetermined", "notes": "claimed per-occurrence score -3.264; polyphony 0.0; 16 unread tokens left out; annealer on the real text from random keys reached -2.304"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -131,12 +138,10 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "52 of 54 cipher words of reading_maastricht.md by count_words.py (COUNTS.json), the code words glossed by the clear copy counted; by the key alone 43 of 54 (0.796).",
-  "verification": [
-   "independent clear copy"
-  ],
+  "verification": ["independent clear copy"],
   "provenance": "contributed",
   "key_file": "key.tsv",
-  "key_evidence": "Capital = best setting in 6 of 6 passages; 0.899 letter agreement with the register's clear copy against at most 0.414 for 1,000 shuffled alphabets.",
+  "key_evidence": "Capital = best setting in 6 of 6 passages (contributor's test; script not filed, not rerun); 0.899 letter agreement with the register's clear copy against at most 0.414 for 1,000 shuffled alphabets.",
   "gaps": [
    {
     "item": "[o]f (P2) and r[e]nfort (P6): slips in the cipher",
@@ -169,6 +174,12 @@
     "translation": "translation_maastricht.md",
     "language": "nl",
     "state": "read",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3045 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "Six passages of coherent Dutch that agree with the register's clear copy as transcribed by the archive. 43 of 54 words by the recovered key alone; nine more from that copy. Passages seen on scan 0569."
+    },
     "read_share": 0.963,
     "cipher_words": 54,
     "holes": 2,

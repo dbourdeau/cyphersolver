@@ -9,8 +9,8 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `n7re78ng i68B 8rfnoj 8jB6jo / fr90 ede`
 - **Mechanical decode**: `etantsel jusq samedi siquid / mar? non`
-- **Reading**: Navré, étant seul jusqu'à samedi, {siquid}, mardi, non.
+- **Reading**: Navré, étant [seul] jusq[u'à] samedi, {siquid}, [mardi], non.
 - **Translation**: Heartbroken, being alone until Saturday; if anything (siquid), Tuesday, no [3 not 2 — where are you? silence].
 
 ## Paleographical & Cryptanalytic Notes
-Prior solution by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026).json with 'No published series key located'; solved jointly from ciphertext alone with #6088, while noting sibling #8424 in catalogue.json). Framed by clear text 'MI.Luchois—navré ... 3 [ede] 2 — où v. t. d. sil — and.', the six enciphered groups decode cleanly under the exact 1893 MI key: n7re78ng = etantsel (étant seul, u omitted), i68B = jusq[u'à], 8rfnoj = samedi, 8jB6jo = siquid (Latin 'si quid' = 'if anything'), fr90 = mar? (0 printed outside the 1..9 tail, most plausibly a slip for o=d in mard[i] following samedi, or j=i in mari), and ede = non ('3 non 2').
+Read before by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026). Framed by clear text 'MI.Luchois—navré ... 3 [ede] 2 — où v. t. d. sil — and.', the six enciphered groups decode cleanly under the exact 1893 MI key: n7re78ng = etantsel (étant seul, u omitted), i68B = jusq[u'à], 8rfnoj = samedi, 8jB6jo = siquid (Latin 'si quid' = 'if anything'), fr90 = mar? (0 printed outside the 1..9 tail, most plausibly a slip for o=d in mard[i] following samedi, or j=i in mari), and ede = non ('3 non 2').

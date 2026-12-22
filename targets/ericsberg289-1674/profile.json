@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "e289-1674-10-21",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 109, 111, 112 (cipher numbers; letter begins before image 108)",
    "date": "21 October 1674",
    "year": 1674,
@@ -41,7 +41,7 @@
   },
   {
    "id": "e289-1674-10-30",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 122-127 (cipher numbers on 123, 126, 127; 125 is a fold view)",
    "date": "30 October 1674",
    "year": 1674,
@@ -77,7 +77,7 @@
   },
   {
    "id": "e289-1674-11-18",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 128-132",
    "date": "18 November 1674",
    "year": 1674,
@@ -113,7 +113,7 @@
   },
   {
    "id": "e289-1674-12-02",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 133-136 (cipher numbers on image 135 only; 133 and 136 carry clear text, 134 clear text and a folded flap that partly duplicates the left ends of the number lines of 135)",
    "date": "2 December 1674",
    "year": 1674,
@@ -281,22 +281,130 @@
    "kind": "transcription",
    "what": "Running Swedish text of the four letters (clear text, period glosses, lacunae kept apart); second reading of the glosses, which saw the numbers but not the table or glosses_corrected.tsv before its freeze: 342 of 389 word positions agree; English and French translations by a model, not reviewed.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #2974, AI agent review): the outcome is set to read from existing decipherment, key partial. The running Swedish and the English translation were read letter by letter: connected prose in all four; 331 of the 383 enciphered words carry no doubtful letter. The measurements of the number table are unchanged. The images were not opened for this step.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "already solved",
   "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The number table was recovered from the contemporary interlinear decipherment of the same letters. The text was readable in its own time; no independent reading is claimed here, and the class stays not read.",
+  "method": "read from existing decipherment",
+  "method_basis": "The number table was recovered from the contemporary interlinear decipherment of the same letters. The text is read from that decipherment, which covers every enciphered word made out (383 words, 331 of them with no doubtful letter); no decipherment of our own is claimed.",
   "key_evidence": "Held-out measurements on the glosses of 18 Nov 1674 (table v1: 0.629 A, 0.581 B against at most 0.22 for 200 permuted controls) and of 2 Dec 1674 (table v2: 0.649 A, 0.667 B against at most 0.273); criteria fixed beforehand met. Leave-one-letter-out cross-validation of v2: 0.662 against 0.174. An earlier measurement on image 112 alone was not conclusive. These measurements use the glosses as the two readers first wrote them; table version 3, set later from the corrected glosses of all four letters, has no held-out test.",
+  "fraction_read": 0.864,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "331 of the 383 enciphered words of the period decipherment are read with no doubtful letter (glosses_corrected.tsv); it measures how well the 1674 decipherment is made out, not a decipherment by the number table.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
+  "first_break": false,
   "verification": [
-   "none"
+   "contemporary decipherment"
   ],
   "provenance": "project",
+  "key_file": [
+   "key.tsv",
+   "key_v3_from_corrected_glosses.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "e289-1674-10-21",
+    "label": "Stockholm, 21 October 1674",
+    "transcription": "transcription_1674-10-21.txt",
+    "decryption": "glosses_corrected.tsv",
+    "contemporary": "glosses_corrected.tsv",
+    "reading": "text_running_swedish.md",
+    "reading_section": "Letter 1: 21 October 1674",
+    "translation": "translation_EN.md",
+    "language": "sv",
+    "state": "read in part",
+    "summary": "Karl XI doubts that the Imperial court will make peace, says he may soon have to declare himself against the Elector of Brandenburg, who has allied with the States General against France, and tells Oxenstierna to finish at Vienna and start for home.",
+    "read_share": 0.883,
+    "cipher_words": 111,
+    "holes": 13,
+    "note": "The text is the interlinear decipherment of 1674, not a decipherment by this project; the share counts the period decipherer's words without a doubtful letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2974 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The opening before image 108 is missing. Read in Swedish and against the translation: the clear and the deciphered passages join into connected sentences (Karl XI may soon declare against the Elector of Brandenburg; the envoy is to hasten home). 13 of 111 words have doubtful letters."
+    }
+   },
+   {
+    "doc": "e289-1674-10-30",
+    "label": "Stockholm, 30 October 1674",
+    "transcription": "transcription_1674-10-30.txt",
+    "decryption": "glosses_corrected.tsv",
+    "contemporary": "glosses_corrected.tsv",
+    "reading": "text_running_swedish.md",
+    "reading_section": "Letter 2: 30 October 1674",
+    "translation": "translation_EN.md",
+    "language": "sv",
+    "state": "read in part",
+    "summary": "Karl XI hopes for peace but may have to turn his armament against Brandenburg; he waits for the King of Denmark to say whether he will stay neutral, sends Count Niels Brahe to Copenhagen, and wants the author of a libel punished.",
+    "read_share": 0.865,
+    "cipher_words": 89,
+    "holes": 12,
+    "note": "The text is the interlinear decipherment of 1674, not a decipherment by this project; the share counts the period decipherer's words without a doubtful letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2974 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "Read in Swedish and against the translation: connected sentences (the resentment against Brandenburg is put off until Denmark answers on its neutrality; Count Niels Brahe goes to Copenhagen). 12 of 89 words have doubtful letters."
+    }
+   },
+   {
+    "doc": "e289-1674-11-18",
+    "label": "Stockholm, 18 November 1674",
+    "transcription": "transcription_1674-11-18.txt",
+    "decryption": "glosses_corrected.tsv",
+    "contemporary": "glosses_corrected.tsv",
+    "reading": "text_running_swedish.md",
+    "reading_section": "Letter 3: 18 November 1674",
+    "translation": "translation_EN.md",
+    "language": "sv",
+    "state": "read in part",
+    "summary": "Karl XI thinks the Imperial court is only gaining time while the Swedish army ruins its own provinces; he has had to resolve to attack Brandenburg, or also Denmark, within weeks, and tells Oxenstierna to leave quickly by the safest road.",
+    "read_share": 0.835,
+    "cipher_words": 164,
+    "holes": 27,
+    "note": "The text is the interlinear decipherment of 1674, not a decipherment by this project; the share counts the period decipherer's words without a doubtful letter.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2974 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "Read in Swedish and against the translation: connected sentences (the Emperor's caresses are thought to be meant to gain time; the envoy is to hasten his departure). 27 of 164 words have doubtful letters, and the construction 'or also Denmark, if' on image 131 is obscure."
+    }
+   },
+   {
+    "doc": "e289-1674-12-02",
+    "label": "Stockholm, 2 December 1674",
+    "transcription": "transcription_1674-12-02.txt",
+    "decryption": "glosses_corrected.tsv",
+    "contemporary": "glosses_corrected.tsv",
+    "reading": "text_running_swedish.md",
+    "reading_section": "Letter 4: 2 December 1674",
+    "translation": "translation_EN.md",
+    "language": "sv",
+    "state": "read",
+    "summary": "The Emperor's answer shows that peace is not in earnest; Karl XI has resolved to let the commander-in-chief go with the army into Brandenburg, and Oxenstierna is to take his leave.",
+    "read_share": 1.0,
+    "cipher_words": 19,
+    "holes": 0,
+    "note": "The text is the interlinear decipherment of 1674, not a decipherment by this project; the share counts the period decipherer's words without a doubtful letter.",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #2974 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "One enciphered passage of 19 words, joined to the clear words around it, reads as a sentence: Karl XI has resolved to let the commander-in-chief go with the army into Brandenburg. No doubtful word in it."
+    }
+   }
+  ],
   "gaps": [
    {
     "item": "63 positions where the two readers differ, and one string doubtful in both (disagreements.tsv)",
@@ -321,7 +429,7 @@
     "detail": "a reader of 17th-century Swedish on the images, first 2 Dec (image 135) and 18 Nov (image 131)"
    }
   ],
-  "notes": "Class not read: no independent reading is claimed; the letters carry a period decipherment (glosses_corrected.tsv). See NOTES.md for the measurements, the deviations and the earlier measurement that did not reach its criterion. Verification is 'none' in the schema's sense; the held-out measurements against the glosses are in key_evidence.",
+  "notes": "Read from the existing decipherment of 1674 (glosses_corrected.tsv); no independent reading is claimed. See NOTES.md for the measurements, the deviations and the earlier measurement that did not reach its criterion. The number table is partial; its held-out measurements against the glosses are in key_evidence.",
   "credits": [
    {
     "who": "dudout",

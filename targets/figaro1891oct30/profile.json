@@ -96,13 +96,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2984, AI agent review): qudne and vitre, left open, counted as holes with the three corrected letters (5 of 10 words sure); notes that still read qudne as qui ne corrected; prior readings named in the method basis.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "Zero-free-parameter 25-letter French Caesar shift (-15 mod 25, omitting w) confirmed across all five alphabetic clusters, aligning syntactically with clear 'Rome' and 'me' and passing 5,000-trial permutation control.",
+    "method_basis": "Key and reading published before by Reinhard and Navarro Leiva; zero-free-parameter 25-letter French Caesar shift (-15 mod 25, omitting w) confirmed across all five alphabetic clusters, aligning syntactically with clear 'Rome' and 'me' and passing 5,000-trial permutation control.",
     "contribution": [
       "transcription"
     ],
@@ -142,12 +148,13 @@
     "texts": [
       {
         "doc": "7209",
+        "reading_review": {"grade": "B", "by": "PR review of #2984 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Half the words are sure and give the sense (recovered from bronchitis, will be in Rome, adore you); qudne and vitre are left open."},
         "language": "fr",
         "state": "read in part",
         "summary": "COCO: recovered from serious bronchitis, shall be [in] Rome; [qudne] care for me [2] [vitre]; adore you darling.",
-        "read_share": 0.7,
+        "read_share": 0.5,
         "cipher_words": 10,
-        "holes": 3,
+        "holes": 5,
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
@@ -157,10 +164,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.7,
+    "fraction_read": 0.5,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay: 7 of 10 cipher words exact (70.0%), 3 holes (3 single-letter slips retabl[i], sera[i], ad[o]re plus 2 open spans qudne, vitre).",
+    "fraction_read_source": "5 of 10 words sure; 5 holes (retabl[i], sera[i], ad[o]re; qudne, vitre open). The replay gives 7/10 words equal to the key output.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",

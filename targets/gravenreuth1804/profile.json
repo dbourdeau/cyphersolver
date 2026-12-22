@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "5",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 244-246",
    "date": "15 May 1804",
    "year": 1804,
@@ -41,7 +41,7 @@
   },
   {
    "id": "6",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 248-249",
    "date": "1 Jun 1804",
    "year": 1804,
@@ -427,6 +427,12 @@
    ],
    "what": "Frozen key of 1804, unchanged, on one page of Wien 778, despatch no 4 of 1 Mar 1805 (image 189 right), against its interlinear clear text: 86 of 203 groups found, 0.889, best of 200 permuted keys 0.256, bar 0.85. This page only; reading 1 not fully blind (bits of the clear text glimpsed, a few frequent groups known), freeze local. A second reader, from masked strips, has the same figures in 204 of 207 groups and scores 0.909 (best permuted key 0.250), with the clear text of reading 1. 17 proposed pairs kept apart, not added to the key.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3037, AI agent review): the measures replay (no 11 held out 0.944, best permuted key 0.268; Wien 778 no 4 0.889, control 0.256), the counts of the key-only reading hold (411 of 548 words, 334 without the probable ones) and nine lines each of images 245 and 255 agree with the scans. Nos 5 and 6 are marked read, on their minutes in clear of 1804; nos 8 to 12 wait for English translations.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -440,10 +446,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.75,
+  "fraction_read": 1.0,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading/n05_key_only.md and n06_key_only.md: 411 of 548 words of the two ends, read with the key alone before the minutes were seen; an open group counts as one word. The words of the minutes are not counted. The whole text of nos 5 and 6 is known from the minutes.",
+  "fraction_read_source": "Nos 5 and 6 only, measured on the minutes in clear of 1804, which give their whole text. Key alone: 411 of 548 words (0.750) of the two ends, 334 without the probable ones (0.610), read before the minutes were seen (reading/n05_key_only.md and n06_key_only.md; an open group counts as one word). Nos 8 to 12 are not counted: their clear texts are not translated yet.",
   "codes_open": {
    "open": 109,
    "total": 526,
@@ -478,6 +484,16 @@
     "item": "sharp image of the Bavarian table of 1805",
     "blocker": "not-attempted",
     "detail": "compared from a 368 x 455 photograph only (exhibition Bayern-Frankreich, 57 B): 0 of 32 common values agree, single figures often doubtful"
+   },
+   {
+    "item": "nos 8 to 12: known from their clear texts of the time; English translations not made",
+    "blocker": "workable",
+    "detail": "with a translation of each they can be marked as read from the decipherment of the time"
+   },
+   {
+    "item": "verification/transcription_b/keyonly_check.py and compare.py need inputs that are not in the folder",
+    "blocker": "workable",
+    "detail": "the earlier version of the two key-only reading files (commit 54fddbfb452) and the folder wien777-transcription-B; to be supplied by the contributor"
    }
   ],
   "texts": [
@@ -490,9 +506,15 @@
     "language": "fr",
     "reading": "reading/n05.md",
     "translation": "reading/n05_en.md",
-    "state": "read in part",
-    "read_share": 0.749,
-    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is what the key alone gave for the end (reading/n05_key_only.md).",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3037 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The text read is the minute in clear of 1804, coherent French throughout, with two doubtful words. It is not a decipherment. What the key alone gave for the end of the despatch has holes in most sentences and is kept apart."
+    },
+    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is measured on the minute. The key alone gave 253 of 338 words, 0.749, for the end (reading/n05_key_only.md).",
     "summary": "The Elector's answer to the Russian offer of good offices with Vienna: accept through Razumovsky, avoid the immediate nobility and Eichstätt, treat at Vienna, settle all claims in one act and gain time."
    },
    {
@@ -504,9 +526,15 @@
     "language": "fr",
     "reading": "reading/n06.md",
     "translation": "reading/n06_en.md",
-    "state": "read in part",
-    "read_share": 0.752,
-    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is what the key alone gave for the end (reading/n06_key_only.md).",
+    "state": "read",
+    "read_share": 1.0,
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3037 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The text read is the minute in clear of 1804, coherent French throughout, with no doubtful word. It is not a decipherment. What the key alone gave for the end of the despatch has holes in most sentences and is kept apart."
+    },
+    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is measured on the minute. The key alone gave 158 of 210 words, 0.752, for the end (reading/n06_key_only.md).",
     "summary": "The Elector reports the French Senatus Consultum making Bonaparte Emperor and why he must recognise him at the risk of offending Russia; Stadion's conference with Czartoryski; how far Gravenreuth may go with the Russian ambassador."
    },
    {

@@ -9,11 +9,11 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `Vrxv dlgq yrxg frpqgv ddkvtv syg m'gqxrk.`
 - **Mechanical decode**: `tous bien voud donnes baisrs que jenuoi`
-- **Reading**: Tous bien, vous donne baisers que [j'envoie].
+- **Reading**: Tous bien, [vous] [donne] [baisers] que [j'envoie].
 - **Translation**: All are well; giving you the kisses that I send.
 
 ## Paleographical & Cryptanalytic Notes
-33-letter notice headed 25. (open in catalogue.json; solved via sibling rule targets/figaro1894no25). Continuous (-2, -3) alternation yields 'tous bien voud donnes baisrs que jenuoi' with minor compositor/encipherer slips transparently bracketed.
+33-letter notice headed 25. (read before, see Prior art; decoded here with the sibling rule of targets/figaro1894no25). Continuous (-2, -3) alternation yields 'tous bien voud donnes baisrs que jenuoi' with minor compositor/encipherer slips transparently bracketed.
 
 ## Prior art
 - Prior readings by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 261) and Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, `1894 25 family/`, 7 December 2026); also listed as decrypted on Didier Müller's site.

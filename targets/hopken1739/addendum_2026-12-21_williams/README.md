@@ -25,11 +25,11 @@ Contributed by William L. L. Williams V, worked with Claude (Anthropic). The fil
 
 | Key | Gloss letters matched | Groups wholly inside the gloss | Words exact |
 |---|---|---|---|
-| frozen, before the gloss | 90.2% | 1,862 of 2,046 (91.0%) | 607 of 814 (74.6%) |
+| frozen, before the gloss | 90.2% | 1,862 of 2,046 (91.0%) | 589 of 814 (72.4%) |
 | frozen values shuffled (100 runs) | mean 43.1%, max 45.8% | mean 338, max 408 | |
-| final, corrected from the gloss (**not** held out) | 96.4% | 1,999 of 2,046 (97.7%) | 743 of 814 (91.3%) |
+| final, corrected from the gloss (**not** held out) | 96.4% | 1,999 of 2,046 (97.7%) | 729 of 814 (89.6%) |
 
-Letters are matched by longest common subsequence after folding accents, *w/v*, *j/y/i*, *c/q/k*, *z/s* and doubled letters, so a random key already scores over 40%; the shuffled row is the baseline to read against. Words not exact are mostly short forms (*def:*, *amb:*), code words (1584 *traite* for *tractat*) or spelling. `words.tsv` lists all 814.
+Letters are matched by longest common subsequence after folding accents, *w/v*, *j/y/i*, *c/q/k*, *z/s* and doubled letters, so a random key already scores over 40%; the shuffled row is the baseline to read against. A word is exact when the key values of its own groups spell it, after the same folds; `replay.py` computes this for both keys. (Corrected at integration, 22 Dec 2026: the first version had 607 and 743, from a stored column with no stated rule. The status column of `words.tsv` is left as submitted; 15 words marked exact there have a letter too many or too few from their own groups, for example *till* = il.) `replay.py` runs 5 shuffles; the 100-run figures in the table come from a longer run. Words not exact are mostly short forms (*def:*, *amb:*), code words (1584 *traite* for *tractat*) or spelling. `words.tsv` lists all 814.
 
 4. Corrected the key from the gloss: `key_changes.tsv` gives each value, what it was, and the words that show it.
 5. Two bare pages not used for any of this (images 145L and 245L): 384 of 388 groups are in the final key (`p145.txt`, `p245.txt`). Both pages have glossed twins elsewhere in the volume, which we have not compared.

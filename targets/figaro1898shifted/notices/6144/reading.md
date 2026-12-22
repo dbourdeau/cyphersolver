@@ -2,4 +2,4 @@
 
 # @L01: ecoute [supreme] priere [ecris]
 
-Écoute, [suprême] prière, écris.
+Écoute, [suprême] prière, [écris].

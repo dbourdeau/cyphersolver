@@ -46,6 +46,15 @@ One number for one letter, each followed by a dot, without word division: 1–6,
 - *Celimene* is taken as Colbert from the sentence itself; no page seen says so.
 - The date of Text 2.
 
+## Escalation
+
+- [x] siblings: the letter of 23 April and the Zafarin description (R2673, R2676) give the key and most code names
+- [x] clear-pages: images f218-f234 of volume 108 and f243-f254 of volume 109 looked at; no decipherment of either memoir
+- [x] known-keys: Tomokiyo's key fits; his page, read again on 22 Dec 2026, says nothing on the code names
+- [x] print: a web search of 22 Dec 2026 found no edition and nothing on the four place names
+- [n/a] key-rebuild: every number has a value
+- [x] retry: replay 205 of 209 words, 0 unmarked
+
 ## Reproduce
 
-`python3 targets/nucheze1662/replay.py` writes `decryption.txt`; `python3 docs/_replay.py nucheze1662 --check`; `python3 targets/nucheze1662/control.py` (22 letter values shuffled 1,000 times: 95.96% of the letters covered by French words with the key, 23.3% on average and 51.0% at most without; z = 9.34).
+`python3 targets/nucheze1662/replay.py` writes `decryption.txt`; `python3 docs/_replay.py nucheze1662 --check`; `python3 targets/nucheze1662/control.py` (22 letter values shuffled 1,000 times: 95.96% of the letters covered by French words with the key, 23.3% on average and 50.7% at most without; z = 9.33).

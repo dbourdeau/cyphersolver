@@ -226,6 +226,12 @@
    "kind": "verification",
    "what": "After the measurement, coverage by record: 30.6 percent (R8071), 31.1 (R8072), 9.0 (R8073). The table is not supported on R8073.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3022, AI agent review): the reproduction script gives the same result (245 of 269 predictions within one line, 0.9108; best permuted table 0.3606) and the coverage was recounted (1546 of 5289 groups). The images were not opened (DECODE login). The text of the three letters is known from the decipherment of 1717; the class changes to already solved once reading files and English translations are made.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -298,6 +304,18 @@
     "language": "fr",
     "state": "decoded, not read",
     "summary": "The King to d'Iberville on a convention with Great Britain and the States General. Text from the decipherment of the time; the table covers little of it."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "the texts are known from the decipherment of 1717; reading files and English translations not made",
+    "blocker": "workable",
+    "detail": "class to change to already solved when they are"
+   },
+   {
+    "item": "538 of 601 numbers have no value; R8073 is not supported by the table",
+    "blocker": "workable",
+    "detail": "most numbers occur on too few lines (NOTES.md, Remaining gaps)"
    }
   ],
   "key_file": "dudout/key/table-paris.tsv"

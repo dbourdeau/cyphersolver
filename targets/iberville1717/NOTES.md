@@ -91,6 +91,8 @@ transcriptions here, the table and the measurement are those from **before** the
 - About 70% of the groups of R8071 and R8072 have no value: most numbers occur on too few lines.
 - R8073: not supported (above). Blocker: workable.
 - The 116 unresolved positions. Blocker: workable (a person at the images).
+- Class: the texts are known from the decipherment of 1717; reading files and English translations not made; class to change
+  to already solved when they are. Blocker: workable.
 - The King's letters of other dates: not examined. Nothing shows the table holds outside April 1717.
 
 ## Escalation

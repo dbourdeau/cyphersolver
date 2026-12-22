@@ -16,7 +16,7 @@
         "location": [
           "printed edition"
         ],
-        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+        "source": "Prior readings by Reinhard (aureleindicia/figaro-cryptogrammes, mi-table-alphanumerique.md line 39, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
       },
       "length": {
         "tokens": 61,
@@ -57,7 +57,7 @@
     },
     {
       "id": "8424",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Le Figaro, Paris, 1893-09-29, classified notices, Mi.; Müller crop 18930929-MI.jpg",
       "year": 1893,
       "date": "1893-09-29",
@@ -68,7 +68,7 @@
         "location": [
           "printed edition"
         ],
-        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+        "source": "Prior readings by Reinhard (aureleindicia/figaro-cryptogrammes, reprise5-lectures.tsv line 4, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
       },
       "length": {
         "tokens": 18,
@@ -94,7 +94,7 @@
         "location": [
           "printed edition"
         ],
-        "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
+        "source": "Prior readings by Reinhard (aureleindicia/figaro-cryptogrammes, mi-table-alphanumerique.md line 40, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
       },
       "length": {
         "tokens": 31,
@@ -174,6 +174,12 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2968, AI agent review): control.py path fixed and both controls re-run (z = 7.26 and 6.53, 0/5,000); je added to the 6088 notes; 8424 marked decoded, not read throughout; Reinhard added as prior reader; siquid counted as a hole.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -225,6 +231,7 @@
     "texts": [
       {
         "doc": "6088",
+        "reading_review": {"grade": "B", "by": "PR review of #2968 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Clear French sentence; 7 of 17 words are expansions or corrected slips."},
         "language": "fr",
         "state": "read in part",
         "summary": "I kiss you from head to toe, with a long stop at two stations that I miss very much.",
@@ -238,6 +245,7 @@
       },
       {
         "doc": "6112",
+        "reading_review": {"grade": "B", "by": "PR review of #2968 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Three abbreviated words; the sense rests on the expansions, which agree with the earlier reading."},
         "language": "fr",
         "state": "read in part",
         "summary": "MI — Bar — Dra de sam — hope for news, letter — Bran.",
@@ -264,12 +272,13 @@
       },
       {
         "doc": "6090",
+        "reading_review": {"grade": "B", "by": "PR review of #2968 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear where the key output is a word; siquid and mardi are uncertain."},
         "language": "fr",
         "state": "read in part",
         "summary": "Heartbroken, being alone until Saturday; if anything (siquid), Tuesday, no.",
-        "read_share": 0.571429,
+        "read_share": 0.428571,
         "cipher_words": 7,
-        "holes": 3,
+        "holes": 4,
         "transcription": "notices/6090/transcription.txt",
         "decryption": "notices/6090/decryption.txt",
         "reading": "notices/6090/reading.md",
@@ -279,15 +288,15 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.4706,
+    "fraction_read": 0.4815,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 4 notices: 16/34 words exact (47.1%), 18 marked holes (`in` = `je` included in #6088; #8424 marked `decoded, not read`).",
+    "fraction_read_source": "13 of 27 cipher words sure over #6088 (10/17), #6112 (0/3) and #6090 (3/7; siquid in braces is a hole); #8424 is decoded, not read, and left out. The replay across all 4 notices gives 16/34 words exact, 18 marked.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
-      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6088 z = 7.56; #6090 z = 6.55); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6088 z = 7.26; #6090 z = 6.53); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
     },
     "gaps": [
       {

@@ -102,7 +102,8 @@ carry no hole, so they would not change the figure either way.
   `ledgers.tsv` once complete. Blocker: none.
 - 1862 coded ledgers (mssEC 15, 01, 24, 22): code meanings not in the papers. Blocker: no key material in the
   papers; workable from the Official Records and the decoded Received ledgers.
-- 1864-65 coded ledgers (mssEC 25, 20, 23, 35): Book #1 applies; code words missing from the book, header and
+- 1864-65 coded ledgers (mssEC 25, 20, 23): Book #1 applies (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
+  twelve telegrams in Book #2, four in Book #1, four in a book not held); code words missing from the book, header and
   signature false hits, and a per-telegram reading measure are still to do. Blocker: none.
 - Books #2, #5, #9 and mssEC 46/38 fillings not transcribed. Blocker: none.
 

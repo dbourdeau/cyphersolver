@@ -173,6 +173,12 @@
    "kind": "verification",
    "what": "Gonzaga recount revised to the README sizing rule (a hole mark covers the least number of words the decode shows, an estimate). Letter runs were sized at one word per 13 letters (the longest cipher word read here), and a code word counts as a word on its own: unread stretches 1, 4, 1 and 1 words, plus 2 part-words. Result: 9 unread of 221 cipher words, 0.959 >= 0.95. The letter and the class go back to read. The mean-length sizing (4.6 letters a word) gave 0.946 and is withdrawn as the measure.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Issue #3021 (Brice Dudout's transcription of the key sheet no. 35) and its AI agent review: 33 = q and 34 = i on the sheet; key.tsv had c and t. key.tsv, dec.py (also 32 = i, 36 = e), beam.py and beam2.py corrected and the decoders run again. 'alla qu', 'in que' and 'il [60]' now come out directly; the unread stretches stay unread; reading and counts unchanged. The sheet lists no c; the letter writes c with 36.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -219,6 +225,7 @@
   ],
   "credits": [
     {"who": "contemporary", "role": "key or decipherment used", "note": "Nevers's key sheet 'Per Cavare 1590', BnF fr. 3995 f. 64, applied unchanged"},
+    {"who": "dudout", "role": "key corrected", "date": "2026-12-22", "source": "https://github.com/dbourdeau/cyphersolver/issues/3021", "note": "transcribed the key sheet no. 35 (BnF fr. 3995 f. 64) with Claude agents; 34 = i, not t, and 33 not c (settled as q on the image)"},
     {"who": "tomokiyo", "role": "pointer", "note": "listed Nevers cipher no. 35 as used by the Duke of Mantua in 1590, and said the letter can be read with a key"}
   ],
   "texts": [

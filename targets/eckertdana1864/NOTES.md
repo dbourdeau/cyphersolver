@@ -1,18 +1,19 @@
 # The "Dana" telegram ledger, 1863-1864 (Eckert Papers, mssEC 35)
 
-Status: read
+Status: read in part (798 of 801 code words, 99.6%; only D01-D03 are below the bar, at 19 of 22). D05-D20 are read with the War Department's own code books;
+D01-D04 are read from existing clear texts of the time, because their book is not held.
 
 Huntington Library, Thomas T. Eckert Papers, mssEC 35, a ledger of the War Department telegraph office marked "Dana". Images and
 the volunteers' transcription: <https://hdl.huntington.org/digital/collection/p16003coll11/id/4147>. The cover says
 "Nov. 30, 1863 - Aug. 2d, 1864"; the first telegram is of 9 November 1863.
 
-Every coded telegram of the ledger is covered: twenty, with 801 code words between them. Every code word has a value; 798 of the
-801 without three words (John twice, Judah = Washington) that are inferred from their place in the heading. In D01-D03 that is 22 of 22, or 19 of 22.
+Every coded telegram of the ledger is covered: twenty, with 801 code words between them. 798 are read. The other three (John twice, Judah, in D01-D03)
+are taken as Washington only from their place in the heading and are counted as holes: 19 of 22 in D01-D03.
 
 | count | words with a value | share of 801 |
 |---|---|---|
-| every value | 801 | 100% |
-| without the three inferred from their place in the heading | 798 | 99.6% |
+| all code words, with the three inferred from their place in the heading | 801 | 100% |
+| **read: without those three** | **798** | **99.6%** |
 | without any value of D01-D04: only the surviving books | 776 | 96.9% |
 | the same without near spellings: the exact word in a surviving book | 712 | 88.9% |
 
@@ -21,7 +22,7 @@ Official Records for 16 places, and Stanton's own draft for six, all in D03. Tho
 A further 64 are near spellings of a word in Book No. 1 or No. 2.
 
 **Which telegrams pass 95%.** D05-D20: all sixteen, every code word in the ledger, from the War Department's own code books. The clerk left out one word in D06
-and one in D11 (see "Transcription doubts"). D01-D04: no word without a value, but only because the clear texts survive. D01-D03 stand at 19 of 22 without the three inferred places. Without those texts these four could not be read.
+and one in D11 (see "Transcription doubts"). D04: all three code words, but only because the clear text survives. D01-D03: 19 of 22 (86.4%), read in part. Without those clear texts these four could not be read.
 
 Readings: `reading/telegrams_read.md` (D04-D20) and `reading/telegrams_19nov1863.md` (D01-D03).
 
@@ -65,9 +66,10 @@ G. B. Lamar's brother G. W. Lamar, the Augusta banker, is someone else [5].
 
 ## Why a folder of its own
 
-The ledger belongs to the series in `targets/eckert1862`, whose note still says that Book No. 1 fits it. That folder is open
+The ledger belongs to the series in `targets/eckert1862`. That folder is open
 and holds tens of thousands of words. This ledger is small and closed, and most of it is in Book No. 2, which was
-not transcribed whole before. Nothing in `eckert1862` is changed.
+not transcribed whole before. The rule is one key to a folder; the three code books of this ledger are kept together as an exception
+(maintainers' decision, 22 Dec 2026), as `eckert1862` does for the same series.
 
 ## Whose ledger
 
@@ -209,10 +211,9 @@ Adam meant General Halleck in No. 12 and President Lincoln in No. 9. Here Asia i
 
 ## Remaining gaps
 
-None: every code word in the ledger has a value, three of them inferred from their place in the heading, and every coded telegram is read. Two things stay unknown, and neither leaves a word open:
+- John (D01, D03) and Judah (D02), 3 of the 22 code words of D01-D03, Washington by their place in the heading only - blocker: no-key-material; the code book of November 1863 has not been found, so its values cannot be checked against the book itself
 
-- The book of D01-D04 has not been found, so its values cannot be checked against the book itself.
-- Two words are missing from the ledger (below); the clerk left them out.
+Two more words are missing from the ledger (below); the clerk left them out, and they are not counted.
 
 ## Transcription doubts
 

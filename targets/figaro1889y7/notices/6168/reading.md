@@ -4,4 +4,4 @@
 # @L02: [compromettre] [imprudence] [pour] on partir apres voeu [ardent]
 # @L03: [triste] [anniversaire] n ose [envoyer] [fleurs] [mille] [tendres] [baisers]
 
-Très triste te savoir {PT} [obéi], sauf bal {Jun} ; [abstenir] [compromettre] [imprudence] pour on. Partir après ; [voeu] ardent, triste [anniversaire]. N'ose envoyer fleurs ; mille tendres baisers.
+Tr[ès] tris[te] t[e] sav[oir] {PT} obéi, sauf bal {Jun} ; abst[enir] compro[mettre] impru[dence] p[ou]r on. Partir après ; voeu ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs] ; mil[le] tend[res] bai[sers].

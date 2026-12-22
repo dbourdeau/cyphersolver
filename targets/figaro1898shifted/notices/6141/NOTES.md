@@ -9,8 +9,8 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `24 : 19 25 6 : 17 9. 24 25 9. 13 17 20 : 26 : 13 18 23 13.`
 - **Mechanical decode**: `t oub me tue imp v insi`
-- **Reading**: [T'oublier] me tue ; impossible vivre ainsi.
+- **Reading**: [T'oublier] me tue ; [impossible] [vivre] [ainsi].
 - **Translation**: Forgetting you distresses me deeply; impossible to go on this way.
 
 ## Paleographical & Cryptanalytic Notes
-17-number notice headed 5. (A=5 on the 26-letter alphabet). Mechanical groups decode to 't oub me ... imp v insi' (with 24 25 9 mechanically yielding the three-letter hyperbole after 'me', rendered as [peine] in prose_reading and fully documented in decryption.txt).
+17-number notice headed 5. (A=5 on the 26-letter alphabet). Mechanical groups decode to 't oub me tue imp v insi'; 24 25 9 = *tue*.

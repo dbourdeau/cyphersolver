@@ -56,7 +56,7 @@
     "prior_solution": {
       "exists": "no",
       "found": "not found",
-      "where": "Checked dbourdeau/cyphersolver catalogue.json and open/closed PRs via gh CLI, Didier Müller's 1883 Non décryptées index, and GitHub search of Dani-Navarr0/Ciphers and aureleindicia/figaro-cryptogrammes."
+      "where": "Checked dbourdeau/cyphersolver catalogue.json and open/closed PRs via gh CLI, Didier Müller's 1883 Non décryptées index, and GitHub search of Dani-Navarr0/Ciphers and aureleindicia/figaro-cryptogrammes (GitHub code search returns nothing for these two repositories even for files that exist). Both repositories were searched again in the PR review (21 Dec 2026): Navarro Leiva lists the notice as unsolved, Reinhard as not established. On 22 Dec 2026, 10:21 UTC, after PR #2980 was opened (21 Dec, 14:50 UTC), Navarro Leiva published a parallel reading with the same values and 38, 37 unresolved (commit 19ea223f); not used here."
     },
     "inputs": [
       "images",
@@ -96,13 +96,25 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2980, AI agent review): the passage key is stated as a hypothesis throughout, not as a fact (the solver step of 21 Dec names it as recovered; only the monoalphabetic table is); both external repositories searched again, no earlier reading found; 6 of 9 words sure.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Write-up pass: word count corrected to 4 of 7 (suis and Suisse had been counted twice across the printed line breaks; replay adapter joins the lines); the crops of 5793, 5794 and 5796 opened, the table puts no word into the two siblings; a parallel reading by Daniel Navarro Leiva, committed after PR #2980 was opened, found and recorded.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
-    "method_basis": "Passage-13 first-occurrence character-position monoalphabetic substitution recovered via normalized French word-segmentation simulated annealing and confirmed by geographical consistency (Lugano, en Suisse italienne) and 5,000-trial permutation test.",
+    "method_basis": "Monoalphabetic numeric substitution recovered via normalized French word-segmentation simulated annealing and confirmed by geographical consistency (Lugano, en Suisse italienne) and 5,000-trial permutation test.",
     "contribution": [
       "transcription",
       "key recovered"
@@ -127,17 +139,18 @@
         "who": "agp1p7",
         "role": "solution",
         "date": "2026-12-21",
-        "note": "Recovered the passage-13 first-occurrence character-position monoalphabetic key, transcribed from facsimile, and validated with 5,000-trial control (with AI assistance (Gemini))."
+        "note": "Recovered the monoalphabetic numeric key, transcribed from facsimile, and validated with 5,000-trial control (with AI assistance (Gemini))."
       }
     ],
     "texts": [
       {
         "doc": "5794",
+        "reading_review": {"grade": "B", "by": "PR review of #2980 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "The sentence makes sense and an independent solve finds most of it; J'y, the g and o of Lugano and the t of italienne rest on sense alone."},
         "language": "fr",
         "state": "read in part",
         "summary": "I am there, in Lugano, in Italian Switzerland.",
-        "read_share": 0.666667,
-        "cipher_words": 9,
+        "read_share": 0.571429,
+        "cipher_words": 7,
         "holes": 3,
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
@@ -148,10 +161,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.6667,
+    "fraction_read": 0.5714,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "6 of 9 words (66.7%) supported purely by repeated symbols (25 of 30 units); 3 words ({J'y}, {Lugano}, {italienne}) contain singleton inferred signs (38, 37, 120, 14, 12) and are counted as holes.",
+    "fraction_read_source": "4 of 7 words (57.1%) supported purely by repeated symbols (25 of 30 units); 3 words ({J'y}, {Lugano}, {italienne}) contain singleton inferred signs (38, 37, 120, 14, 12) and are counted as holes. Corrected on 22 Dec 2026 from 6 of 9, which counted suis and Suisse twice because the printed lines break inside them.",
     "first_break": true,
     "validation": {
       "date": "2026-12-21",

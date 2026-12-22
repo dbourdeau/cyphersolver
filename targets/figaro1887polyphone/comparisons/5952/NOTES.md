@@ -9,11 +9,11 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `28368 2631159 68201 68868 220801 62761`
 - **Mechanical decode**: `cehci bfjjhei jaice cecce jacaii jedie`
-- **Reading**: Merci lettres, t'aime comme jamais, {Tonie}.
-- **Translation**: Thank you for the letters, I love you more than ever, Tonie.
+- **Reading**: Merci lettres, t'aime comme jamais, {Tonie/Tonio?}.
+- **Translation**: Thank you for the letters, I love you more than ever, [Tonie or Tonio?].
 
 ## Paleographical & Cryptanalytic Notes
-33-digit six-group notice ('28368. 2631159. 68201. 68868. 220801. 62761.'). Reversing each group individually in left-to-right word order gives 86382=merci, 9511362=l[e]ttres (5 printed for 6 in the second letter, compare 631169->961136=lettre in #5598), 10286=t'aime, 86886=comme, 108022=jamais, and closing signature 16726=Tonie. Cross-referencing #5667 ('62761 6402 12037162...' = 'Tonie sage voudrait...', where '62761' stands in grammatical subject position modified by 'sage') resolves the open 62761 signature noted in targets/figaro1887polyphone.
+33-digit six-group notice ('28368. 2631159. 68201. 68868. 220801. 62761.'). Reversing each group individually in left-to-right word order gives 86382=merci, 9511362=l[e]ttres (5 printed for 6 in the second letter, compare 631169->961136=lettre in #5598), 10286=t'aime, 86886=comme, 108022=jamais, and closing signature 16726=Tonie or Tonio (uncertain).
 
 ## Prior art
 - Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, Nov 2026); checked in `research/figaro_1887_1888_polyphone/README.md`.

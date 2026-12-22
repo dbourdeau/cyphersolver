@@ -11,7 +11,7 @@ import statistics
 import unicodedata
 
 HERE = pathlib.Path(__file__).resolve().parent
-REPO = next(p for p in HERE.parents if (p / 'lang').is_dir())
+REPO = next(p for p in HERE.parents if (p / 'lang' / 'lexicons').is_dir())
 BUCKETS = ["ak", "jtu", "isv", "hrw", "gqx", "fpy", "eoz", "dn", "cm", "bl"]
 DIGIT_MAP = {str(i): i for i in range(10)}
 DIGIT_MAP["g"] = 9

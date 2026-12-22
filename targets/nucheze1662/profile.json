@@ -21,7 +21,7 @@
         "location": [
           "none"
         ],
-        "source": "No decipherment on the leaves or on images f218-f234. S. Tomokiyo (Cryptiana) prints the title only."
+        "source": "No decipherment on the leaves or on images f218-f234. S. Tomokiyo (Cryptiana) prints the title and the opening words only."
       },
       "length": {
         "tokens": 707,
@@ -104,7 +104,7 @@
   "conditions": {
     "prior_solution": {
       "exists": "partial",
-      "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm), publishes the key rebuilt from Mélanges de Colbert 108 f. 218, says f. 222 reads with it and prints its title; no full reading of either text",
+      "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm), publishes the key rebuilt from Mélanges de Colbert 108 f. 218, says f. 222 reads with it and prints its title and opening words; no full reading of either text. DECODE has both texts as R2674 and R2675, entered by Tomokiyo in 2021, status Decrypted; their public pages list a key and a paper link but no transcription or reading",
       "found": "before attempt",
       "used": true
     },
@@ -158,6 +158,12 @@
       "date": "2026-12-21",
       "kind": "control",
       "what": "docs/_replay.py: 205 of 209 words exact, 4 marked, 0 unmarked. control.py: 95.96% of letters covered by French words against 23.3% on average for 1,000 shuffled keys (z = 9.33).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #3025, AI agent review): ff. 222r, 222v, 223r and 557r compared with the Gallica scans, no difference (f. 556 not opened); replay (205 of 209 words) and control reproduced; DECODE records R2673-R2676 added to the prior art; Tomokiyo prints the title and the opening words of f. 222; control figures in NOTES corrected (z = 9.33, maximum 50.7%); reading reviews recorded.",
       "result": "worked"
     }
   ],
@@ -231,7 +237,13 @@
         "cipher_words": 138,
         "holes": 3,
         "read_share": 0.978,
-        "summary": "Nuchèze describes the island of Alboran for Colbert: size, cliffs, a cove for longboats, seals and sea birds, no water or grass, the anchorage and the depths round it. He adds that a good place of arms could be made at the Zafarin islands, though wood and stone there are unfit for building."
+        "summary": "Nuchèze describes the island of Alboran for Colbert: size, cliffs, a cove for longboats, seals and sea birds, no water or grass, the anchorage and the depths round it. He adds that a good place of arms could be made at the Zafarin islands, though wood and stone there are unfit for building.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3025 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Text 1: coherent French, 3 marked letters in 138 cipher words. Ff. 222r, 222v and 223r compared with the scans."
+        }
       },
       {
         "doc": "malta",
@@ -247,7 +259,13 @@
         "cipher_words": 71,
         "holes": 1,
         "read_share": 0.986,
-        "summary": "Questions to the Grand Master of Malta about joint attacks on the ports of Barbary: young men who could pass for Moors, a pilot, spies, how many men to take a port called the Nail. The answer offers Malta's galleys for the next year, finds Mahdia and Hammamet worth nothing, and thinks only the Nail worth a landing by night."
+        "summary": "Questions to the Grand Master of Malta about joint attacks on the ports of Barbary: young men who could pass for Moors, a pilot, spies, how many men to take a port called the Nail. The answer offers Malta's galleys for the next year, finds Mahdia and Hammamet worth nothing, and thinks only the Nail worth a landing by night.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3025 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Text 2: coherent French, 1 marked letter in 71 cipher words. F. 557r compared with the scan; ff. 556r-v not opened. Four code names for places stay unidentified."
+        }
       }
     ]
   }

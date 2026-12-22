@@ -18,7 +18,7 @@
      "date": "19 Nov 1920",
      "landed": "20 Dec 2026",
      "extent": "partial (35 of 61 words as received, 57.4%)",
-     "result": "**Key recovered from ciphertext-only**: a 27-column transposition of Russian in Latin letters, 385 cells, found by a screen of widths 12-34 (0.264 per letter; next width and shuffled copies at most 0.135), with two lost groups placed by the search (fitted, not seen). Lozovsky asks for the manuscript of his book on the trade unions and the October revolution to be fetched from a Petrograd publisher; Lentsman asks Eiduk about a summons; Lezhava orders two engineers removed from all work. 20 words restored, 6 unread, mostly names. No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) is not checked. Needs a second reception or the sending copy. Graded B by an AI reviewer, who compared the 75 groups with the sheet; no person has.",
+     "result": "**Key recovered from ciphertext-only**: a 27-column transposition of Russian in Latin letters, 385 cells, found by a screen of widths 12-34 (0.264 per letter; next width and shuffled copies at most 0.135), with two lost groups placed by the search (fitted, not seen). Lozovsky asks for the manuscript of his book on the trade unions and the October revolution to be fetched from a Petrograd publisher; Lentsman asks Eiduk about a summons; Lezhava orders two engineers removed from all work. 20 words restored, 6 unread, mostly names. No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) does not list it among its 242 documents; its text and notes were not seen. Needs a second reception or the sending copy. Graded B by an AI reviewer, who compared the 75 groups with the sheet; no person has.",
      "where": "[`targets/moscow1920no356/`](targets/moscow1920no356/) · [write-up](https://cyphersolver.com/moscow1920no356.html)"
     },
     {
@@ -26,7 +26,7 @@
      "date": "2 Dec 1920",
      "landed": "20 Dec 2026",
      "extent": "partial (70 of 146 words as received, 47.9%)",
-     "result": "**Key recovered from ciphertext-only**: a 26-column transposition of Russian in Latin letters, 999 cells, found by a screen of widths 12-34 (0.234 per letter; next width -0.050; shuffled copies at most -0.048). Without the fitted losses the order scores like a random one, so the text rests on loss places that are fitted, not seen. A report from Łapiński on Polish parties fighting over the Riga peace, Sapieha's note and the Rzeczpospolita against Piłsudski; 48 words restored, 28 unread (stops counted as words in the 146). No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) is not checked. Needs a second reception or the sending copy. Graded B by an AI reviewer, not a person.",
+     "result": "**Key recovered from ciphertext-only**: a 26-column transposition of Russian in Latin letters, 999 cells, found by a screen of widths 12-34 (0.234 per letter; next width -0.050; shuffled copies at most -0.048). Without the fitted losses the order scores like a random one, so the text rests on loss places that are fitted, not seen. A report from Łapiński on Polish parties fighting over the Riga peace, Sapieha's note and the Rzeczpospolita against Piłsudski; 48 words restored, 28 unread (stops counted as words in the 146). No first-decipherment claim: Matveev (ed.), Sovetsko-polskie otnosheniya vol. 1 (2017) does not list it among its 242 documents; its text and notes were not seen. Needs a second reception or the sending copy. Graded B by an AI reviewer, not a person.",
      "where": "[`targets/kopp1920no627/`](targets/kopp1920no627/) · [write-up](https://cyphersolver.com/kopp1920no627.html)"
     },
     {
@@ -2672,8 +2672,8 @@
      "target": "**Count of Siruela → Philip IV**, Genoa, AGS Estado leg. 3594 no. 156 (catalogue 755; contributed by Brice Dudout)",
      "date": "19 May 1638",
      "landed": "28 Oct 2026",
-     "extent": "complete",
-     "result": "**Key recovered from the clear copies of neighbouring letters by Brice Dudout** (with Claude Opus 5.5): key K3f rebuilt on three plain-copy pairs and frozen, held-out test 0.896 of characters and 0.784 of words against 99th-percentile controls of 0.343 and 0.204. This letter has no clear copy; 93 of 94 words read (89 certain, 3 probable, 1 restored); code 197 unresolved. Images not seen here.",
+     "extent": "partial (87 of 94 cipher words, 92.6%)",
+     "result": "**Key recovered from the clear copies of neighbouring letters by Brice Dudout** (with Claude Opus 5.5): key K3f rebuilt on three plain-copy pairs and frozen, held-out test 0.896 of characters and 0.784 of words against 99th-percentile controls of 0.343 and 0.204. 87 of 94 cipher words are sure on the corrections of a blind sign check; code 197 unresolved. A plain copy (no. 153), found after the decipherment and transcribed on 21 Dec 2026, confirms 92 of the 94 words; the recount is not applied. Images not seen here.",
      "where": "[`targets/genes1638/`](targets/genes1638/) · [write-up](https://cyphersolver.com/genes1638.html)"
     },
     {
@@ -7257,6 +7257,38 @@
    ],
    "rows": [
     {
+     "target": "**Anonymous advertiser (COCO) → an unnamed correspondent**, personal notice, Le Figaro, Paris, 30 Oct 1891, Müller crops (catalogue item 7209; readings by Reinhard (aureleindicia) and Daniel Navarro Leiva; transcription and controls by Feng-Yi (Hamilton) Wang, PR #2984)",
+     "date": "30 Oct 1891",
+     "landed": "22 Dec 2026",
+     "extent": "partial (5 of 10 cipher words, 50.0%)",
+     "result": "**Read from existing decipherment**: a shift of the alphabet without W (10 places to decipher). *Rétabl[i] [de] bronchite grave, sera[i] {Rome} … t'ad[o]re chérie.* Open: qudne and vitre, and three letters corrected from misprints. The replay gives 7 of 10 words. No write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1891oct30/`](targets/figaro1891oct30/)"
+    },
+    {
+     "target": "**Anonymous advertiser (headings 2, 3 and 5) → an unnamed correspondent**, five personal notices, Le Figaro, Paris, 2 Jul 1898 – 23 Feb 1899, Müller crops (catalogue items 6139, 6141, 6143, 6144 and 6146; pointers to the readings in issue #2435, Craig Vander Galien; readings by Reinhard (aureleindicia) and Daniel Navarro Leiva; transcription and controls by Feng-Yi (Hamilton) Wang, PR #2973)",
+     "date": "2 Jul 1898 – 23 Feb 1899",
+     "landed": "22 Dec 2026",
+     "extent": "partial (10 of 33 cipher words, 30.3%)",
+     "result": "**Read from existing decipherment**: the alphabet numbered from the figure in the heading (2, 3 or 5 for A). *[T'oublier] me tue ; [impossible] [vivre] [ainsi].* Open: 20 words the writer cut short, and tm (6139), cherit and sou (6146). The replay gives 13 of 33 words. No write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1898shifted/`](targets/figaro1898shifted/)"
+    },
+    {
+     "target": "**Anonymous advertiser (Y7) → an unnamed correspondent**, three personal notices, Le Figaro, Paris, 8, 11 and 15 Nov 1889, Müller crops (catalogue items 6167, 6168 and 6169; readings by Reinhard (aureleindicia) and Daniel Navarro Leiva; transcription and controls by Feng-Yi (Hamilton) Wang, PR #2971)",
+     "date": "8, 11 and 15 Nov 1889",
+     "landed": "22 Dec 2026",
+     "extent": "partial (16 of 52 cipher words, 30.8%)",
+     "result": "**Read from existing decipherment**: a shift of the alphabet without W (14 places to decipher), with b printed as 3. *N'ose env[oyer] fl[eurs] ; mil[le] tend[res] bai[sers].* Open: 30 words the writer cut short and 6 initials or names (ppl, P, T, Jun, T, B); the sense of *plains* in 6169 is also open. The replay gives 22 of 52 words. No write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1889y7/`](targets/figaro1889y7/)"
+    },
+    {
+     "target": "**Anonymous advertiser (MI) → an unnamed correspondent**, four personal notices, Le Figaro, Paris, 14 Sep – 4 Oct 1893, Müller crops (catalogue items 6088, 6090, 6112 and 8424; 6088, 6090 and 8424 read by Reinhard (aureleindicia), all four by Daniel Navarro Leiva; transcription and controls by Feng-Yi (Hamilton) Wang, PR #2968; independent confirmation by Lance Skarada, issue #2950)",
+     "date": "14 Sep – 4 Oct 1893",
+     "landed": "22 Dec 2026",
+     "extent": "partial (13 of 27 cipher words, 48.1%, over 6088, 6090 and 6112; 8424 decoded, not read, and left out)",
+     "result": "**Read from existing decipherment**: letters a to r reversed (B printed for q) and the figures 9 to 1 for r to z. *Je t'embr[asse] de la tête [aux] [pieds], av[ec] long arrêt à deux stations qui [me] manq[uent] beauc[oup].* Open: 14 words cut short, misprinted or uncertain (siquid), and the whole of 8424 (key output *q bon te ret ru vied vit*), which stays in the catalogue. The replay gives 16 of 34 words over the four notices. No write-up (nothing added beyond the check).",
+     "where": "[`targets/figaro1893mi/`](targets/figaro1893mi/)"
+    },
+    {
      "target": "**P. (anonymous advertiser) → an unnamed correspondent**, personal notice, Le Figaro, Paris, 14 Oct 1899, Müller crops (catalogue item 7227; key and reading by Reinhard (aureleindicia) and Daniel Navarro Leiva; checked by Feng-Yi (Hamilton) Wang, PR #2957)",
      "date": "14 Oct 1899",
      "landed": "21 Dec 2026",
@@ -9521,11 +9553,11 @@
      "where": "[`targets/legation1788/`](targets/legation1788/) · [write-up](https://cyphersolver.com/legation1788.html)"
     },
     {
-     "target": "**Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's \"663\" code)**: Thomas Pinckney → Jefferson (London, 28 Aug 1793; NARA RG 59 M30 roll 2 frame 0140; part of catalogue 484, class A); Pinckney from Spain and Paris 1795 (NARA M31 roll 7); William Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802 (T303 roll 2); Tobias Lear → Madison [Jan] 1813 (LoC James Monroe Papers reel 5); the six later letters contributed by Andrew Beling, PR #399",
+     "target": "**Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's \"663\" code)**: Thomas Pinckney → Jefferson (London, 28 Aug 1793; NARA RG 59 M30 roll 2 frame 0140; part of catalogue 484, class A); Pinckney from Spain and Paris 1795 (NARA M31 roll 7); William Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802 (T303 roll 2); Tobias Lear → Madison [Jan] 1813 (LoC James Monroe Papers reel 5); Lear from Algiers 1807–09 (NARA M23 rolls 9–10); all but the first contributed by Andrew Beling, PRs #399 and #3046",
      "date": "1793–1813",
      "landed": "27 Oct 2026",
      "extent": "complete",
-     "result": "Read from decipherments of the time and the Jefferson Papers editors' printed decoding, checked group by group; 96.4% of the words of the seven texts read (1,384 of 1,435). Pinckney 1793: 58 groups, 56 with a reading (H 39, M 17), 30 confirmed from George Taylor's decodings of six other Pinckney letters in the code (all 15 coded frames of M30 roll 2 transcribed) and nine from the later letters; the editors' \"undeciphered 497\" is **447** on the original, a single occurrence, and their [Dunda]s does not fit 668 = at. **Added 11 Nov 2026 (Andrew Beling, PR #399):** Code No. 16 is Weber's \"663\" code and is also the code of six later letters, transcribed with their decipherments of the time (1,723 groups): Pinckney from Spain and Paris 1795, Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802, Lear [Jan] 1813; a key of 537 graded groups (v4); tests with a key frozen beforehand: Pinckney 1795 0.886 (pass), Eaton 1801 0.80 (below the 0.85 bar), Eaton 22 Oct 1802 0.898 on a repeated passage. **Follow-up 11 Nov 2026 (PR #413):** Pinckney's letters of 28 Jan and 26 Feb 1794 transcribed; key v5, 549 groups; a fourth declared test, on Pinckney's page of 25 Nov 1793 (M30 roll 2 frame 0178), **failed**: 0.724 against the 0.85 bar, because the printed text used as truth lacks the last paragraph of the clerk's Explication (post hoc, against the full Explication, 0.948). Open: Pinckney 447 (the number of regiments for Grey's expedition) and ?55 (a general's name); line ends in the binding in Pinckney's letters of Oct–Dec 1795 and six blotted words in Eaton's of 22 Oct 1802 (both read in part); 537 of about 1,600 groups of the code have a value in key v4, 549 in v5, with 598 and 640 in dispute between the key files. Split on 11 Nov 2026 from `legation1788` (Short's Code No. 10 and Carmichael's Code No. 13, different codes)",
+     "result": "Read from decipherments of the time and the Jefferson Papers editors' printed decoding, checked group by group; 96.0% of the words of thirteen texts read (1,750 of 1,823), 96.4% of the first seven. Pinckney 1793: 58 groups, 56 with a reading (H 39, M 17), 30 confirmed from George Taylor's decodings of six other Pinckney letters in the code (all 15 coded frames of M30 roll 2 transcribed) and nine from the later letters; the editors' \"undeciphered 497\" is **447** on the original, a single occurrence, and their [Dunda]s does not fit 668 = at. **Added 11 Nov 2026 (Andrew Beling, PR #399):** Code No. 16 is Weber's \"663\" code and is also the code of six later letters, transcribed with their decipherments of the time (1,723 groups): Pinckney from Spain and Paris 1795, Eaton at Tunis 25 May 1801, 8 Sep/9 Oct and 22 Oct 1802, Lear [Jan] 1813; a key of 537 graded groups (v4); tests with a key frozen beforehand: Pinckney 1795 0.886 (pass), Eaton 1801 0.80 (below the 0.85 bar), Eaton 22 Oct 1802 0.898 on a repeated passage. **Follow-up 11 Nov 2026 (PR #413):** Pinckney's letters of 28 Jan and 26 Feb 1794 transcribed; key v5, 549 groups; a fourth declared test, on Pinckney's page of 25 Nov 1793 (M30 roll 2 frame 0178), **failed**: 0.724 against the 0.85 bar, because the printed text used as truth lacks the last paragraph of the clerk's Explication (post hoc, against the full Explication, 0.948). Open: Pinckney 447 (the number of regiments for Grey's expedition) and ?55 (a general's name); line ends in the binding in Pinckney's letters of Oct–Dec 1795 and six blotted words in Eaton's of 22 Oct 1802 (both read in part); 537 of about 1,600 groups of the code have a value in key v4, 549 in v5, with 598 and 640 then in dispute between the key files. **Added 14 Nov and 22 Dec 2026 (Andrew Beling, PR #3046 for the second):** six coded passages by Lear from Algiers. 8 Nov and 31 Dec 1807, 281 groups, read with key v5 and local values (0.833 and 0.906 of the words; 23 groups without a value); 9 Mar, 26 May, 12 Aug 1808 and 12 Mar 1809, 223 groups, deciphered at the time or in print (key v5 alone gives 172). Thirteen documents: 1,750 of 1,823 words, 96.0%. 58 values added or corrected; 598 = es, 640 = iu (inferred). Split on 11 Nov 2026 from `legation1788` (Short's Code No. 10 and Carmichael's Code No. 13, different codes)",
      "where": "[`targets/pinckney1793/`](targets/pinckney1793/) · [write-up](https://cyphersolver.com/pinckney1793.html)"
     },
     {

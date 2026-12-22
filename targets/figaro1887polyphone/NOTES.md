@@ -44,7 +44,7 @@ The [key](key.tsv) replay: `python docs/_replay.py figaro1887polyphone --check` 
 
 ## Additional sibling notices (`comparisons/`)
 
-Eight further notices from the 1887–1888 reversed polyphonic digit correspondence (`#5952`, `#5956`, `#5596`, `#5598`, `#5600`, `#5602`, `#5667`, `#5668`) are archived under `comparisons/` (each with visual transcription, `key.tsv`, mechanical `replay.py`, 5,000-trial polyphonic control, and `sources.tsv`; crops not redistributed).
+Eight further notices from the 1887–1888 reversed polyphonic digit correspondence (`#5952`, `#5956`, `#5596`, `#5598`, `#5600`, `#5602`, `#5667`, `#5668`) are archived under `comparisons/` (each with visual transcription, `key.tsv`, mechanical `replay.py`, 5,000-trial polyphonic control, and `sources.tsv`; crops not redistributed). Transcriptions and controls by Feng-Yi (Hamilton) Wang (agp1p7), PR #2966, with Gemini. They are comparisons and are not counted in this target's totals.
 
 - **Prior art & credits**: All eight notices were previously read by **Reinhard** (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` lines 240–250 for `#5952`, `#5956`, `#5596`, `#5598`, `#5600`, `#5667`, and lines 392–393 for `#5602`, `#5668`). The first six are also checked in [`research/figaro_1887_1888_polyphone/README.md`](../../research/figaro_1887_1888_polyphone/README.md).
 - **Open name `62761` (*Tonio* / *Tonie?*) and `6992828` (*Mimille*)**: Both names were first proposed by Reinhard. Because `62761` permits 72 strings under the polyphone table and *sage* in `#5667` is epicene, `62761` remains uncertain (`Tonie/Tonio?`).
@@ -52,4 +52,4 @@ Eight further notices from the 1887–1888 reversed polyphonic digit corresponde
   - `#5952` (`2631159` -> `LPTTRES` / `[lettres]`): Matches the research README note (`5` printed for `6`).
   - `#5596` (`61 636267` -> `te dévore` vs Reinhard's `je désire` / `DESERE`): `762636` gives `d-e-v-o-r-e` with 0 slips, while *je désire* requires reading `6` as `i`.
   - `#5600` (`61 3162` -> *je veux* vs `[le] [jour]`): Reinhard's *je veux* requires 1 slip (`3` for `4=x`), whereas `[le] [jour]` requires 2 slips; `reading.md` marks the ending uncertain (`[je veux / le jour?]`).
-  - `#5602` & `#5668`: Both credited to Reinhard (`CATALOGUE.md` lines 392–393); *Lager?*, *Vivi?*, and *dîna?* are marked uncertain (left open/queried by Reinhard).
+  - `#5602` & `#5668`: Both credited to Reinhard (`CATALOGUE.md` lines 392–393); *Lager?*, *Vivi?*, and *dîna?* are marked uncertain (Reinhard leaves *Lager* open and queries the other two as *Si, si ?* and *Nina ?*).

@@ -5,6 +5,8 @@
 
 This directory consolidates issues **`#2985`**, **`#2998`**, and **`#3001`** into one self-contained extension beside `targets/limantour1905/` without modifying `key_frozen.tsv`, `key.tsv`, `pairs.tsv`, or `NOTES.md`.
 
+Corrected at integration (PR #3036, 22 Dec 2026): `pachtkorn` (1906.9.13 p. 1, first given as pachthorn), `honening` = 26 September without the ambiguity mark, and a remark on 1906.9.54 taken out. The check on the images is in [`../speyer1905_1906/README.md`](../speyer1905_1906/README.md).
+
 ## Files
 
 | File | Contents |

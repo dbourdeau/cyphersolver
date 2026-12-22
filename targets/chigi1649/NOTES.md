@@ -1,6 +1,6 @@
 # chigi1649: eight cipher letters of Cardinal Panzirolo to Fabio Chigi, January–February 1649 (BAV, Chig.A.II.44)
 
-Status: read (802 of 812 words of the cipher passages exactly as the key gives them, 98.8%; 10 words carry a marked letter; no word unread; six short groups at the head or end of letters have no value).
+Status: read (801 of 811 words of the cipher passages exactly as the key gives them, 98.8%; 10 words carry a marked letter; no word unread; six short groups at the head or end of letters have no value).
 Method: key recovered based on adjacent plaintext. The nunciature's clear register survives in a companion volume (BAV, Chig.A.II.47, ff. 210v–213r). No key was found; it was rebuilt by setting the digits against the register.
 
 ## The letters
@@ -46,8 +46,17 @@ Digits were set down as they look on the page, also where they do not fit.
 - The volume holds 52 more cipher letters of Panzirolo, from 9 January (f. 9r) to 4 December 1649 (f. 277r). By date, each has an entry in the register, ff. 210v-232r; the texts were not compared one by one.
 - Test on a letter not used for the key: f. 194r, 14 August 1649. The first 40 groups or so give *Si e inteso l'[7935] che la Republica di Venezia ha dato al Sig Contarini, e pero N.S. pigliara quanto prima*. The register, f. 226r, has the same words, with *ordine* for 7935, a code the key does not have.
 
+## Escalation
+
+- [x] siblings: the 52 other cipher letters of the volume are listed under Open; f. 194r tested with the key (contributor)
+- [x] clear-pages: the clear register, Chig.A.II.47, is the source of the key
+- [n/a] known-keys: no key of this correspondence is known; the key here is rebuilt from the register
+- [x] print: a web search of 22 Dec 2026 found no edition of the letters of 1649
+- [x] key-rebuild: 144 codes; the statistical validation was run on 22 Dec 2026 (pass)
+- [x] retry: replay 801 of 811 words, 0 unmarked; the six short groups have no value
+
 ## Reproduce
 
 `python3 targets/chigi1649/replay.py` writes `decryption.txt`; `python3 docs/_replay.py chigi1649 --check`; `python3 targets/chigi1649/control.py`.
 
-`validation.tsv` has the code and value pairs for `python3 docs/_validate.py chigi1649`. That test was not run: the Italian corpus could not be downloaded where this was made. `control.py` is a simpler test. It keeps the syllables and word codes, so shuffled keys also score high (85.1% on average); the true key scores 98.96%, above all 1,000.
+`validation.tsv` has the code and value pairs for `python3 docs/_validate.py chigi1649`. The contributor could not run that test (the Italian corpus could not be downloaded there); it was run at the write-up, 22 Dec 2026: pass (2,393 tokens, 143 types, model it-cinquecento; reading -1.994 per letter, 200 random keys -3.251 on average, z = 7.7; best key fitted to shuffled digits -2.560). `control.py` is a simpler test. It keeps the syllables and word codes, so shuffled keys also score high (85.1% on average); the true key scores 98.96%, above all 1,000.

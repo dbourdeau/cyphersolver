@@ -9,11 +9,11 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `Gv vy yvclofpy udif? vrxv dlgq, gqhdpxu / vxegudhu, mg x'cloh gx v'hpzqlg ecluhtv.`
 - **Mechanical decode**: `es tu vsaimcnu sagc tous bien enfants / suberbes je taime et tenvoie baisers`
-- **Reading**: Es-tu vraiment sage ? Tous bien, enfants [superbes] ; je t'aime et [t'envoie] baisers.
+- **Reading**: Es-tu [vraiment] [sage] ? Tous bien, enfants [superbes] ; je t'aime et t'envoie baisers.
 - **Translation**: Are you truly being good? All are well, the children are splendid; I love you and send you kisses.
 
 ## Paleographical & Cryptanalytic Notes
-62-letter two-line notice headed 25. (open in catalogue.json; solved via sibling rule targets/figaro1894no25). Line 1 contains 31 letters, so Line 2 starts on shift -3 (S3) and runs continuously through ecluhtv = baisers.
+62-letter two-line notice headed 25. (read before, see Prior art; decoded here with the sibling rule of targets/figaro1894no25). Line 1 contains 31 letters, so Line 2 starts on shift -3 (S3) and runs continuously through ecluhtv = baisers.
 
 ## Prior art
 - Prior readings by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 262) and Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, `1894 25 family/`, 7 December 2026); also listed as decrypted on Didier Müller's site.

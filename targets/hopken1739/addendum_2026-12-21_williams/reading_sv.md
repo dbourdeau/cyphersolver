@@ -20,8 +20,8 @@ Swedish reading of images 263-269 (bare clean copy). Words in *italics* stand in
 
 **9.** *Wij kunna eij weta*, om det samtal, som jag, Carlsson, hafft med den franske Ambassadeuren, warit *något* wållande till denne Portens färdighet och wänliga samt förtroliga procedure; *men det weta wij*, at det löfte, som wij låto giöra åt Reis Effendin om en anständig ihogkommelse och erkäntslo, i fall allt slog ut til wårt nöije, ej litet engagerat honom i wårt interesse.
 
-**10. (Images 268R line 18 to 269 line 5: not in the glossed twin; read from the key.)** *I går afftons blef* öfwersättningen af den def. alliancen färdig, *och i dag kommer den samma at* öfwerses af StorViziren. *Ännu äro* inge swar komne ifrån Ryssland, *så att om twå à tre dagar* lär Porten taga sin resolution.
+**10. (Images 268R line 18 to 269 line 5: not in the glossed twin; read from the key.)** *I går afftons blef* ö[f]wersättningen af den def. alliancen färdig, *och i dag kommer den samma at* öfwerses af StorViziren. *Ännu äro* inge swar komne ifrån Ryssland, *så att om twå à tre dagar* lär Porten taga sin resolution.
 
 *Med all undersåtelig plicht och wördnad framhärde wij till dödsstunden ... Constantinople d. 2/13 Dec. 1739. C. F. v. Höpken. E. Carlson.*
 
-Note: "mening" in paragraph 4 is supplied for the sense; neither copy has a word there. "Afwänta" in paragraph 3 is written 1393 1699 1305 1180 1115, where 1180 is *ck* everywhere else; it is taken from the gloss, not from the key.
+Note: in paragraph 10 the groups give *o·wer·se·tt·ni·ng·en*; the f of "ö[f]wersättningen" is supplied. "Mening" in paragraph 4 is supplied for the sense; neither copy has a word there. "Afwänta" in paragraph 3 is written 1393 1699 1305 1180 1115, where 1180 is *ck* everywhere else; it is taken from the gloss, not from the key.

@@ -54,10 +54,10 @@ Crop SHA-256
 
 ## Additional sibling notices (`comparisons/{6158,6159,6160}/`)
 
-Three further September 1894 `25.` notices sharing the same 25-letter alternating `(-2, -3)` shift are archived under `comparisons/` (crops not redistributed; URLs and SHA-256 hashes in each `sources.tsv`):
+Three further September 1894 `25.` notices sharing the same 25-letter alternating `(-2, -3)` shift are archived under `comparisons/` (crops not redistributed; URLs and SHA-256 hashes in each `sources.tsv`). All three were read before by Reinhard and Daniel Navarro Leiva (see each notice). Transcriptions and controls by Feng-Yi (Hamilton) Wang (agp1p7), PR #2972, with Gemini:
 
 | Cat. | Date | Didier Müller crop (SHA-256) | Control (0/5,000) | Reading |
 |---|---|---|---|---|
-| `#6158` | 1894-09-09 | `18940909-25.jpg` (`d2574a420b31632f…`) | z = 6.28 | *Af[faire] {Flachat}, bien finie ; t'aime, mille baisers.* (smudge touching `v` in `hocfjdv`) |
-| `#6159` | 1894-09-11 | `18940911-25.jpg` (`c7ab00fd9602677e…`) | z = 5.67 | *Tous bien, vous [donne] baisers que [j'envoie].* |
-| `#6160` | 1894-09-16 | `18940916-25.jpg` (`2fd62efe883a62f9…`) | z = 7.89 | *Es-tu vraiment sage ? Tous bien, enfants [superbes] ; je t'aime et [t'envoie] baisers.* (continuous phase across line break) |
+| `#6158` | 1894-09-09 | `18940909-25.jpg` (`d2574a420b31632f…`) | z = 6.28 | *Af[faire] {Flachat}, [bien] finie ; t'aime, [mille] baisers.* (smudge touching `v` in `hocfjdv`) |
+| `#6159` | 1894-09-11 | `18940911-25.jpg` (`c7ab00fd9602677e…`) | z = 5.67 | *Tous bien, [vous] [donne] [baisers] que [j'envoie].* |
+| `#6160` | 1894-09-16 | `18940916-25.jpg` (`2fd62efe883a62f9…`) | z = 7.89 | *Es-tu [vraiment] [sage] ? Tous bien, enfants [superbes] ; je t'aime et t'envoie baisers.* (continuous phase across line break) |

@@ -763,11 +763,17 @@
    ],
    "what": "Four more coded passages by Lear (M23 roll 10: 9 Mar, 26 May, 12 Aug 1808, 12 Mar 1809; 223 groups) set against the clerks' decipherments and the editors' printed text; then every group still open in Lear's letters looked up in all glosses of the target. 58 rows of values; key v5 stays frozen and is contradicted in four (1155, 956, 1479, 762). The enlarged table was run over every Code No. 16 text here: 162 places change, one for the worse (Eaton 22 Oct 1802 cru-855-ing, his slip for 885). By key v5 alone the four passages have 88 of 114, 28 of 39, 28 of 34 and 28 of 36 groups. First values corrected after an independent check: 1544 (rs, not s), the cut of 1073 and 1054 (emp-lo), 855 (who, not is). Failed: nothing found for 19 groups of 31 Dec 1807 and 4 of 8 Nov 1807, which stay open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3046, AI agent review): share() recounted (1,750 of 1,823 words, 73 holes), 162 changed places reproduced, key v5 unchanged (sha256), SHA256SUMS.txt all OK; the four passages of 1808-09 followed group by group in the decryption files. The preliminary author's reviews of the six Lear texts replaced by the reviewer's grades. NARA images not opened; Founders Online did not answer.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "method": "read from existing decipherment",
-  "method_basis": "Six of the seven documents carry a decipherment of the time between the lines or, for the Bey's letter, a translation printed in 1802; the 28 Aug 1793 passage was printed deciphered in part by the Jefferson Papers editors. The work transcribed the groups and the words over them, rebuilt values of the code from those decipherments (262 here, 537 by Andrew Beling in his key v4, 549 in his v5) and used them to check the editors' reading of 1793 group by group; no text shown here was first obtained with the rebuilt key. The four Lear passages of 1808-09 added on 22 Dec 2026 were read from the clerks' decipherments (9 March, 26 May 1808, 12 March 1809) and from the editors' printed clear text (12 August 1808).",
+  "method_basis": "Six of the first seven documents carry a decipherment of the time between the lines or, for the Bey's letter, a translation printed in 1802; the 28 Aug 1793 passage was printed deciphered in part by the Jefferson Papers editors. The work transcribed the groups and the words over them, rebuilt values of the code from those decipherments (262 here, 537 by Andrew Beling in his key v4, 549 in his v5) and used them to check the editors' reading of 1793 group by group; no text shown here was first obtained with the rebuilt key. The four Lear passages of 1808-09 added on 22 Dec 2026 were read from the clerks' decipherments (9 March, 26 May 1808, 12 March 1809) and from the editors' printed clear text (12 August 1808).",
   "contribution": [
    "transcription",
    "key extended or corrected",
@@ -1056,9 +1062,9 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-14",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by contributor's second agent (independent transcription and decode), applied by the packaging agent. Continues Lear's clear sentence. 'English consul here has done al(l) in his power to ...t us' is key values; the verb is a guess ending in t (hurt). The end, 'difference [511] with [7] his pro...sion to the [34]', is not read."
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The sentences build, but groups without a value and marked guesses remain. Image not opened in this review."
     },
     "note": "The decryption file was rebuilt on 22 Dec 2026 with every value; the reading did not change."
    },
@@ -1074,9 +1080,9 @@
     "state": "read in part",
     "reading_review": {
      "grade": "B",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
-     "date": "2026-11-14",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by contributor's second agent (independent transcription and decode), applied by the packaging agent. Each passage continues the clear sentence before it and makes sense with it. Key values carry the frame of every sentence; about a fifth of the words are guesses at unknown groups, marked [?word:group] (among them dollars, presents, follow, struggle, call, disposed). The postscript agrees with the pencil decipherment of 1808 in all 13 key values. Since 22 Dec 2026 dollars, dispose, great, representative, system, piracy, whom, difficulties, preservation, least and call are values, not guesses; 19 groups remain without a value."
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The sentences build, but groups without a value and marked guesses remain. Image not opened in this review."
     },
     "note": "The decryption file was rebuilt on 22 Dec 2026 with every value; decode_v5.tsv of 14 Nov 2026 is unchanged and shows key v5 only."
    },
@@ -1092,9 +1098,9 @@
     "state": "read",
     "reading_review": {
      "grade": "A",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
      "date": "2026-12-22",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Agrees with the decipherment of the time."
+     "note": "Coherent English, followed group by group in the decryption file. The values beyond key v5 come from the decipherment of the time or the printed text. Image and print not opened in this review."
     }
    },
    {
@@ -1109,9 +1115,9 @@
     "state": "read",
     "reading_review": {
      "grade": "A",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
      "date": "2026-12-22",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Agrees with the decipherment of the time."
+     "note": "Coherent English, followed group by group in the decryption file. The values beyond key v5 come from the decipherment of the time or the printed text. Image and print not opened in this review."
     }
    },
    {
@@ -1126,9 +1132,9 @@
     "state": "read",
     "reading_review": {
      "grade": "A",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
      "date": "2026-12-22",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Agrees with the clear text printed by the editors."
+     "note": "Coherent English, followed group by group in the decryption file. The values beyond key v5 come from the decipherment of the time or the printed text. Image and print not opened in this review."
     }
    },
    {
@@ -1143,9 +1149,9 @@
     "state": "read",
     "reading_review": {
      "grade": "A",
-     "by": "Author's agents (Andrew Beling, with AI agents)",
+     "by": "PR review of #3046 (AI agent, for the maintainers); not a person",
      "date": "2026-12-22",
-     "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Agrees with the decipherment of the time."
+     "note": "Coherent English, followed group by group in the decryption file. The values beyond key v5 come from the decipherment of the time or the printed text. Image and print not opened in this review."
     }
    }
   ],
@@ -1160,16 +1166,16 @@
   "provenance": "mixed",
   "parts": [
    {
-    "label": "The seven documents of 1793-1813 with decipherments of the time or in print",
+    "label": "Eleven documents of 1793-1813 with decipherments of the time or in print",
     "method": "read from existing decipherment",
     "extent": "complete",
-    "basis": "the clerks' interlinears, the 1802 printed translation and the PTJ editors' partial decipherment of 1793"
+    "basis": "the clerks' interlinears, the 1802 printed translation, the PTJ editors' partial decipherment of 1793 and, for Lear's four passages of 1808-09, a clerk's slip, pencil decipherments and the Madison Papers editors' clear text (key v5 alone gives 172 of their 223 groups)"
    },
    {
     "label": "Lear's coded passages of 8 Nov and 31 Dec 1807 (281 groups)",
     "method": "read with known key",
     "extent": "partial",
-    "basis": "Code No. 16 key v5 (549 groups rebuilt from the other letters' decipherments), unaltered: 222 of 281 group places have a key value; local values kept out of the key at 22 more places (seven code groups at 11 places: the 1808 pencil of the postscript and two fixed by recurrence; and since 3 Dec 2026 eight code groups at 11 places from Pinckney's letters of 1793, issue #1138); 37 places have none; the postscript was deciphered at the time and its 13 key values agree; read_share 0.83 and 0.83"
+    "basis": "Code No. 16 key v5 (549 groups rebuilt from the other letters' decipherments), unaltered: 222 of 281 group places have a key value; local values kept out of the key at 22 more places (seven code groups at 11 places: the 1808 pencil of the postscript and two fixed by recurrence; and since 3 Dec 2026 eight code groups at 11 places from Pinckney's letters of 1793, issue #1138); 37 places have none; the postscript was deciphered at the time and its 13 key values agree; since 22 Dec 2026 values from Lear's passages of 1808-09 and other glosses leave 23 places without a value; read_share 0.83 and 0.906"
    }
   ]
  }

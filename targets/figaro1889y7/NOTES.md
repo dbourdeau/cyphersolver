@@ -1,6 +1,8 @@
 # Le Figaro Y7 personal cipher notices (November 1889, cat. 6167, 6168, 6169)
 
-Status: read in part (22/52 words = 42.3% exact in mechanical replay across 147 total tokens, 30 marked telegraphic abbreviations; `first_break: false`, `read from existing decipherment`).
+Status: no write-up (read in part from existing decipherment; 16 of 52 cipher words sure = 30.8%)
+
+Count: the replay gives 22 of 52 words equal to the key output and 30 marked. Six of the 22 are initials or names in braces ({ppl}, P, T, {Jun}; {T}, {B}) and are holes: 16 of 52 (`#6167` 3 of 12, `#6168` 9 of 28, `#6169` 4 of 12). Of the 147 symbols, 145 agree with the reading.
 
 ## Overview
 - **Cipher system**: 25-letter French Caesar shift omitting `W` (`a..v, x..z`; encrypt `+11`, decrypt `+14 mod 25`), with cursive ciphertext `m` (= `b`) typeset as `3` (`a3pt=obei`, `3lx=bal`, `l3ef=abst`, `3lt=bai`; confirmed by literal `amp=obe` in `#6169`).
@@ -9,9 +11,9 @@ Status: read in part (22/52 words = 42.3% exact in mechanical replay across 147 
 ## Notices
 | Cat. | Date | Crop (SHA-256) | Tokens | Reading |
 |---|---|---|---|---|
-| `#6167` | 1889-11-08 | `18891108-Y7.jpg` (`c6e72b11bca7bc56…`) | 27 | *Supp[lie] ven[ir] p[our] {ppl} h[eu]r[e], t'y sav[oir] s[ans] [moi?] ; t'ad[ore].* |
-| `#6168` | 1889-11-11 | `18891111-Y7.jpg` (`636c8ea9c9e7e7aa…`) | 91 | *Tr[ès] tris[te] t[e] sav[oir] {PT} obé[i], sauf bal {Jun} ; abst[enir] compr[omettre] impr[udence] p[our] on. Partir après ; [voeu] ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs] ; mil[le] tend[res] bai[sers].* |
-| `#6169` | 1889-11-15 | `18891115-Y7.jpg` (`645c0135f99fe978…`) | 29 | *Ai cr[u] t[e] cont[enter] ; {T} ob[é]i furi[eux], plains {B}. Je t'ad[ore].* |
+| `#6167` | 1889-11-08 | `18891108-Y7.jpg` (`c6e72b11bca7bc56…`) | 27 | *Supp[lie] ven[ir] p[our] {ppl} [heure], t'y sav[oir] s[ans] [moi?] ; t'ado[re].* |
+| `#6168` | 1889-11-11 | `18891111-Y7.jpg` (`636c8ea9c9e7e7aa…`) | 91 | *Tr[ès] tris[te] t[e] sav[oir] {PT} obéi, sauf bal {Jun} ; abst[enir] compro[mettre] impru[dence] p[ou]r on. Partir après ; voeu ard[ent], tris[te] anniv[ersaire]. N'ose env[oyer] fl[eurs] ; mil[le] tend[res] bai[sers].* |
+| `#6169` | 1889-11-15 | `18891115-Y7.jpg` (`645c0135f99fe978…`) | 29 | *Ai cr[u] t[e] cont[enter] ; {T} obé[i] furi[eux], plains {B}. Je t'ad[ore].* |
 
 ## Transcription doubts
 - **#6167 `3at` (`boi`)**: read: `[moi?]` (uncertain; likely author/compositor slip between `b` and `m`); checked: image, decode.
@@ -20,7 +22,7 @@ Status: read in part (22/52 words = 42.3% exact in mechanical replay across 147 
 - **#6169 `amp`**: read: `obe` (literal `m` = `b`, confirming `3` = `m` -> `b` across the series); checked: image, decode.
 
 ## Remaining gaps
-- 30 of 52 words across 147 tokens are marked telegraphic abbreviations, proper-name initials, or uncertain `[moi?]` in `#6167` - blocker: too-short; the 25-letter Caesar `+14` key decodes all 147 symbols unambiguously.
+- 36 of 52 words across 147 tokens are marked telegraphic abbreviations (30, with the uncertain `[moi?]` in `#6167`) or initials and names in braces (6) - blocker: too-short; the 25-letter Caesar `+14` key decodes all 147 symbols unambiguously.
 
 ## Escalation
 - [x] siblings: Consolidated all three November 1889 `Y7` notices (`#6167`, `#6168`, `#6169`) into one folder.

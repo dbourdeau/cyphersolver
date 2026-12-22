@@ -87,7 +87,7 @@
 <p>The letter is dated <em>17 de Sett.re 1590</em> and addressed <em>Ill.mo et Ecc.mo Sig.r mio Zio Oss.mo</em>. It answers four letters of Nevers (12, 27 and 20 July, 6 August) and runs from f. 92r to f. 93r. The clear passages deal with family and business: Giulio Capilupi chosen as the new agent in place of Malegnano, the citadel of Casale, the outlaw Piccolomini, the imprisonment of Nevers&rsquo;s daughter by the League, and a lawsuit at Milan with the Duchess Dorothea of Brunswick. The politics is in figures. Near the end the writer comments on the ciphers themselves. The cipher Nevers sent is <em>molto artificiosa</em> but hard to use without errors, so Nevers should use &ldquo;the last one I sent you, which is used in this letter too&rdquo;.</p>
 <p>That last cipher is in Nevers&rsquo;s key collection: BnF fr. 3995 f. 64, <em>Per Cavare 1590</em> (Gallica btv1b525085665, view 131), no. 35 in Tomokiyo&rsquo;s list. Its values are:</p>
 <ul>
-<li>Letters, with homophones: 11 m, 12 f, 13 a, 14 h, 15 e, 16 n, 17 p, 18 g, 19 b, 20 z, 21 d, 22 a, 23 t, 24 u, 25 o, 28 u, 30 l, 31 r, 32 i, 33 c, 34 t, 35 o, 36 e, 37 i, 38 a, 39 o, 40 s. An overbar on a letter figure doubles it.</li>
+<li>Letters, with homophones: 11 m, 12 f, 13 a, 14 h, 15 e, 16 n, 17 p, 18 g, 19 b, 20 z, 21 d, 22 a, 23 t, 24 u, 25 o, 28 u, 30 l, 31 r, 32 i, 33 q, 34 i, 35 o, 36 e (the letter also uses it for c, which the sheet does not list), 37 i, 38 a, 39 o, 40 s. An overbar on a letter figure doubles it.</li>
 <li>Words and names, 41&ndash;99: 42 Mons. di, 43 Gran Duca di, 45 Papa, 47 Re di, 55 Cardinale di, 58 Duca di, 60 Legato, 80 Francesi, 81 Spagna, 84 Francia, 96 Spagnoli, 97 Roma; 26 Inglesi, 27 Venetia and 29 Consiglio sit among the letters.</li>
 <li>Signs: ● che, a barred &theta; per, &#8852; et, &oplus; S. M.t&agrave;, &#8865; S. Ecc.za, a flagged &Gamma; S. A., T mille, + conto, and others.</li>
 </ul>
@@ -109,7 +109,7 @@
 <h2 id="method"><span class="num">03</span> Method</h2>
 <ol>
 <li><b>Prior work.</b> DECODE (no decryption on the record, cipher type unknown) and Tomokiyo&rsquo;s <em>nevers.htm</em>. Tomokiyo lists the key, not this letter. No earlier decipherment was found.</li>
-<li><b>Key.</b> Tomokiyo&rsquo;s description of no. 35 pointed to fr. 3995 f. 64, which was transcribed from the Gallica image.</li>
+<li><b>Key.</b> Tomokiyo&rsquo;s description of no. 35 pointed to fr. 3995 f. 64, which was transcribed from the Gallica image. Two values were corrected on 22 December 2026, after Brice Dudout&rsquo;s transcription of the sheet (issue #3021): 33 is q and 34 is i, not c and t. The decoder was run again and the decrypted text does not change.</li>
 <li><b>Transcription.</b> The digit runs were transcribed from the DECODE high-resolution strips: f. 92r in the main session, ff. 92v and 93r by two sub-agents. Unseparated figures lose their pairing whenever a digit is misread.</li>
 <li><b>Decoding.</b> A decoder (<code translate="no">beam.py</code>) divides the digits into pairs and scores the candidate texts with the project&rsquo;s <code translate="no">it-cinquecento</code> language model. It tries the alternatives 3/9, 0/8, 7/8 and 27/28 where the hand makes them look alike. The values of the graphic signs were then taken from the key sheet.</li>
 <li><b>Retry.</b> The doubtful lines were transcribed again at triple scale and decoded again. This recovered most of ff. 92v and 93r.</li>

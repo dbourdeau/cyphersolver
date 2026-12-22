@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "adi-1J1300",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archives départementales de l'Isère, 1 J 1300",
    "date": "30 Oct 1706",
    "year": 1706,
@@ -144,13 +144,22 @@
    "kind": "literature search",
    "what": "DECODE public record list and Cryptiana (blog search and article texts) searched by name, place, shelfmark and year; terms and results in NOTES.md. Nothing for this letter or its cipher.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #2996, AI agent review): the outcome is set to read from existing decipherment, key partial. The clear text of the time was read in French and against the translation: about 111 of the 119 words of the clear text of the time (L1-L16) are made out without doubt. The two numbers of L17 have no clear text. The alignment test and the hand alignment are unchanged and the key stays not validated.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "already solved",
   "key": "partial",
-  "method": "key recovered based on adjacent plaintext",
-  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The content is the period decipherer's (existing); no reading of ours is claimed and none is counted. Automatic line-by-line test: initial criterion not reached (this speaks about the method, not about whether the key can be recovered); corrected criterion (declared before the single run) reached.",
+  "method": "read from existing decipherment",
+  "method_basis": "The partial key is inferred from the period clear text of the same letter by alignment. The text is read from the decipherment of the time written between the lines; no decipherment of our own is claimed. Automatic line-by-line test: initial criterion not reached (this speaks about the method, not about whether the key can be recovered); corrected criterion (declared before the single run) reached.",
+  "fraction_read": 0.933,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "About 111 of the 119 words of the clear text of the time (L1-L16) are made out without doubt; it measures how well the decipherment of the time is made out, not a decipherment with the partial key.",
   "contribution": [
    "transcription"
   ],
@@ -200,11 +209,22 @@
     "label": "Philippe d'Orléans, Grenoble, 30 October 1706",
     "transcription": "transcription.txt",
     "contemporary": "epoch_clear.txt",
+    "decryption": "epoch_clear.txt",
+    "reading": "clear_modernized_fr.txt",
     "translation": "translation_en.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "The king will not send the army back into Italy before next spring; the writer hopes the addressee will keep some important places until then, regrets being unable to act now and pities the addressee. Summary of the period clear text, not of our reading.",
-    "note": "No decryption by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
+    "state": "read in part",
+    "read_share": 0.933,
+    "cipher_words": 119,
+    "holes": 8,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #2996 (AI agent, for the maintainers); not a person",
+     "date": "2026-12-22",
+     "note": "The clear text of the time was read in French and against the translation: connected sentences. The end of line 2 is torn, and 'ne promes' and 'lavoit fait presentement' are unclear; about 8 of 119 words are doubtful."
+    },
+    "summary": "The king will not send the army back into Italy before next spring; the writer hopes the addressee will keep some important places until then, regrets being unable to act now and pities the addressee. Summary of the clear text of the time.",
+    "note": "No decipherment by this project: the key is partial and not validated; epoch_clear.txt is the clear text of the time set against the numbers."
    }
   ],
   "key_file": "key_hand.tsv",

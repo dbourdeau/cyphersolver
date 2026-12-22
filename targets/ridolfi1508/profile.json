@@ -129,6 +129,12 @@
    "kind": "control",
    "what": "Pre-registered re-test on the glossed sister letter: 0.937 (best of 200 controls 0.320) on c. 1v lines 1-6, lines not strictly held out: an earlier agent had read their glosses to build the first key, and the agent of this re-test saw scraps of them while cropping; post hoc check, not a second test: without the five 1507-08 additions, 0.881 against 0.306.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3031, AI agent review): every hash verifies and the re-test replays exactly (0.937, best of 200 controls 0.320; 0.881 without the five additions). The comparison announced in the pre-registration was run: KEY_1508b on the same cipher gives 0.743 (best control 0.292), a rough comparison because its labels are the older, merged ones. The gloss of c. 1v lines 1-6 reads on the BNCF image as transcribed. The key is supported, not validated.",
+   "result": "worked"
   }
  ],
  "outcome": {

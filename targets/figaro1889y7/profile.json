@@ -148,13 +148,19 @@
       "technique": [
         "statistical test"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #2971, AI agent review): control.py path fixed and the three controls re-run (z = 4.50, 8.07, 7.53, 0/5,000); Plaine corrected to plains in the 6169 notes and translation; expansions bracketed in the 6167 and 6168 readings; initials and names in braces counted as holes (16 of 52).",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read from existing decipherment",
-    "method_basis": "25-letter Caesar shift omitting W (encrypt +11 / decrypt +14 mod 25), with cursive ciphertext m (= plaintext b) consistently typeset as digit 3 across #6167–#6169 (confirmed by amp=obi in #6169 vs a3pt=obei in #6168).",
+    "method_basis": "25-letter Caesar shift omitting W (encrypt +11 / decrypt +14 mod 25), with cursive ciphertext m (= plaintext b) consistently typeset as digit 3 across #6167–#6169 (confirmed by amp=obe in #6169 vs a3pt=obei in #6168).",
     "contribution": [
       "transcription"
     ],
@@ -194,12 +200,13 @@
     "texts": [
       {
         "doc": "6167",
+        "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the sense is clear except ppl and [moi?], which are left open."},
         "language": "fr",
         "state": "read in part",
         "summary": "Beg you to come at the appointed hour; knowing you there without me; adore you.",
-        "read_share": 0.333333,
+        "read_share": 0.25,
         "cipher_words": 12,
-        "holes": 8,
+        "holes": 9,
         "transcription": "notices/6167/transcription.txt",
         "decryption": "notices/6167/decryption.txt",
         "reading": "notices/6167/reading.md",
@@ -207,12 +214,13 @@
       },
       {
         "doc": "6168",
+        "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Long abbreviated notice; the sentences follow, but 16 of 28 words are expansions and PT and Jun are open."},
         "language": "fr",
         "state": "read in part",
         "summary": "Very sad to know you obeyed except the ball; abstain from compromising imprudence; leave afterwards; ardent wish, sad anniversary; dare not send flowers; a thousand tender kisses.",
-        "read_share": 0.428571,
+        "read_share": 0.321429,
         "cipher_words": 28,
-        "holes": 16,
+        "holes": 19,
         "transcription": "notices/6168/transcription.txt",
         "decryption": "notices/6168/decryption.txt",
         "reading": "notices/6168/reading.md",
@@ -220,12 +228,13 @@
       },
       {
         "doc": "6169",
+        "reading_review": {"grade": "B", "by": "PR review of #2971 (AI agent, for the maintainers); not a person", "date": "2026-12-22", "note": "Abbreviated; the opening and close are clear; T, plains and B are left open."},
         "language": "fr",
         "state": "read in part",
-        "summary": "Thought to please you; obeyed T, furious, Plaine B. I adore you.",
-        "read_share": 0.5,
+        "summary": "Thought I pleased you; T obeyed, furious, ... plains [open], B. I adore you.",
+        "read_share": 0.333333,
         "cipher_words": 12,
-        "holes": 6,
+        "holes": 8,
         "transcription": "notices/6169/transcription.txt",
         "decryption": "notices/6169/decryption.txt",
         "reading": "notices/6169/reading.md",
@@ -235,15 +244,15 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.4231,
+    "fraction_read": 0.3077,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 3 notices (147 total symbols): 22/52 words exact (42.3%), 30 marked telegraphic abbreviations.",
+    "fraction_read_source": "16 of 52 cipher words sure: 30 telegraphic abbreviations and 6 initials or names in braces are holes. The replay across 3 notices (147 symbols) gives 22/52 words exact, 30 marked.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
-      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6167 z = 4.50, #6168 z = 8.07, #6169 z = 7.18); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
+      "notes": "5,000-trial random key permutation controls pass with 0/5,000 exceedances (#6167 z = 4.50, #6168 z = 8.07, #6169 z = 7.53); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
     },
     "gaps": [
       {

@@ -9,8 +9,8 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `18 14 7 23 20 7. 3 24 : 22 : 22 3. 5 10 7 20 11 22 : 21 17 23`
 - **Mechanical decode**: `pleure av t ta cherit sou`
-- **Reading**: Pleure avec toi, ta chérie [te] [souhaite].
-- **Translation**: Weeping with you; your darling wishes for you.
+- **Reading**: Pleure av[ec] t[oi], ta {cherit} {sou}.
+- **Translation**: Weeping with you, your [cherit] [sou].
 
 ## Paleographical & Cryptanalytic Notes
-20-number notice headed 3. (A=3). Mechanical output 'pleure av t ta cherit sou' resolves the compound 'cherit' into 'chérie t[e]' before 'sou[haite]'.
+20-number notice headed 3. (A=3). Mechanical output 'pleure av t ta cherit sou': `cherit` and `sou` are left open (the right edge is cut).

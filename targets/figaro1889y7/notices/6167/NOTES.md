@@ -9,8 +9,8 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `egb-b. hpz. B. bbx. sad. f. j. elh. e. 3at. f. loa.`
 - **Mechanical decode**: `supp ven p ppl hor t y sav s boi t ado`
-- **Reading**: [Supplie] venir pour {ppl} heure, t'y savoir sans moi ; t'adore.
-- **Translation**: I beg you to come for the appointed hour, knowing you are there without me; I adore you.
+- **Reading**: Supp[lie] ven[ir] p[our] {ppl} [heure], t'y sav[oir] s[ans] [moi?] ; t'ado[re].
+- **Translation**: I beg you to come for the appointed hour, knowing you are there without [me?]; I adore you.
 
 ## Paleographical & Cryptanalytic Notes
 Prior solution by Reinhard (29 Nov 2026) and Daniel Navarro Leiva (7 Dec 2026). Solved jointly across #6167, #6168, and #6169 via a 25-letter W-less Caesar shift (+14 decrypt / +11 encrypt), where cursive manuscript m (= b) is set as digit 3 (here 3at = boi for [moi]).

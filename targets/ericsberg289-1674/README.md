@@ -31,7 +31,7 @@ The cipher is a run of dot-separated numbers (11 to 3525, two to four digits) mi
 | `measurement_E/` | The pre-registered one-shot measurement of table version 2 on the letter of 2 December (protocol, hashes, scripts, frozen inputs, raw output). In French, as run. |
 | `measurement_P112_inconclusive/` | An earlier measurement, on image 112 alone, that **did not reach its criterion** (not conclusive). In French, as run. |
 | `NOTES.md` | Method, results, limits and failures. |
-| `profile.json` | Machine-readable profile (class: not read; key: partial). |
+| `profile.json` | Machine-readable profile (outcome: read from existing decipherment; key: partial). |
 
 ## Result of the measurements in four lines
 

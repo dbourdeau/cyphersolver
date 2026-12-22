@@ -106,6 +106,18 @@
       "kind": "control",
       "what": "27 of 28 values in alphabetical order when sorted by number; longest run in 100,000 random orders 14.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #3023, AI agent review): all 40 numbers compared with the CEHM scans of 18.212 and the text with the typed copy 18.211, no difference; replay (12 of 12 words) and order test (27 of 28) reproduced; reading review recorded.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Write-up, cheap escalation: the 28 values tried on Olegario Molina's telegram to Limantour of 19 March 1906 (CDLIV.2a.1906.3.98, catalogue 11441), numbers read once from the scan: only 85, 269 and 274 have a value, too few to read anything or to tell whether the list is the same.",
+      "result": "failed"
     }
   ],
   "outcome": {
@@ -165,7 +177,13 @@
         "cipher_words": 12,
         "holes": 0,
         "read_share": 1.0,
-        "summary": "The colonel asks the finance minister for a duplicate of the letter acknowledging 2,315 pesos 64 centavos he had advanced from his own pocket to pay his men. Nothing new on his line; he will leave for Vista Hermosa."
+        "summary": "The colonel asks the finance minister for a duplicate of the letter acknowledging 2,315 pesos 64 centavos he had advanced from his own pocket to pay his men. Nothing new on his line; he will leave for Vista Hermosa.",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3023 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent Spanish throughout; all 40 numbers compared with the CEHM scan and the text with the typed copy of the time (18.211). No holes."
+        }
       }
     ]
   }

@@ -1,6 +1,6 @@
 # pinckney1793 — Jefferson's Code No. 16 (Thomas Pinckney's London code, Weber's "663" code), 1793-1813
 
-One code, seven documents: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
+One code, thirteen documents. The first seven: Thomas Pinckney to Jefferson, London, 28 Aug 1793 (part of catalogue no. 484, Founders Online
 sweep, `research/founders_emlo/`); Pinckney from Spain and Paris, 1795 (two files); William Eaton at Tunis, 25 May 1801;
 Hammuda Bey to Jefferson, 8 Sep 1802, in Eaton's coded copy with Eaton's postscript; Eaton, 22 Oct 1802; Tobias Lear,
 [Jan] 1813. The 1793 passage was worked on 26-27 Oct 2026 inside `targets/legation1788/`; the six later letters, the
@@ -177,6 +177,9 @@ The profile carried 0.963, 0.941 and 0.921 for `pinckney_179508`, `pinckney_1795
 the files as they stand give 0.961, 0.939 and 0.918, and the profile now has those. The two under 0.95 are "read in part".
 
 ## Outcome
+
+(Written on 11 Nov 2026 for the first seven documents. With Lear's passages of 1807 and 1808-09, thirteen documents: 1,750 of 1,823 words, 0.960, on 22 Dec 2026. The four of
+1808-09 were deciphered at the time or are in print; key v5 alone gives 172 of their 223 groups.)
 
 Method: read from existing decipherment. Six of the seven documents carry a decipherment of the time (or, for the Bey's
 letter, a translation printed in 1802), and the 1793 passage was printed deciphered in part by the PTJ editors (vol. 26,
@@ -417,6 +420,9 @@ This is the first reading known to us.
   1432?, 610-564?).
 
 ### Reading review of the two Lear 1807 entries
+
+Replaced on 22 Dec 2026: the review of PR #3046 (an AI agent, for the maintainers) recorded grade B for both, and grade A for the four passages of 1808-09.
+What follows is the state before that.
 
 Preliminary. `CONTRIBUTING.md` (14 Nov 2026): a reading merges only with a `reading_review` graded A or B,
 "recorded by the reviewer, not by the author of the reading". The grades in `profile.json` (2 entries) were

@@ -2,4 +2,4 @@
 
 # @L01: [toublier] me tue [impossible] [vivre] [ainsi]
 
-[T'oublier] me tue ; impossible vivre ainsi.
+[T'oublier] me tue ; [impossible] [vivre] [ainsi].

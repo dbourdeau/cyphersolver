@@ -9,8 +9,8 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `20 16 7 : 2 21 : 20 22 17 : 6 4 19 : 21 14 : 7 16 13`
 - **Mechanical decode**: `sof at sup ecr tm fol`
-- **Reading**: [Souffre], [attends], [supplie], écris ; {tm} fol.
-- **Translation**: Suffering, waiting, begging—write; loving you madly.
+- **Reading**: [Souffre], [attends], [supplie], [écris] ; {tm} fol.
+- **Translation**: Suffering, waiting, begging—write; {tm} [open; perhaps "love you"] madly.
 
 ## Paleographical & Cryptanalytic Notes
-16-number colon-delimited notice headed 2. (A=2 on the 26-letter alphabet). Mechanical output 'sof at sup ecr tm fol' uses standard Belle Époque personal-column telegraphic abbreviations (souffre, attends, supplie, écris, t'aime follement).
+16-number colon-delimited notice headed 2. (A=2 on the 26-letter alphabet). Mechanical output 'sof at sup ecr tm fol' uses standard Belle Époque personal-column telegraphic abbreviations (souffre, attends, supplie, écris; `tm fol` is perhaps *t'aime follement*, left open). A faint mark at the cut right margin after `13` is unread.

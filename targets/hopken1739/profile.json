@@ -484,13 +484,19 @@
    "technique": [
     "key matching"
    ],
-   "what": "William L. L. Williams V with Claude: values of WAINUT, Prabal Gupta and Viktor Kvant pooled and frozen (333 groups, addendum_2026-12-21_williams/key_frozen.tsv) before images 264-269 were decoded, then scored against the decipherment on images 249L-253R: 607 of 814 words exact, 90.2% of letters; shuffled values mean 43.1%, maximum 45.8% of letters over 100 runs. Image 263 is included in the counts but was set beside 248R before the freeze.",
+   "what": "William L. L. Williams V with Claude: values of WAINUT, Prabal Gupta and Viktor Kvant pooled and frozen (333 groups, addendum_2026-12-21_williams/key_frozen.tsv) before images 264-269 were decoded, then scored against the decipherment on images 249L-253R: 589 of 814 words exact (a word counts when its own groups spell it; first given as 607), 90.2% of letters; shuffled values mean 43.1%, maximum 45.8% of letters over 100 runs. Image 263 is included in the counts but was set beside 248R before the freeze.",
    "result": "worked"
   },
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "Relation No. 30 (images 263-269) read in Swedish with an English translation: from the gloss of images 248R-253R where it exists, 743 of 814 words exact with the corrected key; the last 48 groups, which have no gloss, from the key alone. key.tsv not changed.",
+   "what": "Relation No. 30 (images 263-269) read in Swedish with an English translation: from the gloss of images 248R-253R where it exists, 729 of 814 words exact with the corrected key (first given as 743); the last 48 groups, which have no gloss, from the key alone. key.tsv not changed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Review round 22 (PR #3040, AI agent review): image 248R carries the opening of Relation No. 30 with the decipherment between the lines, so image 263 is not a postscript; the 48 groups of the last paragraph compared with images 268R and 269, all match; letter and group scores and the comparison with Johansson's values reproduced. Words exact now computed by replay.py with a stated rule: 729 of 814 with the final key, 589 of 814 with the frozen one; the f of ö[f]wersättningen marked as supplied. The other bare and glossed pairs were not checked.",
    "result": "worked"
   }
  ],
@@ -597,6 +603,12 @@
     "role": "solution",
     "note": "Provisional partial reading of image 139 from the existing first-system key with AI agents. 39/53 exact cipher words pending maintainer review.",
     "date": "2026-12-12"
+   },
+   {
+    "who": "williamsv",
+    "role": "solution",
+    "note": "Relation No. 30 (images 263-269): glossed twin 248R-253R found for image 263, transcription, pooled and corrected key (358 values), reading and translation, with Anthropic Claude; addendum_2026-12-21_williams, PR #3040",
+    "date": "2026-12-21"
    }
   ],
   "texts": [

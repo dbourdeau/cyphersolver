@@ -18,6 +18,25 @@ This directory adds the **185-entry merged table (`clave_hacienda_1899_1900.tsv`
 | `camacho1900-phrase` | 18 | Tier-2 English phrase/institution/number entries, including **`harvest colonial = 5% anual`** (`#10763`) |
 | **Total** | **185** | **`0` contradictions vs `../key_frozen.tsv` and `../key.tsv`** (`ovejuno` follows `key_frozen.tsv` `nuevo`, vs `key.tsv` `nuevos`) |
 
+Two entries have no definite value yet, `harpoon line harto` = "[tres? ... phrase]" and `zedilla` = "[tres?]", so 183 of the 185 have one. The comparison with `../key.tsv` covers the 16 of its 54 words that are in this table; the other 38 are not in it, so the table is not a merge of both 1899 keys. (Added at integration, 22 Dec 2026.)
+
+### Transcriptions of the five telegrams (taken in at integration, 22 Dec 2026)
+
+`camacho1900_verified_transcriptions.json` (five telegrams with their word alignment, six translations, one further telegram and two replies) and `replay_camacho1900.py` are copied unchanged from the contributor's repository, [OrjanLax345/computational-philology-cryptanalysis](https://github.com/OrjanLax345/computational-philology-cryptanalysis) at commit `834a21c1957c6fe181b3a83ba3554122b388e8d1`, MIT License, as agreed in issue #2942. SHA-256: `f17a82e598afb61bb3129342d331a50c4eca433e3e298e6c368123a4c0482ea5` and `57a1e3ab00cf0081973a93efb3edbbcf13010e2d9bdd013b87dfdfae0406c3bf`.
+
+`python replay_camacho1900.py` gives 119 of 119 coded units and 26 of 26 occurrences of 1899 words. The table was made from the same alignments, so this shows that the files agree, not that the values are proved. Two of the 119 have no definite value (zedilla, harpoon line harto), and a further place in 17334 is open and left out by the script:
+
+| Catalogue | Coded units | With a definite value |
+|---:|---:|---:|
+| `10759` | 14 | 12 |
+| `10760` | 16 | 16 |
+| `10761` | 17 | 16 |
+| `10762` | 15 | 15 |
+| `10763` | 58 | 58 |
+| **Total** | **120** | **117** |
+
+The open place in 17334 (p. 1, lines 4-5) is "casso-" at the end of one line and "wary" at the start of the next. The review of PR #3041 reads **cassowary**, probably "Desde entonces", and before it perhaps "centralize" as one word (hasta). This was put to the contributor; the transcription is left as submitted.
+
 ### Cross-Check With `../copiadores1893/telegrams.tsv` (`#2976`)
 
 | Catalogue | Date | Token in `copiadores1893` | Match in `clave_hacienda_1899_1900.tsv` | Basis |
@@ -59,4 +78,4 @@ Validates schema, 185 unique entries, exact basis breakdown, `imprimen`/`impulsa
 | `n_17344_p1.jpg` | `CDLIV.2a.1900.8.17344` (reply, 15 Dec 1900) | 1,165,751 | `bfb03c50c243802479ae2aa0a122e0386e8ca9d5dfaa256251a33e37f10fe101` |
 | `n_17345_p1.jpg` | `CDLIV.2a.1900.8.17345` (reply, 15 Nov 1900) | 1,372,787 | `f8d4a2ffa240d219efb2954f4c47be19c2953d67eaa0be49135a2fa399cab4c5` |
 
-*`clave_hacienda_1899_1900.tsv` SHA-256:* `28ac16b2aa3c80c12a8cf10402e4566538caefaa63c9be1a032aa610e6896b78` (8,250 bytes).
+*`clave_hacienda_1899_1900.tsv` SHA-256:* `d923ffcec97fab145650147f9e5efd525b1c3145d44622a60913868fae29863c` (8,061 bytes, the file in git with LF line endings; corrected at integration, 22 Dec 2026).

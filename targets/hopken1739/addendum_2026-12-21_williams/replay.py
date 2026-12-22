@@ -54,4 +54,7 @@ if __name__=='__main__':
     kf,ko=key('key_final.tsv'),k
     print(f'passage without a gloss (268R.18-269.05): {len(new)} groups, {sum(x in ko for x in new)} in the frozen key, {sum(x in kf for x in new)} in the final key')
     print('  '+'-'.join(kf.get(x,'?') for x in new))
-    w=[r.split('\t') for r in rd('words.tsv')[1:]];print('words exact with the final key: %d/%d'%(sum(r[4]=='exact' for r in w),len(w)))
+    # a word is exact when the key values of its own groups spell it, after the folds of nz(); the status column of words.tsv is not used
+    w=[r.split('\t') for r in rd('words.tsv')[1:]]
+    for f in('key_frozen.tsv','key_final.tsv'):
+        q=key(f);e=sum(nz(''.join(q.get(x,'') for x in r[2].split()))==nz(r[1]) for r in w);print('%s: words exact %d/%d (%.1f%%)'%(f,e,len(w),100*e/len(w)))

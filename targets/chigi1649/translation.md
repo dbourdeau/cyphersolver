@@ -36,7 +36,7 @@ His Holiness makes allowance for Signor Contarini and every other minister of th
 
 and it may be that the news of what has happened in France keeps many things waiting that otherwise perhaps could have been set going.
 
-*(In clear: Your presence, so excellent in its manner, will always be able to invite those concerned to negotiate.)*
+*(In clear: Your presence, so excellent in its manner, will always be able to invite those concerned to negotiate, and this brings very great comfort to His Holiness.)*
 
 ## f. 38r — 13 February 1649
 

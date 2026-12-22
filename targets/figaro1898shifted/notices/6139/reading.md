@@ -2,4 +2,4 @@
 
 # @L01: [souffre] [attends] [supplie] [ecris] tm fol
 
-[Souffre], [attends], [supplie], écris ; {tm} fol.
+[Souffre], [attends], [supplie], [écris] ; {tm} fol.

@@ -73,10 +73,63 @@
    "skip": "Not DECODE records: Berlin-Moscow radiograms of 1921 in NARA RG 59 861.00 (M316) and CAW-WBH I.301.8.660/663 (catalogue 669, 11197, 11213, 11202, 11214, 6254); the catalogue vetting found no DECODE record, so there is nothing to correct.",
    "hold": "HOLD: contributed work (Craig Vander Galien, Brice Dudout; David Oranchak, no. 590, issue #3005) not cleared for DECODE. Do not send the transcriptions, key or readings until the contributor agrees; metadata corrections may go."
   },
+  "nucheze1662": {
+   "writeup": null,
+   "hold": "HOLD: contributed transcriptions and readings (William L. L. Williams V, PR #3025; asked on the pull request on 22 Dec 2026). Do not send them until the contributor agrees (credit as in the profile). Metadata corrections may go.",
+   "records": {
+    "R2674": {
+     "decode_status": "Decrypted",
+     "note": "BnF, Mélanges de Colbert 108, ff. 222r-223r: the commandeur de Nuchèze to Colbert, April 1662, description of the island of Alboran. The record (Tomokiyo, 2021) lists a key and a paper link, no transcription or reading.",
+     "reading": [
+      {
+       "file": "targets/nucheze1662/reading.md"
+      },
+      {
+       "file": "targets/nucheze1662/translation.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/nucheze1662/transcription.txt"
+     ]
+    },
+    "R2675": {
+     "decode_status": "Decrypted",
+     "note": "BnF, Mélanges de Colbert 109, ff. 556r-557r: memoir sent to the Grand Master of Malta with his answer, 1662, undated. The record (Tomokiyo, 2021) lists a key and a paper link, no transcription or reading.",
+     "reading": [
+      {
+       "file": "targets/nucheze1662/reading.md"
+      },
+      {
+       "file": "targets/nucheze1662/translation.md"
+      }
+     ],
+     "sent": false,
+     "transcription": [
+      "targets/nucheze1662/transcription.txt"
+     ]
+    }
+   }
+  },
+  "delallave1911": {
+   "writeup": null,
+   "skip": "Not on DECODE: CEHM-Carso CDLIV.2a.1910.18.212 (catalogue 10776); the catalogue vetting of 13 Dec 2026 found no record.",
+   "hold": "HOLD: contributed transcription, table and reading (William L. L. Williams V, PR #3023) not cleared for DECODE. Do not send them until the contributor agrees."
+  },
+  "chigi1649": {
+   "writeup": null,
+   "skip": "Not on DECODE: BAV Chig.A.II.44; the project's list of DECODE records of 30 Oct 2026 has no Chigi or Panzirolo record.",
+   "hold": "HOLD: contributed transcriptions, key and readings (William L. L. Williams V, PR #3026) not cleared for DECODE. Do not send them until the contributor agrees."
+  },
+  "hyde1818b": {
+   "writeup": null,
+   "skip": "Not a DECODE record: Archives diplomatiques 340PO/A/144 (catalogue 6153, 6154); decoded, not read.",
+   "hold": "HOLD: contributed transcriptions, key and proposed texts (fauxnatty, PR #3039) not cleared for DECODE. Do not send them until the contributor agrees."
+  },
   "scherer1905": {
    "writeup": null,
    "skip": "Not on DECODE: CEHM-Carso CDLIV.2a.1905.9.44 (catalogue 10826, 10827); the catalogue vetting of 16 Dec 2026 found no record. If proposed as new records: 'Ring' to Hugo Scherer Jr., 1905, two telegrams in a private word code; 10827 read from its decode sheet of 30 Oct 1905 (CDLIV.2a.1906.8.150).",
-   "hold": "HOLD: contributed work (Vincent Johansson, issue #2975) not cleared for DECODE. Do not send the transcriptions, key table or reading until the contributor agrees; metadata corrections may go."
+   "consent": "Vincent Johansson (OrjanLax345) agreed on issue #2975 that the scherer1905 transcriptions go to DECODE, under the MIT License, credit OrjanLax345 / Vincent; hold removed 22 Dec 2026"
   },
   "ebeni1662": {
    "writeup": "https://cyphersolver.com/ebeni1662.html",
@@ -14734,7 +14787,7 @@
    "skip": "No DECODE record: the two letters (Short 1792, Carmichael 1788; LoC Jefferson Papers ser. 1) are not catalogued on DECODE; nothing to correct or add there."
   },
   "pinckney1793": {
-   "skip": "No DECODE record: the seven documents in Jefferson's Code No. 16 (NARA RG 59 M30 roll 2, M31 roll 7, T303 roll 2; LoC James Monroe Papers reel 5) are not catalogued on DECODE (the harvest had no hit for Pinckney on 27 Oct 2026); nothing to correct or add there. Split from legation1788 on 11 Nov 2026."
+   "skip": "No DECODE record: the thirteen documents in Jefferson's Code No. 16 (NARA RG 59 M30 roll 2, M31 roll 7, T303 roll 2, M23 rolls 9 and 10; LoC James Monroe Papers reel 5) are not catalogued on DECODE (the harvest had no hit for Pinckney on 27 Oct 2026); nothing to correct or add there. Split from legation1788 on 11 Nov 2026."
   },
   "wallis1653": {
    "skip": "Not on DECODE: Wallis's collection (Bodleian MS. e Mus. 203, Eng. misc. e. 475) has no DECODE record (known.py: no hit, Oct 2026). Candidate new record once images exist; letter 52's transcription is in targets/wallis1653/letter52_ct.txt with Davys's 1737 reading."
@@ -18035,7 +18088,7 @@
     "R5075": {
      "decode_status": "unknown (key record)",
      "proposed": "(no change)",
-     "note": "9 Dec 2026 (Andrew Beling, PR #1618; cyphersolver kirchmann1717): this key, 'Chiffre de Monsr. Pultenay et Loss, Kirchmann, Watzdorff' (HStA Dresden 10026 Loc. 03233/02, about f. 135), with its rule that a struck number is significant and cancels the one before it, is the key of the Kirchmann-Manteuffel letters of Dec 1716 - Jan 1717 in HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05 (frames 0046-0080): four of five tests against the Saxon office's clear versions pass (0.805-0.842). Kirchmann's letter from The Hague of 3 Jan 1717 (frames 0059-0062), which has no decipherment of the time, is read in part with it.",
+     "note": "9 Dec 2026 (Andrew Beling, PR #1618; cyphersolver kirchmann1717): this key, 'Chiffre de Monsr. Pultenay et Loss, Kirchmann, Watzdorff' (HStA Dresden 10026 Loc. 03233/02, about f. 135), with its rule that a struck number is significant and cancels the one before it, is the key of the Kirchmann-Manteuffel letters of Dec 1716 - Jan 1717 in HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05 (frames 0046-0080): four of five tests against the Saxon office's clear versions pass (0.805-0.842). Kirchmann's letter from The Hague of 3 Jan 1717 (frames 0059-0062), which has no decipherment of the time, is read in part with it. 22 Dec 2026 (PR #3043): seventeen papers of the volume in this key (frames 0026-0097 and 0107-0110) now transcribed; 2,323 of 2,529 cipher words read (0.919), 2,045 by the key alone (0.809).",
      "reading": null,
      "sent": false,
      "reading_not_needed": true
@@ -18442,7 +18495,8 @@
    "skip": "Not a DECODE record: a CEHM Carso telegram seen only in the Museo Soumaya reproduction (catalogue 4203); the catalogue vetting of 6 Dec 2026 found no matching DECODE record, so there is nothing to correct or add."
   },
   "figaro1887polyphone": {
-   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5953 and 5955); no DECODE record to correct."
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Muller's archive and the catalogue (items 5953 and 5955); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions of the eight comparison notices (Feng-Yi (Hamilton) Wang, PR #2966); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
   },
   "serristori1538": {
    "skip": "Not a DECODE record: catalogue item 2335 (ASF Mediceo del Principato 335 cc. 132, 139) has no decode_ids and was not found on DECODE at vetting (6 Nov 2026); nothing is sent to DECODE. The reading and key are in targets/serristori1538."
@@ -18621,6 +18675,34 @@
   "figaro1899oct14": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 7227); no DECODE record to correct.",
    "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2957); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "memmingen1918_walter": {
+   "skip": "Not a DECODE record as far as the target's files show: a field postcard in HCPortal (cryptogram 926, catalogue 5457); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2796); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1883apr26": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 5794); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2980); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1889y7": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 6167, 6168, 6169); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2971); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1891oct30": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 7209); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2984); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1893mi": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 6088, 6090, 6112, 8424); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2968); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1898shifted": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 6139, 6141, 6143, 6144, 6146); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2973); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
+  },
+  "figaro1894no25": {
+   "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (items 6161 and 6162, with comparisons 6158, 6159, 6160); no DECODE record to correct.",
+   "hold": "HOLD: contributed transcriptions (Feng-Yi (Hamilton) Wang, PR #2972); not cleared with the contributor for DECODE. Do not send transcriptions or readings until the contributor agrees."
   },
   "figaro1893jun10": {
    "skip": "Not a DECODE record: Le Figaro notice(s) from Müller's archive and the catalogue (item 7216); no DECODE record to correct.",
@@ -19098,7 +19180,7 @@
    "skip": "Not on DECODE: AGAD 1/338/0/1/130 (catalogue 1580, no decode_ids; the 1580 vetting grepped the DECODE harvest for Betan, Branicki, AGAD and found no record), so there is no record to correct. Two turning-grille blocks are transcribed and read in part in targets/agad130 (scans 5-6, 18 x 18 grille from the verso; scans 2-3, 17 x 17 grille from sister letter 129). Hold: Brice Dudout has not yet agreed to DECODE use of the transcriptions and readings; nothing is sent until he does."
   },
   "damasco1917": {
-   "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. Hold: Brice Dudout has not yet agreed to DECODE use of the transcription and reading; nothing is sent until he does."
+   "skip": "Not a DECODE record: FAPECFT, Archivo Plutarco Elías Calles, El Colegio de México CM_CFCE_0020_1919, scan tt44ps16j, pp. 1-2 (catalogue 10815, no decode_ids); the catalogue vetting of 16 Dec 2026 searched the DECODE list for Damasco and Diéguez and found no record, so there is nothing to correct. The transcription, key (DAMASCO) and reading are in targets/damasco1917. A second AI transcription by Ben Hammersley (issue #3047) agrees at 685 of 687 positions. Hold: Brice Dudout has not yet agreed to DECODE use of the transcription and reading; nothing is sent without that agreement."
   },
   "blackseal1874aug": {
    "skip": "Not on DECODE: no record for The Times (London), 29 August 1874, Black Seal personal notice (catalogue 10607); DECODE, HCPortal and Cryptoole searched in the catalogue vetting of 13 Dec 2026, so there is no record to correct. Candidate new record (English newspaper notice, repeating Vigenere RICE with fitted phase breaks, decoded, not read, attempted and open; OCR text from the Ciphers of the Times corpus, Newspapers/0FFO-1874-AUG29-001.txt, lines 4-6; targets/blackseal1874aug/ciphertext.txt and key.tsv). The print is in the Times Digital Archive (Gale), held material, not seen. Hold: emelele has not been asked about DECODE use of his key and segment starts."
@@ -19170,6 +19252,133 @@
    "writeup": null,
    "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress, files filed (20 Dec 2026, from issue #1635 by bdudout, Brice Dudout). The contributor's transcription of the cipher, the 1645 key with its freeze, the blind reading and the transcription of folio 10 are now in this folder ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
    "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
+  },
+  "ericsberg289-1674": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Brice Dudout, PR #2974) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Brice Dudout, PR #2974 (22 Dec 2026): transcription by two AI readers, the interlinear decipherment of 1674 re-read, partial number table.",
+   "new_records": [
+    {
+     "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 108-112",
+     "what": "21 October 1674. Karl XI, Stockholm, to Bengt Oxenstierna, extraordinary legate at Vienna. Swedish, part in number cipher (535 numbers), with a decipherment of the time between the lines. Partial number table recovered from that decipherment. No DECODE record found (searched 21 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    },
+    {
+     "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 122-127",
+     "what": "30 October 1674. Karl XI, Stockholm, to Bengt Oxenstierna, extraordinary legate at Vienna. Swedish, part in number cipher (397 numbers), with a decipherment of the time between the lines. Partial number table recovered from that decipherment. No DECODE record found (searched 21 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    },
+    {
+     "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 128-132",
+     "what": "18 November 1674. Karl XI, Stockholm, to Bengt Oxenstierna, extraordinary legate at Vienna. Swedish, part in number cipher (757 numbers), with a decipherment of the time between the lines. Partial number table recovered from that decipherment. No DECODE record found (searched 21 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    },
+    {
+     "shelfmark": "Stockholm, Riksarkivet, Ericsbergsarkivet, Svenska kungliga autografer, kronologiskt, SE/RA/720266/01/Vol. 282-302/289 (IIIF A0040370), images 133-136",
+     "what": "2 December 1674. Karl XI, Stockholm, to Bengt Oxenstierna, extraordinary legate at Vienna. Swedish, part in number cipher (72 numbers), with a decipherment of the time between the lines. Partial number table recovered from that decipherment. No DECODE record found (searched 21 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    }
+   ]
+  },
+  "orleans1706": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
+   "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
+   "new_records": [
+    {
+     "shelfmark": "Grenoble, Archives départementales de l'Isère, 1 J 1300",
+     "what": "30 October 1706. Philippe d'Orléans, Grenoble, addressee not named. French, one page wholly in number cipher (230 code groups, 118 different), with the clear text of the time written between the lines (16 of 17 lines). Partial key from that clear text, not validated. No DECODE record found (searched 22 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    }
+   ]
+  },
+  "lionne1670": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Brice Dudout, PR #2996) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. The images were obtained privately and may not be published.",
+   "cite": "Brice Dudout, PR #2996 (22 Dec 2026).",
+   "new_records": [
+    {
+     "shelfmark": "Grenoble, Archives départementales de l'Isère, 1 J 865",
+     "what": "21 February 1670. Hugues de Lionne, Saint-Germain, addressee not named. French, two pages, part in number cipher (222 code groups, 83 different), with the clear text of the time written between the lines (14 of 15 lines). Partial key from that clear text, not validated. No DECODE record found (searched 22 Dec 2026). Suggested as a new record, status Decrypted.",
+     "sent": false
+    }
+   ]
+  },
+  "iberville1717": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Brice Dudout, PR #3022) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Brice Dudout, PR #3022 (22 Dec 2026): transcriptions and a partial table of 63 values from the interlinear decipherment.",
+   "records": {
+    "R8071": {
+     "decode_status": "TODO: fetch the current status",
+     "proposed": "Decrypted",
+     "fields": {
+      "date": "9 April 1717",
+      "sender": "Louis XV (King of France)",
+      "receiver": "Charles-François de La Bonde d'Iberville, French envoy in London",
+      "place": "Paris",
+      "plaintext_lang": "French",
+      "cipher_types": "nomenclator / code, numbers"
+     },
+     "note": "BL Add MS 61574. Copy with the plaintext of the time between the lines (docketed 'Decyphered'), so the letter was deciphered in 1717. Signature block 'Signé Louis, et plus bas Pecquet' (name doubtful). 2553 cipher groups. A partial key (63 values) covers 780 of them.",
+     "sent": false
+    },
+    "R8072": {
+     "decode_status": "TODO: fetch the current status",
+     "proposed": "Decrypted",
+     "fields": {
+      "date": "23 April 1717",
+      "sender": "Louis XV (King of France)",
+      "receiver": "Charles-François de La Bonde d'Iberville, French envoy in London",
+      "place": "Paris",
+      "plaintext_lang": "French",
+      "cipher_types": "nomenclator / code, numbers"
+     },
+     "note": "BL Add MS 61574. Copy with the plaintext of the time between the lines (docketed 'Decyphered'). Signed Louis, countersigned Pecquet. 2348 cipher groups; the partial key covers 731 of them.",
+     "sent": false
+    },
+    "R8073": {
+     "decode_status": "TODO: fetch the current status",
+     "proposed": "Decrypted",
+     "fields": {
+      "date": "23 April 1717",
+      "sender": "Louis XV (King of France)",
+      "receiver": "Charles-François de La Bonde d'Iberville, French envoy in London",
+      "place": "Paris",
+      "plaintext_lang": "French",
+      "cipher_types": "nomenclator / code, numbers"
+     },
+     "note": "BL Add MS 61574. Another letter of the same date, on a convention with Great Britain and the States General, with a clear copy on two of its pages. Signed Louis; the countersignature looks like Pecquet. 388 cipher groups; the partial key is not supported on this letter.",
+     "sent": false
+    }
+   }
+  },
+  "thokoly1682": {
+   "writeup": null,
+   "hold": "HOLD: contributed transcription, key and reading (Attila Kormos, issue #3035; Zenodo 10.5281/zenodo.25509118, CC BY 4.0). Do not send them until the contributor agrees; metadata may go. No image may be sent: publishing needs the permission of the content provider.",
+   "cite": "Attila Kormos (aiasz), https://aiasz.hu/thokoly-1682/, issue #3035 (22 Dec 2026); Zenodo 10.5281/zenodo.25509118.",
+   "new_records": [
+    {
+     "shelfmark": "Vienna, HHStA, Ungarische Akten, Specialia, Verschwörerakten VII, Fasc. 327, Konv. C, fol. 41-42 (MNL OL microfilm W 271, roll 55844, frames 602-603)",
+     "what": "12 October 1682. Imre Thököly, Dobronyva, to István Szirmay and Zsigmond Jánoky, envoys to the imperial court. Hungarian with some Latin in clear; homophonic number cipher, 556 groups in 31 lines, no decipherment with the letter. Key recovered from the ciphertext by the contributor (two alphabetical number series); 84 of 102 cipher words read. The neighbouring Konv. D is on DECODE as R676-R709; this letter is not (searched 21 Dec 2026). Suggested as a new record, status Partially decrypted.",
+     "sent": false
+    }
+   ]
+  },
+  "malcolm1810": {
+   "writeup": null,
+   "skip": "No DECODE record is named in the target files and DECODE was not searched for IOR/L/PS/9/67/88. In progress (554 of 848 cipher words sure). Search DECODE before proposing a new record.",
+   "hold": "HOLD: contributed work (Brice Dudout, PR #3020) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
+  },
+  "gravenreuth1804": {
+   "writeup": null,
+   "skip": "No DECODE record: public search of 22 Dec 2026 for Gravenreuth, Montgelas and Hauptstaatsarchiv gave none (BayHStA, Bayerische Gesandtschaft Wien 777). All seven despatches have a clear text of the time; the key is new. A new record can be proposed when nos 8 to 12 are translated.",
+   "hold": "HOLD: contributed work (Brice Dudout, PR #3037) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
+  },
+  "ridolfi1508": {
+   "writeup": null,
+   "skip": "No DECODE record: search of 18 Dec 2026 for Ridolfi, Soderini and Blois 1507 gave none (BNCF, Ginori Conti 29.111). The target letter cc. 3r-4r is decoded, not read, so nothing is proposed yet.",
+   "hold": "HOLD: contributed work (Brice Dudout, PRs #2789 and #3031) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go."
   },
   "germigny1580": {
    "writeup": null,

@@ -24,12 +24,13 @@ Eight more papers of the volume in the same key are given whole, clear text and 
 `letters/` (21 December 2026). For most of them the office kept a decipherment or a clear text, and their readings lean
 on it. Of the 1,699 cipher words of all nine papers the key alone gives 1,487 (0.875); with the clerk's one-digit slips and the
 office's close texts (decipherment, clear column, glosses) 1,602 (0.943) are read; with its freer clear texts 1,656 (0.975).
-43 stay holes. The last step matters for three papers, G2b, P41 and L68: without the freer texts they are read in part. Each class is
+43 stay holes. The last step is not counted (maintainers' review, 22 December 2026), so G2b, P41 and L68 are read in part. Each class is
 marked in the text. See NOTES.md, section of 21 December 2026.
 
 On 22 December 2026 four more letters in this key (0026R-0036L, 0070R-0079L: Manteuffel to Flemming, 2 and 5 January 1717, and Loss to
 Manteuffel, 27 December 1716) and the papers G1, G2, G4 and G5 were read the same way and given whole in French and English. Over all
-seventeen papers, 2,427 of 2,529 cipher words are read with the plain texts of the time (0.960), and 2,045 by the key alone (0.809)
+seventeen papers, 2,323 of 2,529 cipher words are read (0.919), 2,045 of them by the key alone (0.809). The office's freer clear texts would give
+104 more (2,427, 0.960); those are counted as holes. Nine papers are read, eight in part
 (after two independent checks and two further blind looks at the undecided places, 22 December 2026).
 See NOTES.md, sections of 22 December 2026.
 

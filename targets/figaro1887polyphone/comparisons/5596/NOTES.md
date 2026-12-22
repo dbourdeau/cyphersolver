@@ -9,11 +9,11 @@
 ## Transcription & Mechanical Decryption
 - **Ciphertext**: `2212 8620 261 69 3161 09 1217 68201 61 636267 62761`
 - **Mechanical decode**: `ijii aiec jei be jejh ba djij jaice je deiehe jedie`
-- **Reading**: Suis avec toi le jour, la nuit ; t'aime, te dévore, {Tonie}.
-- **Translation**: I am with you day and night; I love you, devour you, Tonie.
+- **Reading**: Suis avec toi le jour, la nuit ; t'aime, te dévore, {Tonie/Tonio?}.
+- **Translation**: I am with you day and night; I love you, devour you, [Tonie or Tonio?].
 
 ## Paleographical & Cryptanalytic Notes
-41-digit eleven-group notice ('2212 8620 261 69 3161 09 1217 68201 61 636267 62761.'). Reading each group backwards in standard left-to-right word order yields fluent French prose ('Suis avec toi le jour, la nuit ; t'aime, te dévore, Tonie.') with 100% adherence to the published polyphonic table and zero emendations, confirming continuity of the 1887 Tonie correspondence into August–September 1888.
+41-digit eleven-group notice ('2212 8620 261 69 3161 09 1217 68201 61 636267 62761.'). Reading each group backwards in standard left-to-right word order yields fluent French prose ('Suis avec toi le jour, la nuit ; t'aime, te dévore, Tonie/Tonio.') with 100% adherence to the published polyphonic table and zero emendations. The closing name is uncertain (Tonie or Tonio).
 
 ## Prior art
 - Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `CATALOGUE.md` lines 240–250, Nov 2026); checked in `research/figaro_1887_1888_polyphone/README.md`.

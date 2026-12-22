@@ -116,7 +116,7 @@
     },
     {
       "id": "G4",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0063R-0064L",
       "date": "Jan 1717",
       "year": 1717,
@@ -225,6 +225,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming (no. 5), first part of the letter",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -258,6 +262,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming (no. 5), second part of the letter",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -286,12 +294,16 @@
     },
     {
       "id": "G2b",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0053L (p. 39v)",
       "date": "5 Jan 1717",
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Kirchmann, The Hague, second part of the letter",
+      "places": {
+        "from": "Berlin",
+        "to": "The Hague"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -319,12 +331,16 @@
     },
     {
       "id": "P41",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0056R, 0058L (pp. 41-41v)",
       "date": "5 Jan 1717",
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Kirchmann, The Hague, last part of the letter",
+      "places": {
+        "from": "Berlin",
+        "to": "The Hague"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -352,12 +368,16 @@
     },
     {
       "id": "L68",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0068R, 0069L-R (pp. 50-51v)",
       "date": "Jan 1717",
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Kirchmann, The Hague, second half of G4",
+      "places": {
+        "from": "Berlin",
+        "to": "The Hague"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -424,6 +444,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming; covering letter of 5 Jan and P.S. 2 of 8 Jan",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -457,6 +481,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -490,6 +518,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -523,6 +555,10 @@
       "year": 1717,
       "country": "Saxony",
       "route": "Manteuffel, Berlin -> Flemming",
+      "places": {
+        "from": "Berlin",
+        "to": "Warsaw"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -556,6 +592,10 @@
       "year": 1716,
       "country": "Saxony",
       "route": "Loss, The Hague -> Manteuffel, Berlin (copy)",
+      "places": {
+        "from": "The Hague",
+        "to": "Berlin"
+      },
       "language": "French",
       "pages": "unknown",
       "cleartext_in_document": "mostly clear",
@@ -814,20 +854,32 @@
       "kind": "reading",
       "what": "After check 7: a fourth blind reader (20 of 20 controls right); the two blind readers agreed on 70 of 166, but all 166 stay {a|b} (check 10); seventeen papers 2,427 of 2,529 cipher words read with the plain texts of the time, 2,045 by the key alone.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Review round 22 (PR #3043, AI agent review): verify.py and the three count scripts reproduce every decode, score and row. Headline set at 2,323 of 2,529 words (0.919; key alone 2,045, 0.809): the 104 words that only the office's freer clear texts give are holes, so G4, G2b, P41 and L68 become read in part (nine papers read, eight in part). Sixteen reading reviews recorded. No figure checked on the image: archiv.sachsen.de did not answer.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Compared at the write-up (AI agent, not a person, transcription at hand, so not blind): frame 0092R on archiv.sachsen.de, which answered again that day, against transcriptions/0092R_p.tsv. All 185 numbers agree, strokes included; one blotted number stays open. No other page compared; the site serves the same black-and-white film.",
+      "result": "worked"
     }
   ],
   "outcome": {
     "class": "read in part",
     "key": "recovered",
     "method": "read after matching with key from external sources",
-    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 300 of the 2,427 words counted as read are the office's reading, not ours (90 in the nine papers, 134 in M1-M4, 76 in the G papers); 82 more rest on one-digit slips of the clerk seen on the image: they stand in a decipherment, clear text or gloss of the time where the key does not give them (marked wordᵈ, wordᵐ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 79 words rest on the one-digit slip rule after an image look (marked wo{+r}d).",
+    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 196 of the 2,323 words counted as read are the office's reading, not ours (36 in the nine papers, 134 in M1-M4, 26 in the G papers); M2, M3 and M4 rest mostly on the office's words between the lines. 104 more words that only its freer clear texts give are not counted. The office's words stand in a decipherment, clear column or gloss of the time (marked wordᵈ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 82 words rest on one-digit slips of the clerk seen on the image (79 in the nine papers, 3 in M1-M4; marked wo{+r}d).",
     "contribution": [
       "transcription"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.96,
-    "fraction_read_source": "reading/COUNT_papers.txt, reading/COUNT_new.txt, reading/COUNT_g.txt (scripts/papers_count.py, new_count.py, g_count.py; 22 Dec 2026, after check 10): seventeen papers, 2,427 of 2,529 cipher words read with the plain texts of the time (0.960), 2,045 by the key alone (0.809); 2,323 (0.919) with the close texts only. The nine papers of 21 Dec 2026: 1,656 of 1,699 (key alone 1,487). The four letters M1-M4: 283 of 318 (key alone 146; 3 slips, 134 words of the office's decipherment between the lines). G1, G2, G4, G5: 488 of 512 (key alone 412; 26 words of the office's decipherment or clear column, 50 of its freer clear text).",
+    "fraction_read": 0.919,
+    "fraction_read_source": "reading/COUNT_papers.txt, reading/COUNT_new.txt, reading/COUNT_g.txt (scripts/papers_count.py, new_count.py, g_count.py; 22 Dec 2026, after check 10): seventeen papers, 2,323 of 2,529 cipher words read (0.919): 2,045 by the key alone (0.809), the rest by the clerk's one-digit slips seen on the image and the office's close texts (decipherment, clear column, glosses, words between the lines). With the office's freer clear texts 0054R-0055R and 0065R-0067R as well, 2,427 (0.960); those 104 words are counted as holes, because the wording differs and the G2 test against 0054R missed its pass mark. In the breakdown that follows the first figure of each group includes the freer texts. The nine papers of 21 Dec 2026: 1,656 of 1,699 (key alone 1,487). The four letters M1-M4: 283 of 318 (key alone 146; 3 slips, 134 words of the office's decipherment between the lines). G1, G2, G4, G5: 488 of 512 (key alone 412; 26 words of the office's decipherment or clear column, 50 of its freer clear text).",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -950,6 +1002,12 @@
         ],
         "language": "fr",
         "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "summary": "Kirchmann met Görtz at night at the edge of The Hague: Sweden sees no point in negotiating with Prussia, Charles XII might deal with the Tsar on acceptable terms, Sparr is recalled and three governors dismissed; Görtz goes to Paris.",
         "note": "250 of 262 cipher words read: 228 by the key alone (one-digit doubt rule included), 22 only by the office's decipherment or clear column, 0 only by its freer clear text; 12 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G1.md",
@@ -972,13 +1030,19 @@
         ],
         "language": "fr",
         "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "summary": "Manteuffel replies that there must be a secret negotiation between the King of Sweden and the Tsar, and that the Saxon side should be brought into it.",
-        "note": "53 of 59 cipher words read: 42 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 11 only by its freer clear text; 6 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "Counted (22 Dec 2026): 42 of 59, 17 holes; words that only the office's freer clear text gives are holes. With them: 53 of 59 cipher words read: 42 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 11 only by its freer clear text; 6 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G2.md",
         "translation": "letters/G2_en.md",
         "cipher_words": 59,
-        "holes": 6,
-        "read_share": 0.898
+        "holes": 17,
+        "read_share": 0.712
       },
       {
         "doc": "G4",
@@ -994,14 +1058,20 @@
           "clear/C0065_0067.txt"
         ],
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "summary": "Manteuffel answers that Görtz is right about Prussia but wrong otherwise: Augustus can still make a diversion; Ilgen reports Görtz hiding at Amsterdam.",
-        "note": "145 of 150 cipher words read: 106 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 39 only by its freer clear text; 5 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "Counted (22 Dec 2026): 106 of 150, 44 holes; words that only the office's freer clear text gives are holes. With them: 145 of 150 cipher words read: 106 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 39 only by its freer clear text; 5 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G4.md",
         "translation": "letters/G4_en.md",
         "cipher_words": 150,
-        "holes": 5,
-        "read_share": 0.967
+        "holes": 44,
+        "read_share": 0.707
       },
       {
         "doc": "G5",
@@ -1017,6 +1087,12 @@
         ],
         "language": "fr",
         "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "summary": "Loss is to watch the Tsar so that he makes no separate peace without Saxony, and to learn on what terms he would make peace.",
         "note": "40 of 41 cipher words read: 36 by the key alone (one-digit doubt rule included), 4 only by the office's decipherment or clear column, 0 only by its freer clear text; 1 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G5.md",
@@ -1039,6 +1115,12 @@
         "reading": "letters/G5b.md",
         "translation": "letters/G5b_en.md",
         "state": "read",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Loss is to forestall whoever would make himself master of the peace, to take note of whatever Görtz or France suggests, to press Saxony's claims, and to put the Tsar on his honour: Saxony, his oldest and most faithful ally, is the worst off of all.",
         "cipher_words": 62,
@@ -1072,6 +1154,12 @@
         "reading": "letters/L8_L67.md",
         "translation": "letters/L8_L67_en.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "A friend has read in the original a secret report of the Prussian envoy Löllhöffel of 26 December 1716: the King of Poland promises the Confederates a Diet with the free veto, Saxon and Russian troops are to stay meanwhile, Flemming is called the greatest scourge of the dissidents, and of the Catholic ministers at Warsaw only the nuncio acts against them.",
         "cipher_words": 328,
@@ -1113,6 +1201,12 @@
         "reading": "letters/L8_L67.md",
         "translation": "letters/L8_L67_en.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Manteuffel's audience with Frederick William I on 'the great affair': the King fears that a sovereign king of Poland, less his friend than the present one, would drive him or his successor out of Berlin; Manteuffel that an enlarged Prussia would cut Poland off from the Baltic. 'often two neighbours get on together like thieves at a fair', and the third is the dupe; the King laughs and promises lasting friendship.",
         "cipher_words": 254,
@@ -1131,13 +1225,19 @@
         ],
         "reading": "letters/G2b_P41.md",
         "translation": "letters/G2b_P41_en.md",
-        "state": "read",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Without Saxony the negotiation with the Tsar will not be brought to an end; it would be superfluous to bring in the Emperor or France; the shortest way is for Sweden to declare to the Tsar that it wishes to be reconciled with Saxony too.",
         "cipher_words": 75,
-        "holes": 1,
-        "read_share": 0.987,
-        "note": "74 of 75 cipher words read: 64 by the key alone, 2 by the one-digit slip rule after an image look, 8 only by a plain text of the time (0 ᵈ, 8 ᵐ, 0 ᵍ); 1 holes; holes: qu (0053L run 6). The words marked ᵐ come from 0054R, a clear text in a freer wording; without them 66 of 75 (0.880): read in part. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
+        "holes": 9,
+        "read_share": 0.88,
+        "note": "Counted (22 Dec 2026): 66 of 75, 9 holes; words that only the office's freer clear text gives are holes. With them: 74 of 75 cipher words read: 64 by the key alone, 2 by the one-digit slip rule after an image look, 8 only by a plain text of the time (0 ᵈ, 8 ᵐ, 0 ᵍ); 1 holes; holes: qu (0053L run 6). The words marked ᵐ come from 0054R, a clear text in a freer wording; without them 66 of 75 (0.880), the figure counted. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
       },
       {
         "doc": "P41",
@@ -1152,13 +1252,19 @@
         ],
         "reading": "letters/G2b_P41.md",
         "translation": "letters/G2b_P41_en.md",
-        "state": "read",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Sweden would accept the Emperor as mediator at Brunswick but not as head of the Empire; Manteuffel hopes that Görtz will be its plenipotentiary and that with his help Saxony will be master of the negotiation; the court of Cassel works to detach the allies, above all the King of Prussia, without Görtz's knowledge.",
         "cipher_words": 212,
-        "holes": 2,
-        "read_share": 0.991,
-        "note": "210 of 212 cipher words read: 191 by the key alone, 7 by the one-digit slip rule after an image look, 12 only by a plain text of the time (0 ᵈ, 12 ᵐ, 0 ᵍ); 2 holes; holes: qui and a (0056R). The words marked ᵐ come from 0055L-0055R, a clear text in a freer wording; without them 198 of 212 (0.934): read in part. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
+        "holes": 14,
+        "read_share": 0.934,
+        "note": "Counted (22 Dec 2026): 198 of 212, 14 holes; words that only the office's freer clear text gives are holes. With them: 210 of 212 cipher words read: 191 by the key alone, 7 by the one-digit slip rule after an image look, 12 only by a plain text of the time (0 ᵈ, 12 ᵐ, 0 ᵍ); 2 holes; holes: qui and a (0056R). The words marked ᵐ come from 0055L-0055R, a clear text in a freer wording; without them 198 of 212 (0.934), the figure counted. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
       },
       {
         "doc": "L110",
@@ -1176,6 +1282,12 @@
         "reading": "letters/L110.md",
         "translation": "letters/L110_en.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "The writer has sounded Luderiz on Sweden's offers, asks for secret papers to read, and accepts a correspondence on two conditions: that nothing of it reach Count Virmond, and that what is secret be copied in cipher in the writer's presence and the draft given back.",
         "cipher_words": 82,
@@ -1201,6 +1313,12 @@
         "reading": "letters/C5.md",
         "translation": "letters/C5_en.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Why Kirchmann was sent to Holland: there might be some intrigue between Görtz and one of the allies, and he is an old confidant of Görtz, who has a mistress brought from Paris. On 8 January Manteuffel encloses two notes of a secret informant and means to open a like correspondence with Whitworth, who is ill content with his court.",
         "cipher_words": 18,
@@ -1224,13 +1342,19 @@
         ],
         "reading": "letters/L68.md",
         "translation": "letters/L68_en.md",
-        "state": "read",
+        "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Only the hope of an agreement with Görtz holds Saxony back; Sweden's affairs are not so good as it would have one believe, and harmony among the allies could finish reducing its King. Stanislas has embittered the King of Poland again. Ilgen came, agitated, with the news that Görtz had left The Hague and was hiding at Amsterdam; Manteuffel does not believe it.",
         "cipher_words": 159,
-        "holes": 7,
-        "read_share": 0.956,
-        "note": "152 of 159 cipher words read: 108 by the key alone, 10 by the one-digit slip rule after an image look, 34 only by a plain text of the time (0 ᵈ, 34 ᵐ, 0 ᵍ); 7 holes; holes: retablir, a, me, uint, tout (0069L), deguise, et (0069R). This text leans most on the plain text of the time: 34 words, marked ᵐ, come from 0066R-0067R, because many numbers from 200 to 225 show no stroke; without them 118 of 159 (0.742): read in part. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
+        "holes": 41,
+        "read_share": 0.742,
+        "note": "Counted (22 Dec 2026): 118 of 159, 41 holes; words that only the office's freer clear text gives are holes. With them: 152 of 159 cipher words read: 108 by the key alone, 10 by the one-digit slip rule after an image look, 34 only by a plain text of the time (0 ᵈ, 34 ᵐ, 0 ᵍ); 7 holes; holes: retablir, a, me, uint, tout (0069L), deguise, et (0069R). This text leans most on the plain text of the time: 34 words, marked ᵐ, come from 0066R-0067R, because many numbers from 200 to 225 show no stroke; without them 118 of 159 (0.742), the figure counted. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
       },
       {
         "doc": "M1",
@@ -1256,6 +1380,12 @@
         ],
         "reading": "letters/M1.md",
         "state": "read in part",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Hunt for Steenpflicht's coffer; Manteuffel kept from Nostitz that the courts of Prussia and of the Tsar would act for Saxony; Ilgen tells Jablonski that Flemming aims at sovereignty in Poland, spares the bishop of Cujavia at the dissidents' expense, and keeps the Prince Royal travelling until he comes back Catholic; Luderitz, Hattenbach's offer to Prussia of a separate peace and Stettin.",
         "cipher_words": 86,
@@ -1277,6 +1407,12 @@
         ],
         "reading": "letters/M2.md",
         "state": "read in part",
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "The sentences build but are raw: many words come from the office's text or are holes. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Lagnasco corresponds with Schulenburg; Manteuffel suspects a secret commission to bring Schulenburg back into Saxon service, since Flemming wishes to give up his offices; Loss and Kirchmann are to find out.",
         "cipher_words": 41,
@@ -1299,6 +1435,12 @@
         ],
         "reading": "letters/M3.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Covering letter for Loss's letter, its copy, the memoir of Havelberg and two letters of Nostitz; Ilgen has turned 'Imperialist' all at once.",
         "cipher_words": 3,
@@ -1324,6 +1466,12 @@
         ],
         "reading": "letters/M4.md",
         "state": "read",
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3043 (AI agent, for the maintainers); not a person",
+          "date": "2026-12-22",
+          "note": "Coherent French with scattered holes; English agrees. Words not given by the key are marked. Not checked on the image: the archive's site did not answer."
+        },
         "language": "fr",
         "summary": "Loss on his talk with Shafirov: the triple alliance of France, England and Holland will plan the peace of the North and press the Tsar, Poland and Prussia; England, its credit at Vienna lost, will follow France; the remedy is that the Tsar, the King of Poland and the King of Prussia agree and become masters of the negotiation.",
         "cipher_words": 188,
@@ -1345,9 +1493,9 @@
         "detail": "The copyist's faults in the cipher (a sign too many, too few or wrong, on which the readings agree); codes without a value (139, 192, 255, struck 11; the key sheet leaves 132-143 and 189-197 blank: no key material); a few signs lost at the gutter or under a blot. An original or second copy of the letter, or a colour image, would be needed; no full decipherment of the time is known."
       },
       {
-        "item": "The eight other papers of 21 Dec 2026: 15 holes of 1,190 cipher words",
+        "item": "The eight other papers of 21 Dec 2026: 69 holes of 1,190 cipher words",
         "blocker": "illegible",
-        "detail": "The clerk's faults or signs the film does not decide, where the clear text of the time has no word or another wording; listed one by one in NOTES.md, Remaining gaps. L110 has no plain text of the time. A colour image of the original would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
+        "detail": "The clerk's faults or signs the film does not decide, where the clear text of the time has no word or another wording. For 54 of the 69 (G2b 8, P41 12, L68 34) the office's freer clear text gives a word, which is not counted; the other 15 are listed one by one in NOTES.md, Remaining gaps. L110 has no plain text of the time. A colour image of the original would be needed; archiv.sachsen.de answers again since 22 Dec 2026 but serves the same black-and-white film."
       },
       {
         "item": "M1-M4 (0026R-0036L, 0070R-0079L): 35 holes of 318 cipher words",
@@ -1365,9 +1513,9 @@
         "detail": "Tested on three passages, 21 Dec 2026: not this key (codes up to 918; decoded letters match the office's text no better than with shuffled keys). The office's decipherment gives the reading."
       },
       {
-        "item": "G1, G2, G4, G5: 24 holes of 512 cipher words",
+        "item": "G1, G2, G4, G5: 74 holes of 512 cipher words",
         "blocker": "illegible",
-        "detail": "Mostly numbers whose stroke or digit the readers saw differently under the long cancellation lines (kept as both options), and names in runs the plain texts of the time leave out or word otherwise; 0050R line 2 is either the words \"l'Esp.\" or the code 252 (Görtz). A colour image of the original, or the original in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
+        "detail": "For 50 of the 74 (G2 11, G4 39) the office's freer clear text gives a word, which is not counted. The other 24: mostly numbers whose stroke or digit the readers saw differently under the long cancellation lines (kept as both options), and names in runs the plain texts of the time leave out or word otherwise; 0050R line 2 is either the words \"l'Esp.\" or the code 252 (Görtz). A colour image of the original, or the original in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
       }
     ],
     "notes": "Split from flemming1716 at review (round 31): another key. The key table is our transcription, included since 11 Dec 2026 with DECODE's agreement (keys/). The time-stamped language and ground-truth tests are the contributor's own scores (README.md, verify.py); no statistical validation of the repository kind (_validate.py) has been run."
