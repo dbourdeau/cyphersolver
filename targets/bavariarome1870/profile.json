@@ -1,0 +1,246 @@
+{
+ "schema_version": 1,
+ "target": "bavariarome1870",
+ "title": "Bavarian legation in Rome, July 1870: four drafts with clear text set against the two-figure table of the Paris legation; test not met (BayHStA, Gesandtschaft Päpstlicher Stuhl 816)",
+ "documents": [
+  {
+   "id": "016",
+   "read": "not read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 816, image 016",
+   "date": "July 1870 (undated sheet)",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Bavarian legation (Rome) -> Munich (presumed)",
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time, under the figures on the same sheet. Lower part of the sheet only."
+   },
+   "length": {
+    "tokens": 25,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de), Gesandtschaft Päpstlicher Stuhl 816, image 016; not in this repository",
+    "image_quality": "poor",
+    "notes": "One model reader that did not know the table, from a 900-pixel scan; many pairs doubtful. No human check."
+   }
+  },
+  {
+   "id": "017",
+   "read": "not read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 816, image 017",
+   "date": "July 1870 (undated sheet)",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Bavarian legation (Rome) -> Munich (presumed)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time, under the figures on the same sheet."
+   },
+   "length": {
+    "tokens": 40,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de), Gesandtschaft Päpstlicher Stuhl 816, image 017; not in this repository",
+    "image_quality": "poor",
+    "notes": "One model reader that did not know the table, from a 900-pixel scan; many pairs doubtful. No human check. Last word and its groups left out."
+   }
+  },
+  {
+   "id": "019",
+   "read": "not read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 816, image 019",
+   "date": "July 1870 (undated sheet)",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Bavarian legation (Rome) -> Munich (presumed)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time, under the figures on the same sheet."
+   },
+   "length": {
+    "tokens": 65,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de), Gesandtschaft Päpstlicher Stuhl 816, image 019; not in this repository",
+    "image_quality": "poor",
+    "notes": "One model reader that did not know the table, from a 900-pixel scan; many pairs doubtful. No human check."
+   }
+  },
+  {
+   "id": "020",
+   "read": "not read",
+   "shelfmark": "Bayerisches Hauptstaatsarchiv (BayHStA), Gesandtschaft Päpstlicher Stuhl 816, image 020",
+   "date": "July 1870 (undated sheet)",
+   "year": 1870,
+   "country": "Bavaria",
+   "route": "Bavarian legation (Rome) -> Munich (presumed)",
+   "language": "German",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Clear text of the time, under the figures on the same sheet."
+   },
+   "length": {
+    "tokens": 91,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA scan (gda.bayern.de), Gesandtschaft Päpstlicher Stuhl 816, image 020; not in this repository",
+    "image_quality": "poor",
+    "notes": "One model reader that did not know the table, from a 900-pixel scan; many pairs doubtful. No human check."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic"
+  ],
+  "summary": "Two-figure groups written over the clear text; tested against the sliding 90-cell table of bavariaparis1870 (PR #3090). The identity of the table is not established by the test.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "mixed"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "distinct_symbols": 67,
+  "homophones": "unknown",
+  "nomenclator": "unknown",
+  "nulls": "unknown",
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "The clear text of the time is on each sheet. No earlier work on this volume found on 22 Dec 2026: repository (main af3a072de33), its pull requests, two web searches. DECODE not searched live, HCPortal not checked; see NOTES.md."
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the sheets, wrote and ran the test and wrote the texts. No person has checked the figures, the clear texts or the test.",
+  "tools": [
+   "verification/measure3/mesure3.py",
+   "verification/exploratory_018/check_018.py",
+   "docs/_check_profile.py",
+   "docs/_check_reading.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "Image 018, exploratory and not preregistered: 28 of 28 pairs (14 different), chosen by hand as clearly legible, fit the unchanged 42-cell table of bavariaparis1870 at shift +19.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Images 016 (lower part), 017, 019 and 020: 221 groups and their clear text, one model reader that did not know the table.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "plaintext matching"
+   ],
+   "what": "One run, hashed locally before it. Primary criterion, shift +19 for all four sheets: 28 of 115 covered groups agree (24.3%; bar 70%), 1388 of 2000 shuffled keys at least as good. NOT MET. Secondary, shift free for each sheet: 77 of 133 (57.9%), above all 2000 controls (best 55.7%) but below the bar. NOT MET.",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "none",
+  "method": "not solved",
+  "method_basis": "No reading and no key of ours. The clear text of the time is on the sheets; the table of bavariaparis1870 was only tested.",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "notes": "Primary criterion not met (24.3% against a bar of 70%); secondary criterion not met (57.9%), though above all 2000 controls. Hashes local, no outside timestamp."
+  },
+  "contribution": [
+   "transcription"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "The clear text of the time, written under the figures on the legation's own sheets.",
+    "date": "1870"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Figures and clear text of images 016 (lower part), 017, 019 and 020 transcribed, and a test of the unchanged Paris table, by Claude agents run by Brice Dudout. Not a solution.",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Doubtful pairs on all four sheets",
+    "blocker": "illegible",
+    "detail": "900-pixel scans, one reader."
+   },
+   {
+    "item": "Table and rule of the shift in Rome",
+    "blocker": "workable",
+    "detail": "A sheet not yet looked at, with the shift fixed by rule, would test them."
+   }
+  ],
+  "notes": "No image in the repository."
+ }
+}
