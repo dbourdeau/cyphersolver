@@ -57,3 +57,14 @@ Run `python3 targets/brochado1701a/replay.py` from the repository root to check 
 The two reserved 1702 passages alone are too short for that last test. Its pooled sample includes the two training letters and both reserved passages. The separate 1,000-control results above use only the reserved letters where indicated.
 
 [Earlier readings and edition checks](PRIOR_ART.md).
+
+## Independent verification (22 Dec 2026, Jakub Frąckiewicz)
+
+Full independent blind transcription of all **309** cipher code groups across all four letters of `brochado1701a` from the Academia das Ciências de Lisboa scan ([`ma0554_md.pdf`](https://biblioteca.acad-ciencias.pt/pacweb/files/ma0554_md.pdf), PDF pp. 45–46, 49, 228, and 275; MS Série Azul 554, ff. 42r–42v, 46r, 225r, 272r), expanding the earlier 59-group blind check in `evidence/`. AI-assisted verification by Jakub Frąckiewicz (`kubafracek`) with **Gemini Helium High** (orchestrated by **Gemini Neon**); no human palaeographer checked the readings. The blind order rests on our own record, since the SHA-256 digest is first published with the comparison result in this PR.
+
+- Frozen blind file: [`verification_kubafracek/blind_transcription.txt`](verification_kubafracek/blind_transcription.txt) (LF SHA-256 `49f22efb7631002e571af313620fba5952e22821298efe3acdb497a9dbad2dad`).
+- Exact script-verified agreement ([`compare_blind_kubafracek.py`](verification_kubafracek/compare_blind_kubafracek.py)): **304/309 (98.38%)** raw exact; **307/309 (99.35%)** after normalizing one blind `?` flag and two scribal `1:` colon separators (`17010330`: 85/85; `17010406`: 125/125; `17020426`: 50/50; `17020731`: 47/49).
+- Two discrepancies found in `17020731` (PDF p. 275, adjudicated at 1000 dpi; existing repo transcriptions, readings, and scores left unchanged):
+  1. Token #2 (`275R.1-2`): ink reads **`36`** (`a`), not `56` (`i`). `41 36 46` decodes to **`nam`** (*não*, "not") — *"*(e esta nova ja)* **nam** he boa pera nos"* — matching the existing English translation and resolving the repo's open `[?nim]` slot.
+  2. Token #26 (`275R.3-5`): ink reads **`26`** (`c`), not `16` (`e`) — the same cursive `2` as `26.` at the start of line 4 — giving literal `ncutros`, a probable one-digit scribal encipherment slip for intended *neutros*.
+- Full report, mismatch table, decode replay, and transcription doubts: [`verification_kubafracek/report.md`](verification_kubafracek/report.md). No scan crops are committed under the Academia's image-reuse rules.
