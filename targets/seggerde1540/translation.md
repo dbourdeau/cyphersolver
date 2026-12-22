@@ -1,0 +1,22 @@
+# seggerde1540 - English rendering of the cipher passages (with the clear words around them)
+
+Joachim von Seggerde and Balthasar von Stechau to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, 15 July 1540 (HStAM 3 Nr. 774, ff. 22-27).
+Cipher words in **bold**; probable words marked (?); the clear German around them was read from the images and is only paraphrased.
+
+- R01: news received from **Georg von Rauenspurg** (?), who came back from the soldiers and from that place.
+- R02-R03: so writes **Dietrich von Bulaw** [Bülow], Your Grace's captain from **Oldenburg**, to us.
+- R04: besides, **Georg von Rauenspurg** (?) has (reported to) one of Your Grace's captains.
+- R05: we have considered that **to set up a counter-band** (?) ("gegengarde", a counter-force of masterless soldiers) is not yet needed.
+- R06: therefore we have held back Your Grace's letters to **Oldenburg and East Frisia**.
+- R07: **Georg von Rauenspurg** (?) (to be sent) to the border.
+- R08: **for nothing can be done unless they [too] know of it.**
+- R09: so that he may act, **by setting up a counter-band** (?) or otherwise through the same captains, as need requires.
+- R10: **Plato** (?) **von Helversen** has come here and reported.
+- R11: we would gladly carry out Your Grace's order **by seizing in return** some **burghers** (?).
+- R12-R13: but **they fetch very little from before the town**; they do not let themselves **be caught in the principality**.
+- R14: only **their soldiers [go] across country**; yet we hope
+- R15: they will not be able to **stay in there** for long,
+- R16: which many **surrounding towns** must bear **in spying and in provisions** ("zerung").
+- R17: we have taken much trouble and sent spies after **Gebhart Schenck**.
+- R18: Your Grace's decision about the three brothers **von Münchhausen** and **Amelungsen** (?): we have written to them.
+- R19: none of them except **‹bost›** (unresolved) was at home.
