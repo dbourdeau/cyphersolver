@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "5794",
-      "read": "read",
+      "read": "read in part",
       "shelfmark": "Le Figaro, Paris, 1883-04-26, classified notices, P. 37. B.; Müller crop 18830426-P37.jpg",
       "year": 1883,
       "date": "1883-04-26",
@@ -34,7 +34,7 @@
     "types": [
       "monoalphabetic"
     ],
-    "summary": "Keyed-passage first-occurrence character-position substitution selected by prefix '13. —', acting within the notice as a 1-to-1 monoalphabetic numeric cipher without word division.",
+    "summary": "Monoalphabetic numeric substitution without word division (hypothesized keyed-passage first-occurrence character-position cipher selected by prefix '13. —').",
     "symbol_kind": "digits",
     "distinct_symbols": 12,
     "diacritics": {
@@ -56,7 +56,7 @@
     "prior_solution": {
       "exists": "no",
       "found": "not found",
-      "where": "Checked catalogue.json, Didier Müller's Le Figaro index (Non décryptées), HistoCrypt 2024 survey, Tomokiyo, and Lasry."
+      "where": "Checked dbourdeau/cyphersolver catalogue.json and open/closed PRs via gh CLI, Didier Müller's 1883 Non décryptées index, and GitHub search of Dani-Navarr0/Ciphers and aureleindicia/figaro-cryptogrammes."
     },
     "inputs": [
       "images",
@@ -99,7 +99,7 @@
     }
   ],
   "outcome": {
-    "class": "read",
+    "class": "read in part",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Passage-13 first-occurrence character-position monoalphabetic substitution recovered via normalized French word-segmentation simulated annealing and confirmed by geographical consistency (Lugano, en Suisse italienne) and 5,000-trial permutation test.",
@@ -134,30 +134,35 @@
       {
         "doc": "5794",
         "language": "fr",
-        "state": "read",
+        "state": "read in part",
         "summary": "I am there, in Lugano, in Italian Switzerland.",
-        "read_share": 1.0,
+        "read_share": 0.666667,
         "cipher_words": 9,
-        "holes": 0,
+        "holes": 3,
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
-        "translation": "translation.md",
-        "floor_used": true
+        "translation": "translation.md"
       }
     ],
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 1.0,
+    "fraction_read": 0.6667,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay: 9 of 9 cipher words exact (100.0%), 0 hole(s); all 30 numeric tokens reproduce with 0% unmarked (28/30 = 93.3% non-inferred tokens; opening 2-token singleton word {J'y} marked inferred).",
+    "fraction_read_source": "6 of 9 words (66.7%) supported purely by repeated symbols (25 of 30 units); 3 words ({J'y}, {Lugano}, {italienne}) contain singleton inferred signs (38, 37, 120, 14, 12) and are counted as holes.",
     "first_break": true,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
       "notes": "5,000-trial random key permutation control passed with 0 exceedances and z = 3.79; docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
-    }
+    },
+    "gaps": [
+      {
+        "item": "5 singleton inferred signs (38=j, 37=y, 120=g, 14=o, 12=t) in {J'y}, {Lugano}, and {italienne}",
+        "blocker": "too-short"
+      }
+    ]
   }
 }

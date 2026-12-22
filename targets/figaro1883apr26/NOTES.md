@@ -1,6 +1,6 @@
 # P. 37. B. cipher notice in Le Figaro, 1883-04-26 (Catalogue #5794)
 
-Status: read (9 of 9 cipher words = 100.0% exact in mechanical replay, 0 hole(s) under the Figaro short-text rule; 28/30 = 93.3% non-inferred tokens; first break).
+Status: read in part (6 of 9 words = 66.7% supported purely by repeated symbols, 25 of 30 units; 3 words containing the 5 singleton inferred signs 38, 37, 120, 14, 12 counted as holes; first break).
 
 ## Source & Facsimile
 - **Publication**: *Le Figaro*, personal notices (*Petite Correspondance*), 1883-04-26, BnF Gallica `ark:/12148/cb34355551z/date18830426`.
@@ -15,7 +15,7 @@ Status: read (9 of 9 cipher words = 100.0% exact in mechanical replay, 0 hole(s)
 - **Translation**: I am there, in Lugano, in Italian Switzerland.
 
 ## Paleographical & Cryptanalytic Notes
-The three April 1883 `P. 37. B.` notices (`#5793` on 21 April prefixed `53-`, `#5794` on 26 April prefixed `13. —`, and `#5796` on 30 April prefixed `51 —`) use a keyed-passage first-occurrence character-position cipher: the leading integer (`53`, `13`, `51`) selects a numbered passage in an agreed text, and each subsequent integer encodes a plaintext letter by the 1-based character index of its first occurrence in that passage. Within a single notice, this reduces to a strict 1-to-1 monoalphabetic substitution where common French letters carry small indices (`2=a, 3=i, 4=n, 6=u, 7=s, 9=l, 10=e, 12=t, 14=o`), medium-frequency letters carry mid-range indices (`37=y, 38=j`), and rare letters carry large indices (`120=g`, paralleling outliers `109, 138` in sibling `#5793`).
+The three April 1883 `P. 37. B.` notices (`#5793` on 21 April prefixed `53-`, `#5794` on 26 April prefixed `13. —`, and `#5796` on 30 April prefixed `51 —`) may use a keyed-passage first-occurrence character-position cipher (hypothesis only — sibling notices `#5793` and `#5796` do not read under `#5794`'s table): the leading integer (`53`, `13`, `51`) selects a numbered passage in an agreed text, and each subsequent integer encodes a plaintext letter by the 1-based character index of its first occurrence in that passage. Within a single notice, this reduces to a strict 1-to-1 monoalphabetic substitution where common French letters carry small indices (`2=a, 3=i, 4=n, 6=u, 7=s, 9=l, 10=e, 12=t, 14=o`), medium-frequency letters carry mid-range indices (`37=y, 38=j`), and rare letters carry large indices (`120=g`, paralleling outliers `109, 138` in sibling `#5793`).
 
 All seven repeated symbols (`2, 3, 4, 6, 7, 9, 10`, covering 25 of 30 tokens) are strictly invariant. Within the body, `12=t` is locked by `i[t]alienne` and `120=g, 14=o` are locked geographically by `Lu[g]an[o] en Suisse italienne` (Lugano being the principal city of Italian-speaking Switzerland). Statistical control (`control.py`, 5,000 random key permutations against `lang/lexicons/fr.json.gz`) passes with `0/5,000` exceedances (`z = 3.79`).
 
@@ -24,7 +24,7 @@ All seven repeated symbols (`2, 3, 4, 6, 7, 9, 10`, covering 25 of 30 tokens) ar
 - **Opening two singletons (`38, 37`)**: read: `{J'y}` (`38=j, 37=y` strict 1-to-1 first-occurrence reading, marked `inferred` in `key.tsv`; alternative `Je` if `37` were an unreduced second homophone for `e` yields the same sense); checked: image, decode.
 
 ## Remaining gaps
-- Opening two singleton tokens `38, 37` (`{J'y}` vs `Je`) - blocker: too-short; both occur once and cannot be independently confirmed without locating passage 13 of the agreed base text.
+- Five singleton inferred signs (`38=j, 37=y` in `{J'y}`, `120=g, 14=o` in `{Lugano}`, and `12=t` in `{italienne}`; 3 words / 5 of 30 units) - blocker: too-short; each occurs only once in this notice and cannot be independently confirmed without locating a second witness in the same table.
 
 ## Escalation
 - [x] siblings: Analyzed sibling `P. 37. B.` notices `#5793` (`53-`, `N=16`, outliers `109, 138`) and `#5796` (`51 —`, `N=12`, all distinct), which switch passage selectors and therefore use distinct per-passage tables too short for standalone uniqueness.
