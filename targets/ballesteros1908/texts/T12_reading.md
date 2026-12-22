@@ -1,0 +1,1 @@
+El comandante González Fernández me dice lo siguiente: en este momento díceme jefe sección Palomas que por noticias fidedignas de vecinos de la línea divisoria avísame continúan pasando a este lado como a ocho millas de esta individuos sospechosos perfectamente armados en grupos pequeños a pie. Hónrome comunicarlo a usted para su superior conocimiento.

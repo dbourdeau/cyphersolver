@@ -1,0 +1,1 @@
+Hónrome comunicar que el comandante de la gendarmería fiscal me participa que con certeza son cincuenta bandoleros que merodean Palomas, según lo comunica el jefe de la sección fiscal, que espera nuevo ataque, y que el prisionero herido falleció.

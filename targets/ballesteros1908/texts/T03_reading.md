@@ -1,0 +1,1 @@
+Jefe sección fiscal destacado en Palomas participó al administrador de esta aduana que hoy tres de la mañana fueron atacados como por doce revoltosos, habiendo herido y capturado a uno de ellos, huyendo los demás rumbo a Boca Grande y Espía. En la refriega murió un vecino de Palomas. Esta plaza sin novedad.

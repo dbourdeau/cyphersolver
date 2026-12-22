@@ -1,0 +1,1 @@
+Mayor Méndez díceme: tiénese noticia que cincuenta hombres armados y montados traen dinamita y dirígense a esta población. Juez Distrito informó. Hónrome transcribirlo a usted para su superior conocimiento.
