@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "karakhan1920no340",
+  "title": "Lev Karakhan (relaying Karl Radek, Deputy Chairman of Tsentroevak) to Viktor Kopp for Alexander Eiduk, Moscow to Berlin, 14 November 1920: SALAMBO Radiogram No. 340 on repatriating 300 Russian POWs from Northern Schleswig via Germany (CAW-WBH I.301.8.660/6 pp. 116–117, catalogue 6864)",
+  "documents": [
+    {
+      "id": "caw-660-6-p116-117-cat6864",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117",
+      "date": "1920-11-14",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Berlin",
+      "places": {
+        "from": "Moscow",
+        "to": "Berlin"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear routing header, spoken/written 5-digit SALAMBO indicator (05780), and signed close survive on the Warsaw intercept sheet; no contemporary Polish interlinear decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 156,
+        "distinct": 156,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=116",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 2.0x archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117, preserving all 156 visible telegraph groups (780 grid cells under indicator 05780)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID SALAMBO single ragged 25-column transposition over Latin-transliterated Russian (SALAMBO Key 05, indicator 05780, 780 grid cells, wire_block_for_each_plain_column_zero_based = [14, 22, 2, 17, 5, 3, 23, 1, 19, 0, 12, 24, 21, 7, 9, 13, 4, 20, 15, 8, 10, 6, 16, 18, 11]).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (25 columns, wire_block_for_each_plain_column_zero_based = [14, 22, 2, 17, 5, 3, 23, 1, 19, 0, 12, 24, 21, 7, 9, 13, 4, 20, 15, 8, 10, 6, 16, 18, 11])."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked catalogue.json, SOLVED_CATALOGUE.md, all targets/*/profile.json, repository PRs/Issues, and published DVP SSSR vol. III indexes; catalogue #6864 has no prior reading.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 156 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117, matched 2-digit SALAMBO key prefix 05 (indicator 05780) to targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25), verified character-level replay, and executed two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 156 visible alphabetic groups and clear routing headers/closes from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Identified the first two digits (05) of the 5-digit SALAMBO indicator 05780 as the shared Moscow-Berlin column-order key identifier and the final three digits (780) as the exact ragged grid cell count.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered all 780 grid cells unchanged using targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) (width 25), recovering 50/142 exact words (35.21%) and 553/779 exact scored letter cells (71.0%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against a disjoint historical Russian 3-gram corpus: 25-column order shuffle (z = 9.57, 0/5000 exceedances) and ciphertext stream letter shuffle (z = 9.79, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Applies targets/chicherin1920no7808/key.json (SALAMBO Key 05, indicator 05538, width 25) unchanged (SALAMBO Key 05, width 25, 780 grid cells); 50 of 142 cipher words stand exact (35.21%, 553/779 exact scored cells = 71.0%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (50/142 exact words = 35.21%, 553/779 exact cells = 71.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.57 / 9.79, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "25-column SALAMBO Key 05 permutation recovered in targets/chicherin1920no7808/key.json (indicator 05538); independently confirmed unchanged here on dispatch radio 340"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6864"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 156 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117, identified 2-digit SALAMBO Key 05 match in indicator 05780, established the 780-cell reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "92 bracketed or unread word(s) affected by single-letter wireless reception slips, Kurrent cursive confusions, or dropped cells",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 816–817 (pencil 695–696), Toruń docket 2720, PDF pp. 116–117 without an outgoing/incoming NKID file witness"
+      }
+    ],
+    "fraction_read": 0.352113,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 05 (25 columns, 780 cells): 50 of 142 cipher words exact (35.21%), 88 marked, 4 unread, 0 unmarked (553/779 exact scored cells = 71.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-6-p116-117-cat6864",
+        "label": "Lev Karakhan (relaying Karl Radek, Deputy Chairman of Tsentroevak) to Viktor Kopp for Alexander Eiduk, Moscow to Berlin, 14 November 1920: SALAMBO Radiogram No. 340 on repatriating 300 Russian POWs from Northern Schleswig via Germany (CAW-WBH I.301.8.660/6 pp. 116–117, catalogue 6864)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.352113,
+        "cipher_words": 142,
+        "holes": 92,
+        "summary": "Transmitted by Lev Karakhan in Moscow to Viktor Kopp in Berlin (14 November 1920, radio 340, Toruń docket 2720, SALAMBO indicator 05780, width 25, providing the first independent cross-dispatch confirmation of targets/chicherin1920no7808/key.json): urgent directive from Karl Radek as Deputy Chairman of Tsentroevak for Alexander Eiduk concerning 300 Russian POWs stranded in Northern Schleswig after its 1920 transfer to Denmark, detailing the 50,000 Danish kroner steamer charter (23,000 kroner raised by the POWs themselves, 30,000 kroner requested after Kopp's refusal and Vneshtorg's currency shortage) and instructing repatriation via Germany."
+      }
+    ]
+  }
+}

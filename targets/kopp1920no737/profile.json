@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "target": "kopp1920no737",
+  "title": "Viktor Kopp (relaying Paweł Łapiński and Rubinstein) to Georgy Chicherin and Andrey Lezhava, Berlin to Moscow, 14 December 1920: SALAMBO Radiogram No. 737 on Polish plans to intern Poles in the future Soviet embassy in Warsaw and a defective-goods ultimatum (CAW-WBH I.301.8.660/6 pp. 78–79, catalogue 11234)",
+  "documents": [
+    {
+      "id": "caw-660-6-p78-79-cat11234",
+      "read": "read in part",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79",
+      "date": "1920-12-14",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Berlin -> Moscow",
+      "places": {
+        "from": "Berlin",
+        "to": "Moscow"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear routing header, spoken/written 5-digit SALAMBO indicator (75533), and signed close survive on the Warsaw intercept sheet; no contemporary Polish interlinear decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 107,
+        "distinct": 107,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200704131729id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_660_6.pdf#page=78",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 2.0x archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79, preserving all 107 visible telegraph groups (533 grid cells under indicator 75533)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID SALAMBO single ragged 15-column transposition over Latin-transliterated Russian (SALAMBO Key 75, indicator 75533, 533 grid cells, wire_block_for_each_plain_column_zero_based = [6, 8, 0, 4, 1, 10, 11, 12, 3, 7, 13, 9, 14, 5, 2]).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Applies targets/lezhava1920no7796/key.json (SALAMBO Key 75, indicator 75155, width 15) unchanged (15 columns, wire_block_for_each_plain_column_zero_based = [6, 8, 0, 4, 1, 10, 11, 12, 3, 7, 13, 9, 14, 5, 2])."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "found": "not found",
+      "where": "Checked catalogue.json, SOLVED_CATALOGUE.md, all targets/*/profile.json, repository PRs/Issues, and published DVP SSSR vol. III indexes; catalogue #11234 has no prior reading.",
+      "used": false
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 107 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79, matched 2-digit SALAMBO key prefix 75 (indicator 75533) to targets/lezhava1920no7796/key.json (SALAMBO Key 75, indicator 75155, width 15), verified character-level replay, and executed two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 107 visible alphabetic groups and clear routing headers/closes from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "hypothesis",
+      "what": "Identified the first two digits (75) of the 5-digit SALAMBO indicator 75533 as the shared Moscow-Berlin column-order key identifier and the final three digits (533) as the exact ragged grid cell count.",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Deciphered all 533 grid cells unchanged using targets/lezhava1920no7796/key.json (SALAMBO Key 75, indicator 75155, width 15) (width 15), recovering 35/87 exact words (40.23%) and 393/524 exact scored letter cells (75.0%).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against a disjoint historical Russian 3-gram corpus: 15-column order shuffle (z = 9.87, 0/5000 exceedances) and ciphertext stream letter shuffle (z = 10.69, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "not applicable",
+    "method": "read with known key",
+    "method_basis": "Applies targets/lezhava1920no7796/key.json (SALAMBO Key 75, indicator 75155, width 15) unchanged (SALAMBO Key 75, width 15, 533 grid cells); 35 of 87 cipher words stand exact (40.23%, 393/524 exact scored cells = 75.0%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "sender or date identified"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (35/87 exact words = 40.23%, 393/524 exact cells = 75.0%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.87 / 10.69, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "ajbeling",
+        "role": "key or decipherment used",
+        "date": "2026-12-12",
+        "note": "15-column SALAMBO Key 75 permutation recovered in targets/lezhava1920no7796/key.json (indicator 75155); independently confirmed unchanged here on dispatch 737"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #11234"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 107 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79, identified 2-digit SALAMBO Key 75 match in indicator 75533, established the 533-cell reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "52 bracketed or unread word(s) affected by single-letter wireless reception slips, Kurrent cursive confusions, or dropped cells",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept copy in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.660 part 6, fols. 778–779 (pencil 657–658), Toruń docket 5182, PDF pp. 78–79 without an outgoing/incoming NKID file witness"
+      }
+    ],
+    "fraction_read": 0.402299,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against unchanged SALAMBO Key 75 (15 columns, 533 cells): 35 of 87 cipher words exact (40.23%), 48 marked, 4 unread, 0 unmarked (393/524 exact scored cells = 75.0%).",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-660-6-p78-79-cat11234",
+        "label": "Viktor Kopp (relaying Paweł Łapiński and Rubinstein) to Georgy Chicherin and Andrey Lezhava, Berlin to Moscow, 14 December 1920: SALAMBO Radiogram No. 737 on Polish plans to intern Poles in the future Soviet embassy in Warsaw and a defective-goods ultimatum (CAW-WBH I.301.8.660/6 pp. 78–79, catalogue 11234)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "read in part",
+        "read_share": 0.402299,
+        "cipher_words": 87,
+        "holes": 52,
+        "summary": "Transmitted by Viktor Kopp in Berlin to Georgy Chicherin in Moscow (14 December 1920, Radiogram No. 737, Toruń docket 5182, SALAMBO indicator 75533, width 15, providing the first independent cross-dispatch confirmation of targets/lezhava1920no7796/key.json): two-part dispatch relaying (1) Paweł Łapiński's intelligence warning that the Polish government allegedly decided to intern Polish nationals serving on the staff of the future Soviet embassy in Warsaw, and (2) a foreign-trade postscript from Rubinstein to Andrey Lezhava reporting a supplier's three-day ultimatum threatening public resale of defective goods at Soviet expense, recording Kopp's opposition to acceptance even if forfeiting the deposit, and requesting Moscow's final decision."
+      }
+    ]
+  }
+}
