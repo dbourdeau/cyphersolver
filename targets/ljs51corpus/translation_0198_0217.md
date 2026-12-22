@@ -638,9 +638,10 @@ it; the compiler solved it at once in his presence and found the lam-alif writte
 the end of the volume as photographed. Poet: not stated in the manuscript.
 
 **Technique note:** 106v l.4-5: "and Ibn al-Qabaqibi wrote to me"; 106v l.13: "I solved it at once in his presence and
-found he had made the lam-alif [...]" (the volume as photographed ends here). A later marginal note on 106v, read only
-roughly (record), names a Muhammad al-Hanafi [?] al-Sa'idi [?] who "looked at some [copies?] of this book", with a date
-read ١٢١٧ [?] (1217 if Hijri, about AD 1802; the digits are not certain).
+found he had made the lam-alif [...]" (the volume as photographed ends here). A later owner's note in the right
+margin of 106v (re-read 22 Dec 2026, one reader, awaiting an Arabist's check) says: "When the learned Shaykh 'Abd al-Ghani al-Sa'idi taught me the science of inheritance shares,
+in the year [1]317[?], he then saw some of my verse, and so he gave me this book."
+The first digit of the year is blotted; 1317 AH is 1899/1900 (`dossier_checks/provenance_2026-12-22.md`).
 
 ---
 
