@@ -1,0 +1,3 @@
+# English Translation: Shmelev and Commissar Kislyakov (Astrakhan) to Baku, 8 February 1921: Burja 140-Group Radiogram Nr 186 on holding a heavy switchboard in Astrakhan until navigation opens (CAW-WBH I.301.8.658/3 pp. 31-32, catalogue 9609)
+
+[Beginning missing: ... the] switchboard being dispatched is not accepted by fast [passenger] train; the reason is the heavy weight of the switchboard. In view of military operations on the railway line I do not venture to ship it by slow freight; in my judgment it should be held at Astrakhan until the opening of navigation. Please urgently send your instructions. Chief of Communications of the First Section Shmelev, Commissar Kislyakov.
