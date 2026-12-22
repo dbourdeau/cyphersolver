@@ -19,7 +19,7 @@
         "source": "Prior solution by Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026)."
       },
       "length": {
-        "tokens": 59,
+        "tokens": 61,
         "unit": "symbols",
         "file": "notices/6088/transcription.txt"
       },
@@ -132,9 +132,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "Listed as unsolved under Non décryptées in Didier Müller's 1893 Le Figaro index and open in catalogue.json (#6088: 'No published series key located'); note that sibling notice #8424 (1893-09-29) carries an unchecked external pointer in catalogue.json."
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, mi-table-alphanumerique.md lines 39-40 and reprise5-lectures.tsv line 4, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/, 7 Dec 2026), and Lance Skarada (cyphersolver issue #2950)."
     },
     "inputs": [
       "images",
@@ -196,9 +196,19 @@
         "note": "Catalogued #6088, #6112, #8424, and #6090 in cyphersolver."
       },
       {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read on 29 Nov 2026 (mi-table-alphanumerique.md lines 39–40 for #6088/#6090; reprise5-lectures.tsv line 4 for #8424)."
+      },
+      {
         "who": "daniel-navarro-leiva",
         "role": "prior solution",
         "note": "Published key and readings for all four Sept–Oct 1893 MI notices on 7 Dec 2026 (Dani-Navarr0/Ciphers, Solved/Le Figaro/1893 MI family/)."
+      },
+      {
+        "who": "lskarada",
+        "role": "verification",
+        "note": "Independent confirmation of the same key and readings in cyphersolver issue #2950."
       },
       {
         "who": "didier-muller",
@@ -218,8 +228,8 @@
         "language": "fr",
         "state": "read in part",
         "summary": "I kiss you from head to toe, with a long stop at two stations that I miss very much.",
-        "read_share": 0.5625,
-        "cipher_words": 16,
+        "read_share": 0.588235,
+        "cipher_words": 17,
         "holes": 7,
         "transcription": "notices/6088/transcription.txt",
         "decryption": "notices/6088/decryption.txt",
@@ -242,8 +252,8 @@
       {
         "doc": "8424",
         "language": "fr",
-        "state": "read in part",
-        "summary": "Mi. Dra sam — Coal 2 — good return, street, will come quickly.",
+        "state": "decoded, not read",
+        "summary": "Decoded raw output `q bon te ret ru vied vit` (Reinhard proposes 'Bon, ta lettre lue. Viens vite'); marked decoded, not read.",
         "read_share": 0.285714,
         "cipher_words": 7,
         "holes": 5,
@@ -269,10 +279,10 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.4545,
+    "fraction_read": 0.4706,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 4 notices: 15/33 words exact (45.5%), 18 marked telegraphic abbreviations and compositor slips.",
+    "fraction_read_source": "Replay across 4 notices: 16/34 words exact (47.1%), 18 marked holes (`in` = `je` included in #6088; #8424 marked `decoded, not read`).",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
