@@ -10,10 +10,10 @@ Conventions:
   where a single copy-stroke slip is unambiguous from context (`milt` -> `mille`, `bripantins` -> `brigantins`, etc.).
 - `[?word]` marks a probable or partially corrupted reading.
 - `[...]` marks a stretch that remains too noisy in the first-pass copy transcription to read as secure sentences.
-- Because the 19th-century copyist's redrawn signs were not yet re-transcribed sign-by-sign from scratch, this target is
-  honestly graded **read in part**: the narrative, dates, actors, Caribbean/Mediterranean geography, and financial sums are
-  recovered and verified blind on held-out folios `f053`–`f055`, while opening/transitional runs remain open for a
-  sign-by-sign re-transcription.
+- Because the 19th-century copyist's redrawn signs were not yet re-transcribed sign-by-sign from scratch and most lines
+  still contain `[...]` gaps, No. 5 is honestly graded **decoded, not read**: clear French phrases, dates, actors,
+  Caribbean/Mediterranean geography, and financial sums appear in `decryption.txt`, while continuous sentences remain
+  open for a sign-by-sign re-transcription.
 
 ---
 
@@ -97,7 +97,7 @@ of *et si necessaires besongnes*):
 - `f052.22`–`f052.28`: [...] publier qu'ilz [...] aisement en passant ay entendu par des Portugais secretement
 - `f052.29`–`f052.31`: [...] au long de la riuiere des [?Amazones] autrement
 
-### Image 53 (`f053`, original f. 13b; blind held-out validation pass)
+### Image 53 (`f053`, original f. 13b; decoded via `key.tsv` after post-test edits)
 
 - `f053.01`–`f053.07`: [...] [?connaissance] [...] de secours [...] [?equinoctiale] [...]
 - `f053.08`–`f053.12`: [...] nauires [...] ne se peult pour ce que [...] des fustes et brigantins [...] ferme ung peu
@@ -108,7 +108,7 @@ of *et si necessaires besongnes*):
 - `f053.24`–`f053.28`: cinq nauires qu'ilz ont faict [...] une partie de [...] que vous aie ecrit que l'on [?envoie]
 - `f053.29`–`f053.31`: [?envoie] a la Golette [...] par des [...] [?envoie] a la Golette
 
-### Image 54 (`f054`, original f. 13b–14a; blind held-out validation pass)
+### Image 54 (`f054`, original f. 13b–14a; decoded via `key.tsv` after post-test edits)
 
 - `f054.01`–`f054.07`: [...] par des nauires [...] qu'ilz auoient [...] que Cartagena [...] armee bien grosse a la
   [?Golette] car Dragut s'en va roi de Tounis [...]
@@ -119,7 +119,7 @@ of *et si necessaires besongnes*):
   escuz que l'on [...]
 - `f054.29`–`f054.31`: par deça et liurer en Flandres et tout en Espaigne [...] dix-huict
 
-### Image 55 (`f055`, original f. 14a; blind held-out validation pass)
+### Image 55 (`f055`, original f. 14a; decoded via `key.tsv` after post-test edits)
 
 - `f055.01`–`f055.04`: [...] despences [...] de la mer [...] ne leur demeure plus [...]
 - `f055.05`–`f055.10`: d'argent maintenant es mains de[s] deux millions et trois cens mille escuz [...] derniere [...]

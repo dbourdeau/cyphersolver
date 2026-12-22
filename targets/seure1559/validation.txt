@@ -19,23 +19,67 @@ seure1559 - validation record (9 Dec 2026)
 
 ---
 
-seure1559 - blind held-out validation result (21 Dec 2026, KubaFracek)
+seure1559 - frozen-key control test & post-test refinement (21 Dec 2026, KubaFracek; updated 22 Dec 2026)
 
-1. Key rebuild. Copy codes were mapped directly onto seure1558 sign shapes by visual comparison against
-   BnF fr. 3151 (Gallica btv1b9059865k, images f072 and f074), correcting S027 (s, not dict), S001 (par),
-   L_tas (nauires, copyist misreading of tae), and major C_*/S* classes. Frozen table key_frozen_v1.tsv was
-   built solely from f041 + f047-f052 before inspecting held-out f053-f055.
-2. Hashes:
-   - Frozen key SHA-256:  654a95fd800e824e3f5227a0cb254162a562c230b72bb183f516ac7c7a00e7d
-   - Held-out TSV SHA-256: b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc
-     (transcription_f053-f055_heldout.tsv, 1,394 signs, unmodified; DigiCert RFC 3161 2026-12-09 07:45:30 GMT)
-3. Blind test result (200 matched permuted-value controls, 1,595 decoded chars on f053-f055):
-   - 4-gram LM avg logP/char (trained on lang/lexicons/fr.json.gz + seure1558 plaintext, zero NAF 6638 text):
-     REAL = -2.5938 | CTRL mean = -3.0536, sd = 0.1636, max = -2.6136 | z = +2.81 | beats 200/200 (p < 0.005)
-   - Word>=4 coverage (DP over fr.json.gz):
-     REAL = 0.5580  | CTRL mean = 0.3773, sd = 0.0643, max = 0.5501  | z = +2.81 | beats 200/200 (p < 0.005)
-   - Calibration on seure1558 gold (11,224 chars): avg_lp = -1.1892, cov4 = 0.7720.
-4. Note: lang.lm.load("fr-1530-despatches") failed locally because fr-1520s-diplomatic has no local copy;
-   lang/lexicons/fr.json.gz (43,518 words) + seure1558 plaintext were used as an independent French model.
+1. Frozen key and script (now committed in this folder):
+   - key_frozen_v1.tsv (222 entries, built on 21 Dec 2026 before post-test cleanup on f053-f055):
+     - Committed LF SHA-256:     57636fc7296e3e5a40843b37c5f8d15ee921911ac1a1e3727a120c08fbfd9377
+     - Original CRLF SHA-256:    654a95fd800e824e3f5227a0cb0254162a562c230b72bb183f516ac7c7a00e7d
+     (Correction: the initial 21 Dec commit dropped one '0' in '...cb0254162...' -> '...cb254162...', giving a
+     63-character string. Both 64-character hashes above match the exact file committed here.)
+   - Held-out TSV transcription_f053-f055_heldout.tsv (1,394 signs, unmodified; DigiCert RFC 3161 2026-12-09 07:45:30 GMT):
+     - Committed LF SHA-256:     b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc
+   - Reproducible script: control_test.py (deterministic version of the local 21 Dec blind_heldout_test.py).
+     The original local script used `list(words)[:40000]` and unsorted `set(ho_toks)`, introducing ~0.005 variance
+     in 4-gram avg logP/char across PYTHONHASHSEED values. control_test.py sorts all 43,505 lexicon words and
+     active keys so every run produces identical output.
+
+2. Deterministic control_test.py result (key_frozen_v1.tsv on f053-f055, 200 matched permuted-value controls,
+   1,595 decoded chars, 95 active non-null keys, seed 20261221):
+   - 4-gram LM avg logP/char (lang/lexicons/fr.json.gz + seure1558 plaintext, zero NAF 6638 text):
+     REAL = -2.5913 | CTRL mean = -3.0587, sd = 0.1684, max = -2.6767 | z = +2.78 | beats 200/200
+   - Word>=4 coverage (DP over fr.json.gz, L <= 13):
+     REAL = 0.5580  | CTRL mean = 0.3770, sd = 0.0607, max = 0.5204  | z = +2.98 | beats 200/200
+   - Calibration on seure1558 gold (11,224 chars): avg_lp = -1.1998, cov4(first 2,000 chars) = 0.7720.
+   (For the record, the initial 21 Dec run printed LP -2.5938 vs mean -3.0536 / max -2.6136, z=+2.81, and
+   cov4 0.5580 vs mean 0.3773 / max 0.5501, z=+2.81, due to the unsorted set slice noted above.)
+
+3. Complete list of ALL 20 value differences between key_frozen_v1.tsv (222 entries) and key.tsv (234 entries):
+   code                   frozen_v1                        key.tsv    origin note in key.tsv
+   C_G                    e                                y          no.5 (f051.03 celluy)
+   C_L                    l                                e          no.5 (f049.05 tesor, f051.06 terren; null/e variant)
+   C_alpha                s                                b          no.5 (f047.24 bon, f047.27 nombre, f048.20 beau; merges some s?)
+   C_eta                  n                                e          no.5 (f047.21 parfaicte, f048.07 ne, f048.11 le)
+   L_HARA                 <absent>                         "" (null)  end-of-cipher flourish/padding on f055.31
+   L_do                   <absent>                         do         clear syllable on f054.02
+   L_po                   <absent>                         po         clear syllable on f055.14
+   L_pora                 <absent>                         pour       clear word on f055.15
+   L_tas                  tas                              nauires    seure1558 tae=nauires misread as cursive 'tas' (9/9 hits)
+   N_8_point              <absent>                         ?          held-out singleton mark (f053.08)
+   N_C_cinv               <absent>                         ?          held-out singleton mark (f054.25)
+   N_R_petit              <absent>                         ?          held-out mark (2 hits)
+   N_cercle_point         <absent>                         ?          held-out singleton mark (f055.31)
+   N_phi_demi             <absent>                         ?          held-out mark (2 hits)
+   N_r_rotunda            <absent>                         ?          held-out singleton mark (f055.26)
+   N_sev_tilde            <absent>                         ?          held-out singleton mark
+   N_slong_crochet_point  <absent>                         ?          held-out singleton mark
+   S001                   parper                           par        seure1558 brace = par/per (verified)
+   S064                   f                                "" (null)  seure1558 null/f
+   S107                   escuzisconiecturaloneocurence    escuz      seure1558 (conjectural)
+
+   Note on key.tsv origin comments: codes such as C_6_tilde (=s) and C_C (=y) already held those exact values in
+   key_frozen_v1.tsv before the test; later lines from f053-f055 (e.g. f054.16, f053.16) were added to the comment
+   column as corroborating examples after decoding.
+
+4. Important scope note:
+   - The final key.tsv incorporates the 20 post-test edits above (including items observed on f053-f055), so
+     key.tsv itself is an in-sample refinement rather than an unseen-test table.
+   - Because f053-f055 have now been decoded and inspected, they can no longer serve as an unseen held-out test
+     for any future key table.
+   - Status of No. 5 is "decoded, not read": the 0.6152 (0.615) figure is DP dictionary letter coverage (words >= 4
+     letters over fr.json.gz on raw unedited decryption.txt; 0.6273 on f047-f052, 0.5874 on f053-f055), NOT a share
+     of words read. Most lines in reading.md still contain [...] gaps.
+
 5. Deterministic replay: decode.py produces decryption.txt from the two unmodified TSVs and key.tsv
-   (294 lines, 4,531 tokens, 11 unassigned '?' = 0.24%: 1 C_phi_petit on f041.04 + 10 held-out N_* on f053-f055).
+   (294 lines, 4,531 tokens, 11 unassigned '?' = 0.24%: 1 C_phi_petit on f041.04 + 10 held-out N_* on f053-f055;
+   LF SHA-256 66483aa169878dc44fc3ad6ba82d2c2835e6104f5e00f7c3b00d4093ff8d2bf0).

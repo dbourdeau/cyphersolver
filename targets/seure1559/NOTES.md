@@ -84,12 +84,12 @@ not run, because a power check on the training pages showed the bar cannot be me
 
 ---
 
-## 21 Dec 2026 — Key recovery & blind held-out validation (KubaFracek)
+## 21 Dec 2026 — Key recovery & frozen-key control test (KubaFracek; revised 22 Dec 2026)
 
-Upgrades `seure1559` from `not read` / `not solved` to **`read in part`** (`read after matching with key from
-external sources`) by resolving the 19th-century copyist's redrawn signs against the original `seure1558` manuscript
-scans (`BnF fr. 3151`, Gallica `ark:/12148/btv1b9059865k`, images `f072` and `f074`) and validating the frozen key
-**once, blind** on Brice Dudout's DigiCert-timestamped held-out pages `f053`–`f055`.
+Extends `targets/seure1559` by resolving the 19th-century copyist's redrawn signs against the original `seure1558`
+manuscript scans (`BnF fr. 3151`, Gallica `ark:/12148/btv1b9059865k`, images `f072` and `f074`). No. 5 remains
+**`not read`** / **`decoded, not read`**: clear French phrases, place names, and financial figures appear, but most
+lines in `reading.md` still contain `[...]` gaps pending sign-by-sign re-transcription.
 
 ### Root cause of the 9 Dec 2026 stall
 1. **Over-split classes + annealing collapse.** The initial working table split `seure1558` signs into ~97 invented
@@ -110,23 +110,37 @@ scans (`BnF fr. 3151`, Gallica `ark:/12148/btv1b9059865k`, images `f072` and `f0
 3. **Copyist eye-skip on `f041`.** On `f041.09`–`f041.11`, the 19th-century copyist duplicated the phrase
    *et si necessaires besongnes* (visually verified on the full-resolution scan).
 
-### Blind held-out validation (`f053`–`f055`, 1,394 signs)
-- **Frozen key** (`key_frozen_v1.tsv`, fitted solely on `f041` + `f047`–`f052` before inspecting `f053`–`f055`):
-  SHA-256 `654a95fd800e824e3f5227a0cb254162a562c230b72bb183f516ac7c7a00e7d`
+### Frozen-key control test (`f053`–`f055`, 1,394 signs) & post-test edits
+- **Frozen key** (`key_frozen_v1.tsv`, committed in this folder; 222 entries, built before post-test cleanup on `f053`–`f055`):
+  - Committed LF SHA-256: `57636fc7296e3e5a40843b37c5f8d15ee921911ac1a1e3727a120c08fbfd9377`
+  - Original CRLF SHA-256: `654a95fd800e824e3f5227a0cb0254162a562c230b72bb183f516ac7c7a00e7d`
+  *(Correction: the initial 21 Dec commit dropped one `0` in `...cb0254162...` → `...cb254162...`, leaving a 63-character typo.)*
 - **Held-out transcription** (`transcription_f053-f055_heldout.tsv`, DigiCert RFC 3161 `2026-12-09 07:45:30 GMT`):
-  SHA-256 `b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc` (left unmodified).
-- **200 matched permuted-value controls** (1,595 decoded characters):
+  - LF SHA-256: `b3a33806b6e54f3e9bed7072df3cf50d486a52fbdc96dc1b5af9e606a68632bc` (unmodified).
+- **Reproducible control script** (`control_test.py`, committed in this folder; 200 matched permuted-value controls, 1,595 decoded chars, 95 active non-null keys, seed `20261221`, all 43,505 lexicon words sorted):
   - 4-gram LM avg logP/char (`lang/lexicons/fr.json.gz` + `seure1558` plaintext, zero NAF 6638 text):
-    **REAL = `-2.5938`** vs CTRL mean `-3.0536`, sd `0.1636`, max `-2.6136`, **`z = +2.81`**, beats **200/200** (`p < 0.005`).
-  - Word≥4 coverage (DP over `fr.json.gz`):
-    **REAL = `0.5580`** vs CTRL mean `0.3773`, sd `0.0643`, max `0.5501`, **`z = +2.81`**, beats **200/200** (`p < 0.005`).
-  - Calibration on `seure1558` gold (11,224 chars): `avg_lp = -1.1892`, `cov4 = 0.7720`.
+    **REAL = `-2.5913`** vs CTRL mean `-3.0587`, sd `0.1684`, max `-2.6767`, **`z = +2.78`**, beats **200/200**.
+  - Word≥4 coverage (DP over `fr.json.gz`, `L <= 13`):
+    **REAL = `0.5580`** vs CTRL mean `0.3770`, sd `0.0607`, max `0.5204`, **`z = +2.98`**, beats **200/200**.
+  - Calibration on `seure1558` gold (11,224 chars): `avg_lp = -1.1998`, `cov4(first 2,000) = 0.7720`.
+  *(The initial 21 Dec run printed LP `-2.5938` vs mean `-3.0536` / max `-2.6136`, `z=+2.81`, and cov4 max `0.5501`, `z=+2.81`, because the original local script sliced an unsorted `set` with `list(words)[:40000]`.)*
 - `lang.lm.load("fr-1530-despatches")` was unavailable locally (`fr-1520s-diplomatic` missing), so the LM was trained
-  solely on `lang/lexicons/fr.json.gz` (43,518 words) + `seure1558` plaintext.
+  solely on `lang/lexicons/fr.json.gz` + `seure1558` plaintext.
+- **Post-test edits (`key_frozen_v1.tsv` → `key.tsv`)**: exactly 20 values changed/added after the frozen-key test
+  (full table in `validation.txt`): `C_G` (`e`→`y`), `C_L` (`l`→`e`), `C_alpha` (`s`→`b`), `C_eta` (`n`→`e`),
+  `L_tas` (`tas`→`nauires`), `S001` (`parper`→`par`), `S064` (`f`→null), `S107` (`escuzisconiecturaloneocurence`→`escuz`),
+  added `L_HARA` (null), `L_do` (`do`), `L_po` (`po`), `L_pora` (`pour`), and listed 8 unassigned `N_*` marks (`?`).
+  Codes like `C_6_tilde` (`s`) and `C_C` (`y`) already held those exact values in `key_frozen_v1.tsv`; later `f053`–`f055`
+  lines in `key.tsv`'s `origin` column were added only as corroborating citations after decoding.
+- **Scope note**: `key.tsv` itself is an in-sample refinement incorporating the 20 post-test edits above, and `f053`–`f055`
+  have now been decoded and inspected, so they can **no longer** serve as an unseen held-out test.
+- **Dictionary letter coverage vs. reading share**: the `0.6152` (`0.615`) figure for No. 5 (`0.6273` on `f047`–`f052`,
+  `0.5874` on `f053`–`f055`) is DP dictionary **letter** coverage (words ≥ 4 letters over `fr.json.gz` on raw unedited
+  `decryption.txt`), **not** a share of words read.
 
-### Deciphered substance of No. 5 (`f047`–`f055`)
-A coherent early-1559 Spanish treasure-fleet and Mediterranean intelligence report from Michel de Seure in Lisbon to
-Henri II:
+### Fragments visible in No. 5 (`f047`–`f055`, decoded, not read)
+Clear French phrases, geography, and financial sums emerge from an early-1559 Spanish treasure-fleet and Mediterranean
+report from Michel de Seure in Lisbon to Henri II, though most lines remain incomplete (`[...]`):
 - **Caribbean / Indies (`f047`–`f051`)**: *Porto Rico*, *San Domingo*, *Panama*, *coste de Honduras*, *Vera Cruz*,
   *Neufue Espaigne*, *port de Plata*, *Nombre de Dios*, *riuiere de Chagre*, fleet movements until September,
   1,000–1,200 men crossing to Panama.
@@ -138,15 +152,15 @@ Henri II:
   and 200,000 *escuz* payments.
 
 ### Files added / updated
+- `key_frozen_v1.tsv` — frozen 21 Dec 2026 table (222 entries) used in `control_test.py`.
+- `control_test.py` — deterministic, repo-relative matched permuted-value control script (200 controls).
 - `key.tsv` — canonical copy-code → value table (234 rows: 226 mapped, 8 unassigned `N_*` marks producing 10 `?` tokens on `f053`–`f055`; 1 additional `C_phi_petit` token on `f041.04` also emits `?`).
 - `decode.py` — deterministic replay script reading the two original unmodified TSVs + `key.tsv` → `decryption.txt`.
 - `decryption.txt` — unedited replay (294 lines, 4,531 tokens, 11 unassigned `?` = 0.24%: 1 on `f041.04` + 10 on `f053`–`f055`).
-- `reading.md` — normalized Middle French reading for No. 4 (`f041`) and partial reading for No. 5 (`f047`–`f055`),
-  marking every doubtful word `[?]` and noisy span `[...]`.
+- `reading.md` — normalized Middle French reading for No. 4 (`f041`) and draft notes for No. 5 (`f047`–`f055`, `decoded, not read`), marking every doubtful word `[?]` and noisy span `[...]`.
 - `translation_en.md` — English translation matching `reading.md`.
-- `WORKLOG.md` — chronological log including failed/control steps.
-- `profile.json` — updated to `read in part`, `key: partial`, `method: read after matching with key from external sources`;
-  `reading_review` intentionally omitted for maintainer grading.
+- `WORKLOG.md` — chronological log including failed/control steps and the 22 Dec review revision.
+- `profile.json` — preserves Brice Dudout's 9 Dec 2026 title, method, parts, and credits verbatim alongside the 21 Dec work; No. 5 stays `not read` / `decoded, not read`, `fraction_read: 0`, `first_break: false`.
 
 ## Transcription doubts
 - **`C_alpha` conflation**: merges some `b` (*bon*, *nombre*, *beau*) with some `s` (*si sont*) in the first-pass
@@ -157,20 +171,20 @@ Henri II:
 - **`f041` copyist eye-skip**: *et si necessaires besongnes* duplicated on lines `f041.09`–`f041.11`.
 
 ## Remaining gaps
-- **No. 5 full clean text (~15–25% of lines remain noisy)** — blocker: `workable`. Opening/transitional spans
+- **No. 5 full clean text (most lines contain `[...]` gaps)** — blocker: `workable`. Opening/transitional spans
   (`f047.01`–`17`, `f049.01`–`04`, `f050.01`–`08`, `f051.01`–`08`, `f053.01`–`08`, `f054.08`–`13`, `f055.12`–`16`)
   have scattered single-letter copy/transcription slips preventing continuous sentences. A fresh sign-by-sign
   re-transcription of all 4,269 signs against `fr. 3151` shapes (or locating a clear contemporary decipherment in
-  St Petersburg NLR ms. 110 / BnF fr. 15871) would upgrade this target from `read in part` to `read`.
+  St Petersburg NLR ms. 110 / BnF fr. 15871) is needed to move No. 5 beyond `decoded, not read`.
 - **Singletons (`N_*`, 11 tokens)** — left unassigned pending visual check against `fr. 3151`.
 
 ## Escalation
 - **Done**: Visual match to `fr. 3151` (`seure1558`), recovery of `L_tas = nauires`, `S027 = s`, `S001 = par`, and
-  major `C_*`/`S*` mappings; blind held-out validation on `f053`–`f055` beating 200/200 matched controls (`p < 0.005`);
-  coherent narrative, geography, and financial sums extracted.
+  major `C_*`/`S*` mappings; frozen key `key_frozen_v1.tsv` and deterministic `control_test.py` committed (200/200
+  matched controls on `f053`–`f055`); all 20 post-test edits to `key.tsv` documented.
 - **Open**: Sign-by-sign re-transcription of `f047`–`f055` from the Gallica scans (to split `C_alpha` and eliminate
   `t`/`l`/`i`/`r` slips), and/or checking St Petersburg ms. 110 (ex-Dupuy 475) and BnF fr. 15871 for a contemporary
-  decipherment.
+  decipherment. Note that `f053`–`f055` have now been decoded and cannot serve as an unseen held-out test again.
 
 ## Reproduction terms & source scans
 - **BnF NAF 6638**: Gallica `ark:/12148/btv1b525105423`, IIIF endpoint

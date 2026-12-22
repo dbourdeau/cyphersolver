@@ -1,6 +1,6 @@
 # English Translation — BnF NAF 6638 (Michel de Seure to Henri II, early 1559)
 
-Translation of `reading.md` (No. 4 cipher block `f041`, and partial reading of No. 5 `f047`–`f055`).
+Translation of `reading.md` (No. 4 cipher block `f041`, and draft notes for No. 5 `f047`–`f055`, graded **decoded, not read**).
 `[...]` and `[?]` mirror the French reading faithfully.
 
 ---
@@ -15,7 +15,7 @@ Translation of `reading.md` (No. 4 cipher block `f041`, and partial reading of N
 
 ---
 
-## No. 5 — Images 47–55 (`f047`–`f055`, original ff. 12a–14a; partial reading)
+## No. 5 — Images 47–55 (`f047`–`f055`, original ff. 12a–14a; decoded, not read)
 
 ### Image 47 (`f047`)
 
@@ -80,7 +80,7 @@ Translation of `reading.md` (No. 4 cipher block `f041`, and partial reading of N
 - `f052.22`–`f052.28`: [...] publish that they [...] easily in passing I heard from Portuguese secretly
 - `f052.29`–`f052.31`: [...] along the river of the [?Amazons], otherwise
 
-### Image 53 (`f053`, blind held-out validation pass)
+### Image 53 (`f053`, decoded via `key.tsv` after post-test edits)
 
 - `f053.01`–`f053.07`: [...] [?knowledge] [...] of relief [...] [?equinoctial / equator] [...]
 - `f053.08`–`f053.12`: [...] ships [...] cannot be done because [...] of fustas and brigantines [...] hold a little [...]
@@ -89,7 +89,7 @@ Translation of `reading.md` (No. 4 cipher block `f041`, and partial reading of N
 - `f053.24`–`f053.28`: five ships that they made [...] a part of [...] that I wrote to you that they are [?sending]
 - `f053.29`–`f053.31`: [?sending] to La Goulette [...] by [...] [?sending] to La Goulette
 
-### Image 54 (`f054`, blind held-out validation pass)
+### Image 54 (`f054`, decoded via `key.tsv` after post-test edits)
 
 - `f054.01`–`f054.07`: [...] by ships [...] that they had [...] that Cartagena [...] a very large fleet at [?La Goulette],
   for Dragut is going as king of Tunis [...]
@@ -100,7 +100,7 @@ Translation of `reading.md` (No. 4 cipher block `f041`, and partial reading of N
   crowns which are [...]
 - `f054.29`–`f054.31`: over here and to be delivered in Flanders and all in Spain [...] eighteen
 
-### Image 55 (`f055`, blind held-out validation pass)
+### Image 55 (`f055`, decoded via `key.tsv` after post-test edits)
 
 - `f055.01`–`f055.04`: [...] expenses [...] of the sea [...] no more remains to them [...]
 - `f055.05`–`f055.10`: of silver now in the hands of [...] two million and three hundred thousand crowns [...] last [...]
