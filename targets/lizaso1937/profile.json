@@ -216,7 +216,7 @@
    "country": "Spain",
    "route": "Basque Government, Bilbao (from late June Santander) <-> Basque delegation, London",
    "places": {
-    "from": "Bilbao",
+    "from": "Santander",
     "to": "London"
    },
    "language": "Spanish",
@@ -243,14 +243,14 @@
   },
   {
    "id": "1937-07_second_code",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Archivo Histórico de Euskadi, Gobierno Vasco, Presidencia, Delegación en Londres (Lizaso), legajo 256-01; Badator images 001_01033_00254-00268",
    "date": "16-27 July 1937",
    "year": 1937,
    "country": "Spain",
    "route": "Basque Government, Bilbao (from late June Santander) <-> Basque delegation, London",
    "places": {
-    "from": "Bilbao",
+    "from": "Santander",
     "to": "London"
    },
    "language": "Spanish",
@@ -263,7 +263,7 @@
     "source": "No decipherment of the time beside the groups, except a pencil decipherment on T036 and two pencil corrections on T062."
    },
    "length": {
-    "tokens": 878,
+    "tokens": 879,
     "unit": "code groups",
     "measured": true,
     "file": "groups.tsv"
@@ -354,8 +354,8 @@
   {
    "date": "2026-12-22",
    "kind": "access",
-   "what": "The July telegrams use a second dictionary code (\"Clave Triunfo\", a Spanish-German pocket dictionary inked from page 151); only its cover and first page are photographed in the file (legajo 271-03, images 00255-00259). That page is the same setting of type as page 1 of Arthur Enenkel, Diccionario español-alemán y alemán-español (Paris, Garnier, 1891; Google Books hv4aAAAAYAAJ); the clerk renumbered the pages with irregular gaps (ink 151 = page 1, ink 171 = page 14), and the other pages' ink numbers were not photographed, so the July groups cannot be placed by rule.",
-   "result": "failed"
+   "what": "The July telegrams use a second dictionary code (\"Clave Triunfo\", a Spanish-German pocket dictionary inked from page 151); only its cover and first page are photographed in the file (legajo 271-03, images 00255-00259). That page is the same setting of type as page 1 of Arthur Enenkel, Diccionario español-alemán y alemán-español (Paris, Garnier, 1891; Google Books hv4aAAAAYAAJ); the clerk skipped numbers when inking the pages (ink 151 = page 1, ink 171 = page 14; irregularly, we infer, as in the first book), the other pages' ink numbers were not photographed, and a group names an entry number without its column. The July telegrams are decoded in part by the key sheet; the dictionary words are not read.",
+   "result": "partial"
   },
   {
    "date": "2026-12-22",
@@ -375,7 +375,7 @@
   ],
   "fraction_read": 0.956,
   "fraction_read_method": "measured",
-  "fraction_read_source": "count.py: 14056 of 14706 code groups outside the July code read without context values; 14488 (98.5%) with them. The July code (878 groups) is not read.",
+  "fraction_read_source": "count.py: 14056 of 14706 code groups outside the July code read without context values; 14488 (98.5%) with them. The July code (391 of 879 groups) is decoded in part by the key sheet; the dictionary words are not read.",
   "verification": [
    "independent verification",
    "contemporary decipherment",
@@ -434,9 +434,9 @@
     "extent": "partial"
    },
    {
-    "label": "Fifteen telegrams of 16-27 July 1937 from Santander in the second code (dictionary \"Triunfo\")",
-    "method": "not solved",
-    "extent": "none"
+    "label": "Fifteen telegrams of 16-27 July 1937 between Santander and London in the second code (Clave Triunfo): decoded in part by the key sheet; the dictionary words are not read",
+    "method": "read with known key",
+    "extent": "partial"
    }
   ],
   "texts": [
@@ -540,14 +540,14 @@
    },
    {
     "doc": "1937-07_second_code",
-    "label": "Fifteen telegrams of 16-27 July 1937 from Santander in the second code (dictionary \"Triunfo\")",
+    "label": "Fifteen telegrams of 16-27 July 1937 between Santander and London in the second code (Clave Triunfo): decoded in part by the key sheet; the dictionary words are not read",
     "transcription": "transcription_1937-07_second_code.txt",
     "language": "es",
     "state": "decoded, not read",
-    "cipher_words": 878,
-    "holes": 503,
+    "cipher_words": 879,
+    "holes": 488,
     "decryption": "decryption_1937-07_second_code.txt",
-    "summary": "Decoded in part by the key sheet alone: 375 of 878 groups (letters, names, grammar); the dictionary groups are open because the book's ink page numbers were not photographed."
+    "summary": "Decoded in part by the key sheet; the dictionary words are not read: 391 of 879 groups (letters, names, grammar), 375 without the 16 read after our one-figure repair in T227; the book's ink page numbers were not photographed."
    }
   ]
  }
