@@ -1,6 +1,6 @@
 # Pérez 1578: Antonio Pérez to Don John of Austria, Madrid, 19 August 1578 (RAH 2/Ms Caja 8 no. 4), four cipher passages
 
-Status: in progress, read in part (16 Nov 2026, retry on the RAH images not yet done; recounted over cipher words, sure words only: 60 of 70 = 85.7%; was read at 69 of 70 = 98.6%, which counted the 9 probable words as read; Brice Dudout, 29 Oct 2026).
+Status: in progress, read in part (22 Dec 2026: 62 of 70 cipher words certain, 88.6%, after a blind second reading of the signs; 60 of 70 before; Brice Dudout, 29 Oct 2026).
 
 Contributed by Brice Dudout (Europe chiffrée), 29 Oct 2026. Write-up (to be published when the account is restored):
 https://bdudout.github.io/europe-chiffree/en/documents.html#perez-1578
@@ -55,10 +55,10 @@ hand count above and is not reproduced by the tool.
 
 ## Remaining gaps
 
-- {ir}, {esso}, {manera}, {pueda}, {estragar}: five probable words of passages A and b; {ir} sits on a blotted first sign, the others on signs read by the sense - blocker: not-attempted; the RAH images are online (Public Domain Mark) and could be re-opened and the signs retried; on 16 Nov 2026 curl got HTTP 403 (bot check) from bibliotecadigital.rah.es and the browser tool was not available, so no retry was made
+- {ir}, {esso}, {pueda}, {estragar}: four probable words of passages A and b; the signs were read again blind on 22 Dec 2026 and do not give these letters, or the doubt is the sense - blocker: illegible for {ir} (blotted first sign), too-short for the others
 - {estrecho}, {dicho}: a barred 7 followed by a hook, read as *cho* both times; the sign is attested nowhere else - blocker: no-key-material; no second occurrence and no key value for it
 - {imposible}: sign 14 read as *i* where the Genoa table has *gu*, one occurrence; {cunplira}: an oblique stroke read as n - blocker: too-short; each occurs once in 153 symbols
-- ‹ningun›: the signs give *u-cin-gan*, which contradicts the expected word - blocker: not-attempted; not looked at again on the images (same 403 on 16 Nov 2026); settle only from the signs, not from the sense
+- ningun: closed 22 Dec 2026; the signs are `17:6^ 11:1^`, nin-gun
 
 ## Escalation
 
@@ -67,7 +67,7 @@ hand count above and is not reproduced by the tool.
 - [x] known-keys: the 1577 Genoa embassy table, adapted to Pérez's variant (Pérez's cipher with Vargas Mexía and the general cipher of Don John were ruled out in Notes)
 - [x] print: Mignet (1845), the CODOIN, Cryptoole/Cryptiana and Ávila Seoane (2024) checked in October; a web search of 16 Nov 2026 for the letter's date and the phrase "no aver un real" found nothing (only general background on Pérez); Marañón 1947 (appendices) and Fernández Duro's 1890 *Antonio Pérez en Inglaterra y Francia* still not read here
 - [x] key-rebuild: the 1577 table rebuilt from cipher/descifrada pairs and extended with four values from Pérez's lines (9, 8, X, i-stroke) and 27 = x
-- [ ] retry: not done. The nine probable words and *ningun* were not retried on the RAH images: curl to bibliotecadigital.rah.es answered HTTP 403 on 16 Nov 2026 and Claude in Chrome was not available in this session. Next: open images 2-3 in a browser and retry from the signs
+- [x] retry: done 22 Dec 2026 on full-resolution copies of images 2-3, by two blind readers (`second_reading_2212/`): manera and ningun closed, eight probable words left
 
 ## Notes
 
