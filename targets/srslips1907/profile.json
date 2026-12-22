@@ -1,0 +1,179 @@
+{
+ "schema_version": 1,
+ "target": "srslips1907",
+ "title": "Slips of the Socialist Revolutionary Party, December 1907 (IISG Amsterdam, ARCH01038 inv. 743): letter-swap cipher with nulls, key recovered, decoded, not read",
+ "documents": [
+  {
+   "id": "inv743-slips",
+   "read": "not read",
+   "shelfmark": "International Institute of Social History (IISG), Amsterdam, Partija Socialistov-Revoljucionerov Archives, ARCH01038, inv. 743, images 92-97, 99-110 and 130-139",
+   "date": "December 1907 (some slips dated)",
+   "year": 1907,
+   "country": "Russia",
+   "route": "writers not named -> not stated",
+   "language": "Russian",
+   "pages": 28,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 2439,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt",
+    "distinct": 32
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "IISG scans, https://hdl.handle.net/10622/ARCH01038.743 (not in this repository)",
+    "image_quality": "good",
+    "notes": "First reading of all slips by one reader; second reading of a drawn sample (7 images, 109 words) by the same model. No check by a person. Images 100 and 101 repeat 99, 110 repeats 108."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "Reciprocal swap of paired letters (а-я, б-в, г-х, д-т, е-о, ж-з, к-с, л-м, н-п, р-ф, ц-ч, ш-щ, ю-у) with ы for и, і for ы, and Greek letters as nulls",
+  "symbol_kind": "letters and symbols",
+  "word_division": "kept",
+  "diacritics": {
+   "used": true,
+   "note": "an apostrophe stands for й, a comma inside a word for ь"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "not applicable",
+  "distinct_symbols": 32
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found on 22 Dec 2026: catalogue 11849 (which read two names as a test), research/leads.json, targets/, open pull requests and issues, the DECODE list as recorded in the catalogue entry, the Cryptiana index and its unsolved and GL pages, one web search. HCPortal cryptogram names (1,875): nothing.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "verification/decode.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "hypothesis",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The catalogue entry 11849 read two names as a test: Активистъ and Карл(у) Риттеру.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "contextual inference"
+   ],
+   "what": "Images 92, 93, 94 and 96 show that the letters are swapped in pairs of like sound or shape and that γ, β, ζ, ω are nulls. Key frozen before the other slips were opened.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Held-out slips, 237 words of 4 letters or more, mean trigram score -2.916 with the frozen key; best of 2000 permuted keys -5.095, none at or above.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "All slips decoded; і = ы, comma = ь, N = null added after the measure. 327 words sure, 49 probable, 6 places not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Second reading of 7 drawn images by the same model from the scans and the key table; rule hashed first. Strict agreement 64 of 123 tokens (52.0 %); 64 of the 72 words both call sure (88.9 %).",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": true,
+  "verification": [
+   "matched control"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key and reading of the slips, starting from the two names read in catalogue entry 11849",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "second reading of a sample agrees strictly on 52.0 % of tokens; 8 words sure in both readings differ",
+    "blocker": "workable"
+   },
+   {
+    "item": "49 probable words, mostly surnames with no outside check",
+    "blocker": "workable"
+   },
+   {
+    "item": "6 places not read (images 96, 99, 104, 105, 134)",
+    "blocker": "workable"
+   },
+   {
+    "item": "figures copied as written; company numbers 0 and 1 suggest that some may be enciphered",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "inv743-slips",
+    "label": "Slips with names, addresses, passwords and boat numbers, December 1907",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "language": "ru",
+    "state": "decoded, not read",
+    "summary": "Names of contacts by regiment, company and ship, lodgings, and passwords with their answers.",
+    "note": "Lists of names, addresses and passwords; an English version follows each image."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "Decoded, not read: no fraction read is claimed. Strict agreement of two readings on a sample is 0.520 (64 of 123); the first reader's own count of sure words, 0.856, is not confirmed. decryption.txt has corrections arbitrated after that comparison; no rate was raised. No image in the repository. IISG credit line: Partija Socialistov-Revoljucionerov Archives, International Institute of Social History (Amsterdam)."
+ }
+}
