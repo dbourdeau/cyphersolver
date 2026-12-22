@@ -1,0 +1,620 @@
+[
+ {
+  "title": "Four Slovak cipher-machine practice telegrams, MZV 38019/1942, Bratislava to Budapest",
+  "year": 1942,
+  "date": "19 November 1942",
+  "correspondents": "Slovak Foreign Ministry, Bratislava, to the Slovak legation in Budapest",
+  "place": "Bratislava to Budapest",
+  "language": "Slovak (presumed)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 41, telegram 38019/1942; HCPortal 480",
+  "folio_note": "Three photographed leaves: the covering letter, four practice texts in five-letter groups, and the legation’s letter of 6 November 1942 (430/taj:42).",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. The letter explains the procedure and gives no plaintext.",
+  "why": "The covering letter states how each text was enciphered, and pairs messages sent with and without an individual key. That is rare documentary help for a machine system.",
+  "score_note": "Two pairs of texts on tables 111 and 212. I,1 opens 170 TCBDU IKTHT COIBN AMHKE; I,2 opens 270 PVZZX BDFNV QGUBZ UIQMP.",
+  "verify": "Transcribe all four texts. By the letter, I,1 and II,1 begin with the same three-letter word enciphered twice; I,2 and II,2 do not use an individual key.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 480",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/480"
+   },
+   {
+    "label": "Scan, leaf 1",
+    "href": "https://api.hcportal.eu/media/1334/conversions/68921655405632-large.jpg"
+   },
+   {
+    "label": "Scan, leaf 2",
+    "href": "https://api.hcportal.eu/media/1335/conversions/52891655405632-large.jpg"
+   },
+   {
+    "label": "Scan, leaf 3",
+    "href": "https://api.hcportal.eu/media/1336/conversions/85831655405632-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/1334/conversions/68921655405632-large.jpg",
+    "extent": "Three photographed leaves: the covering letter, four practice texts in five-letter groups, and the legation’s letter of 6 November 1942 (430/taj:42).",
+    "cipher": "Typed five-letter groups under the headings I,1, I,2, II,1 and II,2. No clear text of the four practice messages on any of the three leaves."
+   },
+   "prior_art": {
+    "decode": "No hit for 38019 in the local DECODE dump (grep 21 Dec 2026).",
+    "tomokiyo": "No hit for 38019 in the repository; Tomokiyo’s live site not checked.",
+    "lasry": "No hit for 38019 in docs/lasry.",
+    "edition": "No edition of the practice texts found; the covering letter is described only on the portal.",
+    "literature": "Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026), and no work folder in github.com/JOPPA5/hcsolve. The HistoCrypt 2020 paper describes the ministry’s systems; its text was not searched for this docket."
+   },
+   "key_check": "The letter names tables 111 and 212, which were not located. No key tested.",
+   "duplicates": "Catalogue 5380, 5381 and 5438 are other 1942 MZV messages with different dockets. The four texts are one training exchange and are entered once.",
+   "searches": [
+    {
+     "query": "Slovak Ministry of Foreign Affairs cipher telegrams 1942-1944 Enigma Bratislava Budapest legation Sidor Vatican encrypted telegram decipherment Antal",
+     "result": "Antal, Zajac and Grošek (HistoCrypt 2020) and the vhu.sk survey on the systems; no reading of this message in the results"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Slovak cipher telegram 75023/1943, Bratislava to Berlin, marked indecipherable in the file",
+  "year": 1943,
+  "date": "8 August 1943 (received; the portal gives 7 October)",
+  "correspondents": "Mračna, Slovak Foreign Ministry, to Mizaslov (Slovak legation), Berlin",
+  "place": "Bratislava to Berlin",
+  "language": "Slovak (presumed)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 41, telegram 75023/1943; HCPortal 233",
+  "folio_note": "Four photographs of two Reichspost forms carrying the same text, with a continuation and a back.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. The archive note calls it an indecipherable cryptogram.",
+  "why": "The recipient’s own office could not read it, so an enciphering or transmission error is likely part of the problem.",
+  "score_note": "74 groups, opening 21345 BERKE JFYFF HANRA QTVCM XEDAO.",
+  "verify": "Collate the two forms group by group first. Test the triple-transposition procedure read in the 1944 Bern and Stockholm telegrams.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 233",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/233"
+   },
+   {
+    "label": "Scan 1",
+    "href": "https://api.hcportal.eu/media/635/conversions/14801655399125-large.jpg"
+   },
+   {
+    "label": "Scan 2",
+    "href": "https://api.hcportal.eu/media/636/conversions/87401655399127-large.jpg"
+   },
+   {
+    "label": "Scan 3",
+    "href": "https://api.hcportal.eu/media/637/conversions/73931655399129-large.jpg"
+   },
+   {
+    "label": "Scan 4",
+    "href": "https://api.hcportal.eu/media/638/conversions/70151655399131-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/635/conversions/14801655399125-large.jpg",
+    "extent": "Four photographs of two Reichspost forms carrying the same text, with a continuation and a back.",
+    "cipher": "Teleprinted five-letter groups with the signature Mračna. No plaintext on the forms; the filed title concerns delivery of cipher material."
+   },
+   "prior_art": {
+    "decode": "No hit for 75023 in the local DECODE dump (grep 21 Dec 2026).",
+    "tomokiyo": "No hit for 75023 in the repository; Tomokiyo’s live site not checked.",
+    "lasry": "No hit for 75023 in docs/lasry.",
+    "edition": "No printed text of the telegram found.",
+    "literature": "Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026); no work folder in JOPPA5/hcsolve. Two web searches returned background on the ministry’s ciphers only."
+   },
+   "key_check": "The rank rows recovered for 80263, 80267, 80268 and 75211/1943 belong to other messages (targets/polyak80263 and siblings). Not tested here.",
+   "duplicates": "No other record with docket 75023. The two forms are copies of one telegram.",
+   "searches": [
+    {
+     "query": "Slovak Ministry of Foreign Affairs cipher telegrams 1942-1944 Enigma Bratislava Budapest legation Sidor Vatican encrypted telegram decipherment Antal",
+     "result": "Antal, Zajac and Grošek (HistoCrypt 2020) and the vhu.sk survey on the systems; no reading of this message in the results"
+    },
+    {
+     "query": "\"Mračna\" OR \"Mizaslov\" šifrový telegram Ministerstvo zahraničných vecí 1943 Berlín … Sidor Vatikán 1944 povstanie Židia",
+     "result": "Same HistoCrypt paper and unrelated wartime files; no reading"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Slovak cipher telegram 80132/1944 to Sofia on handing over decorations",
+  "year": 1944,
+  "date": "15 March 1944",
+  "correspondents": "Belnay, Slovak Foreign Ministry, to the Slovak legation in Sofia (Tscham Koria)",
+  "place": "Bratislava to Tscham Koria, Bulgaria",
+  "language": "Slovak (presumed)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80132/1944; HCPortal 357",
+  "folio_note": "One sheet, three typed lines.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. An earlier attempt in JOPPA5/hcsolve ended without plaintext or key.",
+  "why": "The filed title gives the subject, instructions for handing over decorations, which supplies likely words for a short text.",
+  "score_note": "Header 685 and 85 letters (count from the hcsolve transcription), opening AMAON YOATO QCBZU MTRDS DDNMN TOOIP.",
+  "verify": "The vowel-rich letters suggest transposition. Try the triple transposition with the title’s vocabulary; the text answers \"Vaše 6\", so look for that message.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 357",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/357"
+   },
+   {
+    "label": "Scan",
+    "href": "https://api.hcportal.eu/media/996/conversions/29441655400410-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/996/conversions/29441655400410-large.jpg",
+    "extent": "One sheet, three typed lines.",
+    "cipher": "Seventeen five-letter groups after the header 685. No clear text on the sheet."
+   },
+   "prior_art": {
+    "decode": "No hit for 80132 in the local DECODE dump (grep 21 Dec 2026).",
+    "tomokiyo": "No hit for 80132 in the repository; Tomokiyo’s live site not checked.",
+    "lasry": "No hit for 80132 in docs/lasry.",
+    "edition": "No printed text of the telegram found.",
+    "literature": "JOPPA5/hcsolve has an unresolved attempt with an 85-letter transcription. Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026). A search on Belnay, Sofia and decorations gave general Bulgarian files only."
+   },
+   "key_check": "No key known. The hcsolve attempt also ended without one.",
+   "duplicates": "No other record with docket 80132.",
+   "searches": [
+    {
+     "query": "Belnay Bulgaria Sofia Tscham Koria Slovak legation March 1944 cipher telegram decorations Slovak envoy",
+     "result": "US files on Bulgaria in 1944; nothing on this telegram"
+    },
+    {
+     "query": "Slovak Ministry of Foreign Affairs cipher telegrams 1942-1944 Enigma Bratislava Budapest legation Sidor Vatican encrypted telegram decipherment Antal",
+     "result": "Antal, Zajac and Grošek (HistoCrypt 2020) and the vhu.sk survey on the systems; no reading of this message in the results"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Slovak cipher telegram 80229/1944 to Karol Sidor at the Vatican, 7 August 1944",
+  "year": 1944,
+  "date": "7 August 1944",
+  "correspondents": "Mračna, Slovak Foreign Ministry, to Minister Karol Sidor, Vatican",
+  "place": "Bratislava to Vatican City",
+  "language": "Slovak (presumed)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80229/1944; HCPortal 395",
+  "folio_note": "One sheet, eight typed lines.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. An earlier attempt in JOPPA5/hcsolve ended without plaintext.",
+  "why": "Sent three weeks before the Slovak National Uprising. The cover note says it repeats the text of an earlier telegram, 80213, so a second encipherment of the same words may exist.",
+  "score_note": "Header 9285, eight lines opening AVOMU XLXAH.",
+  "verify": "Find 80213/1944 in box 42. If it survives, the two sheets are the same text in two keys.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 395",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/395"
+   },
+   {
+    "label": "Scan",
+    "href": "https://api.hcportal.eu/media/1099/conversions/44191655400577-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/1099/conversions/44191655400577-large.jpg",
+    "extent": "One sheet, eight typed lines.",
+    "cipher": "Eight lines of five-letter groups answering \"Vaše 102\". No plaintext on the sheet."
+   },
+   "prior_art": {
+    "decode": "No hit for 80229 in the local DECODE dump (grep 21 Dec 2026).",
+    "tomokiyo": "No hit for 80229 in the repository; Tomokiyo’s live site not checked.",
+    "lasry": "No hit for 80229 in docs/lasry.",
+    "edition": "No printed text of the telegram found.",
+    "literature": "JOPPA5/hcsolve folder hcp-395 records an unresolved attempt. Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026)."
+   },
+   "key_check": "No key known. 80213, the message it is said to repeat, is not on the portal.",
+   "duplicates": "80214/1944 (HCPortal 387) is solved there and has a different docket. Whether 80213 and 80214 are related was not established.",
+   "searches": [
+    {
+     "query": "\"Mračna\" OR \"Mizaslov\" šifrový telegram Ministerstvo zahraničných vecí 1943 Berlín … Sidor Vatikán 1944 povstanie Židia",
+     "result": "Same HistoCrypt paper and unrelated wartime files; no reading"
+    },
+    {
+     "query": "Slovak Ministry of Foreign Affairs cipher telegrams 1942-1944 Enigma Bratislava Budapest legation Sidor Vatican encrypted telegram decipherment Antal",
+     "result": "Antal, Zajac and Grošek (HistoCrypt 2020) and the vhu.sk survey on the systems; no reading of this message in the results"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Slovak cipher telegram 80296/1944 to Karol Sidor on a reported Jewish uprising in Slovakia",
+  "year": 1944,
+  "date": "6 October 1944",
+  "correspondents": "Mračna, Slovak Foreign Ministry, to Minister Karol Sidor, Vatican",
+  "place": "Bratislava to Vatican City",
+  "language": "Slovak (presumed)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Slovenský národný archív, Bratislava, Ministerstvo zahraničných vecí, box 42, telegram 80296/1944; HCPortal 427",
+  "folio_note": "Two photographs, front and back; five typed lines.",
+  "cls": "C",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. The back refers to telegram 80295 for the text, which is not on the portal.",
+  "why": "The filed title is \"Report on an uprising of Jews in Slovakia\", sent to the envoy at the Vatican during the autumn 1944 deportations.",
+  "score_note": "Header 7190, five lines opening ZNUIN NONSA MJTCA KSAJR ODAAN ROAII.",
+  "verify": "Request 80295/1944 from box 42: the note \"Text - viď 80295\" says the wording is there.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 427",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/427"
+   },
+   {
+    "label": "Scan, front",
+    "href": "https://api.hcportal.eu/media/1184/conversions/77821655400702-large.jpg"
+   },
+   {
+    "label": "Scan, back",
+    "href": "https://api.hcportal.eu/media/1185/conversions/72591655400704-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/1184/conversions/77821655400702-large.jpg",
+    "extent": "Two photographs, front and back; five typed lines.",
+    "cipher": "Five lines of five-letter groups. The back carries only the reference to 80295."
+   },
+   "prior_art": {
+    "decode": "No hit for 80296 in the local DECODE dump (grep 21 Dec 2026).",
+    "tomokiyo": "No hit for 80296 in the repository; Tomokiyo’s live site not checked.",
+    "lasry": "No hit for 80296 in docs/lasry.",
+    "edition": "No printed text of the telegram found; Vatican and Slovak document editions were not searched page by page.",
+    "literature": "Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026); no work folder in JOPPA5/hcsolve. The Slovak-language web search returned nothing on this report."
+   },
+   "key_check": "No key known. A plaintext may be filed under 80295, not seen.",
+   "duplicates": "No record with docket 80295 or 80296 in the catalogue or leads.",
+   "searches": [
+    {
+     "query": "\"Mračna\" OR \"Mizaslov\" šifrový telegram Ministerstvo zahraničných vecí 1943 Berlín … Sidor Vatikán 1944 povstanie Židia",
+     "result": "Same HistoCrypt paper and unrelated wartime files; no reading"
+    },
+    {
+     "query": "Slovak Ministry of Foreign Affairs cipher telegrams 1942-1944 Enigma Bratislava Budapest legation Sidor Vatican encrypted telegram decipherment Antal",
+     "result": "Antal, Zajac and Grošek (HistoCrypt 2020) and the vhu.sk survey on the systems; no reading of this message in the results"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sign-alphabet cipher postcard to Kittie Breen, Monroe, New York, 1907",
+  "year": 1907,
+  "date": "1 October 1907 (postmark; the portal gives 30 September)",
+  "correspondents": "Unidentified writer to Miss Kittie Breen",
+  "place": "Monroe, New York",
+  "language": "English (presumed)",
+  "region": "Americas",
+  "period": "1901-1950",
+  "shelfmark": "HCPortal collection, HCPortal 1515, pc_hcp_196",
+  "folio_note": "Address side, nine short lines in pencil; the picture side has no writing.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 5,
+  "difficulty": 2,
+  "status": "Not solved on HCPortal. No reading found.",
+  "why": "Every word is set off by a comma, so word patterns are available for the whole text.",
+  "score_note": "About 100 signs of square, triangular and dotted shapes, partly under the portal’s watermark.",
+  "verify": "Transcribe from an enlarged image, separating dotted from undotted signs, then try simple substitution on the word patterns.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 1515",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1515"
+   },
+   {
+    "label": "Scan, address side",
+    "href": "https://api.hcportal.eu/media/4606/conversions/pc_hcp_196_adr-large.jpg"
+   },
+   {
+    "label": "Scan, picture side",
+    "href": "https://api.hcportal.eu/media/4605/conversions/pc_hcp_196_pic-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/4606/conversions/pc_hcp_196_adr-large.jpg",
+    "extent": "Address side, nine short lines in pencil; the picture side has no writing.",
+    "cipher": "Nine lines of invented signs divided by commas. Only the address is in clear."
+   },
+   "prior_art": {
+    "decode": "No hit for Breen in the local DECODE dump.",
+    "tomokiyo": "No hit for Breen in the repository; not a type of item Tomokiyo lists. Live site not checked.",
+    "lasry": "No hit for Breen in docs/lasry.",
+    "edition": "Not applicable: a private card, no edition.",
+    "literature": "Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026); no work folder in JOPPA5/hcsolve. The web search returned other coded cards, none to Breen."
+   },
+   "key_check": "No key on the card. No substitution was attempted here.",
+   "duplicates": "No other card to Breen in the catalogue or leads.",
+   "searches": [
+    {
+     "query": "coded postcard 1907 \"Kittie Breen\" Monroe New York cipher postcard Doremus photographer",
+     "result": "Other coded postcards; none with this addressee"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Number-and-sign cipher postcard from Marion to Appleton, Wisconsin, 1908",
+  "year": 1908,
+  "date": "14 November 1908 (postmark; the portal gives 13 November)",
+  "correspondents": "Unidentified writer to Genevieve Laubenstein (surname as read here)",
+  "place": "Marion to Appleton, Wisconsin",
+  "language": "English",
+  "region": "Americas",
+  "period": "1901-1950",
+  "shelfmark": "HCPortal collection, HCPortal 1499, pc_hcp_180",
+  "folio_note": "Address side, ten lines written sideways; plain English on the picture side.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Not solved on HCPortal. JOPPA5/hcsolve transcribed it tentatively and found no reading.",
+  "why": "The plain English message on the picture side mentions a dance and a visit, which gives context for the hidden part.",
+  "score_note": "Ten lines of digits, #, =, strokes and dots; # is the commonest sign.",
+  "verify": "Settle whether the dots and ticks are letters or accents before any solving run. The hcsolve notes name this as the obstacle.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 1499",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1499"
+   },
+   {
+    "label": "Scan, address side",
+    "href": "https://api.hcportal.eu/media/4558/conversions/pc_hcp_180_adr-large.jpg"
+   },
+   {
+    "label": "Scan, picture side",
+    "href": "https://api.hcportal.eu/media/4557/conversions/pc_hcp_180_pic-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/4558/conversions/pc_hcp_180_adr-large.jpg",
+    "extent": "Address side, ten lines written sideways; plain English on the picture side.",
+    "cipher": "Digits, crosses and strokes in ten lines. No gloss; the plain text on the other side is a separate message."
+   },
+   "prior_art": {
+    "decode": "No hit for Laubenstein in the local DECODE dump.",
+    "tomokiyo": "No hit for Laubenstein in the repository; not a type of item Tomokiyo lists. Live site not checked.",
+    "lasry": "No hit for Laubenstein in docs/lasry.",
+    "edition": "Not applicable: a private card, no edition.",
+    "literature": "The hcsolve folder hcp-1499 has notes and a provisional transcription, no plaintext. Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026). Schmeh’s Wisconsin card (blog, 29 Aug 2017) appeared in the search and is a 1909 card to Ethel Phelps."
+   },
+   "key_check": "No key. Hcsolve reports that letter-number, keyboard, Morse and pigpen readings failed; not repeated here.",
+   "duplicates": "No other card to this addressee in the catalogue or leads.",
+   "searches": [
+    {
+     "query": "coded cipher postcard 1908 Marion Wisconsin to \"Laubenstein\" Appleton Wisconsin secret writing",
+     "result": "Schmeh’s posts on other cards; none from Marion"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Letter-cipher postcard to Edna Knight, Attica to Wyoming, New York, 1909",
+  "year": 1909,
+  "date": "2 September 1909 (postmark day; year from the portal)",
+  "correspondents": "Unidentified writer (\"mn’yo\") to Miss Edna Knight",
+  "place": "Attica to Wyoming, New York",
+  "language": "English (presumed)",
+  "region": "Americas",
+  "period": "1901-1950",
+  "shelfmark": "HCPortal collection, HCPortal 1500, pc_hcp_181",
+  "folio_note": "Address side, eight short lines written sideways.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not solved on HCPortal. JOPPA5/hcsolve tested simple and periodic ciphers without a reading.",
+  "why": "Short, but fully legible, with digits inside words and a repeated element 13g.",
+  "score_note": "About 45 characters, opening abc - ly; - xuder / comde. The close \"Sincely\" seems to be plain.",
+  "verify": "Treat it as a possible private code or abbreviation system. The hcsolve pattern search excludes a one-to-one English substitution if the dashes divide words.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 1500",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1500"
+   },
+   {
+    "label": "Scan, address side",
+    "href": "https://api.hcportal.eu/media/4561/conversions/pc_hcp_181_adr-large.jpg"
+   },
+   {
+    "label": "Scan, picture side",
+    "href": "https://api.hcportal.eu/media/4560/conversions/pc_hcp_181_pic-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/4561/conversions/pc_hcp_181_adr-large.jpg",
+    "extent": "Address side, eight short lines written sideways.",
+    "cipher": "Lower-case letters with dashes and the digits 1, 3 and 4. Address and close are in clear; no gloss."
+   },
+   "prior_art": {
+    "decode": "No hit for Edna Knight in the local DECODE dump.",
+    "tomokiyo": "No hit for Edna Knight in the repository; not a type of item Tomokiyo lists. Live site not checked.",
+    "lasry": "No hit for Edna Knight in docs/lasry.",
+    "edition": "Not applicable: a private card, no edition.",
+    "literature": "The hcsolve folder hcp-1500 lists failed Caesar, affine, keyword and Vigenère tests. Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026). The web search found no other mention of the card."
+   },
+   "key_check": "No key. The hcsolve tests were read, not repeated.",
+   "duplicates": "No other card to Edna Knight in the catalogue or leads.",
+   "searches": [
+    {
+     "query": "coded postcard \"Edna Knight\" Wyoming New York Attica 1909 \"xuder\" OR \"13g4hs\" cipher",
+     "result": "Other 1909 coded cards; none to Knight"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sign-cipher postcard \"Gruss aus Kiautschau\" to Wojnović junior, Indija, c. 1901",
+  "year": 1901,
+  "date": "c. 1901 (Austrian 2-heller stamp; the postmark year is not legible)",
+  "correspondents": "Unidentified writer to Wojnović junior",
+  "place": "Austria-Hungary to Indija, Syrmia",
+  "language": "Unknown",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "HCPortal collection, HCPortal 1493, pc_hcp_174",
+  "folio_note": "Picture side, about nine pencil lines running under the printed picture; address side in clear.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "Not solved on HCPortal. JOPPA5/hcsolve describes the signs and gives no transcription or reading.",
+  "why": "A long private message in an invented alphabet, on an unusual card from the first years of the German colony at Kiautschou.",
+  "score_note": "About nine lines; the picture hides a large part of each and the pencil is faint.",
+  "verify": "A new scan in raking or infrared light is needed for the left half. Work first on the clear right-hand part.",
+  "source": "HCPortal cryptogram list, filter Not solved, read in the browser 21 Dec 2026",
+  "links": [
+   {
+    "label": "HCPortal record 1493",
+    "href": "https://crypto.hcportal.eu/dashboard/cryptograms/1493"
+   },
+   {
+    "label": "Scan, picture side",
+    "href": "https://api.hcportal.eu/media/4539/conversions/pc_hcp_174_pic-large.jpg"
+   },
+   {
+    "label": "Scan, address side",
+    "href": "https://api.hcportal.eu/media/4540/conversions/pc_hcp_174_adr-large.jpg"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane hcportal",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://api.hcportal.eu/media/4539/conversions/pc_hcp_174_pic-large.jpg",
+    "extent": "Picture side, about nine pencil lines running under the printed picture; address side in clear.",
+    "cipher": "Rows of simple separate signs in faint pencil. No clear text on the picture side."
+   },
+   "prior_art": {
+    "decode": "No hit for Wojnović or Kiautschau in the local DECODE dump.",
+    "tomokiyo": "No hit for Wojnović or Kiautschau in the repository; not a type of item Tomokiyo lists. Live site not checked.",
+    "lasry": "No hit for Wojnović or Kiautschau in docs/lasry.",
+    "edition": "Not applicable: a private card, no edition.",
+    "literature": "The hcsolve folder hcp-1493 estimates that 40-50% of the text is hidden. Not in the AI Decipherment Register (ai.hcportal.eu, all 2,184 rows read 21 Dec 2026). Two web searches found plain Kiautschou cards only."
+   },
+   "key_check": "No key. Hcsolve found no match with the pigpen variants in its collection; not repeated here.",
+   "duplicates": "No other card to Wojnović in the catalogue or leads.",
+   "searches": [
+    {
+     "query": "verschlüsselte Postkarte \"Wojnović\" OR \"Vojnović\" Indija Syrmien Kiautschau um 1901",
+     "result": "No match for this card"
+    },
+    {
+     "query": "\"Gruss aus Kiautschau\" Postkarte Geheimschrift verschlüsselt … Indija Syrmien Slavonien 1901",
+     "result": "Museum and sale listings of plain cards"
+    }
+   ]
+  }
+ }
+]

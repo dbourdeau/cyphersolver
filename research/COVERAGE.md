@@ -539,3 +539,12 @@ ONB (leads 2832-2837), retry 15 Nov: api.onb.ac.at manifests 504 and the new vie
 - **ANOM COL C2 80-98** (India): screened, only C2 95 (1759) carries cipher (targets/pondichery1759). C2 98 (1763-65, 525 views): all clear.
 - **ANOM COL C4 10-13** (Île de France 1758-61): microfilm only, no online images.
 - ANOM answered scripts for this sweep (it was listed as blocked on 16 Nov 2026), until the 503 on C13 A 46.
+
+## Hunt of 21 Dec 2026 (`hunt_2026-12-21`)
+
+586 promoted (249 scan, 9 print or transcription, 328 not online). Each lane's README lists what it searched, what refused it and what is left.
+
+- **Newly reached:** Museu da Presidência da República, Lisbon (colonial telegrams of 1916-17); Czartoryski Library, Kraków, by its printed catalogues; French departmental
+  archives by their finding aids; TsDAHOU Kyiv f. 1 op. 18; State Archives of Modena and Naples by their item databases; the Mexican army's telegram files; Kassel, Mainz, Munich and Augsburg manuscript catalogues.
+- **Closed to scripts:** IISG image server, FranceArchives search, DDB image host, Regesta Imperii, SBB, Heidelberg, Google Books; the Church History catalogue's terms bar automated reading.
+- **Not done:** Bullinger, Darwin and Napoleonica letter databases; the other coded telegrams in the Church History catalogue; scans of States General inv. 6896 (Haga, 1622); Edison Papers vol. 5.

@@ -1,0 +1,506 @@
+[
+ {
+  "title": "François d'Aerssen to Jacques Valcke, Paris, 11 May 1601: two long cipher passages left without a reading",
+  "year": 1601,
+  "date": "11 May 1601",
+  "correspondents": "François d'Aerssen → Jacques Valcke",
+  "place": "Paris",
+  "language": "French",
+  "region": "Low Countries",
+  "period": "1598-1610",
+  "shelfmark": "J. Nouaillac, Un envoyé hollandais à la cour de Henri IV: lettres inédites de François d'Aerssen à Jacques Valcke (1908), pp. 107-110; original in the national archives at The Hague (inventory number not checked)",
+  "folio_note": "The only letter of the collection that uses cipher, according to the editor. Most runs carry a contemporary translation; two do not beyond their first words, and the single code 76 is marked undecipherable.",
+  "cls": "A",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Printed with all its numbers. The editor had no key and gave up on the untranslated runs.",
+  "why": "The Dutch agent in Paris on Villeroy, Bouillon and Henri IV's leaning toward Spain.",
+  "score_note": "The translated runs give a crib for a partial key; the unread part is short.",
+  "verify": "Align the translated runs, build the key, then read the run before note 6 on p. 108 and the run before note 1 on p. 109. Check the numbers against the original for diacritics lost in print.",
+  "source": "J. Nouaillac, Un envoyé hollandais à la cour de Henri IV, Paris 1908",
+  "links": [
+   {
+    "label": "Edition on archive.org",
+    "href": "https://archive.org/details/unenvoyhollanda00nouagoog"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "transcription",
+    "where": "Page scans of pp. 108 and 109 opened 21 Dec 2026; p. 110 read in the OCR text",
+    "extent": "About 142 numbers in all by a count of the OCR text; roughly 55 of them stand in the two long runs without a full reading.",
+    "cipher": "Numbers 1-76 with a few letters (p, h, ff). The notes to the two runs give 'Au Roy. Il...' and 'En sa charge à...' and call the rest illegible."
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (batch and out files) searched for Aerssen and Valcke: no line for them. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list searched for Aerssen: no line.",
+    "lasry": "GL.htm and docs/lasry searched for Aerssen: no line.",
+    "edition": "The editor's note on p. 110 says he lacks the key and that the rest cannot be deciphered. targets/aerssen1601 records that Haak (1934) prints no Aerssen letter between 19 April and 23 June 1601.",
+    "literature": "One web search on Aerssen, Valcke and the date gave only unrelated letter editions."
+   },
+   "key_check": "The key in targets/aerssen1601 (Aerssen to Oldenbarnevelt, May 1601) was tried on four translated runs and does not fit: this is another cipher. No other key is known.",
+   "duplicates": "targets/aerssen1601/NOTES.md mentions this letter as a different one from its own. No catalogue entry or lead names Valcke.",
+   "searches": [
+    {
+     "query": "known.py: Aerssen, Valcke, 11 mai 1601",
+     "result": "target aerssen1601 and the Hoeufft letters of 1634, not this letter"
+    },
+    {
+     "query": "Web: Aerssen Valcke 11 mai 1601 chiffre",
+     "result": "nothing relevant"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Hans Rudolf, secretary of the captive Elector Johann Friedrich, to Duke Johann Friedrich the younger, 1549 and 1551: cipher passages",
+  "year": 1549,
+  "date": "13 May 1549 and 24 September 1551",
+  "correspondents": "Hans Rudolf → Duke Johann Friedrich the younger of Saxony",
+  "place": "Brussels; Augsburg",
+  "language": "German",
+  "region": "Germany",
+  "period": "1497-1559",
+  "shelfmark": "Staatsarchiv Coburg, formerly Haus- und Staatsarchiv, A I 28 b 1 Nr. 26 (signature of 1906, not checked against today's)",
+  "folio_note": "Two letters in one cipher, entered as one item: nos. V and VIII of eight. The print puts dots where the cipher stands. The editor's introduction calls them VI and IX, but the gaps are in V and VIII.",
+  "cls": "B",
+  "importance": 4,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Printed in 1907 with the cipher left out, for want of a key. No manuscript seen.",
+  "why": "The secretary was the Elector's confidant during his captivity under Charles V; the editor thinks the passages concern his release.",
+  "score_note": "The same volume holds a ciphered enclosure of the Elector with a Weimar decipherment made at the time, which may give the key.",
+  "verify": "Order the two letters and the enclosure to no. XXIX, and test the Elector's cipher key kept in the Dresden archive.",
+  "source": "Dr. Berbig, '29 Briefe des Kurfürsten Johann Friedrich des Großmütigen', Zeitschrift des Vereins für Thüringische Geschichte und Altertumskunde 25 (1907), pp. 251-290",
+  "links": [
+   {
+    "label": "Letter V, p. 287",
+    "href": "https://archive.org/details/zeitschriftdesv02somogoog/page/287/mode/1up"
+   },
+   {
+    "label": "Letter VIII, p. 290",
+    "href": "https://archive.org/details/zeitschriftdesv02somogoog/page/290/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page scans of the edition, pp. 287 and 290, opened 21 Dec 2026; the cipher itself is not reproduced",
+    "extent": "About ten gaps in the two letters, from a word to a line or two each.",
+    "cipher": "Editor, p. 281: Rudolf uses 'eine chiffrierte Schrift, von der uns leider der Schlüssel fehlt'."
+   },
+   "prior_art": {
+    "decode": "The harvested DECODE dumps were searched for Hans Rudolf and for Johann Friedrich with these years: no line.",
+    "tomokiyo": "Cached unsolved list searched for Rudolf and Johann Friedrich: neither letter is there.",
+    "lasry": "docs/lasry searched for Berbig and Hans Rudolf: no file.",
+    "edition": "Mentz, Johann Friedrich der Großmütige (1903-08), may discuss the letters; not checked.",
+    "literature": "One web search returned only a Dresden archive article which lists a cipher of the captive Elector among its holdings."
+   },
+   "key_check": "Not tested. Candidate keys: the deciphered enclosure to no. XXIX in the same volume and the Elector's cipher in Dresden. Gotha Chart. A 380 (20 July 1549) has six deciphered groups of the Elector.",
+   "duplicates": "known.py on Hans Rudolf, Rudolff and 13 May 1549: no hit for these letters; research/dudout_gotha_2026-12-04 has a different letter of July 1549.",
+   "searches": [
+    {
+     "query": "known.py: Hans Rudolf, Rudolff, 13 May 1549",
+     "result": "no match"
+    },
+    {
+     "query": "Web: Hans Rudolf Geheimsekretär Johann Friedrich 1549 1551 chiffriert Berbig",
+     "result": "nothing on these letters"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Brasset to Brienne, The Hague, 4 August 1650: cipher passages on the arrest of six Holland deputies and the march on Amsterdam",
+  "year": 1650,
+  "date": "4 August 1650",
+  "correspondents": "Henri Brasset → Henri-Auguste de Loménie, comte de Brienne",
+  "place": "The Hague",
+  "language": "French",
+  "region": "Low Countries",
+  "period": "1611-1650",
+  "shelfmark": "Archives du ministère des Affaires étrangères (La Courneuve), Correspondance politique, Hollande 49, ff. 255-258",
+  "folio_note": "The printed text leaves the cipher out as dots. The notes give the gaps: a passage mostly in cipher, some figures, 16 lines, then gaps of 3, 1, 1 and 3 lines. One short passage in the letter is deciphered.",
+  "cls": "A",
+  "importance": 4,
+  "solvability": 3,
+  "difficulty": 2,
+  "status": "Waddington printed the clear text in 1897 and left the cipher unread. No manuscript seen; whether the volume is online was not checked.",
+  "why": "The French resident's report during William II's attempt on Amsterdam. The longest cipher gap follows his remark on how far the quarrel may go.",
+  "score_note": "About 25 lines of cipher, and other Brasset ciphers of these years have been broken.",
+  "verify": "Get images of ff. 255-258 and test the keys known for Brasset (DECODE R9429 of October 1648; Clairambault 421 of 1649). Read the reply and nearby letters in Hollande 49 for a deciphered copy.",
+  "source": "A. Waddington, La république des Provinces-Unies, la France et les Pays-Bas espagnols, vol. II, Paris 1897, appendix XVIII",
+  "links": [
+   {
+    "label": "Waddington vol. II on archive.org",
+    "href": "https://archive.org/details/waddington-la-republique-des-provinces-unies-no-31"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "OCR text of the edition, pp. 424-426, read 21 Dec 2026; the page image was not opened",
+    "extent": "About 25 lines in seven places by the editor's notes; the first passage has no stated length.",
+    "cipher": "Editor's notes: 'Passage en grande partie chiffré et non déchiffré'; '16 lignes de chiffres'."
+   },
+   "prior_art": {
+    "decode": "The harvested DECODE dumps have no line for Brasset or Brienne; catalogue 470 cites DECODE R9429, a Brasset letter of October 1648, which is another item.",
+    "tomokiyo": "Cached unsolved list searched for Brasset and Brienne: no line.",
+    "lasry": "George Lasry has read a Brasset letter of 1649 in BnF Clairambault 421; nothing by him on this one was found in the cached list.",
+    "edition": "Waddington gives no reading. Groen van Prinsterer's Archives de la maison d'Orange-Nassau (2nd series, vol. IV) also covers 1650 and was not checked for this letter.",
+    "literature": "One web search on Brasset, Brienne and 4 August 1650 returned nothing on the letter or its cipher."
+   },
+   "key_check": "The Brasset key of 1649 is a candidate and was not tested, since no cipher groups are printed.",
+   "duplicates": "known.py on Brasset, Hollande 49 and the date: only catalogue 470, an intercepted Brasset letter of 1653 to Bordeaux.",
+   "searches": [
+    {
+     "query": "known.py: Brasset, Hollande 49, 4 août 1650",
+     "result": "catalogue 470 only, a different letter"
+    },
+    {
+     "query": "Web: Brasset Brienne 4 août 1650 chiffre Hollande",
+     "result": "no reading found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Giuseppe Finocchietti to Montealegre, Constantinople, 16 March 1740: first ciphered report on the secret treaty with the Porte",
+  "year": 1740,
+  "date": "16 March 1740",
+  "correspondents": "Giuseppe Finocchietti → José Joaquín de Montealegre, marquis of Salas",
+  "place": "Constantinople",
+  "language": "Italian",
+  "region": "Italy",
+  "period": "1701-1800",
+  "shelfmark": "Archivio di Stato di Napoli, Affari Esteri, Costantinopoli, fascio 183 (as cited in 1904; survival after the 1943 losses and the present number not checked)",
+  "folio_note": "First letter after his arrival in disguise. A short clear note written four days later survives with it and is printed. A letter of 19 January 1740 in the same file is also cited as cipher.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Schipa quotes the later clear note because the ciphered letter has no decipherment. No manuscript seen.",
+  "why": "The Neapolitan agent, lodged with Bonneval Pasha, opens the talks that led to the treaty of April 1740.",
+  "score_note": "A minister's cipher of the Neapolitan foreign office; other letters in the same file may be deciphered.",
+  "verify": "Ask the Naples archive whether fascio 183 survives, get images, and look for deciphered letters of 1740 in the same cipher. Busta 184 has the Bonneval correspondence.",
+  "source": "M. Schipa, Il regno di Napoli al tempo di Carlo di Borbone, Naples 1904, pp. 238-239",
+  "links": [
+   {
+    "label": "Schipa 1904 on archive.org",
+    "href": "https://archive.org/details/ilregnodinapoli01schigoog"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "OCR text of the 1904 edition, pp. 238-239, read 21 Dec 2026; the page image was not opened",
+    "extent": "One letter; length not stated.",
+    "cipher": "Schipa's note: of a first letter sent 'in cifra da Costantinopoli il 16 marzo '40, manca la decifrazione'."
+   },
+   "prior_art": {
+    "decode": "The harvested DECODE dumps were searched for Finocchietti: no line.",
+    "tomokiyo": "Cached unsolved list searched for Finocchietti: no line.",
+    "lasry": "Cached GL.htm and docs/lasry searched for Finocchietti: no line.",
+    "edition": "The 1923 edition of Schipa repeats the note (seen as a search snippet). No edition of the despatches was looked for.",
+    "literature": "One web search on Finocchietti, the date and Bonneval found studies of the treaty and of a Neapolitan cipher of 1747, nothing on this letter."
+   },
+   "key_check": "No key held. An article on the cipher of the marquis Fogliani, 1747 (Estudios Románicos), concerns a later Neapolitan minister; not opened, not tested.",
+   "duplicates": "known.py on Finocchietti: no hits.",
+   "searches": [
+    {
+     "query": "known.py: Finocchietti",
+     "result": "no hits"
+    },
+    {
+     "query": "Web: Finocchietti Costantinopoli 16 marzo 1740 cifra",
+     "result": "nothing on this letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "'Katya' (N. E. Bauman) in Munich to M. M. Meerson in Moscow, February 1902: three number groups the police did not read",
+  "year": 1902,
+  "date": "received 5 February 1902 (new style)",
+  "correspondents": "N. E. Bauman ('Katya') → M. M. Meerson",
+  "place": "Munich → Moscow",
+  "language": "Russian",
+  "region": "Russia",
+  "period": "1901-1950",
+  "shelfmark": "Nikolai Ernestovich Bauman (collection, 1937), pp. 55-56, police survey quoting the letter; archive reference of the police file not checked",
+  "folio_note": "The letter was written in invisible ink. The police attribution to Bauman rests on the handwriting.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "The clear text and the three groups are printed; each group is followed by the note that the cipher was not read.",
+  "why": "An Iskra letter seized in the arrests of early 1902, with names hidden in cipher.",
+  "score_note": "Only 29 numbers in three short groups, probably names; a book or verse key is likely.",
+  "verify": "Compare Iskra correspondence editions for the same letter and the Moscow group's key.",
+  "source": "Nikolai Ernestovich Bauman, collection of 1937",
+  "links": [
+   {
+    "label": "Collection on archive.org, p. 56",
+    "href": "https://archive.org/details/nikolajernestovichbauman86/page/56/mode/1up"
+   }
+  ],
+  "access": "online",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "transcription",
+    "where": "Page scans of pp. 55 and 56 opened 21 Dec 2026",
+    "extent": "Three groups: 9, 6 and 14 numbers.",
+    "cipher": "9.5.5.5.2.53.1.15.5; 4.17.45.41.48.1; 15.4.6.3.16.6.4.18.15.1.4.13.14.6, each followed by '(шифр не разобран)'."
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (batch and out files) searched for Bauman in Latin and Cyrillic letters: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list searched for Bauman: no line.",
+    "lasry": "GL.htm searched for Bauman: no line.",
+    "edition": "The 1937 collection prints the police text only. Later editions of the Iskra correspondence were not checked.",
+    "literature": "A Russian web search on Bauman, Meerson, 'Katya' and Krokhmal returned Lenin's letters to Bauman and reprints of Iskra, not this letter."
+   },
+   "key_check": "No key found or tested; the first and third groups repeat small numbers, so a plain letter-number table is possible.",
+   "duplicates": "known.py on Meerson and Krokhmal (Cyrillic): no hits.",
+   "searches": [
+    {
+     "query": "known.py: Meerson, Крохмаль, Bauman",
+     "result": "no match"
+    },
+    {
+     "query": "Web: Бауман Меерсон Мюнхен 1902 шифр",
+     "result": "no reading found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Frederick II to Lieutenant-General von Zieten, Königgrätz, 14 July 1758: ciphered ending of the unsent first copy",
+  "year": 1758,
+  "date": "14 July 1758",
+  "correspondents": "Frederick II of Prussia → Hans Joachim von Zieten",
+  "place": "Königgrätz",
+  "language": "German",
+  "region": "Germany",
+  "period": "1701-1800",
+  "shelfmark": "Politische Correspondenz Friedrich's des Grossen XVII (1889), no. 10130, pp. 103-104, note 1 on p. 104; location of the Ausfertigung not given",
+  "folio_note": "The edition replaces the cipher with dots. Note 2 says this copy was never sent and that a new one, all in cipher, was probably made.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 3,
+  "status": "The editors could not read the cipher in the copy they printed. No manuscript seen.",
+  "why": "Orders on bringing Zieten's troops to Bohemia after the siege of Olmütz was raised.",
+  "score_note": "Length of the cipher unknown and the original must be found first.",
+  "verify": "Trace the first copy through the Geheimes Staatsarchiv and look for the later all-cipher copy and its decipherment.",
+  "source": "Politische Correspondenz Friedrich's des Grossen, vol. XVII, Berlin 1889",
+  "links": [
+   {
+    "label": "Edition on archive.org",
+    "href": "https://archive.org/details/politischecorre08sybegoog"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page scan of the edition, p. 104, opened 21 Dec 2026; the cipher itself is not reproduced",
+    "extent": "One closing passage, length not stated.",
+    "cipher": "Note 1, p. 104: 'Es folgt ein chiffrirter, nicht zu entziffernder Theil.'"
+   },
+   "prior_art": {
+    "decode": "Harvested DECODE dumps in the repo (batch and out files) searched for Zieten and Ziethen: no line. The live site was not queried.",
+    "tomokiyo": "Cached unsolved list searched for Zieten and Ziethen: no line.",
+    "lasry": "GL.htm searched for Zieten: no line.",
+    "edition": "The volume gives no reading. The Trier online edition of the correspondence was not opened for this number.",
+    "literature": "A web search on the date, Zieten and Tauentzien returned Trier edition pages for other letters."
+   },
+   "key_check": "The letter says Tauentzien will explain the passage, so his key would be the one. None is held; nothing tested.",
+   "duplicates": "Catalogue 2591 is an order to Zieten of 27 November 1757 and 8967 one to Goltz of 1761: other letters.",
+   "searches": [
+    {
+     "query": "known.py: 14 Juli 1758, Zieten, Tauentzien",
+     "result": "only catalogue 2591 (1757) and notes citing it"
+    },
+    {
+     "query": "Web: Friedrich II an Zieten 14. Juli 1758 chiffriert",
+     "result": "no reading found"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Cardinal Maury to Di Pietro, Montefiascone, 23 September 1800: four closing cipher lines on the Concordat talks",
+  "year": 1800,
+  "date": "23 September 1800",
+  "correspondents": "Jean-Sifrein Maury → Michele Di Pietro",
+  "place": "Montefiascone",
+  "language": "Italian",
+  "region": "Papacy",
+  "period": "1701-1800",
+  "shelfmark": "Archivio Apostolico Vaticano (the edition says only 'Arch. du Vatican'); printed in Boulay de la Meurthe, Documents sur la négociation du Concordat III, no. 813",
+  "folio_note": "The heading marks the letter 'en chiffres' and the rest of it is printed in clear Italian; only the last four lines were not deciphered. The bracketed place and date are the editor's.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "The edition prints the deciphered body and says four more lines of cipher follow. No manuscript seen.",
+  "why": "Louis XVIII's agent warns the Curia about Talleyrand and the coming talks with Bonaparte, then ends in cipher.",
+  "score_note": "Short, but the deciphered body of the same letter would give a crib if it uses the same cipher.",
+  "verify": "Locate the letter in the Vatican papers on the Concordat, copy the whole ciphertext and rebuild the key from the deciphered body.",
+  "source": "A. Boulay de la Meurthe, Documents sur la négociation du Concordat, vol. III, appendix, no. 813",
+  "links": [
+   {
+    "label": "Edition on archive.org",
+    "href": "https://archive.org/details/documentssurlan01diplgoog"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "OCR text of the edition read 21 Dec 2026; the page image was not opened",
+    "extent": "Four lines of cipher.",
+    "cipher": "Editor's note at the end of no. 813: '(Suivent 4 lignes de chiffres non déchiffrés)'."
+   },
+   "prior_art": {
+    "decode": "The harvested DECODE dumps were searched for Maury and Pietro: no line.",
+    "tomokiyo": "Cached unsolved list searched for Maury: no line.",
+    "lasry": "Cached GL.htm and docs/lasry searched for Maury: no line.",
+    "edition": "Ricard's Correspondance diplomatique of Maury (1891) was searched in OCR for a phrase of the letter and for Di Pietro: the letter was not found there.",
+    "literature": "A web search on Maury, Di Pietro and the date returned conclave documents of March 1800 and general pages."
+   },
+   "key_check": "Ricard prints many deciphered Maury letters to Louis XVIII, which used the exile court's cipher. No key for the Di Pietro letters was looked for in archives.",
+   "duplicates": "known.py on Maury and 23 septembre 1800: only the unrelated Confederate General Maury.",
+   "searches": [
+    {
+     "query": "known.py: Maury, 23 septembre 1800",
+     "result": "no match"
+    },
+    {
+     "query": "Web: cardinal Maury Di Pietro 23 septembre 1800 chiffre",
+     "result": "no mention of the letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sforza de' Bettini to Galeazzo Maria Sforza, Amboise, 6 July 1469: closing lines in cipher left unexplained",
+  "year": 1469,
+  "date": "6 July 1469",
+  "correspondents": "Sforza de' Bettini → Galeazzo Maria Sforza, duke of Milan",
+  "place": "Amboise",
+  "language": "Italian",
+  "region": "France",
+  "period": "15th century",
+  "shelfmark": "Archivio storico lombardo, 1885, p. 22 (letter printed there); original presumably Archivio di Stato di Milano, Sforzesco, Potenze estere, Francia (box not checked)",
+  "folio_note": "The printed letter ends with a bracketed note that a few lines in cipher follow without explanation, then the date and signature.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "The 1885 print gives the clear text only. No manuscript seen.",
+  "why": "Report of the Milanese ambassador at the court of Louis XI.",
+  "score_note": "A few lines only, but Milanese chancery ciphers of these years are well documented and many sister letters are deciphered.",
+  "verify": "Find the letter in the Milan archive and test the chancery key used with Bettini in 1468-1472.",
+  "source": "Archivio storico lombardo, 1885",
+  "links": [
+   {
+    "label": "Volume on archive.org",
+    "href": "https://archive.org/details/archiviostorico12lombgoog"
+   },
+   {
+    "label": "Same volume on Google Books, p. 22",
+    "href": "https://books.google.com/books?id=KyBGFiMUKTsC&pg=PA22"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-21",
+   "by": "Claude Opus 5.6 swarm, lane print",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "OCR text of the edition, p. 22, read 21 Dec 2026; the page image was not opened",
+    "extent": "'Poche righe' (a few lines); number not stated.",
+    "cipher": "The print says: '(Seguono poche righe in cifra mancanti di spiegazione)'."
+   },
+   "prior_art": {
+    "decode": "The harvested DECODE dumps were searched for Bettini: no line.",
+    "tomokiyo": "Cached unsolved list searched for Bettini: no line.",
+    "lasry": "Cached GL.htm searched for Bettini: no line.",
+    "edition": "The Calendar of State Papers, Milan, has Bettini letters of June 1469 from Amboise; whether it has this one was not checked.",
+    "literature": "A web search on Bettini, the duke and the date returned the Milan calendar for 1469 and nothing on this letter."
+   },
+   "key_check": "No key in the repo was tested. A key for Bettini may survive among the Sforza chancery ciphers; not checked.",
+   "duplicates": "known.py on Bettini and 6 July 1469: only a Filippo Bettini in an unrelated Genoese entry.",
+   "searches": [
+    {
+     "query": "known.py: Bettini, 6 July 1469",
+     "result": "no match"
+    },
+    {
+     "query": "Web: Sforza de' Bettini Amboise 6 luglio 1469 cifra",
+     "result": "no match for this date"
+    }
+   ]
+  }
+ }
+]

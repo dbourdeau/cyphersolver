@@ -1,0 +1,224 @@
+[
+ {
+  "title": "Governor I. C. Enríquez to Obregón, cipher telegram on Villa, Jiménez, 31 December 1920",
+  "shelfmark": "FAPECFT, UNM item 5844, fols. 2-6 (PDF pp. 2-6)",
+  "link": "https://econtent.unm.edu/digital/api/collection/fapecft/id/5844/download#page=2",
+  "reason": "Deciphered at the time (fol. 5) except for three marked gaps; fol. 6 asks for the missing words. Only the gaps are open."
+ },
+ {
+  "title": "Weather-service code telegrams to the Veracruz observatory, 16-22 December 1923",
+  "shelfmark": "FAPECFT, UNM items 7123, 7128, 7129, 7131, 7132, 7133",
+  "link": "https://econtent.unm.edu/digital/api/collection/fapecft/id/7123/download#page=22",
+  "reason": "Word-code messages ('Bigote dos babel 6 suflaco...') addressed 'Met.' or 'Observatorio', filed among rebel telegrams. Routine station reports in a service code, not secret correspondence; no reading seen."
+ },
+ {
+  "title": "Planillas de carga embarcada (en clave, sin fecha), 1840",
+  "shelfmark": "AGN Colombia, CO.AGN.SAA-III.1.86",
+  "link": "https://dataviva.archivogeneral.gov.co/",
+  "reason": "Title says 'en clave' but the record has no images and does not say whether a reading is filed. DataViva id 66b0df8b151c9d47762ad997."
+ },
+ {
+  "title": "Ezequiel Martínez Ruiz, Nogales, to Calles, number-cipher telegram no. 89, 26 February 1932",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 558 (7), fol. 772; UNM item 8370, PDF p. 52",
+  "link": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8370/download#page=52",
+  "reason": "Read in this hunt by key test (see record). Write-up candidate, not an open cipher.",
+  "record": {
+   "title": "Ezequiel Martínez Ruiz, Nogales, to Calles, number-cipher telegram no. 89, 26 February 1932",
+   "year": 1932,
+   "date": "26 February 1932",
+   "correspondents": "General Ezequiel Martínez Ruiz, garrison commander → General Plutarco Elías Calles, Secretary of War",
+   "place": "Nogales, Sonora → Mexico City",
+   "language": "Spanish",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 558 (7), fol. 772; UNM item 8370, PDF p. 52",
+   "folio_note": "One typed copy, 176 two-digit numbers with 'guion' between runs",
+   "cls": "B",
+   "importance": 3,
+   "solvability": 5,
+   "difficulty": 1,
+   "status": "Read on the scan at 1000 px. No decipherment on the sheet or on the two leaves either side; the folder's catalogue note lists it as the only encrypted telegram and mentions no decoding. A test by this lane on 21 Dec 2026 read it: see key_check.",
+   "why": "A garrison commander's plea about his removal, sent to the Secretary of War in cipher.",
+   "score_note": "A test by this lane on 21 Dec 2026 read it: three reversed shifts over a 27-letter alphabet, restarting at each 'guion'. The value is in checking and writing it up, not in an open problem.",
+   "verify": "Check the digits against the scan; three letters come out wrong in the test reading.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), digitised by the University of New Mexico Libraries.",
+   "links": [
+    {
+     "label": "UNM scan, PDF p. 52",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8370/download#page=52"
+    },
+    {
+     "label": "UNM item 8370",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/8370"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": true,
+   "vetting": {
+    "date": "2026-12-21",
+    "by": "Claude Opus 5.6 swarm, lane latam_spain2",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8370/download#page=52",
+     "extent": "1 page, 10 lines",
+     "cipher": "Begins 20.05.20.19.02.24 guion 06.13.19.22.02.20.12"
+    },
+    "prior_art": {
+     "decode": "The full DECODE dump (views*.jsonl, list.json) was searched on 21 Dec 2026 for Ezequiel Martínez and Calles: no hit",
+     "tomokiyo": "not checked separately; known.py over the repository's catalogue, leads, targets and research notes gave no matching item",
+     "lasry": "not checked separately; no matching item in the repository's notes",
+     "edition": "No edition found",
+     "literature": "Web search returned Colmex and UNAM papers on 1920-1934 politics, none on this officer's telegram. Velázquez or other regional studies not checked."
+    },
+    "key_check": "A test by this lane on 21 Dec 2026 read it: plain = key - number (mod 27) with key 0, 5, 12 gives 'ha sido usted sorprendida forma cesarme vergonzosa para suscrito, ruego darme otra comisión tiempo comprobar lealtad ...'. The key was recovered from the ciphertext; none is filed.",
+    "duplicates": "known.py on the item, the sender and the date: only files of a Juan Martínez Ruiz, 1934-36 (AGN Mexico), another person.",
+    "searches": [
+     {
+      "query": "Ezequiel Martínez Ruiz general jefe guarnición Agua Prieta Nogales febrero 1932 telegrama cifrado Calles Secretario de Guerra",
+      "result": "Nothing on the sender or this telegram"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "title": "Major Carlos Vilchis, Nogales, to Calles, number-cipher telegram on Japanese boats at Ensenada, 5 March 1932",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 559 (2), fols. 200-201; UNM item 8386, PDF pp. 80-81",
+  "link": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8386/download#page=80",
+  "reason": "Read in this hunt by key test (see record). Write-up candidate, not an open cipher.",
+  "record": {
+   "title": "Major Carlos Vilchis, Nogales, to Calles, number-cipher telegram on Japanese boats at Ensenada, 5 March 1932",
+   "year": 1932,
+   "date": "5 March 1932",
+   "correspondents": "Major Carlos Vilchis → General Plutarco Elías Calles",
+   "place": "Nogales, Sonora → Mexico City",
+   "language": "Spanish",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 559 (2), fols. 200-201; UNM item 8386, PDF pp. 80-81",
+   "folio_note": "Two typed sheets, '3 V.CP.', about 390 two-digit numbers with 'guión' between runs",
+   "cls": "A",
+   "importance": 4,
+   "solvability": 5,
+   "difficulty": 1,
+   "status": "Read on the scan at 1000 px. No decipherment on the sheets or the leaves either side; the catalogue note counts one encrypted telegram and no decoding. A test by this lane on 21 Dec 2026 read it: see key_check.",
+   "why": "Report on Japanese fishing boats exploring and photographing the Baja California coast, naming the boats Kumano 1 to 7.",
+   "score_note": "A test by this lane on 21 Dec 2026 read it: same system as fol. 772 of inv. 558 (7), with other shifts. The value is in the content.",
+   "verify": "Check the digits against the scan: some values (30, 42) are typing errors and one long run goes out of step in the test reading.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), digitised by the University of New Mexico Libraries.",
+   "links": [
+    {
+     "label": "UNM scan, PDF p. 80",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8386/download#page=80"
+    },
+    {
+     "label": "UNM item 8386",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/8386"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": true,
+   "vetting": {
+    "date": "2026-12-21",
+    "by": "Claude Opus 5.6 swarm, lane latam_spain2",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8386/download#page=80",
+     "extent": "2 pages, about 21 lines",
+     "cipher": "Begins 11.16-22-05-03-08-01-12-20-04-25-08-27"
+    },
+    "prior_art": {
+     "decode": "The full DECODE dump (views*.jsonl, list.json) was searched on 21 Dec 2026 for Vilchis and Calles: no hit",
+     "tomokiyo": "not checked separately; known.py over the repository's catalogue, leads, targets and research notes gave no matching item",
+     "lasry": "not checked separately; no matching item in the repository's notes",
+     "edition": "No edition found",
+     "literature": "Web search returned studies of Japanese fishing at Ensenada (e.g. Velázquez Morales, 2007, not read), none quoting this telegram."
+    },
+    "key_check": "A test by this lane on 21 Dec 2026 read it: plain = key - number (mod 27) with key 20, 16, 12 gives 'japoneses pretestando pesca exploraron científicamente tomando fotografías ... costas hasta Ensenada'. The key was recovered from the ciphertext; none is filed.",
+    "duplicates": "known.py on the item, Vilchis and the date: no matching item.",
+    "searches": [
+     {
+      "query": "japoneses Yamaguchi \"Kumano\" barcos pesca Ensenada golfo de California 1932 espionaje telegrama Calles mayor Carlos Vilchis",
+      "result": "Background on Japanese fishermen at Ensenada; no copy or reading of the telegram"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "title": "Pablo Quiroga to Calles, part-cipher telegram on a court martial in Veracruz, 23 April 1932",
+  "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 560 (7), fols. 824-825; UNM item 8383, PDF pp. 106-107",
+  "link": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8383/download#page=106",
+  "reason": "Read in this hunt by key test (see record). Write-up candidate, not an open cipher.",
+  "record": {
+   "title": "Pablo Quiroga to Calles, part-cipher telegram on a court martial in Veracruz, 23 April 1932",
+   "year": 1932,
+   "date": "23 April 1932",
+   "correspondents": "General Pablo Quiroga, Under-Secretary of War → General Plutarco Elías Calles",
+   "place": "Mexico City → El Mante",
+   "language": "Spanish",
+   "region": "Americas",
+   "period": "1901-1950",
+   "shelfmark": "FAPECFT, Archivo Fernando Torreblanca, Fondo Plutarco Elías Calles, inv. 560 (7), fols. 824-825; UNM item 8383, PDF pp. 106-107",
+   "folio_note": "Two typed sheets, no. 2350, forwarding message 1725 of the military commander in Veracruz; clear words mixed with two-digit cipher",
+   "cls": "A",
+   "importance": 4,
+   "solvability": 5,
+   "difficulty": 1,
+   "status": "Read on the scan at 1000 px. No decipherment on the sheets or the leaves either side; the catalogue note counts one encrypted telegram and no decoding. A test by this lane on 21 Dec 2026 read it: see key_check.",
+   "why": "Reports a summary court martial of captured rebels in Veracruz, with the sentence and the names in cipher.",
+   "score_note": "A test by this lane on 21 Dec 2026 read it: same system as the Nogales telegrams of the same year, with other shifts. The value is in the content.",
+   "verify": "Transcribe the faint second sheet at full resolution and check the names.",
+   "source": "Fideicomiso Archivos Plutarco Elías Calles y Fernando Torreblanca (FAPECFT), digitised by the University of New Mexico Libraries.",
+   "links": [
+    {
+     "label": "UNM scan, PDF p. 106",
+     "href": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8383/download#page=106"
+    },
+    {
+     "label": "UNM item 8383",
+     "href": "https://econtent.unm.edu/digital/collection/fapecft/id/8383"
+    }
+   ],
+   "access": "image",
+   "seen": "image",
+   "needs_archive_scan": "no",
+   "scored": "vetted",
+   "counted": true,
+   "vetting": {
+    "date": "2026-12-21",
+    "by": "Claude Opus 5.6 swarm, lane latam_spain2",
+    "verdict": "open",
+    "seen": {
+     "kind": "scan",
+     "where": "https://econtent.unm.edu/digital/api/collection/fapecft/id/8383/download#page=106",
+     "extent": "2 pages, about 23 lines",
+     "cipher": "Begins 13 13 11 21 09 04 09 09 16 guion 07 12 03 17 23 07 21 21 22 05"
+    },
+    "prior_art": {
+     "decode": "The full DECODE dump (views*.jsonl, list.json) was searched on 21 Dec 2026 for Pablo Quiroga and Calles: no hit",
+     "tomokiyo": "not checked separately; known.py over the repository's catalogue, leads, targets and research notes gave no matching item",
+     "lasry": "not checked separately; no matching item in the repository's notes",
+     "edition": "No edition found",
+     "literature": "Web search returned a document collection on Veracruz 1922-1935 with other Quiroga-Calles letters of 1932 (seen only as a search result, not checked page by page) and studies of the religious conflict."
+    },
+    "key_check": "A test by this lane on 21 Dec 2026 read it: plain = key - number (mod 27) with key 9, 0, 16 gives '... formara consejo guerra sumarísimo a rebeldes', 'consejo condenó a sufrir la pena de muerte', 'prisioneros'. The key was recovered from the ciphertext; none is filed.",
+    "duplicates": "known.py on the item, Quiroga and the date: only a 1632 Quiroga, unrelated.",
+    "searches": [
+     {
+      "query": "abril 1932 Veracruz consejo de guerra sumarísimo rebeldes Coscomatepec Tepatlaxco Eleuterio Álvarez fusilados Pablo Quiroga telegrama Calles",
+      "result": "No source on this court martial or telegram"
+     }
+    ]
+   }
+  }
+ }
+]
