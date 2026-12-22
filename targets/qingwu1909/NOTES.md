@@ -1,10 +1,10 @@
 # qingwu1909: the Qing Foreign Ministry 午 (Wu) code book, partly recovered, and five Shanghai Opium Commission telegrams (catalogue 7142, 7146, 7147, 7151, 7152)
 
-Status: in progress (not written up: four of the five telegrams are decoded, not read, and 7142 is read in part, 88 read of 247 total cipher groups with the frozen key K1, 35.6%; its full text is known only from the Ministry's quotation in item 10). The key is a partial reconstruction of the 午 book, a re-ordered four-figure telegraph code book
+Status: in progress (not written up: 7142 is read in part, 232 of 247 body groups (93.9%) from the Ministry's decryption of the time (item 10) and the taotai's clear text (item 8), collated by hand on 20 Dec 2026, 3 groups short of the bar, every hole with a named blocker; the four others are decoded, not read: 44-59% of their groups with K1 and K5, a layer fixed by that collation that passed a stamped held-out test. All five telegrams, counting settled transcriptions only: K1 alone 456 of 1,291 groups, 35.3%; K1 and K5 743, 57.6%; see "Finish work of 20 Dec 2026"). The key is a partial reconstruction of the 午 book, a re-ordered four-figure telegraph code book
 of the Qing Foreign Ministry; it is not a shift or digit substitution of the public standard telegraph code. Catalogue
 7142 is known in full from the Ministry's own decipherment, quoted in its 咨 of Guangxu 34/7 (item 10); our key decodes
-36% of its groups (88), and 87 of them agree with that text, counting 烟/煙 and 于/於 as the same; the 88th, 口, stands
-after the signature 方, beyond the quoted text. The other four telegrams are decoded, not read (32-47% of groups).
+36% of its groups (88), and 86 of them agree with item 10 or with the taotai's clear text (item 8), counting 烟/煙 and
+于/於 as the same; the other two, the signature 方 and 口 after it, stand outside both texts. The other four telegrams are decoded, not read (32-46% of groups with K1 alone, 44-59% with K1 and K5).
 
 Three points first:
 - **No timestamp.** Both held-out tests were written down and their key hashed before they were run, but the FreeTSA
@@ -178,6 +178,33 @@ probable, not read; the whole of 7142 is known from the Ministry's quotation (it
 
 readings/SUMMARY.txt counts code 1735 as K1 and so shows 7152 at 33%/45% and all at 37%/54%.
 
+## Finish work of 20 Dec 2026 (`finish_2026-12-20/`)
+
+AI agent Claude Opus 5.5 with key-blind helpers (readers D and E, Claude Opus 5.5, given no readings); corrected the same day after an independent check by a separate Claude Opus 5.5 agent. No person has checked the images. Full account, files and rerun commands in `finish_2026-12-20/README.md`.
+
+- **7142 collated by hand** with item 10 (the Ministry's decryption) and item 8 (for the passages item 10 leaves out): 232 of 247 body groups read (93.9%; `finish_2026-12-20/collation_7142/collation_manual_7142.tsv`). Further key-blind readings (D on eight disputed groups, E on four): 63 is 2923 查 and 245 is 7141 口; 144 (3583) and 237 (7527) are settled but stay holes as slips; 231 is unsettled (1853, 1553, 1653). The 15 holes: no clear text (5807 before 據, and the postscript 7386 5142 8104 3109, which the contributor reads 馬非均加口旁 from code order and sense); a faint digit the readers disagree on (2, 231); the encoder's slip or a mis-decoding (27: 5033 for 歷, 5033 being 擬 twice; 134: 8183 for 之; 144: 3583 for 覘, 3583 being 西 at 26; 237: 7527 for 飭, which is 9227 in K1 grade A; 214: item 10 writes 給 where the code is 起 at group 81, both texts agreeing there); and three codes that differ from a K1 grade-A code read on no. 267 (104 嚴 1789/1781, 126 似 1847/1807, 228 鈞 5430/4630).
+- **K5**: the 141 codes the collation fixes (43 new; 1001 務 replaces K3-S 外; 97 confirm K1, K3 or K2). In `key.tsv` as layer K5-P. **1853 何** (replacing K3-S 蒞) is **provisional** and not counted: it rests on one faint group read 1853, 1553 and 1653 by three readers. K5 agrees with the contributor's key on all 137 codes both hold.
+  - Held-out test, plan and inputs stamped by DigiCert (20:19:15 GMT) before the run (`finish_2026-12-20/tests/k4b_k5/PREREG_K5.md`), run on the K5 of 142 codes (1853 included): on 7146, 7147, 7151 and 7152, against bigrams of no. 267's clear copy and items 128 and 129 (not items 8 or 10), 17 of 88 pairs (0.193) against a permuted maximum of 0.080 and a random-code mean of 0.015: pass. After the run, not registered: without every code K2 ever held, 13 of 78.
+- **K4 audited.** 10 of the 41 K4 values are wrong (`finish_2026-12-20/collation_7142/k5_compare.txt`): 5 are one-place slips at the end of the taotai's text, 示俾憑轉達至禱 (body 203-207: 2498, 3261, 4793, 8035, 9483), where item 10 has no 至禱; the other 5 (7126, 7110, 6105, 8429, 8478, body 145-155) are item-10 characters (報 次 日 函 詢) that the aligner placed across the passage item 10 leaves out (殆為覘吾意向對於此事是否踴躍), whose true characters item 8 gives (吾 向 對 踴 躍). 4 more are not fixed (1006, 3109, 5430, 8104). The 34 untested K4 values were tested against the new clear texts (stamped 20:10:40 GMT): 13 pairs, undecided by the registered rule.
+- **AB-BA page-pair law** (stamped 20:05:27 GMT, `finish_2026-12-20/tests/abba/`): predicting the page of each K3 code from its nearest K1 neighbour in standard-code order gets the page pair right for 28.9% of 52 codes, against a shuffled-key maximum of 13.5%; but random pairings of the 100 pages do as well as AB with BA (mean 27.7%, maximum 34.6%), so the mirror is not supported. The 205 code-order values stay holes.
+- **Structure** (plants, nulls, then the data; `finish_2026-12-20/structure/structure_results.txt`): pages group characters by radical, but the order inside a page carries no usable information. Leave-one-out bracketing of a known code between its known neighbours on its page holds it far less often than in plant books whose runs keep the standard order (94-99%, spans 3-6, at our data volume with 10% digit noise; plants of runs of 1-3 give 52-58%) and no better than within-page shuffles. Bracketing holds 10 of 24 (median span 68 codes), within-page shuffles 25-50%. No global relabelling of columns and rows fits (178, inside the range 120-212 of within-page shuffles; plants recovered, the column permutation exactly). No value is inferred from code order. Rerun after the check with K5 in place of the faulty K4 values.
+- **Item 128** read a second time, blind (reader D): 589 of 592 characters agree with reader B (differences only in the recipients' names and a closing formula). Collated with 7146 it is not a parallel text: only short phrases are shared (洋藥進口, 各國會員, 縮短年限, 提議). No value taken.
+- **Item 129** (part 06 pp. 12-17), Duanfang's clear telegram of Xuantong 1/1/21 (11 Feb 1909) to the anti-opium ministers, the Foreign Ministry and the Revenue Ministry on the monopoly, read twice, blind (readers D and E; 710 of 848 characters agree as first choices, 767 counting alternatives, 81 open; `finish_2026-12-20/sources/item129_settled_DE.txt`), and Duanfang's opening speech as printed in 申報 of 2 Feb 1909 (Wikisource): 7147 paraphrases one passage of each (中國非專賣不能禁煙 … 十年期滿 … 未能禁絕; 專賣不能行而禁烟之目的不能達). Not parallel texts; no value taken.
+- **Unsettled groups**: reader E read the 22 unsettled groups of 7146, 7147 and 7152 that have a reading the key would decode; 11 are now settled by two readers, 11 stay open (`finish_2026-12-20/settlement/SETTLEMENT_E.tsv`).
+
+| Telegram | Body | K1 alone | K1 + K5 |
+|---|---|---|---|
+| 7142 | 247 | 34.8% | 232 read by the collation (93.9%) |
+| 7151 | 103 | 39.8% | 56.3% |
+| 7146 | 113 | 46.0% | 57.5% |
+| 7147 | 162 | 41.4% | 58.6% |
+| 7152 | 666 | 31.5% | 44.0% |
+| All | 1,291 | 35.3% | 57.6% |
+
+The texts behind these figures are in `reading.md` and `finish_2026-12-20/decode/`, written by `finish_2026-12-20/scripts/write_texts.py` from the collation of 7142 and from the settled transcriptions.
+
+(`finish_2026-12-20/scripts/count.py`, `count.json`: the settled transcription of each group, a group the readers disagree on counting as unread unless settled by reader E; K1 and K5 only; 7142 from its collation. The 35.6% of "Reading share" above took reader A's reading where readers disagreed.)
+
 ## Values and counts sent by Jason Yao (issue #2190, 14 Dec 2026)
 
 Jason Yao (`yao`, with Gemini) answered the maintainers' five questions of 13 Dec 2026 with four tables, kept as sent in
@@ -202,13 +229,13 @@ with pos 15 a hole, 之 9183 with pos 135 a hole, 馬非 literal); eighthball888
 of 7152, 18 Feb 1909), all adopted by him. Both say they do not work together; this cannot be tested here.
 
 **Open questions** (not decided; `yao_2026-12-14/conflicts_with_main.tsv`). His key has 431 rows and differs from `key.tsv` at six of the 187 codes both hold:
-- 1001: `key.tsv` 外 (K3-S, from item 8) against 務. The collation of 7142 with the Ministry's text (item 10) already here (`item10_k4/results/align_7142_item10.tsv`, group 175)
+- 1001: `key.tsv` had 外 (K3-S, from item 8) against 務; taken as 務 on 20 Dec 2026 (K5). The collation of 7142 with the Ministry's text (item 10) already here (`item10_k4/results/align_7142_item10.tsv`, group 175)
   puts 1001 between 外 6153 and 部 4379 (外務部); item 8 has only 外部 there. His value is the one the collation gives.
-- 1853: `key.tsv` 蒞 (K3-S) against 何. The same collation has 作何預備 at group 232; item 8 has 蒞滬. His value is the one the collation gives.
+- 1853: `key.tsv` had 蒞 (K3-S) against 何; 何 is now held as provisional (K5-provisional, not counted): the one group it rests on is read 1853, 1553 and 1653 by three readers. The same collation has 作何預備 at group 232; item 8 has 蒞滬. His value is the one the collation gives.
 - 1735: `key.tsv` 允 (K1-B, already marked suspect above, twelve places in 7152 that do not fit) against 司. His value comes from code order only; it agrees with Luxia's chain 瑞藩司蔡道 (7219 5398 1735 5388 9404), which was not checked here.
 - 6110: 乞 (K1-B) against 希, and 7274: 沉 (K1-B) against 盼; both of his values rest on code order and the sense (7152 pos 660, 7146 pos 109), neither is fixed by a parallel text.
 - 0123: 減 (K1-B) against 减, the variant with 冫 (standard code 0409), which he keeps apart from 1299 = 減 (standard code 3253); a variant, not a conflict of sense.
-- The 205 values that rest on code order and sense depend on one idea: each Wu page pairs with its digit-reversed page (AB with BA) in the order of the standard telegraph code. It is a claim, not a result. It can be tested on 7142: predict from page order alone the codes that item 8 gives, write the scoring rule first, and run a shuffled-key control. Not done; until it is, those values are holes everywhere, as he counts them.
+- The 205 values that rest on code order and sense depend on one idea: each Wu page pairs with its digit-reversed page (AB with BA) in the order of the standard telegraph code. Tested on 20 Dec 2026 against the K3 codes of 7142 (see "Finish work"): the page prediction beats shuffled keys, the mirror pairing does not beat random pairings. Those values stay holes.
 - 7152 gap list (`wu_2190_7152_gaps.tsv`): the 43 open groups (with the readers' transcriptions and scan places) are the first to look at on the scan.
 
 ## Catalogue notes (proposals; the maintainers edit the catalogue)
@@ -237,6 +264,7 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
   and _followup). His catalogue entries and sweep notes record that 0582 reads 午 after the address and link the study below, that item 134 holds an explicit copy of Duanfang's telegram
   of the 18th (item 133, no. 267, the pair K1 comes from), that item 128 is a closely matching clear letter beside 7146,
   and that item 108 is printed in Sheng Xuanhuai's works.
+- Reader D (a key-blind AI helper, Claude Opus 5.5, 20 Dec 2026) read items 128 and 129 and eight disputed groups of 7142; 申報 of 2 Feb 1909 (Wikisource transcription) printed Duanfang's speech.
 - Wang Dong (王东), in 《新闻与传播研究》 2025 no. 3 (seen only as reposted on Sohu, https://m.sohu.com/a/1025340852_523187/,
   the link the catalogue gives), dates the 洪 book to 1902 and the 午 book to September 1906, both issued by the Foreign
   Ministry, and reports that a ring in 1906-08 worked out the 午 book by comparing cipher telegrams with texts printed in
@@ -247,15 +275,14 @@ no marker; 7149 (Wu Tingfang) is in five-figure groups. K1 decodes the 洪 teleg
 
 ## Remaining gaps
 
-- The unread groups of all five telegrams (data/fractions.json); codes not in the key are listed per telegram in readings/T<cat>_reading.tsv - blocker: open-codes; the key is partial, more cipher/clear pairs would extend it
-- Code 1735 (允?) and the pair 8170 1735 in 7152 - blocker: open-codes; K1 grade B entry that does not fit its contexts
-- 49 unsettled groups (7152: 36), listed with all readings in data/settled_<cat>.tsv - blocker: illegible; the scan is the only image reached
-- No. 267 pp. 31-35 against the clear copy, where the readings are poor, and the one-digit conflicts between K1 and K2 - blocker: illegible; a better image of these forms is needed (First Historical Archives of China)
-- Whether item 10 counts as the decipherment of 7142 for the read bar (165 of 247 groups face a settled character of the Ministry's text; `item10_k4/`, 11 Dec 2026) - blocker: workable; a maintainers' decision; the counts here are unchanged
-- K4 (41 values from the item-10 alignment, `item10_k4/freeze/K4.tsv`): the stamped held-out test passed by its rule, but all its hits come from 7 values K2 already held (inferred from the same telegrams); the other 34 values are untested, and 12 of the 41 give characters K1 codes otherwise - blocker: open-codes; not merged into key.tsv
-- Item 128 (part 06 pp. 10-11), the clear letter of the same day as 7146 from the same delegates, not collated with the 7146 decode - blocker: open-codes; one blind transcription since 11 Dec 2026 (`item10_k4/transcription/B_item128.txt`), no second reading, not collated
-- the six values of the contributor's key that differ from key.tsv (1001, 1735, 1853, 6110, 7274; 0123 is a variant), and the 43 open groups of 7152 (`yao_2026-12-14/`) - blocker: workable; 1001 and 1853 follow from the item 10 collation already here and could be taken after a maintainers' decision, the rest need the scan
-- the AB-BA page-pair law behind 205 values of the contributor's key, not tested against item 8 for 7142 - blocker: workable; write the scoring rule first, score with a shuffled-key control
+- 7142, 5 groups with no clear text: 5807 before 據 and the postscript 7386 5142 8104 3109 (the contributor reads 頃 and 篠? 馬非均加口旁 from code order and sense) - blocker: no-key-material; neither item 8 nor item 10 contains them, and code order cannot fix a value (tested 20 Dec 2026); a period decryption of the postscript or another 午 text with these codes
+- 7142, 2 groups whose faint digit the readers dispute (body 2, four readers; body 231, three readers: 1853/1553/1653, so 1853 何 is provisional) and 36 unsettled groups of the other telegrams after reader E's reading (11 of them with a reading that would decode; `data/settled_<cat>.tsv`, `finish_2026-12-20/settlement/SETTLEMENT_E.tsv`), including the rest of the contributor's 43 open groups of 7152 - blocker: needs-physical-access; the Commons scan of the edition is the only image found; the First Historical Archives' originals would settle them
+- 7142, 3 groups whose code differs from a K1 grade-A code read on no. 267 (嚴 1789/1781, 似 1847/1807, 鈞 5430/4630), and the one-digit conflicts between K1 and K2 - blocker: needs-physical-access; a better image of no. 267 pp. 29-35 (First Historical Archives of China); no other digitised copy found (Commons, Internet Archive, Wikisource searched 20 Dec 2026)
+- 7142, 5 groups that are slips or mis-decodings of the time (body 27, 134, 144, 237, 214) - blocker: no-key-material; the written code is itself the encoder's slip (27, 134, 144, 237) or differs from the Ministry's decryption (214), so no source can make these read groups under the repository's rule
+- 7151, 7146, 7147, 7152: 41-56% of groups have no K1 or K5 value (listed by `finish_2026-12-20/scripts/count.py`) - blocker: needs-physical-access; the Ministry's decryptions of these four telegrams are not in the volume (7146's docket: 缺譯件). They may survive in the Foreign Ministry archive (First Historical Archives of China) or in the Waiwubu files of the Academia Sinica Institute of Modern History Archives, whose online catalogue does not admit automated access; a person searching either for the Shanghai commission of 1909 would settle whether they exist. Items 128 and 129 and Duanfang's speech of 1 Feb 1909 were collated and are not parallel texts
+- code 1735 (允? in K1; the contributor's 司, in 公司 ten times in 7152), 6110 and 7274 - blocker: no-key-material; code order and sense only, and code order cannot fix a value
+- the 34 K4 values not tested on 11 Dec: tested on 20 Dec 2026 against new clear texts, undecided (13 pairs); 10 of the 41 K4 values were alignment errors (5 one-place slips, 5 placed across the passage item 10 leaves out) and are superseded by K5 - blocker: no-key-material; more 午 text with these codes
+- item 129: two blind readings agree on 767 of 848 characters, 81 open - blocker: illegible; running hand on the only image; it is a paraphrase, not a parallel text, and no value rests on it
 
 ## 7142 collated with item 10; K4 tested (11 Dec 2026, Andrew Beling)
 
@@ -277,11 +304,11 @@ GMT) before the held-out test ran. The order of the steps after each stamp rests
 ## Escalation
 
 - [x] siblings: the volume index (vol. 1 part 02 pp. 20-39) checked for other 午 telegrams with clear copies (none in vol. 7 besides no. 267 and 7142); neighbouring items of each telegram opened; the 洪 telegrams separated
-- [x] clear-pages: items 8, 10 and 134 found and used; item 128 named above as not collated
+- [x] clear-pages: items 8, 10 and 134 found and used; items 128 and 129 read and collated on 20 Dec 2026 (not parallel texts)
 - [x] known-keys: public standard code (Unihan kTaiwanTelegraph, kMainlandTelegraph) and simple shifts fail (also in the catalogue sweep); K1 decodes the 洪 telegrams at chance level
-- [x] print: searched for modern editions and studies of the code books and the telegrams (see Prior readers); Sheng Xuanhuai's works print item 108 (catalogue 7150, a 洪 telegram); none of the 午 telegrams was found in print
+- [x] print: searched for modern editions and studies of the code books and the telegrams (see Prior readers); Sheng Xuanhuai's works print item 108 (catalogue 7150, a 洪 telegram); none of the 午 telegrams was found in print; 20 Dec 2026: 申報 of 2 Feb and 30 June 1909 (Wikisource) print Duanfang's speech and the Revenue Ministry's memorial on his monopoly plan, paraphrases only
 - [x] key-rebuild: K3 from the 7142/item 8 pair, K2 from repeated contexts, kept as separate layers
-- [x] retry: every telegram decoded again with K1+K3+K2 (readings/)
+- [x] retry: every telegram decoded again with K1+K3+K2 (readings/); 20 Dec 2026: 7142 collated by hand with items 10 and 8 (K5, tested), K4 audited, the AB-BA law and the book's structure tested with plants and nulls, items 128 and 129 and Duanfang's printed speech collated with 7146, 7147 and 7152, eight disputed 7142 groups read by a third key-blind reader
 
 ## Transcription doubts
 

@@ -1,0 +1,93 @@
+# Reader D: blind transcription of items 128 and 129
+
+- Reader: Claude Opus 5.5 (claude-opus-5-5), working as blind reader "D". Date: 20 Dec 2026.
+- I worked only from the eight page images in `images/`. I opened no other project file, did no web search and made no web requests. I decoded nothing.
+- Method: I located the columns with a dark-pixel profile, then read crops at full resolution. For item 128 I used three-column strips (about 400 x 1190 px at 1.0x). For item 129 I used two-column strips of ten grid cells at 1.5x (about 500 x 1230 px), single columns at 2.2x, and single cells at 2x to 4x. I also compared the same letter-form across pages side by side (`D_work/cmp*.jpg`). Crops are in `D_work/`.
+- Doubtful forms were settled by comparing shapes across pages, not by what the sentence needs. Some examples:
+  - 無 (𠂉 + 二 + ム), 每 and 照 are three distinct forms.
+  - 確 (ア + 隺) and 難 (ヲ + 隹) are distinct.
+  - 辦 is written 办; it also appears in 議辦 on p014 and 辦法 on p014.
+  - The 期/滿 forms in p012 c04/c05 match the forms in 十年期滿 on p017.
+- Format: `[a/b]` gives my alternatives, most likely first. `[?]` means unreadable. `{x}` gives the hand's variant form, noted once where first seen; common running-hand simplifications (实, 数, 报, 会 and so on) are not braced every time. On the item 129 forms, ○ is a circle mark written in its own cell (p014 c03 #4), and ＿ is an empty cell (p017 c05 #9).
+- Item 128 layout:
+  - `p010 c01a` holds the four recipients' style names, written small in two-character pairs above and to the left of c01.
+  - `p011 c15` holds the four signatures, written small in four sub-columns. I separate them with spaces.
+  - In 劉[制]玉麟 the 制 is a tiny character set beside the name.
+  - `p011 c11` 代回{囬}: the inner part is 目-like, not a cross, so I read 囬 (a variant of 回) and not 田.
+- Item 129 date fields: only p017 has handwriting in the printed 宣統_年_月_日_刻 fields: 元, 正 and 二十一. On the other forms these fields are blank. Every form column has 20 cells, and every column is complete except the last (p017 c05: nine characters, one empty cell, then 馬).
+- Counts:
+  - Item 128: 593 characters, of which 2 are doubtful. 囬 is listed as a variant, not as a doubt.
+  - Item 129: 853 characters including the five handwritten date characters and not counting ○; 69 are doubtful, one of them unreadable.
+
+## Doubtful characters (page, column from right, cell position from top)
+- p010 c01a #5 [柁/杞]
+- p011 c15 #5 [制/?]
+- p012 c02 #9 [悉/東]
+- p012 c02 #10 [宜/宮]
+- p012 c02 #11 [觀/現]
+- p012 c02 #15 [旨/?]
+- p012 c03 #1 [請/議]
+- p012 c03 #4 [了/各]
+- p012 c03 #6 [然/?]
+- p012 c03 #9 [研/?]
+- p012 c03 #12 [法/在]
+- p012 c03 #13 [此/比]
+- p012 c03 #14 [信/後]
+- p012 c03 #19 [已/之]
+- p012 c05 #8 [靡/虛]
+- p012 c05 #9 [盡/畫]
+- p012 c06 #2 [為/多]
+- p012 c07 #8 [宜/宮]
+- p012 c07 #9 [嘗/當]
+- p012 c08 #4 [則/對]
+- p012 c08 #9 [課/調]
+- p013 c02 #9 [擬/撥]
+- p013 c02 #19 [祇/核]
+- p013 c03 #18 [未/亦]
+- p013 c04 #2 [地/?]
+- p013 c04 #10 [從/?]
+- p013 c04 #12 [推/殖]
+- p013 c05 #12 [交/及]
+- p013 c05 #14 [問/向]
+- p013 c05 #15 [題/數]
+- p013 c06 #9 [香/系]
+- p013 c06 #11 [菲/航]
+- p013 c06 #13 [濱/演]
+- p013 c07 #19 [謂/議]
+- p014 c04 #8 [在/至]
+- p014 c04 #13 [辯/辭]
+- p014 c05 #14 [多/每]
+- p014 c06 #13 [截/載]
+- p014 c07 #18 [言/?]
+- p014 c07 #19 [出/去]
+- p015 c01 #12 [包/?]
+- p015 c02 #12 [條/?]
+- p015 c02 #13 [害/憲]
+- p015 c03 #1 [若/為]
+- p015 c03 #16 [官/良]
+- p015 c03 #18 [認/課]
+- p015 c05 #1 [涉/陟]
+- p015 c06 #6 [稅/我]
+- p015 c07 #6 [載/截]
+- p015 c07 #7 [在/並]
+- p015 c07 #8 [非/此]
+- p016 c01 #10 [照/無]
+- p016 c01 #14 [貨/?]
+- p016 c01 #17 [辦/必]
+- p016 c01 #19 [略/路]
+- p016 c02 #7 [違/速]
+- p016 c02 #8 [即/市]
+- p016 c02 #9 [倍/信]
+- p016 c02 #20 [籌/?]
+- p016 c03 #5 [其/文]
+- p016 c03 #12 [?]
+- p016 c03 #15 [施/換]
+- p016 c03 #16 [應/庶]
+- p016 c04 #16 [本/年]
+- p016 c06 #16 [照/無]
+- p016 c06 #17 [至/玉]
+- p016 c06 #20 [間/關]
+- p017 c01 #19 [此/?]
+- p017 c04 #7 [終/極]
+- p017 c05 #1 [裁/截]
+- p017 c05 #4 [行/乃]
