@@ -26,7 +26,8 @@ second-hand dealers of Genoa for the same kind of night raid. VMMDLXXVII (2 Nov 
 catalogue; added at the reviewer's request) tells Brusco to pass two notes, one to **Zugni** and one to **Bonet[...]**, the
 first by way of **Manini**: the same men as "Man[ini] — Z[ugni]" in 11060, two days before.
 
-Added 22 Dec 2026, none in the catalogue:
+Added 22 Dec 2026, none in the catalogue; all three passages were already listed, unread, in Malcolm McBratney's census
+(research/mazzini_epistolario_census_2026-12, rows 78:226, 80:255, 87:163):
 
 - VMMDCCXCIX (10 May 1865, vol. LXXX pp. 235-236), to Brusco: a workman in the arms factory of Val Trompia, the number and
   calibre of the carbines, ammunition, a surprise "at a given moment", and heads of the National Guard along the
