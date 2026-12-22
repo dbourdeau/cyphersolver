@@ -1,6 +1,6 @@
 # H. Holbeck to Rowland Browne, 10 March 1550/51 (Hatfield House, Cecil Papers CP 150/143)
 
-## Update, 22 December 2026: decoded, not read (second test failed twice)
+## Update, 22 December 2026: decoded, not read; two new tests failed (0.7465 and 0.839, bar 0.85)
 
 **M = 0.7465 and L = 0.839, both under the bar of 0.85.** The text is not read. A continuous rendering is given in
 [reading.md](reading.md), marked as unvalidated. Outcome class stays "not read", key "partial"; no reading review.
