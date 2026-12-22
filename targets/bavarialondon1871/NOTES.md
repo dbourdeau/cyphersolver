@@ -44,7 +44,12 @@ Hypotheses, none established: 2640 Munich; 3005 *jour*; 3534 *rentrée* or *entr
 
 ## Prior work
 
-Searched on 22 December 2026: this repository (catalogue, leads, targets at 69c4edb7; open pull requests #3053, #3078, #3090), the hcportal register (2184 records) and one web search. Nothing found on this telegram. **DECODE was not consulted.** Not opened: Kobell, the papers of the Cabinet of Ludwig II, the Crown Prince's diary for 1871, Böhm. No claim of novelty is made.
+Searched on 22 December 2026: this repository (catalogue, leads, targets at 69c4edb7; open pull requests #3053, #3078, #3090), the hcportal register (2184 records) and one web search. Nothing found on this telegram. DECODE was not consulted in that first pass; it was searched afterwards:
+
+- 2026-12-22, DECODE (public record list, no login): Hompesch, Eisenhart, "Gesandtschaft London" and "Bayerisches Hauptstaatsarchiv" give no record; the records listed for BayHStA (141) go no later than 1625 and those for Bavaria (154) no later than 1839; 1871 matches one Venetian record of 1555. Only list rows were read. No record of this telegram or volume seen.
+- 2026-12-22, Cryptiana (S. Tomokiyo): the article index (crypto.htm), the page on codes of the time of Napoleon III and web searches: nothing on this telegram or on a Bavarian London code. The other pages were not opened.
+
+ Not opened: Kobell, the papers of the Cabinet of Ludwig II, the Crown Prince's diary for 1871, Böhm. No claim of novelty is made.
 
 ## Remaining gaps
 
