@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "target": "nucheze1662",
+  "title": "Commandeur François de Nuchèze to Jean-Baptiste Colbert, 1662: the island of Alboran, and a memoir sent to the Grand Master of Malta (BnF Mélanges de Colbert 108, ff. 222r-223r; 109, ff. 556r-557r)",
+  "documents": [
+    {
+      "id": "alboran",
+      "shelfmark": "BnF, Mélanges de Colbert 108, ff. 222r-223r (Gallica ark:/12148/btv1b10035507b, f228 right, f229)",
+      "date": "April 1662",
+      "year": 1662,
+      "country": "France",
+      "route": "Majorca -> Paris",
+      "language": "French",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "places": {
+        "from": "Majorca",
+        "to": "Paris"
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the leaves or on images f218-f234. S. Tomokiyo (Cryptiana) prints the title only."
+      },
+      "length": {
+        "tokens": 707,
+        "distinct": 21,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Gallica scans through openapi.bnf.fr, zoomed crops of 2,100-2,550 px of the page at 1,500 px (Anthropic Claude, 21 Dec 2026)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "Frozen before comparison with a separate transcription by Google Gemini (690 of 709 places agree); every difference looked at again on the scan."
+      },
+      "read": "read"
+    },
+    {
+      "id": "malta",
+      "shelfmark": "BnF, Mélanges de Colbert 109, ff. 556r-557r (Gallica ark:/12148/btv1b10035493w, f245 right, f246)",
+      "date": "1662 (undated; bound among letters of June)",
+      "year": 1662,
+      "country": "France",
+      "route": "Nuchèze -> Paris",
+      "language": "French",
+      "pages": 3,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment on the leaves or on images f243-f254. S. Tomokiyo (Cryptiana) describes the piece without a reading."
+      },
+      "length": {
+        "tokens": 460,
+        "distinct": 21,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "Gallica scans through openapi.bnf.fr, zoomed crops of 2,100-2,550 px of the page at 1,500 px (Anthropic Claude, 21 Dec 2026)",
+        "corrections": 0,
+        "image_quality": "good",
+        "notes": "One reading from zoomed crops; doubtful numbers seen again on larger crops."
+      },
+      "read": "read"
+    }
+  ],
+  "system": {
+    "types": [
+      "monoalphabetic"
+    ],
+    "summary": "One number of one or two figures for each letter (22 letters, 1-44), nulls 59-63, and code names written in clear.",
+    "symbol_kind": "digits",
+    "digit_groups": {
+      "width": "1-2",
+      "separation": "dots"
+    },
+    "distinct_symbols": 23,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": true
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "doubled_letters": "written twice",
+    "sibling_key": "Same key as the letter of 23 April 1662 (Mélanges de Colbert 108, ff. 218r-221r) and the description of the Zafarin islands (109, ff. 559r-561r), both with the clerk's letters under the lines.",
+    "notes": "Code names in clear are listed in codenames.tsv; four of them, for places in Barbary, are not identified."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "partial",
+      "where": "S. Tomokiyo, Cryptiana (louisxiv0.htm), publishes the key rebuilt from Mélanges de Colbert 108 f. 218, says f. 222 reads with it and prints its title; no full reading of either text",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "published key",
+      "sibling key"
+    ],
+    "attack": "published key",
+    "human_role": "William L. L. Williams V directed the work.",
+    "tools": [
+      "BnF Gallica IIIF v3",
+      "replay.py",
+      "control.py"
+    ],
+    "models": [
+      "gemini",
+      "claude-opus-5.6"
+    ],
+    "sessions": 1,
+    "first_date": "2026-12-20",
+    "last_date": "2026-12-21"
+  },
+  "solution": [
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "Google Gemini transcribed and deciphered ff. 222r-223r of Mélanges de Colbert 108 and collected the key values.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Claude read ff. 222r-223r again from zoomed crops without opening Gemini's transcription, froze the result (707 numbers) and compared: 690 of 709 places agree; the 19 others were settled on the scan.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "access",
+      "what": "Found the second memoir (Mélanges de Colbert 109, ff. 556r-557r, named by Tomokiyo) and transcribed it (460 numbers).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "key from source",
+      "what": "Read all 22 letter values and the nulls from the clerk's decipherment of the Zafarin islands description (109, ff. 559r-561r), including 31 = z and 32 = y; code names for ships, galleys, Malta, Majorca, the King, Beaufort and Nuchèze from the same pages and from 108, ff. 216r-221r.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "control",
+      "what": "docs/_replay.py: 205 of 209 words exact, 4 marked, 0 unmarked. control.py: 95.96% of letters covered by French words against 23.3% on average for 1,000 shuffled keys (z = 9.33).",
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "method": "read with known key",
+    "class": "read",
+    "key": "recovered",
+    "first_break": false,
+    "method_basis": "S. Tomokiyo's Cryptiana key, rebuilt from the glossed letter of 23 April 1662 and published with both texts named. The values used here were read again from the clerk's decipherment of a sister piece in Mélanges de Colbert 109 (ff. 559r-561r) and applied to new transcriptions.",
+    "contribution": [
+      "transcription"
+    ],
+    "key_evidence": "Every value stands under its number in the clerk's own decipherment of another piece in the same hand and key (Mélanges de Colbert 109, ff. 559r-561r); none rests on the two memoirs. With it 1,160 of 1,163 numbers give the reading as they stand.",
+    "fraction_read": 0.981,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "docs/_replay.py nucheze1662: 205 of 209 words of the cipher passages exactly as the key gives them, 4 marked, 0 unmarked.",
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "credits": [
+      {
+        "who": "williamsv",
+        "role": "solution",
+        "note": "transcription, key values read from the clerk's decipherments, reading and translation, with Google Gemini and Anthropic Claude",
+        "date": "2026-12-21"
+      },
+      {
+        "who": "tomokiyo",
+        "role": "key or decipherment used",
+        "note": "Cryptiana, Colbert-Nucheze cipher (1662): key, and both texts named",
+        "source": "https://cryptiana.web.fc2.com/code/louisxiv0.htm"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "clerk's letters under the lines of Mélanges de Colbert 109, ff. 559r-561r, and 108, ff. 218r-221r",
+        "date": "1662"
+      }
+    ],
+    "human_check": {
+      "date": "2026-12-21",
+      "by": "williamsv",
+      "passage": "222r.12 first number, 222r.14 fourth, 556r.31 third, 557r.12 second",
+      "result": "corrected",
+      "note": "Answered by eye, blind: whole line with a red arrow, a close-up, and an example of each candidate from the same hand, A/B shuffled, no words named. 14, 37 and 1 (written over an 8) confirmed. 222r.12 left open, with a note that it looks like 26; it was put back from 36 to 26 and the word is marked."
+    },
+    "key_file": "key.tsv",
+    "gaps": [
+      {
+        "item": "Four place names in jargon: la ioüe, la teste, l'ongle, l'allemaigne",
+        "blocker": "workable",
+        "detail": "Enemy places in Barbary, written in clear under code names. Other letters of Nuchèze and Beaufort in Mélanges de Colbert 105-113 may give them."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "alboran",
+        "label": "Text 1: the island of Alboran",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "## Text 1",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "fr",
+        "cipher_markup": "**",
+        "cipher_words": 138,
+        "holes": 3,
+        "read_share": 0.978,
+        "summary": "Nuchèze describes the island of Alboran for Colbert: size, cliffs, a cove for longboats, seals and sea birds, no water or grass, the anchorage and the depths round it. He adds that a good place of arms could be made at the Zafarin islands, though wood and stone there are unfit for building."
+      },
+      {
+        "doc": "malta",
+        "label": "Text 2: memoir sent to the Grand Master of Malta, with his answer",
+        "transcription": "transcription.txt",
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "reading_section": "## Text 2",
+        "translation": "translation.md",
+        "state": "read",
+        "language": "fr",
+        "cipher_markup": "**",
+        "cipher_words": 71,
+        "holes": 1,
+        "read_share": 0.986,
+        "summary": "Questions to the Grand Master of Malta about joint attacks on the ports of Barbary: young men who could pass for Moors, a pilot, spies, how many men to take a port called the Nail. The answer offers Malta's galleys for the next year, finds Mahdia and Hammamet worth nothing, and thinks only the Nail worth a landing by night."
+      }
+    ]
+  }
+}
