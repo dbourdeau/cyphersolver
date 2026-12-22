@@ -58,7 +58,7 @@ The page does not name this file, and its METS states no licence. For papers of 
 
 **Not opened, so nothing is claimed about them:** M. Junkelmann's life of Gravenreuth (2022), E. Weis, *Montgelas* II (2005), T. Bitterauf, *Geschichte des Rheinbundes* (1905). They may quote these despatches from the clear texts.
 
-A Bavarian cipher table used by Gravenreuth in 1805 (Schloßarchiv Affing) is reproduced on the site of the exhibition Bayern-Frankreich, exhibit 57 B, http://www.france-bayern.info/Untermenue/Themen/Austellung4/Exponat57b.html, and noted by Cryptiana, "Some German Ciphers". It is described as four-figure numbers with French syllables and words. **It was not opened for this work and has not been compared with the key.** It may be the same code.
+A Bavarian cipher table used by Gravenreuth from 1805 to 1807 (Schloßarchiv Affing) is reproduced on the site of the exhibition Bayern-Frankreich, exhibit 57 B, "Tableau de chiffre bavarois" (© 2006 Société Montgelas pour la promotion de la coopération franco-bavaroise, Munich/Paris, ISBN 3-939395-01-3; the notice names no author), http://www.france-bayern.info/Untermenue/Themen/Austellung4/Exponat57b.html, and noted by Cryptiana, "Some German Ciphers". It is of the same kind: four-figure numbers in no order against French syllables, words and phrases. **As far as the photograph can be read, it is a different code.** The photograph is 368 × 455 pixels and a case covers much of the table, so single figures are often doubtful. 71 entries were read; 32 have a value also in `key.tsv`, and none of the 32 agrees, not even in three figures of four (*aller* read 2730, here 1006; *aux* read 1086 and 1816, here 1955 and 3113). The reader had seen the first lines of the key, and the reading has no second reader. Readings and count: `verification/table1805/`. The key was not changed.
 
 ## The system
 
@@ -133,6 +133,6 @@ No 5: accept the Russian good offices through Razumovsky, avoid the immediate no
 
 ## Remaining gaps
 
-- Comparison with the 1805 table: not done.
+- The 1805 table: compared from a small photograph only; a sharp image of it would settle the doubtful figures.
 - 680 grade B values, many cut at the wrong letter: to be confirmed on further text.
 - Other files of the same legation (Gesandtschaft Wien 778 and after) and the 1805 file of catalogue 2007 may hold despatches in this code without a clear text: not seen. The extended key is ready for them.
