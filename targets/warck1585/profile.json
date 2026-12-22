@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "target": "warck1585",
+ "title": "Letters smuggled out of Antwerp during the siege, 1585 (Zeeuws Archief 72, inv. 9): key from the glosses of the time, two letters without a gloss decoded in part",
+ "documents": [
+  {
+   "id": "leaf06",
+   "read": "not read",
+   "shelfmark": "Zeeuws Archief, Middelburg, 72 (J. van den Warck), inv. 9, leaf 6",
+   "date": "13 June 1585",
+   "year": 1585,
+   "country": "Netherlands",
+   "route": "City of Antwerp -> one correspondent",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on the leaf and no clear copy found; the full text of the 1986 edition was not searched."
+   },
+   "length": {
+    "tokens": 109,
+    "distinct": 81,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/leaf06.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Zeeuws Archief scans, 5044 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readers (agents of the same model), the second blind to the first."
+   }
+  },
+  {
+   "id": "leaf08",
+   "read": "not read",
+   "shelfmark": "Zeeuws Archief, Middelburg, 72 (J. van den Warck), inv. 9, leaf 8",
+   "date": "4 July 1585",
+   "year": 1585,
+   "country": "Netherlands",
+   "route": "Deputies of the States of Brabant, Antwerp -> \"uwe Ex.tie ende E.\"",
+   "language": "Dutch",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No gloss on the leaf and no clear copy found; the full text of the 1986 edition was not searched."
+   },
+   "length": {
+    "tokens": 320,
+    "distinct": 133,
+    "unit": "mixed",
+    "measured": true,
+    "file": "transcription/leaf08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Zeeuws Archief scans, 5044 pixels wide; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readers (agents of the same model), the second blind to the first."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Two-letter groups for letters, numbers with a looped tail, circumflex or bar for syllables, plain numbers from about 200 for words in alphabetical order, from 488 for numerals.",
+  "symbol_kind": "digits and letters",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "dots"
+  },
+  "distinct_symbols": 382,
+  "diacritics": {
+   "used": true,
+   "note": "circumflex, bar and looped tail make separate signs"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "syllables",
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "distinct_symbols counts the signs in key.tsv: 367 from glosses, 15 from the context."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found for leaves 6 and 8. Other letters of the pack have glosses of the time; leaf 3 is in print (Jongbloet-van Houtte, RGP GS 196, 1986, XLVI). Repository, HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing on these two letters. DECODE not searched live.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout chose the lead list and asked for a second blind reading. No person has checked the text against the images.",
+  "tools": [
+   "verification/frozen/measure.py",
+   "verification/frozen/measure2.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Table from the glosses of the time on leaves 10-13 and 15 of the same pack.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Table of leaves 10, 12, 13 on leaf 15, bar 0.85 set before: 0.768, best of 200 permuted keys 0.315. Failed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Second test, added after the first failed: table with leaves 11 and 15 added, on leaf 3 against the printed text, same bar: 0.715, best control 0.306. Failed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Leaves 6 and 8 transcribed by two agents, the second blind to the first: 100 of about 109 and 301 of about 320 groups alike.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Leaf 6: 38 of 50 cipher words sure; leaf 8: 90 of 121. Decoded, not read.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Repository, HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing on these two letters. DECODE not searched live. Printed edition of 1986: list for May-July 1585 read, full text not searched.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the glosses of the time on other letters of the same pack, then applied to two letters without a gloss.",
+  "first_break": false,
+  "key_evidence": "Both frozen tests failed the bar of 0.85 (0.768 and 0.715; best controls 0.315 and 0.306).",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1585",
+    "note": "glosses on leaves 10-13 and 15; the key was taken from them"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "leaves 6 and 8 transcribed and decoded in part, key set out; by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "311, 300, 171, 491, 137, 384, 485, 341",
+    "blocker": "no-key-material",
+    "detail": "not in the glosses transcribed so far"
+   },
+   {
+    "item": "leaves 2 and 5 (glossed) not transcribed",
+    "blocker": "not-attempted",
+    "detail": "would give new values and a fresh test"
+   },
+   {
+    "item": "full text of the 1986 edition",
+    "blocker": "not-attempted"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "leaf06",
+    "label": "Leaf 6, city of Antwerp, 13(?) June 1585",
+    "transcription": "transcription/leaf06.txt",
+    "decryption": "decryption/leaf06.txt",
+    "reading": "reading/leaf06.md",
+    "translation": "reading/leaf06_en.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "summary": "The city, in utmost need, begs its correspondent to work for its relief.",
+    "note": "50 cipher words: 38 sure, 9 probable, 3 not read. The day is doubtful."
+   },
+   {
+    "doc": "leaf08",
+    "label": "Leaf 8, deputies of the States of Brabant, 4 July 1585",
+    "transcription": "transcription/leaf08.txt",
+    "decryption": "decryption/leaf08.txt",
+    "reading": "reading/leaf08.md",
+    "translation": "reading/leaf08_en.md",
+    "language": "nl",
+    "state": "decoded, not read",
+    "summary": "Corn is short; without quick help the city will be forced to treat; the deputies ask for a general agreement.",
+    "note": "121 cipher words: 90 sure, 26 probable, 5 not read."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
