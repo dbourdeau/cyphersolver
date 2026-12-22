@@ -18,7 +18,7 @@ Completed on the same day, in a read-only pass without download or account: DECO
 
 ## The transcription
 
-Two Claude agent readers (A and B), in separate sessions, read the full-resolution images of the Riksarkivet and wrote each their own file. Neither saw the other's file, the other's notes, any key, or any prior analysis (stated in B's notes; A's notes state no outside file consulted). The files are given as written, in `transcription_*.txt`, with the groups of numbers, the gloss above each, whether an arc is drawn under the group, and the reader's own note (French, verbatim). The readers' passes: A made two passes on the letter of 21 Oct, a second pass mostly on images 123 and 126 for 30 Oct and no systematic second pass for 18 Nov; B made one pass with checks for 30 Oct and two passes for 18 Nov. No person has checked either transcription against the images.
+Two Claude agent readers (A and B), in separate sessions, read the full-resolution images of the Riksarkivet and wrote each their own file. Neither saw the other's file, the other's notes, any key, or any prior analysis (stated in B's notes; A's notes state no outside file consulted). The files are given as written, in `transcription_*.txt`, with the groups of numbers, the gloss above each, whether an arc is drawn under the group, and the reader's own note (French, verbatim). The readers' passes: A made two passes on the letter of 21 Oct, a second pass mostly on images 123 and 126 for 30 Oct and no systematic second pass for 18 Nov; B made one pass with checks for 30 Oct and two passes for 18 Nov. One person has checked 27 positions against image crops, 7 of them controls where the two readers agree; nothing else in the transcriptions has been checked by a person. The 20 other positions are numbers on which A and B differ (`human_check_211.tsv`, rule in `human_check_211_rule.md`); the transcription files are left as the readers wrote them.
 
 Group boundaries differ between A and B in places (A has 162 groups against B's 144 on 21 Oct, for example); the numbers themselves are compared as streams.
 
@@ -35,7 +35,7 @@ The triage at low resolution warned that 1/7, 3/5/8, 4/9 and 0/6 are easily conf
 
 ## Transcription doubts
 
-All doubtful signs are in `disagreements.tsv` (61 rows: 53 positions in 51 rows for the first three letters, then 10 rows for 2 Dec of which one is a string written identically by both readers but doubtful in both, 3{5|8}{3|0}). None has been settled against a third reading or by a person. Entries still open: every row with `?` or `{a|b}`, for example 1?8 on image 109 (four occurrences, centre digit 0, 3 or 9), 25'81 on image 130 (a mark between 5 and 8), 2998 against 299{8|5} on image 131, 308 against 308? on image 129, 2{9|4}98 against 2998 on image 135. These stay marked and none was used to drive a conclusion; the learned table was built from groups as each reader wrote them, so a misreading is a source of noise, not a hidden input.
+All doubtful signs are in `disagreements.tsv` (61 rows: 53 positions in 51 rows for the first three letters, then 10 rows for 2 Dec of which one is a string written identically by both readers but doubtful in both, 3{5|8}{3|0}). On 22 Dec 2026 one person re-read 20 of them (30 Oct and 18 Nov): 18 now have a probable number and 2 remain doubtful (`human_check_211.tsv`). The others have not been settled against a third reading or by a person, and `disagreements.tsv` is left as it was. Entries still open: every row with `?` or `{a|b}`, for example 1?8 on image 109 (four occurrences, centre digit 0, 3 or 9), 25'81 on image 130 (a mark between 5 and 8), 2998 against 299{8|5} on image 131, 308 against 308? on image 129, 2{9|4}98 against 2998 on image 135. These stay marked and none was used to drive a conclusion; the learned table was built from groups as each reader wrote them, so a misreading is a source of noise, not a hidden input.
 
 ## The table, version 1 (`key_v1_used_for_D.tsv`)
 
@@ -133,12 +133,12 @@ Deviations and sensitivity, reported without changing the verdict:
 - Single numbers over a whole word are almost never predicted (1 of 10 known in the measurement); 1009, 1283 and 1777 are not in the table. The table covers 0.63 of the numbers of the letter of 18 Nov and only a part of the four-digit numbers.
 - The table was learned from 337 groups, half of them repeated by the second reader; counts per number are small.
 - Group boundaries differ between the readers.
-- The two readers are AI agents; no person has checked the transcriptions against the images.
+- The two readers are AI agents. One person has checked 27 positions against image crops, 7 of them controls where the two readers agree; nothing else in the transcriptions has been checked by a person.
 - The measurements do not show that the numbers encode Swedish letters in a regular scheme; they show that values learned on two or three letters predict the glosses of the next letter better than shuffled values do.
 
 ## Remaining gaps
 
-- The 63 differing positions and the one doubtful string (61 rows of `disagreements.tsv`) are still to be re-read at full resolution; a person has not checked either transcription - blocker: workable. The 10 rows of 2 Dec in particular await a third reading.
+- The 63 differing positions and the one doubtful string (61 rows of `disagreements.tsv`) are still to be settled at full resolution (20 of them were re-read by a person on 22 Dec, 18 with a probable number, not applied to the files); nothing else has been checked by a person - blocker: workable. The 10 rows of 2 Dec in particular await a third reading.
 - A further held-out measurement: no untouched piece with glosses is left in images 108-136. It needs a new, longer piece read blind and measured with table version 2 frozen as it is - blocker: not-attempted.
 - Numbers outside the table (about a third of those in the letter of 18 Nov) and most four-digit numbers - blocker: no-key-material.
 - No clear text of any of the four letters is known. Images 108-136 hold clear text between the cipher groups of each letter (not transcribed here, and not matched to the numbers); an earlier triage at low resolution listed the letter of 2 Dec as clear, but it carries cipher at the foot of image 135 - blocker: no-key-material.

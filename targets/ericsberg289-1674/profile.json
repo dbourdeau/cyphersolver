@@ -72,7 +72,7 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF images of A0040370 (not reproduced); two readers (A, B), separate sessions, files kept apart",
     "image_quality": "fair",
-    "notes": "Two blind readers; agreement on the number strings 387/397 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. No person has checked the transcription."
+    "notes": "Two blind readers; agreement on the number strings 387/397 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. One person checked 11 positions of this letter against image crops (8 where the readers differ, 3 controls; human_check_211.tsv); nothing else in it has been checked by a person."
    }
   },
   {
@@ -108,7 +108,7 @@
     "by": "llm from images",
     "source": "Riksarkivet IIIF images of A0040370 (not reproduced); two readers (A, B), separate sessions, files kept apart",
     "image_quality": "fair",
-    "notes": "Two blind readers; agreement on the number strings 738/757 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. No person has checked the transcription."
+    "notes": "Two blind readers; agreement on the number strings 738/757 (97.5%); differences in disagreements.tsv. 'distinct' counts clean digit strings of reader A. Glosses are transcribed with more doubt than the numbers. One person checked 16 positions of this letter against image crops (12 where the readers differ, 4 controls; human_check_211.tsv); nothing else in it has been checked by a person."
    }
   },
   {
@@ -190,7 +190,7 @@
    "known plaintext"
   ],
   "attack": "archive decipherment",
-  "human_role": "Brice Dudout set the protocol (blind double reading, pre-registered one-shot measurements on held-out letters, criteria fixed before each run) and decided what to publish. Claude agents read the images in separate sessions, learned the tables, ran the measurements and wrote them up. No person has checked the transcriptions against the images.",
+  "human_role": "Brice Dudout set the protocol (blind double reading, pre-registered one-shot measurements on held-out letters, criteria fixed before each run) and decided what to publish. Claude agents read the images in separate sessions, learned the tables, ran the measurements and wrote them up. One person has checked 27 positions against image crops, 7 of them controls where the two readers agree; nothing else in the transcriptions has been checked by a person.",
   "tools": [
    "Python (EM alignment, measurement scripts in measurement_D/ and measurement_E/)",
    "sips (enlargements, not kept)"

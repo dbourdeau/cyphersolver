@@ -19,6 +19,7 @@ The cipher is a run of dot-separated numbers (11 to 3525, two to four digits) mi
 |---|---|
 | `transcription_1674-10-21.txt`, `transcription_1674-10-30.txt`, `transcription_1674-11-18.txt`, `transcription_1674-12-02.txt` | The numbers and glosses of each letter as written by two readers (A and B), side by side and not merged. The clear text between the groups is not transcribed. |
 | `disagreements.tsv` | Every position where A and B differ (61 rows: 21 + 11 + 19 + 10 rows; 63 differing positions, 23 + 11 + 19 + 10, plus one string written identically but doubtful by both readers on 2 Dec). |
+| `human_check_211.tsv`, `human_check_211_rule.md` | A person's re-reading of 20 positions where A and B differ (letters of 30 October and 18 November): readings, status (18 probable, 2 doubtful) and the tie-break rule, written after the answers were known. Not applied to any other file. One person has checked 27 positions against image crops, 7 of them controls where the two readers agree; nothing else in the transcriptions has been checked by a person. |
 | `key.tsv` | **Partial table (version 2), validated against contemporaneous glosses only**: 151 numbers with a learned value (learned on the letters of 21 Oct, 30 Oct and 18 Nov). Not a key to the letters. |
 | `key_v1_used_for_D.tsv` | Version 1 of the table (123 numbers, learned on 21 and 30 Oct), as used for the measurement of 18 Nov. |
 | `measurement_D/` | The pre-registered one-shot measurement on the letter of 18 November (protocol, hashes, scripts, frozen inputs, raw output). In French, as run. |
