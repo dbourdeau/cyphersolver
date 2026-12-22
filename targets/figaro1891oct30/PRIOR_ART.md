@@ -1,6 +1,6 @@
-# Prior Art Search — `figaro1891oct30` (Catalogue #7209)
+# Prior Art — `figaro1891oct30` (Catalogue #7209)
 
-- Checked `dbourdeau/cyphersolver` (`targets/` and open/closed PRs): no existing target or solution for `#7209`.
-- Checked `Dani-Navarr0/Ciphers` and `aureleindicia/figaro-cryptogrammes`: 0 matches for `18911030`, `COCO`, or `bronchite`.
-- Checked Didier Müller's *Le Figaro* archive: `18911030-COCO.jpg` is indexed under 1891 *Non décryptées*.
-- Conclusion: `first_break: true` (25-letter Caesar shift without W recovered ciphertext-only).
+- **Reinhard (`aureleindicia/figaro-cryptogrammes`)**: Read on 29 November 2026 (`lectures-P1.tsv`, line 9).
+- **Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`)**: Published key and reading in `Solved/Le Figaro/1876-1900 simple keys/Vendredi 30.10.1891 - 18911030-COCO.md`.
+- **Didier Müller**: Lists `18911030-COCO.jpg` as decrypted on his *Le Figaro* site.
+- Accordingly marked `first_break: false` with `outcome.method: "read from existing decipherment"`.

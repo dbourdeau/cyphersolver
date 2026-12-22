@@ -14,9 +14,9 @@
       "cleartext_in_document": "interspersed",
       "plaintext": {
         "location": [
-          "none"
+          "printed edition"
         ],
-        "source": "No prior published plaintext located for this notice."
+        "source": "Prior readings by Reinhard (aureleindicia/figaro-cryptogrammes, lectures-P1.tsv line 9, 29 Nov 2026) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, Vendredi 30.10.1891 - 18911030-COCO.md); also listed as decrypted on Didier Müller's site."
       },
       "length": {
         "tokens": 54,
@@ -54,9 +54,9 @@
   },
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "found": "not found",
-      "where": "Checked catalogue.json, Didier Müller's Le Figaro index (Non décryptées 1891), HistoCrypt, Tomokiyo, and Lasry."
+      "exists": "online",
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, lectures-P1.tsv line 9, 29 Nov 2026), Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 18911030-COCO.md), and Didier Müller's Le Figaro index."
     },
     "inputs": [
       "images",
@@ -101,11 +101,10 @@
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "method": "key recovered from ciphertext-only",
+    "method": "read from existing decipherment",
     "method_basis": "Zero-free-parameter 25-letter French Caesar shift (-15 mod 25, omitting w) confirmed across all five alphabetic clusters, aligning syntactically with clear 'Rome' and 'me' and passing 5,000-trial permutation control.",
     "contribution": [
-      "transcription",
-      "key recovered"
+      "transcription"
     ],
     "provenance": "contributed",
     "verification": [
@@ -119,15 +118,25 @@
         "note": "Catalogued #7209 in cyphersolver."
       },
       {
+        "who": "aureleindicia",
+        "role": "prior solution",
+        "note": "Read on 29 November 2026 (lectures-P1.tsv, line 9)."
+      },
+      {
+        "who": "daniel-navarro-leiva",
+        "role": "prior solution",
+        "note": "Published key and reading in Dani-Navarr0/Ciphers (18911030-COCO.md)."
+      },
+      {
         "who": "didier-muller",
         "role": "pointer",
-        "note": "Cropped and indexed the Gallica newspaper facsimile under Non décryptées (18911030-COCO.jpg)."
+        "note": "Cropped and listed 18911030-COCO.jpg as decrypted."
       },
       {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-21",
-        "note": "Recovered the 25-letter W-less French Caesar shift (-15 mod 25), transcribed from facsimile, and validated with 5,000-trial control (with AI assistance (Gemini))."
+        "note": "Visual transcription, mechanical replay, and 5,000-trial control (with AI assistance (Gemini))."
       }
     ],
     "texts": [
@@ -135,10 +144,10 @@
         "doc": "7209",
         "language": "fr",
         "state": "read in part",
-        "summary": "COCO. Recovered from serious bronchitis, I shall be in Rome, should I not be treated; quickly [in 2 days / to live], I adore you, darling.",
-        "read_share": 0.636364,
-        "cipher_words": 11,
-        "holes": 4,
+        "summary": "COCO: recovered from serious bronchitis, shall be [in] Rome; [qudne] care for me [2] [vitre]; adore you darling.",
+        "read_share": 0.7,
+        "cipher_words": 10,
+        "holes": 3,
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
         "reading": "reading.md",
@@ -148,11 +157,11 @@
     "key_file": [
       "key.tsv"
     ],
-    "fraction_read": 0.6364,
+    "fraction_read": 0.7,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay: 7 of 11 cipher words exact (63.6%), 4 marked words containing 5 single-letter compositor slips (49 of 54 enciphered letters = 90.7% exact).",
-    "first_break": true,
+    "fraction_read_source": "Replay: 7 of 10 cipher words exact (70.0%), 3 holes (3 single-letter slips retabl[i], sera[i], ad[o]re plus 2 open spans qudne, vitre).",
+    "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
@@ -160,7 +169,7 @@
     },
     "gaps": [
       {
-        "item": "5 single-letter compositor slips across 4 words (retabl[i], sera[i], qu[i], [vite], ad[o]re)",
+        "item": "Open spans qudne and vitre plus 3 single-letter slips (retabl[i], sera[i], ad[o]re)",
         "blocker": "too-short"
       }
     ]

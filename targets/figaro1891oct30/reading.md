@@ -1,6 +1,6 @@
 # Reading of figaro1891oct30 (Catalogue #7209)
 
-# @L01: retabl[i] bronchite grave sera[i] qu[i] ne
-# @L02: soigne [vite] t ad[o]re cherie
+# @L01: retabl[i] bronchite grave sera[i] {qudne}
+# @L02: soigne {vitre} t ad[o]re cherie
 
-{COCO}, rétabli de bronchite grave, je serai à {Rome}, qui ne me soigne deux jours ; vite, je t'adore, ma chérie.
+{COCO}, rétabli [de] bronchite grave, serai {Rome} {qudne} {me} soigne {2} {vitre} t'adore chérie.
