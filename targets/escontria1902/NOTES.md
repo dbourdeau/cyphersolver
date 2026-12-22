@@ -11,7 +11,7 @@ Status: read in part (24 of 27 cipher words, 88.9%; three holes, each with an ou
 - All 174 cipher groups were independently transcribed from native top/bottom half crops of `DLI.34.6727.1.0001.jpg` and frozen (`SHA-256: 84dee97523822477545301d9ba416aa98f4f3063a029a468556fb84177f0164f`) **before** fetching or viewing `DLI.34.6728.1`.
 - Comparison with `agp1p7`'s earlier raw transcription in `targets/diaz1886/agp1p7_extension_1889_1909/alt_keys_catalog.md`: exact agreement on **172 of 174 groups (98.9%)**. The only two differences are:
   1. `L01` group 9: read `89` here vs. `59` by `agp1p7` (the single nomenclator code for `Sr. Presidente`).
-  2. `L10` group 7: read `19` here (`e` in `existencia`) vs. `17` by `agp1p7` (confirmed `19` = `e` by `DLI.34.6728.1`).
+  2. `L11` group 7: read `19` here (`e` in `imprenta`) vs. `17` by `agp1p7` (confirmed `19` = `e` by `DLI.34.6728.1`).
 - Three faint pencil clear-text Spanish connectors (`lo de la` on L06, `ni` on L12, `a` on L16) were aligned against `DLI.34.6728.1` as non-cipher anchors; zero cipher groups were modified after freezing.
 
 ## Key Structure (`1–64` Contiguous-Block Homophonic + Nomenclator `89`)
@@ -42,7 +42,7 @@ The unused gaps (`2–4`, `7–8`, `11`, `21–22`, `24`, `29`, `31–34`, `40�
 - The three marked words are:
   1. `L02` `54 39 17 18 13 45 14 56 20` -> `moserarle` (`mos[t]rarle`): the 1902 telegraph clerk wrote `18` (`e`) where `6` (`t`) belongs.
   2. `L03–L04` `52 27 16 6 14 5 39` -> `distrto` (`Distr[i]to`): the telegrapher omitted the second `i` (11 groups for `Juez Distrto`, matching `agp1p7`).
-  3. `L15` `57 26 15 63 10 18 17 6 37` -> `lispuesto` (`[d]ispuesto`): the group is `57` (`l`) in the blind transcription and `51` (`d`) in `agp1p7`'s; the image does not settle it (see Transcription doubts), so `57` stays and the letter is marked.
+  3. `L15` `57 26 15 63 10 18 17 6 37` -> `lispuesto` (`[d]ispuesto`): the group is `57` (`l`) in the blind transcription and in `agp1p7`'s; the clear copy wants `51` (`d`) and the image does not settle it (see Transcription doubts), so `57` stays and the letter is marked.
 
 ## Negative Test on the Other Three Alt-Key Reyes Telegrams
 Per the one-key rule, the recovered 1902 table was tested mechanically on the three other alt-key telegrams split from catalogue 1460:
@@ -53,7 +53,7 @@ Per the one-key rule, the recovered 1902 table was tested mechanically on the th
 ## Transcription doubts
 - 89 (L01, group 9) - read: 89; checked: image, decode, transcription; the upper bowl is looped on the enlarged image; `agp1p7` read 59; the clear copy has *Sr. Presidente* for this one group, so the value does not depend on the digit
 - 18 (L02, group 6) - read: 18; checked: image, decode, transcription; clear on the image and the same in `agp1p7`; the clear copy has *mostrarle*, which wants 5 or 6 (t): a slip on the form, marked mos[t]rarle
-- 57 or 51 (L15, group 2) - read: 57; checked: image, decode, transcription; not settled: `agp1p7` read 51 and the clear copy wants d (51), the blind transcription has 57, and W. L. L. Williams V, shown the sign beside a clear 7 and a clear 1 from the same form, could not tell (21 Dec 2026); left as 57, marked [d]ispuesto
+- 57 or 51 (L15, group 2) - read: 57; checked: image, decode, transcription; not settled: the clear copy wants d (51), the blind transcription and `agp1p7` both have 57, and W. L. L. Williams V, shown the sign beside a clear 7 and a clear 1 from the same form, could not tell (21 Dec 2026); left as 57, marked [d]ispuesto
 
 ## Remaining gaps
 - [d]ispuesto (L15, group 2: 57 or 51) - blocker: illegible; the last digit cannot be told on the largest image served

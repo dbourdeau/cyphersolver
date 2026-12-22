@@ -2,7 +2,7 @@
 
 Status: read in part, open avenues (115 of 123 whole cipher words = 93.5%, externally witnessed values only; 247 of 258 cipher tokens = 95.7% mechanically mapped; 0 unmarked, 0 unread, 0 marked).
 
-The scans are linked. Republication rights were not verified (Archivo Historico de la Nobleza / PARES 3964726, ff. 006-014, 029-039, 043-045, 195-204 (33 frames); images are not redistributed here).
+The scans are linked. Republication rights were not verified (Archivo Historico de la Nobleza / PARES 3964726, ff. 006-014, 029-039, 043-045, 195-204 (33 frames); images are not redistributed in this folder). The site page shows one credited crop of frame 201, as the albornoz1648 page does (review round 21, 21 Dec 2026).
 
 ## Document
 
