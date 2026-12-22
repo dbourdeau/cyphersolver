@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 33-letter notice headed 25. (open in catalogue.json; solved via sibling rule targets/figaro1894no25). Continuous (-2, -3) alternation yields 'tous bien voud donnes baisrs que jenuoi' with minor compositor/encipherer slips transparently bracketed.
+
+## Prior art
+- Prior readings by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 261) and Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, `1894 25 family/`, 7 December 2026); also listed as decrypted on Didier Müller's site.

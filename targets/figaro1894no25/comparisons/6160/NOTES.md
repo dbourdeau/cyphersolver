@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 62-letter two-line notice headed 25. (open in catalogue.json; solved via sibling rule targets/figaro1894no25). Line 1 contains 31 letters, so Line 2 starts on shift -3 (S3) and runs continuously through ecluhtv = baisers.
+
+## Prior art
+- Prior readings by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md` line 262) and Daniel Navarro Leiva (`Dani-Navarr0/Ciphers`, `1894 25 family/`, 7 December 2026); also listed as decrypted on Didier Müller's site.

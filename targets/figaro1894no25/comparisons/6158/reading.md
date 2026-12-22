@@ -3,4 +3,4 @@
 # @L01: [ai] flachat
 # @L02: [bien] finie taime [mille] baisers
 
-Ai {Flachat}, bien finie ; t'aime, mille baisers.
+Af[faire] {Flachat}, bien finie ; t'aime, mille baisers.
