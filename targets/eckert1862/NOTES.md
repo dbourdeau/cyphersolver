@@ -41,7 +41,7 @@ printed words were refilled with new meanings for each issue. What the papers ho
 | mssEC 46 (Book #1, 6th copy) | a different 1864 filling (Atlanta campaign places, Rebel generals), pages glued over | Sherman's 1864 traffic (not checked) |
 | mssEC 38 (Generals and Places, S. B. Fairchild, New Orleans) | Banks's Department of the Gulf, 1863 (Port Hudson, Brashear, Opelousas) | Gulf 1863 (not checked) |
 | mssEC 47-48 (Book #2) | selected 112-entry extraction; two copies checked for Java = Johnston | selected Feb 1864 telegrams U1 and pp9-10 (see 12 Nov addition); catalogue dates alone do not date every entry |
-| mssEC 49-66 (Book #5, 16 copies) | not transcribed here | not assessed |
+| mssEC 49-66 (Book #5, 16 copies) | copy mssEC 51 transcribed (`addition_2026-12-23/`) | most of mssEC 20 and 21, Dec 1865 - Jul 1867 |
 | mssEC 67 (Book #9) | existing verified extraction | T1-T11 of mssEC19 pp1-7 |
 | mssEC 37, 39, 40 (handwritten) | post-1866 codes ("Act of Congress of July 1866") | 1866-67 |
 | mssEC 36 | Stager's memoranda: who held which key where | index to the keys |
@@ -65,6 +65,7 @@ checked against a second copy line by line.
 a measure of the reading: it includes false hits on clear words (place names in the headings, ordinary words
 that are also code words), and it does not count the code words the book lacks (Harrow, plague, Rowley, Knocks in
 the telegrams above). Book #1 also fits mssEC 20 (Sent, Dec 1865-Jul 1867: Galway = Richmond, Frog = New York).
+(23 Dec 2026: only a few telegrams of mssEC 20 are in Book #1 or #2; most are in Book #5, see below.)
 No telegram has yet been measured against the read bar.
 
 ## The 1862 telegrams: the key is not in the papers
@@ -105,7 +106,7 @@ carry no hole, so they would not change the figure either way.
 - 1864-65 coded ledgers (mssEC 25, 20, 23): Book #1 applies (mssEC 35, the "Dana" ledger, is in `targets/eckertdana1864`:
   twelve telegrams in Book #2, four in Book #1, four in a book not held); code words missing from the book, header and
   signature false hits, and a per-telegram reading measure are still to do. Blocker: none.
-- Books #2, #5, #9 and mssEC 46/38 fillings not transcribed. Blocker: none.
+- mssEC 46/38 fillings not transcribed (Book #2 is whole in `targets/eckertdana1864`, Book #5 in `addition_2026-12-23/`). Blocker: none.
 
 ## Escalation
 
@@ -385,8 +386,19 @@ I do not edit, so the applied text is not scored; whether to list it is yours to
 coded ledgers" and the escalation steps "print" and "key rebuild for
 1862" above are worked in part by this; I have left those lines as they stand.
 
+## 23 Dec 2026: Cipher Book No. 5 (Brice Dudout, with Claude agents)
+
+Folder `addition_2026-12-23/`; its README has the test, the two readers and the limits. Book No. 5 (copy mssEC 51) is
+transcribed and opens 133 telegrams of mssEC 21 and mssEC 20. On held-out pages its day and month words agree with the
+clear heading date in 117 of 120 places (random reassignments: at most 17). 2,736 code words, 2 holes. The telegrams were
+not collated with print, so none is called new. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
+
 ## Transcription doubts
 
 - whole (mssEC 01 p. 83, 23 Feb 1862; also mssEC 01 pp. 117-118 and its copy mssEC 02 p. 17, 21 Mar) - read: Whole [?Whale]; checked: image (p. 83 only), decode, print; the image has a capitalised pencil word W-h-?-l-e, third letter o or a, in "one Company of Whole & two companies of sixteenth United States Infty", where "whole" makes no sense; the Official Records have "cavalry" at all three places and Whale = cavalry in 7 telegrams. Stays doubtful. (6 Dec 2026)
 - Borman, Bormen (mssEC 15 p. [36] lines 3 and 8, 16 Feb 1862) - read: Bremen, both; checked: image, decode, print; on the image the two words are written alike, B-r-e-m-e-n with a cramped "re"; the print has Grant at both places and Bremen = Grant in 6 telegrams. The applied text keeps the transcription's spellings, being the key's unedited output. (6 Dec 2026)
 - rampart, ramparts (mssEC 24 p. [6] line 12 and p. [7] line 5) - read: rampants, rampant; checked: image (these two places), decode, print, and for p. [6] the copy of the same telegram in mssEC 15 p. [103], which reads "rampant" in ink; the pencil word has n before t at both places. Rampant and Rampart in `key_1862_with_mssEC24.tsv` (15 and 11 telegrams, = enemy) are one code word; the other places in mssEC 24 were not looked at. (6 Dec 2026)
+- gander (mssEC 21 p. [31], 17 May 1867) - read: Gender; checked: image, decode. (23 Dec 2026)
+- Foster (mssEC 20 p. [10], "act of Wagner Foster", 17 May 1866) - read: Fowler; checked: image, decode. (23 Dec 2026)
+- 2 grieve (mssEC 21 p. [40], 13 Jul 1867) - read: V grieve; checked: image, decode. (23 Dec 2026)
+- visions (mssEC 21 p. [31], 15 May 1867) - read: views; checked: image, sense. (23 Dec 2026)

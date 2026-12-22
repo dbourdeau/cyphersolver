@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "eckert1862",
- "title": "Eckert ledgers, War Department cipher telegrams 1862-1867 (catalogue 648): message-specific Books 9, 2 and 1; in progress",
+ "title": "Eckert ledgers, War Department cipher telegrams 1862-1867 (catalogue 648): message-specific Books 9, 5, 2 and 1; in progress",
  "documents": [
   {
    "id": "mssEC25",
@@ -158,6 +158,38 @@
     "image_quality": "good",
     "notes": "Downloaded JSON preserved. McPhail: Pine -> Peru; Grant: restore omitted Grant. Includes headings, signature/check words and = word divisions in measured count."
    }
+  },
+  {
+   "id": "mssEC20-21-book5",
+   "read": "read",
+   "shelfmark": "Huntington Library, Thomas T. Eckert Papers, mssEC 21 (item 10136) and mssEC 20 (item 6362), War Department Ciphers Sent: the 133 telegrams in Cipher Book No. 5",
+   "date": "14 Dec 1865 - 30 Jul 1867",
+   "year": 1866,
+   "country": "United States",
+   "route": "War Department, Washington -> Sheridan, Thomas, Canby, Sickles, Treasury agents and others",
+   "language": "English",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "unknown"
+    ],
+    "source": "The Papers of Ulysses S. Grant and congressional documents were not collated; some telegrams are likely in print in clear.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 8681,
+    "unit": "mixed",
+    "measured": true,
+    "file": "addition_2026-12-23/lecture/ledger_text.txt",
+    "distinct": 4011
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), transc field of the Huntington Digital Library page records",
+    "corrections": 4,
+    "image_quality": "good",
+    "notes": "Five ledger pages checked on the images, four words corrected. Count includes headings, padding words and the [n] numbering of the book words."
+   }
   }
  ],
  "system": {
@@ -216,11 +248,12 @@
   ],
   "models": [
    "claude-opus-5-5",
-   "OpenAI Codex (exact model identifier not recorded in artifact)"
+   "OpenAI Codex (exact model identifier not recorded in artifact)",
+   "claude-opus-5-6"
   ],
   "sessions": "unknown",
   "first_date": "2026-10-27",
-  "last_date": "2026-11-12"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -424,6 +457,33 @@
    "kind": "verification",
    "what": "Transcription doubts checked on the Huntington images by the contributor: Borman/Bormen (mssEC 15 p. [36]) is Bremen; rampart(s) (mssEC 24 pp. [6], [7]) is rampant(s); Whole (mssEC 01 p. 83) stays doubtful (Whale = cavalry by the print). Maintainer review (round 18): the eleven Echols values re-checked in key_1862_with_mssEC24.tsv (all present, filling A); SHA256SUMS verified; applied text equals the transcription apart from the glosses and headings, 1,115 glosses (185 with ?) as claimed. The printed Official Records volumes were not re-fetched here, so the alignment itself was not re-run.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Cipher Book No. 5, copy mssEC 51, pp. 1-4 and 17-40 read from the page images: 834 lines, 1,668 printed words.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Book No. 5 on held-out pages of mssEC 21 and 20, rule and key hashed beforehand (locally): day and month words agree with the clear heading date in 117 of 120 places (200 random reassignments: at most 17); word-pair score -8.366 (200 shuffles: at most -9.437).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Second reader (AI agent) with only ledger text and key: 2,925 of 2,990 decisions agree (kappa 0.87). Five ledger pages checked on images; two words both readers had marked as holes proved to be mistranscriptions.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "133 telegrams of 1865-67 decoded with Book No. 5: 2,736 code words, 2 holes. Baldwin (Dec 1865) and Dealy telegrams use another filling and are left out.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -522,6 +582,23 @@
     "date": "2026-12-06",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/1379",
     "note": "Brandon Murphy with AI agents: 212 1862 code words matched to the Official Records (88 on two or more telegrams), mssEC 15 with glosses; entries on one telegram are candidates only; the three tests did not meet their bar. Printed-parallel matches, not a recovered cipher book."
+   },
+   {
+    "who": "dudout",
+    "role": "key or decipherment used",
+    "date": "2026-12-23",
+    "note": "Brice Dudout with Claude agents: Cipher Book No. 5 (mssEC 51) transcribed and applied to mssEC 20 and 21."
+   },
+   {
+    "who": "decodingcivilwar",
+    "role": "transcription",
+    "note": "mssEC 20 and mssEC 21 ledger text."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "source": "https://hdl.huntington.org/digital/collection/p16003coll11/id/1167",
+    "note": "Cipher Book No. 5, meanings filled in by hand (mssEC 49-66)."
    }
   ],
   "texts": [
@@ -630,6 +707,18 @@
      "note": "PRELIMINARY: author's self-check, not a reviewer's grade. For a maintainer to confirm or replace. Recorded by OpenAI Codex AI agent (context-assisted; not a human review) before the rule of 14 Nov 2026, and merged in #576. Read the complete selected body as English sentences with the explicit remaining holes and witness variants. Agent source review in REVIEW.md; printed p407 later checked by coordinator."
     },
     "contemporary": "addition_2026-11-12/printed_parallels.md"
+   },
+   {
+    "doc": "mssEC20-21-book5",
+    "label": "mssEC 20 and 21, 133 telegrams in Cipher Book No. 5 (Dec 1865 - Jul 1867)",
+    "transcription": "addition_2026-12-23/lecture/ledger_text.txt",
+    "decryption": "addition_2026-12-23/lecture/reading.md",
+    "reading": "addition_2026-12-23/lecture/reading_plain.md",
+    "language": "en",
+    "state": "read",
+    "read_share": 0.999,
+    "summary": "War Department telegrams of early Reconstruction: Sheridan on the Rio Grande and at New Orleans, the suspected slaver Virgin in May 1866, the Memphis election of August 1867, the removal of state officers in Louisiana, Treasury inquiries at New Orleans.",
+    "note": "Share over code words only: 2,734 of 2,736. reading.md is the literal decode, reading_plain.md writes out the clerks' split words and puns. One six-word service telegram is under 0.95. Reading grade left to a reviewer."
    }
   ],
   "key_file": [
@@ -637,7 +726,8 @@
    "key_book9_mssEC67.tsv",
    "key_1862_echols.tsv",
    "addition_2026-11-12/key_book2_selected.tsv",
-   "addition_2026-11-12/key_book1_selected.tsv"
+   "addition_2026-11-12/key_book1_selected.tsv",
+   "addition_2026-12-23/cle/key_book5_mssEC51.tsv"
   ],
   "provenance": "mixed"
  }
