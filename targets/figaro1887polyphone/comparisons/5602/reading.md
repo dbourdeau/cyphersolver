@@ -2,4 +2,4 @@
 
 # @L01: lager dina hier ici oreilles du tinter taime taime
 
-{Lager} [dîna] hier ici ; oreilles dû [tinter]. T'aime, t'aime.
+{Lager?} {dîna?} hier ici ; oreilles dû [tinter]. T'aime, t'aime.

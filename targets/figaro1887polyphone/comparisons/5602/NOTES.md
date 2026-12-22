@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 Unheaded 42-symbol notice in the 1888 reversed polyphonic series (open in catalogue.json; solved via the published figaro1887polyphone table). In opening group 3640g, trailing g is a compositor misreading of handwritten 9 (= l), matching 36409 = Lager in sibling notice #5668 (1888-09-21).
+
+## Prior art & uncertainty
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md`, line 392); *Lager* and *dîna* are uncertain (left open/queried by Reinhard).

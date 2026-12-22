@@ -14,3 +14,6 @@
 
 ## Paleographical & Cryptanalytic Notes
 Unheaded 43-digit notice in the 1888 reversed polyphonic series (open in catalogue.json). Every word resolves cleanly inside the 10-digit polyphonic table, and 36409 = Lager cross-confirms 3640g in #5602.
+
+## Prior art & uncertainty
+- Prior reading by Reinhard (`aureleindicia/figaro-cryptogrammes`, `dechiffrements/CATALOGUE.md`, line 393); *Vivi* and *Lager* are uncertain (left open/queried by Reinhard).

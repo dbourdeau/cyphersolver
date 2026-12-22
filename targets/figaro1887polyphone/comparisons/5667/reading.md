@@ -2,4 +2,4 @@
 
 # @L01: tonie sage voudrait manger mimille sage et toi
 
-{Tonie} sage voudrait manger {Mimille} sage et toi.
+{Tonie/Tonio?} sage voudrait manger {Mimille} sage et toi.
