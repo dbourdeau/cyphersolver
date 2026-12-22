@@ -1,6 +1,6 @@
 # mierteran1879: Luis Mier y Terán to the Ministry of War, Veracruz, February-April 1879 (catalogue 11486)
 
-**State: read in part.** The held-out telegram of 16 April reads at 24 of 27 cipher words sure (3 probable); the three
+**State: decoded, not read (no reading_review yet; on our count T4 would be read in part).** The held-out telegram of 16 April reads at 24 of 27 cipher words sure (3 probable); the three
 training telegrams are decoded with every slip marked but stay *decoded, not read* (73-76% of their words sure). The
 pre-registered held-out test **failed its absolute bar** (0.806 < 0.85) while clearing the margin over shuffled keys.
 Nothing here has been read by a person.
