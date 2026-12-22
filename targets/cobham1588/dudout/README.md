@@ -95,3 +95,9 @@ Asked by Daniel on PR #1140 (3 Dec): our own files, kept beside our frozen files
 - E18a, E14, E24b, R07 and R14 in Prabal's files are his to change; we only report our readings.
 
 Frozen files of 9 and 13 Nov are unchanged. No DECODE image, crop or derivative is in this folder.
+
+## 22 Dec 2026: four of the five unresolved words of R8496
+
+`reread_2212_en.md`: probable readings for C02d *servant*, C06d' *Wauce*, C08b *treters* (traitors) and C11b *Barney*. By
+sense 30 of 32; C02b *on* failed its control and stays unresolved; sure words unchanged (10 of 32 = 31%); class unchanged. Protocol, addendum, scripts and outputs:
+`frozen/reread-2212/`. Two of the four readings are post hoc (made on the image), as stated there. No image or crop is included.
