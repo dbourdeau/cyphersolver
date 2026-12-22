@@ -1,5 +1,5 @@
-"""Applies key.tsv to the transcriptions of nos. 48-50 and key_no47.tsv to that of no. 47 (another cipher), sign by sign, and corrects nothing.
-python3 decrypt.py   writes decryption_no47.txt to decryption_no50.txt and COUNTS.json
+"""Applies key.tsv to the transcriptions of nos. 48-50, sign by sign, and corrects nothing. No. 47 is in another cipher: ../ibarra1592doria.
+python3 decrypt.py   writes decryption_no48.txt to decryption_no50.txt and COUNTS.json
 
 Signs keep the notation of the transcription headers. The end marks are stripped before the lookup:
 ~ damaged, = lost and taken from a sister copy, ? doubtful, ! clear sign in a run nobody has explained. Output: a code with no value is {code};
@@ -20,11 +20,10 @@ def load(name):
 
 KEY, LAYER = load('key.tsv')
 KEY = {c: v for c, v in KEY.items() if not c.startswith('mark ')}
-KEY47, LAYER47 = load('key_no47.tsv')
 END = {'.': 'n', ':': 'r', '^': 's', 'L': 'l', 'M': 'm'}
 IN = {'R': 'r', 'l': 'l', 'h': 'h'}
 LAYERS = ('table', 'upstream', 'sheet', 'gloss', 'sister', 'no47', 'copy')
-NOS = ('no47', 'no48', 'no49', 'no50')
+NOS = ('no48', 'no49', 'no50')
 
 
 def sign(tok):
@@ -62,35 +61,6 @@ def sign(tok):
     return v + end, LAYER[t], state
 
 
-def sign47(tok):
-    """The same for no. 47: a letter with its marks, a code, or a number in ordinary figures (#). The layer is the latest one used."""
-    state = 'doubtful' if '?' in tok else 'lost' if '=' in tok else 'damaged' if '~' in tok else ''
-    t = tok.strip('?').replace('~', '').replace('=', '')
-    if t[0] == '#':
-        return t[1:], 'table', state
-    if t in KEY47:
-        return KEY47[t], LAYER47[t], state
-    if t[0] not in KEY47 or any('mark ' + m not in KEY47 for m in t[1:]):
-        return None, 'open', state
-    v, layers = KEY47[t[0]], [LAYER47[t[0]]] + [LAYER47['mark ' + m] for m in t[1:]]
-    vowel = ''
-    for m in t[1:]:
-        if m == '#':
-            v, vowel = '', ''
-            break
-        if m == '_':
-            v = KEY47['mark _']
-        elif m == '%':
-            v = 'ñ' if v == 'n' else v + v
-        else:
-            vowel += KEY47['mark ' + m]
-    return v + vowel, max(layers, key=LAYERS.index), state
-
-
-def value(no, tok):
-    return sign47(tok) if no == 'no47' else sign(tok)
-
-
 def lines(no):
     out = []
     for ln in (HERE / f'transcription_{no}.txt').read_text(encoding='utf-8').splitlines():
@@ -103,13 +73,13 @@ def lines(no):
 def main():
     counts = {}
     for no in NOS:
-        n, out = Counter(), [f'# {no}: {"key_no47.tsv" if no == "no47" else "key.tsv"} applied to transcription_{no}.txt, sign by sign, nothing corrected (decrypt.py).',
+        n, out = Counter(), [f'# {no}: key.tsv applied to transcription_{no}.txt, sign by sign, nothing corrected (decrypt.py).',
                              '# {x} = no value or a doubtful sign; (x) = sign lost on this leaf and supplied from the other copies; words run on in the cipher.']
         opened = []
         for lab, toks in lines(no):
             row = []
             for t in toks:
-                v, l, s = value(no, t)
+                v, l, s = sign(t)
                 if v is None or s == 'doubtful':
                     n['open'] += 1
                     opened.append(f'{lab} {t}')

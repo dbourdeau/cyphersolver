@@ -1,18 +1,22 @@
-"""Test of both keys, cipher against cipher. No. 47 is decoded with Tomokiyo's table of its own cipher and nothing else;
+"""Test of both keys, cipher against cipher. No. 47 (../ibarra1592doria) is decoded with Tomokiyo's table of its own cipher and nothing else;
 nos. 48-50 (shared part) with the values that rest neither on no. 47 nor on the clear copy. The two outputs are compared letter by letter.
 Controls, 200 each: the values of the two-digit numbers of no. 48 shuffled; the letter values of no. 47 shuffled. Prints and writes check_no47.json."""
+import importlib.util
 import json
 import random
 from difflib import SequenceMatcher
 import decrypt as d
 from check_clear_copy import fold, plain
+spec = importlib.util.spec_from_file_location('decrypt_doria', d.HERE.parent / 'ibarra1592doria' / 'decrypt.py')
+doria = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(doria)
 
 
 def text47():
     out = ''
-    for _, toks in d.lines('no47'):
+    for _, toks in doria.lines('no47'):
         for t in toks:
-            v, layer, state = d.sign47(t)
+            v, layer, state = doria.sign(t)
             if v and layer == 'table' and state != 'lost':
                 out += v
     return fold(out)
@@ -31,7 +35,7 @@ if __name__ == '__main__':
     rng = random.Random(1592)
     for name, key, codes, run in (
             ('no48_shuffled', d.KEY, [c for c in d.KEY if c.isdigit() and len(c) > 1], lambda: match(plain('no48'), ref)),
-            ('no47_shuffled', d.KEY47, [c for c in d.KEY47 if len(c) == 1 and d.LAYER47[c] == 'table'], lambda: match(plain('no48'), text47()))):
+            ('no47_shuffled', doria.KEY, [c for c in doria.KEY if len(c) == 1 and doria.LAYER[c] == 'table'], lambda: match(plain('no48'), text47()))):
         keep, null = dict(key), []
         for _ in range(200):
             vals = [keep[c] for c in codes]

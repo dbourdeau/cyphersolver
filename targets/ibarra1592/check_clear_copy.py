@@ -1,5 +1,5 @@
-"""Test of the key of nos. 48-50 against the period clear copy (fr. 3982 ff. 175v-176r). That copy was made from the glosses over no. 47,
-so it reached the text through another cipher (clear_copy_and_gloss.tsv).
+"""Test of the key of nos. 48-50 against the period clear copy (fr. 3982 ff. 175v-176r). That copy was made from the glosses over no. 47 (../ibarra1592doria),
+so it reached the text through another cipher (../ibarra1592doria/clear_copy_and_gloss.tsv).
 Each text (shared part only) is decoded with the values that rest neither on the clear copy nor on no. 47, then compared letter by letter with it.
 Control: the same with the values of the two-digit numbers shuffled, 200 times. Prints and writes check_clear_copy.json."""
 import json

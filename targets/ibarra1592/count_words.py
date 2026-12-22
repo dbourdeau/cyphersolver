@@ -17,7 +17,7 @@ def layers(no, words):
     out, chars, src = [], '', []
     for _, toks in d.lines(no):
         for t in toks:
-            v, layer, state = d.value(no, t)
+            v, layer, state = d.sign(t)
             if v is None or state in ('lost', 'doubtful'):
                 continue
             for c in fold(v):
@@ -55,7 +55,8 @@ for no in d.NOS:
                'holes_list': bad + [f'[... {g}]' for g in gaps]}
 tot = {k: sum(v[k] for v in out.values()) for k in ('cipher_words', 'holes', 'read_without_the_clear_copy', 'read_without_no47_or_the_clear_copy')}
 n = tot['cipher_words']
-out['all'] = {**tot, 'read_share': round((n - tot['holes']) / n, 3), 'share_without_the_clear_copy': round(tot['read_without_the_clear_copy'] / n, 3)}
+out['all'] = {**tot, 'read_share': round((n - tot['holes']) / n, 3), 'share_without_the_clear_copy': round(tot['read_without_the_clear_copy'] / n, 3),
+              'share_without_no47_or_the_clear_copy': round(tot['read_without_no47_or_the_clear_copy'] / n, 3)}
 f = replay.HERE / 'COUNTS.json'
 c = json.loads(f.read_text(encoding='utf-8'))
 c['words'] = out

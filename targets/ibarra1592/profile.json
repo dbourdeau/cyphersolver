@@ -1,44 +1,8 @@
 {
  "schema_version": 1,
  "target": "ibarra1592",
- "title": "Diego de Ibarra to Prince Doria, the count of Olivares and the duke of Sessa, Paris, 26 November 1592 (BnF fr. 3641 nos. 47-50)",
+ "title": "Diego de Ibarra to the count of Olivares and the duke of Sessa, Paris, 26 November 1592 (BnF fr. 3641 nos. 48-50)",
  "documents": [
-  {
-   "id": "no47",
-   "read": "read",
-   "shelfmark": "BnF fr. 3641 no. 47, f. 103r-v (Gallica btv1b52508089f, views 223-224)",
-   "date": "26 Nov 1592",
-   "year": 1592,
-   "country": "Spain",
-   "route": "Paris -> Prince Doria, Genoa",
-   "places": {
-    "from": "Paris",
-    "to": "Genoa"
-   },
-   "language": "Spanish",
-   "pages": 2,
-   "cleartext_in_document": "separate passages",
-   "plaintext": {
-    "location": [
-     "interlinear",
-     "separate collection"
-    ],
-    "source": "Decipherment of the time over every line (gloss_no47.txt); clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47."
-   },
-   "length": {
-    "tokens": 1311,
-    "distinct": 115,
-    "unit": "code groups",
-    "measured": true,
-    "file": "transcription_no47.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "Gallica, views 223-224",
-    "image_quality": "fair",
-    "notes": "Not blind: the period gloss stands over every line. Frozen (hash) before decoding; seven places corrected on the image afterwards. A second AI reader transcribed 12 lines (460 groups) without sight of it: one real difference, corrected; 33 marks hidden by the gloss were not seen. Marked Dupp.da; the leaves do not name the addressee, who is given by the clear copy."
-   }
-  },
   {
    "id": "no48",
    "read": "read",
@@ -58,7 +22,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47."
+    "source": "Clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47 (targets/ibarra1592doria)."
    },
    "length": {
     "tokens": 854,
@@ -94,7 +58,7 @@
      "interlinear",
      "separate collection"
     ],
-    "source": "Partial period glosses over the cipher (S1-S6, S34-S50); clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47. The addition on f. 176r-v repeats the glosses of no. 49."
+    "source": "Partial period glosses over the cipher (S1-S6, S34-S50); clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47 (targets/ibarra1592doria). The addition on f. 176r-v repeats the glosses of no. 49."
    },
    "length": {
     "tokens": 1329,
@@ -129,7 +93,7 @@
     "location": [
      "separate collection"
     ],
-    "source": "Clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47."
+    "source": "Clear copy of the time, BnF fr. 3982 no. 84, ff. 175v-176r, made from the glosses over no. 47 (targets/ibarra1592doria)."
    },
    "length": {
     "tokens": 835,
@@ -152,7 +116,7 @@
    "homophonic",
    "nomenclator"
   ],
-  "summary": "Two Spanish ciphers of 1592. Nos. 48-50: numbers for syllables, small signs for single letters, marks that add or double a letter, short made-up words for whole words. No. 47: a letter-for-letter substitution with marks that add the vowel, and a few codes.",
+  "summary": "A Spanish cipher of 1592: numbers for syllables, small signs for single letters, marks that add or double a letter, short made-up words for whole words.",
   "symbol_kind": "digits and symbols",
   "digit_groups": {
    "width": "1-4",
@@ -161,7 +125,7 @@
   "distinct_symbols": 171,
   "diacritics": {
    "used": true,
-   "note": "After or over a number: dot n, two dots r, hat s, dot above l, cross above m, hook -r-, v -l-, ring -h-, two dots above double the consonant, three dots or T mark a word; H marks a null. No. 47: cross above a, cross at lower right e, ring i, two dots o, one dot u, line below ch, loop doubles."
+   "note": "After or over a number: dot n, two dots r, hat s, dot above l, cross above m, hook -r-, v -l-, ring -h-, two dots above double the consonant, three dots or T mark a word; H marks a null."
   },
   "homophones": {
    "used": true
@@ -183,12 +147,13 @@
   "key_order": "alphabetical",
   "word_division": "none",
   "doubled_letters": "two dots over the number",
-  "sibling_key": "targets/sessa1593 (key92.tsv); key sheet BnF fr. 3995 f. 97; no. 47: key_no47.tsv"
+  "sibling_key": "targets/sessa1593 (key92.tsv); key sheet BnF fr. 3995 f. 97",
+  "notes": "The same letter to Prince Doria (no. 47) is in another cipher: targets/ibarra1592doria."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The text was known: a decipherment of the time over every line of no. 47, partial glosses in no. 49, and a clear copy made from the first (BnF fr. 3982 no. 84, linked to no. 48 by S. Tomokiyo). Tomokiyo published the key of no. 47. Satorunet read most of no. 50 with the clear copy (satoru.net/crypt/ibarra1592, October 2026).",
+   "where": "The text was known: a decipherment of the time over every line of no. 47 (targets/ibarra1592doria), partial glosses in no. 49, and a clear copy made from the first (BnF fr. 3982 no. 84, linked to no. 48 by S. Tomokiyo). Satorunet read most of no. 50 with the clear copy (satoru.net/crypt/ibarra1592, October 2026).",
    "found": "during attempt",
    "used": true
   },
@@ -212,7 +177,7 @@
    "Claude Opus 5.6"
   ],
   "first_date": "2026-12-21",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -274,26 +239,11 @@
   },
   {
    "date": "2026-12-21",
-   "kind": "key from source",
-   "technique": [
-    "key matching"
-   ],
-   "what": "No. 47 transcribed from Gallica and decoded with Tomokiyo's table of its cipher: 1,247 of 1,311 groups. x, z, j, ch, the doubling mark and five codes added from the gloss and from nos. 48-50.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-21",
    "kind": "sibling key",
    "technique": [
     "plaintext matching"
    ],
    "what": "No. 47 spells out 14 word codes of nos. 48-50 that had rested on the clear copy, and changes two values: sol is 'enemigo', not 'de Bearn', and Je+ is 'avise', not 'uviesse'.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "verification",
-   "what": "The clear copy compared with the glosses over no. 47: it repeats 27 of the 38 places where the gloss departs from its cipher, so it was copied from them.",
    "result": "worked"
   },
   {
@@ -308,7 +258,13 @@
   {
    "date": "2026-12-21",
    "kind": "reading",
-   "what": "Four copies read and translated: 2,316 of 2,369 cipher words by the strict count, 2,290 without the clear copy.",
+   "what": "Three copies read and translated: 1,809 of 1,848 cipher words by the strict count, 1,787 without the clear copy.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Split under the one-key rule, as the maintainer asked in review of pull request 3033: no. 47, in another cipher, moved from ibarra1592 to ibarra1592doria with its key, gloss, reading and counts. No reading, value or sign changed; both folders recounted: 1,809 of 1,848 words here, 507 of 521 there.",
    "result": "worked"
   }
  ],
@@ -316,29 +272,26 @@
   "class": "read",
   "key": "partial",
   "method": "read with known key",
-  "method_basis": "No. 47: Tomokiyo's table gives 451 of 521 words, the period gloss 40 more, spellings in nos. 48-50 12, the clear copy 4. Nos. 48-50: Tomokiyo's table and the key sheet give 90.4%, 92.5% and 91.6% of the sign groups; period glosses bring them to 93.4%, 95.4% and 94.7%. Without no. 47 or the clear copy 92.5%, 92.3% and 93.1% of their words are read. The codes gente, infantes, infanteria, conde, Flandes, luego, aca, artilleria, efectos, Inglaterra, verdadera, consejo, compañias, mismo, enemigo and avise come from words spelled out in the cipher of no. 47, whose sense was known from its gloss; Vuestra Excelencia comes from the clear copy.",
+  "method_basis": "Tomokiyo's table and the key sheet give 90.4%, 92.5% and 91.6% of the sign groups of nos. 48, 49 and 50; period glosses bring them to 93.4%, 95.4% and 94.7%. Without no. 47 or the clear copy 92.5%, 92.3% and 93.1% of their words are read. The codes gente, infantes, infanteria, conde, Flandes, luego, aca, artilleria, efectos, Inglaterra, verdadera, consejo, compañias, mismo, enemigo and avise come from words spelled out in the cipher of no. 47 (targets/ibarra1592doria), whose sense was known from its gloss; Vuestra Excelencia comes from the clear copy.",
   "contribution": [
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.978,
+  "fraction_read": 0.979,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "2,316 of 2,369 cipher words of the four readings by count_words.py (COUNTS.json), 26 of them only with the clear copy (2,290, or 96.7%, without it); clear words not counted; a word with any lost, slipped or unexplained sign is a hole.",
+  "fraction_read_source": "1,809 of 1,848 cipher words of the three readings by count_words.py (COUNTS.json), 22 of them only with the clear copy (1,787, or 96.7%, without it) and 76 more only with no. 47 (1,711, or 92.6%, without both); clear words not counted; a word with any lost, slipped or unexplained sign is a hole.",
   "verification": [
    "contemporary decipherment",
    "key confirms",
    "matched control"
   ],
   "provenance": "contributed",
-  "key_file": [
-   "key.tsv",
-   "key_no47.tsv"
-  ],
+  "key_file": "key.tsv",
   "key_evidence": "check_no47.py: the two ciphers, each decoded without help from the other, agree in 89.5% or more of the letters, against at most 34.0% for 200 shuffled keys.",
   "gaps": [
    {
-    "item": "Signs lost in the gutter: no. 47, in eight words; no. 48, eight signs; no. 50, four",
+    "item": "Signs lost in the gutter: no. 48, eight signs; no. 50, four",
     "blocker": "needs-physical-access",
     "detail": "The leaves, or photographs with the binding opened. The other copies supply the sense."
    },
@@ -358,12 +311,12 @@
     "detail": "Another glossed letter in this cipher. ru also stands unread in targets/sessa1593 no. 47."
    },
    {
-    "item": "Six words with a mark or sign hidden by the gloss or by bleed-through (one in no. 47, five in no. 49)",
+    "item": "Five words with a mark or sign hidden by the gloss or by bleed-through (no. 49)",
     "blocker": "illegible",
     "detail": "A photograph that separates the inks."
    },
    {
-    "item": "Twenty-four words with a slip of the writer or a doubtful sign (five in no. 47, one in no. 48, thirteen in no. 49, five in no. 50)",
+    "item": "Nineteen words with a slip of the writer or a doubtful sign (one in no. 48, thirteen in no. 49, five in no. 50)",
     "blocker": "no-key-material",
     "detail": "The signs are plain; nothing outside can lift them."
    }
@@ -372,7 +325,7 @@
    {
     "who": "tomokiyo",
     "role": "key or decipherment used",
-    "note": "published the syllable table of nos. 48-50 and the table of no. 47, and first linked the clear copy in fr. 3982 to no. 48",
+    "note": "published the syllable table of nos. 48-50, and first linked the clear copy in fr. 3982 to no. 48",
     "source": "https://cryptiana.web.fc2.com/code/phelippes.htm"
    },
    {
@@ -385,7 +338,7 @@
    {
     "who": "contemporary",
     "role": "prior solution",
-    "note": "deciphered no. 47 over the lines; also the key sheet BnF fr. 3995 f. 97, the glosses in no. 49 and the clear copy fr. 3982 no. 84"
+    "note": "deciphered no. 47, the same letter in another cipher, over the lines; also the key sheet BnF fr. 3995 f. 97, the glosses in no. 49 and the clear copy fr. 3982 no. 84"
    },
    {
     "who": "arya",
@@ -406,26 +359,11 @@
    {
     "who": "ajbeling",
     "role": "solution",
-    "note": "Andrew Beling, with AI agents. The text was already known; this credit is for the ciphers: transcriptions of the four copies, collation, further codes, readings and translations",
+    "note": "Andrew Beling, with AI agents. The text was already known; this credit is for the cipher: transcriptions of the three copies, collation, further codes, readings and translations",
     "date": "2026-12-21"
    }
   ],
   "texts": [
-   {
-    "doc": "no47",
-    "label": "No. 47, Ibarra to Prince Doria, 26 November 1592",
-    "transcription": "transcription_no47.txt",
-    "decryption": "decryption_no47.txt",
-    "reading": "reading_no47.md",
-    "translation": "translation_no47.md",
-    "language": "es",
-    "state": "read",
-    "read_share": 0.973,
-    "cipher_words": 521,
-    "holes": 14,
-    "summary": "Ibarra reports that Paris is in danger until the enemy and the fort of Gournay are gone, that Parma's army is said to be on the march, and that Guise and Henri IV have each broken up some of the other's troops.",
-    "clear_markup": "{}"
-   },
    {
     "doc": "no48",
     "label": "No. 48, Ibarra to the count of Olivares, 26 November 1592",
