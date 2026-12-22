@@ -99,7 +99,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "Partial: old interlinear decipherment on the leaf; extract of the first half in Chéruel, Lettres du cardinal Mazarin IV, no. CCXL, p. 591-592. No reading of the bare runs of f. 23v found.",
+   "where": "Partial: old interlinear decipherment on the leaf; extract of the first half in Chéruel, Lettres du cardinal Mazarin IV, no. CCXL, p. 591-592. No reading of the bare runs of f. 23 found. Key: S. Tomokiyo published a table of this cipher from the same volume (Cryptiana, mazarin.htm, 2021) and names f. 23 as using it, without a reading; DECODE R7893 has it as a linked key.",
    "found": "before attempt",
    "used": true
   },
@@ -110,7 +110,7 @@
   "attack": "known plaintext",
   "first_date": "2026-12-22",
   "last_date": "2026-12-22",
-  "human_role": "Brice Dudout set the target and the rules; the AI agent transcribed, rebuilt the table, tested it and read the bare runs. No second reader yet.",
+  "human_role": "Brice Dudout set the target and the rules; the AI agent transcribed, rebuilt the table, tested it and read the bare runs. A second agent of the same model reread the bare runs blind. No human check yet.",
   "models": [
    "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
   ]
@@ -143,20 +143,26 @@
    ],
    "what": "The bare runs of f. 23 read; the last gives the place and date.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Blind second reading of the bare runs with the frozen table only: 52 of 52 words the same, 43 sure for both readers. Table compared afterwards with Tomokiyo's: 142 of 148 shared signs agree.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Values from the interlinear decipherment on the leaf and its later copy at ff. 1-2, extended by context.",
+  "method_basis": "Values from the interlinear decipherment on the leaf and its later copy at ff. 1-2, extended by context. Tomokiyo's published table of the same cipher was found only afterwards and confirms it.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.943,
+  "fraction_read": 0.923,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Words of the runs left bare on f. 23, sure words only: 50 of 53; 2 probable (emporter, me) and 1 supplied (sur). Address leaf not counted.",
+  "fraction_read_source": "Words of the runs left bare on f. 23, sure words only: 48 of 52; 3 probable (emporter, me, the day 5) and 1 supplied (sur). Address leaf not counted.",
   "first_break": false,
   "verification": [
    "matched control",
@@ -168,6 +174,12 @@
     "role": "solution",
     "note": "table rebuilt from the glosses and tested; bare runs of f. 23 read; letter dated",
     "date": "2026-12-22"
+   },
+   {
+    "who": "tomokiyo",
+    "role": "prior solution",
+    "note": "rebuilt and published the table of this cipher from the glosses of the same volume (Cryptiana, 2021); no reading of f. 23",
+    "date": "2021-03-20"
    }
   ],
   "gaps": [
@@ -185,7 +197,7 @@
     "language": "fr",
     "state": "read in part",
     "summary": "On his way back into France with troops, Mazarin waits two days at Epernay for his cannon. Most of the troops have marched so as to be at Méry-sur-Seine in two days, where he means to cross. He asks the abbé Fouquet for five or six trusted men for his guards.",
-    "read_share": 0.943
+    "read_share": 0.923
    }
   ],
   "key_file": "key.tsv",
