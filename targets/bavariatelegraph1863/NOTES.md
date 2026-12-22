@@ -1,8 +1,100 @@
-# Bavarian telegraph code, Vienna legation, 1863-64 (BayHStA, Gesandtschaft Wien 1704 and 1705): a partial key from clear texts of the time
+# Bavarian telegraph code, Vienna legation, 1863-67 (BayHStA, Gesandtschaft Wien 1704, 1705, 1706 and 1708): partial keys from clear texts of the time
 
-Status: **already solved at the time, except one telegram that is not read; partial key recovered here**; no write-up. Nine pieces in one four-figure code pass between the Bavarian Foreign Ministry or the King's cabinet at Munich and the Bavarian legation at Vienna. Eight have a clear text of the time in the same two volumes, so nothing here is a text read for the first time. The ninth, the telegram of 28 April 1863, has none and is **not read**.
+Status: **mostly already known from clear texts of the time; four telegrams of 1866-67 without one are read in part; the telegram of 28 April 1863 is not read; partial keys recovered here**; no write-up. The target keeps its first name. Two sets of pieces in one four-figure code:
 
-Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the key against the images.
+- **1863-64**, nine pieces (volumes 1704 and 1705): the sections from "Documents" on.
+- **1865-67**, twenty-five pieces (volumes 1706 and 1708): the next section.
+
+No claim is made that any of these texts is read for the first time: the main editions could not be opened.
+
+Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the keys against the images.
+
+## The telegrams of 1865-67: the same code
+
+Gesandtschaft Wien 1708 is the legation's political correspondence of 1866; image 275 carries a telegram of 4 April 1867. Count Bray was the envoy; Baron von der Pfordten the minister at Munich, Daxenberger his deputy in July 1866. Gesandtschaft Wien 1706 is that of 1865.
+
+| Id | Volume, image | Date | From, to | Groups | In the measured key | With the added values | Clear text of the time |
+|---|---|---|---|---|---|---|---|
+| 1865_364 | 1706, image 364, left | 25 Oct 1865 | Bavarian legation, Vienna to Pfordten, Munich | 32 | 24 | 32 | yes |
+| 1866_379 | 1708, image 379 | 27 Apr 1866 | Pfordten, Munich to Count Bray, Vienna | 10 | 8 | 8 | **none** |
+| 1866_373 | 1708, image 373 | 5 May 1866 | Pfordten, Munich to Count Bray, Vienna | 14 | 12 | 12 | **none** |
+| 1866_372 | 1708, images 372 and 374 | 5 May 1866 | Count Bray, Vienna to Pfordten, Munich | 10 | 10 | 10 | yes |
+| 1866_360 | 1708, image 360 | 4 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 23 | 13 | 23 | yes |
+| 1866_352 | 1708, image 352, right | 10 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 22 | 21 | 21 | yes |
+| 1866_341 | 1708, image 341 | 12 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 49 | 34 | 44 | none for the first 29 groups |
+| 1866_342 | 1708, image 342 | 12 or 13 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 59 | 52 | 52 | yes, in part |
+| 1866_345 | 1708, image 345 | 13 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 30 | 25 | 25 | yes |
+| 1866_348 | 1708, images 348-349 | 13 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 59 | 52 | 54 | yes |
+| 1866_334 | 1708, images 334-335 | 15 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 65 | 62 | 62 | yes |
+| 1866_340 | 1708, image 340 | 15 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 60 | 40 | 57 | yes |
+| 1866_339 | 1708, image 339 | 16 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 34 | 24 | 31 | yes |
+| 1866_336 | 1708, image 336 | 17 Jul 1866 | Pfordten, Munich to Count Bray, Vienna | 52 | 37 | 52 | yes |
+| 1866_332 | 1708, images 332-333 | 17 and 18 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 101 | 91 | 93 | yes, in part |
+| 1866_331 | 1708, image 331 | 20 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 23 | 22 | 22 | yes |
+| 1866_326 | 1708, images 326-327 | 21 Jul 1866 | Count Bray, Vienna to Pfordten, Munich | 52 | 44 | 45 | yes, in part |
+| 1866_314 | 1708, image 314 | 21 or 22 Jul 1866 | Count Bray, Vienna to Foreign Ministry, Munich | 32 | 23 | 24 | yes, in part |
+| 1866_325 | 1708, image 325 | 22 Jul 1866 | Munich to Bavarian legation, Vienna | 77 | 44 | 76 | yes |
+| 1866_320 | 1708, images 320-321 | 24 Jul 1866 | Daxenberger, Munich to Bavarian legation, Vienna | 119 | 66 | 113 | yes |
+| 1866_312 | 1708, images 312-313 | 26 Jul 1866 | Daxenberger, Munich to Count Bray, Vienna | 73 | 60 | 64 | yes, in part |
+| 1866_303 | 1708, images 303-304 | 27 Jul 1866 | Daxenberger, Munich to Bavarian legation, Vienna | 103 | 65 | 95 | yes, in part |
+| 1866_346 | 1708, images 346-347 | July 1866, no day | Count Bray, Vienna to Pfordten, Munich | 63 | 59 | 59 | yes, in part |
+| 1866_284 | 1708, image 284 | no date, July 1866? | Count Bray, Vienna to Munich | 10 | 10 | 10 | yes |
+| 1867_275 | 1708, image 275, foot of the sheet | 4 Apr 1867 | Count Bray, Vienna to Prince Hohenlohe, Munich | 30 | 15 | 21 | **none** |
+
+**Already known from their clear text of the time**: all but the four below. Where the draft or the gloss has holes, the piece is marked "read in part".
+
+**Without a clear text, read in part** (letters in square brackets are guesses from the context, never sure; numbers are groups without a value):
+
+| Id | With the key | Open |
+|---|---|---|
+| 1866_373 | Est-il [2970] que tout[e l'] armée autrichien[ne] est [2547]se en état de guerre ? | 2 of 14 |
+| 1866_341, first 29 groups | Les forces prussien[nes] sont [2536]. Nous somm[es] [1337] du huit[ième] de [1786] [3284]. L'armistice est d'une urgence grand[e]. Dans huit jours les Prussiens seront à (Vienne ...) | 4 of 29 |
+| 1866_379 | Si l'Autriche veut [la] guerre, elle [1297] a abandon[...] par [1383]. | 2 of 10 |
+| 1867_275 | On ne croit pas [204?] à un[e] guerre [3268]. Si elle [2262]ait, l'Autriche est [2671] à rester [3204] et [1098]ait [272?] les [3044] ses résolution[s] [249?]. | 9 of 30, three cut at the edge |
+
+1866_373 and 1866_379 use values of the measured key only; 1866_341 and 1867_275 also use values that are not measured. Bray's telegram of the same 5 May 1866 (1866_372: "Armement très considérable, mais pas encore pour l'armée entière") would fit as the answer to 1866_373. **That is a hint, not a proof.** No name is proposed for 1383.
+
+Image 268 (undated, Malaisé for General von der Tann) has nine groups of letters in another system and is left out. Images 353, 354, 357 and 359 are in clear.
+
+### Two keys, kept apart
+
+- `key_1866_measured.tsv`: **364 values, frozen, then measured once.** It is the table of 1863-64 with the values of fourteen pieces of 1866; each value names its piece. S (153) = at least two agreeing uses; P (211) = one. It is given as measured, so three errors found later stand in it with a note (1258, 1917, 3247).
+- `key_1866_added.tsv`: **135 values added after the measurements, each marked "not measured"**: 128 from the test pieces, 7 from Wien 1706, image 364. Three measured values are withdrawn at the same time as contradicted, so the working table went from 364 to 489 (a net 125) and then to 496.
+- `key.tsv` stays the table of 1863-64, with the corrections given under "Key".
+
+**Contradictions left open**: 1354 pourra (image 313) or pousse (340); 2450 verra (346) or voix (304); 2754 belligérantes (346) or ennemi (304); 2416 on (348) or Italie (360).
+
+### Measurements
+
+The score counts the known values that can be placed in order in the clear text. **It is not a share of words read.** The bar, written down before: at least 10 known groups, a score of 0.85 and 0.30 above the best of 2000 permuted keys. None of the permuted keys reached any observed score.
+
+| Test | Known groups | In place | Best of 2000 permuted keys | Bar |
+|---|---|---|---|---|
+| Table of 1863-64 (148 values) on images 303, 304 and 284 | 40 | 37 (0.925) | 0.500 | met |
+| **Main test: 364 values on telegram 5926 (images 303-304, 103 groups)** | 65 | 58 (**0.892**) | 0.308 | met |
+| Same, only the 219 values new in 1866 | 27 | 23 (0.852) | 0.333 | met |
+| 1866_339 | 20 / 24 | 0.950 / 0.958 | 0.450 / 0.375 | met |
+| 1866_340 | 37 / 40 | 0.919 / 0.950 | 0.351 / 0.350 | met |
+| 1866_336 | 36 / 37 | 0.944 / 0.946 | 0.361 / 0.351 | met |
+| 1866_320 | 62 / 66 | 0.984 / 0.985 | 0.371 / 0.348 | met |
+| 1866_325 | 41 / 44 | 0.976 / 0.955 | 0.488 / 0.455 | met |
+| 1866_360 | 13 | 11 (**0.846**) | 0.462 | **missed** (below 0.85) |
+| **Later control: 1865_364 (Wien 1706), 364 values** | 24 of 32 | 23 (**0.958**) | 0.375 | met |
+| Same, only the values new in 1866 | 7 | 7 | 0.571 | too few to count |
+
+Two figures stand for the two transcriptions. The last piece is the best control: it is of another year and volume, and its protocol was hashed before the operator had seen the sheet, its figures or its text. Its one value out of place is 2045, "l'autriche", where the text has "d'Autriche": the article is not part of the group.
+
+**Limits**
+- All freezes are local, without an outside time stamp: by this repository's convention these tests are indicative.
+- The gloss of images 303-304 and the clear texts of 317, 334, 337, 338 and 360 had been seen before the table was made. They gave no value of the measured key.
+- Two transcriptions by separate Claude agents agree on 1116 of 1182 groups (0.944), and on 32 of 32 for 1865_364. The second is the one in `transcription/`. **No person has read any of it.**
+- The addendum to the second protocol took one line (1866_373 and 1866_379 dropped for want of a clear text) after the table was frozen and before the measurement; its valid hash is the one in `GEL-test2.sha256`.
+
+Everything is in `verification/1866/` (in French): protocols, hashes, both transcriptions, tables, scripts, results. The scripts name the folder of 1863-64 as it stood on the contributor's machine; the same files are in `verification/`.
+
+# The pieces of 1863-64
+
+Nine pieces in the same code pass between the Bavarian Foreign Ministry or the King's cabinet at Munich and the Bavarian legation at Vienna. Eight have a clear text of the time in the same two volumes. The ninth, the telegram of 28 April 1863, has none and is **not read**.
 
 ## Documents
 
@@ -132,7 +224,16 @@ No record seen concerns Gesandtschaft Wien 1704 or 1705.
 
 Cryptiana: the site's article index (https://cryptiana.web.fc2.com/code/crypto.htm) and the 23 pages linked in its sections "German (and Germanic) Ciphers" and "Telegraph Codes" were searched for whole words. Gesandtschaft Wien, Bayerisches Hauptstaatsarchiv, Schrenck, Bray, Pfistermeister and Bavière: 0 pages. 1863: 1 page (the index: a cipher of the American Civil War). Bavaria: 1 page (`german.htm`, 20 occurrences, all about the 16th century or the Napoleonic age). The other pages of the site were not searched. One web search restricted to Cryptiana (site and blog) with these names returned only the forum's front page, nothing on this code.
 
+### Searches for 1865-67, 22 Dec 2026
+
+- **Not opened, so nothing is claimed about them**: H. von Srbik, *Quellen zur deutschen Politik Österreichs 1859-1866*, vol. V (1865-66, in two parts; library records seen, no text online); *Die auswärtige Politik Preußens 1858-1871*, vols VI to X (no text online; a publisher's extract of the volume for April to August 1866 is listed but its host did not answer). The dates to look up are 28 April 1863, 25 October 1865, 27 April, 5 May and 12 July 1866, and 4 April 1867. The Internet Archive has neither title under a title search; HathiTrust refused the automated request (403) and Google Books its search quota, and neither was tried another way.
+- Opened by an earlier search: Bray-Steinburg, *Denkwürdigkeiten* (1901), chapter on 1866, in a poor machine text: no telegram found. Hohenlohe, *Denkwürdigkeiten* I (1907): not conclusive for April 1867.
+- DECODE (public list, "Exact match"): Wien 1708 0, Gesandtschaft Wien 0, Pfordten 0, Daxenberger 0, Hohenlohe 0, Bray 3 (the same as below), 1866 and 1867 one each, by record number only; 1708 matches a date in British Library papers. The rows seen under "Bavaria Main State Archive" are Kurbayern Äußeres Archiv 4591.
+- Cryptiana: the index and the 298 pages it links in the same folder: Wien 1708, Gesandtschaft Wien, Hauptstaatsarchiv, Pfordten, Daxenberger and Hohenlohe on none. The blog was not searched.
+
 ## Transcription doubts
+
+For 1865-67 see the DOUBTS lines in `verification/1866/`. For 1863-64:
 
 - 2311 (v477, third line, twelfth group) - read: 2311; checked: image, second reader; second reader has 1311?; the first figure is between 1 and 2, undecided.
 - 1646 (v602, second line) - read: 1646; checked: image, second reader; second reader has 2646?; undecided.
@@ -144,7 +245,7 @@ Cryptiana: the site's article index (https://cryptiana.web.fc2.com/code/crypto.h
 ## Remaining gaps
 
 - v172: no clear text. The place to look is the Foreign Ministry's own file (MA) on the Greek succession or its correspondence with Vienna, April 1863; shelfmark not found.
-- The other Bavarian legations may hold telegrams in the same code with a clear text. Seen in catalogue extracts, not opened: Gesandtschaft London 349 (political correspondence, 1863), Gesandtschaft Athen 746 (1860-1862). No shelfmark found for Vienna 1865 and 1866, or for the political files of 1863 of Paris and Berlin.
+- The other Bavarian legations may hold telegrams in the same code with a clear text. Seen in catalogue extracts, not opened: Gesandtschaft London 349 (political correspondence, 1863), Gesandtschaft Athen 746 (1860-1862). No shelfmark found for the political files of 1863 of Paris and Berlin.
 - 96 values seen only once, and the groups left out for want of a sure cut.
 
 ## Files in `verification/`
