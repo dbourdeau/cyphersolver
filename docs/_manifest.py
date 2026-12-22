@@ -1383,6 +1383,11 @@ PAGES = [
          blurb='A short note of 135 numbers enclosed in a letter of Mikl&oacute;s Bethlen, printed in Jankovics&rsquo;s 1987 edition without a decipherment and listed as unresolved by L&aacute;ng. Craig Vander Galien (with AI tools) fitted a number-for-letter key to the first four printed rows with a Hungarian letter model and tested it on the last three; 21 of 22 words are read. Bal&oacute; L&aacute;szl&oacute; has returned from the Grand Vizier, the matter is postponed, and a fuller account will follow.',
          quote='&ldquo;Bal&oacute; L&aacute;szl&oacute; az f&#337;vez&eacute;rt&#337;l megj&ouml;tt&rdquo;',
          rights='MNL OL P 659, 29. csomo, no. 740, via the printed edition of J. Jankovics (RMPE 6, 1987); transcription, key and reading by Craig Vander Galien with AI tools (PR #1872)'),
+    dict(slug='texeira1670', footer_date='December 2026', label='Swedish letter to Rome 1670', year='August 1670', y=1670.62, place='Rome (received)', st='solved', stt='key recovered',
+         title='A Swedish cipher letter to Queen Christina&rsquo;s circle in Rome, 1670',
+         blurb='A letter in Swedish, received in Rome on 13 August 1670 and kept in Queen Christina&rsquo;s Azzolino collection. Most of it is in a two-digit cipher, and Viktor Kvant recovered the key from the digits alone. A servant of the Queen complains that her Governor-General wants someone more obedient in the post, and asks a brother in Rome for help. 176 of 184 cipher words are deciphered; nobody in it is identified yet.',
+         quote='&ldquo;Det &auml;r en elak recompans&rdquo;',
+         rights='Image: Riksarkivet, Stockholm (Public Domain Mark); transcription and key: Viktor Kvant, Zenodo 10.5281/zenodo.24869570 (CC BY 4.0)'),
     dict(slug='hesse1672', label='Hamburg despatch to Kassel 1672', year='1672', y=1672.4, place='Hamburg &rarr; Kassel', st='partial', stt='key matched, partial',
          title='A Hamburg despatch to the Hessian chancellor, 4/14 May 1672',
          blurb='A German despatch from Hamburg to the chancellor at Kassel (HStAM 4 f D&auml;nemark Nr. 125; HCPortal 494, &ldquo;partially solved&rdquo;), with 26 code numbers glossed by a second hand and two short letter-cipher passages. The letter table of a Hessian key of 1666 filed elsewhere in Marburg (HCPortal key 255) reads both passages; one five-sign word stays without sense. Denmark, Brandenburg and Brunswick in the spring of the Dutch War.',
@@ -4551,6 +4556,11 @@ PAGES = [
          blurb='A holiday postcard of 2 September 1904 to Miss Powditch at Southwold, written wholly in a pencil sign alphabet. The key was fitted to the signs, starting from five values guessed in an earlier attempt, and 21 of the 24 words read: thanks for a postcard, a pretty place, send another soon, signed Sid. Three single letters stay open, and the message is too short for a statistical test.',
          quote='&ldquo;Dear Hilda, thanks for P.C. You would like to be here.&rdquo;',
          rights='HCPortal collection, cryptogram 1482 (pc_hcp_163), images linked, not reproduced; key and reading by Craig Vander Galien with AI assistance'),
+    dict(slug='scherer1905', footer_date='December 2026', label='&ldquo;Ring&rdquo; to Hugo Scherer Jr. 1905', year='1905', y=1905.83, place='Mexico City &rarr; Paris and Marienbad', st='found', stt='existing decipherment, one of two',
+         title='&ldquo;Ring&rdquo; to Hugo Scherer Jr.: two telegrams in a private code, 1905',
+         blurb='Two telegrams from the papers of the Mexican finance minister Limantour, in a private code of dictionary words. Vincent Johansson found the decode sheet of the time for the one to Paris: all 14 code words, asking about a railway merger that the Speyer bank may be hiding. In the one to Marienbad, on selling Mexican dollars to Russia for its coinage, 6 of 15 code words have a value, and it is not read.',
+         quote='&ldquo;Mexican Government are willing to protect them and will give subvention&rdquo;',
+         rights='Text only: the CEHM-Carso images (CDLIV.2a.1905.9.44, visor.cehm.org.mx) are linked, not reproduced; key table and alignment by Vincent Johansson (issue #2975)'),
     dict(slug='turel7269', label='Cl&eacute;ment to Aim&eacute;e Turel', year='undated', footer_date='December 2026', y=1905.0, place='? &rarr; Le Versoud', st='solved', stt='key from the ciphertext',
          title='Postcard from Cl&eacute;ment to Aim&eacute;e Turel at Le Versoud, undated',
          blurb='An undated French postcard, printed in 2007 in the Belgian magazine Cartafana Canard as a puzzle, with ten digits and letters standing for ten letters and the rest in clear. A guessed opening gave a first key, and a search on the last lines alone with a French letter model recovered all ten values; 66 of 68 words read: Cl&eacute;ment will soon speak to Aim&eacute;e in person and sends her a wagonful of kisses.',
@@ -6135,6 +6145,7 @@ IMAGES['oxfords1921'] = None
 IMAGES['haia1907'] = ('haia1907_no2.jpg', 'Telegram no. 2 from Rio Branco to Rui Barbosa, 11 June 1907', 'Funda&ccedil;&atilde;o Casa de Rui Barbosa, Arquivo Rui Barbosa, RB CH 2/2-28, via app.docvirt.com (page 47510)')
 IMAGES['frias1839'] = ('frias1839_cipher.jpg', 'The cipher lines of the letter of 10 July 1839', 'Biblioteca Nacional de la Rep&uacute;blica Argentina, Papeles de Fr&iacute;as 11.979, facsimile in Revista de la Biblioteca Nacional vol. V no. 20 (1941), PDF p. 96, via bn.gob.ar')
 IMAGES['karl12-1706-rehnskiold'] = ('karl12-1706-rehnskiold_lead.jpg', 'Cipher lines of Karl XII&rsquo;s dispatch, image 0325', 'Riksarkivet, Stockholm, SE/RA/710002/-/7, image A0069169_00325 (Public Domain Mark)')
+IMAGES['texeira1670'] = ('texeira1670_lead.jpg', 'The end of the clear opening and the first three lines of cipher', 'Riksarkivet, Stockholm, K 419 (Nr 26), image R0003795_00291 (Public Domain Mark)')
 IMAGES['orlyk1713'] = ('orlyk1713_lead.jpg', 'Cipher runs with the contemporary Latin written above them, image 0141', 'Riksarkivet, Stockholm, SE/RA/2113/2113.2/2, image R0000481_00141 (Public Domain Mark)')
 IMAGES['arroyo1865'] = None
 IMAGES['diaz1886'] = None
@@ -6226,6 +6237,7 @@ IMAGES['lionne1670'] = None
 IMAGES['croissy1660'] = ('croissy1660_f73r.jpg', 'F. 73r, the first five cipher lines: numbers with marks over them, drawn signs and the clear word &ldquo;point&rdquo;', 'Biblioth&egrave;que nationale de France, Baluze 178 f. 73r, via Gallica (btv1b9001581s, view 178)')
 IMAGES['crommon1672'] = ('crommon1672_0569.jpg', 'Scan 0569, left page: the passages opened by the capitals O and T', 'Nationaal Archief, The Hague, States General 1.01.02 inv. 11670, scan 0569 (left page), via the archive&rsquo;s viewer')
 IMAGES['campana1540'] = None
+IMAGES['scherer1905'] = None
 IMAGES['torniello1526'] = None
 IMAGES['figaro1893rmay'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')

@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "letter_291",
-   "read": "read in part",
+   "read": "read",
    "shelfmark": "Stockholm, Riksarkivet, Azzolinosamlingen, K 419 (Nr 26), Lettres de Texeira I (image series R0003795), image 291",
    "date": "received Rome 13 Aug 1670",
    "year": 1670,
@@ -90,7 +90,7 @@
    "AI agents named by the contributor in his deposit (not checked); maintainer replay by Claude (AI agent); 17 Dec 2026 10x zoom re-read by AI agent"
   ],
   "first_date": "2026-12-03",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -205,6 +205,27 @@
    "kind": "verification",
    "what": "Review round 21 (PR #2620, AI agent review): the 12 chains of 17 Dec and chains 11.5, 20.5, 25.3 and 27.4 compared with the full-size scan R0003795_00291. The 12 agree; 11.5 is hwad (now read); 20.5 lid and 27.4 hiälö are writer's slips (now holes); 25.3 stays read. Count 178/184 -> 177/184 (96.2%), 7 holes.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "All 21 cipher lines read again on the full-size scan, unsure chains digit by digit (AI agent): 10.11 is giöra and 27.2 tiänare; 19.1 maintinerat has one digit under a blot and becomes a hole. Count 177/184 -> 176/184 (95.7%), 8 holes. docs/_replay.py: 181 of 188 words exact, 7 marked, none unmarked.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "K 419 images 229-494 paged as contact sheets: no other page in cipher and no decipherment. With the sweep of November 2026 the whole volume has been looked at.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "532 number keys of the repository with at least ten of the 25 pairs compared with the table: best 5 of 21 pairs; Christina's table of 1672 (delmonte1672) 1 of 18.",
+   "result": "failed"
   }
  ],
  "outcome": {
@@ -238,20 +259,20 @@
    "verdict": "pass",
    "notes": "claimed per-occurrence score -3.271; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.316"
   },
-  "class": "read in part",
+  "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "The contributor's solver recovered the 25 values from the clean chains alone under a plan that barred clues from the clear opening and the context; the dotted abbreviations were decoded afterwards as a check. Replayed here with his key unchanged.",
-  "key_evidence": "Blind solve 3.34 bits per character against 50 shuffled nulls (best 5.52; contributor); unicity distance 46 letters against 524; 177 of 184 words (96.2%) read as Swedish sense via unchanged key.tsv; docs/_validate.py verdict pass (z 7.1 random, z 19.3 shuffled refit); dotted groups give h.e., h.k.m., k.b., k.m.",
+  "key_evidence": "Blind solve 3.34 bits per character against 50 shuffled nulls (best 5.52; contributor); unicity distance 46 letters against 524; 176 of 184 words (95.7%) read as Swedish sense via unchanged key.tsv; docs/_validate.py verdict pass (z 7.1 random, z 19.3 shuffled refit); dotted groups give h.e., h.k.m., k.b., k.m.",
   "first_break": "unknown",
   "contribution": [
    "transcription",
    "key recovered"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, replay/make_reading.py, verify_replay.py (177/184 = 96.2% words, 7 holes)",
+  "fraction_read_source": "reading.txt, replay/make_reading.py, verify_replay.py (176/184 = 95.7% words, 8 holes)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.962,
+  "fraction_read": 0.957,
   "verification": [
    "statistical test"
   ],
@@ -267,38 +288,39 @@
   ],
   "gaps": [
    {
-    "item": "5 illegible, smudged or miswritten words (24.2 ink-cancelled chain, 28.1 brown smudge over 85 in contractet, and the writer's slips 12.2 radlr for rader, 20.5 lid for wid, 27.4 hiälö for hiälp)",
+    "item": "24.2 (six digits struck out by the writer), 19.1 maintinerat and 28.1 contractet (one digit each under a blot)",
     "blocker": "illegible",
-    "detail": "checked on the 2,528 px scan (17 and 21 Dec 2026)"
+    "detail": "checked on the full-size scan, 17, 21 and 22 Dec 2026"
    },
    {
-    "item": "2 minor word holes (10.9 single-occurrence pair 25 in excellentu, 24.8 befodrat)",
-    "blocker": "workable",
-    "detail": "pair 25 needs a second letter in the same table"
+    "item": "four words the writer misspelled in cipher: 12.2 radlr (rader), 20.5 lid (wid), 24.8 befodrat (befordrat), 27.4 hiälö (hiälp)",
+    "blocker": "too-short",
+    "detail": "the digits are clear; there is no second copy to correct them from"
    },
    {
-    "item": "writer, addressee, Governor-General and Erik Sparre not identified; print search (Nygren 1923, HSH, DECODE)",
-    "blocker": "workable"
+    "item": "10.9 excellentu: pair 25 occurs once",
+    "blocker": "too-short",
+    "detail": "no other page of the volume uses the table"
    }
   ],
   "texts": [
    {
     "doc": "letter_291",
-    "reading_review": {"grade": "B", "by": "PR review of #2620 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read as sentences: continuous 17th-century Swedish from 'men iag seer af alla saker' to 'lofwandes h.e. et annat igen'. The 12 chains settled on 17 Dec, and 11.5, 20.5, 25.3 and 27.4, were compared with the full-size scan R0003795_00291: the 12 agree; 11.5 is hwad; 20.5 (lid for wid) and 27.4 (hiälö for hiälp) are writer's slips and count as holes. 177 of 184 words. The other chains were not re-checked on the scan."},
+    "reading_review": {"grade": "B", "by": "write-up review (AI agent, for the maintainers), after the PR review of #2620 of 21 Dec 2026; not a person", "date": "2026-12-22", "note": "Read as sentences: continuous 17th-century Swedish from 'Men iag seer af alla saker' to 'lofwandes h.e. et annat igen', translated. All 21 lines read again on the full-size scan R0003795_00291. 176 of 184 words; the eight holes fall in separate sentences or clauses, and seven of them are plain from the sense."},
     "label": "Cipher letter received in Rome 13 Aug 1670, K 419 image 291",
-    "transcription": "transcription.txt",
-    "decryption": "replay/decode.out",
-    "reading": "reading.txt",
+    "transcription": "transcription_checked.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading_sv.md",
     "language": "sv",
-    "state": "read in part",
-    "read_share": 0.962,
+    "state": "read",
+    "read_share": 0.957,
     "cipher_words": 184,
-    "holes": 7,
-    "summary": "The writer complains that His Excellency the Governor-General means to put someone in his stead who depends on him and not on Queen Christina, notes what kind of controller he has over the correspondence, asks his brother to obtain Her Royal Majesty's written order so they can correspond about what transpires, reflects that a good conscience must console an honest servant against an evil recompense, and reports that the King has taken the lawman's office back from the Governor-General and granted it to Erik Sparre.",
+    "holes": 8,
+    "summary": "The writer complains that the Governor-General wants someone in the writer's place who depends on the Governor-General alone and not on Queen Christina. The writer asks a brother in Rome to get the Queen's written order that the two may correspond, says that a good conscience must console an honest servant, and reports that the King has taken the lawman's office from the Governor-General and given it to Erik Sparre.",
     "translation": "translation_en.txt"
    }
   ],
-  "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Updated 17 Dec 2026 with 12 image-verified chains on the 2,528 px scan (178/184); the review of PR #2620 (21 Dec 2026) compared these and four more chains with the scan: 177/184 = 96.2%, 7 holes, grade B. Held at read in part because the siblings in K 419 and prior print are unsearched.",
+  "notes": "Issue #1314 (deposit 6 of 7, research/kvant_zenodo_2026-12-05/INDEX.md). Counts: 166/184 on 11 Dec 2026, 178 on 17 Dec, 177 on 21 Dec (review of PR #2620), 176 on 22 Dec (19.1 counted as a hole): 95.7%, 8 holes, grade B. Classed read on 22 Dec 2026, when the rest of K 419 had been paged without finding another page in this table.",
   "key_file": "key.tsv"
  }
 }

@@ -1,6 +1,23 @@
 {
  "keys": [
   {
+   "id": "k-kvant-texeira1670",
+   "label": "Two-digit letter table of a Swedish letter to Rome, 1670 (25 numbers)",
+   "kind": "scholar's key",
+   "by": "Viktor Kvant, with AI agents",
+   "year": 1670,
+   "found": 2026,
+   "note": "One two-digit number with an odd second digit for each letter; recovered from the ciphertext alone. Number 25 occurs once and is not fixed. targets/texeira1670/key.tsv; Zenodo 10.5281/zenodo.24869570."
+  },
+  {
+   "id": "k-scherer1905",
+   "label": "Private word code of Hugo Scherer Junior y Cia., 1905 (42 code words)",
+   "kind": "rebuilt here",
+   "by": "Vincent Johansson",
+   "year": 1905,
+   "note": "Dictionary words of several languages for words, phrases, names and sums; 42 values taken from the typed decode sheets of 30 October and 27 November 1905 (CEHM-Carso CDLIV.2a.1906.8.150 and 149). targets/scherer1905/key.tsv."
+  },
+  {
    "id": "k-campana1540",
    "label": "Niccolò Campana's cipher, 1539-1540",
    "kind": "rebuilt here",
@@ -9358,6 +9375,18 @@
  ],
  "links": [
   {
+   "key": "k-kvant-texeira1670",
+   "target": "texeira1670",
+   "how": "rebuilt from",
+   "note": "Recovered from this letter alone; 176 of 184 cipher words."
+  },
+  {
+   "key": "k-scherer1905",
+   "target": "scherer1905",
+   "how": "rebuilt from",
+   "note": "Values taken from the decode sheets of the time: 14 of 14 code words of the Paris telegram, 6 of 15 of the Marienbad one."
+  },
+  {
    "key": "k-campana1540",
    "target": "campana1540",
    "how": "read unchanged",
@@ -15665,6 +15694,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-scherer1905"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-campana1540"
