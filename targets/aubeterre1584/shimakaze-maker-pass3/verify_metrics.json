@@ -1,0 +1,180 @@
+{
+  "pass3_verified_lines": 20,
+  "zero_unmarked_edits_verified_lines": 20,
+  "token_stats": {
+    "tier1_strict_cross_letter": {
+      "total_active_tokens": 292,
+      "f68v_tokens": 218,
+      "f70r_tokens": 74,
+      "distinct_active_labels": 65,
+      "mapped_labels": 56,
+      "unmapped_labels": 9,
+      "unmapped_label_counts": {
+        "9Q": 1,
+        "?": 1,
+        "AL": 1,
+        "BB": 1,
+        "BT": 2,
+        "DM": 2,
+        "UU": 1,
+        "X8": 1,
+        "c": 1
+      },
+      "mapped_tokens": 281,
+      "mapped_tokens_pct": 96.23,
+      "letter_and_code_tokens": 268,
+      "null_tokens": 13,
+      "unmapped_tokens": 11
+    },
+    "tier2_no_singletons": {
+      "total_active_tokens": 292,
+      "f68v_tokens": 218,
+      "f70r_tokens": 74,
+      "distinct_active_labels": 65,
+      "mapped_labels": 58,
+      "unmapped_labels": 7,
+      "unmapped_label_counts": {
+        "9Q": 1,
+        "?": 1,
+        "AL": 1,
+        "BB": 1,
+        "UU": 1,
+        "X8": 1,
+        "c": 1
+      },
+      "mapped_tokens": 285,
+      "mapped_tokens_pct": 97.6,
+      "letter_and_code_tokens": 270,
+      "null_tokens": 15,
+      "unmapped_tokens": 7
+    },
+    "tier3_full_reconciled": {
+      "total_active_tokens": 292,
+      "f68v_tokens": 218,
+      "f70r_tokens": 74,
+      "distinct_active_labels": 65,
+      "mapped_labels": 62,
+      "unmapped_labels": 3,
+      "unmapped_label_counts": {
+        "9Q": 1,
+        "?": 1,
+        "AL": 1
+      },
+      "mapped_tokens": 289,
+      "mapped_tokens_pct": 98.97,
+      "letter_and_code_tokens": 274,
+      "null_tokens": 15,
+      "unmapped_tokens": 3
+    }
+  },
+  "word_stats": {
+    "tier1_strict_cross_letter": {
+      "total_cipher_words": 76,
+      "total_cipher_words_if_elisions_split": 79,
+      "sure_words_strict_incl_blot": 66,
+      "holes_strict_incl_blot": 10,
+      "read_share_strict_pct": 86.84,
+      "passes_95_bar_strict": false,
+      "hole_items_strict": [
+        "f68v.l04:mon[?]sieur(1w; unmapped=['?'])",
+        "f68v.l05:prince de Condé(3w; unmapped=['BB'])",
+        "f68v.l06:pourois(1w; unmapped=['UU'])",
+        "f68v.l07:bien(1w; unmapped=['c'])",
+        "f68v.l11:ville(1w; unmapped=['X8'])",
+        "f68v.l13-14:deuoir(1w; unmapped=['DM'])",
+        "f68v.l17:[?9Q AL](1w; unmapped=['9Q', 'AL'])",
+        "f70r.l04:chouse(1w; unmapped=['DM'])"
+      ],
+      "sure_words_excl_scribal_blot": 67,
+      "holes_excl_scribal_blot": 9,
+      "read_share_excl_blot_pct": 88.16,
+      "passes_95_bar_excl_blot": false,
+      "unmapped_boundary_BT_tokens": 2,
+      "read_share_if_BT_counted_as_holes_pct": 84.62
+    },
+    "tier2_no_singletons": {
+      "total_cipher_words": 76,
+      "total_cipher_words_if_elisions_split": 79,
+      "sure_words_strict_incl_blot": 68,
+      "holes_strict_incl_blot": 8,
+      "read_share_strict_pct": 89.47,
+      "passes_95_bar_strict": false,
+      "hole_items_strict": [
+        "f68v.l04:mon[?]sieur(1w; unmapped=['?'])",
+        "f68v.l05:prince de Condé(3w; unmapped=['BB'])",
+        "f68v.l06:pourois(1w; unmapped=['UU'])",
+        "f68v.l07:bien(1w; unmapped=['c'])",
+        "f68v.l11:ville(1w; unmapped=['X8'])",
+        "f68v.l17:[?9Q AL](1w; unmapped=['9Q', 'AL'])"
+      ],
+      "sure_words_excl_scribal_blot": 69,
+      "holes_excl_scribal_blot": 7,
+      "read_share_excl_blot_pct": 90.79,
+      "passes_95_bar_excl_blot": false,
+      "unmapped_boundary_BT_tokens": 0,
+      "read_share_if_BT_counted_as_holes_pct": null
+    },
+    "tier3_full_reconciled": {
+      "total_cipher_words": 76,
+      "total_cipher_words_if_elisions_split": 79,
+      "sure_words_strict_incl_blot": 74,
+      "holes_strict_incl_blot": 2,
+      "read_share_strict_pct": 97.37,
+      "passes_95_bar_strict": true,
+      "hole_items_strict": [
+        "f68v.l04:mon[?]sieur(1w; unmapped=['?'])",
+        "f68v.l17:[?9Q AL](1w; unmapped=['9Q', 'AL'])"
+      ],
+      "sure_words_excl_scribal_blot": 75,
+      "holes_excl_scribal_blot": 1,
+      "read_share_excl_blot_pct": 98.68,
+      "passes_95_bar_excl_blot": true,
+      "unmapped_boundary_BT_tokens": 0,
+      "read_share_if_BT_counted_as_holes_pct": null
+    }
+  },
+  "decode_pass3_lines": {
+    "f68v.l04": "·demon<?>sieurle",
+    "f68v.l05": "·prince de Condé·et·nepartdaupr",
+    "f68v.l06": "esdeluy·ouiepourois",
+    "f68v.l07": "bientrouuerm",
+    "f68v.l08": "oyendelatraperMais",
+    "f68v.l09": "nonpassansmerand",
+    "f68v.l10": "releplusfort·dansla",
+    "f68v.l11": "villede··sainctian",
+    "f68v.l12": "iememetrois·",
+    "f68v.l13": "·uoulontiersande",
+    "f68v.l14": "uoirdeparuenir",
+    "f68v.l15": "·presquesaseu",
+    "f68v.l16": "urerde",
+    "f68v.l17": "nifaillirMaisiedoute<9Q><AL>",
+    "f68v.l18": "queleRoyle·trouuastbon",
+    "f70r.l01": "deme",
+    "f70r.l02": "·randreesclaircydesa",
+    "f70r.l03": "uoulontecarpourmouririe",
+    "f70r.l04": "neuouldroisfairechouse",
+    "f70r.l05": "quiluydespleut··"
+  },
+  "decode_tier1_lines": {
+    "f68v.l04": "<BT>demon<?>sieurle",
+    "f68v.l05": "·<BB>·et·nepartdaupr",
+    "f68v.l06": "esdeluy·ouie<UU>rois",
+    "f68v.l07": "bie<c>trouuerm",
+    "f68v.l08": "oyendelatraperMais",
+    "f68v.l09": "nonpassansmerand",
+    "f68v.l10": "releplusfort·dansla",
+    "f68v.l11": "<X8>de··sainctian",
+    "f68v.l12": "iememetrois·",
+    "f68v.l13": "·uoulontiersande",
+    "f68v.l14": "u<DM>irdeparuenir",
+    "f68v.l15": "<BT>presquesaseu",
+    "f68v.l16": "urerde",
+    "f68v.l17": "nifaillirMaisiedoute<9Q><AL>",
+    "f68v.l18": "queleRoyle·trouuastbon",
+    "f70r.l01": "deme",
+    "f70r.l02": "·randreesclaircydesa",
+    "f70r.l03": "uoulontecarpourmouririe",
+    "f70r.l04": "neuouldroisfairech<DM>use",
+    "f70r.l05": "quiluydespleut··"
+  }
+}
