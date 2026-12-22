@@ -51,7 +51,7 @@ Signs without a row in the key. O = 6 Oct 1552, M = 14 Mar 1553.
 | `th` | ge | O A02: the cipher then has "la ge que" for *la gente que*. It is probably the key's `o+`, badly named by the reader |
 
 ## Limits
-- **One AI reader of the cipher for each letter, no second blind reading here.** No word is called sure. The marked words are listed as {word} in the reading files.
+- **One AI reader of the cipher for each letter, no second blind reading here.** The sign-by-sign check on hand-taken screenshots made for 18 Mar 1549 was not made for these two letters. No word is called sure. The marked words are listed as {word} in the reading files.
 - The reader had seen the NOTES, which quote a few words of both letters.
 - The sense was in view while signs were being named, so look-alikes (`on` fo / `n-o` al; low dots as value or as cancellation) were sometimes chosen by the sense. The sign files say where.
 - 14 Mar 1553 is not a virgin test: WAINUT made a rough pass (`../wainut/`), Andrew Beling fitted sign labels on it (`../beling_march1553/`), and closed PR #1012 (Brice Dudout) has a double-blind transcription in other sign names, 176 edits on 865 letters under its own measure. None of those transcriptions or decodes was opened for this one. The two measures are not directly comparable. The comparison sign by sign with #1012 is not done.
