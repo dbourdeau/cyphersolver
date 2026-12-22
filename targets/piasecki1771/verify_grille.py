@@ -152,12 +152,14 @@ def main() -> int:
     # 2. Load corpora
     enc_v16 = encode_pages(load_pages([HERE / "transcription_v16.txt"]))
     enc_v26 = encode_pages(load_pages([HERE / "transcription_v26d.txt"]))
+    enc_v27 = encode_pages(load_pages([HERE / "transcription_v27.txt"]))
     enc_b4 = encode_pages(load_pages([HERE / fn for fn in BLIND_FILES]))
 
     base_v16 = score_grid(g, enc_v16, table)
     base_v26 = score_grid(g, enc_v26, table)
+    base_v27 = score_grid(g, enc_v27, table)
     base_b4 = score_grid(g, enc_b4, table)
-    print(f"SCORES (pl-modern o4 ns): v16={base_v16:.5f}  v26d={base_v26:.5f}  blind4={base_b4:.5f}")
+    print(f"SCORES (pl-modern o4 ns): v16={base_v16:.5f}  v26d={base_v26:.5f}  v27={base_v27:.5f}  blind4={base_b4:.5f}")
 
     # 3. Matched controls (N=500 random consecutive C4_CCW & within-row permutations)
     rng = np.random.default_rng(SEED)

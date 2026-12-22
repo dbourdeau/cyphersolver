@@ -3,12 +3,12 @@
 - **Date:** 2026-12-21
 - **Contributor:** Jakub Frąckiewicz (`@KubaFracek`)
 - **Claim:** `#2712` (catalogues `4938` & `4980`, active until 1 Jan 2027)
-- **Scope:** Independent verification of the published Stage 24 `C4_CCW` turning grille (`key.tsv`), full zoomed visual audit of all `16` `[?]`-marked spans in `#4938`, visual check of `4980_p3 R04` (`senatorskiey` / `konfidencya,`), targeted visual audit of short `[?]` spans in `#4980`, and transparent logging of every departure from the prior `transcription_v26d.txt`.
+- **Scope:** Independent verification of the published Stage 24 `C4_CCW` turning grille (`key.tsv`), full zoomed visual audit of all `16` `[?]`-marked spans in `#4938`, visual check of `4980_p3 R04` (`senatorskiey` / `konfidencya,`), targeted visual audit of short `[?]` spans in `#4980`, and transparent logging of every departure from the preserved `transcription_v26d.txt` (`56394e10...`) into `transcription_v27.txt` (`fcefb2dc...`).
 - **Policy:** No hallucinated or forced readings. Every resolved `[?]` span is backed by 3x–5x Lanczos crops from the full-resolution AP Łódź scans (`4938_10.jpg` `2540×3150`, `4938_11.jpg` `2540×3156`, `4980_2.jpg` `2970×3648`, `4980_3.jpg` `2437×3187`, `4980_4.jpg` `2485×3190`, `4980_5.jpg` `2455×3127`). `verification/` and `transcription_v16.txt` were kept byte-for-byte untouched. Status remains honestly `not read` / `decoded, not read` (no self-graded `reading_review`).
 
 ## 1. Grille Verification (`verify_grille.py`, `lang.lm` `pl-modern` order-4 unspaced)
 - **Geometry:** `counts=[100, 100, 100, 100]`, `hadj=0`, `vadj=0`, `c4_cells=400/400`, `strict_C4_CCW=True` (chronological order `3 -> 0 -> 2 -> 1`).
-- **Scores:** unedited `v16=-2.71885`, audited `v26d=-2.54266`, `blind4=-2.79973` (first-pass `#4937`, `#4939`, `#4679`, `#4681`).
+- **Scores:** unedited `v16=-2.71885`, restored `v26d=-2.54266`, audited `v27=-2.54958`, `blind4=-2.79973` (first-pass `#4937`, `#4939`, `#4679`, `#4681`).
 - **Matched controls (`N=500`, seed `20261221`):**
   - `random_C4_CCW` on `v16`: `mean=-2.95731`, `sd=0.01681`, `max=-2.89753`, `z=+14.18`, `ge=0/500`.
   - `random_C4_CCW` on `blind4`: `mean=-3.13966`, `sd=0.02008`, `max=-3.07350`, `z=+16.93`, `ge=0/500`.
@@ -18,7 +18,7 @@
 - **Non-C4 single-cell defect audit (`400` cells × `3` alternate passes = `1,200` tests):** `26/1200` show tiny dual-positive deltas (`+0.00022` to `+0.00568`) under `pl-modern o4 ns`. Direct inspection of the top cells confirms they are orthographic/abbreviation artifacts of modern Polish scoring, not stencil defects: `R06c12` holds `4938_p1:Jzbie` (*w Izbie*, archaic `jzb`), `4938_p2:bie`, `4980_p1:był`, `4980_p2:cho`, `4980_p4:a`; `R16c09` holds `4938_p1:mo`, `4980_p1:zał`, `4980_p2:też`, `4980_p4:brać`; `R14c02` holds `4938_p1:JW`, `4980_p1:nie`, `4980_p2:ska,`, `4980_p4:lira`.
 
 ## 2. Complete Audit of All 16 `[?]` Spans on `#4938` (`16` → `9` remaining)
-All 19 departures from the prior `transcription_v26d.txt` (`9` on `#4938`, `10` on `#4980`) are logged in `cell_changes_v26d_to_v27.tsv`.
+All 19 departures from the preserved `transcription_v26d.txt` (`9` on `#4938`, `10` on `#4980`) are applied in `transcription_v27.txt` and logged in `cell_changes_v26d_to_v27.tsv`.
 
 | # | Page | Prior Reading (`v26d`) | Cells `(R, c, pass)` | Ink Observation | Resolution |
 |---|---|---|---|---|---|
