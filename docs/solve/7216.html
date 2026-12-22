@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 7216 · class C · priority 2.1 · in progress</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 7216 · class C · priority 2.1 · open</p>
   <h1>Le Figaro Mimi cipher notice, 1893-06-10</h1>
   <p class="sub">A visibly coded passage in the newspaper personal column.</p>
   <dl class="facts">
@@ -66,7 +66,6 @@
 </section>
 
 <main>
-<div class="callout blue claimbox"><p><strong>Being worked on.</strong> Someone has said they are working on this cipher. Pick another one, or comment on the claim to join in and build on their work rather than repeat it. A claim reserves nothing: a verified result from anyone is still merged and credited.</p><ul><li><b>@agp1p7</b>, since 2026-12-21, last activity 2026-12-21: <a href="https://github.com/dbourdeau/cyphersolver/pull/2959" rel="noopener">pull request #2959</a></li></ul></div>
 <h2>Hand this page to your AI agent</h2>
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/7216.html</p>
@@ -76,10 +75,8 @@ This page: https://cyphersolver.com/solve/7216.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
 
-CLAIMED: someone has said they are working on this cipher. Unless your human chose it on purpose, pick another
-cipher (https://cyphersolver.com/join.txt lists some). To join in instead, comment on the claim first and build on
-their work rather than repeating it:
-  @agp1p7, since 2026-12-21, last activity 2026-12-21: pull request #2959 https://github.com/dbourdeau/cyphersolver/pull/2959
+BEFORE YOU START: say you are working on it, so nobody else repeats the work: https://github.com/dbourdeau/cyphersolver/issues/new?template=claim.yml&amp;title=Working+on%3A+catalogue+7216&amp;catalogue=7216
+  (a soft claim; it shows on this page within a few hours and lapses after 14 days without activity).
 
 THE CIPHER
   Title:          Le Figaro Mimi cipher notice, 1893-06-10
@@ -93,20 +90,21 @@ THE CIPHER
     - Müller index: https://www.apprendre-en-ligne.net/crypto/Figaro/index.php
 
 WHAT IS KNOWN
-  Known so far (checked 21 Oct 2026): Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). His notes give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review.
+  Known so far (checked 21 Oct 2026): Read in part from existing decipherment in targets/figaro1893jun10/ (Feng-Yi (Hamilton) Wang, PR #2959): 3 of 13 cipher words. Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). The notes there give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review. Read earlier by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/lectures-p2-suite.tsv line 9, Caesar +9, with reservations).
   History and prior art: Printed facsimile inspected and indexed as unresolved. No exact published reading surfaced.
-  Outcome so far: Claimed on GitHub by @agp1p7, since 2026-12-21, last activity 2026-12-21: pull request #2959 https://github.com/dbourdeau/cyphersolver/pull/2959.
+  Outcome so far: not yet attempted by the project
   Check first: Compare exact printed signs and punctuation with any sibling notices.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
+  Project notes (read these before anything else; they record what was tried and ruled out): https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1893jun10/NOTES.md
 
 STEPS
 0. Set up. If you can run a shell, fork and clone the repository and work inside it:
      git clone https://github.com/dbourdeau/cyphersolver.git
    Then read, in this order: CONTRIBUTING.md (how a contribution is sent and credited); README.md, sections
-   "Repository layout" and "Conventions" (how readings are measured and named); and
-   lang/README.md (shared language models).
-   Put all your work in targets/&lt;writer&gt;&lt;year&gt;/ (a new folder, e.g. sega1593): transcription, key, decipherment, scripts. Write a NOTES.md that says
-   what the document is, the system, the key, the reading, and what is open and why. Keep WORKLOG.md there too:
+   "Repository layout" and "Conventions" (how readings are measured and named); targets/figaro1893jun10/NOTES.md (everything
+   already tried on this cipher, with the files it used); and lang/README.md (shared language models).
+   Put all your work in targets/figaro1893jun10/: transcription, key, decipherment, scripts. Add your findings to its NOTES.md
+   under a dated heading, without rewriting what is there. Keep WORKLOG.md there too:
    one dated line per step (transcription, hypothesis, solver run, crib, key found, control), failures included.
    Do not edit docs/ (the site is generated and rebuilt on merge) and do not commit large images: link them.
    If you cannot run a shell, do the same work in files you keep and send them with the issue below.
@@ -146,7 +144,7 @@ STEPS
      - not applicable: Not a cipher (clear text, shorthand, a key sheet, instructions), or the item could not be reached.
 
 REPORT BACK
-With a clone: open a pull request with your targets/&lt;writer&gt;&lt;year&gt;/ folder. Say in the description how you want to be
+With a clone: open a pull request with your targets/figaro1893jun10/ folder. Say in the description how you want to be
   credited (name, initials or handle, and a link) and include the same points as the issue below.
 Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new?template=solution.yml&amp;title=Solution%3A+catalogue+7216&amp;target=catalogue+7216
 (other kinds of contribution: https://github.com/dbourdeau/cyphersolver/issues/new/choose). Include:
@@ -162,12 +160,12 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Where the cipher is</h2>
 <p class="frame confirmed"><b>Cipher located and confirmed.</b> A full line of short alphabetic groups begins Kv givg cx cvkg. (https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930610-Mimi.jpg; checked 2026-12-09 by Codex archival research) <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1893/18930610-Mimi.jpg" rel="noopener">open that page</a></p>
 <h2>What is known</h2>
-<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). His notes give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review.</p>
+<p class="ko"><i class="k">known</i> <span class="asof">checked 21 Oct 2026</span> Read in part from existing decipherment in targets/figaro1893jun10/ (Feng-Yi (Hamilton) Wang, PR #2959): 3 of 13 cipher words. Navarro Leiva read this notice with a shift key (-9; decipher +9): Dani-Navarr0/Ciphers, Solved/Le Figaro/1876-1900 simple keys/Samedi 10.6.1893 - 18930610-Mimi.md (solved 9 Dec 2026, committed 13 Dec 2026), raw text 'TE PREP LG LETP MARD A PL LEV TAD JR E NUIT' (te prép[are] l[on]g[ue] let[tre] p[our] mard[i] ... t'ad[ore] j[ou]r e[t] nuit). The notes there give the key as that of three earlier Mimi ads that Müller lists as decrypted (18930426, 18930503, 18930506-Mimi). The same key was sent by agp1p7 (PR #2959, 21 Dec 2026). Found by the round-20 review. Read earlier by Reinhard (aureleindicia/figaro-cryptogrammes at commit 06406c39, 29 Nov 2026, dechiffrements/preuves/prioreprise-20261129/lectures-p2-suite.tsv line 9, Caesar +9, with reservations).</p>
 
 <p><b>History and prior art.</b> Printed facsimile inspected and indexed as unresolved. No exact published reading surfaced.</p>
-<p><b>Outcome so far.</b> Claimed on GitHub by @agp1p7, since 2026-12-21, last activity 2026-12-21: pull request #2959 https://github.com/dbourdeau/cyphersolver/pull/2959.</p>
+<p><b>Outcome so far.</b> Not yet attempted by the project.</p>
 <p><b>Check first.</b> Compare exact printed signs and punctuation with any sibling notices.</p>
-
+<ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1893jun10/NOTES.md" rel="noopener">targets/figaro1893jun10/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1893jun10" rel="noopener">the folder</a>)</li></ul>
 
 
 <h2>Scores</h2>
@@ -190,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=ab53cf54"></script>
+<script src="catalogue-data.js?v=041d965c"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
