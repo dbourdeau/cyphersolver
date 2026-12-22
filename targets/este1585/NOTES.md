@@ -290,3 +290,52 @@ By Claude (AI agent) for Daniel Bourdeau; decisions by Daniel Bourdeau, 2 Dec 20
 - **Interlinear marks of f. 272 r** stay a recorded gap, `blocker: not-attempted` (decision by Daniel Bourdeau, 2 Dec 2026): they are not part of the counted cipher text and K-C04 was frozen before the blind passes, so they could not have entered the measured key; they matter only if they prove to be a contemporary decipherment, a second witness. Their transcription is asked for as follow-up work.
 - Class unchanged: all seven passages read in part.
 - Page: `docs/este1585.html` updated 2 Dec 2026 for f. 272 r and v (seven passages); claims review by a separate reader owed.
+
+## Further reading (21 Dec 2026, #2991)
+
+By KubaFracek, with AI agents (Gemini Helium High orchestrated by Gemini Neon). All images fetched via public BnF Gallica IIIF (`btv1b10033937d` views 260-280 and `btv1b9060909s` views 551-553; source gallica.bnf.fr / BnF, reuse allowed with credit; no image committed). Frozen transcriptions, decryptions and `dudout/` / `kc05-frozen/` archives were **not** modified; `reading_review` entries were left untouched for maintainers to grade.
+
+### Summary of strict read shares (certain words only, README bar)
+
+| Passage | Before (PR #767) | After (21 Dec 2026) | Change | Breakdown (C / P / R / U = total) | Certain + probable |
+|---|---|---|---|---|---|
+| Colbert 338 p. 523 (`reading.md`) | 146/200 = **73.0%** | 165/195 = **84.6%** | **+11.6 pp** | 165 / 16 / 2 / 12 = 195 | 181/195 = 92.8% |
+| Colbert 338 p. 517 (`reading-p517.md`) | 203/231 = **87.9%** | 207/229 = **90.4%** | **+2.5 pp** | 207 / 20 / 2 / 0 = 229 | 227/229 = 99.1% |
+| Colbert 338 p. 518 (`reading-p518.md`) | 87/108 = **80.6%** | 96/108 = **88.9%** | **+8.3 pp** | 96 / 7 / 5 / 0 = 108 | 103/108 = 95.4% |
+| Colbert 338 p. 513 (`reading-p513.md`) | 39/47 = **83.0%** | 41/47 = **87.2%** | **+4.2 pp** | 41 / 2 / 0 / 4 = 47 | 43/47 = 91.5% |
+| fr. 16041 f. 271 v (`reading-f16041-271.md`) | 136/160 = **85.0%** | 137/160 = **85.6%** | **+0.6 pp** | 137 / 15 / 3 / 5 = 160 | 152/160 = 95.0% |
+| fr. 16041 f. 272 r (`reading-f16041-272r.md`) | 125/179 = **69.8%** | 128/179 = **71.5%** | **+1.7 pp** | 128 / 30 / 0 / 21 = 179 | 158/179 = 88.3% |
+| fr. 16041 f. 272 v (`reading-f16041-272v.md`) | 79/120 = **65.8%** | 82/120 = **68.3%** | **+2.5 pp** | 82 / 11 / 1 / 26 = 120 | 93/120 = 77.5% |
+
+All seven passages stay **read in part** (under 95% strict). On pp. 517-518, **337/337 = 100%** of words are confirmed word by word against the contemporary clear copy on **p. 515** (`p515-clear-copy.md`). Note that p. 517's denominator drops 231 -> 229 because the three broken fragments `‹ue› ‹iles› ‹?e›` are the single word `[vueillez]`; p. 523's drops 200 -> 195 after removing 5 non-word null tokens (`oob` x4, L4 `M`).
+
+### Key and visual audit across all 7 passages
+
+- **`oob` = null (23/23 places)**: confirms Tomokiyo's table and refutes K-C01's `e`. Appears on p. 523 L1 (x2) and L22 (x3), p. 517 L1 (x2), L2 and L29 (x2), p. 518 L5 (x3, giving `com` matching f. 272 r/v), f. 271 L01 (x2) and L23, f. 272 r L01 (x2) and L24 (x2), and f. 272 v L01, L04 and L18 (`M eps oob Z` immediately before clear French).
+- **`ven` = `o` (3/3 genuine places)**: p. 517 L1 (`avoir`), p. 518 L5 (`l'on`), f. 271 L23 (`coustumiers`). Zoomed inspection of `btv1b10033937d/f275` shows p. 523 L15 is **`venT` = `[faire]`** (square/hooked foot), and `f272` shows p. 517 L28 is a distinct double-barred sign **`‡`**, not `ven`.
+- **`y` = `[Espagne]` (8/8 places)**: attested by p. 513 margin (`en Espaigne`) and p. 515 clear copy (`d'Espaigne`, `en Espaigne`). On p. 523, zoomed inspection shows **`th o y M`** at both L1 and L4 end (L4 t32 had been mis-transcribed `Z7`; L4 t4 is large `M` = null, not `m`). Whether the clerk wrote `y` accurately for Philip II or substituted it for another prince is left open as a historical question beyond the cipher text.
+- **`A` = `[fait]`**: confirmed directly by the contemporary interlinear gloss on f. 272 v L07 (**`destre fait vicaire`** over `tt 13 g8 A nvA2 k al 13 g8`). Exceptions kept honest: p. 523 L11 (boxed `A` between `de` and `fut`, restored as `[Florence]`, not entered in `key.tsv`) and p. 517 L18 (`feu[A]t` = `fut`, slip).
+- **`g8` (37 places audited)**: two distinct glyphs share one transcription label — theta-like `m` on f. 271 (2 places: `retombe`, `maladies`), small looped `e` on f. 272 r (11 places) and f. 272 v (24 places). The 4 blind-sheet words on f. 272 r (`maniere`, `repos`, `frere`, `et` L23) remain probable.
+- **Single-place shapes attested by p. 515 / p. 513**: `dag = a`, `Xc = o`, `feq = f`, `fnb = u`, `ssi = p`, `eqtt = f` (p. 513 margin).
+- **Reading copy of p. 523 updated**: `transcription.txt` updated at L4 (`m` -> `M`, `Z7` -> `y`) and L15 (`ven` -> `venT`); `key.tsv` `value_reading` updated (`value_measured` untouched); `decryption.txt` regenerated mechanically.
+
+### Negative result: clear-copy search for p. 523
+
+Colbert 338 views **f260-f269**, **f274** (p. 521, a letter of January 1585 mentioning Brulart and absolution, unrelated to p. 523), and **f276-f280** were inspected on Gallica contact sheets and zoomed crops. **No contemporary clear copy of p. 523 was found** in that span.
+
+### Interlinear glosses of f. 272 r and f. 272 v (informative only)
+
+Zoomed Gallica IIIF crops (`btv1b9060909s`, views 552 and 553) show that the recorded interlinear marks on **f. 272 r** are a **contemporary 16th-century decipherment** in the same Italian-French secretarial hand as f. 271 v (`silestura`), including `doute` (L03), `tel` and `nostre parti[...]` (L09), `si a napgles reci[?] ee` (L14, `a Naples Sicile`, final letters of `Sicile` faint), and `gli n di` (L20, `d'indisposition`). On **f. 272 v** (unmasked public scan; K-C05 remains failed by 0.004 as originally measured on masked images), the same hand writes `destre fait vicaire` (L07), `resp[o]nd[i]` (L09), `d'entretan[i] en cor[es]` (L13), `est ... respe[ct]` (L14), `troit` / `jamai` (L15), and `reus` (L16). The clear French foot immediately following `M eps oob Z` on f. 272 v L18 was also partially transcribed (`reading-f16041-272v.md`, not pooled).
+
+### Updated remaining gaps (21 Dec 2026)
+
+- **Closed (6)**: (1) p. 523 `y = [Espagne]` re-read (L1 and L4 end); (2) p. 523 clear-copy search in Colbert 338 f260-f269, f274, f276-f280 (negative result); (3) p. 517 word-by-word check against p. 515 (0 unresolved left); (4) p. 518 word-by-word check against p. 515 (0 unresolved left, French postscript transcribed); (5) p. 523 probable-word audit (15 promoted, 16 stay probable); (6) f. 272 r interlinear marks transcribed (plus f. 272 v glosses & clear foot).
+- **Substantially narrowed, still open**: `p. 523` 12 unresolved words (L1 cipher name `{longmnna}` `{quiuigdage}` and short slips; `blocker: open-codes`); `p. 513` opening three groups `sin [Roy] o nmi` and lone `x` after `Longl` (`blocker: open-codes`); `g8` 4 blind-sheet words on f. 272 r (two distinct glyphs sharing one label; `blocker: open-codes`); `p. 523` boxed `A` = `[Florence]` at L11 (restored, not in `key.tsv`); `f. 271 r` and `f. 273 r` not transcribed (outside the 7 measured passages).
+- **Still open (external)**: frozen pre-registration files of `K-C02`, `K-C03`, and `K-C03.1` (held only by contributor Brice Dudout).
+
+### Transcription doubts (21 Dec 2026)
+
+- `p. 523 L4 t32` visually `y` (was `Z7`), `L4 t4` visually large `M` null (was `m`), `L15 t24` visually `venT` (was `ven`).
+- `p. 517 L4 end` and `L28 t10` show a distinct double-barred sign `‡` (not `tt`, not `ven`); `p. 517 L29` final `z` of `vueillez` is cut/faint.
+- `f. 272 r L14` gloss over `Sicile` reads `reci[?] ee` / `seci[?]`, faint at the end.
+- `p. 515` postscript secretary name reads `sr Tassot [?]`, uncertain reading of the surname.

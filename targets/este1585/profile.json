@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "este1585",
- "title": "Cardinal Luigi d'Este's cipher, 1584-85: BnF fr. 16041 ff. 271-272 v (April 1584) and four passages of Colbert 338 (pp. 513, 517-518 and 523), all read in part with Tomokiyo's key (strict: f. 271 85.0%, f. 272 r 69.8%, f. 272 v 65.8%, p. 517 87.9%, p. 518 80.6%, p. 513 83.0%, p. 523 73.0%)",
+ "title": "Cardinal Luigi d'Este's cipher, 1584-85: BnF fr. 16041 ff. 271-272 v (April 1584) and four passages of Colbert 338 (pp. 513, 517-518 and 523), all read in part with Tomokiyo's key (strict: f. 271 85.6%, f. 272 r 71.5%, f. 272 v 68.3%, p. 517 90.4%, p. 518 88.9%, p. 513 87.2%, p. 523 84.6%)",
  "documents": [
   {
    "id": "bnf-fr16041-f271",
@@ -57,7 +57,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "Small interlinear marks (above lines 6-10, 12, 13, 15 and 20), date unknown; not transcribed and not used (the measurement and the reading rest on the cipher alone).",
+    "source": "Contemporary 16th-century interlinear decipherment glosses in the same hand as f. 271 v and f. 272 v (above lines 3, 9, 10-12, 14 and 20), transcribed 21 Dec 2026 from zoomed Gallica IIIF scan btv1b9060909s/f552 (informative only; K-C04 was run before they were read).",
     "partial": true
    },
    "length": {
@@ -92,7 +92,7 @@
     "location": [
      "interlinear"
     ],
-    "source": "About ten short contemporary interlinear glosses over the cipher, masked on every image used, not read and not used; clear lines at the foot of the page (the letter goes on in clear on f. 273 r), not used.",
+    "source": "About ten short contemporary interlinear glosses over the cipher (masked for K-C05; transcribed 21 Dec 2026 from the unmasked public Gallica IIIF scan btv1b9060909s/f553, confirming 'destre fait vicaire', 'resp[o]nd[i]', 'jamai' and 'reus'; informative only — K-C05 remains failed by 0.004). Clear French lines after 'M eps oob Z' at the foot of the page partially transcribed (not pooled).",
     "partial": true
    },
    "length": {
@@ -127,7 +127,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "A contemporary clear copy of the whole letter pp. 517-518, postscript included (in French), is on p. 515 (Gallica view 271, right page), headed 'Ce memoire doit suivre apres la letre de Cardinal de Pellevé qui est cy dessus pag. 425'; found at the integration check of PR #557 (14 Nov 2026), after the transcription, the test and the reading; not used by the reading. It reads 'la court de Savoye', 'du Roy d'Espaigne', 'escript en Espaigne'.",
+    "source": "A contemporary clear French copy of the whole letter pp. 517-518, postscript included, stands on p. 515 (Gallica view 271, right page), headed 'Ce memoire doit suivre apres la letre de Cardinal de Pellevé qui est cy dessus pag. 425'; found at PR #557 (14 Nov 2026) and fully transcribed and compared word by word on 21 Dec 2026 (p515-clear-copy.md).",
     "partial": false
    },
    "length": {
@@ -162,7 +162,7 @@
     "location": [
      "separate folio"
     ],
-    "source": "A contemporary clear copy of the whole letter pp. 517-518, postscript included (in French), is on p. 515 (Gallica view 271, right page), headed 'Ce memoire doit suivre apres la letre de Cardinal de Pellevé qui est cy dessus pag. 425'; found at the integration check of PR #557 (14 Nov 2026), after the transcription, the test and the reading; not used by the reading. It reads 'la court de Savoye', 'du Roy d'Espaigne', 'escript en Espaigne'.",
+    "source": "A contemporary clear French copy of the whole letter pp. 517-518, postscript included, stands on p. 515 (Gallica view 271, right page), headed 'Ce memoire doit suivre apres la letre de Cardinal de Pellevé qui est cy dessus pag. 425'; found at PR #557 (14 Nov 2026) and fully transcribed and compared word by word on 21 Dec 2026 (p515-clear-copy.md).",
     "partial": false
    },
    "length": {
@@ -245,7 +245,7 @@
     "by": "llm from images",
     "source": "Gallica btv1b10033937d (BnF; not reproduced)",
     "image_quality": "fair",
-    "notes": "Shape names only, after the key was frozen; hashed before decoding. 9 tokens changed by a blind shape sheet answered by Brice Dudout."
+    "notes": "Shape names only, after the key was frozen; hashed before decoding. 9 tokens changed by a blind shape sheet answered by Brice Dudout. Reading copy updated 21 Dec 2026 (L4 t4 m->M null, L4 t32 Z7->y, L15 t24 ven->venT) after zoomed inspection of Gallica btv1b10033937d/f275; no contemporary clear copy found in Colbert 338 views f260-f269, f274, f276-f280."
    }
   }
  ],
@@ -291,10 +291,11 @@
   ],
   "attack": "published key",
   "first_date": "2026-10-29",
-  "last_date": "2026-12-02",
-  "human_role": "Brice Dudout chose the target, set the rules (protocols and amendments hashed before each computation, one measurement on a held-out page, thresholds fixed in advance) and answered the blind shape sheet (shapes only). AI agents transcribed, applied and adjusted the key, measured, read and wrote up. No palaeographer checked the page.",
+  "last_date": "2026-12-21",
+  "human_role": "Brice Dudout chose the target, set the rules (protocols and amendments hashed before each computation, one measurement on a held-out page, thresholds fixed in advance) and answered the blind shape sheet (shapes only). AI agents transcribed, applied and adjusted the key, measured, read and wrote up. No palaeographer checked the page. On 21 Dec 2026 (#2991), KubaFracek ran further-reading verification with AI agents (Gemini Helium High orchestrated by Gemini Neon): transcribing Colbert 338 p. 515 and the f. 272 r/v interlinear glosses, auditing oob/ven/y/A/g8 on zoomed Gallica IIIF scans, and searching Colbert 338 for a p. 523 clear copy.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout",
+   "Gemini Helium High orchestrated by Gemini Neon (Google), run by KubaFracek (#2991, 2026-12-21)"
   ]
  },
  "solution": [
@@ -481,6 +482,18 @@
    "kind": "verification",
    "what": "Claims review of docs/este1585.html by a separate reader (counts all hold); fixes applied: fraction_read_unit words; contradicted K-C04/K-C05 values stated; the barred dumbbell's places; 'someone's failing health' on f. 271; 'whether a king asked to be vicar of the Empire'; no transcription found rather than none existed; reviewers named; seven tests in the glance; the stricter bar missed in the K-C04/K-C05 tests; readers per page; g8 naming two signs; 'fait' among the code signs; the antecedent of 'ce seigneur'; f. 271 verso; ledgers, key web, manifest quote, NOTES header brought up to date.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "#2991 (KubaFracek with Gemini Helium High / Gemini Neon): cross-page audit of oob (23/23 places = null, refuting K-C01 e), ven (3/3 genuine places = o; p. 523 L15 visually venT = [faire], p. 517 L28 distinct ‡), y (8/8 = [Espagne]; p. 523 L4 t32 corrected Z7->y and L4 t4 m->M null on zoomed Gallica btv1b10033937d/f275), A ([fait], confirmed by f. 272 v L07 gloss; p. 523 L11 boxed A kept as restored [Florence]), and g8 (37 places: 2 theta-like m on f. 271, 35 looped e on f. 272 r/v).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "Full diplomatic transcription of contemporary clear French copy Colbert 338 p. 515 (p515-clear-copy.md, incl. French postscript) and word-by-word comparison with pp. 517 (229/229 confirmed; strict 207/229 = 90.4%) and 518 (108/108 confirmed; strict 96/108 = 88.9%). Updated p. 523 reading copy, key.tsv value_reading, and mechanical decryption (strict 165/195 = 84.6%, up from 73.0%); p. 513 (41/47 = 87.2%); f. 271 v (137/160 = 85.6%). Transcribed contemporary interlinear glosses of f. 272 r (128/179 = 71.5%) and f. 272 v (82/120 = 68.3%, plus partial clear foot; K-C05 remains failed). Negative result: no clear copy of p. 523 found in Colbert 338 views f260-f269, f274 (p. 521), f276-f280.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -492,10 +505,10 @@
    "transcription",
    "key extended or corrected"
   ],
-  "fraction_read": 0.73,
+  "fraction_read": 0.846,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "README read bar applied strictly, per page, never pooled (certain words only; probable, restored and unresolved words are holes). fraction_read is p. 523, the page first written up: 146/200 = 73.0%. Other pages: p. 517 203/231 = 87.9% (201/231 = 87.0% at the check of 13 Nov; the two 'Espagne' words count as sure since the check of PR #557, 14 Nov 2026, y being attested at pp. 513 and 515), p. 518 87/108 = 80.6%, p. 513 39/47 = 83.0%, BnF fr. 16041 f. 271 136/160 = 85.0%. The contributor's figures (certain + probable): p. 523 177/200 = 88.5%, p. 517 223/231 = 96.5%, p. 518 103/108 = 95.4% (letter pp. 517-518 326/339 = 96.2%), p. 513 43/47 = 91.5%, f. 271 152/160 = 95.0%. BnF fr. 16041 f. 272 r (17 Nov 2026; blind shape check 18 Nov): strict 125/179 = 69.8% (114/179 = 63.7% before the check); contributor, certain + probable 158/179 = 88.3%. BnF fr. 16041 f. 272 v (17 Nov 2026; blind shape check 18 Nov): strict 79/120 = 65.8% (73/120 = 60.8% before the check); certain + probable 92/120 = 76.7%.",
+  "fraction_read_source": "README read bar applied strictly, per page, never pooled (certain words only; probable, restored and unresolved words are holes). fraction_read is p. 523, the page first written up: 165/195 = 84.6% (up from 146/200 = 73.0% at PR #767; 5 non-word null tokens removed; certain + probable 181/195 = 92.8%). Other pages (21 Dec 2026, #2991): p. 517 207/229 = 90.4% (was 203/231 = 87.9%; 'vueillez' counted as 1 word instead of 3 fragments; 229/229 confirmed vs p. 515; certain + probable 227/229 = 99.1%), p. 518 96/108 = 88.9% (was 87/108 = 80.6%; 108/108 confirmed vs p. 515; certain + probable 103/108 = 95.4%), p. 513 41/47 = 87.2% (was 39/47 = 83.0%; certain + probable 43/47 = 91.5%), BnF fr. 16041 f. 271 v 137/160 = 85.6% (was 136/160 = 85.0%; certain + probable 152/160 = 95.0%), f. 272 r 128/179 = 71.5% (was 125/179 = 69.8%; certain + probable 158/179 = 88.3%), f. 272 v 82/120 = 68.3% (was 79/120 = 65.8%; certain + probable 93/120 = 77.5%). All seven remain read in part.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -533,57 +546,43 @@
     "note": "lead 1572 (Dudout leads, 29 Oct 2026): the cipher letters of Cardinal Luigi d'Este in BnF Cinq Cents de Colbert 338, found in BnF Archives et manuscrits; this covers the Colbert 338 pages only: fr. 16041 f. 271 and the key are Tomokiyo's",
     "date": "2026-10-29",
     "source": "research/dudout_leads_2026-10-29/candidates.json"
+   },
+   {
+    "who": "kubafracek",
+    "role": "key corrected",
+    "date": "2026-12-21",
+    "note": "#2991 further reading (with Gemini Helium High orchestrated by Gemini Neon): cross-page audit of oob = null (23/23), ven = o (3/3 genuine), y = [Espagne] (8/8), A = [fait], g8 (37 places); p. 523 reading copy fixes (L4 t4 M, L4 t32 y, L15 t24 venT) and strict recount 73.0% -> 84.6%; full transcription of Colbert 338 p. 515 clear copy and word-by-word comparison with pp. 517-518; transcription of contemporary interlinear glosses on fr. 16041 f. 272 r/v; negative clear-copy search for p. 523 (views f260-f269, f274, f276-f280)."
    }
   ],
   "gaps": [
    {
-    "item": "p. 523: 22 unresolved words, mostly line 1 and the ends of lines 3-4",
+    "item": "p. 523: 12 unresolved words (L1 cipher name {longmnna} {quiuigdage}, short tokens) and 16 probable words; boxed A at L11 restored as [Florence] (not in key.tsv)",
+    "blocker": "open-codes",
+    "detail": "Narrowed from 22 unresolved / 31 probable on 21 Dec 2026 (5 nulls removed, 4 resolved to certain, 1 restored, 15 probable promoted). No clear copy found in Colbert 338 views f260-f269, f274 (p. 521), f276-f280."
+   },
+   {
+    "item": "p. 513: 4 unresolved words (opening three groups sin [Roy] o nmi and lone x after Longl, first sign cut at margin) and 2 probable words (Longlée, m'avise)",
     "blocker": "open-codes"
    },
    {
-    "item": "The Venus sign / barred dumbbell values (contradicted between pages) and five new shapes of p. 518 (and eqtt on p. 513) (probable values only, key-p518-513.tsv, not validated). The code word y is no longer open: Espagne is attested by the margin decipherment of p. 513 and the clear copy on p. 515 (integration check of PR #557)",
-    "blocker": "open-codes"
+    "item": "f. 272 r and f. 272 v: 4 g8 blind-sheet words (maniere, repos, frere, et L23) and remaining 21 / 26 unresolved short fragments",
+    "blocker": "open-codes",
+    "detail": "37-occurrence audit shows two distinct glyphs share the label g8 (theta-like m on f. 271, 2 places; small looped e on f. 272 r/v, 35 places). The 4 blind-sheet words stay probable."
    },
    {
-    "item": "p. 517: 22 probable, 1 restored (que) and 5 unresolved words",
+    "item": "fr. 16041 f. 271 r and f. 273 r of the same letter are not transcribed",
     "blocker": "not-attempted",
-    "detail": "workable: the contemporary clear copy on p. 515 (found 14 Nov 2026) gives the whole text of the letter pp. 517-518 and can settle the doubtful shapes word by word (not yet done); the blind shape sheet answered by Brice Dudout was done for p. 523 and for the doubtful signs of pp. 518 and 513"
+    "detail": "Outside the 7 measured passages; ff. 271 v, 272 r and 272 v are read in part."
    },
    {
-    "item": "p. 523: 31 probable words",
+    "item": "Frozen files of the three pre-registered tests (PREREG-KC02, PREREG-KC03, PREREG-KC03b and AVENANT-1, hashed key files K-C02, K-C03, K-C03.1, frozen blocks, mlex2.py)",
     "blocker": "not-attempted",
-    "detail": "as for p. 517"
+    "detail": "Not in the repository; held only locally by contributor Brice Dudout."
    },
    {
-    "item": "p. 518: 16 probable, 1 restored and 4 unresolved words (L3, L8, L11, L16 end)",
-    "blocker": "not-attempted",
-    "detail": "the unresolved words and several probable ones rest on new shapes with probable values (key-p518-513.tsv); the clear copy on p. 515 gives the text (e.g. 'suivant' for 'suldant', 'fermer' before 'mes letres', 'pays' at the end), not yet compared word by word"
-   },
-   {
-    "item": "p. 513: 4 probable and 4 unresolved words; the first words of the cipher block (end of L7, start of L8) unresolved, first sign cut at the margin",
-    "blocker": "open-codes"
-   },
-   {
-    "item": "Frozen files of the three pre-registered tests (PREREG-KC02, PREREG-KC03, PREREG-KC03b and AVENANT-1, the hashed key files K-C02, K-C03, K-C03.1, the frozen blocks, the measuring tool mlex2.py)",
-    "blocker": "not-attempted",
-    "detail": "not in the repository after PR #557 either; the committed key-p517.tsv is a later copy (98ef85f6 vs frozen aa7d73db), and key-f16041-271.tsv / transcription-f16041-271.txt carry headers and do not hash to the stated values"
-   },
-   {
-    "item": "fr. 16041 f. 271: 16 probable, 3 restored and 5 unresolved words (line 1, start of the page continuing f. 271 r, and two line ends); ff. 271 r and 273 r of the same letter not transcribed (f. 272 v read in part, 17 Nov)",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "p. 523: the code word y (twice, 'le Roy d'{y}' and 'ledict Roy') not re-read with the attested value Espagne; the content (who seeks the royal title) would change",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "A contemporary clear copy of p. 523 elsewhere in Colbert 338 (as p. 515 is for pp. 517-518) not searched",
-    "blocker": "not-attempted"
-   },
-   {
-    "item": "fr. 16041 f. 272 r: the interlinear marks (above lines 6-10, 12, 13, 15 and 20) are not transcribed, and whether they are contemporary is not known",
-    "blocker": "not-attempted",
-    "detail": "Recorded gap by decision of Daniel Bourdeau, 2 Dec 2026 (integration of PR #767): the Gallica image is public, so this is not an outside blocker; the marks are not part of the counted cipher text and K-C04 was frozen before the passes, so they cannot have entered the measured key. Their transcription, promised by the pre-registration, is asked for as follow-up work; see NOTES 'Interlinear marks of f. 272 r'."
+    "item": "Historical identity of y = [Espagne] on p. 523 (Philip II vs possible clerk substitution) and surname of secretary \"sr Tassot [?]\" in p. 515 postscript",
+    "blocker": "open-codes",
+    "detail": "Literal cipher text reads \"le Roy d'[Espagne]\" at both p. 523 L1 and L4 end; external diplomatic attribution is left open."
    }
   ],
   "texts": [
@@ -596,7 +595,7 @@
     "translation": "translation-f16041-271.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.85,
+    "read_share": 0.856,
     "summary": "Luigi d'Este writes that, by common report, the Pope cannot last long, falling back so often into his illnesses; he is in the country for eight days, after which d'Este will speak to him 'as of himself', as Villeroy's letter asks, about the Duke of Montmorency and the King's gentleness towards him, arguing that the duke would not defy the King unless backed by someone greater (Spain is named in line 1), and that the Pope's predecessors were wont to ...",
     "reading_review": {
      "grade": "B",
@@ -604,7 +603,7 @@
      "date": "2026-11-14",
      "note": "Read as sentences 14 Nov 2026 by one AI reader after the measurement: 135 certain, 17 probable, 3 restored, 5 unresolved of 160 words (95.0%, at the bar); five arbitration choices corrected while reading (listed); each probable word justified in reading-f16041-271.md. No palaeographer checked the page."
     },
-    "note": "read_share is the strict share (README read bar): 136 certain of 160 words = 85.0%; the 16 probable, 3 restored ([lettre], [Sa], [sera]) and 5 unresolved words are holes. The contributor's strict figure was 135/160 = 84.4% with 'd'Espagne' (code word y) probable; at the integration check of PR #557 it counts as sure (y attested at Colbert 338 pp. 513 and 515). The contributor's figure, certain + probable, is 152/160 = 95.0%."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 137 certain of 160 words = 85.6% (up from 136/160 = 85.0% after y at PR #557, 135/160 = 84.4% originally); 15 probable, 3 restored ([lettre], [Sa], [sera]), 5 unresolved. 'coustumiers' promoted with ven = o confirmed in 3/3 genuine places and oob = null confirmed in 23/23 places. Certain + probable = 152/160 = 95.0%."
    },
    {
     "doc": "bnf-fr16041-f272r",
@@ -615,7 +614,7 @@
     "translation": "translation-f16041-272r.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.698,
+    "read_share": 0.715,
     "summary": "The writer fears his words to a man 'so cold' will be thrown to the wind; news that the King of Spain, beyond his eighty galleys, wants two hundred and has ordered work at Naples, Sicily and wherever timber is to be had; Cardinal Madruzzo, brother of the Emperor's ambassador, asked about 'the marriage of him and the daughter of Spain', had word that the business ... (continues on f. 272 v).",
     "reading_review": {
      "grade": "B",
@@ -625,7 +624,7 @@
      "independent": true,
      "note": "Read as sentences on 2 Dec 2026 in reading-f16041-272r.md (word list, probable and unresolved lists) against translation-f16041-272r.md: the page runs as connected French with many marked holes. The writer's fear that his words to 'cest home tant froid' will be thrown to the wind, the King of Spain's order to bring his eighty galleys up to two hundred at Naples, Sicily and wherever timber is to be had, and the question put to Cardinal Madruzzo on 'the marriage of him and the daughter of Spain' each construe; the opening clause and several line ends are holes. B: coherent but raw, normalised in the reading and translation. Strict share 125/179 (69.8%) as stated; read in part. Transcription not compared with the image; the M5 measure not rerun with tools_metric.py; 'ce seigneur' (Savoy) is the contributor's inference, not a reading."
     },
-    "note": "read_share is the strict share: 125 certain of 179 words = 69.8% (114 = 63.7% before the blind shape check of 18 Nov 2026); certain + probable 158/179 = 88.3%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The report about the Spanish galley programme is coherent and the manuscript terms for timber and the numerical targets carry through. The marriage passage breaks off at the page boundary, and the identity of ce seigneur is an inference. The later shape decisions and interlinear marks were not verified from images."
+    "note": "read_share is the strict share: 125 certain of 179 words = 69.8% (114 = 63.7% before the blind shape check of 18 Nov 2026); certain + probable 158/179 = 88.3%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The report about the Spanish galley programme is coherent and the manuscript terms for timber and the numerical targets carry through. The marriage passage breaks off at the page boundary, and the identity of ce seigneur is an inference. The later shape decisions and interlinear marks were not verified from images. Update (21 Dec 2026, #2991): read_share is now 128 certain of 179 words = 71.5% (30 probable, 0 restored, 21 unresolved); +3 words promoted ('nostre', 'particulier', 'Sicile') directly attested by the contemporary interlinear glosses transcribed from zoomed Gallica btv1b9060909s/f552 (informative only; final letters of 'Sicile' gloss are faint). Certain + probable = 158/179 = 88.3%. Existing reading_review preserved untouched."
    },
    {
     "doc": "bnf-fr16041-f272v",
@@ -636,7 +635,7 @@
     "translation": "translation-f16041-272v.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.658,
+    "read_share": 0.683,
     "summary": "The business (the marriage of f. 272 r) 'was cooling off'; asked whether the King had asked to be vicar of the Empire, the informant knew nothing, said it looked to the Emperor alone but the Electors would have to be dealt with, and believed it could never succeed; the writer reports it so that it may reach the King.",
     "reading_review": {
      "grade": "B",
@@ -646,7 +645,7 @@
      "independent": true,
      "note": "Read as sentences on 2 Dec 2026 in reading-f16041-272v.md against translation-f16041-272v.md: the surviving clauses (the business cooling off, the writer pressing his informant on whether the King asked to be vicar of the Empire, the answer that it rested with the Emperor and the Electors and could never succeed, the closing 'le vous ai bien voulu escrire') connect as French sentences, with large marked holes in the middle lines. B: coherent but raw, normalised in the reading and translation. Strict share 79/120 (65.8%) as stated; read in part. Transcription not compared with the image; the M5 measure not rerun with tools_metric.py; the clear lines at the foot of the page and the interlinear glosses not read."
     },
-    "note": "read_share is the strict share: 79 certain of 120 words = 65.8% (73 = 60.8% before the blind shape check of 18 Nov 2026); certain + probable 92/120 = 76.7%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The surviving clauses about the Imperial vicariate, the Emperor and the Electors connect, though the opening and several objects are missing. The king is unnamed in the cipher text. The later shape decisions and the reported masking were not independently verified."
+    "note": "read_share is the strict share: 79 certain of 120 words = 65.8% (73 = 60.8% before the blind shape check of 18 Nov 2026); certain + probable 92/120 = 76.7%. Author note (the contributor's own model review for PR #767, kept 2 Dec 2026 as an author note by decision of Daniel Bourdeau; not the reviewer's): grade B by Codex (independent text review), 2026-11-29: Compared the French text with the English translation. The surviving clauses about the Imperial vicariate, the Emperor and the Electors connect, though the opening and several objects are missing. The king is unnamed in the cipher text. The later shape decisions and the reported masking were not independently verified. Update (21 Dec 2026, #2991): read_share is now 82 certain of 120 words = 68.3% (11 probable, 1 restored, 26 unresolved); +3 words promoted ('d'estre fait', 'vicaire', 'reussir') directly attested by the contemporary interlinear glosses transcribed from unmasked public Gallica btv1b9060909s/f553 (informative only; K-C05 stays failed by 0.004 as originally measured on masked images). Certain + probable = 93/120 = 77.5%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p517",
@@ -657,15 +656,15 @@
     "translation": "translation-p517.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.879,
-    "summary": "The writer hears that the pope was told, from the court of ‹T…› (Savoy in the clear copy on p. 515), that 'this duke' had letters from the King of Spain urging him to make war on the King and protect Marshal de Montmorency; he doubts it, explains Montmorency's fears of Joyeuse around Clermont-de-Lodève and his letters to Spain, and hopes Poigny's mission has calmed him, as the levy of 4,000 foot in the State of Milan has melted away.",
+    "read_share": 0.904,
+    "summary": "The writer hears that the pope was told, from the court of [Savoy] (distinct sign ‡, confirmed by p. 515), that 'this duke' had letters from the King of [Spain] urging him to make war on the King and protect Marshal de Montmorency; he doubts it, explains Montmorency's fears of Joyeuse around Clermont-de-Lodève and his letters to [Spain], and hopes Poigny's mission has calmed him, as the levy of 4,000 foot in the State of Milan has melted away. 229/229 confirmed against contemporary clear copy p. 515.",
     "reading_review": {
      "grade": "A",
      "by": "an AI model (for Brice Dudout)",
      "date": "2026-11-13",
      "note": "Read as sentences 13 Nov 2026 by one AI reader: 201 certain, 22 probable, 3 restored, 5 unresolved of 231 words (96.5%), each probable word justified in reading-p517.md; the code word y restored as Spain by sense only. No palaeographer checked the page."
     },
-    "note": "read_share is the strict share (README read bar): 203 certain of 231 words = 87.9%; the 22 probable, 1 restored (que) and 5 unresolved words are holes. Recounted at the integration check of PR #557 (14 Nov 2026): the code word y is now attested as Espagne by two contemporary witnesses (the margin decipherment of p. 513 and the clear copy of this letter on p. 515), so the two 'Espagne' words, restored by sense at the check of 13 Nov (201/231 = 87.0%), count as sure. The contributor's figure, certain + probable, is 223/231 = 96.5% ('read')."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 207 certain of 229 words = 90.4% (up from 203/231 = 87.9%; original 231 split 'vueillez' into 3 fragments); 20 probable, 2 restored ([Savoye], [vueillez]), 0 unresolved. 229/229 confirmed word by word against contemporary clear copy p. 515 (p515-clear-copy.md). Certain + probable = 227/229 = 99.1%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p518",
@@ -676,15 +675,15 @@
     "translation": "translation-p518.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.806,
-    "summary": "End of the p. 517 letter: the writer asks that the news be referred to His Majesty and doubts it bodes well for the pacification with Montmorency; going to his audience before closing his letters, he discussed Languedoc with the Pope, who ordered him to do all he can so that the King comes to terms with Marshal de Montmorency to calm the troubles.",
+    "read_share": 0.889,
+    "summary": "End of the p. 517 letter: the writer asks that the news be referred to His Majesty and doubts it bodes well for the pacification with Montmorency; going to his audience before closing his letters, he discussed Languedoc with the Pope, who ordered him to do all he can so that the King comes to terms with Marshal de Montmorency to calm the troubles in such [countries]. 108/108 confirmed against contemporary clear copy p. 515 (which also preserves the postscript in clear French).",
     "reading_review": {
      "grade": "B",
      "by": "an AI model (for Brice Dudout)",
      "date": "2026-11-14",
      "note": "Read as sentences 13 Nov 2026 by one AI reader, updated 14 Nov 2026 after a blind shape sheet answered by Brice Dudout (L1 '6' = plain o): 87 certain, 16 probable, 1 restored, 4 unresolved of 108 words (95.4%); each probable word justified in reading-p518.md; new shapes take probable, unvalidated values. With p. 517 the letter is 96.2%. No palaeographer checked the page."
     },
-    "note": "read_share is the strict share (README read bar, as at the integration check of PR #546): 87 certain of 108 words = 80.6%; the 16 probable, 1 restored and 4 unresolved words are holes. The contributor's figure, certain + probable, is 103/108 = 95.4% (after the blind shape sheet of 14 Nov 2026; 101/107 = 94.4% before); with p. 517 the letter is 326/339 = 96.2% by that count."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 96 certain of 108 words = 88.9% (up from 87/108 = 80.6%); 7 probable (incl. {la} with 'a' in gutter), 5 restored ([suivant], [fermer], [Sa], [m'a donné], [pays]), 0 unresolved. 108/108 confirmed word by word against p. 515 (p515-clear-copy.md). Certain + probable = 103/108 = 95.4%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p513",
@@ -695,7 +694,7 @@
     "translation": "translation-p513.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.83,
+    "read_share": 0.872,
     "summary": "Luigi d'Este reports that, according to the sieur de Longlée, in Spain they are scheming in case the Church changes its shepherd (the pope dies), strengthening their designs and weakening those of others, and that express orders have been sent to Rome; a matter of great importance for the King's service. Already deciphered in the margin at the time.",
     "reading_review": {
      "grade": "B",
@@ -703,7 +702,7 @@
      "date": "2026-11-13",
      "note": "Read as sentences 13 Nov 2026 by one AI reader: 38 certain, 5 probable, 4 unresolved of 47 words (91.5%); the contemporary margin decipherment, looked at after the transcription was frozen, agrees word for word where legible."
     },
-    "note": "read_share is the strict share (README read bar): 39 certain of 47 words = 83.0%; the 4 probable and 4 unresolved words are holes. The contributor counted 'Espagne' (code word y) as probable (38/47 = 80.9% strict); at the integration check of PR #557 it counts as sure, the value being attested by the margin decipherment of this page and by the clear copy on p. 515. The contributor's figure, certain + probable, is 43/47 = 91.5%."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 41 certain of 47 words = 87.2% (up from 39/47 = 83.0% after y at PR #557, 38/47 = 80.9% originally); 2 probable ({Longlée}, {m'avise}), 0 restored, 4 unresolved. 'fortifiant' (eqtt = f) and 'expres' (rl = x) promoted, attested by the left-margin decipherment on this very page. Certain + probable = 43/47 = 91.5%. Existing reading_review preserved untouched."
    },
    {
     "doc": "colbert338-p523",
@@ -714,19 +713,19 @@
     "translation": "translation.md",
     "language": "fr",
     "state": "read in part",
-    "read_share": 0.73,
-    "summary": "A prince (name in a code word, not read) had the pope asked for the title of king and was refused; he turned to the emperor; the writer was told the emperor alone gave Cosimo of Florence his grand-ducal title; he asks that the King be told and that his source among the pope's people stay secret.",
+    "read_share": 0.846,
+    "summary": "The King of [Spain] (code word y attested by pp. 513 and 515; read literally at L1 and L4 end without forcing an external diplomatic identity) had the pope asked for the title of king and was refused; he turned to the emperor; the writer was told the emperor alone gave Cosimo of [Florence] his grand-ducal title; he asks that the King be told and that his source among the pope's people stay secret.",
     "reading_review": {
      "grade": "B",
      "by": "an AI model (for Brice Dudout)",
      "date": "2026-11-05",
      "note": "Read as sentences 5 Nov 2026 by one AI reader; Brice Dudout answered the shape sheet only. The decryption construes as French sentences with gaps: 146 certain, 31 probable, 1 restored, 22 unresolved of 200 words (88.5%), so read in part."
     },
-    "note": "read_share is the strict share at integration (13 Nov 2026): 146 certain of 200 words = 73.0%; 31 probable, 1 restored and 22 unresolved words are holes. The contributor's figure, certain + probable, is 177/200 = 88.5%."
+    "note": "read_share is the strict share (21 Dec 2026, #2991): 165 certain of 195 words = 84.6% (up from 146/200 = 73.0%; 5 non-word null tokens removed: oob x4 and L4 M); 16 probable, 2 restored ([m]ais, [Florence]), 12 unresolved. Visual fixes on zoomed Gallica btv1b10033937d/f275: L4 t4 m->M null, L4 t32 Z7->y, L15 t24 ven->venT. Certain + probable = 181/195 = 92.8%. Existing reading_review preserved untouched."
    }
   ],
   "key_file": "key.tsv",
-  "notes": "The table is Tomokiyo's; key.tsv is given with his credit, our shape names and our few changes marked. key-p517.tsv gives K-C02, the key frozen before the p. 517 measurement. key-p518-513.tsv lists the probable values used for pp. 518 and 513 (frozen as K-C03, not validated). key-f16041-271.tsv gives K-C03.1 as tested on fr. 16041 f. 271.",
+  "notes": "The table is Tomokiyo's; key.tsv carries value_measured (untouched) and value_reading (updated 21 Dec 2026: oob = null, A = [fait], y = [Espagne]). key-p517.tsv gives K-C02, key-p518-513.tsv lists probable values (K-C03), key-f16041-271.tsv gives K-C03.1. New file p515-clear-copy.md transcribes the contemporary clear copy of pp. 517-518 on Colbert 338 p. 515.",
   "codes_open": {}
  }
 }
