@@ -46,8 +46,8 @@
 </tbody>
 </table>
 <p>The full table, letter by letter, is in <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/figaro1885ksv/key.tsv">key.tsv</a>.</p>
-<p><strong>How it was found.</strong> Anxo, working with OpenAI Codex (GPT-6), reports finding the procedure from the ciphertext alone. A search then tried every choice of omitted letter, 25 block lengths and every pair of shifts, always with the pairs swapped. Out of 861,900 settings, the reading came first under French letter statistics.</p>
-<p>The search was repeated here on 22 December 2026, with a separate script and other French texts. The reading came first again, with a score of &minus;1.628 (closer to zero is better French). The same search on 20 random orders of the 50 letters never did better than &minus;4.064. So the size of the search does not explain the sentence. The type of cipher was chosen after the text had been seen, so this is not a blind test.</p>
+<p><strong>How it was found.</strong> Anxo, working with OpenAI Codex (GPT-6), reports finding the procedure from the ciphertext alone. A search then tried every choice of omitted letter, or none, 25 block lengths and every pair of shifts, always with the pairs swapped. Out of 861,900 settings, the reading came first under French letter statistics.</p>
+<p>The search was repeated here on 22 December 2026, with a separate script and other French texts. The reading came first again, with a score of &minus;1.628 per four letters (closer to zero is better French). Leaving out the fifth letter came second, with &minus;1.747. The same search on 20 random orders of the 50 letters never did better than &minus;4.064. So the size of the search does not explain the sentence. The type of cipher was chosen after the text had been seen, so this is not a blind test.</p>
 <p>A notice headed GIVE, of 20 July 1883, also shifts its letters by one and two places in turn. It does so in blocks of five, on an alphabet without w, and swaps nothing. Nothing else is known to connect the two.</p>
 
 <h2 id="reading"><span class="num">03</span> The reading</h2>
@@ -66,8 +66,8 @@
 <ul>
 <li><em>Le Figaro</em>, 16 July 1885, <a href="https://gallica.bnf.fr/ark:/12148/cb34355551z/date18850716">Gallica issue</a>; crop by Didier M&uuml;ller: <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/1885/18850716-KSV.jpg">18850716-KSV.jpg</a>. The terms of use of the crop itself were not checked.</li>
 <li>Didier M&uuml;ller, <a href="https://www.apprendre-en-ligne.net/crypto/Figaro/index.php">index of the Figaro notices</a>, queried by date on 22 December 2026.</li>
-<li>Anxo (@jgs), <a href="https://github.com/dbourdeau/cyphersolver/issues/2052">issue #2052</a>, 12 and 13 December 2026: transcription, procedure, reading and decoder, with OpenAI Codex (GPT-6).</li>
-<li>Daniel Navarro Leiva, <a href="https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1878-1896%20decrypted%20by%20others/Jeudi%2016.7.1885%20-%2018850716-KSV.md">transcription and later note</a>.</li>
+<li>Anxo (@jgs), <a href="https://github.com/dbourdeau/cyphersolver/issues/2052">issue #2052</a>, 12 and 13 December 2026: procedure, reading and decoder, with OpenAI Codex (GPT-6), and a check of the crop against Navarro Leiva&rsquo;s transcription.</li>
+<li>Daniel Navarro Leiva, <a href="https://github.com/Dani-Navarr0/Ciphers/blob/e66b9ca7591839b3f04c0b76ce95624f79ad9e95/Solved/Le%20Figaro/1878-1896%20decrypted%20by%20others/Jeudi%2016.7.1885%20-%2018850716-KSV.md">transcription, published before the reading, and later note</a>.</li>
 <li>Reinhard (aureleindicia), <a href="https://github.com/aureleindicia/figaro-cryptogrammes">Les cryptogrammes du Figaro</a>, searched for an earlier reading.</li>
 </ul>
 <p class="muted">Transcription, key, decoder, search and notes: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/figaro1885ksv">targets/figaro1885ksv/</a> in the repository.</p>

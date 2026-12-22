@@ -77,7 +77,7 @@ Post hoc, not measured: same method on L1-L14, segments deduced from the alignme
 - One doubtful number (L11), one possible hidden number (L7), the meaning of the marked numbers and the postscript (blocker: workable: a person with the images).
 - Three numbers without a value (61, 81, 91) and the values seen once (blocker: too-short).
 - A test of the hand-aligned values: other letters in the same cipher, e.g. other letters of the same period from the same hand or chancery (blocker: no-key-material).
-- The edition of Chevalier (1879), the addressee and the country (blocker: not-attempted).
+- The addressee and the country (blocker: not-attempted). The edition of Chevalier (1879) was searched in its machine-made text on 22 Dec 2026, without result (note at the end).
 
 ## Prior work
 
@@ -98,3 +98,5 @@ Model agents (Claude, Anthropic) for the transcriptions, the alignment and the w
 ## Maintainer's note, 22 Dec 2026: the printed letters
 
 Added while the page was written. *Lettres inédites de Hugues de Lionne*, ed. Ulysse Chevalier (Valence, 1879; archive.org lettresindites00lion and a second copy, searched in the machine-made text): no letter of 21 February 1670 and no mention of Fantoni. The French and English versions in this folder were made by AI models and have not been reviewed by a person.
+
+HCPortal AI Decipherment Register, local copy searched on 22 Dec 2026 while the page was written: no record of this material.

@@ -18,7 +18,7 @@
      "date": "30 July – 4 Aug 1537",
      "landed": "22 Dec 2026",
      "extent": "complete (59 of 62 cipher words, 95.2%)",
-     "result": "**Key recovered from ciphertext-only** by Yassin En Naimi with Gemini, Claude and Codex, filed 19 Dec 2026; the archive's key table (DECODE R6000), reported by the contributor on 22 Dec, then corrected two signs (barred 8 = e, plain b = t) and supports 83 = e and 56 = u. 59 of 62 cipher words, 303 signs. Transcription compared here with the scan at all 310 positions: no difference that changes a letter. *Io ho retratto da qualche franzese che voi altri, protecttori della nostra libertà, siate drieto a riacquistarla per vie di stratagemi.* Open: three slips of the writer (al[t]ro, [c]he, alega[n]do) and one ink blot before *costoro* (58 of 62 if that word is held open). The table was probably drawn up from this letter by an earlier reader, so no first-decipherment claim. Statistical test: pass. Graded A by an AI review, not a person.",
+     "result": "**Key recovered from ciphertext-only** by Yassin En Naimi with Gemini, Claude and Codex, filed 19 Dec 2026; the archive's key table (DECODE R6000), reported by the contributor on 22 Dec, then corrected two signs (barred 8 = e, plain b = t) and supports 83 = e and 56 = u. 59 of 62 cipher words, 303 signs. Transcription compared here with the scan at all 310 positions: no difference that changes a word. *Io ho retratto da qualche franzese che voi altri, protecttori della nostra libertà, siate drieto a riacquistarla per vie di stratagemi.* Open: three slips of the writer (al[t]ro, [c]he, alega[n]do) and one ink blot before *costoro* (58 of 62 if that word is held open). The table was probably drawn up from this letter by an earlier reader, so no first-decipherment claim. Statistical test: pass. Graded A by an AI review, not a person.",
      "where": "[`targets/lanfredini1537/`](targets/lanfredini1537/) · [write-up](https://cyphersolver.com/lanfredini1537.html)"
     },
     {
@@ -2428,6 +2428,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "**Niccolò Campana (Bologna) → Lorenzo Pagni**, letter partly in cipher, Archivio di Stato di Firenze, Mediceo del Principato 347, c. 597r–v (part of catalogue 2337; contributed by Yassin En Naimi, issue #3013)",
+     "date": "22 Nov 1540",
+     "landed": "22 Dec 2026",
+     "extent": "complete (19 of 20 cipher words, 95.0%)",
+     "result": "**Key recovered based on plaintext from external sources**: another letter of Campana in the same cipher (341, c. 21r, 14 Nov 1539) was matched with its clear copy of the time (c. 22r), with the glossed 351, c. 201v. The key gives a value for all 79 signs. Something is to be done at Mirandola; the prior of Rome has been in Bologna, the legate has had him at table four times, and he would say nothing. Open: the end of *prio[re]*, in the binding. Signs and key checked on the images by an AI agent, two extra figures corrected; graded A by an AI reviewer, not a person. No first-decipherment claim. The other three letters of the entry are in two other ciphers and in progress (`targets/delvezzo1539`, `targets/delvezzo1541`).",
+     "where": "[`targets/campana1540/`](targets/campana1540/) · [write-up](https://cyphersolver.com/campana1540.html)"
+    },
     {
      "target": "**Francesco Pandolfini (French court) → Lorenzo de' Medici and the Otto di Pratica, six bare cipher letters**, ASF Mediceo avanti il Principato LXXII docs 307, 309, 310, 311, 322 and 333 (lead 2389; contributed by Brice Dudout, PRs #348 and #354; fuller reading by Attila Kormos, PR #2947)",
      "date": "Oct 1514 – Mar 1515",
@@ -7356,7 +7364,7 @@
      "target": "**Hugues de Lionne (Saint-Germain) → a person not named**, a letter partly in numbers, Archives départementales de l'Isère, 1 J 865 (not a catalogue entry; no DECODE record found; contributed by Brice Dudout, PR #2996)",
      "date": "21 Feb 1670",
      "landed": "22 Dec 2026",
-     "extent": "complete (91 of 92 words of the old decipherment made out, 98.9%); key partial, not validated",
+     "extent": "passage in numbers complete (91 of 92 words of the old decipherment made out, 98.9%); key partial, not validated",
      "result": "**Read from existing decipherment**: the clear text of the time stands above 14 of the 15 lines of numbers; no new decipherment is claimed. 222 numbers transcribed by two AI readers. The automatic test of a key **failed** (0.37; a control learned from the wrong lines reached 0.391). A hand alignment made afterwards gives 219 of 222 places a value and is not validated. The King advises his friends to live quietly under the King who was elected and will take no part in new troubles. Open: the country and the person addressed, one word, the postscript in part. Images private, not shown.",
      "where": "[`targets/lionne1670/`](targets/lionne1670/) · [write-up](https://cyphersolver.com/lionne1670.html)"
     },
@@ -7373,7 +7381,7 @@
      "date": "21 and 30 Oct, 18 Nov, 2 Dec 1674",
      "landed": "22 Dec 2026",
      "extent": "partial (331 of 383 enciphered words with no doubtful letter, 86.4%)",
-     "result": "**Read from existing decipherment**: a hand of the time, not identified, wrote the Swedish words above the numbers of all four letters; no new decipherment is claimed. 1,761 numbers transcribed by two AI readers, 383 enciphered words. A partial number table was drawn from the old decipherment. Version 1 predicted the words of 18 Nov (0.629 and 0.581, best control 0.219) and version 2 those of 2 Dec (0.649 and 0.667, best control 0.273), as the readers first wrote them; an earlier test on one page failed; version 3 (219 values, 35 nulls) is not tested. The King has resolved to send the army into Brandenburg and calls Oxenstierna home. Open: 52 words with a doubtful letter, the beginning of the first letter, six numbers without a value. No person has checked the text.",
+     "result": "**Read from existing decipherment**: a hand of the time, not identified, wrote the Swedish words above the numbers of all four letters; no new decipherment is claimed. 1,761 numbers transcribed by two AI readers, 383 enciphered words. A partial number table was drawn from the old decipherment. For the numbers it knew, version 1 gave the right piece of the old words of 18 Nov at 0.629 and 0.581 (best control 0.219), and version 2 of those of 2 Dec at 0.649 and 0.667 (best control 0.273), with the words as the readers first wrote them; an earlier test on one page failed; version 3 (219 values, 35 nulls) is not tested. The King has resolved to send the army into Brandenburg and calls Oxenstierna home. Open: 52 words with a doubtful letter, the beginning of the first letter, six numbers without a value. No person has checked the text.",
      "where": "[`targets/ericsberg289-1674/`](targets/ericsberg289-1674/) · [write-up](https://cyphersolver.com/ericsberg289-1674.html)"
     },
     {

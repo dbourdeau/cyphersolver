@@ -31,7 +31,7 @@
     "by": "llm from images",
     "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/333/0464_C_225_R.ptif/full/2000,/0/default.jpg",
     "image_quality": "good",
-    "notes": "Yassin En Naimi, issue #2812, with AI tools (Gemini, Claude, Codex). Compared with the scan at all 310 positions here on 22 Dec 2026 by an AI agent (scan_check.tsv): no difference that changes a letter; C.84 is a blot. 303 cipher signs (bb counted once) and 4 marks of notation make the contributor's 310 positions. No person has checked it independently."
+    "notes": "Yassin En Naimi, issue #2812, with AI tools (Gemini, Claude, Codex). Compared with the scan at all 310 positions here on 22 Dec 2026 by an AI agent (scan_check.tsv): no difference that changes a word; C.84 is a blot. 303 cipher signs (bb counted once) and 4 marks of notation make the contributor's 310 positions. No person has checked it independently."
    }
   }
  ],
@@ -67,7 +67,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "A key table headed 'Cifra Lanfredini Giovanni', 1537, filza 333, in a volume of cipher alphabets that the contributor dates to 1865 (Pietro Domenico Gabbrielli; DECODE R6000, login needed). No decipherment of the text was found. The contributor says that only the record page and its 200 x 266 pixel preview, where the values cannot be read, had been seen before the key was filed.",
+   "where": "A key table headed 'Cifra Lanfredini Giovanni', 1537, filza 333, in a volume of cipher alphabets that the contributor dates to 1865 (Pietro Domenico Gabbrielli; DECODE R6000, login needed). No decipherment of the text was found. The contributor says that only the record page and its 200 x 266 pixel preview, where the values cannot be read, had been seen before the key was filed, and that measuring where the ink falls in its columns showed room for homophones but no values.",
    "found": "after reading",
    "used": true
   },
@@ -144,7 +144,7 @@
    "technique": [
     "key matching"
    ],
-   "what": "R6000 opened here: all its values agree with key.tsv. It also copies shapes that occur once in this letter (the ring joined to a small ring at B-I.11, the d with a box foot at B-II.10), so it was probably drawn up from this letter and is not an independent witness.",
+   "what": "R6000 opened here: its values agree with the corrected key.tsv; one more sign under E, a barred double sign, is not in key.tsv and was not matched in the letter. It also copies shapes that occur once in this letter (the ring joined to a small ring at B-I.11, the d with a box foot at B-II.10), so it was probably drawn up from this letter and is not an independent witness.",
    "result": "worked"
   },
   {
@@ -221,7 +221,7 @@
      "date": "2026-12-22",
      "note": "Read as sentences with the clear words around the cipher: the three passages complete them. Three holes, all slips seen on the scan (al[t]ro, [c]he, alega[n]do). The sense of 'uscire a altro che a sei mila scudi' is an interpretation. Key replayed; transcription compared with the scan at every position."
     },
-    "summary": "Lanfredini has learned from a Frenchman that 'you others, protectors of our liberty' mean to win it back by stratagems. He writes of making certain men come out with other than six thousand scudi, and says that it would have been better to act alone than to ask them for so small a sum. The page is dated two days before the exiles' defeat at Montemurlo."
+    "summary": "Lanfredini has learned from a Frenchman that 'you others, protectors of our liberty' are busy winning it back by stratagems. He writes of making certain men come out with other than six thousand scudi, and says that it would have been better to act alone than to ask them for so small a sum. The page is dated two days before the exiles' defeat at Montemurlo."
    }
   ]
  }

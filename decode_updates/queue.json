@@ -1,6 +1,54 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "campana1540": {
+   "writeup": "https://cyphersolver.com/campana1540.html",
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 347, c. 597r-v",
+     "what": "Niccolò Campana, Bologna, 22 Nov 1540, to Lorenzo Pagni. Italian, mostly clear, two passages in a homophonic cipher of figures and letters (79 signs, 20 words). 19 of 20 words deciphered with the key of 341 c. 21r and its clear copy c. 22r. Suggested status Decrypted.",
+     "transcription": [
+      "targets/campana1540/transcription.txt"
+     ],
+     "reading": "targets/campana1540/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "delvezzo1539": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 337, c. 330r-v; 353, c. 337r-v",
+     "what": "Gerolamo del Vezzo, \"Barzalona\", 20 Dec 1539 and 27 Aug 1540. Italian, partly in a homophonic cipher (vowels as letters, consonants as figures) with letter-pair codes for names. In progress: 66 of 100 cipher words. Suggested status Partially decrypted.",
+     "transcription": [
+      "targets/delvezzo1539/transcription.txt"
+     ],
+     "reading": "targets/delvezzo1539/reading.md",
+     "sent": false
+    }
+   ]
+  },
+  "delvezzo1541": {
+   "writeup": null,
+   "hold": "HOLD: contributed work (Yassin En Naimi, issue #3013) not cleared for DECODE. Do not send the transcription, key or reading until the contributor agrees; metadata may go. Never send or mention as available any image of DECODE R6020: by the contributor's account the DECODE team allowed research use only.",
+   "cite": "Yassin En Naimi, issue #3013 (21 Dec 2026): transcription, key and reading, CC BY 4.0.",
+   "new_records": [
+    {
+     "shelfmark": "Archivio di Stato di Firenze, Mediceo del Principato 349, c. 42r",
+     "what": "Gerolamo del Vezzo, Piacenza, 4 Feb 1541, to Niccolò Campana. Italian, mostly clear, 84 figures of a homophonic number cipher. In progress: 9 of 17 cipher words. The key agrees with the table DECODE R6020 (ASFi_SIVol3_25), so the two records should be linked. Suggested status Partially decrypted.",
+     "transcription": [
+      "targets/delvezzo1541/transcription.txt"
+     ],
+     "reading": "targets/delvezzo1541/reading.md",
+     "sent": false
+    }
+   ]
+  },
   "lanfredini1537": {
    "writeup": "https://cyphersolver.com/lanfredini1537.html",
    "hold": "HOLD: contributed transcription, key and reading (Yassin En Naimi, issue #2812, CC BY 4.0). Do not send them until the contributor agrees to DECODE use; metadata corrections may go. No image may be sent.",

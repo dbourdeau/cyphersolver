@@ -22,11 +22,11 @@ Homophonic substitution, single letters, no word division, no code words. Two-fi
 1. The contributor filed issue #2812 on 19 December 2026 with a key described as recovered from the ciphertext alone: 28 values found blind, 83 = e and 56 = u by grammar. The barred 8 was read i and the plain b was taken for a null. Count then: 57 of 62.
 2. The round-18 review (20 Dec 2026) rebuilt the decoder from that key and transcription: same output, letter for letter.
 3. On 22 December the contributor reported DECODE R6000 (ASFi_SIVol3_5): "Cifra Lanfredini Giovanni", 1537, "Carteggio Universale Mediceo Filza N. 333". It gives 83 = e, 56 = u, the barred 8 = e and the plain b = t. The contributor corrected the last two in the key. Count: 59 of 62.
-4. The contributor states that before filing only the record page and its 200 x 266 pixel preview had been seen, and that the values cannot be read there. This is the contributor's statement; the key as reviewed on 20 December had the two errors that the table corrects.
+4. The contributor states that before filing only the record page and its 200 x 266 pixel preview had been seen, and that the values cannot be read there. In the comment of 22 December the contributor adds that they had measured where the ink falls in its columns, "which showed room for our homophones but no values". The issue as first filed did not mention the record. This is the contributor's statement; the key as reviewed on 20 December had the two errors that the table corrects.
 
 Hence `outcome.method`: key recovered from ciphertext-only, with the later correction from the table stated.
 
-**R6000 opened here (22 Dec 2026, DECODE login; image not reproduced).** Every value in it agrees with `key.tsv`. It also has shapes that look like single accidents of this letter: a ring joined to a small ring under C (compare B-I.11), a d with a box-shaped foot under I (compare B-II.10), p with a bar above under Q (compare A.17), dotted c and dotted D beside the plain ones, and 71 written twice under H. So the table was probably drawn up from this very letter by an earlier reader (our inference from the shapes). Consequences:
+**R6000 opened here (22 Dec 2026, DECODE login; image not reproduced).** Its values agree with `key.tsv`, after the correction of the barred 8 and the plain b. Under E it has one more entry, a barred double sign, which is not in `key.tsv` and was not matched in the letter; it may be a copy of C.126 (read "et"). If C.126 were a cipher e, the count would be 60 of 63 (95.2%), the same class. It also has shapes that look like single accidents of this letter: a ring joined to a small ring under C (compare B-I.11), a d with a box-shaped foot under I (compare B-II.10), p with a bar above under Q (compare A.17), dotted c and dotted D beside the plain ones, and 71 written twice under H. So the table was probably drawn up from this very letter by an earlier reader (our inference from the shapes). Consequences:
 
 - it is good evidence that another reader reached the same values, but not an independent original key;
 - somebody had very probably deciphered the letter before, so no first-reading claim is made. No text of an earlier decipherment was found.
@@ -43,7 +43,7 @@ The archive's server had timed out from here on 19-21 December. On 22 December a
 - C.126: first taken for the barred 8; enlarged it has no cross-bar. It is the contributor's "et". (As the barred 8 it would be e, "and", the same sense.)
 - C.127: read as the clear abbreviation p[er], as the contributor has it.
 
-No difference changes a letter of the reading. The box shapes (one cell, two cells, long strokes) were compared afterwards, with the labels known; the two z boxes, A.29 and B-I.24, have two cells.
+No difference changes a word of the reading. The box shapes (one cell, two cells, long strokes) were compared afterwards, with the labels known; the two z boxes, A.29 and B-I.24, have two cells.
 
 Points looked at specially:
 

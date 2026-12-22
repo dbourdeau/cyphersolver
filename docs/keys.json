@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-campana1540",
+   "label": "Niccolò Campana's cipher, 1539-1540",
+   "kind": "rebuilt here",
+   "by": "Yassin En Naimi (with AI agents)",
+   "year": 1540,
+   "note": "Homophonic, figures and letters; che = 6 joined to q. From ASF Mediceo del Principato 341 c. 21r against its clear copy of the time c. 22r, and the glossed 351 c. 201v. targets/campana1540/key.tsv."
+  },
+  {
    "id": "k-lionne1670",
    "label": "Hugues de Lionne, 1670: numbers for letters, syllables and words, proposed partial table, not validated",
    "kind": "rebuilt here",
@@ -9350,6 +9358,12 @@
  ],
  "links": [
   {
+   "key": "k-campana1540",
+   "target": "campana1540",
+   "how": "read unchanged",
+   "note": "Key of the letter of 14 November 1539 applied unchanged; 19 of 20 cipher words."
+  },
+  {
    "key": "k-lionne1670",
    "target": "lionne1670",
    "how": "rebuilt from",
@@ -15651,6 +15665,10 @@
   }
  ],
  "source_links": [
+  {
+   "source": "s-cyphersolver",
+   "key": "k-campana1540"
+  },
   {
    "source": "s-cyphersolver",
    "key": "k-lionne1670"

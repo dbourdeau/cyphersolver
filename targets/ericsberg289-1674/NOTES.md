@@ -1,6 +1,6 @@
 # Karl XI to Bengt Oxenstierna, Stockholm, 21 and 30 October, 18 November and 2 December 1674: cipher numbers with period glosses (Riksarkivet, Ericsbergsarkivet vol. 289, A0040370)
 
-Status: read from existing decipherment (the interlinear one of 1674; key partial; transcription of the numbers of four letters by two readers; the period interlinear decipherment re-read as running Swedish on 22 Dec 2026; number table version 2 validated twice, each time once against held-out glosses; version 3, set from the corrected glosses, not measured; no decipherment of our own claimed)
+Status: read from existing decipherment (the interlinear one of 1674; key partial; transcription of the numbers of four letters by two readers; the period interlinear decipherment re-read as running Swedish on 22 Dec 2026; number table version 1 tested once on the held-out glosses of 18 Nov and version 2 once on those of 2 Dec; version 3, set from the corrected glosses, not measured; no decipherment of our own claimed)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/289 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040370/manifest`, 408 images, caption *Karl XI:s brev till Bengt Oxenstierna*). The letters are from King Karl XI at Stockholm to his extraordinary legate Bengt Oxenstierna at Vienna. Cipher numbers are on images 109, 111, 112 (letter of 21 Oct 1674), 123, 126, 127 (30 Oct 1674), 128-132 (18 Nov 1674) and 135 (2 Dec 1674; images 133, 134 and 136 hold the clear text of that letter, and a folded flap on 134 shows the left ends of the number lines of 135). An arrival note on the letter of 30 Oct (images 124-125, seen at low resolution in a triage, not transcribed here) gives its presentation at Vienna on 26 Nov 1674. No image is reproduced or copied into this folder.
 
@@ -210,3 +210,5 @@ The question here is whether the **text** of these four letters was printed or q
 Images: Riksarkivet, Stockholm (Ericsbergsarkivet). Period decipherment: the unidentified contemporary hand between the lines. The reading of the glosses of image 135 as a running decipherment: the cyphersolver maintainers (comment on pull request 2974, 22 Dec 2026). Letters brought in, protocol and decisions: Brice Dudout. Readers, learning, measurement and write-up: Claude agents.
 
 Prepared with Claude agents, for Brice Dudout.
+
+HCPortal AI Decipherment Register, local copy searched on 22 Dec 2026 while the page was written: no record of this material.

@@ -1,0 +1,286 @@
+{
+ "schema_version": 1,
+ "target": "delvezzo1539",
+ "title": "Gerolamo del Vezzo, two letters in his first cipher, 20 December 1539 and 27 August 1540 (ASF, Mediceo del Principato 337 c. 330, 353 c. 337; part of catalogue 2337)",
+ "documents": [
+  {
+   "id": "L1",
+   "read": "read in part",
+   "shelfmark": "ASF, Mediceo del Principato 337, c. 330r-v",
+   "date": "1539-12-20",
+   "year": 1539,
+   "country": "Italy",
+   "route": "Gerolamo del Vezzo, \"Barzalona\" -> [Lorenzo Pagni]",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter."
+   },
+   "length": {
+    "tokens": 267,
+    "distinct": 59,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/337/0668_C_330_R.ptif/full/2000,/0/default.jpg ; https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/337/0669_C_330_V.ptif/full/2000,/0/default.jpg",
+    "image_quality": "fair",
+    "notes": "Compared with the images, 22 Dec 2026 (AI agent, image read first). r01 and r05-r07 lie under show-through; two words recovered by separating the layers. Length: cipher signs only, counted by script over transcription.txt, which also holds clear text."
+   }
+  },
+  {
+   "id": "L4",
+   "read": "read",
+   "shelfmark": "ASF, Mediceo del Principato 353, c. 337r-v",
+   "date": "1540-08-27",
+   "year": 1540,
+   "country": "Italy",
+   "route": "Gerolamo del Vezzo, \"Barzalona\" -> Niccolò Campana",
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment with the letter."
+   },
+   "length": {
+    "tokens": 48,
+    "distinct": 29,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/353/0682_C_337_R.ptif/full/2000,/0/default.jpg ; https://archiviodistatofirenze.cultura.gov.it/iipsrv/iipsrv.fcgi?IIIF=/data/iip-data/asfi/mdp_carteggio_universale/353/0683_C_337_V.ptif/full/2000,/0/default.jpg",
+    "image_quality": "good",
+    "notes": "Compared with the images, 22 Dec 2026: agrees; last sign of Cibo is h, not 6 (both o). Length: cipher signs only, counted by script over transcription.txt, which also holds clear text."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Homophonic substitution (vowels as letters, consonants as figures, signs for doubled letters) with letter-pair codes for names",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 65,
+  "digit_groups": {
+   "width": "variable",
+   "separation": "spaces"
+  },
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 5,
+   "max_per_consonant": 1
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places",
+    "common words"
+   ],
+   "entries": "unknown",
+   "unread_groups": 11
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "partial"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "None found (NOTES.md, Prior art). Sibling letters carry decipherments of the time; these letters do not."
+  },
+  "inputs": [
+   "images",
+   "sibling key",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Yassin En Naimi directed the work (issue #3013). No person among the maintainers has checked it.",
+  "tools": [
+   "decode.py"
+  ],
+  "models": [
+   "Google Gemini, Anthropic Claude and OpenAI Codex (the contributor's AI agents)",
+   "Claude Opus 5.6 (Anthropic): image check and this folder"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-11-06",
+   "kind": "literature search",
+   "what": "Catalogue vetting: DECODE, Tomokiyo, Lasry, inventory, Desjardins III and web searched for a decipherment.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "The contributor transcribed the cipher from the archive's 2000 px images.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key built by the contributor from decipherments of the time between the lines of ten sibling letters (MdP 342, 344, 349, 354).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "As submitted: 48 of 83 words in L1, 16 of 18 in L4.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Signs read from the images before looking at the contributor's text; three signs of L1 and one of L4 differ, no word changes. More than 40 key values seen in place; h = o found glossed in four letters.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "other"
+   ],
+   "what": "Show-through of L1: the mirrored verso image was fitted onto the recto and the two inks shown in two colours. essere and pensione read in r07; parlato, 6g. and casi only possible. L1 now 50 of 82.",
+   "result": "partial"
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 264 tokens, 37 types, it-cinquecento order 4: reading -2.062 per letter; random keys -3.969 (z 7.8); key annealed onto shuffled ciphertext best -2.568 (mean -2.632, z 10.9); annealer on the real text -2.392. Verdict: pass.", "result": "worked"}
+ ],
+ "outcome": {"validation": {"date": "2026-12-22", "model": "it-cinquecento", "file": "validation.tsv", "tokens": 264, "types": 37, "tokens_per_type": 7.14, "score": -2.062, "nulls": {"random keys": {"n": 200, "mean": -3.969, "sd": 0.244, "max": -3.386, "z": 7.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.632, "sd": 0.052, "max": -2.568, "z": 10.9, "p": 0.1429}}, "power": -2.392, "verdict": "pass", "notes": "claimed per-occurrence score -2.062; polyphony 0.0; 51 unread tokens left out; annealer on the real text from random keys reached -2.392"}, 
+  "class": "read in part",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "The key comes from decipherments of the time written between the lines of ten other letters of the same correspondence.",
+  "key_evidence": "All values used but one (29 = nn) are glossed in other letters.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.66,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "66 of 100 cipher words (L1 50 of 82, L4 16 of 18), counted from reading.md; bracketed words are holes. As submitted: 64 of 101.",
+  "codes_open": {
+   "open": 11,
+   "total": 26,
+   "tokens_open": 17
+  },
+  "verification": ["key confirms", "historical consistency", "statistical test"],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "credits": [
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "solution",
+    "note": "key, reading and translation, with AI agents (Gemini, Claude, Codex); credited as in issue #2706: Yassin En Naimi"
+   },
+   {
+    "who": "ennaimi",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3013",
+    "role": "transcription",
+    "note": "from the archive's online images"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "L1 r01, r05, r06, r07: six groups",
+    "blocker": "workable",
+    "detail": "under show-through or smudged; separated layers show signs"
+   },
+   {
+    "item": "codes 51, 81, 82, 83, 94, 97, 98, 6g., &p., SS, Mm",
+    "blocker": "workable",
+    "detail": "no gloss on the ten letters seen; other letters and keys not yet searched"
+   },
+   {
+    "item": "L1 aA as a person",
+    "blocker": "too-short"
+   },
+   {
+    "item": "L1 words with letters left out or wrong, and 29 = nn",
+    "blocker": "too-short"
+   },
+   {
+    "item": "L4 [morte]",
+    "blocker": "illegible",
+    "detail": "stain after the 4"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "L1",
+    "label": "Del Vezzo, 20 Dec 1539",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "L1, 20 December 1539 (50 of 82 cipher words)",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read in part",
+    "read_share": 0.61,
+    "cipher_words": 82,
+    "holes": 32,
+    "cipher_markup": "*",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3013 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Signs compared with the images; decode reproduced. Lines 8 to 28 read as connected sentences around the open codes; lines 1 and 5 to 7 are broken by show-through."
+    },
+    "summary": "Del Vezzo reports on an errand and complains of money troubles, sends a new cipher, and says that the Venetians will not enter a league with the king or the emperor."
+   },
+   {
+    "doc": "L4",
+    "label": "Del Vezzo to Campana, 27 Aug 1540",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "reading_section": "L4, 27 August 1540 (16 of 18 cipher words)",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "read",
+    "floor_used": true,
+    "read_share": 0.889,
+    "cipher_words": 18,
+    "holes": 2,
+    "cipher_markup": "*",
+    "reading_review": {
+     "grade": "A",
+     "by": "PR review of #3013 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Signs compared with the images; decode reproduced; 16 of 18 cipher words, two holes (floor for short texts). Connected sentences."
+    },
+    "summary": "The Florentine exiles will no longer attack any power; their hope lies in a death, probably the emperor's. The marquis del Vasto is said to have gone to Lucca, but del Vezzo thinks he went to Cardinal Cibo."
+   }
+  ]
+ }
+}
