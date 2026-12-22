@@ -36,6 +36,7 @@ men who serve; [...] at the least it seems nothing else but that <tor> is being 
 | group | value | basis |
 |---|---|---|
 | 13 + v-mark | ze | f. 130 "para 64 13v" = clerk "para haser" (f. 131v); no. 68: haze(r) 4x, hazemos, dize 2x |
+| 13 + v-mark | don | f. 130 L07 "13 x 13v 11 28" = clerk "a conde V.E." and L21 "99 13v 11 28" = clerk "ra con de V.E.": "a donde V.E.", "ira donde V.E." (pointed out by Daniel Bourdeau in review of PR #3029); not used in the reading of no. 68 |
 | 12 + v-mark | zi | f. 130 "73. 82 12v r" = clerk "servicio", "41 53 12v r" = clerk "negocio"; no. 68: desauzia, dezian |
 | 67 | qui (keyM: quo) | f. 130 "65° 67 p 99" = clerk "xales guoera" (quales quiera), "11 x 67" = clerk "de aqui"; no. 68: Idiaquez (spelled -quiz) |
 | +N, &N | r or l inserted | f. 130 +98° tres, +11 dre in "podre"; f. 143 pli; no. 68: tregua, presente, amedrente, ingleses, platico |
@@ -43,10 +44,21 @@ men who serve; [...] at the least it seems nothing else but that <tor> is being 
 | n, ∆, ∇ | u, n, i | n = u is in keyM's header (dec68.py had e); ∆: don, venga, en; ∇: Idiaquez, ingleses, judicium, imbiar |
 | 95, 30 | ru, ju | end of the rows ra-re-ri-ro and ja-jo; ruydo, judicium (one place each, probable) |
 
+13 + v-mark therefore stands for two syllables, ze and don (the second is what Tomokiyo's "v final -n" gives on 13 = do).
+On the 2474 px Gallica image of f. 130 the two cannot be told apart reliably: each is a small v-like hook above the 13.
+At L07 and L21 (don) it sits to the right, over the 3; at L20 (ze, "haser") it is larger and sits over the 1. Three cases do
+not show whether this is meant. In no. 68 the choice of ze rests on the sense.
+
 Suggested by the sense, left as holes: gar = mas (2x), var = para (2x), xur = pero (3x), vis = servicio (2x), dur = manera
 (2x), rom / ron = hasta, ʒa = como (2x), fi = aqui (2x), çil = cavallos, fol = campo. All their places are in no. 68.
 
 ## Measure (protocol hashed before the re-reading): FAILED
+
+Protocol and hash: `../protocol_marks/PROTOCOLE.md` and `PROTOCOLE.sha256` (in French; added after review, unchanged).
+The hash file is dated 22 Dec 2026 00:30:22 UTC; by our local file times this is before the transcription (00:34:17) and
+the reading (00:36:09). Both files first reach the repository after the measure, so the date cannot be checked from here.
+Departure from step 2: 95 = ru and 30 = ju are used in the reading although each has one place only and no clerk's
+reading. The score was not re-run.
 
 Same counter as b28 (`b17_score.py`, es): **0.212 clean (7/33)** against 0.258 (8/31) before; the bar was 0.358. With
 explicit holes only: 0.364 (12/33) against 0.355. The counter treats the letter's own figures (5, 3, 800, 200) and the
