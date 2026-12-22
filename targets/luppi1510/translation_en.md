@@ -1,6 +1,6 @@
-# English Translation (Partial Blind Reading of BNCF Carte Machiavelli I/3)
+# English Translation (Partial Reading from Decode of BNCF Carte Machiavelli I/3)
 
-Translation of only the words and phrases directly supported by the blind reading (`reading.md`, from frozen `transcription_blind.txt` SHA-256 `014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb`). Gaps `[...]` and `[?]` represent stretches that could not be read reliably from the unedited blind first-pass decode of the ~937 px BNCF scans.
+Translation of only the words and phrases directly supported by `reading.md` (from frozen `transcription_blind.txt` SHA-256 `014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb`, transcribed without consulting the print on our own record after earlier work with the print on 131 groups in `#2520`). Gaps `[...]` and `[?]` represent stretches that could not be read reliably from the unedited first-pass decode of the ~937 px BNCF scans.
 
 ---
 

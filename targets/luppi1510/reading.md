@@ -1,6 +1,6 @@
-# Blind Reading of BNCF Carte Machiavelli I/3 (catalogue 1549, 14 [Aug] 1510)
+# Reading of BNCF Carte Machiavelli I/3 (catalogue 1549, 14 [Aug] 1510)
 
-This reading is derived strictly from the frozen blind transcription (`transcription_blind.txt`, SHA-256 `014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb`) and the deterministic `BNCF VI/82 c. 2r / c. 3v` key table (`key.tsv`), without consulting Fachard's printed edition.
+This reading is derived strictly from the frozen transcription (`transcription_blind.txt`, SHA-256 `014f9a5ccca8d0533478e50e999568f8a3548823f348e61d5cd0f09273f219cb`) and the deterministic `BNCF VI/82 c. 2r / c. 3v` key table (`key.tsv`). On our own record, the transcription was made without consulting Fachard's printed edition, after earlier work with the print on 131 groups (issue `#2520`).
 
 Only words and phrases directly supported by the mechanical decode (`decryption_blind.txt`, allowing the two-way shape collisions already listed on `VI/82` / `KEY.tsv`) are spaced as Italian. Every garbled, unmapped, or doubtful stretch is marked honestly with `[?]` or `[...]`. No sign in `transcription_blind.txt` was altered after decoding.
 
