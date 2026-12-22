@@ -119,6 +119,14 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 - **Siblings.** Turcica I/11/44-45 (R0003898, R0003899): the manifests, info.json and images return HTTP 400 (contributor,
   13 Dec 2026); not digitised in open IIIF.
 
+## Prose readings and English translations (22 Dec 2026)
+
+Compiled clean prose readings and full English translations for all worked pages while keeping every frozen verification file under `verification/` untouched:
+
+- `reading_seven_pages.md` & `translation_seven_pages_en.md`: all 7 pages of `despatches_1763_seven_pages` (`00009L`, `00009R`, `00177`, `00183`, `00186`, `00189`, and French `00190`; 630/630 words from the contemporary Stockholm interlinear glosses in `replay/decryption.txt`).
+- `reading_0016_0017.md` & `translation_0016_0017_en.md`: Dispatch N:o 3 (`0016-0017R`; 259 words from the contemporary gloss `verification/holdout_reference_0016_0017.txt` plus the 7 words skipped by the 1763 Stockholm clerk on `0017L` and independently recovered by the frozen RFC 3161 blind decode `decryption_0016_0017.txt`), plus bare Duplicat `0041L` / glossed twin `0038L` (94 words).
+- `first_break` stays `false` because contemporary Stockholm interlinear decipherments exist for every page worked; `reading_review` is omitted for maintainer review.
+
 ## Prior art and overlap
 
 - This repository: no target, catalogue entry or lead for R0003897 or SE/RA/2119/2119.1/I/11/43. The `hopken1739`
