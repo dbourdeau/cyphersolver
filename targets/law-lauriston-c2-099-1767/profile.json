@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "target": "law-lauriston-c2-099-1767",
+ "title": "Law de Lauriston to the duc de Praslin, Pondichery, 30 Oct 1767 (ANOM COL C2 99): partial key from the interlinear gloss of the time, reserved, not validated",
+ "documents": [
+  {
+   "id": "anom-col-c2-99-v084-089",
+   "read": "not read",
+   "shelfmark": "Archives nationales d'outre-mer, COL C2 99, views 084-089 (ciphered passage on views 086-089)",
+   "date": "30 October 1767",
+   "year": 1767,
+   "country": "France (India)",
+   "route": "Pondichery (Law de Lauriston) -> duc de Praslin, Minister of the Navy",
+   "language": "French",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Interlinear gloss of the time under each row of numbers on views 086-089 (a decipherment made at the office; marginal note asking for the letter to be returned deciphered). Credit: the clerk, name unknown.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 491,
+    "unit": "code groups",
+    "measured": true,
+    "file": "T_086-087-089_glossed.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude Opus 5.5 on the ANOM full-resolution images, enlarged in strips; view 088 also read blind by Fable (claude-fable-5-2). No image is in this folder.",
+    "image_quality": "fair",
+    "notes": "ANOM images: private use; text transcriptions only, with the shelfmark."
+   },
+   "places": {
+    "from": "Pondichery",
+    "to": "Paris"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "syllabic"
+  ],
+  "summary": "One-part numerical nomenclator (codes up to 849, 219 distinct in the letter) inside clear French; syllables, short words and names; homophones likely. Same family as the 1766 code of ANOM COL F5A 45, not the nomenclature of C2 95.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "spaces"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "distinct_symbols": 219,
+  "diacritics": {
+   "used": false
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Interlinear gloss of the time on views 086-089. Key of 1766 for Law de Lauriston listed at Archives nationales MAR/G/178 (lead in targets/mercier1761/NOTES.md, not online, not consulted). No target, catalogue entry or pull request for this letter in this repository (origin/main 9c2d6ec7495, 21 Dec 2026). Printed editions not searched.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout directed the work; Claude agents transcribed the images, built the tables and ran the measurements. No independent human reader. View 088 was read a second time blind by Fable (one run), with 96.5 % identical numbers; the disagreements were arbitrated by looking at enlargements.",
+  "models": [
+   "claude-opus-5-5",
+   "claude-fable-5-2"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Numbers and interlinear gloss of views 086-089 (55 rows, 491 numbers read, 219 distinct codes) transcribed from the images; view 088 read a second time blind by Fable.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "sibling key",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Three keys tried on view 088, one measurement each, protocol and keys hashed before the transcription of 088: the C2 95 table (S = 0.027, best of 200 controls 0.083), an EM key learned on views 086, 087, 089 (S = 0.338, best control 0.367) and the draft key of ANOM COL F5A 45 (S = 0.491, best control 0.410; word agreement 0.303 against 0.121). Criterion S >= 0.85 and >= best control + 0.30: all three failed.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "key from source",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Consolidated table of the F5A 45 key and the key learned on C2 99 (window test of each value against the gloss of its row, cross-corpus only; view 088, already measured and spent, used as learning material after arbitration, declared). 27 codes sure or probable (8 sure), 335 doubtful or unresolved. No measure of the table.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "what": "Blind second reading of view 088 by Fable: 166 of 172 paired numbers identical (96.5 %); two numbers differ outright; six real disagreements on the gloss, four settled and two open after looking at enlargements.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "validation": {
+   "date": "2026-12-21",
+   "verdict": "not applicable",
+   "notes": "No measure of the consolidated key. The three keys measured on view 088 failed the pre-registered criterion (see solution); view 088 is spent as a held-out piece."
+  },
+  "class": "not read",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "The table is read off the interlinear gloss of the time and a sibling key (ANOM COL F5A 45, 1766 code), so its plaintext is contemporary and not new.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "provenance": "project",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "note": "Found in our own screening (TAMIS sweep) of ANOM COL C2 99 on 21 Dec 2026; no lead, catalogue entry, DECODE record, target or pull request before this folder (DECODE query \"Lauriston\": no records, 21 Dec 2026). Not 'with solution': the plaintext is the clerk's gloss of the time.",
+    "date": "2026-12-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2960"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription of views 086-089 and partial key table (Claude agents)",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Interlinear gloss written on the letter by a decipherer at the Navy office; name unknown. Images consulted, none reproduced here.",
+    "source": "https://recherche-anom.culture.gouv.fr/"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "held-out measurement of the consolidated key",
+    "blocker": "workable",
+    "detail": "Needs another glossed letter of the same code that no one has read; none identified."
+   },
+   {
+    "item": "116 of 219 codes of the letter have no value in the table",
+    "blocker": "workable",
+    "detail": "A hand alignment of the 37 rows of portion A was not done."
+   },
+   {
+    "item": "start of each gloss row of view 088 (fold) and two stained rows",
+    "blocker": "illegible",
+    "detail": "Seen only in part."
+   },
+   {
+    "item": "Archives nationales MAR/G/178, key of 1766",
+    "blocker": "needs-physical-access",
+    "detail": "Not online."
+   }
+  ],
+  "notes": "Key table only, partial, reserved and not validated; the plaintext is the decipherment of the time written between the lines.",
+  "fraction_read": 0,
+  "fraction_read_method": "estimated",
+  "fraction_read_source": "no new reading claimed",
+  "key_file": "K_inde1766_partial.tsv",
+  "texts": [
+   {
+    "doc": [
+     "anom-col-c2-99-v084-089"
+    ],
+    "label": "Views 086-089: numbers with the interlinear gloss of the time",
+    "transcription": "T_086-087-089_glossed.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "Law de Lauriston to the duc de Praslin, 30 Oct 1767: the English in Bengal, the Dutch, M. Chevalier, French deserters and M. Aumont of the Bataillon de l'Inde (glossed words and the clear text only)."
+   }
+  ],
+  "key_evidence": "Contemporary interlinear gloss and the 1766 key of ANOM COL F5A 45; window tests of each value against its row gloss (8 sure, 19 probable, indicative p-values). Measured on view 088 with the F5A 45 draft key: failed. The consolidated key was not measured."
+ }
+}
