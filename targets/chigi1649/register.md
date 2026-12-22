@@ -9,4 +9,3 @@ The nunciature's own letter-book has each cipher letter in clear, headed *Cifera
 | f. 22r | l'Ambasciatore di Francia; la Santità Sua; gran bene | l'Ambasciatore; the word code of N.S.; grande bene |
 | f. 30r | circa la pace tra Svezia e l'Imperio; per tornar a dar di nuovo la mano alle armi; accioche se con occhio | intorno alla pace fra la Svezia et l'Imperio; per di nouo tornare a dar di mano all'armi; accio che con occhio |
 | f. 31r | non hanno saputo addurre mai cosa alcuna | non hanno saputo mai rispondere cosa |
-| f. 38r | dated 13 February 1649 | dated Rome, 20 February 1649 |

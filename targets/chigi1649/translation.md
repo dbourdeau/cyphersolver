@@ -38,6 +38,6 @@ and it may be that the news of what has happened in France keeps many things wai
 
 *(In clear: Your presence, so excellent in its manner, will always be able to invite those concerned to negotiate.)*
 
-## f. 38r — 20 February 1649
+## f. 38r — 13 February 1649
 
 Your having recommended the person of Eusebius [Eusebiis] will have helped him a good deal, as you will soon see. His Father General was moved to show some displeasure with him in order to avoid some greater trouble in Bavaria; for the rest there was no other reason.

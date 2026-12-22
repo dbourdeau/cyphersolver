@@ -38,6 +38,6 @@ Le lre cifre di V.S. contengono le medesime sospensioni de' trattati senza che s
 
 L'assistenza di V.S. in maniera tanto esquisita potrà sempre invitar gl'interessati alla trattat.ne
 
-## f. 38r — 20 February 1649 (the register dates it 13 February)
+## f. 38r — 13 February 1649
 
 **L'haver V.S. racomandato la persona dell'Eusebiis gli havera giovato assai, come bene presto vedra. Il suo padre Generale si e mosso a fare con lui qualche risentiment[o] per evitare qualche magiore inconveniente in Baviera, che del resto non vi e stato altro motivo.**
