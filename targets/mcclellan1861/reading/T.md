@@ -1,0 +1,5 @@
+# T: Brigadier General Charles W. Hill to McClellan, sent over Anson Stager's name, Grafton, 2 July 1861
+
+Stops and capitals are ours. The wire or the pen garbled this one more than the others. Words changed for the sense, with the word of the sheet: district (distrust), so (to, written over a struck word), is (in), desirable (disabled), as (or), I do (a to), the (be), organized (organize), Chas. (charts). *I do* is the least sure of them. *Fire* could be *five* by shape, and *other* could be *others*. The other words stand as sent.
+
+I hear of no important action of rebels within my district, but much anxiety here because so many troops have been withdrawn and so many prisoners and so much public property added. It is very desirable to send away the rebel prisoners as soon as possible. What shall I do? Can I issue fire arms, rations and other indispensible necessities to two or three companies of cavalry or mounted scouts? General Morris wants one company and I need two. The men are organized and ready. Chas. W. Hill, Brig. General.
