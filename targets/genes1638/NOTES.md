@@ -1,9 +1,9 @@
 # Count of Siruela to Philip IV, Genoa, 19 May 1638 (catalogue 755, item EST,LEG,3594,156)
 
-Status: read in part (class unchanged; 18 Dec 2026: 90 of 94, 95.7%, sure words only, after one human reader's answers on a sign sheet
-of 18 Dec 2026 (section "Human comparison of five signs"). 17 Dec 2026: 87 of 94, 92.6%, on the corrections of sign check G; the committed
-files then still gave 89 of 94. A contemporary plain copy of this letter, 3594,153, was reported on 16 Dec 2026: see the last section).
+Status: read in part (17 Dec 2026: 87 of 94, 92.6%, sure words only, on the corrections of sign check G; the committed files still
+give 89 of 94 until they are recoded. A contemporary plain copy of this letter, 3594,153, was reported on 16 Dec 2026: see the last section).
 Before: read in part (18 Nov 2026, recounted over cipher words, sure words only: 89 of 94, 94.7%; 87 of 94, 92.6%, on the corrected files). Was read (Brice Dudout, 28 Oct 2026; 93 of 94 words read in their sense, 89 certain, 3 probable, 1 restored, 1 unresolved; Daniel Bourdeau's 95% rule).
+The sign sheet of 18 Dec 2026 (section "Human comparison of five signs") is not applied: its reader is the contributor, not independent.
 
 Contributed by Brice Dudout (Europe chiffrée), 28 Oct 2026. Published write-up:
 https://bdudout.github.io/europe-chiffree/en/documents.html#genes-1638
@@ -60,7 +60,7 @@ was on lines whose plain copy had not been opened (later pages of 169 for K3c an
 
 ## Reading
 
-First published decipherment, to our knowledge (no plain-text copy found among items 3594,110–242). Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Cipher part: 94 words (“V. M.” counted as two); certain 90 (95.7%, 18 Dec 2026; 89, 94.7%, before), probable {x} 2 (2.1%: marqués, faltando), restored from the sense [x] 1 (1.1%), unresolved ‹…› 1 (1.1%); read from the sense: 93/94 = 98.9%.
+First published decipherment, to our knowledge (no plain-text copy found among items 3594,110–242). Rule applied: Daniel Bourdeau’s, 95% of the words read from the sense. Cipher part: 94 words (“V. M.” counted as two); certain 89 (94.7%), probable {x} 3 (3.2%: marqués, me, faltando), restored from the sense [x] 1 (1.1%), unresolved ‹…› 1 (1.1%); read from the sense: 93/94 = 98.9%.
 
 Files: `transcription.txt`, `decryption.txt` (each line and its token values), `reading.md` (Spanish), `translation.md` (English).
 
@@ -68,13 +68,15 @@ Files: `transcription.txt`, `decryption.txt` (each line and its token values), `
 
 - The Marquis Pallavicino. The bundle keeps, as nos. 154 and 155, the copy of a letter from the “marqués Pablo Jerónimo Pallavicino” to Velasco dated 25 May 1638 (PARES): presumably the sequel. “Palavesín” is the Spanish form of the name, spelled syllable by syllable in the cipher (an 45 x 16 37 ß).
 - {marqués}. Code sign 250 stands for “marqués de Leganés” in Medina de las Torres’s letter of 20 April 1638 (3594,146, aligned with its plain copy 145). Here the sense (“se le ofrecían”, “mandarle”, “que cumpla”, all singular) points to one man, Pallavicino: we read “el marqués” and mark it as probable.
-- me acudiese. The filed transcription had ot (= mo) before “acudiese” and the word was marked {me}, a probable copying slip for et (= me). Sheet G (18 Nov 2026) and the sheet of 18 Dec 2026 both gave "et" (e, not o) from one human reader; L04 is recoded to et and "me" is sure (see "Human comparison of five signs"). The ot of L01 is another sign and is unchanged.
+- {me} acudiese. The cipher has ot (= mo) before “acudiese”; “me” is required by the sense (the money was to be paid to the ambassador): probably a copying slip for et (= me).
 - {faltando}. The group 8̂ carries a circumflex unknown to the key; ax 8 E 17 8̂ ß 43 gives “fal-ta-?-n-do”, which sense and syntax require us to read “faltando”.
 - [haciendo]. After “que le estoy”, code sign 205, followed by a stroke like other code signs, occurs nowhere else; “haciendo” is restored from the sense (“las instancias que le estoy haciendo”).
 - ‹197›. A code sign not attested elsewhere; it names the person in whose absence Pallavicino was to advance the money (probably the governor of Milan, the Marquis of Leganés, or another minister); we leave it unresolved.
 - Spellings. “fuse” (for fuese), “miniciones” (for municiones) and “necezario” are enciphered as such; we normalise them in the established text.
 
-## Human comparison of five signs (planche of 18 Dec 2026)
+## Human comparison of five signs (planche of 18 Dec 2026): not applied
+
+Not applied: contributor, not independent (review of PR #2742, 20 and 21 Dec 2026). The answers below are recorded; no count, transcription, reading or class is changed by them.
 
 Fact observed. A sign sheet whose rule was written and hashed before the sheet was built (SHA-256 49ffe7b0...0402d; answer key kept outside the sheet, checked after the answers) was put to one human reader, Brice Dudout, who declared that they had not seen the expected reading. The sheet had four witnesses of known answer across all its questions (not only this letter's), all four answered correctly. Answers for this letter, by the rule fixed beforehand:
 
@@ -86,11 +88,11 @@ Fact observed. A sign sheet whose rule was written and hashed before the sheet w
 | D | L04, e/o of {me} | e ("et") | me sure; L04 recoded ot -> et |
 | E | 32/37 | 32 | no change |
 
-On A and B the reader remarked that the hooked 86 and the plain 86 are the same sign 86 (their words: "tes 2 signes sont 86"); that is their observation, not a measurement. The sign check G of 18 Nov 2026 and the sheet of 16 Dec 2026 had given them contradictory answers on A and B (plain 86, then hooked 86); A, B, C and D had been shown to them before (sheet G of 18 Nov 2026, sheet of 16 Dec 2026). They declare this reading independent (witnesses correct, expected reading not seen), and by the rule it is counted. The two AI model readings of 17 Dec 2026 (#2624) that gave hooked 86 are not counted either way.
+On A and B the reader remarked that the hooked 86 and the plain 86 are the same sign 86 (their words: "tes 2 signes sont 86"); that is their observation, not a measurement. The sign check G of 18 Nov 2026 and the sheet of 16 Dec 2026 had given them contradictory answers on A and B (plain 86, then hooked 86); A, B, C and D had been shown to them before (sheet G of 18 Nov 2026, sheet of 16 Dec 2026). They declared the expected reading not seen and all witnesses were correct; this does not make them independent, so the answers are not counted. The two AI model readings of 17 Dec 2026 (#2624) that gave hooked 86 are not counted either way.
 
-Effect on the count, sure words only. Before the sheet (corrections of sheet G): 87 of 94 = 92.6%; filed files: 89 of 94 = 94.7%. After: 90 of 94 = 95.7%, holes: {marqués}, {faltando}, [haciendo], ‹197›. Sure plus probable unchanged at 93 of 94 once the restored word is counted, as before. The class is NOT changed here.
+Effect the answers would have had, sure words only (not applied). Before the sheet (corrections of sheet G): 87 of 94 = 92.6%; filed files: 89 of 94 = 94.7%. With the sheet: 90 of 94 = 95.7%. The counts stay at the filed level and {me} stays probable.
 
-Limits (analysis, not fact). One human reader, who is the contributor of the reading and who has seen the earlier sheets of these signs: not an independent second reader. The sheet has fewer than 8 questions on this letter, so it is not a `sign_check` and none is added. The 95% bar is met on sure words only, but the other conditions for "read" (no untried gap: codes 197 and 205 occur once each; a second reader; the reviewer's decision, and whether the plain copy 3594,153, not yet transcribed into `validation/`, changes the picture) are left to the maintainer. The sheet's crops are not republished. The sheet-G corrections to "municiones" (ut) and to the sign missing at the end of L04 are still unrecoded in `transcription.txt`; they change no count.
+Limits (analysis, not fact). One human reader, who is the contributor of the reading and who has seen the earlier sheets of these signs: not an independent reader. The sheet has fewer than 8 questions on this letter, so it is not a `sign_check` and none is added. The sheet's crops are not republished. The sheet-G corrections (et, ut, the sign missing at the end of L04) are not recoded in `transcription.txt`.
 
 ## Remaining gaps
 

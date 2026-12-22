@@ -2,7 +2,7 @@
 
 Conventions: {x} = probable reading; ‹…› = unresolved group; [x] = restored from the sense; *italics* = written in plain text in the original. Spelling normalised; punctuation and accents added.
 
-*En 29 del pasado di cuenta a V. Md. de las dilaciones y dudas* que el {marqués} Pablo Jerónimo Palavesín se le ofrecían en el cumplimiento de la real orden en que V. M. se sirvió de mandarle que, en ausencia de ‹197›, me acudiese con el dinero que fuese necesario para hacer provisiones de las municiones que aquí se pudiese.
+*En 29 del pasado di cuenta a V. Md. de las dilaciones y dudas* que el {marqués} Pablo Jerónimo Palavesín se le ofrecían en el cumplimiento de la real orden en que V. M. se sirvió de mandarle que, en ausencia de ‹197›, {me} acudiese con el dinero que fuese necesario para hacer provisiones de las municiones que aquí se pudiese.
 
 Y agora me remito a la copia del papel con que me ha respondido a las muchas instancias que le estoy [haciendo] para que cumpla con la real orden de V. M., pues, {faltando} yo a las personas con que tenía hechos asientos, tampoco podrán cumplir conmigo,
 
