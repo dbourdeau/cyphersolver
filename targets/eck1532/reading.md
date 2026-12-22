@@ -6,7 +6,7 @@ Marked letters follow the contemporary clear copy in the same file (ff. 142r–1
 
 ## Running text
 
-Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein tag uf liechtmes g[e]gen Koburg anges[t]elt ist. Nun mochte nit p[esser] sein, das e.f.g. und Bayern zuuor zusamen schikten und allerlai miteinander unterredten, welchs meins achtens Bayern nit abschlagen wurde. Ist Bayern bericht, das Sachsen ein potschaft zu Mant[u]a pei Kayser hat, warumb mogen e.f.g. wissen. Der Kayser hat Bayern auch hinein gein Mantua erfordert, zwischen K. Ferdinand und Bayern einen uertrag zemachen, mit uil genedigem erpiete[n]. Aber Bayern hat nit hinein wellen, sonder anhe[n]gig antwort wie uormal[s] gegeben. So hat der konik zu Polen sein potschafft zu Kayser abgefertigt, zwischen K. Ferdinand und Ungarn zemachen. Was uf alle uorergangne handlung eruolgen wirdet, man wol sehen. So[ll]en e.f.g. wissen, das Franckreich sambstag uergangen ein [p]otschaft pei Bayern gehebt und sich erpoten, das gelt zuerlegen, ist widerumb wegk und sol das gelt pringen. Ist der iung uon Wirtemberg uerloren worden, uerhoffe aber, er so[ll]e sich wissen zufinden. Pfaltz hat Bayern geschriben, wie er sich mit sein[e]n nachparen uerpunden hab. N[u]n k[a]n ich wol gedenken, e.f.g. sei auch der nachparen einer, und das e.f.g. die ge[d]acht puntnus dermassen gestelt haben, das dadurch die wall sachen, desgleich die wirtenwergisch sachen nit uerhindert werden mogen, so uer auch e.f.g. nit zugegen ware, das e.f.g. mich uerst[and] [..] furs[t]en [in] dem pund, wie auch die pundnus gestelt ware, dan ich Bayern auch raten mochte, souil leidlich, auch darein zu[k]omen. [..] umb, Bayern hat [..] den pundt zuerstreken, [c]ommissari sein sollen, aber Bayern hat es abgeschlagen. Das alle[s] zeig ich e.f.g. unterteniger mein[u]ng an, und das sich e.f.g. gegen niemanz merken lassen, das ich e.f.g. solchs geschriben hab, welchs ich e.f.g. zum hochs[t]en p[itt]e, und mich derselben unterte[n]igklich befilch. Eilend geschriben
+Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein tag uf liechtmes gegen Koburg angesezt ist. Nun mochte nit pos sein, das e.f.g. und Bayern zuuor zusamen schikten und allerlai miteinander unterredten, welchs meins achtens Bayern nit abschlagen wurde. Ist Bayern bericht, das Sachsen ein potschaft zu Mant[u]a pei Kayser hat, warumb mogen e.f.g. wissen. Der Kayser hat Bayern auch hinein gein Mantua erfordert, zwischen K. Ferdinand und Bayern einen uertrag zemachen, mit uil genedigem erpiete[n]. Aber Bayern hat nit hinein wellen, sonder anhe[n]gig antwort wie uormal[s] gegeben. So hat der konik zu Polen sein potschafft zu Kayser abgefertigt, zwischen K. Ferdinand und Ungarn zemachen. Was uf alle uorergangne handlung eruolgen wirdet, man wol sehen. So[ll]en e.f.g. wissen, das Franckreich sambstag uergangen ein [p]otschaft pei Bayern gehebt und sich erpoten, das gelt zuerlegen, ist widerumb wegk und sol das gelt pringen. Ist der iung uon Wirtemberg [u]erloren worden, uerhoffe aber, er so[ll]e sich wissen zufinden. Pfaltz hat Bayern geschriben, wie er sich mit seinen nachparen uerpunden hab. N[u]n khan ich wol gedenken, e.f.g. sei auch der nachparen einer, und das e.f.g. die gedacht puntnus dermassen gestelt haben, das dadurch die wall sachen, desgleich die wirtenwergisch sachen nit uerhindert werden mogen, so uer auch e.f.g. nit zugegen ware, das e.f.g. mich uerstendigen, wer uon furs[t]en [in] dem pund, wie auch die pundnus gestelt ware, dan ich Bayern auch raten mochte, souil leidlich, auch darein zukhomen. Kayser plelt ser umb Bayern, hat izt den pundt zuerstreken, [c]ommissari sein sollen, aber Bayern hat es abgeschlagen. Das alle[s] zeig ich e.f.g. unterteniger mein[u]ng an, und das sich e.f.g. gegen niemanz merken lassen, das ich e.f.g. solchs geschriben hab, welchs ich e.f.g. zum hochs[t]en p[itt]e, und mich derselben untertenigklich befilch. Eilend geschriben
 
 ## Line by line
 
@@ -17,10 +17,10 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦das durch Sachsen widerumb ein tag uf liechtmes⟧
 
 ## f140r.L03
-⟦g[e]gen Koburg anges[t]elt ist. Nun mochte nit⟧
+⟦gegen Koburg angesezt ist. Nun mochte nit⟧
 
 ## f140r.L04
-⟦p[esser] sein, das e.f.g. und Bayern zuuor zusamen⟧
+⟦pos sein, das e.f.g. und Bayern zuuor zusamen⟧
 
 ## f140r.L05
 ⟦schikten und allerlai miteinander unterredten,⟧
@@ -80,7 +80,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦widerumb wegk und sol das gelt pringen.⟧
 
 ## f140r.L24
-⟦Ist der iung uon Wirtemberg uerloren⟧
+⟦Ist der iung uon Wirtemberg [u]erloren⟧
 
 ## f140r.L25
 ⟦worden, uerhoffe aber, er so[ll]e sich wissen⟧
@@ -89,16 +89,16 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦zufinden. Pfaltz hat Bayern geschriben, wie er⟧
 
 ## f140r.L27
-⟦sich mit sein[e]n nachparen uerpunden⟧
+⟦sich mit seinen nachparen uerpunden⟧
 
 ## f140r.L28
-⟦hab. N[u]n k[a]n ich wol gedenken, e.f.g.⟧
+⟦hab. N[u]n khan ich wol gedenken, e.f.g.⟧
 
 ## f140v.L01
 ⟦sei auch der nachparen einer, und das e.f.g.⟧
 
 ## f140v.L02
-⟦die ge[d]acht puntnus dermassen gestelt⟧
+⟦die gedacht puntnus dermassen gestelt⟧
 
 ## f140v.L03
 ⟦haben, das dadurch die wall sachen, desgleich⟧
@@ -110,7 +110,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦werden mogen, so uer auch e.f.g. nit zugegen⟧
 
 ## f140v.L06
-⟦ware, das e.f.g. mich uerst[and] [..]⟧
+⟦ware, das e.f.g. mich uerstendigen, wer uon⟧
 
 ## f140v.L07
 ⟦furs[t]en [in] dem pund, wie auch die pundnus⟧
@@ -122,10 +122,10 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦raten mochte, souil leidlich, auch⟧
 
 ## f140v.L10
-⟦darein zu[k]omen.⟧
+⟦darein zukhomen.⟧
 
 ## f140v.L11
-⟦[..] umb, Bayern hat [..] den pundt⟧
+⟦Kayser plelt ser umb Bayern, hat izt den pundt⟧
 
 ## f140v.L12
 ⟦zuerstreken, [c]ommissari sein sollen,⟧
@@ -149,7 +149,7 @@ Genediger furst und herr, e.f.g. tragen wissen, das durch Sachsen widerumb ein t
 ⟦zum hochs[t]en p[itt]e, und mich derselben⟧
 
 ## f140v.L19
-⟦unterte[n]igklich befilch. Eilend⟧
+⟦untertenigklich befilch. Eilend⟧
 
 ## f140v.L20
 ⟦geschriben⟧
