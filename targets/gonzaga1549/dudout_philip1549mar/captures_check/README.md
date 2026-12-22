@@ -31,4 +31,4 @@ Brice Dudout opened the letter in the library's public viewer (Lodovico) and too
 ## Limits
 - Both transcriptions are by the same AI model. They are not a human check.
 - The blind pass names shapes only; it is not a second blind reading of the words. The status stays "decoded, not read".
-- The letters of 6 Oct 1552 and 14 Mar 1553 (`../../dudout_philip1552_1553/`) were **not** checked this way.
+- The letters of 6 Oct 1552 and 14 Mar 1553 were checked the same way later that day: `../../dudout_philip1552_1553/oct1552/captures_check/` and `mar1553/captures_check/`.

@@ -331,16 +331,16 @@
     "partial": true
    },
    "length": {
-    "tokens": 773,
+    "tokens": 768,
     "unit": "symbols",
     "measured": true,
-    "file": "dudout_philip1552_1553/oct1552/signs_reader1.txt"
+    "file": "dudout_philip1552_1553/oct1552/signs_checked.txt"
    },
    "transcription": {
     "by": "llm from images",
     "source": "Biblioteca Estense Universitaria, digital IIIF images",
     "image_quality": "good",
-    "notes": "Cipher transcribed in full by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026; cancelled signs not counted). Two independent readers transcribed c. 33r–v. Earlier samples from the cipher on 32v and 34r have separate sign readings."
+    "notes": "Cipher transcribed in full by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026; cancelled signs not counted), then checked sign by sign on screenshots taken by hand by Brice Dudout (dudout_philip1552_1553/oct1552/captures_check). Two independent readers transcribed c. 33r–v. Earlier samples from the cipher on 32v and 34r have separate sign readings."
    }
   },
   {
@@ -375,7 +375,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF images",
     "image_quality": "good",
-    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group B of the file). Second transcription in WAINUT's sign names by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026): 1,345 signs without the cancelled ones, dudout_philip1552_1553/mar1553/signs_reader1.txt."
+    "notes": "Transcribed by WAINUT (folded in from targets/ferrante1549 on 14 Nov 2026). One rough blind pass (group B of the file). Second transcription in WAINUT's sign names by one reader (Claude Opus 5.6 for Brice Dudout, 22 Dec 2026): 1,338 signs without the cancelled ones, dudout_philip1552_1553/mar1553/signs_checked.txt, checked sign by sign on screenshots taken by hand by Brice Dudout (mar1553/captures_check)."
    }
   },
   {
@@ -1209,7 +1209,7 @@
    {
     "item": "Philip 14 Mar 1553: decoded, not read (25 Jun 1546 is now read in part, see the next gap); transcribed again and tested on the Spanish sheet on 22 Dec 2026, second blind reading owed",
     "blocker": "not-attempted",
-    "detail": "dudout_philip1552_1553 has all cipher lines in WAINUT's sign names (one reader); owed: a second blind reading, or a sign-by-sign comparison with the double-blind transcription of closed PR #1012"
+    "detail": "dudout_philip1552_1553 has all cipher lines in WAINUT's sign names (one reader; signs checked by shape on screenshots taken by hand); owed: a second blind reading of the words, or a sign-by-sign comparison with the double-blind transcription of closed PR #1012"
    },
    {
     "item": "Philip 25 Jun 1546: 29 of 185 words not sure (26 probable, 1 restored, 2 unresolved) after the review of 4 Dec 2026; 20 more sure words would pass 95%",
@@ -1673,7 +1673,7 @@
    {
     "doc": "ph1552oct",
     "label": "Philip to Ferrante Gonzaga, 6 Oct 1552, cc. 32r-32v, 34r: all cipher passages",
-    "transcription": "dudout_philip1552_1553/oct1552/signs_reader1.txt",
+    "transcription": "dudout_philip1552_1553/oct1552/signs_checked.txt",
     "decryption": "dudout_philip1552_1553/oct1552/6oct1552_decryption.txt",
     "reading": "dudout_philip1552_1553/oct1552/6oct1552_reading.txt",
     "contemporary": "beling_october1552/consensus.txt",
@@ -1685,7 +1685,7 @@
    {
     "doc": "ph1553",
     "label": "Philip to Ferrante Gonzaga, 14 Mar 1553, cc. 35r-35v, 40r-40v: all cipher passages",
-    "transcription": "dudout_philip1552_1553/mar1553/signs_reader1.txt",
+    "transcription": "dudout_philip1552_1553/mar1553/signs_checked.txt",
     "decryption": "dudout_philip1552_1553/mar1553/14mar1553_decryption.txt",
     "reading": "dudout_philip1552_1553/mar1553/14mar1553_reading.txt",
     "contemporary": "beling_march1553/spanish_enclosure.txt",
