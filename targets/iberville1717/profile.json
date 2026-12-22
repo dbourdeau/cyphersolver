@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "iberville1717",
- "title": "Louis XV to d'Iberville, Paris, April 1717 (BL Add MS 61574, DECODE R8071-R8073): a partial table of the King's numerical cipher, rebuilt from the contemporary interlinear decipherment; key only, decoded, not read (contributed by Brice Dudout)",
+ "title": "Louis XV to d'Iberville, Paris, April 1717 (BL Add MS 61574, DECODE R8071-R8073): three letters known from the decipherment of the time; a partial table of the King's numerical cipher rebuilt from it (contributed by Brice Dudout)",
  "documents": [
   {
    "id": "R8071",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8071",
    "date": "1717-04-09",
    "year": 1717,
@@ -41,7 +41,7 @@
   },
   {
    "id": "R8072",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8072",
    "date": "1717-04-23",
    "year": 1717,
@@ -77,7 +77,7 @@
   },
   {
    "id": "R8073",
-   "read": "not read",
+   "read": "read",
    "shelfmark": "British Library, Add MS 61574 (Blenheim Papers), DECODE R8073",
    "date": "1717-04-23",
    "year": 1717,
@@ -163,7 +163,8 @@
   ],
   "models": [
    "claude sonnet (transcribers and second reader; exact version not recorded)",
-   "claude opus (coordinating agent; exact version not recorded)"
+   "claude opus (coordinating agent; exact version not recorded)",
+   "claude-sonnet-5-6"
   ],
   "first_date": "2026-12-17",
   "last_date": "2026-12-22"
@@ -232,10 +233,16 @@
    "kind": "verification",
    "what": "Review round 22 (PR #3022, AI agent review): the reproduction script gives the same result (245 of 269 predictions within one line, 0.9108; best permuted table 0.3606) and the coverage was recounted (1546 of 5289 groups). The images were not opened (DECODE login). The text of the three letters is known from the decipherment of 1717; the class changes to already solved once reading files and English translations are made.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Reading files from the decipherment of 1717 (pages put in text order by sentences and catchwords) and English translations of the three letters.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
+  "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Table rebuilt from the decipherment written between the lines of the same letters; no despatch without a decipherment has been read with it.",
@@ -245,9 +252,9 @@
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.292,
+  "fraction_read": 0.997,
   "fraction_read_method": "measured",
-  "fraction_read_source": "dudout/decode/: 1546 of 5289 cipher groups of R8071-R8073 are given a word by the table. Not a share read: nothing is counted as read.",
+  "fraction_read_source": "The decipherment of 1717 between the lines: 10 of 3713 words of its transcription marked unread. This is not a share deciphered by the key: the partial table gives a word to 1546 of 5289 cipher groups (0.292, dudout/decode/), and nothing is counted as read from it.",
   "codes_open": {
    "open": 538,
    "total": 601,
@@ -284,8 +291,12 @@
     "transcription": "dudout/transcription/R8071.txt",
     "decryption": "dudout/decode/R8071_decode.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "Instructions of the King to d'Iberville answering letters of March 1717, on relations between Great Britain and Sweden. Text from the decipherment of the time."
+    "state": "read",
+    "summary": "Instructions of the King to d'Iberville answering letters of March 1717, on relations between Great Britain and Sweden. Text from the decipherment of the time.",
+    "reading": "reading/R8071.md",
+    "translation": "reading/R8071_en.md",
+    "read_share": 0.998,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
    },
    {
     "doc": "R8072",
@@ -293,8 +304,12 @@
     "transcription": "dudout/transcription/R8072.txt",
     "decryption": "dudout/decode/R8072_decode.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "The King to d'Iberville on Bernstorff's account of Prussia, on Stanhope and on Sweden. Text from the decipherment of the time."
+    "state": "read",
+    "summary": "The King to d'Iberville on Bernstorff's account of Prussia, on Stanhope and on Sweden. Text from the decipherment of the time.",
+    "reading": "reading/R8072.md",
+    "translation": "reading/R8072_en.md",
+    "read_share": 0.996,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
    },
    {
     "doc": "R8073",
@@ -302,22 +317,27 @@
     "transcription": "dudout/transcription/R8073.txt",
     "decryption": "dudout/decode/R8073_decode.txt",
     "language": "fr",
-    "state": "decoded, not read",
-    "summary": "The King to d'Iberville on a convention with Great Britain and the States General. Text from the decipherment of the time; the table covers little of it."
+    "state": "read",
+    "summary": "The King to d'Iberville on a convention with Great Britain and the States General. Text from the decipherment of the time; the table covers little of it.",
+    "reading": "reading/R8073.md",
+    "translation": "reading/R8073_en.md",
+    "read_share": 1.0,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
    }
   ],
   "gaps": [
    {
-    "item": "the texts are known from the decipherment of 1717; reading files and English translations not made",
-    "blocker": "workable",
-    "detail": "class to change to already solved when they are"
-   },
-   {
     "item": "538 of 601 numbers have no value; R8073 is not supported by the table",
     "blocker": "workable",
     "detail": "most numbers occur on too few lines (NOTES.md, Remaining gaps)"
+   },
+   {
+    "item": "reading files rest on one AI transcription of the decipherment of 1717; blurred page R8071 P10; clear copy of R8073 not compared",
+    "blocker": "workable",
+    "detail": "a person at the images; transcribe images P4-P5 of R8073"
    }
   ],
-  "key_file": "dudout/key/table-paris.tsv"
+  "key_file": "dudout/key/table-paris.tsv",
+  "fraction_read_unit": "words"
  }
 }

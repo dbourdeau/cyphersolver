@@ -1,9 +1,10 @@
 # Louis XV to d'Iberville, Paris, April 1717 (BL Add MS 61574, DECODE R8071-R8073): a partial table of the King's cipher
 
-Status: no write-up. **Key only: decoded, not read.** A partial table of 63 values for the cipher of the King's letters to
-d'Iberville in April 1717, rebuilt from the contemporary decipherment written between the lines of the same letters. No
-despatch that lacks a decipherment has been read with it. We claim no reading of these three letters: their
-text was deciphered at the time.
+Status: **already solved at the time** (the letters carry their decipherment between the lines); **key partial**; no write-up.
+A partial table of 63 values for the cipher of the King's letters to d'Iberville in April 1717 was rebuilt from that
+decipherment. No despatch that lacks a decipherment has been read with it, and the table by itself does not read these
+three letters. `reading/R8071.md`, `R8072.md`, `R8073.md` give the French of the decipherment of 1717, and `*_en.md`
+English translations: not a decipherment of ours.
 
 Contributed by Brice Dudout (Europe chiffrée, https://bdudout.github.io/europe-chiffree/), with Claude agents.
 Catalogue lead 11327 (the Add MS 61574 group): Daniel Bourdeau, DECODE residue sweep of 18 Dec 2026.
@@ -91,8 +92,8 @@ transcriptions here, the table and the measurement are those from **before** the
 - About 70% of the groups of R8071 and R8072 have no value: most numbers occur on too few lines.
 - R8073: not supported (above). Blocker: workable.
 - The 116 unresolved positions. Blocker: workable (a person at the images).
-- Class: the texts are known from the decipherment of 1717; reading files and English translations not made; class to change
-  to already solved when they are. Blocker: workable.
+- Reading files: one AI transcription of the decipherment of 1717, not checked by a person; R8071 P10 is largely doubtful; the
+  clear copy of R8073 (images P4-P5) is not transcribed or compared. Blocker: workable.
 - The King's letters of other dates: not examined. Nothing shows the table holds outside April 1717.
 
 ## Escalation
@@ -118,4 +119,5 @@ whether this cipher applies is unknown; a separate test would be needed.
   exhaustive.
 
 ## Files
-See `dudout/README.md`.
+- `reading/`: French of the decipherment of 1717 and English translations. Page order rebuilt from the sentences and catchwords.
+- Key, transcriptions, measurement: see `dudout/README.md`.
