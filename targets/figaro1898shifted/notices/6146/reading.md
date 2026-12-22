@@ -1,5 +1,5 @@
-# Reading of figaro1899feb23 (Catalogue #6146)
+# Reading of Catalogue #6146 (1899-02-23, 3.)
 
-# @L01: pleure [avec] [toi] ta [cherie] [te] [souhaite]
+# @L01: pleure av[ec] t[oi] ta {cherit} {sou}
 
-Pleure avec toi, ta chérie [te] [souhaite].
+Pleure av[ec] t[oi], ta {cherit} {sou}.

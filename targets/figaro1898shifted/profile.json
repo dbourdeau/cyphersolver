@@ -159,9 +159,8 @@
   "conditions": {
     "prior_solution": {
       "exists": "online",
-      "found": "before attempt",
-      "where": "Pointers via issue #2435 to Reinhard (aureleindicia/figaro-cryptogrammes) and Navarro Leiva (Dani-Navarr0/Ciphers) for 18981016-2.jpg; deciphered independently from facsimile.",
-      "used": false
+      "found": "after reading",
+      "where": "Reinhard (aureleindicia/figaro-cryptogrammes, CATALOGUE.md lines 294, 297, 448–450) and Daniel Navarro Leiva (Dani-Navarr0/Ciphers, 1898-1899 2 family)."
     },
     "inputs": [
       "images",
@@ -205,7 +204,7 @@
   "outcome": {
     "class": "read in part",
     "key": "recovered",
-    "method": "read with known key",
+    "method": "read from existing decipherment",
     "method_basis": "Header-shifted 26-letter numeric alphabet where the leading heading numeral N sets A = N (mod 26; A=2 in #6139/#6143/#6144, A=5 in #6141, A=3 in #6146).",
     "contribution": [
       "transcription"
@@ -223,13 +222,13 @@
       },
       {
         "who": "aureleindicia",
-        "role": "key or decipherment used",
-        "note": "Catalogue entries and series references in figaro-cryptogrammes."
+        "role": "prior solution",
+        "note": "Published readings in dechiffrements/CATALOGUE.md (lines 294, 297, and 448–450)."
       },
       {
         "who": "daniel-navarro-leiva",
         "role": "prior solution",
-        "note": "Parallel readings on record in Dani-Navarr0/Ciphers."
+        "note": "Published readings for all five notices in Dani-Navarr0/Ciphers (1898-1899 2 family)."
       },
       {
         "who": "didier-muller",
@@ -243,9 +242,9 @@
       },
       {
         "who": "agp1p7",
-        "role": "solution",
+        "role": "transcription",
         "date": "2026-12-21",
-        "note": "Visual transcription, header verification (#6141=5., #6146=3.), mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
+        "note": "Visual transcription, mechanical replay, and 5,000-trial controls (with AI assistance (Gemini))."
       }
     ],
     "texts": [
@@ -305,7 +304,7 @@
         "doc": "6146",
         "language": "fr",
         "state": "read in part",
-        "summary": "Weeping with you, your darling wishes for you.",
+        "summary": "Weeping with you, your [cherit] [sou] (right edge cut; left open).",
         "read_share": 0.285714,
         "cipher_words": 7,
         "holes": 5,
@@ -322,15 +321,21 @@
       "notices/6144/key.tsv",
       "notices/6146/key.tsv"
     ],
-    "fraction_read": 0.3235,
+    "fraction_read": 0.3939,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "Replay across 5 notices: 11/34 words exact (32.4%), 23 marked telegraphic abbreviations (all 93/93 numeric tokens decode cleanly).",
+    "fraction_read_source": "Replay across 5 notices (93 units): 13/33 words exact (39.4%), 20 marked telegraphic expansions or open spans.",
     "first_break": false,
     "validation": {
       "date": "2026-12-21",
       "verdict": "pass",
       "notes": "All 5 notices pass 5,000-trial random key permutation controls with 0/5,000 exceedances (z = 4.60 to 7.83); docs/_replay.py --check reproduces with 0 (0.0%) unmarked."
-    }
+    },
+    "gaps": [
+      {
+        "item": "Dense telegraphic abbreviations across #6139/#6141/#6143/#6144/#6146 and open spans {cherit}/{sou} at the cut right edge of #6146",
+        "blocker": "too-short"
+      }
+    ]
   }
 }

@@ -1,10 +1,10 @@
 # Le Figaro header-shifted A=N numeric notices (1898–1899, cat. 6139, 6141, 6143, 6144, 6146)
 
-Status: read in part (11/34 words = 32.4% exact in mechanical replay, 23 marked telegraphic abbreviations).
+Status: read in part (13/33 words = 39.4% exact in mechanical replay across 93 units, 20 holes; `first_break: false`, `read from existing decipherment`).
 
 ## Overview
 - **Cipher system**: Parameterized 26-letter numeric substitution where the heading number `N.` sets `A = N` (wrapping modulo 26). Each notice stores its notice-specific `notices/<id>/key.tsv`.
-- **Catalogue corrections**: High-resolution inspection confirms printed heading `5.` on `#6141` (`18980917.jpg`) and `3.` on `#6146` (`18990223.jpg`), and resolves `cherit` in `#6146` as run-together `chérie t[e]`.
+- **Prior art & checks**: Prior readings by Reinhard (`CATALOGUE.md` lines 294, 297, 448–450) and Daniel Navarro Leiva (`1898-1899 2 family`); `#6141` and `#6143` are also checked in [`research/figaro_checks_other/README.md`](../../research/figaro_checks_other/README.md).
 
 ## Notices
 | Cat. | Date | Header (Key) | Crop (SHA-256) | Replay (words) | Control |
@@ -16,12 +16,18 @@ Status: read in part (11/34 words = 32.4% exact in mechanical replay, 23 marked 
 | `#6146` | 1899-02-23 | `3.` (A=3) | `18990223.jpg` (`be6a15d5c1301921…`) | 2/7 exact (5 marked) | z = 7.83 (0/5,000) |
 
 ## Transcription doubts
-- All 93 numeric tokens are crisp on Didier Müller's Gallica crops. Because the correspondent writes in dense telegraphic French (`sof at sup ecr`, `di m ce q tu a p me fai t souf`, `pleure av t ta cherit sou`), expanded words are marked as holes in replay.
+- **#6139 right edge after `13`**: read: faint mark at the cut right margin after `13` (omitted from numeric stream); checked: image, decode.
+- **#6143 `fai : t`**: read: `fai[re] t[ant]` (Reinhard) or `fai[s]-t[u]` (Navarro Leiva); checked: image, decode.
+- **#6146 `cherit` and `sou`**: read: `{cherit}` and `{sou}` (left open; right edge is cut and *souhaite* is speculative); checked: image, decode.
 
 ## Remaining gaps
-- 23 of 34 words are marked telegraphic expansions; classified `read in part` based on exact replay word share (32.4%).
+- 20 of 33 words are marked telegraphic expansions or open spans (`{cherit}`, `{sou}` at the cut right edge of `#6146`) - blocker: too-short; the parameterized `A = N` table decodes all 93 printed numbers unambiguously.
 
 ## Escalation
-- [x] Consolidated all five 1898–1899 header-shifted `A=N` notices (`#6139`, `#6141`, `#6143`, `#6144`, `#6146`) into one series target.
-- [x] Verified against Didier Müller's Gallica crops (full SHA-256 hashes in `sources.tsv`; crops not redistributed).
-- [ ] Physical archive inspection (not applicable; printed newspaper available on BnF Gallica).
+- [x] siblings: Consolidated all five 1898–1899 header-shifted `A=N` notices (`#6139`, `#6141`, `#6143`, `#6144`, `#6146`) into one folder.
+- [x] clear-pages: Verified all five crops against Didier Müller's Gallica images (SHA-256 in `sources.tsv`).
+- [x] known-keys: Confirmed header-shifted `A = N` (26-letter alphabet) rule across all five notices.
+- [x] print: Cross-checked against Reinhard (`CATALOGUE.md` lines 294, 297, 448–450), Daniel Navarro Leiva (`1898-1899 2 family`), and `research/figaro_checks_other/README.md` (`#6141`, `#6143`).
+- [x] key-rebuild: All 26 letter mappings fixed by `A = N`; 5,000-trial controls pass (0/5,000 exceedances).
+- [x] retry: Recorded both expansions for `#6143` `fai : t`, left `#6146` `cherit`/`sou` open, and logged `#6139` right-edge mark.
+- [ ] physical: Printed newspaper available on BnF Gallica; no manuscript archive exists.
