@@ -1,9 +1,10 @@
 # Intercepted police cipher telegram, East Waterford, early February 1921 ("FROM D. I."): decoded, not read
 
-Status: decoded, not read (Brice Dudout, with Claude agents, 22 Dec 2026). A frozen keyword search in the R.I.C. letter
+Status: decoded, not read (Brice Dudout, with Claude agents, 22 Dec 2026). The page was already known here: Andrew
+Beling transcribed its second message on 14 Dec 2026. A frozen keyword search in the R.I.C. letter
 cipher layout gives the alphabet of the word ORANGEROOT (the same alphabet as ORANGES), above all 2,000 shuffled-key
 controls (p = 0.0005, margin 0.10 per quadgram). A blind AI reader picked the decode out of four controls and split it
-into words: 28 of 98 body letters are in words (managers, and, no, members, or, ranks, and), the rest is holes. The text
+into words: 28 of 100 body positions are in words (managers, and, no, members, or, ranks), the rest is holes. The text
 is not read. No person has checked the decode.
 
 ## Who read it before
@@ -16,7 +17,13 @@ message on the same page (7.5 P.M. 5/2/21, "TROOPS. MULLINAHONE.") is message W2
 Waterford test (14 Dec 2026)": Andrew Beling seems to have tested this page before us. No result of that test is
 published that we found. If he has one, it has priority. Mahon and Gillogly, *Decoding the IRA* (2008), deal with the
 I.R.A.'s own transposition ciphers of the later 1920s (from reviews and the publisher's description; the book itself
-was not seen). DECODE, Cryptiana and the HCPortal register were searched (22 Dec 2026): nothing on this telegram.
+was not seen).
+
+Catalogues, 22 Dec 2026:
+
+- **HCPortal** (ai.hcportal.eu/register, JSON export, searched as text for the archive, the places and our target names): only `gowna1920` from the Collins Papers, nothing on this telegram.
+- **Cryptiana** (its main index page, and one web search): no entry on Ireland, the I.R.A. or the R.I.C. Other pages of the site were not opened.
+- **DECODE: inconclusive.** One automated request to the RecordsView page with "Irish" as search term came back unfiltered (the first 20 of 10,106 records), so nothing was in fact searched. A search in a browser is still to be done.
 
 ## Document
 
@@ -52,7 +59,7 @@ All work by Claude agents (lead: Claude Opus; checks: Claude Opus and Claude Son
 ## A restitution that is not a reading (hypothesis for a human reader)
 
 The lead agent, knowing the key and the context, aligned the decode on "report names managers and employers creameries
-and cooperative stores who are members of IRA give ranks and details": 71 of 98 letters agree; the rest would need
+and cooperative stores who are members of IRA give ranks and details": 71 of its 98 letters line up with the decode; the rest would need
 copying slips (e for f, d or o for u, y for x and others). This was not made blind and is not used for any count. It is
 given so that a human reader can test it against the decode.
 
@@ -64,8 +71,8 @@ given so that a human reader can test it against the decode.
 
 ## Remaining gaps
 
-- Most of the text: 70 of 98 body letters in holes. Blocker: the copy (six letters already illegible to the copyist, likely more slips) and no human reader yet.
-- The key: found by a dictionary search with a thin margin (0.10 per quadgram); the letters A, B, F, H, J, K, R (cipher) never occur, so their values rest on the layout alone.
+- Most of the text: 72 of 100 body positions in holes. Blocker: the copy (six letters already illegible to the copyist, likely more slips) and no human reader yet.
+- The key: found by a dictionary search with a thin margin (0.10 per quadgram); the cipher letters A, B and F never occur, so their values rest on the layout alone.
 - Sender's station and addressee: not in the copy.
 
 ## A related lead, not part of this target
@@ -80,4 +87,5 @@ Two other ciphers in the same run gave nothing: Mallow (IE-MA-CP-05-02-08 p. 12)
 
 - [x] siblings: the Mullinahone message on the same page (Beling's W2) was not rerun here; Mallow, Limerick, Nenagh were run under the same plan.
 - [x] known-keys: the 14 police keywords of the period (PORTSAID, PERSIAN GULF, CUMBERLAND, SICAMORE, PASTURE, INTERVAL, MICHAEL, REMOVAL and others) were in the list; none is this key.
+- [ ] DECODE: search by browser, not done (above).
 - [ ] human reader: wanted.

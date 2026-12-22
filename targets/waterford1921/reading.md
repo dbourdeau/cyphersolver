@@ -1,14 +1,14 @@
 # waterford1921 - reading (English): decoded, not read
 
 The decode is `decryption.txt` (key.tsv on transcription.txt, letter for letter, nothing changed). The word division
-below is the one an independent AI reader (Claude Sonnet subagent, 22 Dec 2026) made with nothing but the 98-letter
-body of the decode: no key, no document, no context. The cipher has no word division; the dummies (enm ... wdf) are
+below is the one an independent AI reader (Claude Sonnet subagent, 22 Dec 2026) made with only the 100-position
+body of the decode (six are "?"), told that it was a short English telegram of about 1921 with possible slips: no key, no document. The cipher has no word division; the dummies (enm ... wdf) are
 left out. Holes are as that reader left them; a word it suggested for a hole stays a hole and is shown as `[?word]`.
 A slip is a word with one letter wrong, extra or missing; it is marked, not corrected.
 
 ## Reading
 
-[...] man{-r}agers and [?employers] [... 2] no [?operatives] [...] members or [...] ranks [?and] [?details]
+[...] man{-r}agers and [?employers] [...] no [?operatives] [...] members or [...] ranks [?and] [?details]
 
 ## What the decode shows, letter for letter
 
@@ -16,8 +16,8 @@ rupfrtnates manragers and dpuo?yers crzafeaizshg? no operativ?? roazswroarm memb
 
 ## Notes on the reading
 
-- 98 body letters. The blind reader found 19 letters in exact words (and, no, members, or, ranks, and), 9 in one slip
-  (manragers, an extra r), and left 70 letters in holes, some with a probable word. It judged the string real English
+- 100 body positions. The blind reader found 19 letters in exact words (and, no, members, or, ranks), 9 in one slip
+  (manragers, an extra r), and left 72 positions in holes, some with a probable word. It judged the string real English
   (about 80%) and, in a separate test where the decode was mixed with four decodes of shuffled-key controls
   (`work/blind.py`, `work/blind_key.txt`), picked it as the only genuine one of the five (80%).
 - Not read: under 30% of the letters are in words. The text is about lists of persons (managers, employers?,

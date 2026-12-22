@@ -25,7 +25,7 @@
     "image_quality": "fair"
    },
    "length": {
-    "tokens": 104,
+    "tokens": 106,
     "unit": "letters",
     "measured": true,
     "file": "transcription.txt"
@@ -38,7 +38,7 @@
   ],
   "summary": "R.I.C.-style letter cipher: reciprocal alphabet from a keyword in the period layout (ORANGESBCDFHI over ZYXWVUTQPMLK, I for itself, no J); first three and last three letters dummies; groups of five, no word division.",
   "symbol_kind": "letters",
-  "distinct_symbols": 19,
+  "distinct_symbols": 22,
   "homophones": {
    "used": false
   },
@@ -58,7 +58,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "unknown",
-   "where": "No reading in the file (G.H.Q.: \"Neither of above will work.\"). Andrew Beling's aerial1921/work/wsolve.py is headed \"Tools for the Waterford test (14 Dec 2026)\"; no result of it found. Not in this repository by cipher groups (22 Dec 2026).",
+   "where": "No reading in the file (G.H.Q.: \"Neither of above will work.\"). Andrew Beling's aerial1921/work/wsolve.py is headed \"Tools for the Waterford test (14 Dec 2026)\"; no result of it found. Not in this repository by cipher groups (22 Dec 2026). HCPortal and the Cryptiana index: nothing; DECODE: inconclusive, not effectively searched (22 Dec 2026).",
    "found": "not found",
    "used": false
   },
@@ -82,7 +82,7 @@
    "technique": [
     "other"
    ],
-   "what": "Two transcriptions from the archive PDF, the second blind by a fresh AI subagent given only page renders: identical, 104 positions including six typed '?'.",
+   "what": "Two transcriptions from the archive PDF, the second blind by a fresh AI subagent given only page renders: identical, 106 positions including six typed '?'.",
    "result": "worked"
   },
   {
@@ -102,7 +102,7 @@
    "technique": [
     "other"
    ],
-   "what": "Blind check: the decode mixed with four control decodes; an AI reader with no context picked it as the only genuine one (80%). A second blind reader given only the decode split it into words: 28 of 98 body letters in words (19 exact, 9 in one slip), 70 in holes.",
+   "what": "Blind check: the decode mixed with four control decodes; an AI reader told only that they were attempts at short English telegrams picked it as the only genuine one (80%). A second blind reader given only the decode split it into words: 28 of 100 body positions in words (19 exact, 9 in one slip), 72 in holes.",
    "result": "partial"
   }
  ],
@@ -117,17 +117,15 @@
   ],
   "fraction_read": 0.43,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Blind word split (reading.md): 6 of 14 words read (managers with a slip, and, no, members, or, ranks); 8 holes. By letters 28 of 98.",
-  "first_break": true,
+  "fraction_read_source": "Blind word split (reading.md): 6 of 14 words read (managers with a slip, and, no, members, or, ranks); 8 holes. By positions 28 of 100.",
   "verification": [
-   "matched control",
-   "independent verification"
+   "matched control"
   ],
   "gaps": [
    {
     "item": "most of the text",
     "blocker": "workable",
-    "detail": "70 of 98 body letters in holes; the copy already has six illegible letters"
+    "detail": "72 of 100 body positions in holes; the copy already has six illegible letters"
    },
    {
     "item": "sender's station and addressee",
@@ -138,8 +136,15 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "new cipher",
-    "note": "with Claude agents: found in the Collins Papers, transcribed twice (once blind), key found by a frozen dictionary search with 2,000 controls; decoded, not read",
+    "role": "transcription",
+    "note": "with Claude agents: first message of the page transcribed twice, once blind",
+    "date": "2026-12-22",
+    "source": "pull request (this folder)"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "key only, with Claude agents: alphabet found by a frozen dictionary search with 2,000 controls; the text is decoded, not read",
     "date": "2026-12-22",
     "source": "pull request (this folder)"
    },
@@ -149,6 +154,13 @@
     "note": "the R.I.C. letter cipher layouts, dummy rule and test design of nenagh1921 and aerial1921, used here; his Waterford test tool (aerial1921/work/wsolve.py) predates this work",
     "date": "2026-12-14",
     "source": "targets/nenagh1921, targets/aerial1921"
+   },
+   {
+    "who": "ajbeling",
+    "role": "pointer",
+    "note": "the page IE-MA-CP-05-02-12 p. 4: its second message is W2 in oxfords1921/work/transcription.txt, and aerial1921/work/wsolve.py is headed \"Tools for the Waterford test\"",
+    "date": "2026-12-14",
+    "source": "targets/oxfords1921/work/transcription.txt, targets/aerial1921/work/wsolve.py"
    },
    {
     "who": "contemporary",
