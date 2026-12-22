@@ -30,7 +30,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Model readers (Claude agents) on full-resolution JPEG copies of the Gallica images of BnF fr. 16143: A.txt = 16 lines (view 32, 15 lines; view 285, 1 line; 866 glyphs, three passes and two blind-sheet rounds with the owner); V.txt = 6 lines of view 64 (one reading, 325 units). Glyph labels are forms, not values. About 130 other pieces are not transcribed. 22 Dec 2026 (one model reader, Claude Opus, knowing the key): m2/APPRENTISSAGE-f46.txt = 10 lines of view 46 (learning); m2/V-f33.txt = all enciphered lines of view 33 (20 lines, 899 units, held out); m3/V-f64.txt = lines 7-33 of view 64 (27 lines, 1585 units, held out; the scan of this page is blurred and stained).",
+    "source": "Model readers (Claude agents) on full-resolution JPEG copies of the Gallica images of BnF fr. 16143: A.txt = 16 lines (view 32, 15 lines; view 285, 1 line; 866 glyphs, three passes and two blind-sheet rounds with the owner); V.txt = 6 lines of view 64 (one reading, 325 units). Glyph labels are forms, not values. About 130 other pieces are not transcribed. 22 Dec 2026 (one model reader, Claude Opus, knowing the key): m2/APPRENTISSAGE-f46.txt = 10 lines of view 46 (learning); m2/V-f33.txt = all enciphered lines of view 33 (20 lines, 899 units, held out); m3/V-f64.txt = lines 7-33 of view 64 (27 lines, 1585 units, held out; one hasty pass with many misread signs, on a stained but largely legible page).",
     "image_quality": "fair",
     "notes": "No BnF image is in this folder; text transcriptions with the shelfmark only."
    },
@@ -81,6 +81,8 @@
   "attack": "published key",
   "human_role": "Brice Dudout directed the work and answered three blind sign sheets on glyph shapes (2 Nov 2026); Claude agents transcribed, built the key and ran the measure. No human read the images of the held-out lines. On 22 Dec 2026 no human looked at the images; the key, transcriptions and measures 2-3 are by Claude agents, the OCR correction of the reference for measure 3 by a separate Claude agent that saw neither the cipher nor the key.",
   "models": [
+   "unknown",
+   "claude-opus-5-6",
    "claude-opus-5-5"
   ],
   "first_date": "2026-11-02",
@@ -122,7 +124,7 @@
     "manual reconstruction",
     "key matching"
    ],
-   "what": "View 46 (26 Jan 1580, enciphered in full, clear text printed by Charriere) proved legible; the table was completed by eye on 10 of its lines against the printed text (K3_key.tsv, 73 signs incl. 10 word signs and 7 nulls). Decoded learning lines read straight (e.g. 'acheminapremierementpourdisposerdetantplusleditscemisi'); same-script agreement with the raw OCR 0.83 line by line.",
+   "what": "View 46 (26 Jan 1580, enciphered in full, clear text printed by Charriere) proved legible; the table was completed by eye on 10 of its lines against the printed text (K3_key.tsv, 81 entries incl. 15 word signs and 6 nulls, 7 of them added after measure 2). Decoded learning lines read straight (e.g. 'acheminapremierementpourdisposerdetantplusleditscemisi'); same-script agreement with the raw OCR 0.83 line by line.",
    "result": "partial"
   },
   {
@@ -140,7 +142,7 @@
    "technique": [
     "statistical test"
    ],
-   "what": "Measure 3 (last allowed): new protocol hashed before view 64 was opened (line-by-line alignment, same thresholds, 7 signs learnt on view 33 added and listed); lines 7-33 of view 64 (11 Feb 1580) transcribed once and hashed; the contemporary decipherment (view 72) could not be fetched (Gallica 403), so the reference is Charriere's text OCR-corrected by a separate agent. Characters 0.497; best of 200 permuted keys 0.425 (median 0.338). Not met.",
+   "what": "Measure 3 (last allowed): new protocol hashed before view 64 was opened (line-by-line alignment, same thresholds, 7 signs learnt on view 33 added and listed); lines 7-33 of view 64 (11 Feb 1580) transcribed once and hashed; the contemporary decipherment (view 72) could not be fetched (Gallica 403), so the reference is Charriere's text OCR-corrected by a separate agent. Characters 0.497; best of 200 permuted keys 0.425 (median 0.338). Not met. It hardly tests the key: the transcription is bad.",
    "result": "failed"
   }
  ],
@@ -148,7 +150,7 @@
   "validation": {
    "date": "2026-12-22",
    "verdict": "fail",
-   "notes": "Three held-out measures, all failed against the bar (>= 0.85 and >= best witness + 0.30). Measure 2 (22 Dec 2026, view 33, key K3 without the 7 late signs): 0.616 against a best witness of 0.313 - the margin is met, the bar is not; the decoded text is continuous French that follows the printed letter (e.g. 'ilacogneuquesonaltesseneueultrespondreprecisement'), and the single-block alignment against noisy OCR interleaved with editor's notes cost part of the score (0.799 line by line, post hoc). Measure 3 (22 Dec 2026, view 64 lines 7-33, key K3): 0.497 against 0.425 - near chance; the page is blurred and the one-pass transcription is poor. Measure 1 (19 Dec 2026, view 64 lines 1-6, key K1): 0.324 against 0.335. Protocols hashed locally before each measure (PR #1014 convention not met)."
+   "notes": "Three held-out measures, all failed against the bar (>= 0.85 and >= best witness + 0.30). Measure 2 (22 Dec 2026, view 33, key K3 without the 7 late signs): 0.616 against a best witness of 0.313 - the margin is met, the bar is not; the decoded text is continuous French that follows the printed letter (e.g. 'ilacogneuquesonaltesseneueultrespondreprecisement'), and the single-block alignment against noisy OCR interleaved with editor's notes cost part of the score (0.799 line by line, post hoc). Measure 3 (22 Dec 2026, view 64 lines 7-33, key K3): 0.497 against 0.425 - near chance. Measure 3 hardly tests the key: the one-pass transcription is bad. The page is stained and softer than views 33 and 46, but that is not the main cause: line 7, checked again on the image after the measure, is legible and reads 'd'empescher ceste negotiation de paix pourveu qu'elle ne portast', as in Charriere, where V-f64.txt has a garbled string. The reader misread shapes and joined half-line crops loosely. The failure stands; the transcription is left as frozen. Measure 1 (19 Dec 2026, view 64 lines 1-6, key K1): 0.324 against 0.335. Protocols hashed locally before each measure (PR #1014 convention not met)."
   },
   "class": "not read",
   "verification": [
@@ -184,9 +186,9 @@
   ],
   "gaps": [
    {
-    "item": "transcription of the glyph forms on poor pages",
+    "item": "careful transcription of view 64 and of the other pages",
     "blocker": "workable",
-    "detail": "View 46 and view 33 read cleanly; view 64 (held out twice) is blurred and stained, and the one-pass reading of its lines 7-33 decodes near chance. A human second reader of view 64, or a cleaner page, is needed."
+    "detail": "Views 46 and 33 were read well. Lines 7-33 of view 64 were read badly in one pass; the page is stained but largely legible. An independent second reader is needed."
    },
    {
     "item": "no human or independent reader checked the key K3 against the images",
@@ -219,7 +221,7 @@
     "doc": [
      "bnf-fr16143-f64-f32"
     ],
-    "label": "View 33 (9 Jan 1580), held out for measure 2, decoded with key K3",
+    "label": "View 33 (9 Jan 1580), held out for measure 2, decoded with key V2 (K3 without its 7 late signs)",
     "transcription": "m2/V-f33.txt",
     "decryption": "m2/decodage-f33.txt",
     "language": "fr",
