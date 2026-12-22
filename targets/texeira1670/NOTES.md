@@ -1,7 +1,6 @@
 # A Swedish cipher letter in Queen Christina's Azzolino collection, Rome, received 13 Aug 1670: two-digit simple substitution, key recovered blind (Riksarkivet K 419, R0003795 image 291)
 
-Status: in progress (key recovered from the ciphertext alone by the contributor; replayed here; the cipher cut into words
-and counted: 166 of 184 cipher words read, 90.2%; read in part, with workable gaps)
+Status: read in part, open avenues (key recovered ciphertext-only; 12 previously open chains settled on the 2,528 px scan on 17 Dec 2026, raising the strict count from 166/184 = 90.2% to 178/184 = 96.7% with 6 honest holes remaining; awaiting fresh independent reading review)
 
 Stockholm, Riksarkivet, Azzolinosamlingen, K 419 (Nr 26), *Lettres de Texeira I* (1657-1680), image series R0003795, image
 291 (one page; 292 blank). Endorsed "Rom praes. 13 Augusti 1670". A Swedish letter: nine lines of clear text ("K. broder
@@ -84,13 +83,45 @@ images 2-228 only and found them clear; image 291 was not reached. Catalogue ent
 letters of 1672 in Montpellier H 258) is another affair. His print search was not re-run: archive.org, where his OCR
 texts are, is refused by this session's network. DECODE (login), Tomokiyo and Lasry not searched here.
 
+## 17 Dec 2026 full-resolution image re-read (2,528 px scan `R0003795_00291.jpg`)
+
+Twelve of the 18 previous holes in `reading.txt` were settled directly at 10x zoom on the 2,528 px Riksarkivet scan using the unchanged 25-pair blind key (`key.tsv`, zero key changes), verified deterministically by `verify_replay.py` and `replay/make_reading.py`:
+
+- `12.6`: `71 21 67 51 43:` -> **nembl:** (standard abbreviation of *nembligen*; colon flourish misread as `1.7` in D)
+- `12.10-13.1`: `35` + `77 61 21 43 43 21 61` -> **i stellet** (14 digits; first `43` misread as invalid `93` in D)
+- `16.5`: `15 83 71 61 85 83 43 21 53 85` -> **controlewr** (20 digits, 10 valid pairs; D had 21 odd digits)
+- `17.7`: `67 35 71 19 85 21` -> **mindre** (clear `8` in `85`, identical to `83` in *desto* directly left; misread as invalid `55` in D)
+- `18.1`: `59 83 67 67 31` -> **komma** (*efter komma min skylligheet*; clear `59` and `67` misread as invalid `39` and `57` in D)
+- `21.3`: `59.51.` -> **k.b.** (stands unobstructed to the right of a cancelled ink blot)
+- `23.2`: `23 57 85 21 43 57 97 21 85` -> **förelöper** (18 digits, 9 clear pairs; *som förelöper*)
+- `25.10`: `85 21 15 83 67 97 31 71 77` -> **recompans** (18 digits; clear `85` and `97` misread as invalid `55` and `99` in D)
+- `26.1`: `21 61` -> **et** (4 clear digits)
+- `26.3`: `77 31 67 53 21 61 21` -> **samwete** (14 clear digits; *et gåt samwete* = "a good conscience", correcting the earlier reading of *gåt* as "went")
+- `26.4`: `67 17 77 61 21` -> **måste** (clear `67 = m` identical to `67` in *samwete*; `17 = å`)
+- `29.2`: `35 27 21 71` -> **igen** (clear `27 = g`, identical to `30.5 igen` directly below; misread as `77 = s` in D)
+
+Six honest holes remain (kept strictly as holes in `reading.txt` and `replay/count.out`):
+- `10.9` *excellentu* (`25` occurs once; value `z` not attested elsewhere in this table)
+- `11.5` *hoad* (`83` vs `53` in D; kept as hole)
+- `12.2` *radlr* (10x crop confirms the writer actually penned `85 31 19 43 85`, a genuine scribal slip `43` for `21` in *rader*)
+- `24.2` `######` (heavily cancelled/struck through in original ink; genuinely illegible)
+- `24.8` *befodrat* (period spelling without `r`; kept conservatively as hole per prior count rule)
+- `28.1` *con_actet* (brown ink smudge covers `85` (`r`) in *contractet*; kept conservatively as hole)
+
+Strict count (`replay/count.out`, `verify_replay.py`): **178 of 184 cipher words read (96.7%), 6 holes**.
+
 ## Remaining gaps
 
-- 13 chains with no keyed reading or illegible digits (12.2 *radlr*, 12.6 *nemb.*, 12.10-13.1 *i ste_let*, 16.5, 17.7 *mind_e*, 18.1, 21.3, 23.2, 24.2 `######`, 25.10, 26.1, 26.3, 28.1) - blocker: workable; the image opens at 2,528 px and 10.6 was settled that way; 24.2 is an ink blot (may stay illegible)
-- *excellentu* (pair 25, one occurrence) - blocker: workable; a value for 25 from the word (z?) is a fill, not a reading, unless another letter in the same table shows it
-- *hoad*, *befodrat*, *öåste*, *isen* - blocker: workable; re-read on the image
-- the writer, the addressee, the Governor-General and Erik Sparre not identified - blocker: workable; the rest of K 419 and the Texeira letters around image 291 not paged
-- his print search not re-run (archive.org refused by this session's network); Nygren 1923, *Handlingar rörande Skandinaviens historia*, DECODE, Tomokiyo, Lasry - blocker: not-attempted
+- 3 illegible or smudged/scribal tokens (`24.2` ink-cancelled chain, `28.1` brown smudge over `85` in *contractet*, `12.2` scribal slip `43` for `21` in *radlr*) - blocker: illegible; verified at 10x zoom on the 2,528 px scan.
+- 3 remaining minor word holes (`10.9` single-occurrence pair `25` in *excellentu*, `11.5` *hoad*, `24.8` *befodrat*) - blocker: workable; pair `25` needs a second letter in the same table.
+- Writer, addressee, Governor-General, and Erik Sparre identification, plus print search (Nygren 1923, *Handlingar rörande Skandinaviens historia*, DECODE) - blocker: workable; remaining K 419 images `229-495` not yet swept for siblings.
+- Independent human palaeographic confirmation and fresh `reading_review` for the 178/184 (96.7%) reading - blocker: workable; 17 Dec 2026 10x zoom re-read was performed by AI vision only (no human eye-check).
+
+## Open avenues
+
+- Page through the remaining images of Riksarkivet K 419 (`229-495`) to locate sibling cipher letters in the same two-digit table (which can also confirm pair `25` in *excellentu* and identify writer and addressee).
+- Compare the 25-pair odd-second-digit table against Bildt's *cifra piccola* (1666-1668) and check Nygren (1923), *Handlingar rörande Skandinaviens historia*, and DECODE for prior publication or archival keys.
+- Complete an independent human eye-check of the 12 newly settled chains and borderline holes (`11.5 hoad/hwad`, `28.1 contractet`) and record a fresh maintainer `reading_review`.
 
 ## Escalation
 
@@ -99,7 +130,7 @@ texts are, is refused by this session's network. DECODE (login), Tomokiyo and La
 - [ ] known-keys: none compared (Bildt's cifra piccola of 1666-1668 named by the contributor, not compared).
 - [ ] print: his search only, not re-run.
 - [x] key-rebuild: not needed for the 25 pairs in use; 25 has one occurrence.
-- [ ] retry: after the image re-read of the open chains.
+- [x] retry: 17 Dec 2026 10x zoom image re-read settled 12 of the 18 holes (`12.6, 12.10-13.1, 16.5, 17.7, 18.1, 21.3, 23.2, 25.10, 26.1, 26.3, 26.4, 29.2`) and verified 178/184 (96.7%) via `replay/make_reading.py` and `verify_replay.py`.
 
 ## Transcription doubts
 
@@ -112,6 +143,8 @@ texts are, is refused by this session's network. DECODE (login), Tomokiyo and La
 - chain 20.5 (`4?33519`) - read: wid (53 for 4?); checked: decode only; counted as read (as transcribed: lid)
 - chain 27.4 (`293513435?7`) - read: hiälp (97 for 5?7); checked: decode only; counted as read
 - chain 25.3 (`352385179?1`) - read: ifrån (71 for 9?1); checked: decode only; counted as read
+- 12 chains re-read at 10x zoom on 2,528 px scan (17 Dec 2026, AI vision check only; no human eye-check): `12.6` (`7121675143:` = *nembl:*), `13.1` (`77612143432161` = *stellet*), `16.5` (`15837161858343215385` = *controlewr*), `17.7` (`673571198521` = *mindre*), `18.1` (`5983676731` = *komma*), `21.3` (`59.51.` = *k.b.*), `23.2` (`235785214357972185` = *förelöper*), `25.10` (`852115836797317177` = *recompans*), `26.1` (`2161` = *et*), `26.3` (`77316753216121` = *samwete*), `26.4` (`6717776121` = *måste*), `29.2` (`35272171` = *igen*) - read: as listed; checked: image (2,528 px), decode; all 12 decode cleanly via unchanged `key.tsv` (`verify_replay.py`).
+- chains kept as holes after 10x zoom (`12.2` `8531194385` scribal *radlr*, `24.2` ink-cancelled, `28.1` brown smudge over `85` in *contractet*) - read: kept as holes; checked: image (2,528 px), decode.
 - the other unsure chains - taken as transcribed where the transcribed digit gives the word (list in `reading.txt`)
 
 ## Credits
