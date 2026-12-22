@@ -64,6 +64,36 @@
    }
   },
   {
+   "id": "c44r",
+   "read": "not read",
+   "shelfmark": "Florence, BNCF, Ginori Conti 29.91.d, c. 44r (catalogue 11349; Teca BNCF0003832102 seq. 87)",
+   "date": "1491 or 1492, before May (no date seen on c. 44r)",
+   "year": 1492,
+   "country": "Italy",
+   "route": "Ser Antonio da Colle, Rome, to Niccolò Michelozzi",
+   "language": "Italian",
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment on the leaf."
+   },
+   "length": {
+    "tokens": 43,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "tokens_c44r.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Two blind readings by Claude Opus 5.6 agents under Brice Dudout's direction, 22 Dec 2026 (transcription_blind_A.txt, _B.txt)",
+    "image_quality": "poor",
+    "notes": "tokens of reader A"
+   }
+  },
+  {
    "id": "c16r",
    "read": "not read",
    "shelfmark": "Florence, BNCF, Ginori Conti 29.137, c. 16r (catalogue 11294; Teca BNCF0003827870 seq. 31)",
@@ -115,16 +145,18 @@
   },
   "inputs": [
    "images",
-   "cleartext context"
+   "cleartext context",
+   "sibling key"
   ],
   "attack": "key from archive",
   "human_role": "Brice Dudout directed the work and answered the blind shape sheet; Claude agents transcribed and ran the attacks; filed from his issue by the round-18 intake (AI agent, for the maintainers).",
   "models": [
-   "Claude Opus 5.5 (Anthropic; contributor's agents)"
+   "Claude Opus 5.5 (Anthropic; contributor's agents)",
+   "Claude Opus 5.6 (Anthropic; contributor's agents)"
   ],
   "sessions": "unknown",
   "first_date": "2026-12-19",
-  "last_date": "2026-12-20"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -144,12 +176,30 @@
    "kind": "verification",
    "what": "Round-18 review: token and type counts of the three pieces reproduced exactly (152/28, 63/24, 50/22); the shared groups found where stated. c. 41r is catalogue 11348 (promoted by the 19 Dec paging sweep about 11 hours after the issue); the sweep also found c. 44r (11349), not transcribed.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key of michelozzi1490 on two blind transcriptions of cc. 40r, 41r, 44r: coverage 0.742, z = 1.73, 28 of 2,000 permuted keys score higher. Bar (0.80, z >= 4, above all) not met.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "crib testing"
+   ],
+   "what": "Nine more values (b = p, + = a, 4 = r, f = g, e = b, y = pp, double-dotted bar = n, long-tailed o = nn, dotted O = the Pope) fitted to these letters after the test; Italian phrases appear. Not validated.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "method": "not solved",
-  "method_basis": "No key obtained; 14 period tables rejected.",
+  "method_basis": "Test failed: key proposed from the glossed letters of Lorenzo de' Medici (michelozzi1490), not validated here; 14 period tables rejected before.",
   "contribution": [
    "transcription"
   ],
@@ -157,13 +207,13 @@
   "verification": [
    "none"
   ],
-  "key": "none",
-  "notes": "Attempted, open. Next: transcribe c. 44r (11349); test 29.114.a cc. 8r, 10v-11r, 18r; cribs on e r q π ÷ 6 under a fresh protocol.",
+  "key": "partial",
+  "notes": "Decoded, not read; the frozen test failed. Next: another da Colle letter in this cipher, tested with key.tsv frozen.",
   "gaps": [
    {
-    "item": "The key of the da Colle cipher",
+    "item": "A validated key for the da Colle letters",
     "blocker": "workable",
-    "detail": "29.114.a cc. 8r, 10v-11r, 18r untested; cribs untried; c. 44r untranscribed."
+    "detail": "nine proposed values need a letter that was not used to find them"
    }
   ],
   "credits": [
@@ -184,6 +234,35 @@
     "who": "bourdeau",
     "role": "new cipher",
     "note": "leads 11298 and 11294 (Internet Culturale sweep, 18 Dec 2026) and 11348, 11349 (Ginori Conti paging sweep, 19 Dec 2026)"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Brice Dudout with Claude Opus 5.6 agents: two blind transcriptions, c. 44r, key test (failed) and proposed values"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "c40r",
+    "label": "Da Colle to Michelozzi, 27 January 1491",
+    "transcription": "transcription_blind_A.txt",
+    "decryption": "decryption_2.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Tentative: Camillo Vitelli and three of the Baglioni at Todi; an agreement with the barons; men-at-arms.",
+    "note": "tentative; rests on proposed values"
+   },
+   {
+    "doc": "c44r",
+    "label": "Da Colle to Michelozzi, 1491 or 1492",
+    "transcription": "transcription_blind_A.txt",
+    "decryption": "decryption_2.txt",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Tentative: named Florentines want a ser Giovanni removed.",
+    "note": "tentative; rests on proposed values"
    }
   ]
  }
