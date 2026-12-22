@@ -149,6 +149,30 @@ vol. II; a grep of all four for "Peder Juel", "Peder Vibe" and "frychter" finds 
 training data cannot be ruled out. The key recovery is recorded as independent: `prior_solution` exists "in print", found "after reading",
 `used` false; `first_break` false.
 
+## Archival key located (22 Dec 2026)
+
+The key Fridericia worked from was "not located" above. A key headed "Peder Wibe" and "Peder Wibes Ziffer" stands in the Danish
+chancery's key register: Rigsarkivet, TKUA Almindelig del 3 nr. 112 "Chiffer", unit 260610, images 157-161 (register pp. 9-13;
+its index is on image 153). Found by Brice Dudout with AI agents (Claude Opus 5.6). Files, method and limits: `archival_key_260610/`
+(`SOURCE.md`, the blind transcription with its hashes, `COMPARISON.txt`, `gained_words.md`).
+
+- **Letter table**: transcribed by an agent that had not seen this target, hashed, then compared: 69 of 69 cells and 9 of 9 index
+  numbers agree with `key.tsv`. The rule recovered from the letters is the rule of the sheet. `key.tsv` lists openers 33-39 as well;
+  the sheet stops at 32 and has towns from 33. No opener above 32 is used in the letters, so no reading changes.
+- **Codes**: all 22 numbers of the letters have an entry, the same as the values listed above from Fridericia's print (which came from
+  this key, so this is no independent check). The circled sign of N. 330 is on the sheet, "N. N.", as he says.
+- **New here**: six numbers of register p. 115, which he does not print: 277 Peder Vibe, 339 Portugal, 412 Resident, 426 France,
+  442 Chancellor Axel Oxenstierna, 446 Gustaf Horn.
+- **A check outside his edition**: the end of the p. 115 entry has two more numbers, not in `register_p115/`: Königsmarck asks to
+  remain "248 udj 328" for life. The sheet has 248 Governor, 328 Archbishopric of Bremen, and two neighbouring entries of the same
+  day give that news in clear.
+- **Not changed**: class, method, `key.tsv`, reading and every share. The codes are entries of an archival key, not part of the
+  recovery. Counted, they would give 280/318 = 88.1% on certain words (p. 115: 36/40 = 90.0%), still read in part; a blind
+  re-reading of the completed sentences, with its rule written first, is owed before any such figure is used.
+- **Prior description**: the keyhunt of `targets/biermann1675/` (27 Oct 2026) names images 153-168 as a register seen on contact sheets
+  and not cropped; no description of image 157 or link to Vibe was found in this repository, its pull requests or issues. DECODE
+  was not searched again (the vetting of 11 Nov 2026 found nothing under Vibe, Wibe, Rigsarkivet or TKUA).
+
 ## Integration check (12 Nov 2026)
 
 PR #410 was verified independently before integration (scripts re-run, hashes checked, a second decoder written, images 62, 74
@@ -230,18 +254,18 @@ reading rebuilds the decryption except at marked places) and compared with image
 
 ## Remaining gaps
 
-- the 68 nomenclator code tokens (22 numbers: 211, 228, 257, 261, 422, 423 ...) - blocker: open-codes; no code list is in the unit and no letter in this cipher carries a gloss, but Fridericia (1889-92) prints the plaintext at these places from Vibe's key in a Rigsarkivet collection of cipher keys (not located), and aligning his print with our reading gives most of the 22 values (listed under "Printed decipherment"); they are not entered in the reading, which would be reading from an existing decipherment, not our recovery
+- the 68 nomenclator code tokens (22 numbers: 211, 228, 257, 261, 422, 423 ...) - blocker: open-codes; no code list is in the unit and no letter in this cipher carries a gloss, but Fridericia (1889-92) prints the plaintext at these places from Vibe's key in a Rigsarkivet collection of cipher keys (located 22 Dec 2026: unit 260610, images 157-161, see "Archival key located"; it has an entry for all 22), and aligning his print with our reading gives most of the 22 values (listed under "Printed decipherment"); they are not entered in the reading, which would be reading from an existing decipherment, not our recovery
 - five unresolved cipher words (image 64: 24.1=7.5; image 69: 30.13.1.11.14 and 27.8.9.12; image 71: 31.?9.5.17.4.12.18; image 72: 32.9.3.6.11) - blocker: illegible; blots, a tear and confused ticks at the resolution served online; the original could settle some
 - the 32 probable words, of which only the last word of image 62 was checked against the image, at integration (the verification spot-checked one other corrected number, on image 74) - blocker: illegible; each correction rests on a single number at the limit of the microfilm scans served online (listed with its reason in reading.md)
 - no pre-registered held-out test of the old-cipher rule - blocker: no-key-material; every letter of the unit in this cipher has been opened and read; p. 115 of Juel's register (above) is a read, not a pre-registered, application of the rule to new material, and a blind test needs another new text in the same cipher. Fridericia's print is now an outside check of the reading that the model never saw (not run yet: a word-by-word comparison of reading.md with his italics)
-- register p. 115: "fogte" (hole), "[?dragit]" (guess) and the nine nomenclator numbers (277, 339, 412, 426, 442, 446, and 212, 351, 401 of the letters) - blocker: needs-physical-access for the two words (the figures are clear but do not read; the original letter of 2 Sep 1648 would show a copyist slip) and no-key-material for the codes
+- register p. 115: "fogte" (hole), "[?dragit]" (guess) and the nine nomenclator numbers (277, 339, 412, 426, 442, 446, and 212, 351, 401 of the letters) - blocker: needs-physical-access for the two words (the figures are clear but do not read; the original letter of 2 Sep 1648 would show a copyist slip); the nine numbers have entries in the archival key (22 Dec 2026), not entered in the reading; the numbers 248 and 328 at the end of the entry are not in the transcription
 - register p. 115: the clear text of the register between the runs - blocker: illegible; a secretary hand on black-and-white microfilm, made out only in part; a reading by a palaeographer of Danish secretary hands is needed
 
 ## Escalation
 
 - [x] siblings: all images 57-95 of unit 261583 checked by the contributor; the new-alphabet letters are read in targets/vibejuel1651; Juel's register (catalogue 2553, unit 261585) was opened by the contributor and its p. 115 (1648) reported to be in this old cipher; that entry is not part of this target
 - [x] clear-pages: the clear pages of the unit were read for their remarks on the cipher (image 62: old and new alphabet); none is a decipherment
-- [x] known-keys: DECODE, Tomokiyo and Lasry have nothing (catalogue vetting); the new alphabet of the same correspondents shares no code number with these letters; Fridericia (1889-92) says Vibe's key (used to 1652) is in a collection of cipher keys in the Rigsarkivet, not located by us (found 16 Nov 2026, after the reading)
+- [x] known-keys: DECODE, Tomokiyo and Lasry have nothing (catalogue vetting); the new alphabet of the same correspondents shares no code number with these letters; Fridericia (1889-92) says Vibe's key (used to 1652) is in a collection of cipher keys in the Rigsarkivet (found 16 Nov 2026, after the reading); the key itself was located on 22 Dec 2026 in unit 260610, images 157-161
 - [x] print: Fryxell 1836 (abstract without the cipher passages); the catalogue vetting (Fridericia 1894, Gigas 1883: no text); the contributor's web search found no edition; on 16 Nov 2026 Fridericia's edition in Danske Magazin 5th series II (1889-92), pp. 366-373, was found to print all nine letters deciphered (see "Printed decipherment")
 - [x] key-rebuild: alphabet and opener rule rebuilt and applied to every letter; codes bracketed only by sense (not counted)
 - [x] retry: every unread word retried by the contributor at native zoom with the final rule and regraded; image 62's last word re-divided at integration

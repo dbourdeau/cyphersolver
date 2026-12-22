@@ -105,7 +105,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in print",
-   "where": "J. A. Fridericia, 'Breve fra Statsmænd i Danmark til den danske Resident i Stockholm, Peder Juel, fra Aarene 1648-55', Danske Magazin 5th series vol. II (1889-92), pp. 362-387 (scan https://ronlev.dk/bibliotek/3364.pdf), prints all nine letters of this target (his nos. 4, 5, 6, 8, 9, 10, 11, 13, 14; pp. 366-373) with every cipher word and code deciphered, from Vibe's key in a collection of cipher keys in the Rigsarkivet (key not located). Found 16 Nov 2026 by the backlog vetting of lead 2527, after the reading. Earlier searches had missed it: catalogue vetting of 11 Nov 2026 (DECODE, Tomokiyo, Lasry; Fridericia 1894 and Gigas 1883, no text), the contributor's web search of 11 Nov 2026, Fryxell 1836 (abstract without the cipher). Not given to the model and not used: the reading leaves every code as a number and has readings the print does not support; the contributor's language-model corpus (four Danske Magazin files, hashes re-verified 16 Nov 2026) does not contain these letters. The print is free online, so training-data exposure cannot be ruled out. Register p. 115 (Juel to Vibe, 1648) is not in the edition.",
+   "where": "J. A. Fridericia, 'Breve fra Statsmænd i Danmark til den danske Resident i Stockholm, Peder Juel, fra Aarene 1648-55', Danske Magazin 5th series vol. II (1889-92), pp. 362-387 (scan https://ronlev.dk/bibliotek/3364.pdf), prints all nine letters of this target (his nos. 4, 5, 6, 8, 9, 10, 11, 13, 14; pp. 366-373) with every cipher word and code deciphered, from Vibe's key in a collection of cipher keys in the Rigsarkivet (key located 22 Dec 2026: Rigsarkivet TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, images 157-161, headed 'Peder Wibe'; see archival_key_260610/; not used for the recovery). Found 16 Nov 2026 by the backlog vetting of lead 2527, after the reading. Earlier searches had missed it: catalogue vetting of 11 Nov 2026 (DECODE, Tomokiyo, Lasry; Fridericia 1894 and Gigas 1883, no text), the contributor's web search of 11 Nov 2026, Fryxell 1836 (abstract without the cipher). Not given to the model and not used: the reading leaves every code as a number and has readings the print does not support; the contributor's language-model corpus (four Danske Magazin files, hashes re-verified 16 Nov 2026) does not contain these letters. The print is free online, so training-data exposure cannot be ruled out. Register p. 115 (Juel to Vibe, 1648) is not in the edition.",
    "found": "after reading",
    "used": false
   },
@@ -117,10 +117,11 @@
   "attack": "crib",
   "human_role": "Brice Dudout chose the target and set the rules (protocol hashed before each single measurement; a partial reading may be published if explained). His AI agents transcribed, found the system, wrote and ran the protocols, read and wrote up. No human read the reading. At integration (12 Nov 2026) the project re-ran the scripts, split the target by key and recounted.",
   "models": [
-   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, system, protocols, measurements, reading, write-up)"
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout (transcription, system, protocols, measurements, reading, write-up)",
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout (archival key of unit 260610: blind transcription and comparison, 22 Dec 2026)"
   ],
   "first_date": "2026-11-11",
-  "last_date": "2026-11-16"
+  "last_date": "2026-12-22"
  },
  "solution": [
   {
@@ -195,6 +196,15 @@
    "kind": "literature search",
    "what": "Backlog vetting of lead 2527 (Krag letters, same unit) found Fridericia's edition in Danske Magazin 5th series II (1889-92), pp. 362-387; scan downloaded and grepped, italics read from the font data. All nine letters of this target are printed deciphered, codes included (nos. 4-6, 8-11, 13, 14; his dates put image 71 after 15 Apr 1651 and the slip of images 72-73 about 12 Sep 1651); his introduction describes the system as a three-row number alphabet chosen by one of three meaningless leading numbers, plus word codes, which fits the rule recovered here. Aligning his print with the reading gives a value for each of the 22 code numbers (not entered in the reading). Some readings differ from his (image 72). The LM corpus of the contributor's tests checked: it does not contain the edition. prior_solution set to in print / after reading / not used; first_break false; method unchanged (independent key recovery).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Archival key located after the reading: Rigsarkivet, TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, images 157-161, headed 'Peder Wibe' and 'Peder Wibes Ziffer'. Transcribed by an AI agent that had not seen the target, hashed, then compared (archival_key_260610/): 69 of 69 letter cells and 9 of 9 index numbers agree with key.tsv; the sheet has no openers 33-39, and none is used in the letters. All 22 code numbers of the letters and all 9 counted on register p. 115 have an entry; six of p. 115 had no value before (277, 339, 412, 426, 442, 446). 248 and 328, at the end of the p. 115 entry and not in the transcription, are confirmed by the same news in clear in two neighbouring entries. The values are not entered in the reading; class, method, key state and shares unchanged.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -229,10 +239,22 @@
     "source": "https://github.com/dbourdeau/cyphersolver/pull/410"
    },
    {
+    "who": "dudout",
+    "role": "identification",
+    "note": "located Vibe's key in the chancery's key register (unit 260610, images 157-161), had it transcribed blind and compared it with the recovered key; the work was done by his AI agents",
+    "date": "2026-12-22"
+   },
+   {
     "who": "contemporary",
     "role": "key or decipherment used",
     "note": "the partial interlinear decipherment of the time on N. 319 (image 78, new alphabet), from which the shift-per-word system shared by both ciphers was found",
     "date": "1651"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Peder Vibe's key in the Danish chancery's key register (Rigsarkivet unit 260610, images 157-161): located after the reading and used only to check the recovered alphabet and to list the values of the code numbers in archival_key_260610/",
+    "date": "about 1647-48 (inferred; the leaves are undated)"
    },
    {
     "who": "bourdeau",
@@ -264,7 +286,7 @@
    {
     "item": "68 nomenclator code tokens (22 numbers: 211, 228, 257, 261, 422, 423 ...)",
     "blocker": "open-codes",
-    "detail": "no code list in the unit and no gloss on any letter in this cipher; Fridericia (1889-92) prints the plaintext at these places from Vibe's key in a Rigsarkivet collection (key not located), and aligning his print with the reading gives a value for each of the 22 numbers (NOTES, 'Printed decipherment'); not entered in the reading, which would be reading from an existing decipherment"
+    "detail": "no code list in the unit and no gloss on any letter in this cipher; Fridericia (1889-92) prints the plaintext at these places from Vibe's key in a Rigsarkivet collection (key located 22 Dec 2026 in unit 260610, images 157-161; it has an entry for all 22, see archival_key_260610/), and aligning his print with the reading gives a value for each of the 22 numbers (NOTES, 'Printed decipherment'); not entered in the reading, which would be reading from an existing decipherment"
    },
    {
     "item": "five unresolved cipher words (image 64: 24.1=7.5; image 69: 30.13.1.11.14 and 27.8.9.12; image 71: 31.?9.5.17.4.12.18; image 72: 32.9.3.6.11)",
@@ -284,7 +306,7 @@
    {
     "item": "Register p. 115: 'fogte' (hole), '[?dragit]' (guess), nine nomenclator numbers",
     "blocker": "needs-physical-access",
-    "detail": "The figures are clear but do not read; the original letter of 2 Sep 1648 would show a copyist slip. The codes (277, 339, 412, 426, 442, 446 and 212, 351, 401) have no list."
+    "detail": "The figures are clear but do not read; the original letter of 2 Sep 1648 would show a copyist slip. The codes (277, 339, 412, 426, 442, 446 and 212, 351, 401) have entries in the archival key located on 22 Dec 2026 (archival_key_260610/), not entered in the reading. The numbers 248 and 328 at the end of the entry are not in the transcription."
    },
    {
     "item": "Register p. 115: the clear text of the register between the runs",
