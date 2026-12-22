@@ -1,0 +1,230 @@
+{
+ "schema_version": 1,
+ "target": "lodron1549",
+ "title": "Sigismondo Lodron to Ferrante Gonzaga, December 1549 (Modena, Estense, Autografoteca Campori): key taken from the glosses of the time",
+ "documents": [
+  {
+   "id": "dec1549",
+   "read": "not read",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lodron Laterano, Sigismondo, cc. 1-3",
+   "date": "December 1549",
+   "year": 1549,
+   "country": "Italy",
+   "route": "Sigismondo Lodron -> Ferrante Gonzaga",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Gloss of the time over the runs of cipher."
+   },
+   "length": {
+    "tokens": 81,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF images, about 1330 pixels; not in this repository",
+    "image_quality": "fair",
+    "notes": "Runs of cipher only. Read with the key and the glosses known. The clear text is not transcribed."
+   }
+  },
+  {
+   "id": "13dec1549",
+   "read": "not read",
+   "shelfmark": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori, Lodron Laterano, Sigismondo, cc. 4-6",
+   "date": "13 December 1549",
+   "year": 1549,
+   "country": "Italy",
+   "route": "Sigismondo Lodron -> Ferrante Gonzaga",
+   "language": "Italian",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Gloss of the time over the runs of cipher."
+   },
+   "length": {
+    "tokens": 132,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Estense IIIF images, about 1330 pixels; not in this repository",
+    "image_quality": "fair",
+    "notes": "Runs of cipher only. Read with the key and the glosses known. The clear text is not transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Latin-looking signs and joined pairs for single letters, two signs for a, three word signs, and nulls (tar. del. gel. and dotted letters).",
+  "symbol_kind": "letters and symbols",
+  "distinct_symbols": 28,
+  "diacritics": {
+   "used": true,
+   "note": "bars distinguish signs; a dot marks nulls"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 3,
+   "kinds": [
+    "names",
+    "places",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Glosses of the time over the runs. Repository (leads, targets, pull requests), HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing else. DECODE not searched live.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout chose the lead list and asked for the key to be published. No person has checked the signs or the key against the images.",
+  "tools": [
+   "verification/frozen/2026-12-22/measure.py"
+  ],
+  "models": [
+   "claude-opus-5-5",
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-11-05",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-11-05",
+   "kind": "transcription",
+   "what": "First transcription of the runs, without values.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Letter values from the glossed runs of the letter of 13 December.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "key matching"
+   ],
+   "what": "That key on the other letter, bar 0.85 set before: 0.470, best of 200 permuted keys 0.289. Failed. Not blind; one measurement.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Runs read again on the images after the test, with key and glosses in view; key completed. Not tested.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Repository (leads, targets, pull requests), HCPortal AI register (2184 records) and 33 Cryptiana pages searched on 22 December 2026: nothing but the lead. DECODE inconclusive.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the glosses of the time over the same runs; the text comes from there, not from the key.",
+  "first_break": false,
+  "key_evidence": "Frozen test failed (0.470, bar 0.85; best control 0.289). The completed key fits the glosses it was taken from; not validated.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1549",
+    "note": "glosses over the runs; the key was taken from them"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "runs transcribed and aligned with the glosses, key set out; by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "lccompany",
+    "role": "pointer",
+    "date": "2026-11-03",
+    "note": "WAINUT found the letters (lead 2158), located the pairs and started a key"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "independent transcription and a new test",
+    "blocker": "workable"
+   },
+   {
+    "item": "clear text of the two letters",
+    "blocker": "not-attempted"
+   },
+   {
+    "item": "'de' or 'a' S. M.ta on 1v",
+    "blocker": "workable",
+    "detail": "second reader needed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "dec1549",
+    "label": "Runs of cipher, December 1549",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.tsv",
+    "contemporary": "contemporary_glosses.tsv",
+    "language": "it",
+    "state": "not prose",
+    "summary": "Names and short phrases on Ferrara, Salviati, Don Diego and the conclave, inside a letter otherwise in clear.",
+    "note": "Words and phrases only, already read by the gloss of the time. Both letters are in the same files (1r-1v; 4r-6r)."
+   },
+   {
+    "doc": "13dec1549",
+    "label": "Runs of cipher, 13 December 1549",
+    "transcription": "transcription.tsv",
+    "decryption": "decryption.tsv",
+    "contemporary": "contemporary_glosses.tsv",
+    "language": "it",
+    "state": "not prose",
+    "summary": "Names and short phrases on Ferrara, Salviati, Don Diego and the conclave, inside a letter otherwise in clear.",
+    "note": "Words and phrases only, already read by the gloss of the time. Both letters are in the same files (1r-1v; 4r-6r)."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
