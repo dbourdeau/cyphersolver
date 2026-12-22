@@ -1,0 +1,226 @@
+{
+ "schema_version": 1,
+ "target": "caracena1664",
+ "title": "Philip IV to the marqués de Caracena on the Diet of Regensburg, Madrid, 17 January 1664 (AHNOB FRIAS,C.81,D.23-49; lead 3989): key rebuilt from the decipherments of the time",
+ "documents": [
+  {
+   "id": "d8134",
+   "read": "read",
+   "shelfmark": "AHNOB (Toledo), FRIAS,C.81,D.23-49, pencil 81/34 (PARES 3965987, images 23-24); decipherment 81/35 (images 26-27)",
+   "date": "17 Jan 1664",
+   "year": 1664,
+   "country": "Spain",
+   "route": "Philip IV (Madrid) -> Luis de Benavides, marqués de Caracena, governor (Brussels)",
+   "places": {
+    "from": "Madrid",
+    "to": "Brussels"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "81/35, a clerk's decipherment in the same item."
+   },
+   "length": {
+    "tokens": 960,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES 3965987",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents; no person checked the signs."
+   }
+  },
+  {
+   "id": "d8136",
+   "read": "read",
+   "shelfmark": "AHNOB (Toledo), FRIAS,C.81,D.23-49, pencil 81/36 (PARES 3965987, image 28); decipherment 81/37 (image 30)",
+   "date": "17 Jan 1664",
+   "year": 1664,
+   "country": "Spain",
+   "route": "Philip IV (Madrid) -> Luis de Benavides, marqués de Caracena, governor (Brussels)",
+   "places": {
+    "from": "Madrid",
+    "to": "Brussels"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "81/37, a clerk's decipherment in the same item."
+   },
+   "length": {
+    "tokens": 120,
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "PARES 3965987",
+    "image_quality": "fair",
+    "notes": "Two blind transcriptions by AI agents; no person checked the signs."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "syllabic",
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Spanish royal cipher of the 1660s: two-digit numbers for letters and syllables, underlined capitals for consonant-vowel syllables, two-letter groups for other syllables, lower-case groups and three-digit numbers for words, que = §, an opening null.",
+  "symbol_kind": "digits and symbols",
+  "digit_groups": {
+   "width": "1-3",
+   "separation": "spaces"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "word_division": "none",
+  "distinct_symbols": 90,
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "unknown"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "81/35 and 81/37, decipherments of the time in the same PARES item; no published key found.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (protocol before measurement, controls, no image republished). AI agents transcribed, aligned, measured and wrote. No person checked the transcription.",
+  "models": [
+   "Claude Opus 5.5 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Three cipher pages transcribed twice, blind to the clear pages; 936 of about 960 signs of 81/34 agree.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "81/34 aligned with its decipherment 81/35: hand seeds from three runs of 'circulo Burgondico', then an iterated alignment; 90 signs, frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One measurement on 81/36 against 81/37: 0.624 of the letters, best of 200 shuffled keys 0.256. Bars 0.85 and +0.30 set beforehand: fail (about 20 signs of 81/36 have no value).",
+   "result": "failed"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "81/34 aligned with its decipherment of the time 81/35; tested once on 81/36, which failed the bar.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "file": "verification/RESULT-81-36.txt",
+   "notes": "Contributor's held-out test (not docs/_validate.py): 0.624 against 0.256 for the best of 200 shuffled keys; bar 0.85. Key proposed, not validated. Hashes kept on this machine only."
+  },
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "81/35 and 81/37, the clerk's decipherments the key was drawn from",
+    "date": "1664"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and clear pages transcribed; key rebuilt and tested once (failed)",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "about 20 signs of 81/36 without a value",
+    "blocker": "workable",
+    "detail": "other letters to Caracena of 1662-64 in this cipher"
+   },
+   {
+    "item": "key not validated: held-out test failed",
+    "blocker": "workable",
+    "detail": "a longer held-out letter is needed"
+   },
+   {
+    "item": "no person has checked the signs",
+    "blocker": "not-attempted"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "d8134",
+    "label": "Philip IV to Caracena, Madrid, 17 January 1664 (81/34)",
+    "transcription": "transcription_81-34.txt",
+    "decryption": "decryption_81-34.txt",
+    "reading": "reading_81-34.txt",
+    "contemporary": "contemporary_81-35.txt",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "The Burgundian Circle's contingent to the Empire: if the finances of the Netherlands cannot pay it, the States of the provinces are to share it out as the other circles do, under the treaty of 1548.",
+    "note": "The reading is the decipherment of the time, not ours."
+   },
+   {
+    "doc": "d8136",
+    "label": "Philip IV to Caracena, Madrid, 17 January 1664 (81/36)",
+    "transcription": "transcription_81-36.txt",
+    "decryption": "decryption_81-36.txt",
+    "reading": "reading_81-36.txt",
+    "contemporary": "contemporary_81-37.txt",
+    "translation": "translation.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Councillor Stockmans is not to leave the Diet of Regensburg after the Baron de Lisola arrives.",
+    "note": "The reading is the decipherment of the time, not ours."
+   }
+  ]
+ }
+}
