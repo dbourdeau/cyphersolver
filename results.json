@@ -2733,11 +2733,11 @@
      "where": "[`targets/r1862/`](targets/r1862/) · [write-up](https://cyphersolver.com/r1862.html)"
     },
     {
-     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **set C**, boxes, stars and T (f. 1r ll. 1–2, ff. 5v–6r, 44v, 93r) (DECODE R2876; oldest-cipher candidate A4)",
+     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **set C**, boxes, stars and T (f. 1r ll. 1–2, ff. 5v–6r, 93r) (DECODE R2876; oldest-cipher candidate A4)",
      "date": "1426",
-     "landed": "18 Sept 2026",
-     "extent": "partial",
-     "result": "**Split entry, part 3 of 3** (keys A and B, read by Wattenbach in 1869, are under Read from existing decipherment). Values fixed here from the 2014 Heidelberg catalogue's reading of f. 93r (Kalning, Miller, Zimmermann: *Nota wir haben versucht das [in dem caichen] der [iuncfrawn]*) and Wattenbach's *Das ist ein abc* for f. 1r l. 1: i, n, e, d, m, c, a, h, and s, t at grade C; it shares a, b, c, d, e with key A. Open: f. 44v and the f. 6r glossary (dotted-box variants not assigned)",
+     "landed": "18 Sept 2026; extended 22 Dec 2026",
+     "extent": "complete",
+     "result": "**Split entry, part 3 of 3.** Values fixed here from the 2014 Heidelberg catalogue's reading of f. 93r (Kalning, Miller, Zimmermann) and Wattenbach's *Das ist ein abc* (f. 1r) and nine cover names (f. 5v), then completed in running text. The later cover names and the words for the operations (ff. 5v–6r), for which no printed plaintext was found, are deciphered: about 584 of 587 signs explained; *wildhart* is hard, sublimed mercury. F. 44v, listed here before, is in set A/D.",
      "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
     },
     {
@@ -5753,6 +5753,14 @@
     "Where"
    ],
    "rows": [
+    {
+     "target": "*Alchymey teuczsch*, alchemical recipe book of a circle near Passau, East Bavaria, 1426, Heidelberg Cod. Pal. germ. 597, **set A/D**, the compiler's \"new abc\" (f. 1r) as used in the recipes (ff. 7r–22r, 44v, 46r–61r, 79ar) (DECODE R2876, \"non-decrypted\"; oldest-cipher candidate A4)",
+     "date": "1426",
+     "landed": "18 Sept 2026; extended 22 Dec 2026",
+     "extent": "complete",
+     "result": "**Split entry, part 1 of 3** (one row per sign alphabet; key B is under Read from existing decipherment, set C under Key recovered based on plaintext from external sources). The system was broken by **Wilhelm Wattenbach, *Anzeiger für Kunde der deutschen Vorzeit* NF 16 (1869), cols. 264–268**, who printed f. 1r; partial keys were posted online by Tony Gaffney (2009) and \"Davidsch\" (2018). On 22 Dec 2026 the recipe cipher was transcribed and deciphered with the f. 1r alphabet: 701 words on ff. 7r–22r and 46r–61r, 2 open; two readers agree on 3,525 of 3,573 signs (98.7%), not blind. No printed plaintext of these passages was found; Horchler 2005 pp. 146–150 was not seen. New in it: the elixir passages of ff. 57r–58r, the Niklas note (ff. 46v–47r), the table naming the signs (f. 79ar).",
+     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
+    },
     {
      "target": "**Charles Colbert de Croissy (Danzig) → Cardinal Mazarin**, a copy partly in cipher, BnF Baluze 178 ff. 73r–74v (Gallica btv1b9001581s, views 178–181; DECODE R2765, key only; not a catalogue entry; contributed by Andrew Beling, PR #3044)",
      "date": "9 May 1660 (Tomokiyo's date; not visible on the film)",
@@ -10121,19 +10129,11 @@
      "where": "[`research/oldest/`](research/oldest/) · [write-up](https://cyphersolver.com/reserva12.html)"
     },
     {
-     "target": "*Alchymey teuczsch*, alchemical recipe book of a circle near Passau, East Bavaria, 1426, Heidelberg Cod. Pal. germ. 597, **key A**, the compiler's 24-sign \"new abc\" (f. 1r; recipe names ff. 7r–22r, 46r–v, 54r–61r) (DECODE R2876, \"non-decrypted\"; oldest-cipher candidate A4)",
-     "date": "1426",
-     "landed": "18 Sept 2026",
-     "extent": "partial",
-     "result": "**Split entry, part 1 of 3** (one row per sign alphabet; key B is the next row, set C is under Key recovered based on plaintext from external sources). Solved earlier by **Read by Wilhelm Wattenbach, *Anzeiger für Kunde der deutschen Vorzeit* NF 16 (1869), cols. 264–268, with facsimiles and plaintexts of ff. 1r, 5v, 6v**; extracts in Eis 1957/1982; the 2014 Heidelberg catalogue gives its cipher quotations resolved. The \"ff. 70–71\" in the candidate list were Bischoff's 1954 item numbers, not folios. Recovered here from the images: the compiler's struck 24-sign alphabet on f. 1r (a–l clear; m–ch grade C), checked on *hab es* and the heading *niklas gank?icz* (f. 11r, pencil gloss \"Niklas Gankwiz\"). Open: no continuous transcription of the recipe cipher has been made or printed.",
-     "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
-    },
-    {
-     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **key B**, stroke and figure signs (f. 6v invocation; f. 91v in abc order) (DECODE R2876)",
+     "target": "*Alchymey teuczsch*, Heidelberg Cod. Pal. germ. 597, **key B**, stroke and figure signs (f. 6v invocation; f. 91v in abc order; the box on f. 7r) (DECODE R2876)",
      "date": "1426",
      "landed": "18 Sept 2026",
      "extent": "complete",
-     "result": "**Split entry, part 2 of 3.** Solved earlier by **Wattenbach (1869), plaintext of f. 6v**: *In dem namen des faters vnd des suns vnd des heiligen geistes so fach ich schuldiger man dises buch an*. Aligned here sign by sign, 19 values; f. 91v, the same set struck in abc order, agrees on its first signs (a, d, e, g, h, i, l).",
+     "result": "**Split entry, part 2 of 3.** Solved earlier by **Wattenbach (1869), plaintext of f. 6v**: *In dem namen des faters vnd des suns vnd des heiligen geistes so fach ich schuldiger man dises buch an*. Aligned here sign by sign, 19 values; f. 91v, the same set struck in abc order, agrees on its first signs (a, d, e, g, h, i, l). The box on f. 7r, in the same set, deciphered here with these values (22 Dec 2026); no printed plaintext of it was found.",
      "where": "[`targets/heidelberg597/`](targets/heidelberg597/) · [write-up](https://cyphersolver.com/heidelberg597.html)"
     },
     {

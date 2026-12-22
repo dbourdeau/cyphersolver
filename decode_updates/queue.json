@@ -19670,6 +19670,38 @@
   },
   "targets/crommon1672": {
    "skip": "No DECODE record for NA 1.01.02 inv. 11670 scan 0569 in the harvested record list (10,106 records), checked 22 Dec 2026. Write-up https://cyphersolver.com/crommon1672.html. HOLD: a new DECODE record from this contributed transcription (Andrew Beling, PR #3045) needs the contributor's agreement first."
+  },
+  "heidelberg597": {
+   "writeup": "https://cyphersolver.com/heidelberg597.html",
+   "key": {
+    "file": "targets/heidelberg597/texts/key.md",
+    "lang": "DE",
+    "how": "The compiler's own alphabet (f. 1r), deciphered by Wattenbach in 1869, with values settled in running text; second alphabet from Wattenbach's plaintext of f. 6v; third from Wattenbach and the 2014 Heidelberg catalogue."
+   },
+   "cite": "Wilhelm Wattenbach, \"Alchymey teuczsch\", Anzeiger für Kunde der deutschen Vorzeit NF 16 (1869), cols. 264-268; Kalning, Miller, Zimmermann, Die Codices Palatini germanici (Cod. Pal. germ. 496-670), 2014, pp. 257-260.",
+   "fields": {
+    "cipher_types": "simple substitution, three alphabets",
+    "symbol_sets": "graphic signs",
+    "plaintext_lang": "German",
+    "cleartext_lang": "German",
+    "date": "1426 (begun; f. 9r)"
+   },
+   "records": {
+    "R2876": {
+     "decode_status": "Non-decrypted",
+     "proposed": "Decrypted",
+     "note": "The ciphers were broken by Wattenbach in 1869. Connected passages in full; the single enciphered words of the other recipe leaves are listed by line in our repository. 1,010 enciphered words, 2 open.",
+     "reading": [
+      {
+       "file": "targets/heidelberg597/texts/cpg597_decryption.md"
+      },
+      {
+       "file": "targets/heidelberg597/texts/cpg597_recipe_cipher.md"
+      }
+     ],
+     "sent": false
+    }
+   }
   }
  },
  "rauchhaupt1580": {
