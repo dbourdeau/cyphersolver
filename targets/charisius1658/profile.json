@@ -141,21 +141,30 @@
    ],
    "what": "o-slash cells found; 19 code values proposed from the sentence and the alphabetical order; date and van Beuningen identified. 98 of 181 cipher words sure, 42 probable, 41 open.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "The 19 context values, hashed first, against the period glosses of unit 261383 listed by an agent that did not know them. 3 codes occur: 1122 macht and 1892 wed confirmed, 522 er withdrawn (gloss read \"en\", probable); 16 not observed. 0.23 % of 10,000 shuffles do as well. Now 102 of 181 cipher words sure, 36 probable, 43 open.",
+   "result": "partial"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "read after matching with key from external sources",
-  "method_basis": "The letters were first solved from the ciphertext alone; the key of the sister despatches of 1659-60, rebuilt earlier from glosses of the time, was then found to be the same and gives the letters and 43 codes. 19 more code values are proposed from context.",
+  "method_basis": "The letters were first solved from the ciphertext alone; the key of the sister despatches of 1659-60, rebuilt earlier from glosses of the time, was then found to be the same and gives the letters and 43 codes. Two more code values proposed from context were then found in period glosses; 16 rest on context only.",
   "contribution": [
    "transcription",
    "key extended or corrected",
    "sender or date identified"
   ],
-  "fraction_read": 0.541,
+  "fraction_read": 0.564,
   "fraction_read_method": "measured",
-  "fraction_read_source": "NOTES.md: 98 of 181 cipher words sure (55 of 58 in letters, 43 of 123 codes); 42 probable; 41 open.",
+  "fraction_read_source": "NOTES.md: 102 of 181 cipher words sure (55 of 58 in letters, 47 of 123 codes); 36 probable; 43 open.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -164,21 +173,21 @@
    "date": "2026-12-22",
    "verdict": "pass",
    "file": "work/second_test/RESULT-2.txt",
-   "notes": "Contributor's own test, letters only, hashed locally and run after the letter had been decoded; the codes have no test."
+   "notes": "Contributor's own test, letters only, hashed locally and run after the letter had been decoded; of the codes added here, 2 were found in period glosses, 1 was withdrawn and 16 have no test (work/gloss_check)."
   },
   "codes_open": {
-   "open": 35,
+   "open": 36,
    "total": 69,
-   "tokens_open": 39
+   "tokens_open": 41
   },
   "notes": "Decoded, not read. No reading_review.",
   "gaps": [
    {
-    "item": "39 code places with no value",
+    "item": "41 code places with no value",
     "blocker": "workable"
    },
    {
-    "item": "19 code values proposed from context only",
+    "item": "16 code values proposed from context only",
     "blocker": "workable"
    },
    {
@@ -230,7 +239,7 @@
     "language": "da",
     "state": "decoded, not read",
     "cipher_words": 181,
-    "holes": 41,
+    "holes": 43,
     "summary": "The enemy has crossed the ice and taken Funen. The envoy is to ask the States General for help without delay, for orders to their ambassador van Beuningen in Copenhagen to pay out money on the States' credit, and to press Amsterdam."
    }
   ]

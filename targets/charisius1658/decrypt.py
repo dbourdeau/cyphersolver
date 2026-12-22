@@ -1,5 +1,5 @@
 """Letters and codes of the letter by key.tsv. python3 decrypt.py > decryption.txt ; counts go to stderr.
-'x starts an index; [n] open code; <w> code from key v3; <?w> code proposed from context."""
+'x starts an index; [n] open code; <w> code from key v3 or a period gloss; <?w> code proposed from context."""
 import os
 import re
 import sys

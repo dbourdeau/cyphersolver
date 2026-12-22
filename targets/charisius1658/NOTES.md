@@ -5,7 +5,7 @@ images 129 and 130 (ids 48691604, 48691605), headed "Duplicat: 2". Image 238 (id
 Danish, 48 lines, 58 words in cipher letters and 123 code groups among clear words. No date, no address, no decipherment on the pages. Images are not
 copied here; the scans belong to the Rigsarkivet.
 
-**State: decoded, not read.** 181 cipher words (58 in letters, 123 codes): 98 sure (54.1 %), 42 probable, 41 open. Nearly every sentence has a hole. No person
+**State: decoded, not read.** 181 cipher words (58 in letters, 123 codes): 102 sure (56.4 %), 36 probable, 43 open. Nearly every sentence has a hole. No person
 has checked it. `reading.md`, `translation.md`; unedited decode `decryption.txt` (made by `decrypt.py` from `transcription.txt` and `key.tsv`).
 
 ## What it says, date and addressee
@@ -27,8 +27,15 @@ What this letter adds (`key.tsv`):
 - ø has its own cells: 4 in the first row, 34 in the second, 33 in the third (seen once). In the third row 34 stays a (land, stat).
 - 43 of the 123 codes (15 values) are read with key v3 as filed. Four of the 15 were readings of the glosses by an AI, not checked, and fit here: 775 hand, 798 her
   ("her|verende"), 1137 med ("med en bastant"), 1250 ordre ("giffuis ordre").
-- 19 values are proposed from the sentence, all in their place in the alphabet: 108 ald, 110 alene, 120 ambassadeur, 449 deris, 522 er, 819 hos, 904 interesse,
-  905 isen, 1120 maatte, 1122 macht, 1224 och, 1305 paa, 1316 penge, 1763 til, 1892 wed, 1915 were, 1920 wi, 1925 wille, 1926 will (41 places). None has an outside witness, and the order was known when they were proposed.
+- 19 values were proposed from the sentence, all in their place in the alphabet: 108 ald, 110 alene, 120 ambassadeur, 449 deris, 522 er, 819 hos, 904 interesse,
+  905 isen, 1120 maatte, 1122 macht, 1224 och, 1305 paa, 1316 penge, 1763 til, 1892 wed, 1915 were, 1920 wi, 1925 wille, 1926 will (41 places). The order was known when they were proposed.
+- **Those 19 values against the period glosses of unit 261383** (`work/gloss_check/`; values and rule hashed first, then a fresh agent, not told the values, listed the gloss
+  over every code of the 11 glossed half-pages: 169 places). Only 3 of the 19 codes occur there; one count, by the hashed rule:
+  - **confirmed, now sure (4 places):** 1122 macht ("magt", sure, v251d, a gloss key v3 had missed) and 1892 wed ("ved", probable, before 574 Fyen, v251d; an earlier AI reading
+    of the same gloss had said "ved" and v3 had left it out as unchecked).
+  - **withdrawn (2 places):** 522 er. Its one gloss (v250d) was read "en", probable; the strokes are low and "er" or "em" is not excluded. 522 is open again.
+  - **not observed (16 values, 35 places):** still from context only.
+  - 2 confirmed of 3 seen; 0.23 % of 10,000 shuffles of the 19 values do as well (best 2), and 0 when each value moves one place along the list. Three codes are too few to vouch for the other 16.
 
 ## How it was done, failures included
 
@@ -42,7 +49,7 @@ What this letter adds (`key.tsv`):
    - M3, blind search on one half, scored on the other: -2.154 and -2.747, against bests of -3.852 and -3.917 for 200 shuffled texts put through the same search: **pass both ways**.
      An index absent from the searched half could not be found, and the second half gave wrong shifts for 31 and 34.
    - Not blind: the letter had been decoded before this protocol, and a pass was expected. What is independent is the key, made without this letter.
-   - The codes have no test. The hashes were local; nothing was time-stamped outside.
+   - The codes have no test here (see the gloss check under Key). The hashes were local; nothing was time-stamped outside.
    - To run again, from the repository root: `PYTHONPATH=targets/charisius1658/work/first_test python3 targets/charisius1658/work/second_test/measure2.py .
      targets/charisius1658/transcription_pass3.txt research/dudout_leads_2026-12-04_charisius1659/key/CLE-CHARISIUS-v3.tsv`
 5. After the tests: the ø cells and the code values above.
@@ -70,8 +77,8 @@ one of the 15 tables and does not fit.
 
 ## Remaining gaps
 
-- 39 code places with no value (560, 1676, 1627, 637, 1887, 601, 607, 984 and others) - blocker: workable; more glossed despatches in this cipher, or the word list itself.
-- 19 values proposed from context - blocker: workable; same.
+- 41 code places with no value (522, 560, 1676, 1627, 637, 1887, 601, 607, 984 and others) - blocker: workable; more glossed despatches in this cipher, or the word list itself.
+- 16 values proposed from context - blocker: workable; the glossed pages of unit 261383 do not have these codes, so other glossed despatches are needed.
 - aabet and eo - blocker: workable; perhaps slips of the clerk.
 - a clear copy in the chancery's registers - blocker: needs-physical-access; Rigsarkivet, letters to the envoys in the Netherlands, February 1658.
 - a human reader for the three transcriptions, all made by AI agents - blocker: workable.
