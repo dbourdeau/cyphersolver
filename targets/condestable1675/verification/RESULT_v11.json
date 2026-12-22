@@ -1,0 +1,60 @@
+{
+ "tool": "cyphersolver-holdout/1",
+ "dry_run": false,
+ "protocol": "PROTOCOL_v11.json",
+ "name": "condestable1675 C11: key_v8.tsv (built from every passage of the Constable's cipher deciphered at the time that we hold, 1673-1676, including four letters of 1676 transcribed in round 8 and the former held-out C9) on the Constable's letter of 10 Mar 1677 (Mss/2414 no. 160, f. 495r-v) against its translation of the time (images 500-501); PROTOCOL_C11.md",
+ "measured_at": "2026-12-22T00:18:55Z",
+ "manifest": "MANIFEST_v11.sha256",
+ "manifest_sha256": "9de3a511023d40ff54635e293ca7ed96c45d5524441b4ccf0d6378359463eb77",
+ "frozen_files": {
+  "PROTOCOL_v11.json": "e399a5fb7b21bfc20a86044694f8f3accc8879e3dbfe893f3c4824b7ac545d8c",
+  "PROTOCOL_C11.md": "22ee501b940dd7048fa397575601aa98ef22dfc342b823534ffa6759eb27bb52",
+  "key_v8.tsv": "b4f4ab61d8200723d244193a86e699a41b3de18166b04c058074589fd8b0d9d1",
+  "holdout_v11.txt": "10cd6dafd5772d9d3c527987c73ad4f34c5a2a36696ba290a89f210aa26273ee",
+  "reference_v11.txt": "c62a006a47a9163646c3a91e0869794e57d652d822d2d2899a4beb77b1163fb5",
+  "reference_source_v11.txt": "7c50f9c7c131973d024f4c5148f84d15a4fedc3bf06c1f1ede9c216348a171a9",
+  "heldout_settled_v11.tsv": "67d83dcc7b159297ba69013b61cc48eb3239fdcafef81214828a9a6cf9b37154",
+  "decisions_v11.tsv": "ff83ce7e6ced1fe334c3bcd3c890ff2cda78c1e989d6bee56c5bd8e88fd8dda1",
+  "SETTLE_RULE_C160.md": "d490b1624b5052652567e6f37685553f6d907cd1f040a9588c7c50234395738d",
+  "heldout11_readings/V_C160_cipher.tsv": "82f5fd7b05327159371a2c18dccf2af583fb4910729791842e349ba7a602db62",
+  "heldout11_readings/V_C160_translation.tsv": "728182e957269c3e3341855af4dae93468cf8a04b1b6093fe041b7e91b8ba194",
+  "heldout11_readings/L_C160_cipher.tsv": "4b63e1f5488d695259b67c4c5c02f982afdbe29fd50aa858e944b972f70a7329"
+ },
+ "git": {
+  "manifest_commit": "b3a0fce08983d12d3d8496026aa473d44e023edb",
+  "manifest_commit_on_remote": [],
+  "issue_comment": null,
+  "rfc3161": {
+   "file": "MANIFEST_v11.sha256.tsr",
+   "time": "2026-12-22T00:18:38Z"
+  },
+  "head_at_measure": "b3a0fce08983d12d3d8496026aa473d44e023edb"
+ },
+ "script_sha256": {
+  "measure.py": "ab658a5519e3c36bbde73d112c31498e59c8d6bea967ed58eb7dfcbf19a0909d",
+  "freeze.py": "02cfa0959c712a5e3ebd094d0cbb2ab60268f31ff1ace8ce9a2916c69d7e9a12",
+  "gitstate.py": "e49f22a1e63b45781c49d618ff97f37084335996b84708879d14421a9d7088cf"
+ },
+ "python": "3.9.6",
+ "metric": "char",
+ "groups": 811,
+ "coverage": 0.9815,
+ "score": 0.8688,
+ "controls": {
+  "n": 200,
+  "seed": 16770310,
+  "best": 0.2027,
+  "p95": 0.174,
+  "mean": 0.1204,
+  "sd": 0.0353,
+  "at_or_above_real": 0
+ },
+ "p_empirical": 0.005,
+ "z": 21.18,
+ "criterion": {
+  "threshold": 0.7,
+  "margin": 0.3,
+  "bar": 0.7
+ },
+ "verdict": "VALIDATED"
+}
