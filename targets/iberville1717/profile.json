@@ -92,10 +92,9 @@
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
-     "interlinear",
-     "separate folio"
+     "interlinear"
     ],
-    "source": "Contemporary decipherment written between the lines of cipher on the copy, and a clear copy of the letter on two further pages of the record.",
+    "source": "Contemporary decipherment written between the lines of cipher on the copy. The letter begins in clear (images P4, P5 and the top of P1); those pages are not a copy of the ciphered part.",
     "partial": false
    },
    "length": {
@@ -109,7 +108,7 @@
     "by": "llm from images",
     "source": "DECODE images of BL Add MS 61574, viewed locally; not reproduced",
     "image_quality": "good",
-    "notes": "Claude Sonnet reader, one pass. Its word-to-number column is by position, approximate, and was not used."
+    "notes": "Claude Sonnet reader, one pass; the interlinear words read a second time at the images (not blind). The word-to-number column is by position, approximate, and was not used."
    }
   }
  ],
@@ -147,7 +146,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "The plaintext was written between the lines at the time (all three records); R8073 also holds a clear copy. No printed edition found.",
+   "where": "The plaintext was written between the lines at the time (all three records). No printed edition found.",
    "found": "before attempt",
    "used": true
   },
@@ -239,6 +238,12 @@
    "kind": "reading",
    "what": "Reading files from the decipherment of 1717 (pages put in text order by sentences and catchwords) and English translations of the three letters.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "R8073 images P4 and P5 opened: they are the clear beginning of the letter, not a clear copy of the ciphered part, contrary to the earlier record. Interlinear words of R8073 and of the blurred page R8071 P10 read again at the images; doubtful words counted as not read.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -252,9 +257,9 @@
    "key recovered"
   ],
   "first_break": false,
-  "fraction_read": 0.997,
+  "fraction_read": 0.994,
   "fraction_read_method": "measured",
-  "fraction_read_source": "The decipherment of 1717 between the lines: 10 of 3713 words of its transcription marked unread. This is not a share deciphered by the key: the partial table gives a word to 1546 of 5289 cipher groups (0.292, dudout/decode/), and nothing is counted as read from it.",
+  "fraction_read_source": "The decipherment of 1717 between the lines: 22 of 3669 words of the reading files are unread or doubtful. This is not a share deciphered by the key: the partial table gives a word to 1546 of 5289 cipher groups (0.292, dudout/decode/), and nothing is counted as read from it.",
   "codes_open": {
    "open": 538,
    "total": 601,
@@ -295,8 +300,8 @@
     "summary": "Instructions of the King to d'Iberville answering letters of March 1717, on relations between Great Britain and Sweden. Text from the decipherment of the time.",
     "reading": "reading/R8071.md",
     "translation": "reading/R8071_en.md",
-    "read_share": 0.998,
-    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
+    "read_share": 0.993,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (11 of 1776 are)."
    },
    {
     "doc": "R8072",
@@ -308,8 +313,8 @@
     "summary": "The King to d'Iberville on Bernstorff's account of Prussia, on Stanhope and on Sweden. Text from the decipherment of the time.",
     "reading": "reading/R8072.md",
     "translation": "reading/R8072_en.md",
-    "read_share": 0.996,
-    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
+    "read_share": 0.993,
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (11 of 1626 are)."
    },
    {
     "doc": "R8073",
@@ -322,7 +327,7 @@
     "reading": "reading/R8073.md",
     "translation": "reading/R8073_en.md",
     "read_share": 1.0,
-    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. Transcribed once by AI readers; read_share counts the words of that transcription not marked unread (doubtful words count as read)."
+    "note": "Read from the decipherment of 1717 written between the lines, not from a decipherment of ours. No person has checked it. read_share: words neither unread nor doubtful (0 of 267 are)."
    }
   ],
   "gaps": [
@@ -332,9 +337,9 @@
     "detail": "most numbers occur on too few lines (NOTES.md, Remaining gaps)"
    },
    {
-    "item": "reading files rest on one AI transcription of the decipherment of 1717; blurred page R8071 P10; clear copy of R8073 not compared",
+    "item": "reading files rest on AI readings of the decipherment of 1717; the blurred page R8071 P10 and R8073 were read a second time, not blind; no person has checked them",
     "blocker": "workable",
-    "detail": "a person at the images; transcribe images P4-P5 of R8073"
+    "detail": "a person at the images"
    }
   ],
   "key_file": "dudout/key/table-paris.tsv",
