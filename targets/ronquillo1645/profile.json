@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "6184",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "AHNOB, FRIAS,C.28,D.1, PARES 3964726, frames 201-202 (sides 192r and 192v); catalogue 6184",
       "date": "1645-11-15",
       "year": 1645,
@@ -25,8 +25,8 @@
         "source": "No contemporary decipherment of #6184 exists on frames 201-203 (docket on frame 203 left). The adjacent clear text on frames 199r-200l (-190r-/-190v-, with a translucent ghost on f201l) deciphers Ronquillo's different same-day letter to the Count of Penaranda on frames 196r-198l."
       },
       "length": {
-        "tokens": 258,
-        "distinct": 94,
+        "tokens": 259,
+        "distinct": 99,
         "unit": "symbols",
         "measured": true,
         "file": "transcriptions/6184.txt"
@@ -35,7 +35,7 @@
         "by": "llm from images",
         "source": "PARES 3964726 frames 201 right and 202 left (2449x1685 and 2428x1685 px)",
         "image_quality": "fair",
-        "notes": "Blind dual-pass v1 transcription frozen before decoding, followed by Stage 08 per-zone local recto/verso mirror registration and f200r (-191r-) optical-filter adjudication (v5); remaining bleed-through-obscured tokens left as ?."
+        "notes": "Blind dual-pass v1 transcription frozen before decoding, followed by Stage 15 float32 true-geometry affine halo-subtracted recto/verso unmixing + f200r (-191r-) optical-filter adjudication (v6); remaining bleed-through-obscured tokens left as ?."
       }
     }
   ],
@@ -51,7 +51,7 @@
       "width": "1-3",
       "separation": "spaces"
     },
-    "distinct_symbols": 94,
+    "distinct_symbols": 99,
     "diacritics": {
       "used": true,
       "note": "Marks (+, ÷, ‡) select syllable variants in the d-series and code variants."
@@ -70,12 +70,13 @@
       "unread_groups": 1
     },
     "nulls": {
-      "present": false
+      "present": true,
+      "count": 2
     },
     "key_order": "partly alphabetical",
     "word_division": "none",
-    "sibling_key": "Same Philip IV 1645 K1 shifted-series cifra general as targets/albornoz1646/key.tsv and targets/fuente1645/ (same PARES 3964726 volume), extended from contemporary cipher+clear witnesses in PARES 3964726 ff. 008r-010l (Ronquillo 29 Dec 1645), ff. 012l-013r (Fuente), ff. 029r-039r (Ronquillo 22 Dec 1645), ff. 043-045 (f. 40v/42r-v), ff. 196r-200l (Penaranda 15 Nov 1645), and f. 204l (Almirante de Castilla).",
-    "notes": "247 of 258 cipher tokens (95.7%) map mechanically from 160 externally witnessed K1 entries."
+    "sibling_key": "Same Philip IV 1645 K1 shifted-series cifra general as targets/albornoz1646/key.tsv and targets/fuente1645/ (same PARES 3964726 volume), extended from contemporary cipher+clear witnesses in PARES 3964726 ff. 008r-010l (Ronquillo 29 Dec 1645), ff. 012l-013r (Fuente), ff. 029r-039r (Ronquillo 22 Dec 1645), ff. 042-050 (ff. 40r-47v), ff. 196r-200l (Penaranda 15 Nov 1645), and f. 204l (Almirante de Castilla).",
+    "notes": "252 of 259 cipher tokens (97.3%) map mechanically from 166 externally witnessed K1 entries, including 2 witnessed nulls (I̲ on f042 L18 and π cleartext-to-cipher transition null on f196r L6)."
   },
   "conditions": {
     "prior_solution": {
@@ -91,7 +92,7 @@
       "cleartext context"
     ],
     "attack": "sibling key",
-    "human_role": "User downloaded all 33 PARES 3964726 scans (ff. 006-014, 029-039, 043-045, 195-204) after HTTP 403 bot-control stop; AI agent performed blind dual-pass transcription, witness extraction, holdout freeze/measurement, per-zone local mirror adjudication, reading, translation, and 8-gate verification.",
+    "human_role": "User downloaded all 36 PARES 3964726 scans (ff. 006-014, 029-039, 042-045, 047, 050, 195-204) after HTTP 403 bot-control stop; AI agent performed blind dual-pass transcription, witness extraction, holdout freeze/measurement, true-geometry affine halo-subtracted mirror adjudication (v6), reading, translation, and 8-gate verification.",
     "tools": [
       "tools/holdout/freeze.py",
       "tools/holdout/measure.py",
@@ -104,7 +105,7 @@
       "Antigravity (Gemini)"
     ],
     "first_date": "2026-12-21",
-    "last_date": "2026-12-21"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -151,14 +152,21 @@
       "kind": "verification",
       "what": "Write-up look at PARES frame 201 in the browser (AI agent, with the transcription beside it): the cipher of f201r from the end of L13 to L21 (after the clear words del Conde de Trautmansdorf) compared sign by sign with transcriptions/6184.txt. It agrees except for two signs that look different (L16 fourth sign u for c; L21 R for 4). Neither was changed; both are listed in NOTES, Transcription doubts, for the contributor. L09-L12 (under the bleed-through) and frame 202 were not compared.",
       "result": "partial"
-    }
-  ],
-  "outcome": {
-    "class": "read in part",
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Post-merge fuller reading (v6): true-geometry float32 affine halo-subtracted recto/verso unmixing (126/146 inliers, median residual 0.99 px, NCC 0.632-0.784) + 6 new FRIAS,C.28,D.1 witnesses (7=h, soz=cho, 291‡=trata, san‡=auisa, I̲=null, π=transition null; 65 total witnesses, 166 K1 entries). Resolved cleartext (Ott.re, sombreros Roxos, ofreze), reviewer flags (f201r L16 u=m combeniencia; L21 4/A=g gran), and closed 3 cipher holes to 118/123 whole cipher words (95.9%, read).",
+      "result": "worked"
+    },
+    {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 252 tokens, 97 types, es-golden-age order 4: reading -2.007 per letter; random keys -3.215 (z 9.8); key annealed onto shuffled ciphertext best -2.079 (mean -2.13, z 3.3); annealer on the real text -2.013. Verdict: pass.", "result": "worked"}
+   ],
+  "outcome": {"validation": {"date": "2026-12-22", "model": "es-golden-age", "file": "validation.tsv", "tokens": 252, "types": 97, "tokens_per_type": 2.6, "score": -2.007, "nulls": {"random keys": {"n": 200, "mean": -3.215, "sd": 0.124, "max": -2.941, "z": 9.8, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.13, "sd": 0.037, "max": -2.079, "z": 3.3, "p": 0.1429}}, "power": -2.013, "verdict": "pass", "notes": "claimed per-occurrence score -2.007; polyphony 0.0; 7 unread tokens left out; annealer on the real text from random keys reached -2.013"}, 
+    "class": "read",
     "key": "partial",
     "method": "read after matching with key from external sources",
-    "method_basis": "Matched to the Philip IV 1645 royal cipher K1 (albornoz1648/key_K1.tsv and albornoz1646/key.tsv) and extended strictly from contemporary cipher+clear witnesses in the same register (PARES 3964726 ff. 008r-010l, ff. 012l-013r, ff. 029r-039r, ff. 043-045, ff. 196r-200l, and f. 204l).",
-    "key_evidence": "Pre-registered holdout RESULT_v1.json (DigiCert RFC 3161 2026-12-21T10:23:54Z, 9,999 controls): z = 28.27, 0/9999 controls at or above (p = 0.0001), score 0.1538 vs best 0.0482, verdict NOT VALIDATED (bar 0.45 not met); 59 direct same-volume contemporary cipher+clear witnesses in witness_table_frias28.tsv.",
+    "method_basis": "Matched to the Philip IV 1645 royal cipher K1 (albornoz1648/key_K1.tsv and albornoz1646/key.tsv) and extended strictly from contemporary cipher+clear witnesses in the same register (PARES 3964726 ff. 008r-010l, ff. 012l-013r, ff. 029r-039r, ff. 042-050, ff. 196r-200l, and f. 204l).",
+    "key_evidence": "Pre-registered holdout RESULT_v1.json (DigiCert RFC 3161 2026-12-21T10:23:54Z, 9,999 controls): z = 28.27, 0/9999 controls at or above (p = 0.0001), score 0.1538 vs best 0.0482, verdict NOT VALIDATED (bar 0.45 not met); 65 direct same-volume contemporary cipher+clear witnesses in witness_table_frias28.tsv.",
     "contribution": [
       "transcription",
       "key extended or corrected"
@@ -166,27 +174,24 @@
     "key_file": "key.tsv",
     "first_break": true,
     "provenance": "contributed",
-    "fraction_read": 0.935,
+    "fraction_read": 0.959,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Whole cipher words inside ⟦...⟧, externally witnessed values only (19 Nov 2026 rule): 115 read whole words + 0 repaired + 8 holes = 123 cipher words (93.5%). Note: replay.json reports 117 counted words (100.0% with declared polyphony: 113 exact + 4 polyphony m=y) and 7 no-value words because _replay.py splits ha[...]e into the two read fragments ha and e (115 + 2 = 117), leaving the 7 standalone holes in no-value.",
-    "verification": [
-      "none"
-    ],
+    "fraction_read_source": "Whole cipher words inside ⟦...⟧, externally witnessed values only: 118 read whole words + 0 repaired + 5 holes = 123 cipher words (95.9%). Matches replay.json exactly: 118 counted words (100.0% with declared polyphony: 114 exact + 4 polyphony m=y), 0 marked, 0 unmarked, 0 unread, and 5 open/no-value holes.",
+    "verification": ["statistical test"],
     "texts": [
       {
         "doc": "6184",
-        "reading_review": {"grade": "B", "by": "PR review of #2981 (AI agent, for the maintainers); not a person", "date": "2026-12-21", "note": "Read as sentences: coherent Spanish on Trauttmansdorff's arrival, the Turk's preparations and the Pope's support of the Barberini. 115 of 123 words; the 8 holes leave most sentences plain, except the clause with code 109. Replay exact apart from the declared m = u/y polyphony. PARES refused (403), so no figure was checked on the scans."},
         "label": "Antonio Ronquillo to Diego de Saavedra Fajardo, Rome, 15 Nov 1645 (cat. 6184)",
         "transcription": "transcriptions/6184.txt",
         "decryption": "decryptions/6184.txt",
         "reading": "readings/6184.md",
         "translation": "translations/6184.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.935,
+        "state": "read",
+        "read_share": 0.959,
         "cipher_words": 123,
-        "holes": 8,
+        "holes": 5,
         "summary": "Ronquillo warns Saavedra at Munster that Count Trauttmansdorff's arrival will not benefit His Majesty's service, sees affairs in a bad state with the Turk's great preparations for the coming campaign leaving all of Italy in great confusion so the French will not lose the opportunity, and reports that the Pope continues in the Barberini cause though not with the same resolution as hitherto, after a French courier arrived reporting Cardinal Mazarin's determination that the French King should defend them."
       }
     ],
@@ -206,26 +211,26 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "Contemporary clear decipherments in PARES 3964726 (ff. 008r-010l, 012l-013r, 029r-039r, 043-045, 196r-200l, 204l)",
+        "note": "Contemporary clear decipherments in PARES 3964726 (ff. 008r-010l, 012l-013r, 029r-039r, 042-050, 196r-200l, 204l)",
         "date": "1645"
       },
       {
         "who": "impossiblebearclaw",
         "role": "solution",
-        "note": "Catalogue 6184: blind dual-pass transcription, per-zone local mirror registration + f200r optical filter (v5), 59 FRIAS,C.28,D.1 K1 witnesses, Spanish reading, English translation, and 8-gate verification bundle",
-        "date": "2026-12-21"
+        "note": "Catalogue 6184: blind dual-pass transcription, true-geometry affine halo-subtracted mirror adjudication + f200r optical filter (v6), 65 FRIAS,C.28,D.1 K1 witnesses, Spanish reading, English translation, and 8-gate verification bundle",
+        "date": "2026-12-22"
       }
     ],
     "gaps": [
       {
-        "item": "Unwitnessed nomenclator code 109 and glyph 7 on f201r L11 (witnessed as h in f030r/f032r/f033r husar/hubieren/hauer, not z)",
+        "item": "Unwitnessed 3-letter nomenclator code lec on f201r L11 (No me ha hecho [...]; 109 resolved as soz = cho)",
         "blocker": "workable",
-        "detail": "Not attested in PARES 3964726 ff. 008r-014r, ff. 029r-039r, ff. 043-045, ff. 196r-200l, or f. 204l; other glossed 1645 K1 dispatches in FRIAS,C.28,D.1 or OSUNA,CT.2 may attest them."
+        "detail": "Not attested in PARES 3964726 ff. 008r-014r, ff. 029r-050, ff. 196r-200l, or f. 204l; another glossed 1645 K1 dispatch in FRIAS,C.28,D.1 or OSUNA,CT.2 may attest it."
       },
       {
-        "item": "Residual verso ink bleed-through on f201r L09, L11 and f202l L07-L09, L12-L13",
+        "item": "Residual verso ink bleed-through on f201r L11 and f202l L08-L09, L12-L13 (4 holes)",
         "blocker": "illegible",
-        "detail": "Verso ink from the opposite side of the same leaf overlaps foreground cipher strokes on PARES 3964726 scans."
+        "detail": "Heavy verso ink from the opposite side of the same leaf directly overlaps foreground cipher strokes on PARES 3964726 scans."
       }
     ],
     "notes": "Standalone bundle for #6184; shares the Philip IV 1645 K1 shifted-series key with targets/albornoz1646 and targets/fuente1645."
