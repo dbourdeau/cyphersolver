@@ -1,6 +1,6 @@
 # este1585 - reading of BnF, fr. 16041, f. 272 r (Gallica btv1b9060909s, view 552): a whole page in cipher, continuation of Cardinal Luigi d'Este's letter to Villeroy (ff. 271-273, April 1584)
 
-**Read in part** (17 Nov 2026; blind shape check 18 Nov 2026; **updated 21 Dec 2026, PR #8b** — contemporary interlinear glosses transcribed from zoomed Gallica IIIF scan `btv1b9060909s/f552`, closing the recorded interlinear-marks gap, and all 37 occurrences of `g8` audited across ff. 271-272 v):
+**Read in part** (17 Nov 2026; blind shape check 18 Nov 2026; **updated 21 Dec 2026, #2991** — contemporary interlinear glosses transcribed from zoomed Gallica IIIF scan `btv1b9060909s/f552`, closing the recorded interlinear-marks gap, and all 37 occurrences of `g8` audited across ff. 271-272 v):
 **179 words: 128 certain, 30 probable, 0 restored, 21 unresolved**. Strict (certain only, README bar): **128/179 = 71.5%** (up from 125/179 = **69.8%**, 114/179 = **63.7%** before the blind shape check); certain + probable: **158/179 = 88.3%**. **+3 words promoted to certain**, directly attested by the contemporary interlinear decipherment on f. 272 r itself: `nostre` (L09 gloss `nostre`), `particulier` (L09 gloss `parti`), `Sicile` (L14 gloss `recie[?]` / `Napgles`). Read in part.
 The page continues f. 271 v (read 14 Nov 2026) and runs on to f. 272 v (not read). Images: source gallica.bnf.fr / BnF (not reproduced here).
 
@@ -34,7 +34,7 @@ Brice Dudout answered a blind sheet on 17 Nov 2026 (one sign boxed per question,
 ‹·› (L01, a null or a lost sign), ‹c› (L01 end), ‹heax› (L02: "ces deux Roys"? not forced), ‹alles› (L03), ‹s› (L03, L08, L10, L14), ‹oue› (L04), ‹ian› (L05: "si bien"? b missing),
 ‹tinie› (L08), ‹nncroire› (L08: "faire croire"? "en croire"?), ‹uieaues› (L09), ‹anns› (L10, L21: "affaires"? not forced), ‹telarme› (L10), ‹liic› (L10), ‹si› (L14), ‹enG› (L15: Genoa? not forced), ‹new7› (L16), ‹new1› (L20).
 
-## Interlinear glosses of f. 272 r (transcribed 21 Dec 2026, PR #8b)
+## Interlinear glosses of f. 272 r (transcribed 21 Dec 2026, #2991)
 
 Visual inspection of 2x-4x zoomed Gallica IIIF crops (`btv1b9060909s`, view 552; source gallica.bnf.fr / BnF) shows that the interlinear marks recorded as a gap on 2 Dec 2026 are **a contemporary 16th-century decipherment** in the same Italian-French secretarial hand as f. 271 v (`silestura`) and f. 272 v (`destre fait vicaire`). Note the characteristic `gl` spelling (e.g. `glindi` for `l'indi[sposition]`, `napgle` for `Naples`). They are informative only with respect to the already-completed K-C04 test (they were not read before K-C04).
 

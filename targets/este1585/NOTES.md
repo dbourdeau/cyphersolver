@@ -291,7 +291,7 @@ By Claude (AI agent) for Daniel Bourdeau; decisions by Daniel Bourdeau, 2 Dec 20
 - Class unchanged: all seven passages read in part.
 - Page: `docs/este1585.html` updated 2 Dec 2026 for f. 272 r and v (seven passages); claims review by a separate reader owed.
 
-## Further reading (21 Dec 2026, PR #8b)
+## Further reading (21 Dec 2026, #2991)
 
 By KubaFracek, with AI agents (Gemini Helium High orchestrated by Gemini Neon). All images fetched via public BnF Gallica IIIF (`btv1b10033937d` views 260-280 and `btv1b9060909s` views 551-553; source gallica.bnf.fr / BnF, reuse allowed with credit; no image committed). Frozen transcriptions, decryptions and `dudout/` / `kc05-frozen/` archives were **not** modified; `reading_review` entries were left untouched for maintainers to grade.
 

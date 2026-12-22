@@ -1,6 +1,6 @@
 # este1585 - contemporary clear copy on BnF, Cinq Cents de Colbert 338, p. 515 (Gallica btv1b10033937d, view 271, right page)
 
-Transcribed 21 Dec 2026 (PR #8b) from the public BnF Gallica IIIF scan (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10033937d/f271/full/max/0/default.jpg`; source gallica.bnf.fr / BnF, public domain / reuse allowed with credit, no image committed).
+Transcribed 21 Dec 2026 (#2991) from the public BnF Gallica IIIF scan (`https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10033937d/f271/full/max/0/default.jpg`; source gallica.bnf.fr / BnF, public domain / reuse allowed with credit, no image committed).
 
 This contemporary clear French copy gives the **entire letter of pp. 517-518**, including the **postscript** (in French here; in clear Italian on p. 518). Found at the integration check of PR #557 (14 Nov 2026) and compared word by word with `reading-p517.md` and `reading-p518.md` on 21 Dec 2026.
 

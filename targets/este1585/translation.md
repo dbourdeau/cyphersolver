@@ -1,6 +1,6 @@
 # este1585 - English translation (working translation of reading.md)
 
-Read in part: **165/195 = 84.6%** strict (certain words only; certain + probable 92.8%). Updated 21 Dec 2026 (PR #8b): `y = [Espagne]` (attested by Colbert 338 pp. 513 and 515), `A = [fait]` (L1), `venT = [faire]` (L15), `oob = null` (L1, L22). `{…}` = unresolved.
+Read in part: **165/195 = 84.6%** strict (certain words only; certain + probable 92.8%). Updated 21 Dec 2026 (#2991): `y = [Espagne]` (attested by Colbert 338 pp. 513 and 515), `A = [fait]` (L1), `venT = [faire]` (L15), `oob = null` (L1, L22). `{…}` = unresolved.
 
 "… that the King of [Spain] had the pope asked to grant him the title of king, that he {…}; and that His Holiness, so {…} told me, flatly refused; but word is that after the refusal the said King of [Spain] turned to the emperor, where he is pressing hard for the title. When I said to those who spoke of it to me that the emperor would not grant such a title on his own authority without calling his electors, who would first have to consent, I was told that when Cosimo, duke of [Florence], was made grand duke of Tuscany, the emperor alone gave him the title by his full authority, without consulting the electors. I thought I should tell you, so that you may let the King know and he may take the decision he pleases. But I beg you that no one learn from anyone that this advice came from me, for I would be deprived in future of such news, which reaches me through people of the pope's, and I would be in trouble."
 

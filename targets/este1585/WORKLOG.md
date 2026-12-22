@@ -1,6 +1,6 @@
 # este1585 — Worklog
 
-Chronological record of PR #8b further-reading work (21 Dec 2026, KubaFracek with Gemini Helium High orchestrated by Gemini Neon). Earlier work (29 Oct – 2 Dec 2026) is documented in `NOTES.md`, `validation.txt`, `dudout/`, and `kc05-frozen/`.
+Chronological record of #2991 further-reading work (21 Dec 2026, KubaFracek with Gemini Helium High orchestrated by Gemini Neon). Earlier work (29 Oct – 2 Dec 2026) is documented in `NOTES.md`, `validation.txt`, `dudout/`, and `kc05-frozen/`.
 
 - 2026-12-21 — Checked PR/issue collisions for `este1585` (0 open PRs, 0 open issues) and `este` (0 open PRs). Created isolated sparse worktree `este1585-further-reading` from `upstream/main` (`3c1f9e853`).
 - 2026-12-21 — Read all 7 `reading*.md`, `transcription*.txt`, `key*.tsv`, `NOTES.md`, `profile.json`, and `validation.txt`. Confirmed `este1585` is French diplomatic correspondence (Cardinal Luigi d'Este / Rome, 1584–85), not Italian.

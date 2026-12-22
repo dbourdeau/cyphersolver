@@ -1,6 +1,6 @@
 # este1585 - reading of BnF, Cinq Cents de Colbert 338, p. 523 (whole page in cipher)
 
-Read in part (5 Nov 2026; **updated 21 Dec 2026, PR #8b** after zoomed inspection of Gallica `btv1b10033937d/f275`, attestation of `y = [Espagne]` from Colbert 338 p. 513 margin and p. 515 clear copy, `A = [fait]` from `f. 272 v` L07 gloss, `oob = null` across 23/23 places, and visual correction of L4 t4 `M`, L4 t32 `y`, L15 t24 `venT`).
+Read in part (5 Nov 2026; **updated 21 Dec 2026, #2991** after zoomed inspection of Gallica `btv1b10033937d/f275`, attestation of `y = [Espagne]` from Colbert 338 p. 513 margin and p. 515 clear copy, `A = [fait]` from `f. 272 v` L07 gloss, `oob = null` across 23/23 places, and visual correction of L4 t4 `M`, L4 t32 `y`, L15 t24 `venT`).
 
 Counted by script on the word list below: **195 words: 165 certain, 16 probable, 2 restored, 12 unresolved**, so strict read share (certain words only, README bar) = **165/195 = 84.6%** (up from 146/200 = **73.0%**; certain + probable = 181/195 = **92.8%**). Under 95%: **read in part**.
 
