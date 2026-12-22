@@ -15,27 +15,27 @@ simply impossible for me to finish it before the post leaves, everything having 
 that I put it off to the next, and that for the present I tell you in short that ⟦[Görtz]⟧ is not at all of the opinion that ⟦the King of
 Sweden⟧ should ⟦enter into any⟧ ⟦negotiation with the Court of Prussia⟧; but if ⟦the Tsar could⟧ be ⟦disposed to make conditions acceptable for
 Sweden, then the King of Sweden⟧ could be ⟦brought to agree⟧ to them. However, ⟦he said to me⟧, I do not believe that ⟦the Court of Dresden⟧
-has credit enough with ⟦[the Tsar]⟧ to dispose him to it.
+has credit enough with ⟦the Tsar⟧ to dispose him to it.
 
 (at the foot: Manteuffel, 5 Jan.)
 
-**0047L** ⟦[?]⟧ proposed to him that, in case ⟦the King of Sweden will think⟧ of it ⟦seriously⟧, it would be good to have ⟦[the overtures]⟧
-made ⟦to [His Excellency Count Flemming] through the Emperor or France⟧. ⟦He answered me that⟧ it would then be better to do it ⟦through the Court
+**0047L** ⟦[?]⟧ proposed to him that, in case ⟦the King of Sweden will think⟧ of it ⟦seriously⟧, it would be good to have ⟦the overtures⟧
+made ⟦[to] His Excellency Count Flemming through the Emperor or France⟧. ⟦He answered me that⟧ it would then be better to do it ⟦through the Court
 of Vienna⟧, but that he was still waiting for letters from ⟦Vienna⟧ to see how ⟦the last declaration of the King of Sweden had been taken⟧, by
-which he not only gave up ⟦the preliminary declaration⟧ he had insisted on until now, but also ⟦promised⟧ ⟦[?]⟧ to be willing ⟦to send his
-ministers to the [Congress]⟧ [a word struck out] ⟦to negotiate there on a general peace. Görtz believes that if the Congress⟧ is taken up again,
+which he not only gave up ⟦the preliminary declaration⟧ he had insisted on until now, but also ⟦promised⟧ to be willing ⟦to send his
+ministers to the Congress⟧ [a word struck out] ⟦to negotiate there on a general peace. Görtz believes that if the Congress⟧ is taken up again,
 this business could then be ⟦negotiated with⟧ more ⟦success; and⟧ in case ⟦the Congress⟧ is put off still longer, ⟦Görtz⟧ means to send ⟦Count
 Reventlow⟧ to ⟦Vienna⟧ to manage the business there. ⟦Görtz's credit with the King of Sweden is greater⟧ than he makes a show of: ⟦he has the
 power to raise⟧ as much ⟦money on the name of the King of Sweden as⟧ he finds necessary for his service, and he can use it wherever he thinks best.
 
-**0050R** Besides, foreign affairs are entirely in his department. There has been some quarrel between ⟦[Görtz]⟧ and ⟦Sparre⟧, who is at
+**0050R** Besides, foreign affairs are entirely in his department. There has been some quarrel between ⟦Görtz⟧ and ⟦Sparre⟧, who is at
 ⟦Paris⟧; the latter having refused ⟦to depend on the orders of Görtz, Görtz⟧ has sent him his recall a week ago, so that ⟦Sparre⟧ will return
 ⟦to Sweden⟧ unless he changes his mind. ⟦[?]⟧ told ⟦[Görtz]⟧ of the discovery ⟦Baron Manteuffel⟧ had made about the cabal intriguing against
 him. He said he had known it for a long time already, and that ⟦[the King of Sweden]⟧ also knew it fully; that he knew well he had no friend
 ⟦in Sweden⟧, but that all this ⟦put him the better in the mind of the King of Sweden, who⟧ made sport of all the snares laid for him, and who for
 all that did not cease to give him more authority and to lower that of his enemies, mortifying them by it: ⟦the King of Sweden has dismissed⟧
-lately ⟦three [landshövdingar] [governors]⟧, of whom ⟦General Burenschild, governor of Scania⟧ is one, because they would not ⟦obey⟧ ⟦the orders
-of Görtz⟧. For the rest, ⟦[Görtz]⟧ was very glad that his friends were still of the old principles, from which he had thought them quite
+lately ⟦three [landshövdingar]⟧ (provincial governors), of whom ⟦General Burenschild, governor of Scania⟧ is one, because they would not ⟦obey⟧ ⟦the orders
+of Görtz⟧. For the rest, ⟦Görtz⟧ was very glad that his friends were still of the old principles, from which he had thought them quite
 estranged. As to the way in which ⟦we arrange our meetings⟧, I can assure Your Excellency that it is, so to speak, impossible for anyone to get
 the least wind of it. ⟦I see him like Nicodemus, and in a place⟧ which is almost ⟦at the end of The Hague⟧: it is a ⟦house⟧ which ⟦Görtz has
 rented⟧ for a ⟦mistress⟧
@@ -58,7 +58,7 @@ already loaded me. I have just heard that ⟦[Lagnasco]⟧ is to seek service wi
 certainty. It must be certain that he keeps up a large correspondence with ⟦General Schulenburg⟧. I shall send by the next post the reasons
 ⟦Görtz⟧ gave me why he finds it not at all suitable for ⟦the King of Sweden to negotiate on an accommodation with the Court of Prussia, and
 why⟧ he thinks it would be better to attach himself to ⟦that of the Tsar⟧. If I were allowed to suspect, I should think, from the way ⟦[?]⟧
-spoke to me of it, that some foundation has been laid for a good understanding between ⟦[Sweden] [and] [the Tsar]⟧; at least ⟦Görtz⟧ seems to
+spoke to me of it, that some foundation has been laid for a good understanding between ⟦Sweden and the Tsar⟧; at least ⟦Görtz⟧ seems to
 me to have every disposition that can lead to it. I shall not fail to watch it as far as I can, to tell the truth from the feint, and I hope to
 dig something out of it one way or another.
 

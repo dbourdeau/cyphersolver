@@ -12,9 +12,9 @@ The memorandum goes on in `G5b_en.md`. The left column of the same sheet gives t
 1. To watch the conduct of ⟦the Tsar with regard to a separate peace, so that he does not make it without us⟧.
 2. To assure ⟦the Russian ministers⟧, if they are found to incline to ⟦peace⟧, that it is the surest means ⟦for our interests and theirs⟧, and
 that we could then find our account on the side ⟦of the Turks⟧.
-3. To try ⟦to draw from [the Tsar]⟧, by way of conversation, ⟦on what conditions, more or less,⟧ he [struck out: would wish] ⟦to make his
+3. To try ⟦to draw from⟧ (the Tsar), by way of conversation, ⟦on what conditions, more or less,⟧ he [struck out: would wish] ⟦to make his
 peace⟧, in case it ⟦should come to that⟧. To represent to him, on the occasion of the report of ⟦Gersdorff⟧, or of any other whatever, that
-⟦[the King of England]⟧ seeks only to ⟦[?]⟧
+⟦the King of England⟧ seeks only to ⟦[?]⟧
 
 (at the foot: Manteuffel, [5?] Jan.)
 

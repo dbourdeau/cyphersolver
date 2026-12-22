@@ -11,7 +11,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0046R | 1 | auis | plain text of the time (decipherment or clear column) |
 | 0046R | 1 | par | key |
 | 0046R | 1 | la | key |
-| 0046R | 1 | t+sieme | hole |
+| 0046R | 1 | t+sieme | plain text of the time (decipherment or clear column) |
 | 0046R | 2 | main | key |
 | 0046R | 3 | indi+r | key |
 | 0046R | 4 | par | key |
@@ -65,7 +65,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0046R | 19 | dit | key |
 | 0046R | 19 | il | key |
 | 0046R | 20 | <la Cour de Dresde> | key |
-| 0046R | 21 | <le Czaar> | hole |
+| 0046R | 21 | <le Czaar> | plain text of the time (decipherment or clear column) |
 | 0047L | 1 | [?] | hole |
 | 0047L | 2 | <le Roi de Suede> | key |
 | 0047L | 2 | y | key |
@@ -74,8 +74,8 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0047L | 3 | serieuse+nt | key |
 | 0047L | 5 | faire | key |
 | 0047L | 5 | les | key |
-| 0047L | 5 | in+nuations | hole |
-| 0047L | 6 | au | plain text of the time (decipherment or clear column) |
+| 0047L | 5 | in+nuations | plain text of the time (decipherment or clear column) |
+| 0047L | 6 | au | hole |
 | 0047L | 6 | <S.E. le Feldm. Flemming> | plain text of the time (decipherment or clear column) |
 | 0047L | 6 | par | key (one-digit doubt) |
 | 0047L | 6 | le | key |
@@ -194,7 +194,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0050R | 16 | ordres | key |
 | 0050R | 16 | de | key |
 | 0050R | 16 | <Goertz> | key |
-| 0050R | 17 | <Goertz> | hole |
+| 0050R | 17 | <Goertz> | plain text of the time (decipherment or clear column) |
 | 0050R | 18 | nous | key (one-digit doubt) |
 | 0050R | 18 | menageons | key (one-digit doubt) |
 | 0050R | 18 | notre | key (one-digit doubt) |
@@ -262,9 +262,9 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0051R | 7 | du | key |
 | 0051R | 7 | <le Czaar> | key |
 | 0051R | 8 | [?] | hole |
-| 0051R | 9 | <la Suede> | hole |
-| 0051R | 9 | et | hole |
-| 0051R | 9 | <le Czaar> | hole |
+| 0051R | 9 | <la Suede> | plain text of the time (decipherment or clear column) |
+| 0051R | 9 | et | plain text of the time (decipherment or clear column) |
+| 0051R | 9 | <le Czaar> | plain text of the time (decipherment or clear column) |
 | 0051R | 10 | <le B. de Gortz> | key |
 | 0052R | 0 | <Kirchmann> | key |
 | 0052R | 1 | ne | key |
@@ -310,20 +310,20 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0052R | 4 | aiant | hole |
 | 0052R | 4 | pas | key |
 | 0052R | 4 | ete | plain text of the time (freer clear text) |
-| 0052R | 4 | de | plain text of the time (freer clear text) |
+| 0052R | 4 | de | hole |
 | 0052R | 4 | gout | hole |
 | 0052R | 5 | <Goertz> | key |
 | 0052R | 5 | pourroit | plain text of the time (freer clear text) |
-| 0052R | 5 | bien | key (one-digit doubt) |
+| 0052R | 5 | bien | key |
 | 0052R | 5 | se | key |
 | 0052R | 5 | tromper | key |
-| 0052R | 5 | s'il | hole |
+| 0052R | 5 | s'il | plain text of the time (freer clear text) |
 | 0052R | 5 | croit | key |
 | 0052R | 5 | que | key |
 | 0052R | 5 | nous | key |
 | 0052R | 5 | n'auons | key |
 | 0052R | 5 | pas | plain text of the time (freer clear text) |
-| 0052R | 5 | de | plain text of the time (freer clear text) |
+| 0052R | 5 | de | hole |
 | 0052R | 5 | credit | hole |
 | 0063R | 1 | <Goertz> | key |
 | 0063R | 2 | <la Cour de Prusse> | key |
@@ -373,7 +373,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0063R | 5 | exclusion | plain text of the time (freer clear text) |
 | 0063R | 5 | et | key |
 | 0063R | 5 | que | key |
-| 0063R | 5 | s'il | hole |
+| 0063R | 5 | s'il | plain text of the time (freer clear text) |
 | 0063R | 5 | la | key |
 | 0063R | 5 | fait | key |
 | 0063R | 5 | ce | key |
@@ -384,17 +384,17 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0063R | 5 | de | key |
 | 0063R | 5 | duper | plain text of the time (freer clear text) |
 | 0063R | 5 | <la Suede> | key |
-| 0063R | 6 | descentes | key (one-digit doubt) |
+| 0063R | 6 | descentes | hole |
 | 0063R | 6 | se | plain text of the time (freer clear text) |
 | 0063R | 6 | font | key |
 | 0063R | 6 | en | key |
 | 0063R | 6 | <la Scanie> | key |
 | 0063R | 6 | et | key |
-| 0063R | 6 | en | key (one-digit doubt) |
+| 0063R | 6 | en | plain text of the time (freer clear text) |
 | 0063R | 6 | <la Suede> | key |
 | 0063R | 6 | et | key |
-| 0063R | 6 | qu'elles | hole |
-| 0063R | 7 | <les Etats de Suede> | hole |
+| 0063R | 6 | qu'elles | plain text of the time (freer clear text) |
+| 0063R | 7 | <les Etats de Suede> | plain text of the time (freer clear text) |
 | 0063R | 7 | doiuent | plain text of the time (freer clear text) |
 | 0063R | 7 | les | key |
 | 0063R | 7 | traiter | plain text of the time (freer clear text) |
@@ -409,7 +409,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 1 | attaquera | plain text of the time (freer clear text) |
 | 0064L | 2 | battera | key |
 | 0064L | 2 | ceux | key |
-| 0064L | 2 | qu'il | hole |
+| 0064L | 2 | qu'il | plain text of the time (freer clear text) |
 | 0064L | 2 | attaquera | plain text of the time (freer clear text) |
 | 0064L | 3 | attaquer | key |
 | 0064L | 3 | quelcun | key (one-digit doubt) |
@@ -421,15 +421,15 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 4 | de | key |
 | 0064L | 4 | se | key |
 | 0064L | 4 | batre | key |
-| 0064L | 5 | seront | hole |
-| 0064L | 5 | debarquez | hole |
+| 0064L | 5 | seront | plain text of the time (freer clear text) |
+| 0064L | 5 | debarquez | plain text of the time (freer clear text) |
 | 0064L | 5 | de | key |
-| 0064L | 5 | l'autre | key (one-digit doubt) |
+| 0064L | 5 | l'autre | plain text of the time (freer clear text) |
 | 0064L | 5 | cote | plain text of the time (freer clear text) |
 | 0064L | 5 | soient | key |
 | 0064L | 5 | a | key |
 | 0064L | 5 | port | hole |
-| 0064L | 5 | et | plain text of the time (freer clear text) |
+| 0064L | 5 | et | hole |
 | 0064L | 5 | retranchez | hole |
 | 0064L | 5 | auantageusement | plain text of the time (freer clear text) |
 | 0064L | 6 | sur | key |
@@ -439,7 +439,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 6 | la | key |
 | 0064L | 6 | mer | key |
 | 0064L | 6 | sans | key |
-| 0064L | 6 | s'exposer | hole |
+| 0064L | 6 | s'exposer | plain text of the time (freer clear text) |
 | 0064L | 6 | au | key |
 | 0064L | 6 | combat | plain text of the time (freer clear text) |
 | 0064L | 6 | et | key |
@@ -447,7 +447,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 7 | la | key |
 | 0064L | 7 | subsistance | plain text of the time (freer clear text) |
 | 0064L | 7 | des | key |
-| 0064L | 7 | flottes | key (one-digit doubt) |
+| 0064L | 7 | flottes | plain text of the time (freer clear text) |
 | 0064L | 7 | qui | hole |
 | 0064L | 7 | iront | key |
 | 0064L | 7 | le | key |
@@ -514,5 +514,5 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0080R | 11 | uenir | key |
 | 0080R | 11 | la | key |
 | 0080R | 12 | <Mr de Gersdorff a la Haye> | key |
-| 0080R | 13 | <le Roy d'Angleterre> | hole |
+| 0080R | 13 | <le Roy d'Angleterre> | plain text of the time (decipherment or clear column) |
 | 0080R | 14 | [?] | hole |

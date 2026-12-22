@@ -8,8 +8,8 @@ lines are not marked again here (see the French). Names in cipher are given in E
 **0070R** At Berlin, 5 January 1717. P.S.
 
 Your Excellency will see from the letter of Loss and from elsewhere that ⟦[Lagnasco]⟧ is in correspondence with ⟦Schulenburg⟧, and that he is
-thought to be seeking to enter the service of the Venetians. Knowing the lie of the land, I doubt that ⟦[Lagnasco]⟧ has any such intention; I would
-almost wager that he rather has the design (and who knows whether he does not have ⟦[the] commission for it under hand⟧) of ⟦bringing Schulenburg
+thought to be seeking to enter the service of the Venetians. Knowing the lie of the land, I doubt that ⟦Lagnasco⟧ has any such intention; I would
+almost wager that he rather has the design (and who knows whether he does not have ⟦the commission for it under hand⟧) of ⟦bringing Schulenburg
 back into our service⟧,
 
 (at the foot, another hand: Warsaw, 12 Jan.)
@@ -18,9 +18,9 @@ back into our service⟧,
 important enough to communicate to Your Excellency at once, so that you may reflect on it yourself. For if that were to happen, ⟦we should fall
 again⟧, for certain, ⟦into new domestic quarrels⟧, and into
 
-**0071R** new ⟦faults⟧ which might ⟦cost us dear once more⟧; ⟦[square] [battalions]⟧ would certainly come into fashion, and in everything a road
+**0071R** new ⟦faults⟧ which might ⟦cost us dear once more⟧; ⟦[square] [battalions]⟧ would certainly not come into fashion, and in everything a road
 would no doubt be taken quite opposite to the one ⟦Your Excellency⟧ has taken until now. *Was würde daraus werden?* [What would come of it?]
-Meanwhile I have charged ⟦Loss [and] Kirchmann⟧, who writes me the same as the other, to try to find out the truth of the matter, and I am sure
+Meanwhile I have charged ⟦Loss⟧, ⟦Kirchmann⟧, who writes me the same as the other, to try to find out the truth of the matter, and I am sure
 they will neglect nothing. I am very respectfully, wholly Your Excellency's very humble and very obedient servant, CDM. To His Excellency
 Monseigneur the Count of Flemming.
 

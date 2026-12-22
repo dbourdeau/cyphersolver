@@ -65,8 +65,8 @@ def norm(s):
 NAMEKEYS={'le vice chancelier schaphiroff':['schap','schp'],'tolstoy':['tolst'],"le roy d'angleterre":['angl'],"le roi d'angleterre":['angl'],'le czaar':['czaar','czar'],
  'la suede':['suede'],"mr d'ilgen":['ilgen'],'la cour de vienne':['uienne'],'alliance':['alliance'],'breme et verde':['brehm','breme'],'la hollande':['hollande'],
  'le roi de danemarc':['dann','danem'],'paix particuliere':['particuliere'],'le roy de prusse':['prusse'],'le roi de prusse':['prusse'],'le roy':['roy'],
- 'la france':['france'],'negotiation':['nego'],'3':['3'],'paix':['paix'],'s.e. le feldm. flemming':['ue'],'s.e. le feldmarechal c. de flemming':['ue'],
- 'le roy de pologne':['pol'],'le roy de suede':['suede'],'le baron de manteuffel':['manteuffel'],'le b. de manteuffel':['manteuffel'],"la cour d'hannovre":['hannou'],
+ 'la france':['france'],'negotiation':['nego'],'3':['3'],'paix':['paix'],'paix particuliere':['paixpart','particul'],'s.e. le feldm. flemming':['ue'],'s.e. le feldmarechal c. de flemming':['ue'],
+ 'le roy de pologne':['pol'],'le roy':['roy','pol'],'le roy de suede':['suede'],'le baron de manteuffel':['manteuffel'],'le b. de manteuffel':['manteuffel'],"la cour d'hannovre":['hannou'],
  'guerre':['guerre'],'mr de kniphausen':['kniph']}
 def main():
     R={L:letter_runs(L) for L in LETTERS}
@@ -97,14 +97,25 @@ def main():
     for w,f in (('A',N/'GLOSSES_A.tsv'),('H',N/'GLOSSES_H.tsv')):
         for r in csv.DictReader(open(f),delimiter='\t',quoting=csv.QUOTE_NONE):
             t=re.sub(r'~[^~]*~','',r['gloss']); t=re.sub(r'\{([^|}]*)\|[^}]*\}',r'\1',t)
-            G[w].setdefault((r['page'],r['line']),[]).extend(norm(x) for x in re.split(r"[\s'.:,;]+",t) if norm(x))
+            ws_=[norm(x) for x in t.split() if norm(x)]+[norm(x) for x in re.split(r"[\s.:,;]+",t) if norm(x)]+[norm(x) for x in re.split(r"[\s'.:,;]+",t) if norm(x)]   # whole, without the abbreviation dots, and split at the apostrophe
+            G[w].setdefault((r['page'],int(r['line'])),[]).append((ws_,norm(t)))
     RUN={(L,str(r['run'])):r for L,rs in R.items() for r in rs}
-    def gw(w,run): return [x for pl in run['lines'] for x in G[w].get(tuple(pl.split(':')),[])]
+    def glines(w,run):   # the glosses over the run's lines (A numbers lines as the transcription does; H's numbering can be one off, so one line either side)
+        out=[]
+        for pl in run['lines']:
+            pg,ln=pl.split(':')
+            for d in ((0,) if w=='A' else (-1,0,1)): out+=G[w].get((pg,int(ln)+d),[])
+        return out
+    def gw(w,run): return [x for ws_,_ in glines(w,run) for x in ws_]
+    def gcat(w,run): return ''.join(t for _,t in glines(w,run))
     def given(word,run):
         if word.startswith('<'):
             ks=NAMEKEYS.get(word.strip('<>').lower())
-            return bool(ks) and all(any(x.startswith(k) for k in ks for x in gw(w,run)) for w in 'AH')
-        n=norm(word); return bool(n) and all(n in gw(w,run) for w in 'AH')
+            return bool(ks) and all(any(x.startswith(k) for k in ks for x in gw(w,run)) or any(k in gcat(w,run) for k in ks if len(k)>=4) for w in 'AH')
+        n=norm(word)
+        if not n: return False
+        # a whole gloss word, or, for a word of four letters or more, a word split over a line end or written with an apostrophe
+        return all(n in gw(w,run) or (len(n)>=4 and n in gcat(w,run)) for w in 'AH')
     tot={};rows=[]
     for line in out.splitlines():
         if not re.match(r'M\d\t',line): continue

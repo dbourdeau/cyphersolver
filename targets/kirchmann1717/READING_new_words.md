@@ -8,7 +8,7 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M1 | 1 | 0027R | 3,4 | <la Cour de Prusse> | key |
 | M1 | 1 | 0027R | 3,4 | et | hole |
 | M1 | 1 | 0027R | 3,4 | du | key |
-| M1 | 1 | 0027R | 3,4 | <le Czaar> | hole |
+| M1 | 1 | 0027R | 3,4 | <le Czaar> | key |
 | M1 | 2 | 0027R | 7 | <la Cour d'Hannovre> | key (one-digit doubt) |
 | M1 | 3 | 0027R | 14 | <le Roy d'Angleterre> | office, between the lines |
 | M1 | 4 | 0027R | 15 | <le Czaar> | office, between the lines |
@@ -18,7 +18,7 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | pretexte | hole |
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | d'allonger | hole |
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | [?] | hole |
-| M1 | 5 | 0027R | 16,17,18,1,2,3 | le | hole |
+| M1 | 5 | 0027R | 16,17,18,1,2,3 | le | key |
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | seiour | hole |
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | de | key |
 | M1 | 5 | 0027R | 16,17,18,1,2,3 | ses | key |
@@ -31,13 +31,13 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M1 | 7 | 0028L | 17 | <Mr d'Ilgen> | office, between the lines |
 | M1 | 8 | 0029R | 5,6 | <S.E. le Feldmarechal C. de Flemming> | key |
 | M1 | 8 | 0029R | 5,6 | et | key |
-| M1 | 8 | 0029R | 5,6 | loelhoefel | hole |
+| M1 | 8 | 0029R | 5,6 | loelhoefel | key |
 | M1 | 9 | 0029R | 9 | <S.E. le Feldmarechal C. de Flemming> | key |
 | M1 | 10 | 0029R | 9,10 | <S.E. le Feldmarechal C. de Flemming> | key |
 | M1 | 10 | 0029R | 9,10 | uiendra | hole |
 | M1 | 10 | 0029R | 9,10 | icy | key |
 | M1 | 11 | 0029R | 13,14 | iablonski | key (one-digit doubt) |
-| M1 | 12 | 0029R | 15 | <S.E. le Feldm. Flemming> | hole |
+| M1 | 12 | 0029R | 15 | <S.E. le Feldm. Flemming> | office, between the lines |
 | M1 | 13 | 0029R | 17,18 | la | key |
 | M1 | 13 | 0029R | 17,18 | souuerainite | key |
 | M1 | 13 | 0029R | 17,18 | en | key |
@@ -50,17 +50,16 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M1 | 14 | 0029R | 19,1,2,3,4,5 | depens | slip seen on the image |
 | M1 | 14 | 0029R | 19,1,2,3,4,5 | des | key |
 | M1 | 14 | 0029R | 19,1,2,3,4,5 | pauures | hole |
-| M1 | 14 | 0029R | 19,1,2,3,4,5 | dissidents | hole |
+| M1 | 14 | 0029R | 19,1,2,3,4,5 | dissidents | key |
 | M1 | 14 | 0029R | 19,1,2,3,4,5 | lequel | key |
-| M1 | 14 | 0029R | 19,1,2,3,4,5 | eueque | hole |
+| M1 | 14 | 0029R | 19,1,2,3,4,5 | eueque | key |
 | M1 | 15 | 0030L | 6 | chapau | hole |
 | M1 | 15 | 0030L | 6 | rouge | hole |
 | M1 | 16 | 0030L | 7 | <le Prince Royal> | key |
-| M1 | 17 | 0030L | 7,8 | uoiager | hole |
+| M1 | 17 | 0030L | 7,8 | uoiager | key |
 | M1 | 18 | 0030L | 8,9,10 | reuenir | hole |
 | M1 | 18 | 0030L | 8,9,10 | catholique | hole |
 | M1 | 18 | 0030L | 8,9,10 | romain | key |
-| M1 | 19 | 0030L | 11,12 | <l'Administrateur> | hole |
 | M1 | 19 | 0030L | 11,12 | la | hole |
 | M1 | 19 | 0030L | 11,12 | souuerainete | hole |
 | M1 | 20 | 0030L | 13 | <Mr d'Ilgen> | key |
@@ -93,8 +92,8 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M1 | 36 | 0035R | 4 | <Mr de Kniphausen> | key |
 | M2 | 1 | 0070R | 4,5 | lagnasc | hole |
 | M2 | 2 | 0070R | 5,6 | schulenburg | office, between the lines |
-| M2 | 3 | 0070R | 9 | lagn | hole |
-| M2 | 4 | 0070R | 12,13,14 | n'en | hole |
+| M2 | 3 | 0070R | 9 | lagn | office, between the lines |
+| M2 | 4 | 0070R | 12,13,14 | n'en | office, between the lines |
 | M2 | 4 | 0070R | 12,13,14 | a | key |
 | M2 | 4 | 0070R | 12,13,14 | pas | office, between the lines |
 | M2 | 4 | 0070R | 12,13,14 | sous | office, between the lines |
@@ -136,11 +135,11 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M3 | 2 | 0073R | 3,4 | imperialiste | office, between the lines |
 | M3 | 3 | 0073R | 7 | <la Cour de Vienne> | office, between the lines |
 | M4 | 1 | 0075R | 4 | <Mr de Loos> | key |
-| M4 | 2 | 0075R | 4 | <le Vice Chancelier Schaphiroff> | hole |
+| M4 | 2 | 0075R | 4 | <le Vice Chancelier Schaphiroff> | key |
 | M4 | 3 | 0075R | 6 | <Mr de Loos> | key |
 | M4 | 4 | 0075R | 6 | <le Vice Chancelier Schaphiroff> | key |
 | M4 | 5 | 0075R | 8 | <Mr de Loos> | key |
-| M4 | 6 | 0075R | 9 | <le Vice Chancelier Schaphiroff> | hole |
+| M4 | 6 | 0075R | 9 | <le Vice Chancelier Schaphiroff> | key |
 | M4 | 7 | 0075R | 12 | <le Vice Chancelier Schaphiroff> | hole |
 | M4 | 8 | 0075R | 12 | <Mr de Loos> | key |
 | M4 | 9 | 0075R | 16,17 | qui | office, between the lines |
@@ -148,36 +147,35 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 9 | 0075R | 16,17 | ferme | key |
 | M4 | 9 | 0075R | 16,17 | auec | office, between the lines |
 | M4 | 9 | 0075R | 16,17 | luy | office, between the lines |
-| M4 | 10 | 0075R | 18 | <le Vice Chancelier Schaphiroff> | hole |
+| M4 | 10 | 0075R | 18 | <le Vice Chancelier Schaphiroff> | key |
 | M4 | 11 | 0075R | 19 | <Mr de Loos> | key |
-| M4 | 12 | 0075R | 20 | <Tolstoy> | hole |
+| M4 | 12 | 0075R | 20 | <Tolstoy> | office, between the lines |
 | M4 | 13 | 0075R | 20 | <le Roi d'Angleterre> | key |
-| M4 | 14 | 0075R | 21 | <le Roy d'Angleterre> | hole |
+| M4 | 14 | 0075R | 21 | <le Roy d'Angleterre> | office, between the lines |
 | M4 | 15 | 0075R | 26,27 | ne | key |
 | M4 | 15 | 0075R | 26,27 | charie | key (one-digit doubt) |
 | M4 | 15 | 0075R | 26,27 | pas | office, between the lines |
 | M4 | 15 | 0075R | 26,27 | droit | key |
-| M4 | 16 | 0075R | 27,1 | [?] | hole |
-| M4 | 16 | 0075R | 27,1 | <le Czaar> | hole |
+| M4 | 16 | 0075R | 27,1 | <le Czaar> | office, between the lines |
 | M4 | 16 | 0075R | 27,1 | prenne | key |
-| M4 | 16 | 0075R | 27,1 | aussi | hole |
-| M4 | 16 | 0075R | 27,1 | ses | hole |
-| M4 | 16 | 0075R | 27,1 | mesures | key (one-digit doubt) |
+| M4 | 16 | 0075R | 27,1 | aussi | office, between the lines |
+| M4 | 16 | 0075R | 27,1 | ses | office, between the lines |
+| M4 | 16 | 0075R | 27,1 | mesures | key |
 | M4 | 17 | 0076L | 18 | <le Vice Chancelier Schaphiroff> | office, between the lines |
-| M4 | 17 | 0076L | 18 | m'a | hole |
-| M4 | 17 | 0076L | 18 | dit | office, between the lines |
+| M4 | 17 | 0076L | 18 | m'a | office, between the lines |
+| M4 | 17 | 0076L | 18 | dit | key |
 | M4 | 18 | 0076L | 25 | <le B. de Manteuffel> | key |
 | M4 | 19 | 0076L | 26,27 | l'aprobation | hole |
 | M4 | 19 | 0076L | 26,27 | de | key |
 | M4 | 19 | 0076L | 26,27 | <S.E. le Feldmarechal C. de Flemming> | key |
 | M4 | 19 | 0076L | 26,27 | et | key |
-| M4 | 19 | 0076L | 26,27 | de | office, between the lines |
-| M4 | 19 | 0076L | 26,27 | <le Baron de Manteuffel> | office, between the lines |
+| M4 | 19 | 0076L | 26,27 | de | key |
+| M4 | 19 | 0076L | 26,27 | <le Baron de Manteuffel> | key |
 | M4 | 20 | 0076L | 28 | tirer | office, between the lines |
 | M4 | 20 | 0076L | 28 | a | key |
 | M4 | 21 | 0076L | 29 | <Mr de Loos> | key |
 | M4 | 22 | 0076L | 30 | <le Vice Chancelier Schaphiroff> | office, between the lines |
-| M4 | 23 | 0076R | 18 | lagnasc | hole |
+| M4 | 23 | 0076R | 18 | lagnasc | office, between the lines |
 | M4 | 24 | 0076R | 20,21 | schulenburg | office, between the lines |
 | M4 | 25 | 0077R | 9,10,11,12 | pacifier | office, between the lines |
 | M4 | 25 | 0077R | 9,10,11,12 | les | office, between the lines |
@@ -190,17 +188,17 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 27 | 0077R | 14,15 | a | key |
 | M4 | 27 | 0077R | 14,15 | <la Cour de Vienne> | office, between the lines |
 | M4 | 28 | 0077R | 16 | <Alliance> | office, between the lines |
-| M4 | 29 | 0077R | 17,18,19,20,21 | s'attacher | hole |
+| M4 | 29 | 0077R | 17,18,19,20,21 | s'attacher | office, between the lines |
 | M4 | 29 | 0077R | 17,18,19,20,21 | fortement | office, between the lines |
 | M4 | 29 | 0077R | 17,18,19,20,21 | a | key |
 | M4 | 29 | 0077R | 17,18,19,20,21 | <la France> | key |
 | M4 | 29 | 0077R | 17,18,19,20,21 | et | key |
-| M4 | 29 | 0077R | 17,18,19,20,21 | d'entrer | hole |
-| M4 | 29 | 0077R | 17,18,19,20,21 | dans | office, between the lines |
-| M4 | 29 | 0077R | 17,18,19,20,21 | ses | office, between the lines |
+| M4 | 29 | 0077R | 17,18,19,20,21 | d'entrer | office, between the lines |
+| M4 | 29 | 0077R | 17,18,19,20,21 | dans | key |
+| M4 | 29 | 0077R | 17,18,19,20,21 | ses | key |
 | M4 | 29 | 0077R | 17,18,19,20,21 | uues | office, between the lines |
 | M4 | 30 | 0077R | 29 | <Paix> | key |
-| M4 | 31 | 0077R | 30,31 | luy | key (one-digit doubt) |
+| M4 | 31 | 0077R | 30,31 | luy | key |
 | M4 | 31 | 0077R | 30,31 | procurer | hole |
 | M4 | 32 | 0077R | 32 | auec | office, between the lines |
 | M4 | 32 | 0077R | 32 | <le Roi d'Angleterre> | key |
@@ -219,26 +217,26 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 36 | 0078L | 10,11,12 | nord | office, between the lines |
 | M4 | 37 | 0078L | 13 | <le Roi de Danemarc> | office, between the lines |
 | M4 | 38 | 0078L | 14 | <le Roy d'Angleterre> | office, between the lines |
-| M4 | 39 | 0078L | 15,16,17,18,19 | en | office, between the lines |
-| M4 | 39 | 0078L | 15,16,17,18,19 | arbitres | key (one-digit doubt) |
+| M4 | 39 | 0078L | 15,16,17,18,19 | en | key |
+| M4 | 39 | 0078L | 15,16,17,18,19 | arbitres | office, between the lines |
 | M4 | 39 | 0078L | 15,16,17,18,19 | aux | office, between the lines |
 | M4 | 39 | 0078L | 15,16,17,18,19 | <3> | key |
 | M4 | 39 | 0078L | 15,16,17,18,19 | autres | office, between the lines |
-| M4 | 39 | 0078L | 15,16,17,18,19 | alliez | hole |
+| M4 | 39 | 0078L | 15,16,17,18,19 | alliez | key |
 | M4 | 39 | 0078L | 15,16,17,18,19 | du | key |
 | M4 | 39 | 0078L | 15,16,17,18,19 | nord | key |
-| M4 | 40 | 0078L | 23 | <le Czaar> | office, between the lines |
-| M4 | 40 | 0078L | 23 | <le Roy> | hole |
+| M4 | 40 | 0078L | 23 | <le Czaar> | key |
+| M4 | 40 | 0078L | 23 | <le Roy> | office, between the lines |
 | M4 | 40 | 0078L | 23 | et | office, between the lines |
-| M4 | 40 | 0078L | 23 | <le Roi de Prusse> | key (one-digit doubt) |
+| M4 | 40 | 0078L | 23 | <le Roi de Prusse> | key |
 | M4 | 41 | 0078L | 25,26 | <le Roi d'Angleterre> | key |
 | M4 | 41 | 0078L | 25,26 | et | key |
 | M4 | 41 | 0078L | 25,26 | <le Roi de Danemarc> | office, between the lines |
 | M4 | 41 | 0078L | 25,26 | feront | key (one-digit doubt) |
-| M4 | 42 | 0078L | 26,27 | <Paix particuliere> | hole |
+| M4 | 42 | 0078L | 26,27 | <Paix particuliere> | office, between the lines |
 | M4 | 42 | 0078L | 26,27 | auec | key |
-| M4 | 42 | 0078L | 26,27 | <la Suede> | office, between the lines |
-| M4 | 43 | 0078L | 27,28 | abandonneront | hole |
+| M4 | 42 | 0078L | 26,27 | <la Suede> | key |
+| M4 | 43 | 0078L | 27,28 | abandonneront | office, between the lines |
 | M4 | 44 | 0078L | 32 | plan | office, between the lines |
 | M4 | 45 | 0078L | 33,1 | obliger | office, between the lines |
 | M4 | 45 | 0078L | 33,1 | <la Suede> | office, between the lines |
@@ -247,7 +245,7 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 45 | 0078L | 33,1 | de | key |
 | M4 | 46 | 0078R | 2,3 | <Paix> | office, between the lines |
 | M4 | 46 | 0078R | 2,3 | aux | key |
-| M4 | 46 | 0078R | 2,3 | conditions | hole |
+| M4 | 46 | 0078R | 2,3 | conditions | office, between the lines |
 | M4 | 47 | 0078R | 4,5,6,7,8 | se | office, between the lines |
 | M4 | 47 | 0078R | 4,5,6,7,8 | declarant | office, between the lines |
 | M4 | 47 | 0078R | 4,5,6,7,8 | ouuertement | key (one-digit doubt) |
@@ -256,14 +254,14 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 47 | 0078R | 4,5,6,7,8 | <le Roi de Prusse> | key (one-digit doubt) |
 | M4 | 47 | 0078R | 4,5,6,7,8 | et | office, between the lines |
 | M4 | 47 | 0078R | 4,5,6,7,8 | <le Roy de Pologne> | office, between the lines |
-| M4 | 48 | 0078R | 8,9,10,11,12 | fournissant | key (one-digit doubt) |
+| M4 | 48 | 0078R | 8,9,10,11,12 | fournissant | office, between the lines |
 | M4 | 48 | 0078R | 8,9,10,11,12 | de | key |
-| M4 | 48 | 0078R | 8,9,10,11,12 | l'argent | hole |
-| M4 | 48 | 0078R | 8,9,10,11,12 | au | office, between the lines |
-| M4 | 48 | 0078R | 8,9,10,11,12 | <le Roy de Suede> | office, between the lines |
+| M4 | 48 | 0078R | 8,9,10,11,12 | l'argent | office, between the lines |
+| M4 | 48 | 0078R | 8,9,10,11,12 | au | key |
+| M4 | 48 | 0078R | 8,9,10,11,12 | <le Roy de Suede> | key |
 | M4 | 48 | 0078R | 8,9,10,11,12 | et | key |
-| M4 | 48 | 0078R | 8,9,10,11,12 | des | office, between the lines |
-| M4 | 48 | 0078R | 8,9,10,11,12 | troupes | office, between the lines |
+| M4 | 48 | 0078R | 8,9,10,11,12 | des | key |
+| M4 | 48 | 0078R | 8,9,10,11,12 | troupes | key |
 | M4 | 48 | 0078R | 8,9,10,11,12 | au | key |
 | M4 | 48 | 0078R | 8,9,10,11,12 | <le Roi de Suede> | key |
 | M4 | 49 | 0078R | 15 | detacher | key |
@@ -281,7 +279,7 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 52 | 0078R | 21 | et | key |
 | M4 | 52 | 0078R | 21 | <le Roy> | key |
 | M4 | 53 | 0078R | 22,23,24,25 | abandonnez | hole |
-| M4 | 53 | 0078R | 22,23,24,25 | de | key (one-digit doubt) |
+| M4 | 53 | 0078R | 22,23,24,25 | de | office, between the lines |
 | M4 | 53 | 0078R | 22,23,24,25 | tous | office, between the lines |
 | M4 | 53 | 0078R | 22,23,24,25 | leurs | hole |
 | M4 | 53 | 0078R | 22,23,24,25 | alliez | key (one-digit doubt) |
@@ -305,10 +303,10 @@ Written by `scripts/new_count.py`. Readings by an AI agent (Claude Opus 5.5); no
 | M4 | 55 | 0078R | 31,32,1,2,3 | ensemble | office, between the lines |
 | M4 | 56 | 0079L | 4,5,6 | se | key |
 | M4 | 56 | 0079L | 4,5,6 | rendre | office, between the lines |
-| M4 | 56 | 0079L | 4,5,6 | maitre | hole |
+| M4 | 56 | 0079L | 4,5,6 | maitre | office, between the lines |
 | M4 | 56 | 0079L | 4,5,6 | de | office, between the lines |
 | M4 | 56 | 0079L | 4,5,6 | la | office, between the lines |
-| M4 | 56 | 0079L | 4,5,6 | <Negotiation> | office, between the lines |
+| M4 | 56 | 0079L | 4,5,6 | <Negotiation> | key |
 | M4 | 56 | 0079L | 4,5,6 | de | key |
 | M4 | 56 | 0079L | 4,5,6 | <Paix> | key |
 | M4 | 57 | 0079L | 7,8,9 | entendu | office, between the lines |

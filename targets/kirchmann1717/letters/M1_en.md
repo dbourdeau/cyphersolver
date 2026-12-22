@@ -23,29 +23,29 @@ search will not have been less warned of the reason for it, and that it is there
 will have taken care to countermand the coffer. I did ask that the order given to the commandant be revoked, the other measures taken
 
 **0027R** being more than enough; but I do not know what has been done about it, nor whether there was still time. I have not written to Count
-Nostitz that ⟦the Courts of Prussia [and] of [the Tsar]⟧ would exert themselves for us with regard to our claims, because I feared that if we
+Nostitz that ⟦the Courts of Prussia [and] of the Tsar⟧ would exert themselves for us with regard to our claims, because I feared that if we
 assured ⟦the Court of Hanover⟧ of it too positively, it would suspect us still more than it already has of being too closely engaged with them.
 I contented myself with telling him, as Your Excellency will have seen from my previous letters, that we had entered into nothing positive on
 that with these two princes, since we would rather reach our goal by way of ⟦the King of England⟧ than by any other; but that I was persuaded
-that at worst ⟦the Tsar⟧ would not fail us, were it only to take from it ⟦a [new] [pretext] [to lengthen] [?] [the] [stay] of his [troops] in
+that at worst ⟦the Tsar⟧ would not fail us, were it only to take from it ⟦a [new] [pretext] [to lengthen] [?] the [stay] of his [troops] in
 [Germany]⟧.
 
 **0028L** I thought this turn the most natural and the most suited to the present state of affairs between ⟦the King of England and the Tsar⟧.
 I shall not fail to obey the King's order by going to His Majesty. Your Excellency will have seen from my previous letters that on the order you
 did me the honour to give me I was in fact preparing to set out. Your Excellency is right to say that there is no longer much to do here. I will
 add, with your permission, that there will not be much more to do in future, except to prevent the two courts from falling out; for if
-⟦Ilgen⟧ is let alone, he will not fail to set them at odds, and he needs that in order to play
+⟦Ilgen⟧ is let alone, he will not fail to set them at odds, and he needs that in order to make
 
-**0029R** a trick on most of the courts of Europe, and to be able to boast that there is none which is not on bad terms (thanks to his skill)
-with the King his master. The bad use he made of the affair that arose between ⟦Your Excellency and [Löllhöffel]⟧, which I mentioned in two of
+**0029R** the round of most of the courts of Europe, and to be able to boast that there is none which is not on bad terms (thanks to his skill)
+with the King his master. The bad use he made of the affair that arose between ⟦Your Excellency and Löllhöffel⟧, which I mentioned in two of
 my last letters, is a proof of what I advance in this respect. Add to that that he rails everywhere against ⟦Your Excellency⟧, saying that ⟦Your
 Excellency [will come] here⟧, and that it will only be to make new intrigues; and Your Excellency will grant me that he is always the same, that is
-to say incorrigible. He said these last days to ⟦Jablonski⟧, who repeated it in confidence to someone who reported it to me, that ⟦[Your
-Excellency]⟧ always had great designs in mind; that you now had that of ⟦sovereignty in Poland⟧; that it was for this reason that you were so
-careful of ⟦the bishop of [Cujavia] [at the] expense of the [poor] [dissidents], which [bishop]⟧
+to say incorrigible. He said these last days to ⟦Jablonski⟧, who repeated it in confidence to someone who reported it to me, that ⟦Your
+Excellency⟧ always had great designs in mind; that you now had that of ⟦sovereignty in Poland⟧; that it was for this reason that you were so
+careful of ⟦the bishop of [Cujavia] [at the] expense of the [poor] dissidents, which bishop⟧
 
-**0030L** would catch on this occasion the ⟦[cardinal's] [hat]⟧; and that ⟦the Prince Royal⟧ was obliged for the same reason ⟦[to travel]⟧ so
-long, in order ⟦[to come back] [Catholic], Roman⟧, when the project of ⟦[the Administrator] [the] [sovereignty]⟧ was ripe, although he, ⟦Ilgen⟧,
+**0030L** would catch on this occasion the ⟦[cardinal's] [hat]⟧; and that ⟦the Prince Royal⟧ was obliged for the same reason ⟦to travel⟧ so
+long, in order ⟦[to come back] [Catholic], Roman⟧, when the project of ⟦[the] [sovereignty]⟧ was ripe, although he, ⟦Ilgen⟧,
 was himself persuaded that nothing would ever come of it, etc. I have communicated to Baron Ilgen what Your Excellency writes to me about
 Mr Löllhöffel, and the letter you wrote him. It is indeed so well reasoned that, in my
 
@@ -72,7 +72,7 @@ Hattenbach came here, that he would have some commission. I wrote of it
 
 **0033L** at once to Mr ⟦Watzdorff⟧, so that he might inquire through our correspondent at ⟦Cassel⟧, and I begged ⟦our friends⟧ to tell me the
 truth of it, assuring them that ⟦we would join in⟧ if there were anything solid to be done. But so far ⟦Watzdorff⟧ has discovered nothing,
-and ⟦our friends⟧ (Your Excellency knows that I mean ⟦the rear-guard and his kin⟧) have sworn to me solemnly that there was absolutely nothing in
+and ⟦our friends⟧ (Your Excellency knows that I mean ⟦the one behind and his kin⟧) have sworn to me solemnly that there was absolutely nothing in
 it, and that Hattenbach had been here only for his private affairs. Your Excellency will perhaps say that what ⟦Maier⟧ said is nevertheless
 positive. I grant it. But when I consider
 
@@ -103,6 +103,6 @@ from Lissa towards Warsaw. Mr Jablonski has just sent me the enclosed letter for
 Excellency wrote him lately, and he draws a very bad omen from it for his brethren the dissidents. I am, with a fund of sincere respect, wholly
 Your Excellency's very humble and obedient servant, C. de Manteuffel. To His Excellency Monseigneur the Count of Flemming.
 
-Notes. "Le derriere et sa parentee" (the rear-guard and his kin) is the key's reading; whom Manteuffel means is not known to us. "Cesire" is the
+Notes. "Le derriere et sa parentee" ("the one behind and his kin") is the key's reading; whom Manteuffel means is not known to us. "Cesire" is the
 key's reading of a cover name; the office wrote "cesire" above it. Steenpflicht, Schaller, Sternhoek, Maier, Hattenbach and Cornberg are given as
 spelt; we have not identified them further.

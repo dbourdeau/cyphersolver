@@ -13,7 +13,7 @@ I have duly received, Sir, your letter of the 26th with its postscript, as well 
 you in short, on both, that I ⟦do not doubt that our patron approves everything you have done⟧, and that I await with impatience the details you
 promise to send me. I believe, as you do, that there is ⟦some secret negotiation between the King of Sweden and the Tsar⟧, although we were
 assured of the contrary ⟦at Havelberg; Loss and Ost[ermann?]⟧. I am even assured that ⟦a [new] project has been sent to Sweden lately, the first,
-it is said, not [having] been to the [taste]⟧ [of the King of Sweden]. I am persuaded that you will omit nothing to clear this up. ⟦Görtz could
+it is said, not [having] been to the [taste]⟧. I am persuaded that you will omit nothing to clear this up. ⟦Görtz could
 well be mistaken [if he] believes that we have no [credit]⟧
 
 (at the foot: Manteuffel, 5 Jan.)
