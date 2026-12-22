@@ -29,7 +29,7 @@ L = [
   '0044R 0045L 0107R 0108L', 'Two covering letters.')]
 
 # notes of the chancery at the foot of a page, not part of the text (page, line numbers in the settled file)
-FOOT = {'0109R': ('28', '29'), '0044R': ('15', '16'), '0107R': ('17', '18'), '0060L': ('34',)}
+FOOT = {'0109R': ('28', '29'), '0044R': ('15', '16'), '0107R': ('17', '18'), '0060L': ('34',), '0094L': ('0',)}   # 0094L 'Ille': the catchword at the foot, filed as line 0 (independent check 5, 22 Dec 2026)
 # N1: runs that follow the one before without clear text between; one place in the clear text holds both
 JOIN = {('0060R', '24'), ('0061R', '5'), ('0062R', '11')}
 
@@ -52,10 +52,10 @@ def page(pg, R):
     head, foot = [], []
     for r in rows(H / 'transcriptions' / ('n1_clear' if pg in L[0][2] else 'papers_clear') / 'settled' / f'{pg}.tsv'):
         t = r['text'].replace('# NB. #', '#')
-        if r['line'] == '0' and '#' not in t: head.append(t); continue
         if r['line'] in FOOT.get(pg, ()):
             if '#' not in t: foot.append(t)   # a catchword in cipher is left out
             continue
+        if r['line'] == '0' and '#' not in t: head.append(t); continue
         for w in re.sub(r'#(?=[^\s#])', '# ', t).split():
             if w == '#':
                 if not prev:

@@ -5,7 +5,7 @@
   "documents": [
     {
       "id": "G1",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0046R-0047L, 0050R-0051R",
       "date": "26 Dec 1716",
       "year": 1716,
@@ -42,7 +42,7 @@
     },
     {
       "id": "G2",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0052R",
       "date": "5 Jan 1717",
       "year": 1717,
@@ -116,7 +116,7 @@
     },
     {
       "id": "G4",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0063R-0064L",
       "date": "Jan 1717",
       "year": 1717,
@@ -153,7 +153,7 @@
     },
     {
       "id": "G5",
-      "read": "read in part",
+      "read": "not read",
       "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0080R (right column)",
       "date": "Jan 1717 (inferred)",
       "year": 1717,
@@ -448,6 +448,138 @@
         "image_quality": "poor",
         "notes": "Cipher: two transcriptions, disputes settled by blind readers under time-stamped rules; length.file names the first page. Clear text of the page read twice, once blind, collated and settled on the image (transcriptions/papers_clear/)."
       }
+    },
+    {
+      "id": "M1",
+      "read": "read in part",
+      "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0026R-0036L",
+      "date": "2 Jan 1717",
+      "year": 1717,
+      "country": "Saxony",
+      "route": "Manteuffel, Berlin -> Flemming",
+      "language": "French",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Saxon office, between the lines: none in full; the office glossed some names between the lines; seen on the frames 21-22 Dec 2026.",
+        "partial": true
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "reading/new_runs.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "archiv.sachsen.de digital copy",
+        "corrections": "unknown",
+        "image_quality": "poor",
+        "notes": "Two transcriptions (reader A, not blind; reader H, blind), time-stamped; differences settled under RULE_C55.md by a third look or kept as {a|b} (transcriptions/new_2026-12-22/)."
+      }
+    },
+    {
+      "id": "M2",
+      "read": "read in part",
+      "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0070R-0071R",
+      "date": "5 Jan 1717",
+      "year": 1717,
+      "country": "Saxony",
+      "route": "Manteuffel, Berlin -> Flemming",
+      "language": "French",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Saxon office, between the lines: the office's decipherment between the lines, over every cipher run; seen on the frames 21-22 Dec 2026.",
+        "partial": false
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "reading/new_runs.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "archiv.sachsen.de digital copy",
+        "corrections": "unknown",
+        "image_quality": "poor",
+        "notes": "Two transcriptions (reader A, not blind; reader H, blind), time-stamped; differences settled under RULE_C55.md by a third look or kept as {a|b} (transcriptions/new_2026-12-22/)."
+      }
+    },
+    {
+      "id": "M3",
+      "read": "read in part",
+      "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0072R-0074L",
+      "date": "5 Jan 1717",
+      "year": 1717,
+      "country": "Saxony",
+      "route": "Manteuffel, Berlin -> Flemming",
+      "language": "French",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Saxon office, between the lines: names glossed between the lines; seen on the frames 21-22 Dec 2026.",
+        "partial": true
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "reading/new_runs.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "archiv.sachsen.de digital copy",
+        "corrections": "unknown",
+        "image_quality": "poor",
+        "notes": "Two transcriptions (reader A, not blind; reader H, blind), time-stamped; differences settled under RULE_C55.md by a third look or kept as {a|b} (transcriptions/new_2026-12-22/)."
+      }
+    },
+    {
+      "id": "M4",
+      "read": "read in part",
+      "shelfmark": "Sächsisches Staatsarchiv, Hauptstaatsarchiv Dresden, 10026 Geheimes Kabinett, Loc. 00695/05, frames 0075R-0079L",
+      "date": "27 Dec 1716",
+      "year": 1716,
+      "country": "Saxony",
+      "route": "Loss, The Hague -> Manteuffel, Berlin (copy)",
+      "language": "French",
+      "pages": "unknown",
+      "cleartext_in_document": "mostly clear",
+      "plaintext": {
+        "location": [
+          "interlinear"
+        ],
+        "source": "Saxon office, between the lines: the office's decipherment between the lines, over every cipher run; seen on the frames 21-22 Dec 2026.",
+        "partial": false
+      },
+      "length": {
+        "tokens": "unknown",
+        "distinct": "unknown",
+        "unit": "code groups",
+        "measured": false,
+        "file": "reading/new_runs.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "archiv.sachsen.de digital copy",
+        "corrections": "unknown",
+        "image_quality": "poor",
+        "notes": "Two transcriptions (reader A, not blind; reader H, blind), time-stamped; differences settled under RULE_C55.md by a third look or kept as {a|b} (transcriptions/new_2026-12-22/)."
+      }
     }
   ],
   "system": {
@@ -682,8 +814,8 @@
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read": 0.975,
-    "fraction_read_source": "reading/COUNT_papers.txt (scripts/papers_count.py, 21 Dec 2026), nine papers: 1,656 of 1,699 cipher words (0.975); N1 481/509, the other eight 1,175/1,190. In layers: by the key alone, from the groups as transcribed, 1,486 (0.875); with 79 one-digit slips looked at on the image, 29 words of the chancery's decipherment or the clear column and 8 of interlinear glosses 1,602 (0.943); with 54 words of the freer clear texts 0054R-0055R and 0066R-0067R 1,656. Without those last, G2b, P41 and L68 are read in part. G1, G2, G4 and G5 are checked against plain texts of the time (alignment estimates) and are not included.",
+    "fraction_read": 0.95,
+    "fraction_read_source": "reading/COUNT_papers.txt and reading/COUNT_new.txt (scripts/papers_count.py, scripts/new_count.py, 22 Dec 2026): thirteen papers, 1,919 of 2,019 cipher words (0.950). The nine papers of 21 Dec 2026: 1,656 of 1,699 (0.975); N1 481/509, the other eight 1,175/1,190; in layers 1,487 by the key alone (0.875), 1,602 with 79 one-digit slips looked at on the image and 36 words of the chancery's decipherment, clear column or glosses (0.943), 1,656 with 54 words of the freer clear texts. The four letters of 22 Dec 2026 (M1-M4): 263 of 320 (0.822); 146 by the key alone, 3 by slips, 114 by the office's words between the lines. G1, G2, G4 and G5 are decoded, not read, and not counted.",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -955,7 +1087,7 @@
         "translation": "letters/L8_L67_en.md",
         "state": "read",
         "language": "fr",
-        "summary": "Manteuffel's audience with Frederick William I on 'the great affair': the King fears that a sovereign king of Poland, less his friend than the present one, would drive him or his successor out of Berlin; Manteuffel that an enlarged Prussia would cut Poland off from the Baltic. 'Two neighbours get on together like thieves at a fair', and the third is the dupe; the King laughs and promises lasting friendship.",
+        "summary": "Manteuffel's audience with Frederick William I on 'the great affair': the King fears that a sovereign king of Poland, less his friend than the present one, would drive him or his successor out of Berlin; Manteuffel that an enlarged Prussia would cut Poland off from the Baltic. 'often two neighbours get on together like thieves at a fair', and the third is the dupe; the King laughs and promises lasting friendship.",
         "cipher_words": 254,
         "holes": 2,
         "read_share": 0.992,
@@ -1072,6 +1204,102 @@
         "holes": 7,
         "read_share": 0.956,
         "note": "152 of 159 cipher words read: 108 by the key alone, 10 by the one-digit slip rule after an image look, 34 only by a plain text of the time (0 ᵈ, 34 ᵐ, 0 ᵍ); 7 holes; holes: retablir, a, me, uint, tout (0069L), deguise, et (0069R). This text leans most on the plain text of the time: 34 words, marked ᵐ, come from 0066R-0067R, because many numbers from 200 to 225 show no stroke; without them 118 of 159 (0.742): read in part. Read from the key first; the words it does not give come from the plain text of the time, marked ᵈ, ᵐ or ᵍ. Clear text read twice, once blind, and settled on the image (transcriptions/papers_clear/). Ledger: READING_papers_words.md; count: reading/COUNT_papers.txt. No person has checked it."
+      },
+      {
+        "doc": "M1",
+        "label": "Manteuffel to Flemming, Berlin, 2 Jan 1717 (0026R-0036L)",
+        "transcription": [
+          "transcriptions/new_2026-12-22/settled/0026R.tsv",
+          "transcriptions/new_2026-12-22/settled/0027L.tsv",
+          "transcriptions/new_2026-12-22/settled/0027R.tsv",
+          "transcriptions/new_2026-12-22/settled/0028L.tsv",
+          "transcriptions/new_2026-12-22/settled/0029R.tsv",
+          "transcriptions/new_2026-12-22/settled/0030L.tsv",
+          "transcriptions/new_2026-12-22/settled/0030R.tsv",
+          "transcriptions/new_2026-12-22/settled/0031L.tsv",
+          "transcriptions/new_2026-12-22/settled/0032R.tsv",
+          "transcriptions/new_2026-12-22/settled/0033L.tsv",
+          "transcriptions/new_2026-12-22/settled/0033R.tsv",
+          "transcriptions/new_2026-12-22/settled/0034L.tsv",
+          "transcriptions/new_2026-12-22/settled/0035R.tsv",
+          "transcriptions/new_2026-12-22/settled/0036L.tsv"
+        ],
+        "decryption": [
+          "decode/new/M1.txt"
+        ],
+        "reading": "READING_new_words.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "Hunt for Steenpflicht's coffer; Manteuffel kept from Nostitz that the courts of Prussia and of the Tsar would act for Saxony; Ilgen tells Jablonski that Flemming aims at sovereignty in Poland, spares the bishop of Cujavia at the dissidents' expense, and keeps the Prince Royal travelling until he comes back Catholic; Luderitz, Hattenbach's offer to Prussia of a separate peace and Stettin.",
+        "cipher_words": 87,
+        "holes": 26,
+        "read_share": 0.701,
+        "note": "61 of 87 cipher words read: 55 by the key alone, 3 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 26 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+      },
+      {
+        "doc": "M2",
+        "label": "Manteuffel to Flemming, Berlin, 5 Jan 1717, P.S. (0070R-0071R)",
+        "transcription": [
+          "transcriptions/new_2026-12-22/settled/0070R.tsv",
+          "transcriptions/new_2026-12-22/settled/0071L.tsv",
+          "transcriptions/new_2026-12-22/settled/0071R.tsv"
+        ],
+        "decryption": [
+          "decode/new/M2.txt"
+        ],
+        "reading": "READING_new_words.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "Lagnasco corresponds with Schulenburg; Manteuffel suspects a secret commission to bring Schulenburg back into Saxon service, since Flemming wishes to give up his offices; Loss and Kirchmann are to find out.",
+        "cipher_words": 41,
+        "holes": 6,
+        "read_share": 0.854,
+        "note": "35 of 41 cipher words read: 11 by the key alone, 0 by the one-digit slip rule after an image look, 24 only by the office's words between the lines; 6 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+      },
+      {
+        "doc": "M3",
+        "label": "Manteuffel to Flemming, Berlin, 5 Jan 1717, second letter (0072R-0074L)",
+        "transcription": [
+          "transcriptions/new_2026-12-22/settled/0072R.tsv",
+          "transcriptions/new_2026-12-22/settled/0073L.tsv",
+          "transcriptions/new_2026-12-22/settled/0073R.tsv",
+          "transcriptions/new_2026-12-22/settled/0074L.tsv"
+        ],
+        "decryption": [
+          "decode/new/M3.txt"
+        ],
+        "reading": "READING_new_words.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "Covering letter for Loss's letter, its copy, the memoir of Havelberg and two letters of Nostitz; Ilgen has turned 'Imperialist' all at once.",
+        "cipher_words": 3,
+        "holes": 0,
+        "read_share": 1.0,
+        "note": "3 of 3 cipher words read: 0 by the key alone, 0 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 0 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
+      },
+      {
+        "doc": "M4",
+        "label": "Loss to Manteuffel, The Hague, 27 Dec 1716, copy (0075R-0079L)",
+        "transcription": [
+          "transcriptions/new_2026-12-22/settled/0075R.tsv",
+          "transcriptions/new_2026-12-22/settled/0076L.tsv",
+          "transcriptions/new_2026-12-22/settled/0076R.tsv",
+          "transcriptions/new_2026-12-22/settled/0077R.tsv",
+          "transcriptions/new_2026-12-22/settled/0078L.tsv",
+          "transcriptions/new_2026-12-22/settled/0078R.tsv",
+          "transcriptions/new_2026-12-22/settled/0079L.tsv"
+        ],
+        "decryption": [
+          "decode/new/M4.txt"
+        ],
+        "reading": "READING_new_words.md",
+        "state": "read in part",
+        "language": "fr",
+        "summary": "Loss on his talk with Shafirov: the triple alliance of France, England and Holland will plan the peace of the North and press the Tsar, Poland and Prussia; England, its credit at Vienna lost, will follow France; the remedy is that the Tsar, the King of Poland and the King of Prussia agree and become masters of the negotiation.",
+        "cipher_words": 189,
+        "holes": 25,
+        "read_share": 0.868,
+        "note": "164 of 189 cipher words read: 80 by the key alone, 0 by the one-digit slip rule after an image look, 84 only by the office's words between the lines; 25 holes. No full French text or English translation of the letter yet; English summary here and in NOTES.md. scripts/new_count.py."
       }
     ],
     "gaps": [
@@ -1091,9 +1319,9 @@
         "detail": "The clerk's faults or signs the film does not decide, where the clear text of the time has no word or another wording; listed one by one in NOTES.md, Remaining gaps. L110 has no plain text of the time. A colour image of the original would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
       },
       {
-        "item": "0026R-0036L and 0070R-0079L: papers in this key whose cipher runs are crossed out by continuous lines (0027R-0032R transcribed once, blind; 0070R-0079L tested on a few lines, 21 Dec 2026)",
+        "item": "M1-M4 (0026R-0036L, 0070R-0079L): 57 holes of 320 cipher words",
         "blocker": "illegible",
-        "detail": "The cancellation line hides each number's own stroke, which decides letter against name in this key; a colour image of the original or a look at it in Dresden would be needed. The office's decipherment stands between the lines: in full on 0070R-0079L, some names on the others."
+        "detail": "Most sit on a number whose stroke (letter or name) or digit the two readers saw differently: the long lines ruled through every run hide the number's own stroke on the bitonal film. A colour image of the original, or a look at it in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026. M1 has no decipherment of the time. The rest are the clerk's faults where the office wrote another word or none."
       },
       {
         "item": "0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher with interlinear glosses of the time",
@@ -1109,6 +1337,11 @@
         "item": "G3-G5: 23 of 62 doubtful groups open after a blind settlement",
         "blocker": "illegible",
         "detail": "Under the long cancellation lines, blots, or a heavy line across 0051R run 9. The clear texts of the time cover these passages; the frozen ground-truth tests are not re-scored."
+      },
+      {
+        "item": "G1, G2, G4 and G5: decoded, not read",
+        "blocker": "workable",
+        "detail": "Not an outside blocker. A second clear-text reading, a reviewed settlement of the numbers and word readings are owed; not done in this round (22 Dec 2026). G2 and G4 are the first halves of letters read here (G2b-P41, L68)."
       }
     ],
     "notes": "Split from flemming1716 at review (round 31): another key. The key table is our transcription, included since 11 Dec 2026 with DECODE's agreement (keys/). The time-stamped language and ground-truth tests are the contributor's own scores (README.md, verify.py); no statistical validation of the repository kind (_validate.py) has been run."

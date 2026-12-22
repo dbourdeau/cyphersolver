@@ -117,8 +117,10 @@ advantages⟧; for," he said, "there might be found in the course of time ⟦a K
 **0092R**
 
 ⟦the present one⟧, and who then, being ⟦sovereign, as he would be⟧ by the said project, ⟦would drive me myself or my successor of that time out of Berlin and out
-of all my states⟧." (I: unhappily ⟦the King of Poland⟧, as I believe, has made the same reflection; for ⟦if the King of Prussia obtained all that Denmark⁶ has asked
-of us⟧,) "not only ⟦would you be⟧
+of all my states⟧."
+
+I: "Unhappily ⟦the King of Poland⟧, as I believe, has made the same reflection; for ⟦if the King of Prussia obtained all that Denmark⁶ has asked
+of us⟧, not only ⟦would you be⟧
 
 **0094L**
 
@@ -131,7 +133,7 @@ fancy took them."
 He: "I understand you; you believe that I ⟦could cut off your trade⟧; but that could not be done, since ⟦you would then carry it on by the
 channel of the Russian ports⟧. Believe me," he said, "⟦one neighbour always holds the other in check⟧."
 
-I: "That is true, but often ⟦2 neighbours get on together like thieves at a fair⟧,
+I: "That is true, but often ⟦two neighbours get on together like thieves at a fair⟧,
 
 **0095L**
 
@@ -187,7 +189,7 @@ To His Excellency my lord the Count of Flemming.
 ³ The cipher has "auoit a"; the decipherment of the time supplies the verb: "avoit dit au prince dolgor:".
 ⁴ The cipher has "elle mauroit ete communique en y de rendre": the words "en y" make no sense to us; the same letters stand over the line in the gloss of the time.
 ⁵ The cipher has "un le Roy"; the decipherment of the time (0102R), "un Roy de Pologne".
-⁶ The cipher has the code 262, Denmark; the decipherment of the time (0103L) has "Ilgen" (code 202), which the sense wants. The words from "I: unhappily" to "asked of us" are Manteuffel's aside to Flemming.
+⁶ The cipher has the code 262, Denmark; the decipherment of the time (0103L) has "Ilgen" (code 202), which the sense wants. The French gives the whole passage, from "Ego, malheureusement" to "auroit pris", to Manteuffel as one speech.
 ⁷ The decipherment of the time (0103L) puts these lines in the third person, as Manteuffel's reflection ("il seroit plus puissant ... ses successeurs, moins de nos amis peutêtre que S.M. Pruss: d'apresent, nous auroient fait crever"). In the cipher Manteuffel addresses the King.
 ⁸ The recognition of the Prussian royal title (our note).
 ⁹ "But of this and other things more by word of mouth."

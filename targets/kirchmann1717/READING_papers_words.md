@@ -280,7 +280,7 @@ Every cipher word of papers N1, G5b, L8, L67, G2b, P41, L68, L110 and C5, run by
 | 0085L | 4 | -t eueque auoit a <le Pr. Dolgorucki en Pologne> que loelhoe- |
 | 0085R | 1 | -fel auoit |
 | 0085R | 2 | plaider pour les dissidents |
-| 0085R | 3 | <le Roi de Prusse>ᵈ luy aiant ote |
+| 0085R | 3 | <le Roy de Prusse> luy aiant ote |
 | 0085R | 4 | la plus grande partie de son ancienneᵍ pensionᵈ |
 | 0085R | 5 | subsister sans les aumones |
 | 0085R | 6 | loelh |

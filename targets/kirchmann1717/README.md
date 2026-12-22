@@ -22,7 +22,7 @@ language tests; the whole letter is in `letters/N1.md`, in English in `letters/N
 
 Eight more papers of the volume in the same key are given whole, clear text and cipher, in French and English, in
 `letters/` (21 December 2026). For most of them the office kept a decipherment or a clear text, and their readings lean
-on it. Of the 1,699 cipher words of all nine papers the key alone gives 1,486 (0.875); with the clerk's one-digit slips and the
+on it. Of the 1,699 cipher words of all nine papers the key alone gives 1,487 (0.875); with the clerk's one-digit slips and the
 office's close texts (decipherment, clear column, glosses) 1,602 (0.943) are read; with its freer clear texts 1,656 (0.975).
 43 stay holes. The last step matters for three papers, G2b, P41 and L68: without the freer texts they are read in part. Each class is
 marked in the text. See NOTES.md, section of 21 December 2026.
@@ -112,7 +112,7 @@ The papers in `letters/`:
   envoy Löllhöffel of 26 December: the King of Poland promises the Confederates a Diet with the free veto, and Flemming
   is called the greatest scourge of the dissidents. Then Manteuffel's audience with Frederick William I on "the great
   affair". The King fears that a sovereign king of Poland, less a friend than the present one, would one day drive him or
-  his successor out of Berlin. Manteuffel fears that Prussia, enlarged, would cut Poland off from the Baltic. "Two
+  his successor out of Berlin. Manteuffel fears that Prussia, enlarged, would cut Poland off from the Baltic. "Often two
   neighbours get on together like thieves at a fair," he says, "and then the third is the dupe of it"; the King laughs.
 - **5 Jan 1717, Manteuffel to Kirchmann, the rest (G2b and P41).** Sweden should declare to the Tsar that it wishes to be
   reconciled with Saxony too; Saxony hopes to be master of the negotiation at Brunswick if Görtz helps; the court of

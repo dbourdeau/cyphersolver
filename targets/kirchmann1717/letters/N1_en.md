@@ -72,11 +72,11 @@ accommodation of the King of Sweden with the Tsar and the King (of Poland)⟧. A
 ⟦the Congress for a general peace does not take place, and⟧ in that case I repeat to you that we shall be very glad to be able ⟦to
 get out of the war with [?] and the Tsar⟧, and that this should be done even under ⟦the direction of the [first]⟧. But
 it must be understood here, and I must tell you, that if ⟦the Court of Dresden⟧ will not have ⟦more moderate views [on]
-the article of the title and the pension for Stanislaus⟧ than it has
+the article of the title and the pension for Stanislaus⟧ than it
 
 **0062L (folio 44v)**
 
-⟦shown these three years⟧, there will be nothing to be done ⟦with the King of Sweden; this prince⟧ wanting at least ⟦to keep
+⟦showed three years ago⟧, there will be nothing to be done ⟦with the King of Sweden; this prince⟧ wanting at least ⟦to keep
 the title of king for [Stanislas] and to fix him a pension⟧, so that he should not ⟦remain⟧ always ⟦on his hands⟧." I
 answered him that I nevertheless knew very well that ⟦the King (of Poland)⟧ would never ⟦give him the title of king, and⟧
 that one could not reasonably claim that ⟦this prince should⟧ also ⟦fix him a pension out of his own⟧. "It will however be
@@ -95,7 +95,7 @@ an answer ⟦towards his return⟧, which would be ⟦in three weeks⟧; and as,
 does not doubt that ⟦the Congress will be renewed [?] [?], that the Court of Dresden⟧ will also be willing to work to
 facilitate it, and that one would then have to ⟦concert [the] means to⟧ become ⟦master of the negotiation. Mr de Loss has
 gone back to Amsterdam⟧, and as ⟦Görtz had [left]⟧, I thought it better to stay here a while longer so as not ⟦to give
-rise to suspicion and to⟧ accustom people to ⟦my presence⟧, which must be all the less suspect at the ⟦return of [?]⟧. I
+rise to suspicion and in order to⟧ accustom people to ⟦my presence⟧, which must be all the less suspect at the ⟦return of [?]⟧. I
 intend nevertheless to go back to ⟦Amsterdam⟧ as soon as ⟦Baron Görtz⟧ arrives at ⟦The Hague⟧, and ⟦Stambke⟧ is then to
 follow me there to tell me what ⟦Baron Görtz of Sweden⟧ thinks most fit to bring matters to a good end. ⟦The Hague, 3
 January⟧.

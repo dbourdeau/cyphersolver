@@ -1,6 +1,6 @@
 # kirchmann1717: Kirchmann and Manteuffel, The Hague and Berlin, Dec 1716 - Jan 1717, in Flemming's key with Kirchmann (DECODE R5075)
 
-Status: read in part (21 Dec 2026). **1,656 of 1,699 cipher words (0.975)** in nine papers. In layers: **by the key alone 1,486 (0.875)**; with the clerk's one-digit slips, seen on the image, and the office's close texts of the time (decipherment, clear column, glosses) 1,602 (0.943); with its freer clear texts 1,656. N1: 481 of 509 (0.945), read in part. The other eight papers: 1,175 of 1,190 (0.987); of these G2b, P41 and L68 are read with the office's freer text and without it read in part. Each class is marked in the ledger (`READING_papers_words.md`) and in the letters (`letters/`, French and English). All earlier figures are superseded, among them 1,603 of 1,694 and N1 436 of 505 (earlier on 21 Dec 2026). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
+Status: read in part (22 Dec 2026). **1,919 of 2,019 cipher words (0.950)** in thirteen papers: the nine of 21 Dec 2026, 1,656 of 1,699 (0.975), and four letters of 0026R-0036L and 0070R-0079L read on 22 Dec 2026, 263 of 320 (0.822). In layers, all thirteen: **by the key alone 1,633 (0.809)**; with the clerk's one-digit slips, seen on the image, and the office's close texts of the time (decipherment, clear column, glosses, words between the lines) 1,865 (0.924); with its freer clear texts 1,919. The nine papers alone: key 1,487 (0.875), 1,602 (0.943), 1,656. G1, G2, G4 and G5 are decoded, not read. N1: 481 of 509 (0.945), read in part. The other eight papers: 1,175 of 1,190 (0.987); of these G2b, P41 and L68 are read with the office's freer text and without it read in part. Each class is marked in the ledger (`READING_papers_words.md`) and in the letters (`letters/`, French and English). All earlier figures are superseded, among them 1,603 of 1,694 and N1 436 of 505 (earlier on 21 Dec 2026). Split off `targets/flemming1716` at review (round 31, 9 Dec 2026): these letters are in another
 key, so they take their own folder (one key, one target). Work by Andrew Beling (ajbeling), with AI agents, PR #1618;
 `README.md` here is his account, unchanged. The cipher items of "131" in
 HStA Dresden 10026 Geheimes Kabinett Loc. 00695/05, listed as an unread gap in `flemming1716`, are in the key
@@ -60,7 +60,7 @@ count uses, `transcriptions/<page>_p.tsv` or the latest earlier one):
 | Item | Frames | Groups | Plain text of the time | Cipher words read | By the key alone |
 |---|---|---|---|---|---|
 | G5b end of the *Pro memoria* for Loss, points 3-5 | 0081L-R, right column | 322 | the clear left column of the same sheet | 62 of 62 (1.000) | 50 (0.806) |
-| L8 Manteuffel to Flemming, Berlin, 8 Jan 1717, no. 5, first part | 0083R-0087L | 1,866 | the chancery's decipherment, 0099R, 0100L-R, 0101L | 327 of 328 (0.997) | 294 (0.896) |
+| L8 Manteuffel to Flemming, Berlin, 8 Jan 1717, no. 5, first part | 0083R-0087L | 1,866 | the chancery's decipherment, 0099R, 0100L-R, 0101L | 327 of 328 (0.997) | 295 (0.899) |
 | L67 the same letter, second part (audience with the King of Prussia) | 0088R-0097L | 1,433 | the same decipherment, 0102R, 0103L; a few glosses | 252 of 254 (0.992) | 228 (0.898) |
 | G2b rest of G2 | 0053L | 381 | 0054R (as G2) | 74 of 75 (0.987) | 64 (0.853) |
 | P41 end of the same letter | 0056R, 0058L | 979 | 0055L-R (as G2) | 210 of 212 (0.991) | 191 (0.901) |
@@ -454,14 +454,14 @@ used are the archive's, downloaded on 5 Dec 2026; nothing new was fetched.
 |---|---|---|---|---|---|---|
 | N1 | 509 | 458 (0.900) | 481 (0.945): 20, 0, 3 | 481 (0.945): 0 | 28 | read in part |
 | G5b | 62 | 50 (0.806) | 62 (1.000): 6, 6, 0 | 62 (1.000): 0 | 0 | read |
-| L8 | 328 | 294 (0.896) | 327 (0.997): 18, 14, 1 | 327 (0.997): 0 | 1 | read |
+| L8 | 328 | 295 (0.899) | 327 (0.997): 18, 13, 1 | 327 (0.997): 0 | 1 | read |
 | L67 | 254 | 228 (0.898) | 252 (0.992): 12, 9, 3 | 252 (0.992): 0 | 2 | read |
 | G2b | 75 | 64 (0.853) | 66 (0.880): 2, 0, 0 | 74 (0.987): 8 | 1 | read with the office's text; without it read in part |
 | P41 | 212 | 191 (0.901) | 198 (0.934): 7, 0, 0 | 210 (0.991): 12 | 2 | read with the office's text; without it read in part |
 | L68 | 159 | 108 (0.679) | 118 (0.742): 10, 0, 0 | 152 (0.956): 34 | 7 | read with the office's text; without it read in part |
 | L110 | 82 | 76 (0.927) | 80 (0.976): 4, 0, 0 | 80 (0.976): 0 | 2 | read |
 | C5 | 18 | 17 (0.944) | 18 (1.000): 0, 0, 1 | 18 (1.000): 0 | 0 | read (short-text floor) |
-| All | 1,699 | 1,486 (0.875) | 1,602 (0.943): 79, 29, 8 | 1,656 (0.975): 54 | 43 |  |
+| All | 1,699 | 1,487 (0.875) | 1,602 (0.943): 79, 28, 8 | 1,656 (0.975): 54 | 43 |  |
 
 The counts are in layers. *Close texts*: the chancery's decipherment, the clear column, the glosses. *Freer texts*: 0054R-0055R and
 0066R-0067R, which word things more freely (below, "What the plain texts are"). **G2b, P41 and L68 are read with the office's freer text; without it
@@ -505,7 +505,7 @@ plain text beside it does, with nothing supplied". A word the key does not give 
 where that text has the word between the same neighbours; `reading/PLAINTEXT_FILLS.tsv` lists each word with page and line, and
 `scripts/papers_count.py` stops if it does not stand there.
 
-- ᵈ (29 words): the decipherment 0099R-0103L, or the clear column beside the cipher (0081L-R).
+- ᵈ (28 words; 29 before the change at 0085R of 22 Dec 2026): the decipherment 0099R-0103L, or the clear column beside the cipher (0081L-R).
 - ᵐ (54 words): 0054R-0055R and 0066R-0067R. On 18 Dec 2026 we called these Manteuffel's own minutes. The hand, the place
   among the enclosures (0044R says that copies were sent) and corrections that confuse neighbouring codes (0066L, 0066R)
   make the chancery's decipherment more likely; not proved. The wording is freer than a decipherment letter by letter, as
@@ -560,6 +560,76 @@ Stamps of the third reading (`transcriptions/third/freeze/`, FreeTSA, 21 Dec 202
 
 **Rebuild:** `python3 scripts/papers_count.py`, then `python3 scripts/papers_letters.py`. The translations are by an AI agent.
 
+## Four more letters in this key: 0026R-0036L and 0070R-0079L (22 Dec 2026)
+
+Work by Claude Opus 5.5 (continuing a job of Claude Opus 5.6 that a model safeguard stopped), with one Claude Opus 5.6 helper (H, blind); no person has checked it.
+The independent check of 21 Dec 2026 found that these pages had been called blocked although most digits are legible. They are now transcribed twice, settled,
+decoded with the frozen key and counted. Nothing new was fetched.
+
+| Letter | Frames | What it is | Cipher words | Key alone | + slips seen and the office's words | Holes |
+|---|---|---|---|---|---|---|
+| M1 | 0026R-0036L | Manteuffel to Flemming, Berlin, 2 Jan 1717 (signed; "à S. E. Mgr. le C. de Flemming") | 87 | 55 (0.632) | 61 (0.701): 3, 3 | 26 |
+| M2 | 0070R-0071R | Manteuffel to Flemming, Berlin, 5 Jan 1717, P.S. (docket in another hand: "Varsau d 12 Jan") | 41 | 11 (0.268) | 35 (0.854): 0, 24 | 6 |
+| M3 | 0072R-0074L | Manteuffel to Flemming, Berlin, 5 Jan 1717, a second letter of that day | 3 | 0 | 3 (1.000): 0, 3 | 0 |
+| M4 | 0075R-0079L | Loss to Manteuffel, The Hague, 27 Dec 1716, copy sent on by Manteuffel (M3 encloses it; docket "Manteuffel 12/13 Jan") | 189 | 80 (0.423) | 164 (0.868): 0, 84 | 25 |
+| All four | | | 320 | 146 (0.456) | 263 (0.822): 3, 114 | 57 |
+
+**What they say** (our reading; the cipher words are marked in `READING_new_words.md`):
+- **M1, 2 Jan 1717.** The hunt for Steenpflicht's coffer: the commandant of Frankfurt has searched every carriage, so the coffer will have been held back.
+  Manteuffel did not tell Nostitz that "les Cours de Prusse et du Czaar" would act for Saxony's claims, for fear of the Court of Hanover; at worst the Tsar
+  would not fail them, "ne fut ce que pour en prendre un nouveau pretexte d'allonger le sejour de ses troupes en allemagne". Ilgen sets the courts at odds:
+  he misused "l'affaire arrivée entre V.E. et Loelhoefel", rails against Flemming, and told Jablonski that Flemming always had great designs, now "la
+  souverainité en Pologne"; that this is why he spares "l'évêque de Cujavie aux dépens des pauvres dissidents", who would catch the cardinal's hat by it, and
+  why the Prince Royal must travel so long, to come back Roman Catholic when the project is ripe. Then a copy of a letter of "Sternhoek" from Breslau,
+  a "micmac" between the Tsar and the King of Sweden, Luderitz of Cassel, Hattenbach's offer to Prussia of a separate peace and Stettin (told by "Maier"),
+  Watzdorff's inquiries at Cassel, Nostitz and Kniphausen, Milkau's march on Warsaw, a letter of Jablonski for Flemming.
+- **M2, P.S. of 5 Jan 1717.** Lagnasco is in correspondence with Schulenburg, said to seek service with Venice; Manteuffel bets that he rather has "sous main la
+  commission" to bring Schulenburg back into Saxon service, since he knows that Flemming wishes to give up his offices; that would bring new quarrels and faults
+  that could again cost them dear, "bataillons quarrez" and all. He has charged Loss and Kirchmann to find out.
+- **M3, 5 Jan 1717.** Covering letter for Loss's letter (M4), Loss's copy, the memoir of Havelberg and two letters of Nostitz. In cipher only: Ilgen, who has
+  become "Imperialiste" all at once, and the Court of Vienna.
+- **M4, Loss, The Hague, 27 Dec 1716.** Loss's talk with the Russian vice-chancellor Shafirov; Tolstoy's report from the King of England; the Tsar's troops in
+  Mecklenburg; the triple alliance of France, England and Holland and its plan for the peace of the North; England, having lost its credit at Vienna, will
+  attach itself to France; the three powers would make the Tsar, the King of Poland and the King of Prussia accept their terms, or detach Prussia. Remedy: that
+  the Tsar, the King of Poland and the King of Prussia agree among themselves and become masters of the negotiation. P.S.: Lagnasco and Schulenburg again.
+  In cipher Loss is 126, Mr de Loos; the office glosses him "je", "moi".
+- **The office's decipherment.** On M2 and M4 the office wrote its decipherment between the lines over every run; it gives the text already, and our key
+  reading agrees with it wherever the key decides. On M1 and M3 it glossed only some names.
+
+**How.** Reader A (the stopped lead agent; it knew the key and saw the office's words, so not blind) and reader H (a helper who saw only the frames and a brief)
+transcribed every line; the rule (`RULE_NEW.md`), H's file and A's file were time-stamped in that order (FreeTSA 21 Dec 2026, 23:20:34, 23:42:00, 23:48:47 GMT).
+They agree on 1,363 of 1,586 numbers. The lead then settled the differences on the frames, knowing the key; nobody reviewed those verdicts, it left 32 differences
+unlooked, and in a sample of five of its calls of a stroke under the long ruled lines we could confirm at most one. So its verdicts are not used
+(`lead_verdicts_not_used/`). Under `RULE_C55.md`, written and stamped before any of these pages was decoded, a place stands where A and H agree; elsewhere it takes
+our own look on the enlarged frame (`calls.tsv`, 35 places) or else both readers' options, `{a|b}`, which the key does not read. Stamps: 22 Dec 2026 00:14:31 GMT,
+and 00:18:37 after a build fault that wrote two small numbers twice on 0071L was mended (note in `RULE_C55.md`). The decode, the readings and the count came after.
+- The runs are cut per letter; a run going over a page break stays one run, because the cancel rule works across it (0070R-0071L: *nop* + struck 218 = *not(re)*).
+- Three one-digit slips were looked at on the ink (`reading/CHECKS_new.tsv`): 92 for 62 in *depens* (0030L) and 91 for 90 in *amis* twice (0033L).
+- A word counts as the office's when its letters stand as a whole word in the office's words over that run in both readers' gloss files (A's and H's; H read
+  them only after its numbers were stamped); a name when its key word does.
+- Limits: the readings were made by us with the office's words in view; a word counts as the key's only when the key gives its letters. 0078R lines 31-32 were
+  read by H after its stamp (`H/0078R_add.tsv`). The image crops of the looks are not included (licensed images).
+- If every number from 200 to 225 that the readers could not decide were struck (the rule the earlier key test used), the key alone would give 216 of the
+  320 words (0.675); that is not counted.
+
+**Rebuild:** `python3 scripts/new_count.py`.
+
+## Fixes after the independent check of 21 Dec 2026 (check 5)
+
+`../kirchmann_check5_2026-12-21/DEFECTS.md` (outside the package) listed nine points; all are settled as follows (22 Dec 2026, Claude Opus 5.5).
+1. The pages 0026R-0036L and 0070R-0079L were not blocked: read and counted above. Only the strokes under the long lines stay for a better image.
+2. G1, G2, G4 and G5 stay "decoded, not read": their clear text has one blind reading (made 21 Dec 2026, not stamped) and their cipher a settlement by the
+   stopped lead that nobody has reviewed. Finishing them is our work, not an outside blocker; it is not done in this round (Remaining gaps).
+3. 0085R run 3 group 1 is struck 241, *le Roy de Prusse* (the middle digit is a 4 like the 4 of 394 beside it; we knew the checker's call, so the look is not blind).
+   L8 by the key alone 294 -> 295; all papers 1,486 -> 1,487; words of the decipherment 29 -> 28. `reading/NUMBERS_papers.tsv`, `READING_CHANGES_papers.tsv`.
+4. and 7. N1_en.md: "than it showed three years ago"; "and in order to accustom people".
+5. L8_L67_en.md: Manteuffel's speech is given whole, from "Unhappily" to "took them"; note 6 no longer calls part of it an aside. "Ille" on 0094L is the
+   catchword at the foot (the script now prints it there).
+6. "often two neighbours get on together like thieves at a fair" in README, profile, PR text and translation.
+8. The PR text names its sources for the background and says plainly how the numbers work.
+9. 0084L line 15 (40 or 46): left as filed; not looked at again.
+10. profile.json: G1, G2, G4 and G5 are "not read" under documents (the schema has no "decoded, not read" there) and "decoded, not read" under outcome.texts.
+
 ## Escalation
 
 - [x] siblings: the volume's other items in this key are listed under Remaining gaps; `flemming1716` holds the 1716
@@ -568,6 +638,7 @@ Stamps of the third reading (`transcriptions/third/freeze/`, FreeTSA, 21 Dec 202
 - [x] known-keys: DECODE R5075 identified and applied; its images 29253-29254 are a second system of the same record (letter-pair syllabary and nomenclator), which no counted page uses; tested against 0104R on 20 Dec 2026 (night): not its key.
 - [x] clear-pages and retry (21 Dec 2026): the chancery's decipherment of the letter of 8 Jan 1717 found in the same volume (0099R-0103L); the clear text of the eight papers read twice and settled; 0069L-R read anew.
 - [x] retry (21 Dec 2026): every cipher number of the nine papers read a third time, blind; nine left-out numbers found; the key tested on 0040R-0042L, 0070R-0071R, 0073R and 0075R-0079L.
+- [x] retry (22 Dec 2026): 0026R-0036L and 0070R-0079L transcribed twice (one reader blind), settled under a stamped rule, decoded and counted (M1-M4); 0085R run 3 group 1 corrected after the independent check.
 - [ ] print: no edition or modern reading found by the contributor; not searched further here.
 - [ ] key-rebuild: not needed; the period key is applied unchanged.
 - [x] retry (N1, 18 Dec 2026): 14 groups settled and 24 one-digit groups looked at on crops; the doubtful groups of G3-G5 not.
@@ -609,11 +680,13 @@ and the clear text of the time, where there is one, has no word there or another
 
 **Other pages:**
 
-- 0026R-0036L: copies whose cipher runs are crossed out by continuous lines (0027R-0032R transcribed once, blind; not decoded) - blocker:
-  illegible: the line hides each number's own stroke, which decides letter against name in this key: colour image. The glosses of the time
-  give some names.
-- 0070R-0071R, 0073R and 0075R-0079L are in this key (tested 21 Dec 2026) and deciphered by the office between the lines. They are not transcribed or counted here - blocker: illegible: the
-  office's long lines hide the numbers' own strokes, as in 0026R-0036L. The words themselves can be read from the office's hand.
+- **The four letters of 0026R-0036L and 0070R-0079L (M1-M4): 57 holes of 320 cipher words** (22 Dec 2026). Most sit on a number whose stroke (struck or
+  not: letter or name) or digit the two readers saw differently and the film does not decide, because the long lines ruled through every run hide the
+  number's own stroke - blocker: illegible on the bitonal film: a colour image, or the original in Dresden. The rest are the clerk's faults where the office
+  wrote another word or none; M1 (Manteuffel, 2 Jan 1717) has no decipherment of the time, only some names glossed, so its 26 holes rest on the key alone.
+- **G1, G2, G4 and G5 are decoded, not read.** Not an outside blocker: their clear text has one blind reading (21 Dec 2026, not stamped) and the stopped
+  lead's settlement of their numbers was not reviewed. A second clear-text reading, a settlement under `RULE_C55.md` and word readings are owed. G2 and G4 are
+  the first halves of the letters read as G2b-P41 and L68, with the same plain texts of the time.
 - 0040R-0042L: Nostitz to Manteuffel, Hanover, 27 Nov 1716, a copy in another cipher (codes up to 918), with the office's decipherment between the lines - blocker: no-key-material. 0043R is in clear but for one number.
 - 0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher (codes to about 970), with glosses of the time that
   give its reading - blocker: no-key-material: tested on 20 Dec 2026 against both systems of DECODE R5075: not this key.
@@ -656,6 +729,7 @@ and the clear text of the time, where there is one, has no word there or another
 
 ## Files
 
+- `transcriptions/new_2026-12-22/` (M1-M4: readers A and H, rules, looks, settled files, stamps; the stopped lead's verdicts kept as `lead_verdicts_not_used/`), `reading/new_readings.tsv`, `reading/new_runs.tsv`, `reading/CHECKS_new.tsv`, `reading/COUNT_new.txt`, `decode/new/`, `READING_new_words.md`, `scripts/new_count.py`.
 - `README.md` (the contributor's account); `letters/` (the nine papers whole, French and `_en.md` English);
   `READING_papers_words.md` (every cipher word with its class); `transcriptions/third/` (the third blind reading). `READING_0059R.md`, `READING_0059R-0062R.md` (N1, 9 Dec 2026, with elisions).
 - Superseded on 21 Dec 2026 and kept as the record of the earlier counts: `N1_LETTER.md`, `N1_LETTER_en.md`,
