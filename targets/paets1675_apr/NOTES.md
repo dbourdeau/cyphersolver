@@ -177,7 +177,7 @@ Figures as written, the letters they give, and the reading. The last column mark
 ## Escalation
 - [x] siblings: all eight `paets*` targets; their key and code values are used here. None glosses 221 or 341.
 - [x] siblings, other copies: the archive's machine-read text of 1.01.02, through the Open Archieven search, has a rare phrase of this letter on scan 0201 only. The Fagel folder, inv. 385, has no letter of this date among the entries read or catalogued.
-- [x] clear-pages: the machine text of scans 0177-0225 of inv. 11673 was searched for runs of figures. Apart from this letter only 0208 has any, one line of eight numbers in a letter of Mortaigne, not in this key as far as such a line can show. The pages that carry or name Paets elsewhere in the register (among them 0116-0118, 0133-0134, 0186-0187, 0223, 0273, 0302) show none. These pages were searched as text, not looked at.
+- [x] clear-pages: the machine text of scans 0177-0225 of inv. 11673 was searched for runs of figures. Apart from this letter only 0208 has any, one line of eight numbers in a letter of Mortaigne, not in this key as far as such a line can show. The other pages where the archive's search finds Paets's name (0011, 0038, 0116-0118, 0133-0134, 0179, 0186-0187, 0223, 0273, 0302, 0309, 0310) show none. These pages were searched as text, not looked at.
 - [x] known-keys: this key gives Dutch throughout; no other is needed.
 - [x] print: Krämer 1892, searched for every use of this letter.
 - [x] key-rebuild: not needed; nothing in the text calls for another value.
