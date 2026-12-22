@@ -60,6 +60,31 @@ The page does not name this file, and its METS states no licence. For papers of 
 
 A Bavarian cipher table used by Gravenreuth from 1805 to 1807 (Schloßarchiv Affing) is reproduced on the site of the exhibition Bayern-Frankreich, exhibit 57 B, "Tableau de chiffre bavarois" (© 2006 Société Montgelas pour la promotion de la coopération franco-bavaroise, Munich/Paris, ISBN 3-939395-01-3; the notice names no author), http://www.france-bayern.info/Untermenue/Themen/Austellung4/Exponat57b.html, and noted by Cryptiana, "Some German Ciphers". It is of the same kind: four-figure numbers in no order against French syllables, words and phrases. **As far as the photograph can be read, it is a different code.** The photograph is 368 × 455 pixels and a case covers much of the table, so single figures are often doubtful. 71 entries were read; 32 have a value also in `key.tsv`, and none of the 32 agrees, not even in three figures of four (*aller* read 2730, here 1006; *aux* read 1086 and 1816, here 1955 and 3113). The reader had seen the first lines of the key, and the reading has no second reader. Readings and count: `verification/table1805/`. The key was not changed.
 
+## Control on Wien 778, no 4 (1 March 1805)
+
+After the work on Wien 777, one page of the next volume was tested with the frozen key: BayHStA, **Bayerische Gesandtschaft Wien 778**, despatch no 4, Munich, 1 March 1805, image 189, right page, 1800 pixels. The page has its clear text between the lines: **already solved at the time**; this is a control of the key, not a new reading. Protocol written before the 1800-pixel images were opened and before any transcription of the page; digits frozen before the clear text was transcribed; one measure.
+
+| Key | Groups found | Score | Best of 200 permuted keys |
+|---|---|---|---|
+| A groups (the measure; bar 0.85, control + 0.30, at least 60 found) | 86 of 203 (42 %) | **0.889** | 0.256 (mean 0.148) |
+| A + B groups (no criterion) | 132 of 203 | 0.577 | 0.152 |
+
+207 groups transcribed, 2 doubtful; 203 without fillers. By the rule written beforehand: **same code, for this page only**. The other despatches of 1805 were not tested; that the code carries on in them is likely, not shown.
+
+Limits, all of them:
+- One reader. The second reading of three lines (2, 8 and 12: every group the same) was by the same reader, who had the first in memory, so the agreement is not independent. The protocol named lines 2, 8 and 14; the page has only 12 lines, and line 12 replaced 14.
+- Freeze local only, no outside time stamp.
+- Image 189 had been seen at reduced size, clear text partly legible, before the protocol; bits of the interlinear text appeared at the top of some strips of figures before the digit freeze.
+- Figures and interlinear text do not agree everywhere: at the end of line 8 and start of line 9 the figures seem to say "n'agira qu'avec beaucoup de [2289]", which the interlinear text lacks; "également" is in the interlinear text with no group found for it; on line 11 group 1036 (du) stands twice where the clear text has "essays du".
+
+A first attempt, on no 13 (image 216) at 900 pixels, was stopped before any measure: the figures could not be read. After the measure, 17 new pairs were proposed (13 strong, 4 medium), with 7 doubtful or open cases; they are kept apart and **not added to any key**. Files: `verification/wien778_n4/`.
+
+**Prior art for Wien 778 (22 Dec 2026): no publication found.** Searched:
+- This repository at 12d4753232e, all tracked files (catalogue.json, CATALOGUE.md, research/ with the leads, targets/): nothing on "Wien 778".
+- Pull requests and issues, all states: "Wien 778" returns only #778, a number match (lorenzana1432); "Gravenreuth" and "Montgelas": none; "Gesandtschaft Wien": #2326 (Wien 1703) and #1215, other matters.
+- The search made the same day for Wien 777, listed below (DECODE public search, the web). No DECODE or web search was made for the number 778 itself.
+- Not opened: Junkelmann 2022, Weis 2005, Bitterauf 1905, which may quote these despatches from their clear texts.
+
 ## The system
 
 Four-figure groups, 1002 to 3800, in no alphabetical order, for French words, syllables, inflections and a few whole phrases (3564 = l'empereur, 2877 = la cour de Vienne). Common words have several groups (2509 que; 3034 and 1807 à; 1339, 1286 and 3646 de). A separate group often carries the ending (3174 = s, 1179 = t, 1770 = -ra). Despatches and paragraphs begin and end with filler, some of it long unbarred runs that count up and down (4789 4012 3456 7890). One or more strokes are often drawn under or over a figure; they are not transcribed and their meaning is not established.
@@ -135,4 +160,4 @@ No 5: accept the Russian good offices through Razumovsky, avoid the immediate no
 
 - The 1805 table: compared from a small photograph only; a sharp image of it would settle the doubtful figures.
 - 680 grade B values, many cut at the wrong letter: to be confirmed on further text.
-- Other files of the same legation (Gesandtschaft Wien 778 and after) and the 1805 file of catalogue 2007 may hold despatches in this code without a clear text: not seen. The extended key is ready for them.
+- Other files of the same legation (Gesandtschaft Wien 778, apart from the page above and a first look at others, and after) and the 1805 file of catalogue 2007 may hold despatches in this code without a clear text: not examined. The extended key is ready for them.
