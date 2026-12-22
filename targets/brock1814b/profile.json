@@ -1,0 +1,192 @@
+{
+ "schema_version": 1,
+ "target": "brock1814b",
+ "title": "L. F. Brock's Hindsgavl reports of 9 and 10 January 1814 in a four-digit code (Riksarkivet RA-EA-5938, catalogue 11406): key found in the same archive (codebook 4000-4592), pages 22, 24, 25, 27 decoded (85.9% of words sure on our count), decoded, not read: needs a reading_review by another reader",
+ "documents": [
+  {
+   "id": "ra-ea5938-l0219-0009-p22-27",
+   "read": "not read",
+   "shelfmark": "Arkivverket / Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009, PDF pp. 22-27",
+   "date": "9-10 January 1814",
+   "year": 1814,
+   "country": "Denmark",
+   "route": "Ludvig Frederik Brock -> an unnamed colonel (\"Høivelbaarne Høibydende Herr Oberst\"), filed with Brock's letters to Prince Christian Frederik",
+   "places": {
+    "from": "Hindsgavl",
+    "to": "Norway"
+   },
+   "language": "Danish",
+   "pages": 6,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none: no decipherment on the pages or in the file; the archive's wrapper reads \"Rapporter fra Hindsgavl, jan. 1814 (udechifrerede)\""
+   },
+   "length": {
+    "tokens": 863,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/transcription_p24_p25_p27.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arkivportalen PDF of RA-EA-5938 F/Fc/L0219/0009 (public download, asset no-a1450-01000003176193)",
+    "image_quality": "good",
+    "notes": "One pass by Claude Opus 5.5 on crops at 2-3x of pp. 22, 24, 25, 27 (205 + 658 groups); pp. 24, 25, 27 transcribed after the protocol was hashed and before any decoding. Pages 23 (~550 groups) and 26 not transcribed. No independent second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Four-digit code 4000-4592 run together without separators (groups also run across line ends): 4001-4029 numbers, 4030-4032 punctuation, 4033-4530 an alphabetical syllabary with whole words (A 4042 ... Ø 4524), 4531-4589 places and persons, 4000 signal, 4590/4591 nulls, 4592 cancels. Strokes over a figure double a letter, strokes under void letters, as in the three-digit key of the same file. The key is a codebook in another unit of the same archive (L0221/0003, PDF pp. 61-64).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 218,
+  "diacritics": {
+   "used": true,
+   "note": "strokes above (double a letter) and below (void letters), a diaeresis (o -> ø, a -> æ), as the rules on the key sheet say"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No target, PR, issue or lead for L0219/0009 pp. 22-27 or for the codebook L0221/0003 pp. 61-64 (checked 22 Dec 2026 against origin/main 69c4edb71ab); catalogue 11406 says another key is needed. Norwegian 1814 source editions not checked.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout directs the work (choice of the lead, standing measurement rules). Claude Opus 5.5 found the codebook in the sister unit, transcribed it and the pages, wrote the protocol and metric, measured and read. No person has read it.",
+  "models": [
+   "Claude Opus 5.5"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Codebook 4000-4592 found in RA-EA-5938 F/Fc/L0221/0003 (Siffer- og kodenøkler), PDF pp. 61-64, transcribed (593 entries) and frozen; some doubtful glyphs settled on the training page p. 22 (marked in key.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One pre-registered measurement on pp. 24, 25, 27 (658 groups, 632 syllabic positions, transcribed after the protocol was hashed): character 5-gram model score of the true code value against 30 random values in a 7-group window, 0.867 vs best of 200 shuffled syllabaries 0.551 (mean 0.491); bar >= 0.85 and margin >= 0.30 met (margin 0.315).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Pages 22, 24, 25, 27 decoded and read: 453 words, 389 sure (85.9%), 35 probable, 29 unresolved. Pages 23 and 26 not transcribed.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "A codebook of the time kept in the same archive (Christian Frederik papers, L0221/0003 pp. 61-64), applied with the stroke rules of the file; not rebuilt.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "statistical test",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "frozen/measure_result.txt",
+   "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, French): 0.867 vs best of 200 controls 0.551, margin 0.315 (bar 0.85 and +0.30). It validates the key on unseen pages, not the reading word by word."
+  },
+  "fraction_read": 0.859,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "texts/reading_da.md: 389 of 453 cipher words of pp. 22, 24, 25, 27 sure; 35 probable; 29 unresolved; pp. 23 and 26 not transcribed.",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "codebook found and transcribed, pages transcribed, protocol and measurement, reading (Claude Opus 5.5 for Brice Dudout)"
+   },
+   {
+    "who": "riksarkivet",
+    "role": "key or decipherment used",
+    "note": "RA-EA-5938 F/Fc/L0219/0009 (the reports) and F/Fc/L0221/0003 pp. 61-64 (the codebook); Arkivportalen"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 11406 (hunt of 21 Dec 2026)"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "ra-ea5938-l0219-0009-p22-27",
+    "label": "Brock, Hindsgavl, 9 and 10 January 1814 (pp. 22, 24, 25, 27)",
+    "transcription": "transcriptions/transcription_p24_p25_p27.txt",
+    "decryption": "texts/decode.txt",
+    "reading": "texts/reading_da.md",
+    "translation": "texts/translation_en.md",
+    "language": "da",
+    "state": "decoded, not read",
+    "read_share": 0.859,
+    "summary": "Shortage and the impossibility of feeding the army make peace necessary; an armistice to be sought; Bernadotte refuses to let forage pass to Rendsburg and threatens hostilities; the Allied generals hate and fear him as a French prince, Metternich has been disavowed; Denmark cannot help Norway with corn, troops or money; the Landgrave weeps over the advice not followed.",
+    "note": "453 cipher words on four of six pages: sure 389 (85.9%), probable 35, unresolved 29. Read by its author (model); no reading_review."
+   }
+  ],
+  "notes": "Key found in the same archive and validated by one held-out measurement; pages 23 and 26 still to transcribe. Days before the Peace of Kiel (14 Jan 1814). No image (Arkivverket shows no reuse licence).",
+  "gaps": [
+   {
+    "item": "pages 23 and 26",
+    "blocker": "workable",
+    "detail": "About 550 + 200 groups not transcribed; same key."
+   },
+   {
+    "item": "29 unresolved and 35 probable words",
+    "blocker": "workable",
+    "detail": "Several come from codebook glyphs read wrongly (Allerede -> Allierede, Frankfurt -> Fransk, Kriger -> Keiser) and one retraced group 4?38; re-read key.tsv against the image."
+   },
+   {
+    "item": "reading_review",
+    "blocker": "workable",
+    "detail": "No person has read it as sentences."
+   }
+  ]
+ }
+}
