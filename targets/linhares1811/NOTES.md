@@ -58,7 +58,12 @@ A blind second reading by another agent agrees on all 26 groups (`verification/s
 
 - This repository: the shelfmark is only in the raw harvest `research/torre_do_tombo/hits.jsonl`; not in the catalogue, no target; no pull request or issue found for "Linhares" or "CLNH".
 - DECODE, public search: 0 results for "Linhares" and "Tombo".
-- Web, two searches: nothing on this key or slip. The printed letters of the Sousa Coutinho family were not opened, so nothing is claimed about them.
+- HCPortal (robots.txt allows all): the public lists of 1,875 cryptograms and 319 cipher keys, and the AI Decipherment Register (2,184 records), searched by word for Linhares, Coutinho, Vieyra, "portug" and Tombo: 0 results in each.
+- Cryptiana (no robots.txt, 404): the index of articles, and the pages on book codes, unsolved ciphers, Wellington's dictionary code, Wilkinson's book codes, Napoleon's great ciphers and the Condé cipher of 1795, searched by word for Linhares, Coutinho, Funchal and Vieyra: 0 results. The other pages of the site were not opened.
+- Marquês do Funchal, *O conde de Linhares*, 1908 (<https://archive.org/details/ocondedelinhares00func>): machine-read text searched for words on ciphers and dictionaries and for phrases of the slip and of the note; nothing found. The book was not read through, and scanning errors can hide a passage.
+- Web, three searches: nothing on this key or slip.
+
+**Not consulted:** any other printed letters of the Sousa Coutinho family (among them the letters of the first Countess of Linhares, 1808-1812, printed according to a web search result), studies of the Linhares papers, and the letters of the fonds itself. The slip or its key may be mentioned there.
 
 ## Remaining gaps
 
