@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "Lodovico Media Library IIIF (uuid ca09c927-df47-423e-adbb-dc4fdac1a851; images not reproduced, no licence stated)",
     "image_quality": "good",
-    "notes": "First pass 4 Nov 2026, frozen before any key work. Second reading 22 Dec 2026 by two blind AI readers; a sign was changed only where both gave the same other shape (second_reading_2212/)."
+    "notes": "First pass 4 Nov 2026, frozen before any key work. Second reading 22 Dec 2026 by two blind AI readers; a sign was changed only where both gave the same other shape (second_reading_2212/). Page check 22 Dec 2026: third blind AI reading, from screenshots taken by hand by Brice Dudout (captures_check/)."
    }
   }
  ],
@@ -142,6 +142,15 @@
    ],
    "what": "Blind second reading of L01-L11 by two AI readers (Claude Opus 5.6, for Brice Dudout), rule hashed before the readers were started, key unchanged: 19 holes became certain, 3 certain words became holes, 149 -> 165 of 182. Control on already certain words: 95.4% for each reader (bar 95%). Eight of the nine words named in issue 2421 (minimumnz) confirmed; nostro stays probable.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "other"
+   ],
+   "what": "Page check of c. 10r: third blind AI reading by shapes (Claude Opus 5.6, for Brice Dudout) from two screenshots taken by hand by Brice Dudout, hashed before our signs were opened, then aligned with transcription.txt. Key unchanged. Five words became certain, two cut at the edge stopped being certain, two word tokens added: 165 of 182 -> 168 of 184. Margin M2, M4, M5 now give ...spetto, passerano, bene (probable).",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -153,9 +162,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.907,
+  "fraction_read": 0.913,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Cipher words only, sure words only (22 Dec 2026, after the blind second reading, second_reading_2212/): 165 of 182 cipher words certain; 10 probable, 1 restored, 6 unresolved are holes. Before: 0.819 (149 of 182).",
+  "fraction_read_source": "Cipher words only, sure words only (22 Dec 2026, after the page check, captures_check/): 168 of 184 cipher words certain; 12 probable and 4 unresolved are holes. Before: 165 of 182 (0.907) after the blind second reading, 149 of 182 (0.819) before it.",
   "verification": [
    "statistical test",
    "historical consistency",
@@ -191,14 +200,14 @@
   ],
   "gaps": [
    {
-    "item": "6 words of the torn margin (M1, M2, M4, M5)",
+    "item": "4 words lost or cut at the torn edges (M1, M2, M3, end of L08)",
     "blocker": "needs-physical-access",
-    "detail": "the left edge of c. 10r is torn; only the line ends survive"
+    "detail": "the edges of c. 10r are torn; only parts of these words survive"
    },
    {
-    "item": "10 probable words and 1 restored (Spinula, sua, maniera, che, poi, nostro, dalli, ministri, giudi[ce], manca[to], però)",
+    "item": "12 probable words (maiest[à], giudic[io], manca[to], fe[de], minis[tri], [ri]spetto, passerano, bene, può, nostro, dalli, S.ri)",
     "blocker": "illegible",
-    "detail": "left after the blind second reading of 22 Dec 2026: letters changed against the published reading, the two readers disagree, or the word is cut at the edge"
+    "detail": "left after the page check of 22 Dec 2026: the word is cut at an edge, or one sign or word gap is doubtful"
    }
   ],
   "texts": [
@@ -211,15 +220,15 @@
     "translation": "translation.md",
     "language": "it",
     "state": "read in part",
-    "read_share": 0.907,
-    "summary": "Beccaria has said that no one could carry out His Majesty's orders better than Count Espinula (Spinola); the marquis has not failed and will not fail to make the truth known, for his agents' honour and His Majesty's service, although it is awkward that the man was approved and sent to His Majesty as trustworthy; let the agents do their duty on their side, for the man is better known to His Majesty and his ministers than is believed, and neither he nor the one behind him will reach his aim.",
+    "read_share": 0.913,
+    "summary": "Beccaria has said that no one could carry out His Majesty's orders better than Count Spinula (Spinola); the marquis has not failed and will not fail to make the truth known, for his agents' honour and His Majesty's service, although it is awkward that the man was approved and sent to His Majesty as trustworthy; let the agents do their duty on their side, for the man is better known to His Majesty and his ministers than is believed, and neither he nor the one behind him will reach his aim.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Opus 5.5 (for Brice Dudout)",
      "date": "2026-11-06",
-     "note": "Read as sentences 4-6 Nov 2026 by AI agents only; no human reading. The block construes as Italian sentences throughout (172 of 174 words certain or probable), but 25 probable words rest on a one-sign departure and the transcription is a single pass, so grade B rather than A. Counts of that date; since 22 Dec 2026 165 words are certain and the signs have had a blind second reading (AI)."
+     "note": "Read as sentences 4-6 Nov 2026 by AI agents only; no human reading. The block construes as Italian sentences throughout (172 of 174 words certain or probable), but 25 probable words rest on a one-sign departure and the transcription is a single pass, so grade B rather than A. Counts of that date; since 22 Dec 2026 168 of 184 words are certain, after a blind second reading and a page check (both AI)."
     },
-    "note": "22 Dec 2026, cipher words only, sure words only: 165 of 182 (90.7%) after a blind second reading; 149 of 182 (81.9%) before."
+    "note": "22 Dec 2026, cipher words only, sure words only: 168 of 184 (91.3%) after a check on the page; 165 of 182 (90.7%) after the blind second reading; 149 of 182 (81.9%) before."
    }
   ],
   "key_file": [
