@@ -52,6 +52,25 @@ def mix_bar(mc, cls='mixbar', legend=True, total_label='credits'):
     return f'<div class="{cls}" role="img" aria-label="Contribution mix: {e(aria)}">{segs}</div>{leg}'
 
 
+def mix_ring(mc, inner):
+    """The contribution mix as a ring round the portrait: the same groups, order and colours as mix_bar."""
+    tot = sum(mc.values())
+    segs, at = [], 0.0
+    if tot:
+        # a sliver still has to be seen: every group present gets at least 1.6% of the ring
+        ws = {k: max(1.6, 100 * mc[k] / tot) for k, _, _ in MIX if mc[k]}
+        scale = 100 / sum(ws.values()); gap = 1.1 if len(ws) > 1 else 0
+        for k, lab, _ in MIX:
+            if not mc[k]: continue
+            w = ws[k] * scale
+            segs.append(f'<circle class="mx-{k}" cx="60" cy="60" r="56" pathLength="100" stroke-dasharray="{max(.4, w - gap):.2f} 100" '
+                        f'stroke-dashoffset="{-at:.2f}" data-tip="{e(lab)}: {mc[k]:,}"/>')
+            at += w
+    aria = '; '.join(f'{lab} {mc[k]}' for k, lab, _ in MIX if mc[k])
+    return (f'<div class="pring an"><svg viewBox="0 0 120 120" role="img" aria-label="Contribution mix: {e(aria) or "no credits yet"}">'
+            f'<circle class="base" cx="60" cy="60" r="56"/>{"".join(segs)}</svg>{inner}</div>')
+
+
 # ---- per-person figures ------------------------------------------------------------------------------------------------
 def dated(p):
     """A page with a real year: an "undated" label carries a placeholder sort year, never a date to show."""
@@ -177,7 +196,7 @@ def cabinet_html(st, honours=()):
     earned = sorted([b for b in bs if b[2]], key=lambda b: (-b[2], TRACKS.index(next(t for t in TRACKS if t[0] == b[0]))))
     locked = [b for b in bs if not b[2]]
     lis = []
-    for key, name, t, v, unit, nxt, th, tip in earned + locked:
+    for key, name, t, v, unit, nxt, th, tip in earned:
         u = unit[0] if v == 1 else unit[1]
         if t == NT:
             pb, nx = 100, f'Top tier. Master from {th[NT - 2]:,}'
@@ -191,10 +210,13 @@ def cabinet_html(st, honours=()):
                    f'<p class="bv">{v:,} {e(u)}</p><p class="bp"><i style="width:{max(0, min(100, pb))}%"></i></p><p class="bx">{e(nx)}</p></div></li>')
     hon = ''.join(f'<li class="hn" tabindex="0" data-tip="{e(tip)}">{medal(g, 3, 40, "md hm-" + g)}<div><p class="bn">{t}</p><p class="bv">{s}</p></div></li>'
                   for g, t, s, tip in honours)
+    lock = ''.join(f'<li tabindex="0" data-tip="{e(name)}: {e(tip)}. Tiers at {", ".join(f"{x:,}" for x in th)}.">{medal(key, 0, 30)}'
+                   f'<span><b>{e(name)}</b> {nxt:,} {e(unit[0] if nxt == 1 else unit[1])}</span></li>' for key, name, t, v, unit, nxt, th, tip in locked)
     n = len(earned); pts = sum(b[2] for b in earned)
     head = (f'<div class="cab-h"><p><b>{n}</b> of {len(TRACKS)} badges earned <span class="cmuted">&middot; {pts} of {NT * len(TRACKS)} tiers</span></p>'
             f'<p class="cab-leg">' + ''.join(f'<span>{medal("top", i + 1, 18, "md")}{TIERS[i]}</span>' for i in range(NT)) + '</p></div>')
-    return (head + (f'<ul class="honours">{hon}</ul>' if hon else '') + f'<ul class="cabinet">{"".join(lis)}</ul>')
+    return (head + (f'<ul class="honours">{hon}</ul>' if hon else '') + (f'<ul class="cabinet">{"".join(lis)}</ul>' if lis else '')
+            + (f'<p class="lock-h">Still to earn</p><ul class="locked">{lock}</ul>' if lock else ''))
 
 
 def medal_strip(st, n=4, size=22):
@@ -256,6 +278,55 @@ def weeks_of_each(days):
 
 
 # ---- the timeline of their ciphers -----------------------------------------------------------------------------------
+MAX_STACK = 24        # dots piled higher than this make the chart taller than a screen: bars by decade instead
+
+
+def timeline_bars(pts, pbf, lo, hi, w=900, H0=250):
+    """The timeline for someone with hundreds of targets: one stacked bar per decade (or 25 years on a long axis)."""
+    L, R, T = 40, 12, 22
+    # a handful of much older ciphers would leave most of the axis empty: pool them in one bar on the left
+    ys, early = [y for y, _ in pts], []
+    cut = int(ys[len(ys) // 50] // 100 * 100)
+    if cut - lo >= 300:
+        early, pts, lo = [p for p in pts if p[0] < cut], [p for p in pts if p[0] >= cut], cut
+        L += 58
+    bw = 10 if hi - lo <= 1000 else 25
+    pw, base, L0 = w - L - R, T + H0, 40
+    X = lambda y: L + pw * (y - lo) / (hi - lo)
+    bins = collections.defaultdict(collections.Counter)
+    for y, f in pts: bins[int(y // bw * bw)][family(pbf[f].get('method'))] += 1
+    if early: bins['early'] = collections.Counter(family(pbf[f].get('method')) for _, f in early)
+    top = max(sum(c.values()) for c in bins.values())
+    step = next(s for s in (5, 10, 20, 25, 50, 100, 200, 500, 1000) if top / s <= 5)
+    ymax = -(-top // step) * step
+    U = H0 / ymax
+    out = ''.join(f'<line class="grid" x1="{L0}" x2="{L + pw}" y1="{base - v * U:.1f}" y2="{base - v * U:.1f}"/>'
+                  f'<text x="{L0 - 7}" y="{base - v * U + 4:.1f}" text-anchor="end">{v}</text>' for v in range(0, ymax + 1, step))
+    BW = pw * bw / (hi - lo)
+    for b in sorted(bins, key=lambda b: -1 if b == 'early' else b):
+        c, y = bins[b], base
+        x0 = L0 + 16 if b == 'early' else X(b)
+        n = sum(c.values())
+        tip = f'Before {lo}' if b == 'early' else f'{b}s' if bw == 10 else f'{b}\u2013{b + bw - 1}'
+        tip += f': {n} cipher{"s" if n != 1 else ""} \u00b7 ' + ', '.join(f'{FAMILY_LABEL[k].lower()} {c[k]}' for k in ('key', 'ext', 'no', 'na') if c[k])
+        rects = ''
+        for k in ('key', 'ext', 'no', 'na'):
+            if not c[k]: continue
+            h = max(1.5, c[k] * U); y -= h
+            rects += f'<rect class="tf-{k}" x="{x0 + .8:.1f}" y="{y:.1f}" width="{max(2, BW - 1.6):.1f}" height="{h:.1f}"/>'
+        lab = f'<text class="lab" x="{x0 + BW / 2:.1f}" y="{y - 6:.1f}" text-anchor="middle">{n}</text>' if n == top else ''
+        out += f'<g class="tb" data-tip="{e(tip)}"><rect class="hit" x="{x0:.1f}" y="{T}" width="{BW:.1f}" height="{H0}"/>{rects}{lab}</g>'
+    tick = 100 if hi - lo <= 1000 else 200 if hi - lo <= 1800 else 500
+    out += ''.join(f'<line class="axis" x1="{X(v):.1f}" x2="{X(v):.1f}" y1="{base}" y2="{base + 5}"/><text x="{X(v):.1f}" y="{base + 19}" text-anchor="middle">{v}</text>'
+                   for v in range(int(lo), int(hi) + 1, tick))
+    if early: out += f'<text x="{L0 + 16 + BW / 2:.1f}" y="{base + 19}" text-anchor="middle">earlier</text>'
+    pts = early + pts
+    famc = collections.Counter(family(pbf[f].get('method')) for _, f in pts)
+    leg = '<ul class="mixleg">' + ''.join(f'<li><i class="tf-{k}"></i>{FAMILY_LABEL[k]} <b>{famc[k]}</b></li>' for k in ('key', 'ext', 'no', 'na') if famc[k]) + '</ul>'
+    return (f'<div class="tline"><div class="hm-scroll"><svg class="tlsvg" viewBox="0 0 {w} {base + 26}" role="img" aria-label="{len(pts)} dated targets from {int(ys[0])} to {int(hi)}, by {"decade" if bw == 10 else "quarter century"}">'
+            f'{out}<line class="axis" x1="{L0}" x2="{L + pw}" y1="{base}" y2="{base}"/></svg></div>{leg}</div>')
+
+
 def timeline(folders, pbf, w=900):
     """Each dated target as a dot on a time axis, stacked where they crowd, coloured by how its text was obtained."""
     pts = sorted(((pbf[f]['y'], f) for f in folders if dated(pbf.get(f))), key=lambda t: t[0])
@@ -273,6 +344,7 @@ def timeline(folders, pbf, w=900):
         k = cols[b]; cols[b] += 1
         dots.append((b * step, k, f))
     top = max(k for _, k, _ in dots) + 1
+    if top > MAX_STACK: return timeline_bars(pts, pbf, lo, hi, w)
     H0 = 26 + top * step
     H = H0 + 30
     base = H0
@@ -281,7 +353,7 @@ def timeline(folders, pbf, w=900):
         p = pbf[f]; fam = family(p.get('method'))
         t = re.sub(r'<[^>]+>', '', p.get('title', f))
         circles.append(f'<a href="{p["slug"]}.html"><circle class="tf-{fam}" cx="{x:.1f}" cy="{base - r - k * step:.1f}" r="{r}" '
-                       f'data-tip="{e(html.unescape(t))} &middot; {e(p.get("year", ""))} &middot; {e(FAMILY_LABEL[fam])}"/></a>')
+                       f'data-tip="{e(html.unescape(t))} &middot; {e(html.unescape(str(p.get("year", ""))))} &middot; {e(FAMILY_LABEL[fam])}"/></a>')
     ticks = ''
     span = hi - lo; tick = 100 if span <= 800 else 200 if span <= 1600 else 500
     for yv in range(int(lo), int(hi) + 1, tick):
