@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "target": "kassel1719",
+  "title": "Landgrave Carl of Hesse-Kassel & Lord Stanhope to Queen Ulrika Eleonora, June 1719: alphabetical syllable cipher and May 1719 homophonic cipher (Riksarkivet K 238, A0073642)",
+  "documents": [
+    {
+      "id": "A0073642_L42",
+      "read": "read",
+      "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Skrivelser till Ulrika Eleonora d.y. i kvart, SE/RA/710003/02/007/d/2/K 238 (A0073642, https://lbiiif.riksarkivet.se/arkis!A0073642/manifest), image 00101 (duplicate 00142h)",
+      "date": "Pyrmont, 25 June 1719",
+      "year": 1719,
+      "country": "Sweden",
+      "route": "Lord Stanhope (British Secretary of State, Pyrmont) -> Baron von Boyneburg (forwarded to Queen Ulrika Eleonora, Stockholm)",
+      "places": {
+        "from": "Pyrmont",
+        "to": "Stockholm"
+      },
+      "language": "French",
+      "pages": 1,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "A contemporary clear copy survives on image 00102 of the same volume A0073642; it was not consulted during key recovery or decoding.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 132,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_june1719.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "good",
+        "notes": "Two independent AI readers agreed on 132/132 (100.0%) cipher tokens on 00101; no human eye-check yet."
+      }
+    },
+    {
+      "id": "A0073642_june1719_de",
+      "read": "read in part",
+      "shelfmark": "Stockholm, Riksarkivet, Kungliga arkiv, Skrivelser till Ulrika Eleonora d.y. i kvart, SE/RA/710003/02/007/d/2/K 238 (A0073642), images 00097-00099 (L41), 00122-00123 (L43), 00116-00118 (L44), 00133-00136 (L46)",
+      "date": "Weissenstein, 29 June 1719 (and undated June 1719 Peace Propositions enclosure L41)",
+      "year": 1719,
+      "country": "Sweden",
+      "route": "Landgrave Carl of Hesse-Kassel (Weissenstein) -> Queen Ulrika Eleonora of Sweden (Stockholm)",
+      "places": {
+        "from": "Weissenstein",
+        "to": "Stockholm"
+      },
+      "language": "German",
+      "pages": 12,
+      "cleartext_in_document": "interspersed",
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Contemporary clear copies survive on images 00110-00114, 00124-00125, 00137-00138, and 00146-00147 of A0073642; none was consulted during key recovery or decoding.",
+        "partial": false
+      },
+      "length": {
+        "tokens": 2099,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription_june1719.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "image_quality": "fair",
+        "notes": "Two independent AI readers plus third-judge AI adjudication across all 12 bare pages (98.5-100% raw agreement on L41/L43/L46; 91.5-97.3% on ink-damaged L44 images 00117-00118); no human eye-check yet."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "nomenclator",
+      "syllabic"
+    ],
+    "summary": "June 1719 cipher: strictly alphabetical German/French syllable, letter, and nomenclator table numbered 1..636 (e.g., 10=a, 27=ba, 30=be, 70=ch, 135=de, 153=e, 236=ge, 335=l, 346=m, 357=n, 464=r, 514=s, 547=t, 619=we, 635=zu), with occasional book-cipher markers. May 1719 sibling cipher (key_may1719.tsv) uses a separate 6-homophone alphabetical letter matrix (10..152) plus nomenclator (205..635).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 210,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true,
+      "kinds": [
+        "syllables",
+        "common words",
+        "names",
+        "places",
+        "titles"
+      ]
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "alphabetical",
+    "word_division": "none",
+    "digit_groups": {
+      "width": "1-3",
+      "separation": "dots"
+    }
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "in archive",
+      "where": "Four glossed June 1719 pages (00119, 00151-00153) used for baseline key recovery; separate contemporary clear copies (00102, 00110-00114, 00124-00125, 00137-00138, 00146-00147) exist in A0073642 but were not consulted.",
+      "found": "before attempt",
+      "used": true
+    },
+    "inputs": [
+      "images",
+      "transcription",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "tools": [
+      "verify_replay.py"
+    ],
+    "human_role": "Viktor Kvant (contributor) directed the full 198-image inventory and dual-reader + third-judge AI transcription of K 238 (A0073642), alphabetical key recovery from the four glossed June 1719 pages, blind decoding of L41-L44 and L46, readings, and English translations.",
+    "models": [
+      "Google Gemini (AI agents run by contributor)"
+    ],
+    "first_date": "2026-12-02",
+    "last_date": "2026-12-22"
+  },
+  "solution": [
+    {
+      "date": "2026-12-02",
+      "kind": "access",
+      "what": "Full 198-image inventory of Riksarkivet K 238 (A0073642): identified 62 letters (1714-1720), 11 glossed cipher pages, 36 bare cipher pages, three distinct cipher systems (May 1719, June 1719, Oct 1719 book cipher), and separate clear copies.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "transcription",
+      "what": "Dual-AI transcription and third-judge adjudication of all 47 cipher pages (7,448 cipher tokens total; 2,231 tokens across bare June 1719 dispatches L41, L42, L43, L44, L46 in transcription_june1719.txt).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "sibling key",
+      "what": "Recovered 96-entry June 1719 baseline key (key_june1719_dg.tsv) strictly from the four glossed June pages (00119, 00151-00153), discovering its strict 1..636 alphabetical syllable ordering; blind replay decodes 1,904/2,231 (85.34%) of L41-L44 and L46. Also recovered May 1719 6-homophone alphabetical matrix + 25 nomenclator codes (key_may1719.tsv, 167 entries) from 00082-00083 and 00104-00108.",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Extended June 1719 table to 185 entries (key_june1719.tsv) strictly by alphabetical monotonicity and blind context across L41-L46 without consulting any clear copy: 2,194/2,231 tokens decoded (98.34%), L42 Lord Stanhope 132/132 (100.0%, 42/43 words read = 97.67%), German L41/L43/L44/L46 538/582 cipher words read (92.44%). Verified byte-for-byte by verify_replay.py.",
+      "technique": [
+        "key matching",
+        "contextual inference"
+      ],
+      "result": "worked"
+    }
+  ],
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "method": "key recovered based on adjacent plaintext",
+    "method_basis": "Baseline 96-entry alphabetical syllable key (key_june1719_dg.tsv) extracted strictly from the four glossed June 1719 sibling pages (00119, 00151-00153) decodes 1,904/2,231 (85.34%) of the five bare June 1719 letters blind; alphabetical interpolation expands the key to 185 entries (key_june1719.tsv), decoding 2,194/2,231 tokens (98.34%) without consulting the separate archival clear copies.",
+    "first_break": false,
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "verification": [
+      "historical consistency"
+    ],
+    "provenance": "contributed",
+    "fraction_read": 0.928,
+    "fraction_read_method": "measured",
+    "fraction_read_unit": "words",
+    "fraction_read_source": "reading_L42.md (42/43 = 97.67%) and reading_june1719_de.md (538/582 = 92.44%): 580 read of 625 cipher words total (92.80%, clear text in ⟨...⟩ excluded); 2,194/2,231 cipher tokens (98.34%) mechanically decoded by key_june1719.tsv.",
+    "codes_open": {
+      "open": 25,
+      "total": 210,
+      "tokens_open": 37
+    },
+    "credits": [
+      {
+        "who": "kvant",
+        "role": "new cipher with solution",
+        "note": "full 198-image inventory and dual-reader + judge AI transcription of K 238 (A0073642), recovery of both May 1719 and June 1719 alphabetical keys, blind decodes of L41-L44 and L46, readings and English translations, with AI agents",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "contemporary",
+        "role": "key or decipherment used",
+        "note": "contemporary interlinear glosses on 00119 and 00151-00153 (June 1719) and 00082-00083, 00104-00108 (May 1719) used to seed the keys",
+        "date": "1719",
+        "source": "https://lbiiif.riksarkivet.se/arkis!A0073642/manifest"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "37 unvalued or damaged numeric cipher tokens across L41, L43, L44, L46 (44 bracketed words in reading_june1719_de.md)",
+        "blocker": "open-codes",
+        "detail": "Mostly on ink-damaged pages 00117-00118 (L44) or singleton political/name codes not attested in the four glossed pages 00119, 00151-00153."
+      },
+      {
+        "item": "Separate contemporary clear copies in A0073642 (00102, 00110-00114, 00124-00125, 00137-00138, 00146-00147) not yet transcribed or collated against the blind decodes",
+        "blocker": "workable",
+        "detail": "Deliberately left unread during this blind decode so alphabetical key recovery remained uncontaminated."
+      },
+      {
+        "item": "October 1719 pure book cipher (L50, image 00165, p. 68-458)",
+        "blocker": "no-key-material",
+        "detail": "Printed reference book not yet identified."
+      }
+    ],
+    "texts": [
+      {
+        "doc": "A0073642_L42",
+        "label": "Lord Stanhope (Pyrmont, 25 June 1719) -> Baron von Boyneburg (French)",
+        "transcription": "transcription_june1719.txt",
+        "decryption": "decryption_june1719.txt",
+        "reading": "reading_L42.md",
+        "translation": "translation_L42_en.md",
+        "language": "fr",
+        "state": "read",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.977,
+        "summary": "British Secretary of State Lord Stanhope returns Sweden's partial peace propositions unread to Baron von Boyneburg, flatly refusing to lay them before King George I and declaring that he sees not the slightest glimmer of hope for an accommodation on those terms."
+      },
+      {
+        "doc": "A0073642_june1719_de",
+        "label": "Landgrave Carl of Hesse-Kassel (Weissenstein, 29 June 1719) -> Queen Ulrika Eleonora (L41, L43, L44, L46; German)",
+        "transcription": "transcription_june1719.txt",
+        "decryption": "decryption_june1719.txt",
+        "reading": "reading_june1719_de.md",
+        "translation": "translation_june1719_de_en.md",
+        "language": "de",
+        "state": "read in part",
+        "clear_markup": "⟨⟩",
+        "read_share": 0.924,
+        "summary": "Landgrave Carl transmits the Swedish peace propositions offering Verden, the Altes Land (excluding Stade), and Ottersberg for immediate dispatch of the British fleet to the Baltic against Russia and Denmark, and reports bitterly that Britain/Hanover rejected all partial offers because Colonel von Bassewitz prematurely leaked from Stockholm that Queen Ulrika Eleonora was willing to cede both Bremen and Verden completely."
+      }
+    ],
+    "key_file": [
+      "key_june1719.tsv",
+      "key_june1719_dg.tsv",
+      "key_may1719.tsv"
+    ],
+    "notes": "New Swedish/Hesse-Kassel/British target from Riksarkivet K 238 (A0073642). Both May 1719 and June 1719 cipher keys are included. first_break is set to false because separate archival clear copies exist in A0073642, even though none was consulted during key recovery or decoding."
+  }
+}
