@@ -35,7 +35,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9921.pdf#page=13",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check. Training text."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check except single doubtful figures (review_sheet.tsv). Training text."
    }
   },
   {
@@ -70,7 +70,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9921.pdf#page=14",
     "image_quality": "fair",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check. Transcribed after the test. Figure 5 written like an S; one group unreadable."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check except single doubtful figures (review_sheet.tsv). Transcribed after the test. Figure 5 written like an S; one group unreadable."
    }
   },
   {
@@ -140,7 +140,7 @@
     "by": "llm from images",
     "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9921.pdf#page=42",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check. Transcribed after the test. 44 is probably 47 misread twice; one figure written 68."
+    "notes": "One pass by a Claude agent (Opus 5.5) from the Memórica PDF (scans rendered at 150 dpi, crops enlarged); no second blind pass, no human check except single doubtful figures (review_sheet.tsv). Transcribed after the test. 44 is probably 47 misread twice; one figure written 68."
    }
   },
   {
@@ -248,7 +248,7 @@
    "known plaintext"
   ],
   "attack": "known plaintext",
-  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. No person has read the images or the readings.",
+  "human_role": "Brice Dudout directed the work; a Claude agent (Opus 5.5) transcribed, recovered the key, ran the test and wrote the readings. He compared five doubtful figures with samples on a review sheet (review_sheet.tsv); no person has read the full images or the readings.",
   "tools": [
    "scripts/c_dec.py",
    "scripts/c_k0.py",
