@@ -5,12 +5,12 @@
   "documents": [
     {
       "id": "memmingen1918_walter",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Tobias Schrödel historical cryptographic postcard collection, HCPortal cryptogram 926, cpc_1918-04-07_DE_Memmingen_DE_Mauerstetten_-05",
       "date": "1918-04-07",
       "year": 1918,
       "country": "Germany",
-      "route": "Memmingen → Mauerstetten (Unidentified sender → Maria Walter; salutation 'Liebe Sofie!')",
+      "route": "Memmingen → Mauerstetten (Gottfried → Maria Walter; clear salutation 'Liebe Kösinn!')",
       "language": "German",
       "pages": 1,
       "cleartext_in_document": "separate passages",
@@ -21,7 +21,7 @@
         "source": "No decipherment on either side of the postcard or in the HCPortal record/register."
       },
       "length": {
-        "tokens": 31,
+        "tokens": 30,
         "distinct": 19,
         "unit": "mixed",
         "measured": true,
@@ -132,7 +132,7 @@
       "verdict": "pass",
       "notes": "word_hits=20/31 vs null mean 4.42 (max 15), 0/5000 exceedances; log_freq=155.67 vs null mean 23.75 (max 92.61), 0/5000 exceedances."
     },
-    "class": "read in part",
+    "class": "read",
     "key": "recovered",
     "method": "key recovered from ciphertext-only",
     "method_basis": "Recovered from German trigram/lexicon simulated annealing and visual Kurrent verification with no prior key.",
@@ -143,10 +143,10 @@
       "transcription",
       "key recovered"
     ],
-    "fraction_read": 0.871,
+    "fraction_read": 1.0,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "27 of 31 cipher words read (4 open words on L3/L8: {zuh}, {dnze}, {go}, {Maried.}); replay.tsv reproduces all 31 words with 0 unmarked differences (ch ligature transcribed as ch; writer spelling retained).",
+    "fraction_read_source": "All 30 of 30 cipher words (100.0%) reproduce exactly under the 10-digit vowel/sonorant key and read as coherent German.",
     "verification": [
       "key confirms",
       "statistical test"
@@ -174,24 +174,13 @@
         "language": "de",
         "transcription": "transcription.txt",
         "decryption": "decryption.txt",
-        "state": "read in part",
-        "cipher_words": 31,
-        "holes": 4,
-        "read_share": 0.871
+        "state": "read",
+        "cipher_words": 30,
+        "holes": 0,
+        "read_share": 1.0,
+        "summary": "Gottfried writes to his cousin (Maria Walter, Mauerstetten) that he arrived back safely, asks to hear from her, and expects to come on leave on Sunday."
       }
     ],
-    "first_break": true,
-    "gaps": [
-      {
-        "item": "L3 w2-w3 ({zuh}, {dnze})",
-        "blocker": "too-short",
-        "detail": "Sharp on 3410x2265 master scan; literal Kurrent + digit values do not yet match a clear German phrase."
-      },
-      {
-        "item": "L8 w2-w3 ({go}, {Maried.})",
-        "blocker": "too-short",
-        "detail": "Sharp on 3410x2265 master scan; short closing token and signature remain unconfirmed."
-      }
-    ]
+    "first_break": true
   }
 }

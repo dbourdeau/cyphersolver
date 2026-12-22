@@ -4,7 +4,7 @@ Tests the 10-digit substitution key (0=s, 1=a, 2=e, 3=i, 4=o, 5=u, 6=l, 7=m, 8=n
 against 5,000 uniform random permutations of the 10 plaintext targets {a,e,i,o,u,l,m,n,r,s}
 scored on German lexicon (lang/lexicons/de.json.gz) word-hit count and log-frequency sum.
 Kurrent consonants are held identically fixed across both the true key and every null trial
-(with f=ch fixed so the test isolates the statistical power of the 10-digit key).
+(so the test isolates the statistical power of the 10-digit key).
 """
 import gzip
 import json
@@ -43,8 +43,6 @@ def decode(tokens, dmap):
         for ch in tok:
             if ch in dmap:
                 buf.append(dmap[ch])
-            elif ch == 'f':
-                buf.append('ch')
             else:
                 buf.append(ch.lower())
         out.append(''.join(buf))
