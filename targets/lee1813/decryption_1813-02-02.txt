@@ -65,32 +65,35 @@ F  frame 0106  33 numerals  z 12.8  beats all controls: True  decoder slips: 0
   mech      DIFFICULTYINCOMINGTOANARRANGEMENT
   read as   difficulty in coming to an arrangement
 
-G  frame 0106  93 numerals  z 13.8  beats all controls: True  decoder slips: 7
-  numerals  18 7 22 11 2 10 21 21 10 17 8 9 21 18 11 23 9 20 25 23 25 14 17 15 5 5 2 15 10 4 23 22 11 22 1 20 20 5 3 13 22 6 17 1 1 23 7 1 2 13 21 18 11 12 18 22 10 7 13 17 6 7 16 19 9 11 1 5 23 17 11 21 3 12 13 13 8 15 8 23 25 18 25 13 6 13 11 22 20 6 22 5 5
-  baseline  OPINIONOOHDRHUSBANDOVWDRMITHOUTEXYHYMXGDSODCHBYTFDRAXOZABZRHBPCVQPSXBHGDPOURZHMOVAMPNRCPYWSNR
-  decoder   OPINIONOANDRHUSBANDTHATWIITHOUTENDEMNITIESTHEPLESIDENTWOCLDNOTSANCTIONTHETREATYTHEBUKEDALBERG   [1-8:0 9-10:1 11-19:0 20-25:1 26-32:0 33-46:1 47-47:2 48-93:1]
-  used      decoder [1-8:0 9-10:1 11-19:0 20-25:1 26-32:0 33-46:1 47-47:2 48-93:1]
-  key       WINCHESTRWWINCHESTEWINCHEESTERWICHESTERWINCHESEERWINCHESTERWINCHESTERWINCHESTERWINCHESTERWINC
-  mech      OPINIONOANDRHUSBANDTHATWIITHOUTENDEMNITIESTHEPLESIDENTWOCLDNOTSANCTIONTHETREATYTHEBUKEDALBERG
-  read as   opinion o[f] [he]r husband that wi<i>thout [i]ndemnities the P[r]esident wo[u]ld not sanction the Treaty. The [D]uke Dalberg
+G  frame 0106  92 numerals  z 13.8  beats all controls: True  decoder slips: 7
+  numerals  18 7 22 11 2 10 21 21 10 17 8 9 21 18 11 23 9 20 25 23 25 14 17 15 5 2 15 10 4 23 22 11 22 1 20 20 5 3 13 22 6 17 1 1 23 7 1 2 13 21 18 11 12 18 22 10 7 13 17 6 7 16 19 9 11 1 5 23 17 11 21 3 12 13 13 8 15 8 23 25 18 25 13 6 13 11 22 20 6 22 5 5
+  baseline  OPINIONOOHDRHUSBANDOVWDRMFGCHOSTICBYWVRNBZNCELSURMOTYUDOYFVWCYFLSEWQVBRLYPUMGABQOHZHUPONKNAN
+  decoder   OPINIONOANDRHUSBANDTHATWIITHOUTENDEMNITIESTHEPLESIDENTWOCLDNOTSANCTIONTHETREATYTHEBUKEDALBERG   [1-8:0 9-10:1 11-19:0 20-25:1 26-32:0 33-46:1 47-47:2 48-93:1]  (decoder run on the numerals before 20 Dec 2026)
+  used      decoder, re-indexed after the deletion (every remaining figure keeps its key letter) [1-8:0 9-10:1 11-19:0 20-31:1 32-45:2 46-46:3 47-92:2]
+  key       WINCHESTRWWINCHESTEWINCHESTERWICHESTERWINCHESEERWINCHESTERWINCHESTERWINCHESTERWINCHESTERWINC
+  mech      OPINIONOANDRHUSBANDTHATWITHOUTENDEMNITIESTHEPLESIDENTWOCLDNOTSANCTIONTHETREATYTHEBUKEDALBERG
+  read as   opinion o[f] [he]r husband that without [i]ndemnities the P[r]esident wo[u]ld not sanction the Treaty. The [D]uke Dalberg
+  note20dec  one 5, not two, between 15 and 2 on frame 0106 (was 15 5 5 2); 92 numerals
 
 H  frame 0106  33 numerals  z 6.6  beats all controls: True  decoder slips: 2
-  numerals  16 1 1 2 7 2 2 15 1 14 16 7 18 15 7 13 5 8 3 12 22 22 22 11 22 1 22 20 5 3 13 22 6
-  baseline  MINDOFTHEEMPERORWAGCSEINDEONITIES
-  decoder   MINDOFTHEEMPERORWAGEANSTICONITIES   [1-19:0 20-26:8 27-33:0]
+  numerals  16 1 1 2 7 2 2 15 1 14 16 7 18 15 7 13 5 8 14 3 12 22 22 11 22 1 20 20 5 3 13 22 6
+  baseline  MINDOFTHEEMPERORWASTHEINDEMNITIES
+  decoder   MINDOFTHEEMPERORWAGEANSTICONITIES   [1-19:0 20-26:8 27-33:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-33:0]
   key       WINCHESTERWINCHESTERWINCHESTERWIN
-  mech      MINDOFTHEEMPERORWAGCSEINDEONITIES
-  read as   mind of the Emperor wa[s] [th]e inde[m]nities
+  mech      MINDOFTHEEMPERORWASTHEINDEMNITIES
+  read as   mind of the Emperor was the indemnities
+  note20dec  the 14 after 5 8 is not struck: the strokes through its 1 are the g-descender of "existing" above; two 22s, not three, before 11; numeral 27 is 20 (was 22)
 
 I  frame 0106  27 numerals  z 8.6  beats all controls: True  decoder slips: 0
-  numerals  10 9 14 11 21 1 5 8 14 23 18 11 1 12 15 5 21 8 14 18 23 12 14 17 2 10 21
-  baseline  FRANCEWASOOTNOWINASITUATION
-  decoder   FRANCEWASOOTNOWINASITUATION   [1-27:0]
+  numerals  10 9 14 11 21 1 5 8 14 22 18 11 1 12 15 5 21 8 14 18 23 12 14 17 2 10 21
+  baseline  FRANCEWASNOTNOWINASITUATION
+  decoder   FRANCEWASOOTNOWINASITUATION   [1-27:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-27:0]
   key       WINCHESTERWINCHESTERWINCHES
-  mech      FRANCEWASOOTNOWINASITUATION
-  read as   France was [n]ot now in a situation
+  mech      FRANCEWASNOTNOWINASITUATION
+  read as   France was not now in a situation
+  note20dec  numeral 10 is 22 (was 23)
 
 J  frame 0106  17 numerals  z 1.6  beats all controls: False  decoder slips: 1
   numerals  16 9 13 9 4 17 12 5 13 25 15 17 21 6 18 25 4
@@ -120,6 +123,7 @@ L  frame 0107  47 numerals  z 9.2  beats all controls: True  decoder slips: 1
   mech      THEIGAMENOWISTOSPINOUTTHEPGOTIOTIONSTILLFARTHER
   read as   thei[r] game now is to spin out the [ne]goti[a]tion[s] still farther
   note      hand path of 6 Nov 2026 (THEI...); the decoder path gives UTROGAME... and the same text from GAME on. 11 Nov 2026: the key step at numeral 5 is the R of THEIR left out with its key letter used up, so the first word is their
+  note20dec  the excluded second 24 after numeral 5 has its 2 blotted, with no bar or cross; whether it is cancelled or only over-inked cannot be told on the film (second reader kept it). Kept excluded; counted as a hole in "game", which it would split, until the original is seen.
 
 M  frame 0107  7 numerals  z -1.0  beats all controls: False  decoder slips: 0
   numerals  22 12 12 1 23 1 12
@@ -142,22 +146,24 @@ N  frame 0107  57 numerals  z 12.2  beats all controls: True  decoder slips: 3
   note      11 Nov 2026: Lee wrote 9231 with no dots; read as 9, 23, 1 (not 9, 2, 3, 1) the text gives NOW and needs one key step (after MAKING) instead of three. Decoder line and z computed on the earlier transcription (58 numerals).
 
 O  frame 0107  15 numerals  z 1.7  beats all controls: False  decoder slips: 1
-  numerals  23 25 18 22 22 10 21 24 15 2 24 20 16 23 25
-  baseline  THEYDONRTSUCCZG
-  decoder   THEYDONRTSUCCED   [1-13:0 14-15:1]
+  numerals  23 25 18 22 22 10 21 21 15 2 24 20 16 23 25
+  baseline  THEYDONOTSUCCZG
+  decoder   THEYDONRTSUCCED   [1-13:0 14-15:1]  (decoder run on the numerals before 20 Dec 2026)
   used      decoder [1-13:0 14-15:1]
   key       WINCHESTERWINHE
-  mech      THEYDONRTSUCCED
-  read as   they do n[o]t succe[e]d
+  mech      THEYDONOTSUCCED
+  read as   they do not succe[e]d
+  note20dec  numeral 8 is 21 (was 24)
 
 P  frame 0107  26 numerals  z 8.1  beats all controls: True  decoder slips: 0
-  numerals  13 5 12 12 13 13 23 21 18 14 21 8 2 12 20 15 9 16 9 18 24 10 7 7 21 1
-  baseline  INYOURPOWERQOOBTAINIUSTICE
-  decoder   INYOURPOWERQOOBTAINIUSTICE   [1-26:0]
+  numerals  13 5 12 12 13 13 23 21 18 14 21 5 2 12 20 15 9 16 9 18 24 10 7 7 21 1
+  baseline  INYOURPOWERNOOBTAINIUSTICE
+  decoder   INYOURPOWERQOOBTAINIUSTICE   [1-26:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-26:0]
   key       WINCHESTERWINCHESTERWINCHE
-  mech      INYOURPOWERQOOBTAINIUSTICE
+  mech      INYOURPOWERNOOBTAINIUSTICE
   read as   in your power [t]o obtain justice
+  note20dec  numeral 12 is 5 (was 8); the word stays [t]o (the figure gives N)
 
 Q  frame 0107  29 numerals  z 7.8  beats all controls: True  decoder slips: 1
   numerals  19 9 2 19 23 14 14 8 17 23 21 18 15 3 16 1 5 22 1 4 14 13 9 3 12 4 5 11 6
@@ -169,13 +175,14 @@ Q  frame 0107  29 numerals  z 7.8  beats all controls: True  decoder slips: 1
   read as   proves favorab[l]e [?to] their policy
 
 R  frame 0107  15 numerals  z 2.0  beats all controls: False  decoder slips: 0
-  numerals  21 22 20 15 23 15 2 18 22 3 9 13 18 12 12
-  baseline  REGRETTLATEVEOT
-  decoder   REGRETTLATEVEOT   [1-15:0]
+  numerals  21 22 20 15 23 15 2 15 22 3 9 13 18 12 12
+  baseline  REGRETTHATEVEOT
+  decoder   REGRETTLATEVEOT   [1-15:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-15:0]
   key       WINCHESTERWINCH
-  mech      REGRETTLATEVEOT
-  read as   regret t[h]at eve[n]t
+  mech      REGRETTHATEVEOT
+  read as   regret that eve[n]t
+  note20dec  numeral 8 is 15 (was 18)
 
 S  frame 0107  11 numerals  z 5.6  beats all controls: True  decoder slips: 0
   numerals  19 6 22 11 12 10 14 3 5 14 1
@@ -225,13 +232,14 @@ W  frame 0107  7 numerals  z 1.6  beats all controls: False  decoder slips: 0
   note      z computed for this folder with the same decoder (the 2 Feb run skipped stretches under 10 numerals)
 
 X  frame 0107  28 numerals  z 9.5  beats all controls: True  decoder slips: 0
-  numerals  5 21 25 7 12 15 16 12 11 1 9 5 16 7 8 7 13 21 2 18 7 21 18 10 6 5 2 6
-  baseline  ADMITTHEPRENCIPLEOFICDEMNITY
-  decoder   ADMITTHEPRENCIPLEOFICDEMNITY   [1-28:0]
+  numerals  5 21 25 7 12 15 16 12 11 1 9 5 16 7 8 7 13 21 2 18 17 21 18 10 6 5 2 6
+  baseline  ADMITTHEPRENCIPLEOFINDEMNITY
+  decoder   ADMITTHEPRENCIPLEOFICDEMNITY   [1-28:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-28:0]
   key       WINCHESTERWINCHESTERWINCHEST
-  mech      ADMITTHEPRENCIPLEOFICDEMNITY
-  read as   admit the pr[i]nciple of i[n]demnity
+  mech      ADMITTHEPRENCIPLEOFINDEMNITY
+  read as   admit the pr[i]nciple of indemnity
+  note20dec  numeral 21 is 17 (was 7): a separate 1-stroke stands before the 7
 
 Y  frame 0107  54 numerals  z 11.9  beats all controls: True  decoder slips: 1
   numerals  16 9 6 24 10 7 22 4 14 11 21 13 1 9 10 3 12 6 25 13 20 24 14 1 1 7 6 12 4 13 11 16 19 9 10 2 4 20 22 1 25 22 22 18 18 1 2 22 22 19 9 1 1 11
@@ -263,13 +271,14 @@ AA  frame 0107  20 numerals  z 8.9  beats all controls: True  decoder slips: 0
   read as   correspondence with me
 
 AB  frame 0107  28 numerals  z 5.1  beats all controls: True  decoder slips: 2
-  numerals  19 6 22 11 12 23 18 7 8 8 21 22 18 11 15 13 11 23 14 22 14 18 3 6 15 16 12 8
-  baseline  POINTBKZMYREENWRCQSNKAPHWUDA
-  decoder   POINTELLYDDIUSTEDBESWEENTHEM   [1-5:0 6-6:9 7-28:1]
+  numerals  19 6 22 11 12 23 18 7 8 5 21 22 18 11 15 13 11 23 14 22 14 18 3 6 15 16 12 8
+  baseline  POINTBKZMVREENWRCQSNKAPHWUDA
+  decoder   POINTELLYDDIUSTEDBESWEENTHEM   [1-5:0 6-6:9 7-28:1]  (decoder run on the numerals before 20 Dec 2026)
   used      decoder [1-5:0 6-6:9 7-28:1]
   key       WINCHHTERWINCHESTERWINCHESTE
-  mech      POINTELLYDDIUSTEDBESWEENTHEM
-  read as   point [fu]lly [a]djusted be[t]ween them
+  mech      POINTELLYADIUSTEDBESWEENTHEM
+  read as   point [fu]lly adjusted be[t]ween them
+  note20dec  numeral 10 is 5 (was 8)
 
 AC  frame 0107  20 numerals  z 8.4  beats all controls: True  decoder slips: 0
   numerals  7 6 25 10 23 13 11 16 22 20 5 21 9 24 6 15 9 14 1 2
@@ -308,31 +317,34 @@ AF  frame 0107  23 numerals  z 7.4  beats all controls: True  decoder slips: 0
   read as   distra[c]ted state of Europe
 
 AG  frame 0107  23 numerals  z 6.3  beats all controls: True  decoder slips: 0
-  numerals  7 6 1 17 23 14 2 4 5 3 12 24 5 3 19 15 10 24 6 3 5 1 1
-  baseline  CONTESTWITHGREATBRKTAIN
+  numerals  7 6 1 17 23 14 2 4 5 3 12 24 5 3 19 15 10 24 5 3 5 1 1
+  baseline  CONTESTWITHGREATBRITAIN
   decoder   CONTESTWITHGREATBRKTAIN   [1-23:0]
   used      baseline [1-23:0]
   key       WINCHESTERWINCHESTERWIN
-  mech      CONTESTWITHGREATBRKTAIN
-  read as   contest with Great Br[i]tain
+  mech      CONTESTWITHGREATBRITAIN
+  read as   contest with Great Britain
+  note20dec  numeral 19 is 5 (was 6), settled on frame 0107 after a third call agreed with the blind second reader; the decoder line was run on the earlier numerals
 
 AH  frame 0107  26 numerals  z 9.4  beats all controls: True  decoder slips: 0
-  numerals  22 18 7 7 11 2 9 10 15 23 24 16 7 12 12 4 13 22 13 14 22 1 17 3 6 15
-  baseline  SATISFACTOUYTOTHEPRESIDENT
-  decoder   SATISFACTOUYTOTHEPRESIDENT   [1-26:0]
+  numerals  22 18 7 7 11 2 9 10 15 23 21 16 7 12 12 4 13 22 13 14 22 1 17 3 6 15
+  baseline  SATISFACTORYTOTHEPRESIDENT
+  decoder   SATISFACTOUYTOTHEPRESIDENT   [1-26:0]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-26:0]
   key       WINCHESTERWINCHESTERWINCHE
-  mech      SATISFACTOUYTOTHEPRESIDENT
-  read as   satisfacto[r]y to the President
+  mech      SATISFACTORYTOTHEPRESIDENT
+  read as   satisfactory to the President
+  note20dec  numeral 11 is 21 (was 24)
 
 AI  frame 0107  20 numerals  z 4.6  beats all controls: True  decoder slips: 1
-  numerals  23 6 7 6 23 7 17 10 1 22 7 22 6 22 11 5 13 18 5 2
-  baseline  TOTHELICENCESYSIELIS
-  decoder   TOTHELICENCESODIDONO   [1-13:0 14-20:3]
+  numerals  23 6 7 6 23 7 17 10 1 22 7 22 6 22 11 15 13 18 5 2
+  baseline  TOTHELICENCESYSTELIS
+  decoder   TOTHELICENCESODIDONO   [1-13:0 14-20:3]  (decoder run on the numerals before 20 Dec 2026)
   used      baseline [1-20:0]
   key       WINCHESTERWINCHESTER
-  mech      TOTHELICENCESYSIELIS
-  read as   to the licence sys[t]e[m] is
+  mech      TOTHELICENCESYSTELIS
+  read as   to the licence syste[m] is
+  note20dec  numeral 16 is 15 (was 5): the long stroke is the g-descender of "adhering", the short heavy stroke before the 5 is a 1
 
 AJ  frame 0107  36 numerals  z 10.2  beats all controls: True  decoder slips: 0
   numerals  13 5 17 18 21 1 7 21 16 3 18 18 16 1 23 25 13 1 16 3 12 22 6 1 19 13 25 8 9 16 9 4 18 11 12 14
