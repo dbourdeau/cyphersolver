@@ -1143,3 +1143,8 @@ unconfirmed (Vatican Chig. F.VII.158 and Urb. lat. 1425; Morgan M.855; BNCF Pal.
 Augsburg II.1.2° 109; GNM Hs 18792; the St. Louis Hausbuch; ÖNB Cod. 1842 as shown in Ponzi's 2016 survey; the murals at
 Marseiller and Abondance). To take one down, replace its file in `docs/voynich-map/img/`. The generator is kept outside the
 repository.
+
+**Origin map, second update (22 Dec 2026).** Added: Getty Ms. 26 (Milan, about 1400, notched battlements) and Vienna Cod. 3085
+(crossbow archer, about 1469-75, Salzburg by its calendar only); a table of nine regions against five clues, in which no region
+is shown to fit both the human archer and the notched castle; the Twins, Crab and Pisces checks (no clue passed); castle counts for
+the Low Countries (0 of 10) and England (0 of 8); and the published quire figures of Busonero 2022.
