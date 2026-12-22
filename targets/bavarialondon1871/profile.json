@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "target": "bavarialondon1871",
+ "title": "Eisenhart to Hompesch, 10 July 1871 (BayHStA Gesandtschaft London 359 v129-130): telegram in the Bavarian London code, decoded in part, not read",
+ "documents": [
+  {
+   "id": "v129-130",
+   "read": "not read",
+   "shelfmark": "BayHStA, Gesandtschaft London 359, v129-130",
+   "date": "10 Jul 1871",
+   "year": 1871,
+   "country": "Bavaria",
+   "route": "Eisenhart -> Hompesch, Bavarian legation, London",
+   "places": {
+    "from": "unknown",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 103,
+    "distinct": 75,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/v129-130.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images; not in this repository",
+    "image_quality": "fair",
+    "notes": "One reader, no second reading, no check by a person."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-figure groups for French words, parts of words, letters and a few phrases; the table of bavarialondon1863.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "sibling_key": "The London legation table of 1862-63 (bavarialondon1863, pull request #3078), still in use in 1870-71.",
+  "word_division": "none",
+  "distinct_symbols": 75,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "phrases"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "None found in this repository, the hcportal register or one web search. DECODE not consulted.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "sibling key"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout asked for the work and for this contribution. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/mesure.py",
+   "verification/lire.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Protocol hashed locally. 1863 key alone against 363 glossed pairs of 1870-71: 82 covered, 82 agree; best of 200 permuted keys 0.220.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key extended from glosses on 20 images of London 358 and 359 and frozen at 270 codes.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key against two held-out minutes: 22 of 22 covered pairs agree; best permuted key 0.091. Tests the key, not the words of the target.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "key matching",
+    "contextual inference"
+   ],
+   "what": "Frozen key on the target: 51 of 103 groups. 54 with three values added after the measurement. Sentences do not build.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Repository, hcportal register, one web search: nothing. DECODE not consulted.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the glosses of the time on other telegrams in the same code, then applied to this one.",
+  "first_break": false,
+  "key_evidence": "Held-out glossed minutes, 22 of 22 covered pairs, best of 200 permuted keys 0.091; local freeze only.",
+  "contribution": [
+   "transcription",
+   "key extended or corrected"
+  ],
+  "verification": [
+   "none"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "telegram brought in; transcription and key by Claude agents run for Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1871",
+    "note": "glosses written between the lines of other telegrams at the legation"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "49 of 103 groups, v129-130",
+    "blocker": "workable",
+    "detail": "no value from the key; more glossed minutes in London 348-359"
+   },
+   {
+    "item": "3087 and 2214",
+    "blocker": "workable",
+    "detail": "le and royal rest on context only"
+   },
+   {
+    "item": "transcription of v129-130",
+    "blocker": "workable",
+    "detail": "one reader; a second blind reading is owed"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "v129-130",
+    "transcription": "transcription/v129-130.txt",
+    "decryption": "decryption/v129-130.txt",
+    "reading": "reading/v129-130.md",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "A telegram about a prince, apparently the Crown Prince of Prussia, and about not coming; about half of the groups have a value, and the sense is followed in places only.",
+    "note": "Partial decoding. 51 of 103 groups by the frozen key, 54 after an extension made after the measurement. The key was tested on other minutes; the words of this telegram are not measured."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
