@@ -1,56 +1,26 @@
-# R5055 (The Hague, 4 April 1625 n.st.): the enciphered words read in their sentences
+# R5055: Ludwig Camerarius to Axel Oxenstierna, The Hague, 4 April 1625 n.s.
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 26; strict (decode = reading): 16; read with corrections or gaps: 6; not read: 4.
+Runs of numbers: 26. Given by the key: 23, namely 21 on the copy's own numbers (no mark) and 2 with lost numbers taken from the print (⁺). Words taken from the print: 3 (°). Open: 0.
 
-- P1 run 01: Multa nobis cum {legato} Menelai  
-  English: envoy (dat./abl.)
-- P1 run 02: Ulyssem ad nos {reverso} uti me- [scripsi]  
-  English: returned
-- P1 run 03: nihil quod [line break] ...am {scivisse} Lentulum de Gede-  
-  English: to have known
-- P1 run 04: ...it [left edge cut] {oblatione} in Sicilia facta  
-  English: offer
-- P1 run 05: se induci passus est, [line break] {expeditionem} praesentem in se  
-  English: expedition
-- P1 run 06: ...m a se illum {persuasum} et quod  
-  English: persuaded
-- P1 run 07: A quo nunc furor- ...is {alienus} sit. In animo  
-  English: estranged
-- P1 run 08: ...bere, recta in {Tillium} ducere  
-  English: Tilly (acc.)
-- P1 run 09: communi- ...s, etc. In {reditu} suo se primum  
-  English: return
-- P1 run 10: Nunc tantum superesse, ut [line break] {[...]} in Cypro certus sit  
-  English: (not read; decodes ?ruus)
-- P2 run 11: Areopagitas, ut simul {uter[que]~} -que (written 13que) 48,41,44  
-  English: both
-- P2 run 12: ut simul 26,46,32,13que {rex} Julio Vindici negotium  
-  English: king
-- P2 run 13: ut breui Legati mittant ad {duos} illos  
-  English: two
-- P2 run 14: mittant ad 63,23,82,74 illos {reges} Interim quid in Sicilia  
-  English: kings
-- P2 run 15: ulterius fa-ctum fuerit, quid {Spensius} qu... [gutter]  
-  English: Spens
-- P2 run 16: quid 47,71,...,107. qu... [line break] {Belinius~} efficerint, et ubi  
-  English: Bellin (Belinius)
-- P2 run 17: et rerum mu-tationibus, {conventus} qui hic cele-brari  
-  English: assembly, congress
-- P2 run 18: utique communis fiat inter cuncto... [line break] {confoederatio~} de qua  
-  English: confederation
-- P2 run 19: ubique [line break] aeternum {diffidentiae} ca... [gutter]  
-  English: of distrust
-- P2 run 20: Eutropius mehercle longe [line break] {[p]lus~} 47,50,20,28  
-  English: more
-- P2 run 21: longe 53,98,14. {spei} in Gedeone collocaverat  
-  English: of hope
-- P2 run 22: alia rationes complures, quae {[...]} habent sollicitos  
-  English: (not read; decodes aoa)
-- P2 run 23: Eutropius a Menelao {[...]} -gitur, qui et  
-  English: (not read; decodes d?p??d?re)
-- P2 run 24: -gitur, qui et {mutabilis~} est, et cum  
-  English: changeable
-- P2 run 25: et cum Ulysse {[...]} praestet, facilius  
-  English: (not read; decodes ?inus)
-- P2 run 26: Certe tali facto Ulysses omnem [line break] {suspicionem~} discuteret, ac si  
-  English: suspicion
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5055.md.
+
+## Letter of 4 April 1625 n.s. (25 March o.s.) (Schybergson no. XXI, pp. 184-186)
+
+S. P. Illustris ac Generose Domine. Multa nobis cum ⟦legato⟧ Menelai (regis Angliae) ad Ulyssem (regem Daniae) ad nos ⟦reverso⟧ uti nuper scripsi ex Tuscia (Dania) concertatio fuit. Serio et sancte affirmavit, nihil quidquam ⟦scivisse⟧ Lentulum (regem Daniae) de Gedeonis (regis Sueciae) ⟦oblatione⟧ in Sicilia (Anglia) facta, quando Ulysses (rex Daniae) eo se induci passus est, ut ⟦expeditionem⟧ praesentem in se susciperet. Tot Menelai (regis Angliae) monitis tandem a se illum ⟦persuasum⟧ et quod a Severo (Cesare) non tale responsum accepisset, quale speraverat: A quo nunc prorsus ⟦alienus⟧ sit. In animo eum habere, recta in ⟦Tillium⟧ ducere. Addidit hoc inprimis, se cuncta ilico ad Sc. Africanum (regem Sueciae) perscripsisse, qui ea adprobaverit, et petitis simul a se annuerit. Obtulisse etiam suum studium et operam pro causa communi, etc. In ⟦reditu⟧ suo se primum accepisse bina sui heri mandata, de quibus in aliquot meis mentionem feci. In posterioribus acceptasse Menelaum (regem Angliae), quae illi Ulysses (rex Daniae) proposuerat. Nunc tantum superesse, ut ⟦nervus⟧⁺ in Cypro (Londini) certus sit. Inter cetera laudabat Gedeonis (regis Sueciae) laudabile propositum, sed verendum, ne Sosthenis (regis Poloniae) molitiones illud interturbent. Reliqua commemorare non est operae pretium.
+
+Etiam cum Venetis (Hollandis) quaedam peculiariter egit, de quibus Varro (Ruthgersius) scribet, qui ea procul dubio me accuratius explorare potuit. Hoc vero animadverti, desiderare Periclem (Principem Auraicum) et Areopagitas (Ordines), ut simul ⟦uter⟧ que ⟦rex⟧ Julio Vindici (Caesari) negotium facesserent. Tum enim Alexandrum (Bethlen Gabor) quoque concursurum esse sine dubio. Forte Deum haec velle, et adesse fatalem periodum ad infringendam Tryphonis (regis Hispaniae) potentiam. Intelligo fieri posse, ut brevi Legatum mittant ad ⟦duos⟧ illos ⟦reges⟧. Interim quid in Sicilia ulterius factum fuerit quid ⟦Spensius⟧ quid ⟦Belinius⟧° effecerint, et ubi hi sint, adhuc ignoramus.
+
+Ex inopinatis vero illis consiliorum et rerum mutationibus, ⟦conventus⟧ qui hic celebrari debuit, remoratur. Sed nos apud Menelaum (regem Angliae) urgemus, uti procedat, utque communis fiat inter cunctos ⟦confoederatio⟧ de qua toties mentionem feci. Nam illa re ipsa tolleretur omnis ubique in aeternum ⟦diffidentiae⟧ causa, et ipse etiam Ucalegon (Rex Angliae) strictiori vinculo necteretur, ne pro more suo recedere et exorbitare posset. Quae sola causa fuit hactenus ruinae nostrae. Eutropius (rex Bohemiae) mehercle longe ⟦plus spei⟧⁺ in Gedeone (rege Sueciae) collocaverat, quam in Ulysse (rege Daniae). Notum enim est Lentuli (Regis Daniae) ingenium, ut vix credendum, hunc melius Davidi (regi Bohemiae) velle, quam sibi ipsi. Sunt etiam aliae rationes complures, quae ⟦nos⟧° habent sollicitos. Verum Eutropius (rex Bohemiae) a Menelao (rege Angliae) ⟦dependere⟧ cogitur, qui et ⟦mutabilis⟧ est, et cum Ulyssi (regi Daniae) ⟦minus⟧ praestet, facilius cum hoc convenit. Sed Gedeon (rex Sueciae), qua est animi magnitudine, idcirco non deseret causam publicam.
+
+Si obtinere possemus per Venetos (Ordines) a Lentulo (Rege Daniae), ut Sc. Africano (regi Sueciae) certam pecuniae summam contribueret, fortassis inconsultum non esset. Certe tali facto Ulysses (rex Daniae) omnem ⟦suspicionem⟧° discuteret, ac si contra Biscaiam (Sueciam) aliquid machinaretur. Gedeonem (regem Sueciae) vero priora sua consilia resumere posse, ut versus Sicambriam (Silesiam) iret, exoptandum esset, maxime si Primislaus (Rex Poloniae) illud impedire prohiberetur. Tum enim Spartacus (Bethlen Gabor) ex altera parte tentaturus esset, quae nuper de eius sententia communicavi. Nervum vero desideratum cum Sicambria (Silesia) tum vicinae regiones lubenter suppeditarent. Nihil enim aliud a Deo precantur, quam ut occasione oblata Severi (Caesaris) iugum possint excutere. Verum haec omnia rectius iudicabit Gedeonis (regis Sueciae) prudentia, et ego ab Ill. Gen:te Tua exspectabo ulteriora iussa. Interim ubique locorum nos laborabimus, ut quae ad iuvandam Remp. sunt necessaria, fiant. Iam avocabar ad consilium, itaque cogor abrumpere. Scribam proxime latius et diligentius. B. V. Vir Illustris ac Generose, et nos ama. Loco consueto d. 4 April. st. n. anno 1625.
+
