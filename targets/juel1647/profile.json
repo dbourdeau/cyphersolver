@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "juel1647",
- "title": "Peder Juel, Danish resident in Stockholm: register of outgoing letters 1647-48 (catalogue 2553): the 8-64 table rebuilt from Juel's glossed letters of 1648 and tested on a held-out glossed letter; the passages to the King and the chancellor of 20 Nov 1647 read in part; the short passage to Hannibal Sehested decoded, not read, with his key of the period, found in the Danish chancery's key register (the p. 115 entry to Peder Vibe is in another cipher, moved to vibejuel1649)",
+ "title": "Peder Juel, Danish resident in Stockholm: register of outgoing letters 1647-48 (catalogue 2553): the 8-64 table rebuilt from Juel's glossed letters of 1648 and tested on a held-out glossed letter; the passages to the King and the chancellor of 20 Nov 1647 read in part; the short passage to Hannibal Sehested deciphered in part with his key of the period, found in the Danish chancery's key register (the p. 115 entry to Peder Vibe is in another cipher, moved to vibejuel1649)",
  "documents": [
   {
    "id": "king",
@@ -75,7 +75,7 @@
   },
   {
    "id": "hsehested",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Rigsarkivet (Copenhagen), TKUA, Speciel del, Sverige, Peder Juels og Mogens Høegs gesandtskabsarkiver, Ekstraktprotokol 1647-49 (C.195), Arkivalieronline unit 261585, image 6 (p. 6, entry No. 4)",
    "date": "20 Nov 1647",
    "year": 1647,
@@ -95,11 +95,11 @@
     "source": "No decipherment. Hannibal Sehested's key is in the Danish chancery's key register, Rigsarkivet TKUA Almindelig del 3 nr. 112 'Chiffer', unit 260610, images 181 ff. (archival_key_260610/)."
    },
    "length": {
-    "tokens": 31,
-    "distinct": 20,
+    "tokens": 34,
+    "distinct": 24,
     "unit": "code groups",
     "measured": true,
-    "file": "transcription_hsehested.txt"
+    "file": "transcription_hsehested_v2.txt"
    },
    "transcription": {
     "by": "llm from images",
@@ -258,6 +258,12 @@
    ],
    "what": "p. 6: protocol hashed before the key was applied, one measurement: -2.316 per letter; 5000 tables with shuffled rows mean -4.372, best -3.125; one of 12,167 rotated tables scores higher. A blind AI reader picked the decode among six strings. 24 letters: too short for a held-out part. The hashes were not posted publicly.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "p. 6 looked at again on image 6 at full size, after the measurement, with a blind copy by a fresh AI agent: the second 12 is a 2, so 'urangel' needs no repair; 'bb' and 'bo' can be 66 and 60, which have fitting entries in the key; clear words completed. The key was not changed and the measurement not repeated.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -281,9 +287,9 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.459,
+  "fraction_read": 0.5,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
+  "fraction_read_source": "Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -366,14 +372,15 @@
    {
     "doc": "hsehested",
     "label": "p. 6 entry No. 4, to Hannibal Sehested, 20 Nov 1647",
-    "transcription": "transcription_hsehested.txt",
+    "transcription": "transcription_hsehested_v2.txt",
     "decryption": "decryption_hsehested.txt",
     "language": "da",
-    "state": "decoded, not read",
-    "summary": "Names General Wrangel, Torstenson and the office of Marshal of the Realm; the Swedes have bad tidings.",
-    "note": "3 cipher words and 2 codes: 'general', 'torstenson' verbatim, 86 and 208 from the key's list; 'uran{r/g}el' (Wrangel) has one letter repaired, not checked on the image, and counts as a hole. The clear Danish between the runs is only partly transcribed. decryption_hsehested_vibeold.txt is the failed trial of 12 Nov 2026. So the sentences are not complete and the passage is not counted as read.",
+    "state": "read in part",
+    "summary": "The Swedes have bad tidings from General Wrangel; they would gladly have Torstenson, but he would not unless he became Marshal of the Realm; Oxenstierna's faction is against it.",
+    "note": "Three cipher words (general, urangel = Wrangel, torstenson), all without repair, and four codes from the key's list: 86 and 208 certain, 66 and 60 probable (the figures could be the letters bb and bo) and counted as holes. decryption_hsehested_vibeold.txt is the failed trial of 12 Nov 2026.",
     "reading": "reading_hsehested.md",
-    "translation": "translation_hsehested.md"
+    "translation": "translation_hsehested.md",
+    "read_share": 0.714
    }
   ],
   "key_file": [
@@ -407,9 +414,9 @@
     "detail": "No list of these signs found."
    },
    {
-    "item": "p. 6, to Hannibal Sehested: 12 for 2 in 'uranrel', and the untranscribed clear words",
-    "blocker": "workable",
-    "detail": "Both need image 6 of unit 261585 (id 48964106); api.rigsarkivet.dk did not answer on 22 Dec 2026."
+    "item": "p. 6: 66 and 60",
+    "blocker": "illegible",
+    "detail": "The figures have the shape of the letters bb and bo; the key's entries for 66 and 60 fit the sense."
    }
   ],
   "parts": [
@@ -424,7 +431,7 @@
     "label": "p. 6, to Hannibal Sehested",
     "records": "hsehested",
     "method": "read after matching with key from external sources",
-    "extent": "none",
+    "extent": "partial",
     "basis": "Hannibal Sehested's key of the period in the Danish chancery's key register (Rigsarkivet unit 260610, image 181), found here to fit; not cryptanalysis."
    }
   ]

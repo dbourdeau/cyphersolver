@@ -39,10 +39,20 @@ passage is too short for a held-out part. The blind reader chose the decode and 
 - The two p. 5 passages of the same day speak of a man they "would gladly have as general" and who could become "Rigens Feltherre"; that is
   the same matter, in another cipher. It suggests who 124 is there, but nothing is claimed.
 
+## After the measurement: image 6 at full size
+
+The measurement was made on the earlier transcription and was not repeated. A copy of image 6 (unit 261585) was found afterwards. The
+main agent, who knew the result, looked at it, and a fresh AI agent copied the lines without knowing why (`sheets/register_p6_blind.txt`).
+
+- The second 12 of `32 12 19 8 12 23 6` is a **2** with an entry stroke; the blind copy has "2?|r|n". 2 is G in that row, so the word is
+  "urangel" (Wrangel) with no repair. The key was not changed.
+- "bb" and "bo" can be 66 and 60. In the key 66 is "de Suendsche söger en deel af Delmenhorst til Stifft Brehmen" and 60 "Oxenstierns faction er
+  derimoed" (is against it). 60 was copied blind in `sheets/v181_list55-64_blind.tsv`.
+- The clear Danish is now complete (`../transcription_hsehested_v2.txt`), and the entry reads as sentences.
+
 ## Doubts
 
-- `32 12 19 8 12 23 6` gives W-r-a-n-**r**-e-l. G is 2 in that row, so the second 12 stands for 2. Whether the figure 12 is in the register
-  or is a misreading was **not** checked: api.rigsarkivet.dk did not answer on 22 Dec 2026. The word is marked as a repair and not counted.
-- The clear Danish between the runs is only partly transcribed ("..." in the transcription), for the same reason.
-- "60|bo": the repository reads the clear word "bo". Left as it is.
+- 66 and 60 have the shape of the letters bb and bo; the first transcription and the blind copy leave this open. The key register writes its 66 and
+  60 in the same way, and the two entries fit the sense. They count as probable, not certain.
+- The clear words were copied by one AI agent; "Res:" is the main agent's reading (the blind copy has "Rch|Kch").
 - No human has checked the sheet or the reading.

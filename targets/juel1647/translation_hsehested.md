@@ -1,5 +1,5 @@
-# Translation: Juel to Hannibal Sehested, 20 Nov 1647 (register p. 6, entry No. 4)
+# Translation: Juel to Hannibal Sehested, 20 Nov 1647 (register p. 6, entry No. 4, end)
 
-[...] to Archangel [...]. **The Swedes have bad tidings** from **General Wrangel**, and they would gladly that **Torstenson** should be [it], but he would not [...]; could he become **Marshal of the Realm**, then he did it with [...] excuse [...].
+**The Swedes seek a part of Delmenhorst for the [arch]bishopric of Bremen.** Otherwise **the Swedes have bad tidings** from **General Wrangel**, and they would gladly that **Torstenson** should be [it, or there], but he would not; could he become **Marshal of the Realm**, then he would do it. **Oxenstierna's faction is against it.** Apology that the Resident could not write to the Steward of the Realm this time.
 
-(Cipher words in bold. "[...]" is clear text of the register that is not yet transcribed, so the links between the clauses are provisional. "Wrangel" has one letter repaired.)
+(Deciphered words in bold. The figures 66 and 60, for the first and last sentence in bold, could also be the letters bb and bo.)
