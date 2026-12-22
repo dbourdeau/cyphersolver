@@ -141,7 +141,8 @@ eight pages as shape labels and the extension of his key. His report (`lasry/`) 
 | f57v | 98 | 88 | 6 | 0 | 4 | 89.8 % |
 | all | 956 | 874 | 54 | 1 | 27 | 91.4 % |
 
-- **What this does not show.** One reader only: no blind second transcription yet, so no page is called read, f. 56r included.
+- **Second reading.** A blind second transcription of f. 56r (reader B, shape labels only, no key, no values; `transcription/f56r_B.txt`) agrees with the first on 338 of 348 signs: token agreement 0.971 (`compare_B.py`, `ACCORD-B-f56r.txt`). The ten differences are dots or crosses (ed.pd/ed.pdd, BL.ox/BL.oxd, en/en.d, gg.3dd/gg.3), two lost marks, one sign at a hole, and twice `mx`, which B saw as a sign not on the chart (m with a small cross). Other pages: one reader.
+- **What this does not show.** Below 95 % sure words, so no page is called read, f. 56r included.
   The test covers the key as a whole, not each value; names given by code signs (Emperor, Pope, France, Naples, Milan)
   rest on context. The words of ff. 54r-54v and 57v are in part George Lasry's reading, not an independent one, and his three
   proposed corrections of 1 Dec 2026 were known when these pages were transcribed.
@@ -153,7 +154,7 @@ eight pages as shape labels and the extension of his key. His report (`lasry/`) 
 ## Remaining gaps
 
 - Code signs KK.1, KK.6, PP.10, SS.2, SS.3, GG.3, VV.13 - blocker: open-codes; the context does not fix the name.
-- Signs without a value or unclear, and the {probable} words - blocker: workable; a blind second transcription is the next step.
+- Signs without a value or unclear, and the {probable} words - blocker: workable; blind second transcription done for f. 56r only (0.971), the other pages next. `mx` (value bb by context) should be checked: reader B saw a distinct sign.
 - Paper lost or stained (among others f. 56r l. 10-12) - blocker: illegible.
 - Values by grid or by context, and the three sign corrections above - blocker: workable; await George Lasry's yes or no.
 
