@@ -1,6 +1,85 @@
 {
  "keys": [
   {
+   "id": "k-moscow1920no356",
+   "label": "Moscow to Kopp SALAMBO 356 column order (27 columns)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with a search over order and lost letters and a Russian four-gram model, no crib. targets/moscow1920no356/key.json."
+  },
+  {
+   "id": "k-kopp1920no627",
+   "label": "Kopp SALAMBO 627 column order (26 columns)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1920,
+   "note": "Recovered from the ciphertext with a search over order and lost letters and a Russian four-gram model, no crib. targets/kopp1920no627/key.json."
+  },
+  {
+   "id": "k-benigni05",
+   "label": "Number table of the unsigned Thököly letter, Benigni 05 (33 values for 23 letters)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "note": "One to four numbers a letter, no nulls or word codes. Recovered from the ciphertext without a crib; 42 and 43 from context. The letter is undated (before June 1682 by content). targets/benigni05/key.tsv."
+  },
+  {
+   "id": "k-teleki1678",
+   "label": "Mihály Teleki's number keys of 1678 (catalogue 2218)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw; Gyula Hegedüs (2020) for one key",
+   "year": 1678,
+   "note": "Four number keys recovered from the ciphertext of Teleki's printed letters of January to March 1678, and a fifth from Gyula Hegedüs's published decipherment (2020); work in progress. targets/teleki1678/key.tsv."
+  },
+  {
+   "id": "k-ebeni1662",
+   "label": "Sign alphabet of Simon Kemény and István Ebeni, 1662 (26 invented signs)",
+   "kind": "rebuilt here",
+   "by": "Andrew Beling (with AI agents)",
+   "year": 1662,
+   "note": "One sign for each letter and one for gy, no nulls or word signs. Recovered from the ciphertext of R4947 and R4945 without a crib; three rare signs from context. targets/ebeni1662/key.tsv."
+  },
+  {
+   "id": "k-eck1532",
+   "label": "Key sheet of the Eck-Philip of Hesse cipher, 11 February 1532 (HStAM Best. 3 Nr. 1450)",
+   "kind": "archive key",
+   "by": "unknown clerk",
+   "year": 1532,
+   "note": "Drawn signs for letters with homophones, double letters, short words and names, and 14 nulls; images 0006 and 0008-0010 of the same file as the letter. The project table (targets/eck1532/key.tsv) has 85 entries, compared with the sheet independently by Brice Dudout (PR #2804)."
+  },
+  {
+   "id": "k-tomokiyo-delahaye1667",
+   "label": "Tomokiyo's chart of the Colbert-De la Haye cipher, 1665-1667 (Cryptiana, louisxiv0)",
+   "kind": "scholar's key",
+   "by": "Satoshi Tomokiyo",
+   "year": 1667,
+   "note": "Numerical nomenclator of the French ambassador at Constantinople: numbers plain, dotted or barred for letters, syllables, words and names, with nulls. Rebuilt from the glossed letter of 30 July 1667 (BnF Mélanges de Colbert 144 f. 483); Tomokiyo names Colbert 134bis ff. 693 and 707 and Colbert 138 ff. 437 and 441 as readable with it."
+  },
+  {
+   "id": "k-escontria1902",
+   "label": "Escontría-Ministry of War number table, 1902 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "William L. L. Williams V with Google Gemini and Claude",
+   "year": 1902,
+   "note": "43 letter numbers in neighbouring runs (1-64) and 89 = Sr. Presidente, taken from the contemporary typed decipherment DLI.34.6728.1. It does not fit DLI.25.4925.1, DLI.28.5406.1 or DLI.34.6603.1. PR #3012. targets/escontria1902/key.tsv."
+  },
+  {
+   "id": "k-campos1897",
+   "label": "Campos-López Gamundi Cifra especial, 1897 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with Google Gemini",
+   "year": 1897,
+   "note": "One number for one letter in alphabetical blocks (1-9, 11-19, 20-32), 35 full stop, 37 comma. Recovered from the ciphertext of five telegrams, held-out test on two others passed. PR #2962. targets/campos1897/key.tsv."
+  },
+  {
+   "id": "k-toreno1897",
+   "label": "Clave A-Z table of the Spanish army in Cuba, 1897 (key.tsv)",
+   "kind": "rebuilt here",
+   "by": "impossiblebearclaw with Google Gemini",
+   "year": 1897,
+   "note": "90 two-digit numbers (10-99) for a 26-letter Spanish alphabet, shifted by the Clave letter. Recovered from the ciphertext of 31 telegrams, held-out test on 12 others passed. PR #2896. targets/toreno1897/key.tsv."
+  },
+  {
    "id": "k-marinus1641",
    "label": "Carl Marinus's letter table of 1641-1644 (6 x 4 alphabet, three homophones on 20-88), recovered from the ciphertext",
    "kind": "rebuilt here",
@@ -9135,6 +9214,66 @@
  ],
  "links": [
   {
+   "key": "k-moscow1920no356",
+   "target": "moscow1920no356",
+   "how": "rebuilt from",
+   "note": "Fitted on this telegram, with two lost groups placed by the search."
+  },
+  {
+   "key": "k-kopp1920no627",
+   "target": "kopp1920no627",
+   "how": "rebuilt from",
+   "note": "Fitted on this telegram, with 13 adjustments for lost and extra letters placed by the search."
+  },
+  {
+   "key": "k-benigni05",
+   "target": "benigni05",
+   "how": "rebuilt from",
+   "note": "Same key from 8 of 8 starts; each side solved alone agrees with the settled key on 122 of the 130 and 148 of the 163 numbers it covers on the other."
+  },
+  {
+   "key": "k-ebeni1662",
+   "target": "ebeni1662",
+   "how": "rebuilt from",
+   "note": "Recovered on R4947 and R4945, frozen and time-stamped, then applied to R4946: 0.690 of 113 test words against 0.062 for the best scrambled key."
+  },
+  {
+   "key": "k-dudout-albornoz-k1",
+   "target": "ronquillo1645",
+   "how": "adapted",
+   "note": "K1 (targets/albornoz1648/key_K1.tsv and targets/albornoz1646/key.tsv, the family also used in targets/fuente1645) extended from contemporary decipherments in FRIAS,C.28,D.1: 160 entries, 42 of them new; 115 of 123 cipher words. The folder is kept separate from albornoz1646 and fuente1645"
+  },
+  {
+   "key": "k-eck1532",
+   "target": "eck1532",
+   "how": "read unchanged",
+   "note": "the sheet of 11 February 1532 applied to the letter of 8 December 1532 and confirmed by the clear copy of the time (ff. 142r-142v); 274 of 290 words exact"
+  },
+  {
+   "key": "k-tomokiyo-delahaye1667",
+   "target": "delahaye1665",
+   "how": "adapted",
+   "note": "chart plus 7 values from clerk glosses on Colbert 144 ff. 483r-484v and 21 values recovered from context (marked, not counted as read); 1,820 of 2,268 cipher words over four letters on the strict count"
+  },
+  {
+   "key": "k-escontria1902",
+   "target": "escontria1902",
+   "how": "rebuilt from",
+   "note": "174 numbers aligned with the typed decipherment, 24 of 27 cipher words"
+  },
+  {
+   "key": "k-campos1897",
+   "target": "campos1897",
+   "how": "rebuilt from",
+   "note": "seven telegrams of 3-28 January 1897, 88 of 104 cipher words"
+  },
+  {
+   "key": "k-toreno1897",
+   "target": "toreno1897",
+   "how": "rebuilt from",
+   "note": "51 telegrams in 16 Claves, 898 of 1,039 cipher words"
+  },
+  {
    "key": "k-marinus1641",
    "target": "marinus1641",
    "how": "rebuilt from",
@@ -15270,6 +15409,42 @@
  "source_links": [
   {
    "source": "s-cyphersolver",
+   "key": "k-moscow1920no356"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-kopp1920no627"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-benigni05"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-teleki1678"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-ebeni1662"
+  },
+  {
+   "source": "s-tomokiyo",
+   "key": "k-tomokiyo-delahaye1667"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-escontria1902"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-campos1897"
+  },
+  {
+   "source": "s-cyphersolver",
+   "key": "k-toreno1897"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-marinus1641"
   },
   {
@@ -18118,6 +18293,31 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-kopp1920",
+   "target": "moscow1920no356",
+   "note": "33 held SALAMBO orders tried unchanged on this telegram; all missed."
+  },
+  {
+   "key": "k-kopp1920",
+   "target": "kopp1920no627",
+   "note": "33 held SALAMBO orders tried unchanged on this telegram; all missed."
+  },
+  {
+   "key": "k-teleki1678",
+   "target": "benigni05",
+   "note": "the five keys compared: at most 1 of 19 shared numbers has the same letter"
+  },
+  {
+   "key": "k-diaz-reyes1886",
+   "target": "escontria1902",
+   "note": "the presidential code runs from 150 to 6300 and does not cover these numbers (1-64, 89)"
+  },
+  {
+   "key": "k-toreno1897",
+   "target": "campos1897",
+   "note": "the Clave A-Z table of the same bundles, all 26 shifts at both digit offsets, gives nothing (toreno1897 NOTES, negative screen)"
+  },
   {
    "key": "k-frankfurt256-albam-atbash",
    "target": "frankfurt256",

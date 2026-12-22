@@ -1,6 +1,6 @@
 # Le Figaro L. R. G. / L. G. R. Personal Notices Series (1879–1882; 11 Notices)
 
-Status: read in part (142/155 words = 91.6% exact across 11 L. R. G. / L. G. R. notices, 13 holes; 710/716 units exact in mechanical replay, plus one open code: the printed `o` in cat. 5740).
+Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva, 6 Dec 2026). Measured: read in part (142/155 words = 91.6% exact across 11 L. R. G. / L. G. R. notices, 13 holes; 710/716 units exact in mechanical replay, plus one open code: the printed `o` in cat. 5740).
 
 ## 1. Series consolidation & prior work
 - Consolidates the 11 L. R. G. notices (`5845`, `5849`, `5851`, `5853`, `5856`, `5862`, `5863`, `5566`, `5740`, `5741`, `5742`; superseding `#2861`–`#2865`, `#2867`–`#2868`, `#2879`, `#2892`) into one folder per `#2495` point 5.

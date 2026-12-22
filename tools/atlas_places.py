@@ -15,6 +15,12 @@ ATLAS = ROOT / 'docs' / 'atlas.json'
 
 # places added with the 25 Oct 2026 backfill (lat, lon); names are what the atlas shows
 NEW_PLACES = {
+    'San Luis Potosí': [22.152, -100.976],  # escontria1902: Governor Escontría's telegram of 28 Jan 1902
+    'Manzanillo, Cuba': [20.343, -77.117],  # toreno1897, campos1897: telegrams of January 1897
+    'Santiago de Cuba': [20.021, -75.829],  # toreno1897
+    'Sancti Spíritus': [21.930, -79.443],  # toreno1897
+    'Ciego de Ávila': [21.840, -78.762],  # toreno1897
+    'Cienfuegos': [22.146, -80.436],  # toreno1897
     'Zurich': [47.3769, 8.5417],  # marinus1641: Carl Marinus, Swedish resident at Zurich, 1641
     'Dillenburg': [50.7417, 8.2869],  # nassau1525: Wilhelm of Nassau-Dillenburg, letters of 1523 and 1525
     'Lampazos': [27.025, -100.506],  # guerra1913: Lampazos de Naranjo, Nuevo León, telegram of 22 Nov 1913

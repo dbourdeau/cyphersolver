@@ -1,6 +1,6 @@
 # Le Figaro personal advertisement (AF), 1895-07-11 (catalogue 6178)
 
-Status: read in part (3/11 words = 27.3% exact in replay; 8 marked telegraphic abbreviations; 27/32 units exact).
+Status: no write-up (read from existing decipherment; by Daniel Navarro Leiva). Measured: read in part (3/11 words = 27.3% exact in replay; 8 marked telegraphic abbreviations; 27/32 units exact).
 
 ## Overview
 - **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1895/18950711-AF.jpg` (`SHA-256: daafd5de558bc91e28432bd1f03a1000662fc960b8df83420d42e10431579bc2`, linked in `sources.tsv`; not redistributed).

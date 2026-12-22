@@ -13,7 +13,7 @@
       "route": "Antonio Ronquillo Briceno y Cuevas de Velasco (Rome) -> Diego de Saavedra Fajardo (Munster)",
       "places": {
         "from": "Rome",
-        "to": "Munster"
+        "to": "Münster"
       },
       "language": "Spanish",
       "pages": 2,
@@ -145,6 +145,12 @@
       "kind": "verification",
       "what": "Review round 21 (PR #2981, AI agent review): replay, verify script and controls (z = 8.27) rerun and reproduce; the Spanish read as sentences against the translation, grade B, 115 of 123 words. Status set to \"read in part, open avenues\" (code 109 and glyph 7 on f201r L11 still workable). The scans were not opened (PARES 403).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Write-up look at PARES frame 201 in the browser (AI agent, with the transcription beside it): the cipher of f201r from the end of L13 to L21 (after the clear words del Conde de Trautmansdorf) compared sign by sign with transcriptions/6184.txt. It agrees except for two signs that look different (L16 fourth sign u for c; L21 R for 4). Neither was changed; both are listed in NOTES, Transcription doubts, for the contributor. L09-L12 (under the bleed-through) and frame 202 were not compared.",
+      "result": "partial"
     }
   ],
   "outcome": {

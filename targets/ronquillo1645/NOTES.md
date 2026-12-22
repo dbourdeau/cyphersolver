@@ -2,7 +2,7 @@
 
 Status: read in part, open avenues (115 of 123 whole cipher words = 93.5%, externally witnessed values only; 247 of 258 cipher tokens = 95.7% mechanically mapped; 0 unmarked, 0 unread, 0 marked).
 
-The scans are linked. Republication rights were not verified (Archivo Historico de la Nobleza / PARES 3964726, ff. 006-014, 029-039, 043-045, 195-204 (33 frames); images are not redistributed here).
+The scans are linked. Republication rights were not verified (Archivo Historico de la Nobleza / PARES 3964726, ff. 006-014, 029-039, 043-045, 195-204 (33 frames); images are not redistributed in this folder). The site page shows one credited crop of frame 201, as the albornoz1648 page does (review round 21, 21 Dec 2026).
 
 ## Document
 
@@ -50,6 +50,8 @@ Checked 21 Dec 2026 across `catalogue.json`, `results.json`, `targets/*`, 62 ope
 - `ec?` -> `ec` (`f202l L08`) - read: `ec` (`le`); checked: image, decode; 16x zoom confirms clean `ec` at right margin after `250` (`Rey`).
 - `8? 168?` -> `8 168` (`f202l L12`) - read: `8 168` (`d`, `Frances`); checked: image, decode; 16x zoom confirms foreground `8` and `168`.
 
+- `c` (`f201r L16`, fourth sign) - read: `c` (n); checked: image, decode; frame 201 opened on PARES for the write-up (21 Dec 2026, AI agent, with the transcription beside it): the sign looks like `u` (m in the key), which would give *combeniencia* for *conbeniencia*. Not changed; to be confirmed by the contributor.
+- `4` (`f201r L21`, sign after `h 20`) - read: `4` (g); checked: image, decode; same look at frame 201: the sign looks like `R` (s in the key), as in `38 R 26` on L19, not like the `4` of L18; the word needs g (*gran*). Not changed; if `R` is right, the word would have to be marked `[g]ran` and the count would be 114 of 123.
 - `21? 24? 16` -> `21 24 16` (`f201r L09`) - read: `oyr`; checked: image (`f200r` `-191r-` optical filter), decode, witness (`f030r`/`f032r` `24 = y`).
 
 ## Remaining gaps

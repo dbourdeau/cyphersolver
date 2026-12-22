@@ -18,7 +18,7 @@ Context (general, not from this file): Charles V passed the winter of 1532-33 in
 
 ## The system and the key
 
-A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 62 distinct signs occur in the letter.
+A homophonic substitution with a nomenclator, Early New High German, no word division. key.tsv lists 85 entries: 2-4 signs for most letters, signs for ch, ff, ll, sch, nn, rr, ss and st, word signs (ich, und, will, hab, hat, ist, auch, das), name signs (Babst, Kayser, Franckreich, Bayern, Sachsen, Hessen, K. Ferdinand, Wirtenberg, Engelland, Ungarn, Pfaltz, Meintz) and 14 nulls (one entry, NULL). 59 distinct signs occur in the letter.
 
 The key sheet is in the same file (scans 0006-0010, dated 11 February 1532). The crossed oval (θ), 58 times in the letter and always where the clear copy has s, is on the sheet as the main sign for s (scan 0009, column s), as Brice Dudout pointed out; it is entered as S3. An earlier version of this folder had it as taken from the clear copy only. Three 4-shaped signs (a, f, i) and the hooked ψ-sign (d, and ch) are told apart in places only by the clear copy; NOTES "Transcription" and the doubts below say where.
 
@@ -36,7 +36,7 @@ The copy (f.142r-142v) follows the cipher closely. Where they differ:
 - f140r.L21: cipher "pei Bayern gehebt", copy "an Bayrn gehabt".
 - f140v.L06-L07: the copy has "mich verstendigen, wer von fursten in dem bund".
 - f140v.L11: the copy has "Keiser plelt sehr umb Beyern, hat ytz den bundt zuerstrecken". The first reading of the copy ("Pfaltz steet umb ein itz den pund") was wrong, and the first cipher transcription had followed it; the blind readers, who saw Bayern and hat, were right.
-- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not in the cipher.
+- The copy's "Pro secundo", "Pro tertio", "Pro quarto", "Pro quinto" are not enciphered, but they are on the cipher page: f.140r has "pro secundo", "pro tertio", "pro quarto" and "pro quinto" in clear Latin, on lines L07 (before "Ist Bayern bericht"), L15 (before "So hat"), L19 (before "So[ll]en e.f.g.") and L24 (before "Ist der iung") (seen on scan 0148 for the write-up, 21 Dec 2026). transcription.txt and reading.md hold the cipher signs only and leave these clear words out; the word count is not affected. An earlier version of this note said they were not in the cipher letter.
 - Spelling: the cipher writes "konik", "uorergangne", "eruolgen", "wirdet", "wegk", "wellen", "zu Kayser", "puntnus", "wirtenwergisch", "unterteniger", "niemanz", where the copy has "konig", "vorgangne", "erfolgen", "werde", "weg", "wollen", "zum Kayser", "pundtnus", "wirtembergisch", "underthaniger", "niemants". The reading keeps the cipher's spelling.
 
 clear_copy.txt is a first-pass diplomatic reading by one reader (Claude) with holes marked [?].
@@ -77,7 +77,7 @@ After the merge the two open lines and the marked words were read again on enlar
 - SS (f140v.L12, "commissari") - read: SS; checked: image, decode, transcription; read before as two round s signs; W. Williams (round 2): neither example.
 - E3 (f140r.L03, "gegen") - read: E3; checked: image, decode, transcription; W. Williams chose G2 in round 3 and E3 in eye check 4, with better-centred examples; E3 kept.
 - FF and Q2 where the copy has ll (f140r.L25 "soffe", f140r.L19 "soqen") - read: FF, Q2; checked: image, decode, transcription; all three are "sollen/solle"; the reading marks [ll]; the third, f140v.L12, is an ɔ with a dash, the key's LL (tie-breaker and W. Williams agree; "sollen" now reads exactly); the r25 sign is a bare ɔ like the ff of "uerhoffe" in the same line (W. Williams, round 3), so the clerk wrote the ff sign for ll there.
-- R2 (f140r.L09 "warumb", f140r.L11 "uertrag") and A4 (f140r.L02 "tag") - read: R2, R2, A4 (W. Williams, round 3); checked: image, decode, transcription; the tie-breaker had read the Wirtenberg sign, E4 and D1 here; W. Williams, blind and with examples of both, chose the r and a signs; his reading is kept and the disagreement recorded.
+- R2 (f140r.L09 "warumb", f140r.L11 "uertrag") and A4 (f140r.L02 "tag") - read: R2, R2, A4 (W. Williams, round 3); checked: image, decode, transcription; the tie-breaker had read the Wirtenberg sign, E4 and D1 here; W. Williams, blind and with examples of both, chose the r and a signs; that reading is kept and the disagreement recorded.
 - clerk's forms confirmed (f140r.L12, L14, L21, L28; f140v.L12, L14, L15, L18) - read: as transcribed; checked: image, decode, transcription; round 3 confirmed the signs and the copy still differs (clerk's slips or forms the key does not give): f140r.L12 M1 for n (erpiete[n]); f140r.L21 A1 for p ([p]otschaft); f140r.L28 and f140v.L15 L1 for u (N[u]n, mein[u]ng); f140v.L14 N1 for s (alle[s]); f140v.L12 F1 for c, f140v.L18 Q2 for i (W. Williams: neither or can't tell); f140r.L14 the sign before g (W. Williams: neither the null nor the crossed oval; the tie-breaker: crossed oval, s).
 - K2 H1 (f140v.L10, "zukhomen") - read: two signs, k and h; checked: image, decode, transcription; W. Williams (eye check 4): the h sign.
 - end of f140v.L06 (T1 E1 N1 D1 I2 G2 E3 N1 W2 E1 R2 U4 O1 N1) - read: uerstendigen wer uon; checked: image, decode, transcription; the line runs towards the binding.
@@ -104,7 +104,7 @@ After the merge the two open lines and the marked words were read again on enlar
 
 ## Cross-check by Brice Dudout (PR #2804, 21 Dec 2026)
 
-Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. He agrees on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On his points:
+Brice Dudout read the key sheet of 11 February 1532 independently and compared it with key.tsv. The two agree on all 14 nulls, the 8 double-letter signs, the 12 name signs and most letters. On the points raised:
 
 - s: θ is on the sheet under s (scan 0009, checked). S3 now cites the sheet; the reading does not change.
 - r / i: on the sheet a plain cross stands under i and a cross with a small loop under r. In this letter the cross is r throughout (as the clear copy shows); I3, the i form, is not used in the letter. No change to the reading.

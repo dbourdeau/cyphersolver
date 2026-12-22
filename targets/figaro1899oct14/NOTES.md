@@ -1,6 +1,6 @@
 # Le Figaro P. cipher notice, 1899-10-14 (catalogue 7227)
 
-Status: read in part (3/13 words = 23.1% exact in replay; 10 marked telegraphic abbreviations; 33/34 units exact).
+Status: no write-up (read from existing decipherment; by Reinhard, 29 Nov 2026, with reservations, and Daniel Navarro Leiva, 6 Dec 2026). Measured: read in part (3/13 words = 23.1% exact in replay; 10 marked telegraphic abbreviations; 33/34 units exact).
 
 ## Overview
 - **Source**: Didier Müller Gallica crop `https://www.apprendre-en-ligne.net/crypto/Figaro/1899/18991014-P.jpg` (`SHA-256: 14bb10c1f619b8f13afebf1cfcb03fa7493d989ef206f456dc8a0da871a20e9e`, linked in `sources.tsv`; not redistributed).
