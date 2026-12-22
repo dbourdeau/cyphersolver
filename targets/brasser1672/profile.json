@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "brasser1672",
- "title": "Theodore Brasser to Johan de Witt, Hameln, 3 July 1672: Waldeck's offer to raise a corps, in a letter-swap cipher (Nationaal Archief 3.01.17, inv. 1624)",
+ "title": "Theodore Brasser to Johan de Witt, 1672: four letters in his letter-swap cipher, among them Waldeck's offer of 3 July (Nationaal Archief 3.01.17, inv. 1624)",
  "documents": [
   {
    "id": "dewitt",
@@ -32,6 +32,99 @@
     "source": "Nationaal Archief scan 140 of inv. 1624, 3,000 px wide, with two crops at full resolution",
     "image_quality": "good",
     "notes": "Two AI readers, the second without sight of the first or of the text; eight differences, settled on the image."
+   }
+  },
+  {
+   "id": "may1672",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1624, scans 108-113 (cipher on scan 110, right page)",
+   "date": "7/17 May 1672",
+   "year": 1672,
+   "country": "Germany",
+   "route": "Bruchhuijsen -> The Hague",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of the time on it and no duplicate found."
+   },
+   "length": {
+    "tokens": 235,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_may1672.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief, full-resolution scans (5,000 px)",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second blind (no key, no first reading); differences settled on the image."
+   }
+  },
+  {
+   "id": "june1672",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1624, scans 129-132 (cipher on scan 129, right page)",
+   "date": "21 June 1672",
+   "year": 1672,
+   "country": "Germany",
+   "route": "Celle -> The Hague",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "No decipherment over the cipher; a duplicate of the letter in clear follows on scans 130 right - 131 right (used only as a check)."
+   },
+   "length": {
+    "tokens": 229,
+    "distinct": 21,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_june1672.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief, full-resolution scans (5,000 px)",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second blind (no key, no first reading); differences settled on the image."
+   }
+  },
+  {
+   "id": "feb1672dup",
+   "read": "read in part",
+   "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Grand Pensionary Johan de Witt), inv. 1624, scans 33-35 (a duplicate in a clerk's hand; cipher on scans 33 right and 34 left)",
+   "date": "9 February 1672",
+   "year": 1672,
+   "country": "Germany",
+   "route": "Hannover -> The Hague",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The original of this letter (scans 26-30) carries the decipherment of De Witt's office between the lines; not used here."
+   },
+   "length": {
+    "tokens": 87,
+    "distinct": 18,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_feb1672dup.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief, full-resolution scans (5,000 px)",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second blind (no key, no first reading); differences settled on the image."
    }
   }
  ],
@@ -193,10 +286,10 @@
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.944,
+  "fraction_read": 0.895,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "187 of 198 cipher words of reading_dewitt.md by count_words.py (COUNTS.json); every word with a doubtful or corrected letter is a hole.",
+  "fraction_read_source": "263 of 294 cipher words over the four letters by count_words.py (COUNTS.json): 3 July 187 of 198, May 31 of 40, June 30 of 39, duplicate of February 15 of 17; every word with a doubtful or corrected letter is a hole.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -250,6 +343,51 @@
     "cipher_words": 198,
     "holes": 11,
     "summary": "Brasser reports that the Count of Waldeck offers to raise a corps in Germany at the States' cost in some prince's name, warns that in winter the enemy may break into Holland and attack the towns over the ice, and asks that his interests be remembered.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "may1672",
+    "label": "Brasser to De Witt, 7/17 May 1672",
+    "transcription": "transcription_may1672.txt",
+    "decryption": "decryption_may1672.txt",
+    "reading": "reading_may1672.md",
+    "translation": "translation_may1672.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.775,
+    "cipher_words": 40,
+    "holes": 9,
+    "summary": "Brasser reports in cipher that the Duke, as soon as there is a prospect of an alliance, will send an extraordinary embassy to Spain to help persuade that crown to break with France.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "june1672",
+    "label": "Brasser to De Witt, Celle, 21 June 1672",
+    "transcription": "transcription_june1672.txt",
+    "decryption": "decryption_june1672.txt",
+    "reading": "reading_june1672.md",
+    "translation": "translation_june1672.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.769,
+    "cipher_words": 39,
+    "holes": 9,
+    "summary": "Brasser reports in cipher that the Emperor has resolved to help the Elector of Brandenburg with fifteen thousand men without waiting for the Elector's own notification, and that the Republic's holding out would weigh with the Duke.",
+    "clear_markup": "{}"
+   },
+   {
+    "doc": "feb1672dup",
+    "label": "Brasser to De Witt, duplicate of 9 Feb 1672 (Hannover)",
+    "transcription": "transcription_feb1672dup.txt",
+    "decryption": "decryption_feb1672dup.txt",
+    "reading": "reading_feb1672dup.md",
+    "translation": "translation_feb1672dup.md",
+    "language": "nl",
+    "state": "read in part",
+    "read_share": 0.882,
+    "cipher_words": 17,
+    "holes": 2,
+    "summary": "Two short passages: the Duke's opinion of the States, and that he would not negotiate without being at the same time in a posture of defence.",
     "clear_markup": "{}"
    }
   ]

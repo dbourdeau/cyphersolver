@@ -3,81 +3,117 @@
  "sources": {
   "key": "key.tsv",
   "transcription": [
-   "transcription_dewitt.txt"
+   "transcription_dewitt.txt",
+   "transcription_may1672.txt",
+   "transcription_june1672.txt",
+   "transcription_feb1672dup.txt"
   ],
   "reading": [
-   "reading_dewitt.md"
+   "reading_dewitt.md",
+   "reading_may1672.md",
+   "reading_june1672.md",
+   "reading_feb1672dup.md"
   ]
  },
  "word_basis": "words of the reading in the cipher passages",
  "words": {
-  "exact": 198,
+  "exact": 281,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 9,
+  "marked": 23,
   "silent": 0,
   "dropped": 0,
-  "unread": 0,
+  "unread": 3,
   "no-value": 0,
   "added": 0,
-  "counted": 207,
-  "exact_pct": 95.7,
-  "exact_iy_pct": 95.7,
-  "exact_iy_polyphony_pct": 95.7,
+  "counted": 307,
+  "exact_pct": 91.5,
+  "exact_iy_pct": 91.5,
+  "exact_iy_polyphony_pct": 91.5,
   "unmarked_pct": 0.0
  },
  "units": {
-  "exact": 1077,
+  "exact": 1597,
   "i/y": 0,
   "polyphony": 0,
-  "marked": 11,
+  "marked": 23,
   "silent": 0,
   "dropped": 0,
-  "unread": 0,
+  "unread": 13,
   "no-value": 0,
   "added": 0,
-  "counted": 1088,
-  "exact_pct": 99.0,
-  "exact_iy_pct": 99.0,
-  "exact_iy_polyphony_pct": 99.0,
+  "counted": 1633,
+  "exact_pct": 97.8,
+  "exact_iy_pct": 97.8,
+  "exact_iy_polyphony_pct": 97.8,
   "unmarked_pct": 0.0
  },
  "lines_without_reading": [],
  "reading_lines_without_transcription": [],
  "declared_polyphony": {},
  "values_read_per_sign": {
+  "d": {
+   "d": 90,
+   "t": 1
+  },
   "t": {
-   "e": 231,
-   "d": 2
+   "e": 337,
+   "d": 3
   },
   "o": {
-   "g": 22,
-   "b": 1
+   "g": 33,
+   "b": 2
+  },
+  "u": {
+   "r": 99,
+   "n": 1
+  },
+  "rr": {
+   "w": 20,
+   "u": 1
   },
   "i": {
-   "l": 31,
+   "l": 38,
    "i": 1
   },
   "c": {
-   "c": 34,
-   "t": 1
+   "c": 49,
+   "t": 4
   },
   "e": {
-   "t": 80,
-   "e": 1
+   "t": 113,
+   "e": 1,
+   "i": 1
   },
   "l": {
-   "i": 91,
-   "e": 2,
+   "i": 139,
+   "e": 3,
    "c": 1
   },
+  "g": {
+   "o": 84,
+   "h": 1
+  },
   "x": {
-   "k": 1,
-   "x": 1
+   "x": 2,
+   "k": 1
   }
  },
  "most_values_on_one_sign": 3,
- "values_read_per_sign_3_times_or_more": {},
- "most_values_on_one_sign_3_times_or_more": 1,
+ "values_read_per_sign_3_times_or_more": {
+  "t": {
+   "e": 337,
+   "d": 3
+  },
+  "c": {
+   "c": 49,
+   "t": 4
+  },
+  "l": {
+   "i": 139,
+   "e": 3
+  }
+ },
+ "most_values_on_one_sign_3_times_or_more": 2,
  "folding": "case, accents, punctuation dropped; u=v, i=j; i/y counted apart"
 }

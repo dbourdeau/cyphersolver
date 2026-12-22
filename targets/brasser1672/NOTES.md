@@ -1,6 +1,6 @@
-# Theodore Brasser to Johan de Witt, Hameln, 3 July 1672: Waldeck offers to raise a corps for the Dutch (Nationaal Archief 3.01.17, inv. 1624)
+# Theodore Brasser to Johan de Witt, 1672: four letters in his letter-swap cipher, among them Waldeck's offer of 3 July (Nationaal Archief 3.01.17, inv. 1624)
 
-Status: read in part by the strict count, 187 of 198 cipher words (94.4%). The sense is complete: the eleven holes are nine slips of the writer, one letter in the fold and one letter that may be t or b; a second copy has all eleven words. Not in the catalogue before.
+Status: read in part. Over the four letters 263 of 294 cipher words (89.5%) by the strict count. The letter of 3 July, the main text: 187 of 198 cipher words (94.4%). The sense is complete: the eleven holes are nine slips of the writer, one letter in the fold and one letter that may be t or b; a second copy has all eleven words. Not in the catalogue before.
 Key state: recovered. Five pairs of letters change places; the other letters stay as they are. No code words, no nulls, word gaps kept.
 
 ## How the cipher works
@@ -58,6 +58,24 @@ Waldeck has asked Brasser whether the States General would let a corps be raised
 
 "Sijne Ex." is Waldeck. "These princes" are taken to be the dukes of Brunswick-Lüneburg, at whose courts Brasser was.
 
+## Three more letters in the same cipher
+Brasser wrote to De Witt in this cipher from January 1671 to July 1672 (inv. 1623 and 1624). On most of those letters De Witt's office wrote the decipherment between the lines or in the margin, so they were read at the time; they are listed below and not packaged. Three more have no decipherment on them and are read here. For each we say what the time had: nothing is called unread that a reader of 1672 could read.
+
+| letter | where | cipher words | read | share | what existed in 1672 |
+|---|---|---|---|---|---|
+| 7/17 May 1672, Bruchhuijsen | scans 108-114, cipher on 110 right | 40 | 31 | 0.775 | no decipherment on it; no duplicate found |
+| 21 June 1672, Celle | scans 129-132, cipher on 129 right | 39 | 30 | 0.769 | no decipherment over the cipher; a duplicate in clear on scans 130 right - 131 right |
+| 9 February 1672, Hannover: the duplicate | scans 33 right - 35 left, cipher on 33 right and 34 left | 17 | 15 | 0.882 | the original (scans 26-30) carries the office's decipherment between the lines |
+
+- **How they were read.** Each cipher line was transcribed twice: A by a reader who knew the key, B by a second AI reader without the key or A (`B` worked from the archive's full images). They differed in 14 cipher words in the May letter (A had missed its first cipher line), 14 in the June letter and 4 in the duplicate; each was settled on the full image before decoding (B was right more often than A; where neither could be confirmed the letter is marked doubtful). Doubtful letters that could not be settled make their word a hole: "apparentie" and "omme" (May), "desen" (June), "beneficium" (duplicate).
+- **The duplicate and the office's text were used only as a check.** The June letter's clear duplicate agrees with our reading wherever both have the passage ("dat den Keyser sich geresolveert hadt met 15000 man den Churfurst van Brandenburg bij te springen", "indien de Republyck het eenigen tijt dragende kost houden, van grote operatie bij desen Hartoch"); every word that only the duplicate could supply stays a hole. The original of the February letter was not opened for the reading.
+- **The writers slip often.** Most holes are letters left in clear or a letter for its neighbour in the swap ("wan" for van, "absolude", "repuglicq", "grooce"). The May letter has three words the key gives but that we cannot read as Dutch ("wue homot", "heiit"), shown as [..].
+- **Clear words inside the runs.** "den" (June, scan 129 L04), "in" (duplicate, scan 34 L13) and "hebben" (duplicate, scan 33 L27) are written in clear inside cipher runs, like "ick" in the letter of 3 July; they are not counted.
+- **Whole letters.** `letter_may1672.md`, `letter_june1672.md` and `letter_feb1672dup.md` give each whole letter in Dutch and English, the clear text from one reading of the full images by an AI reader (not checked by a second reader) and the cipher in our reading.
+
+### Brasser's other letters in this cipher, deciphered at the time (listed, not packaged)
+Inv. 1623 (January-March 1671): scans 2-3, 6-10, 13-15, 18-29, decipherment mostly in the margin. Inv. 1624 (January-July 1672): scans 6-10, 13-14, 16-21, 23-27, 35, 37, 39-41, 44, 51-52, 54-57, 66 and 81, decipherment mostly between the lines. Source: a page-by-page survey of inv. 1622-1624 by eye, 21 Dec 2026; one decipherment (inv. 1624 scan 9) checked against the key on the image. Inv. 1622 (Brasser's letters to the States of Holland, January-August 1672) has no cipher.
+
 ## Who read them before
 De Witt's office had the key and used it: Brasser wrote to De Witt in this cipher through 1671 and 1672, and on most of those letters (3.01.17 inv. 1623 and 1624) the decipherment stands between the lines or in the margin in another hand, with this key (checked on inv. 1624, scan 9: "rubnckullck" with "Vranckrijck" in the margin, "hbtu hg mg rbn" with "Haere Ho: Mo: van" above it, "otrgiotn" with "gevolgen"). This letter of 3 July has no decipherment on it. The text itself was read in July 1672 by the States General's clerk, in the other cipher. We found no print of either: five web searches, and the repository's own catalogue, leads and targets. R. Fruin and N. Japikse, *Brieven aan Johan de Witt* (Werken van het Historisch Genootschap, 1919-1922), is the likeliest place for a print; we found no free full text of it and have not seen it. Nor have we seen R. Peeters and I. Huysman, *Johan de Witt en het Rampjaar* (2022), a selection of letters.
 
@@ -92,7 +110,7 @@ Two AI readers transcribed the page, the second without seeing the first or know
 - Nine words with a slip of the writer (L07, L09, L10, L12, R03, R05, R06, R09, R16) - blocker: nothing outside can lift them; the second copy shows what was meant.
 
 ## Escalation
-- [ ] siblings: inv. 1622, 1623 and 1624 were looked through page by page (21 Dec 2026). Brasser used this cipher in his letters to De Witt from January 1671 (inv. 1623, 22 pages) to July 1672 (inv. 1624, 37 pages); inv. 1622 has none. Most carry a decipherment of the time. Without one: inv. 1624 scan 110 (right page, a letter of about May 1672), scans 33-34 (a duplicate of the letter of 26 January/5 February 1672, whose original on scans 25-27 is deciphered) and this letter; scan 129 (17 June 1672) has no decipherment over the cipher, but a duplicate of the letter in clear follows on scans 130-131. These letters are not yet transcribed or counted here.
+- [x] siblings: inv. 1622, 1623 and 1624 were looked through page by page (21 Dec 2026); the three letters without a decipherment of the time are read here (see above).
 - [x] print: two web searches; Japikse's edition not opened.
 - [x] known-keys: not needed; the swap table is complete for the letters that occur.
 - [x] retry: the places in the two tables looked at again on enlarged crops, L01-L04, L10-L12 and R01-R05, 21 Dec 2026; then every hole and both doubtful letters again on the archive's full image (5,000 pixels), by a second session that did not make the transcriptions. That look made R02 a hole and confirmed the other ten.

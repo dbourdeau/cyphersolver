@@ -1,0 +1,3 @@
+# Brasser to De Witt, Hannover, 9 February 1672, duplicate (scans 33-34): English of the two passages in cipher. [ ] = rests on a word with a slip or a doubtful letter. The whole letter is in letter_feb1672dup.md.
+1. ... the opinion would have, and of Their High Mightinesses, as by the [beneficium] ordinis ...
+2. ... negotiate without being at the same time in a posture [of] defence.
