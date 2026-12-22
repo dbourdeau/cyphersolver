@@ -1,6 +1,6 @@
-# compare transcriptions A (wien777/data) and B (independent) of nos 5 and 6, group by group
+# compare transcriptions A (data/) and B (independent, transcription_b/); run from verification/ of nos 5 and 6, group by group
 import re,sys,csv
-A0='data/';B0='../wien777-transcription-B/'
+A0='data/';B0='transcription_b/'
 def loadA(n):
     r=[]
     for p in (n,n+'b'):
