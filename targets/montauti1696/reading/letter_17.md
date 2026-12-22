@@ -1,0 +1,18 @@
+# Letter 17: Florence, 18 August 1696 (f. 377r-v). Reading in the spelling of the cipher.
+# ‹ › = in cipher (all else is written in clear in the letter and not counted). Inside ‹ ›: the letters are those the key
+# gives for the numbers as transcribed and divided in decryption/letter_17_numbers.tsv, so the spelling is the clerk's
+# (double letters often single, u for v). [x] = a letter or word the numbers do not give (supplied, or the numbers there give
+# something else); [..] = figures that no reading uses; [65] = a code number with no known value; † = the numbers give these
+# letters but they make no sure word. Where a figure that is a word code in the key (2 questo, 3 quello) falls inside a word,
+# the key's output is printed with that code's value set off by middle dots and the word marked †: ga·questo·one† stands for
+# Gastone, where the clerk wrote 2 for s and t (the English gives the word, marked). Every word with [ ], a code without value
+# or † is counted as a hole; a word all of whose letters the key gives still counts when a figure left over ([..]) stands
+# next to it.
+
+New reading (22 Dec 2026): two blind transcriptions, the second from the full-size images, differences settled on the image.
+
+Signor Abate. ‹Mi mancano le lettere di V.S.› col solito Ordinario ‹di questa setimana e non [sapendo] a che atribuirne la [cagione] per[ch]è se non fose di avermi› ella ‹pochi giorni prima scrito› col ritorno di ‹Gasparino mio stafiere›; ‹mi nasce quale›.‹che sospeto che› potessero aver ‹mese le mani costì s† [76] la questa di V.S., il che non voglio credere›, per cavarne ‹lume delo stato in cui› veramente (?). ‹si trovi il consaputo trattato dell matrimonio›; onde io ad ogni buon fine ‹non reputo prima che mi capitino nuove lettere di V.S. e mi dilucidino la vera causa dellinterompimento dell› consueto ‹nostro cartegio›, ‹di arischiare le lettere mi'e dell Principe Gio. Gastone [responsive] a quelle dela Serenissima Principesa [spoesa]† et dell Conte di li·matrimonio·au†› intenzionatele (?) ‹per questa sera›, la settimana scorsa dovendo ‹ese venire in chiaro et con› dal particolarità ‹che tanto basterebe a› far vedere a' ‹chi ne auese curiosità, il [grado] in che siamo di sanegio†›. E per altro ‹una setimana più di indugio› per un fine massime che da Lei si può sempre far valere per molto rilevante, ‹esendo di cautelarsi per la questo·egreteza†›, pare che non sia per arrecar pregiudizio né far ‹aprender disa·questo·eenzione† per la parte nostra›. Per altro ‹le lettere istese› sarebbe‹ro state pronte, ' come io sia chiaritha et asicurata› un poco meglio ‹dale prime di V.S. non mancherò di trasme·questo·eergliele†›.
+
+Conforme le toccai con le precedenti mie, ‹sarei di pensiero di mandare V.S. a Duseldorf quando sarà tempo per asistere in mio nom·quale†] agli ati soleni et ala [stipulazione] dell trattato vero e reale di questo matrimonio›. E se bene ella potrà per se stessa credere, che io ‹le darei tute le asistenze› necessari‹e di [..] [..] che le potrà ocorere per [simeile]† funzione›, tuttavolta (?) stimo di ‹dirglielo espresamente›, e così l'assicuro che ‹da me le sarano soministrate tali asisten·questo·e†›, e V.S. potrà però ‹farne conto e mi acen·quale·ra† poi a suo tempo quello che vi sarà necesario›. Altro non mi occorre se non di ‹aspese† afe† con anzietà [le] direzioni di V.S. [circa]› quel tanto che ‹si dovr'ades'operare da noi di qua per la prosecuzione [dell'affare]›, secondo che con le passate mie ‹ne la ricercai più [particolarmente]›. E resto intanto con augurare a V.S. dal cielo vere contentezze. Di Firenze 18 Agosto 1696. Al piacere di V.S. [signature]
+
+Signor Abate Montauti. Vienna.
