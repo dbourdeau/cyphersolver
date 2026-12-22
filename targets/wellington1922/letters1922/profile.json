@@ -73,6 +73,42 @@
     "image_quality": "good",
     "notes": "Two passes by separate AI agents, the second blind; they agree letter for letter."
    }
+  },
+  {
+   "id": "DCXXI.5.442.1",
+   "read": "read",
+   "shelfmark": "CEHM-Carso, Fondo DCXXI Archivo de Félix Díaz, DCXXI.5.442.1 (archive record 91350)",
+   "date": "1922-04-07",
+   "year": 1922,
+   "country": "Mexico",
+   "route": "'M. Cortés' (cipher signature FPUWFV; pencil 'Cortez') -> 'José González', N. O. (Félix Díaz's cover name in this fondo)",
+   "places": {
+    "from": "probably Puebla (\"esta Ciudad\"; the junta and brigades of the State of Puebla)",
+    "to": "N. O. (New Orleans?)"
+   },
+   "language": "Spanish",
+   "cleartext_in_document": "interspersed",
+   "pages": 3,
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "partial": true,
+    "source": "An earlier reader in pencil: the cycle digits 3133133 over L1.01 and 'Dn. Mateo' under it; a row of 1s and 3s under L1.02; 'mejico' over L1.12; 'Cortez' under the signature. At least three runs read before us; compared after decoding, by our own account only (the pencil stands on the same images): they agree with the key's output."
+   },
+   "length": {
+    "tokens": 342,
+    "distinct": 25,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_DCXXI.5.442.1.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "CEHM-Carso viewer images DCXXI.5.442.1.0001-.0003",
+    "image_quality": "good",
+    "notes": "The 28 runs as settled for the registered test of 25 Nov 2026 (two passes, second blind); L1.13 rechecked on the image 22 Dec 2026. L1.03 sign 20: G typed over a narrower sign, G the top layer."
+   }
   }
  ],
  "system": {
@@ -101,7 +137,7 @@
  "conditions": {
   "prior_solution": {
    "exists": "partial",
-   "where": "Later-hand pencil and ink glosses over about ten runs of DCXXI.6.576.1 pp. 1-2 and a handwritten slip (.0001) give the clear of a few runs (compared after decoding, not used). Narváez (2015 pp. 123-127; 2019 pp. 364-369) discusses only the Wellington letter DCXXI.6.588.1 (the parent); neither letter is named or read in print as far as checked. CEHM catalogue 91616: 'incluye clave sin descifrar'.",
+   "where": "Later-hand pencil and ink glosses over about ten runs of DCXXI.6.576.1 pp. 1-2 and a handwritten slip (.0001) give the clear of a few runs (compared after decoding, not used). Narváez (2015 pp. 123-127; 2019 pp. 364-369) discusses only the Wellington letter DCXXI.6.588.1 (the parent); neither letter is named or read in print as far as checked. CEHM catalogue 91616: 'incluye clave sin descifrar'. DCXXI.5.442.1: an earlier reader's pencil (3133133 and 'Dn. Mateo' on L1.01, digits under L1.02, 'mejico' over L1.12, 'Cortez' under the signature) read at least three of its runs; compared after decoding.",
    "found": "before attempt",
    "used": false
   },
@@ -182,24 +218,48 @@
    "kind": "verification",
    "what": "All scripts rerun twice in the repository worktree (decrypt, count_words, test313, control_c1, control_c1b against ../, diagnostics): identical output both times and identical to the recorded files; decryption hashes unchanged.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key matching"
+   ],
+   "what": "DCXXI.5.442.1 (missed on 25 Nov on word coverage 0.383): the runs go wrong where a new word starts at a sign whose place in the 3-1-3 cycle is not +3; with the cycle restarted at every word (the rule WAINUT applied in targets/sanchez1922, PR #512; seen post hoc in ../ NOTES) every run reads. Rule written and hashed before it was run (contributor's record); a word-list segmentation under it mis-divided runs whose words the Santander list lacks (MEXICO, BRIGADAS); the division was then made by hand, each word decoding from its own first letter (division_DCXXI.5.442.1.tsv).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Share of the letter's 342 cipher letters in listed words of 4+ letters under the restart rule (word-list segmentation): real 0.667; 200 shuffles of the same letters median 0.023, max 0.070.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "DCXXI.5.442.1 read: 57 cipher words, 56 clean; one hole, MOVIMIENT{S/O} (L1.13: the typescript has V where R, the cipher of O, is due; checked on image .0002). An earlier reader's pencil (3133133 over L1.01 and 'Dn. Mateo' under it, digits under L1.02, 'mejico', 'Cortez') read at least three runs before us; it agrees with the key's output. 56 of 57 is over the read bar: the document is read; the folder stays read in part.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "validation": {
    "date": "2026-11-25",
    "verdict": "pass",
-   "notes": "Registered test (PLAN.md, frozen before decoding): key 313 passed on DCXXI.6.576.1 and DCXXI.8.731.1 (rank 1 of 19,683 shift triples, word coverage 0.708 and 0.645 against control maxima 0.075 and 0.118) and missed on DCXXI.5.442.1, 6.624.1, 7.647.1 and 7.657.2 (not read here; the misses do not rule the key out for them). Decoder check C1 failed as worded on cycle slips; C1b (added) reproduces all 60 runs of ../ (wellington1922)."
+   "notes": "Registered test (PLAN.md, frozen before decoding): key 313 passed on DCXXI.6.576.1 and DCXXI.8.731.1 (rank 1 of 19,683 shift triples, word coverage 0.708 and 0.645 against control maxima 0.075 and 0.118) and missed on DCXXI.5.442.1, 6.624.1, 7.647.1 and 7.657.2 (not read here; the misses do not rule the key out for them). Decoder check C1 failed as worded on cycle slips; C1b (added) reproduces all 60 runs of ../ (wellington1922). 22 Dec 2026: DCXXI.5.442.1, a registered miss, read after the fact with the cycle restarting at each word (not a registered pass)."
   },
   "class": "read in part",
   "key": "recovered",
   "method": "read after matching with key from external sources",
-  "method_basis": "Narváez's published key 313 for the sibling Wellington letter DCXXI.6.588.1 (2015 pp. 123-127; 2019 pp. 364-369), stated as a rule in ../key.txt, applied unchanged with the cycle running through each run as in ../.",
+  "method_basis": "Narváez's published key 313 for the sibling Wellington letter DCXXI.6.588.1 (2015 pp. 123-127; 2019 pp. 364-369), stated as a rule in ../key.txt, applied unchanged with the cycle running through each run as in ../. DCXXI.5.442.1 (22 Dec 2026): the same key with the cycle restarting at every word, the rule WAINUT applied in sanchez1922 (PR #512).",
   "contribution": [
    "transcription"
   ],
-  "fraction_read": 0.809,
+  "fraction_read": 0.824,
   "fraction_read_method": "measured",
-  "fraction_read_source": "487 clean words of an estimated 602 word places in the two letters (scripts/count_words.py): DCXXI.6.576.1 411 of 516, DCXXI.8.731.1 76 of 86; 487 of 576 (0.845) if each unread stretch counts as one word. A word with any changed, supplied, dropped or doubtful letter is a hole; unread stretches estimated from their letters.",
+  "fraction_read_source": "543 clean words of an estimated 659 word places in the three letters (scripts/count_words.py for two; DCXXI.5.442.1 counted from its reading, 56 of 57): DCXXI.6.576.1 411 of 516, DCXXI.8.731.1 76 of 86, DCXXI.5.442.1 56 of 57. A word with any changed, supplied, dropped or doubtful letter is a hole; unread stretches estimated from their letters.",
   "verification": [
    "statistical test",
    "historical consistency"
@@ -226,6 +286,13 @@
     "note": "two letters decrypted with Narváez's key and read, with AI agents",
     "date": "2026-11-27",
     "source": "pull request (this folder)"
+   },
+   {
+    "who": "lccompany",
+    "role": "key or decipherment used",
+    "note": "the per-word restart of key 313 (targets/sanchez1922, PR #512), used for DCXXI.5.442.1",
+    "date": "2026-11-12",
+    "source": "PR #512 (dbourdeau/cyphersolver)"
    }
   ],
   "texts": [
@@ -260,6 +327,22 @@
     "cipher_words": 86,
     "holes": 10,
     "cipher_markup": "CAPS"
+   },
+   {
+    "doc": "DCXXI.5.442.1",
+    "label": "'M. Cortés' to 'José González', 7 Apr 1922: 28 cipher runs, the cycle restarting at each word (WAINUT's sanchez1922 rule)",
+    "transcription": "transcription_DCXXI.5.442.1.txt",
+    "decryption": "decryption_DCXXI.5.442.1.txt",
+    "reading": "reading_DCXXI.5.442.1.md",
+    "translation": "translation_DCXXI.5.442.1.md",
+    "language": "es",
+    "state": "read",
+    "summary": "Cortés warns Félix Díaz that 'Dn. Mateo' is a fraud seeking money in Díaz's name, with false claims of thousands of armed men, five brigades in the State of Puebla and a railway secret; the junta's dates to start the movement (20 and 25 March) passed; Díaz's orders passed to Landeros's group and the chiefs of the Mixteca, to move with those of Oaxaca; talks in Mexico City with Don Pancho (rising in the north), Cintora, Dr Castillo, Pimentel and Gaudencio de la Llave.",
+    "note": "57 cipher words, 56 clean (0.982); one hole: MOVIMIENT{S/O}, a typing slip seen on the image. Read 22 Dec 2026, after the registered miss of 25 Nov.",
+    "read_share": 0.982,
+    "cipher_words": 57,
+    "holes": 1,
+    "cipher_markup": "CAPS"
    }
   ],
   "key_file": [
@@ -293,6 +376,6 @@
    }
   ],
   "fraction_read_unit": "words",
-  "notes": "Addition to targets/wellington1922 (one key per target: key 313 with the cycle running through each run). The parent's files are not changed. Andrew Beling decided on 25 Nov 2026 that the CEHM-Carso images may be used with AI readers; no image is committed."
+  "notes": "Addition to targets/wellington1922 (one key per target: key 313; the cycle runs on through each run in DCXXI.6.576.1 and 8.731.1 and restarts at every word in DCXXI.5.442.1). The parent's files are not changed. Andrew Beling decided on 25 Nov 2026 that the CEHM-Carso images may be used with AI readers; no image is committed."
  }
 }
