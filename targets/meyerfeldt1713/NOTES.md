@@ -40,7 +40,8 @@ transcribed and frozen by SHA-256 before decoding (our working files).
 By Claude for Brice Dudout, 24 Nov 2026, by eye on straightened copies enlarged 2-3x. **Declared deviation: it is not
 blind.** The joined forms were identified with the key, and a working reading went on at the same time, so the cut
 between joined signs may have been guided by the sense. The transcription and a pre-registration were hashed before
-the single decode run. There is no held-out validation against controls (a key of the time, no gloss to test against).
+the single decode run. At the time of this transcription there was no held-out validation against controls (a key of the time, no gloss to
+test against); see "Held-out measurements, December 2026" below for the later ones.
 Block 1 has 272 cipher letters, under the 300 of a measured portion, so no 95% verdict is possible on it alone.
 
 ## Blind sign sheet 2411 (`sign_check/`)
@@ -70,6 +71,7 @@ sheet (`sheet-2411-key.json`, boxes only) was opened after the answers were expo
 | `decryption.txt` | its output |
 | `reading.md` | reading (sure / {probable} / [restored] / ‹unresolved›), translation, count |
 | `sign_check/` | blind sheet 2411: rule, key, answers, results, SHA256SUMS |
+| `held-out-2026-12/` | held-out measurements of the frozen key on pieces I, N and K of the same volume (Dec 2026): protocols, readings, scripts, scores, fingerprints of the clear copies (the clear texts are not published) |
 
 ## Reading and count
 
@@ -120,3 +122,46 @@ searched. Recounted from `reading.md`: block 1 33 sure, 12 probable, 3 restored,
 letter 37 of 67 sure (0.552), as stated. Fixed here: `documents[0].year` 1712 (the date is 1712 or 1714, not 1713;
 the folder keeps its name), the credit source (PR #960), and the reading_review (grade B, recorded by the maintainer
 review; the contributor's own review kept as an author note).
+
+## Held-out measurements, December 2026
+
+A second supply from Riksarkivet (Sweden), a PDF of 52 pages of Pommeranica vol. 149 (RA-FF 2026/093920), holds
+pieces A to N: cipher in the same joined signs, and for pieces F to N a modern copy of the clear German beside the
+cipher (`held-out-2026-12/inventory.md`). The key of this folder (`key.tsv`, SHA-256 `756b750d...`) was applied
+unchanged, with sign codes read blind, to four portions it was not built from (three pieces, I, N and K), against 200 permuted tables and 200
+shuffled strings. Criterion, per reader, fixed before the held-out measurements: similarity S >= 0.65 and S >= best
+control + 0.30. Images stay private; the folder holds text only.
+
+The full modern clear text of pieces I, N and K is not published here (modern hand, unidentified author, possibly still
+protected); SHA-256, length, scores and one or two alignment lines are published; the complete text is available on request
+with the shelfmark and view (`held-out-2026-12/clear-text-fingerprints.md`). Without it the measurements cannot be
+replayed from this repository alone.
+
+| Measurement | Portion | Readers | Result |
+|---|---|---|---|
+| Calibration | piece I (1 Jul 1713), 618 signs | one | S = 0.7267, best control 0.3071, rank 1 of 201 |
+| Held-out, first attempt | piece N (16 Dec 1713), page 52, about 450 signs | A, B | A S = 0.4592 (best control 0.2804); B S = 0.5541 (best control 0.2922); **criterion not met**; readers agree on 53% of codes |
+| Held-out, second attempt | piece K (28 Nov / 8 Dec 1712), page 33, about 480 signs | A, B | A S = 0.7975 (best control 0.2810); B S = 0.8678 (best control 0.2789); rank 1 of 201 for both; **criterion met for both**; readers agree on 90.0% of codes |
+| Held-out, replication (declared after the success on page 33) | piece K, page 34 left leaf, the next page, about 450 signs | A, B | A S = 0.8891 (best control 0.2971); B S = 0.8559 (best control 0.2969); rank 1 of 201 for both; **criterion met for both**: the held-out prediction criterion is met on one more page; readers agree on 93.5% of decoded characters (92.3% of codes); clear text positions 499-952 of 1,349, directly after page 33 (0-498) |
+
+**What this establishes.** On two adjacent pages not used to build it (K, page 33 and page 34 left leaf, about 930 signs
+in all), the published key, frozen and never corrected, predicts the modern clear copy for two readers far above the
+controls: the held-out prediction criterion is met on each of the two pages (the second a replication, declared after
+the first success). The four measurements (I, N failed, K page 33, K page 34) are all kept. **What it does not.** It is not a reading of the letters, not a 95% result on
+words, and it covers two adjacent pages of one piece; the first attempt (N, page 52) did not meet the criterion, and K is the second attempt,
+declared after that failure, on a piece chosen after it, with a declared change in how the signs were read (crops at
+300 dpi). The reference is a modern copy of a decipherment of unknown origin, not a text of the time and not guaranteed
+free of errors. The controls are table permutations and string shuffles only. With the key frozen, the failure on N
+cannot be split between reading errors and key errors.
+
+**Departures from the protocol.** Neither reader of K saw a separate comma: every small oblique stroke under the line
+is coded BS, and one rule hashed before the freeze keeps all BS as read (removing them post hoc gives S = 0.5898 for A,
+below the criterion, and 0.6626 for B). The final formula of N was excluded as a formula; including it post hoc gives
+0.5188 and 0.6364, still under the criterion. On page 34 left leaf, removing all BS post hoc gives 0.6913 (A) and 0.6710 (B),
+above the criterion (descriptive only, no effect on the verdict). Reader A of page 34 states that its second pass was not
+independent of its first (same session, first pass remembered), so the agreement between its passes overestimates the
+reliability of the reading. N page 52, K page 33 and K page 34 left leaf are used up; a further held-out attempt needs a new portion and a new protocol.
+
+**Hypothesis, not a correction.** In I and K (both pages: on page 34, 26 on t and 21 on h for both readers) the sign read as h (RS) aligns on t about as often as on h, so RS may be ambiguous between t and h, a post hoc hypothesis with no effect on any verdict; GH (z), SB (d),
+WW (q) and HO (w / v) also disagree with the clear copies in I and N. To be checked on the key pages; `key.tsv` is
+unchanged here. Credit for the images: Riksarkivet (Sweden), Pommeranica vol. 149; none is reproduced.
