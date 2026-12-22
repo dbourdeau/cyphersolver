@@ -69,9 +69,26 @@ It is not the Bavarian code of 1804 (Gesandtschaft Wien 777, pull request #3037)
 
 ## Key
 
-- `key.tsv`: the frozen table, 148 values, no accents. S (49) = seen at least twice with one value, or fixed between two sure neighbours; P (99) = seen once, cut plausible. Groups whose cut was not settled are left out (`verification/table.json`, "exclus").
-- `key_extension.tsv`: 23 values from v546 and v602, added after the test and not measured. One conflict is open: 1951 = comte there, but inside "Mensdorf" in v477.
+- `key.tsv`: 147 values, no accents: the frozen table of 148 (`verification/table.json`) with the corrections below. S (51) = seen at least twice with one value, or fixed between two sure neighbours; P (96) = seen once, cut plausible. Groups whose cut was not settled are left out (`verification/table.json`, "exclus").
+- `key_extension.tsv`: 23 values from v546 and v602, added after the test and not measured. The conflict on 1951 is closed, see the corrections.
 - `decryption/`: the output of `key.tsv`, unedited. It is not a reading.
+
+### Corrections of 22 Dec 2026
+
+Telegrams of 1866 in the same code (Gesandtschaft Wien 1708) show that the frozen table had cut two passages in the wrong place.
+
+| Group | Frozen | Now | Piece that shows it |
+|---|---|---|---|
+| 1949 | comte (S) | **z** | Wien 1708, image 326: 3427 2837 1949 = go-l-z (Goltz); image 341: 1453 1949 = demande-z; images 320 and 340: communique-z, pousse-z. (In image 342, "demandez" is written 1453 1939 in both transcriptions.) |
+| 1453 | au (P) | **demande** | images 341 (once) and 342 (twice) |
+| 1917 | tresor (P) | **trouve** | image 303, "se trouver"; image 313, 3017 1917 2535 2263 3243 = the ministers find a great embarrassment |
+| 1951 | none; comte in the extension, conflict open | **comte** | images 326 (Comte Goltz) and 347 (Comte Mensdorff); image 332 has the same words, but both readers saw 2957 or 2757 there |
+| 3247 | priez (S) | **prie** | follows from 1949: priez = 3247 1949, twice in v097 |
+| 1258 | demandez (P) | **no value** | follows from 1453 and 1949: in v477 "demandez au comte" is 1453 1949 1061 1951, so 1258, just before, is something else |
+
+So v477 reads "... cinq jours [1258] demande-z au comte Mens-d-or-f", and v097 "le trouve necessaire", where the faint gloss had been read "tresor".
+
+Effect on the published counts: the test on v404 stays **14 of 16** (none of the six groups occurs there; best of 200 permuted keys 0.438 for the frozen table; best of 5000 is 0.562 with the corrected one, 0.500 before); v172 stays at 24 of 79; v477 falls from 97 to 96 groups with a value; the others do not move. The order by last figure rises from 0.387 to 0.420 (p 0.0002 both times). The tables in this file keep the figures of the frozen table. `verification/corrections_1866.py` makes the run again.
 
 ## Test
 
@@ -128,7 +145,7 @@ Cryptiana: the site's article index (https://cryptiana.web.fc2.com/code/crypto.h
 
 - v172: no clear text. The place to look is the Foreign Ministry's own file (MA) on the Greek succession or its correspondence with Vienna, April 1863; shelfmark not found.
 - The other Bavarian legations may hold telegrams in the same code with a clear text. Seen in catalogue extracts, not opened: Gesandtschaft London 349 (political correspondence, 1863), Gesandtschaft Athen 746 (1860-1862). No shelfmark found for Vienna 1865 and 1866, or for the political files of 1863 of Paris and Berlin.
-- 99 values seen only once, and the groups left out for want of a sure cut.
+- 96 values seen only once, and the groups left out for want of a sure cut.
 
 ## Files in `verification/`
 

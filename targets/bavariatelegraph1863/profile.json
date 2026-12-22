@@ -343,7 +343,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 148,
+   "entries": 147,
    "kinds": [
     "syllables",
     "word parts",
@@ -357,7 +357,7 @@
   "key_order": "partly alphabetical",
   "word_division": "none",
   "sibling_key": "Not the Bavarian code of 1804 (Gesandtschaft Wien 777): 58 groups with a value in both, none agrees.",
-  "notes": "distinct_symbols counts the groups of all nine pieces. entries counts the frozen key; 23 further values, not measured, are in key_extension.tsv.",
+  "notes": "distinct_symbols counts the groups of all nine pieces. entries counts key.tsv: the frozen table of 148 with six groups corrected from pieces of 1866, one of them left without a value; 23 further values, not measured, are in key_extension.tsv.",
   "diacritics": {
    "used": false
   },
@@ -479,6 +479,15 @@
    "kind": "literature search",
    "what": "Repository, web, Das Staatsarchiv vols IV and VII, DECODE list search and Cryptiana pages: no publication or record of these telegrams found. Main editions not opened.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Pieces of 1866 (Wien 1708) correct 1949 z, 1453 demande, 1917 trouve, 1951 comte; 3247 prie and 1258 (no value) follow. v404 stays 14 of 16, v172 24 of 79; v477 97 to 96 groups with a value.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -534,7 +543,7 @@
     "detail": "24 of 79 groups have a value; no clear text in the volume. Its minute should be in the files of the Foreign Ministry at Munich (BayHStA, MA), shelfmark not found."
    },
    {
-    "item": "99 values seen once and the groups left out",
+    "item": "96 values seen once and the groups left out",
     "blocker": "no-key-material",
     "detail": "need further text in the same code"
    }
