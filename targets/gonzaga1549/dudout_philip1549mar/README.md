@@ -26,7 +26,7 @@ At A12 the cipher has 8p n L^ (co-a-pa) for "compa-": n where a sign for n or m 
 - One reader of the cipher, an AI model. It had seen the NOTES, which name three words of the slip (Su Magestad, Ambaxador Figueroa, Prin...); it opened c. 17r only after the hash.
 - The slip was transcribed by a separate AI agent that saw only c. 17r-17v. No person has checked either transcription.
 - The hashes and times in `A_FREEZE.txt` are our own record, not an outside timestamp.
-- The other letters named in `PROTOCOL.md` (6 Oct 1552, 14 Mar 1553) were not transcribed.
+- The other letters named in `PROTOCOL.md` (6 Oct 1552, 14 Mar 1553) are not in this folder; they were transcribed later the same day, see `../dudout_philip1552_1553/`.
 
 ## Replay
     cp ../wainut/key.tsv key_wainut_frozen.tsv
