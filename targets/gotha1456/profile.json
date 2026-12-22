@@ -1,0 +1,117 @@
+{
+ "schema_version": 1,
+ "target": "gotha1456",
+ "title": "Coded words in an alchemical miscellany, Gotha Chart. B 1156, about 1456",
+ "documents": [
+  {
+   "id": "B1156",
+   "shelfmark": "Forschungsbibliothek Gotha, Chart. B 1156, ff. 45v, 57v, 71v, 155v, 279v, 360v, 388v",
+   "date": "1456 (f. 57v)",
+   "year": 1456,
+   "country": "Germany",
+   "route": "none (alchemical miscellany)",
+   "language": "Latin",
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Wunderle 2002, pp. 370 ff.: six places in clear, five with doubtful words",
+    "partial": true
+   },
+   "length": {
+    "tokens": "unknown",
+    "unit": "symbols",
+    "measured": false
+   },
+   "transcription": {
+    "by": "unknown",
+    "image_quality": "no images",
+    "notes": "No image reached; nothing transcribed."
+   },
+   "read": "not read"
+  }
+ ],
+ "system": {
+  "types": [
+   "undetermined"
+  ],
+  "summary": "A secret alphabet used for single words and short notes; a 16th-century key stands on f. 45v (Wunderle 2002).",
+  "symbol_kind": "symbols",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": "unknown"
+  },
+  "homophones": {
+   "used": "unknown"
+  },
+  "nomenclator": {
+   "present": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "unknown",
+  "notes": "Probably simple substitution since one alphabet list resolves it; not seen."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "E. Wunderle, Katalog der mittelalterlichen lateinischen Papierhandschriften (2002), pp. 370 ff.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [],
+  "attack": "none",
+  "human_role": "Asked for six medieval leads to be pursued; no input on this target.",
+  "tools": [
+   "BSB IIIF search",
+   "built-in browser",
+   "Chrome"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "Wunderle 2002 gives the key on f. 45v and six coded places in clear: ff. 57v, 71v, 155v, 279v, 360v, 388v.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "The Jena viewer stops at a bot check in both browsers; not clicked.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "known.py on the shelfmark and names, Tomokiyo's Cryptiana index and Lasry's GL.htm (both fetched 22 Dec 2026), web search: no decipherment beyond what is recorded here. DECODE covered only through partial local dumps.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "offline only",
+  "method": "not applicable",
+  "key": "none",
+  "verification": [
+   "none"
+  ],
+  "contribution": [
+   "none"
+  ],
+  "gaps": [
+   {
+    "item": "doubtful words in five places, and the extent of other cipher",
+    "blocker": "needs-physical-access"
+   }
+  ],
+  "notes": "Not attempted. A scan exists but was not reachable without passing a bot check."
+ }
+}

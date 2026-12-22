@@ -116,7 +116,7 @@
     ],
     "sessions": 1,
     "first_date": "2026-12-08",
-    "last_date": "2026-12-08"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -302,7 +302,8 @@
       ],
       "what": "Hand-2 letter classifier (small CNN) trained on 401 hand-checked letters cut from the cribbed passages on 88v (Salve mater) and 89r (Isidore); tested on the 85r/85v census signs it scores e/d 78% (census 62-68%), o/e 78% (73%), l/d 89%, t/s 79%, l/t/s 70%. Automatic decodes of lines already read stay garbled (85v L09), so it ranks candidates but cannot read alone. Re-read of 85v L01, L09, L25, L27 and 89v L23-L25: one candidate, 85v L25 'eras' (each letter the classifier's first choice), not adopted because the line's sense does not confirm it; 88r, 87v and the rest of 85v not re-read (line tracer failed on 88r). No reading changed (readings/read5_hand2.txt). 61 census signs where the classifier confidently disagrees are listed for a word-by-word check against the crop.",
       "result": "failed"
-    }
+    },
+    {"date": "2026-12-22", "kind": "literature search", "what": "Bischoff 1954 (MIÖG 62) read in the MGH PDF: pp. 10-11 nos 42-43 and table p. 24 give Denis's letter forms, no table for the charm hand and no reading. The ÖNB REPO image route gives the same size as the api master (2821 x 3773 for canvas 181). No new route.", "result": "failed"}
   ],
   "outcome": {
     "class": "read in part",
