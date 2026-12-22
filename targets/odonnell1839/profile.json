@@ -1,0 +1,185 @@
+{
+ "schema_version": 1,
+ "target": "odonnell1839",
+ "title": "Leopoldo O'Donnell to Baldomero Espartero, Camarillas, 21 October 1839 (AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 8-9): homophonic number cipher, read in part",
+ "documents": [
+  {
+   "id": "t1",
+   "read": "read in part",
+   "shelfmark": "AHN, DIVERSOS-COLECCIONES,195,N.51, PARES 4180419, images 8-9",
+   "date": "21 October 1839",
+   "year": 1839,
+   "country": "Spain",
+   "route": "Camarillas -> Espartero's headquarters",
+   "places": {
+    "from": "Camarillas, Teruel",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": false
+   },
+   "length": {
+    "tokens": 291,
+    "distinct": 70,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/4180419",
+    "image_quality": "poor",
+    "notes": "Small images (about 1053 x 183 pixels) with a watermark. Read twice by the same model; the second reader had only the images. See verification/README.md."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Numbers 1-24 are a 24-letter alphabet backwards (1 = z, 24 = a); from 25 the alphabet runs forwards and starts again at 49, 73, 97 and 121.",
+  "symbol_kind": "digits",
+  "word_division": "none",
+  "distinct_symbols": 70,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "partial",
+   "where": "Mark Vladimir Prizmic, 'Three diplomatic ciphers partly read', Zenodo, 13 Dec 2026, doi 10.5281/zenodo.25132015: per its abstract, three cribs fix about 20 of 76 numbers in the three O'Donnell letters. Abstract read only. Not checked: DECODE, Cryptiana and HCPortal live.",
+   "found": "after reading",
+   "used": false
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scoring script"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agent run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "solver",
+   "technique": [
+    "crib testing",
+    "key-structure hypothesis",
+    "manual reconstruction"
+   ],
+   "what": "Words suggested by the clear text around the cipher (reconocimiento, fortificarle, mantener, punto) gave 51 values on the first strip. All fit one alphabetical rule, which gave the others.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Second strip held out, frozen key, one run: 135 groups, all in the key, score -2.443, best of 200 shuffled keys -6.393. Two words of the strip had been recognised by eye before the freeze; without them -2.527 against -6.463.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Second reading from the numbers and the key alone, by the same model: the same 48 of 53 words sure.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Words suggested by the clear text around the cipher (reconocimiento, fortificarle, mantener, punto) gave 51 values on the first strip. All fit one alphabetical rule, which gave the others.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "first_break": false,
+  "fraction_read": 0.906,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "verification": [
+   "matched control",
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "notes": "Own test, not docs/_validate.py: see verification/README.md. The test passed."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 5350: file, images and description.",
+    "date": "2026-12-08"
+   },
+   {
+    "who": "prizmic",
+    "role": "prior solution",
+    "note": "Partial: about 20 of 76 numbers in the three O'Donnell letters, doi 10.5281/zenodo.25132015. Found after our test, not used.",
+    "date": "2026-12-13",
+    "source": "https://doi.org/10.5281/zenodo.25132015"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Transcription, key, test and reading, made with a Claude agent (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "One line partly under the PARES watermark; 2 words not read, 3 with a corrected sign",
+    "blocker": "workable"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "t1",
+    "label": "O'Donnell to Espartero, 21 October 1839",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption.txt",
+    "reading": "texts/reading.md",
+    "translation": "texts/translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.906,
+    "cipher_words": 53,
+    "holes": 2,
+    "cipher_markup": "⟦⟧",
+    "summary": "O'Donnell reports that the village is not fit to be fortified, gives its place in relation to the line Espartero wants to hold, and says he will stay there for orders.",
+    "note": "Second transcription and second reading by the same model. No reading_review: it is for the reviewer."
+   }
+  ],
+  "key_file": "key.tsv",
+  "notes": "No image in the repository. Origen de los datos: Ministerio de Cultura."
+ }
+}
