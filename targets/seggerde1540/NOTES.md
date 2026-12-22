@@ -1,4 +1,4 @@
-# seggerde1540 - cipher passages of a Brunswick letter of July 1540 (HStAM 3 Nr. 774), read in part with the key on f. 4
+# seggerde1540 - cipher passages of a Brunswick letter of July 1540 (HStAM 3 Nr. 774), decoded with the key on f. 4 (decoded, not read until a reading_review is recorded)
 
 **Document.** Joachim von Seggerde (court marshal) and Balthasar von Stechau (Großvogt of Wolfenbüttel) to Duke Heinrich the Younger of Brunswick-Wolfenbüttel, dated at the end "Montag nach Margarethe" (pencil date on f. 22: 15 July 1540). Hessisches Staatsarchiv Marburg, Best. 3 (Politisches Archiv Landgraf Philipps), Nr. 774, ff. 22-27, Arcinsys images 41-50 (https://arcinsys.hessen.de/arcinsys/detailAction.action?detailid=v3200165). The file is part of the papers of Duke Heinrich captured by Hesse in 1542/1545 ("Aktenbeute"). Images are not copied into this repository; links only.
 
