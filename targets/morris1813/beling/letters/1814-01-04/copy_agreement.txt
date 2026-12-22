@@ -1,0 +1,25 @@
+A 31Oct = B: 31
+A dropped (outside A transcription): 10
+A n: 31
+A reader2 = B: 31
+A reader2 = B, no U: 29
+C 31Oct = B: 95
+C n: 98
+C reader2 = B: 90
+C reader2 = B, no U: 86
+
+Differences:
+Q042 C B F52R.L14.25 364 | F55L.L26.14 op replace reader2 365 31Oct 365 |
+Q049 C B F52R.L16.17 285 | F55L.L28.6 op equal reader2 1456 31Oct 285 |
+Q054 C B F52R.L25.24 140 | F55R.L09.26 op equal reader2 11 31Oct 140 | last on line, heavily inked and cut at the page edge; reading likely incomplete
+Q061 C B F53L.L03.2 1181 | F55R.L13.20 op replace reader2 1481 31Oct 1481 |
+Q063 C B F53L.L05.2 285 | F55R.L15.27 op equal reader2 28 (U) 31Oct 285 | last on line, cut by the right edge of the frame; own crop
+Q081 C B F53L.L24.2 1102 | F56L.L05.23 op replace reader2 102 31Oct 102 |
+Q100 C B F54L.L01.17 775 | F56R.L07.18 op equal reader2 776 31Oct 775 |
+Q138 C B F54L.L26.3 1092 | F57L.L10.19 op equal reader2 1093 31Oct 1092 | '<' mark before; '5' marks under the 3 and below
+
+Round 3 (19 Dec 2026): copy A frame 0051, settled by two blind readers, at every aligned group place (collation_copyA_frame0051.tsv)
+A = B (B settled): 1067 of 1124 (0.949); without the five copy-B lines shown on round two's digit sheets (seen by reader 1): 1002 of 1057 (0.948)
+A = C (31 Oct 2026 one-reader transcription): 1077 of 1147 (0.939)
+All three columns contain unflagged groups at 1101 places. All three agree at 1020. Only A and B agree at 25, only A and C at 16, and only B and C at 38. All three differ at 2.
+The 20 December check excluded 13 A and B agreements where C carries [?]. See beling/scripts/verify_winter.py.
