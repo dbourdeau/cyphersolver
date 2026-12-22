@@ -1,0 +1,11 @@
+Pass mark, written 21 Dec 2026 before scoring.
+What is tested: the values of printed Cipher Book No. 2 (mssEC 47, whole book, read from the images) and No. 1 (mssEC 43)
+applied to the coded telegrams of mssEC 35, against the same telegrams where the Official Records print them in clear.
+This is a known key applied, not a held-out break of a cipher. Before this freeze a few search-hit lines of the print had been seen
+(D05, D06, D07, D11, D13, D16) while finding out which volumes print them, and the book numbers were already chosen
+from the time and date words. No value was taken from the print for D05-D20.
+Scored: scripts/test_print.py. Every cipher word with a book value, except punctuation and signature words, that stands between two places
+where the clear words agree with the print. A hit = the book value (4-letter stem) stands in the printed gap.
+Right = (General) Wright and Hardee = (Colonel) Hardie count as hits; no other sound-alike does.
+Pass: at least 0.90 of the scored places agree, over at least 200 places; and the best of 100 shuffled keys stays under 0.15.
+Below that it is reported as a miss.
