@@ -103,12 +103,12 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), transcription 
 
 ## Next steps
 
-- Reviewer: grade the reading (all letters have a counted period decipherment) and set the class.
+- Compiled all 11 letters (38 glossed pages, 4,383/4,383 words) verbatim into flowing French prose (`reading/reading.md`, `_check_reading.py` clean share `0.886`, 310/350 sentences) and full English translation (`reading/translation_en.md`), 22 Dec 2026; `reading_review` left open for maintainer grading.
 - Optional: decode the cipher rows of the new pages with his key as a second check of the transcribed glosses.
 
 ## Remaining gaps
 
-- none blocking: every cipher letter has a glossed copy transcribed and counted (round 38)
+- R0003585 00132_R bottom row (1 unglossed cipher row preceding 00133_L) - blocker: not-attempted; every cipher letter has its glossed copy transcribed, compiled into prose, translated, and counted (4,383/4,383 words)
 
 ## Escalation
 
