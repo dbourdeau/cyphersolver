@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "condestable1675",
-  "title": "The Constable of Castile to the Duke of Villahermosa, Madrid 1673-1675 (BNE Mss/2408-2410, lead 3981): syllabic nomenclator, key recovered from the period translations; held-out test missed on a 1673 letter, passed on a 1675 letter; one bare letter read in part",
+  "title": "The Constable of Castile to the Duke of Villahermosa, Madrid 1672-1677 (BNE Mss/2408-2414, lead 3981): syllabic nomenclator, key recovered from the period translations and passed on held-out letters; thirteen bare letters read in part",
   "documents": [
     {
       "id": "0911",
@@ -150,22 +150,814 @@
       "language": "Spanish",
       "cleartext_in_document": "separate passages",
       "length": {
-        "tokens": 282,
+        "tokens": 283,
         "unit": "code groups",
         "measured": true,
-        "file": "decryption/0913.txt"
+        "file": "transcription/0913_cipher_settled.tsv"
       },
       "transcription": {
         "by": "llm from images",
         "source": "BNE Digital one-page PDFs (record 0000010219), fetched 3 Dec 2026",
         "image_quality": "good",
-        "notes": "Two blind AI readers (RA pivot, RB); 0.872 agreement; disputes not settled on the image (marked in the reading)."
+        "notes": "Two blind AI readers (RA pivot, RB), 0.872 agreement; the seven reader disputes given a fresh third blind call on 21 Dec 2026 and applied to the settled file (transcription/0913_decisions_2026-12-22.tsv). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026); 282 in decryption/0913.txt of 3 Dec."
       },
       "plaintext": {
         "location": [
           "none"
         ],
         "source": "No translation of the time seen."
+      }
+    },
+    {
+      "id": "0619",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410, ff. 304r-307r; BNE Digital vol. 3 images 304 R to 307 R",
+      "date": "19 Jun 1675",
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 2052,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0619_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 20-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers, a third blind AI call at every place where they differ (two of three agreeing settle); the last leaf transcribed by a blind AI reader and the lead; places named by the lead on a crop are listed in the decisions file and the words resting on them in the reading."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "id": "0828",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410, ff. 169r-170r; BNE Digital vol. 3 images 169 R, 170 L",
+      "date": "28 Aug 1675",
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 388,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0828_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 20-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers, a third blind AI call at every place where they differ (two of three agreeing settle); the last leaf transcribed by a blind AI reader and the lead; places named by the lead on a crop are listed in the decisions file and the words resting on them in the reading."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "id": "1120",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410, ff. 78r-80r; BNE Digital vol. 3 images 78 R to 80 R",
+      "date": "20 Nov 1675",
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 1092,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/1120_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 20-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers, a third blind AI call at every place where they differ (two of three agreeing settle); the last leaf transcribed by a blind AI reader and the lead; places named by the lead on a crop are listed in the decisions file and the words resting on them in the reading."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "id": "0617_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2411, f. 83r-v (cipher), f. 81r (translation); BNE Digital vol. 4 images 85 R, 86 L, 83 R",
+      "date": "17 Jun 1676",
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "length": {
+        "tokens": 555,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v9.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images, fetched 21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C9 (key v7, pass), then key v8 and v9 training. Blind reader U (pivot) and the lead (shapes only, after key v7 was frozen); 24 differing places, 1 changed on the image. Not in the counted share: its words rest on its translation of the time."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, f. 81r (reader U)."
+      }
+    },
+    {
+      "year": 1672,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2409n123",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 123; BNE Digital vol. 2 image 195 R",
+      "date": "1672 (Inventario: 9 Nov 1672)",
+      "length": {
+        "tokens": 238,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2409n123_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2409n123_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1673,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2409n054",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 54; BNE Digital vol. 2 image 84 R",
+      "date": "1 Feb 1673",
+      "length": {
+        "tokens": 64,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2409n054_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2409n054_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2409n144",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 144; BNE Digital vol. 2 images 244 R-247 L",
+      "date": "2 Jan 1675",
+      "length": {
+        "tokens": 1923,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2409n144_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2409n144_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2409n156",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 156; BNE Digital vol. 2 images 274 R-277 R",
+      "date": "2 Jan 1675 (duplicate of no. 144)",
+      "length": {
+        "tokens": 1926,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2409n156_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2409n156_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2414n073",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 73; BNE Digital vol. 7 images 220 R-221 R",
+      "date": "13 Feb 1675",
+      "length": {
+        "tokens": 594,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2414n073_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2414n073_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2414n034",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 34; BNE Digital vol. 7 images 94 R-95 R",
+      "date": "28 Feb 1675",
+      "length": {
+        "tokens": 586,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2414n034_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2414n034_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2414n089",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 89; BNE Digital vol. 7 images 274 R-275 R",
+      "date": "8 May 1675",
+      "length": {
+        "tokens": 631,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2414n089_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2414n089_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2410n040",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 40; BNE Digital vol. 3 images 123 R-126 R",
+      "date": "11 Sep 1675",
+      "length": {
+        "tokens": 2052,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2410n040_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2410n040_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "2411f001",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2411 f. 1r-v (bound at the head of the volume); BNE Digital vol. 4 images 3 R, 4 L",
+      "date": "undated, 1676",
+      "length": {
+        "tokens": 567,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/2411f001_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched one page at a time 21-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Two blind AI readers (V, pivot, and W; Mss/2411 f. 1r-v by W and X); the differing places settled under transcription/bare8/SETTLE_RULE_BARE.md and its addendum (FreeTSA-stamped) on enlarged crops before any decode (transcription/2411f001_decisions.tsv); places the crops did not settle are kept as a|b. Settled files stamped (transcription/bare8/MANIFEST_bare_settled*.sha256). Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII)."
+      }
+    },
+    {
+      "year": 1674,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0509_1674",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2409 no. 74, vol. 2 image 117 R (cipher), image 116 R (translation)",
+      "date": "9 May 1674",
+      "length": {
+        "tokens": 243,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v4.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C4 (key v3, pass), then key source. Blind reader X (pivot) and the lead. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation on the facing page, vol. 2 image 116 R (reader X)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0410_1675",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 59, ff. 183r-184r (cipher), ff. 181r-v (translation); BNE Digital vol. 7 images 186 R-187 R, 184 R-185 L",
+      "date": "10 Apr 1675",
+      "length": {
+        "tokens": 355,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/C0410_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C5 and C6 (keys v3 and v4: both fail), then key source from key v5. Blind reader Y (pivot) and the lead; 28 places settled under a stamped rule. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 181r-v (reader Y)."
+      }
+    },
+    {
+      "year": 1675,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0327_1675",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 50, ff. 135r-136v (cipher), ff. 137r-138r (translation); BNE Digital vol. 7 images 138 R-140 L, 140 R-141 R",
+      "date": "27 Mar 1675",
+      "length": {
+        "tokens": 1007,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v7.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C7 and C8 (keys v5 and v4: both pass), then key source. Blind reader Z (pivot) and the lead; 122 places settled under a stamped rule. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 137r-138r (reader Z)."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0130_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2411 no. 36, ff. 139r-143v (cipher), ff. 135r-138r (translation); BNE Digital vol. 4 images 141 R-146 L, 137 R-140 R",
+      "date": "30 Jan 1676",
+      "length": {
+        "tokens": 2797,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v8/training/T0130_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v8 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 135r-138r."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0311_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2411 no. 53, ff. 218r-220r (cipher), ff. 221r-222r (translation); BNE Digital vol. 4 images 220 R-222 R, 223 R-224 L",
+      "date": "11 Mar 1676",
+      "length": {
+        "tokens": 936,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v8/training/T0311_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v8 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 221r-222r."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0701_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2413 no. 18, ff. 59r-60r (cipher), ff. 57r-58r (translation); BNE Digital images 62 R-63 R, 60 R-61 R",
+      "date": "1 Jul 1676",
+      "length": {
+        "tokens": 885,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v8/training/T0701_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v8 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 57r-58r."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0715_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2412 no. 24, ff. 158r-159r (cipher), ff. 156r-157r (translation); BNE Digital images 161 R-162 R, 159 R-160 R",
+      "date": "15 Jul 1676",
+      "length": {
+        "tokens": 725,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v8/training/T0715_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v8 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 156r-157r."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0226_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2411 no. 2, ff. 7r-11r (cipher), ff. 3r-6v (translation); BNE Digital vol. 4 images 9 R-13 R, 5 R-9 L (image 9 R is stamped 7)",
+      "date": "26 Feb 1676",
+      "length": {
+        "tokens": 2788,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v9/training/T0226_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v9 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 3r-6v."
+      }
+    },
+    {
+      "year": 1676,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0729_1676",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2412 no. 88, ff. 422r-423r (cipher), ff. 420r-421r (translation); BNE Digital images 424 R-425 R, 422 R-423 R",
+      "date": "29 Jul 1676",
+      "length": {
+        "tokens": 775,
+        "unit": "code groups",
+        "measured": true,
+        "file": "key_build/v9/training/T0729_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v9 training. One reader (the lead), by shape, cipher hashed before the translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 420r-421r."
+      }
+    },
+    {
+      "year": 1677,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0310_1677",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 160, f. 495r-v (cipher), the following leaves (translation); BNE Digital vol. 7 images 498 R-499 R, 500 R-501 L",
+      "date": "10 Mar 1677",
+      "length": {
+        "tokens": 813,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v11.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C11 (key v8, pass), then key v9 training. Blind reader V (pivot) and the lead; 17 differing places settled under a stamped rule. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation on the leaves after the cipher (reader V)."
+      }
+    },
+    {
+      "year": 1677,
+      "country": "Spain",
+      "route": "the Constable of Castile, Madrid -> Duke of Villahermosa",
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0113_1677",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 210, the cipher on BNE Digital vol. 7 images 659 R-660 L, translation ff. 656r-657r (images 661 R-662 L)",
+      "date": "13 Jan 1677",
+      "length": {
+        "tokens": 751,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout12_readings/L_C210_cipher.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-22 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out C12 (key v9, pass). One reader (the lead), cipher stamped before its translation was opened. Key source only: its words rest on the translation of the time, not on our key; not in the counted share. Count: groups in the content column of the file, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, ff. 656r-657r (the lead)."
       }
     }
   ],
@@ -177,7 +969,7 @@
     ],
     "summary": "A syllabic nomenclator: numbers of one or two (rarely three) digits, vowel-consonant letter pairs that stand for other syllables (en = re, et = es, or = lo, ol = no, ep = me), single letters (y = s, v = y, f = que), barred signs mostly null or separators, and the word 'tres' written out as a code word.",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 139,
+    "distinct_symbols": 257,
     "diacritics": {
       "used": "unknown"
     },
@@ -191,19 +983,19 @@
         "syllables",
         "common words"
       ],
-      "unread_groups": 25
+      "unread_groups": "unknown"
     },
     "nulls": {
       "present": true
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "distinct_symbols = codes in key v2 (key.tsv). unread_groups = groups of the bare 13 Sep 1673 letter whose code is not in key v2 (reading/0913_aligned_keyv2.tsv). Key v2 missed its held-out test on a 1673 letter (char 0.6134 against the 0.70 bar), so whether the 1673 letters use exactly the 1675 key is open. No key sheet of the time was found; everything here is inferred from the alignment."
+    "notes": "distinct_symbols = codes in key v9 (verification/key_v9.tsv), the counted key; codes not seen in any deciphered passage are not counted. Key v9 was built from every passage of this cipher deciphered at the time that we hold (1673-1677) and passed held-out C12; the 1673 letters use the same key (C3, C4 passed). A few codes have two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). No key sheet of the time was found; everything here is inferred from the alignments."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Period translations in the same volumes for 11 Sep 1675 (Mss/2408 f. 118r), 9 Oct 1675 (Mss/2410 ff. 215-216) and 25 Oct 1673 (Mss/2409 f. 118).",
+      "where": "Period translations in the same volumes: 11 Sep 1675 (Mss/2408 f. 118r), 9 Oct 1675 (Mss/2410 ff. 215-216), 25 Oct 1673 with its postscript (Mss/2409 f. 118r-v), 9 May 1674 (Mss/2409 no. 74), 27 Mar and 10 Apr 1675 (Mss/2414 nos. 50, 59), and letters of 1676-1677 in Mss/2411-2414 (key sources and the C9, C11 and C12 references). None is known for the thirteen bare letters counted here.",
       "found": "before attempt",
       "used": true
     },
@@ -213,7 +1005,7 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, frozen and stamped held-out tests before measuring, image settling of held-out disputes by an agent blind to the key). AI agents did the transcriptions, key building, tests and readings. No person has checked any of it.",
+    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, settling rules stamped before comparing, frozen and stamped held-out tests before measuring). AI agents did the transcriptions, key building, tests, readings and translations, and AI agents that had not built them checked the counts (22 Dec 2026). No person has checked any of it.",
     "tools": [
       "Python (scripts/em_align2.py, scripts/decode.py, tools/holdout)",
       "PIL (crops)",
@@ -222,9 +1014,9 @@
     "models": [
       "claude-opus-5-5"
     ],
-    "sessions": 1,
+    "sessions": 10,
     "first_date": "2026-12-03",
-    "last_date": "2026-12-03"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -337,6 +1129,175 @@
       ],
       "what": "13 Sep 1673 decoded again with key v3 unchanged (272 of 282 groups in key) and read with departures marked: 84 strict words of 126 (0.667; key v2 draft 70 of 147). Proposed to the maintainers; the recorded class (decoded, not read, 3 Dec) and fraction_read are left as they set them.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "First 20 Dec follow-up (Claude Opus 5.5): the 9 May 1674 letter (Mss/2409 no. 74) and its translation transcribed; held-out C4, key v3 on it: char 0.7601 against a best control of 0.2534 (pass); 13 Sep 1673 counted with its key v3 reading, 84 of 126 (0.667).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "technique": [
+        "other"
+      ],
+      "what": "Second 20 Dec follow-up (Claude Opus 5.5): protocol C5/C6 stamped (held-out the Constable's 10 Apr 1675 letter with its translation, Mss/2414 no. 59), then key v4 built from the key v3 pairs + C3 + the 9 May 1674 pair (171 codes; 10 values changed, 14 added) and frozen and stamped before any held-out page was fetched. The held-out letter (Mss/2414 ff. 183r-184r against the translation ff. 181r-v; 353 groups) was then transcribed by two readers and settled under a stamped rule.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "technique": [
+        "other"
+      ],
+      "what": "Held-out tests C5 (key v3) and C6 (key v4) on the Constable's 10 Apr 1675 letter against its translation of the time, measured once: char 0.6083 (best control 0.2466) and 0.6683 (best control 0.2203); both below the 0.70 bar fixed beforehand. Key v4 not used; the 13 Sep 1673 count stays 84 of 126 with key v3.",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "The j/f naming settled on the image (exemplar crops; rule stamped 23:05:20 UTC): the long-tailed sign reader Y wrote j is the f of the training readers (naming only).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Key v5 (190 codes): the key v4 procedure plus the 10 Apr 1675 letter, j = f; protocol C7/C8 and key v5 frozen and stamped before the held-out page was fetched.",
+      "technique": [
+        "EM alignment",
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Held-out C7 (key v5) and C8 (key v4) on the 27 Mar 1675 letter (Mss/2414 no. 50) against its translation of the time; blind reader Z (pivot) and the lead; 122 places settled under a stamped rule; measured once: char 0.8180 (best control 0.2018) and 0.8123 (best control 0.2063): both pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Bare letters of 19 Jun, 28 Aug and 20 Nov 1675 (Mss/2410): two blind AI readers each (fourth round), a fresh third blind call at every differing place (reader T, fifth round; two of three agreeing settle), last leaves by T and the lead; rules stamped before any decode (transcription/settling/).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "solver",
+      "technique": [
+        "EM alignment",
+        "plaintext matching"
+      ],
+      "what": "Key v7: the key v3-v5 procedure on every passage deciphered at the time (11 Sep, 9 Oct, 25 Oct 1673 and postscript, 9 May 1674, 10 Apr and 27 Mar 1675); a written curation rule (key_build/v7/curation.tsv) changed no value. Frozen and stamped (FreeTSA 21:52:23 UTC) before the held-out cipher was transcribed by the lead.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "technique": [
+        "statistical test"
+      ],
+      "what": "Held-out C9: key v7 on the 17 Jun 1676 letter (Mss/2411 f. 83r-v) against its translation of the time (f. 81r); manifest stamped 22:03:28 UTC; measured once with tools/holdout/measure.py: char 0.8910, best of 200 shuffled controls 0.2245, z 20.07.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "reading",
+      "what": "Bare letters of 19 Jun, 28 Aug, 20 Nov 1675 read with key v7 unchanged (851/973, 161/180, 439/492); 13 Sep 1673 re-judged with fifth-round third calls and key v7 (92/125).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "what": "Key v8 (247 codes): the monotone EM alignment seeded with key v7, segments up to 5 letters, on 23 passages (9,648 groups), adding the 1676 letters of 30 Jan, 11 Mar, 1 Jul and 15 Jul (Mss/2411 nos. 36, 53; Mss/2413 no. 18; Mss/2412 no. 24), each cipher hashed before its translation was opened; curation by PROTOCOL_C11.md changed three values; frozen and stamped (FreeTSA 00:18:00 UTC).",
+      "technique": [
+        "EM alignment",
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Held-out C11: key v8 on the 10 Mar 1677 letter (Mss/2414 no. 160) against its translation of the time; blind reader V (pivot) and the lead; manifest stamped 00:18:38 UTC; measured once: char 0.8688, best of 200 shuffled controls 0.2027 (z 21.18).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Recount under one definition: the four counted letters judged word by word against key v8 by scripts/judge.py, whichever way each word moved: 1,552/1,772.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Nine more bare letters (Mss/2409 nos. 123, 54, 144, 156; Mss/2414 nos. 73, 34, 89; Mss/2410 no. 40; Mss/2411 f. 1r-v): two blind AI readers each (V and W; W and X), 415 differing places settled under a stamped rule before any decode, 223 of them on enlarged crops; settled files stamped.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "transcription",
+      "what": "Second look at 92 undecided reader places of the nine new letters on whole-line crops (53 decided, 39 left undecided), made after the letters had been decoded and read with key v8 (4,936/5,728 with key v8) and not stamped; disclosed in NOTES.",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "solver",
+      "what": "Key v9: the key v8 procedure with segments up to 8 letters (so that word codes receive whole words) on every passage of key v8, the C11 letter and two further translated letters (26 Feb 1676, Mss/2411 no. 2; 29 Jul 1676, Mss/2412 no. 88), each cipher hashed before its translation; protocol C12 stamped first (01:07:29 UTC); key v9 frozen 02:18:38 UTC (curation of 4 values).",
+      "technique": [
+        "EM alignment",
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Held-out C12: key v9 on the 13 Jan 1677 letter (Mss/2414 no. 210), cipher transcribed and stamped (01:17:49 UTC) before its translation was opened; manifest stamped 02:20:50 UTC; measured once: char 0.9071, best of 200 shuffled controls 0.2194 (z 23.03).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Thirteen bare letters (1672-1676) judged word by word against key v9 by scripts/judge.py (scripts/count_all.py), whichever way each word moved: 5,023 strict words of 5,728 (0.877); readings and English translations for all thirteen.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Independent checks by AI agents that had not built the work (output/constable_check9_2026-12-21): counts recomputed; 15 crop decisions checked blind; one place set back to undecided (Mss/2414 no. 34, -1) and one restored on the image (Mss/2409 no. 156, +1): 5,023 of 5,728.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "key from source",
+      "what": "Every translated Constable item in Inventario VII looked at for codes key v9 lacks: Mss/2414 no. 37 is in clear; no. 79 (3 Jul 1675) has 101 groups, all with key v9 values, and decodes to its marginal translation almost word for word; Mss/2411 no. 18 is inked over. No key v10 built; protocol C13 not run (verification/C13_RESULT.md).",
+      "result": "failed"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Strict count: scripts/judge.py changed so that every group of a judged line belongs to a word (a word whose group was dropped at a line edge is a hole; a word broken across a line end is judged with the groups on both sides; a final m is read as n only before the next half of a broken word; a reader dispute between punctuation and nothing gives no letters). The thirteen letters judged again with key v9: 5,027 strict words of 5,728 (0.878), was 5,023; 20 words became holes and 24 became strict, most of them words broken across a line end (reading/strict_count_changes_2026-12-22.tsv); the departure marks of the readings set again by the judge, their words unchanged.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Independent rerun of the strict count by an AI agent that built none of it, with a verifier of its own (token preparation, key lookup and alignment): no strict word unspelled by its groups, every group taken once, line-end sharing only between the last and first words of consecutive lines, its own optimum equal to the judge's count; 5,027 of 5,728 reproduced.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -373,19 +1334,19 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (11 Sep 1675; then 11 Sep + 9 Oct 1675; then with the 25 Oct 1673 letter as well). Key v1 passed a held-out test on 9 Oct 1675; key v2 missed its held-out test on 25 Oct 1673 (0.6134 against 0.70; the reference ran on past the end of the held-out cipher, see reading/compare_1673_1675.md); key v3 passed its held-out test on the postscript of 25 Oct 1673, f. 119r (0.8671 against a best control of 0.2931).",
+    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes, extended step by step to every passage of this cipher deciphered at the time that we hold (1673-1677), each key tested before it was used on a letter it was not built from: key v1 passed C1 (9 Oct 1675, 0.7599); key v2 missed C2 (25 Oct 1673, 0.6134 against the 0.70 bar); key v3 passed C3 (0.8671) and C4 (9 May 1674, 0.7601); keys v3 and v4 failed C5 and C6 (10 Apr 1675); key v5 passed C7, key v4 C8 (27 Mar 1675); key v7 passed C9 (17 Jun 1676, 0.8910); key v8 passed C11 (10 Mar 1677, 0.8688); key v9, the counted key, passed C12 (13 Jan 1677, char 0.9071 against a best shuffled control of 0.2194).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "scripts/count_reading.py over reading/0913_reading.md: 70 strict words of 147 (every word with a departure and every unread stretch counted as one hole). The three letters with a translation of the time are not in this figure.",
-    "fraction_read": 0.476,
+    "fraction_read_source": "scripts/count_all.py (22 Dec 2026, eighth Villahermosa round): one definition for every counted letter, the bare cipher letters read by the key alone: 5,027 strict words of 5,728 (0.878) over thirteen letters (1672-1676), every bare cipher letter of the Constable to Villahermosa that we located. Each word judged by scripts/judge.py against key v9 (verification/key_v9.tsv): a word is strict only where the key values of its groups spell it; every other word and every unread stretch is a hole. Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Key v9, built from every passage of this cipher deciphered at the time that we hold (1673-1677), passed held-out C12 on the 13 Jan 1677 letter (char 0.9071, best of 200 shuffled controls 0.2194, z 23.03); key v8 passed C11 (0.8688). Shown separately and not in this figure: the letters read from their translations of the time (11 Sep, 9 Oct 1675; 25 Oct 1673 and its postscript; 9 May 1674), whose words rest on those translations. Earlier: 5,023/5,728 with the judge before the strict count; 4,936/5,728 with key v8; 1,552/1,772 over four letters (key v8, first recount); 1,543/1,770 by hand (21 Dec, key v7).",
+    "fraction_read": 0.878,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
-      "tokens_open": 25
+      "tokens_open": "unknown"
     },
     "verification": [
       "contemporary decipherment",
@@ -408,6 +1369,12 @@
       },
       {
         "who": "ajbeling",
+        "role": "solution",
+        "note": "Andrew Beling, with AI agents: keys v4-v9 built from every passage of this cipher deciphered at the time; held-out tests C9, C11 and C12 passed; thirteen bare letters read (nine newly, two blind readers each) and translated; all counted word by word against key v9",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text and translation read blind by two readers",
         "date": "2026-12-03",
@@ -416,8 +1383,8 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "the translations made for the Duke of Villahermosa of the Constable's letters of 11 Sep 1675 (Mss/2408 f. 118r), 9 Oct 1675 (Mss/2410 ff. 215-216) and 25 Oct 1673 (Mss/2409 f. 118)",
-        "date": "1673-1675"
+        "note": "the translations made for the Duke of Villahermosa of the Constable's cipher letters, used to build and test the keys: 11 Sep 1675 (Mss/2408 f. 118r), 9 Oct 1675 (Mss/2410 ff. 215-216), 25 Oct 1673 (Mss/2409 f. 118r-v and f. 119r), 9 May 1674 (Mss/2409 f. 113), 27 Mar 1675 (Mss/2414 ff. 137-138), 10 Apr 1675 (Mss/2414 ff. 181-184), 30 Jan 1676 (Mss/2411 ff. 135r-138r), 11 Mar 1676 (Mss/2411 ff. 221r-222r), 17 Jun 1676 (Mss/2411 f. 81r), 1 Jul 1676 (Mss/2413 ff. 57r-58r), 15 Jul 1676 (Mss/2412 ff. 156r-157r) 10 Mar 1677 (Mss/2414 no. 160, the C11 reference, then training), 26 Feb 1676 (Mss/2411 ff. 3r-6v), 29 Jul 1676 (Mss/2412 ff. 420r-421r) and 13 Jan 1677 (Mss/2414 ff. 656r-657r, the C12 reference)",
+        "date": "1673-1677"
       },
       {
         "who": "dudout",
@@ -429,19 +1396,19 @@
     ],
     "gaps": [
       {
-        "item": "codes not in key v3: 10 groups in the 13 Sep 1673 letter (ld 4, ec 2, 69, 87, the opening sign, #4bar)",
+        "item": "701 holes in the 5,728 counted words of the thirteen bare letters (departures and unread stretches, listed in each reading)",
         "blocker": "open-codes",
-        "detail": "the Constable's other translated letters (Mss/2409 f. 113; Mss/2411 ff. 73, 81; Mss/2412 f. 156; Mss/2413 f. 57; Mss/2414 ff. 181, 495) are not yet aligned (not attempted)"
+        "detail": "Codes not in key v9, among them 82, 101, ec, 29, 92, con, sou, i, 62, cin, #vbar, #ploop, #tbar, 27, 83, 130, 400, xu, aun and ben, and codes with two uses the key cannot separate (uy por/lla, tres Conde/Consejo, 25 m/ta). Every translated Constable item in Inventario VII has been looked at (key_build/v9/inventario_translated.tsv; verification/C13_RESULT.md): all are in key v9 except three fragments, none of which holds a missing code. What would settle them: a decipherment of the time of the bare letters, or a key sheet; none is listed."
       },
       {
-        "item": "11 unread stretches in the 13 Sep 1673 letter (key v2 reading); 10 unread stretches and 32 words with a departure in the key v3 re-read proposed on 6 Dec",
-        "blocker": "open-codes",
-        "detail": "listed in reading/0913_reading.md and reading/0913_reading_keyv3.md"
+        "item": "39 places where the two blind readers name a sign differently and the image does not settle it at this resolution",
+        "blocker": "needs-physical-access",
+        "detail": "a sharper image or the volume; each counts as a hole unless both readings give the same value."
       },
       {
-        "item": "cipher letters with no clear in lead 3981 (Mss/2409 ff. 66, 79, 100-101, 107 and two long runs); bare letters Mss/2410 ff. 77, 169, 304 (1675)",
-        "blocker": "not-attempted",
-        "detail": "Mss/2410 images held locally, not transcribed"
+        "item": "groups cut in the gutter on ff. 305r, 306r, 307r (19 Jun 1675), 79r (20 Nov 1675) and 79 places in the nine bare letters of Mss/2409-2414; three lines of Mss/2410 no. 40 (f. 124r, lines 13-15) inked over at the time",
+        "blocker": "needs-physical-access",
+        "detail": "a gutter-safe image or the volume; the inked-over lines are illegible."
       }
     ],
     "texts": [
@@ -504,20 +1471,19 @@
       },
       {
         "doc": "0913",
-        "label": "13 Sep 1673 (read with key v2, which missed its 1673 test)",
+        "label": "13 Sep 1673 (read with key v9, 22 Dec 2026)",
         "transcription": [
-          "transcription/raw/0913_cipher_RA.tsv",
-          "transcription/raw/0913_cipher_RB.tsv"
+          "transcription/0913_cipher_settled.tsv"
         ],
-        "decryption": "decryption/0913.txt",
-        "reading": "reading/0913_reading.md",
+        "decryption": "decryption/0913_keyv9.txt",
+        "reading": "reading/0913_reading_keyv9.md",
         "language": "es",
-        "state": "decoded, not read",
-        "read_share": 0.476,
+        "state": "read in part",
+        "read_share": 0.768,
         "summary": "A deputy and Don Manuel de Lira; a treaty of union and a rupture; despatches seen in the Council; answers and orders concerning the Count of Monterrey, misunderstood or opposed.",
-        "note": "read_share = strict words 70 / (70 + 66 with a departure + 11 unread stretches).",
-        "cipher_words": 147,
-        "holes": 77,
+        "note": "read_share = strict words 96 / 125 (29 holes), judged word by word against key v9 by scripts/judge.py (scripts/count_all.py); no decipherment of the time is known: every counted word rests on key v9.",
+        "cipher_words": 125,
+        "holes": 29,
         "translation": "translation/0913.md"
       },
       {
@@ -538,12 +1504,230 @@
           "reader_kind": "model",
           "note": "Read the key v3 decode (decryption/1025ps_keyv3.txt, 181 of 184 groups valued) as Spanish against the translation of the time that supplies the words (translation/1025.md, last paragraph): the decode is a spaced letter string that follows the translation through the news of the shipments of the Count of Monterrey's goods to San Sebastian, the accountant Mendiriz and Mottes, and the request to report what is learned. Grade B: the sense comes from the period translation, the decode is not word-divided and a few groups are holes (80, two others). The held-out score (char 0.8671 against a best control of 0.2931) is the evidence for the key; no person has checked the transcription."
         }
+      },
+      {
+        "doc": "0509_1674",
+        "label": "9 May 1674 (Mss/2409 no. 74; held-out C4)",
+        "transcription": "verification/heldout_settled_v4.tsv",
+        "contemporary": "verification/heldout4_readings/X_0509C_translation.tsv",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Of the allies' hopes for the campaign from June and the Duke of San Germán in Catalonia with an army of 12,000 foot, 4,000 horse and 26 guns, and 24 ships and 26 galleys sent by sea.",
+        "note": "Text of the translation of the time on the facing page (vol. 2 image 116 R), the Duke of Villahermosa's secretariat; one reader (X). Located 20 Dec 2026 in images held since 3 Dec."
+      },
+      {
+        "doc": "0619",
+        "label": "19 Jun 1675 (key v9)",
+        "transcription": [
+          "transcription/0619_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/0619_keyv9.txt",
+        "reading": "reading/0619_reading_keyv9.md",
+        "translation": "translation/0619.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "The Constable's advice on a warning from the Council of State: share military decisions with the commanders; the Prince of Orange; the Danish rupture treaty and the Baltic ships; Denmark and Sweden; ships for Messina and Don Manuel de Lira; the Marques de Osera; troop returns wanted by every post.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9 (judged word by word by scripts/judge.py). Two blind readers and a third blind call at every differing place.",
+        "read_share": 0.903,
+        "cipher_words": 975,
+        "holes": 95
+      },
+      {
+        "doc": "0828",
+        "label": "28 Aug 1675 (key v9)",
+        "transcription": [
+          "transcription/0828_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/0828_keyv9.txt",
+        "reading": "reading/0828_reading_keyv9.md",
+        "translation": "translation/0828.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "News of Alsace and Trier and the French defeat; hope that the Prince of Orange will act; a consultation of the Council against it.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9 (judged word by word by scripts/judge.py). Two blind readers and a third blind call at every differing place.",
+        "read_share": 0.917,
+        "cipher_words": 180,
+        "holes": 15
+      },
+      {
+        "doc": "1120",
+        "label": "20 Nov 1675 (key v9)",
+        "transcription": [
+          "transcription/1120_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/1120_keyv9.txt",
+        "reading": "reading/1120_reading_keyv9.md",
+        "translation": "translation/1120.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "Remittances tied up by Messina; the tobacco payment for Ruyter's ships; keep the Dutch ships in Flanders; Don Manuel de Lira; one matter per letter to the Council.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9 (judged word by word by scripts/judge.py). Two blind readers and a third blind call at every differing place.",
+        "read_share": 0.925,
+        "cipher_words": 492,
+        "holes": 37
+      },
+      {
+        "doc": "2409n123",
+        "label": "1672 (Mss/2409 no. 123) (key v9)",
+        "transcription": [
+          "transcription/2409n123_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2409n123_keyv9.txt",
+        "reading": "reading/2409n123_reading_keyv9.md",
+        "translation": "translation/2409n123.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "The Duke of Bournonville named second to Montecuccoli at the Emperor's wish; an act of State.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.942,
+        "cipher_words": 120,
+        "holes": 7
+      },
+      {
+        "doc": "2409n054",
+        "label": "1 Feb 1673 (Mss/2409 no. 54) (key v9)",
+        "transcription": [
+          "transcription/2409n054_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2409n054_keyv9.txt",
+        "reading": "reading/2409n054_reading_keyv9.md",
+        "translation": "translation/2409n054.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "A few cipher lines: Monterrey's providence will make up the defects of the commanders.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.821,
+        "cipher_words": 28,
+        "holes": 5
+      },
+      {
+        "doc": "2409n144",
+        "label": "2 Jan 1675 (Mss/2409 no. 144) (key v9)",
+        "transcription": [
+          "transcription/2409n144_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2409n144_keyv9.txt",
+        "reading": "reading/2409n144_reading_keyv9.md",
+        "translation": "translation/2409n144.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "How Monterrey was recalled and Villahermosa named interim governor until Don Juan arrives; what to report to the Queen; England, Holland, Don Manuel de Lira.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.83,
+        "cipher_words": 879,
+        "holes": 149
+      },
+      {
+        "doc": "2409n156",
+        "label": "2 Jan 1675, duplicate (Mss/2409 no. 156) (key v9)",
+        "transcription": [
+          "transcription/2409n156_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2409n156_keyv9.txt",
+        "reading": "reading/2409n156_reading_keyv9.md",
+        "translation": "translation/2409n156.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "The duplicate of no. 144, read independently.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.849,
+        "cipher_words": 886,
+        "holes": 134
+      },
+      {
+        "doc": "2414n073",
+        "label": "13 Feb 1675 (Mss/2414 no. 73) (key v9)",
+        "transcription": [
+          "transcription/2414n073_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2414n073_keyv9.txt",
+        "reading": "reading/2414n073_reading_keyv9.md",
+        "translation": "translation/2414n073.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "Bills for 800,000 reales; French preparations at Cambrai; magazines at Valenciennes; the Faro of Messina.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.843,
+        "cipher_words": 255,
+        "holes": 40
+      },
+      {
+        "doc": "2414n034",
+        "label": "28 Feb 1675 (Mss/2414 no. 34) (key v9)",
+        "transcription": [
+          "transcription/2414n034_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2414n034_keyv9.txt",
+        "reading": "reading/2414n034_reading_keyv9.md",
+        "translation": "translation/2414n034.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "Monterrey's accounts doubted; the Constable's own trouble with Castel Rodrigo; Don Juan to Messina.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.939,
+        "cipher_words": 277,
+        "holes": 17
+      },
+      {
+        "doc": "2414n089",
+        "label": "8 May 1675 (Mss/2414 no. 89) (key v9)",
+        "transcription": [
+          "transcription/2414n089_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2414n089_keyv9.txt",
+        "reading": "reading/2414n089_reading_keyv9.md",
+        "translation": "translation/2414n089.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "The plan of the Marqués de los Balbases criticised; Dutch ships for the Mediterranean.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.875,
+        "cipher_words": 305,
+        "holes": 38
+      },
+      {
+        "doc": "2410n040",
+        "label": "11 Sep 1675 (Mss/2410 no. 40) (key v9)",
+        "transcription": [
+          "transcription/2410n040_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2410n040_keyv9.txt",
+        "reading": "reading/2410n040_reading_keyv9.md",
+        "translation": "translation/2410n040.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "Money for the army; the asiento of the negroes; Dutch ships for Messina delayed; the governments of Namur and Luxembourg.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.884,
+        "cipher_words": 935,
+        "holes": 108
+      },
+      {
+        "doc": "2411f001",
+        "label": "1676 (Mss/2411 f. 1r-v) (key v9)",
+        "transcription": [
+          "transcription/2411f001_cipher_settled.tsv"
+        ],
+        "decryption": "decryption/2411f001_keyv9.txt",
+        "reading": "reading/2411f001_reading_keyv9.md",
+        "translation": "translation/2411f001.md",
+        "language": "es",
+        "state": "read in part",
+        "summary": "Bills for the Emperor, the allies and Ruyter; troops for the army; the envoy extraordinary of Holland.",
+        "note": "No decipherment of the time is known: every counted word rests on key v9. Two blind readers; differences settled on crops before decoding.",
+        "read_share": 0.9,
+        "cipher_words": 271,
+        "holes": 27
       }
     ],
     "key_file": [
       "key.tsv",
-      "verification/key_v1.tsv"
+      "verification/key_v1.tsv",
+      "verification/key_v7.tsv",
+      "verification/key_v8.tsv",
+      "verification/key_v9.tsv"
     ],
-    "notes": "One held-out test missed (key v2 on a 1673 letter, 0.6134 against the 0.70 bar set in advance; the margin over the controls was met) and one passed (key v1 on a 1675 letter, 0.7599). No person has checked the transcriptions, keys or readings."
+    "notes": "Held-out tests: C1 pass, C2 miss, C3, C4 pass, C5 and C6 fail, C7, C8, C9, C11, C12 pass (registered in solution). The counts were checked on 22 Dec 2026 by AI agents that did not build them (output/constable_check9_2026-12-21). On 22 Dec 2026 an AI agent that built none of it reran the counts and reproduced them; it found that the word judge counted a few words at line edges as given by the key where the key does not spell them. Corrected the same day by the strict count (every group of a judged line belongs to a word): 5,027 of 5,728, 20 words lost and 24 gained (reading/strict_count_changes_2026-12-22.tsv). The estimate of about 5,012-5,015 left out the words broken across a line end, which the earlier judge could only count as holes. No person has checked the transcriptions, keys or readings. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder."
   }
 }

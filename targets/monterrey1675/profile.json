@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "target": "monterrey1675",
-  "title": "The Count of Monterrey to the Duke of Villahermosa, Madrid 1675 (BNE Mss/2408 and Mss/2410, lead 3982): syllabic nomenclator, key recovered from the period translations and tested twice on held-out letters; one bare letter read in part",
+  "title": "The Count of Monterrey to the Duke of Villahermosa, Madrid 1675 (BNE Mss/2408, Mss/2410 and Mss/2414, lead 3982): syllabic nomenclator, key recovered from the period translations and passed on held-out letters; three bare letters read in part",
   "documents": [
     {
       "id": "0424",
@@ -126,7 +126,7 @@
         "by": "llm from images",
         "source": "BNE Digital one-page PDFs (record 0000010219), fetched 3 Dec 2026",
         "image_quality": "good",
-        "notes": "Two blind AI readers (RA pivot, RB); 0.935 agreement; disputes not settled on the image (marked in the reading)."
+        "notes": "Two blind AI readers (RA pivot, RB); 0.935 agreement; disputes marked in the reading; given a fresh third blind call on 21 Dec 2026 (reading/third_calls_2026-12-21.tsv: 13 words made plain, 11 places left unsettled)."
       },
       "plaintext": {
         "location": [
@@ -137,7 +137,7 @@
     },
     {
       "id": "0911",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2410, ff. 127r-128r; BNE Digital vol. 3 images 127 R, 128",
       "date": "11 Sep 1675",
       "year": 1675,
@@ -170,7 +170,7 @@
     },
     {
       "id": "1009",
-      "read": "read in part",
+      "read": "read",
       "shelfmark": "Biblioteca Nacional de España, Mss/2410, ff. 233r-234r; BNE Digital vol. 3 images 233 R, 234",
       "date": "9 Oct 1675",
       "year": 1675,
@@ -233,6 +233,171 @@
         ],
         "source": "Clear of the time written in the margin beside each cipher stretch (lead 3982)."
       }
+    },
+    {
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0703",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 70, f. 235r-v; BNE Digital vol. 3 images 235 R, 236 L",
+      "date": "3 Jul 1675",
+      "year": 1675,
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "length": {
+        "tokens": 575,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0703_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind reader Y (pivot) and the lead (shapes only, saved before Y's file was opened); 40 differing places settled under a rule stamped before the comparison, 6 changed on the image (transcription/0703_decisions.tsv); settled file stamped before the first decode. Disputes re-called by a fresh blind reader on 21 Dec. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII, Mss/2410 no. 70)."
+      }
+    },
+    {
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0717",
+      "read": "read in part",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 79, f. 259r-v; BNE Digital vol. 3 images 259 R, 260 L",
+      "date": "17 Jul 1675",
+      "year": 1675,
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "length": {
+        "tokens": 509,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0717_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Blind reader Y (pivot) and the lead (shapes only); 38 differing places settled under a rule stamped before the comparison, 9 changed on the image (transcription/0717_decisions.tsv); settled file stamped before the first decode. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "source": "No decipherment of the time known (Inventario VII, Mss/2410 no. 79)."
+      }
+    },
+    {
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0731",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 21, ff. 69r-70r (cipher), f. 67r-v (translation); BNE Digital vol. 3 images 70 R-71 R, 68 R-69 L",
+      "date": "31 Jul 1675",
+      "year": 1675,
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "length": {
+        "tokens": 467,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v5.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out M5 and M6 (keys v3 and v4, both pass), re-measured as M7/M8 after settling. Blind reader X (pivot) and the lead; one place changed on the image under a stamped rule. Not used to build key v5 (PROTOCOL_v11.md); key v5 was measured on it as M11, informative only (0.8047). Its words rest on the translation of the time. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, f. 67r-v (reader X)."
+      }
+    },
+    {
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "0410",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2414 no. 57, f. 171r-v (cipher), f. 168r-v (translation); BNE Digital vol. 7 images 174 R, 175 L, 171 R, 172 L",
+      "date": "10 Apr 1675",
+      "year": 1675,
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "length": {
+        "tokens": 567,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription/0410_cipher_settled.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Key v5 training. Blind reader Z (pivot) and the lead; 64 places settled under a stamped rule, 4 changed on the image. Its words rest on the translation of the time. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, f. 168r-v (reader Z, compared with the lead's reading of the crops)."
+      }
+    },
+    {
+      "country": "Spain",
+      "route": "Count of Monterrey, Madrid -> Duke of Villahermosa",
+      "language": "Spanish",
+      "cleartext_in_document": "separate passages",
+      "id": "1023",
+      "read": "read",
+      "shelfmark": "Biblioteca Nacional de España, Mss/2410 no. 83, f. 272r-v (cipher), f. 271r-v (translation); BNE Digital vol. 3 images 272 R, 273 L, 271 R, 272 L",
+      "date": "23 Oct 1675",
+      "year": 1675,
+      "places": {
+        "from": "Madrid",
+        "to": "Brussels"
+      },
+      "length": {
+        "tokens": 450,
+        "unit": "code groups",
+        "measured": true,
+        "file": "verification/heldout_settled_v9.tsv"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "BNE Digital page images (record 0000010219), fetched 3-21 Dec 2026",
+        "image_quality": "good",
+        "notes": "Held-out M9 and M10 (keys v4 and v5, both pass). Blind reader Z (pivot) and the lead; 21 places settled under a stamped rule, 1 changed on the image. Its words rest on the translation of the time. Count: groups in the content column, clear text in braces and punctuation left out, [lost] groups included (counted 22 Dec 2026)."
+      },
+      "plaintext": {
+        "location": [
+          "separate folio"
+        ],
+        "source": "Period translation, f. 271r-v (reader Z)."
+      }
     }
   ],
   "system": {
@@ -243,7 +408,7 @@
     ],
     "summary": "A syllabic nomenclator: numbers of one to three digits, and syllables written out in clear letters that stand for other syllables (sa = ma, te = en, em = se, on = co, in = ci), with a barred z (que), a cross, capitals M and N and an opening compound sign. A different system from Monterrey's Brussels cipher of 1674 (targets/monterrey1674).",
     "symbol_kind": "digits and letters",
-    "distinct_symbols": 165,
+    "distinct_symbols": 262,
     "diacritics": {
       "used": "unknown"
     },
@@ -257,19 +422,19 @@
         "syllables",
         "common words"
       ],
-      "unread_groups": 33
+      "unread_groups": "unknown"
     },
     "nulls": {
       "present": true
     },
     "key_order": "unknown",
     "word_division": "none",
-    "notes": "distinct_symbols = codes in key v2 (key.tsv); codes not yet seen are not counted. unread_groups = groups of the bare 14 Aug letter whose code is not in key v2 (reading/0814_aligned_keyv2.tsv, pivot reader). Homophones inferred from several codes aligning to the same syllable (e.g. 30, 18 and 13 for s). No key sheet of the time was found; everything here is inferred from the alignment."
+    "notes": "distinct_symbols = codes in key v5 (verification/key_v5.tsv), the counted key; codes not yet seen are not counted. Key values are capped at four letters (as keys v1-v4), so a code for a longer word is a hole where the word needs more. Homophones inferred from several codes aligning to the same syllable (e.g. 30, 18 and 13 for s). No key sheet of the time was found; everything here is inferred from the alignments."
   },
   "conditions": {
     "prior_solution": {
       "exists": "in archive",
-      "where": "Period translations in the same volumes for 24 Apr (Mss/2408 f. 150), 25 Sep (Mss/2410 f. 164) and 20 Nov 1675 (Mss/2410 ff. 241-242).",
+      "where": "Period translations in the same volumes for 24 Apr (Mss/2408 f. 150), 25 Sep (Mss/2410 f. 164), 20 Nov (Mss/2410 ff. 241-242), 31 Jul (Mss/2410 f. 67r-v), 23 Oct 1675 (Mss/2410 f. 271r-v) and 10 Apr 1675 (Mss/2414 f. 168r-v); the marginal clear of 8 May 1675 (Mss/2408 f. 139v); contemporary clear copies of 11 Sep (Mss/2408 ff. 115r-116r) and 9 Oct 1675 (Mss/2410 ff. 221r-222r), reported after our readings were frozen. None is known for the three bare letters counted here (3 Jul, 17 Jul, 14 Aug 1675).",
       "found": "before attempt",
       "used": true
     },
@@ -279,7 +444,7 @@
       "known plaintext"
     ],
     "attack": "known plaintext",
-    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, frozen and stamped held-out tests before measuring, image settling of held-out disputes by an agent blind to the key). AI agents did the transcriptions, key building, tests and readings. No person has checked any of it.",
+    "human_role": "Andrew Beling chose the target and set the rules (blind double transcription, settling rules stamped before comparing, frozen and stamped held-out tests before measuring). AI agents did the transcriptions, key building, tests, readings and translations; an AI agent that had not built them reran the counts (22 Dec 2026). No person has checked any of it.",
     "tools": [
       "Python (scripts/em_align2.py, scripts/decode.py, tools/holdout)",
       "PIL (crops)",
@@ -288,9 +453,9 @@
     "models": [
       "claude-opus-5-5"
     ],
-    "sessions": 1,
+    "sessions": 8,
     "first_date": "2026-12-03",
-    "last_date": "2026-12-03"
+    "last_date": "2026-12-22"
   },
   "solution": [
     {
@@ -421,6 +586,103 @@
       ],
       "what": "Contributor's transcriptions of the contemporary clear copies of 11 Sep (Mss/2408 ff. 115r-116r) and 9 Oct 1675 (Mss/2410 ff. 221r-222r) filed under witnesses/ (PR #1380); the cipher passages of both letters are now read from these existing decipherments, not by the frozen key. The key-v2/v3 readings and counts are unchanged and were made without the copies. Group alignments localised by the parallel wording: 130 = Madrid (11 Sep 128L20, 9 Oct 234L18), gur = Principe (9 Oct 233R18, 233R23), bur = bien, cir = hac-/hacer, 216, 106 (single occurrences). Checked here against the settled transcriptions only (the group and line exist); the copy pages were not opened here.",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "technique": [
+        "other"
+      ],
+      "what": "First 20 Dec follow-up (Claude Opus 5.5, lead, and blind reader X): key v4 from the key v3 pairs + the 8 May marginal clear + the contemporary copies of 11 Sep and 9 Oct; held-out M5 (key v3) 0.7901 and M6 (key v4) 0.7879 on the 31 Jul 1675 letter against its translation (pass); 11 Sep and 9 Oct read from the copies; 14 Aug re-read with key v4; recount 699 of 788 (0.887).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "technique": [
+        "other"
+      ],
+      "what": "Second 20 Dec follow-up (Claude Opus 5.5, lead L, and blind reader Y): the bare letters of 3 Jul 1675 (Mss/2410 f. 235r-v, 575 groups) and 17 Jul 1675 (f. 259r-v, 509 groups; pages fetched from BNE Digital) transcribed by two readers; settling rules stamped before comparison; 6 and 9 places changed on the image; settled files stamped before decoding.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "reading",
+      "technique": [
+        "other"
+      ],
+      "what": "3 and 17 Jul 1675 decoded with key v4 unchanged and read with every departure marked: 206 of 255 and 186 of 246 strict words. Recount over five documents (scripts/count_all.py): 1,091 of 1,289 (0.846); copies 472 of 477, our key on bare cipher 619 of 812 (0.762).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "verification",
+      "what": "M5/M6 differences settled on the image under a rule stamped before any place was looked at (one place changed); re-measured as M7/M8: unchanged, both pass.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "what": "The letter of 10 Apr 1675 (Mss/2414 no. 57, f. 171r-v) and its translation of the time (f. 168r-v): blind reader Z (pivot) and the lead; 64 places settled under a stamped rule, 4 changed on the image.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "solver",
+      "what": "Key v5 (262 codes): the key v4 procedure on the key v4 pairs plus the two 10 Apr 1675 stretches; 9 values differ from key v4, 13 codes added (plain z = que among them); protocol M9/M10 stamped before key v5 was built, key v5 frozen 23:05:33 UTC before any held-out page was fetched.",
+      "technique": [
+        "EM alignment",
+        "key matching"
+      ],
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "transcription",
+      "what": "Older reader disputes given a fresh third blind call (reader T, a helper AI agent, fifth Villahermosa round; rule stamped 21 Dec 2026 21:01:12 UTC: a call settles a place when it equals one of the two readings). Words whose only departure was a dispute settled to the reading they were built from are now plain (reading/third_calls_2026-12-21.tsv).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "M11: key v5 on the 31 Jul 1675 passage, already seen: char 0.8047 (informative re-use; gates nothing).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "verification",
+      "what": "Held-out M9 (key v4) and M10 (key v5) on the 23 Oct 1675 letter (Mss/2410 no. 83) against its translation of the time, fetched after the freeze; blind reader Z (pivot) and the lead; manifest stamped 00:22:12 UTC; measured once: char 0.8242 (best control 0.2531) and 0.8505 (best control 0.2497).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "reading",
+      "what": "Re-judgement with key v5 where it differs from key v4, one-sided by the protocol: 3 Jul 210/255, 17 Jul 187/246, 14 Aug kept on key v4 (225/309); after the fresh third calls, 639/810 by hand. Superseded on 22 Dec by the two-sided word judge (636/810).",
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "The three bare letters judged word by word against key v5 by scripts/judge.py, whichever way the count moved (replacing the one-sided rule that kept 14 Aug on key v4): 636 strict words of 810 (0.785): 14 Aug 234/309, 3 Jul 212/255, 17 Jul 190/246 (python3 -I scripts/count_keyv5.py); English translations of all three from the counted readings, with the same holes.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "reading",
+      "what": "Strict count: scripts/judge.py changed so that every group of a judged line belongs to a word (a word whose group was dropped at a line edge is a hole; a word broken across a line end is judged with the groups on both sides; a final m is read as n only before the next half of a broken word). Two reading items re-written: 14 Aug 151R l13 \"r po\" is the second half of cuerpo, «-rpo» (one word, not two); 17 Jul 260L l8-9 «e-»/«-s», where the key gives only e + s and the sense wants esos or estos, are now unread stretches. The three letters judged again with key v5: 629 strict words of 809 (0.778), was 636 of 810 (reading/strict_count_changes_2026-12-22.tsv); the English of all three follows the new holes.",
+      "technique": [
+        "key matching"
+      ],
+      "result": "partial"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "verification",
+      "what": "Independent rerun of the strict count by an AI agent that built none of it, with a verifier of its own (token preparation, key lookup and alignment): no strict word unspelled by its groups, every group taken once, line-end sharing only between the last and first words of consecutive lines, its own optimum equal to the judge's count; 629 of 809 reproduced.",
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -457,19 +719,19 @@
     "class": "read in part",
     "key": "partial",
     "method": "key recovered based on adjacent plaintext",
-    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes (24 Apr; then 24 Apr + 25 Sep; then with 20 Nov as well), and tested on letters it was not built from: 25 Sep (key v1), 20 Nov (key v2), and lead 3982's marginal clear of 8 May 1675 (key v2 and key v3).",
+    "method_basis": "Key rebuilt by alignment with the period translations in the same volumes, extended step by step (24 Apr; + 25 Sep; + 20 Nov; + 8 May and the copies of 11 Sep and 9 Oct; + 10 Apr 1675), each key tested before use on a letter it was not built from: 25 Sep (M1, key v1), 20 Nov (M2, key v2), the marginal clear of 8 May (M3, M4, keys v2 and v3), 31 Jul (M5, M6, keys v3 and v4) and 23 Oct 1675 (M9, M10, keys v4 and v5). Key v5, the counted key, passed M10 (char 0.8505 against a best shuffled control of 0.2497).",
     "contribution": [
       "transcription",
       "key recovered"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
-    "fraction_read_source": "scripts/count_reading.py over the three bare letters read with key v2: reading/0814_reading.md 214 strict words of 340, reading/0911_reading.md 177 of 246, reading/1009_reading.md 179 of 237; together 570 of 823 (every word with a departure and every unread stretch counted as one hole). The letters with a translation of the time are not in this figure.",
-    "fraction_read": 0.693,
+    "fraction_read_source": "Letters read by the key alone (one definition for the three Villahermosa targets, 22 Dec 2026): the three bare letters judged word by word against key v5 (passed M10) by scripts/judge.py, whichever way the count moved: 629 strict words of 809 (0.778): 14 Aug 232/308, 3 Jul 210/255, 17 Jul 187/246 (scripts/count_keyv5.py). Strict count (22 Dec 2026): every group of a judged line belongs to a word, so a word whose group was dropped at a line edge is a hole, and a word broken across a line end is judged with the groups on both sides of it. Shown separately and not in the share: 11 Sep and 9 Oct 1675 read from the copies of the time, 474 of 479 words resting on those copies. Earlier figures: 636/810 with the judge before the strict count; 639/810 by hand (21 Dec; 14 Aug kept on key v4 under a one-sided rule) and 1,113/1,289 mixing the copies in.",
+    "fraction_read": 0.778,
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
-      "tokens_open": 33
+      "tokens_open": "unknown"
     },
     "verification": [
       "contemporary decipherment",
@@ -492,6 +754,12 @@
       },
       {
         "who": "ajbeling",
+        "role": "solution",
+        "note": "Andrew Beling, with AI agents: keys v4 and v5 built and tested (M5, M6, M9, M10 passed); the bare letters of 3 and 17 Jul 1675 transcribed blind, settled on the image and read; the three bare letters judged word by word against key v5 (629 of 809, strict count) and translated",
+        "date": "2026-12-22"
+      },
+      {
+        "who": "ajbeling",
         "role": "transcription",
         "note": "Andrew Beling, with AI agents: every cipher text and translation read blind by two readers",
         "date": "2026-12-03",
@@ -500,7 +768,7 @@
       {
         "who": "contemporary",
         "role": "key or decipherment used",
-        "note": "the translations made for the Duke of Villahermosa of the letters of 24 Apr (Mss/2408 f. 150), 25 Sep (Mss/2410 f. 164) and 20 Nov 1675 (Mss/2410 ff. 241-242)",
+        "note": "the translations made for the Duke of Villahermosa of the letters of 24 Apr (Mss/2408 f. 150), 25 Sep (Mss/2410 f. 164), 20 Nov (Mss/2410 ff. 241-242), 31 Jul (Mss/2410 f. 67r-v), 23 Oct (Mss/2410 f. 271r-v) and 10 Apr 1675 (Mss/2414 f. 168r-v), and the marginal clear of 8 May 1675 (Mss/2408 f. 139v)",
         "date": "1675"
       },
       {
@@ -530,24 +798,29 @@
     ],
     "gaps": [
       {
-        "item": "codes not in key v2: 33 groups in the 14 Aug letter, 51 in 11 Sep, 51 in 9 Oct, 54 codes in the 20 Nov held-out",
+        "item": "14 Aug 1675: 76 holes in 308 words; 3 Jul 1675: 45 holes in 255 words; 17 Jul 1675: 59 holes in 246 words (all judged against key v5)",
         "blocker": "open-codes",
-        "detail": "the volume's other translated Monterrey letters (Mss/2411-2414) are not yet aligned (not attempted); key v3 (with 20 Nov) gives values to 19 (14 Aug), 13 (11 Sep) and 15 (9 Oct) of the bare letters' groups but is not yet used for their readings"
+        "detail": "codes not in key v5, among them 150, gux, cix, 202, one, ~17 (14 Aug), qux, 144, cux, 1948, 121, ~70, ~em (3 Jul) and 189, bux, 115, 392, et, ~6 (17 Jul), codes for long words capped at four letters (106 migo, 210 algu; 132 dio in key v5), eleven 14 Aug reader disputes that a third blind call did not settle (two would need a fourth reader), gutter losses and, on 3 and 17 Jul, the show-through of the signature. No clear is listed in the Inventario (VII, searched 20 Dec 2026). What would close them: another letter of Monterrey's 1675 system with a decipherment of the time; the 1676-1677 Monterrey letters checked so far use an all-number cipher."
       },
       {
-        "item": "unread stretches: 43 in the 14 Aug letter, 43 in 11 Sep, 35 in 9 Oct",
-        "blocker": "open-codes",
-        "detail": "listed as [?: ...] in reading/0814_reading.md, 0911_reading.md, 1009_reading.md; on 128 left and 234 left the last group of most lines is lost in the gutter"
-      },
-      {
-        "item": "the two cancelled cipher blocks of 20 Nov 1675 (f. 240r lines 24-28, f. 240v lines 24-29)",
+        "item": "Mahudes, 4 Dec 1675 (Mss/2410 no. 12): cipher cancelled by over-writing at the time",
         "blocker": "illegible",
-        "detail": "cancelled by the writer (some groups still legible); left out of the held-out"
+        "detail": "only a multispectral image could show what lies under the over-writing"
       },
       {
-        "item": "groups lost in the gutter of Mss/2410 f. 127v (128 left, 21 lines) and f. 233v (234 left, about 15 lines)",
+        "item": "three words of the 11 Sep copy (logra-, monstru-, intempestiv-) and the disputed alboroto/alboroço of the 9 Oct copy",
         "blocker": "needs-physical-access",
-        "detail": "the binding hides the line ends on the images; a gutter-safe image or the volume itself would decide them"
+        "detail": "the cipher groups at the same places are lost in the gutter of Mss/2410 f. 127v; a gutter-safe image or the volume"
+      },
+      {
+        "item": "the two cancelled cipher blocks of 20 Nov 1675 and the cancelled cipher of 31 Jul 1675 (f. 70r)",
+        "blocker": "illegible",
+        "detail": "cancelled by the writer"
+      },
+      {
+        "item": "the start of the 8 May 1675 letter, f. 139r (dateline and appointment)",
+        "blocker": "not-attempted",
+        "detail": "seen by two readers on 6 Dec 2026, not aligned; the letter's cipher on f. 139v is read from its marginal clear of the time (M3/M4)"
       }
     ],
     "texts": [
@@ -610,20 +883,17 @@
       },
       {
         "doc": "0814",
-        "label": "14 Aug 1675 (read with key v2)",
-        "transcription": [
-          "transcription/raw/0814_cipher_RA.tsv",
-          "transcription/raw/0814_cipher_RB.tsv"
-        ],
-        "decryption": "decryption/0814.txt",
-        "reading": "reading/0814_reading.md",
+        "label": "14 Aug 1675 (key v4 reading judged against key v5)",
+        "transcription": "transcription/0814_cipher_settled.tsv",
+        "decryption": "decryption/0814_keyv5.txt",
+        "reading": "reading/0814_keyv4_reading.md",
         "language": "es",
         "state": "read in part",
-        "read_share": 0.629,
+        "read_share": 0.753,
         "summary": "Before and after the clear news of the peace plenipotentiaries: persuasions from Madrid, Don Manuel de Lira's part in a consultation and the votes, the Admiral, the Junta, a very bad constellation; what is lacking to conclude a siege, a battle, the risk in not persisting, and the experience of last year.",
-        "note": "read_share = strict words 214 / (214 + 83 with a departure + 43 unread stretches); a word broken at a line end counts once per half.",
-        "cipher_words": 340,
-        "holes": 126,
+        "note": "read_share = strict words 232 / 308 (76 holes), each word judged against key v5 (passed M10) by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key. The reading_review below is of the key v2 draft (reading/0814_reading.md) and its English of 3 Dec 2026, both since replaced.",
+        "cipher_words": 308,
+        "holes": 76,
         "translation": "translation/0814.md",
         "reading_review": {
           "grade": "B",
@@ -635,20 +905,20 @@
       },
       {
         "doc": "0911",
-        "label": "11 Sep 1675 (read with key v2)",
+        "label": "11 Sep 1675, read from the contemporary copy (Mss/2408 ff. 115r-116r)",
         "transcription": [
           "transcription/raw/0911_cipher_RC.tsv",
           "transcription/raw/0911_cipher_RD.tsv"
         ],
         "decryption": "decryption/0911.txt",
-        "reading": "reading/0911_reading.md",
+        "reading": "reading/0911_copy_reading.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.72,
+        "state": "read",
+        "read_share": 0.985,
         "summary": "Only if the Prince of Orange (?) is moved by emulation and glory out of his slowness will fortune turn in the Netherlands; it would be a stain on him to miss so good an opportunity, with the allies less ardent than the common cause needs; after the clear news of the Viceroyalty of Catalonia given to Cerralbo, 'the miserable fatality of our dispositions, in which our own hands punish us'.",
-        "note": "read_share = strict words 177 / (177 + 26 with a departure + 43 unread stretches); 128 left is largely unread (gutter losses).",
-        "cipher_words": 246,
-        "holes": 69,
+        "note": "Read from the contemporary copy (Mss/2408 ff. 115r-116r): 257 of 261 words; the holes are words lost in the binding. The key v2 reading of 6 Dec (177 strict words) is reading/0911_reading.md. The reading_review below is of the key v2 reading.",
+        "cipher_words": 261,
+        "holes": 4,
         "translation": "translation/0911.md",
         "reading_review": {
           "grade": "B",
@@ -656,24 +926,25 @@
           "date": "2026-12-05",
           "reader_kind": "model",
           "note": "Read reading/0911_reading.md and translation/0911.md as Spanish sentences: the three cipher stretches build connected sentences (the Prince of Orange moved by emulation out of the slowness of his nature, the stain before the world, the miserable fatality of our dispositions) with marked departures and 43 unread stretches, so B, not A. A contemporary clear copy of this letter (Mss/2408 ff. 115r-116r, docket 'Lo decifrado') was reported by the contributor after the readings were frozen; it confirms 'el Principe de Orange' and 'su fria naturaleza' and gives 'en que Dios nos castiga por nuestras propias manos' where the key reading has 'castigan nuestras propias manos'. We have not seen the copy ourselves and the readings were not changed; the translation wording of the last clause is to be taken from the clear copy."
-        }
+        },
+        "contemporary": "witnesses/0911.txt"
       },
       {
         "doc": "1009",
-        "label": "9 Oct 1675 (read with key v2)",
+        "label": "9 Oct 1675, read from the contemporary copy (Mss/2410 ff. 221r-222r)",
         "transcription": [
           "transcription/raw/1009_cipher_RC.tsv",
           "transcription/raw/1009_cipher_RD.tsv"
         ],
         "decryption": "decryption/1009.txt",
-        "reading": "reading/1009_reading.md",
+        "reading": "reading/1009_copy_reading.md",
         "language": "es",
-        "state": "read in part",
-        "read_share": 0.755,
+        "state": "read",
+        "read_share": 0.995,
         "summary": "Advice on the campaign: the Prince of Orange (?) will set out and must be sought; plan in advance with an eye to the quality of the troops; nothing is worse than doing nothing, but undertake nothing that risks even a redoubt; a very necessary policy he will follow in the conversations in and out of the King's chamber (?).",
-        "note": "read_share = strict words 179 / (179 + 23 with a departure + 35 unread stretches). Not the Constable's letter of the same date.",
-        "cipher_words": 237,
-        "holes": 58,
+        "note": "Read from the contemporary copy (Mss/2410 ff. 221r-222r): 217 of 218 words; one word disputed. Not the Constable's letter of the same date. The key v2 reading of 6 Dec (179 strict words) is reading/1009_reading.md. The reading_review below is of the key v2 reading.",
+        "cipher_words": 218,
+        "holes": 1,
         "translation": "translation/1009.md",
         "reading_review": {
           "grade": "B",
@@ -681,7 +952,8 @@
           "date": "2026-12-05",
           "reader_kind": "model",
           "note": "Read reading/1009_reading.md and translation/1009.md as Spanish sentences: the two cipher stretches build sentences in places (planning the quality of troops, 'nada es peor que no hacer nada', a necessary policy in conversations in and out of the King's chamber) with many unread stretches (35) and departures, so B. A contemporary copy (Mss/2410 ff. 221r-222r, docket naming Monterrey) was reported by the contributor after the readings were frozen; its first passage ('en cualquier empeno en que V.E. y el Principe de Orange se pongan los ha de ir a buscar') shows the enemy seeking out Villahermosa and the Prince, which our draft translation had reversed. We have not seen the copy ourselves and the translation was not changed."
-        }
+        },
+        "contemporary": "witnesses/1009.txt"
       },
       {
         "doc": "0508",
@@ -701,12 +973,56 @@
           "reader_kind": "model",
           "note": "Read the marginal clear of the time (verification/reference_source_v3.txt, reader C's text) and translation/0508.md as Spanish sentences: coherent throughout (the Germans withdrawing to Strasbourg, the Brunswick troops, the talk of the weather for the campaign, the full vessel that must spill over). The key decode (212 of 234 groups valued) is the evidence for the key and is scored by the frozen tests M3 and M4, not read here. Reader D's margin differences were not settled; no person has checked the transcriptions."
         }
+      },
+      {
+        "doc": "0731",
+        "label": "31 Jul 1675 (Mss/2410 ff. 69r-70r; held-out M5 and M6)",
+        "transcription": "verification/heldout_settled_v5.tsv",
+        "contemporary": "verification/reference_source_v5.txt",
+        "language": "es",
+        "state": "read",
+        "read_share": 1.0,
+        "summary": "Cipher parts of Monterrey's letter of 31 July 1675 (Limburg, the King's army, the preliminaries of peace, the plenipotentiaries), with their translation of the time on f. 67r-v; key v3 and key v4 passed held-out tests M5 and M6 on it.",
+        "note": "Text of the translation of the time (Duke of Villahermosa's secretariat). The cipher after \"a mi Hermano\" on f. 70r is struck through by the writer and left out; its gist is in a gutter note. One reader (X) of the translation."
+      },
+      {
+        "doc": "0703",
+        "label": "3 Jul 1675 (key v5)",
+        "transcription": "transcription/0703_cipher_settled.tsv",
+        "decryption": "decryption/0703_keyv5.txt",
+        "reading": "reading/0703_keyv5_reading.md",
+        "translation": "translation/0703.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.824,
+        "cipher_words": 255,
+        "holes": 45,
+        "summary": "The great lack of means in which Villahermosa finds himself is the cause of all the ills; Monterrey's representations are little heeded at court, where people console themselves with the faintest hope of the allies, though each ally will look first to his own house; the bad disposition there is to recover Messina; in clear, the Moors' siege of Oran.",
+        "note": "read_share = strict words 210 / 255 (45 holes), each word judged against key v5 by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key."
+      },
+      {
+        "doc": "0717",
+        "label": "17 Jul 1675 (key v5)",
+        "transcription": "transcription/0717_cipher_settled.tsv",
+        "decryption": "decryption/0717_keyv5.txt",
+        "reading": "reading/0717_keyv5_reading.md",
+        "translation": "translation/0717.md",
+        "language": "es",
+        "state": "read in part",
+        "read_share": 0.76,
+        "cipher_words": 246,
+        "holes": 59,
+        "summary": "After the loss of Limburg (in clear), Monterrey has repeated his laments without hope of a change; these are the roses among the thorns on which Villahermosa must stumble; Villahermosa's resolve not to refuse battle; these gentlemen seem disposed to keep Monterrey from Madrid, and he will report it before the post leaves.",
+        "note": "read_share = strict words 187 / 246 (59 holes), each word judged against key v5 by scripts/judge.py (python3 -I scripts/count_keyv5.py). No clear of the time is known; every counted word rests on our key."
       }
     ],
     "key_file": [
       "key.tsv",
-      "verification/key_v1.tsv"
+      "verification/key_v1.tsv",
+      "verification/key_v3.tsv",
+      "verification/key_v4.tsv",
+      "verification/key_v5.tsv"
     ],
-    "notes": "Two held-out tests passed, both below the README example bar of 0.85 and above the protocol bar of 0.70 set in advance. No person has checked the transcriptions, keys or readings."
+    "notes": "Held-out tests: M1-M6, M9 and M10 passed (bar 0.70 set in advance; M7/M8 re-measured M5/M6 after settling, unchanged; M11 informative only). On 22 Dec 2026 an AI agent that built none of it reran the counts and reproduced them; it found that the word judge counted a few words at line edges as given by the key where the key does not spell them. Corrected the same day by the strict count (every group of a judged line belongs to a word): 629 of 809 (reading/strict_count_changes_2026-12-22.tsv). No person has checked the transcriptions, keys or readings. Images: BNE Digital, licence CC BY 4.0 as given on the record; no image is in this folder."
   }
 }

@@ -1,0 +1,12 @@
+# Words whose judgement changed with the strict count of 22 Dec 2026 (scripts/judge.py: every group of a judged line belongs to a word;
+# a word broken across a line end is judged with the groups on both sides; " / " marks a line end inside a run).
+letter	line	word	before->now	groups the word takes now
+0703	('235R', 22)	n	strict->hole	2
+0703	('236L', 22)	grande	hole->strict	5 50 3 46
+0703	('236L', 22)	de	strict->hole	
+0703	('236L', 25)	-ne	strict->hole	1
+0717	('259R', 20)	pero	strict->hole	6 15 6 53
+0717	('260L', 8)	e => [?: e-, with l9: esos or estos	strict->hole	6
+0717	('260L', 9)	s => [?: -s, second half of esos/es	strict->hole	30
+0814	('151R', 13)	r po => rpo	hole strict->hole	12 ro
+0814	('152L', 18)	se	strict->hole	? / em
