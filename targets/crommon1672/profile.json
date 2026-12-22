@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "target": "crommon1672",
+ "title": "Van Crommon and Van der Nijenburgh, Maastricht, 27 June 1672: an escort for the five regiments, in a shifted-alphabet number cipher (Nationaal Archief 1.01.02, inv. 11670)",
+ "documents": [
+  {
+   "id": "maastricht",
+   "read": "read",
+   "shelfmark": "Nationaal Archief, The Hague, 1.01.02 (States General), inv. 11670, scan 0569 (register copy)",
+   "date": "27 June 1672",
+   "year": 1672,
+   "country": "Netherlands",
+   "route": "Maastricht -> Brussels",
+   "language": "Dutch",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "The same register holds the same letter in clear (1.01.02 inv. 11670, scans 0549-0550)."
+   },
+   "length": {
+    "tokens": 234,
+    "distinct": 76,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_maastricht.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Nationaal Archief scan 0569 of inv. 11670, 3,000 px wide",
+    "image_quality": "good",
+    "notes": "Two AI readers, the second without sight of the first; they agree on all 234 groups and capitals."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic",
+   "nomenclator"
+  ],
+  "summary": "A 24-letter alphabet over the numbers 25-96 (three runs), shifted in each passage so that 25 is the capital letter, written in clear, that opens it; numbers above 96 are code words.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": 76,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true
+  },
+  "nulls": {
+   "present": false
+  },
+  "diacritics": {
+   "used": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none",
+  "doubled_letters": "written twice",
+  "notes": "Each passage has its own setting, given by its opening capital; the three runs of 24 numbers are homophones of one another. The alphabet runs in order from the setting letter."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "The States General's register holds the same letter in clear (1.01.02 inv. 11670, scans 0549-0550): it was readable in 1672. No print found; nothing in this repository's catalogue, leads or targets.",
+   "found": "during attempt",
+   "used": true
+  },
+  "inputs": [
+   "images"
+  ],
+  "attack": "ciphertext-only",
+  "human_role": "Andrew Beling set the task and its rules. AI agents searched, transcribed, solved, tested, read and wrote. No person has checked the transcription, key or reading.",
+  "tools": [
+   "count_words.py",
+   "parallel/compare.py",
+   "replay.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Claude Opus 5.5"
+  ],
+  "first_date": "2026-12-21",
+  "last_date": "2026-12-21"
+ },
+ "solution": [
+  {
+   "date": "2026-12-21",
+   "kind": "transcription",
+   "what": "Scan 0569 transcribed twice, the second time without sight of the first: 234 groups and six capitals, no differences.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "language-model scoring"
+   ],
+   "what": "The capital that opens each passage, taken as the setting of a shifted 24-letter alphabet, is the best of 48 settings in 6 of 6 passages (chance about 8e-11); 1,000 shuffled number assignments score at best -3.453 per letter against -2.049. Rule frozen before the clear copy was found.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "The register's clear copy of the same letter, found afterwards: by the key alone, code words left out, 0.899 of the letters agree in order; best of 1,000 shuffled alphabets 0.414 (parallel/compare.py).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-21",
+   "kind": "reading",
+   "what": "52 of 54 cipher words read, the six code words (nine occurrences) glossed by the clear copy; 43 of 54 by the key alone.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "The letter alphabet and its setting rule were found from the ciphertext and frozen before the register's clear copy of the same letter was found. The six code words (573 van, 371 doen, 355 daer, 564 Trouppes, 569 tijdt, 521 Stadt) come only from that clear copy; they are marked in the reading.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": 0.963,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "52 of 54 cipher words of reading_maastricht.md by count_words.py (COUNTS.json), the code words glossed by the clear copy counted; by the key alone 43 of 54 (0.796).",
+  "verification": [
+   "independent clear copy"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "key_evidence": "Capital = best setting in 6 of 6 passages; 0.899 letter agreement with the register's clear copy against at most 0.414 for 1,000 shuffled alphabets.",
+  "gaps": [
+   {
+    "item": "[o]f (P2) and r[e]nfort (P6): slips in the cipher",
+    "blocker": "no-key-material",
+    "detail": "The writer or copyist wrote a wrong or an extra letter; no source can change what was written. The clear copy shows the intended words and is not counted."
+   }
+  ],
+  "credits": [
+   {
+    "who": "ajbeling",
+    "role": "new cipher with solution",
+    "note": "Andrew Beling, with AI agents: found, transcribed, key, reading and translation",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "States General's office, 1672: the same letter in clear in the register of incoming secret letters",
+    "date": "1672-06",
+    "source": "Nationaal Archief 1.01.02, inv. 11670, scans 0549-0550"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "maastricht",
+    "label": "Van Crommon and Van der Nijenburgh, Maastricht, 27 June 1672",
+    "transcription": "transcription_maastricht.txt",
+    "decryption": "decryption_maastricht.txt",
+    "reading": "reading_maastricht.md",
+    "translation": "translation_maastricht.md",
+    "language": "nl",
+    "state": "read",
+    "read_share": 0.963,
+    "cipher_words": 54,
+    "holes": 2,
+    "summary": "The deputies at Maastricht ask that the Spanish governor send an escort of two thousand horse or more by Zoutleeuw, Sint-Truiden and Tongeren to meet the five regiments they are ordered to bring out, and a sufficient reinforcement for the town's small garrison.",
+    "clear_markup": "{}"
+   }
+  ]
+ }
+}
