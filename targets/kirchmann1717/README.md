@@ -29,7 +29,7 @@ marked in the text. See NOTES.md, section of 21 December 2026.
 
 On 22 December 2026 four more letters in this key (0026R-0036L, 0070R-0079L: Manteuffel to Flemming, 2 and 5 January 1717, and Loss to
 Manteuffel, 27 December 1716) and the papers G1, G2, G4 and G5 were read the same way and given whole in French and English. Over all
-seventeen papers, 2,428 of 2,529 cipher words are read with the plain texts of the time (0.960), and 2,052 by the key alone (0.811)
+seventeen papers, 2,427 of 2,529 cipher words are read with the plain texts of the time (0.960), and 2,045 by the key alone (0.809)
 (after two independent checks and two further blind looks at the undecided places, 22 December 2026).
 See NOTES.md, sections of 22 December 2026.
 

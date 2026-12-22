@@ -812,7 +812,7 @@
     {
       "date": "2026-12-22",
       "kind": "reading",
-      "what": "After check 7: a fourth blind reader (20 of 20 controls right); a place of the third look is settled only where both blind readers agree (70 of 166); seventeen papers 2,428 of 2,529 cipher words read with the plain texts of the time, 2,052 by the key alone.",
+      "what": "After check 7: a fourth blind reader (20 of 20 controls right); the two blind readers agreed on 70 of 166, but all 166 stay {a|b} (check 10); seventeen papers 2,427 of 2,529 cipher words read with the plain texts of the time, 2,045 by the key alone.",
       "result": "worked"
     }
   ],
@@ -820,14 +820,14 @@
     "class": "read in part",
     "key": "recovered",
     "method": "read after matching with key from external sources",
-    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 294 of the 2,428 words counted as read are the office's reading, not ours (90 in the nine papers, 127 in M1-M4, 77 in the G papers); 82 more rest on one-digit slips of the clerk seen on the image: they stand in a decipherment, clear text or gloss of the time where the key does not give them (marked wordᵈ, wordᵐ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 79 words rest on the one-digit slip rule after an image look (marked wo{+r}d).",
+    "method_basis": "The period key DECODE R5075, filed in Loc. 03233/02, was matched to these letters by its codes 131 (Kirchmann) and 126 (Loss) and applied unchanged with its own cancel rule; four of five ground-truth tests against the office's clear versions pass. 300 of the 2,427 words counted as read are the office's reading, not ours (90 in the nine papers, 134 in M1-M4, 76 in the G papers); 82 more rest on one-digit slips of the clerk seen on the image: they stand in a decipherment, clear text or gloss of the time where the key does not give them (marked wordᵈ, wordᵐ, wordᵍ; places in reading/PLAINTEXT_FILLS.tsv, glosses/gloss_papers.tsv). 79 words rest on the one-digit slip rule after an image look (marked wo{+r}d).",
     "contribution": [
       "transcription"
     ],
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "fraction_read": 0.96,
-    "fraction_read_source": "reading/COUNT_papers.txt, reading/COUNT_new.txt, reading/COUNT_g.txt (scripts/papers_count.py, new_count.py, g_count.py; 22 Dec 2026, after check 7 and the fourth look): seventeen papers, 2,428 of 2,529 cipher words read with the plain texts of the time (0.960), 2,052 by the key alone (0.811); 2,323 (0.919) with the close texts only. The nine papers of 21 Dec 2026: 1,656 of 1,699 (key alone 1,487). The four letters M1-M4: 285 of 318 (key alone 155; 3 slips, 127 words of the office's decipherment between the lines). G1, G2, G4, G5: 487 of 512 (key alone 410; 26 words of the office's decipherment or clear column, 51 of its freer clear text).",
+    "fraction_read_source": "reading/COUNT_papers.txt, reading/COUNT_new.txt, reading/COUNT_g.txt (scripts/papers_count.py, new_count.py, g_count.py; 22 Dec 2026, after check 10): seventeen papers, 2,427 of 2,529 cipher words read with the plain texts of the time (0.960), 2,045 by the key alone (0.809); 2,323 (0.919) with the close texts only. The nine papers of 21 Dec 2026: 1,656 of 1,699 (key alone 1,487). The four letters M1-M4: 283 of 318 (key alone 146; 3 slips, 134 words of the office's decipherment between the lines). G1, G2, G4, G5: 488 of 512 (key alone 412; 26 words of the office's decipherment or clear column, 50 of its freer clear text).",
     "codes_open": {
       "open": "unknown",
       "total": "unknown",
@@ -951,7 +951,7 @@
         "language": "fr",
         "state": "read",
         "summary": "Kirchmann met Görtz at night at the edge of The Hague: Sweden sees no point in negotiating with Prussia, Charles XII might deal with the Tsar on acceptable terms, Sparr is recalled and three governors dismissed; Görtz goes to Paris.",
-        "note": "250 of 262 cipher words read: 228 by the key alone (one-digit doubt rule included), 22 only by the office's decipherment or clear column, 0 only by its freer clear text; 12 holes. After check 7 and the fourth look (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "250 of 262 cipher words read: 228 by the key alone (one-digit doubt rule included), 22 only by the office's decipherment or clear column, 0 only by its freer clear text; 12 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G1.md",
         "translation": "letters/G1_en.md",
         "cipher_words": 262,
@@ -973,7 +973,7 @@
         "language": "fr",
         "state": "read in part",
         "summary": "Manteuffel replies that there must be a secret negotiation between the King of Sweden and the Tsar, and that the Saxon side should be brought into it.",
-        "note": "53 of 59 cipher words read: 42 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 11 only by its freer clear text; 6 holes. After check 7 and the fourth look (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "53 of 59 cipher words read: 42 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 11 only by its freer clear text; 6 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G2.md",
         "translation": "letters/G2_en.md",
         "cipher_words": 59,
@@ -996,12 +996,12 @@
         "language": "fr",
         "state": "read",
         "summary": "Manteuffel answers that Görtz is right about Prussia but wrong otherwise: Augustus can still make a diversion; Ilgen reports Görtz hiding at Amsterdam.",
-        "note": "144 of 150 cipher words read: 104 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 40 only by its freer clear text; 6 holes. After check 7 and the fourth look (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "145 of 150 cipher words read: 106 by the key alone (one-digit doubt rule included), 0 only by the office's decipherment or clear column, 39 only by its freer clear text; 5 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G4.md",
         "translation": "letters/G4_en.md",
         "cipher_words": 150,
-        "holes": 6,
-        "read_share": 0.96
+        "holes": 5,
+        "read_share": 0.967
       },
       {
         "doc": "G5",
@@ -1018,7 +1018,7 @@
         "language": "fr",
         "state": "read",
         "summary": "Loss is to watch the Tsar so that he makes no separate peace without Saxony, and to learn on what terms he would make peace.",
-        "note": "40 of 41 cipher words read: 36 by the key alone (one-digit doubt rule included), 4 only by the office's decipherment or clear column, 0 only by its freer clear text; 1 holes. After check 7 and the fourth look (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
+        "note": "40 of 41 cipher words read: 36 by the key alone (one-digit doubt rule included), 4 only by the office's decipherment or clear column, 0 only by its freer clear text; 1 holes. After check 10 (22 Dec 2026). scripts/g_count.py; the ground-truth tests of 9-11 Dec 2026 stand as filed.",
         "reading": "letters/G5.md",
         "translation": "letters/G5_en.md",
         "cipher_words": 41,
@@ -1259,9 +1259,9 @@
         "language": "fr",
         "summary": "Hunt for Steenpflicht's coffer; Manteuffel kept from Nostitz that the courts of Prussia and of the Tsar would act for Saxony; Ilgen tells Jablonski that Flemming aims at sovereignty in Poland, spares the bishop of Cujavia at the dissidents' expense, and keeps the Prince Royal travelling until he comes back Catholic; Luderitz, Hattenbach's offer to Prussia of a separate peace and Stettin.",
         "cipher_words": 86,
-        "holes": 22,
-        "read_share": 0.744,
-        "note": "64 of 86 cipher words read: 57 by the key alone (one-digit doubt rule included), 3 by the one-digit slip rule after an image look, 4 only by the office's words between the lines; 22 holes. After check 7 and the fourth look (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "holes": 24,
+        "read_share": 0.721,
+        "note": "62 of 86 cipher words read: 55 by the key alone (one-digit doubt rule included), 3 by the one-digit slip rule after an image look, 4 only by the office's words between the lines; 24 holes. After check 10 (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
         "translation": "letters/M1_en.md"
       },
       {
@@ -1282,7 +1282,7 @@
         "cipher_words": 41,
         "holes": 4,
         "read_share": 0.902,
-        "note": "37 of 41 cipher words read: 11 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 26 only by the office's words between the lines; 4 holes. After check 7 and the fourth look (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "note": "37 of 41 cipher words read: 11 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 26 only by the office's words between the lines; 4 holes. After check 10 (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
         "translation": "letters/M2_en.md"
       },
       {
@@ -1304,7 +1304,7 @@
         "cipher_words": 3,
         "holes": 0,
         "read_share": 1.0,
-        "note": "3 of 3 cipher words read: 0 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 0 holes. After check 7 and the fourth look (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "note": "3 of 3 cipher words read: 0 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 3 only by the office's words between the lines; 0 holes. After check 10 (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
         "translation": "letters/M3_en.md"
       },
       {
@@ -1329,7 +1329,7 @@
         "cipher_words": 188,
         "holes": 7,
         "read_share": 0.963,
-        "note": "181 of 188 cipher words read: 87 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 94 only by the office's words between the lines; 7 holes. After check 7 and the fourth look (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
+        "note": "181 of 188 cipher words read: 80 by the key alone (one-digit doubt rule included), 0 by the one-digit slip rule after an image look, 101 only by the office's words between the lines; 7 holes. After check 10 (22 Dec 2026). French text with the cipher in place and English translation in letters/. scripts/new_count.py.",
         "translation": "letters/M4_en.md"
       }
     ],
@@ -1350,9 +1350,9 @@
         "detail": "The clerk's faults or signs the film does not decide, where the clear text of the time has no word or another wording; listed one by one in NOTES.md, Remaining gaps. L110 has no plain text of the time. A colour image of the original would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
       },
       {
-        "item": "M1-M4 (0026R-0036L, 0070R-0079L): 33 holes of 318 cipher words",
+        "item": "M1-M4 (0026R-0036L, 0070R-0079L): 35 holes of 318 cipher words",
         "blocker": "illegible",
-        "detail": "Two further blind readers looked at the 166 undecided places in runs with holes (22 Dec 2026); a place is settled only where both agree (70). The other 96 stay open on the bitonal film: the long lines ruled through every run hide the number's own stroke, which decides letter or name. A colour image of the original, or the original in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026. M1 has no decipherment of the time. The rest are the clerk's faults where the office wrote another word or none."
+        "detail": "Two further blind readers looked at the 166 undecided places in runs with holes (22 Dec 2026); both lean to plain where a ruled line crosses a number, so no place is settled by them and all 166 stay open, as both readings. The long lines ruled through every run hide the number's own stroke, which decides letter or name. Blocker: a colour photograph of the original leaves, or a look at them in the Hauptstaatsarchiv Dresden; archiv.sachsen.de unreachable since 12 Dec 2026. M1 has no decipherment of the time. The rest are the clerk's faults where the office wrote another word or none."
       },
       {
         "item": "0104R-0106L: Görtz to Manteuffel, Hanover, 3 Jan 1717, a copy in Görtz's own cipher with interlinear glosses of the time",
@@ -1365,7 +1365,7 @@
         "detail": "Tested on three passages, 21 Dec 2026: not this key (codes up to 918; decoded letters match the office's text no better than with shuffled keys). The office's decipherment gives the reading."
       },
       {
-        "item": "G1, G2, G4, G5: 25 holes of 512 cipher words",
+        "item": "G1, G2, G4, G5: 24 holes of 512 cipher words",
         "blocker": "illegible",
         "detail": "Mostly numbers whose stroke or digit the readers saw differently under the long cancellation lines (kept as both options), and names in runs the plain texts of the time leave out or word otherwise; 0050R line 2 is either the words \"l'Esp.\" or the code 252 (Görtz). A colour image of the original, or the original in Dresden, would be needed; archiv.sachsen.de unreachable since 12 Dec 2026."
       }

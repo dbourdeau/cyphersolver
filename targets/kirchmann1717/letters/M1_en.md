@@ -23,7 +23,7 @@ search will not have been less warned of the reason for it, and that it is there
 will have taken care to countermand the coffer. I did ask that the order given to the commandant be revoked, the other measures taken
 
 **0027R** being more than enough; but I do not know what has been done about it, nor whether there was still time. I have not written to Count
-Nostitz that ⟦the Courts of Prussia [and] of the Tsar⟧ would exert themselves for us with regard to our claims, because I feared that if we
+Nostitz that ⟦the Courts of Prussia [and] of [the Tsar]⟧ would exert themselves for us with regard to our claims, because I feared that if we
 assured ⟦the Court of Hanover⟧ of it too positively, it would suspect us still more than it already has of being too closely engaged with them.
 I contented myself with telling him, as Your Excellency will have seen from my previous letters, that we had entered into nothing positive on
 that with these two princes, since we would rather reach our goal by way of ⟦the King of England⟧ than by any other; but that I was persuaded
@@ -42,7 +42,7 @@ my last letters, is a proof of what I advance in this respect. Add to that that 
 Excellency [will come] here⟧, and that it will only be to make new intrigues; and Your Excellency will grant me that he is always the same, that is
 to say incorrigible. He said these last days to ⟦Jablonski⟧, who repeated it in confidence to someone who reported it to me, that ⟦Your
 Excellency⟧ always had great designs in mind; that you now had that of ⟦sovereignty in Poland⟧; that it was for this reason that you were so
-careful of ⟦the bishop of [Cujavia] [at the] expense of the [poor] [dissidents], which bishop⟧
+careful of ⟦the bishop of [Cujavia] [at the] expense of the [poor] [dissidents], which [bishop]⟧
 
 **0030L** would catch on this occasion the ⟦[cardinal's] [hat]⟧; and that ⟦the Prince Royal⟧ was obliged for the same reason ⟦[to travel]⟧ so
 long, in order ⟦[to come back] [Catholic], Roman⟧, when the project of ⟦[the] [sovereignty]⟧ was ripe, although he, ⟦Ilgen⟧,

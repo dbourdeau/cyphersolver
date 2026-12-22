@@ -11,7 +11,7 @@ The letter goes on in `L68_en.md`.
 regard to ⟦the Court of Prussia⟧; but as for the rest, it seems to me built on principles which, if not entirely false, are at least open to much
 dispute. I have told you, and I repeat it, that ⟦the engagements we have with the Tsar and the King of Prussia are not such that they make us
 depend on their good pleasure⟧. On the contrary, ⟦it depends on us whether to pull at the oar or to stay quiet⟧. We are almost sure that ⟦Sweden
-will make no peace to our exclusion, and that if it makes it, it will only be in order to dupe Sweden⟧. If ever ⟦the [landings] are made in
+will make no peace to our exclusion, and that if it makes it, it will only be in order to dupe Sweden⟧. If ever ⟦the landings are made in
 Scania and in Sweden, and they⟧ are directed by a man of even a little capacity, I do not believe that ⟦the Estates of Sweden must treat them
 as such trifles⟧. You say that he will not want ⟦to divide his forces⟧
 

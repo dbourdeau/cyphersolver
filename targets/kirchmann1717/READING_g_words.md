@@ -384,7 +384,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0063R | 5 | de | key |
 | 0063R | 5 | duper | plain text of the time (freer clear text) |
 | 0063R | 5 | <la Suede> | key |
-| 0063R | 6 | descentes | hole |
+| 0063R | 6 | descentes | key (one-digit doubt) |
 | 0063R | 6 | se | plain text of the time (freer clear text) |
 | 0063R | 6 | font | key |
 | 0063R | 6 | en | key |
@@ -424,7 +424,7 @@ Written by `scripts/g_count.py`. Readings by an AI agent (Claude Opus 5.5); no p
 | 0064L | 5 | seront | plain text of the time (freer clear text) |
 | 0064L | 5 | debarquez | plain text of the time (freer clear text) |
 | 0064L | 5 | de | key |
-| 0064L | 5 | l'autre | plain text of the time (freer clear text) |
+| 0064L | 5 | l'autre | key (one-digit doubt) |
 | 0064L | 5 | cote | plain text of the time (freer clear text) |
 | 0064L | 5 | soient | key |
 | 0064L | 5 | a | key |
