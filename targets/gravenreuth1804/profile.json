@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "gravenreuth1804",
- "title": "Montgelas to Gravenreuth, Munich to Vienna, 1804 (BayHStA Gesandtschaft Wien 777): four-figure code rebuilt from interlined despatches; nos 5 and 6 read in part",
+ "title": "Montgelas to Gravenreuth, Munich to Vienna, 1804 (BayHStA Gesandtschaft Wien 777): four-figure code rebuilt; clear texts of the time for all seven despatches",
  "documents": [
   {
    "id": "5",
@@ -22,21 +22,21 @@
     "location": [
      "separate folio"
     ],
-    "source": "Minute in clear, first page on image 246 right; its continuation (image 247) was not at hand.",
-    "partial": true
+    "source": "Minute in clear that follows the despatch, images 246 right and 247 left.",
+    "partial": false
    },
    "length": {
-    "tokens": 730,
-    "distinct": 366,
+    "tokens": 731,
+    "distinct": 365,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/n05.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "good",
-    "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
+    "notes": "Two passes by two Claude agents who did not see each other's work; differences settled at the image or left open. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
   },
   {
@@ -58,20 +58,56 @@
     "location": [
      "separate folio"
     ],
-    "source": "Minute in clear, first page on image 250 right; its continuation (image 251) was not at hand.",
-    "partial": true
+    "source": "Minute in clear that follows the despatch, images 250 right and 251 left.",
+    "partial": false
    },
    "length": {
-    "tokens": 511,
-    "distinct": 279,
+    "tokens": 507,
+    "distinct": 273,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/n06.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "good",
+    "notes": "Two passes by two Claude agents who did not see each other's work; differences settled at the image or left open. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
+   }
+  },
+  {
+   "id": "8",
+   "read": "not read",
+   "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 162-163",
+   "date": "11 Nov 1804",
+   "year": 1804,
+   "country": "Bavaria",
+   "route": "Montgelas, Munich -> Bavarian legation, Vienna",
+   "places": {
+    "from": "Munich",
+    "to": "Vienna"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Written between the lines of cipher.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 290,
+    "distinct": 221,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/n08.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
+    "image_quality": "fair",
     "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
   },
@@ -106,7 +142,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "fair",
     "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
@@ -142,7 +178,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "fair",
     "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
@@ -150,7 +186,7 @@
   {
    "id": "11",
    "read": "not read",
-   "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, image 255",
+   "shelfmark": "BayHStA, Bayerische Gesandtschaft Wien 777, images 255-256",
    "date": "14 Dec 1804",
    "year": 1804,
    "country": "Bavaria",
@@ -160,7 +196,7 @@
     "to": "Vienna"
    },
    "language": "French",
-   "pages": 1,
+   "pages": 2,
    "cleartext_in_document": "separate passages",
    "plaintext": {
     "location": [
@@ -170,15 +206,15 @@
     "partial": false
    },
    "length": {
-    "tokens": 211,
-    "distinct": 172,
+    "tokens": 534,
+    "distinct": 330,
     "unit": "code groups",
     "measured": true,
     "file": "transcription/n11.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "good",
     "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
@@ -214,7 +250,7 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "BayHStA images, 1500 pixels, CC0; not in this repository",
+    "source": "BayHStA images, 1500 pixels; not in this repository",
     "image_quality": "poor",
     "notes": "One pass by a Claude agent. Filler runs are marked Z and not counted; strokes under or over figures are not transcribed."
    }
@@ -231,7 +267,7 @@
    "width": "4",
    "separation": "mixed"
   },
-  "distinct_symbols": 1024,
+  "distinct_symbols": 1118,
   "diacritics": {
    "used": true,
    "note": "one or more strokes under or over single figures; meaning not established, not transcribed"
@@ -241,7 +277,7 @@
   },
   "nomenclator": {
    "present": true,
-   "entries": 882,
+   "entries": 1083,
    "kinds": [
     "syllables",
     "word parts",
@@ -251,7 +287,7 @@
     "titles",
     "phrases"
    ],
-   "unread_groups": 109
+   "unread_groups": 1
   },
   "nulls": {
    "present": true,
@@ -260,12 +296,12 @@
   "key_order": "random",
   "word_division": "none",
   "sibling_key": "A photograph of a Bavarian table used by Gravenreuth in 1805 is on the web; not opened, not compared.",
-  "notes": "distinct_symbols counts the groups of all six despatches, misreadings included. unread_groups counts those of nos 5 and 6 with no value."
+  "notes": "distinct_symbols counts the groups of all seven despatches, misreadings included. unread_groups counts those of nos 5 and 6 with no value in the extended key; 109 had none in the key behind the key-only reading."
  },
  "conditions": {
   "prior_solution": {
    "exists": "in archive",
-   "where": "Clear text of the time between the lines of nos 9-12 and, for nos 5 and 6, minutes in clear in the same volume. No printed edition found; Junkelmann 2022, Weis 2005 and Bitterauf 1905 not consulted.",
+   "where": "In the volume itself: clear text between the lines of nos 8 to 12, and complete minutes in clear of nos 5 and 6 (images 246-247 and 250-251). No printed edition found; Junkelmann 2022, Weis 2005 and Bitterauf 1905 not opened.",
    "found": "during attempt",
    "used": true
   },
@@ -276,8 +312,9 @@
   "attack": "known plaintext",
   "human_role": "Brice Dudout chose the volume, had the images fetched and set the rules. No person has checked the transcriptions or the reading against the images.",
   "tools": [
-   "verification/em.py, em2.py, em3.py (monotone EM alignment)",
-   "verification/measure.py"
+   "verification/em.py, em2.py, em3.py, em4.py (monotone EM alignment)",
+   "verification/measure.py",
+   "verification/transcription_b/compare.py"
   ],
   "models": [
    "claude-opus-5-6"
@@ -344,29 +381,63 @@
     "EM alignment",
     "contextual inference"
    ],
-   "what": "Key refitted with nos 5, 6 and 11, 60 values set by hand, and the ends of nos 5 and 6 read. The widened key has not been measured.",
+   "what": "Key refitted with nos 5, 6 and the first page of no 11, 60 values set by hand, and the ends of nos 5 and 6 read with it before their minutes were seen: 411 of 547 words.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Images 247 and 251 give the rest of the two minutes. They confirm 383 of the 411 words read with the key alone. Descriptive, after the event.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Same frozen key on pages seen only after the test, no 8 and the end of no 11: 0.870 and 0.933, controls 0.244 and 0.288. Descriptive, outside the protocol.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Second transcription of nos 5 and 6 by another agent: 728 of 731 and 502 of 511 groups the same. Of twelve differences, eight settled at the image, four left open.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "EM alignment"
+   ],
+   "what": "Key extended with the whole of nos 5, 6, 8 and 11. The extension has not been measured.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "read in part",
+  "class": "already solved",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Key rebuilt from the clear text written between the lines of nos 9, 10 and 12 of the same volume, then applied to nos 5 and 6.",
+  "method_basis": "Key rebuilt from the clear text written between the lines of nos 9, 10 and 12, tested on no 11, then extended with the other clear texts of the volume.",
   "first_break": false,
-  "key_evidence": "Held-out despatch no 11: 0.944 of predicted letters found in place in its clear text, best of 200 permuted keys 0.268. Same frozen key on the minutes of nos 5 and 6: 0.892 and 0.899, controls 0.284 and 0.244. Freeze local only.",
+  "key_evidence": "Held-out despatch no 11: 0.944 of predicted letters found in place in its clear text, best of 200 permuted keys 0.268. Same frozen key on the minutes of nos 5 and 6: 0.892 and 0.899, controls 0.284 and 0.244. Descriptive, after the test: no 8 0.870 and end of no 11 0.933, controls 0.244 and 0.288. Freeze local only; image 255 had been glimpsed before it.",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.889,
+  "fraction_read": 0.75,
   "fraction_read_unit": "words",
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading/n05.md and n06.md: 1085 of 1221 words, of which 674 are the words of the contemporary minutes; on the ends read with the key alone 411 of 547 (0.751). An open group counts as one word.",
+  "fraction_read_source": "reading/n05_key_only.md and n06_key_only.md: 411 of 548 words of the two ends, read with the key alone before the minutes were seen; an open group counts as one word. The words of the minutes are not counted. The whole text of nos 5 and 6 is known from the minutes.",
   "codes_open": {
    "open": 109,
    "total": 526,
-   "tokens_open": 126
+   "tokens_open": 127
   },
   "verification": [
    "matched control",
@@ -376,27 +447,27 @@
   "credits": [
    {
     "who": "dudout",
-    "role": "new cipher with solution",
+    "role": "new cipher",
     "date": "2026-12-22",
-    "note": "volume found, key, test and reading: Brice Dudout with Claude agents"
+    "note": "volume found and brought in; key, test and transcriptions by Claude agents run by Brice Dudout. Not found in the catalogue, the leads, the targets or the public search of DECODE on 22 Dec 2026."
    },
    {
     "who": "contemporary",
-    "role": "key or decipherment used",
+    "role": "prior solution",
     "date": "1804",
-    "note": "clear text between the lines of nos 9-12 and minutes of nos 5 and 6"
+    "note": "clear text between the lines of nos 8 to 12 and complete minutes of nos 5 and 6, in the same volume; the key was learned from them"
    }
   ],
   "gaps": [
    {
-    "item": "ends of nos 5 and 6: 126 open groups",
+    "item": "680 weak key values",
     "blocker": "not-attempted",
-    "detail": "the minutes continue on images 247 and 251, which were not at hand; they should settle these groups"
+    "detail": "seen once or cut at a doubtful letter; to be confirmed on other despatches in the same code"
    },
    {
-    "item": "end of no 11 and the rest of the volume",
+    "item": "comparison with the Bavarian table of 1805",
     "blocker": "not-attempted",
-    "detail": "image 256 and the other images not seen"
+    "detail": "reproduced online (exhibition Bayern-Frankreich, 57 B); not opened, not compared"
    }
   ],
   "texts": [
@@ -410,9 +481,9 @@
     "reading": "reading/n05.md",
     "translation": "reading/n05_en.md",
     "state": "read in part",
-    "read_share": 0.884,
-    "note": "Part A gives the words of the contemporary minute. Part B, read with the key alone, has a read share of 0.749.",
-    "summary": "The Elector's answer to the Russian offer of good offices with Vienna: accept through Razumovsky, avoid the immediate nobility and Eichstaett; the end, read from the key, deals with the seat of the negotiation."
+    "read_share": 0.749,
+    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is what the key alone gave for the end (reading/n05_key_only.md).",
+    "summary": "The Elector's answer to the Russian offer of good offices with Vienna: accept through Razumovsky, avoid the immediate nobility and Eichstätt, treat at Vienna, settle all claims in one act and gain time."
    },
    {
     "doc": "6",
@@ -424,9 +495,19 @@
     "reading": "reading/n06.md",
     "translation": "reading/n06_en.md",
     "state": "read in part",
-    "read_share": 0.896,
-    "note": "Part A gives the words of the contemporary minute. Part B, read with the key alone, has a read share of 0.756.",
-    "summary": "The Elector reports the French Senatus Consultum making Bonaparte Emperor and says why he must recognise him at the risk of offending Russia; the end, read from the key, deals with feeling at Petersburg and with the pending negotiation."
+    "read_share": 0.752,
+    "note": "The reading file gives the words of the minute of 1804, complete: not a decipherment. read_share is what the key alone gave for the end (reading/n06_key_only.md).",
+    "summary": "The Elector reports the French Senatus Consultum making Bonaparte Emperor and why he must recognise him at the risk of offending Russia; Stadion's conference with Czartoryski; how far Gravenreuth may go with the Russian ambassador."
+   },
+   {
+    "doc": "8",
+    "label": "No 8, 11 Nov 1804",
+    "transcription": "transcription/n08.txt",
+    "decryption": "decryption/n08.txt",
+    "contemporary": "transcription/n08_contemporary_clear.txt",
+    "language": "fr",
+    "state": "decoded, not read",
+    "summary": "To Mieg: the seizure of the English chargé d'affaires at Hamburg, seen from Berlin, and what Vienna may do. Clear text of the time."
    },
    {
     "doc": "9",
@@ -456,7 +537,7 @@
     "contemporary": "transcription/n11_contemporary_clear.txt",
     "language": "fr",
     "state": "decoded, not read",
-    "summary": "Metternich at Berlin, the Hamburg affair, Prussia and Austria. Clear text of the time; the end is on an image not seen."
+    "summary": "Metternich at Berlin, the Hamburg affair, Prussia and Austria, the fears for Naples. Clear text of the time."
    },
    {
     "doc": "12",

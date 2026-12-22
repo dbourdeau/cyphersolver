@@ -1,75 +1,138 @@
-# Montgelas to Gravenreuth, Munich to Vienna, 1804 (BayHStA, Bayerische Gesandtschaft Wien 777): key rebuilt, nos 5 and 6 read in part
+# Montgelas to Gravenreuth, Munich to Vienna, 1804 (BayHStA, Bayerische Gesandtschaft Wien 777): a Bavarian code rebuilt; all seven ciphered despatches have a clear text of the time
 
-Status: **read in part**; no write-up. The code is rebuilt from the clear text written between the lines of nos 9, 10 and 12, and tested once on no 11, held out. It opens nos 5 and 6, which carry no clear text on the despatch. **This is not a first reading of their openings**: the volume holds minutes in clear which the key shows to be the text of nos 5 and 6. Only the ends of the two despatches (561 groups) are read here from the key alone, with about a quarter of the words still open.
+Status: **already solved at the time; key recovered here**; no write-up. The volume holds seven ciphered despatches of 1804, nos 5, 6 and 8 to 12. Five carry their clear text between the lines; for nos 5 and 6 the whole text stands in minutes in clear right after them. So nothing in this volume is a text read for the first time. What is new here is the key, tested on despatches kept out of its making.
 
-Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
+Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the readings against the images.
+
+## Known from the minutes, and read with the key alone
+
+| Text | Known from a clear text of 1804 | Given by the key alone, before that clear text was seen |
+|---|---|---|
+| No 5, beginning (images 244-245) | all: minute, image 246 right | not counted: the minute had been read before |
+| No 5, end (images 245-246) | all: minute, image 247 left | 253 of 338 words (0.749) |
+| No 6, beginning (image 248-249) | all: minute, image 250 right | not counted: the minute had been read before |
+| No 6, end (image 249) | all: minute, image 251 left | 158 of 210 words (0.752) |
+| No 11, end (image 256) | all: between the lines | not attempted as a reading |
+| Nos 8, 9, 10, 12 and the rest of 11 | between the lines (some words of nos 9, 10, 12 illegible) | not attempted as a reading |
+
+Key alone: **411 of 548 words (0.750)**, 10 restored from context and not counted, 127 open groups. An open group counts as one word. This is the only share of text this work can claim to have deciphered, and it no longer adds anything to what the minutes say.
+
+An earlier draft gave 0.889 over nos 5 and 6. That figure added the 674 words of the minutes of the two beginnings to the 411 of the key. With the rule on transcription below it would be 0.888. It mixes two sources and is not used any more.
+
+**Check of the key-only reading.** When images 247 and 251 came, the minutes confirmed 383 of the 411 words in their place (366 letter for letter, the others with another ending or spelling). Among the 28 others, some are errors (`proposition` for "propos", `gouvernement` for the ending of "proposée", `si` for "surtout"), and some are places where the despatch as sent differs from the minute: in no 6 it has "representations de l'ambassadeur de France" where the minute has "de la France". This is a description made after the event, not a test.
 
 ## Documents
 
-Bayerisches Hauptstaatsarchiv, Bayerische Gesandtschaft Wien 777, 258 images, METS `https://www.gda.bayern.de/mets/00f8eac8-7773-4bf9-a9b6-2b8336555070`. The images are CC0; none is copied here. 14 images were at hand (166, 167, 244-246, 248-250, 252-255, 257, 258), at 1500 pixels.
+Bayerisches Hauptstaatsarchiv (BayHStA), München, **Bayerische Gesandtschaft Wien 777**, 258 images, METS `https://www.gda.bayern.de/mets/00f8eac8-7773-4bf9-a9b6-2b8336555070`. No image is copied here. All 258 images were looked at as small sheets, and the ciphered ones at 1500 pixels.
 
 | No | Date | Images | Groups | Clear text of the time |
 |---|---|---|---|---|
-| 5 | 15 May 1804 | 244, 245, 246 left | 730 | minute, first page on image 246 right |
-| 6 | 1 June 1804 | 248, 249 | 511 | minute, first page on image 250 right |
+| 5 | 15 May 1804 | 244, 245, 246 left | 731 | minute, images 246 right and 247 left |
+| 6 | 1 June 1804 | 248, 249 | 507 + 4 undecided | minute, images 250 right and 251 left |
+| 8 (to Mieg) | 11 Nov 1804 | 162, 163 | 290 | between the lines |
 | 9 (to Mieg) | 20 Nov 1804 | 166, 167 | 512 | between the lines |
 | 10 | 4 Dec 1804 | 252 (= 253), 254 | 449 | between the lines |
-| 11 | 14 Dec 1804 | 255, continued on 256 (not seen) | 211 | between the lines |
+| 11 | 14 Dec 1804 | 255, 256 | 534 | between the lines |
 | 12 | 21 Dec 1804 | 257, 258 | 577 legible | between the lines |
 
-Group counts leave out the long filler runs. The despatches are signed "Max. Jos. Electeur" and by Montgelas.
+Group counts leave out the long filler runs. The despatches are signed "Max. Jos. Electeur" and by Montgelas. No other page of figures was seen in the volume. The despatches from Vienna in it are in clear; one, of 11 February 1804 (image 25), has the word "Chiffre" in its margin.
+
+### Terms of use of the images
+
+Page of the Bavarian State Archives, https://www.gda.bayern.de/footer/nutzungsbedingungen. The live page answered 404 on 22 Dec 2026, so the text was read in the Internet Archive copy http://web.archive.org/web/20260213074623/https://www.gda.bayern.de/footer/nutzungsbedingungen :
+
+> 3. Online-Digitalisate
+>
+> Einige der in unserer Datenbank veröffentlichten Digitalisate genießen urheberrechtlichen Schutz. Die Staatlichen Archive Bayerns verfügen über die entsprechenden Nutzungsrechte und stellen diese Digitalisate unter die Lizenz CC0. Sie dürfen, soweit technisch möglich, kostenlos heruntergeladen, weiterverwendet und weitergegeben werden. Im Übrigen sind die veröffentlichten Digitalisate gemeinfrei (Public Domain Mark) und dürfen kostenlos heruntergeladen, weiterverwendet und weitergegeben werden.
+>
+> Auf ausnahmsweise bestehende Einschränkungen wird gesondert hingewiesen. Bei jeder Nutzung der veröffentlichten Digitalisate ist ein Nachweis über das verwahrende Archiv und die Archivsignatur anzugeben.
+
+The page does not name this file, and its METS states no licence. For papers of 1804 the second case, Public Domain Mark, seems the likely one; that is our inference. The terms and the METS say nothing about AI analysis or text and data mining; that silence is not an express permission.
 
 ## Prior art (22 Dec 2026)
 
-- Repository at 12d4753232e: nothing on Wien 777 in catalogue.json, research/leads.json or targets/. Neighbours, other files: catalogue 584 (NL Montgelas 74) and 2007 (Gravenreuth 1805). No pull request found for "Gravenreuth" or "Montgelas".
-- DECODE, public search: 0 results for "Gravenreuth", "Montgelas", "Hauptstaatsarchiv".
-- A photograph of a Bavarian cipher table used by Gravenreuth in 1805 is on the web (Cryptiana, "Some German Ciphers"; france-bayern.info, exhibit 57 B), described as four-figure numbers with French syllables and words. **It was not opened for this work and has not been compared with the key.** It may be the same code.
-- Not consulted: M. Junkelmann's life of Gravenreuth (2022), E. Weis, *Montgelas* II (2005), Bitterauf (1905). They may quote these despatches.
+**No publication found.** What was searched:
+- This repository at 12d4753232e: catalogue.json, research/, targets/ and pull requests and issues. Nothing on Gesandtschaft Wien 777. Neighbours, other files: catalogue 584 (NL Montgelas 74) and 2007 (MA Politisches Archiv 9, Gravenreuth 1805, not online; its finding aid mentions unresolved cipher and a bundle of letters to Mieg at Vienna).
+- DECODE, public search without an account: 0 results for "Gravenreuth", "Montgelas", "Hauptstaatsarchiv"; 7 for "Gesandtschaft", all Dresden.
+- The web, about 25 queries: no edition and no study of these despatches.
+
+**Not opened, so nothing is claimed about them:** M. Junkelmann's life of Gravenreuth (2022), E. Weis, *Montgelas* II (2005), T. Bitterauf, *Geschichte des Rheinbundes* (1905). They may quote these despatches from the clear texts.
+
+A Bavarian cipher table used by Gravenreuth in 1805 (Schloßarchiv Affing) is reproduced on the site of the exhibition Bayern-Frankreich, exhibit 57 B, http://www.france-bayern.info/Untermenue/Themen/Austellung4/Exponat57b.html, and noted by Cryptiana, "Some German Ciphers". It is described as four-figure numbers with French syllables and words. **It was not opened for this work and has not been compared with the key.** It may be the same code.
 
 ## The system
 
 Four-figure groups, 1002 to 3800, in no alphabetical order, for French words, syllables, inflections and a few whole phrases (3564 = l'empereur, 2877 = la cour de Vienne). Common words have several groups (2509 que; 3034 and 1807 à; 1339, 1286 and 3646 de). A separate group often carries the ending (3174 = s, 1179 = t, 1770 = -ra). Despatches and paragraphs begin and end with filler, some of it long unbarred runs that count up and down (4789 4012 3456 7890). One or more strokes are often drawn under or over a figure; they are not transcribed and their meaning is not established.
 
-`key.tsv`: grade A = the same value at least twice and in 60 % or more of the occurrences (253 groups), B = seen once or without a majority (569, many cut at the wrong letter), C = set by hand after the test (60), N = filler (36).
+`key.tsv`: grade A = the same value at least twice and in 60 % or more of the occurrences (380 groups), B = seen once or without a majority (680, many cut at the wrong letter), C = set by hand (23), N = filler (36). **This is an extension, made after the test** with nos 5, 6, 8 and the whole of 11. It has not been measured. The key that was measured is `verification/data/key.tsv`; the one behind the key-only reading is `verification/data/key_v2.tsv`.
 
 ## Test
 
 1. Rules written and hashed before any transcription (`verification/PREREG.md`, in French).
 2. Nos 9, 10, 12 transcribed; values drawn by a monotone alignment of groups and clear text (expectation-maximisation, some obvious values given as seeds).
-3. Grade A rule written (`ADDENDUM-1.md`) and key frozen (`data/key.tsv`, 149 A groups), then no 11 transcribed and frozen, then measured once.
+3. Grade A rule written (`ADDENDUM-1.md`) and key frozen (149 A groups), then no 11 (image 255) transcribed and frozen, then measured once.
 
 | Text | A groups found | Score | Best of 200 permuted keys |
 |---|---|---|---|
-| No 11, held out (bar: 0.85 and control + 0.30) | 79 of 211 | **0.944** | 0.268 |
+| No 11, image 255, held out (bar: 0.85 and control + 0.30) | 79 of 211 | **0.944** | 0.268 |
 | No 5 against the minute on image 246 | 152 of 380 | **0.892** | 0.284 |
 | No 6 against the minute on image 250 | 123 of 299 | **0.899** | 0.244 |
 
 Score = letters of the predicted values found in order in the clear text, within 60 letters of the expected place, over letters predicted. With the B groups added, the scores are 0.692, 0.566 and 0.590 (controls 0.148, 0.161, 0.137): B values are only partly right.
 
-Departures and limits:
-- The freeze stayed on the machine; no outside time stamp. The test is indicative by this repository's convention.
-- All pages, image 255 included, had been looked at while sorting. One sequence seen on image 255 (the groups of "M. Rumbold") helped to read a blurred line of no 10, so the addendum is wrong where it says that nothing from that page served. Without those six groups the score is 0.943 against 0.266 (`verification/SENSIBILITE-H1.txt`); this check came after the result.
-- The pairing of nos 5 and 6 with the minutes was a hypothesis of the protocol, but the minutes had been read before the test. They were not used for the frozen key.
-- `key.tsv` is wider than the tested key: it was refitted afterwards with nos 5, 6 and 11. It has not been measured.
+**Had no 11 been seen before the freeze? In part, yes.** Image 255 had been on screen while the images were being sorted, and one sequence seen there (six groups, "M. Rumbold") helped to read a blurred line of no 10, so the addendum is wrong where it says that nothing from that page served. Without those six groups the score is 0.943 against 0.266 (`verification/SENSIBILITE-H1.txt`); this check came after the result. Image 256, the end of no 11, was not at hand until after the freeze and the test.
 
-## Reading
+Descriptive checks with the same frozen key on pages seen only after the test (`verification/DESCRIPTIF-APRES-GEL.txt`; not part of the protocol, they do not change the result above):
 
-`reading/n05.md` and `reading/n06.md` (English: `n05_en.md`, `n06_en.md`), each in two parts: A, the text of the contemporary minute; B, the end of the despatch, read from the key. Counts of part B: no 5, 210 plain and 43 probable words, 7 restored, 78 open groups (0.749 read); no 6, 124 plain, 34 probable, 3 restored, 48 open (0.756). An open group is counted as one word.
+| Text | A groups found | Score | Best of 200 permuted keys |
+|---|---|---|---|
+| No 11, end, image 256 | 117 of 319 | 0.933 | 0.288 |
+| No 8, images 162-163 | 115 of 286 | 0.870 | 0.244 |
+| No 5, end, against image 247 | 148 of 350 | 0.931 | 0.244 |
+| No 6, end, against image 251 | 85 of 212 | 0.971 | 0.258 |
 
-What part B adds, as far as it reads. No 5: Vienna is now expected to be the seat of the negotiation, the Imperial Court having declared against any other place; all claims and counter-claims are to be discussed in one place by the same persons; Gravenreuth is to take no official step, apparently before sounding Razumovsky. No 6: despatches from Petersburg show hatred at its height in Russia; there was a conversation with a prince whose name reads Czartoryski; the Elector repeats that he will accept neither exchanges nor arrangements against the agreed principles. The name Czartoryski is spelled by four groups met only once and is probable, not sure.
+Limits: the freeze stayed on the machine, without an outside time stamp, so the test is indicative by this repository's convention. The pairing of nos 5 and 6 with the minutes was a hypothesis of the protocol, but the first pages of the minutes had been read before the test; they were not used for the frozen key.
 
-`decryption/` holds the unedited output of `key.tsv`. For nos 9-12 it is a fit to the clear text the key came from, not a reading.
+## Two transcriptions of nos 5 and 6
+
+A second agent transcribed nos 5 and 6 from the images without opening the first transcription, the key or the reading (`verification/transcription_b/`). It had caught sight of the clear pages beside them while finding the images. Group by group, fillers left out: no 5, 728 of 731 the same (99.6 %); no 6, 502 of 511 (98.2 %). The twelve differences were looked at again on the image:
+
+| Place | A | B | Settled |
+|---|---|---|---|
+| no 5, image 244, line 4 | 3877 | 2877 | B |
+| no 5, image 245 left, line 11 | 1819 | 1810 | A |
+| no 5, image 245 right, line 1 | ? | 2936 | B: the 36 stands on a fold visible on image 246 |
+| no 6, image 248, line 6 | 3432 | 1432 | B |
+| no 6, image 248, line 6 | 1859 | 1856 | B |
+| no 6, image 248, line 11 | 3515 | 351? | undecided: three figures and a dot |
+| no 6, image 249 left, line 5 | 2639 | 2633 | B |
+| no 6, image 249 left, line 9 | 2779 | 3779 | A |
+| no 6, image 249 left, line 13 | 3645 | 3643 | undecided |
+| no 6, image 249 left, line 15 | 2525 | 2523 | undecided |
+| no 6, image 249 left, line 15 | 1636 | 1656 | B |
+| no 6, image 249 left, line 15 | 3311 | 3341 | undecided |
+
+The agent who settled them knew the minutes by then, so this is not a blind decision. Undecided groups are left as `?`, and the key-only reading counts no word on them. The effect is nil: 411 of 547 words before, 411 of 548 after.
+
+## Texts
+
+- `reading/n05.md`, `reading/n06.md`: the text of the minutes, in full. English: `n05_en.md`, `n06_en.md`.
+- `reading/n05_key_only.md`, `reading/n06_key_only.md`: the ends as the key alone gave them, not corrected.
+- `transcription/nXX_contemporary_clear.txt`: the clear texts of the time, nos 8 to 12 included.
+- `decryption/`: the unedited output of the extended `key.tsv`. The key was fitted to these clear texts, so this is not a reading.
+
+No 5: accept the Russian good offices through Razumovsky, avoid the immediate nobility and Eichstätt, treat at Vienna, have all claims settled in one act, gain time. No 6: why the Elector must recognise Napoleon as Emperor at the risk of offending Russia; Stadion's conference with Czartoryski, who pressed Austria to be bolder towards France.
 
 ## Transcription doubts
 
 - groups marked `?` (nos 9, 10, 12) - read: illegible, covered by ink showing through; checked: image; 143 groups, most of them on images 257 and 258, left open.
-- 3624, 2694 after a two-figure remainder (no 5, image 245 right, lines 1-2) - read: `2974 ? 3624 2694`; checked: image; the line ends in "29" with no matching half on the next line, probably a slip of the clerk; left open.
-- 2678 (no 5, image 245) - read: 2678; checked: image, decode; no 9 gives "faire", which does not fit here; left open.
-- 1073 3498 (no 6, image 249) - read: as written; checked: image; no value that fits; left open.
+- 3515, 3645, 2525, 3311 (no 6) - read: `?`; checked: image; the two transcriptions differ and the image does not settle it.
+- opening filler of no 8 (image 162) - read: `8934 7016 5034 8700 4109 1235 7071 1`; checked: image; the figures are blotted and the cut into fours is ours; the code starts at 1928.
+- 3301 3270 and 3606 3536 (no 8, image 162) - read: as written; checked: image; single figures blotted, 0/6 and 6/8 doubtful.
+- `grandes` (minute of no 5, image 247) - read: `grandes`; checked: image; the word is written over a stain.
 
 ## Remaining gaps
 
-- Ends of nos 5 and 6: 126 open groups. The minutes continue on images 247 and 251, not at hand. They should give the clear text of both ends and settle these groups and the probable words. **Next step.**
-- End of no 11 (image 256) and the rest of the volume: not seen. Other despatches may be in this code.
 - Comparison with the 1805 table: not done.
-- 569 grade B values: to be confirmed on further text.
+- 680 grade B values, many cut at the wrong letter: to be confirmed on further text.
+- Other files of the same legation (Gesandtschaft Wien 778 and after) and the 1805 file of catalogue 2007 may hold despatches in this code without a clear text: not seen. The extended key is ready for them.

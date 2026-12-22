@@ -1,8 +1,6 @@
 # Montgelas (for the Elector) to Gravenreuth, no 6, Munich, 1 June 1804: English translation
 
-State: **read in part**. Same marks as in n06.md.
-
-## A. (from the contemporary minute)
+Translated from the minute in clear of 1804 (n06.md), not from the cipher. Machine-assisted draft, not checked by a person.
 
 A courier from Mr Cetto, sent off on the 20th, brought me the organic Senatus Consultum which confers the title of Emperor on the First Consul and makes the Imperial dignity hereditary in his family. The Minister of Foreign Relations has sent this paper to all the foreign Ministers, warning them that all official communications would cease until the arrival of new letters of credence matching the present title of the head of the French government.
 
@@ -13,9 +11,6 @@ Here Mr de Buol Schauenstein has already gone to Cetto to pay him a formal compl
 I cannot delay sending Cetto new letters of credence and recognising the new Emperor, who has lately given marked support to my House, against whom I have no ground of complaint and no interest to dispute, and so have much to lose and nothing to gain by compromising myself with him.
 
 It may well be that this indispensable step will set Russia against me and perhaps suspend for some time my diplomatic relations with that power, as with England. It is a risk
+which I must run. I see from the despatches from Petersburg of the 6th that the hatred of Bonaparte is at its height in Russia. Count Stadion had on this subject a long conference with Prince Czartoryski, in which the Minister of Russia held up the example of Prussia to rouse Austria to a less faint-hearted conduct towards France, reproaching it with the deference lately shown to the representations of France about the disarming of the troops.
 
-## B. (read with the key)
-
-which I must {run} [1585] [3304] [1008]. I {see} from the despatches from {Petersburg} of the [1143] that the {hatred} against [3637] is at its {height} in {Russia}. [1720] had on this subject a [2111] [1952] with prince {Czartoryski} [3081] [3101] and in which [3281] urged the [3142] of Prussia to [3213] Austria to a [1838] {less} [3588] if [2694] [3403] [3124] me [2248] France by [1349] it the [3341] [3074] to {show} lately to the {representations} of [the ambassador] of France for the [3693] of the [3589] [3752].
-
-[1073] [3498] [1518] [2525] the [3091] France [1636] {negotiation} government by [3545] while {assuring} it that {I} was very [2848] to {lend} myself neither to {exchanges} nor to arrangements [1159] [2891] to the principles {agreed} with it. {I await} very [1395] the {result} of the [3426] which [2923] made to the Emperor, but as this minister has {found} no [3152] [1270] to my {taking} {meanwhile} {my} bases on which one [1187] {establish} this {negotiation}, you [may] [1006] [3195] {towards} the [ambassador] of {Russia} with the [3681] and the [1960] which I {have} [3198] [2998] [3380] you in my last despatch.
+I have given notice, jointly with France, of the negotiation proposed by Russia [so the minute; the sense may be: I have had France informed], assuring it that I was quite decided to lend myself neither to exchanges nor to any arrangements whatever contrary to the principles agreed with it. I expect very shortly the result of the report which Mr Talleyrand has made to the Emperor. But as this Minister has found, besides, no objection to my learning in the meantime the bases on which it is wished to establish this negotiation, you may go ahead with the Ambassador of Russia, with the care and the precautions which I prescribed to you in my last despatch.
