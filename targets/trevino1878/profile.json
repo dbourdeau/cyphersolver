@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "target": "trevino1878",
+ "title": "Gen. Gerónimo Treviño, Monterrey, to the Minister of War, 10 June 1878: part-cipher telegram on Naranjo and the lack of money (catalogue 11481) [decoded, not read; no held-out test, key proposed, not validated]",
+ "documents": [
+  {
+   "id": "9920-50",
+   "read": "not read",
+   "shelfmark": "Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, exp. XI/481.4/9920, PDF p. 50-51",
+   "date": "10 Jun 1878",
+   "year": 1878,
+   "country": "Mexico",
+   "route": "Gen. Gerónimo Treviño (Monterrey) -> Minister of War (Mexico City)",
+   "places": {
+    "from": "Monterrey",
+    "to": "Mexico City"
+   },
+   "language": "Spanish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "No decipherment of this telegram was found in the pages of the file that we opened."
+   },
+   "length": {
+    "tokens": 198,
+    "distinct": 43,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://memoricamexico.gob.mx/proveedores/direccion_general_de_archivo_e_historia/objetos/SEDENA_AH_XI_481_4_9920.pdf#page=50",
+    "image_quality": "good",
+    "notes": "Transcribed by a Claude agent (Opus 5.6) from the Memórica PDF (150 dpi images); then a second, blind transcription by another Claude agent that saw only the images. The two agree except where NOTES.md says so. No person has checked it."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic"
+  ],
+  "summary": "Homophonic substitution, numbers 1-75: vowels in 1-19 (three numbers each: a 3 6 9, e 10 12 19, i 2 4 8, o 1 5 7, u 11 13 16), consonants 18-75 in an order not recovered.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 43,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "found": "not found",
+   "used": false,
+   "where": "No decipherment found: repository (main c2583d09dda, open pull requests, issues and contributor branches, 22 Dec 2026); catalogue vetting of 21 Dec 2026 (DECODE dump, local copies of Cryptiana unsolved.htm and GL.htm, Narváez 2015). The live DECODE, HCPortal and the thematic pages of Cryptiana were not searched, so this is not conclusive."
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "crib",
+  "human_role": "Brice Dudout directed the work; Claude agents (Opus 5.6) transcribed, recovered the key, ran the test and wrote the reading. No person has read the images or the reading.",
+  "tools": [
+   "verification/scripts/measure.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Transcription from the PDF images; a second, blind transcription by another agent afterwards, compared number by number.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "crib",
+   "technique": [
+    "crib testing",
+    "contextual inference",
+    "manual reconstruction"
+   ],
+   "what": "Solved by hand from the clear words written between the cipher runs (*De hoy a mañana espero noticias de* … *Naranjo*, *persecución*; *llegada de* … *por lo que*).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Reading made by the working agent; a second Claude agent, given only the raw decodes, divided and graded the words without seeing the first reading: 38 of 38 cipher words sure, 0 probable, 0 open.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "underdetermined",
+   "notes": "No held-out measurement: the whole telegram was needed to find the key. Descriptive only: lexical coverage 0.773 on the text the key was made from, best of 2,000 shuffled keys 0.525."
+  },
+  "verification": [
+   "historical consistency"
+  ],
+  "method": "key recovered based on adjacent plaintext",
+  "key": "partial",
+  "method_basis": "Solved by hand from the clear words written between the cipher runs (*De hoy a mañana espero noticias de* … *Naranjo*, *persecución*; *llegada de* … *por lo que*).",
+  "contribution": [
+   "transcription"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "Catalogue entry 11481 (vetting of 21 Dec 2026): the telegram and its PDF pages.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Transcription, proposed (not validated) key, test and reading made with Claude agents (Opus 5.6).",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "validation",
+    "blocker": "no-key-material",
+    "detail": "No second telegram of Treviño in this key was found in the pages opened; without one the key cannot be tested on unseen text."
+   }
+  ],
+  "notes": "No held-out test. Key proposed, not validated. Decoded, not read: no reading_review. Our count: 38 of 38 cipher words sure (words with one wrong number are counted sure and listed), 0 probable, 0 open.",
+  "fraction_read": 1.0,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "Sure words graded by a second, blind reader (Claude agent): 38 of 38.",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "9920-50",
+    "label": "10 June 1878: the officers ask for money every day",
+    "transcription": "transcription.txt",
+    "decryption": "texts/decryption_9920-50.txt",
+    "reading": "texts/reading_9920-50.md",
+    "language": "es",
+    "summary": "Treviño waits for news of Naranjo and the filibusters, and has no money: the officers ask every day, and the pay of May will come in July. 38 of 38 cipher words sure (36 without a slip).",
+    "translation": "texts/translation_9920-50.md",
+    "state": "decoded, not read"
+   }
+  ]
+ }
+}
