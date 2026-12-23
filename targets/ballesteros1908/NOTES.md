@@ -79,7 +79,8 @@ All transcriptions are one pass by a model. Probable words, by telegram:
 - Settled by a person on a review sheet (`review_sheet.tsv`, 22 Dec 2026; nine figures, no values shown): *avisó*, *visité*,
   *listos* (B02) and *pistolas* (B09) have 51 = s, and *ataque* (B32) has 45 57 = q u. These five words are now counted sure.
   `transcription.txt` is hashed and keeps the first readings (57, 57, 61, 57?, 43? 54?), so `texts/decryption_*.txt` do too. In
-  *avisó*, *visité* and *pistolas* the stroke above the figure may belong to the 5 before it.
+  *avisó*, *visité* and *pistolas* the stroke above the figure may belong to the 5 before it. The 61 of *listos* was the only 61 in the
+  transcription, so the key value 61 = y now rests on nothing and is withdrawn (`key.tsv` is hashed and left as frozen).
 - B02: *movimiento* (29 = j for i).
 - B09: *promueve* (38 n for 58 v?).
 - B32: *cincuenta* (53 for 55), *sección* (32 for 39), both figures confirmed on the review sheet, so slips of the cipher; *herido* (43? for 40).
@@ -88,7 +89,8 @@ All transcriptions are one pass by a model. Probable words, by telegram:
 - B54: *Pavía* (decodes cleanly, place not identified), preceded by ‹74›, a group outside the table (7 4?).
 - B68: *cincuenta*, *individuos* (‹72?› and 6 where "a i" are needed), *distrito* (28?).
 - B70: *encuéntranse* (one illegible struck group), *gente* (27? for 21). B97: *plaza* (final a omitted).
-- B88: "Hay algo C-on {treinta} ‹y› tres presos": groups 5 3 / 4 84 uncertain; the pencil of the time hesitates as well.
+- B88: the clear words are "Hoy salgo C." (first read as "Hay algo C", corrected on the scan, 22 Dec 2026), then "on {treinta} ‹y› tres
+  presos": groups 5 3 / 4 84 uncertain; the note at the foot of the page gives "treinta y tres pres.".
 - HOLD: *pequeños* (37 = ñ, new value).
 Spellings of the cipher kept: *hullendo*, *dirijense*, *Ascención*.
 
