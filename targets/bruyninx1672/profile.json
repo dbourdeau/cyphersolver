@@ -27,21 +27,22 @@
    },
    "length": {
     "tokens": 125,
-    "distinct": 57,
+    "distinct": 58,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief image, 900 px wide for two pages, enlarged",
-    "image_quality": "poor",
-    "notes": "Two blind transcriptions by two Claude Opus agents; places where they differ are marked. No person has checked them."
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 7
    }
   },
   {
    "id": "haren",
-   "read": "read in part",
+   "read": "not read",
    "shelfmark": "Nationaal Archief, The Hague, 3.01.17 (Johan de Witt), inv. 2036, view 0005",
    "date": "1672-01-16",
    "year": 1672,
@@ -70,9 +71,10 @@
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief image, 900 px wide for two pages, enlarged",
-    "image_quality": "poor",
-    "notes": "Two blind transcriptions by two Claude Opus agents; places where they differ are marked. No person has checked them."
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 1
    }
   },
   {
@@ -98,17 +100,18 @@
     "partial": false
    },
    "length": {
-    "tokens": 24,
-    "distinct": 18,
+    "tokens": 25,
+    "distinct": 22,
     "unit": "code groups",
     "measured": true,
     "file": "transcription.txt"
    },
    "transcription": {
     "by": "llm from images",
-    "source": "Nationaal Archief image, 900 px wide for two pages, enlarged",
-    "image_quality": "poor",
-    "notes": "Two blind transcriptions by two Claude Opus agents; places where they differ are marked. No person has checked them. Most figures are doubtful."
+    "source": "Nationaal Archief image, 4910-5000 px wide for two pages",
+    "image_quality": "good",
+    "notes": "Images 4910-5000 px wide for two pages. Copied by a Claude Opus agent that had not seen the key or the earlier copy, then compared with the first copy, made by two blind Claude Opus readers from 900 px images. No person has checked it.",
+    "corrections": 5
    }
   }
  ],
@@ -146,7 +149,7 @@
    "exists": "unknown",
    "found": "not found",
    "used": false,
-   "where": "Sibling letters in inv. 1611 have decipherments of the time, which give the key. No clear text of these three letters found; neighbouring views only partly checked, Fruin and Japikse's edition of the letters to De Witt not searched."
+   "where": "Sibling letters in inv. 1611 have decipherments of the time, which give the key. No clear text of these three letters found; neighbouring views only partly checked. Brieven aan Johan de Witt II (Fruin and Japikse, 1922) was not found in machine-read text."
   },
   "inputs": [
    "images",
@@ -185,13 +188,31 @@
   {
    "date": "2026-12-23",
    "kind": "reading",
-   "what": "Frozen rule applied to the three letters: 14 of 26, 4 of 14 and 0 of 3 cipher words sure; 14 more probable.",
+   "what": "Frozen rule applied to the first copy of the numbers: 14 of 26, 4 of 14 and 0 of 3 cipher words sure; 14 more probable.",
    "result": "partial"
   },
   {
    "date": "2026-12-23",
    "kind": "literature search",
-   "what": "Repository, DECODE, web, Krämer 1892, Archives d'Orange-Nassau 2nd series V, Brieven van Johan de Witt 1919, Mignet III: nothing on these letters. Mignet IV and Fruin and Japikse's Brieven aan De Witt not searched.",
+   "what": "Repository, DECODE, web, Krämer 1892, Archives d'Orange-Nassau 2nd series V, Brieven van Johan de Witt 1919, Mignet III: nothing on these letters. Mignet IV not searched. Fruin and Japikse, Brieven aan Johan de Witt II (1922): no machine-read copy found (archive.org title search and one web search).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Second copy by a new reader from larger images, hashed before any comparison. Differences: 3 of 74 groups on view 0026, 4 of 51 on 0027, 11 of 169 on 0092, 2 of 50 on inv. 2036 view 0005, 4 of 13 and 1 of 12 on inv. 208 views 0021 and 0026.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "View 0092 scored again with the second copy, same frozen key: 69 of 77 (0.896). Not blind (the glosses are on the page); it does not replace the test, which stays 65 of 77 (0.844).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Frozen rule applied to the second copy: 17 of 26, 5 of 14 and 4 of 4 cipher words sure; 7 more probable. New: \"fides gallica\" and \"Fransche hof\", with the opening numbers as written.",
    "result": "partial"
   }
  ],
@@ -201,7 +222,7 @@
   "key_file": "key.tsv",
   "method": "key recovered based on adjacent plaintext",
   "method_basis": "Key rebuilt from interlinear decipherments of the time in the same volume, tested on a held-out page, then applied unchanged.",
-  "key_evidence": "Held-out page 0.844 against 0.351 for the best of 200 shuffled alphabets; the same rule gives Swedish names in a letter from Stockholm that was not used to make it.",
+  "key_evidence": "Held-out page 0.844 against 0.351 for the best of 200 shuffled alphabets; the same rule gives \"geassisteert van ... Bielke\" in a letter from Stockholm and \"fides gallica\" and \"Fransche hof\" in letters from Paris, none of them used to make it.",
   "contribution": [
    "transcription",
    "key recovered"
@@ -237,25 +258,25 @@
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 26,
-    "holes": 12,
-    "read_share": 0.5385,
+    "holes": 9,
+    "read_share": 0.6538,
     "summary": "Guarding the Rhine matters as much as guarding the Spanish Netherlands; an alliance with the Empire is needed; one prince should be assured against sudden attack, and can be sounded through the Baron van Schonborn in Vienna.",
-    "note": "Six of the holes counted are probable words."
+    "note": "Strict count: three of the nine holes are probable words."
    },
    {
     "doc": "haren",
     "label": "Van Haren, Stockholm, 6/16 January 1672",
     "language": "nl",
-    "state": "read in part",
+    "state": "decoded, not read",
     "transcription": "transcription.txt",
     "decryption": "decryption.txt",
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
     "cipher_words": 14,
-    "holes": 10,
-    "read_share": 0.2857,
-    "summary": "Most of a body named by a code lean to France, but another, supported by Sten Bielke, Gyldenstierna and Kurck, held up the conditions until the Dutch ambassador was heard.",
-    "note": "Six of the holes counted are probable words."
+    "holes": 9,
+    "read_share": 0.3571,
+    "summary": "A body named by a code leans to France; others, among them a Bielke, hold up a decision until the ambassador of the United Provinces has been heard.",
+    "note": "Strict count: four of the nine holes are probable words. Five codes have no value."
    },
    {
     "doc": "rumpf",
@@ -266,29 +287,33 @@
     "decryption": "decryption.txt",
     "reading": "reading_nl.md",
     "translation": "translation_en.md",
-    "cipher_words": 3,
-    "holes": 3,
-    "read_share": 0.0,
-    "summary": "Intrigues of the French court.",
-    "note": "No sure word: figures too small. Setting found by trial."
+    "cipher_words": 4,
+    "holes": 0,
+    "read_share": 1.0,
+    "summary": "Rumpf knows the intrigues of the French court well enough to use them; an extract from Strasbourg calls the burning of part of the Rhine bridge \"fides gallica\".",
+    "note": "All four cipher words are sure, but only one reader had an image large enough, so the piece is not called read."
    }
   ],
   "gaps": [
    {
-    "item": "Codes 213, 222, 432, 435, 437, 852, 1148",
+    "item": "Codes 213, 222, 432, 435, 437, 791, 852, 1148",
     "blocker": "open-codes",
     "detail": "No gloss, or an unreadable one, on the views opened."
    },
    {
-    "item": "Doubtful figures and view 0021 of inv. 208",
+    "item": "Passage 5 28 30 81 51 (view 0026)",
     "blocker": "workable",
-    "detail": "Need images larger than 900 px."
+    "detail": "Figures clear on the large image; the rule gives eexm. A slip of the writer is possible."
    },
    {
     "item": "Clear copy",
     "blocker": "workable",
-    "detail": "Neighbouring views and the edition of the letters to De Witt (Fruin and Japikse) still to be checked."
+    "detail": "Neighbouring views and Fruin and Japikse, Brieven aan Johan de Witt II (1922), still to be checked."
    }
-  ]
+  ],
+  "fraction_read": 0.591,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "COUNTS.json: 26 of 44 cipher words sure over the three pieces (17 of 26; 5 of 14; 4 of 4). Probable words count as unread."
  }
 }
