@@ -170,6 +170,16 @@
       "kind": "literature search",
       "what": "Public web search of Tomokiyo's Cryptiana, public George Lasry publications, public DECODE listings, and online historical literature for A0073642, K 238, Stanhope's 25 June 1719 Pyrmont letter, and Ulrika Eleonora / Hesse-Kassel 1719 ciphers returned no prior cryptanalysis or edition of the K 238 ciphers; login-walled DECODE and offline printed diplomatic editions remain to be checked.",
       "result": "partial"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "key from source",
+      "what": "Added full dual-reader transcriptions of all 96 book-cipher references across L41 (12), L46 (4), L47 (4), and L50 (76 on image 00165) in book_cipher_references.tsv and book_cipher_L50_transcription.txt, together with the identified printed codebook: Johann Christian Lünig, Die Teutsche Reichs-Cantzley, Anderer Theil (Leipzig: J. F. Gleditsch und Sohn, 1714; BSB/IA 11442628bsb, offset +49; lin. 1 = running header), verified 29/29 (27/27 search constraints + 2/2 pre-registered sealed blind checks, seed 20261204) plus all 20 embedded L41/L46/L47 references.",
+      "technique": [
+        "key matching",
+        "plaintext matching"
+      ],
+      "result": "worked"
     }
   ],
   "outcome": {
@@ -220,9 +230,9 @@
         "detail": "Heavy bleed-through on duplicate sheets leaves 15 bracketed words in L43 and 44 in L44; re-transcribing the cleaner triplicate sheets (00127-00131) is listed under Open avenues."
       },
       {
-        "item": "Embedded book-cipher references in L41/L46 (18 words supplied from clear copies) and October 1719 pure book cipher (L50, image 00165)",
-        "blocker": "no-key-material",
-        "detail": "Printed reference book not yet identified."
+        "item": "Remaining 55 unscreened book-cipher references in October 1719 L50 (image 00165; transcribed in book_cipher_L50_transcription.txt & book_cipher_references.tsv)",
+        "blocker": "workable",
+        "detail": "Reference book identified and verified 29/29 (+ all 20 L41/L46/L47 refs) as Johann Christian Lünig, Die Teutsche Reichs-Cantzley, Anderer Theil (Leipzig, 1714, BSB/IA 11442628bsb, offset +49); remaining 55 L50 lookups against 11442628bsb remain to be verified."
       },
       {
         "item": "Direct inspection of login-walled DECODE records, offline printed diplomatic editions, and human palaeographic verification",
