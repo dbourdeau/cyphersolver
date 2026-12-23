@@ -171,13 +171,19 @@
    "file": "verification/frozen/test-sortie.txt",
    "notes": "Contributor's held-out test (not docs/_validate.py): 0.9955 against a bar of 0.95, met; best of 200 shuffled keys 0.349 against a cap of 0.30, missed. Counted as not fully met. Hashes kept on this machine only."
   },
-  "provenance": "mixed",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "contemporary",
     "role": "prior solution",
     "date": "1675",
     "note": "the letters written between the lines of both originals; the key was taken from them"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Nos. 45 and 53 of Czartoryski 2756 IV found by viewing the volume on Polona and brought in; not in the catalogue, research/leads.json, a target or DECODE's public list on 23 Dec 2026. research/polish_archives/README.md had named the volume as one that may contain cipher passages and was worth a look, not viewed and not made a lead. Not 'with solution': the text was read at the time."
    },
    {
     "who": "dudout",

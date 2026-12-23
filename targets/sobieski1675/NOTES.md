@@ -54,7 +54,7 @@ The second condition was set without checking what a shuffled key can reach on a
 
 ## Prior art (23 December 2026)
 
-- Repository, issues and pull requests: nothing on this volume or these letters. `sieniawski1708` and its sisters are letters to his son, in other keys.
+- Repository, issues and pull requests: nothing on these letters. `research/polish_archives/README.md` names the volume as one that may contain cipher passages and is worth a look, not viewed and not made a lead. `sieniawski1708` and its sisters are letters to his son, in other keys.
 - DECODE: the full public list (10,106 records, read without an account on 23 December 2026) searched for Sobieski, Jan III, John III, Sieniawski, Czartoryski, Lwów and 1675: no record of these letters. The list shortens some name and place fields.
 - Print: three web searches, nothing found. The volume is used by historians, and J. Woliński printed documents of this war (*Materiały do dziejów wojny polsko-tureckiej 1672-1676*, *Studia i Materiały do Historii Wojskowości*); we found no free copy online and have not opened that edition, so the letters **may be in print**.
 
