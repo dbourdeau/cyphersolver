@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "idiaquez1577",
- "title": "Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II, 24 November 1577 (catalogue 754, AGS Estado 1410,115): the 1577 Genoa embassy syllabary, key K_P2 applied frozen; cipher of images 1-2 read in part",
+ "title": "Juan de Idiáquez and Pedro de Mendoza, Genoa, to Philip II, 24 November 1577 (catalogue 754, AGS Estado 1410,115): the 1577 Genoa embassy syllabary, key K_P2 applied frozen; whole cipher read in part (640 of 703 words)",
  "documents": [
   {
    "id": "ags_est_1410_115",
@@ -347,13 +347,16 @@
     "language": "es",
     "state": "read in part",
     "summary": "The ambassadors play down the report that the French will send an ordinary ambassador to Genoa: perhaps the Count of [Fiesco] and some exiles of the conspiracy or their relatives pressed for it, but it is no general request of the 'new' nobles, whose leading men now make one body with the 'old'; if a French ambassador could ever be kept out it is now, though Genoa is too changeable to promise anything. On the conspiracy, they gave the Signoria the King's letter on investigating it and punishing the guilty.",
-    "note": "Images 1-2 only (26 of 104 cipher lines). 187 cipher words: 173 verbatim from the signs (92.5%), 3 with a marked repair, 3 guesses (Fiesco, llaman, mucho), 8 holes (signs with marks the key does not give, among them acá and inferiores). Images 3-6 are the next text.",
+    "note": "Images 1-2 only (26 of 104 cipher lines). 187 cipher words: 173 verbatim from the signs (92.5%), 3 with a marked repair, 3 guesses (Fiesco, llaman, mucho), 8 holes (signs with marks the key does not give, among them acá and inferiores). Images 3-6 are the next text. Strict count: every word not verbatim is a hole (14).",
     "reading_review": {
      "grade": "B",
      "by": "independent AI language-model agent (blind review)",
      "date": "2026-11-13",
      "note": "The five sentences build sense in 16th-century chancery Spanish, with one or two marked holes or guesses each; 4 lines of image 2 (68 signs) were read by shape before opening the transcription and 64 signs agree. Only 26 of about 130 cipher lines are read, and acá llaman is the weakest guess."
-    }
+    },
+    "cipher_words": 187,
+    "holes": 14,
+    "read_share": 0.925
    },
    {
     "doc": "ags_est_1410_115",
@@ -373,7 +376,9 @@
     "state": "read in part",
     "read_share": 0.905,
     "summary": "The ambassadors asked the Signoria to look into any foreign dealings behind the conspiracy, and were thanked by two senators. They want to answer those who say the King knew of the plot, and suggest that a minister of weight speak to the Genoese or their ambassador. The absent have been condemned to death and loss of goods; two of three dismissed judges are held and tortured, the third has fled, and one is charged with writing to the bishop of Acqui.",
-    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 39 more need sign rules proposed from this letter (23 of them the three rules that passed on 1410,65-66), 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person."
+    "note": "516 cipher words: 467 given by the frozen key (90.5 %), 39 more need sign rules proposed from this letter (23 of them the three rules that passed on 1410,65-66), 8 probable, 2 holes. Two model transcriptions, one blind; not checked by a person.",
+    "cipher_words": 516,
+    "holes": 49
    },
    {
     "doc": "ags_est_1410_135",
@@ -393,7 +398,18 @@
      "by": "Claude (session of 14 Nov 2026)",
      "date": "2026-11-14",
      "note": "The decode was divided into words and read as one long sentence against the 1577 decipherment 1410,110: same letter clause by clause, raw in spelling (nnmaco, toudarla, vrme), with 'que cada dia' in the cipher only. Rests on the contributor's transcription; the image was not reachable (PARES 429)."
-    }
+    },
+    "cipher_words": 110,
+    "holes": 15
+   },
+   {
+    "doc": "ags_est_1410_77",
+    "label": "AGS Estado 1410,77, Don John of Austria to the ambassadors in Genoa, Namur, 6 Aug 1577 (cipher copy; decipherment 1410,111)",
+    "transcription_missing": "The contributor transcribed 84 lines, but the file is not in the folder; PARES refused the checking sessions.",
+    "decryption": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3577649",
+    "language": "es",
+    "state": "not prose",
+    "note": "No text here: the link is the PARES record of the decipherment of 1577 (1410,111), matched by the contributor on its first and last words and not transcribed in the folder. Not counted."
    }
   ],
   "key_file": [
@@ -414,22 +430,17 @@
    },
    {
     "item": "Guesses: Fiesco (signs fiesbo), acá llaman (signs a? quilaman), inferiores (signs jn?riores), mucho (signs meco)",
-    "blocker": "not-attempted",
-    "detail": "To be retried on the image and against images 3-6; acá llaman is the weakest."
-   },
-   {
-    "item": "Shape 'upright 1 + crossed stroke' in agora, algun, negocio, averiguacion, read 11",
-    "blocker": "not-attempted",
-    "detail": "Close to the crossed 4 of this hand; read as 14, the four words would need repairs."
+    "blocker": "workable",
+    "detail": "Next: apply the sign rules that passed on 1410,65-66 and decide on the shape-plate proposal (dudout/PROPOSAL.md); acá llaman is the weakest."
    },
    {
     "item": "No blind transcription of images 1-2",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "Only the blind reviewer's 4 lines (68 signs) checked by a second reader; images 3-6 have one. No human palaeographer."
    },
    {
     "item": "Don John's letters (donjuan/): 1410,77 and its decipherment 1410,111 not transcribed in the folder; pairings and the 1410,135 transcription not compared with the images by a second reader",
-    "blocker": "not-attempted",
+    "blocker": "workable",
     "detail": "Read from the contemporary decipherments; PARES answered 429 to the checking session on 14 Nov 2026."
    },
    {
@@ -438,6 +449,7 @@
     "detail": "Values from 1410,110 only, not added to the frozen key."
    }
   ],
-  "fraction_read_unit": "words"
+  "fraction_read_unit": "words",
+  "key_evidence": "The key was made on other letters of 1577 (cipher and period decipherment pairs of AGS Estado 1410) and frozen before this letter was decrypted. On the fresh pair 1410,135 / 1410,110 the Genoa table, with additions made on 1410,77 (donjuan/key_frozen.json), gives 80.2% of 106 words and 89.2% of 437 characters, against at most 18.9% and 47.8% for 200 controls."
  }
 }

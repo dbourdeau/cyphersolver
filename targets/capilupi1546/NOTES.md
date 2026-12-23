@@ -1,11 +1,11 @@
 # capilupi1546: Ippolito Capilupi to Ferrante Gonzaga, two cipher letters of May [1546], system Y read with a substitution of 1-2 digit codes (Estense, Autografoteca Campori, cc. 80a-80h; catalogue 1555)
 
-Status: in progress (Brice Dudout, 12 Nov 2026; integration check 13 Nov 2026). System Y is read in part (strict share 94.2 % since the check on screenshots of 23 Dec 2026; 93.9 % after the blind second reading of 22 Dec 2026, 91.8 % before), several steps are untried, and no write-up page has been made.
+Status: read in part, open avenues (23 Dec 2026). System Y: 652 of 692 cipher words sure (94.2 %); catalogue 2188, in the same key: 194 of 211 (91.9 %). System X (images 03r and 09r) is decoded, not read, and not counted. Write-up: `docs/capilupi1546.html`. Contributed by Brice Dudout (12 Nov 2026 on) and, for catalogue 2188, Jason Alan Merchant.
 
 - **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 194 of 211 cipher words sure (91.9%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
 
 - **System Y** (the cursive hand: images 02r, 04r, 05r, 05v, 06r, 06v, 07r) is read in part. Strict share (README rule, sure words only): 652 of 692 = **94.2 %** since the check on screenshots of 23 Dec 2026 (last section); 650 = 93.9 % after the blind second reading of 22 Dec 2026, 635 = 91.8 % before. The contributor's own figure counts the probable words as read: 678/692 = 98.0 % (670/692 = 96.8 % before).
-- **By document, strict:** 02r 95.3 % (122/128 since PR #984; 92.2 % before), 04r 96.6 %, 05r-05v 87.3 %, 06r-07r 90.6 %. 04r (118 words) reaches the 95 % bar and is read. 02r is over it in sure words, but stays read in part: every gain on 02r comes from sign checks and the interlinear rule, and a sign check does not change a class (see Integration of PR #984).
+- **By document, strict (23 Dec 2026):** 02r 95.3 % (122/128), 04r 98.3 % (116/118), 05r-05v 91.1 % (144/158), 06r-07r 93.8 % (270/288). 04r (118 words) reaches the 95 % bar and is read. 02r is over it in sure words, but stays read in part: every gain on 02r comes from sign checks and the interlinear rule, and a sign check does not change a class (see Integration of PR #984).
 - **System X** (images 03r and 09r, about 1,400 digits) is a different hand and system. New blind transcription and one attack on 23 Dec 2026 (`system_x_2312/`): **decoded, not read, test failed** (M 0.563 on held-out 09r, bar 0.60; controls max 0.232). Key proposed, not validated.
 - **The key** was proposed by Claude Fable 5.2, frozen, and passed one preregistered measure on the held-out folio 05r: M = 0.7962 against 200 controls (max 0.175). The frozen key and the measure's lexicon were added in PR #521; the hash, M and the controls were re-run and checked on 13 Nov 2026 (second integration check below).
 - **No human palaeographer** has checked the transcription or the reading as a whole. On 18 Nov 2026 the contributor, Brice Dudout, answered two blind sheets of 20 doubtful digits (sheets C and R, 4 controls of 4); see Sign checks, 18 Nov 2026. The checker is the contributor, not an independent reader.
@@ -209,17 +209,39 @@ is made.
 
 ## Remaining gaps
 
-Status stays "in progress": no write-up page. Gaps marked workable are not blocked from outside.
+Status "read in part, open avenues" since 23 Dec 2026. Gaps marked workable are not blocked from outside; they are the Open avenues of the page.
 
-- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits. A key was proposed on 23 Dec 2026 but failed its single test on 09r (last section). Both pages are now used, so a new test needs another text in this system (none is known), a table or a clear copy.
+- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits. A key was proposed on 23 Dec 2026 but failed its single test on 09r (last section). Both pages are now used, so a new test needs another text in this system (none is known), a table or a clear copy. Not compared with system X so far (capilupi1545 rejected it as a key for the letter of 8 May 1545): Ippolito's letter of 18 June 1544, sent in cipher and deciphered (Lettera G, sfasc. III, cc. 88-92; named in catalogue 1555).
 - **02r, 4 probable words ({non}, {che}, {V. Ecel.}, {la}) and 2 unresolved (‹ao›, ‹as›)** - blocker: workable. 02r is over the bar in sure words (122/128 = 95.3 %) but stays read in part: the gains come from sign checks, which do not change a class. Not blocked from outside; no second look at the image was made in the escalation round of 14 Dec 2026.
-- **05r under the bar (93.9 %), 8 restored words to check on the image** - blocker: workable. The Estense images are online; no better image is needed, only the check.
+- **05r under the bar (135 of 148 sure, 91.2 %): 7 probable, 5 restored, 1 unresolved** - blocker: workable. *fece* and *più* here, and *che* on 07r, each depend on one sign: three blind AI readers see a 9, the sign sheets answered by the contributor have 7. Next step: one look by a person at the full-size Estense image. With the three words the count would be 655 of 692 (94.7 %).
+- **05v, 06r, 06v, 07r: 13 probable, 5 restored, 1 unresolved words, and 04r: 2 probable** - blocker: workable. Next step: the same look at the full-size images.
+- **The compound sign (02r line 8, 05r lines 11 and 16)** - blocker: workable. It may be *che*; it is not in the key. Next step: compare it with the *ch'* in clear on 03r.
 - **The key on capilupi1545 c. 48 and c. 49r** - blocker: workable. A quick test at integration shows the key gives Italian runs on their first-pass digits (see Integration check), but they were part of the build set and the transcription is a first pass. To be read properly, on a re-transcription; Matthew Kennedy's edition (DOI 10.5281/zenodo.24473020, Part III, 660 digits of c. 48 and cc. 49-50) is a second transcription to compare with, not seen here.
-- **Date (1545 or 1546)** - blocker: needs-physical-access. The docket year conflicts with the content.
-- **Carta mapping of the image labels** - folio numbers settled on 23 Dec 2026 (last section); in pencil only 80b (03r) and 80d (05r) have been seen. blocker: workable.
-- **Catalogue 2188 (cc. 44-47), read in part, 194 of 211 cipher words sure (91.9%, Pass-1 digits; issue #1650).** The blind second reading of the digits on 44r-46v is done (Claude Opus 5.5, 10 Dec 2026, `merchant_2188/blind2/`): 98.9-99.1% agreement, with the held-out 46r-46v confirmed (347 of 348 digits). Open: the 8 cells his second look left unsettled (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01), the 14 restored words and ‹cotzichi› (44v), a second reading of the clear text, and a human check. - blocker: workable. The Estense images are online; the host is refused only by this session's proxy. Check Chiesi for prior art.
+- **Date (1545 or 1546)** - blocker: workable. Both dockets have 46 (looked at on 23 Dec 2026, see Dockets below); the Orléans marriage of 06v fits better before 9 Sept 1545. Next step: read the clear page of the first letter, whose dateline shows through on 01v, and compare the news with dated letters.
+- **Carta mapping of the image labels** - folio numbers settled on 23 Dec 2026 (last section); in pencil 80 (01r), 80b (03r), 80c (04r) and 80d (05r) have been seen. blocker: workable.
+- **Catalogue 2188 (cc. 44-47), read in part, 194 of 211 cipher words sure (91.9%, Pass-1 digits; issue #1650).** The blind second reading of the digits on 44r-46v is done (Claude Opus 5.5, 10 Dec 2026, `merchant_2188/blind2/`): 98.9-99.1% agreement, with the held-out 46r-46v confirmed (347 of 348 digits). Open: the 8 cells his second look left unsettled (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01), the 16 restored words and 1 probable word (Pass-1 count), a second reading of the clear text, and a human check. - blocker: workable. The Estense images are online; the host is refused only by this session's proxy. Check Chiesi for prior art.
 
 Not gaps but owed: a human reader of transcription and reading (nobody has checked either; recorded in profile outcome.verification), and the 'mm' for t or l (code 11) and 'mignor' for 'signor' places, closed on 18 Nov 2026 as transcription errors, not a key gap (Sign checks, 18 Nov 2026); the committed transcriptions were recoded on 22 Dec 2026.
+
+## Transcription doubts
+
+The blind sign sheets, the second reading of 22 Dec 2026 and the check on screenshots of 23 Dec 2026 list every doubtful sign (`sign_check/`, `second_reading_2212/changes.tsv`, `captures_check/differences.tsv`, `merchant_2188/blind2/REPORT.md`). All readers but the contributor are AI models.
+
+- 7 or 9 (05r line 9, digit 21) - read: open, [fece] is a hole; checked: image, decode, transcription; three blind readers 9, sign sheet C 7, arbiter unsure
+- 7 or 9 (05r line 17, digit 26) - read: open, [più] is a hole; checked: image, decode, transcription; three blind readers 9, sign sheet R 7, arbiter unsure
+- 7 or 9 (07r line 2, digit 35) - read: open, [che] is a hole; checked: image, decode, transcription; three blind readers 9, sign sheet R 7, arbiter unsure
+- 5 or 1 under a blot (05r line 10, digit 37) - read: open, [dispiacque] is a hole; checked: image, decode, transcription; sign sheet C 1, the two readers of 22 Dec disagree, arbiter unsure
+- 1 or 5 in the five "mm" places (04r, 05r twice, 06r, 06v) - read: 7 once, 5 four times; checked: image, decode, transcription; sign sheet C and both blind readers agree
+- 1 or 5 in "mignor" (06r line 10, 06v line 8) - read: 5, signor; checked: image, decode, transcription; sign sheet R and both blind readers agree
+- 7 or 9 (05r line 16, digit 23) - read: 7, riprenderlo; checked: image, decode, transcription; new reading and arbiter agree on 23 Dec 2026
+- dot or 1 (05r line 3) - read: 1, Vostra; checked: image, decode, transcription; new reading and arbiter agree
+- first sign of 02r line 8 - read: one compound sign, not in the key, left open; checked: image, decode, transcription; also on 05r lines 11 and 16
+- "5 1" written above 02r line 7 - read: 5 1, suplica; checked: image, decode; blind plate 2511c, controls 3 of 3
+- blotted 6 or 0 (02r line 2, digit 41) - read: open, ‹ao› unresolved; checked: image, decode, transcription; new reading 0, arbiter unsure
+- 9 or 3 (02r line 3, digit 7) - read: 9, {che} stays probable; checked: image, decode, transcription; new reading 3, arbiter 9
+- 2 or 9 (05v line 1, digit 41) - read: 2, {ho} stays probable; checked: image, decode, transcription; the arbiter sees 9 and 2 touching
+- cancelled or stained signs (06v lines 10, 13, 14) - read: as transcribed, {udito}, [lungo] and {pur} stay holes; checked: image, decode, transcription; arbiter 65 to 85 % sure of a cancelled sign
+- eight cells of catalogue 2188 (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01) - read: as in Pass 1; checked: image, decode, transcription; a second look by Claude Opus 5.5 left them open (`merchant_2188/blind2/REPORT.md`)
 
 ## Escalation
 
@@ -355,3 +377,12 @@ All seven folios of system Y were read again by digit shape from screenshots tak
 ## System X, 23 Dec 2026: new transcription, attack, test failed
 
 See `system_x_2312/README.md`. Two blind readers, 1,400 of 1,408 signs the same, with the short 7, the long hook 9 and the closed 4 now kept apart. Under a preregistered protocol (03r built, 09r held out), a 1-2 digit substitution with 2 and 3 as nulls gives a key that agrees with 14 of the 17 clearly read small letters of 03r, which it did not use, but the single measure on 09r fails (M 0.563 against bar 0.60; controls max 0.232). Decoded, not read; key proposed, not validated. Jason Alan Merchant's negative attack of 10 Dec 2026 used the old transcription.
+
+## Dockets, and write-up of 23 Dec 2026
+
+For the write-up the maintainers' agent (Claude) opened images 01v, 04r and 08v on the Estense IIIF server. No person has checked this.
+
+- **01v:** "46" stands above "Capilupo da Civitavecchia", so the first docket does carry a year. The day looks like 27, not 17. The last lines of the clear letter show through from the other side of the leaf: "Civitavecchia" is written above "Roma" in the dateline, which ends in what looks like "Maggio 46". The letter mentions letters "di 20", which also fits 27 May better than 17.
+- **08v:** "7 Giugno 46 / hipp.to Capilupo di Roma / alli 10 di maggio" on the left and "7 Giugno 1546" on the right. The address calls Ferrante "Vicere di Sicilia".
+- The year 1546 therefore rests on both dockets. The mention of the marriage with "monsignor d'Orliens" (06v) is still not explained: Charles of Orléans died on 9 Sept 1545.
+- **04r:** pencil 80c and f. 108. The first four lines were compared with `dudout/transcription_04r.txt` by eye and agree.

@@ -68,7 +68,7 @@
 <!-- op --></div><!-- /op --></section>
 
 <main>
-<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#lasry-report">George Lasry’s decipherment</a><a href="#verification">Verification</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
+<nav class="toc" aria-label="On this page"><span>On this page</span><a href="#lasry-report">George Lasry’s decipherment</a><a href="#verification">Verification</a><a href="#pages">All eight pages</a><a href="#open">Open avenues</a><a href="#texts">Full texts</a><a href="#sources">Sources</a></nav>
 <!-- lasry:start -->
 <section class="lreport">
 <h2 id="lasry-report">George Lasry&rsquo;s decipherment</h2>
@@ -123,13 +123,13 @@
 <div class="callout glance" data-term-ok>
 <p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break &middot; partial (76% of cipher tokens valued, not the word count)</span></p>
 <dl>
-<dt>The letter</dt><dd>Giovanni, cardinal Salviati, 16 October 1525, in Italian; the recipient is not established, though the heading reads &ldquo;Rdo Dno Lang. Ptri&rdquo;.</dd>
-<dt>Where</dt><dd>BnF Fran&ccedil;ais 2933, f. 54r among others, via Gallica.</dd>
+<dt>The letter</dt><dd>Giovanni, cardinal Salviati, 16 October 1525, in Italian, sent from the court of Charles V; the recipient is not established.</dd>
+<dt>Where</dt><dd>BnF Fran&ccedil;ais 2933, ff. 54r&ndash;57v, via Gallica.</dd>
 <dt>The cipher</dt><dd>A key of 78 symbols: 18 letters, 54 syllables, 3 doubled letters and 3 words.</dd>
-<dt>How it was read</dt><dd>George Lasry recovered the key from the ciphertext alone. This project did not re-solve it: one sample on f. 54r was checked against the Gallica image and partly confirmed.</dd>
-<dt>What it says</dt><dd>The excerpt discusses getting possession restored and the state of matters at Modena.</dd>
-<dt>Credit</dt><dd>The result is George Lasry&rsquo;s, from his BnF cipher research report of 10 October 2026 (p. 31).</dd>
-<dt>Still open</dt><dd>The report has 2 of 8 pages transcribed and 3 of 8 deciphered in part, with 704 of 838 elements identified; the recipient is not established.</dd>
+<dt>How it was read</dt><dd>George Lasry recovered the key from the ciphertext alone. This project did not re-solve it: one sample on f. 54r was checked against the Gallica image and partly confirmed. Brice Dudout then transcribed all eight pages and extended his key.</dd>
+<dt>What it says</dt><dd>The terms of an accord between the Pope and Charles V: Reggio and Modena, Milan, marriages with the Pope&rsquo;s family, a defensive league, a cardinal&rsquo;s hat for the archbishop of Toledo.</dd>
+<dt>Credit</dt><dd>The result is George Lasry&rsquo;s, from his BnF cipher research report of 10 October 2026 (p. 31). Transcription of the eight pages and extension of the key: Brice Dudout, with Claude Opus 5.6 (<a href="https://github.com/dbourdeau/cyphersolver/pull/3256" rel="noopener">pull request #3256</a>).</dd>
+<dt>Still open</dt><dd>27 cipher words unread, 54 probable and 1 restored; the extended key values wait for George Lasry&rsquo;s check.</dd>
 </dl>
 </div><h2 id="verification"><span class="num">01</span> Verification</h2>
 <h3>Spot-check against the manuscript</h3>
@@ -142,8 +142,35 @@
 <li>Notes: Opening reads "Rdo Dno Lang. Ptri" - recipient looks named (Langeac?/Langi?), though he says not established. 704/838 identified, 3/8 pages in part.</li>
 </ul>
 <h3>Notes and corrections</h3>
-<p>The recipient is in the heading: the letter opens "Rdo Dno Lang. Ptri". The report says the recipient is not established.</p>
+<p>The report says the recipient is not established, and that stands. Our spot-check took the opening for a name, &ldquo;Rdo Dno Lang. Ptri&rdquo;. Brice Dudout&rsquo;s transcription has <i>R.de Dne tanq. Pater etc.</i>, a form of address (&ldquo;Most Reverend Lord, honoured as a father&rdquo;), which names nobody. The image was not opened again to compare the two.</p>
 <p><b>How much reads (24 October 2026).</b> Lasry&rsquo;s full readable text is now on this page. It measures 80.9% of words read as sense (75.8% in the deciphered passages alone): f54r&ndash;f54v build sentences with holes between the deciphered runs, and ff55r&ndash;57r are mostly unread (his report: 2/8 pages transcribed, 3/8 deciphered in part). Partial. His 704 of 838 elements identified is key coverage, not a reading figure.</p>
+<p>This was the state of George Lasry&rsquo;s report of 24 October 2026. Since 22 December 2026 all eight pages are transcribed and deciphered in part with his key, extended by Brice Dudout: 874 of 956 cipher words (91.4%).</p>
+<h2 id="pages"><span class="num">02</span> All eight pages with George Lasry&rsquo;s key, extended</h2>
+<p>The cipher is a syllabary: the base sign gives the consonant, the mark above it the vowel. Brice Dudout kept George Lasry&rsquo;s values and added 71 entries: 20 values from the regularity of the grid, 34 from context, and 17 signs taken as nulls. They are proposals and wait for George Lasry&rsquo;s yes or no; his report above is unchanged.</p>
+<p>F. 56r was set aside as a test, with the key fixed beforehand. The key gave better Italian there than any of 2,000 shuffled keys (&minus;2.05 against &minus;2.49 per letter). This supports the key as a whole, not each value. A second blind transcription of the same page agreed on 338 of 348 signs. The other pages have one AI reader. The signs were not compared with the images here, and no person has checked them. The words of ff. 54r&ndash;54v and 57v are in part George Lasry&rsquo;s own reading, not a separate one, and the names written with code signs rest on context.</p>
+<table>
+<tr><th>Page</th><th>Cipher words</th><th>Sure</th><th>Share</th></tr>
+<tr><td>f. 54r</td><td>112</td><td>103</td><td>92.0%</td></tr>
+<tr><td>f. 54v</td><td>137</td><td>119</td><td>86.9%</td></tr>
+<tr><td>f. 55r</td><td>138</td><td>128</td><td>92.8%</td></tr>
+<tr><td>f. 55v</td><td>109</td><td>96</td><td>88.1%</td></tr>
+<tr><td>f. 56r</td><td>120</td><td>115</td><td>95.8%</td></tr>
+<tr><td>f. 56v</td><td>92</td><td>84</td><td>91.3%</td></tr>
+<tr><td>f. 57r</td><td>150</td><td>141</td><td>94.0%</td></tr>
+<tr><td>f. 57v</td><td>98</td><td>88</td><td>89.8%</td></tr>
+<tr><td>All</td><td>956</td><td>874</td><td>91.4%</td></tr>
+</table>
+<p>Salviati writes from the Emperor&rsquo;s court in haste, to press the Pope to settle with Charles V. From ff. 55r and 57r (round brackets: in clear in the letter; {x}: probable; [?]: not read):</p>
+<blockquote lang="it" translate="no"><p>(Advertendo S. S.ta che questa) &egrave; una occasione rara, con la quale pu&ograve; quietare lo stato suo et de suoi imperpetuo, et havere per amico et figliuolo um principe, el maggiore et {il} migliore che fussi mai da un {tempo} [?] [?]</p><p>Tutto quello che io scrivo di sopra &egrave; vero; et li {sospetti} et conietture (che scrive V. S. per le sue de xx di 7bre) vane et false. Questo e un buon principe, et desidera la nostr&rsquo;amicitia</p></blockquote>
+<blockquote><p>warning His Holiness that this is a rare occasion, with which he can settle his state and that of his family for ever, and have as friend and son a prince, the greatest and {the} best there has been for a long {time} [?] [?]</p><p>All that I write above is true; and the {suspicions} and conjectures that Your Lordship writes in your letters of 20 September are vain and false. This is a good prince, and desires our friendship</p></blockquote>
+<p>F. 55v turns to money and France: the Emperor&rsquo;s marriage is held as done, with a dowry said to be nine hundred thousand ducats, and he would be content with Burgundy. F. 56r is about the archbishop of Toledo, whom the Emperor wants made cardinal. The Italian and English of all eight pages are under <a href="#texts">Full texts</a>. Two web searches found no edition of the letter; Molini, Desjardins, Sanuto and the Calendar of State Papers, Spain, were not checked.</p>
+<h2 id="open">Open avenues</h2>
+<ul>
+<li><b>The added key values</b>, and three sign corrections proposed on 1 December 2026: George Lasry&rsquo;s yes or no.</li>
+<li><b>The probable words and the signs without a value.</b> A second blind transcription of the seven pages read once.</li>
+<li><b>Seven code signs</b> for names occur once or a few times, and the context does not fix them.</li>
+<li><b>Lost or stained paper</b>, among others at f. 56r, lines 10&ndash;12.</li>
+</ul>
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
@@ -157,9 +184,10 @@
 <!-- replay:start -->
 <figure class="sreplay" data-src="steps/salviati1525.json"></figure>
 <!-- replay:end -->
-<h2 id="sources"><span class="num">02</span> Sources</h2>
+<h2 id="sources"><span class="num">03</span> Sources</h2>
 <ul>
 <li>George Lasry, with ChatGPT Astra 6 and Anthropic Opus 5.5, <i>BnF cipher research</i>, 10 October 2026 (sent to Daniel Bourdeau on 13 October 2026 for publication here), p. 31; his other items are listed on <a href="contributors.html#lasry">his contributor card</a>.</li>
+<li>Brice Dudout, <a href="https://github.com/dbourdeau/cyphersolver/pull/3256" rel="noopener">pull request #3256</a> (22 December 2026): transcription of ff. 54r&ndash;57v, extended key, reading, translation and test.</li>
 <li>The working folder: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/salviati1525" rel="noopener"><code translate="no">targets/salviati1525/</code></a> (his entry as extracted from the report, our spot-check, <code translate="no">profile.json</code>).</li>
 </ul>
 <!-- cite:start -->

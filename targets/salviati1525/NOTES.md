@@ -1,6 +1,6 @@
 # Giovanni, cardinal Salviati → Not established, 16 October 1525, BnF Français 2933
 
-Status: no write-up of our own (result by George Lasry, presented on docs/salviati1525.html)
+Status: read in part, open avenues (22 Dec 2026: 874 of 956 cipher words sure, 91.4%, ff. 54r-57v, with George Lasry's key, extended by Brice Dudout; the added values await George Lasry's yes or no). Key and first reading by George Lasry, presented on docs/salviati1525.html.
 
 **24 Oct 2026, DECODE check** (Claude Opus 5.5): George Lasry's permission of 24 Oct 2026 covers his decryptions on DECODE. Searched the full DECODE record list (10,606 records, fetched 24 Oct 2026 with the project cookie) for this shelfmark (Français 2933): no record, so DECODE holds no decryption of it; his full text exists only in his BnF cipher research report files. The excerpt state is kept.
 
@@ -75,6 +75,9 @@ should suffice [?] especially with matters [?] of Modena [?] still as they now s
 ## Notes and corrections
 
 The recipient is in the heading: the letter opens "Rdo Dno Lang. Ptri". The report says the recipient is not established.
+
+Correction, 23 Dec 2026: Brice Dudout's transcription has "R.de Dne tanq. Pater etc.", a form of address, not a name. The recipient is not
+established, as George Lasry's report says. The image was not opened again to compare the two readings.
 
 ## Verification v8, 23 Oct 2026
 

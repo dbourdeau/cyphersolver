@@ -1,5 +1,7 @@
 # forli1492: the abbot of Forlì to Maffeo da Treviglio, Buda, spring 1492
 
+Status: read in part, open avenues (23 Dec 2026). V2045: 219 of 225 cipher words sure (97.3 %). Of V2044, V2046 and V2091 only some lines are transcribed, against clears of the time; they are not counted. Write-up: `docs/forli1492.html`. Contributed by Brice Dudout (PR #3282).
+
 Archivio di Stato di Milano, Sforzesco, Potenze Estere, Ungheria 645 (and 645 "Ungheria e Oriente"), seen in the
 Vestigia database. Images are for non-commercial use and are not reproduced here; record numbers (V...) are Vestigia's.
 
@@ -88,7 +90,37 @@ This needs a fresh portion to confirm. Both letters have a clear, so neither is 
 
 ## Remaining gaps
 
-- V2045: the start of the signature line (illegible at the edge); the address is not transcribed.
-- V2044 after p. 1 l. 12 and V2046 after p. 1 l. 6: not transcribed (contemporary clears exist).
-- The nine signs of 1491 are not tested on held-out lines; the rest of R1146 and R1147 is not transcribed.
-- The documents attached to R1149-R1151 and R1153 in DECODE (account needed) were not seen.
+- V2045, six probable words (*iandiu*, *vos*, *unice*, *beneficio*, *lo*, the signature) - blocker: workable. Next step: a third reading of the small signs above lines 2 and 26 on the Vestigia photograph.
+- V2045, the start of the signature line - blocker: illegible; torn edge.
+- V2045, the address - blocker: workable; not transcribed. Next step: transcribe it from the photograph; it may name the place where Maffeo was.
+- V2044 after p. 1 l. 12, V2046 after p. 1 l. 6, V2091 outside the lines used - blocker: workable; not transcribed. The contemporary clears V2093, V2925 and V2092 exist, so this would test the key, not give a new reading.
+- The nine signs of 1491 (`r1146_r1147/signs_1491.tsv`) - blocker: workable; fitted, not tested. Next step: transcribe other lines of R1146 and R1147 and test them there.
+- The year and month of V2045 - blocker: too-short; the letter says only "die 18". 18 May 1492 is likely.
+- The documents attached to R1149-R1151 and R1153 in DECODE - blocker: workable; an account is needed. They may hold an earlier reading of V2045.
+
+## Transcription doubts
+
+The blind transcriber's list (`trans/v2045_B_doubts.tsv`) and the eight signs on which the two transcriptions differ. "Image" is the Vestigia photograph as seen by the two transcribers, both AI agents; "transcription" is the other of the two. No person has checked these signs.
+
+- 3 or g (l. 10 cognoscere, l. 18 goverati, l. 19 Gregorio twice, l. 22 magnifico) - read: g; checked: image, decode, transcription; the blind reading has g, the first transcriber wrote 3 for both signs
+- s or e (l. 2, end of the insertion, cut by the edge) - read: s, |vos| probable; checked: image, decode, transcription; first transcription s, blind one e; not settled
+- place of the insertion q 9 s (l. 2) - read: after the last signs, per |vos| cepta; checked: image, decode, transcription; not settled
+- interlinear 4 (l. 2) - read: 4, |iandiu| probable; checked: image, decode, transcription; not settled
+- trace after 9 (l. 9, page edge) - read: nothing, apresso; checked: image, decode, transcription; only the blind transcription notes it
+- e at the end of "el" (l. 11) - read: el Stato; checked: image, decode, transcription; the blind transcription has one e more, not wanted by the word
+- interlinear 3 (l. 26) - read: n, |unice| probable; checked: image, decode, transcription; its place between q and 4 is not settled
+- f or q (l. 1), blot on 8 (l. 1), T or Q (l. 7), e or o (l. 21), blot on D (l. 24) - read: frater, havete, stata, potrete, et mori; checked: image, decode, transcription; both transcriptions agree
+- interlinear 7 (l. 3), q (l. 16) and u (l. 24) - read: sempre, status, quid; checked: image, decode, transcription; both transcriptions agree
+- S or W (l. 18, l. 26), D or z (l. 20) - read: essere, possa, multe; checked: image, decode, transcription; both transcriptions agree
+- faded last signs (l. 15, l. 22) - read: null; checked: image, decode, transcription; both transcriptions agree
+
+## Escalation
+
+Filled for the write-up of 23 Dec 2026 from the sections above.
+
+- [x] siblings: V2044, V2046 and V2091 sampled and collated; V2222 used for the key; R1146 and R1147 (1491) tested with this key, failed as it stands.
+- [x] clear-pages: V2092 (clear of V2091), V2093 (of V2044), V2925 (of V2046) and the decipherment between the lines of V2222. None found for V2045.
+- [x] known-keys: no key table of the abbot's cipher is known. Maffeo da Treviglio's own cipher is another system (`targets/buda1489/`). DECODE gives no key on the public pages of R1149-R1151 and R1153.
+- [x] print: Labancz's thesis prints pieces of 1491 only. Berzeviczy 1914 and Horváth-Neumann 2012 were not found in open access and were not seen.
+- [x] key-rebuild: key rebuilt from V2222 and V2091 p. 1; held-out test on V2091 p. 2 passed.
+- [ ] retry: a third reading of the doubtful signs of V2045 has not been made.

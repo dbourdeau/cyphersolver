@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An abbot asks for a living: a cipher letter from Buda, 18 May (probably) 1492</title>
+<meta name="description" content="The abbot of Forl&igrave; writes to Maffeo da Treviglio from Buda in cipher, probably on 18 May 1492, and asks for a benefice from Ludovico il Moro. Key rebuilt from decipherments of the time of other letters; 219 of 225 cipher words.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">% e 3 e f 4 b 4 9<br>beneficio<br>transcriber&rsquo;s labels: % = b &middot; 3 = n &middot; b = c &middot; 9 = o</div>
+  <p class="kicker">Archivio di Stato, Milan &middot; signs, doubled letters and code signs &middot; probably 18 May 1492 &middot; key recovered from the clear copies of other letters</p>
+  <h1>&ldquo;To live and die&rdquo;: an abbot in Buda asks for a living</h1>
+  <p class="sub">The abbot of Forl&igrave; reminds a friend of what he has done for Milan. Then he asks him to speak to Ludovico il Moro.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from clear copies of other letters &middot; partial &middot; 219 of 225 cipher words</span></p>
+<dl>
+  <dt>The letter</dt><dd>From the abbot of Forl&igrave;, in Buda, to Maffeo da Treviglio. Italian mixed with Latin, 27 lines, &ldquo;die 18&rdquo;.</dd>
+  <dt>Where</dt><dd>Archivio di Stato di Milano, Sforzesco, Potenze Estere, Ungheria 645. Vestigia record 2045; DECODE record 1150.</dd>
+  <dt>The cipher</dt><dd>Several signs for one letter, extra signs for doubled letters, a few code signs for people, and nulls.</dd>
+  <dt>Earlier work</dt><dd>DECODE marks this letter &ldquo;Decrypted&rdquo; but shows no text publicly. An earlier decipherment may exist.</dd>
+  <dt>Still open</dt><dd>Six words of this letter. Three sister letters are copied only for a few lines and are not counted; clear copies of the time exist for them.</dd>
+  <dt>Credit</dt><dd>Transcription, key, tests and reading: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3282" rel="noopener">pull request #3282</a>).</dd>
+</dl>
+</div>
+
+<h2 id="says"><span class="num">01</span> What the abbot writes</h2>
+<p>He has worked for a marriage alliance, now settled, and has praised Maffeo to someone he does not name here. He has run the abbey of P&eacute;csv&aacute;rad justly, he says, and repaired many ruins in its castle. Then comes the request.</p>
+<figure class="creveal" id="benefice" data-src="reveal/forli1492.json"></figure>
+<blockquote lang="it" translate="no"><p>Potrete ancora, che so ve sera facile, indure el magnifico vostro Moro ad provederme de qualche beneficio sub dictione sua, in qua vivere et mori statuo.</p></blockquote>
+<blockquote><p>You could also, which I know will be easy for you, induce your magnificent Moro to provide me with some benefice under his rule, in which I have resolved to live and die.</p></blockquote>
+<p>The Moro is Ludovico Sforza. The abbot hopes for enough to be decently buried.</p>
+<p>Three code signs stand for the King, the bishop of Gy&#337;r and His Majesty. Their meaning comes from the clear copies of the other letters. The <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/forli1492/v2045_reading.txt">whole text</a> and a <a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/forli1492/v2045_en.md">draft English translation</a> are in the project folder.</p>
+
+<h2 id="who"><span class="num">02</span> Who wrote it, and when</h2>
+<p>Vestigia, the database that holds the photographs, gives this letter and two sister letters to Tam&aacute;s Bak&oacute;cz, bishop of Gy&#337;r. Dudout found the clear copies of those two sister letters in the same database, where they are not linked. Both are signed by the abbot of Forl&igrave;. This letter also speaks of the bishop as another person, and the writer calls himself &ldquo;your abbot&rdquo;.</p>
+<p>Vestigia dates it 18 March 1492, probably from a later pencil note on the page. The letter itself says only &ldquo;the 18th&rdquo;. A sister letter that Vestigia also places on 18 March is dated 18 May in its clear copy. So 18 May 1492 is likely here too, but not proved.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>Milan deciphered most of the abbot&rsquo;s letters when they arrived. Dudout rebuilt the key from two of those decipherments. It was then tried on ten lines that had been kept apart, from the second page of one of these two letters, against its clear copy. The agent who copied the lines knew the key. Three signs were added to the key later. The two agree at 95.9 per cent. The best of 200 shuffled keys reached 24 per cent.</p>
+<p>The letter from Buda was copied twice, the second time by an agent that had the key but had not seen the first copy. They agree on 1,052 of 1,060 signs. Of the 225 words, 219 are sure.</p>
+<p>The same key fails on two letters by the abbot from 1491. They look like an earlier form of the cipher with other signs for some letters. That is a guess made after the failure and has not been tested.</p>
+<p>The maintainers ran the tests again with the same result and compared the first line with the photograph. No person has checked the signs or the Italian.</p>
+
+<h2 id="open">Open avenues</h2>
+<ul>
+<li><b>Six probable words</b> (<i>iandiu</i>, <i>vos</i>, <i>unice</i>, <i>beneficio</i>, <i>lo</i> and the signature). Next step: a third reading of the small signs above lines 2 and 26.</li>
+<li><b>The address</b> on the letter is not transcribed. Next step: copy it from the photograph.</li>
+<li><b>The sister letters</b> (Vestigia 2044, 2046 and 2091) are transcribed only for a few lines. Next step: do the rest and compare it with the clear copies.</li>
+<li><b>The letters of 1491</b> (Vestigia 2016 and 2019). Next step: test the nine extra signs on other lines.</li>
+<li><b>DECODE</b> has documents attached to records 1149, 1150, 1151 and 1153, which need an account. We have not opened them. They may hold an earlier reading of this very letter, so this is the first step to take.</li>
+</ul>
+<p>The start of the signature line is lost at the torn edge. Berzeviczy&rsquo;s edition of 1914 and a book by Horv&aacute;th and Neumann of 2012 were not found online and were not seen.</p>
+
+<h2 id="sources"><span class="num">04</span> Sources</h2>
+<ul>
+<li>Archivio di Stato di Milano, Sforzesco, Potenze Estere, Ungheria 645, photographs in Vestigia: <a href="https://www.vestigia.hu/documents/2045" rel="noopener">2045</a> (this letter); <a href="https://www.vestigia.hu/documents/2044" rel="noopener">2044</a>, <a href="https://www.vestigia.hu/documents/2046" rel="noopener">2046</a> and <a href="https://www.vestigia.hu/documents/2091" rel="noopener">2091</a> (sister letters); <a href="https://www.vestigia.hu/documents/2092" rel="noopener">2092</a>, <a href="https://www.vestigia.hu/documents/2093" rel="noopener">2093</a> and <a href="https://www.vestigia.hu/documents/2925" rel="noopener">2925</a> (their clear copies); <a href="https://www.vestigia.hu/documents/2222" rel="noopener">2222</a> (deciphered between the lines).</li>
+<li>DECODE records 1149, 1150, 1151 and 1153 (public pages only).</li>
+<li>Transcription, key, tests and reading: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3282" rel="noopener">pull request #3282</a>.</li>
+</ul>
+<p class="muted">The transcriptions, the key and the tests are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/forli1492">targets/forli1492</a>. Another cipher of the same embassy is on the page <a href="buda1489.html">Buda 1489</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

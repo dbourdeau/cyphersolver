@@ -36,8 +36,8 @@ AI agents (Claude Opus 5.5) run by Andrew Beling. Files are in `work/` (see `wor
 
 ## Transcription doubts
 
-- First letter - read: Y; checked: image (enlarged crop); the mark inside the Y is the opening quotation mark retyped (the same two short tapered strokes as the quotation mark above it), not a T; the Y is certain.
-- KUES, "aaa", "L LBH", "CQL T" - read: as typed, with lost letters marked '?' (System and key); checked: image.
+- First letter - read: Y; checked: image, decode; with Y the first pair gives "ca" of cave; on an enlarged crop the mark inside the Y is the opening quotation mark retyped (the same two short tapered strokes as the quotation mark above it), not a T; the Y is certain.
+- KUES, "aaa", "L LBH", "CQL T" - read: as typed, with lost letters marked '?' (System and key); checked: image, decode; the text runs in step with the letters placed so, but the place of the one lost in KUES is not settled.
 - FFDSY - read: FF; checked: image, decode; a doubled pair cannot come out of Playfair; HF would give "mb" (nu[mb]er).
 
 ## Remaining gaps

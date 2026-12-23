@@ -88,6 +88,8 @@ Two more items called "Chave de uma cifra" in the same fonds, PT/TT/CLNH/0078/80
 
 `transcription.txt`, `decryption.tsv` (both remainders of each shortened word), `key.tsv` (words looked up), `reading_pt.md`, `translation_en.md`, `verification/`. `verification/transcription_frozen.tsv` is the hashed first copy, with its slip in E4 left in (named `transcription.tsv` in `HASH.txt`; the protocol is in French).
 
+23 Dec 2026: an AI agent for the maintainers compared the 26 groups with image 2, knowing the text: no difference.
+
 ## A letter in the same papers (23 Dec 2026)
 
 ANTT, PT/TT/CLNH/0086/01, images m0071-m0073: Deal, 13 May 1811, signed "B.". The writer sends a small dictionary, keeps its pair, and encloses a key so as to write to the addressee in private; the Countess of Linhares is to keep it under lock, with the book. No edition is named, no figures appear, and the enclosed key is not on these images. The link with the slip in 0086/11 and the identification of "B." (Bezerra) are inferences. Read twice by Claude agents (the second read the whole letter without seeing the first). Not searched: whether the letter is printed.

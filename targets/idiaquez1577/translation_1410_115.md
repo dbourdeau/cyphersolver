@@ -1,7 +1,7 @@
 # Translation of AGS Estado 1410,115, cipher of images 1-2 (Juan de Idiáquez and Pedro de Mendoza to Philip II, Genoa, 24 November 1577)
 
 English translation of `reading_1410_115.md`, with the same holes. Square brackets: a guess or a hole in the reading.
-The cipher continues on images 3-6 (not read yet).
+The cipher continues on images 3-6: `dudout/images_3_6/translation_images_3_6.md`.
 
 As for the French sending an ordinary ambassador to this Republic, perhaps some one of those who are in exile over the
 conspiracy, or their relatives, may have persuaded them to it through the Count of [Fiesco], as they say. But that this

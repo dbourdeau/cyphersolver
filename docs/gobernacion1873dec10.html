@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Governor&rsquo;s salary: a cipher telegram from Madrid to Tarragona, 10 December 1873</title>
+<meta name="description" content="Telegram in number cipher from the Spanish Ministry of the Interior to its Delegate at Tarragona, 10 December 1873: a bill of exchange for 377 escudos 700 mil&eacute;simas. Key recovered from the ciphertext with one guessed phrase; 23 of 26 cipher words sure.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+  <div class="cipherstrip" translate="no">43-29-39-52-28-67 &middot; 82-17-13-44-96<br>correo env&iacute;o<br>43 = c &middot; 29 = o &middot; 39 = r &middot; 52 = r &middot; 28 = e</div>
+  <p class="kicker">Madrid &rarr; Tarragona &middot; two-figure numbers, one letter each &middot; 10 December 1873 &middot; key recovered from the ciphertext with one guessed phrase</p>
+  <h1>The Governor&rsquo;s salary: Madrid to Tarragona, 10 December 1873</h1>
+  <p class="sub">The Ministry of the Interior puts the amount of a salary payment into cipher: 377 escudos and 700 mil&eacute;simas.</p>
+  <p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Key recovered from the ciphertext &middot; partial &middot; 23 of 26 cipher words</span></p>
+<dl>
+  <dt>The telegram</dt><dd>From the head of the political section of the Ministry of the Interior (<i>Gobernaci&oacute;n</i>) in Madrid to its Delegate at Tarragona, 10 December 1873. In Spanish, with a few clear words.</dd>
+  <dt>Where</dt><dd>Arxiu Nacional de Catalunya, papers of Josep Anselm Clav&eacute;, ANC1-700-T-429. Catalogue 2845.</dd>
+  <dt>The cipher</dt><dd>147 numbers of two figures, 48 of them different. Each stands for one letter; a common letter has up to five.</dd>
+  <dt>How the key was found</dt><dd>By a computer search on the first 127 numbers. It needed a guess: that the first words were <i>correo env&iacute;o</i>.</dd>
+  <dt>What it says</dt><dd>A bill of exchange is on its way by post, the Governor&rsquo;s salary up to 30 November.</dd>
+  <dt>Still open</dt><dd>Three words with a letter supplied. The sense is complete.</dd>
+  <dt>Credit</dt><dd>Key, transcriptions and reading: Brice Dudout, with Claude Opus 5.6 agents (<a href="https://github.com/dbourdeau/cyphersolver/pull/3260" rel="noopener">pull request #3260</a>). Feng-Yi (Hamilton) Wang had counted the 147 numbers and shown that the key of October 1873 does not fit (<a href="https://github.com/dbourdeau/cyphersolver/pull/3071" rel="noopener">pull request #3071</a>).</dd>
+</dl>
+</div>
+
+<h2 id="telegram"><span class="num">01</span> The telegram</h2>
+<figure class="creveal" data-src="reveal/gobernacion1873dec10.json"></figure>
+<p>Cipher in double brackets; a word in braces has a letter supplied.</p>
+<blockquote lang="es" translate="no"><p>Por el &#10214;correo env&iacute;o&#10215; &aacute; V.S. una &#10214;letra importante trescientos setenta y siete escudos {setecientas} mil&eacute;simas, cantidad equivalente al sueldo&#10215; de Gobernador desde &#10214;el d&iacute;a de la toma de {posesi&oacute;n}&#10215; de V.S. hasta &#10214;el treinta de {noviembre}&#10215;.</p></blockquote>
+<blockquote><p>By the post I am sending you a bill of exchange for three hundred and seventy-seven escudos and seven hundred mil&eacute;simas, the equivalent of the Governor&rsquo;s salary from the day you took office to 30 November.</p></blockquote>
+<p>The scan is linked under Sources and not shown here. The heading names key no. 37. A stamped P covers the letter before the number, so it may read <i>Clave P. 37</i> or <i>Clave Nr. 37</i>.</p>
+
+<h2 id="key"><span class="num">02</span> How the key was found</h2>
+<p>The solver tried to fit one letter to each number, guided by Spanish letter sequences. Alone it found several texts that sound Spanish and are false, and it liked one of them better (&minus;321.4) than the true text (&minus;330.7).</p>
+<p>The clear words gave the way in. Between <i>Por el</i> and <i>&aacute; V.S. una</i> stand eleven letters. With the guess <i>correo env&iacute;o</i>, at least 12 of 220 runs ended in one same text, readable at once. Another guess, <i>correo mando</i>, gave no sense. With the numbers shuffled, the best of 40 runs with the same guess reached only &minus;369.8.</p>
+<p>Seven values, on numbers used one to three times, were then corrected by the sense.</p>
+
+<h2 id="test"><span class="num">03</span> How sure it is</h2>
+<p>The last 20 numbers, after <i>hasta</i>, were kept apart for a test. The corrected key gives <i>el treinta de noviem??e</i> there and scores &minus;1.927; the best of 2,000 shuffled keys scores &minus;2.859. The solver&rsquo;s own key, before any correction, passes too (&minus;2.464 against &minus;2.780). The test was not blind in full: the agent had worked out these words by eye before the key was fixed.</p>
+<p>Numbers that occur two or more times carry 133 of the 147 letters. The other 14 occur once, and their values rest on the sense. Twelve of the 26 words hold such a number. In the long words the other letters support it. Three short words have little or no such support: <i>y</i>, <i>el</i> before <i>d&iacute;a</i> and <i>de</i> before <i>posesi&oacute;n</i>.</p>
+<p>Two transcriptions agree on all 147 numbers, which is also the count on the form, and the project&rsquo;s review compared them all with the archive&rsquo;s scan. All of this was done by AI agents; no person has checked it.</p>
+
+<h2 id="open"><span class="num">04</span> What is open</h2>
+<ul>
+<li><i>setecientas</i>: the form has 44, an <i>i</i>, where <i>c</i> (43) is wanted.</li>
+<li><i>posesi&oacute;n</i>: the form has 63, an <i>a</i>, where <i>p</i> is wanted.</li>
+<li><i>noviembre</i>: 22 and 83 occur only here, so the sense alone gives <i>b</i> and <i>r</i>.</li>
+</ul>
+<p>The key gives nothing on another telegram in the same papers, ANC1-700-T-412 of 23 April 1873, and the key of <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gobernacion1873oct15">the telegram of 15 October 1873</a> does not fit this one. No earlier reading was found; DECODE and the Cryptiana site were not searched again.</p>
+
+<h2 id="sources"><span class="num">05</span> Sources</h2>
+<ul>
+<li>Arxiu Nacional de Catalunya, fonds Josep Anselm Clav&eacute;, ANC1-700-T-429: <a href="https://arxiusenlinia.cultura.gencat.cat/#/cercabasica/detallunitat/ANC1-700-T-429" rel="noopener">record</a>, <a href="https://static.arxiusenlinia.cultura.gencat.cat/active/GANC/TEXTUAL/1/700/0/429/660713_194876,0001.jpg" rel="noopener">scan</a>.</li>
+<li>Key, transcriptions, reading and test: Brice Dudout, with Claude Opus 5.6 agents, <a href="https://github.com/dbourdeau/cyphersolver/pull/3260" rel="noopener">pull request #3260</a>.</li>
+<li>Comparison with the key of 15 October 1873: Feng-Yi (Hamilton) Wang, <a href="https://github.com/dbourdeau/cyphersolver/pull/3071" rel="noopener">pull request #3071</a>.</li>
+</ul>
+<p class="muted">The transcription, the key, the reading and the test are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/gobernacion1873dec10">targets/gobernacion1873dec10</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

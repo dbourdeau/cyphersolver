@@ -108,7 +108,7 @@ No person has checked the images, the reading or the translation.
 ## Transcription doubts
 - 7/3 (image 6, last sign of *cruces*) - read: 7/3; checked: image, decode, transcription; the 3 is written over another figure.
 - 1/2 (image 6, sixth sign of *emperador*) - read: 1/2; checked: image, decode, transcription; written over 7/4, the sign before it.
-- 2/4 (image 6, last sign) - read: 2/4; checked: image, transcription; the 2 is strengthened or written over another figure. A hole in any case.
+- 2/4 (image 6, last sign) - read: 2/4; checked: image, decode, transcription; the sign stands once and the key has no value for it; the 2 is strengthened or written over another figure. A hole in any case.
 
 "Transcription" means another reader's. No other sign is in doubt.
 
