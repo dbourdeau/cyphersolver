@@ -1,6 +1,6 @@
 # Comandante Miguel Sapién to Gen. José María de la Vega, Palomas & La Ascensión, July 1908 (catalogue 11494)
 
-Status: read (T1 Palomas 16 July 1908: read, 46/47 groups mapped and exact, 12/13 cipher words exact plus 1 merged telegraph group `125` in *tenemo[s p]or*; T2 La Ascensión 18–20 July 1908: read, 18/18 groups mapped and exact, confirmed by faint 1908 interlinear pencil glosses; corroborated by the glossed 13 July 1908 telegram on PDF p. 100, 17/17 groups exact).
+Status: read (T1 Palomas 16 July 1908: read, 46/47 groups mapped and exact; 9 of 11 cipher words, the two holes being *tenemos* and *por*, which share the merged group `125`; read under the short-text floor of at most 2 holes; T2 La Ascensión 18–20 July 1908: read, 18/18 groups mapped and exact, 5 of 5 cipher words, confirmed by faint 1908 interlinear pencil glosses; corroborated by the glossed 13 July 1908 telegram on PDF p. 100, 17/17 groups exact).
 
 ## 1. Source documents
 
@@ -37,7 +37,7 @@ Combined, the contemporary 1908 pencil glosses on `p. 100` and `p. 114` directly
 
 ## 3. Telegraph quirks in T1 (`p. 109`)
 
-- **T1 R1 (`45 6 11 20 55 16 29`):** Decodes `creonoa` (*creo no [h]a* — standard vernacular omission of silent `h` in *ha pasado*).
+- **T1 R1 (`45 6 11 20 55 16 29`):** Decodes `creonoa` (*creo no a*, the spelling *a* for *ha* in *ha pasado*; kept as written in the reading, nothing supplied).
 - **T1 R5 (`13 9 51 11 57 20 125 20 6 27 1 19 21`):** Decodes `tenemo[125]oraqui` (*tenemo[s p]or aquí*):
   - With `57 = m` and `51 = n` established from the corrected `p. 114` transcription, *tenemos* (`13 9 51 11 57 20` = `t-e-n-e-m-o`) is **written completely correctly** — there is no slip on `57`.
   - `125` (`20-125.` at the right margin of line 6) is a merged/corrupted three-digit telegraph group standing where `s` + `p` (`22`/`24` + `25`) occur between *tenemo-* and *-or aquí*. It is kept verbatim as `125` in the transcription and left unmapped in `key.tsv`.

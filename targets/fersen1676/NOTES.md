@@ -1,5 +1,7 @@
 # Fabian von Fersen to Karl XI from Malmö, 10-19 July 1676: five letters in the key of fersen1677
 
+Status: in progress. Read in part so far: 1,238 of 1,383 cipher words (89.5%), 85.3% to 91.1% by letter. Open before a write-up: the fully deciphered letter of 8 July and the search in print (`## Escalation`).
+
 Stockholm, Riksarkivet, SE/RA/1134/12/1/7, image series R0003389 (the volume of catalogue 5786 and 5787). Transcriptions,
 readings and translations by Gustav Fagerlind with Claude (AI), December 2026, issue #3202. The key is Viktor Kvant's
 (issue #1566, `targets/fersen1677/`). Contributed under CC BY 4.0.
@@ -11,7 +13,7 @@ readings and translations by Gustav Fagerlind with Claude (AI), December 2026, i
 | 10 July 1676 | 115R | 1,221 | 241 | 0 | 241 | 25 | 0.896 |
 | 11 July 1676 | 116R | 637 | 143 | 0 | 143 | 21 | 0.853 |
 | 11 July 1676, duplicate | 117R | 602 | 143 | 0 | 143 | 13 | 0.909 |
-| 13 July 1676 | 118R, 119L | 1,652 | 348 | 338 | 4 (+ 6 lost) | 32 | 0.908 |
+| 13 July 1676 | 118R, 119L | 1,652 | 348 | 338 | 4 (+ 6 lost) | 31 | 0.911 |
 | 17 July 1676 | 120L (upside down), 119R | 1,873 | 378 | 11 | 367 | 36 | 0.905 |
 | 19 July 1676 | 120R, 121L | 651 | 130 | 0 | 130 | 19 | 0.854 |
 
@@ -46,11 +48,13 @@ single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*
 
 `key.tsv` has the source of each code. Codes from 392 up fit no word and are entered as nulls, probable.
 
+- **323 = Resolution** is now sure: the decipherment of 13 July has "resolution" there (118R L10-L11).
+
 ## Remaining gaps
 
 - Unread codes: 107, 114, 117 (twice), 159, 161, 226 (both copies of 11 July), 300 - blocker: open-codes. In 13 July,
   119L L04, `117 74` stands under a faint "wirdt", so 117 may be *wir*; that does not fit 10 July, 115R L30.
-- 17 code values are from context and alphabetical order only and are marked [?word] - blocker: open-codes.
+- 16 code values are from context and alphabetical order only and are marked [?word] - blocker: open-codes.
 - The damaged edge of the letter of 13 July - blocker: illegible.
 - No second independent transcription.
 - Printed editions of the Scanian War letters were not searched.
@@ -59,6 +63,14 @@ single letters that the writer left out or miswrote (*bring[e]n*, *umbg[e]b[e]n*
 
 `python docs/_replay.py fersen1676`: 5,984 letters and words of the key output, 99.1% as written, 50 marked, one unmarked
 (a doubled s in *daß [s]sie*, 121L L07). `python docs/_check_profile.py fersen1676`: valid.
+
+## Escalation
+
+- [x] known-keys: the key of fersen1677 fits; six codes were corrected or added from it.
+- [x] clear-pages: the decipherments of 13 and 17 July were used.
+- [ ] siblings: the letter of 8 July 1676 (113R-115L), deciphered in full at the time, was used for some codes but is not transcribed. It may settle codes that now rest on context.
+- [ ] print: editions of letters of the Scanian War not searched.
+- [ ] key-rebuild and retry: after the letter of 8 July.
 
 ## Transcription doubts
 

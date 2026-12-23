@@ -36,7 +36,9 @@ Question: do the three-digit codes follow the alphabet of their Latin words? The
 
 The protocol's author had seen the codes and Kvant's notes before writing it; the readers had not, but the masked text carries the Latin that Kvant had read. The hashes stayed on our machine.
 
-`mask.py` was edited after the freeze, apparently only in the path to `reading.md`; the frozen version was not kept, so its hash does not match. Run on `reading.md`, the committed script gives the frozen label list exactly. It does not give the frozen masked text exactly: `masked.txt` was tidied before the freeze (an editor's remark, a bracketed letter, a heading and a repeated phrase removed, double spaces closed). The readers saw the tidied text.
+`mask.py` was edited after the freeze, apparently only in the path to `reading.md`; the frozen version was not kept, so its hash does not match. Run on `reading.md`, the committed script gives the frozen label list exactly. It does not give the frozen masked text exactly: `masked.txt` was tidied before the freeze (an editor's remark, a bracketed letter, a heading and a repeated phrase removed, double spaces closed). The readers saw the tidied text. `test.py` and `explore.py` look for `labels-PRIVATE.json`: copy `labels.json` to that name in a copy of the folder first; both then give `RESULT.txt` and `EXPLORE.txt` exactly.
+
+`rusdorff1625` has the same letter table and an alphabetical code list too, but its code numbers are others (there 356 is *Dux*, 620 *Palatinatus*, 740 the king of Great Britain), so it gives no values here.
 
 ## Transcription doubts
 All transcriptions were made by AI vision agents viewing full-resolution Riksarkivet IIIF scans (`1.7–2.1 MB` per spread); **no human palaeographer has checked the signs**.

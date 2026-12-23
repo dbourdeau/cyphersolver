@@ -64,13 +64,15 @@
    {"who": "dudout", "role": "new cipher with solution", "date": "2026-12-23", "note": "found in the Vestigia photographs, transcribed, key recovered and read in part; by Claude agents run by Brice Dudout"}
   ],
   "gaps": [
-   {"item": "30, 38, 53, 77, 100: persons and rare numbers", "blocker": "open-codes", "detail": "key sheets in Mantua (b. 423) are on DECODE behind a login, not seen"},
+   {"item": "30, 38, 53, 77, 100: persons and rare numbers", "blocker": "open-codes", "detail": "the 26 records of Mantua b. 423 on DECODE (R7858-7873, R7878-7887) were looked at, first image each: none is this key"},
    {"item": "clear text of the two letters", "blocker": "not-attempted"}
   ],
   "texts": [
-   {"doc": "V5786", "label": "30 January 1582, cipher passage", "transcription": "transcription_0130.txt", "decryption": "decryption_0130.txt", "reading": "reading_0130.md", "translation": "translation_0130.md", "language": "it", "state": "read in part",
+   {"doc": "V5786", "label": "30 January 1582, cipher passage", "transcription": "transcription_0130.txt", "decryption": "decryption_0130.txt", "reading": "reading_0130.md", "translation": "translation_0130.md", "language": "it", "state": "read in part", "read_share": 0.851, "cipher_words": 47, "holes": 7,
+    "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected, and the clear words around the cipher fit. Three persons and two numbers stay open. Five of the words counted as read hold a letter whose number occurs only once (questi, Alemagna, inteligenza, favorirlo, cardinal). Image not opened in this review."},
     "summary": "How a great man, father of a cardinal, is seen at the imperial court: stubborn, little loved, on poor terms with another great person who opposed the protectorship for his son.", "note": "Bold is deciphered, the rest is clear in the letter. 38, 30, 53 and 77 are open."},
-   {"doc": "V5787", "label": "13 February 1582, cipher passage", "transcription": "transcription_0213.txt", "decryption": "decryption_0213.txt", "reading": "reading_0213.md", "translation": "translation_0213.md", "language": "it", "state": "read in part",
+   {"doc": "V5787", "label": "13 February 1582, cipher passage", "transcription": "transcription_0213.txt", "decryption": "decryption_0213.txt", "reading": "reading_0213.md", "translation": "translation_0213.md", "language": "it", "state": "read in part", "read_share": 0.842, "cipher_words": 19, "holes": 3,
+    "reading_review": {"grade": "B", "by": "PR review of #3360 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-23", "note": "Read the Italian as sentences with its English: connected; two slips are marked and the informant (100) stays open. Image not opened in this review."},
     "summary": "The Spinola case: settled by the Aulic Council, but held up by the Privy Council, which claims to oversee everything and knows nothing.", "note": "Bold is deciphered. 100, the informant, is open; two slips of the writer are marked."}
   ],
   "key_file": "key.tsv"

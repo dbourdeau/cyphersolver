@@ -1,6 +1,6 @@
 # costabili1491: the cipher of Beltrame Costabili, Esztergom to Ferrara, 1491
 
-Status: already solved (deciphered at Ferrara in 1491). New here: the key, which was not in the repository ("No key recovered during the
+Status: decoded, not read here; known in clear (deciphered at Ferrara in 1491). New here: the key, which was not in the repository ("No key recovered during the
 source/duplication survey", `costabili1491survey`), rebuilt from one letter and its period clear copy and tested on another.
 Nothing unread is opened by it. The 1488 cipher of the same writer is not read.
 
@@ -14,6 +14,7 @@ is reproduced here). Record numbers V... are Vestigia's.
 - `research/audit_2026-11-16_cat348/` listed the decipherments of the six letters R1162-R1168 and closed the entry.
 - V2998 is not among the DECODE records found under "Costabili" (R1095-R1097, R1162-R1168; public list, 23 Dec 2026), not in lead 1900's
   list, and Vestigia does not tag it as cipher.
+- HCPortal AI register: no record for Costabili (checked in the review of #3352).
 - Berzeviczy 1914 (table of contents and OCR) prints no Costabili letter of 1491.
 
 ## Key

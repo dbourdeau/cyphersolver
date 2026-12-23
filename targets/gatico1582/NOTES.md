@@ -24,7 +24,7 @@ Two-digit numbers without separators (1 written as a dotted i). Most letters hav
 ## How it was read
 
 1. Transcription A made and hashed before any computation; a second agent transcribed the same lines blind. 461 digits: they differed in two places (letter of 13 February: 10/16 before *-reto*, 20/70 in *sopraintendere*). The enlarged image favours the second transcriber in both, and the file here follows him; the frozen files keep A.
-2. Known Mantuan keys looked at first: the table Vestigia 5691 (b. 1179; letters are 2-19), the pasted decipherments of Malaspina, 1571 (Vestigia 6488), the gloss of Iberti, 1595 (Vestigia 6227), and Tomokiyo's page on Mantua. None fits by eye. The Mantuan keys on DECODE (b. 423) were **not** seen: their images need a login.
+2. Known Mantuan keys looked at first: the table Vestigia 5691 (b. 1179; letters are 2-19), the pasted decipherments of Malaspina, 1571 (Vestigia 6488), the gloss of Iberti, 1595 (Vestigia 6227), and Tomokiyo's page on Mantua. None fits by eye. The 26 records of b. 423 on DECODE (R7858-7873, R7878-7887) were looked at afterwards, first image each, by one reader: none is this key.
 3. Homophonic solver (simulated annealing, 5-letter model of sixteenth-century Italian from the nuncios' letters), under a protocol hashed before use (`verification/frozen/`).
 
 | step | result |
@@ -62,7 +62,7 @@ Counted by hand in words of the cipher passages, probable words counted as holes
 
 ## Earlier work
 
-Searched on 23 December 2026: this repository, its issues and pull requests ("Gatico", "Gattico"); DECODE's public search ("Gatico", "Pomponazzi": no record; "Mantova": 32 records, of which the first 20 were seen, none of 1582); Tomokiyo's page on Mantua; two web searches. Nothing on these letters. **Not searched**: the printed editions and the studies on Mantuan envoys at the imperial court, and the Hungarian literature on the Diet of 1582. So no claim is made that the text was unknown.
+Searched on 23 December 2026: this repository, its issues and pull requests ("Gatico", "Gattico"); DECODE's public search ("Gatico", "Pomponazzi": no record; "Mantova": 32 records, of which the first 20 were seen, none of 1582); Tomokiyo's page on Mantua; two web searches. Nothing on these letters. The HCPortal AI register has no record for Gatico or Pomponazzi. **Not searched**: the printed editions (first of all E. Venturini, *Il carteggio tra la Corte Cesarea e Mantova (1559-1636)*, 2002) and the studies on Mantuan envoys at the imperial court, and the Hungarian literature on the Diet of 1582. So no claim is made that the text was unknown.
 
 ## Remaining gaps
 

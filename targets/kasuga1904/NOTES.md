@@ -1,5 +1,7 @@
 # kasuga1904: a Japanese navy code of 1904, telegrams about the cruisers Kasuga and Nisshin
 
+Status: solved at the time (glosses and clear texts of 1903-1904 in the same files); two key books rebuilt here from them.
+
 Eighty-five messages in code, 9 December 1903 to 5 February 1904, about bringing the cruisers Kasuga and Nisshin from Genoa to Japan on the eve of the Russo-Japanese War. Sixty-four are in a first code book, twenty-one in a second. The first book was rebuilt from 21 messages; the key was then frozen and tested on telegrams not opened before (`test-frozen/`), and only after that extended. They pass between the Navy Ministry in Tokyo (address "Hagoromo" or "Kantan"), Captain Takenouchi on the Nisshin, the constructors Matsuo and Iwamoto at Genoa, Captain Suzuki on the Kasuga and the naval attache Tamari in London.
 
 **The text was never lost.** The clear texts stand in the same files, on the leaves next to the telegrams, and on many of the Tokyo sheets the meaning is written beside each code word. This folder adds the key and the transcription, not a first reading.
@@ -14,7 +16,7 @@ Part of this code was already in print. Chiharu Inaba (2011, "Nichiro senso-chu 
 
 Five entries are in both sets, with the same meaning each time: `abubus` now, `andjali` reaching, `anglify` two, `ankyra` entering port, `halosel` also. This is the same book, and the structure is Tomokiyo's finding.
 
-Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. HCPortal was not searched. It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. No printed code book was opened to look for the source of the word list.
+Nothing on these files was found on 23 December 2026 in this repository, its issues and pull requests, or DECODE's public search. The HCPortal AI register has no record of it (searched in the review of #3350). It is not a commercial code: the entries are Japanese verb endings and particles in iroha order. No printed code book was opened to look for the source of the word list.
 
 ## The key
 

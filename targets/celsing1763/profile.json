@@ -259,7 +259,7 @@
   "fraction_read": 1.0,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "reading_seven_pages.md (630/630 gloss words) and reading_0016_0017.md (260/260 words on N:o 3 including 8 clerk-skipped words recovered by blind decode, plus 94/94 words on 0041L/0038L; 984/984 words total).",
+  "fraction_read_source": "Share of the period decipherment, not of the key output (the key alone covers 520 of 566 codes on N:o 3): reading_seven_pages.md (630/630 gloss words) and reading_0016_0017.md (260/260 words on N:o 3 including 8 clerk-skipped words recovered by blind decode, plus 94/94 words on 0041L/0038L; 984/984 words total).",
   "credits": [
    {
     "who": "kvant",
@@ -318,6 +318,13 @@
     "language": "sv",
     "state": "read",
     "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3135 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Swedish, and French on 00190; the pages start and stop in mid-sentence. The text is the period gloss."
+    },
     "note": "630/630 words compiled verbatim from the contemporary Stockholm interlinear glosses in replay/decryption.txt (00190 is in French); the contributor's partial key decodes held-out 00177 at SM 0.72.",
     "summary": "Celsing reports from Constantinople on the Prussian envoy Rexin, the Belgrade 27-lunar-year truce, the Danish court, the French ambassador's news and the Swedish-Danish joint memorials at the Porte."
    },
@@ -332,6 +339,13 @@
     "language": "sv",
     "state": "read",
     "read_share": 1.0,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3135 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Swedish. The text is the period gloss; eight words that the clerk left out come from the decode and are marked."
+    },
     "note": "260 words on N:o 3 (252 from the contemporary Stockholm interlinear decipherment plus 8 words skipped by the 1763 clerk on 0017L and independently recovered by the frozen RFC 3161 blind decode: char 0.8571 vs 200 controls max 0.2708, z=+17.42, VALIDATED), plus 94 words on bare Duplicat 0041L/0038L (key_v2 SM 0.8790, z=+18.04, PASS).",
     "summary": "Celsing reports that Prussian envoy Rexin has prompted inquiries at the Porte regarding the 1747 Austro-Ottoman treaty negotiated by Baron Penckler, renewing his proposals for a Prussian-Ottoman defensive alliance and arguing that the Porte must either extend the truce or prepare for war against both Austria and Russia; bare page 0041L reports Kalmyk families returning from the Circassians to the Kuban."
    }

@@ -1,6 +1,6 @@
 # trevino1878: Generals Treviño and Naranjo, Monterrey, to the Minister of War, April to June 1878: four part-cipher telegrams in one key
 
-**Read in part.** 111 of 134 cipher words are sure (83 %). The key passed a held-out test. No person has checked the images or the readings.
+Status: read in part. 111 of 134 cipher words are sure (83 %). The key passed a held-out test. No person has checked the images or the readings.
 
 Archivo Histórico de la Secretaría de la Defensa Nacional (AHSEDENA), Fondo Operaciones Militares, on Memórica México. The scans are linked,
 not copied. The Memórica records of files 9919 and 9922 give the licence « Uso educativo no comercial »; the licence of file 9920 was not noted.
@@ -65,15 +65,23 @@ cipher words; with these corrected no key value changes and Naranjo's score is 0
 ## Remaining gaps
 
 - 23 words with a slip - blocker: no-key-material; the numbers on the forms do not give the word and the senders' drafts are not in the files
-- 9922 p. 37 (about 25 numbers) and p. 75 - blocker: not-attempted
+
+## Escalation
+
+- [x] siblings: files 9919, 9920 and 9922. Opened in the review of #3327: 9922 p. 37 (Treviño, 24 May 1878) reads with the key, *relativo* `dscobedo y los que lo acompañan` (Escobedo and those with him; not counted above). 9922 p. 75 (Treviño, Saltillo, 20 July 1878, 21 numbers) does not read with it; the Ministry noted on the sheet that not one word could be understood
+- [x] clear-pages: the Ministry's drafts and answers in the three files; no clear text of these four telegrams in the pages opened
+- [x] known-keys: this key passed the held-out test; the keys compared are under Prior work
+- [x] print: Archivo del General Porfirio Díaz, vol. XXIX, May and 1-13 June 1878, searched by word in the UNAM text (review of #3327): none of these telegrams; p. 74 prints the order "A Treviño en clave", 15 May 1878, that the telegram of 16 May answers. HCPortal's register: no record
+- [x] key-rebuild: extended from the period clear texts of files 9922 and 9919
+- [x] retry: the added telegrams were decoded with the extended key; the holes left are slips on the forms
 
 ## Prior work
 
 Searched on 23 December 2026: this repository (main 205ce9305af), pull requests and issues; DECODE public search (Treviño 0 records, Naranjo 0, shelfmark
 481.4: 29 records, none Mexican). Nothing on the three added telegrams. Compared on 23 December with what is published on the same series: diezgutierrez1878 (#3105, Precatio), canales1878 (#3082), diezgutierrez1878b (#3212), trevino1878
 (#3213), patino1878 (#3215), the open pull requests of Precatio (#3084, #3107, #3112, #3116) and the issues of 0xmontalvo (#3246, #3263, #3264, #3265, #3298). None
-of them covers files 9919 or 9922. **Not searched:** Cryptiana live, HCPortal, the printed Archivo del General
-Porfirio Díaz, and editions or biographies of Treviño and Naranjo. No claim of priority.
+of them covers files 9919 or 9922. **Not searched:** Cryptiana live, the other volumes of the printed Archivo del General
+Porfirio Díaz, and biographies of Treviño and Naranjo. No claim of priority.
 
 Treviño's telegram of 11 June 1879 (catalogue 11502), read by 0xmontalvo in #3264, is in another key.
 

@@ -169,6 +169,16 @@
         "decryption": "texts/T1_decryption.txt",
         "reading": "texts/T1_reading.md",
         "translation": "texts/T1_translation.md",
+        "floor_used": true,
+        "cipher_words": 11,
+        "holes": 2,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3112 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Two complete Spanish sentences. The only spot not given by the key is group 125, for the end of 'tenemos' and the start of 'por'."
+        },
         "note": "Unglossed 47-group telegram from Palomas (16 Jul 1908); 46/47 mapped and exact Spanish letters (97.9%; 'tenemos' is written correctly with 57=m; only merged telegraph group 125 for s+p is unmapped)."
       },
       {
@@ -178,6 +188,15 @@
         "decryption": "texts/T2_decryption.txt",
         "reading": "texts/T2_reading.md",
         "translation": "texts/T2_translation.md",
+        "cipher_words": 5,
+        "holes": 0,
+        "reading_review": {
+          "grade": "A",
+          "by": "PR review of #3112 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Complete Spanish message; both cipher runs also carry pencil letters of the time that agree."
+        },
         "note": "18/18 groups mapped and exact; confirmed by faint 1908 interlinear pencil glosses ('lo de Palomas', 'no tiene')."
       }
     ],

@@ -236,9 +236,9 @@
    "key extended or corrected"
   ],
   "fraction_read_method": "measured",
-  "fraction_read_source": "count_letter.tsv (206 of 218 cipher words/units strictly on Copy 1 using key_bender1712.tsv, verified by verify_replay.py; 203/218 = 0.931 excluding the 3 words using 493=drag; 207/218 = 0.950 with Copy 2 image 246 supplying omitted 99=bä in bäst)",
+  "fraction_read_source": "count_letter.tsv, strict count 203 of 218 (15 holes: the 12 marked H and the 3 words that need 493=drag, a value taken from this letter's own register copy). Contributor's count: (206 of 218 cipher words/units strictly on Copy 1 using key_bender1712.tsv, verified by verify_replay.py; 203/218 = 0.931 excluding the 3 words using 493=drag; 207/218 = 0.950 with Copy 2 image 246 supplying omitted 99=bä in bäst)",
   "fraction_read_unit": "words",
-  "fraction_read": 0.945,
+  "fraction_read": 0.931,
   "verification": [
    "independent clear copy",
    "contemporary decipherment"
@@ -276,6 +276,16 @@
     "decryption": "decryption_letter.txt",
     "reading": "reading.md",
     "translation": "translation_en.md",
+    "cipher_words": 218,
+    "holes": 15,
+    "read_share": 0.931,
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3126 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-23",
+     "note": "Connected Swedish throughout and close to the period register copy; the holes are single words and are marked, except the three words with code 493."
+    },
     "note": "206 of 218 cipher words/units read strictly on Copy 1 (94.5%; 203/218 = 93.1% excluding the 3 words using 493=drag), 207 of 218 (95.0%) with Copy 2 image 246 supplying omitted 99=bä in bäst; 471 of 478 cipher groups mapped (98.5%) by key_bender1712.tsv; checked against register A0039152 images 341-342."
    }
   ],

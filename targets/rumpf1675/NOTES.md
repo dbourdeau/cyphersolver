@@ -21,7 +21,7 @@ One value per number. The letters run in alphabetical order, in blocks from 8 (a
 - 124 groups are aligned with the clear text, 52 of them different, plus one group under a blot. The clerk ran four pairs together (862, 1618, 7719, 7017); they are divided here, as the text requires.
 - **This is a fit, not a test.** The table is taken from the clear text. No part was held out and no control was run, so the fact that every group has a value proves nothing by itself.
 - What can be checked is repetition. 25 numbers occur more than once, 97 groups in all; 23 of them keep one value throughout.
-- Three groups do not follow the rule: 67 is *s* six times but *v* once (*arriveer*); 77 is *t* in *te*, outside the block of t, and may be a slip; 10 is *a* in *gaen* but the plain number ten in *op 10 octobris*. The unedited `decryption.txt` therefore has "tarriseer" and "opaoctob".
+- Three groups do not follow the rule: 67 is *s* six times but *v* once (*arriveer*); 77 is *t* in *te*, outside the block of t, and may be a slip; 10 is *a* in *gaen* but the plain number ten in *op 10 octobris*. The unedited `decryption.txt` therefore has "tarriseer" and "opaoctob". It also has "beschyt": no number stands for the second *e* of *bescheyt*. So 28 of the 30 cipher words come from the key (the plain number ten is not counted); the text is under 40 words and the short-text floor is used.
 
 ## An attempt that failed
 
@@ -32,7 +32,7 @@ Before the clear copy was found, a search on the numbers alone assumed three shi
 - [blot] (R2, first group) - read: none; checked: image; a 9 may show under the ink; the text needs no letter there (*octob|ris*), so it may be struck out
 - 53 (R1, fourth number) - read: 53; checked: image, decode; the first figure is written over another; gives *o* in *octobris*
 - 70 (R1, sixth number) - read: 70; checked: image, decode; inked over; gives *t* in *octobris*
-- 83 (R7, first number) - read: 83; checked: image, decode, transcription; reader A had 63; gives *y* in *bescheyt*
+- 83 (R7, first number) - read: 83; checked: image, decode, transcription; reader A had 63; gives *y* in *besch[e]yt*
 
 The numbers and the clear copy were copied twice by Claude Opus agents; the second reader of the clear copy worked from that image alone. The two copies of the clear letter differ in 4 places, listed in `verification/README.md`. The clear lines of scan 0475 were copied by one agent. No person has checked any of this.
 
@@ -43,8 +43,8 @@ The numbers and the clear copy were copied twice by Claude Opus agents; the seco
 - Catalogue 376 has Rumpf's cipher letters of 1677-1678 (1.01.02 inv. 12585.74), not digitised. This table was not tried on them.
 - `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`: no line for 1.01.02 inv. 11673. Line 4076 is 3.01.18 inv. 367-369, Rumpf's letters to Gaspar Fagel.
 - Same design, other numbers: the key of the Dutch envoys in Vienna in #3308 (1 to 81 in alphabetical blocks). No key file in the repository agrees with this table on more than 18 of 44 shared numbers.
-- DECODE: the repository's list of Dutch records (23 October 2026) has only R2818, a cipher of Rumpf of 1743. The name search of the public site did not respond to our queries, so the live list was not searched.
-- Cryptiana, GL.htm: no mention. HCPortal was not checked.
+- DECODE: the repository's list of Dutch records (23 October 2026) has only R2818, a cipher of Rumpf of 1743. The public list was searched on the live site on 23 December 2026: "Rumpf" gives only R2818 and R1361 (Vienna, 1574), "11673" gives nothing.
+- Cryptiana, GL.htm: no mention. The HCPortal AI register has no record for Rumpf (checked in the review of #3322).
 - Print, read by machine text:
   - A. Fryxell, *Handlingar rörande Sverges historia ur utrikes arkiver*, part 4 (1843), pp. 305-308, sums up letters of Rumpf to the States General of 1675 in Swedish. The one of 5 November (p. 308) is given as a description of the Swedish fleet's losses. It has no word of the messenger or of a cipher.
   - Van der Burgh, *Gezantschappen door Zweden en Nederland* (1886), and Wrangel, *De betrekkingen tusschen Zweden en de Nederlanden*: they cite Rumpf's letters, not this one.

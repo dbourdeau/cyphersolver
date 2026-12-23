@@ -1,6 +1,6 @@
 # R.I.C. figure wire, Divisional Commissioner Athlone to County Inspector Sligo, May 1921
 
-Status: **already known in clear** (read at the time, in part). Contribution: transcription of the wire and of the
+Status: no write-up. **Already known in clear** (read at the time, in part). Contribution: transcription of the wire and of the
 partial key it carries. No new decipherment. (Brice Dudout, with Claude agents, 23 Dec 2026.)
 
 ## The sheet
@@ -54,8 +54,9 @@ person has checked the transcription.
 - This repository (origin/main 00cc53bfc0c), its open pull requests by title, and issues (searched for Sligo, Athlone,
   police cipher, Collins Papers, R.I.C.): no figure wire of the R.I.C. and nothing on this one. The R.I.C. folders
   (nenagh1921, elphin1921, aerial1921, waterford1921, cahir1921, mullinahone1921, gowna1920) deal with letter ciphers.
-- Three web searches: nothing on this wire.
-- **Not done:** DECODE (no browser available for the search); Cryptiana's thematic pages; HCPortal; Mahon and
+- Three web searches: nothing on this wire. The HCPortal AI register has no record of it (searched in the review of
+  #3361).
+- **Not done:** DECODE (no browser available for the search); Cryptiana's thematic pages; Mahon and
   Gillogly, *Decoding the IRA*; British archives.
 - **Still to do:** find a second, independent copy of the clear or of the table. The Military Archives' catalogue
   notes for BMH CD 280/2 (police cipher telegrams and a presumed key, June 1921; reading room only, not seen) are the

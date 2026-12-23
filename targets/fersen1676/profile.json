@@ -276,7 +276,7 @@
   ],
   "outcome": {
     "class": "read in part",
-    "key": "not applicable",
+    "key": "partial",
     "method": "read with known key",
     "method_basis": "Kvant's key of 1677, with codes corrected and added from the decipherments of the time.",
     "first_break": false,
@@ -289,7 +289,7 @@
       "contemporary decipherment"
     ],
     "provenance": "contributed",
-    "fraction_read": 0.894,
+    "fraction_read": 0.895,
     "fraction_read_method": "measured",
     "fraction_read_unit": "words",
     "credits": [
@@ -308,6 +308,22 @@
         "source": "https://github.com/dbourdeau/cyphersolver/issues/3202"
       }
     ],
+    "gaps": [
+      {
+        "item": "Code values from context only (122, 151, 167, 242, 256, 277, 306, 319, 331, 339, 349, 352, 357, 360) and 119, 135; unread codes 107, 114, 117, 159, 161, 226, 300",
+        "blocker": "workable",
+        "detail": "The letter of 8 July 1676 (images 113R-115L) is deciphered in full at the time and is not transcribed yet; it may settle some of them."
+      },
+      {
+        "item": "Letters that the writer left out or miswrote",
+        "blocker": "needs-physical-access",
+        "detail": "Only another copy could show them right; the two copies of 11 July supply some for each other."
+      },
+      {
+        "item": "Damaged edge of the letter of 13 July (foot of 118R, head of 119L)",
+        "blocker": "illegible"
+      }
+    ],
     "texts": [
       {
         "doc": "0710",
@@ -322,6 +338,13 @@
         "read_share": 0.896,
         "cipher_words": 241,
         "holes": 25,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German after the first clear part; two unread codes and several probable ones leave two sentences unsure."
+        },
         "summary": "Reports that the peasants are hostile, that 600 horse and dragoons lie in Lund with the bishop and other Danish partisans, that the moats of Malmö are dry and over 300 men sick; asks that Holland or England be won by advantageous terms; the enemy, 4,000 strong at Ystad, is building bulwarks."
       },
       {
@@ -337,6 +360,13 @@
         "read_share": 0.853,
         "cipher_words": 143,
         "holes": 21,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German; the holes are mostly single letters that the writer left out. Agrees with the duplicate."
+        },
         "summary": "Two students report that the town of Landskrona was taken the night before and that the garrison is in the castle; German (Brunswick) troops are to cross; the officers of Malmö are ill or unfit."
       },
       {
@@ -352,6 +382,13 @@
         "read_share": 0.909,
         "cipher_words": 143,
         "holes": 13,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German; the holes are mostly single letters that the writer left out. Agrees with the first copy."
+        },
         "summary": "Second copy of the letter of 11 July in other numbers. It spells out words that the first copy writes as codes, and the reverse, and so proves 112 auch, 118 uns, 128 wird and 367 Volck."
       },
       {
@@ -364,9 +401,16 @@
         "language": "de",
         "state": "read in part",
         "clear_markup": "⟨⟩",
-        "read_share": 0.908,
+        "read_share": 0.911,
         "cipher_words": 348,
-        "holes": 32,
+        "holes": 31,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German and in step with the decipherment of the time; words are lost at the damaged edge."
+        },
         "summary": "The fall of Landskrona town, the commandant's talk with the Danish king, Bielke's fleet before Gothenburg; advice to satisfy Moscow, win Holland and oblige England, and to bring German, Polish and Lithuanian horse. Deciphered between the lines at the time."
       },
       {
@@ -382,6 +426,13 @@
         "read_share": 0.905,
         "cipher_words": 378,
         "holes": 36,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German throughout; three unread codes and nine probable code values are marked."
+        },
         "summary": "Landskrona shelled from the sea; Tromp has left Ystad; a new colonel there with twelve companies; the priests no longer pray for the king; the state of Malmö and its officers; rumours that the Danes will leave Landskrona."
       },
       {
@@ -397,6 +448,13 @@
         "read_share": 0.854,
         "cipher_words": 130,
         "holes": 19,
+        "reading_review": {
+          "grade": "B",
+          "by": "PR review of #3324 (AI agent, for the maintainers); not a person",
+          "reader_kind": "model",
+          "date": "2026-12-23",
+          "note": "Connected German; one unread code and several probable ones at the end."
+        },
         "summary": "Rumour of the fall of Landskrona, about 800 shots in the night, sickness in the heat, the snapphanar; the letter is carried by a woman, who hopes for some dalers."
       }
     ],

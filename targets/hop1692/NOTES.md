@@ -44,7 +44,7 @@ Draft in Hop's register of the Danish mission: Nationaal Archief, The Hague, NL-
 - Van der Heim, *Het archief van den raadpensionaris Heinsius*, two volumes on archive.org, machine text: a letter of Robert Goes from Copenhagen of 16 December 1692, none of Hop's from there. The printed correspondence of William III and other source editions were not searched.
 - This repository, its issues and pull requests: nothing on inv. 8636.
 - `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`: no line for 1.01.02 inv. 8636. Line 4074 is NL-HaNA 3.01.18 inv. 272-273, letters of Hop to Gaspar Fagel, one partly in cipher; we have not seen it.
-- DECODE, public list: no records for "Jacob Hop" or "Heinsius"; the seven for "Copenhagen" are of 1715 and later. "Hop" alone gives 72 records, of which we looked at the first page. Cryptiana and HCPortal were not checked.
+- DECODE, public list: no records for "Jacob Hop" or "Heinsius"; the seven for "Copenhagen" are of 1715 and later. "Hop" alone gives 72 records, of which we looked at the first page. The HCPortal AI register has no record for Hop (checked in the review of #3342). Cryptiana was not checked.
 - Same family of cipher in this repository: `wijngaerden1673` (three consecutive numbers per letter, indicators 1 to 24) and `heemskerck1694` (numbers 24 apart, a letter as indicator).
 
 ## Open

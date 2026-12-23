@@ -61,7 +61,8 @@ Three plain numerals inside the cipher (900, 49, 20) are not counted.
 - This repository, its issues and pull requests: nothing on this letter.
 - `research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`: no line for 1.01.02 inv. 3932. Line 4069 is 3.01.18 inv. 385, Paets's letters to Gaspar Fagel.
 - DECODE, public site: "Paets" gives no record; "3932" gives only an unrelated key at Kew.
-- Not checked: HCPortal, Cryptiana for this letter, other nineteenth-century editions, and the letter as Paets received it.
+- HCPortal AI register: no record for Paets (checked in the review of #3332).
+- Not checked: Cryptiana for this letter, other nineteenth-century editions, and the letter as Paets received it.
 
 Photographs: Nationaal Archief, public domain. No image is copied here.
 

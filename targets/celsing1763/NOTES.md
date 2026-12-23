@@ -82,8 +82,7 @@ the SHA-256 list); the script was not run and neither file is kept here. The tar
   0.80: score 0.8571, best of 200 shuffled controls 0.2708, z 17.42, coverage 0.9187 (520 of 566), 446 of 495 value codes
   wholly in matching blocks. `verify_replay_v2.py` reproduces these figures here.
 - **What it shows and does not show.** The key table works on a page it was not trained on. N:o 3 carries a
-  contemporary decipherment, so the test reads nothing new and the class stays "not read" (the N:o 3 text is "decoded,
-  not read"). The exclusion of 0016-0018 from training and the isolation of the two readers rest on the contributor's
+  contemporary decipherment, so the test reads nothing new (class "not read" until 23 Dec 2026; since then "read from existing decipherment", on the period text). The exclusion of 0016-0018 from training and the isolation of the two readers rest on the contributor's
   account; the stamp fixes the key file only. No human compared the digits with the scan.
 - **Duplicats.** The contributor audited all 217 images by 24-up contact sheets and reports 21 unglossed Duplicats, each
   a copy of a glossed original. Checked here for N:o 3 only: 0016 is the cover of "N:o 3" and 0019 is "Dupl. N:o 3" with the
@@ -100,7 +99,7 @@ Contributed by William L. L. Williams V (GitHub willwilliams111), with Google Ge
 - **The frozen v1 key (Kvant's, RFC 3161 stamp of 13 Dec 2026, before this work) on this page:** coverage 0.862 of the
   210 codes, SequenceMatcher 0.870 against the 0038L gloss (Swedish letters 0.868), best of 200 shuffled controls
   0.288, z +16.7; bar 0.80 (the bar of PROTOCOL_v1). **This is a second held-out pass of the v1 key on a page it was not
-  built from.** Like N:o 3, the page has a glossed twin, so it reads nothing new: the class stays "not read".
+  built from.** Like N:o 3, the page has a glossed twin, so it reads nothing new.
 - **key v2** (`key_celsing_1763_v2.tsv` = `verification/key_v2.tsv`, 438 entries): v1 plus 18 codes seen at least twice
   on three further glossed pages (0005L, 0023L, 0117L; `training_new_pages_v2.txt`) and four boundary corrections (1036,
   1083, 1521, 2134). On 0041L: coverage 0.891, SM 0.879, controls best 0.277, z +18.0. Its freeze

@@ -34,7 +34,7 @@ Transmitted via Petrograd (PTG radio 389) from People's Commissar for Foreign Af
 
 ## Escalation
 
-- [x] siblings — Cross-checked all 31 dispatches in `targets/rossia1920` and all 1920 Chicherin–Litvinov/Kopp folders; confirmed neither column permutation (`9986`) matches any previously recovered repository order.
+- [x] siblings — Cross-checked all 31 dispatches in `targets/rossia1920` and all 1920 Chicherin–Litvinov/Kopp folders; no earlier folder has the column order of `9986`. The telegram No. 364 (#6279, indicator `9870`) names the same key number 9 and the same width 29, and this order also decodes it, better than the order first fitted there: an independent check of the key.
 - [x] clear-pages — Inspected all multi-page Polish Station 9 receiving forms (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.653, part 4, PDF pp. 7–8 (pencil folios 395–396, Station 9, PTG radio 389, dispatch no. 563)), reconciling word-count headers, spoken Russian digit indicators, and signed closes.
 - [x] known-keys — Screened against existing `rossia1920`, `chicherin1920no53`, `chicherin1920no278`, `kopp1920`, and `violet1920` orders before recovering the new 29-column permutation blind from ciphertext.
 - [n/a] print — Checked `catalogue.json` prior-art notes (dated web, HistoCrypt, and Cryptologia indexes); printed diplomatic collections (*Dokumenty vneshnei politiki SSSR* vol. II) and UK NA HW 12 were not searched page-by-page offline for Catalogue `#10632`.

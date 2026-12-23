@@ -1,6 +1,6 @@
 # Charles XII (Bender) to Magnus Stenbock, 18 June 1712: a Swedish chancery nomenclator with period glosses, checked against the field chancery's register (Riksarkivet A0040373, A0039152)
 
-Status: read in part, open avenues (206 of 218 cipher words/units read strictly on Copy 1 = 94.5%, 12 holes; 203 of 218 = 93.1% excluding the three words using code 493 shortened from `stenbock1713`'s probable `"dragit"` to stem `"drag"` via this letter's register; 207 of 218 = 95.0% with Copy 2 image 246 supplying the clerk's omitted code 99 = bä in *bäst*; 471 of 478 cipher groups mapped = 98.5% by `key_bender1712.tsv`, checked word for word against the field chancery register `A0039152` images 341-342)
+Status: read in part, open avenues (203 of 218 cipher words read on Copy 1 = 93.1%, 15 holes, the strict count; 206 of 218 = 94.5% if the three words with code 493 are counted, whose value "drag" comes from this letter's own register copy; 207 of 218 = 95.0% with Copy 2 image 246 supplying the clerk's omitted code 99 = bä in *bäst*; 471 of 478 cipher groups mapped = 98.5% by `key_bender1712.tsv`, checked word for word against the field chancery register `A0039152` images 341-342)
 
 Stockholm, Riksarkivet, Ericsbergsarkivet, *Svenska kungliga autografer, kronologiskt*, SE/RA/720266/01/Vol. 282-302/292
 (IIIF `https://lbiiif.riksarkivet.se/arkis!A0040373/manifest`, 398 images), images 216-250: cipher letters of Charles XII,
@@ -208,7 +208,7 @@ were carried out by AI vision sessions; no independent human palaeographer has v
   reading, identification of `237` as page 1 and `238`/`239` (`243`/`244`) as double-photographed sheets, initial word
   count (`count_letter.tsv`), and first sibling-key pass (`key_sibling_values.tsv`).
 - **Brice Dudout (`bdudout`):** sibling keys `targets/stade1710/key.tsv` (`K1710`) and
-  `targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv` (supplying non-circular values `221 = are`,
-  `456 = conserv`, `493 = drag`, and corroborating `99`, `165`, `274`).
+  `targets/stenbock1713/dudout/evidence/fable_lot5/KEY-PROPOSAL.tsv` (supplying the values `221 = are` and
+  `456 = conserv`, `493 = dragit`, shortened here to `drag`, and corroborating `99`, `165`, `274`).
 - **Contemporary (1712/1714):** period interlinear glosses in Ericsbergsarkivet vol. 292 (`A0040373`) and Stenbock's
   1714 correspondence (`A0073659`), and the field chancery register copy in Riksregistraturet 657 (`A0039152`).

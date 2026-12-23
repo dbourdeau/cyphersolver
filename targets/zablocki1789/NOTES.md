@@ -48,7 +48,8 @@ Points against these figures:
   One reader's share on decoy R51 is **0.606**, because words printed by the wrong key were counted. The protocol asked for this to
   be reported (limit 0.50). The share is therefore not a measure of understanding.
 * The protocol and the transcriptions were hashed and committed locally before decoding, not published. The project rule on publishing
-  first is **not** met, and `measure.py` ran as a dry run.
+  first is **not** met, and `measure.py` ran as a dry run. Its output is kept as
+  `DRYRUN_<n>.txt` beside the frozen files, as a working record and not as held-out evidence (`tools/holdout/check.py` counts no dry run).
 * All transcribers and readers are AI agents of one model family. They can share errors.
 
 ## Control: No 65

@@ -55,7 +55,7 @@ What the register adds to the issue:
 
 - This repository: no target, catalogue entry or lead for these scans. `research/leads.json` mentions inv. 346-370 as "partly in cipher". The harvest of 11 November 2026 has the inventory line of inv. 365 as a raw hit (`research/sweep_2026-11-11_dutch_oai/na_hits.jsonl`, line 4068). `research/nationaal_archief/` has only a later letter of Wolfsen from Lisbon (1694).
 - Issue #3243 is the first to say that scans 62-63 are deciphered on the page and use another table. It dates them 25 November and 6 December; they are one letter, 26 November / 6 December. It gives no key for them.
-- DECODE: **not searched**; the browser was not available. Printed editions: not searched.
+- DECODE: searched on 23 December 2026 with a signed-in account (see #3357): no record. The HCPortal AI register has no record for Wolfsen. Printed editions: not searched.
 
 ## Not checked
 

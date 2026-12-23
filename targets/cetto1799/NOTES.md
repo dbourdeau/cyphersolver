@@ -4,7 +4,7 @@ Status: **read in part**. The despatches of this volume were deciphered between 
 
 Contributed by Brice Dudout, with Claude agents. No person has checked the transcriptions or the reading against the images.
 
-Added later the same day: a key for the letters of 1797 in Gesandtschaft Paris 255, learned from 14 images and tested on six kept out (**0.884**, best of 200 permuted keys 0.143), and Cetto's no 28 of 14 April 1797, bare figures, **read in part: 26 of 48 words sure**. See "Paris 255 at full size".
+Added later the same day: a key for the letters of 1797 in Gesandtschaft Paris 255, learned from 14 images and tested on six kept out (**0.884**, best of 200 permuted keys 0.143), and Cetto's no 28 of 14 April 1797, bare figures, **decoded, not read: 26 of 48 words sure** (0.542, under the 0.60 a text needs to count as read in part). See "Paris 255 at full size".
 
 Added later the same day: `key_2.tsv` tried on two older files. The one test possible **failed** by a little (0.787, bar 0.80); four values are proposed, not validated. See "The same code in 1795-1797?".
 
