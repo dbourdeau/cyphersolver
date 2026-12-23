@@ -5,7 +5,7 @@ person's credits mention (models_of), their last credit date, their avatar, and 
 Run by _build_site.py after contributors.html is built: each page takes the nav, footer and scripts from it, as the
 solve/ and further/ pages do from theirs.  A person who leaves the registry or loses every credit loses the page.
 """
-import html, collections, datetime, re, json, urllib.parse
+import html, collections, datetime, hashlib, re, json, urllib.parse
 import _credits as CR
 import _points as P
 import _methods as M
@@ -221,7 +221,8 @@ def summary(ent, profiles, pages_by_folder, counts):
             tail = f', mostly {e(l)} ciphers of the {c}'
         elif ln * 3 >= len(ent['targets']):
             tail = f', mostly {e(l)} ciphers'
-    return (' · '.join(bits) or f'{len(ent["targets"])} targets') + tail
+    nt = len(ent['targets'])
+    return (' · '.join(bits) or f'{nt} target{"s" if nt != 1 else ""}') + tail
 
 
 def badges_html(bs):
@@ -290,6 +291,55 @@ def worklist(ent, pages_by_folder, profiles, lead=False):
     return '\n'.join(out)
 
 
+def method_nav(ent, pages_by_folder, profiles):
+    """A strip of the outcome methods over the worklist: the share of each as a bar, and a link to its group."""
+    n = collections.Counter()
+    for f in ent['targets']:
+        m = (pages_by_folder.get(f) or {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+        n[m if m in M.METHODS else None] += 1
+    ms = [m for m in [*M.METHODS, None] if n[m]]
+    if len(ms) < 2: return ''
+    k = lambda m: M.KEY[m] if m else 'other'
+    lab = lambda m: (l := M.LABEL[m] if m else 'not yet classified')[:1].upper() + l[1:]
+    bar = ''.join(f'<i class="mm-{k(m)}" style="flex-grow:{n[m]}" data-tip="{e(lab(m))}: {n[m]:,}"></i>' for m in ms)
+    return (f'<div class="mnav"><div class="mixbar big" aria-hidden="true">{bar}</div><ul>'
+            + ''.join(f'<li><a href="{{page}}#m-{k(m)}"><i class="mm-{k(m)}"></i>{e(lab(m))} <b>{n[m]:,}</b></a></li>' for m in ms) + '</ul></div>')
+
+
+GALLERY = 6
+
+
+OLDEST = 3
+
+
+def gallery(solves, pages_by_folder, profiles, by_age=False):
+    """Their best-scoring solves as cards with the cipher page itself (the write-up's lead image, credited to its
+    source); a solve with no image shows its year. The next few follow as a list. by_age: the chip on each card is the year, not the points."""
+    import _manifest as MF, _images as IM
+    copies = IM.COPIES
+    txt = lambda s: e(html.unescape(re.sub(r"<[^>]+>", "", s)))      # captions and credits may already be HTML
+    cards = []
+    for v, f, full in solves[:GALLERY]:
+        p = pages_by_folder.get(f)
+        im = MF.IMAGES.get(p['slug']) if p else None
+        url = f'{p["slug"]}.html' if p else f'{REPO}/tree/main/targets/{e(f)}'
+        t = p['title'] if p else e((profiles.get(f) or {}).get('title') or f)
+        m = (p or {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
+        if im:
+            src = (copies.get(im[0]) or {}).get(480) or im[0]
+            pic = f'<img src="{e(src)}" alt="{txt(im[1])}" loading="lazy" decoding="async">'
+            cred = f'<small class="gc" title="{txt(im[2])}">Image: {txt(im[2])}</small>' if len(im) > 2 and im[2] else ''
+        else:
+            pic, cred = f'<span class="gy" aria-hidden="true">{p["year"] if p else ""}</span>', ''
+        chip = (p['year'] if im else '') if by_age else f'{P.fmt(v)} points'
+        cards.append(f'<li><a href="{url}"><span class="gp">{pic}{f'<span class="gn">{chip}</span>' if chip else ""}</span>'
+                     f'<b>{t}</b><span class="gm"><i class="mm-{M.KEY.get(m, "other")}"></i>{e(M.LABEL.get(m, "not yet classified"))}'
+                     f'{" &middot; full solve" if full else ""}</span></a>{cred}</li>')
+    rest = ''.join(f'<li>{plain_link(f, pages_by_folder, profiles)} <span class="cmuted">{P.fmt(v)}{" &middot; full solve" if full else ""}</span></li>'
+                   for v, f, full in solves[GALLERY:GALLERY + 4])
+    return f'<ul class="gal">{"".join(cards)}</ul>' + (f'<ol class="ptop" start="{GALLERY + 1}">{rest}</ol>' if rest else '')
+
+
 def catalogue_finds():
     """Catalogue entries the project's own sweeps found: no outside contributor and no DECODE record (those were already known)."""
     es = json.loads((HERE.parent / 'catalogue.json').read_text(encoding='utf-8'))['entries']
@@ -297,7 +347,7 @@ def catalogue_finds():
 
 
 def authored_by(w, ent, profiles):
-    """Hero badges (ciphertext-only, oldest solved) count only results this person authored: no earlier solution credit
+    """Hero badges (ciphertext-only, oldest key recovered) count only results this person authored: no earlier solution credit
     from anyone else, and not a project result they re-solved or checked (provenance "project")."""
     def authored(f):
         p = profiles.get(f) or {}
@@ -340,6 +390,9 @@ def figures(w, c, ent, ctx):
     return dict(n_sol=n_sol, n_new=n_new, n_chk=n_chk, n_key=n_key, n_tr=n_tr, ds=ds, sol_targets=sol_targets, ct=ct, st=st)
 
 
+PERSON_CSS = hashlib.sha1((HERE / 'pg-person.css').read_bytes().replace(b'\r\n', b'\n')).hexdigest()[:8]
+
+
 def one_page(w, c, ent, ctx, shell):
     import _analytics as A
     import _contributors_page as CP
@@ -363,14 +416,14 @@ def one_page(w, c, ent, ctx, shell):
     pio = ctx.get('pioneers', {}).get(w)
     if pio: hon.append(('pioneer', 'Pioneer', f'#{pio} to be credited', f'Among the first ten contributors, by the date of their first direct contribution ({day(first)})'))
     dated_p = A.dated
-    # Oldest solved counts cryptanalysis only: a key recovered here (M.KEY_RECOVERED), not a text read with an existing
+    # Oldest key recovered counts cryptanalysis only: a key recovered here (M.KEY_RECOVERED), not a text read with an existing
     # key or from an existing decipherment (9 Dec 2026, bdd9f4cb53b; lost in the badge-cabinet rewrite, restored 10 Dec).
     meth = lambda f: pages_by_folder.get(f, {}).get('method') or ((profiles.get(f) or {}).get('outcome') or {}).get('method')
     ys = [(pages_by_folder[f]['y'], f) for f in sol_targets if dated_p(pages_by_folder.get(f, {})) and meth(f) in M.KEY_RECOVERED]
     if ys:
         y, f = min(ys)
-        hon.append(('oldest', 'Oldest solved', pages_by_folder[f]['year'],   # the page's year is HTML already (c. 1325&ndash;60)
-                    'Oldest key recovered by cryptanalysis: ' + plain_title(pages_by_folder[f])))
+        hon.append(('oldest', 'Oldest key recovered', pages_by_folder[f]['year'],   # the page's year is HTML already (c. 1325&ndash;60)
+                    'The oldest cipher whose key they recovered by cryptanalysis, whether or not its text is read: ' + plain_title(pages_by_folder[f])))
     if st['streak'] >= 3: hon.append(('streak', 'Streak', f'{st["streak"]} weeks running', 'Their longest run of consecutive weeks with a direct contribution'))
     # rank card: points (_points.py), 15 Dec 2026
     pr = ctx['points'].get(w) or ctx['lead_points'].get(w) or P.points(ent, profiles)
@@ -380,11 +433,11 @@ def one_page(w, c, ent, ctx, shell):
     else:
         pos = r['points']; above = ctx['ladder'][pos - 2] if pos > 1 else None
         need = (ctx['points'][above[0]]['total'] - pr['total'] + 1) if above else 0
-        gap = (f'{P.fmt(need)} more points to pass #{pos - 1}, <a href="{href(above[0])}">{e(ctx["reg"][above[0]]["name"])}</a>.') if above else 'First on the leaderboard.'
+        gap = (f'{P.fmt(need)} more point{"s" if need != 1 else ""} to pass #{pos - 1}, <a href="{href(above[0])}">{e(ctx["reg"][above[0]]["name"])}</a>.') if above else 'First on the leaderboard.'
         rank = (f'<p class="rk-k">Rank among {ctx["n_ranked"]} contributors</p><p class="rk-n">#{pos}</p>'
-                f'<p class="rk-s"><b>{P.fmt(pr["total"])}</b> points. {gap} <a href="#points">How &rarr;</a></p>')
-    stats = ''.join(f'<div><b>{n:,}</b><span>{l}</span></div>' for n, l in (
-        (pr['n_full'], 'full solves'), (len(ent['targets']), 'targets'), (n_sol, 'solutions'), (n_chk, 'checks')))
+                f'<p class="rk-s"><b>{P.fmt(pr["total"])}</b> points. {gap} <a href="#points">How &rarr;</a></p>'
+                + (f'<p class="rk-b" data-tip="{100 * pr["total"] / max(1, ctx["points"][above[0]]["total"]):.0f}% of the points of #{pos - 1}">'
+                   f'<i style="width:{100 * pr["total"] / max(1, ctx["points"][above[0]]["total"]):.1f}%"></i></p>' if above and pr["total"] else ''))
     counts = [('solutions', n_sol), ('new ciphers', n_new), ('checks', n_chk), ('key corrections', n_key), ('transcriptions and identifications', n_tr),
               ('historical research contributions', len({f for f, c in ent['items'] if c['role'] == 'historical research'}))]
     summ = summary(ent, profiles, pages_by_folder, counts)
@@ -393,46 +446,84 @@ def one_page(w, c, ent, ctx, shell):
         shown = re.sub(r'^https?://(www\.)?', '', c['url']).rstrip('/')
         links += f'<a href="{e(c["url"])}" rel="noopener">{e(shown)}</a>'
     model_rows = ''.join(f'<li><b>{e(l)}</b><span>{n} target{"s" if n != 1 else ""}</span></li>' for l, n in models.most_common(8))
-    model_html = (f'<h2 id="models">Models named in their credits</h2>\n<p>The AI models their credits and work files name, with the number of targets each appears on. '
-                  f'A target can name several; a credit that does not name one is not counted.</p>\n<ul class="pmodels">{model_rows}</ul>') if model_rows else ''
+    model_html = (f'<div class="dcard" id="models"><h3>Models named in their credits</h3>\n<ul class="pmodels">{model_rows}</ul>'
+                  f'<p class="cmuted">The AI models their credits and work files name, with the number of targets each appears on. A target can name '
+                  f'several; a credit that does not name one is not counted.</p></div>') if model_rows else ''
+    # the ribbon under the hero: the figures that are not zero, each a link to the section it comes from
+    nt = len(ent['targets'])
+    ribbon = ''.join(f'<li><a href="{href(w)}#{to}"><b>{n:,}</b><span>{one if n == 1 else many}</span></a></li>' for n, one, many, to in (
+        (nt, 'target', 'targets', 'work'), (pr['n_full'], 'full solve', 'full solves', 'points'), (n_sol, 'solution', 'solutions', 'work'),
+        (n_new, 'new cipher', 'new ciphers', 'work'), (n_chk, 'check', 'checks', 'work'), (n_key, 'key correction', 'key corrections', 'work'),
+        (n_tr, 'transcription or identification', 'transcriptions and identifications', 'work')) if n)
     issue = f'{REPO}/issues/new?' + urllib.parse.urlencode({'title': f'Contributor page: {c["name"]}', 'body': f'Page: {url}\n\nWhat should change:\n'})
     share = 'https://x.com/intent/post?' + urllib.parse.urlencode({'text': f'{c["name"]} on Cyphersolver, the open ledger of historical ciphers', 'url': url})
+    # the sections, in order: (id, short name for the contents strip, heading, html); an empty one is left out
+    secs = []
+    # the oldest solves: read in full, with the key recovered here (PERF 844's key is older, but its text is not read);
+    # left out when it would only repeat the cards above
+    dated_full = sorted((pages_by_folder[f]['y'], v, f) for v, f, full in pr['solves'] if full and f in sol_targets
+                        and dated_p(pages_by_folder.get(f, {})) and meth(f) in M.KEY_RECOVERED)[:OLDEST]
+    top = {f for _, f, _ in pr['solves'][:GALLERY]}
+    old_html = ''
+    if len(dated_full) == OLDEST and any(f not in top for _, _, f in dated_full):
+        old_html = ('\n<h3 class="listhead" id="oldest">Oldest solves</h3>\n<p>Their earliest ciphers read in full with a key recovered by cryptanalysis.</p>\n'
+                    + gallery([(v, f, True) for _, v, f in dated_full], pages_by_folder, profiles, by_age=True))
+    add = lambda sid, short, head, h: secs.append((sid, short, head, h)) if h else None
+    if pr['solves']:
+        add('best', 'Best solves', 'Best solves', '<p>Their highest-scoring readings, each with the cipher it was read from.</p>\n' + gallery(pr['solves'], pages_by_folder, profiles) + old_html)
+    add('badges', 'Badges', 'Badges', '<p>Eleven badges in five tiers each, earned from the credits below; the bar under each shows the way to the next tier. '
+        f'Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>\n<div class="an">{A.cabinet_html(st, hon)}</div>')
+    if pr['total']:
+        label = lambda f: plain_title(pages_by_folder[f]) if f in pages_by_folder else ((profiles.get(f) or {}).get('title') or f)
+        add('points', 'Points', 'Points', f'<div class="an pcols{"" if pr.get("curve") else " solo"}"><div>{P.breakdown_html(pr)}'
+            f'<details class="phow"><summary>How points are worked out</summary><p>{P.EXPLAIN} <a href="contributors.html#points">The scoring in full &rarr;</a></p></details></div>'
+            + (P.curve_svg(pr, label) if pr.get('curve') else '') + '</div>')
+    mix = f'<div class="dcard" id="mix">{"<h3>What they add</h3>" if ds else ""}{A.mix_bar(A.mix_counts(ent), "mixbar big")}<p class="cmuted">Their targets, counted once per kind of credit.</p></div>'
+    cal = (f'<div class="dcard"><h3>Day by day</h3>{A.heatmap(ds, ctx["today"], big=True)}<p class="cmuted">Days with a direct contribution, dated by the credit '
+           f'or by the day its write-up went up.</p></div>') if ds else ''
+    add('activity', *(('Activity',) * 2 if cal else ('What they add',) * 2), f'<div class="an pcols{"" if cal else " solo"}">{cal}{mix}</div>')
+    tl = A.timeline(ent['targets'], pages_by_folder)
+    langs = (f'<div class="dcard"><h3>Languages they have solved</h3>' + A.hbars([(l, n) for l, n in st['langs'].most_common(8)], 'targets') + '</div>') if len(st['langs']) > 1 else ''
+    pair = f'<div class="an pcols{"" if langs and model_html else " solo"}">{langs}{model_html}</div>' if langs or model_html else ''
+    if tl:
+        add('coverage', 'Across the centuries', 'Across the centuries', '<p>Every dated cipher they are credited on, by year, coloured by how its text was obtained'
+            + ('; a dot opens its write-up.' if '<circle' in tl else '. Hover a bar for its decade.') + f'</p>\n<div class="an">{tl}</div>{pair}')
+    elif pair:
+        add('coverage', 'Languages and models', 'Languages and models', pair)
+    add('work', 'Targets', 'The project&rsquo;s targets' if lead else 'What they are credited on',
+        f'<p>Every target {"the project took on or that credits them" if lead else "their name is on"}, grouped by how its text was obtained '
+        f'(<a href="glossary.html">the methods</a>), oldest cipher first. The grey line under each says what the credit is for.</p>\n'
+        f'{method_nav(ent, pages_by_folder, profiles).replace("{page}", href(w))}\n{worklist(ent, pages_by_folder, profiles, lead)}\n'
+        + (f'<details class="plog"><summary>Full credit record</summary><p>{e(c["note"])}</p></details>' if (c.get('note') or '').strip() not in ('', short_desc(c)) else ''))
+    if not lead:
+        add('credits', 'Credits in detail', 'Credits in detail', '<p>What each credit is for, with its source. An earlier solution that was never published is marked as '
+            'unpublished and is credited only with the solver&rsquo;s agreement.</p><ul class="credlist">' + ''.join(CP.credit_items(ent, pages_by_folder, profiles)) + '</ul>')
+    add('correct', 'Is this you?', 'Is this you?', f'<p>Credits come from each target&rsquo;s profile. If one is missing or wrong, or you want your name, link or picture shown '
+        f'differently, <a href="{e(issue)}" rel="noopener">open an issue</a> or write through <a href="contribute.html#email">the contact address</a>. '
+        f'Your picture is your GitHub avatar, shown only when your GitHub login is on record.</p>')
+    # <base href="../"> makes a bare #id point at the site root, so in-page links carry the page's own path
+    toc = ('<nav class="toc" aria-label="On this page"><span>On this page</span>' + ''.join(f'<a href="{href(w)}#{i}">{s}</a>' for i, s, _, _ in secs) + '</nav>')
+    sections = '\n'.join(f'<h2 id="{i}"><span class="num">{n:02d}</span> {h}</h2>\n{x}' for n, (i, _, h, x) in enumerate(secs, 1))
+    rank = rank.replace('href="#points"', f'href="{href(w)}#points"') if pr['total'] else re.sub(r' <a href="#points">.*?</a>', '', rank)
     kicker = 'Contributor' if not lead else 'Project lead'
+    n_badges = sum(1 for b in A.badges(st) if b[2])
     body = f'''<section class="hero phero">
   <p class="kicker"><a href="contributors.html">Contributors</a> &middot; {kicker}{f" &middot; first credit {day(first)}" if first else ""}</p>
   <div class="pgrid">
   <div class="pmain">
-    <div class="pid">{avatar(c, 88, "pav")}<div><h1>{e(c["name"])}</h1><p class="plinks">{links}</p></div></div>
-    <p class="psum">{summ}</p>
+    <div class="pid">{A.mix_ring(A.mix_counts(ent), avatar(c, 116, "pav").replace(' loading="lazy"', ''))}<div><h1>{e(c["name"])}</h1><p class="plinks">{links}</p></div></div>
     {f'<p class="sub pbio">{e(short_desc(c))}</p>' if short_desc(c) else ''}
-    <a class="pmedals" href="#badges" aria-label="Their badges">{A.medal_strip(st, 6, 30)}<span class="pml">{sum(1 for b in A.badges(st) if b[2])} of {len(A.TRACKS)} badges &rarr;</span></a>
+    {f'<a class="pmedals" href="{href(w)}#badges" aria-label="Their badges">{A.medal_strip(st, 6, 40)}<span class="pml">{n_badges} of {len(A.TRACKS)} badges &rarr;</span></a>' if n_badges else ''}
     <div class="pshare"><a class="btn alt" href="writeups.html#by={w}">Their write-ups, filtered</a><button type="button" class="btn alt" data-copy="{url}">Copy link</button><a class="btn alt" href="{e(share)}" rel="noopener">Share on X</a></div>
   </div>
-  <aside class="prank">{rank}<div class="pstats">{stats}</div><p class="rk-l"><a href="contributors.html#who">The full table &rarr;</a></p></aside>
+  <aside class="prank">{rank}<p class="rk-l"><a href="contributors.html#who">The full table &rarr;</a></p></aside>
   </div>
+  <ul class="ribbon">{ribbon}</ul>
 </section>
 
 <main>
-<div class="an">
-<h2 id="badges">Badges</h2>
-<p>Eleven badges in five tiers each, Bronze, Silver, Gold, Diamond and Master, earned from the credits below; the bar under each shows the way to the next tier. Honours are one-off distinctions. <a href="contributors.html#badges">Who holds what &rarr;</a></p>
-{A.cabinet_html(st, hon)}
-{f'<h2 id="points">Points</h2><p>{P.EXPLAIN} <a href="contributors.html#points">The scoring in full &rarr;</a></p>' + P.breakdown_html(pr, lambda f: plain_link(f, pages_by_folder, profiles)) + P.curve_svg(pr, lambda f: plain_title(pages_by_folder[f]) if f in pages_by_folder else ((profiles.get(f) or {}).get('title') or f)) + f'<h2 id="activity">Activity</h2><p>Every day with a direct contribution (a solution, a new cipher, a check, a key correction, a transcription, an identification, historical research or a pointer), dated by the credit or by the day its write-up went up. Hover a square for the day.</p>' + A.heatmap(ds, ctx['today'], big=True) if ds else ''}
-<h2 id="mix">What they add</h2>
-<p>Their targets counted once per kind of credit.</p>
-{A.mix_bar(A.mix_counts(ent), 'mixbar big')}
-{(f'<h2 id="coverage">Across the centuries</h2><p>Every dated cipher they are credited on, by year, coloured by how its text was obtained; click a dot for the write-up.</p>' + tl) if (tl := A.timeline(ent['targets'], pages_by_folder)) else ''}
-{(f'<h3 class="listhead">Languages</h3>' + A.hbars([(l, n) for l, n in st['langs'].most_common(8)], 'targets')) if len(st['langs']) > 1 else ''}
-{model_html}
-</div>
-<h2 id="work">{"The project&rsquo;s targets" if lead else "What they are credited on"}</h2>
-<p>Every target {"the project took on or that credits them" if lead else "their name is on"}, grouped by how its text was obtained (<a href="glossary.html">the methods</a>), oldest cipher first. The grey line under each says what the credit is for.</p>
-{worklist(ent, pages_by_folder, profiles, lead)}
-
-{f'<details class="plog"><summary>Full credit record</summary><p>{e(c["note"])}</p></details>' if (c.get('note') or '').strip() not in ('', short_desc(c)) else ''}
-{'' if lead else '<h2 id="credits">Credits in detail</h2><p>What each credit is for, with its source. An earlier solution that was never published is marked as unpublished and is credited only with the solver&rsquo;s agreement.</p><ul class="credlist">' + ''.join(CP.credit_items(ent, pages_by_folder, profiles)) + '</ul>'}
-<h2 id="correct">Is this you?</h2>
-<p>Credits come from each target&rsquo;s profile. If one is missing or wrong, or you want your name, link or picture shown differently, <a href="{e(issue)}" rel="noopener">open an issue</a> or write through <a href="contribute.html#email">the contact address</a>. Your picture is your GitHub avatar, shown only when your GitHub login is on record.</p>
+{toc}
+{sections}
 </main>
 '''
     title = f'{c["name"]} — contributor'
@@ -463,6 +554,7 @@ def one_page(w, c, ent, ctx, shell):
 <meta name="description" content="{e(desc)}">
 <script type="application/ld+json">{crumbs}</script>
 {shell["head"]}
+<link rel="stylesheet" href="pg-person.css?v={PERSON_CSS}">
 </head>
 <body id="top" class="pg-person">
 {shell["nav"]}

@@ -1,0 +1,44 @@
+# Blind Transcription of gondi1594 (ff. 9r and 10r)
+# Source: BnF Francais 4700, ark:/12148/btv1b90582908, IIIF v3 f19 (f. 9r) and f21 (f. 10r)
+# Method: Transcribed strictly from raw IIIF scan crops BEFORE reading any target files in targets/gondi1594/.
+# Notation: Space-separated visual glyph tokens; `?` marks visually doubtful/ambiguous readings.
+# Punctuation copied inline where visible (`.` `,`). Clear-text segments outside cipher runs noted in brackets.
+#
+# Visual glyph descriptors (assigned blindly from ink shapes):
+#   0-9      digit-like shapes (`1`=short stroke, `2`, `3`, `4`, `5`, `6`=curved-top 6, `7`, `8`=figure-8, `9`)
+#   a, c, e, n, o, t, u, v, y, z   letter-like shapes (`o`=plain oval, `t`=crossed t)
+#   Odot     circle with dot inside
+#   b        bowl with straight/right-leaning tall stem
+#   d        italic d-like bowl with ascender curving right
+#   delta    narrow loop/bowl with short rising curved stem (Greek delta-like)
+#   theta    oval with slash/bar through it
+#   lambda   lambda-like two-legged arch with curved feet
+#   Lambda   sharp uppercase inverted-V
+#   T        capital T; T+=crossed/dagger T
+#   =        horizontal double-bar joined by short vertical (rotated I / serif-I)
+#   +        plus sign
+#   p+       p-like stem with crossbar across loop/stem
+#   phi      oval/circle slashed vertically through center
+#   q, q+    q-like loop with tail (`q+` has horizontal crossbar on tail)
+#   7x       7-like shape with slash/cross-stroke through stem
+#   5+       5-like hook with horizontal bar across top
+#   wbar     flat-topped 3-legged pi/w shape
+#   M        double-arch/zig-zag M or mu-like shape
+#   epsilon  Greek epsilon / reversed-3 shape
+#   longs    tall integral/long-s stroke
+#   rev_c    reversed-c (open-left small crescent)
+#   Abar     capital A with horizontal bar across top
+#   /        tall slanted stroke / slash
+
+# --- f. 9r (f19, bottom 5 cipher lines) ---
+f9r_L1: 2 v 8 Lambda a o b u 1 wbar delta , b theta d o rev_c epsilon 3 a b = o . n n?
+f9r_L2: 7 T theta delta = 2? 7 p+ lambda 5 theta b 4 9 7 T y? o lambda d delta T o + a d p+~? 7 o v? y? d a d a b 3 lambda delta / 2 v o a o t? o . [clear: a V. E.]
+f9r_L3: d p+ theta delta 2 3 p+ lambda 3 = 2 o theta V o T y 3 T 2 wbar o / 7 9 7 t o 3x? 3 lambda theta 7 5 2 delta Lambda
+f9r_L4: a d = d 7 T lambda d rev_c o a d = delta c e d a T rev_c delta lambda delta a longs? a z T o e? e 7 9 = 2 3 theta d 7 lambda a 3 u p+ lambda o . 3 T
+f9r_L5: 3 3 M = delta a longs 3 lambda o , 2 v o = d theta delta 9 7 2 1 delta 7 epsilon o T y delta a 7 T a Lambda T theta 7 Lambda 6 = 3 theta z? a delta 3 lambda delta a o theta
+
+# --- f. 10r (f21 right page, top 4 cipher lines) ---
+f10r_L1: Odot 3 p+ lambda phi 7 theta d T 7 lambda o p+ 3 d delta 7 d delta 3 lambda phi 5 delta 7 / 9 7 t o p+? a 7 phi a q+ 2 7x a phi 5 o 5+ 7 y o T
+f10r_L2: 3y? y 3 theta q+ lambda p+ 7 T phi 2 v o delta theta + lambda 3 7x 7 = 3 theta q+ 7 Abar delta theta 2 v o lambda 3 lambda 5 o a o 6 q 8 7 2 1
+f10r_L3: q t o 7 T phi rev_c 7 5 d 7 y? = 7 theta a 3 = q+ phi q+ 3 theta o T+ o b o 7x 7 5 3 theta q+ d mu? 7 q+ 7 lambda d delta 1 wbar 8
+f10r_L4: delta lambda d T 7 y delta 7x 7 theta 2 q+ 7x 7 theta d T 7x lambda o p+ 3 d delta 7 d e 3 lambda 8 ,

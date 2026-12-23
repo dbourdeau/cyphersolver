@@ -57,7 +57,7 @@ Balìa missive registers.
 ## Published decipherments identified on 19 November 2026
 
 Denis Fachard (ed.), *Legazioni, commissarie, scritti di governo*, VI (2011), prints both passages.
-- [V/134, document 270, p. 493](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4389)
+- [V/134, document 270, p. 493](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4386) (the letter starts at np-4386; the cipher passage starts at np-4389)
 - [V/125, document 276, pp. 505–507](https://www.portalemachiavelli.it/testi/6-legazioni-commissarie-scritti-di-governo-1507-1510/#np-4533)
 
 The 17 November decode was made before the edition was identified. A later comparison reported in PR #753 found 59% of letters in agreeing runs of at least three, against at most 7% in shuffled decodes. The printed text gives che where the provisional decode had come, and 300 where it proposed an unspecified number of thousands.
@@ -126,7 +126,11 @@ V/125 (EXP20, 909 × 1266 px BNCF Teca image):
 - **V/125 13 `{d/cc}` triangular forks (`tri`):** shape ambiguity between `D` (`d`) and `d_cc` (`cc`) is unresolved at 909 px; kept explicit in raw decode.
 - **V/125 `3name` (`Ciamonte`, L6):** marks before numeral `3` are obscured at 909 px.
 - **V/125 post-review status:** text-informed collation (not blind) reaches 268/284 unmarked words (94.37%), slightly below the 95% read bar; `outcome.class` remains `"not read"` pending maintainer review and grading.
-- **V/134:** untouched in this PR (open PR #2614).
+- **V/134:** the plaintext is in print (Fachard VI, doc. 270), so this is an existing decipherment. Brice Dudout aligned the frozen
+  VI/82 decode with it after the event (PR #2614, 18 Dec 2026): 416 of 689 letters (60.4%) in agreeing runs of three or
+  more, against a median of 7.3% and a maximum of 12.3% in 100 shuffled controls; 62 of 149 words (41.6%) agree in full. The
+  print gives sign `pe` = vi, `r0` = gi or ua, `bb` = ta as often as su, and `r` also = g. In clear on the sheet: che, xv, 300.
+  These figures are from the thread and were not rerun; `key/KEY.tsv` is not changed.
 
 ## Escalation
 

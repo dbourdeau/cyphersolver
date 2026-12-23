@@ -1,0 +1,426 @@
+[
+ {
+  "title": "Papers in an undeciphered Spanish cipher on the Dutch ambassadors, Clarendon State Papers, about 1661-64",
+  "year": 1664,
+  "date": "undated; calendared under April 1664, with 1661 as an alternative",
+  "correspondents": "unknown; perhaps ciphered translations of intercepted letters",
+  "place": "unknown",
+  "language": "Spanish",
+  "region": "England",
+  "period": "1651-1700",
+  "shelfmark": "Bodleian Library, MS Clarendon 74, ff. 348f-k",
+  "folio_note": "Two papers, 8½ pages.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "The calendar calls them papers chiefly in cipher, in 'an undeciphered Spanish cipher'.",
+  "why": "They concern what the Dutch ambassadors at a foreign court and in France wrote to the States General, in the years before the second Anglo-Dutch war.",
+  "score_note": "Eight pages with clear Spanish openings are a good length for work from the ciphertext alone.",
+  "verify": "Get images of ff. 348f-k. Compare the keys to two ciphers in Spanish in MS Clarendon 81, ff. 161-3 (calendar p. 383, '[1664?]', endorsed 'Sir Aug. Collonell'); the editor thought neither was the same cipher.",
+  "source": "Calendar of the Clarendon State Papers V, ed. Routledge (1970), p. 389 and note",
+  "links": [
+   {
+    "label": "Calendar vol. V, p. 389",
+    "href": "https://archive.org/details/calendarofclaren05bodl/page/389/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page of the calendar opened as a scan, 22 Dec 2026; the manuscript was not seen",
+    "extent": "Two papers, 8½ pages, chiefly in cipher",
+    "cipher": "Calendar: 'Papers chiefly in cipher', beginning 'Los Embaxadores desta republica que assisten en essa Corte ...' and 'Los Embaxadores que son en corte de Francia ...'. Note: 'These papers are in an undeciphered Spanish cipher, but not apparently identical with either of those of which keys are noted above, p. 383. They may be ciphered translations of intercepted letters.'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Clarendon, Hyde and Spanish items of 1660-65: no record. The live site was not queried. Hyde appears once, in a letter of 1659 to Mr Milles (R4886).",
+    "tomokiyo": "Second reader: the few stored Cryptiana pages searched for Clarendon: nothing. A web search limited to cryptiana.web.fc2.com returned no pages at all, so the site is in effect not checked.",
+    "lasry": "Second reader: one web search for a decipherment by Lasry found none; his full publication list was not checked.",
+    "edition": "The calendar of 1970 is the source and calls the cipher undeciphered; no edition found.",
+    "literature": "Three web searches found only catalogue descriptions of the Clarendon manuscripts."
+   },
+   "key_check": "Two Spanish keys lie in MS Clarendon 81, ff. 161-3; the editor judged them apparently different. The project's Hyde key (targets/hyde, Hyde and Barwick, 1659-60) is an English number code and not a likely match. Nothing tested, as no ciphertext is online.",
+   "duplicates": "known.py: none. The other Clarendon entries (905-909, 964-977, 995, 1019-1025) are other letters.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Clarendon 74, 348f, Embaxadores desta",
+     "result": "no hit on these papers"
+    },
+    {
+     "query": "Web: Bodleian MS Clarendon 74 Spanish cipher Embaxadores desta republica",
+     "result": "catalogue pages only"
+    },
+    {
+     "query": "Web: Clarendon State Papers undeciphered Spanish cipher Dutch ambassadors",
+     "result": "catalogue pages only"
+    },
+    {
+     "query": "Second reader, web: Lasry deciphered Clarendon State Papers Bodleian undeciphered Spanish cipher 1661 1664 Dutch ambassadors",
+     "result": "nothing on these papers"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Samuel Morland (?) to Edward Hyde, London, 30 March 1660: long letter in the Greek-letter cipher",
+  "year": 1660,
+  "date": "30 March 1660",
+  "correspondents": "[Samuel Morland?] → [Edward Hyde]",
+  "place": "London",
+  "language": "English",
+  "region": "England",
+  "period": "1651-1700",
+  "shelfmark": "Bodleian Library, MS Clarendon 71, ff. 88-89",
+  "folio_note": "4 pages. A short letter of the same day, ff. 84-85, is in the same cipher and has a decipherment by H. Hyde at the foot. Ff. 86-87 are pencil notes on the cipher in a later hand; whether they include a reading of this letter is not known.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 5,
+  "difficulty": 2,
+  "status": "The calendar of 1932 marks it undeciphered. Hyde probably read it at the time: on 6/16 April 1660 he acknowledged 'two letters of the 30th' (MS Clarendon 71, f. 149). No decipherment is calendared.",
+  "why": "Morland, secretary to the Committee for Examinations, was secretly informing Hyde in the last weeks before the Restoration.",
+  "score_note": "Other letters in this cipher have decipherments, so the key can be rebuilt from them.",
+  "verify": "Get images of ff. 84-85 and 88-89, build the key from the first and read the second. Read the later notes on ff. 86-87 first: someone has worked on this cipher and may have read the letter. Look too for a clear copy by H. Hyde under a neighbouring date.",
+  "source": "Calendar of the Clarendon State Papers IV, ed. Routledge (1932), p. 625",
+  "links": [
+   {
+    "label": "Calendar vol. IV, p. 625",
+    "href": "https://archive.org/details/calendarofclaren04bodluoft/page/625/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Page of the calendar opened as a scan, 22 Dec 2026; the manuscript was not seen",
+    "extent": "4 pages, in cipher by the calendar",
+    "cipher": "Calendar: 'March 30, London. [Morland to Hyde?]—4 pp. (88-9.) In the same cipher; undeciphered. Probably the long letter mentioned in the foregoing.' Note to the foregoing letter: 'Ff. 86-7 are pencil notes on the cipher in a later hand.'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Morland, Clarendon and Hyde: no record. The live site was not queried. The one Hyde record (R4886, 1659) is another letter.",
+    "tomokiyo": "Second reader: the few stored Cryptiana pages searched for Morland and Clarendon: nothing. A web search limited to cryptiana.web.fc2.com returned no pages at all, so the site is in effect not checked.",
+    "lasry": "Not checked.",
+    "edition": "The calendar's index lists every Morland letter to Hyde; the second reader went through its entries for March and April 1660 and found no copy or decipherment of this one. The pencil notes on ff. 86-87 were not seen.",
+    "literature": "Three web searches found nothing on the letter."
+   },
+   "key_check": "No key is printed or held here. It can be rebuilt from ff. 84-85, from MS Clarendon 67, ff. 37-38 (25 Nov. 1659, the next paper being its decipherment), and from a letter of late October 1659 in vol. 66, ff. 87-88, with a fair copy at f. 86. None is online, so it was not tested. The cipher was used only by Morland (calendar p. 505 n.).",
+   "duplicates": "known.py: no Morland letter to Hyde in the catalogue or leads. Two undated letters in the same cipher (vol. 67, ff. 322-4) are called undeciphered too, but the editor takes them for originals of letters calendared from H. Hyde's copies.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Clarendon 71, Morland, Hendon",
+     "result": "nothing on this letter"
+    },
+    {
+     "query": "Web: Samuel Morland to Edward Hyde 30 March 1660 Greek character cipher",
+     "result": "catalogue pages and general notices of Morland's ciphers"
+    },
+    {
+     "query": "Second reader, web: Samuel Morland Greek letter cipher letters to Hyde 1660 Clarendon MS 71 deciphered long letter 30 March 1660",
+     "result": "catalogue pages and notices of Morland; nothing on the letter"
+    },
+    {
+     "query": "Second reader, web: \"Morland\" \"Hyde\" March 1660 letter Greek cipher Clarendon MS 71 Restoration Thurloe secretary deciphered",
+     "result": "nothing on the letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Angelo Maria Durini, nuncio in Poland, to his uncle Cardinal Carlo Durini, Warsaw, 21 October 1767: five and a half lines of cipher",
+  "year": 1767,
+  "date": "21 October 1767",
+  "correspondents": "Angelo Maria Durini, archbishop of Ancyra, nuncio → Cardinal Carlo Durini",
+  "place": "Warsaw",
+  "language": "Italian",
+  "region": "Poland-Lithuania",
+  "period": "1701-1800",
+  "shelfmark": "Durini family archive, Nunziatura di Polonia, three manuscript volumes (copies), in 1904 at Gorla Minore; originals of the letters to the cardinal in 1904 at Palazzo Durini, Milan",
+  "folio_note": "The cipher stands at the end of the report on the Diet, after 'Da tutto questo scorgerà V. E. che'. The volumes are now in the Archivio storico della Diocesi di Como (Wrana); the folio of this letter was not found.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Printed in 1904 with a note in place of the cipher. The editor does not say whether he had a key or tried to read it.",
+  "why": "Written a week after Russian troops carried off the bishops of Cracow and Kiev; the nuncio puts what he concludes from the Diet into cipher.",
+  "score_note": "Short, but there is a strong crib: the nuncio's dispatch of the same day to Cardinal Torrigiani repeats the report almost word for word, and is printed deciphered with the judgment that follows it.",
+  "verify": "Find the letter in vol. I of the Nunziatura di Polonia at Como and see whether the copy gives the passage in clear; look there for the cipher sent to the cardinal shortly before 17 October 1767. Use Acta Nuntiaturae Polonae LII/1, no. 154, pp. 209-211, as a crib.",
+  "source": "G. B. Marchesi, Un mecenate del Settecento, Archivio storico lombardo XXXI (1904), fasc. 3, pp. 131-132; for the archive p. 108; M. Wrana, Angelo Maria Durini, nunzio apostolico in Polonia (conference paper), nn. 4 and 14",
+  "links": [
+   {
+    "label": "Archivio storico lombardo 1904, p. 132",
+    "href": "https://archive.org/details/archiviostorico21lombgoog/page/132/mode/1up"
+   },
+   {
+    "label": "Acta Nuntiaturae Polonae LII/1 (2016), no. 154",
+    "href": "https://pau.krakow.pl/ANP/ANP_LII_1_2016.pdf"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Printed pages 131 and 132 opened as scans, 22 Dec 2026; the original was not seen",
+    "extent": "Five and a half lines",
+    "cipher": "Edition p. 132: 'Da tutto questo scorgerà V. E. che.... [seguono cinque righe e mezza di cifre]'. Letter of 17 October, p. 131: 'Quando avrò riscontro che V. E. abbia ricevuto la cifra da me trasmessagli, le scriverò più liberam.e'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Durini and Warsaw: no record. The live site was not queried. Warsaw items there are Dutch, of the 1790s.",
+    "tomokiyo": "Second reader: the few stored Cryptiana pages searched for Durini: nothing. A web search limited to cryptiana.web.fc2.com returned no pages at all, so the site is in effect not checked.",
+    "lasry": "Second reader: one web search for a decipherment by Lasry found none; his full publication list was not checked.",
+    "edition": "Acta Nuntiaturae Polonae LII/1 (Kęder, 2016) was searched in full text: it prints the nuncio's correspondence with the Secretariat of State, not this letter. Its no. 154 is the parallel dispatch to Torrigiani of 21 October 1767 (Vatican, Segr. Stato, Polonia 280, ff. 278r-281v, 'Decifrato li 12. Novembre'). Wrana's book (2013) and Geddo's (2010) were not seen.",
+    "literature": "Wrana's paper cites the Como volumes, among them a letter to the cardinal of 16 December 1767, and says nothing of the cipher. Three web searches found nothing on it."
+   },
+   "key_check": "By the letter of 17 October 1767 the nuncio had already sent the cardinal the cipher; it may be in the family papers. Not seen. The cipher used with Rome is another matter: whether the two are the same is not known.",
+   "duplicates": "known.py on Durini: no hit.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Durini",
+     "result": "no hit"
+    },
+    {
+     "query": "Web: Angelo Maria Durini nunzio Polonia lettere allo zio cardinale 1767 cifra",
+     "result": "studies of the nunciature, nothing on the cipher"
+    },
+    {
+     "query": "Second reader, web: Archivio Durini lettere Angelo Maria Durini nunzio Varsavia 1767 cardinale Carlo Durini cifra nunziatura di Polonia Acta Nuntiaturae Polonae edizione",
+     "result": "the edition and the Como archive; nothing on the cipher"
+    },
+    {
+     "query": "Second reader, web: Acta Nuntiaturae Polonae LII Durini 1767 Carolo Durini cardinali patruo epistola 21 X 1767 cifra Archivio Durini Como",
+     "result": "the same"
+    },
+    {
+     "query": "Full text of ANP LII/1: cifr*, 21 X 1767, sgoda, Marchesi",
+     "result": "no. 154 gives the same report, deciphered; no letter to the uncle"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Benjamin Aubery du Maurier to Marbault, The Hague, 17 November 1613: second half in cipher",
+  "year": 1613,
+  "date": "17 November 1613",
+  "correspondents": "Benjamin Aubery du Maurier, French ambassador at The Hague → Marbault",
+  "place": "The Hague → Paris (likely)",
+  "language": "French",
+  "region": "France",
+  "period": "1611-1650",
+  "shelfmark": "Archives of the estate of Les Trocheries, Saint-Jean-de-la-Motte (Sarthe), papers of Aubery du Maurier (as reported in 1894; present location not checked)",
+  "folio_note": "'Quelques pages chiffrées'. Robert Triger found the letter and sent a copy to the Comité des travaux historiques, which voted to deposit the copy in its archives (Bulletin 1894, p. 449).",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "In 1894 Triger had no key and asked the Ministry for one; the reviewer thought the Foreign Ministry's cryptographers could read it easily but would not ask them. No later reading was found.",
+  "why": "The letter, as far as it is clear, tells of the quarrel over the Dutch ambassador Aerssen ('Clerssem' in the report); the rest was kept in cipher.",
+  "score_note": "Some pages of cipher, and two later ciphers of the same writer are partly known.",
+  "verify": "Find the letter, or Triger's copy in the archives of the Comité, and try Du Maurier's ciphers of 1615, 1616 and 1623. Look in the BnF volumes of despatches from Holland for others of 1613 with decipherments.",
+  "source": "Bulletin historique et philologique du Comité des travaux historiques, 1894, pp. 449 and 451, report by A. de Boislisle on a communication of R. Triger",
+  "links": [
+   {
+    "label": "Bulletin historique et philologique 1894, text",
+    "href": "https://archive.org/details/BulletinHistoriqueEtPhilologique12-1894?q=Marbault"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "OCR text of the report, 22 Dec 2026; neither the letter nor the copy was seen",
+    "extent": "About half the letter, 'quelques pages'",
+    "cipher": "Report: 'Malheureusement, la seconde moitié du document est en chiffre, et non seulement M. Triger n'en possède pas la clef, mais il s'adresse au Ministère pour qu'il la lui procure.'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Maurier, Aubery and Marbault: no record. The live site was not queried.",
+    "tomokiyo": "The stored Cryptiana page on Louis XIII gives a number key of 1616 for Du Maurier (BnF Clairambault 369) and nothing on 1613 or Marbault. The live site was not checked.",
+    "lasry": "Second reader: one web search for a decipherment by Lasry found none; his full publication list was not checked.",
+    "edition": "None found. Ouvré's study of 1853 and the 2010 edition of the ambassador's memoirs were not opened.",
+    "literature": "Two web searches found the memoirs and the Grotius correspondence, nothing on this letter."
+   },
+   "key_check": "targets/dumaurier1615 has part of a sign key for September-October 1615 and a table of 1623 that failed on a letter of November 1615; Cryptiana has the key of 1616. None tested, as no ciphertext is online.",
+   "duplicates": "known.py on Marbault, Triger, Trocheries: no hit. Leads 7046 (BnF fr. 15956, letters of 1614-15) and 7047 (fr. 15954, 1623) are other letters, with decipherments. The BnF despatches of 1613 were not paged for a second copy.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on du Maurier, Aubery, Marbault, Triger, Trocheries",
+     "result": "only the letters of 1615 and 1623"
+    },
+    {
+     "query": "Web: Triger lettre Aubery du Maurier à Marbault 17 novembre 1613 chiffre",
+     "result": "nothing on the letter"
+    },
+    {
+     "query": "archive.org full text: Marbault, Aubery du Maurier, chiffre, Triger",
+     "result": "four hits; only the 1894 report concerns it"
+    },
+    {
+     "query": "Second reader, web: Aubery du Maurier Marbault 1613 lettre chiffrée Trocheries Triger déchiffrée papiers",
+     "result": "nothing on the letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Joachim Friedrich von Blumenthal to Elector Frederick William, Vienna, 27 July 1651: the rest of the letter in cipher, no key found",
+  "year": 1651,
+  "date": "undated; 27 July 1651 by the editor, received 3/13 August",
+  "correspondents": "Joachim Friedrich von Blumenthal, Brandenburg envoy at Vienna → Elector Frederick William",
+  "place": "Vienna",
+  "language": "German",
+  "region": "Germany",
+  "period": "1651-1700",
+  "shelfmark": "Berlin, GStA PK, letters of Blumenthal from Vienna, July 1651 (the edition gives no file number)",
+  "folio_note": "The cipher follows the last clear sentence printed on p. 73. A second letter of the same day comes next in the edition and is a different letter.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "The editor of 1872 had the letter and no key for this part.",
+  "why": "Written when the Emperor was about to issue mandates against the Elector over his attack on Jülich-Berg.",
+  "score_note": "A large piece of cipher. Cipher passages in his letters of 26 June, 5 July and 27 July 1651 (the second of that day) are printed deciphered, so a key may be recoverable if he used the same one.",
+  "verify": "Find the file in the GStA database, photograph this letter and those of 26 June, 5 July and 27 July 1651 with deciphered passages, and compare the signs.",
+  "source": "Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg VI, ed. Erdmannsdörffer (Berlin 1872), pp. 72-73",
+  "links": [
+   {
+    "label": "Urkunden und Actenstücke VI, p. 73",
+    "href": "https://archive.org/details/urkundenundacten06berluoft/page/73/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Printed page opened as a scan, 22 Dec 2026; the original was not seen",
+    "extent": "'Ein grosses Stück'; not counted",
+    "cipher": "Editor: 'Der Rest des Briefs ein grosses Stück in Chiffern, wozu aber der Schlüssel sich nicht findet.'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Blumenthal, Brandenburg and Friedrich Wilhelm: no record. The live site was not queried.",
+    "tomokiyo": "Second reader: the few stored Cryptiana pages searched for Blumenthal: nothing. A web search limited to cryptiana.web.fc2.com returned no pages at all, so the site is in effect not checked.",
+    "lasry": "Second reader: one web search for a decipherment by Lasry found none; his full publication list was not checked.",
+    "edition": "The edition of 1872 is the source. Its text before and after the letter (pp. 67-74) was read: no resolution of this passage. No later printing was looked for.",
+    "literature": "Two web searches found nothing on the letter."
+   },
+   "key_check": "The editor found none for this passage. His letter of 5 July 1651, wholly in cipher, and passages of 26 June and 27 July are printed deciphered; whether the cipher is the same is not known. The project's keys for the Elector (targets/friedrichwilhelm1655, with Waldeck, 1655: single letters as numbers) and for the Magdeburg envoys (1646-47) belong to other correspondences; not tested, as no ciphertext is online.",
+   "duplicates": "Not in the catalogue or leads. The sweep of 11 Nov 2026 counted volume VI among 'single unresolved groups' and made no entry.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Blumenthal, Blumenthal 1651",
+     "result": "only a Blumenthal of 1786"
+    },
+    {
+     "query": "Web: Blumenthal Wien Juli 1651 Kurfürst Friedrich Wilhelm chiffriert Schlüssel",
+     "result": "biographies, nothing on the letter"
+    },
+    {
+     "query": "Second reader, web: Brandenburg cipher 1651 1652 Kurfürst Friedrich Wilhelm Chiffre Schlüssel Blumenthal Schlezer Geheimschrift entziffert cryptiana Lasry",
+     "result": "nothing on the letter"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Adolf Friedrich Schlezer to Elector Frederick William, Stockholm, 10 April 1652: letter almost all in cipher",
+  "year": 1652,
+  "date": "10 April 1652 (old style by the editor's marginal dates for the neighbouring letters; 20 April new style)",
+  "correspondents": "Adolf Friedrich Schlezer, Brandenburg resident at Stockholm → Elector Frederick William",
+  "place": "Stockholm",
+  "language": "German",
+  "region": "Germany",
+  "period": "1651-1700",
+  "shelfmark": "Berlin, GStA PK, reports of Schlezer from Sweden, 1651-1653 (the edition gives no file number)",
+  "folio_note": "Answer to the Elector's order from Cleve of 27 March 1652, printed from cipher on the same page.",
+  "cls": "B",
+  "importance": 3,
+  "solvability": 4,
+  "difficulty": 2,
+  "status": "Not printed: the editor only notes that the decipherment is missing.",
+  "why": "The Elector had asked him to watch Canasilles, whom the King of Poland had sent to Queen Christina.",
+  "score_note": "A nearly whole letter. His report of 8 March 1651 and passages of others, one of 3 April 1652 among them, are printed deciphered, so a key may be recoverable.",
+  "verify": "Find the file in the GStA database, photograph this letter and those of 8 March 1651 and 3 April 1652, and build the key from the deciphered ones.",
+  "source": "Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg VI, ed. Erdmannsdörffer (Berlin 1872), p. 658 n. 2",
+  "links": [
+   {
+    "label": "Urkunden und Actenstücke VI, p. 658",
+    "href": "https://archive.org/details/urkundenundacten06berluoft/page/658/mode/1up"
+   }
+  ],
+  "access": "archive",
+  "seen": "catalogue",
+  "needs_archive_scan": "yes",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane print2",
+   "verdict": "open",
+   "seen": {
+    "kind": "not online",
+    "where": "Printed page opened as a scan, 22 Dec 2026; the original was not seen",
+    "extent": "A letter, almost all in cipher; length not stated",
+    "cipher": "Editor: 'Die Antwort Schlezer's hierauf ist dat. Stockholm 10. April — fast ganz chiffrirt, aber die Auflösung fehlt.'"
+   },
+   "prior_art": {
+    "decode": "Second reader, 22 Dec 2026: stored DECODE dumps (list.json, 10,106 records, and views*.jsonl) searched for Schlezer, Brandenburg and Friedrich Wilhelm: no record. The live site was not queried.",
+    "tomokiyo": "Second reader: the few stored Cryptiana pages searched for Schlezer: nothing. A web search limited to cryptiana.web.fc2.com returned no pages at all, so the site is in effect not checked.",
+    "lasry": "Second reader: one web search for a decipherment by Lasry found none; his full publication list was not checked.",
+    "edition": "The edition of 1872 is the source; it does not print the letter, there or in the following pages.",
+    "literature": "Three web searches found the edition itself and nothing on the letter."
+   },
+   "key_check": "No key known. The Elector's order of 27 March and parts of Schlezer's reports are printed from cipher, so decipherments of those existed. The project's keys for the Elector (targets/friedrichwilhelm1655, with Waldeck, 1655: single letters as numbers) and for the Magdeburg envoys (1646-47) belong to other correspondences; not tested, as no ciphertext is online.",
+   "duplicates": "known.py on Schlezer and Schletzer: no hit. Same volume as the Blumenthal letter, but another writer, post and file.",
+   "searches": [
+    {
+     "query": "known.py (catalogue, leads, notes, DECODE dumps) on Schlezer, Schletzer",
+     "result": "no hit"
+    },
+    {
+     "query": "Web: Schlezer Stockholm April 1652 Kurfürst Friedrich Wilhelm chiffriert Canasilles",
+     "result": "the edition; nothing on a decipherment"
+    },
+    {
+     "query": "Second reader, web: Brandenburg cipher 1651 1652 Kurfürst Friedrich Wilhelm Chiffre Schlüssel Blumenthal Schlezer Geheimschrift entziffert cryptiana Lasry",
+     "result": "nothing on the letter"
+    },
+    {
+     "query": "Second reader, web: Schlezer Stockholm 1652 Chiffre Kurfürst Brandenburg Resident Adolf Friedrich Schlezer Berichte Geheimes Staatsarchiv entziffert",
+     "result": "the edition; nothing on a decipherment"
+    }
+   ]
+  }
+ }
+]

@@ -97,6 +97,13 @@ then read on the TIFF (images 31, 79, 143-148, 176; crops in `idn4/`). Death dat
 
 ## Item 3. f. 106v right-margin note, later hand (image 217)
 
+**Corrected 22 Dec 2026 (one reader, awaiting an Arabist's check).** The note has three lines, not four, and reads
+«حينما أقرأني العلامة الشيخ عبد الغني / السعيدي فن الفرائض سنة [٣]١٧ ثم / اطلع على بعض نظمي فوهبني هذا الكتاب»:
+"When the learned Shaykh 'Abd al-Ghani al-Sa'idi taught me the science of inheritance shares,
+in the year [1]317[?], he then saw some of my verse, and so he gave me this book."
+It is an owner's gift note. The digits 17 are clear, the one before them is blotted; 1317 AH (1899/1900) is chosen from the
+shaykh's dates. See `provenance_2026-12-22.md`. The reading below, down to "Bearing", is superseded and kept as a record.
+
 Method: master TIFF, crop (1500,430)-(2100,1000), autocontrast, 4x, rotated 31 degrees counter-clockwise so the lines level
 (`crops/idn4/n_r31.png`, `n_r31_full.png`, `n_L12.png`, `n_L34.png`, `n_num.png`). A four-line note in small black ink in a
 Persianate cursive hand, written aslant in the right margin beside ll.1-4 of the page; clearly not the main hand. Read right to
@@ -167,7 +174,8 @@ could sit in a rhetoric or cipher manual; it could also be a mnemonic of Ibn al-
   101v («ابن المرحوم زين الدين الصفدي», after Safar 749), 62r (after Safar 760) and the Hama qadi (760+), no later-dated claim
   stands before an earlier one; 70r and 86r are retrospective. The compiler plans cross-references («التي وعدت بذكرها», «المقدم ذكره»),
   so folio order is the order of composition, not necessarily of events.
-- Item 3 (neutral): the 106v note is a later reader's note by a Shaykh Muhammad (al-Hanafi?) with a year ending 17; it names no author.
+- Item 3 (neutral): the 106v note is a later owner's gift note naming Shaykh 'Abd al-Ghani al-Sa'idi, year [1]317[?] AH (corrected
+  22 Dec 2026, awaiting an Arabist's check); it names no author.
 - Item 4 (neutral, flag): the 65v verses are the من/بمن dialogue verse, not the Sakkaki pair, and not found in Sakkaki.
 
 Net: nothing found moves the estimate of about 91%. The round adds one consistency (Ibn al-Wardi's death formula fits Safadi's
@@ -181,6 +189,6 @@ Aleppo years 749-750) and removes none.
 3. Whether the qadi Amin al-Din of 31r/37v was a judge elsewhere before Hama (Durar no. 2541 for any earlier post): tests «qadi» at
    37v against «qadi of Hama today» at 71r.
 4. The vertical marginal word at the right of 37v l.8-10 (read «البريد», low): not examined above 2x.
-5. The 106v note: raking-light or multispectral image; specialist reading of lines 1-2 and the hundreds digit.
+5. The 106v note: an Arabist's check of the 22 Dec 2026 reading, and of the blotted first digit of the year.
 6. Quire 3 (ff. 13-20): whether its vizierate items (12v-13r) belong with 45v-46r.
 7. Ibn al-Wardi's death date (749) is general knowledge here; confirm from Durar/Safadi before a page cites it.

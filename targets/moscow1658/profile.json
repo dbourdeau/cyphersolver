@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "target": "moscow1658",
+ "title": "Danish despatch from Moscow, 26 February 1658 (Rigsarkivet, TKUA, unit 260610, images 131-132): the two letter alphabets named in the margin; text deciphered at the time, key only",
+ "documents": [
+  {
+   "id": "260610-131",
+   "read": "not read",
+   "shelfmark": "Rigsarkivet, Copenhagen, TKUA Almindelig del 3 nr. 112, \"Chiffer\" 1670-1709 (unit 260610), images 131-132 (ids 48691606-48691607)",
+   "date": "1658-02-26",
+   "year": 1658,
+   "country": "Denmark",
+   "route": "Danish envoy in Moscow (not named) -> Copenhagen",
+   "places": {
+    "from": "Moscow",
+    "to": "Copenhagen"
+   },
+   "language": "Danish",
+   "pages": 2,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Glosses of the time over most code numbers and some lowercase words.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 301,
+    "distinct": 23,
+    "unit": "letters",
+    "measured": true,
+    "file": "words.tsv"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Rigsarkivet, Arkivalier Online, viewed locally; not reproduced",
+    "image_quality": "good",
+    "notes": "Only the 45 lowercase words are counted. One pass, no second reader. The clear Danish text is not transcribed."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "nomenclator",
+   "monoalphabetic"
+  ],
+  "summary": "Numbers of two to four figures for names and words, two lowercase letter alphabets chosen by a mark in the left margin (d or b), and a few words in drawn signs.",
+  "symbol_kind": "digits and letters",
+  "distinct_symbols": "unknown",
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": "unknown"
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Glosses of the time between the lines of the same letter.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the task and the rules; no person has checked the transcription.",
+  "tools": [
+   "replay.py",
+   "work/mesure.py"
+  ],
+  "models": [
+   "Claude Opus 5.6",
+   "Claude (1 December glosses; version not recorded)"
+  ],
+  "first_date": "2026-12-01",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-01",
+   "kind": "key from source",
+   "what": "About 90 code values and 12 letters taken from the glosses (issue #1129); the lowercase words treated as one alphabet, with collisions.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "hypothesis",
+   "technique": [
+    "key-structure hypothesis",
+    "plaintext matching"
+   ],
+   "what": "The margin marks d and b name two alphabets; both set on image 131.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Seven words of image 132, transcribed and hashed before decoding: -2.592 per letter against -3.817 for the best of 5,000 shuffles and -5.419 with the alphabets swapped. Not blind: the page had been seen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "DECODE, Cryptiana, HCPortal register, leads.json, archive.org and one web search: nothing on this despatch.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "key_file": "key.tsv",
+  "key_evidence": "Five of seven words of image 132 decode to known words with alphabets set on image 131; 0 of 5,000 shuffled keys score as well. Not a blind test, hashes local only.",
+  "method": "read from existing decipherment",
+  "method_basis": "The letter carries a decipherment of its time. Our part is the letter key, which also opens lowercase words where we noted no gloss.",
+  "contribution": [
+   "key recovered"
+  ],
+  "first_break": false,
+  "verification": [
+   "contemporary decipherment",
+   "statistical test"
+  ],
+  "provenance": "mixed",
+  "notes": "Key only. No share of the letter is claimed, because its Danish clear text has not been transcribed.",
+  "gaps": [
+   {
+    "item": "acquepo and cgkiofccg (alphabet d) give no word",
+    "blocker": "workable"
+   },
+   {
+    "item": "about six words in two sets of drawn signs",
+    "blocker": "too-short"
+   },
+   {
+    "item": "the Danish text and the glosses are not transcribed in full",
+    "blocker": "not-attempted"
+   }
+  ],
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-22",
+    "note": "Transcription, and the key read off the decipherment of the time, with AI agents (Claude Opus 5.6)."
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "date": "1658",
+    "note": "The glosses written between the lines."
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "The key-volume survey in targets/biermann1675 flagged these images; filed as lead 3946."
+   }
+  ],
+  "texts": [
+   {
+    "doc": "260610-131",
+    "label": "Lowercase words of images 131-132",
+    "state": "not prose",
+    "language": "da",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "note": "A list of separate words, not running text. words.tsv gives each with its status.",
+    "summary": "A Danish envoy in Moscow reports the Swedish envoys Gustaf Bielke, Philip Crusstern and Alexander von Essen, and news of Poland and Brandenburg. Most of it was deciphered at the time."
+   }
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "work/RESULTAT.txt",
+   "notes": "Contributor's own test, not blind; hashes kept on the machine only, not in the freeze registry."
+  }
+ }
+}

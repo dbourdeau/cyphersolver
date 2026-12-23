@@ -1,0 +1,67 @@
+# rech1913: six cipher postcards to the musician Hermann Rech, 1913-1916 (catalogue 11875)
+
+Status: read in part. Key recovered from the ciphertext alone. 399 of 424 cipher words sure (94.1%). Three cards are read (02, 10, 12); three are read in part (04: 93 of 96; 08: 55 of 58; 06, damaged: 54 of 70).
+
+## The documents
+
+Pfälzer Musikantenland-Museum, Burg Lichtenberg, inv. 1984-1195, "Postkarten mit Geheimschrift im Dienste 'verschwiegener Liebe' des Hermann Rech, Etschberg". Record, 12 images, CC0: https://global.museum-digital.org/object/3162289. The cards are numbered here after the museum's image order (02, 04 ... 12); odd images are the picture sides. The museum gives no key and no reading.
+
+## The system
+
+Simple substitution, one sign per letter, 20 signs, a dot after each word (`key.tsv`). ch is written with two signs. Two dots above a sign make the umlaut; i and j share a sign. x, q and y do not occur. One system serves all six cards.
+
+## How it was broken
+
+The clearest card (04) was taken for the attack and card 12 set aside before any reading. The first line of card 04 has the word pattern of a salutation, "mein lieber hermann": the addressee is written in clear on the card. That fixes m, e, i, n, l, b, r, h and a; the rest of card 04 gives the other signs. The key was frozen (SHA-256, kept locally), then applied to card 12.
+
+## Measure
+
+Words of 3 letters or more found in a German word list (de_50k, FrequencyWords), against 2,000 shuffled keys:
+
+| Card | Share in list | Best shuffled key |
+|---|---|---|
+| 12 (held out) | 0.930 of 57 | 0.158 |
+| 10 | 0.945 of 91 | 0.154 |
+| 02 | 0.892 of 37 | 0.189 |
+| 08 | 0.897 of 58 | 0.138 |
+| 06 | 0.883 of 60 | 0.267 |
+
+The figures for cards 02, 06, 08 and 10 come from cards transcribed after the key was known. On the first run a bug in the script skipped the line of f in the frozen key; card 12 then scored 0.860. The key file did not change. The table gives the first transcriptions; with the settled ones cards 06 and 08 score 0.867 and 0.914.
+
+## What they say
+
+Luise writes to Hermann Rech, a travelling musician and in 1914 a soldier at Landau: thanks for cards, a letter promised and awaited, photographs, a funeral, a visit. She signs in cipher (Luise) on cards 08 and 10 and in clear (Luis.) on cards 02 and 12. The catalogue calls the writer unnamed: her first name is now known.
+
+## Second reading
+
+A second reader, given only the images and the frozen key, transcribed the six cards again without seeing the first reading. It is the same model as the first reader (Claude Opus 5.6), so the two are not fully independent. The rule for comparing them was fixed and hashed before it started (kept locally).
+| Card | Same decoded word | Sure after settling |
+|---|---|---|
+| 02 | 39 of 40 | 40 of 40 |
+| 04 | 82 of 96 | 93 of 96 |
+| 06 | 53 of 65 | 54 of 70 |
+| 08 | 55 of 58 | 55 of 58 |
+| 10 | 97 of 100 | 98 of 100 |
+| 12 | 59 of 60 | 59 of 60 |
+
+(On card 06 the 5 destroyed words are not compared.) In all 385 of 419 (91.9%). Every difference was settled by the first reader on the shape of the sign, not the sense: for 16 words the second reader was right, for 5 the first reading stays, for 13 the shape is not plain and the word is a hole. If the 5 are also taken as holes, 394 of 424 (92.9%). On card 04 seven of the 14 differences are words that Luise wrote without a dot between them (wieich, mitnander). The rule asks for 90% of raw agreement before a card is called read, so card 04 stays "read in part". K and W are drawn very alike on card 06; words that hang on that choice are holes.
+
+## Holes (25)
+
+04: weih (weis), verhprochen (versprochen), mitnander (einander). 12: "iht" (ist?). 10: "bend" (abend), gestern or gesteren. 08: Hermann (faint), "liesmal" (diesmal), "forgt" (folgt). 06: ja or da, "sreiben" (schreiben), bekomme, "nichtn" (nichts), war (twice), Ritz, grosartig, wusste, Antwort, grüssen, and five words destroyed or not read (estimate; one is probably Hermann, one nicht).
+
+## Prior work
+
+Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script). No reading found. Schmeh and Schrödel have published on many encrypted postcards; these cards were not found there.
+
+## Remaining gaps
+
+- Card 06: words under the glue scars (blocker: illegible).
+- Margins of cards 02-12 in clear, not transcribed (blocker: not-attempted).
+- A further cipher card of 8 December 1913 is named in the records of the diaries 1984-1048 and 1984-1049. It is not among the 28 images of 1984-1048 (record 3114569, looked through at small size); the 145 images of 1984-1049 (record 3114568) were not opened (blocker: not-attempted).
+
+## Tools
+
+Claude Opus 5.6 agents run by Brice Dudout. First reader: AI agent. Second, blind reader: AI agent of the same model (see Second reading).
+
+Run: `python3 decode.py key.tsv card12.txt`

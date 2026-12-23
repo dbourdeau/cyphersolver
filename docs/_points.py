@@ -116,15 +116,14 @@ EXPLAIN = (f'A full solve earns {BASE:,} points times its method (ciphertext-onl
            f'a partial one earns a share that scales with how much is read (the share read to the fourth power: 90% read earns 66%, 50% read earns 6%). Checks, new ciphers and other credits add a fixed amount.')
 
 
-def breakdown_html(pr, link, n=10):
-    """One person's points: a row per kind, then their best-scoring solves."""
-    rows = ''.join(f'<tr><td>{l}</td><td class="n">{pr["n"][k]:,}</td><td class="n">{fmt(pr["by"][k])}</td></tr>'
+def breakdown_html(pr):
+    """One person's points: a row per kind, with its share of the total as a bar."""
+    big = max(pr['by'].values(), default=0) or 1
+    rows = ''.join(f'<tr><td>{l}</td><td class="n">{pr["n"][k]:,}</td><td class="n">{fmt(pr["by"][k])}</td><td class="pb"><i style="width:{max(1, 100 * pr["by"][k] / big):.1f}%"></i></td></tr>'
                    for k, l in KIND_LABEL if pr['by'].get(k))
     if not rows: return '<p class="cmuted">No points yet.</p>'
-    top = ''.join(f'<li>{link(f)} <span class="cmuted">{fmt(v)}{" &middot; full solve" if full else ""}</span></li>' for v, f, full in pr['solves'][:n])
-    return (f'<div class="tw"><table class="ctable ptsb"><thead><tr><th>Credit</th><th class="n">Targets</th><th class="n">Points</th></tr></thead>'
-            f'<tbody>{rows}</tbody><tfoot><tr><th>Total</th><th></th><th class="n">{fmt(pr["total"])}</th></tr></tfoot></table></div>'
-            + (f'<h3 class="listhead">Best-scoring solves</h3><ol class="ptop">{top}</ol>' if top else ''))
+    return (f'<div class="tw"><table class="ctable ptsb"><thead><tr><th>Credit</th><th class="n">Targets</th><th class="n">Points</th><th class="pb" aria-hidden="true"></th></tr></thead>'
+            f'<tbody>{rows}</tbody><tfoot><tr><th>Total</th><th></th><th class="n">{fmt(pr["total"])}</th><th></th></tr></tfoot></table></div>')
 
 
 def rules_html():

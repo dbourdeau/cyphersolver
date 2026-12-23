@@ -4,7 +4,10 @@ Reader W3a (Claude, AI agent), 3 Dec 2026. Input: `decryption/0509.txt` (key v3 
 
 | groups | decoded strictly | nulls | not in key | disputed | illegible | strict words (mine) | words with a departure (mine) | unread stretches (mine) |
 |---|---|---|---|---|---|---|---|---|
-| 573 | 495 | 14 | 8 | 53 | 3 | 156 | 76 | 8 |
+| 573 | 495 | 14 | 8 | 53 | 3 | 182 | 50 | 8 |
+
+Note of 21 Dec 2026 (sixth Villahermosa round, lead agent Claude Opus 5.5): reader disputes re-settled by a fresh third blind call (reader T, a helper AI agent, fifth round, `calls_old.tsv`; rule stamped 21 Dec 2026 21:01:12 UTC: a call settles a place when it equals one of the two readings). Where the call settled a place to the reading a word was built from, and the dispute was that word's only departure, the word is now plain (list: `reading/third_calls_2026-12-21.tsv`). The last three columns of the table above are recounted after that change (was 156/76/8).
+
 
 Group counts are those of the v3 decode header. Word counts are made by `reading/W3/count_words.py`; the same script gives 156 / 79 / 9 for the v2 reading (its table says 153 strict words), so compare like with like: +4 strict, -4 departures, -1 unread.
 
@@ -18,9 +21,9 @@ Conventions as in the v2 reading: plain words are made only from key v3 values o
 
 **160R l2** La llegada del principe de conde a «Tournay»[emend: mo→to; t^ (mo) differs from t (to) only by the caret; sense: Tournai] y
 
-**160R l3** con «numero»[disp: chose b ~g; emend: ta→me, ~g read "me" 8 times in key] «considerable»[disp: 99/94, same value co; emend: in→si, key v3 gives 78 = in ("coninderable"), which does not fit] de gente «que»[disp: 97/47, same value que] se ba
+**160R l3** con «numero»[disp: chose b ~g; emend: ta→me, ~g read "me" 8 times in key] «considerable»[disp: 99/94, same value co; emend: in→si, key v3 gives 78 = in ("coninderable"), which does not fit] de gente que se ba
 
-**160R l4** «acampando»[emend: to→pa; t read where #tl (pa) is meant] «hacia»[disp: 93/43, same value ci] el «puente»[disp: chose b (~p pu)] de «piedra»[emend: pe→pi; key v3 gives ~72 = pe, "peedra" is no word; place not identified]
+**160R l4** «acampando»[emend: to→pa; t read where #tl (pa) is meant] hacia el puente de «piedra»[emend: pe→pi; key v3 gives ~72 = pe, "peedra" is no word; place not identified]
 
 **160R l5** de donde «amenaza»[disp: chose b ~g; emend: ta→me] a todas «partes»[disp: chose a (#tl pa)] «me»[disp: chose b ~g; emend: ta→me]
 
@@ -28,19 +31,19 @@ Conventions as in the v2 reading: plain words are made only from key v3 values o
 
 **160R l7** gante y «hecho»[emend: ho→he; ~d (ho) and ~6 are close signs; sense] marchar toda nuestra caualleria
 
-**160R l8** «a»[supplied; the struck 8 (~8) after it, key v3 n, does not fit and is dropped as a null] esta uilla y siendo preciso «que»[disp: 97/47, same value que] V.E. uenga
+**160R l8** «a»[supplied; the struck 8 (~8) after it, key v3 n, does not fit and is dropped as a null] esta uilla y siendo preciso que V.E. uenga
 
 **160R l9** a mandarla le «despacho»[disp: chose a] este espreso
 
-**160R l10** para «decirle»[disp: ~37/~77, same value le in key v3] disponga luego con el «uizconde»[disp: a ~74 (key v3 no, "uinoconde" does not fit), b n4 not in key; supplied: z]
+**160R l10** para decirle disponga luego con el «uizconde»[disp: a ~74 (key v3 no, "uinoconde" does not fit), b n4 not in key; supplied: z]
 
-**160R l11** «de»[supplied: "de" is missing; the struck 8 stands here, key v3 n, which does not fit] «Cibourg»[disp: 93/43, same value ci] y marques de conflans
+**160R l11** «de»[supplied: "de" is missing; the struck 8 stands here, key v3 n, which does not fit] Cibourg y marques de conflans
 
-**160R l12** «que»[disp: 97/47, same value que] biuan de «buena»[emend: nou→bu; key v3 gives ~85 = nou ("nouena"), which does not fit] «correspondencia»[emend: the decode gives "correspondiencia"; an i dropped (cold check, 3 Dec)]
+**160R l12** que biuan de «buena»[emend: nou→bu; key v3 gives ~85 = nou ("nouena"), which does not fit] «correspondencia»[emend: the decode gives "correspondiencia"; an i dropped (cold check, 3 Dec)]
 
 **160R l13** preuiniendo lo mismo V.E. a todos
 
-**160R l14** los «gouernadores»[supplied: ~70 not in key = gouernador; cf. the clear text of the April letter] de esa «prouincia»[disp: chose b (14 ro)] y «que»[disp: 97/47, same value que] en caso
+**160R l14** los «gouernadores»[supplied: ~70 not in key = gouernador; cf. the clear text of the April letter] de esa prouincia y que en caso
 
 **160R l15** de «necesidad»[emend: orden→ne, reader 1 noted ~92 (orden) could be ~32 (ne)] se socorran unos a «otros»[emend: o→otro, key value of ~94 probably "otro" (also 0629 l14)]
 
@@ -56,35 +59,35 @@ Conventions as in the v2 reading: plain words are made only from key v3 values o
 
 **161L l22** el «mariscal»[emend: marcha→mariscal; "mer" is marcha 4 times in the key; sense: Marshal Bellefonds] de «Bellefond»[emend: co→fo (99)] (segun lo [?: group lost at the gutter]
 
-**161L l23** «estos»[disp: chose a (~y es; b ~9 not in key)] auisos «que»[disp: 97/47, same value que] tengo de gueldres)
+**161L l23** «estos»[disp: chose a (~y es; b ~9 not in key)] auisos que tengo de gueldres)
 
-**161L l24** [?: "sando"; perhaps (pa)sando, though no group is missing on either reading] a «Mastrique»[supplied: ~13 not in key = ri; disp: 97/47, same value que] «con»[disp: 99/94] «que»[disp: 97/47, same value que] «aquella»[disp: 97/47, same value que; supplied: final a] «prouincia»[supplied: "pro" for one illegible group; one syllable stays missing]
+**161L l24** [?: "sando"; perhaps (pa)sando, though no group is missing on either reading] a «Mastrique»[supplied: ~13 not in key = ri; disp: 97/47, same value que] con que «aquella»[disp: 97/47, same value que; supplied: final a] «prouincia»[supplied: "pro" for one illegible group; one syllable stays missing]
 
 **161L l25** «queda»[disp: chose a (97 que; b 92 ce)] libre por aora [?: one group seen by reader b only (190 is a null in key v3)]
 
 **161R l1** anoche «tuue»[disp: chose a (~11 tu)] cartas de aluelda de «27»[emend: en→27; the code 27 is here the number, marked by the small λ sign after it] del
 
-**161R l2** «pasado»[disp: chose a] en «que»[disp: 97/47, same value que] «me»[emend: a→me, g read "me" 6 times in key] «dice»[emend: el→ce, 42 read "ce" twice in key] «que»[disp: 97/47, same value que] «uaudemont»[emend: struck 8 (~8, key v3 n, "unaudemont" does not fit) dropped as null] se
+**161R l2** «pasado»[disp: chose a] en que «me»[emend: a→me, g read "me" 6 times in key] «dice»[emend: el→ce, 42 read "ce" twice in key] que «uaudemont»[emend: struck 8 (~8, key v3 n, "unaudemont" does not fit) dropped as null] se
 
 **161R l3** auia encargado de la «defensa»[emend: que→fe; key v3 gives 97 = que ("dequensa"), which does not fit; both readers 97] de «Besanzon»[disp: chose b (44 zo; a 99 co)]
 
-**161R l4** y «bourgomayne»[disp: chose b (84 bo); a name, not identified] de dola y «que»[disp: 97/47, same value que] el
+**161R l4** y «bourgomayne»[disp: chose b (84 bo); a name, not identified] de dola y que el
 
-**161R l5** «tenia»[disp: chose b (~33 ni)] la «campana»[disp: chose a] «que»[disp: 97/47, same value que] el «duque»[emend: que→duque; key v3 gives ~47 = que, "que el que de enguien" does not read; sense: the Duke of Enghien] de «Enguien»[disp: a 69 (t), b 64 (ai), neither fits; supplied: i] auia
+**161R l5** tenia la «campana»[disp: chose a] que el «duque»[emend: que→duque; key v3 gives ~47 = que, "que el que de enguien" does not read; sense: the Duke of Enghien] de «Enguien»[disp: a 69 (t), b 64 (ai), neither fits; supplied: i] auia
 
-**161R l6** tomado los puestos a la [?: reader b has an extra f (ma); then p ri {a|ta} ra; "primera" if ~g = me; sense doubtful] y «que»[disp: 97/47, same value que]
+**161R l6** tomado los puestos a la [?: reader b has an extra f (ma); then p ri {a|ta} ra; "primera" if ~g = me; sense doubtful] y que
 
-**161R l7** los auisos «que»[disp: 97/47, same value que] «tenia»[disp: chose b] ahora «an»[supplied: lone n read as "(h)an"] de estar esperando
+**161R l7** los auisos que tenia ahora «an»[supplied: lone n read as "(h)an"] de estar esperando
 
 **161R l8** al rey en «Dison»[disp: chose a (79 s; b 74 not in key); = Dijon] y por las cartas de
 
-**161R l9** «Paris»[disp: chose a] se saue «que»[disp: 97/47, same value que] no «empezarian»[emend: en→em, 27 read "em" 12 times in key] «abrir»[emend: struck 8 (~8, key v3 n, "anbrir" does not fit) dropped as null]
+**161R l9** «Paris»[disp: chose a] se saue que no «empezarian»[emend: en→em, 27 read "em" 12 times in key] «abrir»[emend: struck 8 (~8, key v3 n, "anbrir" does not fit) dropped as null]
 
-**161R l10** la «trinchera»[supplied: ~111 after it not in key, dropped] hasta los «quatro»[supplied: λ after it dropped, a number mark] de este «con»[disp: 99/94]
+**161R l10** la «trinchera»[supplied: ~111 after it not in key, dropped] hasta los «quatro»[supplied: λ after it dropped, a number mark] de este con
 
-**161R l11** «que»[disp: 97/47, same value que] «espero»[disp: chose b] «que»[disp: 97/47, same value que] el «duque»[emend: que→duque; key v3 gives ~47 = que; sense: the Duke of Lorraine] de lorena tendra «tiempo»[emend: ma→ti (f); emend: en→em (27)]
+**161R l11** que espero que el «duque»[emend: que→duque; key v3 gives ~47 = que; sense: the Duke of Lorraine] de lorena tendra «tiempo»[emend: ma→ti (f); emend: en→em (27)]
 
-**161R l12** de entrar en la «prouincia»[disp: chose b] [?: ~46, key v3 qua; "qua lo haga" does not read] «lo»[disp: chose b (~39 lo; a 39 yo)] haga
+**161R l12** de entrar en la prouincia [?: ~46, key v3 qua; "qua lo haga" does not read] «lo»[disp: chose b (~39 lo; a 39 yo)] haga
 
 **161R l13** como puede
 

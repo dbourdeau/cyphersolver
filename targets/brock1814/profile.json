@@ -1,0 +1,197 @@
+{
+ "schema_version": 1,
+ "target": "brock1814",
+ "title": "L. F. Brock to Prince Christian Frederik, Hindsgavl, 10 January 1814 (Riksarkivet RA-EA-5938, catalogue 11407): decoded with the key of the time (88.2% of words sure on our count), decoded, not read: needs a reading_review by another reader",
+ "documents": [
+  {
+   "id": "ra-ea5938-l0219-0009-p28",
+   "read": "not read",
+   "shelfmark": "Arkivverket / Riksarkivet (Oslo), RA-EA-5938 Christian Frederik, F/Fc/L0219/0009, PDF p. 28",
+   "date": "10 January 1814",
+   "year": 1814,
+   "country": "Denmark",
+   "route": "Ludvig Frederik Brock (adjutant) -> Prince Christian Frederik, viceroy in Norway",
+   "places": {
+    "from": "Hindsgavl",
+    "to": "Norway"
+   },
+   "language": "Danish",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "none: no decipherment on the page or in the file; the archive's wrapper calls the Hindsgavl reports undeciphered"
+   },
+   "length": {
+    "tokens": 230,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcriptions/transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Arkivportalen PDF of RA-EA-5938 F/Fc/L0219/0009 (public download, asset no-a1450-01000003176193)",
+    "image_quality": "good",
+    "notes": "One pass by Claude Opus 5.5 on crops at 2-5x; lines 5-8 transcribed after the protocol was hashed and before decoding. No independent second transcription."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "Three-digit groups: 200-246 punctuation and nomenclator, 247-359 an alphabetical syllabary, 360/361 cancel; strokes over a figure double the first or last letter, strokes under void letters. The key of the time is in the same file (PDF pp. 34-36).",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "3",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 82,
+  "diacritics": {
+   "used": true,
+   "note": "strokes above (double a letter) and below (void letters), a diaeresis (o -> ø, a -> æ), as the rules on the key sheet say"
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "names",
+    "places"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No target, PR, issue or lead for L0219/0009 (checked 22 Dec 2026); catalogue 11407 tried line 2 only; Norwegian 1814 source editions not checked.",
+   "found": "before attempt",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "key from archive"
+  ],
+  "attack": "key from archive",
+  "human_role": "Brice Dudout set the rules (protocol hashed before the held-out lines, one measurement, thresholds fixed in advance). Claude Opus 5.5 transcribed the key and the page, measured and read; a Claude Sonnet agent re-read the decode blind. No person has read it.",
+  "models": [
+   "Claude Opus 5.5",
+   "Claude Sonnet"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "what": "Key of the time on PDF pp. 34-36 of the same file transcribed (codes 200-361, rules for the strokes) and frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "One pre-registered measurement on lines 5-8 (transcribed after the protocol was hashed): lexical coverage of the decode 0.772 vs best of 200 shuffled syllabaries 0.814 (mean 0.651); bar >= 0.85 and margin >= 0.30 not met. The metric let shuffled syllables be covered two times in three.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "Whole page decoded and read: 102 words, 90 sure (88.2%), 11 probable, 1 unresolved; blind second reading of the decode by a second model agrees everywhere it reads.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "not applicable",
+  "method": "read with known key",
+  "method_basis": "The key of the time kept in the same file (pp. 34-36), applied with its own rules for the strokes; not rebuilt.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "fail",
+   "file": "frozen/measure_result.txt",
+   "notes": "Contributor's pre-registered held-out test (frozen/PREREG.md, French): 0.772 vs best of 200 controls 0.814. The metric, not the key, is what failed; the reading is not validated."
+  },
+  "fraction_read": 0.882,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "texts/words.tsv: 90 of 102 cipher words sure; 11 probable; 1 unresolved (knusom).",
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "solution",
+    "date": "2026-12-22",
+    "note": "key and page transcribed, protocol and measurement, reading (Claude Opus 5.5 for Brice Dudout); blind second reading by a Claude Sonnet agent"
+   },
+   {
+    "who": "riksarkivet",
+    "role": "key or decipherment used",
+    "note": "RA-EA-5938 F/Fc/L0219/0009: the page and the key of the time on pp. 34-36; Arkivportalen"
+   },
+   {
+    "who": "bourdeau",
+    "role": "new cipher",
+    "note": "catalogue 11407 (hunt of 21 Dec 2026), with line 2 tried with the key"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "ra-ea5938-l0219-0009-p28",
+    "label": "Brock to Christian Frederik, Hindsgavl, 10 January 1814",
+    "transcription": "transcriptions/transcription.txt",
+    "decryption": "texts/words.tsv",
+    "reading": "texts/reading_da.md",
+    "translation": "texts/translation_en.md",
+    "language": "da",
+    "state": "decoded, not read",
+    "read_share": 0.882,
+    "summary": "No decisive answer yet; a Swedish courier with despatches from Wetterstedt was not let through to Sweden, so that the prince and Norway learn of Sweden's triumph from the King first; write to the Prince Regent and the other courts but expect nothing: it concerns all that is dear to every man, child and woman.",
+    "note": "102 cipher words: sure 90 (88.2%), probable 11 (10.8%), unresolved 1 (knusom). Read by its author (model) and re-read blind by a second model; no reading_review."
+   }
+  ],
+  "notes": "Decoded, not read, with the key of the time; the one held-out measurement failed on its metric, so the reading is not validated. Four days before the Peace of Kiel. No image (Arkivverket shows no reuse licence).",
+  "gaps": [
+   {
+    "item": "knusom (296 313 332?) before the Prince Regent",
+    "blocker": "workable",
+    "detail": "No reading; re-read the three groups on the original image."
+   },
+   {
+    "item": "11 probable words",
+    "blocker": "workable",
+    "detail": "Letter-level corrections (stroke counts, scribal spellings) or the identification Veterstad = Wetterstedt; each in words.tsv."
+   },
+   {
+    "item": "validation",
+    "blocker": "workable",
+    "detail": "The held-out test failed on its metric; a new test needs a fresh portion in the same key."
+   },
+   {
+    "item": "reading_review",
+    "blocker": "workable",
+    "detail": "No person has read it as sentences."
+   }
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 # Notes on figaro1880nov25 (Le Figaro, 1880-11-25, Catalogue #5580)
 
-Status: read (fraction_read=1.0; verified against Didier Müller Gallica crop).
+Status: no write-up (read from existing decipherment; 15 of 15 words, all 49 letters; checked against Müller's crop).
 
 ## Summary
 

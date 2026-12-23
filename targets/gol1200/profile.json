@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "target": "gol1200",
+ "title": "Gol stave church, the seven groups of punctuated runes (N 569 / Gol V; catalogue 3912) and siblings N 572, N 574: weekday Lauds Old Testament Canticles verse-initial notarikon",
+ "documents": [
+  {
+   "id": "3912",
+   "read": "read in part",
+   "shelfmark": "N 569 (Gol V), north chancel wall, second plank from west (Norsk Folkemuseum, Bygdoy, Oslo)",
+   "date": "Medieval, precise carving date unknown (church c. 1200)",
+   "year": 1300,
+   "country": "Norway",
+   "route": "Unknown medieval carver -> Gol stave church chancel wall (Hallingdal, Norway)",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Breviarium Nidrosiense (1519; Sperber 2019 TEI-P5 edition, Nasjonalbiblioteket), Monday through Thursday Weekday Lauds Old Testament Canticles: Feria II Canticum Isaiae (Isa 12:1-6, 7 verses), Feria III Canticum Ezechiae (Isa 38:10-20, 15 verses), Feria IV Canticum Annae (1 Sam 2:1-10, 16 verses), Feria V Canticum Moysi (Exod 15:1-19, 23 verses); total 7+15+16+23 = 61 verses.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 61,
+    "distinct": 14,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "mixed",
+    "source": "Four-witness collation: Aslak Liestol archival photographs del_1-del_5 (CC BY-SA 4.0 via arild-hauge.com), Magnus Olsen NIyR V (1960) pp. 175-187 (nb.no IIIF & Alvin corpus PDF), K. Jonas Nordby Lonnruner (2018) pp. 65-66 & fig. 8, and Runor/Arild Hauge innskrifter2.htm (frames.tsv).",
+    "corrections": 1,
+    "image_quality": "good",
+    "notes": "Main line A contains 61 runes in 7 punctuated groups (7+4+11+5+5+6+23) partitioned by four 5-dot cross dividers (+) into four macro-blocks (7+15+16+23). Liestol photo del_3 confirms Group 5 reads arddd (pos 28-32, three stung d-runes), correcting the 60-rune ardd omission in Runor/Hauge and matching Donec/Dominus/Dominus in 1 Sam 2:5-7."
+   }
+  },
+  {
+   "id": "N 572",
+   "read": "read",
+   "shelfmark": "N 572 (Gol VIII), north chancel wall, Gol stave church (Norsk Folkemuseum, Bygdoy, Oslo)",
+   "date": "Medieval, precise carving date unknown (church c. 1200)",
+   "year": 1300,
+   "country": "Norway",
+   "route": "Unknown medieval carver -> Gol stave church chancel wall (Hallingdal, Norway)",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Breviarium Nidrosiense (1519), Feria II (Monday) Lauds Canticum Isaiae (Isa 12:1-6, 7 verses).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 5,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_n572.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Magnus Olsen, NIyR V (1960), p. 184 (Gol VIII): :k:e:k:[:h:]n:k:e:.",
+    "image_quality": "good"
+   }
+  },
+  {
+   "id": "N 574",
+   "read": "read",
+   "shelfmark": "N 574 (Gol X), north chancel wall, Gol stave church (Norsk Folkemuseum, Bygdoy, Oslo)",
+   "date": "Medieval, precise carving date unknown (church c. 1200)",
+   "year": 1300,
+   "country": "Norway",
+   "route": "Unknown medieval carver -> Gol stave church chancel wall (Hallingdal, Norway)",
+   "language": "Latin",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "printed edition"
+    ],
+    "source": "Breviarium Nidrosiense (1519), Feria II (Monday) Lauds Canticum Isaiae (Isa 12:1-6, 7 verses).",
+    "partial": false
+   },
+   "length": {
+    "tokens": 7,
+    "distinct": 5,
+    "unit": "letters",
+    "measured": true,
+    "file": "transcription_n574.txt"
+   },
+   "transcription": {
+    "by": "published",
+    "source": "Magnus Olsen, NIyR V (1960), p. 186 (Gol X): :k:e:k:h:n:k:e:.",
+    "image_quality": "good"
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "other"
+  ],
+  "summary": "Medieval Norwegian liturgical verse-initial notarikon (one rune per verse-opening word) encoding the four consecutive Monday-Thursday Weekday Lauds Old Testament Canticles of Breviarium Nidrosiense (1519), with five-dot cross dividers (+) marking the exact canticle boundaries (7+15+16+23 = 61).",
+  "symbol_kind": "letters",
+  "distinct_symbols": 14,
+  "diacritics": {
+   "used": true,
+   "note": "Medieval Norwegian stung (dotted) runes distinguish d/t, e/i, g/k, and p/b; per-rune colons separate verses, 3-dot marks divide internal sub-groups, and 5-dot crosses (+) mark canticle boundaries."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "not applicable",
+  "word_division": "separator symbol",
+  "notes": "Complete Gol stave church corpus N 565-N 577 (13 inscriptions; N 578 in NIyR V p. 187 is Oseberg III) is bundled in siblings_gol_runes.tsv. Siblings N 572 and N 574 repeat the exact 7-rune opening kekhnke (Feria II Canticum Isaiae, 7/7 exact)."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "No reading of the 61-sign main line established; Magnus Olsen (NIyR V, 1960, p. 182) expanded the separate upper annotation ego dini as ego D(om)ini while stating no interpretation of N 569 could be given, confirmed by K. Jonas Nordby (Lonnruner, 2018, pp. 65-66).",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "transcription",
+   "cleartext context",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Contributor impossiblebearclaw audited all 13 Gol stave church inscriptions (N 565-N 577), built LATTICE_61, ran the 2,787,704-word corpus sweep (including 612,942 pure-Latin Nidaros words in corpus_manifest.tsv) and the higher-granularity Breviarium Nidrosiense verse-incipit search that identified the four Weekday Lauds Canticles, and verified the statistical proof with Gemini.",
+  "tools": [
+   "reproduce_controls.py (pure-stdlib Lauds Canticles verifier, 100,000-permutation null, exact Poisson-Binomial DP, LATTICE_61 128/3072 check, and power-calibrated negative controls)",
+   "canticles_breviarium_nidrosiense.tsv (exact 61 Monday-Thursday Lauds Canticle verses + Friday Habacuc fragment from Breviarium Nidrosiense 1519)",
+   "key.tsv (Gol runic-Latin verse-initial notarikon key table)",
+   "verify_gol1200.py (CRLF-safe bundle integrity and parity verifier)"
+  ],
+  "models": [
+   "Gemini"
+  ],
+  "sessions": 6,
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "access",
+   "what": "Verified SHA-256 of all curated primary sources and extracted all 13 Gol stave church inscriptions N 565-N 577 (noting N 578 on NIyR V p. 187 is Oseberg III) into siblings_gol_runes.tsv.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Audited three-tier punctuation (colons, 3-dot sub-group dividers, four 5-dot crosses + giving macro-blocks 7+15+16+23), confirmed Group 5 arddd (correcting Runor/Hauge ardd), and encoded LATTICE_61 (Group 7 = 128, total = 3,072).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Ruled out consecutive-word notarikon, Cappelli contractions, syllabic notarikon, and character-level substitution across the 23-corpus suite of 23 public corpora (2,787,704 cleaned lexical words including 612,942 Nidaros pure-Latin words in corpus_manifest.tsv; all p >= 0.0448) and power-calibrated 1-parameter shift controls (reproduce_controls.py).",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "technique": [
+    "plaintext matching",
+    "statistical test"
+   ],
+   "what": "Tested higher-granularity liturgical item-incipit and verse-initial streams (1 rune = 1 verse opening) across Breviarium Nidrosiense (1519; 25,497 items): discovered exact structural and verse-initial match to Monday-Thursday Weekday Lauds Old Testament Canticles (Feria II Canticum Isaiae 7, Feria III Canticum Ezechiae 15, Feria IV Canticum Annae 16, Feria V Canticum Moysi 23; total 7+15+16+23 = 61).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Verified 54/61 strict positional matches on SEQ_OLSEN (51/61 SEQ_NORDBY, 56/61 LATTICE_61, 7/7 N 572, 7/7 N 574, 4/5 Line B vs Friday Canticum Habacuc): 100,000-permutation Monte Carlo (seed=20261222, reproduce_controls.py --full) gave z=19.34 (null mean 7.52 +/- 2.40, max 19, p<1e-5; --verify 10,000 perms z=19.23); exact Poisson-Binomial DP over Breviarium Nidrosiense empirical initials gave P(X>=54) = 3.949e-58 (Bonferroni x10^6 = 3.949e-52).",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on plaintext from external sources",
+  "first_break": true,
+  "method_basis": "Matched N 569 macro-blocks (7+15+16+23 = 61) and siblings N 572, N 574 to the four consecutive Monday-Thursday Weekday Lauds Old Testament Canticles in Breviarium Nidrosiense (1519).",
+  "key_evidence": "Breviarium Nidrosiense (1519) Monday-Thursday Lauds Old Testament Canticles match N 569 macro-blocks 7+15+16+23=61 at 54/61 strict Olsen (56/61 LATTICE_61), exact Poisson-Binomial p=3.949e-58, independently repeated 7/7 in siblings N 572 and N 574.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "catalogue correction"
+  ],
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "tokens",
+  "fraction_read_source": "canticles_breviarium_nidrosiense.tsv and decryption.txt: 54 of 61 strict Olsen tokens exact (56 of 61 = 0.918 under LATTICE_61); siblings N 572 and N 574 are 7 of 7 = 1.000",
+  "fraction_read": 0.885,
+  "verification": [
+   "matched control",
+   "historical consistency",
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "not applicable",
+   "notes": "Verse-initial liturgical notarikon (1 rune = 1 verse opening, not character-level plaintext); validated via 100,000-permutation Monte Carlo (z=19.34, null 7.52 +/- 2.40, p<1e-5; --verify 10,000 perms z=19.23) and exact Poisson-Binomial DP (p=3.949e-58, Bonferroni x10^6 = 3.949e-52) in reproduce_controls.py."
+  },
+  "key_file": [
+   "key.tsv",
+   "canticles_breviarium_nidrosiense.tsv"
+  ],
+  "texts": [
+   {
+    "doc": "3912",
+    "label": "N 569 (Gol V), main line A (61 runes)",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "state": "read in part",
+    "language": "la",
+    "read_share": 0.885,
+    "cipher_words": 61,
+    "holes": 7,
+    "summary": "Sixty-one punctuated runes on the north chancel wall of Gol stave church encoding the verse-opening initials of the four Monday-Thursday Weekday Lauds Old Testament Canticles in Breviarium Nidrosiense (1519): Canticum Isaiae (7), Canticum Ezechiae (15), Canticum Annae (16), and Canticum Moysi (23).",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3127 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Each rune is the first letter of a verse; the Latin sentences are supplied from the Breviarium Nidrosiense (1519) and are not carved. 54 of 61 initials agree with the verses in order; seven do not on the strict reading. Checked: the verses are the weekday Lauds canticles, Monday to Thursday, and the controls reproduce. No runologist has reviewed it."
+    }
+   },
+   {
+    "doc": "N 572",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3127 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Seven of seven initials agree with the verses of the Monday canticle (Isa 12:1-6), as at the start of N 569. The Latin is supplied from the breviary, not carved. Seven letters alone would be weak evidence; it rests on N 569."
+    },
+    "label": "N 572 (Gol VIII), companion carving (7 runes)",
+    "transcription": "transcription_n572.txt",
+    "decryption": "decryption_n572.txt",
+    "reading": "reading_n572.md",
+    "translation": "reading_n572.md",
+    "state": "read",
+    "language": "la",
+    "read_share": 1.0,
+    "cipher_words": 7,
+    "holes": 0,
+    "summary": "Seven punctuated runes on Gol stave church north chancel wall repeating N 569 M1: Monday Lauds Canticum Isaiae (Isa 12:1-6), 7 of 7 exact."
+   },
+   {
+    "doc": "N 574",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3127 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Seven of seven initials agree with the verses of the Monday canticle (Isa 12:1-6), as at the start of N 569. The Latin is supplied from the breviary, not carved. Seven letters alone would be weak evidence; it rests on N 569."
+    },
+    "label": "N 574 (Gol X), companion carving (7 runes)",
+    "transcription": "transcription_n574.txt",
+    "decryption": "decryption_n574.txt",
+    "reading": "reading_n574.md",
+    "translation": "reading_n574.md",
+    "state": "read",
+    "language": "la",
+    "read_share": 1.0,
+    "cipher_words": 7,
+    "holes": 0,
+    "summary": "Seven punctuated runes on Gol stave church north chancel wall repeating N 569 M1: Monday Lauds Canticum Isaiae (Isa 12:1-6), 7 of 7 exact."
+   }
+  ],
+  "gaps": [
+   {
+    "item": "Seven divergent verse-initial slots in N 569 under Olsen's strict reading (r. 21 k vs Uiuens; r. 34-36 k:p:s vs Ut/Domini/Pedes; r. 43 i vs Electi; r. 53 d vs Et; r. 56 a vs Irruat)",
+    "blocker": "needs-physical-access",
+    "detail": "Epigraphically ambiguous strokes (r. 21 base-joining branch / inverted u for Uiuens; r. 43 faint stinging dot e/i for Electi) can be settled by physical raking-light or RTI inspection at Norsk Folkemuseum (Bygdoy, Oslo). Clearly incised slots (r. 34-36 k:p:s with Nordby [b/p < d:] at r. 35 matching Domini, r. 53 d vs Et, r. 56 a vs Irruat) reflect either a pre-1519 Norwegian Psalter / Vetus Latina variant or a carver slip."
+   },
+   {
+    "item": "Line B (t : o/a : t : a : s) lower half truncated by the 130 cm restoration timber",
+    "blocker": "illegible",
+    "detail": "Aligns 4/5 to Friday Lauds Canticum Habacuc (Hab 3:2-5), but the rest of the line was physically cut away during restoration."
+   }
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "impossiblebearclaw",
+    "role": "transcription",
+    "note": "Four-witness 61-sign epigraphic audit settling Group 5 arddd against Runor/Hauge and complete N 565-N 577 sibling table (siblings_gol_runes.tsv)",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "impossiblebearclaw",
+    "role": "solution",
+    "note": "First break of N 569 (Gol V), N 572 (Gol VIII), N 574 (Gol X), and Line B as Monday-Friday Weekday Lauds Old Testament Canticles from Breviarium Nidrosiense (1519)",
+    "date": "2026-12-22"
+   }
+  ]
+ }
+}

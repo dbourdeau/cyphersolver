@@ -14,7 +14,7 @@ L04 | alma = Mexican Government ; umstimmung = are willing ; to ; tarambana = pr
 L05 | petiolary = October 27th. ; kind regards. Ring.
 ```
 
-## Running text (as decoded in 1905)
+## Running text (values of the decode sheet put in; for *alma* the sheet has "Gobierno Mexicano", the English is from the November sheet)
 
 Refer to your letter of the 15th. Can you inform us if there are pour parlers between groupe Mexican Central and Speyer and Co.
 sobre fusion railroads, because fear that Speyer & Co. ocultandome something. Stop. It is convenient very fomentar irrigacion

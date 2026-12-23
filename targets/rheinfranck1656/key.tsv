@@ -1,0 +1,55 @@
+# rheinfranck1656 key: M. R. Rheinfranck (The Hague) to Danish Resident Peder Charisius, 1655-1656
+# ("die neue Ziffer", Rigsarkivet Copenhagen, TKUA Speciel del, Nederlandene B.44, Arkivalieronline unit 261381).
+#
+# System: Danish Royal Chancery shift-per-word spelling alphabet (same family as targets/vibejuel1651/)
+# combined with an alphabetical 2-3 digit German nomenclator (44..795).
+#
+# A spelled-out cipher word = OPENER + BODY. Each opener selects a shift k; each body number n stands for
+# the letter of 1-based rank (n - k) in the 21-letter German alphabet a..u w (i=j, u=v):
+#   opener 6  -> k = 6  (a=7 .. w=27)  [attested 9/9 in contemporary glosses on f444/48902534, 3/3 bare on f524/48902614]
+#   opener 34 -> k = 5  (a=6 .. w=26)  [attested 1/1 bare on f524/48902614: interesse]
+#   opener 33 -> k = 4  (a=5 .. w=25)  [attested 7/7 bare on f524/48902614: aufgehalten, scheepsmeter, eifer, ruckstand, notificiret, geltparat, auslaufen]
+#
+# Nomenclator codes below are ONLY those directly attested by contemporary interlinear/marginal glosses on
+# unit 261381 image 444 right (API 48902534). Unglossed nomenclator codes in #5502 (f522-524) are left open.
+#
+section	cipher	value	source
+N	1	a	base rank (body number = rank + k)
+N	2	b	base rank (body number = rank + k)
+N	3	c	base rank (body number = rank + k)
+N	4	d	base rank (body number = rank + k)
+N	5	e	base rank (body number = rank + k)
+N	6	f	base rank (body number = rank + k)
+N	7	g	base rank (body number = rank + k)
+N	8	h	base rank (body number = rank + k)
+N	9	i	base rank (i/j merged)
+N	10	k	base rank (body number = rank + k)
+N	11	l	base rank (body number = rank + k)
+N	12	m	base rank (body number = rank + k)
+N	13	n	base rank (body number = rank + k)
+N	14	o	base rank (body number = rank + k)
+N	15	p	base rank (body number = rank + k)
+N	16	q	base rank (body number = rank + k)
+N	17	r	base rank (body number = rank + k)
+N	18	s	base rank (body number = rank + k)
+N	19	t	base rank (body number = rank + k)
+N	20	u	base rank (u/v merged)
+N	21	w	base rank (body number = rank + k)
+opener	33	k=4	7/7 bare German/Dutch words on f524 (48902614)
+opener	34	k=5	1/1 bare German word on f524 (48902614: interesse)
+opener	6	k=6	9/9 glossed words on f444 (48902534) + 3/3 bare words on f524 (48902614)
+C	44	Adm.	f444 (48902534) gloss: Adm. (Admiralitaet)
+C	54	Ambas:	f444 (48902534) marginal gloss: Ambas: (Ambassadeurs)
+C	91	Bever:	f444 (48902534) gloss: Bever: (Hieronymus van Beverningk)
+C	137	Churf.	f444 (48902534) gloss x3: Churf. / Chrf. (Churfuerst)
+C	154	Communication	f444 (48902534) marginal gloss: communication
+C	348	Ihr Ho: M:	f444 (48902534) gloss: Ihr Ho: M: (Ihre Hochmoegende)
+C	413	Kriegsvolck	f444 (48902534) gloss x2: Kriegsvolck
+C	526	Orlogschiff	f444 (48902534) gloss x2: Orlogschiff / Orl Sch
+C	548	Pere	f444 (48902534) gloss: Pere.
+C	670	Schweden	f444 (48902534) gloss: Sweden
+C	714	Sub:	f444 (48902534) gloss: Sub: (Subsidien)
+C	716	Secors	f444 (48902534) gloss: Secors (Secours)
+C	743	Tract:	f444 (48902534) gloss: Tract: (Tractat)
+C	744	Tractaten	f444 (48902534) gloss: Tractaten
+C	785	Holland	f444 (48902534) gloss: Holland

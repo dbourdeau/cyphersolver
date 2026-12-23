@@ -1,80 +1,34 @@
-# R5053 (The Hague, 18/28 March 1625): the enciphered words read in their sentences
+# R5053: Ludwig Camerarius to Axel Oxenstierna, The Hague, 18/28 March 1625
 
-Clear Latin of the copy around each run, with the run replaced by its reading in braces. `{word}` = the decode spells the word; `{word~}` = read with one or two numbers that do not give the expected letter (listed in runs.tsv, note column); `[x]` = letters lost at a cut edge or in the gutter, supplied from the sense; `{[...]}` = run not read. English for the enciphered words follows each line. Cipher runs: 38; strict (decode = reading): 19; read with corrections or gaps: 15; not read: 4.
+Runs of numbers: 38. Given by the key: 29, namely 27 on the copy's own numbers (no mark) and 2 with lost numbers taken from the print (⁺). Words taken from the print: 9 (°). Open: 0.
 
-- P2 run 01: {bellum} inter Gedeonem et Sosthenem esse  
-  English: war
-- P2 run 02: ut Otto promoveret inter illos {reges} pacis potius negotium  
-  English: kings
-- P3 run 03: motum tandem suscepisse {[...]}. Si tamen promissa  
-  English: (not read; decodes hae??onaele?)
-- P3 run 04: ex[...] sequitur, {[...]}  
-  English: (not read; decodes rec?)
-- P3 run 05: {[...]}  
-  English: (not read; decodes perabet)
-- P3 run 06: {[...]}  
-  English: (not read; decodes fama?)
-- P3 run 07: quam antea {non parum}  
-  English: not a little
-- P3 run 08: {laesera[nt]~}  
-  English: had harmed
-- P3 run 09: Ulysses vero si {fallet~} habebit  
-  English: deceives
-- P3 run 10: quod plerique in {Saxonia} et inprimis Siculi  
-  English: Saxony
-- P3 run 11: ab ipso {alieni~} sunt  
-  English: estranged
-- P3 run 12: de exitu jam forte absoluti {conventus} sum sollicitus  
-  English: assembly, congress
-- P3 run 13: Interim cum {Anstrutero~} exactius agam  
-  English: Anstruther (dat./abl.)
-- P3 run 14: transferendi a Gedeone ex inopinato {belli} in Sicambriam  
-  English: of the war
-- P3 run 15: Miror et indignor fere Dn. {Spensium} nondum ex Cypro venire  
-  English: Spens (acc.)
-- P4 run 16: Asserit firmissime, Ulyssem {syncere} agere  
-  English: sincerely
-- P4 run 17: Ulyssem syncere {agere} omnia  
-  English: to act
-- P4 run 18: et causam properatam {conscriptionis~}  
-  English: of the levy
-- P4 run 19: conscriptionis {militum} unam veramque fuisse  
-  English: of soldiers
-- P4 run 20: tum ut {Tillium} cohiberet  
-  English: Tilly (acc.)
-- P4 run 21: tum ut Ordines vicinae {Saxoniae~} ad officium cogeret  
-  English: of Saxony
-- P4 run 22: Gedeoni Lentulum sine fraude {amicum} facile etiam laturum  
-  English: friend
-- P4 run 23: longa sit Sc. Africano ultra {mare}  
-  English: sea
-- P4 run 24: ultra mare {profectio} simul atque hic in procinctu fuisset  
-  English: departure
-- P4 run 25: tum {Tillium~} cum omnibus copiis  
-  English: Tilly (acc.)
-- P4 run 26: cum omnibus copiis in {Saxoniam~} irruiturum fuisse  
-  English: Saxony (acc.)
-- P4 run 27: nisi {conventus} in Saxonia obstitisset  
-  English: assembly, congress
-- P4 run 28: conventus in {Saxonia~} obstitisset  
-  English: Saxony
-- P4 run 29: ad quem Ulysses properaverit. {Anstruterus~} se ideo ad Herum in Cyprum redire dicit  
-  English: Anstruther
-- P4 run 30: ut ne in posterum tot {regibus} ac principibus  
-  English: kings (dat./abl.)
-- P4 run 31: Tum maiori cum spe et {foedus~} tractari commune  
-  English: alliance
-- P4 run 32: et {conventum~} illum Hagae destinatum celebrari posse  
-  English: assembly (acc.)
-- P4 run 33: conventum illum {Hagae} destinatum  
-  English: at The Hague
-- P4 run 34: ubi interea {arma} in parato sint  
-  English: arms
-- P4 run 35: Misisse iam Ulyssem ingentem vim {pecuniae}  
-  English: of money
-- P4 run 36: vim pecuniae {Hamburgum~}  
-  English: to Hamburg
-- P4 run 37: Facturum pro {repub[lica]~} omnia  
-  English: the commonwealth
-- P4 run 38: De Principe {Vinariensi~} nihil adhuc explorare potui  
-  English: of Weimar (abl.)
+The clear Latin is that of the printed edition, M. G. Schybergson, *Sveriges och Hollands diplomatiska förbindelser 1621-1630* (Helsingfors 1881), transcribed from its page images; it was not compared word for word with the Uppsala copy. The words in numbers were read on the copy and compared with the print.
+
+Two marks show what the edition gave:
+
+- ⟦word⟧, no mark: a word written in numbers; the key gives every letter from the copy's own numbers (u = v, i = j = y; capitals and word division ours).
+- ⟦word⟧⁺: the key gives every letter, but one or more numbers are lost on the photograph and were taken from the print (`runs.tsv` names them).
+- ⟦word⟧°: the key does not give this word, because a number gives another letter; the word is the one printed beside the numbers in 1881.
+- Where groups are joined in one pair of brackets, they take the weaker mark (° before ⁺ before none).
+- An open word is a hole in its place.
+- Round brackets after a cover name, e.g. Menelai (regis Angliae), are the editor's of 1881.
+- English: translation_R5053.md.
+
+## Letter of 18/28 March 1625 (Schybergson no. XX, pp. 179-183)
+
+S. P. Illustris ac Generose Domine. Vix hodie fasciculum pro more tabellario miseram, iisque iam Amstelrodanum discesserat, cum binae Ill. Gen:tis tuae 30 Jan. et 10 Febr. datae mihi sunt redditae, una cum adiunctis, quae inter vicinos Reges ultro citroque acta fuerunt. Advenit eodem fere momento ex Tuscia (Dania) Menelai (regis Angliae) Legatus, qui tamdiu fuit in aula Ulyssis (regis Daniae). Sane praeter nostram spem. Nam maluissemus hunc isthic consistere, quod et in mandatis ab Hero suo habuit. Sed duo Cursores ex Sicilia (Anglia) ad illum missi sero nimis venerunt, cum ille iam ex Tuscia (Dania) discessisset. Posterior etiam aberravit in itinere, ut quas habuit litteras, illi tradere non potuerit. Vix alloqui Legatum potui, et temporis angustia prohibet accurate cuncta explorare ac perscribere. Has tamen celeriter per peculiarem hominem Amstelrodamum submittere volui, si forte ordinarium cursorem adhuc offendant, ut una cum priori fasciculo in Biscaiam (Sueciam) perveniant.
+
+Ex paucis verbis, quae cum Legato permutavi, haec obiter animadverti. Asserit firmissime, Ulyssem (regem Daniae) ⟦syncere agere⟧ omnia, et causam properatae ⟦conscriptionis militum⟧° unam veramque fuisse, tum ut ⟦Tillium⟧ cohiberet, tum ut Ordines vicinae ⟦Saxoniae⟧° ad officium cogeret, qui alias nihil facturi sint nisi tali ratione instituta. Gedeoni (regi Sueciae) Lentulum (regem Angliae) sine fraude ⟦amicum⟧ facile etiam laturum, ut ipse quoque pari modo iuvandi Remp. in laudabili suo proposito pergat. Sed cum hoc non amplius in obscuro fuerit et longa sit Sc. Africano ultra ⟦mare profectio⟧ simul atque hic in procinctu fuisset, tum ⟦Tillium⟧° cum omnibus copiis in ⟦Saxoniam⟧° irruiturum fuisse. Libenter Lentulum (regem Daniae) cum Gedeone (rege Sueciae) prius collocuturum fuisse, nisi ⟦conventus⟧ in ⟦Saxonia⟧° obstitisset. ad quem Ulysses (Rex Daniae) properaverit.
+
+⟦Amstruterus⟧ se ideo ad Herum in Cyprum (Angliam) redire dicit, quod hunc velit impellere, ut ne in posterum tot ⟦regibus⟧ ac Principibus nudis litteris aut verbis se satisfacere posse putet, sed re ipsa praestet, quod promittit. Nisi hoc ante omnia fundamentum securum et solidum sit, cetera omnia ubique locorum frustra construi. Tum maiori cum spe et ⟦foedus⟧° tractari commune, et ⟦conventum⟧ illum ⟦Hagae⟧ destinatum celebrari posse. Nihil in mora periculi, ubi interea ⟦arma⟧ in parato sint. Misisse iam Ulyssem (regem Daniae) ingentem vim ⟦pecuniae Hamburgum⟧, conscribi eius nomine 10 millia peditum, 4000 Equitum. Praetextum esse metum a Gedeone (rege Sueciae), cum huius consensu. Facturum pro ⟦Repub⟧ omnia, modo Ucalegon (rex Angliae) fidem servet. Si Sc. Africanus (rex Sueciae) seorsim alicubi pro eadem fortunam tentare velit, nihil sibi gratius fore, et applausurum eius coeptis.
+
+De Principe ⟦Vinariensi⟧° nihil adhuc explorare potui, sed ex huius fratre, quem ex hoc loco ille nuper ad se accersivit, audivimus, illum expressis verbis stipulatum nunquam aut contra Gedeonem (regem Sueciae) aut contra Davidem (regem Bohemiae) se iturum esse. Ipse quoque suspicor, Lentulum (regem Daniae) ex aemulatione motum tandem suscepisse ⟦haec consilia⟧°; si tamen promissa exsequitur ⟦recuperabit famam⟧° quam antea ⟦non parum laeserat⟧⁺. Interim Gedeonem (regem Sueciae) progressurum in heroicis suis institutis certi sumus. Ulysses (rex Daniae) vero si ⟦fallet⟧ habebit iratum Deum, inimicum Menelaum (regem Angliae) offendet Periclem (principem Auraicum) et Venetos (Ordines Hollandicos) cum magno suo incommodo. In hoc uno non exiguum impedimentum inveniet, quod plaerique in ⟦Saxonia⟧ et inprimis Siculi (civitates hanseaticae) ab ipso ⟦alieni⟧ sunt, unde de exitu iam forte absoluti ⟦conventus⟧ sum sollicitus. Propediem intelligemus et haec quoque planius ac certius. Interim cum ⟦Amstrutero⟧ exactius agam, et cuncta quae indagavero, proxime diligenter perscripturus sum. Nunc temporis brevitas me constringit, et negotiorum moles me distrahit, cum etiam in Siciliam (Angliam) nunc quaedam nobis expedienda sint.
+
+Josephus (Camerarius) adhuc semper ad primum illum propositum respicit, transferendi a Gedeone (rege Sueciae) ex inopinato ⟦belli⟧ in Sicambriam (Silesiam). Nam si vicinum haberet Alexandrum (Bethlen Gabor) ad eundem scopum tendentem, certe Severus (Caesar) exiguo tempore cunctarum victoriarum fructum amissurus esset, cum hoc tempore ab Alcimo (rege Hispaniae) tot locis distracto nihil subsidii expectare possit. Uterque etiam, et Sc. Africanus (rex Sueciae) et Spartacus (Bethlen Gabor) facile Sosthenem (regem Poloniae) cohercere possent. Nec dubium est, illo casu magnam Antoniae (Poloniae) partem ad ipsos accessuram esse. Miror et indignor fere, Dn. ⟦Spensium⟧ nondum ex Cypro (Anglia) venire. Lente ibi procedunt omnia, et Menelai (regis Angliae) variabile est ingenium: a quo saepe plus timeo, quam a tota potentia hostium. In his tam variis circumstantiis valde incommode accidit, quod Constans (princeps Auraicus) periculose aegrotat. Nihilominus tamen et cum hoc, et cum Areopagitis (Ordinibus Belgicis) iterum de tota re in arcano communicaturi sumus. Sed hoc scio, hos repetituros prius consilium, cuius capita proxime transmisi. Spero illa in Sicilia (Anglia) approbata esse, et secundum ea communes deliberationes instituendas esse censeo. Grave erit Menelao (regi Angliae), fateor, si Jubam (Mansfeldium) quoque sustentare diutius velit, triplex onus, sed mallem sumptus in hunc factos Gedeoni (regi Sueciae) conferri. Sed de his omnibus, ut dixi, scribam volente Deo fusius septimana proxima.
+
+Nunc hoc tantum addo ad quaestionem mihi propositam, sed sub fide silentii. Nam ipse Fabius (Radzivilius) per fidum hominem, sincere, ut spero, perquisivit, num forte Eutropius (rex Bohemiae) censeret e re sua ⟦bellum⟧ inter Gedeonem (regem Sueciae) et Sosthenem (regem Poloniae) esse. Nam hoc durante ex Antonia (Polonia) non adeo magnum militum numerum in Ungariam (Germaniam) mitti posse. Sed nos simpliciter suasimus, ut Otto (Radzivilius) promoveret inter illos ⟦reges⟧ pacis potius negotium. Quod illum facturum confide. Certe litteras ab ipso magno cum desiderio expectamus quae si venerint, plura de his rebus communicaturus sum. Nam monuimus Fabium (Radzivilium), ut Evangelicis etiam in Antonia (Polonia) prospiceret, quod aliter fieri nequeat, quam salva communione sanctorum inter illos in universum, ubi ubi etiam locorum sint. Cunctis enim pariter Peregrinum (Papam), Severum (Caesarem) et Alcimum (regem Hispaniae) minari eandem perniciem. Ipsum quidem Ottonem (Radzivilium) egregio in Remp. esse affectu, confirmarunt, qui ab eo ad nos venerunt, et hoc pollicentur etiam eius litterae quas ad Davidem (regem Bohemiae) et Periclem (principem Auraicum) scripsit. Sed secreto haec habenda sunt, ne tanto viro fraudi sint.
+
+Alteram v. quaestionem illam, an ipse bellum in Sardinia (Livonia) consultum putet, proponemus, quando idonea erit occasio. Certe hanc auccupabor, quantum potero. Nullus enim mihi labor iucundior est, quam ille, quem Gedeonis (regis Sueciae) causa suscipio. Cuius salutem divinae tutelae, meque eius clementiae ardentissimis votis, simul Ill. Gen:ti T. humiliter commendo. Loco solito, 18/28 Martii anno 1625. ὡς ταχιστα. Venetis (Ordinibus) gratissima fuit Sc. Africani oblatio illa 4000 mill: Quae huic procul dubio libenter relicturi essent, si eius expeditio illa in Sicambriam (Silesiam) procederet.
+
+In tergo: [Illustr]i ac Generoso D:no, D:n[o] Axelio Oxenstiern, S. R. M:tis Regnique Suecorum Cancellario, Libero Baroni, Equ. Aur. etc. Domino et Patrono suo summa obs. col.
+

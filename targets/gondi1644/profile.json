@@ -1,0 +1,147 @@
+{
+ "schema_version": 1,
+ "target": "gondi1644",
+ "title": "Giovanni Battista Gondi, Venice, 6 July 1644 (BNCF Autografi Palatini IV/77): the key, from the period gloss",
+ "documents": [
+  {
+   "id": "bncf-pal-iv-77",
+   "read": "not applicable",
+   "shelfmark": "Firenze, Biblioteca nazionale centrale, Autografi Palatini IV/77",
+   "date": "6 July 1644",
+   "year": 1644,
+   "country": "Italy",
+   "route": "Giovanni Battista Gondi -> Leopoldo de' Medici (addressee from the BNCF metadata)",
+   "places": {
+    "from": "Venice",
+    "to": "Florence"
+   },
+   "language": "Italian",
+   "pages": 4,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Period gloss over all the cipher on 1r-2v."
+   },
+   "length": {
+    "tokens": 542,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription_2r2v.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BNCF images via Internet Culturale (links only)",
+    "image_quality": "good",
+    "notes": "Only 2r-2v transcribed; one pass."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic",
+   "nomenclator"
+  ],
+  "summary": "Contiguous digits; one or two digits stand for one or two letters each, an accent doubles, a bar marks a word, 2xx are words and names.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 35,
+  "digit_groups": {
+   "separation": "contiguous"
+  },
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words",
+    "titles",
+    "names"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Interlinear gloss on the letter",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22",
+  "human_role": "Brice Dudout chose the lead list and set the rules (hashes before measuring, permuted controls). Claude Opus 5.6 transcribed, aligned, tested and read. No human checked the signs or the reading.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agent run by Brice Dudout"
+  ]
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "manual reconstruction"
+   ],
+   "what": "Key read from the gloss on 1r-1v and hashed.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Compared once with the gloss of 2r-2v (542 units): 0.880, best of 200 permuted keys 0.557.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "read from existing decipherment",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified",
+   "catalogue correction"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "the interlinear decipherment of the time; the key was taken from it",
+    "date": "1644"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and gloss of 2r-2v transcribed; key taken from the gloss of 1r-1v; sender corrected",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "lead 1559"
+   }
+  ],
+  "method_basis": "The key is taken from the period gloss between the lines; the content is that gloss (existing). No reading of ours is claimed.",
+  "key_file": "key.tsv"
+ }
+}

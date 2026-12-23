@@ -2,6 +2,13 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "shobrook",
+   "name": "Jonathan Shobrook",
+   "kind": "person",
+   "url": "https://doi.org/10.5281/zenodo.24426552",
+   "note": "Published a partial decipherment of Gianfrancesco Gonzaga's cipher letter of 24 January 1439 (catalogue 2946) with transcription, key and controls, Zenodo, 21 Nov 2026, before the work in targets/gonzaga1439."
+  },
+  {
    "id": "benhammersley",
    "name": "Ben Hammersley",
    "kind": "person",
@@ -585,6 +592,15 @@
     "M. L. Doglio"
    ],
    "note": "Editor of Fulvio Testi, Lettere, 3 vols (Bari, Laterza 1967, Scrittori d'Italia 236-238)."
+  },
+  {
+   "id": "schybergson",
+   "name": "M. G. Schybergson",
+   "kind": "historical",
+   "aliases": [
+    "Schybergson"
+   ],
+   "note": "Editor of Sveriges och Hollands diplomatiska förbindelser 1621-1630 (Helsingfors 1881), which prints Camerarius's letters to Oxenstierna with the cipher numbers and their meaning; copies and key from Prof. S. F. Hammarstrand (camerarius1625)."
   },
   {
    "id": "meister",
@@ -2714,6 +2730,12 @@
    "note": "Published the cipher key and identified the ophthalmia heading and urgency formulas."
   },
   {
+   "id": "hstam",
+   "name": "Hessisches Staatsarchiv Marburg (HStAM)",
+   "kind": "archive",
+   "note": "Archival key sheets and readings filed with the captured Brunswick papers (Best. 3); images from the Arcinsys digital copy (arcinsys.hessen.de)."
+  },
+  {
    "id": "anom",
    "name": "Archives nationales d'outre-mer (ANOM), Aix-en-Provence",
    "kind": "archive",
@@ -3468,7 +3490,7 @@
   "github": ["jgs"],
   "url": "https://github.com/jgs",
   "aliases": ["jgs"],
-  "note": "GitHub contributor, credited as Anxo (@jgs) as he asks (issues #2037 and #2058, 13 Dec 2026). Le Figaro CRAD 10 Sep 1896 (figaro1896crad): 37-shift cycle and reading, with a solver script; Jean X. Z. 2 Sep 1876 (figaro1876jean): the DIX PAUL key matched and a partial reading. Works with OpenAI Codex (GPT-6). Müller's contributor list gives his surname; he chose not to use it here. Issue #2039 (13 Dec 2026): the second L. C. 15 key of Le Figaro, 1881-82 (figaro1881lc15b, catalogue 5689, 5691, 5692, 5693, 5701, 5738)."
+  "note": "GitHub contributor, credited as Anxo (@jgs) as he asks (issues #2037 and #2058, 13 Dec 2026). Le Figaro CRAD 10 Sep 1896 (figaro1896crad): 37-shift cycle and reading, with a solver script; Jean X. Z. 2 Sep 1876 (figaro1876jean): the DIX PAUL key matched and a partial reading. Works with OpenAI Codex (GPT-6). Müller's contributor list gives his surname; he chose not to use it here. Issue #2039 (13 Dec 2026): the second L. C. 15 key of Le Figaro, 1881-82 (figaro1881lc15b, catalogue 5689, 5691, 5692, 5693, 5701, 5738). Issue #2052 (12 Dec 2026): KSV, 16 July 1885 (figaro1885ksv, catalogue 5918): key and reading from the ciphertext alone. Issue #2053 (12 Dec 2026): PO, 23 Oct 1889 (figaro1889po, catalogue 5884): Müller's POYA key matched independently, after Reinhard's publication of 25 Nov 2026."
  },
  {
   "id": "vijay",
@@ -3572,7 +3594,7 @@
   "aliases": [
    "yakinopilsindaco"
   ],
-  "note": "Issue #2706 (18 Dec 2026): Cardinal Giovanni Salviati to Francesco Olivo, Ferrara, 14 Oct 1547 (ASF Mediceo del Principato 385 c. 49r, catalogue 2564, targets/salviati1547): transcription, the match with Meister's printed key no. 55, the decode and the reading, made with AI agents (Google Gemini, Anthropic Claude, OpenAI Codex) under his direction. Credit form confirmed in the issue."
+  "note": "Issue #2706 (18 Dec 2026): Cardinal Giovanni Salviati to Francesco Olivo, Ferrara, 14 Oct 1547 (ASF Mediceo del Principato 385 c. 49r, catalogue 2564, targets/salviati1547): transcription, the match with Meister's printed key no. 55, the decode and the reading, made with AI agents (Google Gemini, Anthropic Claude, OpenAI Codex) under his direction. Credit form confirmed in the issue. Issue #2812 (19-22 Dec 2026): Giovanni Lanfredini, Lyon, 30 July 1537 (ASF Mediceo del Principato 333 c. 225, catalogue 2333, targets/lanfredini1537): transcription, key from the ciphertext alone, reading and translation, 59 of 62 cipher words (credited, solution), and the key table DECODE R6000 (credited, identification); CC BY 4.0."
  },
  {
   "id": "ira-intelligence-1921",
@@ -3605,6 +3627,26 @@
   "kind": "historical",
   "url": "https://archive.org/details/collectionoforig01cart/page/n105/mode/2up",
   "note": "Printed the interlinear decipherment of Digby to Ormonde, 26 September 1645, in A Collection of Original Letters and Papers I (1739), pp. 91–95."
+ },
+ {
+  "id": "simson",
+  "name": "Bernhard Eduard Simson",
+  "kind": "historical",
+  "url": "https://archive.org/details/urkundenundacten02berluoft",
+  "aliases": [
+   "B. E. Simson"
+  ],
+  "note": "Editor of Urkunden und Actenstücke zur Geschichte des Kurfürsten Friedrich Wilhelm von Brandenburg II (1865), which prints Croissy's despatches from Cleves of 1666 from the French archive."
+ },
+ {
+  "id": "pages-g",
+  "name": "Georges Pagès",
+  "kind": "historical",
+  "url": "https://archive.org/details/legrandlecteur00pag",
+  "aliases": [
+   "G. Pagès"
+  ],
+  "note": "Historian; Le Grand Électeur et Louis XIV (1905) prints passages of Croissy's despatches from Cleves of 1666."
  },
  {
   "id": "warburton",
@@ -3741,6 +3783,13 @@
   "note": "Commenter on Klaus Schmeh's Cipherbrain blog, post of 19 May 2022 (comment 4): viele Bussis and Mein Verl on the postcard of 9 June 1914 (munichpostcard1914)."
  },
  {
+  "id": "rothwell",
+  "name": "Colonel J. S. Rothwell",
+  "bio": "Worked out part of the key to Lord Digby's two cipher letters of 1645 and printed it in 1894.",
+  "kind": "historical",
+  "note": "HMC Portland III (1894), pp. xi-xiii: partial key and partial reading of the letters of 4 July and 12 August 1645 (digby1645)."
+ },
+ {
   "id": "johansson",
   "github": ["OrjanLax345"],
   "name": "Vincent Johansson",
@@ -3861,6 +3910,12 @@
    "HDecode"
   ],
   "note": "Issue #2902 and PR #2947 (16-21 Dec 2026), working as HDecode with AI models (Claude Opus 5.5, OpenAI GPT-6.3 Astra and Codex, DeepSeek V4.1 and GLM 5.3 in GitHub Copilot): new transcriptions, new sign values and a fuller reading of Pandolfini's cipher letters MAP LXXII 307, 309, 310, 311 and 322 (pandolfini1514, key v7), with hand drawings of disputed signs. Issue #3035 (22 Dec 2026): key recovered from the ciphertext, transcription, reading and translation of Thököly's letter of 12 October 1682 (thokoly1682, part of catalogue 1230), with Claude Code. Credited as asked: Attila Kormos (aiasz), https://aiasz.hu/history/ and, for thokoly1682, https://aiasz.hu/thokoly-1682/. Texts CC BY 4.0."
+ },
+ {
+  "id": "neidhardt",
+  "name": "Werner Neidhardt (HfV)",
+  "kind": "person",
+  "note": "Hessische familiengeschichtliche Vereinigung, Darmstadt; volunteer photographs of Stadtarchiv Darmstadt, 45/57 (Landsberg) Nr. 23 (Nov 2026), used for becker1865."
  }
 ]
 }

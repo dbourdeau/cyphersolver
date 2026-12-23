@@ -1,6 +1,6 @@
 # este1585 - reading of BnF, Cinq Cents de Colbert 338, p. 513 (cipher block, end of line 7 to line 13, letter of 2 January 1585)
 
-**Read in part** (13 Nov 2026): **47 words: 38 certain, 5 probable, 0 restored, 4 unresolved = 91.5%** (counted by script). **The
+**Read in part** (13 Nov 2026; **updated 21 Dec 2026, #2991**): **47 words: 41 certain, 2 probable, 0 restored, 4 unresolved = 87.2% strict** (counted by script; up from 39/47 = 83.0% after `y = [Espagne]` at PR #557, and 38/47 = 80.9% originally). **+2 words promoted to certain**: `fortifiant` (`eqtt = f`) and `expres` (beta-like `rl = x`), both directly attested by the contemporary left-margin decipherment on this very page (`fortiffiant`, `exprès`; same rule as `y = [Espagne]`). The opening three groups (`sin [Roy] o nmi`) and lone `x` after `Longl` stay unresolved after re-inspection of the zoomed scan `btv1b10033937d/f270`. **The
 block was already deciphered at the time**: a contemporary decipherment runs down the left margin (partly lost in the binding). We
 looked at it only after our transcription was frozen and the no-measurement decision recorded; it agrees with our reading word for
 word where both are legible. This page adds no new text; it confirms the key (and gives "Espaigne" for the code word y).
@@ -9,8 +9,8 @@ Conventions as in `reading-p517.md`. Decryption: `decryption-p513.txt` (K-C02 un
 
 ## Word list (as counted)
 
-‹sin› ‹[Roy]o› ‹nmi› qu'en {[Espagne]} le sieur de {Longlée} ‹x› {m'avise} qu'ils font praticques si l'eglise
-changeoit de pasteur {fortifiant} leur desaings et afoiblisant ceuls des autres et qu'a esté envoié ici ordre {expres} et [pour] ce que
+‹sin› ‹[Roy]o› ‹nmi› qu'en [Espagne] le sieur de {Longlée} ‹x› {m'avise} qu'ils font praticques si l'eglise
+changeoit de pasteur fortifiant leur desaings et afoiblisant ceuls des autres et qu'a esté envoié ici ordre expres et [pour] ce que
 c'est chose tant importante [pour] le seruice du [Roy]
 
 ## Why each probable word is probable

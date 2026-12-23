@@ -139,6 +139,78 @@
 <!-- texts:start -->
 <h2 id="texts">Full texts</h2>
 <p>The transcription and the decryption of every document on this page, so that the reading can be used and checked. Short files are shown here; all are in the repository.</p>
+<h3>Olney, Secretary of State, to Allen Thomas, Caracas, 8 Feb 1896 (British settlements in the disputed territory)</h3>
+<p>The Secretary of State asks the minister at Caracas for publications and charts showing the British settlements between the Essequibo and the Schomburgk line: when they were made, and how many settlers.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_olney_1896-02-08.txt">ciphertext_olney_1896-02-08.txt</a></p><pre translate="no"># Olney, Secretary of State, to Allen Thomas, Caracas, 8 Feb 1896 (British settlements in the disputed territory)
+# NARA M79 roll 47 frame 0242 (copy of the cipher in Thomas&#x27;s No. 50 of 11 Feb 1896); clear copy M77 roll 174 frames 0206-0207
+# tokens as transmitted, in order; words in clear as written; ? = digit not legible
+49236 me 38443 any 45355 or 19896 49814 what 10813 18420 49490 There 41103 13982 Essequibo line and Schomburgk line when 49490 308405 41133 of 49493 12899 42691 41681 26746 28394 25361</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/decryption_olney_1896-02-08.txt">decryption_olney_1896-02-08.txt</a></p><pre translate="no"># Olney, Secretary of State, to Allen Thomas, Caracas, 8 Feb 1896 (British settlements in the disputed territory)
+# the Department&#x27;s clear copy, set against the groups token by token (codebook number after correcting three slips of the cipher copy)
+49236	49236	send
+me		(clear)
+38443	38443	by next mail
+any		(clear)
+45355	45355	publications
+or		(clear)
+19896	19896	charts
+49814	49814	showing
+what		(clear)
+10813	10813	actual
+18420	18420	British
+49490	49490	settlements
+There		(clear)
+41103	41103	now
+13982	13982	are between
+Essequibo line and Schomburgk line when		(clear)
+49490	49490	settlements
+308405	38405	were made	(the copy has six digits; a stray 0)
+41133	41132	number	(the copy has 41133, &quot;My number&quot;)
+of		(clear)
+49493	49492	settlers	(the copy has 49493, &quot;Settles&quot;)
+12899	12899	and other
+42691	42691	particulars
+41681	41681	official
+26746	26746	documents
+28394	28394	especially
+25361	25361	desirable</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
+
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
+
+**Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
+
+**Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
+
+**Lee, Havana, 25 Jan 1898.** &quot;**Yesterday at an interview authorities profess to think United States has ulterior purpose** in **sending ship; say it will obstruct autonomy, produce excitement** and **most probably demonstration; ask** that **it is not done until they get instructions from Madrid, and say that if for friendly motives** as **claimed, delay unimportant.**&quot; (Printed in clear in FRUS 1898, no. 991, without &quot;Yesterday&quot;.)
+
+**Lee, Havana, 25 Jan 1898, second telegram.** &quot;**Ship quietly arrived eleven o&#x27;clock A.M. to-day; no demonstration so far.**&quot; The ship is the USS *Maine*. (Printed in clear in FRUS 1898, no. 992.)
+
+**Woodford, Madrid, to Secretary Sherman, 27 Jan 1898.** &quot;**Spanish government appreciate friendly character** of **visit of the Maine** to **Havana and will return** the **courtesy** by **sending Spanish ships** to **principal ports** of **the United States.**&quot; The groups were sent with their digits rearranged (d1 d5 d4 d2 d3, the rearrangement Weber describes from a Paris telegram of June 1898). The text is in Woodford&#x27;s confirmation, despatch No. 131, printed in FRUS 1898, no. 1003.
+
+**Lee, Havana, to Assistant Secretary Day, 10 Feb 1898.** &quot;**Captain Governor-General returned yesterday, met with no success of any sort, Spaniards everywhere unfriendly, rumors** of **coming demonstration against** him **here; [I] think** him **excellent man but in unfortunate position, three serious combats reported within** a **week, in each insurgents victorious.**&quot;
+
+**Dent (consul), Kingston, to Adee, 4 Apr 1898.** &quot;Cable received negotiating **referring to my dispatch of** March **29th: approximately twelve thousand tons coal which are available Jamaica. I have sounded colonial governor** and **colonial secretary: feel disposed to permit both nations [to] coal war vessels unless instructed to contrary** by **British government. Governor promises cable** for **instructions** and **advise me. I have to suggest the advantage of taking option** on **coal before hostilities have commenced, being both control over** and **lower cost.**&quot;
+
+**Lee, Havana, 8 Apr 1898 (two telegrams).** &quot;**Have not arranged. No necessity for trip** Adula.&quot; and &quot;**Submarine defence Manzanillo** and **Santiago complete.**&quot; The groups carry 450 added. The clerk subtracted it on the forms.
+
+**Dent, Kingston, to Adee, 20 Apr 1898.** &quot;**Manager Direct West Indies cable advises was an error about the cable** to **St Thomas; it has not been taken out** Ponce **but only joined in a house there and is worked direct Kingston St Croix without office** Ponce **office** and **censorship** at **San Juan on the other cable.**&quot;
+
+**Dent, Kingston, to Adee, 21 Apr 1898.** &quot;**Arranged to put** Rowan **in Cuba cable immediately if War Dept approves and ask them mail me in the morning several sets military maps Cuba.**&quot; This is Lieutenant Andrew S. Rowan&#x27;s journey to the Cuban insurgents, the &quot;message to Garcia&quot;.
+
+**Hanna (consul at San Juan, then at St Thomas), to Secretary Day, 21 Apr 1898.** &quot;**Will you allow seventy-five dollars monthly to assist employing British consular clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.**&quot; Every group of Hanna&#x27;s copy has a meaning from the Department&#x27;s decoded copy (&quot;Deciphered by Chief Clerk&quot;) and was read by eye in the codebook. The reply, quoted by Hanna, was &quot;Allowed temporarily&quot;.
+
+**Dent, Kingston, to Day, 24 Apr 1898.** The telegram gives, in clear, the Jamaica neutrality proclamation. It ends in code: &quot;**coal provision is evasive, not according to statement of Colonial Secy in my telegram of 16th.**&quot;</pre></details>
 <h3>Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896</h3>
 <p>Asks that the minister at Madrid be told by cable to ask once more for suspension of the customs proceedings (Hidalgo levy).</p>
 <details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_springer_1896-11-13.txt">ciphertext_springer_1896-11-13.txt</a></p><pre translate="no"># Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896
@@ -157,9 +229,281 @@ of		(clear)
 44731	44731	the proceedings</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
+
+**Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
+
+**Lee, Havana, 25 Jan 1898.** &quot;**Yesterday at an interview authorities profess to think United States has ulterior purpose** in **sending ship; say it will obstruct autonomy, produce excitement** and **most probably demonstration; ask** that **it is not done until they get instructions from Madrid, and say that if for friendly motives** as **claimed, delay unimportant.**&quot; (Printed in clear in FRUS 1898, no. 991, without &quot;Yesterday&quot;.)
+
+**Lee, Havana, 25 Jan 1898, second telegram.** &quot;**Ship quietly arrived eleven o&#x27;clock A.M. to-day; no demonstration so far.**&quot; The ship is the USS *Maine*. (Printed in clear in FRUS 1898, no. 992.)
+
+**Woodford, Madrid, to Secretary Sherman, 27 Jan 1898.** &quot;**Spanish government appreciate friendly character** of **visit of the Maine** to **Havana and will return** the **courtesy** by **sending Spanish ships** to **principal ports** of **the United States.**&quot; The groups were sent with their digits rearranged (d1 d5 d4 d2 d3, the rearrangement Weber describes from a Paris telegram of June 1898). The text is in Woodford&#x27;s confirmation, despatch No. 131, printed in FRUS 1898, no. 1003.
+
+**Lee, Havana, to Assistant Secretary Day, 10 Feb 1898.** &quot;**Captain Governor-General returned yesterday, met with no success of any sort, Spaniards everywhere unfriendly, rumors** of **coming demonstration against** him **here; [I] think** him **excellent man but in unfortunate position, three serious combats reported within** a **week, in each insurgents victorious.**&quot;
+
+**Dent (consul), Kingston, to Adee, 4 Apr 1898.** &quot;Cable received negotiating **referring to my dispatch of** March **29th: approximately twelve thousand tons coal which are available Jamaica. I have sounded colonial governor** and **colonial secretary: feel disposed to permit both nations [to] coal war vessels unless instructed to contrary** by **British government. Governor promises cable** for **instructions** and **advise me. I have to suggest the advantage of taking option** on **coal before hostilities have commenced, being both control over** and **lower cost.**&quot;
+
+**Lee, Havana, 8 Apr 1898 (two telegrams).** &quot;**Have not arranged. No necessity for trip** Adula.&quot; and &quot;**Submarine defence Manzanillo** and **Santiago complete.**&quot; The groups carry 450 added. The clerk subtracted it on the forms.
+
+**Dent, Kingston, to Adee, 20 Apr 1898.** &quot;**Manager Direct West Indies cable advises was an error about the cable** to **St Thomas; it has not been taken out** Ponce **but only joined in a house there and is worked direct Kingston St Croix without office** Ponce **office** and **censorship** at **San Juan on the other cable.**&quot;
+
+**Dent, Kingston, to Adee, 21 Apr 1898.** &quot;**Arranged to put** Rowan **in Cuba cable immediately if War Dept approves and ask them mail me in the morning several sets military maps Cuba.**&quot; This is Lieutenant Andrew S. Rowan&#x27;s journey to the Cuban insurgents, the &quot;message to Garcia&quot;.
+
+**Hanna (consul at San Juan, then at St Thomas), to Secretary Day, 21 Apr 1898.** &quot;**Will you allow seventy-five dollars monthly to assist employing British consular clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.**&quot; Every group of Hanna&#x27;s copy has a meaning from the Department&#x27;s decoded copy (&quot;Deciphered by Chief Clerk&quot;) and was read by eye in the codebook. The reply, quoted by Hanna, was &quot;Allowed temporarily&quot;.
+
+**Dent, Kingston, to Day, 24 Apr 1898.** The telegram gives, in clear, the Jamaica neutrality proclamation. It ends in code: &quot;**coal provision is evasive, not according to statement of Colonial Secy in my telegram of 16th.**&quot;</pre></details>
+<h3>Lee, Havana, to the Department of State, 13 Mar 1897 (the prisoner Charles Scott)</h3>
+<p>Lee answers that no American named Francis Scott is in prison, that Charles Scott denies pleading guilty to any charge, and that he hopes for his release in a few days.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_lee_1897-03-13.txt">ciphertext_lee_1897-03-13.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 13 Mar 1897 (the prisoner Charles Scott)
+# NARA T20 roll 129 frame 0099; Lee&#x27;s clear confirmation frame 0133
+# tokens as transmitted, in order; words in clear as written; ? = digit not legible
+No american in Prison here name Francis Scott 19879 48812 25041 43510 32102 53153 19827 33561 30371 46794 in 24194</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/decryption_lee_1897-03-13.txt">decryption_lee_1897-03-13.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 13 Mar 1897 (the prisoner Charles Scott)
+# period interlinear decipherment of the Department of State clerk, token by token (codebook number after removing any additive)
+No american in Prison here name Francis Scott		(clear)
+19879	19879	Charles
+48812	48812	Scot	(so the codebook and the clerk; Lee&#x27;s clear copy has the name, Scott)
+25041	25041	denies
+43510	43510	pleading
+32102	32102	guilty
+53153	53153	to any
+19827	19827	charge
+33561	33561	I hope
+30371	30371	for his
+46794	46794	release
+in		(clear)
+24194	24194	a few days</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
+
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
+
+**Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
+
+**Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
+
+**Lee, Havana, 25 Jan 1898.** &quot;**Yesterday at an interview authorities profess to think United States has ulterior purpose** in **sending ship; say it will obstruct autonomy, produce excitement** and **most probably demonstration; ask** that **it is not done until they get instructions from Madrid, and say that if for friendly motives** as **claimed, delay unimportant.**&quot; (Printed in clear in FRUS 1898, no. 991, without &quot;Yesterday&quot;.)
+
+**Lee, Havana, 25 Jan 1898, second telegram.** &quot;**Ship quietly arrived eleven o&#x27;clock A.M. to-day; no demonstration so far.**&quot; The ship is the USS *Maine*. (Printed in clear in FRUS 1898, no. 992.)
+
+**Woodford, Madrid, to Secretary Sherman, 27 Jan 1898.** &quot;**Spanish government appreciate friendly character** of **visit of the Maine** to **Havana and will return** the **courtesy** by **sending Spanish ships** to **principal ports** of **the United States.**&quot; The groups were sent with their digits rearranged (d1 d5 d4 d2 d3, the rearrangement Weber describes from a Paris telegram of June 1898). The text is in Woodford&#x27;s confirmation, despatch No. 131, printed in FRUS 1898, no. 1003.
+
+**Lee, Havana, to Assistant Secretary Day, 10 Feb 1898.** &quot;**Captain Governor-General returned yesterday, met with no success of any sort, Spaniards everywhere unfriendly, rumors** of **coming demonstration against** him **here; [I] think** him **excellent man but in unfortunate position, three serious combats reported within** a **week, in each insurgents victorious.**&quot;
+
+**Dent (consul), Kingston, to Adee, 4 Apr 1898.** &quot;Cable received negotiating **referring to my dispatch of** March **29th: approximately twelve thousand tons coal which are available Jamaica. I have sounded colonial governor** and **colonial secretary: feel disposed to permit both nations [to] coal war vessels unless instructed to contrary** by **British government. Governor promises cable** for **instructions** and **advise me. I have to suggest the advantage of taking option** on **coal before hostilities have commenced, being both control over** and **lower cost.**&quot;
+
+**Lee, Havana, 8 Apr 1898 (two telegrams).** &quot;**Have not arranged. No necessity for trip** Adula.&quot; and &quot;**Submarine defence Manzanillo** and **Santiago complete.**&quot; The groups carry 450 added. The clerk subtracted it on the forms.
+
+**Dent, Kingston, to Adee, 20 Apr 1898.** &quot;**Manager Direct West Indies cable advises was an error about the cable** to **St Thomas; it has not been taken out** Ponce **but only joined in a house there and is worked direct Kingston St Croix without office** Ponce **office** and **censorship** at **San Juan on the other cable.**&quot;
+
+**Dent, Kingston, to Adee, 21 Apr 1898.** &quot;**Arranged to put** Rowan **in Cuba cable immediately if War Dept approves and ask them mail me in the morning several sets military maps Cuba.**&quot; This is Lieutenant Andrew S. Rowan&#x27;s journey to the Cuban insurgents, the &quot;message to Garcia&quot;.
+
+**Hanna (consul at San Juan, then at St Thomas), to Secretary Day, 21 Apr 1898.** &quot;**Will you allow seventy-five dollars monthly to assist employing British consular clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.**&quot; Every group of Hanna&#x27;s copy has a meaning from the Department&#x27;s decoded copy (&quot;Deciphered by Chief Clerk&quot;) and was read by eye in the codebook. The reply, quoted by Hanna, was &quot;Allowed temporarily&quot;.
+
+**Dent, Kingston, to Day, 24 Apr 1898.** The telegram gives, in clear, the Jamaica neutrality proclamation. It ends in code: &quot;**coal provision is evasive, not according to statement of Colonial Secy in my telegram of 16th.**&quot;</pre></details>
+<h3>Lee, Havana, to the Department of State, 1 Dec 1897 (a conspiracy at Matanzas)</h3>
+<p>The consul at Matanzas reports a formidable conspiracy under the former civil governor, to proceed against Americans if the United States acts in favor of Cuban independence. The Senate was given a paraphrase in 1898, the usual way to protect a code.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_lee_1897-12-01.txt">ciphertext_lee_1897-12-01.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 1 Dec 1897 (a conspiracy at Matanzas)
+# NARA T20 roll 131 frame 0363; Department clear copy frame 0365; Lee&#x27;s clear confirmation frame 0381
+# tokens as transmitted, in order; words in clear as written; ? = digit not legible
+21742 22301 Matanzas 47211 30662 12792 56731 22207 54110 30660 20237 31735 52694 53149 44695 11746 12664 49752 10788 16440 52195 18742 54426 29686 23787 34963</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/decryption_lee_1897-12-01.txt">decryption_lee_1897-12-01.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 1 Dec 1897 (a conspiracy at Matanzas)
+# period interlinear decipherment of the Department of State clerk, token by token (codebook number after removing any additive)
+21742	21742	confidential
+22301	22301	consul of the United States at
+Matanzas		(clear)
+47211	47211	reports
+30662	30662	formidable
+12792	12792	and
+56731	56731	widespread
+22207	22207	conspiracy
+54110	54110	under
+30660	30660	former
+20237	20237	civil
+31735	31735	governor
+52694	52694	there
+53149	53149	to
+44695	44695	proceed
+11746	11746	against
+12664	12664	Americans
+49752	49752	should
+10788	10788	action
+16440	16440	be
+52195	52195	taken
+18742	18742	by
+54426	54426	United States
+29686	29686	in favor of
+23787	23787	Cuban
+34963	34963	independence</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
+
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
+
+**Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
+
+**Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
+
+**Lee, Havana, 25 Jan 1898.** &quot;**Yesterday at an interview authorities profess to think United States has ulterior purpose** in **sending ship; say it will obstruct autonomy, produce excitement** and **most probably demonstration; ask** that **it is not done until they get instructions from Madrid, and say that if for friendly motives** as **claimed, delay unimportant.**&quot; (Printed in clear in FRUS 1898, no. 991, without &quot;Yesterday&quot;.)
+
+**Lee, Havana, 25 Jan 1898, second telegram.** &quot;**Ship quietly arrived eleven o&#x27;clock A.M. to-day; no demonstration so far.**&quot; The ship is the USS *Maine*. (Printed in clear in FRUS 1898, no. 992.)
+
+**Woodford, Madrid, to Secretary Sherman, 27 Jan 1898.** &quot;**Spanish government appreciate friendly character** of **visit of the Maine** to **Havana and will return** the **courtesy** by **sending Spanish ships** to **principal ports** of **the United States.**&quot; The groups were sent with their digits rearranged (d1 d5 d4 d2 d3, the rearrangement Weber describes from a Paris telegram of June 1898). The text is in Woodford&#x27;s confirmation, despatch No. 131, printed in FRUS 1898, no. 1003.
+
+**Lee, Havana, to Assistant Secretary Day, 10 Feb 1898.** &quot;**Captain Governor-General returned yesterday, met with no success of any sort, Spaniards everywhere unfriendly, rumors** of **coming demonstration against** him **here; [I] think** him **excellent man but in unfortunate position, three serious combats reported within** a **week, in each insurgents victorious.**&quot;
+
+**Dent (consul), Kingston, to Adee, 4 Apr 1898.** &quot;Cable received negotiating **referring to my dispatch of** March **29th: approximately twelve thousand tons coal which are available Jamaica. I have sounded colonial governor** and **colonial secretary: feel disposed to permit both nations [to] coal war vessels unless instructed to contrary** by **British government. Governor promises cable** for **instructions** and **advise me. I have to suggest the advantage of taking option** on **coal before hostilities have commenced, being both control over** and **lower cost.**&quot;
+
+**Lee, Havana, 8 Apr 1898 (two telegrams).** &quot;**Have not arranged. No necessity for trip** Adula.&quot; and &quot;**Submarine defence Manzanillo** and **Santiago complete.**&quot; The groups carry 450 added. The clerk subtracted it on the forms.
+
+**Dent, Kingston, to Adee, 20 Apr 1898.** &quot;**Manager Direct West Indies cable advises was an error about the cable** to **St Thomas; it has not been taken out** Ponce **but only joined in a house there and is worked direct Kingston St Croix without office** Ponce **office** and **censorship** at **San Juan on the other cable.**&quot;
+
+**Dent, Kingston, to Adee, 21 Apr 1898.** &quot;**Arranged to put** Rowan **in Cuba cable immediately if War Dept approves and ask them mail me in the morning several sets military maps Cuba.**&quot; This is Lieutenant Andrew S. Rowan&#x27;s journey to the Cuban insurgents, the &quot;message to Garcia&quot;.
+
+**Hanna (consul at San Juan, then at St Thomas), to Secretary Day, 21 Apr 1898.** &quot;**Will you allow seventy-five dollars monthly to assist employing British consular clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.**&quot; Every group of Hanna&#x27;s copy has a meaning from the Department&#x27;s decoded copy (&quot;Deciphered by Chief Clerk&quot;) and was read by eye in the codebook. The reply, quoted by Hanna, was &quot;Allowed temporarily&quot;.
+
+**Dent, Kingston, to Day, 24 Apr 1898.** The telegram gives, in clear, the Jamaica neutrality proclamation. It ends in code: &quot;**coal provision is evasive, not according to statement of Colonial Secy in my telegram of 16th.**&quot;</pre></details>
+<h3>Lee, Havana, to the Department of State, 10 Dec 1897 (report of an order to stop food for the reconcentrados)</h3>
+<p>Lee reports that the Captain General of Cuba told the civil governor of Havana that he had ordered the distribution of food to the reconcentrados to stop, because he had not enough to feed his soldiers. The Spanish minister denied on 24 December 1897 that relief had been stopped (FRUS 1897, no. 537).</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_lee_1897-12-10.txt">ciphertext_lee_1897-12-10.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 10 Dec 1897 (report of an order to stop food for the reconcentrados)
+# NARA T20 roll 131 frame 0407; Lee&#x27;s clear confirmation frame 0409
+# tokens as transmitted, in order; words in clear as written; ? = digit not legible
+19260 53196 20237 31735 41598 32791 33162 32211 36525 42000 51103 26603 30322 53149 21436 31956 32302 28101 53149 29809 33437 50306</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/decryption_lee_1897-12-10.txt">decryption_lee_1897-12-10.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 10 Dec 1897 (report of an order to stop food for the reconcentrados)
+# decipherment of the Department of State clerk, written as a running text below the groups; the split token by token is ours, made with the codebook (codebook number after removing any additive)
+19260	19260	the Captain General of Cuba
+53196	53196	told
+20237	20237	civil
+31735	31735	governor
+41598	41598	of
+32791	32791	Havana
+33162	33162	he
+32211	32211	had
+36525	36525	issued
+42000	42000	order
+51103	51103	to stop
+26603	26603	distribution
+30322	30322	food
+53149	53149	to
+21436	21436	concentrated	(the clerk changed the ending to -dos: the reconcentrados)
+31956	31956	on the ground
+32302	32302	had not
+28101	28101	enough
+53149	53149	to
+29809	29809	feed
+33437	33437	his
+50306	50306	soldiers</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
+
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
+
+**Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
+
+**Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
+
+**Lee, Havana, 25 Jan 1898.** &quot;**Yesterday at an interview authorities profess to think United States has ulterior purpose** in **sending ship; say it will obstruct autonomy, produce excitement** and **most probably demonstration; ask** that **it is not done until they get instructions from Madrid, and say that if for friendly motives** as **claimed, delay unimportant.**&quot; (Printed in clear in FRUS 1898, no. 991, without &quot;Yesterday&quot;.)
+
+**Lee, Havana, 25 Jan 1898, second telegram.** &quot;**Ship quietly arrived eleven o&#x27;clock A.M. to-day; no demonstration so far.**&quot; The ship is the USS *Maine*. (Printed in clear in FRUS 1898, no. 992.)
+
+**Woodford, Madrid, to Secretary Sherman, 27 Jan 1898.** &quot;**Spanish government appreciate friendly character** of **visit of the Maine** to **Havana and will return** the **courtesy** by **sending Spanish ships** to **principal ports** of **the United States.**&quot; The groups were sent with their digits rearranged (d1 d5 d4 d2 d3, the rearrangement Weber describes from a Paris telegram of June 1898). The text is in Woodford&#x27;s confirmation, despatch No. 131, printed in FRUS 1898, no. 1003.
+
+**Lee, Havana, to Assistant Secretary Day, 10 Feb 1898.** &quot;**Captain Governor-General returned yesterday, met with no success of any sort, Spaniards everywhere unfriendly, rumors** of **coming demonstration against** him **here; [I] think** him **excellent man but in unfortunate position, three serious combats reported within** a **week, in each insurgents victorious.**&quot;
+
+**Dent (consul), Kingston, to Adee, 4 Apr 1898.** &quot;Cable received negotiating **referring to my dispatch of** March **29th: approximately twelve thousand tons coal which are available Jamaica. I have sounded colonial governor** and **colonial secretary: feel disposed to permit both nations [to] coal war vessels unless instructed to contrary** by **British government. Governor promises cable** for **instructions** and **advise me. I have to suggest the advantage of taking option** on **coal before hostilities have commenced, being both control over** and **lower cost.**&quot;
+
+**Lee, Havana, 8 Apr 1898 (two telegrams).** &quot;**Have not arranged. No necessity for trip** Adula.&quot; and &quot;**Submarine defence Manzanillo** and **Santiago complete.**&quot; The groups carry 450 added. The clerk subtracted it on the forms.
+
+**Dent, Kingston, to Adee, 20 Apr 1898.** &quot;**Manager Direct West Indies cable advises was an error about the cable** to **St Thomas; it has not been taken out** Ponce **but only joined in a house there and is worked direct Kingston St Croix without office** Ponce **office** and **censorship** at **San Juan on the other cable.**&quot;
+
+**Dent, Kingston, to Adee, 21 Apr 1898.** &quot;**Arranged to put** Rowan **in Cuba cable immediately if War Dept approves and ask them mail me in the morning several sets military maps Cuba.**&quot; This is Lieutenant Andrew S. Rowan&#x27;s journey to the Cuban insurgents, the &quot;message to Garcia&quot;.
+
+**Hanna (consul at San Juan, then at St Thomas), to Secretary Day, 21 Apr 1898.** &quot;**Will you allow seventy-five dollars monthly to assist employing British consular clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.**&quot; Every group of Hanna&#x27;s copy has a meaning from the Department&#x27;s decoded copy (&quot;Deciphered by Chief Clerk&quot;) and was read by eye in the codebook. The reply, quoted by Hanna, was &quot;Allowed temporarily&quot;.
+
+**Dent, Kingston, to Day, 24 Apr 1898.** The telegram gives, in clear, the Jamaica neutrality proclamation. It ends in code: &quot;**coal provision is evasive, not according to statement of Colonial Secy in my telegram of 16th.**&quot;</pre></details>
+<h3>Lee, Havana, to the Department of State, 10 Jan 1898 (starvation in Santa Clara)</h3>
+<p>The consul at Sagua telegraphs that fifty thousand persons need aid in his district and one hundred thousand are starving in Santa Clara province. His own telegram with these figures was printed in Senate Document 230 (1898), p. 51.</p>
+<details class="ftext"><summary>Transcription</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/ciphertext_lee_1898-01-10.txt">ciphertext_lee_1898-01-10.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 10 Jan 1898 (starvation in Santa Clara)
+# NARA T20 roll 131 frame 0507; Lee&#x27;s clear confirmation frame 0509
+# tokens as transmitted, in order; words in clear as written; ? = digit not legible
+22301 Sagua 52415 29962 52955 43142 47411 11954 34527 33437 22318 26607 12792 41798 33789 52955 13957 50835 34527 Santa Clara 45293</pre></details>
+<details class="ftext"><summary>Decryption</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/decryption_lee_1898-01-10.txt">decryption_lee_1898-01-10.txt</a></p><pre translate="no"># Lee, Havana, to the Department of State, 10 Jan 1898 (starvation in Santa Clara)
+# decipherment of the Department of State clerk, written as a running text below the groups; the split token by token is ours, made with the codebook (codebook number after removing any additive)
+22301	22301	Consul of the United States at
+Sagua		(clear)
+52415	52415	telegraphs
+29962	29962	fifty
+52955	52955	thousand
+43142	43142	persons
+47411	47411	require
+11954	11954	aid
+34527	34527	in
+33437	33437	his
+22318	22318	consular
+26607	26607	district
+12792	12792	and
+41798	41798	one
+33789	33789	hundred
+52955	52955	thousand
+13957	13957	are
+50835	50835	starving
+34527	34527	in
+Santa Clara		(clear)
+45293	45293	province</pre></details>
+<details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
+
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
+
+**Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -246,9 +590,19 @@ Os		(clear)
 28942	28942	expected</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -320,9 +674,19 @@ as		(clear)
 54392	54392	unimportant</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -364,9 +728,19 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 50265	50265	so far</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -400,9 +774,19 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 Spanish Government appreciate friendly character of visit of the Maine to Havana and will return the courtesy by sending Spanish ships to principal ports of the United States.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -471,9 +855,19 @@ a		(clear)
 55382	55382	victorious</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -554,9 +948,19 @@ and		(clear)
 23225	23225	cost</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -594,9 +998,19 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 adula		(clear)</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -635,9 +1049,19 @@ and		(clear)
 21718	21268	complete</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -705,9 +1129,19 @@ at		(clear)
 18918	18918	Cable</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -760,9 +1194,19 @@ Rowan		(clear)
 23785	23785	Cuba</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -796,9 +1240,19 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 Will you allow seventy-five dollars monthly to assist employing British Consular Clerk to assist protecting American interest in Porto Rico temporarily? I consider it important.</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -839,9 +1293,19 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 50084	50084	16th</pre></details>
 <details class="ftext"><summary>Reading</summary><p class="muted"><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/redcode1898/reading.md">reading.md</a></p><pre translate="no"># Readings: Department of State code telegrams, 1896-1898
 
-Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`).
+Text in **bold** was sent in code. The rest was sent in clear. Words in [brackets] are in the clear copy only. Meanings come from three sources: the Department clerk&#x27;s decipherment written on the form (&quot;gloss&quot;; on Lee&#x27;s of 10 December 1897 and 10 January 1898 a running text below the groups), the sender&#x27;s own clear copy (Woodford), or the Department&#x27;s decoded copy (Hanna). Each meaning was checked against the printed codebook, *The Cipher of the Department of State* (1876), NARA T1171 roll 1, in one of two ways. For every group with a meaning, the page was checked by script against NARA&#x27;s OCR of the codebook: 235 of 237 agree (`verification/codebook_pagecheck_v1.txt`). For 34 groups, including all of Woodford&#x27;s and Hanna&#x27;s, the entry itself was read by eye on the page image (`verification/codebook_check.tsv`). For the five telegrams added on 22 December 2026 (Olney, and Lee of 13 March 1897, 1 and 10 December 1897 and 10 January 1898) every entry was read by eye (`verification/codebook_check_2026-12-22.tsv`). In Olney&#x27;s, a word in *[italic brackets]* is given by the group only after one digit of the surviving cipher copy is corrected; the Department&#x27;s clear copy has the word.
+
+**Olney (Secretary of State) to Allen Thomas (minister), Caracas, 8 Feb 1896.** &quot;**Send** me **by next mail** any **publications** or **charts showing** what **actual British settlements** there **now are between** Essequibo line and Schomburgk line. When **settlements** *[were made]*, *[number]* of *[settlers]* **and other particulars. Official documents especially desirable.**&quot;
 
 **Springer (vice-consul general), Havana, to the Assistant Secretary of State, 13 Nov 1896.** The telegram reports, in clear, that the customs authorities have renewed a levy on the Hidalgo company&#x27;s property. The code passage follows: &quot;Please **instruct by cable the U.S. minister at Madrid ask once more suspension** of **the proceedings**.&quot;
+
+**Lee, Havana, 13 Mar 1897.** &quot;No American in prison here name Francis Scott. **Charles Scott denies pleading guilty to any charge. I hope for his release** in **a few days.**&quot; (The code word is &quot;Scot&quot;, and the clerk wrote it so. Lee&#x27;s clear copy has &quot;Scott&quot;.)
+
+**Lee, Havana, 1 Dec 1897.** &quot;**Confidential. Consul of the United States at** Matanzas **reports formidable and widespread conspiracy under former civil governor there to proceed against Americans should action be taken by United States in favor of Cuban independence.**&quot;
+
+**Lee, Havana, 10 Dec 1897.** &quot;**The Captain General of Cuba told civil governor of Havana he had issued order to stop distribution food to concentrated on the ground had not enough to feed his soldiers.**&quot; (The clerk changed &quot;concentrated&quot; to &quot;concentrados&quot;, the country people whom the army had gathered in the towns.)
+
+**Lee, Havana, 10 Jan 1898.** &quot;**Consul of the United States at** Sagua **telegraphs fifty thousand persons require aid in his consular district and one hundred thousand are starving in** Santa Clara **province.**&quot;
 
 **Lee, Havana, 24 Jan 1898.** &quot;**Am informed that party is not related to person same name, has been without command for sometime, sold cattle for Cuban general in chief** and **kept money, he then drove him from his command** and **he surrendered with twenty armed men, remainder hundred** and **ten were pacificos.** Os[?] **Governor-General left for the east to-day. One German vessel in port, two others expected.**&quot;
 
@@ -882,13 +1346,13 @@ Text in **bold** was sent in code. The rest was sent in clear. Words in [bracket
 <p class="muted">Groups, glosses, readings, key list, codebook checks and the frozen test: <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/redcode1898">targets/redcode1898/</a> in the repository.</p>
 <!-- cite:start -->
 <details class="cite" id="cite"><summary>Cite this page</summary>
-<p class="citetext">Andrew Beling, Brice Dudout and William Echols, “Department of State code telegrams on Cuba and the Maine, 1896–1898”, Cyphersolver, posted 11 December 2026, repository commit a693c31354, https://cyphersolver.com/redcode1898.html.</p>
-<p class="citebtns"><button type="button" data-copy="Andrew Beling, Brice Dudout and William Echols, “Department of State code telegrams on Cuba and the Maine, 1896–1898”, Cyphersolver, posted 11 December 2026, repository commit a693c31354, https://cyphersolver.com/redcode1898.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-redcode1898,
+<p class="citetext">Andrew Beling, Brice Dudout and William Echols, “Department of State code telegrams on Cuba and the Maine, 1896–1898”, Cyphersolver, posted 11 December 2026, repository commit 8bfde1db24, https://cyphersolver.com/redcode1898.html.</p>
+<p class="citebtns"><button type="button" data-copy="Andrew Beling, Brice Dudout and William Echols, “Department of State code telegrams on Cuba and the Maine, 1896–1898”, Cyphersolver, posted 11 December 2026, repository commit 8bfde1db24, https://cyphersolver.com/redcode1898.html.">Copy citation</button><button type="button" data-copy="@misc{cyphersolver-redcode1898,
   author = {Andrew Beling and Brice Dudout and William Echols},
   title = {Department of State code telegrams on Cuba and the Maine, 1896–1898},
   year = {2026},
   howpublished = {Cyphersolver},
-  note = {posted 11 December 2026, repository commit a693c31354},
+  note = {posted 11 December 2026, repository commit 8bfde1db24},
   url = {https://cyphersolver.com/redcode1898.html}
 }">Copy BibTeX</button></p>
 </details>

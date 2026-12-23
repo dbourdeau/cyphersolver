@@ -1,0 +1,157 @@
+{
+ "schema_version": 1,
+ "target": "solidariedade1913",
+ "title": "Notice of the lodge Solidariedade, Lisbon, June 1913: agenda in a Masonic pigpen alphabet, read in part",
+ "documents": [
+  {
+   "id": "11660",
+   "read": "read in part",
+   "shelfmark": "Fundação Mário Soares e Maria Barroso, Casa Comum, Arquivo Jaime Carvalhão Duarte, 04504.004.030",
+   "date": "June 1913",
+   "year": 1913,
+   "country": "Portugal",
+   "route": "Grupo Beneficente Solidariedade, Lisbon -> a member",
+   "language": "Portuguese",
+   "pages": 1,
+   "cleartext_in_document": "interspersed",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "None in the archive."
+   },
+   "length": {
+    "tokens": 96,
+    "distinct": 20,
+    "unit": "symbols",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Casa Comum scan",
+    "image_quality": "fair",
+    "notes": "Copy by the contributor; not compared with the image in the maintainers' review (the site does not admit AI agents). Day, hour and date are faint stamps."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "The usual Masonic pigpen alphabet, two letters to a cell told apart by a dot, with signs for ç and ã.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 20,
+  "diacritics": {
+   "used": true,
+   "note": "A dot marks the second letter of a cell; a mark below for ç, a stroke above for ã."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "alphabetical",
+  "word_division": "kept"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "The archive gives no reading.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "images",
+   "cleartext context",
+   "published key"
+  ],
+  "attack": "published key",
+  "human_role": "Contributor (OrjanLax345) directed AI-assisted work; details not stated.",
+  "models": [
+   "unknown"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "OrjanLax345: 96 signs in 7 lines from the Casa Comum scan, with the clearness of each sign.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "OrjanLax345: the usual Masonic alphabet reads the agenda, the kind of session and the month; day, hour and date stay open.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "Maintainers' review: key applied again, same text, 11 of 15 words. Image not opened.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "read with known key",
+  "method_basis": "The usual Masonic pigpen alphabet, in print since the eighteenth century; the catalogue entry had named it as the first thing to test.",
+  "contribution": [
+   "transcription"
+  ],
+  "verification": [
+   "historical consistency"
+  ],
+  "provenance": "contributed",
+  "key_file": "key.tsv",
+  "fraction_read": 0.733,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "decode.py --check: 11 of 15 words.",
+  "gaps": [
+   {
+    "item": "DE??IT? (L2), ?INTE and ? (L3), ?VBSEIS (L7): day, hour and date",
+    "blocker": "illegible",
+    "detail": "Very faint violet stamps on the only scan."
+   }
+  ],
+  "credits": [
+   {
+    "who": "johansson",
+    "role": "solution",
+    "note": "OrjanLax345: transcription and reading (issue #3180)",
+    "date": "2026-12-22"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "11660",
+    "label": "Notice of the lodge Solidariedade, Lisbon, June 1913",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "language": "pt",
+    "state": "read in part",
+    "read_share": 0.733,
+    "cipher_words": 15,
+    "holes": 4,
+    "summary": "An ordinary session, with an agenda of three points: triangulation, the religious question, and the security of the Republic.",
+    "reading_review": {
+     "grade": "B",
+     "by": "PR review of #3180 (AI agent, for the maintainers); not a person",
+     "reader_kind": "model",
+     "date": "2026-12-22",
+     "note": "Read as sentences where it is read: the agenda is plain Portuguese; the day and the hour are open. The copy was not compared with the image."
+    },
+    "translation": "translation.md"
+   }
+  ]
+ }
+}

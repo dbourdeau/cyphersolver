@@ -1,0 +1,47 @@
+[
+ {
+  "record": "havelland_hilfsschiffe_1940",
+  "action": "WITHDRAW: duplicate",
+  "text": "Same two frames (roll 3391 ff. 877-878) as catalogue no. 707. The 'no hits' grep in vetting.searches had not been run when it was written; run afterwards it hits cat. 707. New for cat. 707: the captain's report (between ff. 856 and 865, OCR) says two telegrams for Hilfsschiffe not of the Havelland class could not be deciphered on board; it does not give their dates. 'Raider broadcast' and 'auxiliary cruisers' were my inference: Hilfsschiffe may be supply ships, and cat. 707 takes the system for W.f.S. Group counts read from the images: 28 and 90, not c. 35 and 150-160."
+ },
+ {
+  "record": "all seven",
+  "action": "correct vetting",
+  "text": "'DECODE dumps grepped' and several 'grep ... no hits' lines were written before those searches were run. Run afterwards (22 Dec): every adjacent pair of groups of all 15 messages against catalogue.json, leads.json and the three DECODE views files; only hit nairl errjw = cat. 707. This compares groups printed in those metadata files, not DECODE's transcriptions or images. known.py for Athelking, Baleares, rolls 2947, 3131, 3414, 3480: nothing outside this lane in the first three result lines. Checked against the transcript: before the records were written I had run only (i) for Nauru, a grep of catalogue.json and research/ for kikaj, 'citov 13628' and 'punol 42787'; (ii) for Fedje, a grep of catalogue, leads and lanes for wiesw and nirhd, of the DECODE harvest for wiesw, known.py and one web search; (iii) for Colombo and Schleswig-Holstein, a grep of research/ and catalogue JSON for cfyw / uqlu qdaf before Colombo, known.py for both ships' names, and one web search for Schleswig-Holstein. For VKYI, Havelland and Baleares no search at all had been run."
+ },
+ {
+  "record": "nauru_oceanisland_1940",
+  "action": "correct",
+  "text": "(a) ff. 1071 and 1072 not opened as images. (b) messages 003 and 004 are stored in OCR row order; the roll 3052 f. 221 copy of Nr 14 runs punol 86305 75551 85207 ..., so 003 needs re-ordering down the columns and 004 probably too. Their opening/closing fields are therefore wrong. (c) 005 has 48 groups where the preamble says 50: the OCR dropped some. (d) roll 3052 ff. 221-222 holds further messages not entered: Ocean Island Nr 77 to Suva, 11 Dec (ck 21); Ocean Island to Nauru, 12 Dec (ck 26/25, knpof ogfnh nobeq); Nauru, 12 Dec (knpof, long, end not received). (e) That roll 3052's report is Schiff 36's is inferred from the text; the roll's first PG label is Schiff 41."
+ },
+ {
+  "record": "geheimsender_fedje_1942",
+  "action": "correct",
+  "text": "The stored groups follow roll 2844's OCR. The scan and roll 2845's OCR favour thsrx for therx, grlhc for grlho, pcdra for podra; to be settled by zoom."
+ },
+ {
+  "record": "schleswigholstein_enigma_19390901",
+  "action": "correct",
+  "text": "Read once from a reduced image; the handwriting needs a second reading at full size, letter by letter. Preamble of f. 230 is probably '26 4 001' with message number 001, not 'Anruf 264001'. That 0449 is about when the ship opened fire is from memory, and the log's time zone was not checked. Enigma is inferred from the four-letter form."
+ },
+ {
+  "record": "u35_baleares_19380306",
+  "action": "correct",
+  "text": "f. 45 (last 10 groups of FT 1140) read in OCR only. The outer settings on roll 3480 f. 526 are legible on the image (rotated 90 degrees); the Walzenlage and Ringstellung columns were outside my crop and are OCR only. Whether these messages are in Dora at all is open, so solvability 4 is conditional on that."
+ },
+ {
+  "record": "held: roll 3103 ff. 50-53",
+  "action": "correct",
+  "text": "f. 51 was called the clear text of the 122 groups on f. 52. Not established: f. 53 (B-Meldung, 23.9.) is as likely. Own traffic either way."
+ },
+ {
+  "record": "README",
+  "action": "correct",
+  "text": "'Every entry was viewed as an image' is not true of messages 003, 004, 007 and part of 015. fx.py: only the first 60 of 321 lines were read for rolls 2971-3099, and it was not run for 3100-3564. Clear-text exclusions for rolls 3226-3488 were judged from the triage line, not from the frames."
+ },
+ {
+  "record": "PART 1: nara_242b, all three (my second reading)",
+  "action": "audit of search lines, 22 Dec",
+  "text": "Checked against the transcript. No search line that I added was written before its search: the three web searches, the Erskine PDF (text read locally), the Schmeh page, the cryptocellar index page and the grep of catalogue/leads/lanes for the opening groups all ran before the edit. Faults found: (1) the lines 'Cached DECODE dumps searched', 'repository grep', 'No Lasry item', 'known.py ... no hits', the web search for the groups, and 'ff. 770-800 read in OCR' are the first reader's; I left them standing without rerunning them and did not say so. Rerun now: every adjacent group pair of the four messages against catalogue.json, leads.json and the three DECODE views files: no match; known.py 'T1022 roll 2706', 'Marine-Nachrichtenoffizier Bergen', 'T1022 roll 948': no hits; '23 March 1941', 'U-Jäger 171', '17 December 1917': first hits shown are the lane's own files. Not rerun: the web search for the groups, the Lasry line, the OCR search of rolls 660-1033; ff. 770-779 and 796-800 not read by me. (2) 'ff. 616 and 709 viewed as images' was written before I had opened them; I opened both later the same day and they agree with the record. (3) From memory, no source opened: the TNA classes 'HW 18 / DEFE 3' and the M4 project's scope. (4) My grep of the last Ludendorff group, 12362, hit catalogue.json; the pair '54351 12362' does not occur there. The single-group hit was not mentioned in the record. (5) 'presumably readable after the correction' (FT 1328) is inference."
+ }
+]
