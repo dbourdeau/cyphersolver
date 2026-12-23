@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "target": "servin1923",
+ "title": "The \"Clave E\" table of the Félix Díaz papers, rebuilt from a letter with its own clear text, and two letters read with it, 1920 and 1923 (CEHM-Carso DCXXI)",
+ "documents": [
+  {
+   "id": "DCXXI.2.175.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.2.175.1",
+   "date": "19 June [1920]",
+   "year": 1920,
+   "country": "Mexico",
+   "route": "unsigned -> [Guillermo Rosas]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "partial": true,
+    "source": "Four pencil lines at the foot of the page give the cipher words in clear. The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 75,
+    "distinct": 29,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/175/1/DCXXI.2.175.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by separate agents of the same model, the second without the key."
+   }
+  },
+  {
+   "id": "DCXXI.10.954.1",
+   "read": "read in part",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.10.954.1",
+   "date": "30 October [1923]",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "\"Chemalia\" (José María Servín) -> J. [Julio García]",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "partial": true,
+    "source": "The CEHM record summarises the letter and names some of the people in square brackets."
+   },
+   "length": {
+    "tokens": 406,
+    "distinct": 55,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/954/1/DCXXI.10.954.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "Copied twice by separate agents of the same model, the second without the key."
+   }
+  },
+  {
+   "id": "DCXXI.8.743.1",
+   "read": "read",
+   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.8.743.1",
+   "date": "18 January [1923]",
+   "year": 1923,
+   "country": "Mexico",
+   "route": "\"Dr Quibolas\" -> J. M. Servín",
+   "places": {
+    "from": "unknown",
+    "to": "unknown"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "partial": false,
+    "source": "The whole letter typed in clear on the same sheet. Key source."
+   },
+   "length": {
+    "tokens": 492,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/743/1/DCXXI.8.743.1.0001.jpg",
+    "image_quality": "good",
+    "notes": "One copy; 492 groups pair with the period clear without a conflict."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic"
+  ],
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "separation": "mixed"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables",
+    "common words"
+   ]
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "summary": "Two-figure groups. Most letters have two or three numbers (44/64 = A, 45/65 = B, 46/66 = C); 10-19 are common words (LA, EL, DE, QUE, NO, POR, PARA, UN, CON); a few syllables; 81 = JEFE.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": false
+  },
+  "distinct_symbols": 61
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "found": "before attempt",
+   "used": true,
+   "where": "DCXXI.8.743.1 has its whole text typed in clear on the same sheet. DCXXI.2.175.1 has its cipher words in pencil at the foot. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; DECODE, HCPortal, Cryptiana and Narváez's book of 2019 were not checked."
+  },
+  "inputs": [
+   "images",
+   "known plaintext",
+   "cleartext context"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout asked for the work. No person has checked the transcription or the reading.",
+  "tools": [
+   "Python scripts in this folder"
+  ],
+  "models": [
+   "Claude Opus 5.6 (claude-opus-5-6), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "The 492 groups of DCXXI.8.743.1 paired with the clear text typed on the same sheet: 56 numbers, no conflict.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "prediction",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "Key and copies hashed, then applied once. On the 327 groups of DCXXI.10.954.1 not looked at before: -3.461 per letter triple against -4.001 for the best of 1,000 shuffled keys; 76 of 91 words clean with the key as frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "Five numbers added after the test: 39 and 59 = LL, 43 = G, 62 = F, 67 = CH.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the clear text typed on the sheet of DCXXI.8.743.1 and tested, frozen, on another letter. Not an independent break.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "matched control",
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Held-out test with 1,000 shuffled keys, see verification/README.md. docs/_validate.py was not run."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "The clear text on the sheet of DCXXI.8.743.1 and the pencil lines on DCXXI.2.175.1.",
+    "date": "1920-1923"
+   },
+   {
+    "who": "bourdeau",
+    "role": "pointer",
+    "note": "research/hunt_2026-12-21/cehm/held.json lists six other \"Clave E\" letters.",
+    "date": "2026-12-21"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "The groups of the three letters, with Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key rebuilt from the period clear and tested; the cipher words of DCXXI.10.954.1, which has no period clear on the sheet. With Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "M-59-O-C-E-39-O-S in DCXXI.10.954.1 (millions?)",
+    "blocker": "workable",
+    "detail": "Value of 59 not sure in this word."
+   },
+   {
+    "item": "Six more letters: DCXXI.1.115.2, 2.144.1, 2.206.1, 2.213.1, 3.238.2, 5.489.1",
+    "blocker": "not-attempted",
+    "detail": "Listed in held.json as \"Clave E\"; this key has not been tried on them."
+   }
+  ],
+  "fraction_read": 0.913,
+  "fraction_read_method": "measured",
+  "fraction_read_unit": "words",
+  "fraction_read_source": "115 clean cipher words of 126 (scripts/decrypt.py)",
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "DCXXI.2.175.1",
+    "label": "DCXXI.2.175.1, 19 June [1920]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.2.175.1_decryption.txt",
+    "reading": "texts/DCXXI.2.175.1_reading.md",
+    "translation": "texts/DCXXI.2.175.1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.933,
+    "cipher_words": 15,
+    "holes": 1,
+    "cipher_markup": "⟦⟧",
+    "summary": "Four hundred rifles with ammunition are asked for Manuel Castillo Brito, at Campeche, who undertakes to control the peninsula; the garrison commander agrees.",
+    "note": "No reading_review: it is for the reviewer."
+   },
+   {
+    "doc": "DCXXI.10.954.1",
+    "label": "DCXXI.10.954.1, 30 October [1923]",
+    "transcription": "transcription.txt",
+    "decryption": "texts/DCXXI.10.954.1_decryption.txt",
+    "reading": "texts/DCXXI.10.954.1_reading.md",
+    "translation": "texts/DCXXI.10.954.1_translation.md",
+    "language": "es",
+    "state": "read in part",
+    "read_share": 0.91,
+    "cipher_words": 111,
+    "holes": 10,
+    "cipher_markup": "⟦⟧",
+    "summary": "On the Mexican note published in El Universal, the price of recognition by the United States, Warren and Payne, Roa and Ros, and the Bucareli agreements.",
+    "note": "No reading_review: it is for the reviewer."
+   }
+  ],
+  "notes": "No image in the repository. The scans are linked."
+ }
+}
