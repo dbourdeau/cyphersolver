@@ -1,6 +1,6 @@
 # BnF Français 4698 no. 92 (ff. 177r-178r), Nevers to the duke of Mantua, 17 April 1590: Nevers key no. 19
 
-Status: cipher passages read with a known key; two words probable. The clear part of the letter is not transcribed.
+Status: cipher passages read with a known key; two deciphered words and one clear word probable, one phrase ambiguous. The clear part of the letter is not transcribed.
 
 This item is filed here because it uses the same cipher as George Lasry's fr. 4696 ff. 54r-55r: his reconstructed key (`lasry/report/images/key_1.png`) agrees with Satoshi Tomokiyo's Nevers no. 19 (BnF fr. 3995 f. 38), apart from a few numbers (28 and 29 differ). We saw this while preparing the test. The key sheet was transcribed by us (issue #3021); the values are not all checked by the maintainers. The entry above remains George Lasry's.
 
@@ -38,10 +38,23 @@ The same key also gives the interlinear decipherment of f. 120v (no. 54, 5 Janua
 - The clear text (ff. 177r-178r) is not transcribed.
 - Nos. 55 (f. 122) and 94 (f. 181) of the same correspondence are not read. The catalogue lists no. 55 as cipher; its picture was not available to us.
 
+## What was already known about the marriage (searched 23 December 2026)
+
+The marriage plan is well known from later dates. We found no mention of it as early as April 1590, and no mention of Nevers or the duke of Mantua as its proposer.
+
+- *Dizionario Biografico degli Italiani*, "Maria de' Medici": Ferdinando I sought a husband for his niece from the late 1580s, and thought of a French marriage from about 1592. History Today also gives 1592, with a French envoy asking for a million crowns.
+- Desjardins and Canestrini, *Négociations diplomatiques de la France avec la Toscane*, vol. V (archive.org gri_33125017126877), p. 378, Giovannini to the grand duke, 16 December 1599: Cardinal Gondi recalls that when he was in Florence it was often said that if the king became Catholic the grand duke would give him his niece, with a million. This is the same condition as in our letter. The visit is not dated there.
+- The same volume, pp. 335-337 (April 1597 or 1598, year not checked): the legate and Gondi discuss the marriage; the editors call it the legate's first mention. P. 54: an earlier plan to marry Maria to a prince of Lorraine.
+- B. Zeller, *Henri IV et Marie de Médicis* (1877, archive.org henri4etmariedem00zell): says the grand duke urged the king through Girolamo Gondi to become Catholic; the word search found no 1590 marriage plan.
+- A. Boltanski, *Les ducs de Nevers et l'État royal* (2006): only a review was read (Mélanges de la Casa de Velázquez); it does not mention such a plan.
+
+Both archive.org volumes were searched by word in OCR text, not read through.
+
 ## Not checked
 
 - Prior art: nothing found in this repository, its issues and pull requests, DECODE (search "4698"), the Cryptiana pages we hold, the OCR of the *Mémoires de Nevers* (1665), and two web searches on the content. Not searched: the Gonzaga archive in Mantua, where the letter sent may survive, modern works on Nevers or on the Medici marriage. We do not claim the content is new.
-- The reading was not checked by a second reader. The sender is taken from Omont's catalogue and the volume; the draft is unsigned.
+- Not read: Boltanski's book itself, J.-F. Dubost, *Marie de Médicis* (2009), and a thesis on Maria seen by Italian observers (dumas-00713161), whose site refused our access. No edition of Nevers's letters to Vincenzo Gonzaga was found.
+- The reading was not checked by a person. The sender is taken from Omont's catalogue and the volume; the draft is unsigned.
 
 Pictures: Gallica, ark:/12148/btv1b9058291p, views 179 and 180, reduced size (1450 px), taken by hand. Not included.
 Prepared with Claude agents, for Brice Dudout.
