@@ -1,5 +1,7 @@
 # Abraham von Stauden to the Kanslipresident — Meknès, 18 July 1775 (`R0003619`)
 
+Status: read from the decipherment of the time (278 of 278 cipher words). Written up 22 Dec 2026 (docs/stauden1775.html).
+
 ## Document and archival source
 
 - **Archive:** Stockholm, Riksarkivet, *Diplomatica Maroccana, Svenska beskickningars skrivelser till Kungl. Maj:t och kanslipresidenten*, `SE/RA/2112/I/I` (`R0003619`, *Överstelöjtnanten Abraham von Stauden 1772–1775*), Public Domain Mark 1.0 (`https://lbiiif.riksarkivet.se/arkis!R0003619/manifest`, 103 images).
@@ -21,9 +23,9 @@ Stauden's 1775 cipher is a **distinct Gustavian 3-digit comma-separated Swedish 
 
 All visual readings were performed by two independent AI sessions (`A` and `B`, adjudicated to `D`) from Riksarkivet `R0003619` scans (no human eye-check yet):
 
-- `00076_R` row 8 (19 groups vs. 18 in Reader B) - read: 19 groups (Reader A and adjudicated D); checked: image, transcription (two AI readers); Reader B skipped one token in the 19-group line.
+- `00076_R` row 8 (19 groups vs. 18 in Reader B) - read: 19 groups (Reader A and adjudicated D); checked: image, decode, transcription; two AI readers; Reader B skipped one token in the 19-group line.
 - `00078_L` row 3, group 2 (`505` vs. `506`) - read: `506` (*med*); checked: image, decode, transcription (two AI readers); remaining 807/809 groups (99.75%) agreed identically between both AI readers.
-- `00079` closing clear postscript (`⟨...⟩` in `reading.md`) - read: AI vision transcription from 4870 px scan `R0003619_00079.jpg`; checked: image; not cipher-decoded (cleartext).
+- `00079` closing clear postscript (`⟨...⟩` in `reading.md`) - read: AI vision transcription from 4870 px scan `R0003619_00079.jpg`; checked: image, decode, transcription; clear text, so the key does not bear on it.
 
 ## Remaining gaps
 
@@ -33,5 +35,16 @@ All visual readings were performed by two independent AI sessions (`A` and `B`, 
 
 - [x] siblings: inspected all 103 images of `R0003619` via four contact sheets (22 Dec 2026); confirmed `00076–00079` are the only cipher pages in `SE/RA/2112/I/I`. Compared against `targets/wulf1765/` (`R0003632–3633`) and `targets/molinari1765/` (`R0003585`) and confirmed Stauden 1775 uses a separate 3-digit Gustavian table.
 - [x] clear-pages: contemporary 1775 Stockholm interlinear decipherment covers 100% of all four cipher blocks (`278/278` words read in `reading.md`).
+- [x] known-keys: the tables of `wulf1765` and `molinari1765` compared; different systems. Lead 2366 supposed one code for all three; it is not.
+- [x] print: web search of 22 Dec 2026 for von Stauden's embassy: no edition of the letter found.
+- [x] key-rebuild: 223 codes; `verify_replay.py` rerun 22 Dec 2026, output unchanged.
+- [x] retry: not needed, no word is unread.
 - [ ] archival-key: original 1774–1775 Stauden cipher table not yet searched in Riksarkivet *Chifferklaver* or *Kanslipresidentens arkiv*.
 - [ ] human-palaeography: no human eye-check yet of the AI-adjudicated transcription (`807/809` dual-AI agreement).
+
+## 22 Dec 2026: write-up
+
+Image 00076 was opened by an AI agent for the page. The clear text around the cipher passages of 00076 right, not in `reading.md`, reads:
+*understållandes Eder Excellences ompröfvande, om icke, i anseende till [bemälte Pass-Toppars förlorande,] Consulerne på Barbariska kusten
+anbefallas, att granneliga tillse och förekomma Creutzarne där de residera, att ingen af dem [utlöper på kreutzning ...]*. So the passage B3 is
+a proposal: the consuls on the Barbary coast should see that no corsair puts to sea without the consul's certificate and the pass top.

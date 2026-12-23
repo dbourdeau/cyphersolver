@@ -1,6 +1,6 @@
 # ritthaler1681: cipher drafts of Michael Ritthaler to Duke Rudolf August, Wolfenbüttel, 1681-1682 (catalogue 11857)
 
-Status: read in part. 179 of 185 cipher words sure (96.8%) over four drafts; the words struck out by the writer are transcribed and decoded but not counted. Three drafts are read; f. 120v is at 57 of 61 (93.4%). The key comes from Ritthaler's own Latin between the lines of a fifth draft, f. 163v.
+Status: read in part, open avenues. 179 of 185 cipher words sure (96.8%) over four drafts; the words struck out by the writer are transcribed and decoded but not counted. Three drafts are read; f. 120v is at 57 of 61 (93.4%). The key comes from Ritthaler's own Latin between the lines of a fifth draft, f. 163v.
 
 ## The documents
 
@@ -35,11 +35,37 @@ f. 120v: "Dehau(g/c)lebhyen" (Tacheographiam; one c overwritten), "lattadol" (re
 
 Prior art, 22 Dec 2026: catalogue.json, targets/ and research/ of this repository (main af3a072de33), open pull requests by title and folder, issues by search; Cryptiana (unsolved.htm and the German page, live); Klaus Schmeh's blog, by its search box; one general web search. Not checked: the live DECODE site, and HCPortal (the page did not load for a script). The 1986 article of Magyar Könyvszemle on Ritthaler as a librarian (mek.oszk.hu/03300/03301) came up in the search and was not read through; Heinemann and Milde on the Wolfenbüttel manuscripts were not checked. A specialist may know this cipher.
 
+## F. 154v and further drafts (found at the write-up, 22 Dec 2026)
+
+Images 00208 to 00341 were looked through at small size. The Christmas draft of f. 154r goes on at the top of f. 154v (image 00316): "Taof Falamydedan Wafdlen Fdure jofdydyea ymtoden unmycame ſarygydeda paad", Deus Serenitatem Vestram Stola justitiae indutam omnigena felicitate beet. Nine words, all sure, one AI reader with the key in hand; not in the count. The clear lines below give "d. 29 (?) Decembr." and the chronogram "Mens Des CLangores: paX, paX eXorta beabIt" = 1681, so the draft is of December 1681 and not undated.
+Cipher was also seen on ff. 119r-v (images 00243, 00244), 123v (00252), 142v (00292) and 147r-v (00301, 00302). Not transcribed.
+
 ## Remaining gaps
 
-- Other drafts among ff. 103r-166r may hold cipher; they were not opened (blocker: not-attempted).
-- The clear Latin of f. 158v is transcribed only where it joins the cipher (blocker: not-attempted).
-- "Z.T.E.G." and the small sign on f. 154r (blocker: workable).
+- Drafts on ff. 119r-v, 123v, 142v and 147r-v - blocker: workable; the key is held, they need transcribing
+- Clear Latin of f. 158v, transcribed only where it joins the cipher - blocker: workable
+- "Z.T.E.G." (f. 120v) and the small sign on f. 154r - blocker: workable
+- "Dehauclebhyen", "lattadol", "naun" (f. 120v), "uggefyumen" (f. 148r) - blocker: workable; slips or overwritten letters
+
+## Transcription doubts
+
+- "Dehau(g/c)lebhyen" (f. 120v) - read: c over g; checked: image, decode, transcription (second reader); counted as a hole
+- "az" struck, "à" (f. 148r) - read: à, e Zellerfeld; checked: image, decode, transcription
+- small sign above "manba" (f. 154r) - read: co (?); checked: image, decode, transcription; open
+- "TabefGamf" (f. 148r) - read: one word, with a cancelled g; checked: image, decode, transcription
+
+## Escalation
+
+- [x] siblings: images 00208 to 00341 looked through at small size; the further drafts are listed above
+- [x] clear-pages: f. 163v, with its Latin between the lines, gives the key
+- [x] known-keys: the key of f. 163v
+- [x] print: no reading found, see Prior work; Heinemann, Milde and the 1986 article not read through
+- [x] key-rebuild: complete
+- [x] retry: second reading
+
+## Statistical validation (22 Dec 2026, at the write-up)
+
+`docs/_validate.py` on the four drafts (`validation.tsv`, 1,121 letters, Latin model): **pass**. Reading -2.227; best random key -4.064; best key fitted to shuffled text -3.439.
 
 ## Tools
 

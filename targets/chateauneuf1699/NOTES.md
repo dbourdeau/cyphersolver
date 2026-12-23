@@ -1,11 +1,13 @@
 # chateauneuf1699 — Châteauneuf to Louis XIV, Adrianople, 15 March 1699: the 38 "unglossed" groups on f. 148v (catalogue 7127)
 
-Status: in progress (round-34 review, 10 Dec 2026). Youngwoo Yoon (GitHub yyw0220-rgb, with OpenAI ChatGPT (GPT-6)),
-issue #1743, shows that the 38 groups the catalogue lists as unglossed do carry the period decipherment: the
-decipherer's small hand ran ahead of the numbers and wrote the words for cipher lines 5-7 above lines 3-4. Aligned
-word by word, the code values agree with the glosses elsewhere in the dispatch and on ff. 139r-v, and 17 of 18 cipher
-words are read. Not written up yet: the transcription and the place of the gloss have not been compared with the scan
-here (archivesdiplomatiques.diplomatie.gouv.fr is refused by this session's network proxy, not an outside blocker).
+Status: read in part, open avenues (520 of 568 cipher words, 91.5%: 1699 passage 17 of 18; 3 June 1693 279 of 318; 15 June
+1693 224 of 232). Written up 22 Dec 2026.
+
+Youngwoo Yoon (GitHub yyw0220-rgb, with OpenAI ChatGPT (GPT-6)), issue #1743, shows that the 38 groups the catalogue lists as
+unglossed do carry the period decipherment: the decipherer's small hand ran ahead of the numbers and wrote the words for
+cipher lines 5-7 above lines 3-4. Aligned word by word, the code values agree with the glosses elsewhere in the dispatch and
+on ff. 139r-v, and 17 of 18 cipher words are read. The transcription and the place of the gloss have not been compared with
+the scan here (archivesdiplomatiques.diplomatie.gouv.fr is refused by this session's network proxy, not an outside blocker).
 
 Source: Centre des Archives diplomatiques de Nantes, Constantinople embassy, Series A, 166PO/A/6, dispatch of
 Pierre-Antoine de Castagnères, marquis de Châteauneuf, to Louis XIV, Adrianople, 15 March 1699, ff. 148r-149v; the
@@ -150,8 +152,8 @@ words, at most 2 holes) once the scan is checked.
 - last group of line 5 - read: 20[2]; checked: image (contributor: only 20 visible at the binding), decode ("de", as 202 twice on line 4 and on f. 139v); counted as a hole
 - the values inside the bundles of instances, desseins, exécution - read: as gloss words only; checked: image (contributor), decode; single values (229, 341, 298, 80) not fixed; 298 also stands in a run glossed "commette avec luy" on f. 139r
 
-- 1693 letters - read: two model readers agree on all 1,378 groups; checked: transcription, decode; groups either reader marked "?" (such as 256? and 35? on 0248, 364? on 0246, 278? on 0247) not looked at again on the image
-- 1693 letters, copying slips supposed on 0248 (Caimacan, discours, par twice, Reis, Cadileskier, apuyoit, quelques) - read: probable only; checked: decode; the image not looked at again
+- 1693 letters, all groups - read: two model readers agree on 1,377 of 1,378 (15 June, after 185 98: 60 or 6, not settled); checked: image, decode, transcription; the doubtful signs, each with what settled it, are listed in beling/NOTES.md
+- 1693 letters, copying slips on scan 0248 (Caimacan, discours, par twice, Reis, Cadileskier) - read: as written, counted as holes; checked: image, decode, transcription (beling/NOTES.md)
 
 ## Remaining gaps
 
@@ -166,7 +168,7 @@ words, at most 2 holes) once the scan is checked.
 ## Escalation
 
 - [x] siblings: the glossed folios 139r and 139v of the same volume give du, moufty, qui, de (contributor); the rest of the volume's cipher not worked
-- [ ] clear-pages: the regular Turquie correspondence copy of the dispatch not looked for
+- [x] clear-pages: 1699, the period decipherment stands on the leaf itself; 1693, the machine-read text of inv. 11691 searched, none (beling/NOTES.md). The received originals (Correspondance politique, Turquie) not looked for
 - [n/a] known-keys: the period decipherment is on the page; not the 1691-94 code of chateauneuf1691
 - [x] print: catalogue 7127 vetting found no edition of the passage
 - [n/a] key-rebuild: the reading is the period gloss, not a rebuilt key

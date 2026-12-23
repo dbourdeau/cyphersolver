@@ -22,7 +22,7 @@ The Academy of Athens' published *Αρχείο Ιωάννη Κωλέττη* volu
 ## System and key recovery
 
 - **Cipher type:** Word-divided monoalphabetic substitution on 19th-century Greek (`169` cipher letter/digraph tokens across `34` joined cipher words plus `3` occurrences of a three-legged `PI3` sentence-end stop = `172` symbol tokens, `25` distinct types; `cipher_tokens.txt` holds the exact 172-token stream for `docs/_check_profile.py --measure`).
-- **Complete attested inventory:** All 23 Greek letters occurring in the text (`I=α, N=β, D8=γ, C=δ, O=ε, W=ζ, D4=η, K=θ, D3=ι, A=κ, E=λ, D=μ, FJ=ν, B=ο, PL=π, HS=ρ, D2=σ [plus S=ς], L=τ, INF=υ, Z=φ, CH=χ, R=ω`; only rare `ξ, ψ` are unattested), plus digraph `TH=ου` (`κινήσουν`, `προτοῦ`, `ὅπου`) and sentence-end stop `PI3=.`.
+- **Complete attested inventory:** All 22 Greek letters occurring in the text, sigma with two signs (`I=α, N=β, D8=γ, C=δ, O=ε, W=ζ, D4=η, K=θ, D3=ι, A=κ, E=λ, D=μ, FJ=ν, B=ο, PL=π, HS=ρ, D2=σ [plus S=ς], L=τ, INF=υ, Z=φ, CH=χ, R=ω`; only rare `ξ, ψ` are unattested), plus digraph `TH=ου` (`κινήσουν`, `προτοῦ`, `ὅπου`) and sentence-end stop `PI3=.`.
 - **Prior work:** No contemporary decipherment or published reading was located in the KEINE record, DECODE, Cryptiana (Tomokiyo's open-cipher list, `crypto.htm`, Lasry's `GL.htm`), or published Kolettis Archive volumes. The alphabet differs from the published 1818 Philiki Etaireia alphabet (Benaki `1/22`) and the Zante cursive alphabet (`benaki1825`).
 
 ## Verification and controls

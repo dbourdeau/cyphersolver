@@ -11,6 +11,10 @@
    "year": 1561,
    "country": "Orange-Nassau",
    "route": "William of Orange (Breda) -> August, Elector of Saxony (Dresden)",
+   "places": {
+    "from": "Breda",
+    "to": "Dresden"
+   },
    "language": "German",
    "pages": 2,
    "cleartext_in_document": "separate passages",
@@ -189,6 +193,12 @@
    "kind": "literature search",
    "what": "The clear text of the letter names neither Spain nor France, but WVO's summary does: an earlier reading of the cipher very probably exists (likely the Collectie Japikse copy, not seen). Japikse's printed Correspondentie I (1934) not seen.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "what": "An AI agent for the maintainers, not a person, compared the whole copy with the WVO scan, line by line, when the Huygens server answered again: no difference that changes a value. Not blind to the text.",
+   "result": "worked"
   }
  ],
  "outcome": {

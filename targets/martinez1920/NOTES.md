@@ -1,6 +1,7 @@
 # martinez1920: A. Martínez, Teloloapan, to Álvaro Obregón and to Trinidad Mastache, two cipher telegrams of 22 April 1920
 
-Status: read in part. By the strict count of the read bar 26 of 35 words (74.3%) are exactly what the key gives: 14 of 16 in the copy to Obregón (2 holes, read under the short-text floor) and 12 of 19 in the copy to Mastache (63%). 6 more words follow from two declared double values and 3 need a one-letter correction. No code numbers, and the sense is complete in both.
+Status: in progress. The write-up was held back on 22 Dec 2026: two steps are untried, a separate key table for the copy to Mastache (the review of PR #3164 counts 16 of 19 words with one, against 12) and a same-key search in item 5842 beyond PDF pages 45-50.
+State so far: read in part. By the strict count of the read bar 26 of 35 words (74.3%) are exactly what the key gives: 14 of 16 in the copy to Obregón (2 holes, read under the short-text floor) and 12 of 19 in the copy to Mastache (63%). 6 more words follow from two declared double values and 3 need a one-letter correction. No code numbers, and the sense is complete in both.
 Method: key recovered from ciphertext-only (simulated annealing on the two copies, nothing else given).
 Catalogue: 11826.
 
@@ -24,6 +25,10 @@ One number for each letter, written in two figures from 11 to 41 with no word di
 4. `control.py`: the key scores -2.423 against a mean of -4.388 and a best of -3.204 for 5,000 shufflings of its letters among its numbers (z = 4.7).
 
 Transcription by Anthropic Claude from the PDF at 300 dpi. One reader, not blind. No check by a person.
+
+## Statistical validation
+
+`docs/_validate.py` (22 Dec 2026), on `validation.tsv` (191 numbers, 20 different numbers; the key's own output, corrections not used; written by `mk_validation.py`), model es-modern: **pass**. The key scores -2.236 per letter; 200 random keys of the same kind average -6.446 (z = 5.1); keys fitted to shuffled text reach -3.421 at best. The test was run after the reading and is not a held-out test. It supports the key, not the open code numbers or the corrected words.
 
 ## Transcription doubts
 

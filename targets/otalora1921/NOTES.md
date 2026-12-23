@@ -20,6 +20,9 @@ The second reader is the same model as the first (Claude Opus 5.6), working from
 - The clear text does not name the review or its director. Letters of 1921 in a [Colegio de México file](https://repositorio.colmex.mx/downloads/nv9354614?locale=es) discuss aid through Otálora to the writer José María Vargas Vila and his *Némesis*. That is a likely identification, not a proven one.
 - The key alphabet begins FABULI..., with later letters VEROS; the word or phrase behind it is not known.
 
+## Statistical validation (22 Dec 2026, at the write-up)
+`docs/_validate.py` on 161 letters with the five alphabets of LUCIR (`validation.tsv`): **underdetermined**. The reading scores -2.317; random keys average -5.950, but a key fitted to the real text reaches -2.184. The text is too short for five alphabets. The evidence stays the worksheet of f. 18.
+
 ## Transcription doubts
 - `H` in KLHXM - read: H, typed over another letter; checked: image, enlarged view, decode
 - `D` in *ca[m]ino* - read: D; the sense wants B; checked: image, decode

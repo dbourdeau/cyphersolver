@@ -140,7 +140,7 @@ The full list is `verification/print_2026-12-22/print_vs_key.tsv`.
 - 62,112 (R5056 run 24, print 68,113) - read: 62,112; checked: image, decode (*becmo*, print *bello*), print; 112 and 113 cannot be told apart on the photograph.
 - 9 (end of R5056 runs 20 and 26) - read: 9; checked: image, decode (*spensm*, perhaps *Spensium*), print (does not have it).
 - blotted-out number (R5068 run 12, after the 10) - read: not counted; checked: image, decode (*hagensem* without it), print (has none).
-- 9 or 59 (R5061 run 9, first number, at the page edge; print 59) - read: 9, doubtful; checked: image (two looks: a heavy bar stands at the page edge before the 9, so a digit stood there, most likely a 5; a 7 cannot be excluded), decode, print; with 59 the key would spell *conventus*. The word is counted as a hole.
+- 9 or 59 (R5061 run 9, first number, at the page edge; print 59) - read: 9, doubtful; checked: image, decode, print; two looks at the image: a heavy bar stands at the page edge before the 9, so a digit stood there, most likely a 5, and a 7 cannot be excluded; with 59 the key would spell *conventus*. The word is counted as a hole.
 - 31 (R5052 run 22, fourth number; 21 possible) - read: 31; checked: image, decode (*husanum*), print (31).
 
 ## Remaining gaps

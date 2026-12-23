@@ -112,9 +112,10 @@
    "kind": "control",
    "what": "control.py: key scores -2.631 against a mean of -4.999 and a best of -3.615 for 5,000 shuffles (z = 5.5).",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 283 tokens, 25 types, es-modern order 4: reading -2.159 per letter; random keys -7.269 (z 6.4); key annealed onto shuffled ciphertext best -3.567 (mean -3.744, z 16.3); annealer on the real text -3.011. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "es-modern", "file": "validation.tsv", "tokens": 283, "types": 25, "tokens_per_type": 11.32, "score": -2.159, "nulls": {"random keys": {"n": 200, "mean": -7.269, "sd": 0.795, "max": -5.338, "z": 6.4, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.744, "sd": 0.098, "max": -3.567, "z": 16.3, "p": 0.1429}}, "power": -3.011, "verdict": "pass", "notes": "claimed per-occurrence score -2.159; polyphony 0.0; 33 unread tokens left out; annealer on the real text from random keys reached -3.011"}, 
   "method": "key recovered from ciphertext-only",
   "class": "read in part",
   "key": "recovered",
@@ -128,10 +129,7 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "fraction_read_source": "Strict count: a corrected letter, an extra number or an open code is a hole. 49 of 75 word places. docs/_replay.py: 49 of 52 words spelt in letters exact, 3 corrected; 23 code places (13 numbers) open.",
-  "verification": [
-   "matched control",
-   "historical consistency"
-  ],
+  "verification": ["matched control", "historical consistency", "statistical test"],
   "provenance": "contributed",
   "credits": [
    {

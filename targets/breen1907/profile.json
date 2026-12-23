@@ -99,9 +99,10 @@
    "kind": "verification",
    "what": "Maintainers' review: key applied again, same text; first line and a sample of the other signs compared with the scan.",
    "result": "worked"
-  }
+  },
+  {"date": "2026-12-22", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 107 tokens, 27 types, en-modern order 4: reading -2.114 per letter; random keys -6.958 (z 9.2); key annealed onto shuffled ciphertext best -3.115 (mean -3.329, z 9.0); annealer on the real text -3.108. Verdict: pass.", "result": "worked"}
  ],
- "outcome": {
+ "outcome": {"validation": {"date": "2026-12-22", "model": "en-modern", "file": "validation.tsv", "tokens": 107, "types": 27, "tokens_per_type": 3.96, "score": -2.114, "nulls": {"random keys": {"n": 200, "mean": -6.958, "sd": 0.524, "max": -5.802, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.329, "sd": 0.135, "max": -3.115, "z": 9.0, "p": 0.1429}}, "power": -3.108, "verdict": "pass", "notes": "claimed per-occurrence score -2.114; polyphony 0.0; 0 unread tokens left out; annealer on the real text from random keys reached -3.108"}, 
   "class": "read",
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
@@ -111,9 +112,7 @@
    "transcription",
    "key recovered"
   ],
-  "verification": [
-   "historical consistency"
-  ],
+  "verification": ["historical consistency", "statistical test"],
   "provenance": "contributed",
   "key_file": "key.tsv",
   "first_break": true,

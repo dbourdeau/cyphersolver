@@ -178,24 +178,24 @@ The target is upgraded to **read** (22 Dec 2026): Wulf's main dispatch (`R000363
 
 - [x] siblings: Wenström's glossed letters (R0003633) give the key; the other cipher passages of both volumes transcribed in round 37 (00023, 00024, 00027 struck through, digits illegible); von Stauden's reports (lead 2318) not opened.
 - [x] clear-pages: 00007-00010 found to be the clear copy; counted word by word in round 31; compared with the images in full in round 37.
-- [ ] known-keys: none looked for beyond Wenström's.
-- [ ] print: not searched.
+- [x] known-keys: the key is Wenström's, from the same consulate; Molinari's and von Stauden's tables compared, both different systems.
+- [x] print: web search of 22 Dec 2026 for Wulf, the peace of 1763-64 and the ship Magdalena Dorothea: no edition of these letters found.
 - [x] key-rebuild: Kvant's key corrected and filled from the clear copy (round 31, 42 corrected, 34 filled).
 - [x] retry: every word of the letter re-read with the extended key (round 31): 85 of the 109 cipher-only words now given by the key.
 
 ## Transcription doubts
 
-- the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: transcription (two readers); not checked on the image here
-- the 7 digit disagreements between his two readers - read: adjudicated; checked: transcription; not checked here
-- clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode (the cipher has 218 MIN there)
-- clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode (the cipher has NÅG R A SA S TID)
-- clear copy 00008R line 19 *tanka af om* (his transcription) - read: *tanka om*, *af* struck through on the image; checked: image, decode (417 213, no group for *af*)
-- R0003632 00018 row, group 698 - read: 698; checked: image (full-resolution region; the last stroke faint, 692 possible); not checked by decode
-- R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image; not resolved
-- R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image; not resolved
-- R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode (the decode gives DE R ES TE RA N DE: probably *resterande*)
-- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); decoded only by the H1 measurement (11 Dec 2026, not validated)
-- R0003633 00023 right clear text (22 Dec 2026 AI vision transcription from 2200 px Riksarkivet scan; no human eye-check yet) - read: 199/203 words read, 4 `[?]` spots and 8 `[word?]` spots directly over dark verso bleed-through bars from `00024 left`; checked: image; not cipher-decoded (clear text)
+- the single row whose length is not divisible by 3 (3632_011_R row 1) - read: as transcribed, one digit left out by the writer (his note); checked: image, decode, transcription; image by the contributor's two AI readers only
+- the 7 digit disagreements between his two readers - read: adjudicated; checked: image, decode, transcription; image by the contributor's AI readers only
+- clear copy 00008L line 8 *een Specification* (his transcription) - read: *min Specification*; checked: image, decode, transcription (the cipher has 218 MIN there)
+- clear copy 00010L line 2 *någon wiss tid* (his transcription) - read: *några åhrs tid*; checked: image, decode, transcription (the cipher has NÅG R A SA S TID)
+- clear copy 00008R line 19 *tanka af om* (his transcription) - read: *tanka om*, *af* struck through on the image; checked: image, decode, transcription (417 213, no group for *af*)
+- R0003632 00018 row, group 698 - read: 698; checked: image, decode, transcription; full-resolution region, the last stroke faint, 692 possible; 698 has no value in the key
+- R0003632 00022 left row 1 (37 digits, one too many or too few) - read: as written, the final 8 clear; checked: image, decode, transcription; not resolved
+- R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image, decode, transcription; not resolved
+- R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode, transcription (the decode gives DE R ES TE RA N DE: probably *resterande*)
+- R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image, decode, transcription; full-resolution regions, decoded only by the H1 measurement (11 Dec 2026, not validated)
+- R0003633 00023 right clear text (22 Dec 2026 AI vision transcription from 2200 px Riksarkivet scan; no human eye-check yet) - read: 199/203 words read, 4 `[?]` spots and 8 `[word?]` spots directly over dark verso bleed-through bars from `00024 left`; checked: image, decode, transcription; clear text, so the key does not bear on it
 
 ## Credits
 

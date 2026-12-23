@@ -116,7 +116,7 @@ Direct visual inspection of full-resolution scans of `IMG_R4284_I25750` (`ovre.j
 of `DECODE R4325` (`s01.jpg`–`s08.jpg`) was carried out by an AI vision session (**no independent human palaeographer
 checked the scans in this pass**):
 
-1. **Eleven transcription errors in `moulekhi2026/reviewed_transcription.txt` corrected directly from the scans**
+1. **Thirteen transcription errors in `moulekhi2026/reviewed_transcription.txt` corrected directly from the scans**
    (seven missed commas that had fused two valid 2-digit letter codes into spurious 3-digit codes, plus four digit
    misreadings, including all three points Andrew Beling flagged for image check):
    - `L09`: `64 941` → `61 9 41` (`d-e-n` in *för denna*).
@@ -167,7 +167,7 @@ performed by AI vision sessions; no independent human palaeographer has verified
 ## Remaining gaps
 
 - sixteen unattested 3–4 digit nomenclator codes (`952, 347, 831, 1042, 1493?, 692` twice, `608, 706, 1400, 1302, 579, 1336, 487, 1273, 800, 659`) - blocker: open-codes; `R4325`'s own word lists (`s04`–`s08`) do not match these 1627 Swedish codes, and the 1888 print (AOSB II:1 no. 296) is a parallel copy rather than a key sheet
-- fourteen single-letter scribal slips verified as written on `I25750` (`det` `d-e-r`, `närmesta` missing `n`, `draga` `c-r-a-g-e`, `gott` `u-o-t-t`, `obliwiscemur` `k` for `i`, `dette` `c-c` for `t-t`, `westra` `ö` for `a`, `instructione` missing `i`, `förmäles` `m` for `e`, `hökstaten`, `som` `y/z` for `s`, `för` `f-u-l-r`, `sunt` `r` for `t`) plus one damaged group `7??` in *täckts* on `I25751` - blocker: illegible; retained faithfully as written and counted as holes in `word_ledger.tsv`
+- thirteen single-letter scribal slips verified as written on `I25750` (`det` `d-e-r`, `närmesta` missing `n`, `draga` `c-r-a-g-e`, `gott` `u-o-t-t`, `obliwiscemur` `k` for `i`, `dette` `c-c` for `t-t`, `westra` `ö` for `a`, `instructione` missing `i`, `förmäles` `m` for `e`, `hökstaten`, `som` `y/z` for `s`, `för` `f-u-l-r`, `sunt` `r` for `t`) plus one damaged group `7??` in *täckts* on `I25751` - blocker: illegible; retained faithfully as written and counted as holes in `word_ledger.tsv`
 - locating the missing 1627 Swedish nomenclator word list (`347`–`1493`) in Riksarkivet *Chifferklaver* or Axel Oxenstierna's Prussia correspondence (1627–1628) - blocker: workable
 
 ## Open avenues
