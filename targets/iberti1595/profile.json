@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "target": "iberti1595",
+ "title": "Annibale Iberti to Vincenzo I Gonzaga, Madrid, 6 April 1595: part of the key taken from the gloss of the time",
+ "documents": [
+  {
+   "id": "V6227",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 604, 1595.04.06 a, with a second copy, 1595.04.06 b (Vestigia 6227, 6228)",
+   "date": "6 April 1595",
+   "year": 1595,
+   "country": "Mantua",
+   "route": "Madrid -> Mantua",
+   "places": {
+    "from": "Madrid",
+    "to": "Mantua"
+   },
+   "language": "Italian",
+   "pages": 5,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Gloss of the time on Vestigia 6227",
+    "partial": false
+   },
+   "length": {
+    "tokens": 39,
+    "distinct": 23,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia photographs; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies from the unglossed copy, identical in all 78 digits."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "Two-digit numbers, one to three per letter; numbers with a mark above stand for words and persons.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 23,
+  "diacritics": {
+   "used": true,
+   "note": "small v: common words; two strokes: persons"
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 5,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Mantuan gloss of 1595 on the letter itself. No key found in the repository or in DECODE's public search on 23 December 2026; editions not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules. AI agents transcribed, aligned and wrote; no person checked.",
+  "tools": [
+   "check.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests, DECODE public search, two web searches: nothing on this cipher. Editions not opened.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Two blind copies of the 78 digits, identical; two copies of the gloss.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Numbers aligned by hand with the gloss, one per letter.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Made after the key, not held out: 15 of 15 repeated numbers agree with the gloss; best of 10,000 shuffles 7.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Numbers aligned with the interlinear gloss of the time.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Mantuan gloss between the lines of Vestigia 6227",
+    "date": "1595"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and gloss; part of the key from the gloss",
+    "covers": "V6227, V6228",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "12 with a small v: con or del",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "key proposed, not validated: one passage only",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "V6227",
+    "label": "Iberti to Vincenzo I Gonzaga, 6 April 1595: the cipher passage",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "The settlement with Savoy and the marriage of Don Michele, two points of the duke's letters. Glossed at Mantua in 1595."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Taken from the gloss; proposed, not validated. 15 of 15 repeats agree."
+ }
+}

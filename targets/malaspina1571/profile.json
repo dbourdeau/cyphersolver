@@ -1,0 +1,196 @@
+{
+ "schema_version": 1,
+ "target": "malaspina1571",
+ "title": "Guglielmo Malaspina to the Duke of Mantua, Prague, 30 May 1571: key rebuilt from the decipherment of the time",
+ "documents": [
+  {
+   "id": "V6488",
+   "read": "not read",
+   "shelfmark": "Archivio di Stato di Mantova, Archivio Gonzaga, b. 452, ff. 116-118, 121-122 (Vestigia 6488)",
+   "date": "30 May 1571",
+   "year": 1571,
+   "country": "Mantua",
+   "route": "Prague -> Mantua",
+   "places": {
+    "from": "Prague",
+    "to": "Mantua"
+   },
+   "language": "Italian",
+   "pages": 2,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "separate folio"
+    ],
+    "source": "Two slips of the time, numbered 116 and 118, laid on the letter",
+    "partial": false
+   },
+   "length": {
+    "tokens": 406,
+    "distinct": 18,
+    "unit": "mixed",
+    "measured": false,
+    "file": "transcription.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Vestigia photographs, 3072 x 4096; not in this repository",
+    "image_quality": "good",
+    "notes": "Two blind copies by two agents; one digit and three dots differed. Beginnings of five lines hidden by the folded slip."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "polyphonic",
+   "nomenclator"
+  ],
+  "summary": "Nine digit signs, each for two letters; four signs that mark word ends; short digit groups for common words and persons.",
+  "symbol_kind": "digits",
+  "distinct_symbols": 18,
+  "diacritics": {
+   "used": true,
+   "note": "Two dots make 2 another sign; dots on the last digit mark three-digit codes; one dot on 1 seems to mean nothing."
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 13,
+   "kinds": [
+    "common words",
+    "names",
+    "titles"
+   ]
+  },
+  "nulls": {
+   "present": false
+  },
+  "key_order": "random",
+  "word_division": "kept",
+  "sibling_key": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Mantuan slips of 1571 on the letter itself. No key found in the repository or in DECODE's public search on 23 December 2026; Venturini 2002 not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "known plaintext",
+  "human_role": "Brice Dudout set the rules (hashed protocol, held-out part, blind copies). AI agents transcribed, aligned and wrote; no person checked.",
+  "tools": [
+   "test/align.py",
+   "build.py"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests, DECODE public search, two web searches: nothing on this cipher. Editions not opened.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Two blind copies of the cipher, two separate copies of the clear slips.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "crib",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key learned by script from part 1 against slip f. 116.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Frozen key on part 2 against slip f. 118: 56 of 59 signs, 0.949; best of 200 shuffled keys 0.661, of 200 shuffled texts 0.729. Score amended before the run, after part 2 had been seen.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "class": "not read",
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "pass",
+   "notes": "Contributor's own protocol, hashed locally, not docs/_validate.py. The score was changed before the run, once the cipher proved polyphonic; the author had then seen part 2 and its slip. Under the first rule (0.80 of all clear letters) it would have failed: 0.538, the word codes being unscored."
+  },
+  "key": "partial",
+  "method": "key recovered based on plaintext from external sources",
+  "method_basis": "Key rebuilt from the slip of the time, by script.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "fraction_read": "unknown",
+  "verification": [
+   "contemporary decipherment",
+   "matched control"
+  ],
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "Mantuan chancery slips of 1571, ff. 116 and 118",
+    "date": "1571"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "cipher and slips; key rebuilt from the slips",
+    "covers": "V6488",
+    "date": "2026-12-23"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "4 9 8 3 (Illmo?), not on the slip",
+    "blocker": "too-short"
+   },
+   {
+    "item": "line beginnings under the folded slip",
+    "blocker": "illegible",
+    "detail": "another photograph with the slip lifted would show them"
+   },
+   {
+    "item": "4 1 5 4 = qui, and q",
+    "blocker": "too-short"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "V6488",
+    "label": "Malaspina to the Duke of Mantua, 30 May 1571: the cipher passages",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "contemporary": "clear_1571.txt",
+    "reading": "reading.txt",
+    "translation": "translation.md",
+    "language": "it",
+    "state": "decoded, not read",
+    "summary": "Malaspina asks the Duke of Saxony to support Mantua in the precedence dispute with Florence; the envoys of Ferrara and Florence keep quiet. Deciphered in 1571."
+   }
+  ],
+  "key_file": "key.tsv",
+  "key_evidence": "Learned on part 1, tested on part 2: 0.949, best shuffled key 0.661."
+ }
+}
