@@ -1,0 +1,870 @@
+[
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "Administrator of Nauru and Resident Commissioner Ocean Island, six figure telegrams intercepted by the raiders Komet and Orion, 9-15 December 1940",
+  "year": 1940,
+  "date": "9-15 December 1940",
+  "correspondents": "Administrator of Nauru (VKT) and Resident Commissioner, Ocean Island (VQK), British/Australian administration; intercepted by Schiff 45 (Komet)",
+  "place": "Nauru and Ocean Island (Banaba), Pacific",
+  "language": "English (presumed)",
+  "region": "England",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 2941, frames 1069-1074 (Schiff 45 'Komet', report B.Nr. Gkdos 262/40, Anlagen 13a-13e); copy of three messages and one more on roll 3052, frames 221-222 (Schiff 36 'Orion' B-report)",
+  "folio_note": "Five-figure groups with a five-letter indicator group at both ends, the groups running down the columns (arrow on f. 1069). f. 1069 Nauru Nr 10 of 9 Dec, 168 groups on the page (check 'ck 174/173'); f. 1070 Ocean Island to Nauru, 11 Dec, 29 groups (ck 34/33); f. 1071 Nauru Nr 14 of 11 Dec, 74 groups (ck 81/80, 'gr 75'); f. 1072 Nauru Nr 15 of 15 Dec, 119 groups (ck 126/125, 'gr 120'; second filming f. 1073); f. 1074 Ocean Island Nr 19 of 15 Dec, 47 groups (ck 51/50; one struck group, given as zbjv4 in the other copy). Roll 3052 ff. 221-222 (a raider's B-report, attributed to Schiff 36 'Orion' from its text; not confirmed) has an independent copy of Nr 10, 14 and 19 with variant digits, Nauru Nr 18 of 16 Dec (48 groups incl. the indicator taguj twice, ck 53/52), and three more messages of the same system not transcribed here: Ocean Island Nr 77 to 'hight command Suva', 11 Dec (ck 21); Ocean Island to Nauru, 12 Dec (ck 26/25, knpof ogfnh nobeq ... nobeq nunfm); Nauru Nr 16, 12 Dec (knpof odfjh ..., end not received). Groups in messages.json (nara242c-001 to 005, 007).",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not deciphered by the Germans; no clear text in the file; unread.",
+  "why": "Official British colonial reports from Nauru and Ocean Island in the days after the German raider attack, with the raider's own record of the intercepts.",
+  "score_note": "One record for one cipher system (one entry per key); six messages transcribed (about 485 groups), three more of the same system on roll 3052 f. 221 not transcribed.",
+  "verify": "Look for the clear texts in the Nauru Administration files (National Archives of Australia, series A518 or A1838) or in TNA CO 225; identify the cipher (Government Telegraph Code with subtractor?).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2941, NAID 338601750.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2941, frame 1069",
+    "href": "https://catalog.archives.gov/id/338601750?objectPage=1069"
+   },
+   {
+    "label": "roll 3052 frame 221 (Schiff 36 copy)",
+    "href": "https://catalog.archives.gov/id/338692739?objectPage=221"
+   },
+   {
+    "label": "frame 1074",
+    "href": "https://catalog.archives.gov/id/338601750?objectPage=1074"
+   }
+  ],
+  "record": "nauru_oceanisland_1940",
+  "messages": [
+   "nara242c-001",
+   "nara242c-002",
+   "nara242c-003",
+   "nara242c-004",
+   "nara242c-005",
+   "nara242c-007"
+  ],
+  "message_count": 6,
+  "system": "British colonial government five-figure cipher (not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338601750?objectPage=1069",
+    "extent": "Second reader: ff. 1069, 1070, 1071, 1072, 1074 and roll 3052 ff. 221-222 viewed as images; groups of 003, 004, 005, 007 checked or re-read from them. Lane: roll 2941 ff. 1030-1105 and roll 3052 ff. 205-224 read in OCR.",
+    "cipher": "f. 1069 (column order): kikaj 04929 74929 35265 88385 ... 17952 33879 62324 24449 kikaj; f. 1070: knpof ogfnh gebid 62636 98799 ... 15444 92758 83585 gebid nunfm; f. 1074: ogfnh udfny dxfdh gycev 76124 ..."
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known. The Komet/Orion raid on Nauru (Dec 1940) is well described in print, but no printed text of these telegrams was searched for: not checked.",
+    "literature": "One web search by the second reader (raid, Komet/Orion, cipher telegrams): only general accounts of the attacks; no text or reading of these telegrams. Neither raider file gives a reading: the roll 3052 report lists them under 'Folgende Zahlentelegramme wurden ... abgegeben' with no decipherment (viewed, f. 221), while it translates the Bentley-code traffic."
+   },
+   "key_check": "No key held. The traffic is British colonial government cipher (five-figure groups, five-letter indicator group repeated at the end), probably a recyphered government code; system not identified.",
+   "duplicates": "known.py 'Nauru' 'Ocean Island' 'December 1940' (second reader): only the 1914 German Nauru intercepts and this lane; group-pair search: nothing outside the lane.",
+   "searches": [
+    {
+     "query": "known.py \"Nauru\" \"Ocean Island\" \"December 1940\"",
+     "result": "only the 1914 Nauru entry and this lane's README"
+    },
+    {
+     "query": "Nauru Ocean Island December 1940 cipher telegrams Komet Orion intercepted administrator Resident Commissioner (web)",
+     "result": "histories of the raid (Wikipedia, AWM, Papers Past 30 Dec 1940); nothing on these telegrams"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "Clandestine transmitter near Fedje, 16 five-letter groups taken down by Vorpostenboot M 1, 19 May 1942",
+  "year": 1942,
+  "date": "19 May 1942",
+  "correspondents": "Unidentified clandestine (resistance or Allied agent) transmitter in western Norway; intercepted by 'M 1', Küstensicherungsverband Westküste",
+  "place": "Off Holmengrå light, Fedje (60° 57' N), western Norway",
+  "language": "unknown (Norwegian or English presumed)",
+  "region": "Scandinavia",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 2844, frame 966 (Kriegstagebuch des Küstensicherungsverbandes der norwegischen Westküste, 16-31 May 1942, Anlage 1); copy roll 2845 frame 12",
+  "folio_note": "Report of Funkmaat Stationsleiter 'M 1': on 19.5.42, 2310-2350, strong foreign traffic on Welle 'gr' (3690 kHz) close by; calls 115o, 17o, 153o; 'Die 5 stelligen Gruppen: wiesw nirhd orges thsrx enrnb plsfg ndnoc jcxhg kqrzb laint renbx xhjsp qlsip nlhfy grlhc pcdra ar Gamma'. No decipherment on the frame or in the KTB (ff. 955-967). Text in messages.json (nara242c-006).",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Unread; the German report gives only the groups.",
+  "why": "A clandestine message from western Norway in 1942, taken down by a German patrol boat, of a kind rarely preserved on the German side.",
+  "score_note": "One message, 16 groups (80 letters), typed copy.",
+  "verify": "Check Norwegian resistance and SOE (Linge Company) station records for a transmitter near Fedje on 19 May 1942; test double transposition.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2844, NAID 338523682 (PG/47306).",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2844, frame 966",
+    "href": "https://catalog.archives.gov/id/338523682?objectPage=966"
+   },
+   {
+    "label": "copy, roll 2845 frame 12",
+    "href": "https://catalog.archives.gov/id/338524661?objectPage=12"
+   }
+  ],
+  "record": "geheimsender_fedje_1942",
+  "messages": [
+   "nara242c-006"
+  ],
+  "message_count": 1,
+  "system": "unknown; five-letter groups",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338523682?objectPage=966",
+    "extent": "roll 2844 f. 966 viewed as an image by both readers (enlarged by the second); ff. 955-967 read in OCR; roll 2845 f. 12 fetched, not compared group by group",
+    "cipher": "wiesw nirhd orges thsrx enrnb ... qlsip nlhfy grlhc pcdra (16 groups), ended 'ar Gamma'"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known; the KTB entry of 19/20 May 1942 (f. 958) says only 'M 1 fängt Sendung eines Geheimsenders auf (siehe Anlage 1)'.",
+    "literature": "Web search for the first two groups (second reader): nothing. The lane's search for Holmengrå with Geheimsender left no trace: not checked. Norwegian resistance/SOE station lists not checked."
+   },
+   "key_check": "No key held. Five-letter groups with a normal share of vowels, as in a transposition cipher (SOE/Norwegian agent double transposition?) – an inference, not tested.",
+   "duplicates": "known.py 'Holmengra', 'Fedje', 'May 1942' (second reader): no hits outside this lane; group-pair search: nothing.",
+   "searches": [
+    {
+     "query": "known.py \"Holmengra\" \"Fedje\" \"May 1942\"",
+     "result": "no hits outside this lane"
+    },
+    {
+     "query": "\"wiesw\" \"nirhd\" (web, second reader)",
+     "result": "nothing relevant"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "Admiral at Colombo to the Norwegian ship Thelma, recyphered Merchant Navy Code message not broken by the raider Kormoran, 25 September 1941",
+  "year": 1941,
+  "date": "25 September 1941",
+  "correspondents": "British naval authority at Colombo ('Admiral Colombo') to the Norwegian merchant ship Thelma (call LJSJ); intercepted by Schiff 41 (Kormoran)",
+  "place": "Indian Ocean",
+  "language": "English (presumed)",
+  "region": "England",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 3051, frame 728 (Anlage zu Kriegstagebuch Schiff 41, Seite 170, p. 3); second filming f. 729",
+  "folio_note": "'25.9.1941 1037 DGZ von Admiral Colombo an Norweger Thelma/LJSJ cde 22', 22 four-letter groups, '(nicht geloest)', 0536 GMT/25. The next message on the page, of 1222 DGZ, is given with its reading ('geloest nach Tafel 13'). Text in messages.json (nara242c-008).",
+  "importance": 2,
+  "solvability": 3,
+  "difficulty": 3,
+  "status": "Not broken by the Germans; no reading in the file.",
+  "why": "An Allied routing message the raider's B-Dienst could not read, next to one it could: a matched pair in the same code.",
+  "score_note": "One message, 22 groups (88 letters).",
+  "verify": "Read the Merchant Navy Code tables (captured copies on roll 2941 ff. 1087-1102) and try them; look for the message in Admiralty routing records (TNA ADM 199).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 3051, NAID 338691929.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 3051, frame 728",
+    "href": "https://catalog.archives.gov/id/338691929?objectPage=728"
+   }
+  ],
+  "record": "colombo_thelma_1941",
+  "messages": [
+   "nara242c-008"
+  ],
+  "message_count": 1,
+  "system": "British Merchant Navy Code, recyphered (table not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338691929?objectPage=728",
+    "extent": "roll 3051 f. 728 viewed whole by the second reader: all 22 groups agree; ff. 726-730 read in OCR",
+    "cipher": "cfyw uqlu qdaf xnos knpi ... wpce ciyt gowb hphp (22 four-letter groups), marked '(nicht geloest)'"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known. The second message on the same page (1222 DGZ, same sender to the same ship, 'cde 22') was read by Kormoran's B-Dienst 'nach Tafel 13': two indicator groups (zthc mvgl) and 20 groups, glossed 'acknowledge my 01-58 19th september ordering you to Cape Town fullstop if necessary call Cochin Colombo or Mombasa for bunker fullstop report intention by W/T'. That the 1037 message also opens with two indicator groups (cfyw uqlu) is inferred from that pattern.",
+    "literature": "No web search made (not checked)."
+   },
+   "key_check": "No key held. The neighbouring message shows the traffic is the British Merchant Navy Code with a recyphering table; this one used a table Kormoran did not hold, or another system. The second message gives the code's form, not this key.",
+   "duplicates": "known.py 'Thelma', 'Colombo', 'September 1941' (second reader): nothing but this lane; group-pair search: nothing.",
+   "searches": [
+    {
+     "query": "known.py \"Thelma\" \"Colombo\" \"September 1941\"",
+     "result": "no hits outside this lane"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "Linienschiff Schleswig-Holstein W/T log at Danzig, Enigma messages of 1 September 1939 (key day 1 September 1939, 2 messages)",
+  "year": 1939,
+  "date": "1 September 1939",
+  "correspondents": "German naval W/T traffic logged by the Linienschiff Schleswig-Holstein in Danzig harbour",
+  "place": "Danzig",
+  "language": "German (presumed)",
+  "region": "Germany",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 2947, frames 230-231 (Funktagebuch Nr. 56/89 des Linienschiffes Schleswig-Holstein, begun 26 June 1939, PG/48524)",
+  "folio_note": "Two messages of the first morning of the war, in German script: f. 230, logged after 'Funkstelle eingeschaltet' at 0203, message 001 (the call-column figure reads 264001; the time group above the count is '/25', partly legible), 46 groups (15 rows of three and one); f. 231, message 003, time group 0449/27, 25 groups, taken twice more on repeat requests. Also on these frames, not entered: message 002 (0300/26, 49 groups; only 'flss xrav lusw ...' logged on f. 230) and message 004 (0512/28, 53 groups, f. 231 continuing on f. 232, not transcribed). The two Funktagebücher on this roll (Nr. 56/89, ff. 98-555; Nr. 45 Kurzwelle, 7-26 Sept 1939, ff. 557-634, continued on roll 2948) carry more four-letter traffic of other key days. Texts in messages.json (nara242c-009, 010).",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not deciphered in the file; no reading known. Naval Enigma of 1939 needs the day's Funkschlüssel M key and the bigram tables of the indicator procedure; neither is published for 1 September 1939 (searched, see key_check).",
+  "why": "Naval Enigma traffic taken down by the ship that fired the first shots of the Second World War, on the morning it did so.",
+  "score_note": "One record for one key day; 2 messages, 71 groups (284 letters), handwritten.",
+  "verify": "Compare with the ship's war diary of 1 Sept 1939 (PG/48523-48526) for the clear texts; look for the September 1939 Funkschlüssel M key list (TNA HW, NARA RG 457).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 2947, NAID 338606843.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 2947, frame 230",
+    "href": "https://catalog.archives.gov/id/338606843?objectPage=230"
+   },
+   {
+    "label": "frame 231",
+    "href": "https://catalog.archives.gov/id/338606843?objectPage=231"
+   }
+  ],
+  "record": "schleswigholstein_enigma_19390901",
+  "messages": [
+   "nara242c-009",
+   "nara242c-010"
+  ],
+  "message_count": 2,
+  "system": "Kriegsmarine Enigma (Funkschlüssel M), key of 1 September 1939",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338606843?objectPage=230",
+    "extent": "ff. 230 and 231 viewed by the second reader at the cached 2600-px size, f. 230 enlarged 2x for the groups; ff. 98-100, 205-240, 556-560, 590 read in OCR by the lane",
+    "cipher": "f. 230: qdpw tdbs xufw dlgg afpu ... xgyo abff jukj qdpf tdbs (46); f. 231: ffew rzms ikij wiko jrxl ... oebu pfut yjgr ffew rzms (25)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known. The ship's war diary for 7-26 Sept 1939 (PG/48526, roll 2947 from f. 558) was not compared with the log, so a clear text of these messages there is not excluded (not checked).",
+    "literature": "Web search (lane) and a second search by the second reader (1 September 1939, Schleswig-Holstein, Enigma, Funkschlüssel M key): only Klaus Schmeh's 2017 and 2021 posts on the ship's private 55-letter telegrams (the Dabis entry), a different text; no published decryption or key list for 1 September 1939."
+   },
+   "key_check": "No key held. Four-letter groups with the opening pair repeated at the end: the Kriegsmarine Enigma (Funkschlüssel M) indicator procedure of 1937 onward, by the form. Reading the message would need the M key for 1 September 1939 (Walzenlage, rings, plugboard, Grundstellung) and the Kenngruppenbuch bigram tables then in force. Second reader, 22 Dec 2026: one web search for a published decrypt or setting of 1 Sept 1939 (Schleswig-Holstein, Funkschlüssel M, September 1939) found only Schmeh's posts on the Dabis telegrams and the M.Dv. 32/1 procedure manuals; no daily settings for September 1939 are known to be published, so no setting could be tried.",
+   "duplicates": "known.py 'Schleswig-Holstein', 'Danzig', 'September 1939' (second reader): only the Dabis telegrams entry and Landesarchiv items; group-pair search: nothing.",
+   "searches": [
+    {
+     "query": "known.py \"Schleswig-Holstein\" \"Danzig\" \"September 1939\"",
+     "result": "only the Dabis telegrams entry"
+    },
+    {
+     "query": "Schleswig-Holstein 1 September 1939 Enigma message decrypted Funkschlüssel M key September 1939 (web, second reader)",
+     "result": "Schmeh's Dabis posts; manuals; no decrypt or settings"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "Station VKYI to all British warships, 36-group cipher message after the sinking of Athelking, intercepted by the raider Atlantis, 9 September 1940",
+  "year": 1940,
+  "date": "9 September 1940",
+  "correspondents": "Unidentified station VKYI to GBXZ (all British warships); intercepted by Schiff 16 (Atlantis)",
+  "place": "Indian Ocean",
+  "language": "English (presumed)",
+  "region": "England",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 3131, frame 229 (Schiff 16 'Atlantis', F.T. record of the capture of Athelking, 9 Sept 1940)",
+  "folio_note": "0523-0530 MGZ, 'GBXZ de VKYI er dr cde 36', 36 four-letter groups, time group 0515/9. The German note takes it for an enciphered repeat of Athelking's raider report; no decipherment. Text in messages.json (nara242c-011).",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Not deciphered by the Germans; no reading in the file.",
+  "why": "A British raider warning in cipher, with the raider's own account of the event alongside, which gives a strong crib for its content.",
+  "score_note": "One message, 36 groups (144 letters).",
+  "verify": "Identify VKYI (Australian or Indian station or ship) and the code; compare with Admiralty raider reports of 9 Sept 1940.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 3131, NAID 338750604.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 3131, frame 229",
+    "href": "https://catalog.archives.gov/id/338750604?objectPage=229"
+   }
+  ],
+  "record": "vkyi_gbxz_1940",
+  "messages": [
+   "nara242c-011"
+  ],
+  "message_count": 1,
+  "system": "British naval or Merchant Navy cipher, four-letter groups (not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338750604?objectPage=229",
+    "extent": "roll 3131 f. 229 viewed whole by the second reader: all 36 groups agree; ff. 228-231 read in OCR",
+    "cipher": "jrte hiyr rlrx amvi puvn ... seuv vzos jegt xdxw mocj (36 four-letter groups)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known. The report guesses the content (a recyphered repeat of Athelking's raider report) but gives no decipherment.",
+    "literature": "No web search made (not checked)."
+   },
+   "key_check": "No key held. Four-letter groups with 'cde' and group count, the form of British naval or Merchant Navy Code recyphered traffic; table not identified.",
+   "duplicates": "known.py 'Athelking', 'VKYI', 'September 1940' (second reader): nothing but this lane; group-pair search: nothing.",
+   "searches": [
+    {
+     "query": "known.py \"Athelking\" \"VKYI\" \"September 1940\"",
+     "result": "no hits outside this lane"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "U 35 to the Befehlshaber der Spanienstreitkräfte, two naval Enigma messages on the sinking of the cruiser Baleares, 6 March 1938",
+  "year": 1938,
+  "date": "6 March 1938",
+  "correspondents": "U 35 (Funkwachboot off Spain) to the Befehlshaber der Spanienstreitkräfte (Admiral Scheer); extract certified at Palermo, 5 April 1938",
+  "place": "Western Mediterranean (Ceuta)",
+  "language": "German (presumed)",
+  "region": "Spain",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 3414, frames 44-45 (Anlage zu B.d.Sp. G 230 vom 7.4.1938, 'Ceuta' Funktagebuch extract); key list roll 3480, frames 523-528",
+  "folio_note": "Typed extract of Admiral Scheer's W/T log for 6 March 1938: FT 1132 SV (41 groups) and FT 1140 SV (28 groups) from U 35, with the station chatter; ff. 46-48 carry FT 1843 and 1910 of the same evening (not transcribed). The surrounding letters (ff. 39-43) concern the four-hour delay in passing on the Baleares news. Texts in messages.json (nara242c-014, 015). The Dora key list on roll 3480 (ff. 523-528) was tested and does not read them (key_check).",
+  "importance": 4,
+  "solvability": 2,
+  "difficulty": 3,
+  "status": "Not deciphered in the file. The 'Dora' key list in the collection does not read them (tested 22 Dec 2026, see key_check): they are, by their form and the file's own signal plan, Funkschlüssel M traffic, whose March 1938 key and bigram tables are not held.",
+  "why": "The German report of the sinking of the Baleares in the Spanish Civil War, in a machine cipher whose monthly key list survives on a neighbouring roll.",
+  "score_note": "One record for one key day; 2 messages, 69 groups, typed; more messages of the same day on ff. 46-48.",
+  "verify": "Find the Funkschlüssel M key list for March 1938 and the 1938 Kenngruppenbuch bigram tables (TNA HW, NARA RG 457, captured-document collections); transcribe FT 1843 and 1910 of the same day (ff. 46-48).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 3414, NAID 338986211; key list roll 3480, NAID 339044134.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 3414, frame 44",
+    "href": "https://catalog.archives.gov/id/338986211?objectPage=44"
+   },
+   {
+    "label": "key list, roll 3480 frame 526",
+    "href": "https://catalog.archives.gov/id/339044134?objectPage=526"
+   }
+  ],
+  "record": "u35_baleares_19380306",
+  "messages": [
+   "nara242c-014",
+   "nara242c-015"
+  ],
+  "message_count": 2,
+  "system": "Funkschlüssel M (naval Enigma), key of 6 March 1938, by form; not Dora (tested)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/338986211?objectPage=44",
+    "extent": "roll 3414 ff. 44-45 viewed whole by the second reader (all groups checked); ff. 38-50 read in OCR; ff. 46-47 fetched, not transcribed; roll 3480 f. 526 viewed (rotated) and ff. 480-495 read in OCR, ff. 490 and 492 viewed",
+    "cipher": "FT 1132: aiid rjdg zwvc rebt vfsm ... zvcn fouf qjxs aiid rjdg (41); FT 1140: rnzy exmh uaci idxc gsyj ... unpy lwkz gyzv rnzy exmh (28)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair of the messages, 22 Dec 2026: nothing. This compares the text of the dump files, not DECODE's images.",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search (which covers the cached Tomokiyo and Lasry material in research/) found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "None known. OKM's letter of 15 March 1938 (f. 39) says FT 1132 and 1140 carried the news of the sinking of the Nationalist cruiser Baleares on 6 March 1938 about 0400; the texts themselves are not given.",
+    "literature": "One web search (second reader: Kriegsmarine Enigma 1938, U 35, Baleares, Dora): Weierud et al. 2010 on Enigma in Spain (wiring D), nothing on these messages. No published decrypt found."
+   },
+   "key_check": "Key list held in the collection but not this message's key. Roll 3480 ff. 523-528 (read from the image of f. 526 twice by the second reader; the image is rotated 90 degrees): 'Schluesseleinstellung fuer Schluesselmaschine \"Dora\" Monat Maerz 1938', 6.3.: Walzenlage II I III, Ringstellung TAYB, Ausseneinstellung Admiralsverkehr FJNX (0000-1159) / FTUQ (1200-2359), span.ital. Verkehr BGKH / SLJB. The same file explains the machine: Anlage 1 to 'Partner' of 11.7.37 (roll 3480 f. 483) lists 'Sonderschlüsselverfahren mit Chiffriermaschine \"Dora\"' for the German-Italian-Spanish link on the Admiralswelle, and 'Schlüsselverfahren \"M\"' for Funkwachboot Cadiz on the Verbandswelle; the instructions (ff. 489-495) say Dora messages are written in English in five-letter groups and enciphered directly at the day's outer setting (no message key), and that the fourth, leftmost wheel stays in place with its own ring: an Enigma K-type machine with a settable reflector. Weierud et al., Cryptologia 34:4 (2010), Appendix A, gives wiring D ('Dora') of the Italian naval and Spanish Naval Attaché machines (rotors I-III, commercial UKW and QWERTZ entry). Trial (second reader, scratchpad n242c_v/enigma.py, brute.py, ctrl.py): simulator proved on the 1930 Enigma I instruction example (FEINDLIQEINFANTERIEKOLONNE...), and a control text enciphered at the 6.3. Dora setting was recovered at once by the search. FT 1132 and FT 1140, with and without the opening pair, at all four outer settings of 6.3. with wirings D, commercial K, Swiss K, Railway and Enigma I (no plugboard): no sense. A full search of all 26^4 start positions with the 6.3. Walzenlage and rings, scored in German and English: best -5.66 per quadgram against -2.5 to -4.0 for the controls (noise level). Conclusion: FT 1132/1140 are not Dora traffic. Their form (four-letter groups, two indicator groups repeated at the end) and the error list of 15 March 1938 (f. 41: U 35's FTs keyed 'mit äußerer Einstellung vom 28.2., mit Grundstellung vom 1.3.') are Funkschlüssel M with the bigram-table indicator procedure; the March 1938 M key and tables are not held.",
+   "key_held": "roll 3480 ff. 523-528, Dora key lists March-April 1938 (Befehlshaber der Spanienstreitkräfte, PG/80779 area)",
+   "duplicates": "known.py 'Baleares', 'U 35', 'March 1938' and 'T1022 roll 3414', 'Dora', '1938' (second reader): nothing but this lane; group-pair search: nothing.",
+   "searches": [
+    {
+     "query": "known.py \"Baleares\" \"U 35\" \"March 1938\"; known.py \"T1022 roll 3414\" \"Dora\" \"1938\"",
+     "result": "no hits outside this lane"
+    },
+    {
+     "query": "Kriegsmarine Enigma 1938 Spanish Civil War U 35 Baleares Dora (web, second reader)",
+     "result": "Weierud et al. 2010 (wiring D); nothing on these messages"
+    },
+    {
+     "query": "Dora day-key trial (enigma.py/brute.py)",
+     "result": "no reading; controls recovered"
+    },
+    {
+     "query": "python pairs.py (second reader, 22 Dec 2026): every adjacent pair of groups of all lane messages searched in catalogue.json, leads.json, research/catalogue_harvest/decode/* (views*.jsonl included) and every other research/**/*.json",
+     "result": "no hit outside this lane except nairl errjw = cat. 707 (Havelland, withdrawn here)"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "B",
+  "title": "ZSCR to GZH, twelve four-letter groups taken in on the 'Dan' frequency and sent on to Berlin by the German naval attaché in Tokyo, 10 May 1942",
+  "year": 1942,
+  "date": "10 May 1942",
+  "correspondents": "ZSCR to GZH (stations not identified); text forwarded by Admiral Wenneker, Tokyo, to the Kriegsmarine, Berlin, telegram 903 gK, 11 May 1942",
+  "place": "Tokyo (place of interception not stated)",
+  "language": "unknown (operator signals in English)",
+  "region": "Germany",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 3659, frame 21 (war diary of the German naval attaché in Tokyo, p. 198, 11 May 1942); second filming f. 331",
+  "folio_note": "Under 11.5.42, telegram 903 gK answering 'SKL Chef MND 2201 gK', point 2: 'Folgender Funkspruch auf Danfrequenz am 10.5. um 16.55 MGZ in Schwebungsluecke aufgenommen: GZH de ZSCR hr msg ck 12', the 12 groups, '1030 gmt/10.' Point 1 gives call signs for the Doggerbank. Text in messages.json (nara242c-016). 'DAN' is the attaché's word for Norddeich's sending periods: in January and February 1941 he forwarded messages taken in 'während der DAN-Perioden' that came, or seemed to come, from raiders (roll 3844 ff. 203, 207, 246, OCR). This one may therefore be a German ship under a disguised heading; that is an inference, not in the file.",
+  "importance": 2,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "No reading in the diary; whose message it is is not stated.",
+  "why": "An intercept the attaché thought worth cabling to Berlin word for word, beside the call signs of the minelayer Doggerbank.",
+  "score_note": "One message of 48 letters: too short to break without the code.",
+  "verify": "Identify the two call signs and the 'Dan' frequency; look for Berlin's answer in the Seekriegsleitung diary for May 1942, and at this date in Chapman's edition of the diary (The Price of Admiralty).",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 3659, NAID 339179018.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 3659, frame 21",
+    "href": "https://catalog.archives.gov/id/339179018?objectPage=21"
+   }
+  ],
+  "record": "zscr_gzh_19420510",
+  "messages": [
+   "nara242c-016"
+  ],
+  "message_count": 1,
+  "system": "Four-letter code or cipher, not identified",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/339179018?objectPage=21",
+    "extent": "ff. 19-23 and 330-332 read in OCR; the message viewed as an image on ff. 21 and 331; rolls 3658 to 3703 searched in OCR for Doggerbank, Danfreq, Schwebungsl: no later mention of the message",
+    "cipher": "JLBG WFKN UXKY TNHP ZLUI ... YGJI VZHY JYPZ KDMS (12 four-letter groups)"
+   },
+   "prior_art": {
+    "decode": "grep of research/catalogue_harvest/decode/*.jsonl (metadata) for 'jlbg' and 'wfkn uxky': no hit. DECODE itself not searched.",
+    "tomokiyo": "Not checked: Tomokiyo's site (cryptiana) was not searched for this message.",
+    "lasry": "Not checked: no list of Lasry's was searched for this message.",
+    "edition": "Not checked: J. W. M. Chapman's English edition of this diary, The Price of Admiralty, whose vol. 5 covers February-May 1942 according to a bibliography quoted in a web search result. It may print this telegram, or a note on it.",
+    "literature": "Two web searches (below): nothing on this message."
+   },
+   "key_check": "No key held; system not identified. Colombo to Thelma, 1941 (this lane) is also in four-letter groups; no link shown.",
+   "duplicates": "known.py: no hits for the terms below; grep of catalogue.json, leads.json and research/hunt_2026-12-2*/ JSON for JLBG/jlbg: no hit.",
+   "searches": [
+    {
+     "query": "known.py, one call each: Doggerbank; Wenneker; T1022 roll 3659; ZSCR; Kirschbluete",
+     "result": "no hits"
+    },
+    {
+     "query": "web: \"JLBG WFKN\" OR \"UXKY TNHP\" OR \"ZLUI ZVBV\" message 1942 Doggerbank Wenneker diary GZH ZSCR",
+     "result": "nothing on the message"
+    },
+    {
+     "query": "web: Wenneker \"Price of Admiralty\" war diary German naval attaché Tokyo May 1942 \"Doggerbank\" ... ZSCR Singapore GZH",
+     "result": "bibliography of the edition only"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "title": "Two Kriegsmarine four-letter messages picked up in Tokyo on the Norddeich frequency and cabled to Berlin, 9 and 17 May 1941",
+  "year": 1941,
+  "date": "9 and 17 May 1941",
+  "correspondents": "Sender and addressee not named (Norddeich 24-metre frequency); forwarded by the German naval attaché in Tokyo to the Kriegsmarine, Berlin (Mar.Att. 369 and 399 gKdos)",
+  "place": "Tokyo (reception)",
+  "language": "German (presumed)",
+  "region": "Germany",
+  "period": "1901-1950",
+  "shelfmark": "NARA, RG 242, T1022, roll 3844, frames 342 and 345 (PG 32150, telegrams to and from the naval attaché Tokyo and the Etappe Japan-China, 1941)",
+  "folio_note": "f. 342: '9. Mai 1635 bis 1641 MGZ 24 m viertstell. F.T. verstümmelt gehört', 99 groups with gaps. f. 345: 17 May, 23 groups, with the note of the signals office in Berlin: 'Es handelt sich um einen Funkspruch der auch hier gehört wurde, jedoch nicht gelöst werden konnte.' ff. 348 and 350 (Berlin, 21 May): the Tokyo reception of 365, 369 and 377 was 'zu Entstümmelung hiesiger Aufnahme benutzt'; of 399 'Aufnahme gut, hier schlechter gehört'. Texts in messages.json (nara242c-017, 018). f. 342 also has 'Vermerk MNO. Gleicher Funkspr. wurde zur selben Zeit auch von Norddeich aufgenommen und übermittelt.' f. 350 is the second copy of the 21 May answer (f. 348), with points on 351, 410.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "No clear text of either on the film. Berlin could not read the second when it wrote its note; the first was probably read there with Tokyo's help, though the file does not say so outright.",
+  "why": "Kriegsmarine traffic of May 1941 as received on the far side of the world, one message marked unsolved by the navy's own signals office.",
+  "score_note": "122 groups in two messages of different days, the longer one with gaps.",
+  "verify": "Look for the Norddeich reception of both messages, which would fill the gaps, and for the signal log of the ships then at sea in the Indian Ocean and Pacific.",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 3844, NAID 339301807.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 3844, frame 342",
+    "href": "https://catalog.archives.gov/id/339301807?objectPage=342"
+   },
+   {
+    "label": "National Archives Catalog, T1022 roll 3844, frame 345",
+    "href": "https://catalog.archives.gov/id/339301807?objectPage=345"
+   }
+  ],
+  "record": "norddeich_tokio_194105",
+  "messages": [
+   "nara242c-017",
+   "nara242c-018"
+  ],
+  "message_count": 2,
+  "system": "Kriegsmarine four-letter cipher, Enigma by its form (first two groups repeated at the end); key not stated",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/339301807?objectPage=342",
+    "extent": "ff. 342 and 345 viewed whole by the second reader: all 99 and 23 groups agree; ff. 348-350 read in OCR by both readers; ff. 340-352, 397, 411, 430, 438 read in OCR by the lane",
+    "cipher": "ILNR CBYX FFCL HWBZ ... UHBK ILNR CBYX (99 groups); RLGK ODKZ JMQH DXTO ... GUDV RLGK ODKZ (23 groups)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "Not checked: Chapman's edition of the Tokyo war diary (The Price of Admiralty), which may print or annotate telegrams 369 and 399.",
+    "literature": "Two web searches (below): nothing on these messages and no published key settings for May 1941 seen in the results. British decrypts not checked."
+   },
+   "key_check": "No key held. Whether the key is Heimische or Ausserheimische Gewässer is not stated in the file.",
+   "duplicates": "Second reader: pairs.py over every adjacent group pair (catalogue, leads, DECODE dumps, all research JSON): no hit outside this lane. known.py 'T1022 roll 3844', 'Norddeich', 'Marineattaché Tokio': only the Madrid-Norddeich 1914-15 entries, unrelated",
+   "searches": [
+    {
+     "query": "web: \"ILNR CBYX\" OR \"RLGK XBFO\" OR \"ILNRCBYX\" Enigma message May 1941 Kriegsmarine Norddeich",
+     "result": "nothing on the messages"
+    },
+    {
+     "query": "web: published Kriegsmarine Enigma daily key settings May 1941 \"Ausserheimische Gewässer\" OR \"Heimische Gewässer\" key list U-110 raiders ...",
+     "result": "no settings for May 1941 among the results"
+    },
+    {
+     "query": "known.py (second reader): known.py 'T1022 roll 3844', 'Norddeich', 'Marineattaché Tokio'",
+     "result": "known.py 'T1022 roll 3844', 'Norddeich', 'Marineattaché Tokio': only the Madrid-Norddeich 1914-15 entries, unrelated"
+    },
+    {
+     "query": "pairs.py (second reader, 22 Dec 2026, rerun after the new records): every adjacent group pair of all lane messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "see vetting.duplicates"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "place": "Tokyo (reception)",
+  "period": "1901-1950",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 4083, NAID 339470469.",
+  "title": "US Navy five-letter messages of Cavite and other Pacific stations taken down by the German B-Stelle in Tokyo and cabled to Berlin, November 1941-January 1942",
+  "year": 1941,
+  "date": "22 November 1941 - 23 January 1942",
+  "correspondents": "US Navy radio stations (NPO Cavite and others, collective call NERK); taken down by the B-Stelle of the German naval attaché in Tokyo and cabled to Ausland IV, Berlin",
+  "language": "English (presumed)",
+  "region": "Americas",
+  "shelfmark": "NARA, RG 242, T1022, roll 4083 (Marineattaché Tokio telegrams, Dec 1941-Feb 1942; second filming on roll 4094), ff. 98-99, 162-163, 174, 204, 207, 212-213, 223, 225",
+  "folio_note": "The attaché's B-Stelle sent US Navy messages to Berlin in the attaché's own DJ cipher, with the station headings (NERK NQO NPO Nr. ... Baker ...) and the group count. In most the first group is repeated near or at the end (HUQID, HAQEK, JITAJ, BIMEK), often with the second: an indicator system. Six messages are in messages.json (nara242c-019 to 024). The first group of 021 and 022 is the same (HAQEK) while the second differs, so the first is a system indicator and the second a message indicator, both repeated at the end. ff. 98, 204, 207, 223 and 225 carry more (Nr. 700, 629, 659 and two copies of a 53-group message), fetched but not viewed by the second reader and not entered.",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "No decipherment on the film: the sheets are forwarded for Berlin's work, with no answer filed with them. Whether Berlin or anyone since read any of them was not found.",
+  "why": "American naval traffic of the weeks around Pearl Harbor as the German service in Tokyo took it down, sent home for cryptanalysis.",
+  "score_note": "One entry for one system, shown by the form (five-letter groups, system and message indicator at both ends); six messages entered, 18 to 85 groups; more on the same film.",
+  "verify": "Identify the system from the heading and the repeated indicator groups (ECM Mark II is a guess, not checked), and look in the TICOM and OKM/4 SKL III files for any German work on these messages.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 4083, frame 99",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=99"
+   },
+   {
+    "label": "frame 163",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=163"
+   },
+   {
+    "label": "frame 213",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=213"
+   }
+  ],
+  "record": "usn_tokio_bstelle_194142",
+  "messages": [
+   "nara242c-019",
+   "nara242c-020",
+   "nara242c-021",
+   "nara242c-022",
+   "nara242c-023",
+   "nara242c-024"
+  ],
+  "message_count": 6,
+  "system": "US Navy five-letter cipher with repeated indicator groups at start and end; system not identified (ECM Mark II is a guess, not checked)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/339470469?objectPage=99",
+    "extent": "ff. 99, 163, 174, 212, 213 viewed whole by the second reader (all six messages checked; 022 and 024 corrected); ff. 96-99, 126, 152-174, 204-264 read in OCR by the lane",
+    "cipher": "HUQID CCSDT WFXEL HBZQC MATRK ... DEAZB CCSDT HUQID (18 groups); HAQEK NFTQB KFGJM JEQHA GLZSM ... HAQEK MGILC NQKLP BECBQ (63); JITAJ CJCKA CGSIH IKKJY LOUBH ... MIPLX CJCKA JITAJ (85)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "Not checked: no edition of the Tokyo attaché's telegrams of 1941-42 was searched (Chapman's edition of Wenneker's war diary may mention them).",
+    "literature": "Web searches as listed below: nothing on these messages. US and British histories of their own naval cipher security not checked."
+   },
+   "key_check": "No key held. No US Navy key list for these dates is known to me as published; not searched beyond the web searches below.",
+   "duplicates": "Second reader: pairs.py over every adjacent group pair (catalogue, leads, DECODE dumps, all research JSON): no hit outside this lane. known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Cavite', 'NERK', 'ECM': no hits outside this lane except targets/tokyo1932 (1932 US Navy traffic, unrelated) and substring noise",
+   "searches": [
+    {
+     "query": "web: German naval attaché Tokyo B-Stelle intercepted US Navy messages 1942 \"Cavite\" ciphertext unsolved ECM",
+     "result": "background only (SRH-024 on German-Japanese exchange of US Navy material; B-Dienst reading of some US codes before April 1942); nothing on these messages"
+    },
+    {
+     "query": "web: \"HAQEK\" OR \"HUQID\" OR \"BIMEK\" OR \"JITAJ\" US Navy 1942 intercepted message",
+     "result": "no page carries any of the groups"
+    },
+    {
+     "query": "known.py (second reader): known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Cavite', 'NERK', 'ECM'",
+     "result": "known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Cavite', 'NERK', 'ECM': no hits outside this lane except targets/tokyo1932 (1932 US Navy traffic, unrelated) and substring noise"
+    },
+    {
+     "query": "pairs.py (second reader, 22 Dec 2026, rerun after the new records): every adjacent group pair of all lane messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "see vetting.duplicates"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "place": "Tokyo (reception)",
+  "period": "1901-1950",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 4083, NAID 339470469.",
+  "title": "New Zealand Naval Board four-letter messages taken down by the German B-Stelle in Tokyo and cabled to Berlin, January 1942",
+  "year": 1942,
+  "date": "3-22 January 1942",
+  "correspondents": "New Zealand Naval Board (Awarua Radio, ZLB); taken down by the B-Stelle of the German naval attaché in Tokyo, cabled to Ausland IV, Berlin",
+  "language": "English (presumed)",
+  "region": "New Zealand",
+  "shelfmark": "NARA, RG 242, T1022, roll 4083 (Marineattaché Tokio telegrams, Dec 1941-Feb 1942; second filming on roll 4094), ff. 164, 173, 224, 228",
+  "folio_note": "Four messages entered (nara242c-025 to 028): two of 3 Jan on f. 164 (Awarua Radio, CDE 28 and CDE 31), one of 6 Jan on f. 173 (CDE 28), one of 22 Jan on f. 224 (CDE 20). f. 173 also has a 9-group message (CDE 9), left out. f. 228 (left) has an Admiralty message, 'GBMS DE ZLB CDE 33 - from Admiralty GACT', 32 four-letter groups after GACT (GMGA UGPW ... FXME TEOQ, 1841 gmt - 24), not entered; f. 228 right is an unrelated Skl telegram of 27 Jan 1942.",
+  "importance": 3,
+  "solvability": 1,
+  "difficulty": 5,
+  "status": "No decipherment on the film; forwarded to Berlin with no answer filed with them.",
+  "why": "British Commonwealth naval traffic of January 1942 as the German service in Tokyo took it down.",
+  "score_note": "Four messages, 20 to 31 groups.",
+  "verify": "Identify the table (Naval Cypher or Naval Code with subtractor, by the four-letter form; not checked) and look for German work on the Pacific traffic in the OKM/4 SKL III files.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 4083, frame 164",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=164"
+   },
+   {
+    "label": "frame 173",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=173"
+   }
+  ],
+  "record": "nzboard_tokio_194201",
+  "messages": [
+   "nara242c-025",
+   "nara242c-026",
+   "nara242c-027",
+   "nara242c-028"
+  ],
+  "message_count": 4,
+  "system": "British naval four-letter groups (by form; table not identified)",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/339470469?objectPage=164",
+    "extent": "ff. 164, 173, 224, 228 viewed whole by the second reader; all four messages agree",
+    "cipher": "WTFQ KYRZ HOWM SXJH REFT ... HANI MODX EORU (28 groups); TCVL KSYD DEOC GAIT LRZW ... YHDZ ALZR CUUV (31); AZAC CKYA JRCV PVVT ENSR ... EZXN AIOR SUJV (28)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "Not checked: no edition of the Tokyo attaché's telegrams of 1941-42 was searched (Chapman's edition of Wenneker's war diary may mention them).",
+    "literature": "Web searches as listed below: nothing on these messages. US and British histories of their own naval cipher security not checked."
+   },
+   "key_check": "No key held; not searched further.",
+   "duplicates": "Second reader: pairs.py over every adjacent group pair (catalogue, leads, DECODE dumps, all research JSON): no hit outside this lane. known.py 'Hansa 1', 'Awarua', 'New Zealand Naval Board': no hits",
+   "searches": [
+    {
+     "query": "web: German naval attaché Tokyo B-Stelle intercepted US Navy messages 1942 \"Cavite\" ciphertext unsolved ECM",
+     "result": "background only (SRH-024 on German-Japanese exchange of US Navy material; B-Dienst reading of some US codes before April 1942); nothing on these messages"
+    },
+    {
+     "query": "known.py (second reader): known.py 'Hansa 1', 'Awarua', 'New Zealand Naval Board'",
+     "result": "known.py 'Hansa 1', 'Awarua', 'New Zealand Naval Board': no hits"
+    },
+    {
+     "query": "pairs.py (second reader, 22 Dec 2026, rerun after the new records): every adjacent group pair of all lane messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "see vetting.duplicates"
+    }
+   ]
+  }
+ },
+ {
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "cls": "A",
+  "place": "Tokyo (reception)",
+  "period": "1901-1950",
+  "source": "US National Archives, RG 242, microfilm T1022, roll 4083, NAID 339470469.",
+  "title": "Messages from US Navy stations to WGBC taken down by the German B-Stelle in Tokyo, which could not read one with 'Hansa 1', January 1942",
+  "year": 1942,
+  "date": "11-31 January 1942",
+  "correspondents": "US Navy radio stations NPM (or NPG) and NPL to WGBC; taken down by the B-Stelle of the German naval attaché in Tokyo, cabled to Ausland IV, Berlin",
+  "language": "English (presumed)",
+  "region": "Americas",
+  "shelfmark": "NARA, RG 242, T1022, roll 4083 (Marineattaché Tokio telegrams, Dec 1941-Feb 1942; second filming on roll 4094), ff. 243, 244, 264",
+  "folio_note": "f. 264 (13 Jan 1942): 'Folgendes \"WGBC\" konnte mit \"Hansa 1\" nicht entschlüsselt werden. Interessiren weitere Funksprüche:', then 11 groups after KWGBC and '2035 / 11' (time and day); a pencilled note below asks what answer was given to the B-Stelle Tokyo. ff. 243-244: three more WGBC 2 messages sent on (29, 28 and 31 Jan). The same film says what WGBC and Hansa 1 are: f. 43 (17 Nov 1941) 'WGBC ... Zoneneinteilung: Alle Schiffe im Atlantik WGBC 1, im Pazifik WGBC 2'; f. 132 (Tokyo, 15 Dec 1941) the B-Stelle 'WGBC-Sprüche aufgenommen und entziffert, Inhalt Segelanweisungen' for US merchant ships between the Philippines, Hawaii and the West Coast, and Berlin answers that such messages are 'hier ebenfalls erfasst und ausgewertet'; roll 3964 f. 744 (9 Dec 1941) Bolinas Radio instructions to named US ships 'nach Hansaschlüssel 1 verschlüsselt', one 'nach Hansaschlüssel 1 nicht zu entschlüsseln'. So WGBC is the US broadcast to merchant ships and Hansa 1 the German name of the US merchant system they read; these four did not come out in it. Entered as nara242c-029 to 032.",
+  "importance": 3,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "The B-Stelle read other WGBC messages with 'Hansa 1' but states it could not read the f. 264 message; no decipherment of the other three on the film.",
+  "why": "A message the German service in Tokyo tried and failed to read with a recovered system, with three more of the same series.",
+  "score_note": "Four messages, 11 to 35 groups; PRIORITY CK 24 matches its 24 groups.",
+  "verify": "Identify the system used by WGBC 2 alongside Hansa 1 in January 1942 (US merchant codes, BAMS); OKM/4 SKL III and TICOM files on 'Hansa'.",
+  "links": [
+   {
+    "label": "National Archives Catalog, T1022 roll 4083, frame 264",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=264"
+   },
+   {
+    "label": "frame 243",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=243"
+   },
+   {
+    "label": "frame 244",
+    "href": "https://catalog.archives.gov/id/339470469?objectPage=244"
+   }
+  ],
+  "record": "wgbc_tokio_194201",
+  "messages": [
+   "nara242c-029",
+   "nara242c-030",
+   "nara242c-031",
+   "nara242c-032"
+  ],
+  "message_count": 4,
+  "system": "Five-letter groups to the US merchant broadcast WGBC 2 (Pacific); not readable with the B-Dienst's 'Hansa 1' (US merchant system as read by the Germans). High letter repetition (IC 1.2-1.5; TYQQA YXQAY twice in 030; a 10-letter repeat at distance 18 in 029) points to a code or a simple system, not a machine; no published book identified.",
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane nara_242c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://catalog.archives.gov/id/339470469?objectPage=264",
+    "extent": "ff. 243, 244, 264 viewed whole by the second reader (all groups agree); ff. 43 and 132 of roll 4083 and f. 744 of roll 3964 read in OCR by the second reader",
+    "cipher": "TKKDX AZAOJ JNFNH EVBIH VMAGT ... YUTCV ?CPFVB JLULP (35 groups); TKIKJ TYQQA YXQAY XWPCM VBUJJ ... FQHCQ PYVBV SGQBK (24); FZQMG EFWYK MTMUH YMNVH VVSVV ... JLULW PXNYQ YUPOM (11)"
+   },
+   "prior_art": {
+    "decode": "DECODE dump files (research/catalogue_harvest/decode/, views*.jsonl and batches) searched by script for every adjacent group pair, 22 Dec 2026: nothing (dump text only, not DECODE's images).",
+    "tomokiyo": "Not checked as such; the repository-wide group-pair search found nothing.",
+    "lasry": "Not checked beyond the repository-wide group-pair search: nothing.",
+    "edition": "Not checked: no edition of the Tokyo attaché's telegrams of 1941-42 was searched (Chapman's edition of Wenneker's war diary may mention them).",
+    "literature": "Web searches as listed below: nothing on these messages. US and British histories of their own naval cipher security not checked."
+   },
+   "key_check": "No key held. 'Hansa 1' is the B-Dienst's name for a US merchant system it read (ff. 132, 3964/744); the four messages here did not come out in it. No published code book known for either.",
+   "duplicates": "Second reader: pairs.py over every adjacent group pair (catalogue, leads, DECODE dumps, all research JSON): no hit outside this lane. known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Hansa 1': no hits",
+   "searches": [
+    {
+     "query": "web: German B-Dienst Tokyo \"WGBC\" OR \"Hansa 1\" code US merchant broadcast 1942 cipher",
+     "result": "no page names WGBC or Hansa 1; BAMS background only"
+    },
+    {
+     "query": "web: \"HAQEK\" OR \"HUQID\" OR \"BIMEK\" OR \"JITAJ\" US Navy 1942 intercepted message",
+     "result": "no page carries any of the groups"
+    },
+    {
+     "query": "known.py (second reader): known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Hansa 1'",
+     "result": "known.py 'T1022 roll 4083', 'B-Stelle', 'WGBC' and 'Hansa 1': no hits"
+    },
+    {
+     "query": "pairs.py (second reader, 22 Dec 2026, rerun after the new records): every adjacent group pair of all lane messages in catalogue.json, leads.json, research/catalogue_harvest/decode/* and every other research/**/*.json",
+     "result": "see vetting.duplicates"
+    },
+    {
+     "query": "B-Dienst \"Hansa\" code US merchant ships BAMS WGBC broadcast 1941 1942 (web, second reader)",
+     "result": "general B-Dienst/BAMS accounts; nothing names Hansa 1 or WGBC"
+    }
+   ]
+  }
+ }
+]

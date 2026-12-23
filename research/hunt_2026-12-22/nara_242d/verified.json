@@ -1,0 +1,37 @@
+[
+ {
+  "n": 1,
+  "title": "Two British naval messages in four-letter groups captured at St Nazaire, 28 March 1942, with the papers of a motor launch",
+  "verdict": "corrected",
+  "changes": "Group 39 of nara242d-002 read RNLU (was RVLU); FVOO/FVDD marked doubtful; system note on SYKO cards and the Small Ships Signal Code from the Chariot orders (roll 1782 f. 742); f. 583 distribution noted; searches rerun.",
+  "evidence": "roll 1782 ff. 579, 580 images; OCR of ff. 574-595, 742, 795; pairs_d.py; known.py; one web search"
+ },
+ {
+  "n": 2,
+  "title": "British Admiralty broadcast to all British merchant ships (GBMS) of 24 Feb 1940, 36 four-letter groups; B-Dienst: system known, not solved",
+  "verdict": "corrected",
+  "changes": "Split: the GBMS broadcast (nara242d-003) stays; the 1941 ship-to-Admiralty message (nara242d-004) is now its own record balingkar_admiralty_1941 (different direction, year and form; no common table shown). No printed or captured British table found that reads either.",
+  "evidence": "roll 1817 f. 65 image, ff. 64, 66 OCR; OCR grep of rolls 1782, 1817, 2391, 1298 for British code names; pairs_d.py; web"
+ },
+ {
+  "n": 3,
+  "title": "Ship-to-shore message addressed ADMIRALTY, sent to Land's End radio on 11 June 1941 by an unknown station ('certamente s/s Balingkar'), 11 four-letter groups, taken down by the Italian blockade runner Ida",
+  "verdict": "corrected",
+  "changes": "New record split from gbms_1940; f. 80 viewed (OCR only before).",
+  "evidence": "roll 2391 f. 80 image; f. 811 OCR"
+ },
+ {
+  "n": 4,
+  "title": "'Englischer F.T. Auszug': a British wireless message of 27 April 1918 in four-letter groups, taken down in the German Bight and reported by SMS Niobe",
+  "verdict": "ok",
+  "changes": "The 'ww1s.py' search was rerun as a grep of ww1.json (tool not in the repository); domain-limited web search rerun; groups checked on the image.",
+  "evidence": "roll 1298 f. 867 image; grep of ww1.json; web search limited to ww1ciphers.com; the site's deciphered lists were not consulted"
+ },
+ {
+  "n": 5,
+  "title": "Figure telegram of the Kaiserliche Admiralität (Stosch) to the commander of SMS Friedrich Carl at Malaga, January 1874, certified copy",
+  "verdict": "reject",
+  "changes": "Moved to held.json: deciphered on board by the captain except the first 20 figures (roll 1362 f. 118, 14 Jan 1874; second copy f. 120). The Nov 1873 telegram gives no group of the unread part.",
+  "evidence": "roll 1362 ff. 116-126 images; digits_d.py (no hit for the digit runs outside the lane)"
+ }
+]
