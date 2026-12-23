@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "target": "bavarialondon1863",
+ "title": "Bavarian telegraph code, London legation, 1863 (BayHStA Gesandtschaft London 349): partial key rebuilt from the glosses of the time on three telegrams",
+ "documents": [
+  {
+   "id": "l070",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft London 349, image 70",
+   "date": "19 Feb 1863",
+   "year": 1863,
+   "country": "Bavaria",
+   "route": "Schrenck, Munich -> Bavarian legation, London",
+   "places": {
+    "from": "Munich",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Glosses of the time above the groups. Two groups open.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 62,
+    "distinct": 56,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/l070.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 1800 pixels; not in this repository",
+    "image_quality": "fair",
+    "notes": "Second reader without the first reading; differences in transcription/aligned.tsv."
+   }
+  },
+  {
+   "id": "l146",
+   "read": "read in part",
+   "shelfmark": "BayHStA, Gesandtschaft London 349, image 146",
+   "date": "15 Mar 1863",
+   "year": 1863,
+   "country": "Bavaria",
+   "route": "Schrenck, Munich -> Bavarian legation, London",
+   "places": {
+    "from": "Munich",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Glosses of the time above the groups. Two groups open.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 68,
+    "distinct": 58,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/l146.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 1800 pixels; not in this repository",
+    "image_quality": "fair",
+    "notes": "Second reader without the first reading; differences in transcription/aligned.tsv."
+   }
+  },
+  {
+   "id": "l156",
+   "read": "read",
+   "shelfmark": "BayHStA, Gesandtschaft London 349, image 156",
+   "date": "27 Mar 1863",
+   "year": 1863,
+   "country": "Bavaria",
+   "route": "Schrenck, Munich -> Bavarian legation, London",
+   "places": {
+    "from": "Munich",
+    "to": "London"
+   },
+   "language": "French",
+   "pages": 1,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Glosses of the time above the groups.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 35,
+    "distinct": 34,
+    "unit": "code groups",
+    "measured": true,
+    "file": "transcription/l156.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "BayHStA images, 1800 pixels; not in this repository",
+    "image_quality": "fair",
+    "notes": "Second reader without the first reading; differences in transcription/aligned.tsv."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "code"
+  ],
+  "summary": "Four-figure groups (2031-4789 seen) for French words, parts of words, single letters and a few phrases; no alphabetical order found.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "4",
+   "separation": "spaces"
+  },
+  "distinct_symbols": 122,
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "entries": 119,
+   "kinds": [
+    "syllables",
+    "word parts",
+    "common words",
+    "titles",
+    "phrases"
+   ],
+   "unread_groups": 3
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "Not the table of the Vienna legation (bavariatelegraph1863, pull request #3053): 18 groups covered, none agrees.",
+  "notes": "entries counts 82 sure, 35 probable and 2 doubtful values. key_order: four rank tests on the 117 sure and probable values, |tau| at most 0.054, p 0.43 or more.",
+  "diacritics": {
+   "used": false
+  },
+  "nulls": {
+   "present": "unknown"
+  }
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "On the telegrams themselves: clear text of the time between the lines. No printed edition or key found; Jelavich, Balkan Studies 1961, not opened.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout chose the volume, supplied the images and asked for the key to be published. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/vienna-test/mesure.py"
+  ],
+  "models": [
+   "claude-opus-5-6",
+   "claude-sonnet-5-6"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "First reading of the three telegrams, groups and glosses, 165 groups.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Key of the Vienna legation (489 values), protocol hashed locally before the transcription: 0 of 18 covered groups agree, best of 2000 permuted keys 0.222. A constant shift gives 6 of 12 at best, permuted keys up to 10. Another table.",
+   "result": "ruled out"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "transcription",
+   "what": "Second reader without the first reading: 165 of 165 groups and 145 of 165 glosses the same.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "verification",
+   "technique": [
+    "contextual inference"
+   ],
+   "what": "The 20 differences looked at on enlarged images by an agent who knew both readings: 18 settled, 2 left doubtful (3807, 3855).",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "Key taken from the glosses: 122 groups, 82 sure, 35 probable, 2 doubtful, 3 without a value.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "statistics",
+   "technique": [
+    "key-structure hypothesis",
+    "statistical test"
+   ],
+   "what": "Four rank tests of alphabetical order on 117 values: none found.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "literature search",
+   "what": "This repository and the web: no key or edition found. DECODE and Cryptiana as searched the same day for the Vienna code (pull request #3053): nothing.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "partial",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key rebuilt from the interlinear glosses of the time on the same three telegrams; the texts come from those glosses, not from the key.",
+  "first_break": false,
+  "key_evidence": "The interlinear glosses of the time, read twice. No held-out test.",
+  "contribution": [
+   "transcription",
+   "key recovered"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-22",
+    "note": "volume found and brought in; transcription and key by Claude agents run by Brice Dudout"
+   },
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1863",
+    "note": "clear text written between the lines at the legation; the key was taken from it"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "2670 and 4760, l070",
+    "blocker": "no-key-material",
+    "detail": "names without a gloss; need another telegram in the same code"
+   },
+   {
+    "item": "3807 and 3855, l146",
+    "blocker": "illegible",
+    "detail": "glosses not readable with certainty at 1800 pixels; need a better image or the sheet"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "l070",
+    "label": "l070, 19 Feb 1863",
+    "transcription": "transcription/l070.txt",
+    "decryption": "decryption/l070.txt",
+    "contemporary": "transcription/l070_contemporary_clear.txt",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "Schrenck asks the legation to insist on the rights of the Bavarian dynasty in the person of a son of Prince Luitpold, if the king cannot be restored. Two names without a gloss. Clear text of the time.",
+    "reading": "reading/l070.md",
+    "translation": "reading/l070_en.md",
+    "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same glosses."
+   },
+   {
+    "doc": "l146",
+    "label": "l146, 15 Mar 1863",
+    "transcription": "transcription/l146.txt",
+    "decryption": "decryption/l146.txt",
+    "contemporary": "transcription/l146_contemporary_clear.txt",
+    "language": "fr",
+    "state": "read in part",
+    "summary": "The letter of the ninth is meant to ask for good offices for Bernau, not to complain; the rumours about Elliot are to be left out if they could do harm. Two glosses doubtful. Clear text of the time.",
+    "reading": "reading/l146.md",
+    "translation": "reading/l146_en.md",
+    "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same glosses."
+   },
+   {
+    "doc": "l156",
+    "label": "l156, 27 Mar 1863",
+    "transcription": "transcription/l156.txt",
+    "decryption": "decryption/l156.txt",
+    "contemporary": "transcription/l156_contemporary_clear.txt",
+    "language": "fr",
+    "state": "read",
+    "summary": "The king wants a detailed report of what Lord Russell said about the rumours concerning Elliot. Clear text of the time.",
+    "reading": "reading/l156.md",
+    "translation": "reading/l156_en.md",
+    "note": "The reading file gives the clear text of the time: already solved then, not read here. The decryption file is the unedited output of a key taken from the same glosses."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
