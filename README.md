@@ -18,7 +18,7 @@ reading was reached, which sources the model saw, and what remains uncertain.
 ## Results
 
 <!-- glance:start -->
-**1,308** entries report a full or partial reading. The site has **1,346** [write-ups](https://cyphersolver.com/writeups.html) and **7,841** [open targets](https://cyphersolver.com/catalogue.html).
+**1,308** entries report a full or partial reading. The site has **1,346** [write-ups](https://cyphersolver.com/writeups.html) and **7,977** [open targets](https://cyphersolver.com/catalogue.html).
 
 | Outcome | Entries | Complete |
 |---|---:|---:|

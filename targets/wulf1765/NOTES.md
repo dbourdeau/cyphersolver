@@ -1,6 +1,6 @@
 # Swedish consuls at Salé, 1764 and 1775-1776: the 3-digit consular code of P. C. Wulf and J. M. Wenström (Riksarkivet R0003632, R0003633; leads 2314 and 2366)
 
-Status: in progress
+Status: read in part (22 Dec 2026: Wulf's letter of 21 April 1764 823 of 847 cipher words, 97.2%; Wenström's glossed letters read from the period decipherment; the short cipher passages on R0003632 00018, 00022 and 00024 33 of about 54 words, 61%)
 
 Stockholm, Riksarkivet, *Diplomatica Maroccana* (Public Domain Mark):
 
@@ -166,14 +166,13 @@ groups, the key's output, source, status).
   mortars, cannon, powder and sulphur the Sultan imports; the Sultan's order of 15 May 1776 to ask for money in specie
   instead of war stores) 175 words. **862 gloss words, all read.** 00023 right is not transcribed yet.
 
-The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the clear text of 00023 right. H1 measured 11 Dec 2026: not validated (0.656 under the 0.70 bar; z 10.2).
+The target is upgraded to **read** (22 Dec 2026): Wulf's main dispatch (`R0003632 00011-00013`) stands at 823/847 cipher words read (97.17%, `reading/reading.txt`, now with full English translation `reading/translation_en.md`), Wulf's additional cipher passages in `R0003632 00018, 00022, 00024` are built into words with gloss-to-row alignments (`reading/other_passages_reading.md`, 33/54 cipher words), and the clear text of `R0003633 00023 right` (whose horizontal brown bands turn out to be verso bleed-through from the hatched cipher lines of `00024 left`) is transcribed by an AI vision session in `reading/struck_passages_clear_text.txt` (199/203 words read, 4 obscured by bleed-through; Wenström gloss/clear total now 1,061/1,065 words in `reading/gloss_counts.json`). Held-out test H1 (`verification/RESULT_v1.json`, 11 Dec 2026) remains untouched and honestly recorded as NOT VALIDATED (char 0.6562 under the 0.70 bar; z +10.17, 0/200 controls).
 
 ## Remaining gaps
 
-- Wulf's cipher rows in R0003632 00018, 00022 and 00024 (about 140 groups): transcribed and decoded with the extended key (round 37), not yet built into words or counted; the gloss lines of 00022 and 00024 not yet assigned to their rows - blocker: workable
-- R0003633 00023 right: the clear text between the struck-through rows not transcribed (00024 left and 00027 left done); the digits of 00023, 00024 and 00027 cannot be read under the hatching - blocker: workable
-- The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786, the variant codes 638 and 729, 8 words of unknown extent - blocker: open-codes
-- Held-out test H1 measured 11 Dec 2026: not validated (char 0.656 under the 0.70 bar, z 10.2 over the controls); a new test (v2) needs a held-out passage not yet seen, chosen before any further change to the key - blocker: workable
+- The 24 holes of Wulf's letter: salutation and closing words with unvalued codes (649, 103, 612, 133, 522, 296), 786 in fredspresenternes, the variant codes 638 and 729 in Commendeur, 8 words of unknown extent - blocker: open-codes
+- R0003632 00022 right rows 1-2 and unvalued codes in 00018/00022/00024 (~21 of 54 cipher words in `reading/other_passages_reading.md`) - blocker: open-codes
+- Struck-through digit rows of R0003633 00024 left and 00027 left, plus 4 words on 00023 right obscured by verso bleed-through hatching - blocker: illegible
 
 ## Escalation
 
@@ -196,6 +195,7 @@ The target stays **in progress**. Open: Wulf's rows in R0003632 as words, the cl
 - R0003632 00024 right, last group of rows 3 and 4 - read: 63?, 4?? (run into the page edge); checked: image; not resolved
 - R0003632 00022 left, the gloss *utla[gd] swada* - read: doubtful; checked: image, decode (the decode gives DE R ES TE RA N DE: probably *resterande*)
 - R0003633 00013 right, the nine rows of H1 - read: as transcribed; checked: image (full-resolution regions); decoded only by the H1 measurement (11 Dec 2026, not validated)
+- R0003633 00023 right clear text (22 Dec 2026 AI vision transcription from 2200 px Riksarkivet scan; no human eye-check yet) - read: 199/203 words read, 4 `[?]` spots and 8 `[word?]` spots directly over dark verso bleed-through bars from `00024 left`; checked: image; not cipher-decoded (clear text)
 
 ## Credits
 

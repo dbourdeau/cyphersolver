@@ -1,0 +1,850 @@
+[
+ {
+  "title": "Five-figure intercept headed 'Marzec 1921', 32 groups",
+  "year": 1921,
+  "date": "March 1921",
+  "correspondents": "unknown (no heading or stations on the sheet)",
+  "place": "unknown",
+  "language": "unknown (Russian is likely from the file, not shown on the sheet)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 2, PDF p. 128, five-figure sheet headed Marzec 1921",
+  "folio_note": "PDF p. 128, pencilled sheet number 266, headed in pencil 'Marzec 1921'. 32 five-figure groups in three columns and a final '53'. First five 12654 80236 11792 96243 27422; last five 39082 63871 20446 73497 53. No call signs, number or addressee, and no reading on the sheet.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 1,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the sheet; the neighbouring sheets (PDF pp. 126-127 and 129-130) belong to other messages.",
+  "why": "A complete-looking five-figure text of March 1921 that the Bureau's file keeps without a reading.",
+  "score_note": "One sheet, 32 five-figure groups plus the fragment 53.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 2 PDF p. 128",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=128"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=128",
+    "extent": "The whole sheet, 32 five-figure groups and the fragment 53; PDF pp. 126, 127, 129 and 130 looked at for a reading.",
+    "cipher": "12654 80236 11792 96243 27422 60801 29815 47261 57288 64804 32357 00793 51319 99802 56125 34647 70591 10958 94540 06672 59169 14023 32198 85952 37633 11038 90763 17550 39082 63871 20446 73497 53"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "Sheet of March 1921 without heading: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The two pencil digit-pair tables in 657/3 (PDF pp. 31 'Lag' and 32) and the partial Kaspij table (targets/kaspij1920) were tried on digit pairs at both offsets by the second reader: no connected Russian. The system is not identified.",
+   "duplicates": "No repeat of the opening or closing groups elsewhere in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Moscow (MSK) to TCHK, long five-figure dispatch on foreign policy, only the last sheet glossed",
+  "year": 1920,
+  "date": "undated; the forms were printed in February 1920 and the file runs to 1923",
+  "correspondents": "MSK (Moscow) to TCHK (also written 'lch' once; perhaps Tashkent, not proved)",
+  "place": "Moscow radio",
+  "language": "Russian",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 2, PDF pp. 130-135 and 118, MSK to TCHK five-figure dispatch",
+  "folio_note": "PDF pp. 130-135, ruled forms with old sheet numbers 3, 4, 5, 6, [7] and 8 (sheets 1 and 2 not found there), about 660 five-figure groups; p. 118 is a further sheet of 90 groups in the same hand and system. Closes 'brans sohel sohel - tchk de msk'. Opens 58401 71653 22396 45218 42542; the last groups are 73770 18390 73218 97860 (some digits doubtful). Only p. 135 has a pencil reading, over all but its first line.",
+  "cls": "C",
+  "importance": 3,
+  "solvability": 3,
+  "difficulty": 4,
+  "status": "Open as far as checked. The Bureau read p. 135 (about 83 of its 92 groups). PDF pp. 130-134 and 118, about 660 groups, carry no reading, and none was found elsewhere.",
+  "why": "A long political dispatch from Moscow. The Bureau's reading of the last sheet speaks of Russia's foreign policy and the Viceroy of India; the five sheets before it are unread.",
+  "score_note": "About 568 unread groups on pp. 130-134 and 90 on p. 118, with about 83 groups of known plaintext on p. 135.",
+  "verify": "Use p. 135 as a crib. The gloss gives one letter to two digits throughout, 25 letters to a line of ten groups, but the same pair stands for different letters, so look for a key that changes along the text. Look for old sheets 1 and 2.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 2 PDF p. 130",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=130"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 131",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=131"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 132",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=132"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 133",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=133"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 134",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=134"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 135",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=135"
+   },
+   {
+    "label": "WBH original scan, part 2 PDF p. 118",
+    "href": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=118"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200705120104id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_2.pdf#page=130",
+    "extent": "All six sheets and p. 118 read at 1,500 px; PDF pp. 116, 117, 119, 128, 129 and 136-138 looked at for a reading or copy.",
+    "cipher": "p. 130 opens 58401 71653 22396 45218 42542 55807 67952 92463 09861; p. 134 ends 21865 05597 59259 09431 89768 42300; p. 118 opens 42180 14079 27280 74217 58036 and ends 96917 58400 71858 17310 78603. Gloss on p. 135, in part: 'няя политика ... ведется нами ибо никто не удивится', 'внешняя политика России ведется ее центром', 'например вице король Индии пользуется величайшим престижем'"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "Web search of 22 Dec 2026 on the glossed words: no publication of this text, only British press of 1921 and Curzon-Chicherin notes."
+   },
+   "key_check": "No key for this system in the repository. On p. 135 one letter answers to two digits, but no fixed pair table fits: for example 89 stands for both л and к in the first glossed line. The pencil strokes there mark words, not cipher units. The Lag and Kaspij pair tables give no Russian on the opening.",
+   "duplicates": "No other copy found by groups. P. 118 is in the same hand, form and system and shares groups with pp. 130-131 (84240, 42660, 20937), but its place in the message is not proved.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "\"вице-король Индии\" радиограмма 1921 \"внешняя политика России ведется\" шифр",
+     "result": "no publication of this text; only British 1921 press and Curzon-Chicherin notes"
+    }
+   ]
+  }
+ },
+ {
+  "title": "RAK de 2(?)OEM, four-figure message no. 2859 with clear words, 26 March 1921",
+  "year": 1921,
+  "date": "26 March 1921",
+  "correspondents": "heading 'rak de 2. oem' (one character of the second call sign lost)",
+  "place": "unknown",
+  "language": "Russian",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.657, part 3, PDF pp. 9-10, message no. 2859",
+  "folio_note": "PDF p. 9 and the first two lines of p. 10. Polish relay 2692 of 26 March 1921, Sixth Army; the message closes 'nr 2859'. The start is damaged by interference. About 115 four-figure groups, a few garbled to three or five figures, with clear words (tokve, pooeti, otdeleminn, sotrudnikow, takve otdelenii). First five received 8645 5495 54939 3224 2254; last five 9132 4400 5411 0076 0454.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading over this message. The second message on p. 10, no. 10/0228/2072 in six-figure groups, was read by the Bureau in pencil and is separate.",
+  "why": "Four-figure traffic with words left in clear, unread although the Bureau read the message that follows it on the same tape.",
+  "score_note": "About 115 four-figure groups, with repeats such as 0054 0614 3956 6869 7207 0054.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 9",
+    "href": "https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=9"
+   },
+   {
+    "label": "WBH original scan, part 3 PDF p. 10",
+    "href": "https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=10"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703134804id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_657_3.pdf#page=9",
+    "extent": "PDF pp. 9-10 read at 1,500 px; pp. 7, 8, 11 and 12 looked at.",
+    "cipher": "8645 5495 54939 3224 2254 5714 3299 5007 6954 3676 6892 ... 1454 5964 9132 4400 5411 0076 0454 nr 2859"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "No. 2859 of March 1921: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The 'Lag' table of 657/3 PDF p. 31, which reads the Sevastopol four-figure messages with clear words in this file, was tried by the second reader on digit pairs at both offsets, and the table on p. 32 likewise: no Russian. No other four-figure table was tried.",
+   "duplicates": "No repeat of the opening or closing groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Three-figure message without start, received 28 June 1921 (L.dz. 887/w, Polish no. 5281)",
+  "year": 1921,
+  "date": "28 June 1921",
+  "correspondents": "unknown (heading '? ä ?')",
+  "place": "unknown",
+  "language": "unknown; Ottoman Turkish is possible",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 1, PDF pp. 7-8, L.dz. 887/w, Polish no. 5281",
+  "folio_note": "PDF pp. 7-8. Received 28 June 21:44 by heavy platoon no. IV, L.dz. 887/w; the Bureau's docket is no. 5281 of 29 June [1921]. 'Start missing'; interference to the end. About 170 places, of which some 133 are complete three-figure groups. First five 488 831 336 747 649; the last legible 558 356 681 683. No zero occurs in the groups.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the two sheets or on PDF pp. 5, 6, 9 and 10.",
+  "why": "A mid-1921 three-figure text with a narrow set of groups (681 stands 14 times or more), so it can be attacked statistically together with the message of 9 August 1921 on PDF p. 87.",
+  "score_note": "Some 133 complete groups of 77 kinds; 20 of these kinds recur in the message on PDF p. 87.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 1 PDF p. 7",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=7"
+   },
+   {
+    "label": "WBH original scan, part 1 PDF p. 8",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=8"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=7",
+    "extent": "Both sheets read at 1,500 px; PDF pp. 5, 6, 9, 10 and 11 looked at.",
+    "cipher": "488 831 336 747 649 4.3 754 798 841 51. ... 673 138 7.4 35. ... 558 356 ... 681 46. 4.. 683"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "L.dz. 887/w of June 1921: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The BURA table (targets/burja1921) gives no Russian at either offset. Only 2 of 133 groups occur in Ali Fuad key B. The groups also differ from the Turkish messages on PDF pp. 9 and 11 (catalogue 6912, 6913). Ali Fuad keys A and D are not in the repository and were not tried.",
+   "duplicates": "No repeat by groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Three-figure message without start, 9 August 1921 (L.dz. 1329/w, Polish no. 1424)",
+  "year": 1921,
+  "date": "9 August 1921",
+  "correspondents": "unknown (heading '? ä ?')",
+  "place": "unknown",
+  "language": "unknown; Ottoman Turkish is possible",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 1, PDF p. 87, L.dz. 1329/w, Polish no. 1424",
+  "folio_note": "PDF p. 87. Received 9 August 21:41 by heavy platoon no. IV, L.dz. 1329/w; the Bureau's pencil docket is no. 1424 of 10 August [1921]. The start is lost through interference, and '550 gr' stands twice near the end, so much more was probably sent. About 195 places, 182 complete three-figure groups. First five 347 134 139 139 138; last five 238 619 236 351 629. No zero occurs in the groups.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the sheet; its back (PDF p. 88) shows only writing through the paper.",
+  "why": "A long three-figure text with only 49 different groups, which suggests a homophonic letter cipher.",
+  "score_note": "182 complete groups of 49 kinds, the best material of the two related sheets (with PDF pp. 7-8).",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 1 PDF p. 87",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=87"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=87",
+    "extent": "The whole sheet read at 1,500 px; PDF pp. 85, 86, 88 and 89 looked at.",
+    "cipher": "347 134 139 139 138 236 156 237 245 269 269 453 125 269 624 ... 591 139 .45 134 269 453 238 619 236 351 629"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "L.dz. 1329/w of August 1921: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The BURA table gives no Russian at either offset. Only 1 of 182 groups occurs in Ali Fuad key B. Keys A and D are not in the repository and were not tried.",
+   "duplicates": "No repeat by groups in the repository. Twenty group kinds are shared with PDF pp. 7-8 (28 June 1921), a different message.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "5VR to RAK, three-figure message of 20 October 1921 in three receptions",
+  "year": 1921,
+  "date": "20 October 1921",
+  "correspondents": "heading 'rak ä 5vr' (to RAK from 5VR, by the usage of other sheets in the file)",
+  "place": "unknown",
+  "language": "unknown",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 1, PDF pp. 81-84, RAK and 5VR, 20 October 1921",
+  "folio_note": "Three receptions: PDF p. 81 with its end on p. 82 (Równe, L.153, forwarded 21 October), p. 83 (Lwów no. 1440, 20 October 08:35, begins later) and p. 84 (Równe, L.dz. 148, 20 October 08:32). Start missing; ends 'd 08'. 52 three-figure groups. First five 991 101 260 061 834; last five 347 260 288 570 199 (the last also given as 99 and '99.').",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on any of the three copies; only some repeated groups are underlined on p. 83.",
+  "why": "Same type as catalogue 6914 (6NG and 4MB, 10 October 1921, also marked d 08), with three copies to correct reception errors.",
+  "score_note": "52 groups; seven group kinds (142, 278, 288, 347, 414, 487, 570) also stand in the 33 groups of catalogue 6914.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 1 PDF p. 81",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=81"
+   },
+   {
+    "label": "WBH original scan, part 1 PDF p. 82",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=82"
+   },
+   {
+    "label": "WBH original scan, part 1 PDF p. 83",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=83"
+   },
+   {
+    "label": "WBH original scan, part 1 PDF p. 84",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=84"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=81",
+    "extent": "All four sheets read; PDF pp. 85-86 (catalogue 6914) compared.",
+    "cipher": "991 101 260 061 834 748 816 231 816 347 300 385 104 942 858 701 807 278 100 142 535 004 206 589 820 233 036 099 112 504 487 142 986 807 835 807 414 850 820 701 317 017 151 488 526 837 888 347 260 288 570 199"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "RAK and 5VR, October 1921: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The BURA table gives no Russian at either offset. No key for the 'd 08' messages is known in the repository.",
+   "duplicates": "Not a copy of catalogue 6914: the sequences differ, though seven group kinds are shared.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "4AS to RAK, four-figure message no. 9, 12 April 1921",
+  "year": 1921,
+  "date": "12 April 1921",
+  "correspondents": "4AS to RAK",
+  "place": "unknown",
+  "language": "unknown (Russian is likely)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 1, PDF p. 21, 4AS to RAK no. 9",
+  "folio_note": "PDF p. 21, radio platoon no. 7, L.dz. 3930. Polish head note 'ze st. 4ás na st. rak'; heading 'rak á 4ás = b77 nr 9 18gr 0412 2300'. Received 12 April at 20:53. 18 four-figure groups, then 'nr 669 b63'. The year follows the file.",
+  "cls": "C",
+  "importance": 1,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the sheet; PDF pp. 20 and 22 belong to another, three-figure message.",
+  "why": "A short but complete four-figure message with both stations named.",
+  "score_note": "18 four-figure groups; 3120 occurs twice. Too short to solve alone.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 1 PDF p. 21",
+    "href": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=21"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703143048id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_1.pdf#page=21",
+    "extent": "The whole sheet, 18 four-figure groups, read at 1,500 px.",
+    "cipher": "3273 0400 8405 3120 6593 1229 2592 5596 9622 3129 3276 8717 2335 0431 7711 3120 7628 0591"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "4AS and RAK, April 1921: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The Lag table and the second table of 657/3 (PDF pp. 31-32) and the partial Kaspij table were tried on digit pairs by the second reader: no Russian. No four-figure table for this net is known in the repository.",
+   "duplicates": "No repeat by groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Three-figure message nr 0326, RAK and 9UO, 18 November 1920",
+  "year": 1920,
+  "date": "18 November 1920",
+  "correspondents": "closing 'nr 0326 ... 9 uo a rak' (to 9UO from RAK, by the usage of other sheets in the file)",
+  "place": "unknown",
+  "language": "unknown (Russian is likely)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.658, part 3, PDF p. 117, nr 0326",
+  "folio_note": "PDF p. 117, sheet number 305. Taken by station no. 6 on 18 November at 04:40 and relayed by the Twelfth Army (dp 679, 18/11); stamped 19/XI. 'Start missing'. 91 groups, two of them defective, then 'nr 0326' and '90 4346 9764 7503 9520 98'. First five 326 943 105 105 614; last five 378 601 525 525 874. Faint pencil Cyrillic syllables stand under parts of the second and third lines, about twelve groups.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Unread as far as checked. The pencil under about 12 of 91 groups ('ба т ди па ри та с / ро па ... ю а ме ти му') is a trial by the Bureau that makes no connected sense; the rest of the sheet has none.",
+  "why": "Three-figure traffic of November 1920 on which the Bureau tried a known table and stopped.",
+  "score_note": "91 three-figure groups; 601 and 525 are frequent.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 117",
+    "href": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=117"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703141616id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_658_3.pdf#page=117",
+    "extent": "The whole sheet, with the pencilled strip enlarged; PDF pp. 115, 116, 118 and 119 looked at: they carry other messages (February 1921).",
+    "cipher": "326 943 105 105 614 521 420 671 903 210 425 ... 614 620 538 638 443 601 614 426 635 378 601 525 525 874"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "Nr 0326, RAK and 9UO, November 1920: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The pencil syllables agree with the BURA table (targets/burja1921) read on digit pairs from 116 364 145 303 143 on (ба т ди па ри та) and again at 236 725 236 850 (ю а ме ти му), so the Bureau tried that table. Applied to the whole message at both offsets it gives no sense.",
+   "duplicates": "No repeat of the opening or closing groups in the repository.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "ASA to AZA, four-figure message marked Kaspij, no. 148/150, 28 November 1920",
+  "year": 1920,
+  "date": "28 November 1920",
+  "correspondents": "ASA to AZA; the address begins 'enzeli'",
+  "place": "unknown (Kaspij file)",
+  "language": "Russian",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 3, PDF pp. 7-8, ASA to AZA no. 148",
+  "folio_note": "PDF pp. 7-8, sheet numbers 286-287, faint purple pencil. Received 28 November 1920 at 22:00 by station no. 14; relay no. 2962 of 29 November. The heading names Enzeli and the cipher word 'kaspij' (ringed in blue) and 148; the close has 'nr 150 28 noäbrä 1920 g'. 93 groups announced, about that number written. Clear words include zapätaä, 'w wozmovnostx nahoditca' and tök. First five 9426 1908 2177 0934 5350 (0934 doubtful); last five before the number 6136 2973 5390 7070 2882, then a repeat 92 0719 6831 ... 8982.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the two sheets. The Bureau's readings and translations on PDF pp. 88-128 were looked through on low-resolution contact sheets by the second reader; none was noticed for this message, but they were not compared line by line.",
+  "why": "A four-figure message under the word Kaspij, whose five-figure traffic the Bureau read; this one stands without a reading.",
+  "score_note": "Two sheets, about 93 four-figure groups.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 7",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=7"
+   },
+   {
+    "label": "WBH original scan, part 3 PDF p. 8",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=8"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=7",
+    "extent": "Both sheets read at 1,400 px; PDF pp. 5, 6, 9 and 10 looked at, and pp. 88-128 on contact sheets.",
+    "cipher": "9426 1908 2177 0934 5350 7004 2915 3583 0537 5384 9990 2543 ... 7231 6154 6777 4996 5054 6136 2973 5390 7070 2882 nr 150"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "ASA to AZA no. 148 and 150, November 1920: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The partial Kaspij table (targets/kaspij1920) on digit pairs at both offsets gives no sense; it lacks many pairs, so this does not exclude it. The Lag table and the second table of 657/3 give none either.",
+   "duplicates": "No repeat of the opening or closing groups. Single groups (9426, 2177, 5384) also occur in targets/kodst1920; taken as chance.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Sevastopol (REG) to Kharkiv (HRK), six-figure message no. 300 signed Moroz, February 1922",
+  "year": 1922,
+  "date": "15 February 1922, sent 17-18 February",
+  "correspondents": "Moroz, Sevastopol (REG), to the head of the intelligence directorate of the commander of the forces of Ukraine and the Crimea, Kharkiv (HRK)",
+  "place": "Sevastopol to Kharkiv",
+  "language": "Russian",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 3, PDF pp. 74-76, REG to HRK no. 300",
+  "folio_note": "Three receptions: PDF p. 74 (pencil), p. 75 (Bieniakonie, no. 674) and p. 76 (Lwów, no. 727, one group short). 'hrk iz reg nr 300, 35 gr, 15.25, operativno'; dated Sevastopol 15 February 1922; signed no. 43 Moroz. 20 cipher groups; 35 counts the address words too. First five 176306 311495 240944 112818 240300; last five 031014 40175 281318 461341 151438.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on any of the three copies. The related no. 283 on PDF p. 77 has a few pencil syllables only.",
+  "why": "An intelligence message from the Crimea to Kharkiv, signed Moroz, in three copies.",
+  "score_note": "Only 20 six-figure groups (120 digits), but in three copies, and of the same series as no. 283 (PDF p. 77).",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 74",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=74"
+   },
+   {
+    "label": "WBH original scan, part 3 PDF p. 75",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=75"
+   },
+   {
+    "label": "WBH original scan, part 3 PDF p. 76",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=76"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=74",
+    "extent": "All three copies read; PDF pp. 72, 73 and 77-81 looked at.",
+    "cipher": "176306 311495 240944 112818 240300 359206 034314 301523 160632 430130 303340 510616 330384 440913 411500 031014 40175 281318 461341 151438 (variants 381523, 30340, 781318, 361341, 461438)"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "Web search of 22 Dec 2026 on Moroz and the addressee: nothing on this message."
+   },
+   "key_check": "The KARMEN table was not applied: targets/karmen1922 excludes PDF pp. 74-79 as unlike traffic. The Lag and Kaspij pair tables give no Russian. No other six-figure table of 1922 was tried.",
+   "duplicates": "No repeat by groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "Мороз комиссар связи Новороссийск 1922 ... командующий войсками Украины и Крыма",
+     "result": "nothing on Moroz or this message"
+    }
+   ]
+  }
+ },
+ {
+  "title": "Guskov to Moroz at Novorossiysk, six-figure message no. 227, 18 January 1922",
+  "year": 1922,
+  "date": "18 January 1922",
+  "correspondents": "Guskov, commissar of the communications service (FIV), to the commissar of communications, Novorossiysk, for Moroz (FIK)",
+  "place": "to Novorossiysk; place of sending not given",
+  "language": "Russian",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 3, PDF p. 78, Guskov to Moroz no. 227",
+  "folio_note": "PDF p. 78. 'fik iz fiv 18/1 sroono noworossijsk komissaru swazi dla tow moroza'; closes with forwarding words for Novorossiysk and 'tapesse' (Tuapse?), 'komissar sluvby swazi guskov nr 227'. Lwów, 18 January 1922, 14:47. 38 groups, some with only five figures. First five 154309 129521 023828 04415 149575; last five 500636 220117 185343 443340 548995. Very faint pencil figures and single letters stand under about 15 groups.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Unread as far as checked. The faint pencil under about 15 groups gives four figures and one or two Cyrillic letters each, no words: a trial by the Bureau, not a reading.",
+  "why": "A message for the same Moroz who signs nos. 283 and 300, a month earlier; the Bureau worked on it without result on the sheet.",
+  "score_note": "38 groups with repeats: 310333 41809 and 320333 41809, 451451, 441441.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 78",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=78"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=78",
+    "extent": "The whole sheet, with the lines enlarged and their contrast raised; PDF pp. 77 and 79-81 looked at.",
+    "cipher": "154309 129521 023828 04415 149575 387963 466395 24041 371932 380604 147995 492813 451451 310333 41809 503433 320617 271884 01849 431963 320333 41809 301444 331232 064427 458463 441441 292436 372810 154117 451910 091884 171301 500636 220117 185343 443340 548995"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "Web search of 22 Dec 2026 on Moroz and Novorossiysk: nothing on this message."
+   },
+   "key_check": "The KARMEN table was not applied: targets/karmen1922 excludes PDF pp. 74-79 as unlike traffic. The Lag and Kaspij pair tables give no Russian on the opening. The Bureau's pencil turns six figures into four, so an added key is possible; not tested.",
+   "duplicates": "No repeat by groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "Мороз комиссар связи Новороссийск 1922 ... командующий войсками Украины и Крыма",
+     "result": "nothing on Moroz or this message"
+    }
+   ]
+  }
+ },
+ {
+  "title": "2CHD to 3CHC, six-figure message no. 82, 3 March 1922, start missing",
+  "year": 1922,
+  "date": "3 March 1922 (year from the file)",
+  "correspondents": "heading '3chc de 2chd' (2CHD to 3CHC)",
+  "place": "unknown",
+  "language": "unknown (Russian is likely)",
+  "region": "Central Europe",
+  "period": "1901-1950",
+  "shelfmark": "Central Military Archive (CAW), Division II NDWP, I.301.8.665, part 3, PDF p. 79, message no. 82",
+  "folio_note": "PDF p. 79. Taken at Lwów on 3 March at 20:41 (no. 899), forwarded 4 March. 'Start missing'. 54 six-figure groups, two with a lost figure, and a final 412; closes 'nr 82/h'. First five 308176 113769 430471 284721 438036; last five 199975 390263 916610 121375 412. No reading; 308 is underlined in two places.",
+  "cls": "C",
+  "importance": 2,
+  "solvability": 2,
+  "difficulty": 4,
+  "status": "Open as far as checked. No reading on the sheet; the messages on PDF pp. 77, 78, 80 and 81 are different ones.",
+  "why": "A six-figure text of 1922 whose digits look evenly spread, unlike its neighbours in the file.",
+  "score_note": "54 six-figure groups and one of three.",
+  "verify": "Search the Bureau's translation files in the parts of I.301.8 not yet seen by date, call signs and opening groups.",
+  "source": "Polish Military Historical Bureau, Central Military Archive",
+  "links": [
+   {
+    "label": "WBH original scan, part 3 PDF p. 79",
+    "href": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=79"
+   }
+  ],
+  "access": "image",
+  "seen": "image",
+  "needs_archive_scan": "no",
+  "scored": "vetted",
+  "counted": true,
+  "vetting": {
+   "date": "2026-12-22",
+   "by": "Claude Opus 5.6 swarm, lane wbh_c",
+   "verdict": "open",
+   "seen": {
+    "kind": "scan",
+    "where": "https://web.archive.org/web/20200703170113id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_665_3.pdf#page=79",
+    "extent": "The whole sheet read at 1,400 px; PDF pp. 77, 78, 80 and 81 looked at.",
+    "cipher": "308176 113769 430471 284721 438036 198850 440653 75590. 755724 767781 456138 389964 864561 ... 473840 534020 647184 199975 390263 916610 121375 412"
+   },
+   "prior_art": {
+    "decode": "The DECODE dumps in research/catalogue_harvest/decode hold no CAW-WBH (I.301.8) record at all (grep, 22 Dec 2026).",
+    "tomokiyo": "Cryptiana not checked.",
+    "lasry": "No match in the repository's notes. Lasry's own lists not checked.",
+    "edition": "No printed edition of this message found in the repository notes; editions not checked.",
+    "literature": "No. 82, 2CHD to 3CHC, March 1922: repository group search and known.py only. No web search made."
+   },
+   "key_check": "The KARMEN table was not applied: targets/karmen1922 excludes PDF pp. 74-79 as unlike traffic. The Lag and Kaspij pair tables give no Russian on the opening.",
+   "duplicates": "No repeat by groups in the repo.",
+   "searches": [
+    {
+     "query": "repository group search on opening and closing groups",
+     "result": "no other copy or reading in catalogue, leads, sweeps or targets"
+    },
+    {
+     "query": "known.py on the shelfmark and number",
+     "result": "no entry for this message"
+    },
+    {
+     "query": "web search on this message's serial and call signs",
+     "result": "not checked"
+    }
+   ]
+  }
+ }
+]

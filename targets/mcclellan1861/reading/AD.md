@@ -1,0 +1,5 @@
+# AD: E. J. Allen (Allan Pinkerton) to McClellan, sent by Chas Davenport, Cincinnati, 20 July 1861
+
+Stops and capitals are ours. Changed for the sense, with the word of the sheet: surveillance (Survidance), get (Gent), it (if), has (his), command (commadd), mountains (montain), J. (I). *Are* in "the state guard are played out" could be *an* by shape; it was settled after the sense was known.
+
+For reasons affecting the disposition of my force I would request some instructions. Do you deem it necessary for me to keep up surveillance of western Tennessee and the Mississippi, or would it be more advisable for me to prospect East Tennessee, north eastern Kentucky and South western Virginia and the gaps through the mountains? Tests applied to Kentucky say it is safe. Magoffin can't get up a fight; Buckner and the state guard are played out. Governor Harris of Tennessee has ousted Bishop Polk, commissioned by Davis to command Tennessee troops, and has reinstated Pillow. I shall want money soon. Shall I send draft? E. J. Allen.

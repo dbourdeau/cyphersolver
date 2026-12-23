@@ -1,0 +1,3 @@
+# Brasser to De Witt, 7/17 May 1672 (scan 110): reading of the cipher, in the spelling of the key. Conventions as reading_dewitt.md; `[..]` = a word the key gives but that we cannot read as Dutch; `[?word]` = a word with a doubtful letter. Every word with a bracket is a hole. The whole letter is in letter_may1672.md.
+
+'tgeene sijne mij als een secreet [?confieerde], soo haest er [?eenighe] [?apparentie] van sic[h] met [..] [..] te verbinden, sowde sijn een ex[t]raordinaris ambassade naer Spagnen send[e]n sonder [..] [?omme] die croon te helpen persuaderen [v]an met Vranckrijck in een absolu[t]e rupture te konnen
