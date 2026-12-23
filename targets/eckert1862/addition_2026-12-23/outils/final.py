@@ -7,6 +7,7 @@ CH={('21-43','abolishing'):'plain',('21-52','Anchor'):'hole',}
 # Words corrected on the ledger images after the two readings (key word, meaning); both readers had marked the first two as holes
 IMG={('21-74','gander'):('Gender','has (or have) not'),('20-13','Foster','38'):('Fowler','17th')}
 TXT={'21-94':(' 2 grieve[',' V grieve['),'21-72':('] visions jingle[','] views jingle[')}
+HEAD={'21-56':('Mar 30 1866','Nov 30 1866')}   # heading, see NOTES.md, Transcription doubts
 F={}
 with open(L+'final.tsv','w') as o:
     o.write('id\tpos\tword\tdecision\tmeaning\n')
@@ -21,6 +22,7 @@ sh=open(L+'share.tsv','w'); sh.write('id\tcode_words\tholes\tshare\n'); md=open(
 md.write("# Telegrams in Cipher Book No. 5, decoded\n\nOrdinary words are the ledger's. **Bold** = meaning of a code word in the book (mssEC 51); `+ed` = suffix written on the code word; [?word] = not resolved. Clerks' split words and puns are left as written (tooth = to the, Canby = can be, 'ment = -ment, Toby = to be). Words after the signature are padding.\n")
 for b in open(L+'ledger_text.txt').read().strip().split('\n\n'):
     h,t=b.split('\n'); i=h.split()[1]
+    if i in HEAD: assert HEAD[i][0] in h; h=h.replace(*HEAD[i])
     if i in TXT: assert TXT[i][0] in t; t=t.replace(*TXT[i])
     md.write(f"\n### {h[3:]}\n\n"); out=[]
     for w in t.split():

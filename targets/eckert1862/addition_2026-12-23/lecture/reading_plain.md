@@ -159,7 +159,7 @@ Geo Maynard Balto 7.30 A.M. for Tailor. Your telegram number 1 received [?Anchor
 
 War Dept 11.00 A.M. November 6th for Sheridan P H. there has been no final decision in regard to the Twiggs property by this Department. Can be Ed R S reports strong against any surrender and at present I am not disposed to take any action (signed) Edwin M Stanton Secretary of War Splendid day for elections
 
-### 21-56 p. 24, 30 Mar
+### 21-56 p. 24, 30 Nov
 
 Washington 4.00 P.M. 30th for Sheridan P H. your telegram of the 27th instant to Grant U S in relation to the contemplated action of General sedge wick in crossing the Rio Grande has been submitted to the President of the U S and your action in relation to General S. Edge wick is approved and General ditto ditto dittos proposed action disapproved. If he shall have crossed the Rio Grande you will relieve him and place him in arrest to await the further order of the President of the U S concerning him (signed) Secretary of War C A Tinker
 

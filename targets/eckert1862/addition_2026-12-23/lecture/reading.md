@@ -158,7 +158,7 @@ Geo Maynard Balto **7.30 A.M.** for Tailor. Your **telegram** number **1** **rec
 
 **War Dept** **11.00 A.M.** **November** **6th** for **Sheridan P H**. **there has (or have) been** no final decision **in regard to** the Twiggs property by this **Department**. **Canby Ed R S** **report+es** **strong(ly)** against any **surrender** and **at present** I am not disposed to take any **action** **signature** **Edwin M Stanton** **Secretary of War** Splendid day for elections
 
-### 21-56 p. 24 | Kiefer N Orleans  Wash'n DC Mar 30 1866
+### 21-56 p. 24 | Kiefer N Orleans  Wash'n DC Nov 30 1866
 
 **Washington** **4.00 P.M.** **30th** for **Sheridan P H**. **your telegram** **of the** **27th** instant to **Grant U S** in relation tooth contemplated **action** of **General** sedge wick in **cross+ing** the **Rio Grande** **has (or have) been** submitted tooth **President of the U S** and your **action** in relation two **General** S. Edge wick is approved and **General** ditto ditto dittos proposed **action** **dis** approved. If he shall have **cross+ed** the **Rio Grande** **you will** **relieve** him and place him in **arrest** to await the further **order** **of the** **President of the U S** concerning him **signature** **Secretary of War** C A Tinker
 

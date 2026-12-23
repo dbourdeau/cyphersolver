@@ -171,9 +171,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "unknown"
+     "printed edition"
     ],
-    "source": "The Papers of Ulysses S. Grant and congressional documents were not collated; some telegrams are likely in print in clear.",
+    "source": "Claude agents compared 72 telegrams with congressional documents of 1866-1868 and a few memoirs: 16 in print, 6 more outside the sample in whole or in part, 56 not found in the texts listed in SOURCES.tsv, which does not mean unpublished. The Papers of Ulysses S. Grant could not be checked. No telegram is called new. References in addition_2026-12-23/COLLATION.md.",
     "partial": true
    },
    "length": {
@@ -186,9 +186,9 @@
    "transcription": {
     "by": "published",
     "source": "Decoding the Civil War volunteers (Zooniverse, 2016-17), transc field of the Huntington Digital Library page records",
-    "corrections": 4,
+    "corrections": 5,
     "image_quality": "good",
-    "notes": "Five ledger pages checked on the images, four words corrected. Count includes headings, padding words and the [n] numbering of the book words."
+    "notes": "Six ledger pages checked on the images, four words and one date heading corrected. Count includes headings, padding words and the [n] numbering of the book words."
    }
   }
  ],
@@ -483,6 +483,12 @@
    "date": "2026-12-23",
    "kind": "reading",
    "what": "133 telegrams of 1865-67 decoded with Book No. 5: 2,736 code words, 2 holes. Baldwin (Dec 1865) and Dealy telegrams use another filling and are left out.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Comparison with print, sample fixed beforehand (hashed locally): Claude agents compared 72 telegrams with 19 texts, 16 in print, 56 not found in the texts listed in SOURCES.tsv, which does not mean unpublished. Added afterwards, outside the rule: 927 of 1,009 printed words of 21 telegrams agree with the reading. One date heading corrected (21-56, 30 Nov 1866).",
    "result": "partial"
   }
  ],

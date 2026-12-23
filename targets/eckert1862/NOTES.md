@@ -390,8 +390,13 @@ coded ledgers" and the escalation steps "print" and "key rebuild for
 
 Folder `addition_2026-12-23/`; its README has the test, the two readers and the limits. Book No. 5 (copy mssEC 51) is
 transcribed and opens 133 telegrams of mssEC 21 and mssEC 20. On held-out pages its day and month words agree with the
-clear heading date in 117 of 120 places (random reassignments: at most 17). 2,736 code words, 2 holes. The telegrams were
-not collated with print, so none is called new. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
+clear heading date in 117 of 120 places (random reassignments: at most 17). 2,736 code words, 2 holes.
+
+Claude agents compared 72 telegrams (the 47 that the sampling rule took as signed by or addressed to Grant, and 25 others drawn at
+random) with congressional documents of 1866-1868 and a few memoirs: 16 are in print there, all from the group of 47. Six more,
+outside the sample, are printed in whole or in part.
+The other 56 were not found in the texts listed in `SOURCES.tsv`, which does not mean unpublished. *The Papers of Ulysses S. Grant* could
+not be checked, so no telegram is called new. References: `addition_2026-12-23/COLLATION.md`. The telegrams to Baldwin (Dec 1865) and Dealy (Fort Monroe) need another key.
 
 ## Transcription doubts
 
@@ -400,5 +405,6 @@ not collated with print, so none is called new. The telegrams to Baldwin (Dec 18
 - rampart, ramparts (mssEC 24 p. [6] line 12 and p. [7] line 5) - read: rampants, rampant; checked: image (these two places), decode, print, and for p. [6] the copy of the same telegram in mssEC 15 p. [103], which reads "rampant" in ink; the pencil word has n before t at both places. Rampant and Rampart in `key_1862_with_mssEC24.tsv` (15 and 11 telegrams, = enemy) are one code word; the other places in mssEC 24 were not looked at. (6 Dec 2026)
 - gander (mssEC 21 p. [31], 17 May 1867) - read: Gender; checked: image, decode. (23 Dec 2026)
 - Foster (mssEC 20 p. [10], "act of Wagner Foster", 17 May 1866) - read: Fowler; checked: image, decode. (23 Dec 2026)
+- Mar 30 1866 (mssEC 21 p. [24], heading of 21-56) - read: Nov 30 1866; checked: image, print; the month is a hasty pencil word that can be read Nov, the entry stands between 20 Oct and 17 Dec 1866, and H. Ex. Doc. 39-8 p. 3 prints the telegram under 30 Nov 1866, 4 p.m. The image was read knowing the print. (23 Dec 2026)
 - 2 grieve (mssEC 21 p. [40], 13 Jul 1867) - read: V grieve; checked: image, decode. (23 Dec 2026)
 - visions (mssEC 21 p. [31], 15 May 1867) - read: views; checked: image, sense. (23 Dec 2026)

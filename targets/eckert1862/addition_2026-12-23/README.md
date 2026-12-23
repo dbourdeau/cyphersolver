@@ -54,10 +54,24 @@ The other ledger pages rest on the volunteers' transcription. `_check_reading.py
   <https://history.state.gov/historicaldocuments/frus1866p1/d457>), gives the facts of the telegrams of 8-10 May: the
   steamer *Virgin*, New Orleans, Pensacola, Friday, Cuba, a former blockade-runner.
 
+## Comparison with print
+
+Claude agents compared 72 telegrams (the 47 that the sampling rule took as signed by or addressed to Grant, and 25 others drawn at
+random) with congressional documents of 1866-1868 and a few memoirs: 16 are in print there, all from the group of 47. Six more,
+outside the sample, are printed in whole or in part.
+The other 56 were not found in the texts listed in `SOURCES.tsv`, which does not mean unpublished. *The Papers of Ulysses S. Grant* could
+not be checked: the free Mississippi State copy refused automated access, and the archive.org copies need an account.
+
+On the 21 telegrams printed whole, 927 of the 1,009 printed words (coded and clear alike) are in our plain text in the same order.
+This word count was not in the rule. `COLLATION.md` has the references, the definition and the 82 differences.
+
+The comparison corrected one date: 21-56 (mssEC 21 p. 24) is of 30 November 1866, not 30 March. `lecture/ledger_text.txt` keeps
+the volunteers' heading; `lecture/reading.md` and `reading_plain.md` have the correction.
+
 ## Not claimed
 
-- Grant's, Stanton's and Sheridan's telegrams of these years may be in print in clear (*The Papers of Ulysses S. Grant*,
-  congressional documents). Those were not collated, so no telegram is called new.
+- No telegram is called new. *The Papers of Ulysses S. Grant* could not be checked (see "Comparison with print"), and it probably has
+  more of Grant's telegrams.
 - The key is one copy, read once; three doubted entries (Mellow, Local, Ravish) were looked at again and stand. No second copy was compared.
 - Still open: the telegrams to G. W. Baldwin of Dec 1865 (one headed No. 4) and to W. J. Dealy, Fort Monroe, use
   the same printed words with other meanings. The rule put several of them in Book No. 5; they are left out of the reading
@@ -65,7 +79,7 @@ The other ledger pages rest on the volunteers' transcription. `_check_reading.py
 
 ## Files
 
-`cle/` key and page files; `entree/` volunteers' transcriptions of mssEC 21 and 20, and the Book No. 1 and 2 word lists
+`COLLATION.md` comparison with print; `SOURCES.tsv` texts searched, with hashes; `cle/` key and page files; `entree/` volunteers' transcriptions of mssEC 21 and 20, and the Book No. 1 and 2 word lists
 used for choosing the book; `outils/` scripts (standard library); `lecture/` readings. Run order: `test.py holdout`,
 `jetons.py`, `accord.py`, `final.py`, `plain.py`.
 
