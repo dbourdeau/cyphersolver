@@ -44,7 +44,9 @@ The key was built before the published tables of Cp.39 were consulted; their agr
 
 ## Prior art, 23 December 2026
 
-This repository, its pull requests and issues; Cryptiana `spanish3.htm`, `spanish4.htm`; two web searches. No publication of this letter found. Not consulted: Devos 1950, which describes Cp.39 and may print the table; the articles on Standen's embassy in *British Catholic History* (only the first page is open); DECODE's images.
+This repository, its pull requests and issues; Cryptiana `spanish3.htm`, `spanish4.htm`; two web searches. No publication of this letter found. Not consulted: Devos 1950, which describes Cp.39 and may print the table; the articles on Standen's embassy in *British Catholic History* (only the first page is open).
+
+DECODE's public list of records (10,106 entries, metadata only, copy of 23 December 2026), searched for Vivas, Genova/Génova/Genoa, Simancas/AGS, 1432, 1603 and Cp.39: no entry for this letter, its clear copy, Vivas or legajo 1432. Its Simancas entries are of the 16th century, the latest in Genoa being Miguel de Oviedo's of 1571 (record 2698). Images and undated Spanish keys there (for instance 7077 and 7450, dated only 1601-1800) were not compared.
 
 ## Files
 
