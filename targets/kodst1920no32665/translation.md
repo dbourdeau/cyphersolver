@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Maj. Myszkowski in Riga, 30 July 1920: Kod St I circular operational communique 32665 (Sz. No. 32548/II) on southern counteraction, northern fighting, prisoners and machine guns taken, with Riga cipher addendum (CAW-WBH I.301.8.640/5 pp. 81-82, catalogue 6498)
+
+In the south our detachments passed to counteraction [...] toward [...]. In the north [...] occupied [...] and is attack[ing] in the direction of [...]. In the centre at [...] we repulsed 3 [...] of Soviet infantry. [...] prisoners and [...] machine guns were taken. We [...] [cipher].

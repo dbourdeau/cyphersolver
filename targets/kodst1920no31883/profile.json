@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "target": "kodst1920no31883",
+  "title": "Polish General Staff (NDWP Division II) to Military Plenipotentiary in London, 29 July 1920: two-key Kod St I cipher telegram 31883 (Sz. No. 31799/II) reporting frontline positions along the Styr and Dniepr-Bug Canal, Allied missions in Warsaw, and the 30 July armistice delegation (CAW-WBH I.301.8.640/5 p. 72, catalogue 6586)",
+  "documents": [
+    {
+      "id": "cat6586",
+      "read": "read in part",
+      "shelfmark": "Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883)",
+      "date": "1920-07-29",
+      "year": 1920,
+      "country": "Poland",
+      "route": "Warsaw -> London",
+      "places": {
+        "from": "Warsaw",
+        "to": "London"
+      },
+      "language": "Polish",
+      "pages": 1,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ]
+      },
+      "length": {
+        "tokens": 161,
+        "distinct": 157,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703185506id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_640_5.pdf#page=72",
+        "image_quality": "good",
+        "notes": "Transcribed from high-resolution archival PDF renders of Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883), archived locally in crops/witness_p01.jpg. Lowercase typewriter o and l for digits 0 and 1 normalized to ASCII digits."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "code"
+    ],
+    "summary": "Polish General Staff Kod St I 4-digit syllabic/lexical code (targets/kodst1920) superenciphered by per-sheet 10-digit monoalphabetic substitution (Part 1 (1135): 0-9 -> 2019546378 (fit score 82.23, margin 99.86), Part 2 (3333): 0-9 -> 7906348512 (fit score 149.05, margin 150.76)) and transmitted directly in 161 four-digit rzymdwa groups (159 four-digit code units after indicator/switch groups).",
+    "symbol_kind": "digits",
+    "distinct_symbols": 10,
+    "digit_groups": {
+      "separation": "spaces"
+    },
+    "diacritics": {
+      "used": true
+    },
+    "homophones": {
+      "used": true
+    },
+    "nomenclator": {
+      "present": true
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "none",
+    "sibling_key": "Base repository codebook table in targets/kodst1920/key.tsv"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed 161 four-digit rzymdwa groups and clear preamble/footer from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883).",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered per-segment 10! digit-layer substitution (Part 1 (1135): 0-9 -> 2019546378 (fit score 82.23, margin 99.86), Part 2 (3333): 0-9 -> 7906348512 (fit score 149.05, margin 150.76)) ciphertext-only against Kod St I frame vocabulary.",
+      "result": "worked",
+      "technique": [
+        "exhaustive search",
+        "statistical test"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "sibling key",
+      "what": "Decoded 159 four-digit frame units with confirmed Grade A/B entries of targets/kodst1920/key.tsv, reproducing 58 exact words (61.05% including all open-code and Grade-C holes; 58/69 = 84.1% on valued words, 0.0% unmarked).",
+      "result": "worked",
+      "technique": [
+        "key-structure hypothesis"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against disjoint Polish lexicon lang/lexicons/pl.json.gz: random 10-digit key permutation (z = 10.71, 0/5000 exceedances) and digit-stream shuffle (z = 10.79, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "conditions": {
+    "prior_solution": {
+      "exists": "no",
+      "where": "No contemporary decipherment or outgoing draft found on or with the CAW-WBH cipher sheet; digit permutation recovered ciphertext-only and read via repository Kod St I table."
+    },
+    "inputs": [
+      "images",
+      "cleartext context",
+      "sibling key"
+    ],
+    "attack": "sibling key",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 161 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883), recovered 10! digit substitution (Part 1 (1135): 0-9 -> 2019546378 (fit score 82.23, margin 99.86), Part 2 (3333): 0-9 -> 7906348512 (fit score 149.05, margin 150.76)), aligned 159 four-digit Kod St I units, established Polish reading and English translation, and verified with two 5,000-trial controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "outcome": {
+    "class": "read in part",
+    "key": "partial",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "method": "read with known key",
+    "method_basis": "Recovered per-sheet 10-digit substitution (Part 1 (1135): 0-9 -> 2019546378 (fit score 82.23, margin 99.86), Part 2 (3333): 0-9 -> 7906348512 (fit score 149.05, margin 150.76)) over 161 four-digit groups (159 four-digit code units) and applied confirmed Grade A/B entries of targets/kodst1920/key.tsv, yielding 58 exact words out of 95 total words including all open-code and Grade-C holes (61.05%; 58/69 = 84.1% on valued words, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (58/69 valued words exact = 84.1%, 37 total holes including 26 open-code spans, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial disjoint Polish lexicon controls in control.py (z = 10.71 / 10.79, 0/5000 exceedances)."
+    },
+    "fraction_read": 0.610526,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured via docs/_replay.py over reading.md against confirmed Grade A/B units in key.tsv, honestly deducting both marked Grade-C/inflected words (11) and all unread/open-code [...] holes (26): 58 of 95 total cipher words exact (61.05%), 0 unmarked.",
+    "texts": [
+      {
+        "doc": "cat6586",
+        "label": "Polish General Staff (NDWP Division II) to Military Plenipotentiary in London, 29 July 1920: two-key Kod St I cipher telegram 31883 (Sz. No. 31799/II) reporting frontline positions along the Styr and Dniepr-Bug Canal, Allied missions in Warsaw, and the 30 July armistice delegation (CAW-WBH I.301.8.640/5 p. 72, catalogue 6586)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Polish",
+        "state": "read in part",
+        "read_share": 0.610526,
+        "cipher_words": 95,
+        "holes": 37,
+        "summary": "Two-part Kod St I dispatch 31883 (Sz. No. 31799/II, switching digit permutation at marker 3333 after Part 1 check word Concordia) to the Polish Military Plenipotentiary in London describing the frontline through Beresteczko along the Styr to Uhrynowicz and the Dniepr-Bug Canal, reporting the presence of Allied missions in Warsaw examining aid to Poland and the departure on 30 July of Supreme Command representatives to conclude an armistice, and instructing immediate transmission of all news and diplomatic notes concerning Polish-Soviet negotiations."
+      }
+    ],
+    "gaps": [
+      {
+        "item": "37 bracketed or open hole(s) (26 unvalued/Grade-C Kod St I code spans [...] and 11 inflectionally completed or Grade-C word forms)",
+        "blocker": "no-key-material",
+        "detail": "Original 1919-1920 Polish General Staff Kod St I codebook is not known to survive; unvalued 4-digit units and Grade-C/disputed entries from targets/kodst1920/key.tsv remain conservatively bracketed."
+      }
+    ],
+    "credits": [
+      {
+        "who": "vandergalien",
+        "role": "key or decipherment used",
+        "date": "2026-12-11",
+        "note": "Base Kod St I 4-digit frame vocabulary and codebook reconstruction in targets/kodst1920/key.tsv"
+      },
+      {
+        "who": "caw-wbh",
+        "role": "key or decipherment used",
+        "date": "1920",
+        "note": "Polish General Staff (Oddział II) Cipher Bureau archival scans and draft corpus (Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883))"
+      },
+      {
+        "who": "dokumenty-materialy-1964",
+        "role": "key or decipherment used",
+        "date": "1964",
+        "note": "Printed Polish text of telegram 6442 anchoring initial Kod St I table values"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #6586"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 161 four-digit groups from Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.640, part 5, PDF p. 72 (Sz. No. 31799/II, disp. 31883), recovered per-sheet 10! digit substitution (Part 1 (1135): 0-9 -> 2019546378 (fit score 82.23, margin 99.86), Part 2 (3333): 0-9 -> 7906348512 (fit score 149.05, margin 150.76)), decoded 159 Kod St I units (58/95 exact words = 61.05%), established Polish reading and English translation, and verified via replay.py and two 5,000-trial disjoint Polish lexicon controls (with AI assistance (Gemini))"
+      }
+    ]
+  }
+}

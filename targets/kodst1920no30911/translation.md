@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Bucharest, 22 July 1920: two-key Kod St I cipher telegram 30911 (Sz. No. 31161/II) on defending Galicia, Bolshevik bayonet strength, and Kotovsky's brigade from Odessa forming a division against Romania (CAW-WBH I.301.8.640/5 p. 40, catalogue 6475)
+
+In reply to [your] no. 15[46] of [...] July, reports regarding Galicia must be de[nied], emphasizing that it will be [...] defended. State the strength of Bolshevik troops at [...] to [...] thousand bayonets. [Check: nmus.] The Bolshevik [...] Kotovsky brigade [...] from Odessa [...] of Serbs, Romanians, and [...]s is to depart for [...] in order to [form] a division against the Romanians.
