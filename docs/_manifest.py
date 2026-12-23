@@ -1017,7 +1017,7 @@ PAGES = [
          quote='&ldquo;kunde hand &hellip; at bliwe rigens felther{re}&rdquo;',
          rights='Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ekstraktprotokol 1647&ndash;49 (Arkivalieronline unit 261585); transcription, table and reading by WAINUT'),
     dict(slug='hm1648', footer_date='December 2026', label='Henrietta Maria 1648', year='22 January 1648', y=1648.06, place='Saint-Germain &rarr; address in cipher (Argyll papers)', st='partial', stt='key recovered from ciphertext-only, partial',
-         title='Henrietta Maria to a Scottish correspondent, Saint-Germain, 22 January 1648',
+         title='Henrietta Maria to a &ldquo;cousin&rdquo;, Saint-Germain, 22 January 1648',
          blurb='Queen Henrietta Maria has heard that the Scottish Committee of Estates approved declarations made in London. She asks her correspondent for good offices for the King and promises her gratitude. The key, a table of syllables in alphabetical order, was rebuilt from the letter itself: 61 of 70 cipher words are read. The address stays closed, so the cipher does not say who received it.',
          quote='&ldquo;il me semble que je dois esp&eacute;rer de ce commencement des advantages bien plus consid&eacute;rables&rdquo;',
          rights='Text only: the Maitland Club facsimile (1839) is linked at the National Library of Scotland, not reproduced'),

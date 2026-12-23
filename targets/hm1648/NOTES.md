@@ -82,7 +82,7 @@ in the matter if she did not ask for help, and in the truth of her gratitude if 
   Question marks flag uncertain readings. Colons are separators.
   The signature is expanded in conventional spelling.
 * **Corrections of 23 December 2026 (write-up).** Seven readings were tentative. The facsimile was enlarged again.
-  - Line 11 ends in a clear *a*, followed by one dot like the clear *que* at the end of line 12, and runs on into the
+  - Line 11 ends in a clear *a*, set apart, followed by one dot like the clear *que* at the end of line 12 (the dot alone proves nothing: the cipher groups 47 on line 6 and 304 on line 14 end their lines with one too), and runs on into the
     clear *la vérité*: *et à la vérité*. It had been taken for the cipher letter a = o, which gave the stray *o*.
     The count of cipher groups falls from 223 to 222.
   - 47 without a stroke (line 11) and with one (line 16) is s, as 47 with two strokes is in four places. Line 11 is
@@ -90,7 +90,7 @@ in the matter if she did not ask for help, and in the truth of her gratitude if 
   - Line 13 has g = e, not 9. The broken loop of the g lies to the left of its tail, as in the g of line 2.
   - g on line 2 and h on line 10 are the ordinary signs (e, n).
   - 26 (line 14) is better read l than el: *que* is in clear, so *que-l-les* gives *quelles*. It also falls between
-    17 = i and 35 = n in the ordered single letters. It occurs once and stays tentative.
+    17 = i and 35 = n, where the single letters run in alphabetical order (1 = d and 47 = s are outside it). It occurs once and stays tentative.
   With these readings no number has two values: the strokes separate nothing that the number does not already separate.
   In order the marked single letters run 1 d, 9 b, 10 e, 15 g, 17 i, 26 l, 35 n, 36 o, 40 s, 41 u, 47 s.
 
@@ -116,12 +116,12 @@ reconstruct the whole key blindly.
 
 - The address groups 303, 13 and 502 - blocker: no-key-material; each occurs only once, in the address. A title and name would suit the position, but no assignment is unique.
 - The group 51 - blocker: no-key-material; it occurs once, between *des* and *à Londres*, and could stand for commissioners.
-- The groups 402, 330, 302 and 304 - blocker: no-key-material; each occurs once, at a word boundary, and the French is complete without it. They may be nulls, but nothing proves it.
+- The groups 402, 330, 302 and 304 - blocker: no-key-material; each occurs once, at a word boundary, and the French reads on without it, a little abruptly at 304 (*seront à … l'estendue*). They may be nulls, but nothing proves it.
 - The value l of 26 in *qu'elles* - blocker: too-short; one occurrence in this letter.
 
 ## Escalation
 
-- [x] siblings: the letters next to no. 34 in the Maitland volume give no parallel text. The calendar of the Hamilton Archives at Lennoxlove ([PDF](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=334), printed p. 316, and [printed p. 353](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=371)) lists two letters of the Queen from the same months with cipher marked undeciphered: Saint-Germain, December 1647, to the duke of Hamilton (?), in French; and no. 2281, about 1648, to Hamilton, Lindsay, Lauderdale, Roxburgh, Callendar and Lanark. No image of either was found, so whether they use this key is unknown.
+- [x] siblings: the letters next to no. 34 in the Maitland volume give no parallel text. The calendar of the Hamilton Archives at Lennoxlove ([PDF](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=334), printed p. 316, and [printed p. 353](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=371)) lists two letters of the Queen from the same months with cipher marked undeciphered: Saint-Germain, December 1647, to the duke of Hamilton (?), in French, with a note by the earl of Lanerick on a separate slip that, according to the calendar, apparently translates the last sentence of another similar letter from the Queen; and no. 2281, about 1648, to Hamilton, Lindsay, Lauderdale, Roxburgh, Callendar and Lanark. No image of either was found, so whether they use this key is unknown.
 - [x] clear-pages: page 42 is the clear ending of the same letter. No decipherment is printed with it.
 - [x] known-keys: the household word lists R924 and R929 and the Brienne syllabary were compared; no values fit. Five cipher keys of the Hamilton correspondence, NRS GD406/1/2197 (see [hamilton](../hamilton/NOTES.md)), can be seen only in Edinburgh and were not tried.
 - [x] print: the Maitland Club volume (1839), HMC VI and Cryptiana give the address or a notice only, no reading.
@@ -132,9 +132,9 @@ reconstruct the whole key blindly.
 
 - `g` (line 2, before h) - read: e, giving *en*; checked: image, decode; the loop is broken in the facsimile, and the sign lacks the cross-stroke of q. Settled.
 - `10` (line 2, first instance) - read: e, giving *des*; checked: image, decode; the facsimile shows no stroke over this one. Transcribed as drawn; the value is that of 10 with a stroke.
-- `h` (line 10, last sign) - read: n, giving *en*; checked: image, decode; an ordinary h with a small trailing stroke that is unexplained. Settled.
+- `h` (line 10, last sign) - read: n, giving *en*; checked: image, decode; an ordinary h; the small trailing stroke is probably the colon run together at the line end, as after 119 on line 7. Settled.
 - `47` (line 11) - read: s, giving *pas*; checked: image, decode; no stroke over it. Same value as the other 47s.
-- `a` (line 11, last sign) - read: clear *a*, giving *et à la vérité*; checked: image, decode; followed by one dot, as clear words are at a line end. Settled.
+- `a` (line 11, last sign) - read: clear *a*, giving *et à la vérité*; checked: image, decode; set apart and followed by one dot. Cipher groups can also end a line with one dot (lines 6 and 14), so the sentence decides. Settled.
 - `g` (line 13, earlier read 9) - read: e, giving *si je ne*; checked: image, decode; the broken loop is visible left of the tail. Settled.
 - `26"` (line 14) - read: l, giving *qu'elles*; checked: image, decode; the only example, so the value stays tentative. An earlier version read it 20".
 - `47'` (line 16) - read: s, giving *les*; checked: image, decode; one stroke. Same value as the other 47s.
