@@ -197,7 +197,7 @@
     "location": [
      "none"
     ],
-    "source": "No period clear of this ciphered passage was found in the views examined (inv. 5177 views 52-65; inv. 5178 views 16-21, 90, 121-124, 292-293, 332-333). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
+    "source": "No period clear found. Opened: inv. 5177 views 52-65; inv. 5178 views 16-21, 89-91, 120-126, 291-294, 331-334, and the margins of the register « Lettres de Mons. B. » (views 9-15, 22-29), which has no letter of this date (checked 23 Dec 2026). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
    },
    "length": {
     "tokens": 176,
@@ -225,9 +225,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No period clear of this ciphered passage was found in the views examined (inv. 5177 views 52-65; inv. 5178 views 16-21, 90, 121-124, 292-293, 332-333). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
+    "source": "Already known in clear: period clear letter in the register « Lettres de Mons. B. », inv. 5178, view(s) 15, margin number 12; found 23 Dec 2026, transcribed here as cleartext_n43.txt."
    },
    "length": {
     "tokens": 66,
@@ -255,9 +255,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No period clear of this ciphered passage was found in the views examined (inv. 5177 views 52-65; inv. 5178 views 16-21, 90, 121-124, 292-293, 332-333). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
+    "source": "Already known in clear: period clear letter in the register « Lettres de Mons. B. », inv. 5178, view(s) 15-16, margin number 13; found 23 Dec 2026, transcribed here as cleartext_n45.txt."
    },
    "length": {
     "tokens": 370,
@@ -287,7 +287,7 @@
     "location": [
      "none"
     ],
-    "source": "No period clear of this ciphered passage was found in the views examined (inv. 5177 views 52-65; inv. 5178 views 16-21, 90, 121-124, 292-293, 332-333). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
+    "source": "No period clear found. Opened: inv. 5177 views 52-65; inv. 5178 views 16-21, 89-91, 120-126, 291-294, 331-334, and the margins of the register « Lettres de Mons. B. » (views 9-15, 22-29), which has no letter of this date (checked 23 Dec 2026). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
    },
    "length": {
     "tokens": 21,
@@ -315,9 +315,9 @@
    "cleartext_in_document": "interspersed",
    "plaintext": {
     "location": [
-     "none"
+     "separate collection"
     ],
-    "source": "No period clear of this ciphered passage was found in the views examined (inv. 5177 views 52-65; inv. 5178 views 16-21, 90, 121-124, 292-293, 332-333). One may exist in other Fagel registers or at the Archives des Affaires étrangères; not looked for."
+    "source": "Already known in clear: period clear letter in the register « Lettres de Mons. B. », inv. 5178, view(s) 23, margin number 65; found 23 Dec 2026, transcribed here as cleartext_n65.txt."
    },
    "length": {
     "tokens": 265,
@@ -468,13 +468,19 @@
    "kind": "verification",
    "what": "Maintainer review of PR #1494 (round 23): the nine RFC 3161 tokens re-read with openssl, imprints match the stamped files and the order freeze, pre-registration, held-out clears, table and script, result holds (06:32:13 to 08:54:04 GMT; chain not verified). Test 1 passed its bars for table v1 (a timestamped notice, not a registered held-out test); test 2: no passage reaches the 95 % rule. fraction_read re-based on the reading files (0.825). Status set to in progress: other Fagel registers and the literature unconsulted, not blocked from outside.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Period clear letters of N° 43, 45 and 65 found in inv. 5178, views 15-16 and 23, in the register of which only views 16-21 had been opened. Table v2 (key.tsv, unchanged) measured against them; rule hashed locally before the letters were copied by agents that saw neither cipher nor table. N° 65 (held out, chosen on its number): coverage 0.8604, score 0.9420, 99th percentile of 1 000 permuted tables 0.5619. N° 45: 0.8919, 0.9394, 0.4591. N° 43 (66 groups): 0.8333, 0.9521, 0.8458, but other letters score 0.90, so it proves little. Bars 0.60 / 0.88 / +0.08 passed.",
+   "result": "worked"
   }
  ],
  "outcome": {
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Partial table rebuilt by aligning the cipher copies of N° 59-63 (Nationaal Archief 1.10.29 inv. 5177) with the period decipherments of the same dispatches kept in the next register of the same archive (inv. 5178). The code was read at the time; nothing here is a break of it. The table (603 sure values of about 1 200 numbers) was then applied to five ciphered passages of inv. 5178 for which no period clear was found in the views examined: decoded in part, none read by the 95 % rule. 'Adjacent plaintext' is chosen because cipher and clear are neighbouring registers of one archive; 'plaintext from external sources' would also describe it.",
+  "method_basis": "Partial table rebuilt by aligning the cipher copies of N° 59-63 (Nationaal Archief 1.10.29 inv. 5177) with the period decipherments of the same dispatches kept in the next register of the same archive (inv. 5178). The code was read at the time; nothing here is a break of it. The table (603 sure values of about 1 200 numbers) was then applied to five ciphered passages of inv. 5178 decoded in part, none read by the 95 % rule; the period clear letters of three of them (N° 43, 45, 65) were found on 23 Dec 2026. 'Adjacent plaintext' is chosen because cipher and clear are neighbouring registers of one archive; 'plaintext from external sources' would also describe it.",
   "first_break": false,
   "contribution": [
    "transcription",
@@ -483,7 +489,7 @@
   "fraction_read": 0.825,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 on the reading files: 513 of 622 items unmarked over the five passages (reading_n42, n43, n45, dec01, n65; the readers' counts); the six dispatches with a period clear are 'decoded, not read' and not counted. Contributor's figure, kept for reference: decode_key.py over the twelve transcription files less the second copy of N° 43: 4 563 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages without a period clear: 800 of 898 groups (0.891); the independent readers left 513 of 622 items unmarked (0.82).",
+  "fraction_read_source": "Re-based in the maintainer review of 8 Dec 2026 on the reading files: 513 of 622 items unmarked over the five passages (reading_n42, n43, n45, dec01, n65; the readers' counts); the six dispatches with a period clear are 'decoded, not read' and not counted. Contributor's figure, kept for reference: decode_key.py over the twelve transcription files less the second copy of N° 43: 4 563 of 4 825 groups carry a sure value of key.tsv. Most of it is fit, not reading: the six pieces with a period clear (3 763 of 3 927, 0.958) are the ones the table was built on. On the five passages of inv. 5178 (clear letters of three of them found later, 23 Dec 2026): 800 of 898 groups (0.891); the independent readers left 513 of 622 items unmarked (0.82).",
   "codes_open": {
    "tokens_open": 262
   },
@@ -609,7 +615,7 @@
     "state": "read in part",
     "read_share": 0.8,
     "summary": "The last article but one met some difficulty the day before; the commissioners required the change of words that had been settled with the gentlemen of Amsterdam.",
-    "note": "Reader's count: 36 unmarked, 6 marked, 3 unread (45 items). 55 of 66 groups carry a sure value (0.8333). The second copy (view 122) has the same 66 groups. Key partial; no period clear found in the views examined, one may exist elsewhere. AI transcription, decoding and reading, not checked by a person. One sentence only: may be better recorded as 'decoded, not read'.",
+    "note": "Reader's count: 36 unmarked, 6 marked, 3 unread (45 items). 55 of 66 groups carry a sure value (0.8333). The second copy (view 122) has the same 66 groups. Key partial. AI transcription, decoding and reading, not checked by a person. One sentence only: may be better recorded as 'decoded, not read'. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n43.txt); this reading was made before, and has not been compared with it word for word.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
@@ -617,7 +623,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Preliminary, by the model that assembled the folder: one sentence of three lines, with five restored words and two unread groups; its sense holds against translation_n43.md. Short. Not independent."
-    }
+    },
+    "contemporary": "cleartext_n43.txt"
    },
    {
     "doc": "n45",
@@ -630,7 +637,7 @@
     "state": "read in part",
     "read_share": 0.85,
     "summary": "On the affair of the chevalier de la Rochegira[...] and a bailiff who showed vivacity in it; the gentlemen of Amsterdam may think they have done enough against makers of libels; the writer asks Saint-Contest to prescribe whether to pursue the affair or let it drop, and whether to send something that can be shown to the gentlemen of Amsterdam.",
-    "note": "Reader's count: 218 unmarked, 21 marked, 17 unread (256 items). 338 of 370 groups carry a sure value (0.9135). From the 5000 px transcription, made outside the pre-registration; the 2000 px version gave 209 / 34 / 21. Key partial; no period clear found in the views examined, one may exist elsewhere. AI transcription, decoding and reading, not checked by a person.",
+    "note": "Reader's count: 218 unmarked, 21 marked, 17 unread (256 items). 338 of 370 groups carry a sure value (0.9135). From the 5000 px transcription, made outside the pre-registration; the 2000 px version gave 209 / 34 / 21. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n45.txt); this reading was made before, and has not been compared with it word for word.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
@@ -638,7 +645,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Preliminary, by the model that assembled the folder: reading_n45.md read as sentences against translation_n45.md. Most sentences build and follow one another; nearly every one has a restored or unread word, and the name of the man and of the bailiff are incomplete. Not independent."
-    }
+    },
+    "contemporary": "cleartext_n45.txt"
    },
    {
     "doc": "dec01",
@@ -663,7 +671,7 @@
     "state": "read in part",
     "read_share": 0.8,
     "summary": "Berkenroode is at Amsterdam; his friends believe he means to place funds in France; the journey of a general has no object but a visit to his regiment; the sieur de Cruningens has praised someone in a piece of verse. Fragments, with unread stretches.",
-    "note": "Reader's count: 159 unmarked, 12 marked, 27 unread (198 items). 234 of 265 groups carry a sure value (0.8830). The working summary calls this passage fragments: may be better recorded as 'decoded, not read'. Key partial; no period clear found in the views examined, one may exist elsewhere. AI transcription, decoding and reading, not checked by a person.",
+    "note": "Reader's count: 159 unmarked, 12 marked, 27 unread (198 items). 234 of 265 groups carry a sure value (0.8830). The working summary calls this passage fragments: may be better recorded as 'decoded, not read'. Key partial. AI transcription, decoding and reading, not checked by a person. Already known in clear: the period clear letter was found on 23 Dec 2026 (cleartext_n65.txt); this reading was made before, and has not been compared with it word for word.",
     "reading_review": {
      "grade": "B",
      "by": "Claude Fable 5.2 (AI agent), author's preliminary review, to be replaced by the maintainer's",
@@ -671,7 +679,8 @@
      "reader_kind": "model",
      "independent": false,
      "note": "Preliminary, by the model that assembled the folder: reading_n65.md read as sentences against translation_n65.md. Three or four sentences build; the opening lines and several names are unread, and two decoded strings do not make sense. The weakest of the four entries graded. Not independent."
-    }
+    },
+    "contemporary": "cleartext_n65.txt"
    }
   ],
   "key_file": "key.tsv",
@@ -687,9 +696,9 @@
     "detail": "one occurrence each, or a blank (« ---- ») in the period clear"
    },
    {
-    "item": "the five ciphered passages of inv. 5178 (N° 42, 43, 45, 1 Dec, N° 65)",
+    "item": "the ciphered passages of N° 42 and 1 Dec (inv. 5178)",
     "blocker": "open-codes",
-    "detail": "9 to 17 % of their groups have no sure value; none reaches the 95 % rule"
+    "detail": "12 and 14 % of their groups have no sure value and no clear letter was found; N° 43, 45 and 65 are known in clear since 23 Dec 2026"
    },
    {
     "item": "N° 45 and N° 42: 0 / 8 groups of that hand and groups in the gutter",
@@ -699,7 +708,7 @@
    {
     "item": "other views of inv. 5177 and 5178, other Fagel registers",
     "blocker": "not-attempted",
-    "detail": "period clears of the five passages, or more cipher, may be there"
+    "detail": "period clears of N° 42 and 1 Dec, or more cipher, may be there"
    },
    {
     "item": "De Leeuw; Correspondance politique Hollande (Archives des Affaires étrangères); editions of Bonnac's correspondence",
@@ -709,7 +718,12 @@
    {
     "item": "validation of the v2 additions (60 new sure values, 6 promoted)",
     "blocker": "not-attempted",
-    "detail": "the dispatches that could have tested v2 were used to build it"
+    "detail": "table v2 passed a test as a whole on 23 Dec 2026 (N° 65, 45); the added values were not tested one by one"
+   },
+   {
+    "item": "21 values proposed from the clear letters of N° 43 and 45 (key_additions_2026-12-23.tsv)",
+    "blocker": "workable",
+    "detail": "not tested: none of these codes stands in the passage of N° 65; another dispatch with a clear copy is needed"
    }
   ],
   "notes": "Not a break: the code was read in 1753 and the texts of N° 59-63 are period decipherments. 'contemporary decipherment' means the table was drawn from them and, for v1, tested against two of them that were held out (pre-registered, RFC 3161 timestamps; N° 63: 0.9296 against 0.5266 for the 99th percentile of 1 000 permuted tables; N° 61: 0.9547 against 0.4857). That test was run with the contributor's own kit, not tools/holdout, and no freeze was posted to the registry issue; it is not entered as a validation block. Table v2 is untested. The five passages are decoded in part. 15 v1 values contradicted or strained by later material are noted in key.tsv and not corrected. All AI work (Claude Fable 5.2 and agents; readers Claude Opus 5.5) on 8 Dec 2026; nothing checked by a person. reading_review blocks are the author's preliminary ones."
