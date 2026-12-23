@@ -54,7 +54,8 @@ Nine groups of V5 had no value. Their meaning from the clear leaf is in `key_add
 
 - This repository, its pull requests and issues: nothing on Mss/8695 or on Vivas in Turin. A search for this table among the key files here found no match. Lead 754 has Vivas earlier, as ambassador in Genoa (to 1603).
 - Cryptiana, `spanish3.htm` and `spanish4.htm`: no Vivas, no key of this kind. Three web searches: nothing.
-- Not consulted: Devos 1950; DECODE beyond the harvest in this repository; the article on the 1614 cipher letters of Luis Gaytán, a later ambassador in Turin (*Avisos* of the Real Biblioteca, download 830/715), whose site answered with a bot check. It should be compared by a person: the embassy may have kept the cipher.
+- DECODE, public list of records (10,106 entries, metadata only): no entry for Mss/8695, Vivas, or the Count of Fuentes of 1610. Its entries for the Biblioteca Nacional de España are mss. 994 and 20211. Two groups could not be compared, because their images need an account: a Milan State Archives set of keys (record 1857, 24 pages, no date given) and undated Spanish keys in Florence (for instance 7077 and 7450, dated only 1601-1800). So a copy of this key there is not excluded.
+- Not consulted: Devos 1950; the article on the 1614 cipher letters of Luis Gaytán, a later ambassador in Turin (*Avisos* of the Real Biblioteca, download 830/715), whose site answered with a bot check. It should be compared by a person: the embassy may have kept the cipher.
 
 ## Another cipher in the same volume: the Añover key
 
