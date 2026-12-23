@@ -1,0 +1,237 @@
+{
+ "schema_version": 1,
+ "target": "sobieski1675",
+ "title": "John III Sobieski to Mikołaj Sieniawski, Lwów, 7 and 17 September 1675 (Kraków, Czartoryski 2756 IV, nos. 53 and 45): number alphabet taken from the decipherment of the time",
+ "documents": [
+  {
+   "id": "N45",
+   "read": "read",
+   "shelfmark": "Kraków, Biblioteka Książąt Czartoryskich, Rkps 2756 IV, no. 45, ff. 175r-176v",
+   "date": "17 September 1675",
+   "year": 1675,
+   "country": "Poland-Lithuania",
+   "route": "John III Sobieski, Lwów -> Mikołaj Hieronim Sieniawski, Crown standard-bearer",
+   "language": "Polish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters written above the numbers at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 808,
+    "distinct": 26,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_N45.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Polona (Biblioteka Narodowa), view 194-195, full-size IIIF images, public domain; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readings by two agents, the second told to ignore the letters above: about 60 numbers differ, some 35 of them 36 against 30 or 31; settled on the letters of the time."
+   }
+  },
+  {
+   "id": "N53",
+   "read": "read",
+   "shelfmark": "Kraków, Biblioteka Książąt Czartoryskich, Rkps 2756 IV, no. 53, ff. 205r-206v",
+   "date": "7 September 1675",
+   "year": 1675,
+   "country": "Poland-Lithuania",
+   "route": "John III Sobieski, Lwów -> Mikołaj Hieronim Sieniawski, Crown standard-bearer",
+   "language": "Polish",
+   "pages": 2,
+   "cleartext_in_document": "none",
+   "plaintext": {
+    "location": [
+     "interlinear"
+    ],
+    "source": "Letters written above the numbers at the time.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 701,
+    "distinct": 22,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_N53.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Polona (Biblioteka Narodowa), view 230-231, full-size IIIF images, public domain; not in this repository",
+    "image_quality": "good",
+    "notes": "Two readings by two agents, the second told to ignore the letters above: they differ in one blotted number."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "monoalphabetic"
+  ],
+  "summary": "One two-figure number for each letter, 11-19, 24-28, 30-31, 33-37, 39 and 41, in no alphabetical order; no code words. Words run on without a break.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "2",
+   "separation": "contiguous"
+  },
+  "distinct_symbols": 27,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": false
+  },
+  "nomenclator": {
+   "present": false
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Letters written between the lines of both originals. The volume's own contents list, by Łukasz Gołębiowski (pp. VI-VII), summarises both letters. Printed editions of the 1675 letters were not checked, in particular J. Woliński's Materiały do dziejów wojny polsko-tureckiej 1672-1676 (1960s).",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "known plaintext"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout set the search of Polish collections that turned the volume up. No person has checked the transcription or the key against the images.",
+  "tools": [
+   "verification/frozen/test.py",
+   "build.py"
+  ],
+  "models": [
+   "claude-opus-5-6"
+  ],
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "Both letters transcribed, numbers and the letters above them; second transcription of the numbers of each letter by another agent.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "key from source",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "22 values taken from the numbers and letters of f. 175r alone (no. 45), then frozen.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "key matching",
+    "statistical test"
+   ],
+   "what": "Frozen key on no. 53 against the letters of the time there: 664 of 667 agree (bar 0.95). The protocol also asked that the best of 200 shuffled keys stay under 0.30; one reached 0.349, the next 0.231, so that condition was missed.",
+   "result": "partial"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Repository, issues, pull requests and three web searches: nothing on these letters. DECODE's full public list (10,106 records) searched by name, place and year: nothing. Printed editions not opened.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "already solved",
+  "key": "recovered",
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key taken from the letters written above the numbers at the time; the texts come from there and agree with the key.",
+  "first_break": false,
+  "key_evidence": "One value per number across two letters; frozen on one page, 664 of 667 on the other letter.",
+  "contribution": [
+   "transcription",
+   "key recovered",
+   "sender or date identified"
+  ],
+  "verification": [
+   "contemporary decipherment"
+  ],
+  "validation": {
+   "date": "2026-12-23",
+   "verdict": "weak",
+   "file": "verification/frozen/test-sortie.txt",
+   "notes": "Contributor's held-out test (not docs/_validate.py): 0.9955 against a bar of 0.95, met; best of 200 shuffled keys 0.349 against a cap of 0.30, missed. Counted as not fully met. Hashes kept on this machine only."
+  },
+  "provenance": "contributed",
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "date": "1675",
+    "note": "the letters written between the lines of both originals; the key was taken from them"
+   },
+   {
+    "who": "dudout",
+    "role": "new cipher",
+    "date": "2026-12-23",
+    "note": "Nos. 45 and 53 of Czartoryski 2756 IV found by viewing the volume on Polona and brought in; not in the catalogue, research/leads.json, a target or DECODE's public list on 23 Dec 2026. research/polish_archives/README.md had named the volume as one that may contain cipher passages and was worth a look, not viewed and not made a lead. Not 'with solution': the text was read at the time."
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "date": "2026-12-23",
+    "note": "both letters transcribed, key set out, no. 45 dated from its own figures; by Claude agents run by Brice Dudout"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "60 70 40 50 after the signature of no. 45",
+    "blocker": "no-key-material",
+    "detail": "no letter above them"
+   },
+   {
+    "item": "printed editions of John III's letters of 1675",
+    "blocker": "not-attempted",
+    "detail": "Woliński's Materiały above all"
+   }
+  ],
+  "texts": [
+   {
+    "doc": "N45",
+    "label": "No. 45, 17 September 1675",
+    "transcription": "transcription_N45.txt",
+    "decryption": "decryption_N45.txt",
+    "contemporary": "contemporary_N45.txt",
+    "reading": "reading_N45.md",
+    "translation": "translation_N45.md",
+    "language": "pl",
+    "state": "read",
+    "summary": "Podhajce is lost. The King marches the next day by the Gliniany road with all his forces and asks for news twice a day.",
+    "note": "The reading is the decipherment of the time, not ours. The decryption file is the unedited output of the key."
+   },
+   {
+    "doc": "N53",
+    "label": "No. 53, 7 September 1675",
+    "transcription": "transcription_N53.txt",
+    "decryption": "decryption_N53.txt",
+    "contemporary": "contemporary_N53.txt",
+    "reading": "reading_N53.md",
+    "translation": "translation_N53.md",
+    "language": "pl",
+    "state": "read",
+    "summary": "Podhajce must not fall as Zbaraż did: men and powder are on the way, and the Lithuanian army has been turned towards Busk.",
+    "note": "The reading is the decipherment of the time, not ours. The decryption file is the unedited output of the key."
+   }
+  ],
+  "key_file": "key.tsv"
+ }
+}
