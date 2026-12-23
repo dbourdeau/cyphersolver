@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "target": "pacheco1926",
- "title": "Two letters ascribed to Enrique Pacheco Toledo, to Félix Díaz, 1926 and 1927 (CEHM-Carso DCXXI): letters exchanged in pairs, and a seven-place shift; decoded, not read",
+ "title": "A letter ascribed to Enrique Pacheco Toledo, to Félix Díaz, 14 November 1926 (CEHM-Carso DCXXI.13.1296.2): letters exchanged in pairs; decoded, not read",
  "documents": [
   {
    "id": "DCXXI.13.1296.2",
@@ -36,50 +36,13 @@
     "by": "llm from images",
     "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/13/1296/2/DCXXI.13.1296.2.0001.jpg",
     "image_quality": "good",
-    "notes": "Copied by an agent without the key, and by the main agent: page 3 of DCXXI.13.1296.2, 78 of 78 signs agree; the whole of DCXXI.15.1480.2, 791 signs agree; 4 places differ and were settled on the scan."
-   }
-  },
-  {
-   "id": "DCXXI.15.1480.2",
-   "read": "not read",
-   "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.15.1480.2",
-   "date": "13 September 1927",
-   "year": 1927,
-   "country": "Mexico",
-   "route": "[Enrique Pacheco Toledo] -> Félix Díaz",
-   "places": {
-    "from": "unknown",
-    "to": "unknown"
-   },
-   "language": "Spanish",
-   "pages": 2,
-   "cleartext_in_document": "mostly clear",
-   "plaintext": {
-    "location": [
-     "none"
-    ],
-    "partial": true,
-    "source": "Pencil \"bien\" over the first four letters of p1.07: a wrong attempt. The CEHM record summarises the letter and names some of the people in square brackets."
-   },
-   "length": {
-    "tokens": 793,
-    "distinct": 31,
-    "unit": "letters",
-    "measured": false,
-    "file": "transcription.txt"
-   },
-   "transcription": {
-    "by": "llm from images",
-    "source": "https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/15/1480/2/DCXXI.15.1480.2.0001.jpg",
-    "image_quality": "good",
-    "notes": "Copied by an agent without the key, and by the main agent: page 3 of DCXXI.13.1296.2, 78 of 78 signs agree; the whole of DCXXI.15.1480.2, 791 signs agree; 4 places differ and were settled on the scan."
+    "notes": "Copied by an agent without the key, and page 3 also by the main agent: 78 of 78 signs agree."
    }
   }
  ],
  "system": {
   "types": [
-   "monoalphabetic",
-   "polyalphabetic"
+   "monoalphabetic"
   ],
   "symbol_kind": "letters",
   "homophones": {
@@ -90,21 +53,21 @@
   },
   "key_order": "not applicable",
   "word_division": "none",
-  "summary": "1926: letters exchanged in pairs, A-R, B-U, C-X, E-M, G-Z, I-T, L-W, O-S. 1927: a shift of 1, 0, 5, 1, 9, 2, 0 places, repeated from the start of each run, over the 30-letter Spanish alphabet with CH, LL, Ñ and RR.",
+  "summary": "Letters exchanged in pairs: A-R, B-U, C-X, E-M, G-Z, I-T, L-W, O-S; the others stay.",
   "diacritics": {
    "used": false
   },
   "nulls": {
    "present": false
   },
-  "distinct_symbols": 31
+  "distinct_symbols": 20
  },
  "conditions": {
   "prior_solution": {
    "exists": "partial",
    "found": "before attempt",
    "used": true,
-   "where": "DCXXI.15.1480.2 has a period pencil attempt over four letters (\"bien\"), which is wrong. The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; No record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
+   "where": "The CEHM records summarise the letters and name some of the people in square brackets. No published reading found on 23 Dec 2026; no record in the public DECODE list, nothing on the Cryptiana index and unsolved page. HCPortal and Narváez's book of 2019 were not checked."
   },
   "inputs": [
    "images",
@@ -141,32 +104,13 @@
    ],
    "what": "DCXXI.13.1296.2: key hashed before page 3 was downloaded, then applied once to 78 signs: -3.297 per letter triple against -4.160 for the best of 1,000 shuffled keys, but only 9 of 13 words clean, under the bar of 0.80. Test failed.",
    "result": "failed"
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "solver",
-   "technique": [
-    "hill climbing",
-    "language-model scoring"
-   ],
-   "what": "DCXXI.15.1480.2: shifts with a period of 1 to 10, restarted at each run or not. Period 7, restarted, stands out: -4.060 per letter triple against -5.075 for the next best.",
-   "result": "worked"
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "control",
-   "technique": [
-    "statistical test"
-   ],
-   "what": "DCXXI.15.1480.2, after the fact: the seven shifts fitted on page 1 alone and on page 2 alone are the same. The key of page 1 scores -3.253 on page 2; the best of 1,000 random keys -5.105.",
-   "result": "worked"
   }
  ],
  "outcome": {
   "class": "not read",
   "key": "partial",
   "method": "not solved",
-  "method_basis": "Proposed keys. The held-out test of DCXXI.13.1296.2 failed on the word count. DCXXI.15.1480.2 had no frozen test; its key comes out the same from either page.",
+  "method_basis": "Proposed key. The held-out test failed on the word count.",
   "contribution": [
    "transcription"
   ],
@@ -176,39 +120,39 @@
   "validation": {
    "date": "2026-12-23",
    "verdict": "weak",
-   "notes": "DCXXI.13.1296.2: above the controls, under the word bar. DCXXI.15.1480.2: check made after the fact. See verification/README.md."
+   "notes": "Above the controls, under the word bar. See verification/README.md."
   },
   "provenance": "mixed",
   "credits": [
    {
     "who": "bourdeau",
     "role": "new cipher",
-    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.13.1296.2 l. 3195, 15.1480.2 l. 3225. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
+    "note": "The shelfmarks are in research/latam_mexico/cehm_hits.json (commit bcb9a67c326): DCXXI.13.1296.2 l. 3195. Not in the catalogue (entry 1445 lists other letters of the fonds) nor in research/leads.json.",
     "date": "2026-10-28"
    },
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "The cipher runs of the two letters, with proposed keys that are not validated. With Claude agents (Opus 5.6).",
+    "note": "The cipher runs of the letter, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
     "date": "2026-12-23"
    }
   ],
   "gaps": [
    {
-    "item": "End of p1.05 in DCXXI.15.1480.2",
-    "blocker": "workable",
-    "detail": "The typist seems to lose count of the shift; perhaps more kinds of weapons."
-   },
-   {
-    "item": "Last word of p2.10 in DCXXI.13.1296.2",
+    "item": "Last word of p2.10",
     "blocker": "workable",
     "detail": "Key output eotaohefftel."
+   },
+   {
+    "item": "11 other words",
+    "blocker": "no-key-material",
+    "detail": "They look like the typist's slips (gonzaleg, robleo, caoa, proclaea, hberta)."
    }
   ],
-  "fraction_read": 0.812,
+  "fraction_read": 0.778,
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
-  "fraction_read_source": "173 clean cipher words of 213 (scripts/decrypt.py)",
+  "fraction_read_source": "42 clean cipher words of 54 (scripts/decrypt.py)",
   "key_file": "key.tsv",
   "texts": [
    {
@@ -225,22 +169,6 @@
     "holes": 12,
     "cipher_markup": "⟦⟧",
     "summary": "Almazán, a secret society, Maytorena, General Díaz, Estrada, General F. González, Robles Domínguez, a proclamation, the White House, an alliance with De la Huerta.",
-    "note": "No reading_review: it is for the reviewer."
-   },
-   {
-    "doc": "DCXXI.15.1480.2",
-    "label": "DCXXI.15.1480.2, 13 September 1927",
-    "transcription": "transcription.txt",
-    "decryption": "texts/DCXXI.15.1480.2_decryption.txt",
-    "reading": "texts/DCXXI.15.1480.2_reading.md",
-    "translation": "texts/DCXXI.15.1480.2_translation.md",
-    "language": "es",
-    "state": "decoded, not read",
-    "read_share": 0.824,
-    "cipher_words": 159,
-    "holes": 28,
-    "cipher_markup": "⟦⟧",
-    "summary": "A man from Oaxaca offers cylinders and men with few arms. American airmen fly over the Pacific coast, one lands on a hill near Puerto Escondido, and a submarine takes soundings in the port: a place to bring in munitions. The cipher names Rosendo Collada, \"the last of your old partisans\".",
     "note": "No reading_review: it is for the reviewer."
    }
   ],

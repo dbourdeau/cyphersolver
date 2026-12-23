@@ -1,6 +1,6 @@
 # servin1923: the "Clave E" table of the Félix Díaz papers, and eight letters read with it
 
-Status: read in part. 351 of 373 cipher words are clean.
+Status: read in part. 351 of 373 cipher words are clean. Five of the eight letters are read, three in part.
 
 CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed and handwritten letters, partly in two-figure groups.
 
@@ -8,13 +8,13 @@ CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz). Typed and handwritten letters
 
 | Letter | Date | From, to | Clean cipher words | State |
 |---|---|---|---|---|
-| [DCXXI.2.175.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/175/1/DCXXI.2.175.1.0001.jpg) | 19 June [1920] | unsigned -> [Guillermo Rosas] | 14 of 15 | read in part |
-| [DCXXI.10.954.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/954/1/DCXXI.10.954.1.0001.jpg) | 30 October [1923] | "Chemalia" (José María Servín) -> J. [Julio García] | 107 of 112 | read in part |
-| [DCXXI.1.115.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/1/115/2/DCXXI.1.115.2.0001.jpg) | 9 January [1917] | [Antonio Escobar] -> [Félix Díaz] | 98 of 101 | read in part |
+| [DCXXI.2.175.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/175/1/DCXXI.2.175.1.0001.jpg) | 19 June [1920] | unsigned -> [Guillermo Rosas] | 14 of 15 | read (short-text floor, 1 hole) |
+| [DCXXI.10.954.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/10/954/1/DCXXI.10.954.1.0001.jpg) | 30 October [1923] | "Chemalia" (José María Servín) -> J. [Julio García] | 107 of 112 | read |
+| [DCXXI.1.115.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/1/115/2/DCXXI.1.115.2.0001.jpg) | 9 January [1917] | [Antonio Escobar] -> [Félix Díaz] | 98 of 101 | read |
 | [DCXXI.2.144.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/144/1/DCXXI.2.144.1.0001.jpg) | 25 January [1919] | [Antonio Escobar] -> [Félix Díaz] | 30 of 34 | read in part |
-| [DCXXI.2.206.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/206/1/DCXXI.2.206.1.0001.jpg) | 11 April [1921] | [Antonio Escobar] -> [Guillermo Rosas] | 16 of 17 | read in part |
+| [DCXXI.2.206.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/206/1/DCXXI.2.206.1.0001.jpg) | 11 April [1921] | [Antonio Escobar] -> [Guillermo Rosas] | 16 of 17 | read (short-text floor, 1 hole) |
 | [DCXXI.2.213.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/2/213/1/DCXXI.2.213.1.0001.jpg) | 24 June [1921] | [Antonio Escobar] -> [Guillermo Rosas] | 36 of 39 | read in part |
-| [DCXXI.3.238.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/238/2/DCXXI.3.238.2.0001.jpg) | 16 September 1921 | [Antonio Escobar] -> [Félix Díaz] | 39 of 40 | read in part |
+| [DCXXI.3.238.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/3/238/2/DCXXI.3.238.2.0001.jpg) | 16 September 1921 | [Antonio Escobar] -> [Félix Díaz] | 39 of 40 | read |
 | [DCXXI.5.489.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/5/489/1/DCXXI.5.489.1.0001.jpg) | 21 May [1922] | [Antonio Escobar] -> [Guillermo Rosas] | 11 of 15 | read in part |
 
 The key comes from another letter, [DCXXI.8.743.1](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/8/743/1/DCXXI.8.743.1.0001.jpg), "Dr Quibolas" to J. M. Servín, 18 January [1923]. **Its text is typed in clear on the same sheet,** with some words corrected or shortened. This is a key rebuilt from period clear text, not an independent break.
@@ -22,16 +22,14 @@ The key comes from another letter, [DCXXI.8.743.1](https://visor.cehm.org.mx/ass
 **Four of the six letters added last carry a period decipherment** above the groups or in the margin: DCXXI.2.206.1, 2.213.1, 3.238.2 and 5.489.1. A pencil note covers two runs of DCXXI.2.144.1. DCXXI.1.115.2 has none: its text comes from the key alone.
 
 ## Key
-Two-figure groups, 65 values. As first rebuilt, 451 of the 492 groups of the key letter agree with its clear; the rest stand where the wording differs ([details](verification/README.md)). Most letters have two or three numbers: A is 44 or 64, B 45 or 65, C 46 or 66. The numbers 10 to 19 are mostly common words or syllables: LA, EL, DE, QUE, SI, NO, POR, PARA, UN, CON. 81 is JEFE, 82 MOVIMIENTO, 87 ARMAS Y MUNICIONES. 39, 43, 59, 62 and 67 were added after the first test; 14, 73, 82 and 87 after the second, which also changed 92 from M to MI and 21 from Ñ to X ([why](verification/six_letters/README.md)).
+Two-figure groups, 68 values. As first rebuilt, 451 of the 492 groups of the key letter agree with its clear; the rest stand where the wording differs ([details](verification/README.md)). Most letters have two or three numbers: A is 44 or 64, B 45 or 65, C 46 or 66. The numbers 10 to 19 are mostly common words or syllables: LA, EL, DE, QUE, SI, NO, POR, PARA, UN, CON. 81 is JEFE, 82 MOVIMIENTO, 87 ARMAS Y MUNICIONES. 39, 43, 59, 62 and 67 were added after the first test; 14, 73, 82 and 87 after the second, which also changed 92 from M to MI and 21 from Ñ to X ([why](verification/six_letters/README.md)).
+
+**A second sheet with clear text, [DCXXI.1.73.2](https://visor.cehm.org.mx/assets/docx/fondos/jzd/DCXXI/1/73/2/DCXXI.1.73.2.0001.jpg),** was opened on 23 Dec 2026, after the tests, at the maintainers' request. It has twelve lines of cipher words, each with its clear in ink, and "Clave E." in pencil. It gives 20 = W (*Wilson*), 25 = Q (*Yaquis*) and 96 = TRA (*Extranjeros*), once each, and confirms 21 = X, 62 = F and 67 = CH. **It has neither 98 nor 99.** [Details](verification/sheet_1.73.2/README.md).
 
 ## Test
 Frozen, then applied once to the part of DCXXI.10.954.1 not seen before: -3.461 against -4.001 for the best of 1,000 shuffled keys, 76 of 91 words clean. Pass. See [verification](verification/README.md).
 
 The same key, frozen again, was then applied once to the six other letters. Each scores above its 1,000 shuffled keys. 214 of 246 words are clean with the frozen key. Four letters pass the bar of 0.80; DCXXI.2.144.1 (0.794) and 5.489.1 (0.600) are below it. See [six letters](verification/six_letters/README.md).
-
-## Next
-- 98 and 99 in DCXXI.1.115.2 have no value. 99 stands where *usted* would fit.
-- `held.json` says the key can also be taken from DCXXI.1.73.2, deciphered between the lines. That sheet was not opened.
 
 ## Limits
 - *MI-59-O-C-E-39-O-S* must mean millions, but the word is not read.
@@ -41,6 +39,22 @@ The same key, frozen again, was then applied once to the six other letters. Each
 - Only the cipher runs are given, with a few clear words around them. The rest of each letter is in clear.
 - No person has checked the transcription or the reading. All readers are the same model.
 - Hashes were made on our own machine; there is no outside timestamp.
+
+## Remaining gaps
+- 98 (once) and 99 (twice), DCXXI.1.115.2 - blocker: no-key-material; neither occurs on the two sheets with clear text. 99 stands where *usted* would fit
+- MI-59-O-C-E-39-O-S (DCXXI.10.954.1, p1.07) - blocker: no-key-material; every group has a value, but the word is not a form we know. It must mean millions
+- DCXXI.2.144.1, page 2, torn edge - blocker: illegible; the end of one name is lost
+- damaged or doubtful figures in DCXXI.2.144.1, 2.213.1 and 5.489.1 - blocker: illegible
+- the other holes - blocker: no-key-material; the typist's slips, such as *inecsorable*, *entrelvista*, *rorres*
+
+## Escalation
+- [ ] siblings: DCXXI.1.73.2 and the six "Clave E" letters of `held.json` are done. DCXXI.2.175.2, 9.919.2, 10.961.2, 10.962.2, 10.980.1 and 15.1523.2, also by Escobar and noted as cipher or deciphered in the CEHM records, were not opened
+- [x] clear-pages: DCXXI.8.743.1 and 1.73.2 carry the clear text and give the key
+- [x] known-keys: the key is the one named "Clave E" on DCXXI.1.73.2
+- [x] print: this repository, its pull requests and issues, the DECODE list, two pages of Cryptiana and two web searches: nothing. HCPortal and Narváez's book of 2019 were not checked
+- [x] key-rebuild: three values added from DCXXI.1.73.2, none of them for 98 or 99
+- [x] retry: the new values occur in none of the unread places
+- [n/a] physical: the public scans are legible, but for the torn edge
 
 ## Prior work
 Checked on 23 Dec 2026: this repository (targets, catalogue, research), its open pull requests and issues, and two web searches. No reading of these letters found. The six letters added last stand in `research/hunt_2026-12-21/cehm/held.json` as "Clave E", not applied. All the shelfmarks stand in `research/latam_mexico/cehm_hits.json`, the raw list of CEHM records of Daniel Bourdeau's sweep of 28 Oct 2026, so the find is credited to him. Catalogue entry 1445 covers the fonds but lists other letters; `research/leads.json` has none. The CEHM records summarise the letters and name some of the people in square brackets. DECODE: its full public list, 10,106 records, fetched once on 23 Dec 2026, has none with DCXXI, CEHM, Carso, Mexico or the writers' names. Cryptiana: the index and the page of unsolved ciphers name no Mexican cipher; its other pages were not opened. **Not checked:** HCPortal and Narváez's book of 2019. No claim of priority.

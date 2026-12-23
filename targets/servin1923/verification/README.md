@@ -18,3 +18,5 @@
 **Second copy.** A second agent of the same model copied the two letters without the key. DCXXI.2.175.1: 75 of 75 groups agree. DCXXI.10.954.1: 405 of 406; the one difference is 35 against 55, both I. The paper has 55.
 
 **Later.** Six more letters were tested on the same day: [six_letters](six_letters/README.md). That round changed 92 to MI and 21 to X in `../key.tsv`. The figures above are those of the key as first frozen.
+
+**DCXXI.1.73.2,** opened later on the same day: [sheet_1.73.2](sheet_1.73.2/README.md). It adds three values and confirms three. The counts above do not change.

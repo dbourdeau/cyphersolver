@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
  "target": "duhart1926",
- "title": "Pedro Duhart to the Félix Díaz circle, Brooklyn, August 1926 and May 1927 (CEHM-Carso DCXXI): letters exchanged in pairs, decoded, not read",
+ "title": "Pedro Duhart to the Félix Díaz circle, Brooklyn, August 1926 and May 1927 (CEHM-Carso DCXXI): letters exchanged in pairs",
  "documents": [
   {
    "id": "DCXXI.13.1259.2",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.13.1259.2",
    "date": "28 August 1926",
    "year": 1926,
@@ -41,7 +41,7 @@
   },
   {
    "id": "DCXXI.14.1412.2",
-   "read": "not read",
+   "read": "read in part",
    "shelfmark": "Mexico City, CEHM-Carso, Fondo DCXXI (Archivo de Félix Díaz), DCXXI.14.1412.2",
    "date": "15 May 1927",
    "year": 1927,
@@ -136,25 +136,37 @@
    "kind": "control",
    "what": "The held-out test planned on page 2 of DCXXI.14.1412.2 could not be made: that page has no cipher.",
    "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "language-model scoring",
+    "statistical test"
+   ],
+   "what": "After the fact, both letters known: the key of the letter of 1927 (A-T, B-E, I-S, L-O, N-Z, R-U) applied unchanged to the 549 signs of the letter of 1926: -3.542 per letter triple against -4.814 for the best of 1,000 shuffled keys. 81 of 105 words clean (0.771); 91 once M-X, seen in the letter of 1926, is added.",
+   "result": "worked"
   }
  ],
  "outcome": {
-  "class": "not read",
-  "key": "partial",
-  "method": "not solved",
-  "method_basis": "Proposed key, not validated: no held-out text. It was found in one letter and gives Spanish in the other, by eye.",
+  "class": "read in part",
+  "key": "recovered",
+  "method": "key recovered from ciphertext-only",
+  "method_basis": "Pairs of letters found in the letter of 1927; the same key reads the letter of 1926, which exchanges M and X as well. No frozen held-out test.",
   "contribution": [
-   "transcription"
+   "transcription",
+   "key recovered"
   ],
   "verification": [
+   "matched control",
    "key confirms"
   ],
   "validation": {
    "date": "2026-12-23",
-   "verdict": "underdetermined",
-   "notes": "No held-out test: page 2 of DCXXI.14.1412.2 has no cipher."
+   "verdict": "weak",
+   "notes": "Check from one letter to the other, made after the fact: verification/cross_letter/. The planned held-out page has no cipher. docs/_validate.py was not run."
   },
-  "provenance": "mixed",
+  "provenance": "contributed",
   "credits": [
    {
     "who": "bourdeau",
@@ -165,15 +177,26 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "The cipher runs of the two letters, with a proposed key that is not validated. With Claude agents (Opus 5.6).",
+    "note": "The cipher runs of the two letters, with Claude agents (Opus 5.6).",
+    "date": "2026-12-23"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "Key and cipher words of the two letters; the check is after the fact. With Claude agents (Opus 5.6).",
     "date": "2026-12-23"
    }
   ],
   "gaps": [
    {
-    "item": "Held-out test",
+    "item": "Frozen held-out test",
     "blocker": "workable",
     "detail": "Another Duhart letter of 1926-27 with cipher would do."
+   },
+   {
+    "item": "19 words (14 in the letter of 1926, 5 in that of 1927)",
+    "blocker": "no-key-material",
+    "detail": "The typist's slips, such as finaiciera, especialmeite, secretamnte."
    }
   ],
   "fraction_read": 0.884,
@@ -190,7 +213,7 @@
     "reading": "texts/DCXXI.13.1259.2_reading.md",
     "translation": "texts/DCXXI.13.1259.2_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.867,
     "cipher_words": 105,
     "holes": 14,
@@ -206,7 +229,7 @@
     "reading": "texts/DCXXI.14.1412.2_reading.md",
     "translation": "texts/DCXXI.14.1412.2_translation.md",
     "language": "es",
-    "state": "decoded, not read",
+    "state": "read in part",
     "read_share": 0.915,
     "cipher_words": 59,
     "holes": 5,
@@ -215,6 +238,7 @@
     "note": "No reading_review: it is for the reviewer."
    }
   ],
-  "notes": "No image in the repository. The scans are linked."
+  "notes": "No image in the repository. The scans are linked.",
+  "key_evidence": "The key of the letter of 1927 reads the letter of 1926: score far above 1,000 shuffled keys. The check was made after both letters had been seen."
  }
 }
