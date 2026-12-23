@@ -50,11 +50,31 @@ comparison:
 It passes the rule (9 of 9; at least 95% on at least 60 values). It compares keys. It validates no reading and does not show that Juel or the
 commissioners had this very sheet.
 
-*Seen afterwards, outside the rule:* the sheet's name list has the meaning of all 13 codes of 1645 whose gloss is fully legible (6, 120, 125-128,
-138, 159, 164, 168, 169, 173, 178; for 120 the first name is struck out and the new one, by another hand, is hard to read: "Vran..gell"). Image
-150 has other names at these numbers. The list also has the codes of register p. 5: 83 Queen in Sweden, 84 Government in Sweden, 123 Gustaf Horn,
-124 Torstensson, 129 Chancellor Oxenstierna, 158 Germany. They fit the clear words around them, but they rest on one copy by an AI agent, and
-Juel's letters of 1648 use another list. **They are not applied to any reading, translation or count here.**
+*Seen afterwards, outside that rule:* the sheet's name list fits the 13 codes of 1645 whose gloss is fully legible (6, 120, 125-128, 138, 159, 164, 168,
+169, 173, 178), and it has the six codes of register p. 5. Image 150 has other names at these numbers.
+
+**The name list copied a second time.** The rule was hashed before the copy (`sheet149/RULE-NAMES.md`), by an author who knew the first copy, so agreement
+was expected. A new AI agent got only the image and a mixed list of 39 numbers (the six, the 13 and 20 drawn at random), and was not told that some matter more.
+
+| | result |
+|---|---|
+| 13 glossed codes of 1645 against the second copy, taken first and apart | 13 of 13; best of 5,000 shuffles 5 |
+| the six codes of p. 5, copy 1 against copy 2 | 6 of 6 the same, no doubt marked |
+| the 20 others | 20 of 20 the same name (one umlaut apart; one marked doubtful in copy 1 only) |
+
+At 120 the first name, Baudissin, is struck out; the new one is blotted and in another hand, and both copies mark it as doubtful ("Vran..gell", "Wrangell").
+Both copies are by AI agents of the same model and from the same photograph, so they can share an error.
+
+**Applied to p. 5: read with the list of sheet 149.** 83 Queen in Sweden, 84 Government in Sweden, 123 Gustaf Horn, 124 Torstensson, 129 Chancellor
+Oxenstierna, 158 Germany. The list comes from an undated chancery sheet without a user's name. It fits the letters of 1645, **but this is not proven for 1647**:
+Juel's letters of 1648 use another list. For 124 there is other support: the p. 6 entry of the same day, in another cipher, has Torstensson as the man
+they would gladly have.
+
+| | with the list | without it |
+|---|---|---|
+| p. 5 to the King | 7 of 7 | 3 of 7 |
+| p. 5 to the chancellor | 22 of 30 | 18 of 30 |
+| target, with p. 6 (5 of 7) | **34 of 44 = 77.3%** | 26 of 44 = 59.1% |
 
 **Tests.** The key was built on images 7-22 and frozen before its author opened the test pages. Test pages were chosen by image number before
 any image was opened and copied by agents without the key. Controls: 5,000 shuffles inside each table. Pass: at least 0.85 and 0.30 above the
@@ -74,7 +94,7 @@ numbers of image 134 (1653) that look like another cipher; they were left in, as
 author left out; 41 of 97 glosses differ, mostly in spelling or in letters marked unread. Test pages: 131 numbers, 3 differences, all a
 question mark. Files as frozen (in French): `protocol/`, `copies/`, `tools/`, `measure/`; hashes in `FROZEN.sha256`.
 
-**Not checked.** The printed editions of the Broemsebro talks; the originals; the copy of sheet 149, by a person or a second reader. DECODE was
+**Not checked.** The printed editions of the Broemsebro talks; the originals; the two copies of sheet 149, by a person. DECODE was
 searched on 23 December 2026 (Juel, Ulfeldt, Sehested, Christian IV, Rigsarkivet: no record; Denmark, Danish, Copenhagen: none of 1645-1648).
 
 ## Register p. 5, to the chancellor: what changed against version 1 of the reading
@@ -85,5 +105,5 @@ searched on 23 December 2026 (Juel, Ulfeldt, Sehested, Christian IV, Rigsarkivet
   and "holsten" rest on the second one and are no longer counted as verbatim.
 - Count of the 26 cipher words: 18 verbatim (holdis, krigsrad, ok, wilde, de, gierne, hafue, til, general, i, tilsagn, at, bliwe, rigens,
   felther, tage, som, wilde), 4 with a marked repair (sterk, quarter, i, holsten), 1 guess (fylge), 3 holes. Version 1: 14, 4, 3, 5.
-- The codes 124 and 158 stay open in the reading. Hypothesis, not counted: 124 = Torstensson, which is also what sheet 149 has (see above). The p. 6 entry of the same day says the Swedes would gladly have
+- The codes 124 and 158 are read with the list of sheet 149 only (see above): Torstensson, Germany. The p. 6 entry of the same day says the Swedes would gladly have
   him and that he wants to be Marshal of the Realm; in the letters of 1645 the codes 120 and 125 are the generals Wrangel and Koenigsmarck.

@@ -302,8 +302,23 @@
    "technique": [
     "key matching"
    ],
-   "what": "Key of 1645 against the chancery sheet of unit 260610, image 149 (the sister of the sheet in targets/pentz1636), copied by an AI agent without the key, rule hashed first by an author who expected agreement: 9 of 9 index numbers and 72 of 72 letter values equal; best of 5000 shuffles 0.1389. Our filled value II 21 = r is not on the sheet. The sheet's name list has the codes of p. 5; not applied.",
+   "what": "Key of 1645 against the chancery sheet of unit 260610, image 149 (the sister of the sheet in targets/pentz1636), copied by an AI agent without the key, rule hashed first by an author who expected agreement: 9 of 9 index numbers and 72 of 72 letter values equal; best of 5000 shuffles 0.1389. Our filled value II 21 = r is not on the sheet. The name list was left for a second copy.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "control",
+   "technique": [
+    "key matching"
+   ],
+   "what": "Name list of sheet 149 copied again by a new AI agent (39 mixed numbers, rule hashed first): 13 of 13 legible glossed codes of 1645 fit (best of 5000 shuffles 5); the two copies agree without doubt on the six codes of p. 5.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "p. 5: codes 83, 84, 123, 124, 129, 158 read with the list of sheet 149 (Danish chancery, unit 260610 image 149); not proven for 1647, since Juel's letters of 1648 use another list. Count 34 of 44 with the list, 26 of 44 without.",
+   "result": "partial"
   }
  ],
  "outcome": {
@@ -322,14 +337,14 @@
   "class": "read in part",
   "key": "partial",
   "method": "key recovered based on adjacent plaintext",
-  "method_basis": "Three tables rebuilt from the interlinear glosses of the time on letters of the Danish commissioners at Christianopel, 1645 (unit 261575), frozen, and tested on Juel's glossed letters of 1648-53, then applied to the p. 5 passages of the 1647 register. The key was not taken from a key sheet, but it is not new: targets/pentz1636 already had the alphabets and index numbers (chancery sheet, unit 260610 image 150, identified by Malcolm McBratney; key v3), and the sister sheet described there, image 149, agrees with it in full where both have a value. A first single table (12 Nov 2026) came from Juel's letters of 1648. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
+  "method_basis": "Three tables rebuilt from the interlinear glosses of the time on letters of the Danish commissioners at Christianopel, 1645 (unit 261575), frozen, and tested on Juel's glossed letters of 1648-53, then applied to the p. 5 passages of the 1647 register. The key was not taken from a key sheet, but it is not new: targets/pentz1636 already had the alphabets and index numbers (chancery sheet, unit 260610 image 150, identified by Malcolm McBratney; key v3), and the sister sheet described there, image 149, agrees with it in full where both have a value. A first single table (12 Nov 2026) came from Juel's letters of 1648. The six codes of p. 5 come from the name list of that sheet, not from the glosses. The p. 6 passage is in another cipher and was decoded with the addressee's key of the period, found in the archive (see parts).",
   "contribution": [
    "transcription",
    "key recovered"
   ],
-  "fraction_read": 0.591,
+  "fraction_read": 0.773,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count, 23 Dec 2026: p. 5 21 of 37 (king 3 of 7; chancellor 18 of 26 words, 4 codes as holes) plus p. 6 5 of 7 = 26 of 44. Before (22 Dec 2026): 22 of 44. Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
+  "fraction_read_source": "Strict count, 23 Dec 2026, with the six codes of p. 5 read with the list of sheet 149 (Danish chancery, unit 260610 image 149); not proven for 1647, since Juel's letters of 1648 use another list: king 7 of 7, chancellor 22 of 30 (18 of 26 words, 4 of 4 codes), p. 6 5 of 7 = 34 of 44. Without the list: 26 of 44 = 0.591. Before the list: Strict count, 23 Dec 2026: p. 5 21 of 37 (king 3 of 7; chancellor 18 of 26 words, 4 codes as holes) plus p. 6 5 of 7 = 26 of 44. Before (22 Dec 2026): 22 of 44. Strict count, 22 Dec 2026: p. 5 17 of 37 (12 Nov 2026, codes as holes) plus p. 6 5 of 7 (three words, and the codes 86 and 208 from the key's own list; 66 and 60 are probable and count as holes) = 22 of 44. Before: Strict count by the README read bar (integration check, 12 Nov 2026), p. 5 only: 17 cipher words read verbatim (king 3, chancellor 14) of 29 words plus 8 nomenclator code tokens counted as holes = 17 of 37. On the 29 cipher words alone 0.586. The contributor's 0.6 ('estimated', all four passages including p. 115, codes not counted) is theirs.",
   "verification": [
    "contemporary decipherment",
    "matched control",
@@ -381,6 +396,12 @@
     "note": "found, transcribed and identified the chancery key sheet with the three alphabets and nine index numbers (Rigsarkivet unit 260610, image 150), and described its sister sheet, image 149, whose index numbers are placed as in the letters of 1645; in targets/pentz1636, with Claude",
     "date": "2026-11-25",
     "source": "https://github.com/dbourdeau/cyphersolver/pull/974"
+   },
+   {
+    "who": "contemporary",
+    "role": "key or decipherment used",
+    "note": "name list of the chancery sheet, Rigsarkivet unit 260610, image 149 (six codes of p. 5 only)",
+    "date": "undated"
    }
   ],
   "texts": [
@@ -389,13 +410,13 @@
     "label": "p. 5 top, to the King, 20 Nov 1647",
     "transcription": "transcription_king.txt",
     "decryption": "decryption_king.txt",
-    "reading": "reading_king.md",
-    "translation": "translation_king.md",
+    "reading": "reading_king_v2.md",
+    "translation": "translation_king_v2.md",
     "language": "da",
     "state": "read in part",
-    "summary": "Among them 83 and 84 would gladly have 124 as general in 158 again, but he cannot be persuaded.",
-    "note": "One short run inside clear Danish: 3 cipher words, all verbatim ('til general i'), and four open codes (83, 84, 124, 158); 3 of 7 tokens read (codes counted as holes).",
-    "read_share": 0.429,
+    "summary": "The Queen and the Government of Sweden would gladly have Torstensson as general in Germany again, but he cannot be persuaded.",
+    "note": "One short run inside clear Danish: 3 cipher words, all verbatim ('til general i'), and four codes (83, 84, 124, 158) read with the list of sheet 149 (Danish chancery, unit 260610 image 149); not proven for 1647, since Juel's letters of 1648 use another list. 7 of 7 with the list, 3 of 7 without. Kept as read in part. The review below is of version 1, with the codes open.",
+    "read_share": 1.0,
     "reading_review": {
      "grade": "B",
      "by": "integrating session (AI), reading the decryption as sentences against the translation",
@@ -412,15 +433,15 @@
     "translation": "translation_chancellor_v2.md",
     "language": "da",
     "state": "read in part",
-    "summary": "A strong council of war is held; they would gladly have 124 as general in 158; if he could get a promise to become Marshal of the Realm (Rigens Feltherre), it would happen; something with Sparre and quarters in Holstein.",
-    "note": "26 cipher words: 18 verbatim (69.2%), 4 with a marked repair, 1 guess, 3 holes; four codes (123, 124, 129, 158) and six signs open. The first two sentences hold; the last two do not.",
+    "summary": "A strong council of war is held; they would gladly have Torstensson as general in Germany; if he could get a promise to become Marshal of the Realm (Rigens Feltherre), it would happen; something with Oxenstierna and Gustaf Horn; something with Sparre and quarters in Holstein.",
+    "note": "26 cipher words: 18 verbatim, 4 with a marked repair, 1 guess, 3 holes; four codes (123, 124, 129, 158) read with the list of sheet 149 (Danish chancery, unit 260610 image 149); not proven for 1647, since Juel's letters of 1648 use another list; 22 of 30 with the list, 18 of 30 without. Six signs open. The first two sentences hold; the last two do not.",
     "reading_review": {
      "grade": "B",
      "by": "independent AI language-model agent (blind review)",
      "date": "2026-11-12",
      "note": "Review of version 1 (12 Nov 2026); version 2 has not been reviewed. Two of the four sentences hold as Danish (a strong war council is held and they would gladly have 124 as general in 158; he could become Rigens Feltherre); the last two cipher stretches are holes. Read in part is defensible here, not more."
     },
-    "read_share": 0.692
+    "read_share": 0.733
    },
    {
     "doc": "hsehested",
@@ -463,8 +484,8 @@
    },
    {
     "item": "Nomenclator codes (83, 84, 123, 124, 129, 158)",
-    "blocker": "workable",
-    "detail": "Open in the reading. The chancery sheet of unit 260610, image 149, lists all six numbers (christianopel_1645/sheet149/); not applied yet: one copy by an AI agent, not tested on p. 5."
+    "blocker": "no-key-material",
+    "detail": "Read with the list of sheet 149. No code list or glossed letter of 1647 has been found that would prove this list for the register; Juel's letters of 1648 use another."
    },
    {
     "item": "Signs TT, Θ, ∞, Ψ, Δ, Ш on p. 5",
@@ -483,7 +504,7 @@
     "records": "king, chancellor",
     "method": "key recovered based on adjacent plaintext",
     "extent": "partial",
-    "basis": "Three tables rebuilt from the glosses of the time on letters of 1645 and tested on Juel's glossed letters of 1648-53. The alphabets and index numbers were already in targets/pentz1636."
+    "basis": "Three tables rebuilt from the glosses of the time on letters of 1645 and tested on Juel's glossed letters of 1648-53. The alphabets and index numbers were already in targets/pentz1636. The six codes are read with the list of chancery sheet 149, not proven for 1647."
    },
    {
     "label": "p. 6, to Hannibal Sehested",

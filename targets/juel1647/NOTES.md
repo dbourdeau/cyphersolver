@@ -11,10 +11,14 @@ Seen on glossed letters of the Danish commissioners at Christianopel, March-Apri
 identified by Malcolm McBratney (unit 260610, image 150, PR #974), whose `COMPARISON.md` also describes the sister sheet, image 149, with the
 index numbers placed as in 1645; and in key v3 of that target (PR #545). We had first written the contrary, before looking there. New here: its
 use by Juel and the commissioners, the test, and p. 5. A blind copy of image 149 agrees with the key of 1645 on 9 of 9 index numbers and 72 of 72
-letters; its name list also has the six codes of p. 5, not applied to the reading so far. See
+letters. Its name list was copied blind twice; it fits 13 of 13 legible glossed codes of 1645, and both copies agree on the six codes of p. 5 (83 Queen in Sweden,
+84 Government in Sweden, 123 Gustaf Horn, 124 Torstensson, 129 Oxenstierna, 158 Germany). These are now **read with the list of sheet 149**, a chancery
+sheet; not proven for 1647, since Juel's letters of 1648 use another list. See
 `christianopel_1645/README.md` for the key, the tests (first one inconclusive, second one passed: 0.9158 against 0.2551) and the limits.
 Applied to p. 5, it reads "krigsrad", "gierne", "til" and "tilsagn", which were open (`reading_chancellor_v2.md`). Count of p. 5: 21 of 37 (king 3 of 7,
-chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stands at **26 of 44 = 59.1%**, still read in part.
+chancellor 18 of 26 words, 4 codes as holes), was 17 of 37; with p. 6 (5 of 7) the target stood at 26 of 44 = 59.1%.
+**With the six codes read with the list of sheet 149: 34 of 44 = 77.3%** (king 7 of 7, chancellor 22 of 30, p. 6 5 of 7), still read in part.
+The entries under "Remaining gaps" that call these codes and 11, 12, 13 open are of 12 November.
 The "System" section below, `key.tsv`, `key_frozen.tsv` and `validation.tsv` describe the single table of 12 November and are kept as they were.
 
 Read in part, 12 Nov 2026 (PR #457, integrated the same day; written up on the site as juel1647.html): the chancellor
