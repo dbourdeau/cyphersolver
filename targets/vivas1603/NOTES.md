@@ -1,6 +1,18 @@
-# vivas1603: Don Juan Vivas, Spanish ambassador in Genoa, to Philip III, 8 November 1603 (AGS EST,LEG,1432,169): the decipherment of the time found, cipher identified as Cp.39
+# vivas1603: the Spanish embassy in Genoa to Philip III in the cipher Cp.39, three letters: Juan Vivas, 8 November 1603 (AGS EST,LEG,1432,169), and the Count of Binasco, 11 February 1600 (EST,LEG,1430,169 and 170)
 
-**Already solved at the time.** PARES lists the cipher letter as no. 169 and, without linking the two, the chancery's clear copy as no. 61 of the same legajo. The text is theirs; no new reading is claimed. The cipher is one already published: Cp.39 (1595) in Devos's numbering, partly reconstructed by S. Tomokiyo (Cryptiana) and by George Lasry (`targets/sessa1597`). This folder adds the pairing, the transcriptions, a table of 295 values and one held-out test.
+Status: in progress (23 December 2026). One letter is already solved, two are read in part:
+
+| letter | state | strict count |
+|---|---|---|
+| Vivas, 1432,169 | already solved at the time: the chancery's decipherment is 1432,61 | - |
+| Binasco, 1430,169 | read in part | 291 of 379 words (76.8%) |
+| Binasco, 1430,170 | read in part | 104 of 144 words (72.2%) |
+
+The two Binasco letters together: 395 of 523 words (75.5%), under the 80% floor for a finished partial reading. 93 values proposed from context are marked as such in `key.tsv` and do not enter this count; two tests of them were not conclusive, and 81 have never been tested. Everything on these two letters is in `binasco1600/` (`binasco1600/NOTES.md`). The rest of this file is about the Vivas letter and the key.
+
+## The Vivas letter
+
+**Already solved at the time.** PARES lists the cipher letter as no. 169 and, without linking the two, the chancery's clear copy as no. 61 of the same legajo. The text is theirs; no new reading is claimed. The cipher is one already published: Cp.39 (1595) in Devos's numbering, partly reconstructed by S. Tomokiyo (Cryptiana) and by George Lasry (`targets/sessa1597`). For this letter the folder adds the pairing, the transcriptions, a table of 295 values and one held-out test.
 
 ## Documents
 
@@ -23,7 +35,13 @@ These are Standen's claims as Vivas reports them.
 
 Three-digit groups. Without dots: syllables, roughly in alphabetical order by hundreds (183 con, 246 en, 412 le, 589 que, 941 tra). With two dots: words or word beginnings (300: *Inglaterra*, 473: *rey*, 553: *V. Md.*, 579: *pro*). Signs: r-like sign a, K s, barred 7 e, f o, ff n, barred 4 i. An underlined group seems to double its first consonant (409 la, 409_ lla; 412_ lle; 650_ *ssa* in Lasry's table): seen after the test, not used in it.
 
-`key.tsv`: 232 values from cipher images 1-2, frozen before the test. `key_added_after_test.tsv`: 63 more, from the held-out part or, for three, from the published tables. `COMPARE-CP39.txt`: of the learned values, 92 of 103 shared with Tomokiyo's table are equal, 68 of 76 shared with Lasry's; most of the others differ by one letter. 141 values are in neither table.
+`key.tsv` is the one key of this folder, 388 values. Its status column says where each comes from:
+
+- `once`, `attested`: 232 values learned on cipher images 1-2 and frozen before the test (`key_src.txt`).
+- `added after test`: 63 more, from the held-out part or, for three, from the published tables.
+- `proposed`: 93 from the context of the Binasco letters, not validated; two of them are out of use, one `proposed, in conflict` (337:) and one `proposed, withdrawn` (189).
+
+`COMPARE-CP39.txt`: of the learned values, 92 of 103 shared with Tomokiyo's table are equal, 68 of 76 shared with Lasry's; most of the others differ by one letter. 141 values are in neither table.
 
 The same cipher is behind the short passage of the count of Binasco, Genoa, 10 April 1597 (BnF es. 336 no. 52) on Tomokiyo's page: 29 of 33 shared values are equal. So it served the Genoa embassy from 1597 at the latest to the end of 1603. On 4 April 1604 Vivas acknowledges two new ciphers, sent with a royal letter of 14 February and received in Genoa on 19 March 1604, and says he will use them as ordered (AGS EST,LEG,1432,148, PARES 3578169; read on screen on 23 December 2026, no second reader). So this table should not be assumed to hold for his letters after March 1604.
 
@@ -51,9 +69,9 @@ DECODE's public list of records (10,106 entries, metadata only, copy of 23 Decem
 ## Erratum
 
 23 December 2026, 02:36 (Paris time), written after the test score was known. `clear_learn.txt` has "havia su amo"; the image (EST,LEG,1432,61, image 1, line 26) has "haria". The file is hashed in `FREEZE.txt` and is left as it is.
-The key does not change: the cipher has 336 626 r at 2.8, ha-ri-a, and `key.tsv` already gives 626 = ri, from seven places. The line is in the learning half, so the test score is not affected either. `binasco1600`, which uses this table, is not affected.
+The key does not change: the cipher has 336 626 r at 2.8, ha-ri-a, and `key.tsv` already gives 626 = ri, from seven places. The line is in the learning half, so the test score is not affected either. The reading in `binasco1600/`, which uses this table, is not affected.
 The error was found by a check of ten lines drawn at random, made against the images by a new agent: no difference on 71 cipher signs, one on 39 words of the clear.
 
 ## Files
 
-`cipher.txt`, `clear_learn.txt`, `clear_test.txt`: transcriptions. `learn.py` then `learn2.py`: alignment (the second, with length priors, is the one used; the key was then settled by hand). `score.py`: the measure, reading `key_src.txt`. `published_cp39.txt`: the published values, typed for comparison.
+`cipher.txt`, `clear_learn.txt`, `clear_test.txt`: transcriptions. `learn.py` then `learn2.py`: alignment (the second, with length priors, is the one used; the key was then settled by hand). `score.py`: the measure, reading `key_src.txt`. `published_cp39.txt`: the published values, typed for comparison. `key.tsv`: the key, with a status for each value. `binasco1600/`: the two letters of 1600.

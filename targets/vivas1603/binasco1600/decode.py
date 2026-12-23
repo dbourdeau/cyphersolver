@@ -1,6 +1,7 @@
 import re,sys
-key=dict(l.rstrip('\n').split('\t')[:2] for l in open('key.tsv') if l[0]!='#')
-if len(sys.argv)>1: key.update({a:'<'+b+'>' for a,b in (l.rstrip('\n').split('\t')[:2] for l in open(sys.argv[1]) if l[0]!='#')})
+R=[l.rstrip('\n').split('\t') for l in open('../key.tsv')][1:]  # code, value, n_learning, status, note
+key={r[0]:r[1] for r in R if not r[3].startswith('proposed')}
+if '--proposed' in sys.argv: key.update({r[0]:'<'+r[1]+'>' for r in R if r[3].startswith('proposed')})
 for l in open('cipher.txt'):
     if l[0]=='#': continue
     r,_,b=l.strip().partition(' ')

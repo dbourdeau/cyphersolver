@@ -1,6 +1,6 @@
 # The Count of Binasco, ambassador in Genoa, to Philip III, two cipher letters of 11 February 1600 (AGS EST,LEG,1430,169 and 170)
 
-**Read in part, with a key taken from another letter.** The cipher is Cp.39 (1595). The table comes from `vivas1603`, where it was drawn from a letter of 1603 and its decipherment of the time. Applied unchanged, it covers 85% (no. 169) and 82% (no. 170) of the groups. We have found no earlier decipherment of these two letters. That does not show that none exists.
+**Read in part, with a key taken from another letter.** The cipher is Cp.39 (1595). The table comes from the parent folder, `vivas1603`, where it was drawn from a letter of 1603 and its decipherment of the time. Applied unchanged, it covers 85% (no. 169) and 82% (no. 170) of the groups. We have found no earlier decipherment of these two letters. That does not show that none exists.
 
 ## The pieces
 
@@ -18,7 +18,7 @@ Pedro González de Mendoza, Count of Binasco (*Vinasco* in the docket), signs bo
 A: the French ambassador on his way to Rome, "mos de Lencur", stopped in Genoa from 6 February. Binasco reports their talk: the thanks owed to the Pope for the dissolution of Henri IV's marriage, Saluzzo, the French king's revenue, the peace between Spain and England, the marriage with Maria de' Medici. He warns that some in Genoa would like a resident French ambassador, and recalls the matter of Finale.
 B: Baron Becaria's entry into the fief of "Campi", Finale, Juan Ambrosio Doria, and why the ambassador avoided the Grand Duke. He left by land on 8 February.
 
-Lencur is probably Charles de Neufville d'Halincourt, sent to Rome by Henri IV in early 1600. This is our identification, from the name and the errand; we have not checked it against a source.
+Lencur is almost certainly Charles de Neufville, sieur d'Alincourt (Halincourt). On 11 January 1600 Henri IV wrote to the Doge and governors of Genoa that he was sending "le sr d'Alincourt" to Rome by way of their city, and asked for one of their galleys to fetch him at Antibes (*Recueil des lettres missives de Henri IV*, vol. V, p. 199, [archive.org](https://archive.org/details/recueildeslettre05henr), page image seen on 23 December 2026). No. 169 has Lencur arrive in Genoa by galley. On 22 March the king thanked Genoa for the welcome and the galley (same volume, pp. 214-215, read in the automatic text only). The letter of 11 January gives no first name; "Charles de Neufville" is ours. The cipher form itself stays uncertain: "cur" is code 189, withdrawn below.
 
 ## Measure
 
@@ -33,7 +33,7 @@ Bars: coverage 0.70, score -3.20, above every shuffled key, and mean + 0.35.
 
 Second transcription by another agent, without key or text: 904 of 905 groups equal. The one difference is a sign described in other words. The second agent also kept two marks (A1.1, B1.19) that we take for struck groups, and a small loop (A2.13). It was made from the same enlarged crops as the first. Its list of doubtful signs reached the first transcriber before pages A2 and B were typed.
 
-## What is sure and what is no
+## What is sure and what is not
 
 | | words | every group from the frozen key | with a proposed or doubtful group | with an open group |
 |---|---|---|---|---|
@@ -87,14 +87,15 @@ Seen after the score: the first is a near miss, and its first groups give "escri
   - All 117 records of legajo 1430 that name Binasco were seen in title and date. Four are of February 1600: no. 168 (3 February), 169 and 170 (11 February), 171 (28 February).
   - Of the records that name Binasco and Philip III, 14 contain "Descifrada" (nos. 39, 40, 171, 172, 175, 178-182, 186, 192, 206, 213) and none is dated 11 February. "Descifrado" with Binasco: none. "Copia": two, neither from February 1600 (1429,170 and 1430,51).
   - Records and first pages opened: 168, 171, 173, 174. 171 is the clear copy of a letter of 28 February; 173 is in clear; 168 (3 February) is partly in cipher, with no decipherment on its first page; 174 (20 March) is partly in cipher with a decipherment in the margin. None gives the text of 169 or 170. The dockets of 169 and 170 do not mention one.
-  - Limit: the records do not always say that a piece is in cipher or deciphered (168, 174, and 1432,61 in `vivas1603`). The pieces of the legajo under other names were not opened.
+  - Limit: the records do not always say that a piece is in cipher or deciphered (168, 174, and 1432,61 in the parent folder). The pieces of the legajo under other names were not opened.
 - This repository, its pull requests and issues: only the catalogue row and the PARES search lists.
 - DECODE's public list (10,106 entries, metadata only, copy of 23 December 2026): no entry for Binasco or legajo 1430.
 - Cryptiana, `spanish3.htm`: Cp.39, and a short passage of a Binasco letter of 1597; not these letters. Two web searches: nothing.
-- Not consulted: Devos 1950; editions of French or Spanish correspondence of 1600.
+- Print, searched on 23 December 2026 after the scores were known, neither letter found: archive.org's full-text index for the Count of Binasco, and the automatic text of the *Lettres missives* of Henri IV (vols. IV-V), the letters of d'Ossat (two editions), the *Négociations diplomatiques de la France avec la Toscane* (vols. IV-V), Cabrera de Córdoba, Muoni's *Binasco* and Casoni. The automatic text has errors, so a miss is not proof.
+- Not consulted: Devos 1950; Spanish editions that are not online.
 
 ## Files
 
-`cipher.txt`, `transcription2.txt`: the two transcriptions. `key.tsv`: the frozen key. `key_proposed.tsv`: values proposed afterwards. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group. `values_status.tsv`: status of each proposed value. `check_doria/`: the check before the third test (`check0_groups.txt` has one trailing space; it is hashed, so left as it is). `test183/`: the second test (`align3.py`, run beside copies of the two key files). `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two key files). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key.tsv ../../lang/lexicons/es.json.gz cipher.txt A`.
+`cipher.txt`, `transcription2.txt`: the two transcriptions. The key is `../key.tsv`, the only one to use; its status column marks the 93 values proposed here. `key_frozen.tsv` (the 295 values as frozen, called `key.tsv` in `FREEZE.txt`, the protocols and the scripts of the tests; same bytes, SHA-256 e9955086...) and `key_proposed.tsv` (the 93 as first proposed) are kept only because they are hashed and the tests read them. `reading_es.md`, `reading_en.md`: text and translation. `words.txt`, `words.py`: word division and count. `decode.py`: group by group (`--proposed` adds the proposed values). Both read `../key.tsv`. `values_status.tsv`: status of each proposed value. `check_doria/`: the check before the third test (`check0_groups.txt` has one trailing space; it is hashed, so left as it is). `test183/`: the second test (`align3.py`, run beside copies of the two hashed key files, `key_frozen.tsv` under the name `key.tsv`). `test174/`: the test on no. 174 (`python3 align2.py cipher174_final.txt gloss174.txt`, beside copies of the two hashed key files, `key_frozen.tsv` under the name `key.tsv`). `lm.py`, `measure.py`: the measure, run as `python3 measure.py key_frozen.tsv ../../../lang/lexicons/es.json.gz cipher.txt A`.
 
 Images: Origen de los datos: Ministerio de Cultura (España), Archivo General de Simancas, PARES. None is reproduced here.
