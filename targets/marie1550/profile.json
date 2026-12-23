@@ -1,0 +1,288 @@
+{
+ "schema_version": 1,
+ "target": "marie1550",
+ "title": "Mary of Hungary (30 March and 22 April 1550) and Maximilian and Maria (4 August 1550) to Simon Renard: cipher passages in Besançon, Ms Granvelle 71",
+ "documents": [
+  {
+   "id": "h22apr",
+   "read": "read",
+   "shelfmark": "Bibliothèque municipale de Besançon, Ms Granvelle 71, ff. 102v-103r",
+   "date": "22 April 1550",
+   "year": 1550,
+   "country": "Holy Roman Empire",
+   "route": "Mary of Hungary (Brussels) -> Simon Renard (France)",
+   "places": {
+    "from": "Brussels",
+    "to": "France"
+   },
+   "language": "French",
+   "pages": 2,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "separate paragraph"
+    ],
+    "source": "Contemporary or early decipherment on the page.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 164,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_1550-04-22.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 23 Dec 2026",
+    "image_quality": "good",
+    "notes": "Two transcriptions, the second blind; 143 of 150 signs equal on the eight lines both read; one further line first read by the second reader."
+   }
+  },
+  {
+   "id": "s4aug",
+   "read": "read in part",
+   "shelfmark": "Bibliothèque municipale de Besançon, Ms Granvelle 71, f. 124r",
+   "date": "4 August 1550",
+   "year": 1550,
+   "country": "Holy Roman Empire",
+   "route": "Maximilian and Maria, regents of Spain (Valladolid) -> Simon Renard (France)",
+   "places": {
+    "from": "Valladolid",
+    "to": "France"
+   },
+   "language": "Spanish",
+   "pages": 1,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Contemporary or early decipherment on the page.",
+    "partial": false
+   },
+   "length": {
+    "tokens": 115,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_1550-08-04.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 23 Dec 2026",
+    "image_quality": "good",
+    "notes": "Two transcriptions, not reconciled sign by sign; the first reader had seen the marginal decipherment."
+   }
+  },
+  {
+   "id": "k30mar",
+   "read": "read in part",
+   "shelfmark": "Bibliothèque municipale de Besançon, Ms Granvelle 71, ff. 97r-98r",
+   "date": "30 March 1550",
+   "year": 1550,
+   "country": "Holy Roman Empire",
+   "route": "Mary of Hungary -> Simon Renard (France)",
+   "places": {
+    "from": "Brussels",
+    "to": "France"
+   },
+   "language": "French",
+   "pages": 3,
+   "cleartext_in_document": "separate passages",
+   "plaintext": {
+    "location": [
+     "margin"
+    ],
+    "source": "Contemporary or early decipherment on the page.",
+    "partial": true
+   },
+   "length": {
+    "tokens": 698,
+    "unit": "symbols",
+    "measured": true,
+    "file": "transcription_1550-03-30.txt"
+   },
+   "transcription": {
+    "by": "llm from images",
+    "source": "Claude (Opus 5.6) for Brice Dudout, 23 Dec 2026",
+    "image_quality": "good",
+    "notes": "One transcription, made with the marginal decipherment in view; used to build the key."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "syllabic",
+   "nomenclator"
+  ],
+  "summary": "The Imperial cipher of Jean de Saint-Mauris published by Pierrot et al. (HistoCrypt 2023): a sign per letter, a sign per consonant plus vowel mark (none = e, dot below a, dot above i, line below o, dot at left u), signs for double consonants, nulls.",
+  "symbol_kind": "symbols",
+  "distinct_symbols": 80,
+  "diacritics": {
+   "used": true
+  },
+  "homophones": {
+   "used": true
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "syllables"
+   ]
+  },
+  "nulls": {
+   "present": true
+  },
+  "key_order": "partly alphabetical",
+  "word_division": "none",
+  "notes": "Key re-derived from the letter of 30 March before the published table was found; same structure, signs compared by eye."
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "in archive",
+   "where": "Decipherment on the page of each letter; key: Pierrot, Desenclos, Gaudry, Zimmermann, HistoCrypt 2023, fig. 3.",
+   "found": "before attempt",
+   "used": true
+  },
+  "inputs": [
+   "images",
+   "cleartext context"
+  ],
+  "attack": "archive decipherment",
+  "human_role": "Brice Dudout directs the agents that did the work; no person has checked the signs.",
+  "tools": [
+   "difflib comparison script",
+   "web search"
+  ],
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "sessions": 1,
+  "first_date": "2026-12-23",
+  "last_date": "2026-12-23"
+ },
+ "solution": [
+  {
+   "date": "2026-12-23",
+   "kind": "transcription",
+   "what": "30 March letter transcribed and aligned with its marginal decipherment; key frozen by SHA-256.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "22 April letter decoded with the frozen key before the note at its foot was opened: 0.915 against the whole note (blind second reader 0.934), best of 2,000 shuffled keys 0.326; bar 0.85.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "plaintext matching"
+   ],
+   "what": "4 August letter with the same frozen key: 0.807 against the marginal decipherment, below the bar of 0.85; 19 sign types were not in the key. Transcriber had seen the marginal text.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Cipher found to be the one published by Pierrot et al. (HistoCrypt 2023); its values used for signs missing from the frozen key. DECODE public list: no record of these letters.",
+   "result": "worked"
+  }
+ ],
+ "outcome": {
+  "method": "key recovered based on adjacent plaintext",
+  "method_basis": "Key built from the 30 March letter and its marginal decipherment, tested on the 22 April letter, completed with the published table.",
+  "contribution": [
+   "transcription",
+   "catalogue correction"
+  ],
+  "class": "already solved",
+  "fraction_read": 0.966,
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md, letters of 22 April and 4 August: 87 words split at spaces, 3 not sure (envoi[ez], se, havia). The 30 March letter is not counted.",
+  "key": "partial",
+  "first_break": false,
+  "gaps": [
+   {
+    "item": "one sign in 124r.2 and the value of the sign after it",
+    "blocker": "open-codes",
+    "detail": "the margin has 'se havia'; the first sign has no value, the second is read ge"
+   },
+   {
+    "item": "end of envoi[ez], 102v.2",
+    "blocker": "illegible",
+    "detail": "covered by a scrap of paper"
+   }
+  ],
+  "verification": [
+   "contemporary decipherment",
+   "key confirms"
+  ],
+  "provenance": "mixed",
+  "notes": "No image of the library is reproduced.",
+  "texts": [
+   {
+    "doc": "h22apr",
+    "label": "Mary of Hungary to Renard, 22 April 1550",
+    "transcription": [
+     "transcription_1550-04-22.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "language": "fr",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "The regent has received the French crown and half-crown Renard sent, has ordered them assayed, and asks whether many more will be struck.",
+    "state": "read",
+    "read_share": 0.978
+   },
+   {
+    "doc": "s4aug",
+    "label": "Maximilian and Maria to Renard, 4 August 1550",
+    "transcription": [
+     "transcription_1550-08-04.txt"
+    ],
+    "decryption": [
+     "decryption.txt"
+    ],
+    "language": "es",
+    "reading": "reading.md",
+    "translation": "translation.md",
+    "summary": "The regents of Spain thank Renard for news of what the French discuss and of what was said to be promised to Albret for the enterprise of Navarre.",
+    "state": "read in part",
+    "read_share": 0.952
+   }
+  ],
+  "key_file": [
+   "key.tsv",
+   "key_additions.tsv"
+  ],
+  "credits": [
+   {
+    "who": "contemporary",
+    "role": "prior solution",
+    "note": "Decipherments written on the three letters",
+    "source": "Ms Granvelle 71, ff. 97r-98r, 103r, 124r"
+   },
+   {
+    "who": "pierrot",
+    "role": "prior solution",
+    "note": "Published the key with Desenclos, Gaudry and Zimmermann",
+    "date": "2023",
+    "source": "HistoCrypt 2023, doi:10.3384/ecp195704"
+   },
+   {
+    "who": "dudout",
+    "role": "transcription",
+    "note": "Sign transcriptions, match with the published cipher, catalogue corrections (Claude for Brice Dudout)",
+    "date": "2026-12-23",
+    "source": "this folder"
+   }
+  ]
+ }
+}
