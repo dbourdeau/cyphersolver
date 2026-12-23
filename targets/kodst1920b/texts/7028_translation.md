@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Polish Military Mission in Sevastopol, 27 June 1920: Kod St I cipher telegram 26332 (Sz. No. 26332/II) on policy toward Ukrainians and Galicians and repetition of garbled telegrams (CAW-WBH I.301.8.640/4 p. 52, catalogue 7028)
+
+In reply to [...] [...] no. [...]0. [...] [...] the Ukrainians, continue not to [...] the [...] stance while [...]ing [...]. With respect to the Galicians from Bała[...]'s [...], do not commit yourself. [...] [79] [...] of 4 June [...] must be repeated. Your telegram no. [...] no. 8[...] was not [...]; it must be [...].

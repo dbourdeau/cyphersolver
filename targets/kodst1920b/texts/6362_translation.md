@@ -1,0 +1,3 @@
+# Translation: Gen. Rozwadowski (NDWP) to Polish Military Mission in Paris, 11 December 1920: 5-digit-packed Kod St I cipher telegram 55650 (Sz. No. 57334/II) on demobilization rather than disarmament of Kaunas and Wilno forces (CAW-WBH I.301.8.640/2 p. 13, catalogue 6362)
+
+In reply to your no. 3[...]/a of [...] November. The action conducted by [...] regarding the [...] of [...] front in Lithuania and [...] the [...]ment in Warsaw of a base for [...] and Wilno [...] in accordance with the [...] of the Supreme Command. Efforts must be made so that demobilization - and not disarm[...] - of both the Kaunas [...] [...] and the Wilno [...] be ordered for [...] belligerent sides [...].

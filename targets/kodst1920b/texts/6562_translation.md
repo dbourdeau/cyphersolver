@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Bucharest, 25 August 1920: 5-digit-packed Kod St I cipher telegram 36553a (Sz. No. 37478/II) on conditional future transit of two Ukrainian divisions in case of peace with Soviet Russia (CAW-WBH I.301.8.640/6 p. 64, catalogue 6562)
+
+In reply to [...] no. [16]97, you are informed: [...] 2 Ukrainian divisions to [...]sa is currently imposs[...] owing to the [...] of the [...] front. This would become possible in the [...] that peace were concluded with Soviet Russia, and to that end preliminary preparations [...] be made with the Romanian government [...].

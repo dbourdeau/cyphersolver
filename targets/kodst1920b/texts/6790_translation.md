@@ -1,0 +1,3 @@
+# Translation: NDWP Division II to Polish Military Attaché in Budapest, 12 February 1920: 4-digit Kod St I cipher telegram Ew/4 No. 3893/II authorizing participation of the Polish envoy and military attaché provided no political demonstration occurs (CAW-WBH I.301.8.652/2 pp. 5-6, catalogue 6790)
+
+In reply to your telegram No. [...] of [10]/2. [...] the envoy and attaché are invited, and provided the envoy [...] it appropriate, they should [...] part. The Ministry of [...] [...] on [6]/2 to the [...] in Budapest a telegram of the following [...]: "[...] taking part in [...], [...] there will be no [...] demo[...]." A reply regarding [...] wishes will follow.

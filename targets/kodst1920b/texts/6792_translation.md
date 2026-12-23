@@ -1,0 +1,3 @@
+# Translation: Gen. Stanisław Haller (NDWP) to Capt. Myszkowski in Riga, 14 February 1920: 4-digit Kod St I radio-telegram Ew/6 No. 5343/II consenting to passage of Gen. Bułak-Bałachowicz's detachment and avoiding friction with Latvia and Estonia (CAW-WBH I.301.8.652/2 p. 12, catalogue 6792)
+
+In reply to No. 3[...] and No. [4]25. The Supreme Command agrees to the [...] of Bałachow[...] with his detachment, [...] on condition of [...] [...] on [...] [...] [...] a Ukrainian detachment. [...] exact information on the [...] and composition of the detachment, [...] toward this matter of Latvia and Estonia. Misunderstandings with those states [...]; in the event of Ba[...] agreement, further instructions will follow.

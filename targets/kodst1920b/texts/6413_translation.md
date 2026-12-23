@@ -1,0 +1,3 @@
+# Translation: Gen. Kuliński (NDWP) to Col. Matuszewski in Riga, 30 December 1920: 5-digit-packed Kod St I cipher telegram 59696 (Sz. No. 58969/II) on Ministry of Military Affairs review of delegates' stance and Habicht's role as POW and anti-epidemic expert (CAW-WBH I.301.8.640/2 p. 49, catalogue 6413)
+
+In reply to report No. 8. The question of the delegates' stance was [...] by the Ministry of Military Affairs. [...] sent [...] the following telegram: "Habicht [...] [...] an expert [...] on [...] prisoners of war [...] Supreme Command, as well as on combating [...]." [...] the state of [...] affairs [...]. Upon receipt of a reply on these [...], [...] will also be communicated immediately.

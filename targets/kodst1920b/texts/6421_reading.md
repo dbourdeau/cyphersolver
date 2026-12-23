@@ -1,0 +1,5 @@
+# Reading — Catalogue #6421 (`kodst1920no57564`)
+
+## Reading
+
+Bolszewicy w [...]u za oddział[...] Bałachowi[...] w[...]yli dnia [...] [...] do strefy neutralne[j], [...]jąc do [...]. [...]o[...]. Po [...] [...]ek oddziałów Ba[...][...]cza na naszą granic[ę] [...]wą bolszewicy [...] na linj[...]e. [...] grudnia [...] granicę w rejonie [...]nkow[...] oddział [...]i w sile 30 oficerów i [...] żołnierzy i został rozbrojo[ny]. Dnia 8 [...] bolszewick[...]y jedny[m] [...]em piechot, jedny[m] [...]em kawaleri i 1 [...]em pancerny[m] zajęli [...][...]kow[...] i [...] że ma zamiar [...] [...]c[...]i w Remeji. Dowództwo 2 armj wysłało protest do Mińsk [...], [...]municatio [...]. Na przedpol 3 armj sowiec. W pasie neutralny[m] bolszewicy z[...] [...] komitety [...]e przy który[ch] [...][...] się [...]zy [...]ci [...] [...] [...] [...]om. [...]stin [...] [...] w Genewie Wal[...] [...] [...]ł żądanie odwołania Char[...]y i [...]enia plebiscytu Wiln [...], [...][...]c w[...][...]iem wojsk bolszewickich na teren plebiscytow. [...]nie [...]ono. Raport nr [...][...].
