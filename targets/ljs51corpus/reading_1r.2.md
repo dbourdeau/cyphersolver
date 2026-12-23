@@ -842,8 +842,8 @@ Five routes worked through (2 Dec 2026, night). None of them gave verse 2.
    loop, which is the build and the proportion of the ل sign (0.45-0.66; 4.3, 4.6, 5.10). Its red letter is a small
    hook: classifier ر 0.24, ل 0.09; an earlier blind reader gave ل, ن, ك. So by sign 5.2 is ل (medium), by red ر
    (weak). This reverses H25 of the 1 Dec rounds ("5.2 is the ر sign of 2.8"), which was judged without the
-   proportions. With ل the second word is ش ل ي [ف/ب], no Arabic word; حليف, صليب, جليل and the like would need 5.1
-   or 5.4 changed as well, against their red letters. شريف is kept in the proposal line as the only word, and its
+   proportions. With ل the second word is ش ل ي [ف/ب] (شليف is attested for a load of straw, see the 18 Dec update in NOTES.md). حليف, صليب, جليل and the like would need 5.1
+   or 5.4 changed as well, against their red letters. شريف is kept in the proposal line as a possibility, and its
    grade drops from medium to low: sign and word disagree at 5.2.
 3. Word dividers recounted on lines 4-7 (`solve_1r2/line4_dividers.jpg` to `line7_dividers.jpg`): every mark of
    three dots over a stem was counted afresh. Line 4: after 4.1, 4.4, 4.6 and 4.11 is itself a divider. Line 5:

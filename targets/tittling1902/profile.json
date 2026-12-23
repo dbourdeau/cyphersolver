@@ -156,6 +156,13 @@
       "kind": "verification",
       "what": "Verification by Brice Dudout (issue #2589, with Claude agents; blind transcription first, then key.tsv, then the repository files): lines 1-6 and initials, about 148 signs; 139/148 signs at first reading, 145 with doubtful signs; 24 of 33 comparable words identical at first reading, 30 compatible; the 3 raw disagreements (the hook in angekommen, dfl \"die\", kfaa \"kimm\") resolved in the repository's favour on enlargement; word 14 left unread (the image fits nlih, not nscu \"noch\"). No key value changed. Image hash matches (a92e81e2...).",
       "result": "worked"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "transcription",
+      "technique": ["contextual inference"],
+      "what": "Word 14 re-examined at 3-6x (Claude Opus 5.5): the tall stem of its bowl is the descender of the g of Tfttefng on the line above; without it the word reads nhn (nun) or nhr (nur). Proposed for review (word14_crop.jpg), not adopted.",
+      "result": "partial"
     }
    ],
   "outcome": {"validation": {"date": "2026-12-11", "model": "de-modern", "file": "validation.tsv", "tokens": 142, "types": 20, "tokens_per_type": 7.1, "score": -2.042, "nulls": {"random keys": {"n": 200, "mean": -7.035, "sd": 0.541, "max": -5.734, "z": 9.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -3.897, "sd": 0.177, "max": -3.584, "z": 10.5, "p": 0.1429}}, "power": -2.786, "verdict": "pass", "notes": "claimed per-occurrence score -2.042; polyphony 0.0; 10 unread tokens left out; annealer on the real text from random keys reached -2.786"}, 
