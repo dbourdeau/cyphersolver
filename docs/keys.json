@@ -1,5 +1,10 @@
 {
  "keys": [
+  {"id": "k-enriquez1932", "label": "Enríquez-Calles, 1932: 16 signs from the telegram of 30 April", "kind": "rebuilt here", "by": "Andrew Aymeloglu (with AI models)", "year": 1932, "note": "From the cipher copy MX CM_CFCE_0020_0560_9, PDF p. 112, and the clear copy MX CM_CFCE_0020_2298, PDF p. 43. CH is one sign; U stands for X and J. targets/enriquez1932/key.tsv."},
+  {"id": "k-tamez-calles", "label": "Key sheet “Sr. E. Tamez con el Sr. Gral Calles. Exclusiva” (MX CM_CFCE_0020_1065, PDF p. 36)", "kind": "archive key", "by": "maker not recorded", "year": 1920, "note": "One letter for one letter, 26 values. The year is that of the telegram, which is probable only; the archive dates the file to 1923-1924. targets/tamez1920/key.tsv."},
+  {"id": "k-laubenstein1908", "label": "Signs of the postcard to Guinevere Laubenstein, 1908", "kind": "rebuilt here", "by": "Vincent Johansson (OrjanLax345)", "year": 1908, "note": "22 signs for 22 letters: A to I are the figures 1 to 9, the rest punctuation marks and small signs. targets/laubenstein1908/key.tsv."},
+  {"id": "k-aguilar1915b", "label": "Aguilar–Galindo, 30 January 1915: four alphabets starting R, Z, O, J", "kind": "rebuilt here", "by": "Bernardo Montalvo (with Claude)", "year": 1915, "note": "Numbers 1-26, 27-52, 53-78 and 79-100 (00 = 100), each a to z in order. Same build as aguilar1915, other starting letters. targets/aguilar1915b/key.tsv."},
+  {"id": "k-kassel1594", "label": "Kassel alchemical heading, 4° Ms. chem. 60[5,2 f. 1r: 21 signs for 19 letters", "kind": "rebuilt here", "by": "Jakub Frąckiewicz (with Gemini)", "year": 1594, "note": "Simple substitution in invented and alchemical signs; year from an entry on f. 27r. targets/kassel1594/key.tsv."},
   {"id": "k-luo-g1556", "label": "Luo's cipher G (1556): syllabic cipher of Philip II and Juana of Austria's regency", "kind": "scholar's key", "by": "Wanruo Luo", "year": 1556, "found": 2025, "note": "Reconstructed table printed by Luo, Estudios Románicos 34 (2025), p. 112: a numeral base gives the vowel, a dot or stroke the consonant, with single-letter homophones, doubles, nulls and a nomenclator of Latin-looking words. The same system as Tomokiyo's Suárez de Figueroa cipher (1556) and Meister (1906) p. 217. Applied here with homophones from Tomokiyo, Meister and the panel (targets/philip1556/key_G.tsv)."},
   {"id": "k-armylist-titlepage", "label": "Title page of the annual Army List (A List of the General and Field Officers, London, J. Millan), lines 1-29, as the Haldimand-Clinton spelling key (line, letter)", "kind": "contemporary key", "by": "Haldimand and the British commanders-in-chief at New York; page identified by Andrew Beling with AI agents, 12 Nov 2026", "year": 1782, "note": "Haldimand describes the line-letter rule in his key sheet (LAC MG21 B.147 pp. 402-405); the page is the 1778 edition's (Internet Archive listofgeneralfie00grea). Spells the 1779 and 1782 letters between New York and Quebec (targets/carleton1782/key/armylist_titlepage_1778.txt)."},
   {"id": "k-carleton1782-codes", "label": "New York headquarters word codes of 1782, a code sheet in 24 letter columns (row-column, the column being the word's first letter), 174 codes rebuilt", "kind": "rebuilt here", "by": "cyphersolver (Andrew Beling, with AI agents)", "year": 1782, "note": "Rebuilt by aligning the ciphers of Clinton (22 Feb 1782) and Carleton (6 and 25 Sep 1782) with the clear copies kept at Quebec; frozen from the February letter, it predicted 55 of 58 codes of the 25 September letter. The sheet itself is not found (targets/carleton1782/key/word_codes.tsv)."},
@@ -10068,6 +10073,11 @@
   }
  ],
  "links": [
+  {"key": "k-enriquez1932", "target": "enriquez1932", "how": "partial", "note": "37 of 41 letters, 5 of 8 cipher words; H, T and D are not in the April telegram and E does not fit in one word."},
+  {"key": "k-tamez-calles", "target": "tamez1920", "how": "read unchanged", "note": "18 of 22 cipher words; the first letter of inteligencia departs from the key (Q for K)."},
+  {"key": "k-laubenstein1908", "target": "laubenstein1908", "how": "rebuilt from", "note": "Recovered from the ciphertext alone; 37 of 37 words."},
+  {"key": "k-aguilar1915b", "target": "aguilar1915b", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 37 of 39 cipher words."},
+  {"key": "k-kassel1594", "target": "kassel1594", "how": "rebuilt from", "note": "Key recovered from the ciphertext alone; 26 of 26 cipher words."},
   {"key": "k-luo-g1556", "target": "philip1556", "how": "adapted", "note": "90 of 96 cipher words of the 30 July 1556 panel; Luo's table with single-letter homophones added from Tomokiyo, Meister and the panel, controlled by Lobo Cabrera's printed quotation"},
   {"key": "k-armylist-titlepage", "target": "carleton1782", "how": "read unchanged", "note": "the spelled words of all five letters (1779 with its own count of lines 1, 6 and 9)"},
   {"key": "k-carleton1782-codes", "target": "carleton1782", "how": "rebuilt from", "note": "the word codes of the three 1782 headquarters letters, rebuilt from the clear copies and tested on the 25 Sep letter (55 of 58)"},
@@ -16962,6 +16972,10 @@
   }
  ],
  "source_links": [
+  {"source": "s-cyphersolver", "key": "k-enriquez1932"},
+  {"source": "s-cyphersolver", "key": "k-laubenstein1908"},
+  {"source": "s-cyphersolver", "key": "k-aguilar1915b"},
+  {"source": "s-cyphersolver", "key": "k-kassel1594"},
   {"source": "s-luo", "key": "k-luo-g1556"},
   {"source": "s-cyphersolver", "key": "k-carleton1782-codes"},
   {"source": "s-cyphersolver", "key": "k-sanguszko1771"},

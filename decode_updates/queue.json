@@ -1,6 +1,28 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "enriquez1932": {
+   "skip": "No DECODE record found (catalogue vetting of 21 Dec 2026, full DECODE dump), so there is nothing to correct. HOLD: do not send the transcription, key or reading until the contributor agrees (Andrew Aymeloglu, PR #3400).",
+   "writeup": "https://cyphersolver.com/enriquez1932.html"
+  },
+  "tamez1920": {
+   "skip": "No DECODE record found (catalogue vetting of 21 Dec 2026, harvested DECODE dump), so there is nothing to correct. HOLD: do not send the transcription or reading until the contributor agrees (Andrew Aymeloglu, PR #3400).",
+   "writeup": "https://cyphersolver.com/tamez1920.html"
+  },
+  "laubenstein1908": {
+   "writeup": "https://cyphersolver.com/laubenstein1908.html",
+   "skip": "On HCPortal (1499); no DECODE record is named in the notes.",
+   "consent": "OrjanLax345 allows DECODE use of the transcription, key and reading, MIT License (issue #3296); the image belongs to HCPortal"
+  },
+  "crimea1920no10": {
+   "skip": "No DECODE record found for CAW-WBH I.301.8.655/3 p. 104 (catalogue vetting, 16 Dec 2026). Target in progress, transcription to be corrected. HOLD: do not send until the contributor agrees (Feng-Yi (Hamilton) Wang, PR #3367)."
+  },
+  "aguilar1915b": {
+   "skip": "No DECODE record is named in the notes; DECODE was not searched live. HOLD: do not send until the contributor agrees (Bernardo Montalvo, issue #3265)."
+  },
+  "kassel1594": {
+   "skip": "No DECODE record for Kassel 4° Ms. chem. 60[5,2 in the stored DECODE lists (catalogue vetting, 21 Dec 2026; the live site was not searched). HOLD: do not send until the contributor agrees (Jakub Frąckiewicz, PR #3390)."
+  },
   "hm1648": {
    "skip": "No DECODE record found for this letter by reference or names (catalogue vetting of 12 Dec 2026; the live site was not searched again), so there is no edit to send."
   },
@@ -20439,7 +20461,7 @@
   },
   "penaranda1649": {
    "writeup": null,
-   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time. One letter that has none, letter E of PARES 3939339, is read in part (76.0 % sure words, under ... No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
+   "skip": "Round-18 intake (20 Dec 2026): target touched by the PRs merged since 870eec314a1 and had no queue entry. Status: in progress. Key extension, frozen and measured once, not read: every letter used in the measure already carries its decipherment of the time. One letter that has none, letter E of PARES 3939339, is read in part (850 of 897 sure words, 94.76 %, on 23 Dec 2026; under the 95 % bar). No DECODE record named in the target files. Nothing is built for DECODE yet: before sending, check each record's metadata against NOTES.md and add a records block (fields, reading, key) as the writeup skill describes.",
    "hold": "HOLD: contributed work (Brice Dudout; see the profile credits) not cleared for DECODE. Do not send transcriptions, keys or readings until each contributor agrees; metadata corrections may go."
   },
   "pondichery1759": {

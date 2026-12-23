@@ -2,6 +2,16 @@
  "_about": "Everyone credited on a target (profile.json outcome.credits[].who is an id here). kind: project = this project; lead = the person who runs it (shown first on the Contributors page and the landing strip, not counted from credits); person = a living or modern contributor, scholar or organisation (ranked on the Contributors page); historical = earlier scholarship whose keys or editions are used (listed, not ranked); archive = contemporary keys and decipherments, chanceries, deciphering offices; database = DECODE and similar. github: logins, for matching pull requests and issues. aliases: other spellings found in the notes. Add a contributor here before crediting them; docs/_check_profile.py rejects an unknown id. bio: one sentence of at most 200 characters, shown on the contributor's page and card in place of the note; note is the full credit log, kept and shown folded on the person page. Write a bio whenever a note grows past 200 characters.",
  "contributors": [
   {
+   "id": "tarruckwheeler",
+   "name": "Tarruck Wheeler",
+   "kind": "person",
+   "github": [
+    "Tarrucks"
+   ],
+   "url": "https://github.com/Tarrucks",
+   "note": "Issue #3274 (23 Dec 2026): separate reading of the cipher postcards to Hermann Rech, a seventh card, and the original key in Rech's own hand (rech1913), with Claude."
+  },
+  {
    "id": "fagerlind",
    "name": "Gustav Fagerlind",
    "kind": "person",
@@ -1602,6 +1612,15 @@
    ]
   },
   {
+   "id": "marcelolacanna",
+   "name": "marcelolacanna",
+   "kind": "person",
+   "github": [
+    "marcelolacanna"
+   ],
+   "note": "Issue #3198 (22 Dec 2026): recovered the key of Luis Mier y Terán's 1879 telegrams (mierteran1879) independently, with an AI model, and first read the name Abelardo Pinto."
+  },
+  {
    "id": "montalvo",
    "name": "Bernardo Montalvo",
    "kind": "person",
@@ -1609,7 +1628,7 @@
     "0xmontalvo"
    ],
    "url": "https://doi.org/10.5281/zenodo.25546104",
-   "note": "Issue #3246 (22 Dec 2026): read Gerónimo Treviño's telegram of 10 June 1878 (trevino1878) independently, with the same key as PR #3213; worked with an AI model."
+   "note": "Issue #3246 (22 Dec 2026): read Gerónimo Treviño's telegram of 10 June 1878 (trevino1878) independently, with the same key as PR #3213; worked with an AI model. Issues #3249, #3263 and #3264: independent readings of aguilar1915, diezgutierrez1878b and trevino1879. Issues #3250 and #3265: key and first text of galindo1915; aguilar1915b found and read."
   },
   {
    "id": "ajbeling",
@@ -3783,7 +3802,7 @@
     "KubaFracek"
    ],
    "bio": "Reads Sforza chancery cipher letters with the keys of the Cremona register (Albertoni 97) and of Milan, with an AI assistant (Claude): letters of Federico da Montefeltro, of Francesco Sforza to Otto del Carretto, of Nicodemo Tranchedini and of Blasio de Gradi (Dec 2026); earlier AI-assisted image checks (with OpenAI Codex) of Machiavelli I/3 and of R5464; a Polish letter in a two-digit homophonic cipher, key recovered from the ciphertext alone with OpenAI Codex (Dec 2026).",
-   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader. Issues #2688 and #2689 (18 Dec 2026): working keys, rows, sign tables and counted segmentations for Sforza family B (R5466 decoded in part, R5420 and R5441 transcribed; sforza1597) and family H (R5551, R5561, decoded, not read; sforza1598), with OpenAI Codex; not counted as read. Issue #2716 (18 Dec 2026): transcriptions of three Home Army cipher slips of 1944 (AP Częstochowa; czestochowa1944) and four negative tests, with Grok 4.7. Issue #2710 (18 Dec 2026): transcription, key recovered from the ciphertext alone, reading and translation of the Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam (catalogue 445, DECODE R7531; sanguszko445), with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check. Issue #2736 and PRs #2986, #2987, #2992 and #2993 (18-21 Dec 2026), with OpenAI Codex and Gemini: the Aliprandi letter of 1473 (DECODE R5512; aliprandis1473), the 17-line collation of Carte Machiavelli V/125 with the printed text (machiavelli1510v134), key version 4 for bianco1466, and f. 392 decoded with the Cremona sheet and the Di Maio summary found (trezzo1464)."
+   "note": "Issue #2520 (16 Dec 2026): partial check of 131 cipher groups on BNCF Carte Machiavelli I/3, done with the print known (luppi1510). Issue #2521 (16 Dec 2026): image check of the 24 places where s07 is followed by s15 in R5464 (sforza1597). Worked with OpenAI Codex; AI-assisted, no person has checked either. Issues #2567-#2580 (17 Dec 2026): sign lists and readings of the Federico da Montefeltro, Otto del Carretto, Tranchedini and Blasio de Gradi letters (montefeltro1458, ottocarretto1458, tranchedini1451, gradi1461), with Claude; one AI-assisted reader, no blind second transcription. Issue #2603 (17 Dec 2026): sign list, key recovered from the ciphertext alone, reading and translation of the Sforza cipher letter R5462 (cart. 1597 no. 162; r5462), with Claude; one AI-assisted reader. Issue #2611 (17 Dec 2026): sign lists, key recovered from the ciphertext alone with a held-out test, readings and translations of five cipher slips of a Sforza agent in Genoa (cart. 1598 nos. 90, 91, 108, 109, 110; genova1458), with Claude; one AI-assisted reader. Issues #2688 and #2689 (18 Dec 2026): working keys, rows, sign tables and counted segmentations for Sforza family B (R5466 decoded in part, R5420 and R5441 transcribed; sforza1597) and family H (R5551, R5561, decoded, not read; sforza1598), with OpenAI Codex; not counted as read. Issue #2716 (18 Dec 2026): transcriptions of three Home Army cipher slips of 1944 (AP Częstochowa; czestochowa1944) and four negative tests, with Grok 4.7. Issue #2710 (18 Dec 2026): transcription, key recovered from the ciphertext alone, reading and translation of the Polish letter to Barbara Sanguszkowa (?) about an audience in Potsdam (catalogue 445, DECODE R7531; sanguszko445), with OpenAI Codex (GPT-6) and earlier GPT-6.2-Sol passes; one AI-assisted submission, no independent human check. Issue #2736 and PRs #2986, #2987, #2992 and #2993 (18-21 Dec 2026), with OpenAI Codex and Gemini: the Aliprandi letter of 1473 (DECODE R5512; aliprandis1473), the 17-line collation of Carte Machiavelli V/125 with the printed text (machiavelli1510v134), key version 4 for bianco1466, and f. 392 decoded with the Cremona sheet and the Di Maio summary found (trezzo1464). PR #3390 (23 Dec 2026), with Gemini: the cipher heading of a Kassel alchemical notebook (catalogue 11858; kassel1594), key recovered from the ciphertext alone, 26 of 26 words (credited, solution)."
   },
  {
   "id": "bauchau",
@@ -3838,7 +3857,7 @@
   "bio": "Published modern decryptions of WWI field messages on ww1ciphers.com, among them the 1915 Western Front transposition 3131 and the Ubchi-type messages 3135, 3136 and 3138.",
   "kind": "person",
   "url": "https://www.ww1ciphers.com/message/shd-1k686-134-19150305-ma-v-pa-1500-double-transposition",
-  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown. Also the modern decryption of 3643 (oddfellows1908, Odd Fellows code booklet), seen here on 18 December 2026, after PR #2591 (17 December) had published the same reading; order of the work unknown. Issue #2944 and PR #2961 (21 Dec 2026): decoded in part the Noetzlin-Limantour telegrams of 1900 and 1903 (catalogue 10764, 10773-10775) and the 1901 CLAVE sheet with the 1908 decode lists of noetzlin1907 (folded into targets/noetzlin1907/telegrams_1900_1903/). Issues #2975, #2976, #2985, #2998 and #3001 (21 Dec 2026): the Scherer telegram of October 1905 read from its decode sheet (scherer1905), the 1899 Hacienda code traced to 1893 (nunez1899), and 18 glossed Speyer telegrams with seven supplement lists (limantour1905). Issue #2942 and PRs #3036 and #3041 (20-22 Dec 2026): contemporary translations found for five Camacho telegrams of 1900 (catalogue 10759-10763), their transcriptions and the 185-entry Hacienda table (nunez1899/camacho1900), and the merged Speyer key table of 558 code words with 18 transcriptions (limantour1905/speyer1905_06). Issue #3179 (22 Dec 2026): transcription, key and reading of General Barragán’s cipher telegram to General Maycotte of 15 April 1920 (barragan1920, catalogue 11825), posted about two and a half hours before the separate solution in PR #3209 by Brice Dudout."
+  "note": "Prior solution on ww1ciphers.com (December 2026): the modern decryption of 3131 (eiserneskreuz1915) and of 3135, 3136 and 3138 (ubchi1915), found here on 16 December 2026 after the independent readings; priority unknown. Also the modern decryption of 3643 (oddfellows1908, Odd Fellows code booklet), seen here on 18 December 2026, after PR #2591 (17 December) had published the same reading; order of the work unknown. Issue #2944 and PR #2961 (21 Dec 2026): decoded in part the Noetzlin-Limantour telegrams of 1900 and 1903 (catalogue 10764, 10773-10775) and the 1901 CLAVE sheet with the 1908 decode lists of noetzlin1907 (folded into targets/noetzlin1907/telegrams_1900_1903/). Issues #2975, #2976, #2985, #2998 and #3001 (21 Dec 2026): the Scherer telegram of October 1905 read from its decode sheet (scherer1905), the 1899 Hacienda code traced to 1893 (nunez1899), and 18 glossed Speyer telegrams with seven supplement lists (limantour1905). Issue #2942 and PRs #3036 and #3041 (20-22 Dec 2026): contemporary translations found for five Camacho telegrams of 1900 (catalogue 10759-10763), their transcriptions and the 185-entry Hacienda table (nunez1899/camacho1900), and the merged Speyer key table of 558 code words with 18 transcriptions (limantour1905/speyer1905_06). Issue #3179 (22 Dec 2026): transcription, key and reading of General Barragán’s cipher telegram to General Maycotte of 15 April 1920 (barragan1920, catalogue 11825), posted about two and a half hours before the separate solution in PR #3209 by Brice Dudout. Issue #3296 (22 Dec 2026): transcription, key and reading of the 1908 postcard to Guinevere Laubenstein (laubenstein1908, catalogue 11654)."
  },
  {
   "id": "markallan",
@@ -3991,6 +4010,26 @@
    "Cominges"
   ],
   "note": "With Fernando Fernández-Monzón de Altolaguirre, found the key of the Libro del Tesoro (Madrid BNE Res. 20): Punta Europa 110-111 (1966), pp. 44-52, as cited by Juan Carlos Galende Díaz."
+ },
+ {
+  "id": "two-cool",
+  "name": "twocool",
+  "kind": "person",
+  "url": "https://github.com/two-cool",
+  "github": [
+   "two-cool"
+  ],
+  "note": "Contributor (GitHub two-cool), working with Anthropic Claude as disclosed. Independent check of mierteran1879 (issue #3198, 23 Dec 2026)."
+ },
+ {
+  "id": "parithosh",
+  "name": "Parithosh Jayanthi",
+  "kind": "person",
+  "url": "https://github.com/parithosh",
+  "github": [
+   "parithosh"
+  ],
+  "note": "Issue #3385 (23 Dec 2026): blind copy of all 21 cipher lines of texeira1670, with Claude in the Amp coding agent."
  }
 ]
 }

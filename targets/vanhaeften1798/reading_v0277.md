@@ -22,3 +22,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « in het geval dat koning [van] pruissen niet » (in the event that the king of Prussia does not), « wilde mede werken », « nieuwe […] vorderingen », « fransch », « souverein », « gelooven dat de minister der », « zich niet ». The reading of the thread (an action conditional on the attitude of the King of Prussia towards French advances) is the reader's; identifying the episode is history, not text. Doubtful: « zeker d[e] »; « moeten voeren » (segmentation).
+
+## Clear copy paired (23 Dec 2026)
+
+This page is N° 228, first leaf (16 May 1798). Its text is in the chancery clear copy on v0276 right, `cleartext_n228.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0277.txt` is now the output of table v4.

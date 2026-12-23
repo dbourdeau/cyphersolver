@@ -35,7 +35,7 @@
    "id": "card10",
    "read": "read",
    "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 10",
-   "date": "16 Jul 1914",
+   "date": "16 Jan 1914",
    "year": 1914,
    "country": "Germany",
    "language": "German",
@@ -63,8 +63,8 @@
    "id": "card04",
    "read": "read in part",
    "shelfmark": "Burg Lichtenberg (Thallichtenberg), Pfälzer Musikantenland-Museum, inv. 1984-1195, image 04",
-   "date": "13 Jul 1915",
-   "year": 1915,
+   "date": "13 Jul 1913",
+   "year": 1913,
    "country": "Germany",
    "language": "German",
    "pages": 1,
@@ -250,6 +250,12 @@
    "kind": "verification",
    "what": "Blind second transcription of the six cards by the same model: 385 of 419 words the same; differences settled on the shape of the signs.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Original key found by Tarruck Wheeler in Hermann Rech's hand in diaries 1984-1049 (image 145) and 1984-1048 (image 21); it agrees with the recovered key except P and Z, which Luise writes as ordinary letters, and the look-alike loops K and W.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -279,6 +285,20 @@
     "role": "solution",
     "date": "2026-12-22",
     "note": "key, transcriptions, readings and translations of the six cards, with Claude Opus 5.6 agents"
+   },
+   {
+    "who": "tarruckwheeler",
+    "role": "verification",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3274",
+    "note": "separate reading of all six cards and the first published reading of the card of 8 December 1913; found the original key in Hermann Rech's hand in both diaries"
+   },
+   {
+    "who": "ajbeling",
+    "role": "identification",
+    "date": "2026-12-22",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/3173#issuecomment-7971011404",
+    "note": "separate reading; corrected the dates of cards 04 and 10, the places and the names Kätche and Spittel"
    }
   ],
   "gaps": [
@@ -298,7 +318,7 @@
    {
     "item": "card of 8 December 1913 (diary 1984-1049, image 144): one reading with the key in hand, 68 of 73 words",
     "blocker": "workable",
-    "detail": "needs a second, blind reader; not in the count"
+    "detail": "a second, separate reading (issue #3274) agrees except for one damaged word; not in the count"
    }
   ],
   "texts": [
@@ -321,7 +341,7 @@
    {
     "doc": "card10",
     "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 98 of 100 words sure. The first lines were compared with the card image and agree."},
-    "label": "Luise to Hermann Rech, 16 Jul 1914",
+    "label": "Luise to Hermann Rech, 16 Jan 1914",
     "transcription": "card10.txt",
     "decryption": "decryption10.txt",
     "reading": "reading.md",
@@ -337,7 +357,7 @@
    {
     "doc": "card04",
     "reading_review": {"grade": "A", "by": "PR review of #3173 (AI agent, for the maintainers); not a person", "reader_kind": "model", "date": "2026-12-22", "note": "Read the German as sentences against the decryption and the English: connected, 93 of 96 words sure. Held at \"read in part\" by the contributor's own rule on the second reader. Card image not compared."},
-    "label": "Luise to Hermann Rech, 13 Jul 1915",
+    "label": "Luise to Hermann Rech, 13 Jul 1913",
     "transcription": "card04.txt",
     "decryption": "decryption04.txt",
     "reading": "reading.md",
@@ -376,7 +396,7 @@
     "translation": "translation.md",
     "language": "de",
     "state": "read in part",
-    "summary": "No letter from him this morning; a visit from Miss Ritz.",
+    "summary": "No letter from him this morning; a visit from Miss Litz (name probable).",
     "read_share": 0.771,
     "cipher_words": 70,
     "holes": 16,

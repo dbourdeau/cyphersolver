@@ -17,3 +17,5 @@ Shape names only; no values.
   unit of the transcription: runs are numbered per image (`119.1`, `119.2`, ...).
 - Overwriting on 120-121 by a second hand (key letters written above, strokes linking letters) is
   not transcribed as cipher. It is described in NOTES.md.
+- Images 117 and 122-125 (added 23 Dec 2026): same conventions. The looped d is written `d` and keeps the value d there; f is a separate
+  crossed shape. The ornate L in 124.11 is written `l`.

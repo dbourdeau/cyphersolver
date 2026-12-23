@@ -1,6 +1,6 @@
 # cuts the decoded text into the words of words.txt and counts them; checks that both agree letter by letter
 import re
-R=[l.rstrip('\n').split('\t') for l in open('../key.tsv')][1:]  # code, value, n_learning, status, note
+R=[r for r in (l.rstrip('\n').split('\t') for l in open('../key.tsv')) if r[0]!='code' and not r[3].startswith('1602')]  # code, value, n_learning, status, note
 K={r[0]:r[1] for r in R if not r[3].startswith('proposed')};Q={r[0]:r[1] for r in R if r[3].startswith('proposed')};n=lambda s:re.sub('[^a-zç]','',s.lower())
 S={'A':[], 'B':[]}
 for l in open('cipher.txt'):

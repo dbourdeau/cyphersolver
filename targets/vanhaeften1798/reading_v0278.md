@@ -15,3 +15,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « moet geweest zijn », « gemaakt hebben », « niet dan de », « moet hij buiten », « nieuwe ». Doubtful: « aanmerkstelijk » (looks like « aanmerkelijk »); the subject « hij » is not known. Very little context.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is N° 228, end (16 May 1798). Its text is in the chancery clear copy on v0276 right, `cleartext_n228.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0278.txt` is now the output of table v4.

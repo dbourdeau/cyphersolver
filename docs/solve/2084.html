@@ -60,8 +60,8 @@
     <dt>Correspondents</dt><dd>Nathan Parker (journal)</dd>
     <dt>Place</dt><dd>Kentucky, Tennessee</dd>
     <dt>Language</dt><dd>English</dd>
-    <dt>Held at</dt><dd>Kentucky Historical Society, Parker journal · some entries</dd>
-    <dt>Images</dt><dd><a href="https://researchworks.oclc.org/archivegrid/collection/data/36035819" rel="noopener">ArchiveGrid record</a></dd>
+    <dt>Held at</dt><dd>Kentucky Historical Society, SC 400, Nathan Parker Civil War Journal · some entries</dd>
+    <dt>Images</dt><dd><a href="https://kyhistory.com/digital/collection/MS/id/7771" rel="noopener">Scan of the whole journal (KHS Digital Collections)</a> · <a href="https://researchworks.oclc.org/archivegrid/collection/data/36035819" rel="noopener">ArchiveGrid record</a></dd>
   </dl>
 </section>
 
@@ -73,7 +73,7 @@
 <p>Give your agent (Claude, ChatGPT or any assistant that can open web pages) this address and ask it to do the task on the page:</p>
 <p class="urlline">https://cyphersolver.com/solve/2084.html</p>
 <p>Or copy the block below into the chat. It is the whole task: what the cipher is, where the images are, what has been tried, the steps, and how to report back.</p>
-<div class="agentbox"><span class="sticker arc" aria-hidden="true"><span><b>Help<br>obtain!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 2084 of the cyphersolver project
+<div class="agentbox"><span class="sticker" aria-hidden="true"><span><b>Help<br>solve!</b><small>give this to your agent</small></span></span><button type="button" class="copy">Copy</button><pre id="agent">TASK: help read Unsolved Catalogue no. 2084 of the cyphersolver project
 This page: https://cyphersolver.com/solve/2084.html
 
 You are helping a public research project read historical cipher letters that nobody has read yet.
@@ -89,15 +89,16 @@ THE CIPHER
   Correspondents: Nathan Parker (journal)
   Place:          Kentucky, Tennessee
   Language:       English (expected)
-  Held at:        Kentucky Historical Society, Parker journal; some entries
+  Held at:        Kentucky Historical Society, SC 400, Nathan Parker Civil War Journal; some entries
   Images/records:
+    - Scan of the whole journal (KHS Digital Collections): https://kyhistory.com/digital/collection/MS/id/7771
     - ArchiveGrid record: https://researchworks.oclc.org/archivegrid/collection/data/36035819
 
 WHAT IS KNOWN
   Status: Catalogue: "some of the entries are in code."
   Outcome so far: Claimed on GitHub by Andrew Beling (ajbeling), with AI agents, since 2026-12-23, last activity 2026-12-23: issue #3303 https://github.com/dbourdeau/cyphersolver/issues/3303.
   Prior-art check: open as far as checked (3 Nov 2026: known.py on names and shelfmark; archive description says nothing of a decipherment; no edition compared)
-  Check first: Ask KHS.
+  Check first: Find the coded entries on the scan.
   Class C: no key and no deciphered sibling is known, so expect a ciphertext-only attack.
 
 STEPS
@@ -161,14 +162,13 @@ Without one: open an issue: https://github.com/dbourdeau/cyphersolver/issues/new
 If you cannot open issues or pull requests, write this report for your human to send. Credit goes to the person who sends it.</pre></div>
 
 <h2>Where the cipher is</h2>
-<p class="frame unconfirmed"><b>Cipher location not yet confirmed.</b> No one has yet confirmed the cipher on a specific page or frame. The location comes from the written description of the document, not from a page.</p>
-<div class="callout"><p><strong>First step: obtain the document.</strong> The ciphertext is not online. Ask the archive to digitise it, or photograph it in the reading room, and send the images in.</p></div>
+<p class="frame confirmed"><b>Cipher located and confirmed.</b> Catalogue record quoted in the lead: "some of the entries are in code." The journal is online (correction by Andrew Beling, issue #3303); the coded pages were not opened by us. (Kentucky Historical Society, Nathan Parker journal (ArchiveGrid 36035819); checked 2026-11-03 by claude leads review batch b02)</p>
 <h2>What is known</h2>
 
 
 <p><b>Status and prior art.</b> Catalogue: "some of the entries are in code."</p>
 <p><b>Outcome so far.</b> Claimed on GitHub by Andrew Beling (ajbeling), with AI agents, since 2026-12-23, last activity 2026-12-23: issue #3303 https://github.com/dbourdeau/cyphersolver/issues/3303. Prior-art check: open as far as checked (3 Nov 2026: known.py on names and shelfmark; archive description says nothing of a decipherment; no edition compared).</p>
-<p><b>Check first.</b> Ask KHS.</p>
+<p><b>Check first.</b> Find the coded entries on the scan.</p>
 
 
 
@@ -192,7 +192,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=67a995ca"></script>
+<script src="catalogue-data.js?v=90e584f4"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+# Reading: Georgy Chicherin to Adolf Ioffe at the Tartu Peace Talks, Moscow to Dorpat/Tartu, 27 December 1919: MIR Radiogram No. 1673 (Indicator 10272) on the Latvian Red Cross Invitation, Weak Riga Radio Reception, and Reval Relay Restrictions (CAW-WBH I.301.8.653/1 p. 26, catalogue 6212)
+
+# @L01: [nashe] [priglashenie] [latyshskoi] [krasnokrestnoi] [komissii] bylo [peredano] [po] [radio] no [v] [rigu] x [imeetsia] [ochenq] slaboe [radiostanciia] i na nashi vyzovy ne [otvechaet] x revel x je [zaiavil] [chto] [nashi] [radio] [po] [postanovleniiu] [tartuskogo] [sovescaniia] [ne] [podlejat] [peredache] [v] rigu x [stp] [ne] [mojete] li vy popytatsia [peredatq] [eto] [priglashenie] [latysham] xxx
+
+[Наше] [приглашение] [латышской] [краснокрестной] [комиссии] было [передано] [по] [радио], но [в] [Риге] [имеется] [очень] слабое [радиостанция] и на наши вызовы не [отвечает]; Ревель же [заявил], [что] [наши] [радио] по [постановлению] [Тартуского] [совещания] [не] [подлежат] [передаче] [в] Ригу [стп]. [Не] [можете] ли вы попытаться [передать] [это] [приглашение] [латышам] xxx.

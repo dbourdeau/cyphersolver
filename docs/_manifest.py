@@ -1033,7 +1033,7 @@ PAGES = [
          rights='Letters: SOA Z&aacute;mrsk, Rodinn&yacute; archiv Piccolomini&#367; (inv. 24874, 24876), from the appendix of V. Vlnas, BA thesis, Hradec Kr&aacute;lov&eacute; 2017; transcription and decoding by WAINUT; second reading by minimumnz with OpenAI Codex'),
     dict(slug='vind1647', label='Holger Vind, Copenhagen 1647', year='1647', y=1647.21, place='Copenhagen &rarr; a correspondent he calls &ldquo;broder&rdquo;', st='partial', stt='key from the ciphertext, partial',
          title='Holger Vind&rsquo;s cipher answer, Copenhagen, 17 March 1647',
-         blurb='A small leaf in the key file &ldquo;Chiffer&rdquo; of the chancery&rsquo;s foreign department (TKUA), signed by Holger Vind, holds twelve lines in a simple substitution whose key is reciprocal: twelve pairs of letters swap with each other. Andrew Beling, with AI agents, recovered the key from the ciphertext alone; the registered test assumed Latin and missed, and the text turned out to be Danish. 65 of 74 cipher words are read: Vind answers a cipher puzzle sent through his mother and says it was too easy, though [three] chancery clerks had worked on it.',
+         blurb='A small leaf in the key file &ldquo;Chiffer&rdquo; of the chancery&rsquo;s foreign department (TKUA), signed by Holger Vind, holds twelve lines in a simple substitution whose key is reciprocal: twelve pairs of letters swap with each other. Andrew Beling, with AI agents, recovered the key from the ciphertext alone; the registered test assumed Latin and missed, and the text turned out to be Danish. 67 of 74 cipher words are read: Vind answers a cipher puzzle sent through his mother and says it was too easy, though [three] chancery clerks had worked on it.',
          quote='&ldquo;Ieg forundrer mig paa at det icke uar subtiler&rdquo;',
          rights='Rigsarkivet, Copenhagen, TKUA, Almindelig del 3 nr. 112 &ldquo;Chiffer&rdquo; (Arkivalieronline unit 260610, image 126); transcription, key and reading by Andrew Beling with AI agents'),
     dict(slug='juel1647', label='Juel register, Stockholm 1647', year='1647', y=1647.9, place='Stockholm &rarr; Copenhagen (the chancellor)', st='partial', stt='read in part',
@@ -2899,6 +2899,11 @@ PAGES = [
          blurb='Hungarian communists to go by sea, Kharkov for talks with Romania, foreign workers, and a message in English taken as John Reed&rsquo;s, in a radio telegram copied by Polish station 9. A columnar transposition of 25 columns, whose order was found from the ciphertext alone; 109 of 185 cipher words are exact. Contributed by Feng-Yi (Hamilton) Wang.',
          quote='&ldquo;For [negotiations] with Romania we propose [Kharkov].&rdquo;',
          rights='Text only: public PDF of the Central Military Archive, Warsaw (CAW-WBH), I.301.8.653, linked, not reproduced; transcription, column order and reading by Feng-Yi (Hamilton) Wang with AI tools (PR #3351)'),
+    dict(slug='tamez1920', footer_date='December 2026', label='Tamez to Calles 1920', year='April [1920]', y=1920.3, place='Nogales &rarr; General Calles', st='partial', stt='external key matched, in part',
+         title='E. Tamez to General Plutarco El&iacute;as Calles, Nogales, April [1920]',
+         blurb='A telegram in faint pencil, mostly in clear, warning of federal troops sent against General &Aacute;ngel Flores. Only the source of the news is in cipher: the head of a department in Nogales, probably Intelligence, who asked not to be named. Deciphered in part with the typed key sheet filed for the two men; 18 of 22 cipher words sure. Contributed by Andrew Aymeloglu.',
+         quote='&ldquo;me rog&oacute; que no se [?dijera] que &eacute;l daba esta [?informaci&oacute;n]&rdquo;',
+         rights='Text only: the scan of El Colegio de M&eacute;xico (MX CM_CFCE_0020_2821, CC BY-NC-ND 4.0) is linked, not reproduced; transcription and reading by Andrew Aymeloglu with AI models (PR #3400)'),
     dict(slug='maiocotte1920', footer_date='December 2026', label='Maycotte to Obreg&oacute;n 1920', year='24 April 1920', y=1920.31, place='Iguala &rarr; Ciudad Bravos (Chilpancingo)', st='solved', stt='key from adjacent plaintext',
          title='Maycotte to Obreg&oacute;n: cipher telegram No. 12 from Iguala, 24 April 1920',
          blurb='General Fortunato Maycotte answers Obreg&oacute;n&rsquo;s cipher telegram No. 83 with five runs of two-digit figures among clear Spanish (FAPECFT, Fondo &Aacute;lvaro Obreg&oacute;n inv. 66(3) fols. 226&ndash;227, UNM item 5845; catalogue 5521). Feng-Yi (Hamilton) Wang rebuilt the table, whose decades repeat two rows of ten letters, from No. 83 and its clear text (a typed sheet on fol. 225; the alignment is his and was not checked here), and applied it unchanged. 26 of the 27 cipher words come out of it; the v of avanzar is a figure seen once. Maycotte insists that Obreg&oacute;n come in person and bring the funds to start an advance, and Obreg&oacute;n&rsquo;s clear reply of the next day says he is leaving.',
@@ -3094,7 +3099,7 @@ PAGES = [
          rights='Letters: Archives nationales d&rsquo;outre-mer, COL C8 A 77; reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='deboli1786', footer_date='November 2026', label='Deboli 1786, table 3865', year='12 September 1786', y=1786.7, place='St Petersburg &rarr; Warsaw', st='partial', stt='read in part',
          title='Deboli to Stanis&#322;aw August, St Petersburg, 12 September 1786: a page in table 3865',
-         blurb='The first page of a despatch of Antoni Augustyn Deboli, Polish envoy at St Petersburg, to King Stanis&#322;aw August, in a numerical code (table 3865) for which no key of the time was found. Brice Dudout learnt a key from other despatches paired with the cabinet&rsquo;s clear texts, froze it, and read this page with it: 196 of 219 groups read by sense, on Deboli&rsquo;s observations on Prince Czartoryski&rsquo;s memorandum.',
+         blurb='The first page of a despatch of Antoni Augustyn Deboli, Polish envoy at St Petersburg, to King Stanis&#322;aw August, in a numerical code (table 3865) for which no key of the time was found. Brice Dudout learnt a key from other despatches paired with the cabinet&rsquo;s clear texts, froze it, and read this page with it: 206 of 219 groups read by sense, on Deboli&rsquo;s observations on Prince Czartoryski&rsquo;s memorandum.',
          quote='j&rsquo;ai suivi la dite resolution et l&rsquo;ai execut&eacute;e avant-hier',
          rights='Despatch: AGAD Warsaw, Zbi&oacute;r Popiel&oacute;w 2 scan 146; reading by Brice Dudout, Europe chiffr&eacute;e'),
     dict(slug='deboli1787', label='Deboli 1787, the older code', year='1786&ndash;87', y=1787.5, place='St Petersburg &rarr; Warsaw', st='partial', stt='read in part',
@@ -3795,6 +3800,11 @@ PAGES = [
          blurb='Six despatches from Henri IV&rsquo;s court in BL Stowe MS 166, which DECODE attributes to &ldquo;Lord Threr?&rdquo;, the addressee. The ciphered lines are a simple substitution of English in invented symbols; the key was recovered from the ciphertext alone, starting from the words the, of and to. Every passage is deciphered, 1,023 of 1,035 signs (98.8%), the four lines on f. 59 last (2 October 2026); the code symbols for persons are not identified with certainty. Butler&rsquo;s <i>Edmondes Papers</i> (1913) had already printed five of the six deciphered, which came to light only afterwards.',
          quote='&ldquo;the K. thereuppon saide vnto me that his faith is not vendible&rdquo;',
          rights='Manuscript images: British Library, via DECODE'),
+    dict(slug='kassel1594', footer_date='December 2026', label='Kassel alchemical heading', year='Late 16th century', y=1594.0, place='Universit&auml;tsbibliothek Kassel', st='solved', stt='key recovered from the ciphertext alone',
+         title='A cipher heading in a Kassel alchemical notebook, late 16th century',
+         blurb='Six lines in invented signs open a notebook of alchemical recipes (4&deg; Ms. chem. 60[5,2, f. 1r; catalogue 11858). They tell how to cast the philosophers&rsquo; stone on metal. A simple substitution, recovered from the ciphertext alone; all 26 words read. Contributed by Jakub Fr&#261;ckiewicz.',
+         quote='&ldquo;ein theil 1000 theilen gut golt gibt&rdquo;',
+         rights='Text only: the scan of the Universit&auml;tsbibliothek Kassel (ORKA) is linked, not reproduced; transcription, key, reading and translation by Jakub Fr&#261;ckiewicz with Gemini (PR #3390)'),
     dict(slug='edmondes1594', label='Edmondes from Laon 1594', year='1594', y=1594.52, place='camp before Laon &rarr; an unnamed lord', st='partial', stt='read in part',
          title='Thomas Edmondes to an unnamed lord, camp before Laon, 9 July 1594',
          blurb='The Historical Manuscripts Commission printed this Cecil Papers letter in 1892 with its 651 cipher letters left undeciphered. The key, the alphabet shifted seven places with extra equivalents from shifts of eight and ten, was recovered from the printed letters alone and tested on held-out letters. 636 of the 651 letters are deciphered, but only 57 of 147 words are sure; the manuscript was not seen and the person signs are open. The cipher gives the case of the person shown as 55 for a command in Brittany.',
@@ -4399,6 +4409,11 @@ PAGES = [
          blurb='A Vienna picture postcard (P. Ledermann, Wien I, 20059) of 8 October 1908 to Anny Kurz at Bad Gastein, in a private Willhaben listing, whose message mixes clear German Kurrent with words in a hand-drawn symbol alphabet. The clear words beside the cipher gave cribs; a later ciphertext-only search is recorded in the notes as recovering substantially the same key (no file or score kept), which is partial. 17 of 21 cipher words read with nothing supplied; the opening sentence is doubtful. Hoping for an answer, and please do not be cross about this card. Contributed by Craig Vander Galien with AI tools.',
          quote='&ldquo;Bitte nicht b&ouml;se sein wegen dieser Karte.&rdquo;',
          rights='Private collection, Willhaben listing 1255220151 (photograph linked, not reproduced); transcription, key and reading by Craig Vander Galien with AI tools'),
+    dict(slug='laubenstein1908', footer_date='December 2026', label='Postcard to Guinevere Laubenstein 1908', year='14 November 1908', y=1908.87, place='Marion &rarr; Appleton, Wisconsin', st='solved', stt='key from the ciphertext',
+         title='A cipher postcard to Guinevere Laubenstein, Appleton, Wisconsin, 1908',
+         blurb='A postcard in figures and small signs from someone who signs as &ldquo;Kiddo&rdquo; Ged, sorry not to have seen Guin and hoping for an answer. A to I are simply 1 to 9. Key recovered from the cipher alone, all 138 signs and 37 words. Contributed by Vincent Johansson.',
+         quote='&ldquo;Was awfully sorry I didn&rsquo;t see you, but never mind, I will some time.&rdquo;',
+         rights='Text only: the picture of the card (HCPortal 1499) is linked, not reproduced; transcription, key and text by Vincent Johansson (OrjanLax345), MIT License (issue #3296)'),
     dict(slug='luzhengxiang1907', label='Lu Zhengxiang to the Foreign Ministry 1907&ndash;1910', year='1907&ndash;1910', footer_date='December 2026', y=1908.9, place='The Hague &rarr; Peking', st='partial', stt='read in part',
          title='Lu Zhengxiang at The Hague to the Qing Foreign Ministry, eight Hong code telegrams, 1907&ndash;1910',
          blurb='Eight numerical telegrams from China&rsquo;s minister at The Hague to the Waiwubu in Peking, on the Peace Conference of 1907 and on ratifying and acceding to its conventions, in the Ministry&rsquo;s Hong code book of 1902. The book&rsquo;s values rebuilt by others from parallel texts were tested on them before decoding (p = 0.001); six clear/numeric pairs in the same edition, found by Luxia and checked on the images, add 91 values. Telegram 8572 counts as read under the short-text rule (9 of 10 words), 8569 (a request for Shi Shaochang) and 8574 (thirteen conventions ratified) in part: 54 of 64 words; five more are decoded, not read.',
@@ -4925,6 +4940,11 @@ PAGES = [
          blurb='A telegram from San Andr&eacute;s Tuxtla to the finance minister, with twelve words sent in numbers, one for each syllable or letter (CEHM-Carso, CDLIV.2a.1910.18.212; catalogue 10776). A typed copy of the time gives the whole text. The colonel asks for a duplicate of the letter acknowledging 2,315 pesos 64 centavos he had paid from his own pocket for his men. The 28 code values taken from the copy stand in alphabetical order but for one. Contributed by William L. L. Williams V.',
          quote='&ldquo;reconociendo los dos mil trescientos quince pesos &hellip; que supl&iacute; para haberes&rdquo;',
          rights='Text only: the CEHM-Carso images (CDLIV.2a.1910.18.211&ndash;212, visor.cehm.org.mx) are linked, not reproduced; transcription, code table and reading by William L. L. Williams V with Google Gemini and Anthropic Claude (PR #3023)'),
+    dict(slug='aguilar1915b', footer_date='December 2026', label='Aguilar to Galindo 1915', year='30 January 1915', y=1915.08, place='Veracruz &rarr; T&uacute;xpam', st='solved', stt='key recovered from the ciphertext alone',
+         title='General C&aacute;ndido Aguilar to General Agust&iacute;n M. Galindo, 30 January 1915',
+         blurb='A typed telegram (SEDENA XI/481.5/316, p. 68) ordering an attack on Temapache and setting terms for the rebels: guarantees for those who did not serve Huerta, prison for those who did. Four numbered alphabets, recovered from the ciphertext alone; 37 of 39 cipher words sure. Found and contributed by Bernardo Montalvo.',
+         quote='&ldquo;inicie violentamente operaciones sobre Temapache&rdquo;',
+         rights='Text only: the SEDENA scan (Mem&oacute;rica M&eacute;xico) is linked, not reproduced; transcription, key and first reading by Bernardo Montalvo (doi 10.5281/zenodo.25546103, CC BY 4.0)'),
     dict(slug='aguilar1915', footer_date='December 2026', label='Aguilar to Murrieta 1915', year='March 1915', y=1915.22, place='Veracruz &rarr; Jalapa', st='partial', stt='key recovered from the ciphertext alone',
          title='General C&aacute;ndido Aguilar to Colonel M. M. Murrieta, March 1915',
          blurb='A telegram on two sheets (SEDENA XI/481.5/316; catalogue 11495) after two rebel parties fired on each other: find the main body of the band and set up a good spy service. Four numbered alphabets, recovered from the ciphertext alone; 17 of 18 words sure. Contributed by Brice Dudout.',
@@ -5221,6 +5241,11 @@ PAGES = [
          blurb='Sixteen Latin-letter strings stamped on seven bars said to certify $300,000,000. They contain almost exactly ten of every letter: chi-squared 1.25 against uniform where random sampling predicts 25, a flatness no encryption of a natural-language text can produce. Not a cipher: the letters were counted out by hand and there is no message.',
          quote='MQOLCSJTLGAJOKBSSBOMUPCE &middot; ZUQUPNZN &middot; FEWGDRHDDEEUMFFTEEMJXZR',
          rights='Bar photographs from the IACR'),
+    dict(slug='enriquez1932', footer_date='December 2026', label='Enr&iacute;quez to Calles 1932', year='30 December 1932', y=1932.99, place='Tapachula &rarr; General Calles', st='partial', stt='key from external plaintext, in part',
+         title='R. E. Enr&iacute;quez to General Plutarco El&iacute;as Calles, 30 December 1932',
+         blurb='One typed line of 41 cipher letters from Tapachula. The key comes from the same sender&rsquo;s telegram of April 1932, which survives in cipher and in clear. Enr&iacute;quez seems to be leaving the next day to greet Calles and receive his orders; 5 of 8 cipher words are sure. Contributed by Andrew Aymeloglu.',
+         quote='&ldquo;Ma&ntilde;ana [?salgo] &eacute;sa saludarlo [?y] [?recibir] sus &oacute;rdenes&rdquo;',
+         rights='Text only: the scan (FAPECFT, via the University of New Mexico, item 8189, CC BY-NC-ND 4.0) is linked, not reproduced; transcription, key and reading by Andrew Aymeloglu with AI models (PR #3400)'),
     dict(slug='wangqinquan1933', footer_date='December 2026', label='Wang Qinquan&rsquo;s wartime cipher methods 1933', year='30 November 1933', y=1933.92, place='Peiping &rarr; Chiang Kai-shek', st='found', stt='explained',
          title='Wang Qinquan&rsquo;s three wartime cipher-telegram methods, proposed to Chiang Kai-shek, 30 November 1933',
          blurb='An infantry colonel&rsquo;s proposal to Chiang Kai-shek (Academia Historica 002-080200-00357-004) gives three ways to encipher the standard Chinese telegraph code without a code book: a hundred-cell grid whose edge labels are the key, a digit substitution, and digit addition or subtraction without carry. Andrew Beling, with AI agents, transcribed the keys and the ten worked examples: the written keys give 8 of 10 exactly and 38 of 40 digits, and the other two differ by one digit each, apparently slips. No telegram in these systems is in the file.',
@@ -5408,7 +5433,7 @@ PAGES = [
          author='George Lasry'),
     dict(slug='anover1610', label='Philip III to A&ntilde;over 1610', year='1610', y=1610.38, place='Lerma &rarr; the Count of A&ntilde;over', st='partial', stt='read in part',
          title='Philip III to the Count of A&ntilde;over, Lerma, 20 May 1610',
-         blurb='A royal order of ten ciphered lines with no decipherment bound in. Alberto Garv&iacute;a Garc&iacute;a rebuilt a partial key from the clear texts of four sibling letters and applied it: Dutchmen have gone to set up a factory at Pinda on the coast of Angola, against the truce, and the count is to see it remedied and report. 77 of the 89 words are sure; eight groups have no sure value, and the transcription has not been compared with the manuscript by the project. Three further leaves of the series (I 242,35, 59 and 60) were added in December 2026, deciphered with the same table extended. Read in part.',
+         blurb='A royal order of ten ciphered lines with no decipherment bound in. Alberto Garv&iacute;a Garc&iacute;a rebuilt a partial key from the clear texts of four sibling letters and applied it: Dutchmen have gone to set up a factory at Pinda on the coast of Angola, against the truce, and the count is to see it remedied and report. 80 of the 89 words are sure; five groups have no sure value, and the transcription has not been compared with the manuscript by the project. Three further leaves of the series (I 242,35, 59 and 60) were added in December 2026, deciphered with the same table extended. Read in part.',
          quote='&ldquo;olandeses han ydo a asentar fatoria &hellip; en la costa de Angola&rdquo;',
          rights='Letter: Biblioteca Hist&oacute;rica Municipal de Madrid (Ayuntamiento de Madrid), I 242,29; transcription, key and reading by Alberto Garv&iacute;a Garc&iacute;a'),
     dict(slug='breves1610', label='Br&egrave;ves 1610', year='1610', y=1610.8, place='Paris &rarr; Rome', st='partial', stt='read in part',
@@ -6689,6 +6714,7 @@ IMAGES['aliprandis1473'] = None
 IMAGES['barragan1920'] = None
 IMAGES['bavariaparis1870'] = None
 IMAGES['breen1907'] = None
+IMAGES['laubenstein1908'] = None
 IMAGES['cervantes1885'] = None
 IMAGES['chateauneuf1699'] = None
 IMAGES['condestable1675'] = None
@@ -6740,6 +6766,10 @@ IMAGES['mullinahone1921'] = None
 IMAGES['nassau1574'] = None
 IMAGES['torniello1526'] = None
 IMAGES['hm1648'] = None
+IMAGES['enriquez1932'] = None
+IMAGES['tamez1920'] = None
+IMAGES['aguilar1915b'] = None
+IMAGES['kassel1594'] = None
 IMAGES['figaro1893rmay'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')
 IMAGES['arabe2357'] = ('arabe2357_lead.jpg', 'F. 32r: two lines of signs with Arabic letters written over them by an unidentified hand', 'Bibliothèque nationale de France, Arabe 2357 f. 32r, via Gallica (btv1b52506742m, view 71)')

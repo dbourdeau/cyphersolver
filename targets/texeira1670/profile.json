@@ -284,6 +284,20 @@
     "note": "found the letter; transcription, blind key, null tests, word test and print search, with AI agents; settled twelve doubtful words on the full-size scan (PR #2620, 17 Dec 2026); Zenodo 10.5281/zenodo.24869570",
     "date": "2026-12-05",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1314"
+   },
+   {
+    "who": "dudout",
+    "role": "verification",
+    "note": "with Claude (Anthropic): blind copy of page lines 15-18, 34 of 34 groups and 342 of 342 digits the same",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3347"
+   },
+   {
+    "who": "parithosh",
+    "role": "verification",
+    "note": "with Claude in Amp: blind copy of all 21 cipher lines, 851 of 856 pairs the same; raised 3 after h.e. and the sign in 12.2 pointed out",
+    "date": "2026-12-23",
+    "source": "https://github.com/dbourdeau/cyphersolver/issues/3385"
    }
   ],
   "gaps": [
@@ -293,7 +307,7 @@
     "detail": "checked on the full-size scan, 17, 21 and 22 Dec 2026"
    },
    {
-    "item": "four words the writer misspelled in cipher: 12.2 radlr (rader), 20.5 lid (wid), 24.8 befodrat (befordrat), 27.4 hiälö (hiälp)",
+    "item": "four words the writer misspelled in cipher: 12.2 radlr (rader; one digit doubtful, 4 or 8, and 8 gives rador), 20.5 lid (wid), 24.8 befodrat (befordrat), 27.4 hiälö (hiälp)",
     "blocker": "too-short",
     "detail": "the digits are clear; there is no second copy to correct them from"
    },

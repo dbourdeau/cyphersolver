@@ -160,7 +160,8 @@
   "fraction_read_method": "measured",
   "fraction_read_unit": "words",
   "verification": [
-   "matched control"
+   "matched control",
+   "independent verification"
   ],
   "validation": {
    "date": "2026-12-22",
@@ -179,6 +180,12 @@
     "who": "dudout",
     "role": "solution",
     "note": "Transcription, key, test and readings, made with a Claude agent (Opus 5.6).",
+    "date": "2026-12-22"
+   },
+   {
+    "who": "montalvo",
+    "role": "verification",
+    "note": "Issue #3249: read the telegram independently with the same key; all groups agree.",
     "date": "2026-12-22"
    }
   ],

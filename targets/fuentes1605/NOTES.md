@@ -4,7 +4,7 @@
 
 **Corrected on 23 December 2026, after the tests:** the other seven letters were reread against the images (`ERRATA.md`). The cipher of N19 (test 2) had its first lines out of order and its clear text had wrong words; N20 and N6 had wrong signs; N8, N9 and N16 had words in the clear text that are not on the leaf. Use `v4/transcriptions/` where a file exists there. Three values were added to key v4. No test was run again.
 
-**Update, 23 December 2026, afternoon: key v4 passed a fourth held-out test (letter of 8 April 1604, N15): coverage 0.948, similarity 0.834, best shuffled key 0.298. It is a fourth try after three failures. Key v5 (346 values, from N15 and four more letters, including a copy of a letter of Baltasar de Zúñiga and a letter of the Duke of Lerma in the same cipher) is proposed, not validated. See `v5/NOTE.md`.**
+**Update, 23 December 2026, afternoon: key v4 passed a fourth held-out test (letter of 8 April 1604, N15): coverage 0.948, similarity 0.834, best shuffled key 0.298. It is a fourth try after three failures. Key v5 (346 values, 348 with the erratum on N10 in `v5/ERRATUM-N10.md`; from N15 and four more letters, including a copy of a letter of Baltasar de Zúñiga and a letter of the Duke of Lerma in the same cipher) is proposed, not validated. See `v5/NOTE.md`.**
 
 ## Documents
 

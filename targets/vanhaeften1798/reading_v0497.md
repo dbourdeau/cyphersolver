@@ -26,3 +26,7 @@ The reading above is unchanged: the reader made it on the decoding before the re
 - manuscript L07 g5, `960` read `960°` (ring): no sure value either way, no change in the decoding.
 
 No word above is read as a result: the page stays decoded in part, not read.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the first leaf of the dispatch of 23 Nov 1796 (23 Nov 1796 (date of the clear copy)). Its text is in the chancery clear copy on v0498 right, `cleartext_nov23.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0497.txt` is now the output of table v4.

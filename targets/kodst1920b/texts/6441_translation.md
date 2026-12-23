@@ -1,0 +1,3 @@
+# Translation: Lt. Col. Matuszewski (NDWP Division II) to Military Attaché in Paris, 18 October 1920: 5-digit-packed Kod St I cipher telegram 48763 (Sz. No. 46974/II) on arms deliveries before the 2 November armistice deadline, transit via Romania, and immediate weapons aid to Ukrainian forces (CAW-WBH I.301.8.640/3 p. 76, catalogue 6441)
+
+In reply to no. [...]: [...] for the army are desirable. [...] that [...] may [...] officially up to 2 November, [...] only through Romania. [...] so that [...] of these weapons be [...], [...] so as to grant part of them to the Ukrain[...] immediately from [...] stocks on condition [...] it be replaced by [...]. Handle the matter [...] without making official [...] without [...] agreement with Warsaw.

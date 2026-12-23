@@ -6,7 +6,8 @@ maintainer.
 
 Catalogue 408. Contributed by WAINUT (https://github.com/WAINUTAI). The work was done with AI language-model agents;
 the transcriptions were made with a vision-capable language model from the DigitArq images. One telegram (m0021) was
-also read by a second agent for its first sheet only; the rest has had one reading.
+also read by a second agent for its first sheet only; the rest has had one reading. On 23 Dec 2026 the groups of
+m0021-22 that issue #3316 gives differently were looked at again on the images, and some were corrected.
 
 ## 1. The unit
 
@@ -38,7 +39,7 @@ marked with a trailing ?. At Pena the receiver struck each group of m0021-22 thr
 groups of m0015; what the marks mean is not known.
 
 **Corrections to the first pass.** The first pass listed 15 groups of m0021, starting at 37708. The sheet has two
-more groups before it (4965?, read as four digits, and 89864?), the group read 37644 is 39644 (as in m0015 and
+more groups before it (49105, first read as the four digits 4965, and 89864?), the group read 37644 is 39644 (as in m0015 and
 m0022), and the telegram goes on for 37 items on m0022 (marked sheet 2). The receiver corrected 47183 to 97183 by
 writing 9 above the 4; 97183 is also in m0015.
 
@@ -66,8 +67,11 @@ writing 9 above the 4; 97183 is also in m0015.
 
 ## Remaining gaps
 
-- All 93 items of the three telegrams - blocker: no-key-material. No decode in M13 and no codebook found. The shared
-  opening run would serve as a crib only if one decoded telegram in this code turns up.
+- The text of the three telegrams - blocker: workable. No decode in M13 and no codebook found, but the same code is used in telegrams
+  with the words written above the groups: Soveral, London, to the King, May 1910 (PT/TT/CAM/M05). The link was found by joaocpst-code
+  (issue #3316). A maintainers' AI agent opened ten images of M05 on 23 Dec 2026 and saw nine values there for groups that also stand in M13:
+  V. M. (25753), me (71394), de (05678), do (97183), uma (78133), e (93843), Principes (41877), que (28657) and the full stop (06). The author
+  gives a value to 26 of the 83 five-figure groups; the other values and the code table were not seen here. The text is not read.
 
 ## Escalation
 
@@ -75,8 +79,8 @@ writing 9 above the 4; 97183 is also in m0015.
 - [x] clear-pages: the clear openings and closings transcribed; M13's letters hold no decode of these telegrams
 - [x] known-keys: Sabugosa's 1903-1910 code tested and ruled out; King Carlos's 1903 code has no values to test
 - [x] print: one web search; nothing found
-- [x] key-rebuild: not possible without a single decoded telegram
-- [n/a] retry: no group has a value, so there is nothing to retry with. Other CAM units (Manuel II's papers) may hold
+- [ ] key-rebuild: started from the glossed telegrams of M05 (issue #3316); the code table is not filed yet
+- [ ] retry: collect the glossed telegrams of M05, M07 and M08 and apply their values. Other CAM units (Manuel II's papers) may hold
   decodes of his telegrams to his mother
 
 ## Files

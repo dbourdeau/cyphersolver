@@ -71,3 +71,7 @@ Precatio's target `diezgutierrez1878` (PR #3105, catalogue 11479) has the same s
 
 Catalogue entry by Daniel Bourdeau's vetting pass. dudout (Brice Dudout, with Claude agents): transcription, key, test and reading. The three-row table idea and the
 first `tab.c` come from another Claude agent working for dudout.
+
+Independent reading: Bernardo Montalvo (0xmontalvo, issue #3263, 22 Dec 2026) found the same table from the numbers alone and reads the same text. The two
+transcriptions agree on 204 of 206 groups. They differ in line 9 (51 for our 50) and line 13 (87 for our 89); the scan has 89, which gives the i of *caballería*.
+Montalvo gives the priority to pull request #3212.

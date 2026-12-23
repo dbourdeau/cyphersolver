@@ -1,5 +1,5 @@
 import re,sys
-R=[l.rstrip('\n').split('\t') for l in open('../key.tsv')][1:]  # code, value, n_learning, status, note
+R=[r for r in (l.rstrip('\n').split('\t') for l in open('../key.tsv')) if r[0]!='code' and not r[3].startswith('1602')]  # code, value, n_learning, status, note
 key={r[0]:r[1] for r in R if not r[3].startswith('proposed')}
 if '--proposed' in sys.argv: key.update({r[0]:'<'+r[1]+'>' for r in R if r[3].startswith('proposed')})
 for l in open('cipher.txt'):

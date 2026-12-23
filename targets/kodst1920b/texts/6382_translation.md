@@ -1,0 +1,3 @@
+# Translation: Polish General Staff (NDWP Division II) to Military Attaché in Copenhagen, 5 October 1920: 5-digit-packed Kod St I cipher telegram 45792 (Sz. No. 45494/II) on an agent delivering Bolshevik diplomatic/mission ciphers under Oddział II credential B.W. (CAW-WBH I.301.8.640/3 p. 12, catalogue 6382)
+
+In the coming days a Mr. [...]l[...] will report to you, who is to [...] important ciphers from Bolshevik [...] for the [...] Staff. The aforesaid will [...] himself with a [...] of the 2nd Division of the Supreme Command bearing no. B.W. [...][79] 2/2. Please [...] Mr. [...]lki [...] the above [...].
