@@ -34,8 +34,20 @@ folded slip count against it. Limits, declared:
 
 - the writer of the key had seen the slip, not the blind copy, before building the key;
 - the clear words and royal titles were taken out of the reference by hand before decoding (`test/ref_v2998.txt`);
-- "fare intendere" in the reference should be "faci intendere": left as hashed;
+- "fare intendere" in the reference should be "faci intendere": left as hashed (corrected, for information only: 0.867);
 - the sign copied `S?` at the ends of lines 02 and 05 is an "et" abbreviation on the image, not the code sign S.
+
+## Second copy of the two clears
+
+Made after the test by another agent, without the first copy; compared word by word and settled on the photographs by a third reader (AI agents,
+no palaeographer). Files in `second_copy/`; table `arbitration.tsv`, figures from `recheck.py`.
+
+- Slip of V2998: no disagreement of substance (5 spellings, u/v and an accent; 3 abbreviations).
+- V4065 p. 1: the first copy exists only as the 191 aligned words. 8 disagreements of substance: the second copy is right in 6, the first
+  probably in 1, and 1 is lost in a tear. Apart from these, 13 spellings of the clear that the alignment had not marked `*`, and 2 abbreviations.
+- Key: no value changes when the words in dispute are left out, nor when all the words spelled otherwise in the clear are left out.
+  In that last case G (z) and H (s) are no longer attested: they rest only on *Zanadino* and *aspectava*, where the clear has *Zarnadino* and *expectava*.
+- V2998: 0.863 stays the declared result. With the reference corrected ("faci") it would be 0.867, controls unchanged (0.235).
 
 ## Transcription doubts
 
@@ -61,6 +73,6 @@ found in Berzeviczy 1914 or in the OCR of MDE III and IV. It needs another Costa
 ## Remaining gaps
 
 - V3005 pp. 2-3 not transcribed (the clear copy covers them) - blocker: workable
-- Both clears (V4065 p. 1 and the slip of V2998) were transcribed once; a second independent copy is still to be made - blocker: workable
+- V4065 line 14: one word lost in a tear, between "sua maesta" and "mostra" - blocker: illegible
 - The signs H, D and the two forms of -e - blocker: workable; other letters of 1491-92 with glosses exist
 - V2745: 23 signs - blocker: too-short
