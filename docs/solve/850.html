@@ -52,7 +52,7 @@
 </div>
 
 <section class="hero solve">
-  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 850 · class B · priority 4.5 · open</p>
+  <p class="kicker"><a href="catalogue.html">Unsolved Catalogue</a> · no. 850 · class B · priority 2.8 · open</p>
   <h1>W. H. Conklin's 'C.C. characters' cryptogram of the Declaration of Independence, 1925, in the Riverbank papers</h1>
   <p class="sub">A known-plaintext key recovery of a 1920s amateur code system that reached Riverbank; small historical weight, but a clean test case (full plaintext available).</p>
   <dl class="facts">
@@ -90,7 +90,7 @@ THE CIPHER
     - NYPL finding aid, MssCol 176: https://archives.nypl.org/mss/176
 
 WHAT IS KNOWN
-  Status: Plaintext stated by the author (the Declaration of Independence, 1,339 words plus the 56 signers' names) but the system was never explained: 1,636 symbols for about 1,400 words means a word/abbreviation code, not a letter cipher. Schmeh (Cipherbrain, 25 Mar 2018) printed the sheet; the 15 comments identify the author (Conklin) but nobody mapped the symbols. Not on DECODE; not in the repo (known.py: Conklin, Vosiklin, Declaration of Independence).
+  Status: Plaintext stated by the author (the Declaration of Independence, 1,339 words plus the 56 signers' names) but the system was never explained: 1,636 symbols for about 1,400 words means a word/abbreviation code, not a letter cipher. Schmeh (Cipherbrain, 25 Mar 2018) printed the sheet; the 15 comments identify the author (Conklin) but nobody mapped the symbols. Not on DECODE; not in the repo (known.py: Conklin, Vosiklin, Declaration of Independence). Measured 22 Dec 2026 (PR #3195, targets/conklin1925): 41 columns by 39 rows, 1,634 signs in title and grid; the text is keyed with three unpublished texts and is not shorthand. Not solved.
   Outcome so far: not yet attempted by the project
   Prior-art check: plaintext stated by the author; system unexplained (checked 28 Oct 2026: Cipherbrain post and comments, web search 'Conklin cryptogram')
   Check first: Transcribe the symbols from Schmeh's 1010x1500 photo (or order a scan of the NYPL sheet), align with the Declaration text word by word and check whether symbols are words, abbreviations or a shorthand; if it is a shorthand, drop it (brief excludes shorthand).
@@ -162,7 +162,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>What is known</h2>
 
 
-<p><b>Status and prior art.</b> Plaintext stated by the author (the Declaration of Independence, 1,339 words plus the 56 signers' names) but the system was never explained: 1,636 symbols for about 1,400 words means a word/abbreviation code, not a letter cipher. Schmeh (Cipherbrain, 25 Mar 2018) printed the sheet; the 15 comments identify the author (Conklin) but nobody mapped the symbols. Not on DECODE; not in the repo (known.py: Conklin, Vosiklin, Declaration of Independence).</p>
+<p><b>Status and prior art.</b> Plaintext stated by the author (the Declaration of Independence, 1,339 words plus the 56 signers' names) but the system was never explained: 1,636 symbols for about 1,400 words means a word/abbreviation code, not a letter cipher. Schmeh (Cipherbrain, 25 Mar 2018) printed the sheet; the 15 comments identify the author (Conklin) but nobody mapped the symbols. Not on DECODE; not in the repo (known.py: Conklin, Vosiklin, Declaration of Independence). Measured 22 Dec 2026 (PR #3195, targets/conklin1925): 41 columns by 39 rows, 1,634 signs in title and grid; the text is keyed with three unpublished texts and is not shorthand. Not solved.</p>
 <p><b>Outcome so far.</b> Not yet attempted by the project. Prior-art check: plaintext stated by the author; system unexplained (checked 28 Oct 2026: Cipherbrain post and comments, web search 'Conklin cryptogram').</p>
 <p><b>Check first.</b> Transcribe the symbols from Schmeh's 1010x1500 photo (or order a scan of the NYPL sheet), align with the Declaration text word by word and check whether symbols are words, abbreviations or a shorthand; if it is a shorthand, drop it (brief excludes shorthand).</p>
 <ul><li><a href="https://github.com/dbourdeau/cyphersolver/blob/main/targets/conklin1925/NOTES.md" rel="noopener">targets/conklin1925/NOTES.md</a>: what was tried and ruled out (<a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/conklin1925" rel="noopener">the folder</a>)</li></ul>
@@ -171,7 +171,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 <h2>Scores</h2>
 <dl class="facts">
   <dt>Importance</dt><dd><span class="dots " title="1 of 5"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span> 1 of 5</dd>
-  <dt>Solvability</dt><dd><span class="dots " title="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span> 4 of 5</dd>
+  <dt>Solvability</dt><dd><span class="dots " title="2 of 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span> 2 of 5</dd>
   <dt>Difficulty</dt><dd><span class="dots diff" title="2 of 5"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span> 2 of 5</dd>
   <dt>Class B</dt><dd>part of a key or a known cipher family of the same office is in print or on DECODE</dd>
   <dt>Note</dt><dd>Scored from Schmeh's photograph of the sheet (viewed) during the Oct 2026 Riverbank sweep (research/chi_riverbank/)</dd>
@@ -188,7 +188,7 @@ If you cannot open issues or pull requests, write this report for your human to 
 </div></footer>
 <script>(function(){var b=document.querySelector('.agentbox .copy'),p=document.getElementById('agent');if(!b||!p)return;
 b.addEventListener('click',function(){var t=p.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1600);},function(){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);});});})();</script>
-<script src="catalogue-data.js?v=1887d37f"></script>
+<script src="catalogue-data.js?v=52f8c8d4"></script>
 <script src="site.js?v=24d6371d"></script>
 </body>
 </html>
