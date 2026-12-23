@@ -416,16 +416,16 @@
    {
     "who": "dudout",
     "role": "transcription",
-    "note": "two letters to the Count of Fuentes in this cipher, cipher and clear leaf (BNE Mss/8695 vol. 1, ff. 13 and 40), and the 49 key values matched from them (with Claude Opus 5.6)",
+    "note": "eight letters to the Count of Fuentes in this cipher, cipher and clear leaf (BNE Mss/8695 vol. 1), a held-out test of the key on one of them, and 129 key values matched from them (with Claude Opus 5.6)",
     "date": "2026-12-23",
     "source": "targets/anover1610/contributor_dudout_bne8695/"
    }
   ],
-  "fraction_read": 0.865,
+  "fraction_read": 0.899,
   "fraction_read_method": "measured",
-  "fraction_read_source": "Strict count from reading.md, word by word (14 Nov 2026): 89 words; 77 sure. Holes: the 10 words the reading brackets (buena U01, aviso 101, trato 241, bien 114: context-only codes; disimulacion: e = mu from context; persona: fo = so, a revisable transfer, grade M, no direct parallel in key.tsv; puerto, entablando, capitulado: a doubtful null 28~ or 58~ inside the word; otras: the otraas anomaly) and 2 words on a sign the transcriptions do not settle (mando, gel{b?}; porque in line 5, bo or 60). The contributor's own figure is 78 of 88 words = 0.886 (his looser ones: 173 of 211 group occurrences in firm words, 202 of 211 with a table equivalence).",
+  "fraction_read_source": "80 of 89 words since 23 Dec 2026: aviso (101), bien (114) and puerto (null 28~) are supported by clear leaves of BNE Mss/8695 (contributor_dudout_bne8695/no13_test/); the two words with 58~ stay holes. Before that, strict count from reading.md, word by word (14 Nov 2026): 89 words; 77 sure. Holes then: the 10 words the reading brackets (buena U01, aviso 101, trato 241, bien 114: context-only codes; disimulacion: e = mu from context; persona: fo = so, a revisable transfer, grade M, no direct parallel in key.tsv; puerto, entablando, capitulado: a doubtful null 28~ or 58~ inside the word; otras: the otraas anomaly) and 2 words on a sign the transcriptions do not settle (mando, gel{b?}; porque in line 5, bo or 60). The contributor's own figure is 78 of 88 words = 0.886 (his looser ones: 173 of 211 group occurrences in firm words, 202 of 211 with a table equivalence).",
   "key_file": "key.tsv",
-  "notes": "Written up as read in part on 14 Nov 2026 (owner's decision). Ten lines of f. 53r read in part from a key rebuilt from sibling letters; 77 of 89 words sure. The transcription and the sibling parallels are unchecked against the images by the project (Memoria de Madrid refuses scripted requests; page 2 was seen once in a browser on 2 Nov 2026, no copy kept). The open codes are still workable from the unglossed and further glossed letters of the series, which belong to catalogue 1988.",
+  "notes": "Written up as read in part on 14 Nov 2026 (owner's decision). Ten lines of f. 53r read in part from a key rebuilt from sibling letters; 80 of 89 words sure since 23 Dec 2026 (77 before). The transcription and the sibling parallels are unchecked against the images by the project (Memoria de Madrid refuses scripted requests; page 2 was seen once in a browser on 2 Nov 2026, no copy kept). The open codes are still workable from the unglossed and further glossed letters of the series, which belong to catalogue 1988.",
   "gaps": [
    {
     "item": "transcription of f. 53r and of the sibling parallels against the manuscripts",
@@ -440,7 +440,7 @@
    {
     "item": "U01 (buena), 101 (aviso), 114 (bien), 241 (trato), e = mu, fo = so (persona), the nulls 28~ and 58~, the otraas anomaly",
     "blocker": "open-codes",
-    "detail": "values from context or by a revisable transfer (fo = so, grade M, no direct parallel); tried against the glossed letter I 243,18 (Brice Dudout's alignment, 14 Nov 2026): none of them occurs in it. Still workable from further glossed letters of the series (I 242,66 and others) once a transcription of them is available."
+    "detail": "values from context or by a revisable transfer (fo = so, grade M, no direct parallel); tried against the glossed letter I 243,18 (Brice Dudout's alignment, 14 Nov 2026): none of them occurs in it. Update 23 Dec 2026: 101 = aviso and 114 = bien now have grade C and 28~ is null, from six more letters of BNE Mss/8695 (contributor_dudout_bne8695/no13_test/); 101, 114 and 28~ are in the reading since then. Still workable from further glossed letters of the series (I 242,66 and others) once a transcription of them is available."
    },
    {
     "item": "Devos 1950 and any complete key sheet of the series",
@@ -472,7 +472,7 @@
     "reading": "reading.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.865,
+    "read_share": 0.899,
     "summary": "Philip III learns that Dutchmen have gone to set up a factory at Pinda on the coast of Angola, against the truce, and charges the Count of Añover to remedy it without sending anyone to the Islands, and to report.",
     "translation": "translation.md",
     "reading_review": {
@@ -481,7 +481,7 @@
      "date": "2026-11-14",
      "note": "decryption.txt and reading.md read as Spanish sentences against translation.md: the ten lines are one connected royal order (news of the Dutch at Pinda; the charge to remedy it; no person to be sent to the Islands; report back) and every clause holds. 12 of 89 words are holes (10 bracketed in the reading, 2 on an unsettled sign); they are scattered, and the sense of each is narrow, which is why grade A. Not compared with the manuscript."
     },
-    "note": "Words 89; sure 77 (0.865). The 12 holes are listed in outcome.fraction_read_source."
+    "note": "Words 89; sure 80 (0.899). The 9 holes are listed in outcome.fraction_read_source."
    },
    {
     "doc": "i242-35",
@@ -492,8 +492,8 @@
     "translation": "contributor_bauchau_242_35_59_60/translation_242_35.md",
     "language": "es",
     "state": "read in part",
-    "read_share": 0.886,
-    "summary": "The King tells the Archduke what the Queen of France (regent after Henri IV's death) has proposed on the Jülich-Cleves claims: arms to be laid down together, the Archduke's troops sent back to their garrisons if her army is dismissed, the matter to be decided by law. About 89% of the words are sure; the gaps are words with no value and some filled from context.",
+    "read_share": 0.926,
+    "summary": "The King tells the Archduke what the Queen of France (regent after Henri IV's death) has proposed on the Jülich-Cleves claims: arms to be laid down together, the Archduke's troops sent back to their garrisons if her army is dismissed, the matter to be decided by law. About 93% of the words are sure; the gaps are words with no value and some filled from context.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2529 (AI agent, for the maintainers); not a person",
@@ -502,7 +502,7 @@
      "date": "2026-12-17",
      "note": "I 242,35: coherent Spanish about Julich-Cleves (Lerma, 19 June 1610, five weeks after Henri IV's assassination, Marie de Medici as regent) with about 13% of words holes or supplied; transcription from screenshots, not checked against the manuscript."
     },
-    "note": "298 words, 34 holes (40 at the PR review of #2529, six filled on 23 Dec 2026 from BNE Mss/8695). Some words are filled from context without brackets (Su Alteza, los pretensores). Transcription not checked against the manuscript. I 242,33 (Lerma, 19 June 1610, glossed) is probably the glossed copy of the same letter and is the test left."
+    "note": "298 words, 22 holes (40 at the PR review of #2529; 18 filled on 23 Dec 2026 from BNE Mss/8695). Some words are filled from context without brackets (Su Alteza, los pretensores). Transcription not checked against the manuscript. I 242,33 (Lerma, 19 June 1610, glossed) is probably the glossed copy of the same letter and is the test left."
    },
    {
     "doc": [

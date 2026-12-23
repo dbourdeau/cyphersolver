@@ -17,6 +17,8 @@ The rule for closing a sign was hashed before the cipher was transcribed at full
 
 **Correction, 23 December 2026.** A second AI agent (same model) re-read both clear leaves in full against the images, with this text known, so not blind. No word of the text was found false. Letters lost in the gutter had been completed without a sign: they are now in square brackets, and one loss that was not shown is marked. The errata are at the head of `f13_clear.txt` and `f40_clear.txt`. The same agent also transcribed five cipher lines drawn at random before opening this folder (93 signs, no difference). `key.tsv`, the cipher files and the scores are unchanged.
 
+**Six more letters of the volume, 23 December 2026:** `no13_test/`. The key passes a held-out test on one of them, and 80 more signs get a value. Rows from I 242,29.L01 down in `corrections.tsv` come from there.
+
 Limits: AI agents made all of it; most cipher lines have no second transcription, and no person has checked it. Line ends of f. 40 verso are lost in the gutter (`...`). `99` is *y* in the clear leaf of f. 40 and *assi* in the gloss of I 243,18, so it is not in the table; nor are `fe` and `q` (together *jus* in *justo*), `bun` or `xe`.
 
 The PDF was downloaded by hand from bnedigital.bne.es on 23 December 2026 and states no licence: no image is included.
