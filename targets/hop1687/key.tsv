@@ -1,0 +1,27 @@
+# A number 1-24 is an indicator: it sets the row until the next indicator. 25-48 are read in the row. 49-96 are second and third numbers for the same places: see homophones.tsv.
+# order = the order of the four groups A aeinrw, D dhmquz, C cglpty, B bfkosx from 25 on; turn = how far each group is turned. 1, 2 and 9 do not occur.
+indicator	order	turn	25	26	27	28	29	30	31	32	33	34	35	36	37	38	39	40	41	42	43	44	45	46	47	48
+1	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+2	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+3	DCBA	D1C1B0A0	z	d	h	m	q	u	y	c	g	l	p	t	b	f	k	o	s	x	a	e	i	n	r	w
+4	CBAD	C1B1A0D1	y	c	g	l	p	t	x	b	f	k	o	s	a	e	i	n	r	w	z	d	h	m	q	u
+5	DCBA	D2C2B1A1	u	z	d	h	m	q	t	y	c	g	l	p	x	b	f	k	o	s	w	a	e	i	n	r
+6	ADCB	A0D1C0B0	a	e	i	n	r	w	z	d	h	m	q	u	c	g	l	p	t	y	b	f	k	o	s	x
+7	BADC	B1A1D1C1	x	b	f	k	o	s	w	a	e	i	n	r	z	d	h	m	q	u	y	c	g	l	p	t
+8	CBAD	C2B2A1D2	t	y	c	g	l	p	s	x	b	f	k	o	w	a	e	i	n	r	u	z	d	h	m	q
+9	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+10	ADCB	A3D4C3B3	n	r	w	a	e	i	m	q	u	z	d	h	p	t	y	c	g	l	o	s	x	b	f	k
+11	DCBA	D3C3B2A2	q	u	z	d	h	m	p	t	y	c	g	l	s	x	b	f	k	o	r	w	a	e	i	n
+12	CBAD	C3B3A2D3	p	t	y	c	g	l	o	s	x	b	f	k	r	w	a	e	i	n	q	u	z	d	h	m
+13	DCBA	D4C4B3A3	m	q	u	z	d	h	l	p	t	y	c	g	o	s	x	b	f	k	n	r	w	a	e	i
+14	ADCB	A2D3C2B2	r	w	a	e	i	n	q	u	z	d	h	m	t	y	c	g	l	p	s	x	b	f	k	o
+15	BADC	B3A3D3C3	o	s	x	b	f	k	n	r	w	a	e	i	q	u	z	d	h	m	p	t	y	c	g	l
+16	CBAD	C4B4A3D4	l	p	t	y	c	g	k	o	s	x	b	f	n	r	w	a	e	i	m	q	u	z	d	h
+17	BADC	B0A0D0C0	b	f	k	o	s	x	a	e	i	n	r	w	d	h	m	q	u	z	c	g	l	p	t	y
+18	ADCB	A5D0C5B5	e	i	n	r	w	a	d	h	m	q	u	z	g	l	p	t	y	c	f	k	o	s	x	b
+19	DCBA	D5C5B4A4	h	m	q	u	z	d	g	l	p	t	y	c	k	o	s	x	b	f	i	n	r	w	a	e
+20	CBAD	C5B5A4D5	g	l	p	t	y	c	f	k	o	s	x	b	i	n	r	w	a	e	h	m	q	u	z	d
+21	DCBA	D0C0B5A5	d	h	m	q	u	z	c	g	l	p	t	y	f	k	o	s	x	b	e	i	n	r	w	a
+22	ADCB	A4D5C4B4	i	n	r	w	a	e	h	m	q	u	z	d	l	p	t	y	c	g	k	o	s	x	b	f
+23	BADC	B5A5D5C5	f	k	o	s	x	b	e	i	n	r	w	a	h	m	q	u	z	d	g	l	p	t	y	c
+24	CBAD	C0B0A5D0	c	g	l	p	t	y	b	f	k	o	s	x	e	i	n	r	w	a	d	h	m	q	u	z
