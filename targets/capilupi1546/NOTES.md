@@ -1,12 +1,12 @@
 # capilupi1546: Ippolito Capilupi to Ferrante Gonzaga, two cipher letters of May [1546], system Y read with a substitution of 1-2 digit codes (Estense, Autografoteca Campori, cc. 80a-80h; catalogue 1555)
 
-Status: in progress (Brice Dudout, 12 Nov 2026; integration check 13 Nov 2026). System Y is read in part (strict share 91.8 % since 02r was recoded at the merge of PR #984; 91.2 % before), several steps are untried, and no write-up page has been made.
+Status: in progress (Brice Dudout, 12 Nov 2026; integration check 13 Nov 2026). System Y is read in part (strict share 94.2 % since the check on screenshots of 23 Dec 2026; 93.9 % after the blind second reading of 22 Dec 2026, 91.8 % before), several steps are untried, and no write-up page has been made.
 
 - **Catalogue 2188** (Camillo Capilupi, Bolduch, 11 Dec 1545, cc. 44-47), decoded with this key by Jason Alan Merchant (issue #1650), is filed here in round 34 (10 Dec 2026). It is read in part: 194 of 211 cipher words sure (91.9%), and only 46r-46v are held out of the key build. See the section on catalogue 2188.
 
-- **System Y** (the cursive hand: images 02r, 04r, 05r, 05v, 06r, 06v, 07r) is read in part. Strict share (README rule, sure words only): 635 of 692 = **91.8 %** with 02r recoded (PR #984, 26 Nov 2026); 631 of 692 = 91.2 % before. The contributor's own figure counts the probable words as read: 670/692 = 96.8 % (668/692 = 96.5 % before).
+- **System Y** (the cursive hand: images 02r, 04r, 05r, 05v, 06r, 06v, 07r) is read in part. Strict share (README rule, sure words only): 652 of 692 = **94.2 %** since the check on screenshots of 23 Dec 2026 (last section); 650 = 93.9 % after the blind second reading of 22 Dec 2026, 635 = 91.8 % before. The contributor's own figure counts the probable words as read: 678/692 = 98.0 % (670/692 = 96.8 % before).
 - **By document, strict:** 02r 95.3 % (122/128 since PR #984; 92.2 % before), 04r 96.6 %, 05r-05v 87.3 %, 06r-07r 90.6 %. 04r (118 words) reaches the 95 % bar and is read. 02r is over it in sure words, but stays read in part: every gain on 02r comes from sign checks and the interlinear rule, and a sign check does not change a class (see Integration of PR #984).
-- **System X** (images 03r and 09r, about 1,400 digits) is a different hand and system and is not attacked.
+- **System X** (images 03r and 09r, about 1,400 digits) is a different hand and system. New blind transcription and one attack on 23 Dec 2026 (`system_x_2312/`): **decoded, not read, test failed** (M 0.563 on held-out 09r, bar 0.60; controls max 0.232). Key proposed, not validated.
 - **The key** was proposed by Claude Fable 5.2, frozen, and passed one preregistered measure on the held-out folio 05r: M = 0.7962 against 200 controls (max 0.175). The frozen key and the measure's lexicon were added in PR #521; the hash, M and the controls were re-run and checked on 13 Nov 2026 (second integration check below).
 - **No human palaeographer** has checked the transcription or the reading as a whole. On 18 Nov 2026 the contributor, Brice Dudout, answered two blind sheets of 20 doubtful digits (sheets C and R, 4 controls of 4); see Sign checks, 18 Nov 2026. The checker is the contributor, not an independent reader.
 
@@ -40,7 +40,7 @@ A second hand added pale superscript letters over some digits:
 - 03r lines 13 and 16: further letters;
 - 09r: k, r, n, l, c, e, t, v, and '9^c 5 8^l 7' twice.
 
-This is a partial period gloss, but it cannot be aligned: 8 carries i on 03r and l on 09r, and no word can be read from it. No crib was drawn from it. X has about 1,400 digits, too short to break alone, and was not attacked.
+This is a partial period gloss, but it cannot be aligned: 8 carries i on 03r and l on 09r, and no word can be read from it. No crib was drawn from it. X has about 1,400 digits, too short to break alone, and was not attacked. (Update, 23 Dec 2026: on the new transcription both readers see i over the 8 on both pages, and X was attacked; see the last section.)
 
 **Y (the other folios).** A cursive hand with no overlines. The decisive transcription point: the hand has two signs shaped like 7, a short 7 with a flat bar (= 7) and a long descending hook like ')' (= 9). A loop on a stem is 4. Without this distinction the text cannot be used.
 
@@ -211,15 +211,15 @@ is made.
 
 Status stays "in progress": no write-up page. Gaps marked workable are not blocked from outside.
 
-- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits in another system; the glosses are partial and not alignable. A table or a clear copy would open it.
+- **System X (03r, 09r)** - blocker: too-short. About 1,400 digits. A key was proposed on 23 Dec 2026 but failed its single test on 09r (last section). Both pages are now used, so a new test needs another text in this system (none is known), a table or a clear copy.
 - **02r, 4 probable words ({non}, {che}, {V. Ecel.}, {la}) and 2 unresolved (‹ao›, ‹as›)** - blocker: workable. 02r is over the bar in sure words (122/128 = 95.3 %) but stays read in part: the gains come from sign checks, which do not change a class. Not blocked from outside; no second look at the image was made in the escalation round of 14 Dec 2026.
 - **05r under the bar (93.9 %), 8 restored words to check on the image** - blocker: workable. The Estense images are online; no better image is needed, only the check.
 - **The key on capilupi1545 c. 48 and c. 49r** - blocker: workable. A quick test at integration shows the key gives Italian runs on their first-pass digits (see Integration check), but they were part of the build set and the transcription is a first pass. To be read properly, on a re-transcription; Matthew Kennedy's edition (DOI 10.5281/zenodo.24473020, Part III, 660 digits of c. 48 and cc. 49-50) is a second transcription to compare with, not seen here.
 - **Date (1545 or 1546)** - blocker: needs-physical-access. The docket year conflicts with the content.
-- **Carta mapping of the image labels** - blocker: needs-physical-access.
+- **Carta mapping of the image labels** - folio numbers settled on 23 Dec 2026 (last section); in pencil only 80b (03r) and 80d (05r) have been seen. blocker: workable.
 - **Catalogue 2188 (cc. 44-47), read in part, 194 of 211 cipher words sure (91.9%, Pass-1 digits; issue #1650).** The blind second reading of the digits on 44r-46v is done (Claude Opus 5.5, 10 Dec 2026, `merchant_2188/blind2/`): 98.9-99.1% agreement, with the held-out 46r-46v confirmed (347 of 348 digits). Open: the 8 cells his second look left unsettled (44r_07, 44v_02, 44v_04, 44v_06, 44v_14, 44v_15, 44v_17, 46v_01), the 14 restored words and ‹cotzichi› (44v), a second reading of the clear text, and a human check. - blocker: workable. The Estense images are online; the host is refused only by this session's proxy. Check Chiesi for prior art.
 
-Not gaps but owed: a human reader of transcription and reading (nobody has checked either; recorded in profile outcome.verification), and the 'mm' for t or l (code 11) and 'mignor' for 'signor' places, closed on 18 Nov 2026 as transcription errors, not a key gap (Sign checks, 18 Nov 2026); the committed transcriptions are not yet recoded.
+Not gaps but owed: a human reader of transcription and reading (nobody has checked either; recorded in profile outcome.verification), and the 'mm' for t or l (code 11) and 'mignor' for 'signor' places, closed on 18 Nov 2026 as transcription errors, not a key gap (Sign checks, 18 Nov 2026); the committed transcriptions were recoded on 22 Dec 2026.
 
 ## Escalation
 
@@ -261,6 +261,7 @@ Brice Dudout's project, with Claude agents directed by Brice Dudout.
 | `merchant_2188/` | catalogue 2188 (issue #1650, Jason Alan Merchant): his notes, two transcription passes, decodes, reading, measures, Gemini's clear text, decoder, addenda; our measure inputs and English translation |
 | `merchant_2188/blind2/` | catalogue 2188: Jason Alan Merchant's blind second digit transcription of 44r-46v (Claude Opus 5.5, issue #1650, 10 Dec 2026), its comparisons with Pass 1 and 2, his report and the IIIF image ids |
 | `dudout/HASHES-1555.md` | hashes and the re-run command, PR #521 |
+| `system_x_2312/` | system X, 23 Dec 2026: two blind readings, joint transcription, protocol, proposed key (not validated), measure (failed), scripts |
 | `profile.json` | the target profile |
 
 ## Contributor's note (dudout, 12 Nov 2026)
@@ -338,3 +339,19 @@ Asked in the review of #984. Same checker and method as plate 2511. Two targets,
   and 2511c are scored from `results.tsv` only. Rule and answers of plate 2511c are in one commit, so the order rests
   on the contributor's record. The other folios keep the 12 Nov figures; their sheet C and R corrections are in the
   contributor's local copies only.
+
+## Blind second reading of system Y, 22 Dec 2026
+
+Two blind readers read 04r, 05r, 05v, 06r, 06v and 07r again from the images, digits only (`second_reading_2212/`). 23 digits recoded, key unchanged: 635 -> **650 of 692** sure words (93.9 %), read in part. 04r 116/118, 05r-05v 142/158 (89.9 %), 06r-07r 270/288 (93.8 %). This also recodes the digits settled on sheets C and R (18 Nov 2026), except *dispiacque*. Three digits where the readers contradict those sheets are left as they were. The sections above keep the figures of their dates. System X and catalogue 2188 are untouched.
+
+## Check on screenshots of the pages, 23 Dec 2026
+
+All seven folios of system Y were read again by digit shape from screenshots taken by hand by Brice Dudout (`captures_check/`). 4,359 of our 4,372 signs are the same. Two digits of 05r change (*Vostra*, *riprenderlo*), and the first two signs of 02r line 8 become one compound sign. Key unchanged: 650 -> **652 of 692** sure words (94.2 %), read in part. 05r-05v 144/158 (91.1 %); the other folios keep their counts.
+
+**Folios.** The number at the top right of the pages is 107 on 03r, 108 on 04r, 109 on 05r, 110 on 06r, 111 on 07r and 112 on 09r.
+
+**System X: the transcription merges two signs.** On 03r our file writes 7 both for the short flat 7 and for the long hook, the distinction that made system Y readable. The new reading of 03r separates them: of the 127 aligned digits written 7 in our file, 77 are the short sign and 50 the hook (written 9 in `captures_check/`). It also sees one shape where our file has 9 and 4 (129 and 40 places). 09r shows the same hook on the page; it was not read again. The keyless attack of 10 Dec 2026 was run on the merged digits, so its negative result should be repeated on a new transcription. One AI reader; the files `transcription_03r.txt` and `transcription_09r.txt` are not changed.
+
+## System X, 23 Dec 2026: new transcription, attack, test failed
+
+See `system_x_2312/README.md`. Two blind readers, 1,400 of 1,408 signs the same, with the short 7, the long hook 9 and the closed 4 now kept apart. Under a preregistered protocol (03r built, 09r held out), a 1-2 digit substitution with 2 and 3 as nulls gives a key that agrees with 14 of the 17 clearly read small letters of 03r, which it did not use, but the single measure on 09r fails (M 0.563 against bar 0.60; controls max 0.232). Decoded, not read; key proposed, not validated. Jason Alan Merchant's negative attack of 10 Dec 2026 used the old transcription.
