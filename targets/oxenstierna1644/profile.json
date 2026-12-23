@@ -1,0 +1,203 @@
+{
+ "schema_version": 1,
+ "target": "oxenstierna1644",
+ "title": "Axel Oxenstierna to Johan Oxenstierna, Stockholm, 7/17 June 1644 (APW II C 1 no. 182; catalogue 11833): the letter table of spens1626 lowered by 5",
+ "documents": [
+  {
+   "id": "apw-iic1-182",
+   "read": "read in part",
+   "shelfmark": "Stockholm, Riksarkivet, Oxenstiernska samlingen, A. Ox. Slg. B II; printed in Acta Pacis Westphalicae II C 1, no. 182, p. 251; catalogue 11833",
+   "date": "1644-06-17",
+   "year": 1644,
+   "country": "Sweden",
+   "route": "Axel Oxenstierna (Stockholm) -> Johan Oxenstierna (Osnabrück)",
+   "places": {
+    "from": "Stockholm",
+    "to": "Osnabrück"
+   },
+   "language": "Swedish",
+   "pages": 1,
+   "cleartext_in_document": "mostly clear",
+   "plaintext": {
+    "location": [
+     "none"
+    ],
+    "source": "The edition prints the numbers and says they are not resolved in its source."
+   },
+   "length": {
+    "tokens": 49,
+    "distinct": 38,
+    "unit": "code groups",
+    "measured": false
+   },
+   "transcription": {
+    "by": "published",
+    "source": "APW digital, II C 1 no. 182",
+    "image_quality": "unknown",
+    "notes": "Numbers as printed; manuscript not seen."
+   }
+  }
+ ],
+ "system": {
+  "types": [
+   "homophonic",
+   "nomenclator"
+  ],
+  "summary": "24 places repeated three times (11-34, 35-58, 59-82), three codes a letter; larger numbers for words or names. Same letter order as spens1626 and rusdorff1625, where it starts at 16.",
+  "symbol_kind": "digits",
+  "digit_groups": {
+   "width": "mixed",
+   "separation": "commas"
+  },
+  "distinct_symbols": 38,
+  "diacritics": {
+   "used": false
+  },
+  "homophones": {
+   "used": true,
+   "max_per_vowel": 3,
+   "max_per_consonant": 3
+  },
+  "nomenclator": {
+   "present": true,
+   "kinds": [
+    "common words"
+   ]
+  },
+  "nulls": {
+   "present": "unknown"
+  },
+  "key_order": "random",
+  "word_division": "none",
+  "sibling_key": "targets/spens1626/key.tsv; targets/rusdorff1625/lasry2026/ctts/key.txt"
+ },
+ "conditions": {
+  "prior_solution": {
+   "exists": "no",
+   "where": "Catalogue 11833 (vetted 21 Dec 2026); issues, pull requests and targets of this repository searched 22 Dec 2026. The Gjörwell edition cited by APW was not opened.",
+   "found": "not found",
+   "used": false
+  },
+  "inputs": [
+   "transcription",
+   "sibling key",
+   "cleartext context"
+  ],
+  "attack": "sibling key",
+  "human_role": "Brice Dudout set the rules. AI agents screened the keys, ran the controls and wrote.",
+  "models": [
+   "Claude Opus 5.6 (Anthropic), agents run by Brice Dudout"
+  ],
+  "first_date": "2026-12-22",
+  "last_date": "2026-12-22"
+ },
+ "solution": [
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "what": "Swedish keys of the 1630s and 1640s (oxenstierna1635, oxenstierna1633, salvius1635) tried by hand.",
+   "result": "failed"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "sibling key",
+   "technique": [
+    "key matching",
+    "exhaustive search"
+   ],
+   "what": "469 key tables of the repository tried with shifts from -60 to 60; the letter table of spens1626 lowered by 5 gives 'cuius ingenium mihi est notum'.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "control",
+   "technique": [
+    "statistical test"
+   ],
+   "what": "Letters shuffled with the period kept: 0 of 20,000 reach the score (0.492 against 0.378 at best).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "reading",
+   "what": "6 of 13 cipher words read; 3 proposed; 4 codes without a value.",
+   "result": "partial"
+  }
+ ],
+ "outcome": {
+  "class": "read in part",
+  "key": "partial",
+  "method": "read after matching with key from external sources",
+  "method_basis": "The letter table published for spens1626 and rusdorff1625 fits after a constant shift of 5.",
+  "contribution": [
+   "key extended or corrected"
+  ],
+  "verification": [
+   "statistical test"
+  ],
+  "validation": {
+   "date": "2026-12-22",
+   "verdict": "pass",
+   "file": "verification/RESULT-control.txt",
+   "notes": "Contributor's control (not docs/_validate.py): 0 of 20,000 period-keeping shuffles reach 0.492. No text held out: 49 groups only."
+  },
+  "fraction_read": 0.462,
+  "fraction_read_unit": "words",
+  "fraction_read_method": "measured",
+  "fraction_read_source": "reading.md: draga, cuius, ingenium, mihi, est, notum = 6 of 13; proposed words and codes are holes",
+  "provenance": "mixed",
+  "credits": [
+   {
+    "who": "kvant",
+    "role": "key or decipherment used",
+    "note": "letter table of spens1626 (PR #2350), used here lowered by 5",
+    "date": "2026-12-14",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/2350"
+   },
+   {
+    "who": "lasry",
+    "role": "key or decipherment used",
+    "note": "the same table in rusdorff1625, with a place for k",
+    "date": "2026-10-21",
+    "source": "https://github.com/dbourdeau/cyphersolver/pull/72"
+   },
+   {
+    "who": "dudout",
+    "role": "solution",
+    "note": "shift of 5 found, control run, 6 of 13 words read",
+    "date": "2026-12-22"
+   }
+  ],
+  "gaps": [
+   {
+    "item": "1152, 169, 203, 3540",
+    "blocker": "open-codes"
+   },
+   {
+    "item": "24, 84, 85 (k, ä, ö proposed)",
+    "blocker": "too-short"
+   },
+   {
+    "item": "manuscript not compared with the print; Gjörwell's edition not opened",
+    "blocker": "not-attempted"
+   }
+  ],
+  "key_file": "key.tsv",
+  "texts": [
+   {
+    "doc": "apw-iic1-182",
+    "label": "Axel to Johan Oxenstierna, 7/17 June 1644, two cipher runs",
+    "transcription": "transcription.txt",
+    "decryption": "decryption.txt",
+    "reading": "reading.md",
+    "translation": "reading.md",
+    "language": "sv",
+    "state": "read in part",
+    "read_share": 0.462,
+    "cipher_words": 13,
+    "holes": 7,
+    "summary": "Writing to his son at the peace congress about the other side's delays, the chancellor hides two remarks in cipher; the second ends, in Latin, 'whose nature is known to me'. The words that say who is meant are still codes."
+   }
+  ]
+ }
+}
