@@ -1,6 +1,9 @@
 {
  "_about": "Queue of pending DECODE edits. Add entries via the /writeup skill; build with decode_updates/build.py; set sent:true once edited on DECODE.",
  "targets": {
+  "hm1648": {
+   "skip": "No DECODE record found for this letter by reference or names (catalogue vetting of 12 Dec 2026; the live site was not searched again), so there is no edit to send."
+  },
   "geheimschrift1932": {
    "skip": "No DECODE record is known for this letter (Forum Polizeigeschichte Sachsen, inv. 14-20); the stored DECODE lists were searched on 21 Dec 2026, the live site was not. HOLD: private letter, deciphered with the key completed by Brice Dudout (PR #3177); do not send until the contributor agrees."
   },

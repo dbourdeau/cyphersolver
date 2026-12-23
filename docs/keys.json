@@ -1,6 +1,14 @@
 {
  "keys": [
   {
+   "id": "k-hm1648",
+   "label": "Henrietta Maria to Scotland, January 1648: syllables in order from 56, with letter numbers and signs",
+   "kind": "rebuilt here",
+   "by": "cyphersolver (OpenAI Codex, revised with Claude)",
+   "year": 1648,
+   "note": "63 signs with a value, one of them tentative; eight groups open. targets/hm1648/key.txt."
+  },
+  {
    "id": "k-geheimschrift1932",
    "label": "Secret signs of a private letter, Dresden police board, 1932",
    "kind": "contemporary key",
@@ -10033,6 +10041,12 @@
  ],
  "links": [
   {
+   "key": "k-hm1648",
+   "target": "hm1648",
+   "how": "rebuilt from",
+   "note": "61 of 70 cipher words, from this one letter"
+  },
+  {
    "key": "k-geheimschrift1932",
    "target": "geheimschrift1932",
    "how": "adapted",
@@ -16894,6 +16908,10 @@
  "source_links": [
   {
    "source": "s-cyphersolver",
+   "key": "k-hm1648"
+  },
+  {
+   "source": "s-cyphersolver",
    "key": "k-geheimschrift1932"
   },
   {
@@ -20147,6 +20165,16 @@
   "bourdeaux1806": "Read from the ministry's French clear copies, not by a key: no Berlin key of 1806-07 was recovered or rebuilt, and Dudout's St Petersburg table of 1808 (k-bourdeaux1808) reads isolated groups only (0.8302 and 0.8065, under 0.85)."
  },
  "tried": [
+  {
+   "key": "k-lasry-sp106-8",
+   "target": "hm1648",
+   "note": "Household key of January 1646, English word codes; compared, no values fit (NOTES, Escalation)."
+  },
+  {
+   "key": "k-lasry-sp106-5",
+   "target": "hm1648",
+   "note": "King-Queen key of January 1646, English word codes; compared, no values fit (NOTES, Escalation)."
+  },
   {
    "key": "k-duhart1921",
    "target": "duhart1926",

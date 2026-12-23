@@ -1016,6 +1016,11 @@ PAGES = [
          blurb='The Danish resident in Stockholm had his secretary enter the secret passages of his letters in a register as bare number runs. A table of the numbers 8 to 64, rebuilt from glossed letters of 1648 and tested on another, reads the entry to the chancellor of 20 November 1647 in part: a war council is held, they would gladly have a named man as general, he could become General of the Realm. A second entry, to Hannibal Sehested, was deciphered in part with his own key, found in the archive. 22 of 44 tokens in all.',
          quote='&ldquo;kunde hand &hellip; at bliwe rigens felther{re}&rdquo;',
          rights='Rigsarkivet, Copenhagen, TKUA, Speciel del, Sverige, Peder Juels og Mogens H&oslash;egs gesandtskabsarkiver, Ekstraktprotokol 1647&ndash;49 (Arkivalieronline unit 261585); transcription, table and reading by WAINUT'),
+    dict(slug='hm1648', footer_date='December 2026', label='Henrietta Maria 1648', year='22 January 1648', y=1648.06, place='Saint-Germain &rarr; address in cipher (Argyll papers)', st='partial', stt='key recovered from ciphertext-only, partial',
+         title='Henrietta Maria to a Scottish correspondent, Saint-Germain, 22 January 1648',
+         blurb='Queen Henrietta Maria has heard that the Scottish Committee of Estates approved declarations made in London. She asks her correspondent for good offices for the King and promises her gratitude. The key, a table of syllables in alphabetical order, was rebuilt from the letter itself: 61 of 70 cipher words are read. The address stays closed, so the cipher does not say who received it.',
+         quote='&ldquo;il me semble que je dois esp&eacute;rer de ce commencement des advantages bien plus consid&eacute;rables&rdquo;',
+         rights='Text only: the Maitland Club facsimile (1839) is linked at the National Library of Scotland, not reproduced'),
     dict(slug='albornoz1648', label='Philip IV to Albornoz 1648', year='1648', y=1648.56, place='Madrid &rarr; Rome (Cardinal Albornoz)', st='solved', stt='key from the ciphertext',
          title='Philip IV to Cardinal Albornoz, Madrid, 24 July 1648',
          blurb='Two copies of a royal letter to the ambassador in Rome in a syllabic cipher, with no decipherment filed with them (AHNOB Osuna, OSUNA,CT.2,D.32). Brice Dudout found the same cipher in a 1649 chapter of Luis de Haro enciphered for Albornoz whose plain copy was kept, rebuilt the key from it and tested it on held-out lines; the royal cipher of 1644&ndash;45, rebuilt from two other letters of the fonds, does not fit. The King insists that the nuncio at Madrid, Giulio Rospigliosi, the future Clement IX, be kept at his post. A second letter in the same cipher, the Count of O&ntilde;ate to Albornoz, Naples, 20 October 1648 (OSUNA,CT.8,D.5 item 83), was deciphered by Craig Vander Galien with K2 extended from the marginal decipherments of its own file: Cardinal Cesi is to hear that the disorders around Prince Savelli make his removal necessary. 177 of 189 cipher words of the two letters read, after two of the royal letter&rsquo;s code signs (74 <em>como</em>, 124 <em>ello</em>) were found glossed in O&ntilde;ate&rsquo;s dispatches. Contributed by Brice Dudout and Craig Vander Galien.',
@@ -6707,5 +6712,6 @@ IMAGES['lizaso1937'] = None
 IMAGES['mullinahone1921'] = None
 IMAGES['nassau1574'] = None
 IMAGES['torniello1526'] = None
+IMAGES['hm1648'] = None
 IMAGES['figaro1893rmay'] = None
 IMAGES['sudan1914'] = ('sudan1914_groups.jpg', 'The top of telegram 672: the dictionary words Aglossa and fistularia and the five cipher groups', 'Durham University Library, Abbas Hilmi II papers, HIL/65/1122, frame 310, via Durham IIIF (CC BY-NC-ND 4.0)')

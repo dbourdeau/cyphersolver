@@ -5,7 +5,7 @@
  "documents": [
   {
    "id": "34",
-   "shelfmark": "Argyll papers, Inveraray, HMC VI item 25, Maitland Club no. 34, pp. 41-42",
+   "shelfmark": "Argyll papers, HMC VI item 25, Maitland Club no. 34 (1839), pp. 41-42",
    "year": 1648,
    "date": "22 January 1648",
    "country": "France",
@@ -18,7 +18,7 @@
     ]
    },
    "length": {
-    "tokens": 223,
+    "tokens": 222,
     "distinct": 71,
     "unit": "mixed",
     "measured": true,
@@ -42,7 +42,7 @@
   "distinct_symbols": 71,
   "diacritics": {
    "used": true,
-   "note": "Strokes and roof marks above figures."
+   "note": "Strokes and roof marks above figures. No number takes two values by its marks."
   },
   "homophones": {
    "used": true
@@ -68,7 +68,8 @@
   "attack": "ciphertext-only",
   "human_role": "Selected catalogue 8703.",
   "models": [
-   "OpenAI Codex"
+   "OpenAI Codex",
+   "Claude Opus 5.6"
   ],
   "tools": [
    "PyMuPDF",
@@ -76,9 +77,9 @@
    "Numba",
    "lang.lm"
   ],
-  "sessions": 1,
+  "sessions": 2,
   "first_date": "2026-12-15",
-  "last_date": "2026-12-15"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -105,21 +106,74 @@
    "what": "Grid offset test on synthetic and actual messages, plus 2000 shuffled grids.",
    "result": "worked"
   },
-  {"date": "2026-12-23", "kind": "verification", "technique": ["statistical test", "language-model scoring"], "what": "Statistical validation (docs/_validate.py): 208 tokens, 59 types, fr-grand-siecle order 4: reading -2.045 per letter; random keys -3.998 (z 7.2); key annealed onto shuffled ciphertext best -2.316 (mean -2.323, z 42.5); annealer on the real text -2.211. Verdict: pass.", "result": "worked"}
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "technique": [
+    "statistical test",
+    "language-model scoring"
+   ],
+   "what": "Statistical validation (docs/_validate.py): 213 tokens, 62 types, fr-grand-siecle order 4: reading -2.07 per letter; random keys -3.908 (z 6.6); key annealed onto shuffled ciphertext best -2.242 (mean -2.32, z 6.0); annealer on the real text -2.266. Verdict: pass.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "reading",
+   "what": "Rechecked the seven tentative readings on the enlarged facsimile: the last a of line 11 is clear text (et a la verite), 47 is s with any number of strokes (demandois pas), the 9 of line 13 is g, g and h are ordinary signs, 26 is l and stays tentative.",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "literature search",
+   "what": "Looked for other letters in the key in the Lennoxlove calendar: two undeciphered letters of the Queen of the same months and five keys (GD406/1/2197), none online.",
+   "result": "failed"
+  }
  ],
  "outcome": {
-  "validation": {"date": "2026-12-23", "model": "fr-grand-siecle", "file": "validation.tsv", "tokens": 208, "types": 59, "tokens_per_type": 3.53, "score": -2.045, "nulls": {"random keys": {"n": 200, "mean": -3.998, "sd": 0.271, "max": -3.415, "z": 7.2, "p": 0.005}, "shuffled refit": {"n": 6, "mean": -2.323, "sd": 0.007, "max": -2.316, "z": 42.5, "p": 0.1429}}, "power": -2.211, "verdict": "pass", "notes": "claimed per-occurrence score -2.045; polyphony 0.0; 15 unread tokens left out; annealer on the real text from random keys reached -2.211"},
+  "validation": {
+   "date": "2026-12-23",
+   "model": "fr-grand-siecle",
+   "file": "validation.tsv",
+   "tokens": 213,
+   "types": 62,
+   "tokens_per_type": 3.44,
+   "score": -2.07,
+   "nulls": {
+    "random keys": {
+     "n": 200,
+     "mean": -3.908,
+     "sd": 0.28,
+     "max": -3.165,
+     "z": 6.6,
+     "p": 0.005
+    },
+    "shuffled refit": {
+     "n": 6,
+     "mean": -2.32,
+     "sd": 0.042,
+     "max": -2.242,
+     "z": 6.0,
+     "p": 0.1429
+    }
+   },
+   "power": -2.266,
+   "verdict": "pass",
+   "notes": "claimed per-occurrence score -2.07; polyphony 0.0; 9 unread tokens left out; annealer on the real text from random keys reached -2.266"
+  },
   "class": "read in part",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Repeated spellings and ordered syllables, with clear phrases as context.",
   "contribution": [
    "key recovered"
   ],
-  "verification": ["matched control", "statistical test"],
-  "fraction_read": 0.932735,
+  "verification": [
+   "matched control",
+   "statistical test"
+  ],
+  "fraction_read": 0.871429,
   "fraction_read_method": "measured",
-  "fraction_read_source": "reading.txt, excluding 7 doubtful and 8 unresolved groups from the numerator.",
-  "fraction_read_unit": "tokens",
+  "fraction_read_source": "docs/_replay.py (62 words with values, 8 open groups counted as words), less qu'elles, whose l is tentative. By groups 213 of 222.",
+  "fraction_read_unit": "words",
   "texts": [
    {
     "doc": "34",
@@ -129,15 +183,19 @@
     "reading": "french.txt",
     "translation": "english.txt",
     "language": "fr",
-    "summary": "The Queen asks her correspondent to use his influence for the King and promises to show her gratitude.",
+    "summary": "The Queen has heard that the Scottish Committee of Estates approved declarations made in London and hopes for more for the King. She asks her correspondent for good offices and promises gratitude to the extent of her means.",
     "reading_review": {
      "grade": "B",
      "by": "PR review of #2500 (AI agent, for the maintainers); not a person",
      "date": "2026-12-23",
      "reader_kind": "model",
      "independent": true,
-     "note": "Read the decryption as French sentences and compared all sixteen cipher lines with the Maitland Club facsimile. A coherent letter from the salutation to the clear ending. Settled 117 (esperer) and q (j'auray) and corrected 20 to 26 with two strokes. Seven signs remain tentative, the isolated o on line 11 does not fit the sentence, and eight code groups are open."
-    }
+     "note": "Read the decryption as French sentences and compared all sixteen cipher lines with the Maitland Club facsimile. A coherent letter from the salutation to the clear ending. The write-up of the same day settled six of the seven signs then tentative, which gives the two parallel clauses 'si je ne ... pas'. Eight code groups are open."
+    },
+    "state": "read in part",
+    "cipher_words": 70,
+    "holes": 9,
+    "read_share": 0.871429
    }
   ],
   "key": "partial",
@@ -153,11 +211,19 @@
   "key_file": "key.txt",
   "gaps": [
    {
-    "item": "Address and isolated groups 402, 330, 51, 302, 304",
+    "item": "Address groups 303, 13 and 502",
     "blocker": "no-key-material"
    },
    {
-    "item": "Seven doubtful readings detailed in NOTES.md",
+    "item": "Group 51, between des and a Londres",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Groups 402, 330, 302 and 304, perhaps nulls",
+    "blocker": "no-key-material"
+   },
+   {
+    "item": "Value l of 26 in qu'elles, one occurrence",
     "blocker": "too-short"
    }
   ]

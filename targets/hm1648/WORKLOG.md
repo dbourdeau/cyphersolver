@@ -9,3 +9,4 @@
 - 2026-12-15 ? Reinspected g/q, line 5's repeated 107, line 10's final h, plain and marked 47, and the clear signature. Retained the ambiguous readings and unassigned figures.
 - 2026-12-15 ? Regenerated the aligned text and counted all 223 groups. Checked row offset on a synthetic control and the letter, then ran 2,000 shuffled grids. Results in NOTES.md.
 - 2026-12-15 — Added the English translation and profile. Repository validation passed on the 206 secure tokens. The reading checker scored the French 0.467 (marginal). Human review pending.
+- 2026-12-23 — Write-up: rechecked the seven tentative readings on the enlarged facsimile and settled six; 222 groups, 213 read; 61 of 70 words. Searched the Lennoxlove calendar for siblings. Added replay.py.

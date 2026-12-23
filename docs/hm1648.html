@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Henrietta Maria, a letter in cipher from Saint-Germain, 22 January 1648</title>
+<meta name="description" content="Queen Henrietta Maria asks a Scottish correspondent for help for Charles I in a letter of 22 January 1648, mostly in cipher. The key was recovered from the letter itself; 61 of 70 cipher words are read.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- site:nav -->
+<section class="hero">
+<div class="cipherstrip" translate="no">99 &middot; 35&prime; &middot; 64 &middot; q &middot; 123 &middot; h<br>mo &middot; n &middot; co &middot; u &middot; si &middot; n<br>121 = sa &middot; 122 = se &middot; 123 = si</div>
+<p class="kicker">Saint-Germain &rarr; address in cipher (Argyll papers) &middot; syllable cipher &middot; 22 January 1648 &middot; key recovered from the ciphertext, partial</p>
+<h1>Henrietta Maria&rsquo;s cipher letter of 22 January 1648</h1>
+<p class="sub">The Queen hears good news from Scotland, asks a &ldquo;cousin&rdquo; there to help the King, and promises her gratitude.</p>
+<p class="meta">Daniel Bourdeau</p>
+</section>
+<main>
+<div class="callout glance">
+<p class="gl-top"><strong>At a glance</strong><span class="gl-res">Ciphertext-only break, partial &middot; 61 of 70 cipher words</span></p>
+<dl>
+<dt>The letter</dt><dd>Queen Henrietta Maria to a correspondent she calls <i>mon cousin</i>, Saint-Germain, 22 January 1648, in French. More than half of it is in cipher, the address included.</dd>
+<dt>Where</dt><dd>Printed in facsimile by the Maitland Club in 1839 (<i>Letters to the Argyll Family</i>, no. 34, pp. 41&ndash;42) and listed by the Historical Manuscripts Commission (Sixth Report, Argyll no. 25). The manuscript itself was not seen.</dd>
+<dt>The cipher</dt><dd>Numbers for syllables, in alphabetical order, with other numbers and signs for single letters.</dd>
+<dt>How it was deciphered</dt><dd>The key was rebuilt from the letter alone, from words spelled in more than one way.</dd>
+<dt>What it says</dt><dd>The Scottish Committee of Estates has approved declarations made in London. She hopes for more, and asks for her correspondent&rsquo;s good offices.</dd>
+<dt>Still open</dt><dd>Eight groups with no value, three of them in the address, so the cipher does not say who received the letter. The <i>l</i> of <i>qu&rsquo;elles</i> is tentative.</dd>
+<dt>Credit</dt><dd>Satoshi Tomokiyo pointed to the letter on <a href="https://cryptiana.blogspot.com/2026/03/an-undeciphered-letter-from-henrietta.html" rel="noopener">17 March 2026</a> as a letter that may never have been deciphered.</dd>
+</dl>
+</div>
+
+<h2 id="letter"><span class="num">01</span> The letter</h2>
+<p>The Maitland Club printed the letter as a facsimile, without a decipherment. The first page has the address and sixteen lines that mix cipher with French; the second ends in clear French with the place, the date and the signature, <i>Henriette Marie R.</i></p>
+<p>The marquess of Argyll is named as the recipient only because the letter was among his family&rsquo;s papers. The address reads <i>Pour</i> and then three numbers, 303, 13 and 502, that nobody has explained. The letter printed just before it, from Charles I to Argyll on 23 December 1647, asks for support for the King&rsquo;s agreement with the Scottish commissioners. It is background, not a copy of this text.</p>
+
+<h2 id="text"><span class="num">02</span> What it says</h2>
+<figure class="creveal" data-src="reveal/hm1648.json"></figure>
+<p>Accents, punctuation and most word divisions are ours. Numbers in angle brackets have no value yet, and the letter in square brackets is tentative.</p>
+<blockquote lang="fr" translate="no"><p>&lt;402&gt; Mon cousin &lt;330&gt; ayant apris que le committ&eacute; des estas en Escosse ont aprouv&eacute; les d&eacute;clarations des &lt;51&gt; &agrave; Londres, il me semble que je dois esp&eacute;rer de ce commencement des advantages bien plus consid&eacute;rables pour les affaires du Roy mon seigneur. Ce que vous y pouv&eacute;s contribuer m&rsquo;estant si bien connu, j&rsquo;y manquerois fort si je ne vous en demandois pas vos offices, et &agrave; la v&eacute;rit&eacute; des reconnoissances que j&rsquo;en &lt;302&gt; auray si je ne vous asseurois pas qu&rsquo;e[l]les seront &agrave; &lt;304&gt; l&rsquo;estendue des moyens que j&rsquo;auray de vous les faire paroistre.</p></blockquote>
+<blockquote><p>My cousin, having learned that the Committee of Estates in Scotland have approved the declarations of the &lt;51&gt; in London, it seems to me that I may hope for much greater advantages from this beginning for the affairs of the King my lord. I know so well how much you can contribute to this that I would fail badly in it if I did not ask you for your good offices, and would fall short of the true gratitude I shall feel for them if I did not assure you that it will match the extent of the means I shall have to show it to you.</p></blockquote>
+<p>The rest, in clear, says that these are the reasons for the letter and asks to be believed. She signs as <i>affectionn&eacute;e cousine et amie</i>.</p>
+
+<h2 id="key"><span class="num">03</span> The key</h2>
+<p>From 56 upwards the numbers run through the syllables in order, five to a consonant: 96 <i>ma</i>, 97 <i>me</i>, 98 <i>mi</i>, 99 <i>mo</i>. The table shows only what this letter uses.</p>
+<table>
+<thead><tr><th>Group</th><th>Values in this letter</th></tr></thead>
+<tbody>
+<tr><td>b, c, d, f</td><td>60 bu &middot; 62 ce &middot; 64 co &middot; 67 de &middot; 69 do &middot; 70 du &middot; 73 fi</td></tr>
+<tr><td>l, m, n</td><td>91 la &middot; 92 le &middot; 94 lo &middot; 95 lu &middot; 96 ma &middot; 97 me &middot; 98 mi &middot; 99 mo &middot; 102 ne &middot; 104 no &middot; 105 nu</td></tr>
+<tr><td>p, r</td><td>106 pa &middot; 107 pe &middot; 109 po &middot; 116 ra &middot; 117 re &middot; 118 ri &middot; 119 ro</td></tr>
+<tr><td>s, t</td><td>121 sa &middot; 122 se &middot; 123 si &middot; 126 ta &middot; 127 te &middot; 128 ti</td></tr>
+<tr><td>v (with a roof mark)</td><td>2&#770; va &middot; 3&#770; ve &middot; 5&#770; vo</td></tr>
+<tr><td>single letters, numbers</td><td>1 d &middot; 7 a &middot; 9 b &middot; 10 e &middot; 15 g &middot; 17 i &middot; 26 l (tentative) &middot; 35 n &middot; 36 o &middot; 40 s &middot; 41 u &middot; 47 s (most carry one or two strokes)</td></tr>
+<tr><td>single letters, signs</td><td>a = o &middot; c = y &middot; d = i &middot; f = p &middot; g = e &middot; h = n &middot; m = f &middot; n = m &middot; o = c &middot; q = u &middot; r = t &middot; y = a &middot; looped P = r &middot; omega-like w = s</td></tr>
+</tbody>
+</table>
+<p>The way in was a repeated group of three. 5&#770;&nbsp;q&nbsp;w follows the clear words <i>si je ne</i> and comes again before <i>faire paroistre</i>: <i>vo-u-s</i>. The address then gave <i>po-u-r</i>, which a different spelling before <i>les affaires</i> confirms. The salutation <i>mo-n co-u-si-n</i> fixed three more rows, and longer words such as <i>commencement</i>, <i>consid&eacute;rables</i> and <i>reconnoissances</i> check the same values elsewhere.</p>
+
+<h2 id="test"><span class="num">04</span> How sure it is</h2>
+<ul>
+<li><b>The count.</b> 213 of 222 cipher groups have a sure value (95.9%). By words it is 61 of 70 (87.1%): each group without a value counts as one unread word, and <i>qu&rsquo;elles</i> is left out because its <i>l</i> is tentative. The word count is the one used here, so the result is partial.</li>
+<li><b>The order of the syllables.</b> Among seven possible starting points for the syllable table, the French language model prefers 56 by a wide margin. None of 2,000 shuffles of the syllable values scores as well.</li>
+<li><b>Against chance.</b> The reading scores &minus;2.070 per letter. The best key fitted to the same groups in shuffled order scores &minus;2.242.</li>
+<li><b>What was not possible.</b> No passage was kept back as a test: one short letter supplied the whole key. An AI review compared the sixteen cipher lines with the facsimile; no person has checked them.</li>
+</ul>
+<p>Seven readings were still doubtful after the first review. A new look at the enlarged facsimile settled six. The last <i>a</i> of line 11 is a clear French letter that begins <i>&agrave; la v&eacute;rit&eacute;</i>, and 47 is <i>s</i> with or without its strokes, which gives <i>demandois pas</i>. The two conditions of the long sentence then match: <i>si je ne &hellip; pas</i>, twice.</p>
+
+<h2 id="open"><span class="num">05</span> What is open</h2>
+<ul>
+<li><b>303, 13, 502</b>, in the address. They should name the recipient, but each occurs only there.</li>
+<li><b>51</b>, between <i>des</i> and <i>&agrave; Londres</i>. It could stand for commissioners.</li>
+<li><b>402, 330, 302, 304.</b> Each occurs once, between words, and the French is complete without it. They may be empty groups, put in to mislead, but this is not proved.</li>
+<li><b>26</b>, the <i>l</i> of <i>qu&rsquo;elles</i>. It fits the word and the order of the single letters, but occurs once.</li>
+</ul>
+<p>Only new material can settle these. A calendar of the Hamilton Archives lists two more letters from the Queen with cipher and no decipherment: one of December 1647 from Saint-Germain, perhaps to the duke of Hamilton, and one of about 1648 to Hamilton and five other Scottish lords. The National Records of Scotland also hold five cipher keys of the Hamilton correspondence (GD406/1/2197). No images were found, so it is not known whether any of them uses this key.</p>
+
+<h2 id="sources"><span class="num">06</span> Sources</h2>
+<ul>
+<li><i>Letters to the Argyll Family</i> (Edinburgh: Maitland Club, 1839), no. 34, pp. 41&ndash;42, <a href="https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81" rel="noopener">National Library of Scotland, PDF pages 81&ndash;82</a>. The scan is linked and not shown, because its licence could not be confirmed.</li>
+<li>Historical Manuscripts Commission, <a href="https://archive.org/details/reportofroyalcom06grea/page/612/mode/1up" rel="noopener"><i>Sixth Report</i>, Appendix, p. 612</a>, Argyll no. 25.</li>
+<li>S. Tomokiyo, <a href="https://cryptiana.blogspot.com/2026/03/an-undeciphered-letter-from-henrietta.html" rel="noopener">post on this letter</a>, Cryptiana blog, 17 March 2026. It gives no decipherment.</li>
+<li>Rosalind K. Marshall, <i>A Calendar of the Correspondence in the Hamilton Archives at Lennoxlove</i> (thesis, University of Edinburgh), <a href="https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=334" rel="noopener">p. 316</a> (December 1647) and <a href="https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=371" rel="noopener">p. 353</a> (no. 2281).</li>
+<li>Two letters from the Queen&rsquo;s household, <a href="sp106r924.html">January 1646</a> and <a href="sp106r929.html">26 January 1646</a>, use other ciphers; their keys do not fit.</li>
+</ul>
+<p>OpenAI Codex transcribed the facsimile and rebuilt the key; Claude reviewed the transcription and corrected it for this page.</p>
+<p class="muted">The transcription, the key, the texts and the checks are in <a href="https://github.com/dbourdeau/cyphersolver/tree/main/targets/hm1648">targets/hm1648</a>.</p>
+</main>
+<!-- site:footer -->
+</body>
+</html>

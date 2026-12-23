@@ -1,8 +1,11 @@
 # Henrietta Maria at Saint-Germain, 22 January 1648
 
-[Catalogue 8703](https://cyphersolver.com/solve/8703.html) · **Ciphertext-only break, partial**.
+Catalogue 8703 · [write-up](https://cyphersolver.com/hm1648.html) · **Ciphertext-only break, partial**.
 
-Status: read in part (208 of 223 cipher tokens, 93.3%)
+Status: read in part (61 of 70 cipher words, 87.1%; 213 of 222 cipher groups, 95.9%)
+
+Every gap is blocked from outside. The word count decides the class: eight groups have no value and each is counted
+as an unread word, and *qu'elles* rests on one tentative value.
 
 The main text is intelligible. The encrypted address still does not prove who received it.
 The attribution to the marquess of Argyll comes from the collection.
@@ -19,35 +22,35 @@ support for his agreement with the Scottish commissioners. It is context, not a 
 ## Reading
 
 Word divisions, accents and punctuation are editorial. Angle brackets preserve every
-unresolved group. A question mark in brackets flags a doubtful word or repair.
-The apparent extra letter before *la vérité* remains visible. The line-by-line
+unresolved group. A letter in square brackets rests on a tentative value.
+The line-by-line
 [mechanical result](reading.txt) takes precedence over this spaced version.
 
 > Pour <303> <13> <502>
 >
-> <402> Mon cousin <330> ayant apris que le committé des estas en [?] Escosse
+> <402> Mon cousin <330> ayant apris que le committé des estas en Escosse
 > ont aprouvé les déclarations des <51> à Londres, il me semble que je dois
 > espérer de ce commencement des advantages bien plus considérables pour
 > les affaires du Roy mon seigneur. Ce que vous y pouvés contribuer m'estant
-> si bien connu, j'y manquerois fort si je ne vous en [?] demandois par [?]
-> vos offices et [o ?] la vérité des reconnoissances que j'en <302> auray
-> si je [?] ne vous asseurois pas qu'elles [?] seront à <304> l'estendue des
-> moyens que j'auray de vous les [?] faire paroistre. Ce sont les subiects de
+> si bien connu, j'y manquerois fort si je ne vous en demandois pas
+> vos offices, et à la vérité des reconnoissances que j'en <302> auray
+> si je ne vous asseurois pas qu'e[l]les seront à <304> l'estendue des
+> moyens que j'auray de vous les faire paroistre. Ce sont les subiects de
 > cellecy, à quoy je n'ay rien à adiouster, que de vous prier de m'en croire,
 > et que je suis véritablement, mon cousin,
 >
 > De St Germain ce 22 de Jan. 1648. Vre affectionnée cousine et amie,
 > Henriette Marie R.
 
-The clause beginning *et* admits an ellipsis of *j'y manquerois*. She would
-fail in her duty to the King if she did not ask for help, and in her gratitude
-if she did not assure him of it. The isolated o is unexplained.
+The two *si* clauses are parallel: *si je ne vous en demandois pas* and *si je ne vous asseurois pas*. She would fail
+in the matter if she did not ask for help, and in the truth of her gratitude if she did not give the assurance.
 
 ## Evidence and recovery
 
-* [Maitland Club, Letters to the Argyll Family (1840), no. 34, pp. 41–42](https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81),
+* [Maitland Club, Letters to the Argyll Family (1839), no. 34, pp. 41–42](https://deriv.nls.uk/dcn23/8027/80270671.23.pdf#page=81),
   PDF leaves 81–82. I read the printed facsimile, including the separately typeset
-  address. No interlinear reading is visible. The flanking letters are different.
+  address. The title page dates the volume 1839 and says the originals were then in the General Register House,
+  Edinburgh. The manuscript itself has not been seen. No interlinear reading is visible. The flanking letters are different.
   [HMC VI, Appendix, Argyll 25](https://archive.org/details/reportofroyalcom06grea/page/612/mode/1up)
   repeats the address and quotes the subscription. Its O resembles the looped P
   here. Neither the searches by date and collection nor the local Cryptiana and
@@ -78,49 +81,63 @@ if she did not assure him of it. The isolated o is unexplained.
   overhead stroke, two strokes or a roof-like mark. Their shapes vary.
   Question marks flag uncertain readings. Colons are separators.
   The signature is expanded in conventional spelling.
+* **Corrections of 23 December 2026 (write-up).** Seven readings were tentative. The facsimile was enlarged again.
+  - Line 11 ends in a clear *a*, followed by one dot like the clear *que* at the end of line 12, and runs on into the
+    clear *la vérité*: *et à la vérité*. It had been taken for the cipher letter a = o, which gave the stray *o*.
+    The count of cipher groups falls from 223 to 222.
+  - 47 without a stroke (line 11) and with one (line 16) is s, as 47 with two strokes is in four places. Line 11 is
+    then *demandois pas vos offices*, matching *asseurois pas* on lines 13-14, and not *par vos offices*.
+  - Line 13 has g = e, not 9. The broken loop of the g lies to the left of its tail, as in the g of line 2.
+  - g on line 2 and h on line 10 are the ordinary signs (e, n).
+  - 26 (line 14) is better read l than el: *que* is in clear, so *que-l-les* gives *quelles*. It also falls between
+    17 = i and 35 = n in the ordered single letters. It occurs once and stays tentative.
+  With these readings no number has two values: the strokes separate nothing that the number does not already separate.
+  In order the marked single letters run 1 d, 9 b, 10 e, 15 g, 17 i, 26 l, 35 n, 36 o, 40 s, 41 u, 47 s.
 
 ## Checks
 
 Run `python targets/hm1648/decode.py` to regenerate the alignment from
-[key.txt](key.txt). Of **223 cipher tokens** (71 types, address included,
-clear words excluded), **208 are read** (93.3%), seven tentative and eight
-open. Including every tentative token would give 215/223 (96.4%).
-The stricter count falls short of the project's 95% threshold.
+[key.txt](key.txt). Of **222 cipher groups** (71 types, address included,
+clear words excluded), **213 are read** (95.9%), one is tentative and eight are open.
+By words, `python docs/_replay.py hm1648` finds 62 words with values and eight open groups. Counting each open group as
+one word, and *qu'elles* as a hole, **61 of 70 cipher words** are read (87.1%). *Des* on line 12 and *qu'elles* on
+line 14 are written partly in clear and are counted as cipher words. This is under the 95% bar.
 
 Run `python targets/hm1648/check.py` with the shared fr-grand-siecle model.
-Given the smaller signs, the best of seven offsets on a separate 223-token
+Given the smaller signs, the best of seven offsets on a separate 222-token
 synthetic French message is the planted 56. The same test on the cipher
-alone, omitting clear words and holes, prefers 56 (mean log score -2.119,
-runner-up -3.134). None of 2,000 shuffles of the observed syllable values
-reaches that score (best -2.658). This checks the grid conditional on the
+alone, omitting clear words and holes, prefers 56 (mean log score -2.140,
+runner-up -3.158). None of 2,000 shuffles of the observed syllable values
+reaches that score (best -2.700). This checks the grid conditional on the
 other readings. It cannot validate individual names, prove priority or
 reconstruct the whole key blindly.
 
 ## Remaining gaps
 
 - The address groups 303, 13 and 502 - blocker: no-key-material; each occurs only once, in the address. A title and name would suit the position, but no assignment is unique.
-- The groups 402, 330, 302, 304 and 51 - blocker: no-key-material; each occurs once. The four larger numbers sit at natural breaks or interrupt words and may be padding. 51 stands between *des* and *à Londres* and could denote commissioners.
-- Seven tentative readings (Transcription doubts) - blocker: too-short; each sign or value has a single example in this letter. A second letter in the same key could settle them.
+- The group 51 - blocker: no-key-material; it occurs once, between *des* and *à Londres*, and could stand for commissioners.
+- The groups 402, 330, 302 and 304 - blocker: no-key-material; each occurs once, at a word boundary, and the French is complete without it. They may be nulls, but nothing proves it.
+- The value l of 26 in *qu'elles* - blocker: too-short; one occurrence in this letter.
 
 ## Escalation
 
-- [x] siblings: the letters next to no. 34 in the Maitland volume were compared and give no parallel text. No other letter in the key is known here.
+- [x] siblings: the letters next to no. 34 in the Maitland volume give no parallel text. The calendar of the Hamilton Archives at Lennoxlove ([PDF](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=334), printed p. 316, and [printed p. 353](https://era.ed.ac.uk/server/api/core/bitstreams/1f2c3d58-8030-425f-8a63-167d3167eb78/content#page=371)) lists two letters of the Queen from the same months with cipher marked undeciphered: Saint-Germain, December 1647, to the duke of Hamilton (?), in French; and no. 2281, about 1648, to Hamilton, Lindsay, Lauderdale, Roxburgh, Callendar and Lanark. No image of either was found, so whether they use this key is unknown.
 - [x] clear-pages: page 42 is the clear ending of the same letter. No decipherment is printed with it.
-- [x] known-keys: the household word lists R924 and R929 and the Brienne syllabary were compared; no values fit.
-- [x] print: the Maitland Club volume (1840), HMC VI and Cryptiana give the address or a notice only, no reading.
+- [x] known-keys: the household word lists R924 and R929 and the Brienne syllabary were compared; no values fit. Five cipher keys of the Hamilton correspondence, NRS GD406/1/2197 (see [hamilton](../hamilton/NOTES.md)), can be seen only in Edinburgh and were not tried.
+- [x] print: the Maitland Club volume (1839), HMC VI and Cryptiana give the address or a notice only, no reading.
 - [x] key-rebuild: the syllable grid was rebuilt from repeated spellings and its offset tested (Checks).
-- [x] retry: every doubtful sign was compared again with the facsimile in the review of 23 December 2026, which settled 117 on line 5 and q on line 15.
+- [x] retry: every doubtful sign was compared again with the facsimile twice on 23 December 2026. The review settled 117 on line 5 and q on line 15; the write-up settled six more (Evidence and recovery).
 
 ## Transcription doubts
 
-- `g` (line 2, before h) - read: e, giving *en*; checked: image, decode; less distinct than the g of BU E R on line 9. ESTAS before it is retained as written.
-- `10` (line 2, first instance) - read: 10' = e, giving *des*; checked: image, decode; the facsimile shows no stroke over this one, and the transcription supplies it.
-- `h` (line 10, last sign) - read: n, giving *en*; checked: image, decode; a cramped h with a trailing stroke.
-- `47` (line 11) - read: r, giving *par*; checked: image, decode; the only plain 47.
-- `a` (line 11, last sign) - read: o; checked: image, decode; clear as a sign but does not scan in the sentence.
-- `9` (line 13) - read: e, giving *si je ne*; checked: image, decode; the only plain 9, distinct from marked 9' = b.
-- `26"` (line 14) - read: el, giving *qu'elles*; checked: image, decode; the only example. An earlier version read it 20".
-- `47'` (line 16) - read: s, giving *les*, possibly written *lez*; checked: image, decode; the only 47 with a single stroke.
+- `g` (line 2, before h) - read: e, giving *en*; checked: image, decode; the loop is broken in the facsimile, and the sign lacks the cross-stroke of q. Settled.
+- `10` (line 2, first instance) - read: e, giving *des*; checked: image, decode; the facsimile shows no stroke over this one. Transcribed as drawn; the value is that of 10 with a stroke.
+- `h` (line 10, last sign) - read: n, giving *en*; checked: image, decode; an ordinary h with a small trailing stroke that is unexplained. Settled.
+- `47` (line 11) - read: s, giving *pas*; checked: image, decode; no stroke over it. Same value as the other 47s.
+- `a` (line 11, last sign) - read: clear *a*, giving *et à la vérité*; checked: image, decode; followed by one dot, as clear words are at a line end. Settled.
+- `g` (line 13, earlier read 9) - read: e, giving *si je ne*; checked: image, decode; the broken loop is visible left of the tail. Settled.
+- `26"` (line 14) - read: l, giving *qu'elles*; checked: image, decode; the only example, so the value stays tentative. An earlier version read it 20".
+- `47'` (line 16) - read: s, giving *les*; checked: image, decode; one stroke. Same value as the other 47s.
 
 There is no independent transcription of the body known to me. HMC independently records the
 address. The reading of 51 as figures is clear, its meaning is open.
@@ -133,7 +150,8 @@ were exploratory. The final key was reconstructed by hand from repeated
 spellings and the ordered grid. See [French](french.txt), [English](english.txt)
 and [work log](WORKLOG.md). No archive images are included.
 
-The repository validator also passed on the 208 secure tokens alone.
-Run `python docs/_validate.py hm1648` after decode.py writes validation.tsv.
-The automated reading check rates the French marginal (7/15 clean segments).
+`python docs/_validate.py hm1648` passes on the 213 read groups: -2.070 per letter, against -2.320 on average and
+-2.242 at best for a key fitted to the shuffled groups, and -3.908 on average for random keys. No held-out test was made:
+the key was built from the whole of this one letter. `python docs/_check_reading.py hm1648` rates the French prose
+marginal (9 of 15 sentences clean); the eight open groups cause part of this.
 The line alignment contains cipher figures and is separate from the French prose.

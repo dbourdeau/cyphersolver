@@ -15,7 +15,7 @@ def score(text):
 
 cipher = [t.rstrip("?") for line in (root/"transcription.txt").read_text().splitlines()
           for t in line.split()[1:] if not t.startswith("[")]
-assert len(cipher) == 223
+assert len(cipher) == 222
 def read(tokens, table):
     return "".join(table.get(t, key.get(t, t)).strip("?!-") for t in tokens)
 

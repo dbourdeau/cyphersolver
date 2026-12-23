@@ -41,9 +41,6 @@ for row in (root / "transcription.txt").read_text().splitlines():
         elif uncertain:
             text = "{"+text+"?}"
             counts["tentative"] += 1
-        elif label == "41.11" and raw == "a" and len(aligned) == len(tokens)-1:
-            text = "{o?}"
-            counts["tentative"] += 1
         else:
             counts["read"] += 1
         pairs.append(token + "\t" + ("?" if text.startswith(("<", "{")) else text))
@@ -51,7 +48,7 @@ for row in (root / "transcription.txt").read_text().splitlines():
         aligned.append(raw+"="+text)
     report.extend([label+"  "+"".join(literal).strip(), "  "+" ".join(aligned), ""])
 assert set(key) == set(seen)
-assert sum(seen.values()) == 223
+assert sum(seen.values()) == 222
 for cipher, plain in [("109 q P","pour"), ("64 q 123 h","cousin"),
                       ("64 n 97 h 62 97 h r","commencement"),
                       ("64 h 123 67 116 9' 92 w","considerables"),
