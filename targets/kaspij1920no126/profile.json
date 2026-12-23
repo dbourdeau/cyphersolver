@@ -92,8 +92,10 @@
   ],
   "conditions": {
     "prior_solution": {
-      "exists": "no",
-      "where": "No contemporary decipherment on the sheet; solved via repository Kaspij 1920 sibling key."
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked I.301.8.665/3 p. 41 and adjacent folios in CAW-WBH I.301.8.665/2-3, catalogue.json, and repository issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (e.g. I.301.8.655/1-3, I.301.8.632) were not searched offline."
     },
     "inputs": [
       "images",
@@ -133,10 +135,10 @@
       "verdict": "pass",
       "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (10/13 exact words = 76.9%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 9.23 / 4.62, 0/5000 exceedances)."
     },
-    "fraction_read": 0.769231,
+    "fraction_read": 0.615385,
     "fraction_read_unit": "words",
     "fraction_read_method": "measured",
-    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.tsv: 10 of 13 cipher words exact (76.92%), 3 marked, 0 unread, 0 unmarked.",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against published targets/kaspij1920/key.tsv unchanged: 8 of 13 cipher words exact (61.54%), 5 marked, 0 unread, 0 unmarked.",
     "texts": [
       {
         "doc": "cat11286",
@@ -149,17 +151,17 @@
         "translation": "translation.md",
         "language": "Russian",
         "state": "read in part",
-        "read_share": 0.769231,
+        "read_share": 0.615385,
         "cipher_words": 13,
-        "holes": 3,
+        "holes": 5,
         "summary": "Commissar Usupov notifies Caspian Fleet addressees that Comrade Vanushi[...] has been removed from the post of Military Commissar of the vessel Baryatinsky by fleet order."
       }
     ],
     "gaps": [
       {
-        "item": "3 bracketed word(s) containing single-digit wireless reception slips, phonetic spellings, single-context inferences, or damaged tape groups",
-        "blocker": "illegible",
-        "detail": "Wireless intercept copy in Central Military Archive (CAW-WBH), NDWP Division II, I.301.8.665, part 3, PDF p. 41."
+        "item": "5 bracketed words affected by unvalued Kaspij pairs (05, 08, 14, 48, 65, 86 left open in published targets/kaspij1920/key.tsv) and wireless reception slips",
+        "blocker": "no-key-material",
+        "detail": "Published targets/kaspij1920/key.tsv applied unchanged on I.301.8.665/3 p. 41; remaining gaps reflect pairs without majority gloss votes and single-witness reception noise."
       }
     ],
     "credits": [
