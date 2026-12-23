@@ -23,3 +23,7 @@ The reading above is unchanged: the reader made it on the decoding before the re
 - manuscript L01 g11, `373-?` confirmed as `373-` (« aan », sure): the doubt is removed, the decoding does not change.
 
 No word above is read as a result: the page stays decoded in part, not read.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the end of N° 27 (3 Feb 1798). Its text is in the chancery clear copy on v0091 right, v0092 left, `cleartext_n27.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0093.txt` is now the output of table v4.

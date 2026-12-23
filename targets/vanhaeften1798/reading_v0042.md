@@ -18,3 +18,7 @@ The reader is a model (Claude Sonnet); this is AI work throughout, not checked b
 
 Notes on this page (the reader's, translated from French; « (hist.) » guesses of the reader about events are history and not text, and are left out here):
 - Clear stretches: « het gouvernement », « niets », « daar mede kunnen », « het welk hetzelve », « te moeten voegen dat » (to have to add that), « reden ». Doubtful: « moet ende »; « groot[…]gen ». Very holed text.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the fourth leaf of N° 23 (3 Jan 1798). Its text is in the chancery clear copy on v0035 right, v0038 left, `cleartext_n23.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0042.txt` is now the output of table v4.

@@ -1,8 +1,50 @@
 # R. van Haeften (Vienna) to the Batavian foreign ministry, 1797-1798: numerical code with five mark-selected tables (Nationaal Archief, 2.01.08 inv. 241)
 
-Status: in progress (key partial: 467 sure values of about 5 000 possible cells; the table passed one pre-registered test on a held-out dispatch, after three tests that did not; eleven pages with no clear copy are **decoded in part**, none of them read by the 95 % rule). Next step: a person checking the transcriptions against the images, the search for the chancery clear copies of the eleven pages elsewhere in the volume (v0498 faces v0497), and a look at Van der Meer's study of Van Haeften's code of 1775-76.
+Status: in progress (table v4: 907 sure values of about 5 000 possible cells). **Update of 23 December 2026: the eleven pages first given here as « without a clear copy » each have one, beside them in the volume.** They are the ends or middles of dispatches already in this folder or next to it. The text of every page is therefore known in clear, and nothing is read here. What the update adds is a larger table, which passed a pre-registered test on a held-out dispatch. See « The missing pairs ». Next step: a person checking the transcriptions against the images, and a comparison with Van Haeften's code of 1775-76 (Van der Meer; DECODE R2132, R2134).
 
 **No claim of priority is made, and nothing is read.** The dispatches N° 23, 26 and 29 to 34 have their chancery clear copy in the same volume: that is where the table comes from. What this folder adds is a partial table rebuilt by alignment, its record of four pre-registered tests (one passed), and the partial decoding of eleven further pages. Everything here was made by AI agents on 8 December 2026 (Claude Fable 5.2 and sub-agents, then Claude Sonnet 5.5) and **nothing was checked by a person**, except 15 contested signs of the eleven pages, answered blind by one person on plate 0812 (see « Blind review plate 0812 »).
+
+## The missing pairs, and table v4 (23 December 2026)
+
+Made by Claude Opus 5.6 agents; not checked by a person. Files: `validation/src/pairs-2312/`. **Where this section and the older text below differ, this section is right**; the text below is the record of 8 December and speaks of table v3.
+
+**The pairs.** Table v3 was aligned with the clear copies; the last column is the share of its sure values that fall in place, against the best of 200 tables with permuted values.
+
+| dispatch | cipher, in order | clear copy | groups | v3 in place | best control |
+|---|---|---|---|---|---|
+| 12 Nov 1796 | v0482 right, v0483 left, **v0484** | v0483 right | 333 | 0.948 | 0.312 |
+| 23 Nov 1796 | **v0497**, v0498 left | v0498 right | 152 | 0.926 | 0.324 |
+| N° 22, 27 Dec 1797 | v0018 right, v0019 left, **v0021** | v0019 right, v0020 left | 295 | 0.952 | 0.328 |
+| N° 23, 3 Jan 1798 | v0034 right, v0035 left, **v0041, v0042, v0039** | v0035 right, v0038 left | 529 | 0.953 (new pages) | 0.327 |
+| N° 26, 24 Jan 1798 | v0084 right, v0085 left, v0089 right, v0090 left, v0087 right, v0088 left | v0085 right, v0086 | 711 | 0.982 (new pages) | 0.349 |
+| N° 27, 3 Feb 1798 | v0090 right, v0091 left, **v0093** | v0091 right, v0092 left | 296 | 0.957 | 0.307 |
+| N° 228, 16 May 1798 | **v0277, v0278** | v0276 right (« Ontcijfferde Periodes ») | 251 | 0.944 | 0.326 |
+| N° 31, 6 Jun 1798 | v0307 right, v0308 left, **v0310, v0311** | v0308 right, v0309 left | 552 | 0.965 (new pages) | 0.336 |
+
+In bold, the eleven pages. The pages with a higher number seen beside some of them (N° 179, 190, 229, 282) belong to other letters. The clear copies date the two November dispatches 1796, not 1798: the code was in use from November 1796 to August 1798 at least. They concern a request about what had befallen the secretary Perne.
+
+**Table v4.** A fixed program (`hae.py`) aligned the twelve dispatches other than N° 228 with their clear copies and extended v3 by one rule, with no value changed by hand: a value is sure if it is met at least twice and in two thirds of the occurrences or more, or once between two sure neighbours with no letter over. Result: 907 sure values (467 in v3), 460 probable; four sure values of v3 were demoted (`875`, `968"`, `492`, `946`). Tried beforehand on the known pairs with 150 sure values hidden, the rule gave back 118 of them as sure, 111 with the same value (0.94).
+
+**Test, held-out dispatch N° 228.** Protocol, script and bars were hashed before any transcription (`PREREG-VH-6.md`, `GEL-1-PREREG.sha256`; local hashes, no timestamp authority). The clear copy was made by two agents who reported only line counts, and was opened by the script after table v4 was hashed. One run:
+
+| | v3 | v4 | bar |
+|---|---|---|---|
+| groups with a sure value, of 251 | 0.574 | **0.733** | 0.55 |
+| runs of 5+ letters found in the clear copy, one edit per five letters | 0.914 (35 runs) | **0.882** (34 runs) | 0.80 |
+| 99th percentile of 200 permuted tables | 0.298 | 0.191 | |
+| gap | +0.616 | **+0.692** | 0.40 |
+| runs found letter for letter | 0.686 | 0.618 | none |
+| new values only: occurrences in place | | **41 of 41** (38 codes; controls 0.122) | 0.60 |
+
+**Passed.** This is the fifth test of the folder, on a second dispatch. Coverage rises by 16 points; the rate of runs is slightly lower than with v3.
+
+**The eleven pages.** 933 of 1 213 groups carry a sure value (0.769), against 630 (0.519). Nine of these pages are in the material v4 was built on, so for them the share measures the fit. On the two held-out pages it is 184 of 250 (0.736), against 144. Per page: v0021 71/83, v0039 55/75, v0041 95/117, v0042 95/117, v0093 71/91, v0277 129/167, v0278 55/83, v0484 73/105, v0310 138/170, v0311 79/99, v0497 72/106. Table v5 (`TABLE-v5.tsv`, 936 sure values) adds N° 228 by the same rule; what it adds is untested, and it is not `key.tsv`.
+
+**Departures.** (1) The protocol listed v0090 left under N° 27; aligned alone, it is N° 26. v0085 left, not listed, and v0089 right, first left out because only a 1 000-pixel image was at hand, were then added (`ECART-1.md`). (2) Table v4 was computed before the 200 controls of the pairing test had finished for four pieces; they all passed. (3) v0085 and v0089 were transcribed by the operating agent, who had seen part of the key. (4) The partial decodings of 8 December for v0277-v0278 were known, and a few of their words had been seen by the operating agent; the clear copy had not. (5) `v5.py` stopped on an error in its last line, after printing its results. (6) `depot/key.tsv` in `GEL-1-PREREG.sha256` is the key before this update.
+
+To run the scripts from `validation/src/pairs-2312/` : `ln -s .. anciens; ln -s ../../.. depot`, then `python3 testH.py` (needs numpy). `NOV14` and `NOV24` in the file names are the dispatches of 12 and 23 November 1796.
+
+**Searches of 23 December 2026.** DECODE (public search): « Haeften » gives R2132 (1772) and R2134 (1776), both from Stockholm; nothing on inv. 241. This repository: no other folder, pull request or issue on these pieces; `research/nationaal_archief/` and the Dutch sweep of 11 November name Van Haeften only for 1772-1776 and for the family archive.
 
 ## Maintainer review (8 Dec 2026, round 24)
 
@@ -35,9 +77,9 @@ Dispatches of R. van Haeften, minister of the Batavian Republic at Vienna (« We
 | n33 | 8 Aug 1798 | v0374 right, v0375 left (clear v0375 right) | 314 | learning: v1, v2, v3 | `transcription_n33.txt` |
 | n34 | 25 Aug 1798 | v0388 right, v0389 left (clear v0389 right) | 277 | test 1 (v1); then in v2, v3 | `transcription_n34.txt` |
 
-The ninth piece, `n26b`, is the cipher of views v0087-v0088, which a screening of the volume had labelled « N° 27 ». It is the continuation of the cipher of N° 26: its groups align one for one with lines 51 to 69 of the clear copy of N° 26 (see « The pre-registered tests »). The clear copy of the real N° 27 (Radstadt, Regensburg; views v0091-v0092) is in `validation/src/clairs-n27/`; its cipher was not found.
+The ninth piece, `n26b`, is the cipher of views v0087-v0088, which a screening of the volume had labelled « N° 27 ». It is the continuation of the cipher of N° 26: its groups align one for one with lines 51 to 69 of the clear copy of N° 26 (see « The pre-registered tests »). The clear copy of the real N° 27 (Radstadt, Regensburg; views v0091-v0092) is in `validation/src/clairs-n27/`; its cipher was found on 23 December 2026 (v0090 right, v0091 left, v0093).
 
-Eleven pages for which no clear copy was opened (`transcription_v....txt`, `decryption_v....txt`, `reading_v....md`, `translation_v....md`):
+Eleven pages for which no clear copy had been opened on 8 December (paired since, see « The missing pairs »; `transcription_v....txt`, `decryption_v....txt`, `reading_v....md`, `translation_v....md`):
 
 | page | groups | groups with a sure value (v3) | share | reader's estimate: sure / probable / unread, % |
 |---|---|---|---|---|
@@ -209,32 +251,21 @@ By the rule fixed in advance, a word becomes sure only if the code the answer gi
 
 ## Remaining gaps
 
-- Most of the repertoire: about 5 000 possible cells, 964 seen, 467 sure - blocker: no-key-material; more ciphered dispatches with a clear copy are needed, and 416 codes are probable only.
-- The eleven pages without a clear copy - blocker: open-codes; 0.45 to 0.59 of their groups (after plate 0812) have a sure value, none is read.
-- Cipher transcriptions of the eleven pages - blocker: illegible; a second transcription (Claude Fable 5.2, not included) and one person's blind check of 15 contested signs (plate 0812: 12 corrected out of 15), nothing else checked by a person; 4/7 and 0/8 distinctions elsewhere are the transcribers' own.
-- Sender, recipient and series of the eleven pages - blocker: not-attempted; the numbers N° 179, 190, 229, 282 are not those of N° 23-34.
-- Van der Meer (code of Van Haeften 1775-76), De Leeuw 2000, DECODE R2132-R2134 - blocker: not-attempted; a table or a description of the code may be there.
-- The rest of inv. 241 and the other envoys (Berlin, Paris use another code) - blocker: not-attempted.
-
-## Escalation
-
-- [ ] siblings: only the views listed were opened; the rest of inv. 241 (where the clear copies of the eleven pages may be, v0498 facing v0497 first) and the other volumes of 2.01.08 are not.
-- [x] clear-pages: the chancery clear copies of N° 23, 26 and 29-34 in the volume were transcribed and used to build and test the table.
-- [x] known-keys: the Berlin 1796-1800 table of `bourdeaux1799` applied to N° 34 (5 of 374 groups as they stand, 24 ignoring the marks): another code. The code of 1776 (DECODE R2132-R2134) not compared.
-- [ ] print: Van der Meer on Van Haeften's code of 1775-76 and De Leeuw (2000) not consulted.
-- [x] key-rebuild: table v1 from N° 29-33, v2 with N° 34, v3 with N° 26 and its continuation; one pre-registered test passed on N° 23.
-- [ ] retry: re-decode the eleven pages once their clear copies or more dispatches with a clear copy extend the table; test v3 again through `tools/holdout` with a posted freeze.
+- Most of the repertoire: about 5 000 possible cells, 1 419 seen, 907 sure - blocker: no-key-material; every ciphered page of the volume known to be in this code is now used or held out.
+- The values of table v4 one by one - blocker: not-attempted; no person checked them.
+- Cipher transcriptions - blocker: illegible; one pass for the pages added on 23 December, 4/7 and 0/8 distinctions are the transcribers' own.
+- Van der Meer (code of Van Haeften 1775-76), De Leeuw 2000, comparison with DECODE R2132 and R2134 - blocker: not-attempted.
+- The other envoys in this volume (Berlin, Paris use another code) - blocker: not-attempted.
 
 ## Possible next steps
 
 - Check the transcriptions against the images (a person), beginning with the eleven pages (beyond the 15 signs of plate 0812: 12 of those 15 were wrong in the frozen transcription, so more errors are likely) and the cipher of the continuation of N° 26.
-- Open v0498 (clear copy facing v0497) and look for the clear copies of the other ten pages in the volume; if found, they are new held-out pieces for v3.
 - Read Van der Meer's study and DECODE R2132-R2134; compare the structure (marks, five tables) with the code of 1776.
 - Re-run the test of v3 on a second dispatch with the bars fixed once and for all, through `tools/holdout` with a freeze posted to the registry issue.
 
 ## Files
 
-- `key.tsv`: table v3 (code with its mark, value, status, occurrences, evidence), translated column for column from the frozen `validation/src/table-v3/TABLE-VH-v3.tsv`. `decode_key.py key.tsv transcription_X.txt` gives `decryption_X.txt` without its header lines.
+- `key.tsv`: table v4 (code with its mark, value, status, occurrences, evidence); v3 is `validation/src/table-v3/TABLE-VH-v3.tsv`. `decode_key.py key.tsv transcription_X.txt` gives `decryption_X.txt` without its header lines.
 - `transcription_<piece>.txt`, `decryption_<piece>.txt` for n23, n26, n26b, n29 to n34 and the eleven pages; `cleartext_<piece>.txt` for n23, n26, n29 to n34: the chancery clear copies as transcribed (spelling of the copy, line for line); `reading_<page>.md`, `translation_<page>.md` for the eleven pages. The remarks of the transcribers, after #, are in French as written; the headers are in English.
 - `validation/src/`: the working files, **in French, unchanged except as said above**, laid out as they were (`chiffre/`, `chiffre-ecart/`, `clairs/`, `table/` v1, `table-v2/`, `table-v3/`, `chiffre-n23/`, `chiffre-n26/`, `chiffre-n27/`, `chiffre-n27-relecture/`, `clairs-n23/`, `clairs-n26/`, `clairs-n27/`, `chiffre-sans-clair/` (lots A to D), `decodage-sans-clair/`, `lecture-sans-clair/`, `planche-0812/` (blind review plate 0812: rule, key commitment, answers, key, tally and corrections; see that section), and `validation/` with the pre-registrations PREREG-VH-1798, -2, -3, -4, -5-DECODAGE, the scripts `mesure_vh.py`, `mesure_vh2.py`, `mesure_vh3.py`, `decode_v3.py`, the results `RESULTAT-VH-*.txt`, `COUVERTURE-SANS-CLAIR.txt`, `POSTHOC-N26.txt`, and the manifests, timestamp requests and replies). The scripts read their files by relative paths: run them from `validation/src/validation/` for the measures, e.g.
   `python3 mesure_vh3.py ../table-v3/TABLE-VH-v3.tsv ../chiffre-n23/CHIFFRE-N23.txt ../clairs-n23/CLAIR-N23.txt` (test 4), `python3 mesure_vh.py ../table/TABLE-VH.tsv ../chiffre-ecart/CHIFFRE-N34.txt ../clairs/ECART/CLAIR-N34.txt` (test 1), `python3 mesure_vh2.py ../table-v2/TABLE-VH-v2.tsv ../chiffre-n26/CHIFFRE-N26.txt ../clairs-n26/CLAIR-N26-complet.txt` (test 2), `python3 mesure_vh3.py ../table-v2/TABLE-VH-v2.tsv ../chiffre-n27/CHIFFRE-N27.txt ../clairs-n27/CLAIR-N27-complet.txt` (test 3). `decode_v3.py` is meant to be run from `validation/src/` (it reads `table-v3/...` and `chiffre-sans-clair/LOT-*/`).

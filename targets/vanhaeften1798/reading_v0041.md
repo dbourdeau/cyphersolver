@@ -26,3 +26,7 @@ The reading above is unchanged: the reader made it on the decoding before the re
 - manuscript L05 g10, `684°` read `687°`: « deel » (sure value of `687°`) where the reader had « voor[…] » (line 5): the decoded line becomes « · lang · · d s alle de voor deel ». Whether « voor » and « deel » make one word (« voordeel ») is a matter of word division, not checked.
 
 No word above is read as a result: the page stays decoded in part, not read.
+
+## Clear copy paired (23 Dec 2026)
+
+This page is the third leaf of N° 23 (3 Jan 1798). Its text is in the chancery clear copy on v0035 right, v0038 left, `cleartext_n23.txt`. The partial reading above was made before the pairing and is unchanged; `decryption_v0041.txt` is now the output of table v4.
