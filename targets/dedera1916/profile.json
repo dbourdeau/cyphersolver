@@ -20,8 +20,8 @@
     ]
    },
    "length": {
-    "tokens": 450,
-    "distinct": 10,
+    "tokens": 447,
+    "distinct": 11,
     "unit": "symbols",
     "file": "transcription.txt",
     "measured": true
@@ -29,7 +29,7 @@
    "transcription": {
     "by": "llm from images",
     "source": "https://dspace.jcu.cz/server/api/core/bitstreams/ee01b5f9-0a5b-46c5-8db2-7f640bfd3ca9/content#page=105",
-    "notes": "32 lines transcribed by Google Gemini, checked against the images by Anthropic Claude, and compared again letter by letter with enlargements on 21 Dec 2026 after review (clear letters against signs); four places read blind by William L. L. Williams V on sheet DD (check item right)."
+    "notes": "32 lines transcribed by Google Gemini, checked against the images by Anthropic Claude, and compared again letter by letter with enlargements on 21 Dec 2026 after review (clear letters against signs); four places read blind by William L. L. Williams V on sheet DD (check item right). 23 Dec 2026: every 8 read for a crossbar on two eye-check sheets by William L. L. Williams V (48 signs; the second sheet, 10 signs enlarged, showed the images only): crossed 8 transcribed K, plain 8 kept as 8; the looped d transcribed as a clear d."
    }
   }
  ],
@@ -37,9 +37,9 @@
   "types": [
    "monoalphabetic"
   ],
-  "summary": "Mostly clear Czech; ten letters are often written as digits or strokes (2 a, 3 e, 4 r, 5 s, 6 d/b, 8 k/h/g, stroke l, two minims n, three minims m). Word spaces kept.",
+  "summary": "Mostly clear Czech; ten letters are often written as digits or strokes (2 a, 3 e, 4 r, 5 s, 6 d/b, plain 8 h, crossed 8 k/g, stroke l, two minims n, three minims m). Word spaces kept.",
   "symbol_kind": "letters and symbols",
-  "distinct_symbols": 10,
+  "distinct_symbols": 11,
   "diacritics": {
    "used": false
   },
@@ -67,7 +67,7 @@
    "transcription"
   ],
   "attack": "ciphertext-only",
-  "human_role": "William L. L. Williams V directed the work and read four places blind on sheet DD (key hashed and stored first; check item right). His count of 4 strokes, not 5, turned one word into a hole.",
+  "human_role": "William L. L. Williams V directed the work and read four places blind on sheet DD (key hashed and stored first; check item right). His count of 4 strokes, not 5, turned one word into a hole. He also read all 48 8-signs for a crossbar on two eye-check sheets (23 Dec 2026).",
   "tools": [
    "Python (replay.py, control.py)"
   ],
@@ -76,7 +76,7 @@
    "Anthropic Claude Opus 5.5 (line-by-line check against the images, holes, blind sheet, this folder)"
   ],
   "first_date": "2026-12-16",
-  "last_date": "2026-12-21"
+  "last_date": "2026-12-23"
  },
  "solution": [
   {
@@ -115,6 +115,12 @@
    "kind": "verification",
    "what": "Second comparison with the images after the review of PR #2574: clear letters separated from signs, six holes read, two new ones, several words corrected (NOTES.md).",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "Review of PR #2574: the 8 split into a plain 8 (h) and a crossed 8 (k, g) from an eye check of all 48; 46 settled, all agreeing with the word, 2 unsettled. The looped d in dekuju, nedostal and the first dostal is the ordinary letter d. replay.py now counts bracketed words as holes.",
+   "result": "worked"
   }
  ],
  "outcome": {
@@ -131,7 +137,7 @@
   "key": "recovered",
   "method": "key recovered from ciphertext-only",
   "method_basis": "Key found from the ciphertext alone (sign frequencies and Czech word patterns); no text from outside the card was used.",
-  "key_evidence": "One key turns every sign-bearing word of both parts into Czech, including repeated words (modlím se, upřímný, Toníčku), beside the clear 10 korun and 30 krejcarů.",
+  "key_evidence": "One key turns every sign-bearing word of both parts into Czech, including repeated words (modlím se, upřímný, Toníčku), beside the clear 10 korun and 30 krejcarů; the crossbar on the 8 separates k from h in all 46 places where it could be read.",
   "verification": [
    "key confirms",
    "matched control",

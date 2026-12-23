@@ -9,7 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SOURCES = {"key": "key.tsv", "transcription": "transcription.txt", "reading": "reading.md"}
 DIVIDED = True                       # word spaces as on the page
-POLYPHONY = {"6": ["b"], "8": ["h", "g"]}   # one sign for d/b and one for k/h/g, as the writer used them
+POLYPHONY = {"6": ["b"], "K": ["g"]}   # one sign for d/b; the crossed 8 is k and sometimes g
 LABELS = {"P1": "postcard", "P2": "sheet"}
 
 
@@ -58,9 +58,10 @@ def check(write=False):
         assert len(rw) == len(words), (label, len(rw), len(words))
         for us, r in zip(words, rw):
             total += 1
-            if set(r) == {"#"}:
+            if set(r) == {"#"} or "[" in r:
                 holes += 1
-                continue
+                if set(r) == {"#"}:
+                    continue
             plain = fold(re.sub(r"\[[^\]]*\]", "", r))
             mech = "".join(fold(v) if (u is None or u not in alts) else "?" for u, v in us)
             assert len(mech) == len(plain) or "[" in r, (label, r, mech)

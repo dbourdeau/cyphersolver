@@ -1,6 +1,6 @@
 # Reading, Antonie Dederová to Anton Dedera, 1914–1918 (catalogue 7128)
 
-The letter as the key gives it, in Antonie's own spelling (spoken Bohemian Czech, few accents), line by line. Where one sign stands for two letters (6 for d or b, 8 for k, h or g) the reading gives the one the word needs. `#` marks a word not read; letters in `[ ]` are not on the page. A standard-Czech version and the translation are in translation.md.
+The letter as the key gives it, in Antonie's own spelling (spoken Bohemian Czech, few accents), line by line. Where one sign stands for two letters (6 for d or b; the crossed 8 for k or g) the reading gives the one the word needs. `#` marks a word not read; letters in `[ ]` are not on the page. A standard-Czech version and the translation are in translation.md.
 
 Postcard (Příloha 3):
 
@@ -33,7 +33,7 @@ toničku muj ma fontografije us hotova
 ne zlop se že ji ti tak d[l]o[u]ho ne posilam na
 dostala sem j dlouho us ji mam hotovou piš
 zdali ti ji můzu poslat a nabo ne toniku
-dostalasem uš potporů patnac zlate[ch] 30
+dostalasem uš potporů patnac zlate[c]h 30
 krejcaru uteri sem dostela večko zbo
 hem nasledanou můj uprimj manzeli
 posilam ti [m]noho slakej hubičk uprimeh
