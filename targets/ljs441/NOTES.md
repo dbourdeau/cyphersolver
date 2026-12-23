@@ -1,6 +1,6 @@
 # Penn LJS 441, al-Jildaki, Kitab al-Misbah: words written in numerals (copied AH 970 / 1562, Aleppo)
 
-Status: read in part (digit code read 22 Dec 2026, rechecked 23 Dec; 93 of 99 coded words; two short runs in a second alphabet unread; no review by an Arabic reader)
+Status: read in part (digit code read 22 Dec 2026, rechecked 23 Dec; 93 of 99 coded words; two short runs in a second alphabet unread; key from the glosses beside the code; no review by an Arabic reader)
 
 Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet Archive copy is OPenn image p-1.
 
@@ -21,6 +21,12 @@ Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet A
 
 ## Checks
 - Glosses in the manuscript itself give the plain word beside many groups on ff. 17v-21r, 75v and 85r; they give the same word wherever they were legible; the verb prefix is y- for t- in the note of f. 85r and unclear in that of f. 75v. They were also used while the key was being worked out, so they are not a fully separate test.
+- Another manuscript, 23 Dec 2026 (`paris2615.tsv`): BnF Arabe 2615 (AH 973 / 1566, ark btv1b100375897, by openapi.bnf.fr) has the same code. Two model readers of this project's Arabic sweep
+  copied its signs from all pages without the key and without LJS 441. Matched in order, 86 of our 93 words are there with every letter the same. That hand writes hundreds with a separate sign, not two loops,
+  so it also checks our loop counts: 88 of 90 hundreds letters agree. The slip in "hair" on f. 33v is right in Paris (three hundreds). Not a human check.
+- The seven that differ: f. 17v *al-ḍilāf* / Paris *al-aḍlāf*; f. 20v *al-buyūḍ* / *al-bayḍ* (both "eggs"); one mark each in *qiththāʾ* (f. 61r, where the lithograph agrees with us) and *zahra* (f. 74v); a blotted sign in *al-zirnīkh* (f. 86r);
+  and two real differences: f. 65v has "scorpion" where Paris has "eagle", f. 86r has "eagle" where Paris has "scorpion". BnF Arabe 6560 (AH 978 / 1570-71, second part only) sides with Paris both times. Our reading gives what LJS 441 writes.
+- Paris codes a few words that LJS 441 does not: "their hooves" (LJS 441 f. 18r) and "the scorpion" (f. 80v) are in clear here, and a clause with "galls" is skipped on f. 18r. "Saturn" (Paris view 79) and "the ʿalam or the scorpion" (view 85) were not looked up in LJS 441.
 - 52 of the 60 different groups are in a word list from the Mamluk-period corpora in `lang/` and `ar-classical-poetry` (pre-Islamic to 1517; not in git); random keys give 3.8 on average, 20 at most (500 keys). The rest include two names and technical words.
 - Second copy, 23 Dec 2026 (`second_copy.tsv`): a separate model session copied all 62 coded lines from image strips without seeing `groups.tsv`. It agrees on 515 of the 519 digits visible in its strips (six more were cut off by the strip), once the B-shaped body of the 5 is not counted as a loop. Not a human check. In ten strips the early reader's letters were visible.
 - Corrections made then: ff. 17v and 85r, a clear "and" had been copied as a digit 6; f. 18r, the group before "horses" has no article (*shaʿr al-khayl*, "hair of horses").
@@ -30,7 +36,7 @@ Images: OPenn, LJS 441 (public domain, plain curl). PDF page p of the Internet A
 An early reader glossed part of the groups in the margins (date of the hand not established). Searched 23 Dec 2026, no published account of the code found:
 - Opened, nothing on numerals or cipher in this book: Penn's record; S. HamadnAllah, JAIS 25.1 (2025) 109-131, doi 10.5617/jais.12444 (on this book, 37 manuscripts; an earlier note here wrongly gave the author as P. Ferguson); Y. Tayara, "Solving the rumuz", BJHS Themes 10 (2025) 149-169, doi 10.1017/bjt.2025.10028.
 - Not opened: N. G. Harris, Arabica 64 (2017) 531-556, which cites LJS 441 f. 29a, and his dissertation; Transformation of Knowledge (2006) pp. 111-112; Moureau and de Callatay, "In Code We Trust" (2021).
-- Other copies of the book, none seen: BnF Arabe 2615 (AH 973) and 2616, Chester Beatty 4553 and 4995, Suleymaniye Carullah (cited by Tayara); Umm al-Qura University 20.500.12248/101674 (130 ff., AH 1321, server did not answer). Gallica refused scripts, the built-in browser and Chrome on 23 Dec, so whether 2615 is digitised is not known. Internet Archive 20230722_20230722_1612 is the Penn scan again; AAskZad-1154998 is the lithograph of AH 1302.
+- Other copies of the book: BnF Arabe 2615, 2616 and 6560, seen (see Checks and The second alphabet). Not seen: Chester Beatty 4553 and 4995, Suleymaniye Carullah (cited by Tayara); Umm al-Qura University 20.500.12248/101674 (130 ff., AH 1321, server did not answer). gallica.bnf.fr refused access on 23 Dec; the same images are served by openapi.bnf.fr. Vajda's notices of 2615 and 2616 do not mention a cipher. Internet Archive 20230722_20230722_1612 is the Penn scan again; AAskZad-1154998 is the lithograph of AH 1302.
 
 ## The second alphabet (unread)
 - F. 20r line 14: three groups of three signs and one of five, divided by X. F. 21r line 20: seven signs. 21 letter signs in all.
@@ -43,11 +49,15 @@ An early reader glossed part of the groups in the margins (date of the hand not 
 - F. 20r: *kils qishr bayḍ ʿaṣāfir*, "calcined shell of sparrows' eggs", if the reader's b-w-l (urine) stands for b-y-ḍ (eggs). It makes one phrase, and
   the verses quoted on f. 21r name eggs and "the calx of our shell" in one line. The glossed letters are b-w-l, so this corrects the reader. An alphabet still does not follow.
 - Both are conjectures, not counted as read.
+- **Paris has both lines (23 Dec 2026).** BnF Arabe 2615, view 32 left, last line, with view 33 right, line 1, and view 34 left, line 2: the same signs in the same order as LJS 441, 14 and 7. The sign repeats agree, including the plain 2 and the 2-with-loop kept apart
+  in the second line, so *al-ghāsūl* is ruled out (it needs them equal) and the copying is confirmed. Paris has no gloss there. Arabe 2616 (AH 1094 / 1683) has both too, with some shapes changed. Still unread. The author says before the second line that he
+  used "another script" besides the digits (Paris view 34 left, foot, to 35 right).
 - Tried by hand: the digit code with bars in place of loops, and the overwritten letters as a key. Neither gives words in both lines.
 
 ## Transcription doubts
-- number (f. 40v line 14, before "parts of lead") - read: 365, ordinary number, not code; checked: image, decode, transcription; as code it would give j-w-h, no word; plain digits under an overline; the second copy wrote them right to left as 563. The word after "lead" is written الغبيط; perhaps العبيط, "raw", is meant.
-- al-qayimayn bi-l-nafs (f. 60v) - read: "self-subsisting"; checked: image, decode; "standing in the soul" is the literal alternative.
+- number (f. 40v line 14, before "parts of lead") - read: 365, ordinary number, not code; checked: image, decode, transcription; as code it would give j-w-h, no word; plain digits under an overline; the second copy wrote them right to left as 563. The word after "lead" is written الغبيط, with the dot; BnF Arabe 2615 (view 61 right) appears to have the same word, one model reader took it as النفيط. Perhaps a slip for العبيط, "fresh, unaltered" (B. Dudout agrees it is plausible). The written form is kept. The Paris number was read as 360.
+- al-qayimayn bi-l-nafs (f. 60v) - read: "that subsist by themselves", or "through the Soul"; checked: image, decode, transcription; the letters are the same in BnF Arabe 2615. "By itself" is normally *bi-nafsihi*, without the article, so the Soul of the triad body, soul and spirit is also possible (B. Dudout, PR #3326); the next words are "for their spirituality appears and the density goes". Both are given.
+- al-ʿalam (ff. 65r, 86v) - read: العلم, unidentified cover name; checked: image, decode, transcription; the same letters in BnF Arabe 2615 (views 111, 143). Arsenic has been suggested (B. Dudout, PR #3326, with Siggel, *Decknamen*, 1951, not opened here). For it: Paris view 85 couples "the ʿalam or the scorpion", and al-Jildaki's *Burhān* (BnF Arabe 1355, view 101) has "the whitened ʿalam". Not established.
 - 3 with one loop (f. 33v line 5, third digit of "hair") - read: one loop on the page, two needed; checked: image, decode, transcription; both copies see one loop; the same word stands seven more times with two. A scribe's slip, marked [ ] in the reading.
 - 3 and 1 (f. 35r line 9, "sal ammoniac") - read: 3 with two loops, 1 with none; checked: image, decode, transcription; two loops lie side by side under 3 and 1; the second copy gave one to each. The word settles it.
 - last digit (f. 20v line 6, "hair") - read: 2 with two loops; checked: image, decode, transcription; the second copy saw a weak second notch (3) and gave 2 as the alternative; the margin has the word in letters.
@@ -56,12 +66,12 @@ An early reader glossed part of the groups in the margins (date of the hand not 
 In the clear text of f. 33v the title is written البدؤ and taken as Ibn Sabʿin's *Budd*; an identification, not certain.
 
 ## Remaining gaps
-- F. 20r line 14 and f. 21r line 20, second alphabet, five groups, 21 signs - blocker: too-short; no other copy with this chapter seen
+- F. 20r line 14 and f. 21r line 20, second alphabet, five groups, 21 signs - blocker: too-short; BnF Arabe 2615 and 2616 have the same signs and no gloss
 - F. 18r, left margin: a coded word inside a faded note - blocker: illegible
 - F. 17v, right margin: two rows of plain digits in a reader's note (4 3 3? 1 1 8? / 1 3? 9 3 1 2), without loops; not counted as a coded word - blocker: too-short
 
 ## Escalation
-- [x] siblings: all 261 images of the manuscript paged for further code (one reader, reduced images)
+- [x] siblings: BnF Arabe 2615 compared word by word, 6560 and 2616 in part (23 Dec 2026); all 261 images of the manuscript paged for further code (one reader, reduced images)
 - [x] clear-pages: margins and interlinear letters used
 - [x] known-keys: ordinary letter values
 - [x] print: the lithograph of 1302 AH (Internet Archive AAlexandrina-141956) goes from the preface to the second section, so it lacks the chapter with both lines. It keeps the digit code (e.g. its pp. 37, 40, 49). Its p. 40 has the nine digits of f. 61r ("squirting cucumber", 1" 5" 1 / 1 3' 8 4' 1 2") exactly as ours (checked 23 Dec 2026 on Internet Archive AAskZad-1154998, image 41); its other groups were not compared. Internet Archive 20251023_20251023_0101 has the same 261 pages as this manuscript and looks like the same scan. 20230727_20230727, a commentary that quotes the book in clear (*Khulāṣat al-Miṣbāḥ*), was paged for its first 16 of 131 openings. It covers the same "keys" and quotes the sentence before the 7 signs (a tenth of plain water, a tenth of the *sarayān* matter), but leaves the hidden ingredient out. A manuscript is recorded at Birmingham (Islamic Arabic 629, Fihrist); not seen.

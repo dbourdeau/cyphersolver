@@ -72,7 +72,7 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 ## F. 40v
 
-- (one part) of it raises 365 parts of [raw?] «lead» and makes it on the spot pure, sound gold.
+- (one part) of it raises 365 parts of «lead» [al-ghabīṭ, so written in both copies; perhaps a slip for al-ʿabīṭ, "fresh, unaltered"] and makes it on the spot pure, sound gold.
 
 ## F. 51v
 
@@ -81,7 +81,7 @@ Working translation, not checked by an Arabist. The words between « » are in d
 
 ## F. 60v
 
-- with the treated water, until the «whitening» of the «two» «self-subsisting» «substances»
+- with the treated water, until the «whitening» of the «two substances» «that subsist» «by themselves» [or: "through the Soul"]
 
 ## F. 61r
 
