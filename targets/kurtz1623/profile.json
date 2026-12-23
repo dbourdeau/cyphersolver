@@ -204,6 +204,12 @@
    "technique": [
     "other"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "verification",
+   "what": "The second copy of Kurtz's letter of 18 March 1624 (o:kuse.l.hbg.16240318.b, fol. 112r-113v; a letter outside the two documents of this entry) transcribed, with passages 2 and 3 of the first copy (fol. 115r). With the key as it stands, passage 1 of the two copies decodes to the same letters at 0.990 against Jaeger's transcription x (100 shuffled keys: at most 0.813), although the second copy uses another sign for the same letter in 26% of the places with a choice. It settles gelaistet, ihme and berichten in the first copy. No new text: both copies have a decipherment of the time. By Claude (Anthropic) through Claude Code, directed by Jakub Frackiewicz (KubaFracek); no person has checked the signs. See verification_kubafracek/ and the last section of NOTES.md.",
+   "result": "worked"
   }
  ],
  "outcome": {"validation": {"date": "2026-12-11", "verdict": "not applicable", "notes": "no token-aligned pairs file: the reading is edited from two blind transcriptions per passage, not aligned sign by sign; the key comes from the decipherment of the time on the letter of 12 Dec 1623 and was tested on 33 held-out deciphered passages (89.4% of letters; 200 shuffled keys at best 11.4%) and on the 29 Aug 1624 cipher against its chancery copy"}, 
@@ -241,6 +247,12 @@
     "note": "Image check of the probable words (issue #1876)",
     "date": "2026-12-11",
     "source": "https://github.com/dbourdeau/cyphersolver/issues/1876"
+   },
+   {
+    "who": "kubafracek",
+    "role": "verification",
+    "note": "second copy of the letter of 18 March 1624 transcribed and compared with the first; AI-assisted (Claude), no human check of the signs",
+    "date": "2026-12-23"
    }
   ],
   "notes": "50 words stay graded probable after the image check of issue #1876 (33 in 16231223a, 17 in 16240427 including uber Venedig): read words with a doubt (a choice between the two blind transcriptions, a digit-pair split, an o/l/k form), counted as holes, listed under Transcription doubts in NOTES.md. Looked at on the facsimiles in the write-up round of 11 Dec 2026 and not regraded.",
