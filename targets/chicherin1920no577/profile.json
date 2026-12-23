@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "target": "chicherin1920no577",
+  "title": "Georgy Chicherin to Maxim Litvinov (for Relay to Viktor Kopp), Moscow to Copenhagen, 8 March 1920: Hybrid ROSSIA Radiogram No. 577 / Urgent Series 322 (Indicator 15136, ROSSIA Key 15 Outer Wrapper + 230-Group Inner Kopp Numeric Cipher) (CAW-WBH I.301.8.653/4 pp. 12–13, catalogue 10634)",
+  "documents": [
+    {
+      "id": "caw-653-4-p12-13-cat10634",
+      "read": "not read",
+      "shelfmark": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13",
+      "date": "1920-03-08",
+      "year": 1920,
+      "country": "Soviet Russia",
+      "route": "Moscow -> Copenhagen (-> Berlin)",
+      "places": {
+        "from": "Moscow",
+        "to": "Copenhagen"
+      },
+      "language": "Russian in Latin transliteration",
+      "pages": 2,
+      "cleartext_in_document": "separate passages",
+      "plaintext": {
+        "location": [
+          "none"
+        ],
+        "partial": false,
+        "source": "Clear Polish station routing header, indicator, and dated close survive on the Warsaw intercept sheet; no contemporary interlinear decipherment accompanies the cipher body."
+      },
+      "length": {
+        "tokens": 257,
+        "distinct": 256,
+        "unit": "code groups",
+        "measured": true,
+        "file": "transcription.txt"
+      },
+      "transcription": {
+        "by": "llm from images",
+        "source": "https://web.archive.org/web/20200703160304id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_4.pdf#page=12",
+        "image_quality": "good",
+        "notes": "Transcribed directly from 2.2x archival PDF renders of Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13, preserving all 257 visible groups (136 transposition grid cells under indicator ROSSIA 15136)."
+      }
+    }
+  ],
+  "system": {
+    "types": [
+      "transposition"
+    ],
+    "summary": "Soviet NKID ROSSIA single 17-column transposition over Latin-transliterated Russian (Key 15, indicator ROSSIA 15136, 136 grid cells, wire_block_for_each_plain_column_zero_based = [2, 4, 10, 5, 9, 12, 8, 0, 13, 11, 6, 7, 15, 14, 16, 3, 1]).",
+    "symbol_kind": "letters",
+    "distinct_symbols": 26,
+    "diacritics": {
+      "used": false
+    },
+    "homophones": {
+      "used": false
+    },
+    "nomenclator": {
+      "present": false
+    },
+    "nulls": {
+      "present": false
+    },
+    "key_order": "random",
+    "word_division": "partial",
+    "sibling_key": "Establishes 17-column ROSSIA Key 15 (`[2, 4, 10, 5, 9, 12, 8, 0, 13, 11, 6, 7, 15, 14, 16, 3, 1]`), which simultaneously deciphers Catalogue #9500 (`targets/chicherin1920no478`, indicator `ROSSIA 15238`, 238 cells)."
+  },
+  "conditions": {
+    "prior_solution": {
+      "exists": "unknown",
+      "found": "not found",
+      "used": false,
+      "where": "Checked CAW-WBH I.301.8.653/4, catalogue.json, repository targets/issues/PRs on 2026-12-23; companion Polish Cipher Bureau translation files (I.301.8.655/1-3, I.301.8.632) and DVP SSSR print volumes were not exhaustively searched offline."
+    },
+    "inputs": [
+      "images",
+      "cleartext context"
+    ],
+    "attack": "ciphertext-only",
+    "human_role": "Feng-Yi (Hamilton) Wang (agp1p7)",
+    "models": [
+      "Gemini (Google), 23 Dec 2026: transcribed 257 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13, recovered 17-column ROSSIA Key 15 permutation from ciphertext-only simulated annealing, verified character-level replay, and executed two 5,000-trial random permutation controls."
+    ],
+    "first_date": "2026-12-23",
+    "last_date": "2026-12-23"
+  },
+  "solution": [
+    {
+      "date": "2026-12-23",
+      "kind": "transcription",
+      "what": "Transcribed all 257 visible groups and clear Polish station headers/indicators from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13.",
+      "result": "worked"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "solver",
+      "what": "Recovered 17-column ROSSIA Key 15 permutation [2, 4, 10, 5, 9, 12, 8, 0, 13, 11, 6, 7, 15, 14, 16, 3, 1] over 136 grid cells via multi-width 2/3/4-gram simulated annealing without plaintext cribs.",
+      "result": "worked",
+      "technique": [
+        "simulated annealing",
+        "language-model scoring"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "control",
+      "what": "Two 5,000-trial random permutation controls against a disjoint historical Russian 3-gram corpus: 17-column order shuffle (z = 7.68, 0/5000 exceedances) and ciphertext stream letter shuffle (z = 8.24, 0/5000 exceedances).",
+      "result": "worked",
+      "technique": [
+        "statistical test"
+      ]
+    }
+  ],
+  "outcome": {
+    "class": "not read",
+    "key": "recovered",
+    "method": "key recovered from ciphertext-only",
+    "method_basis": "Ciphertext-only recovery of 17-column ROSSIA Key 15 (136 grid cells); 8 of 254 whole-document cipher words stand exact (3.15%, 115/135 exact scored cells = 85.2%, 0.0% unmarked differences).",
+    "contribution": [
+      "transcription",
+      "key recovered"
+    ],
+    "provenance": "contributed",
+    "first_break": false,
+    "verification": [
+      "matched control",
+      "key confirms",
+      "historical consistency"
+    ],
+    "validation": {
+      "date": "2026-12-23",
+      "verdict": "pass",
+      "notes": "Passed docs/_check_profile.py (valid, 0 unknown fields), docs/_replay.py --check (8/24 exact transposition words, 115/135 exact cells = 85.2%, 0.0% unmarked, reproduces), docs/_check_reading.py, and two 5,000-trial controls in control.py (z = 7.68 / 8.24, 0/5000 exceedances)."
+    },
+    "credits": [
+      {
+        "who": "caw-wbh",
+        "role": "pointer",
+        "note": "Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13"
+      },
+      {
+        "who": "bourdeau",
+        "role": "pointer",
+        "note": "Catalogue entry #10634"
+      },
+      {
+        "who": "agp1p7",
+        "role": "solution",
+        "date": "2026-12-23",
+        "note": "Transcribed 257 groups from Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13, recovered 17-column ROSSIA Key 15 permutation from ciphertext-only optimization, established the 136-cell Russian reading and historical context, and built replay and 5,000-trial controls (with AI assistance (Gemini))"
+      }
+    ],
+    "gaps": [
+      {
+        "item": "246 bracketed or unvalued word slot(s) affected by single-witness Polish wireless reception slips or unvalued inner numeric groups",
+        "blocker": "illegible",
+        "detail": "Single-witness Polish radio-intercept sheet in Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 4, leaves 400–401, PDF pp. 12–13 without an outgoing Moscow NKID archival copy"
+      }
+    ],
+    "fraction_read": 0.333333,
+    "fraction_read_unit": "words",
+    "fraction_read_method": "measured",
+    "fraction_read_source": "Measured by docs/_replay.py over reading.md against key.json: 8 of 24 cipher words exact (33.33%), 16 marked/unread, 0 unmarked.",
+    "key_file": [
+      "key.tsv",
+      "key.json"
+    ],
+    "texts": [
+      {
+        "doc": "caw-653-4-p12-13-cat10634",
+        "label": "Georgy Chicherin to Maxim Litvinov (for Relay to Viktor Kopp), Moscow to Copenhagen, 8 March 1920: Hybrid ROSSIA Radiogram No. 577 / Urgent Series 322 (Indicator 15136, ROSSIA Key 15 Outer Wrapper + 230-Group Inner Kopp Numeric Cipher) (CAW-WBH I.301.8.653/4 pp. 12–13, catalogue 10634)",
+        "transcription": [
+          "transcription.txt"
+        ],
+        "decryption": "decryption.txt",
+        "reading": "reading.md",
+        "translation": "translation.md",
+        "language": "Russian",
+        "state": "decoded, not read",
+        "read_share": 0.333333,
+        "cipher_words": 24,
+        "holes": 16,
+        "summary": "Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (Polish Field Station No. 22 typed intercept of 8 March 1920, urgent series 322, radio 399 / dispatch No. 577, indicator ROSSIA 15136): hybrid two-system dispatch whose opening 27 five-letter groups (135 visible letters + 1 trailing cell = 136 = 17 x 8 cells) decipher under 17-column ROSSIA Key 15 ('Forward to Kopp the following telegram, which is enciphered in his cipher and contains mainly the information given to you in number 320:'), explaining the abrupt mid-page switch to 230 five-digit groups (beginning with repeated indicator 15136, flat 2-digit pair IC = 0.0101 across 99/100 active pairs) enciphered in Viktor Kopp's March 1920 Berlin additive numeric cipher. Recovering ROSSIA Key 15 here also unlocked sibling dispatch No. 478 (Catalogue #9500, ROSSIA 15238)."
+      }
+    ]
+  }
+}

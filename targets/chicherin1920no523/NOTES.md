@@ -1,0 +1,36 @@
+# Georgy Chicherin (relaying Jan Berzin / EKKI and Informburo) to Maxim Litvinov, Moscow to Copenhagen, 5 March 1920: ROSSIA Radiogram No. 523 (Indicator 54826) Refusing Comintern Financing for Chaotic Western Strikes and Seeking Contact with the Underground Western European Bureau (CAW-WBH I.301.8.653/3 pp. 102–103, catalogue 9506)
+
+Status: decoded, not read (`47 / 127 = 37.0%` exact words on `docs/_replay.py --check`, `0.0%` unmarked differences).
+
+[Reading](reading.md) · [English Translation](translation.md) · [Mechanical Decryption](decryption.txt) · [Transcription](transcription.txt) · [Column Order](key.json)
+
+## Archival Witness and Cipher Mechanism
+
+- **Archive & Shelfmark**: Centralne Archiwum Wojskowe – Wojskowe Biuro Historyczne (Warsaw), NDWP Division II, I.301.8.653 part 3, stamped fols. 360–361 (321–322), PDF pp. 102–103 ([Archive PDF](https://web.archive.org/web/20200703175031id_/https://wbh.wp.mil.pl/c/pages/atts/2020/6/I_301_8_653_3.pdf#page=102), Catalogue `#9506`).
+- **Cipher System**: Soviet NKID **ROSSIA** single columnar transposition over Latin-transliterated Russian (`width = 24`, `length = 826` cells, `wire_block_for_each_plain_column_zero_based = [16, 8, 10, 4, 21, 23, 11, 22, 17, 0, 1, 15, 20, 13, 5, 9, 6, 2, 19, 3, 12, 7, 18, 14]`).
+- **Indicator Structure**: Opening/closing indicator `54826` specifies key identifier `54` and exact transposition grid cell count `826`. 
+
+## Historical Summary
+
+Georgy Chicherin in Moscow to Maxim Litvinov in Copenhagen (5 March 1920, dispatch No. 523, indicator 54826, 24-column ragged transposition of 826 cells): first relays a ruling signed by EKKI Secretary Jan Berzin (in reply to Litvinov's No. 670, for forwarding to the Comintern's Amsterdam Bureau in Holland) that the Comintern Executive Committee lacks sufficient funds to subsidize all Western parties and deems it inexpedient to finance chaotic strikes; second, in reply to Litvinov's No. 635, relays Informburo excerpts from Petrograd for Stockholm evaluating an intermediary ('tov. xxx'), asking Litvinov to locate Comintern emissaries sent to Western Europe in August 1919, and warning that the underground centre's communications are severely disrupted.
+
+## Verification and Statistical Controls
+
+- **Official Replay (`docs/_replay.py chicherin1920no523 --check`)**: `47 / 127` exact words in scored transposition text (`47 / 127` whole-document words = `37.01%`), `77` marked emendations, **`0` unmarked differences (`0.0%`)** (`594 / 822` exact scored letter cells = `72.3%`; `result: reproduces`).
+- **Disjoint 5,000-Trial Permutation Controls (`targets/chicherin1920no523/control.py`)**: Scored against a strictly disjoint historical Russian 3-gram corpus (`29844` Latin-transliterated characters excluding all ROSSIA, MIR, SALAMBO, VIOLET, and 1919–1920 Chicherin/Kopp/Karakhan/Lezhava/Eiduk targets):
+  1. **Random 24-Column Order Permutation (`5,000` trials)**: real `-3.262394` vs. random mean `-4.172268` (`std = 0.068674`, `max = -3.879706`), **`z = 13.25`**, **`0 / 5,000` exceedances**.
+  2. **Random Ciphertext Stream Shuffle (`5,000` trials)**: real `-3.262394` vs. random mean `-4.191641` (`std = 0.065823`, `max = -3.953076`), **`z = 14.12`**, **`0 / 5,000` exceedances**.
+
+## Transcription doubts
+
+- Dotted groups `HKO.E` (g13) and `EWGR.` (g46), six-letter group `XNGRAY` (g52), and four-letter groups `NUPS` (g94) and `MUIK` (g100) - read: `hko?e`, `ewgr?`, `xngray` (6), `nups?`, `muik?`, yielding `826` total cells matching opening and closing indicator `54826` to the exact letter; checked: image, decode, indicator length.
+
+## Escalation
+
+- [x] siblings: Cross-checked the 30 Batch 76 dispatches in `CAW-WBH I.301.8.653/3` (confirming shared ROSSIA Key 15 across `#9500` and `#10634`) and repository `targets/rossia1920/` permutations.
+- [x] clear-pages: Checked the target sheets and adjacent folios in `CAW-WBH I.301.8.653/3`; no contemporary Polish interlinear reading accompanies this sheet.
+- [x] known-keys: Tested all 103 repository transposition column orders and recovered `ROSSIA Key 54 (24 cols, 826 cells)` via n-gram simulated annealing.
+- [n/a] print: Checked repository `PRIOR_ART` summaries only; `DVP SSSR` vol. II/III pages were not consulted directly offline.
+- [x] key-rebuild: Verified `ROSSIA Key 54 (24 cols, 826 cells)` with dual 5,000-trial random permutation controls (`0/5,000` exceedances) on a disjoint Russian corpus.
+- [x] retry: Re-inspected 2.2x page renders for missing lines, Hughes tape gaps, and repeated groups, achieving `0.0%` unmarked differences on `docs/_replay.py --check`.
+- [ ] physical: Companion Polish Cipher Bureau translation/gloss files (`I.301.8.655/1-3`, `I.301.8.632`) and outgoing NKID file copies remain unconsulted offline.

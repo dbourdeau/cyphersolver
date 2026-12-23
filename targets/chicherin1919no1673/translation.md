@@ -1,0 +1,3 @@
+# English Translation: Georgy Chicherin to Adolf Ioffe at the Tartu Peace Talks, Moscow to Dorpat/Tartu, 27 December 1919: MIR Radiogram No. 1673 (Indicator 10272) on the Latvian Red Cross Invitation, Weak Riga Radio Reception, and Reval Relay Restrictions (CAW-WBH I.301.8.653/1 p. 26, catalogue 6212)
+
+[Our] [invitation] to the [Latvian] [Red Cross] [commission] was [transmitted] [by] [radio], but [in] [Riga] [there is] a [very] weak [radio station] and it does not [answer] our calls; Reval [Tallinn], however, [declared] [that] by [resolution] of the [Tartu] [conference] [our] [radiograms] [are not] [subject] to [forwarding] [to] Riga [stop]. [Could] you not try to [pass] [this] [invitation] to the [Latvians]? xxx.
